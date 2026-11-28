@@ -130,7 +130,7 @@ WORDS.language = {
     hu: "tongue",
     el: "tongue",
     nl: "speech",
-    pl: "speech",
+    pl: "tongue",
     uk: "speech",
     sv: "speech",
     no: "speech",
@@ -1058,7 +1058,7 @@ WORDS.language = {
     hu: ["nyelv", "ɲɛlv"],  // Also 'tongue'.
     el: ["γλώσσα", "ˈɣlosa"],  // Also 'tongue'.
     nl: ["taal", "taːl"],  // From Proto-Germanic *talō; related to English tale and tell.
-    pl: ["mowa", "ˈmɔva"],  // Also 'speech'; from Proto-Slavic *mъlva.
+    pl: ["język", "ˈjɛ̃zɨk"],  // Wiktionary język 'language' (język polski); mowa is 'speech', and 'language' only in literary use (review 877).
     uk: ["мова", "ˈmɔʋɐ"],  // From Proto-Slavic *mъlva 'speech, talk'.
     sv: ["språk", "sproːk"],  // Borrowed from Middle Low German sprāke 'speech'.
     no: ["språk", "sproːk"],  // From Danish sprog, from Middle Low German sprāke 'speech'.

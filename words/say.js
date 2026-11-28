@@ -733,7 +733,7 @@ WORDS.say = {
     hak_tw: ["講", "koŋ˧˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     haw: ["ʻōlelo", "ʔoːlelo"],  // Wiktionary.
     hbo: ["אמר", "ʔɔːˈmar"],  // en.wiktionary Appendix:Afroasiatic Swadesh lists; kitchensemitic Hebrew.
-    he: ["לומר", "loˈmaʁ"],  // en.wiktionary אמר; say translations; NorthEuraLex.
+    he: ["להגיד", "lehaˈɡid"],  // Wiktionary הגיד "to tell, say"; per the usage note at אמר, colloquial Hebrew uses the infinitive of הגיד, not לומר (review 879).
     hi: ["कहना", "kəɦnaː"],  // Wiktionary; NorthEuraLex.
     hmn: ["hais", "hai˨˩"],  // Wiktionary (via kaikki.org).
     hr: ["reći", "rêtɕi"],  // Wiktionary.

@@ -346,7 +346,7 @@ WORDS.moon = {
     sd: "candra",
     pa: "candra",
     pnb: "candra",
-    ne: "candra",
+    ne: "jyotsna",
     dty: "jyotsna",
     kfx: "candra",
     mr: "candra",
@@ -1590,7 +1590,7 @@ WORDS.moon = {
     sd: ["چنڊ", "tʃəɳɖʊ"],
     pa: ["ਚੰਦ", "tʃənd"],
     pnb: ["چن", "tʃən"],
-    ne: ["चन्द्रमा", "tsəndɾəmaː"],
+    ne: ["जून", "dzun"],  // Wiktionary जून 'moon; moonlight'; चन्द्रमा is labelled astronomical (review 878).
     dty: ["जून", "dʒun"],
     kfx: ["चांद", "tʃãːd"],
     mr: ["चंद्र", "tʃəndɾə"],

@@ -1229,7 +1229,7 @@ WORDS.india = {
     lua: ["Inde", "inde"],
     ja_edo: ["天竺", "teɴdʑikɯ"],  // Edo Japanese still called India by its old Buddhist name 天竺.
     ko_em: ["인도국", "indoɡuk"],
-    ja_oki: ["天竺", "tiɴdʑiku"],  // Tinjiku, the old name for India from Chinese 天竺, as in older Japanese.
+    ja_oki: ["天竺", "tiɴdʑiku"],  // Tinjiku, the old name for India from Chinese 天竺, as in older Japanese. Wiktionary labels Japanese 天竺 archaic; no Okinawan source gives インド yet (review 876).
     jam: ["India", "india"],  // The English name India, as in the Patwa Wikipedia.
     zh_yuan: ["西天", "si tʰiɛn"],  // 西天, 'the Western Heaven', was the Buddhist name for India in Yuan plays.
     cuk: ["India", "india"],

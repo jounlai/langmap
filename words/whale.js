@@ -1081,7 +1081,7 @@ WORDS.whale = {
     tlh: ["SolbIS", "ʂolbɪʂ"],
     pkp: ["tawolā", "tawolaː"],
     wls: ["tafolaʻa", "tafolaʔa"],
-    yrl: ["pirawasú", "piɾawaˈsu"],
+    yrl: ["pirawasú", "piɾawaˈsu"],  // Wiktionary labels pirawasú archaic (Ávila p. 610); no modern form sourced (review 880).
     woe: ["ras", "ɻas"],
     yap: ["raay", "raːj"],
     ani: ["кит", "kit"],

@@ -1451,7 +1451,7 @@ WORDS.drink = {
     ar: ["شرب", "ʃariba"],
     he: ["לשתות", "liʃˈtot"],
     tr: ["içmek", "itʃˈmec"],
-    fa: ["نوشیدن", "nuːʃiːˈdæn"],
+    fa: ["نوشیدن", "nuːʃiːˈdæn"],  // نوشیدن is formal; colloquial Persian uses خوردن for drinking too (آب خوردن) (review 879).
     jpr: ["נושידן", "nuːʃiːdæn"],
     prs: ["نوشیدن", "noːʃiːdan"],
     trm: ["—", "—"],

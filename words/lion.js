@@ -869,7 +869,7 @@ WORDS.lion = {
     be: ["леў", "lʲeu̯"],  // From Latin leo or Greek leon, directly or through a later language.
     bej: ["hadha", "haɖa"],
     bem: ["inkalamo", "inkalamo"],
-    bg: ["лев", "lɛf"],  // From Latin leo or Greek leon, directly or through a later language.
+    bg: ["лъв", "ɫɤf"],  // Wiktionary лъв 'lion'; лев is archaic for the animal and now names the currency (review 877).
     bn: ["সিংহ", "ʃiŋho"],  // From Sanskrit siṃha.
     br: ["leon", "ˈlewn"],  // From Latin leo or Greek leon, directly or through a later language.
     ca: ["lleó", "ʎəˈo"],  // From Latin leo or Greek leon, directly or through a later language.

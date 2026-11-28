@@ -170,7 +170,7 @@ WORDS.elephant = {
     ia: "elephas",
     id: "gaja",
     ig: "plain",
-    ilo: "gaja",
+    ilo: "elephas",
     inh: "pil",
     io: "elephas",
     is: "pil",
@@ -894,7 +894,7 @@ WORDS.elephant = {
     ia: ["elephante", "eleˈfante"],  // From Greek ἐλέφας through Latin elephantus, directly or through a later language.
     id: ["gajah", "ˈɡadʒah"],  // From Sanskrit gaja.
     ig: ["enyi", "éɲí"],  // Compare Yoruba erin.
-    ilo: ["gadia", "ˈɡadja"],  // Borrowed from Malay gajah, from Sanskrit gaja.
+    ilo: ["elepante", "ʔeleˈpante"],  // Wiktionary elepante, from Spanish elefante; gadia is labelled obsolete (review 880).
     inh: ["пилл", "pill"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.
     io: ["elefanto", "eleˈfanto"],  // From Greek ἐλέφας through Latin elephantus, directly or through a later language.
     is: ["fíll", "fitl̥"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.

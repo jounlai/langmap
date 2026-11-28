@@ -163,7 +163,7 @@ WORDS.monkey = {
     kl: "ape",
     km: "plain",
     kmb: "nkima",
-    kn: "qof",
+    kn: "korang",
     ko: "wonsung",
     kpj: "plain",
     ks: "vanara",
@@ -919,7 +919,7 @@ WORDS.monkey = {
     kl: ["aapakaaq", "aapakaaq"],  // From Danish abekat.
     km: ["ស្វា", "sʋaː"],
     kmb: ["hima", "hima"],  // From Proto-Bantu *nkɪ́mà.
-    kn: ["ಕಪಿ", "kapi"],  // Borrowed from Sanskrit kapi.
+    kn: ["ಕೋತಿ", "koːt̪i"],  // Wiktionary ಕಪಿ: ಕೋತಿ is 'the most common option', ಕಪಿ (from Sanskrit kapi) uncommon; Alar ಕೋತಿ 'monkey' (review 878).
     ko: ["원숭이", "wʌnsuŋi"],  // From Sino-Korean 猿猩 "ape" + the animal suffix -이; it displaced native 잔나비.
     kpj: ["ərɔbi", "ərɔbi"],
     ks: ["وانٛدُر", "wãːdur"],  // From Sanskrit vānara, the "forest one".

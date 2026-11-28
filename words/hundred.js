@@ -2101,7 +2101,7 @@ WORDS.hundred = {
     nrf: ["chent", "ʃɑ̃"],
     ixl: ["oʼkʼalal", "oʔkʼalal"],
     oj: ["ingodwaak", "inɡodwaːk"],
-    yrl: ["papasawa", "papaˈsawa"],
+    yrl: ["papasawa", "papaˈsawa"],  // Wiktionary labels papasawa archaic (Ávila); speakers use Portuguese-based numerals, as in this row's 99, but no sourced form for 100 (review 880).
     poh: ["hoʼkʼahl", "hoʔkʼahl"],
     mic: ["gasgʼptnnaqan", "ɡaskəptənːaxan"],
     apw: ["gonenadín", "ɡonenadín"],
@@ -2183,7 +2183,7 @@ WORDS.hundred = {
     piu: ["yantaṯa", "jantaʈa"],
     mpj: ["yantarta", "jantaʈa"],
     ckv: ["Rasibu", "ʁasibu"],
-    bbl: ["ბაჰʼ", "baħ"],
+    bbl: ["ბაჰʼ", "baħ"],  // Wiktionary labels it obsolete (Schiefner 1856); speakers are bilingual in Georgian, but no source gives a modern form (review 879).
     ter: ["póhuti séndu", "ˈpohuti ˈsendu"],
     bew: ["seratus", "səratus"],
     huz: ["гьәᴴсчӏитӏ", "hə̃stʃʼitʼ"],

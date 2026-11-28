@@ -666,7 +666,7 @@ WORDS.skin = {
     dtp: ["kulit", "kulit"],  // ABVD (lexibank abvd).
     dtp_kzj: ["anit", "anit"],  // ACD (lexibank acd, Blust & Trussel).
     dv: ["ހަން", "han"],  // Wiktionary.
-    ee: ["agbalẽ", "aɡbalẽ"],  // Wiktionary.
+    ee: ["agbalẽ", "aɡbalẽ"],  // Wiktionary: today "book, paper"; the skin sense is labelled archaic, syn. ŋuti, agbadze. Kept until a dictionary confirms the everyday word (review 879).
     el: ["δέρμα", "ˈðeɾma"],  // Wiktionary.
     el_grc: ["δέρμα", "dérma"],  // Wiktionary.
     el_koi: ["δέρμα", "ˈderma"],  // Wiktionary.
@@ -1050,7 +1050,7 @@ WORDS.skin = {
     yi: ["הויט", "hɔɪ̯t"],  // Wiktionary; IDS/DiACL.
     yiz: ["lɯ", "lɯ˥˥"],  // Lama Nisoic.
     yo: ["awọ", "awɔ"],  // en.wiktionary awọ (Yoruba).
-    yrl: ["pira", "ˈpiɾa"],  // Wiktionary.
+    yrl: ["pira", "ˈpiɾa"],  // Wiktionary. Wiktionary: pira is now 'body', the skin sense historical (Ávila p. 604); no modern word sourced (review 880).
     yue: ["皮膚", "pʰei˨˩ fuː˥"],  // Wiktionary 皮膚.
     yue_ts: ["皮肤", "pʰei˨˨ fu˧˧"],  // Wiktionary 皮膚 (Taishan).
     za: ["naeng", "naŋ˨˦"],  // Wiktionary.

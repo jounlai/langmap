@@ -1768,7 +1768,7 @@ WORDS.ear = {
     rif: ["ⴰⵎⵥⵥⵓⵖ", "aməzˤːuɣ"],
     tmh: ["ⵜⴰⵎⵥⵥⵓⴽⴽ", "taməzˤːukː"],
     arq: ["ودن", "wedn"],
-    aii: ["ܐܕܢܐ", "ˈʔɪðna"],
+    aii: ["ܢܵܬ݂ܵܐ", "ˈnatʰa"],  // Wiktionary ܢܬܐ 'ear', the inherited everyday word; its doublet ܐܕܢܐ is formal/literary, from Classical Syriac (review 877).
     tru: ["ܐܕܢܐ", "aðno"],
     amw: ["ܐܕܢܐ", "ezna"],
     sd: ["ڪن", "kənʊ"],

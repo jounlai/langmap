@@ -159,7 +159,7 @@ WORDS.uncle = {
     mnc: "split",
     mr: "split",
     mra: "one",
-    mt: "split",
+    mt: "one",
     mui: "unknown",
     nap: "unknown",
     nci: "one",
@@ -174,7 +174,7 @@ WORDS.uncle = {
     pbb: "split",
     pdc: "unknown",
     pjt: "split",
-    pl: "split",
+    pl: "one",
     pms: "one",
     prg: "split",
     pt: "one",
@@ -716,7 +716,7 @@ WORDS.uncle = {
     mnc: ["ᠠᠮᠵᡳ", "ämtɕi"],  // Father's brother; mother's brother is ᡩᡝᡥᡝᠮᠠ.
     mr: ["काका", "kaːkaː"],  // Father's brother; mother's brother is मामा.
     mra: ["taʔ", "taʔ"],
-    mt: ["għamm", "aːmm"],  // Father's brother; mother's brother is ħal.
+    mt: ["ziju", "ˈtsiːju"],  // Wiktionary ziju 'uncle', on both sides; it displaced the native għamm (paternal) and ħal (maternal), both obsolete (review 877).
     mui: ["waq", "waːʔ"],
     nap: ["vuònculo", "ˈvwoŋkələ"],
     nci: ["tlahtli", "ˈtɬaʔtɬi"],
@@ -731,7 +731,7 @@ WORDS.uncle = {
     pbb: ["yũũkwe", "jũːkwe"],  // Father's brother; mother's brother is kahka.
     pdc: ["Onkel", "ˈɔŋkəl"],
     pjt: ["mama", "ˈmama"],  // Father's brother; mother's brother is kamuṟu.
-    pl: ["stryj", "strɨj"],  // Father's brother; mother's brother is wuj.
+    pl: ["wujek", "ˈvujɛk"],  // Wiktionary wujek 'maternal or paternal uncle'; pl.wiktionary stryj: the old stryj/wuj split has faded (review 877).
     pms: ["barba", "ˈbarba"],  // The brother of either parent: Sant'Albino defines it as 'fratello del padre o della madre', and Zalli gives it for both sides.
     prg: ["tēwis", "teːwis"],  // Father's brother (tēvis in KinBank, after Schmalstieg); the mother's brother is awis, glossed 'Oheim' in the Elbing Vocabulary.
     pt: ["tio", "ˈtiu"],
@@ -765,7 +765,7 @@ WORDS.uncle = {
     te: ["పెత్తండ్రి", "pet̪ːaɳɖɾi"],  // Father's brother; mother's brother is మామ.
     tg: ["амак", "aˈmak"],  // Father's brother; mother's brother is тағо.
     tk: ["aga", "ɑːˈʁɑ"],  // Father's brother; mother's brother is daýza.
-    tl: ["mama", "ˈmamaʔ"],
+    tl: ["tito", "ˈtito"],  // Wiktionary tito 'uncle' (syn. tiyo, tiyuhin, amain); mamà 'uncle' is archaic and now means 'mister' (review 880).
     tly: ["amü", "amy"],  // Father's brother; mother's brother is day.
     tpi: ["ankol", "ankol"],
     tr: ["amca", "amˈdʒa"],  // Father's brother; mother's brother is dayı.

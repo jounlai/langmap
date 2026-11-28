@@ -151,7 +151,7 @@ WORDS.window = {
     vi: "door",
     lb: "fenestra",
     et: "eye",
-    tl: "other",
+    tl: "wind",
     ar: "plain",
     he: "hallon",
     fa: "panjara",
@@ -176,7 +176,7 @@ WORDS.window = {
     sv: "fenestra",
     uk: "eye",
     xal: "door",
-    mn: "plain",
+    mn: "chuang",
     koi: "plain",
     kpv: "plain",
     hr: "prozor",
@@ -934,7 +934,7 @@ WORDS.window = {
     vi: ["cửa sổ", "kɨə˧˩˧ so˧˩˧"],  // cửa 'door' and sổ 'to escape, slip away'.
     lb: ["Fënster", "ˈfənstɐ"],
     et: ["aken", "ˈɑken"],
-    tl: ["durungawan", "duɾuˈŋawan"],  // From dungaw 'to look out' + -an (Wiktionary): the place to look out from, like Tausug tandawan.
+    tl: ["bintana", "binˈtanaʔ"],  // Wiktionary bintana; durungawan is labelled literary and archaic (review 880).
     ar: ["نافذة", "naːfiða"],
     he: ["חלון", "χaˈlon"],
     fa: ["پنجره", "pændʒeˈɾe"],
@@ -959,7 +959,7 @@ WORDS.window = {
     sv: ["fönster", "ˈfœnstɛr"],
     uk: ["вікно", "ʋikˈnɔ"],
     xal: ["терз", "tertse"],
-    mn: ["гэгээвч", "ɡeɡeːwtʃʰ"],
+    mn: ["цонх", "tsʰɔŋx"],  // Wiktionary window translations give Mongolian цонх, cognate with mn_cn ᠴᠣᠩᠬᠤ and bxr сонхо; гэгээвч 'light-giver' has no dictionary entry as the everyday word (review 876).
     koi: ["ӧшын", "ɘʃɨn"],
     kpv: ["ӧшинь", "ˈɘʃiɲ"],
     hr: ["prozor", "prǒːzor"],
@@ -1437,7 +1437,7 @@ WORDS.window = {
     kgp: ["kanẽ nor", "kanɛ̃ noɾ"],
     moc: ["nqote", "nqote"],  // The same word as eye.
     plg: ["ʔemeelʔaite", "ʔemeelʔaite"],
-    yrl: ["ukena", "uˈkena"],
+    yrl: ["ukena-mirĩ", "uˈkena miˈɾĩ"],  // 'small door'; Wiktionary ukena (Ávila pp. 786–787): 'window' is archaic, syn. ukena-mirĩ; ukena is now 'door' (review 880).
     agr: ["ventana", "bentana"],
     ake: ["winto", "winto"],
     bi: ["windo", "windo"],  // From English window.

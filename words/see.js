@@ -1012,7 +1012,7 @@ WORDS.see = {
     szl: ["widzieć", "ˈvidʑɛtɕ"],  // Wiktionary.
     ta: ["பார்", "paːɾ"],  // Wiktionary; NorthEuraLex.
     tao: ["macita", "matsita"],  // ACD (lexibank acd, Blust & Trussel).
-    te: ["చూచు", "tʃuːtʃu"],  // Wiktionary; NorthEuraLex.
+    te: ["చూడు", "tʃuːɖu"],  // Wiktionary చూచు usage note: archaic and literary, speakers use చూడు in everyday speech (review 878).
     tet: ["haree", "hareː"],  // en.wiktionary translation table; ABVD (lexibank abvd).
     tg: ["дидан", "diˈdan"],  // Wiktionary.
     th: ["เห็น", "hen˩˩˦"],  // Wiktionary.

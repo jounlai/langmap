@@ -980,7 +980,7 @@ WORDS.spider = {
     cs: ["pavouk", "ˈpavouk"],  // From Proto-Slavic *paǫkъ.
     csb: ["pajk", "pajk"],  // From Proto-Slavic *paǫkъ.
     cv: ["эрешмен", "ereʃmen"],
-    cy: ["cop", "kɔp"],  // From Middle English coppe, from Old English copp, from Proto-West Germanic *kopp "round object".
+    cy: ["copyn", "ˈkɔpɨn"],  // Wiktionary copyn 'spider'; cop is obsolete as an independent word and survives in copyn, pryf cop (review 877).
     da: ["edderkop", "ˈeðˀɐˌkʰʌp"],  // "Poison cup": Germanic *aitrą "poison" + *kuppaz "something round".
     dar: ["хъисхъа", "qisqa"],
     ddo: ["бозогъу", "bozoʁu"],

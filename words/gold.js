@@ -95,7 +95,7 @@ WORDS.gold = {
     ar: "dahab",
     as: "suvarna",
     ast: "aurum",
-    az: "tila",
+    az: "qizil",
     ba: "altun",
     bal: "yellow",
     ban: "plain",
@@ -1021,7 +1021,7 @@ WORDS.gold = {
     ar: ["ذهب", "ðahab"],  // From Semitic ḏahab, Arabic ذَهَب.
     as: ["সোণ", "xʊn"],  // From Sanskrit suvarṇa "of a good colour".
     ast: ["oru", "ˈoɾu"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
-    az: ["tila", "tiˈlɑ"],  // Borrowed from Arabic ṭilāʔ.
+    az: ["qızıl", "ɡɯˈzɯl"],  // Wiktionary qızıl "gold (metal)"; tila (from Arabic ṭilāʔ) is labelled classical (review 879).
     ba: ["алтын", "ɑɫˈtɯ̞n"],  // Turkic *altun / Mongolic *altan.
     bal: ["زر", "zərː"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     ban: ["gora", "ɡorə"],
@@ -1045,7 +1045,7 @@ WORDS.gold = {
     csb: ["złoto", "ˈzwɔtɔ"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     cu: ["злато", "zlato"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     cv: ["ылтӑн", "ɯltən"],  // Turkic *altun / Mongolic *altan.
-    cy: ["awr", "au̯r"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
+    cy: ["aur", "aɨr"],  // Wiktionary aur 'gold', from Latin aureus; the older awr is labelled obsolete and now means 'hour' (review 877).
     da: ["guld", "ɡ̊ul"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     de: ["Gold", "ɡɔlt"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     dsb: ["złoto", "ˈzwɔtɔ"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
@@ -1106,7 +1106,7 @@ WORDS.gold = {
     km: ["មាស", "miəh"],
     kn: ["ಚಿನ್ನ", "tʃinna"],
     ko: ["금", "kɯm"],  // From Chinese 金.
-    koi: ["зарни", "ˈzarɲi"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
+    koi: ["золото", "zoloto"],  // Wiktionary зарни (Komi-Permyak): dated, syn. золото, the Russian loan (review 876).
     kok: ["भांगर", "bʱaːŋəɾ"],  // From Sanskrit bhṛṅgāra.
     kpv: ["зарни", "ˈzarɲi"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     ku: ["zêr", "zeːɾ"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
@@ -1195,7 +1195,7 @@ WORDS.gold = {
     srn: ["gowtu", "ɡowtu"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     stq: ["Gould", "ɣoːu̯ld"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     su: ["emas", "ɯmas"],
-    sv: ["gull", "ɡɵlː"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
+    sv: ["guld", "ɡɵld"],  // Wiktionary guld; gull is archaic or poetic outside compounds and fixed phrases (review 877).
     sw: ["dhahabu", "ðaˈhabu"],  // Borrowed from Arabic ḏahab.
     syc: ["ܕܗܒܐ", "dahəwa"],  // From Semitic ḏahab, Arabic ذَهَب.
     ta: ["தங்கம்", "t̪aŋɡam"],  // Of uncertain origin, probably borrowed from Sanskrit ṭaṅka.

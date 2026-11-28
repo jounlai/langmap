@@ -1005,7 +1005,7 @@ WORDS.germany = {
     ja_kg: ["ドイツ", "doitsɯ"],  // The standard Japanese word, used in Kagoshima as everywhere in Japan.
     ko_hg: ["도이췰란드", "toitɕʰwillandɯ"],  // The North Korean name, from German Deutschland (South Korea says 독일).
     vi_nom: ["德", "ɗɨk˧˥"],  // Đức is the Sino-Vietnamese reading of 德, written with the Chinese character.
-    mak: ["Alamanya", "alaˈmaɲa"],  // Borrowed from Portuguese Alemanha 'Germany'.
+    mak: ["Alamanya", "alaˈmaɲa"],  // Borrowed from Portuguese Alemanha 'Germany'. Wiktionary labels Alamanya historical (manuscripts, Cense 1979); the modern name is not sourced (review 880).
     pau: ["Dois", "ðois"],  // Borrowed from Japanese ドイツ Doitsu, from Dutch Duits; ultimately the German autonym Deutsch.
     cbk: ["Alemania", "aleˈmaɲa"],  // Inherited from Spanish Alemania 'Germany' (headword Alemánia).
     cnp: ["德国", "tɐk˧ kok˧"],  // The standard Chinese name, read in Nanning Pinghua.

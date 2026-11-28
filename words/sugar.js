@@ -329,7 +329,7 @@ WORDS.sugar = {
     clk: "other",
     acn: "other",
     cbk: "assukkar",
-    yrl: "assukkar",
+    yrl: "other",
     gn: "assukkar",
     nhe: "other",
     nch: "other",
@@ -1254,7 +1254,7 @@ WORDS.sugar = {
     clk: ["pu31rɯm55", "pu˧˩rɯm˥˥"],
     acn: ["năm31muai31", "năm˧˩muai˧˩"],
     cbk: ["azucar", "aˈsukaɾ"], // was ["azucar", "aˈsukar"] (vi dialect rules 2026-10-06)
-    yrl: ["asukirí", "asukiˈɾi"],
+    yrl: ["seẽ", "seˈẽ"],  // Wiktionary asukirí (Ávila p. 276): obsolete, syn. seẽ 'sweet' (review 880).
     gn: ["asuka", "asuka"],
     nhe: ["tzopelictli", "tsopeˈliktɬi"],
     nch: ["chanchaka", "tʃanˈtʃaka"],

@@ -86,7 +86,7 @@ WORDS.bread = {
     trn: "plain",
     ayl: "khubz",
     abv: "khubz",
-    afb: "roti",
+    afb: "khubz",
     acw: "khubz",
     slr: "etmek",
     ja: "panis",
@@ -927,7 +927,7 @@ WORDS.bread = {
     trn: ["ʔsomo", "ʔsomo"],
     ayl: ["خبز", "xubz"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
     abv: ["خبز", "xubz"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
-    afb: ["روتي", "ˈroːti"],  // From Urdu روٹی / Hindi रोटी roṭī.
+    afb: ["خبز", "ˈxubiz"],  // Wiktionary خبز (Gulf Arabic ḵubiz); روتي roːti (from Urdu روٹی) is labelled obsolete for bread (review 879).
     acw: ["خبز", "xubuz"],
     slr: ["etmek", "e̥tʰmex"],
     ja: ["パン", "paɴ"],  // From Portuguese pão.

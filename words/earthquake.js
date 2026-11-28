@@ -191,7 +191,7 @@ WORDS.earthquake = {
     te: "earth",
     tg: "zalzala",
     th: "earth",
-    tk: "zalzala",
+    tk: "earth",
     tl: "lindur",
     tly: "earth",
     to: "mafuike",
@@ -853,7 +853,7 @@ WORDS.earthquake = {
     te: ["భూకంపం", "bʱuːkampam"],  // Built on the word for earth or land.
     tg: ["зилзила", "zilzila"],  // From Arabic زلزلة zalzala.
     th: ["แผ่นดินไหว", "pʰɛːn˨˩ din˧ waj˩˩˦"],  // Built on the word for earth or land.
-    tk: ["zenzele", "ðenðeˈle"],  // From Arabic زلزلة zalzala.
+    tk: ["ýer titremesi", "jeɾ titɾemeˈsi"],  // Wiktionary earthquake translations; zenzele (from Arabic زلزلة) is labelled literary, syn. ýer titreme (review 879).
     tl: ["lindol", "linˈdol"],
     tly: ["büməlarzə", "byməlaɾzə"],  // Built on the word for earth or land.
     to: ["mofuike", "mofuike"],

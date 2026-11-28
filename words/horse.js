@@ -1938,7 +1938,7 @@ WORDS.horse = {
     usp: ["kwaʼy", "kwaʔj"],
     kmu: ["hosi", "hosi"],
     pjt: ["nyanytju", "ɲaɲcu"],
-    yrl: ["kawarú", "kawaˈɾu"],
+    yrl: ["kawarú", "kawaˈɾu"],  // Wiktionary labels kawarú archaic (Seixas 1853); no modern form sourced (review 880).
     sjo: ["ᠮᠣᠷᡞᠨ", "morin"],
     ruq: ["cal", "kal"],
     poh: ["kawaay", "kawaːj"],

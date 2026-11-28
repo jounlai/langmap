@@ -1150,7 +1150,7 @@ WORDS.cotton = {
     lzz: ["ბამბაკი", "bambakʼi"],  // From Persian pambak.
     vls: ["katoen", "kaˈtun"],
     pqm: ["kahtonap", "kahtonap"],
-    alt: ["мамук", "maˈmuk"],
+    alt: ["мамук", "maˈmuk"],  // Wiktionary labels мамук archaic (syn. хлопок); the translation tables list кӧбӧҥ first. Kept until a source says which is everyday (review 879).
     am: ["ጥጥ", "tʼɨtʼ"],
     cro: ["bikkaasapíia", "bikːaːsapíːa"],
     kea: ["algudon", "alɡuˈdɔ̃"],

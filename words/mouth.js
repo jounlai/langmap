@@ -496,7 +496,7 @@ WORDS.mouth = {
     ofs: "munth",
     olo: "suwe",
     om: "af",
-    or: "mukha",
+    or: "plain",
     orv: "usta",
     os: "plain",
     osp: "bucca",
@@ -1710,7 +1710,7 @@ WORDS.mouth = {
     ofs: ["mūth", "muːθ"],
     olo: ["suu", "suː"],
     om: ["afaan", "afaːn"],
-    or: ["ମୁଖ", "mukʰɔ"],
+    or: ["ପାଟି", "paːʈi"],  // Wiktionary ପାଟି '(anatomy) mouth', syn. ମୁଖ; Wikibooks Odia body parts lists ପାଟି; ମୁଖ is the Sanskrit tatsama (review 878).
     orv: ["уста", "uˈsta"],
     os: ["дзых", "dzɨx"],
     osp: ["boca", "ˈboka"],

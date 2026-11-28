@@ -258,7 +258,7 @@ WORDS.mirror = {
     tg: "ayna",
     th: "shadow",
     ti: "plain",
-    tl: "shadow",
+    tl: "cermin",
     tn: "plain",
     to: "plain",
     tpy: "plain",
@@ -268,7 +268,7 @@ WORDS.mirror = {
     ty: "look",
     tyv: "plain",
     udm: "plain",
-    ug: "look",
+    ug: "glass",
     uk: "look",
     ur: "ayna",
     urh: "plain",
@@ -937,7 +937,7 @@ WORDS.mirror = {
     gl: ["espello", "esˈpeʎu"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
     gld: ["паня̄чико", "panʲaːtʃikɔ"],
     grt: ["aina", "ajna"],  // From Persian āyina.
-    gu: ["દર્પણ", "ˈdəɾpəɳ"],  // From Sanskrit darpaṇa.
+    gu: ["દર્પણ", "ˈdəɾpəɳ"],  // From Sanskrit darpaṇa. Wiktionary's main lemma for mirror is અરીસો; દર્પણ is the Sanskrit tatsama (review 878).
     ha: ["madubi", "mádúːbíː"],
     haw: ["aniani kilo", "anianikilo"],  // Calque of English looking-glass: aniani "glass" + kilo "to look".
     he: ["מראה", "maʁˈʔe"],  // The instrumental noun of רָאָה "to see".
@@ -996,7 +996,7 @@ WORDS.mirror = {
     mrj: ["тӹгӹр", "tɯɣɯr"],
     mt: ["mera", "ˈmɛra"],  // Inherited from Arabic mirʔāh, from the root of "to see".
     mvf: ["xal", "ɕal"],  // From Tibetan ཤེལ.
-    my: ["ကြေးမုံ", "tɕémòʊɴ"],
+    my: ["ကြေးမုံ", "tɕémòʊɴ"],  // Wiktionary: ကြေးမုံ is also 'burnished brass mirror'; syn. မှန်, the everyday glass mirror (review 878).
     ne: ["ऐना", "ʌina"],  // From Persian āyina.
     new: ["न्ह्याकं", "nʱjakə̃ː"],
     nl: ["spiegel", "ˈspiɣəl"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
@@ -1052,7 +1052,7 @@ WORDS.mirror = {
     tg: ["оина", "ojina"],  // From Persian āyina.
     th: ["กระจกเงา", "kra˨˩tɕok˨˩ŋaw˧"],  // กระจก "glass" + เงา "image, reflection, shadow".
     ti: ["መስትያት", "mɐstɨjat"],
-    tl: ["panganinuhan", "paŋaniˈnuhan"],  // From anino "shadow, reflection" + pang- -han.
+    tl: ["salamin", "salaˈmin"],  // Wiktionary salamin 'mirror'; panganinuhan is labelled archaic (review 880).
     tn: ["seipone", "seipone"],
     to: ["sioʔatasio", "sioʔatasio"],
     tpy: ["di", "di"],
@@ -1062,7 +1062,7 @@ WORDS.mirror = {
     ty: ["hiʻo", "hiʔo"],  // Also the verb 'to see, to look' (Wiktionary hiʻo); the mirror is named as the thing you look into.
     tyv: ["көрүнчүк", "kørynˈtʃyq"],  // Route by resemblance to the neighbouring forms (x); no etymology of its own.
     udm: ["синучкон", "ɕinutɕkon"],
-    ug: ["كۆزگۈ", "køzɡy"],  // Cognate with Turkish gözgü, from göz "eye".
+    ug: ["ئەينەك", "ɛjnɛk"],  // Wiktionary ئەينەك "glass; mirror", from Persian عینک; كۆزگۈ (cognate with Turkish gözgü) is labelled archaic (review 879).
     uk: ["дзеркало", "ˈdzɛrkɐɫɔ"],  // From Proto-Slavic *zьrkadlo, from *zьrěti "to look at".
     ur: ["آئینہ", "aːiːnaː"],  // From Persian āyina.
     urh: ["ughegbe", "uɡheɡbe"],

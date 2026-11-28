@@ -2112,7 +2112,7 @@ WORDS.dog = {
     dng: ["гу", "kou˥˩"],
     hsb: ["pos", "pɔs"],
     csb: ["pies", "pjɛs"],
-    rue: ["пес", "pes"],
+    rue: ["пес", "pes"],  // Wiktionary (after Plíšková 2015) labels пес literary/poetic; kept until a Rusyn dictionary gives the everyday word (review 877).
     fur: ["cjan", "caŋ"],
     ast: ["perru", "ˈperu"],
     ext: ["perru", "ˈperu"],

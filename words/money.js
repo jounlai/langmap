@@ -1047,7 +1047,7 @@ WORDS.money = {
     rom: ["love", "love"],
     ruq: ["pari", "pari"],
     rw: ["amafaranga", "amafaɾaŋɡa"],
-    shn: ["ငိုၼ်း", "ŋɯn˥"],  // Route by resemblance to the neighbouring forms (lo,th); no etymology of its own.
+    shn: ["ငိုၼ်း", "ŋɯn˥"],  // Also means silver; from Proto-Southwestern Tai *ŋɯənᴬ, from Old Chinese 銀 (Wiktionary).
     si: ["මුදල්", "mudal"],
     so: ["lacag", "laʕaɡ"],
     sq: ["para", "ˈpaɾa"],
@@ -1817,7 +1817,7 @@ WORDS.money = {
     zh_xa: ["钱", "tɕʰiã˨˦"],
     ssy: ["maal", "maːl"],
     hak_cn: ["钱", "tsʰien˩˩"],
-    nan: ["錢", "tsĩ˨˦"],
+    nan: ["錢", "tsĩ˨˦"],  // 銀 gîn 'silver' is also used for money, as in 偌濟銀 'how much' (Wiktionary 銀: cash, money).
     nan_ph: ["錢", "tsĩ˨˦"],
     nan_xm: ["钱", "tsĩ˨˦"],
     nan_zz: ["钱", "tsĩ˩˧"],  // The colloquial reading of 錢; 鐳 lûi is also said.

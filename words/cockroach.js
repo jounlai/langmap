@@ -583,7 +583,7 @@ WORDS.cockroach = {
     zh_tw: ["蟑螂", "ʈʂaŋ˥˥ laŋ˧˥"],  // Compound of the insect-radical characters 蟑 + 螂.
     hak_cn: ["黄蚻", "voŋ˩˩ tsʰat˥"],  // 黄 'yellow' + 蚻, in the row's simplified characters.
     vi: ["gián", "zaːn˧˥"],  // Native Vietnamese word.
-    th: ["แมลงสาบ", "ma˦˥lɛːŋ˧saːp˨˩"],  // แมลง 'insect' + สาบ 'cockroach', compound.
+    th: ["แมลงสาบ", "ma˦˥lɛːŋ˧saːp˨˩"],  // แมลง 'insect' + สาบ 'cockroach', compound. Jocular slang ปีเตอร์ 'Peter', from English, perhaps after the 1996 film Joe's Apartment or an earlier pesticide TV advert (Wiktionary ปีเตอร์).
     id: ["kecoak", "kəˈtʃoak"],  // Borrowed from Hokkien 虼蚻 ka-tsua̍h.
     ms: ["lipas", "ˈlipas"],  // Native Malay word.
     hi: ["तिलचट्टा", "tɪltʃəʈːaː"],  // til 'sesame' + chaṭṭā 'licker', compound.
@@ -763,7 +763,7 @@ WORDS.cockroach = {
     mfe: ["kankrela", "kãkʁela"],  // From French cancrelat.
     crs: ["kankrela", "kãkrela"],  // From French cancrelat.
     srn: ["kakalaka", "kakalaka"],  // Borrowed from Dutch kakkerlak.
-    pam: ["ipas", "ˈʔipas"],  // Inherited from Proto-Philippine *ipəs.
+    pam: ["ipas", "ˈʔipas"],  // Inherited from Proto-Malayo-Polynesian *ipəs (Wiktionary). In Guagua kasua is said, borrowed from Hokkien 虼蚻 ka-choa̍h (Wiktionary kasua, chiefly Guagua).
     pag: ["asipuet", "ʔasipwət"],  // Pangasinan word, origin not given in the source.
     mdh: ["kakaba", "kakaba"],  // Maguindanao word, origin not given in the source.
     tcy: ["ಎಕ್ಕಲೆ", "ekːale"],  // Kittel s.v. ಅಕ್ಕಳೆ akkaḷe '... a cockroach (Tu. ಎಕ್ಕಲು, ಎಕ್ಕಲೆ)': Tulu equivalent cited in a Kannada dictionary

@@ -1855,7 +1855,7 @@ WORDS.money = {
     ter: ["tiûketi", "tiˈuːketi"],
     xnr: ["पैसा", "pɛːsaː"],
     mdh: ["kulta", "kulta"],
-    mni: ["ꯁꯦꯜ", "sel"],
+    mni: ["ꯁꯦꯟ", "sen"],  // Sharma, Learners' Manipuri-English Dictionary (DSAL) ꯁꯦꯟ sen /sen/ 'money', variant sel; a homonym sen means 'bell metal; metal'. Was ꯁꯦꯜ sel.
     mzh: ["chinaj tʼoj", "tʃinax tʼox"],
     rtm: ["mone", "mone"],
     tkl: ["tupe", "tupe"],

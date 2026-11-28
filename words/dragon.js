@@ -1208,7 +1208,7 @@ WORDS.dragon = {
     ami: ["kangic", "kaŋits"],
     bho: ["ड्रैगन", "ɖrɛːɡən"],
     chr: ["ᎤᎦᏖᎾ", "uɡatena"],  // the uktena, the great horned serpent of Cherokee myth
-    dtp: ["naga", "naɡa"],
+    dtp: ["naga", "naɡa"],  // The native dragon of folklore is tombuakar (Borneo Post, 2024: elders in Ranau call the dragon "tombuakar"; a native-speaker reader gives the same) — also written toboukar (flyingdusun.com); spellings disagree, so naga stays.
     kbd: ["благъуэ", "blaːʁʷa"],
     lez: ["аждагьан", "aʒdahan"],
     mhr: ["дракон", "draˈkon"],

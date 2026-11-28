@@ -369,7 +369,7 @@ WORDS.cheers = {
     zh_nj: ["干杯", "kã˧˩ pəi˧˩"],  // The same 'dry the cup' toast as Standard Mandarin.
     zh_lz: ["干杯", "kɛ̃˧˩ pei˧˩"],  // Lanzhou also says 干了 'it's drunk dry!'.
     zh_jn: ["干杯", "kã˨˩˧ pei˨˩˧"],  // The same 'dry the cup' toast as Standard Mandarin.
-    yue: ["飲勝", "jɐm˧˥ sɪŋ˧"],  // Yam seng is 'drink [it] dry' with the unlucky word 乾 'dry, used up' swapped for 勝 'win'; 乾杯 and 飲杯 are also said.
+    yue: ["飲勝 / 乾杯", "jɐm˧˥ sɪŋ˧ / kɔn˥ puːi˥"],  // Wiktionary 乾杯 gon1 bui1 and 飲勝 jam2 sing3; a reader says 乾杯 is said too, with 飲勝 after it. Yam seng is 'drink [it] dry' with the unlucky word 乾 'dry, used up' swapped for 勝 'win'; 飲杯 is also said.
     yue_ts: ["饮胜", "ŋim˥˥ sen˧˧"],  // Taishanese shares Cantonese yam seng, 'drink [it] dry' with 乾 'dry' swapped for 勝 'win'; 饮晒佢 'drink it all' is also said.
     yue_zs: ["飲勝", "jɐm˨˩˧ sɪŋ˧˧"],  // As in Cantonese, 'drink [it] dry' with the unlucky 乾 'dry' replaced by 勝 'win'.
     yue_dg: ["饮胜", "jɐm˧˥ ʃəŋ˦˦˧"],  // As in Cantonese, 'drink [it] dry' with the unlucky 乾 'dry' replaced by 勝 'win'; Dongguan can also shout just 胜.
@@ -579,7 +579,7 @@ WORDS.cheers = {
     co: ["a salute", "a saˈlute"],  // Literally 'to health'; salute is also the everyday hello.
     crs: ["bon lasante", "bɔ̃ lasãte"],  // Literally 'good health', from French la santé.
     csb: ["próst", "prost"],  // Borrowed from German prost, from Latin prosit 'may it do (you) good'.
-    dtp: ["aramaiti", "aramaiti"],  // Aramaiti means drinking happily together; it is shouted as the toast at Kaamatan.
+    dtp: ["aramaiti", "aramaiti"],  // Aramaiti means drinking happily together; it is shouted as the toast at Kaamatan. A native-speaker reader also gives tizus / tius; no written source yet.
     gu: ["ચિયર્સ", "ˈtʃijəɾs"],  // Borrowed from English cheers, as in Hindi चियर्स.
     haw: ["ʻōkole maluna", "ʔoːkole maluna"],  // A modern calque of English 'bottoms up', literally 'buttocks up'; older speakers find it crude. Hipahipa 'hurrah' is the cheer for a person.
     hmn: ["zoo siab", "ʐɔ̃˧ ʂia˥"],  // Zoo siab means 'happy, glad' (literally 'good liver').

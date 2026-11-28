@@ -1541,7 +1541,7 @@ WORDS.thanks = {
     alq: ['Migwech', 'mɪɡwetʃ'],
     ckv: ["wanay", "wanaj"],  // Also 'goodbye' (Wiktionary).
     haj: ['—', '—'],
-    dtp_kzj: ['pounsikou', 'pounˈsikou'],
+    dtp_kzj: ['kotohuadan / pounsikou', 'kotohuadan / pounˈsikou'],  // Omniglot, Useful phrases in Coastal Kadazan: 'Thank you — Kotohuadan'; a native-speaker reader gives kotohuadan for Kadazan and pounsikou for Dusun.
     mez: ["wāēwāēnen", "wæːwæːnen"],
     nan_xm: ["多谢", "to˦˦ sia˨˨"],
     nan_zz: ["多谢", "to˦˦ sia˨˨"],
@@ -2241,7 +2241,7 @@ WORDS.thanks = {
     wbm: ["bwanson", "buan son"],
     pll: ["—", "—"],
     ahk: ["gv ya", "ɡɯ˧ja˧"],
-    dtp: ["pounsikou", "pounsikou"],
+    dtp: ["pounsikou", "pounsikou"],  // A native-speaker reader gives pounsikou and kotoluadan for Dusun; kotoluadan has no written source yet.
     hne: ["धनबाद", "dʱənbaːd"],
     mnw: ["သ္တၚ်ဂုန်", "tɛŋ kùn"],
     bru: ["kuhng", "kuhŋ"],

@@ -268,7 +268,7 @@ WORDS.money = {
     es: "coin",
     sw: "coin",
     sv: "coin",
-    tl: "other",
+    tl: "coin",
     tg: "coin",
     ta: "coin",
     tt: "coin",
@@ -1109,7 +1109,7 @@ WORDS.money = {
     ckv: ["kelisiw", "kəlisiw"],
     ami: ["pida", "piða"],
     tao: ["nizpi", "nizpi"],
-    dtp: ["tusin", "tusin"],
+    dtp: ["tusin", "tusin"],  // Wiktionary (Central Dusun) tusin 'money; cash', borrowed from Brunei Malay usin; a native-speaker reader gives usin as well.
     blt: ["ꪹꪉꪷꪙ", "ŋən˥"],
     kl: ["aningaasat", "aniŋaːsat"],
     iu: ["ᑮᓇᐅᔭᖅ", "kiːnaujaq"],
@@ -1192,7 +1192,7 @@ WORDS.money = {
     es: ["dinero", "diˈneɾo"],  // From Latin dēnārius.
     sw: ["pesa", "ˈpesa"],  // Borrowed from Hindi पैसा.
     sv: ["pengar", "ˈpɛŋːar"],  // Route by resemblance to the neighbouring forms (no); no etymology of its own.
-    tl: ["salapi", "salaˈpiʔ"],
+    tl: ["pera / kuwarta", "ˈpeɾa / kuˈwaɾta"],  // Wiktionary pera 'money; cash', from Spanish perra (the perra gorda / perra chica coins); Wiktionary kuwarta 'money; cash' < Spanish cuarta (also spelled kwarta). A reader says these two are the most common; salapi (shown here before) is the formal word.
     tg: ["пул", "pul"],
     ta: ["பணம்", "paɳam"],
     tt: ["акча", "akˈtɕa"],  // Route by resemblance to the neighbouring forms (ky,tyv); no etymology of its own.

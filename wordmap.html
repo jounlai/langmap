@@ -6797,11 +6797,14 @@
             return out;
         }
         // "A / B" with each half in its route colour; anything else in one colour.
+        // The slash belongs to neither route, so it is drawn in neutral grey
+        // (owner 2026-11-29: it used to inherit A's colour). A slash is kept
+        // rather than a middle dot, because "·" and "." mean syllable breaks in IPA.
         function twoRouteHtml(escaped, c1, c2) {
             const k = escaped.indexOf(' / ');
             if (!c2 || k < 0) return null;
             return `<span style="color:${c1}">${escaped.slice(0, k)}</span>`
-                 + ` / <span style="color:${c2}">${escaped.slice(k + 3)}</span>`;
+                 + ` <span style="color:#94a3b8">/</span> <span style="color:${c2}">${escaped.slice(k + 3)}</span>`;
         }
 
         // Build + show the localized colour legend for a route-coloured word.

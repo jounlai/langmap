@@ -209,7 +209,7 @@ WORDS.hot = {
     lic: "plain",
     lis: "plain",
     liv: "kuuma",
-    lld: "plain",
+    lld: "calidus",
     lo: "plain",
     lt: "plain",
     lv: "plain",

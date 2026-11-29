@@ -229,7 +229,7 @@ WORDS.right = {
     gay: "wanan",
     iba: "wanan",
     pam: "wanan",
-    bug: "plain",
+    bug: "taqu",
     mad: "plain",
     mrw: "wanan",
     sm: "taqu",
@@ -1260,7 +1260,7 @@ WORDS.right = {
     de_at: ["rechts", "rɛçts"],
     de_ch: ["rechts", "rɛçts"],
     es_uy: ["derecha", "deˈɾetʃa"],
-    alt: ["оҥ", "oŋ"],  // Inherited from Proto-Turkic *oŋ 'right'; no image is recorded for it, so it counts as a word of its own.
+    alt: ["оҥ", "oŋ"],  // Inherited from Proto-Turkic *oŋ 'right'.
     ota: ["صاغ", "saʁ"],  // Also means 'healthy, alive'.
     mnc: ["ᡳᠴᡳ", "itʃi"],  // No image is recorded for it, so it counts as a word of its own.
     rif: ["ⴰⴼⵓⵙⵉ", "afusi"],  // Inherited from Proto-Berber; it also means the right hand.
@@ -1281,11 +1281,11 @@ WORDS.right = {
     kl: ["talerpik", "talipːik"],  // From Proto-Inuit *ta(u)liqpiɣ 'right side, right arm'; it also means the right arm.
     osp: ["diestro", "ˈdjestɾo"],  // From Latin dextrum 'right, right-hand'.
     shi: ["ⴰⴼⴰⵙⵉ", "afasi"],  // Derived from Proto-Berber *a-fuʔs 'hand'; it also means south. Latin spelling afasi.
-    syc: ["ܝܡܝܢܐ", "jamminɑ"],  // Inherited from Proto-Semitic *yamīn-, like Arabic yamīn; no image is recorded for it, so it counts as a word of its own.
+    syc: ["ܝܡܝܢܐ", "jamminɑ"],  // Inherited from Proto-Semitic *yamīn-, like Arabic yamīn.
     slr: ["sıx", "sɨχ"],  // From Proto-Turkic *sag, 'healthy'; sıx still also means healthy.
     tpi: ["raithan", "raithan"],  // From English right hand.
     chk: ["mwan", "mʷan"],  // The same spelling also means 'man'; no image is recorded for it, so it counts as a word of its own.
-    mg: ["havanana", "havaˈnana"],  // From Proto-Malayo-Polynesian *(ka-)wanan, like Malay kanan; no image is recorded for it, so it counts as a word of its own.
+    mg: ["havanana", "havaˈnana"],  // From Proto-Malayo-Polynesian *(ka-)wanan, like Malay kanan.
     mr: ["उजवे", "udzʋe"],  // From Sanskrit ṛjú, 'straight, right'.
     wa: ["droete", "dʁwɛt"],  // The feminine of droet, 'straight', from Latin dīrēctus.
     ace: ["uneun", "unɨn"],

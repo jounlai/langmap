@@ -96,7 +96,7 @@ WORDS.saturday = {
     tzm: "plain",
     ce: "sabbath",
     ny: "other",
-    cv: "plain",
+    cv: "sabbath",
     crh: "after",
     cs: "sabbath",
     da: "wash",
@@ -141,7 +141,7 @@ WORDS.saturday = {
     lv: "count",
     lzz: "sabbath",
     lez: "plain",
-    ln: "plain",
+    ln: "sabbath",
     lt: "count",
     liv: "other",
     lb: "sabbath",
@@ -158,10 +158,10 @@ WORDS.saturday = {
     nap: "sabbath",
     oc: "sabbath",
     or: "saturn",
-    om: "plain",
+    om: "sabbath",
     os: "sabbath",
     ps: "other",
-    pdc: "plain",
+    pdc: "sabbath",
     pl: "sabbath",
     pt: "sabbath",
     qu: "other",
@@ -798,7 +798,7 @@ WORDS.saturday = {
     tzm: ["ⵙⴰⴷ", "sad"],
     ce: ["шот", "ʃu̯ɔt"],
     ny: ["Loweruka", "loweˈɾuka"],
-    cv: ["шӑматкун", "ʃəmatkun"],  // No opened source supports the route.
+    cv: ["шӑматкун", "ʃəmatkun"],
     crh: ["cumaertesi", "dʒumaertesi"],  // Route by resemblance to the neighbouring forms (tr); no etymology of its own.
     cs: ["sobota", "ˈsobota"],
     da: ["lørdag", "ˈlørda"],  // From a word for 'bath'.
@@ -843,7 +843,7 @@ WORDS.saturday = {
     lv: ["sestdiena", "ˈsɛzddiɛna"],
     lzz: ["საბატონი", "sabatʼoni"],
     lez: ["киш", "kiʃ"],
-    ln: ["sabala", "sabala"],  // No opened source supports the route.
+    ln: ["sabala", "sabala"],
     lt: ["šeštadienis", "ʃʲɛˈʃtaːdʲiɛnʲɪs"],
     liv: ["pūolpǟva", "ˈpuːolˌpæːvɑ"],  // 'Half day.'
     lb: ["Samschdeg", "ˈzɑmʃdeχ"],
@@ -860,10 +860,10 @@ WORDS.saturday = {
     nap: ["sàbbato", "ˈsabːatə"],
     oc: ["dissabte", "diˈsatte"],
     or: ["ଶନିବାର", "sɔnibaɾɔ"],
-    om: ["Sanbata", "sanbata"],  // No opened source supports the route.
+    om: ["Sanbata", "sanbata"],
     os: ["сабат", "sabat"],
     ps: ["خالي", "xɑˈli"],  // Also 'empty, free'.
-    pdc: ["Samschdaag", "ˈsamʃdaːk"],  // No opened source supports the route.
+    pdc: ["Samschdaag", "ˈsamʃdaːk"],
     pl: ["sobota", "sɔˈbɔta"],
     pt: ["sábado", "ˈsabadu"],
     qu: ["kʼuychichaw", "kʼujˈtʃitʃaw"],

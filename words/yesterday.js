@@ -408,7 +408,7 @@ WORDS.yesterday = {
     gmh: "distinct",
     osp: "distinct",
     it_dan: "distinct",
-    aln: "unknown",
+    aln: "distinct",
     gu: "same",
     shi: "distinct",
     bar: "distinct",

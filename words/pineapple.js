@@ -416,7 +416,7 @@ WORDS.pineapple = {
     rar: "pandan",
     tvl: "pine",
     nhx: "matzahtli",
-    agu: "other",
+    agu: "matzahtli",
     pau: "other",
     frr: "nanas",
     kmh: "pine",

@@ -449,7 +449,7 @@ WORDS.tear = {
     kxm: "eyewater",
     lhu: "eye",
     lic: "eyewater",
-    lis: "plain",
+    lis: "eye",
     lo: "eyewater",
     mlm: "eyewater",
     mmd: "eyewater",
@@ -461,7 +461,7 @@ WORDS.tear = {
     wbm: "eyewater",
     bik: "luseq",
     bts: "luseq",
-    cia: "plain",
+    cia: "luseq",
     dtp: "plain",
     gor: "plain",
     ivv: "plain",
@@ -689,7 +689,7 @@ WORDS.tear = {
     pon: "eyewater",
     syl: "eyewater",
     tcs: "tahra",
-    yap: "plain",
+    yap: "luseq",
     acf: "eyewater",
     ar_ma: "dima",
     hot: "eyewater",
@@ -1163,9 +1163,9 @@ WORDS.tear = {
     kum: ["гёзьяш", "ɡøzˈjaʃ"],  // From гёз 'eye' plus яш 'tear', like Turkish gözyaşı.
     khw: ["اشرو", "aʃˈru"],  // Inherited from Sanskrit aśru, 'tear'.
     doi: ["अत्थरूं", "ətːʰərũː"],  // From Sanskrit áśru, 'tear', like Punjabi atthrū.
-    fro: ["lerme", "ˈlɛrmə"],  // From Latin lacrima; no image is recorded for it, so it counts as a word of its own.
+    fro: ["lerme", "ˈlɛrmə"],  // From Latin lacrima.
     goh: ["zahar", "ˈtsahar"],
-    stq: ["Troone", "ˈtroːnə"],  // From Old Frisian trān; no image is recorded for it, so it counts as a word of its own.
+    stq: ["Troone", "ˈtroːnə"],  // From Old Frisian trān.
     sma: ["gïknjele", "ˈkɨkɲɛlɛ"],  // From Proto-Sami këńël; no image is recorded for it.
     uby: ["blaʃʷa", "blaʃʷa"],  // The first part looks like bla 'eye', but the source gives no analysis.
     ksw: ["မဲာ်ထံ", "mɛtʰi"],  // From မဲာ် 'eye' + ထံ 'water'.

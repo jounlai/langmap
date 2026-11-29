@@ -451,7 +451,7 @@ WORDS.week = {
     lic: "stars",
     mlm: "other",
     mmd: "plain",
-    mtq: "other",
+    mtq: "xun",
     pt_mo: "seven",
     ami: "other",
     bik: "seven",
@@ -510,7 +510,7 @@ WORDS.week = {
     ani: "plain",
     ddo: "seven",
     doi: "seven",
-    huz: "plain",
+    huz: "seven",
     kaa: "seven",
     khv: "friday",
     krc: "sunday",
@@ -979,7 +979,7 @@ WORDS.week = {
     ug: ["ھەپتە", "hɛptɛ"],
     uz: ["hafta", "hafta"],
     vi: ["tuần", "twən˨˩"],  // From 旬, a ten-day period.
-    wa: ["samwinne", "samwɛ̃n"],  // No opened source supports the route.
+    wa: ["samwinne", "samwɛ̃n"],
     cy: ["wythnos", "ˈʊɨθnɔs"],  // 'Eight nights.'
     sah: ["нэдиэлэ", "nediele"],
     yi: ["וואך", "vɔχ"],  // Route by resemblance to the neighbouring forms (lb); no etymology of its own.
@@ -994,7 +994,7 @@ WORDS.week = {
     smn: ["okko", "ˈokːo"],
     sms: ["niä´t´tel", "ˈniatʲtɛl"],  // No opened source supports the route.
     sjd: ["не̄дтӭль", "ɲeːdtʲeʎ"],
-    mrj: ["ӓрня", "ˈærnja"],  // No opened source supports the route.
+    mrj: ["ӓрня", "ˈærnja"],
     mhr: ["арня", "arˈɲa"],  // Route by resemblance to the neighbouring forms (udm); no etymology of its own.
     koi: ["неделя", "ɲeɟeʎa"],
     kpv: ["вежон", "ˈveʒon"],  // Clipped from вежалун 'Sunday' (Wiktionary).

@@ -79,7 +79,7 @@ WORDS.monkey = {
   },
   family: {
     prs: "maymun",
-    gv: "plain",
+    gv: "ape",
     acw: "qird",
     af: "ape",
     agx: "maymun",
@@ -428,7 +428,7 @@ WORDS.monkey = {
     ami: "lutung",
     crs: "other",
     rar: "monkey",
-    rue: "plain",
+    rue: "ape",
     lus: "plain",
     pdc: "ape",
     nrf: "simia",

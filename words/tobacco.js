@@ -259,10 +259,10 @@ WORDS.tobacco = {
     pa: "tanbaku",
     xh: "plain",
     niv: "tanbaku",
-    apw: "plain",
+    apw: "smoke",
     bbl: "tanbaku",
     dty: "tabaco",
-    ki: "plain",
+    ki: "tanbaku",
     mch: "plain",
     nch: "pipac",
     nhe: "pipac",
@@ -278,7 +278,7 @@ WORDS.tobacco = {
     zu: "plain",
     tpi: "tabaco",
     chk: "smoke",
-    yo: "other",
+    yo: "tabaco",
     hop: "pipac",
     hch: "pipac",
     sid: "plain",
@@ -435,7 +435,7 @@ WORDS.tobacco = {
     fr_class: "tabaco",
     deg: "plain",
     ekp: "plain",
-    ig: "plain",
+    ig: "tabaco",
     kpe: "plain",
     maw: "tabaco",
     chb: "plain",
@@ -445,9 +445,9 @@ WORDS.tobacco = {
     pmay: "mahy",
     puaz: "pipac",
     cgg: "tabaco",
-    ebu: "plain",
+    ebu: "tanbaku",
     jmc: "plain",
-    kam: "plain",
+    kam: "tanbaku",
     kmb: "plain",
     kr: "tabaco",
     lg: "tabaco",
@@ -651,7 +651,7 @@ WORDS.tobacco = {
     gqu: "plain",
     nuf: "plain",
     yao: "plain",
-    rmy: "plain",
+    rmy: "smoke",
     ho: "plain",
     myx: "plain",
     gum: "plain",
@@ -901,7 +901,7 @@ WORDS.tobacco = {
     pa: ["ਤਮਾਕੂ", "təmaːkuː"],  // Borrowed from Classical Persian تنباکو.
     xh: ["icuba", "iǀuːɓa"],  // No image is recorded for it, so it counts as a word of its own; irhameti is a synonym.
     niv: ["тамх", "tamx"],  // From a Mongolic language, like Mongolian тамхи, which comes from Persian تنباکو.
-    apw: ["nato", "nato"],  // No image is recorded for it, so it counts as a word of its own.
+    apw: ["nato", "nato"],
     bbl: ["თამბაქო", "tambakŏ"],  // Borrowed from Georgian თამბაქო.
     dty: ["तमाख", "təmaːkʰ"],  // From Portuguese tabaco.
     ki: ["mbakĩ", "mbake"],  // No image is recorded for it; it also means snuff and the tobacco plant.

@@ -1338,7 +1338,7 @@ WORDS.yellow = {
     slr: ["sarı", "sɑrɨ"],  // Inherited from Proto-Turkic *siarïg, like Kazakh sarı.
     sat: ["ᱥᱟᱥᱟᱝ", "sasaŋ"],  // The same word as the noun ᱥᱟᱥᱟᱝ, 'turmeric'.
     kum: ["сари", "saˈri"],  // Related to Kazakh and Kyrgyz сары, the Turkic word for yellow.
-    iba: ["kuning", "kuniəŋ"],  // From Proto-Malayic *kuniŋ; no image is recorded for it, so it counts as a word of its own.
+    iba: ["kuning", "kuniəŋ"],  // From Proto-Malayic *kuniŋ.
     gag: ["sarı", "saˈrɯ"],  // The Turkic word for yellow, like Turkish sarı.
     pon: ["oangoahng", "ɔŋɔːŋ"],  // Inherited from Proto-Oceanic *aŋoaŋo, 'to be yellow'.
     meu: ["laboralabora", "laboɾalaboɾa"],  // No image is recorded for it, so it counts as a word of its own.

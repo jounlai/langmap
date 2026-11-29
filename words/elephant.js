@@ -585,7 +585,7 @@ WORDS.elephant = {
     nmf: "mgwi",
     rkt: "hasti",
     twm: "other",
-    xkz: "other",
+    xkz: "glang",
     gmy: "elephas",
     gay: "gaja",
     ksw: "plain",

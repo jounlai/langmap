@@ -260,7 +260,7 @@ WORDS.fart = {
     guz: "plain",
     hay: "plain",
     akl: "qetut",
-    jra: "plain",
+    jra: "qetut",
     rad: "qetut",
     izh: "plain",
     btx: "plain",

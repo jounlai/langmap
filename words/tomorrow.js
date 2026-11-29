@@ -565,7 +565,7 @@ WORDS.tomorrow = {
     mfe: "morning",
     enq: "plain",
     srn: "morning",
-    djk: "plain",
+    djk: "morning",
     hui: "plain",
     rue: "morning",
     wa: "morning",
@@ -788,7 +788,7 @@ WORDS.tomorrow = {
     kek: "plain",
     kea: "morning",
     rcf: "morning",
-    pcd: "plain",
+    pcd: "morning",
     swg: "morning",
     pnt: "morning",
     dar: "plain",
@@ -1063,7 +1063,7 @@ WORDS.tomorrow = {
     juc: "plain",
     oar: "mahar",
     wmt: "plain",
-    jra: "plain",
+    jra: "morning",
     bah: "morning",
     ets: "plain",
     fia: "plain",
@@ -1597,7 +1597,7 @@ WORDS.tomorrow = {
     mfe: ["demin", "demɛ̃"],  // From French demain, itself from Late Latin dē māne 'early in the morning'.
     enq: ["taita", "taita"],  // Taita is 'tomorrow' in the Enga Bible, set against indupa 'today'. No image is recorded for it, so it counts as a word of its own.
     srn: ["tamara", "tamara"],  // From English tomorrow, originally Old English tō morgne 'in the morning', like Krio tumara. Tamara is 'tomorrow' in the Sranan Bible, set against tide 'today'.
-    djk: ["tamaa", "tamaː"],  // Tamaa is 'tomorrow' in the Ndyuka New Testament, set against tide 'today'. No image is recorded for it, so it counts as a word of its own.
+    djk: ["tamaa", "tamaː"],  // Tamaa is 'tomorrow' in the Ndyuka New Testament, set against tide 'today'.
     hui: ["yawi", "jawi"],  // Yawi is 'tomorrow' in the Huli Bible and TransNewGuinea.org. Unrelated to the words for 'morning' and 'night' (TransNewGuinea).
     rue: ["завтра", "ˈzau̯tra"],  // From Proto-Slavic *za utra 'after the morning', like Ukrainian and Russian завтра.
     wa: ["dimwin", "diˈmwɛ̃"],  // Dimwin is the Walloon word for 'tomorrow', the counterpart of French demain. From Latin de mane 'from the morning', like French demain.
@@ -1820,7 +1820,7 @@ WORDS.tomorrow = {
     kek: ["wulaj", "wulaχ"],  // Matthew 6:34 in the Qʼeqchiʼ Bible reads 'li kutan wulaj' (the day of tomorrow), while yesterday is a different word, ewer (John 4:52 'Ewer, jun honal'). No image is recorded for it, so it counts as a word of its own.
     kea: ["manhan", "maˈɲɐ̃"],  // Manhan comes from Portuguese amanhã, itself built on manhã 'morning'; yesterday is a different word, onti.
     rcf: ["demin", "dəmɛ̃"],  // Demin comes from French demain, from Late Latin dē māne 'in the morning'; yesterday is a different word, yèr.
-    pcd: ["dmain", "dmɛ̃"],  // Dmain is the Picard word for tomorrow, as in 'i m’o dit qu’i s’in alot dmain' (he told me he was leaving tomorrow); yesterday is hier. No image is recorded for it, so it counts as a word of its own.
+    pcd: ["dmain", "dmɛ̃"],  // Dmain is the Picard word for tomorrow, as in 'i m’o dit qu’i s’in alot dmain' (he told me he was leaving tomorrow); yesterday is hier.
     swg: ["morga", "ˈmɔrɡa"],  // Swabian morga is 'tomorrow', and Morga is also how Swabians say 'good morning'; in Upper Swabian one word, moora, means both 'the morning' and 'tomorrow'.
     pnt: ["αύριον", "ˈavrion"],  // Pontic αύριον keeps the Ancient Greek form αὔριον, an old locative of the root for 'dawn'; yesterday is οψές and morning πουρνόν.
     dar: ["жягIял", "ʒaˤʕaˤl"],  // ЖягIял is literary Dargwa for tomorrow ('ЖягIял сигъуна аргъ бирая?' — what will the weather be tomorrow?); yesterday is a different word, даг. No image is recorded for it, so it counts as a word of its own.

@@ -143,7 +143,7 @@ WORDS.window = {
     wo: "other",
     yo: "fenestra",
     zu: "fenestra",
-    zza: "other",
+    zza: "taqa",
     zh: "chuang",
     yue: "chuang",
     ja: "eye",
@@ -773,7 +773,7 @@ WORDS.window = {
     ts: "fenestra",
     duu: "plain",
     mlm: "plain",
-    bej: "plain",
+    bej: "taqa",
     ssy: "fenestra",
     cnp: "chuang",
     cpx: "chuang",
@@ -1191,14 +1191,14 @@ WORDS.window = {
     pdc: ["Fenschder", "ˈfɛnʃdər"],  // From Middle High German venster, like German Fenster.
     ckv: ["dengat", "dəŋat"],  // No image is recorded for it, so it counts as a word of its own.
     sn: ["fafitera", "fafitera"],  // Through a Nguni language from Afrikaans venster, which goes back to Latin fenestra.
-    sat: ["ᱠᱷᱤᱲᱠᱤ", "kʰiɽki"],  // The same word as Hindi खिड़की; no image is recorded for it, so it counts as a word of its own.
+    sat: ["ᱠᱷᱤᱲᱠᱤ", "kʰiɽki"],  // The same word as Hindi खिड़की.
     afb: ["دريشة", "dəˈriʃə"],  // Borrowed from Persian دریچه, 'small window', from در 'door' plus a diminutive.
     kfr: ["બારી", "baːriː"],  // From Prakrit bāra, from Sanskrit द्वार, 'door'.
     skr: ["دری", "dəɾiː"],  // The same word as Sindhi دري, from Sanskrit द्वार dvāra 'door', like Kashmiri دٲر. Route by resemblance to the neighbouring forms (sd(دري) ks(دٲر)); no etymology of its own.
     mrw: ["rowasan", "rowasan"],  // No image is recorded for it, so it counts as a word of its own.
     trv: ["bling", "bliŋ"],  // No image is recorded for it, so it counts as a word of its own.
     rgn: ["fnèstra", "ˈfnɛstra"],  // The Romagnol form of Latin fenestra.
-    gez: ["መስኮት", "maskot"],  // No origin is recorded for it, so it counts as a word of its own.
+    gez: ["መስኮት", "maskot"],
     chb: ["bentana", "βentana"],  // Borrowed from Spanish ventana.
     fro: ["fenestre", "feˈnɛstrə"],  // Inherited from Latin fenestra.
     goh: ["fenstar", "ˈfenstar"],  // From Proto-West Germanic fenestr, from Latin fenestra.

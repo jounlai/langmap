@@ -783,6 +783,14 @@ line('language-name coverage', num(s, /violations: (\d+)/));
 s = run('intra_row_dup_check.js --check');
 line('no new intra-row duplicate', num(s, /violations: (\d+)/), num(s, /stale: (\d+)/) ? `${num(s, /stale: (\d+)/)} lock entries stale` : '');
 
+// Owner rule 2026-11-29: a catch-all cell (plain/other/own/unknown) whose form is
+// exactly a member of a named route of the same word belongs in that route —
+// Spanish-loan niebe and Malay-loan salju sat in "a word of its own" on snow, and
+// every review kept finding more. Reviewed chance resemblances are in the lock;
+// only NEW look-alikes fail.
+s = run('route_lookalike_check.js --check');
+line('no new look-alike left in a catch-all route', num(s, /violations: (\d+)/), num(s, /stale: (\d+)/) ? `${num(s, /stale: (\d+)/)} lock entries stale` : '');
+
 // The narrow half of the same question, added 2026-09-24. The lock above
 // froze 310 candidates in one --update, which is how `foot = wheel` survived
 // in ten unrelated rows — Bari, Djambarrpuyngu, Fijian, Wayuu, Huli, Kikuyu,

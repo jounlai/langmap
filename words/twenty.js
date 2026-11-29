@@ -198,7 +198,7 @@ WORDS.twenty = {
     su: "tens",
     sw: "loan",
     sv: "fused",
-    tab: "plain",
+    tab: "base",
     tl: "tens",
     ty: "tens",
     tg: "fused",
@@ -443,8 +443,8 @@ WORDS.twenty = {
     ug: "plain",
     tly: "fused",
     si: "fused",
-    udi: "plain",
-    aqc: "plain",
+    udi: "base",
+    aqc: "base",
     rmf: "fused",
     hif: "fused",
     nrf: "base",
@@ -527,7 +527,7 @@ WORDS.twenty = {
     mak: "tens",
     bm: "plain",
     sux: "plain",
-    aa: "plain",
+    aa: "fused",
     mam: "base",
     hup: "tens",
     lzz: "base",
@@ -646,7 +646,7 @@ WORDS.twenty = {
     hy_grab: "fused",
     kho: "fused",
     pal: "fused",
-    sog: "plain",
+    sog: "fused",
     xag: "base",
     xpr: "fused",
     xto: "fused",
@@ -668,7 +668,7 @@ WORDS.twenty = {
     xct_litpr: "fused",
     ani: "fused",
     ddo: "base",
-    khv: "plain",
+    khv: "base",
     lbe: "plain",
     pnb: "fused",
     sva: "base",
@@ -1433,7 +1433,7 @@ WORDS.twenty = {
     mak: ["ruampulo", "ruamˈpulo"],  // From rua 'two' plus pulo 'ten'.
     bm: ["mugan", "muɡan"],  // No image is recorded for it, so it counts as a word of its own.
     sux: ["𒎙", "niʃ"],  // No image is recorded for it, so it counts as a word of its own.
-    aa: ["labaatanna", "labaːˈtanːa"],  // No image is recorded for it, so it counts as a word of its own.
+    aa: ["labaatanna", "labaːˈtanːa"],
     mam: ["junkʼal", "χunkʼal"],  // jun 'one' plus kʼal, like Yucatec junkʼáal 'one score'.
     hup: ["nahdiminłang", "nahdiminɬaŋ"],  // nahding 'twice' plus minłung 'ten'.
     lzz: ["ეჩი", "etʃi"],  // Inherited from Proto-Georgian-Zan; like Georgian ოცი it is the unit of counting by twenties.

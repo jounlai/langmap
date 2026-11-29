@@ -414,7 +414,7 @@ WORDS.hiccup = {
     fr_class: "imitative",
     osp: "imitative",
     dnj: "plain",
-    qwc: "plain",
+    qwc: "imitative",
     an: "imitative",
     fra_jer: "imitative",
     lij: "plain",

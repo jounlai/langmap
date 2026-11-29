@@ -80,7 +80,7 @@ WORDS.sunday = {
     af: "sun",
     ak: "plain",
     sq: "sun",
-    am: "plain",
+    am: "count",
     ar: "count",
     hy: "lord",
     ast: "lord",
@@ -169,7 +169,7 @@ WORDS.sunday = {
     mr: "sun",
     mfe: "lord",
     nv: "lord",
-    nap: "plain",
+    nap: "lord",
     ne: "sun",
     niu: "holy",
     oc: "lord",
@@ -210,7 +210,7 @@ WORDS.sunday = {
     sv: "sun",
     tab: "market",
     tl: "lord",
-    ty: "plain",
+    ty: "sabbath",
     tg: "count",
     ta: "sun",
     tt: "count",
@@ -351,7 +351,7 @@ WORDS.sunday = {
     kr: "plain",
     dsb: "rest",
     mg: "count",
-    tzo: "plain",
+    tzo: "lord",
     ote: "lord",
     otq: "lord",
     srm: "sun",
@@ -676,7 +676,7 @@ WORDS.sunday = {
     swi: "other",
     ach: "sabbath",
     ar_tn: "count",
-    lua: "plain",
+    lua: "lord",
     lun: "other",
     zne: "plain",
     bej: "count",
@@ -833,7 +833,7 @@ WORDS.sunday = {
     af: ["Sondag", "ˈsɔndaχ"],
     ak: ["Kwasiada", "kwasiada"],
     sq: ["e diel", "ɛˈdjɛl"],  // From diell 'sun'.
-    am: ["እሑድ", "ʔɨhud"],  // No opened source supports the route.
+    am: ["እሑድ", "ʔɨhud"],
     ar: ["يوم الأحد", "jawm alʔaħad"],  // Literally 'the one', the first day.
     hy: ["կիրակի", "kiɾɑˈki"],
     ast: ["domingu", "doˈminɣu"],
@@ -922,7 +922,7 @@ WORDS.sunday = {
     mr: ["रविवार", "ɾəʋiʋaːɾ"],
     mfe: ["dimans", "dimɑ̃s"],
     nv: ["Damį́įgo", "tɑ̀mĩ̂ːkò"],
-    nap: ["dumméneca", "dumˈmenəkə"],  // No opened source supports the route.
+    nap: ["dumméneca", "dumˈmenəkə"],
     ne: ["आइतबार", "aitʌbaːɾ"],
     niu: ["Aho Tapu", "aho tapu"],
     oc: ["dimenge", "diˈmendʒe"],
@@ -963,7 +963,7 @@ WORDS.sunday = {
     sv: ["söndag", "ˈsœndɑːɡ"],
     tab: ["базар", "bazar"],
     tl: ["Linggo", "liŋˈɡo"],  // From Spanish domingo.
-    ty: ["Tapati", "tapati"],  // No opened source supports the route.
+    ty: ["Tapati", "tapati"],
     tg: ["якшанбе", "jakʃanbe"],
     ta: ["ஞாயிறு", "ɲaːjirɯ"],
     tt: ["якшәмбе", "jɑqʃæmbe"],
@@ -1088,7 +1088,7 @@ WORDS.sunday = {
     ykg: ["боскирисиэннэ", "boskiriseːnne"],  // No opened source supports the route.
     ckt: ["чантэн", "tɕanten"],
     bsk: ["adít", "aˈdit"],
-    ady: ["тхьаумаф", "tħaːwəˈmaːf"],  // No opened source supports the route.
+    ady: ["тхьаумаф", "tħaːwəˈmaːf"],
     ddo: ["гьатӏан", "hatʼan"],  // Same word as Avar гьатӏан, tied to 'law, prayer'.
     lbe: ["алхӏат", "alħat"],  // No opened source supports the route.
     dar: ["алхIят", "alħijat"],  // No opened source supports the route.
@@ -1104,7 +1104,7 @@ WORDS.sunday = {
     kr: ["ládə̀", "ládə̀"],  // No opened source supports the route.
     dsb: ["njeźela", "ˈnʲɛʑɛla"],
     mg: ["alahàdy", "alaˈhadi"],  // Route by resemblance to the neighbouring forms (ha); no etymology of its own.
-    tzo: ["rominko", "rominko"],  // No opened source supports the route.
+    tzo: ["rominko", "rominko"],
     ote: ["ndomingo", "ndomiŋɡo"],  // Route by resemblance to the neighbouring forms (ceb,gl,es); no etymology of its own.
     otq: ["ndomingo", "ndomiŋɡo"],  // Route by resemblance to the neighbouring forms (ceb,gl,es); no etymology of its own.
     srm: ["sónde", "sónde"],

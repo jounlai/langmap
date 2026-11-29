@@ -164,7 +164,7 @@ WORDS.thumb = {
     enm: "thuma",
     ang: "thuma",
     cu: "palici",
-    vo: "plain",
+    vo: "thuma",
     kk: "basbarmak",
     az: "basbarmak",
     ckb: "other",

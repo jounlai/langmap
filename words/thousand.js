@@ -113,11 +113,11 @@ WORDS.thousand = {
     vep: "strong",
     et: "strong",
     liv: "strong",
-    sma: "plain",
+    sma: "strong",
     smj: "plain",
     se: "strong",
     smn: "strong",
-    sms: "plain",
+    sms: "strong",
     sjd: "plain",
     mrj: "plain",
     mhr: "plain",
@@ -178,7 +178,7 @@ WORDS.thousand = {
     ta: "sahasra",
     te: "plain",
     ka: "tenhund",
-    ady: "plain",
+    ady: "bing",
     lez: "hazar",
     he: "alf",
     zh: "qian",
@@ -353,7 +353,7 @@ WORDS.thousand = {
     rcf: "mille",
     bjn: "ribu",
     ln: "plain",
-    ivv: "plain",
+    ivv: "ribu",
     rup: "mille",
     xal: "minkan",
     io: "mille",
@@ -487,7 +487,7 @@ WORDS.thousand = {
     sce: "qian",
     yuy: "minkan",
     bca: "qian",
-    bdq: "plain",
+    bdq: "ribu",
     blr: "plain",
     bru: "qian",
     duu: "stong",
@@ -518,7 +518,7 @@ WORDS.thousand = {
     bto: "ribu",
     bts: "ribu",
     bug: "ribu",
-    cia: "plain",
+    cia: "ribu",
     ckv: "plain",
     gor: "ribu",
     ljp: "ribu",
@@ -531,7 +531,7 @@ WORDS.thousand = {
     pwn: "plain",
     pyu: "plain",
     pzh: "plain",
-    sda: "plain",
+    sda: "ribu",
     sdo: "ribu",
     ssf: "other",
     trv: "tenhund",
@@ -735,7 +735,7 @@ WORDS.thousand = {
     quz: "waranqa",
     rap: "strong",
     rar: "mano",
-    shp: "plain",
+    shp: "waranqa",
     ter: "mille",
     tkl: "afe",
     tob: "mille",
@@ -866,7 +866,7 @@ WORDS.thousand = {
     teo: "plain",
     kgp: "mille",
     prk: "plain",
-    kbd: "plain",
+    kbd: "bing",
     bem: "plain",
     gaa: "plain",
     kam: "plain",
@@ -973,7 +973,7 @@ WORDS.thousand = {
     crh: ["miñ", "miŋ"],
     cs: ["tisíc", "ˈtɪsiːts"],
     da: ["tusind", "ˈtuːsənə"],
-    dar: ["азир", "azir"],  // No opened source supports the route.
+    dar: ["азир", "azir"],
     nl: ["duizend", "ˈdœy̯zənt"],
     krl: ["tuhat", "ˈtuhɑt"],
     fi: ["tuhat", "ˈtuhɑt"],  // From Baltic.
@@ -981,12 +981,12 @@ WORDS.thousand = {
     olo: ["tuhat", "ˈtuhat"],
     vep: ["tuha", "tuha"],
     et: ["tuhat", "ˈtuhɑt"],  // From Baltic.
-    liv: ["tū’ontõ", "ˈtuːˀontə"],  // No opened source supports the route.
-    sma: ["tåvsene", "ˈtʰɔβsɛnɛ"],  // No opened source supports the route.
+    liv: ["tū’ontõ", "ˈtuːˀontə"],
+    sma: ["tåvsene", "ˈtʰɔβsɛnɛ"],
     smj: ["tuvsán", "ˈtʊvsan"],  // No opened source supports the route.
     se: ["duhát", "ˈtuhaːh"],
     smn: ["tuhháát", "ˈtuhːæːt"],  // Route by resemblance to the neighbouring forms (krl,fi,fkv); no etymology of its own.
-    sms: ["dohat", "ˈdoxɒt"],  // No opened source supports the route.
+    sms: ["dohat", "ˈdoxɒt"],
     sjd: ["то̄а̄фант", "toːaːfant"],  // No opened source supports the route.
     mrj: ["тӹжем", "tɯʒem"],  // No opened source supports the route.
     mhr: ["тӱжем", "tyʒem"],  // No opened source supports the route.
@@ -1199,7 +1199,7 @@ WORDS.thousand = {
     dng: ["чян", "tɕʰiæ̃˨˦"],  // Cognate with Mandarin 千 qiān.
     oj: ["midaaswaak", "midaːswaːk"],  // Ten hundreds: midaasw- 'ten' with the hundred ending -aakw- of ingodwaak.
     sco: ["thousand", "ˈθuzɪnd"],  // Inherited from Old English þūsend.
-    inh: ["эзар", "ezar"],  // No origin is recorded on the entry, so it counts as a word of its own.
+    inh: ["эзар", "ezar"],
     hil: ["libo", "ˈlibo"],  // Borrowed from Malay ribu, from Proto-Malayo-Polynesian *ʀibu.
     tsg: ["ibu", "ʔiˈbu"],  // Borrowed from Malay ribu, from Proto-Malayo-Polynesian *ʀibu.
     tly: ["həzo", "həzo"],  // Cognate with Persian هزار hezâr.
@@ -1222,7 +1222,7 @@ WORDS.thousand = {
     rcf: ["mil", "mil"],  // From French mille.
     bjn: ["ribu", "ribu"],  // Inherited from Proto-Malayo-Polynesian *ʀibu.
     ln: ["nkoto", "ŋkoto"],  // Borrowed from Bangi nkoto; a different word nkoto means scorpion.
-    ivv: ["livu", "livu"],  // No image is recorded for it, so it counts as a word of its own.
+    ivv: ["livu", "livu"],
     rup: ["njilje", "ˈɲiʎe"],  // From Latin mīlia, the plural of mīlle.
     xal: ["миңһн", "miŋɣn̩"],  // From Proto-Mongolic *miŋgan, like Mongolian мянга.
     io: ["mil", "mil"],  // From Esperanto mil and the Romance words, from Latin mīlle.
@@ -1246,7 +1246,7 @@ WORDS.thousand = {
     otk: ["𐰋𐰃𐰭", "biŋ"],  // Inherited from Proto-Turkic *bïŋ, like Turkish bin.
     txb: ["𑀬𑀮𑁆𑀢𑁆𑀲𑁂", "jaltse"],  // Tocharian B yaltse; compare Tocharian A wälts. No image is recorded for it, so it counts as a word of its own.
     arc: ["אַלְפָא", "ʔalpaː"],
-    arn: ["waranka", "waɾaŋka"],  // No origin is recorded for it, so it counts as a word of its own.
+    arn: ["waranka", "waɾaŋka"],
     bpy: ["হাজার", "hadʒar"],  // The Persian loan hazār, as in Bengali হাজার.
     cop: ["ϣⲟ", "ʃoʔ"],  // From Demotic ḫꜣ, from Egyptian ḫꜣ 'thousand'.
     hne: ["सहस", "səɦəs"],  // Inherited through Prakrit sahassa from Sanskrit sahasra.

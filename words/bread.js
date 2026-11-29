@@ -281,7 +281,7 @@ WORDS.bread = {
     ba: "etmek",
     shn: "other",
     ttj: "mkate",
-    kr: "plain",
+    kr: "braud",
     lmo: "panis",
     pms: "panis",
     dsb: "hlaib",

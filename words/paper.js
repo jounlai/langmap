@@ -775,7 +775,7 @@ WORDS.paper = {
     hay: "charta",
     dyo: "kaghaz",
     ets: "leaf",
-    adi: "unknown",
+    adi: "kaghaz",
     agq: "papyrus",
     mkz: "plain",
     nmn: "papyrus",

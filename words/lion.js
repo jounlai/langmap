@@ -1051,7 +1051,7 @@ WORDS.lion = {
     zu: ["ibhubesi", "ibuˈɓeːsi"],  // Derived from imbube, another word for lion; ingonyama is also used.
     mnw: ["ဇာဒိသိုၚ်", "cɛatiʔsaŋ"],  // No origin is recorded on the entry, so it counts as a word of its own.
     av: ["гъалбацӏ", "ʁalbatsʼ"],  // No origin is recorded for it, so it counts as a word of its own.
-    sn: ["shumba", "ʃumba"],  // No origin is recorded for it, so it counts as a word of its own.
+    sn: ["shumba", "ʃumba"],
     mfe: ["lion", "ljɔ̃"],  // From French lion.
     cy: ["llew", "ɬeːu"],  // From Proto-Brythonic *llew, from Latin leō.
     bm: ["waraba", "waraba"],  // No origin is recorded for it, so it counts as a word of its own.

@@ -148,7 +148,7 @@ WORDS.chili = {
     max: "pepper",
     iba: "pepper",
     kmb: "plain",
-    srm: "plain",
+    srm: "pepper",
     pam: "pepper",
     mak: "pepper",
     tcy: "pepper",

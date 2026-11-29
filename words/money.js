@@ -1058,8 +1058,8 @@ WORDS.money = {
     ja: ["お金", "okane"],  // Also 'gold, metal'.
     ko: ["돈", "ton"],
     ko_jeju: ["돈", "ton"],
-    lo: ["ເງິນ", "ŋɤn˧˥"],  // From Old Chinese 銀 'silver'.
-    th: ["เงิน", "ŋɤn˧"],  // From Old Chinese 銀 'silver'.
+    lo: ["ເງິນ", "ŋɤn˧˥"],  // Also 'silver'; from Proto-Southwestern Tai *ŋɯənᴬ, from Old Chinese 銀 'silver' — cognate with Sino-Vietnamese ngân (as in ngân hàng 銀行 'bank') and Japanese 銀 gin (Wiktionary เงิน).
+    th: ["เงิน", "ŋɤn˧"],  // Also 'silver'; from Proto-Southwestern Tai *ŋɯənᴬ, from Old Chinese 銀 'silver' — cognate with Sino-Vietnamese ngân (as in ngân hàng 銀行 'bank') and Japanese 銀 gin (Wiktionary เงิน).
     km: ["ប្រាក់", "prak"],
     hi: ["पैसा", "pɛːsaː"],
     kk: ["ақша", "ɑqˈʃɑ"],  // Ultimately from Proto-Turkic *āk 'white'.

@@ -1507,6 +1507,9 @@
            2026-11-24). Cap the height and scroll the rows, so the title is
            always visible and the legend never covers more than ~half the map. */
         .tea-legend { display: flex; flex-direction: column; max-height: min(55vh, calc(100dvh - 160px)); }
+        /* display:flex above beats the [hidden] attribute, so a word with no
+           routes (chocolate, sushi) showed the empty padded box (owner 2026-11-29). */
+        .tea-legend[hidden] { display: none; }
         .tea-legend-title { flex: none; }
         .tea-legend-rows {
             min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain;

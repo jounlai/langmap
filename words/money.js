@@ -1088,7 +1088,7 @@ WORDS.money = {
     as: ["পইচা", "pɔisa"],  // Route by resemblance to the neighbouring forms (ne,mr,or); no etymology of its own.
     ace: ["peng", "peŋ"],
     iba: ["duit", "duit"],
-    su: ["duit", "duit"],
+    su: ["duit", "duit"],  // A reader also gives picis (ᮕᮤᮎᮤᮞ᮪); Indonesian/Malay picis is an old small coin, from Persian پشیز 'small' (Wiktionary). No Sundanese dictionary entry found yet.
     tet: ["osan", "osan"],
     mi: ["moni", "moni"],
     nso: ["tšhelete", "tʃʰelete"],
@@ -1469,7 +1469,7 @@ WORDS.money = {
     bru: ["práq", "praʔ"],  // Also the word for silver.
     duu: ["ŋul", "ŋul"],  // The same word as silver.
     ers: ["badʐɛ", "ba˥˥dʐɛ˥˥"],  // No image is recorded for it, so it counts as a word of its own.
-    hmn: ["nyiaj", "ɲia˥˨"],  // Also 'silver', from Chinese 銀.
+    hmn: ["nyiaj", "ɲia˥˨"],  // Wiktionary (White Hmong) nyiaj 'silver; money, cash', from Proto-Hmongic *ɲʷi̯ən 'silver', a loan of Middle Chinese 銀 (Ratliff 2010). A reader also gives txiaj, from Chinese 錢; no written source found yet.
     hni: ["piul", "pʰju˥˥"],
     jiu: ["phu31lo31", "pʰu˧˩lo˧˩"],  // phu31 is the silver word (phɹu31).
     kdt: ["praʔ", "praʔ"],

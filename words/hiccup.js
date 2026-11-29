@@ -70,8 +70,8 @@ WORDS.hiccup = {
     fr: "imitative",
     bn: "imitative",
     ru: "imitative",
-    de: "schluckauf",
-    ja: "sakuri",
+    de: "other",
+    ja: "plain",
     sw: "imitative",
     vi: "imitative",
     tr: "imitative",
@@ -176,7 +176,7 @@ WORDS.hiccup = {
     tg: "imitative",
     ky: "imitative",
     lo: "other",
-    nds: "schluckauf",
+    nds: "other",
     gn: "unknown",
     ee: "unknown",
     umb: "unknown",
@@ -255,19 +255,19 @@ WORDS.hiccup = {
     nci: "plain",
     ar_qur: "imitative",
     syc: "imitative",
-    ja_heian: "sakuri",
+    ja_heian: "plain",
     ko_kp: "imitative",
     vi_c: "imitative",
     vi_s: "imitative",
-    ja_chu: "sakuri",
-    ja_edo: "sakuri",
+    ja_chu: "plain",
+    ja_edo: "plain",
     shn: "unknown",
     pwn: "sedu",
     bnn: "plain",
     pyu: "plain",
     ckv: "plain",
     ssf: "plain",
-    ja_kanbun: "sakuri",
+    ja_kanbun: "plain",
     es_uy: "imitative",
     es_gt: "imitative",
     es_do: "imitative",
@@ -309,8 +309,8 @@ WORDS.hiccup = {
     en_wc: "imitative",
     en_est: "imitative",
     de_at: "plain",
-    de_ch: "schluckauf",
-    de_lu: "schluckauf",
+    de_ch: "other",
+    de_lu: "other",
     fr_be: "imitative",
     fr_ch: "imitative",
     fr_lu: "imitative",
@@ -518,8 +518,6 @@ WORDS.hiccup = {
     sedu: {"color":"#be185d","emoji":"🌴","en":"Proto-Austronesian *sedu (sedu, mitjezu, soduʼ)","ja":"オーストロネシア祖語 *sedu (sedu, mitjezu, soduʼ)","ko":"오스트로네시아 조어 *sedu (sedu, mitjezu, soduʼ)","zh":"原始南岛语 *sedu (sedu, mitjezu, soduʼ)","yue":"原始南島語 *sedu (sedu, mitjezu, soduʼ)","vi":"tiếng Nam Đảo nguyên thủy *sedu (sedu, mitjezu, soduʼ)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *sedu (sedu, mitjezu, soduʼ)","id":"Proto-Austronesia *sedu (sedu, mitjezu, soduʼ)","hi":"आदि-ऑस्ट्रोनेशियाई *sedu (sedu, mitjezu, soduʼ)","de":"uraustronesisch *sedu (sedu, mitjezu, soduʼ)","fr":"le proto-austronésien *sedu (sedu, mitjezu, soduʼ)","it":"il protoaustronesiano *sedu (sedu, mitjezu, soduʼ)","es":"el protoaustronesio *sedu (sedu, mitjezu, soduʼ)","pt":"o proto-austronésio *sedu (sedu, mitjezu, soduʼ)","ru":"праавстронезийское *sedu (sedu, mitjezu, soduʼ)","uk":"праавстронезійське *sedu (sedu, mitjezu, soduʼ)","ar":"الأسترونيزية الأم *sedu (sedu، mitjezu، soduʼ)","he":"הפרוטו-אוסטרונזית *sedu (sedu, mitjezu, soduʼ)","sw":"Kiaustronesia asilia *sedu (sedu, mitjezu, soduʼ)"},
     sinok: {"color":"#0891b2","emoji":"🏝️","en":"Philippine sinók ~ sid-uk (sinok, sid-ok, saiddek)","ja":"フィリピン諸語 sinók ~ sid-uk (sinok, sid-ok, saiddek)","ko":"필리핀 제어 sinók ~ sid-uk (sinok, sid-ok, saiddek)","zh":"菲律宾诸语 sinók ~ sid-uk (sinok, sid-ok, saiddek)","yue":"菲律賓諸語 sinók ~ sid-uk (sinok, sid-ok, saiddek)","vi":"các ngôn ngữ Philippines sinók ~ sid-uk (sinok, sid-ok, saiddek)","th":"ภาษากลุ่มฟิลิปปินส์ sinók ~ sid-uk (sinok, sid-ok, saiddek)","id":"rumpun Filipina sinók ~ sid-uk (sinok, sid-ok, saiddek)","hi":"फ़िलिपीनी भाषाएँ sinók ~ sid-uk (sinok, sid-ok, saiddek)","de":"philippinisch sinók ~ sid-uk (sinok, sid-ok, saiddek)","fr":"le philippin sinók ~ sid-uk (sinok, sid-ok, saiddek)","it":"il filippino sinók ~ sid-uk (sinok, sid-ok, saiddek)","es":"el filipino sinók ~ sid-uk (sinok, sid-ok, saiddek)","pt":"o filipino sinók ~ sid-uk (sinok, sid-ok, saiddek)","ru":"филиппинское sinók ~ sid-uk (sinok, sid-ok, saiddek)","uk":"філіппінське sinók ~ sid-uk (sinok, sid-ok, saiddek)","ar":"الفلبينية sinók ~ sid-uk (sinok، sid-ok، saiddek)","he":"הפיליפינית sinók ~ sid-uk (sinok, sid-ok, saiddek)","sw":"Kifilipino sinók ~ sid-uk (sinok, sid-ok, saiddek)"},
     chuqub: {"color":"#4f46e5","emoji":"🌽","en":"Mayan *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","ja":"マヤ諸語 *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","ko":"마야어족 *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","zh":"玛雅语 *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","yue":"瑪雅語 *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","vi":"các ngôn ngữ Maya *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","th":"ภาษามายา *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","id":"rumpun Maya *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","hi":"माया भाषाएँ *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","de":"mayanisch *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","fr":"le maya *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","it":"il maya *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","es":"el maya *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","pt":"o maia *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","ru":"майяское *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","uk":"майянське *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","ar":"المايوية *chuqʼubʼ ~ *chokʼ (chuqʼubʼ، txuqʼubʼ، txokʼ)","he":"המאיה *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)","sw":"Kimaya *chuqʼubʼ ~ *chokʼ (chuqʼubʼ, txuqʼubʼ, txokʼ)"},
-    sakuri: {"color":"#7c3aed","emoji":"🗾","en":"Old Japanese さくり sakuri (しゃっくり, 噦り, 噦)","ja":"上代日本語 さくり sakuri (しゃっくり, 噦り, 噦)","ko":"상대 일본어 さくり sakuri (しゃっくり, 噦り, 噦)","zh":"上古日语 さくり sakuri (しゃっくり, 噦り, 噦)","yue":"上古日語 さくり sakuri (しゃっくり, 噦り, 噦)","vi":"tiếng Nhật cổ さくり sakuri (しゃっくり, 噦り, 噦)","th":"ภาษาญี่ปุ่นโบราณ さくり sakuri (しゃっくり, 噦り, 噦)","id":"bahasa Jepang Kuno さくり sakuri (しゃっくり, 噦り, 噦)","hi":"प्राचीन जापानी さくり sakuri (しゃっくり, 噦り, 噦)","de":"altjapanisch さくり sakuri (しゃっくり, 噦り, 噦)","fr":"le vieux japonais さくり sakuri (しゃっくり, 噦り, 噦)","it":"il giapponese antico さくり sakuri (しゃっくり, 噦り, 噦)","es":"el japonés antiguo さくり sakuri (しゃっくり, 噦り, 噦)","pt":"o japonês antigo さくり sakuri (しゃっくり, 噦り, 噦)","ru":"древнеяпонское さくり sakuri (しゃっくり, 噦り, 噦)","uk":"давньояпонське さくり sakuri (しゃっくり, 噦り, 噦)","ar":"اليابانية القديمة さくり sakuri (しゃっくり، 噦り، 噦)","he":"היפנית העתיקה さくり sakuri (しゃっくり, 噦り, 噦)","sw":"Kijapani cha kale さくり sakuri (しゃっくり, 噦り, 噦)"},
-    schluckauf: {"color":"#dc2626","emoji":"🥨","en":"German Schluckauf (Schluckauf, Sluckop)","ja":"ドイツ語 Schluckauf (Schluckauf, Sluckop)","ko":"독일어 Schluckauf (Schluckauf, Sluckop)","zh":"德语 Schluckauf (Schluckauf, Sluckop)","yue":"德語 Schluckauf (Schluckauf, Sluckop)","vi":"tiếng Đức Schluckauf (Schluckauf, Sluckop)","th":"ภาษาเยอรมัน Schluckauf (Schluckauf, Sluckop)","id":"bahasa Jerman Schluckauf (Schluckauf, Sluckop)","hi":"जर्मन Schluckauf (Schluckauf, Sluckop)","de":"deutsch Schluckauf (Schluckauf, Sluckop)","fr":"l’allemand Schluckauf (Schluckauf, Sluckop)","it":"il tedesco Schluckauf (Schluckauf, Sluckop)","es":"el alemán Schluckauf (Schluckauf, Sluckop)","pt":"o alemão Schluckauf (Schluckauf, Sluckop)","ru":"немецкое Schluckauf (Schluckauf, Sluckop)","uk":"німецьке Schluckauf (Schluckauf, Sluckop)","ar":"الألمانية Schluckauf (Schluckauf، Sluckop)","he":"הגרמנית Schluckauf (Schluckauf, Sluckop)","sw":"Kijerumani Schluckauf (Schluckauf, Sluckop)"},
     other: {"color":"#16a34a","emoji":"✨","en":"another image","ja":"ほかの見立て","ko":"다른 비유","zh":"其他意象","yue":"其他意象","vi":"hình ảnh khác","th":"ภาพอื่น","id":"citra lain","hi":"कोई और बिंब","de":"ein anderes Bild","fr":"une autre image","it":"un'altra immagine","es":"otra imagen","pt":"outra imagem","ru":"другой образ","uk":"інший образ","ar":"صورة أخرى","he":"דימוי אחר","sw":"taswira nyingine"},
     plain: {"color":"#6b7280","emoji":"😮‍💨","en":"a word of its own","ja":"固有の語","ko":"고유어","zh":"自有的词","yue":"自己嘅詞","vi":"từ riêng","th":"คำเฉพาะของตัวเอง","id":"kata sendiri","hi":"अपना शब्द","de":"ein eigenes Wort","fr":"un mot propre","it":"una parola propria","es":"una palabra propia","pt":"uma palavra própria","ru":"своё слово","uk":"своє слово","ar":"كلمة خاصة","he":"מילה משלה","sw":"neno lake lenyewe"},
     unknown: {"color":"#b45309","emoji":"❓","en":"not yet determined · needs a source","ja":"未判定 · 出典待ち","ko":"미판정 · 출처 필요","zh":"尚未判定 · 待查证","yue":"重未判定 · 等考證","vi":"chưa xác định · cần nguồn","th":"ยังไม่ระบุ · รอแหล่งอ้างอิง","id":"belum ditentukan · perlu sumber","hi":"अनिर्धारित · स्रोत चाहिए","de":"noch offen · Beleg fehlt","fr":"non déterminé · source manquante","it":"non determinato · manca la fonte","es":"sin determinar · falta la fuente","pt":"por determinar · falta a fonte","ru":"не определено · нужен источник","uk":"не визначено · потрібне джерело","ar":"لم يُحدَّد بعد · بحاجة إلى مصدر","he":"טרם נקבע · דרוש מקור","sw":"haijabainishwa · chanzo kinahitajika"},
@@ -534,7 +532,7 @@ WORDS.hiccup = {
     bn: ["হেঁচকি", "hẽtʃki"],  // Inherited through Old Bengali from a Prakrit *hicc-. Route by resemblance to the neighbouring forms (pnb(ہچکی)); no etymology of its own.
     ru: ["икота", "ɪˈkotə"],  // From икать 'to hiccup', built on an onomatopoeic и.
     de: ["Schluckauf", "ˈʃlʊkˌʔaʊ̯f"],  // Schluck(en) 'swallow' + auf 'up'.
-    ja: ["しゃっくり", "ɕakːɯɾi"],  // A geminated form of shakuri, from the verb shakuru 'to hiccup'. Route by resemblance to the neighbouring forms (ja_edo(噦) ja_kanbun(噦)); no etymology of its own.
+    ja: ["しゃっくり", "ɕakːɯɾi"],  // A geminated form of shakuri, from the verb shakuru 'to hiccup'.
     sw: ["kwikwi", "ˈkwikwi"],  // Chechevu and kekevu are synonyms. A reduplicated imitation of the sound.
     vi: ["nấc cụt", "nək˧˥ kut˧˨ʔ"],  // Nấc is cognate with Khmer ត្អើក 'to hiccup', from Proto-Mon-Khmer. Shorto (2006) calls the Mon-Khmer root *cʔə(ə)ʔ onomatopoeic.
     tr: ["hıçkırık", "hɯtʃkɯˈɾɯk"],  // Ultimately onomatopoeic; the same word means 'sob'.
@@ -718,7 +716,7 @@ WORDS.hiccup = {
     nci: ["tziucnoliztli", "tsiuknoˈlistɬi"],  // The noun of tziucnoa 'to hiccup'. No image is recorded for it, so it counts as a word of its own.
     ar_qur: ["فواق", "fuwaːq"],  // From the verb فاق 'to have a hiccup'; Wiktionary (under Najdi Arabic فهاق) takes fuwāq as probably from an onomatopoeic فِق fiq.
     syc: ["ܦܘܩܬܐ", "pwaːqtaː"],  // Pwāqtā, the same root as Arabic فواق fuwāq (Comprehensive Aramaic Lexicon), which Wiktionary takes as probably from an onomatopoeic fiq. Route by resemblance to the neighbouring forms (ar(فواق)).
-    ja_heian: ["噦り", "sakuɾi"],  // さくり, cited from the Wamyō Ruijushō in Daijisen; the older form of しゃくり, from the verb sakuru 'to hiccup'. Route by resemblance to the neighbouring forms (ja_kanbun(噦) ja_chu(噦)); no etymology of its own.
+    ja_heian: ["噦り", "sakuɾi"],  // さくり, cited from the Wamyō Ruijushō in Daijisen; the older form of しゃくり, from the verb sakuru 'to hiccup'.
     ko_kp: ["딸꾹질", "t͈alk͈uk̚t͈ɕil"],  // 딸꾹, the sound of a hiccup, + -질 'act of doing', as in the South.
     vi_c: ["nấc cụt", "nək˧˦ kuk˧˩"],  // The same word as standard Vietnamese; Huế has -k for final -t after u, as in its út. Route by resemblance to the neighbouring forms (vi(nấc cụt)); no etymology of its own.
     vi_s: ["nấc cụt", "nək˧˥ kʊk͡p˨˩"],  // The same word as standard Vietnamese, with the Saigon -ʊk͡p of út in this row's 'little finger'. Route by resemblance to the neighbouring forms (vi(nấc cụt)); no etymology of its own.

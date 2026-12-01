@@ -788,6 +788,12 @@ line('no new intra-row duplicate', num(s, /violations: (\d+)/), num(s, /stale: (
 // Spanish-loan niebe and Malay-loan salju sat in "a word of its own" on snow, and
 // every review kept finding more. Reviewed chance resemblances are in the lock;
 // only NEW look-alikes fail.
+// The top page (index.html, a hub since 2026-12-01) shows counts, words,
+// articles and changelog entries distilled by build_hub_data.js. Adding a word
+// or an article without rebuilding leaves the hub behind the maps.
+s = run('build_hub_data.js --check');
+line('hub data fresh (run tools/build_hub_data.js)', num(s, /stale: (\d+)/));
+
 s = run('route_lookalike_check.js --check');
 line('no new look-alike left in a catch-all route', num(s, /violations: (\d+)/), num(s, /stale: (\d+)/) ? `${num(s, /stale: (\d+)/)} lock entries stale` : '');
 

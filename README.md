@@ -18,7 +18,7 @@ Figures as of November 2026. The pages and the changelog always carry the curren
 
 | Page | What it shows |
 |---|---|
-| [Word Order Map](https://langmaps.com/) (`index.html`) | 100 sentences in 223 languages and dialects, cut into colour-coded segments; curved lines join the same meaning across languages, so SOV, SVO and VSO orders are visible at a glance. Drag to reorder, edit inline, export PNG/SVG. |
+| [Word Order Map](https://langmaps.com/ordermap.html) (`ordermap.html`) | 100 sentences in 223 languages and dialects, cut into colour-coded segments; curved lines join the same meaning across languages, so SOV, SVO and VSO orders are visible at a glance. Drag to reorder, edit inline, export PNG/SVG. |
 | [Word Map](https://langmaps.com/wordmap.html) (`wordmap.html`) | 167 everyday words (water, mother, hello, coffee, dragon…) in 1,197 languages, about 100 of them historical, each with IPA or a broad transcription. Cells are coloured by where the word came from (its route), with a compare panel, a 2D map / 3D globe and filters by family, script, word order, tone and morphology. |
 | [Han Map](https://langmaps.com/hanmap.html) (`hanmap.html`) | 134 Han characters read in 110 Sinitic varieties, Japanese, Korean and Vietnamese layers, and historical stages (Old and Middle Chinese, Middle Korean, Chữ Nôm, Tangut, Khitan, Phags-pa…). |
 | [Name Map](https://langmaps.com/namemap.html) (`namemap.html`) | 62 given names (John, Mary, Muhammad, Alexander…) as written and pronounced country by country, with origins, meanings, family trees and notable bearers. |
@@ -61,7 +61,8 @@ For the server-rendered pages, use `php -S localhost:8080 router.php`.
 ## Repository layout (main pieces)
 
 ```
-index.html, app.js, data.js          Word Order Map (sentences × languages)
+index.html, hub.js, hub_data.js      Top page (hub): map cards, word of the day, search, reads
+ordermap.html, app.js, data.js       Word Order Map (sentences × languages)
 wordmap.html                         Word Map page
   words/<word>.js                    one file per word: cells (form, IPA), routes, notes
   wordmap_meta.js                    language metadata — SOURCE OF TRUTH; lite/desc/i18n slices are generated
@@ -148,7 +149,7 @@ MIT
 
 | ページ | 内容 |
 |---|---|
-| [語順マップ](https://langmaps.com/)（`index.html`） | 223の言語・方言で100の文を、色分けした意味のまとまりに区切って並べる。同じ意味の部分を曲線で結ぶので、SOV・SVO・VSOの違いが一目で分かる。ドラッグで並べ替え、その場で編集、PNG/SVGで書き出しができる。 |
+| [語順マップ](https://langmaps.com/ordermap.html)（`ordermap.html`） | 223の言語・方言で100の文を、色分けした意味のまとまりに区切って並べる。同じ意味の部分を曲線で結ぶので、SOV・SVO・VSOの違いが一目で分かる。ドラッグで並べ替え、その場で編集、PNG/SVGで書き出しができる。 |
 | [単語マップ](https://langmaps.com/wordmap.html)（`wordmap.html`） | 1,197言語（うち約100は歴史言語）で167の身近な語（水、母、こんにちは、コーヒー、竜…）を、IPAまたは簡易表記つきで表示する。語の由来（系統）ごとに色分けし、比較パネル、2D地図／3D地球儀、語族・文字・語順・声調・形態論のフィルタがある。 |
 | [漢字マップ](https://langmaps.com/hanmap.html)（`hanmap.html`） | 134の漢字を110の変種で読む。中国語諸方言、日本語・韓国語・ベトナム語の読み、歴史的段階（上古・中古漢語、中世韓国語、字喃、西夏文字、契丹文字、パスパ文字…）を含む。 |
 | [名前マップ](https://langmaps.com/namemap.html)（`namemap.html`） | 62の名前（John、Mary、Muhammad、Alexander…）の国ごとの綴りと発音。由来、意味、系統図、有名人もつけている。 |

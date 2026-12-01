@@ -574,7 +574,7 @@ This script checks:
 5. If RTL, add to `RTL_LANGS` set in `app.js`
 6. Add to `REQUIRED_LANGS` in `validate_data.py`
 7. Run `validate_data.py` to verify
-8. Update cache buster version in `index.html` (`?v=N`)
+8. Update cache buster version in `ordermap.html` (`?v=N`)
 
 ## Adding a New Sentence / 新しい文章の追加
 
@@ -583,7 +583,7 @@ This script checks:
 3. Define semantic segments (A, B, C, ...)
 4. Translate and align all languages (see `REQUIRED_LANGS` in `validate_data.py`)
 5. Run `validate_data.py` to verify
-6. Update cache buster version in `index.html` (`?v=N`)
+6. Update cache buster version in `ordermap.html` (`?v=N`)
 
 ---
 
@@ -688,7 +688,7 @@ wordmap_meta.js — LANG_DATA[code].meta = { family, speakers, countries, offici
                   description must be { en, ja, ko, zh, ... } object (≥6 langs)
 ```
 
-`LANG_NAMES` (translated language names per UI lang) lives in `lang_names.js` (separated from app.js per wordmap-check.md §12) and is loaded by both `index.html` and `wordmap.html` via a normal `<script>` tag.
+`LANG_NAMES` (translated language names per UI lang) lives in `lang_names.js` (separated from app.js per wordmap-check.md §12) and is loaded by both `ordermap.html` and `wordmap.html` via a normal `<script>` tag.
 
 ### B. Adding a new language
 
@@ -1429,7 +1429,7 @@ flags mismatches. Two enforcement modes:
 #### Pages outside `WM_ASSET_VERSION`
 
 Everything above is scoped to `wordmap.html`. `hanmap.html`, `namemap.html`,
-`tree.html` and `index.html` write their `?v=` numbers as plain literals in the
+`tree.html` and `ordermap.html` write their `?v=` numbers as plain literals in the
 `<script>`/`<link>` tags, so none of it applied to them: `hanmap_data.js` and
 `namemap_*.js` had to be bumped by hand, and both were forgotten (NameMap
 review 01 and review 432, 2026-08-06).
@@ -1577,7 +1577,7 @@ The validator (#12b' / #12b") requires:
 
 ### L. LANG_NAMES is now in `lang_names.js`
 
-Previously embedded in `app.js` and extracted by `wordmap.html` via `fetch + regex + new Function` (per `wordmap-check.md §12`). Now in a standalone file `lang_names.js`, loaded by both `index.html` and `wordmap.html` via a normal `<script>` tag.
+Previously embedded in `app.js` and extracted by `wordmap.html` via `fetch + regex + new Function` (per `wordmap-check.md §12`). Now in a standalone file `lang_names.js`, loaded by both `ordermap.html` and `wordmap.html` via a normal `<script>` tag.
 
 When adding a new language: append the new code to the appropriate per-UI-lang dict in `lang_names.js` for all 21 UI langs. The dedup-aware Python helpers in `/tmp/add_*_lang_names*.py` handle this.
 

@@ -15,6 +15,14 @@
     "version": 78,
     "hash": "f2e421a02d82c176"
   },
+  "hub.js": {
+    "version": 2,
+    "hash": "d184ab1d60ea8d29"
+  },
+  "hub_data.js": {
+    "version": 2,
+    "hash": "961d2803a5ab188f"
+  },
   "ipa_synth/engine.js": {
     "version": 56,
     "hash": "063b6e80b08e9a61"
@@ -92,8 +100,8 @@
     "hash": "1c5690574698ae70"
   },
   "nav-short.js": {
-    "version": 60,
-    "hash": "b5ac45addc915bca"
+    "version": 61,
+    "hash": "2dac7759e886f96d"
   },
   "poster_geo.js": {
     "version": 12,
@@ -108,8 +116,8 @@
     "hash": "687382022957af9c"
   },
   "progress_data.js": {
-    "version": 865,
-    "hash": "59c9dc3beb68f834"
+    "version": 866,
+    "hash": "9f498a2a3c2af9d4"
   },
   "pwa.js": {
     "version": 4,

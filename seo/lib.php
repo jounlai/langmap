@@ -5559,7 +5559,7 @@ function seo_foot(string $ui = 'en'): void
     <a href="/hanmap.html<?= $uq ?>">Han Map</a> &middot;
     <a href="/namemap.html<?= $uq ?>">Name Map</a> &middot;
     <a href="/timemap.html<?= $uq ?>">Time Map</a> &middot;
-    <a href="/index.html<?= $uq ?>">Word Order</a> &middot;
+    <a href="/ordermap.html<?= $uq ?>">Word Order</a> &middot;
     <a href="/tree.html<?= $uq ?>">Tree</a></span></p>
   <p><?= e(seo_t($ui, 'foot')) ?></p>
   <p class="seo-foot-credit"><?= e(seo_t($ui, 'made_by')) ?>

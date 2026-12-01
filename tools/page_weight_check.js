@@ -38,7 +38,7 @@ const ROOT = path.resolve(__dirname, '..');
 const LOCK = path.join(__dirname, 'page_weight.lock.json');
 const CHECK = process.argv.includes('--check');
 const UPDATE = process.argv.includes('--update');
-const PAGES = ['index.html', 'wordmap.html', 'hanmap.html', 'namemap.html', 'tree.html'];
+const PAGES = ['index.html', 'ordermap.html', 'wordmap.html', 'hanmap.html', 'namemap.html', 'tree.html'];
 const TOLERANCE = 1.05;   // 5% headroom for ordinary edits
 
 const gz = (buf) => zlib.gzipSync(buf, { level: 9 }).length;

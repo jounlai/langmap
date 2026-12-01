@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
-const MAPS = ['index.html', 'wordmap.html', 'hanmap.html', 'namemap.html', 'timemap.html'];
+const MAPS = ['index.html', 'ordermap.html', 'wordmap.html', 'hanmap.html', 'namemap.html', 'timemap.html'];
 
 const DECISIONS = [
     {
@@ -28,7 +28,7 @@ const DECISIONS = [
         check: () => {
             const bad = /btn\.textContent = 'LangMap \| © Jounlai Cho'/.test(read('nav-short.js')) ? [] : ['nav-short.js'];
             // Shipped in the HTML so a reload shows no old credit first (owner 2026-10-19).
-            for (const f of ['wordmap.html', 'hanmap.html', 'namemap.html', 'timemap.html', 'tree.html', 'index.html']) {
+            for (const f of ['wordmap.html', 'hanmap.html', 'namemap.html', 'timemap.html', 'tree.html', 'ordermap.html', 'index.html']) {
                 const h = read(f);
                 if (!/class="lm-credit-btn"[^>]*><svg class="lm-credit-ico"[^]*?<\/svg>(?:<span class="lm-credit-txt">)?LangMap \| © Jounlai Cho</.test(h) || /class="credit-by"/.test(h)) bad.push(f);
             }

@@ -532,7 +532,7 @@ if (familyOutsideAllow) W(`${familyOutsideAllow} languages have meta.family with
 
 // ---- 12. Doc-vs-data lang count (Audit Task 107) ----------------------
 // Only check counts that are plausibly Word-Map related (within 100 of actual)
-// to avoid false positives from index.html / Word Order Map mentions.
+// to avoid false positives from ordermap.html / Word Order Map mentions.
 const N = codes.length;
 // The public copy writes the count with a thousands separator ("1,165
 // Languages"), and \d{3,4} matched only the "165", so a CORRECT page still

@@ -47,12 +47,12 @@ const isKorHist = cp =>
 const PAGES = {
     'wordmap.html': ['wordmap_data.js', 'words'],
     'hanmap.html':  ['hanmap_data.js', 'data.js'],
-    'index.html':   ['data.js'],
+    'ordermap.html': ['data.js'],
     'tree.html':    ['data.js'],
     'namemap.html': ['data.js'],
 };
 /* Pages without their own <style> get their chain from styles.css. */
-const SHARED_CSS = new Set(['index.html', 'tree.html', 'namemap.html']);
+const SHARED_CSS = new Set(['ordermap.html', 'tree.html', 'namemap.html']);
 
 function cpsIn(file) {
     const set = new Set();

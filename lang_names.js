@@ -1,7 +1,7 @@
 /**
  * lang_names.js — translated language names per UI language.
  *
- * Loaded by both index.html (Word Order Map) and wordmap.html (Word Map).
+ * Loaded by both ordermap.html (Word Order Map) and wordmap.html (Word Map).
  * Was previously embedded in app.js and extracted at runtime by wordmap.html
  * via fetch + regex + new Function (per wordmap-check.md §12).
  */

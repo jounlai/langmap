@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Shared links carry the view in the query (?w=…&cmp=…) because crawlers and
+    // social sites drop the fragment; everything on the page reads the hash.
+    // Move the query into the hash before anything reads it, so a shared
+    // comparison/filter survives and a stale query cannot override later
+    // changes on reload (r24). Tracking parameters are dropped.
+    (function () { try {
+        if (!location.search) return;
+        var q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
+        q.forEach(function (v, k) { if (!/^(utm_|fbclid$|gclid$|mc_)/.test(k) && !h.has(k)) h.set(k, v); });
+        var s = h.toString();
+        history.replaceState(history.state, '', location.pathname + (s ? '#' + s : ''));
+    } catch (e) {} })();
+    </script>
+    <meta charset="UTF-8">
+    <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LangMap — Multilingual Word Order Map: 223 Languages (SOV/SVO/VSO)</title>
+    <meta name="description" id="metaDesc" content="Compare word order (SOV / SVO / VSO / VOS / OVS / OSV) across 223 languages, dialects, and historical stages — side-by-side sentence alignment with color-coded syntactic roles. Includes Indo-European, Sino-Tibetan, Afro-Asiatic, Austronesian, Niger-Congo, Dravidian, Uralic, Turkic, and more.">
+    <meta name="keywords" content="word order, SOV, SVO, VSO, language typology, linguistic typology, syntax, multilingual, language comparison, language tree, dialect, historical linguistics, indo-european, sino-tibetan, afro-asiatic, austronesian">
+    <meta name="author" content="Jounlai Cho, Heuron Inc.">
+    <meta property="og:title" id="ogTitle" content="LangMap — Multilingual Word Order Map: 223 Languages">
+    <meta property="og:description" id="ogDesc" content="Compare word order (SOV / SVO / VSO / etc.) across 223 languages, dialects, and historical stages — side-by-side sentence alignment with color-coded syntactic roles.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://langmaps.com/ordermap.html">
+    <meta property="og:image" content="https://langmaps.com/ogp-index.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="LangMap word order map comparing SOV, SVO, VSO, and other patterns across 223 languages">
+    <meta property="og:site_name" content="LangMap">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" id="twTitle" content="LangMap — Multilingual Word Order Map: 223 Languages">
+    <meta name="twitter:description" id="twDesc" content="Compare word order (SOV / SVO / VSO / etc.) across 223 languages, dialects, and historical stages — side-by-side sentence alignment with color-coded syntactic roles.">
+    <meta name="twitter:image" content="https://langmaps.com/ogp-index.png">
+    <meta name="twitter:creator" content="@jounlai">
+    <link rel="canonical" href="https://langmaps.com/ordermap.html">
+    <link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png">
+    <link rel="apple-touch-icon" href="/icon-180.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#2e6fb8">
+    <!-- JSON-LD structured data: WebSite + Organization. Helps Google
+         understand the site identity and surface site-search link, plus
+         credits the publisher. -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://langmaps.com/#website",
+                "url": "https://langmaps.com/",
+                "name": "LangMap",
+                "description": "Interactive comparison of word order, vocabulary, and family classification across 1,197 languages.",
+                "inLanguage": ["en", "ja", "ko", "zh", "yue", "vi", "th", "id", "hi", "de", "fr", "it", "es", "pt", "ru", "uk", "ar", "he", "sw"],
+                "publisher": {"@id": "https://langmaps.com/#org"}
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://langmaps.com/#org",
+                "name": "LangMap",
+                "url": "https://langmaps.com/",
+                "logo": "https://langmaps.com/icon-512.png",
+                "parentOrganization": {"@type": "Organization", "name": "Heuron Inc.", "url": "https://heuron.com"},
+                "founder": {"@type": "Person", "name": "Jounlai Cho", "sameAs": ["https://x.com/jounlai", "https://github.com/jounlai"]}
+            }
+        ]
+    }
+    </script>
+    <link rel="stylesheet" href="styles.css?v=174">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Gentium Plus / Charis SIL carry the Egyptological alef ꜣ (U+A723) and
+         ayin ꜥ (U+A725) used in the Egyptian and Sumerian transliteration
+         lines. Without them iOS renders those two letters as tofu, so
+         "sbꜣ" reads as "sb□". -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Cuneiform&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+Tibetan:wght@400;700&family=Gentium+Plus&family=Charis+SIL&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Cuneiform&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+Tibetan:wght@400;700&family=Gentium+Plus&family=Charis+SIL&display=swap"></noscript>
+    <meta name="google-site-verification" content="bv4ffQGbDc_Grf1Ioc8NCotrXWc2mY34wEmL-5yHJyM" />
+    <script>
+        // Production-only GA firing: hostname-gated so dev/local/staging
+        // traffic doesn't pollute the analytics property. Branches (develop
+        // and main) stay identical — no per-branch divergence to maintain.
+        if (['langmaps.com', 'www.langmaps.com', 'langmap.heuron.com']
+            .includes(location.hostname)) {   // both hosts while the old one still 301s
+            const s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JZ7JJBCCHG';
+            // The 180 KB tag ran ~3 s of main-thread work during page load
+            // (Lighthouse TBT, 2026-10-16). Events queue in dataLayer below, so
+            // load it on the first interaction or 4 s after load, whichever first.
+            var _gaGo = function () {
+                if (_gaGo.done) return; _gaGo.done = true;
+                document.head.appendChild(s);
+            };
+            ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
+                window.addEventListener(ev, _gaGo, { once: true, passive: true });
+            });
+            if (document.readyState === 'complete') setTimeout(_gaGo, 4000);
+            else window.addEventListener('load', function () { setTimeout(_gaGo, 4000); });
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-JZ7JJBCCHG');
+        }
+    </script>
+    <script src="nav-short.js?v=61"></script>
+</head>
+<body>
+    <header class="site-header-bar">
+        <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">LangMap</h1>
+        <a href="#" onclick="resetToDefaults(); return false;" class="logo"><span id="uiTitle">LangMap</span><span class="logo-badge logo-badge-order" aria-label="Word Order" title="Word Order"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="15" y2="12"/><line x1="3" y1="18" x2="18" y2="18"/></svg></span></a>
+        <input type="checkbox" id="hdr-menu-toggle" class="hdr-menu-toggle" aria-label="Menu toggle" tabindex="-1" aria-hidden="true">
+        <button type="button" class="hamburger-btn" data-toggle="hdr-menu-toggle" aria-expanded="false" aria-label="Menu" aria-controls="header-collapse"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>
+        <div class="header-collapse" id="header-collapse">
+            <nav class="header-nav">
+                <span class="header-nav-current" id="navWordOrder"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:2px" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="15" y2="12"/><line x1="3" y1="18" x2="18" y2="18"/></svg>語順マップ</span>
+                <span class="nav-sep">/</span>
+                <a href="wordmap.html" class="header-nav-link" id="navToWordMap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:2px" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>単語マップ</a>
+                <span class="nav-sep">/</span>
+                <a href="hanmap.html" class="header-nav-link" id="navToHanMap"><span style="display:inline-block;font-family:&apos;Noto Serif JP&apos;,&apos;Noto Serif SC&apos;,&apos;Noto Serif TC&apos;,&apos;Noto Serif KR&apos;,serif;font-weight:700;vertical-align:-1px;margin-right:3px;font-size:13px">字</span>HanMap</a>
+                <span class="nav-sep">/</span>
+                <a href="namemap.html" class="header-nav-link" id="nav-name"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:3px" aria-hidden="true"><path d="M4 21v-7a4 4 0 0 1 4-4h1"/><circle cx="9" cy="6" r="3"/><path d="M14 21v-5a3 3 0 0 1 3-3a3 3 0 0 1 3 3v5"/></svg>Name Map</a>
+                <span class="nav-sep">/</span>
+                <a href="timemap.html" class="header-nav-link" id="nav-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:3px" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Time Map</a>
+            </nav>
+            <select id="header-ui-lang" class="header-ui-lang" aria-label="UI language"></select>
+            <a class="header-url" href="https://langmaps.com">langmaps.com</a>
+        </div>
+    </header>
+    <!-- Backdrop lives OUTSIDE the header bar so backdrop-filter on the
+         header doesn't trap it inside the header's stacking context. -->
+    <div class="header-backdrop" id="header-backdrop" aria-hidden="true"></div>
+    <!-- UI polish: close hamburger drawer on outside-click / Esc; also
+         keeps aria-expanded synced to the toggle state for screen readers. -->
+    <script>
+    (function () {
+        const cb = document.getElementById('hdr-menu-toggle');
+        const btn = document.querySelector('[data-toggle="hdr-menu-toggle"]');
+        function syncAria() {
+            if (cb && btn) btn.setAttribute('aria-expanded', cb.checked ? 'true' : 'false');
+        }
+        syncAria();
+        if (cb) cb.addEventListener('change', syncAria);
+        document.addEventListener('click', (e) => {
+            if (!cb || !cb.checked) return;
+            if (e.target && e.target.closest && e.target.closest('[aria-modal="true"], .wm-overlay')) return;   // a dialog on top (share sheet, its backdrop) is not 'outside'
+            const drawer = document.getElementById('header-collapse');
+            if (drawer && drawer.contains(e.target)) return;
+            // Don't close on the toggle button OR on the checkbox itself —
+            // when the user clicks the label, the browser also dispatches
+            // a synthetic click on the linked checkbox; intercepting THAT
+            // click would re-uncheck the checkbox we just toggled open.
+            if (e.target.closest('.hamburger-btn')) return;
+            if (e.target === cb) return;
+            cb.checked = false;
+            cb.dispatchEvent(new Event('change'));
+        }, true);
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape') return;
+            if (cb && cb.checked) {
+                cb.checked = false;
+                cb.dispatchEvent(new Event('change'));
+            }
+        });
+    })();
+    </script>
+    <div class="container">
+    <main>
+
+        <div class="controls">
+            <div class="control-row sentence-row">
+                <label id="lblSentence" for="sampleSelect" class="sentence-label">Select sentence</label>
+                <div class="sentence-nav">
+                    <button class="nav-icon" onclick="prevSentence()" title="Previous" aria-label="Previous"><span aria-hidden="true">‹</span></button>
+                    <select id="sampleSelect"></select>
+                    <button class="nav-icon" onclick="nextSentence()" title="Next" aria-label="Next"><span aria-hidden="true">›</span></button>
+                    <button class="nav-icon nav-random" id="btnRandom" onclick="randomSentence()" title="Random"><span class="random-icon" aria-hidden="true">🎲</span><span class="random-text" id="lblRandom">Random</span></button>
+                </div>
+            </div>
+
+            <div class="control-row lang-row-ctrl">
+                <button class="btn-lang-select" id="btnOpenLangModal" onclick="openLangModal()">言語選択</button>
+                <div class="lang-summary" id="langSummary"></div>
+            </div>
+        </div>
+
+        <div class="map-toolbar">
+            <button class="btn btn-sm" id="btnResetOrder" onclick="resetOrder()"><span aria-hidden="true">↻</span> <span id="lblResetOrder">Default order</span></button>
+        </div>
+        <div class="map-wrapper" tabindex="0" role="region" aria-label="Sentence map">
+            <div class="map-container" id="mapContainer">
+                <svg id="linesSvg" class="lines-svg" aria-hidden="true"></svg>
+                <div id="row-move-status" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+            <div id="langRows"></div>
+            </div>
+            <script>
+            // Placeholder height for the rows app.js is about to draw (styles.css
+            // #mapContainer:has(...:empty)): the language count from #l=, else the
+            // six defaults (app.js also falls back to them for an empty/unknown list).
+            (function () {
+                var m = /[#&]l=([^&]*)/.exec(location.hash), n = 0;
+                if (m) try { n = decodeURIComponent(m[1]).split(',').filter(function (c) { return /^[a-z][a-z0-9_]*$/i.test(c); }).length; } catch (_) {}   // a malformed %-sequence threw (r27)
+                document.getElementById('mapContainer').style.setProperty('--rows', String(n > 0 ? Math.min(n, 30) : 6));
+            })();
+            </script>
+        </div>
+
+        <div class="rtl-note" id="rtlNote" style="display:none">
+            <span id="rtlNoteText"></span>
+            <label class="rtl-switch">
+                <input type="checkbox" id="rtlToggle" role="switch" onchange="toggleRtlNative(this.checked)">
+                <span class="rtl-switch-slider"></span>
+                <span id="rtlToggleLabel"></span>
+            </label>
+        </div>
+
+        <div class="footer">
+            <button class="btn btn-sm" id="btnSavePng" onclick="downloadAsPNG()">PNG保存</button>
+            <button class="btn btn-sm" id="btnSaveSvg" onclick="downloadAsSVG()">SVG保存</button>
+            <button class="btn btn-sm" id="btnSaveViewCsv" onclick="downloadViewAsCSV()">CSV保存</button>
+            <span class="footer-sep"></span>
+            <select id="csvLangSelect" style="font-size:12px;padding:2px 4px;max-width:160px;"></select>
+            <button class="btn btn-sm" id="btnSaveCsv" onclick="downloadAsCSV()">CSV</button>
+            <span class="footer-sep"></span>
+            <button class="btn btn-sm btn-share" id="btnCopyUrl" onclick="copyShareURL()">URLコピー</button>
+            <button class="btn btn-sm btn-share btn-x" onclick="shareToX()">X</button>
+            <button class="btn btn-sm btn-share btn-fb" onclick="shareToFacebook()">Facebook</button>
+            <button class="btn btn-sm btn-share btn-line" onclick="shareToLINE()">LINE</button>
+        </div>
+    </main>
+        <div class="site-footer" role="contentinfo">
+            <!-- UI lang select moved to header for cross-page consistency (Pass 34) -->
+            <div class="site-footer-links"><button type="button" class="lm-credit-btn" aria-haspopup="dialog" dir="ltr" lang="en"><svg class="lm-credit-ico" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span class="lm-credit-txt">LangMap | © Jounlai Cho<i class="lm-bl"></i></span><svg class="lm-dancer" viewBox="0 0 12 15.8" aria-hidden="true"><g class="lm-d-body"><circle cx="6" cy="2.4" r="1.9" fill="currentColor"/><path d="M6 4.4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path class="lm-d-armL" d="M6 5.6L2.2 8.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="lm-d-armR" d="M6 5.6L9.8 8.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="lm-d-legL" d="M6 10L3.4 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path class="lm-d-legR" d="M6 10L8.6 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></g></svg></button></div>
+            <p class="disclaimer" id="disclaimer" hidden>本サイトは学習・娯楽を目的として制作されたものであり、言語学的な厳密性を保証するものではございません。誤りや改善点をお気づきの際は、<a href="https://github.com/jounlai/langmap" target="_blank" rel="noopener">GitHub</a>にてご修正いただくか、<a href="mailto:cho@heuron.com">作者</a>までご連絡くださいますようお願い申し上げます。</p>
+        </div>
+    </div>
+
+    <div class="copy-toast" id="copyToast" role="status" aria-live="polite">URLをコピーしました</div>
+
+    <!-- UI polish: back-to-top button (appears after scrolling past 400px). -->
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll to top" hidden>↑</button>
+    <script>
+    (function () {
+        const btn = document.getElementById('back-to-top');
+        if (!btn) return;
+        function update() {
+            const y = window.scrollY || document.documentElement.scrollTop || 0;
+            btn.hidden = y < 400;
+        }
+        btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+        window.addEventListener('scroll', update, { passive: true });
+        update();
+    })();
+    </script>
+
+    <!-- Language selector modal -->
+    <div class="lang-modal-overlay" id="langModalOverlay">
+        <div class="lang-modal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+            <div class="lang-modal-header">
+                <span class="lang-modal-title" id="langModalTitle">言語選択</span>
+                <div class="lang-modal-actions-top">
+                    <button class="btn btn-sm btn-inline" id="btnModalAllOn" onclick="modalToggleAll(true)">全ON</button>
+                    <button class="btn btn-sm btn-inline" id="btnModalAllOff" onclick="modalToggleAll(false)">全OFF</button>
+                </div>
+            </div>
+            <div class="lang-modal-body" id="langModalBody"></div>
+            <div class="lang-modal-footer">
+                <button class="btn" id="btnModalCancel" onclick="closeLangModal(false)">キャンセル</button>
+                <button class="btn btn-accent" id="btnModalConfirm" onclick="closeLangModal(true)">選択</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js?v=117"></script>
+    <!-- Translated language names: 1,154 codes x 19 UI languages is ~215 KB
+    gzipped, and a reader uses one of them plus English as the fallback.
+    Load the shim, then English, then whichever UI language this visitor
+    will actually see (~12 KB gzipped). tools/build_lang_names.js
+    generates lang_names/<ui>.js from lang_names.js. -->
+    <script src="lang_names_shim.js?v=6"></script>
+    <script src="lang_names/en.js?v=237"></script>
+    <script>window.__langNamesVersion(237); window.__langNamesBoot();</script>
+    <script src="app.js?v=116"></script>
+    <script src="/pwa.js?v=4"></script>
+    <script src="share-button.js?v=6"></script>
+    <script src="lang-picker.js?v=9"></script>
+</body>
+</html>

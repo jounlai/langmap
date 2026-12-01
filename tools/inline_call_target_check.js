@@ -27,7 +27,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
-const PAGES = ['wordmap.html', 'hanmap.html', 'index.html', 'tree.html', 'namemap.html'];
+const PAGES = ['wordmap.html', 'hanmap.html', 'ordermap.html', 'index.html', 'tree.html', 'namemap.html'];
 
 /* Globals the pages legitimately call: the browser, Leaflet, globe.gl,
  * analytics, and the handful of cross-file helpers each page loads. */

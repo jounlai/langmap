@@ -4,8 +4,8 @@
     "hash": "a4fb8ba15bdb47ec"
   },
   "data.js": {
-    "version": 129,
-    "hash": "29567cde1020a513"
+    "version": 130,
+    "hash": "a4429b558b9aee22"
   },
   "hanmap_data.js": {
     "version": 235,
@@ -16,8 +16,8 @@
     "hash": "f2e421a02d82c176"
   },
   "hub.js": {
-    "version": 2,
-    "hash": "d184ab1d60ea8d29"
+    "version": 4,
+    "hash": "33063d013b98f5ce"
   },
   "hub_data.js": {
     "version": 3,
@@ -102,6 +102,22 @@
   "nav-short.js": {
     "version": 61,
     "hash": "2dac7759e886f96d"
+  },
+  "polyglot/data.js": {
+    "version": 1,
+    "hash": "ab85f6cc96f65079"
+  },
+  "polyglot/game.css": {
+    "version": 1,
+    "hash": "551fab997f0cdec2"
+  },
+  "polyglot/game.js": {
+    "version": 3,
+    "hash": "9645e9bae0f9f352"
+  },
+  "polyglot/sprites.js": {
+    "version": 3,
+    "hash": "4345d90be12f34e1"
   },
   "poster_geo.js": {
     "version": 12,

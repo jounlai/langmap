@@ -82,7 +82,11 @@
             ['namemap.html', 'g-name', '🪪', title('namemap', 'name'), about('d_nm'), num(c.nmNames) + ' ' + s('names')],
             ['timemap.html', 'g-time', '📅', title('timemap', 'time'), about('d_tm'), ''],
             ['ordermap.html', 'g-order', '🔀', navLabel('order'), about('d_wo'), c.woLangs ? num(c.woLangs) + ' ' + s('langs') : ''],
-            ['tree.html', 'g-tree', '🌳', (NAV.TREE && (NAV.TREE[ui] || NAV.TREE.en)) || 'Language tree', about('d_tree'), '']
+            ['tree.html', 'g-tree', '🌳', (NAV.TREE && (NAV.TREE[ui] || NAV.TREE.en)) || 'Language tree', about('d_tree'), ''],
+            // The language-guessing game (polyglot.html). Its own UI is Japanese and English only.
+            ['polyglot.html?ui=' + (ui === 'ja' ? 'ja' : 'en'), 'g-game', '🎮', ui === 'ja' ? 'ことばハンター' : 'Word Hunter',
+                ui === 'ja' ? '見て・聞いて、どの言語か当てるドット絵ゲーム' : 'A pixel-art game: see or hear a word, guess the language',
+                ui === 'ja' ? 'ゲーム' : 'Game']
         ];
         el('hub-maps').innerHTML = maps.map(function (m) {
             return '<a class="hub-map ' + m[1] + '" href="' + m[0] + '"><span class="m-ico" aria-hidden="true">' + m[2] + '</span>'

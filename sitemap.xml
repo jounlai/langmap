@@ -32,6 +32,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://langmaps.com/polyglot.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
         <loc>https://langmaps.com/namemap.html</loc>
         <lastmod>2026-07-26</lastmod>
         <changefreq>weekly</changefreq>

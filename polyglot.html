@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ことばハンター — どの言語かな？ | LangMap</title>
+<meta name="description" content="世界の言語を当てるドット絵クイズ。文字と発音から、どの国のことばかを当てよう。2択から5択へ、少しずつ世界が広がります。">
+<meta property="og:title" content="ことばハンター — どの言語かな？">
+<meta property="og:description" content="世界360言語の単語を聞いて・見て、どの言語か当てるドット絵クイズ。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://langmaps.com/ogp-wordmap.png">
+<meta name="theme-color" content="#1b1f3a">
+<link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+<link rel="stylesheet" href="/polyglot/game.css?v=1">
+</head>
+<body>
+<h1 class="sr-only">ことばハンター — どの言語かな？ / Word Hunter — which language is it?</h1>
+<div id="app">
+  <header id="hud" hidden>
+    <div class="hud-l"><span id="hearts" aria-label="life"></span></div>
+    <div class="hud-c"><span id="stageLbl"></span><span id="progress" class="dots"></span></div>
+    <div class="hud-r"><span id="score">0</span><button id="menuBtn" class="px-icon" aria-label="menu">≡</button></div>
+  </header>
+
+  <div id="stageWrap">
+    <canvas id="scene" width="160" height="72" aria-hidden="true"></canvas>
+    <div id="combo" aria-hidden="true"></div>
+    <div id="banner" aria-live="polite"></div>
+  </div>
+
+  <main id="screen" aria-live="polite"></main>
+</div>
+<noscript><p style="padding:1em">このゲームには JavaScript が必要です。 / This game needs JavaScript.</p></noscript>
+<script src="/polyglot/data.js?v=1" defer></script>
+<script src="/polyglot/sprites.js?v=3" defer></script>
+<script src="/polyglot/game.js?v=3" defer></script>
+</body>
+</html>

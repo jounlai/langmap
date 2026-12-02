@@ -5552,6 +5552,81 @@ function seo_foot(string $ui = 'en'): void
   });
   addEventListener('afterprint', function () { opened.forEach(function (d) { d.open = false; }); opened = []; });
 })();
+// Listen buttons on the IPA (owner request 2026-12-02). Each transcription gets
+// a small speaker button; the synthesizer (ipa_synth/engine.js, ~100 KB) is
+// fetched only on the first press, so a page that is only read pays for a few
+// hundred bytes of script and nothing else. The language code (for the
+// engine's stress / tone profile) comes from the page URL on a language page,
+// or from the nearest link to a language page on a word or article page.
+(function () {
+  var L = {
+    en: 'Listen (approximate voice synthesized from the IPA)', ja: '聞く（IPAから合成した近似音）', ko: '듣기 (IPA로 합성한 근사음)',
+    zh: '收听（根据 IPA 合成的近似音）', yue: '聽（根據 IPA 合成嘅近似音）', vi: 'Nghe (âm gần đúng tổng hợp từ IPA)',
+    th: 'ฟัง (เสียงโดยประมาณที่สังเคราะห์จาก IPA)', id: 'Dengar (suara perkiraan yang disintesis dari IPA)', hi: 'सुनें (IPA से संश्लेषित अनुमानित ध्वनि)',
+    de: 'Anhören (aus dem IPA synthetisierte Annäherung)', fr: 'Écouter (son approximatif synthétisé à partir de l’API)', it: 'Ascolta (suono approssimato sintetizzato dall’IPA)',
+    es: 'Escuchar (sonido aproximado sintetizado a partir del AFI)', pt: 'Ouvir (som aproximado sintetizado a partir do AFI)', ru: 'Прослушать (приблизительный звук, синтезированный по МФА)',
+    uk: 'Прослухати (приблизний звук, синтезований за МФА)', ar: 'استمع (صوت تقريبي مركَّب من الأبجدية الصوتية الدولية)', he: 'האזנה (צליל משוער שסונתז מה-IPA)',
+    sw: 'Sikiliza (sauti ya makadirio iliyoundwa kutoka IPA)'
+  };
+  var label = L[<?= json_encode($ui) ?>] || L.en;
+  var SEL = '.ipa bdi, .c-ipa bdi, .tc-ipa bdi';
+  var els = document.querySelectorAll(SEL);
+  if (!els.length || !(window.AudioContext || window.webkitAudioContext)) return;
+  var st = document.createElement('style');
+  st.textContent = '.ipa-say{display:inline-flex;align-items:center;justify-content:center;width:1.7em;height:1.7em;margin:0 .3em;padding:0;' +
+    'vertical-align:middle;border:1px solid #c9c2b4;border-radius:50%;background:#fff;color:#555;cursor:pointer;font-size:.85em;line-height:1}' +
+    '.ipa-say:hover{background:#f1ede4}.ipa-say.on{background:#2e6fb8;border-color:#2e6fb8;color:#fff}.ipa-say svg{width:.95em;height:.95em}' +
+    '@media (prefers-color-scheme:dark){.ipa-say{background:#26292e;border-color:#4a4d52;color:#ddd}.ipa-say:hover{background:#30343a}}' +
+    '@media print{.ipa-say{display:none}}';
+  document.head.appendChild(st);
+  var ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+  var page = (location.pathname.match(/^\/[a-z]{2,3}\/(?:wordmap|hanmap)\/([A-Za-z0-9_-]+)\/?$/) || [])[1] || '';
+  function codeFor(el) {
+    if (page) return page;
+    var box = el.closest('.wcard-read, .wcard, tr');
+    var a = box && box.querySelector('a[href*="/wordmap/"], a[href*="/hanmap/"]');
+    var m = a && a.getAttribute('href').match(/\/(?:wordmap|hanmap)\/([^\/?#]+)/);
+    return m ? m[1] : '';
+  }
+  var AC = null, eng = null, src = null, cur = null;
+  function engine() {
+    if (window.IPASynth) return Promise.resolve();
+    return eng || (eng = new Promise(function (ok, ng) {
+      var s = document.createElement('script');
+      s.src = '/ipa_synth/engine.js?v=56'; s.onload = ok;
+      s.onerror = function () { eng = null; ng(); };
+      document.head.appendChild(s);
+    }));
+  }
+  function play(btn) {
+    var ipa = String(btn.getAttribute('data-ipa') || '').split(/\s+\/\s+|\s*[,;~]\s*/)[0].replace(/^[\/\[]+|[\/\]]+$/g, '').trim();
+    if (!ipa) return;
+    try { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state !== 'running') AC.resume(); } catch (e) { return; }
+    if (cur) cur.classList.remove('on');
+    cur = btn; btn.classList.add('on');
+    engine().then(function () {
+      if (src) { try { src.stop(); } catch (e) {} }
+      var voice = 'female'; try { voice = localStorage.getItem('lm_speak_voice') || 'female'; } catch (e) {}
+      var p = window.IPASynth.plan(ipa, { lang: btn.getAttribute('data-code') || '' });
+      var out = window.IPASynth.render(p, { voice: voice });
+      var buf = AC.createBuffer(1, out.samples.length, out.fs);
+      buf.getChannelData(0).set(out.samples);
+      src = AC.createBufferSource(); src.buffer = buf; src.connect(AC.destination);
+      var me = src; src.onended = function () { if (src === me) { btn.classList.remove('on'); src = null; } };
+      src.start(AC.currentTime + .02);
+    }).catch(function () { btn.classList.remove('on'); });
+  }
+  [].forEach.call(els, function (bdi) {
+    var t = bdi.textContent.trim();
+    if (!t || t === '—') return;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'ipa-say'; b.innerHTML = ICON;
+    b.setAttribute('aria-label', label); b.title = label;
+    b.setAttribute('data-ipa', t); b.setAttribute('data-code', codeFor(bdi));
+    b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); play(b); });
+    bdi.parentNode.insertBefore(b, bdi.nextSibling);
+  });
+})();
 </script>
 <div class="seo-foot">
   <p class="seo-foot-cta"><strong><?= e(seo_t($ui, 'open_map')) ?>:</strong>

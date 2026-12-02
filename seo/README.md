@@ -21,7 +21,7 @@ rich internal linking.
 /{ui}/trivia/{slug}      a single trivia article ("読み物")
 /{ui}/trivia/            article hub, grouped by map
 /{ui}/                   per-UI-language hub
-/sitemap-seo.xml         dynamic sitemap (all langs × all UI prefixes + hreflang)
+/sitemap-seo.xml         sitemap index (static sitemap-seo-index.xml, built by tools/build_seo_sitemaps.js) → gzipped parts
 ```
 
 - `{ui}` is one of the **19 UI languages**: `en ja ko zh yue vi th id hi de fr it es pt ru uk ar he sw`.
@@ -122,7 +122,7 @@ links resolve on the same origin.
 | `seo/lib.php` | shared helpers: JSON loader, `SEO_T` 19-lang label table, `seo_head()` (title/meta/og/hreflang/canonical/webfonts/picker/popup), the char table, the related-language comparisons, related-links, sitemap helpers, the language-switch JS. |
 | `seo/wordmap.php` | Word Map language page + index. |
 | `seo/hanmap.php` | Han Map language page + index. |
-| `seo/sitemap.php` | dynamic `/sitemap-seo.xml`. |
+| `seo/sitemap.php` | renders the sitemap index and parts for `tools/build_seo_sitemaps.js`; `/sitemap-seo.xml` serves the static result. |
 
 ## What each language page contains
 
@@ -172,6 +172,11 @@ location ~ ^/(en|ja|ko|zh|yue|vi|th|id|hi|de|fr|it|es|pt|ru|uk|ar|he|sw)(/|$) {
 location = /sitemap-seo.xml {
     try_files $uri /index.php?__seo_route=$uri;
 }
+# Legacy UI-less paths (/wordmap/ja, /word/water, /trivia/…) -> /en/…
+# Without this nginx answers 404 itself and index.php's 301 never runs.
+location ~ ^/(wordmap|hanmap|word|trivia)(/|$) {
+    return 301 /en$request_uri;
+}
 
 # PHP processing
 location ~ \.php$ {
@@ -191,19 +196,45 @@ location / {
 }
 ```
 
+### www host
+
+`www.langmaps.com` must 301 to the apex. Until 2026-12 it fell through to the
+default server and answered **200 with the Apache "It works" page**, so it
+looked like a second site:
+
+```nginx
+server {
+    listen 443 ssl;
+    server_name www.langmaps.com;
+    ssl_certificate     /etc/letsencrypt/live/www.langmaps.com/fullchain.pem;  # match the existing cert path
+    ssl_certificate_key /etc/letsencrypt/live/www.langmaps.com/privkey.pem;
+    return 301 https://langmaps.com$request_uri;
+}
+```
+
+The port-80 block for www should also send people to `https://langmaps.com`,
+not `https://www.langmaps.com`, so there is only one redirect.
+
 ### PHP-FPM memory limit
 
-The SEO JSON files (`wordmap_seo.json` ~12MB, `hanmap_seo.json` ~6MB) require
-more than the default 128MB memory limit when decoded. Set at least **256MB**:
+Each page decodes the SEO JSON it needs, and the decoded arrays are far larger
+than the files. Measured 2026-12-02 (`memory_get_peak_usage`): `wordmap_seo.json`
+~142 MB, `hanmap_seo.json` ~62 MB, `trivia_seo.json` ~52 MB, `meta_i18n_seo.json`
+~12 MB. Peak per page: word/hub pages ~176 MB, Word Map language pages ~226 MB,
+Han Map language pages ~238 MB, **trivia articles ~292 MB**. A trivia article
+loads the trivia data plus the Word Map data for its labels.
+
+At 256 MB **every trivia article returned 500** and the Han Map pages had less
+than 20 MB to spare. Set **512 MB**:
 
 ```bash
 # Option 1: Edit php.ini
 sudo nano /etc/php/8.3/fpm/php.ini
-# Change: memory_limit = 256M
+# Change: memory_limit = 512M
 
 # Option 2: Override in pool config
 sudo nano /etc/php/8.3/fpm/pool.d/www.conf
-# Add: php_admin_value[memory_limit] = 256M
+# Add: php_admin_value[memory_limit] = 512M
 
 # Then restart PHP-FPM
 sudo systemctl restart php8.3-fpm

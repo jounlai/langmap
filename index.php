@@ -54,14 +54,25 @@ function seo_redirect_to_en(string $path): void
 // because one file with 19 hreflang alternates per URL was at 94.9% of the
 // 52,428,800-byte limit, over which the whole file is rejected rather than
 // truncated. seo/sitemap.php reads $seo_sitemap_part.
+// /sitemap-seo.xml serves the static index that tools/build_seo_sitemaps.js
+// writes, instead of rendering it live. Rendering decodes every *_seo.json at
+// once (~250 MB with trivia), which runs past PHP-FPM's memory_limit and gave
+// a 500. The live render also pointed at uncompressed parts that production
+// nginx does not route to PHP, so they all 404'd. The static index points at
+// the .xml.gz parts, which nginx serves directly.
 if ($path === '/sitemap-seo.xml') {
-    $seo_sitemap_part = 0;
-    require __DIR__ . '/seo/sitemap.php';
+    $idx = __DIR__ . '/sitemap-seo-index.xml';
+    if (!is_file($idx)) {
+        seo_404('Sitemap not built', 'en');
+        return;
+    }
+    header('Content-Type: application/xml; charset=utf-8');
+    header('Content-Length: ' . filesize($idx));
+    readfile($idx);
     return;
 }
 if (preg_match('#^/sitemap-seo-([0-9]{1,3})\.xml$#', $path, $m)) {
-    $seo_sitemap_part = (int) $m[1];
-    require __DIR__ . '/seo/sitemap.php';
+    header('Location: /sitemap-seo-' . $m[1] . '.xml.gz', true, 301);
     return;
 }
 

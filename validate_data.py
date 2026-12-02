@@ -263,10 +263,11 @@ def validate(filepath='data.js', auto_fix=False):
     # not make every sentence fail validation.
     required_langs = set().union(*(s.get('langs', {}).keys() for s in sentences))
     # Ancient rows (owner ruling 2026-11-15, langmap_reviews/128) and Nuosu Yi (ii, rebuilt from
-    # sources 2026-12-02: SIL glossary, BabelStone, Gerner) deliberately carry only the sentences their sources can express:
+    # sources 2026-12-02: SIL glossary, BabelStone, Gerner) and Palauan (pau, rebuilt 2026-12-02 from
+    # Josephs' 1990 dictionary + 1975 grammar, Tkel-Sbal 1996) deliberately carry only the sentences their sources can express:
     # They are not required in every
     # sentence, but their sentence count is pinned so an accidental loss still fails.
-    PARTIAL_ROWS = {'ine': 10, 'hit': 35, 'sux': 59, 'ii': 50}
+    PARTIAL_ROWS = {'ine': 10, 'hit': 35, 'sux': 59, 'ii': 50, 'pau': 67}
     partial_errors = []
     for code, want in PARTIAL_ROWS.items():
         have = sum(1 for s in sentences if code in s.get('langs', {}))

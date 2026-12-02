@@ -8927,48 +8927,6 @@ const SENTENCES = [
           "K",
           "hotelu"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "B",
-          "ousbech"
-        ],
-        [
-          "C",
-          "el melakl"
-        ],
-        [
-          "D",
-          "a suit"
-        ],
-        [
-          "E",
-          "el"
-        ],
-        [
-          "G",
-          "ak milsa"
-        ],
-        [
-          "H",
-          "er a"
-        ],
-        [
-          "I",
-          "stoang"
-        ],
-        [
-          "J",
-          "el kmeed er a"
-        ],
-        [
-          "K",
-          "hotel"
-        ]
       ]
     }
   },
@@ -17429,20 +17387,16 @@ const SENTENCES = [
           "Ak"
         ],
         [
-          "C",
-          "monga"
-        ],
-        [
-          "B",
-          "er a brekfast"
-        ],
-        [
-          "D",
-          "er a lberul el tutau"
+          "B|C",
+          "omengur"
         ],
         [
           "E",
-          "er a 7 el klok"
+          "er a euid el klok"
+        ],
+        [
+          "D",
+          "er a bek el tutau"
         ]
       ]
     }
@@ -21397,24 +21351,6 @@ const SENTENCES = [
         [
           "B",
           "postaja"
-        ]
-      ],
-      "pau": [
-        [
-          "D",
-          "Ng ngar"
-        ],
-        [
-          "C",
-          "er ker"
-        ],
-        [
-          "A",
-          "a kmal kmeed el"
-        ],
-        [
-          "B",
-          "station"
         ]
       ]
     },
@@ -25724,11 +25660,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "a klou"
+          "a kmal"
         ],
         [
           "D",
-          "el ungil"
+          "choisii"
         ]
       ]
     }
@@ -29658,15 +29594,15 @@ const SENTENCES = [
         ],
         [
           "D",
-          "mengesuch"
+          "mesuub"
         ],
         [
           "C",
-          "a Nihongo"
+          "a tekoi er a Siabal"
         ],
         [
           "B",
-          "er a university"
+          "er a daingak"
         ]
       ]
     }
@@ -33650,20 +33586,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
+          "C",
+          "Ng mo"
+        ],
+        [
+          "D",
+          "meringel"
+        ],
+        [
           "B",
-          "A eolt"
+          "a sils"
         ],
         [
           "A",
           "er a klukuk"
-        ],
-        [
-          "C",
-          "a mo"
-        ],
-        [
-          "D",
-          "ungil el sils"
         ]
       ]
     }
@@ -37683,15 +37619,15 @@ const SENTENCES = [
         ],
         [
           "C",
-          "omengesimer"
+          "a meruul"
         ],
         [
           "B",
-          "a kall er a kebesengei"
+          "a belsoil"
         ],
         [
           "D",
-          "er a lberul el sils"
+          "er a bek el klebesei"
         ]
       ]
     }
@@ -44047,12 +43983,8 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "B",
-          "ousbech"
+          "A|B",
+          "Ng soak"
         ],
         [
           "C",
@@ -44064,15 +43996,15 @@ const SENTENCES = [
         ],
         [
           "E",
-          "Iapon"
+          "Siabal"
         ],
         [
           "F",
-          "er a rak"
+          "er tia el me el"
         ],
         [
           "G",
-          "el me"
+          "rak"
         ]
       ]
     }
@@ -48248,12 +48180,8 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ke"
-        ],
-        [
-          "D",
-          "sebechel"
+          "A|D",
+          "Ng sebechem"
         ],
         [
           "C",
@@ -48261,7 +48189,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "a English"
+          "a tekoi er a Merikel"
         ]
       ]
     },
@@ -54050,7 +53978,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "mla tilek"
+          "milecherar"
         ],
         [
           "D",
@@ -54058,11 +53986,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "buk"
+          "hong"
         ],
         [
           "B",
-          "er a stoang er a buk"
+          "er a stoang"
         ],
         [
           "F",
@@ -58147,24 +58075,6 @@ const SENTENCES = [
         [
           "D",
           "so lepi"
-        ]
-      ],
-      "pau": [
-        [
-          "C",
-          "A sakura"
-        ],
-        [
-          "A",
-          "er tia el"
-        ],
-        [
-          "B",
-          "park"
-        ],
-        [
-          "D",
-          "a ungil el mo er ngii"
         ]
       ]
     }
@@ -62765,16 +62675,12 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Chomko"
-        ],
-        [
-          "B|D",
-          "bom ngosukak"
+          "A|B|D",
+          "Kabeskak"
         ],
         [
           "F",
-          "a ulechull el"
+          "a chimo el kob el"
         ],
         [
           "C",
@@ -67586,28 +67492,6 @@ const SENTENCES = [
           "D",
           "z vlakom"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "C",
-          "merael"
-        ],
-        [
-          "B",
-          "el mo oureor"
-        ],
-        [
-          "D",
-          "er a oles el mlai"
-        ],
-        [
-          "E",
-          "er a lberul el sils"
-        ]
       ]
     }
   },
@@ -71403,19 +71287,15 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "A obekik el redil"
-        ],
-        [
-          "D",
-          "a"
+          "A merrengek"
         ],
         [
           "C",
-          "mengesuch er a ikrel a beluu"
+          "a mesuub"
         ],
         [
           "B",
-          "er a France"
+          "er a Furans"
         ]
       ]
     }
@@ -74906,19 +74786,15 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ng tela el klok"
-        ],
-        [
-          "D",
-          "a"
+          "Tela el klok e"
         ],
         [
           "B",
-          "movie"
+          "a mubi"
         ],
         [
           "C",
-          "mo mocha"
+          "a omuchel"
         ]
       ]
     },
@@ -81169,32 +81045,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
           "B",
-          "ngar ngii a"
+          "Ng mo er ngii"
         ],
         [
           "C",
-          "miting"
-        ],
-        [
-          "D",
-          "er a"
+          "a cheldecheduch"
         ],
         [
           "E",
-          "3 el klok"
+          "er a ede el klok"
         ],
         [
-          "F",
-          "er tia el"
-        ],
-        [
-          "G",
-          "klebesei"
+          "F|G",
+          "er a sueleb"
         ]
       ]
     }
@@ -85520,19 +85384,15 @@ const SENTENCES = [
         ],
         [
           "B",
-          "bag"
-        ],
-        [
-          "D",
-          "a"
+          "bek"
         ],
         [
           "C",
-          "klou el"
+          "a imis el"
         ],
         [
           "D",
-          "udoud"
+          "takai"
         ]
       ]
     }
@@ -89506,12 +89366,8 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "soal"
+          "A|D",
+          "Ng soak"
         ],
         [
           "C",
@@ -89519,7 +89375,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "a cheldecheduch"
+          "a ongak"
         ]
       ]
     }
@@ -92892,16 +92748,12 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "C",
-          "Ng mla"
+          "A",
+          "Se er a tutau el me er elechang"
         ],
         [
           "B",
-          "tobed a chull"
-        ],
-        [
-          "A",
-          "er a tutau el me"
+          "el di lechull"
         ]
       ]
     }
@@ -97599,20 +97451,16 @@ const SENTENCES = [
           "Ak"
         ],
         [
-          "E",
-          "mo monga"
-        ],
-        [
-          "D",
-          "kall er a kebesengei"
+          "D|E",
+          "mo omesoil"
         ],
         [
           "C",
-          "el bebil er a rengelekek"
+          "el obengkterir a resechelik"
         ],
         [
           "B",
-          "er tia el kebesengei"
+          "er a klebesei"
         ]
       ]
     }
@@ -102813,19 +102661,15 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "E",
-          "ousbech"
+          "A|E",
+          "Ng soak"
         ],
         [
           "D",
-          "el mo mengesuch"
+          "el mesuub"
         ],
         [
-          "F",
+          "B|F",
           "a beches el"
         ],
         [
@@ -106767,19 +106611,19 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "A library"
+          "A laibreri"
         ],
         [
           "D",
-          "a"
+          "a ngar"
         ],
         [
           "B",
-          "kmeed er a"
+          "er a bita"
         ],
         [
           "C",
-          "hospital"
+          "er a osbitar"
         ]
       ]
     }
@@ -110581,24 +110425,6 @@ const SENTENCES = [
         [
           "C",
           "jedilnik"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Chomko"
-        ],
-        [
-          "D",
-          "olecholt"
-        ],
-        [
-          "B",
-          "er ngak"
-        ],
-        [
-          "C",
-          "a menu"
         ]
       ]
     }
@@ -115805,7 +115631,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "oureor"
+          "a oureor"
         ],
         [
           "B",
@@ -115817,7 +115643,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "company"
+          "kaisia"
         ]
       ]
     }
@@ -120384,23 +120210,19 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "A rekereker"
-        ],
-        [
-          "D",
-          "a"
+          "A rengalek"
         ],
         [
           "C",
-          "menguiu"
+          "a milil"
         ],
         [
           "B",
-          "er a"
+          "er"
         ],
         [
           "E",
-          "park"
+          "a oililaol"
         ]
       ]
     }
@@ -124339,24 +124161,6 @@ const SENTENCES = [
         [
           "C",
           "trikrat"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "mla mo"
-        ],
-        [
-          "B",
-          "er a Tokyo"
-        ],
-        [
-          "C",
-          "el telo el taem"
         ]
       ]
     }
@@ -129551,28 +129355,6 @@ const SENTENCES = [
           "E",
           "restavracijo"
         ]
-      ],
-      "pau": [
-        [
-          "B",
-          "Ke"
-        ],
-        [
-          "A",
-          "sebechel"
-        ],
-        [
-          "C",
-          "el olecholt"
-        ],
-        [
-          "F",
-          "a ungil el"
-        ],
-        [
-          "E",
-          "restorang"
-        ]
       ]
     },
     "type": "question"
@@ -133491,24 +133273,6 @@ const SENTENCES = [
         [
           "D",
           "na vlaku"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "C",
-          "mla mecherad"
-        ],
-        [
-          "B",
-          "a payong"
-        ],
-        [
-          "D",
-          "er a oles el mlai"
         ]
       ]
     }
@@ -138273,28 +138037,6 @@ const SENTENCES = [
           "B",
           "klavir"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ngii"
-        ],
-        [
-          "E",
-          "sebechel"
-        ],
-        [
-          "C",
-          "el mengoit"
-        ],
-        [
-          "B",
-          "a piano"
-        ],
-        [
-          "D",
-          "el ungil el mo er ngii"
-        ]
       ]
     }
   },
@@ -142098,16 +141840,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "A exam"
+          "C",
+          "Ng mo er ngii"
         ],
         [
-          "C",
-          "a"
+          "A",
+          "a skeng"
+        ],
+        [
+          "D",
+          "er a Kot el ureor"
         ],
         [
           "B",
-          "er a Mande el me"
+          "er tia el me el sandei"
         ]
       ]
     }
@@ -146816,28 +146562,6 @@ const SENTENCES = [
           "B",
           "suši"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "E",
-          "ousbech"
-        ],
-        [
-          "C",
-          "el monga"
-        ],
-        [
-          "B",
-          "a sushi"
-        ],
-        [
-          "D",
-          "er a kall er a sils"
-        ]
       ]
     }
   },
@@ -151485,16 +151209,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "A blil a hotel"
+          "E",
+          "A heia"
         ],
         [
-          "B",
-          "a mla"
+          "A",
+          "er a hoter"
         ],
         [
           "C",
-          "klou el"
+          "a kmal"
+        ],
+        [
+          "B",
+          "mle"
         ],
         [
           "D",
@@ -155172,15 +154900,15 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Chomko"
+          "Bo"
+        ],
+        [
+          "D",
+          "mokokau"
         ],
         [
           "C",
-          "melekoi"
-        ],
-        [
-          "B",
-          "el telkib el mekedecheraol"
+          "el melekoi"
         ]
       ]
     }
@@ -159800,15 +159528,15 @@ const SENTENCES = [
       "pau": [
         [
           "A|E",
-          "A obekik el sechal"
+          "A obekuk"
         ],
         [
           "B",
-          "mla mekedung"
+          "a mlo bechiil"
         ],
         [
           "C",
-          "er a ongeru el"
+          "er tia el mlo merek el"
         ],
         [
           "D",
@@ -163779,20 +163507,6 @@ const SENTENCES = [
         [
           "B",
           "ljudi"
-        ]
-      ],
-      "pau": [
-        [
-          "A|D",
-          "A betok el"
-        ],
-        [
-          "B",
-          "chad"
-        ],
-        [
-          "C",
-          "er a station"
         ]
       ]
     }
@@ -168679,28 +168393,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "B",
-          "kirel"
+          "A|B",
+          "Ng kirek"
         ],
         [
           "E",
-          "el tilek"
+          "el omechar"
         ],
         [
           "D",
-          "a"
+          "a bresengt"
         ],
         [
           "C",
-          "birthday"
-        ],
-        [
-          "D",
-          "present"
+          "el kirel a tansiobi"
         ]
       ]
     }
@@ -172835,7 +172541,7 @@ const SENTENCES = [
       "pau": [
         [
           "B",
-          "A ongeru el sils"
+          "A ngeltel a sils"
         ],
         [
           "A",
@@ -172843,11 +172549,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "tia"
+          "tiang"
         ],
         [
           "C",
-          "a ungil el mo er ngii"
+          "a klebokel"
         ]
       ]
     }
@@ -177617,20 +177323,16 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "E",
-          "kirel"
-        ],
-        [
-          "D",
-          "el mo tutau"
+          "A|E",
+          "Ng kirek"
         ],
         [
           "B",
-          "el telkib el mocha"
+          "el mereched"
+        ],
+        [
+          "D",
+          "el mekiis"
         ],
         [
           "C",
@@ -182632,19 +182334,19 @@ const SENTENCES = [
         ],
         [
           "E",
-          "medengelii"
-        ],
-        [
-          "B",
-          "a post office"
+          "medengei"
         ],
         [
           "D",
-          "el ngar"
+          "el kmo ng ngar"
         ],
         [
           "C",
           "er ker"
+        ],
+        [
+          "B",
+          "a bost"
         ]
       ]
     },
@@ -187819,19 +187521,19 @@ const SENTENCES = [
         ],
         [
           "E",
-          "omukel"
+          "menguiu"
         ],
         [
           "C",
-          "a ungil el"
+          "er a omosiroi el"
         ],
         [
           "F",
-          "buk"
+          "hong"
         ],
         [
           "B",
-          "er a chelechal taem"
+          "er a elechang"
         ]
       ]
     }
@@ -192824,27 +192526,23 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii"
+          "Ng"
         ],
         [
           "B",
-          "oltoir el"
+          "blechoel"
         ],
         [
           "C",
-          "mengedereder"
-        ],
-        [
-          "E",
-          "a"
+          "el oubail"
         ],
         [
           "D",
-          "bekerekard el"
+          "a bekerkard el"
         ],
         [
           "E",
-          "bail"
+          "dores"
         ]
       ]
     }
@@ -197434,11 +197132,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "restorang"
+          "restorangd"
         ],
         [
           "C",
-          "a ungil"
+          "a choisii"
         ]
       ]
     }
@@ -201325,12 +201023,8 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "ousbech"
+          "A|D",
+          "Ng soak"
         ],
         [
           "C",
@@ -206822,8 +206516,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
+          "D",
+          "Ng"
+        ],
+        [
+          "C",
+          "mekelekolt"
+        ],
+        [
+          "B",
+          "er a iosiuki"
+        ],
+        [
           "E",
-          "Er"
+          "er"
         ],
         [
           "F",
@@ -206832,18 +206538,6 @@ const SENTENCES = [
         [
           "A",
           "beluu"
-        ],
-        [
-          "D",
-          "ng mo"
-        ],
-        [
-          "C",
-          "mekelekolt"
-        ],
-        [
-          "B",
-          "er a ulekreul"
         ]
       ]
     }
@@ -213320,36 +213014,6 @@ const SENTENCES = [
           "D",
           "eno uro"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "H",
-          "mla"
-        ],
-        [
-          "E",
-          "melekoi"
-        ],
-        [
-          "F",
-          "el bebil er a"
-        ],
-        [
-          "B|G",
-          "rengelekek"
-        ],
-        [
-          "C",
-          "er a phone"
-        ],
-        [
-          "D",
-          "er a ta el klok"
-        ]
       ]
     }
   },
@@ -217373,16 +217037,12 @@ const SENTENCES = [
           "A sensei"
         ],
         [
-          "D",
-          "mla olecholt"
+          "C|D",
+          "a mileketeklii"
         ],
         [
           "B",
-          "a tekoi"
-        ],
-        [
-          "C",
-          "el ungil el mo er ngii"
+          "a mondai"
         ]
       ]
     }
@@ -222104,12 +221764,8 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "ousbech"
+          "A|D",
+          "Ng soak"
         ],
         [
           "C",
@@ -222117,11 +221773,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "a se el"
+          "er se el"
         ],
         [
           "B",
-          "movie"
+          "mubi"
         ]
       ]
     }
@@ -227585,32 +227241,6 @@ const SENTENCES = [
           "G",
           "letališča"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Chomko"
-        ],
-        [
-          "D",
-          "olecholt"
-        ],
-        [
-          "B",
-          "er ngak"
-        ],
-        [
-          "E",
-          "a rael"
-        ],
-        [
-          "F",
-          "el mo er a"
-        ],
-        [
-          "G",
-          "airport"
-        ]
       ]
     }
   },
@@ -231563,16 +231193,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A|E",
-          "A bsechek el katuu"
+          "E",
+          "A chermek el"
+        ],
+        [
+          "A",
+          "bilis"
         ],
         [
           "D",
-          "soal"
+          "a soal"
         ],
         [
           "C",
-          "el merael"
+          "el omais"
         ]
       ]
     }
@@ -236271,19 +235905,19 @@ const SENTENCES = [
       "pau": [
         [
           "A|E",
-          "A obulek"
+          "A delak el mechas"
         ],
         [
           "D",
-          "melekoi"
+          "a mengedecheduch"
         ],
         [
           "B",
-          "a ungil el"
+          "a omosiroi el"
         ],
         [
           "C",
-          "cheldechedechal"
+          "cheldecheduch"
         ]
       ]
     }
@@ -241609,16 +241243,12 @@ const SENTENCES = [
           "Ak"
         ],
         [
-          "H",
-          "mla"
+          "C|H",
+          "tilemii"
         ],
         [
-          "C",
-          "mecherad"
-        ],
-        [
-          "B",
-          "a udoud el bail"
+          "B|E",
+          "a chidbengek"
         ],
         [
           "F",
@@ -241626,7 +241256,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "market"
+          "makit"
         ]
       ]
     }
@@ -245975,15 +245605,15 @@ const SENTENCES = [
         ],
         [
           "D",
-          "er"
+          "er a"
         ],
         [
           "A",
-          "a sers"
+          "sers"
         ],
         [
           "C|E",
-          "a mla blosech"
+          "a omung"
         ]
       ]
     }
@@ -249864,24 +249494,6 @@ const SENTENCES = [
         [
           "B",
           "okolje"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Kid"
-        ],
-        [
-          "D",
-          "kirel"
-        ],
-        [
-          "C",
-          "el melib"
-        ],
-        [
-          "B",
-          "a rechad er a beluulechad"
         ]
       ]
     }
@@ -255500,11 +255112,15 @@ const SENTENCES = [
         ],
         [
           "C",
-          "oleker"
+          "melim"
         ],
         [
           "E",
-          "a terung el"
+          "a teblo el"
+        ],
+        [
+          "F",
+          "kob el"
         ],
         [
           "B",
@@ -255512,7 +255128,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "er a lberul el sils"
+          "er a bek el sils"
         ]
       ]
     }
@@ -259488,24 +259104,6 @@ const SENTENCES = [
         [
           "B",
           "ob osmih"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "A concert"
-        ],
-        [
-          "D",
-          "mocha"
-        ],
-        [
-          "B",
-          "er a 8 el klok"
-        ],
-        [
-          "C",
-          "er tia el kebesengei"
         ]
       ]
     }
@@ -263497,19 +263095,19 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii"
-        ],
-        [
-          "D",
-          "melekoi"
-        ],
-        [
-          "B",
-          "a telo el tekoi"
+          "Ng"
         ],
         [
           "C",
-          "el ungil el mo er ngii"
+          "kmal meduch"
+        ],
+        [
+          "D",
+          "el melekoi"
+        ],
+        [
+          "B",
+          "a klde el tekoi"
         ]
       ]
     }
@@ -268222,28 +267820,6 @@ const SENTENCES = [
           "B",
           "tega templja"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "E",
-          "ousbech"
-        ],
-        [
-          "D",
-          "el mengai"
-        ],
-        [
-          "C",
-          "a pikcha"
-        ],
-        [
-          "B",
-          "er tia el temple"
-        ]
       ]
     }
   },
@@ -271332,20 +270908,6 @@ const SENTENCES = [
         [
           "B",
           "vsakih 15 minut"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "A bus"
-        ],
-        [
-          "C",
-          "me"
-        ],
-        [
-          "B",
-          "er a lberul el 15 el minut"
         ]
       ]
     }
@@ -275263,11 +274825,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "mengesuch"
+          "mesuub"
         ],
         [
           "C",
-          "el omengesimer"
+          "el meruul"
         ],
         [
           "B",
@@ -280096,23 +279658,23 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii"
+          "Ng"
         ],
         [
           "B",
-          "oltoir el"
-        ],
-        [
-          "E",
-          "me"
+          "blechoel"
         ],
         [
           "C",
           "el meoud"
         ],
         [
+          "E",
+          "el me"
+        ],
+        [
           "D",
-          "er a miting"
+          "er a cheldecheduch"
         ]
       ]
     }
@@ -284894,28 +284456,6 @@ const SENTENCES = [
           "C",
           "do konca meseca"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "E",
-          "ousbech"
-        ],
-        [
-          "D",
-          "el omukel"
-        ],
-        [
-          "B",
-          "tia el buk"
-        ],
-        [
-          "C",
-          "er a mo lmuut er a buil"
-        ]
       ]
     }
   },
@@ -288043,7 +287583,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "a oldecheduch"
+          "a mengitakl"
         ],
         [
           "A",
@@ -291906,20 +291446,16 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "kirel"
+          "A|D",
+          "Ng kirek"
         ],
         [
           "C",
-          "el mo meketekt"
+          "el omekeek"
         ],
         [
           "B",
-          "a phone"
+          "er a dengua er ngak"
         ]
       ]
     }
@@ -296762,23 +296298,19 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii"
+          "Ng"
         ],
         [
-          "E",
-          "mla ngiltii"
-        ],
-        [
-          "B",
-          "er ngak"
+          "E|B",
+          "milskak"
         ],
         [
           "C",
-          "a ungil el"
+          "a klebokel el"
         ],
         [
           "D",
-          "present"
+          "omiange"
         ]
       ]
     }
@@ -299960,20 +299492,6 @@ const SENTENCES = [
         [
           "B",
           "s snegom"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "A rois"
-        ],
-        [
-          "C",
-          "a mla chull"
-        ],
-        [
-          "B",
-          "a bad"
         ]
       ]
     }
@@ -304730,28 +304248,6 @@ const SENTENCES = [
           "E",
           "na teden"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "omes er a bedengek"
-        ],
-        [
-          "B",
-          "er a gym"
-        ],
-        [
-          "C",
-          "el telo el taem"
-        ],
-        [
-          "E",
-          "er a ta el wikik"
-        ]
       ]
     }
   },
@@ -308752,20 +308248,16 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "D",
-          "Sebechek"
-        ],
-        [
-          "A",
-          "el ak"
+          "A|D",
+          "Ng sebechek"
         ],
         [
           "C",
-          "dengchokl"
+          "el dengchokl"
         ],
         [
           "B",
-          "er tia"
+          "er tiang"
         ]
       ]
     },
@@ -314948,27 +314440,27 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii"
+          "Ng"
         ],
         [
-          "E",
-          "mla"
+          "D|E",
+          "lilechesii"
         ],
         [
-          "D",
-          "omilil"
+          "G",
+          "a kemanget el"
         ],
         [
-          "F|G",
-          "aekerekard el babier"
+          "B",
+          "babier"
         ],
         [
           "H",
-          "er a"
+          "el mo er a"
         ],
         [
           "C",
-          "delal me a demal"
+          "demal me a delal"
         ]
       ]
     }
@@ -319587,7 +319079,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "a meketii"
+          "a mechesimer"
         ],
         [
           "D",
@@ -319595,11 +319087,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "9 el klok"
+          "etiu el klok"
         ],
         [
           "F",
-          "er a kebesengei"
+          "er a klebesei"
         ]
       ]
     }
@@ -323461,20 +322953,16 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "ousbech"
+          "A|D",
+          "Ng soak"
         ],
         [
           "C",
-          "el mo ungil"
+          "el mesmechokl"
         ],
         [
           "B",
-          "a tekoi er ngak"
+          "er a omelekingek"
         ]
       ]
     }
@@ -327454,15 +326942,15 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Tirkel chad"
+          "Te"
         ],
         [
           "D",
-          "mla omades"
+          "tileketekii"
         ],
         [
           "B",
-          "a beches el bridge"
+          "a beches el did"
         ],
         [
           "C",
@@ -333901,11 +333389,11 @@ const SENTENCES = [
       "pau": [
         [
           "A|E",
-          "A bsechek el katuu"
+          "A chermek el katuu"
         ],
         [
           "D",
-          "mechiuaiu"
+          "a mechiuaiu"
         ],
         [
           "F",
@@ -333913,15 +333401,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "blechek el bed"
+          "bet er ngak"
         ],
         [
-          "G",
-          "er a lberul el"
-        ],
-        [
-          "C",
-          "kebesengei"
+          "C|G",
+          "a leklebesei"
         ]
       ]
     }
@@ -337007,11 +336491,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ngar er a omekedecheraol"
+          "sall"
         ],
         [
           "B",
-          "er a 30 el minut"
+          "el okedei el bung"
         ]
       ]
     }
@@ -340112,15 +339596,15 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "A rekereker"
+          "A rengalek"
         ],
         [
           "C",
-          "mengesuch"
+          "a mesuub"
         ],
         [
           "B",
-          "el oumesei"
+          "el mengedub"
         ]
       ]
     }
@@ -344673,16 +344157,8 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "E",
-          "Ak"
-        ],
-        [
-          "D",
-          "mo ungil a renguk"
-        ],
-        [
           "C",
-          "el lak"
+          "A lsekum"
         ],
         [
           "E",
@@ -344694,7 +344170,11 @@ const SENTENCES = [
         ],
         [
           "A",
-          "a cheldecheduch"
+          "a ongak"
+        ],
+        [
+          "D",
+          "e ng dmeu a renguk"
         ]
       ]
     }
@@ -349283,11 +348763,11 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii"
+          "Ng"
         ],
         [
           "C",
-          "mla mechebuul"
+          "mlo mechas a rengul"
         ],
         [
           "D",
@@ -349295,11 +348775,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "llach"
+          "kekka"
         ],
         [
           "E",
-          "er a exam"
+          "er a test"
         ]
       ]
     }
@@ -353291,15 +352771,15 @@ const SENTENCES = [
       "pau": [
         [
           "D",
-          "Ak omdasu"
+          "Ak omdasu el kmo"
         ],
         [
           "A",
-          "el tia el"
+          "tia el"
         ],
         [
           "B",
-          "plan"
+          "iotei"
         ],
         [
           "C",
@@ -358235,23 +357715,23 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii a redil"
+          "Ng"
         ],
         [
           "B",
-          "a mesaul a rengul"
+          "mekngit a rengul"
         ],
         [
           "C",
-          "el kirel a"
+          "e le"
         ],
         [
           "D",
-          "rengelekek"
+          "a sechelil"
         ],
         [
           "E",
-          "mla merael"
+          "a mla meriim"
         ]
       ]
     }
@@ -365284,36 +364764,6 @@ const SENTENCES = [
           "C",
           "izkušnja"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "E",
-          "omdasu"
-        ],
-        [
-          "B",
-          "el mengesuch"
-        ],
-        [
-          "F",
-          "er a ikrel a beluu"
-        ],
-        [
-          "D",
-          "a"
-        ],
-        [
-          "G",
-          "ungil el"
-        ],
-        [
-          "C",
-          "experience"
-        ]
       ]
     }
   },
@@ -369098,20 +368548,16 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
+          "D",
+          "Ng meringel"
         ],
         [
-          "F",
-          "ngar ngii a"
-        ],
-        [
-          "E",
-          "chuarm er a bsechek"
+          "A|B",
+          "a bdeluk"
         ],
         [
           "C",
-          "er tia el sils"
+          "er a elecha el sils"
         ]
       ]
     }
@@ -373045,11 +372491,11 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "A doctor"
+          "A toktang"
         ],
         [
           "D",
-          "mla oleker"
+          "a dilu"
         ],
         [
           "B",
@@ -373057,7 +372503,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "el mo mechiuaiu"
+          "me ak olengull"
         ]
       ]
     }
@@ -376906,24 +376352,6 @@ const SENTENCES = [
         [
           "C",
           "telovaditi"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "D",
-          "osisiu"
-        ],
-        [
-          "C",
-          "el omes er a bedengek"
-        ],
-        [
-          "B",
-          "er a lberul el tutau"
         ]
       ]
     }
@@ -381605,23 +381033,23 @@ const SENTENCES = [
       "pau": [
         [
           "A",
-          "Ngii a redil"
+          "Ng"
         ],
         [
           "C",
-          "mla mesisiich"
+          "mlo smecher"
         ],
         [
           "B",
-          "a chuarm"
+          "er a tereter"
         ],
         [
           "E",
-          "er a ongeru el"
+          "er tia el mlo merek el"
         ],
         [
           "D",
-          "wikik"
+          "sandei"
         ]
       ]
     }
@@ -386367,24 +385795,20 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Kau"
-        ],
-        [
-          "D",
-          "kirel"
-        ],
-        [
-          "C",
-          "el oleker"
+          "A|D",
+          "Ng kmal kirem"
         ],
         [
           "E",
-          "a betok el"
+          "el menga"
+        ],
+        [
+          "C",
+          "el melim"
         ],
         [
           "B",
-          "ralm"
+          "a ralm"
         ]
       ]
     }
@@ -390159,24 +389583,6 @@ const SENTENCES = [
         [
           "B",
           "pametni telefon"
-        ]
-      ],
-      "pau": [
-        [
-          "D",
-          "Ak"
-        ],
-        [
-          "C",
-          "oleius"
-        ],
-        [
-          "B",
-          "a smart phone"
-        ],
-        [
-          "A",
-          "er a lberul el sils"
         ]
       ]
     }
@@ -394421,24 +393827,6 @@ const SENTENCES = [
           "D",
           "uporabna"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Tia el"
-        ],
-        [
-          "B",
-          "app"
-        ],
-        [
-          "C",
-          "a klou el"
-        ],
-        [
-          "D",
-          "ungil"
-        ]
       ]
     }
   },
@@ -397534,20 +396922,6 @@ const SENTENCES = [
         [
           "B",
           "svet"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "A AI"
-        ],
-        [
-          "C",
-          "a mo meduch"
-        ],
-        [
-          "B",
-          "a beluulechad"
         ]
       ]
     }
@@ -402902,32 +402276,6 @@ const SENTENCES = [
           "F",
           "za Wi-Fi"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ak"
-        ],
-        [
-          "B|C",
-          "diak"
-        ],
-        [
-          "D",
-          "kumdasu"
-        ],
-        [
-          "E",
-          "a"
-        ],
-        [
-          "F",
-          "Wi-Fi"
-        ],
-        [
-          "G",
-          "el password"
-        ]
       ]
     }
   },
@@ -406912,24 +406260,6 @@ const SENTENCES = [
           "C",
           "sam"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Ngii"
-        ],
-        [
-          "D",
-          "mla mengesuch"
-        ],
-        [
-          "B",
-          "a programming"
-        ],
-        [
-          "C",
-          "er ngii el di ngar er ngii"
-        ]
       ]
     }
   },
@@ -410744,24 +410074,6 @@ const SENTENCES = [
         [
           "C",
           "tradicija"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "A omes er a sakura"
-        ],
-        [
-          "D",
-          "a"
-        ],
-        [
-          "B",
-          "Iapan el"
-        ],
-        [
-          "C",
-          "siukang"
         ]
       ]
     }
@@ -414614,24 +413926,6 @@ const SENTENCES = [
         [
           "D",
           "za kitajsko novo leto"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Kid"
-        ],
-        [
-          "C",
-          "monga"
-        ],
-        [
-          "B",
-          "a gyoza"
-        ],
-        [
-          "D",
-          "er a Beches el Rak er a China"
         ]
       ]
     }
@@ -421152,36 +420446,6 @@ const SENTENCES = [
           "F",
           "festivalov"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Er"
-        ],
-        [
-          "B",
-          "tia el"
-        ],
-        [
-          "C",
-          "beluu"
-        ],
-        [
-          "D",
-          "er a rak"
-        ],
-        [
-          "E",
-          "a betok el"
-        ],
-        [
-          "F",
-          "festival"
-        ],
-        [
-          "G",
-          "a ngar er ngii"
-        ]
       ]
     }
   },
@@ -426074,15 +425338,15 @@ const SENTENCES = [
       "pau": [
         [
           "B",
-          "A osisechakl"
+          "A omesubel"
         ],
         [
           "A",
-          "er a tekoi"
+          "a tekoi"
         ],
         [
           "C",
-          "a meketmokl"
+          "a omkais"
         ],
         [
           "D",
@@ -426090,7 +425354,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "tuangel"
+          "chesimer"
         ]
       ]
     }
@@ -429749,15 +429013,15 @@ const SENTENCES = [
         ],
         [
           "C",
-          "merael"
+          "mo"
         ],
         [
           "B",
-          "el mo er a office"
+          "er a obis"
         ],
         [
           "A",
-          "er a bicycle"
+          "el ngar er a rrat"
         ]
       ]
     }
@@ -434693,28 +433957,6 @@ const SENTENCES = [
           "F",
           "križišču"
         ]
-      ],
-      "pau": [
-        [
-          "A",
-          "Chomko"
-        ],
-        [
-          "B",
-          "mengedereder el mo er a klou el medal"
-        ],
-        [
-          "C",
-          "er a"
-        ],
-        [
-          "E",
-          "ulekerael"
-        ],
-        [
-          "F",
-          "el me"
-        ]
       ]
     }
   },
@@ -438636,24 +437878,6 @@ const SENTENCES = [
         [
           "C",
           "postajo"
-        ]
-      ],
-      "pau": [
-        [
-          "A",
-          "A supermarket"
-        ],
-        [
-          "D",
-          "a"
-        ],
-        [
-          "B",
-          "er a uchul a"
-        ],
-        [
-          "C",
-          "station"
         ]
       ]
     }
@@ -443425,20 +442649,16 @@ const SENTENCES = [
       ],
       "pau": [
         [
-          "A",
-          "Ak"
-        ],
-        [
-          "B",
-          "ousbech"
+          "A|B",
+          "Ng soak"
         ],
         [
           "C",
-          "el order"
+          "el omuus"
         ],
         [
           "D",
-          "tia el"
+          "er tia el"
         ],
         [
           "E",
@@ -447245,11 +446465,11 @@ const SENTENCES = [
         ],
         [
           "A",
-          "a tia el"
+          "tia el"
         ],
         [
           "B",
-          "present"
+          "omiange"
         ]
       ]
     },
@@ -450187,20 +449407,6 @@ const SENTENCES = [
         [
           "A",
           "vse"
-        ]
-      ],
-      "pau": [
-        [
-          "B",
-          "Sulang"
-        ],
-        [
-          "C",
-          "er a"
-        ],
-        [
-          "A",
-          "rokui"
         ]
       ]
     }

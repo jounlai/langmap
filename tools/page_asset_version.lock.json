@@ -4,8 +4,8 @@
     "hash": "1fa319fa195e5dd9"
   },
   "data.js": {
-    "version": 141,
-    "hash": "4a13326dac39bd97"
+    "version": 142,
+    "hash": "d0ff028797dd0321"
   },
   "hanmap_data.js": {
     "version": 235,
@@ -20,8 +20,8 @@
     "hash": "33063d013b98f5ce"
   },
   "hub_data.js": {
-    "version": 3,
-    "hash": "b94434e2e8b38bd0"
+    "version": 4,
+    "hash": "fee59463b432cffd"
   },
   "ipa_synth/engine.js": {
     "version": 56,

@@ -21228,11 +21228,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "茶湯"
+          "黑湯"
         ],
         [
           "D",
-          "好喝"
+          "好吃"
         ],
         [
           "C",
@@ -55148,7 +55148,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ཁ་དོག་མེ་ཏོག་"
+          "ཁམ་བུའི་མེ་ཏོག་"
         ],
         [
           "D",
@@ -134441,7 +134441,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "いっぺじょーずぃに"
+          "ありゃーみんじょーずぃに"
         ],
         [
           "C",
@@ -140057,7 +140057,7 @@ const SENTENCES = [
       "akk": [
         [
           "A",
-          "nēbertum"
+          "litkum"
         ],
         [
           "C",
@@ -140376,12 +140376,12 @@ const SENTENCES = [
           "dwg"
         ],
         [
-          "D",
-          "singhgiz it"
+          "B",
+          "singhgiz laeng"
         ],
         [
-          "B",
-          "singhgiz naj"
+          "D",
+          "singhgiz it"
         ]
       ],
       "hmn": [
@@ -147566,7 +147566,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "いっぺ"
+          "ありゃーみん"
         ],
         [
           "D",
@@ -202295,11 +202295,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ぴーさく"
+          "ぴしーぴしー"
         ],
         [
           "D",
-          "なりゅー"
+          "ないぅ"
         ]
       ],
       "ja_rys": [
@@ -243181,7 +243181,7 @@ const SENTENCES = [
         ],
         [
           "C|E",
-          "barjòn"
+          "cvetin"
         ]
       ],
       "br": [
@@ -248680,7 +248680,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "喝"
+          "吃"
         ],
         [
           "E",
@@ -248692,7 +248692,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "茶"
+          "黑湯"
         ]
       ],
       "vi": [
@@ -259325,7 +259325,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "유창허게"
+          "주왈주왈"
         ],
         [
           "D",
@@ -276802,7 +276802,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "palal"
+          "kasno"
         ],
         [
           "D",
@@ -295983,7 +295983,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "덮여 이수다"
+          "더꺼졍 이수다"
         ]
       ],
       "lo": [
@@ -345967,7 +345967,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "nēbertim"
+          "litkim"
         ],
         [
           "C",
@@ -375585,7 +375585,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "先の"
+          "去る"
         ],
         [
           "D",
@@ -389497,7 +389497,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "いっぺ"
+          "ありゃーみん"
         ],
         [
           "D",
@@ -406277,7 +406277,7 @@ const SENTENCES = [
       "mt": [
         [
           "A",
-          "Il-veduta tal-fjuri taċ-ċirasa"
+          "Li tara l-fjuri taċ-ċirasa"
         ],
         [
           "D",
@@ -431645,7 +431645,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "下個"
+          "下蜀芘"
         ],
         [
           "F",

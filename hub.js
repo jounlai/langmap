@@ -83,10 +83,10 @@
             ['timemap.html', 'g-time', '📅', title('timemap', 'time'), about('d_tm'), ''],
             ['ordermap.html', 'g-order', '🔀', navLabel('order'), about('d_wo'), c.woLangs ? num(c.woLangs) + ' ' + s('langs') : ''],
             ['tree.html', 'g-tree', '🌳', (NAV.TREE && (NAV.TREE[ui] || NAV.TREE.en)) || 'Language tree', about('d_tree'), ''],
-            // The language-guessing game (polyglot.html). Its own UI is Japanese and English only.
-            ['polyglot.html?ui=' + (ui === 'ja' ? 'ja' : 'en'), 'g-game', '🎮', ui === 'ja' ? 'ことばハンター' : 'Word Hunter',
-                ui === 'ja' ? '見て・聞いて、どの言語か当てるドット絵ゲーム' : 'A pixel-art game: see or hear a word, guess the language',
-                ui === 'ja' ? 'ゲーム' : 'Game']
+            // The language-guessing game (polyglot.html), in the same 19 UI languages
+            // (title, tagline from polyglot/i18n_src/<ui>.json, tag).
+            (function () { var G = {"ja":["ことばハンター","世界のことばを 見て 当てよう！","ゲーム"],"ko":["단어 헌터","세계의 단어를 보고 맞혀 보자!","게임"],"zh":["词语猎人","看看世界的词语，猜猜是哪种语言！","游戏"],"yue":["字詞獵人","睇吓世界嘅字詞，估吓係咩語言！","遊戲"],"vi":["Thợ Săn Từ Ngữ","Nhìn từ ngữ — đoán xem là tiếng gì!","Trò chơi"],"th":["นักล่าคำศัพท์","ดูคำ แล้วทายว่าเป็นภาษาอะไร!","เกม"],"id":["Pemburu Kata","Lihat katanya — tebak bahasanya!","Permainan"],"hi":["शब्द शिकारी","शब्द देखो — भाषा पहचानो!","खेल"],"en":["Word Hunter","Look at the word — guess the language!","Game"],"de":["Wortjäger","Schau dir das Wort an – rate die Sprache!","Spiel"],"fr":["Chasseur de mots","Regarde le mot, devine la langue !","Jeu"],"it":["Cacciatore di parole","Guarda la parola, indovina la lingua!","Gioco"],"es":["Cazapalabras","¡Mira la palabra y adivina el idioma!","Juego"],"pt":["Caçador de Palavras","Olhe a palavra e adivinhe a língua!","Jogo"],"ru":["Охотник за словами","Посмотри на слово — угадай язык!","Игра"],"uk":["Мисливець за словами","Подивись на слово — вгадай мову!","Гра"],"ar":["صيّاد الكلمات","انظر إلى الكلمة — وخمّن اللغة!","لعبة"],"he":["צייד המילים","תסתכלו על המילה — נחשו את השפה!","משחק"],"sw":["Mwindaji wa Maneno","Tazama neno — kisia ni lugha gani!","Mchezo"]}, g = G[ui] || G.en;
+                return ['polyglot.html?ui=' + (G[ui] ? ui : 'en'), 'g-game', '🎮', g[0], g[1], g[2]]; })()
         ];
         el('hub-maps').innerHTML = maps.map(function (m) {
             return '<a class="hub-map ' + m[1] + '" href="' + m[0] + '"><span class="m-ico" aria-hidden="true">' + m[2] + '</span>'

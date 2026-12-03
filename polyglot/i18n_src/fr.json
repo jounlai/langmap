@@ -1,0 +1,274 @@
+{
+ "str": {
+  "title": "Chasseur de mots",
+  "tagline": "Regarde le mot, devine la langue !",
+  "start": "Jouer",
+  "cont": "Continuer",
+  "stage": "Niveau",
+  "home": "Choisis la partie du monde que tu connais le mieux",
+  "homeSub": "Tu commences par ses langues, puis le monde entier s'ouvre à toi",
+  "go": "C'est parti !",
+  "which": "C'est quelle langue ?",
+  "listen": "Écouter",
+  "right": [
+   "Bravo !",
+   "Super !",
+   "Bien joué !",
+   "En plein dans le mille !",
+   "Génial !"
+  ],
+  "wrong": "Pas tout à fait…",
+  "youChose": "Tu as choisi : {x}",
+  "answerIs": "La réponse",
+  "next": "Suivant ▶",
+  "newLang": "Une nouvelle langue !",
+  "gotIt": "Compris ! ▶",
+  "newBadge": "NOUVEAU",
+  "factRegion": "Où",
+  "factFam": "Famille",
+  "factScript": "Écriture",
+  "factSpeakers": "Locuteurs",
+  "aboutN": "environ {n}",
+  "others": "Le même mot dans les autres choix",
+  "pzTitle": "Puzzle des paires",
+  "pzHelp": "Relie chaque « {w} » à sa langue",
+  "pzHelp2": "Relie chaque mot à sa langue",
+  "clear": "Niveau réussi !",
+  "perfect": "Parfait !",
+  "nextStage": "Niveau suivant ▶",
+  "map": "Carte du monde",
+  "dex": "Collection",
+  "menu": "Titre",
+  "back": "Retour",
+  "over": "Game over",
+  "overSub": "Pas de souci : toutes les langues apprises restent avec toi",
+  "retry": "Rejouer ▶",
+  "hearts": "Cœurs",
+  "score": "Score",
+  "combo": "Combo",
+  "bonus": "Bonus de niveau",
+  "heartBonus": "Cœurs restants",
+  "pzBonus": "Puzzle",
+  "total": "Total",
+  "heartUp": "Cœur +1",
+  "itemGet": "Objet trouvé !",
+  "loupe": "Loupe",
+  "loupeTip": "enlève une mauvaise réponse",
+  "mapItem": "Carte",
+  "mapTip": "montre où on la parle",
+  "regionOpen": "Une nouvelle région est ouverte !",
+  "rankUp": "Nouveau rang !",
+  "collected": "Langues trouvées",
+  "locked": "Encore {n} à trouver",
+  "settings": "Réglages",
+  "voice": "Voix",
+  "female": "femme",
+  "male": "homme",
+  "child": "enfant",
+  "sfx": "Effets sonores",
+  "bgm": "Musique",
+  "on": "oui",
+  "off": "non",
+  "lang": "Langue",
+  "reset": "Tout recommencer à zéro",
+  "resetQ": "Effacer ta partie et tout recommencer ?",
+  "note": "La voix est fabriquée par règles à partir de l'API (alphabet phonétique) : c'est une approximation, pas un enregistrement d'un locuteur natif.",
+  "changeHome": "Changer de région",
+  "toMap": "Retour à LangMap",
+  "words": "Mots",
+  "close": "Fermer",
+  "owlIntro": "{name} : une langue de la région « {region} »."
+ },
+ "regions": {
+  "east": "Asie de l'Est",
+  "se": "Asie du Sud-Est et Pacifique",
+  "south": "Asie du Sud",
+  "mideast": "Moyen-Orient et Asie centrale",
+  "europe": "Europe",
+  "africa": "Afrique",
+  "americas": "Amériques"
+ },
+ "fam": {
+  "Indo-European": "Indo-européen",
+  "Sino-Tibetan": "Sino-tibétain",
+  "Afro-Asiatic": "Afro-asiatique",
+  "Niger-Congo": "Nigéro-congolais",
+  "Austronesian": "Austronésien",
+  "Austroasiatic": "Austroasiatique",
+  "Kra-Dai": "Kra-daï",
+  "Turkic": "Turc",
+  "Dravidian": "Dravidien",
+  "Uralic": "Ouralien",
+  "Japonic": "Japonique",
+  "Koreanic": "Coréanique",
+  "Nilo-Saharan": "Nilo-saharien",
+  "Creole": "Créole",
+  "Mongolic": "Mongol",
+  "Quechuan": "Quechua",
+  "Mayan": "Maya",
+  "Tupian": "Tupi",
+  "Aymaran": "Aymara",
+  "Kartvelian": "Kartvélien",
+  "Hmong-Mien": "Hmong-mien",
+  "NE Caucasian": "Caucasien du Nord-Est",
+  "NW Caucasian": "Caucasien du Nord-Ouest",
+  "Songhai": "Songhaï",
+  "Language isolate": "Isolat linguistique"
+ },
+ "br": {
+  "Germanic": "Germanique",
+  "Romance": "Roman",
+  "Slavic": "Slave",
+  "Baltic": "Balte",
+  "Celtic": "Celtique",
+  "Indo-Aryan": "Indo-aryen",
+  "Iranian": "Iranien",
+  "Hellenic": "Grec",
+  "Armenian": "Arménien",
+  "Albanian": "Albanais",
+  "Semitic": "Sémitique",
+  "Cushitic": "Couchitique",
+  "Berber": "Berbère",
+  "Chadic": "Tchadique",
+  "Omotic": "Omotique",
+  "Bantu": "Bantou",
+  "Mande": "Mandé",
+  "Kwa": "Kwa",
+  "Gur": "Gur",
+  "Volta-Niger": "Volta-Niger",
+  "Senegambian": "Sénégambien",
+  "Nilotic": "Nilotique",
+  "Sinitic": "Chinois",
+  "Bodish": "Tibétique",
+  "Burm": "Lolo-birman",
+  "Karenic": "Karen",
+  "Tai": "Taï",
+  "Munda": "Munda",
+  "Khmer": "Khmer",
+  "Vietic": "Viet",
+  "Palaungic": "Palaung",
+  "Philippine": "Philippin",
+  "Malayic": "Malaïque",
+  "Sulawesi": "Sulawesi",
+  "Oceanic": "Océanien",
+  "Oghuz": "Oghouze",
+  "Kipchak": "Kiptchak"
+ },
+ "script": {
+  "Latin": [
+   "Alphabet latin",
+   "A B C : l'alphabet du français aussi"
+  ],
+  "Cyrillic": [
+   "Cyrillique",
+   "avec des lettres comme Я et Ж"
+  ],
+  "Greek": [
+   "Alphabet grec",
+   "α β γ : les lettres grecques"
+  ],
+  "Arabic": [
+   "Écriture arabe",
+   "de droite à gauche, lettres attachées"
+  ],
+  "Hebrew": [
+   "Écriture hébraïque",
+   "de droite à gauche, lettres plutôt carrées"
+  ],
+  "Devanagari": [
+   "Devanagari",
+   "une ligne passe au-dessus des lettres"
+  ],
+  "Bengali": [
+   "Écriture bengalie",
+   "une ligne en haut avec de petits triangles"
+  ],
+  "Gurmukhi": [
+   "Gurmukhi",
+   "une ligne en haut et des formes carrées"
+  ],
+  "Gujarati": [
+   "Écriture gujarati",
+   "comme la devanagari, mais sans ligne en haut"
+  ],
+  "Odia": [
+   "Écriture odia",
+   "chaque lettre porte un chapeau rond"
+  ],
+  "Tamil": [
+   "Écriture tamoule",
+   "formes anguleuses avec des boucles"
+  ],
+  "Telugu": [
+   "Écriture télougou",
+   "lettres rondes avec une petite coche en haut"
+  ],
+  "Kannada": [
+   "Écriture kannada",
+   "lettres rondes, très proches du télougou"
+  ],
+  "Malayalam": [
+   "Écriture malayalam",
+   "plein de boucles attachées"
+  ],
+  "Sinhala": [
+   "Écriture cingalaise",
+   "lettres rondes et bouclées"
+  ],
+  "Thai": [
+   "Écriture thaïe",
+   "lettres avec de petits ronds (○)"
+  ],
+  "Lao": [
+   "Écriture lao",
+   "lettres arrondies, comme le thaï"
+  ],
+  "Tibetan": [
+   "Écriture tibétaine",
+   "un point (་) entre les syllabes"
+  ],
+  "Myanmar": [
+   "Écriture birmane",
+   "des ronds à côté des ronds"
+  ],
+  "Georgian": [
+   "Écriture géorgienne",
+   "ა ბ გ : des lettres rondes et sympas"
+  ],
+  "Armenian": [
+   "Écriture arménienne",
+   "ա բ գ : plein d'arches"
+  ],
+  "Hangul": [
+   "Hangeul",
+   "des blocs carrés avec ○ et ㅏ dedans"
+  ],
+  "Ethiopic": [
+   "Écriture éthiopienne",
+   "chaque lettre a une petite marque en plus"
+  ],
+  "Khmer": [
+   "Écriture khmère",
+   "de petites lettres pendent sous la ligne"
+  ],
+  "Japanese": [
+   "Kanji + kana",
+   "kanji, hiragana et katakana mélangés"
+  ],
+  "Han": [
+   "Caractères chinois",
+   "écrit seulement en caractères chinois"
+  ]
+ },
+ "ranks": [
+  "Œuf de mots",
+  "Petit explorateur",
+  "Chasseur de mots",
+  "Voyageur des mots",
+  "Expert des mots",
+  "Polyglotte",
+  "Sage des mots",
+  "Roi de Babel",
+  "Polyglotte légendaire"
+ ]
+}

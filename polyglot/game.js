@@ -12,11 +12,48 @@
  *     regions from stage 4, further ones from 7 and 10 (DIST below)
  * One wrong choice in three is kept "easy" so a good guess can still win.
  *
- * Audio: ipa_synth/engine.js renders the cell's IPA; it is fetched on the first
- * tap (the start button) so the title screen stays light.
+ * Text: polyglot/i18n/<ui>.js (19 UI languages; strings, language names and
+ * word labels), loaded before boot together with en.js as the fallback.
+ *
+ * Audio: ipa_synth/engine.js renders the cell's IPA on the speaker buttons; it
+ * is fetched on the first tap. BGM is polyglot/music.js. On iOS the page's
+ * audio is switched to "playback" (or a silent <audio> loop runs) so that the
+ * ring/silent switch does not mute the game.
  */
 (function () {
     'use strict';
+    const UIS = [['ja', '日本語'], ['ko', '한국어'], ['zh', '中文'], ['yue', '粵語'], ['vi', 'Tiếng Việt'], ['th', 'ไทย'],
+        ['id', 'Indonesia'], ['hi', 'हिन्दी'], ['en', 'English'], ['de', 'Deutsch'], ['fr', 'Français'], ['it', 'Italiano'],
+        ['es', 'Español'], ['pt', 'Português'], ['ru', 'Русский'], ['uk', 'Українська'], ['ar', 'العربية'], ['he', 'עברית'], ['sw', 'Kiswahili']];
+    const UI_OK = new Set(UIS.map(u => u[0]));
+    const UI = (() => {
+        try {
+            const q = new URLSearchParams(location.search).get('ui') || new URLSearchParams(location.hash.slice(1)).get('ui');
+            if (UI_OK.has(q)) return q;
+            const saved = JSON.parse(localStorage.getItem('pq_save_v1') || '{}').ui;
+            if (UI_OK.has(saved)) return saved;
+        } catch (_) {}
+        for (const l of navigator.languages || [navigator.language || 'en']) {
+            const b = String(l).toLowerCase();
+            if (/^zh-(hk|mo)|^yue/.test(b)) return 'yue';
+            if (b === 'iw' || b.startsWith('iw-')) return 'he';
+            if (b === 'in' || b.startsWith('in-')) return 'id';
+            const k = b.split('-')[0];
+            if (UI_OK.has(k)) return k;
+        }
+        return 'en';
+    })();
+    const I18N = {};
+    function loadScript(src) {
+        return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+    }
+    const IV = '?v=4';
+    async function loadI18n(ui) {
+        try { await loadScript('/polyglot/i18n/' + ui + '.js' + IV); I18N[ui] = window.PQ_I18N; } catch (_) {}
+    }
+    Promise.all([loadI18n('en')]).then(() => UI !== 'en' ? loadI18n(UI) : null).then(boot);
+
+    function boot() {
     const D = window.PQ_DATA;
     const SPR = window.PQ_SPRITES;
     const $ = (s, el) => (el || document).querySelector(s);
@@ -24,86 +61,35 @@
     const rnd = n => Math.floor(Math.random() * n);
     const pick = a => a[rnd(a.length)];
     const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-    const wait = ms => new Promise(r => setTimeout(r, ms));
 
     // ------------------------------------------------------------------ text
-    const UI = (() => {
-        try {
-            const q = new URLSearchParams(location.search).get('ui') || new URLSearchParams(location.hash.slice(1)).get('ui');
-            if (q === 'ja' || q === 'en') return q;
-            const saved = JSON.parse(localStorage.getItem('pq_save_v1') || '{}').ui;
-            if (saved === 'ja' || saved === 'en') return saved;
-        } catch (_) {}
-        return /^ja\b/i.test(navigator.language || '') ? 'ja' : 'en';
-    })();
-    const STR = {
-        ja: {
-            title: 'ことばハンター', tagline: '世界のことばを 見て・聞いて 当てよう！',
-            start: 'はじめる', cont: 'つづきから', stage: 'ステージ', home: 'とくいな地域を えらんでね',
-            homeSub: 'えらんだ地域の ことばから はじまって、だんだん 世界に 広がるよ',
-            modeQ: 'あそびかた', see: '見て聞く', seeSub: '文字と発音', hear: '聞くだけ', hearSub: '発音だけ（むずかしい）',
-            go: 'しゅっぱつ！', which: 'どの言語かな？', listen: 'きく', again: 'もう一回',
-            right: ['せいかい！', 'すごい！', 'やったね！', 'ばっちり！', 'てんさい！'], wrong: 'ざんねん…',
-            next: 'つぎへ ▶', newLang: 'あたらしい ことば！', gotIt: 'おぼえた！ ▶', newBadge: 'NEW',
-            facts: { fam: 'なかま', script: '文字', speakers: '話す人', region: 'ところ' },
-            others: 'ほかの言語では', pzTitle: 'ペアあわせ パズル', pzHelp: '同じ「{w}」を、言語とむすぼう',
-            pzHelp2: 'ことばと 言語を むすぼう', clear: 'ステージ クリア！', perfect: 'パーフェクト！',
-            nextStage: 'つぎの ステージ ▶', map: 'せかいちず', dex: 'ずかん', menu: 'メニュー', back: 'もどる',
-            over: 'ゲームオーバー', overSub: 'だいじょうぶ！ おぼえたことばは のこっているよ', retry: 'もういちど ▶',
-            hearts: 'ハート', score: 'スコア', combo: 'コンボ', bonus: 'クリアボーナス', heartBonus: 'のこりハート',
-            pzBonus: 'パズル', total: 'ごうけい', heartUp: 'ハート +1', itemGet: 'アイテム ゲット！',
-            loupe: 'ルーペ', loupeTip: 'まちがいを 1つ けす', mapItem: 'ちず', mapTip: 'どこの ことばか 見る',
-            peek: 'のぞく', peekTip: '文字を 見る', regionOpen: 'あたらしい 地域が ひらいた！',
-            rankUp: 'ランクアップ！', collected: 'あつめた言語', locked: 'あと {n} 言語', settings: 'せってい',
-            voice: '声', female: '女声', male: '男声', child: '子ども', sfx: '効果音', on: 'オン', off: 'オフ', lang: '言語 / Language',
-            reset: 'さいしょから やりなおす', resetQ: 'セーブを けして さいしょから はじめますか？', note: '音声は IPA（発音記号）から規則で合成した近似音です。ネイティブの発音とは ちがうところが あります。',
-            changeHome: '地域・あそびかたを かえる', toMap: 'LangMap にもどる', words: 'ことば', close: 'とじる',
-            owlIntro: '{name}は {region}で 話されているよ。', tapToStart: 'タップして スタート',
-            speakersN: n => n >= 1e8 ? `約${(n / 1e8).toFixed(n >= 1e9 ? 0 : 1).replace(/\.0$/, '')}億人` : n >= 1e4 ? `約${Math.round(n / 1e4).toLocaleString('ja')}万人` : `約${n.toLocaleString('ja')}人`,
-        },
-        en: {
-            title: 'Word Hunter', tagline: 'See it, hear it — guess the language!',
-            start: 'Start', cont: 'Continue', stage: 'Stage', home: 'Pick the part of the world you know best',
-            homeSub: 'You start with its languages, and the world opens up from there',
-            modeQ: 'How to play', see: 'See & hear', seeSub: 'writing + sound', hear: 'Hear only', hearSub: 'sound only (harder)',
-            go: "Let's go!", which: 'Which language is it?', listen: 'Listen', again: 'Again',
-            right: ['Correct!', 'Great!', 'Nice!', 'Spot on!', 'Genius!'], wrong: 'Not quite…',
-            next: 'Next ▶', newLang: 'A new language!', gotIt: 'Got it! ▶', newBadge: 'NEW',
-            facts: { fam: 'Family', script: 'Writing', speakers: 'Speakers', region: 'Where' },
-            others: 'In the other languages', pzTitle: 'Pair puzzle', pzHelp: 'Match each “{w}” to its language',
-            pzHelp2: 'Match each word to its language', clear: 'Stage clear!', perfect: 'Perfect!',
-            nextStage: 'Next stage ▶', map: 'World map', dex: 'Collection', menu: 'Menu', back: 'Back',
-            over: 'Game over', overSub: "Don't worry — every language you learned stays with you", retry: 'Try again ▶',
-            hearts: 'Hearts', score: 'Score', combo: 'Combo', bonus: 'Clear bonus', heartBonus: 'Hearts left',
-            pzBonus: 'Puzzle', total: 'Total', heartUp: 'Heart +1', itemGet: 'Item get!',
-            loupe: 'Loupe', loupeTip: 'remove one wrong answer', mapItem: 'Map', mapTip: 'see where it is spoken',
-            peek: 'Peek', peekTip: 'see the writing', regionOpen: 'A new region opened!',
-            rankUp: 'Rank up!', collected: 'Languages found', locked: '{n} more to find', settings: 'Settings',
-            voice: 'Voice', female: 'female', male: 'male', child: 'child', sfx: 'Sound effects', on: 'on', off: 'off', lang: 'Language / 言語',
-            reset: 'Start over from scratch', resetQ: 'Erase your progress and start over?', note: 'The voice is synthesized from the IPA by rule: an approximation, not a native recording.',
-            changeHome: 'Change region / mode', toMap: 'Back to LangMap', words: 'Words', close: 'Close',
-            owlIntro: '{name} is spoken in {region}.', tapToStart: 'Tap to start',
-            speakersN: n => n >= 1e9 ? `${(n / 1e9).toFixed(1).replace(/\.0$/, '')} billion` : n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, '')} million` : n >= 1e3 ? `${Math.round(n / 1e3)} thousand` : String(n),
-        },
-    };
+    const L10 = I18N[UI] || I18N.en || {}, EN = I18N.en || {};
+    const sect = k => Object.assign({}, EN[k] || {}, L10[k] || {});
+    const STR = sect('str');
     const T = (k, vars) => {
-        let s = STR[UI][k] ?? STR.en[k] ?? k;
+        let s = STR[k] ?? k;
         if (vars && typeof s === 'string') for (const [a, b] of Object.entries(vars)) s = s.split('{' + a + '}').join(b);
         return s;
     };
-    document.documentElement.lang = UI;
+    const RTL = UI === 'ar' || UI === 'he';
+    document.documentElement.lang = UI === 'yue' ? 'zh-HK' : UI;
+    document.documentElement.dir = RTL ? 'rtl' : 'ltr';
+    document.title = T('title') + ' | LangMap';
+    const NUM_LOCALE = UI === 'yue' ? 'zh-HK' : UI;
+    const speakersText = n => {
+        let v;
+        try { v = new Intl.NumberFormat(NUM_LOCALE, { notation: 'compact', compactDisplay: 'long', maximumFractionDigits: 1 }).format(n); }
+        catch (_) { v = n.toLocaleString(); }
+        return T('aboutN', { n: v });
+    };
 
     const REGIONS = [
-        { k: 'east', em: '🏯', ja: '東アジア', en: 'East Asia' },
-        { k: 'se', em: '🌴', ja: '東南アジア・太平洋', en: 'Southeast Asia & the Pacific' },
-        { k: 'south', em: '🪷', ja: '南アジア', en: 'South Asia' },
-        { k: 'mideast', em: '🐪', ja: '中東・中央アジア', en: 'Middle East & Central Asia' },
-        { k: 'europe', em: '🏰', ja: 'ヨーロッパ', en: 'Europe' },
-        { k: 'africa', em: '🦁', ja: 'アフリカ', en: 'Africa' },
-        { k: 'americas', em: '🌎', ja: 'アメリカ大陸', en: 'The Americas' },
+        { k: 'east', em: '🏯' }, { k: 'se', em: '🌴' }, { k: 'south', em: '🪷' }, { k: 'mideast', em: '🐪' },
+        { k: 'europe', em: '🏰' }, { k: 'africa', em: '🦁' }, { k: 'americas', em: '🌎' },
     ];
+    const REG_NAME = sect('regions');
     const REG = Object.fromEntries(REGIONS.map(r => [r.k, r]));
-    const regName = k => (REG[k] || {})[UI] || k;
+    const regName = k => REG_NAME[k] || k;
     // How far each region is from a home region: 0 home, 1 neighbour, 2, 3 far.
     const DIST = {
         east:     { east: 0, se: 1, south: 2, mideast: 2, europe: 3, africa: 3, americas: 3 },
@@ -117,67 +103,27 @@
     // Languages that are at home in a region they are not pinned in.
     const HOME_EXTRA = { americas: ['en', 'es', 'pt', 'fr'], africa: ['fr', 'en', 'pt'] };
 
-    const FAM_JA = {
-        'Indo-European': '印欧語族', 'Sino-Tibetan': 'シナ・チベット語族', 'Afro-Asiatic': 'アフロ・アジア語族',
-        'Niger-Congo': 'ニジェール・コンゴ語族', 'Austronesian': 'オーストロネシア語族', 'Austroasiatic': 'オーストロアジア語族',
-        'Kra-Dai': 'タイ・カダイ語族', 'Turkic': 'テュルク語族', 'Dravidian': 'ドラヴィダ語族', 'Uralic': 'ウラル語族',
-        'Japonic': '日琉語族', 'Koreanic': '朝鮮語族', 'Nilo-Saharan': 'ナイル・サハラ語族', 'Creole': 'クレオール語',
-        'Mongolic': 'モンゴル語族', 'Quechuan': 'ケチュア語族', 'Mayan': 'マヤ語族', 'Tupian': 'トゥピ語族',
-        'Aymaran': 'アイマラ語族', 'Kartvelian': '南コーカサス語族', 'Hmong-Mien': 'ミャオ・ヤオ語族',
-        'NE Caucasian': '北東コーカサス語族', 'NW Caucasian': '北西コーカサス語族', 'Songhai': 'ソンガイ語族', 'Language isolate': '孤立した言語',
-    };
-    const BR_JA = {
-        Germanic: 'ゲルマン語派', Romance: 'ロマンス語派', Slavic: 'スラヴ語派', Baltic: 'バルト語派', Celtic: 'ケルト語派',
-        'Indo-Aryan': 'インド・アーリア語派', Iranian: 'イラン語派', Hellenic: 'ギリシャ語派', Armenian: 'アルメニア語派',
-        Albanian: 'アルバニア語派', Semitic: 'セム語派', Cushitic: 'クシ語派', Berber: 'ベルベル語派', Chadic: 'チャド語派',
-        Bantu: 'バントゥー諸語', Mande: 'マンデ諸語', Sinitic: '中国語派', Bodish: 'チベット諸語', Burm: 'ビルマ諸語', Tai: 'タイ諸語',
-        Munda: 'ムンダ諸語', Khmer: 'クメール諸語', Philippine: 'フィリピン諸語', Malayic: 'マレー諸語', Oceanic: 'オセアニア諸語',
-    };
-    const SCRIPT = {
-        Latin: ['ラテン文字（アルファベット）', 'Latin alphabet', 'A B C の アルファベットだよ'],
-        Cyrillic: ['キリル文字', 'Cyrillic', 'Я や Ж が 出てくる キリル文字だよ'],
-        Greek: ['ギリシャ文字', 'Greek alphabet', 'α β γ の ギリシャ文字だよ'],
-        Arabic: ['アラビア文字', 'Arabic script', '右から左へ、つながって 書く文字だよ'],
-        Hebrew: ['ヘブライ文字', 'Hebrew script', '右から左へ 書く、四角っぽい文字だよ'],
-        Devanagari: ['デーヴァナーガリー文字', 'Devanagari', '上に 横線が すーっと 通っているよ'],
-        Bengali: ['ベンガル文字', 'Bengali script', '上の横線に、三角の かざりが あるよ'],
-        Gurmukhi: ['グルムキー文字', 'Gurmukhi', '上に横線、四角っぽい 形だよ'],
-        Gujarati: ['グジャラート文字', 'Gujarati script', 'デーヴァナーガリーに にているけど、上の線が ないよ'],
-        Odia: ['オディア文字', 'Odia script', '上に まるい ぼうしを かぶっているよ'],
-        Tamil: ['タミル文字', 'Tamil script', 'かくかく・くるっと した 形だよ'],
-        Telugu: ['テルグ文字', 'Telugu script', 'まるい形に、上に チェックマークが のるよ'],
-        Kannada: ['カンナダ文字', 'Kannada script', 'テルグ文字に そっくりの まるい文字だよ'],
-        Malayalam: ['マラヤーラム文字', 'Malayalam script', 'まるが いくつも つながった 形だよ'],
-        Sinhala: ['シンハラ文字', 'Sinhala script', 'ぐるぐる まるい 文字だよ'],
-        Thai: ['タイ文字', 'Thai script', '小さな わっか（○）が ついた 文字だよ'],
-        Lao: ['ラオ文字', 'Lao script', 'タイ文字に にた、まるっこい 文字だよ'],
-        Tibetan: ['チベット文字', 'Tibetan script', '文字の あいだに 点（་）が 入るよ'],
-        Myanmar: ['ビルマ文字', 'Burmese script', 'まる と まる が ならんだ 文字だよ'],
-        Georgian: ['ジョージア文字', 'Georgian script', 'ა ბ გ … まるくて かわいい 文字だよ'],
-        Armenian: ['アルメニア文字', 'Armenian script', 'ա բ գ … アーチの 多い 文字だよ'],
-        Hangul: ['ハングル', 'Hangul', '四角い ブロックに ○ や ㅏ が 入っているよ'],
-        Ethiopic: ['エチオピア文字', 'Ethiopic script', 'ひとつひとつに 小さな かざりが ついているよ'],
-        Khmer: ['クメール文字', 'Khmer script', '文字の 下に、小さな 文字が ぶらさがるよ'],
-        Japanese: ['漢字・ひらがな・カタカナ', 'kanji + kana', 'ひらがな・カタカナ・漢字を まぜて 書くよ'],
-        Han: ['漢字', 'Chinese characters', '漢字だけで 書くよ'],
-        Thaana: ['ターナ文字', 'Thaana', '右から左へ 書く、点の多い 文字だよ'],
-    };
-    const scriptName = k => (SCRIPT[k] || [k, k])[UI === 'ja' ? 0 : 1];
+    const FAM = sect('fam'), BR = sect('br'), SCRIPT = sect('script');
+    const scriptName = k => (SCRIPT[k] || [k])[0];
+    const scriptHint = k => (SCRIPT[k] || [])[1] || '';
 
     // ------------------------------------------------------------------ data
     const LANGS = D.langs.map((a, i) => ({ i, code: a[0], region: a[1], fam: a[2], br: a[3], script: a[4], sp: a[5], lat: a[6], lng: a[7], names: a[8], native: a[9], cells: a[10] }));
     const BY = Object.fromEntries(LANGS.map(l => [l.code, l]));
     const WORDS = D.words.map(([id, em, lab], i) => ({ i, id, em, lab }));
-    const langName = l => l.names[UI] || l.names.en || l.code;
-    const wordLabel = w => w.lab[UI] || w.lab.en || w.id;
+    const LNAME = L10.langs || {}, WLAB = L10.words || {};
+    const langName = l => LNAME[l.code] || l.names.en || l.code;
+    const wordLabel = w => WLAB[w.id] || w.lab.en || w.id;
     const norm = s => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
     const sim = (a, b) => (a.script === b.script ? 2 : 0) + (a.fam === b.fam ? 2 : 0) + (a.fam === b.fam && a.br === b.br && a.br !== a.fam ? 1 : 0) + (a.region === b.region ? 1 : 0);
 
     // ------------------------------------------------------------------ save
     const KEY = 'pq_save_v1';
-    const fresh = () => ({ v: 1, ui: UI, home: null, mode: 'see', stage: 1, score: 0, best: 0, dex: {}, stars: {}, items: { loupe: 2, map: 1, peek: 1 }, voice: 'female', sfx: true, rank: 0 });
+    const fresh = () => ({ v: 1, ui: UI, home: null, mode: 'see', stage: 1, score: 0, best: 0, dex: {}, stars: {}, items: { loupe: 2, map: 1 }, voice: 'female', sfx: true, bgm: true, rank: 0 });
     let S;
     try { S = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (_) { S = fresh(); }
+    // 'hear only' mode was removed: TTS alone was too hard to make out
+    S.mode = 'see'; if (S.items) delete S.items.peek;
     const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (_) {} };
 
     // ------------------------------------------------------------------ progression
@@ -222,17 +168,31 @@
     })();
     const nChoices = s => s <= 2 ? 2 : s <= 5 ? 3 : s <= 9 ? 4 : 5;
     const band = s => s <= 2 ? [0, 0] : s <= 4 ? [0, 1] : s <= 6 ? [1, 2] : s <= 9 ? [1, 3] : s <= 13 ? [2, 4] : s <= 19 ? [3, 5] : [3, 6];
-    const RANKS = [
-        [0, 'ことばの たまご', 'Word Egg'], [5, 'みならい たんけんか', 'Junior Explorer'], [12, 'ことば ハンター', 'Word Hunter'],
-        [25, 'ことばの たびびと', 'Word Traveller'], [45, 'ことばの 名人', 'Word Expert'], [80, 'ポリグロット', 'Polyglot'],
-        [130, 'ことばの けんじゃ', 'Word Sage'], [200, 'バベルの 王', 'Monarch of Babel'], [300, 'でんせつの ポリグロット', 'Legendary Polyglot'],
-    ];
+    const RANK_AT = [0, 5, 12, 25, 45, 80, 130, 200, 300];
+    const RANK_NAMES = (L10.ranks && L10.ranks.length === 9) ? L10.ranks : EN.ranks || [];
     const dexCount = () => Object.keys(S.dex).length;
-    const rankIdx = () => { let r = 0; RANKS.forEach((x, i) => { if (dexCount() >= x[0]) r = i; }); return r; };
-    const rankName = i => RANKS[i][UI === 'ja' ? 1 : 2];
+    const rankIdx = () => { let r = 0; RANK_AT.forEach((x, i) => { if (dexCount() >= x) r = i; }); return r; };
+    const rankName = i => RANK_NAMES[i] || '';
 
     // ------------------------------------------------------------------ audio
-    let AC = null, engineP = null, speechSrc = null;
+    /* Phones in silent mode: a page's sound is "ambient" by default, and iOS
+     * mutes ambient sound with the ring/silent switch. Declaring "playback"
+     * (navigator.audioSession, iOS 16.4+) or, on older iOS, looping a silent
+     * <audio> element makes the game audible like a video would be. Both need a
+     * user gesture, and both are lost when the page goes to the background, so
+     * they are redone on the next tap after a return. */
+    const SILENT_WAV = 'data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA';
+    let AC = null, engineP = null, speechSrc = null, silentEl = null, MUS = null, unlocked = false, pageHidden = false;
+    function playbackSession() {
+        try { if (navigator.audioSession) { navigator.audioSession.type = 'playback'; return; } } catch (_) {}
+        const play = el => { try { const p = el.play(); if (p && p.catch) p.catch(() => {}); } catch (_) {} };
+        if (!silentEl) {
+            silentEl = new Audio(SILENT_WAV);
+            silentEl.loop = true; silentEl.volume = 1;      // muted / volume 0 would not switch the session
+            silentEl.setAttribute('playsinline', '');
+        }
+        if (silentEl.paused) play(silentEl);
+    }
     function audio() {
         try {
             if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)();
@@ -240,15 +200,46 @@
         } catch (_) {}
         return AC;
     }
+    function unlock() {
+        if (document.hidden || pageHidden) return;
+        playbackSession();
+        const ac = audio();
+        if (!ac) return;
+        if (!unlocked) {
+            unlocked = true;
+            try { const b = ac.createBuffer(1, 1, 22050), src = ac.createBufferSource(); src.buffer = b; src.connect(ac.destination); src.start(0); } catch (_) {}
+        }
+        syncMusic();
+    }
+    // every tap re-arms the session: cheap, and it covers returns from the background
+    ['pointerdown', 'touchend', 'keydown'].forEach(ev => addEventListener(ev, unlock, { passive: true, capture: true }));
+    function pauseAll() {
+        if (MUS) MUS.stop();
+        if (silentEl) silentEl.pause();
+        if (AC && AC.state === 'running') AC.suspend().catch(() => {});
+    }
+    document.addEventListener('visibilitychange', () => { if (document.hidden) pauseAll(); else if (unlocked) unlock(); });
+    addEventListener('pagehide', () => { pageHidden = true; pauseAll(); });
+    addEventListener('pageshow', () => { pageHidden = false; if (unlocked) unlock(); });
+
+    // BGM: which track the current screen wants ('title', 'puzzle', ['stage', n] or null)
+    let wantMusic = null;
+    function music(w) { wantMusic = w; syncMusic(); }
+    function syncMusic() {
+        if (!AC || !unlocked || !window.PQ_MUSIC) return;
+        if (!MUS) MUS = window.PQ_MUSIC.create(AC);
+        if (!S.bgm || !wantMusic || document.hidden || pageHidden) { MUS.stop(); return; }
+        if (Array.isArray(wantMusic)) MUS.play(wantMusic[0], wantMusic[1]); else MUS.play(wantMusic);
+    }
+    let duckTimer = null;
+    function duckFor(sec) {
+        if (!MUS) return;
+        MUS.duck(true); clearTimeout(duckTimer);
+        duckTimer = setTimeout(() => MUS && MUS.duck(false), sec * 1000 + 250);
+    }
     function loadEngine() {
         if (window.IPASynth) return Promise.resolve();
-        return engineP || (engineP = new Promise((res, rej) => {
-            const s = document.createElement('script');
-            s.src = '/ipa_synth/engine.js?v=56';
-            s.onload = () => res();
-            s.onerror = () => { engineP = null; rej(new Error('engine')); };
-            document.head.appendChild(s);
-        }));
+        return engineP || (engineP = loadScript('/ipa_synth/engine.js?v=56').catch(e => { engineP = null; throw e; }));
     }
     async function say(ipa, code) {
         const ac = audio();
@@ -262,6 +253,7 @@
         const src = ac.createBufferSource(); src.buffer = buf; src.connect(ac.destination);
         src.start(ac.currentTime + .03);
         speechSrc = src;
+        duckFor(buf.duration);
         return p.T;
     }
     function tone(f, t, dur, type, vol, f2) {
@@ -435,40 +427,36 @@
     function hideHud() { $('#hud').hidden = true; $('#combo').textContent = ''; }
 
     function titleScreen() {
-        hideHud(); SC.theme = 'title'; SC.owl = true; SC.mon.on = false; heroAct('idle');
+        hideHud(); SC.theme = 'title'; SC.owl = true; SC.mon.on = false; heroAct('idle'); music('title');
         const has = !!S.home;
         view(`
           <div class="title"><div class="logo" role="heading" aria-level="2">${esc(T('title'))}</div><p>${esc(T('tagline'))}</p></div>
-          ${has ? `<button class="px btn primary" id="cont">${esc(T('cont'))}<small>${esc(T('stage'))} ${S.stage} · ${esc(rankName(rankIdx()))}</small></button>` : ''}
-          <button class="px btn ${has ? '' : 'primary'}" id="new">${esc(has ? T('changeHome') : T('start'))}</button>
+          ${has ? `<button class="px btn primary big" id="cont">${esc(T('cont'))}<small>${esc(T('stage'))} ${S.stage} · ${esc(rankName(rankIdx()))}</small></button>` : ''}
+          <button class="px btn ${has ? '' : 'primary big'}" id="new">${esc(has ? T('changeHome') : T('start'))}</button>
           ${has ? `<div class="row"><button class="px btn" id="map">🗺 ${esc(T('map'))}</button><button class="px btn" id="dex">📖 ${esc(T('dex'))}</button></div>` : ''}
           <button class="px btn" id="set">⚙ ${esc(T('settings'))}</button>
           <p class="small">${esc(T('note'))}<br><a href="/">${esc(T('toMap'))}</a></p>`);
-        if (has) { $('#cont').onclick = () => { audio(); loadEngine().catch(() => {}); SFX.tap(); startStage(S.stage); }; $('#map').onclick = () => mapScreen(); $('#dex').onclick = () => dexScreen(); }
-        $('#new').onclick = () => { audio(); loadEngine().catch(() => {}); SFX.tap(); setupScreen(); };
+        if (has) { $('#cont').onclick = () => { loadEngine().catch(() => {}); SFX.tap(); startStage(S.stage); }; $('#map').onclick = () => mapScreen(); $('#dex').onclick = () => dexScreen(); }
+        $('#new').onclick = () => { loadEngine().catch(() => {}); SFX.tap(); setupScreen(); };
         $('#set').onclick = () => settings();
     }
 
     function setupScreen() {
-        let home = S.home || null, mode = S.mode || 'see';
+        let home = S.home || null;
         const draw = () => {
             view(`
               <p class="subhead">${esc(T('home'))}</p>
-              <div class="grid2">${REGIONS.map(r => `<button class="px region ${home === r.k ? 'sel' : ''}" data-r="${r.k}"><span class="em">${r.em}</span>${esc(r[UI])}</button>`).join('')}</div>
+              <div class="grid2 regions">${REGIONS.map(r => `<button class="px region ${home === r.k ? 'sel' : ''}" data-r="${r.k}" aria-pressed="${home === r.k}"><span class="em">${r.em}</span>${esc(regName(r.k))}</button>`).join('')}</div>
               <p class="small">${esc(T('homeSub'))}</p>
-              <p class="subhead">${esc(T('modeQ'))}</p>
-              <div class="modes">
-                <button class="px mode ${mode === 'see' ? 'sel' : ''}" data-m="see"><span class="em">👀🔊</span>${esc(T('see'))}<br><small>${esc(T('seeSub'))}</small></button>
-                <button class="px mode ${mode === 'hear' ? 'sel' : ''}" data-m="hear"><span class="em">🔊</span>${esc(T('hear'))}<br><small>${esc(T('hearSub'))}</small></button>
-              </div>
-              <button class="px btn primary" id="go" ${home ? '' : 'disabled'}>${esc(T('go'))}</button>
-              <button class="px btn ghost" id="back">${esc(T('back'))}</button>`);
+              <div class="dock">
+                <button class="px btn primary" id="go" ${home ? '' : 'disabled'}>${esc(T('go'))}</button>
+                <button class="px btn ghost" id="back">${esc(T('back'))}</button>
+              </div>`);
             scr.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { SFX.tap(); home = b.dataset.r; SC.theme = home; draw(); });
-            scr.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { SFX.tap(); mode = b.dataset.m; draw(); });
             $('#go').onclick = () => {
                 if (!home) return;
                 if (home !== S.home) { S.stage = 1; S.stars = {}; }   // the collection stays; the road starts over
-                S.home = home; S.mode = mode; save(); startStage(S.stage);
+                S.home = home; save(); startStage(S.stage);
             };
             $('#back').onclick = titleScreen;
         };
@@ -495,7 +483,7 @@
         R = { stage: s, intro, pool, qs: order.map(c => ({ code: c })), qi: 0, log: [], hearts, maxShown: hearts, combo: 0, score: S.score || 0, stageScore: 0, wrong: 0, extra: 0, usedWords: [] };
         SC.theme = BY[intro[intro.length - 1]] ? BY[intro[intro.length - 1]].region : S.home;
         SC.owl = true; SC.mon.on = false;
-        drawHud();
+        drawHud(); music(['stage', s - 1]);
         introScreen(0);
     }
 
@@ -509,21 +497,20 @@
     function introScreen(k) {
         if (k >= R.intro.length) { SC.owl = false; return nextQuestion(); }
         const l = BY[R.intro[k]], ex = exampleCells(l, 2);
-        const sh = SCRIPT[l.script] && UI === 'ja' ? SCRIPT[l.script][2] : '';
+        const sh = scriptHint(l.script);
         SFX.intro();
         view(`
           <div class="px card intro">
             <h2>✨ ${esc(T('newLang'))} <small>${k + 1}/${R.intro.length}</small></h2>
-            <div class="lang">${esc(langName(l))} <span class="native" style="font:15px var(--wordfont);color:var(--muted)">${l.native && l.native !== langName(l) ? esc(l.native) : ''}</span></div>
-            <div class="owl"><span id="owlc"></span><div class="say">${esc(T('owlIntro', { name: langName(l), region: regName(l.region) }))}${sh ? '<br>' + esc(sh) : ''}</div></div>
-            ${ex.map(i => `<div class="example"><span style="font-size:22px">${WORDS[i].em}</span> <bdi>${esc(l.cells[i][0])}</bdi> <button class="px speak" data-i="${i}">🔊</button></div>`).join('')}
+            <div class="lang">${esc(langName(l))}${l.native && l.native !== langName(l) ? ` <span class="native"><bdi>${esc(l.native)}</bdi></span>` : ''}</div>
+            <div class="owl"><span id="owlc"></span><div class="say">${esc(T('owlIntro', { name: langName(l), region: regName(l.region) }))}${sh ? '<br>' + esc(scriptName(l.script)) + ': ' + esc(sh) : ''}</div></div>
+            ${ex.map(i => `<div class="example"><span class="gloss"><span class="em">${WORDS[i].em}</span>${esc(wordLabel(WORDS[i]))}</span><bdi class="w">${esc(l.cells[i][0])}</bdi><button class="px speak sm" data-i="${i}" aria-label="${esc(T('listen'))}">🔊</button></div>`).join('')}
             <canvas class="minimap" id="mm" width="120" height="44"></canvas>
           </div>
-          <button class="px btn primary" id="ok">${esc(T('gotIt'))}</button>`);
+          <div class="dock"><button class="px btn primary" id="ok">${esc(T('gotIt'))}</button></div>`);
         $('#owlc').appendChild(owlCanvas());
         drawMini($('#mm'), [l], l);
         scr.querySelectorAll('.speak').forEach(b => b.onclick = () => { const c = l.cells[+b.dataset.i]; b.classList.add('playing'); say(c[1], l.code).then(ms => setTimeout(() => b.classList.remove('playing'), ms)); });
-        const first = ex[0]; if (first != null) setTimeout(() => say(l.cells[first][1], l.code), 250);
         $('#ok').onclick = () => { SFX.tap(); introScreen(k + 1); };
     }
 
@@ -543,7 +530,7 @@
         const ok = l => {
             if (langName(l) === langName(t)) return false;
             const c = l.cells[wi];
-            if (c && (S.mode === 'hear' ? c[1] === tw[1] : norm(c[0]) === norm(tw[0]))) return false;   // same word: unfair
+            if (c && norm(c[0]) === norm(tw[0])) return false;   // same word: unfair
             return true;
         };
         const cands = shuffle([...base].map(c => BY[c]).filter(l => l && ok(l)));
@@ -568,54 +555,44 @@
         const n = Math.max(2, nChoices(s) - (R.qi === 0 && s > 2 ? 1 : 0));
         const wi = chooseWord(t), w = WORDS[wi], cell = t.cells[wi];
         const opts = shuffle([t, ...distractors(t, wi, n, s, R.qi)]);
-        Object.assign(q, { wi, opts, done: false, peeked: false });
+        Object.assign(q, { wi, opts, done: false });
         SC.mon.on = true; SC.mon.v = rnd(SPR.VARIANTS); monAct('enter');
-        const hear = S.mode === 'hear';
         const long = [...cell[0]].length > 12;
         view(`
           <div class="px q">
-            <div class="meaning"><span class="em">${w.em}</span>${norm(wordLabel(w)) === norm(cell[0]) ? '' : '「' + esc(wordLabel(w)) + '」'}</div>
-            ${hear ? `<div id="hide"><button class="px speak big" id="sp">🔊 ${esc(T('listen'))}</button></div>`
-                   : `<div class="word ${long ? 'long' : ''}"><bdi>${esc(cell[0])}</bdi></div><div class="ipa">/${esc(cell[1])}/</div><button class="px speak" id="sp">🔊 ${esc(T('again'))}</button>`}
+            <div class="meaning"><span class="em">${w.em}</span><span class="lab">${esc(wordLabel(w))}</span></div>
+            <div class="word ${long ? 'long' : ''}"><bdi>${esc(cell[0])}</bdi></div>
+            <div class="ipa"><bdi>/${esc(cell[1])}/</bdi> <button class="px speak sm" id="sp" aria-label="${esc(T('listen'))}">🔊</button></div>
             <div class="ask">${esc(T('which'))}</div>
           </div>
           <div class="choices c${opts.length}">${opts.map((l, i) => `<button class="px choice" data-i="${i}">${esc(langName(l))}</button>`).join('')}</div>
           <div class="items">
-            <button class="item" id="itL" title="${esc(T('loupeTip'))}" ${S.items.loupe && opts.length > 2 ? '' : 'disabled'}>🔍 ${esc(T('loupe'))} <b>×${S.items.loupe}</b></button>
-            <button class="item" id="itM" title="${esc(T('mapTip'))}" ${S.items.map ? '' : 'disabled'}>🗺 ${esc(T('mapItem'))} <b>×${S.items.map}</b></button>
-            ${hear ? `<button class="item" id="itP" title="${esc(T('peekTip'))}" ${S.items.peek ? '' : 'disabled'}>👀 ${esc(T('peek'))} <b>×${S.items.peek}</b></button>` : ''}
+            <button class="item" id="itL" ${S.items.loupe && opts.length > 2 ? '' : 'disabled'}>🔍 ${esc(T('loupe'))} <b>×${S.items.loupe || 0}</b><small>${esc(T('loupeTip'))}</small></button>
+            <button class="item" id="itM" ${S.items.map ? '' : 'disabled'}>🗺 ${esc(T('mapItem'))} <b>×${S.items.map || 0}</b><small>${esc(T('mapTip'))}</small></button>
           </div>
           <div id="hintBox"></div>`);
-        const play = () => { const b = $('#sp'); if (b) b.classList.add('playing'); say(cell[1], t.code).then(ms => setTimeout(() => { const b2 = $('#sp'); if (b2) b2.classList.remove('playing'); }, ms)); };
-        $('#sp').onclick = play;
-        setTimeout(play, 350);
+        $('#sp').onclick = () => { const b = $('#sp'); b.classList.add('playing'); say(cell[1], t.code).then(ms => setTimeout(() => { const b2 = $('#sp'); if (b2) b2.classList.remove('playing'); }, ms)); };
         scr.querySelectorAll('.choice').forEach(b => b.onclick = () => answer(+b.dataset.i));
         $('#itL').onclick = () => {
             if (!S.items.loupe || q.done) return;
             const wrong = [...scr.querySelectorAll('.choice')].filter(b => opts[+b.dataset.i] !== t && !b.classList.contains('gone'));
             if (wrong.length <= 1) return;
-            S.items.loupe--; save(); SFX.item(); pick(wrong).classList.add('gone');
-            $('#itL').innerHTML = `🔍 ${esc(T('loupe'))} <b>×${S.items.loupe}</b>`; $('#itL').disabled = !S.items.loupe || wrong.length <= 2;
+            S.items.loupe--; save(); SFX.item(); const g = pick(wrong); g.classList.add('gone'); g.disabled = true;
+            $('#itL').querySelector('b').textContent = '×' + S.items.loupe; $('#itL').disabled = !S.items.loupe || wrong.length <= 2;
         };
         $('#itM').onclick = () => {
             if (!S.items.map || q.done || $('#hintMap')) return;
             S.items.map--; save(); SFX.item();
             $('#hintBox').innerHTML = `<div class="px card"><canvas class="minimap" id="hintMap" width="120" height="44"></canvas><div class="small" style="color:var(--muted)">${esc(regName(t.region))}</div></div>`;
             drawMini($('#hintMap'), [t], t);
-            $('#itM').innerHTML = `🗺 ${esc(T('mapItem'))} <b>×${S.items.map}</b>`; $('#itM').disabled = true;
-        };
-        if (hear) $('#itP').onclick = () => {
-            if (!S.items.peek || q.done || q.peeked) return;
-            S.items.peek--; q.peeked = true; save(); SFX.item();
-            $('#hide').insertAdjacentHTML('afterbegin', `<div class="word ${long ? 'long' : ''}"><bdi>${esc(cell[0])}</bdi></div>`);
-            $('#itP').innerHTML = `👀 ${esc(T('peek'))} <b>×${S.items.peek}</b>`; $('#itP').disabled = true;
+            $('#itM').querySelector('b').textContent = '×' + S.items.map; $('#itM').disabled = true;
         };
     }
 
     function giveItem() {
-        const k = pick(S.mode === 'hear' ? ['loupe', 'loupe', 'map', 'peek'] : ['loupe', 'loupe', 'map']);
+        const k = pick(['loupe', 'loupe', 'map']);
         S.items[k] = Math.min(9, (S.items[k] || 0) + 1);
-        SFX.item(); setTimeout(() => banner(T('itemGet') + ' ' + ({ loupe: '🔍', map: '🗺', peek: '👀' })[k], 'good'), 700);
+        SFX.item(); setTimeout(() => banner(T('itemGet') + ' ' + ({ loupe: '🔍', map: '🗺' })[k], 'good'), 700);
     }
 
     function answer(i) {
@@ -646,51 +623,49 @@
         }
         save();
         drawHud();
-        reveal(q, t, ok, isNew);
+        // the tapped button flashes green/red for a moment, then the whole
+        // screen turns into the result card (no stale choice buttons below it)
+        setTimeout(() => reveal(q, t, ok, isNew, chosen), ok ? 650 : 900);
     }
 
-    function reveal(q, t, ok, isNew) {
+    function reveal(q, t, ok, isNew, chosen) {
         const cell = t.cells[q.wi], w = WORDS[q.wi];
         const others = q.opts.filter(l => l !== t && l.cells[q.wi]);
-        const html = `
+        view(`
+          <div class="verdict ${ok ? 'ok' : 'ng'}">
+            <span class="mark">${ok ? '⭕' : '❌'}</span>
+            <span>${ok ? esc(pick(T('right'))) : esc(T('wrong'))}${ok ? '' : `<small>${esc(T('youChose', { x: langName(chosen) }))}</small>`}</span>
+          </div>
           <div class="px reveal">
-            <h2>${ok ? '⭕' : '❌'} ${esc(langName(t))} ${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}</h2>
+            <div class="cap">${esc(T('answerIs'))}</div>
+            <h2>${esc(langName(t))} ${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}</h2>
             ${t.native && t.native !== langName(t) ? `<div class="native"><bdi>${esc(t.native)}</bdi></div>` : ''}
-            <div class="bigword">${w.em} <bdi>${esc(cell[0])}</bdi> <button class="px speak" id="sp2">🔊</button></div>
-            <div class="ipa" style="font:15px var(--ipafont);color:var(--muted)">/${esc(cell[1])}/</div>
+            <div class="bigword"><span class="gloss"><span class="em">${w.em}</span>${esc(wordLabel(w))}</span><bdi class="w">${esc(cell[0])}</bdi><button class="px speak sm" id="sp2" aria-label="${esc(T('listen'))}">🔊</button></div>
+            <div class="ipa"><bdi>/${esc(cell[1])}/</bdi></div>
             <dl class="facts">
-              <dt>${esc(T('facts').region)}</dt><dd>${esc(regName(t.region))}</dd>
-              <dt>${esc(T('facts').fam)}</dt><dd>${esc(famText(t))}</dd>
-              <dt>${esc(T('facts').script)}</dt><dd>${esc(scriptName(t.script))}</dd>
-              ${t.sp ? `<dt>${esc(T('facts').speakers)}</dt><dd>${esc(T('speakersN')(t.sp))}</dd>` : ''}
+              <dt>${esc(T('factRegion'))}</dt><dd>${esc(regName(t.region))}</dd>
+              <dt>${esc(T('factFam'))}</dt><dd>${esc(famText(t))}</dd>
+              <dt>${esc(T('factScript'))}</dt><dd>${esc(scriptName(t.script))}</dd>
+              ${t.sp ? `<dt>${esc(T('factSpeakers'))}</dt><dd>${esc(speakersText(t.sp))}</dd>` : ''}
             </dl>
             <canvas class="minimap" id="mm" width="120" height="44"></canvas>
-            ${others.length ? `<div class="others">${esc(T('others'))}: ${others.map(l => `<span>${esc(langName(l))} <bdi>${esc(l.cells[q.wi][0])}</bdi></span>`).join('')}</div>` : ''}
-          </div>`;
-        const box = document.createElement('div');
-        box.innerHTML = html;
-        // The card replaces the question (it shows the word again) and the
-        // button sits right under the choices, so a phone needs no scrolling.
-        const qc = $('.q'); if (qc) qc.remove();
-        const items = $('.items'); if (items) items.remove();
-        $('#hintBox').replaceWith(box);
+            ${others.length ? `<div class="others">${esc(T('others'))}:${others.map(l => `<span class="${l === chosen ? 'picked' : ''}">${esc(langName(l))} <bdi>${esc(l.cells[q.wi][0])}</bdi></span>`).join('')}</div>` : ''}
+          </div>
+          <div class="dock"><button class="px btn primary" id="nx">${esc(T('next'))}</button></div>`);
         drawMini($('#mm'), q.opts, t);
         $('#sp2').onclick = () => say(cell[1], t.code);
-        const nb = document.createElement('button');
-        nb.className = 'px btn primary'; nb.textContent = T('next');
+        const nb = $('#nx');
+        // a quick double tap on the choice must not also press "next"
+        nb.disabled = true; setTimeout(() => { nb.disabled = false; }, 350);
         nb.onclick = () => {
             SFX.tap();
             if (R.hearts <= 0) return gameOver();
             R.qi++; nextQuestion();
         };
-        $('.choices').after(nb);
-        nb.focus({ preventScroll: true });
-        if (S.mode === 'hear' && !ok) setTimeout(() => say(cell[1], t.code), 900);
     }
     function famText(l) {
-        if (UI !== 'ja') return l.br && l.br !== l.fam ? `${l.fam} (${l.br})` : l.fam;
-        const f = FAM_JA[l.fam] || l.fam, b = BR_JA[l.br];
-        return b ? `${f}（${b}）` : f;
+        const f = FAM[l.fam] || l.fam, b = l.br !== l.fam && BR[l.br];
+        return b ? f + ' (' + b + ')' : f;
     }
 
     // --- mini map: the world, the choices' pins, the answer's pin bigger
@@ -710,7 +685,7 @@
 
     // --- puzzle: pair the same word across this stage's languages
     function puzzleScreen() {
-        SC.mon.on = false;
+        SC.mon.on = false; music('puzzle');
         const seen = [...new Set(R.qs.map(q => q.code))];
         const k = Math.min(R.stage <= 3 ? 3 : 4, seen.length);
         let langs = shuffle(seen.slice()).slice(0, k);
@@ -722,11 +697,10 @@
         const pairs = langs.map(l => { const wi = shared ? shared.i : chooseWord(l); return { l, wi, c: l.cells[wi] }; });
         const left = shuffle(pairs.slice()), right = shuffle(pairs.slice());
         let sel = null, miss = 0, done = 0;
-        const hear = S.mode === 'hear';
         view(`
-          <div class="pz-head">🧩 ${esc(T('pzTitle'))}<br><small>${shared ? esc(T('pzHelp', { w: shared.em + ' ' + wordLabel(shared) })) : esc(T('pzHelp2'))}</small></div>
+          <div class="pz-head">🧩 ${esc(T('pzTitle'))}<br>${shared ? `<span class="pz-word">${shared.em}</span>` : ''}<small>${shared ? esc(T('pzHelp', { w: wordLabel(shared) })) : esc(T('pzHelp2'))}</small></div>
           <div class="pz">
-            <div class="col">${left.map((p, i) => `<button class="px tile w" data-w="${i}">${shared ? '' : WORDS[p.wi].em + ' '}${hear ? '🔊' : `<bdi>${esc(p.c[0])}</bdi>`}</button>`).join('')}</div>
+            <div class="col">${left.map((p, i) => `<button class="px tile w" data-w="${i}">${shared ? '' : `<small class="gloss">${WORDS[p.wi].em} ${esc(wordLabel(WORDS[p.wi]))}</small>`}<bdi>${esc(p.c[0])}</bdi></button>`).join('')}</div>
             <div class="col">${right.map((p, i) => `<button class="px tile" data-l="${i}">${esc(langName(p.l))}</button>`).join('')}</div>
           </div>`);
         const COLORS = ['#3fbf5f', '#3f7fe8', '#c0407a', '#d8901f'];
@@ -741,7 +715,6 @@
             if (p === q) {
                 const col = COLORS[done % COLORS.length];
                 [sel, b].forEach(x => { x.classList.remove('sel'); x.classList.add('done'); x.style.background = col; });
-                if (hear) sel.innerHTML = `<bdi>${esc(p.c[0])}</bdi>`;
                 done++; sel = null; SFX.coin(); addScore(50); R.stageScore += 50;
                 if (done === pairs.length) { setTimeout(() => clearScreen(miss), 600); }
             } else {
@@ -766,7 +739,7 @@
         S.hearts = Math.min(MAXH, R.hearts + 1);
         save();
         const after = rankIdx();
-        heroAct('cheer'); SC.owl = true; SFX.fanfare(); confetti(); flash('flash');
+        heroAct('cheer'); SC.owl = true; music(null); SFX.fanfare(); confetti(); flash('flash');
         view(`
           <div class="px card">
             <div class="title" style="padding:0"><div class="logo" style="font-size:28px">${esc(wrong === 0 ? T('perfect') : T('clear'))}</div></div>
@@ -791,7 +764,7 @@
     }
 
     function gameOver() {
-        SFX.over(); SC.mon.on = false; heroAct('hurt');
+        music(null); SFX.over(); SC.mon.on = false; heroAct('hurt');
         S.score = R.score; S.hearts = 6; save();
         view(`
           <div class="px card" style="text-align:center">
@@ -807,7 +780,7 @@
 
     // --- world map + region bars
     function mapScreen() {
-        hideHud(); SC.owl = true; SC.mon.on = false;
+        hideHud(); music('title'); SC.owl = true; SC.mon.on = false;
         const pool = S.home ? poolUpTo(S.stage) : [];
         view(`
           <p class="subhead">🗺 ${esc(T('map'))} — ${esc(rankName(rankIdx()))}</p>
@@ -839,7 +812,7 @@
     }
 
     function dexScreen() {
-        hideHud();
+        hideHud(); music('title');
         const got = LANGS.filter(l => S.dex[l.code]);
         const ex = l => { const i = exampleCells(l, 1)[0]; return i != null ? l.cells[i][0] : ''; };
         view(`
@@ -855,8 +828,8 @@
         const m = document.createElement('div'); m.className = 'modal';
         m.innerHTML = `<div class="px card reveal">
             <h2>${esc(langName(l))}</h2>${l.native ? `<div class="native"><bdi>${esc(l.native)}</bdi></div>` : ''}
-            <dl class="facts"><dt>${esc(T('facts').region)}</dt><dd>${esc(regName(l.region))}</dd><dt>${esc(T('facts').fam)}</dt><dd>${esc(famText(l))}</dd>
-            <dt>${esc(T('facts').script)}</dt><dd>${esc(scriptName(l.script))}</dd>${l.sp ? `<dt>${esc(T('facts').speakers)}</dt><dd>${esc(T('speakersN')(l.sp))}</dd>` : ''}</dl>
+            <dl class="facts"><dt>${esc(T('factRegion'))}</dt><dd>${esc(regName(l.region))}</dd><dt>${esc(T('factFam'))}</dt><dd>${esc(famText(l))}</dd>
+            <dt>${esc(T('factScript'))}</dt><dd>${esc(scriptName(l.script))}</dd>${l.sp ? `<dt>${esc(T('factSpeakers'))}</dt><dd>${esc(speakersText(l.sp))}</dd>` : ''}</dl>
             <canvas class="minimap" id="dm" width="120" height="44"></canvas>
             <p style="margin:8px 0 2px">${esc(T('words'))}</p>
             <div class="dex">${ids.map(i => `<button class="px" data-i="${i}"><span class="w"><bdi>${esc(l.cells[i][0])}</bdi></span>${WORDS[i].em} ${esc(wordLabel(WORDS[i]))}</button>`).join('')}</div>
@@ -870,18 +843,21 @@
 
     function settings() {
         const m = document.createElement('div'); m.className = 'modal';
+        const onoff = v => esc(v ? T('on') : T('off'));
         const draw = () => {
             m.innerHTML = `<div class="px card">
-              <h2 style="margin:0 0 6px;font-weight:normal">⚙ ${esc(T('settings'))}</h2>
-              <div class="toggle"><span>${esc(T('voice'))}</span><select id="vo">${['female', 'male', 'child'].map(v => `<option value="${v}" ${S.voice === v ? 'selected' : ''}>${esc(T(v))}</option>`).join('')}</select></div>
-              <div class="toggle"><span>${esc(T('sfx'))}</span><button class="px" id="sf" style="padding:4px 12px">${esc(S.sfx ? T('on') : T('off'))}</button></div>
-              <div class="toggle"><span>${esc(T('lang'))}</span><select id="ui"><option value="ja" ${UI === 'ja' ? 'selected' : ''}>日本語</option><option value="en" ${UI === 'en' ? 'selected' : ''}>English</option></select></div>
+              <h2 class="mh">⚙ ${esc(T('settings'))}</h2>
+              <label class="toggle"><span>🌐 ${esc(T('lang'))}</span><select id="ui">${UIS.map(([c, n]) => `<option value="${c}" ${UI === c ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select></label>
+              <div class="toggle"><span>🎵 ${esc(T('bgm'))}</span><button class="px sw ${S.bgm ? 'on' : ''}" id="bg" aria-pressed="${!!S.bgm}">${onoff(S.bgm)}</button></div>
+              <div class="toggle"><span>🔔 ${esc(T('sfx'))}</span><button class="px sw ${S.sfx ? 'on' : ''}" id="sf" aria-pressed="${!!S.sfx}">${onoff(S.sfx)}</button></div>
+              <label class="toggle"><span>🗣 ${esc(T('voice'))}</span><select id="vo">${['female', 'male', 'child'].map(v => `<option value="${v}" ${S.voice === v ? 'selected' : ''}>${esc(T(v))}</option>`).join('')}</select></label>
               <button class="px btn" id="rs" style="margin-top:10px">${esc(T('reset'))}</button>
               <button class="px btn primary" id="cl" style="margin-top:6px">${esc(T('close'))}</button></div>`;
-            m.querySelector('#vo').onchange = e => { S.voice = e.target.value; save(); audio(); say('həˈloʊ', 'en'); };
-            m.querySelector('#sf').onclick = () => { S.sfx = !S.sfx; save(); audio(); SFX.coin(); draw(); };
+            m.querySelector('#vo').onchange = e => { S.voice = e.target.value; save(); say('həˈloʊ', 'en'); };
+            m.querySelector('#sf').onclick = () => { S.sfx = !S.sfx; save(); SFX.coin(); draw(); };
+            m.querySelector('#bg').onclick = () => { S.bgm = !S.bgm; save(); syncMusic(); draw(); };
             m.querySelector('#ui').onchange = e => { S.ui = e.target.value; save(); const u = new URL(location.href); u.searchParams.set('ui', e.target.value); location.href = u.toString(); };
-            m.querySelector('#rs').onclick = () => { if (confirm(T('resetQ'))) { const keep = { voice: S.voice, sfx: S.sfx, ui: S.ui }; S = Object.assign(fresh(), keep); save(); m.remove(); titleScreen(); } };
+            m.querySelector('#rs').onclick = () => { if (confirm(T('resetQ'))) { const keep = { voice: S.voice, sfx: S.sfx, bgm: S.bgm, ui: S.ui }; S = Object.assign(fresh(), keep); save(); m.remove(); titleScreen(); } };
             m.querySelector('#cl').onclick = () => m.remove();
         };
         draw();
@@ -908,6 +884,7 @@
     };
 
     // Test hook (node / console): the stage → languages plan for a home region.
-    window.__pq = { queueFor, sim, band, nChoices, LANGS, BY };
+    window.__pq = { queueFor, sim, band, nChoices, LANGS, BY, T, UI };
     titleScreen();
+    }
 })();

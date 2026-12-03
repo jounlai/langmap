@@ -10673,7 +10673,7 @@ const SENTENCES = [
       "el_grc": [
         [
           "A",
-          "ἐμὸν"
+          "τὸ ἐμὸν"
         ],
         [
           "B",
@@ -11333,7 +11333,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "zo Tanaka"
+          "zo .tanakas."
         ]
       ],
       "fj": [
@@ -17320,7 +17320,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "早飯"
+          "早"
         ]
       ],
       "enm": [
@@ -21296,7 +21296,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "底塊"
+          "底所"
         ]
       ],
       "enm": [
@@ -21960,7 +21960,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "でーじ"
+          "いっぺー"
         ],
         [
           "D",
@@ -24110,7 +24110,7 @@ const SENTENCES = [
       "sm": [
         [
           "D",
-          "E suamalie"
+          "E manaia"
         ],
         [
           "C",
@@ -24720,7 +24720,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "kaffi"
+          "kaffið"
         ],
         [
           "D",
@@ -26892,7 +26892,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "공부험수다"
+          "공부헴수다"
         ]
       ],
       "lo": [
@@ -44179,7 +44179,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "khôông"
+          "không"
         ]
       ],
       "vi_s": [
@@ -56953,20 +56953,20 @@ const SENTENCES = [
       ],
       "myn": [
         [
+          "D",
+          "Ki'ichkelem"
+        ],
+        [
           "C",
-          "u lool che'"
+          "u lool le che'o'ob"
         ],
         [
           "A",
-          "le la'"
+          "ti' le"
         ],
         [
           "B",
-          "k'áax"
-        ],
-        [
-          "D",
-          "ki'ichkelem"
+          "parque a'"
         ]
       ],
       "ko_mid": [
@@ -61638,7 +61638,7 @@ const SENTENCES = [
       "fo": [
         [
           "A",
-          "Ger so væl"
+          "Vinarliga"
         ],
         [
           "D",
@@ -64850,7 +64850,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "every day lor"
+          "every day"
         ]
       ],
       "hwc": [
@@ -68055,7 +68055,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "しとーさー"
+          "そーさー"
         ]
       ],
       "ja_hak": [
@@ -72375,10 +72375,6 @@ const SENTENCES = [
         [
           "C",
           "आरभते"
-        ],
-        [
-          "E",
-          "किम्"
         ]
       ],
       "la": [
@@ -73493,8 +73489,12 @@ const SENTENCES = [
           "film bi"
         ],
         [
+          "D",
+          "di"
+        ],
+        [
           "C",
-          "tàmbalee"
+          "tàmbali"
         ]
       ],
       "ln": [
@@ -73573,12 +73573,12 @@ const SENTENCES = [
           "ti'u ma"
         ],
         [
-          "C",
-          "cfari"
-        ],
-        [
           "B",
           "lo skina"
+        ],
+        [
+          "C",
+          "cu cfari"
         ]
       ],
       "fj": [
@@ -74394,7 +74394,7 @@ const SENTENCES = [
       "chr": [
         [
           "A",
-          "ᎫᏙ ᏑᏟᎶᏛ"
+          "ᎯᎳᎪ ᎢᏳᏟᎶᏛ"
         ],
         [
           "B",
@@ -77484,7 +77484,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "doporanzu"
+          "dopupranzu"
         ]
       ],
       "de_gsw": [
@@ -77724,7 +77724,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "τὸ δείλης"
+          "δείλης"
         ]
       ],
       "sv": [
@@ -85304,7 +85304,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "傷"
+          "過"
         ],
         [
           "D",
@@ -86635,7 +86635,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "좋아험수다"
+          "좋아헴수다"
         ]
       ],
       "lo": [
@@ -89887,7 +89887,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ずっと"
+          "ちゃー"
         ],
         [
           "D",
@@ -91452,12 +91452,12 @@ const SENTENCES = [
       ],
       "wo": [
         [
-          "D",
-          "Taw"
+          "C",
+          "Mu ngi"
         ],
         [
           "B",
-          "dafay taw"
+          "taw"
         ],
         [
           "A",
@@ -93580,7 +93580,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "cenaré"
+          "voy a"
+        ],
+        [
+          "D",
+          "cenar"
         ],
         [
           "C",
@@ -94816,7 +94820,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "with friends lah"
+          "with friends"
         ]
       ],
       "hwc": [
@@ -97380,7 +97384,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "共朋友做堆"
+          "共朋友齊"
         ],
         [
           "E",
@@ -97388,7 +97392,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "暝飯"
+          "暝"
         ]
       ],
       "enm": [
@@ -99353,12 +99357,16 @@ const SENTENCES = [
           "ང་"
         ],
         [
-          "F",
-          "གསར་པའི་"
-        ],
-        [
           "C",
           "སྐད་ཡིག་"
+        ],
+        [
+          "F",
+          "གསར་པ་"
+        ],
+        [
+          "B",
+          "ཞིག་"
         ],
         [
           "D",
@@ -106551,7 +106559,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "邊頭"
+          "邊兜"
         ]
       ],
       "enm": [
@@ -108280,7 +108288,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "d Speisecharte"
+          "d Charte"
         ]
       ],
       "fr_qc": [
@@ -111290,6 +111298,10 @@ const SENTENCES = [
           "佇"
         ],
         [
+          "C",
+          "一間"
+        ],
+        [
           "F",
           "大"
         ],
@@ -111968,7 +111980,7 @@ const SENTENCES = [
           "बृहत्यां"
         ],
         [
-          "D",
+          "D|B",
           "संस्थायाम्"
         ],
         [
@@ -120130,7 +120142,7 @@ const SENTENCES = [
       "cdo": [
         [
           "A",
-          "儂囝"
+          "兒囝"
         ],
         [
           "B",
@@ -120138,11 +120150,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "公園裏底"
+          "公園裡勢"
         ],
         [
           "C",
-          "嬉"
+          "客佻"
         ]
       ],
       "enm": [
@@ -121982,7 +121994,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "three times already lah"
+          "three times"
+        ],
+        [
+          "D",
+          "already"
         ]
       ],
       "hwc": [
@@ -124110,7 +124126,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "三回"
+          "三匝"
         ]
       ],
       "enm": [
@@ -124383,7 +124399,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "khôông"
+          "không"
         ]
       ],
       "vi_s": [
@@ -125825,7 +125841,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "추천해"
+          "추천헤"
         ],
         [
           "A",
@@ -126112,12 +126128,16 @@ const SENTENCES = [
           "ཁྱེད་ཀྱིས་"
         ],
         [
-          "F",
-          "བཟང་པོའི་"
-        ],
-        [
           "E",
           "ཟ་ཁང་"
+        ],
+        [
+          "F",
+          "བཟང་པོ་"
+        ],
+        [
+          "D",
+          "ཞིག་"
         ],
         [
           "C",
@@ -129954,7 +129974,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "忘りてぃねーん"
+          "わしてぃねーらん"
         ]
       ],
       "ja_hak": [
@@ -131152,7 +131172,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "on the train leh"
+          "on the train"
         ]
       ],
       "hwc": [
@@ -132874,7 +132894,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "في القطار"
+          "في القطر"
         ]
       ],
       "es_cu": [
@@ -133331,7 +133351,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "매우 잘"
+          "아주 잘"
         ],
         [
           "C",
@@ -133949,7 +133969,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "でーじじょーじに"
+          "いっぺーじょーじに"
         ],
         [
           "C",
@@ -137247,7 +137267,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "iporãiterei"
+          "porãiterei"
         ]
       ],
       "iu": [
@@ -140889,7 +140909,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "來週一也"
+          "來週之首日也"
         ]
       ],
       "ceb": [
@@ -143996,7 +144016,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "for lunch lah"
+          "for lunch"
         ]
       ],
       "hwc": [
@@ -147224,7 +147244,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "でーじ"
+          "いっぺー"
         ],
         [
           "D",
@@ -148650,7 +148670,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "clean lah"
+          "clean"
+        ],
+        [
+          "F",
+          "lah"
         ]
       ],
       "hwc": [
@@ -153345,7 +153369,7 @@ const SENTENCES = [
           "Ji kerema xwe"
         ],
         [
-          "B",
+          "B|D",
           "hêdîtir"
         ],
         [
@@ -154295,7 +154319,7 @@ const SENTENCES = [
           "Лутфан"
         ],
         [
-          "B",
+          "B|D",
           "оҳистатар"
         ],
         [
@@ -154359,7 +154383,7 @@ const SENTENCES = [
           "تکایە"
         ],
         [
-          "B",
+          "B|D",
           "هێواشتر"
         ],
         [
@@ -154629,7 +154653,7 @@ const SENTENCES = [
           "Bittschee"
         ],
         [
-          "C",
+          "C|E",
           "redns"
         ],
         [
@@ -154852,7 +154876,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "蜀點"
+          "仂囝"
         ]
       ],
       "enm": [
@@ -155608,7 +155632,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "結婚さんどー"
+          "にーびちさんどー"
         ]
       ],
       "ja_hak": [
@@ -156974,7 +156998,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "month already"
+          "month"
+        ],
+        [
+          "F",
+          "already"
         ]
       ],
       "hwc": [
@@ -160434,7 +160462,7 @@ const SENTENCES = [
       "ta": [
         [
           "C",
-          "நிலையத்தில்"
+          "ரயில் நிலையத்தில்"
         ],
         [
           "A",
@@ -161320,7 +161348,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "people lah"
+          "people"
         ]
       ],
       "hwc": [
@@ -163456,7 +163484,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "野夥"
+          "野濟"
         ],
         [
           "B",
@@ -165056,7 +165084,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "험수다"
+          "헴수다"
         ]
       ],
       "lo": [
@@ -165712,7 +165740,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "present lah"
+          "present"
+        ],
+        [
+          "F",
+          "lah"
         ]
       ],
       "hwc": [
@@ -169039,7 +169071,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "夕日や"
+          "あかてぃーだや"
         ],
         [
           "C",
@@ -174060,7 +174092,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "험수다"
+          "헴수다"
         ]
       ],
       "lo": [
@@ -174704,7 +174736,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "early lah"
+          "early"
         ]
       ],
       "hwc": [
@@ -177264,7 +177296,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "起床"
+          "爬起"
         ]
       ],
       "enm": [
@@ -177546,7 +177578,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "khôông"
+          "không"
         ]
       ],
       "vi_s": [
@@ -179576,7 +179608,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "la poste"
+          "le bureau de poste"
         ]
       ],
       "sco": [
@@ -182254,7 +182286,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "八"
+          "捌"
         ],
         [
           "B",
@@ -182266,7 +182298,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "底塊"
+          "底所"
         ],
         [
           "G",
@@ -188350,7 +188382,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "逐擺"
+          "不時攏"
         ],
         [
           "C",
@@ -188358,7 +188390,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "紅色"
+          "紅色的"
         ],
         [
           "E",
@@ -190066,11 +190098,15 @@ const SENTENCES = [
         ],
         [
           "C",
-          "klæðist"
+          "er"
         ],
         [
           "B",
           "alltaf"
+        ],
+        [
+          "C",
+          "í"
         ],
         [
           "D",
@@ -192462,7 +192498,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "裙囝"
+          "裙"
         ]
       ],
       "enm": [
@@ -192851,8 +192887,12 @@ const SENTENCES = [
           "यो"
         ],
         [
-          "A|E",
-          "रेस्टुरेन्टको"
+          "E",
+          "रेस्टुरेन्ट"
+        ],
+        [
+          "A",
+          "‌को"
         ],
         [
           "B",
@@ -193423,7 +193463,7 @@ const SENTENCES = [
           "この"
         ],
         [
-          "A|E",
+          "E",
           "料理屋の"
         ],
         [
@@ -193441,7 +193481,7 @@ const SENTENCES = [
           "この"
         ],
         [
-          "A|E",
+          "E",
           "食事処の"
         ],
         [
@@ -194021,8 +194061,12 @@ const SENTENCES = [
           "এই"
         ],
         [
-          "A|E",
-          "রেস্তোরাঁর"
+          "E",
+          "রেস্তোরাঁ"
+        ],
+        [
+          "A",
+          "‌র"
         ],
         [
           "B",
@@ -194444,7 +194488,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "饭店儿"
+          "饭店"
         ],
         [
           "B",
@@ -194747,8 +194791,12 @@ const SENTENCES = [
           "මේ"
         ],
         [
-          "A|E",
-          "ආපනශාලාවේ"
+          "E",
+          "ආපනශාලාව"
+        ],
+        [
+          "A",
+          "‌ේ"
         ],
         [
           "B",
@@ -195615,8 +195663,12 @@ const SENTENCES = [
           "या"
         ],
         [
-          "A|E",
-          "रेस्टॉरंटचे"
+          "E",
+          "रेस्टॉरंट"
+        ],
+        [
+          "A",
+          "‌चे"
         ],
         [
           "B",
@@ -195873,20 +195925,24 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "D",
-          "le la'"
-        ],
-        [
-          "A|E",
-          "janal na"
+          "C",
+          "Ki'"
         ],
         [
           "B",
-          "janal"
+          "u janalil"
         ],
         [
-          "C",
-          "ki'"
+          "D",
+          "le"
+        ],
+        [
+          "E",
+          "janal na"
+        ],
+        [
+          "D",
+          "a'"
         ]
       ],
       "ko_mid": [
@@ -196935,8 +196991,12 @@ const SENTENCES = [
           "ଏହି"
         ],
         [
-          "A|E",
-          "ରେଷ୍ଟୁରାଣ୍ଟର"
+          "E",
+          "ରେଷ୍ଟୁରାଣ୍ଟ"
+        ],
+        [
+          "A",
+          "‌ର"
         ],
         [
           "B",
@@ -196975,8 +197035,12 @@ const SENTENCES = [
           "এই"
         ],
         [
-          "A|E",
-          "ৰেষ্টুৰেণ্টৰ"
+          "E",
+          "ৰেষ্টুৰেণ্ট"
+        ],
+        [
+          "A",
+          "‌ৰ"
         ],
         [
           "B",
@@ -202108,7 +202172,7 @@ const SENTENCES = [
           "この"
         ],
         [
-          "A|E",
+          "A",
           "国にては"
         ],
         [
@@ -202130,7 +202194,7 @@ const SENTENCES = [
           "この"
         ],
         [
-          "A|E",
+          "A",
           "国にては"
         ],
         [
@@ -205741,7 +205805,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "𐌺𐌰𐌻𐌳𐍃"
+          "𐌺𐌰𐌻𐌳"
         ],
         [
           "D",
@@ -213606,7 +213670,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "わかりやすく"
+          "わかいやしく"
         ],
         [
           "D",
@@ -214280,7 +214344,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "설명해 주셧수다"
+          "설명헤 주셧수다"
         ]
       ],
       "lo": [
@@ -214600,7 +214664,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "わかりやすく"
+          "じゅんてぃー"
         ],
         [
           "D",
@@ -214824,7 +214888,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "very clear lah"
+          "clearly"
         ]
       ],
       "hwc": [
@@ -226834,7 +226898,7 @@ const SENTENCES = [
           "Bittschee"
         ],
         [
-          "D",
+          "D|H",
           "sogns"
         ],
         [
@@ -228494,7 +228558,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "좋아험수다"
+          "좋아헴수다"
         ]
       ],
       "lo": [
@@ -229026,7 +229090,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "go walk walk one"
+          "go walk walk"
+        ],
+        [
+          "B",
+          "one"
         ]
       ],
       "hwc": [
@@ -230318,7 +230386,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "chin"
+          "can"
         ],
         [
           "D",
@@ -231451,11 +231519,15 @@ const SENTENCES = [
         ],
         [
           "C",
-          "เรื่องราว"
+          "เรื่อง"
         ],
         [
           "B",
           "ที่น่าสนใจ"
+        ],
+        [
+          "D",
+          "ให้ฟัง"
         ]
       ],
       "id": [
@@ -232701,7 +232773,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "해줌수다"
+          "헤줌수다"
         ]
       ],
       "lo": [
@@ -237259,8 +237331,12 @@ const SENTENCES = [
           "mé"
         ],
         [
+          "E",
+          "mo"
+        ],
+        [
           "B",
-          "mo sparán"
+          "sparán"
         ],
         [
           "F",
@@ -238346,7 +238422,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "the market leh"
+          "the market"
         ]
       ],
       "hwc": [
@@ -239746,7 +239822,7 @@ const SENTENCES = [
         ],
         [
           "C|H",
-          "umtaššir"
+          "uḫalliq"
         ]
       ],
       "nci": [
@@ -241180,7 +241256,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "銀包"
+          "錢包"
         ]
       ],
       "enm": [
@@ -243259,7 +243335,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "all blooming already lah"
+          "all blooming already"
         ]
       ],
       "hwc": [
@@ -244351,7 +244427,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "裡个"
+          "肚个"
         ],
         [
           "B",
@@ -245549,7 +245625,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "內底其"
+          "裡勢其"
         ],
         [
           "B",
@@ -246869,7 +246945,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "험수다"
+          "헴수다"
         ]
       ],
       "lo": [
@@ -247393,7 +247469,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "the environment lah"
+          "the environment"
         ]
       ],
       "hwc": [
@@ -252054,7 +252130,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "every day one"
+          "every day"
+        ],
+        [
+          "G",
+          "one"
         ]
       ],
       "hwc": [
@@ -256411,7 +256491,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "시작험수다"
+          "시작헴수다"
         ]
       ],
       "lo": [
@@ -260379,7 +260459,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "험수다"
+          "헴수다"
         ]
       ],
       "lo": [
@@ -260915,7 +260995,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "very well one"
+          "very well"
         ]
       ],
       "hwc": [
@@ -265472,7 +265552,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "acestui templu"
+          "a acestui templu"
         ]
       ],
       "cs": [
@@ -267784,7 +267864,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "翕"
+          "䀹"
         ],
         [
           "B",
@@ -268839,7 +268919,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "15분마당"
+          "15분마다"
         ],
         [
           "C",
@@ -276368,7 +276448,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "느지게"
+          "늦게"
         ],
         [
           "E",
@@ -279010,7 +279090,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "𐌰𐍆𐍄𐌿𐌼𐌰"
+          "𐍃𐌴𐌹𐌸𐌿"
         ],
         [
           "E",
@@ -281884,7 +281964,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "by end of the month lah"
+          "by end of the month"
+        ],
+        [
+          "H",
+          "lah"
         ]
       ],
       "hwc": [
@@ -288179,11 +288263,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "充電さ"
+          "充電"
         ],
         [
           "D",
-          "ねばまいねじゃ"
+          "さねばまいねじゃ"
         ]
       ],
       "ja_oki": [
@@ -288855,7 +288939,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "‌해사 험수다"
+          "‌헤사 헴수다"
         ]
       ],
       "lo": [
@@ -296815,11 +296899,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "雪っし"
+          "ゆちさーに"
         ],
         [
           "C",
-          "覆われとーさー"
+          "うさーっとーさー"
         ]
       ],
       "ja_hak": [
@@ -297613,7 +297697,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "うーわりうー"
+          "うーいうー"
         ]
       ],
       "ja_rys": [
@@ -297793,7 +297877,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "with snow already"
+          "with snow"
         ]
       ],
       "hwc": [
@@ -298395,7 +298479,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "na uca"
+          "na ucacevata"
         ]
       ],
       "sm": [
@@ -301026,7 +301110,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "운동험수다"
+          "운동헴수다"
         ]
       ],
       "lo": [
@@ -304220,7 +304304,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "三回"
+          "三匝"
         ]
       ],
       "enm": [
@@ -304457,7 +304541,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "khôông"
+          "không"
         ]
       ],
       "vi_s": [
@@ -304901,7 +304985,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "座てぃん"
+          "ゐちん"
         ],
         [
           "D",
@@ -309951,8 +310035,12 @@ const SENTENCES = [
           "list"
         ],
         [
-          "C|H",
-          "do rodziców"
+          "H",
+          "do"
+        ],
+        [
+          "C",
+          "rodziców"
         ]
       ],
       "mg": [
@@ -311298,7 +311386,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ඔහුගේ දෙමාපියන්"
+          "තමන්ගේ දෙමාපියන්"
         ],
         [
           "H",
@@ -316695,7 +316783,7 @@ const SENTENCES = [
       "en_ang": [
         [
           "A",
-          "Sēo ceapstōw"
+          "Sēo cēapstōw"
         ],
         [
           "C",
@@ -318069,11 +318157,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "9"
+          "9 oras"
         ],
         [
           "F",
-          "oras del ser"
+          "del ser"
         ]
       ],
       "fo": [
@@ -324782,7 +324870,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "over the river already"
+          "over the river"
+        ],
+        [
+          "D",
+          "already"
         ]
       ],
       "hwc": [
@@ -332712,12 +332804,8 @@ const SENTENCES = [
       ],
       "ar_sd": [
         [
-          "A",
-          "القط"
-        ],
-        [
-          "E",
-          "بتاعي"
+          "A|E",
+          "كديسي"
         ],
         [
           "D",
@@ -332904,20 +332992,20 @@ const SENTENCES = [
           "schlaft"
         ],
         [
-          "F",
-          "auf"
-        ],
-        [
-          "B",
-          "meim Bett"
-        ],
-        [
           "G",
           "jede"
         ],
         [
           "C",
           "Nacht"
+        ],
+        [
+          "F",
+          "auf"
+        ],
+        [
+          "B",
+          "meim Bett"
         ]
       ],
       "de_by": [
@@ -332934,20 +333022,20 @@ const SENTENCES = [
           "schloft"
         ],
         [
-          "F",
-          "auf"
-        ],
-        [
-          "B",
-          "meim Bett"
-        ],
-        [
           "G",
           "jede"
         ],
         [
           "C",
           "Nocht"
+        ],
+        [
+          "F",
+          "auf"
+        ],
+        [
+          "B",
+          "meim Bett"
         ]
       ],
       "nds": [
@@ -332964,20 +333052,20 @@ const SENTENCES = [
           "slöppt"
         ],
         [
-          "F",
-          "op"
-        ],
-        [
-          "B",
-          "mien Bett"
-        ],
-        [
           "G",
           "jede"
         ],
         [
           "C",
           "Nacht"
+        ],
+        [
+          "F",
+          "op"
+        ],
+        [
+          "B",
+          "mien Bett"
         ]
       ],
       "vec": [
@@ -334837,7 +334925,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "thirty minutes already leh"
+          "thirty minutes"
+        ],
+        [
+          "D",
+          "already leh"
         ]
       ],
       "hwc": [
@@ -336099,7 +336191,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "timsamhi nimise"
+          "tiṃsa nimise"
         ],
         [
           "C",
@@ -337512,7 +337604,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "헤염치는 거"
+          "수영"
         ],
         [
           "C",
@@ -339584,7 +339676,7 @@ const SENTENCES = [
       "cdo": [
         [
           "A",
-          "儂囝"
+          "兒囝"
         ],
         [
           "C",
@@ -342338,15 +342430,15 @@ const SENTENCES = [
       "wo": [
         [
           "D",
-          "Maa ngi kontaan"
+          "Damay kontaan"
         ],
         [
           "C",
-          "bu"
+          "su"
         ],
         [
           "B",
-          "ma dégg"
+          "ma dégloo"
         ],
         [
           "A",
@@ -343156,11 +343248,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "lurta á"
+          "lurti eftir"
         ],
         [
           "A",
-          "tónleik"
+          "tónleiki"
         ]
       ],
       "jam": [
@@ -346317,7 +346409,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "results leh"
+          "results"
         ]
       ],
       "hwc": [
@@ -348439,7 +348531,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "woa überrascht"
+          "woa"
         ],
         [
           "D",
@@ -348448,6 +348540,10 @@ const SENTENCES = [
         [
           "B|E",
           "Prüfungsergebnis"
+        ],
+        [
+          "C",
+          "überrascht"
         ]
       ],
       "de_by": [
@@ -348457,7 +348553,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "wor überrascht"
+          "wor"
         ],
         [
           "D",
@@ -348466,6 +348562,10 @@ const SENTENCES = [
         [
           "B|E",
           "Prüfungsresultat"
+        ],
+        [
+          "C",
+          "überrascht"
         ]
       ],
       "nds": [
@@ -348475,7 +348575,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "weer verbluufft"
+          "weer"
         ],
         [
           "D",
@@ -348484,6 +348584,10 @@ const SENTENCES = [
         [
           "B|E",
           "Pröövergebnis"
+        ],
+        [
+          "C",
+          "verbluufft"
         ]
       ],
       "vec": [
@@ -348497,11 +348601,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "dal"
+          "dai"
         ],
         [
           "B",
-          "risultato"
+          "risultati"
         ],
         [
           "E",
@@ -350623,7 +350727,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "quite good lah"
+          "good"
         ]
       ],
       "hwc": [
@@ -353543,7 +353647,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "引っ越ちゃ"
+          "やーうーちーさ"
         ],
         [
           "C",
@@ -353551,7 +353655,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ちむぐりさんどー"
+          "なちかさんどー"
         ]
       ],
       "ja_hak": [
@@ -355033,7 +355137,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "very sad"
+          "sad"
         ],
         [
           "C",
@@ -355045,7 +355149,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "move away already"
+          "move away"
+        ],
+        [
+          "F",
+          "already"
         ]
       ],
       "hwc": [
@@ -359994,7 +360102,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "생각험수다"
+          "생각헴수다"
         ]
       ],
       "lo": [
@@ -360922,7 +361030,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "experience lah"
+          "experience"
         ]
       ],
       "hwc": [
@@ -362300,7 +362408,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "na vulica"
+          "na vuli"
         ],
         [
           "F",
@@ -366485,7 +366593,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "headache lah"
+          "headache"
+        ],
+        [
+          "G",
+          "lah"
         ]
       ],
       "hwc": [
@@ -367135,7 +367247,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "dafay metti"
+          "dafa metti"
         ],
         [
           "C",
@@ -368147,7 +368259,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "tengo"
+          "apo"
         ],
         [
           "E",
@@ -370361,7 +370473,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "must rest lah"
+          "must rest"
         ]
       ],
       "hwc": [
@@ -371571,11 +371683,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "nyarios ka"
+          "nyarios"
         ],
         [
           "B",
-          "abdi"
+          "ka abdi"
         ],
         [
           "C",
@@ -371957,7 +372069,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "at eg bør kvile"
+          "at eg burde kvile"
         ]
       ],
       "got": [
@@ -373779,7 +373891,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "노력험수다"
+          "노력헴수다"
         ]
       ],
       "lo": [
@@ -377091,11 +377203,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "風邪"
+          "はなしち"
         ],
         [
           "C",
-          "ひちゃんどー"
+          "かかたんどー"
         ]
       ],
       "ja_hak": [
@@ -380127,11 +380239,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ᠬᠠᠨᠢᠶᠠᠳᠤ ᠬᠦᠷᠴᠦ"
+          "ᠬᠠᠨᠢᠶᠠᠳᠤ"
         ],
         [
           "C",
-          "ᠡᠪᠡᠳᠦᠭᠰᠡᠨ"
+          "ᠬᠦᠷᠦᠭᠰᠡᠨ"
         ]
       ],
       "za": [
@@ -385332,7 +385444,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "ᎤᎦᎾᏍᏓ"
+          "ᎤᏟ ᎢᎦᎢ"
         ],
         [
           "C",
@@ -386948,7 +387060,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "स्मार्टफोनम्"
+          "चलदूरवाणीम्"
         ],
         [
           "C",
@@ -390247,7 +390359,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "でーじ"
+          "いっぺー"
         ],
         [
           "D",
@@ -391525,7 +391637,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "convenient lah"
+          "convenient"
+        ],
+        [
+          "E",
+          "lah"
         ]
       ],
       "hwc": [
@@ -392951,7 +393067,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "app"
+          "appið"
         ],
         [
           "D",
@@ -393263,7 +393379,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "𐌱𐍂𐌿𐌺𐌹𐍃𐍄𐍃 𐌹𐍃𐍄"
+          "𐌱𐍂𐌿𐌺𐍃 𐌹𐍃𐍄"
         ]
       ],
       "cu": [
@@ -395183,7 +395299,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "硬是在改变"
+          "在改变"
         ],
         [
           "B",
@@ -396535,7 +396651,7 @@ const SENTENCES = [
       "got": [
         [
           "A",
-          "𐌸𐌰𐍄𐌰 𐍆𐍂𐍉𐌸𐌴𐌹𐌽𐍃"
+          "𐍃𐍉 𐍆𐍂𐍉𐌸𐌴𐌹"
         ],
         [
           "B",
@@ -408009,7 +408125,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "tradition lah"
+          "tradition"
+        ],
+        [
+          "E",
+          "lah"
         ]
       ],
       "hwc": [
@@ -412405,7 +412525,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "knedlíčky"
+          "knedličky"
         ],
         [
           "D",
@@ -420402,7 +420522,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "野夥"
+          "野濟"
         ],
         [
           "F",
@@ -425160,7 +425280,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "mangilukat ti"
+          "ket mangilukat iti"
         ],
         [
           "D",
@@ -426027,7 +426147,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "踏跤踏仔"
+          "騎跤踏車"
         ],
         [
           "C",
@@ -432925,7 +433045,7 @@ const SENTENCES = [
       "fo": [
         [
           "A",
-          "Ger so væl"
+          "Vinarliga"
         ],
         [
           "B",
@@ -433095,11 +433215,15 @@ const SENTENCES = [
         ],
         [
           "F",
-          "ᠵᡠᠸᡝ ᠵᡠᡤᡡᠨ ᡳ ᠠᠴᠠᡵᠠ ᡩᡝ"
+          "ᠵᡠᠸᡝ ᠵᡠᡤᡡᠨ ᡳ ᠠᠴᠠᡵᠠ"
+        ],
+        [
+          "C",
+          "ᡩᡝ"
         ],
         [
           "B",
-          "ᡳᠴᡳ ᡝᡵᡤᡳ ᠪᠠᡵᡠ ᡶᠣᡵᡤᠣ"
+          "ᡳᠴᡳ ᡝᡵᡤᡳ ᠪᠠᡵᡠ ᡶᠣᡵᠣ"
         ]
       ],
       "af": [
@@ -433783,11 +433907,11 @@ const SENTENCES = [
       "ilo": [
         [
           "A",
-          "Pangngaasim"
+          "Pangngaasim ta"
         ],
         [
           "B",
-          "aglikko iti kannawan"
+          "aglikkoka iti kannawan"
         ],
         [
           "C",
@@ -433933,7 +434057,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "下其"
+          "下個"
         ],
         [
           "F",
@@ -434901,7 +435025,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "நிலையத்தின்"
+          "ரயில் நிலையத்தின்"
         ],
         [
           "B",
@@ -437137,7 +437261,7 @@ const SENTENCES = [
       "ko_yb": [
         [
           "A",
-          "상점은"
+          "슈퍼는"
         ],
         [
           "C",
@@ -437879,7 +438003,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "後勢"
+          "後斗"
         ]
       ],
       "enm": [
@@ -442048,11 +442172,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "сиꙗ"
+          "се"
         ],
         [
           "E",
-          "брашьна"
+          "брашьно"
         ]
       ],
       "pi": [
@@ -445709,7 +445833,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "minnisgripur"
+          "minnisgripurin"
         ]
       ],
       "jam": [
@@ -446085,11 +446209,11 @@ const SENTENCES = [
       "chr": [
         [
           "C",
-          "ᎫᏙ"
+          "ᎢᎳᎪ"
         ],
         [
           "D",
-          "ᎠᏓᎾᏅᏗ"
+          "ᏧᎬᏩᎶᏗ"
         ],
         [
           "A",
@@ -447830,7 +447954,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "everything lah"
+          "everything"
         ]
       ],
       "hwc": [
@@ -449112,7 +449236,7 @@ const SENTENCES = [
       "chr": [
         [
           "B",
-          "ᎤᏟ ᎢᎦᎢ ᏩᏙ"
+          "ᏩᏙ"
         ],
         [
           "A",

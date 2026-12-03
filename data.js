@@ -18306,7 +18306,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "テサパ"
+          "キサエラッキチセ"
         ],
         [
           "C",
@@ -20634,7 +20634,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "thanam"
+          "dhūmarathanivattanaṃ"
         ],
         [
           "C",
@@ -22774,15 +22774,15 @@ const SENTENCES = [
         ],
         [
           "B",
-          "コーヒーや"
+          "こーひーや"
         ],
         [
           "C",
-          "いっぺ"
+          "ありゃーみん"
         ],
         [
           "D",
-          "まーさりゅー"
+          "んまーんま"
         ]
       ],
       "ja_rys": [
@@ -31154,20 +31154,16 @@ const SENTENCES = [
       ],
       "tpi": [
         [
-          "A",
-          "Tumora"
-        ],
-        [
-          "B",
-          "weda"
-        ],
-        [
           "C",
-          "bai"
+          "Bai"
         ],
         [
           "D",
-          "san i kam"
+          "gat san"
+        ],
+        [
+          "A",
+          "tumora"
         ]
       ],
       "el_grc": [
@@ -32487,7 +32483,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "solo"
+          "soleá"
         ]
       ],
       "ko_yb": [
@@ -73032,7 +73028,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "nguva dzingani"
+          "nguvai"
         ]
       ],
       "xh": [
@@ -78424,11 +78420,11 @@ const SENTENCES = [
         ],
         [
           "F",
-          "kadava"
+          "adjes"
         ],
         [
           "G",
-          "divesesko palal"
+          "pala mizmeri"
         ]
       ],
       "br": [
@@ -159874,7 +159870,7 @@ const SENTENCES = [
       "ain": [
         [
           "C",
-          "テサパ タ"
+          "キサエラッキチセ タ"
         ],
         [
           "A",
@@ -160320,7 +160316,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "うふかた"
+          "うぱーたぬ"
         ],
         [
           "B",
@@ -162198,7 +162194,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "thanamhi"
+          "dhūmarathanivattanamhi"
         ]
       ],
       "rm": [
@@ -193462,7 +193458,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "まーさりゅー"
+          "んまーんま"
         ]
       ],
       "ja_rys": [
@@ -204744,12 +204740,8 @@ const SENTENCES = [
           "ro'y jave"
         ],
         [
-          "C",
-          "ro'ysã"
-        ],
-        [
-          "D",
-          "oiko"
+          "C|D",
+          "ho'ysã"
         ]
       ],
       "iu": [
@@ -240238,7 +240230,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "錢包"
+          "錢褡"
         ]
       ],
       "enm": [
@@ -256233,11 +256225,11 @@ const SENTENCES = [
       "so": [
         [
           "A",
-          "Barnaamijku"
+          "Xafladda muusigga"
         ],
         [
           "D",
-          "wuxuu bilaabmayaa"
+          "waxay bilaabmaysaa"
         ],
         [
           "B",
@@ -260567,7 +260559,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ngokupheleleyo"
+          "ngokutyibilikayo"
         ]
       ],
       "lad": [
@@ -316074,6 +316066,10 @@ const SENTENCES = [
         [
           "E",
           "inja"
+        ],
+        [
+          "F",
+          "rjačate"
         ]
       ],
       "br": [
@@ -367033,7 +367029,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "告訴"
+          "教"
         ],
         [
           "B",
@@ -367041,7 +367037,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "該歇息"
+          "歇息"
         ]
       ],
       "vi": [
@@ -379434,7 +379430,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "該"
+          "當"
         ],
         [
           "E",
@@ -379442,7 +379438,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "喝些"
+          "飲"
         ],
         [
           "B",
@@ -410079,7 +410075,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "byrek"
+          "jiaozi"
         ],
         [
           "D",
@@ -411311,7 +411307,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "مانتی"
+          "جیاوزی"
         ],
         [
           "C",
@@ -432797,7 +432793,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "テサパ"
+          "キサエラッキチセ"
         ],
         [
           "B",
@@ -435095,7 +435091,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ṭhānamhā"
+          "dhūmarathanivattanamhā"
         ]
       ],
       "rm": [
@@ -443418,6 +443414,10 @@ const SENTENCES = [
         [
           "A",
           "no"
+        ],
+        [
+          "D",
+          "raug nqi"
         ],
         [
           "C",

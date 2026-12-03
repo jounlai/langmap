@@ -212170,6 +212170,32 @@ const SENTENCES = [
           "D",
           "eno uro"
         ]
+      ],
+      "pau": [
+        [
+          "A",
+          "Ngak"
+        ],
+        [
+          "F",
+          "me a"
+        ],
+        [
+          "B|G",
+          "sechelik"
+        ],
+        [
+          "E|H",
+          "a mle chachedecheduch"
+        ],
+        [
+          "C",
+          "er a dengua"
+        ],
+        [
+          "D",
+          "el ta el sikang"
+        ]
       ]
     }
   },
@@ -410505,7 +410531,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "borekas"
+          "pedasikos de masa kon gomo"
         ],
         [
           "D",
@@ -411181,7 +411207,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ncuav"
+          "dumpling"
         ],
         [
           "D",

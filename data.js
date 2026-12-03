@@ -9923,7 +9923,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "imię"
+          "nazwisko"
         ],
         [
           "C",
@@ -12955,11 +12955,7 @@ const SENTENCES = [
           "Saya"
         ],
         [
-          "C",
-          "makan"
-        ],
-        [
-          "B",
+          "B|C",
           "sarapan"
         ],
         [
@@ -13384,7 +13380,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "すつずに"
+          "七時に"
         ],
         [
           "B",
@@ -13825,12 +13821,8 @@ const SENTENCES = [
           "Saya"
         ],
         [
-          "C",
-          "makan"
-        ],
-        [
-          "B",
-          "sarapan"
+          "B|C",
+          "bersarapan"
         ],
         [
           "D",
@@ -17308,7 +17300,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "每日早起"
+          "每日早起頭"
         ],
         [
           "E",
@@ -19000,7 +18992,7 @@ const SENTENCES = [
       "ja_rys": [
         [
           "A",
-          "いちばんちかさる"
+          "いっつぃんつぃかさーるぃ"
         ],
         [
           "B",
@@ -19008,11 +19000,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ざー"
+          "ずぃまんが"
         ],
         [
-          "E",
-          "な"
+          "D|E",
+          "ありゃ"
         ]
       ],
       "ar_lev": [
@@ -20550,7 +20542,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "deh"
+          "de"
         ]
       ],
       "pap": [
@@ -23066,11 +23058,11 @@ const SENTENCES = [
       "ar_gulf": [
         [
           "A",
-          "هـ"
+          "هال"
         ],
         [
           "B",
-          "‌القهوة"
+          "‌قهوة"
         ],
         [
           "D",
@@ -25020,7 +25012,7 @@ const SENTENCES = [
       "got": [
         [
           "A",
-          "𐍃𐌰"
+          "𐌸𐌰𐍄𐌰"
         ],
         [
           "B",
@@ -25032,7 +25024,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "𐌲𐍉𐌸𐍃 𐌹𐍃𐍄"
+          "𐌲𐍉𐌸 𐌹𐍃𐍄"
         ]
       ],
       "cu": [
@@ -29336,7 +29328,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "giapponese"
+          "giaponese"
         ],
         [
           "B",
@@ -30177,15 +30169,15 @@ const SENTENCES = [
       "ja_oki": [
         [
           "A",
-          "あちゃーぬ"
-        ],
-        [
-          "B",
-          "天気や"
+          "あちゃーや"
         ],
         [
           "D",
-          "晴り"
+          "いー"
+        ],
+        [
+          "B",
+          "わーちちー"
         ],
         [
           "C",
@@ -37555,7 +37547,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "暝飯"
+          "暝"
         ]
       ],
       "enm": [
@@ -47647,7 +47639,7 @@ const SENTENCES = [
       "rm": [
         [
           "D",
-          "Saist"
+          "Sas"
         ],
         [
           "A",
@@ -57618,7 +57610,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "في هالـ"
+          "في هال"
         ],
         [
           "B",
@@ -69259,7 +69251,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "long France"
+          "long Frans"
         ]
       ],
       "el_grc": [
@@ -71536,7 +71528,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "ಆಗುತ್ತದೆ"
+          "‌ವಾಗುತ್ತದೆ"
         ]
       ],
       "ne": [
@@ -71902,7 +71894,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "‌하노"
+          "‌합니"
+        ],
+        [
+          "E",
+          "‌꺼"
         ]
       ],
       "nan": [
@@ -72118,7 +72114,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "ስንት ሰዓት"
+          "በስንት ሰዓት"
         ],
         [
           "C",
@@ -72374,7 +72370,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "आरभते"
+          "आरभ्यते"
         ]
       ],
       "la": [
@@ -73206,7 +73202,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "fim din"
+          "fim ɗin"
         ],
         [
           "D",
@@ -76602,7 +76598,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "got"
+          "‌'ve got"
         ],
         [
           "C",
@@ -76842,7 +76838,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "৩টায়"
+          "৩টা"
+        ],
+        [
+          "D",
+          "‌য়"
         ],
         [
           "C",
@@ -80942,7 +80942,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "下晡"
+          "下晝"
         ],
         [
           "E",
@@ -81670,11 +81670,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ちょっと"
+          "どぅく"
         ],
         [
           "D",
-          "高すぎやさー"
+          "高さんやー"
         ]
       ],
       "ja_hak": [
@@ -82764,11 +82764,11 @@ const SENTENCES = [
       "ar_gulf": [
         [
           "A",
-          "هـ"
+          "هال"
         ],
         [
           "B",
-          "‌الشنطة"
+          "‌شنطة"
         ],
         [
           "D",
@@ -92693,7 +92693,7 @@ const SENTENCES = [
       "cdo": [
         [
           "A",
-          "自今旦早起開始"
+          "自今旦早起頭開始"
         ],
         [
           "B",
@@ -96150,19 +96150,19 @@ const SENTENCES = [
       "myn": [
         [
           "B",
-          "le áak'ab"
+          "Bejla' áak'ab"
         ],
         [
-          "C",
-          "yéetel in lak'"
+          "E",
+          "yaan in jaantik"
         ],
         [
           "D",
           "ok'in janal"
         ],
         [
-          "E",
-          "in janal"
+          "C",
+          "yéetel in lak'o'ob"
         ]
       ],
       "ko_mid": [
@@ -105559,7 +105559,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "tu táanil"
+          "tu tséel"
         ],
         [
           "C",
@@ -108666,7 +108666,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "menu din"
+          "menu ɗin"
         ]
       ],
       "ig": [
@@ -109156,7 +109156,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "al listenn"
+          "ar roll-meuzioù"
         ]
       ],
       "ps": [
@@ -109398,7 +109398,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "a ye'es"
+          "a we'es"
         ],
         [
           "B",
@@ -111762,8 +111762,12 @@ const SENTENCES = [
           "Az apám"
         ],
         [
+          "C",
+          "egy"
+        ],
+        [
           "F",
-          "egy nagy"
+          "nagy"
         ],
         [
           "D",
@@ -119653,16 +119657,16 @@ const SENTENCES = [
           "binne"
         ],
         [
-          "C",
-          "oan it boartsjen"
-        ],
-        [
           "B",
           "yn"
         ],
         [
           "E",
           "it park"
+        ],
+        [
+          "C",
+          "oan it boartsjen"
         ]
       ],
       "sc": [
@@ -120880,7 +120884,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "去過"
+          "捌去過"
         ],
         [
           "B",
@@ -123928,7 +123932,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "son ndà"
+          "son stà"
         ],
         [
           "B",
@@ -125546,8 +125550,12 @@ const SENTENCES = [
           "ajánlani"
         ],
         [
+          "D",
+          "egy"
+        ],
+        [
           "F",
-          "egy jó"
+          "jó"
         ],
         [
           "E",
@@ -126654,8 +126662,12 @@ const SENTENCES = [
           "rekommendera"
         ],
         [
+          "D",
+          "en"
+        ],
+        [
           "F",
-          "en bra"
+          "bra"
         ],
         [
           "E",
@@ -126676,8 +126688,12 @@ const SENTENCES = [
           "anbefale"
         ],
         [
+          "D",
+          "en"
+        ],
+        [
           "F",
-          "en god"
+          "god"
         ],
         [
           "E",
@@ -126808,8 +126824,12 @@ const SENTENCES = [
           "anbefale"
         ],
         [
+          "D",
+          "en"
+        ],
+        [
           "F",
-          "en god"
+          "god"
         ],
         [
           "E",
@@ -127951,15 +127971,19 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "Ku páajtal"
+          "Je' u páajtal"
         ],
         [
           "C",
-          "tech tze'ektik"
+          "a wa'alik ten"
+        ],
+        [
+          "D",
+          "jump'éel"
         ],
         [
           "F",
-          "jun ma'alob"
+          "ma'alob"
         ],
         [
           "E",
@@ -128226,8 +128250,12 @@ const SENTENCES = [
           "viðmæla"
         ],
         [
+          "D",
+          "eina"
+        ],
+        [
           "F",
-          "eina góða"
+          "góða"
         ],
         [
           "E",
@@ -128600,8 +128628,12 @@ const SENTENCES = [
           "tilrå"
         ],
         [
+          "D",
+          "ein"
+        ],
+        [
           "F",
-          "ein god"
+          "god"
         ],
         [
           "E",
@@ -133102,7 +133134,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "भूला गइल"
+          "भुला गइल"
         ]
       ],
       "ilo": [
@@ -136713,7 +136745,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "inaggag"
+          "nagāgam"
         ],
         [
           "E",
@@ -136745,23 +136777,23 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "leti'"
+          "Leti'e'"
         ],
         [
           "E",
-          "u páajtal"
+          "je' u páajtal"
+        ],
+        [
+          "C",
+          "u paaxik"
         ],
         [
           "B",
-          "k'aay che'"
+          "piano"
         ],
         [
           "D",
           "hach ma'alob"
-        ],
-        [
-          "C",
-          "u ts'a"
         ]
       ],
       "ko_mid": [
@@ -142710,7 +142742,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "en el almuerzo"
+          "a mediodía"
         ]
       ],
       "es_mx": [
@@ -146510,7 +146542,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "當晝"
+          "中晝"
         ],
         [
           "E",
@@ -149759,6 +149791,10 @@ const SENTENCES = [
         [
           "E",
           "Herbergit"
+        ],
+        [
+          "A",
+          "á gistihúsinu"
         ],
         [
           "B",
@@ -154202,7 +154238,7 @@ const SENTENCES = [
       "mn_cn": [
         [
           "B",
-          "ᠢᠯᠡᠭᠦᠦ"
+          "ᠢᠯᠡᠭᠦ"
         ],
         [
           "D",
@@ -155831,8 +155867,16 @@ const SENTENCES = [
       ],
       "sw": [
         [
-          "A|E",
-          "Kaka yangu mkubwa"
+          "E",
+          "Kaka"
+        ],
+        [
+          "A",
+          "yangu"
+        ],
+        [
+          "E",
+          "mkubwa"
         ],
         [
           "B",
@@ -156541,8 +156585,16 @@ const SENTENCES = [
       ],
       "yo": [
         [
-          "A|E",
-          "Ẹ̀gbọ́n mi ọkùnrin"
+          "E",
+          "Ẹ̀gbọ́n"
+        ],
+        [
+          "A",
+          "mi"
+        ],
+        [
+          "E",
+          "ọkùnrin"
         ],
         [
           "B",
@@ -157391,8 +157443,16 @@ const SENTENCES = [
       ],
       "ig": [
         [
-          "A|E",
-          "Nwanne m nwoke"
+          "E",
+          "Nwanne"
+        ],
+        [
+          "A",
+          "m"
+        ],
+        [
+          "E",
+          "nwoke"
         ],
         [
           "B",
@@ -157767,8 +157827,16 @@ const SENTENCES = [
       ],
       "ln": [
         [
-          "A|E",
-          "Yaya na ngai ya mobali"
+          "E",
+          "Yaya"
+        ],
+        [
+          "A",
+          "na ngai"
+        ],
+        [
+          "E",
+          "ya mobali"
         ],
         [
           "B",
@@ -157807,8 +157875,16 @@ const SENTENCES = [
       ],
       "xh": [
         [
-          "A|E",
-          "Ubhuti wam omdala"
+          "E",
+          "Ubhuti"
+        ],
+        [
+          "A",
+          "wam"
+        ],
+        [
+          "E",
+          "omdala"
         ],
         [
           "B",
@@ -159417,8 +159493,16 @@ const SENTENCES = [
       ],
       "rw": [
         [
-          "A|E",
-          "Musaza wanjye mukuru"
+          "E",
+          "Musaza"
+        ],
+        [
+          "A",
+          "wanjye"
+        ],
+        [
+          "E",
+          "mukuru"
         ],
         [
           "B",
@@ -160142,7 +160226,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "いっぱい"
+          "うふぉーくぬ"
         ],
         [
           "B",
@@ -162466,7 +162550,7 @@ const SENTENCES = [
       "myn": [
         [
           "C",
-          "ich beel k'uchul"
+          "Ich le estación'o'"
         ],
         [
           "D",
@@ -162478,7 +162562,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "wíinik o'ob"
+          "máak"
         ]
       ],
       "ko_mid": [
@@ -166152,7 +166236,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "bukatar"
+          "buƙatar"
         ],
         [
           "E",
@@ -170609,7 +170693,7 @@ const SENTENCES = [
       "mt": [
         [
           "B",
-          "Il-għabex"
+          "Nżul ix-xemx"
         ],
         [
           "A",
@@ -171749,7 +171833,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ᠨᠠᠷᠠᠨ ᠵᠠᠷᠭᠠᠬᠤ ᠦᠵᠡᠮᠵᠢ"
+          "ᠨᠠᠷᠠᠨ ᠵᠢᠷᠭᠠᠬᠤ ᠦᠵᠡᠮᠵᠢ"
         ],
         [
           "C",
@@ -179406,19 +179490,15 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ざーに"
+          "ずぃまんが"
         ],
         [
           "D",
           "あんか"
         ],
         [
-          "E",
-          "しっちゅん"
-        ],
-        [
-          "F",
-          "な"
+          "E|F",
+          "っしん"
         ]
       ],
       "ar_lev": [
@@ -181034,23 +181114,19 @@ const SENTENCES = [
       "myn": [
         [
           "E",
-          "a k'ajóol"
-        ],
-        [
-          "A",
-          "tech"
+          "A wojel"
         ],
         [
           "C",
           "tu'ux"
         ],
         [
-          "B",
-          "u na ts'ìib"
-        ],
-        [
           "D",
           "yaan"
+        ],
+        [
+          "B",
+          "u na ts'ìib"
         ]
       ],
       "ko_mid": [
@@ -181736,7 +181812,7 @@ const SENTENCES = [
       "rm": [
         [
           "E",
-          "Saist"
+          "Sas"
         ],
         [
           "A",
@@ -183722,8 +183798,12 @@ const SENTENCES = [
           "Most"
         ],
         [
+          "D",
+          "egy"
+        ],
+        [
           "C",
-          "egy érdekes"
+          "érdekes"
         ],
         [
           "F",
@@ -186165,7 +186245,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "hu'un"
+          "ju'un"
         ]
       ],
       "ko_mid": [
@@ -189921,8 +190001,12 @@ const SENTENCES = [
           "alltid"
         ],
         [
+          "E",
+          "en"
+        ],
+        [
           "D",
-          "en röd"
+          "röd"
         ],
         [
           "E",
@@ -189943,8 +190027,12 @@ const SENTENCES = [
           "alltid"
         ],
         [
+          "E",
+          "en"
+        ],
+        [
           "D",
-          "en rød"
+          "rød"
         ],
         [
           "E",
@@ -191855,8 +191943,12 @@ const SENTENCES = [
           "på seg"
         ],
         [
+          "E",
+          "ein"
+        ],
+        [
           "D",
-          "ein raud"
+          "raud"
         ],
         [
           "E",
@@ -192486,7 +192578,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "逐擺"
+          "稠稠"
         ],
         [
           "C",
@@ -201052,7 +201144,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "四界行"
+          "旅遊"
         ]
       ],
       "enm": [
@@ -209444,7 +209536,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "mon"
+          "un"
         ],
         [
           "B",
@@ -214682,7 +214774,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "わかいやすく"
+          "ゆー"
         ],
         [
           "D",
@@ -225811,7 +225903,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "a waal"
+          "a wa'al"
         ],
         [
           "B",
@@ -235603,7 +235695,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "amusantes"
+          "intéressantes"
         ]
       ],
       "de_at": [
@@ -238850,7 +238942,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "walat dina"
+          "walat ɗina"
         ],
         [
           "F",
@@ -240520,7 +240612,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "جزدانەکەمم"
+          "جزدانەکەم"
         ],
         [
           "F",
@@ -253056,7 +253148,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "namelaka"
+          "namɛlaka"
         ],
         [
           "F",
@@ -256437,7 +256529,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "आरभते"
+          "आरभ्यते"
         ]
       ],
       "la": [
@@ -260735,7 +260827,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "3つの言葉を"
+          "3か国語を"
         ],
         [
           "C",
@@ -260753,7 +260845,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "3つの言語を"
+          "3か国語を"
         ],
         [
           "C",
@@ -268397,7 +268489,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "15分ごとに"
+          "15分かじ"
         ],
         [
           "C",
@@ -270973,7 +271065,7 @@ const SENTENCES = [
       "cdo": [
         [
           "A",
-          "公車"
+          "公交車"
         ],
         [
           "B",
@@ -273493,7 +273585,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "vut"
+          "vutmeH mIw"
         ],
         [
           "D",
@@ -275346,7 +275438,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "to meetings"
+          "for meetings"
         ]
       ],
       "en_sco": [
@@ -275368,7 +275460,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "tae meetings"
+          "for meetings"
         ]
       ],
       "en_app": [
@@ -279698,7 +279790,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "逐擺"
+          "稠稠"
         ],
         [
           "C",
@@ -287221,7 +287313,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ырдап жатышат"
+          "сайрап жатышат"
         ]
       ],
       "ckb": [
@@ -287389,7 +287481,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "en el árbol"
+          "en lo árbole"
         ]
       ],
       "es_pe": [
@@ -287403,7 +287495,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "en el árbol"
+          "en los árboles"
         ]
       ],
       "es_an": [
@@ -287417,7 +287509,7 @@ const SENTENCES = [
         ],
         [
           "A",
-          "en el árbol"
+          "en loh árboleh"
         ]
       ],
       "fr_af": [
@@ -289775,7 +289867,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "bukatar"
+          "buƙatar"
         ],
         [
           "C",
@@ -297703,15 +297795,15 @@ const SENTENCES = [
       "ja_rys": [
         [
           "A",
-          "やまや"
+          "やまんがー"
         ],
         [
           "B",
-          "ゆきーし"
+          "ゆきぬ"
         ],
         [
           "C",
-          "うーわりうん"
+          "あん"
         ]
       ],
       "ar_lev": [
@@ -301644,7 +301736,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "me alleno"
+          "m'alleno"
         ],
         [
           "B",
@@ -302150,7 +302242,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "a dakin motsa jiki"
+          "a ɗakin motsa jiki"
         ],
         [
           "C",
@@ -305649,7 +305741,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ທີ່ນີ່"
+          "ບ່ອນນີ້"
         ],
         [
           "D",
@@ -311016,7 +311108,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "geniture suoie"
+          "geniture suoje"
         ]
       ],
       "scn": [
@@ -312856,7 +312948,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "jun noh"
+          "jun chowak"
         ],
         [
           "B",
@@ -315600,8 +315692,12 @@ const SENTENCES = [
           "ሱቁ"
         ],
         [
-          "D|E",
-          "በ9 ሰዓት"
+          "D",
+          "በ"
+        ],
+        [
+          "E",
+          "‌9 ሰዓት"
         ],
         [
           "F",
@@ -316071,7 +316167,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "৯টায়"
+          "৯টা"
+        ],
+        [
+          "D",
+          "‌য়"
         ],
         [
           "C",
@@ -333409,11 +333509,11 @@ const SENTENCES = [
         ],
         [
           "G",
-          "每"
+          "每日"
         ],
         [
           "C",
-          "暝"
+          "暝晡"
         ],
         [
           "D",
@@ -337340,15 +337440,15 @@ const SENTENCES = [
       "tl": [
         [
           "C",
-          "Natututo"
+          "Natututong"
+        ],
+        [
+          "B",
+          "lumangoy"
         ],
         [
           "A",
           "ang mga bata"
-        ],
-        [
-          "B",
-          "na lumangoy"
         ]
       ],
       "ms": [
@@ -353115,7 +353215,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "buồn rười rượi"
+          "buồn"
         ],
         [
           "C",
@@ -372299,7 +372399,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "de me reposer un peu"
+          "de me reposer"
         ]
       ],
       "fr_be": [
@@ -372317,7 +372417,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "de me reposer un peu"
+          "de me reposer"
         ]
       ],
       "de_at": [
@@ -376461,7 +376561,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "每日早起"
+          "每日早起頭"
         ],
         [
           "C",
@@ -379836,12 +379936,12 @@ const SENTENCES = [
           "禮拜"
         ],
         [
-          "C",
-          "著了"
-        ],
-        [
           "B",
           "寒"
+        ],
+        [
+          "C",
+          "著了"
         ]
       ],
       "akk": [
@@ -385026,7 +385126,7 @@ const SENTENCES = [
       "mn_cn": [
         [
           "E",
-          "ᠢᠯᠡᠭᠦᠦ ᠢᠬᠡ"
+          "ᠢᠯᠡᠭᠦ ᠢᠬᠡ"
         ],
         [
           "B",
@@ -391421,11 +391521,11 @@ const SENTENCES = [
       "ar_lev": [
         [
           "A",
-          "هـ"
+          "هال"
         ],
         [
           "B",
-          "‌الأبليكيشن"
+          "‌أبليكيشن"
         ],
         [
           "D",
@@ -391457,11 +391557,11 @@ const SENTENCES = [
       "ar_gulf": [
         [
           "A",
-          "هـ"
+          "هال"
         ],
         [
           "B",
-          "‌التطبيق"
+          "‌تطبيق"
         ],
         [
           "D",
@@ -392831,11 +392931,15 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "le la'"
+          "Le"
         ],
         [
           "B",
           "t'àan che' meyaj"
+        ],
+        [
+          "A",
+          "a'"
         ],
         [
           "C",
@@ -400514,7 +400618,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "be le Wi-Fi"
+          "be la .uaifais."
         ]
       ],
       "fj": [
@@ -410001,7 +410105,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "giapponese"
+          "giaponese"
         ]
       ],
       "th_n": [
@@ -412737,7 +412841,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "ca lo jungo nunjbena"
+          "ca lo jungo cnino nanca"
         ]
       ],
       "fj": [
@@ -413861,7 +413965,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "a Caodano Cinese"
+          "a Caodano cinese"
         ]
       ],
       "th_n": [
@@ -415052,7 +415156,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "いっぱいぬ"
+          "うふぉーくぬ"
         ],
         [
           "F",
@@ -426249,7 +426353,7 @@ const SENTENCES = [
       "ja_edo": [
         [
           "A",
-          "自転車にて"
+          "からくり車にて"
         ],
         [
           "B",
@@ -433328,16 +433432,16 @@ const SENTENCES = [
           "ᐃᓐᓇ"
         ],
         [
-          "B",
-          "ᓴᐅᒥᒃᑎᓪᓗᑎᑦ"
-        ],
-        [
           "C|E",
-          "ᑭᖑᓂᐊᓂ"
+          "ᑐᓪᓕᐊᓂ"
         ],
         [
           "F",
           "ᐊᖅᑯᑎᑦ ᐱᖃᑕᐅᓂᖏᓐᓂ"
+        ],
+        [
+          "B",
+          "ᑕᓕᖅᐱᒻᒧᑦ ᓴᖑᓗᑎᑦ"
         ]
       ],
       "ky": [
@@ -437003,7 +437107,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "beel k'uchul"
+          "le estación'o'"
         ]
       ],
       "ko_mid": [
@@ -440392,11 +440496,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "ආහාරය"
+          "කෑම එක"
         ],
         [
           "C",
-          "ඇණවුම් කරන්න"
+          "ඕඩර් කරන්න"
         ],
         [
           "B",
@@ -444397,11 +444501,11 @@ const SENTENCES = [
         ],
         [
           "A",
-          "هـ"
+          "هال"
         ],
         [
           "B",
-          "‌التذكار"
+          "‌تذكار"
         ]
       ],
       "ar_ma": [
@@ -444425,11 +444529,11 @@ const SENTENCES = [
         ],
         [
           "A",
-          "هـ"
+          "هال"
         ],
         [
           "B",
-          "‌التذكار"
+          "‌تذكار"
         ]
       ],
       "zh_sc": [
@@ -447560,7 +447664,7 @@ const SENTENCES = [
       "lo": [
         [
           "B",
-          "ຂອບຄຸນ"
+          "ຂອບໃຈ"
         ],
         [
           "C",
@@ -447852,11 +447956,15 @@ const SENTENCES = [
         ],
         [
           "C",
-          "为"
+          "帮"
         ],
         [
           "A",
-          "我做的一切"
+          "我做了这么多"
+        ],
+        [
+          "D",
+          "哈"
         ]
       ],
       "zh_db": [

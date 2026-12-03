@@ -943,23 +943,31 @@ select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
     -webkit-text-fill-color: transparent;
 }
 
-/* Mobile-only action bar — hidden on desktop. Inside the mobile
-   media query below, this gets `display: flex` when the row has
-   .show-actions (tap-toggled). Without this default rule, the bar
-   would render as a default <div> (block) on PC and show the emoji
-   buttons all the time. */
-.mobile-action-bar { display: none; }
-
-/* Copy & Edit buttons */
-.copy-btn, .edit-btn {
+/* Copy & Edit buttons: under the language name (owner 2026-12-03). They used
+   to sit at the row's right end, where a long sentence ran under them and the
+   frame cut them off. Absolutely placed in the gap below the name, so the row
+   keeps its height and the lines/exports are unchanged. */
+.lang-label { position: relative; }
+/* Room for the last row's buttons inside the frame (mobile padding is 15px). */
+#langRows > .lang-row:last-child { margin-bottom: 24px; }
+.row-actions {
     position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
+    top: 100%;
+    inset-inline-start: 0;
+    margin-top: 2px;
+    display: flex;
+    gap: 4px;
+    z-index: 10;
+    cursor: default;
+    touch-action: manipulation;
+}
+.copy-btn, .edit-btn {
     background: #fff;
     border: 1px solid #ddd;
     border-radius: 4px;
     width: 28px;
     height: 28px;
+    padding: 0;
     font-size: 14px;
     cursor: pointer;
     opacity: 0;
@@ -967,15 +975,22 @@ select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: 10;
     color: #666;
 }
-.edit-btn { right: 4px; }
-.copy-btn { right: 36px; }
 .lang-row:hover .edit-btn,
 .lang-row:hover .copy-btn {
     opacity: 1;
 }
+/* Touch screens have no hover: keep them visible. The name is the drag
+   handle: give it a taller hit box (padding cancelled by a negative margin, so
+   nothing moves) and keep the buttons clear of it, or touch adjustment sends a
+   finger on the name to the Copy button. */
+@media (hover: none) {
+    .copy-btn, .edit-btn { opacity: 1; }
+    .lang-label { padding-block: 6px; margin-block: -6px; }
+    .row-actions { margin-top: 4px; }
+}
+.lang-label:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 .edit-btn:hover, .copy-btn:hover {
     background: var(--accent-tint);
     border-color: var(--accent);
@@ -1422,39 +1437,6 @@ select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
     .add-segment-menu {
         max-height: 50vh;
     }
-
-    /* Touch phones: copy/edit live in the tap-to-show bar below the text.
-       (Not on a narrow desktop window: there they are the keyboard's only way in.) */
-    @media (hover: none) {
-        .edit-btn, .copy-btn { display: none !important; }
-    }
-    .lang-row { position: relative; }
-    .lang-row.show-actions .mobile-action-bar {
-        display: flex !important;
-    }
-    .mobile-action-bar {
-        display: none;
-        position: absolute;
-        bottom: -28px;
-        left: 50%;
-        transform: translateX(-50%);
-        z-index: 10;
-        gap: 8px;
-    }
-    .mobile-action-bar button {
-        background: rgba(255,255,255,0.97);
-        border: 1px solid #ccc;
-        border-radius: 6px;
-        padding: 6px 16px;
-        font-size: 14px;
-        cursor: pointer;
-        display: flex;
-        align-items: center;
-        gap: 4px;
-        box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-        white-space: nowrap;
-    }
-    .mobile-action-bar button:active { background: #f0f0f0; }
 
     /* Sentence row compact on mobile */
     .sentence-row { flex-direction: column; align-items: stretch; gap: 4px; }

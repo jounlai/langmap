@@ -1270,7 +1270,7 @@ function clearDropIndicators() {
 let pointerDragState = null;
 
 function onRowPointerDown(e) {
-    if (!e.target.closest('.lang-label')) return;
+    if (!e.target.closest('.lang-label') || e.target.closest('.row-actions')) return;
     e.preventDefault();
 
     const row = e.currentTarget;
@@ -1657,8 +1657,8 @@ function render() {
             row.classList.add('rtl-native');
         }
 
-        // Copy button (appears on hover, desktop only — hidden on mobile
-        // via CSS @media rule; mobile uses the .mobile-action-bar below).
+        // Copy button (under the language name: on hover/focus with a mouse,
+        // always on touch screens).
         const copyBtn = document.createElement('button');
         copyBtn.className = 'copy-btn';
         copyBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
@@ -1684,9 +1684,7 @@ function render() {
                 showToast(t('copiedText'));
             });
         });
-        row.appendChild(copyBtn);
-
-        // Edit button (appears on hover, desktop only)
+        // Edit button (same place as Copy)
         const editBtn = document.createElement('button');
         editBtn.className = 'edit-btn';
         editBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>';
@@ -1696,11 +1694,16 @@ function render() {
             e.stopPropagation();
             enterEditMode(row, code);
         });
-        row.appendChild(editBtn);
 
-        // Move up / down: the alternative to dragging a row, for mouse, touch and
-        // keyboard alike (2.5.7, r24). Desktop: with copy/edit on hover; phones:
-        // in the tap bar below.
+        // Copy / Edit sit under the language name (owner 2026-12-03): at the row's
+        // right end a long sentence ran under them and pushed them out of the frame.
+        // The ↑/↓ buttons were dropped (the name is the drag handle); the keyboard
+        // still reorders with ↑/↓ on the focused name.
+        const actions = document.createElement('div');
+        actions.className = 'row-actions';
+        actions.appendChild(copyBtn);
+        actions.appendChild(editBtn);
+        label.appendChild(actions);
         const moveRow = (dir) => {
             const sib = dir < 0 ? row.previousElementSibling : row.nextElementSibling;
             if (!sib || !sib.classList.contains('lang-row')) return;
@@ -1710,48 +1713,17 @@ function render() {
             const st = document.getElementById('row-move-status');
             if (st) { st.textContent = ''; setTimeout(() => { st.textContent = langName(code) + ': ' + (rows.indexOf(row) + 1) + ' / ' + rows.length; }, 50); }
         };
-        const mkMove = (dir, cls) => {
-            const b = document.createElement('button');
-            b.type = 'button'; b.className = cls;
-            b.textContent = dir < 0 ? '↑' : '↓';
-            const lbl = edT(dir < 0 ? 'moveEarlier' : 'moveLater');
-            b.title = lbl; b.setAttribute('aria-label', lbl + ' — ' + langName(code));
-            b.addEventListener('click', (e) => { e.stopPropagation(); moveRow(dir); b.focus({ preventScroll: true }); });
-            return b;
-        };
-        // Before Copy/Edit in the source, so Tab follows the on-screen order (r26).
-        const _firstBtn = row.querySelector('.copy-btn, .edit-btn');
-        const upBtn = mkMove(-1, 'copy-btn row-move-btn'); upBtn.style.right = '100px'; row.insertBefore(upBtn, _firstBtn);
-        const downBtn = mkMove(1, 'copy-btn row-move-btn'); downBtn.style.right = '68px'; row.insertBefore(downBtn, _firstBtn);
-
-        // Mobile action bar (shown on tap)
-        const mobileBar = document.createElement('div');
-        mobileBar.className = 'mobile-action-bar';
-        const mEditBtn = document.createElement('button');
-        mEditBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>' + t('edit');
-        mEditBtn.addEventListener('click', (e) => { e.stopPropagation(); enterEditMode(row, code); });
-        const mCopyBtn = document.createElement('button');
-        mCopyBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>' + t('copyText');
-        // Same text as the desktop Copy button (question mark included). It
-        // passed the sentence object instead of the row's segments and threw
-        // "langData is not iterable": phones copied nothing (rally 2026-11-14).
-        mCopyBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            copyBtn.click();
-        });
-        mobileBar.appendChild(mkMove(-1, ''));
-        mobileBar.appendChild(mkMove(1, ''));
-        mobileBar.appendChild(mEditBtn);
-        mobileBar.appendChild(mCopyBtn);
-        row.appendChild(mobileBar);
-
-        // Mobile: tap row to show/hide action bar
-        row.addEventListener('click', (e) => {
-            if (window.innerWidth > 768) return;
-            if (e.target.closest('.mobile-action-bar') || e.target.closest('.edit-btn') || e.target.closest('.copy-btn')) return;
-            const wasActive = row.classList.contains('show-actions');
-            document.querySelectorAll('.lang-row.show-actions').forEach(r => r.classList.remove('show-actions'));
-            if (!wasActive) row.classList.add('show-actions');
+        label.tabIndex = 0;
+        // A click listener makes the name a tap target of its own. Without one,
+        // touch adjustment (Chrome, iOS) moved a finger on the 13px-high mobile
+        // name to the Copy button just below it and the drag never started.
+        label.addEventListener('click', () => {});
+        label.setAttribute('aria-keyshortcuts', 'ArrowUp ArrowDown');
+        label.addEventListener('keydown', (e) => {
+            if (e.target !== label || (e.key !== 'ArrowUp' && e.key !== 'ArrowDown')) return;
+            e.preventDefault();
+            moveRow(e.key === 'ArrowUp' ? -1 : 1);
+            label.focus({ preventScroll: true });
         });
 
         rowsContainer.appendChild(row);

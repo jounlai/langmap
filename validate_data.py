@@ -267,7 +267,7 @@ def validate(filepath='data.js', auto_fix=False):
     # Josephs' 1990 dictionary + 1975 grammar, Tkel-Sbal 1996) deliberately carry only the sentences their sources can express:
     # They are not required in every
     # sentence, but their sentence count is pinned so an accidental loss still fails.
-    PARTIAL_ROWS = {'ine': 10, 'hit': 35, 'sux': 59, 'ii': 50, 'pau': 67}
+    PARTIAL_ROWS = {'ine': 10, 'hit': 35, 'sux': 59, 'ii': 50, 'pau': 67, 'nv': 48, 'chr': 61}
     partial_errors = []
     for code, want in PARTIAL_ROWS.items():
         have = sum(1 for s in sentences if code in s.get('langs', {}))

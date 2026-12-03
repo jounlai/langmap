@@ -375,7 +375,9 @@ function buildFullText(langData, langCode) {
     for (const [, rawText] of langData) {
         const t = rawText.includes('|') ? rawText.split('|')[0] : rawText;
         if (t.startsWith(GLUE)) {
-            result += t.slice(1); // strip GLUE, no space
+            // strip GLUE, no space; a tatweel that only kept a lone Arabic prefix
+            // segment (بـ, هـ) in its joining form is dropped once the word is whole
+            result = result.replace(/\u0640$/, '') + t.slice(1);
         } else if (result && !noSpace) {
             result += ' ' + t;
         } else {

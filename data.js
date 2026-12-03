@@ -3891,7 +3891,7 @@ const SENTENCES = [
         ],
         [
           "J",
-          "across frae"
+          "forenent"
         ],
         [
           "K",
@@ -6440,48 +6440,6 @@ const SENTENCES = [
         [
           "K",
           "in cochicalli"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "Tèen"
-        ],
-        [
-          "B",
-          "in k'áat"
-        ],
-        [
-          "C",
-          "in ts'áak"
-        ],
-        [
-          "D",
-          "le nook' a'"
-        ],
-        [
-          "E",
-          "leti"
-        ],
-        [
-          "G",
-          "tin wilaj"
-        ],
-        [
-          "H",
-          "ichil"
-        ],
-        [
-          "I",
-          "le koonol a'"
-        ],
-        [
-          "J",
-          "táan"
-        ],
-        [
-          "K",
-          "le oteel o'"
         ]
       ],
       "ko_mid": [
@@ -11610,16 +11568,16 @@ const SENTENCES = [
       ],
       "myn": [
         [
+          "D",
+          "Tanaka"
+        ],
+        [
           "A",
-          "In"
+          "in"
         ],
         [
           "B",
-          "k'aaba'e'"
-        ],
-        [
-          "D",
-          "Tanaka"
+          "k'aaba'"
         ]
       ],
       "ine": [
@@ -15110,7 +15068,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "saacadda 7"
+          "saacadda 7da"
         ]
       ],
       "ha": [
@@ -16035,24 +15993,6 @@ const SENTENCES = [
         [
           "B",
           "tlanēzcayōtl"
-        ]
-      ],
-      "myn": [
-        [
-          "D",
-          "Sáansamal ja'atskab k'iin"
-        ],
-        [
-          "C",
-          "kin"
-        ],
-        [
-          "B",
-          "wuk'ul"
-        ],
-        [
-          "E",
-          "tu wuuk hora"
         ]
       ],
       "ko_mid": [
@@ -20189,24 +20129,6 @@ const SENTENCES = [
         [
           "B",
           "tepotztēmalōyān"
-        ]
-      ],
-      "myn": [
-        [
-          "C",
-          "Tu'ux"
-        ],
-        [
-          "D",
-          "yaan"
-        ],
-        [
-          "B",
-          "le estación"
-        ],
-        [
-          "A",
-          "maas naats'o'"
         ]
       ],
       "ko_mid": [
@@ -24368,7 +24290,7 @@ const SENTENCES = [
       "myn": [
         [
           "C",
-          "Hach"
+          "Jach"
         ],
         [
           "D",
@@ -24380,7 +24302,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "kaapej a'"
+          "káapej"
+        ],
+        [
+          "A",
+          "‌a'"
         ]
       ],
       "ko_mid": [
@@ -28389,20 +28315,6 @@ const SENTENCES = [
           "tēmachtīlcalli ītech"
         ]
       ],
-      "myn": [
-        [
-          "D",
-          "Kin kanik"
-        ],
-        [
-          "C",
-          "Xapón t'àan"
-        ],
-        [
-          "B",
-          "ich na'at na"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -32349,19 +32261,15 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "sáamal"
-        ],
-        [
-          "B",
-          "k'iin"
+          "Sáamale'"
         ],
         [
           "C",
-          "bíin"
+          "yaan u"
         ],
         [
           "D",
-          "k'iin-il"
+          "beetik k'iin"
         ]
       ],
       "ko_mid": [
@@ -32921,15 +32829,19 @@ const SENTENCES = [
         ],
         [
           "C",
-          "è"
+          "vegn"
         ],
         [
           "B",
-          "il temp"
+          "l'aura"
+        ],
+        [
+          "C",
+          "ad esser"
         ],
         [
           "D",
-          "sulegliaus"
+          "sulegliva"
         ]
       ],
       "fy": [
@@ -33015,7 +32927,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "va a tar"
+          "va a etá"
         ],
         [
           "D",
@@ -36329,19 +36241,19 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "in na'"
+          "In maamae'"
+        ],
+        [
+          "C",
+          "ku meentik"
+        ],
+        [
+          "B",
+          "ook'in janal"
         ],
         [
           "D",
           "sáansamal"
-        ],
-        [
-          "C",
-          "ku beetik"
-        ],
-        [
-          "B",
-          "ok'in janal"
         ]
       ],
       "ine": [
@@ -42041,16 +41953,12 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Tèen"
-        ],
-        [
-          "B",
-          "in k'áat"
+          "A|B",
+          "In k'áat"
         ],
         [
           "C",
-          "in bin"
+          "bin"
         ],
         [
           "D",
@@ -42061,12 +41969,12 @@ const SENTENCES = [
           "Japón"
         ],
         [
-          "F",
-          "tu láak'"
+          "G",
+          "ti' le ja'ab"
         ],
         [
-          "G",
-          "ja'ab"
+          "F",
+          "ku taala'"
         ]
       ],
       "ko_mid": [
@@ -42938,7 +42846,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "грѧдѫщее"
+          "грѧдѫщеѥ"
         ],
         [
           "G",
@@ -46804,16 +46712,20 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "D",
-          "Je' u páajtal"
+          "A|D",
+          "A wojel"
+        ],
+        [
+          "E",
+          "wáa"
         ],
         [
           "C",
-          "a t'aanik"
+          "a t'an"
         ],
         [
           "B",
-          "inglés"
+          "íingles"
         ]
       ],
       "ko_mid": [
@@ -52120,15 +52032,15 @@ const SENTENCES = [
       "myn": [
         [
           "F",
-          "Jo'olje'"
+          "Jo'oljeake'"
         ],
         [
-          "C",
+          "A|C",
           "tin manaj"
         ],
         [
           "D",
-          "jump'éel túumben"
+          "jun p'éel túumben"
         ],
         [
           "E",
@@ -52136,7 +52048,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ich u naajil ju'un"
+          "te'e tu'ux ku ko'onol le ju'uno'obo'"
         ]
       ],
       "ko_mid": [
@@ -54002,7 +53914,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "પાર્કના"
+          "પાર્કનાં"
         ],
         [
           "C",
@@ -56715,24 +56627,6 @@ const SENTENCES = [
         [
           "D",
           "cualnēzqui"
-        ]
-      ],
-      "myn": [
-        [
-          "D",
-          "Ki'ichkelem"
-        ],
-        [
-          "C",
-          "u lool le che'o'ob"
-        ],
-        [
-          "A",
-          "ti' le"
-        ],
-        [
-          "B",
-          "parque a'"
         ]
       ],
       "ko_mid": [
@@ -61154,11 +61048,11 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "Beet uts"
+          "Much"
         ],
         [
           "D",
-          "ts'áa"
+          "ts'áaj"
         ],
         [
           "B",
@@ -61166,7 +61060,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "jump'éel vaso"
+          "jun luuch"
         ],
         [
           "C",
@@ -61826,7 +61720,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "‌-m"
+          "a mai"
         ],
         [
           "F",
@@ -65925,7 +65819,7 @@ const SENTENCES = [
           "Sáansamal"
         ],
         [
-          "C",
+          "A|C",
           "kin bin"
         ],
         [
@@ -65934,7 +65828,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "ich beel xìimbal"
+          "ti' tsíimin k'áak'"
         ]
       ],
       "ko_mid": [
@@ -69933,19 +69827,19 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "In wíits'in"
+          "In wíits'ine'"
         ],
         [
           "D",
-          "táan"
+          "táan u"
         ],
         [
           "C",
-          "u xook"
+          "xook"
         ],
         [
           "B",
-          "ich Francia"
+          "ti' Francia"
         ]
       ],
       "ko_mid": [
@@ -73400,15 +73294,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "הייבט"
+          "הייבט זיך אָן"
         ],
         [
           "B",
           "דער פֿילם"
-        ],
-        [
-          "C",
-          "אָן"
         ]
       ],
       "non": [
@@ -73548,11 +73438,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ken káajak"
+          "u káajal"
         ],
         [
           "B",
-          "le película'o'"
+          "le cha'ano'"
         ]
       ],
       "ko_mid": [
@@ -79009,36 +78899,6 @@ const SENTENCES = [
           "teōtlac"
         ]
       ],
-      "myn": [
-        [
-          "B",
-          "Yaan"
-        ],
-        [
-          "A",
-          "ten"
-        ],
-        [
-          "C",
-          "jun much'táambal"
-        ],
-        [
-          "F",
-          "bejla'"
-        ],
-        [
-          "G",
-          "chíinil k'iin"
-        ],
-        [
-          "D",
-          "tu"
-        ],
-        [
-          "E",
-          "óox hora"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -83853,24 +83713,24 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Le"
-        ],
-        [
-          "B",
-          "sabukan"
-        ],
-        [
-          "A",
-          "a'"
-        ],
-        [
           "C",
-          "hach"
+          "Seen"
         ],
         [
           "D",
-          "ko'oj u tojol"
+          "ko'oj"
+        ],
+        [
+          "A",
+          "le"
+        ],
+        [
+          "B",
+          "sáabukan"
+        ],
+        [
+          "A",
+          "‌a'"
         ]
       ],
       "ko_mid": [
@@ -87926,8 +87786,12 @@ const SENTENCES = [
       ],
       "myn": [
         [
+          "A",
+          "Tene'"
+        ],
+        [
           "D",
-          "Uts tin wich"
+          "uts tin wich"
         ],
         [
           "C",
@@ -87935,7 +87799,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "k'aay"
+          "paax"
         ]
       ],
       "ko_mid": [
@@ -91475,15 +91339,19 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "ta teel sáamal la'"
+          "Desde ja'atskab bejla'e'"
         ],
         [
           "C",
-          "táan u"
+          "káajak u"
         ],
         [
           "B",
-          "k'áaxal ja'"
+          "k'áaxal"
+        ],
+        [
+          "D",
+          "ja'"
         ]
       ],
       "ko_mid": [
@@ -95800,19 +95668,19 @@ const SENTENCES = [
       "myn": [
         [
           "B",
-          "Bejla' áak'ab"
+          "Ook'in"
         ],
         [
-          "E",
-          "yaan in jaantik"
+          "A|E",
+          "yaan in"
         ],
         [
           "D",
-          "ok'in janal"
+          "janal"
         ],
         [
           "C",
-          "yéetel in lak'o'ob"
+          "yéetel in láak'o'ob"
         ]
       ],
       "ko_mid": [
@@ -100833,20 +100701,16 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Teen"
-        ],
-        [
-          "E",
-          "in k'áat"
+          "A|E",
+          "Taak in"
         ],
         [
           "D",
-          "in kan"
+          "kanik"
         ],
         [
           "B",
-          "jump'éel"
+          "jun p'éel"
         ],
         [
           "F",
@@ -103983,7 +103847,7 @@ const SENTENCES = [
       "scn": [
         [
           "A",
-          "A bibliteca"
+          "A bibbliuteca"
         ],
         [
           "D",
@@ -105164,24 +105028,6 @@ const SENTENCES = [
         [
           "C",
           "cocoxcacalli"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "u na hun"
-        ],
-        [
-          "D",
-          "yaan"
-        ],
-        [
-          "B",
-          "tu tséel"
-        ],
-        [
-          "C",
-          "ts'aak na"
         ]
       ],
       "ko_mid": [
@@ -108977,24 +108823,6 @@ const SENTENCES = [
           "in tlacualli āmatl"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "Beet uts"
-        ],
-        [
-          "D",
-          "a we'es"
-        ],
-        [
-          "B",
-          "ten"
-        ],
-        [
-          "C",
-          "u ts'ìib janal"
-        ]
-      ],
       "ko_mid": [
         [
           "C",
@@ -109307,7 +109135,7 @@ const SENTENCES = [
           "rau kuv"
         ],
         [
-          "D",
+          "E",
           "saib"
         ]
       ],
@@ -113750,28 +113578,6 @@ const SENTENCES = [
         [
           "E",
           "tequiti"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "in yuum"
-        ],
-        [
-          "E",
-          "ku meyaj"
-        ],
-        [
-          "B",
-          "ich"
-        ],
-        [
-          "F",
-          "noh"
-        ],
-        [
-          "D",
-          "meyaj na"
         ]
       ],
       "ko_mid": [
@@ -118477,28 +118283,6 @@ const SENTENCES = [
           "māhuiltiah"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "Le paalalo'ob"
-        ],
-        [
-          "D",
-          "táan"
-        ],
-        [
-          "C",
-          "u báaxalo'ob"
-        ],
-        [
-          "B",
-          "ich"
-        ],
-        [
-          "E",
-          "le parque'o'"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -122617,7 +122401,7 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "D",
+          "A|D",
           "Binen"
         ],
         [
@@ -126958,16 +126742,16 @@ const SENTENCES = [
           "‌kurudzira"
         ],
         [
-          "G",
-          "here"
-        ],
-        [
           "E",
           "resitorendi"
         ],
         [
           "F",
           "yakanaka"
+        ],
+        [
+          "G",
+          "here"
         ]
       ],
       "xh": [
@@ -127513,15 +127297,27 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "Je' u páajtal"
+          "Je'el"
+        ],
+        [
+          "G",
+          "wáa"
+        ],
+        [
+          "A",
+          "u páajtal"
+        ],
+        [
+          "B",
+          "a"
         ],
         [
           "C",
-          "a wa'alik ten"
+          "wa'alik ten"
         ],
         [
           "D",
-          "jump'éel"
+          "jun p'éel"
         ],
         [
           "F",
@@ -127529,7 +127325,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "janal naj"
+          "naj tu'ux ku ko'onol janal"
         ]
       ],
       "ko_mid": [
@@ -131817,20 +131613,6 @@ const SENTENCES = [
           "ōnicilcauh"
         ]
       ],
-      "myn": [
-        [
-          "C",
-          "Tu tu'ubul ten"
-        ],
-        [
-          "B",
-          "in paraguas"
-        ],
-        [
-          "D",
-          "ich le tren'o'"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -135057,7 +134839,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "inap"
+          "i inap"
         ],
         [
           "C",
@@ -136320,20 +136102,16 @@ const SENTENCES = [
           "Leti'e'"
         ],
         [
-          "E",
-          "je' u páajtal"
+          "D",
+          "jach ma'alob"
         ],
         [
           "C",
-          "u paaxik"
+          "u paxik"
         ],
         [
           "B",
           "piano"
-        ],
-        [
-          "D",
-          "hach ma'alob"
         ]
       ],
       "ko_mid": [
@@ -140390,20 +140168,6 @@ const SENTENCES = [
         [
           "D",
           "lūnes"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "u xak'al na'at"
-        ],
-        [
-          "C",
-          "bíin yaan"
-        ],
-        [
-          "B",
-          "u k'iin lunes"
         ]
       ],
       "ko_mid": [
@@ -144851,24 +144615,6 @@ const SENTENCES = [
         [
           "D",
           "nēpantlah"
-        ]
-      ],
-      "myn": [
-        [
-          "E",
-          "In k'áat"
-        ],
-        [
-          "C",
-          "in jaant"
-        ],
-        [
-          "B",
-          "hik kay"
-        ],
-        [
-          "D",
-          "ich chúumuk k'iin"
         ]
       ],
       "ko_mid": [
@@ -149491,24 +149237,6 @@ const SENTENCES = [
           "catca"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "u k'uben wayib"
-        ],
-        [
-          "B",
-          "úuch"
-        ],
-        [
-          "C",
-          "hach"
-        ],
-        [
-          "D",
-          "sáasil"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -153470,11 +153198,11 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "Beet uts"
+          "Méent uts"
         ],
         [
           "C",
-          "t'aanen"
+          "a t'aan"
         ],
         [
           "B",
@@ -153881,11 +153609,11 @@ const SENTENCES = [
           "‌mína"
         ],
         [
-          "B",
+          "D",
           "mbegue"
         ],
         [
-          "D",
+          "B",
           "‌ve"
         ]
       ],
@@ -157856,19 +157584,23 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "in"
+          "In"
         ],
         [
           "E",
-          "súukun"
-        ],
-        [
-          "C",
-          "u k'iin u' úuch"
+          "suku'une'"
         ],
         [
           "B",
-          "ts'o'ok u beel"
+          "ts'o'ok u ts'o'okol u beel"
+        ],
+        [
+          "D",
+          "ti' le winal"
+        ],
+        [
+          "C",
+          "máano'"
         ]
       ],
       "ko_mid": [
@@ -162015,24 +161747,6 @@ const SENTENCES = [
         [
           "B",
           "tlācah"
-        ]
-      ],
-      "myn": [
-        [
-          "C",
-          "Ich le estación'o'"
-        ],
-        [
-          "D",
-          "yaan"
-        ],
-        [
-          "A",
-          "ya'ab"
-        ],
-        [
-          "B",
-          "máak"
         ]
       ],
       "ko_mid": [
@@ -166636,19 +166350,23 @@ const SENTENCES = [
       "myn": [
         [
           "B",
-          "k'abéet"
+          "K'a'abéet"
+        ],
+        [
+          "A",
+          "in"
         ],
         [
           "E",
-          "in man"
-        ],
-        [
-          "C",
-          "sihnal k'iin"
+          "manik"
         ],
         [
           "D",
-          "jun siib"
+          "jun p'éel siibal"
+        ],
+        [
+          "C",
+          "utia'al k'iin k'aaba'"
         ]
       ],
       "ko_mid": [
@@ -170972,16 +170690,20 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A|D",
-          "way la'"
+          "C",
+          "Jats'uts"
         ],
         [
           "B",
-          "ok'in k'iin"
+          "le t'úubul k'iin"
         ],
         [
-          "C",
-          "ki'ichkelem"
+          "E",
+          "ku yila'al"
+        ],
+        [
+          "D",
+          "waye'"
         ]
       ],
       "ko_mid": [
@@ -175614,15 +175336,19 @@ const SENTENCES = [
       "myn": [
         [
           "C",
-          "Sáamal"
+          "Sáamale'"
         ],
         [
           "E",
-          "k'abéet"
+          "yaan"
+        ],
+        [
+          "A",
+          "in"
         ],
         [
           "D",
-          "in líik'il"
+          "wajal"
         ],
         [
           "B",
@@ -180547,24 +180273,6 @@ const SENTENCES = [
         [
           "D",
           "catqui"
-        ]
-      ],
-      "myn": [
-        [
-          "E",
-          "A wojel"
-        ],
-        [
-          "C",
-          "tu'ux"
-        ],
-        [
-          "D",
-          "yaan"
-        ],
-        [
-          "B",
-          "u na ts'ìib"
         ]
       ],
       "ko_mid": [
@@ -185664,28 +185372,6 @@ const SENTENCES = [
           "nicpōhua"
         ]
       ],
-      "myn": [
-        [
-          "B",
-          "Bejla'e'"
-        ],
-        [
-          "E",
-          "táan in xokik"
-        ],
-        [
-          "D",
-          "jump'éel"
-        ],
-        [
-          "C",
-          "ki'imak"
-        ],
-        [
-          "F",
-          "ju'un"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -189365,12 +189051,8 @@ const SENTENCES = [
           "Em"
         ],
         [
-          "B",
-          "oltaim"
-        ],
-        [
           "C",
-          "werim"
+          "i save werim"
         ],
         [
           "E",
@@ -189383,6 +189065,10 @@ const SENTENCES = [
         [
           "E",
           "klos"
+        ],
+        [
+          "B",
+          "oltaim"
         ]
       ],
       "el_grc": [
@@ -190718,7 +190404,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "mantats'"
+          "tuláakal k'iin"
         ],
         [
           "C",
@@ -195439,28 +195125,6 @@ const SENTENCES = [
           "huēlic"
         ]
       ],
-      "myn": [
-        [
-          "C",
-          "Ki'"
-        ],
-        [
-          "B",
-          "u janalil"
-        ],
-        [
-          "D",
-          "le"
-        ],
-        [
-          "E",
-          "janal na"
-        ],
-        [
-          "D",
-          "a'"
-        ]
-      ],
       "ko_mid": [
         [
           "D",
@@ -199573,20 +199237,20 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Teen"
+          "D",
+          "In k'áat"
         ],
         [
-          "D",
-          "in k'áat"
+          "A",
+          "in"
         ],
         [
           "C",
-          "in xíimbaltik"
+          "xíimbalt"
         ],
         [
           "B",
-          "tuláakal yóok'ol kaab"
+          "tu láakal le yóok'ol kaabo'"
         ]
       ],
       "ko_mid": [
@@ -204597,11 +204261,7 @@ const SENTENCES = [
       "myn": [
         [
           "E",
-          "Ti'"
-        ],
-        [
-          "F",
-          "le"
+          "Te'e"
         ],
         [
           "A",
@@ -204613,15 +204273,15 @@ const SENTENCES = [
         ],
         [
           "B",
-          "tu k'iinil ke'el"
+          "utia'al ke'elile'"
         ],
         [
           "D",
-          "ku"
+          "ku beetik"
         ],
         [
           "C",
-          "ke'eltal"
+          "ke'el"
         ]
       ],
       "ko_mid": [
@@ -208992,7 +208652,7 @@ const SENTENCES = [
         ],
         [
           "H",
-          "‌ed"
+          "‌it"
         ],
         [
           "F",
@@ -210841,32 +210501,6 @@ const SENTENCES = [
         [
           "E|H",
           "ōnitlahtoh"
-        ]
-      ],
-      "myn": [
-        [
-          "E|H",
-          "T'aanajen"
-        ],
-        [
-          "F",
-          "yéetel"
-        ],
-        [
-          "G",
-          "in"
-        ],
-        [
-          "B",
-          "lak'"
-        ],
-        [
-          "C",
-          "ich u pàat t'àan"
-        ],
-        [
-          "D",
-          "jun p'éel hora"
         ]
       ],
       "ko_mid": [
@@ -215525,24 +215159,6 @@ const SENTENCES = [
           "ōquitēilhui"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "Le j-ka'ansajo'"
-        ],
-        [
-          "B",
-          "u k'ub"
-        ],
-        [
-          "C",
-          "sáasilil"
-        ],
-        [
-          "D",
-          "tu tsolaj"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -220072,16 +219688,16 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Teen"
+          "D",
+          "Taak"
         ],
         [
-          "D",
-          "in k'áat"
+          "A",
+          "in"
         ],
         [
           "C",
-          "in wil"
+          "wilik"
         ],
         [
           "E",
@@ -220089,7 +219705,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "película'o'"
+          "película"
+        ],
+        [
+          "E",
+          "‌o'"
         ]
       ],
       "ko_mid": [
@@ -225326,28 +224946,6 @@ const SENTENCES = [
           "in tōtōmeh calli"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "Beet uts"
-        ],
-        [
-          "D",
-          "a wa'al"
-        ],
-        [
-          "B",
-          "ten"
-        ],
-        [
-          "E",
-          "u beel"
-        ],
-        [
-          "G",
-          "ch'ich' na"
-        ]
-      ],
       "ko_mid": [
         [
           "G",
@@ -229677,16 +229275,16 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "D",
-          "Uts tu yich"
-        ],
-        [
           "E",
-          "in"
+          "In"
         ],
         [
           "A",
-          "peek'"
+          "peek'e'"
+        ],
+        [
+          "D",
+          "uts tu yich"
         ],
         [
           "C",
@@ -234204,28 +233802,6 @@ const SENTENCES = [
           "nonotzaliztli"
         ]
       ],
-      "myn": [
-        [
-          "E",
-          "in"
-        ],
-        [
-          "A",
-          "chiich"
-        ],
-        [
-          "D",
-          "ku tsolik"
-        ],
-        [
-          "B",
-          "ki'imak"
-        ],
-        [
-          "C",
-          "tsikbal o'ob"
-        ]
-      ],
       "ko_mid": [
         [
           "E",
@@ -236057,11 +235633,7 @@ const SENTENCES = [
           "I"
         ],
         [
-          "H",
-          "done"
-        ],
-        [
-          "C",
+          "C|H",
           "lost"
         ],
         [
@@ -238756,7 +238328,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "ቦርሳይ"
+          "ማሕፉዳይ"
         ],
         [
           "C|H",
@@ -239365,24 +238937,6 @@ const SENTENCES = [
         [
           "C|H",
           "ōnicpoloh"
-        ]
-      ],
-      "myn": [
-        [
-          "B",
-          "in mórral"
-        ],
-        [
-          "F",
-          "ich"
-        ],
-        [
-          "D",
-          "k'iwik"
-        ],
-        [
-          "C|H",
-          "tin sa'ataj"
         ]
       ],
       "ko_mid": [
@@ -244018,16 +243572,16 @@ const SENTENCES = [
       ],
       "myn": [
         [
+          "B",
+          "Le loolo'ob"
+        ],
+        [
           "D",
           "ich"
         ],
         [
           "A",
-          "pak'al"
-        ],
-        [
-          "B",
-          "lool o'ob"
+          "le páak'alnikte'o'"
         ],
         [
           "E",
@@ -244035,7 +243589,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "u nikte'el"
+          "u loolankilo'ob"
         ]
       ],
       "ko_mid": [
@@ -248051,19 +247605,19 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "to'on"
+          "To'one'exe'"
         ],
         [
           "D",
-          "k'abéet"
-        ],
-        [
-          "B",
-          "yóok'ol kab"
+          "k'a'abéet"
         ],
         [
           "C",
-          "k kanáant"
+          "k kanantike'ex"
+        ],
+        [
+          "B",
+          "le yóok'ol kaabo'"
         ]
       ],
       "ko_mid": [
@@ -253181,7 +252735,7 @@ const SENTENCES = [
           "Sáansamal"
         ],
         [
-          "C",
+          "A|C",
           "kin wuk'ik"
         ],
         [
@@ -253190,11 +252744,11 @@ const SENTENCES = [
         ],
         [
           "F",
-          "p'úul"
+          "luuch"
         ],
         [
           "B",
-          "kaapej"
+          "káapej"
         ]
       ],
       "ko_mid": [
@@ -256789,7 +256343,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "saacadda 8"
+          "saacadda 8da"
         ],
         [
           "C",
@@ -257397,15 +256951,15 @@ const SENTENCES = [
         ],
         [
           "D",
-          "הייבט אָן"
-        ],
-        [
-          "B",
-          "אום 8 אַזייגער"
+          "הייבט זיך אָן"
         ],
         [
           "C",
           "הײַנט בײַנאַכט"
+        ],
+        [
+          "B",
+          "אום 8 אַזייגער"
         ]
       ],
       "non": [
@@ -257568,24 +257122,6 @@ const SENTENCES = [
         [
           "D",
           "pēhua"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "u k'aay noh"
-        ],
-        [
-          "C",
-          "le áak'ab"
-        ],
-        [
-          "B",
-          "tu waxak hora"
-        ],
-        [
-          "D",
-          "ku káajal"
         ]
       ],
       "ko_mid": [
@@ -260485,7 +260021,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "save toktok"
+          "i save toktok"
         ],
         [
           "B",
@@ -261065,7 +260601,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ብግቡእ"
+          "ብቕልጣፈ"
         ],
         [
           "D",
@@ -261530,24 +261066,6 @@ const SENTENCES = [
         [
           "D",
           "quitlahtoa"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "leti'"
-        ],
-        [
-          "B",
-          "óox t'àan o'ob"
-        ],
-        [
-          "C",
-          "toh"
-        ],
-        [
-          "D",
-          "ku t'aanik"
         ]
       ],
       "ine": [
@@ -266085,24 +265603,6 @@ const SENTENCES = [
           "inīn teōcalli"
         ]
       ],
-      "myn": [
-        [
-          "E",
-          "In k'áat"
-        ],
-        [
-          "D",
-          "in ch'a'"
-        ],
-        [
-          "C",
-          "u yoochel"
-        ],
-        [
-          "B",
-          "le k'u naj a'"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -269588,20 +269088,6 @@ const SENTENCES = [
         [
           "C",
           "āci"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "le noh beel xìimbal"
-        ],
-        [
-          "B",
-          "cada 15 xúulub"
-        ],
-        [
-          "C",
-          "ku k'uchul"
         ]
       ],
       "ko_mid": [
@@ -273256,12 +272742,12 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "D",
+          "A|D",
           "Táan in kanik"
         ],
         [
           "C",
-          "bix u beetik"
+          "bix u beeta'al"
         ],
         [
           "B",
@@ -276527,12 +276013,8 @@ const SENTENCES = [
           "Em"
         ],
         [
-          "B",
-          "oltaim"
-        ],
-        [
           "E",
-          "kam"
+          "i save kam"
         ],
         [
           "C",
@@ -276541,6 +276023,10 @@ const SENTENCES = [
         [
           "D",
           "long ol miting"
+        ],
+        [
+          "B",
+          "oltaim"
         ]
       ],
       "el_grc": [
@@ -277793,28 +277279,6 @@ const SENTENCES = [
         [
           "E",
           "āci"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "Leti'e'"
-        ],
-        [
-          "B",
-          "mantats'"
-        ],
-        [
-          "C",
-          "ku xáantal"
-        ],
-        [
-          "E",
-          "u k'uchul"
-        ],
-        [
-          "D",
-          "ti' le much'táambalo'"
         ]
       ],
       "ko_mid": [
@@ -282272,7 +281736,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "kamav"
+          "kamav te agorisarav"
         ],
         [
           "D",
@@ -282615,24 +282079,6 @@ const SENTENCES = [
         [
           "C",
           "in mētztli tlamian"
-        ]
-      ],
-      "myn": [
-        [
-          "E",
-          "In k'áat"
-        ],
-        [
-          "D",
-          "in xok"
-        ],
-        [
-          "B",
-          "le ju'un a'"
-        ],
-        [
-          "C",
-          "u xúul u'"
         ]
       ],
       "ko_mid": [
@@ -286158,16 +285604,16 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "ich che' o'ob"
-        ],
-        [
           "B",
-          "ch'íich' o'ob"
+          "Le ch'íich'o'obo'"
         ],
         [
           "C",
-          "táan u k'aay"
+          "táan u k'aayo'ob"
+        ],
+        [
+          "A",
+          "te'e che'o'obo'"
         ]
       ],
       "ko_mid": [
@@ -289832,20 +289278,6 @@ const SENTENCES = [
           "nicchīchīhuaz"
         ]
       ],
-      "myn": [
-        [
-          "D",
-          "k'abéet"
-        ],
-        [
-          "B",
-          "in t'àan che'"
-        ],
-        [
-          "C",
-          "in ts'ak"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -293070,7 +292502,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "givim"
+          "i givim"
         ],
         [
           "B",
@@ -294370,7 +293802,7 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "leti'"
+          "Leti'e'"
         ],
         [
           "E",
@@ -294382,11 +293814,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ki'ichkelem"
+          "jun p'éel jats'uts"
         ],
         [
           "D",
-          "siib"
+          "siibal"
         ]
       ],
       "ko_mid": [
@@ -296828,16 +296260,16 @@ const SENTENCES = [
       ],
       "yo": [
         [
-          "A",
-          "Òkè náà"
+          "B",
+          "Yìnyín"
         ],
         [
           "C",
-          "bò"
+          "ti bo"
         ],
         [
-          "B",
-          "pẹ̀lú yìnyín"
+          "A",
+          "òkè náà"
         ]
       ],
       "zu": [
@@ -298006,20 +297438,6 @@ const SENTENCES = [
         [
           "C",
           "tlaquēntīlli"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "Le witso'"
-        ],
-        [
-          "C",
-          "pixa'an"
-        ],
-        [
-          "B",
-          "yéetel nieve"
         ]
       ],
       "ine": [
@@ -302313,24 +301731,6 @@ const SENTENCES = [
           "ninonemītia"
         ]
       ],
-      "myn": [
-        [
-          "B",
-          "ich meyaj paklan"
-        ],
-        [
-          "C",
-          "óox téen"
-        ],
-        [
-          "E",
-          "ich jun semaana"
-        ],
-        [
-          "D",
-          "in meyaj"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -302994,7 +302394,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "faitg sport"
+          "fatsch sport"
         ],
         [
           "B",
@@ -306487,11 +305887,15 @@ const SENTENCES = [
       "myn": [
         [
           "D",
-          "Je' u páajtal"
+          "Je'el wáa u páajtal"
+        ],
+        [
+          "A",
+          "in"
         ],
         [
           "C",
-          "in kutal"
+          "kutal"
         ],
         [
           "B",
@@ -310478,7 +309882,7 @@ const SENTENCES = [
         ],
         [
           "D|E",
-          "raitim"
+          "i raitim"
         ],
         [
           "F",
@@ -312086,23 +311490,31 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "leti"
-        ],
-        [
-          "C|H",
-          "u yuum u na'"
-        ],
-        [
-          "G",
-          "jun chowak"
-        ],
-        [
-          "B",
-          "ts'ìib"
+          "Leti'e'"
         ],
         [
           "D|E",
           "tu ts'íibtaj"
+        ],
+        [
+          "F",
+          "jun p'éel"
+        ],
+        [
+          "G",
+          "chowak"
+        ],
+        [
+          "B",
+          "ts'íibil ju'un"
+        ],
+        [
+          "H",
+          "ti'"
+        ],
+        [
+          "C",
+          "u yuumo'ob"
         ]
       ],
       "ko_mid": [
@@ -315361,11 +314773,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "9"
+          "9 საათ"
         ],
         [
           "D",
-          "საათზე"
+          "‌ზე"
         ],
         [
           "C",
@@ -315875,7 +315287,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "p.m."
+          "pm"
         ]
       ],
       "hwc": [
@@ -317134,32 +316546,6 @@ const SENTENCES = [
           "motzacua"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "le k'iwik na"
-        ],
-        [
-          "D",
-          "tu"
-        ],
-        [
-          "E",
-          "bolon"
-        ],
-        [
-          "B",
-          "hora"
-        ],
-        [
-          "F",
-          "áak'ab"
-        ],
-        [
-          "C",
-          "ku k'àal"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -317565,11 +316951,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "9"
+          "9-uur"
         ],
         [
           "F",
-          "nm."
+          "saans"
         ]
       ],
       "az": [
@@ -321249,20 +320635,6 @@ const SENTENCES = [
         [
           "B",
           "notēncopīnaliztli"
-        ]
-      ],
-      "myn": [
-        [
-          "D",
-          "In k'áat"
-        ],
-        [
-          "C",
-          "in ma'alobkíins"
-        ],
-        [
-          "B",
-          "bix in t'aan"
         ]
       ],
       "ko_mid": [
@@ -325151,24 +324523,6 @@ const SENTENCES = [
         [
           "D",
           "ōquichīuhqueh"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "letio'ob"
-        ],
-        [
-          "C",
-          "ich ha'"
-        ],
-        [
-          "B",
-          "túumben beel tanil"
-        ],
-        [
-          "D",
-          "tu beetajo'ob"
         ]
       ],
       "ine": [
@@ -330922,36 +330276,6 @@ const SENTENCES = [
           "cochi"
         ]
       ],
-      "myn": [
-        [
-          "E",
-          "In"
-        ],
-        [
-          "A",
-          "miis"
-        ],
-        [
-          "D",
-          "ku wenel"
-        ],
-        [
-          "F",
-          "yóok'ol"
-        ],
-        [
-          "B",
-          "in kaama"
-        ],
-        [
-          "G",
-          "cada"
-        ],
-        [
-          "C",
-          "áak'ab"
-        ]
-      ],
       "ko_mid": [
         [
           "E",
@@ -334952,16 +334276,6 @@ const SENTENCES = [
           "ye nichia"
         ]
       ],
-      "myn": [
-        [
-          "B",
-          "30 xúulub"
-        ],
-        [
-          "C",
-          "táan in pa'atik"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -338078,7 +337392,7 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "Le paalalo'ob"
+          "Le mejen paalalo'obo'"
         ],
         [
           "C",
@@ -342208,15 +341522,19 @@ const SENTENCES = [
       "myn": [
         [
           "C",
-          "Le ken"
+          "Le kéen"
+        ],
+        [
+          "E",
+          "in"
         ],
         [
           "B",
-          "in wu'uy"
+          "wu'uy"
         ],
         [
           "A",
-          "k'aay"
+          "paaxe'"
         ],
         [
           "D",
@@ -346850,28 +346168,6 @@ const SENTENCES = [
           "ōmotetzahui"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "Leti'e'"
-        ],
-        [
-          "C",
-          "jak' u yóol"
-        ],
-        [
-          "D",
-          "yóok'lal"
-        ],
-        [
-          "B",
-          "u resultadoil"
-        ],
-        [
-          "E",
-          "le examen'o'"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -347479,7 +346775,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "скончаниемь"
+          "скончаниѥмь"
         ],
         [
           "E",
@@ -349187,7 +348483,7 @@ const SENTENCES = [
       "pl": [
         [
           "D",
-          "Myślę, że"
+          "Myślę że"
         ],
         [
           "A",
@@ -350113,7 +349409,7 @@ const SENTENCES = [
       "cs": [
         [
           "D",
-          "Myslím, že"
+          "Myslím že"
         ],
         [
           "A",
@@ -350171,7 +349467,7 @@ const SENTENCES = [
       "is": [
         [
           "D",
-          "Ég held"
+          "Ég held að"
         ],
         [
           "A",
@@ -350463,7 +349759,7 @@ const SENTENCES = [
       "bg": [
         [
           "D",
-          "Мисля, че"
+          "Мисля че"
         ],
         [
           "A",
@@ -350481,7 +349777,7 @@ const SENTENCES = [
       "sk": [
         [
           "D",
-          "Myslím, že"
+          "Myslím že"
         ],
         [
           "A",
@@ -350499,7 +349795,7 @@ const SENTENCES = [
       "lv": [
         [
           "D",
-          "Es domāju, ka"
+          "Es domāju ka"
         ],
         [
           "A",
@@ -350517,7 +349813,7 @@ const SENTENCES = [
       "et": [
         [
           "D",
-          "Ma arvan, et"
+          "Ma arvan et"
         ],
         [
           "A",
@@ -350535,7 +349831,7 @@ const SENTENCES = [
       "be": [
         [
           "D",
-          "Я думаю, што"
+          "Я думаю што"
         ],
         [
           "A",
@@ -351034,28 +350330,6 @@ const SENTENCES = [
         [
           "C",
           "cualli"
-        ]
-      ],
-      "myn": [
-        [
-          "D",
-          "Kin tuklik"
-        ],
-        [
-          "C",
-          "ma'alob"
-        ],
-        [
-          "A",
-          "le"
-        ],
-        [
-          "B",
-          "plan"
-        ],
-        [
-          "A",
-          "a'"
         ]
       ],
       "ko_mid": [
@@ -351787,7 +351061,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "ehtá bien"
+          "eh bueno"
         ]
       ],
       "fr_af": [
@@ -355755,23 +355029,23 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "leti'"
+          "Leti'e'"
         ],
         [
           "B",
-          "okom ool"
+          "ma' ki'imak u yóoli'"
         ],
         [
           "C",
-          "tumen"
+          "tumeen"
         ],
         [
           "D",
-          "u lak'"
+          "u láak'e'"
         ],
         [
           "E",
-          "bin naach"
+          "binij"
         ]
       ],
       "ko_mid": [
@@ -358970,7 +358244,7 @@ const SENTENCES = [
       "pl": [
         [
           "E",
-          "Uważam,"
+          "Uważam"
         ],
         [
           "H",
@@ -360550,7 +359824,7 @@ const SENTENCES = [
       "cs": [
         [
           "E",
-          "Myslím si,"
+          "Myslím si"
         ],
         [
           "H",
@@ -360690,7 +359964,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "tikiu,"
+          "tikiu"
         ],
         [
           "H",
@@ -361168,7 +360442,7 @@ const SENTENCES = [
       "bg": [
         [
           "E",
-          "Смятам,"
+          "Смятам"
         ],
         [
           "H",
@@ -361198,7 +360472,7 @@ const SENTENCES = [
       "sk": [
         [
           "E",
-          "Myslím si,"
+          "Myslím si"
         ],
         [
           "H",
@@ -361232,7 +360506,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "uzskatu,"
+          "uzskatu"
         ],
         [
           "H",
@@ -361266,7 +360540,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "usun,"
+          "usun"
         ],
         [
           "H",
@@ -361300,7 +360574,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "лічу,"
+          "лічу"
         ],
         [
           "H",
@@ -362187,28 +361461,6 @@ const SENTENCES = [
         [
           "C",
           "tlamatiliztli"
-        ]
-      ],
-      "myn": [
-        [
-          "E",
-          "In tuukul"
-        ],
-        [
-          "B",
-          "k'ajóol"
-        ],
-        [
-          "F",
-          "naach"
-        ],
-        [
-          "G",
-          "jun noh"
-        ],
-        [
-          "C",
-          "k'ajóolil"
         ]
       ],
       "ko_mid": [
@@ -364021,6 +363273,10 @@ const SENTENCES = [
         [
           "E",
           "leeve"
+        ],
+        [
+          "H",
+          "that"
         ],
         [
           "B",
@@ -366869,15 +366125,19 @@ const SENTENCES = [
       "myn": [
         [
           "C",
-          "bejla'e'"
+          "Bejla'e'"
         ],
         [
-          "E",
-          "k'oja pool"
+          "D",
+          "táan u chi'ibal"
         ],
         [
-          "F",
-          "yaan ten"
+          "A",
+          "in"
+        ],
+        [
+          "B",
+          "pool"
         ]
       ],
       "ko_mid": [
@@ -370749,7 +370009,7 @@ const SENTENCES = [
       "myn": [
         [
           "A",
-          "aj ts'aak"
+          "Le j-ts'aak yajo'"
         ],
         [
           "D",
@@ -370761,7 +370021,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "hé'elel"
+          "k'a'abéet in je'elel"
         ]
       ],
       "ko_mid": [
@@ -374630,20 +373890,6 @@ const SENTENCES = [
           "ninonemachtia"
         ]
       ],
-      "myn": [
-        [
-          "B",
-          "Sáansamal ja'atskab k'iin"
-        ],
-        [
-          "D",
-          "in wóol"
-        ],
-        [
-          "C",
-          "in meyaj paklan"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -377807,7 +377053,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "kisim"
+          "i kisim"
         ],
         [
           "B",
@@ -379010,28 +378256,6 @@ const SENTENCES = [
         [
           "C",
           "ōquicuih"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "leti'"
-        ],
-        [
-          "D",
-          "u k'iin semaana"
-        ],
-        [
-          "E",
-          "úuch"
-        ],
-        [
-          "B",
-          "siisis-yaaj"
-        ],
-        [
-          "C",
-          "tu ch'a'aj"
         ]
       ],
       "ko_mid": [
@@ -383798,11 +383022,15 @@ const SENTENCES = [
       "myn": [
         [
           "D",
-          "K'a'ana'an"
+          "K'a'abéet"
+        ],
+        [
+          "A",
+          "a"
         ],
         [
           "C",
-          "a wuk'ik"
+          "wuk'ik"
         ],
         [
           "E",
@@ -387813,16 +387041,20 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Sáansamal"
+          "D",
+          "Kin"
         ],
         [
           "C",
-          "kin k'aabéetkuntik"
+          "k'a'abetkunsik"
         ],
         [
           "B",
-          "in t'àan che'"
+          "in teléfono"
+        ],
+        [
+          "A",
+          "sáansamal"
         ]
       ],
       "ko_mid": [
@@ -391940,28 +391172,6 @@ const SENTENCES = [
           "tēpalēhuia"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "Le"
-        ],
-        [
-          "B",
-          "t'àan che' meyaj"
-        ],
-        [
-          "A",
-          "a'"
-        ],
-        [
-          "C",
-          "hach"
-        ],
-        [
-          "D",
-          "ma'alob"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -393517,7 +392727,7 @@ const SENTENCES = [
       "vi_nom": [
         [
           "A",
-          "智巧"
+          "智慧人造"
         ],
         [
           "C",
@@ -395354,20 +394564,6 @@ const SENTENCES = [
           "quipatla"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "na'at beet-a'an"
-        ],
-        [
-          "C",
-          "táan u k'eexik"
-        ],
-        [
-          "B",
-          "yóok'ol kaab"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -396326,7 +395522,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "tìm được"
+          "tìm"
+        ],
+        [
+          "B",
+          "được"
         ],
         [
           "G",
@@ -396902,7 +396102,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "尋得"
+          "尋"
+        ],
+        [
+          "B",
+          "得"
         ],
         [
           "G",
@@ -400031,24 +399235,6 @@ const SENTENCES = [
           "in tlahtōlichtacayōtl"
         ]
       ],
-      "myn": [
-        [
-          "C",
-          "Ma'"
-        ],
-        [
-          "D",
-          "tin kaxtik"
-        ],
-        [
-          "G",
-          "u contraseñail"
-        ],
-        [
-          "F",
-          "le Wi-Fi o'"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -400801,6 +399987,10 @@ const SENTENCES = [
         [
           "B",
           "poss"
+        ],
+        [
+          "C",
+          "betg"
         ],
         [
           "D",
@@ -402106,7 +401296,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "学んだったい"
+          "覚えたったい"
         ]
       ],
       "ko_kp": [
@@ -403334,7 +402524,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "lainim"
+          "i lainim"
         ],
         [
           "B",
@@ -404369,24 +403559,6 @@ const SENTENCES = [
         [
           "D",
           "ōquimomachtih"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "leti"
-        ],
-        [
-          "C",
-          "tu bah"
-        ],
-        [
-          "B",
-          "meyaj t'àan che'"
-        ],
-        [
-          "D",
-          "tu kanaj"
         ]
       ],
       "ko_mid": [
@@ -408202,20 +407374,6 @@ const SENTENCES = [
           "huēhuetlahtolli"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "il lool che'"
-        ],
-        [
-          "B",
-          "Xapón"
-        ],
-        [
-          "C",
-          "úuchben bix"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -412026,24 +411184,6 @@ const SENTENCES = [
           "ticcuah"
         ]
       ],
-      "myn": [
-        [
-          "A",
-          "to'on"
-        ],
-        [
-          "D",
-          "ich Túumben Haab' China"
-        ],
-        [
-          "B",
-          "waaj búut'ul"
-        ],
-        [
-          "C",
-          "k janal"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -412587,7 +411727,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "mangein"
+          "mangiain"
         ],
         [
           "B",
@@ -417801,12 +416941,8 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Ti'"
-        ],
-        [
-          "B",
-          "le"
+          "A|B",
+          "Te'e"
         ],
         [
           "C",
@@ -417818,7 +416954,11 @@ const SENTENCES = [
         ],
         [
           "D",
-          "ichil yáax k'iin"
+          "u ti'a'al yáaxk'iinile'"
+        ],
+        [
+          "G",
+          "ku beeta'al"
         ],
         [
           "E",
@@ -417826,11 +416966,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "k'iimbesajo'ob"
-        ],
-        [
-          "G",
-          "ku beeta'al"
+          "cha'ano'ob"
         ]
       ],
       "ko_mid": [
@@ -423087,28 +422223,6 @@ const SENTENCES = [
           "tlatzacuillōtl"
         ]
       ],
-      "myn": [
-        [
-          "B",
-          "U kanik"
-        ],
-        [
-          "A",
-          "t'aan"
-        ],
-        [
-          "C",
-          "ku je'ik"
-        ],
-        [
-          "D",
-          "túumben"
-        ],
-        [
-          "E",
-          "joolnajo'ob"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -423150,7 +422264,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "열어주나이다"
+          "열어"
+        ],
+        [
+          "F",
+          "‌주나이다"
         ]
       ],
       "zh_han": [
@@ -423436,7 +422554,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "열어줌다"
+          "열어"
+        ],
+        [
+          "F",
+          "‌줌다"
         ]
       ],
       "mn_cn": [
@@ -423740,7 +422862,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "отвьрзаетъ"
+          "отвьрзаѥтъ"
         ],
         [
           "D",
@@ -427032,20 +426154,6 @@ const SENTENCES = [
         [
           "A",
           "icxitēmalōtica"
-        ]
-      ],
-      "myn": [
-        [
-          "C",
-          "Kin bin"
-        ],
-        [
-          "B",
-          "ich meyaj na"
-        ],
-        [
-          "A",
-          "ich bicicleta"
         ]
       ],
       "ko_mid": [
@@ -431454,12 +430562,12 @@ const SENTENCES = [
           "בְּ"
         ],
         [
-          "E",
-          "‌קַדמָיָא"
+          "F",
+          "‌פָּרשַׁת דַרכָּא"
         ],
         [
-          "F",
-          "פָּרשַׁת דַרכָּא"
+          "E",
+          "קַדמָיְתָא"
         ]
       ],
       "en_au": [
@@ -431622,28 +430730,6 @@ const SENTENCES = [
         [
           "F",
           "ōmextin ōtli"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "Beet uts"
-        ],
-        [
-          "B",
-          "xik'ab nojbe'enil"
-        ],
-        [
-          "C",
-          "ti'"
-        ],
-        [
-          "E",
-          "le"
-        ],
-        [
-          "F",
-          "beel ku bin"
         ]
       ],
       "ko_mid": [
@@ -432337,7 +431423,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "storscha a dretga"
+          "sviai a dretga"
         ],
         [
           "C",
@@ -435196,10 +434282,6 @@ const SENTENCES = [
         [
           "B",
           "ئارقىسىدا"
-        ],
-        [
-          "D",
-          "‌دۇر"
         ]
       ],
       "kk": [
@@ -435826,24 +434908,6 @@ const SENTENCES = [
         [
           "C",
           "tepotztēmalōyān"
-        ]
-      ],
-      "myn": [
-        [
-          "A",
-          "le noh k'iwik na"
-        ],
-        [
-          "D",
-          "yaan"
-        ],
-        [
-          "B",
-          "tu pach"
-        ],
-        [
-          "C",
-          "le estación'o'"
         ]
       ],
       "ko_mid": [
@@ -440329,16 +439393,16 @@ const SENTENCES = [
       ],
       "myn": [
         [
-          "A",
-          "Tèen"
+          "B",
+          "Taak"
         ],
         [
-          "B",
-          "in k'áat"
+          "A",
+          "in"
         ],
         [
           "C",
-          "t'an"
+          "k'áatik"
         ],
         [
           "D",
@@ -440346,7 +439410,11 @@ const SENTENCES = [
         ],
         [
           "E",
-          "janal a'"
+          "janal"
+        ],
+        [
+          "D",
+          "‌a'"
         ]
       ],
       "ko_mid": [
@@ -444416,24 +443484,6 @@ const SENTENCES = [
           "tlapialolli"
         ]
       ],
-      "myn": [
-        [
-          "C",
-          "Bajux u tojol"
-        ],
-        [
-          "A",
-          "le"
-        ],
-        [
-          "B",
-          "siib"
-        ],
-        [
-          "A",
-          "a'"
-        ]
-      ],
       "ko_mid": [
         [
           "A",
@@ -447588,15 +446638,15 @@ const SENTENCES = [
       "myn": [
         [
           "B",
-          "Dios bo'otik"
+          "In niib óolal tech"
         ],
         [
           "C",
-          "tu yo'olal"
+          "yóok'lal"
         ],
         [
           "A",
-          "tuláakal"
+          "tuláakal ba'al"
         ]
       ],
       "ko_mid": [

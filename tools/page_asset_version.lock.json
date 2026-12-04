@@ -16,12 +16,12 @@
     "hash": "f2e421a02d82c176"
   },
   "hub.js": {
-    "version": 4,
-    "hash": "33063d013b98f5ce"
+    "version": 5,
+    "hash": "a4b91253531c52b1"
   },
   "hub_data.js": {
-    "version": 4,
-    "hash": "fee59463b432cffd"
+    "version": 5,
+    "hash": "26fcd9edbc75309a"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -104,16 +104,20 @@
     "hash": "2dac7759e886f96d"
   },
   "polyglot/data.js": {
-    "version": 1,
-    "hash": "ab85f6cc96f65079"
+    "version": 2,
+    "hash": "9489c5b04bd3d398"
   },
   "polyglot/game.css": {
-    "version": 1,
-    "hash": "551fab997f0cdec2"
+    "version": 3,
+    "hash": "36691076a3daecfc"
   },
   "polyglot/game.js": {
-    "version": 3,
-    "hash": "9645e9bae0f9f352"
+    "version": 5,
+    "hash": "c50bd8ac7defb8f7"
+  },
+  "polyglot/music.js": {
+    "version": 1,
+    "hash": "d08d1d0b7357f24a"
   },
   "polyglot/sprites.js": {
     "version": 3,

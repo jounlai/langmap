@@ -376,7 +376,7 @@ function seo_render_hanmap_lang(array $data, string $code, string $ui): void
                    . '<td class="c-form" lang="' . e(seo_lang_attr($code)) . '">'
                    . ($native !== '' ? '<span class="c-native">' . e($native) . '</span>' : '')
                    . ($surface !== '' ? '<span class="c-rom"' . (($native !== '' && $romLang !== '') ? ' lang="' . e($romLang) . '"' : '') . '>' . e($surface) . '</span>' : '')
-                   . '</td><td class="c-ipa">' . ($ipa !== '' ? '<bdi dir="ltr">/' . e($ipa) . '/</bdi>' : '') . '</td></tr>';
+                   . '</td><td class="c-ipa">' . ($ipa !== '' ? '<bdi dir="ltr"' . seo_tts_attrs($code, $native, 'hanmap') . '>/' . e($ipa) . '/</bdi>' : '') . '</td></tr>';
         }
         $groups[] = ['html' => $html, 'rows' => $n, 'tall' => $tall];
     }

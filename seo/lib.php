@@ -3123,6 +3123,60 @@ function seo_lang_attr(string $code): string
     return $memo[$code] = preg_match('/^[a-z]{2,3}$/', $tag) ? $tag : '';
 }
 
+/**
+ * Attributes that let a listen button use the browser's own voice
+ * (owner request 2026-12-04: browser TTS when it has the language, the IPA
+ * synthesizer otherwise). Returned only where a stock voice reading the
+ * written form says what the IPA says:
+ *  - Word Map: a standard modern language (no parent row, no period, not a
+ *    reconstruction), or a national variety of a pluricentric language
+ *    (pt_br -> pt-BR; the page then needs a voice for that exact region).
+ *    Dialects, historical stages and Arabic varieties keep the synthesizer:
+ *    a standard voice would read their spelling in the standard language.
+ *    A lone Japanese kanji (日 = ひ, 月 = つき) is left out too — a voice
+ *    reading it alone picks the on'yomi as often as not.
+ *  - Han Map: only rows whose reading is written in kana / hangul / quốc ngữ
+ *    / Thai. Mandarin and Cantonese readings are pinyin / jyutping over a
+ *    character a voice may read with another of its readings.
+ * The button falls back to the synthesizer when the browser has no such
+ * voice or the voice fails.
+ */
+function seo_tts_attrs(string $code, string $text, string $map = 'wordmap'): string
+{
+    $text = trim(explode(' / ', $text)[0]);
+    if ($text === '' || $text === '—' || seo_is_placeholder($text)) return '';
+    $tag = '';
+    if ($map === 'hanmap') {
+        $tag = ['ja' => 'ja', 'ja_kun' => 'ja', 'ko' => 'ko', 'vi' => 'vi', 'th' => 'th'][$code] ?? '';
+        if (preg_match('/\p{Han}/u', $text)) return '';
+    } else {
+        $rows = seo_data('wordmap')['langs'] ?? [];
+        $row = $rows[$code] ?? null;
+        if (!is_array($row)) return '';
+        $m = $row['meta'] ?? [];
+        $standard = static function (array $r, string $c): bool {
+            $m = $r['meta'] ?? [];
+            $nm = $r['name'] ?? '';
+            $nm = is_array($nm) ? (string) ($nm['en'] ?? reset($nm)) : (string) $nm;
+            return strpos($c, '_') === false && empty($m['parentCode']) && empty($m['period'])
+                && ($m['region'] ?? '') !== 'ancient' && stripos($nm, 'proto-') !== 0;
+        };
+        if ($code === 'zh_tw') {
+            $tag = 'zh-TW';
+        } elseif ($standard($row, $code)) {
+            $tag = seo_bcp47($code, $row);
+        } elseif (preg_match('/^(en|es|pt|fr|de|nl)_([a-z]{2})$/', $code, $mm)
+                  && ($m['parentCode'] ?? '') === $mm[1] && empty($m['period'])
+                  && isset($rows[$mm[1]]) && $standard($rows[$mm[1]], $mm[1])
+                  && (($m['iso6393'] ?? '') === '' || $m['iso6393'] === ($rows[$mm[1]]['meta']['iso6393'] ?? ''))) {
+            $tag = $mm[1] . '-' . strtoupper($mm[2]);
+        }
+        if ($tag === 'ja' && preg_match('/^\p{Han}$/u', $text)) return '';
+    }
+    if ($tag === '') return '';
+    return ' data-tts="' . e($tag) . '" data-tts-text="' . e($text) . '"';
+}
+
 
 /**
  * <img> for a row's flag, or '' when the row names no single country.
@@ -5558,6 +5612,10 @@ function seo_foot(string $ui = 'en'): void
 // hundred bytes of script and nothing else. The language code (for the
 // engine's stress / tone profile) comes from the page URL on a language page,
 // or from the nearest link to a language page on a word or article page.
+// 2026-12-04 (owner): where the server marked the form as one a stock voice
+// reads right (data-tts / data-tts-text, seo_tts_attrs()) and the browser has
+// a voice for that language, the browser speaks the written form; with no
+// such voice, or when it fails or never starts, the synthesizer speaks the IPA.
 (function () {
   var L = {
     en: 'Listen (approximate voice synthesized from the IPA)', ja: '聞く（IPAから合成した近似音）', ko: '듣기 (IPA로 합성한 근사음)',
@@ -5568,10 +5626,23 @@ function seo_foot(string $ui = 'en'): void
     uk: 'Прослухати (приблизний звук, синтезований за МФА)', ar: 'استمع (صوت تقريبي مركَّب من الأبجدية الصوتية الدولية)', he: 'האזנה (צליל משוער שסונתז מה-IPA)',
     sw: 'Sikiliza (sauti ya makadirio iliyoundwa kutoka IPA)'
   };
-  var label = L[<?= json_encode($ui) ?>] || L.en;
+  var LV = {
+    en: 'Listen (your browser’s voice)', ja: '聞く（ブラウザの音声）', ko: '듣기 (브라우저 음성)',
+    zh: '收听（浏览器语音）', yue: '聽（瀏覽器語音）', vi: 'Nghe (giọng đọc của trình duyệt)',
+    th: 'ฟัง (เสียงอ่านของเบราว์เซอร์)', id: 'Dengar (suara peramban)', hi: 'सुनें (ब्राउज़र की आवाज़)',
+    de: 'Anhören (Stimme des Browsers)', fr: 'Écouter (voix du navigateur)', it: 'Ascolta (voce del browser)',
+    es: 'Escuchar (voz del navegador)', pt: 'Ouvir (voz do navegador)', ru: 'Прослушать (голос браузера)',
+    uk: 'Прослухати (голос браузера)', ar: 'استمع (صوت المتصفح)', he: 'האזנה (הקול של הדפדפן)',
+    sw: 'Sikiliza (sauti ya kivinjari)'
+  };
+  var UI = <?= json_encode($ui) ?>;
+  var label = L[UI] || L.en, labelV = LV[UI] || LV.en;
   var SEL = '.ipa bdi, .c-ipa bdi, .tc-ipa bdi';
   var els = document.querySelectorAll(SEL);
-  if (!els.length || !(window.AudioContext || window.webkitAudioContext)) return;
+  var ACx = window.AudioContext || window.webkitAudioContext;
+  var TTS = null;
+  try { if (window.speechSynthesis && window.SpeechSynthesisUtterance) TTS = window.speechSynthesis; } catch (e) {}
+  if (!els.length || !(ACx || TTS)) return;
   var st = document.createElement('style');
   st.textContent = '.ipa-say{display:inline-flex;align-items:center;justify-content:center;width:1.7em;height:1.7em;margin:0 .3em;padding:0;' +
     'vertical-align:middle;border:1px solid #c9c2b4;border-radius:50%;background:#fff;color:#555;cursor:pointer;font-size:.85em;line-height:1}' +
@@ -5588,7 +5659,31 @@ function seo_foot(string $ui = 'en'): void
     var m = a && a.getAttribute('href').match(/\/(?:wordmap|hanmap)\/([^\/?#]+)/);
     return m ? m[1] : '';
   }
-  var AC = null, eng = null, src = null, cur = null;
+  // A voice for a BCP 47 tag. A tag with a region (pt-BR, zh-TW) needs that
+  // exact region; a bare tag takes any region, with the aliases browsers use
+  // (iw / in / no / tl, zh-HK for Cantonese). Mandarin never takes a
+  // Hong Kong voice, which reads Cantonese.
+  function voices() { try { return TTS ? TTS.getVoices() || [] : []; } catch (e) { return []; } }
+  function voiceFor(tag) {
+    if (!TTS || !tag) return null;
+    var vs = voices(); if (!vs.length) return null;
+    var t = tag.toLowerCase(), pri = t.split('-')[0], tests;
+    if (t.indexOf('-') > 0) tests = [function (l) { return l === t || l.indexOf(t + '-') === 0; }];
+    else if (pri === 'yue') tests = [function (l) { return /^yue(-|$)/.test(l) || /^zh-(hk|mo)$/.test(l); }];
+    else if (pri === 'zh' || pri === 'cmn') tests = [
+      function (l) { return /^(zh|cmn)(-hans)?-cn$/.test(l); },
+      function (l) { return /^(zh|cmn)(-|$)/.test(l) && !/-(hk|mo)$/.test(l); }];
+    else {
+      var al = { he: ['he', 'iw'], id: ['id', 'in'], nb: ['nb', 'no'], no: ['nb', 'no'], fil: ['fil', 'tl'], tl: ['fil', 'tl'] }[pri] || [pri];
+      tests = [function (l) { return al.indexOf(l.split('-')[0]) >= 0; }];
+    }
+    for (var i = 0; i < tests.length; i++) {
+      var hit = vs.filter(function (v) { return tests[i](String(v.lang || '').replace(/_/g, '-').toLowerCase()); });
+      if (hit.length) return hit.filter(function (v) { return v.default; })[0] || hit[0];
+    }
+    return null;
+  }
+  var AC = null, eng = null, src = null, cur = null, utt = null;
   function engine() {
     if (window.IPASynth) return Promise.resolve();
     return eng || (eng = new Promise(function (ok, ng) {
@@ -5598,13 +5693,16 @@ function seo_foot(string $ui = 'en'): void
       document.head.appendChild(s);
     }));
   }
-  function play(btn) {
-    var ipa = String(btn.getAttribute('data-ipa') || '').split(/\s+\/\s+|\s*[,;~]\s*/)[0].replace(/^[\/\[]+|[\/\]]+$/g, '').trim();
-    if (!ipa) return;
-    try { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state !== 'running') AC.resume(); } catch (e) { return; }
+  function stopAll() {
+    if (utt) { utt = null; try { TTS.cancel(); } catch (e) {} }
+    if (src) { try { src.stop(); } catch (e) {} src = null; }
     if (cur) cur.classList.remove('on');
-    cur = btn; btn.classList.add('on');
+  }
+  function synth(btn) {
+    var ipa = String(btn.getAttribute('data-ipa') || '').split(/\s+\/\s+|\s*[,;~]\s*/)[0].replace(/^[\/\[]+|[\/\]]+$/g, '').trim();
+    if (!ipa || !AC) { btn.classList.remove('on'); return; }
     engine().then(function () {
+      if (cur !== btn) return;
       if (src) { try { src.stop(); } catch (e) {} }
       var voice = 'female'; try { voice = localStorage.getItem('lm_speak_voice') || 'female'; } catch (e) {}
       var p = window.IPASynth.plan(ipa, { lang: btn.getAttribute('data-code') || '' });
@@ -5616,6 +5714,39 @@ function seo_foot(string $ui = 'en'): void
       src.start(AC.currentTime + .02);
     }).catch(function () { btn.classList.remove('on'); });
   }
+  function speak(btn, v) {
+    var u = new SpeechSynthesisUtterance(btn.getAttribute('data-tts-text'));
+    u.voice = v; u.lang = String(v.lang || '').replace(/_/g, '-'); u.rate = .9;
+    var started = false;
+    function fallback() { if (utt !== u) return; utt = null; try { TTS.cancel(); } catch (e) {} synth(btn); }
+    u.onstart = function () { started = true; };
+    u.onend = function () { if (utt === u) { utt = null; btn.classList.remove('on'); } };
+    u.onerror = function (e) { if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; fallback(); };
+    utt = u;
+    TTS.speak(u);
+    // Some Android builds list a voice whose data is not installed and then
+    // neither speak nor report an error.
+    setTimeout(function () { if (!started) fallback(); }, 2500);
+  }
+  function play(btn) {
+    stopAll();
+    if (ACx) { try { if (!AC) AC = new ACx(); if (AC.state !== 'running') AC.resume(); } catch (e) { AC = null; } }
+    cur = btn; btn.classList.add('on');
+    var tag = btn.getAttribute('data-tts');
+    if (tag && TTS) {
+      var v = voiceFor(tag);
+      if (v) return speak(btn, v);
+      if (!voices().length) {   // Chrome fills the list a moment after load
+        var done = false;
+        var go = function () { if (done) return; done = true; if (cur !== btn) return; var w = voiceFor(tag); if (w) speak(btn, w); else synth(btn); };
+        try { TTS.addEventListener('voiceschanged', go); } catch (e) {}
+        setTimeout(go, 600);
+        return;
+      }
+    }
+    synth(btn);
+  }
+  var btns = [];
   [].forEach.call(els, function (bdi) {
     var t = bdi.textContent.trim();
     if (!t || t === '—') return;
@@ -5623,9 +5754,20 @@ function seo_foot(string $ui = 'en'): void
     b.type = 'button'; b.className = 'ipa-say'; b.innerHTML = ICON;
     b.setAttribute('aria-label', label); b.title = label;
     b.setAttribute('data-ipa', t); b.setAttribute('data-code', codeFor(bdi));
+    if (bdi.hasAttribute('data-tts')) {
+      b.setAttribute('data-tts', bdi.getAttribute('data-tts'));
+      b.setAttribute('data-tts-text', bdi.getAttribute('data-tts-text') || '');
+      btns.push(b);
+    }
     b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); play(b); });
     bdi.parentNode.insertBefore(b, bdi.nextSibling);
   });
+  if (!ACx) [].forEach.call(document.querySelectorAll('.ipa-say:not([data-tts])'), function (b) { b.remove(); });
+  // The label says which voice a press will use; voices arrive late in Chrome.
+  function relabel() {
+    btns.forEach(function (b) { var x = voiceFor(b.getAttribute('data-tts')) ? labelV : label; b.title = x; b.setAttribute('aria-label', x); });
+  }
+  if (TTS && btns.length) { relabel(); try { TTS.addEventListener('voiceschanged', relabel); } catch (e) {} }
 })();
 </script>
 <div class="seo-foot">

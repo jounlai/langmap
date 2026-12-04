@@ -420,7 +420,7 @@ function seo_render_word(array $data, array $word, string $ui): void
            . '<p class="surface' . seo_script_class($lead['surface']) . '"'
              . ($lm['bcp47'] !== '' ? ' lang="' . e($lm['bcp47']) . '"' : '')
              . '>' . e($lead['surface']) . '</p>'
-           . ($lead['ipa'] !== '' ? '<p class="ipa"><bdi dir="ltr">/' . e($lead['ipa']) . '/</bdi></p>' : '');
+           . ($lead['ipa'] !== '' ? '<p class="ipa"><bdi dir="ltr"' . seo_tts_attrs($lm['code'], $lead['surface']) . '>/' . e($lead['ipa']) . '/</bdi></p>' : '');
 
         if ($members === 1) {
             echo '</article>' . "\n";

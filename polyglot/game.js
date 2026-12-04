@@ -403,6 +403,7 @@
     function drawHearts(lost) {
         const el = $('#hearts'); el.textContent = '';
         const cap = Math.max(R.hearts, R.maxShown);
+        el.classList.toggle('many', cap > 6);   // smaller hearts, still one row
         for (let i = 0; i < cap; i++) { const c = heartCanvas(i < R.hearts); if (lost && i === R.hearts) c.classList.add('lost'); el.appendChild(c); }
         el.setAttribute('aria-label', T('hearts') + ' ' + R.hearts);
     }
@@ -423,7 +424,20 @@
 
     // ------------------------------------------------------------------ screens
     const scr = $('#screen');
-    function view(html) { scr.innerHTML = html; scr.scrollTop = 0; window.scrollTo(0, 0); }
+    // Fixed layout (owner 2026-12-04: parts moved with the length of the words
+    // and tired the eyes). Every slot has a fixed size; text marked data-fit
+    // shrinks until it fits its box instead of wrapping and pushing things down.
+    function fit(el) {
+        const min = +el.dataset.fit || 11;
+        el.style.fontSize = '';
+        let fs = parseFloat(getComputedStyle(el).fontSize);
+        while (fs > min && (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1)) { fs -= 1; el.style.fontSize = fs + 'px'; }
+    }
+    const fitAll = () => document.querySelectorAll('[data-fit]').forEach(fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
+    addEventListener('resize', fitAll);
+    function clearHint() { const h = $('#hintOver'); if (h) h.remove(); }
+    function view(html) { clearHint(); scr.innerHTML = html; scr.scrollTop = 0; window.scrollTo(0, 0); fitAll(); }
     function hideHud() { $('#hud').hidden = true; $('#combo').textContent = ''; }
 
     function titleScreen() {
@@ -557,20 +571,18 @@
         const opts = shuffle([t, ...distractors(t, wi, n, s, R.qi)]);
         Object.assign(q, { wi, opts, done: false });
         SC.mon.on = true; SC.mon.v = rnd(SPR.VARIANTS); monAct('enter');
-        const long = [...cell[0]].length > 12;
         view(`
           <div class="px q">
-            <div class="meaning"><span class="em">${w.em}</span><span class="lab">${esc(wordLabel(w))}</span></div>
-            <div class="word ${long ? 'long' : ''}"><bdi>${esc(cell[0])}</bdi></div>
-            <div class="ipa"><bdi>/${esc(cell[1])}/</bdi> <button class="px speak sm" id="sp" aria-label="${esc(T('listen'))}">🔊</button></div>
-            <div class="ask">${esc(T('which'))}</div>
+            <div class="meaning"><span class="em">${w.em}</span><span class="lab" data-fit="12">${esc(wordLabel(w))}</span></div>
+            <div class="word" data-fit="16"><bdi>${esc(cell[0])}</bdi></div>
+            <div class="ipa"><bdi class="it" data-fit="10">/${esc(cell[1])}/</bdi><button class="px speak sm" id="sp" aria-label="${esc(T('listen'))}">🔊</button></div>
+            <div class="ask" data-fit="11">${esc(T('which'))}</div>
           </div>
-          <div class="choices c${opts.length}">${opts.map((l, i) => `<button class="px choice" data-i="${i}">${esc(langName(l))}</button>`).join('')}</div>
-          <div class="items">
-            <button class="item" id="itL" ${S.items.loupe && opts.length > 2 ? '' : 'disabled'}>🔍 ${esc(T('loupe'))} <b>×${S.items.loupe || 0}</b><small>${esc(T('loupeTip'))}</small></button>
-            <button class="item" id="itM" ${S.items.map ? '' : 'disabled'}>🗺 ${esc(T('mapItem'))} <b>×${S.items.map || 0}</b><small>${esc(T('mapTip'))}</small></button>
-          </div>
-          <div id="hintBox"></div>`);
+          <div class="choices c${opts.length}">${opts.map((l, i) => `<button class="px choice" data-i="${i}"><span data-fit="11">${esc(langName(l))}</span></button>`).join('')}</div>
+          <div class="dock items">
+            <button class="item" id="itL" ${S.items.loupe && opts.length > 2 ? '' : 'disabled'}><span class="nm">🔍 ${esc(T('loupe'))} <b>×${S.items.loupe || 0}</b></span><small data-fit="8">${esc(T('loupeTip'))}</small></button>
+            <button class="item" id="itM" ${S.items.map ? '' : 'disabled'}><span class="nm">🗺 ${esc(T('mapItem'))} <b>×${S.items.map || 0}</b></span><small data-fit="8">${esc(T('mapTip'))}</small></button>
+          </div>`);
         $('#sp').onclick = () => { const b = $('#sp'); b.classList.add('playing'); say(cell[1], t.code).then(ms => setTimeout(() => { const b2 = $('#sp'); if (b2) b2.classList.remove('playing'); }, ms)); };
         scr.querySelectorAll('.choice').forEach(b => b.onclick = () => answer(+b.dataset.i));
         $('#itL').onclick = () => {
@@ -583,7 +595,10 @@
         $('#itM').onclick = () => {
             if (!S.items.map || q.done || $('#hintMap')) return;
             S.items.map--; save(); SFX.item();
-            $('#hintBox').innerHTML = `<div class="px card"><canvas class="minimap" id="hintMap" width="120" height="44"></canvas><div class="small" style="color:var(--muted)">${esc(regName(t.region))}</div></div>`;
+            const hb = document.createElement('div');
+            hb.id = 'hintOver'; hb.className = 'hint-over';
+            hb.innerHTML = `<canvas class="minimap" id="hintMap" width="120" height="44"></canvas><div class="hl">${esc(regName(t.region))}</div>`;
+            $('#stageWrap').appendChild(hb);
             drawMini($('#hintMap'), [t], t);
             $('#itM').querySelector('b').textContent = '×' + S.items.map; $('#itM').disabled = true;
         };
@@ -634,22 +649,23 @@
         view(`
           <div class="verdict ${ok ? 'ok' : 'ng'}">
             <span class="mark">${ok ? '⭕' : '❌'}</span>
-            <span>${ok ? esc(pick(T('right'))) : esc(T('wrong'))}${ok ? '' : `<small>${esc(T('youChose', { x: langName(chosen) }))}</small>`}</span>
+            <span class="vt"><span class="vh" data-fit="14">${ok ? esc(pick(T('right'))) : esc(T('wrong'))}</span><small data-fit="9">${ok ? '&nbsp;' : esc(T('youChose', { x: langName(chosen) }))}</small></span>
           </div>
           <div class="px reveal">
             <div class="cap">${esc(T('answerIs'))}</div>
-            <h2>${esc(langName(t))} ${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}</h2>
-            ${t.native && t.native !== langName(t) ? `<div class="native"><bdi>${esc(t.native)}</bdi></div>` : ''}
-            <div class="bigword"><span class="gloss"><span class="em">${w.em}</span>${esc(wordLabel(w))}</span><bdi class="w">${esc(cell[0])}</bdi><button class="px speak sm" id="sp2" aria-label="${esc(T('listen'))}">🔊</button></div>
-            <div class="ipa"><bdi>/${esc(cell[1])}/</bdi></div>
+            <h2><span class="nm" data-fit="12">${esc(langName(t))}</span>${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}</h2>
+            <div class="native" data-fit="9"><bdi>${t.native && t.native !== langName(t) ? esc(t.native) : '&nbsp;'}</bdi></div>
+            <div class="bigword"><span class="gloss"><span class="em">${w.em}</span><span class="gl" data-fit="9">${esc(wordLabel(w))}</span></span><bdi class="w" data-fit="14">${esc(cell[0])}</bdi><button class="px speak sm" id="sp2" aria-label="${esc(T('listen'))}">🔊</button></div>
+            <div class="ipa" data-fit="9"><bdi>/${esc(cell[1])}/</bdi></div>
             <dl class="facts">
-              <dt>${esc(T('factRegion'))}</dt><dd>${esc(regName(t.region))}</dd>
-              <dt>${esc(T('factFam'))}</dt><dd>${esc(famText(t))}</dd>
-              <dt>${esc(T('factScript'))}</dt><dd>${esc(scriptName(t.script))}</dd>
-              ${t.sp ? `<dt>${esc(T('factSpeakers'))}</dt><dd>${esc(speakersText(t.sp))}</dd>` : ''}
+              <dt>${esc(T('factRegion'))}</dt><dd data-fit="9">${esc(regName(t.region))}</dd>
+              <dt>${esc(T('factFam'))}</dt><dd data-fit="9">${esc(famText(t))}</dd>
+              <dt>${esc(T('factScript'))}</dt><dd data-fit="9">${esc(scriptName(t.script))}</dd>
+              <dt>${t.sp ? esc(T('factSpeakers')) : '&nbsp;'}</dt><dd data-fit="9">${t.sp ? esc(speakersText(t.sp)) : '&nbsp;'}</dd>
             </dl>
             <canvas class="minimap" id="mm" width="120" height="44"></canvas>
-            ${others.length ? `<div class="others">${esc(T('others'))}:${others.map(l => `<span class="${l === chosen ? 'picked' : ''}">${esc(langName(l))} <bdi>${esc(l.cells[q.wi][0])}</bdi></span>`).join('')}</div>` : ''}
+            <div class="others-h">${others.length ? esc(T('others')) + ':' : '&nbsp;'}</div>
+            <div class="others">${others.slice(0, 4).map(l => `<span class="${l === chosen ? 'picked' : ''}" data-fit="9">${esc(langName(l))} <bdi>${esc(l.cells[q.wi][0])}</bdi></span>`).join('')}</div>
           </div>
           <div class="dock"><button class="px btn primary" id="nx">${esc(T('next'))}</button></div>`);
         drawMini($('#mm'), q.opts, t);
@@ -700,8 +716,8 @@
         view(`
           <div class="pz-head">🧩 ${esc(T('pzTitle'))}<br>${shared ? `<span class="pz-word">${shared.em}</span>` : ''}<small>${shared ? esc(T('pzHelp', { w: wordLabel(shared) })) : esc(T('pzHelp2'))}</small></div>
           <div class="pz">
-            <div class="col">${left.map((p, i) => `<button class="px tile w" data-w="${i}">${shared ? '' : `<small class="gloss">${WORDS[p.wi].em} ${esc(wordLabel(WORDS[p.wi]))}</small>`}<bdi>${esc(p.c[0])}</bdi></button>`).join('')}</div>
-            <div class="col">${right.map((p, i) => `<button class="px tile" data-l="${i}">${esc(langName(p.l))}</button>`).join('')}</div>
+            <div class="col">${left.map((p, i) => `<button class="px tile w" data-w="${i}">${shared ? '' : `<small class="gloss" data-fit="8">${WORDS[p.wi].em} ${esc(wordLabel(WORDS[p.wi]))}</small>`}<bdi class="tw" data-fit="11">${esc(p.c[0])}</bdi></button>`).join('')}</div>
+            <div class="col">${right.map((p, i) => `<button class="px tile" data-l="${i}"><span class="tw2" data-fit="10">${esc(langName(p.l))}</span></button>`).join('')}</div>
           </div>`);
         const COLORS = ['#3fbf5f', '#3f7fe8', '#c0407a', '#d8901f'];
         scr.querySelectorAll('[data-w]').forEach(b => b.onclick = () => {

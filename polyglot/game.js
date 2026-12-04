@@ -431,6 +431,20 @@
     // One row shape for every word that can be heard: [left] [word] [speaker].
     // The speaker button is always the last, fixed-width column, so it sits at
     // the right end of the row on every screen whatever the word's length.
+    // The foreign word arrives letter by letter (owner 2026-12-05: "make the
+    // letters appear in a fun way"). Only scripts whose letters stand alone are
+    // split: Arabic joins, and Indic / Thai / Khmer / Myanmar … stack marks and
+    // conjuncts across graphemes, so those words pop in as a whole instead.
+    const SPLIT_OK = new Set(['Latin', 'Cyrillic', 'Greek', 'Han', 'Japanese', 'Hangul', 'Armenian', 'Georgian', 'Ethiopic', 'Hebrew']);
+    const SEG = (() => { try { return new Intl.Segmenter(undefined, { granularity: 'grapheme' }); } catch (_) { return null; } })();
+    function fxWord(text, script, kind, delay) {
+        const d0 = delay || 0;
+        if (!SEG || !SPLIT_OK.has(script)) return `<span class="wfx ${kind}" style="--d:${d0}ms">${esc(text)}</span>`;
+        const gs = [...SEG.segment(text)].map(x => x.segment);
+        const step = Math.min(70, Math.round(700 / Math.max(1, gs.length)));
+        let k = 0;
+        return gs.map(g => /^\s+$/.test(g) ? ' ' : `<span class="lt ${kind}" style="--d:${d0 + step * k++}ms">${esc(g)}</span>`).join('');
+    }
     const speakBtn = (attrs) => `<button class="px speak" ${attrs} aria-label="${esc(T('listen'))}">${SPK}</button>`;
 
     // ------------------------------------------------------------------ screens
@@ -529,7 +543,7 @@
             <h2>✨ ${esc(T('newLang'))} <small>${k + 1}/${R.intro.length}</small></h2>
             <div class="lang">${esc(langName(l))}${l.native && l.native !== langName(l) ? ` <span class="native"><bdi>${esc(l.native)}</bdi></span>` : ''}</div>
             <div class="owl"><span id="owlc"></span><div class="say">${esc(T('owlIntro', { name: langName(l), region: regName(l.region) }))}${sh ? '<br>' + esc(scriptName(l.script)) + ': ' + esc(sh) : ''}</div></div>
-            ${ex.map(i => `<div class="wline example"><span class="gloss"><span class="em">${WORDS[i].em}</span><span class="gl" data-fit="9">${esc(wordLabel(WORDS[i]))}</span></span><bdi class="w" data-fit="14">${esc(l.cells[i][0])}</bdi>${speakBtn(`data-i="${i}"`)}</div>`).join('')}
+            ${ex.map(i => `<div class="wline example"><span class="gloss"><span class="em">${WORDS[i].em}</span><span class="gl" data-fit="9">${esc(wordLabel(WORDS[i]))}</span></span><bdi class="w" data-fit="14">${fxWord(l.cells[i][0], l.script, 'drop', 250 + 350 * ex.indexOf(i))}</bdi>${speakBtn(`data-i="${i}"`)}</div>`).join('')}
             <canvas class="minimap" id="mm" width="120" height="44"></canvas>
           </div>
           <div class="dock"><button class="px btn primary" id="ok">${esc(T('gotIt'))}</button></div>`);
@@ -585,7 +599,7 @@
         view(`
           <div class="px q">
             <div class="meaning"><span class="em">${w.em}</span><span class="lab" data-fit="12">${esc(wordLabel(w))}</span></div>
-            <div class="wline center"><span></span><div class="word" data-fit="16"><bdi>${esc(cell[0])}</bdi></div>${speakBtn('id="sp"')}</div>
+            <div class="wline center"><span></span><div class="word" data-fit="16"><bdi>${fxWord(cell[0], t.script, 'drop', 150)}</bdi></div>${speakBtn('id="sp"')}</div>
             <div class="ipa"><bdi class="it" data-fit="10">/${esc(cell[1])}/</bdi></div>
             <div class="ask" data-fit="11">${esc(T('which'))}</div>
           </div>
@@ -634,7 +648,7 @@
         if (ok) {
             d.right++; R.combo++;
             const pts = 100 + Math.min(200, (R.combo - 1) * 20);
-            addScore(pts); R.stageScore += pts;
+            addScore(pts); R.stageScore += pts; R.lastPts = pts;
             SFX.right(R.combo); heroAct('jump'); setTimeout(() => { monAct('pop'); SFX.coin(); }, 280);
             banner(R.combo >= 5 ? R.combo + ' ' + T('combo') + '!!' : pick(T('right')), 'good');
             setCombo();
@@ -659,14 +673,15 @@
         const others = q.opts.filter(l => l !== t && l.cells[q.wi]);
         view(`
           <div class="verdict ${ok ? 'ok' : 'ng'}">
+            ${ok ? `<span class="rays" aria-hidden="true"></span>${[...Array(8)].map((_, k) => `<span class="spark" aria-hidden="true" style="--x:${[-46, 44, -38, 40, -20, 24, -50, 50][k]}%;--y:${[-30, -26, 30, 28, -48, 44, 4, -2][k]}px;--d:${120 + k * 90}ms">✦</span>`).join('')}` : ''}
             <div class="vrow"><span class="mark">${ok ? MARK_OK : MARK_NG}</span><span class="vh" data-fit="14">${ok ? esc(pick(T('right'))) : esc(T('wrong'))}</span></div>
-            <small data-fit="9">${ok ? '&nbsp;' : esc(T('youChose', { x: langName(chosen) }))}</small>
+            <small data-fit="9">${ok ? `<b class="pts">+${R.lastPts || 100}</b>${R.combo >= 2 ? ` <b class="cmb">${R.combo} ${esc(T('combo'))}!</b>` : ''}` : esc(T('youChose', { x: langName(chosen) }))}</small>
           </div>
-          <div class="px reveal">
+          <div class="px reveal ${ok ? 'ok' : 'ng'}">
             <div class="cap">${esc(T('answerIs'))}</div>
             <h2><span class="nm" data-fit="12">${esc(langName(t))}</span>${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}</h2>
             <div class="native" data-fit="9"><bdi>${t.native && t.native !== langName(t) ? esc(t.native) : '&nbsp;'}</bdi></div>
-            <div class="wline bigword"><span class="gloss"><span class="em">${w.em}</span><span class="gl" data-fit="9">${esc(wordLabel(w))}</span></span><bdi class="w" data-fit="14">${esc(cell[0])}</bdi>${speakBtn('id="sp2"')}</div>
+            <div class="wline bigword"><span class="gloss"><span class="em">${w.em}</span><span class="gl" data-fit="9">${esc(wordLabel(w))}</span></span><bdi class="w" data-fit="14">${fxWord(cell[0], t.script, ok ? 'jump' : 'drop', 450)}</bdi>${speakBtn('id="sp2"')}</div>
             <div class="ipa" data-fit="9"><bdi>/${esc(cell[1])}/</bdi></div>
             <dl class="facts">
               <dt>${esc(T('factRegion'))}</dt><dd data-fit="9">${esc(regName(t.region))}</dd>
@@ -679,6 +694,7 @@
             <div class="others">${others.slice(0, 4).map(l => `<span class="${l === chosen ? 'picked' : ''}" data-fit="9">${esc(langName(l))} <bdi>${esc(l.cells[q.wi][0])}</bdi></span>`).join('')}</div>
           </div>
           <div class="dock"><button class="px btn primary" id="nx">${esc(T('next'))}</button></div>`);
+        if (ok) { flash('flash'); setTimeout(() => SFX.coin(), 520); if (R.combo >= 5 && R.combo % 5 === 0) confetti(); }
         drawMini($('#mm'), q.opts, t);
         $('#sp2').onclick = () => say(cell[1], t.code);
         const nb = $('#nx');
@@ -814,7 +830,7 @@
           <canvas class="worldmap" id="wm" width="240" height="88"></canvas>
           <div class="px card"><div class="bars">${REGIONS.map(r => {
               const tot = LANGS.filter(l => l.region === r.k).length, got = LANGS.filter(l => l.region === r.k && S.dex[l.code]).length;
-              return `<span>${r.em} ${esc(r[UI])}</span><span class="bar"><i style="width:${(got / tot * 100).toFixed(1)}%"></i></span><span>${got}/${tot}</span>`;
+              return `<span>${r.em} ${esc(regName(r.k))}</span><span class="bar"><i style="width:${(got / tot * 100).toFixed(1)}%"></i></span><span>${got}/${tot}</span>`;
           }).join('')}</div>
           <p style="margin:8px 0 0;text-align:center">${esc(T('collected'))}: <b>${dexCount()}</b> / ${LANGS.length}</p></div>
           <button class="px btn primary" id="bk">${esc(T('back'))}</button>`);
@@ -911,7 +927,7 @@
     };
 
     // Test hook (node / console): the stage → languages plan for a home region.
-    window.__pq = { queueFor, sim, band, nChoices, LANGS, BY, T, UI };
+    window.__pq = { queueFor, sim, band, nChoices, LANGS, BY, T, UI, run: () => R, screens: { titleScreen, setupScreen, startStage, puzzleScreen, clearScreen, gameOver, mapScreen, dexScreen, dexCard, settings } };
     titleScreen();
     }
 })();

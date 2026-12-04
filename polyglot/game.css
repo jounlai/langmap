@@ -386,3 +386,83 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
     .verdict { height: 56px; padding: 2px 8px; }
     .verdict small { height: 18px; font-size: 13px; line-height: 18px; }
 }
+
+/* ---------- 2026-12-05 result fanfare ----------
+   Owner: the correct-answer screen was too plain for a game — loud, contrasty,
+   exaggerated, moving. Wrong answers stay calmer, so the two feel different. */
+.verdict { position: relative; isolation: isolate; height: 74px; overflow: visible; }
+.verdict.ok .vh { font-size: 34px; color: #ffe14a; -webkit-text-stroke: 7px #2a1200; letter-spacing: 1px; }
+.verdict.ok .vrow { animation: vpop .6s cubic-bezier(.2, 1.7, .4, 1) both, vbob 1.4s ease-in-out .7s infinite; }
+.verdict.ok .mark { width: 42px; height: 42px; animation: markspin .55s cubic-bezier(.2, 1.5, .4, 1) both; }
+.verdict.ok small { animation: chip .4s cubic-bezier(.2, 1.8, .4, 1) .45s both; }
+.verdict .pts { color: #ffe14a; font-size: 17px; -webkit-text-stroke: 4px #2a1200; paint-order: stroke fill; }
+.verdict .cmb { color: #8fe3ff; font-size: 15px; -webkit-text-stroke: 4px #08223a; paint-order: stroke fill; margin-left: 6px; }
+/* rotating sunburst behind the headline, spilling over the scene above */
+.verdict .rays { position: absolute; left: 50%; top: 50%; width: 340px; height: 340px; margin: -170px 0 0 -170px; z-index: -1; pointer-events: none;
+    background: repeating-conic-gradient(from 0deg, #ffd84a66 0deg 9deg, transparent 9deg 22.5deg);
+    -webkit-mask: radial-gradient(circle, #000 18%, transparent 62%); mask: radial-gradient(circle, #000 18%, transparent 62%);
+    animation: raysin .5s ease-out both, spin 7s linear infinite; }
+.verdict .spark { position: absolute; left: calc(50% + var(--x)); top: calc(50% + var(--y)); font-size: 18px; line-height: 1; color: #fff6b0;
+    pointer-events: none; text-shadow: 0 0 6px #ffd84a; animation: twinkle 1.1s ease-in-out var(--d) infinite both; }
+.verdict .spark:nth-child(odd) { color: #ffd84a; font-size: 13px; }
+@keyframes vpop { 0% { transform: scale(0) rotate(-14deg); } 55% { transform: scale(1.35) rotate(5deg); } 75% { transform: scale(.92) rotate(-2deg); } 100% { transform: scale(1); } }
+@keyframes vbob { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-3px) scale(1.04); } }
+@keyframes markspin { 0% { transform: scale(0) rotate(-270deg); } 70% { transform: scale(1.3) rotate(10deg); } 100% { transform: scale(1) rotate(0); } }
+@keyframes chip { 0% { transform: translateY(10px) scale(.3); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes raysin { 0% { opacity: 0; scale: .2; } 100% { opacity: 1; scale: 1; } }
+@keyframes spin { to { rotate: 360deg; } }
+@keyframes twinkle { 0% { transform: scale(0) rotate(0); opacity: 0; } 40% { transform: scale(1.4) rotate(90deg); opacity: 1; } 100% { transform: scale(0) rotate(180deg); opacity: 0; } }
+/* wrong: the ✕ slams down and the line shakes once, no rays */
+.verdict.ng .vh { font-size: 26px; color: #ffb0b0; -webkit-text-stroke: 5px #2a0000; }
+.verdict.ng .vrow { animation: vshake .5s ease-out .1s both; }
+.verdict.ng .mark { animation: markslam .35s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes vshake { 0%, 100% { transform: none; } 20% { transform: translateX(-8px); } 40% { transform: translateX(7px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(3px); } }
+@keyframes markslam { 0% { transform: scale(2.6); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+
+/* the answer card: gold frame and a bouncy slide-up when right */
+.reveal.ok { --line: #e6a400; animation: cardin .5s cubic-bezier(.2, 1.4, .4, 1) .12s both; }
+.reveal.ok h2 .nm { background: linear-gradient(transparent 58%, #ffe27a 58%); padding: 0 2px; }
+.reveal.ng { animation: cardin2 .35s ease-out .1s both; }
+@keyframes cardin { 0% { transform: translateY(40px) scale(.94); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes cardin2 { 0% { transform: translateY(14px); opacity: 0; } 100% { transform: none; opacity: 1; } }
+
+/* the foreign word: letters arrive one by one (or the whole word, for joined scripts) */
+.lt, .wfx { display: inline-block; animation-delay: var(--d, 0ms); animation-fill-mode: both; white-space: pre; }
+.lt.drop { animation-name: ltdrop; animation-duration: .45s; animation-timing-function: cubic-bezier(.2, 1.7, .4, 1); }
+.lt.jump { animation-name: ltjump; animation-duration: .6s; animation-timing-function: cubic-bezier(.2, 1.6, .4, 1); color: #b8402f; }
+.wfx.drop { animation-name: wfxdrop; animation-duration: .5s; animation-timing-function: cubic-bezier(.2, 1.6, .4, 1); }
+.wfx.jump { animation-name: wfxjump; animation-duration: .7s; animation-timing-function: cubic-bezier(.2, 1.6, .4, 1); color: #b8402f; }
+@keyframes ltdrop { 0% { transform: translateY(-0.9em) scale(.3); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes ltjump { 0% { transform: translateY(.6em) scale(0) rotate(-30deg); opacity: 0; } 60% { transform: translateY(-.35em) scale(1.35) rotate(8deg); opacity: 1; } 100% { transform: none; opacity: 1; } }
+@keyframes wfxdrop { 0% { transform: scale(.2); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes wfxjump { 0% { transform: scale(0) rotate(-12deg); opacity: 0; } 60% { transform: scale(1.3) rotate(4deg); opacity: 1; } 100% { transform: none; opacity: 1; } }
+
+/* speaker right after the word (owner: at the far edge it was too far away);
+   the gap word → speaker is the same 10px everywhere */
+.q .wline, .intro .wline, .reveal .wline, .wline { grid-template-columns: auto minmax(0, max-content) 44px; justify-content: start; column-gap: 10px; }
+.reveal .bigword { grid-template-columns: auto minmax(0, max-content) 44px; }
+.q .wline.center, .wline.center { display: flex; justify-content: center; align-items: center; gap: 10px; }
+.wline.center > span:first-child { display: none; }
+.wline.center .word { flex: 0 1 auto; min-width: 0; max-width: calc(100% - 54px); }
+.wline > .speak { justify-self: start; margin: 0; }
+.dex .dw .dwl { grid-template-columns: minmax(0, max-content) 18px; justify-content: start; }
+@media (max-height: 700px) {
+    .verdict { height: 62px; } .verdict.ok .vh { font-size: 28px; } .verdict.ok .mark { width: 34px; height: 34px; }
+    .verdict .rays { width: 260px; height: 260px; margin: -130px 0 0 -130px; }
+}
+/* "⭕ Correct!" sits in the middle of the band between the scene and the card:
+   the points / combo line is a sticker on the headline's corner, out of the flow */
+.verdict.ok { justify-content: center; }
+.verdict.ok small { position: absolute; right: 6px; top: -4px; height: auto; width: auto; max-width: 46%;
+    transform: rotate(-8deg); animation-name: sticker; z-index: 2; line-height: 1.1; text-align: right; }
+.verdict.ok .cmb { display: block; margin: 0; }
+@keyframes sticker { 0% { transform: rotate(-8deg) scale(0); opacity: 0; } 70% { transform: rotate(-8deg) scale(1.4); opacity: 1; } 100% { transform: rotate(-8deg) scale(1); opacity: 1; } }
+.verdict.ng small { position: absolute; left: 0; right: 0; bottom: 0; text-align: center; }
+/* even the band: the scene frame above and the card frame below differ by 4px */
+.verdict { height: 70px; margin-top: 4px; }
+@media (max-height: 700px) { .verdict { height: 58px; } }
+.verdict.ok small { right: 18px; top: -2px; font-size: 15px; }
+.verdict .pts { font-size: 20px; }
+.reveal.ok .px { --line: #2a2238; }   /* gold frame on the card only, not on its buttons */
+.verdict .pts { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+.verdict.ok small { right: auto; inset-inline-end: 18px; }

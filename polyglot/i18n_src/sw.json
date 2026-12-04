@@ -76,8 +76,8 @@
     "vsLess": "karibu 1/{x} ya {lang}",
     "vsSame": "karibu sawa na {lang}",
     "yours": "Hiyo ni lugha yako mwenyewe!",
-    "factRankH": "Nafasi",
-    "factRank": "Nafasi ya {r} kati ya lugha {n} hapa!",
+    "factRankH": "Nafasi duniani",
+    "factRank": "Nafasi ya {r} duniani kwa idadi ya wazungumzaji!",
     "relatives": "Ndugu: {list}",
     "noRelatives": "Haina ndugu wa karibu — ni ya kipekee!",
     "wow": "Kumbe!"

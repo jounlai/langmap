@@ -82,8 +82,8 @@
   "vsLess": "circa 1/{x} di «{lang}»",
   "vsSame": "più o meno come «{lang}»",
   "yours": "È proprio la tua lingua!",
-  "factRankH": "Classifica",
-  "factRank": "N. {r} su {n} lingue qui!",
+  "factRankH": "Classifica mondiale",
+  "factRank": "N. {r} al mondo per parlanti!",
   "relatives": "Lingue parenti: {list}",
   "noRelatives": "Nessuna parente stretta: è unica!",
   "wow": "Caspita!"

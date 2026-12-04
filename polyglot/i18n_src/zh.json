@@ -76,8 +76,8 @@
   "vsLess": "约是{lang}的{x}分之一",
   "vsSame": "和{lang}差不多",
   "yours": "这是你自己的语言！",
-  "factRankH": "排名",
-  "factRank": "在{n}种语言中排第{r}！",
+  "factRankH": "世界排名",
+  "factRank": "按说的人数，世界第{r}！",
   "relatives": "亲戚语言：{list}",
   "noRelatives": "没有近亲，独一无二！",
   "wow": "哇！"

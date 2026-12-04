@@ -47,7 +47,7 @@
     function loadScript(src) {
         return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
     }
-    const IV = '?v=5';
+    const IV = '?v=6';
     async function loadI18n(ui) {
         try { await loadScript('/polyglot/i18n/' + ui + '.js' + IV); I18N[ui] = window.PQ_I18N; } catch (_) {}
     }
@@ -108,7 +108,7 @@
     const scriptHint = k => (SCRIPT[k] || [])[1] || '';
 
     // ------------------------------------------------------------------ data
-    const LANGS = D.langs.map((a, i) => ({ i, code: a[0], region: a[1], fam: a[2], br: a[3], script: a[4], sp: a[5], lat: a[6], lng: a[7], names: a[8], native: a[9], cells: a[10] }));
+    const LANGS = D.langs.map((a, i) => ({ i, code: a[0], region: a[1], fam: a[2], br: a[3], script: a[4], sp: a[5], lat: a[6], lng: a[7], names: a[8], native: a[9], cells: a[10], wr: a[11] }));
     const BY = Object.fromEntries(LANGS.map(l => [l.code, l]));
     const WORDS = D.words.map(([id, em, lab], i) => ({ i, id, em, lab }));
     const LNAME = L10.langs || {}, WLAB = L10.words || {};
@@ -456,7 +456,10 @@
         const min = +el.dataset.fit || 11;
         el.style.fontSize = '';
         let fs = parseFloat(getComputedStyle(el).fontSize);
-        while (fs > min && (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1)) { fs -= 1; el.style.fontSize = fs + 'px'; }
+        // one-line boxes (nowrap) are fitted by width only: tall scripts (Telugu,
+        // Tibetan, Myanmar …) reach above/below the line and must not shrink for it
+        const oneLine = getComputedStyle(el).whiteSpace === 'nowrap';
+        while (fs > min && (el.scrollWidth > el.clientWidth + 1 || (!oneLine && el.scrollHeight > el.clientHeight + 1))) { fs -= 1; el.style.fontSize = fs + 'px'; }
     }
     const fitAll = () => document.querySelectorAll('[data-fit]').forEach(fit);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
@@ -671,7 +674,7 @@
 
     // ---- "wow" facts for the answer card (owner: make kids say "huh, really?")
     const BY_SP = LANGS.slice().sort((a, b) => b.sp - a.sp);
-    const rankOf = l => BY_SP.indexOf(l) + 1;
+    const rankOf = l => l.wr || BY_SP.indexOf(l) + 1;   // world rank among all living LangMap languages (data builder)
     const nfmt = x => (x >= 10 ? Math.round(x) : Math.round(x * 10) / 10).toLocaleString(NUM_LOCALE);
     function compareText(t) {
         const me = BY[UI];
@@ -726,9 +729,12 @@
               <div class="tile-f fm" style="--d:.95s"><div class="th">👪 ${esc(T('factFam'))}</div><div class="tv sm" data-fit="9">${esc(famText(t))}</div><div class="ts" data-fit="8">${rel.length ? esc(T('relatives', { list: rel.map(langName).join(LIST_SEP) })) : esc(T('noRelatives'))}</div></div>
               <div class="tile-f sc" style="--d:1.15s"><div class="th">✏️ ${esc(T('factScript'))}</div><div class="tv sm" data-fit="9">${esc(scriptName(t.script))}</div><div class="ts" data-fit="8">${esc(scriptHint(t.script))}</div></div>
             </div>
-            <div class="mapbox"><canvas class="zmap" id="mm" width="128" height="32"></canvas><span class="mapcap">📍 ${esc(regName(t.region))}</span></div>
-            <div class="others-h">${others.length ? `<span class="oh">🔎 ${esc(T('others'))}</span>` : '&nbsp;'}</div>
-            <div class="others" style="--n:${Math.max(2, Math.min(4, others.length))}">${others.slice(0, 4).map((l, k) => `<button class="oc${l === chosen ? ' picked' : ''}" data-o="${k}" style="--c:${OTHER_COL[k]};--d:${1350 + k * 140}ms" aria-label="${esc(T('listen'))}: ${esc(l.cells[q.wi][0])}"><span class="pin" aria-hidden="true"></span><span class="on" data-fit="8">${esc(langName(l))}</span><bdi class="ow" data-s="${l.script}" data-fit="10">${esc(l.cells[q.wi][0])}</bdi><span class="os" aria-hidden="true">${SPK}</span>${l === chosen ? '<span class="ox" aria-hidden="true">✕</span>' : ''}</button>`).join('')}</div>
+            <div class="geo">
+            <div class="mapbox"><canvas class="zmap" id="mm" width="240" height="88"></canvas><div class="mapcap" data-fit="9">📍 ${esc(regName(t.region))}</div></div>
+            <div class="oth">
+            <div class="others-h">${others.length ? `<span class="oh" data-fit="8">🔎 ${esc(T('others'))}</span>` : '&nbsp;'}</div>
+            <div class="others">${others.slice(0, 4).map((l, k) => `<button class="oc${l === chosen ? ' picked' : ''}" data-o="${k}" style="--c:${OTHER_COL[k]};--d:${1350 + k * 140}ms" aria-label="${esc(T('listen'))}: ${esc(l.cells[q.wi][0])}"><span class="pin" aria-hidden="true"></span><span class="on" data-fit="8">${esc(langName(l))}</span><bdi class="ow" data-s="${l.script}" data-fit="10">${esc(l.cells[q.wi][0])}</bdi><span class="os" aria-hidden="true">${SPK}</span>${l === chosen ? '<span class="ox" aria-hidden="true">✕</span>' : ''}</button>`).join('')}</div>
+            </div></div>
           </div>
           <div class="dock"><button class="px btn primary" id="nx">${esc(T('next'))}</button></div>`);
         if (ok) { flash('flash'); setTimeout(() => SFX.coin(), 520); if (R.combo >= 5 && R.combo % 5 === 0) confetti(); }
@@ -746,43 +752,38 @@
             R.qi++; nextQuestion();
         };
     }
-    // The answer's corner of the world, zoomed in: chunky pixel land with a
-    // shoreline, the other choices as yellow pins, the answer as a bouncing
-    // red pin with ripples (animated for a few seconds).
+    // The whole world (owner 2026-12-05: the zoomed-in map hid where it was),
+    // rows 6..50 of the 120×60 land bitmap drawn 2× with a shoreline; the other
+    // choices as pins in their card colours, the answer as a bouncing red pin
+    // with ripples (animated for a few seconds). Sits beside the choice cards
+    // so the strip the map's 2.7:1 shape leaves free is used.
     const OTHER_COL = ['#ffcf3f', '#5cc8ff', '#c58bff', '#6fe38a'];   // pin colour of each "other choice" card on the map
     function zoomMap(c, langs, hi, others) {
         if (!c) return;
-        const g = c.getContext('2d'), W = c.width, H = c.height, CW = 32, CH = 8, P = W / CW;   // 32×8 cells (96°×24°) of the 120×60 bitmap, 4px each
-        const cx = Math.round((hi.lng + 180) / 3), cy = Math.round((90 - hi.lat) / 3);
-        const x0 = cx - Math.floor(CW / 2), y0 = Math.max(6, Math.min(50 - CH, cy - Math.floor(CH / 2)));
-        const land = (x, y) => { const row = D.land[y]; return row && row[((x % 120) + 120) % 120] === '1'; };
-        const pos = l => [((Math.round((l.lng + 180) / 3) - x0) % 120 + 120) % 120, Math.round((90 - l.lat) / 3) - y0];
+        const g = c.getContext('2d'), CW = 120, CH = 44, Y0 = 6, P = c.width / CW;
+        const land = (x, y) => { const row = D.land[y + Y0]; return row && row[((x % CW) + CW) % CW] === '1'; };
+        const pos = l => [Math.round((l.lng + 180) / 3) % CW, Math.round((90 - l.lat) / 3) - Y0];
         const t0 = performance.now();
         (function draw(now) {
             if (!document.body.contains(c)) return;
             const t = (now - t0) / 1000;
-            g.fillStyle = '#2f6db5'; g.fillRect(0, 0, W, H);
-            // waves
-            g.fillStyle = '#4a86cc';
-            for (let y = 0; y < CH; y++) for (let x = 0; x < CW; x++) if (!land(x0 + x, y0 + y) && (x * 7 + y * 3 + Math.floor(t * 2)) % 11 === 0) g.fillRect(x * P + 1, y * P + 2, 2, 1);
+            g.fillStyle = '#2f6db5'; g.fillRect(0, 0, c.width, c.height);
             for (let y = 0; y < CH; y++) for (let x = 0; x < CW; x++) {
-                if (!land(x0 + x, y0 + y)) continue;
-                const shore = !land(x0 + x, y0 + y - 1) || !land(x0 + x - 1, y0 + y) || !land(x0 + x + 1, y0 + y) || !land(x0 + x, y0 + y + 1);
+                if (!land(x, y)) continue;
                 g.fillStyle = (x + y) % 2 ? '#7fc06a' : '#74b660'; g.fillRect(x * P, y * P, P, P);
-                if (shore) { g.fillStyle = '#e8d690'; g.fillRect(x * P, y * P, P, 1); }
+                if (!land(x, y - 1)) { g.fillStyle = '#e8d690'; g.fillRect(x * P, y * P, P, 1); }
             }
             for (const l of langs) {
                 if (l === hi) continue;
-                const [x, y] = pos(l); if (x < 0 || x >= CW || y < 0 || y >= CH) continue;
-                const k = others ? others.indexOf(l) : -1;
-                g.fillStyle = '#000'; g.fillRect(x * P - 1, y * P - 1, 6, 6); g.fillStyle = k >= 0 ? OTHER_COL[k] : '#ffcf3f'; g.fillRect(x * P, y * P, 4, 4);
+                const [x, y] = pos(l), k = others ? others.indexOf(l) : -1;
+                g.fillStyle = '#000'; g.fillRect(x * P - 3, y * P - 3, 7, 7); g.fillStyle = k >= 0 ? OTHER_COL[k] : '#ffcf3f'; g.fillRect(x * P - 2, y * P - 2, 5, 5);
             }
-            const [hx, hy] = pos(hi), px = hx * P + 2, py = hy * P + 2;
-            for (let k = 0; k < 3; k++) { const r = ((t * 14 + k * 6) % 18); if (t > 4) break; g.strokeStyle = `rgba(255,80,80,${1 - r / 18})`; g.lineWidth = 1; g.strokeRect(px - r, py - r, r * 2, r * 2); }
-            const bob = t < 4 ? Math.round(Math.abs(Math.sin(t * 5)) * 4) : 0;
-            g.fillStyle = '#000'; g.fillRect(px - 3, py - 11 - bob, 7, 7); g.fillRect(px - 1, py - 4 - bob, 3, 4);
-            g.fillStyle = '#e8494f'; g.fillRect(px - 2, py - 10 - bob, 5, 5); g.fillRect(px, py - 5 - bob, 1, 4);
-            g.fillStyle = '#fff'; g.fillRect(px - 1, py - 9 - bob, 2, 2);
+            const [hx, hy] = pos(hi), px = hx * P + 1, py = hy * P + 1;
+            for (let k = 0; k < 3; k++) { const r = ((t * 16 + k * 7) % 21); if (t > 4) break; g.strokeStyle = `rgba(255,70,70,${1 - r / 21})`; g.lineWidth = 2; g.strokeRect(px - r, py - r, r * 2, r * 2); }
+            const bob = t < 4 ? Math.round(Math.abs(Math.sin(t * 5)) * 5) : 0;
+            g.fillStyle = '#000'; g.fillRect(px - 5, py - 17 - bob, 11, 11); g.fillRect(px - 2, py - 7 - bob, 5, 7);
+            g.fillStyle = '#e8494f'; g.fillRect(px - 4, py - 16 - bob, 9, 9); g.fillRect(px - 1, py - 7 - bob, 3, 6);
+            g.fillStyle = '#fff'; g.fillRect(px - 2, py - 14 - bob, 3, 3);
             if (t < 6) requestAnimationFrame(draw);
         })(t0);
     }

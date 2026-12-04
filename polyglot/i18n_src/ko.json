@@ -82,8 +82,8 @@
   "vsLess": "{lang}의 약 {x}분의 1",
   "vsSame": "{lang}만큼이야",
   "yours": "네가 쓰는 말이야!",
-  "factRankH": "순위",
-  "factRank": "{n}개 언어 중 {r}위!",
+  "factRankH": "세계 순위",
+  "factRank": "말하는 사람 수로 세계 {r}위!",
   "relatives": "가까운 언어: {list}",
   "noRelatives": "가까운 친척이 없는 특별한 언어!",
   "wow": "우와!"

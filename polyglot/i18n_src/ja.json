@@ -82,8 +82,8 @@
   "vsLess": "{lang}の 約{x}分の1",
   "vsSame": "{lang}と 同じくらい",
   "yours": "きみの ことばだ！",
-  "factRankH": "ランキング",
-  "factRank": "{n}言語の 中で {r}位！",
+  "factRankH": "世界ランキング",
+  "factRank": "話す人の 多さで 世界{r}位！",
   "relatives": "なかま: {list}",
   "noRelatives": "近い なかまが いない、めずらしい 言語！",
   "wow": "へぇ～！"

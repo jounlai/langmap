@@ -76,8 +76,8 @@
   "vsLess": "khoảng 1/{x} của {lang}",
   "vsSame": "khoảng bằng {lang}",
   "yours": "Đó là ngôn ngữ của em!",
-  "factRankH": "Xếp hạng",
-  "factRank": "Hạng {r} trong {n} ngôn ngữ ở đây!",
+  "factRankH": "Xếp hạng thế giới",
+  "factRank": "Hạng {r} thế giới về số người nói!",
   "relatives": "Họ hàng: {list}",
   "noRelatives": "Không có họ hàng gần — độc nhất vô nhị!",
   "wow": "Ồ!"

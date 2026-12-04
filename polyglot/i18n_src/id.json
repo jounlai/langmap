@@ -76,8 +76,8 @@
   "vsLess": "sekitar 1/{x} dari {lang}",
   "vsSame": "kira-kira sama dengan {lang}",
   "yours": "Itu bahasamu sendiri!",
-  "factRankH": "Peringkat",
-  "factRank": "Nomor {r} dari {n} bahasa di sini!",
+  "factRankH": "Peringkat dunia",
+  "factRank": "Nomor {r} di dunia menurut jumlah penutur!",
   "relatives": "Kerabat: {list}",
   "noRelatives": "Tak punya kerabat dekat — satu-satunya!",
   "wow": "Wah!"

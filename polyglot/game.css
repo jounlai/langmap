@@ -563,10 +563,23 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 
 /* ---- 2026-12-05 Noto Sans per script (game.js tags each word with data-s=<script>;
    Chinese gets SC/TC, Tibetan its own face — kept out of the body chain) */
-[data-s="Han"] { font-family: "Noto Sans", "Noto Sans SC", "Noto Sans TC", var(--font); }
-[data-s="Tibetan"] { font-family: "Noto Serif Tibetan", "Kailasa", "Microsoft Himalaya", var(--font); }
-[data-s="Japanese"] { font-family: "Noto Sans", "Noto Sans JP", var(--font); }
-[data-s="Hangul"] { font-family: "Noto Sans", "Noto Sans KR", var(--font); }
+/* !important: word boxes (.w, .tw, .ow …) set their own font-family */
+[data-s="Han"] { font-family: "Noto Sans", "Noto Sans SC", "Noto Sans TC", var(--font) !important; }
+/* Noto Serif Tibetan: ascent 1.47em / descent 1.35em, but the ink sits high
+   (1.08em up, 0.48em down) — "normal" made a 2.8em line box and the word was
+   cut at the top. Fixed line-height, ink nudged down to the box centre. */
+[data-s="Tibetan"] { font-family: "Noto Serif Tibetan", "Kailasa", "Microsoft Himalaya", var(--font) !important; }
+/* only where the word is its own box: fixed line, ink nudged to the centre */
+.w[data-s="Tibetan"], .ow[data-s="Tibetan"], .tw[data-s="Tibetan"] { line-height: 1.25 !important; position: relative; top: .24em; }
+/* a word inside a line of other text (header native name, question word,
+   collection) must not stretch that line with its font's tall metrics
+   (Myanmar, Tibetan …): zero-height inline box, the glyphs sit on the
+   parent's baseline and the box's padding-block gives them room. */
+.native bdi[data-s], .q .word bdi[data-s], .dex button .w bdi[data-s] { line-height: 0 !important; }
+/* other-choice words line up at the card's start edge whatever their direction */
+.oc .ow { text-align: left; } [dir="rtl"] .oc .ow { text-align: right; }
+[data-s="Japanese"] { font-family: "Noto Sans", "Noto Sans JP", var(--font) !important; }
+[data-s="Hangul"] { font-family: "Noto Sans", "Noto Sans KR", var(--font) !important; }
 
 /* ---- 2026-12-05 "other choices" as cards (owner: still too plain) — a
    ribbon heading, then 2×2 coloured cards popping in one after another; each
@@ -593,3 +606,27 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .oc .ox { position: absolute; top: -8px; inset-inline-end: -6px; width: 20px; height: 20px; line-height: 16px; text-align: center; font-size: 13px; font-weight: 900;
     color: #fff; background: #e8494f; border: 2px solid #000; border-radius: 50%; transform: rotate(-12deg); }
 @media (max-height: 700px) { .verdict .raybox { width: 260px; height: 160px; margin: -130px 0 0 -130px; } }
+
+/* ---- 2026-12-05 map back to the whole world (owner: zoomed map hid where it
+   was) + the other choices beside it, using the side strip the 2.7:1 world
+   map leaves free. Word boxes keep their size but get room above/below for
+   tall scripts (Telugu, Myanmar, Tibetan … were clipped): padding-block +
+   equal negative margin, so overflow:hidden clips further out. */
+.geo { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 10px; margin-top: 8px; align-items: start; }
+.geo .mapbox { margin: 0; }
+.geo .zmap { width: 100%; height: auto; aspect-ratio: 240 / 88; object-fit: fill; }
+.geo .mapcap { position: static; display: block; margin-top: 6px; background: #3b3f7a; color: #fff; font-size: 12px; line-height: 18px; padding: 0 6px;
+    white-space: nowrap; overflow: hidden; border: 2px solid #000; }
+.geo .others-h { margin-top: 0; height: 20px; }
+.geo .others-h .oh { line-height: 16px; font-size: 11px; padding: 0 8px; max-width: calc(100% - 4px); white-space: nowrap; overflow: hidden; vertical-align: top; }
+.geo .others, .reveal .geo .others { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 32px; height: auto; gap: 5px; margin-top: 3px; }
+.geo .oc { grid-template-rows: 11px 17px; padding: 0 5px 0 8px; }
+.geo .oc .on { font-size: 10px; line-height: 11px; }
+.geo .oc .ow { font-size: 15px; line-height: 17px; }
+@media (max-height: 700px) {
+    .geo { margin-top: 5px; }
+    .geo .others, .reveal .geo .others { grid-auto-rows: 28px; gap: 3px; margin-top: 2px; }
+    .geo .oc { grid-template-rows: 10px 14px; } .geo .oc .on { line-height: 10px; } .geo .oc .ow { font-size: 14px; line-height: 14px; }
+}
+.q .word, .reveal .bigword .w, .intro .example .w, .ans-h .native, .tile .tw, .oc .ow, .dex .w, .dw .w, .intro .lang .native, .reveal .native, .modal .native {
+    padding-block: .35em; margin-block: -.35em; }

@@ -77,7 +77,16 @@
   "toMap": "Retour à LangMap",
   "words": "Mots",
   "close": "Fermer",
-  "owlIntro": "{name} : une langue de la région « {region} »."
+  "owlIntro": "{name} : une langue de la région « {region} ».",
+  "vsMore": "environ {x} fois plus que « {lang} » !",
+  "vsLess": "environ 1/{x} de « {lang} »",
+  "vsSame": "à peu près autant que « {lang} »",
+  "yours": "C'est ta propre langue !",
+  "factRankH": "Classement",
+  "factRank": "N° {r} sur {n} langues ici !",
+  "relatives": "Langues cousines : {list}",
+  "noRelatives": "Pas de proche parente — une langue unique !",
+  "wow": "Waouh !"
  },
  "regions": {
   "east": "Asie de l'Est",

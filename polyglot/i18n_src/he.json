@@ -71,7 +71,16 @@
     "toMap": "חזרה ל־LangMap",
     "words": "מילים",
     "close": "סגירה",
-    "owlIntro": "{name} — מדברים בה באזור {region}."
+    "owlIntro": "{name} — מדברים בה באזור {region}.",
+    "vsMore": "בערך פי {x} מ{lang}!",
+    "vsLess": "בערך 1/{x} מ{lang}",
+    "vsSame": "בערך כמו {lang}",
+    "yours": "זאת השפה שלכם!",
+    "factRankH": "דירוג",
+    "factRank": "מקום {r} מתוך {n} שפות כאן!",
+    "relatives": "שפות קרובות: {list}",
+    "noRelatives": "אין לה קרובות — שפה מיוחדת במינה!",
+    "wow": "וואו!"
   },
   "regions": {
     "east": "מזרח אסיה", "se": "דרום־מזרח אסיה והאוקיינוס השקט", "south": "דרום אסיה",

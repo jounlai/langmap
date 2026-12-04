@@ -77,7 +77,16 @@
   "toMap": "LangMap にもどる",
   "words": "ことば",
   "close": "とじる",
-  "owlIntro": "{name}は {region}で 話されているよ。"
+  "owlIntro": "{name}は {region}で 話されているよ。",
+  "vsMore": "{lang}の 約{x}倍！",
+  "vsLess": "{lang}の 約{x}分の1",
+  "vsSame": "{lang}と 同じくらい",
+  "yours": "きみの ことばだ！",
+  "factRankH": "ランキング",
+  "factRank": "{n}言語の 中で {r}位！",
+  "relatives": "なかま: {list}",
+  "noRelatives": "近い なかまが いない、めずらしい 言語！",
+  "wow": "へぇ～！"
  },
  "regions": {
   "east": "東アジア",

@@ -77,7 +77,16 @@
   "toMap": "LangMap으로 돌아가기",
   "words": "단어",
   "close": "닫기",
-  "owlIntro": "{name}: {region}에서 쓰는 말이야."
+  "owlIntro": "{name}: {region}에서 쓰는 말이야.",
+  "vsMore": "{lang}의 약 {x}배!",
+  "vsLess": "{lang}의 약 {x}분의 1",
+  "vsSame": "{lang}만큼이야",
+  "yours": "네가 쓰는 말이야!",
+  "factRankH": "순위",
+  "factRank": "{n}개 언어 중 {r}위!",
+  "relatives": "가까운 언어: {list}",
+  "noRelatives": "가까운 친척이 없는 특별한 언어!",
+  "wow": "우와!"
  },
  "regions": {
   "east": "동아시아",

@@ -71,7 +71,16 @@
     "toMap": "العودة إلى LangMap",
     "words": "الكلمات",
     "close": "إغلاق",
-    "owlIntro": "تُستخدَم {name} في {region}."
+    "owlIntro": "تُستخدَم {name} في {region}.",
+    "vsMore": "حوالي {x} أضعاف {lang}!",
+    "vsLess": "حوالي 1/{x} من {lang}",
+    "vsSame": "تقريبًا مثل {lang}",
+    "yours": "إنها لغتك أنت!",
+    "factRankH": "الترتيب",
+    "factRank": "المركز {r} بين {n} لغة هنا!",
+    "relatives": "لغات قريبة: {list}",
+    "noRelatives": "لا أقارب قريبين — لغة فريدة!",
+    "wow": "واو!"
   },
   "regions": {
     "east": "شرق آسيا", "se": "جنوب شرق آسيا والمحيط الهادئ", "south": "جنوب آسيا",

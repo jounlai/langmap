@@ -71,7 +71,16 @@
   "toMap": "Kembali ke LangMap",
   "words": "Kata",
   "close": "Tutup",
-  "owlIntro": "{name} dipakai di {region}."
+  "owlIntro": "{name} dipakai di {region}.",
+  "vsMore": "sekitar {x} kali {lang}!",
+  "vsLess": "sekitar 1/{x} dari {lang}",
+  "vsSame": "kira-kira sama dengan {lang}",
+  "yours": "Itu bahasamu sendiri!",
+  "factRankH": "Peringkat",
+  "factRank": "Nomor {r} dari {n} bahasa di sini!",
+  "relatives": "Kerabat: {list}",
+  "noRelatives": "Tak punya kerabat dekat — satu-satunya!",
+  "wow": "Wah!"
  },
  "regions": {
   "east": "Asia Timur",

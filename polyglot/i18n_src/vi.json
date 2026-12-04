@@ -71,7 +71,16 @@
   "toMap": "Về LangMap",
   "words": "Từ ngữ",
   "close": "Đóng",
-  "owlIntro": "{name} được nói ở {region}."
+  "owlIntro": "{name} được nói ở {region}.",
+  "vsMore": "gấp khoảng {x} lần {lang}!",
+  "vsLess": "khoảng 1/{x} của {lang}",
+  "vsSame": "khoảng bằng {lang}",
+  "yours": "Đó là ngôn ngữ của em!",
+  "factRankH": "Xếp hạng",
+  "factRank": "Hạng {r} trong {n} ngôn ngữ ở đây!",
+  "relatives": "Họ hàng: {list}",
+  "noRelatives": "Không có họ hàng gần — độc nhất vô nhị!",
+  "wow": "Ồ!"
  },
  "regions": {
   "east": "Đông Á",

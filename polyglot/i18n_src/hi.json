@@ -71,7 +71,16 @@
     "toMap": "LangMap पर वापस",
     "words": "शब्द",
     "close": "बंद करो",
-    "owlIntro": "{name} {region} में बोली जाती है।"
+    "owlIntro": "{name} {region} में बोली जाती है।",
+    "vsMore": "{lang} से लगभग {x} गुना!",
+    "vsLess": "{lang} का लगभग 1/{x}",
+    "vsSame": "लगभग {lang} जितने",
+    "yours": "यह तो तुम्हारी अपनी भाषा है!",
+    "factRankH": "रैंक",
+    "factRank": "यहाँ की {n} भाषाओं में नंबर {r}!",
+    "relatives": "रिश्तेदार: {list}",
+    "noRelatives": "कोई करीबी रिश्तेदार नहीं — एकदम अनोखी!",
+    "wow": "वाह!"
   },
   "regions": {
     "east": "पूर्वी एशिया", "se": "दक्षिण-पूर्व एशिया और प्रशांत", "south": "दक्षिण एशिया",

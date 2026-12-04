@@ -10,7 +10,13 @@
     "go": "Let's go!",
     "which": "Which language is it?",
     "listen": "Listen",
-    "right": ["Correct!", "Great!", "Nice!", "Spot on!", "Genius!"],
+    "right": [
+      "Correct!",
+      "Great!",
+      "Nice!",
+      "Spot on!",
+      "Genius!"
+    ],
     "wrong": "Not quite…",
     "youChose": "You chose: {x}",
     "answerIs": "The answer",
@@ -71,59 +77,207 @@
     "toMap": "Back to LangMap",
     "words": "Words",
     "close": "Close",
-    "owlIntro": "{name} is spoken in {region}."
+    "owlIntro": "{name} is spoken in {region}.",
+    "vsMore": "about {x}× as many as {lang}!",
+    "vsLess": "about 1/{x} of {lang}",
+    "vsSame": "about as many as {lang}",
+    "yours": "That's your own language!",
+    "factRankH": "Rank",
+    "factRank": "No. {r} of {n} languages here!",
+    "relatives": "Relatives: {list}",
+    "noRelatives": "No close relatives — one of a kind!",
+    "wow": "Wow!"
   },
   "regions": {
-    "east": "East Asia", "se": "Southeast Asia & the Pacific", "south": "South Asia",
-    "mideast": "Middle East & Central Asia", "europe": "Europe", "africa": "Africa", "americas": "The Americas"
+    "east": "East Asia",
+    "se": "Southeast Asia & the Pacific",
+    "south": "South Asia",
+    "mideast": "Middle East & Central Asia",
+    "europe": "Europe",
+    "africa": "Africa",
+    "americas": "The Americas"
   },
   "fam": {
-    "Indo-European": "Indo-European", "Sino-Tibetan": "Sino-Tibetan", "Afro-Asiatic": "Afro-Asiatic",
-    "Niger-Congo": "Niger-Congo", "Austronesian": "Austronesian", "Austroasiatic": "Austroasiatic",
-    "Kra-Dai": "Kra-Dai", "Turkic": "Turkic", "Dravidian": "Dravidian", "Uralic": "Uralic",
-    "Japonic": "Japonic", "Koreanic": "Koreanic", "Nilo-Saharan": "Nilo-Saharan", "Creole": "Creole",
-    "Mongolic": "Mongolic", "Quechuan": "Quechuan", "Mayan": "Mayan", "Tupian": "Tupian",
-    "Aymaran": "Aymaran", "Kartvelian": "Kartvelian", "Hmong-Mien": "Hmong-Mien",
-    "NE Caucasian": "Northeast Caucasian", "NW Caucasian": "Northwest Caucasian", "Songhai": "Songhay",
+    "Indo-European": "Indo-European",
+    "Sino-Tibetan": "Sino-Tibetan",
+    "Afro-Asiatic": "Afro-Asiatic",
+    "Niger-Congo": "Niger-Congo",
+    "Austronesian": "Austronesian",
+    "Austroasiatic": "Austroasiatic",
+    "Kra-Dai": "Kra-Dai",
+    "Turkic": "Turkic",
+    "Dravidian": "Dravidian",
+    "Uralic": "Uralic",
+    "Japonic": "Japonic",
+    "Koreanic": "Koreanic",
+    "Nilo-Saharan": "Nilo-Saharan",
+    "Creole": "Creole",
+    "Mongolic": "Mongolic",
+    "Quechuan": "Quechuan",
+    "Mayan": "Mayan",
+    "Tupian": "Tupian",
+    "Aymaran": "Aymaran",
+    "Kartvelian": "Kartvelian",
+    "Hmong-Mien": "Hmong-Mien",
+    "NE Caucasian": "Northeast Caucasian",
+    "NW Caucasian": "Northwest Caucasian",
+    "Songhai": "Songhay",
     "Language isolate": "Language isolate"
   },
   "br": {
-    "Germanic": "Germanic", "Romance": "Romance", "Slavic": "Slavic", "Baltic": "Baltic", "Celtic": "Celtic",
-    "Indo-Aryan": "Indo-Aryan", "Iranian": "Iranian", "Hellenic": "Greek", "Armenian": "Armenian",
-    "Albanian": "Albanian", "Semitic": "Semitic", "Cushitic": "Cushitic", "Berber": "Berber", "Chadic": "Chadic",
-    "Omotic": "Omotic", "Bantu": "Bantu", "Mande": "Mande", "Kwa": "Kwa", "Gur": "Gur", "Volta-Niger": "Volta–Niger",
-    "Senegambian": "Senegambian", "Nilotic": "Nilotic", "Sinitic": "Chinese", "Bodish": "Tibetic", "Burm": "Lolo-Burmese",
-    "Karenic": "Karenic", "Tai": "Tai", "Munda": "Munda", "Khmer": "Khmeric", "Vietic": "Vietic", "Palaungic": "Palaungic",
-    "Philippine": "Philippine", "Malayic": "Malayic", "Sulawesi": "Sulawesi", "Oceanic": "Oceanic",
-    "Oghuz": "Oghuz", "Kipchak": "Kipchak"
+    "Germanic": "Germanic",
+    "Romance": "Romance",
+    "Slavic": "Slavic",
+    "Baltic": "Baltic",
+    "Celtic": "Celtic",
+    "Indo-Aryan": "Indo-Aryan",
+    "Iranian": "Iranian",
+    "Hellenic": "Greek",
+    "Armenian": "Armenian",
+    "Albanian": "Albanian",
+    "Semitic": "Semitic",
+    "Cushitic": "Cushitic",
+    "Berber": "Berber",
+    "Chadic": "Chadic",
+    "Omotic": "Omotic",
+    "Bantu": "Bantu",
+    "Mande": "Mande",
+    "Kwa": "Kwa",
+    "Gur": "Gur",
+    "Volta-Niger": "Volta–Niger",
+    "Senegambian": "Senegambian",
+    "Nilotic": "Nilotic",
+    "Sinitic": "Chinese",
+    "Bodish": "Tibetic",
+    "Burm": "Lolo-Burmese",
+    "Karenic": "Karenic",
+    "Tai": "Tai",
+    "Munda": "Munda",
+    "Khmer": "Khmeric",
+    "Vietic": "Vietic",
+    "Palaungic": "Palaungic",
+    "Philippine": "Philippine",
+    "Malayic": "Malayic",
+    "Sulawesi": "Sulawesi",
+    "Oceanic": "Oceanic",
+    "Oghuz": "Oghuz",
+    "Kipchak": "Kipchak"
   },
   "script": {
-    "Latin": ["Latin alphabet", "A B C — the alphabet used for English too"],
-    "Cyrillic": ["Cyrillic", "has letters like Я and Ж"],
-    "Greek": ["Greek alphabet", "α β γ — the Greek letters"],
-    "Arabic": ["Arabic script", "written right to left, letters joined together"],
-    "Hebrew": ["Hebrew script", "written right to left, with square-ish letters"],
-    "Devanagari": ["Devanagari", "a line runs along the top of the letters"],
-    "Bengali": ["Bengali script", "a top line with little triangles"],
-    "Gurmukhi": ["Gurmukhi", "a top line and boxy shapes"],
-    "Gujarati": ["Gujarati script", "like Devanagari, but without the top line"],
-    "Odia": ["Odia script", "each letter wears a round hat"],
-    "Tamil": ["Tamil script", "angular shapes with loops"],
-    "Telugu": ["Telugu script", "round letters with a tick on top"],
-    "Kannada": ["Kannada script", "round letters, very like Telugu"],
-    "Malayalam": ["Malayalam script", "many loops joined together"],
-    "Sinhala": ["Sinhala script", "curly, round letters"],
-    "Thai": ["Thai script", "letters with little rings (○)"],
-    "Lao": ["Lao script", "rounded letters, like Thai"],
-    "Tibetan": ["Tibetan script", "a dot (་) between syllables"],
-    "Myanmar": ["Burmese script", "circles next to circles"],
-    "Georgian": ["Georgian script", "ა ბ გ — round, friendly letters"],
-    "Armenian": ["Armenian script", "ա բ գ — lots of arches"],
-    "Hangul": ["Hangul", "square blocks with ○ and ㅏ inside"],
-    "Ethiopic": ["Ethiopic script", "each letter has a little mark added"],
-    "Khmer": ["Khmer script", "small letters hang below the line"],
-    "Japanese": ["kanji + kana", "kanji, hiragana and katakana mixed together"],
-    "Han": ["Chinese characters", "written in Chinese characters only"]
+    "Latin": [
+      "Latin alphabet",
+      "A B C — the alphabet used for English too"
+    ],
+    "Cyrillic": [
+      "Cyrillic",
+      "has letters like Я and Ж"
+    ],
+    "Greek": [
+      "Greek alphabet",
+      "α β γ — the Greek letters"
+    ],
+    "Arabic": [
+      "Arabic script",
+      "written right to left, letters joined together"
+    ],
+    "Hebrew": [
+      "Hebrew script",
+      "written right to left, with square-ish letters"
+    ],
+    "Devanagari": [
+      "Devanagari",
+      "a line runs along the top of the letters"
+    ],
+    "Bengali": [
+      "Bengali script",
+      "a top line with little triangles"
+    ],
+    "Gurmukhi": [
+      "Gurmukhi",
+      "a top line and boxy shapes"
+    ],
+    "Gujarati": [
+      "Gujarati script",
+      "like Devanagari, but without the top line"
+    ],
+    "Odia": [
+      "Odia script",
+      "each letter wears a round hat"
+    ],
+    "Tamil": [
+      "Tamil script",
+      "angular shapes with loops"
+    ],
+    "Telugu": [
+      "Telugu script",
+      "round letters with a tick on top"
+    ],
+    "Kannada": [
+      "Kannada script",
+      "round letters, very like Telugu"
+    ],
+    "Malayalam": [
+      "Malayalam script",
+      "many loops joined together"
+    ],
+    "Sinhala": [
+      "Sinhala script",
+      "curly, round letters"
+    ],
+    "Thai": [
+      "Thai script",
+      "letters with little rings (○)"
+    ],
+    "Lao": [
+      "Lao script",
+      "rounded letters, like Thai"
+    ],
+    "Tibetan": [
+      "Tibetan script",
+      "a dot (་) between syllables"
+    ],
+    "Myanmar": [
+      "Burmese script",
+      "circles next to circles"
+    ],
+    "Georgian": [
+      "Georgian script",
+      "ა ბ გ — round, friendly letters"
+    ],
+    "Armenian": [
+      "Armenian script",
+      "ա բ գ — lots of arches"
+    ],
+    "Hangul": [
+      "Hangul",
+      "square blocks with ○ and ㅏ inside"
+    ],
+    "Ethiopic": [
+      "Ethiopic script",
+      "each letter has a little mark added"
+    ],
+    "Khmer": [
+      "Khmer script",
+      "small letters hang below the line"
+    ],
+    "Japanese": [
+      "kanji + kana",
+      "kanji, hiragana and katakana mixed together"
+    ],
+    "Han": [
+      "Chinese characters",
+      "written in Chinese characters only"
+    ]
   },
-  "ranks": ["Word Egg", "Junior Explorer", "Word Hunter", "Word Traveller", "Word Expert", "Polyglot", "Word Sage", "Monarch of Babel", "Legendary Polyglot"]
+  "ranks": [
+    "Word Egg",
+    "Junior Explorer",
+    "Word Hunter",
+    "Word Traveller",
+    "Word Expert",
+    "Polyglot",
+    "Word Sage",
+    "Monarch of Babel",
+    "Legendary Polyglot"
+  ]
 }

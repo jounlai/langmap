@@ -71,7 +71,16 @@
   "toMap": "返回 LangMap",
   "words": "词语",
   "close": "关闭",
-  "owlIntro": "{name}是在{region}说的语言哦。"
+  "owlIntro": "{name}是在{region}说的语言哦。",
+  "vsMore": "约是{lang}的{x}倍！",
+  "vsLess": "约是{lang}的{x}分之一",
+  "vsSame": "和{lang}差不多",
+  "yours": "这是你自己的语言！",
+  "factRankH": "排名",
+  "factRank": "在{n}种语言中排第{r}！",
+  "relatives": "亲戚语言：{list}",
+  "noRelatives": "没有近亲，独一无二！",
+  "wow": "哇！"
  },
  "regions": {
   "east": "东亚",

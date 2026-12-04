@@ -71,7 +71,16 @@
     "toMap": "Rudi LangMap",
     "words": "Maneno",
     "close": "Funga",
-    "owlIntro": "{name} inazungumzwa katika {region}."
+    "owlIntro": "{name} inazungumzwa katika {region}.",
+    "vsMore": "karibu mara {x} ya {lang}!",
+    "vsLess": "karibu 1/{x} ya {lang}",
+    "vsSame": "karibu sawa na {lang}",
+    "yours": "Hiyo ni lugha yako mwenyewe!",
+    "factRankH": "Nafasi",
+    "factRank": "Nafasi ya {r} kati ya lugha {n} hapa!",
+    "relatives": "Ndugu: {list}",
+    "noRelatives": "Haina ndugu wa karibu — ni ya kipekee!",
+    "wow": "Kumbe!"
   },
   "regions": {
     "east": "Asia Mashariki", "se": "Asia Kusini-Mashariki na Pasifiki", "south": "Asia Kusini",

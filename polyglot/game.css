@@ -466,3 +466,85 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .reveal.ok .px { --line: #2a2238; }   /* gold frame on the card only, not on its buttons */
 .verdict .pts { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 .verdict.ok small { right: auto; inset-inline-end: 18px; }
+
+/* ---------- 2026-12-05 round 3 ----------
+   pixel lettering, finite rays kept out of the card, fact tiles, zoomed map,
+   speaker button at the start of every word row */
+canvas.pxt { display: inline-block; vertical-align: middle; image-rendering: pixelated; image-rendering: crisp-edges; max-width: 100%; height: auto; }
+[data-pix] { -webkit-text-stroke: 0 !important; text-shadow: none !important; }
+.title .logo { line-height: 1; }
+#banner canvas, #combo canvas { display: inline-block; }
+#combo { text-shadow: none; -webkit-text-stroke: 0; }
+#banner { text-shadow: none; -webkit-text-stroke: 0; }
+
+/* rays: spin a couple of seconds, then fade; never below the band (the card is there) */
+.verdict .rays { animation: rays 2.8s ease-out both; clip-path: inset(0 0 calc(50% - 30px) 0); }
+@keyframes rays { 0% { opacity: 0; scale: .2; rotate: 0deg; } 15% { opacity: 1; scale: 1; } 70% { opacity: 1; } 100% { opacity: 0; scale: 1.15; rotate: 200deg; } }
+.verdict .spark { animation-iteration-count: 2; }
+.verdict.ok .vrow { animation: vpop .6s cubic-bezier(.2, 1.7, .4, 1) both, vbob 1.4s ease-in-out .7s 2; }
+.verdict .vh canvas { max-height: 40px; width: auto; }
+.verdict.ok small { display: flex; flex-direction: column; align-items: flex-end; gap: 0; }
+.verdict small canvas { height: 22px; width: auto; }
+.verdict small .cmb canvas { height: 18px; }
+
+/* answer header: caption + pixel name + NEW + native name on one line */
+.ans-h { display: flex; align-items: center; gap: 8px; height: 36px; white-space: nowrap; overflow: hidden; }
+.ans-h .cap { font-size: 11px; color: var(--muted); flex: none; writing-mode: horizontal-tb; }
+.ans-h .nm { font-size: 26px; flex: none; max-width: 60%; }
+.ans-h .nm canvas { height: 30px; width: auto; max-width: 100%; }
+.reveal.ok .ans-h .nm { background: linear-gradient(transparent 55%, #ffe27a 55%); padding: 0 3px; }
+.ans-h .new { flex: none; background: var(--pink); color: #fff; font-size: 12px; padding: 1px 6px; animation: newbadge 1s steps(2) 3; }
+@keyframes newbadge { 50% { transform: scale(1.2) rotate(-6deg); } }
+.ans-h .native { min-width: 0; overflow: hidden; color: var(--muted); font: 14px var(--font); }
+
+/* the word row: [speaker][word][meaning] — the button is always first */
+.q .wline, .intro .wline, .reveal .wline, .wline, .reveal .bigword { grid-template-columns: 44px minmax(0, max-content) auto; justify-content: start; column-gap: 10px; }
+.wline > .speak { justify-self: start; margin: 0; }
+.reveal .bigword { height: 46px; margin-top: 2px; }
+.reveal .bigword .gloss, .intro .wline .gloss { justify-self: start; }
+.reveal .ipa, .intro .ipa { padding-inline-start: 54px; }
+/* question: meaning, then [speaker][word], IPA under the word */
+.q { text-align: start; }
+.q .meaning { justify-content: flex-start; }
+.q .wline.qw { display: grid; grid-template-columns: 44px minmax(0, 1fr); height: 60px; }
+.q .wline.qw .word { text-align: start; margin: 0; }
+.q .ipa { justify-content: flex-start; padding-inline-start: 54px; }
+.q .ask { text-align: center; }
+
+/* fact tiles */
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+.tile-f { position: relative; height: 66px; padding: 5px 8px; overflow: visible; color: var(--ink);
+    box-shadow: 0 -3px 0 0 var(--line), 0 3px 0 0 var(--line), -3px 0 0 0 var(--line), 3px 0 0 0 var(--line), inset 0 -3px 0 0 #0002;
+    margin: 3px; animation: tilein .45s cubic-bezier(.2, 1.6, .4, 1) var(--d, .5s) both; }
+.tile-f.sp { background: #fff1b8; } .tile-f.rk { background: #ffd6e8; } .tile-f.fm { background: #d6f5d0; } .tile-f.sc { background: #d4ecff; }
+.tile-f .th { font-size: 11px; color: #6d6480; white-space: nowrap; overflow: hidden; line-height: 14px; }
+.tile-f .tv { font-size: 20px; font-weight: 800; line-height: 26px; height: 26px; white-space: nowrap; overflow: hidden; }
+.tile-f .tv.sm { font-size: 15px; }
+.tile-f.sp .tv { color: #b8402f; } .tile-f.rk .tv { color: #c0307a; font-size: 22px; }
+.tile-f .tv.done { animation: numpop .4s cubic-bezier(.2, 1.8, .4, 1); }
+.tile-f .ts { font-size: 11px; line-height: 14px; height: 14px; white-space: nowrap; overflow: hidden; color: var(--ink); font-weight: 600; }
+.tile-f .wow { position: absolute; top: -9px; inset-inline-end: -6px; background: #e8494f; color: #fff; font-size: 12px; font-weight: 800; padding: 1px 6px;
+    transform: rotate(10deg); box-shadow: 2px 2px 0 #000; animation: wow .5s cubic-bezier(.2, 2, .4, 1) calc(var(--d, .5s) + 1s) both; z-index: 2; }
+@keyframes tilein { 0% { transform: scale(.3) rotate(-4deg); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes numpop { 50% { transform: scale(1.25); } }
+@keyframes wow { 0% { transform: rotate(10deg) scale(0); } 70% { transform: rotate(10deg) scale(1.5); } 100% { transform: rotate(10deg) scale(1); } }
+
+/* zoomed map */
+.mapbox { position: relative; margin-top: 8px; }
+.zmap { display: block; width: 100%; height: 84px; image-rendering: pixelated; image-rendering: crisp-edges; background: #2f6db5;
+    box-shadow: 0 -3px 0 0 #000, 0 3px 0 0 #000, -3px 0 0 0 #000, 3px 0 0 0 #000; }
+.mapcap { position: absolute; inset-inline-start: 6px; bottom: 4px; background: #000a; color: #fff; font-size: 12px; padding: 1px 6px; font-weight: 700; }
+
+/* collection tiles: speaker mark first */
+.dex .dw .dwl { grid-template-columns: 18px minmax(0, max-content); justify-content: start; }
+
+@media (max-height: 700px) {
+    .tile-f { height: 58px; padding: 3px 7px; } .tile-f .tv { font-size: 17px; line-height: 22px; height: 22px; }
+    .zmap { height: 52px; }
+    .ans-h { height: 32px; } .ans-h .nm canvas { height: 26px; }
+    .reveal .bigword { height: 42px; }
+    .q .wline.qw { height: 52px; }
+}
+.tiles { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.tile-f { min-width: 0; }
+.zmap { object-fit: cover; }

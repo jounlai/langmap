@@ -71,7 +71,16 @@
     "toMap": "Volver a LangMap",
     "words": "Palabras",
     "close": "Cerrar",
-    "owlIntro": "{name} se habla en {region}."
+    "owlIntro": "{name} se habla en {region}.",
+    "vsMore": "¡unas {x} veces más que «{lang}»!",
+    "vsLess": "cerca de 1/{x} de «{lang}»",
+    "vsSame": "más o menos como «{lang}»",
+    "yours": "¡Es tu propio idioma!",
+    "factRankH": "Puesto",
+    "factRank": "¡Puesto {r} de {n} idiomas aquí!",
+    "relatives": "Parientes: {list}",
+    "noRelatives": "¡Sin parientes cercanos: es único!",
+    "wow": "¡Guau!"
   },
   "regions": {
     "east": "Asia oriental", "se": "Sudeste asiático y Pacífico", "south": "Asia del Sur",

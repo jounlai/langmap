@@ -71,7 +71,16 @@
   "toMap": "กลับไป LangMap",
   "words": "คำศัพท์",
   "close": "ปิด",
-  "owlIntro": "{name} พูดกันใน{region}"
+  "owlIntro": "{name} พูดกันใน{region}",
+  "vsMore": "ประมาณ {x} เท่าของ{lang}!",
+  "vsLess": "ประมาณ 1/{x} ของ{lang}",
+  "vsSame": "พอ ๆ กับ{lang}",
+  "yours": "นี่ภาษาของหนูเอง!",
+  "factRankH": "อันดับ",
+  "factRank": "อันดับ {r} จาก {n} ภาษาในนี้!",
+  "relatives": "ภาษาญาติ: {list}",
+  "noRelatives": "ไม่มีญาติใกล้ ๆ — ไม่เหมือนใคร!",
+  "wow": "ว้าว!"
  },
  "regions": {
   "east": "เอเชียตะวันออก",

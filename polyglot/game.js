@@ -422,6 +422,17 @@
         else c.textContent = '';
     }
 
+    // ------------------------------------------------------------------ icons
+    // Drawn as SVG, not emoji: an emoji sits on the text baseline and its size
+    // and offset differ by platform font, so 🔊 / ⭕ / ❌ never lined up.
+    const SPK = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 5.5h3l4-3.5v12l-4-3.5h-3z" fill="currentColor"/><path d="M10.6 5.2q1.6 2.8 0 5.6M12.6 3.4q3 4.6 0 9.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+    const MARK_OK = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="#000" stroke-width="9"/><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="5"/></svg>';
+    const MARK_NG = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 8L24 24M24 8L8 24" stroke="#000" stroke-width="10" stroke-linecap="round"/><path d="M8 8L24 24M24 8L8 24" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/></svg>';
+    // One row shape for every word that can be heard: [left] [word] [speaker].
+    // The speaker button is always the last, fixed-width column, so it sits at
+    // the right end of the row on every screen whatever the word's length.
+    const speakBtn = (attrs) => `<button class="px speak" ${attrs} aria-label="${esc(T('listen'))}">${SPK}</button>`;
+
     // ------------------------------------------------------------------ screens
     const scr = $('#screen');
     // Fixed layout (owner 2026-12-04: parts moved with the length of the words
@@ -518,7 +529,7 @@
             <h2>✨ ${esc(T('newLang'))} <small>${k + 1}/${R.intro.length}</small></h2>
             <div class="lang">${esc(langName(l))}${l.native && l.native !== langName(l) ? ` <span class="native"><bdi>${esc(l.native)}</bdi></span>` : ''}</div>
             <div class="owl"><span id="owlc"></span><div class="say">${esc(T('owlIntro', { name: langName(l), region: regName(l.region) }))}${sh ? '<br>' + esc(scriptName(l.script)) + ': ' + esc(sh) : ''}</div></div>
-            ${ex.map(i => `<div class="example"><span class="gloss"><span class="em">${WORDS[i].em}</span>${esc(wordLabel(WORDS[i]))}</span><bdi class="w">${esc(l.cells[i][0])}</bdi><button class="px speak sm" data-i="${i}" aria-label="${esc(T('listen'))}">🔊</button></div>`).join('')}
+            ${ex.map(i => `<div class="wline example"><span class="gloss"><span class="em">${WORDS[i].em}</span><span class="gl" data-fit="9">${esc(wordLabel(WORDS[i]))}</span></span><bdi class="w" data-fit="14">${esc(l.cells[i][0])}</bdi>${speakBtn(`data-i="${i}"`)}</div>`).join('')}
             <canvas class="minimap" id="mm" width="120" height="44"></canvas>
           </div>
           <div class="dock"><button class="px btn primary" id="ok">${esc(T('gotIt'))}</button></div>`);
@@ -574,8 +585,8 @@
         view(`
           <div class="px q">
             <div class="meaning"><span class="em">${w.em}</span><span class="lab" data-fit="12">${esc(wordLabel(w))}</span></div>
-            <div class="word" data-fit="16"><bdi>${esc(cell[0])}</bdi></div>
-            <div class="ipa"><bdi class="it" data-fit="10">/${esc(cell[1])}/</bdi><button class="px speak sm" id="sp" aria-label="${esc(T('listen'))}">🔊</button></div>
+            <div class="wline center"><span></span><div class="word" data-fit="16"><bdi>${esc(cell[0])}</bdi></div>${speakBtn('id="sp"')}</div>
+            <div class="ipa"><bdi class="it" data-fit="10">/${esc(cell[1])}/</bdi></div>
             <div class="ask" data-fit="11">${esc(T('which'))}</div>
           </div>
           <div class="choices c${opts.length}">${opts.map((l, i) => `<button class="px choice" data-i="${i}"><span data-fit="11">${esc(langName(l))}</span></button>`).join('')}</div>
@@ -648,14 +659,14 @@
         const others = q.opts.filter(l => l !== t && l.cells[q.wi]);
         view(`
           <div class="verdict ${ok ? 'ok' : 'ng'}">
-            <span class="mark">${ok ? '⭕' : '❌'}</span>
-            <span class="vt"><span class="vh" data-fit="14">${ok ? esc(pick(T('right'))) : esc(T('wrong'))}</span><small data-fit="9">${ok ? '&nbsp;' : esc(T('youChose', { x: langName(chosen) }))}</small></span>
+            <div class="vrow"><span class="mark">${ok ? MARK_OK : MARK_NG}</span><span class="vh" data-fit="14">${ok ? esc(pick(T('right'))) : esc(T('wrong'))}</span></div>
+            <small data-fit="9">${ok ? '&nbsp;' : esc(T('youChose', { x: langName(chosen) }))}</small>
           </div>
           <div class="px reveal">
             <div class="cap">${esc(T('answerIs'))}</div>
             <h2><span class="nm" data-fit="12">${esc(langName(t))}</span>${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}</h2>
             <div class="native" data-fit="9"><bdi>${t.native && t.native !== langName(t) ? esc(t.native) : '&nbsp;'}</bdi></div>
-            <div class="bigword"><span class="gloss"><span class="em">${w.em}</span><span class="gl" data-fit="9">${esc(wordLabel(w))}</span></span><bdi class="w" data-fit="14">${esc(cell[0])}</bdi><button class="px speak sm" id="sp2" aria-label="${esc(T('listen'))}">🔊</button></div>
+            <div class="wline bigword"><span class="gloss"><span class="em">${w.em}</span><span class="gl" data-fit="9">${esc(wordLabel(w))}</span></span><bdi class="w" data-fit="14">${esc(cell[0])}</bdi>${speakBtn('id="sp2"')}</div>
             <div class="ipa" data-fit="9"><bdi>/${esc(cell[1])}/</bdi></div>
             <dl class="facts">
               <dt>${esc(T('factRegion'))}</dt><dd data-fit="9">${esc(regName(t.region))}</dd>
@@ -848,7 +859,7 @@
             <dt>${esc(T('factScript'))}</dt><dd>${esc(scriptName(l.script))}</dd>${l.sp ? `<dt>${esc(T('factSpeakers'))}</dt><dd>${esc(speakersText(l.sp))}</dd>` : ''}</dl>
             <canvas class="minimap" id="dm" width="120" height="44"></canvas>
             <p style="margin:8px 0 2px">${esc(T('words'))}</p>
-            <div class="dex">${ids.map(i => `<button class="px" data-i="${i}"><span class="w"><bdi>${esc(l.cells[i][0])}</bdi></span>${WORDS[i].em} ${esc(wordLabel(WORDS[i]))}</button>`).join('')}</div>
+            <div class="dex">${ids.map(i => `<button class="px dw" data-i="${i}" aria-label="${esc(T('listen'))}: ${esc(l.cells[i][0])}"><span class="dwl"><bdi class="w">${esc(l.cells[i][0])}</bdi><span class="spk">${SPK}</span></span><span class="dg">${WORDS[i].em} ${esc(wordLabel(WORDS[i]))}</span></button>`).join('')}</div>
             <button class="px btn primary" id="cl" style="margin-top:8px">${esc(T('close'))}</button></div>`;
         document.body.appendChild(m);
         drawMini(m.querySelector('#dm'), [l], l);

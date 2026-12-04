@@ -4,13 +4,18 @@
     --line: #2a2238; --gold: #ffcf3f; --red: #e8494f; --green: #3fbf5f; --blue: #3f7fe8; --sky: #8fd3ff;
     --pink: #ff7eb6; --white: #fffaf0;
     --px: 4px;
-    --font: "DotGothic16", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", system-ui, sans-serif;
-    --wordfont: "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Sans SC", "Noto Sans Thai", "Noto Sans Devanagari",
-        "Noto Sans Arabic", "Noto Sans Ethiopic", "Noto Sans Myanmar", "Noto Sans Khmer", "Noto Sans Georgian",
-        "Noto Sans Armenian", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Kannada",
-        "Noto Sans Malayalam", "Noto Sans Gujarati", "Noto Sans Gurmukhi", "Noto Sans Oriya", "Noto Sans Sinhala",
-        "Noto Sans Lao", "Noto Sans Hebrew", system-ui, sans-serif;
-    --ipafont: "Doulos SIL", "Charis SIL", "Gentium Plus", "Noto Sans", system-ui, sans-serif;
+    /* One sans-serif family for everything (owner 2026-12-05: the pixel font,
+       the serif IPA font and the word font did not match). The system UI face
+       first (SF / Segoe / Roboto cover IPA), then CJK by page language, then
+       Noto for the other scripts. */
+    --cjk: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Meiryo";
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, var(--cjk),
+        "Noto Sans Thai", "Noto Sans Devanagari", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans Ethiopic",
+        "Noto Sans Myanmar", "Noto Sans Khmer", "Noto Sans Georgian", "Noto Sans Armenian", "Noto Sans Bengali",
+        "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gujarati",
+        "Noto Sans Gurmukhi", "Noto Sans Oriya", "Noto Sans Sinhala", "Noto Sans Lao", "Noto Sans Tibetan", sans-serif;
+    --wordfont: var(--font);
+    --ipafont: var(--font);
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; height: 100%; }
@@ -303,4 +308,81 @@ select { font: inherit; font-size: 16px; }   /* 16px+: iOS does not zoom in on f
     .reveal .facts { grid-auto-rows: 19px; font-size: 13px; }
     .reveal .minimap { height: 56px; margin-top: 4px; }
     .dock { padding-top: 4px; }
+}
+
+/* ---------- 2026-12-05 type + icons ----------
+   Owner: one sans-serif face; the speaker button in the same place on every
+   screen; outlines drawn as a stroke, not as text shifted four ways (blurry);
+   the ⭕ before "Genius!" sat low. */
+html:lang(ko) { --cjk: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic"; }
+html:lang(zh) { --cjk: "PingFang SC", "Noto Sans SC", "Microsoft YaHei"; }
+html:lang(zh-HK) { --cjk: "PingFang HK", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei"; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* outlined text: a stroke painted under the fill (crisp at any size) */
+.title .logo, #banner, #combo, .verdict .vh {
+    text-shadow: none; -webkit-text-stroke: 0; paint-order: stroke fill; font-weight: 800;
+}
+.title .logo { -webkit-text-stroke: 6px #1b1230; letter-spacing: 1px; }
+#banner { -webkit-text-stroke: 6px #000; }
+#combo { -webkit-text-stroke: 5px #000; }
+.verdict .vh { -webkit-text-stroke: 5px #000; paint-order: stroke fill; }
+.verdict small { -webkit-text-stroke: 0; font-weight: 600; }
+.reveal h2, .intro h2, .pz-head, .subhead, .rank { font-weight: 700; }
+
+/* verdict: the mark sits on the headline's own row (it used to be centred on
+   headline + second line, so next to "Genius!" — whose second line is empty —
+   it hung low); the "you chose" line goes under that row */
+.verdict { flex-direction: column; align-items: center; justify-content: center; gap: 0; }
+.verdict .vrow { display: flex; align-items: center; justify-content: center; gap: 10px; max-width: 100%; min-width: 0; }
+.verdict .vh { line-height: 1.2; white-space: nowrap; overflow: hidden; min-width: 0; max-width: calc(100vw - 90px); padding: 0 3px; }
+.verdict small { max-width: 100%; line-height: 1.3; }
+.verdict .mark { display: flex; flex: none; width: 36px; height: 36px; font-size: 0; line-height: 0; }
+.verdict .mark svg { width: 100%; height: 100%; display: block; }
+.verdict.ok .mark { color: var(--gold); } .verdict.ng .mark { color: #ff6b6b; }
+@media (max-height: 700px) { .verdict .mark { width: 30px; height: 30px; } }
+
+/* every speaker button: same size, same frame, icon centred */
+.speak, .speak.sm, .speak.big { display: inline-flex; align-items: center; justify-content: center; flex: none;
+    width: 44px; height: 40px; min-width: 0; min-height: 0; padding: 0; margin: var(--px); font-size: 0; line-height: 0; }
+.speak .ico { width: 22px; height: 22px; display: block; color: var(--ink); }
+/* the row: [left] [word] [speaker], speaker always the last 52px column */
+/* (.intro .example / .reveal .bigword carried older flex rules of higher specificity) */
+.q .wline, .intro .wline, .reveal .wline, .wline { display: grid; grid-template-columns: auto minmax(0, 1fr) 52px; align-items: center; column-gap: 8px; }
+.wline > .speak { justify-self: end; }
+.q .wline.center, .wline.center { grid-template-columns: 52px minmax(0, 1fr) 52px; column-gap: 4px; }
+.wline.center .word { text-align: center; min-width: 0; }
+.wline .gloss { max-width: 40vw; min-width: 0; }
+.wline .gl { white-space: nowrap; overflow: hidden; min-width: 0; }
+.wline .w { white-space: nowrap; overflow: hidden; min-width: 0; }
+.intro .wline.example { height: 48px; margin-top: 4px; font-size: 16px; }
+.intro .example .w { font-size: 26px; }
+.reveal .bigword { grid-template-columns: auto minmax(0, 1fr) 52px; }
+.q .ipa { justify-content: center; }
+.q .ipa .it { max-width: 100%; }
+
+/* collection tiles: word + speaker mark on one line, label below */
+.dex .dw { display: flex; flex-direction: column; align-items: stretch; gap: 2px; }
+.dex .dw .dwl { display: grid; grid-template-columns: minmax(0, 1fr) 18px; align-items: center; column-gap: 4px; }
+.dex .dw .w { font-size: 17px; white-space: nowrap; overflow: hidden; text-align: start; }
+.dex .dw .spk { width: 18px; height: 18px; color: #3f7fe8; } .dex .dw .spk .ico { width: 100%; height: 100%; display: block; }
+.dex .dw .dg { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 12px; color: var(--muted); text-align: start; }
+/* the speaker sits the same distance from the card's edge everywhere */
+.q, .reveal, .intro { padding-left: 12px; padding-right: 12px; }
+@media (max-height: 700px) { .q, .reveal { padding-left: 12px; padding-right: 12px; } }
+/* the scene's frame is as wide as the scene, so the combo / banner / map hint
+   laid over it stay inside the picture */
+#stageWrap { width: min(calc(100% - 8px), calc(26vh * 160 / 72)); width: min(calc(100% - 8px), calc(26dvh * 160 / 72)); margin: 4px auto 6px; }
+#stageWrap #scene { width: 100%; }
+@media (max-height: 700px) {
+    #stageWrap { width: min(calc(100% - 8px), calc(16vh * 160 / 72)); width: min(calc(100% - 8px), calc(16dvh * 160 / 72)); }
+}
+/* verdict = headline row (36) + "you chose" line (20): the box holds both, so
+   the second line is never squeezed (and auto-fit never shrinks it to 9px) */
+.verdict { height: 66px; padding: 4px 8px; }
+.verdict .vrow, .verdict small { flex: none; }
+.verdict small { height: 20px; font-size: 14px; line-height: 20px; }
+@media (max-height: 700px) {
+    .verdict { height: 56px; padding: 2px 8px; }
+    .verdict small { height: 18px; font-size: 13px; line-height: 18px; }
 }

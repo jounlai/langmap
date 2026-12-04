@@ -8,12 +8,17 @@
        the serif IPA font and the word font did not match). The system UI face
        first (SF / Segoe / Roboto cover IPA), then CJK by page language, then
        Noto for the other scripts. */
-    --cjk: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Meiryo";
-    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, var(--cjk),
+    /* 2026-12-05 owner: "各国の文字を語順マップのようにNoto Sansに" — Noto Sans
+       (web font, polyglot.html) first for every script, CJK face by UI
+       language, system faces only as a fallback. Tibetan is NOT in this
+       chain (iOS Kailasa line-height trap) — see .tib below. */
+    --cjk: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo";
+    --font: "Noto Sans", var(--cjk),
         "Noto Sans Thai", "Noto Sans Devanagari", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans Ethiopic",
         "Noto Sans Myanmar", "Noto Sans Khmer", "Noto Sans Georgian", "Noto Sans Armenian", "Noto Sans Bengali",
         "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gujarati",
-        "Noto Sans Gurmukhi", "Noto Sans Oriya", "Noto Sans Sinhala", "Noto Sans Lao", "Noto Sans Tibetan", sans-serif;
+        "Noto Sans Gurmukhi", "Noto Sans Oriya", "Noto Sans Sinhala", "Noto Sans Lao",
+        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --wordfont: var(--font);
     --ipafont: var(--font);
 }
@@ -314,9 +319,9 @@ select { font: inherit; font-size: 16px; }   /* 16px+: iOS does not zoom in on f
    Owner: one sans-serif face; the speaker button in the same place on every
    screen; outlines drawn as a stroke, not as text shifted four ways (blurry);
    the ⭕ before "Genius!" sat low. */
-html:lang(ko) { --cjk: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic"; }
-html:lang(zh) { --cjk: "PingFang SC", "Noto Sans SC", "Microsoft YaHei"; }
-html:lang(zh-HK) { --cjk: "PingFang HK", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei"; }
+html:lang(ko) { --cjk: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic"; }
+html:lang(zh) { --cjk: "Noto Sans SC", "PingFang SC", "Microsoft YaHei"; }
+html:lang(zh-HK) { --cjk: "Noto Sans TC", "PingFang HK", "PingFang TC", "Microsoft JhengHei"; }
 body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 
 /* outlined text: a stroke painted under the fill (crisp at any size) */
@@ -470,8 +475,6 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 /* ---------- 2026-12-05 round 3 ----------
    pixel lettering, finite rays kept out of the card, fact tiles, zoomed map,
    speaker button at the start of every word row */
-canvas.pxt { display: inline-block; vertical-align: middle; image-rendering: pixelated; image-rendering: crisp-edges; max-width: 100%; height: auto; }
-[data-pix] { -webkit-text-stroke: 0 !important; text-shadow: none !important; }
 .title .logo { line-height: 1; }
 #banner canvas, #combo canvas { display: inline-block; }
 #combo { text-shadow: none; -webkit-text-stroke: 0; }
@@ -540,7 +543,10 @@ canvas.pxt { display: inline-block; vertical-align: middle; image-rendering: pix
 
 @media (max-height: 700px) {
     .tile-f { height: 58px; padding: 3px 7px; } .tile-f .tv { font-size: 17px; line-height: 22px; height: 22px; }
-    .zmap { height: 52px; }
+    .zmap { height: 44px; }
+    .others-h { height: 20px; margin-top: 2px; } .others-h .oh { line-height: 18px; }
+    .tiles { gap: 4px; margin-top: 4px; } .mapbox { margin-top: 5px; }
+    .others, .reveal .others { grid-auto-rows: 38px; height: 38px; } .oc { grid-template-rows: 13px 20px; } .oc .ow { line-height: 20px; font-size: 16px; }
     .ans-h { height: 32px; } .ans-h .nm canvas { height: 26px; }
     .reveal .bigword { height: 42px; }
     .q .wline.qw { height: 52px; }
@@ -548,3 +554,35 @@ canvas.pxt { display: inline-block; vertical-align: middle; image-rendering: pix
 .tiles { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .tile-f { min-width: 0; }
 .zmap { object-fit: cover; }
+
+/* ---- 2026-12-05 Noto Sans per script (game.js tags each word with data-s=<script>;
+   Chinese gets SC/TC, Tibetan its own face — kept out of the body chain) */
+[data-s="Han"] { font-family: "Noto Sans", "Noto Sans SC", "Noto Sans TC", var(--font); }
+[data-s="Tibetan"] { font-family: "Noto Serif Tibetan", "Kailasa", "Microsoft Himalaya", var(--font); }
+[data-s="Japanese"] { font-family: "Noto Sans", "Noto Sans JP", var(--font); }
+[data-s="Hangul"] { font-family: "Noto Sans", "Noto Sans KR", var(--font); }
+
+/* ---- 2026-12-05 "other choices" as cards (owner: still too plain) — a
+   ribbon heading, then 2×2 coloured cards popping in one after another; each
+   card's pin colour matches its dot on the map; tap a card to hear it; the
+   one the player picked carries a red ✕ stamp. */
+.others-h { height: 22px; margin-top: 4px; overflow: visible; }
+.others-h .oh { display: inline-block; background: #3b3f7a; color: #fff; font-size: 12px; font-weight: 800; line-height: 20px; padding: 0 10px;
+    border: 2px solid #000; box-shadow: 2px 2px 0 #000; transform: rotate(-2deg); animation: ohIn .35s 1.25s both cubic-bezier(.2, 1.6, .4, 1); }
+@keyframes ohIn { from { transform: translateX(-30px) rotate(-8deg); opacity: 0; } }
+.others, .reveal .others { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); grid-auto-rows: 42px; height: 42px; gap: 0 6px; margin-top: 4px; }
+.oc { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 16px; grid-template-rows: 14px 22px; column-gap: 3px; align-items: center;
+    min-width: 0; padding: 1px 5px 1px 7px; text-align: start; font: inherit; color: var(--ink); cursor: pointer;
+    background: #fffdf4; border: 2px solid #000; border-inline-start: 6px solid var(--c); box-shadow: 2px 2px 0 #000;
+    animation: ocIn .4s var(--d) both cubic-bezier(.2, 1.7, .4, 1); }
+@keyframes ocIn { from { transform: scale(.3) rotate(-6deg); opacity: 0; } }
+.oc:active, .oc.tap { animation: ocTap .3s; }
+@keyframes ocTap { 40% { transform: scale(1.07); } }
+.oc .pin { position: absolute; top: -6px; inset-inline-start: -9px; width: 12px; height: 12px; background: var(--c); border: 2px solid #000; }
+.oc .on { grid-column: 1; grid-row: 1; font-size: 11px; line-height: 14px; color: #6d6480; white-space: nowrap; overflow: hidden; }
+.oc .ow { grid-column: 1; grid-row: 2; font-size: 17px; font-weight: 700; line-height: 22px; white-space: nowrap; overflow: hidden; }
+.oc .os { grid-column: 2; grid-row: 1 / 3; width: 16px; height: 16px; color: #3b3f7a; opacity: .75; }
+.oc .os svg { width: 16px; height: 16px; display: block; }
+.oc.picked { background: #ffe3e3; }
+.oc .ox { position: absolute; top: -8px; inset-inline-end: -6px; width: 20px; height: 20px; line-height: 16px; text-align: center; font-size: 13px; font-weight: 900;
+    color: #fff; background: #e8494f; border: 2px solid #000; border-radius: 50%; transform: rotate(-12deg); }

@@ -386,9 +386,7 @@
 
     function flash(cls) { const w = $('#stageWrap'); w.classList.remove(cls); void w.offsetWidth; w.classList.add(cls); }
     function banner(text, cls) {
-        const b = $('#banner'); b.className = ''; b.textContent = '';
-        b.append(pixText(text, { size: 30, color: cls === 'bad' ? '#ffb0b0' : cls === 'good' ? '#fff3a0' : '#ffffff', color2: cls === 'bad' ? '#ff7a7a' : cls === 'good' ? '#ffc21a' : '#dfe6ff', stroke: '#000000', sw: 2, shadow: 1 }));
-        void b.offsetWidth; b.className = 'go ' + (cls || '');
+        const b = $('#banner'); b.className = ''; b.textContent = text; void b.offsetWidth; b.className = 'go ' + (cls || '');
     }
     function confetti() {
         const c = document.createElement('canvas'); c.className = 'confetti'; c.width = 160; c.height = 240; document.body.appendChild(c);
@@ -420,62 +418,8 @@
     function addScore(n) { R.score += n; const s = $('#score'); s.textContent = R.score.toLocaleString(); s.classList.remove('bump'); void s.offsetWidth; s.classList.add('bump'); }
     function setCombo() {
         const c = $('#combo');
-        if (R.combo >= 2) { const col = R.combo >= 10 ? '#ff7eb6' : R.combo >= 5 ? '#8fd3ff' : '#ffcf3f'; c.textContent = ''; c.append(pixText(R.combo + ' ' + T('combo'), { size: 20, color: '#ffffff', color2: col, stroke: '#000000', sw: 1, shadow: 1 })); c.classList.remove('pop'); void c.offsetWidth; c.classList.add('pop'); }
+        if (R.combo >= 2) { c.textContent = R.combo + ' ' + T('combo'); c.classList.remove('pop'); void c.offsetWidth; c.classList.add('pop'); c.style.color = R.combo >= 10 ? '#ff7eb6' : R.combo >= 5 ? '#8fd3ff' : '#ffcf3f'; }
         else c.textContent = '';
-    }
-
-    // ------------------------------------------------------------------ pixel text
-    /* Display text as real pixel lettering in any script (owner 2026-12-05:
-     * keep the sans-serif face but give it the dot look). The text is drawn
-     * with the system sans-serif at half size on a canvas, its edges snapped
-     * to on/off pixels, an outline grown pixel by pixel around it, and the
-     * canvas shown at 2× with nearest-neighbour scaling. */
-    const PIX_FONT = (UI === 'ko' ? '"Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ' : UI === 'zh' ? '"PingFang SC", "Noto Sans SC", "Microsoft YaHei", ' : UI === 'yue' ? '"PingFang HK", "Noto Sans TC", "Microsoft JhengHei", ' : '') +
-        '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif';
-    const hex = c => { const n = parseInt(c.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
-    function pixText(text, o) {
-        const scale = o.scale || 2, base = Math.max(10, Math.round((o.size || 24) / scale)), sw = o.sw ?? 1, sh = o.shadow || 0;
-        const c = document.createElement('canvas'), g = c.getContext('2d');
-        const font = `${o.weight || 800} ${base}px ${PIX_FONT}`;
-        g.font = font;
-        const m = g.measureText(text);
-        const asc = Math.ceil(m.actualBoundingBoxAscent || base * .9), desc = Math.ceil(m.actualBoundingBoxDescent || base * .25);
-        const pad = sw + 1, W = Math.ceil(m.width) + pad * 2 + 2, H = asc + desc + pad * 2 + sh;
-        c.width = W; c.height = H;
-        g.font = font; g.textBaseline = 'alphabetic'; g.direction = o.dir || (RTL ? 'rtl' : 'ltr'); g.textAlign = 'left';
-        g.fillStyle = '#000'; g.fillText(text, pad + 1, pad + asc);
-        const img = g.getImageData(0, 0, W, H), d = img.data, on = new Uint8Array(W * H);
-        for (let i = 0; i < W * H; i++) on[i] = d[i * 4 + 3] >= 110 ? 1 : 0;
-        const f1 = hex(o.color || '#ffffff'), f2 = hex(o.color2 || o.color || '#ffffff'), st = o.stroke ? hex(o.stroke) : null;
-        let top = H, bot = 0;
-        for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (on[y * W + x]) { if (y < top) top = y; if (y > bot) bot = y; }
-        const near = (x, y) => { for (let dy = -sw; dy <= sw; dy++) for (let dx = -sw; dx <= sw; dx++) { if (Math.abs(dx) + Math.abs(dy) > sw + (sw > 1 ? 1 : 0)) continue; const X = x + dx, Y = y + dy; if (X >= 0 && Y >= 0 && X < W && Y < H && on[Y * W + X]) return true; } return false; };
-        for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-            const i = (y * W + x) * 4;
-            if (on[y * W + x]) { const k = bot > top ? (y - top) / (bot - top) : 0; d[i] = f1[0] + (f2[0] - f1[0]) * k; d[i + 1] = f1[1] + (f2[1] - f1[1]) * k; d[i + 2] = f1[2] + (f2[2] - f1[2]) * k; d[i + 3] = 255; }
-            else if (st && (near(x, y) || (sh && y >= sh && near(x, y - sh)))) { d[i] = st[0]; d[i + 1] = st[1]; d[i + 2] = st[2]; d[i + 3] = 255; }
-            else d[i + 3] = 0;
-        }
-        g.putImageData(img, 0, 0);
-        c.className = 'pxt'; c.style.width = W * scale + 'px'; c.setAttribute('aria-hidden', 'true');
-        return c;
-    }
-    // <el data-pix="color,color2,stroke,sw,shadow"> → its text becomes pixel lettering (screen readers keep the text)
-    function pixify(root) {
-        (root || document).querySelectorAll('[data-pix]').forEach(el => {
-            const text = el.dataset.text || el.textContent.trim();
-            if (!text) return;
-            el.dataset.text = text;
-            const [color, color2, stroke, sw, shadow] = el.dataset.pix.split(',');
-            const size = parseFloat(getComputedStyle(el).fontSize) || 24;
-            el.textContent = '';
-            const sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = text;
-            el.append(pixText(text, { size, color: color || getComputedColorHex(el), color2: color2 || undefined, stroke: stroke || undefined, sw: sw ? +sw : (stroke ? 1 : 0), shadow: shadow ? +shadow : 0, dir: el.dataset.dir }), sr);
-        });
-    }
-    function getComputedColorHex(el) {
-        const m = /(\d+),\s*(\d+),\s*(\d+)/.exec(getComputedStyle(el).color);
-        return m ? '#' + [m[1], m[2], m[3]].map(v => (+v).toString(16).padStart(2, '0')).join('') : '#ffffff';
     }
 
     // ------------------------------------------------------------------ icons
@@ -516,16 +460,17 @@
     }
     const fitAll = () => document.querySelectorAll('[data-fit]').forEach(fit);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
+    if (document.fonts) document.fonts.addEventListener('loadingdone', () => fitAll());   // Noto web fonts arrive after first paint
     addEventListener('resize', fitAll);
     function clearHint() { const h = $('#hintOver'); if (h) h.remove(); }
-    function view(html) { clearHint(); scr.innerHTML = html; scr.scrollTop = 0; window.scrollTo(0, 0); pixify(scr); fitAll(); }
+    function view(html) { clearHint(); scr.innerHTML = html; scr.scrollTop = 0; window.scrollTo(0, 0); fitAll(); }
     function hideHud() { $('#hud').hidden = true; $('#combo').textContent = ''; }
 
     function titleScreen() {
         hideHud(); SC.theme = 'title'; SC.owl = true; SC.mon.on = false; heroAct('idle'); music('title');
         const has = !!S.home;
         view(`
-          <div class="title"><div class="logo" role="heading" aria-level="2" data-pix="#fff27a,#ff9a1f,#1b1230,2,2">${esc(T('title'))}</div><p>${esc(T('tagline'))}</p></div>
+          <div class="title"><div class="logo" role="heading" aria-level="2">${esc(T('title'))}</div><p>${esc(T('tagline'))}</p></div>
           ${has ? `<button class="px btn primary big" id="cont">${esc(T('cont'))}<small>${esc(T('stage'))} ${S.stage} · ${esc(rankName(rankIdx()))}</small></button>` : ''}
           <button class="px btn ${has ? '' : 'primary big'}" id="new">${esc(has ? T('changeHome') : T('start'))}</button>
           ${has ? `<div class="row"><button class="px btn" id="map">🗺 ${esc(T('map'))}</button><button class="px btn" id="dex">📖 ${esc(T('dex'))}</button></div>` : ''}
@@ -596,10 +541,10 @@
         SFX.intro();
         view(`
           <div class="px card intro">
-            <h2>✨ <span data-pix="#ff7eb6,#d8407a">${esc(T('newLang'))}</span> <small>${k + 1}/${R.intro.length}</small></h2>
-            <div class="lang">${esc(langName(l))}${l.native && l.native !== langName(l) ? ` <span class="native"><bdi>${esc(l.native)}</bdi></span>` : ''}</div>
+            <h2>✨ ${esc(T('newLang'))} <small>${k + 1}/${R.intro.length}</small></h2>
+            <div class="lang">${esc(langName(l))}${l.native && l.native !== langName(l) ? ` <span class="native"><bdi data-s="${l.script}">${esc(l.native)}</bdi></span>` : ''}</div>
             <div class="owl"><span id="owlc"></span><div class="say">${esc(T('owlIntro', { name: langName(l), region: regName(l.region) }))}${sh ? '<br>' + esc(scriptName(l.script)) + ': ' + esc(sh) : ''}</div></div>
-            ${ex.map(i => `<div class="wline example">${speakBtn(`data-i="${i}"`)}<bdi class="w" data-fit="14">${fxWord(l.cells[i][0], l.script, 'drop', 250 + 350 * ex.indexOf(i))}</bdi><span class="gloss"><span class="em">${WORDS[i].em}</span><span class="gl" data-fit="9">${esc(wordLabel(WORDS[i]))}</span></span></div>`).join('')}
+            ${ex.map(i => `<div class="wline example">${speakBtn(`data-i="${i}"`)}<bdi class="w" data-s="${l.script}" data-fit="14">${fxWord(l.cells[i][0], l.script, 'drop', 250 + 350 * ex.indexOf(i))}</bdi><span class="gloss"><span class="em">${WORDS[i].em}</span><span class="gl" data-fit="9">${esc(wordLabel(WORDS[i]))}</span></span></div>`).join('')}
             <canvas class="minimap" id="mm" width="120" height="44"></canvas>
           </div>
           <div class="dock"><button class="px btn primary" id="ok">${esc(T('gotIt'))}</button></div>`);
@@ -655,7 +600,7 @@
         view(`
           <div class="px q">
             <div class="meaning"><span class="em">${w.em}</span><span class="lab" data-fit="12">${esc(wordLabel(w))}</span></div>
-            <div class="wline qw">${speakBtn('id="sp"')}<div class="word" data-fit="16"><bdi>${fxWord(cell[0], t.script, 'drop', 150)}</bdi></div></div>
+            <div class="wline qw">${speakBtn('id="sp"')}<div class="word" data-fit="16"><bdi data-s="${t.script}">${fxWord(cell[0], t.script, 'drop', 150)}</bdi></div></div>
             <div class="ipa"><bdi class="it" data-fit="10">/${esc(cell[1])}/</bdi></div>
             <div class="ask" data-fit="11">${esc(T('which'))}</div>
           </div>
@@ -763,17 +708,17 @@
         view(`
           <div class="verdict ${ok ? 'ok' : 'ng'}">
             ${ok ? `<span class="rays" aria-hidden="true"></span>${[...Array(8)].map((_, k) => `<span class="spark" aria-hidden="true" style="--x:${[-46, 44, -38, 40, -20, 24, -50, 50][k]}%;--y:${[-30, -26, 22, 20, -44, -40, 4, -2][k]}px;--d:${120 + k * 90}ms">✦</span>`).join('')}` : ''}
-            <div class="vrow"><span class="mark">${ok ? MARK_OK : MARK_NG}</span><span class="vh" data-pix="${ok ? '#fff27a,#ffb000,#2a1200,2,1' : '#ffd0d0,#ff7a7a,#2a0000,2,1'}">${ok ? esc(pick(T('right'))) : esc(T('wrong'))}</span></div>
-            <small>${ok ? `<b class="pts" data-dir="ltr" data-pix="#fff27a,#ffb000,#2a1200,1,1">+${R.lastPts || 100}</b>${R.combo >= 2 ? `<b class="cmb" data-pix="#e0f7ff,#5ccfff,#08223a,1,1">${R.combo} ${esc(T('combo'))}!</b>` : ''}` : `<span data-fit="9">${esc(T('youChose', { x: langName(chosen) }))}</span>`}</small>
+            <div class="vrow"><span class="mark">${ok ? MARK_OK : MARK_NG}</span><span class="vh">${ok ? esc(pick(T('right'))) : esc(T('wrong'))}</span></div>
+            <small>${ok ? `<b class="pts">+${R.lastPts || 100}</b>${R.combo >= 2 ? `<b class="cmb">${R.combo} ${esc(T('combo'))}!</b>` : ''}` : `<span data-fit="9">${esc(T('youChose', { x: langName(chosen) }))}</span>`}</small>
           </div>
           <div class="px reveal ${ok ? 'ok' : 'ng'}">
             <div class="ans-h">
               <span class="cap">${esc(T('answerIs'))}</span>
-              <span class="nm" data-pix="#2a2238,#4a3a70">${esc(langName(t))}</span>
+              <span class="nm">${esc(langName(t))}</span>
               ${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}
-              <span class="native" data-fit="9"><bdi>${t.native && t.native !== langName(t) ? esc(t.native) : ''}</bdi></span>
+              <span class="native" data-fit="9"><bdi data-s="${t.script}">${t.native && t.native !== langName(t) ? esc(t.native) : ''}</bdi></span>
             </div>
-            <div class="wline bigword">${speakBtn('id="sp2"')}<bdi class="w" data-fit="14">${fxWord(cell[0], t.script, ok ? 'jump' : 'drop', 450)}</bdi><span class="gloss"><span class="em">${w.em}</span><span class="gl" data-fit="9">${esc(wordLabel(w))}</span></span></div>
+            <div class="wline bigword">${speakBtn('id="sp2"')}<bdi class="w" data-s="${t.script}" data-fit="14">${fxWord(cell[0], t.script, ok ? 'jump' : 'drop', 450)}</bdi><span class="gloss"><span class="em">${w.em}</span><span class="gl" data-fit="9">${esc(wordLabel(w))}</span></span></div>
             <div class="ipa" data-fit="9"><bdi>/${esc(cell[1])}/</bdi></div>
             <div class="tiles">
               <div class="tile-f sp" style="--d:.55s"><div class="th">👥 ${esc(T('factSpeakers'))}</div><div class="tv" id="spN" data-fit="11">${esc(speakersText(t.sp))}</div><div class="ts" data-fit="8">${esc(cmp)}</div>${bigRatio ? `<span class="wow">${esc(T('wow'))}</span>` : ''}</div>
@@ -782,14 +727,15 @@
               <div class="tile-f sc" style="--d:1.15s"><div class="th">✏️ ${esc(T('factScript'))}</div><div class="tv sm" data-fit="9">${esc(scriptName(t.script))}</div><div class="ts" data-fit="8">${esc(scriptHint(t.script))}</div></div>
             </div>
             <div class="mapbox"><canvas class="zmap" id="mm" width="128" height="32"></canvas><span class="mapcap">📍 ${esc(regName(t.region))}</span></div>
-            <div class="others-h">${others.length ? esc(T('others')) + ':' : '&nbsp;'}</div>
-            <div class="others">${others.slice(0, 4).map(l => `<span class="${l === chosen ? 'picked' : ''}" data-fit="9">${esc(langName(l))} <bdi>${esc(l.cells[q.wi][0])}</bdi></span>`).join('')}</div>
+            <div class="others-h">${others.length ? `<span class="oh">🔎 ${esc(T('others'))}</span>` : '&nbsp;'}</div>
+            <div class="others" style="--n:${Math.max(2, Math.min(4, others.length))}">${others.slice(0, 4).map((l, k) => `<button class="oc${l === chosen ? ' picked' : ''}" data-o="${k}" style="--c:${OTHER_COL[k]};--d:${1350 + k * 140}ms" aria-label="${esc(T('listen'))}: ${esc(l.cells[q.wi][0])}"><span class="pin" aria-hidden="true"></span><span class="on" data-fit="8">${esc(langName(l))}</span><bdi class="ow" data-s="${l.script}" data-fit="10">${esc(l.cells[q.wi][0])}</bdi><span class="os" aria-hidden="true">${SPK}</span>${l === chosen ? '<span class="ox" aria-hidden="true">✕</span>' : ''}</button>`).join('')}</div>
           </div>
           <div class="dock"><button class="px btn primary" id="nx">${esc(T('next'))}</button></div>`);
         if (ok) { flash('flash'); setTimeout(() => SFX.coin(), 520); if (R.combo >= 5 && R.combo % 5 === 0) confetti(); }
         const spN = $('#spN'); if (spN && t.sp) setTimeout(() => countUp(spN, t.sp, 900), 550);
         if (bigRatio || rank <= 10) setTimeout(() => SFX.item(), 1500);
-        zoomMap($('#mm'), q.opts, t);
+        zoomMap($('#mm'), q.opts, t, others.slice(0, 4));
+        scr.querySelectorAll('.oc').forEach(b => b.onclick = () => { const l = others[+b.dataset.o]; say(l.cells[q.wi][1], l.code); b.classList.remove('tap'); void b.offsetWidth; b.classList.add('tap'); });
         $('#sp2').onclick = () => say(cell[1], t.code);
         const nb = $('#nx');
         // a quick double tap on the choice must not also press "next"
@@ -803,7 +749,8 @@
     // The answer's corner of the world, zoomed in: chunky pixel land with a
     // shoreline, the other choices as yellow pins, the answer as a bouncing
     // red pin with ripples (animated for a few seconds).
-    function zoomMap(c, langs, hi) {
+    const OTHER_COL = ['#ffcf3f', '#5cc8ff', '#c58bff', '#6fe38a'];   // pin colour of each "other choice" card on the map
+    function zoomMap(c, langs, hi, others) {
         if (!c) return;
         const g = c.getContext('2d'), W = c.width, H = c.height, CW = 32, CH = 8, P = W / CW;   // 32×8 cells (96°×24°) of the 120×60 bitmap, 4px each
         const cx = Math.round((hi.lng + 180) / 3), cy = Math.round((90 - hi.lat) / 3);
@@ -827,7 +774,8 @@
             for (const l of langs) {
                 if (l === hi) continue;
                 const [x, y] = pos(l); if (x < 0 || x >= CW || y < 0 || y >= CH) continue;
-                g.fillStyle = '#000'; g.fillRect(x * P, y * P, 4, 4); g.fillStyle = '#ffcf3f'; g.fillRect(x * P + 1, y * P + 1, 2, 2);
+                const k = others ? others.indexOf(l) : -1;
+                g.fillStyle = '#000'; g.fillRect(x * P - 1, y * P - 1, 6, 6); g.fillStyle = k >= 0 ? OTHER_COL[k] : '#ffcf3f'; g.fillRect(x * P, y * P, 4, 4);
             }
             const [hx, hy] = pos(hi), px = hx * P + 2, py = hy * P + 2;
             for (let k = 0; k < 3; k++) { const r = ((t * 14 + k * 6) % 18); if (t > 4) break; g.strokeStyle = `rgba(255,80,80,${1 - r / 18})`; g.lineWidth = 1; g.strokeRect(px - r, py - r, r * 2, r * 2); }
@@ -873,9 +821,9 @@
         const left = shuffle(pairs.slice()), right = shuffle(pairs.slice());
         let sel = null, miss = 0, done = 0;
         view(`
-          <div class="pz-head">🧩 <span data-pix="#ffffff,#ffd84a,#000000,1">${esc(T('pzTitle'))}</span><br>${shared ? `<span class="pz-word">${shared.em}</span>` : ''}<small>${shared ? esc(T('pzHelp', { w: wordLabel(shared) })) : esc(T('pzHelp2'))}</small></div>
+          <div class="pz-head">🧩 ${esc(T('pzTitle'))}<br>${shared ? `<span class="pz-word">${shared.em}</span>` : ''}<small>${shared ? esc(T('pzHelp', { w: wordLabel(shared) })) : esc(T('pzHelp2'))}</small></div>
           <div class="pz">
-            <div class="col">${left.map((p, i) => `<button class="px tile w" data-w="${i}">${shared ? '' : `<small class="gloss" data-fit="8">${WORDS[p.wi].em} ${esc(wordLabel(WORDS[p.wi]))}</small>`}<bdi class="tw" data-fit="11">${esc(p.c[0])}</bdi></button>`).join('')}</div>
+            <div class="col">${left.map((p, i) => `<button class="px tile w" data-w="${i}">${shared ? '' : `<small class="gloss" data-fit="8">${WORDS[p.wi].em} ${esc(wordLabel(WORDS[p.wi]))}</small>`}<bdi class="tw" data-s="${p.l.script}" data-fit="11">${esc(p.c[0])}</bdi></button>`).join('')}</div>
             <div class="col">${right.map((p, i) => `<button class="px tile" data-l="${i}"><span class="tw2" data-fit="10">${esc(langName(p.l))}</span></button>`).join('')}</div>
           </div>`);
         const COLORS = ['#3fbf5f', '#3f7fe8', '#c0407a', '#d8901f'];
@@ -917,7 +865,7 @@
         heroAct('cheer'); SC.owl = true; music(null); SFX.fanfare(); confetti(); flash('flash');
         view(`
           <div class="px card">
-            <div class="title" style="padding:0"><div class="logo" style="font-size:30px" data-pix="#fff27a,#ff9a1f,#1b1230,2,2">${esc(wrong === 0 ? T('perfect') : T('clear'))}</div></div>
+            <div class="title" style="padding:0"><div class="logo" style="font-size:30px">${esc(wrong === 0 ? T('perfect') : T('clear'))}</div></div>
             <div class="stars">${[1, 2, 3].map(i => `<span class="${i <= stars ? 'on' : ''}" style="animation-delay:${i * .25}s">⭐</span>`).join('')}</div>
             <div class="tally">
               <span>${esc(T('score'))}</span><b>${R.stageScore.toLocaleString()}</b>
@@ -943,7 +891,7 @@
         S.score = R.score; S.hearts = 6; save();
         view(`
           <div class="px card" style="text-align:center">
-            <div class="title" style="padding:0"><div class="logo" style="font-size:30px" data-pix="#ffd0d0,#ff6b6b,#1b1230,2,2">${esc(T('over'))}</div></div>
+            <div class="title" style="padding:0"><div class="logo" style="font-size:30px">${esc(T('over'))}</div></div>
             <p>${esc(T('overSub'))}</p>
             <p class="rank" style="color:#b8402f">${esc(T('collected'))}: ${dexCount()}</p>
           </div>
@@ -992,7 +940,7 @@
         const ex = l => { const i = exampleCells(l, 1)[0]; return i != null ? l.cells[i][0] : ''; };
         view(`
           <p class="subhead">📖 ${esc(T('dex'))} — ${got.length}</p>
-          <div class="dex">${got.map(l => `<button class="px" data-c="${l.code}"><span class="w"><bdi>${esc(ex(l))}</bdi></span>${esc(langName(l))}</button>`).join('')}</div>
+          <div class="dex">${got.map(l => `<button class="px" data-c="${l.code}"><span class="w"><bdi data-s="${l.script}">${esc(ex(l))}</bdi></span>${esc(langName(l))}</button>`).join('')}</div>
           <p class="small">${esc(T('locked', { n: LANGS.length - got.length }))}</p>
           <button class="px btn primary" id="bk">${esc(T('back'))}</button>`);
         scr.querySelectorAll('[data-c]').forEach(b => b.onclick = () => dexCard(BY[b.dataset.c]));
@@ -1002,12 +950,12 @@
         const ids = l.cells.map((c, i) => c ? i : -1).filter(i => i >= 0).slice(0, 40);
         const m = document.createElement('div'); m.className = 'modal';
         m.innerHTML = `<div class="px card reveal">
-            <h2>${esc(langName(l))}</h2>${l.native ? `<div class="native"><bdi>${esc(l.native)}</bdi></div>` : ''}
+            <h2>${esc(langName(l))}</h2>${l.native ? `<div class="native"><bdi data-s="${l.script}">${esc(l.native)}</bdi></div>` : ''}
             <dl class="facts"><dt>${esc(T('factRegion'))}</dt><dd>${esc(regName(l.region))}</dd><dt>${esc(T('factFam'))}</dt><dd>${esc(famText(l))}</dd>
             <dt>${esc(T('factScript'))}</dt><dd>${esc(scriptName(l.script))}</dd>${l.sp ? `<dt>${esc(T('factSpeakers'))}</dt><dd>${esc(speakersText(l.sp))}</dd>` : ''}</dl>
             <canvas class="minimap" id="dm" width="120" height="44"></canvas>
             <p style="margin:8px 0 2px">${esc(T('words'))}</p>
-            <div class="dex">${ids.map(i => `<button class="px dw" data-i="${i}" aria-label="${esc(T('listen'))}: ${esc(l.cells[i][0])}"><span class="dwl"><span class="spk">${SPK}</span><bdi class="w">${esc(l.cells[i][0])}</bdi></span><span class="dg">${WORDS[i].em} ${esc(wordLabel(WORDS[i]))}</span></button>`).join('')}</div>
+            <div class="dex">${ids.map(i => `<button class="px dw" data-i="${i}" aria-label="${esc(T('listen'))}: ${esc(l.cells[i][0])}"><span class="dwl"><span class="spk">${SPK}</span><bdi class="w" data-s="${l.script}">${esc(l.cells[i][0])}</bdi></span><span class="dg">${WORDS[i].em} ${esc(wordLabel(WORDS[i]))}</span></button>`).join('')}</div>
             <button class="px btn primary" id="cl" style="margin-top:8px">${esc(T('close'))}</button></div>`;
         document.body.appendChild(m);
         drawMini(m.querySelector('#dm'), [l], l);

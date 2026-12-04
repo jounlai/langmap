@@ -575,7 +575,14 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
    collection) must not stretch that line with its font's tall metrics
    (Myanmar, Tibetan …): zero-height inline box, the glyphs sit on the
    parent's baseline and the box's padding-block gives them room. */
-.native bdi[data-s], .q .word bdi[data-s], .dex button .w bdi[data-s] { line-height: 0 !important; }
+.native bdi[data-s], .dex button .w bdi[data-s] { line-height: 0 !important; }
+/* question word (owner 2026-12-05: Tamil showed only its top 2/3 on the
+   phone): the word holds inline-block letters (fxWord), which inherited the
+   zero line-height above and WebKit then set the glyphs low. The word is its
+   own box instead, with a normal fixed line, centred in the slot. */
+.q .word { display: flex; align-items: center; }
+.q .word > bdi { flex: none; line-height: 1.25 !important; }
+.q .word > bdi[data-s="Tibetan"] { position: relative; top: .24em; }
 /* other-choice words line up at the card's start edge whatever their direction */
 .oc .ow { text-align: left; } [dir="rtl"] .oc .ow { text-align: right; }
 [data-s="Japanese"] { font-family: "Noto Sans", "Noto Sans JP", var(--font) !important; }

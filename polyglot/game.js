@@ -707,7 +707,7 @@
         const bigRatio = BY[UI] && BY[UI] !== t && (t.sp / BY[UI].sp >= 3 || BY[UI].sp / t.sp >= 10);
         view(`
           <div class="verdict ${ok ? 'ok' : 'ng'}">
-            ${ok ? `<span class="rays" aria-hidden="true"></span>${[...Array(8)].map((_, k) => `<span class="spark" aria-hidden="true" style="--x:${[-46, 44, -38, 40, -20, 24, -50, 50][k]}%;--y:${[-30, -26, 22, 20, -44, -40, 4, -2][k]}px;--d:${120 + k * 90}ms">✦</span>`).join('')}` : ''}
+            ${ok ? `<span class="raybox" aria-hidden="true"><span class="rays"></span></span>${[...Array(8)].map((_, k) => `<span class="spark" aria-hidden="true" style="--x:${[-46, 44, -38, 40, -20, 24, -50, 50][k]}%;--y:${[-30, -26, 22, 20, -44, -40, 4, -2][k]}px;--d:${120 + k * 90}ms">✦</span>`).join('')}` : ''}
             <div class="vrow"><span class="mark">${ok ? MARK_OK : MARK_NG}</span><span class="vh">${ok ? esc(pick(T('right'))) : esc(T('wrong'))}</span></div>
             <small>${ok ? `<b class="pts">+${R.lastPts || 100}</b>${R.combo >= 2 ? `<b class="cmb">${R.combo} ${esc(T('combo'))}!</b>` : ''}` : `<span data-fit="9">${esc(T('youChose', { x: langName(chosen) }))}</span>`}</small>
           </div>

@@ -481,7 +481,13 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 #banner { text-shadow: none; -webkit-text-stroke: 0; }
 
 /* rays: spin a couple of seconds, then fade; never below the band (the card is there) */
-.verdict .rays { animation: rays 2.8s ease-out both; clip-path: inset(0 0 calc(50% - 30px) 0); }
+/* 2026-12-05 owner: the light spun with a cut edge — the clip used to sit on
+   the rotating element, so its straight edge turned with it. The clip now
+   lives on a wrapper that does not rotate (cut stays level, softened by a
+   fade), and only the inner sunburst spins. */
+.verdict .raybox { position: absolute; left: 50%; top: 50%; width: 340px; height: 200px; margin: -170px 0 0 -170px; z-index: -1; pointer-events: none; overflow: hidden;
+    -webkit-mask: linear-gradient(#000 70%, transparent); mask: linear-gradient(#000 70%, transparent); }
+.verdict .raybox .rays { left: 0; top: 0; margin: 0; z-index: auto; animation: rays 2.8s ease-out both; }
 @keyframes rays { 0% { opacity: 0; scale: .2; rotate: 0deg; } 15% { opacity: 1; scale: 1; } 70% { opacity: 1; } 100% { opacity: 0; scale: 1.15; rotate: 200deg; } }
 .verdict .spark { animation-iteration-count: 2; }
 .verdict.ok .vrow { animation: vpop .6s cubic-bezier(.2, 1.7, .4, 1) both, vbob 1.4s ease-in-out .7s 2; }
@@ -586,3 +592,4 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .oc.picked { background: #ffe3e3; }
 .oc .ox { position: absolute; top: -8px; inset-inline-end: -6px; width: 20px; height: 20px; line-height: 16px; text-align: center; font-size: 13px; font-weight: 900;
     color: #fff; background: #e8494f; border: 2px solid #000; border-radius: 50%; transform: rotate(-12deg); }
+@media (max-height: 700px) { .verdict .raybox { width: 260px; height: 160px; margin: -130px 0 0 -130px; } }

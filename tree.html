@@ -613,10 +613,10 @@ generates lang_names/<ui>.js from lang_names.js. -->
     function loadMetaI18nForUi(ui) {
         if (!ui || ui === 'en') return Promise.resolve();
         if (_i18nByUi[ui]) return _i18nByUi[ui];
-        if (!_enginePromise) _enginePromise = _loadJS('meta_i18n_engine.js?v=1');
+        if (!_enginePromise) _enginePromise = _loadJS('meta_i18n_engine.js?v=3');
         // per-UI writes META_I18N[ui] (the const from the lite file) + fills
         // META_I18N_ATOMS — engine must run first (async=false guarantees it).
-        _i18nByUi[ui] = Promise.all([_enginePromise, _loadJS('meta_i18n/' + ui + '.js?v=21')]);
+        _i18nByUi[ui] = Promise.all([_enginePromise, _loadJS('meta_i18n/' + ui + '.js?v=22')]);
         return _i18nByUi[ui];
     }
     // Branch names of the Glottolog tree (tree_paths.js labels) per UI: ko/zh/yue

@@ -97,9 +97,9 @@ function _lookup(val, dict, atoms) {
 // bare form.
 const _SEPS_DEFAULT = { lparen: ' (', rparen: ')', comma: ', ' };
 const _SEPS = {
-    ja:  { lparen: '（', rparen: '）', comma: '、' },
-    zh:  { lparen: '（', rparen: '）', comma: '、' },
-    yue: { lparen: '（', rparen: '）', comma: '、' },
+    ja:  { lparen: '（', rparen: '）', comma: '、', colon: '：' },
+    zh:  { lparen: '（', rparen: '）', comma: '、', colon: '：' },
+    yue: { lparen: '（', rparen: '）', comma: '、', colon: '：' },
     ko:  { lparen: '(', rparen: ')', comma: ', ' },
 };
 
@@ -156,6 +156,17 @@ function _resolve(val, dict, atoms, seps) {
             // part (otherwise the verbatim assembly is identical to input).
             const anyChanged = translated.some((t, i) => t !== dashParts[i]);
             if (anyChanged) return translated.join(' — ');
+        }
+    }
+
+    // 3c. Province-then-places colon ("Yunnan: Xishuangbanna", "Guizhou:
+    //     Sandu"): translate each side. Only ": " at the top level, and only
+    //     kept when a side actually translated (2026-12-05).
+    if (val.includes(': ')) {
+        const colonParts = _splitTopLevel(val, ':').map(s => s.trim()).filter(Boolean);
+        if (colonParts.length === 2 && !/\d$/.test(colonParts[0])) {
+            const translated = colonParts.map(p => _resolve(p, dict, atoms, seps));
+            if (translated.some((t, i) => t !== colonParts[i])) return translated.join(seps.colon || ': ');
         }
     }
 

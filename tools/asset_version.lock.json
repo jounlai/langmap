@@ -45,8 +45,8 @@
     "files": 1
   },
   "metaI18n": {
-    "version": 20,
-    "hash": "32f5bbff3eac40f6",
+    "version": 21,
+    "hash": "09cd705216ec44aa",
     "files": 1
   },
   "metaI18nCoverage": {
@@ -60,18 +60,18 @@
     "files": 1
   },
   "metaI18nCoverage3": {
-    "version": 18,
-    "hash": "68f4a66d1d5353e4",
+    "version": 19,
+    "hash": "a9b48a477fd89cd1",
     "files": 1
   },
   "metaI18nEngine": {
-    "version": 1,
-    "hash": "5d385362edb6a4fc",
+    "version": 2,
+    "hash": "f7e6a9438b930cb3",
     "files": 1
   },
   "metaI18nUi": {
-    "version": 22,
-    "hash": "b1015fe93a2379c3",
+    "version": 23,
+    "hash": "85c6579935f4d4ec",
     "files": 18
   },
   "triviaI18n": {

@@ -20,8 +20,8 @@
     "hash": "a4b91253531c52b1"
   },
   "hub_data.js": {
-    "version": 5,
-    "hash": "26fcd9edbc75309a"
+    "version": 6,
+    "hash": "4cdb632ffde7206c"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -72,8 +72,8 @@
     "hash": "7b1a7f5ef57fec4c"
   },
   "meta_i18n_engine.js": {
-    "version": 1,
-    "hash": "7047e26878a28fcd"
+    "version": 3,
+    "hash": "8109b285fd227c36"
   },
   "my-languages.js": {
     "version": 43,

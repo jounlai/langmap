@@ -1132,5 +1132,23 @@
     "proto": "ptrk",
     "ruling": "inherited",
     "note": "Karakhanid sač (Kāšġarī) is an attested reflex of Proto-Turkic *sāč; the form did not change."
+  },
+  "ojp|bark": {
+    "form": "kapa",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "Old Japanese kapa 皮 (日本書紀 カハ; Robbeets et al. 2021) is among the attestations Proto-Japonic is reconstructed from. Added 2026-12-05 (review 881)."
+  },
+  "ojp|seed": {
+    "form": "tane",
+    "proto": "p_ryu",
+    "ruling": "circular",
+    "note": "Old Japanese tane 種 (万葉集 12-2999, 14-3415 多禰; Robbeets et al. 2021) is attested; the Japonic reconstructions rest on it. Added 2026-12-05 (review 881)."
+  },
+  "zh_tang|dry": {
+    "form": "kan",
+    "proto": "p_sit",
+    "ruling": "inherited",
+    "note": "乾 in Pulleyblank EMC (MCPDict 廣韻 古寒切) is kan; a real inheritance, not a copy. Added 2026-12-05 (review 881)."
   }
 }

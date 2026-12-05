@@ -1,6 +1,7 @@
 # LangMap Facebook グループの投稿を JSON に書き出す（Claude in Chrome 用の指示書）
 
 この指示書の内容をそのまま Claude in Chrome に渡してください。
+（正本はリポジトリの `prompts/sinosphere_fb_export.md`。書き出した JSON の取り込み方は `sinosphere/GUIDE.md` §2。）
 
 ---
 

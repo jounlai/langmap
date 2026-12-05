@@ -110,7 +110,8 @@ Generated files must be rebuilt after editing their source. The common cases:
 - Word data: [`docs/words/CONTRIBUTING.md`](docs/words/CONTRIBUTING.md) ([日本語](docs/words/CONTRIBUTING.ja.md)).
 - Articles: [`docs/trivia-writing-guide.md`](docs/trivia-writing-guide.md). It covers the hard rules (sources, no
   invented quotes, all 19 languages), separators, Han-term notation per language, and example tables.
-- Sinosphere posts: [`sinosphere/GUIDE.md`](sinosphere/GUIDE.md) (Japanese).
+- Sinosphere posts: [`sinosphere/GUIDE.md`](sinosphere/GUIDE.md) (Japanese). New posts are collected from the
+  Facebook group by the Chrome Claude extension with [`prompts/sinosphere_fb_export.md`](prompts/sinosphere_fb_export.md).
 - The one rule above all: never fabricate. Every form, reading and claim needs a source.
 
 ## Author
@@ -211,6 +212,7 @@ node tools/check_all.js            # 最後に "all guards clean" と出れば O
 - 単語データ：[`docs/words/CONTRIBUTING.ja.md`](docs/words/CONTRIBUTING.ja.md)
 - 記事：[`docs/trivia-writing-guide.md`](docs/trivia-writing-guide.md)。出典、引用の捏造禁止、19言語すべて、区切り記号、言語ごとの漢字語表記、例示表について定めている。
 - Sinosphere 記事：[`sinosphere/GUIDE.md`](sinosphere/GUIDE.md)。FB からの取り込み、形式、タグ、公開前チェックリスト。
+  FB グループからの書き出しは、Chrome の Claude 拡張に [`prompts/sinosphere_fb_export.md`](prompts/sinosphere_fb_export.md) を渡して行う。
 - 何より大事な決まりは、捏造しないこと。語形・読み・主張のすべてに出典が要る。
 
 ## 制作

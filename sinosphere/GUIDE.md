@@ -42,7 +42,7 @@ URL は `https://langmaps.com/sinosphere/<slug>.html`。slug は公開後に変�
    ルートに `index.md` の一覧表）で書き出す。
 
    **LangMap グループからは Claude in Chrome で書き出す**（WSL では Claude Code から Chrome を操作できないため）。
-   `sinosphere/FB_EXPORT_INSTRUCTIONS.md`（Downloads にも同じものがある）を Chrome の Claude 拡張に渡すと、
+   [`prompts/sinosphere_fb_export.md`](../prompts/sinosphere_fb_export.md) を Chrome の Claude 拡張に渡すと、
    本文と画像 URL をまとめた `langmap_fb_posts.json` がダウンロードされる。画像 URL には期限があるので、早めに取り込む。
 
 2. **取り込む。**

@@ -756,7 +756,7 @@ def optimise_image(src, dst):
 
 def json_to_export_dir(json_path):
     """The Claude-in-Chrome export (langmap_fb_posts.json, see
-    langmap_fb_export_instructions.md) -> the folder layout `import` reads:
+    prompts/sinosphere_fb_export.md) -> the folder layout `import` reads:
     <date>_<title>/post.md + imageN.jpg, and index.md with the post URLs.
     Images are fetched from their fbcdn URLs (signed, readable without login
     for a while: import soon after exporting)."""

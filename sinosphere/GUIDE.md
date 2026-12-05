@@ -41,7 +41,17 @@ URL は `https://langmaps.com/sinosphere/<slug>.html`。slug は公開後に変�
 1. **FB から書き出す。** これまでと同じ形式（日付フォルダ + `post.md` + `imageN.jpg`、
    ルートに `index.md` の一覧表）で書き出す。
 
+   **LangMap グループからは Claude in Chrome で書き出す**（WSL では Claude Code から Chrome を操作できないため）。
+   `sinosphere/FB_EXPORT_INSTRUCTIONS.md`（Downloads にも同じものがある）を Chrome の Claude 拡張に渡すと、
+   本文と画像 URL をまとめた `langmap_fb_posts.json` がダウンロードされる。画像 URL には期限があるので、早めに取り込む。
+
 2. **取り込む。**
+   ```bash
+   python3 tools/build_sinosphere.py import /mnt/c/Users/jounl/Downloads/langmap_fb_posts.json
+   ```
+   JSON を読み、画像を取得して下と同じ取り込み処理にかける。サイトに先に載せてから FB に投稿した記事
+   （`fb:` が空でタイトルが同じもの）は二重に取り込まず、`fb:` に投稿 URL を入れるだけにする。
+   フォルダ形式の書き出しは従来どおり:
    ```bash
    python3 tools/build_sinosphere.py import /mnt/c/Users/jounl/Downloads/sinosphere_posts/sinosphere_posts
    ```

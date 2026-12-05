@@ -5,6 +5,7 @@ posted on Facebook (the LangMap group; the first 53 in SINOSPHERE 漢字文化�
 rendered to static HTML.
 
     python3 tools/build_sinosphere.py import <fb_export_dir>   # bring in new posts as drafts
+    python3 tools/build_sinosphere.py import langmap_fb_posts.json   # ...or the Claude-in-Chrome JSON export
     python3 tools/build_sinosphere.py build                    # write sinosphere/*.html, feed, sitemap block
     python3 tools/build_sinosphere.py check                    # lint sources + "is the build up to date?"
     python3 tools/build_sinosphere.py fb <slug>                # Facebook-ready text (no sources), printed
@@ -753,11 +754,54 @@ def optimise_image(src, dst):
             f.write(buf.getvalue())
 
 
+def json_to_export_dir(json_path):
+    """The Claude-in-Chrome export (langmap_fb_posts.json, see
+    langmap_fb_export_instructions.md) -> the folder layout `import` reads:
+    <date>_<title>/post.md + imageN.jpg, and index.md with the post URLs.
+    Images are fetched from their fbcdn URLs (signed, readable without login
+    for a while: import soon after exporting)."""
+    import json, tempfile, urllib.request
+    data = json.load(open(json_path, encoding='utf-8'))
+    out = tempfile.mkdtemp(prefix='sinosphere_fb_')
+    rows = []
+    for post in data.get('posts', []):
+        text = (post.get('text') or '').replace('\r\n', '\n').strip()
+        if not text:
+            print(f'  ! no text, skipped: {post.get("url")}')
+            continue
+        first = re.sub(r'^#\s+', '', text.split('\n')[0]).strip()
+        name = f'{post["date"]}_{slugify(first)[:48] or "post"}'
+        d = os.path.join(out, name)
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(d, 'post.md'), 'w', encoding='utf-8') as f:
+            f.write(text + '\n')
+        n = 0
+        for u in post.get('images', []):
+            try:
+                req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
+                body = urllib.request.urlopen(req, timeout=60).read()
+                n += 1
+                with open(os.path.join(d, f'image{n}.jpg'), 'wb') as f:
+                    f.write(body)
+            except Exception as e:  # an expired URL: say so, keep the text
+                print(f'  ! image not fetched for {name}: {e}')
+        rows.append(f'| {post["date"]} | {post.get("time", "")} | {name} | {n} | {post.get("url", "")} |')
+    with open(os.path.join(out, 'index.md'), 'w', encoding='utf-8') as f:
+        f.write('| 日付 | 時刻 | フォルダ | 画像数 | 元投稿 |\n|---|---|---|---|---|\n' + '\n'.join(rows) + '\n')
+    return out
+
+
 def cmd_import(src):
     if Image is None:
         raise SystemExit('Pillow is needed: pip install pillow')
+    if src.lower().endswith('.json'):
+        src = json_to_export_dir(src)
     urls = read_fb_index(src)
-    known_fb = {p.get('fb') for p in load_posts(include_drafts=True)}
+    existing = load_posts(include_drafts=True)
+    known_fb = {p.get('fb') for p in existing}
+    # Posts written here first (pasted into the chat) and posted to Facebook later
+    # have no fb: yet: match them by title and fill the link in, not a second copy.
+    unlinked = {re.sub(r'\W+', '', p['title']).lower(): p for p in existing if not p.get('fb')}
     os.makedirs(POSTS, exist_ok=True)
     added = 0
     for name in sorted(os.listdir(src)):
@@ -772,6 +816,16 @@ def cmd_import(src):
         text = open(md, encoding='utf-8').read().replace('\r\n', '\n').strip()
         m = re.match(r'#\s+(.+)', text)
         title = (m.group(1) if m else text.split('\n')[0]).strip().strip('*')
+        twin = unlinked.get(re.sub(r'\W+', '', title).lower())
+        if twin and fb:
+            src_md = open(twin['_path'], encoding='utf-8').read()
+            if re.search(r'(?m)^fb:', src_md.split('\n---\n', 1)[0]):
+                src_md = re.sub(r'(?m)^fb:.*$', f'fb: {fb}', src_md, count=1)
+            else:
+                src_md = src_md.replace('\ndate:', f'\nfb: {fb}\ndate:', 1)
+            open(twin['_path'], 'w', encoding='utf-8').write(src_md)
+            print(f'  = {twin["_folder"]}: already here, fb link filled in')
+            continue
         slug = slugify(title) or slugify(name[11:])
         folder = f'{date}_{slug}'
         dst = os.path.join(POSTS, folder)

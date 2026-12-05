@@ -40,7 +40,7 @@ cross-checked in review rallies (`trivia_reviews/`). Buttons in an article move 
 scripts and forms the text talks about.
 
 **Sinosphere corner.** [langmaps.com/sinosphere/](https://langmaps.com/sinosphere/) republishes the English posts
-from the SINOSPHERE 漢字文化圈 Facebook group: 53 articles as of November 2026, on Han characters, words and sounds
+from the [LangMap Facebook group](https://www.facebook.com/groups/29019680361024843) (the first 53, to November 2026, came from SINOSPHERE 漢字文化圈), on Han characters, words and sounds
 across China, Japan, Korea and Vietnam. Each ends with a link to the matching map. English only; static pages built
 from Markdown in `sinosphere/posts/`. The format and the add-a-post steps are in
 [`sinosphere/GUIDE.md`](sinosphere/GUIDE.md).
@@ -170,7 +170,7 @@ MIT
 - どれも19言語すべてで読め、出典つきで、レビューラリー（`trivia_reviews/`）で検証している。
 - 記事内のボタンを押すと地図が動き、例示表には本文で触れた文字や語形を載せている。
 
-**Sinosphere コーナー。** [langmaps.com/sinosphere/](https://langmaps.com/sinosphere/) は、Facebook グループ SINOSPHERE 漢字文化圈 に投稿した英語記事をサイトで読めるようにした独立コーナー。
+**Sinosphere コーナー。** [langmaps.com/sinosphere/](https://langmaps.com/sinosphere/) は、Facebook の [LangMap グループ](https://www.facebook.com/groups/29019680361024843) に投稿した英語記事（最初の53本は旧グループ SINOSPHERE 漢字文化圈 から）をサイトで読めるようにした独立コーナー。
 - 2026年11月時点で53本。中国・日本・韓国・ベトナムの漢字、語、音を扱う。
 - 英語のみ。各記事の最後に対応する地図へのリンクがある。
 - `sinosphere/posts/` の Markdown から静的ページを生成する。形式と追加手順は [`sinosphere/GUIDE.md`](sinosphere/GUIDE.md)。

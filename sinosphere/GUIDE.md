@@ -1,9 +1,12 @@
 # Sinosphere コーナー — 記事追加ガイドライン
 
 `https://langmaps.com/sinosphere/` は、Facebook グループ
-[SINOSPHERE 漢字文化圈](https://www.facebook.com/groups/763870134421875/) に投稿した英語記事を
+[LangMap](https://www.facebook.com/groups/29019680361024843)（LangMap 専用。2026-12 以降の投稿先）に投稿した英語記事を
 サイト上で読めるようにした独立コーナーです。地図アプリ（Word Map / Han Map …）とは別系統で、
 **19言語展開はしません（英語のみ）**。各記事の最後に、関連する地図へのリンクを1本置きます。
+
+最初の53本（2026-06〜11）は旧グループ [SINOSPHERE 漢字文化圈](https://www.facebook.com/groups/763870134421875/)
+の投稿で、各記事の `fb:` は元投稿を指したままにする。新しい記事の `fb:` は LangMap グループの投稿 URL。
 
 人間でもエージェントでも、記事を追加・修正するときはこのファイルを最初から最後まで読んでください。
 

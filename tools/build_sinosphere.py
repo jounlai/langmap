@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 build_sinosphere.py — the Sinosphere corner (/sinosphere/): articles first
-posted to the SINOSPHERE 漢字文化圈 Facebook group, kept here as Markdown and
+posted on Facebook (the LangMap group; the first 53 in SINOSPHERE 漢字文化圈), kept here as Markdown and
 rendered to static HTML.
 
     python3 tools/build_sinosphere.py import <fb_export_dir>   # bring in new posts as drafts
@@ -38,11 +38,14 @@ POSTS = os.path.join(CORNER, 'posts')
 THUMBS = os.path.join(CORNER, 'thumbs')
 SITE = 'https://langmaps.com'
 BASE = SITE + '/sinosphere/'
-FB_GROUP = 'https://www.facebook.com/groups/763870134421875/'
+# Where new posts go (owner 2026-12-06). The first 53 came from SINOSPHERE 漢字文化圈
+# (OLD_FB_GROUP); each post's own fb: link still points at its original.
+FB_GROUP = 'https://www.facebook.com/groups/29019680361024843'
+OLD_FB_GROUP = 'https://www.facebook.com/groups/763870134421875/'
 CORNER_NAME = 'Sinosphere'
 CORNER_SUB = '漢字文化圈 · Stories from the Sinosphere'
 CORNER_DESC = ('Short stories about Han characters, words and sounds across China, Japan, '
-               'Korea and Vietnam, first posted to the SINOSPHERE 漢字文化圈 Facebook group.')
+               'Korea and Vietnam, first posted to the LangMap Facebook group.')
 
 IMG_MAX = 1600        # longest edge of an imported image, px
 IMG_QUALITY = 84
@@ -296,9 +299,9 @@ def header():
 
 def footer():
     return f'''<footer class="foot">
-  <p>First posted to the <a href="{FB_GROUP}" target="_blank" rel="noopener">SINOSPHERE 漢字文化圈</a> Facebook group, revised for this site.
+  <p>First posted to the <a href="{FB_GROUP}" target="_blank" rel="noopener">LangMap Facebook group</a> (earlier articles in <a href="{OLD_FB_GROUP}" target="_blank" rel="noopener">SINOSPHERE 漢字文化圈</a>), revised for this site.
   <a href="feed.xml">RSS</a></p>
-  <p>© <a href="https://heuron.com" target="_blank" rel="noopener">Heuron Inc.</a> · <a href="/">LangMap</a> · <a href="https://www.facebook.com/groups/29019680361024843" target="_blank" rel="noopener">Join the LangMap Facebook group</a></p>
+  <p>© <a href="https://heuron.com" target="_blank" rel="noopener">Heuron Inc.</a> · <a href="/">LangMap</a> · <a href="{FB_GROUP}" target="_blank" rel="noopener">Join the LangMap Facebook group</a></p>
 </footer>
 '''
 

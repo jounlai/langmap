@@ -791,6 +791,14 @@ def json_to_export_dir(json_path):
     return out
 
 
+def fb_post_id(url):
+    """The numeric id in any Facebook post URL shape, or None."""
+    if not url:
+        return None
+    m = re.search(r'(?:/posts/|/permalink/|story_fbid=|fbid=|/pfbid)([0-9A-Za-z]+)', str(url))
+    return m.group(1) if m else None
+
+
 def cmd_import(src):
     if Image is None:
         raise SystemExit('Pillow is needed: pip install pillow')
@@ -799,6 +807,10 @@ def cmd_import(src):
     urls = read_fb_index(src)
     existing = load_posts(include_drafts=True)
     known_fb = {p.get('fb') for p in existing}
+    # The same post can come back under another URL shape (the content library links
+    # /permalink/<id>/ or ?story_fbid=<id>, the group feed /posts/<id>/): compare ids.
+    known_ids = {fb_post_id(p.get('fb')) for p in existing} - {None}
+    known_titles = {re.sub(r'\W+', '', p['title']).lower() for p in existing}
     # Posts written here first (pasted into the chat) and posted to Facebook later
     # have no fb: yet: match them by title and fill the link in, not a second copy.
     unlinked = {re.sub(r'\W+', '', p['title']).lower(): p for p in existing if not p.get('fb')}
@@ -810,7 +822,7 @@ def cmd_import(src):
         if not os.path.isfile(md):
             continue
         fb = urls.get(name)
-        if fb and fb in known_fb:
+        if fb and (fb in known_fb or fb_post_id(fb) in known_ids):
             continue
         date = name[:10]
         text = open(md, encoding='utf-8').read().replace('\r\n', '\n').strip()
@@ -825,6 +837,9 @@ def cmd_import(src):
                 src_md = src_md.replace('\ndate:', f'\nfb: {fb}\ndate:', 1)
             open(twin['_path'], 'w', encoding='utf-8').write(src_md)
             print(f'  = {twin["_folder"]}: already here, fb link filled in')
+            continue
+        if re.sub(r'\W+', '', title).lower() in known_titles:
+            print(f'  = {name}: a post with this title is already here, skipped')
             continue
         slug = slugify(title) or slugify(name[11:])
         folder = f'{date}_{slug}'

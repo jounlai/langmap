@@ -45,6 +45,7 @@ $today = substr((string) ($wm['generated'] ?? ''), 0, 10) ?: date('Y-m-d');
  * after /{ui}, with a leading slash — "/wordmap/cjy", "/trivia/", "/".
  */
 $pages = [
+    ['/', '0.7'],
     ['/wordmap/', '0.8'],
     ['/word/', '0.8'],
     ['/hanmap/', '0.8'],

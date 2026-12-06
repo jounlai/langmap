@@ -98,12 +98,10 @@ if ($ui === null) {
 $rest = array_slice($segs, 1);
 $seo_ui = $ui;
 
-// /{ui} or /{ui}/ -> the real front page in that UI language. Until
-// 2026-12-06 this was a per-UI link list; the owner found the breadcrumbs'
-// "LangMap" led there instead of home. The SEO indexes it listed are linked
-// from every SEO page's crumbs and footer, and from the sitemap.
+// /{ui} or /{ui}/  -> per-UI hub.
 if (count($rest) === 0) {
-    header('Location: ' . seo_path($seo_ui, ''), true, 301);
+    header('Content-Type: text/html; charset=utf-8');
+    seo_render_hub($seo_ui);
     return;
 }
 
@@ -167,3 +165,29 @@ if ($map === 'wordmap' || $map === 'hanmap') {
 
 seo_404('No SEO page for: ' . $path, $seo_ui);
 
+
+/** Render the per-UI hub page (/{ui}/). */
+function seo_render_hub(string $ui): void
+{
+    seo_head([
+        'title' => seo_t($ui, 'hub_title', ['n' => seo_int(seo_counts()['langs'], $ui)]),
+        'description' => seo_t($ui, 'hub_desc', ['n' => seo_int(seo_counts()['langs'], $ui)]),
+        'canonical' => SEO_SITE . seo_path($ui, ''),
+        'ui' => $ui,
+        'altpath' => '/',
+    ]);
+    echo '<header class="seo-hero"><h1>' . e(seo_t($ui, 'hub_h1')) . '</h1>'
+        . '<p class="sub">' . e(seo_t($ui, 'hub_sub')) . '</p></header>';
+    echo '<section class="seo-section"><h2>' . e(seo_t($ui, 'maps')) . '</h2><ul class="seo-index-list">'
+        . '<li><a href="' . e(seo_path($ui, 'wordmap')) . '">' . e(seo_t($ui, 'wm_link')) . '</a></li>'
+        // The word index. It is the crawl entry point for /{ui}/word/*, which
+        // in turn links out to every language page — so this one line is what
+        // makes 86 x 19 pages reachable without touching robots.txt.
+        . '<li><a href="' . e(seo_path($ui, 'word')) . '">' . e(seo_t($ui, 'wd_link')) . '</a></li>'
+        . '<li><a href="' . e(seo_path($ui, 'hanmap')) . '">' . e(seo_t($ui, 'hm_link')) . '</a></li>'
+        . '<li><a href="' . e(seo_path($ui, 'trivia')) . '">' . e(seo_t($ui, 'tri_link')) . '</a></li>'
+        . '<li><a href="/sinosphere/" lang="en" dir="ltr">Sinosphere</a></li>'
+        . '<li><a href="' . e(seo_home($ui)) . '">' . e(seo_t($ui, 'home')) . '</a></li>'
+        . '</ul></section>';
+    seo_foot($ui);
+}

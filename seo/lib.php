@@ -2501,16 +2501,23 @@ function seo_hreflang_code(string $ui): string
 function seo_path(string $ui, string $map, string $code = ''): string
 {
     if ($map === '') {
-        // "Home" is the real front page (index.html, the hub), opened in this
-        // UI language. The old per-UI SEO hub /{ui}/ now 301s there (owner
-        // 2026-12-06: the breadcrumb's LangMap led to a bare link list).
-        return '/?ui=' . $ui;
+        return '/' . $ui . '/';   // the text index ("テキスト版トップ"); the real home is seo_home()
     }
     $p = '/' . $ui . '/' . $map . '/';
     if ($code !== '') {
         $p .= rawurlencode($code);
     }
     return $p;
+}
+
+/**
+ * The real front page (index.html, the hub) in this UI language. Breadcrumbs,
+ * the header logo and the footer's home link go here; /{ui}/ is only the text
+ * index (owner 2026-12-06: "LangMap" in the crumbs led to the text index).
+ */
+function seo_home(string $ui): string
+{
+    return '/?ui=' . $ui;
 }
 
 /** Load + cache a JSON data file. Returns [] if missing. */
@@ -3753,8 +3760,11 @@ function seo_fonts_links(string $html): string
  */
 function seo_breadcrumb_ld(array $items): string
 {
+    global $seo_ui;
+    $items = array_values($items);
+    if (($items[0][0] ?? '') !== 'LangMap') array_unshift($items, ['LangMap', seo_home((string) ($seo_ui ?? 'en'))]);
     $list = [];
-    foreach (array_values($items) as $i => [$name, $path]) {
+    foreach ($items as $i => [$name, $path]) {
         $el = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => (string) $name];
         if ($path !== null) $el['item'] = SEO_SITE . $path;
         $list[] = $el;
@@ -3979,7 +3989,7 @@ body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   .wcard { break-inside: avoid; border: 0; padding: 0 0 .5rem; background: none; }
   .seo-applink, .seo-goods, .seo-goods-peek, .seo-otherwords { display: none; }
   /* Screen-only controls; and every page of a paginated comparison prints. */
-  .seo-langpop, .seo-langbar, .ex-nav, .ex-wo-select, .ex-prev, .ex-next, .leaflet-control-container { display: none !important; }
+  .seo-langpop, .seo-langbar, .seo-bar, .ex-nav, .ex-wo-select, .ex-prev, .ex-next, .leaflet-control-container { display: none !important; }
   .seo-ex .cmp-page[hidden] { display: table-row !important; }
   /* Wide tables: no scroll box on paper, wrap instead of cutting the right edge. */
   .seo-cmp-wrap, .seo-chartable-wrap { overflow: visible !important; }
@@ -4246,6 +4256,14 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 .seo-related .seo-siblings a:hover, .seo-related .seo-siblings a:focus-visible { text-decoration: underline; }
 .seo-related .seo-siblings .code { color: var(--muted); font-size: .85rem; }
 [dir="rtl"] { text-align: right; }
+.seo-bar { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.1rem; padding: .6rem 1.25rem;
+  background: var(--card); border-bottom: 1px solid var(--line); }
+.seo-bar .logo { font-weight: 800; font-size: 1.2rem; color: var(--fg); text-decoration: none; letter-spacing: -.02em; }
+.seo-bar nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .92rem; }
+.seo-bar nav a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; gap: .35rem; }
+.seo-bar nav a:hover, .seo-bar nav a:focus-visible { color: var(--accent); }
+.seo-bar .seal { display: inline-flex; align-items: center; justify-content: center; width: 1.25rem; height: 1.25rem;
+  border-radius: 4px; background: #c0392b; color: #fff; font-size: .8rem; font-family: "Noto Serif TC", serif; }
 .seo-langbar { display: flex; justify-content: flex-end; align-items: center;
   gap: .5rem; margin: 0 0 .5rem; font-size: .9rem; color: var(--muted); }
 .seo-langbar select { font: inherit; padding: .25rem .5rem; border: 1px solid var(--line);
@@ -4391,6 +4409,10 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 </head>
 <body>
 <?php seo_lang_ui($ui, $altPath); ?>
+<header class="seo-bar">
+  <a class="logo" href="<?= e(seo_home($ui)) ?>">LangMap</a>
+  <nav lang="en" dir="ltr"><a href="<?= e(seo_path($ui, 'wordmap')) ?>">Word Map</a><a href="<?= e(seo_path($ui, 'hanmap')) ?>">Han Map</a><a href="<?= e(seo_path($ui, 'trivia')) ?>" lang="<?= e($ui) ?>"><?= e(seo_t($ui, 'tri_link')) ?></a><a class="corner" href="/sinosphere/"><span class="seal" aria-hidden="true">漢</span>Sinosphere</a></nav>
+</header>
 <main class="seo-wrap">
 <?php seo_lang_picker($ui, $altPath); ?>
 <?php
@@ -5787,7 +5809,8 @@ function seo_foot(string $ui = 'en'): void
     <a href="https://heuron.com" rel="noopener">Heuron Inc.</a> &middot;
     <a href="https://github.com/jounlai/langmap" rel="noopener">GitHub</a> &middot;
     <a href="mailto:cho@heuron.com">cho@heuron.com</a> &middot;
-    <a href="<?= e($home) ?>"><?= e(seo_t($ui, 'home')) ?></a></p>
+    <a href="<?= e(seo_home($ui)) ?>"><?= e(seo_t($ui, 'home')) ?></a> &middot;
+    <a href="<?= e($home) ?>"><?= e(seo_t($ui, 'hub_h1')) ?></a></p>
 </div>
 </main>
 </body>

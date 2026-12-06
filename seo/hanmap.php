@@ -269,7 +269,7 @@ function seo_render_hanmap_lang(array $data, string $code, string $ui): void
         'altpath' => $altPath,
     ]);
     ?>
-<nav class="seo-crumbs" aria-label="<?= e(seo_t($ui, 'crumbs')) ?>"><a href="<?= e(seo_path($ui, 'hanmap')) ?>">Han Map</a> <?= seo_crumb_sep($ui) ?> <?= e($name) ?></nav>
+<nav class="seo-crumbs" aria-label="<?= e(seo_t($ui, 'crumbs')) ?>"><a href="<?= e(seo_home($ui)) ?>">LangMap</a> <?= seo_crumb_sep($ui) ?> <a href="<?= e(seo_path($ui, 'hanmap')) ?>">Han Map</a> <?= seo_crumb_sep($ui) ?> <?= e($name) ?></nav>
 <?= seo_breadcrumb_ld([['Han Map', seo_path($ui, 'hanmap')], [$name, null]]) ?>
 
 <header class="seo-hero">
@@ -473,7 +473,7 @@ function seo_render_hanmap_index(array $data, string $ui): void
         'altpath' => '/hanmap/',
     ]);
     ?>
-<nav class="seo-crumbs" aria-label="<?= e(seo_t($ui, 'crumbs')) ?>"><a href="<?= e(seo_path($ui, '')) ?>">LangMap</a> <?= seo_crumb_sep($ui) ?> Han Map</nav>
+<nav class="seo-crumbs" aria-label="<?= e(seo_t($ui, 'crumbs')) ?>"><a href="<?= e(seo_home($ui)) ?>">LangMap</a> <?= seo_crumb_sep($ui) ?> Han Map</nav>
 <header class="seo-hero">
   <h1>Han Map</h1>
   <p class="sub"><?= e(seo_t($ui, 'hm_index_sub', ['c' => (string) count($data['chars']), 'n' => (string) count($langs)])) ?></p>
@@ -481,7 +481,7 @@ function seo_render_hanmap_index(array $data, string $ui): void
 <div class="seo-applink">
   <a href="/hanmap.html#ui=<?= e($ui) ?>"><?= e(seo_t($ui, 'open_app_hm')) ?></a>
 </div>
-<p class="seo-crumbs"><?= e(seo_t($ui, 'see_also')) ?>: <a href="<?= e(seo_path($ui, 'wordmap')) ?>"><?= e(seo_t($ui, 'wm_link')) ?></a> · <a href="<?= e(seo_path($ui, 'trivia')) ?>"><?= e(seo_t($ui, 'tri_link')) ?></a> · <a href="<?= e(seo_path($ui, '')) ?>"><?= e(seo_t($ui, 'home')) ?></a></p>
+<p class="seo-crumbs"><?= e(seo_t($ui, 'see_also')) ?>: <a href="<?= e(seo_path($ui, 'wordmap')) ?>"><?= e(seo_t($ui, 'wm_link')) ?></a> · <a href="<?= e(seo_path($ui, 'trivia')) ?>"><?= e(seo_t($ui, 'tri_link')) ?></a> · <a href="<?= e(seo_home($ui)) ?>"><?= e(seo_t($ui, 'home')) ?></a></p>
 
 <section class="seo-section">
   <h2><?= e(seo_t($ui, 'languages')) ?> (<?= count($rows) ?>)</h2>

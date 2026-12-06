@@ -378,11 +378,11 @@ function seo_render_trivia_article(array $data, array $byId, string $id, string 
     ]);
     ?>
 <nav class="seo-crumbs" aria-label="<?= e(seo_t($ui, 'crumbs')) ?>">
-  <a href="<?= e(seo_path($ui, '')) ?>">LangMap</a> <?= seo_crumb_sep($ui) ?>
+  <a href="<?= e(seo_home($ui)) ?>">LangMap</a> <?= seo_crumb_sep($ui) ?>
   <a href="<?= e(seo_path($ui, 'trivia')) ?>"><?= e(seo_t($ui, 'tri_link')) ?></a> <?= seo_crumb_sep($ui) ?>
   <?= e($t['title']) ?>
 </nav>
-<?= seo_breadcrumb_ld([['LangMap', seo_path($ui, '')], [seo_t($ui, 'tri_link'), seo_path($ui, 'trivia')], [$t['title'], null]]) ?>
+<?= seo_breadcrumb_ld([['LangMap', seo_home($ui)], [seo_t($ui, 'tri_link'), seo_path($ui, 'trivia')], [$t['title'], null]]) ?>
 <header class="seo-hero">
   <h1><?= e($title) ?></h1>
   <?php if ($t['summary'] !== ''): ?>
@@ -473,7 +473,7 @@ function seo_render_trivia_hub(array $data, array $byId, string $ui): void
         'altpath' => '/trivia/',
     ]);
     ?>
-<nav class="seo-crumbs" aria-label="<?= e(seo_t($ui, 'crumbs')) ?>"><a href="<?= e(seo_path($ui, '')) ?>">LangMap</a> <?= seo_crumb_sep($ui) ?> <?= e(seo_t($ui, 'tri_link')) ?></nav>
+<nav class="seo-crumbs" aria-label="<?= e(seo_t($ui, 'crumbs')) ?>"><a href="<?= e(seo_home($ui)) ?>">LangMap</a> <?= seo_crumb_sep($ui) ?> <?= e(seo_t($ui, 'tri_link')) ?></nav>
 <header class="seo-hero">
   <h1><?= e(seo_t($ui, 'tri_link')) ?></h1>
   <p class="sub"><?= e(seo_t($ui, 'tri_hub_sub', ['n' => $n])) ?></p>
@@ -482,7 +482,7 @@ function seo_render_trivia_hub(array $data, array $byId, string $ui): void
   <a href="<?= e(seo_path($ui, 'wordmap')) ?>"><?= e(seo_t($ui, 'wm_link')) ?></a> ·
   <a href="<?= e(seo_path($ui, 'hanmap')) ?>"><?= e(seo_t($ui, 'hm_link')) ?></a> ·
   <a href="/sinosphere/" lang="en" dir="ltr">Sinosphere</a> ·
-  <a href="<?= e(seo_path($ui, '')) ?>"><?= e(seo_t($ui, 'home')) ?></a></p>
+  <a href="<?= e(seo_home($ui)) ?>"><?= e(seo_t($ui, 'home')) ?></a></p>
 
 <?php foreach (['wordmap' => 'tri_group_wm', 'hanmap' => 'tri_group_hm', 'namemap' => 'tri_group_nm', 'timemap' => 'tri_group_tm'] as $g => $key): if (!$groups[$g]) continue; ?>
 <section class="seo-section">

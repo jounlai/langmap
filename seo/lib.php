@@ -2501,7 +2501,10 @@ function seo_hreflang_code(string $ui): string
 function seo_path(string $ui, string $map, string $code = ''): string
 {
     if ($map === '') {
-        return '/' . $ui . '/';
+        // "Home" is the real front page (index.html, the hub), opened in this
+        // UI language. The old per-UI SEO hub /{ui}/ now 301s there (owner
+        // 2026-12-06: the breadcrumb's LangMap led to a bare link list).
+        return '/?ui=' . $ui;
     }
     $p = '/' . $ui . '/' . $map . '/';
     if ($code !== '') {
@@ -3499,7 +3502,7 @@ function seo_404(string $msg = 'Page not found', string $ui = 'en'): void
         // The maps themselves, as in every SEO page's footer: a mistyped map
         // address (/tree.htm, /wordmap.htm) ends here, and only the text
         // indexes were offered (r05).
-        . "<p><strong>" . e(seo_t($ui, 'open_map')) . ":</strong> <span lang=\"en\" dir=\"ltr\"><a href=\"/wordmap.html$uq\">Word Map</a> · <a href=\"/hanmap.html$uq\">Han Map</a> · <a href=\"/namemap.html$uq\">Name Map</a> · <a href=\"/timemap.html$uq\">Time Map</a> · <a href=\"/index.html$uq\">Word Order</a> · <a href=\"/tree.html$uq\">Tree</a></span></p>"
+        . "<p><strong>" . e(seo_t($ui, 'open_map')) . ":</strong> <span lang=\"en\" dir=\"ltr\"><a href=\"/wordmap.html$uq\">Word Map</a> · <a href=\"/hanmap.html$uq\">Han Map</a> · <a href=\"/namemap.html$uq\">Name Map</a> · <a href=\"/timemap.html$uq\">Time Map</a> · <a href=\"/ordermap.html$uq\">Word Order</a> · <a href=\"/tree.html$uq\">Tree</a> · <a href=\"/sinosphere/\">Sinosphere</a></span></p>"
         . "</main></body></html>";
 }
 
@@ -5777,7 +5780,8 @@ function seo_foot(string $ui = 'en'): void
     <a href="/namemap.html<?= $uq ?>">Name Map</a> &middot;
     <a href="/timemap.html<?= $uq ?>">Time Map</a> &middot;
     <a href="/ordermap.html<?= $uq ?>">Word Order</a> &middot;
-    <a href="/tree.html<?= $uq ?>">Tree</a></span></p>
+    <a href="/tree.html<?= $uq ?>">Tree</a> &middot;
+    <a href="/sinosphere/">Sinosphere</a></span></p>
   <p><?= e(seo_t($ui, 'foot')) ?></p>
   <p class="seo-foot-credit"><?= e(seo_t($ui, 'made_by')) ?>
     <a href="https://heuron.com" rel="noopener">Heuron Inc.</a> &middot;

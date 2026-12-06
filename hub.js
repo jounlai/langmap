@@ -98,7 +98,6 @@
     function renderToday() {
         var ids = Object.keys(D.words || {});
         var w = dayPick(ids, 1), ch = dayPick(D.han || [], 3), art = dayPick(D.trivia || [], 5);
-        var mapOf = { wordmap: 'wordmap.html', hanmap: 'hanmap.html', namemap: 'namemap.html', timemap: 'timemap.html' };
         var h = '';
         if (w) h += '<a class="hub-card" href="wordmap.html#w=' + encodeURIComponent(w) + '"><span class="c-k">' + esc(s('wod')) + '</span>'
             + '<span class="c-big" aria-hidden="true">' + D.words[w] + '</span><span class="c-t">' + esc(wl(w)) + '</span>'
@@ -106,7 +105,7 @@
         if (ch) h += '<a class="hub-card" href="hanmap.html#w=' + encodeURIComponent(ch) + '"><span class="c-k">' + esc(s('cod')) + '</span>'
             + '<span class="c-big c-han" lang="zh-Hant">' + esc(ch) + '</span><span class="c-s" lang="en">' + esc((D.hanGloss || {})[ch] || '') + '</span>'
             + '<span class="c-btn">' + esc(s('open')) + '</span></a>';
-        if (art) h += '<a class="hub-card" href="' + mapOf[art.m] + '#trivia=' + encodeURIComponent(art.id) + '"><span class="c-k">' + esc(s('rod')) + '</span>'
+        if (art) h += '<a class="hub-card" href="' + '/' + ui + '/trivia/' + encodeURIComponent(art.id) + '"><span class="c-k">' + esc(s('rod')) + '</span>'
             + '<span class="c-big" aria-hidden="true">' + art.i + '</span><span class="c-t">' + esc((I.trivia && I.trivia[art.id]) || art.id) + '</span></a>';
         h += '<a class="hub-card" href="wordmap.html?play=langle"><span class="c-k">' + esc(s('langle')) + '</span>'
             + '<span class="c-big" aria-hidden="true">🎯</span><span class="c-s">' + esc(s('langleS')) + '</span>'
@@ -135,14 +134,13 @@
         el('reads-tabs').innerHTML = tabs.map(function (t) {
             return '<button type="button" data-tab="' + t[0] + '" aria-pressed="' + (t[0] === readTab) + '">' + esc(t[1]) + '</button>';
         }).join('');
-        var mapOf = { wordmap: 'wordmap.html', hanmap: 'hanmap.html', namemap: 'namemap.html', timemap: 'timemap.html' };
         var list = (D.trivia || []).filter(function (a) { return readTab === 'all' || a.m === readTab; });
         // A different slice each day, so the section looks alive without a "popular" counter.
         var off = list.length ? (DAY * 13) % list.length : 0;
         list = list.slice(off).concat(list.slice(0, off));
         var n = showAllReads ? list.length : 12;
         el('hub-reads').innerHTML = list.slice(0, n).map(function (a) {
-            return '<a class="hub-read" href="' + mapOf[a.m] + '#trivia=' + encodeURIComponent(a.id) + '"><span class="r-i" aria-hidden="true">' + a.i + '</span>'
+            return '<a class="hub-read" href="' + '/' + ui + '/trivia/' + encodeURIComponent(a.id) + '"><span class="r-i" aria-hidden="true">' + a.i + '</span>'
                 + '<span class="r-t">' + esc((I.trivia && I.trivia[a.id]) || a.id) + '<span class="r-m">' + esc(navLabel(({ wordmap: 'word', hanmap: 'han', namemap: 'name', timemap: 'time' })[a.m])) + '</span></span></a>';
         }).join('');
         el('reads-all').href = '/' + ui + '/trivia/';
@@ -170,10 +168,9 @@
             var g = fold((D.hanGloss || {})[ch]);
             if (ch === q || (q.length > 2 && g.indexOf(q) >= 0)) hits.push({ s: ch === q ? 0 : 2, h: 'hanmap.html#w=' + encodeURIComponent(ch), e: ch, t: (D.hanGloss || {})[ch] || ch, k: navLabel('han') });
         });
-        var mapOf = { wordmap: 'wordmap.html', hanmap: 'hanmap.html', namemap: 'namemap.html', timemap: 'timemap.html' };
         (D.trivia || []).forEach(function (a) {
             var t = (I.trivia && I.trivia[a.id]) || '';
-            if (q.length > 1 && fold(t).indexOf(q) >= 0) hits.push({ s: 3, h: mapOf[a.m] + '#trivia=' + encodeURIComponent(a.id), e: a.i, t: t, k: (NAV.TRIVIA && (NAV.TRIVIA[ui] || NAV.TRIVIA.en)) || 'Trivia' });
+            if (q.length > 1 && fold(t).indexOf(q) >= 0) hits.push({ s: 3, h: '/' + ui + '/trivia/' + encodeURIComponent(a.id), e: a.i, t: t, k: (NAV.TRIVIA && (NAV.TRIVIA[ui] || NAV.TRIVIA.en)) || 'Trivia' });
         });
         hits.sort(function (x, y) { return x.s - y.s; });
         hits = hits.slice(0, 30); cur = -1;

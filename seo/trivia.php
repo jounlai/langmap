@@ -481,6 +481,7 @@ function seo_render_trivia_hub(array $data, array $byId, string $ui): void
 <p class="seo-crumbs"><?= e(seo_t($ui, 'see_also')) ?>:
   <a href="<?= e(seo_path($ui, 'wordmap')) ?>"><?= e(seo_t($ui, 'wm_link')) ?></a> ·
   <a href="<?= e(seo_path($ui, 'hanmap')) ?>"><?= e(seo_t($ui, 'hm_link')) ?></a> ·
+  <a href="/sinosphere/" lang="en" dir="ltr">Sinosphere</a> ·
   <a href="<?= e(seo_path($ui, '')) ?>"><?= e(seo_t($ui, 'home')) ?></a></p>
 
 <?php foreach (['wordmap' => 'tri_group_wm', 'hanmap' => 'tri_group_hm', 'namemap' => 'tri_group_nm', 'timemap' => 'tri_group_tm'] as $g => $key): if (!$groups[$g]) continue; ?>

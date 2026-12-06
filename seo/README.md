@@ -20,7 +20,7 @@ rich internal linking.
 /{ui}/hanmap/            Han Map language index (hub)
 /{ui}/trivia/{slug}      a single trivia article ("読み物")
 /{ui}/trivia/            article hub, grouped by map
-/{ui}/                   per-UI-language hub
+/{ui}/                   301 to the front page (/?ui={ui}); was a per-UI link list until 2026-12-06
 /sitemap-seo.xml         sitemap index (static sitemap-seo-index.xml, built by tools/build_seo_sitemaps.js) → gzipped parts
 ```
 

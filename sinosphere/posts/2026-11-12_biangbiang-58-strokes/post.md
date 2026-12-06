@@ -5,13 +5,15 @@ date: 2026-11-12
 fb: https://www.facebook.com/groups/763870134421875/posts/2418332212308984/
 tags: [characters, writing, culture, mandarin]
 hero: image1.jpg
-hero_alt: "Lid of a Japanese instant-noodle cup with the 58-stroke character biáng printed large in gold above a photo of wide Xi'an-style noodles"
+hero_alt: "Illustration of an instant-noodle lid with the 58-stroke character 𰻞 in gold above wide Xi'an-style noodles"
 lead:
   - In Xi'an, China, a humble bowl of noodles has a name written with one of the most complicated Chinese characters in everyday use.
   - Its traditional form has 58 strokes, combining horses, hearts, moons, and other familiar characters into one extraordinary symbol.
   - For years, computers couldn't properly handle it. Only in 2020 did the character finally receive an official place in Unicode.
 map_label: "Biáng on the Han Map"
 map_url: https://langmaps.com/hanmap.html#trivia=biang-noodles
+sources:
+  - "Hero image: AI-generated packaging illustration with the traditional biáng glyph (𰻞, U+30EDE) added in Plangothic."
 ---
 
 ## A bowl of noodles with an impossible name

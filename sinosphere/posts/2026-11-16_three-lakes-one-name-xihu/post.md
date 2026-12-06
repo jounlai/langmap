@@ -44,7 +44,7 @@ But how did three famous lakes end up with the same name?
 
 ## China: a lake that became a legend
 
-![West Lake in Hangzhou at sunset, with the Leifeng Pagoda on the far shore](image2.jpg "West Lake, Hangzhou, with the Leifeng Pagoda")
+![Illustration of West Lake in Hangzhou at sunset, with the Leifeng Pagoda on the far shore](image2.jpg "West Lake, Hangzhou, with the Leifeng Pagoda (AI-generated illustration)")
 
 Hangzhou's West Lake is one of China's most celebrated landscapes.
 
@@ -56,7 +56,7 @@ In 2011, West Lake became a UNESCO World Heritage Site.
 
 ## Vietnam: a lake that changed its name
 
-![Aerial view of Trấn Quốc Pagoda on its island in Hanoi's West Lake](image3.jpg "Hồ Tây, Hanoi, with Trấn Quốc Pagoda")
+![Aerial illustration of Trấn Quốc Pagoda on its island in Hanoi's West Lake](image3.jpg "Hồ Tây, Hanoi, with Trấn Quốc Pagoda (AI-generated illustration)")
 
 Hanoi's West Lake has a very different history.
 

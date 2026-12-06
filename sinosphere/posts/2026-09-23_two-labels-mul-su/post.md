@@ -16,6 +16,7 @@ map_url: https://langmaps.com/hanmap.html#trivia=korean-eumhun-tradition
 sources:
   - "Image 1: Han Seokbong Thousand Character Classic (1691), photo by the Ministry of Culture, Sports and Tourism of Korea, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:한석봉_천자문.jpg"
   - "Image 2: 三千字解音 Tam thiên tự giải âm (1831), scan by the Nom Foundation, public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:TamThienTuGiaiAm.jpg"
+  - "Image 3: Lu Deming, *Jingdian Shiwen*, vol. 30, 爾雅音義下, 釋獸第十八 (printed p. 1706, PDF p. 119). Public-domain scan from the National Library of China via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:NLC511-023031404035500-36039_經典釋文_18.pdf"
 ---
 
 ## Two labels for one character

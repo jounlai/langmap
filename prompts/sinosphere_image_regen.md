@@ -9,6 +9,8 @@
 - **AI生成だが要注意:** 2026-11-15 china-space-program-poetry の image1 には、実在の CASC ロゴ・「中国航天」の文字・国旗が描き込まれている。ロゴなしで作り直す場合のプロンプトも末尾に付けた。
 - 2026-11-16 の image4（西湖と富士山）は個人撮影の可能性がある。オーナーの写真ならこのままでよい。
 
+- **2026-12-06 差し替え完了:** 09-12 image1（中原音韻 明刻本 PD）、09-13 image1（開元通寶 CC BY-SA 3.0）、09-23 image3（經典釋文 PD）は出典付きの実物画像に、11-12 image1・11-15 image1（ロゴなし）・11-16 image2/image3 は AI 生成に差し替え、各 post.md に記載済み。残りは 11-16 image4（オーナー撮影なら不要）と 11-21 banqiao image1（元から出典あり）。
+
 ## 2026-09-12_zhongyuan-yinyun-rhyme-book-for-playwrights / image1.jpg
 
 写っているもの: Scan of the first text page of the Zhongyuan Yinyun (rhyme group 東鍾, level tone split 陰/陽, byline 高安挺齋周德清輯). Black-and-white binarized scan of a pre-modern woodblock edition (not the Siku Quanshu edition, whose byline reads 元 周德清 撰).

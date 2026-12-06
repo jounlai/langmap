@@ -12,6 +12,8 @@ lead:
   - The further China reaches into space, the more poetic its spacecraft names seem to become.
 map_label: '"月" across the Sinosphere'
 map_url: https://langmaps.com/hanmap.html#w=月
+sources:
+  - "Hero image: AI-generated illustration of Chang’e, the Jade Rabbit, and a fictional rocket and lunar lander."
 ---
 
 ## A space program written in poetry

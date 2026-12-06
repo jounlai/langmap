@@ -6,7 +6,7 @@ revised: 2026-11-23
 fb: https://www.facebook.com/groups/763870134421875/posts/2354856751989864/
 tags: [sound-change, history, pronunciation, mandarin, cantonese, min]
 hero: image1.jpg
-hero_alt: "First page of the Zhongyuan Yinyun: the rhyme group 東鍾, its level tone divided into 陰 and 陽, and the byline 高安挺齋周德清輯"
+hero_alt: "Opening spread of the Zhongyuan Yinyun rhyme tables: the rhyme group 東鍾, its level tone divided into 陰 and 陽, and the byline 高安挺齋周德清輯"
 lead:
   - In 1324 the dramatist Zhou Deqing finished the Zhongyuan Yinyun, a rhyme book for writers of Yuan opera.
   - It is the key document for the shift from Middle Chinese to early Mandarin.
@@ -14,6 +14,7 @@ lead:
 map_label: "Zhōngyuán Yīnyùn on the Han Map"
 map_url: https://langmaps.com/hanmap.html#trivia=ducai-yuan-zhongyuan-yinyun
 sources:
+  - "Hero image: *Zhongyuan Yinyun*, Ming woodblock edition, PDF page 12. Public-domain scan via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:ZHSY100287_中原音韻_元周德清撰_明刻本.pdf"
   - "Zhou Deqing, *Zhongyuan Yinyun* 中原音韻 (1324)"
   - "Jerry Norman, *Chinese* (Cambridge University Press, 1988)"
   - "William H. Baxter & Laurent Sagart, Old Chinese reconstruction v1.1 (2014), Middle Chinese notation"

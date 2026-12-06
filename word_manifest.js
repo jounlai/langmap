@@ -71,7 +71,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "People", ja: "人", ko: "사람", zh: "人", yue: "人", vi: "Con người", th: "ผู้คน", id: "Orang", hi: "लोग", de: "Menschen", fr: "Personnes", it: "Persone", es: "Personas", pt: "Pessoas", ru: "Люди", uk: "Люди", ar: "الناس", he: "אנשים", sw: "Watu"
         },
-        words: ["i", "you", "we", "person", "man", "woman", "child", "mother", "father", "grandmother", "uncle", "olderbrother", "daughter", "husband", "wife", "name", "language", "king"],
+        words: ["i", "you", "we", "who", "what", "person", "man", "woman", "child", "mother", "father", "grandmother", "uncle", "olderbrother", "daughter", "husband", "wife", "name", "language", "king"],
     },
     {
         key: "actions",
@@ -85,7 +85,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Qualities", ja: "性質", ko: "성질", zh: "性状", yue: "性質", vi: "Tính chất", th: "คุณลักษณะ", id: "Sifat", hi: "गुण", de: "Eigenschaften", fr: "Qualités", it: "Qualità", es: "Cualidades", pt: "Qualidades", ru: "Свойства", uk: "Властивості", ar: "الصفات", he: "תכונות", sw: "Sifa"
         },
-        words: ["big", "small", "long", "good", "new", "hot", "cold", "dry", "full"],
+        words: ["big", "small", "long", "round", "good", "new", "hot", "cold", "dry", "full"],
     },
     {
         key: "colour",
@@ -99,7 +99,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Numbers", ja: "数", ko: "수", zh: "数字", yue: "數字", vi: "Số", th: "ตัวเลข", id: "Angka", hi: "संख्याएँ", de: "Zahlen", fr: "Nombres", it: "Numeri", es: "Números", pt: "Números", ru: "Числа", uk: "Числа", ar: "الأعداد", he: "מספרים", sw: "Namba"
         },
-        words: ["one", "two", "three", "four", "five", "twenty", "hundred", "thousand", "n99"],
+        words: ["one", "two", "three", "four", "five", "twenty", "hundred", "thousand", "many", "all", "n99"],
     },
     {
         key: "time",
@@ -113,7 +113,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Food & drink", ja: "食べものと飲みもの", ko: "먹거리와 마실 것", zh: "饮食", yue: "飲食", vi: "Ăn uống", th: "อาหารและเครื่องดื่ม", id: "Makanan & minuman", hi: "खान-पान", de: "Essen & Trinken", fr: "Nourriture et boisson", it: "Cibo e bevande", es: "Comida y bebida", pt: "Comida e bebida", ru: "Еда и напитки", uk: "Їжа й напої", ar: "الطعام والشراب", he: "אוכל ושתייה", sw: "Chakula na vinywaji"
         },
-        words: ["rice", "bread", "cheese", "butter", "milk", "meat", "honey", "salt", "sugar", "potato", "tomato", "chili", "maize", "orange", "pineapple", "sushi", "chocolate", "cottoncandy", "tea", "bubbletea", "coffee", "wine", "tobacco"],
+        words: ["rice", "bread", "cheese", "butter", "grease", "milk", "meat", "honey", "salt", "sugar", "potato", "tomato", "chili", "maize", "orange", "pineapple", "sushi", "chocolate", "cottoncandy", "tea", "bubbletea", "coffee", "wine", "tobacco"],
     },
     {
         key: "made",

@@ -43,7 +43,7 @@ URL は `https://langmaps.com/sinosphere/<slug>.html`。slug は公開後に変�
 
    **LangMap グループからは Claude in Chrome で書き出す**（WSL では Claude Code から Chrome を操作できないため）。
    [`prompts/sinosphere_fb_export.md`](../prompts/sinosphere_fb_export.md) を Chrome の Claude 拡張に渡すと、
-   プロのダッシュボードのコンテンツライブラリから自分の投稿を集め、本文と画像 URL をまとめた `langmap_fb_posts.json` がダウンロードされる（ライブラリが使えなければグループから）。対象は「サイトの最新記事より新しい投稿」で、拡張が langmaps.com/sinosphere/ を見て基準日を決める。画像 URL には期限があるので、早めに取り込む。
+   プロのダッシュボードのコンテンツライブラリから自分の投稿を集め、本文と画像 URL をまとめた `langmap_fb_posts.json` がダウンロードされる（ライブラリが使えなければグループから）。対象は「サイトの最新記事の日付以降の投稿」で、拡張が langmaps.com/sinosphere/ を見て基準日を決める（サイトに既にある記事も集め、取り込み時に投稿 URL だけ結びつける）。画像 URL には期限があるので、早めに取り込む。
 
 2. **取り込む。**
    ```bash

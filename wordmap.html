@@ -1797,6 +1797,16 @@
                 Georgia, "Times New Roman", serif;
         }
         .lang-info-panel table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+        .lang-info-panel tbody.li-shut tr:not(.li-cat-h) { display: none; }
+        .lang-info-panel .li-cat-h th { padding: 0; text-align: start; }
+        .lang-info-panel .li-cat-btn { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 6px; width: 100%; padding: 7px 2px; margin-top: 2px; border-top: 1px solid #eee; font-size: 13px; font-weight: 600; color: #3c4043; cursor: pointer; }
+        .lang-info-panel .li-cat-btn:hover { color: #1a73e8; }
+        .lang-info-panel .li-cat-btn:focus-visible { outline: 2px solid #1a73e8; outline-offset: 1px; }
+        .lang-info-panel .li-cat-arrow { display: inline-block; font-size: 10px; color: #80868b; transition: transform .15s; }
+        .lang-info-panel tbody.li-cat:not(.li-shut) .li-cat-arrow { transform: rotate(90deg); }
+        [dir=rtl] .lang-info-panel tbody.li-shut .li-cat-arrow, .lang-info-panel[dir=rtl] tbody.li-shut .li-cat-arrow { transform: scaleX(-1); }
+        .lang-info-panel .li-cat-n { font-weight: 400; color: #80868b; font-size: 12px; }
+        .lang-info-panel tr.li-cur td { background: #e8f0fe; }
         .lang-info-panel td { padding: 4px 0; padding-inline-end: 10px; vertical-align: middle; }
         /* Labels wrap (de/sw "Mpangilio wa Maneno" pushed the table past the panel, r18). */
         .lang-info-panel td:first-child { font-weight: 600; color: #555; width: 90px; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; padding-inline-end: 14px; }
@@ -10029,6 +10039,19 @@
                  + `</span></a>`;
         }
 
+        // Word-table sections in the language panel (see renderLangInfo).
+        // Remembered for the session so switching languages keeps the reader's
+        // choice; a section never touched follows the map's current word.
+        const _liOpen = new Set(), _liClosed = new Set();
+        document.addEventListener('click', function (ev) {
+            const b = ev.target && ev.target.closest && ev.target.closest('.li-cat-btn');
+            if (!b) return;
+            const tb = b.closest('tbody.li-cat'); if (!tb) return;
+            const shut = !tb.classList.toggle('li-shut');
+            const k = tb.dataset.cat;
+            if (shut) { _liOpen.add(k); _liClosed.delete(k); } else { _liClosed.add(k); _liOpen.delete(k); }
+            b.setAttribute('aria-expanded', String(shut));
+        });
         function renderLangInfo(code) {
             const lang = LANG_DATA[code];
             if (!lang) return;
@@ -10384,6 +10407,12 @@
             // Khitan small script, Sawndip for Zhuang). Shown as a second
             // line below the main word when present.
             const altWF = lang.altWordForms || {};
+            // Rows per word first, then laid out in the word picker's
+            // categories as collapsible sections: 226 words in one flat table
+            // made the panel a very long scroll (owner 2026-12-06). The
+            // section holding the map's current word opens; the rest are
+            // one line each, and what the reader opens stays open (_liOpen).
+            const rowOf = {};
             for (const w of WORD_LIST) {
                 const entry = lang.words[w.id];
                 if (entry) {
@@ -10391,7 +10420,7 @@
                     const wLabel = (uiLang === 'en' ? w.label.en : localWord);
                     if (isUnattestedEntry(entry)) {
                         const unattLabel = UNATTESTED_LABEL[uiLang] || UNATTESTED_LABEL[uiLang.split('_')[0]] || UNATTESTED_LABEL.en;
-                        html += `<tr><td>${escapeHtml(wLabel)}</td><td colspan="2" style="color:#5f6368;font-size:11px;font-style:italic">— (${escapeHtml(unattLabel)})</td></tr>`;
+                        rowOf[w.id] = `<tr><td>${escapeHtml(wLabel)}</td><td colspan="2" style="color:#5f6368;font-size:11px;font-style:italic">— (${escapeHtml(unattLabel)})</td></tr>`;
                     } else {
                         const ev = wEv[w.id];
                         // Audit Task 101: evidence markers are keyboard-accessible.
@@ -10421,9 +10450,25 @@
                         // this column is not always phonemic — for a row marked
                         // phonetic or romanization the slashes were simply wrong.
                         // The compare table already renders it bare.
-                        html += `<tr data-ipa="${escapeHtml(entry[1] || '')}" data-word="${escapeHtml(entry[0])}"><td>${escapeHtml(wLabel)}</td><td><span class="wm-form" dir="auto">${escapeHtml(entry[0])}</span>${evMark}${altLine}</td><td style="${ipaStyle}"><span class="wm-ipa${entry[1] ? '' : ' ipa-unknown'}"${entry[1] ? '' : ` title="${escapeHtml(wt('ipaUnknown'))}"`}>${entry[1] ? escapeHtml(entry[1]) : '?'}</span></td></tr>`;
+                        rowOf[w.id] = `<tr${w.id === currentWord ? ' class="li-cur"' : ''} data-ipa="${escapeHtml(entry[1] || '')}" data-word="${escapeHtml(entry[0])}"><td>${escapeHtml(wLabel)}</td><td><span class="wm-form" dir="auto">${escapeHtml(entry[0])}</span>${evMark}${altLine}</td><td style="${ipaStyle}"><span class="wm-ipa${entry[1] ? '' : ' ipa-unknown'}"${entry[1] ? '' : ` title="${escapeHtml(wt('ipaUnknown'))}"`}>${entry[1] ? escapeHtml(entry[1]) : '?'}</span></td></tr>`;
                     }
                 }
+            }
+            const _cats = (typeof WORD_CATEGORIES !== 'undefined' && Array.isArray(WORD_CATEGORIES)) ? WORD_CATEGORIES.map(c => ({ key: c.key, label: c.label || {}, words: c.words })) : [];
+            const _placed = new Set(); _cats.forEach(c => c.words.forEach(id => _placed.add(id)));
+            const _rest = WORD_LIST.map(w => w.id).filter(id => !_placed.has(id));
+            if (_rest.length) _cats.push({ key: '_other', label: {}, words: _rest });
+            if (!_cats.length) _cats.push({ key: '_all', label: {}, words: WORD_LIST.map(w => w.id) });
+            const _curCat = (_cats.find(c => c.words.includes(currentWord)) || {}).key;
+            const _single = _cats.length === 1;
+            for (const c of _cats) {
+                const rows = c.words.filter(id => rowOf[id]);
+                if (!rows.length) continue;
+                const open = _single || _liOpen.has(c.key) || (!_liClosed.has(c.key) && c.key === _curCat);
+                const lbl = c.label[uiLang] || c.label[uiLang.split('_')[0]] || c.label.en || (wt('otherWords') || '…');
+                html += `<tbody class="li-cat${open ? '' : ' li-shut'}" data-cat="${escapeHtml(c.key)}">`;
+                if (!_single) html += `<tr class="li-cat-h"><th colspan="3"><button type="button" class="li-cat-btn" aria-expanded="${open}"><span class="li-cat-arrow" aria-hidden="true">▸</span>${escapeHtml(lbl)} <span class="li-cat-n">${rows.length}</span></button></th></tr>`;
+                html += rows.map(id => rowOf[id]).join('') + '</tbody>';
             }
             html += '</table>';
             // Phase 3b (Session 37): genealogical context — ancestors (for modern lang)

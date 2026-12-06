@@ -13,6 +13,9 @@ lead:
   - The same problem, learning Chinese characters without speaking Chinese, produced four different solutions.
 map_label: "물 수: the Korean gloss-and-sound tradition"
 map_url: https://langmaps.com/hanmap.html#trivia=korean-eumhun-tradition
+sources:
+  - "Image 1: Han Seokbong Thousand Character Classic (1691), photo by the Ministry of Culture, Sports and Tourism of Korea, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:한석봉_천자문.jpg"
+  - "Image 2: 三千字解音 Tam thiên tự giải âm (1831), scan by the Nom Foundation, public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:TamThienTuGiaiAm.jpg"
 ---
 
 ## Two labels for one character

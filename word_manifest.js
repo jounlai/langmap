@@ -36,14 +36,14 @@ const WORD_CATEGORIES = [
         label: {
             en: "Sky & weather", ja: "空と天気", ko: "하늘과 날씨", zh: "天空与天气", yue: "天空同天氣", vi: "Bầu trời và thời tiết", th: "ท้องฟ้าและอากาศ", id: "Langit & cuaca", hi: "आकाश और मौसम", de: "Himmel & Wetter", fr: "Ciel et météo", it: "Cielo e meteo", es: "Cielo y tiempo", pt: "Céu e tempo", ru: "Небо и погода", uk: "Небо й погода", ar: "السماء والطقس", he: "שמיים ומזג אוויר", sw: "Anga na hali ya hewa"
         },
-        words: ["water", "fire", "sun", "moon", "star", "milkyway", "shootingstar", "cloud", "rain", "rainbow", "thunder", "snow", "ice", "wind", "smoke", "ash"],
+        words: ["water", "fire", "sun", "moon", "sky", "star", "milkyway", "shootingstar", "cloud", "rain", "rainbow", "thunder", "snow", "ice", "wind", "smoke", "ash"],
     },
     {
         key: "land",
         label: {
             en: "Land & sea", ja: "大地と海", ko: "땅과 바다", zh: "大地与海洋", yue: "大地同海", vi: "Đất và biển", th: "แผ่นดินและทะเล", id: "Daratan & laut", hi: "धरती और समुद्र", de: "Land & Meer", fr: "Terre et mer", it: "Terra e mare", es: "Tierra y mar", pt: "Terra e mar", ru: "Земля и море", uk: "Земля й море", ar: "اليابسة والبحر", he: "יבשה וים", sw: "Nchi kavu na bahari"
         },
-        words: ["earth", "stone", "sand", "mountain", "island", "sea", "river", "earthquake", "east"],
+        words: ["earth", "stone", "sand", "mountain", "island", "sea", "lake", "river", "earthquake", "east"],
     },
     {
         key: "nature",
@@ -78,7 +78,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Actions", ja: "動作", ko: "동작", zh: "动作", yue: "動作", vi: "Hành động", th: "การกระทำ", id: "Tindakan", hi: "क्रियाएँ", de: "Handlungen", fr: "Actions", it: "Azioni", es: "Acciones", pt: "Ações", ru: "Действия", uk: "Дії", ar: "الأفعال", he: "פעולות", sw: "Vitendo"
         },
-        words: ["eat", "drink", "sleep", "see", "hear", "say", "know", "laugh", "come", "walk", "sit", "stand", "lie", "swim", "fly", "give", "bite", "burn", "kill", "die"],
+        words: ["eat", "drink", "sleep", "see", "hear", "say", "know", "laugh", "sing", "come", "walk", "sit", "stand", "lie", "swim", "wash", "fly", "give", "bite", "burn", "kill", "die"],
     },
     {
         key: "qualities",
@@ -106,7 +106,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Time", ja: "時と曜日", ko: "시간과 요일", zh: "时间与星期", yue: "時間同星期", vi: "Thời gian", th: "เวลาและวัน", id: "Waktu & hari", hi: "समय और दिन", de: "Zeit & Wochentage", fr: "Temps et jours", it: "Tempo e giorni", es: "Tiempo y días", pt: "Tempo e dias", ru: "Время и дни", uk: "Час і дні", ar: "الوقت والأيام", he: "זמן וימים", sw: "Wakati na siku"
         },
-        words: ["night", "yesterday", "tomorrow", "week", "monday", "tuesday", "wednesday", "friday", "saturday", "sunday"],
+        words: ["year", "night", "yesterday", "tomorrow", "week", "monday", "tuesday", "wednesday", "friday", "saturday", "sunday"],
     },
     {
         key: "home",
@@ -120,7 +120,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Home & things people made", ja: "家と人のつくったもの", ko: "집과 사람이 만든 것", zh: "家居与人造之物", yue: "屋企同人整嘅嘢", vi: "Nhà cửa và đồ người làm ra", th: "บ้านและสิ่งที่มนุษย์สร้าง", id: "Rumah & buatan manusia", hi: "घर और मानव-निर्मित वस्तुएँ", de: "Haus & von Menschen Gemachtes", fr: "Maison et objets fabriqués", it: "Casa e cose fatte dall'uomo", es: "Casa y cosas hechas por el hombre", pt: "Casa e coisas feitas pelo homem", ru: "Дом и вещи, сделанные людьми", uk: "Дім і речі, зроблені людьми", ar: "البيت وما صنعه الإنسان", he: "בית ודברים שאדם עשה", sw: "Nyumba na vitu vilivyotengenezwa na watu"
         },
-        words: ["house", "road", "window", "mirror", "soap", "wheel", "iron", "gold", "silk", "cotton", "money", "paper", "book", "computer", "mobilephone", "wifi", "usbstick", "atsign"],
+        words: ["house", "road", "window", "mirror", "soap", "wheel", "iron", "gold", "silk", "cotton", "rope", "money", "paper", "book", "computer", "mobilephone", "wifi", "usbstick", "atsign"],
     },
     {
         key: "greetings",

@@ -113,6 +113,9 @@ const MIXED_OK = {
   // Gap rally R02, 2026-11-17.
   qxs: 'Sun 1991 transcription uses IPA χ',
   cng: 'Sun 1991 transcription uses IPA χ',
+  // Bonan (Bao'an) is written as ABVD / Robbeets transcribe it, with IPA χ (χəra); lake χu is a
+  // short word of only χ and a vowel, which reads as Greek. 2026-12-07, review 887.
+  peh: 'ABVD/Robbeets transcription uses IPA χ',
   // Sogdian is cited in the standard scholarly transliteration (Gharib, Sims-Williams), which
   // writes β γ δ θ with Greek letters inside Latin text. r108, 2026-10-15.
   sog: 'Sogdian transliteration uses Greek β γ δ θ by convention',

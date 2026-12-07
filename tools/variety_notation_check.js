@@ -58,6 +58,7 @@ const ALLOW = {
     'pt_br|sushi': 'BP suˈʃi against EP ˈsuʃi — real placement difference',
     'pt_br|wine': 'BP nasalises the vowel before ɲ (ˈvĩɲu); EP and the African varieties do not — real (hand-set 2026-10-06)',
     'pt_br|china': 'BP nasalises the vowel before n (ˈʃĩnɐ, as the row writes nome ˈnõmi); EP and the African varieties do not — real (2026-10-25)',
+    'pt_br|year': 'BP nasalises the vowel before n (ˈɐ̃nu, as the row writes ˈʃĩnɐ and ˈnõmi); EP and the African varieties do not — real (batch 11, 2026-12-07)',
     'en_sg|fire': 'Singapore English breaks fire into two syllables, [ˈfaɪ.ə] (en.wikipedia Singapore English) — real',
     'ar_eg|four': 'Egyptian stresses the heavy penult (ʔarˈbaʕa, Wiktionary); Levantine and Gulf stress the first syllable — real',
 };

@@ -1,0 +1,865 @@
+/**
+ * sing — new basic word (2026-12-07). Cells drafted by family, each source reopened by a check.
+ * Routes by etymon to follow in a separate pass; until then every cell is `plain`.
+ */
+WORDS.sing = {
+  partial: true,
+  emoji: "🎤",
+  label: {
+    en: "Sing",
+    ja: "歌う",
+    ko: "노래하다",
+    zh: "唱",
+    yue: "唱",
+    vi: "Hát",
+    th: "ร้องเพลง",
+    id: "Bernyanyi",
+    hi: "गाना",
+    de: "Singen",
+    fr: "Chanter",
+    it: "Cantare",
+    es: "Cantar",
+    es_eu: "Cantar",
+    es_mx: "Cantar",
+    pt: "Cantar",
+    pt_eu: "Cantar",
+    pt_br: "Cantar",
+    ru: "Петь",
+    uk: "Співати",
+    ar: "غنّى",
+    he: "לשיר",
+    sw: "Kuimba",
+  },
+  definition: {
+    en: "Sing — to make music with the voice (to sing a song). The everyday verb; not \"chant\" or \"recite\" where those are different words, and not a bird's \"call\" where that is a different word.",
+    ja: "歌う — 声で音楽を奏でること（歌を歌う）。日常の動詞で、「唱える」「吟じる」が別の語ならそれではなく、鳥の「鳴く」が別の語ならそれでもない。",
+    ko: "노래하다 — 목소리로 음악을 내는 것(노래를 부르다). 일상적인 동사이며, '읊다'나 '외다'가 다른 말이면 그것이 아니고, 새의 '울다'가 다른 말이면 그것도 아니다.",
+    zh: "唱——用嗓音发出音乐（唱一首歌）。日常动词；若“吟诵”“念”另有其词，则不是它们；若鸟“叫”另有其词，也不是它。",
+    yue: "唱——用把聲發出音樂（唱一首歌）。日常動詞；如果「吟誦」「念」另有詞，就唔係佢哋；如果雀仔「叫」另有詞，亦唔係嗰個。",
+    vi: "Hát — tạo ra âm nhạc bằng giọng (hát một bài hát). Động từ thông dụng; không phải \"ngâm\" hay \"tụng\" nếu đó là từ khác, cũng không phải chim \"hót\" nếu đó là từ khác.",
+    th: "ร้องเพลง — ทำดนตรีด้วยเสียง (ร้องเพลงหนึ่งเพลง) เป็นคำกริยาที่ใช้ทั่วไป ไม่ใช่ \"สวด\" หรือ \"ท่อง\" หากเป็นคนละคำ และไม่ใช่นก \"ร้อง\" หากเป็นคนละคำ",
+    id: "Bernyanyi — membuat musik dengan suara (menyanyikan lagu). Kata kerja sehari-hari; bukan \"melantunkan\" atau \"membaca\" bila itu kata lain, dan bukan burung \"berkicau\" bila itu kata lain.",
+    hi: "गाना — आवाज़ से संगीत बनाना (एक गीत गाना)। रोज़मर्रा की क्रिया; \"जपना\" या \"पाठ करना\" अगर अलग शब्द हैं तो वे नहीं, और चिड़िया का \"चहकना\" अगर अलग शब्द है तो वह भी नहीं।",
+    de: "Singen — mit der Stimme Musik machen (ein Lied singen). Das Alltagsverb; nicht „rezitieren“ oder „psalmodieren“, wo das eigene Wörter sind, und nicht das „Rufen“ eines Vogels, wo das ein eigenes Wort ist.",
+    fr: "Chanter — faire de la musique avec la voix (chanter une chanson). Le verbe courant ; pas « psalmodier » ou « réciter » là où ce sont d'autres mots, ni le « cri » d'un oiseau là où c'est un autre mot.",
+    it: "Cantare — fare musica con la voce (cantare una canzone). Il verbo comune; non «salmodiare» o «recitare» dove sono altre parole, né il «verso» di un uccello dove è un'altra parola.",
+    es: "Cantar — hacer música con la voz (cantar una canción). El verbo común; no «salmodiar» o «recitar» donde son otras palabras, ni el «gorjeo» de un pájaro donde es otra palabra.",
+    es_eu: "Cantar — hacer música con la voz (cantar una canción). El verbo común; no «salmodiar» o «recitar» donde son otras palabras, ni el «gorjeo» de un pájaro donde es otra palabra.",
+    es_mx: "Cantar — hacer música con la voz (cantar una canción). El verbo común; no «salmodiar» o «recitar» donde son otras palabras, ni el «gorjeo» de un pájaro donde es otra palabra.",
+    pt: "Cantar — fazer música com a voz (cantar uma canção). O verbo comum; não «salmodiar» ou «recitar» onde são outras palavras, nem o «piar» de um pássaro onde é outra palavra.",
+    pt_eu: "Cantar — fazer música com a voz (cantar uma canção). O verbo comum; não «salmodiar» ou «recitar» onde são outras palavras, nem o «piar» de um pássaro onde é outra palavra.",
+    pt_br: "Cantar — fazer música com a voz (cantar uma canção). O verbo comum; não «salmodiar» ou «recitar» onde são outras palavras, nem o «piar» de um pássaro onde é outra palavra.",
+    ru: "Петь — издавать голосом музыку (петь песню). Обиходный глагол; не «читать нараспев» или «декламировать», если это другие слова, и не птичье «кричать», если это другое слово.",
+    uk: "Співати — видавати голосом музику (співати пісню). Звичайне дієслово; не «читати наспів» чи «декламувати», якщо це інші слова, і не пташине «кричати», якщо це інше слово.",
+    ar: "غنّى — أن يُخرج الإنسان الموسيقى بصوته (غنّى أغنية). الفعل الشائع؛ ليس «رتّل» أو «أنشد» إن كانتا كلمتين أخريين، ولا «تغريد» الطائر إن كان كلمة أخرى.",
+    he: "לשיר — להפיק מוזיקה בקול (לשיר שיר). הפועל היומיומי; לא «לזמר בטקס» או «לדקלם» אם אלה מילים אחרות, ולא «ציוץ» של ציפור אם זו מילה אחרת.",
+    sw: "Kuimba — kutoa muziki kwa sauti (kuimba wimbo). Kitenzi cha kawaida; si «kughani» au «kukariri» ikiwa ni maneno mengine, wala si «kulia» kwa ndege ikiwa ni neno jingine.",
+  },
+  family: {
+    acf: "plain",
+    ady: "plain",
+    af: "plain",
+    aii: "plain",
+    ain: "plain",
+    an: "plain",
+    ang: "plain",
+    ani: "plain",
+    apw: "plain",
+    aqc: "plain",
+    ar: "plain",
+    ar_jo: "plain",
+    ar_ma: "plain",
+    arn: "plain",
+    as: "plain",
+    ast: "plain",
+    av: "plain",
+    ba: "plain",
+    bar: "plain",
+    bdk: "plain",
+    be: "plain",
+    bg: "plain",
+    blc: "plain",
+    blr: "plain",
+    bn: "plain",
+    br: "plain",
+    bs: "plain",
+    bsk: "plain",
+    bum: "plain",
+    bxd: "plain",
+    bxr: "plain",
+    ca: "plain",
+    ca_va: "plain",
+    cak: "plain",
+    cbk: "plain",
+    cdo: "plain",
+    ce: "plain",
+    ceb: "plain",
+    cgg: "plain",
+    cho: "plain",
+    cjy: "plain",
+    clk: "plain",
+    co: "plain",
+    crs: "plain",
+    crt: "plain",
+    cs: "plain",
+    csb: "plain",
+    cu: "plain",
+    cuk: "plain",
+    cv: "plain",
+    cy: "plain",
+    da: "plain",
+    dak: "plain",
+    dar: "plain",
+    ddo: "plain",
+    de: "plain",
+    de_at: "plain",
+    de_ch: "plain",
+    de_lu: "plain",
+    dsb: "plain",
+    dta: "plain",
+    ebu: "plain",
+    ee: "plain",
+    egl: "plain",
+    el: "plain",
+    el_grc: "plain",
+    el_koi: "plain",
+    emp: "plain",
+    en: "plain",
+    en_aave: "plain",
+    en_app: "plain",
+    en_au: "plain",
+    en_brum: "plain",
+    en_ca: "plain",
+    en_ck: "plain",
+    en_est: "plain",
+    en_geordie: "plain",
+    en_ie: "plain",
+    en_in: "plain",
+    en_jam: "plain",
+    en_ke: "plain",
+    en_manc: "plain",
+    en_my: "plain",
+    en_ng: "plain",
+    en_ng2: "plain",
+    en_nz: "plain",
+    en_ph: "plain",
+    en_sco: "plain",
+    en_scouse: "plain",
+    en_sg: "plain",
+    en_south: "plain",
+    en_us: "plain",
+    en_wc: "plain",
+    en_wls: "plain",
+    en_yk: "plain",
+    en_za: "plain",
+    enm: "plain",
+    eo: "plain",
+    ers: "plain",
+    es: "plain",
+    es_an: "plain",
+    es_ar: "plain",
+    es_bo: "plain",
+    es_cl: "plain",
+    es_co: "plain",
+    es_cr: "plain",
+    es_cu: "plain",
+    es_do: "plain",
+    es_ec: "plain",
+    es_gt: "plain",
+    es_hn: "plain",
+    es_mx: "plain",
+    es_ni: "plain",
+    es_pa: "plain",
+    es_pe: "plain",
+    es_pr: "plain",
+    es_py: "plain",
+    es_sv: "plain",
+    es_uy: "plain",
+    es_ve: "plain",
+    et: "plain",
+    ewo: "plain",
+    fa: "plain",
+    fi: "plain",
+    fo: "plain",
+    fr: "plain",
+    fr_af: "plain",
+    fr_be: "plain",
+    fr_ch: "plain",
+    fr_ci: "plain",
+    fr_cm: "plain",
+    fr_ht: "plain",
+    fr_lu: "plain",
+    fr_qc: "plain",
+    fr_sn: "plain",
+    frr_amr: "plain",
+    fur: "plain",
+    fy: "plain",
+    ga: "plain",
+    gan: "plain",
+    gcf: "plain",
+    gcr: "plain",
+    gd: "plain",
+    gez: "plain",
+    gil: "plain",
+    gl: "plain",
+    gld: "plain",
+    gmh: "plain",
+    gn: "plain",
+    goh: "plain",
+    gsw: "plain",
+    gu: "plain",
+    guz: "plain",
+    ha: "plain",
+    hak_cn: "plain",
+    hay: "plain",
+    hch: "plain",
+    he: "plain",
+    hi: "plain",
+    hr: "plain",
+    hsb: "plain",
+    hsn: "plain",
+    ht: "plain",
+    hu: "plain",
+    huz: "plain",
+    hy: "plain",
+    hy_grab: "plain",
+    hyw: "plain",
+    ia: "plain",
+    id: "plain",
+    ilo: "plain",
+    inh: "plain",
+    io: "plain",
+    is: "plain",
+    it: "plain",
+    itl: "plain",
+    izh: "plain",
+    ja: "plain",
+    ja_hak: "plain",
+    ja_heian: "plain",
+    jam: "plain",
+    jbo: "plain",
+    jiu: "plain",
+    jmc: "plain",
+    jup: "plain",
+    ka: "plain",
+    kam: "plain",
+    kca: "plain",
+    kde: "plain",
+    kea: "plain",
+    kek: "plain",
+    ket: "plain",
+    kg: "plain",
+    khb: "plain",
+    kj: "plain",
+    kjg: "plain",
+    kjh: "plain",
+    kjj: "plain",
+    kl: "plain",
+    km: "plain",
+    kmc: "plain",
+    kn: "plain",
+    ko: "plain",
+    ko_bus: "plain",
+    koi: "plain",
+    kpj: "plain",
+    kpv: "plain",
+    kr: "plain",
+    krc: "plain",
+    krl: "plain",
+    ksb: "plain",
+    kum: "plain",
+    kw: "plain",
+    ky: "plain",
+    la: "plain",
+    lad: "plain",
+    lb: "plain",
+    lbe: "plain",
+    lez: "plain",
+    lg: "plain",
+    lij: "plain",
+    liv: "plain",
+    lkt: "plain",
+    lmo: "plain",
+    ln: "plain",
+    lt: "plain",
+    ltg: "plain",
+    lus: "plain",
+    lv: "plain",
+    mas: "plain",
+    mdf: "plain",
+    mfe: "plain",
+    mg: "plain",
+    mhr: "plain",
+    mi: "plain",
+    mk: "plain",
+    ml: "plain",
+    mlm: "plain",
+    mn: "plain",
+    mnc: "plain",
+    moc: "plain",
+    mqy: "plain",
+    mr: "plain",
+    mra: "plain",
+    mrj: "plain",
+    ms: "plain",
+    mt: "plain",
+    myv: "plain",
+    nan: "plain",
+    nan_xm: "plain",
+    nap: "plain",
+    nci: "plain",
+    nds: "plain",
+    ne: "plain",
+    nha: "plain",
+    nio: "plain",
+    niv: "plain",
+    nl: "plain",
+    nl_be: "plain",
+    nmf: "plain",
+    nn: "plain",
+    no: "plain",
+    nog: "plain",
+    non: "plain",
+    nrf: "plain",
+    nso: "plain",
+    ny: "plain",
+    nyn: "plain",
+    nyo: "plain",
+    oc: "plain",
+    och: "plain",
+    olo: "plain",
+    om: "plain",
+    or: "plain",
+    orh: "plain",
+    os: "plain",
+    osp: "plain",
+    osx: "plain",
+    ote: "plain",
+    p_dra: "plain",
+    pa: "plain",
+    pao: "plain",
+    pap: "plain",
+    paus: "plain",
+    pban: "plain",
+    pbb: "plain",
+    pdc: "plain",
+    pl: "plain",
+    plg: "plain",
+    pll: "plain",
+    pms: "plain",
+    pon: "plain",
+    ppl: "plain",
+    prs: "plain",
+    pt: "plain",
+    pt_ao: "plain",
+    pt_br: "plain",
+    pt_cv: "plain",
+    pt_mo: "plain",
+    pt_mz: "plain",
+    qu: "plain",
+    quy: "plain",
+    quz: "plain",
+    rim: "plain",
+    rm: "plain",
+    rmy: "plain",
+    ro: "plain",
+    rsk: "plain",
+    rtm: "plain",
+    ru: "plain",
+    rup: "plain",
+    sa: "plain",
+    sa_edu: "plain",
+    sah: "plain",
+    sat: "plain",
+    sbp: "plain",
+    sc: "plain",
+    scn: "plain",
+    sd: "plain",
+    se: "plain",
+    sel: "plain",
+    sga: "plain",
+    si: "plain",
+    sjd: "plain",
+    sk: "plain",
+    sl: "plain",
+    sm: "plain",
+    sma: "plain",
+    smj: "plain",
+    smn: "plain",
+    sms: "plain",
+    sn: "plain",
+    sq: "plain",
+    sr: "plain",
+    srm: "plain",
+    srn: "plain",
+    ssf: "plain",
+    st: "plain",
+    stq: "plain",
+    suk: "plain",
+    sv: "plain",
+    sw: "plain",
+    swb: "plain",
+    syc: "plain",
+    szl: "plain",
+    ta: "plain",
+    te: "plain",
+    th: "plain",
+    tl: "plain",
+    tlh: "plain",
+    to: "plain",
+    tob: "plain",
+    tpn: "plain",
+    tpy: "plain",
+    tr: "plain",
+    tsi: "plain",
+    tt: "plain",
+    ttj: "plain",
+    tue: "plain",
+    tum: "plain",
+    ty: "plain",
+    tyv: "plain",
+    tzm: "plain",
+    udi: "plain",
+    udm: "plain",
+    uk: "plain",
+    ur: "plain",
+    ve: "plain",
+    vec: "plain",
+    vep: "plain",
+    vi: "plain",
+    vi_c: "plain",
+    vi_nom: "plain",
+    vi_s: "plain",
+    vo: "plain",
+    vro: "plain",
+    wa: "plain",
+    wuu_sz: "plain",
+    wuu_wz: "plain",
+    xal: "plain",
+    xh: "plain",
+    xog: "plain",
+    yao: "plain",
+    yi: "plain",
+    ykg: "plain",
+    yo: "plain",
+    yrk: "plain",
+    yrl: "plain",
+    yue: "plain",
+    za: "plain",
+    zdj: "plain",
+    zh: "plain",
+    zh_cd: "plain",
+    zh_db: "plain",
+    zh_jn: "plain",
+    zh_nj: "plain",
+    zh_sc: "plain",
+    zh_tw: "plain",
+    zh_xa: "plain",
+    zu: "plain",
+  },
+  routes: {
+    plain: {"color":"#94a3b8","emoji":"🔤","en":"a word of its own","ja":"固有の語","ko":"고유어","zh":"自有的词","yue":"自有嘅詞","vi":"từ riêng","th":"คำเฉพาะของภาษา","id":"kata tersendiri","hi":"अपना अलग शब्द","de":"ein eigenes Wort","fr":"un mot propre","it":"una parola propria","es":"una palabra propia","pt":"uma palavra própria","ru":"собственное слово","uk":"власне слово","ar":"كلمة خاصة","he":"מילה משלה","sw":"neno lake lenyewe"},
+  },
+  data: {
+    acf: ["chanté", "ʃãte"],  // en.Wiktionary Antillean Creole entry "chanté" + IPA from spelling as row manjé mãʒe
+    ady: ["орэд къэӏон", "warad qaʔʷan"],  // NorthEuraLex орэ́д къэӏо́н [warad + qaʔʷan] (Adyghe, sing)
+    af: ["sing", "səŋ"],  // Wiktionary Afrikaans 'sing' /səŋ/ 'to sing'; Afrikaans Swadesh list
+    aii: ["ܙܡܪ", "zaːmer"],  // en.wiktionary ܙܡܪ (Assyrian Neo-Aramaic verb ܙܵܡܹܪ: to sing; IPA Standard [zɑːmerː])
+    ain: ["シノッチャキ", "sinottɕaki"],  // Wiktionary via kaikki: シノッチャキ / sinotcaki (Ainu verb 'to sing', IPA /si.not.t͡ʃa.ki/); lexibank northeuralex shinotcha-ki 'sing'; IPA in row style (チ = tɕ as in チカㇷ゚)
+    an: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Aragonese entry "cantar"
+    ang: ["singan", "ˈsiŋɡɑn"],  // Wiktionary Old English singan (to sing, chant) [ˈsiŋ.ɡɑn]; IDS singan (first), IE-CoR singan
+    ani: ["кечӏи къору", "ketʃʼi qʼoru"],  // IDS кечІи къору (Andi, sing)
+    apw: ["haʼdoʼaał", "xaʔtoʔaːɬ"],  // en.Wiktionary Western Apache entry "ha’do’aał" (sing, IPA [xaʔtoʔaːɬ]); ’ written ʼ as in row yoʼįį
+    aqc: ["хабус", "χabus"],  // IDS хабус (Archi, sing); WOLD χabus (to sing)
+    ar: ["غنى", "ɣannaː"],  // en.wiktionary غنى (Arabic form II verb غَنَّى: to sing); NorthEuraLex غنى [ɣannaː]
+    ar_jo: ["غنّى", "ˈɣanna"],  // en.wiktionary غنى, South Levantine Arabic section (verb, head غنّى: to sing; IPA ˈɣan.na)
+    ar_ma: ["يغني", "jɣanni"],  // en.wiktionary غنى, Moroccan Arabic section (verb: to sing; non-past يغني yḡanni given in the headword)
+    arn: ["üḻkantun", "ɨl̪kantun"],  // WOLD Mapudungun üḻkantun 'to sing'; lexibank IDS ɨlkan-tu 'sing'
+    as: ["গোৱা", "ɡʊa"],  // Wiktionary Assamese গোৱা (to sing) /ɡʊɑ/; row writes ɑ as a
+    ast: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Asturian entry "cantar"
+    av: ["кечӏ ахӏизе", "ketʃʼ aħize"],  // IDS кечІ ахІизе (Avar, sing)
+    ba: ["йырлау", "jɯrˈɫaw"],  // Wiktionary entry йырлау (to sing); NorthEuraLex йырлау
+    bar: ["singa", "siŋɐ"],  // Wiktionary Bavarian singa (to sing) /ˈsiŋɐ/ (row omits stress)
+    bdk: ["къону", "qonu"],  // IDS къону (Budukh, sing)
+    be: ["спяваць", "sʲpʲaˈvatsʲ"],  // Wiktionary спяваць (to sing) IPA (tie bar dropped per row); IE-CoR, NorthEuraLex
+    bg: ["пея", "ˈpɛjɐ"],  // Wiktionary пея (to sing; 1sg citation like row ям/спя) IPA; IDS péja, IE-CoR, NorthEuraLex
+    blc: ["nuyamł", "nujamɬ"],  // en.Wiktionary Nuxalk entry "nuyamlh" (to sing, IPA /nujamɬ/) + IDS Bella Coola SING nuyamł-is (first form)
+    blr: ["ka31 pə51", "ka˧˩ pə˥˩"],  // IDS (lexibank/ids) Bulang ka.31 pə.51 (sing) — the IDS list this row is drawn from.
+    bn: ["গাওয়া", "ɡaoa"],  // Wiktionary entry গাওয়া (to sing); NorthEuraLex গাওয়া; IE-CoR gāoẏā [ɡaoa]
+    br: ["kanañ", "ˈkɑ̃ːnã"],  // en.Wiktionary Breton entry "kanañ" + IDS/NorthEuraLex kanañ (IPA NorthEuraLex [kɑ̃ːnã])
+    bs: ["pjevati", "ˈpjeʋati"],  // Wiktionary Serbo-Croatian pjevati (ijekavian, to sing) /pjêʋati/, tone dropped per row
+    bsk: ["ġar-", "ʁar"],  // lexibank northeuralex (Burushaski) ġar [ʁar] 'sing'; stem hyphen added as on the row's other verbs (ṣi-, min-)
+    bum: ["yia", "jia"],  // lexibank grollemundbantu A74a Bulu yia "sing"
+    bxd: ["tʰɔ55", "tʰɔ˥˥"],  // lexibank sagartst Burmish_Bola tʰɔ⁵⁵ (to sing)
+    bxr: ["дуулаха", "duːlaxa"],  // Wiktionary entry дуулаха (to sing), IPA /dʊː.la.χa/
+    ca: ["cantar", "kənˈta"],  // en.Wiktionary Catalan entry "cantar" + IDS/IE-CoR/NorthEuraLex cantar; IPA Central
+    ca_va: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Catalan entry "cantar" + IPA Valencia
+    cak: ["bʼixan", "ɓiʃan"],  // en.Wiktionary Kaqchikel entry "bʼixan" (to sing; refs ¿La ütz awäch? p.208, Tijonïk Oxlajuj Aj p.17); intransitive form like row waʼin
+    cbk: ["canta", "kanˈta"],  // en.Wiktionary Chavacano entry "canta" + IPA as Wiktionary (k for c)
+    cdo: ["唱", "tsʰuɔŋ˨˩˧"],  // lexibank liusinitic (Liu et al. 2007) Fuzhou 唱; en.wiktionary 唱 zh-pron (Fuzhou /t͡sʰuɔŋ²¹³/)
+    ce: ["лекха", "leqa"],  // IDS лекха (Chechen, sing; first item); en.wiktionary лекха Etym.2 (Chechen verb: to sing); NorthEuraLex лакха [ləqə]
+    ceb: ["kanta", "ˈkanta"],  // Wiktionary entry kanta verb 'to sing'; DiACL Cebuano kanta
+    cgg: ["kweshongora", "kweʃoŋɡora"],  // lexibank tls (Tanzania Language Survey) Rukiga kweshongora "sing"; lexibank grollemundbantu JE14 kweʃongora
+    cho: ["taloa", "taloːwa"],  // en.Wiktionary Choctaw entry "taloa" (verb: sing) + entry "talowa" (to sing, IPA /taloːwá(h)/, lists taloa as traditional spelling); row uses traditional spelling (impa, ishko); stress dropped as row h
+    cjy: ["唱", "tsʰɒ̃˦˥"],  // lexibank liusinitic (Liu et al. 2007) Taiyuan 唱 tsʰɒ̃45; en.wiktionary 唱 zh-pron (Taiyuan /t͡sʰɒ̃⁴⁵/)
+    clk: ["ɑ55ɕeŋ55", "ɑ˥˥ɕeŋ˥˥"],  // lexibank suntb Idu ɑ⁵⁵ɕeŋ⁵⁵ sing; sagartst Deng_Yidu same form
+    co: ["cantà", "kanˈta"],  // en.Wiktionary Corsican entry "cantà" + Wiktionary /kãˈta/ in row style
+    crs: ["sante", "sãte"],  // WOLD Seychelles Creole sante [sãte]
+    crt: ["kejnisjen", "kejnisjen"],  // IDS (lexibank ids) Chorote SING -keynisyen
+    cs: ["zpívat", "ˈspiːvat"],  // Wiktionary zpívat (to sing) IPA; IE-CoR, NorthEuraLex
+    csb: ["spiéwac", "ˈspjevats"],  // Wiktionary Kashubian spiéwac (to chant, to sing) IPA; IE-CoR spiewac (sing)
+    cu: ["пѣти", "pæti"],  // Wiktionary OCS пѣти (to sing); IDS pěti, IE-CoR pěti [p æ t i]
+    cuk: ["namakke", "namake"],  // constenlachibchan San Blas Kuna SING na-makke; kk→k in IPA as row takke→take
+    cv: ["юрла", "jurla"],  // Wiktionary entry юрла (to sing); NorthEuraLex юрла
+    cy: ["canu", "ˈkanɨ"],  // en.Wiktionary Welsh entry "canu" + IDS/IE-CoR/NorthEuraLex canu; IPA North Wales
+    da: ["synge", "ˈsøŋə"],  // Wiktionary Danish 'synge' /ˈsøŋə/ 'sing'; Danish Swadesh list; IDS synge; IE-CoR/NorthEuraLex synge [søŋə]
+    dak: ["dowáŋ", "dowã́"],  // en.Wiktionary Dakota entry "dowáŋ" (intransitive: to sing)
+    dar: ["далайикӏес", "dalajikʼes"],  // IDS далайикІес (Dargwa, sing)
+    ddo: ["хъалӏа", "qχatɬa"],  // NorthEuraLex хъалӏа [qχatɬa] (Tsez, sing); IDS хъІалІа (Tsez Sagada & Mokok, sing)
+    de: ["singen", "ˈzɪŋən"],  // Wiktionary German 'singen' /ˈzɪŋən/ 'to sing'; Swadesh list /ˈzɪŋən/; IDS/IE-CoR/NorthEuraLex singen
+    de_at: ["singen", "ˈsɪŋɛn"],  // Wiktionary German 'singen' 'to sing', /ˈsɪŋɛn/ (Austria); Swadesh list; IDS/IE-CoR/NorthEuraLex singen
+    de_ch: ["singen", "ˈsɪŋən"],  // Wiktionary German 'singen' /ˈzɪŋən/ 'to sing'; Swadesh list; IDS/IE-CoR/NorthEuraLex singen. Swiss s- as in row sehen [ˈseːən] and Wiktionary See /seː/ (Switzerland)
+    de_lu: ["singen", "ˈzɪŋən"],  // Wiktionary German 'singen' /ˈzɪŋən/ 'to sing'; Swadesh list /ˈzɪŋən/; IDS/IE-CoR/NorthEuraLex singen
+    dsb: ["spiwaś", "ˈspʲiwaɕ"],  // Wiktionary Lower Sorbian spiwaś (to sing) IPA; IE-CoR, WOLD
+    dta: ["do:le-", "doːle"],  // Robbeets Altaic (lexibank robbeetsaltaic) do:le- (Dagur, sing)
+    ebu: ["kwina", "kwina"],  // tls Embu SING kwina + grollemundbantu E52_Embu -ina
+    ee: ["dzi ha", "dzi ha"],  // Wiktionary entry dzi ha (Ewe; to sing), IPA /d͡zì hà/
+    egl: ["cantèr", "kaŋˈtɛːr"],  // Wiktionary Emilian cantèr (to sing) /kaŋˈtɛːr/
+    el: ["τραγουδώ", "tɾaɣuˈðo"],  // en.Wiktionary Greek entry "τραγουδώ" + NorthEuraLex/IE-CoR τραγουδώ
+    el_grc: ["ᾄδειν", "áːi̯deːn"],  // en.Wiktionary Ancient Greek entry "ᾄδω" + lemma ᾄδω /áːi̯.dɔː/, infinitive per row; accent unchanged; 5th c. BCE Attic IPA
+    el_koi: ["ᾄδειν", "ˈadin"],  // Strong's G103 (biblehub) NT attestation; en.Wiktionary Ancient Greek entry "ᾄδω" + 1st c. CE Egyptian-Koine IPA line (the one matching row χείρ kʰir); infinitive per row
+    emp: ["trɨ̃ã", "trɨ̃ã"],  // IDS (lexibank ids) Embera SING trɨ̃ã- + hubercolumbian Darién tʰɾɨ̃a
+    en: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_aave: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_app: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_au: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_brum: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_ca: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_ck: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_est: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_geordie: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_ie: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_in: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_jam: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_ke: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_manc: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_my: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_ng: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_ng2: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_nz: ["sing", "səŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kəŋ]
+    en_ph: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_sco: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_scouse: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_sg: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_south: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_us: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_wc: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_wls: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_yk: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    en_za: ["sing", "sɪŋ"],  // Wiktionary 'sing' verb 1 (produce musical sounds with one's voice) /ˈsɪŋ/; IDS/IE-CoR/NorthEuraLex/WOLD English sing. Accent vowel as in the row's own cells: king [kɪŋ]
+    enm: ["singen", "ˈsinɡən"],  // Wiktionary Middle English 'syngen' /ˈsinɡən/ 'to sing' (singen listed as its alternative form); Middle English Swadesh list singen /ˈsinɡən/; IDS singen first. Spelling with i as Swadesh list and IDS
+    eo: ["kanti", "ˈkanti"],  // Wiktionary kanti (Esperanto 'to sing')
+    ers: ["ɡɑ", "ɡɑ˥˥"],  // lexibank suntb Ersu gɑ⁵⁵ sing
+    es: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar
+    es_an: ["cantar", "kanˈtah"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style; final -r rendered as in this row's comer/
+    es_ar: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_bo: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_cl: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_co: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_cr: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_cu: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_do: ["cantar", "kanˈta"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style; final -r rendered as in this row's comer/
+    es_ec: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_gt: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_hn: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_mx: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_ni: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_pa: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_pe: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_pr: ["cantar", "kanˈtal"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style; final -r rendered as in this row's comer/
+    es_py: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_sv: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_uy: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    es_ve: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Spanish entry "cantar" + IDS/IE-CoR/NorthEuraLex/Sabor cantar; pan-Hispanic standard word, IPA per Wiktionary pronunciation in this row's style
+    et: ["laulma", "ˈlɑulmɑ"],  // Wiktionary entry laulma (to sing); IDS laulma
+    ewo: ["yia", "jia"],  // lexibank grollemundbantu A72a Ewondo yia "sing"
+    fa: ["آواز خواندن", "ʔɒːˈvɒːz xɒːnˈdæn"],  // Wiktionary آواز خواندن (to sing) Iran IPA; NorthEuraLex, IE-CoR, IDS ɑvɑz-xɑndæn
+    fi: ["laulaa", "ˈlɑulɑː"],  // Wiktionary entry laulaa (to sing); NorthEuraLex laulaa
+    fo: ["syngja", "ˈsɪɲtʃa"],  // Wiktionary Faroese 'syngja' 'to sing'; Faroese Swadesh list; IE-CoR syngja [sɪɲdʒ̊a]; voiceless affricate written tʃ as row síggja [ˈsʊtʃːa]
+    fr: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter
+    fr_af: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    fr_be: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    fr_ch: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    fr_ci: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    fr_cm: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    fr_ht: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    fr_lu: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    fr_qc: ["chanter", "ʃãte"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word; row writes ɑ̃ as ã
+    fr_sn: ["chanter", "ʃɑ̃te"],  // en.Wiktionary French entry "chanter" + IDS/IE-CoR/NorthEuraLex chanter; standard French word
+    frr_amr: ["schong", "ʃɔŋ"],  // Wiktionary North Frisian schong (to sing, Föhr-Amrum) [ʃɔŋ]
+    fur: ["cjantâ", "canˈtaː"],  // en.Wiktionary Friulian entry "cjantâ" + IE-CoR cjantâ
+    fy: ["sjonge", "ˈsjoŋə"],  // Wiktionary West Frisian 'sjonge' /ˈsjoŋə/ 'to sing'; West Frisian Swadesh list; Wiktionary 'sing' translations
+    ga: ["can", "kan̪ˠ"],  // en.Wiktionary Irish entry "can" + IDS/IE-CoR/NorthEuraLex can
+    gan: ["唱", "tsʰɔŋ˨˩˧"],  // lexibank liusinitic (Liu et al. 2007) Nanchang 唱 tsʰɔŋ213; en.wiktionary 唱 zh-pron (Nanchang /t͡sʰɔŋ²¹³/)
+    gcf: ["chanté", "ʃãte"],  // en.Wiktionary Antillean Creole entry "chanté" + IPA from spelling as row manjé mãʒe
+    gcr: ["chanté", "ʃãte"],  // en.Wiktionary Guianese Creole entry "chanté" + IPA from spelling as row manjé mãʒe
+    gd: ["seinn", "ʃɤ̃ĩɲ"],  // en.Wiktionary Scottish Gaelic entry "seinn" + IE-CoR seinn
+    gez: ["ዘመረ", "zamara"],  // en.wiktionary ዘመረ (Ge'ez verb: to sing)
+    gil: ["anene", "anene"],  // DiACL Kiribati anene 'sing'
+    gl: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Galician entry "cantar"
+    gld: ["дяриори", "dʲariɔri"],  // NorthEuraLex дяриори (Nanai, sing); Robbeets Altaic (lexibank robbeetsaltaic) ʤare-
+    gmh: ["singen", "ˈsiŋɡən"],  // Wiktionary Middle High German 'singen' 'to sing'; MHG Swadesh list; IDS singen; IE-CoR singen [siŋɡən]
+    gn: ["purahéi", "puɾaˈhei"],  // Wiktionary purahéi (Paraguayan Guarani, verb 'to sing'; IPA /puɾaˈhei/); lexibank IDS pura'hei 'sing'; tuled purahéj
+    goh: ["singan", "ˈsiŋɡan"],  // Wiktionary Old High German 'singan' 'to sing'; OHG Swadesh list; IDS (gi)singan; IE-CoR singan [siŋɡan]
+    gsw: ["singe", "ˈsɪŋːə"],  // IE-CoR German: Bernese 'singe' [sɪŋːə] sing. Stress mark as row ässe [ˈæsə]
+    gu: ["ગાવું", "ɡaːʋũ"],  // Wiktionary entry ગાવું (to sing)
+    guz: ["gotera", "ɡoteɾa"],  // tls Gusii SING gotera + grollemundbantu JE42_Gusii -tera
+    ha: ["rera waƙa", "ɽéːrà wáːkʼàː"],  // WOLD réerà wáaƙàa [ɽ éeː r à + w áa kʼ àa] (to sing); IDS rera wakˀa (sing)
+    hak_cn: ["唱", "tsʰɔŋ˥˧"],  // lexibank liusinitic (Liu et al. 2007) Meixian 唱 tsʰoŋ53; en.wiktionary 唱 zh-pron (Meixian /t͡sʰɔŋ⁵³/)
+    hay: ["okuhooya", "okuhoːja"],  // grollemundbantu JE22_Haya ku-hooya + tls Haya (ku)hooya; augment o- as in okulya
+    hch: ["kwika", "kʷika"],  // lexibank utoaztecan (Huichol) kwika 'sing'
+    he: ["לשיר", "laˈʃiʁ"],  // en.wiktionary שר (Hebrew verb: to sing; conjugation table infinitive לָשִׁיר); NorthEuraLex שר
+    hi: ["गाना", "ɡaːnaː"],  // Wiktionary entry गाना Etym.2 verb 'to sing'; NorthEuraLex गाना; IE-CoR gānā
+    hr: ["pjevati", "pjêʋati"],  // Wiktionary Serbo-Croatian pjevati (to sing, ijekavian) /pjêʋati/; IE-CoR, NorthEuraLex
+    hsb: ["spěwać", "ˈspɪwatʃ"],  // IE-CoR spěwać [s p ɪ w ɑ̈ tʃ] (Sorbian: Upper, sing)
+    hsn: ["唱", "tsʰan˦˥"],  // lexibank liusinitic (Liu et al. 2007) Changsha 唱; en.wiktionary 唱 zh-pron (Changsha new-style /t͡sʰan⁴⁵/)
+    ht: ["chante", "ʃãte"],  // en.Wiktionary Haitian Creole entry "chante"
+    hu: ["énekelni", "ˈeːnɛkɛlni"],  // Wiktionary entry énekel (to sing), infinitive énekelni in its conjugation table; NorthEuraLex énekel
+    huz: ["илӏа", "itɬa"],  // IDS илІа (Hunzib, sing)
+    hy: ["երգել", "jeɾˈkʰel"],  // Wiktionary Armenian երգել (to sing) Eastern IPA; IE-CoR, NorthEuraLex, IDS
+    hy_grab: ["երգեմ", "eɾɡem"],  // Wiktionary Old Armenian երգեմ (to sing); 1sg citation like row ուտեմ
+    hyw: ["երգել", "jɛɾˈkʰɛl"],  // Wiktionary Armenian երգել Western [jeɾkʰél]; IE-CoR Western [j ɛ ɾ kʰ ɛ l]
+    ia: ["cantar", "kanˈtar"],  // Wiktionary cantar (Interlingua 'to sing', IPA /kanˈtar/)
+    id: ["menyanyi", "məˈɲaɲi"],  // WOLD Indonesian menyanyi 'to sing'; DiACL Indonesian menyanyi; Wiktionary menyanyi = active of nyanyi; meN- form as row's melihat
+    ilo: ["agkanta", "aɡˈkanta"],  // DiACL Ilokano agkánta 'sing'
+    inh: ["лакха", "laqa"],  // IDS лакха (Ingush, sing); en.wiktionary лакха (Ingush verb: to sing)
+    io: ["kantar", "kanˈtar"],  // Wiktionary kantar (Ido 'to sing', IPA /kanˈtar/)
+    is: ["syngja", "ˈsɪɲca"],  // Wiktionary Icelandic 'syngja' 'to sing'; Icelandic Swadesh list /ˈsinca/; IE-CoR syngja [sɪɲca]; NorthEuraLex [sɪɲcɑ]
+    it: ["cantare", "kanˈtaːre"],  // en.Wiktionary Italian entry "cantare" + IDS/IE-CoR/NorthEuraLex cantare; long stressed open vowel as in row
+    itl: ["чаӄаʼӆкас", "tʃaqaʔɬkas"],  // NorthEuraLex чаӄа’ӆкас (Itelmen, sing)
+    izh: ["laulaa", "ˈlɑulɑː"],  // Wiktionary entry laulaa (Ingrian: to sing)
+    ja: ["歌う", "ɯtaɯ"],  // en.wiktionary うたう/歌う ('to sing'); NorthEuraLex 歌う [ɯtaɯ]; WOLD utau; 精選版 日本国語大辞典 (kotobank.jp) うたう【歌】
+    ja_hak: ["歌う", "ɯtaɯ"],  // robbeetsaltaic (lexibank) Fukuoka sing = utau; spelling as en.wiktionary 歌う
+    ja_heian: ["歌ふ", "utaɸu"],  // 精選版 日本国語大辞典 (kotobank.jp) うたう（うたふ）【歌】[1]①(イ) 源氏物語 若紫 'うたふ'; en.wiktionary うたう (hist. うたふ, bungo yodan)
+    jam: ["sing", "sɪŋ"],  // Wiktionary Jamaican Creole 'sing' 'to sing'; Jamaican Creole Swadesh list; IDS (Limonese) sɩŋ. IPA as row king [kɪŋ]
+    jbo: ["sanga", "ˈsanɡa"],  // jbovlaste sanga: 'x1 sings/chants x2 to audience x3'
+    jiu: ["kɹɐ44", "kɹɐ˦˦"],  // lexibank suntb Jinuo kɹɐ⁴⁴ sing
+    jmc: ["nyiimba", "ɲiːmba"],  // grollemundbantu E621B_Machame ɲiimba + tls Machame nyiimba
+    jup: ["yamhĩdɔʔ", "jamhĩdɔʔ"],  // WOLD Hup SING yamhĩdɔʔ- (segments j a m h ĩ d ɔ ʔ)
+    ka: ["მღერა", "mɣera"],  // en.wiktionary მღერა (Georgian verbal noun of მღერის: singing); NorthEuraLex მღერის (sing)
+    kam: ["kwina", "kwina"],  // tls Kamba_kitu SING ina;kwina + grollemundbantu E55_Kamba_Mach (kw)ina
+    kca: ["арыты", "ˈarɯtɯ"],  // NorthEuraLex арыты (Northern Khanty, sing); IDS ar̃ɨtɨ
+    kde: ["kwimba", "kwimba"],  // lexibank tls (Tanzania Language Survey) Makonde kwimba "sing"; lexibank grollemundbantu P23 Simakonde kwimba "sing"
+    kea: ["kanta", "ˈkɐ̃ta"],  // en.Wiktionary Kabuverdianu entry "kanta" + IPA from ALUPEC spelling in row style
+    kek: ["bʼichank", "ɓitʃank"],  // WOLD Q'eqchi' SING b'ichank (-k infinitive as row ilok); final kʰ not written, as row
+    ket: ["иʼль", "jiʔʎ"],  // Wiktionary entry иʼль Etym. 'song; singing (action nominal)'; NorthEuraLex иʼль 'sing'; WOLD iˀl 'to sing'
+    kg: ["kuyimbila", "kujimbila"],  // en.Wiktionary Kongo entry "yimbila" (to sing) + grollemundbantu H16_Kikongo yimbila; infinitive ku- as in kudia
+    khb: ["ᦃᧇ", "xap˧˥"],  // English Wiktionary Lü "ᦃᧇ" Etym. 2 v. to sing, /xap̚˧˥/ (via kaikki Lü dump); IDS Tai Lü xap.7 (sing).
+    kj: ["okwiimba", "okwiːmba"],  // Wiktionary entry imba (Kwanyama; to sing), infinitive okwiimba given in headword
+    kjg: ["təːm", "təːm"],  // Nagaraja et al. Khasian/Palaungic (lexibank/nagarajakhasian) Khmu təːm (to sing).
+    kjh: ["сарнирға", "sarnirˈɣa"],  // Wiktionary entry сарнирға (to sing), IPA /sar.nír.ʁa/; Savelyev Turkic sarna
+    kjj: ["ликӏуьври", "likʼyvri"],  // IDS ликІуьври (Khinalug, sing)
+    kl: ["erinarsorpoq", "eʁinaʁsoʁpoq"],  // Wiktionary entry erinarsorpoq (intransitive: sings); NorthEuraLex erinarsorpoq
+    km: ["ច្រៀង", "criəŋ"],  // English Wiktionary Khmer "ច្រៀង" v. to sing, /criəŋ/; sing table ច្រៀង.
+    kmc: ["to323", "to˧˨˧"],  // IDS (lexibank/ids) Southern Kam to.323 (sing). Tone 323 = ˧˨˧ as the row's mak323.
+    kn: ["ಹಾಡು", "haːɖu"],  // Wiktionary entry ಹಾಡು verb (to sing); NorthEuraLex ಹಾಡು
+    ko: ["노래하다", "noɾɛɦada"],  // en.wiktionary 노래하다 ('to sing a song'); NorthEuraLex 노래하다 [noɾɛɦada] 'sing'. 부르다 not used: it means 'sing' only with 노래(를) 부르다 (WT 부르다 sense 4 'to sing, to chant' after call/name)
+    ko_bus: ["노래하다", "noɾɛɦada"],  // robbeetsaltaic (lexibank) Southern Gyeongsang sing = nolayha-; spelling en.wiktionary 노래하다
+    koi: ["сьывны", "ɕɨvnɨ"],  // NorthEuraLex сьывны (Komi-Permyak, sing)
+    kpj: ["awinɨ", "awinɨ"],  // IDS (lexibank ids) Karajá SING awinɨ
+    kpv: ["сьывны", "ˈɕɨvnɨ"],  // Wiktionary entry сьывны (to sing); NorthEuraLex сьывны
+    kr: ["kaiya yetə", "kaija jetə"],  // WOLD (lexibank wold, Kanuri, Central Kanuri, Yerwa) 'to sing' kàíyà yétə́ (WOLD gives this phrase as the verb SING; 'the song' = káíyá). Tones dropped per row habit.
+    krc: ["джырларгъа", "dʒɯrlarˈʁa"],  // Wiktionary entry джырларгъа (to sing, crow); Savelyev Turkic ǰïrla
+    krl: ["laulua", "ˈlɑulua"],  // NorthEuraLex laulua (North Karelian, sing)
+    ksb: ["kuimba", "kuimba"],  // grollemundbantu G23_Sambaa kuimba + tls Sambaa kuimba
+    kum: ["йырламакъ", "jɯrlaˈmaq"],  // Wiktionary entry йырламакъ (to sing); IDS йырламакъ
+    kw: ["kana", "ˈkana"],  // en.Wiktionary Cornish entry "kana" + IE-CoR Late Cornish kana; IPA from spelling
+    ky: ["ырдоо", "ɯrˈdoː"],  // Wiktionary entry ырдоо (to sing); Savelyev Turkic ïrda
+    la: ["canere", "ˈkanere"],  // en.Wiktionary Latin entry "canō" + lemma canō; IDS/IE-CoR canere; Classical IPA in row style
+    lad: ["kantar", "kantaɾ"],  // en.Wiktionary Ladino entry "kantar" + IPA from phonemic spelling, row style (no stress)
+    lb: ["sangen", "ˈzɑŋən"],  // Wiktionary Luxembourgish 'sangen' /ˈzɑŋən/ 'to sing'; Wiktionary 'sing' translations
+    lbe: ["балай тӏун", "balaj tʼun"],  // NorthEuraLex балай тӏун [balaj tʼun] (Lak, sing); IDS балай тІун (Lak, sing)
+    lez: ["мани лугьун", "mani luhun"],  // NorthEuraLex мани лугьун [mani luhun]; IDS мани лугьун (Lezgian, sing)
+    lg: ["okuyimba", "okujimba"],  // grollemundbantu/tls JE15_Luganda ku-yimba; augment o- as in okulya
+    lij: ["cantâ", "kaŋˈtaː"],  // en.Wiktionary Ligurian entry "cantâ"
+    liv: ["loulõ", "ˈloulə"],  // Wiktionary entry loulõ (Livonian: to sing); NorthEuraLex loulõ
+    lkt: ["lowáŋ", "lowã́"],  // en.Wiktionary Lakota entry "lowáŋ" (to sing); aŋ→ã as row
+    lmo: ["cantà", "kãːˈta"],  // en.Wiktionary Lombard entry "cantà" + Milanese IPA; IE-CoR Milanese cantàa
+    ln: ["koyémba", "kojémba"],  // en.Wiktionary Lingala entry "yémba" (to sing) + grollemundbantu C36d_Lingala -yémba; infinitive ko- as in kolía
+    lt: ["dainuoti", "dɐɪˈnuɔtʲɪ"],  // en.Wiktionary Lithuanian entry "dainuoti" + IDS/IE-CoR/NorthEuraLex dainuoti
+    ltg: ["dzīduot", "ˈdzʲiːduɔtʲ"],  // en.Wiktionary Latgalian entry "dzīduot" + IE-CoR [dzʲiːduɔtʲ]
+    lus: ["zai", "zai"],  // Wiktionary entry zai, Mizo (to sing); lexibank marrisonnaga/sagartst zai (to sing)
+    lv: ["dziedāt", "ˈdziɛdɑːt"],  // en.Wiktionary Latvian entry "dziedāt" + IDS/IE-CoR/NorthEuraLex dziedāt (IPA NorthEuraLex)
+    mas: ["arany", "araɲ"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary online, pages.uoregon.edu/maasai/Maa Lexicon a-rány v. 'To sing' (a-okó [North] is 'sing about one's exploits', not used). Hyphen/tone dropped as in row v
+    mdf: ["морамс", "ˈmorams"],  // Wiktionary entry морамс (to sing), IPA /morɑms/; NorthEuraLex морамс
+    mfe: ["sante", "sãte"],  // en.Wiktionary Mauritian Creole entry "sante" + IPA from spelling as row manze mãze
+    mg: ["mihira", "miˈhira"],  // WOLD Malagasy mihìra 'to sing'; DiACL Malagasy mi-hira
+    mhr: ["мураш", "muˈraʃ"],  // NorthEuraLex мура́ш (Meadow Mari, sing); IDS mu'r̃aš
+    mi: ["waiata", "waiata"],  // Wiktionary entry waiata verb 'to sing'; IDS Maori waiata-tia 'sing'
+    mk: ["пее", "ˈpɛɛ"],  // Wiktionary пее (to sing; 3sg citation like row јаде) IPA; IE-CoR pee
+    ml: ["പാടുക", "paːɖuɡa"],  // Wiktionary entry പാടുക (to sing); NorthEuraLex പാടുക [paːɖuga]
+    mlm: ["thja:ŋ5", "tʰjaːŋ˦˦"],  // IDS (lexibank/ids) Mulam thja:ŋ.5 (sing); th written tʰ. Tone 5 = ˦˦ as the row's fa5.
+    mn: ["дуулах", "dʊːlax"],  // Wiktionary entry дуулах Etym.2 (to sing)
+    mnc: ["ᡠᠴᡠᠯᡝᠮᠪᡳ", "utʃuləmbi"],  // Wiktionary entry ᡠᠴᡠᠯᡝᠮᠪᡳ (to sing); NorthEuraLex uculembi
+    moc: ["joʔwen", "joʔwen"],  // IDS (lexibank ids) Mocoví SING y-oʔwen
+    mqy: ["dere", "dere"],  // DiACL Manggarai dere 'sing'
+    mr: ["गाणे", "ɡaːɳe"],  // Wiktionary Marathi गाणे (verb: to sing) /ɡa.ɳe/; IE-CoR gāṇe
+    mra: ["rɔŋ phleŋ", "rɔŋ pʰleŋ"],  // IDS (lexibank/ids) Mlabri rɔŋ phleŋ (sing); ph written pʰ as the row's pha dam.
+    mrj: ["мыраш", "məraʃ"],  // NorthEuraLex мыраш (Hill Mari, sing)
+    ms: ["nyanyi", "ˈɲaɲi"],  // Wiktionary entry nyanyi verb 'to sing', ms-IPA /ˈɲaɲi/; ACD Malay mə-ñañi 'to sing'; base form as row's lihat
+    mt: ["kanta", "ˈkanta"],  // en.wiktionary kanta (Maltese verb: to sing; IPA /ˈkan.ta/)
+    myv: ["морамс", "morams"],  // Wiktionary entry морамс (to sing); NorthEuraLex морамс; IDS mor̃ams
+    nan: ["唱", "tsʰiũ˩˩"],  // en.wiktionary 唱 zh-pron (Hokkien vernacular chhiùⁿ, Taipei /t͡sʰiũ¹¹/); lexibank liusinitic (Liu et al. 2007) Xiamen 唱 tsʰiũ21 (same word)
+    nan_xm: ["唱", "tsʰiũ˨˩"],  // lexibank liusinitic (Liu et al. 2007) Xiamen 唱 tsʰiũ21; en.wiktionary 唱 zh-pron (Xiamen /t͡sʰiũ²¹/)
+    nap: ["cantà", "kanˈta"],  // en.Wiktionary Neapolitan entry "cantà" + alt. of cantare "to sing"; IE-CoR cantà [kanta]
+    nci: ["cuīca", "ˈkʷiːka"],  // Wiktionary cuica (Classical Nahuatl, head cuīca, intr. 'to sing'; IPA /kʷiːka/); lexibank utoaztecan kwiika 'sing'
+    nds: ["singen", "ˈzɪŋən"],  // Wiktionary Low German 'singen' 'to sing'; Wiktionary 'sing' translations (Low German: singen). IPA from spelling as row: Sünn [zʏn], swimmen [ˈsvɪmən]
+    ne: ["गाउनु", "ɡaːunu"],  // Wiktionary Nepali गाउनु (to sing) [ɡäu̯nu]; IE-CoR gāunu
+    nha: ["wada", "wada"],  // lexibank bowernpny (Nhanta) wada- 'sing' (stem; row verbs cited without hyphen, e.g. ngala, nha)
+    nio: ["кәйӈиˮся", "kəjŋiʔsʲɐ"],  // NorthEuraLex кәйӈиˮся (Nganasan, sing)
+    niv: ["луд", "lud"],  // lexibank northeuralex луд [lud] 'sing' (also лудь); Wiktionary луд 'to sing' (labelled East Sakhalin) — -д citation like иньд/рад
+    nl: ["zingen", "ˈzɪŋə"],  // Wiktionary Dutch 'zingen' /ˈzɪ.ŋə(n)/ 'to sing'; Swadesh list ˈzɪŋə; IDS/IE-CoR/NorthEuraLex/WOLD zingen. -n dropped as row eten [ˈeːtə]
+    nl_be: ["zingen", "ˈzɪŋən"],  // Wiktionary Dutch 'zingen' /ˈzɪ.ŋə(n)/ 'to sing'; Swadesh list; IDS/IE-CoR/NorthEuraLex/WOLD zingen. -n kept as row eten [ˈeːtən]
+    nmf: ["lasa", "lasa"],  // lexibank marrisonnaga Tangkhul lasa (to sing)
+    nn: ["syngja", "ˈsʏɲʝɑ"],  // Wiktionary Norwegian Nynorsk 'syngja' /²sʏɲ.ʝɑ/ 'to sing' (synge is listed there as its alternative form; IE-CoR gives synge). a-infinitive as row eta [ˈeːtɑ]
+    no: ["synge", "ˈsʏŋə"],  // Wiktionary Norwegian Bokmål 'synge' 'to sing'; NorthEuraLex synge [sʏŋə]; Wiktionary 'sing' translations
+    nog: ["йырлав", "jɯrˈlaw"],  // IDS йырлав (Nogai, sing); Savelyev Turkic yïrla
+    non: ["syngja", "ˈsyŋɡjɑ"],  // Wiktionary Old Norse 'syngja' 'to sing' (syngva also listed: variant of the same verb); Old Norse Swadesh list syngva, syngja; IE-CoR Old Icelandic syngja [syŋɡja]. ɑ as row eta [ˈetɑ]
+    nrf: ["chanter", "ʃɑ̃te"],  // Wiktionary Norman chanter (to sing, Jersey); IPA from spelling
+    nso: ["go bina", "ɣo bina"],  // Wiktionary entry bina (Northern Sotho; to sing)
+    ny: ["kuimba", "kuimba"],  // en.Wiktionary Chichewa entries "imba" (to sing) and "kuimba" (infinitive of -imba) + grollemundbantu N31_Chewa imba
+    nyn: ["kweshongora", "kweʃoŋɡora"],  // lexibank tls (Tanzania Language Survey) Runyankore kweshongora "sing"; lexibank grollemundbantu JE13 kweʃongora
+    nyo: ["kwesongora", "kwesoŋɡora"],  // lexibank tls (Tanzania Language Survey) Runyoro kwesongora "sing"; lexibank grollemundbantu JE11 kwesongora
+    oc: ["cantar", "kanˈta"],  // en.Wiktionary Occitan entry "cantar" + IPA [kanˈta]
+    och: ["歌", "*[k]ˤaj"],  // lexibank sagartst Old Chinese 'to sing' *[k]ˤaj; en.wiktionary 歌 zh-pron (Baxter–Sagart /*[k]ˤaj/)
+    olo: ["pajattua", "ˈpajattua"],  // NorthEuraLex pajattua (Olonets Karelian, sing)
+    om: ["weeddisuu", "weːdːisuː"],  // en.wiktionary weeddisuu (Oromo verb: to sing)
+    or: ["ଗାଇବା", "ɡaːibaː"],  // Wiktionary entry ଗାଇବା (to sing)
+    orh: ["dʒaːnda", "dʒaːnda"],  // WOLD dʒa:nda- (Oroqen, to sing); Robbeets Altaic (lexibank robbeetsaltaic) ʤaːndaː-
+    os: ["зарын", "zarɨn"],  // Wiktionary Ossetian зарын (to sing); IDS зарын; IE-CoR zaryn
+    osp: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Old Spanish entry "cantar" + IE-CoR cantar
+    osx: ["singan", "ˈsiŋɡan"],  // Wiktionary Old Saxon 'singan' 'to sing'; IE-CoR singan [siŋɡan]; Wiktionary 'sing' translations
+    ote: ["tuhu", "tuhu"],  // WOLD Otomi SING tuhu = sabor
+    p_dra: ["*pāṭu", "paːʈu"],  // Wiktionary Reconstruction:Proto-Dravidian/pāṭu (verb 'to sing'); Tamil பாடு page
+    pa: ["ਗਾਉਣਾ", "ɡaːʊɳaː"],  // Wiktionary entry ਗਾਉਣਾ (to sing, chant); IE-CoR gāuṇā
+    pao: ["tɨnikkwɨ", "tɨnikːwɨ"],  // utoaztecan Northern Paiute SING tɨnikkwɨ
+    pap: ["kanta", "kanta"],  // en.Wiktionary Papiamentu entry "kanta" + IPA from phonemic orthography, row style (no stress)
+    paus: ["*quyaS", "qujaS"],  // lexibank acd *quyaS 'to sing; song, tune, melody' (PAN)
+    pban: ["*-jɪ́mba", "-jɪ́mba"],  // Wiktionary Reconstruction:Proto-Bantu/-jɪ́mba (BLR 3361, 'to sing'); lexibank tls **-yi/mb- 'sing'
+    pbb: ["mem", "mem"],  // lexibank ids (Páez) mem- 'sing'; lexibank hubercolumbian mem 'sing'
+    pdc: ["singe", "ˈsɪŋə"],  // Wiktionary Pennsylvania German 'singe' 'to sing'. IPA from spelling as row: esse [ˈɛsə], schwimme [ˈʃvɪmə], Sunn [sʊn]
+    pl: ["śpiewać", "ˈɕpjɛvatɕ"],  // Wiktionary śpiewać (to sing) IPA; IDS, IE-CoR, NorthEuraLex
+    plg: ["dʔonaʁan", "dʔonaʁan"],  // IDS (lexibank ids) Pilagá SING 'd-ʔon-aʁan; y-'oʔon (first form, as row eat de-'keʔe→dekeʔe; same root)
+    pll: ["ŋir", "ŋir"],  // Nagaraja et al. Khasian/Palaungic (lexibank/nagarajakhasian) Palaung ŋir (to sing).
+    pms: ["canté", "kaŋˈte"],  // en.Wiktionary Piedmontese entry "canté"
+    pon: ["koul", "koul"],  // DiACL Ponapean 'sing' koul (first of koul, melikāka)
+    ppl: ["takwika", "taˈkʷika"],  // lexibank utoaztecan (Pipil) takwika 'sing'
+    prs: ["آواز خواندن", "ɑːwɑːz xɑːndan"],  // Wiktionary Persian آواز خواندن (to sing), Dari formal IPA
+    pt: ["cantar", "kɐ̃ˈtaɾ"],  // en.Wiktionary Portuguese entry "cantar" + IDS/IE-CoR/NorthEuraLex cantar; IPA = Wiktionary Portugal
+    pt_ao: ["cantar", "kɐ̃ˈtaɾ"],  // en.Wiktionary Portuguese entry "cantar" + IDS/IE-CoR/NorthEuraLex cantar; IPA = Wiktionary Portugal
+    pt_br: ["cantar", "kɐ̃ˈtaʁ"],  // en.Wiktionary Portuguese entry "cantar" + IDS/IE-CoR/NorthEuraLex cantar; IPA = Wiktionary Brazil
+    pt_cv: ["cantar", "kɐ̃ˈtaɾ"],  // en.Wiktionary Portuguese entry "cantar" + IDS/IE-CoR/NorthEuraLex cantar; IPA = Wiktionary Portugal
+    pt_mo: ["cantar", "kɐ̃ˈtaɾ"],  // en.Wiktionary Portuguese entry "cantar" + IDS/IE-CoR/NorthEuraLex cantar; IPA = Wiktionary Portugal
+    pt_mz: ["cantar", "kɐ̃ˈtaɾ"],  // en.Wiktionary Portuguese entry "cantar" + IDS/IE-CoR/NorthEuraLex cantar; IPA = Wiktionary Portugal
+    qu: ["takiy", "ˈtakij"],  // Wiktionary takiy (Quechua, verb 'to sing'); WOLD Imbabura takina 'to sing'
+    quy: ["takiy", "takij"],  // en.Wiktionary Quechua entry "takiy" (verb: to sing; to play an instrument; to dance (Ayacucho))
+    quz: ["takiy", "ˈtakij"],  // en.Wiktionary Quechua entry "takiy" (verb: to sing; to play an instrument; to dance (Ayacucho))
+    rim: ["uimba", "uimba"],  // grollemundbantu F32_Nyaturucha SING u-imba (Nyaturuwil guimba)
+    rm: ["chantar", "tʃanˈtar"],  // en.Wiktionary Romansh entry "chantar" + IPA [tʃanˈtar]
+    rmy: ["gilabel", "ɡilabel"],  // DiACL Lovara SING gilabel (also ďilabel), Kelderash gilabal/džilabel; IDS gʸilaba-
+    ro: ["a cânta", "a kɨnˈta"],  // en.Wiktionary Romanian entry "cânta" + IE-CoR/WOLD a cânta
+    rsk: ["шпивац", "ˈʃpivats"],  // Wiktionary Pannonian Rusyn шпивац (to sing) IPA (tie bar dropped per row)
+    rtm: ["maka", "maka"],  // IDS Rotuman maka 'sing'; DiACL maka
+    ru: ["петь", "pʲetʲ"],  // Wiktionary петь (to sing) IPA; IDS, IE-CoR, NorthEuraLex
+    rup: ["cãntu", "ˈkɨntu"],  // en.Wiktionary Aromanian entry "cãntu" + 1sg citation as row dormu/ved
+    sa: ["गायति", "ɡaːjɐti"],  // Wiktionary Sanskrit गायति (to sing) /ɡɑː.jɐ.t̪i/; IDS gāyati, IE-CoR gā-
+    sa_edu: ["गायति", "ɡaːjɐti"],  // Wiktionary Sanskrit गायति (to sing); IDS, IE-CoR
+    sah: ["ыллаа", "ɯlːaː"],  // Wiktionary entry ыллаа (to sing), IPA /ɨl.lɑː/; NorthEuraLex ыллаа
+    sat: ["ᱫᱩᱨᱟᱹᱝ", "durəŋ"],  // English Wiktionary Santali "ᱫᱩᱨᱟᱹᱝ" (durăṅ) v. to sing, [durəŋ] (via kaikki Santali dump).
+    sbp: ["kiyimba", "kijimba"],  // grollemundbantu G61_Sangu kiyimba + tls Sangu kiyimba
+    sc: ["cantare", "kanˈtare"],  // en.Wiktionary Sardinian entry "cantare" + LSC/Logudorese; IPA from spelling
+    scn: ["cantari", "kanˈtari"],  // en.Wiktionary Sicilian entry "cantari"
+    sd: ["ڳائڻ", "ɠɑɪɳʊ"],  // Wiktionary entry ڳائڻ (to sing), IPA [ɠɑɪɳʊ]
+    se: ["lávlut", "ˈlaːvlut"],  // Wiktionary entry lávlut (to sing); NorthEuraLex lávlut
+    sel: ["сумпыӄа", "sumpɨqa"],  // NorthEuraLex сумпыӄа (Northern Selkup, sing); IDS sumpɨḳo
+    sga: ["canaid", "ˈkanəðʲ"],  // en.Wiktionary Old Irish entry "canaid" + IE-CoR canaid
+    si: ["ගයනවා", "ɡajənəʋaː"],  // Wiktionary entry ගයනවා (to sing); IE-CoR gayanavā
+    sjd: ["ла̄ввлэ", "laːvːle"],  // Wiktionary entry ла̄ввлэ (to sing), IPA /ˈlaːvːlɛ/; NorthEuraLex ла̄ввлэ; WOLD lāvvle
+    sk: ["spievať", "ˈspɪ̯eʋac"],  // Wiktionary spievať (to sing) IPA; IE-CoR, NorthEuraLex
+    sl: ["peti", "ˈpeːti"],  // Wiktionary peti (to sing) /pèːti/; IE-CoR, NorthEuraLex
+    sm: ["pese", "pese"],  // DiACL Samoan 'sing' pese (first of pese, fofoŋa, sāusaunoa)
+    sma: ["laavlodh", "ˈlɑːβludh"],  // NorthEuraLex laavlodh [l ɑː β l u d h] (Southern Sami, sing)
+    smj: ["lávllot", "ˈlavlːuɔt"],  // Wiktionary entry lávllot (to sing); NorthEuraLex lávllot [l a v lː uɔ t]
+    smn: ["lávluđ", "ˈlævluð"],  // NorthEuraLex lávluđ [l æ v l u ð] (Inari Sami, sing)
+    sms: ["läullad", "ˈlaulːɒd"],  // NorthEuraLex läullad [l au lː ɒ d] (Skolt Sami, sing)
+    sn: ["kuimba", "kuimba"],  // grollemundbantu S11_Shona SING -imba; infinitive ku- as in kudya
+    sq: ["këndoj", "kənˈdɔj"],  // Wiktionary Albanian këndoj (to sing) /kənˈdɔj/; NorthEuraLex, IE-CoR
+    sr: ["певати", "pêʋati"],  // Wiktionary Serbo-Croatian певати/pevati (to sing, ekavian) /pêʋati/
+    srm: ["kandá", "kandá"],  // WOLD Saramaccan 'kandá' [k a nd á] 'to sing'. Row writes surface = IPA
+    srn: ["singi", "ˈsiŋi"],  // Wiktionary Sranan Tongo 'singi' 'to sing' (verb, first); Sranan Swadesh list. IPA from spelling as row: fisi [ˈfisi], winti [ˈwinti]
+    ssf: ["maqaquyash", "maqaqujaθ"],  // ACD Thao ma-qa-quyash 'to sing'; DiACL Thao maqaqú:yiŝ
+    st: ["ho bina", "ho bina"],  // en.Wiktionary Sotho entry "bina" (to sing); infinitive ho as in ho ja
+    stq: ["sjunge", "ˈsjʊŋə"],  // Wiktionary Saterland Frisian 'sjunge' /ˈsjʊŋə/ 'to sing'
+    suk: ["kwimba", "kwimba"],  // grollemundbantu F21_Sukuma kwimba + tls Sukuma kwimba (sing)
+    sv: ["sjunga", "ˈɧɵŋːa"],  // Wiktionary Swedish 'sjunga' /²ɧɵŋa/ [²ɧɵŋːa] 'to sing'; Swadesh list; IE-CoR/NorthEuraLex sjunga [ɧɵŋːa]; tonal-accent digit written as ˈ as row äta [ˈɛːta]
+    sw: ["kuimba", "kuˈimba"],  // en.Wiktionary Swahili entry "imba" (sw-verb, infinitive kuimba: to sing) + WOLD -imba + grollemundbantu G42_Swahili imba
+    swb: ["uhimba", "uhimba"],  // grollemundbantu G44D_Maore SING -hímba; u- as in ula/unwa; tone dropped as in row
+    syc: ["ܙܡܪ", "zmar"],  // en.wiktionary ܙܡܪ (Classical Syriac verb: to sing; IPA [z(ə)mar])
+    szl: ["śpiywać", "ˈɕpjɪvatɕ"],  // Wiktionary Silesian śpiywać (to sing) IPA
+    ta: ["பாடு", "paːɖɯ"],  // Wiktionary entry பாடு (to sing, chant); NorthEuraLex பாடு
+    te: ["పాడు", "paːɖu"],  // Wiktionary entry పాడు (to sing); NorthEuraLex పాడు
+    th: ["ร้องเพลง", "rɔːŋ˦˥pʰleːŋ˧"],  // English Wiktionary Thai "ร้องเพลง" v. to sing (a song), /rɔːŋ˦˥.pʰleːŋ˧/; IDS rɔ:ŋ.4 phle:ŋ.1 (sing). Bare ร้อง is first glossed "to utter loud sounds: to cry, to roar".
+    tl: ["kumanta / umawit", "kumanˈta / ʔuˈmawit"],  // Wiktionary entry kumanta (kumantá) 'to sing' and umawit 'to sing' (both actor-focus like kumain/uminom); DiACL āwit
+    tlh: ["bom", "bom"],  // boQwI' data (klingon-assistant-data): bom v. 'sing, chant'
+    to: ["hiva", "hiva"],  // Wiktionary entry hiva verb 'to sing'; IDS Tongan hiva 'sing'; DiACL hiva
+    tob: ["iʔon", "iʔon"],  // IDS (lexibank ids) Toba SING i-ʔon
+    tpn: ["nheʼengar", "ɲeʔeŋaɾ"],  // en.Wiktionary Old Tupi entry "nhe'engar" (to sing) + TuLeD Tupinambá SING ɲeʔeŋgaɾ (IPA = TuLeD segments); ' written ʼ as row ʼu, ʼy
+    tpy: ["ual", "ual"],  // IDS (lexibank ids) Trumai SING (ha) ual
+    tr: ["şarkı söylemek", "ʃaɾˈkɯ søjleˈmec"],  // Wiktionary entry şarkı söylemek (to sing); NorthEuraLex şarkı söylemek
+    tsi: ["liimi", "liːmi"],  // IDS (lexibank ids) Tsimshian SING liimi
+    tt: ["җырлау", "ʑɤrˈlaw"],  // NorthEuraLex җырлау [dʑ ɤ r l au] (Tatar, sing)
+    ttj: ["kwesongora / kuzina", "kwesoŋɡora / kuzina"],  // lexibank tls (Tanzania Language Survey) Rutooro "kwesongora/kuzina" "sing"; lexibank grollemundbantu JE12 kwesongora; Wiktionary entry zina (Tooro; to sing), IPA /zína/
+    tue: ["basa", "baˈsa"],  // IDS (lexibank ids) Tuyuca SING ba'sa; hubercolumbian basá; ' → ˈ as row oko/oˈko
+    tum: ["kwimba", "kwimba"],  // Wiktionary entry imba (Tumbuka; to sing); infinitive kwimba per en.wiktionary sing translation (alt=kwimba)
+    ty: ["hīmene", "hiːmene"],  // DiACL Tahitian hīmene 'sing'
+    tyv: ["ырлаар", "ɯrˈlaːr"],  // Wiktionary entry ырлаар (to sing; stem ырла-); Savelyev Turkic ïrla
+    tzm: ["ⵉⵔⵉⵔ", "irir"],  // en.wiktionary ⵉⵔⵉⵔ (Central Atlas Tamazight verb: to sing; IPA /irir/)
+    udi: ["маъгъпсун", "maˤʁpsun"],  // IDS маъгъпсун (Udi, sing)
+    udm: ["кырӟаны", "kɨrdʑaˈnɨ"],  // Wiktionary entry кырӟаны (to sing); NorthEuraLex кырӟаны; IDS kɩr̃ǰʸanɩ
+    uk: ["співати", "sʲpʲiˈʋate"],  // Wiktionary співати (to sing) IPA; IE-CoR, NorthEuraLex
+    ur: ["گانا", "ɡaːnaː"],  // Wiktionary entry گانا Etym.2 verb 'to sing'; IE-CoR gānā
+    ve: ["u imba", "u imba"],  // en.Wiktionary Venda entry "imba" (to sing) + grollemundbantu S21_Venda -imba; infinitive u as in u ḽa
+    vec: ["cantar", "kanˈtar"],  // en.Wiktionary Venetan entry "cantar" + IPA from regular spelling as row (magnàr)
+    vep: ["pajatada", "ˈpajatada"],  // NorthEuraLex pajatada (Veps, sing)
+    vi: ["hát", "haːt˧˥"],  // English Wiktionary "hát" v. to sing, Hà Nội [haːt̚˧˦]; WOLD hát (to sing). Sắc written ˧˥ as the row's tốt tot˧˥.
+    vi_c: ["hát", "haːk˧˦"],  // English Wiktionary "hát" to sing, Huế [haːk̚˦˧˥]; sắc before a stop written ˧˦ as the row's tốt tok˧˦.
+    vi_nom: ["喝", "haːt˧˥"],  // English Wiktionary "hát" headword Nôm (咭, 喝, 𠺴, 欱) — first listed.
+    vi_s: ["hát", "haːk˧˥"],  // English Wiktionary "hát" to sing, Saigon [haːk̚˦˥]; sắc ˧˥ as the row's thấy.
+    vo: ["kanitön", "kaniˈtøn"],  // Wiktionary kanitön (Volapük 'to sing'); final stress as in the row
+    vro: ["laulma", "ˈlɑulmɑ"],  // Wiktionary entry laulma (Võro: to sing)
+    wa: ["tchanter", "tʃãte"],  // en.Wiktionary Walloon entry "tchanter" + IE-CoR tchanter
+    wuu_sz: ["唱", "tsʰɑ̃˥˩˧"],  // lexibank liusinitic (Liu et al. 2007) Suzhou 唱; en.wiktionary 唱 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Suzhou tsʰɑ̃513)
+    wuu_wz: ["唱", "tɕʰi˦˨"],  // lexibank liusinitic (Liu et al. 2007) Wenzhou 唱 tɕʰi; en.wiktionary 唱 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Wenzhou tɕʰi42)
+    xal: ["дуулх", "duːlˈxə"],  // Wiktionary entry дуулх verb (to sing), IPA /duːlˈxə/; NorthEuraLex дуулх
+    xh: ["ukucula", "ukuǀula"],  // en.Wiktionary Xhosa entry "cula" (to sing) + grollemundbantu S41_Xhosa ukucula
+    xog: ["kwemba", "kwemba"],  // lexibank tls (Tanzania Language Survey) Lusoga kw-emba "sing"; lexibank grollemundbantu JE16 Lusoga kw-emba
+    yao: ["kwimba", "kwimba"],  // grollemundbantu P21_Yao kw-imba + tls Yao kw-imba
+    yi: ["זינגען", "ˈzɪnɡn̩"],  // Wiktionary Yiddish זינגען /ˈzɪn.ɡn̩/ [ˈzɪŋ.ɡŋ̩] 'to sing'; Yiddish Swadesh list zingen
+    ykg: ["йахта-", "jaxta"],  // NorthEuraLex йахта- (Northern Yukaghir, sing)
+    yo: ["kọrin", "kɔɾĩ"],  // en.Wiktionary Yoruba entry "kọrin" (to sing; kọ + orin "song")
+    yrk: ["хыноць", "xɨnoːtsʲ"],  // NorthEuraLex хыноць (Tundra Nenets, sing); IDS xɨnoc̷ʸ
+    yrl: ["nheengari", "ɲeːŋˈɡaɾi"],  // Wiktionary nheengari (Nheengatu, 'To sing'); lexibank tuled ɲeeŋgári 'SING'
+    yue: ["唱", "tsʰœːŋ˧"],  // lexibank liusinitic (Liu et al. 2007) Guangzhou 唱 tsʰœŋ33; en.wiktionary 唱 zh-pron (Guangzhou–HK /t͡sʰœːŋ³³/)
+    za: ["ciengq", "ɕiːŋ˧˥"],  // English Wiktionary Zhuang "ciengq" v. to sing (Sawndip 𰖊 …), /ɕiːŋ˧˥/ (via kaikki Zhuang dump); sing table ciengq.
+    zdj: ["uheza", "uheza"],  // grollemundbantu G44a_Ngazija SING -heza + en.Wiktionary English "sing" translation (Ngazidja Comorian heza, alt. uheza); u- as in ulala
+    zh: ["唱", "ʈʂʰaŋ˥˩"],  // WOLD chang4 [ʈʂʰaŋ51] 'to sing'; lexibank liusinitic (Liu et al. 2007) Beijing 唱 tʂʰɑŋ51; en.wiktionary 唱 zh-pron (Standard /ʈ͡ʂʰɑŋ⁵¹/); NorthEuraLex gives phrase 唱歌
+    zh_cd: ["唱", "tsʰaŋ˨˩˧"],  // lexibank liusinitic (Liu et al. 2007) Chengdu 唱 tsʰaŋ213; en.wiktionary 唱 zh-pron (Chengdu /t͡sʰaŋ²¹³/)
+    zh_db: ["唱", "ʈʂʰaŋ˥˧"],  // lexibank liusinitic (Liu et al. 2007) Harbin 唱 tʂʰaŋ53; en.wiktionary 唱 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Harbin ʈʂʰaŋ53)
+    zh_jn: ["唱", "tʂʰaŋ˨˩"],  // lexibank liusinitic (Liu et al. 2007) Jinan 唱; en.wiktionary 唱 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Jinan ʈʂʰaŋ21)
+    zh_nj: ["唱", "tʂʰaŋ˦"],  // lexibank liusinitic (Liu et al. 2007) Nanjing 唱; en.wiktionary 唱 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Nanjing ʈʂʰaŋ44)
+    zh_sc: ["唱", "tsʰaŋ˨˩˧"],  // lexibank liusinitic (Liu et al. 2007) Chengdu 唱 tsʰaŋ213; en.wiktionary 唱 zh-pron (Chengdu /t͡sʰaŋ²¹³/)
+    zh_tw: ["唱", "ʈʂʰaŋ˥˩"],  // WOLD chang4 [ʈʂʰaŋ51] 'to sing'; lexibank liusinitic (Liu et al. 2007) Beijing 唱 tʂʰɑŋ51; en.wiktionary 唱 zh-pron (Standard /ʈ͡ʂʰɑŋ⁵¹/); NorthEuraLex gives phrase 唱歌
+    zh_xa: ["唱", "tʂʰɑŋ˦˦"],  // lexibank liusinitic (Liu et al. 2007) Xi'an 唱 tʂʰɑŋ44; en.wiktionary 唱 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Xi'an ʈʂʰaŋ44)
+    zu: ["ukucula", "ukuǀula"],  // en.Wiktionary Zulu entry "cula" (to sing, to chant) + grollemundbantu S42_Zulu -cula; infinitive uku- as in ukudla
+  }
+};

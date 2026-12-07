@@ -1162,5 +1162,11 @@
     "proto": "p_jpn,p_ryu",
     "ruling": "circular",
     "note": "OJ 草 kusa is attested (NKD くさ; Robbeets OJ kusa); Proto-Japonic *kusa is reconstructed on it (batch 10, review 885)"
+  },
+  "ojp|year": {
+    "form": "təsi",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "OJ 登斯 tosi (otsu-rui to, written ə as the row does: təri, nəmu) is attested in the Kojiki songs (NKD とし); Proto-Japonic *təsi is reconstructed on it (batch 11, review 887)"
   }
 }

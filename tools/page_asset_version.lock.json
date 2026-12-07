@@ -20,8 +20,8 @@
     "hash": "7d84723442d1a649"
   },
   "hub_data.js": {
-    "version": 14,
-    "hash": "d2822a7fa4dd4a4f"
+    "version": 15,
+    "hash": "4f3274be5145f7b6"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -136,8 +136,8 @@
     "hash": "687382022957af9c"
   },
   "progress_data.js": {
-    "version": 872,
-    "hash": "6bd73f7649ba41ec"
+    "version": 873,
+    "hash": "e063763cba4bd68e"
   },
   "pwa.js": {
     "version": 4,
@@ -232,12 +232,12 @@
     "hash": "f4d7b18d5b162fbd"
   },
   "word_labels.js": {
-    "version": 169,
-    "hash": "eee6e2785ce0a602"
+    "version": 170,
+    "hash": "ee35174e0b532aff"
   },
   "word_manifest.js": {
-    "version": 1911,
-    "hash": "02c657a4b8bd5692"
+    "version": 1916,
+    "hash": "a71ae053b1c14cca"
   },
   "wordmap_data.js": {
     "version": 376,

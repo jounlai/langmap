@@ -3847,7 +3847,10 @@ function seo_head(array $opts): void
 <link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <style>
-:root { --fg:#1a1a2e; --muted:#5c5c72; --bg:#fafafe; --accent:#2f62a3; --card:#fff; --line:#e6e6ef; }
+:root { --fg:#1a1a2e; --muted:#5c5c72; --bg:#fafafe; --accent:#2f62a3; --card:#fff; --line:#e6e6ef;
+  /* Table rules: --line is a card outline colour and vanished as a cell rule
+     on the page background (owner 2026-12-07: "the tables have no lines"). */
+  --tline:#c3cad8; }
 * { box-sizing: border-box; }
 body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--fg); background: var(--bg); margin: 0; line-height: 1.5; }
@@ -4026,7 +4029,7 @@ body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   .seo-ex .cmp-page[hidden] { display: table-row !important; }
   /* Wide tables: no scroll box on paper, wrap instead of cutting the right edge. */
   .seo-cmp-wrap, .seo-chartable-wrap { overflow: visible !important; }
-  .seo-chartable-chunk thead th { height: auto !important; line-height: normal !important; padding-block: .5rem !important; clip-path: none !important; border-bottom: 2px solid var(--line) !important; }
+  .seo-chartable-chunk thead th { height: auto !important; line-height: normal !important; padding-block: .5rem !important; clip-path: none !important; border-bottom: 2px solid var(--tline) !important; }
   .seo-chartable-chunk { content-visibility: visible !important; min-width: 0 !important; }
   .seo-chartable { min-width: 0 !important; }
   .seo-cmp-tbl { min-width: 0 !important; width: 100% !important; }
@@ -4101,10 +4104,10 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 .seo-chartable { width: 100%; border-collapse: collapse; font-size: 1rem; }
 .seo-chartable thead th { text-align: start; font-size: .8rem; font-weight: 600;
   text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
-  padding: .5rem .85rem; border-bottom: 2px solid var(--line); white-space: nowrap; }
+  padding: .5rem .85rem; border-bottom: 2px solid var(--tline); white-space: nowrap; }
 .seo-chartable thead th.c-char { text-align: center; }
 /* Horizontal rule between characters, but not between a char's own reading rows. */
-.seo-chartable tbody tr.char-start td { border-top: 1px solid var(--line); }
+.seo-chartable tbody tr.char-start td { border-top: 1px solid var(--tline); }
 .seo-chartable tbody tr:first-child td { border-top: none; }
 .seo-chartable td { padding: .55rem .85rem; vertical-align: middle; }
 .seo-chartable td.c-char { text-align: center; vertical-align: middle;
@@ -4134,7 +4137,7 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 .seo-chartable-chunk { content-visibility: auto; min-width: var(--tw, 32rem);
   contain-intrinsic-size: auto calc(var(--r) * 2.7rem + var(--n) * 1.6rem); }
 .seo-chartable-chunk thead th { padding-block: 0; border: 0; height: 0; line-height: 0; clip-path: inset(50%); }
-.seo-chartable-chunk tbody tr:first-child td { border-top: 1px solid var(--line); }
+.seo-chartable-chunk tbody tr:first-child td { border-top: 1px solid var(--tline); }
 /* Serif for Han glyphs & surface forms (Mincho/Song for CJK); IPA stays sans.
    Body cells only (td) so the thead row keeps the uniform sans UI font.
    Broad CJK serif stack + generic `serif` so individual Han glyphs reliably
@@ -4196,8 +4199,11 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 .trivia-minimap svg { display: block; width: 100%; height: auto;
   border: 1px solid var(--line); border-radius: .6rem; background: #dce9f7; }
 .trivia-minimap .mm-sea { fill: #dce9f7; }
-.trivia-minimap .mm-land { fill: #f7f9fb; stroke: #9fb2c6; stroke-width: .7;
+.trivia-minimap .mm-land { fill: #f7f9fb; stroke: #7d93ab; stroke-width: 1;
   stroke-linejoin: round; }
+.trivia-minimap .mm-inset-land { stroke-width: .5; }
+.trivia-minimap .mm-inset-box { fill: rgba(229,72,77,.18); stroke: #e5484d; stroke-width: 1.5; }
+.trivia-minimap .mm-inset-frame { fill: none; stroke: #5c6f86; stroke-width: 1.5; }
 .trivia-minimap .mm-halo { fill: #e5484d; opacity: .2; }
 .trivia-minimap .mm-dot { fill: #e5484d; stroke: #fff; stroke-width: 2; }
 .trivia-minimap .mm-lang circle { fill: #1f2937; stroke: #fff; stroke-width: 1.5; }
@@ -4206,7 +4212,7 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 .trivia-compare figcaption { margin: 0 0 .5rem; }
 .trivia-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .trivia-compare table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-.trivia-compare th, .trivia-compare td { border: 1px solid var(--line);
+.trivia-compare th, .trivia-compare td { border: 1px solid var(--tline);
   padding: .45rem .7rem; text-align: start; vertical-align: top; }
 .trivia-compare thead th { background: var(--card); font-size: .85rem;
   color: var(--muted); font-weight: 600; white-space: nowrap; }
@@ -4356,10 +4362,10 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 /* --- Comparison tables (current lang + sibling-language columns) --- */
 .seo-cmp-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0; }
 .seo-cmp-tbl { border-collapse: collapse; font-size: 1rem; min-width: 100%; }
-.seo-cmp-tbl th, .seo-cmp-tbl td { padding: .5rem .7rem; border-bottom: 1px solid var(--line);
+.seo-cmp-tbl th, .seo-cmp-tbl td { padding: .5rem .7rem; border: 1px solid var(--tline);
   vertical-align: top; text-align: start; }
 .seo-cmp-tbl thead th { font-size: .85rem; font-weight: 600; color: var(--muted);
-  border-bottom: 2px solid var(--line); white-space: nowrap; vertical-align: bottom; }
+  border-bottom: 2px solid var(--tline); white-space: nowrap; vertical-align: bottom; }
 .seo-cmp-tbl thead th a { color: var(--accent); text-decoration: none; }
 .seo-cmp-tbl thead th a:hover { text-decoration: underline; }
 .seo-cmp-tbl th.cmp-rowhead { color: var(--muted); font-weight: 600; font-size: .85rem;

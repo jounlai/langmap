@@ -91,9 +91,10 @@ function clip(pts, x0, y0, x1, y1) {
 
 const n1 = v => Math.round(v * 10) / 10;
 
-function renderMap(geo, lat, lng, z) {
+/* Land paths for a w×h frame centred on lat/lng at zoom z, in frame pixels. */
+function landPaths(geo, lat, lng, z, w, h, tol) {
     const cx = projX(lng, z), cy = projY(lat, z);
-    const x0 = cx - W / 2, y0 = cy - H / 2, x1 = cx + W / 2, y1 = cy + H / 2;
+    const x0 = cx - w / 2, y0 = cy - h / 2, x1 = cx + w / 2, y1 = cy + h / 2;
     // Longitudes of the frame, for the antimeridian shift below.
     const lngAt = x => x / scale(z) * 360 - 180;
     const shifts = [];
@@ -119,7 +120,7 @@ function renderMap(geo, lat, lng, z) {
                     // zoom and cost real bytes — a world view is mostly them.
                     if (mxx - mnx < 2 && mxy - mny < 2) continue;
                     let pts = ring.map(([lo, la]) => [projX(lo + shift, z), projY(la, z)]);
-                    pts = simplify(pts, 1.1);
+                    pts = simplify(pts, tol);
                     pts = clip(pts, x0, y0, x1, y1);
                     if (pts.length < 3) continue;
                     paths.push('M' + pts.map(p => n1(p[0] - x0) + ' ' + n1(p[1] - y0)).join('L') + 'Z');
@@ -127,12 +128,34 @@ function renderMap(geo, lat, lng, z) {
             }
         }
     }
+    return paths.join('');
+}
+
+/* Overview inset. A zoomed-in frame inland is all land and one dot: the
+   reader cannot tell which country, or even which continent, it is (owner
+   2026-12-07). Four zoom levels out, the same centre, with the main frame
+   drawn as a box, in the bottom-right corner; pins in that corner are drawn
+   under it by seo/trivia.php. Wide views (zoom 4 and below) need no inset. */
+const IW = 168, IH = 104, IPAD = 8;
+function inset(geo, lat, lng, z) {
+    if (z <= 4) return '';
+    const zi = Math.max(1, z - 4), k = Math.pow(2, zi - z);
+    const bw = n1(Math.max(W * k, 6)), bh = n1(Math.max(H * k, 6));
+    const ox = W - IW - IPAD, oy = H - IH - IPAD;
+    return `<g class="mm-inset" transform="translate(${ox} ${oy})">
+<svg width="${IW}" height="${IH}" viewBox="0 0 ${IW} ${IH}"><rect width="${IW}" height="${IH}" class="mm-sea"/>
+<path class="mm-land mm-inset-land" d="${landPaths(geo, lat, lng, zi, IW, IH, 0.6)}"/>
+<rect x="${n1((IW - bw) / 2)}" y="${n1((IH - bh) / 2)}" width="${bw}" height="${bh}" class="mm-inset-box"/></svg>
+<rect width="${IW}" height="${IH}" class="mm-inset-frame"/></g>`;
+}
+
+function renderMap(geo, lat, lng, z) {
     const mx = n1(W / 2), my = n1(H / 2);
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" class="trivia-minimap-svg">
 <rect width="${W}" height="${H}" class="mm-sea"/>
-<path class="mm-land" d="${paths.join('')}"/>
+<path class="mm-land" d="${landPaths(geo, lat, lng, z, W, H, 1.1)}"/>
 <g class="mm-pin"><circle cx="${mx}" cy="${my}" r="17" class="mm-halo"/><circle cx="${mx}" cy="${my}" r="5.5" class="mm-dot"/></g>
-</svg>`;
+${inset(geo, lat, lng, z)}</svg>`;
 }
 
 /* Every distinct panto coordinate in the corpus. The label is translated per

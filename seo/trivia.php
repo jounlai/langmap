@@ -282,7 +282,11 @@ function seo_tri_minimap(string $lat, string $lng, string $z, string $label, arr
             . '<text x="' . round($tx, 1) . '" y="' . round($y + 4, 1) . '" text-anchor="' . $anchor . '">'
             . e($name) . '</text></g>';
     }
-    if ($pins !== '') $svg = str_replace('</svg>', $pins . '</svg>', $svg);
+    // Pins go under the overview inset (bottom-right), on top of everything else.
+    if ($pins !== '') {
+        $at = strpos($svg, '<g class="mm-inset"');
+        $svg = $at !== false ? substr_replace($svg, $pins, $at, 0) : preg_replace('~</svg>\s*$~', $pins . '</svg>', $svg);
+    }
 
     // role="img" needs a name (axe svg-img-alt): the caption text.
     $svg = preg_replace('~<svg\b(?![^>]*aria-label)~', '<svg aria-label="' . e(trim(preg_replace('/^[^\\p{L}\\p{N}]+/u', '', strip_tags(html_entity_decode($label, ENT_QUOTES | ENT_HTML5, 'UTF-8'))))) . '"', $svg, 1);

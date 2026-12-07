@@ -360,7 +360,10 @@ function seo_render_trivia_article(array $data, array $byId, string $id, string 
     $mapData    = in_array($map, ['wordmap', 'hanmap'], true) ? seo_data($map) : [];
     $mapLangs   = $mapData['langs'] ?? [];
     $wordLabels = [];
-    foreach ((seo_data('wordmap')['words'] ?? []) as $w) {
+    // From the small common file, not wordmap_seo.json: decoding that ~30 MB file
+    // on top of the trivia and Han Map files ran a Han Map article past the 256 MB
+    // memory_limit (every one of them was a 500 on 2026-12-07).
+    foreach ((seo_data('common')['words'] ?? []) as $w) {
         if (!empty($w['id'])) $wordLabels[$w['id']] = $w['label'] ?? [];
     }
 

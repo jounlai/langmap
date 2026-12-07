@@ -25,6 +25,21 @@
 
 declare(strict_types=1);
 
+// The decoded SEO JSON is far larger than the files (seo/README.md, "PHP-FPM
+// memory limit"): a Han Map language page peaks near 250 MB. With the server's
+// 256 MB default, every Han Map trivia article and some Han Map language pages
+// (/en/hanmap/ko) were a 500 on 2026-12-07. Raise it here as well, in case the
+// pool setting in the README is not in place; ini_set is ignored if the pool
+// pins memory_limit with php_admin_value, which is the intended setup.
+(static function (): void {
+    $v = trim((string) ini_get('memory_limit'));
+    if ($v === '' || $v === '-1') return;
+    $n = (float) $v;
+    $u = strtoupper(substr($v, -1));
+    $mb = $u === 'G' ? $n * 1024 : ($u === 'M' ? $n : ($u === 'K' ? $n / 1024 : $n / 1048576));
+    if ($mb < 512) @ini_set('memory_limit', '512M');
+})();
+
 require_once __DIR__ . '/seo/lib.php';
 
 // Determine the requested path. Prefer an explicit route from router.php,

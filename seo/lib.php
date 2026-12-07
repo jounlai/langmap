@@ -3099,7 +3099,7 @@ function seo_iso_short(): array
     }
     // Individual languages a two-letter row carries for its macrolanguage
     // (zh = cmn, ar = arb, fa = pes, sw = swh …), read off the Word Map.
-    foreach (seo_data('wordmap')['langs'] ?? [] as $c => $r) {
+    foreach (seo_data('names')['wordmap'] ?? [] as $c => $r) {
         $i = (string) ($r['meta']['iso6393'] ?? '');
         if ($i !== '' && !isset($m[$i]) && preg_match('/^[a-z]{2}$/', (string) $c)) $m[$i] = (string) $c;
     }
@@ -3109,7 +3109,7 @@ function seo_iso_short(): array
 /**
  * lang="" value for a row code where only the code is at hand (comparison
  * tables, word-order rows). Same policy as seo_bcp47(), looking the row up:
- * the Word Map row first (its data is loaded on every page), then the Han
+ * the Word Map row first (from names_seo.json), then the Han
  * Map row for codes the Word Map lacks. A reconstruction ("Proto-…") gets
  * '' — the Han Map keys them pst, paa, phm, which are the real codes of
  * Central Pashto, Papuan languages and Phimbi. Lighthouse valid-lang and
@@ -3119,9 +3119,12 @@ function seo_lang_attr(string $code): string
 {
     static $memo = [];
     if (isset($memo[$code])) return $memo[$code];
-    $row = seo_data('wordmap')['langs'][$code] ?? null;
+    // names_seo.json carries the name and meta.iso6393 this needs; reading the
+    // two map files here decoded ~30 MB on pages that had no other use for them
+    // (a Han Map language page reached 246 MB of the 256 MB memory_limit).
+    $row = seo_data('names')['wordmap'][$code] ?? null;
     if ($row === null && preg_match('/^p[a-z]+$/', $code)) {
-        $row = seo_data('hanmap')['langs'][$code] ?? null;
+        $row = seo_data('names')['hanmap'][$code] ?? null;
     }
     if (is_array($row)) {
         $nm = $row['name'] ?? ($row['meta']['name'] ?? '');
@@ -4422,10 +4425,9 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 function seo_lang_picker(string $ui, string $altPath): void
 {
     // Endonyms come from either data file (both carry uiLangNames).
-    $names = seo_data('wordmap')['uiLangNames'] ?? [];
-    if (!$names) {
-        $names = seo_data('hanmap')['uiLangNames'] ?? [];
-    }
+    // common_seo.json, not wordmap_seo.json: this runs on every page, and decoding
+    // the ~30 MB Word Map file here pushed Han Map articles past memory_limit.
+    $names = seo_data('common')['uiLangNames'] ?? [];
     $label = seo_t($ui, 'picker');
     ?>
 <div class="seo-langbar">
@@ -4446,10 +4448,9 @@ function seo_lang_picker(string $ui, string $altPath): void
  */
 function seo_lang_ui(string $ui, string $altPath): void
 {
-    $names = seo_data('wordmap')['uiLangNames'] ?? [];
-    if (!$names) {
-        $names = seo_data('hanmap')['uiLangNames'] ?? [];
-    }
+    // common_seo.json, not wordmap_seo.json: this runs on every page, and decoding
+    // the ~30 MB Word Map file here pushed Han Map articles past memory_limit.
+    $names = seo_data('common')['uiLangNames'] ?? [];
     $cfg = [
         'pageUi'   => $ui,
         'altPath'  => $altPath,
@@ -4621,14 +4622,16 @@ function seo_lang_aliases(string $ui, string $code, string $primary, string $nat
     // the two maps, so the other map's names are not aliases: keep only the map
     // whose name is the page's primary one (rally r30: "Old Chinese
     // (Han-period Chinese)", "中世韓国語 (後期中世韓国語)").
+    // Name fields come from names_seo.json, not the two map files: decoding the
+    // other map's ~30 MB file here took a language page to 240 MB (limit 256).
     $maps = ['wordmap', 'hanmap'];
-    if (!empty(((seo_data('hanmap')['langs'] ?? [])[$code] ?? [])['ownNames'])) {
-        $hl = seo_data('hanmap')['langs'][$code];
+    if (!empty(((seo_data('names')['hanmap'] ?? [])[$code] ?? [])['ownNames'])) {
+        $hl = seo_data('names')['hanmap'][$code];
         $onHan = (($hl['names'] ?? [])[$ui] ?? ($hl['name'] ?? '')) === $primary;
         $maps = [$onHan ? 'hanmap' : 'wordmap'];
     }
     foreach ($maps as $map) {
-        $l = (seo_data($map)['langs'] ?? [])[$code] ?? null;
+        $l = (seo_data('names')[$map] ?? [])[$code] ?? null;
         if (!$l) continue;
         $cand[] = (string) (($l['nicknames'] ?? [])[$ui] ?? '');
         $cand[] = (string) (($l['names'] ?? [])[$ui] ?? '');
@@ -4654,7 +4657,7 @@ function seo_lang_aliases(string $ui, string $code, string $primary, string $nat
     }
     // The other map's English row name first in English: "Shanghainese" beats
     // the Word Map's macrolanguage label "Wu Chinese".
-    if ($ui === 'en') usort($cand, fn($a, $b) => (int) ($b === ((seo_data('hanmap')['langs'] ?? [])[$code]['name'] ?? '')) - (int) ($a === ((seo_data('hanmap')['langs'] ?? [])[$code]['name'] ?? '')));
+    if ($ui === 'en') usort($cand, fn($a, $b) => (int) ($b === ((seo_data('names')['hanmap'] ?? [])[$code]['name'] ?? '')) - (int) ($a === ((seo_data('names')['hanmap'] ?? [])[$code]['name'] ?? '')));
     // The row's own alias list (meta.aliases) comes last, in the same line (r29:
     // it used to be a second "Also known as" line repeating the first).
     foreach ($extra as $x) $cand[] = (string) $x;

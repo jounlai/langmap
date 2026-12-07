@@ -227,6 +227,19 @@ loads the trivia data plus the Word Map data for its labels.
 At 256 MB **every trivia article returned 500** and the Han Map pages had less
 than 20 MB to spare. Set **512 MB**:
 
+2026-12-07: production was still at 256 MB: all 63 Han Map articles and some
+Han Map language pages (/en/hanmap/ko) returned 500. Two changes since:
+- Pages no longer decode a whole map file for a few fields. The UI-language
+  names and word labels come from `data/common_seo.json` (~76 KB), and the name
+  and ISO fields that `seo_lang_aliases()` / `seo_lang_attr()` /
+  `seo_iso_short()` read come from `data/names_seo.json` (~0.8 MB). Both are
+  written by `tools/export_seo_data.js`. A Han Map article now peaks at ~123 MB
+  (was ~294 MB). Language pages still decode both map files for their
+  comparison tables: ~230–250 MB.
+- `index.php` raises `memory_limit` to 512M with `ini_set` when it is lower.
+  That only works if the pool does not pin the value with `php_admin_value`,
+  so the pool setting below is still the real fix.
+
 ```bash
 # Option 1: Edit php.ini
 sudo nano /etc/php/8.3/fpm/php.ini

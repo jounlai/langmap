@@ -685,6 +685,29 @@ function main() {
   // Counts the hub / Han Map / trivia pages quote without loading the 27 MB
   // Word Map file (lib.php used a hand-kept constant that sat at 30 for 87).
   stale += emit('seo_counts.json', { words: wm.words.length, langs: Object.keys(wm.langs).length });
+  // The small pieces every SEO page needs: the UI-language endonyms (the language
+  // switch on every page) and the word labels (trivia articles). Pages used to
+  // decode the whole ~30 MB Word Map file just for these; with the trivia and Han
+  // Map files on top that went past PHP-FPM's 256 MB memory_limit, and every Han
+  // Map article was a 500 (2026-12-07, at 232 words).
+  // Only the name fields seo_lang_aliases() and seo_lang_attr() read, for both maps: a Word Map
+  // language page used to decode the whole Han Map file for them and the other
+  // way round (a Han Map language page peaked at 240 MB of the 256 MB limit).
+  const nameFields = (langs) => Object.fromEntries(Object.entries(langs).map(([c, l]) => {
+    const o = {};
+    for (const k of ['name', 'names', 'nicknames', 'native', 'family', 'ownNames']) if (l[k] !== undefined) o[k] = l[k];
+    // seo_bcp47() / seo_iso_short() / seo_lang_attr() read these two.
+    const m = {};
+    if (l.meta && l.meta.iso6393) m.iso6393 = l.meta.iso6393;
+    if (l.meta && l.meta.name !== undefined) m.name = l.meta.name;
+    if (Object.keys(m).length) o.meta = m;
+    return [c, o];
+  }));
+  stale += emit('names_seo.json', { wordmap: nameFields(wm.langs), hanmap: nameFields(hm.langs) });
+  stale += emit('common_seo.json', {
+    uiLangNames,
+    words: wm.words.filter((w) => w.id).map((w) => ({ id: w.id, label: w.label || {} })),
+  });
 
   if (CHECK) {
     console.log('stale: ' + stale);

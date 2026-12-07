@@ -977,6 +977,11 @@ line('static SEO sitemaps fresh', num(s, /stale: (\d+)/));
 s = run('export_trivia_seo.js --check');
 line('data/trivia_seo.json freshness', num(s, /stale: (\d+)/));
 
+// index.php caches whole SEO pages under data/seo_stamp.txt; a stale stamp
+// would keep serving the previous deploy's pages.
+s = run('build_seo_stamp.js --check');
+line('SEO page-cache stamp fresh (data/seo_stamp.txt)', num(s, /stale: (\d+)/));
+
 // Sinosphere corner (/sinosphere/): post format, map links that resolve, and
 // generated pages in sync with sinosphere/posts/*/post.md. See sinosphere/GUIDE.md.
 {

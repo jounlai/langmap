@@ -40,12 +40,86 @@ declare(strict_types=1);
     if ($mb < 512) @ini_set('memory_limit', '512M');
 })();
 
-require_once __DIR__ . '/seo/lib.php';
-
 // Determine the requested path. Prefer an explicit route from router.php,
 // otherwise parse REQUEST_URI.
 $path = $_GET['__seo_route'] ?? parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 $path = '/' . trim((string) $path, '/');
+
+seo_page_cache($path);
+
+require_once __DIR__ . '/seo/lib.php';
+
+/**
+ * Whole-page cache for /{ui}/… pages (2026-12-07). A page's HTML depends only
+ * on its path and on the files tools/build_seo_stamp.js hashes into
+ * data/seo_stamp.txt (the PHP, the exported JSON and its shards), so a page
+ * rendered once is kept gzip-compressed under that stamp and later requests
+ * stream the file: no data is decoded, and PHP uses a few MB instead of
+ * ~30–120 MB. A new stamp (any data or code change, i.e. a deploy) starts a
+ * new directory and the old ones are removed. Only 200 responses are stored;
+ * 301s and 404s render every time. Directory: $LANGMAP_SEO_CACHE, else the
+ * system temp dir; if it cannot be written the page is simply not cached.
+ */
+function seo_page_cache(string $path): void
+{
+    if (!preg_match('#^/[a-z]{2,3}(/|$)#', $path)) return;
+    $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+    if ($method !== 'GET' && $method !== 'HEAD') return;
+    $stamp = @file_get_contents(__DIR__ . '/data/seo_stamp.txt');
+    $stamp = is_string($stamp) ? trim($stamp) : '';
+    if (!preg_match('/^[0-9a-f]{16}$/', $stamp)) return;
+    $base = rtrim((string) (getenv('LANGMAP_SEO_CACHE') ?: sys_get_temp_dir() . '/langmap-seo-cache'), '/');
+    $dir = $base . '/' . $stamp;
+    $file = $dir . '/' . sha1($path) . '.html.gz';
+
+    if (is_file($file)) {
+        header('Content-Type: text/html; charset=utf-8');
+        header('Vary: Accept-Encoding');
+        header('X-SEO-Cache: HIT');
+        if (stripos((string) ($_SERVER['HTTP_ACCEPT_ENCODING'] ?? ''), 'gzip') !== false) {
+            header('Content-Encoding: gzip');
+            header('Content-Length: ' . filesize($file));
+            readfile($file);
+        } else {
+            readgzfile($file);
+        }
+        exit;
+    }
+
+    header('X-SEO-Cache: MISS');
+    ob_start();
+    $level = ob_get_level();
+    // Shutdown functions run before PHP flushes the output buffers, so the
+    // finished page is still in ours here. Pages open their own buffer on top
+    // (seo_head() fills in the font links at the end), so close those first:
+    // their callbacks then write the final HTML into ours.
+    register_shutdown_function(static function () use ($base, $dir, $file, $stamp, $level): void {
+        while (ob_get_level() > $level) {
+            if (!ob_end_flush()) break;
+        }
+        if (ob_get_level() !== $level) return;
+        $html = ob_get_contents();
+        if (!is_string($html) || $html === '' || http_response_code() !== 200) return;
+        foreach (headers_list() as $h) {
+            if (stripos($h, 'Location:') === 0) return;
+        }
+        if (!is_dir($dir)) {
+            if (!@mkdir($dir, 0775, true) && !is_dir($dir)) return;
+            // First page under a new stamp: drop the previous deploys' pages.
+            foreach ((array) @scandir($base) as $old) {
+                if ($old === $stamp || !preg_match('/^[0-9a-f]{16}$/', (string) $old)) continue;
+                foreach ((array) @glob($base . '/' . $old . '/*') as $f) @unlink((string) $f);
+                @rmdir($base . '/' . $old);
+            }
+        }
+        $tmp = $file . '.' . getmypid() . '.tmp';
+        if (@file_put_contents($tmp, gzencode($html, 6)) !== false) {
+            @rename($tmp, $file);
+        } else {
+            @unlink($tmp);
+        }
+    });
+}
 
 /** 301 to the /en equivalent of a (UI-less) path, preserving query string. */
 function seo_redirect_to_en(string $path): void

@@ -248,6 +248,19 @@ Rendered HTML was checked identical on 1,479 pages. `index.php` also raises
 `memory_limit` to 512M with `ini_set` when lower; that only works if the pool
 does not pin the value with `php_admin_value`.
 
+**Page cache (2026-12-07).** Those peaks are now paid once per page per
+deploy. `index.php` keeps each rendered `/{ui}/…` page gzip-compressed under
+`$LANGMAP_SEO_CACHE` (default: `<system temp>/langmap-seo-cache`) in a
+directory named after `data/seo_stamp.txt`, a hash of everything the pages
+read (`tools/build_seo_stamp.js`; check_all fails when it is stale). A cached
+request streams the file (sent as-is with `Content-Encoding: gzip` when the
+client accepts gzip) and peaks at ~2 MB. Only 200 responses are stored; 301s
+and 404s render every time. The first page under a new stamp deletes the older
+stamp directories. Header `X-SEO-Cache: HIT|MISS` shows which. Disk: ~25–100 KB
+per page, so at most ~3 GB if every page in every UI were crawled. If the
+directory cannot be written, pages render as before. To clear it by hand:
+`rm -rf /tmp/langmap-seo-cache` (or the PHP-FPM unit's private /tmp).
+
 ```bash
 # Option 1: Edit php.ini
 sudo nano /etc/php/8.3/fpm/php.ini

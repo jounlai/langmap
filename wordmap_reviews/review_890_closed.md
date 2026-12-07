@@ -38,17 +38,17 @@ Largest routes:
   - Latin pēnsāre (38)
   - Germanic *habīgaz (34)
   - 重 (25)
-  - Turkic *ağır (19)
+  - Turkic *agïr (19)
   - PIE *gʷréh₂us (17)
 - **dig:**
   - Latin cavāre (36)
-  - English dig (31)
+  - Middle English diggen (31)
   - Germanic *grabaną (26)
-  - PMP *kalih (18)
+  - PAn *kalih (18)
   - Slavic *kopati (15)
 - **spit:**
-  - PIE *spyew- (Latin spuere …, 40)
-  - Germanic *spautijaną (35)
+  - Latin spuō / cōnspuō / spūtāre (40)
+  - Old English spǣtan / Old Norse spýta (35)
   - PIE *(s)ptyew- (13)
   - Slavic *pľьvati (12)
 

@@ -36,21 +36,21 @@ const WORD_CATEGORIES = [
         label: {
             en: "Sky & weather", ja: "空と天気", ko: "하늘과 날씨", zh: "天空与天气", yue: "天空同天氣", vi: "Bầu trời và thời tiết", th: "ท้องฟ้าและอากาศ", id: "Langit & cuaca", hi: "आकाश और मौसम", de: "Himmel & Wetter", fr: "Ciel et météo", it: "Cielo e meteo", es: "Cielo y tiempo", pt: "Céu e tempo", ru: "Небо и погода", uk: "Небо й погода", ar: "السماء والطقس", he: "שמיים ומזג אוויר", sw: "Anga na hali ya hewa"
         },
-        words: ["water", "fire", "sun", "moon", "star", "milkyway", "shootingstar", "cloud", "rain", "rainbow", "thunder", "snow", "wind", "smoke", "ash"],
+        words: ["water", "fire", "sun", "moon", "star", "milkyway", "shootingstar", "cloud", "rain", "rainbow", "thunder", "snow", "ice", "wind", "smoke", "ash"],
     },
     {
         key: "land",
         label: {
             en: "Land & sea", ja: "大地と海", ko: "땅과 바다", zh: "大地与海洋", yue: "大地同海", vi: "Đất và biển", th: "แผ่นดินและทะเล", id: "Daratan & laut", hi: "धरती और समुद्र", de: "Land & Meer", fr: "Terre et mer", it: "Terra e mare", es: "Tierra y mar", pt: "Terra e mar", ru: "Земля и море", uk: "Земля й море", ar: "اليابسة والبحر", he: "יבשה וים", sw: "Nchi kavu na bahari"
         },
-        words: ["earth", "stone", "sand", "mountain", "island", "sea", "earthquake", "east"],
+        words: ["earth", "stone", "sand", "mountain", "island", "sea", "river", "earthquake", "east"],
     },
     {
         key: "nature",
         label: {
             en: "Animals & plants", ja: "動物と植物", ko: "동물과 식물", zh: "动物与植物", yue: "動物同植物", vi: "Động vật và thực vật", th: "สัตว์และพืช", id: "Hewan & tumbuhan", hi: "जानवर और पौधे", de: "Tiere & Pflanzen", fr: "Animaux et plantes", it: "Animali e piante", es: "Animales y plantas", pt: "Animais e plantas", ru: "Животные и растения", uk: "Тварини і рослини", ar: "الحيوانات والنباتات", he: "בעלי חיים וצמחים", sw: "Wanyama na mimea"
         },
-        words: ["tree", "leaf", "seed", "root", "bark", "sunflower", "dog", "woof", "cat", "horse", "bear", "lion", "camel", "elephant", "monkey", "bat", "whale", "horn", "tail", "bird", "feather", "egg", "cockcrow", "cuckoo", "turkey", "snake", "dragon", "worm", "spider", "butterfly", "dragonfly", "ladybird", "cockroach", "louse", "fish", "octopus", "jellyfish"],
+        words: ["tree", "leaf", "seed", "root", "bark", "grass", "flower", "sunflower", "dog", "woof", "cat", "horse", "bear", "lion", "camel", "elephant", "monkey", "bat", "whale", "horn", "tail", "bird", "feather", "wing", "egg", "cockcrow", "cuckoo", "turkey", "snake", "dragon", "worm", "spider", "butterfly", "dragonfly", "ladybird", "cockroach", "louse", "fish", "octopus", "jellyfish"],
     },
     {
         key: "body",
@@ -78,7 +78,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Actions", ja: "動作", ko: "동작", zh: "动作", yue: "動作", vi: "Hành động", th: "การกระทำ", id: "Tindakan", hi: "क्रियाएँ", de: "Handlungen", fr: "Actions", it: "Azioni", es: "Acciones", pt: "Ações", ru: "Действия", uk: "Дії", ar: "الأفعال", he: "פעולות", sw: "Vitendo"
         },
-        words: ["eat", "drink", "sleep", "see", "hear", "say", "know", "come", "walk", "sit", "stand", "lie", "swim", "fly", "give", "bite", "burn", "kill", "die"],
+        words: ["eat", "drink", "sleep", "see", "hear", "say", "know", "laugh", "come", "walk", "sit", "stand", "lie", "swim", "fly", "give", "bite", "burn", "kill", "die"],
     },
     {
         key: "qualities",

@@ -1150,5 +1150,17 @@
     "proto": "p_sit",
     "ruling": "inherited",
     "note": "乾 in Pulleyblank EMC (MCPDict 廣韻 古寒切) is kan; a real inheritance, not a copy. Added 2026-12-05 (review 881)."
+  },
+  "ojp|flower": {
+    "form": "pana",
+    "proto": "p_jpn,p_ryu",
+    "ruling": "circular",
+    "note": "OJ 花 pana is attested (Man'yōshū; NKD はな); Proto-Japonic *pana is reconstructed on it (batch 10, review 885)"
+  },
+  "ojp|grass": {
+    "form": "kusa",
+    "proto": "p_jpn,p_ryu",
+    "ruling": "circular",
+    "note": "OJ 草 kusa is attested (NKD くさ; Robbeets OJ kusa); Proto-Japonic *kusa is reconstructed on it (batch 10, review 885)"
   }
 }

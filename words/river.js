@@ -1,0 +1,895 @@
+/**
+ * river — new basic word (2026-12-07). Cells drafted by family, each source reopened by a check.
+ * Routes by etymon to follow in a separate pass; until then every cell is `plain`.
+ */
+WORDS.river = {
+  partial: true,
+  emoji: "🏞️",
+  label: {
+    en: "River",
+    ja: "川",
+    ko: "강",
+    zh: "河",
+    yue: "河",
+    vi: "Sông",
+    th: "แม่น้ำ",
+    id: "Sungai",
+    hi: "नदी",
+    de: "Fluss",
+    fr: "Rivière",
+    it: "Fiume",
+    es: "Río",
+    es_eu: "Río",
+    es_mx: "Río",
+    pt: "Rio",
+    pt_eu: "Rio",
+    pt_br: "Rio",
+    ru: "Река",
+    uk: "Річка",
+    ar: "نهر",
+    he: "נהר",
+    sw: "Mto",
+  },
+  definition: {
+    en: "River — a large natural stream of water (the river flows to the sea). The everyday noun; not a small stream or brook where the language has a separate word for it.",
+    ja: "川 — 自然に流れる大きな水の流れ（川が海へ流れる）。日常の名詞で、別の語がある場合の小川ではない。",
+    ko: "강 — 자연적으로 흐르는 큰 물줄기(강이 바다로 흐른다). 일상적인 명사이며, 따로 낱말이 있는 경우의 개울·시내가 아니다.",
+    zh: "河——天然流动的大水流（河流入大海）。日常名词；若语言另有专词，则不是小溪。",
+    yue: "河——天然流動嘅大水流（條河流入海）。日常名詞；如果另有專詞，就唔係小溪。",
+    vi: "Sông — dòng nước tự nhiên lớn (sông chảy ra biển). Danh từ thông dụng; không phải suối hay lạch nhỏ khi ngôn ngữ có từ riêng cho chúng.",
+    th: "แม่น้ำ — ทางน้ำธรรมชาติขนาดใหญ่ (แม่น้ำไหลลงทะเล) เป็นคำนามที่ใช้ทั่วไป ไม่ใช่ลำธารเล็ก ๆ ในภาษาที่มีคำแยกไว้",
+    id: "Sungai — aliran air alami yang besar (sungai mengalir ke laut). Kata benda sehari-hari; bukan anak sungai atau kali kecil bila bahasanya punya kata tersendiri.",
+    hi: "नदी — पानी की बड़ी प्राकृतिक धारा (नदी समुद्र में बहती है)। रोज़मर्रा की संज्ञा; छोटी धारा या नाला नहीं, अगर भाषा में उसके लिए अलग शब्द हो।",
+    de: "Fluss — ein großes natürliches fließendes Gewässer (der Fluss mündet ins Meer). Das Alltagswort; nicht Bach, wo die Sprache dafür ein eigenes Wort hat.",
+    fr: "Rivière — un grand cours d'eau naturel (la rivière coule vers la mer). Le nom courant ; pas un ruisseau quand la langue a un mot à part.",
+    it: "Fiume — un grande corso d'acqua naturale (il fiume scorre verso il mare). Il nome comune; non un ruscello quando la lingua ha una parola a parte.",
+    es: "Río — una gran corriente natural de agua (el río desemboca en el mar). El sustantivo corriente; no un arroyo cuando la lengua tiene otra palabra para ello.",
+    es_eu: "Río — una gran corriente natural de agua (el río desemboca en el mar). El sustantivo corriente; no un arroyo cuando la lengua tiene otra palabra para ello.",
+    es_mx: "Río — una gran corriente natural de agua (el río desemboca en el mar). El sustantivo corriente; no un arroyo cuando la lengua tiene otra palabra para ello.",
+    pt: "Rio — um grande curso natural de água (o rio corre para o mar). O substantivo comum; não um riacho quando a língua tem palavra própria para isso.",
+    pt_eu: "Rio — um grande curso natural de água (o rio corre para o mar). O substantivo comum; não um riacho quando a língua tem palavra própria para isso.",
+    pt_br: "Rio — um grande curso natural de água (o rio corre para o mar). O substantivo comum; não um riacho quando a língua tem palavra própria para isso.",
+    ru: "Река — большой природный водный поток (река впадает в море). Обычное существительное; не ручей, если для него в языке есть отдельное слово.",
+    uk: "Річка — великий природний водний потік (річка впадає в море). Звичайний іменник; не струмок, якщо мова має для нього окреме слово.",
+    ar: "نهر — مجرى ماء طبيعي كبير (يصب النهر في البحر). الاسم المتداول؛ لا الجدول الصغير إن كان للغة كلمة خاصة به.",
+    he: "נהר — זרם מים טבעי גדול (הנהר זורם אל הים). שם העצם היומיומי; לא פלג או נחל קטן כשיש לו בשפה מילה נפרדת.",
+    sw: "Mto — mkondo mkubwa wa asili wa maji (mto unatiririka baharini). Nomino ya kila siku; si kijito pale lugha ina neno lake tofauti.",
+  },
+  family: {
+    ab: "plain",
+    ace: "plain",
+    acn: "plain",
+    ady: "plain",
+    af: "plain",
+    ain: "plain",
+    akk: "plain",
+    am: "plain",
+    an: "plain",
+    ang: "plain",
+    ar: "plain",
+    ar_eg: "plain",
+    ar_gulf: "plain",
+    ar_jo: "plain",
+    ar_lb: "plain",
+    ar_lev: "plain",
+    ar_ma: "plain",
+    ar_ps: "plain",
+    ar_qur: "plain",
+    ar_sy: "plain",
+    ar_tn: "plain",
+    as: "plain",
+    ast: "plain",
+    atj: "plain",
+    av: "plain",
+    ay: "plain",
+    ba: "plain",
+    bbo: "plain",
+    bdq: "plain",
+    be: "plain",
+    bew: "plain",
+    bg: "plain",
+    bho: "plain",
+    bik: "plain",
+    bm: "plain",
+    bn: "plain",
+    br: "plain",
+    bs: "plain",
+    bsk: "plain",
+    bxd: "plain",
+    ca: "plain",
+    ca_va: "plain",
+    cbk: "plain",
+    ceb: "plain",
+    cgg: "plain",
+    chp: "plain",
+    cic: "plain",
+    ckb: "plain",
+    ckt: "plain",
+    ckv: "plain",
+    clk: "plain",
+    com: "plain",
+    crh: "plain",
+    crk: "plain",
+    cs: "plain",
+    csb: "plain",
+    cu: "plain",
+    cv: "plain",
+    cy: "plain",
+    da: "plain",
+    dag: "plain",
+    dak: "plain",
+    dar: "plain",
+    dbq: "plain",
+    ddo: "plain",
+    de: "plain",
+    de_at: "plain",
+    de_ch: "plain",
+    de_lu: "plain",
+    dje: "plain",
+    djr: "plain",
+    dsb: "plain",
+    dtp: "plain",
+    dur: "plain",
+    duu: "plain",
+    el: "plain",
+    el_grc: "plain",
+    emk: "plain",
+    emp: "plain",
+    en: "plain",
+    en_aave: "plain",
+    en_app: "plain",
+    en_au: "plain",
+    en_brum: "plain",
+    en_ca: "plain",
+    en_ck: "plain",
+    en_est: "plain",
+    en_geordie: "plain",
+    en_ie: "plain",
+    en_in: "plain",
+    en_jam: "plain",
+    en_ke: "plain",
+    en_manc: "plain",
+    en_my: "plain",
+    en_ng: "plain",
+    en_ng2: "plain",
+    en_nz: "plain",
+    en_ph: "plain",
+    en_sco: "plain",
+    en_scouse: "plain",
+    en_sg: "plain",
+    en_south: "plain",
+    en_us: "plain",
+    en_wc: "plain",
+    en_wls: "plain",
+    en_yk: "plain",
+    en_za: "plain",
+    eo: "plain",
+    es: "plain",
+    es_an: "plain",
+    es_ar: "plain",
+    es_bo: "plain",
+    es_cl: "plain",
+    es_co: "plain",
+    es_cr: "plain",
+    es_cu: "plain",
+    es_do: "plain",
+    es_ec: "plain",
+    es_gt: "plain",
+    es_hn: "plain",
+    es_mx: "plain",
+    es_ni: "plain",
+    es_pa: "plain",
+    es_pe: "plain",
+    es_pr: "plain",
+    es_py: "plain",
+    es_sv: "plain",
+    es_uy: "plain",
+    es_ve: "plain",
+    ess: "plain",
+    et: "plain",
+    eu: "plain",
+    eve: "plain",
+    evn: "plain",
+    fa_clas: "plain",
+    fax: "plain",
+    fi: "plain",
+    fr: "plain",
+    fr_af: "plain",
+    fr_be: "plain",
+    fr_ch: "plain",
+    fr_ci: "plain",
+    fr_cm: "plain",
+    fr_ht: "plain",
+    fr_lu: "plain",
+    fr_qc: "plain",
+    fr_sn: "plain",
+    frr_amr: "plain",
+    ga: "plain",
+    gag: "plain",
+    gd: "plain",
+    gl: "plain",
+    gld: "plain",
+    gmh: "plain",
+    gn: "plain",
+    got: "plain",
+    gsw: "plain",
+    gu: "plain",
+    gun: "plain",
+    guz: "plain",
+    gv: "plain",
+    h_vedic: "plain",
+    ha: "plain",
+    hay: "plain",
+    hbo: "plain",
+    he: "plain",
+    hi: "plain",
+    hil: "plain",
+    ho: "plain",
+    hop: "plain",
+    hr: "plain",
+    hsb: "plain",
+    ht: "plain",
+    hu: "plain",
+    hy: "plain",
+    hy_grab: "plain",
+    hyw: "plain",
+    ia: "plain",
+    iba: "plain",
+    id: "plain",
+    ik: "plain",
+    io: "plain",
+    is: "plain",
+    it: "plain",
+    iu: "plain",
+    ium: "plain",
+    izh: "plain",
+    ja: "plain",
+    ja_heian: "plain",
+    ja_oki: "plain",
+    jam: "plain",
+    jbo: "plain",
+    jiv: "plain",
+    jv: "plain",
+    ka: "plain",
+    kao: "plain",
+    kca: "plain",
+    ket: "plain",
+    kha: "plain",
+    khb: "plain",
+    khq: "plain",
+    khw: "plain",
+    kj: "plain",
+    kk: "plain",
+    kl: "plain",
+    km: "plain",
+    kmb: "plain",
+    kn: "plain",
+    ko: "plain",
+    ko_hg: "plain",
+    ko_jeju: "plain",
+    ko_jl: "plain",
+    kok: "plain",
+    kpv: "plain",
+    kr: "plain",
+    krl: "plain",
+    ksb: "plain",
+    ktz: "plain",
+    kum: "plain",
+    kw: "plain",
+    la: "plain",
+    lb: "plain",
+    lbe: "plain",
+    lez: "plain",
+    lg: "plain",
+    liv: "plain",
+    lkt: "plain",
+    ln: "plain",
+    lo: "plain",
+    loz: "plain",
+    lt: "plain",
+    ltg: "plain",
+    lus: "plain",
+    lv: "plain",
+    mak: "plain",
+    mas: "plain",
+    mdf: "plain",
+    meu: "plain",
+    mh: "plain",
+    mhr: "plain",
+    mhy: "plain",
+    mi: "plain",
+    mk: "plain",
+    ml: "plain",
+    mn_cn: "plain",
+    mni: "plain",
+    mnk: "plain",
+    mns: "plain",
+    mnw: "plain",
+    moh: "plain",
+    mos: "plain",
+    mpj: "plain",
+    mr: "plain",
+    ms: "plain",
+    mt: "plain",
+    mtq: "plain",
+    mus: "plain",
+    mwk: "plain",
+    my: "plain",
+    myv: "plain",
+    myx: "plain",
+    nap: "plain",
+    naq: "plain",
+    nbl: "plain",
+    nci: "plain",
+    nd: "plain",
+    new: "plain",
+    ng: "plain",
+    ngl: "plain",
+    ngu: "plain",
+    nha: "plain",
+    nhw: "plain",
+    nl: "plain",
+    nl_be: "plain",
+    nn: "plain",
+    no: "plain",
+    non: "plain",
+    nso: "plain",
+    nv: "plain",
+    ny: "plain",
+    nym: "plain",
+    nyo: "plain",
+    oc: "plain",
+    oj: "plain",
+    ojp: "plain",
+    okz: "plain",
+    olo: "plain",
+    om: "plain",
+    or: "plain",
+    osp: "plain",
+    ota: "plain",
+    p_ine: "plain",
+    p_sit: "plain",
+    p_tun: "plain",
+    p_viet: "plain",
+    pa: "plain",
+    pam: "plain",
+    pap: "plain",
+    pdc: "plain",
+    peo: "plain",
+    pi: "plain",
+    pi_edu: "plain",
+    pl: "plain",
+    pnb: "plain",
+    pot: "plain",
+    ppl: "plain",
+    prg: "plain",
+    psem: "plain",
+    pt: "plain",
+    pt_ao: "plain",
+    pt_br: "plain",
+    pt_cv: "plain",
+    pt_mo: "plain",
+    pt_mz: "plain",
+    pura: "plain",
+    qu: "plain",
+    quc: "plain",
+    quy: "plain",
+    quz: "plain",
+    rm: "plain",
+    rmf: "plain",
+    rn: "plain",
+    ro: "plain",
+    rom: "plain",
+    rsk: "plain",
+    ru: "plain",
+    rw: "plain",
+    sa: "plain",
+    sa_edu: "plain",
+    sad: "plain",
+    sah: "plain",
+    sat: "plain",
+    sbp: "plain",
+    scn: "plain",
+    se: "plain",
+    sga: "plain",
+    shn: "plain",
+    si: "plain",
+    sjd: "plain",
+    sk: "plain",
+    sl: "plain",
+    slr: "plain",
+    sma: "plain",
+    smj: "plain",
+    smn: "plain",
+    sms: "plain",
+    so: "plain",
+    sog: "plain",
+    sq: "plain",
+    sr: "plain",
+    srm: "plain",
+    srn: "plain",
+    ssw: "plain",
+    st: "plain",
+    stq: "plain",
+    su: "plain",
+    suk: "plain",
+    sus: "plain",
+    sux: "plain",
+    sv: "plain",
+    sw: "plain",
+    syc: "plain",
+    szl: "plain",
+    ta: "plain",
+    tay: "plain",
+    tcy: "plain",
+    te: "plain",
+    tet: "plain",
+    th: "plain",
+    ti: "plain",
+    tk: "plain",
+    tl: "plain",
+    tlh: "plain",
+    tly: "plain",
+    tn: "plain",
+    toi: "plain",
+    tr: "plain",
+    trv: "plain",
+    ts: "plain",
+    tsg: "plain",
+    ttj: "plain",
+    tue: "plain",
+    tum: "plain",
+    tyv: "plain",
+    udm: "plain",
+    ug: "plain",
+    uga: "plain",
+    umu: "plain",
+    ur: "plain",
+    uz: "plain",
+    ve: "plain",
+    vep: "plain",
+    vi: "plain",
+    vi_c: "plain",
+    vi_nom: "plain",
+    vi_s: "plain",
+    vmw: "plain",
+    vo: "plain",
+    vot: "plain",
+    vro: "plain",
+    war: "plain",
+    wbp: "plain",
+    wbt: "plain",
+    wrh: "plain",
+    xkz: "plain",
+    xog: "plain",
+    xpr: "plain",
+    xul: "plain",
+    yao: "plain",
+    yi: "plain",
+    ykg: "plain",
+    yrk: "plain",
+    yrl: "plain",
+    yua: "plain",
+    za: "plain",
+  },
+  routes: {
+    plain: {"color":"#94a3b8","emoji":"🔤","en":"a word of its own","ja":"固有の語","ko":"고유어","zh":"自有的词","yue":"自有嘅詞","vi":"từ riêng","th":"คำเฉพาะของภาษา","id":"kata tersendiri","hi":"अपना अलग शब्द","de":"ein eigenes Wort","fr":"un mot propre","it":"una parola propria","es":"una palabra propia","pt":"uma palavra própria","ru":"собственное слово","uk":"власне слово","ar":"كلمة خاصة","he":"מילה משלה","sw":"neno lake lenyewe"},
+  },
+  data: {
+    ab: ["аӡиас", "adzias"],  // NorthEuraLex аӡиас [ɑdziɑs]; DiACL a-ʒ-ia-s; translation table
+    ace: ["kruëng", "kruəŋ"],  // Wiktionary Acehnese kruëng 'river' /kruəŋ/ + translation table (first)
+    acn: ["ʈʂʰă55 ʐoŋ31", "ʈʂʰă˥˥ ʐoŋ˧˩"],  // lexibank sagartst Burmish_Achang = suntb Achang (Longchuan) (identical lists; row matches 12/12; river sagartst only): ʈʂʰă⁵⁵+ʐoŋ³¹ [river]
+    ady: ["псыхъо", "psəχʷa"],  // en.Wiktionary West Circassian псыхъо "river" [psəχʷa]; NorthEuraLex псыхъо́
+    af: ["rivier", "rəˈfiːr"],  // Wiktionary Afrikaans 'rivier' /rəˈfiːr/ 'river'; Afrikaans Swadesh list
+    ain: ["ペッ", "pet"],  // en.Wiktionary Ainu entry ペッ/pet "river" (Latin-script entry pet: 'river'); en.Wiktionary translation table (English river) ペッ; lexibank northeuralex gloss pet 'river'
+    akk: ["𒀀𒇉", "naːru"],  // en.Wiktionary Akkadian 𒀀𒇉 (ID₂) "Sumerogram of nārum"; nārum "river, canal" /ˈnaː.rum/; translation table nāru (row cites mimation-less forms, akaːlu)
+    am: ["ወንዝ", "wənz"],  // en.Wiktionary ወንዝ "river, stream" /ˈwənz/
+    an: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/
+    ang: ["ēa", "ˈæːɑ̯"],  // IE-CoR (Old English) ēa, phonemic ˈæːɑ̯; Wiktionary translation table ēa
+    ar: ["نهر", "nahr"],  // en.Wiktionary نهر "river" /nahr/; NorthEuraLex RIVER نهر [nahr]
+    ar_eg: ["نهر", "nahr"],  // en.Wiktionary Egyptian Arabic نهر "river" /nahr/; Living Arabic Project dictionary (livingarabic.com, Egyptian: نَهْر "river")
+    ar_gulf: ["نهر", "nahar"],  // Living Arabic Project dictionary (livingarabic.com, Gulf: نَهَر، ج أَنْهَار "river")
+    ar_jo: ["نهر", "nahr"],  // en.Wiktionary South Levantine Arabic نهر "river" /nahr/; Living Arabic Project dictionary (livingarabic.com, Levantine نَهِر "river")
+    ar_lb: ["نهر", "nahr"],  // en.Wiktionary North Levantine Arabic نهر "river" /nahr/; Living Arabic Project dictionary (livingarabic.com, Levantine [L] نَهِر "river")
+    ar_lev: ["نهر", "nahr"],  // en.Wiktionary South Levantine & North Levantine Arabic نهر "river" /nahr/; Living Arabic Project dictionary (livingarabic.com, Levantine: نَهِر "river")
+    ar_ma: ["واد", "waːd"],  // en.Wiktionary Moroccan Arabic واد "river, valley" /waːd/; en.Wiktionary translation table (English "river") Moroccan واد
+    ar_ps: ["نهر", "nahr"],  // en.Wiktionary South Levantine Arabic نهر "river" /nahr/; Living Arabic Project dictionary (livingarabic.com, Levantine نَهِر "river")
+    ar_qur: ["نهر", "nahar"],  // Quranic Arabic Corpus (corpus.quran.com) root ن ه ر: noun nahar (نَهَر) 54 times; en.Wiktionary نهر "river" (alt. /na.har/)
+    ar_sy: ["نهر", "nahr"],  // en.Wiktionary North Levantine Arabic نهر "river" /nahr/; Living Arabic Project dictionary (livingarabic.com, Levantine [S] نَهِر (نَهْر) "river")
+    ar_tn: ["واد", "weːd"],  // en.Wiktionary Tunisian Arabic واد "river, valley" /waːd/; en.Wiktionary translation table (English "river") Tunisian واد
+    as: ["নদী", "nɔdi"],  // Wiktionary (Assamese entry) /nɔ.di/; IE-CoR; Wiktionary translation table
+    ast: ["ríu", "ˈriu"],  // en.Wiktionary ríu "river" /ˈriu/
+    atj: ["sipi", "sipi"],  // English Wiktionary Atikamekw "sipi" (river)
+    av: ["гӏор", "ʕor"],  // en.Wiktionary Avar гӏор "river"; NorthEuraLex гӏор
+    ay: ["jawira", "xaˈwiɾa"],  // English Wiktionary translation table (river: jawira) + lexibank johanssonsoundsymbolic xawiɾa
+    ba: ["йылға", "jɯlˈʁa"],  // en.Wiktionary Bashkir йылға "river" [jɯ̞ɫˈʁɑ]; NorthEuraLex; Robbeets Altaic (lexibank)
+    bbo: ["kuu", "kuː"],  // Webonary Konabéré dictionary (cloud-api.webonary.org): kuu 'fleuve, rivière'
+    bdq: ["krong", "krɔːŋ"],  // English Wiktionary Bahnar "krong" n. river, /krɔːŋ/; river table krong; Sidwell Bahnaric (lexibank/sidwellbahnaric) Bahnar Kontum/Pleiku/Golar krɔːŋ.
+    be: ["рака", "raˈka"],  // Wiktionary (Belarusian entry) IPA; IE-CoR, NorthEuraLex
+    bew: ["kali", "kali"],  // Wiktionary Betawi kali 'river' + translation table
+    bg: ["река", "rɛˈka"],  // Wiktionary (Bulgarian entry) (noun entry) IPA; IE-CoR, NorthEuraLex
+    bho: ["नदी", "nədiː"],  // IE-CoR (Bhojpuri) नदी [n ə d i]; Wiktionary translation table
+    bik: ["salog", "ˈsaloɡ"],  // Wiktionary Central Bikol salog 'river' /ˈsaloɡ/ + translation table
+    bm: ["ba", "ba"],  // en.Wiktionary bá "river, stream, lake" (first gloss river)
+    bn: ["নদী", "nodi"],  // Wiktionary নদী 'river' /nod̪i/; IE-CoR nadī; NorthEuraLex নদী
+    br: ["stêr", "stɛːr"],  // en.Wiktionary stêr "river" /ˈstɛːr/; NorthEuraLex stêr
+    bs: ["rijeka", "ˈrjeːka"],  // Wiktionary (Serbo-Croatian entry) /rjěːka/ (tone→stress per row); Wiktionary translation table
+    bsk: ["sínda", "ˈsind̪a"],  // lexibank northeuralex gloss sínda 'river' [ˈsind̪a]; Johansson sinda RIVER
+    bxd: ["ɣəi55 lɔ̃55", "ɣəi˥˥ lɔ̃˥˥"],  // lexibank sagartst (Sagart et al. 2019 Sino-Tibetan database), Burmish_Bola (row matches 11/12): ɣəi⁵⁵+lɔ̃⁵⁵ [river]
+    ca: ["riu", "riw"],  // en.Wiktionary riu "river" [ˈriw]; IE-CoR, NorthEuraLex
+    ca_va: ["riu", "riw"],  // en.Wiktionary riu "river" [ˈriw] (all dialects incl. Valencia)
+    cbk: ["rio", "ˈɾio"],  // en.Wiktionary Chavacano rio "river" /ˈɾio/
+    ceb: ["suba", "suˈbaʔ"],  // Wiktionary Cebuano suba 'river' /suˈbaʔ/ + translation table
+    cgg: ["omurindi", "omurindi"],  // lexibank tls (Nurse 1975-80; TLS 1999): Rukiga omurindi RIVER
+    chp: ["des", "des"],  // English Wiktionary Chipewyan "des" (river)
+    cic: ["abookoshi", "aboːkoʃi"],  // English Wiktionary Chickasaw "abookoshi" (river; creek), IPA /aˈboː.ko.ʃi/ (row has no stress marks)
+    ckb: ["ڕووبار", "ruːbaːɾ"],  // Wiktionary (Central Kurdish entry) /ruːbaːɾ/; IE-CoR (Jafi) rūbār
+    ckt: ["вээм", "weːm"],  // NorthEuraLex вээм [β eː m] (в→w as row)
+    ckv: ["iRuR", "iˈʁuʁ"],  // Wiktionary Kavalan iRuR 'river; stream' (R = ʁ as in row paRin; stress final as in the row)
+    clk: ["ɑ55phɹɑ55ku55", "ɑ˥˥pʰɹɑ˥˥ku˥˥"],  // lexibank suntb Idu = sagartst Deng_Yidu (identical; row matches 12/12; river sagartst only): ɑ⁵⁵phɹɑ⁵⁵ku⁵⁵ [river]
+    com: ["pia hunuubi", "pia hunuːbi"],  // English Wiktionary "pia hunuubi" (river; lit. big creek); IPA from orthography as row
+    crh: ["özen", "øˈzen"],  // en.Wiktionary Crimean Tatar özen "river"; en.Wiktionary translation table (English river); Savelyev Turkic (lexibank) özen
+    crk: ["ᓰᐱᕀ", "siːpij"],  // English Wiktionary Plains Cree "sîpiy" ᓰᐱᕀ (river)
+    cs: ["řeka", "ˈr̝ɛka"],  // Wiktionary (Czech entry) IPA; IE-CoR, NorthEuraLex
+    csb: ["rzéka", "ˈr̝eka"],  // Wiktionary (Kashubian entry) /ˈr̝e.ka/; IE-CoR
+    cu: ["рѣка", "ræka"],  // Wiktionary (Old Church Slavonic entry); IE-CoR рѣка
+    cv: ["юханшыв", "juχanʃɯv"],  // en.Wiktionary Chuvash юханшыв "river"; NorthEuraLex юхан шыв [j u χ a n ʂ ɯ ʋ] (шыв written ʃɯv as in row)
+    cy: ["afon", "ˈavɔn"],  // en.Wiktionary afon "river" /ˈavɔn/; IE-CoR, NorthEuraLex
+    da: ["flod", "fl̥oˀð"],  // Wiktionary Danish 'flod' /floːð/ [ˈfl̥oˀð̠˕ˠ] 'river (larger watercourses)'; Danish Swadesh list river = flod; IE-CoR flod [floˀð]; NorthEuraLex flod. ð written plain as row blad [b̥lað]
+    dag: ["mɔɣili", "mɔɣili"],  // Webonary Dagbani dictionary (cloud-api.webonary.org): mɔɣili 'river, lake, reservoir'
+    dak: ["wakpá", "wakpá"],  // English Wiktionary (kaikki.org dump) Dakota wakpá "river; stream"
+    dar: ["хӏеркӏ", "ħerkʼ"],  // NorthEuraLex Dargwa хӏеркӏ [ħerkʼ] "river"
+    dbq: ["zùŋgo", "zùŋɡo"],  // Kraft Chadic wordlists (lexibank kraftchadic) Daba zùŋgo "river"
+    ddo: ["ихӏу", "iħu"],  // NorthEuraLex Tsez ихӏу [iħu] "river"
+    de: ["Fluss", "flʊs"],  // Wiktionary German 'Fluss' /flʊs/ 'river' (first sense); Swadesh list river = Fluss; IE-CoR/NorthEuraLex Fluss [flʊs]
+    de_at: ["Fluss", "flʊs"],  // Wiktionary German 'Fluss' /flʊs/ 'river' (first sense); Swadesh list river = Fluss; IE-CoR/NorthEuraLex Fluss [flʊs]. Standard German (Austria); row style: Sonnenblume [ˈsɔnənbluːmə], Regen [ˈreːɡn̩],
+    de_ch: ["Fluss", "flʊs"],  // Wiktionary German 'Fluss' /flʊs/ 'river' (first sense); Swadesh list river = Fluss; IE-CoR/NorthEuraLex Fluss [flʊs]. Standard German (Switzerland); row style: Sonnenblume [ˈsɔnənbluːmə], Regen [ˈreːɡ
+    de_lu: ["Fluss", "flʊs"],  // Wiktionary German 'Fluss' /flʊs/ 'river' (first sense); Swadesh list river = Fluss; IE-CoR/NorthEuraLex Fluss [flʊs]. Standard German as used in Luxembourg; row style as de: Sonnenblume [ˈzɔnənbluːmə]
+    dje: ["isa", "isa"],  // lexibank johanssonsoundsymbolic (corps2001a): isa RIVER
+    djr: ["ŋarkula", "ŋaɻkula"],  // lexibank bowernpny (Bowern 2012) gloss Djambarrpuyngu ŋarkula 'river' — single source
+    dsb: ["rěka", "ˈrʲɪka"],  // Wiktionary (Lower Sorbian entry) /ˈrʲɪ.ka/; IE-CoR
+    dtp: ["bawang", "bawaŋ"],  // Wiktionary translation table (Central Dusun) bawang
+    dur: ["zìŋ̀", "ziŋ"],  // Webonary Dii dictionary (cloud-api.webonary.org): zìŋ̀ 'rivière, ruisseau'; tones kept in surface, dropped in IPA as row lá [la]
+    duu: ["wɑŋdɔŋ", "wɑŋdɔŋ"],  // lexibank sagartst wɑŋ⁵³dɔŋ⁵³ "the river"; Wiktionary river table Drung wang, dong; row (sagartst Nungic_Dulong, 9/9 match) is toneless
+    el: ["ποτάμι", "poˈtami"],  // en.Wiktionary ποτάμι "river, stream" /poˈta.mi/; IE-CoR potámi, NorthEuraLex ποτάμι
+    el_grc: ["ποταμός", "potamós"],  // en.Wiktionary ποταμός "river, stream" /po.ta.mós/
+    emk: ["ba", "ba"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Maninka bá 'river; sea, ocean' (river-1); kɔ̀ is 'brook, river' (river-3), not taken
+    emp: ["do", "do"],  // Huber & Reed Columbian dataset (Embera Darién) do "river"; Johansson (Northern Emberá) do
+    en: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river
+    en_aave: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_app: ["river", "ˈɹɪvɚ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_au: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_brum: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_ca: ["river", "ˈɹɪvɚ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_ck: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_est: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_geordie: ["river", "ˈɹɪvɐ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_ie: ["river", "ˈɹɪvəɹ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_in: ["river", "ˈrɪʋər"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_jam: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_ke: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_manc: ["river", "ˈɹɪvɐ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_my: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_ng: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_ng2: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_nz: ["river", "ˈɹəvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_ph: ["river", "ˈɹɪvɚ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_sco: ["river", "ˈɹɪvəɹ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_scouse: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_sg: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_south: ["river", "ˈɹɪvɚ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_us: ["river", "ˈɹɪvɚ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_wc: ["river", "ˈɹɪvɚ"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_wls: ["river", "ˈɾɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_yk: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    en_za: ["river", "ˈɹɪvə"],  // Wiktionary 'river' noun 1 (large stream) /ˈɹɪvə/ (RP), /ˈɾɪvə/ (Wales), /ˈɹɘvɘ/ (NZ), /ˈɹɪvɚ/ (GA), /ˈɹɪvəɹ/ (Scotland); IE-CoR/NorthEuraLex English river. IPA in this row's own accent style, from the
+    eo: ["rivero", "riˈvero"],  // en.Wiktionary Esperanto entry rivero "river"; en.Wiktionary translation table (English river)
+    es: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER
+    es_an: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_ar: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_bo: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_cl: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_co: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_cr: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_cu: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_do: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_ec: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_gt: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_hn: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_mx: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_ni: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_pa: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_pe: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_pr: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_py: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_sv: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_uy: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    es_ve: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/; IE-CoR, NorthEuraLex RIVER (standard Spanish word, common to all varieties; standard IPA, no regional allophony computed)
+    ess: ["киу̌ык", "kiwɨk"],  // NorthEuraLex киу̌ык [k i u ɨ k]; IPA in row style (у̌→w as ӄау̌ак qawak)
+    et: ["jõgi", "ˈjɤɡi"],  // en.Wiktionary Estonian jõgi "river" /ˈjɤɡ̊i/
+    eu: ["ibai", "iβai"],  // en.Wiktionary Basque entry ibai "river" IPA [i.β̞ai̯]; en.Wiktionary translation table (English river); lexibank northeuralex gloss ibai 'river' (first of two)
+    eve: ["ока̄т", "okaːt"],  // en.Wiktionary translation table (English river) Even ока̄т; en.Wiktionary окат "river"; Robbeets Altaic (lexibank) ọkaːt
+    evn: ["бира", "bira"],  // en.Wiktionary Evenki бира "river" /bi.ra/; en.Wiktionary translation table (English river); NorthEuraLex бираг (same word)
+    fa_clas: ["رود", "roːd"],  // Wiktionary (Persian entry) Classical Persian /ˈroːd/ (also /ˈruːd/)
+    fax: ["ríu", "ˈriu"],  // Wiktionary (Fala entry) /ˈriu/; Wiktionary translation table
+    fi: ["joki", "ˈjoki"],  // en.Wiktionary joki "river" /ˈjoki/; NorthEuraLex
+    fr: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary)
+    fr_af: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_be: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_ch: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_ci: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_cm: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_ht: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_lu: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_qc: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    fr_sn: ["rivière", "ʁivjɛʁ"],  // en.Wiktionary rivière "a river" /ʁi.vjɛʁ/; IE-CoR rivière; NorthEuraLex fleuve, rivière (fleuve = river flowing into the sea, per Wiktionary) (standard French word)
+    frr_amr: ["struum", "struːm"],  // Wiktionary (North Frisian entry) struum [struːm] "river" (Föhr-Amrum); Wiktionary translation table
+    ga: ["abhainn", "əun̠ʲ"],  // en.Wiktionary abhainn "river" /əun̠ʲ/ (Connacht); IE-CoR, NorthEuraLex
+    gag: ["derä", "deˈræ"],  // en.Wiktionary Gagauz derä "river"; en.Wiktionary translation table (English river); IPA derived (ä→æ, final stress as row)
+    gd: ["abhainn", "ˈãvɪɲ"],  // en.Wiktionary abhainn "river, stream" /ˈãvɪɲ/; IE-CoR abhainn
+    gl: ["río", "ˈrio"],  // en.Wiktionary río "river" /ˈrio/
+    gld: ["маӈбо", "maŋbo"],  // en.Wiktionary Nanai маӈбо "river"; NorthEuraLex [m a ŋ b ɔ]; Robbeets Altaic (lexibank) (Middle Amur) maŋbo
+    gmh: ["vluz", "flus"],  // Wiktionary Middle High German 'vluz' 'river' (first sense); IE-CoR Middle High German vluz [flus̻]. z = s as row wazzer [ˈwasːər]
+    gn: ["ysyry", "ɨsɨˈɾɨ"],  // English Wiktionary "ysyry" (river; stream), IPA /ɨsɨˈɾɨ/ + johanssonsoundsymbolic ɨsɨɾɨ
+    got: ["𐌰𐍈𐌰", "ˈaʍa"],  // Wiktionary Gothic 𐌰𐍈𐌰 (aƕa) 'river'; Gothic Swadesh list river = aƕa /ˈa.ʍa/; IE-CoR Gothic aƕa [aʍa]
+    gsw: ["Fluss", "flʊsː"],  // IE-CoR German: Bernese 'Fluss' [flʊsː] river
+    gu: ["નદી", "ˈnədiː"],  // Wiktionary નદી 'river' /ˈnə.d̪i/ + translation table
+    gun: ["yakã", "ɨaˈkã"],  // English Wiktionary "yakã" (Mbya Guarani: river) + lexibank tuled (Mbya ɨakã)
+    guz: ["oroche", "oɾotʃe"],  // TLS Gusii RIVER oroche [o r o tʃ e]
+    gv: ["awin", "aunʲ"],  // en.Wiktionary awin "river" /aunʲ/; IE-CoR awin
+    h_vedic: ["नदीः", "nɐdíːɦ"],  // IE-CoR (Vedic: Early) नदीः nadī́ḥ; Wiktionary (Sanskrit entry) Vedic /nɐ.díː/
+    ha: ["kogi", "kòːɡíː"],  // en.Wiktionary Hausa kogi "river" /kòː.ɡíː/; Kraft Chadic kṑgī
+    hay: ["omwiga", "omwiɡa"],  // TLS Haya RIVER omwiga
+    hbo: ["נהר", "nɔːˈhɔːr"],  // en.Wiktionary נָהָר "river (especially the Nile, Euphrates)", Tiberian [nɔːˈhɔːʀ̟]
+    he: ["נהר", "naˈhaʁ"],  // en.Wiktionary נָהָר "river" /naˈhaʁ/ (Modern Israeli); NorthEuraLex RIVER נהר
+    hi: ["नदी", "nədiː"],  // Wiktionary नदी 'river' + translation table; IE-CoR nadī; NorthEuraLex नदी
+    hil: ["suba", "suˈbaʔ"],  // Wiktionary Hiligaynon suba 'river' /suˈbaʔ/ + translation table
+    ho: ["sinavai", "sinavai"],  // Wiktionary translation table (Hiri Motu) sinavai
+    hop: ["paayu", "paːjɨ"],  // English Wiktionary "paayu" (river); IPA from orthography as row
+    hr: ["rijeka", "rjěːka"],  // Wiktionary (Serbo-Croatian entry) IPA; IE-CoR, NorthEuraLex
+    hsb: ["rěka", "ˈrʲɪka"],  // Wiktionary (Upper Sorbian entry) /ˈʀʲɪ.ka/ (r per row); IE-CoR
+    ht: ["rivyè", "ɣivjɛ"],  // en.Wiktionary rivyè "river" /ɣivjɛ/
+    hu: ["folyó", "ˈfojoː"],  // en.Wiktionary folyó "river" [ˈfojoː]; NorthEuraLex
+    hy: ["գետ", "ɡet"],  // Wiktionary (Armenian entry) Eastern IPA; IE-CoR, NorthEuraLex
+    hy_grab: ["գետ", "ɡet"],  // Wiktionary (Old Armenian entry) "river"; IE-CoR (Classical) ɡɛt
+    hyw: ["գետ", "kʰɛd"],  // IE-CoR (Armenian: Western) գետ [kʰ ɛ d]; Wiktionary (Armenian entry)
+    ia: ["fluvio", "ˈfluvjo"],  // en.Wiktionary Interlingua entry fluvio "river"; en.Wiktionary translation table (English river)
+    iba: ["sungai", "suŋai"],  // Wiktionary Iban sungai 'river' /suŋai̯/ + translation table
+    id: ["sungai", "ˈsuŋai"],  // Wiktionary sungai 'river' /ˈsuŋai̯/ + translation table; diacl sungai, transnewguinea.org sungai
+    ik: ["kuuk", "kuːk"],  // en.Wiktionary Inupiaq kuuk "river"; en.Wiktionary translation table (English river); IPA derived from regular spelling (row style aa→aː)
+    io: ["rivero", "riˈvero"],  // en.Wiktionary Ido entry rivero "river"; en.Wiktionary translation table (English river)
+    is: ["á", "auː"],  // Wiktionary Icelandic 'á' (Etym. 3) 'river'; Icelandic Swadesh list á, fljót /au/; IE-CoR á [auː]; NorthEuraLex á (first), fljót. As row sjá [sjauː]
+    it: ["fiume", "ˈfjuːme"],  // en.Wiktionary fiume "river" /ˈfju.me/; IE-CoR [fjuːme], NorthEuraLex
+    iu: ["ᑰᒃ", "kuːk"],  // en.Wiktionary Inuktitut ᑰᒃ "river"; en.Wiktionary translation table (English river)
+    ium: ["ndaaih", "daːi˧˩"],  // English Wiktionary Iu Mien "ndaaih" n. river (no IPA on the page); river table ndaaih. IPA from the IUMS spelling in the row's style (nd- d as ndiangx diaŋ˨˧, -h ˧˩ as normh nɔm˧˩).
+    izh: ["joki", "ˈjoki"],  // en.Wiktionary Ingrian joki "river" /ˈjoki/; en.Wiktionary translation table (English river)
+    ja: ["川", "kawa"],  // English Wiktionary 川 (かわ: river, stream); NorthEuraLex 川 [kawa]; Johansson kaɰa 'RIVER'; Robbeets kawa 'river'; 精選版日本国語大辞典 (kotobank) かわ【川・河】
+    ja_heian: ["川", "kaɸa"],  // 精選版日本国語大辞典 (kotobank) かわ かは【川・河】 cit. 土左日記 (935) 「かはのみづなければ」; IPA follows row's spelling-based medial ɸ (食ふ kuɸu)
+    ja_oki: ["かーら", "kaːɾa"],  // JLect (Okinawa) かーら [kaːra] 'River; stream'; English Wiktionary Okinawan かーら (Shuri [káːɾà]) 'river'; Robbeets Okinawa Shuri kaara 'river'
+    jam: ["riva", "ɹiva"],  // Wiktionary Jamaican Creole Swadesh list river = riva. IPA from Cassidy–LePage spelling as row: rien [ɹien], si [si]
+    jbo: ["rirxe", "ˈrirxe"],  // Lojban official gismu list (lojban.org gismu.txt): rirxe 'river'
+    jiv: ["entsa", "ɨntsa"],  // lexibank northperulex (Shuar entsa [ɨ n ts a], river)
+    jv: ["kali", "kali"],  // Wiktionary Javanese kali (ꦏꦭꦶ 'river' /ka.li/) + translation table (first)
+    ka: ["მდინარე", "mdinare"],  // en.Wiktionary მდინარე "river, stream"; NorthEuraLex RIVER მდინარე; Johansson mdinare
+    kao: ["ba", "ba"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Xasonka bá (river-1; Tveit & Dansoko 1993)
+    kca: ["ёхан", "ˈjoχan"],  // NorthEuraLex ёхан [j o χ a n] (stress first syllable as row)
+    ket: ["сесь", "ɕɛɕ"],  // en.Wiktionary Ket сесь "river"; NorthEuraLex [ɕ ɛ ɕ]
+    kha: ["wah", "waːʔ"],  // English Wiktionary Khasi "wah" n. river, /waːʔ/ (Singh 1906 p.244); river table wah; nagarajakhasian Khasi waʔ.
+    khb: ["ᦶᦙᧈᦓᧄᧉ", "mɛː˧ nam˩"],  // English Wiktionary Lü "ᦶᦙᧈᦓᧄᧉ" n. river, /mɛː˧.nam˩/ (via kaikki Lü dump).
+    khq: ["maayo", "maːjo"],  // lexibank hantganbangime (Songhai_Kiini, from Heath 2005): má:yò RIVER
+    khw: ["سین", "sin"],  // IE-CoR (Khowar) سین sin
+    kj: ["omulonga", "omuloŋɡa"],  // en.Wiktionary Appendix:Bantu Swadesh lists: Kwanyama omulonga river
+    kk: ["өзен", "øˈzen"],  // en.Wiktionary Kazakh өзен "river"; NorthEuraLex [ø z e n]; Robbeets Altaic (lexibank), Savelyev Turkic (lexibank); stress final as row
+    kl: ["kuuk", "kuːk"],  // en.Wiktionary Greenlandic kuuk "river" /kuuk/; NorthEuraLex [k uː k]
+    km: ["ទន្លេ", "tŭənˈlei"],  // English Wiktionary "ទន្លេ" n. large river, /tŭən.ˈlei/; river table ទន្លេ.
+    kmb: ["muanza", "muanza"],  // en.Wiktionary Appendix:Bantu Swadesh lists: Kimbundu muanza river
+    kn: ["ನದಿ", "nadi"],  // Wiktionary ನದಿ 'river' + translation table; NorthEuraLex ನದಿ
+    ko: ["강", "kaŋ"],  // English Wiktionary 강 (江) 'river' (IPA [ka̠ŋ]); 우리말샘 강「001」 넓고 길게 흐르는 큰 물줄기; NorthEuraLex 강 [kaŋ]; Johansson kaŋ 'RIVER'
+    ko_hg: ["강", "kaŋ"],  // Robbeets Northern/Southern Hamgyong kang 'river (n.)'; 우리말샘 강「001」 regional form only 갱 (경남)
+    ko_jeju: ["강", "kaŋ"],  // English Wiktionary Jeju 강 'river' (ref. Jeju's culture and language); Robbeets Jeju kang 'river (n.)'
+    ko_jl: ["강", "kaŋ"],  // Robbeets Northern/Southern Jeolla kang 'river (n.)'; 우리말샘 강「001」 regional form only 갱 (경남)
+    kok: ["न्हंय", "nʱə̃j"],  // Wiktionary न्हंय (Konkani) 'river' [nʱə̃j]
+    kpv: ["ю", "ju"],  // en.Wiktionary Komi-Zyrian ю "river" /ˈju/; NorthEuraLex
+    kr: ["bərəm", "bərəm"],  // lexibank johanssonsoundsymbolic (loehr2009a): bəɾəm RIVER (ɾ written r as in row ro←ɾo̞)
+    krl: ["joki", "ˈjoki"],  // NorthEuraLex (North Karelian) joki [j ɔ k i]
+    ksb: ["mto", "mto"],  // TLS Sambaa RIVER mto
+    ktz: ["ǃxom", "ǃxom"],  // lexibank johanssonsoundsymbolic (dickens1994a): !xom RIVER ('!' as ǃ, as row ǃaihn ← !aihn)
+    kum: ["оьзен", "øˈzen"],  // en.Wiktionary Kumyk оьзен "river"; Robbeets Altaic (lexibank), Savelyev Turkic (lexibank) özen
+    kw: ["avon", "ˈaːvɔn"],  // en.Wiktionary avon "river" /aːvɔn/
+    la: ["flūmen", "ˈfluːmen"],  // en.Wiktionary flumen "a river" (first) [ˈfɫuː.mɛn]; IE-CoR, NorthEuraLex
+    lb: ["Floss", "flos"],  // Wiktionary Luxembourgish 'Floss' [flos] (Etym. 1) 'river'; first in Wiktionary 'river' translations
+    lbe: ["нех", "neχ"],  // NorthEuraLex Lak нех [neχ] "river"
+    lez: ["вацӏ", "watsʼ"],  // NorthEuraLex вацӏ [watsʼ]; DiACL vac'
+    lg: ["omugga", "omuɡːa"],  // en.Wiktionary omugga "river, large stream" /omuɡːá/; TLS Luganda mugga; en.Wiktionary English translation table omugga
+    liv: ["jo’ug", "ˈjoˀuɡ"],  // en.Wiktionary Livonian joug "river" /ˈjoˀuɡ/; NorthEuraLex jo’ug (apostrophe spelling as row ve’ž)
+    lkt: ["wakpá", "wakpá"],  // English Wiktionary (kaikki.org dump) Lakota wakpá "river; stream"; Johansson wakpa
+    ln: ["ebale", "ebale"],  // en.Wiktionary ebale "river" /e˩.ba˩.le˩/ (all low = unmarked); en.Wiktionary English translation table ebale
+    lo: ["ແມ່ນ້ຳ", "mɛː˧ nam˥˨"],  // English Wiktionary "ແມ່ນ້ຳ" n. river, [mɛː˧.nam˥˨]; river table ແມ່ນ້ຳ.
+    loz: ["nuka", "nuka"],  // en.Wiktionary nuka 'river'; lexibank sawkatokaleya (Sawka 2019): nuka RIVER; en.Wiktionary Appendix:Bantu Swadesh lists: nuka
+    lt: ["upė", "ˈʊpʲeː"],  // en.Wiktionary upė "river" [ˈʊpʲeː]; IE-CoR, NorthEuraLex
+    ltg: ["upe", "ˈupʲæ"],  // en.Wiktionary upe "river" [ˈupʲæ]; IE-CoR upe
+    lus: ["lui", "lui"],  // Wiktionary Mizo lui 'river' + river translation table; marrisonnaga/sagartst Lushai lui
+    lv: ["upe", "ˈupːɛ"],  // en.Wiktionary upe "river" [ˈupːɛ]; IE-CoR, NorthEuraLex
+    mak: ["binanga", "biˈnaŋa"],  // Wiktionary Makasar binanga 'river; stream' /biˈnaŋa/
+    mas: ["ewuaso", "ewuaso"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary (pages.uoregon.edu/maasai/Maa Lexicon, 2008): e-wúáso 'River' (Purko e-úásô); lexibank johanssonsoundsymbolic (payne2008a) ewwaso RIVER
+    mdf: ["ляй", "lʲæj"],  // en.Wiktionary Moksha ляй "river" /lʲæj/; NorthEuraLex
+    meu: ["sinavai", "sinavai"],  // Wiktionary translation table (Motu) sinavai; transnewguinea.org Motu sinavai 'river'
+    mh: ["reba", "rˠejpˠæɰ"],  // Wiktionary Marshallese reba 'river' /rˠejpˠæɰ/
+    mhr: ["эҥер", "eˈŋer"],  // en.Wiktionary Eastern Mari эҥер "river, stream, creek" /eˈŋeɾ/; NorthEuraLex
+    mhy: ["huŋey", "huŋej"],  // Smith Borneo Maanyan huŋey 'river'
+    mi: ["awa", "awa"],  // Wiktionary awa 'river, creek, stream' /ˈawa/ + translation table
+    mk: ["река", "ˈrɛka"],  // Wiktionary (Macedonian entry) IPA; IE-CoR
+    ml: ["നദി", "nad̪i"],  // Wiktionary നദി 'a river' /n̪ɐd̪i/ + translation table; NorthEuraLex നദി
+    mn_cn: ["ᠭᠣᠣᠯ", "ɢɔl"],  // en.Wiktionary Mongolian ᠭᠣᠣᠯ "river" /ɢɔl/
+    mni: ["ꯇꯨꯔꯦꯟ", "tuɾen"],  // Wiktionary Manipuri ꯇꯨꯔꯦꯟ 'river' [tuɾen] (alt. ꯇꯨꯔꯦꯜ); marrisonnaga Manipuri turel
+    mnk: ["baa", "baː"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Mandinka báa 'n river; sea' (river-1; Creissels 2012, Mandinka WEC 1995); lexibank johanssonsou
+    mns: ["я̄", "jaː"],  // NorthEuraLex я̄ [j aː]
+    mnw: ["ၜဳ", "ɓi"],  // English Wiktionary Mon "ၜဳ" (ḅī) n. river, /ɓi(ː)/; river table ၜဳ (ကြုၚ် in the same table is glossed "creek, small river, stream").
+    moh: ["kahionhaʼ", "kahjũhaʔ"],  // English Wiktionary (kaikki.org dump) Mohawk kahionhaʼ "river" (stem -hionh-). IPA derived (on→ũ)
+    mos: ["kʋlga", "kʊlɡa"],  // Webonary Mooré dictionary (cloud-api.webonary.org): kʋlga 'river'
+    mpj: ["karru", "karu"],  // lexibank bowernpny (Bowern 2012) gloss Martu Wangka karru 'river'
+    mr: ["नदी", "nədiː"],  // Wiktionary (Marathi entry) [nə.d̪iː]; IE-CoR
+    ms: ["sungai", "ˈsuŋai"],  // Wiktionary Malay sungai 'river' /ˈsuŋaj/ + translation table (first listed)
+    mt: ["xmara", "ˈʃmaːra"],  // en.Wiktionary xmara "river" /ˈʃmaː.ra/
+    mtq: ["không", "kʰoŋ"],  // English Wiktionary Muong "không" Etym.2 n. (Mường Bi) river, /kʰoŋ¹/ (tone number dropped as in the row); river table Muong không.
+    mus: ["hvcce", "hətʃːi"],  // English Wiktionary Creek hvcce "river", IPA (Oklahoma) [hə́t͡ʃːɪ] (Martin & Mauldin 2004); English river table hvcce. Row vowel notation (i)
+    mwk: ["ba", "ba"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Maninka-Kita bá (river-1; Creissels 2009)
+    my: ["မြစ်", "mjɪʔ"],  // Wiktionary မြစ် 'river' /mjɪʔ/ + translation table; sagartst Rangoon mjiʔ⁴
+    myv: ["лей", "lʲej"],  // en.Wiktionary Erzya лей "river" /lʲej/; NorthEuraLex
+    myx: ["lulutsi", "lulutsi"],  // TLS Lumasaaba RIVER lulutsi
+    nap: ["sciummo", "ˈʃummə"],  // en.Wiktionary sciummo "river" [ˈʃummə] (Naples); IE-CoR sciummo
+    naq: ["ǃab", "ǃab"],  // lexibank johanssonsoundsymbolic (starostin2003a): !ab RIVER ('!' written as click letter ǃ)
+    nbl: ["umlambo", "umlambo"],  // en.Wiktionary umlambo 'river' (class 3)
+    nci: ["ātōyātl", "aːˈtoːjaːtɬ"],  // English Wiktionary "atoyatl"/ātōyātl (river), IPA [aːˈtoː.jaːt͡ɬ]
+    nd: ["umfula", "umfula"],  // en.Wiktionary umfula 'river' (class 3)
+    new: ["खुसि", "kʰusi"],  // Wiktionary Newar खुसि 'river' [kʰusi] + river translation table
+    ng: ["omulonga", "omuloŋɡa"],  // en.Wiktionary omulonga 'river, stream' (class 3; Tirronen 1986); en.Wiktionary river translations: Ndonga omulonga
+    ngl: ["muhice", "muhitʃe"],  // en.Wiktionary muhice 'river' (class 3, cites SIL Lomwe Dictionary); Webonary Lomwe dictionary (cloud-api.webonary.org): muhice 'river'; en.Wiktionary river translations: Lomwe muhice
+    ngu: ["atoyatl", "atojatɬ"],  // English Wiktionary Guerrero Nahuatl "atoyatl" (river); IPA from spelling
+    nha: ["wirlu", "wiɭu"],  // lexibank bowernpny (Bowern 2012) gloss Nhanta wirlu 'river'
+    nhw: ["apan", "ˈapan"],  // English Wiktionary Western Huasteca Nahuatl "apan" (river)
+    nl: ["rivier", "riˈviːr"],  // Wiktionary Dutch 'rivier' /riˈviːr/ 'a river'; Dutch Swadesh list river = rivier riˈviːr; IE-CoR rivier [rivir]; Wiktionary 'river' translations list rivier first (NorthEuraLex gives stroom, whose fir
+    nl_be: ["rivier", "riˈviːr"],  // Wiktionary Dutch 'rivier' /riˈviːr/ 'a river'; Dutch Swadesh list river = rivier riˈviːr; IE-CoR rivier [rivir]; Wiktionary 'river' translations list rivier first (NorthEuraLex gives stroom, whose fir
+    nn: ["elv", "ɛlʋ"],  // Wiktionary Nynorsk 'elv' /ɛlʋ/ 'river'; IE-CoR Nynorsk elv [ɛlʋ]
+    no: ["elv", "ɛlv"],  // NorthEuraLex Bokmål river 'elv' [ɛlv]; Wiktionary Bokmål 'elv' /ɛlʋ/ 'river'. v as row vind [vɪnː]
+    non: ["á", "ɑː"],  // Wiktionary Old Norse 'á' (Etym. 1) /ɑː/ 'river, creek'; Old Norse Swadesh list á (first), elfr, fljót; IE-CoR Old Icelandic á [aː]
+    nso: ["noka", "noka"],  // en.Wiktionary noka 'river'; en.Wiktionary Appendix:Bantu Swadesh lists: Sotho (N) noka
+    nv: ["tooh", "tʰòːh"],  // English Wiktionary/kaikki "tooh" (river, body of water), IPA /tʰòːh/
+    ny: ["mtsinje", "mtsindʒe"],  // en.Wiktionary mtsinje "river" /mˈt͡sí.ⁿd͡ʒe/; sawkatokaleya mtsinje; en.Wiktionary English translation table mtsinje
+    nym: ["mongo", "moŋo"],  // TLS Nyamwezi RIVER mongo [m o ŋ o]
+    nyo: ["omugera", "omuɡera"],  // lexibank tls (Nurse 1975-80; TLS 1999): Runyoro omugera RIVER
+    oc: ["riu", "riw"],  // en.Wiktionary riu "river" [ˈrriw]
+    oj: ["ziibi", "ziːbi"],  // English Wiktionary Ojibwe "ziibi" (river)
+    ojp: ["川", "kapa"],  // 精選版日本国語大辞典 (kotobank) かわ【川・河】 first cit. 古事記 (712) 歌謡 「泊瀬の賀波(カハ)」; English Wiktionary 川: from Old Japanese 川 (kapa) (ONCOJ L050025); Robbeets Old Japanese kapa
+    okz: ["ឆ្ទិង៑", "cʰdɪŋ"],  // English Wiktionary Old Khmer "ឆ្ទិង៑" (chdiṅ) n. river, stream, watercourse, /cʰdɪŋ/ (via kaikki Old Khmer dump).
+    olo: ["jogi", "ˈjoɡi"],  // en.Wiktionary Livvi jogi "river" /ˈjoɡi/; NorthEuraLex (Olonets Karelian); en.Wiktionary translation table (English river)
+    om: ["laga", "laɡa"],  // en.Wiktionary Oromo laga "river"
+    or: ["ନଦୀ", "nɔdiː"],  // Wiktionary ନଦୀ 'river' /n̪ɔd̪i/ + translation table
+    osp: ["rio", "ˈrio"],  // en.Wiktionary Old Spanish rio "river" /ˈrio/; IE-CoR río
+    ota: ["ایرماق", "ɯrˈmak"],  // en.Wiktionary Ottoman Turkish ایرماق (ırmak) "river"; IPA in row style (اویومق ujuˈmak)
+    p_ine: ["*déh₂nu", "déh₂nu"],  // en.Wiktionary Reconstruction:Proto-Indo-European/déh₂nu "river; river goddess"
+    p_sit: ["*kl(j)u(ŋ/k)", "kl(j)u(ŋ/k)"],  // en.Wiktionary Reconstruction:Proto-Sino-Tibetan/kl(j)u(ŋ/k) "river; valley" (Wiktionary notation)
+    p_tun: ["*bira", "bira"],  // en.Wiktionary etymologies of Manchu ᠪᡳᡵᠠ and Evenki бира (< Proto-Tungusic *bira 'river')
+    p_viet: ["*k-roːŋ", "k-roːŋ"],  // en.Wiktionary etymology of Vietnamese sông (< Proto-Vietic *k-roːŋ 'river')
+    pa: ["ਦਰਿਆ", "dəɾiaː"],  // Wiktionary ਦਰਿਆ 'river' (first in translation table); IE-CoR dariā
+    pam: ["ilug", "ˈiluɡ"],  // Wiktionary Kapampangan ilug 'river' /ˈiluɡ/ + translation table
+    pap: ["riu", "riu"],  // en.Wiktionary riu "river"; IPA from spelling
+    pdc: ["Rewwer", "ˈrɛvər"],  // Wiktionary Pennsylvania German 'Rewwer' 'river'; Wiktionary 'river' translations. IPA from spelling as row: gewwe [ˈɡɛvə], Fedder [ˈfɛdər]
+    peo: ["𐎼𐎢𐎫", "rautah"],  // IE-CoR (Old Persian) rautah, native 𐎼𐎢𐎫, phonemic rau̯tah
+    pi: ["नदी", "nadiː"],  // Wiktionary (Pali entry) नदी "Devanagari script form of nadī (river)"; IE-CoR (Pali) nadī
+    pi_edu: ["nadī", "nadiː"],  // Wiktionary (Pali entry) nadī "river"; IE-CoR (Pali) nadiː
+    pl: ["rzeka", "ˈʐɛka"],  // Wiktionary (Polish entry) IPA; IE-CoR, NorthEuraLex
+    pnb: ["دریا", "dəɾjaː"],  // Wiktionary translation table (Western Punjabi) دریا daryā; Wiktionary (Punjabi entry) دریا "river"; IE-CoR ਦਰਿਆ
+    pot: ["zibe", "sipe"],  // English Wiktionary (kaikki.org dump) Potawatomi zibe "river", IPA /si.pɛ/ (row writes /ɛ/ as e, cf. shkodé /ʃko.tɛ/ → ʃkode); English river table zibe
+    ppl: ["apan", "ˈapaŋ"],  // English Wiktionary Pipil "apan" (river); at = water/rain/river not used
+    prg: ["ape", "ˈape"],  // IE-CoR (Old Prussian) ape; Wiktionary translation table apē
+    psem: ["*nahar-", "nahar"],  // en.Wiktionary Reconstruction:Proto-Semitic/nahar- "river"
+    pt: ["rio", "ˈʁiu"],  // en.Wiktionary rio "river" /ˈʁi.u/ (Brazil, Portugal); IE-CoR, NorthEuraLex
+    pt_ao: ["rio", "ˈʁiu"],  // en.Wiktionary rio "river" /ˈʁi.u/ (Brazil, Portugal); IE-CoR, NorthEuraLex (standard Portuguese word; European-norm pronunciation)
+    pt_br: ["rio", "ˈʁiu"],  // en.Wiktionary rio "river" /ˈʁi.u/ (Brazil, Portugal); IE-CoR, NorthEuraLex
+    pt_cv: ["rio", "ˈʁiu"],  // en.Wiktionary rio "river" /ˈʁi.u/ (Brazil, Portugal); IE-CoR, NorthEuraLex (standard Portuguese word; European-norm pronunciation)
+    pt_mo: ["rio", "ˈʁiu"],  // en.Wiktionary rio "river" /ˈʁi.u/ (Brazil, Portugal); IE-CoR, NorthEuraLex (standard Portuguese word; European-norm pronunciation)
+    pt_mz: ["rio", "ˈʁiu"],  // en.Wiktionary rio "river" /ˈʁi.u/ (Brazil, Portugal); IE-CoR, NorthEuraLex (standard Portuguese word; European-norm pronunciation)
+    pura: ["*joke", "joke"],  // en.Wiktionary Reconstruction:Proto-Uralic/joke "river"
+    qu: ["mayu", "ˈmaju"],  // English Wiktionary "mayu" (river), IPA /ma.ju/ + lexibank johanssonsoundsymbolic (Imbabura maju)
+    quc: ["nimajaʼ", "nimaxaʔ"],  // English Wiktionary (kaikki.org dump) K'iche' nimajaʼ "river" (nim "big" + jaʼ "water" /xaːʔ/); IPA in row style
+    quy: ["mayu", "maju"],  // Cross-Andean dataset (Ayacucho) mayu "river"; English Wiktionary Quechua mayu
+    quz: ["mayu", "ˈmaju"],  // Cross-Andean dataset (Cuzco) mayu "river"; English Wiktionary Quechua mayu "river" /ma.ju/
+    rm: ["flum", "flum"],  // en.Wiktionary flum "river" (Rumantsch Grischun, Sursilvan); IPA from spelling
+    rmf: ["leen", "leːn"],  // DIACL (ROMLEX) Romani (Kale) leen RIVER
+    rn: ["uruzi", "uɾuːzi"],  // TLS Rundi RIVER uruzi; en.Wiktionary (Rwanda-Rundi) urûzi "large river"; en.Wiktionary English translation table uruzi
+    ro: ["râu", "rɨw"],  // en.Wiktionary râu "river" /ˈrɨw/; IE-CoR, NorthEuraLex
+    rom: ["len", "len"],  // Wiktionary (Romani entry) len "river"; Wiktionary translation table
+    rsk: ["рика", "ˈrika"],  // Wiktionary (Pannonian Rusyn entry) IPA; Wiktionary translation table
+    ru: ["река", "rʲɪˈka"],  // Wiktionary (Russian entry) IPA; IE-CoR, NorthEuraLex
+    rw: ["uruzi", "uɾuːzi"],  // en.Wiktionary (Rwanda-Rundi) urûzi "large river" class 11; en.Wiktionary English translation table uruzi; TLS Rundi uruzi
+    sa: ["नदी", "nɐdiː"],  // Wiktionary (Sanskrit entry) नदी Classical /n̪ɐ.d̪iː/; Wiktionary translation table
+    sa_edu: ["नदी", "nɐdiː"],  // Wiktionary (Sanskrit entry) नदी Classical /n̪ɐ.d̪iː/; Wiktionary translation table
+    sad: ["ᵑǃua", "ᵑǃua"],  // lexibank johanssonsoundsymbolic (kagaya1993a): ᵑ!ua RIVER
+    sah: ["өрүс", "øˈrys"],  // en.Wiktionary Yakut өрүс "(often large) river" /øˈɾys/ (r as in row); NorthEuraLex, Robbeets Altaic (lexibank)
+    sat: ["ᱜᱟᱰᱟ", "ɡaɖa"],  // English Wiktionary Santali "ᱜᱟᱰᱟ" (gaḍa) n. river, [ɡaɖa]; river table lists ᱜᱟᱰᱟ first (also ᱠᱷᱟᱹᱲᱤ).
+    sbp: ["umkhoga", "umkʰoɡa"],  // TLS Sangu RIVER umkhoga
+    scn: ["ciumi", "ˈçumi"],  // en.Wiktionary ciumi "river" /ˈçu.mi/
+    se: ["johka", "ˈjohka"],  // en.Wiktionary Northern Sami johka "river" /ˈjohka/; NorthEuraLex johka
+    sga: ["aub", "au̯β"],  // en.Wiktionary Old Irish aub "river" /ˈau̯β/; IE-CoR aub
+    shn: ["မႄႈၼမ်ႉ", "mɛː˧˨ nam˦˨ˀ"],  // English Wiktionary Shan "မႄႈၼမ်ႉ" n. river, /mɛː˧˧˨.nam˦˨ˀ/; river table မႄႈၼမ်ႉ.
+    si: ["ගඟ", "ɡaᵑɡə"],  // Wiktionary ගඟ 'river, stream' [ɡaᵑɡə] + translation table; IE-CoR gan̆ga
+    sjd: ["ёгк", "joɡk"],  // en.Wiktionary Kildin Sami ёгк "river" /joɡk/; NorthEuraLex ё̄гк
+    sk: ["rieka", "ˈrɪ̯eka"],  // Wiktionary (Slovak entry) IPA; IE-CoR, NorthEuraLex
+    sl: ["reka", "ˈreːka"],  // Wiktionary (Slovene entry) /rèːka/; IE-CoR, NorthEuraLex
+    slr: ["özen", "øzen"],  // en.Wiktionary Salar özen "river" (no IPA; derived from spelling); Robbeets Altaic (lexibank)/Savelyev Turkic (lexibank) uzen
+    sma: ["johke", "ˈjuhkɛ"],  // NorthEuraLex johke [j u h k ɛ]
+    smj: ["jåhkå", "ˈjɔhkɔ"],  // en.Wiktionary Lule Sami jåhkå "river"; NorthEuraLex [j ɔ h k ɔ] (ädno = "large river")
+    smn: ["juuhâ", "ˈjuːhɐ"],  // en.Wiktionary Inari Sami juuhâ "river"; NorthEuraLex [j uː h ɐ]; en.Wiktionary translation table (English river)
+    sms: ["jokk", "ˈʝokːɐ"],  // en.Wiktionary Skolt Sami jokk "river"; NorthEuraLex jokk [ʝ o kː ɐ] (NEL also jeänn); en.Wiktionary translation table (English river)
+    so: ["webi", "webi"],  // en.Wiktionary Somali webi "river"; en.Wiktionary translation table (English "river")
+    sog: ["rwt", "roːt"],  // IE-CoR (Sogdian) rōt, translit rwt
+    sq: ["lumë", "ˈlumə"],  // Wiktionary (Albanian entry) [lumə]; IE-CoR, NorthEuraLex
+    sr: ["река", "rěːka"],  // Wiktionary (Serbo-Croatian entry) IPA; Wiktionary translation table
+    srm: ["lío", "lío"],  // WOLD Saramaccan 'the river or stream' lío [l í o]
+    srn: ["liba", "ˈliba"],  // Wiktionary Sranan Tongo 'liba' 'river'; Sranan Swadesh list; Wiktionary 'river' translations
+    ssw: ["umfula", "umfula"],  // en.Wiktionary umfula 'river' (class 3); en.Wiktionary Appendix:Bantu Swadesh lists: Swazi um-fula
+    st: ["noka", "noka"],  // en.Wiktionary noka "river"; en.Wiktionary English translation table noka
+    stq: ["Äi", "ɛɪ̯"],  // Wiktionary Saterland Frisian 'Äi' /ɛɪ̯/ noun 'river'; listed in Wiktionary 'river' translations
+    su: ["walungan", "waluŋan"],  // Wiktionary Sundanese walungan 'river' /waluŋan/ + translation table
+    suk: ["mongo", "moŋo"],  // TLS Sukuma and Ntuzu RIVER mongo [m o ŋ o]
+    sus: ["baa", "baː"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Susu báà 'n river, lake, sea' (river-1; Toure 2004, Willits 2012)
+    sux: ["𒀀𒇉", "id"],  // en.Wiktionary Sumerian entry 𒀀𒇉 (i₇, id₂ /id/) "river, watercourse"
+    sv: ["flod", "fluːd"],  // Wiktionary Swedish 'flod' /fluːd/ 'a river' (first sense); Swedish Swadesh list river = flod; IE-CoR flod [fluːd] (Wiktionary translations also list älv, å)
+    sw: ["mto", "ˈmto"],  // en.Wiktionary mto "river" /ˈm̩.tɔ/; Johansson mtɔ; en.Wiktionary English translation table mto; stress as row mti ˈmti
+    syc: ["ܢܗܪܐ", "nahraː"],  // en.Wiktionary Classical Syriac ܢܗܪܐ (nahrā) "river, stream" [nahrɑ]
+    szl: ["rzyka", "ˈʐɪka"],  // Wiktionary (Silesian entry) /ˈʐɪ.ka/; Wiktionary translation table
+    ta: ["ஆறு", "aːrɯ"],  // Wiktionary ஆறு 'river, brook' /ɑːrɯ/ + translation table; NorthEuraLex ஆறு; Johansson aaɾu
+    tay: ["llyung", "ləˈljuŋ"],  // Wiktionary Atayal llyung 'river' /lə.ˈljuŋ/ + translation table; diacl Squliq lliuŋ
+    tcy: ["ಸುದೆ", "sude"],  // Wiktionary ಸುದೆ (Tulu) 'river' + translation table
+    te: ["నది", "nad̪i"],  // Wiktionary నది 'river' /nad̪i/ + translation table; NorthEuraLex నది
+    tet: ["mota", "mota"],  // Wiktionary Tetum mota 'river' + translation table
+    th: ["แม่น้ำ", "mɛː˥˩naːm˦˥"],  // English Wiktionary "แม่น้ำ" n. river, /mɛː˥˩.naːm˦˥/; river translation table แม่น้ำ.
+    ti: ["ፈለግ", "fələɡ"],  // en.Wiktionary ፈለግ "river"
+    tk: ["derýa", "derˈjɑ"],  // en.Wiktionary Turkmen derýa "river"; en.Wiktionary translation table (English river) (çaý = "a small river"); IPA derived in row style
+    tl: ["ilog", "ˈʔiloɡ"],  // Wiktionary ilog 'river' /ˈʔiloɡ/ + translation table
+    tlh: ["bIQtIq", "bɪqχtʰɪqʰ"],  // boQwI' / klingon-assistant-data (GitHub De7vID) entry bIQtIq n 'river' (src TKD)
+    tly: ["ru", "ru"],  // Wiktionary (Talysh entry) ru "river"; Wiktionary translation table
+    tn: ["noka", "noka"],  // en.Wiktionary noka "river" (class 9, pl. dinoka)
+    toi: ["mulonga", "muloŋɡa"],  // lexibank sawkatokaleya (Sawka 2019): Tonga mulonga RIVER
+    tr: ["nehir / ırmak", "neˈhiɾ / ɯɾˈmak"],  // en.Wiktionary nehir "river" /ne.hiɾ/ and ırmak "river" /ɯɾˈmak/; NorthEuraLex nehir; Robbeets Altaic (lexibank) ırmak; both everyday words; nehir stress = Turkish default final stress (Wiktionary leav
+    trv: ["yayung", "jajuŋ"],  // Wiktionary translation table (Taroko) yayung; diacl Seediq yáyuŋ; Johansson Seediq jajuŋ
+    ts: ["nambu", "nambu"],  // en.Wiktionary nambu "river" (class 3/4, pl. milambu)
+    tsg: ["subaꞌ", "suˈbaʔ"],  // Wiktionary Tausug suba' 'river' /subaʔ/ [sʊˈβaʔ] + translation table (glottal written ꞌ as in row dakulaꞌ)
+    ttj: ["ekisaaru", "ekisaːru"],  // en.Wiktionary ekisaaru 'river' /ekisáːɾu/; lexibank tls (Nurse 1975-80; TLS 1999): Rutooro ekisaru RIVER; r as row kurora [kurora]
+    tue: ["dia", "dia"],  // Huber & Reed Columbian dataset (Tuyuca) día "river"; Johansson dia
+    tum: ["mronga", "mɾoŋɡa"],  // en.Wiktionary mronga 'river, stream' (class 3); en.Wiktionary river translations: Tumbuka mronga; r=[ɾ] as row kurya [kuɾja]
+    tyv: ["хем", "xɛm"],  // en.Wiktionary Tuvan хем "river" /xɛm/; en.Wiktionary translation table (English river); Robbeets Altaic (lexibank), Savelyev Turkic (lexibank) χem
+    udm: ["шур", "ʃur"],  // en.Wiktionary Udmurt шур "river, stream" [ˈʃur]; NorthEuraLex
+    ug: ["دەريا", "dɛrˈjɑ"],  // en.Wiktionary Uyghur دەريا "river" /dɛr.jɑ/ (final stress as row دەرەخ dɛˈrɛx); en.Wiktionary translation table (English river)
+    uga: ["𐎐𐎅𐎗", "naharu"],  // en.Wiktionary Ugaritic 𐎐𐎅𐎗 (nhr /naharu/) "river"
+    umu: ["síipuw", "siːpəw"],  // English Wiktionary Munsee "siipuw" (head síipuw, tr. sí·pəw, river)
+    ur: ["دریا", "dəɾjaː"],  // IE-CoR dariyā (river); Wiktionary دریا 'river; sea' /d̪əɾ.jɑː/, listed in translation table
+    uz: ["daryo", "darˈjɒ"],  // en.Wiktionary Uzbek daryo "river"; en.Wiktionary translation table (English river); IPA derived in row style (o→ɒ, final stress)
+    ve: ["mulambo", "mulambo"],  // en.Wiktionary mulambo "river" (pl. milambo)
+    vep: ["jogi", "ˈjoɡi"],  // en.Wiktionary Veps jogi "river"; NorthEuraLex [j ɔ g i]
+    vi: ["sông", "səwŋ˧"],  // English Wiktionary "sông" n. river (large stream which drains a landmass), Hà Nội [səwŋ͡m˧˧]; translation table sông; written as the row's đông ɗəwŋ˧.
+    vi_c: ["sông", "ʂəwŋ͡m˥"],  // English Wiktionary "sông" river, Huế [ʂəwŋ͡m˧˧]; row ngang ˥.
+    vi_nom: ["滝", "səwŋ˧"],  // English Wiktionary "sông" headword Nôm (滝, 瀧, 𲪃, 㳘) — first listed.
+    vi_s: ["sông", "ʂəwŋ͡m˧"],  // English Wiktionary "sông" river, Saigon [ʂəwŋ͡m˧˧] (first of two).
+    vmw: ["muro", "muɾo"],  // en.Wiktionary Appendix:Bantu Swadesh lists: Makhuwa muro river; r=[ɾ] as row mwiri [mwiɾi]
+    vo: ["flumed", "fluˈmed"],  // en.Wiktionary Volapük entry flumed "river", IPA /fluˈmed/ from entry; en.Wiktionary translation table (English river)
+    vot: ["jõki", "ˈjɤki"],  // en.Wiktionary Votic jõki "river" /ˈjɤki/ (dialect variant jõči); en.Wiktionary translation table (English river)
+    vro: ["jõgi", "jɤɡi"],  // en.Wiktionary Võro jõgi "river"; en.Wiktionary translation table (English river); IPA derived
+    war: ["salog", "ˈsaloɡ"],  // Wiktionary Waray-Waray salog 'river; brook' /ˈsaloɡ/ + translation table
+    wbp: ["karru", "karu"],  // lexibank bowernpny (Bowern 2012) gloss Warlpiri karru 'river'
+    wbt: ["karru", "karu"],  // lexibank bowernpny (Bowern 2012) gloss Warnman karru 'river'
+    wrh: ["bila", "ˈbila"],  // en.Wiktionary translation table (English river) Wiradjuri bila; lexibank bowernpny (Bowern 2012) gloss Wiradjuri bila 'river'
+    xkz: ["tsangchu", "tsaŋtɕʰu"],  // Wiktionary Kurtöp ཙང་ཆུ 'river', romanization tsangchu, [t̪͡sɐ́ŋ.c͡ɕʰu]
+    xog: ["omwiga", "omwiɡa"],  // lexibank tls (Nurse 1975-80; TLS 1999): Lusoga omwiga RIVER
+    xpr: ["rōd", "roːd"],  // IE-CoR (Parthian) rōd, phonemic roːd
+    xul: ["dhurangkung", "d̪uɹaŋkuŋ"],  // lexibank bowernpny (Bowern 2012) gloss Ngunawal dhurangkung 'river'
+    yao: ["lusulo", "lusulo"],  // en.Wiktionary (Yao (Africa)) lusulo "river" class 11; TLS Yao lusulo
+    yi: ["טײַך", "taɪ̯χ"],  // Wiktionary Yiddish טײַך /taɪ̯χ/ 'river'; Yiddish Swadesh list taykh
+    ykg: ["эну", "enu"],  // en.Wiktionary Northern Yukaghir эну "river"; NorthEuraLex [e n u]
+    yrk: ["яха", "jaxa"],  // en.Wiktionary Tundra Nenets яха "river" [jɐɣʌ]; NorthEuraLex яха [j ɑ x ɑ]; IPA in row style
+    yrl: ["paraná", "paɾaˈna"],  // English Wiktionary "paraná" (river, sea), IPA /paraˈna/ [pa.ɾãˈna] + lexibank tuled paranã (alt. form)
+    yua: ["ukʼum", "ukʼum"],  // English Wiktionary Yucatec Maya "ukʼum" (river)
+    za: ["dah", "ta˧"],  // English Wiktionary Zhuang "dah" n. river (Sawndip 汏 …), /ta˧/; river table dah.
+  }
+};

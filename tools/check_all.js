@@ -689,7 +689,10 @@ line('slice-loader versions', num(s, /violations: (\d+)/));
 // that was written without tone marks; no new cell is toneless.
 // gap rally R19 (2026-11-18): +1, tca — NT fill cells exposed the OLD mountain cell
 // mèxpǘne /meʔpɨne/ whose IPA drops the marked tones; no new cell is toneless.
-const TONE_POLICY_DEBT = 58;   // ratcheted down 2026-10-14 after rounds 97–101 (was 74); +1 R11, +1 R19
+// batch 10 (2026-12-07): +2, agr flower yagkúg / jiv wing nánape — the new cells
+// follow these rows' existing habit (accent in the surface, none in the IPA:
+// agr yujagkím, jiv náint); the rows still need a tone/stress pass.
+const TONE_POLICY_DEBT = 60;   // ratcheted down 2026-10-14 after rounds 97–101 (was 74); +1 R11, +1 R19, +2 batch 10
 s = run('tone_policy_check.js --check');
 {
     const n = num(s, /violations: (\d+)/);

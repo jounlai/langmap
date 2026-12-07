@@ -1,0 +1,1035 @@
+/**
+ * grass — new basic word (2026-12-07). Cells drafted by family, each source reopened by a check.
+ * Routes by etymon to follow in a separate pass; until then every cell is `plain`.
+ */
+WORDS.grass = {
+  partial: true,
+  emoji: "🌿",
+  label: {
+    en: "Grass",
+    ja: "草",
+    ko: "풀",
+    zh: "草",
+    yue: "草",
+    vi: "Cỏ",
+    th: "หญ้า",
+    id: "Rumput",
+    hi: "घास",
+    de: "Gras",
+    fr: "Herbe",
+    it: "Erba",
+    es: "Hierba",
+    es_eu: "Hierba",
+    es_mx: "Hierba",
+    pt: "Erva",
+    pt_eu: "Erva",
+    pt_br: "Erva",
+    ru: "Трава",
+    uk: "Трава",
+    ar: "عشب",
+    he: "עשב",
+    sw: "Nyasi",
+  },
+  definition: {
+    en: "Grass — the low green plants of a lawn or meadow. The noun; not hay, weeds, medicinal herbs or straw, and not the meadow itself.",
+    ja: "草 — 芝生や野原に生える低い緑の植物。名詞で、干し草・雑草・薬草・わら、また野原という場所そのものではない。",
+    ko: "풀 — 잔디밭이나 들판에 자라는 키 작은 초록 식물. 명사이며, 건초·잡초·약초·짚이나 들판이라는 장소 자체가 아니다.",
+    zh: "草——草坪或草地上低矮的绿色植物。名词；不是干草、杂草、药草或稻草，也不是草地这一地方本身。",
+    yue: "草——草地上面矮矮嘅綠色植物。名詞；唔係乾草、雜草、草藥或者禾稈，亦唔係草地呢個地方本身。",
+    vi: "Cỏ — loài cây thấp màu xanh mọc trên bãi cỏ hay đồng cỏ. Danh từ; không phải cỏ khô, cỏ dại, thảo dược hay rơm, cũng không phải chính đồng cỏ.",
+    th: "หญ้า — พืชสีเขียวเตี้ย ๆ ที่ขึ้นบนสนามหญ้าหรือทุ่ง เป็นคำนาม ไม่ใช่หญ้าแห้ง วัชพืช สมุนไพร หรือฟาง และไม่ใช่ตัวทุ่งหญ้า",
+    id: "Rumput — tumbuhan hijau rendah di halaman atau padang. Kata benda; bukan jerami kering, gulma, tanaman obat, atau padang itu sendiri.",
+    hi: "घास — लॉन या मैदान में उगने वाले छोटे हरे पौधे। संज्ञा; सूखी घास, खरपतवार, जड़ी-बूटी या भूसा नहीं, और मैदान स्वयं भी नहीं।",
+    de: "Gras — die niedrigen grünen Pflanzen von Rasen und Wiese. Das Substantiv; nicht Heu, Unkraut, Heilkraut oder Stroh und nicht die Wiese selbst.",
+    fr: "Herbe — les plantes vertes basses d'une pelouse ou d'un pré. Le nom ; pas le foin, les mauvaises herbes, les herbes médicinales ou la paille, ni le pré lui-même.",
+    it: "Erba — le piante verdi e basse di un prato. Il nome; non fieno, erbacce, erbe medicinali o paglia, né il prato stesso.",
+    es: "Hierba — las plantas verdes y bajas de un césped o un prado. El sustantivo; no el heno, la maleza, las hierbas medicinales ni la paja, ni el prado mismo.",
+    es_eu: "Hierba — las plantas verdes y bajas de un césped o un prado. El sustantivo; no el heno, la maleza, las hierbas medicinales ni la paja, ni el prado mismo.",
+    es_mx: "Hierba — las plantas verdes y bajas de un césped o un prado. El sustantivo; no el heno, la maleza, las hierbas medicinales ni la paja, ni el prado mismo.",
+    pt: "Erva — as plantas verdes e baixas de um relvado ou prado. O substantivo; não feno, ervas daninhas, ervas medicinais ou palha, nem o prado em si.",
+    pt_eu: "Erva — as plantas verdes e baixas de um relvado ou prado. O substantivo; não feno, ervas daninhas, ervas medicinais ou palha, nem o prado em si.",
+    pt_br: "Erva — as plantas verdes e baixas de um relvado ou prado. O substantivo; não feno, ervas daninhas, ervas medicinais ou palha, nem o prado em si.",
+    ru: "Трава — низкие зелёные растения газона или луга. Существительное; не сено, сорняки, лекарственные травы или солома и не сам луг.",
+    uk: "Трава — низькі зелені рослини газону чи луки. Іменник; не сіно, бур'ян, лікарські трави чи солома і не сама лука.",
+    ar: "عشب — النباتات الخضراء القصيرة في المرج أو الحديقة. الاسم؛ لا التبن ولا الحشائش الضارة ولا الأعشاب الطبية ولا القش، ولا المرج نفسه.",
+    he: "עשב — הצמחים הירוקים הנמוכים של מדשאה או אחו. שם העצם; לא חציר, עשבים שוטים, צמחי מרפא או קש, ולא האחו עצמו.",
+    sw: "Nyasi — mimea mifupi ya kijani ya uwanja au mbuga. Nomino; si nyasi kavu, magugu, dawa za mitishamba au majani makavu ya nafaka, wala si mbuga yenyewe.",
+  },
+  family: {
+    aa: "plain",
+    aae: "plain",
+    abs: "plain",
+    ace: "plain",
+    acn: "plain",
+    adt: "plain",
+    adx: "plain",
+    ady: "plain",
+    aer: "plain",
+    af: "plain",
+    agr: "plain",
+    ake: "plain",
+    akl: "plain",
+    ale: "plain",
+    aln: "plain",
+    am: "plain",
+    ang: "plain",
+    aoc: "plain",
+    aqc: "plain",
+    arn: "plain",
+    as: "plain",
+    av: "plain",
+    ay: "plain",
+    az: "plain",
+    ba: "plain",
+    ban: "plain",
+    bar: "plain",
+    bbc: "plain",
+    bbo: "plain",
+    bca: "plain",
+    bdk: "plain",
+    be: "plain",
+    bg: "plain",
+    bho: "plain",
+    bjn: "plain",
+    blr: "plain",
+    blt: "plain",
+    bm: "plain",
+    bn: "plain",
+    br: "plain",
+    bs: "plain",
+    bsk: "plain",
+    bto: "plain",
+    btx: "plain",
+    bxd: "plain",
+    car: "plain",
+    cbk: "plain",
+    cdo: "plain",
+    ce: "plain",
+    ceb: "plain",
+    cgg: "plain",
+    chk: "plain",
+    cho: "plain",
+    cjy: "plain",
+    ckt: "plain",
+    ckv: "plain",
+    clk: "plain",
+    cng: "plain",
+    cnp: "plain",
+    co: "plain",
+    com: "plain",
+    cop: "plain",
+    crh: "plain",
+    crt: "plain",
+    cs: "plain",
+    csb: "plain",
+    cu: "plain",
+    cv: "plain",
+    cy: "plain",
+    da: "plain",
+    dar: "plain",
+    dbq: "plain",
+    ddo: "plain",
+    dds: "plain",
+    de: "plain",
+    de_at: "plain",
+    de_ch: "plain",
+    de_lu: "plain",
+    djr: "plain",
+    dng: "plain",
+    dsb: "plain",
+    dta: "plain",
+    dtp: "plain",
+    duu: "plain",
+    dv: "plain",
+    el: "plain",
+    el_grc: "plain",
+    emk: "plain",
+    emp: "plain",
+    en: "plain",
+    en_aave: "plain",
+    en_app: "plain",
+    en_au: "plain",
+    en_brum: "plain",
+    en_ca: "plain",
+    en_ck: "plain",
+    en_est: "plain",
+    en_geordie: "plain",
+    en_ie: "plain",
+    en_in: "plain",
+    en_manc: "plain",
+    en_nz: "plain",
+    en_sco: "plain",
+    en_scouse: "plain",
+    en_sg: "plain",
+    en_south: "plain",
+    en_us: "plain",
+    en_yk: "plain",
+    en_za: "plain",
+    enm: "plain",
+    eo: "plain",
+    ers: "plain",
+    es: "plain",
+    es_an: "plain",
+    es_cr: "plain",
+    es_cu: "plain",
+    es_do: "plain",
+    es_hn: "plain",
+    es_ni: "plain",
+    es_pr: "plain",
+    es_ve: "plain",
+    ess: "plain",
+    et: "plain",
+    eu: "plain",
+    evn: "plain",
+    fax: "plain",
+    fi: "plain",
+    fj: "plain",
+    fo: "plain",
+    fr: "plain",
+    fr_af: "plain",
+    fr_be: "plain",
+    fr_ch: "plain",
+    fr_ci: "plain",
+    fr_cm: "plain",
+    fr_ht: "plain",
+    fr_lu: "plain",
+    fr_qc: "plain",
+    fr_sn: "plain",
+    fro: "plain",
+    fud: "plain",
+    fur: "plain",
+    fy: "plain",
+    ga: "plain",
+    gag: "plain",
+    gan: "plain",
+    gd: "plain",
+    gld: "plain",
+    gmh: "plain",
+    goh: "plain",
+    grt: "plain",
+    gsw: "plain",
+    gu: "plain",
+    guu: "plain",
+    gv: "plain",
+    h_vedic: "plain",
+    ha: "plain",
+    hak_cn: "plain",
+    hak_hl: "plain",
+    hak_tw: "plain",
+    haw: "plain",
+    he: "plain",
+    hi: "plain",
+    hif: "plain",
+    hil: "plain",
+    hit: "plain",
+    hmn: "plain",
+    hop: "plain",
+    hot: "plain",
+    hr: "plain",
+    hsb: "plain",
+    hsn: "plain",
+    hsn_hy: "plain",
+    ht: "plain",
+    hu: "plain",
+    hy: "plain",
+    hy_grab: "plain",
+    hyw: "plain",
+    iba: "plain",
+    id: "plain",
+    ilo: "plain",
+    inh: "plain",
+    io: "plain",
+    is: "plain",
+    it: "plain",
+    itl: "plain",
+    ja: "plain",
+    ja_chu: "plain",
+    ja_hak: "plain",
+    ja_heian: "plain",
+    ja_kg: "plain",
+    ja_kyo: "plain",
+    ja_mvi: "plain",
+    ja_oki: "plain",
+    jam: "plain",
+    jbo: "plain",
+    jio: "plain",
+    jup: "plain",
+    jv: "plain",
+    jya: "plain",
+    ka: "plain",
+    kao: "plain",
+    kbd: "plain",
+    kca: "plain",
+    kde: "plain",
+    ket: "plain",
+    kg: "plain",
+    kgg: "plain",
+    kha: "plain",
+    khb: "plain",
+    khg: "plain",
+    khw: "plain",
+    kj: "plain",
+    kjg: "plain",
+    kjj: "plain",
+    kky: "plain",
+    kl: "plain",
+    km: "plain",
+    kn: "plain",
+    ko: "plain",
+    ko_em: "plain",
+    ko_jeju: "plain",
+    ko_jl: "plain",
+    ko_mid: "plain",
+    koi: "plain",
+    kpj: "plain",
+    kpv: "plain",
+    kr: "plain",
+    krj: "plain",
+    ku: "plain",
+    kum: "plain",
+    kw: "plain",
+    la: "plain",
+    lad: "plain",
+    lb: "plain",
+    lbe: "plain",
+    lep: "plain",
+    lez: "plain",
+    lic: "plain",
+    lkt: "plain",
+    lld: "plain",
+    lmo: "plain",
+    ln: "plain",
+    lo: "plain",
+    loz: "plain",
+    lt: "plain",
+    ltg: "plain",
+    luy: "plain",
+    lv: "plain",
+    mak: "plain",
+    mas: "plain",
+    max: "plain",
+    mcf: "plain",
+    mch: "plain",
+    mdf: "plain",
+    mdr: "plain",
+    men: "plain",
+    meu: "plain",
+    mh: "plain",
+    mhr: "plain",
+    mhy: "plain",
+    mk: "plain",
+    mkz: "plain",
+    ml: "plain",
+    mlm: "plain",
+    mn: "plain",
+    mnc: "plain",
+    mni: "plain",
+    mnp: "plain",
+    mns: "plain",
+    mnw: "plain",
+    moc: "plain",
+    moh: "plain",
+    mos: "plain",
+    mpj: "plain",
+    mr: "plain",
+    mrj: "plain",
+    mrq: "plain",
+    mrw: "plain",
+    ms: "plain",
+    mt: "plain",
+    mwk: "plain",
+    my: "plain",
+    myv: "plain",
+    mzh: "plain",
+    nan: "plain",
+    nan_xm: "plain",
+    nap: "plain",
+    naq: "plain",
+    nbl: "plain",
+    nd: "plain",
+    ne: "plain",
+    new: "plain",
+    ngl: "plain",
+    nhe: "plain",
+    nhw: "plain",
+    nio: "plain",
+    niv: "plain",
+    njo: "plain",
+    nl: "plain",
+    nl_be: "plain",
+    nmn: "plain",
+    nn: "plain",
+    no: "plain",
+    non: "plain",
+    nso: "plain",
+    nuf: "plain",
+    nv: "plain",
+    ny: "plain",
+    nyn: "plain",
+    nys: "plain",
+    oc: "plain",
+    och: "plain",
+    ofs: "plain",
+    oj: "plain",
+    ojp: "plain",
+    olk: "plain",
+    om: "plain",
+    or: "plain",
+    orh: "plain",
+    orv: "plain",
+    os: "plain",
+    osp: "plain",
+    osx: "plain",
+    ote: "plain",
+    p_dra: "plain",
+    p_jpn: "plain",
+    p_ryu: "plain",
+    p_viet: "plain",
+    pam: "plain",
+    pap: "plain",
+    pcc: "plain",
+    peh: "plain",
+    pi_edu: "plain",
+    piu: "plain",
+    pjt: "plain",
+    pkar: "plain",
+    pl: "plain",
+    plg: "plain",
+    pll: "plain",
+    pmay: "plain",
+    pmi: "plain",
+    pmng: "plain",
+    ppl: "plain",
+    pt_br: "plain",
+    ptrk: "plain",
+    pura: "plain",
+    pzh: "plain",
+    qu: "plain",
+    quy: "plain",
+    quz: "plain",
+    qxs: "plain",
+    rap: "plain",
+    rbb: "plain",
+    rgn: "plain",
+    rmy: "plain",
+    ro: "plain",
+    rsk: "plain",
+    rtm: "plain",
+    ru: "plain",
+    rut: "plain",
+    rw: "plain",
+    sa: "plain",
+    sa_edu: "plain",
+    sah: "plain",
+    sas: "plain",
+    sat: "plain",
+    sc: "plain",
+    sco: "plain",
+    sd: "plain",
+    sda: "plain",
+    sel: "plain",
+    sga: "plain",
+    shn: "plain",
+    shx: "plain",
+    si: "plain",
+    sid: "plain",
+    sjd: "plain",
+    sk: "plain",
+    sl: "plain",
+    slr: "plain",
+    sm: "plain",
+    sma: "plain",
+    smj: "plain",
+    smn: "plain",
+    sms: "plain",
+    so: "plain",
+    sog: "plain",
+    sq: "plain",
+    sr: "plain",
+    srm: "plain",
+    srn: "plain",
+    ssf: "plain",
+    ssw: "plain",
+    st: "plain",
+    stq: "plain",
+    su: "plain",
+    sus: "plain",
+    sv: "plain",
+    sw: "plain",
+    swi: "plain",
+    syc: "plain",
+    szl: "plain",
+    ta: "plain",
+    tab: "plain",
+    tao: "plain",
+    te: "plain",
+    tet: "plain",
+    tg: "plain",
+    th: "plain",
+    ti: "plain",
+    tiw: "plain",
+    tk: "plain",
+    tkl: "plain",
+    tkr: "plain",
+    tl: "plain",
+    tlh: "plain",
+    tob: "plain",
+    toi: "plain",
+    tpi: "plain",
+    tpn: "plain",
+    tpy: "plain",
+    tr: "plain",
+    ts: "plain",
+    ttj: "plain",
+    tue: "plain",
+    tvl: "plain",
+    twm: "plain",
+    ty: "plain",
+    tyv: "plain",
+    tyz: "plain",
+    tzm: "plain",
+    udi: "plain",
+    udm: "plain",
+    ug: "plain",
+    uk: "plain",
+    ur: "plain",
+    uz: "plain",
+    ve: "plain",
+    vep: "plain",
+    vi: "plain",
+    vi_c: "plain",
+    vi_nom: "plain",
+    vi_s: "plain",
+    vo: "plain",
+    wa: "plain",
+    war: "plain",
+    wbp: "plain",
+    wbt: "plain",
+    wmt: "plain",
+    wo: "plain",
+    wrh: "plain",
+    wuu: "plain",
+    wuu_jh: "plain",
+    wuu_sz: "plain",
+    wuu_wz: "plain",
+    wym: "plain",
+    xal: "plain",
+    xct: "plain",
+    xh: "plain",
+    xkz: "plain",
+    xmf: "plain",
+    xpr: "plain",
+    xul: "plain",
+    yai: "plain",
+    yap: "plain",
+    yi: "plain",
+    yiz: "plain",
+    ykg: "plain",
+    yo: "plain",
+    yrk: "plain",
+    yue: "plain",
+    yue_dg: "plain",
+    yue_ts: "plain",
+    yur: "plain",
+    za: "plain",
+    zh: "plain",
+    zh_cd: "plain",
+    zh_db: "plain",
+    zh_jn: "plain",
+    zh_sc: "plain",
+    zh_tw: "plain",
+    zh_xa: "plain",
+    zu: "plain",
+    zza: "plain",
+  },
+  routes: {
+    plain: {"color":"#94a3b8","emoji":"🔤","en":"a word of its own","ja":"固有の語","ko":"고유어","zh":"自有的词","yue":"自有嘅詞","vi":"từ riêng","th":"คำเฉพาะของภาษา","id":"kata tersendiri","hi":"अपना अलग शब्द","de":"ein eigenes Wort","fr":"un mot propre","it":"una parola propria","es":"una palabra propia","pt":"uma palavra própria","ru":"собственное слово","uk":"власне слово","ar":"كلمة خاصة","he":"מילה משלה","sw":"neno lake lenyewe"},
+  },
+  data: {
+    aa: ["qayso", "ʕajso"],  // en.Wiktionary Afar qayso "grass" /ʕajˈso/
+    aae: ["barë", "ˈbaɾə"],  // IE-CoR (Albanian: Arbëresh) barë
+    abs: ["rumpu", "rumpu"],  // ABVD Melayu Ambon rumpu 'grass'
+    ace: ["naleuëng", "nalɯəŋ"],  // Wiktionary Acehnese naleuëng 'grass' /nalɯə̯ŋ/; ABVD naleueng
+    acn: ["sa55", "sa˥˥"],  // lexibank sagartst Burmish_Achang = suntb Achang (Longchuan) (identical lists; row matches 12/12; river sagartst only): sa⁵⁵ [grass]
+    adt: ["ngurru", "ŋuru"],  // lexibank bowernpny (Bowern 2012) gloss Adnyamathanha ngurru 'grass'
+    adx: ["རྩྭ", "htsa"],  // Wiktionary རྩྭ 'grass', Bla-brang (Amdo) /ht͡sa/; lexibank sagartst Tibetan_Xiahe htsa
+    ady: ["уцы", "wətsə"],  // en.Wiktionary West Circassian уцы "grass; medicine" [wət͡sə]; NorthEuraLex уцы [wətsə]
+    aer: ["name", "namə"],  // en.Wiktionary Eastern Arrernte entry name "grass" (ref. UCLA Phonetics Lab Archive); en.Wiktionary translation table (English grass)
+    af: ["gras", "χras"],  // Wiktionary Afrikaans 'gras' 'grass'; Afrikaans Swadesh list. IPA from regular spelling as row: groot [χrʊət], gee [χɪə], kat [kat]
+    agr: ["dupa", "dupa"],  // lexibank IDS + huntergatherer + johanssonsoundsymbolic + northperulex (Aguaruna dupa) + English Wiktionary translation table (grass: dupa)
+    ake: ["wannak", "wanːak"],  // lexibank huntergatherer (Akawaio wannak (SM), grass) [w a nː a k]
+    akl: ["halimunun", "halimuˈnun"],  // ABVD Aklanon halimunún 'grass' (stress from the source's accent)
+    ale: ["qiigax̂", "qiːɣaχ"],  // en.Wiktionary translation table (English grass) Aleut qiigax̂; NorthEuraLex qiiga-x́ [q eː g ɑ χ]; IPA in row style (taangax̂ taːŋaχ)
+    aln: ["bar", "baɾ"],  // IE-CoR (Albanian: Gheg) bar; IPA as Wiktionary (Albanian entry)
+    am: ["ሣር", "sar"],  // en.Wiktionary ሣር "grass, straw" (also spelled ሳር "grass"); en.Wiktionary translation table (English "grass")
+    ang: ["græs", "ɡræs"],  // Wiktionary (Old English entry) /ɡræs/; IE-CoR; IDS
+    aoc: ["wanak", "wanak"],  // lexibank huntergatherer (Pemon wanak (M2000), grass)
+    aqc: ["гьоти", "hoti"],  // WOLD hoti; IDS гьоти; translation table
+    arn: ["kachu", "katʃu"],  // lexibank WOLD/SABOR kachu [k a tʃ u] + IDS kaču + johanssonsoundsymbolic
+    as: ["ঘাঁহ", "ɡʱãɦ"],  // Wiktionary (Assamese entry) ঘাঁহ "grass"; IE-CoR [ɡʱ ã h]
+    av: ["ххер", "χːer"],  // IDS Avar (standard, Khunzakh, Andalal) ххер "grass"; translation table хер
+    ay: ["qura", "ˈquɾa"],  // lexibank IDS ḳura + johanssonsoundsymbolic quɾa (huntergatherer spells qora)
+    az: ["ot", "ot"],  // en.Wiktionary Azerbaijani ot "grass" (first sense; then herb); en.Wiktionary translation table (English grass); IPA derived (row od/od)
+    ba: ["үлән", "yˈlæn"],  // en.Wiktionary Bashkir үлән "grass" [ʏˈlæn]; NorthEuraLex; Robbeets Altaic (lexibank)
+    ban: ["padang", "padaŋ"],  // Wiktionary Balinese padang 'grass; herb'; ABVD Balinese padang
+    bar: ["Grås", "ɡrɔːs"],  // Wiktionary (Bavarian entry) Grås /ˈɡ̊rɔːs/ (Central); Wiktionary translation table gròs (variant)
+    bbc: ["duhut", "duhut"],  // ABVD Toba Batak duhut 'grass'; Wiktionary translation table duhut
+    bbo: ["sʋgʋ", "sʊɡʊ"],  // Webonary Konabéré dictionary (cloud-api.webonary.org): sʋgʋ 'herbe, ordure || brousse'
+    bca: ["tsʰu", "tsʰu˧˧"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Bai (Jianchuan) tshu³³ [grass]; row tones match this list (jɯ⁴⁴, tsɯ³¹ …)
+    bdk: ["хардж", "χardʒ"],  // IDS Budukh хардж "grass"
+    be: ["трава", "traˈva"],  // Wiktionary (Belarusian entry) IPA; IE-CoR, NorthEuraLex
+    bg: ["трева", "trɛˈva"],  // Wiktionary (Bulgarian entry) IPA; IE-CoR, NorthEuraLex, IDS
+    bho: ["घास", "ɡʱaːs"],  // IE-CoR (Bhojpuri) घास [ɡʱ ɑ s]
+    bjn: ["kumpai", "kumpai"],  // ABVD Banjarese Malay kumpai 'grass'
+    blr: ["hip51", "hip˥˩"],  // IDS (lexibank/ids) Bulang hip.51 (grass).
+    blt: ["ꪐ꫁ꪱ", "ɲaː˨˩ˀ"],  // English Wiktionary Tai Dam "ꪐ꫁ꪱ" (nhả) n. grass, [ɲaː˨˩ˀ] (ref. Baccam et al. 1989); grass table ꪐ꫁ꪱ; ABVD Tai Dam ɲaː³.
+    bm: ["bin", "bĩ"],  // en.Wiktionary bín "grass, weed"; BAF2 bḭ (nasal); Hantgan-Bangime bḭ́ (tones dropped as row dun dũ)
+    bn: ["ঘাস", "ɡʱaʃ"],  // Wiktionary ঘাস 'grass' /ɡʱaʃ/; IE-CoR ghās; NorthEuraLex ঘাস
+    br: ["geot", "ɡɛwt"],  // en.Wiktionary geot "grass" /ˈɡɛwt/; IDS geot, yeot; NorthEuraLex geot
+    bs: ["trava", "ˈtraːʋa"],  // Wiktionary (Serbo-Croatian entry) /trǎːʋa/ (tone→stress per row); Wiktionary translation table
+    bsk: ["ṣiqá", "ʂiˈqa"],  // lexibank northeuralex gloss ṣiqá 'grass' [ʂiˈqa]; Johansson ʂɪqa GRASS
+    bto: ["duot", "duˈʔot"],  // ABVD Bikol (Rinconada) duót 'grass'
+    btx: ["dukut", "dukut"],  // ABVD Karo Batak dukut 'grass'; Wiktionary translation table dukut
+    bxd: ["mɛ̰̃35", "mɛ̰̃˧˥"],  // lexibank sagartst (Sagart et al. 2019 Sino-Tibetan database), Burmish_Bola (row matches 11/12): mɛ̰̃³⁵ [grass]
+    car: ["itupu", "itupu"],  // English Wiktionary Kari'na "itupu" (grass, weeds; poss. itupuru) + lexibank WOLD (Kali'na itupu, the grass); HG woi = Wiktionary wòi "a kind of savannah grass", not used
+    cbk: ["zacate", "saˈkate"],  // en.Wiktionary Chavacano zacate "grass" /saˈkate/
+    cdo: ["草", "tsʰau˧˧"],  // liusinitic Fuzhou GRASS 草 tsʰau³²; IPA Wiktionary 草 Fuzhou /t͡sʰau³³/ (first)
+    ce: ["буц", "buts"],  // en.Wiktionary Chechen буц "grass" /ˈbut͡s/; IDS, NorthEuraLex буц
+    ceb: ["sagbot", "ˈsaɡbot"],  // Wiktionary Cebuano sagbot 'grass, weed' /ˈsaɡbot/ + translation table (first); ABVD ságbut
+    cgg: ["ebinyasi", "ebiɲasi"],  // lexibank tls (Nurse 1975-80; TLS 1999): Rukiga ebinyasi 'grass, reeds' (class 8 collective)
+    chk: ["fetin", "fetin"],  // Wiktionary Chuukese fetin 'grass; fern' + translation table; ABVD fetin
+    cho: ["hashshok", "həʃʃok"],  // English Wiktionary (kaikki.org dump) Choctaw hashshok "grass", IPA /həʃ.ʃók/
+    cjy: ["草", "tsʰau˥˧"],  // liusinitic Taiyuan GRASS 草 tsʰau⁵³; Wiktionary 草 Taiyuan /t͡sʰau⁵³/
+    ckt: ["въагԓыӈын", "wʔaɣɬəŋən"],  // en.Wiktionary translation table (English grass) Chukchi въагԓыӈын; NorthEuraLex въаглын’ын [β ʔ a ɣ ɬ ə ŋ ə n] (в→w as row)
+    ckv: ["suway", "suˈwaj"],  // Wiktionary Kavalan suway 'grass'; ABVD Kavalan LTs suay (stress final as in the row)
+    clk: ["kɑ55ɹe55", "kɑ˥˥ɹe˥˥"],  // lexibank suntb Idu = sagartst Deng_Yidu (identical; row matches 12/12; river sagartst only): kɑ⁵⁵ɹe⁵⁵ [grass]
+    cng: ["dʐu", "dʐu"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Qiang (Mawo) dʐu [grass]; row matches this list 11/12
+    cnp: ["草", "tʃʰau˧˧"],  // Wiktionary 草 'grass' Southern Pinghua (Tingzi) /t͡sʰau³³/; reading MCPDict 南寧亭子平話 草 tʃʰau33
+    co: ["arba", "ˈarba"],  // en.Wiktionary arba "grass" /ˈarba/ (erba = alternative form)
+    com: ["sonipʉ", "sonipɨ"],  // English Wiktionary "sonipʉ" (grass) + lexibank huntergatherer (Comanche, grass: sonipɨ)
+    cop: ["ⲥⲓⲙ", "siːm"],  // en.Wiktionary Coptic ⲥⲓⲙ (sim) "grass, fodder, herbs" /siːm/
+    crh: ["ot", "ot"],  // en.Wiktionary Crimean Tatar ot "grass"; Savelyev Turkic (lexibank) ot
+    crt: ["xupaj", "xupaj"],  // IDS (lexibank ids) Chorote xupay "grass"
+    cs: ["tráva", "ˈtraːva"],  // Wiktionary (Czech entry) IPA; IE-CoR, NorthEuraLex, IDS
+    csb: ["trôwa", "ˈtrɞva"],  // Wiktionary (Kashubian entry) /ˈtrɞ.va/; IE-CoR
+    cu: ["трава", "trava"],  // Wiktionary (Old Church Slavonic entry); IE-CoR трава/трѣва; IDS
+    cv: ["курӑк", "kurək"],  // en.Wiktionary Chuvash курӑк "grass"; NorthEuraLex [k u r ə k]; Robbeets Altaic (lexibank), Savelyev Turkic (lexibank) kurək
+    cy: ["glaswellt", "ˈɡlaswɛɬt"],  // en.Wiktionary glaswellt "grass" /ˈɡlaswɛɬd/ [ˈɡlaswɛɬt]; NorthEuraLex, IE-CoR glaswallt (North), IDS gwair; gwellt (glas); glaswellt
+    da: ["græs", "ɡ̊ʁas"],  // Wiktionary Danish 'græs' /ɡrɛs/ [ˈɡ̊ʁas] 'grass'; Danish Swadesh list; IDS/IE-CoR græs [ɡʁas]
+    dar: ["кьар", "qʼar"],  // IDS Dargwa кьар "grass"; translation table q̇ar
+    dbq: ["ksɓit", "ksɓit"],  // Kraft Chadic wordlists (lexibank kraftchadic) Daba ksɓit "grass"
+    ddo: ["бих", "biχ"],  // NorthEuraLex бих [biχ]; IDS бих
+    dds: ["bele", "bele"],  // lexibank baf2 (Hantgan 2022): bèlé GRASS (Donno So); tones dropped
+    de: ["Gras", "ɡʁaːs"],  // Wiktionary German 'Gras' /ɡʁaːs/ (standard) 'grass'; Swadesh list; IDS/IE-CoR/NorthEuraLex Gras
+    de_at: ["Gras", "ɡraːs"],  // Wiktionary German 'Gras' /ɡʁaːs/ (standard) 'grass'; Swadesh list; IDS/IE-CoR/NorthEuraLex Gras. Standard German (Austria); row style: Sonnenblume [ˈsɔnənbluːmə], Regen [ˈreːɡn̩], geben [ˈɡeːbn̩], Bau
+    de_ch: ["Gras", "ɡraːs"],  // Wiktionary German 'Gras' /ɡʁaːs/ (standard) 'grass'; Swadesh list; IDS/IE-CoR/NorthEuraLex Gras. Standard German (Switzerland); row style: Sonnenblume [ˈsɔnənbluːmə], Regen [ˈreːɡən], sagen [ˈsaːɡən],
+    de_lu: ["Gras", "ɡʁaːs"],  // Wiktionary German 'Gras' /ɡʁaːs/ (standard) 'grass'; Swadesh list; IDS/IE-CoR/NorthEuraLex Gras. Standard German as used in Luxembourg; row style as de: Sonnenblume [ˈzɔnənbluːmə], Regen [ˈʁeːɡn̩], Vo
+    djr: ["mulmu", "mulmu"],  // lexibank bowernpny (Bowern 2012) gloss Djambarrpuyngu mulmu 'grass'; lexibank huntergatherer gloss mulmu
+    dng: ["цо", "tsʰɔ˥˩"],  // Wiktionary 草 'grass' Dungan цо (co, tone II) /t͡sʰɔ⁵¹/
+    dsb: ["tšawa", "ˈtʃawa"],  // Wiktionary (Lower Sorbian entry) /ˈt͡ʃawa/; IE-CoR, WOLD
+    dta: ["eus", "eus"],  // Robbeets Altaic (lexibank) Dagur eus "grass (n.)" (single source; transcription matches row)
+    dtp: ["sakot", "sakot"],  // ABVD Bundu Dusun (Central Dusun) sakot 'grass'
+    duu: ["ɕin", "ɕin"],  // lexibank sagartst ɕin⁵⁵; suntb ɕin⁵⁵; row (sagartst Nungic_Dulong, 9/9 match) is toneless
+    dv: ["ވިނަ", "ʋina"],  // Wiktionary ވިނަ 'grass' /ʋi.n̪a/
+    el: ["χορτάρι", "xoɾˈtaɾi"],  // en.Wiktionary χορτάρι "grass" (translation of grass); IDS xor'tari, IE-CoR chortári [xortari], NorthEuraLex [xortari]
+    el_grc: ["πόα", "póa"],  // en.Wiktionary πόα "grass, hay" /pó.a/
+    emk: ["bin", "bin"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Maninka (Guinea) bín 'n grass; vi become densely overgrown with grass' (grass-1); tones dropped
+    emp: ["chirua", "tʃiɾua"],  // IDS (lexibank ids) Embera či'rua "grass"; Hunter-Gatherer DB (Northern Emberá) chirúa; Johansson tʃirua
+    en: ["grass", "ɡɹɑːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass
+    en_aave: ["grass", "ɡɹæs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_app: ["grass", "ɡɹæs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_au: ["grass", "ɡɹɐːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_brum: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_ca: ["grass", "ɡɹæs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_ck: ["grass", "ɡɹɑːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_est: ["grass", "ɡɹɑːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_geordie: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_ie: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_in: ["grass", "ɡrɑːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_manc: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_nz: ["grass", "ɡɹɐːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_sco: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_scouse: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_sg: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_south: ["grass", "ɡɹæːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_us: ["grass", "ɡɹæs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_yk: ["grass", "ɡɹas"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    en_za: ["grass", "ɡɹɑːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
+    enm: ["gras", "ɡras"],  // Wiktionary Middle English 'gras' /ɡras/ 'a grass'; ME Swadesh list gras /ɡras/; IDS ME gras
+    eo: ["herbo", "ˈherbo"],  // en.Wiktionary Esperanto entry herbo "grass (1st sense)"; en.Wiktionary translation table (English grass)
+    ers: ["ȵi", "ȵi˥˥"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Ersu ȵi⁵⁵ [grass]; row cells match this list (7/9)
+    es: ["hierba", "ˈʝeɾβa"],  // en.Wiktionary hierba "grass" (sense tagged Spain) /ˈʝeɾba/, [ˈɟ͡ʝeɾ.β̞a]; IDS hierba (first), IE-CoR, NorthEuraLex, SABOR GRASS
+    es_an: ["hierba", "ˈʝeɾβa"],  // en.Wiktionary hierba "grass" (sense tagged Spain) /ˈʝeɾba/, [ˈɟ͡ʝeɾ.β̞a]; IDS hierba (first), IE-CoR, NorthEuraLex, SABOR GRASS
+    es_cr: ["zacate", "saˈkate"],  // en.Wiktionary zacate "grass; forage" (tagged Central America, Mexico) /saˈkate/ (seseo)
+    es_cu: ["grama", "ˈɡɾama"],  // en.Wiktionary grama "grass, lawn" (tagged Caribbean, El Salvador, Guatemala, Venezuela) /ˈɡɾama/
+    es_do: ["grama", "ˈɡɾama"],  // en.Wiktionary grama "grass, lawn" (tagged Caribbean, El Salvador, Guatemala, Venezuela) /ˈɡɾama/
+    es_hn: ["zacate", "saˈkate"],  // en.Wiktionary zacate "grass; forage" (tagged Central America, Mexico) /saˈkate/ (seseo)
+    es_ni: ["zacate", "saˈkate"],  // en.Wiktionary zacate "grass; forage" (tagged Central America, Mexico) /saˈkate/ (seseo)
+    es_pr: ["grama", "ˈɡɾama"],  // en.Wiktionary grama "grass, lawn" (tagged Caribbean, El Salvador, Guatemala, Venezuela) /ˈɡɾama/
+    es_ve: ["grama", "ˈɡɾama"],  // en.Wiktionary grama "grass, lawn" (tagged Caribbean, El Salvador, Guatemala, Venezuela) /ˈɡɾama/
+    ess: ["выгаӄ", "vɨɡaq"],  // NorthEuraLex выгаӄ [v ɨ g a q]
+    et: ["rohi", "ˈrohi"],  // en.Wiktionary Estonian rohi "grass" (first sense; then medicine) /ˈrohi/; IDS rohi
+    eu: ["belar", "belar"],  // en.Wiktionary Basque entry belar "grass" IPA /belar/; en.Wiktionary translation table (English grass); lexibank northeuralex gloss belar 'grass'; IDS 'belhar (northern spelling)
+    evn: ["чӯка", "tʃuːka"],  // NorthEuraLex чӯка [tʃ uː k a]; en.Wiktionary Evenki чука "grass" (first sense; spelling without macron)
+    fax: ["grama", "ˈɡɾama"],  // Wiktionary (Fala entry) /ˈɡɾama/; Wiktionary translation table
+    fi: ["ruoho", "ˈruoho"],  // en.Wiktionary ruoho "grass" /ˈruo̯ho/; NorthEuraLex ruoho; IDS ruoho (heinä first gloss "hay")
+    fj: ["cō", "ðoː"],  // ABVD Fijian (Bau) cō 'grass'; ABVD Tokelau Fijian cō
+    fo: ["gras", "kɹɛaːs"],  // Wiktionary Faroese 'gras' /kɹɛaːs/ 'grass'; Faroese Swadesh list; IE-CoR gras [ɡ̊ɹɛaːs]
+    fr: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex
+    fr_af: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_be: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_ch: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_ci: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_cm: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_ht: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_lu: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_qc: ["herbe", "aɛ̯ʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fr_sn: ["herbe", "ɛʁb"],  // en.Wiktionary herbe "grass (the plant)" /ɛʁb/; IDS, IE-CoR, NorthEuraLex (standard French word)
+    fro: ["erbe", "ˈɛrbə"],  // en.Wiktionary Old French erbe "grass" (first) /ˈɛɾbə/ (r as row); IE-CoR erbe
+    fud: ["mutie", "mutie"],  // ABVD East Futuna mutie 'grass'; Walworth Fakafutuna mutie
+    fur: ["jerbe", "ˈjɛrbe"],  // en.Wiktionary jerbe "grass" /ˈjɛr.be/; IE-CoR jerbe
+    fy: ["gers", "ɡɛːs"],  // Wiktionary West Frisian 'gers' /ɡɛːs/ 'grass'; West Frisian Swadesh list
+    ga: ["féar", "fʲeːɾˠ"],  // en.Wiktionary féar "grass" /fʲeːɾˠ/ (Connacht, Ulster); IDS, IE-CoR, NorthEuraLex
+    gag: ["ot", "ot"],  // Robbeets Altaic (lexibank), Savelyev Turkic (lexibank) Gagauz ot "grass (n.)" (same spelling as the orthography)
+    gan: ["草", "tsʰau˨˩˧"],  // liusinitic Nanchang GRASS 草 tsʰau²¹³; Wiktionary 草 Nanchang /t͡sʰau²¹³/
+    gd: ["feur", "fiaɾ"],  // en.Wiktionary feur "grass" (first) /fiaɾ/; IE-CoR feur
+    gld: ["нядяха", "nʲadʲaɣa"],  // NorthEuraLex нядяха [nʲ a dʲ a ɣ a]; Robbeets Altaic (lexibank) (Middle Amur) ńaʤaha
+    gmh: ["gras", "ɡras"],  // MHG Swadesh list grass = gras; IDS gras; IE-CoR Middle High German gras [ɡras]
+    goh: ["gras", "ɡras"],  // OHG Swadesh list grass = gras; IDS gras (first); IE-CoR Old High German gras [ɡras]
+    grt: ["sam", "sam"],  // Wiktionary Garo sam 'grass; herb' /sam/; sagartst Garo sam 'the grass'
+    gsw: ["Gras", "ɡraːs"],  // IE-CoR German: Bernese 'Gras' [ɡraːs] grass; Wiktionary 'grass' translations Alemannic German: gras
+    gu: ["ઘાસ", "ɡʱaːs"],  // Wiktionary ઘાસ 'grass' + translation table
+    guu: ["moimoima", "moimoima"],  // IDS (lexibank ids) Yanomámi moi-moi-ma "grass"; Hunter-Gatherer DB moimoima
+    gv: ["faiyr", "feːr"],  // en.Wiktionary faiyr "grass" /feːr/; IE-CoR faiyr
+    h_vedic: ["तृणम्", "tŕ̩ɳɐm"],  // IE-CoR (Vedic: Early) तृणम् tŕ̥ṇam; Wiktionary (Sanskrit entry) Vedic /tŕ̩.ɳɐ/
+    ha: ["ciyawa", "tʃìjáːwàː"],  // en.Wiktionary Hausa ciyawa "grass" /t͡ʃì.jáː.wàː/; IDS ciyawa; WOLD cìyáawàa; Kraft Chadic cìyāwā̀
+    hak_cn: ["草", "tsʰau˧˩"],  // liusinitic Meixian GRASS 草 tsʰau³¹; Wiktionary 草 Meixian /t͡sʰau³¹/
+    hak_hl: ["草", "tsʰo˨˦"],  // Wiktionary 草 'grass' Hailu (Zhudong) /t͡sʰo²⁴/
+    hak_tw: ["草", "tsʰo˧˩"],  // Wiktionary 草 'grass' Sixian (Miaoli) /t͡sʰo³¹/
+    haw: ["mauʻu", "mauʔu"],  // Wiktionary mauʻu 'grass; hay' /ˈmau̯.ʔu/ + translation table; ABVD, IDS, WOLD mauʻu
+    he: ["דשא", "ˈdeʃe"],  // en.Wiktionary דֶּשֶׁא "grass, lawn" /ˈdeʃe/; NorthEuraLex GRASS דשא [dɛʃɛʔ] (עֵשֶׂב also in the table but its first gloss is "herb, plant")
+    hi: ["घास", "ɡʱaːs"],  // Wiktionary घास 'grass' + translation table; IE-CoR ghāsa; NorthEuraLex घास
+    hif: ["giraas", "ɡiraːs"],  // Wiktionary translation table (Fiji Hindi) giraas
+    hil: ["hilamon", "hilaˈmon"],  // Wiktionary translation table (Hiligaynon) hilamon; ABVD Ilonggo hilamón (stress from accent; ABVD also lists sagbot)
+    hit: ["𒌑𒂖𒆪", "welku"],  // Wiktionary (Hittite entry) 𒌑𒂖𒆪 ú-el-ku "grass"; IE-CoR u̯ēlku-; IDS welku-
+    hmn: ["nyom", "ɲɔ˨˩ˀ"],  // English Wiktionary White Hmong "nyom" n. grass; weed, /ɲɒ˩̰/ (-m written ˨˩ˀ, o as ɔ, as in the row's pom pɔ˨˩ˀ); WOLD nyom; grass table nyom.
+    hop: ["tuusaqa", "tɨːsaqa"],  // English Wiktionary "tuusaqa" (grass; Malotki 1984 quotation; R:hop:Concise); IPA from orthography as row
+    hot: ["kamun", "kamun"],  // ABVD Hote (Misim dialect) kamun 'grass'
+    hr: ["trava", "trǎːʋa"],  // Wiktionary (Serbo-Croatian entry) IPA; IE-CoR, NorthEuraLex
+    hsb: ["trawa", "ˈtrawa"],  // Wiktionary (Upper Sorbian entry) + Wiktionary translation table; IE-CoR trawa; IPA from regular spelling per row
+    hsn: ["草", "tsʰau˦˩"],  // liusinitic Changsha GRASS 草 tsʰau⁴¹; Wiktionary 草 Changsha /t͡sʰɒu̯⁴¹/
+    hsn_hy: ["草", "tsʰau˧˧"],  // Wiktionary 草 'grass' Hengyang /t͡sʰɑʊ̯³³/ (row writes au, 好 xau)
+    ht: ["zèb", "zɛb"],  // en.Wiktionary zèb "grass" /zɛb/
+    hu: ["fű", "fyː"],  // en.Wiktionary fű "grass" [ˈfyː]; NorthEuraLex, IDS
+    hy: ["խոտ", "χot"],  // Wiktionary (Armenian entry) Eastern IPA; IE-CoR, NorthEuraLex, IDS
+    hy_grab: ["խոտ", "χot"],  // Wiktionary (Old Armenian entry) "grass, herbage"; IE-CoR (Classical) χɔt
+    hyw: ["խոտ", "χod"],  // Wiktionary (Armenian entry) Western /χod/; IE-CoR (Western); IDS (Western) xod
+    iba: ["rumput", "rumput"],  // Wiktionary Iban rumput 'grass' /rum.put/; ABVD rumput
+    id: ["rumput", "ˈrumput"],  // Wiktionary rumput 'grass (ground cover plant)' (/ˈrʊmpʊt̚/; row-style phonemic) + translation table; ABVD, WOLD, diacl rumput
+    ilo: ["ruot", "ˈɾuʔot"],  // Wiktionary Ilocano ruot 'grass; weed' /ˈɾuʔot/ + translation table; ABVD ruot
+    inh: ["буц", "buts"],  // IDS Ingush буц "grass"
+    io: ["gazono", "ɡaˈzono"],  // en.Wiktionary Ido entry gazono "grass, turf" (Progreso ref.); en.Wiktionary translation table (English grass) gives gazono; Ido herbo = 'herb' (not used)
+    is: ["gras", "kraːs"],  // Wiktionary Icelandic 'gras' 'grass'; Icelandic Swadesh list gras /kras/; IE-CoR [ɡ̊raːs]; NorthEuraLex [krɑs]. Stop written k as row borða [ˈpɔrða], blað [plaːθ]
+    it: ["erba", "ˈɛrba"],  // en.Wiktionary erba "grass" (first) /ˈɛr.ba/; IDS, IE-CoR, NorthEuraLex
+    itl: ["˚сысал", "ʷsisal"],  // NorthEuraLex ˚сысал [w s i s a l]; en.Wiktionary translation table (English grass) °сысал
+    ja: ["草", "kɯsa"],  // English Wiktionary 草 (くさ: grass, sense 1); NorthEuraLex 草 [kɯsa]; WOLD kusa 'the grass'; ABVD Tokyo kusa; 精選版日本国語大辞典 (kotobank) くさ【草】 ①
+    ja_chu: ["草", "kusa"],  // 精選版日本国語大辞典 (kotobank) くさ【草】 ②(イ) cit. 謡曲・隅田川 (1432頃) 「草茫々として」; 日葡辞書 (1603‐04) Cusa
+    ja_hak: ["草", "kɯ̥sa"],  // Robbeets (Fukuoka) ku̥sa 'grass (n.)' = standard 草; devoicing as given by source
+    ja_heian: ["草", "kusa"],  // 精選版日本国語大辞典 (kotobank) くさ【草】 ②(イ) cit. 蜻蛉日記 (974) 「くさどもつくろはせ」, ②(ハ) 枕草子 (10C末) 「くさなど飼はする」
+    ja_kg: ["草", "kɯ̥sa"],  // Robbeets (Kagoshima) ku̥sa 'grass (n.)' = standard 草; devoicing as given by source (row writes midzɯ̥)
+    ja_kyo: ["草", "kɯsa"],  // ABVD Japanese (Kyoto) kusa 'grass'
+    ja_mvi: ["草", "fusa"],  // JLect (Miyako) ふさ【草】 'Grass; weed'; ABVD Miyako fusa 'grass'; Robbeets Miyako Irabu fusa 'grass'
+    ja_oki: ["草", "kusa"],  // JLect (Okinawa) くさ【草】 [kusa] 'Grass; weed'; English Wiktionary Okinawan くさ 'grass'; Robbeets Okinawa Shuri kusa; ABVD Shuri kusa
+    jam: ["graas", "ɡɹaːs"],  // Wiktionary Jamaican Creole Swadesh list grass = graas. IPA from Cassidy–LePage spelling as row: waata [waːta], chrii [tʃɹiː]
+    jbo: ["srasu", "ˈsrasu"],  // Lojban official gismu list (lojban.org gismu.txt): srasu 'grass' — x1 is a blade/expanse of grass
+    jio: ["kəːn", "kəːn˩"],  // ABVD (lexibank/abvd) Jiamao kəːn4 (grass). Tone 4 = ˩ as the row's ŋɔ4 ŋɔ˩.
+    jup: ["cǐh", "cǐh"],  // WOLD (Hup, Epps) cǐh "grass"; Hunter-Gatherer DB cǐh; Johansson cih
+    jv: ["suket", "sukət"],  // Wiktionary Javanese suket (romanization of ꦱꦸꦏꦼꦠ꧀ 'grass') + translation table; ABVD Javanese suket
+    jya: ["ka tsa", "katsa"],  // lexibank suntb ka tsa; sagartst kɑ tsɑ (rGyalrong, Maerkang = Situ)
+    ka: ["ბალახი", "balaxi"],  // en.Wiktionary ბალახი "grass"; NorthEuraLex GRASS ბალახი; Johansson balaxi
+    kao: ["biŋ", "biŋ"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Xasonka bíŋ (grass-1; Tveit & Dansoko 1993); tones dropped as in row
+    kbd: ["удз", "wədz"],  // en.Wiktionary East Circassian удз "grass" [wəd͡z]
+    kca: ["торн", "torn"],  // NorthEuraLex (Northern Khanty) торн [t o r n]; IDS tur̃n
+    kde: ["wahi", "wahi"],  // lexibank tls (Nurse 1975-80; TLS 1999): Makonde wahi 'grass, reeds'
+    ket: ["даан", "daːn"],  // NorthEuraLex даан [d aː n] (also даань); WOLD daan; en.Wiktionary translation table (English grass) даан
+    kg: ["matiti", "matiti"],  // en.Wiktionary matiti (Kongo) "grass"; en.Wiktionary English translation table matiti
+    kgg: ["gʰãs", "ɡʰãs"],  // lexibank abvd (Kusunda, source 377) gʰãs 'grass' (comment: < Nepali)
+    kha: ["phlang", "pʰlaŋ"],  // English Wiktionary Khasi "phlang" n. grass, /pʰlaŋ/ (Singh 1906 p.157); nagarajakhasian Khasi pʰlaŋ.
+    khb: ["ᦊᦱᧉ", "jaː˩˧"],  // English Wiktionary Lü "ᦊᦱᧉ" n. grass, /jaː˩˧/; IDS Tai Lü ja:.3.
+    khg: ["རྩྭ", "tsa˥˧"],  // Wiktionary རྩྭ 'grass', Dêgê /t͡sa˥˧/ (row follows Wiktionary Dêgê, e.g. ཆུ /t͡ɕʰu˥˧/); suntb Khams:Dege tsa⁵³, sagartst Batang tsa⁵³
+    khw: ["گھاز", "ɡaz"],  // IE-CoR (Khowar) گھاز gaz, phonemic ɡɑz
+    kj: ["omwiidi", "omwiːdi"],  // en.Wiktionary Appendix:Bantu Swadesh lists: Kwanyama omwiidi grass
+    kjg: ["cit", "cit"],  // Nagaraja et al. Khasian/Palaungic (lexibank/nagarajakhasian) Khmu cit (grass).
+    kjj: ["инк", "ink"],  // IDS Khinalug инк "grass"; translation table инк
+    kky: ["munhu", "mun̪u"],  // lexibank bowernpny (Bowern 2012) gloss Guugu-Yimidhirr munhu 'grass'; lexibank huntergatherer gloss munhu 'grass'
+    kl: ["ivigaq", "iviɣaq"],  // en.Wiktionary Greenlandic ivigaq "grass, fine grass" /iviɡaq/; NorthEuraLex [i v i ɣ a q]
+    km: ["ស្មៅ", "smaw"],  // English Wiktionary "ស្មៅ" n. grass, /smaw/; grass table ស្មៅ; ABVD smav.
+    kn: ["ಹುಲ್ಲು", "hulːu"],  // Wiktionary ಹುಲ್ಲು 'grass; hay' + translation table; NorthEuraLex ಹುಲ್ಲು
+    ko: ["풀", "pʰul"],  // English Wiktionary 풀 Etym. 1 (herbaceous plants, particularly grass; IPA [pʰuɭ]); 우리말샘 풀「002」 초본 식물; NorthEuraLex 풀 [pʰul]; Johansson phul 'GRASS'
+    ko_em: ["플", "pʰɯl"],  // English Wiktionary 풀: alternative form 플 (Early Modern), quote 윤선도 오우가 (1642) 「플도 아닌 거시」 'not grass'
+    ko_jeju: ["풀", "pʰul"],  // Robbeets Jeju phwul 'grass (n.)'; 우리말샘 풀「002」 lists no Jeju regional form (only 푸초 경남, 다부지 함남)
+    ko_jl: ["풀", "pʰul"],  // Robbeets Northern/Southern Jeolla phwul 'grass (n.)'; 우리말샘 풀「002」 lists no Jeolla regional form
+    ko_mid: ["·플", "pʰɨl"],  // English Wiktionary Middle Korean 플〮 (phúl, H) 'grass'; Robbeets (Late) Middle Korean phul (Yale)
+    koi: ["турун", "turun"],  // NorthEuraLex турун [t u r u n]; en.Wiktionary translation table (English grass)
+    kpj: ["asi", "asi"],  // IDS (lexibank ids) Karajá asi "grass"; Johansson aθi
+    kpv: ["турун", "ˈturun"],  // NorthEuraLex турун [t u r u n]; IDS turun; en.Wiktionary translation table (English grass)
+    kr: ["kazem", "kazem"],  // lexibank johanssonsoundsymbolic (loehr2009a): kaze̞m GRASS
+    krj: ["hilamon", "hilamon"],  // ABVD Kinaray-a hilamon 'grass'
+    ku: ["giya", "ɡɪˈjɑː"],  // Wiktionary (Northern Kurdish entry) giya "grass"; IE-CoR (Bahdini) gɨya; IPA per row
+    kum: ["от", "ot"],  // en.Wiktionary Kumyk от "grass"; IDS от; Robbeets Altaic (lexibank)
+    kw: ["gwels", "ɡwɛls"],  // en.Wiktionary gwels "grass"; IE-CoR Late Cornish guelz; IPA from SWF spelling (short vowel before cluster)
+    la: ["herba", "ˈherba"],  // en.Wiktionary herba "grass, herbage" (first) [ˈhɛr.ba]; IDS herba; grāmen (herba first), NorthEuraLex herba; IE-CoR grāmen
+    lad: ["yerva", "jeɾva"],  // en.Wiktionary Ladino yerva "grass"; IPA from spelling as row
+    lb: ["Gras", "ɡʁaːs"],  // Wiktionary Luxembourgish 'Gras' /ɡʀaːs/ 'grass'; r written ʁ as in row Reen [ʁeːn]
+    lbe: ["уртту", "urtːu"],  // NorthEuraLex уртту [urtːu]; IDS уртту; translation table
+    lep: ["ᰎᰬ", "pe"],  // Wiktionary Lepcha ᰎᰬ 'grass' (tr. pe; ref. Plaisier) + grass translation table; IPA from the transliteration
+    lez: ["хъач", "qʰatʃ"],  // NorthEuraLex хъач [qʰatʃ]; DiACL qʰač; IDS хъач (first); translation table
+    lic: ["kan3", "kan˩˩"],  // ABVD (lexibank/abvd) Hlai (Baoding) kan3 (grass); IDS kan.3. Tone 3 = ˩˩.
+    lkt: ["pȟeží", "pˣeʒí"],  // English Wiktionary (kaikki.org dump) Lakota pȟeží "grass" (pȟeži "grass, prairie hay"); flower table pȟeží; Johansson pxeʒi. IPA in row style (pȟ→pˣ)
+    lld: ["erba", "ˈɛrba"],  // IE-CoR Ladin erba (GRASS); IPA from spelling
+    lmo: ["erba", "ˈɛrba"],  // IE-CoR Milanese erba (GRASS); en.Wiktionary translation table of grass: Lombard erba, èrba; IPA from spelling
+    ln: ["litíti", "litíti"],  // en.Wiktionary litíti "grass"; en.Wiktionary English translation table litíti (class 5/6)
+    lo: ["ຫຍ້າ", "ɲaː˧˩"],  // English Wiktionary "ຫຍ້າ" n. grass, [ɲaː˧˩]; ABVD ɲaː⁴; grass table ຫຍ້າ.
+    loz: ["bucwani", "butʃwani"],  // lexibank sawkatokaleya (Sawka 2019): Lozi bucwani GRASS; en.Wiktionary Appendix:Bantu Swadesh lists: Lozi bucwa–i [bucwani]
+    lt: ["žolė", "ʒoːˈlʲeː"],  // en.Wiktionary žolė "grass" [ʒoː²ˈlʲeː] (tone digit dropped); IDS, IE-CoR, NorthEuraLex
+    ltg: ["zuole", "ˈzuɔlʲæ"],  // en.Wiktionary zuole "grass" [ˈzùɔ̯lʲæ] (tone mark dropped); IE-CoR zuole
+    luy: ["obunyasi", "obuɲasi"],  // en.Wiktionary Appendix:Bantu Swadesh lists: Luhya obunyasi grass; en.Wiktionary grass translations: Luhya bunyasi (same word without augment)
+    lv: ["zāle", "ˈzaːlɛ"],  // en.Wiktionary zāle "grass" (first) [zâːlɛ] (tone mark dropped); IDS, IE-CoR, NorthEuraLex
+    mak: ["rukuʼ", "ˈrukuʔ"],  // Wiktionary Makasar rukuʼ 'grass, weed' /ˈrukuʔ/; ABVD rukuʔ
+    mas: ["ɛnkʉjɨta", "ɛŋkʊʄɪta"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary (pages.uoregon.edu/maasai/Maa Lexicon, 2008): ɛn-kʉ́jɨ́tá 'Grass, short grass (generic)'; lexibank johanssonsoundsymbolic (payne2008a) ɛnkʊʄɪta GRA
+    max: ["rumpu", "rumpu"],  // ABVD Ternate (Pasar) rumpu 'grass'
+    mcf: ["uesin", "wesin"],  // Hunter-Gatherer DB (Matses) uesin "grass"; IPA u→w before vowel as in the row (uicchun [wiktʃun])
+    mch: ["saddu", "saddu"],  // English Wiktionary (kaikki.org dump) Ye'kwana saddu "grass", IPA [saddu]
+    mdf: ["тише", "ˈtʲiʃe"],  // en.Wiktionary Moksha тише "grass"; NorthEuraLex [tʲ i ʃ e]
+    mdr: ["roppong", "ropːoŋ"],  // Wiktionary translation table (Mandar) roppong (gemination as in row ponna/ponːa)
+    men: ["kpiti", "kpiti"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Mende kpìtí/gbiti 'n grass; vi be overgrown' (grass-5; Innes 1969)
+    meu: ["kudekude", "kudekude"],  // ABVD Motu kudekude 'grass'
+    mh: ["wūjooj", "witʲewetʲ"],  // Wiktionary Marshallese wūjooj 'general term for grass' /witʲewetʲ/; ABVD (E. dialect) wūjooj
+    mhr: ["шудо", "ˈʃudo"],  // en.Wiktionary Eastern Mari шудо "grass" /ˈʃu.do/; NorthEuraLex; IDS
+    mhy: ["rikut", "rikut"],  // ABVD Ma'anyan rikut 'grass'; Smith Borneo rikut
+    mk: ["трева", "ˈtrɛva"],  // Wiktionary (Macedonian entry) IPA; IE-CoR
+    mkz: ["munu", "munu"],  // lexibank abvd (Makasae, source 404) munu 'grass'
+    ml: ["പുല്ല്", "pulːɨ"],  // Wiktionary പുല്ല് 'grass' /pulːɨ/ + translation table; NorthEuraLex പുല്ല്
+    mlm: ["ɣɔk8", "ɣɔk˩˨"],  // ABVD (lexibank/abvd) Mulam (Dongmen) and (Siba) ɣɔk8 (grass); IDS Mulam hɣɔk.8. Tone 8 = ˩˨ as the row's nɔk8.
+    mn: ["өвс", "ows"],  // en.Wiktionary өвс "grass" (first sense; then hay, herb) /ows/ (Ulaanbaatar); en.Wiktionary translation table (English grass) (also ногоо "herbs, grass, vegetables", not first-gloss grass)
+    mnc: ["ᠣᡵᡥᠣ", "orxo"],  // en.Wiktionary Manchu ᠣᡵᡥᠣ (orho) "grass" [ɔr.χɔ]; NorthEuraLex [ɔ r x ɔ]; Robbeets Altaic (lexibank); IPA in row style (h→x as ɡasxa)
+    mni: ["ꯅꯥꯄꯤ", "napi"],  // Wiktionary Manipuri ꯅꯥꯄꯤ 'grass' (first gloss) [napi]; marrisonnaga Manipuri napi
+    mnp: ["草", "tsʰau˨˩"],  // Wiktionary 草 'grass' Jian'ou /t͡sʰau²¹/
+    mns: ["пум", "pum"],  // en.Wiktionary Northern Mansi пум "grass" [pum]; NorthEuraLex; IDS pum
+    mnw: ["ချဲ", "choa"],  // English Wiktionary Mon "ချဲ" n. grass; weeds; hay, /choa/; grass table ချဲ (choa); ABVD Mon choa.
+    moc: ["ʔwaqapi", "ʔwaqapi"],  // IDS (lexibank ids) Mocoví ʔwaḳa-pi "grass"; Johansson ʔwaqapi
+    moh: ["óhente", "óhʌ̃de"],  // English Wiktionary (kaikki.org dump) Mohawk óhente "grass, vegetation". IPA derived in row style (en→ʌ̃, t→d before vowel)
+    mos: ["moogo", "moːɡo"],  // Webonary Mooré dictionary (cloud-api.webonary.org): moogo 'grass, straw || bush' (herbe, paille)
+    mpj: ["yukuri", "jukuɻi"],  // lexibank bowernpny (Bowern 2012) gloss Martu Wangka yukuri 'grass'
+    mr: ["गवत", "ɡəʋət"],  // Wiktionary (Marathi entry) /ɡə.ʋət̪/ "grass"; IE-CoR
+    mrj: ["шуды", "ʃuðə"],  // NorthEuraLex шуды [ʃ u ð ə]; en.Wiktionary translation table (English grass) Western Mari шуды
+    mrq: ["mutie", "mutie"],  // ABVD Marquesan mutie 'grass'; Walworth mutie
+    mrw: ["otan", "otan"],  // Wiktionary Maranao otan 'grass' + translation table; ABVD otan
+    ms: ["rumput", "ˈrumput"],  // Wiktionary Malay rumput 'grass' + translation table; ABVD Malay rumput (IPA from regular spelling)
+    mt: ["ħaxix", "ħaˈʃiːʃ"],  // en.Wiktionary ħaxix "grass; vegetable" /ħaˈʃiːʃ/
+    mwk: ["bin", "bin"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Maninka-Kita bín (grass-1; Creissels 2009)
+    my: ["မြက်", "mjɛʔ"],  // Wiktionary မြက် 'grass' /mjɛʔ/ + translation table; sagartst Rangoon mjɛʔ⁴, suntb mjɛʔ⁴⁴
+    myv: ["тикше", "tʲikʃe"],  // en.Wiktionary Erzya тикше "grass"; NorthEuraLex [tʲ i k ʃ e]; IDS
+    mzh: ["hep", "hep"],  // WOLD and SABOR (Wichí) hep "grass"; IDS hep
+    nan: ["草", "tsʰau˥˧"],  // Wiktionary 草 Hokkien /t͡sʰau⁵³/ (Taipei-tagged; literary chhó also listed); liusinitic Xiamen GRASS 草 tsʰau⁵³
+    nan_xm: ["草", "tsʰau˥˧"],  // liusinitic Xiamen GRASS 草 tsʰau⁵³
+    nap: ["evera", "ˈɛvərə"],  // en.Wiktionary evera "grass" /ˈɛvəɾə/; IE-CoR evera
+    naq: ["ǀgab", "ǀɡab"],  // lexibank johanssonsoundsymbolic (starostin2003a, Nama): ǀgab GRASS
+    nbl: ["utjani", "utʃani"],  // en.Wiktionary utjani 'grass' (class 14)
+    nd: ["utshani", "utʃani"],  // en.Wiktionary utshani 'grass' (class 14); en.Wiktionary grass translations: Northern Ndebele utshani
+    ne: ["घाँस", "ɡʱãːs"],  // Wiktionary (Nepali entry) [ɡʱä̤̃s] "grass"; IE-CoR [ɡʱ ã s]; ā→aː per row
+    new: ["घाँय्", "ɡʱæ̃ː"],  // Wiktionary Newar घाँय् 'grass' [ɡʱæ̃ː]
+    ngl: ["manasi", "manasi"],  // Webonary Lomwe (SIL 2017) dictionary (cloud-api.webonary.org): manasi 'grass'
+    nhe: ["xihuitl", "ˈʃiwitɬ"],  // English Wiktionary Eastern Huasteca Nahuatl "xihuitl" (grass); IPA from spelling as row (cuahuitl ˈkʷawitɬ)
+    nhw: ["sakatl", "ˈsakatɬ"],  // English Wiktionary Western Huasteca Nahuatl "sakatl" (grass, weed); source spelling kept
+    nio: ["нөтә", "nʷatə"],  // NorthEuraLex нөтә [nʷ a t ə]; en.Wiktionary translation table (English grass)
+    niv: ["чӈыр", "tʃʰŋɨr"],  // lexibank northeuralex gloss чӈыр 'grass' [cʰŋɨr]; Johansson cŋər GRASS; ABVD Proto-Nivkh *c(ə)ŋər
+    njo: ["ai", "ajiʔ"],  // Wiktionary Chungli Ao ai 'grass' /a˥.jiʔ˥/; marrisonnaga Ao Chungli a◦ei; tones dropped as in the row
+    nl: ["gras", "ɣrɑs"],  // Wiktionary Dutch 'gras' /ɣrɑs/ 'grass'; Swadesh list; IDS/IE-CoR/NorthEuraLex gras
+    nl_be: ["gras", "ɣrɑs"],  // Wiktionary Dutch 'gras' /ɣrɑs/ 'grass'; Swadesh list; IDS/IE-CoR/NorthEuraLex gras. Belgian Dutch: same words; row style: eten [ˈeːtən], zout [zɔut], regen [ˈreːɣən], zonnebloem [ˈzɔnəblum]
+    nmn: ["ǁkxʼâã", "ǁkxʼãː"],  // en.Wiktionary ǃXóõ entry ǁkxʻâã 'grass (generic), stickgrass used for thatch (Aristida sp.)' + English 'grass' translation table; lexibank johanssonsoundsymbolic (traill1994a) ǁkʼxʼãã GRASS; ʻ written
+    nn: ["gras", "ɡrɑːs"],  // Wiktionary Nynorsk 'gras' /ɡrɑːs/ 'grass'; IE-CoR Nynorsk gras; Wiktionary 'grass' translations Nynorsk: gras
+    no: ["gress", "ɡrɛs"],  // NorthEuraLex Bokmål grass 'gress' [ɡrɛs]; Wiktionary Bokmål 'gress' 'grass (ground cover plant)'
+    non: ["gras", "ɡrɑs"],  // Wiktionary Old Norse 'gras' /ˈɡrɑs/ (12th c. Icelandic) 'grass, herbage'; Old Norse Swadesh list; IDS gras; IE-CoR Old Icelandic gras
+    nso: ["bjang", "bʒaŋ"],  // en.Wiktionary bjang 'grass'; en.Wiktionary Appendix:Bantu Swadesh lists: Sotho (N) bjang
+    nuf: ["mɹɑ̱53", "mɹɑ˥˧"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Nusu (Bijiang) (row matches 10/10): mɹɑ̱⁵³ [grass]
+    nv: ["tłʼoh", "tɬʼòh"],  // English Wiktionary/kaikki "tłʼoh" (grass; 2nd sense hay, straw), IPA /t͡ɬʼòh/ (tie bar dropped as row)
+    ny: ["udzu", "udzu"],  // en.Wiktionary udzu "grass" /ˈu.d͡zú/; sawkatokaleya udzu; en.Wiktionary English translation table udzu
+    nyn: ["obunyaatsi", "obuɲaːtsi"],  // lexibank tls (Nurse 1975-80; TLS 1999): Runyankore obunyaatsi 'grass, reeds'
+    nys: ["kilber", "kilbeɻ"],  // lexibank bowernpny (Bowern 2012) gloss Nyungar kilber 'grass'
+    oc: ["èrba", "ˈɛrβo"],  // en.Wiktionary èrba "grass" [ˈɛrβo]
+    och: ["草", "*[tsʰ]ˤuʔ"],  // ABVD Old Chinese *[tsʰ]ˤuʔ (grass); sagartst *[tsʰ]ˤuʔ (first); Wiktionary 草 Baxter-Sagart /*[tsʰ]ˤuʔ/
+    ofs: ["gers", "ɡers"],  // Wiktionary (Old Frisian entry) gers "grass"; IE-CoR gers
+    oj: ["mashkosiw", "maʃkosiw"],  // English Wiktionary Ojibwe "mashkosiw" (grass, hay; a blade of grass)
+    ojp: ["草", "kusa"],  // 精選版日本国語大辞典 (kotobank) くさ【草】 ① first cit. 万葉集 5-886 「久佐(クサ)手折り」; ABVD Old Japanese kusa; Robbeets Old Japanese kusa
+    olk: ["ukan", "ukan"],  // lexibank huntergatherer gloss Uw-Olkol ukan 'grass'
+    om: ["marga", "marɡa"],  // en.Wiktionary Oromo marga "grass"
+    or: ["ଘାସ", "ɡʱaːsɔ"],  // Wiktionary ଘାସ 'grass' /ɡʱasɔ/ + translation table
+    orh: ["ɔrɔktɔ", "ɔrɔktɔ"],  // WOLD ɔrɔktɔ "the grass"; Johansson; Robbeets Altaic (lexibank)
+    orv: ["трава", "trava"],  // Wiktionary (Old East Slavic entry) трава "grass"; IE-CoR (Old Novgorod) трава
+    os: ["кӕрдӕг", "kærdæɡ"],  // IDS кæрдæг; IE-CoR (Iron) kærdæg [kʰ ɜ r d ɜ ɡ]
+    osp: ["yerva", "ˈʝeɾβa"],  // en.Wiktionary Old Spanish yerva "grass"; IE-CoR Old Spanish yerba (spelling variant); IPA from spelling
+    osx: ["gras", "ɡras"],  // Wiktionary Old Saxon 'gras' 'grass'; IE-CoR Old Saxon gras [ɣras]. Initial g written ɡ as row geƀan [ˈɡeβan]
+    ote: ["pasto", "pasto"],  // WOLD and SABOR (Mezquital Otomi) pasto "grass" (Spanish loan, the only counterpart given)
+    p_dra: ["*pul", "pul"],  // en.Wiktionary Reconstruction:Proto-Dravidian/pul "grass" (refs DL, DED)
+    p_jpn: ["*kusa", "kusa"],  // en.Wiktionary Reconstruction:Proto-Japonic/kusa "grass"
+    p_ryu: ["*kusa", "kusa"],  // en.Wiktionary Reconstruction:Proto-Ryukyuan/kusa "grass" (< Proto-Japonic *kusa)
+    p_viet: ["*kɔh", "kɔh"],  // en.Wiktionary etymology of Vietnamese cỏ (< Proto-Vietic *kɔh 'grass')
+    pam: ["dikut", "dɪˈkut"],  // Wiktionary Kapampangan dikut 'grass' /dɪˈkut/ + translation table; ABVD dikút
+    pap: ["yerba", "jerba"],  // en.Wiktionary yerba "grass" (first), "herb"; IPA from spelling
+    pcc: ["nyal", "ɲa˨˦"],  // English Wiktionary Bouyei "nyal" n. grass, /ɲa˨˦/; grass table nyal; ABVD Bouyei (Wangmo) ɲa24.
+    peh: ["uesuŋ", "uesuŋ"],  // ABVD Bao'an uesuŋ "grass" (single source)
+    pi_edu: ["tiṇa", "tiɳa"],  // Wiktionary (Pali entry) tiṇa "grass"; IE-CoR (Pali) tiɳa
+    piu: ["tjanpi", "canpi"],  // lexibank bowernpny (Bowern 2012) gloss Pintupi-Luritja tjanpi 'grass' — single source
+    pjt: ["utuwari", "ˈutuwaɻi"],  // lexibank bowernpny (Bowern 2012) gloss Pitjantjatjara utuwari 'grass' — single source
+    pkar: ["*mol-", "mol"],  // en.Wiktionary Reconstruction:Proto-Kartvelian/mol- "fresh grass"
+    pl: ["trawa", "ˈtrava"],  // Wiktionary (Polish entry) IPA; IE-CoR, NorthEuraLex, IDS
+    plg: ["ʔawaqapi", "ʔawaqapi"],  // IDS (lexibank ids) Pilagá ʔawaḳa-pi "grass"
+    pll: ["kərbaːn", "kərbaːn"],  // Deepadung et al. Palaung survey (lexibank/deepadungpalaung) Namhsan kərbaːn (grass); nagarajakhasian Palaung kərban.
+    pmay: ["*ʔaaq", "ʔaːq"],  // en.Wiktionary Reconstruction:Proto-Mayan/ʔaaq "grass" (root); Yucatec aak etymology
+    pmi: ["ʑã35", "ʑã˧˥"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Pumi (Taoba) (row matches 10/10): ʑã³⁵ [grass]
+    pmng: ["*ebesün", "ebesyn"],  // en.Wiktionary etymology of Mongolian өвс (< Proto-Mongolic *ebesün) (no Reconstruction page; single mention)
+    ppl: ["sakat", "ˈsakat"],  // English Wiktionary Pipil "sakat" (grass); IPA from spelling as row
+    pt_br: ["grama", "ˈɡɾɐ̃mɐ"],  // en.Wiktionary grama n. "grass" (sense 2; sense 1 Bermuda grass) /ˈɡɾɐ̃.mɐ/ (Brazil); IE-CoR Portuguese: Brazilian grama (GRASS); IDS lists grama among erva; grama; relva
+    ptrk: ["*ot", "ot"],  // en.Wiktionary Reconstruction:Proto-Turkic/ot "grass"
+    pura: ["*kaje", "kaje"],  // en.Wiktionary Reconstruction:Proto-Uralic/kaje "grass; stalk"
+    pzh: ["semer", "səməɾ"],  // ABVD Pazih LTs (Auran) semer 'grass'; ABVD Kaxabu semer (e = ə, r = ɾ as in row)
+    qu: ["qura", "ˈquɾa"],  // English Wiktionary "qura" (grass; herb, weed) + lexibank huntergatherer (Ayacucho qura); IPA from spelling as row
+    quy: ["qura", "quɾa"],  // Hunter-Gatherer DB (Quechua Ayacuchano) qura (also qhachu); Cross-Andean (Ayacucho) qora [χoɾa]; 3-vowel spelling as in the row (pisqu)
+    quz: ["qura", "ˈqura"],  // Cross-Andean dataset (Cuzco) qura "grass"; English Wiktionary Quechua qura "grass; herb, weed"
+    qxs: ["dʐo", "dʐo˨˦˩"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Qiang (Taoping) dʐo²⁴¹ [grass]; row eat/drink/bird match this list (7/9)
+    rap: ["mouku", "mouku"],  // Wiktionary translation table (Rapa Nui) mouku; ABVD, Walworth mouku 'grass'
+    rbb: ["bat", "bat"],  // Deepadung et al. Palaung survey (lexibank/deepadungpalaung) Nan Sang bat (grass).
+    rgn: ["érba", "ˈeːrbɐ"],  // en.Wiktionary érba "grass" [ˈeːɾbɐ] (r as row)
+    rmy: ["čar", "tʃar"],  // IDS čar 'grass'; diacl Lovara čar; Wiktionary Romani ćar/char 'grass'
+    ro: ["iarbă", "ˈjarbə"],  // en.Wiktionary iarbă "grass" (first) /ˈjar.bə/; IDS, IE-CoR, NorthEuraLex, WOLD
+    rsk: ["трава", "ˈtrava"],  // Wiktionary (Pannonian Rusyn entry) IPA; Wiktionary translation table
+    rtm: ["mạʻusu", "mɔʔusu"],  // ABVD Rotuman mạ'usu 'grass'; IDS mɔʔusu
+    ru: ["трава", "trɐˈva"],  // Wiktionary (Russian entry) IPA; IE-CoR, NorthEuraLex, IDS
+    rut: ["укь", "uqʼ"],  // IDS Rutul укь "grass" (all dialects)
+    rw: ["icyatsi", "itʃaːtsi"],  // en.Wiktionary (Rwanda-Rundi) icyaâtsi "grass" class 7 (Kinyarwanda spelling cy; â = long falling)
+    sa: ["तृणम्", "tr̩ɳɐm"],  // Wiktionary (Sanskrit entry) तृण "grass" Classical /t̪r̩.ɳɐ/; IE-CoR (Vedic) तृणम्; IDS tṛṇa-
+    sa_edu: ["तृणम्", "tr̩ɳɐm"],  // Wiktionary (Sanskrit entry) तृण "grass" Classical /t̪r̩.ɳɐ/; IE-CoR (Vedic) तृणम्; IDS tṛṇa-
+    sah: ["от", "ot"],  // en.Wiktionary Yakut от "grass, hay"; NorthEuraLex от; Robbeets Altaic (lexibank), Savelyev Turkic (lexibank) ot
+    sas: ["rəbu", "rəbu"],  // ABVD Sasak rəbu 'grass'
+    sat: ["ᱜᱷᱟᱸᱥ", "ɡʱãs"],  // English Wiktionary Santali "ᱜᱷᱟᱸᱥ" (ghãs) n. grass, [ɡʱãs]; ABVD Santali ghãs.
+    sc: ["erba", "ˈerba"],  // en.Wiktionary Sardinian erba "grass"; translation table of grass; IPA from spelling
+    sco: ["gress", "ɡrɛs"],  // Wiktionary Scots 'gress' /ˈɡrɛs/ 'grass'; Scots Swadesh list gress, girse (girse has no entry)
+    sd: ["گاهه", "ɡaːhʊ"],  // Wiktionary گاهه 'grass, forage, fodder, hay' [ɡɑhʊ]
+    sda: ["riu", "riu"],  // ABVD Tae' (S. Toraja) riu 'grass'
+    sel: ["нюты", "ɲutɨ"],  // NorthEuraLex (Northern Selkup) нюты [ɲ u t ɨ]; IDS nʸutɨ
+    sga: ["fér", "ɸʲeːɾ"],  // en.Wiktionary Old Irish fér "grass" /ˈɸʲeːɾ/; IDS fēr, IE-CoR fér
+    shn: ["ယႃႈ", "jaː˧˨"],  // English Wiktionary Shan "ယႃႈ" n. grass (also herb…), /jaː˧˧˨/ (˧˧˨ written ˧˨ as in the row); ABVD Shan jaː³. ယိူဝ်ႈ is listed as its alternative form.
+    shx: ["tsʰɔ11", "tsʰɔ˩˩"],  // ABVD (lexibank/abvd) She (Haifeng) ts'ɔ11 (grass); chenhmongmien She tsʰɔ³³ (other variety).
+    si: ["තණකොළ", "taɳəkoɭə"],  // Wiktionary translation table (grass) තණකොළ; IE-CoR taṇakoḷa; IPA derived from spelling
+    sid: ["hayisso", "hajisːo"],  // en.Wiktionary translation table (English "grass"): Sidamo hayisso
+    sjd: ["ра̄ссь", "raːɕː"],  // en.Wiktionary Kildin Sami ра̄ссь "grass (fresh, lush)"; NorthEuraLex [r aː ɕː]; WOLD rāss' "the grass"
+    sk: ["tráva", "ˈtraːva"],  // Wiktionary (Slovak entry) /traːva/; IE-CoR, NorthEuraLex
+    sl: ["trava", "ˈtraːʋa"],  // Wiktionary (Slovene entry) /tràːʋa/ (tone dropped per row); IE-CoR, NorthEuraLex
+    slr: ["çöp", "tɕøpʰ"],  // en.Wiktionary Salar çöp "grass" /t͡ɕøpʰ/; ABVD ʧob, Robbeets Altaic (lexibank), Savelyev Turkic (lexibank) čöp
+    sm: ["mutia", "mutia"],  // ABVD, Walworth Samoan mutia 'grass'; Wiktionary translation table mutia
+    sma: ["kraesie", "ˈkræːsiɛ"],  // NorthEuraLex kraesie [kʰ r æː s i ɛ] (single source)
+    smj: ["rásse", "ˈrasːɛ"],  // en.Wiktionary Lule Sami rásse "grass, flower" (first sense grass); NorthEuraLex rásse [r a sː ɛ]
+    smn: ["rääsi", "ˈræːsi"],  // NorthEuraLex rääsi [r æː s i]
+    sms: ["rääʹss", "ˈraːsʲːɘ"],  // en.Wiktionary Skolt Sami rääʹss "grass, plant"; NorthEuraLex rää´ss [r aː sʲː ɘ]
+    so: ["caws", "ʕaws"],  // en.Wiktionary Somali caws "grass"; en.Wiktionary translation table (English "grass")
+    sog: ["wyš", "weːʃ"],  // IE-CoR (Sogdian) wēš, translit wyš, phonemic u̯eːʃ
+    sq: ["bar", "baɾ"],  // Wiktionary (Albanian entry) /ˈbaɾ/ "grass"; IE-CoR, NorthEuraLex
+    sr: ["трава", "trǎːʋa"],  // Wiktionary (Serbo-Croatian entry) IPA; Wiktionary translation table
+    srm: ["gaási", "ɡaási"],  // WOLD Saramaccan 'the grass' gaási [g a á s i]
+    srn: ["grasi", "ˈɡrasi"],  // Wiktionary Sranan Tongo 'grasi' 'grass' (first sense); Sranan Swadesh list
+    ssf: ["lhmir", "ɬmiɾ"],  // ABVD Thao B96 lhmir 'grass' (lh = ɬ as in row malhus)
+    ssw: ["tjani", "tʃani"],  // en.Wiktionary tjani 'grass' (class 14); en.Wiktionary grass translations: Swazi tjani
+    st: ["jwang", "dʒwaŋ"],  // en.Wiktionary jwang "grass"; en.Wiktionary English translation table jwang (class 14)
+    stq: ["Gäärs", "ɣɛːrs"],  // Wiktionary Saterland Frisian 'Gäärs' /ɣɛːrs/ 'grass'; listed in Wiktionary 'grass' translations
+    su: ["jukut", "dʒukut"],  // Wiktionary Sundanese jukut 'grass' + translation table; ABVD Sundanese jukut
+    sus: ["sɛxɛ", "sɛxɛ"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Susu sɛ́xɛ́ 'n grass; straw; hair' (grass-2)
+    sv: ["gräs", "ɡrɛːs"],  // Wiktionary Swedish 'gräs' 'grass'; Swedish Swadesh list; IE-CoR gräs [ɡrɛːs]; IDS gräs
+    sw: ["nyasi", "ˈɲasi"],  // en.Wiktionary nyasi "grass (ground cover plant)"; WOLD nyasi [ɲ a s i]; en.Wiktionary English translation table nyasi. (WOLD/Johansson jani, Wiktionary majani: first gloss "leaf"/"foliage" -> not used
+    swi: ["kaŋ1", "kaŋ˩˩"],  // IDS (lexibank/ids) Sui kaŋ.1 (grass). Tone 1 = ˩˩.
+    syc: ["ܥܡܝܪܐ", "ʕəmiːraː"],  // en.Wiktionary Classical Syriac ܥܡܝܪܐ (ˁmīrā) "grass, hay, fodder" [ʕ(ə)mirɑ]
+    szl: ["trŏwa", "ˈtrɔva"],  // Wiktionary (Silesian entry) /ˈtrɔ.va/; Wiktionary translation table
+    ta: ["புல்", "pul"],  // Wiktionary புல் 'grass' + translation table; Johansson pul; DEDR 4300 Ta. pul 'grass'
+    tab: ["укӏ", "ukʼ"],  // IDS Tabasaran укІ (both dialects); translation table укӏ
+    tao: ["tamek", "tamək"],  // Wiktionary translation table (Yami) tamek; ABVD Yami tamək; diacl tamǝk
+    te: ["గడ్డి", "ɡaɖːi"],  // Wiktionary గడ్డి 'grass' /ɡaɖːi/ + translation table; NorthEuraLex పచ్చగడ్డి (compound with గడ్డి)
+    tet: ["duʼut", "duʔut"],  // Wiktionary Tetum du'ut 'grass' + translation table
+    tg: ["сабза", "sabza"],  // Wiktionary (Tajik entry) /sabza/ "grass"; Wiktionary translation table
+    th: ["หญ้า", "jaː˥˩"],  // English Wiktionary "หญ้า" n. grass, /jaː˥˩/; ABVD jaː³, IDS ja:.3, WOLD yâa.
+    ti: ["ሳዕሪ", "saʕri"],  // en.Wiktionary ሳዕሪ "grass"
+    tiw: ["pitarika", "pit̪aɻika"],  // en.Wiktionary Tiwi entry pitarika "grass"; en.Wiktionary translation table (English grass); Johansson pit̪aɻika GRASS (IPA)
+    tk: ["ot", "ot"],  // en.Wiktionary Turkmen ot "grass" /ot/ (fire is ot /oːt/); Robbeets Altaic (lexibank), Savelyev Turkic (lexibank)
+    tkl: ["mutia", "mutia"],  // Wiktionary translation table (Tokelauan) mutia; ABVD Tokelau mutia
+    tkr: ["окӏ", "okʼ"],  // IDS Tsakhur окІ "grass"
+    tl: ["damo", "daˈmo"],  // Wiktionary damo 'grass' (first sense) /daˈmo/ + translation table; ABVD damó
+    tlh: ["magh", "mɑɣ"],  // boQwI' / klingon-assistant-data (GitHub De7vID) entry magh n 'grass' (src qep'a' 23, 2016)
+    tob: ["ʔawaqpi", "ʔawaqpi"],  // IDS (lexibank ids) Toba ʔawaḳ-pi "grass"
+    toi: ["bwizu", "bwizu"],  // lexibank sawkatokaleya (Sawka 2019): Tonga bwizu GRASS; en.Wiktionary Appendix:Bantu Swadesh lists: Tonga (Zambia) bwizu (first of bwizu, mani, mweemvwe)
+    tpi: ["gras", "ɡras"],  // Wiktionary Tok Pisin 'gras' /ɡɾas/ 'grass; vegetation'; Tok Pisin Swadesh list. Written as row gras bilong pisin [ɡras biloŋ pisin]
+    tpn: ["kapiʼi", "kapiˈʔi"],  // English Wiktionary (kaikki.org dump) Old Tupi kapi'i "grass (ground cover plant)", IPA [ka.piˈʔi]; English grass table kapi'i; TuLeD kapiʔi
+    tpy: ["kutat", "kutat"],  // IDS (lexibank ids) Trumai kutat; kuian "grass" (first form); Hunter-Gatherer DB and Johansson kutat only
+    tr: ["ot", "ot"],  // en.Wiktionary ot "grass" (first sense) /ˈot/; NorthEuraLex ot (also çim), Robbeets Altaic (lexibank) ot
+    ts: ["byanyi", "bʲaɲi"],  // en.Wiktionary byanyi "grass" (class 14); en.Wiktionary English translation table byanyi
+    ttj: ["ekinyansi", "ekiɲaːnsi"],  // en.Wiktionary ekinyansi 'grass' /ekiɲáːnsi/; en.Wiktionary grass translations: Tooro ekinyansi; lexibank tls (Nurse 1975-80; TLS 1999): Rutooro ebinyansi (pl.) 'grass, reeds'
+    tue: ["taa", "taː"],  // IDS (lexibank ids) Tuyuca 'taa "grass"; Huber & Reed táa; Hunter-Gatherer DB táa; Johansson taa
+    tvl: ["mouku", "mouku"],  // ABVD Tuvalu mouku 'grass'; Walworth Leo Tuvalu mouku
+    twm: ["ŋøn55", "ŋøn˥˥"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Tshona (Mama) = Cuona Monpa (row matches 10/10): ŋøn⁵⁵ [grass]
+    ty: ["matie", "matie"],  // ABVD Tahitian (and Tahitian Modern) matie 'grass'; Walworth matie
+    tyv: ["оът", "òt"],  // en.Wiktionary Tuvan оът "grass" (romanized òt; low-tone grave as in Wiktionary дош /dòʃ/); en.Wiktionary translation table (English grass); Robbeets Altaic (lexibank) oˁt; low-tone grave dropped (row 
+    tyz: ["nhả", "ɲaː˨˩˧"],  // English Wiktionary Tày "nhả" n. grass (Nôm 𮐍, 芽), [ɲaː˨˩˧]; ABVD Tày (Cao Bằng) ȵa2.
+    tzm: ["ⵜⵓⴳⴰ", "tuɡa"],  // en.Wiktionary Central Atlas Tamazight ⵜⵓⴳⴰ "grass" /tuɡa/; en.Wiktionary translation table (English "grass")
+    udi: ["о", "o"],  // IDS Udi о "grass"; translation table о
+    udm: ["турын", "tuˈrɨn"],  // en.Wiktionary Udmurt турын "grass" (then hay) [tuˈrɯ̈n]; NorthEuraLex; IDS
+    ug: ["ئوت", "ot"],  // en.Wiktionary Uyghur ئوت "grass" /ʔot/ (homograph of fire, written ot as row); en.Wiktionary translation table (English grass); ABVD ot; Robbeets Altaic (lexibank)
+    uk: ["трава", "trɐˈʋa"],  // Wiktionary (Ukrainian entry) IPA; IE-CoR, NorthEuraLex
+    ur: ["گھاس", "ɡʱaːs"],  // Wiktionary گھاس 'grass' + translation table; IE-CoR ghās
+    uz: ["oʻt", "ot"],  // en.Wiktionary Uzbek oʻt "grass" /ot/ (homograph of fire); Robbeets Altaic (lexibank), Savelyev Turkic (lexibank) ọt
+    ve: ["hatsi", "hatsi"],  // en.Wiktionary hatsi "grass"
+    vep: ["hein", "hein"],  // en.Wiktionary Veps hein "grass" (first sense; then hay); NorthEuraLex [h ɛi n]
+    vi: ["cỏ", "kɔ˧˩˧"],  // English Wiktionary "cỏ" n. grass, Hà Nội [kɔ˧˩]; WOLD cỏ; ABVD cỏ; IPA tone in the row's hỏi notation ˧˩˧.
+    vi_c: ["cỏ", "kɔ˧˩˨"],  // English Wiktionary "cỏ" grass, Huế [kɔ˧˨]; row hỏi/ngã notation ˧˩˨.
+    vi_nom: ["𦹵", "kɔ˧˩˧"],  // English Wiktionary "cỏ" headword Nôm (𦹵, 𦹯, 古, 苦) — first listed.
+    vi_s: ["cỏ", "kɔ˨˩˦"],  // English Wiktionary "cỏ" grass, Saigon [kɔ˨˩˦].
+    vo: ["yeb", "jeb"],  // en.Wiktionary Volapük entry yeb "grass" (1940 quote; R:vo:Vödabuk); en.Wiktionary translation table (English grass)
+    wa: ["yebe", "jɛp"],  // en.Wiktionary yebe "grass" (first) /jɛp/; IE-CoR jèbe
+    war: ["banwa", "banˈwa"],  // Wiktionary Waray-Waray banwa 'grass; weed; bush' /banˈwa/ + translation table; ABVD Samar-Leyte banwa
+    wbp: ["marna", "maɳa"],  // lexibank bowernpny (Bowern 2012) gloss Warlpiri marna 'grass'
+    wbt: ["jakapiri", "ɟakapiɻi"],  // lexibank bowernpny (Bowern 2012) gloss Warnman jakapiri 'grass'
+    wmt: ["yuka", "juka"],  // lexibank huntergatherer gloss Walmajarri yuka 'grass'
+    wo: ["ñax", "ɲax"],  // en.Wiktionary ñax "grass"; en.Wiktionary English translation table ñax
+    wrh: ["buugarruu", "ˈbuːɡaruː"],  // lexibank bowernpny (Bowern 2012) gloss Wiradjuri buugarruu 'grass'
+    wuu: ["草", "tsʰɔ˧˥"],  // Wiktionary 草 'grass' Shanghai /t͡sʰɔ³⁴/; MCPDict 上海 草 tsʰɔ 5 (row writes this tone ˧˥, as 好 hɔ˧˥)
+    wuu_jh: ["草", "tsʰɑu˥˧˥"],  // Wiktionary 草 'grass' Jinhua /t͡sʰɑu⁵³⁵/
+    wuu_sz: ["草", "tsʰɐ˥˩"],  // liusinitic Suzhou GRASS 草 tsʰæ⁵²; reading MCPDict 苏州 草 tsʰɐ 3 (yinshang = row ˥˩, 好 hɐ˥˩)
+    wuu_wz: ["草", "tsʰɜ˧˥"],  // liusinitic Wenzhou GRASS 草; reading MCPDict 温州 草 tsʰɜ 阴上 '～木' (35)
+    wym: ["grōs", "ɡroːs"],  // Wiktionary Vilamovian 'gros' 'grass'; Wiktionary 'grass' translations. IPA from spelling as row: woser [ˈvɔsɐ] (o = ɔ)
+    xal: ["ноһан", "noɣan"],  // NorthEuraLex ноһан [n ɔ ħ a n]; IPA in row style (һ→ɣ as һар ɣar)
+    xct: ["རྩྭ", "rtsʷa"],  // Wiktionary རྩྭ 'grass', Old Tibetan /*rt͡sʷa/; sagartst Old Tibetan rtsʷa; suntb Written Tibetan rtswa
+    xh: ["ingca", "iːŋǀa"],  // en.Wiktionary ingca "grass" [íːŋǀǎ̤]
+    xkz: ["tsa", "tsa"],  // Wiktionary Kurtöp ཙ (etym. 2) 'grass', romanization tsa, [t̪͡sɐ́]; refs Hyslop 2016:161, 2017:35
+    xmf: ["ოდიარე", "odiare"],  // en.Wiktionary Mingrelian ოდიარე "grass"; DiACL Megrelian odiare
+    xpr: ["guyāw", "ɡujaːw"],  // IE-CoR (Parthian) guyāw, phonemic ɡujaːw
+    xul: ["narruck", "naruk"],  // lexibank bowernpny (Bowern 2012) gloss Ngunawal narruck 'grass'
+    yai: ["wayš", "wajʃ"],  // IE-CoR (Yaghnobi) wayš
+    yap: ["paan", "paːn"],  // ABVD Yapese paan 'grass'
+    yi: ["גראָז", "ɡrɔz"],  // Wiktionary Yiddish גראָז [ɡʁɔz] (Litvish) 'grass'; Yiddish Swadesh list groz; r as row רעגן [ˈrɛɡn̩]
+    yiz: ["ʂimu", "ʂi˥˥mu˧˧"],  // lexibank lamanisoic, Azhe ʂi55mu33 [grass]; row cells match this list (6/10)
+    ykg: ["ульэгэ", "ulʲeɡe"],  // en.Wiktionary Northern Yukaghir ульэгэ "grass"; NorthEuraLex [u lʲ e g e]
+    yo: ["koríko", "koɾíko"],  // en.Wiktionary koríko "grass" /kō.ɾí.kō/; en.Wiktionary English translation table koríko
+    yrk: ["ӈамдэˮ", "ŋamdeʔ"],  // NorthEuraLex ӈамдэˮ [ŋ ɑ m d æ ʔ]; IDS ŋamdeʔʔ; en.Wiktionary translation table (English grass) ӈамдэ'; IPA in row style (а→a, э→e as in ӈэрпӑсь)
+    yue: ["草", "tsʰou˧˥"],  // liusinitic Guangzhou GRASS 草 tsʰou³⁵; IPA Wiktionary 草 /t͡sʰou̯³⁵/
+    yue_dg: ["草", "tʃʰɐu˧˥"],  // Wiktionary 草 'grass' Dongguan (Guancheng) /t͡sʰɔu³⁵/; reading MCPDict 东莞 (莞城) 草 ʧʰɐu³⁵ (the system the row follows)
+    yue_ts: ["草", "tʰɑu˥˥"],  // Wiktionary 草 'grass' Taicheng /tʰau⁵⁵/; reading MCPDict 台山台城話 草 tʰɑu55 (row spelling ɑu, 好 hɑu)
+    yur: ["ʼerrwerh", "ʔɚːwɚh"],  // English Wiktionary Yurok "'errwerh" (grass), IPA /ʔɚːwɚh/; glottal written ʼ as row
+    za: ["nywj", "ɲɯ˥"],  // English Wiktionary Zhuang "nywj" n. grass, /ɲɯ˥/; grass table nywj.
+    zh: ["草", "tsʰaʊ̯˨˩˦"],  // NorthEuraLex 草, WOLD cao3 'the grass', liusinitic Beijing GRASS 草 tsʰau²¹⁴; IPA Wiktionary 草 /t͡sʰɑʊ̯²¹⁴/ (row aʊ̯ as 好)
+    zh_cd: ["草", "tsʰau˥˧"],  // liusinitic Chengdu GRASS 草 tsʰau⁵³; Wiktionary 草 Chengdu /t͡sʰau⁵³/
+    zh_db: ["草", "tsʰau˨˩˧"],  // liusinitic Harbin GRASS 草 tsʰau²¹³
+    zh_jn: ["草", "tsʰɔ˥˥"],  // liusinitic Jinan GRASS 草; reading MCPDict 济南 草 tsʰɔ 上聲55 (liusinitic tsʰɔ⁴⁵)
+    zh_sc: ["草", "tsʰau˥˧"],  // liusinitic Chengdu GRASS 草 tsʰau⁵³; Wiktionary 草 Chengdu /t͡sʰau⁵³/
+    zh_tw: ["草", "tsʰaʊ̯˨˩˦"],  // NorthEuraLex 草, WOLD cao3 'the grass', liusinitic Beijing GRASS 草 tsʰau²¹⁴; IPA Wiktionary 草 /t͡sʰɑʊ̯²¹⁴/ (row aʊ̯ as 好)
+    zh_xa: ["草", "tsʰau˥˧"],  // liusinitic Xi'an GRASS 草 tsʰɑu⁵³; Wiktionary 草 Xi'an /t͡sʰau⁵³/
+    zu: ["utshani", "utʃani"],  // en.Wiktionary utshani "grass" /útʃâːni/; en.Wiktionary English translation table utshani
+    zza: ["vaş", "vaʃ"],  // Wiktionary (Zazaki entry) vaş [vaʃ] "grass"
+  }
+};

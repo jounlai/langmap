@@ -36,7 +36,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Sky & weather", ja: "空と天気", ko: "하늘과 날씨", zh: "天空与天气", yue: "天空同天氣", vi: "Bầu trời và thời tiết", th: "ท้องฟ้าและอากาศ", id: "Langit & cuaca", hi: "आकाश और मौसम", de: "Himmel & Wetter", fr: "Ciel et météo", it: "Cielo e meteo", es: "Cielo y tiempo", pt: "Céu e tempo", ru: "Небо и погода", uk: "Небо й погода", ar: "السماء والطقس", he: "שמיים ומזג אוויר", sw: "Anga na hali ya hewa"
         },
-        words: ["water", "fire", "sun", "moon", "sky", "star", "milkyway", "shootingstar", "cloud", "rain", "rainbow", "thunder", "snow", "ice", "wind", "smoke", "ash"],
+        words: ["water", "fire", "sun", "moon", "sky", "star", "milkyway", "shootingstar", "cloud", "fog", "rain", "rainbow", "thunder", "snow", "ice", "wind", "smoke", "ash"],
     },
     {
         key: "land",
@@ -50,14 +50,14 @@ const WORD_CATEGORIES = [
         label: {
             en: "Animals & plants", ja: "動物と植物", ko: "동물과 식물", zh: "动物与植物", yue: "動物同植物", vi: "Động vật và thực vật", th: "สัตว์และพืช", id: "Hewan & tumbuhan", hi: "जानवर और पौधे", de: "Tiere & Pflanzen", fr: "Animaux et plantes", it: "Animali e piante", es: "Animales y plantas", pt: "Animais e plantas", ru: "Животные и растения", uk: "Тварини і рослини", ar: "الحيوانات والنباتات", he: "בעלי חיים וצמחים", sw: "Wanyama na mimea"
         },
-        words: ["tree", "leaf", "seed", "root", "bark", "grass", "flower", "sunflower", "dog", "woof", "cat", "horse", "bear", "lion", "camel", "elephant", "monkey", "bat", "whale", "horn", "tail", "bird", "feather", "wing", "egg", "cockcrow", "cuckoo", "turkey", "snake", "dragon", "worm", "spider", "butterfly", "dragonfly", "ladybird", "cockroach", "louse", "fish", "octopus", "jellyfish"],
+        words: ["tree", "leaf", "seed", "root", "bark", "fruit", "grass", "flower", "sunflower", "dog", "woof", "cat", "horse", "bear", "lion", "camel", "elephant", "monkey", "bat", "whale", "horn", "tail", "bird", "feather", "wing", "egg", "cockcrow", "cuckoo", "turkey", "snake", "dragon", "worm", "spider", "butterfly", "dragonfly", "ladybird", "cockroach", "louse", "fish", "octopus", "jellyfish"],
     },
     {
         key: "body",
         label: {
             en: "Body", ja: "からだ", ko: "몸", zh: "身体", yue: "身體", vi: "Cơ thể", th: "ร่างกาย", id: "Tubuh", hi: "शरीर", de: "Körper", fr: "Corps", it: "Corpo", es: "Cuerpo", pt: "Corpo", ru: "Тело", uk: "Тіло", ar: "الجسم", he: "גוף", sw: "Mwili"
         },
-        words: ["head", "hair", "eye", "ear", "nose", "mouth", "tooth", "wisdomtooth", "tongue", "neck", "adamsapple", "breast", "belly", "heart", "liver", "hand", "thumb", "littlefinger", "nail", "right", "left", "foot", "knee", "skin", "bone", "blood"],
+        words: ["head", "hair", "eye", "ear", "nose", "mouth", "tooth", "wisdomtooth", "tongue", "neck", "adamsapple", "breast", "back", "belly", "heart", "liver", "hand", "thumb", "littlefinger", "nail", "right", "left", "foot", "knee", "skin", "bone", "blood"],
     },
     {
         key: "feeling",
@@ -78,14 +78,14 @@ const WORD_CATEGORIES = [
         label: {
             en: "Actions", ja: "動作", ko: "동작", zh: "动作", yue: "動作", vi: "Hành động", th: "การกระทำ", id: "Tindakan", hi: "क्रियाएँ", de: "Handlungen", fr: "Actions", it: "Azioni", es: "Acciones", pt: "Ações", ru: "Действия", uk: "Дії", ar: "الأفعال", he: "פעולות", sw: "Vitendo"
         },
-        words: ["eat", "drink", "sleep", "see", "hear", "say", "know", "laugh", "sing", "come", "walk", "sit", "stand", "lie", "swim", "wash", "fly", "give", "bite", "burn", "kill", "die"],
+        words: ["eat", "drink", "sleep", "see", "hear", "say", "know", "laugh", "sing", "come", "walk", "sit", "stand", "lie", "swim", "wash", "dig", "spit", "fly", "give", "bite", "burn", "kill", "die"],
     },
     {
         key: "qualities",
         label: {
             en: "Qualities", ja: "性質", ko: "성질", zh: "性状", yue: "性質", vi: "Tính chất", th: "คุณลักษณะ", id: "Sifat", hi: "गुण", de: "Eigenschaften", fr: "Qualités", it: "Qualità", es: "Cualidades", pt: "Qualidades", ru: "Свойства", uk: "Властивості", ar: "الصفات", he: "תכונות", sw: "Sifa"
         },
-        words: ["big", "small", "long", "round", "good", "new", "hot", "cold", "dry", "full"],
+        words: ["big", "small", "heavy", "long", "round", "good", "new", "hot", "cold", "dry", "full"],
     },
     {
         key: "colour",

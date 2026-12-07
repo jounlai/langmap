@@ -1,0 +1,907 @@
+/**
+ * fruit — new basic word (2026-12-07). Cells drafted by family, each source reopened by a check.
+ * Routes by etymon to follow in a separate pass; until then every cell is `plain`.
+ */
+WORDS.fruit = {
+  partial: true,
+  emoji: "🍎",
+  label: {
+    en: "Fruit",
+    ja: "果物",
+    ko: "과일",
+    zh: "水果",
+    yue: "生果",
+    vi: "Trái cây",
+    th: "ผลไม้",
+    id: "Buah",
+    hi: "फल",
+    de: "Frucht",
+    fr: "Fruit",
+    it: "Frutto",
+    es: "Fruta",
+    es_eu: "Fruta",
+    es_mx: "Fruta",
+    pt: "Fruta",
+    pt_eu: "Fruta",
+    pt_br: "Fruta",
+    ru: "Плод",
+    uk: "Плід",
+    ar: "فاكهة",
+    he: "פרי",
+    sw: "Tunda",
+  },
+  definition: {
+    en: "Fruit — the part of a plant that holds the seeds and is often eaten (a tree's fruit). The general word; not one kind of fruit, and not \"seed\" or \"berry\" where those are different words.",
+    ja: "果物・実 — 種を包み、よく食べられる植物の部分（木の実）。総称で、特定の果物の名前ではなく、「種」「ベリー」が別の語ならそれでもない。",
+    ko: "과일·열매 — 씨를 품고 흔히 먹는 식물의 부분(나무의 열매). 총칭이며, 특정 과일 이름이 아니고, '씨'나 '베리'가 다른 말이면 그것도 아니다.",
+    zh: "水果、果实——植物包着种子、常被食用的部分（树上的果子）。总称；不是某一种水果，若“种子”“浆果”另有其词，也不是它们。",
+    yue: "生果、果實——植物包住種子、成日俾人食嘅部分（樹上面嘅果）。總稱；唔係某一種生果，如果「種子」「漿果」另有詞，亦唔係佢哋。",
+    vi: "Trái cây, quả — phần của cây chứa hạt và thường được ăn (quả trên cây). Từ chung; không phải tên một loại quả, cũng không phải \"hạt\" hay \"quả mọng\" nếu đó là từ khác.",
+    th: "ผลไม้ ผล — ส่วนของพืชที่มีเมล็ดอยู่ข้างในและมักนำมากิน (ผลของต้นไม้) เป็นคำรวม ไม่ใช่ชื่อผลไม้ชนิดใดชนิดหนึ่ง และไม่ใช่ \"เมล็ด\" หรือ \"เบอร์รี\" หากเป็นคนละคำ",
+    id: "Buah — bagian tumbuhan yang berisi biji dan sering dimakan (buah pohon). Kata umum; bukan nama satu jenis buah, dan bukan \"biji\" atau \"beri\" bila itu kata lain.",
+    hi: "फल — पौधे का वह भाग जिसमें बीज होते हैं और जो अक्सर खाया जाता है (पेड़ का फल)। सामान्य शब्द; किसी एक फल का नाम नहीं, और \"बीज\" या \"बेरी\" अगर अलग शब्द हैं तो वे नहीं।",
+    de: "Frucht, Obst — der Teil einer Pflanze, der die Samen trägt und oft gegessen wird (die Frucht eines Baumes). Das allgemeine Wort; keine einzelne Obstsorte und nicht „Samen“ oder „Beere“, wo das eigene Wörter sind.",
+    fr: "Fruit — la partie d'une plante qui contient les graines et qu'on mange souvent (le fruit d'un arbre). Le mot général ; pas une sorte de fruit, ni « graine » ou « baie » là où ce sont d'autres mots.",
+    it: "Frutto, frutta — la parte di una pianta che contiene i semi e che spesso si mangia (il frutto di un albero). La parola generale; non un singolo tipo di frutto, né «seme» o «bacca» dove sono altre parole.",
+    es: "Fruta, fruto — la parte de una planta que guarda las semillas y que a menudo se come (el fruto de un árbol). La palabra general; no un tipo de fruta, ni «semilla» o «baya» donde son otras palabras.",
+    es_eu: "Fruta, fruto — la parte de una planta que guarda las semillas y que a menudo se come (el fruto de un árbol). La palabra general; no un tipo de fruta, ni «semilla» o «baya» donde son otras palabras.",
+    es_mx: "Fruta, fruto — la parte de una planta que guarda las semillas y que a menudo se come (el fruto de un árbol). La palabra general; no un tipo de fruta, ni «semilla» o «baya» donde son otras palabras.",
+    pt: "Fruta, fruto — a parte de uma planta que guarda as sementes e que muitas vezes se come (o fruto de uma árvore). A palavra geral; não um tipo de fruta, nem «semente» ou «baga» onde são outras palavras.",
+    pt_eu: "Fruta, fruto — a parte de uma planta que guarda as sementes e que muitas vezes se come (o fruto de uma árvore). A palavra geral; não um tipo de fruta, nem «semente» ou «baga» onde são outras palavras.",
+    pt_br: "Fruta, fruto — a parte de uma planta que guarda as sementes e que muitas vezes se come (o fruto de uma árvore). A palavra geral; não um tipo de fruta, nem «semente» ou «baga» onde são outras palavras.",
+    ru: "Плод, фрукт — часть растения, в которой семена и которую часто едят (плод дерева). Общее слово; не название одного фрукта и не «семя» или «ягода», если это другие слова.",
+    uk: "Плід, фрукт — частина рослини, у якій насіння і яку часто їдять (плід дерева). Загальне слово; не назва одного фрукта і не «насінина» чи «ягода», якщо це інші слова.",
+    ar: "فاكهة، ثمرة — جزء النبات الذي يحمل البذور ويُؤكل غالبًا (ثمرة الشجرة). الكلمة العامة؛ ليست اسم نوع واحد من الفاكهة، ولا «بذرة» أو «توتة» إن كانتا كلمتين أخريين.",
+    he: "פרי — חלק הצמח שמכיל את הזרעים ולרוב נאכל (פרי העץ). המילה הכללית; לא שם של פרי מסוים, ולא «זרע» או «גרגר» אם אלה מילים אחרות.",
+    sw: "Tunda — sehemu ya mmea yenye mbegu ambayo mara nyingi huliwa (tunda la mti). Neno la jumla; si jina la aina moja ya tunda, wala si «mbegu» ikiwa ni neno jingine.",
+  },
+  family: {
+    ace: "plain",
+    acn: "plain",
+    acw: "plain",
+    af: "plain",
+    agt: "plain",
+    agx: "plain",
+    aii: "plain",
+    ak: "plain",
+    aln: "plain",
+    am: "plain",
+    an: "plain",
+    ang: "plain",
+    aqc: "plain",
+    ar: "plain",
+    ar_jo: "plain",
+    ar_lb: "plain",
+    ar_ps: "plain",
+    ar_qur: "plain",
+    ar_sy: "plain",
+    ar_tn: "plain",
+    as: "plain",
+    ast: "plain",
+    av: "plain",
+    az: "plain",
+    ba: "plain",
+    bca: "plain",
+    bdk: "plain",
+    bdq: "plain",
+    be: "plain",
+    bg: "plain",
+    bjn: "plain",
+    blr: "plain",
+    blt: "plain",
+    bn: "plain",
+    bo: "plain",
+    bs: "plain",
+    btx: "plain",
+    bxd: "plain",
+    bzg: "plain",
+    ca: "plain",
+    ca_va: "plain",
+    cab: "plain",
+    cag: "plain",
+    cbk: "plain",
+    ce: "plain",
+    ceb: "plain",
+    cgg: "plain",
+    cjy: "plain",
+    ckb: "plain",
+    clk: "plain",
+    cng: "plain",
+    co: "plain",
+    cop: "plain",
+    crs: "plain",
+    crt: "plain",
+    cs: "plain",
+    csb: "plain",
+    cy: "plain",
+    da: "plain",
+    dar: "plain",
+    de: "plain",
+    de_at: "plain",
+    de_ch: "plain",
+    de_lu: "plain",
+    djr: "plain",
+    dta: "plain",
+    ee: "plain",
+    el: "plain",
+    el_grc: "plain",
+    el_koi: "plain",
+    en: "plain",
+    en_aave: "plain",
+    en_app: "plain",
+    en_au: "plain",
+    en_brum: "plain",
+    en_ca: "plain",
+    en_ck: "plain",
+    en_est: "plain",
+    en_geordie: "plain",
+    en_ie: "plain",
+    en_in: "plain",
+    en_jam: "plain",
+    en_ke: "plain",
+    en_manc: "plain",
+    en_my: "plain",
+    en_ng: "plain",
+    en_ng2: "plain",
+    en_nz: "plain",
+    en_ph: "plain",
+    en_sco: "plain",
+    en_scouse: "plain",
+    en_sg: "plain",
+    en_south: "plain",
+    en_us: "plain",
+    en_wc: "plain",
+    en_wls: "plain",
+    en_yk: "plain",
+    en_za: "plain",
+    enm: "plain",
+    eo: "plain",
+    ers: "plain",
+    es: "plain",
+    es_an: "plain",
+    es_ar: "plain",
+    es_bo: "plain",
+    es_cl: "plain",
+    es_co: "plain",
+    es_cr: "plain",
+    es_cu: "plain",
+    es_do: "plain",
+    es_ec: "plain",
+    es_gt: "plain",
+    es_hn: "plain",
+    es_mx: "plain",
+    es_ni: "plain",
+    es_pa: "plain",
+    es_pe: "plain",
+    es_pr: "plain",
+    es_py: "plain",
+    es_sv: "plain",
+    es_uy: "plain",
+    es_ve: "plain",
+    et: "plain",
+    eu: "plain",
+    fa: "plain",
+    fa_clas: "plain",
+    ff: "plain",
+    fi: "plain",
+    fj: "plain",
+    fo: "plain",
+    fr: "plain",
+    fr_af: "plain",
+    fr_be: "plain",
+    fr_ch: "plain",
+    fr_ci: "plain",
+    fr_cm: "plain",
+    fr_ht: "plain",
+    fr_lu: "plain",
+    fr_qc: "plain",
+    fr_sn: "plain",
+    fro: "plain",
+    fud: "plain",
+    fur: "plain",
+    fy: "plain",
+    ga: "plain",
+    gan: "plain",
+    gd: "plain",
+    gez: "plain",
+    gl: "plain",
+    gld: "plain",
+    gmy: "plain",
+    gn: "plain",
+    goh: "plain",
+    got: "plain",
+    gqu: "plain",
+    grt: "plain",
+    gsw: "plain",
+    gu: "plain",
+    gun: "plain",
+    guu: "plain",
+    guz: "plain",
+    gv: "plain",
+    h_vedic: "plain",
+    haw: "plain",
+    hay: "plain",
+    haz: "plain",
+    he: "plain",
+    hi: "plain",
+    hmn: "plain",
+    hot: "plain",
+    hr: "plain",
+    hsn: "plain",
+    ht: "plain",
+    hu: "plain",
+    huz: "plain",
+    hy: "plain",
+    hyw: "plain",
+    ia: "plain",
+    iba: "plain",
+    ibg: "plain",
+    id: "plain",
+    ig: "plain",
+    ilo: "plain",
+    inh: "plain",
+    io: "plain",
+    is: "plain",
+    it: "plain",
+    ium: "plain",
+    izh: "plain",
+    ja: "plain",
+    ja_heian: "plain",
+    ja_kyo: "plain",
+    jam: "plain",
+    jbo: "plain",
+    jiu: "plain",
+    jra: "plain",
+    jv: "plain",
+    jya: "plain",
+    ka: "plain",
+    kac: "plain",
+    kde: "plain",
+    kea: "plain",
+    kek: "plain",
+    kgp: "plain",
+    khb: "plain",
+    khg: "plain",
+    ki: "plain",
+    kjg: "plain",
+    kk: "plain",
+    km: "plain",
+    kmc: "plain",
+    kn: "plain",
+    ko: "plain",
+    ko_bus: "plain",
+    ko_jl: "plain",
+    ko_mid: "plain",
+    kpf: "plain",
+    kpj: "plain",
+    kr: "plain",
+    krj: "plain",
+    ksb: "plain",
+    kum: "plain",
+    ky: "plain",
+    la: "plain",
+    lep: "plain",
+    lez: "plain",
+    lg: "plain",
+    lic: "plain",
+    lo: "plain",
+    lt: "plain",
+    lv: "plain",
+    mad: "plain",
+    max: "plain",
+    mbc: "plain",
+    mch: "plain",
+    mdr: "plain",
+    mfe: "plain",
+    mg: "plain",
+    mhy: "plain",
+    mi: "plain",
+    mic: "plain",
+    mk: "plain",
+    mkz: "plain",
+    ml: "plain",
+    mlm: "plain",
+    mmd: "plain",
+    mn: "plain",
+    mn_cn: "plain",
+    mnc: "plain",
+    mni: "plain",
+    mnp: "plain",
+    mnw: "plain",
+    moc: "plain",
+    moh: "plain",
+    mqy: "plain",
+    mr: "plain",
+    mra: "plain",
+    mrq: "plain",
+    mrw: "plain",
+    ms: "plain",
+    mt: "plain",
+    mtq: "plain",
+    myx: "plain",
+    mzh: "plain",
+    nan_ph: "plain",
+    nan_qz: "plain",
+    nan_zz: "plain",
+    nci: "plain",
+    nd: "plain",
+    nds: "plain",
+    ne: "plain",
+    new: "plain",
+    nia: "plain",
+    nij: "plain",
+    niu: "plain",
+    njo: "plain",
+    nl: "plain",
+    nl_be: "plain",
+    nmf: "plain",
+    nn: "plain",
+    no: "plain",
+    nog: "plain",
+    nuf: "plain",
+    nv: "plain",
+    ny: "plain",
+    nyo: "plain",
+    och: "plain",
+    ojp: "plain",
+    om: "plain",
+    or: "plain",
+    os: "plain",
+    osx: "plain",
+    p_hmx: "plain",
+    p_sit: "plain",
+    pa: "plain",
+    pam: "plain",
+    pap: "plain",
+    paus: "plain",
+    pi_edu: "plain",
+    pkp: "plain",
+    pl: "plain",
+    plg: "plain",
+    pll: "plain",
+    pmi: "plain",
+    pnb: "plain",
+    pon: "plain",
+    pqm: "plain",
+    prs: "plain",
+    psem: "plain",
+    pt: "plain",
+    pt_ao: "plain",
+    pt_br: "plain",
+    pt_cv: "plain",
+    pt_mo: "plain",
+    pt_mz: "plain",
+    ptai: "plain",
+    pyu: "plain",
+    quy: "plain",
+    qxs: "plain",
+    rad: "plain",
+    rbb: "plain",
+    rim: "plain",
+    rm: "plain",
+    rn: "plain",
+    ro: "plain",
+    rsk: "plain",
+    ru: "plain",
+    rut: "plain",
+    rwk: "plain",
+    sa: "plain",
+    sa_edu: "plain",
+    sas: "plain",
+    sat: "plain",
+    sbp: "plain",
+    scn: "plain",
+    sco: "plain",
+    sd: "plain",
+    sda: "plain",
+    sga: "plain",
+    shn: "plain",
+    shx: "plain",
+    si: "plain",
+    sk: "plain",
+    sl: "plain",
+    sm: "plain",
+    sq: "plain",
+    sr: "plain",
+    srm: "plain",
+    srn: "plain",
+    ssw: "plain",
+    su: "plain",
+    sux: "plain",
+    sv: "plain",
+    sw: "plain",
+    swi: "plain",
+    sxn: "plain",
+    syc: "plain",
+    ta: "plain",
+    tab: "plain",
+    tar: "plain",
+    te: "plain",
+    tet: "plain",
+    tg: "plain",
+    th: "plain",
+    tkl: "plain",
+    tkr: "plain",
+    tl: "plain",
+    tlh: "plain",
+    tob: "plain",
+    toi: "plain",
+    tok: "plain",
+    tpi: "plain",
+    tpn: "plain",
+    tpy: "plain",
+    tr: "plain",
+    trv: "plain",
+    tsg: "plain",
+    tt: "plain",
+    ttj: "plain",
+    tvl: "plain",
+    twm: "plain",
+    tyz: "plain",
+    udi: "plain",
+    udm: "plain",
+    ug: "plain",
+    uga: "plain",
+    uk: "plain",
+    ur: "plain",
+    uz: "plain",
+    vi: "plain",
+    vi_nom: "plain",
+    vi_s: "plain",
+    vo: "plain",
+    wa: "plain",
+    wbt: "plain",
+    wls: "plain",
+    wo: "plain",
+    xct: "plain",
+    xct_litpr: "plain",
+    xh: "plain",
+    xkz: "plain",
+    xog: "plain",
+    xpr: "plain",
+    xul: "plain",
+    yao: "plain",
+    yi: "plain",
+    yo: "plain",
+    yue_dg: "plain",
+    yue_ts: "plain",
+    za: "plain",
+    zh: "plain",
+    zh_cd: "plain",
+    zh_hf: "plain",
+    zh_jn: "plain",
+    zh_km: "plain",
+    zh_sc: "plain",
+    zh_tang: "plain",
+    zh_tw: "plain",
+    zh_wenyan_edu: "plain",
+    zh_xa: "plain",
+    zu: "plain",
+  },
+  routes: {
+    plain: {"color":"#94a3b8","emoji":"🔤","en":"a word of its own","ja":"固有の語","ko":"고유어","zh":"自有的词","yue":"自有嘅詞","vi":"từ riêng","th":"คำเฉพาะของภาษา","id":"kata tersendiri","hi":"अपना अलग शब्द","de":"ein eigenes Wort","fr":"un mot propre","it":"una parola propria","es":"una palabra propia","pt":"uma palavra própria","ru":"собственное слово","uk":"власне слово","ar":"كلمة خاصة","he":"מילה משלה","sw":"neno lake lenyewe"},
+  },
+  data: {
+    ace: ["boh", "bɔh"],  // Wiktionary boh (Acehnese, 1st gloss fruit), IPA /bɔh/; ABVD boh; DiACL bɔh
+    acn: ["ʂə31", "ʂə˧˩"],  // lexibank suntb Achang (Longchuan) ʂə³¹ fruit; sagartst Burmish_Achang ʂə³¹ (row matches this list)
+    acw: ["فاكهة", "faːkha"],  // en.wiktionary Hijazi Arabic فاكهة fākha /faːk.ha/ "fruit"
+    af: ["vrug", "frœχ"],  // Wiktionary Afrikaans 'vrug' /frœχ/ 'a fruit'; Afrikaans Swadesh list; first in Wiktionary 'fruit' translations
+    agt: ["mʌyan", "mʌjan"],  // ABVD mʌyan (Agta, fruit)
+    agx: ["йемиш", "jemiʃ"],  // IDS Aghul йемиш "fruit" (also Koshan)
+    aii: ["ܦܐܪܐ", "peːra"],  // en.wiktionary Assyrian Neo-Aramaic ܦܐܪܐ [peːʔraː ~ peːra] first gloss "fruit"
+    ak: ["aduaba", "aduaba"],  // Wiktionary Akan 'aduaba' 'fruit' (only sense; aba appears only in the English translation table)
+    aln: ["pemë", "pɛːm"],  // Wiktionary entry Albanian pemë "fruit tree; fruit" /pɛːm/; IE-CoR Gheg pemë
+    am: ["ፍራፍሬ", "fɨrafre"],  // en.wiktionary Amharic ፍራፍሬ frafre "fruit" (translation table romanization fərafre)
+    an: ["fruita", "ˈfɾujta"],  // en.Wiktionary Aragonese entry "fruita" + IPA from spelling
+    ang: ["ofett", "ˈovet"],  // Wiktionary entry Old English ofett "fruit" [ˈo.vet]; IE-CoR ofet; IDS ofet (first)
+    aqc: ["ахыран", "aχəran"],  // WOLD Archi aχəran "the fruit"; IDS Archi (variety 2) ахыран
+    ar: ["فاكهة", "faːkiha"],  // en.wiktionary Arabic فَاكِهَة /faː.ki.ha/ first gloss "fruit" (everyday word; ثَمَرَة is the singulative "a fruit"); translation table fruit (food)
+    ar_jo: ["فاكهة", "ˈfæːkhɛ"],  // en.wiktionary South Levantine Arabic entry فاكهة fākha [ˈfæːkhɛ] "fruit"
+    ar_lb: ["فواكي", "fwaːke"],  // en.wiktionary North Levantine Arabic فواكي fwāke /fwaːke/ "fruit, fruits"
+    ar_ps: ["فاكهة", "ˈfæːkhɛ"],  // en.wiktionary South Levantine Arabic entry فاكهة fākha [ˈfæːkhɛ] "fruit"
+    ar_qur: ["ثمرة", "θamara"],  // Quranic Arabic Corpus root ث م ر: noun thamarat ثَمَرَة (1x), thamar 5x, thamarāt 16x "fruit"; en.wiktionary Arabic ثَمَرَة /θa.ma.ra/ "a fruit"
+    ar_sy: ["فواكي", "fwaːke"],  // en.wiktionary North Levantine Arabic فواكي fwāke /fwaːke/ "fruit, fruits"
+    ar_tn: ["غلة", "ʁællə"],  // en.wiktionary Tunisian Arabic غلة ḡallə [ˈʁæl.lə] first gloss "fruit" (فاكهة there is first "dried fruits")
+    as: ["ফল", "pʰɔl"],  // Wiktionary entry Assamese ফল "fruit"; IE-CoR phôl
+    ast: ["frutu", "ˈfɾutu"],  // en.Wiktionary Asturian entry "frutu" + "fruit (the seed-bearing part of a plant)"; fruta = sweet edible fruit; IPA from spelling
+    av: ["пихъ", "piqχ"],  // en.wiktionary Avar пихъ piqx "fruit"; IDS Avar пихъ
+    az: ["meyvə", "mejˈvæ"],  // Wiktionary meyvə (Azerbaijani noun "fruit"), IPA [mɛjvæ]; row style
+    ba: ["емеш", "jɪˈmɪʃ"],  // Wiktionary емеш (Bashkir noun, 1st gloss "fruit"), IPA [jɪ̞ˈmɪ̞ʃ]; savelyev yemeš
+    bca: ["ɕuilitɑsɛ", "ɕui˥˥li˥˥tɑ˨˩sɛ˦˦"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Bai (Jianchuan) ɕui⁵⁵li⁵⁵tɑ²¹sɛ⁴⁴ fruit; row tones match this list
+    bdk: ["мейве", "mejve"],  // IDS Budukh мейве "fruit"
+    bdq: ["plei", "plɛːj"],  // English Wiktionary Bahnar "plei" n. fruit, /plɛːj/; fruit table plei; Sidwell Bahnaric (lexibank/sidwellbahnaric) Bahnar Pleiku/Kontum/Golar plɛːj.
+    be: ["садавіна", "sadavʲiˈna"],  // Wiktionary entry садавіна "fruits (collective)"; IE-CoR sadavìna; плод also glossed fruit; IE-CoR everyday word chosen
+    bg: ["плод", "pɫɔt"],  // Wiktionary entry плод "fruit (part of plant)"; IDS plód; IE-CoR plodove
+    bjn: ["buah", "buah"],  // ABVD buah (Banjarese Malay)
+    blr: ["ku31 pi33", "ku˧˩ pi˧˧"],  // IDS Bulang ku.31 pi.33 (fruit).
+    blt: ["ꪢꪱꪀ", "maːʔ˦˥"],  // English Wiktionary Tai Dam "ꪢꪱꪀ" (mák) n. fruit, [maːʔ˦˥]; ABVD Tai Dam 1/2 maʔ⁵.
+    bn: ["ফল", "pʰɔl"],  // Wiktionary ফল (Bengali noun, 1st gloss 'fruit', IPA /pʰɔl/); IE-CoR phal
+    bo: ["ཤིང་ཏོག", "ɕiŋ˥to˥˨"],  // en.wiktionary entry ཤིང་ཏོག (fruit); Lhasa IPA /ɕiŋ˥˥.to˥˨/ (˥˥ written ˥ as in the row); lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) Lhasa ɕiŋ⁵⁵toʔ⁵³, lexibank sagartst (Sagar
+    bs: ["voće", "ˈʋotɕe"],  // Wiktionary entry Serbo-Croatian voće "fruit" /ʋǒt͡ɕe/
+    btx: ["buah", "buah"],  // ABVD buah (Karo Batak)
+    bxd: ["ʃɿ35", "ʃɿ˧˥"],  // lexibank sagartst (Sagart et al. 2019 Sino-Tibetan database), Burmish_Bola ʃɿ³⁵ (the fruit) (row source list)
+    bzg: ["boa", "boa"],  // ABVD boa (Favorlang/Babuza); DiACL boa
+    ca: ["fruita", "ˈfɾujtə"],  // en.Wiktionary Catalan entry "fruita" + IDS/IE-CoR fruita; IPA Central
+    ca_va: ["fruita", "ˈfɾujta"],  // en.Wiktionary Catalan entry "fruita" + IPA Valencia
+    cab: ["hin", "hĩ"],  // Wiktionary Garifuna hin "fruit", /(h)ĩ/
+    cag: ["aʔ", "aʔ"],  // IDS Nivaclé -aʔ "fruit"
+    cbk: ["fruta", "ˈfɾuta"],  // en.Wiktionary Chavacano entry "fruta" + IPA from spelling
+    ce: ["стом", "stom"],  // en.wiktionary Chechen стом "fruit"; IDS стом
+    ceb: ["bunga", "ˈbuŋa"],  // Wiktionary bunga (Cebuano, 1st gloss fruit), IPA /ˈbuŋa/; ABVD búnga, DiACL bu:nga
+    cgg: ["ekijuma", "ekidʒuma"],  // lexibank tls (Tanzania Language Survey) Rukiga ekijuma "fruit"
+    cjy: ["水果", "suei˥˧ kuɤ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Taiyuan 水果); lexibank liusinitic Taiyuan 水果 suei53 kuo53; en.wiktionary 水果 zh-pron (Taiyuan /suei⁵³⁻¹¹ kuɤ⁵³/, citation tones)
+    ckb: ["میوە", "miːwa"],  // Wiktionary entry Central Kurdish میوە "fruit" /miːwæ/; IE-CoR Jafi miwa
+    clk: ["ɹuŋ55ɕi55", "ɹuŋ˥˥ɕi˥˥"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Idu ɹuŋ⁵⁵ɕi⁵⁵ fruit; sagartst Deng_Yidu same
+    cng: ["səʴ mi", "səʴ mi"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Qiang (Mawo) səʴ mi fruit (row matches this list; toneless)
+    co: ["fruttu", "ˈfruttu"],  // en.Wiktionary Corsican entry "fruttu" + IPA from regular spelling
+    cop: ["ⲟⲩⲧⲁϩ", "utah"],  // en.wiktionary Coptic ⲟⲩⲧⲁϩ outah /uˈtah/ "fruit, crop, produce" (Sahidic/Bohairic per translation table)
+    crs: ["fri", "fri"],  // WOLD Seychelles Creole fri [fɣi] (the fruit); r as row bwar
+    crt: ["laʔ", "laʔ"],  // IDS Chorote laʔ (m.) "fruit"
+    cs: ["ovoce", "ˈovotsɛ"],  // Wiktionary entry ovoce "fruit"; IE-CoR; IDS
+    csb: ["brzôd", "bʒɞt"],  // Wiktionary entry brzôd "fruit"; IE-CoR
+    cy: ["ffrwyth", "fruɨθ"],  // en.Wiktionary Welsh entry "ffrwyth" + IDS/IE-CoR ffrwyth [fruɨθ]
+    da: ["frugt", "fʁ̥ɔ̝ɡ̊d̥"],  // Wiktionary Danish 'frugt' /froɡt/ [ˈfʁ̥ɔ̝ɡ̊d̥] 'fruit (seed-bearing part of a plant)' (first sense); Danish Swadesh list; IDS frugt; IE-CoR frugt
+    dar: ["цӏедеш", "tsʼedeʃ"],  // IDS Dargwa цІедеш "fruit"
+    de: ["Frucht", "fʁʊxt"],  // Wiktionary German 'Frucht' /frʊxt/ [fʁʊxt] 'fruit (seed-bearing part of a plant)' (first sense); German Swadesh list 'Frucht, Obst' (Frucht first); IE-CoR Frucht. Obst (IDS) is glossed 'fruit (food)',
+    de_at: ["Frucht", "frʊxt"],  // Wiktionary German 'Frucht' /frʊxt/ [fʁʊxt] 'fruit (seed-bearing part of a plant)' (first sense); German Swadesh list 'Frucht, Obst' (Frucht first); IE-CoR Frucht. Obst (IDS) is glossed 'fruit (food)',
+    de_ch: ["Frucht", "frʊxt"],  // Wiktionary German 'Frucht' /frʊxt/ [fʁʊxt] 'fruit (seed-bearing part of a plant)' (first sense); German Swadesh list 'Frucht, Obst' (Frucht first); IE-CoR Frucht. Obst (IDS) is glossed 'fruit (food)',
+    de_lu: ["Frucht", "fʁʊxt"],  // Wiktionary German 'Frucht' /frʊxt/ [fʁʊxt] 'fruit (seed-bearing part of a plant)' (first sense); German Swadesh list 'Frucht, Obst' (Frucht first); IE-CoR Frucht. Obst (IDS) is glossed 'fruit (food)',
+    djr: ["gäku", "ɡaːku"],  // lexibank bowernpny (Bowern Pama-Nyungan database) Djambarrpuyngu gäku 'fruit'; lexibank huntergatherer gäku. Yolŋu ä = long a
+    dta: ["tubig", "tubiɡ"],  // robbeetsaltaic tubig (Dagur, "fruit (n.)")
+    ee: ["kutsetse", "kutsetse"],  // Wiktionary entry kutsetse (Ewe; fruit), IPA /kú.t͡sé.t͡sé/; en.wiktionary fruit translations kutsetse
+    el: ["φρούτο", "ˈfɾuto"],  // en.Wiktionary Greek entry "φρούτο" + IDS 'fruto/IE-CoR froýto; IPA from regular spelling
+    el_grc: ["καρπός", "karpós"],  // en.Wiktionary Ancient Greek entry "καρπός" + first gloss "fruit; grain"; 5th c. BCE Attic IPA
+    el_koi: ["καρπός", "karˈpos"],  // Strong's G2590 (biblehub) NT attestation; en.Wiktionary Ancient Greek entry "καρπός" + 1st c. CE Egyptian IPA line
+    en: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_aave: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_app: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_au: ["fruit", "fɹʉːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹʉːt]
+    en_brum: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_ca: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_ck: ["fruit", "fɹuːʔ"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːʔ]
+    en_est: ["fruit", "fɹuːʔ"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːʔ]
+    en_geordie: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_ie: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_in: ["fruit", "fruːʈ"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ruːʈ]
+    en_jam: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_ke: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_manc: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_my: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_ng: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_ng2: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_nz: ["fruit", "fɹʉːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹʉːt]
+    en_ph: ["fruit", "fɹut"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹut]
+    en_sco: ["fruit", "fɾʉt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; Wiktionary Scotland /fɾʉt/ (used; row root is [ɹuːt])
+    en_scouse: ["fruit", "fɹuːt̪s"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt̪s]
+    en_sg: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_south: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_us: ["fruit", "fɹut"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹut]
+    en_wc: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_wls: ["fruit", "fɾɪʊt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; Wiktionary Wales /fɾɪʊt/ (row blue [blɪʊ])
+    en_yk: ["fruit", "fɹuːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹuːt]
+    en_za: ["fruit", "fɹʉːt"],  // Wiktionary 'fruit' noun 1-2 (seed-bearing / edible part of a plant) /fɹuːt/ (RP), /fɹut/ (GA); IDS/IE-CoR/WOLD English fruit; as row root [ɹʉːt]
+    enm: ["fruyt", "friu̯t"],  // Wiktionary Middle English 'fruyt' /friu̯t/ 'fruit' (first sense); Middle English Swadesh list 'fruyt, ovet' /friu̯t/ (first); IDS fruit (= alt. form of fruyt per Wiktionary)
+    eo: ["frukto", "ˈfrukto"],  // English Wiktionary frukto (Esperanto) noun 'fruit'
+    ers: ["sisɛ", "si˥˥sɛ˥˥"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Ersu si⁵⁵sɛ⁵⁵ fruit
+    es: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"
+    es_an: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_ar: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_bo: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_cl: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_co: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_cr: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_cu: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_do: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_ec: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_gt: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_hn: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_mx: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_ni: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_pa: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_pe: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_pr: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_py: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_sv: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_uy: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    es_ve: ["fruta", "ˈfɾuta"],  // en.Wiktionary Spanish entry "fruta" + IDS/IE-CoR/Sabor fruta; first gloss "fruit (the seed-bearing part of a plant)"; pan-Hispanic standard word, IPA in this row's style
+    et: ["puuvili", "ˈpuːvili"],  // Wiktionary puuvili (Estonian noun "fruit"), IPA /ˈpuː(ˌ)vili/; IDS puuwili
+    eu: ["fruitu / fruta", "fɾuitu / fɾuta"],  // Elhuyar English–Basque fruit 1 n. 'fruitu, fruta'; Basque–English fruitu 1 'fruit'; English Wiktionary fruta (Basque) 'fruit (edible part of a plant)'; IDS früta (Souletin). Two equally standard words
+    fa: ["میوه", "miːˈve"],  // Wiktionary entry Persian میوه "fruit" Iran [miː.vé]; IE-CoR; IDS
+    fa_clas: ["میوه", "meːwa"],  // Wiktionary entry Persian میوه Classical Persian /meː.ˈwa/
+    ff: ["kandal", "kandal"],  // Wiktionary Fula 'kandal' 'fruit' (only sense)
+    fi: ["hedelmä", "ˈhedelmæ"],  // Wiktionary hedelmä (Finnish noun "fruit (part of plant; food)"), IPA /ˈhedelmæ/; IDS hedelmæt
+    fj: ["vua", "βua"],  // ABVD vua-na (Bau), vua ni kau (Suva); DiACL βua-
+    fo: ["frukt", "fɹʊkt"],  // Wiktionary Faroese 'frukt' /ˈfɹʊkt/ 'fruit' (first sense); Faroese Swadesh list 'frukt, ávøkstur' (frukt first); IE-CoR frukt [fɹʊkt]; Wiktionary 'fruit' translations. No stress mark on monosyllables 
+    fr: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit
+    fr_af: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_be: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_ch: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_ci: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_cm: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_ht: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_lu: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_qc: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fr_sn: ["fruit", "fʁɥi"],  // en.Wiktionary French entry "fruit" + IDS/IE-CoR fruit; standard French word
+    fro: ["fruit", "fryi̯t"],  // en.Wiktionary Old French entry "fruit" + IE-CoR fruit; IPA /ˈfɾyi̯t/ with r as row
+    fud: ["fua", "fua"],  // ABVD fua (Futuna, East)
+    fur: ["pome", "ˈpome"],  // en.Wiktionary Friulian entry "pome" + IE-CoR pome [pome]
+    fy: ["frucht", "fryːxt"],  // Wiktionary West Frisian 'frucht' /ˈfryːxt/ 'fruit'; West Frisian Swadesh list 'fruit, frucht'; Wiktionary 'fruit' translations give frucht for the plant sense and fruit for the food sense, so the plan
+    ga: ["toradh", "ˈt̪ˠʌɾˠə"],  // en.Wiktionary Irish entry "toradh" + IDS toradh (first)/IE-CoR toradh; IPA Munster
+    gan: ["水果", "sui˨˩˧ kuo˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Nanchang 水果); lexibank liusinitic Nanchang 水果 sui213 kuo213 (citation tones); lexibank beidasinitic Nanchang 水果; en.wiktionary 水果 zh-pron (Nanchang /sui²¹³
+    gd: ["meas", "mĩs"],  // en.Wiktionary Scottish Gaelic entry "meas" + noun "fruit"; IE-CoR meas
+    gez: ["ፍሬ", "fəre"],  // en.wiktionary Geez ፍሬ fəre first gloss "fruit"
+    gl: ["froito", "ˈfɾojto"],  // en.Wiktionary Galician entry "froito" + first gloss "fruit (of a plant)" (froita = "a piece of fruit")
+    gld: ["амтака", "amtaka"],  // Wiktionary амтака (Nanai noun "fruit, berry"), IPA /amtaka/; robbeets amtaka
+    gmy: ["𐀏𐀡", "karpos"],  // en.Wiktionary Mycenaean Greek entry "𐀏𐀡" + ka-po; IE-CoR ka-po [karpós]
+    gn: ["yva", "ɨˈʋa"],  // English Wiktionary yva (Paraguayan Guarani) noun, first sense 'fruit', IPA [ɨˈʋa]; IDS and tuled list ʔa / ɨva. 'a was not used: its Wiktionary noun's first sense is 'fall'
+    goh: ["obaz", "ˈobas"],  // IE-CoR Old High German obaz [obas̻] fruit; IDS obaz first. z written s as row grōz [ɡroːs]
+    got: ["𐌰𐌺𐍂𐌰𐌽", "ˈakran"],  // Wiktionary Gothic 𐌰𐌺𐍂𐌰𐌽 (akran) /ˈakran/ 'fruit'; Gothic Swadesh list; IE-CoR akran; Wiktionary 'fruit' translations
+    gqu: ["mei31", "mei˧˩"],  // ABVD Gelao (Wanzi) mei31 (fruit); Gelao (Dagouchang) mei31.
+    grt: ["bite", "bite"],  // en.wiktionary entry bite, Garo (fruit); lexibank sagartst (Sagart et al. 2019 Sino-Tibetan database) Garo_Garo bite (the fruit)
+    gsw: ["Frucht", "frʊxt"],  // IE-CoR German: Bernese 'Frucht' [frʊxt] fruit
+    gu: ["ફળ", "pʰəɭ"],  // Wiktionary ફળ (Gujarati noun, 1st gloss 'fruit', IPA /ˈpʰəɭ/)
+    gun: ["ʼa", "ʔa"],  // English Wiktionary 'a (Mbya Guarani) noun 'fruit' (a separate noun 'a means 'hair'); lexibank tuled Mbya ʔa (FRUIT). Apostrophe written ʼ as in the row's yʼu
+    guu: ["himohimo", "himohimo"],  // IDS Yanomámi himo-himo; huntergatherer himo, himohimo
+    guz: ["ritunda", "ɾitunda"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Gusii 'ritunda' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny = ɲ, doubled vowel =
+    gv: ["mess", "mes"],  // en.Wiktionary Manx entry "mess" + IE-CoR mess
+    h_vedic: ["फलम्", "pʰɐ́lɐm"],  // Wiktionary entry Sanskrit फल n. "fruit" (nom. sg. फलम्); IE-CoR Vedic phálam; IDS
+    haw: ["hua", "hua"],  // Wiktionary hua (1st gloss fruit); ABVD, IDS, WOLD, Walworth hua
+    hay: ["ekiraba", "ekiraba"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Haya 'ekiraba' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny = ɲ, doubled vowel = 
+    haz: ["میوه", "meːwa"],  // Wiktionary entry Persian میوه Hazaragi [meː.wá]
+    he: ["פרי", "pəˈʁi"],  // en.wiktionary Hebrew פְּרִי /pəˈri/ first gloss "fruit"; IPA r written ʁ as in the row (לראות liʁʔot)
+    hi: ["फल", "pʰəl"],  // Wiktionary फल (Hindi noun, 1st gloss 'fruit'); IE-CoR phala
+    hmn: ["txiv", "tsi˨˦"],  // English Wiktionary White Hmong "txiv" Etym. 2 n. fruit, /t͡ɕi˧˦/ (tx written ts as the row's kua txob, -v ˨˦ as tshauv); WOLD txiv (the fruit); ABVD tsi 3.
+    hot: ["anuŋ", "anuŋ"],  // ABVD anuŋ (Hote, Misim)
+    hr: ["voće", "ʋǒtɕe"],  // Wiktionary entry воће/voće "fruit" /ʋǒt͡ɕe/; IE-CoR
+    hsn: ["水果", "ɕyei˦˩ ko˦˩"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Changsha 水果); lexibank beidasinitic & lexibank liusinitic Changsha 水果 ɕyei41 ko41; en.wiktionary 水果 zh-pron (Changsha /ɕy̯e̞i̯⁴¹ ko⁴¹/)
+    ht: ["fwi", "fwi"],  // en.Wiktionary Haitian Creole entry "fwi"
+    hu: ["gyümölcs", "ˈɟymøltʃ"],  // Wiktionary gyümölcs (Hungarian noun, 1st gloss "fruit (typically sweet or sour edible part of a plant)"), IPA [ˈɟymølt͡ʃ]; IDS gyümölcz (old spelling)
+    huz: ["пихъ", "piqχ"],  // IDS Hunzib пихъ "fruit"
+    hy: ["միրգ", "miɾkʰ"],  // Wiktionary entry միրգ "fruit"; IE-CoR; IDS (pˀtuɣ, mirg)
+    hyw: ["պտուղ", "bəˈduʁ"],  // Wiktionary entry պտուղ "fruit" Western /bəˈduʁ/; IE-CoR Western; IDS Western
+    ia: ["fructo", "ˈfrukto"],  // English Wiktionary fructo (Interlingua) noun 'fruit', IPA /ˈfɾuk.to/ (row writes r, as in ˈɡrande)
+    iba: ["buah", "buah"],  // Wiktionary buah (Iban, fruit); ABVD buah
+    ibg: ["vunga", "vuŋa"],  // ABVD vunga (Ibanag, fruit)
+    id: ["buah", "ˈbuah"],  // Wiktionary buah (1st gloss fruit), IPA /ˈbuah/; ABVD, DiACL, WOLD buah
+    ig: ["mkpụrụ osisi", "m̩kpʊɾʊ osisi"],  // Wiktionary Igbo 'mkpụrụ osisi' 'fruit' (only sense); no tones given by the source
+    ilo: ["bunga", "ˈbuŋa"],  // Wiktionary bunga (Ilocano, 1st gloss "(botany) fruit"), ilo-IPA búnga; ABVD bunga
+    inh: ["сом", "som"],  // en.wiktionary Ingush сом "fruit"; IDS сом
+    io: ["frukto", "ˈfrukto"],  // English Wiktionary frukto (Ido) noun, first sense 'fruit', IPA /ˈfruk.to/
+    is: ["ávöxtur", "ˈauːvœxstʏr"],  // Wiktionary Icelandic 'ávöxtur' /auvœkstʏr/ 'fruit'; Icelandic Swadesh list /ˈauvœxstʏr/ (used); IE-CoR ávöxtur; first in Wiktionary 'fruit' translations
+    it: ["frutto", "ˈfrutto"],  // en.Wiktionary Italian entry "frutto" + first gloss "fruit" (frutta = "fruit (food)", IDS/IE-CoR frutta)
+    ium: ["biouv", "pjou˦"],  // English Wiktionary Iu Mien "biouv" n. fruit (no IPA); chenhmongmien Mien pjəu⁵³; ABVD Mien (Jiangdi) pjou52. b written p, i before a vowel j, as the row's biaa pjaː; -v ˦ as mbungv.
+    izh: ["ploda", "ˈplodɑ"],  // Wiktionary ploda (Ingrian noun "fruit (any fruiting body)"), IPA /ˈplodɑ/
+    ja: ["実", "mi"],  // en.wiktionary 実 (み) first gloss 'fruit (a product of fertilization in a plant)'; 精選版日本国語大辞典 (kotobank) み① 草木にみのったもの。植物の果実; ABVD Japanese (Tokyo) mi 'fruit'; lexibank robbeetsaltaic Japanese mi 'fruit 
+    ja_heian: ["実", "mi"],  // 精選版日本国語大辞典 (kotobank) み① 植物の果実, citation 源氏物語 (1001‐14) '秋の田のみ'
+    ja_kyo: ["実", "miː"],  // ABVD Japanese (Kyoto) mii 'fruit' (Hattori, IJAL 27); en.wiktionary 実: Kyoto dialectal accent みー míí (ref. ZAJ). Long vowel as the row's 葉 haː
+    jam: ["fruut", "fɹuːt"],  // Wiktionary Jamaican Creole 'fruut' 'fruit'; Jamaican Creole Swadesh list; IDS (Limonese) frut. IPA from Cassidy–LePage spelling as row: sliip [sliːp], red [ɹɛd]
+    jbo: ["grute", "ˈɡrute"],  // Lojban official gismu list (lojban.org/publications/wordlists/gismu.txt): grute 'fruit' — x1 is a fruit of species x2. Penultimate stress as in the row
+    jiu: ["a33sɯ33ke33kɯ44", "a˧˧sɯ˧˧ke˧˧kɯ˦˦"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Jinuo a³³sɯ³³ke³³kɯ⁴⁴ fruit (row matches this list)
+    jra: ["boh", "bɔh"],  // ABVD boh (Jarai, fruit)
+    jv: ["woh", "wɔh"],  // Wiktionary ꦮꦺꦴꦃ (Javanese, fruit; romanization woh); ABVD woh (Yogyakarta, Malang); DiACL wɔh
+    jya: ["ʃəŋ tok", "ʃəŋtok"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) rGyalrong ʃəŋ tok fruit; sagartst rGyalrong_Maerkang ʃəŋ tok
+    ka: ["ხილი", "xili"],  // en.wiktionary Georgian ხილი [χili] "fruit, fruits" (everyday word; ნაყოფი is "fruit (part of a plant)")
+    kac: ["namsi", "nam˧˩si˧˩"],  // lexibank marrisonnaga (Marrison 1967) Jingpho nam◦si (fruit); suntb Jingpho nam³¹si³¹ fruit (sagartst gives the root si³¹)
+    kde: ["litunda", "litunda"],  // lexibank tls (Tanzania Language Survey) Makonde litunda "fruit"
+    kea: ["fruta", "ˈfɾuta"],  // en.Wiktionary Kabuverdianu entry "fruta" + IPA from ALUPEC spelling in row style
+    kek: ["u", "u"],  // WOLD/SAbor Qʼeqchiʼ u "the fruit"
+    kgp: ["ka kanẽ", "ka kanɛ̃"],  // huntergatherer Kaingang ka kanẽ; IDS ka kanɛ̃ "fruit"
+    khb: ["ᦖᦱᧅ", "maːk˧˥"],  // English Wiktionary Lü "ᦖᦱᧅ" n. fruit, nut, /maːk̚˧˥/; fruit table ᦖᦱᧅ; IDS Tai Lü ma:k.9 (first element of its fruit entry).
+    khg: ["ཤིང་ཏོག", "ɕʰin˥˥tʰo˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) Tibetan (Khams:Dege) ɕhin⁵⁵tho⁵³ fruit (row tree ཤིང ɕʰin˥˥ = this list); sagartst Tibetan_Batang xhĩ⁵⁵thoʔ⁵³; spelling from en.wikt
+    ki: ["itunda", "itunda"],  // Wiktionary Kikuyu 'itunda' /ì.tù.ⁿdá/ 'fruit' (only sense); TLS Kikuyu 'itunda'; IPA in row style
+    kjg: ["pleʔ", "pleʔ"],  // Nagaraja et al. (lexibank/nagarajakhasian) Khmu pleʔ (fruit).
+    kk: ["жеміс", "ʒeˈmɪs"],  // Wiktionary жеміс (Kazakh noun, 1st gloss "fruit"); ABVD ʤemɨs; savelyev žemĭs. IPA from spelling, row style (кішкене kɪʃkeˈne)
+    km: ["ផ្លែ", "pʰlae"],  // English Wiktionary Khmer "ផ្លែ" n. fruit (first sense), /pʰlae/; ABVD plae (fruit). The table's ផ្លែឈើ is glossed "fruit (of a tree)".
+    kmc: ["təm33", "təm˧˧"],  // IDS (lexibank/ids) Southern Kam təm.33 (fruit); ABVD Dong, Southern gives təm33 beside tui55.
+    kn: ["ಹಣ್ಣು", "haɳːu"],  // Wiktionary ಹಣ್ಣು (Kannada noun 'ripe fruit or fruit in general')
+    ko: ["열매", "jʌlmɛ"],  // 표준국어대사전 (stdict.korean.go.kr) 열매1 식물이 수정한 후 씨방이 자라서 생기는 것; en.wiktionary 열매 'fruit' [jʌ̹ɭmɛ]; lexibank robbeetsaltaic Korean yelmay 'fruit (n.)'. Chose 열매 (plant fruit) over 과일 (edible fruit, defined 
+    ko_bus: ["열매", "jʌlmɛ"],  // lexibank robbeetsaltaic Southern Gyeongsang yelmay 'fruit (n.)' (= standard 열매, 표준국어대사전 (stdict.korean.go.kr))
+    ko_jl: ["열매", "jəlmɛ"],  // lexibank robbeetsaltaic Northern + Southern Jeolla yelmay 'fruit (n.)' (= standard 열매, 표준국어대사전 (stdict.korean.go.kr))
+    ko_mid: ["여·름", "jəlɨm"],  // en.wiktionary/kaikki Middle Korean 여름〮 (yèlúm) 'fruit' /jə̀lɨ́m/; 우리말샘 여름「003」 ‘열매’의 옛말; lexibank robbeetsaltaic (Late) Middle Korean yelum 'fruit (n.)'. Tone dot written before the syllable as in the
+    kpf: ["bon", "bon"],  // lexibank mcelhanonhuon and transnewguineaorg Komba bon- '(its) fruit'. Without the hyphen as the row's bit
+    kpj: ["bəderatɨ", "bəderatɨ"],  // IDS Karajá bəderatɨ "fruit"
+    kr: ["tada kəskabe", "tada kəskabe"],  // WOLD (Kanuri, Löhr & Wolff; lexibank wold): tádà kə̀skábè 'the fruit' (lit. 'child of tree'); the only fruit form in WOLD Kanuri
+    krj: ["prutas", "pɾutas"],  // ABVD prutas (Kinaray-a, fruit)
+    ksb: ["tunda", "tunda"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Sambaa 'tunda' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny = ɲ, doubled vowel = 
+    kum: ["емиш", "jeˈmiʃ"],  // Wiktionary емиш (Kumyk noun "fruit"); IDS емиш; savelyev yemiš
+    ky: ["жемиш", "dʒeˈmiʃ"],  // Wiktionary жемиш (Kyrgyz noun "fruit, berry"); ABVD ʤemiʃ; robbeets ǰemiš
+    la: ["pōmum", "ˈpoːmum"],  // en.Wiktionary Latin entry "pomum" + IDS pōmum (first)/IE-CoR pōmum; Classical IPA in row style
+    lep: ["ᰣᰦᰎᰩᰳ", "ʔapɔt"],  // en.wiktionary entry ᰣᰦᰎᰩᰳ, Lepcha (fruit), tr. ʔápót, /ʔa.pɔt/ from {{lep-IPA}}; R:lep:LEED 26, Mainwaring 222-223
+    lez: ["емиш", "emiʃ"],  // IDS Lezgian емиш "fruit"; DiACL emiš; translation table емиш; e- spelled as in the row (еке eke)
+    lg: ["ekibala", "etʃibala"],  // Wiktionary Luganda 'ekibala' /ecíbalá/ 'fruit, agricultural produce' (first sense); TLS Luganda 'kibala' (fruit). IPA written in the row's style (kirungi tʃiruŋɡi: c as tʃ, no tones)
+    lic: ["tsho:m1 tshai1", "tsʰoːm˥˧ tsʰai˥˧"],  // ABVD (lexibank/abvd) Hlai (Baoding) tsho:m1 tshai1 (fruit); IDS Hlai (Baoting) cho:m.1 chai.1. Tone 1 ˥˧ as the row's tshai1.
+    lo: ["ໝາກໄມ້", "maːk˧˩ maj˥˨"],  // English Wiktionary Lao "ໝາກໄມ້" n. fruit, Vientiane [maːk̚˧˩.maj˥˨]; fruit (food) table ໝາກໄມ້; ABVD mȁːk / maːk² is its head ໝາກ (nut, fruit).
+    lt: ["vaisius", "ˈvɐɪsʲʊs"],  // en.Wiktionary Lithuanian entry "vaisius" + IDS/IE-CoR vaĩsiai (pl.); Wiktionary [²ˈʋɐɪˑsʲʊ̟s] in row style
+    lv: ["auglis", "ˈauɡlis"],  // en.Wiktionary Latvian entry "auglis" + IDS auglis; Wiktionary [âwɡlis] in row style
+    mad: ["buwa", "buwa"],  // ABVD buwa; DiACL buwa (Madurese)
+    max: ["buah", "buah"],  // ABVD buah (Ternate Pasar Malay)
+    mbc: ["yekkari", "jekkari"],  // IDS / huntergatherer Macushi yekkari "fruit"
+    mch: ["chööjüdüjüdü", "tʃəːhɨɾ̠ɨːhɨɾ̠ɨ"],  // Wiktionary Yeʼkwana chööjüdüjüdü "fruit" [t͡ʃəːhɨɾ̠ɨːhɨɾ̠ɨ]; IDS De'kwana čə̄hɨdɨ̄-hɨdɨ
+    mdr: ["bua", "bua"],  // Wiktionary bua (Mandar, fruit), IPA /bua/ (R:mdr:Sagitta p.12)
+    mfe: ["frwi", "fʁwi"],  // en.Wiktionary Mauritian Creole entry "frwi" + IPA from phonemic orthography, row style
+    mg: ["voankazo", "vuanˈkazu"],  // Wiktionary voankazo (Malagasy, fruit); DiACL vua-n-kazu (Merina). IPA from the regular spelling in row style (o→u, penult stress)
+    mhy: ["wuaʔ", "wuaʔ"],  // ABVD wuaʔ; Smith Borneo wuaʔ; DiACL wua
+    mi: ["hua", "hua"],  // Wiktionary hua (Māori, 1st gloss fruit); ABVD, IDS, Walworth hua
+    mic: ["amaloʼqoman", "amaloːɣoman"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary (mikmaqonline.org), entry page amalo'qoman 'Fruit' (noun inanimate), guide a·mal·oo·hgo·man; minijg was not used (first gloss 'berry'). ' written ʼ as in the 
+    mk: ["овошје", "ˈɔvɔʃjɛ"],  // Wiktionary entry овошје "fruit"; IE-CoR ovošǰe
+    mkz: ["ateisu", "ateisu"],  // lexibank ABVD Makasae ateisu 'fruit'; transnewguineaorg 'atɛ 'isu (tree + fruit). ABVD matches the row (nawa, gehe, tae, ena, rau, ira, asa, tana, ateasa)
+    ml: ["പഴം", "paɻam"],  // Wiktionary പഴം (Malayalam noun, 1st gloss 'fruit')
+    mlm: ["hui1", "hui˦˨"],  // ABVD Mulam (Dongmen) hui1 (fruit); IDS Mulam hui.1 (Siba çui1). Tone 1 ˦˨ as the row's fi1.
+    mmd: ["la:k8 mai4", "laːk˨˦ mai˨˦"],  // ABVD (lexibank/abvd) Maonan la:k8 mai4 (fruit); IDS Maonan la:ʔ.8 mai.4. Long tone 8 ˨˦ as the row's la:k8 van1; tone 4 ˨˦ as la:u4.
+    mn: ["жимс", "tɕims"],  // Wiktionary жимс (Mongolian noun "fruit"), IPA /t͡ɕims/ (үр = "seed")
+    mn_cn: ["ᠵᠢᠮᠢᠰ", "dʒims"],  // Wiktionary жимс (Mongolian), "Mongolian spelling ᠵᠢᠮᠢᠰ (ǰimis)", gloss "fruit"; IPA as given there
+    mnc: ["ᡨᡠᠪᡳᡥᡝ", "tubihə"],  // Wiktionary ᡨᡠᠪᡳᡥᡝ (tubihe, Manchu noun "fruit"); robbeetsaltaic tubihə (IPA from it, row style)
+    mni: ["ꯍꯩ", "həi"],  // en.wiktionary entry ꯍꯩ Etym.2, Manipuri (noun: fruit), IPA [hɐj] (written həi as the row writes ꯩ: ꯃꯩ mə́i); marrisonnaga Manipuri hei (also u◦hei); R:mni:Sharma
+    mnp: ["水果", "sy˨˩ kua˨˩"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Jian'ou 水果); en.wiktionary 水果 zh-pron (Jian'ou /sy²¹ kua²¹/)
+    mnw: ["သတ်", "sɔt"],  // English Wiktionary Mon "သတ်" n. fruit; nut; berry, /sɔt/ (via kaikki Mon dump); ABVD Mon sɔt (fruit).
+    moc: ["la", "la"],  // IDS Mocoví l-a "fruit"
+    moh: ["káhi", "ɡáhi"],  // Wiktionary káhi "fruit", IPA /ˈɡahi/ (stress as row accent)
+    mqy: ["wua", "vua"],  // ABVD wua (Manggarai); DiACL vua; w = v as row waé vae
+    mr: ["फळ", "pʰəɭ"],  // Wiktionary entry Marathi फळ "fruit"; IE-CoR phaḷa
+    mra: ["pleʔ", "pleʔ"],  // IDS Mlabri pleʔ (fruit).
+    mrq: ["hua", "hua"],  // ABVD hua (Marquesan; Nukuhiva)
+    mrw: ["bonga", "boŋa"],  // Wiktionary bonga (Maranao, fruit); DiACL bonga; ABVD [b]oŋa
+    ms: ["buah", "ˈbuah"],  // Wiktionary buah (Malay, 1st gloss fruit), IPA /ˈbuah/
+    mt: ["frott", "frɔt"],  // en.wiktionary Maltese frott /frɔt/ "fruit"
+    mtq: ["tlải", "tlaːj"],  // English Wiktionary Muong "tlải" n. (Mường Bi) fruit, /tlaːj³/ (Nguyễn Văn Khang et al. 2002); tone number dropped as in the row (cf. batch 11 tlời).
+    myx: ["litunda", "litunda"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Lumasaaba 'litunda (pl. kamatunda)' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny 
+    mzh: ["lha", "ɬa"],  // WOLD/SAbor Wichí lha "the fruit"
+    nan_ph: ["果子", "ke˥˥˦ tsi˥˥˦"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Philippine-MN 果子); en.wiktionary 果子 zh-pron (Jinjiang, Philippines /ke⁵⁵⁴⁻²⁴ t͡si⁵⁵⁴/, citation tones)
+    nan_qz: ["果子", "kə˥˥˦ tsi˥˥˦"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Quanzhou 果子); en.wiktionary 果子 zh-pron (Quanzhou /kə⁵⁵⁴⁻²⁴ t͡si⁵⁵⁴/, citation tones; 'fruit')
+    nan_zz: ["果子", "kue˥˧ tsi˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Zhangzhou 果子); en.wiktionary 果子 zh-pron (Zhangzhou /kue⁵³⁻⁴⁴ t͡si⁵³/, citation tones)
+    nci: ["xōchihcualli", "ʃoːtʃiʔˈkʷalːi"],  // English Wiktionary xochihcualli (Classical Nahuatl) 'the fruit of a tree or other plant', IPA [ʃoː.t͡ʃiʔˈkʷá.lːi]; macron spelling xōchihcualli is listed in the entry (row uses macrons: huēi, tepitōn)
+    nd: ["isithelo", "isitʰelo"],  // Wiktionary entry isithelo (Northern Ndebele; fruit) via kaikki.org dump
+    nds: ["Aaft", "aːft"],  // Wiktionary Low German 'Aaft' (German Low German) 'fruit'; Wiktionary 'fruit' translations (Low German 'Frucht, Aaft'; Frucht has no Low German entry). aa as row Saat [saːt]
+    ne: ["फल", "pʰʌl"],  // Wiktionary entry Nepali फल "fruit" [pʰʌl]
+    new: ["सि", "si"],  // en.wiktionary entry सि, Newar (fruit), IPA [si] from {{new-IPA}}
+    nia: ["bua", "bua"],  // ABVD bua (Nias)
+    nij: ["bua", "bua"],  // Wiktionary bua (Ngaju, fruit); ABVD bua
+    niu: ["fua", "fua"],  // ABVD fua (Niue, fruit)
+    njo: ["tejang", "tətʃaŋ"],  // en.wiktionary entry tejang, Chungli Ao (fruit), [tə˥.tʃaŋ˥] (tones dropped); marrisonnaga Ao Chungli te◦jang
+    nl: ["vrucht", "vrʏxt"],  // Wiktionary Dutch 'vrucht' /vrʏxt/ 'fruit (often edible, seed-bearing part of a plant)' (first sense); Dutch Swadesh list 'fruit, vrucht'; IDS 'vrucht; fruit'. Wiktionary 'fruit' is the collective food
+    nl_be: ["vrucht", "vrʏxt"],  // Wiktionary Dutch 'vrucht' /vrʏxt/ 'fruit (often edible, seed-bearing part of a plant)' (first sense); Dutch Swadesh list 'fruit, vrucht'; IDS 'vrucht; fruit'. Wiktionary 'fruit' is the collective food
+    nmf: ["athei", "atʰei"],  // lexibank marrisonnaga (Marrison 1967) Tangkhul a◦thei (fruit); sagartst Naga_Ukhrul tʰej
+    nn: ["frukt", "frʉkt"],  // Wiktionary Norwegian Nynorsk 'frukt' 'fruit ((edible) part of plant)' (first sense); IE-CoR Nynorsk frukt; Wiktionary 'fruit' translations. IPA from Wiktionary Bokmål frukt /frʉkt/ (same word)
+    no: ["frukt", "frʉkt"],  // Wiktionary Norwegian Bokmål 'frukt' /frʉkt/ 'fruit (part of plant)'; Wiktionary 'fruit' translations
+    nog: ["емис", "jeˈmis"],  // Wiktionary емис (Nogai noun "fruit"); IDS емис; savelyev yemis
+    nuf: ["tɕhɯ55tɕhɯ55", "tɕʰɯ˥˥tɕʰɯ˥˥"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Nusu (Bijiang) tɕhɯ⁵⁵tɕhɯ⁵⁵ fruit (row matches this list)
+    nv: ["tsin bineestʼąʼ", "tsʰìn pìnèːstʼɑ̃̀ʔ"],  // English Wiktionary tsin bineestʼąʼ (Navajo) noun 'fruit (food)'; also the Navajo translation of fruit (food). IPA from the tone-marked orthography as the row does (tsin → tsʰìn as in the row's tree)
+    ny: ["chipatso", "tʃipatso"],  // Wiktionary Chichewa 'chipatso' /t͡ʃiˈpá.t͡so/ 'fruit' (first sense); IPA in row style
+    nyo: ["ekijuma", "ekidʒuma"],  // lexibank tls (Tanzania Language Survey) Runyoro ekijuma "fruit"
+    och: ["實", "*mə.li[t]"],  // lexibank sagartst Old Chinese 'the fruit' *mə.li[t]; ABVD Old Chinese 'fruit'; en.wiktionary 實 zh-pron (Baxter–Sagart /*mə.li[t]/, BS gloss 'fruit; full')
+    ojp: ["実", "mï"],  // 精選版日本国語大辞典 (kotobank) み【実】① 植物の果実, citation 古事記 (712) 歌謡 '微 (ミ)' (微 = mi₂); lexibank robbeetsaltaic Old Japanese mwi 'fruit (n.)'; en.wiktionary 実 'from Old Japanese, first attested in Kojiki'. mi₂ wr
+    om: ["fuduraa", "fuduraː"],  // en.wiktionary Oromo fuduraa /ˈfʊdʊrɑ́ː/ "fruit"; translation table
+    or: ["ଫଳ", "pʰɔɭɔ"],  // Wiktionary ଫଳ (Odia noun, 1st gloss 'fruit'); final inherent ɔ as in row ବଡ଼ bɔɽɔ
+    os: ["дыргъ", "dɨrʁ"],  // Wiktionary entry Ossetian дыргъ "fruit"; IE-CoR Iron dyrǧ; IDS
+    osx: ["fruht", "fruht"],  // IE-CoR Old Saxon fruht [fruht] fruit
+    p_hmx: ["*pji̯əuˣ", "pji̯əu"],  // lexibank ABVD Proto-Hmong-Mien (Ratliff 2010, Hmong-Mien language history) *pji̯əuX 'fruit'. Tone X written ˣ and dropped from the IPA as in the row's *-bɔuˣ / bɔu (ABVD *-bɔuX)
+    p_sit: ["*sey", "sej"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/səj noun 'fruit'; the page gives Proto-Tibeto-Burman *sey (Benedict 1972; STEDT #1019). Row uses STEDT/Benedict notation (*dzya, *ti(y)); y → j as 
+    pa: ["ਫਲ", "pʰəl"],  // Wiktionary ਫਲ (Punjabi noun, 1st gloss 'fruit'); IE-CoR pʰal
+    pam: ["bunga", "ˈbuŋa"],  // ABVD búŋa / bunga (Kapampangan, fruit), two entries
+    pap: ["fruta", "fruta"],  // en.Wiktionary Papiamentu entry "fruta" + IPA from phonemic orthography, row style
+    paus: ["*buaq", "buaq"],  // lexibank ACD (Blust & Trussel, Austronesian Comparative Dictionary) PAN *buaq 'fruit' (also maR-buaq 'bear fruit'); ABVD Proto-Austronesian (Blust) *buaq FRUIT
+    pi_edu: ["phala", "pʰala"],  // Wiktionary entry Pali phala "fruit (of a tree)"; IE-CoR
+    pkp: ["wua", "wua"],  // ABVD wua (Pukapuka, fruit)
+    pl: ["owoc", "ˈɔvɔts"],  // Wiktionary entry owoc "fruit"; IE-CoR owoce; IDS
+    plg: ["hala", "hala"],  // IDS Pilagá hal-a "fruit"
+    pll: ["ɓleː", "ɓleː"],  // Deepadung et al. Palaung survey (lexibank/deepadungpalaung) Namhsan ɓleː (fruit) — the doculect of the row's eat hɔm, water ʔoːm; nagarajakhasian Palaung ple.
+    pmi: ["sẽ35su̵53", "sẽ˧˥su̵˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Pumi (Taoba) sẽ³⁵su̵⁵³ fruit (row matches this list)
+    pnb: ["پھل", "pʰəl"],  // Wiktionary entry Punjabi ਫਲ "fruit", Shahmukhi spelling پھل
+    pon: ["wah", "waː"],  // Wiktionary wah (Pohnpeian, "(botany) a flower or fruit"), IPA /wɐː/ written with a as the row does (mwahu mʷaːu); ABVD wah; DiACL wā
+    pqm: ["minkasik", "minkasik"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org/dictionary/…) minkasik, noun inanimate, 'fruit'
+    prs: ["میوه", "meːwa"],  // Wiktionary entry Persian میوه Dari [meː.wá]
+    psem: ["*piry-", "pirj"],  // English Wiktionary Reconstruction:Proto-Semitic/piry- noun 'fruit' (Hebrew פְּרִי pri is inherited from it). y → j as in the row's *yad- → jad
+    pt: ["fruto", "ˈfɾutu"],  // en.Wiktionary Portuguese entry "fruto" + ABVD fruto; first gloss "fruit" (fruta = "fruit (as a collective)", IDS/IE-CoR fruta); IPA = Wiktionary Portugal
+    pt_ao: ["fruto", "ˈfɾutu"],  // en.Wiktionary Portuguese entry "fruto" + ABVD fruto; first gloss "fruit" (fruta = "fruit (as a collective)", IDS/IE-CoR fruta); IPA = Wiktionary Portugal; standard Portuguese word
+    pt_br: ["fruto", "ˈfɾutu"],  // en.Wiktionary Portuguese entry "fruto" + ABVD fruto; first gloss "fruit" (fruta = "fruit (as a collective)", IDS/IE-CoR fruta); IPA = Wiktionary Brazil (final r as row)
+    pt_cv: ["fruto", "ˈfɾutu"],  // en.Wiktionary Portuguese entry "fruto" + ABVD fruto; first gloss "fruit" (fruta = "fruit (as a collective)", IDS/IE-CoR fruta); IPA = Wiktionary Portugal; standard Portuguese word
+    pt_mo: ["fruto", "ˈfɾutu"],  // en.Wiktionary Portuguese entry "fruto" + ABVD fruto; first gloss "fruit" (fruta = "fruit (as a collective)", IDS/IE-CoR fruta); IPA = Wiktionary Portugal; standard Portuguese word
+    pt_mz: ["fruto", "ˈfɾutu"],  // en.Wiktionary Portuguese entry "fruto" + ABVD fruto; first gloss "fruit" (fruta = "fruit (as a collective)", IDS/IE-CoR fruta); IPA = Wiktionary Portugal; standard Portuguese word
+    ptai: ["*ʰmaːk", "ʰmaːk"],  // lexibank ABVD Proto-Tai (Pittayaporn 2009) *ʰma:k D 'fruit'. Tone letter dropped, : written ː as in the row's *mwɯː
+    pyu: ["bua", "bua"],  // Wiktionary bua (Puyuma, fruit); ABVD bua (Nanwang)
+    quy: ["ruru", "ɾuɾu"],  // huntergatherer (Quechua Ayacuchano) ruru "fruit"; Wiktionary ruru "fruit, seed, pit"
+    qxs: ["siemə", "sie˥˥mə˥˥"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Qiang (Taoping) sie⁵⁵mə⁵⁵ fruit (row source list)
+    rad: ["boh", "bɔh"],  // ABVD boh (Rhade, fruit)
+    rbb: ["plɔːj", "plɔːj"],  // Deepadung et al. Palaung survey (lexibank/deepadungpalaung) Nan Sang plɔːj (fruit) — the doculect of the row's eat hoːm, water Ɂəm; Guang Ka and Mang Bang plɔːj too.
+    rim: ["ife", "ife"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Nyaturu (Wil) 'ife' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny = ɲ, doubled vow
+    rm: ["fritg", "fritɕ"],  // en.Wiktionary Romansh entry "fritg" + IPA from RG spelling (tg = [tɕ])
+    rn: ["ikyamwa", "ikjamwa"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Rundi 'ikyamwa' glossed fruit (y = j as the row's byiza bjiza). IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ
+    ro: ["fruct", "frukt"],  // en.Wiktionary Romanian entry "fruct" + WOLD fruct, IDS poamă; fruct, IE-CoR fructe; IPA from regular spelling
+    rsk: ["овоц", "ˈɔvɔts"],  // Wiktionary entry Pannonian Rusyn овоц "fruit"
+    ru: ["фрукт", "frukt"],  // Wiktionary entry фрукт "fruit"; IE-CoR frukty; IDS frukty (first); плод also glossed fruit (botanical); фрукт chosen as everyday word
+    rut: ["емиш", "jemiʃ"],  // IDS Rutul емиш "fruit" (Ikhrek, Mukhrek, Shinaz йемиш); Rutul writes initial e as э (эккед ekːed), so е = je
+    rwk: ["nunda", "nunda"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) "Meru" (= Rwa, see back) 'nunda' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny = ɲ
+    sa: ["फलम्", "pʰɐlɐm"],  // Wiktionary entry Sanskrit फल n. "fruit" (nom. sg. फलम्); IE-CoR Vedic phálam; IDS
+    sa_edu: ["फलम्", "pʰɐlɐm"],  // Wiktionary entry Sanskrit फल n. "fruit" (nom. sg. फलम्); IE-CoR Vedic phálam; IDS
+    sas: ["buaq", "buaʔ"],  // ABVD buaq (Sasak, fruit)
+    sat: ["ᱡᱚ", "dʒɔ"],  // English Wiktionary Santali "ᱡᱚ" (jô) n. fruit (via kaikki Santali dump); fruit (food) table ᱡᱚ; ABVD jo̲. No IPA on the page — ᱡ dʒ as the row's ᱡᱳᱢ, ᱚ ɔ as the row's ᱞᱚ lɔ.
+    sbp: ["litunda", "litunda"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Sangu 'litunda (pl. amatunda)' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny = ɲ, 
+    scn: ["fruttu", "ˈfruttu"],  // en.Wiktionary Sicilian entry "fruttu" + IPA from regular spelling
+    sco: ["fruit", "frøt"],  // Dictionaries of the Scots Language, SND 'Fruit n.' [Insular, Mid, Southern Scots frøt] 'as in English'; Scots Swadesh list fruit = fruit
+    sd: ["ميوو", "meːʋoː"],  // Wiktionary ميوو (Sindhi noun 'fruit', IPA /meː.ʋoː/)
+    sda: ["bua", "bua"],  // ABVD bua (Tae' S. Toraja)
+    sga: ["torad", "ˈtoɾəð"],  // en.Wiktionary Old Irish entry "torad" + IDS/IE-CoR torad; IPA /ˈt̪o.ɾəð/
+    shn: ["မၢၵ်ႇ", "maːk˩"],  // English Wiktionary Shan "မၢၵ်ႇ" n. fruit, /maːk̚˩/; fruit table မၢၵ်ႇ; ABVD maak2 / maːk²; IDS (N. Shan) ma:k.2.
+    shx: ["pi54", "pi˥˦"],  // ABVD She (Haifeng) pi54 (fruit); chenhmongmien She tɔŋ³³pji⁵⁵; She (Lianhua) pji3.
+    si: ["පලතුරු", "pələturu"],  // Wiktionary පලතුරු (Sinhala noun 'fruit'); IE-CoR palaturu
+    sk: ["ovocie", "ˈɔvɔtsi̯ɛ"],  // Wiktionary entry ovocie "fruit"; IE-CoR
+    sl: ["sadje", "ˈsaːdjɛ"],  // Wiktionary entry sadje "fruit" /sàːdjɛ/; IE-CoR
+    sm: ["fua", "fua"],  // Wiktionary fua (Samoan, "egg; fruit"); ABVD fua; DiACL fua
+    sq: ["frutë", "ˈfɾutə"],  // Wiktionary entry Albanian frutë "fruit" /fɾutə/; IE-CoR frut
+    sr: ["воће", "ʋǒtɕe"],  // Wiktionary entry воће/voće "fruit" /ʋǒt͡ɕe/; IE-CoR
+    srm: ["fuúta", "fuúta"],  // WOLD Saramaccan 'fuúta' [f u ú/u t a] 'the fruit'. Row writes surface = IPA
+    srn: ["froktu", "ˈfroktu"],  // Wiktionary Sranan Tongo 'froktu' 'fruit'; Sranan Swadesh list; Wiktionary 'fruit' translations. IPA from spelling as row bigi [ˈbiɡi], redi [ˈredi]
+    ssw: ["sitselo", "sitselo"],  // Wiktionary entry sitselo (Swazi; fruit) via kaikki.org Swazi dump; Wiktionary Appendix:Bantu Swadesh lists Swazi sí-tselo "fruit"
+    su: ["buah", "buah"],  // Wiktionary buah (Sundanese, 1st gloss fruit); DiACL buah
+    sux: ["𒄧", "ɡurun"],  // English Wiktionary 𒄧 (gurun) (Sumerian) noun, first sense 'fruit, flower'
+    sv: ["frukt", "frɵkt"],  // Wiktionary Swedish 'frukt' /ˈfrɵkt/ 'fruit' (first sense); Swedish Swadesh list; IE-CoR frukt [frɵkt]; IDS frukt
+    sw: ["tunda", "ˈtunda"],  // Wiktionary Swahili 'tunda' /ˈtu.ⁿdɑ/ 'fruit (part of a plant)' (first sense); WOLD Swahili 'tunda' (the fruit)
+    swi: ["lam1", "lam˩˩"],  // ABVD Sui lam1 (fruit); IDS Sui lam.1 (first of lam.1; kai.2). Tone 1 = ˩˩.
+    sxn: ["bua", "bua"],  // ABVD bua (Sangir; Tabukang)
+    syc: ["ܦܐܪܐ", "peːraː"],  // en.wiktionary Classical Syriac ܦܐܪܐ pēʾrā [pe(ʔ)rɑ] first gloss "fruit"
+    ta: ["பழம்", "paɻam"],  // Wiktionary பழம் (Tamil noun 'ripe fruit (or fruit in general)', IPA /pɐɻɐm/)
+    tab: ["йимиш", "jimiʃ"],  // IDS Tabasaran (Southern dialect) йимиш "fruit"; translation table йимиш
+    tar: ["raká", "raka"],  // Lionnet (Central Tarahumara) raká "fruit"
+    te: ["పండు", "paɳɖu"],  // Wiktionary పండు (Telugu noun, 1st gloss 'fruit (botany)')
+    tet: ["fuan", "fuan"],  // Wiktionary fuan (Tetum, 1st gloss fruit); ABVD fuan
+    tg: ["мева", "meva"],  // Wiktionary entry Tajik мева "fruit"
+    th: ["ผลไม้", "pʰon˩˩˦la˦˥maːj˦˥"],  // English Wiktionary Thai "ผลไม้" n. fruit, /pʰon˩˩˦.la˦˥.maːj˦˥/; fruit (food) table ผลไม้; WOLD phǒnlamáay; IDS phon.5-la.1-ma:j.4; ABVD phon5lamaj4.
+    tkl: ["fua", "fua"],  // ABVD fua (Tokelau, fruit)
+    tkr: ["мейва", "mejwa"],  // IDS Tsakhur мейва "fruit" (also Gelmets)
+    tl: ["bunga", "ˈbuŋa"],  // Wiktionary bunga (1st gloss fruit), IPA /ˈbuŋa/; ABVD bunga (prutas = fruit as food, not taken)
+    tlh: ["naH", "nɑx"],  // boQwI' data: naH n. 'fruit, vegetable', source TKDA, KGT p.89. a → ɑ as in the row, H → x
+    tob: ["ala", "ala"],  // IDS Toba al-a "fruit"
+    toi: ["mucelo", "mutʃelo"],  // Wiktionary entry mucelo (Tonga (Zambia); fruit, class 3), ref. Harris p.72; en.wiktionary fruit translation mucelo
+    tok: ["kili", "ˈkili"],  // lipu Linku Toki Pona dictionary (api.linku.la), core word kili 'fruit, vegetable, mushroom' (first gloss fruit). Initial stress as in the row
+    tpi: ["prut", "prut"],  // Wiktionary Tok Pisin 'prut' 'fruit'; Tok Pisin Swadesh list 'pikinini bilong diwai, prut' (prut is the one-word form). Row writes surface = IPA
+    tpn: ["ʼybá", "ʔɨˈβa"],  // Wiktionary Old Tupi 'ybá "fruit" /ʔɨˈβa/ (< PTG *ɨˀβa); apostrophe as row ʼy
+    tpy: ["deat", "deat"],  // IDS / huntergatherer Trumai deat ~ deiat
+    tr: ["meyve", "mejˈve"],  // Wiktionary meyve (Turkish noun, 1st gloss "fruit"); robbeetsaltaic meyve. IPA from regular spelling, row style
+    trv: ["hii", "hii"],  // ABVD hii (Seediq L04 Truku etc.); F69 hi'i
+    tsg: ["bungah", "buŋah"],  // ABVD bungah (Tausug, Jolo, fruit)
+    tt: ["җимеш", "ʑiˈmeʃ"],  // Wiktionary җимеш (Tatar noun "fruit"); ru.wiktionary җимеш ("плод, фрукт"); ABVD ʤemɨʃ
+    ttj: ["ekijuma", "ekidʒuma"],  // Wiktionary entry ekijuma (Tooro; fruit, kernel), IPA /ekid͡ʒúma/; lexibank tls (Tanzania Language Survey) Rutooro ekijuma "fruit"
+    tvl: ["fua", "fua"],  // ABVD fua (Tuvalu; Nanumea)
+    twm: ["ɕeŋ55toʔ53", "ɕeŋ˥˥toʔ˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Tshona (Mama) = Cuona Monpa ɕeŋ⁵⁵toʔ⁵³ fruit (row matches this list)
+    tyz: ["mác", "maːk̚˧˥"],  // English Wiktionary Tày "mác" n. fruit, [maːk̚˧˥] (first IPA, as the row's kin kin˧˥) (via kaikki Tày dump); ABVD Tày (Cao Bằng) mak3.
+    udi: ["мейваь", "mejvæ"],  // IDS Udi мейваь "fruit"
+    udm: ["емыш", "jeˈmɨʃ"],  // Wiktionary емыш (Udmurt noun "fruit"), IPA [jɛˈmɯ̈ʃ]; ru.wiktionary емыш ("фрукт, плод"); IDS yemɩš
+    ug: ["مېۋە", "meˈwɛ"],  // Wiktionary مېۋە (mëwe, Uyghur noun "fruit"), IPA /mewɛ/; ABVD miwɛ; robbeetsaltaic mivä. Stress per row style
+    uga: ["𐎔𐎗", "piruː"],  // en.wiktionary Ugaritic 𐎔𐎗 pr /pirû/ "fruit"
+    uk: ["фрукт", "frukt"],  // Wiktionary entry фрукт "fruit (part of plant)"; IE-CoR frukti
+    ur: ["پھل", "pʰəl"],  // Wiktionary پھل (Urdu noun, 1st gloss 'fruit'); IE-CoR phal
+    uz: ["meva", "meˈva"],  // Wiktionary meva (Uzbek noun "fruit"); robbeetsaltaic meva
+    vi: ["quả", "kwaː˧˩˧"],  // English Wiktionary "quả" n. (Northern Vietnam) piece of fruit, Hà Nội [kwaː˧˩] (hỏi written ˧˩˧ as the row's nhỏ); WOLD quả (the fruit, listed first). trái is labelled South Central/Southern.
+    vi_nom: ["果", "kwaː˧˩˧"],  // English Wiktionary "quả" Etym. 1: Sino-Vietnamese word from 果 (fruit); no separate Nôm listed (as batch 11 湖 hồ).
+    vi_s: ["trái", "ʈaːj˧˥"],  // English Wiktionary "trái" Etym. 2 n. (chiefly South Central Vietnam, Southern Vietnam) piece of fruit, Saigon [ʈaːj˦˥]; WOLD trái (the fruit); ABVD trái (fruit). Sắc ˧˥ as the row's thấy.
+    vo: ["fluk", "fluk"],  // English Wiktionary fluk (Volapük) noun 'fruit', IPA [fluk]
+    wa: ["frut", "fʁy"],  // en.Wiktionary Walloon entry "frut" + /fʀy/; IE-CoR frut [fʁy]
+    wbt: ["jukurta", "ɟukuʈa"],  // lexibank bowernpny (Bowern Pama-Nyungan database) Warnman jukurta 'fruit' [c u k u ʈ a]; j → ɟ as in the row's nguja → ŋuɟa
+    wls: ["fua", "fua"],  // ABVD fua (Uvea, East, fruit)
+    wo: ["meññeef", "mɛɲːɛːf"],  // Wiktionary Wolof 'meññeef' 'fruit' (only sense; 'doom' has 'child' as first sense, so dropped); IPA derived in the row's style (lekk lɛkː: e = ɛ, double consonant = ː, ee = ɛː)
+    xct: ["ཤིང་ཏོག", "ɕiŋtok"],  // en.wiktionary entry ཤིང་ཏོག (fruit; Old Tibetan /*ɕiŋ.tok/); lexibank sagartst (Sagart et al. 2019 Sino-Tibetan database) Old Tibetan ɕiŋ+tog; suntb Written Tibetan ɕiŋ tog; marrisonnaga ʃiṅ tog (also
+    xct_litpr: ["ཤིང་ཏོག", "ɕiŋto"],  // en.wiktionary entry ཤིང་ཏོག (fruit); Lhasa reading /ɕiŋ˥˥.to˥˨/ from {{bo-IPA}}, toneless as the row
+    xh: ["isiqhamo", "isikǃʰaːmo"],  // Wiktionary Xhosa 'isiqhamo' [ísíkǃʰaːmo] 'fruit' (only sense); IPA in row style (igqabi iɡǃaːɓi), tones dropped
+    xkz: ["za", "zɐ"],  // en.wiktionary entry ཟ, Kurtöp (noun: fruit), romanization za, [zɐ̀] (tone dropped as in the row)
+    xog: ["ekibala", "ekibala"],  // lexibank tls (Tanzania Language Survey) Lusoga ekibala "fruit"
+    xpr: ["bār", "baːr"],  // IE-CoR Parthian bār [b ɑː ɾ]
+    xul: ["dunnong", "dunːoŋ"],  // lexibank bowernpny (Bowern Pama-Nyungan database) Ngunawal dunnong 'fruit' [d u nː o ŋ]; nn → nː as in the row's munna → munːa
+    yao: ["isogosi", "isoɡosi"],  // TLS (Nurse & Philippson 1975, Tanzanian Language Survey; lexibank tls) Yao 'isogosi' glossed fruit. IPA derived from the spelling in the row's style (ng = ŋɡ, gh = ɣ, sh = ʃ, ny = ɲ, doubled vowel = l
+    yi: ["פֿרוכט", "frʊxt"],  // Wiktionary Yiddish פֿרוכט [fʁʊχt] (Litvish) 'fruit'; Yiddish Swadesh list frukht; Wiktionary 'fruit' translations. r/x as row רויך [rɔɪ̯x]
+    yo: ["èso", "èso"],  // Wiktionary Yoruba 'èso' 'fruit; banana' (first sense fruit; also the fruit translation table); IPA derived (low tone as written)
+    yue_dg: ["生果", "sɛŋ˨˩˧ kɔ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Dongguan 生果); en.wiktionary 生果 zh-pron (Dongguan Guancheng /sɛŋ²¹³ kɔ³⁵/)
+    yue_ts: ["生果", "saŋ˧˧ kᵘɔ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Taishan 生果); en.wiktionary 生果 zh-pron (Taishanese /saŋ³³ kᵘɔ⁵⁵/)
+    za: ["mak", "maːk˧˥"],  // English Wiktionary Zhuang "mak" n. fruit; nut (Sawndip 𭽝 / 𰙁), /maːk˧˥/ (via kaikki Zhuang dump); fruit tables mak; ABVD Zhuang (Wuming) ma:k9.
+    zh: ["水果", "ʂweɪ̯˨˩˦ kwo˨˩˦"],  // WOLD shui3guo3 'the fruit' [ʂwəi214 kwɔ214]; lexibank liusinitic Beijing 水果; en.wiktionary Module:dialect synonyms/zh/水果 (Beijing 水果 (first)); en.wiktionary 水果 zh-pron (Standard /ʂu̯eɪ̯²¹⁴ ku̯ɔ²¹⁴/, c
+    zh_cd: ["水果", "suei˥˧ ko˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Chengdu 水果, 果果 — 水果 first); lexibank beidasinitic Chengdu 水果 suei53 ko53; lexibank liusinitic Chengdu 水果; en.wiktionary 水果 zh-pron (Chengdu /suei⁵³ ko⁵³/)
+    zh_hf: ["水果", "ʂui˨˦ kʊ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Hefei 水果); lexibank beidasinitic Hefei 水果 ʂui24 kʊ24
+    zh_jn: ["水果", "ʂuei˥˥ kuə˥˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Jinan 水果, 鮮果 — 水果 first); lexibank beidasinitic Jinan 水果 ʂuei55 kuə55; lexibank liusinitic Jinan 水果
+    zh_km: ["水果", "ʂue˥˧ kuo˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Kunming 水果); lexibank beidasinitic Kunming 水果 ʂue53 kuo53
+    zh_sc: ["水果", "suei˥˧ ko˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Chengdu 水果, 果果 — 水果 first); lexibank beidasinitic Chengdu 水果 suei53 ko53; lexibank liusinitic Chengdu 水果; en.wiktionary 水果 zh-pron (Chengdu /suei⁵³ ko⁵³/)
+    zh_tang: ["果", "kwa"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Classical 果); en.wiktionary 果 zh-pron (Middle Chinese, Pulleyblank /kwaX/; first gloss 'fruit')
+    zh_tw: ["水果", "ʂweɪ̯˨˩˦ kwo˨˩˦"],  // WOLD shui3guo3 'the fruit' [ʂwəi214 kwɔ214]; lexibank liusinitic Beijing 水果; en.wiktionary Module:dialect synonyms/zh/水果 (Taiwan 水果); en.wiktionary 水果 zh-pron (Standard /ʂu̯eɪ̯²¹⁴ ku̯ɔ²¹⁴/, citation t
+    zh_wenyan_edu: ["果", "kʷɔː˧˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Classical 果); en.wiktionary 果 zh-pron (Guangzhou–HK /kʷɔː³⁵/ (first); first gloss 'fruit')
+    zh_xa: ["水果", "fei˥˧ kuo˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Xi'an 水果, 鮮果 — 水果 first); lexibank beidasinitic Xi'an 水果 fei53 kuo53; lexibank liusinitic Xi'an 水果; en.wiktionary 水果 zh-pron (Xi'an /fei⁵³⁻²¹ kuo⁵³/, citat
+    zu: ["isithelo", "isitʰeːlo"],  // Wiktionary Zulu 'isithelo' /isítʰeːlo/ 'fruit; product, result' (first sense fruit)
+  }
+};

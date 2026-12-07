@@ -56,9 +56,14 @@ const SURF_Y = /y[aeiouáàâäãåéèêëíìîïóòôöõúùûüāēīōū]
 // vowel, so a surface "ye" is /ye/, not a glide: Inari Sámi kyeli /kyeli/,
 // pyeri, čyeti — and jyel'gi has its glide in the j (r83, 2026-10-12).
 const VOWEL_Y = new Set(['smn']);
+// Rows whose orthography writes a palatal CONSONANT as consonant + y, so the y
+// is part of a digraph and not a glide at all: Hungarian gy /ɟ/, ny /ɲ/,
+// ty /c/ (gyümölcs /ˈɟymøltʃ/ was flagged against folyó, batch 12).
+const DIGRAPH_Y = { hu: /[gnt]y/gi };
 for (const [code, cells] of rows) {
     if (VOWEL_Y.has(code)) continue;
-    const cand = cells.filter((c) => SURF_Y.test(c.s));
+    const strip = (t) => DIGRAPH_Y[code] ? t.replace(DIGRAPH_Y[code], '') : t;
+    const cand = cells.filter((c) => SURF_Y.test(strip(c.s)));
     if (cand.length < 2) continue;
     const toJ = cand.filter((c) => /j/.test(c.i));
     const toY = cand.filter((c) => !/j/.test(c.i) && /y/.test(c.i));

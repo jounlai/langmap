@@ -46,15 +46,35 @@ if (!isset($byId[$seo_id])) {
 seo_render_trivia_article($data, $byId, $seo_id, $seo_ui);
 
 
-/** Pick the article text for this UI language, falling back to en then ja. */
+/**
+ * Pick the article text for this UI language, falling back to en then ja.
+ * trivia_seo.json carries title and summary only, with b = 1 where that UI
+ * has a body; 'lang' says which UI was picked, and the article page loads the
+ * body for it with seo_tri_body(). 'body' is '' here.
+ */
 function seo_tri_text(array $a, string $ui): array
 {
     foreach ([$ui, 'en', 'ja'] as $try) {
-        if (!empty($a['i18n'][$try]['body']) || !empty($a['i18n'][$try]['title'])) {
-            return $a['i18n'][$try];
+        $t = $a['i18n'][$try] ?? null;
+        if (is_array($t) && (!empty($t['b']) || !empty($t['title']))) {
+            return ['title' => $t['title'] ?? '', 'summary' => $t['summary'] ?? '', 'body' => '', 'lang' => $try];
         }
     }
-    return ['title' => $a['id'], 'summary' => '', 'body' => ''];
+    return ['title' => $a['id'], 'summary' => '', 'body' => '', 'lang' => ''];
+}
+
+/**
+ * One article's body in one UI language, from data/trivia_body/<id>.json
+ * ({ui: html}). Kept out of trivia_seo.json (~25 MB of it) so that a page
+ * decodes only the article it shows. '' if missing.
+ */
+function seo_tri_body(string $id, string $lang): string
+{
+    if ($lang === '' || !preg_match('/^[a-z0-9-]+$/', $id)) return '';
+    $path = SEO_DATA_DIR . '/trivia_body/' . $id . '.json';
+    if (!is_file($path)) return '';
+    $b = json_decode((string) file_get_contents($path), true);
+    return is_array($b) ? (string) ($b[$lang] ?? '') : '';
 }
 
 /**
@@ -351,6 +371,7 @@ function seo_render_trivia_article(array $data, array $byId, string $id, string 
 {
     $a = $byId[$id];
     $t = seo_tri_text($a, $ui);
+    $t['body'] = seo_tri_body($id, $t['lang']);
     $map = seo_tri_map($a);
 
     // The article's own map data: coordinates and family/speaker facts for the

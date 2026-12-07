@@ -444,7 +444,7 @@ function seo_render_hanmap_lang(array $data, string $code, string $ui): void
     seo_comparisons(
         'hanmap', $code, $ui,
         $wm, $data,
-        $data['wordorder'][$code] ?? []
+        seo_wo($code)
     );
     seo_related_links('hanmap', $code, $name, $data['langs'], $wm['langs'] ?? [], $ui);
     seo_foot($ui);

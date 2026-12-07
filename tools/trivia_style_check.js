@@ -3,7 +3,7 @@
  * trivia_style_check.js — mechanical slips the trivia style guide forbids
  * (trivia_style/README.md and trivia_style/<lang>.md).
  *
- * Reads data/trivia_seo.json (every article, every language) and counts:
+ * Reads data/trivia_seo.json + data/trivia_body/ (every article, every language) and counts:
  *   ascii-punct   ASCII , ; : ? ! between two CJK characters (zh, yue, ja)
  *   register      ja articles in です/ます, ko articles in 합니다체 (the site uses だ/である and 다체)
  *   ai-opener     stock openers the 2026-11 rereads removed, per language
@@ -15,6 +15,12 @@
 const fs = require('fs');
 const path = require('path');
 const D = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'trivia_seo.json'), 'utf8'));
+// Bodies live in data/trivia_body/<id>.json since 2026-12-07; put them back.
+for (const a of D.articles) {
+    const f = path.join(__dirname, '..', 'data', 'trivia_body', a.id + '.json');
+    const b = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
+    for (const [ui, t] of Object.entries(a.i18n || {})) t.body = b[ui] || '';
+}
 const LIST = process.argv.includes('--list');
 
 const CJK = '぀-ヿ㐀-䶿一-鿿豈-﫿';

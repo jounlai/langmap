@@ -643,6 +643,25 @@ function emit(name, obj) {
   return cur === next ? 0 : 1;
 }
 
+// One JSON file per key in data/<dir>/<key>.json; files for keys that are gone
+// are removed. Under --check, returns how many differ (written, extra or missing).
+function emitDir(dir, map) {
+  const d = path.join(OUT_DIR, dir);
+  if (!CHECK && !fs.existsSync(d)) fs.mkdirSync(d, { recursive: true });
+  const want = new Set(Object.keys(map).map((k) => k + '.json'));
+  let n = 0;
+  for (const [k, v] of Object.entries(map)) {
+    const f = path.join(d, k + '.json');
+    const body = JSON.stringify(v);
+    if (fs.existsSync(f) && fs.readFileSync(f, 'utf8') === body) continue;
+    if (CHECK) n++; else fs.writeFileSync(f, body);
+  }
+  if (fs.existsSync(d)) for (const f of fs.readdirSync(d)) {
+    if (f.endsWith('.json') && !want.has(f)) { if (CHECK) n++; else fs.unlinkSync(path.join(d, f)); }
+  }
+  return n;
+}
+
 function main() {
   if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
 
@@ -678,7 +697,26 @@ function main() {
     }
   }
 
+  // Split out what only one page needs, so a page decodes only that (PHP-FPM
+  // memory, 2026-12-07). The Word Map rows' descriptions (~12 MB of the ~31 MB
+  // file) are read only by that language's own page: one small file per row in
+  // data/wm_desc/. The word-order sentences were carried in both map files and
+  // are read only by the language pages: data/wordorder/<code>.json.
+  const desc = {};
+  for (const [c, l] of Object.entries(wm.langs)) {
+    if (l.meta && l.meta.description !== undefined) {
+      desc[c] = l.meta.description;
+      delete l.meta.description;
+    }
+  }
+  delete wm.wordorder;
+  delete hm.wordorder;
+
   let stale = 0;
+  stale += emitDir('wm_desc', desc);
+  // One file per language (the language pages read their own and a handful of
+  // relatives'), plus the ordered list of codes that have sentences.
+  stale += emitDir('wordorder', wordorder);
   stale += emit('wordmap_seo.json', wm);
   stale += emit('hanmap_seo.json', hm);
   stale += emit('meta_i18n_seo.json', metaI18n);
@@ -706,6 +744,7 @@ function main() {
   stale += emit('names_seo.json', { wordmap: nameFields(wm.langs), hanmap: nameFields(hm.langs) });
   stale += emit('common_seo.json', {
     uiLangNames,
+    woCodes: Object.keys(wordorder).filter((c) => wordorder[c] && wordorder[c].length),
     words: wm.words.filter((w) => w.id).map((w) => ({ id: w.id, label: w.label || {} })),
   });
 

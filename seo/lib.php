@@ -2520,6 +2520,36 @@ function seo_home(string $ui): string
     return '/?ui=' . $ui;
 }
 
+/**
+ * A Word Map row's description ({ui: text}), from data/wm_desc/<code>.json.
+ * Only the row's own page shows it, so it is kept out of wordmap_seo.json
+ * (it was ~12 MB of that file, decoded on every page). [] if missing.
+ */
+function seo_wm_desc(string $code): array
+{
+    if (!preg_match('/^[a-z0-9_]+$/', $code)) return [];
+    $path = SEO_DATA_DIR . '/wm_desc/' . $code . '.json';
+    if (!is_file($path)) return [];
+    $data = json_decode((string) file_get_contents($path), true);
+    return is_array($data) ? $data : [];
+}
+
+/**
+ * One language's word-order sentences, from data/wordorder/<code>.json
+ * (cached). A language page reads its own and those of the few languages it
+ * compares with, instead of all ~220 (~47 MB decoded). The codes that have
+ * sentences are common_seo.json's woCodes. [] if missing.
+ */
+function seo_wo(string $code): array
+{
+    static $cache = [];
+    if (isset($cache[$code])) return $cache[$code];
+    if (!preg_match('/^[a-z0-9_]+$/', $code)) return [];
+    $path = SEO_DATA_DIR . '/wordorder/' . $code . '.json';
+    $data = is_file($path) ? json_decode((string) file_get_contents($path), true) : null;
+    return $cache[$code] = is_array($data) ? $data : [];
+}
+
 /** Load + cache a JSON data file. Returns [] if missing. */
 function seo_data(string $which): array
 {
@@ -5108,8 +5138,9 @@ function seo_comparisons(string $map, string $code, string $ui,
     //                wordorder (closeness-agnostic).
     //   (b) CLOSE  — anchor + the top 4 closest relatives by family closeness
     //                that also carry a wordorder entry.
-    $allWo = $wordorder ? ($wmData['wordorder'] ?? ($hmData['wordorder'] ?? [])) : [];
-    $woHas = fn(string $c): bool => !empty($allWo[$c]);
+    $woCodes = $wordorder ? (seo_data('common')['woCodes'] ?? []) : [];
+    $woSet = array_flip($woCodes);
+    $woHas = fn(string $c): bool => isset($woSet[$c]);
 
     // Resolve a candidate's family / name / SEO-link from whichever map has it.
     $famLevelsOf = function (string $c) use ($wmLangs, $hmLangs): array {
@@ -5144,8 +5175,8 @@ function seo_comparisons(string $map, string $code, string $ui,
         $selfLevels = $famLevelsOf($code);
         if ($selfLevels) {
             $scored = [];
-            foreach ($allWo as $c => $sents) {
-                if ($c === $code || !$sents) continue;
+            foreach ($woCodes as $c) {
+                if ($c === $code) continue;
                 $score = seo_family_closeness($selfLevels, $famLevelsOf((string) $c));
                 if ($score < 1) continue;
                 $scored[] = ['c' => (string) $c, 's' => $score, 'n' => $woName((string) $c)];
@@ -5265,7 +5296,7 @@ function seo_comparisons(string $map, string $code, string $ui,
         }
         foreach ($woCols as $sc) {
             if ($sc === $code) continue;
-            foreach (($allWo[$sc] ?? []) as $s) {
+            foreach (seo_wo($sc) as $s) {
                 $id = $s['id'] ?? null; if ($id === null) continue;
                 if (!isset($sentIndex[$id])) {
                     $sentIndex[$id] = ['title' => $s['title'] ?? '', 'order' => $orderN++, 'segs' => []];
@@ -5335,9 +5366,9 @@ function seo_comparisons(string $map, string $code, string $ui,
         // Label each sentence in the page's language (its own row of the same
         // sentence), then English; the stored titles are Japanese or English
         // source titles and showed in every UI (r25).
-        $woText = function (string $c, $id) use ($allWo): string {
+        $woText = function (string $c, $id): string {
             static $byId = [];
-            if (!isset($byId[$c])) { $byId[$c] = []; foreach (($allWo[$c] ?? []) as $r) if (isset($r['id'])) $byId[$c][$r['id']] = $r['segs'] ?? []; }
+            if (!isset($byId[$c])) { $byId[$c] = []; foreach (seo_wo($c) as $r) if (isset($r['id'])) $byId[$c][$r['id']] = $r['segs'] ?? []; }
             $segs = $byId[$c][$id] ?? null; if (!$segs) return '';
             $parts = array_values(array_filter(array_map(fn($g) => preg_replace('/[\x{200B}-\x{200D}\x{2060}]/u', '', explode('|', (string) ($g[1] ?? ''))[0]), $segs), 'strlen'));   // drop the |transliteration and zero-width marks
             $sp = preg_match('/^(ja|zh|yue|th|lo|km|my)(_|$)/', $c) ? '' : ' ';

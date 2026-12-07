@@ -79,7 +79,7 @@ function seo_render_wordmap_lang(array $data, string $code, string $ui): void
     $name = seo_pick($lang['names'] ?? [], $ui) ?: ($lang['name'] ?? $code);
     $native = $lang['native'] ?? '';
     $meta = $lang['meta'] ?? [];
-    $desc = seo_pick($meta['description'] ?? [], $ui);
+    $desc = seo_pick(seo_wm_desc($code), $ui);
 
     $canonical = SEO_SITE . seo_path($ui, 'wordmap', $code);
     $altPath = '/wordmap/' . rawurlencode($code);
@@ -306,7 +306,7 @@ $goods_photo = '/assets/tshirts/tshirt-' . (crc32($code) % 3) . '.jpg'; ?>
     seo_comparisons(
         'wordmap', $code, $ui,
         $data, $hm,
-        $data['wordorder'][$code] ?? []
+        seo_wo($code)
     );
     seo_related_links('wordmap', $code, $name, $data['langs'], $hm['langs'] ?? [], $ui);
     seo_foot($ui);

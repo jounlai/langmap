@@ -228,17 +228,25 @@ At 256 MB **every trivia article returned 500** and the Han Map pages had less
 than 20 MB to spare. Set **512 MB**:
 
 2026-12-07: production was still at 256 MB: all 63 Han Map articles and some
-Han Map language pages (/en/hanmap/ko) returned 500. Two changes since:
-- Pages no longer decode a whole map file for a few fields. The UI-language
-  names and word labels come from `data/common_seo.json` (~76 KB), and the name
-  and ISO fields that `seo_lang_aliases()` / `seo_lang_attr()` /
-  `seo_iso_short()` read come from `data/names_seo.json` (~0.8 MB). Both are
-  written by `tools/export_seo_data.js`. A Han Map article now peaks at ~123 MB
-  (was ~294 MB). Language pages still decode both map files for their
-  comparison tables: ~230–250 MB.
-- `index.php` raises `memory_limit` to 512M with `ini_set` when it is lower.
-  That only works if the pool does not pin the value with `php_admin_value`,
-  so the pool setting below is still the real fix.
+Han Map language pages (/en/hanmap/ko) returned 500. Since then a page decodes
+only what it shows. `tools/export_seo_data.js` / `export_trivia_seo.js` write:
+- `data/common_seo.json` (~80 KB): UI-language names, word labels, and
+  `woCodes` (the codes that have word-order sentences). Read on every page.
+- `data/names_seo.json` (~0.8 MB): the name fields and `meta.iso6393` of both
+  maps, for `seo_lang_aliases()` / `seo_lang_attr()` / `seo_iso_short()`.
+- `data/wm_desc/<code>.json`: a Word Map row's description (`seo_wm_desc()`),
+  ~12 MB that used to sit in wordmap_seo.json.
+- `data/wordorder/<code>.json`: word-order sentences (`seo_wo()`), formerly a
+  copy in each map file (~47 MB decoded).
+- `data/trivia_body/<id>.json`: an article's body per UI (`seo_tri_body()`);
+  trivia_seo.json keeps title, summary and `b: 1` where a body exists.
+
+Peaks after (fresh process each): Han Map article ~29 MB (was ~294),
+Word Map article ~94 MB, word page ~98 MB, Han Map language page ~108 MB
+(was ~246), Word Map language page ~118 MB (was ~232), indexes ≤ 86 MB.
+Rendered HTML was checked identical on 1,479 pages. `index.php` also raises
+`memory_limit` to 512M with `ini_set` when lower; that only works if the pool
+does not pin the value with `php_admin_value`.
 
 ```bash
 # Option 1: Edit php.ini

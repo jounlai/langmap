@@ -173,18 +173,42 @@ function main() {
   }
   const missing = [...referenced].filter((c) => !names[c]);
 
-  const out = { articles: all, tags, names, calHist: histCalendars(), uiLangs: UI_LANGS };
+  // The article bodies (~25 MB of ~27 MB) go to one file per article,
+  // data/trivia_body/<id>.json ({ui: body}): only that article's page reads
+  // them, and decoding all of them on every trivia page took Han Map articles
+  // past PHP-FPM's memory_limit (2026-12-07). trivia_seo.json keeps title and
+  // summary, plus b: 1 where the UI has a body (seo_tri_text's fallback).
+  const bodies = {};
+  const slim = all.map((a) => {
+    const i18n = {};
+    for (const [ui, t] of Object.entries(a.i18n || {})) {
+      const { body, ...rest } = t;
+      if (body) { (bodies[a.id] = bodies[a.id] || {})[ui] = body; rest.b = 1; }
+      i18n[ui] = rest;
+    }
+    return { ...a, i18n };
+  });
+  const out = { articles: slim, tags, names, calHist: histCalendars(), uiLangs: UI_LANGS };
+  const BODY_DIR = path.join(OUT_DIR, 'trivia_body');
+  const bodyFiles = Object.entries(bodies).map(([id, b]) => [path.join(BODY_DIR, id + '.json'), JSON.stringify(b)]);
+  const want = new Set(bodyFiles.map(([f]) => path.basename(f)));
+  const extra = fs.existsSync(BODY_DIR) ? fs.readdirSync(BODY_DIR).filter((f) => f.endsWith('.json') && !want.has(f)) : [];
   // --check: compare with the committed export instead of writing it. The SEO
   // trivia pages served a month-old text because nobody re-ran this (r26).
   if (process.argv.includes('--check')) {
     const f = path.join(OUT_DIR, 'trivia_seo.json');
     const cur = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
-    const stale = cur === JSON.stringify(out) ? 0 : 1;
+    let stale = cur === JSON.stringify(out) ? 0 : 1;
+    for (const [bf, body] of bodyFiles) if (!fs.existsSync(bf) || fs.readFileSync(bf, 'utf8') !== body) stale++;
+    stale += extra.length;
     console.log(`stale: ${stale}`);
     if (stale) console.log('  run: node tools/export_trivia_seo.js');
     process.exit(0);
   }
   fs.writeFileSync(path.join(OUT_DIR, 'trivia_seo.json'), JSON.stringify(out));
+  if (!fs.existsSync(BODY_DIR)) fs.mkdirSync(BODY_DIR, { recursive: true });
+  for (const [bf, body] of bodyFiles) if (!fs.existsSync(bf) || fs.readFileSync(bf, 'utf8') !== body) fs.writeFileSync(bf, body);
+  for (const f of extra) fs.unlinkSync(path.join(BODY_DIR, f));
 
   const coverage = {};
   for (const ui of UI_LANGS) coverage[ui] = all.filter((a) => a.i18n[ui] && a.i18n[ui].body).length;

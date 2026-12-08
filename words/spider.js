@@ -1034,7 +1034,7 @@ WORDS.spider = {
     ia: ["aranea", "aˈranea"],  // From Latin arānea or Greek ἀράχνη.
     iba: ["empelawa", "əmpəlawaʔ"],
     id: ["laba-laba", "ˌlaba ˈlaba"],
-    ik: ["aasrivak", "aːsʐivak"],
+    ik: ["aasrivak", "aːʂivak"],
     ilo: ["lawwa", "lawwa"],
     inh: ["гизг", "ɡizɡ"],
     is: ["könguló", "ˈkʰœiŋkʏˌlou"],  // From Old Norse kǫngurváfa; the first element is from Proto-Germanic *kang-.

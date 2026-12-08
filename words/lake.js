@@ -590,7 +590,7 @@ WORDS.lake = {
     cdo: ["湖", "hu˥˧"],  // lexibank liusinitic (Liu et al. 2007) Fuzhou 湖 hu53; en.wiktionary 湖 zh-pron (Fuzhou /hu⁵³/)
     ce: ["ӏам", "ʕaːm"],  // IDS Іам (Chechen, lake); NorthEuraLex ӏам [ʡəm]; en.wiktionary ӏам (Chechen noun: lake; IPA /ˈʕaːm/)
     ceb: ["lanaw", "ˈlanaw"],  // Wiktionary entry lanaw 'a lake'; ABVD Cebuano (#153) lanaw
-    cgg: ["enyanja", "eɲandʒa"],  // lexibank tls (Tanzania Language Survey) Rukiga enyanja "lake"
+    cgg: ["enyanja", "eɲaɲdʒa"],  // lexibank tls (Tanzania Language Survey) Rukiga enyanja "lake"
     chr: ["ᎥᏓᎵ", "ə̃ːdaːlĩ"],  // Wiktionary ᎥᏓᎵ (Cherokee, 'lake, pond'; IPA /ə̃̀ːdàːlĩ́/ citing Feeling 1975 p.46; tones dropped per row style)
     cjy: ["湖", "xu˩"],  // lexibank liusinitic (Liu et al. 2007) Taiyuan 湖; en.wiktionary 湖 zh-pron (Taiyuan /xu¹¹/)
     clk: ["tu55wi55", "tu˥˥wi˥˥"],  // lexibank suntb Idu tu⁵⁵wi⁵⁵ lake; sagartst Deng_Yidu same form
@@ -846,8 +846,8 @@ WORDS.lake = {
     nv: ["beʼekʼid", "pèʔèkʼìt"],  // Wiktionary beʼekʼid (Navajo, 'lake, pond')
     ny: ["nyanja", "ɲandʒa"],  // en.Wiktionary Chichewa entry "nyanja" (large body of water, especially a lake) + sawkatokaleya Chewa LAKE nyanja
     nym: ["nyanza", "ɲanza"],  // tls Nyamwezi LAKE nyanza
-    nyn: ["enyanja", "eɲandʒa"],  // lexibank tls (Tanzania Language Survey) Runyankore enyanja "lake"
-    nyo: ["enyanja", "eɲandʒa"],  // Wiktionary entry enyanja (Nyoro; big lake); lexibank tls (Tanzania Language Survey) Runyoro enyanja "lake"
+    nyn: ["enyanja", "eɲaɲdʒa"],  // lexibank tls (Tanzania Language Survey) Runyankore enyanja "lake"
+    nyo: ["enyanja", "eɲaɲɟa"],  // Wiktionary entry enyanja (Nyoro; big lake); lexibank tls (Tanzania Language Survey) Runyoro enyanja "lake"
     oc: ["lac", "lak"],  // en.Wiktionary Occitan entry "lac" + IPA [lak]
     och: ["湖", "*[ɡ]ˤa"],  // lexibank sagartst Old Chinese 'the lake' *[g]ˤa; ABVD Old Chinese lake; en.wiktionary 湖 zh-pron (Baxter–Sagart /*[ɡ]ˤa/)
     olo: ["järvi", "ˈjærvi"],  // Wiktionary entry järvi (Livvi: lake), IPA /ˈjærʋi/; NorthEuraLex järvi

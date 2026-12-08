@@ -912,7 +912,7 @@ WORDS.monday = {
     haw: ["Pōʻakahi", "poːʔakahi"],  // pō "day" + ʻakahi "first": day one.
     mi: ["Mane", "mane"],  // From English Monday, which Te Aka notes refers to the moon; the newer coinage Rāhina, "moon day", is also used.
     qu: ["killachaw", "kiˈʎatʃaw"],  // killa "moon" + p'unchaw "day".
-    fj: ["siga Moniti", "siŋa moniti"],  // siga "day" + Moniti, from English Monday (Wiktionary, spelled Siga Monite).
+    fj: ["Siga Moniti", "siŋa moniti"],  // siga "day" + Moniti, from English Monday (Wiktionary, spelled Siga Monite).
     hi: ["सोमवार", "soːmʋaːɾ"],  // From Sanskrit somavāra, "moon day".
     bn: ["সোমবার", "ʃombaɾ"],  // From Sanskrit somavāra, "moon day".
     ur: ["پیر", "piːɾ"],  // The same word as pīr "elder; Sufi saint", from Persian; somvār "moon day" is chiefly Indian.

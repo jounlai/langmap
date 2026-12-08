@@ -400,7 +400,7 @@ WORDS.many = {
     xct: "plain",
     xct_litpr: "plain",
     xh: "jingi",
-    yi: "polhus",
+    yi: "plain",
     yo: "plain",
     yrl: "plain",
     yue: "duo",
@@ -425,6 +425,9 @@ WORDS.many = {
     zh_xa: "duo",
     zh_zz: "duo",
     zu: "jingi",
+  },
+  family2: {
+    yi: "polhus",
   },
   routes: {
     duo: {"color":"#dc2626","emoji":"🏮","en":"Chinese 多 duō (多, дуә)","ja":"中国語 多 duō (多, дуә)","ko":"중국어 多 duō (多, дуә)","zh":"汉语 多 duō (多, дуә)","yue":"漢語 多 duō (多, дуә)","vi":"tiếng Hán 多 duō (多, дуә)","th":"ภาษาจีน 多 duō (多, дуә)","id":"Tionghoa 多 duō (多, дуә)","hi":"चीनी 多 duō (多, дуә)","de":"chinesisch 多 duō (多, дуә)","fr":"le chinois 多 duō (多, дуә)","it":"il cinese 多 duō (多, дуә)","es":"el chino 多 duō (多, дуә)","pt":"o chinês 多 duō (多, дуә)","ru":"китайское 多 duō (多, дуә)","uk":"китайське 多 duō (多, дуә)","ar":"الصينية 多 duō (多، дуә)","he":"הסינית 多 duō (多, дуә)","sw":"Kichina 多 duō (多, дуә)"},
@@ -788,7 +791,7 @@ WORDS.many = {
     xct: ["མང་པོ", "maŋpo"],  // Wiktionary Tibetan མང་པོ "many, much" (/*maŋ.po/); suntb WT 多 maŋ po
     xct_litpr: ["མང་པོ", "maŋpo"],  // Wiktionary Tibetan མང་པོ "many, much" /maŋ˩˨.poˑ/ (reading, tone dropped per row)
     xh: ["ninzi", "niːnzi"],  // Wiktionary xh "-nînzi" (many); stem without hyphen like row khulu; penult length per row
-    yi: ["פֿיל", "fil"],  // Wiktionary Yiddish פֿיל adj. 'many, much'; Yiddish Swadesh list many = fil, a sakh; IPA from YIVO spelling
+    yi: ["אַ סך / פֿיל", "a ˈsaχ / fil"],  // Wiktionary Yiddish פֿיל usage note: not inflected, used only in set phrases (ווי פֿיל, צו פֿיל), otherwise אַ סך is used; Yiddish Swadesh list many = fil, a sakh; Wiktionary אַ סך [a ˈsaχ] (YIVO) (review 891)
     yo: ["púpọ̀", "k͡púk͡pɔ̀"],  // Wiktionary yo "púpọ̀" (large quantity; numerous ones) /k͡pú.k͡pɔ̀/
     yrl: ["reta", "ɾeta"],  // TuLeD (Nheengatu) reta MANY
     yue: ["多", "tɔː˥"],  // Wiktionary Module:dialect synonyms/zh/多/many Guangzhou 多; liusinitic Guangzhou 多; IPA Wiktionary 多 /tɔː⁵⁵/

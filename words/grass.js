@@ -675,7 +675,7 @@ WORDS.grass = {
     en_za: ["grass", "ɡɹɑːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, from the r
     enm: ["gras", "ɡras"],  // Wiktionary Middle English 'gras' /ɡras/ 'a grass'; ME Swadesh list gras /ɡras/; IDS ME gras
     eo: ["herbo", "ˈherbo"],  // en.Wiktionary Esperanto entry herbo "grass (1st sense)"; en.Wiktionary translation table (English grass)
-    ers: ["ȵi", "ȵi˥˥"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Ersu ȵi⁵⁵ [grass]; row cells match this list (7/9)
+    ers: ["ȵi", "ɲi˥˥"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Ersu ȵi⁵⁵ [grass]; row cells match this list (7/9)
     es: ["hierba", "ˈʝeɾβa"],  // en.Wiktionary hierba "grass" (sense tagged Spain) /ˈʝeɾba/, [ˈɟ͡ʝeɾ.β̞a]; IDS hierba (first), IE-CoR, NorthEuraLex, SABOR GRASS
     es_an: ["hierba", "ˈʝeɾβa"],  // en.Wiktionary hierba "grass" (sense tagged Spain) /ˈʝeɾba/, [ˈɟ͡ʝeɾ.β̞a]; IDS hierba (first), IE-CoR, NorthEuraLex, SABOR GRASS
     es_cr: ["zacate", "saˈkate"],  // en.Wiktionary zacate "grass; forage" (tagged Central America, Mexico) /saˈkate/ (seseo)
@@ -975,7 +975,7 @@ WORDS.grass = {
     tg: ["сабза", "sabza"],  // Wiktionary (Tajik entry) /sabza/ "grass"; Wiktionary translation table
     th: ["หญ้า", "jaː˥˩"],  // English Wiktionary "หญ้า" n. grass, /jaː˥˩/; ABVD jaː³, IDS ja:.3, WOLD yâa.
     ti: ["ሳዕሪ", "saʕri"],  // en.Wiktionary ሳዕሪ "grass"
-    tiw: ["pitarika", "pit̪aɻika"],  // en.Wiktionary Tiwi entry pitarika "grass"; en.Wiktionary translation table (English grass); Johansson pit̪aɻika GRASS (IPA)
+    tiw: ["pitarika", "pitaɾika"],  // en.Wiktionary Tiwi entry pitarika "grass"; en.Wiktionary translation table (English grass); Johansson pit̪aɻika GRASS (IPA)
     tk: ["ot", "ot"],  // en.Wiktionary Turkmen ot "grass" /ot/ (fire is ot /oːt/); Robbeets Altaic (lexibank), Savelyev Turkic (lexibank)
     tkl: ["mutia", "mutia"],  // Wiktionary translation table (Tokelauan) mutia; ABVD Tokelau mutia
     tkr: ["окӏ", "okʼ"],  // IDS Tsakhur окІ "grass"

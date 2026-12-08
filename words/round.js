@@ -407,7 +407,7 @@ WORDS.round = {
     ani: ["гургума", "ɡurɡuma"],  // IDS Andi гургума 'round'
     aqc: ["гуккиттут", "ɡukːitːut"],  // WOLD Archi gukːitːut 'round'; IDS Archi гуккиттут
     ar: ["مستدير", "mustadiːr"],  // en.Wiktionary مستدير (Arabic): round; NorthEuraLex مستدير; first in en "round" table
-    arn: ["chüngküz", "tʃɨŋkɨθ"],  // WOLD/SABOR chüngküz 'round'; IDS čɨnkɨθ; Johansson tʃɯn̪kɯθ
+    arn: ["chüngküz", "tʃɨŋkɨð"],  // WOLD/SABOR chüngküz 'round'; IDS čɨnkɨθ; Johansson tʃɯn̪kɯθ
     as: ["গোল", "ɡʊl"],  // Wiktionary গোল /ɡʊl/ "round, spherical"; IE-CoR gûl [ɡ ʊ l]
     ast: ["redondu", "reˈðondu"],  // en.Wiktionary Asturian redondu "round"; IPA from spelling (row style)
     av: ["гургинаб", "ɡurɡinab"],  // IDS Avar гургинаб; en.Wiktionary en "round" table гургинаб

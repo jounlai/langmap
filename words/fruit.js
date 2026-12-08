@@ -803,7 +803,7 @@ WORDS.fruit = {
     pl: ["owoc", "ˈɔvɔts"],  // Wiktionary entry owoc "fruit"; IE-CoR owoce; IDS
     plg: ["hala", "hala"],  // IDS Pilagá hal-a "fruit"
     pll: ["ɓleː", "ɓleː"],  // Deepadung et al. Palaung survey (lexibank/deepadungpalaung) Namhsan ɓleː (fruit) — the doculect of the row's eat hɔm, water ʔoːm; nagarajakhasian Palaung ple.
-    pmi: ["sẽ35su̵53", "sẽ˧˥su̵˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Pumi (Taoba) sẽ³⁵su̵⁵³ fruit (row matches this list)
+    pmi: ["sẽ35su̵53", "sẽ˧˥sʉ˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui), Pumi (Taoba) sẽ³⁵su̵⁵³ fruit (row matches this list)
     pnb: ["پھل", "pʰəl"],  // Wiktionary entry Punjabi ਫਲ "fruit", Shahmukhi spelling پھل
     pon: ["wah", "waː"],  // Wiktionary wah (Pohnpeian, "(botany) a flower or fruit"), IPA /wɐː/ written with a as the row does (mwahu mʷaːu); ABVD wah; DiACL wā
     pqm: ["minkasik", "minkasik"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org/dictionary/…) minkasik, noun inanimate, 'fruit'
@@ -859,7 +859,7 @@ WORDS.fruit = {
     syc: ["ܦܐܪܐ", "peːraː"],  // en.wiktionary Classical Syriac ܦܐܪܐ pēʾrā [pe(ʔ)rɑ] first gloss "fruit"
     ta: ["பழம்", "paɻam"],  // Wiktionary பழம் (Tamil noun 'ripe fruit (or fruit in general)', IPA /pɐɻɐm/)
     tab: ["йимиш", "jimiʃ"],  // IDS Tabasaran (Southern dialect) йимиш "fruit"; translation table йимиш
-    tar: ["raká", "raka"],  // Lionnet (Central Tarahumara) raká "fruit"
+    tar: ["raká", "ɾaka"],  // Lionnet (Central Tarahumara) raká "fruit"
     te: ["పండు", "paɳɖu"],  // Wiktionary పండు (Telugu noun, 1st gloss 'fruit (botany)')
     tet: ["fuan", "fuan"],  // Wiktionary fuan (Tetum, 1st gloss fruit); ABVD fuan
     tg: ["мева", "meva"],  // Wiktionary entry Tajik мева "fruit"

@@ -881,7 +881,7 @@ WORDS.laugh = {
     ne: ["हाँस्नु", "ɦãːsnu"],  // Wiktionary (Nepali entry) [ɦä̃snu] "to laugh"; IE-CoR
     ngl: ["otheya", "otʰeja"],  // Webonary Lomwe (SIL 2017) dictionary (cloud-api.webonary.org): otheya 'laugh' (v); o- infinitive as row olya
     niu: ["kata", "kata"],  // ABVD, Walworth Niuean kata 'to laugh'
-    njo: ["menü", "mənɯ"],  // Wiktionary Chungli Ao menü 'to laugh' [mə˧.nɯ˧] + translation table; marrisonnaga menü; tones dropped as in the row
+    njo: ["menü", "menə"],  // Wiktionary Chungli Ao menü 'to laugh' [mə˧.nɯ˧] + translation table; marrisonnaga menü; tones dropped as in the row
     nl: ["lachen", "ˈlɑxə"],  // Wiktionary Dutch 'lachen' /ˈlɑxə(n)/ 'to laugh'; Swadesh list lachen ˈlɑxə; IDS/IE-CoR/NorthEuraLex lachen
     nl_be: ["lachen", "ˈlɑxən"],  // Wiktionary Dutch 'lachen' /ˈlɑxə(n)/ 'to laugh'; Swadesh list lachen ˈlɑxə; IDS/IE-CoR/NorthEuraLex lachen. Belgian Dutch: same words; row style: eten [ˈeːtən], zout [zɔut], regen [ˈreːɣən], zonnebloe
     nn: ["le", "leː"],  // Wiktionary Nynorsk 'le' /leː/ intransitive 'to laugh'; IE-CoR Nynorsk le [lɛː]
@@ -1020,7 +1020,7 @@ WORDS.laugh = {
     vi_c: ["cười", "kɨj˦˨"],  // English Wiktionary "cười" to laugh, Huế [kɨj˦˩]; row huyền ˦˨.
     vi_nom: ["唭", "kɨəj˨˩"],  // English Wiktionary "cười" headword Nôm (唭, 𱕍) — first listed.
     vi_s: ["cười", "kɨj˨˩"],  // English Wiktionary "cười" to laugh, Saigon [kɨj˨˩].
-    vmw: ["ottheya", "otːʰeja"],  // en.Wiktionary Appendix:Bantu Swadesh lists: Makhuwa ottheya to laugh; tt=[tː] as row ratteene [ɾatːeːne]
+    vmw: ["ottheya", "otʰːeja"],  // en.Wiktionary Appendix:Bantu Swadesh lists: Makhuwa ottheya to laugh; tt=[tː] as row ratteene [ɾatːeːne]
     vo: ["smilön", "smiˈløn"],  // en.Wiktionary Volapük entry smilön "to laugh"; en.Wiktionary translation table (English laugh)
     vro: ["naardma", "ˈnɑːrdmɑ"],  // en.Wiktionary Võro naardma "to laugh"; IPA derived in row style (magama ˈmɑɡɑmɑ)
     wa: ["rire", "ʁiːʁ"],  // en.Wiktionary Walloon rire "to laugh" /ʀiːʀ/ (ʁ as row); IE-CoR rîre [ʁiːʁ]

@@ -1032,7 +1032,7 @@ WORDS.saturday = {
     hil: ["Sábado", "ˈsabado"],  // Borrowed from Spanish sábado, ultimately from Hebrew שַׁבָּת.
     tly: ["şambə", "ʃambə"],  // Cognate with Persian شنبه.
     lus: ["Inrinni", "inrinni"],  // Literally 'preparing day', from inring 'to prepare' and ni 'day'.
-    fj: ["siga Vakarauwai", "siŋa βakarauwai"],  // Siga is 'day'; the source does not gloss Vakarauwai.
+    fj: ["Siga Vakarauwai", "siŋa βakarauwai"],  // Siga is 'day'; the source does not gloss Vakarauwai.
     sd: ["ڇنڇر", "tʃʰəɲtʃʰəru"],  // The same word names the planet Saturn; from Sanskrit *śanaiścara 'slow-moving; Saturn'.
     kbd: ["щэбэт", "ɕabat"],  // Borrowed from Georgian შაბათი, from Hebrew שבת.
     zag: ["sabit", "sabit"],  // From Arabic السبت, ultimately Hebrew שבת.

@@ -865,7 +865,7 @@ WORDS.heavy = {
     nij: ["babehat", "babehat"],  // ABVD babehat; Smith Borneo babehat [b a b e h a t] (Ngaju)
     nio: ["сәӈкутуо", "səŋkutʷo"],  // NEL сәӈкутуо (Nganasan "heavy") [s ə ŋ k u tʷ o]
     niu: ["mamafa", "mamafa"],  // ABVD mamafa (Niue, heavy)
-    njo: ["taret", "taret"],  // lexibank marrisonnaga (Marrison 1967) Ao Chungli ta◦ret (heavy); peirosst Ao-Chungli taret
+    njo: ["taret", "taɹet"],  // lexibank marrisonnaga (Marrison 1967) Ao Chungli ta◦ret (heavy); peirosst Ao-Chungli taret
     nl: ["zwaar", "zʋaːr"],  // Wiktionary Dutch 'zwaar' /zʋaːr/ 'heavy, hefty' (first sense); Dutch Swadesh list; IDS/IE-CoR/NorthEuraLex/WOLD zwaar
     nl_be: ["zwaar", "zwaːr"],  // Wiktionary Dutch 'zwaar' /zʋaːr/ 'heavy, hefty' (first sense); Dutch Swadesh list; IDS/IE-CoR/NorthEuraLex/WOLD zwaar; w as row water [ˈwaːtər]
     nmf: ["kharit", "kʰarit"],  // lexibank marrisonnaga (Marrison 1967) Tangkhul kha◦rit (heavy); peirosst Tangkul kharit; sagartst Naga_Ukhrul kʰə+rit

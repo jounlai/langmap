@@ -1072,7 +1072,7 @@ WORDS.tuesday = {
     sn: ["Chipiri", "tʃipiri"],  // 'Second'.
     zza: ["sêşeme", "seːʃɛme"],  // From Persian سه‌شنبه 'third day'.
     sco: ["Tysday", "ˈtəizde"],
-    fj: ["siga Tusite", "siŋa tusite"],  // siga 'day' + English Tuesday.
+    fj: ["Siga Tusite", "siŋa tusite"],  // siga 'day' + English Tuesday.
     vec: ["marti", "ˈmarti"],
     rm: ["mardi", "ˈmardi"],
     kum: ["талатгюн", "talatˈɡyn"],

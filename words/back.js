@@ -788,7 +788,7 @@ WORDS.back = {
     mns: ["сыс", "sɪs"],  // NEL сыс (Northern Mansi "back"); IDS sɨs
     moh: ["óhswaʼ", "óhswaʔ"],  // Wiktionary óhswaʼ "back" (ohná꞉ken is "back, behind")
     mpj: ["jarna", "caɳa"],  // lexibank bowernpny (Bowern Pama-Nyungan database) Martu Wangka jarna 'back' (dataset matches the row: jikirnu, nyangu, jarlu, japu, warta, pilurnpa). j → c, rn → ɳ as in the row
-    mqy: ["wekur", "vekur"],  // ABVD wekur (Manggarai, back)
+    mqy: ["wekur", "vəkur"],  // ABVD wekur (Manggarai, back)
     mr: ["पाठ", "paːʈʰ"],  // Wiktionary entry Marathi पाठ (f) "back (rear of the body)"; IE-CoR pāṭha
     mra: ["cəʔ dup", "cəʔ dup"],  // IDS (lexibank/ids) Mlabri cəʔ dup (back) — the list of the row's eat ʔə, see mʌc, big diŋ.
     mrj: ["туп", "tup"],  // NEL туп (Hill Mari "back")
@@ -812,7 +812,7 @@ WORDS.back = {
     nij: ["likut", "likut"],  // ABVD likut (Dayak Ngaju, back)
     nio: ["мәку", "məku"],  // NEL мәку (Nganasan "back")
     niv: ["кыдр̌", "kɨdr̥"],  // NorthEuraLex Nivkh кыдр̌ [k ɨ d r̥] 'back' (the row follows NorthEuraLex: тамк, чаӽ, пила, урла, рад); English Wiktionary кыдр (Nivkh) 'back' /kɤdr/ (same word without the ř diacritic). ř → r̥ as in
-    njo: ["terongdong", "teroŋdoŋ"],  // en.wiktionary entry terongdong, Chungli Ao (back of a living being); marrisonnaga Ao Chungli te◦rong◦tong (also te◦pe◦rem); LSI AO te-roṅtoṅ
+    njo: ["terongdong", "teɹoŋdoŋ"],  // en.wiktionary entry terongdong, Chungli Ao (back of a living being); marrisonnaga Ao Chungli te◦rong◦tong (also te◦pe◦rem); LSI AO te-roṅtoṅ
     nl: ["rug", "rʏx"],  // Wiktionary Dutch 'rug' /rʏx/ 'back, backside' (first sense); Dutch Swadesh list rug /rʏx/; IDS/IE-CoR/NorthEuraLex/WOLD rug
     nl_be: ["rug", "rʏx"],  // Wiktionary Dutch 'rug' /rʏx/ 'back, backside' (first sense); Dutch Swadesh list rug /rʏx/; IDS/IE-CoR/NorthEuraLex/WOLD rug
     nmf: ["khumkor", "kʰumkor"],  // lexibank marrisonnaga (Marrison 1967) Tangkhul khum◦kor back (of the body); LSI TANGKHUL k'um-k'or
@@ -949,7 +949,7 @@ WORDS.back = {
     xal: ["нурһн", "nurˈʁən"],  // Wiktionary нурһн (Kalmyk noun "back, spine"), IPA /nurˈʁən/; NEL нурһн
     xkz: ["kê", "keː"],  // en.wiktionary entry ཀཱེ, Kurtöp (back), romanization kê, [kéː] (tone dropped as in the row)
     xog: ["omugongo", "omuɡoŋɡo"],  // lexibank tls (Tanzania Language Survey) Lusoga omugongo "back"
-    xpr: ["pušt", "puʃt"],  // IE-CoR Parthian pušt [p ʊ ʃ t]
+    xpr: ["pušt", "pʊʃt"],  // IE-CoR Parthian pušt [p ʊ ʃ t]
     yi: ["רוקן", "ˈrʊkn̩"],  // Wiktionary Yiddish רוקן /ˈʁʊkn̩/ 'back (the rear of body)' (noun, etymology 1); Yiddish Swadesh list 'פּלייצע, רוקן'; Wiktionary 'back' translations. פּלייצע left out: its entry is 'shoulder'. r as ro
     yo: ["ẹ̀yìn", "ɛ̀jĩ̀"],  // Wiktionary Yoruba 'ẹ̀yìn' /ɛ̀.jĩ̀/ 'back; aftermath …' (noun, first sense back; also the back translation table)
     yrk: ["маха", "maxa"],  // Wiktionary маха (Tundra Nenets noun "back (body part)"); NEL маха; IDS maxa

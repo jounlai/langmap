@@ -748,7 +748,7 @@ WORDS.dry = {
     kpf: ["ararâŋ-", "ararɐŋ"],  // McElhanon 1967 (mcelhanonhuon): ararâŋ- "(it is) dry"
     kpj: ["irəbu", "irəbu"],  // IDS (lexibank ids) Karajá 'dry' irəbu
     kpv: ["кос", "kos"],  // NorthEuraLex кос (dry); IDS kos; en.wikt dry translations
-    kr: ["ngamdə", "nɡamdə"],  // WOLD Kanuri 'dry' ngámdə́ (segments n g a m d ɨ); Johansson ngamdə. Tones dropped per row.
+    kr: ["ngamdə", "ŋɡamdə"],  // WOLD Kanuri 'dry' ngámdə́ (segments n g a m d ɨ); Johansson ngamdə. Tones dropped per row.
     krc: ["къуру", "quˈru"],  // Wiktionary Karachay-Balkar къуру (dry); Savelyev ḳuru
     krj: ["mala", "mala"],  // ABVD/ABVD-Ph Kinaray-a mala (dry)
     krl: ["kuiva", "ˈkuiva"],  // NorthEuraLex (North Karelian) kuiva (dry)
@@ -932,7 +932,7 @@ WORDS.dry = {
     vi_s: ["khô", "kʰow˧"],  // Wiktionary khô, Saigon [kʰow˧˧]; ngang ˧ per row
     wal: ["mela", "mela"],  // Wiktionary dry translations: wal mela
     war: ["mara", "maˈra"],  // ABVD Waray-Waray mará (mamará) (dry)
-    wbp: ["linji", "linɟi"],  // Bowern 2012 Pama-Nyungan database (lexibank bowernpny): linji "dry"
+    wbp: ["linji", "liɲɟi"],  // Bowern 2012 Pama-Nyungan database (lexibank bowernpny): linji "dry"
     wbt: ["punyurr", "puɲur"],  // Bowern 2012 Pama-Nyungan database (lexibank bowernpny): punyurr "dry"
     wls: ["malo", "malo"],  // ABVD Uvea East malo ("Sèche") + Walworth
     wrh: ["buurrang", "ˈbuːraŋ"],  // Bowern 2012 Pama-Nyungan database (lexibank bowernpny): buurrang "dry"

@@ -960,7 +960,7 @@ WORDS.year = {
     olo: ["vuozi", "ˈvuozi"],  // Wiktionary entry vuozi (Livvi: year); NorthEuraLex vuozi
     om: ["waggaa", "waɡːaː"],  // en.wiktionary waggaa (Oromo noun: year)
     or: ["ବର୍ଷ", "bɔɾsɔ"],  // Wiktionary entry ବର୍ଷ (year)
-    orh: ["aŋŋanɪ", "aŋːanɪ"],  // WOLD aŋŋanɪ (Oroqen, the year); Johansson aŋŋanɪ; Robbeets Altaic (lexibank robbeetsaltaic) aŋŋane
+    orh: ["aŋŋanɪ", "aŋŋanɪ"],  // WOLD aŋŋanɪ (Oroqen, the year); Johansson aŋŋanɪ; Robbeets Altaic (lexibank robbeetsaltaic) aŋŋane
     os: ["аз", "az"],  // Wiktionary Ossetian аз (year) [ä́z̠]; IDS аз; IE-CoR az
     osp: ["anno", "ˈaɲo"],  // en.Wiktionary Old Spanish entry "anno" + IE-CoR anno
     osx: ["jār", "jaːr"],  // IE-CoR Old Saxon jâr [jaːr] year; Wiktionary 'year' translations Old Saxon gēr, jār. Macron as row bōm [boːm]

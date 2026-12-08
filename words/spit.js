@@ -586,7 +586,7 @@ WORDS.spit = {
     nci: ["chihcha", "ˈtʃiʔtʃa"],  // English Wiktionary chihcha (Classical Nahuatl) verb 'to spit on something', IPA /ˈt͡ʃiʔt͡ʃa/; also the Nahuatl translation under spit (verb)
     ne: ["थुक्नु", "tʰuknu"],  // Wiktionary entry Nepali थुक्नु "to spit"
     niu: ["anu", "anu"],  // ABVD anu (Niue, to spit)
-    njo: ["metsü", "mətsɯ"],  // en.wiktionary entry metsü, Chungli Ao (verb: to spit), [mə˥.tsɯ˥] (tones dropped); marrisonnaga Ao Chungli metsü-metsü
+    njo: ["metsü", "metsə"],  // en.wiktionary entry metsü, Chungli Ao (verb: to spit), [mə˥.tsɯ˥] (tones dropped); marrisonnaga Ao Chungli metsü-metsü
     nl: ["spuwen", "ˈspyu̯ə"],  // Wiktionary Dutch 'spuwen' /ˈspyu̯ə(n)/ 'to spit'; Dutch Swadesh list spuwen; IDS spuwen; Wiktionary 'spugen' (WOLD) is listed as its alternative form; final n dropped as row eten [ˈeːtə]
     nl_be: ["spuwen", "ˈspyu̯ən"],  // Wiktionary Dutch 'spuwen' /ˈspyu̯ə(n)/ 'to spit'; Dutch Swadesh list spuwen; IDS spuwen; Wiktionary 'spugen' (WOLD) is listed as its alternative form; final n kept as row eten [ˈeːtən]
     nn: ["spytta", "ˈspʏtːɑ"],  // Wiktionary Norwegian Nynorsk 'spytta' 'to spit'; Wiktionary 'spit' translations. IPA as row drikka [ˈdrɪkːɑ], sitja

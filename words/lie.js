@@ -732,7 +732,7 @@ WORDS.lie = {
     quz: ["siriy", "ˈsiɾij"],  // en.Wiktionary Quechua siriy 'to lie, to lie down'
     rad: ["đih", "ɗih"],  // Wiktionary lie translations (Rade: đih) + ABVD Rhade ɗih
     rap: ["moe", "moe"],  // ABVD Rapanui moe + IDS moe (lie down) + Walworth
-    rim: ["uraa", "uraː"],  // tls Nyaturuwil uraa "lie down"
+    rim: ["uraa", "uɾaː"],  // tls Nyaturuwil uraa "lie down"
     rmy: ["pašlol", "paʃlol"],  // DiACL Romani (Kelderash) pašlol, (Lovara) pašlol/pašjol (LIE (REST)), 3sg like row's bešel; IDS Romani pašliuv- 'lie down' (same root)
     rn: ["kuryama", "kuɾjama"],  // tls Rundi kuryama "lie down"
     ro: ["a se culca", "a se kulˈka"],  // WOLD 'lie down': a se culca; IDS fi culcat; Wiktionary culca 'to lie down, recline' /kulˈka/
@@ -776,7 +776,7 @@ WORDS.lie = {
     tr: ["yatmak", "jatˈmak"],  // Wiktionary yatmak /jatˈmak/ (to lie down); Savelyev yat-
     trn: ["epahi", "epahi"],  // IDS Trinitario (Gill 1983) 'epahi "lie down"; walkerarawakan epahi "to lie down"
     tsg: ["kulang", "kulaŋ"],  // ABVD Tausug (Jolo) kulang (to lie down)
-    ttj: ["kubyama", "kubjama"],  // tls Rutooro "lie down" (ku)byama + en.Wiktionary Tooro -byama "to lie down" /βjáːma/
+    ttj: ["kubyama", "kuβjama"],  // tls Rutooro "lie down" (ku)byama + en.Wiktionary Tooro -byama "to lie down" /βjáːma/
     tue: ["kõã", "kõˈã"],  // IDS Tuyuca + Huber & Reed 1992 (hubercolumbian) + Johansson (Barnes): kõ'ã lie down (Huber also josá)
     tum: ["kugona", "kuɡona"],  // en.Wiktionary Tumbuka -gona "to lie down" (infinitive kugona)
     tyv: ["чыдар", "tɕɯˈdar"],  // Wiktionary Tuvan чыдар /t͡ʃɯˈdar/ (to lie down); Savelyev čït-

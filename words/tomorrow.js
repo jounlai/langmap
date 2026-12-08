@@ -1861,7 +1861,7 @@ WORDS.tomorrow = {
     toj: ["jechel", "hetʃel"],  // Jechel is 'tomorrow' in both Tojolabal Bibles, written with the article as ja jecheli ('ja ya'n sok ja jecheli', 'today and tomorrow', Luke 13:32); yesterday is a different word, eke. No image is recorded for it, so it counts as a word of its own.
     ja_rys: ["あっつぁ", "attsa"],  // Miyara (Ishigaki) attsa, Hatoma atsa, comes from the word written 安志多 ashita in the Man'yōshū, which first meant 'the next morning', like Japanese 明日 ashita; yesterday is a different word, kɨnu.
     chk: ["neesor", "neːsor"],  // Neesor is built on soor 'morning', and néwú is a second word for tomorrow; yesterday is nánew (Goodenough & Sugita); the Chuukese Bible writes it lesor (Matthew 6:34 'ewe rän lesor').
-    ers: ["soȵo", "so˥˥ȵo˥˥"],  // Soȵo ends in ȵo 'day', like taȵo 'today' and jɛȵo 'yesterday' (Sun 1991).
+    ers: ["soȵo", "so˥˥ɲo˥˥"],  // Soȵo ends in ȵo 'day', like taȵo 'today' and jɛȵo 'yesterday' (Sun 1991).
     dbq: ["gbəm", "ɡbəm"],  // Gbəm is the Daba word for tomorrow, and Sey a gbəm! is 'see you tomorrow'; yesterday is musukuh. No image is recorded for it, so it counts as a word of its own.
     bbo: ["sɩɩn", "sɪːn"],  // Sɩɩn is the Konabéré word for tomorrow, and sɩnsɩntoni is 'the day after tomorrow'; yesterday is guun. No image is recorded for it, so it counts as a word of its own.
     tkr: ["гъийхъа", "ʁijqa"],  // Гъийхъа is the Tsakhur word for tomorrow (Latin g`iyqa in Azerbaijan); yesterday is санихьа, and some villages say къийхъа. No image is recorded for it, so it counts as a word of its own.

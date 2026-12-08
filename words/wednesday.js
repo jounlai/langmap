@@ -1075,7 +1075,7 @@ WORDS.wednesday = {
     zza: ["çarşeme", "tʃaɾʃɛme"],  // From Persian چهارشنبه 'fourth day'.
     bar: ["Migga", "ˈmɪɡɐ"],
     sco: ["Wadensday", "ˈwɑdənzde"],
-    fj: ["siga Vukelulu", "siŋa βukelulu"],
+    fj: ["Siga Vukelulu", "siŋa βukelulu"],
     vec: ["mèrcore", "ˈmɛrkore"],
     rm: ["mesemna", "mɛˈzɛmna"],
     kum: ["арбагюн", "arbaˈɡyn"],

@@ -481,7 +481,7 @@ WORDS.sing = {
     an: ["cantar", "kanˈtaɾ"],  // en.Wiktionary Aragonese entry "cantar"
     ang: ["singan", "ˈsiŋɡɑn"],  // Wiktionary Old English singan (to sing, chant) [ˈsiŋ.ɡɑn]; IDS singan (first), IE-CoR singan
     ani: ["кечӏи къору", "ketʃʼi qʼoru"],  // IDS кечІи къору (Andi, sing)
-    apw: ["haʼdoʼaał", "xaʔtoʔaːɬ"],  // en.Wiktionary Western Apache entry "ha’do’aał" (sing, IPA [xaʔtoʔaːɬ]); ’ written ʼ as in row yoʼįį
+    apw: ["haʼdoʼaał", "haʔdoʔaːɬ"],  // en.Wiktionary Western Apache entry "ha’do’aał" (sing, IPA [xaʔtoʔaːɬ]); ’ written ʼ as in row yoʼįį
     aqc: ["хабус", "χabus"],  // IDS хабус (Archi, sing); WOLD χabus (to sing)
     ar: ["غنى", "ɣannaː"],  // en.wiktionary غنى (Arabic form II verb غَنَّى: to sing); NorthEuraLex غنى [ɣannaː]
     ar_jo: ["غنّى", "ˈɣanna"],  // en.wiktionary غنى, South Levantine Arabic section (verb, head غنّى: to sing; IPA ˈɣan.na)

@@ -759,7 +759,7 @@ WORDS.seed = {
     quy: ["muru", "muɾu"],  // crossandean Ayacucho 'muru, muya' (first); en.Wiktionary Quechua muru 'seed, pit'
     quz: ["muhu", "ˈmuxu"],  // en.Wiktionary 'seed' translation Quechua muhu; crossandean Cuzco [muxu]
     qxs: ["zuəzɑ", "zuə˧˩zɑ˨˦˩"],  // suntb (Sun 1991 via lexibank) Taoping Qiang zuə³¹zɑ²⁴¹; peirosst (Peiros ST) S-Qiang same
-    rap: ["karu", "karu"],  // IDS Rapa Nui karu (seed)
+    rap: ["karu", "kaɾu"],  // IDS Rapa Nui karu (seed)
     rim: ["mbeyu", "mbeju"],  // tls Nyaturuwil mbeyu "seed"
     rn: ["imbuto", "imbuto"],  // tls Rundi imbuto "seed"
     ro: ["sămânță", "səˈmɨntsə"],  // IE-CoR, WOLD, Saenko: sămânță; Wiktionary sămânță 'seed' [səˈmɨntsə]
@@ -839,7 +839,7 @@ WORDS.seed = {
     xog: ["ensigo", "ensiɡo"],  // tls Lusoga "seed" ensigo
     xpr: ["tōxm", "toːxm"],  // IE-CoR Parthian tōxm [toːxm]
     yai: ["taxm", "taxm"],  // DiACL taxm; IE-CoR taxm
-    yao: ["mbeju", "mbeju"],  // tls Yao mbeju "seed"
+    yao: ["mbeju", "mbedʒu"],  // tls Yao mbeju "seed"
     yi: ["זוימען", "ˈzɔɪ̯mn̩"],  // Wiktionary Yiddish 'זוימען' /ˈzɔɪ̯mn̩/ 'seed'; IDS/DiACL 'zojmen'
     yiz: ["ʂumo", "ʂu˥˥mo˨˨"],  // lamanisoic (Lama 2012) Azhe ʂu55mo22
     yue: ["種子", "tsʊŋ˧˥ tsiː˧˥"],  // Wiktionary 種子 Cantonese zung2 zi2; Swadesh yue

@@ -837,7 +837,7 @@ WORDS.flower = {
     jbo: ["xrula", "ˈxrula"],  // Lojban official gismu list (lojban.org gismu.txt): xrula 'flower' — x1 is a/the flower/blossom/bloom of plant x2
     jio: ["ŋɯa", "ŋɯa˥"],  // ABVD (lexibank/abvd) Jiamao ŋɯa1 (flower) — the ABVD list this row follows (eat tei5, water naːm1, hand kɯ2 ma1). Tone 1 = ˥ as the row's naːm˥.
     jiu: ["a33pɔ33", "a˧˧pɔ˧˧"],  // lexibank suntb (Sun 1991 Zangmianyu yuyin he cihui, via STEDT), Jinuo (row matches 9/9; lamanisoic Jinuo a44po44 / a33to44 / ɣɯ42 same words): a³³pɔ³³ [flower]
-    jmc: ["kiwaro", "kiwaro"],  // TLS Machame and Machame.unn FLOWER kiwaro
+    jmc: ["kiwaro", "kiwaɾo"],  // TLS Machame and Machame.unn FLOWER kiwaro
     jv: ["kembang", "kəmbaŋ"],  // Wiktionary Javanese kembang (romanization of ꦏꦼꦩ꧀ꦧꦁ 'flower', /kəm.baŋ/) + translation table; ABVD Javanese kəmbaŋ / kembang (Yogyakarta, Malang)
     jya: ["mən tok", "məntok"],  // lexibank suntb mən tok; sagartst mən tok (rGyalrong, Maerkang = Situ)
     ka: ["ყვავილი", "qʼvavili"],  // en.Wiktionary ყვავილი "flower" [χʼʷävili]; NorthEuraLex FLOWER ყვავილი; Johansson qʼvavili
@@ -912,7 +912,7 @@ WORDS.flower = {
     moh: ["otsì:tsiaʼ", "odzìːdzjaʔ"],  // English Wiktionary (kaikki.org dump) Mohawk otsì꞉tsiaʼ "flower" (꞉ written : as in the row). IPA derived in row style (ts→dz before vowel as in otsénhaʼ)
     mos: ["puugu", "puːɡu"],  // Webonary Mooré dictionary (cloud-api.webonary.org): puugu 'flower / fleur'
     mpj: ["purrungu", "puruŋu"],  // lexibank bowernpny (Bowern 2012) gloss Martu Wangka purrungu 'flower'
-    mqy: ["wela", "vela"],  // ABVD Manggarai wela 'flower' (IPA w→v as in row waé/vae)
+    mqy: ["wela", "vəla"],  // ABVD Manggarai wela 'flower' (IPA w→v as in row waé/vae)
     mr: ["फूल", "pʰuːl"],  // Wiktionary (Marathi entry) [pʰuːl]; IE-CoR
     mra: ["pa ka", "pa ka"],  // IDS (lexibank/ids) Mlabri pa ka (flower) — the IDS list most of this row comes from.
     mrj: ["пеледӹш", "peleðɯʃ"],  // NorthEuraLex (Hill Mari) пеледӹш [p e l e ð ɯ ʃ]

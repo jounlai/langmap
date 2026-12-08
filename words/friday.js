@@ -1092,7 +1092,7 @@ WORDS.friday = {
     ti: ["ዓርቢ", "ʕarbi"],  // From Ge'ez ዐርብ ʿarb 'eve of the Sabbath', the gez row's word.
     sn: ["Chishanu", "tʃiʃanu"],  // 'Fifth'.
     zza: ["ine", "inɛ"],
-    fj: ["siga Vakaraubuka", "siŋa βakaraumbuka"],
+    fj: ["Siga Vakaraubuka", "siŋa βakaraumbuka"],
     vec: ["vènere", "ˈvɛnere"],
     rm: ["venderdi", "vɛnˈdɛrdi"],
     kum: ["жумагюн", "dʒumaˈɡyn"],

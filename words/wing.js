@@ -745,7 +745,7 @@ WORDS.wing = {
     hyw: ["թեւ", "tʰɛv"],  // IE-CoR (Western) թեւ [tʰ ɛ v]; IDS (Western) tev
     iba: ["sayap", "sajap"],  // ABVD Iban sayap 'wing'; Smith Borneo Upper Kapuas Iban sayap
     id: ["sayap", "ˈsajap"],  // Wiktionary sayap 'wing' /ˈsajap/ + translation table; ABVD, WOLD sayap
-    ik: ["israġuq", "isʐaʁuq"],  // en.Wiktionary Inupiaq israġuq "wing"; en.Wiktionary translation table (English wing); IPA derived (row style r→ʐ, ġ→ʁ)
+    ik: ["israġuq", "iʂaʁuq"],  // en.Wiktionary Inupiaq israġuq "wing"; en.Wiktionary translation table (English wing); IPA derived (row style r→ʐ, ġ→ʁ)
     inh: ["ткъам", "tqʼam"],  // IDS Ingush ткъам "wing"
     io: ["alo", "ˈalo"],  // en.Wiktionary Ido entry alo "(anatomy) wing"
     is: ["vængur", "ˈvaiŋkʏr"],  // Wiktionary Icelandic 'vængur' 'a wing'; Icelandic Swadesh list vængur /ˈvaiŋkʏr/; IE-CoR/NorthEuraLex vængur
@@ -772,7 +772,7 @@ WORDS.wing = {
     kek: ["xikʼ", "ʃikʼ"],  // WOLD and SABOR (Q'eqchi') xik’ "wing" [ʃ i kʼ]; Johansson ʃikʼ
     ket: ["кеʼй", "kʲɛʔj"],  // en.Wiktionary Ket кеʼй "wing"; NorthEuraLex [kʲ ɛ ʔ j]
     kgg: ["omoq", "omoq"],  // lexibank abvd (Kusunda, source 377) omoq 'wing' (also variant spellings oməq, omok, omokʰ of the same word)
-    kgp: ["fẽr", "fɛ̃ɾ"],  // Hunter-Gatherer DB (Kaingang) fẽr "wing"; Johansson ɸɛ̃ɾ. IPA in row style (ẽ→ɛ̃ as sẽsĩ [ʃɛ̃ʃĩ], r→ɾ)
+    kgp: ["fẽr", "ɸɛ̃ɾ"],  // Hunter-Gatherer DB (Kaingang) fẽr "wing"; Johansson ɸɛ̃ɾ. IPA in row style (ẽ→ɛ̃ as sẽsĩ [ʃɛ̃ʃĩ], r→ɾ)
     khb: ["ᦔᦲᧅᧈ", "piːk˧˥"],  // English Wiktionary Lü "ᦔᦲᧅᧈ" n. wing (e.g. of a bird), /piːk̚˧˥/; IDS pik.9.
     khq: ["fatɛ", "fatɛ"],  // lexibank hantganbangime (Songhai_Kiini, from Heath 2005): fátɛ̀ WING
     khv: ["лил", "lil"],  // IDS Khwarshi (Khwarshi dialect) лил "wing"

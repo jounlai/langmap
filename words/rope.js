@@ -609,7 +609,7 @@ WORDS.rope = {
     hak_tw: ["索仔", "sok˨ e˧˩"],  // en.wiktionary Module:dialect synonyms/zh/繩子 (Miaoli 索仔); en.wiktionary 索仔 zh-pron (Sixian /sok̚² e³¹/)
     haw: ["kaula", "kaula"],  // Wiktionary entry kaula 'rope, cord, string'; ABVD; IDS; WOLD kaula 'the rope'
     hbo: ["חבל", "ˈħɛːvɛl"],  // en.wiktionary חבל (Hebrew noun: rope; Tiberian Hebrew /ˈħɛbɛl/ [ˈħɛːvɛl])
-    hch: ["kaunári", "kaunari"],  // lexibank utoaztecan (Huichol) kaunári 'rope'
+    hch: ["kaunári", "kaunaɾi"],  // lexibank utoaztecan (Huichol) kaunári 'rope'
     he: ["חבל", "ˈχevel"],  // en.wiktionary חבל (Hebrew Etym.1 noun: rope; Modern Hebrew IPA /ˈχe.vel/)
     hi: ["रस्सी", "ɾəsːiː"],  // Wiktionary entry रस्सी (rope, cord); IPA from Wiktionary Urdu رسی /ɾəsː.iː/ (same word)
     hmn: ["hlua", "l̥ua˧"],  // English Wiktionary White Hmong "hlua" n. rope, /l̥uə̯˧/ (ua written as batch-10 luag lua˧˩); WOLD hlua (the rope); ABVD hlua 5.
@@ -783,7 +783,7 @@ WORDS.rope = {
     su: ["tali", "tali"],  // Wiktionary entry tali 'rope'; ABVD (#284); DiACL tali
     sv: ["rep", "reːp"],  // Wiktionary Swedish 'rep' /ˈreːp/ 'rope'; Swedish Swadesh list rope = rep; Wiktionary 'rope' translations; IDS rep first
     sw: ["kamba", "ˈkamba"],  // en.Wiktionary Swahili entry "kamba" (Etym. 1: rope, cord, string) + WOLD/johanssonsoundsymbolic ROPE kamba
-    swi: ["laak7", "laːk˥˥"],  // ABVD (lexibank/abvd) Sui laak7 (rope); IDS Sui la:k.7 (rope, cord). Tone 7 = ˥˥ as the row's n̥ak7.
+    swi: ["laak7", "laːk˧˥"],  // ABVD (lexibank/abvd) Sui laak7 (rope); IDS Sui la:k.7 (rope, cord). Tone 7 = ˥˥ as the row's n̥ak7.
     sxn: ["tali", "tali"],  // ABVD Sangir (#183) tali 'rope'
     syc: ["ܚܒܠܐ", "ħaβlaː"],  // en.wiktionary ܚܒܠܐ (Classical Syriac noun: rope, cord; IPA [ħavlɑ], tr ḥaḇlā)
     szy: ["kaos", "kaos"],  // ABVD Sakizaya (#801) kaos 'rope'

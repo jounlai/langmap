@@ -104,16 +104,16 @@
     "hash": "2dac7759e886f96d"
   },
   "polyglot/data.js": {
-    "version": 2,
-    "hash": "9489c5b04bd3d398"
+    "version": 21,
+    "hash": "58eb0563a81d145d"
   },
   "polyglot/game.css": {
-    "version": 3,
-    "hash": "36691076a3daecfc"
+    "version": 28,
+    "hash": "3689babead855b02"
   },
   "polyglot/game.js": {
-    "version": 5,
-    "hash": "c50bd8ac7defb8f7"
+    "version": 29,
+    "hash": "ba99b334995f8e1a"
   },
   "polyglot/music.js": {
     "version": 1,

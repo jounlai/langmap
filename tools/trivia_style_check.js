@@ -45,7 +45,7 @@ const OPENERS = {
 };
 
 // vi titles whose word after the colon is a proper noun (checked by hand 2026-11-10)
-const VI_TITLE_OK = new Set(['jellyfish-medusa-mother', 'black-krishna-and-soot', 'father-jupiter-and-attila', 'kangxi-214-radicals', 'alexander-iskandar-sikandar']);
+const VI_TITLE_OK = new Set(['jellyfish-medusa-mother', 'black-krishna-and-soot', 'father-jupiter-and-attila', 'kangxi-214-radicals', 'alexander-iskandar-sikandar', 'laugh-isaac-a-smile-and-a-split', 'lake-see-sea-and-meer']);
 const hits = [];
 for (const a of D.articles) {
     for (const [lang, t] of Object.entries(a.i18n || {})) {

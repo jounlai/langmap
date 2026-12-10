@@ -15324,6 +15324,2694 @@ const TRIVIA_ARTICLES = [
         "url": "https://langmaps.com/wordmap.html"
       }
     ]
+  },
+  {
+    "id": "seed-the-thing-that-is-sown",
+    "icon": "🌱",
+    "tags": [
+      "etymology",
+      "plants",
+      "nature"
+    ],
+    "title": {
+      "en": "Seed: The Thing That Is Sown",
+      "ja": "種：まかれるもの"
+    },
+    "summary": {
+      "en": "Across much of the map, the word for seed is a noun made from a verb meaning \"to sow\". English seed and Spanish semilla share one such verb, Hebrew and Georgian used their own, and Chinese made the verb from the noun.",
+      "ja": "地図の多くの言語で、種を表す語は「まく」という動詞から作った名詞だ。英語seedとスペイン語semillaは同じ一つの動詞から出ており、ヘブライ語やジョージア語は自前の動詞を使い、中国語は逆に名詞から動詞を作った。"
+    },
+    "body": {
+      "en": "<p>English <strong>seed</strong> (siːd) and Spanish <strong>semilla</strong> (seˈmiʝa) do not look alike, and the map puts them on different routes. Both go back to one Proto-Indo-European verb, *seh₁-, \"to sow\". Each branch added its own suffix to that verb, so both words mean, at bottom, \"the thing that is sown\". The map has 390 cells for seed, and at least 120 of them are built on this one verb.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"seed\" data-code=\"en\">🗺️ Show seed on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,es\" data-word=\"seed\">🗣 Compare seed and semilla</button></div><h3>One verb, two nouns</h3><p>The larger route, with 72 cells, follows Proto-Indo-European *séh₁mn̥. Wiktionary analyses it as *seh₁- plus *-mn̥, a suffix that makes nouns for an action or its result. Latin <strong>sēmen</strong> (ˈseːmen), German <strong>Samen</strong> (ˈzaːmən) and Russian <strong>семя</strong> (ˈsʲemʲə) are on it. Spanish semilla is a later formation: Wiktionary says it probably comes from a derivative of Latin sēmen, and notes Corominas's proposal that it came through Mozarabic <em>xeminio</em>. The route also crosses into Uralic. Finnish <strong>siemen</strong> (ˈsiemen) comes from Proto-Finnic *seemen, borrowed from Proto-Baltic *sḗˀmin, and Estonian <strong>seeme</strong> (ˈseːme) is one of six Finnic cells on the route.</p><p>The second route, with 40 cells, is Proto-Germanic *sēdiz. Wiktionary builds it from the verb *sēaną, \"to sow\", and the noun suffix *-þiz, matching a Proto-Indo-European *seh₁tis. It gave Old English <strong>sǣd</strong> (sæːd), Dutch <strong>zaad</strong> (zaːt), Old Norse <strong>sáð</strong> (saːð) and English seed. German has both nouns. Samen is its everyday word on the map, and its cognate of seed, <em>Saat</em>, means \"seed\" and \"sowing\".</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,de,ru,es,fi,et,ang,en,nl,non\" data-word=\"seed\">🗣 Compare Samen, семя and seed</button></div><h3>Sown and strewn</h3><p>Smaller groups put other endings on the same verb. Irish <strong>síol</strong> (ʃiːl̪ˠ) and Old Irish <strong>síl</strong> (sʲiːl) continue Proto-Celtic *sīlom, from *seh₁-, on a route of 4 cells. Welsh <strong>had</strong> (haːd) and Breton <strong>had</strong> (haːt) come from Proto-Celtic *satos, which Wiktionary explains as *sh₁-tó-, the past participle of *seh₁-. Literally, the word means \"sown\". Lithuanian <strong>sėkla</strong> (ˈsʲeːklɐ) and Latvian <strong>sēkla</strong> (ˈsæːkla) go back to *seh₁tlom, *seh₁- with the suffix *-tlom. On the map these four cells stand as words of their own, but their etymologies lead to the same verb.</p><p>A second root, *sper-, \"to strew\", explains another set. Greek <strong>σπόρος</strong> (ˈspoɾos) is an o-grade noun from it, a cognate of σπείρω, \"to sow\". Albanian <strong>farë</strong> (ˈfaɾə) comes, through a long chain of sound changes, from *sporéh₂ of the same root. Old Norse had two nouns for seed, sáð and <em>fræ</em>. Its cell on the map is sáð, but Danish <strong>frø</strong> (fʁ̥œˀ), Swedish <strong>frö</strong> (frøː) and Icelandic <strong>fræ</strong> (fraiː) continue fræ and Proto-Germanic *fraiwą, which Wiktionary derives from *(s)per- or *(s)prey-, \"to strew, sow\". That route has 6 cells. Danish frø also has a homonym meaning \"frog\", from Old Norse <em>frauðr</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ga,sga,cy,br,lt,lv,el,sq,da,sv,is\" data-word=\"seed\">🗣 Compare síol, had, sėkla, σπόρος and frø</button></div><h3>Sowing outside Indo-European</h3><p>Semitic languages did the same with a verb of their own. In Hebrew the root ז־ר־ע gives both the verb \"to sow\" and the noun <strong>זרע</strong> (ˈzeʁa), \"seed\". Wiktionary traces the noun to Proto-Semitic *zarʕ- and lists Arabic زَرَعَ, \"to sow\", as a cognate. The route has 11 cells, among them Akkadian <strong>𒍣𒊒𒌝</strong> (zeːrum), Amharic <strong>ዘር</strong> (zər), Maltese <strong>żerriegħa</strong> (zɛrˈrɪːja) and Moroccan Arabic <strong>زريعة</strong> (zarriːʕa). Standard Arabic uses another root, and it is also a sowing word. <strong>بذرة</strong> (baðra) belongs to the root ب ذ ر, whose verb Wiktionary glosses as \"to seed\". Georgian <strong>თესლი</strong> (tʰesli) is related to თესავს, \"to plant\".</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"he,hbo,akk,am,mt,ar_ma,ar,ka\" data-word=\"seed\">🗣 Compare זרע, żerriegħa, بذرة and თესლი</button></div><h3>Chinese runs the other way</h3><p>In Chinese the noun came first. The character 種 read <em>zhǒng</em> means \"seed\"; read <em>zhòng</em> it means \"to plant\". Wiktionary describes the verb as derived from the noun with the Old Chinese suffix *-s. The noun is <strong>種</strong> (*k.toŋʔ) in Baxter and Sagart's Old Chinese. Mandarin <strong>种子</strong> (ʈʂʊŋ˧˩˧ tsɨ) adds the suffix 子, and Cantonese <strong>種子</strong> (tsʊŋ˧˥ tsiː˧˥) keeps the two readings apart by tone, <em>zung2</em> for the seed and <em>zung3</em> for the verb. The route has 19 cells. Wiktionary also connects Proto-Vietic *k-coːŋʔ, \"seed\", the source of Vietnamese <em>giống</em>, and calls it likely a loan from Chinese.</p><p>The same character also means \"offspring\" and \"race\", as in 人種. Hebrew זרע has the senses \"semen\" and \"offspring\" too. Proto-Turkic *urug is glossed both \"seed\" and \"kin, descendants\". Its route has 10 cells, from Uzbek <strong>urugʻ</strong> (uˈruʁ) and Tatar <strong>орлык</strong> (orˈlɯq) to Chuvash <strong>вӑрӑ</strong> (ʋərə). The map asks only for the plant, so the other senses stay off it.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,och,yue,vi_han,ptrk,uz,tt,cv\" data-word=\"seed\">🗣 Compare 種, urugʻ and вӑрӑ</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語<strong>seed</strong>（siːd）とスペイン語<strong>semilla</strong>（seˈmiʝa）は見た目が似ておらず、地図でも別々の系統に入っている。それでも、どちらも印欧祖語の動詞 *seh₁-「（種を）まく」にさかのぼる。この動詞に枝ごとに別の接尾辞がつき、どちらも元をたどれば「まかれるもの」という意味の名詞になった。地図にある種のセルは390で、そのうち少なくとも120がこの一つの動詞から作られている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"seed\" data-code=\"en\">🗺️ 地図で種を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,es\" data-word=\"seed\">🗣 seedとsemillaを比べる</button></div><h3>一つの動詞から二つの名詞</h3><p>大きいほうの系統は印欧祖語 *séh₁mn̥ で、72セルある。ウィクショナリーはこれを *seh₁- に、動作やその結果を表す名詞を作る接尾辞 *-mn̥ がついたものと分析している。ラテン語<strong>sēmen</strong>（ˈseːmen）、ドイツ語<strong>Samen</strong>（ˈzaːmən）、ロシア語<strong>семя</strong>（ˈsʲemʲə）がこの系統だ。スペイン語のsemillaはもっと後にできた語で、ウィクショナリーはラテン語sēmenの派生語から来たらしいとし、モサラベ語<em>xeminio</em>を経たとするコロミナスの説も紹介している。この系統はウラル語族にも入りこんだ。フィンランド語<strong>siemen</strong>（ˈsiemen）はフィン祖語 *seemen から来ており、その *seemen はバルト祖語 *sḗˀmin からの借用である。エストニア語<strong>seeme</strong>（ˈseːme）も含め、この系統にはフィン諸語のセルが6つある。</p><p>二つ目はゲルマン祖語 *sēdiz の系統で、40セルある。ウィクショナリーによれば、動詞 *sēaną「まく」に名詞を作る接尾辞 *-þiz がついた語で、印欧祖語の *seh₁tis に対応する。ここから古英語<strong>sǣd</strong>（sæːd）、オランダ語<strong>zaad</strong>（zaːt）、古ノルド語<strong>sáð</strong>（saːð）、そして英語のseedが出た。ドイツ語は両方の名詞を持っている。地図に載る日常の語はSamenで、seedと同源の<em>Saat</em>は「種」と「種まき」の両方を指す。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,de,ru,es,fi,et,ang,en,nl,non\" data-word=\"seed\">🗣 Samen、семя、seed を比べる</button></div><h3>まいたもの、散らしたもの</h3><p>もっと小さなグループでは、同じ動詞に別の語尾がついている。アイルランド語<strong>síol</strong>（ʃiːl̪ˠ）と古アイルランド語<strong>síl</strong>（sʲiːl）は *seh₁- から出たケルト祖語 *sīlom を受け継いでおり、この系統は4セルだ。ウェールズ語<strong>had</strong>（haːd）とブルトン語<strong>had</strong>（haːt）はケルト祖語 *satos から来ている。ウィクショナリーはこれを *seh₁- の過去分詞 *sh₁-tó- と説明するので、語の意味は「まかれた」である。リトアニア語<strong>sėkla</strong>（ˈsʲeːklɐ）とラトビア語<strong>sēkla</strong>（ˈsæːkla）は、*seh₁- に接尾辞 *-tlom がついた *seh₁tlom にさかのぼる。この4セルは地図の上では固有の語として並んでいるが、語源をたどると同じ動詞に行き着く。</p><p>もう一つの語根 *sper-「散らす」からも別のまとまりができた。ギリシャ語<strong>σπόρος</strong>（ˈspoɾos）はこの語根のo階梯の名詞で、σπείρω「まく」と同源だ。アルバニア語<strong>farë</strong>（ˈfaɾə）は、長い音変化を経て同じ語根の *sporéh₂ から来ている。古ノルド語には種を表す名詞がsáðと<em>fræ</em>の二つあった。地図の古ノルド語のセルはsáðだが、デンマーク語<strong>frø</strong>（fʁ̥œˀ）、スウェーデン語<strong>frö</strong>（frøː）、アイスランド語<strong>fræ</strong>（fraiː）はfræのほう、つまりゲルマン祖語 *fraiwą を受け継いでいる。ウィクショナリーはこれを *(s)per- または *(s)prey-「散らす、まく」から導いている。この系統は6セルだ。デンマーク語のfrøには、古ノルド語<em>frauðr</em>から来た「カエル」という同音異義語もある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ga,sga,cy,br,lt,lv,el,sq,da,sv,is\" data-word=\"seed\">🗣 síol、had、sėkla、σπόρος、frø を比べる</button></div><h3>印欧語の外の「まく」</h3><p>セム語も自前の動詞で同じことをした。ヘブライ語では語根ז־ר־עから動詞「まく」と名詞<strong>זרע</strong>（ˈzeʁa）「種」の両方ができる。ウィクショナリーはこの名詞をセム祖語 *zarʕ- にさかのぼらせ、アラビア語زَرَعَ「まく」を同源語に挙げている。この系統は11セルで、アッカド語<strong>𒍣𒊒𒌝</strong>（zeːrum）、アムハラ語<strong>ዘር</strong>（zər）、マルタ語<strong>żerriegħa</strong>（zɛrˈrɪːja）、モロッコ・アラビア語<strong>زريعة</strong>（zarriːʕa）などが入る。標準アラビア語は別の語根を使うが、これも種まきの語だ。<strong>بذرة</strong>（baðra）は語根ب ذ رに属し、ウィクショナリーはその動詞を「種をまく」と訳している。ジョージア語<strong>თესლი</strong>（tʰesli）も、თესავს「植える」と関係がある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"he,hbo,akk,am,mt,ar_ma,ar,ka\" data-word=\"seed\">🗣 זרע、żerriegħa、بذرة、თესლი を比べる</button></div><h3>中国語は逆向き</h3><p>中国語では名詞のほうが先にあった。「種」という字は zhǒng と読めば「たね」、zhòng と読めば「植える」である。ウィクショナリーは、この動詞が上古中国語の接尾辞 *-s によって名詞から派生したと説明している。名詞はバクスターとサガールの上古音で<strong>種</strong>（*k.toŋʔ）だ。普通話<strong>种子</strong>（ʈʂʊŋ˧˩˧ tsɨ）は接尾辞「子」をつけた形で、広東語<strong>種子</strong>（tsʊŋ˧˥ tsiː˧˥）では二つの読みを声調で分け、種がzung2、動詞がzung3になる。この系統は19セルある。ウィクショナリーはさらにヴィエト祖語 *k-coːŋʔ「種」、つまりベトナム語<em>giống</em>のもとになった語にも触れ、中国語からの借用らしいとしている。</p><p>種という字には「子孫」や「人種」の意味もある。ヘブライ語のזרעにも「精液」と「子孫」の意味がある。テュルク祖語 *urug は「種」と「親族、子孫」の両方の意味で載っている。この系統は10セルで、ウズベク語<strong>urugʻ</strong>（uˈruʁ）やタタール語<strong>орлык</strong>（orˈlɯq）からチュヴァシ語<strong>вӑрӑ</strong>（ʋərə）まで並ぶ。地図が尋ねているのは植物の種だけなので、ほかの意味はここには出てこない。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,och,yue,vi_han,ptrk,uz,tt,cv\" data-word=\"seed\">🗣 種、urugʻ、вӑрӑ を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"seed\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/seed"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/seh₁-\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/seh₁-"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/séh₁mn̥\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/séh₁mn̥"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/sēdiz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/sēdiz"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/fraiwą\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/fraiwą"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Celtic/sīlom\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Celtic/sīlom"
+      },
+      {
+        "text": "\"semen\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/semen"
+      },
+      {
+        "text": "\"semilla\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/semilla"
+      },
+      {
+        "text": "\"siemen\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/siemen"
+      },
+      {
+        "text": "\"had\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/had"
+      },
+      {
+        "text": "\"sėkla\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sėkla"
+      },
+      {
+        "text": "\"σπόρος\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/σπόρος"
+      },
+      {
+        "text": "\"farë\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/farë"
+      },
+      {
+        "text": "\"frø\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/frø"
+      },
+      {
+        "text": "\"זרע\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/זרע"
+      },
+      {
+        "text": "\"بذر\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/بذر"
+      },
+      {
+        "text": "\"بذرة\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/بذرة"
+      },
+      {
+        "text": "\"თესლი\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/თესლი"
+      },
+      {
+        "text": "\"種\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/種"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/urug\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/urug"
+      }
+    ]
+  },
+  {
+    "id": "root-a-norse-loan-and-an-underground-vein",
+    "icon": "🪴",
+    "tags": [
+      "etymology",
+      "plants",
+      "body"
+    ],
+    "title": {
+      "en": "Root: A Norse Loan and an Underground Vein",
+      "ja": "根：ノルド語の借用と地中の血管"
+    },
+    "summary": {
+      "en": "English root is a Norse loan, where Old English had said wyrttruma, and Latin rādīx gave Europe raíz, racine and the radish. In Turkic, Tagalog and Tibetan the word for a root is also, or once was, the word for a vein.",
+      "ja": "英語のrootはノルド語からの借用で、それ以前の古英語はwyrttrumaと言った。ラテン語rādīxからはraíz、racine、そしてradishが生まれた。テュルク語、タガログ語、チベット語では、根を表す語が血管の語でもある、あるいはかつてそうだった。"
+    },
+    "body": {
+      "en": "<p>English <strong>root</strong> (ɹuːt) is a Norse word. Wiktionary traces it to late Old English <em>rōt</em>, borrowed from Old Norse <strong>rót</strong> (roːt), and the Scandinavian languages still have it: Icelandic <strong>rót</strong> (rouːt), Swedish <strong>rot</strong> (ruːt), Danish <strong>rod</strong> (ʁoðˀ). Northern Sami <strong>ruohtas</strong> (ˈruohtas) was borrowed from Proto-Norse, the stage before Old Norse. All of them go back to Proto-Indo-European <em>*wréh₂ds</em>, the largest route on the map with 133 of 516 cells. Another 197 cells use a word of their own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"root\" data-code=\"en\">🗺️ Show root on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,non,is,sv,da,se,ang\" data-word=\"root\">🗣 Compare root and the Norse words</button></div><h3>Wort and Wurzel</h3><p>Before the Norse word arrived, Old English said <strong>wyrttruma</strong> (ˈwyrttrumɑ). Ælfric uses it in a homily for the first Sunday after Easter: <em>Of ānum lȳtlum cyrnle cymþ miċel trēow, ac wē ne magon ġesēon nāðer ne wyrtruman, ne rinde, ne bōgas, ne lēaf</em>, “from a little kernel comes a great tree, but we cannot see the roots, or bark, or branches, or leaves”. Its first part is <em>wyrt</em>, modern <em>wort</em>, a plant. German <strong>Wurzel</strong> (ˈvʊɐ̯tsl̩) is built on the same plant word: Old High German <em>wurzala</em> joins Proto-Germanic <em>*wurt-</em> and <em>*waluz</em>, a staff or stick. Dutch <strong>wortel</strong> (ˈʋɔrtəl) and Yiddish <strong>וואָרצל</strong> (ˈvɔrtsl̩) are the same compound, while Gothic <strong>𐍅𐌰𐌿𐍂𐍄𐍃</strong> (wɔrts) is the simple noun, with no second part. Of the 133 cells, 39 have the short Norse type and 17 the <em>wurt-</em> type, wyrttruma included.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ang,de,nl,got,yi,se\" data-word=\"root\">🗣 Compare the wort words</button></div><h3>Rādīx</h3><p>Latin <strong>rādīx</strong> (ˈraːdiːks) gives 60 cells, from Spanish <strong>raíz</strong> (raˈiθ) and Italian <strong>radice</strong> (raˈdiːtʃe) to the creoles of Haiti and the Seychelles. Romanian <strong>rădăcină</strong> (rədəˈtʃinə) and Aromanian <strong>arãdãtsinã</strong> (arədəˈtsinə) come from a longer Late Latin form, <em>rādīcīna</em>, and French <strong>racine</strong> (ʁasin) is their cognate. English has the Latin word twice. West Germanic borrowed it early, and Old English <em>rǣdiċ</em> became <em>radish</em>; <em>radix</em> came in later, unchanged. The route reaches further east too: Ancient Greek <strong>ῥίζα</strong> (r̥ízda), Albanian <strong>rrënjë</strong> (ˈrəɲə), and Persian <strong>ریشه</strong> (ɾiːˈʃe), which came through Middle Persian <em>rēšag</em> from an Avestan word.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,fr,it,ro,rup,el_grc,fa,sq\" data-word=\"root\">🗣 Compare rādīx and its relatives</button></div><h3>Root and vein</h3><p>Several languages use one word for a root and a blood vessel, and the meaning has moved in both directions. Proto-Turkic <em>*tamïr</em> meant “vein, artery” first and “root” by metaphor; Wiktionary derives it from <em>*tam-</em>, “to drip”. Seven cells carry it, among them Bashkir <strong>тамыр</strong> (taˈmɯr) and Chuvash <strong>тымар</strong> (tɯmar), and Bashkir тамыр still means a blood vessel too. Turkish uses a different Turkic word, <strong>kök</strong> (cøc). Proto-Malayo-Polynesian <em>*uRat</em> was a blood vessel, sinew or fibre. Malay <em>urat</em> is still a vein, and Malay says <strong>akar</strong> (ˈakar) for a root, but Tagalog <strong>ugat</strong> (ʔuˈɡat) and Toba Batak <strong>urat</strong> (urat) are roots on the map; six cells take this path. Hawaiian went the other way. Its <strong>aʻa</strong> (aʔa) descends from <em>*wakaR</em>, “root”, the same word as Malay akar, and with <em>koko</em>, blood, it names a vein or artery. Tibetan <strong>རྩ་བ</strong> (tsa˥wa˥) is the root of a plant, and the short <em>rtsa</em> is a vessel, a pulse or a nerve; Wiktionary reconstructs the Sino-Tibetan source as <em>*r-sa</em>, an internal channel.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ba,cv,tr,tl,bbc,ms,haw,bo\" data-word=\"root\">🗣 Compare the vein words</button></div><h3>根 and 불휘</h3><p>Seventeen Chinese cells write 根 (<em>gēn</em>): <strong>根</strong> (kən˥) in Mandarin, <strong>根</strong> (kɐn˥) in Cantonese. Japanese writes the same character but reads it with a native word, <strong>根</strong> (ne), which is its own route of seven cells; Okinawan has <strong>根</strong> (niː). Korean <strong>뿌리</strong> (p͈uɾi) goes back to Middle Korean <strong>불·휘</strong> (pulhuj). Its best-known use is the second canto of the Songs of the Dragons Flying to Heaven (龍飛御天歌, <em>Yongbi eocheonga</em>), printed in 1447: <em>불휘 기픈 남ᄀᆞᆫ ᄇᆞᄅᆞ매 아니 뮐ᄊᆡ</em>, “a tree with deep roots does not sway in the wind”. The dialects keep reshaping it: Jeju <strong>뿔리</strong> (p͈ulli), South Jeolla <strong>뿌랭이</strong> (p͈uɾɛŋi), Hamgyong <strong>뿌레기</strong> (p͈uɾeɡi). Pre-Middle Korean is reconstructed with a <em>k</em>, <em>*pwùlùkwúy</em>, and 뿌레기 looks as if it kept it. Wiktionary notes that most such <em>-k-</em> forms add a suffix to 뿌리, and that only some Gyeongsang forms in <em>ppulg-</em> keep the old consonant.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,ja,ja_oki,ko,ko_mid,ko_jeju,ko_jl,ko_hg\" data-word=\"root\">🗣 Compare 根, ne and 뿌리</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語の<strong>root</strong>（ɹuːt）はノルド語から来た語だ。ウィクショナリーによれば、後期古英語の<em>rōt</em>は古ノルド語<strong>rót</strong>（roːt）からの借用である。スカンジナビアの言語には今もこの語がある。アイスランド語<strong>rót</strong>（rouːt）、スウェーデン語<strong>rot</strong>（ruːt）、デンマーク語<strong>rod</strong>（ʁoðˀ）。北サーミ語の<strong>ruohtas</strong>（ˈruohtas）は、古ノルド語の前の段階である祖ノルド語から借りた語だ。どれも印欧祖語の<em>*wréh₂ds</em>にさかのぼる。この系統は516セル中133セルを占め、地図で最大である。ほかに197セルが独自の語を使っている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"root\" data-code=\"en\">🗺️ 地図で根を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,non,is,sv,da,se,ang\" data-word=\"root\">🗣 rootとノルド語を比べる</button></div><h3>wortとWurzel</h3><p>ノルド語が入る前、古英語では<strong>wyrttruma</strong>（ˈwyrttrumɑ）と言った。アルフリックは復活祭後第1主日の説教でこの語を使っている。<em>Of ānum lȳtlum cyrnle cymþ miċel trēow, ac wē ne magon ġesēon nāðer ne wyrtruman, ne rinde, ne bōgas, ne lēaf</em>、「小さな種から大きな木が育つが、その根も樹皮も枝も葉も、私たちには見えない」。前半の<em>wyrt</em>は現代英語の<em>wort</em>で、草のことだ。ドイツ語<strong>Wurzel</strong>（ˈvʊɐ̯tsl̩）も同じ草の語からできている。古高ドイツ語<em>wurzala</em>は、ゲルマン祖語の<em>*wurt-</em>に<em>*waluz</em>「棒、杖」をつないだ形である。オランダ語<strong>wortel</strong>（ˈʋɔrtəl）、イディッシュ語<strong>וואָרצל</strong>（ˈvɔrtsl̩）も同じ合成語で、ゴート語<strong>𐍅𐌰𐌿𐍂𐍄𐍃</strong>（wɔrts）は合成語でない単独の名詞だ。133セルのうち、ノルド語型の短い形が39セル、<em>wurt-</em>型がwyrttrumaを含めて17セルある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ang,de,nl,got,yi,se\" data-word=\"root\">🗣 wortの系統を比べる</button></div><h3>rādīx</h3><p>ラテン語<strong>rādīx</strong>（ˈraːdiːks）の系統は60セルある。スペイン語<strong>raíz</strong>（raˈiθ）、イタリア語<strong>radice</strong>（raˈdiːtʃe）から、ハイチやセーシェルのクレオール語まで続く。ルーマニア語<strong>rădăcină</strong>（rədəˈtʃinə）とアルーマニア語<strong>arãdãtsinã</strong>（arədəˈtsinə）は、後期ラテン語の長い形<em>rādīcīna</em>から来た。フランス語<strong>racine</strong>（ʁasin）はその同源語である。英語にはこのラテン語が2度入っている。西ゲルマン語が早くに借りた語は古英語<em>rǣdiċ</em>を経て<em>radish</em>（ハツカダイコン）になり、のちに<em>radix</em>がそのままの形で入った。この系統は東にも延びる。古代ギリシャ語<strong>ῥίζα</strong>（r̥ízda）、アルバニア語<strong>rrënjë</strong>（ˈrəɲə）、そしてペルシャ語<strong>ریشه</strong>（ɾiːˈʃe）。ペルシャ語の形はアヴェスター語の語から中世ペルシャ語<em>rēšag</em>を経て入った。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,fr,it,ro,rup,el_grc,fa,sq\" data-word=\"root\">🗣 rādīxとその仲間を比べる</button></div><h3>根と血管</h3><p>根と血管を同じ語で呼ぶ言語がいくつもあり、意味は両方向に移っている。テュルク祖語の<em>*tamïr</em>はまず「血管、動脈」で、「根」は比喩の意味だった。ウィクショナリーはこれを<em>*tam-</em>「したたる」から導いている。この語を持つのは7セルで、バシキール語<strong>тамыр</strong>（taˈmɯr）やチュヴァシ語<strong>тымар</strong>（tɯmar）がそうだ。バシキール語のтамырは今も血管の意味を持つ。トルコ語は別のテュルク語の語、<strong>kök</strong>（cøc）を使う。マレー・ポリネシア祖語の<em>*uRat</em>は血管、腱、繊維を指した。マレー語の<em>urat</em>は今も血管で、根は<strong>akar</strong>（ˈakar）と言う。ところがタガログ語<strong>ugat</strong>（ʔuˈɡat）やトバ・バタック語<strong>urat</strong>（urat）は、地図では根である。この道をたどるのは6セルだ。ハワイ語は逆向きに進んだ。<strong>aʻa</strong>（aʔa）は「根」の<em>*wakaR</em>から来ていて、マレー語のakarと同じ語である。これに<em>koko</em>「血」を添えると静脈や動脈になる。チベット語<strong>རྩ་བ</strong>（tsa˥wa˥）は植物の根で、短い<em>rtsa</em>は血管、脈、神経を指す。ウィクショナリーはシナ・チベット祖語の源を<em>*r-sa</em>「体内の通り道」と再建している。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ba,cv,tr,tl,bbc,ms,haw,bo\" data-word=\"root\">🗣 血管の系統を比べる</button></div><h3>根と불휘</h3><p>中国語の17セルは根（gēn）と書く。標準中国語では<strong>根</strong>（kən˥）、広東語では<strong>根</strong>（kɐn˥）だ。日本語は同じ漢字を書いて、固有語で<strong>根</strong>（ne）と読む。こちらは7セルの別の系統で、沖縄語では<strong>根</strong>（niː）になる。朝鮮語の<strong>뿌리</strong>（p͈uɾi）は中期朝鮮語の<strong>불·휘</strong>（pulhuj）にさかのぼる。よく知られた用例に、1447年に刊行された『龍飛御天歌（りゅうひぎょてんか）』の第2章がある。<em>불휘 기픈 남ᄀᆞᆫ ᄇᆞᄅᆞ매 아니 뮐ᄊᆡ</em>、「根の深い木は風に揺るがない」。方言では形がさらに変わる。済州語は<strong>뿔리</strong>（p͈ulli）、全羅南道は<strong>뿌랭이</strong>（p͈uɾɛŋi）、咸鏡道は<strong>뿌레기</strong>（p͈uɾeɡi）。中期朝鮮語より前の形は<em>k</em>を含む<em>*pwùlùkwúy</em>と再建されていて、뿌레기はそのkを残しているように見える。しかしウィクショナリーによると、こうした<em>-k-</em>を含む方言形の多くは뿌리に接尾辞を付けたもので、古い子音を残すのは慶尚道の<em>ppulg-</em>で始まる一部の形だけだという。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,ja,ja_oki,ko,ko_mid,ko_jeju,ko_jl,ko_hg\" data-word=\"root\">🗣 根・ね・뿌리を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"root\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/root"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/wréh₂ds\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/wréh₂ds"
+      },
+      {
+        "text": "\"ruohtas\" (Northern Sami, borrowed from Proto-Norse). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ruohtas"
+      },
+      {
+        "text": "\"wyrttruma (quotes Ælfric, Catholic Homilies I, p. 236, ed. Thorpe)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/wyrttruma"
+      },
+      {
+        "text": "\"Wurzel\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Wurzel"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/waluz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/waluz"
+      },
+      {
+        "text": "\"rădăcină\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/rădăcină"
+      },
+      {
+        "text": "\"radish\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/radish"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/tamïr\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/tamïr"
+      },
+      {
+        "text": "\"тамыр (Bashkir)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/тамыр"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Malayo-Polynesian/uRat\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Malayo-Polynesian/uRat"
+      },
+      {
+        "text": "\"ugat (Tagalog)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ugat"
+      },
+      {
+        "text": "\"urat (Malay)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/urat"
+      },
+      {
+        "text": "\"aʻa (Hawaiian)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/aʻa"
+      },
+      {
+        "text": "\"རྩ (Tibetan)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/རྩ"
+      },
+      {
+        "text": "\"རྩ་བ (Tibetan)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/རྩ་བ"
+      },
+      {
+        "text": "\"뿌리\" and \"불휘\" (Korean etymology, pre-Middle Korean form, dialect forms). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/뿌리"
+      },
+      {
+        "text": "\"용비어천가\" (canto 2 text; printed 1447). Korean Wikipedia, accessed 2026.",
+        "url": "https://ko.wikipedia.org/wiki/용비어천가"
+      },
+      {
+        "text": "LangMap Word Map data and cell notes for this word (route counts; forms and IPA).",
+        "url": "https://langmaps.com/wordmap.html"
+      }
+    ]
+  },
+  {
+    "id": "bark-a-trees-skin",
+    "icon": "🪵",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Bark: A Tree's Skin",
+      "ja": "樹皮：木の皮膚"
+    },
+    "summary": {
+      "en": "English took its word for tree bark from Old Norse, and French built its word on a Latin adjective meaning \"made of leather\". From Chinese 樹皮 to Malay kulit kayu, many languages on the map call bark the tree's skin.",
+      "ja": "英語は樹皮を表す語を古ノルド語から借り、フランス語は「革でできた」という意味のラテン語の形容詞から作った。中国語の樹皮からマレー語のkulit kayuまで、地図の上では樹皮を「木の皮膚」と呼ぶ言語が多い。"
+    },
+    "body": {
+      "en": "<p>English has two words spelled <em>bark</em>, and they are unrelated. The dog's bark goes back to Old English <em>beorcan</em>, \"to bark\". The tree's bark, according to Wiktionary, came from Old Norse <strong>bǫrkr</strong> (bɔrkr). The map's definition adds \"Not the sound a dog makes\", and the sources needed the warning too. For Northern Ndebele, a word list's entry turned out to be the verb for a dog barking and was rejected. For Beria, the dictionary keeps <strong>udruwi</strong> (ʔʊdɾʊwɪ), the tree's bark, apart from <em>howlî</em>, the dog's. The map has 353 cells for this word.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"bark\" data-code=\"en\">🗺️ Show bark on the map</button></div><h3>A Norse word in English</h3><p>On the map the word sits on the Proto-Germanic <em>*barkuz</em> route, 37 cells. 28 of them are present-day varieties of English, and one is Middle English. The others include Icelandic <strong>börkur</strong> (ˈpœr̥kʏr), Faroese <strong>børkur</strong> (ˈpœɹ̥kʊɹ), Swedish and Danish <strong>bark</strong>. Before the Norse word arrived, English used another one. Old English <strong>rind</strong> (rind) meant \"bark\" and also the crust or rind of a fruit. It sits on a route of 8 cells with German <strong>Rinde</strong> (ˈʁɪndə), Old High German <strong>rinta</strong> (ˈrinta) and Old Saxon <strong>rinda</strong> (ˈrinda). German still uses it for trees. English kept <em>rind</em>, and Wiktionary still gives \"tree bark\" as its first sense, but every English cell on the map has <em>bark</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,non,is,fo,sv,da,ang,de,goh,osx\" data-word=\"bark\">🗣 Compare bark and Rinde</button></div><h3>Bark made of leather</h3><p>Latin <strong>cortex</strong> (ˈkorteks) heads the largest Romance route, 25 cells. Spanish <strong>corteza</strong> (koɾˈteθa) comes from Latin <em>corticea</em>, a form built on <em>cortex</em>, and Italian has <strong>corteccia</strong> (korˈtettʃa). French went another way: <strong>écorce</strong> (ekɔʁs) goes back through Old French <em>escorce</em> to Latin <em>scortea</em>, from the adjective <em>scorteus</em>, which Wiktionary defines as \"made of hides or leather; leathern\". That route has 18 cells, including Catalan <strong>escorça</strong> (əsˈkɔɾsə), Romanian <strong>scoarță</strong> (ˈsko̯artsə), Sicilian <strong>scorcia</strong> (ˈskɔrtʃa), Neapolitan <strong>scorza</strong> (ˈʃkɔrtsə) and Dutch <strong>schors</strong> (sxɔrs). Portuguese uses neither. Its <strong>casca</strong> (ˈkaʃkɐ) has 7 cells, with Papiamentu <strong>kaska</strong>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,it,fr,ca,ro,scn,nap,pt,pap\" data-word=\"bark\">🗣 Compare cortex, écorce and casca</button></div><h3>The skin of a tree</h3><p>The French \"leather\" is one case of a common pattern: bark is a tree's skin. The 樹皮 route has 20 cells, 19 of them Chinese: Mandarin <strong>树皮</strong> (ʂu˥˩ pʰi˧˥), Cantonese <strong>樹皮</strong> (syː˨ pʰei˨˩), Shanghainese <strong>树皮</strong> (zz̩˨˨ bi˦˦). The first character means \"tree\". Wiktionary's senses for the second, 皮, include \"skin; peel; shell; rind\" and \"hide; leather\". The twentieth cell is Japanese, which borrowed the compound as <strong>樹皮</strong> (ʑɯhi). The Fukuoka and Kagoshima cells have the native word, <strong>皮</strong> (kawa), and Old Japanese has <strong>皮</strong> (kapa). Wiktionary reconstructs Proto-Japonic <em>*kapa</em> as \"bark, hide, skin\", and also \"leather\". Korean <strong>나무껍질</strong> (namuk͈ʌp̚t͈ɕil) is 나무, \"tree\", plus 껍질, a word Wiktionary glosses as the skin or rind of fruit. Its Middle Korean form <strong>겁질</strong> (kəptsil) is first attested in 1466.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,wuu,ja,ja_hak,ja_kg,ojp,ko,ko_mid\" data-word=\"bark\">🗣 Compare 樹皮, 皮 and 나무껍질</button></div><p>Many cells outside East Asia are built the same way. Malay <strong>kulit kayu</strong> (ˈkulit ˈkaju) is <em>kulit</em>, whose Wiktionary senses run from \"skin\" to \"leather\" to \"bark\", plus <em>kayu</em>, \"wood\". Tok Pisin says <strong>skin diwai</strong> and Sui <strong>pi2 mai4</strong> (pi˧˩ mai˥˩), both skin plus tree. In Kenya and Tanzania, Gusii <strong>risabo riomote</strong> (ɾisaβo ɾiomote) and Sambaa <strong>kanda ja mti</strong> (kanda ɟa mti) are both \"skin of tree\", as is Runyoro <strong>ekisusu ky'omuti</strong> (ekisusu kjomuti) in Uganda. Macushi <strong>yei piʔpɨ</strong> (jei piʔpɨ), spoken in Guyana and Brazil, is \"tree skin\". Some languages do not add the tree at all: Hawaiian <strong>ʻili</strong> (ʔili), Zhuang <strong>naeng</strong> (naŋ˨˦) and Ayacucho Quechua <strong>qara</strong> (qaɾa) use their word for skin.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ms,tpi,swi,za,haw,guz,nyo,ksb,mbc,quy\" data-word=\"bark\">🗣 Compare skin of tree</button></div><h3>Shell, crust and peel</h3><p>Several of the remaining routes use a word for any outer layer. Proto-Slavic <em>*kora</em> has 15 cells: Russian <strong>кора</strong> (kɐˈra), Polish <strong>kora</strong> (ˈkɔra), Czech <strong>kůra</strong> (ˈkuːra). Turkic <em>*kāpïk</em> has 12, Turkish <strong>kabuk</strong> (kaˈbuk) among them, and the cell sources gloss Gagauz <strong>kabuk</strong> as \"crust, bark, skin\" and Bashkir <strong>ҡабыҡ</strong> (qaˈbɯq) as \"skin, shell\". Finnish <strong>kuori</strong> (ˈkuori) is skin or an outer layer in general, and Wiktionary lists the bark of a tree beside potato skin, banana peel, eggshell and bread crust. Estonian has <strong>koor</strong> (koːr). Of the 353 cells, 201 have no shared route and stand as words of their own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,pl,cs,tr,gag,ba,fi,et\" data-word=\"bark\">🗣 Compare kora, kabuk and kuori</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語には<em>bark</em>と書く語が二つあり、互いに関係がない。犬がほえるほうのbarkは古英語<em>beorcan</em>「ほえる」にさかのぼる。木の皮のほうは、ウィクショナリーによれば古ノルド語<strong>bǫrkr</strong>（bɔrkr）から来た。地図の定義には「犬の鳴き声の意味ではない」と書き添えてあるが、この注意はデータを集める側にも要った。北ンデベレ語では、ある語彙表の語が犬がほえる動詞だとわかって採らなかった。ベリア語の辞書は、木の皮<strong>udruwi</strong>（ʔʊdɾʊwɪ）と犬のほえる<em>howlî</em>を別の語として載せている。この語の地図には353セルある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"bark\" data-code=\"en\">🗺️ 地図で樹皮を見る</button></div><h3>英語の中のノルド語</h3><p>地図ではこの語はゲルマン祖語<em>*barkuz</em>の系統に入り、37セルある。そのうち28セルが現代英語の変種、1セルが中英語だ。ほかにアイスランド語<strong>börkur</strong>（ˈpœr̥kʏr）、フェロー語<strong>børkur</strong>（ˈpœɹ̥kʊɹ）、スウェーデン語とデンマーク語の<strong>bark</strong>などが並ぶ。ノルド語の語が入る前、英語は別の語を使っていた。古英語<strong>rind</strong>（rind）は「樹皮」のほか、果物の皮や外皮も指した。この語の系統は8セルで、ドイツ語<strong>Rinde</strong>（ˈʁɪndə）、古高ドイツ語<strong>rinta</strong>（ˈrinta）、古ザクセン語<strong>rinda</strong>（ˈrinda）が同じ仲間だ。ドイツ語は今もこの語を木の皮に使う。英語にも<em>rind</em>は残り、ウィクショナリーは最初の意味に「樹皮」を挙げているが、地図の英語のセルはどれも<em>bark</em>だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,non,is,fo,sv,da,ang,de,goh,osx\" data-word=\"bark\">🗣 barkとRindeを比べる</button></div><h3>革でできた皮</h3><p>ロマンス諸語でいちばん大きい系統はラテン語<strong>cortex</strong>（ˈkorteks）から来たもので、25セルある。スペイン語<strong>corteza</strong>（koɾˈteθa）は<em>cortex</em>から作られたラテン語<em>corticea</em>にさかのぼり、イタリア語は<strong>corteccia</strong>（korˈtettʃa）だ。フランス語は別の道を選んだ。<strong>écorce</strong>（ekɔʁs）は古フランス語<em>escorce</em>を経てラテン語<em>scortea</em>にさかのぼる。もとになった形容詞<em>scorteus</em>を、ウィクショナリーは「獣皮や革でできた」と定義している。この系統は18セルで、カタルーニャ語<strong>escorça</strong>（əsˈkɔɾsə）、ルーマニア語<strong>scoarță</strong>（ˈsko̯artsə）、シチリア語<strong>scorcia</strong>（ˈskɔrtʃa）、ナポリ語<strong>scorza</strong>（ˈʃkɔrtsə）、オランダ語<strong>schors</strong>（sxɔrs）が含まれる。ポルトガル語はどちらも使わない。<strong>casca</strong>（ˈkaʃkɐ）の系統は7セルで、パピアメント語<strong>kaska</strong>もここに入る。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,it,fr,ca,ro,scn,nap,pt,pap\" data-word=\"bark\">🗣 cortex・écorce・cascaを比べる</button></div><h3>木の皮膚</h3><p>フランス語の「革」は、よくある型の一例にすぎない。樹皮を木の皮膚と見る型だ。樹皮の系統は20セルで、うち19セルが中国語だ。標準中国語<strong>树皮</strong>（ʂu˥˩ pʰi˧˥）、広東語<strong>樹皮</strong>（syː˨ pʰei˨˩）、上海語<strong>树皮</strong>（zz̩˨˨ bi˦˦）と続く。一字目は「木」。二字目の皮について、ウィクショナリーは「皮膚、むいた皮、殻、外皮」や「獣皮、革」といった意味を挙げている。残る1セルは日本語で、この熟語を<strong>樹皮</strong>（ʑɯhi）として取り入れた。福岡と鹿児島のセルは和語の<strong>皮</strong>（kawa）で、上代日本語は<strong>皮</strong>（kapa）だ。ウィクショナリーは日琉祖語<em>*kapa</em>を再建し、「樹皮、獣皮、皮膚」と「革」の意味を挙げている。韓国語<strong>나무껍질</strong>（namuk͈ʌp̚t͈ɕil）は나무「木」に껍질を足した語で、껍질はウィクショナリーでは果物の皮と訳されている。中期朝鮮語の形<strong>겁질</strong>（kəptsil）は1466年に初めて文献に現れる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,wuu,ja,ja_hak,ja_kg,ojp,ko,ko_mid\" data-word=\"bark\">🗣 樹皮・皮・나무껍질を比べる</button></div><p>東アジアの外にも、同じ作りのセルが多い。マレー語<strong>kulit kayu</strong>（ˈkulit ˈkaju）は、ウィクショナリーで「皮膚」から「革」「樹皮」まで意味の広がる<em>kulit</em>に、「木」の<em>kayu</em>を足した語だ。トク・ピシンの<strong>skin diwai</strong>とスイ語の<strong>pi2 mai4</strong>（pi˧˩ mai˥˩）は、どちらも皮膚と木の組み合わせである。ケニアとタンザニアでは、グシイ語<strong>risabo riomote</strong>（ɾisaβo ɾiomote）とサンバー語<strong>kanda ja mti</strong>（kanda ɟa mti）がともに「木の皮膚」で、ウガンダのニョロ語<strong>ekisusu ky'omuti</strong>（ekisusu kjomuti）も同じだ。ガイアナとブラジルで話されるマクシ語<strong>yei piʔpɨ</strong>（jei piʔpɨ）も「木の皮膚」である。木を付け足さない言語もある。ハワイ語<strong>ʻili</strong>（ʔili）、チワン語<strong>naeng</strong>（naŋ˨˦）、アヤクチョ・ケチュア語<strong>qara</strong>（qaɾa）は、皮膚を指す語をそのまま使う。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ms,tpi,swi,za,haw,guz,nyo,ksb,mbc,quy\" data-word=\"bark\">🗣 木の皮膚を比べる</button></div><h3>殻、外皮、むいた皮</h3><p>残りの系統のいくつかは、外側の層一般を指す語を使う。スラヴ祖語<em>*kora</em>の系統は15セルで、ロシア語<strong>кора</strong>（kɐˈra）、ポーランド語<strong>kora</strong>（ˈkɔra）、チェコ語<strong>kůra</strong>（ˈkuːra）がある。テュルク祖語<em>*kāpïk</em>は12セルで、トルコ語<strong>kabuk</strong>（kaˈbuk）もその一つだ。セルの出典は、ガガウズ語<strong>kabuk</strong>を「外皮、樹皮、皮膚」、バシキール語<strong>ҡабыҡ</strong>（qaˈbɯq）を「皮膚、殻」と訳している。フィンランド語<strong>kuori</strong>（ˈkuori）は皮膚や外側の層一般を指し、ウィクショナリーはジャガイモの皮、バナナの皮、卵の殻、パンの耳と並べて木の樹皮を挙げている。エストニア語は<strong>koor</strong>（koːr）だ。353セルのうち201セルは共通の系統をもたず、それぞれ固有の語として立っている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,pl,cs,tr,gag,ba,fi,et\" data-word=\"bark\">🗣 kora・kabuk・kuoriを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"bark\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/bark"
+      },
+      {
+        "text": "\"rind\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/rind"
+      },
+      {
+        "text": "\"écorce\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%C3%A9corce"
+      },
+      {
+        "text": "\"scorteus\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/scorteus"
+      },
+      {
+        "text": "\"corteza\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/corteza"
+      },
+      {
+        "text": "\"樹皮\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E6%A8%B9%E7%9A%AE"
+      },
+      {
+        "text": "\"皮\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E7%9A%AE"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Japonic/kapa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kapa"
+      },
+      {
+        "text": "\"껍질\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%EA%BB%8D%EC%A7%88"
+      },
+      {
+        "text": "\"kulit\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kulit"
+      },
+      {
+        "text": "\"kuori\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kuori"
+      },
+      "Cell source notes in words/bark.js (Grollemund Bantu, IDS, NorthEuraLex, Savelyev & Robbeets, ADESK Beria–English Dictionary, Robbeets et al. 2021)."
+    ]
+  },
+  {
+    "id": "belly-a-bag-a-bellows-and-a-life",
+    "icon": "🫄",
+    "tags": [
+      "etymology",
+      "body"
+    ],
+    "title": {
+      "en": "Belly: A Bag, a Bellows and a Life",
+      "ja": "腹：袋とふいごと命"
+    },
+    "summary": {
+      "en": "English belly was once a bag, and bellows is the same word. Proto-Germanic had at least five words for the belly, Russian kept one that also meant life, and Taiwanese puts the two Chinese words side by side.",
+      "ja": "英語のbellyはもともと袋で、ふいごのbellowsと同じ語だ。ゲルマン祖語には腹を指す語が少なくとも五つあり、ロシア語は命も意味した語を腹に使い、台湾語は中国語の二つの語を並べて使う。"
+    },
+    "body": {
+      "en": "<p>Old English <em>bielġ</em> meant a bag, a pouch or a bulge. Wiktionary traces it to Proto-Germanic <em>*balgiz</em>, “skin, hide, bellows, bag”, and further to Proto-Indo-European <em>*bʰelǵʰ-</em>, “to swell, blow up”. English <em>bellows</em> is the same word. By Middle English <strong>bely</strong> (ˈbɛliː) it meant the body part, and English <strong>belly</strong> (ˈbɛli) now heads the largest named route on the map, 33 cells, 28 of them varieties of modern English. Celtic has the same root. Irish and Manx <strong>bolg</strong> (ˈbˠɔl̪ˠəɡ, bolɡ) and Welsh <strong>bol</strong> (bɔl) mean belly, and Irish <em>bolg</em> is still a bag too. Tok Pisin <strong>bel</strong> (bel) came from English. It is also the underside of a thing, the fuselage of a plane, and the seat of the emotions, where English would say heart.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"belly\" data-code=\"en\">🗺️ Show belly on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"enm,en,ga,gv,cy,tpi\" data-word=\"belly\">🗣 Compare belly, bolg and bel</button></div><h3>Five Germanic bellies</h3><p>Besides <em>*balgiz</em>, Proto-Germanic had at least four more words for the belly or stomach, and each of them still has cells on the map. <em>*būkaz</em> has 14 cells: German <strong>Bauch</strong> (baʊ̯x), Dutch <strong>buik</strong> (bœy̯k), Faroese <strong>búkur</strong> (ˈpʉuːkʊɹ) and Yiddish <strong>בויך</strong> (bɔɪ̯χ). It is traditionally put under a root meaning “to swell”, but that root is in doubt, and the word may simply be sound-symbolic. <em>*magô</em> goes back to a word for a small bag, bellows or belly. It has 5 cells, Swedish <strong>mage</strong> (ˈmɑːɡɛ), Danish <strong>mave</strong> (ˈmæːʋə), and Karelian <strong>maha</strong> (ˈmaha), which Finnic borrowed from Germanic. In English it became <em>maw</em>.</p><p><em>*wambō</em> is Old Saxon <strong>wamba</strong> (ˈwamba). Its Old English form <em>wamb</em> covered the belly, the stomach, the bowels, the heart, the womb and any hollow, and modern English kept only <em>womb</em>. <em>*kweþuz</em> survives in Icelandic <strong>kviður</strong> (ˈkʰvɪːðʏr) and Old Norse <strong>kviðr</strong> (kwiðr). Its origin is disputed. Orel derives it from the root for “to live”. Kroonen doubts that a word for life would come to mean the belly, and leaves the question open. Orel’s parallel is Slavic.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,fo,yi,sv,da,krl,osx,is,non\" data-word=\"belly\">🗣 Compare the Germanic words</button></div><h3>The belly that meant life</h3><p>Proto-Slavic <em>*životъ</em>, built on <em>*živъ</em>, “alive”, meant both “life” and “belly”. Russian <strong>живот</strong> (ʐɨˈvot), Ukrainian <strong>живіт</strong> (ʒeˈʋʲit) and Belarusian <strong>жывот</strong> (ʐɨˈvot) kept the belly, and Wiktionary still gives Russian an archaic, poetic sense “life”. In the south the word went the other way. Bulgarian and Macedonian <em>живот</em> means life, so Bulgarian calls the belly <strong>корем</strong> (koˈrɛm) and Macedonian <strong>стомак</strong> (ˈstɔmak). The Baltic relatives, Lithuanian <em>gyvatà</em> and Old Prussian <em>giwato</em>, also mean life. Elsewhere Slavic uses other words. Polish <strong>brzuch</strong> (bʐux) and Czech <strong>břicho</strong> (ˈbr̝ɪxo) are 2 of 8 cells from <em>*břuxo</em>, and Serbian <strong>трбух</strong> (tř̩bux) is one of 4 from <em>*trьbuxъ</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,uk,be,bg,mk,pl,cs,sr\" data-word=\"belly\">🗣 Compare the Slavic words</button></div><h3>A belly, a paunch and a barrel</h3><p>Latin had two words. <strong>venter</strong> (ˈwenter) was the standard one, and it has 20 cells, among them French <strong>ventre</strong> (vɑ̃tʁ), Haitian Creole <strong>vant</strong> (vãt) and Sardinian <strong>bentre</strong> (ˈbentre). <em>pantex</em> was a colloquial word of uncertain formation. Its 10 cells include Catalan <strong>panxa</strong> (ˈpaɲʃə), Sicilian <strong>panza</strong> (ˈpantsa) and Aromanian <strong>pãntic</strong> (ˈpɨntik), and through Anglo-Norman <em>panche</em> it reached English as <em>paunch</em>. Portuguese chose a barrel. <strong>barriga</strong> (bɐˈʁiɡɐ) is an alteration of <em>barrica</em>, a cask, which Old Galician-Portuguese took from Old Occitan. It has 10 cells, from Brazil and Angola to Papiamento <strong>barika</strong> (barika).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,ht,sc,ca,scn,rup,pt,pap\" data-word=\"belly\">🗣 Compare venter, pantex and barriga</button></div><h3>腹 and 肚</h3><p>Chinese has two words. 腹 is the old one. Wiktionary derives it from Proto-Sino-Tibetan <em>*d-puːk</em>, “belly; vitals; hollow object; cave”. Middle Chinese <strong>腹</strong> (puwk) is one of 4 cells on its route, and 5 Tibeto-Burman cells, among them Meitei <strong>ꯄꯨꯛ</strong> (puk) and Situ rGyalrong <strong>tə-pok</strong> (təpok), sit on a route of their own from the same root. 肚 is post-classical and now the everyday word, in 21 cells: Mandarin <strong>肚子</strong> (tu˥˩ tsɨ), Cantonese <strong>肚</strong> (tʰou˩˧), Shanghai Wu <strong>肚皮</strong> (du˨˨ bi˦˦). Wiktionary, following Schuessler, compares it with Proto-Tai <em>*dwuːŋᶜ</em>, the source of Thai <strong>ท้อง</strong> (tʰɔːŋ˦˥), and with Proto-Kam-Sui <em>*luŋ²</em>, as in Southern Dong <strong>loŋ212</strong> (loŋ˨˩˨). Southern, Eastern and Puxian Min use both, old word first, in the compound 腹肚. It fills 7 cells, among them Taiwanese <strong>腹肚</strong> (pak˧˨ tɔ˥˧) and Eastern Min <strong>腹肚</strong> (puʔ˨˦ l̃o˧˧).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh_tang,mni,jya,zh,yue,wuu,th,kmc,nan,cdo\" data-word=\"belly\">🗣 Compare 腹 and 肚</button></div><p>Japanese writes 腹 but reads it with a native word, <strong>腹</strong> (haɾa), <em>hara</em>, already Old Japanese <strong>腹</strong> (para). Korean <strong>배</strong> (pɛ) goes back to Late Middle Korean <strong>·ᄇᆡ</strong> (pʌj). Vietnamese <strong>bụng</strong> (ɓuŋ͡m˧˨ʔ) is Austroasiatic, and Wiktionary’s entry for 腹 sets it beside Khmer <strong>ពោះ</strong> (pŭəh) and Proto-Mon-Khmer <em>*bo()k</em>, “belly”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ojp,ja,ko_mid,ko,vi,km\" data-word=\"belly\">🗣 Compare Japanese, Korean and Vietnamese</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>古英語の<em>bielġ</em>は、袋、小袋、ふくらみを意味した。ウィクショナリーによれば、ゲルマン祖語の<em>*balgiz</em>「皮、獣皮、ふいご、袋」を経て、印欧祖語の<em>*bʰelǵʰ-</em>「ふくらむ、ふくらませる」にさかのぼる。英語の<em>bellows</em>「ふいご」も同じ語である。中英語の<strong>bely</strong>（ˈbɛliː）の頃には体の部位を指すようになっていた。英語<strong>belly</strong>（ˈbɛli）の系統は33セルあり、名前のついた系統では地図で最大だ。うち28セルが現代英語の諸変種である。ケルト語も同じ語根を使う。アイルランド語とマン島語の<strong>bolg</strong>（ˈbˠɔl̪ˠəɡ、bolɡ）、ウェールズ語の<strong>bol</strong>（bɔl）は腹のことで、アイルランド語の<em>bolg</em>は今も袋の意味を持つ。トク・ピシン語の<strong>bel</strong>（bel）は英語から入った。物の下側も、飛行機の胴体も指し、英語なら heart と言うところの、感情の宿る場所でもある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"belly\" data-code=\"en\">🗺️ 地図で腹を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"enm,en,ga,gv,cy,tpi\" data-word=\"belly\">🗣 belly、bolg、belを比べる</button></div><h3>ゲルマン語の五つの腹</h3><p>ゲルマン祖語には<em>*balgiz</em>のほかにも、腹や胃を指す語が少なくとも四つあった。四つとも今も地図にセルがある。<em>*būkaz</em>は14セルで、ドイツ語<strong>Bauch</strong>（baʊ̯x）、オランダ語<strong>buik</strong>（bœy̯k）、フェロー語<strong>búkur</strong>（ˈpʉuːkʊɹ）、イディッシュ語<strong>בויך</strong>（bɔɪ̯χ）がこれにあたる。昔から「ふくらむ」という語根に結びつけられてきたが、その語根自体が疑わしく、単なる音象徴の語かもしれない。<em>*magô</em>は、小さな袋、ふいご、腹を指す語にさかのぼる。5セルあり、スウェーデン語<strong>mage</strong>（ˈmɑːɡɛ）、デンマーク語<strong>mave</strong>（ˈmæːʋə）、それにカレリア語<strong>maha</strong>（ˈmaha）が入る。カレリア語の語は、フィン系の言語がゲルマン語から借りたものだ。英語では<em>maw</em>「胃袋」になった。</p><p><em>*wambō</em>は古ザクセン語の<strong>wamba</strong>（ˈwamba）になった。古英語の<em>wamb</em>は腹、胃、はらわた、心、子宮、くぼみまで指したが、現代英語に残ったのは<em>womb</em>「子宮」だけである。<em>*kweþuz</em>はアイスランド語<strong>kviður</strong>（ˈkʰvɪːðʏr）と古ノルド語<strong>kviðr</strong>（kwiðr）に残る。語源には争いがある。オレルは「生きる」の語根から導く。クローネンは、命を表す語が腹の意味になるとは考えにくいとして、起源を未詳のままにしている。オレルが引く類例はスラヴ語だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,fo,yi,sv,da,krl,osx,is,non\" data-word=\"belly\">🗣 ゲルマン語の語を比べる</button></div><h3>命だった腹</h3><p>スラヴ祖語の<em>*životъ</em>は<em>*živъ</em>「生きている」から作られ、「命」と「腹」の両方を意味した。ロシア語<strong>живот</strong>（ʐɨˈvot）、ウクライナ語<strong>живіт</strong>（ʒeˈʋʲit）、ベラルーシ語<strong>жывот</strong>（ʐɨˈvot）は腹の意味を残した。ウィクショナリーは、ロシア語にも古風な詩語として「命」の意味を載せている。南では逆になった。ブルガリア語とマケドニア語の<em>живот</em>は命の意味で、腹はブルガリア語で<strong>корем</strong>（koˈrɛm）、マケドニア語で<strong>стомак</strong>（ˈstɔmak）と言う。バルト語の同源語、リトアニア語<em>gyvatà</em>と古プロシア語<em>giwato</em>も命を意味する。ほかのスラヴ語は別の語を使う。ポーランド語<strong>brzuch</strong>（bʐux）とチェコ語<strong>břicho</strong>（ˈbr̝ɪxo）は<em>*břuxo</em>から来た8セルのうちの2つ、セルビア語<strong>трбух</strong>（tř̩bux）は<em>*trьbuxъ</em>から来た4セルのひとつである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,uk,be,bg,mk,pl,cs,sr\" data-word=\"belly\">🗣 スラヴ語の語を比べる</button></div><h3>腹と太鼓腹と樽</h3><p>ラテン語には二つの語があった。標準的な<strong>venter</strong>（ˈwenter）は20セルで、フランス語<strong>ventre</strong>（vɑ̃tʁ）、ハイチクレオール<strong>vant</strong>（vãt）、サルデーニャ語<strong>bentre</strong>（ˈbentre）などがある。<em>pantex</em>は成り立ちのはっきりしない口語だった。10セルあり、カタルーニャ語<strong>panxa</strong>（ˈpaɲʃə）、シチリア語<strong>panza</strong>（ˈpantsa）、アルーマニア語<strong>pãntic</strong>（ˈpɨntik）が入る。アングロ・ノルマン語の<em>panche</em>を経て、英語の<em>paunch</em>「太鼓腹」にもなった。ポルトガル語は樽を選んだ。<strong>barriga</strong>（bɐˈʁiɡɐ）は、古ガリシア・ポルトガル語が古オック語から借りた<em>barrica</em>「樽」の変形である。ブラジルやアンゴラからパピアメント語の<strong>barika</strong>（barika）まで、10セルある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,ht,sc,ca,scn,rup,pt,pap\" data-word=\"belly\">🗣 venter、pantex、barrigaを比べる</button></div><h3>腹と肚</h3><p>中国語には二つの語がある。古いのは腹だ。ウィクショナリーはこれをシナ・チベット祖語<em>*d-puːk</em>「腹、臓腑、中空のもの、洞穴」から導く。中古漢語の<strong>腹</strong>（puwk）はこの系統の4セルのひとつである。同じ語根から来たチベット・ビルマ系の5セルは別の系統にまとめてあり、マイテイ語<strong>ꯄꯨꯛ</strong>（puk）やシトゥ・ルギャルロン語<strong>tə-pok</strong>（təpok）が入る。肚は古典より後の語で、今はこちらが日常語だ。21セルあり、標準中国語<strong>肚子</strong>（tu˥˩ tsɨ）、広東語<strong>肚</strong>（tʰou˩˧）、上海呉語<strong>肚皮</strong>（du˨˨ bi˦˦）などがある。ウィクショナリーはシュースラーにならって、この語をタイ祖語<em>*dwuːŋᶜ</em>と比べている。タイ語<strong>ท้อง</strong>（tʰɔːŋ˦˥）の祖形である。カム・スイ祖語<em>*luŋ²</em>とも比べていて、南部トン語の<strong>loŋ212</strong>（loŋ˨˩˨）がその例だ。閩南語、閩東語、莆仙語は両方を使い、古い語を前に置いて腹肚と言う。この語は7セルあり、台湾語<strong>腹肚</strong>（pak˧˨ tɔ˥˧）や閩東語<strong>腹肚</strong>（puʔ˨˦ l̃o˧˧）がその例だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh_tang,mni,jya,zh,yue,wuu,th,kmc,nan,cdo\" data-word=\"belly\">🗣 腹と肚を比べる</button></div><p>日本語は腹と書いて、固有語で<strong>腹</strong>（haɾa）、<em>はら</em>と読む。上代日本語でも<strong>腹</strong>（para）である。朝鮮語の<strong>배</strong>（pɛ）は後期中世朝鮮語の<strong>·ᄇᆡ</strong>（pʌj）にさかのぼる。ベトナム語の<strong>bụng</strong>（ɓuŋ͡m˧˨ʔ）はオーストロアジア系の語で、ウィクショナリーは腹の項目でクメール語<strong>ពោះ</strong>（pŭəh）やモン・クメール祖語<em>*bo()k</em>「腹」と並べている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ojp,ja,ko_mid,ko,vi,km\" data-word=\"belly\">🗣 日本語・朝鮮語・ベトナム語を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"belly\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/belly"
+      },
+      {
+        "text": "\"bolg\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/bolg"
+      },
+      {
+        "text": "\"bel\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/bel"
+      },
+      {
+        "text": "\"Bauch\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Bauch"
+      },
+      {
+        "text": "\"maw\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/maw"
+      },
+      {
+        "text": "\"womb\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/womb"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/balgiz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/balgiz"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/būkaz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/būkaz"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/magô\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/magô"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/wambō\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/wambō"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/kweþuz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/kweþuz"
+      },
+      {
+        "text": "\"kviður\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kviður"
+      },
+      {
+        "text": "\"живот\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/живот"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Slavic/životъ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/životъ"
+      },
+      {
+        "text": "\"pantex\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/pantex"
+      },
+      {
+        "text": "\"paunch\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/paunch"
+      },
+      {
+        "text": "\"barriga\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/barriga"
+      },
+      {
+        "text": "\"barrica\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/barrica"
+      },
+      {
+        "text": "\"腹\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/腹"
+      },
+      {
+        "text": "\"肚\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/肚"
+      },
+      {
+        "text": "\"腹肚\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/腹肚"
+      }
+    ]
+  },
+  {
+    "id": "dry-thirst-juice-and-heaven",
+    "icon": "🏜️",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "Dry: Thirst, Juice and Heaven",
+      "ja": "乾いた：渇きと汁と天"
+    },
+    "summary": {
+      "en": "Scandinavian þurr shares its root with English thirst, Romanian uscat probably comes from a Latin verb for “juicing out”, and the Chinese character for dry also names heaven, which is why simplification split it in two.",
+      "ja": "北欧の þurr は英語の thirst と同じ語根を持ち、ルーマニア語の uscat はおそらく「汁を抜く」というラテン語の動詞から来た。中国語の「乾」は天も表すため、簡体字化で二つに分けられた。"
+    },
+    "body": {
+      "en": "<p>Of the 445 cells for dry, 200 sit on no shared route: Swahili <strong>kavu</strong> (ˈkavu), Hungarian <strong>száraz</strong>, Hebrew <strong>יבש</strong> (jaˈveʃ) and Japanese <strong>乾いた</strong> (kawaita) each have a word of their own. The largest route is Latin <em>siccus</em>, with 55 cells, and the next is Proto-Germanic <em>*drūgiz ~ *druknaz</em>, with 46. Germanic is also where the word splits in two. English and German share one root, the Scandinavian languages use another, and the second one is the root of English <em>thirst</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"dry\" data-code=\"is\">🗺️ Show dry on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,is,fr,zh,sw\" data-word=\"dry\">🗣 Compare six words for dry</button></div><h3>Dry and Thirst</h3><p>The 46 cells of the first Germanic route are English <strong>dry</strong> (dɹaɪ), Dutch <strong>droog</strong> (droːx), German <strong>trocken</strong> (ˈtʁɔkn̩) and Yiddish <strong>טרוקן</strong> (ˈtrʊkn̩), along with Old English <strong>drȳġe</strong> and many varieties of English. Wiktionary gives two Proto-Germanic forms. English and Dutch come from <em>*drūgiz</em>. German comes from <em>*druknaz</em>, through Old High German <em>truckan</em> or <em>trokkan</em>, “dried out, parched, thirsty, dry”. Wiktionary traces both to the Proto-Indo-European root <em>*dʰerǵʰ-</em>, “to strengthen; become hard or solid”, and gives <em>*drūgiz</em> the senses “hard, solid” before “dry”.</p><p>The Scandinavian languages took a different word: Icelandic <strong>þurr</strong> (θʏrː), Swedish <strong>torr</strong> (tɔrː), Danish <strong>tør</strong> (tˢɶˀɐ̯) and Faroese <strong>turrur</strong> (ˈtʰʊɹːʊɹ), with Norwegian and Old Norse. Gothic <strong>𐌸𐌰𐌿𐍂𐍃𐌿𐍃</strong> (ˈθɔrsus) and Old Frisian <strong>thurre</strong> (ˈθurre) join them, for 9 cells on Proto-Germanic <em>*þursuz</em>. Wiktionary derives it from Proto-Indo-European <em>*ters-</em>, “dry”. English <em>thirst</em> comes from the same root, through Proto-Germanic <em>*þurstuz</em>, and Wiktionary lists Latin <em>terra</em>, earth, and <em>torridus</em>, parched, as cognates. Modern West Germanic keeps the root too, in German <em>dürr</em> and Dutch <em>dor</em>, though neither is the everyday word on the map.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,nl,de,yi,is,sv,da,fo,got\" data-word=\"dry\">🗣 Compare dry, trocken and þurr</button></div><h3>Latin siccus, and Romanian uscat</h3><p>Latin <strong>siccus</strong> (ˈsikkus) has the biggest route. Most of its 55 cells are varieties of French <strong>sec</strong> (sɛk), Spanish <strong>seco</strong> (ˈseko) and Portuguese <strong>seco</strong> (ˈseku). The route also crosses into the Celtic languages. Welsh <strong>sych</strong> (sɨːχ) and Breton <strong>sec'h</strong> (sɛːχ) go back, according to Wiktionary, to Proto-Brythonic <em>*sɨx</em>, a loan from Latin <em>siccus</em>, and Cornish <strong>segh</strong> (seːx) stands on the same route.</p><p>Among the major Romance languages on the map, Romanian is the one outside the route. Its cell is <strong>uscat</strong> (usˈkat), and Aromanian and Megleno-Romanian have <strong>uscat</strong> too. Wiktionary explains <em>uscat</em> as the past participle of the verb <em>usca</em>, “to dry”, most likely inherited from Latin <em>exsūcāre</em>. That verb is <em>ex-</em> plus <em>sūcus</em>, “juice, moisture”, and it meant both to remove the juice from something and to dry it. If that etymology holds, Romanian dry means “juiced out”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,es,pt,cy,br,kw,ro,rup,ruq\" data-word=\"dry\">🗣 Compare siccus and uscat</button></div><h3>乾: Dry or Heaven</h3><p>The Old Chinese route has 23 cells. Its oldest cell is Old Chinese <strong>乾</strong> (*[k]ˤar). Standard Chinese writes <strong>干</strong> (kan˥), while Taiwan Mandarin <strong>乾</strong> (kan˥) and Cantonese <strong>乾</strong> (kɔːn˥) keep the older character. The character has a second reading, <em>qián</em>, and in that reading it names the first of the eight trigrams, ☰, and the first hexagram of the <em>I Ching</em>. Wiktionary adds “sky, heaven” and “man, male” as old figurative senses. When the characters were simplified, the two readings were split. As the Wikipedia article on ambiguities in simplification sets out, <em>gān</em>, dry, became 干, but <em>qián</em> is written 乾 in both simplified and traditional Chinese. That is why the Qianlong Emperor is still written 乾隆 in mainland China.</p><p>Min varieties such as Hokkien and Fuzhou use another word. All 8 cells of this route write it <strong>焦</strong>, and six of them read it <strong>ta</strong> (ta˦˦ in Taipei Hokkien, ta˥˥ in Fuzhou). In Mandarin 焦 means burned or scorched. Wiktionary notes that Bodman (1980) instead links the Min word to Proto-Vietic <em>*trawᴮ</em>, “dry”. Vietnamese has its own Chinese loan, <strong>khô</strong> (xo˧), from 枯, “dry, withered”, with 4 cells. In Singapore Hokkien, Wiktionary records 焦 with one more meaning, as a toast: “cheers!”</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"och,zh,zh_tw,yue,wuu,nan,cdo,vi,vi_nom\" data-word=\"dry\">🗣 Compare 乾, 焦 and khô</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>「乾いた」の地図には445セルある。そのうち200セルはどの系統にも入らない。スワヒリ語<strong>kavu</strong>（ˈkavu）、ハンガリー語<strong>száraz</strong>、ヘブライ語<strong>יבש</strong>（jaˈveʃ）、日本語<strong>乾いた</strong>（kawaita）は、どれもほかの言語と共有しない自分の語だ。いちばん大きい系統はラテン語<em>siccus</em>で55セル、次がゲルマン祖語<em>*drūgiz ~ *druknaz</em>で46セル。そのゲルマン語で、この語は二つに分かれる。英語とドイツ語は一つの語根を使い、北欧の言語は別の語根を使う。そしてその二つ目は、英語<em>thirst</em>「渇き」の語根でもある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"dry\" data-code=\"is\">🗺️ 地図で「乾いた」を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,is,fr,zh,sw\" data-word=\"dry\">🗣 六つの言語の「乾いた」を比べる</button></div><h3>乾きと渇き</h3><p>ゲルマン語の一つ目の系統には46セルある。英語<strong>dry</strong>（dɹaɪ）、オランダ語<strong>droog</strong>（droːx）、ドイツ語<strong>trocken</strong>（ˈtʁɔkn̩）、イディッシュ語<strong>טרוקן</strong>（ˈtrʊkn̩）、それに古英語<strong>drȳġe</strong>と英語の多くの変種だ。ウィクショナリーはゲルマン祖語の形を二つ挙げている。英語とオランダ語は<em>*drūgiz</em>から来た。ドイツ語は<em>*druknaz</em>から、古高ドイツ語<em>truckan</em>（<em>trokkan</em>）「干からびた、からからの、喉が渇いた、乾いた」を経て来た。ウィクショナリーはどちらも印欧祖語<em>*dʰerǵʰ-</em>「強くする、硬くなる、固まる」にさかのぼらせ、<em>*drūgiz</em>の意味には「乾いた」より先に「硬い、固い」を挙げている。</p><p>北欧の言語は別の語をとった。アイスランド語<strong>þurr</strong>（θʏrː）、スウェーデン語<strong>torr</strong>（tɔrː）、デンマーク語<strong>tør</strong>（tˢɶˀɐ̯）、フェロー語<strong>turrur</strong>（ˈtʰʊɹːʊɹ）に、ノルウェー語と古ノルド語。ここにゴート語<strong>𐌸𐌰𐌿𐍂𐍃𐌿𐍃</strong>（ˈθɔrsus）と古フリジア語<strong>thurre</strong>（ˈθurre）が加わって、ゲルマン祖語<em>*þursuz</em>の系統は9セルになる。ウィクショナリーはこれを印欧祖語<em>*ters-</em>「乾いた」から導く。英語の<em>thirst</em>も、ゲルマン祖語<em>*þurstuz</em>を経て同じ語根から来た。同源語としてはラテン語<em>terra</em>「大地」と<em>torridus</em>「焼けつくような」が挙がっている。今の西ゲルマン語にもこの語根は、ドイツ語<em>dürr</em>やオランダ語<em>dor</em>として残っている。ただ、どちらも地図に載る日常の語ではない。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,nl,de,yi,is,sv,da,fo,got\" data-word=\"dry\">🗣 dry・trocken・þurrを比べる</button></div><h3>ラテン語siccusとルーマニア語uscat</h3><p>いちばん大きいのはラテン語<strong>siccus</strong>（ˈsikkus）の系統だ。55セルの大半は、フランス語<strong>sec</strong>（sɛk）、スペイン語<strong>seco</strong>（ˈseko）、ポルトガル語<strong>seco</strong>（ˈseku）とその変種が占める。この系統はケルト語にも入りこんでいる。ウィクショナリーによれば、ウェールズ語<strong>sych</strong>（sɨːχ）とブルトン語<strong>sec'h</strong>（sɛːχ）はブリトン祖語<em>*sɨx</em>にさかのぼり、それはラテン語<em>siccus</em>からの借用だ。コーンウォール語<strong>segh</strong>（seːx）も同じ系統に入る。</p><p>地図にある主なロマンス語のうち、この系統の外にいるのはルーマニア語だ。セルは<strong>uscat</strong>（usˈkat）で、アルーマニア語とメグレノ・ルーマニア語も<strong>uscat</strong>である。ウィクショナリーは<em>uscat</em>を動詞<em>usca</em>「乾かす」の過去分詞とし、この動詞はおそらくラテン語<em>exsūcāre</em>を受け継いだものだという。<em>exsūcāre</em>は<em>ex-</em>「外へ」と<em>sūcus</em>「汁、水気」からなり、「汁を抜く」と「乾かす」の両方を意味した。この語源どおりなら、ルーマニア語の「乾いた」は「汁を抜かれた」ということになる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,es,pt,cy,br,kw,ro,rup,ruq\" data-word=\"dry\">🗣 siccusとuscatを比べる</button></div><h3>乾：乾いたか、天か</h3><p>上古中国語の系統は23セル。いちばん古いセルは上古中国語<strong>乾</strong>（*[k]ˤar）だ。標準中国語は<strong>干</strong>（kan˥）と書き、台湾の中国語<strong>乾</strong>（kan˥）と広東語<strong>乾</strong>（kɔːn˥）は元の字を残している。この字にはもう一つ<em>qián</em>という読みがあり、そちらは八卦の第一の卦☰と、『易経』の第一の卦を指す。ウィクショナリーは古い比喩的な意味として「空、天」と「男」も挙げている。簡体字を定めたとき、二つの読みは字の上で分けられた。英語版ウィキペディアの簡体字化のあいまいさについての記事によると、「乾いた」の<em>gān</em>は干になったが、<em>qián</em>は簡体字でも繁体字でも乾と書く。だから中国本土でも乾隆帝は乾隆と書かれる。</p><p>閩南語や福州語など閩語の諸方言は別の語を使う。この系統の8セルはどれも<strong>焦</strong>と書き、うち6セルは<strong>ta</strong>と読む（台北の閩南語でta˦˦、福州語でta˥˥）。標準中国語で焦は「焦げた」の意味だ。ウィクショナリーによると、Bodman（1980）はこの閩語の語を祖ベト・ムオン語<em>*trawᴮ</em>「乾いた」と結びつけている。ベトナム語には別の漢語からの借用<strong>khô</strong>（xo˧）があり、4セル。もとは枯「乾いた、しおれた」だ。シンガポールの福建語について、ウィクショナリーは焦にもう一つの意味を載せている。乾杯のかけ声、「cheers!」である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"och,zh,zh_tw,yue,wuu,nan,cdo,vi,vi_nom\" data-word=\"dry\">🗣 乾・焦・khôを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"Reconstruction:Proto-Germanic/drūgiz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/drūgiz"
+      },
+      {
+        "text": "\"trocken\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/trocken"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/þursuz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/þursuz"
+      },
+      {
+        "text": "\"thirst\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/thirst"
+      },
+      {
+        "text": "\"sych\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sych"
+      },
+      {
+        "text": "\"uscat\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/uscat"
+      },
+      {
+        "text": "\"usca\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/usca"
+      },
+      {
+        "text": "\"exsuco\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/exsuco"
+      },
+      {
+        "text": "\"乾\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/乾"
+      },
+      {
+        "text": "\"干\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/干"
+      },
+      {
+        "text": "\"Ambiguities in Chinese character simplification\". Wikipedia, accessed 2026.",
+        "url": "https://en.wikipedia.org/wiki/Ambiguities_in_Chinese_character_simplification"
+      },
+      {
+        "text": "\"焦\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/焦"
+      },
+      {
+        "text": "\"khô\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/khô"
+      }
+    ]
+  },
+  {
+    "id": "lie-placed-thrown-or-brought-ashore",
+    "icon": "🛌",
+    "tags": [
+      "etymology",
+      "body"
+    ],
+    "title": {
+      "en": "Lie Down: Placed, Thrown or Brought Ashore",
+      "ja": "横たわる：置く、投げる、岸に着ける"
+    },
+    "summary": {
+      "en": "Latin's verb for lying meant “to be thrown”, and it survives on the map in only 5 cells. French and Romanian set themselves in place, Spanish brings itself to the coast, and Portuguese throws itself down.",
+      "ja": "ラテン語の「横たわる」はもともと「投げられている」という意味で、地図では5セルにしか残っていない。フランス語とルーマニア語は自分を「置き」、スペイン語は「岸に着け」、ポルトガル語は「投げ倒す」。"
+    },
+    "body": {
+      "en": "<p>In Latin, to lie was to have been thrown. Wiktionary describes <strong>iacēre</strong> (jaˈkeːre) as the stative counterpart of <em>iaciō</em>, “to throw”, with the sense shifting from “to be thrown” to “to lie”. The verb left heirs in every branch of Romance, among them Italian <em>giacere</em>, Spanish <em>yacer</em>, Portuguese <em>jazer</em> and Romanian <em>zăcea</em>. On the map it holds only 5 cells: Latin itself, Old French <strong>gesir</strong> (dʒeˈzir), Occitan <strong>jàser</strong> (ˈdʒaze), and two constructed languages, Interlingua <strong>jacer</strong> (ʒaˈtser) and Ido <strong>jacar</strong> (ʒaˈtsar). Modern French keeps <em>gésir</em> as an archaic, defective verb. Its best-known form is cut into gravestones: <em>ci-gît</em>, “here lies”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"lie\" data-code=\"la\">🗺️ Show lie down on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fro,oc,ia,io\" data-word=\"lie\">🗣 Compare Latin iacēre and its heirs</button></div><h3>Set in place</h3><p>French and Romanian took a different Latin verb. <strong>se coucher</strong> (sə kuʃe) and <strong>a se culca</strong> (a se kulˈka) both come from <em>collocāre</em>, “to set in place”, so lying down is putting yourself somewhere. The French verb also covers going to bed and the setting of the sun: <em>le Soleil se lève à l'est et se couche à l'ouest</em>. The route has 13 cells, 10 of them varieties of French. Seychellois Creole <strong>kouse</strong> (kuse) carries the French word on, and Esperanto <strong>kuŝi</strong> (ˈkuʃi) was taken from French <em>coucher</em>. In Esperanto it can also mean to be located somewhere, and figuratively to have died.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,ro,crs,eo\" data-word=\"lie\">🗣 Compare se coucher and its relatives</button></div><h3>Brought ashore, thrown down</h3><p>Spanish <strong>acostarse</strong> (akosˈtaɾse) is <em>a-</em> + <em>costa</em> + <em>-ar</em>. In Spanish <em>costa</em> is the coast; in Latin <em>costa</em> was a rib, and by extension a side or a wall. <em>Acostar</em> still has a sailor's sense, “to put in, to berth”, next to “to put to bed”. All 20 cells on this route are Spanish: the standard language and 19 regional varieties from Mexico to Uruguay.</p><p>Portuguese went back to throwing. <strong>deitar-se</strong> (dɐjˈtaɾsɨ) comes from Latin <em>dējectāre</em>, a frequentative of <em>dējicere</em>, “to throw, hurl down”. The verb still means to throw and to pour as well as to lie down. Brazil says <strong>deitar-se</strong> (dejˈtaʁsi); Angola, Cape Verde, Macau and Mozambique share the European pronunciation, for 6 cells in all.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,es_mx,es_ar,pt,pt_br\" data-word=\"lie\">🗣 Compare acostarse and deitar-se</button></div><h3>Two older roots</h3><p>The largest named route, 74 cells, takes in most of the Germanic, Slavic and Celtic rows. It goes back to Proto-Indo-European *legʰ-, “to lie, be in resting position”. English <strong>lie</strong> (laɪ) and its regional varieties make up 28 of those cells. The rest include German <strong>liegen</strong> (ˈliːɡn̩), Dutch <strong>liggen</strong> (ˈlɪɣə), Icelandic <strong>liggja</strong> (ˈlɪcːa), Gothic <strong>𐌻𐌹𐌲𐌰𐌽</strong> (ˈliɣan), Russian <strong>лежать</strong> (lʲɪˈʐatʲ), Polish <strong>leżeć</strong> (ˈlɛʐɛtɕ) and Irish <strong>luigh</strong> (l̪ˠɪɟ). In Latin the root turns up in a noun, <em>lectus</em>, “bed”. The other English lie, the untrue one, is a separate word. Wiktionary traces it to *lewgʰ-, “to announce, tell publicly”, which is why the map's definition says “not tell a lie”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,nl,is,got,ru,pl,ga\" data-word=\"lie\">🗣 Compare the *legʰ- verbs</button></div><p>Sanskrit and Ancient Greek used *ḱey- instead. Sanskrit <strong>शेते</strong> (ɕeːteː) and Greek <strong>κεῖσθαι</strong> (kêːstʰai̯) sit on a route of 4 cells, with Vedic <strong>शेते</strong> (ɕɐ́i̯tɐi̯) beside them. The Greek verb covered a lot of ground: Wiktionary's senses include lying sick or dead, goods lying in store, and a wrestler taking a fall. Wiktionary files English <em>cemetery</em> under the same root. It came through Latin from Greek <em>κοιμητήριον</em>, built on <em>κοιμάω</em>, “I put to sleep”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,h_vedic,el_grc\" data-word=\"lie\">🗣 Compare Sanskrit and Greek</button></div><h3>Chinese: lying, falling, sleeping</h3><p>Mandarin <strong>躺</strong> (tʰɑŋ˧˩˧), 8 cells including Chengdu, Jinan and Kunming, is a fairly new word. Wiktionary says it is first attested in the Yuan dynasty, written 倘. Hokkien, Teochew, Fuzhou and Jian'ou say <strong>倒</strong> (Taipei to˥˧, Fuzhou to˧˧), another 8 cells. In Mandarin the same character, read <em>dǎo</em>, means to fall over. Cantonese <strong>瞓</strong> (fɐn˧) means both to lie down and to sleep, and Wiktionary derives it from 睏, the lie-down word of Suzhou, Changsha and Nanchang. Other varieties lie down with a character for sleep: Wuhan <strong>睡</strong> (suei˧˥), Taiwanese Hakka <strong>睡</strong> (soi˥˥), Taishanese <strong>眠</strong> (men˨˨). Old Chinese had yet another word, <strong>臥</strong> (*[ŋ]ˤ[o]j-s).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,zh_cd,nan,cdo,yue,zh_wh,hak_tw,yue_ts,och\" data-word=\"lie\">🗣 Compare the Chinese varieties</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ラテン語で「横たわる」とは、「投げられた状態にある」ことだった。ウィクショナリーは<strong>iacēre</strong>（jaˈkeːre）を、「投げる」を意味する<em>iaciō</em>の状態動詞だと説明している。意味は「投げられている」から「横たわっている」へ移った。この動詞はロマンス諸語のどの枝にも子孫を残していて、イタリア語<em>giacere</em>、スペイン語<em>yacer</em>、ポルトガル語<em>jazer</em>、ルーマニア語<em>zăcea</em>がそうだ。ところが地図でこの系統に入るのは5セルしかない。ラテン語そのもの、古フランス語<strong>gesir</strong>（dʒeˈzir）、オック語<strong>jàser</strong>（ˈdʒaze）、それに人工言語のインターリングア<strong>jacer</strong>（ʒaˈtser）とイド語<strong>jacar</strong>（ʒaˈtsar）である。現代フランス語にも<em>gésir</em>は残っているが、古風で活用の欠けた動詞になった。いちばんよく目にする形は墓石に刻まれた<em>ci-gît</em>「ここに眠る」だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"lie\" data-code=\"la\">🗺️ 地図で「横たわる」を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fro,oc,ia,io\" data-word=\"lie\">🗣 ラテン語iacēreとその子孫を比べる</button></div><h3>自分を置く</h3><p>フランス語とルーマニア語は別のラテン語動詞を選んだ。<strong>se coucher</strong>（sə kuʃe）と<strong>a se culca</strong>（a se kulˈka）はどちらも<em>collocāre</em>「据える、置く」から来ていて、横になるとは自分をどこかに置くことになる。フランス語のこの動詞は「寝床に入る」と「日が沈む」にも使う。<em>le Soleil se lève à l'est et se couche à l'ouest</em>は「太陽は東から昇って西に沈む」だ。この系統は13セルで、そのうち10セルがフランス語の変種である。セーシェル・クレオール語<strong>kouse</strong>（kuse）はフランス語の語を受け継ぎ、エスペラント<strong>kuŝi</strong>（ˈkuʃi）はフランス語<em>coucher</em>から取られた。エスペラントでは「どこかにある」の意味にもなり、比喩で「死んでいる」も表す。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,ro,crs,eo\" data-word=\"lie\">🗣 se coucherの仲間を比べる</button></div><h3>岸に着ける、投げ倒す</h3><p>スペイン語<strong>acostarse</strong>（akosˈtaɾse）は<em>a-</em>＋<em>costa</em>＋<em>-ar</em>でできている。スペイン語の<em>costa</em>は海岸で、ラテン語の<em>costa</em>は肋骨、そこから転じて側面や壁を指した。<em>acostar</em>には今も「寝かせる」と並んで、「入港する、船を着ける」という船乗りの意味がある。この系統の20セルはすべてスペイン語で、標準語のほかメキシコからウルグアイまでの19の地域変種が並ぶ。</p><p>ポルトガル語はまた「投げる」に戻った。<strong>deitar-se</strong>（dɐjˈtaɾsɨ）はラテン語<em>dējectāre</em>から来ている。これは<em>dējicere</em>「投げ落とす」の反復動詞だ。今でもこの動詞は「横になる」のほかに「投げる」「注ぐ」の意味を持つ。ブラジルでは<strong>deitar-se</strong>（dejˈtaʁsi）と発音し、アンゴラ、カーボベルデ、マカオ、モザンビークはヨーロッパと同じ発音で、合わせて6セルになる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,es_mx,es_ar,pt,pt_br\" data-word=\"lie\">🗣 acostarseとdeitar-seを比べる</button></div><h3>さらに古い二つの語根</h3><p>名前のついた系統でいちばん大きいのは74セルの系統で、ゲルマン語派、スラヴ語派、ケルト語派の行の大半がここに入る。もとは印欧祖語の*legʰ-「横たわる、休んだ姿勢でいる」だ。英語<strong>lie</strong>（laɪ）と各地の英語変種だけで28セルを占める。ほかにドイツ語<strong>liegen</strong>（ˈliːɡn̩）、オランダ語<strong>liggen</strong>（ˈlɪɣə）、アイスランド語<strong>liggja</strong>（ˈlɪcːa）、ゴート語<strong>𐌻𐌹𐌲𐌰𐌽</strong>（ˈliɣan）、ロシア語<strong>лежать</strong>（lʲɪˈʐatʲ）、ポーランド語<strong>leżeć</strong>（ˈlɛʐɛtɕ）、アイルランド語<strong>luigh</strong>（l̪ˠɪɟ）がある。ラテン語ではこの語根は名詞<em>lectus</em>「寝台」に現れる。英語のもう一つのlie、「うそ」のほうは別の語である。ウィクショナリーはこれを*lewgʰ-「告げる、公に言う」にさかのぼらせている。地図の定義が「うそをつく」ではないと断っているのはこのためだ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,nl,is,got,ru,pl,ga\" data-word=\"lie\">🗣 *legʰ-の動詞を比べる</button></div><p>サンスクリットと古代ギリシャ語は*ḱey-を使った。サンスクリット<strong>शेते</strong>（ɕeːteː）とギリシャ語<strong>κεῖσθαι</strong>（kêːstʰai̯）は4セルの系統に属し、ヴェーダ語<strong>शेते</strong>（ɕɐ́i̯tɐi̯）もここに並ぶ。ギリシャ語のこの動詞は意味の幅が広く、ウィクショナリーには病気やけがで、あるいは死んで横たわること、品物が蔵に置かれていること、レスラーが倒れることまで載っている。ウィクショナリーは英語<em>cemetery</em>「墓地」も同じ語根に分類している。この語はラテン語を通ってギリシャ語<em>κοιμητήριον</em>から来たもので、もとになった<em>κοιμάω</em>は「眠らせる」だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,h_vedic,el_grc\" data-word=\"lie\">🗣 サンスクリットとギリシャ語を比べる</button></div><h3>中国語：横たわる、倒れる、眠る</h3><p>官話の<strong>躺</strong>（tʰɑŋ˧˩˧）は成都、済南、昆明などの8セルにあり、わりあい新しい語だ。ウィクショナリーによると、最初の用例は元代で、「倘」と書かれていた。台湾語などの閩南語、潮州語、福州語、建甌語は<strong>倒</strong>（台北 to˥˧、福州 to˧˧）と言い、こちらも8セルある。官話では同じ字を<em>dǎo</em>と読み、「倒れる」の意味になる。広東語の<strong>瞓</strong>（fɐn˧）は「横になる」と「眠る」の両方を表す。ウィクショナリーはこれを「睏」から来たとしていて、蘇州、長沙、南昌では「睏」が横になるという語だ。眠る意味の字で横になる方言もある。武漢の<strong>睡</strong>（suei˧˥）、台湾客家語の<strong>睡</strong>（soi˥˥）、台山語の<strong>眠</strong>（men˨˨）がそうだ。上古中国語にはさらに別の語、<strong>臥</strong>（*[ŋ]ˤ[o]j-s）があった。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,zh_cd,nan,cdo,yue,zh_wh,hak_tw,yue_ts,och\" data-word=\"lie\">🗣 中国語の方言を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"iaceo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/iaceo"
+      },
+      {
+        "text": "\"gésir\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/gésir"
+      },
+      {
+        "text": "\"coucher\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/coucher"
+      },
+      {
+        "text": "\"culca\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/culca"
+      },
+      {
+        "text": "\"kuŝi\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kuŝi"
+      },
+      {
+        "text": "\"acostar\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/acostar"
+      },
+      {
+        "text": "\"costa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/costa"
+      },
+      {
+        "text": "\"deitar\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/deitar"
+      },
+      {
+        "text": "\"yacer\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/yacer"
+      },
+      {
+        "text": "\"lie\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/lie"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/legʰ-\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/legʰ-"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/ḱey-\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ḱey-"
+      },
+      {
+        "text": "\"κεῖμαι\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/κεῖμαι"
+      },
+      {
+        "text": "\"cemetery\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/cemetery"
+      },
+      {
+        "text": "\"躺\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/躺"
+      },
+      {
+        "text": "\"倒\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/倒"
+      },
+      {
+        "text": "\"瞓\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/瞓"
+      }
+    ]
+  },
+  {
+    "id": "who-which-one-what-person",
+    "icon": "🙋",
+    "tags": [
+      "etymology",
+      "grammar"
+    ],
+    "title": {
+      "en": "Who: Which One, What Person",
+      "ja": "誰：どれ、何の人"
+    },
+    "summary": {
+      "en": "Shanghainese asks “what person?” and Indonesian puts a name marker in front of “what”. Indo-European has used one root for who and what since before its earliest texts, and Hungarian mi means what while Hebrew mi means who.",
+      "ja": "上海語は「何の人？」とたずね、インドネシア語は「何」の前に人名の標識を置く。印欧語族は最古の文献より前から一つの語根で「誰」と「何」を表してきた。ハンガリー語のmiは「何」、ヘブライ語のmiは「誰」だ。"
+    },
+    "body": {
+      "en": "<p>In Shanghai, “who?” is <strong>啥人</strong> (sa˧˧ ɲin˦˦): 啥, “what”, plus 人, “person”. Wiktionary says 啥 is probably a fusion of 什麼, the Mandarin word for “what”. Indonesian does the same with different parts. <strong>siapa</strong> (siˈapa) is <em>si</em>, a personal marker, plus <em>apa</em>, “what”. Both take the word for “what” and point it at a person. Of the 583 cells for <em>who</em>, 339 sit on 17 named routes, and the other 244 are words of their own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"who\" data-code=\"wuu\">🗺️ Show who on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"wuu,id\" data-word=\"who\">🗣 Compare Shanghainese and Indonesian</button></div><h3>Which one, what person</h3><p>Ten Chinese cells ask “which one?”. Wiktionary defines 哪個 as “which; which one” and lists “who” as a second sense in dialectal Mandarin, Hakka, Gan, Jin and Xiang. On the map it is Chengdu <strong>哪个</strong> (na˥˧ ko˨˩˧), Nanjing <strong>哪个</strong> (la˩˩ ko), Changsha <strong>哪个</strong> (lai˦˩ ko˦˥) and Nanning Pinghua <strong>哪个</strong> (na˧˧ ko˥˥). Cantonese <strong>邊個</strong> (piːn˥ kɔː˧) is put together the same way, and Wiktionary gives it both meanings, “who” and “which one?”. The map counts it as a word of its own. Beijing kept the old 誰, as <strong>谁</strong> (ʂeɪ̯˧˥), one of 12 cells on that route.</p><p>The “what person” route has four cells: Shanghai, Suzhou <strong>啥人</strong> (sɑ˥˨ ȵin˧), Ningbo <strong>啥人</strong> (soʔ˥˥ ȵiŋ˧˧) and Xiamen <strong>啥人</strong> (siã˥˧ laŋ˨˦). Burmese does something similar. Wiktionary analyses <strong>ဘယ်သူ</strong> (bəθù) as ဘယ်, “which”, plus သူ, “he”. The map puts it on the Proto-Tibeto-Burman *su route, with Lhasa Tibetan <strong>སུ</strong> (su˥).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh_cd,zh_nj,hsn,cnp,yue,zh,wuu,wuu_sz,wuu_nb,nan_xm,my,bo\" data-word=\"who\">🗣 Compare which one and what person</button></div><h3>A name marker and “what”</h3><p>In Tagalog, <em>si</em> goes before a person’s name: <em>Tumakbo si Juan</em>, “Juan ran”. Wiktionary analyses <strong>sino</strong> (ˈsino), “who”, as <em>si</em> plus <em>ano</em>, “what”, inherited from Proto-Philippine *si-nu. The same reconstruction also had a noun sense, “so-and-so”, a stand-in for a name nobody can remember. Eight cells follow it, among them Waray <strong>hin-o</strong> (hinˈʔo) and Yami <strong>sino</strong> (sino) on Orchid Island. Malay <em>si</em> works the same way. It marks people, as in <em>Si Polan</em>, “John Doe”, and it is the first half of <strong>siapa</strong> on Indonesian and Malay cells.</p><p>In Taiwan, the Austronesian languages keep a form one level further back. Wiktionary’s Proto-Austronesian Swadesh list gives *(si-)ima for “who”, and seven cells sit on that route, the reconstruction itself among them: Amis <strong>cima</strong> (tsima), Paiwan <strong>tima</strong> (tima) and Atayal <strong>imaʼ</strong> (imaʔ). Proto-Malayo-Polynesian *sai has 16 cells, from Borneo to Hawaii: Hawaiian and Māori <strong>wai</strong> (wai), Tongan <strong>hai</strong> (hai), Fijian <strong>cei</strong> (ðei). In Fijian the question takes the article for proper names, <em>ko cei</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"id,ms,max,tl,war,tao,ami,pwn,tay,haw,mi,to,fj\" data-word=\"who\">🗣 Compare si-words across Austronesian</button></div><h3>One root for who and what</h3><p>The largest named route, with 191 cells, goes back to Proto-Indo-European *kʷís. Wiktionary reconstructs it as a single paradigm for both questions: *kʷís for people and the neuter *kʷíd for things. Latin keeps the pair as <strong>quis</strong> (kʷis) and <em>quid</em>, “what”. Wiktionary glosses Gothic <strong>𐍈𐌰𐍃</strong> (ʍas) as “who, what”. English <strong>who</strong> (huː), from Old English <em>hwā</em>, keeps its <em>w</em> only in the spelling.</p><p>The initial kʷ turned into p in several branches. Welsh <strong>pwy</strong> (puːɨ̯) comes from Proto-Celtic *kʷei, and Greek <strong>ποιος</strong> (pços) from Ancient Greek ποῖος. Irish <strong>cé</strong> (ceː), Polish <strong>kto</strong> (ktɔ) and Hindi <strong>कौन</strong> (kɔːn) kept a k.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,got,en,de,cy,el,ga,pl,hi\" data-word=\"who\">🗣 Compare the kʷ- words</button></div><h3>K for who, m for what</h3><p>Uralic kept two roots. Wiktionary lists Proto-Uralic *ke, “who”, and *mi, “what”, as separate pronouns, and Hungarian still has both: <strong>ki</strong> (ki), “who”, and <em>mi</em>, “what”. The *ke route has 17 cells, among them Estonian <strong>kes</strong> (kes), Udmurt <strong>кин</strong> (kin) and Northern Sami <strong>gii</strong> (kij). East of them, Proto-Turkic *kem has 28 cells. Turkish <strong>kim</strong> (cim), Old Turkic <strong>𐰚𐰢</strong> (kem), Chuvash <strong>кам</strong> (kam) and Tuvan <strong>кым</strong> (qɯm) all belong to it. Six Mongolic cells such as Mongolian <strong>хэн</strong> (xeŋ) and Kalmyk <strong>кен</strong> (ken) go back to *ken. The map keeps all three families on separate routes.</p><p>In Semitic, both questions start with m. Proto-Semitic *mann- has eight cells: Arabic <strong>من</strong> (man), Amharic <strong>ማን</strong> (man), Maltese <strong>min</strong> (miːn) and Akkadian <strong>𒈠𒀭𒉡𒌝</strong> (mannum). “What” is Arabic <em>mā</em> and Hebrew <em>ma</em>. Hebrew “who” is <strong>מי</strong> (mi), which the map counts as a word of its own. Wiktionary compares it with Phoenician 𐤌𐤉 and with <em>mīn</em> in Levantine and Egyptian Arabic. Hebrew <em>mi</em> asks about a person, and Hungarian <em>mi</em> asks about a thing.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hu,et,udm,se,tr,otk,cv,tyv,mn,xal,ar,am,mt,akk,he\" data-word=\"who\">🗣 Compare k- and m- questions</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>上海語で「誰？」は<strong>啥人</strong>（sa˧˧ ɲin˦˦）という。「何」を表す啥に人をつけた形だ。ウィクショナリーによれば、啥は「何」を意味する標準中国語の什麼が縮まってできたものらしい。インドネシア語も、材料は違うが同じ組み立て方をする。<strong>siapa</strong>（siˈapa）は人を示す標識<em>si</em>に<em>apa</em>「何」をつけた語だ。どちらも「何」を表す語を人に向けて使っている。<em>誰</em>の583セルのうち339セルが名前のある17の系統に入り、残りの244セルはそれぞれ固有の語である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"who\" data-code=\"wuu\">🗺️ 地図で「誰」を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"wuu,id\" data-word=\"who\">🗣 上海語とインドネシア語を比べる</button></div><h3>どれ、何の人</h3><p>中国語の10セルは「どれ？」とたずねる形だ。ウィクショナリーは哪個を「どの、どれ」と定義し、北方方言の一部と客家語・贛語・晋語・湘語では「誰」の意味にもなるとしている。地図では成都の<strong>哪个</strong>（na˥˧ ko˨˩˧）、南京の<strong>哪个</strong>（la˩˩ ko）、長沙の<strong>哪个</strong>（lai˦˩ ko˦˥）、南寧平話の<strong>哪个</strong>（na˧˧ ko˥˥）がそうだ。広東語の<strong>邊個</strong>（piːn˥ kɔː˧）も同じ作りで、ウィクショナリーは「誰」と「どれ」の両方の意味を載せている。ただし地図ではこれを固有の語として数えている。北京は古い誰をそのまま使い続け、<strong>谁</strong>（ʂeɪ̯˧˥）はこの系統の12セルの一つである。</p><p>「何の人」の系統は4セルで、上海、蘇州の<strong>啥人</strong>（sɑ˥˨ ȵin˧）、寧波の<strong>啥人</strong>（soʔ˥˥ ȵiŋ˧˧）、廈門の<strong>啥人</strong>（siã˥˧ laŋ˨˦）だ。ビルマ語も似たことをしている。ウィクショナリーは<strong>ဘယ်သူ</strong>（bəθù）を、ဘယ်「どの」とသူ「彼」に分けている。地図ではこの語はチベット・ビルマ祖語*suの系統に入り、ラサのチベット語<strong>སུ</strong>（su˥）と並ぶ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh_cd,zh_nj,hsn,cnp,yue,zh,wuu,wuu_sz,wuu_nb,nan_xm,my,bo\" data-word=\"who\">🗣 「どれ」と「何の人」を比べる</button></div><h3>名前の標識と「何」</h3><p>タガログ語では、人名の前に<em>si</em>を置く。<em>Tumakbo si Juan</em>は「フアンが走った」だ。ウィクショナリーは「誰」の<strong>sino</strong>（ˈsino）を<em>si</em>と<em>ano</em>「何」に分け、フィリピン祖語*si-nuから受け継いだ語としている。この再建形には名詞の意味もあって、「なにがし」、つまり思い出せない名前の代わりに置く語だった。この系統は8セルで、ワライ語の<strong>hin-o</strong>（hinˈʔo）や蘭嶼のヤミ語<strong>sino</strong>（sino）がある。マレー語の<em>si</em>も同じ働きをする。<em>Si Polan</em>「名無しの誰それ」のように人につく語で、インドネシア語とマレー語の<strong>siapa</strong>の前半はこれである。</p><p>台湾のオーストロネシア諸語には、さらに一段さかのぼる形が残っている。ウィクショナリーのオーストロネシア祖語スワデシュ・リストは「誰」を*(si-)imaとしていて、この系統は再建形そのものを含めて7セルある。アミ語<strong>cima</strong>（tsima）、パイワン語<strong>tima</strong>（tima）、タイヤル語<strong>imaʼ</strong>（imaʔ）だ。マレー・ポリネシア祖語*saiの系統はボルネオからハワイまで16セルある。ハワイ語とマオリ語の<strong>wai</strong>（wai）、トンガ語の<strong>hai</strong>（hai）、フィジー語の<strong>cei</strong>（ðei）である。フィジー語ではこの疑問詞に固有名詞の冠詞がついて、<em>ko cei</em>となる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"id,ms,max,tl,war,tao,ami,pwn,tay,haw,mi,to,fj\" data-word=\"who\">🗣 オーストロネシアのsiの語を比べる</button></div><h3>「誰」と「何」が同じ語根</h3><p>名前のある系統で最大なのは印欧祖語*kʷísで、191セルある。ウィクショナリーはこれを両方の疑問に使う一つの変化表として再建している。人には*kʷís、ものには中性の*kʷídを使った。ラテン語はこの対を<strong>quis</strong>（kʷis）と<em>quid</em>「何」として保っている。ウィクショナリーはゴート語の<strong>𐍈𐌰𐍃</strong>（ʍas）に「誰、何」の訳を載せている。英語の<strong>who</strong>（huː）は古英語<em>hwā</em>から来た語で、<em>w</em>は綴りにだけ残っている。</p><p>語頭のkʷは、いくつかの語派でpに変わった。ウェールズ語の<strong>pwy</strong>（puːɨ̯）はケルト祖語*kʷeiから、ギリシャ語の<strong>ποιος</strong>（pços）は古代ギリシャ語ποῖοςから来ている。アイルランド語<strong>cé</strong>（ceː）、ポーランド語<strong>kto</strong>（ktɔ）、ヒンディー語<strong>कौन</strong>（kɔːn）はkを残した。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,got,en,de,cy,el,ga,pl,hi\" data-word=\"who\">🗣 kʷ-の語を比べる</button></div><h3>kは誰、mは何</h3><p>ウラル語族は二つの語根を持ち続けた。ウィクショナリーはウラル祖語の*ke「誰」と*mi「何」を別々の代名詞として載せていて、ハンガリー語には今も両方がある。<strong>ki</strong>（ki）が「誰」、<em>mi</em>が「何」だ。*keの系統は17セルで、エストニア語<strong>kes</strong>（kes）、ウドムルト語<strong>кин</strong>（kin）、北サーミ語<strong>gii</strong>（kij）などが入る。その東ではテュルク祖語*kemが28セルを占める。トルコ語<strong>kim</strong>（cim）、古テュルク語<strong>𐰚𐰢</strong>（kem）、チュヴァシ語<strong>кам</strong>（kam）、トゥヴァ語<strong>кым</strong>（qɯm）がこれに当たる。モンゴル系の6セル、たとえばモンゴル語<strong>хэн</strong>（xeŋ）やカルムイク語<strong>кен</strong>（ken）は*kenにさかのぼる。地図ではこの三つの語族を別々の系統にしてある。</p><p>セム語では、どちらの疑問詞もmで始まる。セム祖語*mann-は8セルで、アラビア語<strong>من</strong>（man）、アムハラ語<strong>ማን</strong>（man）、マルタ語<strong>min</strong>（miːn）、アッカド語<strong>𒈠𒀭𒉡𒌝</strong>（mannum）がある。「何」のほうはアラビア語で<em>mā</em>、ヘブライ語で<em>ma</em>だ。ヘブライ語の「誰」は<strong>מי</strong>（mi）で、地図ではこれを固有の語として数えている。ウィクショナリーはこの語を、フェニキア語𐤌𐤉や、レバント・アラビア語とエジプト・アラビア語の<em>mīn</em>と比べている。ヘブライ語で<em>mi</em>と言えば人をたずね、ハンガリー語で<em>mi</em>と言えばものをたずねることになる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hu,et,udm,se,tr,otk,cv,tyv,mn,xal,ar,am,mt,akk,he\" data-word=\"who\">🗣 kとmの疑問詞を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"啥人\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/啥人"
+      },
+      {
+        "text": "\"啥\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/啥"
+      },
+      {
+        "text": "\"哪個\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/哪個"
+      },
+      {
+        "text": "\"邊個\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/邊個"
+      },
+      {
+        "text": "\"ဘယ်သူ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ဘယ်သူ"
+      },
+      {
+        "text": "\"siapa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/siapa"
+      },
+      {
+        "text": "\"sino\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sino"
+      },
+      {
+        "text": "\"si\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/si"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Philippine/si-nu\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Philippine/si-nu"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/kʷís\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/kʷís"
+      },
+      {
+        "text": "\"quis\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/quis"
+      },
+      {
+        "text": "\"quid\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/quid"
+      },
+      {
+        "text": "\"𐍈𐌰𐍃\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/𐍈𐌰𐍃"
+      },
+      {
+        "text": "\"who\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/who"
+      },
+      {
+        "text": "\"pwy\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/pwy"
+      },
+      {
+        "text": "\"ποιος\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ποιος"
+      },
+      {
+        "text": "\"ki\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ki"
+      },
+      {
+        "text": "\"mi\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/mi"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Uralic/ke\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/ke"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Uralic/mi\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/mi"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/käm\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/käm"
+      },
+      {
+        "text": "\"מי\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/מי"
+      },
+      {
+        "text": "\"מה\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/מה"
+      },
+      {
+        "text": "\"Appendix:Proto-Austronesian Swadesh list\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Austronesian_Swadesh_list"
+      }
+    ]
+  },
+  {
+    "id": "what-what-thing-is-it",
+    "icon": "❓",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "What: What Thing Is It",
+      "ja": "何：それは何のものか"
+    },
+    "summary": {
+      "en": "Spoken Arabic replaced mā with contractions of “what thing is it”, giving شو and شنو; Mandarin 什么 grew out of a medieval phrase and wore down again to 啥. Indo-European kept *kʷ- in 165 cells.",
+      "ja": "話し言葉のアラビア語はmāを「それは何のものか」の縮約に替え、شوやشنوが生まれた。標準中国語の什么は中世の言い回しから生まれ、さらに啥にすり減った。印欧語は165セルで*kʷ-を保っている。"
+    },
+    "body": {
+      "en": "<p>The map has 543 cells for “what”, and 227 of them are words of their own that the map does not tie to any wider family. The other 316 sit on 16 routes. Arabic and Chinese tell the same small story: an old one-syllable question word gave way to a longer phrase, and the phrase then wore down. Classical Arabic <strong>ما</strong> (maː) is <strong>شو</strong> (ʃu) in Damascus, and Classical Chinese 何 is <strong>什么</strong> (ʂən˧˥ mə) in Beijing and <strong>啥</strong> (sɑ˧˧˦) in Hangzhou.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"what\" data-code=\"ar_lev\">🗺️ Show what on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ar_qur,ar_lev,zh,wuu_hz,la,en,hu,tr,id,ja\" data-word=\"what\">🗣 Compare one word from each route</button></div><h3>Arabic: What Thing Is It</h3><p>Six cells keep the old Semitic word: Quranic and Standard Arabic <strong>ما</strong> (maː), Modern Hebrew <strong>מה</strong> (ma), Biblical Hebrew <strong>מה</strong> (mɔː), Akkadian <strong>𒈪𒉡𒌝</strong> (miːnum) and Amharic <strong>ምን</strong> (mɨn). Spoken Arabic mostly moved on. Wiktionary derives the Gulf, Iraqi, Moroccan and Sudanese <strong>شنو</strong> from <em>ʔayyu šayʔin huwa</em>, literally “what thing is it”, and Levantine <strong>شو</strong> (ʃu) from a contraction of <em>ʔayš</em> + <em>hū</em>, “what is it”. It adds that the <em>ʔayš</em> form gradually displaced <em>mā</em> and <em>māḏā</em>.</p><p>The map puts 13 cells on this route. Five say <strong>شو</strong> (ʃu): Syria, Lebanon, Jordan, Palestine and the Levant row. Six say <strong>شنو</strong>, from Iraqi (ˈʃinu) to Moroccan (ʃnuː) and Chadian (ʃunu). Hijazi has <strong>إيش</strong> (ʔeːʃ). Maltese <strong>xiex</strong> (ʃɪːʃ) used the phrase twice: Wiktionary analyses it as <em>x’</em> plus an earlier <em>*iex</em>, “what”, where <em>x’</em> is itself a contraction of <em>*iex</em>. Egyptian <strong>إيه</strong> (ʔeː) stays outside the route because the map has no sourced etymology for it.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ar_qur,he,hbo,akk,am,ar_lev,ar_iq,ar_ma,acw,mt\" data-word=\"what\">🗣 Compare the Semitic and Arabic forms</button></div><h3>Chinese: A Medieval Word Worn Down</h3><p>Old Chinese asked with <strong>何</strong>, reconstructed by Baxter and Sagart as *[ɡ]ˤaj. Four cells carry it, including Classical Chinese and the Sino-Vietnamese reading <strong>何</strong> (haː˨˩). Wenzhou Wu still builds on it with <strong>何乜</strong> (ga˧˩ ȵi˧˩). Wiktionary calls Mandarin <strong>什么</strong> a corruption of a medieval phrase: either 是物 (Middle Chinese <em>dzyeX mjut</em>), “why”, or 什物, “miscellaneous items”, perhaps influenced by 何物, “what”. Eight cells use it, among them Taiwan <strong>什麼</strong> (ʂən˧˥ mə) and Fuzhou <strong>什乇</strong> (sieʔ˨˦ nɔʔ˨˦).</p><p>Then the word wore down again. <strong>啥</strong> is probably a fusion of 什麼 (Lü Shuxiang, 1985), and five cells use it: Hangzhou <strong>啥</strong> (sɑ˧˧˦), Chengdu <strong>啥子</strong> (sa˨˩˧ tsɿ˥˧) and Dungan <strong>са</strong> (sa˦), written in Cyrillic. Another five start with 麼, the character Mandarin writes for the second half of 什么: Wuhan <strong>么事</strong> (mo˦˨ sz̩˧˥), with 事, “matter”, Changsha <strong>么子</strong> (mo˦˩ tsɿ) and Meixian Hakka <strong>么个</strong> (mak˩ ke˥˧). The 22 Chinese cells are spread over four routes.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"och,zh,zh_tw,cdo,wuu_hz,zh_cd,dng,zh_wh,hsn,hak_cn\" data-word=\"what\">🗣 Compare 何, 什么, 啥 and 么</button></div><h3>Indo-European: The kʷ- Words</h3><p>The largest route has 165 cells. It is named after Proto-Indo-European *kʷíd, the neuter of *kʷís, “who”. Latin <strong>quid</strong> (kʷid) and Ancient Greek <strong>τί</strong> (tí) come from it, and Armenian <strong>ինչ</strong> (intʃʰ) keeps it in its last sound. English <strong>what</strong> (wɒt) goes back through Old English <strong>hwæt</strong> (xwæt) to the sister form *kʷód, as do Gothic <strong>𐍈𐌰</strong> (ʍa) and German <strong>was</strong> (vas). Vedic <strong>किम्</strong> (kím) and Russian <strong>что</strong> (ʂto) sit on the same route. Albanian <strong>çfarë</strong> (ˈtʃfaɾə) is <em>ç’</em>, from Albanian <em>çë</em> and so from *kʷíd, plus <em>farë</em>, a noun whose senses are “seed” and “lineage”. Like Gulf Arabic <strong>شنو</strong>, with its “thing”, it builds “what” around a noun.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"p_ine,la,el_grc,h_vedic,got,ang,en,ru,hy,sq\" data-word=\"what\">🗣 Compare the kʷ- words</button></div><h3>Short Words Elsewhere</h3><p>Most other routes rest on a short reconstructed word. Proto-Uralic *mi has 25 cells, among them Hungarian <strong>mi</strong> (mi) and Finnish <strong>mikä</strong> (ˈmikæ). Proto-Turkic *nē- has 22, from Turkish <strong>ne</strong> (ne) to Uzbek <strong>nima</strong> (niˈma). Proto-Malayo-Polynesian *apa has 22, from Indonesian <strong>apa</strong> (ˈapa) to Hawaiian <strong>aha</strong> (aha) and Fijian <strong>cava</strong> (ðaβa). Japanese <strong>何</strong> (nani) has 8 cells on its own route, with Okinawan <strong>ぬー</strong> (nuː) and the Old Japanese spelling <strong>奈爾</strong> (nani), and Quechua <strong>ima</strong> (ˈima) has four.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fi,hu,tr,uz,id,haw,fj,ja,ja_oki,qu\" data-word=\"what\">🗣 Compare the short words</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>地図には「何」のセルが543あり、そのうち227は、地図がどの大きな系統にも結びつけていない独自の語である。残る316セルは16の系統に分かれる。アラビア語と中国語には同じ筋書きがある。1音節の古い疑問詞が長い言い回しに取って代わられ、その言い回しがまたすり減った。古典アラビア語の<strong>ما</strong>（maː）はダマスカスでは<strong>شو</strong>（ʃu）、漢文の何は北京では<strong>什么</strong>（ʂən˧˥ mə）、杭州では<strong>啥</strong>（sɑ˧˧˦）になっている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"what\" data-code=\"ar_lev\">🗺️ 地図で「何」を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ar_qur,ar_lev,zh,wuu_hz,la,en,hu,tr,id,ja\" data-word=\"what\">🗣 系統ごとに1語ずつ比べる</button></div><h3>アラビア語：それは何のものか</h3><p>古いセム語の形を残すのは6セルだ。クルアーンと標準アラビア語の<strong>ما</strong>（maː）、現代ヘブライ語の<strong>מה</strong>（ma）、聖書ヘブライ語の<strong>מה</strong>（mɔː）、アッカド語の<strong>𒈪𒉡𒌝</strong>（miːnum）、アムハラ語の<strong>ምን</strong>（mɨn）である。話し言葉のアラビア語は、たいてい別の語に移った。ウィクショナリーによると、湾岸・イラク・モロッコ・スーダンの<strong>شنو</strong>は<em>ʔayyu šayʔin huwa</em>、直訳して「それは何のものか」から来ている。レヴァントの<strong>شو</strong>（ʃu）は<em>ʔayš</em>＋<em>hū</em>「それは何か」の縮約で、この<em>ʔayš</em>がしだいに<em>mā</em>と<em>māḏā</em>を押しのけたという。</p><p>地図はこの系統に13セルを置く。<strong>شو</strong>（ʃu）はシリア、レバノン、ヨルダン、パレスチナとレヴァント全体の行の5セル。<strong>شنو</strong>は6セルで、イラク（ˈʃinu）からモロッコ（ʃnuː）、チャド（ʃunu）まで及ぶ。ヒジャーズは<strong>إيش</strong>（ʔeːʃ）だ。マルタ語の<strong>xiex</strong>（ʃɪːʃ）は同じ語を二度使っている。ウィクショナリーの分析では、<em>x’</em>と古い<em>*iex</em>「何」を重ねた形で、<em>x’</em>そのものが<em>*iex</em>の縮約である。エジプトの<strong>إيه</strong>（ʔeː）は、出典のある語源が地図にないので、この系統の外にある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ar_qur,he,hbo,akk,am,ar_lev,ar_iq,ar_ma,acw,mt\" data-word=\"what\">🗣 セム語とアラビア語の形を比べる</button></div><h3>中国語：すり減った中世の語</h3><p>上古中国語は<strong>何</strong>でたずねた。バクスターとサガールの再建では*[ɡ]ˤajである。この系統は4セルで、漢文や漢越音の<strong>何</strong>（haː˨˩）が入る。温州の呉語も<strong>何乜</strong>（ga˧˩ ȵi˧˩）と、この字の上に組み立てている。ウィクショナリーによると、標準中国語の<strong>什么</strong>は中世の語がくずれた形で、もとは是物（中古音<em>dzyeX mjut</em>、「なぜ」）とも什物（「雑多な品」）ともいわれ、何物「何」の影響もあったかもしれない。8セルがこの語を使い、台湾の<strong>什麼</strong>（ʂən˧˥ mə）や福州の<strong>什乇</strong>（sieʔ˨˦ nɔʔ˨˦）もここに入る。</p><p>この語はさらにすり減った。<strong>啥</strong>はおそらく什麼が一つに縮まったもので（呂叔湘、1985年）、5セルが使う。杭州の<strong>啥</strong>（sɑ˧˧˦）、成都の<strong>啥子</strong>（sa˨˩˧ tsɿ˥˧）、キリル文字で書くドンガン語の<strong>са</strong>（sa˦）である。別の5セルは、標準中国語で什么の後半に書く麼で始まる。武漢の<strong>么事</strong>（mo˦˨ sz̩˧˥）は「こと」の事を付けた形で、長沙は<strong>么子</strong>（mo˦˩ tsɿ）、梅県の客家語は<strong>么个</strong>（mak˩ ke˥˧）と言う。中国語の22セルは四つの系統に分かれている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"och,zh,zh_tw,cdo,wuu_hz,zh_cd,dng,zh_wh,hsn,hak_cn\" data-word=\"what\">🗣 何・什么・啥・么を比べる</button></div><h3>印欧語：kʷ-の語</h3><p>いちばん大きい系統は165セルある。名前は印欧祖語の*kʷídから取った。これは*kʷís「誰」の中性形である。ラテン語の<strong>quid</strong>（kʷid）と古代ギリシャ語の<strong>τί</strong>（tí）はここから来ており、アルメニア語の<strong>ինչ</strong>（intʃʰ）は語末の音にこれを残す。英語の<strong>what</strong>（wɒt）は古英語の<strong>hwæt</strong>（xwæt）を経て、姉妹形の*kʷódにさかのぼる。ゴート語の<strong>𐍈𐌰</strong>（ʍa）やドイツ語の<strong>was</strong>（vas）も同じだ。ヴェーダ語の<strong>किम्</strong>（kím）とロシア語の<strong>что</strong>（ʂto）も同じ系統に入る。アルバニア語の<strong>çfarë</strong>（ˈtʃfaɾə）は、<em>çë</em>（もとは*kʷíd）の縮まった<em>ç’</em>に、「種」「血筋」を意味する名詞<em>farë</em>を付けた形だ。「もの」を含む湾岸の<strong>شنو</strong>と同じく、名詞を軸に「何」を組み立てている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"p_ine,la,el_grc,h_vedic,got,ang,en,ru,hy,sq\" data-word=\"what\">🗣 kʷ-の語を比べる</button></div><h3>ほかの短い語</h3><p>ほかの系統の多くは、短い祖語形を土台にしている。ウラル祖語*miは25セルで、ハンガリー語の<strong>mi</strong>（mi）やフィンランド語の<strong>mikä</strong>（ˈmikæ）がある。テュルク祖語*nē-は22セルで、トルコ語の<strong>ne</strong>（ne）からウズベク語の<strong>nima</strong>（niˈma）まで。マレー・ポリネシア祖語*apaも22セルあり、インドネシア語の<strong>apa</strong>（ˈapa）からハワイ語の<strong>aha</strong>（aha）、フィジー語の<strong>cava</strong>（ðaβa）に及ぶ。日本語の<strong>何</strong>（nani）は独自の系統に8セルを持ち、沖縄語の<strong>ぬー</strong>（nuː）や上代日本語の万葉仮名<strong>奈爾</strong>（nani）が並ぶ。ケチュア語の<strong>ima</strong>（ˈima）は4セルである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fi,hu,tr,uz,id,haw,fj,ja,ja_oki,qu\" data-word=\"what\">🗣 短い語を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"شو\" (North and South Levantine Arabic). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/شو"
+      },
+      {
+        "text": "\"شنو\" (Gulf, Iraqi, Moroccan, Sudanese Arabic). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/شنو"
+      },
+      {
+        "text": "\"xiex\" (Maltese). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/xiex"
+      },
+      {
+        "text": "\"什麼\" (Chinese). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/什麼"
+      },
+      {
+        "text": "\"啥\" (Chinese). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/啥"
+      },
+      {
+        "text": "\"what\" (English). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/what"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/kʷíd\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/kʷíd"
+      },
+      {
+        "text": "\"çfarë\" (Albanian). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/çfarë"
+      },
+      {
+        "text": "\"farë\" (Albanian). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/farë"
+      },
+      {
+        "text": "\"ç'\" (Albanian). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ç'"
+      }
+    ]
+  },
+  {
+    "id": "all-whole-crowd-gathering",
+    "icon": "👨‍👩‍👧‍👦",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "All: The Whole, the Crowd and the Gathering",
+      "ja": "すべて：まるごと、群れ、寄せ集め"
+    },
+    "summary": {
+      "en": "Romance replaced Latin omnis with tōtus, “whole”. Japanese すべて and Korean 모두 come from verbs for gathering, Persian همه from a root for “together”, and Malay semua from a Sanskrit word for a crowd.",
+      "ja": "ロマンス諸語はラテン語 omnis を捨て、「まるごと」の tōtus を選んだ。日本語の「すべて」と韓国語の모두は「集める」動詞から、ペルシア語のهمهは「いっしょに」の語根から、マレー語の semua は群れを指すサンスクリットの語から来ている。"
+    },
+    "body": {
+      "en": "<p>Latin had a word for all, <strong>omnis</strong> (ˈomnis). Wiktionary traces it to a root meaning “to work”, and from there “to possess”, the same root as <em>opus</em>. Wiktionary lists a few descendants, Italian <em>ogni</em> among them, but none of them is the word for all on the map. On the map, 57 cells for all sit on the route of Latin <em>tōtus</em>, a word whose first sense in Wiktionary is “whole”. Of the 347 cells for all, 165 are words of their own and 182 fall into 11 routes, Several of these words, on a route or not, began as a word for something else: a whole, a crowd, or a gathering.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"all\" data-code=\"la\">🗺️ Show all on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,fr,es,ro\" data-word=\"all\">🗣 Compare Latin and its daughters</button></div><h3>Whole Became All in Romance</h3><p>Wiktionary gives Latin <em>tōtus</em> the senses “whole, all, entire” and calls its origin uncertain. In the daughter languages it became the everyday word for all: Italian <strong>tutto</strong> (ˈtutto), French <strong>tout</strong> (tu), Spanish <strong>todo</strong> (ˈtoðo), Romanian <strong>tot</strong> (tot). Spanish varieties fill 20 of the route’s 57 cells, and French varieties 9. The route reaches the creoles as well: Haitian Creole <strong>tout</strong> (tut), Mauritian Creole <strong>tou</strong> (tu), Cape Verdean Creole <strong>túdu</strong> (ˈtudu) and Papiamento <strong>tur</strong> (tur).</p><p>Latin <em>omnis</em> already held both meanings. For its singular, Wiktionary lists “every” and also “whole, the entirety, all”. The map’s definition draws the same line: it asks for all the children, and leaves out the word for a whole day wherever a language has a separate one.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,fr,es,ro,ht,mfe,kea,pap\" data-word=\"all\">🗣 Compare the tōtus route</button></div><h3>Greek and Sanskrit: One Root for Whole</h3><p>Ancient Greek said <strong>πᾶς</strong> (pâːs), and so did Koine. Modern Greek says <strong>όλοι</strong> (ˈoli), the masculine plural of <em>όλος</em>, “whole, entire”. Wiktionary takes it back through Ancient Greek <em>ὅλος</em> to the Proto-Indo-European root *solh₂-, “whole”, and names Sanskrit <em>sárva</em> and Latin <em>salvus</em> as cognates.</p><p>That Sanskrit word heads a route of its own. Sanskrit <strong>सर्व</strong> (sɐɾʋɐ), glossed “whole, entire, all, every”, has 12 cells, among them Hindi <strong>सब</strong> (səb), Bengali <strong>সব</strong> (ʃɔb), Nepali <strong>सबै</strong> (sʌbʌi̯) and Urdu <strong>سب</strong> (səb). Hindi also borrowed सर्व itself from Sanskrit, and Wiktionary lists the two Hindi words as doublets. On the map the Greek cell stays outside this route, as a word of its own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"el_grc,el,sa,h_vedic,hi,bn,ne,ur\" data-word=\"all\">🗣 Compare πᾶς, όλοι and सर्व</button></div><h3>Gathered Together</h3><p>Japanese <strong>全て</strong> (sɯbete) was a verb form. Wiktionary, citing the Nihon Kokugo Daijiten and Daijirin, explains it as the <em>-te</em> form of Old Japanese <em>subu</em>, modern <em>suberu</em>, “to gather many things together; to treat many things as a single group”. Korean <strong>모두</strong> (modu) goes back to Middle Korean <strong>모·도</strong> (moto). Wiktionary analyses it as the stem 몯- “to gather” plus the adverb ending -오, and adds that modern speakers rarely feel the link.</p><p>Persian <strong>همه</strong> (hæˈme) comes through Middle Persian <em>hamāg</em> from a Proto-Iranian root *ham-, “together”. Its route has 7 cells, including Tajik <strong>ҳама</strong> (hama), and it reached two Turkic languages, Tatar <strong>һәммә</strong> (hæmˈmæ) and Uyghur <strong>ھەممە</strong> (hɛmˈmɛ). Wiktionary derives the Uyghur word through Chagatai from Persian.</p><p>Malay and Indonesian <strong>semua</strong> (səˈmua) began as a noun. Wiktionary traces it through Classical Malay <em>samua</em> and Old Malay <em>samūha</em> to Sanskrit <em>samūha</em>, “a collection, assemblage, heap, multitude”. In Indonesian it displaced a native word, <em>sedaya</em>, which lives on in Javanese and Sundanese <em>sadaya</em>. The route has 5 cells, with Banjar <strong>samuaan</strong> (samuaan) and Ambonese Malay <strong>samua</strong> (samua).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ja,ko,ko_mid,fa,tg,tt,ug,ms,id,bjn\" data-word=\"all\">🗣 Compare the gathering words</button></div><h3>The Route of All</h3><p>The largest route is the one English belongs to: 62 cells, 28 of them varieties of English. Wiktionary takes <strong>all</strong> (ɔːl) back to Proto-Germanic *allaz, of uncertain origin but perhaps from a Proto-Indo-European root *h₂el-. Gothic had <strong>𐌰𐌻𐌻𐍃</strong> (alːs). German and Dutch say <strong>alle</strong>, Swedish <strong>alla</strong> (ˈalːa), and Icelandic <strong>allur</strong> (ˈatlʏr), where the double l is pronounced tl.</p><p>Celtic sits on the same route. Wiktionary derives Welsh <strong>holl</strong> (hoːɬ) from Proto-Celtic *olyos, and that from *h₂olyos, which it compares with the Gothic word. Scottish Gaelic <strong>uile</strong> (ˈulə) goes back to the same *olyos, “all, whole, every”, through Old Irish <em>uile</em>. The youngest cell on the route is Toki Pona <strong>ale</strong> (ˈale). Wiktionary says the constructed language took it from Dutch <em>alle</em>. In Toki Pona it also means everything, the universe, and plenty, and its sitelen pona glyph is drawn from the infinity sign.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,got,de,nl,sv,is,cy,gd,tok\" data-word=\"all\">🗣 Compare all, alls, holl and ale</button></div><h3>Kull and the Words of Their Own</h3><p>Semitic has a small route of 7 cells from Proto-Semitic *kull-. Hebrew <strong>כל</strong> (kol), Maltese <strong>kollha</strong> (ˈkɔlla), Amharic <strong>ሁሉ</strong> (hulːu) and Akkadian <strong>𒅗𒇻</strong> (kaluː) are on it. The other 165 cells have no shared route: Finnish <strong>kaikki</strong> (ˈkɑi̯kːi), Hungarian <strong>minden</strong> (ˈmindɛn), Tagalog <strong>lahat</strong> (laˈhat). Swahili has the stem <em>-ote</em>, which agrees with its noun. The map shows <strong>zote</strong> (ˈzote), the class-10 form, to match the other adjectives in the Swahili row.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"he,mt,am,akk,fi,hu,tl,sw\" data-word=\"all\">🗣 Compare kull and words of their own</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ラテン語で「すべて」は<strong>omnis</strong>（ˈomnis）だった。ウィクショナリーはこの語を「働く」、そこから「所有する」を意味する語根にさかのぼらせ、<em>opus</em>（作品）と同じ根だとしている。ウィクショナリーが挙げる子孫はイタリア語<em>ogni</em>などわずかで、地図の「すべて」になった語は一つもない。地図で「すべて」の57セルが乗っているのはラテン語<em>tōtus</em>の系統で、ウィクショナリーが最初に挙げるこの語の意味は「まるごとの」である。「すべて」の347セルのうち165セルは固有の語で、残る182セルが11の系統に分かれる。系統に入るものも入らないものも含め、これらの語のいくつかは、もとは別のものを指す語だった。まるごと、群れ、寄せ集めである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"all\" data-code=\"la\">🗺️ 地図で「すべて」を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,fr,es,ro\" data-word=\"all\">🗣 ラテン語と子孫を比べる</button></div><h3>ロマンス諸語：「まるごと」が「すべて」に</h3><p>ウィクショナリーはラテン語<em>tōtus</em>に「まるごとの、すべての、全体の」という意味を挙げ、語源は不明としている。子孫の言語ではこれがふつうの「すべて」になった。イタリア語<strong>tutto</strong>（ˈtutto）、フランス語<strong>tout</strong>（tu）、スペイン語<strong>todo</strong>（ˈtoðo）、ルーマニア語<strong>tot</strong>（tot）。57セルのうち20セルはスペイン語の各変種、9セルはフランス語の各変種だ。系統はクレオール語にも届いている。ハイチ・クレオール語<strong>tout</strong>（tut）、モーリシャス・クレオール語<strong>tou</strong>（tu）、カーボベルデ・クレオール語<strong>túdu</strong>（ˈtudu）、パピアメント語<strong>tur</strong>（tur）。</p><p>ラテン語<em>omnis</em>自体も二つの意味をあわせ持っていた。ウィクショナリーは単数形の意味として「おのおのの」と並べて「まるごと、全体、すべて」も挙げている。地図の定義も同じところに線を引く。採るのは「子どもたち全員」の「すべて」で、「一日中」のような「まるごと」は、別の語がある言語では採らない。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,fr,es,ro,ht,mfe,kea,pap\" data-word=\"all\">🗣 tōtus の系統を比べる</button></div><h3>ギリシャ語とサンスクリット：「まるごと」の同じ根</h3><p>古代ギリシャ語では<strong>πᾶς</strong>（pâːs）と言い、コイネーも同じだった。現代ギリシャ語では<strong>όλοι</strong>（ˈoli）と言う。これは「まるごとの、全体の」を意味する<em>όλος</em>の男性複数形である。ウィクショナリーはこの語を古代ギリシャ語<em>ὅλος</em>を経て印欧祖語の語根 *solh₂-「まるごとの」にさかのぼらせ、同源語としてサンスクリット<em>sárva</em>とラテン語<em>salvus</em>を挙げている。</p><p>そのサンスクリットの語は、地図では独立した系統の先頭にいる。「まるごとの、全体の、すべての、あらゆる」と訳されるサンスクリット<strong>सर्व</strong>（sɐɾʋɐ）の系統は12セルで、ヒンディー語<strong>सब</strong>（səb）、ベンガル語<strong>সব</strong>（ʃɔb）、ネパール語<strong>सबै</strong>（sʌbʌi̯）、ウルドゥー語<strong>سب</strong>（səb）が含まれる。ヒンディー語はसर्व自体もサンスクリットから借用していて、ウィクショナリーは二つを二重語としている。地図ではギリシャ語のセルはこの系統に入らず、固有の語として置かれている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"el_grc,el,sa,h_vedic,hi,bn,ne,ur\" data-word=\"all\">🗣 πᾶς、όλοι、सर्व を比べる</button></div><h3>寄せ集める</h3><p>日本語の<strong>全て</strong>（sɯbete）はもともと動詞の活用形だった。ウィクショナリーは『日本国語大辞典』と『大辞林』を引いて、上代語の動詞「統ぶ（すぶ）」のテ形だと説明している。現代語の「統べる（すべる）」で、意味は「多くのものを一つにまとめる」である。韓国語の<strong>모두</strong>（modu）は中期朝鮮語の<strong>모·도</strong>（moto）にさかのぼる。ウィクショナリーはこれを「集める」を意味する語幹 몯- と副詞をつくる語尾 -오 に分け、現代の話者がそのつながりを感じることはまれだと書いている。</p><p>ペルシア語の<strong>همه</strong>（hæˈme）は、中世ペルシア語<em>hamāg</em>を経て、「いっしょに」を意味するイラン祖語の語根 *ham- から来ている。この系統は7セルで、タジク語<strong>ҳама</strong>（hama）を含み、テュルク系の二つの言語にも入った。タタール語<strong>һәммә</strong>（hæmˈmæ）とウイグル語<strong>ھەممە</strong>（hɛmˈmɛ）である。ウィクショナリーはウイグル語の語を、チャガタイ語を経てペルシア語から来たとしている。</p><p>マレー語とインドネシア語の<strong>semua</strong>（səˈmua）は名詞から始まった。ウィクショナリーは、古典マレー語<em>samua</em>、古マレー語<em>samūha</em>を経て、「集まり、寄せ集め、山、多数」を意味するサンスクリット<em>samūha</em>にさかのぼらせている。インドネシア語ではこの語が在来の<em>sedaya</em>を押しのけた。<em>sedaya</em>はジャワ語とスンダ語の<em>sadaya</em>に残っている。系統は5セルで、バンジャル語<strong>samuaan</strong>（samuaan）とアンボン・マレー語<strong>samua</strong>（samua）も入る。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ja,ko,ko_mid,fa,tg,tt,ug,ms,id,bjn\" data-word=\"all\">🗣 寄せ集めの語を比べる</button></div><h3>all の系統</h3><p>いちばん大きいのは英語が属する系統で、62セルあり、そのうち28セルが英語の各変種だ。ウィクショナリーは<strong>all</strong>（ɔːl）をゲルマン祖語 *allaz にさかのぼらせ、その先は不明だが、印欧祖語の語根 *h₂el- から来た可能性があるとしている。ゴート語では<strong>𐌰𐌻𐌻𐍃</strong>（alːs）だった。ドイツ語とオランダ語は<strong>alle</strong>、スウェーデン語は<strong>alla</strong>（ˈalːa）、アイスランド語は<strong>allur</strong>（ˈatlʏr）で、アイスランド語では ll を tl と発音する。</p><p>ケルト系の言語も同じ系統にいる。ウィクショナリーはウェールズ語<strong>holl</strong>（hoːɬ）をケルト祖語 *olyos から導き、さらに *h₂olyos にさかのぼらせて、ゴート語の語と比べている。スコットランド・ゲール語<strong>uile</strong>（ˈulə）も、古アイルランド語<em>uile</em>を経て同じ *olyos「すべての、まるごとの、おのおのの」にさかのぼる。この系統でいちばん新しいセルはトキポナの<strong>ale</strong>（ˈale）だ。ウィクショナリーによると、この人工言語はオランダ語<em>alle</em>からこの語を取った。トキポナでは「すべて」のほかに「あらゆるもの」「宇宙」「豊かさ」も意味し、文字 sitelen pona での形は無限大の記号をもとにしている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,got,de,nl,sv,is,cy,gd,tok\" data-word=\"all\">🗣 all、alls、holl、ale を比べる</button></div><h3>kull と固有の語</h3><p>セム語にはセム祖語 *kull- から来た7セルの小さな系統がある。ヘブライ語<strong>כל</strong>（kol）、マルタ語<strong>kollha</strong>（ˈkɔlla）、アムハラ語<strong>ሁሉ</strong>（hulːu）、アッカド語<strong>𒅗𒇻</strong>（kaluː）がここに入る。残る165セルには共通の系統がない。フィンランド語<strong>kaikki</strong>（ˈkɑi̯kːi）、ハンガリー語<strong>minden</strong>（ˈmindɛn）、タガログ語<strong>lahat</strong>（laˈhat）。スワヒリ語には名詞に合わせて形を変える語幹<em>-ote</em>があり、地図ではスワヒリ語の行のほかの形容詞にそろえて、10類の形<strong>zote</strong>（ˈzote）を載せている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"he,mt,am,akk,fi,hu,tl,sw\" data-word=\"all\">🗣 kull と固有の語を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "Wiktionary: omnis (Latin)",
+        "url": "https://en.wiktionary.org/wiki/omnis"
+      },
+      {
+        "text": "Wiktionary: tōtus (Latin)",
+        "url": "https://en.wiktionary.org/wiki/totus"
+      },
+      {
+        "text": "Wiktionary: ὅλος (Ancient Greek)",
+        "url": "https://en.wiktionary.org/wiki/ὅλος"
+      },
+      {
+        "text": "Wiktionary: όλος (Greek)",
+        "url": "https://en.wiktionary.org/wiki/όλος"
+      },
+      {
+        "text": "Wiktionary: ھەممە (Uyghur)",
+        "url": "https://en.wiktionary.org/wiki/ھەممە"
+      },
+      {
+        "text": "Wiktionary: πᾶς (Ancient Greek)",
+        "url": "https://en.wiktionary.org/wiki/πᾶς"
+      },
+      {
+        "text": "Wiktionary: सर्व (Hindi, Sanskrit)",
+        "url": "https://en.wiktionary.org/wiki/सर्व"
+      },
+      {
+        "text": "Wiktionary: Proto-Indo-Iranian *sárwas",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-Iranian/sárwas"
+      },
+      {
+        "text": "Wiktionary: 全て (Japanese)",
+        "url": "https://en.wiktionary.org/wiki/全て"
+      },
+      {
+        "text": "Wiktionary: 統べる (Japanese)",
+        "url": "https://en.wiktionary.org/wiki/統べる"
+      },
+      {
+        "text": "Wiktionary: 모두 (Korean)",
+        "url": "https://en.wiktionary.org/wiki/모두"
+      },
+      {
+        "text": "Wiktionary: همه (Persian)",
+        "url": "https://en.wiktionary.org/wiki/همه"
+      },
+      {
+        "text": "Wiktionary: semua (Indonesian, Malay)",
+        "url": "https://en.wiktionary.org/wiki/semua"
+      },
+      {
+        "text": "Wiktionary: समूह (Sanskrit)",
+        "url": "https://en.wiktionary.org/wiki/समूह"
+      },
+      {
+        "text": "Wiktionary: all (English)",
+        "url": "https://en.wiktionary.org/wiki/all"
+      },
+      {
+        "text": "Wiktionary: holl (Welsh, Breton)",
+        "url": "https://en.wiktionary.org/wiki/holl"
+      },
+      {
+        "text": "Wiktionary: uile (Irish, Scottish Gaelic, Old Irish)",
+        "url": "https://en.wiktionary.org/wiki/uile"
+      },
+      {
+        "text": "Wiktionary: Appendix:Toki Pona/ale",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Toki_Pona/ale"
+      }
+    ]
+  },
+  {
+    "id": "many-big-in-number",
+    "icon": "🔢",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "Many: Big in Number",
+      "ja": "多い：数が大きい"
+    },
+    "summary": {
+      "en": "In Hawaiian the word for many is the word for big, and Japanese 多い and 大きい grow from one Old Japanese adjective. Elsewhere many came from wealth, from a root meaning to fill, or from a fine blow.",
+      "ja": "ハワイ語では「多い」と「大きい」が同じ語で、日本語の多いと大きいも上代の一つの形容詞から出ている。ほかの言語では、「多い」は富から、「満たす」という語根から、あるいは見事な一撃から生まれた。"
+    },
+    "body": {
+      "en": "<p>Hawaiian has one cell for big and one for many, and both read <strong>nui</strong> (nui). Wiktionary glosses the stative verb as “big, great, abundant” and the noun as “plenty, a lot, size, dimension, number”. Modern Japanese writes the two apart, <strong>多い</strong> (oːi) for many and 大きい for big, but Wiktionary traces both to the Old Japanese adjective <em>opo</em>. It derives 大きい from <em>opoki</em>, the attributive form of <em>oposi</em>, an adjective that meant both “large” and “many”, and notes that <em>opoki</em> already appears in the Man'yōshū of 759. The map's Heian row gives the classical form <strong>多し</strong> (oɸosi), and its medieval row <strong>多し</strong> (oɸoɕi). Several other languages on the map build many out of big as well.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"many\" data-code=\"ja\">🗺️ Show many on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"haw,ja,ja_heian,ja_chu\" data-word=\"many\">🗣 Compare nui and 多い</button></div><h3>Big plus a suffix</h3><p>Irish <strong>mórán</strong> (ˈmˠoːɾˠɑːnˠ) is <em>mór</em>, the Irish cell for big, plus the suffix <em>-án</em>. Ainu <strong>ポロンノ</strong> (poronno) is <em>poro</em>, “big”, plus the adverbial suffix <em>-no</em>, and the Ainu cell for big is ポロ. Polish has two such words. The map's cell is <strong>wiele</strong> (ˈvjɛlɛ), which goes back to Proto-Slavic <em>*velь</em>, “great”. The other, <em>dużo</em>, is the adjective <em>duży</em>, “big”, with the adverb ending <em>-o</em>, first attested in 1588, and <em>duży</em> is the Polish cell for big. Other Slavic rows show the pair side by side: Slovene <strong>veliko</strong> (ʋɛˈliːkɔ) for many and <em>velik</em> for big, Slovak <em>veľa</em> and <em>veľký</em>, Lower Sorbian <strong>wjele</strong> (ˈvʲɛlɛ) and <em>wjeliki</em>. Ukrainian started from wealth instead. Its <strong>багато</strong> (bɐˈɦatɔ) is <em>багатий</em>, “rich”, plus <em>-o</em>. These seven cells are all among the 156 the map marks as a word of its own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ga,ain,pl,sl,sk,dsb,uk\" data-word=\"many\">🗣 Compare many made from big or rich</button></div><h3>From a root meaning to fill</h3><p>German <strong>viele</strong> (ˈfiːlə), Dutch <strong>veel</strong> (veːl) and Ancient Greek <strong>πολύς</strong> (polýs) share a route of 12 cells, named for Proto-Indo-European <em>*polh₁ús</em>, “much, many”. Wiktionary's entry for πολύς calls it an o-grade derivative of the root <em>*pleh₁-</em>, “to fill”, and lists Sanskrit <em>purú</em> and Latin <em>plūs</em>, “more”, among its cognates. Old Persian <strong>𐎱𐎽𐎢𐎺</strong> (paruv) is on the route, and so is Old English <strong>fela</strong> (ˈfelɑ). Standard English lost it. Wiktionary still has <em>fele</em>, labels it dialectal or obsolete, and calls it related to <em>full</em>. Yiddish keeps its form, <em>פֿיל</em>, only in set phrases such as <em>צו פֿיל</em>, “too much, too many”, and uses <em>אַ סך</em> otherwise, so its cell reads <strong>אַ סך / פֿיל</strong> (a ˈsaχ / fil).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,el_grc,peo,ang,yi\" data-word=\"many\">🗣 Compare the words from *polh₁ús</button></div><h3>English with Russian</h3><p>English <strong>many</strong> (ˈmɛni) is on the biggest named route, 45 cells for Proto-Germanic <em>*managaz</em> and Proto-Slavic <em>*mъnogъ</em>. Twenty-nine of them are English, Middle English included. The others include Gothic <strong>𐌼𐌰𐌽𐌰𐌲𐍃</strong> (ˈmanaɡs), Swedish <strong>många</strong> (ˈmɔŋːa), Danish <strong>mange</strong> (ˈmɑŋə), Old Church Slavonic <strong>мъногъ</strong> (mŭnoɡŭ), Russian <strong>много</strong> (ˈmnoɡə) and Czech <strong>mnoho</strong> (ˈmnoɦo). Slovak's cell holds both words, <strong>veľa / mnoho</strong> (ˈʋeʎa / ˈmnɔɦɔ), and the map leaves it as a word of its own. For the root behind <em>many</em>, Wiktionary offers two candidates: Proto-Indo-European <em>*menegʰ-</em> or <em>*mengʰ-</em>, “many, sufficient”, or <em>*méǵh₂-</em>, “big, great”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,got,sv,da,cu,ru,cs,sk\" data-word=\"many\">🗣 Compare the many–много route</button></div><h3>A fine blow</h3><p>French <strong>beaucoup</strong> (boku) comes from Old French <em>biau cop</em>, first attested around 1210: <em>beau</em>, “nice, beautiful”, and <em>coup</em>, “hit, strike”. Its route has 11 cells. Ten are French as spoken from Quebec to Senegal, and the eleventh is Mauritian Creole <strong>boukou</strong> (buku), which Wiktionary derives from the French word. Haitian Creole says <strong>anpil</strong> (ãˈpil). The other Romance languages kept Latin <em>multus</em>, a route of 41 cells, among them Spanish <strong>mucho</strong> (ˈmutʃo), Italian <strong>molto</strong> (ˈmolto), Portuguese <strong>muito</strong> (ˈmũj̃tu) and Romanian <strong>mult</strong> (mult). English borrowed <em>beaucoup</em> as well. Wiktionary dates the loan to the early 20th century and says American GIs popularized it during the Vietnam War.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,mfe,ht,es,it,pt,ro\" data-word=\"many\">🗣 Compare beaucoup and multus</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ハワイ語では「大きい」の欄も「多い」の欄も<strong>nui</strong>（nui）だ。ウィクショナリーは、状態動詞としてのこの語を「大きい、偉大な、豊富な」、名詞としては「たくさん、大きさ、寸法、数」と説明している。今の日本語では<strong>多い</strong>（oːi）と大きいが別の語だが、ウィクショナリーはどちらも上代日本語の形容詞<em>opo</em>にさかのぼるとする。大きいのもとは<em>oposi</em>の連体形<em>opoki</em>で、<em>oposi</em>は「大きい」と「多い」の両方の意味を持っていた。<em>opoki</em>は759年の『万葉集』にすでに見えるという。地図では平安の行に文語の<strong>多し</strong>（oɸosi）、中世の行に<strong>多し</strong>（oɸoɕi）がある。「大きい」から「多い」を作った言語は、地図の上にほかにもある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"many\" data-code=\"ja\">🗺️ 地図で「多い」を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"haw,ja,ja_heian,ja_chu\" data-word=\"many\">🗣 nui と 多い を比べる</button></div><h3>「大きい」に接尾辞をつける</h3><p>アイルランド語<strong>mórán</strong>（ˈmˠoːɾˠɑːnˠ）は、「大きい」の欄にある<em>mór</em>に接尾辞<em>-án</em>をつけた語だ。アイヌ語<strong>ポロンノ</strong>（poronno）は<em>poro</em>「大きい」に副詞を作る接尾辞<em>-no</em>がついたもので、アイヌ語の「大きい」の欄はポロである。ポーランド語にはこの種の語が二つある。地図の欄にある<strong>wiele</strong>（ˈvjɛlɛ）は、スラヴ祖語<em>*velь</em>「偉大な」にさかのぼる。もう一つの<em>dużo</em>は形容詞<em>duży</em>「大きい」に副詞語尾<em>-o</em>をつけたもので、初出は1588年だ。ポーランド語の「大きい」の欄は、その<em>duży</em>である。ほかのスラヴ語の行でも二つの語が並ぶ。スロベニア語は「多い」が<strong>veliko</strong>（ʋɛˈliːkɔ）で「大きい」が<em>velik</em>、スロバキア語は<em>veľa</em>と<em>veľký</em>、低地ソルブ語は<strong>wjele</strong>（ˈvʲɛlɛ）と<em>wjeliki</em>だ。ウクライナ語は大きさでなく富から作った。<strong>багато</strong>（bɐˈɦatɔ）は<em>багатий</em>「豊かな、裕福な」に<em>-o</em>をつけた語である。この節の7セルは、どれも地図で「固有の語」とされた156セルに入っている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ga,ain,pl,sl,sk,dsb,uk\" data-word=\"many\">🗣 「大きい」「豊か」から来た「多い」を比べる</button></div><h3>「満たす」という語根</h3><p>ドイツ語<strong>viele</strong>（ˈfiːlə）、オランダ語<strong>veel</strong>（veːl）、古代ギリシア語<strong>πολύς</strong>（polýs）は、印欧祖語<em>*polh₁ús</em>「多くの」の系統に入る。この系統は12セルだ。ウィクショナリーのπολύςの項は、これを語根<em>*pleh₁-</em>「満たす」のo階梯の派生語とし、同源語としてサンスクリット<em>purú</em>やラテン語<em>plūs</em>「より多く」を挙げている。古代ペルシア語<strong>𐎱𐎽𐎢𐎺</strong>（paruv）も、古英語<strong>fela</strong>（ˈfelɑ）も同じ系統だ。標準英語ではこの語は消えた。ウィクショナリーには<em>fele</em>の項が残っているが、方言または廃語の扱いで、<em>full</em>「満ちた」と関係があると書かれている。イディッシュ語は<em>פֿיל</em>を<em>צו פֿיל</em>「多すぎる」のような決まった言い回しでしか使わず、ふだんは<em>אַ סך</em>と言う。だから欄は<strong>אַ סך / פֿיל</strong>（a ˈsaχ / fil）になっている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,el_grc,peo,ang,yi\" data-word=\"many\">🗣 *polh₁ús から来た語を比べる</button></div><h3>英語とロシア語</h3><p>英語<strong>many</strong>（ˈmɛni）が属するのは、名前のついた系統のなかでいちばん大きい、ゲルマン祖語<em>*managaz</em>とスラヴ祖語<em>*mъnogъ</em>の系統で、45セルある。そのうち29セルが中英語を含む英語だ。残りにはゴート語<strong>𐌼𐌰𐌽𐌰𐌲𐍃</strong>（ˈmanaɡs）、スウェーデン語<strong>många</strong>（ˈmɔŋːa）、デンマーク語<strong>mange</strong>（ˈmɑŋə）、古代教会スラヴ語<strong>мъногъ</strong>（mŭnoɡŭ）、ロシア語<strong>много</strong>（ˈmnoɡə）、チェコ語<strong>mnoho</strong>（ˈmnoɦo）がある。スロバキア語の欄は両方を並べた<strong>veľa / mnoho</strong>（ˈʋeʎa / ˈmnɔɦɔ）で、地図ではこれを固有の語としている。<em>many</em>の背後にある語根について、ウィクショナリーは二つの候補を挙げている。印欧祖語<em>*menegʰ-</em>（<em>*mengʰ-</em>）「多い、十分な」か、<em>*méǵh₂-</em>「大きい、偉大な」である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,got,sv,da,cu,ru,cs,sk\" data-word=\"many\">🗣 many と много の系統を比べる</button></div><h3>見事な一撃</h3><p>フランス語<strong>beaucoup</strong>（boku）は古フランス語<em>biau cop</em>から来ていて、初出は1210年ごろだ。<em>beau</em>は「すてきな、美しい」、<em>coup</em>は「打撃、一撃」である。この系統は11セルある。10セルはケベックからセネガルまでのフランス語で、残る一つがモーリシャス・クレオール語<strong>boukou</strong>（buku）だ。ウィクショナリーはこれをフランス語beaucoupからとしている。ハイチ・クレオール語のほうは<strong>anpil</strong>（ãˈpil）と言う。ほかのロマンス諸語はラテン語<em>multus</em>を受け継ぎ、こちらは41セルある。スペイン語<strong>mucho</strong>（ˈmutʃo）、イタリア語<strong>molto</strong>（ˈmolto）、ポルトガル語<strong>muito</strong>（ˈmũj̃tu）、ルーマニア語<strong>mult</strong>（mult）などだ。英語も<em>beaucoup</em>を借りた。ウィクショナリーによると借用は20世紀初めで、ベトナム戦争のときにアメリカ兵が広めた。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,mfe,ht,es,it,pt,ro\" data-word=\"many\">🗣 beaucoup と multus を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"nui\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/nui"
+      },
+      {
+        "text": "\"多い\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/多い"
+      },
+      {
+        "text": "\"大きい\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/大きい"
+      },
+      {
+        "text": "\"mórán\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/mórán"
+      },
+      {
+        "text": "\"poronno\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/poronno"
+      },
+      {
+        "text": "\"wiele\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/wiele"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Slavic/velь\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/velь"
+      },
+      {
+        "text": "\"dużo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/dużo"
+      },
+      {
+        "text": "\"veľa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/veľa"
+      },
+      {
+        "text": "\"багато\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/багато"
+      },
+      {
+        "text": "\"багатий\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/багатий"
+      },
+      {
+        "text": "\"πολύς\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/πολύς"
+      },
+      {
+        "text": "\"fela\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fela"
+      },
+      {
+        "text": "\"fele\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fele"
+      },
+      {
+        "text": "\"פֿיל\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/פֿיל"
+      },
+      {
+        "text": "\"many\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/many"
+      },
+      {
+        "text": "\"beaucoup\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/beaucoup"
+      },
+      {
+        "text": "\"boukou\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/boukou"
+      }
+    ]
+  },
+  {
+    "id": "round-a-french-word-in-english",
+    "icon": "⚪",
+    "tags": [
+      "etymology",
+      "history"
+    ],
+    "title": {
+      "en": "Round: A French Word in English",
+      "ja": "丸い：英語のroundはフランス語"
+    },
+    "summary": {
+      "en": "English round, German rund and Swedish rund all came from Old French, which took them from Latin rotundus, a word Wiktionary ties to rota, \"wheel\". That route holds 106 of the map's 323 cells, while Slavic, Sanskrit, Chinese and doubled words such as Hawaiian poepoe make up much of the rest.",
+      "ja": "英語のround、ドイツ語のrund、スウェーデン語のrundは、どれも古フランス語から入った。もとはラテン語rotundusで、ウィクショナリーは「車輪」のrotaと結びつけている。この系統は地図の323セルのうち106セルを占め、残りの多くはスラヴ語、サンスクリット、漢語の系統と、ハワイ語poepoeのような重ね言葉だ。"
+    },
+    "body": {
+      "en": "<p>English did not keep its own word for round. Old English said <strong>sinewealt</strong> (ˈsineˌwæɑlt), which Wiktionary glosses as \"round (circular, spherical, or cylindrical)\" and traces to Proto-Germanic <em>*sinwaltaz</em>. Middle English used <strong>round</strong> (ruːnd), taken from Old French <em>roünt</em>, <em>ront</em> and <em>reont</em> (modern French <strong>rond</strong>, ʁɔ̃), and those come from Latin <em>rotundus</em>. On the map, 106 of the 323 cells for round sit on that Latin route. The next largest named route, Chinese 圓, has 31.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"round\" data-code=\"en\">🗺️ Show round on the map</button></div><h3>The wheel inside the word</h3><p>Wiktionary connects Latin <strong>rotundus</strong> (roˈtundus) with <em>rota</em>, \"wheel\". Both go back to the root <em>*Hreth₂-</em>, \"to run, roll\", and, following Michiel de Vaan, it says that the vowel of <em>rotundus</em> turned into <em>o</em> under the influence of <em>rota</em>. Late Latin also had a variant, <em>retundus</em>. That variant is behind Spanish <strong>redondo</strong> (reˈðondo) and Portuguese <strong>redondo</strong> (ʁɨˈdõdu), which is (ʁeˈdõdu) in Brazil. All 20 Spanish cells on the map have the same word.</p><p>Italian has two forms: <strong>rotondo / tondo</strong> (roˈtondo / ˈtondo). Wiktionary derives <em>tondo</em> from Vulgar Latin <em>*tundus</em>, cut back from <em>retundus</em>, and compares Sicilian <strong>tunnu</strong> (ˈtunnu). Neapolitan <strong>tunno</strong> (ˈtunnə), Venetian <strong>tondo</strong> (ˈtoŋdo) and Corsican <strong>tondu</strong> (ˈtondu) have the same short shape. Friulian has <strong>taront</strong> (taˈrɔnt). Romanian <strong>rotund</strong> (roˈtund) looks closest to Latin, and most sources cited by Wiktionary treat it as a borrowing from Latin. The alternative is a blend: older Romanian <em>rătund</em>, inherited from <em>retundus</em>, crossed with <em>roată</em>, \"wheel\".</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,pt,pt_br,it,scn,nap,vec,co,fur,ro,fr\" data-word=\"round\">🗣 Compare rotundus in the Romance languages</button></div><h3>Borrowed into Germanic</h3><p>The 28 English cells all have round: (ɹaʊnd) in the United States, (ɹæʊnd) in Australia and New Zealand, (ɹuːnd) in Geordie. Scots writes it <strong>roond</strong> (rund). German <strong>rund</strong> (ʁʊnt) came through Middle High German <em>runt</em>, from Old French <em>ront</em>. Danish <strong>rund</strong> (ʁɔnˀ), Swedish <strong>rund</strong> (rɵnd) and Nynorsk <strong>rund</strong> (rʉnː) came through Middle Low German <em>runt</em>, again from Old French. Dutch <strong>rond</strong> (rɔnt) and Luxembourgish <strong>ronn</strong> (ʁon) are on the same route, and so are creoles such as Haitian <strong>ron</strong> (wɔ̃) and Sranan <strong>lontu</strong> (ˈlontu).</p><p>Icelandic is off the route. Its word is <strong>kringlóttur</strong> (ˈkʰriŋlouhtʏr), built from <em>kringla</em>, which Wiktionary glosses as \"disc\", \"circle\", \"pretzel\" and, in athletics, \"discus\". Yiddish <strong>קײַלעכדיק</strong> (ˈkajləxdik) is off the route too.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ang,enm,en,en_geordie,sco,de,nl,da,sv,nn,ht,is,yi\" data-word=\"round\">🗣 Compare English round with its neighbours</button></div><h3>Rings, balls and 圓</h3><p>Welsh <strong>crwn</strong> (krʊn) and Irish <strong>cruinn</strong> (kɾˠiːnʲ) look like round, but they have a route of their own, Proto-Celtic <em>*krundis</em>. Wiktionary calls its origin unknown and probably a borrowing from a non-Indo-European substrate language. The Slavic route has 12 cells, from <em>*krǫglъ</em>, built on <em>*krǫgъ</em>, \"ring, circle\": Russian <strong>круглый</strong> (ˈkruɡɫɨj), Polish <strong>okrągły</strong> (ɔˈkrɔŋɡwɨ), Bulgarian <strong>кръгъл</strong> (ˈkrɤɡɐɫ).</p><p>Hindi <strong>गोल</strong> (ɡoːl), Bengali <strong>গোল</strong> (ɡol) and nine other cells go back to Sanskrit <em>gola</em>, whose senses include \"a ball\" and \"a globe\". Its origin is uncertain: Pokorny linked it to a Proto-Indo-European word for a bowl, and Mayrhofer preferred to see it as a borrowing from Dravidian. The 31 cells of 圓 run from Mandarin <strong>圆</strong> (ɥɛn˧˥) to Cantonese <strong>圓</strong> (jyːn˨˩) and Taiwanese <strong>圓</strong> (ĩ˨˦). Japanese <strong>丸い</strong> (maɾɯi) heads a route of 4 cells, which includes Heian-period <strong>円し</strong> (maɾosi).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"cy,ga,ru,pl,bg,hi,bn,zh,yue,nan,ja\" data-word=\"round\">🗣 Compare Celtic, Slavic, Indic, Chinese and Japanese</button></div><h3>Said twice</h3><p>137 cells have no named route. Several of them say the word twice. Hawaiian <strong>poepoe</strong> (poepoe) is, in Wiktionary's words, a \"reduplication of poe (\"round\")\", and as a noun it also means a sphere or globe. Tzotzil, in the Zinacantán variety, has <strong>setset</strong> (setset). Komba in Papua New Guinea has <strong>gawâŋ gawâŋ</strong> (ɡawɐŋ ɡawɐŋ), Southern Qiang <strong>χgyχgy</strong> (χɡy˧˧χɡy˧˧), Tshangla <strong>khirkhir</strong> (kʰiɾkʰiɾ), and Kanuri <strong>dukurkur</strong> (dukurkur), which repeats its last syllable.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"haw,tzo,kpf,qxs,tsj,kr\" data-word=\"round\">🗣 Compare doubled words for round</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語は「丸い」を表す自前の語を残さなかった。古英語では<strong>sinewealt</strong>（ˈsineˌwæɑlt）と言い、ウィクショナリーはこれを「丸い（円形、球形、円筒形）」と訳して、ゲルマン祖語<em>*sinwaltaz</em>にさかのぼらせている。中英語では<strong>round</strong>（ruːnd）を使った。古フランス語の<em>roünt</em>、<em>ront</em>、<em>reont</em>（今のフランス語では<strong>rond</strong>、ʁɔ̃）から入った語で、そのもとはラテン語<em>rotundus</em>だ。地図では、roundの323セルのうち106セルがこのラテン語の系統に入る。名前のある系統で次に大きいのは漢語の「圓」で、31セルである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"round\" data-code=\"en\">🗺️ 地図で「丸い」を見る</button></div><h3>語の中の車輪</h3><p>ウィクショナリーは、ラテン語<strong>rotundus</strong>（roˈtundus）を「車輪」を意味する<em>rota</em>と結びつけている。どちらも「走る、転がる」を意味する語根<em>*Hreth₂-</em>にさかのぼる。さらにミヒール・デ・ヴァーンの説として、<em>rotundus</em>の母音は<em>rota</em>に引かれて<em>o</em>になったとする。後期ラテン語には<em>retundus</em>という異形もあった。スペイン語の<strong>redondo</strong>（reˈðondo）とポルトガル語の<strong>redondo</strong>（ʁɨˈdõdu）はこちらから来た。ポルトガル語はブラジルでは（ʁeˈdõdu）と発音する。地図のスペイン語20セルは、すべて同じ語だ。</p><p>イタリア語には<strong>rotondo / tondo</strong>（roˈtondo / ˈtondo）の二つがある。ウィクショナリーによると、<em>tondo</em>は<em>retundus</em>の頭を落として作られた俗ラテン語<em>*tundus</em>から来ていて、比較としてシチリア語の<strong>tunnu</strong>（ˈtunnu）が挙がっている。ナポリ語<strong>tunno</strong>（ˈtunnə）、ヴェネト語<strong>tondo</strong>（ˈtoŋdo）、コルシカ語<strong>tondu</strong>（ˈtondu）も同じ短い形をしている。フリウリ語は<strong>taront</strong>（taˈrɔnt）だ。ルーマニア語の<strong>rotund</strong>（roˈtund）はいちばんラテン語に近く見え、ウィクショナリーが挙げる多くの文献はラテン語からの借用とみる。別の見方では、<em>retundus</em>を受け継いだ古いルーマニア語<em>rătund</em>に「車輪」の<em>roată</em>が混ざった形だという。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,pt,pt_br,it,scn,nap,vec,co,fur,ro,fr\" data-word=\"round\">🗣 ロマンス諸語のrotundusを比べる</button></div><h3>ゲルマン語への借用</h3><p>英語の28セルはすべてroundで、アメリカでは（ɹaʊnd）、オーストラリアとニュージーランドでは（ɹæʊnd）、ジョーディー（ニューカッスル周辺）では（ɹuːnd）になる。スコットランド語は<strong>roond</strong>（rund）と書く。ドイツ語<strong>rund</strong>（ʁʊnt）は中高ドイツ語<em>runt</em>を経て古フランス語<em>ront</em>から入った。デンマーク語<strong>rund</strong>（ʁɔnˀ）、スウェーデン語<strong>rund</strong>（rɵnd）、ニーノシュク<strong>rund</strong>（rʉnː）は中低ドイツ語<em>runt</em>を経ていて、もとはやはり古フランス語だ。オランダ語<strong>rond</strong>（rɔnt）とルクセンブルク語<strong>ronn</strong>（ʁon）も同じ系統にあり、ハイチ・クレオール語<strong>ron</strong>（wɔ̃）やスラナン・トンゴ語<strong>lontu</strong>（ˈlontu）のようなクレオール語も入る。</p><p>アイスランド語はこの系統に入らない。<strong>kringlóttur</strong>（ˈkʰriŋlouhtʏr）は<em>kringla</em>から作られた語で、ウィクショナリーは<em>kringla</em>に「円盤」「円」「プレッツェル」、陸上競技の「円盤」という訳を当てている。イディッシュ語の<strong>קײַלעכדיק</strong>（ˈkajləxdik）も系統の外にある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ang,enm,en,en_geordie,sco,de,nl,da,sv,nn,ht,is,yi\" data-word=\"round\">🗣 英語のroundと周りの言語を比べる</button></div><h3>輪、玉、そして圓</h3><p>ウェールズ語<strong>crwn</strong>（krʊn）とアイルランド語<strong>cruinn</strong>（kɾˠiːnʲ）はroundに似て見えるが、ケルト祖語<em>*krundis</em>という別の系統に属する。ウィクショナリーは由来を不明とし、インド・ヨーロッパ語族以前の基層言語から入った可能性が高いとしている。スラヴ語の系統は12セルで、「輪、円」を意味する<em>*krǫgъ</em>から作られた<em>*krǫglъ</em>にさかのぼる。ロシア語<strong>круглый</strong>（ˈkruɡɫɨj）、ポーランド語<strong>okrągły</strong>（ɔˈkrɔŋɡwɨ）、ブルガリア語<strong>кръгъл</strong>（ˈkrɤɡɐɫ）がそうだ。</p><p>ヒンディー語<strong>गोल</strong>（ɡoːl）、ベンガル語<strong>গোল</strong>（ɡol）とほか9セルは、サンスクリット<em>gola</em>から来ている。この語には「玉」や「球体」の意味がある。由来ははっきりしない。ポコルニーは印欧祖語の「鉢」を表す語に結びつけ、マイルホーファーはドラヴィダ語からの借用とみるほうを取った。「圓」の31セルは、標準中国語<strong>圆</strong>（ɥɛn˧˥）から広東語<strong>圓</strong>（jyːn˨˩）、台湾語<strong>圓</strong>（ĩ˨˦）までにわたる。日本語の<strong>丸い</strong>（maɾɯi）は4セルの系統の先頭にあり、そこには平安時代の<strong>円し</strong>（maɾosi）も入っている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"cy,ga,ru,pl,bg,hi,bn,zh,yue,nan,ja\" data-word=\"round\">🗣 ケルト・スラヴ・インド・中国・日本を比べる</button></div><h3>二度言う</h3><p>名前のある系統に入らないセルは137ある。その中には、同じ音を二度繰り返す語がいくつもある。ハワイ語の<strong>poepoe</strong>（poepoe）は、ウィクショナリーによれば「丸い」を意味する<em>poe</em>を重ねた語で、名詞としては「球体」「球」の意味にもなる。ツォツィル語のシナカンタン方言は<strong>setset</strong>（setset）、パプアニューギニアのコンバ語は<strong>gawâŋ gawâŋ</strong>（ɡawɐŋ ɡawɐŋ）、南部チャン語は<strong>χgyχgy</strong>（χɡy˧˧χɡy˧˧）、ツァンラ語は<strong>khirkhir</strong>（kʰiɾkʰiɾ）だ。カヌリ語の<strong>dukurkur</strong>（dukurkur）は最後の音節を繰り返している。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"haw,tzo,kpf,qxs,tsj,kr\" data-word=\"round\">🗣 重ねて言う「丸い」を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"round\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/round"
+      },
+      {
+        "text": "\"rund\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/rund"
+      },
+      {
+        "text": "\"rotundus\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/rotundus"
+      },
+      {
+        "text": "\"rota\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/rota"
+      },
+      {
+        "text": "\"redondo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/redondo"
+      },
+      {
+        "text": "\"tondo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/tondo"
+      },
+      {
+        "text": "\"sinewealt\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sinewealt"
+      },
+      {
+        "text": "\"kringlóttur\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kringlóttur"
+      },
+      {
+        "text": "\"kringla\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kringla"
+      },
+      {
+        "text": "\"गोल\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/गोल"
+      },
+      {
+        "text": "\"poepoe\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/poepoe"
+      },
+      {
+        "text": "\"*krǫglъ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/krǫglъ"
+      },
+      {
+        "text": "\"*krǫgъ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/krǫgъ"
+      },
+      {
+        "text": "\"*krundis\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Celtic/krundis"
+      },
+      {
+        "text": "\"rotund\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/rotund"
+      }
+    ]
+  },
+  {
+    "id": "grease-thick-fattened-and-smeared",
+    "icon": "🧈",
+    "tags": [
+      "etymology",
+      "food"
+    ],
+    "title": {
+      "en": "Grease: Thick, Fattened and Smeared",
+      "ja": "脂：厚いもの、太らせたもの、塗るもの"
+    },
+    "summary": {
+      "en": "English grease comes from Latin crassus, “thick”, and English fat from a word for “fattened”. Elsewhere on the map fat is something smeared on, a Latin insult, or the same word as oil and petrol.",
+      "ja": "英語のgreaseはラテン語crassus「厚い」から、fatは「太らせた」という語から来た。地図のほかの場所では、脂は塗りつけるものであり、ラテン語の悪口であり、油やガソリンと同じ語でもある。"
+    },
+    "body": {
+      "en": "<p>On the map, the English cell for this word is <strong>fat</strong> (fæt), not grease. English took <em>grease</em> from French. Middle English <em>grece</em> came from Anglo-Norman <em>craisse</em>, from Vulgar Latin <em>*crassia</em>, a noun made from Latin <em>crassus</em>, “fat, thick”. The word has 348 cells on 17 routes, and 165 sit on the route “a word of its own”, where no shared source word has been assigned. Several of the named routes start from an adjective or a verb: something thick, something fattened, something smeared on.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"grease\" data-code=\"en\">🗺️ Show grease on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,fr,es,pt,de\" data-word=\"grease\">🗣 Compare five western European words</button></div><h3>Thick and fattened</h3><p>The Latin <em>crassus</em> route has 46 cells: French <strong>graisse</strong> (ɡʁɛs), Italian <strong>grasso</strong> (ˈɡrasso), Romanian <strong>grăsime</strong> (ɡrəˈsime), and <strong>grasa</strong> (ˈɡɾasa) in all 20 Spanish varieties on the map. The first senses Wiktionary gives for <em>crassus</em> are “dense, thick, solid”, as in <em>fīlum crassum</em>, a thick thread. Late Latin also wrote <em>grassus</em>, a form Wiktionary describes as influenced by <em>grossus</em>, “coarse, thick”. Spanish <em>grasa</em> comes from Vulgar Latin <em>grassa</em>.</p><p>Proto-Germanic <em>*faitaz</em> has 53 cells, more than any other named route. German <strong>Fett</strong> (fɛt), Dutch <strong>vet</strong> (vɛt), Swedish <strong>fett</strong> (fɛtː) and the 28 English varieties with <strong>fat</strong> are all here. The English adjective goes back to Old English <em>fǣtt</em>, “fatted”, from West Germanic <em>*faitid</em>, originally the past participle of <em>*faitijan</em>, “to make fat”, and Wiktionary derives the noun from the adjective. Further back, citing Kroonen’s Proto-Germanic dictionary, it traces <em>*faitaz</em> to a verb that probably meant “to give (fat to eat)” and then “to fatten up”. Five cells on this route are Sami, among them Northern Sami <strong>buoidi</strong> (ˈpuɔjti) and Skolt Sami <strong>puõi´dd</strong> (ˈpuəidʲːɘ). Wiktionary lists Proto-Samic <em>*puojtē</em> as a borrowing from <em>*faitaz</em> and derives <em>buoidi</em> from it.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,es,it,ro,de,nl,sv,se,sms\" data-word=\"grease\">🗣 Compare the thick and the fattened</button></div><h3>A blockhead in Portuguese</h3><p>Portuguese has its own route, six cells of <strong>gordura</strong>: (ɡuɾˈduɾɐ) in Portugal, (ɡoʁˈduɾɐ) in Brazil. Wiktionary analyses it as <em>gordo</em>, “fat”, plus the suffix <em>-ura</em>. <em>Gordo</em> comes from Latin <em>gurdus</em>, and in Latin that word was an insult: dolt, blockhead, oaf. Quintilian, in the <em>Institutio oratoria</em> (1.5.57), wrote: “Et gurdos, quos pro stolidis accipit vulgus, ex Hispania duxisse originem audivi.” He had heard that <em>gurdus</em>, which ordinary people used for a slow-witted person, came from Spain.</p><p>Spanish kept <em>gordo</em>, “fat”, from the same Latin word. For the substance, though, the Spanish cells say <strong>grasa</strong> and sit on the <em>crassus</em> route, and so does Galician <strong>graxa</strong> (ˈɡɾaʃa).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"pt,pt_br,es,gl\" data-word=\"grease\">🗣 Compare gordura and grasa</button></div><h3>Smeared on</h3><p>Proto-Slavic <em>*mastь</em> is built on the verb <em>*mazati</em>, “to smear”, and Wiktionary’s first sense for it is “ointment”. The route has six cells: Serbian <strong>маст</strong> (mâːst), Croatian <strong>mast</strong> (mâːst), Slovenian <strong>mast</strong> (maːst), Macedonian <strong>маст</strong> (mast) and Bosnian <strong>mast</strong> (maːst), and Bulgarian <strong>мазнина</strong> (mɐzniˈna), whose Proto-Slavic ancestor <em>*mazьnina</em> is listed among the relatives of <em>*mastь</em>.</p><p>Old English shows the link from the other end. Its cell is <strong>smeoru</strong> (ˈsmeoru), “fat, grease, suet, tallow”, and modern English <em>smear</em> descends from it. An Old English guide to monastic sign language tells a monk who wants butter or <em>smeoru</em> to stroke three fingers across the inside of his hand. Proto-Turkic <em>*yāg</em> may belong here too: Wiktionary says it is sometimes connected with <em>*yak-</em>, “to rub, to smear”. That route has six cells, among them Turkish <strong>yağ</strong> (jaː), Turkmen <strong>ýag</strong> (jaɣ) and Chuvash <strong>ҫу</strong> (ɕu).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sr,hr,sl,mk,bg,ang,tr,tk,cv\" data-word=\"grease\">🗣 Compare the smeared words</button></div><h3>Fat, oil and petrol</h3><p>Turkish <em>yağ</em> is first of all “oil”; Wiktionary lists “fat, grease” second. The definition of this word allows one that covers both fat and oil, and several cells use one. Proto-Bantu <em>*màkútà</em> is reconstructed as “oil; fat”, and its route has 15 cells. Swahili <strong>mafuta</strong> (maˈfuta) covers oil, grease and fat, and also fuel and petrol. Korean <strong>기름</strong> (kiɾɯm) works the same way: Wiktionary glosses it “oil”, then “petroleum”, then “gasoline”, with <em>기름값</em> for the price of gas. Thai <strong>มัน</strong> (man˧) is fat, grease, oil and tallow.</p><p>Japanese has one spoken word and three ways to write it. The cell is <strong>脂</strong> (abɯɾa). According to the <em>Digital Daijisen</em> dictionary, あぶら is written 油 for what is liquid at room temperature, mostly plant and mineral oils, 脂 for what is solid, mostly animal fat, and 膏 for the fat on meat. Cantonese uses that last character, <strong>膏</strong> (kou˥).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sw,zu,ln,tr,ko,th,ja,yue\" data-word=\"grease\">🗣 Compare words for fat and oil</button></div><p>Grease also turns into flattery. Tok Pisin <strong>gris</strong> (ɡris) comes from English <em>grease</em>, so its cell sits on the <em>crassus</em> route. It means “lipid” and also “flattery”; in Genesis 3:1 of the Tok Pisin Bible the snake beats every other animal at <em>tok gris</em>. The <em>Digital Daijisen</em> lists flattery as a third sense of Japanese あぶら, and explains it by what oil does when you pour it on a fire.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"tpi,ja,en\" data-word=\"grease\">🗣 Compare gris and abura</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>地図の英語のセルに入っているのは<strong>fat</strong>（fæt）で、greaseではない。英語の<em>grease</em>はフランス語から来た語だ。中英語の<em>grece</em>はアングロ・ノルマン語の<em>craisse</em>にさかのぼり、さらに俗ラテン語<em>*crassia</em>、つまりラテン語<em>crassus</em>「太った、厚い」から作られた名詞にたどりつく。この語のセルは348、系統は17あり、そのうち165セルは「独自の語」の系統で、共通の語源がまだ割り当てられていない。名前のついた系統のいくつかは、形容詞か動詞から出発している。厚いもの、太らせたもの、塗りつけるものである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"grease\" data-code=\"en\">🗺️ 地図で脂を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,fr,es,pt,de\" data-word=\"grease\">🗣 西ヨーロッパの五つの語を比べる</button></div><h3>厚いもの、太らせたもの</h3><p>ラテン語<em>crassus</em>の系統は46セルある。フランス語<strong>graisse</strong>（ɡʁɛs）、イタリア語<strong>grasso</strong>（ˈɡrasso）、ルーマニア語<strong>grăsime</strong>（ɡrəˈsime）、それに地図にあるスペイン語20変種すべての<strong>grasa</strong>（ˈɡɾasa）だ。ウィクショナリーが<em>crassus</em>の最初に挙げる意味は「濃い、厚い、固い」で、用例に<em>fīlum crassum</em>「太い糸」がある。後期ラテン語には<em>grassus</em>という書き方もあり、ウィクショナリーはこれを<em>grossus</em>「粗い、厚い」の影響を受けた形としている。スペイン語<em>grasa</em>は俗ラテン語<em>grassa</em>から来た。</p><p>ゲルマン祖語<em>*faitaz</em>は53セルで、名前のついた系統のなかで最も多い。ドイツ語<strong>Fett</strong>（fɛt）、オランダ語<strong>vet</strong>（vɛt）、スウェーデン語<strong>fett</strong>（fɛtː）、そして<strong>fat</strong>と言う英語の28変種がここに入る。英語の形容詞fatは古英語<em>fǣtt</em>「肥えさせた」にさかのぼる。そのもとの西ゲルマン祖語<em>*faitid</em>は、もともと<em>*faitijan</em>「太らせる」の過去分詞だった。ウィクショナリーは名詞のfatをこの形容詞から導いている。さらにさかのぼると、ウィクショナリーはクローネンのゲルマン祖語語源辞典を引いて、<em>*faitaz</em>のもとの動詞はおそらく「（食べる脂を）与える」、そこから「太らせる」を意味したとしている。この系統の5セルはサーミ語で、北サーミ語<strong>buoidi</strong>（ˈpuɔjti）やスコルト・サーミ語<strong>puõi´dd</strong>（ˈpuəidʲːɘ）がある。ウィクショナリーはサーミ祖語<em>*puojtē</em>を<em>*faitaz</em>からの借用とし、<em>buoidi</em>をその子孫としている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,es,it,ro,de,nl,sv,se,sms\" data-word=\"grease\">🗣 厚いものと太らせたものを比べる</button></div><h3>ポルトガル語の「まぬけ」</h3><p>ポルトガル語は独自の系統をもつ。<strong>gordura</strong>の6セルで、ポルトガルでは（ɡuɾˈduɾɐ）、ブラジルでは（ɡoʁˈduɾɐ）と発音する。ウィクショナリーはこれを<em>gordo</em>「太った」に接尾辞<em>-ura</em>がついた形と分析している。<em>gordo</em>のもとはラテン語<em>gurdus</em>で、ラテン語では悪口だった。でくのぼう、まぬけ、うすのろの意味である。クインティリアヌスは『弁論家の教育』（1.5.57）にこう書いている。「Et gurdos, quos pro stolidis accipit vulgus, ex Hispania duxisse originem audivi.」庶民が鈍い人の意味で使う<em>gurdus</em>はスペインから来たと聞いた、というのだ。</p><p>スペイン語も同じラテン語から<em>gordo</em>「太った」を受け継いだ。ところが物質としての脂になると、スペイン語のセルは<strong>grasa</strong>で、<em>crassus</em>の系統に入る。ガリシア語の<strong>graxa</strong>（ˈɡɾaʃa）も同じ系統だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"pt,pt_br,es,gl\" data-word=\"grease\">🗣 gorduraとgrasaを比べる</button></div><h3>塗りつけるもの</h3><p>スラヴ祖語<em>*mastь</em>は動詞<em>*mazati</em>「塗る」から作られた語で、ウィクショナリーが最初に挙げる意味は「軟膏」だ。この系統は6セルある。セルビア語<strong>маст</strong>（mâːst）、クロアチア語<strong>mast</strong>（mâːst）、スロベニア語<strong>mast</strong>（maːst）、マケドニア語<strong>маст</strong>（mast）、ボスニア語<strong>mast</strong>（maːst）、そしてブルガリア語<strong>мазнина</strong>（mɐzniˈna）だ。ブルガリア語の語のもとになったスラヴ祖語<em>*mazьnina</em>は、<em>*mastь</em>の関連語に挙がっている。</p><p>古英語では、この結びつきが逆の側から見える。セルは<strong>smeoru</strong>（ˈsmeoru）で「脂肪、脂、牛脂、獣脂」を意味し、現代英語の<em>smear</em>はこの語の子孫である。修道院の手話を説明した古英語の手引きには、バターか<em>smeoru</em>がほしければ三本の指で手のひらの内側をなでよ、とある。テュルク祖語<em>*yāg</em>もこの仲間かもしれない。ウィクショナリーによると、この語は<em>*yak-</em>「こする、塗る」と結びつけられることがある。この系統は6セルで、トルコ語<strong>yağ</strong>（jaː）、トルクメン語<strong>ýag</strong>（jaɣ）、チュヴァシ語<strong>ҫу</strong>（ɕu）などがある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sr,hr,sl,mk,bg,ang,tr,tk,cv\" data-word=\"grease\">🗣 塗るものの語を比べる</button></div><h3>脂、油、ガソリン</h3><p>トルコ語の<em>yağ</em>は、まず「油」である。ウィクショナリーは「脂肪、脂」を二番目に挙げている。この語の定義は脂と油を一語で言う語も認めていて、そういうセルがいくつもある。バントゥー祖語<em>*màkútà</em>は「油、脂」と再建され、その系統は15セルある。スワヒリ語<strong>mafuta</strong>（maˈfuta）は油も脂も指し、燃料やガソリンにも使う。韓国語<strong>기름</strong>（kiɾɯm）も同じで、ウィクショナリーの語義は「油」「石油」「ガソリン」の順に並び、<em>기름값</em>はガソリン代のことである。タイ語<strong>มัน</strong>（man˧）は脂肪、脂、油、獣脂のすべてを指す。</p><p>日本語は話し言葉では一語で、書き方が三つある。セルは<strong>脂</strong>（abɯɾa）だ。『デジタル大辞泉』によれば、あぶらは常温で液体のもの（主に植物性・鉱物性）を「油」、固体のもの（主に動物性）を「脂」、肉のあぶらを「膏」と書き分ける。広東語はその最後の字を使い、<strong>膏</strong>（kou˥）と言う。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sw,zu,ln,tr,ko,th,ja,yue\" data-word=\"grease\">🗣 脂と油の語を比べる</button></div><p>脂はお世辞にもなる。トク・ピシン語<strong>gris</strong>（ɡris）は英語<em>grease</em>から来た語なので、セルは<em>crassus</em>の系統に入っている。意味は「脂質」と「お世辞」だ。トク・ピシン語訳聖書の創世記3章1節では、蛇がほかのどの動物よりも<em>tok gris</em>に長けている。『デジタル大辞泉』も日本語のあぶらの三番目の意味に「おせじ、へつらい」を挙げ、火に油を注ぐとよく燃えるところからと説明している。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"tpi,ja,en\" data-word=\"grease\">🗣 grisとあぶらを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"grease\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/grease"
+      },
+      {
+        "text": "\"fat\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fat"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/faitaz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/faitaz"
+      },
+      {
+        "text": "\"buoidi\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/buoidi"
+      },
+      {
+        "text": "\"crassus\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/crassus"
+      },
+      {
+        "text": "\"grassus\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/grassus"
+      },
+      {
+        "text": "\"grasa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/grasa"
+      },
+      {
+        "text": "\"gordura\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/gordura"
+      },
+      {
+        "text": "\"gordo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/gordo"
+      },
+      {
+        "text": "\"gurdus\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/gurdus"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Slavic/mastь\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/mastь"
+      },
+      {
+        "text": "\"smeoru\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/smeoru"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/yāg\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yāg"
+      },
+      {
+        "text": "\"yağ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/yağ"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Bantu/màkútà\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/màkútà"
+      },
+      {
+        "text": "\"mafuta\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/mafuta"
+      },
+      {
+        "text": "\"기름\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/기름"
+      },
+      {
+        "text": "\"มัน\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/มัน"
+      },
+      {
+        "text": "\"gris\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/gris"
+      },
+      {
+        "text": "あぶら【油／脂／膏】. デジタル大辞泉 (Shogakukan), via Kotobank, accessed 2026.",
+        "url": "https://kotobank.jp/word/%E6%B2%B9-25543"
+      }
+    ]
+  },
+  {
+    "id": "flower-flour-bloom-and-blossom",
+    "icon": "🌸",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Flower: Flour, Bloom and Blossom",
+      "ja": "花：flour、bloom、blossom"
+    },
+    "summary": {
+      "en": "English flour was spelled flower until about 1830: the finest part of the grain. Latin flōs, Germanic bloom and Celtic bláth share one root, while Malay and Thai flowers also earn interest.",
+      "ja": "英語のflourは1830年ごろまでflowerと書かれ、穀物のいちばん細かい部分、つまり「花」を指していた。ラテン語flōs、ゲルマン語のbloom、ケルト語のbláthは一つの語根から出ている。マレー語とタイ語では、花が利子にもなる。"
+    },
+    "body": {
+      "en": "<p>Until about 1830, English wrote flour as <em>flower</em>. The two were one word: flour was the flower of the grain, the “finest portion of ground grain”, as Wiktionary puts it, and French still says <em>fleur de farine</em>. Both go back to Middle English <em>flour</em>, from Anglo-Norman <em>flur</em> and Latin <em>flōrem</em>. The French word partly pushed aside the Old English one, <strong>blōstma</strong> (ˈbloːstmɑ), which lives on as <em>blossom</em>. The two are cognate, so English says flower with a borrowed word and blossom with an inherited one from the same root.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"flower\" data-code=\"en\">🗺️ Show flower on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,ang,la,fr\" data-word=\"flower\">🗣 Compare flower, blōstma and flōs</button></div><h3>One root, three routes</h3><p>Wiktionary traces Latin <strong>flōs</strong> (floːs), Proto-Germanic <em>*blōmô</em> and Proto-Celtic <em>*blātus</em> to one Proto-Indo-European root, <em>*bʰleh₃-</em>, “to bloom, to thrive”. The Latin route is the largest named route on the map, with 98 cells, though 28 of them are varieties of English and 21 of Spanish. French says <strong>fleur</strong> (flœʁ), Italian <strong>fiore</strong> (ˈfjoːre) and Romanian <strong>floare</strong> (ˈflo̯are). Sicilian <strong>ciuri</strong> (ˈçuri) has no l left at all, and Tok Pisin <strong>plaua</strong> was taken from English.</p><p>The Germanic route has 26 cells. Its word, <em>*blōmô</em>, was built on <em>*blōaną</em>, “to bloom”: German <strong>Blume</strong> (ˈbluːmə), Dutch <strong>bloem</strong> (blum), Swedish <strong>blomma</strong> (ˈblʊmːa), Icelandic <strong>blóm</strong> (plouːm). In English it is <em>bloom</em>. Danish and Norwegian say <strong>blomst</strong>, from Old Norse <em>blómstr</em>, a relative of <em>blossom</em>. The map leaves them, with Old English <em>blōstma</em>, among the 244 of 533 cells that have no named route.</p><p>The Celtic route has five cells: Old Irish <strong>bláth</strong> (blaːθ), Irish <strong>bláth</strong> (bˠl̪ˠɑː), Manx <strong>blaa</strong> (blɛː), Cornish <strong>bleujen</strong> (ˈblœːdʒɛn) and Welsh <strong>blodyn</strong> (ˈblɔdɨn). Welsh built <em>blodyn</em> by adding <em>-yn</em> to an old plural, <em>blawd</em>, “flowers”. Welsh also has a second <em>blawd</em>, which means flour. It comes from Proto-Celtic <em>*mlātos</em>, from a root for grinding. So Welsh reached the English pair by its own road: two roots, one sound.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,ro,scn,tpi,de,nl,sv,is,da,no,sga,ga,gv,kw,cy\" data-word=\"flower\">🗣 Compare the bloom words</button></div><h3>花 and 꽃</h3><p>Forty-two cells use Chinese 花 (<em>huā</em>): Mandarin <strong>花</strong> (xwa˥), Cantonese <strong>花</strong> (faː˥), Taiwanese Hokkien <strong>花</strong> (hue˦˦), Vietnamese <strong>hoa</strong> (hwaː˧) and Zhuang <strong>va</strong> (βa˨˦). Wiktionary calls the word’s origin unclear. Before the Han dynasty it was written 𠌶 or 華, and 華, Old Chinese *ɡʷraː, “to flower”, is a derivative of it. Central and Southern Vietnamese use another word, <strong>bông</strong> (ɓəwŋ͡m˧).</p><p>Japanese 花 (<em>hana</em>) has 13 cells and comes from Proto-Japonic <em>*pana</em>. Wiktionary gives the change as /pana/ → /fana/ → /hana/, and the map shows all three steps: Old Japanese <strong>花</strong> (pana), Heian Japanese <strong>花</strong> (ɸana) and Tokyo <strong>花</strong> (hana). In the Ryukyus, Miyako and Yaeyama still say <strong>花</strong> (pana). Korean <strong>꽃</strong> (k͈ot̚) is a native word, cognate with Jeju <strong>고장</strong> (kodʑaŋ). It appears in hangul as Middle Korean <strong>곶</strong> (kots) in the Yongbi eocheon’ga of 1447, and earlier, in the Jīlín lèishì (鷄林類事) of 1103, it was written with the Chinese character 骨.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,nan,vi,vi_c,vi_s,za,ojp,ja_heian,ja,ja_mvi,ja_rys,ko,ko_mid,ko_jeju\" data-word=\"flower\">🗣 Compare 花, hana and 꽃</button></div><h3>Interest, children and smallpox</h3><p>Malay and Indonesian <strong>bunga</strong> (ˈbuŋa) come from Proto-Malayo-Polynesian <em>*buŋa</em>, a route of 16 cells. Wiktionary gives <em>bunga</em> a second sense, the interest on a loan. Thai does the same. Its <strong>ดอกไม้</strong> (dɔːk˨˩maːj˦˥) is ดอก, “flower”, plus ไม้, “plant”, as in Lao <strong>ດອກໄມ້</strong> (dɔːk˧˩ maj˥˨). Interest is ดอกเบี้ย, ดอก plus เบี้ย, a cowrie shell or a small sum of money, and in speech ดอก alone will do. Hawaiian <strong>pua</strong> (pua) is the same <em>*buŋa</em>, and it also means a child, a descendant, or the young of fish.</p><p>Turkish <strong>çiçek</strong> (tʃiˈtʃec) leads a route of 19 cells from Proto-Turkic <em>*čeček</em>, which reaches Mongolian <strong>цэцэг</strong> (tsʰetsək). In Turkish, <em>çiçek</em> is also the name of smallpox. Amharic <strong>አበባ</strong> (abəba) is in a capital’s name. In 1886, Empress Taytu Betul named the new city below Entoto Addis Ababa, “new flower”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ms,id,haw,th,lo,tr,mn,am\" data-word=\"flower\">🗣 Compare bunga, ดอกไม้, çiçek and አበባ</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語は1830年ごろまで、小麦粉のflourを<em>flower</em>と書いていた。二つはもともと一つの語で、小麦粉とは穀物の「花」、ウィクショナリーの言い方では「挽いた穀物のいちばん細かい部分」のことだった。フランス語はいまも<em>fleur de farine</em>と言う。どちらも中英語の<em>flour</em>にさかのぼり、その先はアングロ・ノルマン語<em>flur</em>、ラテン語<em>flōrem</em>だ。このフランス語が入ってきて、古英語の<strong>blōstma</strong>（ˈbloːstmɑ）を半ば押しのけた。古英語のほうは<em>blossom</em>として残っている。二つは同じ語根から出ているので、英語は花を借りた語でflowerと言い、受け継いだ語でblossomと言っていることになる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"flower\" data-code=\"en\">🗺️ 地図で花を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,ang,la,fr\" data-word=\"flower\">🗣 flower、blōstma、flōsを比べる</button></div><h3>一つの語根、三つの系統</h3><p>ウィクショナリーは、ラテン語<strong>flōs</strong>（floːs）、ゲルマン祖語<em>*blōmô</em>、ケルト祖語<em>*blātus</em>を、印欧祖語の一つの語根<em>*bʰleh₃-</em>「咲く、栄える」にさかのぼらせている。地図で名前のついた系統のうち最大なのはラテン語の系統で、98セルある。ただし28セルは英語の変種、21セルはスペイン語の変種だ。フランス語は<strong>fleur</strong>（flœʁ）、イタリア語は<strong>fiore</strong>（ˈfjoːre）、ルーマニア語は<strong>floare</strong>（ˈflo̯are）。シチリア語<strong>ciuri</strong>（ˈçuri）にはもうlが残っていない。トク・ピシン<strong>plaua</strong>は英語から取った語である。</p><p>ゲルマン語の系統は26セル。<em>*blōmô</em>は<em>*blōaną</em>「咲く」から作られた語で、ドイツ語<strong>Blume</strong>（ˈbluːmə）、オランダ語<strong>bloem</strong>（blum）、スウェーデン語<strong>blomma</strong>（ˈblʊmːa）、アイスランド語<strong>blóm</strong>（plouːm）がこれを受け継いだ。英語ではこれが<em>bloom</em>になった。デンマーク語とノルウェー語の<strong>blomst</strong>は古ノルド語<em>blómstr</em>から来ていて、<em>blossom</em>の親戚にあたる。地図はこの二つを古英語<em>blōstma</em>とともに、名前のついた系統をもたない244セル（全533セル中）に入れている。</p><p>ケルト語の系統は5セルで、古アイルランド語<strong>bláth</strong>（blaːθ）、アイルランド語<strong>bláth</strong>（bˠl̪ˠɑː）、マン島語<strong>blaa</strong>（blɛː）、コーンウォール語<strong>bleujen</strong>（ˈblœːdʒɛn）、ウェールズ語<strong>blodyn</strong>（ˈblɔdɨn）がある。ウェールズ語の<em>blodyn</em>は、古い複数形<em>blawd</em>「花々」に<em>-yn</em>をつけて単数にした語だ。ところがウェールズ語にはもう一つ<em>blawd</em>があり、こちらは小麦粉を指す。ケルト祖語<em>*mlātos</em>から来た語で、「挽く」を表す語根にさかのぼる。語根は二つ、音は一つ。ウェールズ語は英語とは別の道をたどって、花と粉の組み合わせに行き着いた。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,ro,scn,tpi,de,nl,sv,is,da,no,sga,ga,gv,kw,cy\" data-word=\"flower\">🗣 「咲く」の語を比べる</button></div><h3>花と꽃</h3><p>42セルが中国語の「花」を使う。標準中国語<strong>花</strong>（xwa˥）、広東語<strong>花</strong>（faː˥）、台湾の閩南語<strong>花</strong>（hue˦˦）、ベトナム語<strong>hoa</strong>（hwaː˧）、チワン語<strong>va</strong>（βa˨˦）である。ウィクショナリーはこの語の起源を不明としている。漢代より前は𠌶や華と書かれ、上古音*ɡʷraːで「花が咲く」を意味する「華」はこの語からの派生語だという。ベトナム語でも中部と南部は別の語<strong>bông</strong>（ɓəwŋ͡m˧）を使う。</p><p>日本語の花（はな）は13セルで、日琉祖語<em>*pana</em>にさかのぼる。ウィクショナリーは/pana/ → /fana/ → /hana/という変化を示していて、地図でもその三段階が見える。上代日本語<strong>花</strong>（pana）、平安時代の<strong>花</strong>（ɸana）、東京の<strong>花</strong>（hana）だ。琉球の宮古と八重山では、いまも<strong>花</strong>（pana）と言う。韓国語の<strong>꽃</strong>（k͈ot̚）は固有語で、済州の<strong>고장</strong>（kodʑaŋ）と同源だ。ハングルでは1447年の『龍飛御天歌』に中期朝鮮語<strong>곶</strong>（kots）として現れ、それより前、1103年の『鶏林類事』には漢字の「骨」で書きとめられている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,nan,vi,vi_c,vi_s,za,ojp,ja_heian,ja,ja_mvi,ja_rys,ko,ko_mid,ko_jeju\" data-word=\"flower\">🗣 花・はな・꽃を比べる</button></div><h3>利子と子どもと天然痘</h3><p>マレー語とインドネシア語の<strong>bunga</strong>（ˈbuŋa）は、マレー・ポリネシア祖語<em>*buŋa</em>から来た。この系統は16セルある。ウィクショナリーによると、<em>bunga</em>には借金の利子という意味もある。タイ語も同じだ。タイ語の<strong>ดอกไม้</strong>（dɔːk˨˩maːj˦˥）はดอก「花」にไม้「植物」を足した語で、ラオス語<strong>ດອກໄມ້</strong>（dɔːk˧˩ maj˥˨）も同じ形をしている。利子はดอกเบี้ยと言い、ดอกに、子安貝や小銭を指すเบี้ยを足したものだ。話し言葉ではดอกだけでも利子になる。ハワイ語<strong>pua</strong>（pua）も同じ<em>*buŋa</em>から来ていて、子ども、子孫、魚の稚魚も意味する。</p><p>トルコ語<strong>çiçek</strong>（tʃiˈtʃec）は、テュルク祖語<em>*čeček</em>から出た19セルの系統の一つで、この系統はモンゴル語<strong>цэцэг</strong>（tsʰetsək）にまで届いている。トルコ語の<em>çiçek</em>は天然痘の名前でもある。アムハラ語の<strong>አበባ</strong>（abəba）は首都の名前に入っている。1886年、皇后タイトゥ・ベトゥルはエントト山のふもとにできた新しい町をアディスアベバ、「新しい花」と名づけた。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ms,id,haw,th,lo,tr,mn,am\" data-word=\"flower\">🗣 bunga、ดอกไม้、çiçek、አበባ を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"flour\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/flour"
+      },
+      {
+        "text": "\"flower\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/flower"
+      },
+      {
+        "text": "\"blossom\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/blossom"
+      },
+      {
+        "text": "\"*bʰleh₃-\". Wiktionary (Proto-Indo-European), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/b%CA%B0leh%E2%82%83-"
+      },
+      {
+        "text": "\"*blōmô\". Wiktionary (Proto-Germanic), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/bl%C5%8Dm%C3%B4"
+      },
+      {
+        "text": "\"blomst\". Wiktionary (Danish, Norwegian Bokmål), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/blomst"
+      },
+      {
+        "text": "\"*blātus\". Wiktionary (Proto-Celtic), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Celtic/bl%C4%81tus"
+      },
+      {
+        "text": "\"blawd\" and \"blodyn\". Wiktionary (Welsh), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/blawd"
+      },
+      {
+        "text": "\"花\". Wiktionary (Chinese, Japanese), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E8%8A%B1"
+      },
+      {
+        "text": "\"꽃\". Wiktionary (Korean), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%EA%BD%83"
+      },
+      {
+        "text": "\"bunga\". Wiktionary (Malay, Indonesian), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/bunga"
+      },
+      {
+        "text": "\"ดอกไม้\", \"ดอก\", \"ดอกเบี้ย\", \"เบี้ย\". Wiktionary (Thai), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E0%B8%94%E0%B8%AD%E0%B8%81"
+      },
+      {
+        "text": "\"pua\". Wiktionary (Hawaiian), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/pua"
+      },
+      {
+        "text": "\"çiçek\". Wiktionary (Turkish), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%C3%A7i%C3%A7ek"
+      },
+      {
+        "text": "\"Addis Ababa\". Wikipedia, accessed 2026.",
+        "url": "https://en.wikipedia.org/wiki/Addis_Ababa"
+      }
+    ]
+  },
+  {
+    "id": "grass-hierba-grama-zacate",
+    "icon": "🌿",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Grass: Hierba, Grama, Zacate",
+      "ja": "草：hierba、grama、zacate"
+    },
+    "summary": {
+      "en": "Spanish says hierba in Spain, grama in the Caribbean and zacate in Central America: two words from Latin and one from Nahuatl. In the Germanic languages grass is related to grow and green, and in the Urals it goes back, through Indo-Iranian, to a word for thorn.",
+      "ja": "スペイン語の草は、スペインではhierba、カリブ海ではgrama、中米ではzacateになる。二つはラテン語、一つはナワトル語から来た。ゲルマン語の草は「育つ」「緑」と同じ一族で、ウラル地方の草はインド・イラン語を経て「とげ」を表す語にさかのぼる。"
+    },
+    "body": {
+      "en": "<p>The Spanish word for grass depends on where you ask. In Spain it is <strong>hierba</strong> (ˈʝeɾβa). In Cuba, the Dominican Republic, Puerto Rico and Venezuela the map has <strong>grama</strong> (ˈɡɾama). In Costa Rica, Honduras and Nicaragua it is <strong>zacate</strong> (saˈkate). Wiktionary adds a fourth, <em>pasto</em>, for Mexico, Colombia, Peru, Bolivia and the Southern Cone. The three words on the map come from three different sources: two Latin words and one Nahuatl word. Grass has 485 cells. 232 of them sit on 18 named routes, and the other 253 are words of their own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"grass\" data-code=\"es\">🗺️ Show grass on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,es_an,es_cu,es_do,es_pr,es_ve,es_cr,es_hn,es_ni\" data-word=\"grass\">🗣 Compare hierba, grama and zacate</button></div><h3>Two Latin words</h3><p>Latin had two words for grass. The map's Latin cell is <strong>herba</strong> (ˈherba), whose first sense in Wiktionary is \"grass, herbage\". Its route is the larger, with 30 cells: French <strong>herbe</strong> (ɛʁb), Italian <strong>erba</strong> (ˈɛrba), Romanian <strong>iarbă</strong> (ˈjarbə), and Spanish <em>hierba</em>, which came through Old Spanish <strong>yerva</strong> (ˈʝeɾβa). Haitian Creole <strong>zèb</strong> (zɛb) is on the route as well. Wiktionary derives it from the French plural <em>herbes</em>. In <em>les herbes</em> the final s of <em>les</em> is pronounced z before the vowel, and Haitian took that z as the start of the word.</p><p>The other word was <em>grāmen</em>. Spanish <em>grama</em> is inherited from its plural, <em>grāmina</em>. In Portuguese the first sense of <em>grama</em> is Bermuda grass, and Wiktionary labels the sense \"grass\" as Brazilian. The Brazil cell is <strong>grama</strong> (ˈɡɾɐ̃mɐ). The route has 6 cells: the four Caribbean and Venezuelan ones, Brazil, and Fala, a small Romance language of Extremadura in Spain.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,ro,es,osp,ht,es_cu,pt_br,fax\" data-word=\"grass\">🗣 Compare herba and grāmen</button></div><h3>From Nahuatl to Zamboanga</h3><p>Classical Nahuatl <em>zacatl</em> meant \"dry weeds or grass, especially when used as fodder; hay\". Wiktionary, citing Stubbs's Uto-Aztecan word list, traces it back to a Proto-Uto-Aztecan word for willow. Spanish borrowed it as <em>zacate</em>, and Wiktionary tags that word for Mexico, Central America, the Philippines, California, New Mexico and Texas. Among its related terms it lists the place name Zacatecas.</p><p>The route has 6 cells. Three are the Central American Spanish ones. Two are Nahuan: Western Huasteca Nahuatl <strong>sakatl</strong> (ˈsakatɬ) and Pipil <strong>sakat</strong> (ˈsakat) of El Salvador. The sixth is across the Pacific. Chavacano, the Spanish-based creole of Zamboanga in the Philippines, says <strong>zacate</strong> (saˈkate), from Spanish <em>zacate</em>. Eastern Huasteca Nahuatl uses another word, <strong>xihuitl</strong> (ˈʃiwitɬ). Its own <em>zacatl</em> means straw or hay.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es_cr,es_hn,es_ni,nhw,ppl,cbk,nhe\" data-word=\"grass\">🗣 Compare zacate and sakatl</button></div><h3>Grass that grows</h3><p>The largest route is Proto-Germanic <em>*grasą</em>, with 58 cells: English <strong>grass</strong> (ɡɹɑːs), German <strong>Gras</strong> (ɡʁaːs), Swedish <strong>gräs</strong> (ɡrɛːs), Yiddish <strong>גראָז</strong> (ɡrɔz). Wiktionary builds <em>*grasą</em> on the same root as <em>*grōaną</em>, \"to grow\", and <em>*grōniz</em>, \"green\": PIE <em>*gʰreh₁-</em>, \"to grow, become green\". Grass, grow and green are one family.</p><p>Five of the cells are Saami. Wiktionary reconstructs the borrowed form as Proto-Samic <em>*(k)rāsē</em>. Lule Sami <strong>rásse</strong> (ˈrasːɛ) means grass and also flower. Skolt Sami <strong>rääʹss</strong> (ˈraːsʲːɘ) means grass or plant, and Kildin Sami <strong>ра̄ссь</strong> (raːɕː) is fresh, lush grass, greenery or a flower. South Saami <strong>kraesie</strong> (ˈkræːsiɛ) keeps the k. English carried the word further. Tok Pisin has <strong>gras</strong> (ɡras), Sranan <strong>grasi</strong> (ˈɡrasi), Saramaccan <strong>gaási</strong> (ɡaási) and Jamaican Creole <strong>graas</strong> (ɡɹaːs).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,sv,yi,smj,sms,sjd,sma,tpi,srn,srm,jam\" data-word=\"grass\">🗣 Compare grass, rásse and gras</button></div><h3>A thorn that became hay</h3><p>A smaller route starts with a sharp point. Wiktionary glosses PIE <em>*tr̥nós</em> as \"sharp, stiff\" and \"thorn\". In Germanic it gave English <em>thorn</em>. In Indo-Iranian it became grass: Sanskrit <strong>तृणम्</strong> (tr̩ɳɐm), Pali <strong>tiṇa</strong> (tiɳa), Sinhala <strong>තණකොළ</strong> (taɳəkoɭə). The route has 8 cells, and three of them are not Indo-European. An Indo-Iranian form was borrowed into the Permic languages of the Urals. Komi-Zyrian says <strong>турун</strong> (ˈturun), Komi-Permyak <strong>турун</strong> (turun) and Udmurt <strong>турын</strong> (tuˈrɨn). For the Komi-Permyak and Udmurt words Wiktionary gives two senses, grass and hay.</p><p>Finnish has a word from the same borrowing, <em>taarna</em>, but it names a sedge: the saw-sedge <em>Cladium mariscus</em> and the rest of its genus. For grass, the Finnish cell is <strong>ruoho</strong> (ˈruoho).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,h_vedic,pi_edu,si,kpv,koi,udm,fi\" data-word=\"grass\">🗣 Compare तृणम् and турун</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>スペイン語で草を何と言うかは、どこで聞くかで変わる。スペインでは<strong>hierba</strong>（ˈʝeɾβa）だ。キューバ、ドミニカ共和国、プエルトリコ、ベネズエラのセルは<strong>grama</strong>（ˈɡɾama）だ。コスタリカ、ホンジュラス、ニカラグアでは<strong>zacate</strong>（saˈkate）になる。ウィクショナリーはさらに4つめとして、メキシコ、コロンビア、ペルー、ボリビア、南米南部の<em>pasto</em>を挙げている。地図にある3語は出どころがそれぞれ違い、二つはラテン語、一つはナワトル語から来た。草の地図は485セルある。そのうち232セルが18の名前つきの系統に入り、残る253セルは固有の語である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"grass\" data-code=\"es\">🗺️ 地図で草を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,es_an,es_cu,es_do,es_pr,es_ve,es_cr,es_hn,es_ni\" data-word=\"grass\">🗣 hierba・grama・zacateを比べる</button></div><h3>ラテン語の二つの語</h3><p>ラテン語には草を表す語が二つあった。地図のラテン語のセルは<strong>herba</strong>（ˈherba）で、ウィクショナリーの第一義は「草、草本」である。大きいのはこちらの系統で、30セルある。フランス語<strong>herbe</strong>（ɛʁb）、イタリア語<strong>erba</strong>（ˈɛrba）、ルーマニア語<strong>iarbă</strong>（ˈjarbə）、そして古スペイン語<strong>yerva</strong>（ˈʝeɾβa）を経たスペイン語の<em>hierba</em>だ。ハイチ・クレオール語の<strong>zèb</strong>（zɛb）もこの系統に入る。ウィクショナリーによれば、もとはフランス語の複数形<em>herbes</em>である。<em>les herbes</em>と言うと、<em>les</em>の語末のsが母音の前でzと発音される。ハイチ・クレオール語はそのzを語の頭として取りこんだ。</p><p>もう一つの語は<em>grāmen</em>だ。スペイン語の<em>grama</em>は、その複数形<em>grāmina</em>を受け継いでいる。ポルトガル語では<em>grama</em>の第一義はギョウギシバで、「草」の意味にはウィクショナリーがブラジルのラベルをつけている。ブラジルのセルは<strong>grama</strong>（ˈɡɾɐ̃mɐ）である。この系統は6セルで、カリブ海とベネズエラの4セル、ブラジル、それにスペインのエストレマドゥーラで話される小さなロマンス語、ファラ語からなる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,ro,es,osp,ht,es_cu,pt_br,fax\" data-word=\"grass\">🗣 herbaとgrāmenを比べる</button></div><h3>ナワトル語からサンボアンガへ</h3><p>古典ナワトル語の<em>zacatl</em>は「枯れた雑草や草、特に飼い葉にするもの。干し草」を指した。ウィクショナリーはスタッブズのユト・アステカ語彙集を引き、さらにさかのぼってユト・アステカ祖語の「ヤナギ」を表す語に結びつけている。スペイン語はこれを<em>zacate</em>として借りた。ウィクショナリーはこの語にメキシコ、中米、フィリピン、カリフォルニア、ニューメキシコ、テキサスのラベルをつけ、関連語に地名のサカテカスを挙げている。</p><p>この系統は6セルある。三つは中米のスペイン語だ。二つはナワ系の言語で、西ワステカ・ナワトル語の<strong>sakatl</strong>（ˈsakatɬ）と、エルサルバドルのピピル語の<strong>sakat</strong>（ˈsakat）である。最後の一つは太平洋の向こうにある。フィリピンのサンボアンガで話されるスペイン語系クレオール、チャバカノ語は<strong>zacate</strong>（saˈkate）と言い、これはスペイン語の<em>zacate</em>から来ている。一方、東ワステカ・ナワトル語のセルは別の語、<strong>xihuitl</strong>（ˈʃiwitɬ）だ。この言語の<em>zacatl</em>は、わらや干し草を指す。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es_cr,es_hn,es_ni,nhw,ppl,cbk,nhe\" data-word=\"grass\">🗣 zacateとsakatlを比べる</button></div><h3>育つもの、緑のもの</h3><p>最大の系統はゲルマン祖語<em>*grasą</em>で、58セルある。英語<strong>grass</strong>（ɡɹɑːs）、ドイツ語<strong>Gras</strong>（ɡʁaːs）、スウェーデン語<strong>gräs</strong>（ɡrɛːs）、イディッシュ語<strong>גראָז</strong>（ɡrɔz）などだ。ウィクショナリーによれば、<em>*grasą</em>は「育つ」の<em>*grōaną</em>や「緑の」の<em>*grōniz</em>と同じ語根から作られた。その語根は印欧祖語<em>*gʰreh₁-</em>「育つ、緑になる」である。英語のgrass、grow、greenは同じ一族ということになる。</p><p>このうち5セルはサーミ語だ。借用された形を、ウィクショナリーはサーミ祖語<em>*(k)rāsē</em>と再建している。ルレ・サーミ語<strong>rásse</strong>（ˈrasːɛ）は草のほかに花も指す。スコルト・サーミ語<strong>rääʹss</strong>（ˈraːsʲːɘ）は草や植物、キルディン・サーミ語<strong>ра̄ссь</strong>（raːɕː）はみずみずしい草、緑の草木、花を指す。南サーミ語<strong>kraesie</strong>（ˈkræːsiɛ）にはkが残っている。英語はこの語をさらに遠くへ運んだ。トク・ピシン語は<strong>gras</strong>（ɡras）、スラナン語は<strong>grasi</strong>（ˈɡrasi）、サラマッカ語は<strong>gaási</strong>（ɡaási）、ジャマイカ・クレオール語は<strong>graas</strong>（ɡɹaːs）である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,sv,yi,smj,sms,sjd,sma,tpi,srn,srm,jam\" data-word=\"grass\">🗣 grass・rásse・grasを比べる</button></div><h3>とげが干し草になるまで</h3><p>もっと小さな系統は、とがった先から始まる。ウィクショナリーは印欧祖語<em>*tr̥nós</em>に「鋭い、硬い」と「とげ」の訳をつけている。ゲルマン語ではこれが英語の<em>thorn</em>「とげ」になった。インド・イラン語では草になり、サンスクリット語<strong>तृणम्</strong>（tr̩ɳɐm）、パーリ語<strong>tiṇa</strong>（tiɳa）、シンハラ語<strong>තණකොළ</strong>（taɳəkoɭə）がある。この系統は8セルで、そのうち3セルは印欧語ではない。インド・イラン語の形を、ウラル地方のペルム諸語が借用した。コミ・ジリエン語は<strong>турун</strong>（ˈturun）、コミ・ペルミャク語は<strong>турун</strong>（turun）、ウドムルト語は<strong>турын</strong>（tuˈrɨn）と言う。ウィクショナリーは、コミ・ペルミャク語とウドムルト語の語に「草」と「干し草」の二つの意味を載せている。</p><p>フィンランド語にも同じ借用から来た<em>taarna</em>があるが、指すのはカヤツリグサ科のヒトモトススキの仲間、<em>Cladium mariscus</em>とその属の植物だ。草を表すフィンランド語のセルは<strong>ruoho</strong>（ˈruoho）である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,h_vedic,pi_edu,si,kpv,koi,udm,fi\" data-word=\"grass\">🗣 तृणम् と турун を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"grama\" (Spanish, Portuguese, Fala, Galician). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/grama"
+      },
+      {
+        "text": "\"zacate\" (Spanish, Chavacano). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/zacate"
+      },
+      {
+        "text": "\"zacatl\" (Classical, Central and Eastern Huasteca Nahuatl). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/zacatl"
+      },
+      {
+        "text": "\"sakatl\". Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/sakatl"
+      },
+      {
+        "text": "\"hierba\". Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/hierba"
+      },
+      {
+        "text": "\"zèb\" (Haitian Creole) and Template:ht-ety-z. Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/z%C3%A8b"
+      },
+      {
+        "text": "\"*grasą\" (Proto-Germanic). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/gras%C4%85"
+      },
+      {
+        "text": "\"rásse\" (Lule Sami), \"rääʹss\" (Skolt Sami), \"ра̄ссь\" (Kildin Sami). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/r%C3%A1sse"
+      },
+      {
+        "text": "\"*tr̥nós\" (Proto-Indo-European). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/tr%CC%A5n%C3%B3s"
+      },
+      {
+        "text": "\"thorn\". Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/thorn"
+      },
+      {
+        "text": "\"турун\" (Komi-Permyak) and \"турын\" (Udmurt). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/%D1%82%D1%83%D1%80%D1%8B%D0%BD"
+      },
+      {
+        "text": "\"taarna\" (Finnish). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/taarna"
+      },
+      {
+        "text": "\"tiṇa\" (Pali). Wiktionary, accessed 2026-12-10.",
+        "url": "https://en.wiktionary.org/wiki/ti%E1%B9%87a"
+      },
+      {
+        "text": "NorthEuraLex (South Saami kraesie, Komi турун).",
+        "url": "https://northeuralex.org/"
+      }
+    ]
+  },
+  {
+    "id": "river-named-after-the-bank",
+    "icon": "🏞️",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "River: Named After the Bank",
+      "ja": "川：岸から生まれた名"
+    },
+    "summary": {
+      "en": "English river comes from Latin rīpa, the bank, while Spanish río comes from rīvus, a brook, and Italian fiume from flūmen, a flow. Avon means river, Persian daryā is the sea but a river in Uzbek, and the Thai word for river begins with the word for mother.",
+      "ja": "英語のriverはラテン語rīpa「岸」から、スペイン語ríoはrīvus「小川」から、イタリア語fiumeはflūmen「流れ」から来ている。エイヴォンは「川」の意味で、ペルシャ語daryāは海だがウズベク語では川になり、タイ語の川は「母」を表す語で始まる。"
+    },
+    "body": {
+      "en": "<p>English <strong>river</strong> (ˈɹɪvə) was named after its edge. Wiktionary traces it through Middle English <em>ryver</em> and Anglo-Norman <em>rivere</em> to Early Medieval Latin <em>rīpāria</em>, “riverbank”, and from there to Latin <em>rīpa</em>, “river bank”. The bank came first, and the water between the banks took its name. French <strong>rivière</strong> (ʁivjɛʁ), Dutch <strong>rivier</strong> (riˈviːr) and Afrikaans <strong>rivier</strong> (rəˈfiːr) are the same word, and it also reached two creoles, a Pacific language and Esperanto: Haitian Creole <strong>rivyè</strong> (ɣivjɛ), Sranan Tongo <strong>liba</strong> (ˈliba), Marshallese <strong>reba</strong> (rˠejpˠæɰ) and Esperanto <strong>rivero</strong> (riˈvero). The route has 48 of the map’s 415 cells, 28 of them varieties of English. No other etymological route for this word is larger, though 184 cells have a word of their own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"river\" data-code=\"en\">🗺️ Show river on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,fr,nl,af,ht,srn,mh,eo\" data-word=\"river\">🗣 Compare rīpa and its heirs</button></div><h3>Brook and flow: rīvus and flūmen</h3><p>Spanish <strong>río</strong> (ˈrio) looks like the same word, and it is not. It comes from Latin <em>rīvus</em>, “brook, small stream”, and Wiktionary’s entry for <em>river</em> states that the English word is unrelated to it. In Iberia and Romania the small stream grew into the river: Portuguese <strong>rio</strong> (ˈʁiu), Catalan <strong>riu</strong> (riw), Romanian <strong>râu</strong> (rɨw). The route has 39 cells, 21 of them Spanish. Italian took a third Latin word. <strong>fiume</strong> (ˈfjuːme) is inherited from <em>flūmen</em>, which is built on <em>fluō</em>, “to flow”, and Sicilian <strong>ciumi</strong> (ˈçumi), Neapolitan <strong>sciummo</strong> (ˈʃummə) and Romansh <strong>flum</strong> are the same word. French once had <em>flum</em> as well. It was replaced by <em>fleuve</em>, recorded as Old French <em>flueve</em> in the 12th century and traditionally traced to Latin <em>fluvius</em>. Today French sorts its rivers by where they end: a fleuve flows into the sea, a rivière into another river or body of water.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,pt,ca,ro,it,scn,nap,rm,la\" data-word=\"river\">🗣 Compare rīvus and flūmen</button></div><h3>Avon: the river called River</h3><p>The Celtic word has six cells: Welsh <strong>afon</strong> (ˈavɔn), Irish <strong>abhainn</strong> (əun̠ʲ), Cornish <strong>avon</strong> (ˈaːvɔn), Scottish Gaelic <strong>abhainn</strong> (ˈãvɪɲ), Manx <strong>awin</strong> (aunʲ) and Old Irish <strong>aub</strong> (au̯β). Wiktionary takes Welsh <em>afon</em> back through Proto-Brythonic <em>*aβon</em> to Proto-Celtic <em>*abū</em>. English took the word over as a name. Wiktionary derives the river name Avon from Proto-Brythonic <em>*aβon</em>, “river”, Wikipedia lists seven Avons in England and three in Scotland, and its list of tautological place names glosses River Avon as “River River”. The same list has the Mississippi as “Big River River”. Wiktionary takes that name from Ojibwe <em>misi-ziibi</em>, “great river”, and Ojibwe <strong>ziibi</strong> (ziːbi) is one of five cells on the map’s Algonquian route.</p><p>Old English had a word of its own, <strong>ēa</strong> (ˈæːɑ̯), which <em>river</em> largely displaced. It comes from Proto-Germanic <em>*ahwō</em>, “stream, river; water”, and Icelandic <strong>á</strong> (auː) and Gothic <strong>𐌰𐍈𐌰</strong> (ˈaʍa) still show it. German says <strong>Fluss</strong> (flʊs), from the same root as <em>fließen</em>, “to flow”. Hungarian reached the same idea separately: <strong>folyó</strong> (ˈfojoː) is the present participle of <em>folyik</em>, “to flow”. It replaced <em>jó</em>, the Hungarian heir of Proto-Uralic <em>*joke</em>, which is now obsolete and turns up in river names such as Sajó and Berettyó. Finnish <strong>joki</strong> (ˈjoki) keeps the old word, one of 20 cells on the <em>*joke</em> route.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"cy,ga,kw,gv,sga,is,got,ang,de,hu,fi,oj\" data-word=\"river\">🗣 Compare water and flow</button></div><h3>Sea in Persian, river further east: daryā</h3><p>In Persian, <em>daryā</em> is the sea. Wiktionary traces it to Middle Persian <em>drayāb</em>, Old Persian <em>draya</em>, “sea”, plus <em>āb</em>, “water”, and lists the sense “river” as Tajik, elsewhere obsolete or fossilized. Classical Persian <em>daryā</em> could mean either, and east of Iran the river sense stuck. Uzbek <strong>daryo</strong> (darˈjɒ), which came through Chagatai, Turkmen <strong>derýa</strong> (derˈjɑ), Uyghur <strong>دەريا</strong> (dɛrˈjɑ) Punjabi <strong>ਦਰਿਆ</strong> (dəɾiaː) and Western Punjabi <strong>دریا</strong> (dəɾjaː) all mean river, and Urdu <strong>دریا</strong> (dəɾjaː) is a river in speech and the sea only in literary use. That makes six cells. The Amu Darya carries it in its name, and Wikipedia’s list of tautological place names notes that “Amu Darya River” would mean “Amu River River” in Turkic languages. Persian’s own river word is on a separate route of six cells. Classical Persian <strong>رود</strong> (roːd) goes back to Proto-Iranian <em>*hráwtah</em>, “stream, river”, which appears in Old Persian as <strong>𐎼𐎢𐎫</strong> (rautah), and Wiktionary lists Central Kurdish <strong>ڕووبار</strong> (ruːbaːɾ) among its descendants.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"uz,tk,ug,pa,pnb,ur,fa_clas,peo,ckb\" data-word=\"river\">🗣 Compare daryā and rōd</button></div><h3>Mother and water</h3><p>Thai <strong>แม่น้ำ</strong> (mɛː˥˩naːm˦˥) is <em>mɛ̂ɛ</em> plus <em>náam</em>, “water”. The first part is the word for mother, from Proto-Tai <em>*meː</em>, “mother”. Wiktionary gives it several more senses, among them a woman in charge and “body of water, as river, canal, etc.”, and under that last sense it lists river names: แม่ปิง, the Ping, and แม่โขง, the Mekong. Lao <strong>ແມ່ນ້ຳ</strong> (mɛː˧ nam˥˨), Shan <strong>မႄႈၼမ်ႉ</strong> (mɛː˧˨ nam˦˨ˀ) and Lü <strong>ᦶᦙᧈᦓᧄᧉ</strong> (mɛː˧ nam˩) are its cognates, four cells in all.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"th,lo,shn,khb\" data-word=\"river\">🗣 Compare แม่น้ำ and its cognates</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語の<strong>river</strong>（ˈɹɪvə）は、川の縁から名をもらった語である。ウィクショナリーによれば、中英語<em>ryver</em>、アングロ・ノルマン語<em>rivere</em>を経て、初期中世ラテン語の<em>rīpāria</em>「川岸」にさかのぼり、その元はラテン語<em>rīpa</em>「川の土手」だ。先にあったのは岸で、岸にはさまれた水があとからその名を受け継いだ。フランス語<strong>rivière</strong>（ʁivjɛʁ）、オランダ語<strong>rivier</strong>（riˈviːr）、アフリカーンス語<strong>rivier</strong>（rəˈfiːr）も同じ語で、二つのクレオール語と太平洋の言語、そしてエスペラントにも入った。ハイチ・クレオール語<strong>rivyè</strong>（ɣivjɛ）、スラナン・トンゴ<strong>liba</strong>（ˈliba）、マーシャル語<strong>reba</strong>（rˠejpˠæɰ）、エスペラント<strong>rivero</strong>（riˈvero）である。この経路は地図の415セルのうち48セルで、うち28セルは英語の諸変種だ。語源で分けた経路の中ではこれがいちばん大きい。ただし、独自の語を持つセルは184ある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"river\" data-code=\"en\">🗺️ 地図で川を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,fr,nl,af,ht,srn,mh,eo\" data-word=\"river\">🗣 rīpaとその子孫を比べる</button></div><h3>小川と流れ：rīvusとflūmen</h3><p>スペイン語の<strong>río</strong>（ˈrio）は同じ語に見えるが、別の語である。ラテン語<em>rīvus</em>「小川、細い流れ」から来ていて、ウィクショナリーの<em>river</em>の項は、英語の語とは無関係だとはっきり書いている。イベリア半島とルーマニアでは、小川がそのまま川になった。ポルトガル語<strong>rio</strong>（ˈʁiu）、カタルーニャ語<strong>riu</strong>（riw）、ルーマニア語<strong>râu</strong>（rɨw）である。この経路は39セルあり、そのうち21セルがスペイン語だ。イタリア語は三つ目のラテン語を選んだ。<strong>fiume</strong>（ˈfjuːme）は<em>flūmen</em>を受け継いだ語で、<em>flūmen</em>は<em>fluō</em>「流れる」から作られている。シチリア語<strong>ciumi</strong>（ˈçumi）、ナポリ語<strong>sciummo</strong>（ˈʃummə）、ロマンシュ語<strong>flum</strong>も同じ語だ。フランス語にもかつて<em>flum</em>があった。これに取って代わったのが<em>fleuve</em>で、12世紀に古フランス語<em>flueve</em>として記録され、伝統的にはラテン語<em>fluvius</em>にさかのぼるとされる。今のフランス語は川を行き先で呼び分ける。海に注ぐ川がfleuve、別の川や湖などに注ぐ川がrivièreである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,pt,ca,ro,it,scn,nap,rm,la\" data-word=\"river\">🗣 rīvusとflūmenを比べる</button></div><h3>エイヴォン：「川」という名の川</h3><p>ケルト系の語は6セルある。ウェールズ語<strong>afon</strong>（ˈavɔn）、アイルランド語<strong>abhainn</strong>（əun̠ʲ）、コーンウォール語<strong>avon</strong>（ˈaːvɔn）、スコットランド・ゲール語<strong>abhainn</strong>（ˈãvɪɲ）、マン島語<strong>awin</strong>（aunʲ）、古アイルランド語<strong>aub</strong>（au̯β）だ。ウィクショナリーはウェールズ語<em>afon</em>を、ブリトン祖語<em>*aβon</em>を経てケルト祖語<em>*abū</em>までたどる。英語はこの語を固有名詞として取り込んだ。ウィクショナリーは川の名エイヴォン（Avon）をブリトン祖語<em>*aβon</em>「川」から導いている。ウィキペディアはエイヴォン川をイングランドに7本、スコットランドに3本挙げ、同語反復の地名の一覧ではRiver Avonに「川・川」という注をつけている。同じ一覧で、ミシシッピ川は「大きな川・川」である。ウィクショナリーはこの名をオジブワ語の<em>misi-ziibi</em>「大きな川」から取っている。オジブワ語の<strong>ziibi</strong>（ziːbi）は、地図のアルゴンキン系の経路にある5セルの一つだ。</p><p>古英語には自前の語<strong>ēa</strong>（ˈæːɑ̯）があったが、ほぼ<em>river</em>に取って代わられた。ゲルマン祖語<em>*ahwō</em>「流れ、川、水」から来た語で、アイスランド語<strong>á</strong>（auː）やゴート語<strong>𐌰𐍈𐌰</strong>（ˈaʍa）に今も見える。ドイツ語の<strong>Fluss</strong>（flʊs）は、<em>fließen</em>「流れる」と同じ語根から来ている。ハンガリー語は別の道筋で同じ発想にたどり着いた。<strong>folyó</strong>（ˈfojoː）は<em>folyik</em>「流れる」の現在分詞である。これに押しのけられたのが、ウラル祖語<em>*joke</em>を受け継いだ<em>jó</em>で、今は廃れ、シャヨー（Sajó）、ベレッテョー（Berettyó）のような川の名の中に残っている。フィンランド語の<strong>joki</strong>（ˈjoki）は古い語を保っていて、<em>*joke</em>の経路の20セルの一つになっている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"cy,ga,kw,gv,sga,is,got,ang,de,hu,fi,oj\" data-word=\"river\">🗣 「水」と「流れ」の語を比べる</button></div><h3>ペルシャ語では海、東では川：daryā</h3><p>ペルシャ語で<em>daryā</em>は海である。ウィクショナリーはこの語を中世ペルシャ語<em>drayāb</em>、古代ペルシャ語<em>draya</em>「海」に<em>āb</em>「水」を足したものとし、「川」の意味はタジク語のもので、ほかでは廃れたか化石化していると書く。古典ペルシャ語の<em>daryā</em>は海も川も指せたが、イランの東では川の意味が定着した。チャガタイ語を経て入ったウズベク語<strong>daryo</strong>（darˈjɒ）、トルクメン語<strong>derýa</strong>（derˈjɑ）、ウイグル語<strong>دەريا</strong>（dɛrˈjɑ）、パンジャーブ語<strong>ਦਰਿਆ</strong>（dəɾiaː）、西パンジャーブ語<strong>دریا</strong>（dəɾjaː）はどれも川を指す。ウルドゥー語<strong>دریا</strong>（dəɾjaː）も普通は川で、海の意味は文語に限られる。ここまでで6セルになる。アムダリヤ川の名にもこの語が入っていて、ウィキペディアの同語反復の地名の一覧は、「アムダリヤ川」はテュルク諸語でいえば「アム川・川」になると書いている。ペルシャ語自身の川の語は、6セルからなる別の経路にある。古典ペルシャ語<strong>رود</strong>（roːd）はイラン祖語<em>*hráwtah</em>「流れ、川」にさかのぼり、古代ペルシャ語では<strong>𐎼𐎢𐎫</strong>（rautah）の形で現れる。ウィクショナリーは中央クルド語<strong>ڕووبار</strong>（ruːbaːɾ）もその子孫に数えている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"uz,tk,ug,pa,pnb,ur,fa_clas,peo,ckb\" data-word=\"river\">🗣 daryāとrōdを比べる</button></div><h3>「母」と「水」</h3><p>タイ語の<strong>แม่น้ำ</strong>（mɛː˥˩naːm˦˥）は、<em>mɛ̂ɛ</em>に<em>náam</em>「水」を足した語だ。前半は「母」を表す語で、タイ祖語<em>*meː</em>「母」から来ている。ウィクショナリーはこの語にいくつも意味を挙げていて、その中に「女性の長」や「川・運河などの水域」がある。この最後の意味の下に、川の名としてแม่ปิง（ピン川）とแม่โขง（メコン川）が載っている。ラオ語<strong>ແມ່ນ້ຳ</strong>（mɛː˧ nam˥˨）、シャン語<strong>မႄႈၼမ်ႉ</strong>（mɛː˧˨ nam˦˨ˀ）、タイ・ルー語<strong>ᦶᦙᧈᦓᧄᧉ</strong>（mɛː˧ nam˩）はその同源語で、合わせて4セルである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"th,lo,shn,khb\" data-word=\"river\">🗣 แม่น้ำ と 同源語を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"river\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/river"
+      },
+      {
+        "text": "\"río\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/río"
+      },
+      {
+        "text": "\"fiume\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fiume"
+      },
+      {
+        "text": "\"flumen\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/flumen"
+      },
+      {
+        "text": "\"fleuve\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fleuve"
+      },
+      {
+        "text": "\"afon\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/afon"
+      },
+      {
+        "text": "\"Avon\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Avon"
+      },
+      {
+        "text": "\"River Avon\" (disambiguation). Wikipedia, accessed 2026.",
+        "url": "https://en.wikipedia.org/wiki/River_Avon"
+      },
+      {
+        "text": "\"List of tautological place names\". Wikipedia, accessed 2026.",
+        "url": "https://en.wikipedia.org/wiki/List_of_tautological_place_names"
+      },
+      {
+        "text": "\"Mississippi\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Mississippi"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/ahwō\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/ahwō"
+      },
+      {
+        "text": "\"Fluss\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Fluss"
+      },
+      {
+        "text": "\"folyó\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/folyó"
+      },
+      {
+        "text": "\"folyik\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/folyik"
+      },
+      {
+        "text": "\"jó\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/jó"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Uralic/joke\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/joke"
+      },
+      {
+        "text": "\"دریا\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/دریا"
+      },
+      {
+        "text": "\"daryo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/daryo"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Iranian/hráwtah\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Iranian/hráwtah"
+      },
+      {
+        "text": "\"แม่น้ำ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/แม่น้ำ"
+      },
+      {
+        "text": "\"แม่\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/แม่"
+      },
+      {
+        "text": "LangMap Word Map data and cell notes for river (route counts and forms).",
+        "url": "https://langmaps.com/wordmap.html"
+      }
+    ]
+  },
+  {
+    "id": "ice-the-word-that-was-snow",
+    "icon": "🧊",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Ice: The Word That Was Snow",
+      "ja": "氷：もとは雪だった語"
+    },
+    "summary": {
+      "en": "Persian barf means snow, yet in Hindi, Bengali and Swahili it is the word for ice, while Persian itself keeps یخ, a cousin of English ice. Arabic ثلج “snow” means ice in Sudan, Latin split between glaciēs and gelū, and Zulu took its click-word iqhwa from a Khoe language.",
+      "ja": "ペルシア語のbarfは雪を指すが、ヒンディー語、ベンガル語、スワヒリ語では氷の語になった。ペルシア語自身は英語iceと縁続きのیخを使う。アラビア語ثلج「雪」はスーダンで氷を指し、ラテン語はglaciēsとgelūに分かれ、ズールー語の吸着音をもつiqhwaはコエ語系の言語から来た。"
+    },
+    "body": {
+      "en": "<p>The map has 390 cells for ice. The largest route, with 69 cells, goes back to Proto-Germanic <em>*īsą</em>: English <strong>ice</strong> (aɪs), German <strong>Eis</strong> (aɪ̯s), Dutch <strong>ijs</strong> (ɛi̯s), Icelandic <strong>ís</strong> (iːs). Fourteen of those 69 cells belong to languages outside Germanic. Indonesian <strong>es</strong> (ɛs) goes back to Dutch ijs, and Wiktionary gives it a second sense, a cold drink. Malay <strong>ais</strong> (ˈais) comes from English ice. Tok Pisin has <strong>ais</strong> (ais) and Bislama <strong>aes</strong> (aes).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"ice\" data-code=\"hi\">🗺️ Show ice on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,nl,is,id,ms,tpi,bi\" data-word=\"ice\">🗣 Compare ice, Eis, es and ais</button></div><h3>Persian Snow, Indian Ice</h3><p>Hindi <strong>बर्फ़</strong> (bəɾf) was borrowed from Classical Persian <em>barf</em>. Wiktionary lists three senses for the Hindi word: snow, ice, and ice cubes. In Persian the word means only snow. It goes back through Middle Persian <em>wafr</em> to Proto-Iranian <em>*wafrah</em>, “snow”, and on the snow map Persian is برف (bæɾf).</p><p>For ice, Persian says <strong>یخ</strong> (jæx), from Proto-Iranian <em>*Háyxam</em>. Wiktionary compares it with Ossetian <strong>их</strong> (ix), German Eis and English ice. Persian kept an old ice word related to the English one, and its snow word became the word for ice further east. The <em>barf</em> route has 11 cells: Hindi, Urdu <strong>برف</strong> (bəɾf), Punjabi, Bengali <strong>বরফ</strong> (bɔɾopʰ), Assamese, Odia, Bhojpuri, Nepali <strong>बरफ</strong> (bʌɾʌɸ), Manipuri <strong>ꯕꯔꯞ</strong> (bəɾəp), Santali <strong>ᱵᱳᱨᱳᱯ</strong> (borop), which Wiktionary derives from Bengali, and Swahili. No Persian cell is on it. The <em>*Háyxam</em> route has 7: Persian, Classical Persian, Dari, Tajik <strong>ях</strong> (jax), Ossetian, Sogdian and Yaghnobi <strong>ēx</strong> (eːx).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fa,tg,os,hi,ur,bn,ne,mni,sat,sw\" data-word=\"ice\">🗣 Compare barf and yax</button></div><h3>Arabic Snow, Sudanese Ice</h3><p>Swahili <strong>barafu</strong> (ɓaˈrafu), “ice”, reached East Africa through Omani Arabic <em>barf</em>. The Swahili word for snow is Arabic as well: <em>theluji</em>, from ثُلُوج, the plural of ثَلْج “snow”. Arabic ثلج goes back to Proto-Semitic <em>*ṯalg-</em>, “snow”, and Biblical Hebrew שֶׁלֶג is a cognate. So Swahili has a Persian snow word for ice and an Arabic snow word for snow.</p><p>Arabic itself has drifted the same way. Wiktionary gives ثلج two senses, snow and ice cube. Standard Arabic on the ice map is <strong>جليد</strong> (dʒaliːd), but the Sudanese Arabic cell is <strong>تلج</strong> (talɟ), from the snow word, with تَلْجَة for a single piece of ice; the cell cites the Living Arabic Project dictionary. Maltese <strong>silġ</strong> (sɪltʃ), from Arabic <em>ṯalj</em>, means ice and hail, and also snow.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ar,ar_sd,mt,sw\" data-word=\"ice\">🗣 Compare jalīd, talj and silġ</button></div><h3>Frost or Ice: Two Latin Words</h3><p>Latin had <strong>glaciēs</strong> (ˈɡlakieːs), “ice”, and <em>gelū</em>, “frost, cold”. The Romance languages chose between them. The <em>glaciēs</em> route has 27 cells: French <strong>glace</strong> (ɡlas), Italian <strong>ghiaccio</strong> (ˈɡjattʃo), Romanian <strong>gheață</strong> (ˈɡe̯atsə). The <em>gelū</em> route has 37: Spanish <strong>hielo</strong> (ˈʝelo), from Old Spanish <em>yelo</em>, Portuguese <strong>gelo</strong> (ˈʒelu), Catalan <strong>gel</strong> (ʒɛl). The origin of glaciēs is uncertain. It has long been compared with gelū, but Michiel de Vaan sees no way to derive it from that root.</p><p>Both words left Europe. Spanish hielo became Tagalog <strong>yelo</strong> (ˈjelo), which also means hail. French glace became Lingala <strong>galási</strong> (ɡalási), Haitian Creole <strong>glas</strong> (ɡlas) and Fon <strong>laglasi</strong> (laɡlasi). The Fon word took the French article with it: the Fongbe Swadesh list derives it from <em>la glace</em>, “the ice”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,ro,es,pt,ca,tl,ln,fon,ht\" data-word=\"ice\">🗣 Compare glace and hielo</button></div><h3>One Word for Ice and Snow</h3><p>Zulu <strong>iqhwa</strong> (iǃʰwa) means ice and snow. Wiktionary traces it to a Khoe language and compares Nama <em>!khoab</em>, “ice”, which also starts with a click. Swazi <strong>lichwa</strong> (liǀʰwa) has the same history and covers ice, snow and cold. Hausa <strong>ƙanƙara</strong> (kʼànkʼáráː) is glossed ice, snow and hail. In the Philippines, Central Bikol <strong>yelo</strong> (ˈjelo) and Maranao <strong>ilo</strong> (ilo) are glossed ice and snow. In Tok Pisin both cells, ice and snow, read <strong>ais</strong>. Of the 390 cells, 119 stand on no shared route.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zu,ssw,ha,bik,mrw,tpi\" data-word=\"ice\">🗣 Compare iqhwa, ƙanƙara and ilo</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>氷の地図には390セルある。最大の系統は69セルで、ゲルマン祖語の<em>*īsą</em>にさかのぼる。英語<strong>ice</strong>（aɪs）、ドイツ語<strong>Eis</strong>（aɪ̯s）、オランダ語<strong>ijs</strong>（ɛi̯s）、アイスランド語<strong>ís</strong>（iːs）がそうだ。69セルのうち14セルはゲルマン語派の外の言語である。インドネシア語の<strong>es</strong>（ɛs）はオランダ語ijsにさかのぼり、ウィクショナリーは「冷たい飲み物」という第2の意味も載せている。マレー語の<strong>ais</strong>（ˈais）は英語iceから来た。トク・ピシンは<strong>ais</strong>（ais）、ビスラマ語は<strong>aes</strong>（aes）と言う。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"ice\" data-code=\"hi\">🗺️ 地図で氷を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,nl,is,id,ms,tpi,bi\" data-word=\"ice\">🗣 ice・Eis・es・aisを比べる</button></div><h3>ペルシア語の雪、インドの氷</h3><p>ヒンディー語の<strong>बर्फ़</strong>（bəɾf）は古典ペルシア語の<em>barf</em>からの借用だ。ウィクショナリーはヒンディー語の意味を三つ挙げる。雪、氷、そして角氷である。ところがペルシア語では、この語は雪しか指さない。中世ペルシア語<em>wafr</em>を経てイラン祖語<em>*wafrah</em>「雪」にさかのぼり、雪の地図でもペルシア語は برف（bæɾf）だ。</p><p>ペルシア語で氷は<strong>یخ</strong>（jæx）と言い、イラン祖語<em>*Háyxam</em>から来ている。ウィクショナリーはオセット語<strong>их</strong>（ix）、ドイツ語Eis、英語iceと比べている。ペルシア語は英語と縁続きの古い氷の語を守り、雪の語のほうが東で氷になった。<em>barf</em>の系統は11セルある。ヒンディー語、ウルドゥー語<strong>برف</strong>（bəɾf）、パンジャーブ語、ベンガル語<strong>বরফ</strong>（bɔɾopʰ）、アッサム語、オディア語、ボージュプリー語、ネパール語<strong>बरफ</strong>（bʌɾʌɸ）、マニプリ語<strong>ꯕꯔꯞ</strong>（bəɾəp）、ベンガル語から入ったとされるサンタル語<strong>ᱵᱳᱨᱳᱯ</strong>（borop）、そしてスワヒリ語だ。ペルシア語のセルは一つも入っていない。<em>*Háyxam</em>の系統は7セルで、ペルシア語、古典ペルシア語、ダリー語、タジク語<strong>ях</strong>（jax）、オセット語、ソグド語、ヤグノブ語<strong>ēx</strong>（eːx）が並ぶ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fa,tg,os,hi,ur,bn,ne,mni,sat,sw\" data-word=\"ice\">🗣 barfとyaxを比べる</button></div><h3>アラビア語の雪、スーダンの氷</h3><p>スワヒリ語の<strong>barafu</strong>（ɓaˈrafu）「氷」は、オマーン・アラビア語の<em>barf</em>を通って東アフリカに入った。スワヒリ語で雪を表す<em>theluji</em>もアラビア語で、「雪」を意味するثَلْجの複数形ثُلُوجから来ている。アラビア語のثلجはセム祖語<em>*ṯalg-</em>「雪」にさかのぼり、聖書ヘブライ語のשֶׁלֶגと同源だ。スワヒリ語では、ペルシア語の雪が氷になり、アラビア語の雪が雪のまま残ったことになる。</p><p>アラビア語の中でも同じ動きがある。ウィクショナリーはثلجの意味として雪と角氷の二つを挙げる。氷の地図で標準アラビア語は<strong>جليد</strong>（dʒaliːd）だが、スーダン・アラビア語のセルは雪の語から来た<strong>تلج</strong>（talɟ）で、氷のひとかけらはتَلْجَةと言う。このセルの出典はLiving Arabic Projectの辞書である。マルタ語の<strong>silġ</strong>（sɪltʃ）もアラビア語<em>ṯalj</em>から来ていて、氷とあられを指し、雪の意味もある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ar,ar_sd,mt,sw\" data-word=\"ice\">🗣 jalīd・talj・silġを比べる</button></div><h3>霜か氷か：ラテン語の二つの語</h3><p>ラテン語には<strong>glaciēs</strong>（ˈɡlakieːs）「氷」と<em>gelū</em>「霜、寒さ」があった。ロマンス諸語はこのどちらかを選んだ。<em>glaciēs</em>の系統は27セルで、フランス語<strong>glace</strong>（ɡlas）、イタリア語<strong>ghiaccio</strong>（ˈɡjattʃo）、ルーマニア語<strong>gheață</strong>（ˈɡe̯atsə）がここに入る。<em>gelū</em>の系統は37セルで、古スペイン語<em>yelo</em>を経たスペイン語<strong>hielo</strong>（ˈʝelo）、ポルトガル語<strong>gelo</strong>（ˈʒelu）、カタルーニャ語<strong>gel</strong>（ʒɛl）がある。glaciēsの語源ははっきりしない。昔からgelūと比べられてきたが、ミヒール・デ・ヴァーンはその語根から導く道筋は見当たらないとしている。</p><p>どちらの語もヨーロッパの外へ出た。スペイン語のhieloはタガログ語の<strong>yelo</strong>（ˈjelo）になり、こちらは「ひょう」の意味ももつ。フランス語のglaceはリンガラ語<strong>galási</strong>（ɡalási）、ハイチ・クレオール語<strong>glas</strong>（ɡlas）、フォン語<strong>laglasi</strong>（laɡlasi）になった。フォン語の語はフランス語の冠詞ごと入っている。フォン語のスワデシュ・リストは、これを<em>la glace</em>「その氷」から来たものとしている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,ro,es,pt,ca,tl,ln,fon,ht\" data-word=\"ice\">🗣 glaceとhieloを比べる</button></div><h3>氷と雪が一つの語</h3><p>ズールー語の<strong>iqhwa</strong>（iǃʰwa）は氷と雪の両方を指す。ウィクショナリーはこれをコエ語系の言語にたどり、ナマ語の<em>!khoab</em>「氷」と比べている。こちらも吸着音で始まる。スワジ語の<strong>lichwa</strong>（liǀʰwa）も同じ経緯をもち、氷、雪、寒さを表す。ハウサ語の<strong>ƙanƙara</strong>（kʼànkʼáráː）は氷、雪、ひょうの意味で載っている。フィリピンでは、中部ビコール語の<strong>yelo</strong>（ˈjelo）とマラナオ語の<strong>ilo</strong>（ilo）が氷と雪の両方の意味をもつ。トク・ピシンでは氷のセルも雪のセルも<strong>ais</strong>だ。390セルのうち119セルは共通の系統をもたない。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zu,ssw,ha,bik,mrw,tpi\" data-word=\"ice\">🗣 iqhwa・ƙanƙara・iloを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"Reconstruction:Proto-Germanic/īsą\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/īsą"
+      },
+      {
+        "text": "\"es\" (Indonesian: from Dutch ijs; ice, cold beverage). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/es"
+      },
+      {
+        "text": "\"ais\" (Malay: from English ice). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ais"
+      },
+      {
+        "text": "\"برف\" (Persian: snow, < Middle Persian wafr < Proto-Iranian *wafrah; Urdu: ice, snow). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/برف"
+      },
+      {
+        "text": "\"बर्फ़\" (Hindi: snow, ice, ice cubes). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/बर्फ़"
+      },
+      {
+        "text": "\"یخ\" (Persian: < Proto-Iranian *Háyxam; cf. Ossetian их, German Eis, English ice). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/یخ"
+      },
+      {
+        "text": "\"barafu\" (Swahili: < Omani Arabic barf < Persian barf). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/barafu"
+      },
+      {
+        "text": "\"theluji\" (Swahili: < Arabic ثُلُوج, plural of ثَلْج). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/theluji"
+      },
+      {
+        "text": "\"ثلج\" (Arabic: snow; ice cube; < Proto-Semitic *ṯalg-). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ثلج"
+      },
+      {
+        "text": "\"silġ\" (Maltese: ice, hail; snow; < Arabic ṯalj). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/silġ"
+      },
+      {
+        "text": "\"gelu\" (Latin: frost, cold; Spanish hielo via Old Spanish yelo). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/gelu"
+      },
+      {
+        "text": "\"glacies\" (Latin: ice; origin uncertain, de Vaan). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/glacies"
+      },
+      {
+        "text": "\"yelo\" (Tagalog, Waray-Waray, Central Bikol). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/yelo"
+      },
+      {
+        "text": "\"galási\" (Lingala: < French glace). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/galási"
+      },
+      {
+        "text": "\"Appendix:Fongbe Swadesh list\" (làglásì < French la glace). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Fongbe_Swadesh_list"
+      },
+      {
+        "text": "\"iqhwa\" (Zulu: ice, snow; from a Khoe language, cf. Nama !khoab). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/iqhwa"
+      },
+      {
+        "text": "\"lichwa\" (Swazi: ice, snow, cold; from a Khoe language). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/lichwa"
+      },
+      {
+        "text": "\"ƙanƙara\" (Hausa: ice, snow, hail). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ƙanƙara"
+      },
+      {
+        "text": "\"ilo\" (Maranao: ice, snow; < Spanish hielo). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ilo"
+      }
+    ]
+  },
+  {
+    "id": "wing-flyers-armpits-and-handles",
+    "icon": "🪽",
+    "tags": [
+      "etymology",
+      "animals",
+      "body"
+    ],
+    "title": {
+      "en": "Wing: Flyers, Armpits and Handles",
+      "ja": "翼：飛ぶもの、わきの下、取っ手"
+    },
+    "summary": {
+      "en": "English borrowed wing from Old Norse, German and Korean both named it “the thing that flies”, Latin āla was also the armpit, and Portuguese asa began as a handle.",
+      "ja": "英語のwingは古ノルド語からの借用で、ドイツ語と朝鮮語はどちらも「飛ぶもの」と名づけた。ラテン語のālaはわきの下でもあり、ポルトガル語のasaはもとは取っ手だった。"
+    },
+    "body": {
+      "en": "<p>English took its wing from Old Norse. Wiktionary traces <strong>wing</strong> (wɪŋ) through Middle English <strong>winge</strong> (ˈwinɡə) to Old Norse <strong>vængr</strong> (vɛːŋɡr), which may go back to a root meaning “to blow” and would then be related to <em>wind</em>. Before the loan, Old English said <strong>fiþre</strong> (ˈfiθre). Ælfric’s Grammar has the sentence <em>Henn ġegaderaþ hire ċicenu under fiðrum</em>, “a hen gathers her chicks under her wings”. The Middle English descendant of <em>fiþre</em> merged with the word for feather.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"wing\" data-code=\"en\">🗺️ Show wing on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,fr,pt,ru,tr,ar,hi,zh,ko\" data-word=\"wing\">🗣 Compare the main routes</button></div><h3>Old Norse around the North Sea</h3><p>The Old Norse route has 36 cells. Twenty-eight of them are varieties of English, among them Birmingham <strong>wing</strong> (wɪŋɡ), with the g still pronounced. Middle English and Jamaican Creole <strong>wing</strong> (wɪŋ) add two more, and the other six are Nordic, Old Norse itself included: Icelandic <strong>vængur</strong> (ˈvaiŋkʏr), Faroese <strong>vongur</strong> (ˈvɔŋkʊɹ), Danish <strong>vinge</strong> (ˈveŋə) and Swedish <strong>vinge</strong> (ˈvɪŋɛ). Wiktionary points out that Danish, Norwegian and Swedish <em>vinge</em> and Middle English <em>winge</em> have a different stem vowel from <em>vængr</em>, and that <em>vængr</em> could also mean the wing of a building.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,en_brum,jam,enm,non,is,fo,da,sv,no,ang\" data-word=\"wing\">🗣 Compare vængr and its heirs</button></div><h3>Made from “fly”</h3><p>German <strong>Flügel</strong> (ˈflyːɡl̩) is a flier. Wiktionary, citing Kluge’s etymological dictionary, builds Proto-Germanic <em>*flugilaz</em> from <em>*fleuganą</em>, “to fly”, and the agent and instrument suffix <em>*-ilaz</em>. Dutch <strong>vleugel</strong> (ˈvløːɣəl), Yiddish <strong>פֿליגל</strong> (ˈfliɡl̩) and Luxembourgish <strong>Flillek</strong> (ˈflilek) share the route, 10 cells. In the 18th century German also gave the name to the grand piano, for its shape.</p><p>Korean made the same kind of word. <strong>날개</strong> (nalɡɛ) comes from Middle Korean <strong>·ᄂᆞᆯ개</strong> (nʌlkaj), the stem of ᄂᆞᆯ다, “to fly”, plus <em>-개</em>, a suffix for inanimate agents. Slavic started from another verb. Proto-Slavic <em>*kridlo</em>, behind Russian <strong>крыло</strong> (krɨˈɫo), Czech <strong>křídlo</strong> (ˈkr̝̊iːdlo) and Polish <strong>skrzydło</strong> (ˈskʂɘdwɔ), adds the tool suffix <em>-dlo</em> to a verb that Wiktionary glosses “to curve, to bend”. Seventeen cells follow it.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,yi,lb,ko,ko_mid,ru,cs,pl\" data-word=\"wing\">🗣 Compare the flying words</button></div><h3>Armpits and handles</h3><p>Latin <strong>āla</strong> (ˈaːla) meant a wing and also an armpit. Wiktionary derives it from an earlier <em>*axla</em>, from <em>axis</em>, and lists <em>axilla</em> among its derivatives. Its route has 48 cells, 21 of them Spanish and 10 French varieties. Italian keeps <strong>ala</strong> (ˈaːla), French has <strong>aile</strong> (ɛl), and Galician <strong>á</strong> (a) is down to one vowel. Haitian Creole <strong>zèl</strong> (zɛl) starts with the z of French <em>les ailes</em>, where the article’s final s is sounded before a vowel.</p><p>Portuguese <strong>asa</strong> (ˈazɐ) comes from Latin <em>ānsa</em>, “handle”. Old Portuguese also had <em>aa</em>, “wing”, from <em>āla</em>, and the two words merged. <em>Asa</em> still means both, and Wiktionary’s example is <em>Peguei no balde pela asa</em>, “I picked up the bucket by the handle”. The route has 7 cells, Cape Verdean Creole <strong>aza</strong> (ˈaza) among them. Romanian <strong>aripă</strong> (aˈripə) is a third outcome, from Latin <em>alapa</em>, “a blow, a slap”, or <em>ālipēs</em>, “winged on the feet”, both going back to <em>āla</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,fr,gl,ht,crs,es,pt,kea,ro\" data-word=\"wing\">🗣 Compare āla and ānsa</button></div><h3>Sides, feathers and two characters</h3><p>Sanskrit <strong>पक्षः</strong> (pɐkʂɐh) probably comes from a word for “side, flank”, and Wiktionary gives Ossetian <em>фахс</em>, “side”, as a cognate. Hindi <strong>पंख</strong> (pəŋkʰ) and Romani <strong>phakh</strong> (pʰakʰ) are on its route, 9 cells. Turkic <strong>kanat</strong> (kaˈnat) fills 22 cells, from Chuvash <strong>ҫунат</strong> (ɕunat) to Yakut <strong>кынат</strong> (kɯˈnat), and four languages of the Caucasus that are not Turkic have it too: Budukh, Khinalug, Tsakhur and Udi <strong>къаьнаьд</strong> (qʼænæd). Its origin is unsettled. Wiktionary gives <em>*kāna</em>, “feather of a wing”, with a plural <em>-t</em>, notes that this <em>-t</em> is not a productive Turkic suffix, and also suggests a loan from Yeniseian. Arabic <strong>جناح</strong> (dʒanaːħ) holds 12 cells, while Hebrew <strong>כנף</strong> (kaˈnaf), Amharic <strong>ክንፍ</strong> (kɨnf) and Ugaritic <strong>𐎋𐎐𐎔</strong> (kanapu) continue Proto-Semitic <em>*kanap-</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,hi,rom,tr,cv,sah,udi,ar,he,am,uga\" data-word=\"wing\">🗣 Compare pakṣa, kanat and kanap</button></div><p>Chinese splits in two. Wiktionary’s dialect table gives 翼 for Guangzhou, Taipei, Chaozhou and Fuzhou and 翼胛 for Meixian Hakka, and 13 cells on the map use 翼, among them Cantonese <strong>翼</strong> (jɪk˨) and Hokkien <strong>翼</strong> (sit˦). Standard Mandarin <strong>翅膀</strong> (ʈʂʰɨ˥˩ pɑŋ˨˩˦) and Shanghainese <strong>翅膀</strong> (tsʰz̩˥ pɑ̃˨˩) are built on 翅, in 8 cells. Japanese writes <strong>翼</strong> (tsɯbasa) as well, but reads it with the native word <em>tsubasa</em>, <em>tubasa</em> in Heian Japanese. It sits outside both routes, one of the 219 cells the map leaves ungrouped.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"yue,nan,hak_cn,zh,wuu,ja,ja_heian\" data-word=\"wing\">🗣 Compare 翼 and 翅膀</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語のwingは古ノルド語からの借用だ。ウィクショナリーは<strong>wing</strong>（wɪŋ）を中英語<strong>winge</strong>（ˈwinɡə）を経て古ノルド語<strong>vængr</strong>（vɛːŋɡr）までたどる。この語は「吹く」を意味する語根にさかのぼる可能性があり、そうなら<em>wind</em>「風」の親戚になる。借りる前の古英語では<strong>fiþre</strong>（ˈfiθre）と言った。アルフリックの文法書には<em>Henn ġegaderaþ hire ċicenu under fiðrum</em>「めんどりはひなを翼の下に集める」という文がある。<em>fiþre</em>の中英語の子孫は、羽毛を表す語と合わさって一つになった。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"wing\" data-code=\"en\">🗺️ 地図で翼を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,fr,pt,ru,tr,ar,hi,zh,ko\" data-word=\"wing\">🗣 主な系統を比べる</button></div><h3>北海をめぐる古ノルド語</h3><p>古ノルド語の系統は36セル。そのうち28セルは英語の変種で、gをまだ発音するバーミンガムの<strong>wing</strong>（wɪŋɡ）もここに入る。中英語とジャマイカ・クレオールの<strong>wing</strong>（wɪŋ）で2セル、残る6セルは古ノルド語そのものを含む北欧の言語で、アイスランド語<strong>vængur</strong>（ˈvaiŋkʏr）、フェロー語<strong>vongur</strong>（ˈvɔŋkʊɹ）、デンマーク語<strong>vinge</strong>（ˈveŋə）、スウェーデン語<strong>vinge</strong>（ˈvɪŋɛ）がある。ウィクショナリーによれば、デンマーク語・ノルウェー語・スウェーデン語の<em>vinge</em>と中英語の<em>winge</em>は<em>vængr</em>と語幹の母音が違う。また<em>vængr</em>は建物の翼棟も指した。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,en_brum,jam,enm,non,is,fo,da,sv,no,ang\" data-word=\"wing\">🗣 vængrとその子孫を比べる</button></div><h3>「飛ぶ」から作った語</h3><p>ドイツ語の<strong>Flügel</strong>（ˈflyːɡl̩）は「飛ぶもの」である。ウィクショナリーはクルーゲの語源辞典を引いて、ゲルマン祖語<em>*flugilaz</em>を<em>*fleuganą</em>「飛ぶ」と、動作主や道具を表す接尾辞<em>*-ilaz</em>に分ける。オランダ語<strong>vleugel</strong>（ˈvløːɣəl）、イディッシュ語<strong>פֿליגל</strong>（ˈfliɡl̩）、ルクセンブルク語<strong>Flillek</strong>（ˈflilek）も同じ系統で、10セルある。ドイツ語では18世紀に、形が似ていることからグランドピアノもこの名で呼ぶようになった。</p><p>朝鮮語も同じ作り方をした。<strong>날개</strong>（nalɡɛ）は中期朝鮮語<strong>·ᄂᆞᆯ개</strong>（nʌlkaj）から来ていて、「飛ぶ」ᄂᆞᆯ다の語幹に、生き物でない動作主を表す接尾辞<em>-개</em>がついた形だ。スラヴ語は別の動詞から出発した。ロシア語<strong>крыло</strong>（krɨˈɫo）、チェコ語<strong>křídlo</strong>（ˈkr̝̊iːdlo）、ポーランド語<strong>skrzydło</strong>（ˈskʂɘdwɔ）のもとになったスラヴ祖語<em>*kridlo</em>は、ウィクショナリーが「曲がる、曲げる」と訳す動詞に、道具を表す接尾辞<em>-dlo</em>をつけた語である。この系統は17セルだ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,yi,lb,ko,ko_mid,ru,cs,pl\" data-word=\"wing\">🗣 「飛ぶもの」の語を比べる</button></div><h3>わきの下と取っ手</h3><p>ラテン語<strong>āla</strong>（ˈaːla）は翼であり、わきの下でもあった。ウィクショナリーはこれを古い<em>*axla</em>から導き、さらに<em>axis</em>「軸」にさかのぼらせ、派生語に<em>axilla</em>を挙げている。この系統は48セルで、うち21セルはスペイン語、10セルはフランス語の変種だ。イタリア語は<strong>ala</strong>（ˈaːla）のまま、フランス語は<strong>aile</strong>（ɛl）になり、ガリシア語<strong>á</strong>（a）は母音一つしか残っていない。ハイチ・クレオール語<strong>zèl</strong>（zɛl）の頭のzは、フランス語<em>les ailes</em>で冠詞の語末のsが母音の前で発音されたものだ。</p><p>ポルトガル語の<strong>asa</strong>（ˈazɐ）はラテン語<em>ānsa</em>「取っ手」から来た。古ポルトガル語には<em>āla</em>から来た<em>aa</em>「翼」もあり、二つの語が一つにまとまった。<em>asa</em>は今も両方の意味を持ち、ウィクショナリーの例文は<em>Peguei no balde pela asa</em>「バケツの取っ手を持った」である。この系統は7セルで、カーボベルデ・クレオール語<strong>aza</strong>（ˈaza）も入る。ルーマニア語<strong>aripă</strong>（aˈripə）はさらに別の形で、ラテン語<em>alapa</em>「打つこと、平手打ち」か<em>ālipēs</em>「足に翼のある」から来たとされ、どちらも元をたどれば<em>āla</em>である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,fr,gl,ht,crs,es,pt,kea,ro\" data-word=\"wing\">🗣 ālaとānsaを比べる</button></div><h3>脇腹、羽根、二つの漢字</h3><p>サンスクリット語<strong>पक्षः</strong>（pɐkʂɐh）はおそらく「わき、脇腹」を表す語から来ていて、ウィクショナリーはオセット語<em>фахс</em>「わき」を同源語に挙げる。ヒンディー語<strong>पंख</strong>（pəŋkʰ）とロマ語<strong>phakh</strong>（pʰakʰ）がこの系統にあり、9セルになる。テュルク語の<strong>kanat</strong>（kaˈnat）は22セルを占め、チュヴァシ語<strong>ҫунат</strong>（ɕunat）からサハ語<strong>кынат</strong>（kɯˈnat）まで広がる。テュルク系でないコーカサスの四つの言語、ブドゥフ語、ヒナルグ語、ツァフル語、ウディ語<strong>къаьнаьд</strong>（qʼænæd）にも同じ語がある。語源は決着していない。ウィクショナリーは<em>*kāna</em>「翼の羽根」に複数の<em>-t</em>がついた形とする一方、この<em>-t</em>はテュルク語で生産的な接尾辞ではないと注記し、エニセイ語からの借用の可能性も挙げている。アラビア語<strong>جناح</strong>（dʒanaːħ）は12セル、ヘブライ語<strong>כנף</strong>（kaˈnaf）、アムハラ語<strong>ክንፍ</strong>（kɨnf）、ウガリト語<strong>𐎋𐎐𐎔</strong>（kanapu）はセム祖語<em>*kanap-</em>を受け継いでいる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,hi,rom,tr,cv,sah,udi,ar,he,am,uga\" data-word=\"wing\">🗣 pakṣa、kanat、kanapを比べる</button></div><p>中国語は二つに分かれる。ウィクショナリーの方言表では、広州、台北、潮州、福州が翼、梅県の客家語が翼胛で、地図でも13セルが翼を使う。広東語<strong>翼</strong>（jɪk˨）や閩南語<strong>翼</strong>（sit˦）がそうだ。標準中国語<strong>翅膀</strong>（ʈʂʰɨ˥˩ pɑŋ˨˩˦）と上海語<strong>翅膀</strong>（tsʰz̩˥ pɑ̃˨˩）は翅を使い、こちらは8セル。日本語も<strong>翼</strong>（tsɯbasa）と書くが、読みは和語のつばさで、平安時代の日本語ではtubasaだった。どちらの系統にも入らず、地図が系統分けしていない219セルの一つになっている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"yue,nan,hak_cn,zh,wuu,ja,ja_heian\" data-word=\"wing\">🗣 翼と翅膀を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"wing\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/wing"
+      },
+      {
+        "text": "\"fiþre\" (Old English). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fiþre"
+      },
+      {
+        "text": "\"vængr\" (Old Norse). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/vængr"
+      },
+      {
+        "text": "\"Flügel\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Flügel"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/flugilaz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/flugilaz"
+      },
+      {
+        "text": "\"날개\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/날개"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Slavic/kridlo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/kridlo"
+      },
+      {
+        "text": "\"ala\" (Latin āla). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ala#Latin"
+      },
+      {
+        "text": "\"zèl\" (Haitian Creole) and Template:ht-ety-z. Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/zèl"
+      },
+      {
+        "text": "\"asa\" (Portuguese). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/asa#Portuguese"
+      },
+      {
+        "text": "\"aripă\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/aripă"
+      },
+      {
+        "text": "\"पक्ष\" (Sanskrit). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/पक्ष"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/kānat\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/kānat"
+      },
+      {
+        "text": "\"Module:dialect synonyms/zh/翅膀\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/翅膀"
+      }
+    ]
+  },
+  {
+    "id": "laugh-isaac-a-smile-and-a-split",
+    "icon": "😂",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "Laugh: Isaac, a Smile and a Split",
+      "ja": "笑う：イサクとほほえみと割れ目"
+    },
+    "summary": {
+      "en": "Russian laughs with the root of English smile, Isaac’s name means “he laughs”, and the Japanese verb for laughing comes from one for splitting open.",
+      "ja": "ロシア語の「笑う」は英語のsmileと同じ語根から来ている。イサクという名は「彼は笑う」の意味で、日本語の「笑う」は「割る」から来ている。"
+    },
+    "body": {
+      "en": "<p>Russian <strong>смеяться</strong> (smʲɪˈjatsːə), “to laugh”, and English <em>smile</em> come from the same root. Wiktionary traces both to Proto-Indo-European <em>*(s)mey-</em>, glossed “to laugh, be glad, wonder”. In Slavic and Baltic the root kept the laugh. In English it settled on the quieter face. On this map the route has 20 cells, and apart from the reconstruction itself all of them are Slavic or Baltic.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"laugh\" data-code=\"ru\">🗺️ Show laugh on the map</button></div><h3>Smile, laugh, wonder</h3><p>Polish <strong>śmiać się</strong> (ˈɕmjatɕ ɕɛ), Czech <strong>smát se</strong> (ˈsmaːt sɛ) and Latvian <strong>smieties</strong> (ˈsmiɛtiɛs) all carry a reflexive marker, as Russian does with its ending <em>-ся</em>: the pronoun <em>się</em> or <em>se</em>, or the Latvian ending <em>-ies</em>. Wiktionary’s entry for Proto-Slavic <em>*smьjati</em> lists the relatives further away. Sanskrit <em>smáyate</em> means “to smile, to laugh”, Ancient Greek <em>meidiáō</em> means “to smile”, and Latin <em>mīrus</em> means “wonderful”. The Latin branch went on to <em>mīror</em>, “to wonder at”, the verb behind English <em>miracle</em> and <em>mirror</em>. Latvian kept several meanings side by side: <em>smiêt</em> is “to mock” and <em>smĩnêt</em> “to smile”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,pl,cs,lv,uk,bg\" data-word=\"laugh\">🗣 Compare the Slavic and Baltic laugh</button></div><h3>A laugh that lost its throat</h3><p>English <strong>laugh</strong> (lɑːf) belongs to the Germanic route, 44 cells, 19 of them varieties of English. It goes back to Proto-Germanic <em>*hlahjaną</em>, which Wiktionary derives from a root <em>*klek-</em>, “to laugh, cackle”, apparently imitative. Russian <em>клекотать</em>, the scream of a bird of prey, is listed as a cognate. The <em>gh</em> of the spelling was once a sound. Middle English <strong>laughen</strong> (ˈlau̯xən) still has it, and so do Scots <strong>lauch</strong> (lɑːx) and German <strong>lachen</strong> (ˈlaxn̩). Gothic <strong>𐌷𐌻𐌰𐌷𐌾𐌰𐌽</strong> (ˈhlahjan) also keeps the <em>h</em> at the front. Standard English replaced that sound with <em>f</em>, and the English-based creoles took the word with that ending: Jamaican <strong>laaf</strong> (laːf), Sranan <strong>lafu</strong> (ˈlafu), Tok Pisin <strong>lap</strong> (lap). North Germanic lost even more. Icelandic still writes <strong>hlæja</strong> (ˈl̥aiːja), while Norwegian has <strong>le</strong> (leː), a single syllable.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,sco,de,got,is,no,jam,srn,tpi\" data-word=\"laugh\">🗣 Compare the Germanic laugh</button></div><h3>Latin without relatives</h3><p>The largest route on the map is Latin <strong>rīdēre</strong> (riːˈdeːre), with 61 cells, 21 of them Spanish varieties. Its own origin is unknown. Wiktionary cites De Vaan, who finds no credible Indo-European source, and a 2024 paper by Ranko Matasović that connects it with a Germanic verb “to scratch”. The descendants are easy to spot: Italian <strong>ridere</strong> (ˈriːdere), Spanish <strong>reír</strong> (reˈiɾ), French <strong>rire</strong> (ʁiʁ), Romanian <strong>a râde</strong> (a ˈrɨde), Haitian Creole <strong>ri</strong> (ɣi). English borrowed the adjective <em>rīdiculus</em>, “laughable”, as <em>ridiculous</em>. Roman comedy also wrote the sound itself. In Terence’s <em>Eunuchus</em> one character says “Hahahae” and the other asks “Quid rīdēs?”, “What are you laughing at?”</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,es,fr,ro,ht\" data-word=\"laugh\">🗣 Compare the Latin laugh</button></div><h3>Isaac</h3><p>The Semitic route has 17 cells, 13 of them Arabic: Standard Arabic <strong>ضحك</strong> (dˤaħika), Maltese <strong>daħak</strong> (ˈdaħak), Hebrew <strong>לצחוק</strong> (litsˈχok) and Biblical Hebrew <strong>צחק</strong> (sˤɔːˈħaq). The Hebrew verb is inside one of the best-known names. Wiktionary analyses <em>Yiṣḥāq</em>, Isaac, as the third person singular imperfect of this verb, “he laughs” or “he will laugh”. Genesis explains the name by his mother Sarah, who laughed when she was told she would have a son in her old age. Wiktionary notes that the verb is masculine even so, perhaps because it became a boy’s name.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hbo,he,ar,mt,syc\" data-word=\"laugh\">🗣 Compare the Semitic laugh</button></div><h3>Laughing flowers</h3><p>Chinese <strong>笑</strong> (ɕi̯ɑʊ̯˥˩) fills 34 cells, from Old Chinese <strong>笑</strong> (*[s-l]aw-s) to Cantonese <strong>笑</strong> (siːu˧). Japanese has its own verb on six cells, <strong>笑う</strong> (waɾaɯ), <em>warau</em>, with Heian <strong>笑ふ</strong> (waɾaɸu), Kagoshima <strong>笑る</strong> (waɾɯ) and Okinawan <strong>わらいん</strong> (waɾaiɴ). The Kokugo Dai Jiten, as cited by Wiktionary, derives <em>warau</em> from <em>waru</em> (割る), “to split, to crack”, so laughing was cracking open. The verb still has that sense. Buds and chestnuts <em>warau</em> when they split open, a spring mountain <em>warau</em> when it turns green, a seam <em>warau</em> when it comes undone, and knees <em>warau</em> when they wobble. The character for blooming tells a similar story. 咲 was the original form of 笑, “to laugh”, and in Japan it came to write <em>saku</em>, the blooming of flowers.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ja,ja_heian,ja_kg,ja_oki,zh,yue,och\" data-word=\"laugh\">🗣 Compare 笑 and warau</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ロシア語の<strong>смеяться</strong>（smʲɪˈjatsːə）「笑う」と英語の<em>smile</em>「ほほえむ」は、同じ語根から出ている。ウィクショナリーはどちらも印欧祖語<em>*(s)mey-</em>にさかのぼるとし、その意味を「笑う、喜ぶ、驚く」としている。スラブ語とバルト語ではこの語根が声を出す笑いに残り、英語では声のない顔のほうに落ち着いた。地図ではこの系統が20セルあり、再建形そのものを除けばすべてスラブ語かバルト語だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"laugh\" data-code=\"ru\">🗺️ 地図で「笑う」を見る</button></div><h3>ほほえむ、笑う、驚く</h3><p>ポーランド語<strong>śmiać się</strong>（ˈɕmjatɕ ɕɛ）、チェコ語<strong>smát se</strong>（ˈsmaːt sɛ）、ラトビア語<strong>smieties</strong>（ˈsmiɛtiɛs）は、どれも再帰の印がつく。ロシア語の語尾<em>-ся</em>と同じで、ポーランド語とチェコ語では代名詞<em>się</em>・<em>se</em>、ラトビア語では語尾<em>-ies</em>だ。ウィクショナリーのスラブ祖語<em>*smьjati</em>の項は、もっと遠い親戚も挙げている。サンスクリット<em>smáyate</em>は「ほほえむ、笑う」、古代ギリシャ語<em>meidiáō</em>は「ほほえむ」、ラテン語<em>mīrus</em>は「驚くべき」である。ラテン語の側はさらに<em>mīror</em>「驚いて見る」になり、英語の<em>miracle</em>（奇跡）と<em>mirror</em>（鏡）のもとになった。ラトビア語では意味がいくつも並んで残っていて、<em>smiêt</em>は「あざける」、<em>smĩnêt</em>は「ほほえむ」だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,pl,cs,lv,uk,bg\" data-word=\"laugh\">🗣 スラブ語・バルト語の「笑う」を比べる</button></div><h3>のどの音をなくした laugh</h3><p>英語<strong>laugh</strong>（lɑːf）はゲルマン語の系統に入る。44セルあり、そのうち19セルは英語の変種だ。もとはゲルマン祖語<em>*hlahjaną</em>で、ウィクショナリーはこれを「笑う、けたけた鳴く」を意味する語根<em>*klek-</em>から導き、擬音から来たらしいとしている。同源語として挙がっているのはロシア語<em>клекотать</em>、猛禽が鋭く鳴くことだ。つづりの<em>gh</em>はかつて発音された音だった。中英語<strong>laughen</strong>（ˈlau̯xən）にはその音がまだあり、スコットランド語<strong>lauch</strong>（lɑːx）とドイツ語<strong>lachen</strong>（ˈlaxn̩）にも残っている。ゴート語<strong>𐌷𐌻𐌰𐌷𐌾𐌰𐌽</strong>（ˈhlahjan）は語頭の<em>h</em>も残している。標準英語はこの音を<em>f</em>に置き換え、英語をもとにしたクレオールはその語尾ごと語を受け取った。ジャマイカ・クレオール<strong>laaf</strong>（laːf）、スラナン語<strong>lafu</strong>（ˈlafu）、トク・ピシン<strong>lap</strong>（lap）である。北ゲルマン語ではさらに多くの音が消えた。アイスランド語はいまも<strong>hlæja</strong>（ˈl̥aiːja）と書くが、ノルウェー語は<strong>le</strong>（leː）の一音節だけになった。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,sco,de,got,is,no,jam,srn,tpi\" data-word=\"laugh\">🗣 ゲルマン語の「笑う」を比べる</button></div><h3>親戚の見つからないラテン語</h3><p>地図でいちばん大きい系統はラテン語<strong>rīdēre</strong>（riːˈdeːre）で、61セルある。うち21セルはスペイン語の変種だ。この語そのものの由来はわかっていない。ウィクショナリーが引くデ・ヴァーンは、信頼できる印欧語の語源は見つからないとしている。ランコ・マタソヴィッチの2024年の論文は、「ひっかく」を意味するゲルマン語の動詞と結びつけた。子孫のほうは見分けやすい。イタリア語<strong>ridere</strong>（ˈriːdere）、スペイン語<strong>reír</strong>（reˈiɾ）、フランス語<strong>rire</strong>（ʁiʁ）、ルーマニア語<strong>a râde</strong>（a ˈrɨde）、ハイチ・クレオール<strong>ri</strong>（ɣi）。英語は形容詞<em>rīdiculus</em>「笑うべき」を<em>ridiculous</em>として借りた。ローマの喜劇は笑い声そのものも書きとめている。テレンティウスの『宦官』では、一人が「Hahahae」と笑い、もう一人が「Quid rīdēs?」（何を笑っている）と聞き返す。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,es,fr,ro,ht\" data-word=\"laugh\">🗣 ラテン語系の「笑う」を比べる</button></div><h3>イサク</h3><p>セム語の系統は17セルで、うち13セルがアラビア語だ。標準アラビア語<strong>ضحك</strong>（dˤaħika）、マルタ語<strong>daħak</strong>（ˈdaħak）、ヘブライ語<strong>לצחוק</strong>（litsˈχok）、聖書ヘブライ語<strong>צחק</strong>（sˤɔːˈħaq）。ヘブライ語のこの動詞は、よく知られた名前の中に入っている。ウィクショナリーはイサク、<em>Yiṣḥāq</em>を、この動詞の三人称単数未完了形、つまり「彼は笑う」「彼は笑うだろう」と分析する。創世記は、年老いてから男の子を産むと告げられた母サラが笑ったことで、この名を説明している。それでも動詞が男性形なのは、男の子の名前になったからかもしれない、とウィクショナリーは書いている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hbo,he,ar,mt,syc\" data-word=\"laugh\">🗣 セム語の「笑う」を比べる</button></div><h3>花が笑う</h3><p>中国語<strong>笑</strong>（ɕi̯ɑʊ̯˥˩）は34セルを占め、上古中国語<strong>笑</strong>（*[s-l]aw-s）から広東語<strong>笑</strong>（siːu˧）まで続く。日本語には自前の動詞があり、6セルに<strong>笑う</strong>（waɾaɯ）が並ぶ。平安時代の<strong>笑ふ</strong>（waɾaɸu）、鹿児島の<strong>笑る</strong>（waɾɯ）、沖縄の<strong>わらいん</strong>（waɾaiɴ）もここに入る。ウィクショナリーが引く『日本国語大辞典』は、「わらう」を動詞「割る」（わる）から導いている。笑うとは割れて開くことだった。この動詞にはいまもその意味がある。つぼみや栗は割れて開くと「笑う」。春の山は緑になると「笑う」。縫い目はほどけると「笑う」し、膝はがくがくすると「笑う」。花が咲く字にも同じような話がある。咲は、「笑う」を意味する笑のもとの形で、日本では花が開く「さく」を書く字になった。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ja,ja_heian,ja_kg,ja_oki,zh,yue,och\" data-word=\"laugh\">🗣 笑と「わらう」を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "Wiktionary: smile (English, etymology)",
+        "url": "https://en.wiktionary.org/wiki/smile"
+      },
+      {
+        "text": "Wiktionary: Reconstruction:Proto-Slavic/smьjati",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/sm%D1%8Cjati"
+      },
+      {
+        "text": "Wiktionary: смеяться (Russian)",
+        "url": "https://en.wiktionary.org/wiki/%D1%81%D0%BC%D0%B5%D1%8F%D1%82%D1%8C%D1%81%D1%8F"
+      },
+      {
+        "text": "Wiktionary: laugh (English, etymology)",
+        "url": "https://en.wiktionary.org/wiki/laugh"
+      },
+      {
+        "text": "Wiktionary: Reconstruction:Proto-Germanic/hlahjaną",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/hlahjan%C4%85"
+      },
+      {
+        "text": "Wiktionary: rideo (Latin; cites De Vaan, EDL p. 522, and Matasović, Glotta 100.2, 2024)",
+        "url": "https://en.wiktionary.org/wiki/rideo"
+      },
+      {
+        "text": "Wiktionary: ridiculous",
+        "url": "https://en.wiktionary.org/wiki/ridiculous"
+      },
+      {
+        "text": "Wiktionary: Isaac",
+        "url": "https://en.wiktionary.org/wiki/Isaac"
+      },
+      {
+        "text": "Wiktionary: יצחק (Hebrew)",
+        "url": "https://en.wiktionary.org/wiki/%D7%99%D7%A6%D7%97%D7%A7"
+      },
+      {
+        "text": "Wiktionary: 笑う (Japanese; cites Kokugo Dai Jiten)",
+        "url": "https://en.wiktionary.org/wiki/%E7%AC%91%E3%81%86"
+      },
+      {
+        "text": "Wiktionary: 咲 (glyph origin; cites Digital Shinjigen 2017)",
+        "url": "https://en.wiktionary.org/wiki/%E5%92%B2"
+      },
+      "LangMap Word Map data: words/laugh.js (cell forms, IPA and their source comments)"
+    ]
+  },
+  {
+    "id": "sky-a-cloud-a-stone-and-a-god",
+    "icon": "🌤️",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Sky: A Cloud, a Stone and a God",
+      "ja": "空：雲と石と神"
+    },
+    "summary": {
+      "en": "English sky was an Old Norse word for a cloud. Persian āsmān goes back to a word for stone, and the Turkic languages call the sky blue, call it by the word for god, or borrow the Persian.",
+      "ja": "英語のskyは古ノルド語で雲を指す語だった。ペルシア語のāsmānは石を指す語にさかのぼり、テュルク諸語は空を「青」と呼ぶか、「神」と同じ語で呼ぶか、ペルシア語から借りている。"
+    },
+    "body": {
+      "en": "<p>The English word for the sky first meant a cloud. Middle English <em>sky</em> could mean \"sky; cloud; mist\", and it came from Old Norse <em>ský</em>, \"cloud\", which meant the sky only in the plural. Icelandic still uses <em>ský</em> for a cloud, and so does Danish <em>sky</em>. Before the Norse word arrived, English said <strong>heofon</strong> (ˈheovon). The map has 520 cells for sky. Latin <em>caelum</em> leads with 67 of them, Austronesian <em>*laŋiC</em> has 42, and 202 cells stand on no shared route.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"sky\" data-code=\"en\">🗺️ Show sky on the map</button></div><h3>A cloud overhead</h3><p>The Norse route has 30 cells. Twenty-eight are varieties of English, from Scouse to Singapore English, and the other two are Scots <strong>sky</strong> (skaɪ) and Jamaican Patois <strong>skai</strong> (skai). The Norse homeland is not on it. Icelandic <strong>himinn</strong> (ˈhɪːmɪnː), Faroese <strong>himmal</strong> (ˈhɪmːal), Swedish <strong>himmel</strong> (ˈhɪmːəl) and Old Norse <strong>himinn</strong> (ˈhiminː) belong to Proto-Germanic <em>*himinaz</em>, 7 cells. German <strong>Himmel</strong> (ˈhɪml̩), Dutch <strong>hemel</strong> (ˈɦeːməl) and Yiddish <strong>הימל</strong> (ˈhɪml̩) make a West Germanic route of 12. Wiktionary calls Old English <em>heofon</em> probably related to both, though how is unclear. The Norse loan partly pushed it aside, and it lives on as <em>heaven</em>, which still means the sky in high or poetic English.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,sco,jam,ang,non,is,fo,sv,da,de,nl,yi\" data-word=\"sky\">🗣 Compare sky, himinn and Himmel</button></div><h3>A stone overhead</h3><p>Persian <strong>آسمان</strong> (ʔɒːsˈmɒːn) goes back through Middle Persian <em>āsmān</em> and Old Persian <em>asmānam</em> to Proto-Iranian <em>*Hácmā</em>, \"sky, heaven\". One step further back, Proto-Indo-Iranian <em>*Háćmā</em> is glossed \"stone, thunderstone\" with \"thunderbolt, sky\" marked as uncertain. Its Sanskrit descendant <em>áśman</em> is listed as \"a stone, a rock\", then \"thunderbolt\", \"a cloud\" and \"the firmament\". Wiktionary also lists Greek <em>ákmōn</em> and Lithuanian <em>akmuo</em> as cognates of <em>áśman</em>; <em>akmuo</em> means stone. The route has 18 cells: Pashto <strong>اسمان</strong> (asˈmɑn), Northern Kurdish <strong>ezman</strong> (ɛzˈmɑːn), Tajik <strong>осмон</strong> (osˈmon), Parthian <strong>āsmān</strong> (aːsmaːn). It also reaches far outside Iranian. Urdu <strong>آسمان</strong> (aːsmaːn) and Punjabi <strong>ਅਸਮਾਨ</strong> (əsmaːn) took the Persian word, and the Hindi cell gives it beside a Sanskrit word, <strong>आसमान / आकाश</strong> (aːsmaːn / aːkaːʃ). Sanskrit <em>ākāśa</em> has a route of its own, 14 cells, from Bengali <strong>আকাশ</strong> (akaʃ) to Nepali <strong>आकाश</strong> (aːkaːs).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fa,ps,ku,tg,xpr,ur,pa,hi,bn,ne,sa\" data-word=\"sky\">🗣 Compare āsmān and ākāśa</button></div><h3>Blue, god, or a Persian loan</h3><p>The map has 19 Turkic cells for sky, and they split three ways. Nine use Proto-Turkic <em>*kȫk</em>, which Wiktionary gives as an adjective, \"blue; green\", and as a noun, \"sky, firmament\": Turkish <strong>gök</strong> (ɟœc), Azerbaijani <strong>göy</strong> (ɟœj), Tatar <strong>күк</strong> (kyk), Crimean Tatar <strong>kök</strong> (køk). Hungarian borrowed the same word from a Turkic language as <em>kék</em>, \"blue\", but its sky is <strong>ég</strong> (eːɡ). Four Turkic cells use <em>*täŋri</em>, \"sky\", and in religion \"god\": the Old Turkic inscriptions write <strong>𐱅𐰭𐰼𐰃</strong> (teŋri), and Altai has <strong>теҥери</strong> (teŋeˈri), Khakas <strong>тигір</strong> (tiɡɘr), Tuvan <strong>дээр</strong> (deːr). Its origin is unsettled; Alexander Vovin proposed a Yeniseian source. Mongolic took the word over too, so Mongolian <strong>тэнгэр</strong> (tʰeŋɡer), Buryat <strong>тэнгэри</strong> (teŋɡeri) and Kalmyk <strong>теңгр</strong> (teŋɡɛr) join the route, which makes 7 cells. The third group is the Persian word again. Kazakh <strong>аспан</strong> (ɑsˈpɑn), Kyrgyz <strong>асман</strong> (asˈman), Turkmen <strong>asman</strong> (asˈman), Uzbek <strong>osmon</strong> (ɒsˈmɒn) and Uyghur <strong>ئاسمان</strong> (ɑsˈmɑn) came from Persian <em>āsmān</em>. Yakut stands alone with <strong>халлаан</strong> (xalːaːn). Its word for god, <em>таҥара</em>, is the one Wiktionary lists under <em>*täŋri</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"tr,az,tt,crh,otk,alt,kjh,tyv,mn,bxr,xal,kk,ky,tk,uz,ug,sah,hu\" data-word=\"sky\">🗣 Compare gök, teŋri and asman</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語で空を指す語は、もとは雲のことだった。中英語の<em>sky</em>は「空、雲、霧」を意味し、古ノルド語<em>ský</em>「雲」から来ている。この古ノルド語が空を指すのは複数形のときだけだった。アイスランド語の<em>ský</em>は今も雲のことで、デンマーク語の<em>sky</em>も同じだ。ノルド語の語が入る前、英語は<strong>heofon</strong>（ˈheovon）と言っていた。空の地図には520セルある。最大の系統はラテン語<em>caelum</em>の67セルで、オーストロネシア祖語<em>*laŋiC</em>が42セルで続き、202セルはどの系統にも属さない。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"sky\" data-code=\"en\">🗺️ 地図で空を見る</button></div><h3>頭上の雲</h3><p>ノルド語の系統は30セルある。28セルは英語の変種で、リヴァプールのスカウス英語からシンガポール英語までが入る。残りの2セルはスコットランド語<strong>sky</strong>（skaɪ）とジャマイカ・パトワ<strong>skai</strong>（skai）だ。ノルド語の本家はこの系統にいない。アイスランド語<strong>himinn</strong>（ˈhɪːmɪnː）、フェロー語<strong>himmal</strong>（ˈhɪmːal）、スウェーデン語<strong>himmel</strong>（ˈhɪmːəl）、古ノルド語<strong>himinn</strong>（ˈhiminː）はゲルマン祖語<em>*himinaz</em>の系統で、7セルになる。ドイツ語<strong>Himmel</strong>（ˈhɪml̩）、オランダ語<strong>hemel</strong>（ˈɦeːməl）、イディッシュ語<strong>הימל</strong>（ˈhɪml̩）は西ゲルマンの系統で12セルだ。ウィクショナリーは、古英語<em>heofon</em>をこの両方とおそらく関係があるとしつつ、そのつながりははっきりしないと書く。<em>heofon</em>はノルド語からの借用語に一部の座を奪われ、<em>heaven</em>として残った。英語で<em>heaven</em>が空を指すのは、今では改まった文や詩の中が主だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,sco,jam,ang,non,is,fo,sv,da,de,nl,yi\" data-word=\"sky\">🗣 sky・himinn・Himmelを比べる</button></div><h3>頭上の石</h3><p>ペルシア語<strong>آسمان</strong>（ʔɒːsˈmɒːn）は、中世ペルシア語<em>āsmān</em>、古代ペルシア語<em>asmānam</em>を経て、イラン祖語<em>*Hácmā</em>「空、天」にさかのぼる。さらに一つ前のインド・イラン祖語<em>*Háćmā</em>には「石、雷石」という語義が立ち、「雷、空」には疑問符が付いている。サンスクリットに伝わった<em>áśman</em>の語義は「石、岩」が先頭で、そのあとに「雷」「雲」「天空」が並ぶ。ウィクショナリーは<em>áśman</em>の同源語として、ギリシア語<em>ákmōn</em>やリトアニア語<em>akmuo</em>も挙げている。<em>akmuo</em>は石のことだ。この系統は18セルで、パシュトー語<strong>اسمان</strong>（asˈmɑn）、クルマンジー・クルド語<strong>ezman</strong>（ɛzˈmɑːn）、タジク語<strong>осмон</strong>（osˈmon）、パルティア語<strong>āsmān</strong>（aːsmaːn）が入る。イラン語派の外にも広がっている。ウルドゥー語<strong>آسمان</strong>（aːsmaːn）とパンジャーブ語<strong>ਅਸਮਾਨ</strong>（əsmaːn）はペルシア語の語を取り入れ、ヒンディー語のセルはサンスクリットの語と並べて<strong>आसमान / आकाश</strong>（aːsmaːn / aːkaːʃ）としている。サンスクリット<em>ākāśa</em>は別の系統で14セルあり、ベンガル語<strong>আকাশ</strong>（akaʃ）からネパール語<strong>आकाश</strong>（aːkaːs）までが入る。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fa,ps,ku,tg,xpr,ur,pa,hi,bn,ne,sa\" data-word=\"sky\">🗣 āsmānとākāśaを比べる</button></div><h3>青か、神か、ペルシア語か</h3><p>地図のテュルク語のセルは19あり、空の語は三つに分かれる。9セルはテュルク祖語<em>*kȫk</em>の系統だ。ウィクショナリーはこの語を形容詞「青、緑」、名詞「空、天空」として載せる。トルコ語<strong>gök</strong>（ɟœc）、アゼルバイジャン語<strong>göy</strong>（ɟœj）、タタール語<strong>күк</strong>（kyk）、クリミア・タタール語<strong>kök</strong>（køk）がこれにあたる。ハンガリー語は同じ語をテュルク系の言語から<em>kék</em>「青」として借りたが、空は<strong>ég</strong>（eːɡ）と言う。4セルは<em>*täŋri</em>「空」、宗教では「神」の系統だ。古テュルク碑文は<strong>𐱅𐰭𐰼𐰃</strong>（teŋri）と書き、アルタイ語<strong>теҥери</strong>（teŋeˈri）、ハカス語<strong>тигір</strong>（tiɡɘr）、トゥヴァ語<strong>дээр</strong>（deːr）が続く。語源は定まっておらず、アレクサンダー・ヴォヴィンはエニセイ語起源説を出した。モンゴル語族もこの語を取り入れたので、モンゴル語<strong>тэнгэр</strong>（tʰeŋɡer）、ブリヤート語<strong>тэнгэри</strong>（teŋɡeri）、カルムイク語<strong>теңгр</strong>（teŋɡɛr）が加わり、系統は7セルになる。三つ目はまたペルシア語の語だ。カザフ語<strong>аспан</strong>（ɑsˈpɑn）、キルギス語<strong>асман</strong>（asˈman）、トルクメン語<strong>asman</strong>（asˈman）、ウズベク語<strong>osmon</strong>（ɒsˈmɒn）、ウイグル語<strong>ئاسمان</strong>（ɑsˈmɑn）はペルシア語<em>āsmān</em>から来た。ヤクート語だけは<strong>халлаан</strong>（xalːaːn）で、ほかのどれとも違う。ウィクショナリーが<em>*täŋri</em>の子孫に挙げるのは、ヤクート語で「神」を指す<em>таҥара</em>のほうだ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"tr,az,tt,crh,otk,alt,kjh,tyv,mn,bxr,xal,kk,ky,tk,uz,ug,sah,hu\" data-word=\"sky\">🗣 gök・teŋri・asmanを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"sky\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sky"
+      },
+      {
+        "text": "\"ský\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sk%C3%BD"
+      },
+      {
+        "text": "\"heofon\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/heofon"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/skiwją\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction%3AProto-Germanic/skiwj%C4%85"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Iranian/Hácmā\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction%3AProto-Iranian/H%C3%A1cm%C4%81"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-Iranian/Háćmā\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction%3AProto-Indo-Iranian/H%C3%A1%C4%87m%C4%81"
+      },
+      {
+        "text": "\"آسمان\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%B3%D9%85%D8%A7%D9%86"
+      },
+      {
+        "text": "\"अश्मन्\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8D%E0%A4%AE%E0%A4%A8%E0%A5%8D"
+      },
+      {
+        "text": "\"osmon\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/osmon"
+      },
+      {
+        "text": "\"аспан\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%D0%B0%D1%81%D0%BF%D0%B0%D0%BD"
+      },
+      {
+        "text": "\"asman\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/asman"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/kȫk\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction%3AProto-Turkic/k%C8%ABk"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/täŋri\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction%3AProto-Turkic/t%C3%A4%C5%8Bri"
+      },
+      {
+        "text": "\"тэнгэр\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%D1%82%D1%8D%D0%BD%D0%B3%D1%8D%D1%80"
+      },
+      {
+        "text": "\"kék\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/k%C3%A9k"
+      },
+      {
+        "text": "\"ਆਸਮਾਨ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E0%A8%86%E0%A8%B8%E0%A8%AE%E0%A8%BE%E0%A8%A8"
+      },
+      {
+        "text": "\"akmuo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/akmuo"
+      },
+      {
+        "text": "\"ئاسمان\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%D8%A6%D8%A7%D8%B3%D9%85%D8%A7%D9%86"
+      },
+      {
+        "text": "\"асман\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%D0%B0%D1%81%D0%BC%D0%B0%D0%BD"
+      },
+      "Cell source notes in words/sky.js (IDS, IE-CoR, NorthEuraLex, WOLD, ABVD, Savelyev & Robbeets Turkic, robbeetsaltaic)."
+    ]
+  },
+  {
+    "id": "lake-see-sea-and-meer",
+    "icon": "🛶",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Lake: See, Sea and Meer",
+      "ja": "湖：See と sea と Meer"
+    },
+    "summary": {
+      "en": "German See is a lake, English sea is the sea, and Dutch meer is a lake while German Meer is the sea. Two Germanic words traded places, and elsewhere one word still covers both lake and sea.",
+      "ja": "ドイツ語のSeeは湖で英語のseaは海、オランダ語のmeerは湖でドイツ語のMeerは海。ゲルマン語の二つの語が持ち場を入れ替え、ほかの地域では一語がいまも湖と海の両方を指す。"
+    },
+    "body": {
+      "en": "<p>In German, <strong>See</strong> (zeː) is a lake. The same word, with a feminine article, is the sea: Wiktionary lists <em>der See</em>, “lake”, and <em>die See</em>, “sea, ocean”, under one entry and one etymology. Both go back to Proto-Germanic <em>*saiwiz</em>, which also gave English <em>sea</em> and Dutch <em>zee</em>. On the map, 13 cells are on the <em>*saiwiz</em> route, and every one of them means lake.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"lake\" data-code=\"de\">🗺️ Show lake on the map</button></div><h3>Sea in English, lake in Swedish</h3><p>In English and Dutch the word settled on salt water. In Scandinavia and much of the German-speaking area it settled on fresh water. Swedish <strong>sjö</strong> (ɧøː) and Danish <strong>sø</strong> (søˀ) are lakes first, and reach the sea only in set uses such as Swedish <em>på sjön</em>, “on the water”. Luxembourgish <strong>Séi</strong> (zɜɪ̯) is a lake, and Nynorsk <strong>innsjø</strong> (ˈɪnːʃøː) is built from <em>inn</em> and <em>sjø</em>. Gothic had not chosen yet. Wiktionary glosses <strong>𐍃𐌰𐌹𐍅𐍃</strong> (sɛːws) as “lake, sea; marshland”, and the map takes the first sense. German kept both, and uses the article to tell them apart. Wiktionary notes that <em>die See</em> is normal in compounds and fixed phrases, such as <em>zur See fahren</em>, “to go to sea”, and sounds elevated anywhere else. In ordinary speech the sea is <em>Meer</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,de_ch,lb,sv,da,nn,got,gmh\" data-word=\"lake\">🗣 Compare See, sjö and sø</button></div><h3>Mere and Meer: the same swap in reverse</h3><p><em>Meer</em> is the second half of the story. It comes from Proto-Germanic <em>*mari</em>, which Wiktionary connects through Indo-European with Latin <em>mare</em>, “sea”. German uses it for the sea, and lists the sense “lake” as archaic except in place names. Dutch went the other way. Dutch <strong>meer</strong> (meːr) is a lake, and the sea is <em>zee</em>. Afrikaans inherited <strong>meer</strong> (mɪər) from Dutch, lake meaning and all. Old English <strong>mere</strong> (ˈmere) meant “lake, pool”, and “sea” only in poetry and compounds. It survives in English as <em>mere</em>, a literary and dialect word for standing water, especially a broad, shallow lake or pond. So a Dutch speaker and a German speaker use two inherited words, <em>zee/See</em> and <em>meer/Meer</em>, and pair them the opposite way round. The <em>*mari</em> route has 4 cells.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"nl,af,ang\" data-word=\"lake\">🗣 Compare meer and mere</button></div><h3>Lakes that are also seas</h3><p>Other languages never split the two. Luganda <strong>ennyanja</strong> (eɲːaːɲɟa) is listed in Wiktionary as a lake, a sea, and a large river such as the Nile. Chichewa <strong>nyanja</strong> (ɲandʒa) is a “large body of water, especially a lake”, and Lake Malawi is <em>Nyanja ya Malaŵi</em>. The Tumbuka entry gives “lake or ocean”. All three come from Proto-Bantu <em>*njànjá</em>, a route of 11 cells. Tibetan <strong>མཚོ</strong> (tsʰo˥) is glossed “lake, ocean”. The sea itself is <em>rgya mtsho</em>, and Lake Namtso is <em>gnam mtsho</em>, the “sky lake”. Japanese built the lake out of the sea: Wiktionary derives <strong>湖</strong> (mizɯːmi), read <em>mizuumi</em>, from <em>mizu</em> “water” and <em>umi</em> “sea”. Māori <strong>roto</strong> (ɾoto) took another path. It means both “lake” and “interior”, and as a preposition “in”. Wiktionary traces it to Proto-Polynesian <em>*loto</em>, “pool, depression in reef”, from a Proto-Oceanic word for “concave”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"lg,ny,tum,bo,ja,mi\" data-word=\"lake\">🗣 Compare ennyanja, མཚོ, 湖 and roto</button></div><h3>The big routes</h3><p>Of the 458 cells, 204 have a word of their own. The largest shared route is Latin <em>lacus</em> with 65 cells, French <strong>lac</strong> (lak) and Spanish <strong>lago</strong> (ˈlaɣo) among them. Next come Chinese <strong>湖</strong> (xu˧˥) with 33 cells, including Korean <strong>호수</strong> (hosu) and Vietnamese <strong>hồ</strong> (ho˨˩); Proto-Austronesian <em>*danaw</em> with 24, from Indonesian <strong>danau</strong> (ˈdanau) and Cebuano <strong>lanaw</strong> (ˈlanaw) to Samoan <strong>lano</strong> (lano); Balto-Slavic <em>*éźeran</em> with 22, Russian <strong>озеро</strong> (ˈozʲɪrə) and Polish <strong>jezioro</strong> (jɛˈʑɔrɔ); Turkic <em>*kȫl</em> with 21, Turkish <strong>göl</strong> (ɟœl); and Uralic <em>*jäwrä</em> with 18, Finnish <strong>järvi</strong> (ˈjærʋi). One small route crossed the Indian Ocean. Sundanese <strong>talaga</strong> (talaɡa) and Javanese <strong>tlaga</strong> (tlɔɡɔ) sit on the same route as Malayalam <strong>തടാകം</strong> (t̪aɖaːɡam), from Sanskrit <em>taḍāga</em>. Wiktionary finds Old Malay <em>talāga</em> in the Talang Tuo inscription of 684 and gives Sanskrit <em>talaka</em> or <em>taḍāga</em> as its source.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,es,ru,pl,tr,kk,fi,et,zh,ko,vi,id,ceb,sm,su,jv,ml\" data-word=\"lake\">🗣 Compare the big routes</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ドイツ語の<strong>See</strong>（zeː）は湖である。ところが同じ語に女性の冠詞をつけると海になる。ウィクショナリーは<em>der See</em>「湖」と<em>die See</em>「海、大洋」を一つの見出し、一つの語源の下に並べている。どちらもゲルマン祖語<em>*saiwiz</em>にさかのぼり、英語の<em>sea</em>、オランダ語の<em>zee</em>も同じ祖先から出た。地図ではこの<em>*saiwiz</em>系統に13セルが並ぶが、意味はすべて湖だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"lake\" data-code=\"de\">🗺️ 地図で湖を見る</button></div><h3>英語では海、スウェーデン語では湖</h3><p>英語とオランダ語では、この語は塩水に落ち着いた。スカンディナヴィアとドイツ語圏の多くでは淡水に落ち着いた。スウェーデン語<strong>sjö</strong>（ɧøː）とデンマーク語<strong>sø</strong>（søˀ）はまず湖を指し、海の意味はスウェーデン語の<em>på sjön</em>「水の上で」のような決まった使い方に残るだけだ。ルクセンブルク語<strong>Séi</strong>（zɜɪ̯）も湖である。ニーノシュクの<strong>innsjø</strong>（ˈɪnːʃøː）は<em>inn</em>と<em>sjø</em>を組み合わせてできている。ゴート語はまだどちらとも決めていない。ウィクショナリーは<strong>𐍃𐌰𐌹𐍅𐍃</strong>（sɛːws）に「湖、海、湿地」の意味を挙げ、地図は最初の意味をとっている。ドイツ語は両方を残し、冠詞で区別した。ウィクショナリーの注記によると、<em>die See</em>がふつうに使われるのは複合語や<em>zur See fahren</em>「海に出る」のような決まった言い回しで、それ以外では改まった響きになる。ふだんの言葉で海は<em>Meer</em>という。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,de_ch,lb,sv,da,nn,got,gmh\" data-word=\"lake\">🗣 See・sjö・søを比べる</button></div><h3>mereとMeer：逆向きの入れ替わり</h3><p>話の後半は<em>Meer</em>のほうにある。この語はゲルマン祖語<em>*mari</em>から来ており、ウィクショナリーは印欧語を通じてラテン語<em>mare</em>「海」と同源だとしている。ドイツ語ではこれが海で、「湖」の意味は地名以外では古語扱いだ。オランダ語は逆に進んだ。オランダ語の<strong>meer</strong>（meːr）は湖で、海は<em>zee</em>である。アフリカーンス語はオランダ語から<strong>meer</strong>（mɪər）を湖の意味ごと受け継いだ。古英語の<strong>mere</strong>（ˈmere）は「湖、池」で、「海」の意味は詩と複合語に限られた。英語にも<em>mere</em>は文語や方言の語として残り、よどんだ水、とくに広く浅い湖や池を指す。つまりオランダ語の話し手とドイツ語の話し手は、受け継いだ同じ二語<em>zee/See</em>と<em>meer/Meer</em>を使いながら、組み合わせを逆にしている。<em>*mari</em>系統は4セルだ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"nl,af,ang\" data-word=\"lake\">🗣 meerとmereを比べる</button></div><h3>海でもある湖</h3><p>はじめから二つを分けなかった言語もある。ウィクショナリーはルガンダ語<strong>ennyanja</strong>（eɲːaːɲɟa）の意味として湖、海、それにナイル川のような大河を挙げる。チェワ語の<strong>nyanja</strong>（ɲandʒa）は「大きな水域、とくに湖」で、マラウイ湖は<em>Nyanja ya Malaŵi</em>という。トゥンブカ語の項目は「湖または大洋」だ。三つともバントゥー祖語<em>*njànjá</em>から来ており、この系統は11セルある。チベット語<strong>མཚོ</strong>（tsʰo˥）の意味は「湖、大洋」で、海そのものは<em>rgya mtsho</em>、ナムツォ湖は<em>gnam mtsho</em>「空の湖」という。日本語は海から湖を作った。ウィクショナリーによれば<strong>湖</strong>（mizɯːmi）、つまりみずうみは「水（みず）」と「海（うみ）」の合成である。マオリ語の<strong>roto</strong>（ɾoto）は別の道をたどった。意味は「湖」と「内側」で、前置詞としては「〜の中に」になる。ウィクショナリーはこれをポリネシア祖語<em>*loto</em>「池、礁のくぼみ」にさかのぼらせ、さらにオセアニア祖語の「くぼんだ」を意味する語に結びつけている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"lg,ny,tum,bo,ja,mi\" data-word=\"lake\">🗣 ennyanja・མཚོ・湖・rotoを比べる</button></div><h3>大きな系統</h3><p>458セルのうち204セルは、ほかと系統を共有しない固有の語だ。共有される系統でいちばん大きいのはラテン語<em>lacus</em>の65セルで、フランス語<strong>lac</strong>（lak）やスペイン語<strong>lago</strong>（ˈlaɣo）がここに入る。次が中国語<strong>湖</strong>（xu˧˥）の33セルで、韓国語<strong>호수</strong>（hosu）、ベトナム語<strong>hồ</strong>（ho˨˩）も含む。続いてオーストロネシア祖語<em>*danaw</em>が24セルで、インドネシア語<strong>danau</strong>（ˈdanau）、セブアノ語<strong>lanaw</strong>（ˈlanaw）からサモア語<strong>lano</strong>（lano）まで広がる。バルト・スラヴ祖語<em>*éźeran</em>が22セルで、ロシア語<strong>озеро</strong>（ˈozʲɪrə）とポーランド語<strong>jezioro</strong>（jɛˈʑɔrɔ）。テュルク祖語<em>*kȫl</em>が21セルで、トルコ語<strong>göl</strong>（ɟœl）。ウラル祖語<em>*jäwrä</em>が18セルで、フィンランド語<strong>järvi</strong>（ˈjærʋi）。小さな系統のひとつはインド洋を渡った。スンダ語<strong>talaga</strong>（talaɡa）とジャワ語<strong>tlaga</strong>（tlɔɡɔ）は、マラヤーラム語<strong>തടാകം</strong>（t̪aɖaːɡam）と同じくサンスクリット<em>taḍāga</em>の系統にある。ウィクショナリーによると、古マレー語の<em>talāga</em>は684年のタラン・トゥオ碑文に現れ、その出どころはサンスクリットの<em>talaka</em>か<em>taḍāga</em>だという。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fr,es,ru,pl,tr,kk,fi,et,zh,ko,vi,id,ceb,sm,su,jv,ml\" data-word=\"lake\">🗣 大きな系統を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"See\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/See"
+      },
+      {
+        "text": "\"sea\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sea"
+      },
+      {
+        "text": "\"sjö\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sjö"
+      },
+      {
+        "text": "\"sø\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sø"
+      },
+      {
+        "text": "\"Meer\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Meer"
+      },
+      {
+        "text": "\"meer\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/meer"
+      },
+      {
+        "text": "\"mere\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/mere"
+      },
+      {
+        "text": "\"ennyanja\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ennyanja"
+      },
+      {
+        "text": "\"nyanja\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/nyanja"
+      },
+      {
+        "text": "\"མཚོ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/མཚོ"
+      },
+      {
+        "text": "\"湖\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/湖"
+      },
+      {
+        "text": "\"roto\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/roto"
+      },
+      {
+        "text": "\"innsjø\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/innsjø"
+      },
+      {
+        "text": "\"telaga\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/telaga"
+      }
+    ]
+  },
+  {
+    "id": "year-rains-harvests-and-the-sun",
+    "icon": "📆",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Year: Rains, Harvests and the Sun",
+      "ja": "年：雨季、実り、太陽"
+    },
+    "summary": {
+      "en": "Sanskrit varṣá meant rain before it meant year, and Persian sāl goes back to a word for autumn or summer. Chinese 年, Japanese とし and Germanic *jērą all meant harvest, Korean 해 is the sun, and Russian год was once the right moment.",
+      "ja": "サンスクリットの varṣá は年より先に雨を意味し、ペルシア語 سال は秋や夏を指す語にさかのぼる。漢字の年、日本語の「とし」、ゲルマン祖語 *jērą はどれも実りを意味した。韓国語の해は太陽で、ロシア語の год はもとは「ちょうどよい時」だった。"
+    },
+    "body": {
+      "en": "<p>The map has 524 cells for year. 151 are words of their own, and the other 373 fall into 25 routes. The largest is Latin <em>annus</em>, with 65 cells: Italian <strong>anno</strong> (ˈanno), Spanish <strong>año</strong> (ˈaɲo), French <strong>an</strong> (ɑ̃). Several of the other routes started as a word for something else. Followed back, they lead to the rains, the warm season, the harvest, the sun, and the right moment.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"year\" data-code=\"la\">🗺️ Show year on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,es,fr,sa,fa,zh,ko,ru\" data-word=\"year\">🗣 Compare year across the routes</button></div><h3>Counted in Rains</h3><p>Among the senses Wiktionary gives Sanskrit <em>varṣá</em> are rain or a shower, in the plural the rains or the rainy season, and a year. It traces the word to a Proto-Indo-European adjective *h₁wersós, “rainy, wet”, and names Ancient Greek <em>hérsē</em>, “dew”, as a cognate. The route has 7 cells: Gujarati <strong>વર્ષ</strong> (ʋəɾʂ), Marathi <strong>वर्ष</strong> (ʋəɾʂə), Odia <strong>ବର୍ଷ</strong> (bɔɾsɔ), Malayalam <strong>വർഷം</strong> (ʋaɾʂam), Tamil <strong>வருடம்</strong> (ʋaɾuɖam), Kashmiri <strong>ؤری</strong> (ʋəriː), and the Romani of Europe, <strong>berš</strong> (berʃ).</p><p>Sanskrit’s own cell is on a different route. It shows <strong>संवत्सरः</strong> (sɐ̃ʋɐtsɐɾɐh), built on <em>vatsara</em>. Wiktionary derives <em>vatsara</em> from <em>vatsa</em>, “calf”, and takes both back to a Proto-Indo-European *wetsós, “of a year”, from *wétos, “year”, the source of Greek <em>étos</em>. That route has 5 cells, among them Bengali <strong>বছর</strong> (bɔtʃʰoɾ) and Telugu <strong>సంవత్సరం</strong> (sãʋat̪saɾam).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,gu,mr,or,ml,ta,ks,rmy,bn,as,te\" data-word=\"year\">🗣 Compare varṣá and vatsara</button></div><h3>Counted in Warm Seasons</h3><p>Persian <strong>سال</strong> (sɒːl) goes back to Proto-Iranian *carHdáh, which Wiktionary glosses as “autumn” or “summer” as well as “year”. It may come from a root meaning “to warm up”, the root of Latin <em>caleō</em>, “to be warm”. Old Persian wrote <strong>𐎰𐎼𐎭</strong> (θarda), and Avestan <em>sarəδa</em> already meant year. The route has 12 cells, with Tajik <strong>сол</strong> (sol), Kurdish <strong>sal</strong> (sɑːl) and Parthian <strong>sār</strong> (saːr).</p><p>Four of the 12 are Indo-Aryan: Hindi <strong>साल</strong> (saːl), Urdu <strong>سال</strong> (saːl), Punjabi <strong>ਸਾਲ</strong> (saːl) and Sindhi <strong>سال</strong> (saːlʊ). Hindi still has the rain word as well. Wiktionary lists Hindi <em>varṣ</em>, borrowed from Sanskrit, and calls it a doublet of <em>baras</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fa,peo,tg,ku,xpr,hi,ur,pa,sd\" data-word=\"year\">🗣 Compare sāl and θarda</button></div><h3>Counted in Harvests</h3><p>Wiktionary analyses Chinese <strong>年</strong> as a character with 禾, “grain”, as its meaning part, and says the word first meant harvest and later year. The route has 18 cells, all written 年: Mandarin (njɛn˧˥), Cantonese (niːn˨˩), Taishanese (ⁿden˨˨).</p><p>Japanese writes the same character, <strong>年</strong> (toɕi), but reads it as the native word <em>toshi</em>, which has 8 cells of its own. The Old Japanese cell is <strong>登斯</strong> (təsi), the spelling used in a song in the Kojiki of 712. The Nihon Kokugo Daijiten gives an old sense of <em>toshi</em>: grain, rice above all, and its crop. Its example is Man’yōshū poem 4124, where the poet, seeing the rain he asked for, says the <em>toshi</em> will flourish. The dictionary explains the year sense by the time one crop takes to ripen.</p><p>The Germanic route is the second largest, with 62 cells. Wiktionary gives Proto-Germanic *jērą the senses “year” and “(good) harvest”, from a Proto-Indo-European *yóh₁r̥, “year; harvest season”. Gothic had <strong>𐌾𐌴𐍂</strong> (jeːr), Old Norse <strong>ár</strong> (ɑːr), English has <strong>year</strong> (jɪə), and Tok Pisin <strong>yia</strong> (jia).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,yue_ts,ja,ojp,got,non,en,tpi\" data-word=\"year\">🗣 Compare 年, とし and year</button></div><h3>The Sun and the Sky</h3><p>Korean <strong>해</strong> (hɛ) means the sun. Wiktionary lists four senses for it: the sun, sunlight, daytime, and year, with the Sino-Korean 년 (年, <em>nyeon</em>) as a synonym for the last. The word is first recorded in 1103 in the <em>Jilin leishi</em> and in Hangul in 1447 as Middle Korean <strong>·ᄒᆡ</strong> (hʌj). The route has 6 cells, among them Busan <strong>해</strong> (hɛ).</p><p>Four languages of Taiwan on the map keep Proto-Austronesian *kawaS, which Wiktionary glosses “year, season” and also “sky, heaven”: Pazeh <strong>kawas</strong> (kawas), Thao <strong>kawash</strong> (kawaθ), Atayal <strong>kawas</strong> (kawas) and Truku <strong>hnkawas</strong> (hnkawas). Malay <strong>tahun</strong> (ˈtahon) is on another route, Proto-Malayo-Polynesian *taqun, with 34 cells.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ko,ko_mid,ko_bus,pzh,ssf,tay,trv,ms\" data-word=\"year\">🗣 Compare 해 and kawas</button></div><h3>The Right Time</h3><p>Slavic splits in two. Russian <strong>год</strong> (ɡot) and Belarusian <strong>год</strong> (ɣot) come from Proto-Slavic *godъ, “suitable, right time”, from a root meaning “to gather, to join”. Latvian <strong>gads</strong> (ɡats) is on the same route. Bulgarian and Serbian <strong>година</strong> use a derivative, *godina, “hour, time”. In Polish that derivative is <em>godzina</em>, and it means hour. The route has 9 cells.</p><p>West Slavic and Ukrainian use *rokъ, “time, term”. Wiktionary derives it from *reťi, “to speak”, and describes a shift from speech to fate to time, as in Latin <em>fatum</em>. Polish <strong>rok</strong> (rɔk), Czech <strong>rok</strong> (rok), Ukrainian <strong>рік</strong> (rʲik) and Pannonian Rusyn <strong>рок</strong> (rɔk) make up its 7 cells. Russian kept the word too: <em>рок</em> in Russian is doom, fate.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,be,lv,bg,sr,pl,cs,uk,rsk\" data-word=\"year\">🗣 Compare год and rok</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>地図の「年」は524セルある。そのうち151セルは固有の語で、残る373セルが25の系統に分かれる。いちばん大きいのはラテン語<em>annus</em>の系統で65セル、イタリア語<strong>anno</strong>（ˈanno）、スペイン語<strong>año</strong>（ˈaɲo）、フランス語<strong>an</strong>（ɑ̃）がここに入る。ほかの系統には、もとは別のものを指していた語がいくつもある。たどると、雨季、暑い季節、実り、太陽、そして「ちょうどよい時」に行き着く。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"year\" data-code=\"la\">🗺️ 地図で「年」を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,es,fr,sa,fa,zh,ko,ru\" data-word=\"year\">🗣 系統ごとの「年」を比べる</button></div><h3>雨で数える</h3><p>ウィクショナリーがサンスクリットの<em>varṣá</em>に挙げる意味には、雨、にわか雨、複数形での雨季、そして年がある。語源は印欧祖語の形容詞 *h₁wersós「雨の多い、湿った」で、古代ギリシア語<em>hérsē</em>「露」と同源だという。この系統は7セルで、グジャラート語<strong>વર્ષ</strong>（ʋəɾʂ）、マラーティー語<strong>वर्ष</strong>（ʋəɾʂə）、オリヤー語<strong>ବର୍ଷ</strong>（bɔɾsɔ）、マラヤーラム語<strong>വർഷം</strong>（ʋaɾʂam）、タミル語<strong>வருடம்</strong>（ʋaɾuɖam）、カシミール語<strong>ؤری</strong>（ʋəriː）、そしてヨーロッパのロマ語<strong>berš</strong>（berʃ）が並ぶ。</p><p>サンスクリット自身のセルは別の系統にある。載っているのは<strong>संवत्सरः</strong>（sɐ̃ʋɐtsɐɾɐh）で、<em>vatsara</em>を元にした語だ。ウィクショナリーは<em>vatsara</em>を<em>vatsa</em>「子牛」から導き、どちらも印欧祖語 *wetsós「一年の」、さらに *wétos「年」にさかのぼらせる。ギリシア語<em>étos</em>「年」の元でもある。この系統は5セルで、ベンガル語<strong>বছর</strong>（bɔtʃʰoɾ）、テルグ語<strong>సంవత్సరం</strong>（sãʋat̪saɾam）などがある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sa,gu,mr,or,ml,ta,ks,rmy,bn,as,te\" data-word=\"year\">🗣 varṣá と vatsara を比べる</button></div><h3>暑い季節で数える</h3><p>ペルシア語<strong>سال</strong>（sɒːl）はイラン祖語 *carHdáh にさかのぼる。ウィクショナリーはこの語に「年」のほか「秋」「夏」の意味を挙げ、「温まる」を意味する語根から来た可能性があるとする。ラテン語<em>caleō</em>「温かい」と同じ語根である。古代ペルシア語では<strong>𐎰𐎼𐎭</strong>（θarda）と書き、アヴェスタ語の<em>sarəδa</em>はすでに「年」を意味した。この系統は12セルあり、タジク語<strong>сол</strong>（sol）、クルド語<strong>sal</strong>（sɑːl）、パルティア語<strong>sār</strong>（saːr）が入る。</p><p>12セルのうち4セルはインド・アーリア語だ。ヒンディー語<strong>साल</strong>（saːl）、ウルドゥー語<strong>سال</strong>（saːl）、パンジャーブ語<strong>ਸਾਲ</strong>（saːl）、シンド語<strong>سال</strong>（saːlʊ）。ヒンディー語には雨の語も残っている。ウィクショナリーはサンスクリットから借用した<em>varṣ</em>を載せ、<em>baras</em>と二重語の関係にあるとしている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"fa,peo,tg,ku,xpr,hi,ur,pa,sd\" data-word=\"year\">🗣 sāl と θarda を比べる</button></div><h3>実りで数える</h3><p>ウィクショナリーによれば、漢字の<strong>年</strong>は「禾」（穀物）を意味の部分にもつ字で、語の意味ははじめ「実り」、のちに「年」になった。この系統は18セルあり、どれも年と書く。北京語（njɛn˧˥）、広東語（niːn˨˩）、台山語（ⁿden˨˨）。</p><p>日本語も同じ字を書くが、読みは<strong>年</strong>（toɕi）、すなわち固有語の「とし」で、こちらは8セルの別系統になる。上代日本語のセルは<strong>登斯</strong>（təsi）。古事記（712年）の歌謡に出てくる表記である。『日本国語大辞典』は「とし」の古い意味として、五穀、特に稲とその作柄を挙げる。用例は万葉集4124番の歌で、願っていた雨が降ってきたのを見て、これなら「とし」は栄えるだろうと詠む。年の意味については、穀物が一度実るまでの期間が一年にあたるからだと説明している。</p><p>ゲルマン語の系統は62セルで、二番目に大きい。ウィクショナリーはゲルマン祖語 *jērą に「年」と「（豊かな）実り」の意味を挙げ、印欧祖語 *yóh₁r̥「年、収穫の季節」から導く。ゴート語は<strong>𐌾𐌴𐍂</strong>（jeːr）、古ノルド語は<strong>ár</strong>（ɑːr）、英語は<strong>year</strong>（jɪə）、トク・ピシン語は<strong>yia</strong>（jia）である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,yue_ts,ja,ojp,got,non,en,tpi\" data-word=\"year\">🗣 年、とし、year を比べる</button></div><h3>太陽と空</h3><p>韓国語の<strong>해</strong>（hɛ）は太陽のことだ。ウィクショナリーはこの語に四つの意味を挙げる。太陽、日の光、昼間、そして年。最後の意味には漢字語の년（年）が類義語として添えられている。記録に初めて現れるのは1103年の『鶏林類事』で、ハングルでは1447年、中期朝鮮語の<strong>·ᄒᆡ</strong>（hʌj）として出てくる。この系統は6セルで、釜山方言の<strong>해</strong>（hɛ）も含まれる。</p><p>地図では、台湾の四つの言語がオーストロネシア祖語 *kawaS を受け継いでいる。ウィクショナリーの語釈は「年、季節」、そして「空、天」である。パゼッヘ語<strong>kawas</strong>（kawas）、サオ語<strong>kawash</strong>（kawaθ）、タイヤル語<strong>kawas</strong>（kawas）、タロコ語<strong>hnkawas</strong>（hnkawas）。マレー語<strong>tahun</strong>（ˈtahon）は別の系統、マレー・ポリネシア祖語 *taqun に属し、こちらは34セルある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ko,ko_mid,ko_bus,pzh,ssf,tay,trv,ms\" data-word=\"year\">🗣 해 と kawas を比べる</button></div><h3>ちょうどよい時</h3><p>スラヴ語は二つに割れる。ロシア語<strong>год</strong>（ɡot）とベラルーシ語<strong>год</strong>（ɣot）はスラヴ祖語 *godъ「ちょうどよい時」から来ており、さらに「集める、結びつける」を意味する語根にさかのぼる。ラトビア語<strong>gads</strong>（ɡats）も同じ系統だ。ブルガリア語とセルビア語の<strong>година</strong>は派生語 *godina「時刻、時」を使う。この派生語はポーランド語では<em>godzina</em>になり、意味は「1時間」である。系統全体で9セル。</p><p>西スラヴ語とウクライナ語が使うのは *rokъ「時、期限」だ。ウィクショナリーはこれを *reťi「言う」から導き、ラテン語<em>fatum</em>と同じく、言葉から運命へ、運命から時へと意味が移ったとする。ポーランド語<strong>rok</strong>（rɔk）、チェコ語<strong>rok</strong>（rok）、ウクライナ語<strong>рік</strong>（rʲik）、パンノニア・ルシン語<strong>рок</strong>（rɔk）など7セル。ロシア語にもこの語はあるが、<em>рок</em>の意味は「宿命」である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,be,lv,bg,sr,pl,cs,uk,rsk\" data-word=\"year\">🗣 год と rok を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "Wiktionary: वर्ष (Sanskrit, Hindi)",
+        "url": "https://en.wiktionary.org/wiki/वर्ष"
+      },
+      {
+        "text": "Wiktionary: वत्सर (Sanskrit)",
+        "url": "https://en.wiktionary.org/wiki/वत्सर"
+      },
+      {
+        "text": "Wiktionary: Proto-Iranian *carHdáh",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Iranian/carHdáh"
+      },
+      {
+        "text": "Wiktionary: 年 (Chinese, Japanese)",
+        "url": "https://en.wiktionary.org/wiki/年"
+      },
+      {
+        "text": "Kotobank: 年 (デジタル大辞泉; 精選版 日本国語大辞典)",
+        "url": "https://kotobank.jp/word/%E5%B9%B4"
+      },
+      {
+        "text": "Wiktionary: Proto-Germanic *jērą",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/jērą"
+      },
+      {
+        "text": "Wiktionary: 해 (Korean)",
+        "url": "https://en.wiktionary.org/wiki/해"
+      },
+      {
+        "text": "Wiktionary: Proto-Austronesian *kawaS",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Austronesian/kawaS"
+      },
+      {
+        "text": "Wiktionary: Proto-Malayo-Polynesian *taqun",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Malayo-Polynesian/taqun"
+      },
+      {
+        "text": "Wiktionary: Proto-Slavic *godъ",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/godъ"
+      },
+      {
+        "text": "Wiktionary: Proto-Slavic *godina",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/godina"
+      },
+      {
+        "text": "Wiktionary: godzina (Polish)",
+        "url": "https://en.wiktionary.org/wiki/godzina"
+      },
+      {
+        "text": "Wiktionary: Proto-Slavic *rokъ",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/rokъ"
+      }
+    ]
+  },
+  {
+    "id": "rope-gut-reins-and-rays",
+    "icon": "🪢",
+    "tags": [
+      "etymology",
+      "body"
+    ],
+    "title": {
+      "en": "Rope: Gut, Reins and Rays",
+      "ja": "縄：はらわた、手綱、光線"
+    },
+    "summary": {
+      "en": "Romance rope words come from Greek χορδή, guts, by way of the lyre string. Sanskrit raśmi was a rope, a rein and a ray of light, and Chinese splits between 繩 and 索, which belongs mostly to Min and Hakka.",
+      "ja": "ロマンス諸語の縄は、はらわたを指すギリシャ語χορδήから竪琴の弦を経て来た。サンスクリットのraśmiは縄で、手綱で、光線でもあった。中国語は「繩」と、閩語・客家語に多い「索」に分かれる。"
+    },
+    "body": {
+      "en": "<p>In Ancient Greek, <em>χορδή</em> meant guts, and then things made from guts: the string of a lyre, a musical note, a sausage. Latin borrowed it as <em>chorda</em>, which Wiktionary glosses as tripe, catgut, and a rope for binding a slave. On the map that Latin word is a route of 39 cells, from Spanish <strong>cuerda</strong> (ˈkweɾða) to Breton <strong>kordenn</strong> (ˈkɔrdɛn). Only one other named route is as large: Proto-Austronesian *CaliS, behind Malay <strong>tali</strong> (ˈtali) and Malagasy <strong>tady</strong> (ˈtadi), also 39 cells. Another 177 of the 384 cells have a word of their own.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"rope\" data-code=\"es\">🗺️ Show rope on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,br,ms,mg\" data-word=\"rope\">🗣 Compare cuerda and tali</button></div><h3>From the Lyre to the Clock</h3><p>In the Homeric Hymn to Hermes, the god stretches seven strings of sheep gut across his new lyre, and the word in the line is <em>χορδάς</em>. Modern Greek <em>χορδή</em> is a bowstring, a violin string or a vocal cord, and the Greek cell for rope is a different word, <strong>σχοινί</strong> (sçiˈni). The Romance languages kept the rope: Italian, Portuguese and Catalan <strong>corda</strong>, French <strong>corde</strong> (kɔʁd), Ido <strong>kordo</strong> (ˈkordo). Of the route's 39 cells, 13 are varieties of Spanish, 10 of French and 6 of Portuguese. Latin itself is not on it. Its cell is <strong>fūnis</strong> (ˈfuːnis).</p><p>Spanish <em>cuerda</em> never let go of the older senses. Wiktionary lists it for rope, the string of an instrument, the chord of a circle, and clockwork, and <em>dar cuerda</em> is to wind up a toy or a clock.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,fr,it,pt,ca,br,io,el,la\" data-word=\"rope\">🗣 Compare corda and its neighbours</button></div><h3>Three Germanic Ropes</h3><p>English <strong>rope</strong> (ɹəʊp), Swedish <strong>rep</strong> (reːp), Icelandic <strong>reipi</strong> (ˈreiːpɪ) and Low German <strong>Reep</strong> (reːp) come from Proto-Germanic *raipaz, which Wiktionary traces to a root *h₁reyp-, “to peel off, tear; border, edge, strip”. The route has 38 cells. 28 of them are varieties of English, and two more are borrowings of the English word: Tok Pisin <strong>rop</strong> (rop) and Pitjantjatjara <strong>ruupa</strong> (ˈɻuːpa).</p><p>German <strong>Seil</strong> (zaɪ̯l) and Luxembourgish <strong>Seel</strong> (zeːl) go back to *sailą, 6 cells. Wiktionary places a <em>Seil</em> in the middle of a scale: thicker than a <em>Schnur</em>, a string, and thinner than a <em>Tau</em>. Dutch <strong>touw</strong> (tɑu̯), Afrikaans <strong>tou</strong> (tœu̯) and West Frisian <strong>tou</strong> (tɔu̯) come from *tawwą, 4 cells, the source also of English <em>tow</em>.</p><p>English has a second, unrelated rope. Middle English <em>rop</em>, from Old English, meant gut, and its plural survives in <em>ropes</em>, the small intestines. According to Wiktionary, it was pulled to its modern pronunciation by the other <em>rope</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,sv,is,nds,tpi,pjt,de,lb,nl,af,fy\" data-word=\"rope\">🗣 Compare rope, Seil and touw</button></div><h3>Reins and Rays</h3><p>Hindi <strong>रस्सी</strong> (ɾəsːiː), Punjabi <strong>ਰੱਸੀ</strong> (ɾəsːiː), Urdu <strong>رسی</strong> (ɾəsːiː) and Sindhi <strong>رسو</strong> (rəso) make a route of 4 cells from Sanskrit <em>raśmí</em>. Wiktionary gives the Sanskrit word five senses: rope or cord, rein or bridle, whip, measuring cord, and ray of light. Its root, Proto-Indo-Iranian *rać-, means “to bind, tie”. A Rigveda verse (8.25.18) speaks of one who measured the boundaries of heaven and earth with his <em>raśmi</em> (in the translation Wiktionary quotes, his ray).</p><p>The light sense lives on in borrowings. Hindi also took <em>रश्मि</em> directly from Sanskrit, for “ray, beam”, and it is a girl's name, Rashmi. Thai borrowed it as <em>รัศมี</em>, a halo and, in geometry, a radius. Sanskrit's own cell holds another word, <strong>रज्जुः</strong> (ɾɐddʑuh).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hi,pa,ur,sd,sa\" data-word=\"rope\">🗣 Compare रस्सी and its relatives</button></div><h3>Twisted in East Asia</h3><p>Chinese splits in two. 繩 has 17 cells: Mandarin <strong>绳子</strong> (ʂəŋ˧˥ tsɨ), Cantonese <strong>繩</strong> (sɪŋ˨˩), Shanghainese <strong>绳</strong> (zəŋ˨˧) and Old Chinese <strong>繩</strong> (*Cə-m.rəŋ). Wiktionary derives it from Proto-Sino-Tibetan *bliŋ, “string; thread; cord”. 索 has 10, nearly all Min and Hakka: Fuzhou <strong>索</strong> (sɔʔ˨˦), Meixian Hakka <strong>索</strong> (sɔk˩), Xiamen and Taiwanese Hokkien <strong>索仔</strong> (soʔ˧˨ a˥˧), and one Mandarin city, Kunming, with <strong>索子</strong> (suo˧˩ tsɿ˥˧).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,wuu,och,cdo,hak_cn,nan,zh_km\" data-word=\"rope\">🗣 Compare 繩 and 索</button></div><p>Wiktionary, after Schuessler (2007), takes 索 from Austroasiatic and compares Proto-Vietic *ɟaːk, “rope”, the source of Vietnamese <em>chạc</em>. The entry for <em>chạc</em> in turn compares Proto-Tai *ɟɤːk, behind Thai <strong>เชือก</strong> (tɕʰɯa̯k˥˩), Lao <strong>ເຊືອກ</strong> (sɯːə̯k˥˨), Shan <strong>ၸိူၵ်ႈ</strong> (tɕɤk˧˨) and Zhuang <strong>cag</strong> (ɕaːk˧). The Vietnamese cell itself is <strong>dây</strong> (zəj˧), which also covers cord, wire and string.</p><p>Japanese has two everyday words, and the cell holds both: <strong>縄 / 綱</strong> (nawa / tsɯna). Old Japanese <strong>奈波</strong> (napa) is in Man'yōshū 20.4429, where a stabled horse breaks its rope. The Nihon Kokugo Daijiten says the thick kind is usually called <em>tsuna</em> and the thin kind <em>himo</em>. Wiktionary, citing the Nihon Kokugo Daijiten, derives <em>nawa</em> from the verb 綯う (<em>nau</em>), “to twist together into twine”, and cites the Kōjien for linking <em>tsuna</em> to 蔦 (<em>tsuta</em>), a vine. Okinawan uses the second word alone, <strong>綱</strong> (tɕina).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"th,lo,shn,za,vi,ja,ojp,ja_oki\" data-word=\"rope\">🗣 Compare เชือก, dây and 縄</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>古代ギリシャ語の<em>χορδή</em>は、はらわたのことだった。そこから、はらわたで作るものも指すようになった。竪琴の弦、楽音、それに腸詰めである。ラテン語はこれを<em>chorda</em>として借り、ウィクショナリーは臓物、ガット弦、奴隷を縛る縄という意味を挙げている。地図ではこのラテン語が39セルの系統になっていて、スペイン語<strong>cuerda</strong>（ˈkweɾða）からブルトン語<strong>kordenn</strong>（ˈkɔrdɛn）までが並ぶ。名前のついた系統でこれと並ぶのは、マレー語<strong>tali</strong>（ˈtali）やマダガスカル語<strong>tady</strong>（ˈtadi）のもとになったオーストロネシア祖語 *CaliS だけで、こちらも39セルある。384セルのうち177セルは、それぞれ独自の語だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"rope\" data-code=\"es\">🗺️ 地図で縄を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,br,ms,mg\" data-word=\"rope\">🗣 cuerdaとtaliを比べる</button></div><h3>竪琴から時計まで</h3><p>『ホメーロス風讃歌』のヘルメース讃歌では、神が作ったばかりの竪琴に羊の腸の弦を7本張る。この弦を指す語が<em>χορδάς</em>だ。現代ギリシャ語の<em>χορδή</em>は弓の弦、バイオリンの弦、声帯を指し、地図のギリシャ語の縄は別の語の<strong>σχοινί</strong>（sçiˈni）である。縄の意味を受け継いだのはロマンス諸語のほうだった。イタリア語・ポルトガル語・カタルーニャ語の<strong>corda</strong>、フランス語<strong>corde</strong>（kɔʁd）、イド語<strong>kordo</strong>（ˈkordo）がそうだ。系統の39セルのうち13がスペイン語、10がフランス語、6がポルトガル語の変種である。ラテン語そのものはこの系統に入っていない。ラテン語のセルは<strong>fūnis</strong>（ˈfuːnis）だ。</p><p>スペイン語の<em>cuerda</em>は古い意味を手放さなかった。ウィクショナリーは縄のほかに楽器の弦、円の弦、ぜんまい仕掛けを挙げていて、<em>dar cuerda</em>はおもちゃや時計のねじを巻くことである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,fr,it,pt,ca,br,io,el,la\" data-word=\"rope\">🗣 cordaと周りの言語を比べる</button></div><h3>ゲルマン語の三本の縄</h3><p>英語<strong>rope</strong>（ɹəʊp）、スウェーデン語<strong>rep</strong>（reːp）、アイスランド語<strong>reipi</strong>（ˈreiːpɪ）、低地ドイツ語<strong>Reep</strong>（reːp）は、ゲルマン祖語 *raipaz にさかのぼる。ウィクショナリーはさらに、「はぎ取る、裂く。へり、縁、細長い切れ」を意味する語根 *h₁reyp- までたどっている。この系統は38セルで、そのうち28セルは英語の変種だ。ほかに2セルが英語からの借用で、トク・ピシン<strong>rop</strong>（rop）とピチャンチャチャラ語<strong>ruupa</strong>（ˈɻuːpa）がある。</p><p>ドイツ語<strong>Seil</strong>（zaɪ̯l）とルクセンブルク語<strong>Seel</strong>（zeːl）は *sailą から来ていて、6セルある。ウィクショナリーによると、<em>Seil</em>は太さの順でちょうど中ほどにあたり、ひもの<em>Schnur</em>より太く、<em>Tau</em>より細い。オランダ語<strong>touw</strong>（tɑu̯）、アフリカーンス語<strong>tou</strong>（tœu̯）、西フリジア語<strong>tou</strong>（tɔu̯）は *tawwą から来た4セルで、英語の<em>tow</em>（引き綱）も同じ語から出ている。</p><p>英語にはもう一つ、別系統のropeがある。古英語から来た中英語の<em>rop</em>ははらわたのことで、複数形の<em>ropes</em>は今も小腸を指す。ウィクショナリーによれば、この語の発音は縄のほうの<em>rope</em>に引き寄せられて今の形になった。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,sv,is,nds,tpi,pjt,de,lb,nl,af,fy\" data-word=\"rope\">🗣 rope・Seil・touwを比べる</button></div><h3>手綱と光線</h3><p>ヒンディー語<strong>रस्सी</strong>（ɾəsːiː）、パンジャーブ語<strong>ਰੱਸੀ</strong>（ɾəsːiː）、ウルドゥー語<strong>رسی</strong>（ɾəsːiː）、シンド語<strong>رسو</strong>（rəso）の4セルは、サンスクリット<em>raśmí</em>から来た系統だ。ウィクショナリーはこのサンスクリットの語に五つの意味を挙げる。縄やひも、手綱やくつわ、鞭、測量用の縄、そして光線である。語根はインド・イラン祖語の *rać- で、「縛る、結ぶ」という意味だ。リグ・ヴェーダの一節（8.25.18）には、天と地の境を<em>raśmi</em>で測った者が出てくる。ウィクショナリーが引く英訳では、ここは光線になっている。</p><p>光の意味は借用語に残った。ヒンディー語は<em>रश्मि</em>をサンスクリットから直接借りて「光線」の意味で使い、女性の名前ラシュミにもなっている。タイ語は<em>รัศมี</em>として借り、後光や、幾何学の半径を指す。サンスクリット自身のセルには、別の語<strong>रज्जुः</strong>（ɾɐddʑuh）が入っている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hi,pa,ur,sd,sa\" data-word=\"rope\">🗣 रस्सी と仲間を比べる</button></div><h3>東アジアの撚り方</h3><p>中国語は二つに分かれる。「繩」は17セルで、標準中国語<strong>绳子</strong>（ʂəŋ˧˥ tsɨ）、広東語<strong>繩</strong>（sɪŋ˨˩）、上海語<strong>绳</strong>（zəŋ˨˧）、上古中国語<strong>繩</strong>（*Cə-m.rəŋ）がここに入る。ウィクショナリーは、「ひも、糸、縄」を意味するシナ・チベット祖語 *bliŋ から来たとしている。「索」は10セルで、ほとんどが閩語と客家語だ。福州語<strong>索</strong>（sɔʔ˨˦）、梅県の客家語<strong>索</strong>（sɔk˩）、廈門と台湾の閩南語<strong>索仔</strong>（soʔ˧˨ a˥˧）が並び、官話の町で入っているのは<strong>索子</strong>（suo˧˩ tsɿ˥˧）の昆明だけである。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,wuu,och,cdo,hak_cn,nan,zh_km\" data-word=\"rope\">🗣 繩と索を比べる</button></div><p>ウィクショナリーはシュースラー（2007）に従って「索」をオーストロアジア語族からの語とし、「縄」を意味するベト祖語 *ɟaːk と比べている。ベトナム語<em>chạc</em>のもとになった語だ。その<em>chạc</em>の項目は、さらにタイ祖語 *ɟɤːk と比べている。こちらはタイ語<strong>เชือก</strong>（tɕʰɯa̯k˥˩）、ラオ語<strong>ເຊືອກ</strong>（sɯːə̯k˥˨）、シャン語<strong>ၸိူၵ်ႈ</strong>（tɕɤk˧˨）、チワン語<strong>cag</strong>（ɕaːk˧）のもとになった。地図のベトナム語のセルは<strong>dây</strong>（zəj˧）で、こちらは縄、ひも、針金、弦までをまとめて指す。</p><p>日本語には日常の語が二つあり、セルにも両方が入っている。<strong>縄 / 綱</strong>（nawa / tsɯna）だ。上代日本語の<strong>奈波</strong>（napa）は万葉集20・4429に出てきて、厩の馬が縄を断つ。『日本国語大辞典』は、ふつう太いものを綱、細いものを紐（ひも）と呼ぶと書いている。ウィクショナリーは同じ辞典を引いて「なわ」を動詞「綯う（なう）」、つまり繊維をより合わせることから出たとし、「つな」については『広辞苑』を引いて蔦（つた）との関係を挙げる。沖縄語は二つ目の語だけを使い、<strong>綱</strong>（tɕina）と言う。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"th,lo,shn,za,vi,ja,ojp,ja_oki\" data-word=\"rope\">🗣 เชือก、dây、縄を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"chorda\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/chorda"
+      },
+      {
+        "text": "\"χορδή\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/χορδή"
+      },
+      {
+        "text": "\"cuerda\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/cuerda"
+      },
+      {
+        "text": "\"dar cuerda\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/dar_cuerda"
+      },
+      {
+        "text": "\"rope\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/rope"
+      },
+      {
+        "text": "\"Seil\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Seil"
+      },
+      {
+        "text": "\"touw\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/touw"
+      },
+      {
+        "text": "\"रश्मि\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/रश्मि"
+      },
+      {
+        "text": "\"रस्सी\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/रस्सी"
+      },
+      {
+        "text": "\"รัศมี\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/รัศมี"
+      },
+      {
+        "text": "\"繩\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/繩"
+      },
+      {
+        "text": "\"索\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/索"
+      },
+      {
+        "text": "\"chạc\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/chạc"
+      },
+      {
+        "text": "\"เชือก\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/เชือก"
+      },
+      {
+        "text": "\"縄\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/縄"
+      },
+      {
+        "text": "\"綱\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/綱"
+      },
+      {
+        "text": "\"tali\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/tali"
+      },
+      {
+        "text": "\"縄\". 精選版 日本国語大辞典, kotobank.jp, accessed 2026.",
+        "url": "https://kotobank.jp/word/%E7%B8%84"
+      }
+    ]
+  },
+  {
+    "id": "sing-say-a-song",
+    "icon": "🎤",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "Sing: Say a Song",
+      "ja": "歌う：歌を言う"
+    },
+    "summary": {
+      "en": "Latin canere gave way to its frequentative cantāre, which now sings in 85 cells from Spain to the Philippines. Elsewhere singing is a song plus a verb: Korean 노래하다 “song-do”, Turkish şarkı söylemek “say a song”, Persian āvāz xândan, Bashkir йыр + -ла-.",
+      "ja": "ラテン語のcanereは反復形のcantāreに席を譲り、今ではスペインからフィリピンまで85セルで歌っている。ほかの地域では「歌」に動詞を添えて歌う。朝鮮語の노래하다は「歌する」、トルコ語のşarkı söylemekは「歌を言う」、ペルシャ語ではāvāz xândan、バシキール語ではйыр＋-ла-だ。"
+    },
+    "body": {
+      "en": "<p>Latin had a verb for singing, <strong>canere</strong> (ˈkanere). Its daughters did not keep it. They took <em>cantāre</em>, which Wiktionary describes as the frequentative of <em>canō</em>. Italian says <strong>cantare</strong> (kanˈtaːre), French <strong>chanter</strong> (ʃɑ̃te) and Romanian <strong>a cânta</strong> (a kɨnˈta). The exact spelling <strong>cantar</strong> fills 36 cells, from Galician and Catalan to 21 Spanish and six Portuguese cells. In all, 85 of the map's 400 cells sit on this route, which the map traces to Proto-Indo-European *keh₂n-. That makes it the largest route for this word.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"sing\" data-code=\"la\">🗺️ Show sing on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,es,fr,ro,pt,sq,mt,ceb,tl\" data-word=\"sing\">🗣 Compare canere and cantāre</button></div><h3>Cantāre on the move</h3><p>The Latin word also travelled past the Romance-speaking area. Albanian <strong>këndoj</strong> (kənˈdɔj) was borrowed through Vulgar Latin. Maltese <strong>kanta</strong> (ˈkanta) came from Sicilian <em>cantari</em> or Italian <em>cantare</em>. In the Philippines, Spanish <em>canta</em> became Cebuano <strong>kanta</strong> (ˈkanta) and Tagalog <em>kanta</em>. With the infix <em>-um-</em>, Tagalog makes the verb <strong>kumanta</strong> (kumanˈta), which the Tagalog cell lists beside <strong>umawit</strong> (ʔuˈmawit).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sq,mt,ceb,tl,it,es\" data-word=\"sing\">🗣 Compare the borrowed kanta</button></div><p>Celtic kept the root without Latin's help. Welsh <strong>canu</strong> (ˈkanɨ) comes from Proto-Celtic *kaneti. Wiktionary also analyses it as <em>cân</em>, “song”, plus the suffix <em>-u</em>. Irish <strong>can</strong> (kan̪ˠ) and Breton <strong>kanañ</strong> (ˈkɑ̃ːnã) go back to the same *kaneti. Wiktionary's list of descendants of *keh₂n- also includes Proto-Germanic *hanô, “rooster”, and *hanjō, “hen”. The rooster was named from the same root as the singer.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"cy,ga,br,la\" data-word=\"sing\">🗣 Compare the Celtic verbs</button></div><h3>*singwaną: 58 cells</h3><p>English uses another root. <strong>Sing</strong> (sɪŋ) goes back through Old English <em>singan</em> to Proto-Germanic *singwaną, and Wiktionary takes that to Proto-Indo-European *sengʷʰ-, glossed “to recite, sing”. The route has 58 cells: German <strong>singen</strong> (ˈzɪŋən), Swedish <strong>sjunga</strong> (ˈɧɵŋːa), Icelandic <strong>syngja</strong> (ˈsɪɲca), Yiddish <strong>זינגען</strong> (ˈzɪnɡn̩) and Sranan <strong>singi</strong> (ˈsiŋi) in Suriname.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,sv,is,yi,srn\" data-word=\"sing\">🗣 Compare the *singwaną verbs</button></div><h3>Say a song</h3><p>In many languages singing is a song plus a verb. Korean <strong>노래하다</strong> (noɾɛɦada) is <em>노래</em>, “song”, with <em>-하다</em>, “do”. Turkish says <strong>şarkı söylemek</strong> (ʃaɾˈkɯ søjleˈmec), and the first sense of <em>söylemek</em> is “to say, to tell”. <em>Şarkı</em> came through Ottoman Turkish from Arabic <em>šarqiyy</em>, “eastern”. Persian <strong>آواز خواندن</strong> (ʔɒːˈvɒːz xɒːnˈdæn) joins <em>āvāz</em>, “voice, sound, tune”, with <em>xândan</em>, whose senses run from “to read” and “to recite” to “to sing”. Thai <strong>ร้องเพลง</strong> (rɔːŋ˦˥pʰleːŋ˧) uses <em>ร้อง</em>, whose first gloss is “to utter or emit loud sounds: to cry, to roar”, plus <em>เพลง</em>, “song; music”. Hausa <strong>rera waƙa</strong> (ɽéːrà wáːkʼàː) has <em>waƙa</em>, “song”, as its second word.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ko,tr,fa,th,ha\" data-word=\"sing\">🗣 Compare the song-plus-verb phrases</button></div><h3>Verbs made from songs</h3><p>Other languages turn the noun into a single verb. Bashkir <strong>йырлау</strong> (jɯrˈɫaw) is <em>йыр</em>, “song”, plus the verb-forming <em>-ла-</em>, from Proto-Turkic *yïr. Nine cells share that route, among them Tatar <strong>җырлау</strong> (ʑɤrˈlaw), Kyrgyz <strong>ырдоо</strong> (ɯrˈdoː) and Chuvash <strong>юрла</strong> (jurla). Hungarian <strong>énekelni</strong> (ˈeːnɛkɛlni) is <em>ének</em>, “song”, plus <em>-el</em>. Lithuanian <strong>dainuoti</strong> (dɐɪˈnuɔtʲɪ) is <em>daina</em>, “song”, plus <em>-uoti</em>. Japanese <strong>歌う</strong> (ɯtaɯ), <em>utau</em>, is related to the noun 歌 (<em>uta</em>), “song”. Wiktionary dates the verb's first attestation to the <em>Kojiki</em> of 712.</p><p>Greek went the other way. Ancient Greek sang with <strong>ᾄδειν</strong> (áːi̯deːn). Modern <strong>τραγουδώ</strong> (tɾaɣuˈðo) descends from Ancient Greek <em>tragōidô</em>, “to act a tragedy; to make famous”, the verb behind English <em>tragedy</em>. The modern noun for a song, <em>τραγούδι</em>, was then made from the verb.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ba,tt,ky,cv,hu,lt,ja,el,el_grc\" data-word=\"sing\">🗣 Compare the verbs made from songs</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ラテン語には「歌う」を表す<strong>canere</strong>（ˈkanere）という動詞があった。ところが娘言語はこれを受け継がなかった。選ばれたのは<em>cantāre</em>のほうだ。ウィクショナリーはこれを<em>canō</em>の反復動詞としている。イタリア語は<strong>cantare</strong>（kanˈtaːre）、フランス語は<strong>chanter</strong>（ʃɑ̃te）、ルーマニア語は<strong>a cânta</strong>（a kɨnˈta）と言う。<strong>cantar</strong>とまったく同じ綴りのセルは36あり、ガリシア語、カタルーニャ語から、スペイン語の21セル、ポルトガル語の6セルまで及ぶ。地図の400セルのうち85セルがこの系統で、地図はこれを印欧祖語*keh₂n-にさかのぼらせている。この語では最大の系統だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"sing\" data-code=\"la\">🗺️ 地図で「歌う」を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,it,es,fr,ro,pt,sq,mt,ceb,tl\" data-word=\"sing\">🗣 canereとcantāreを比べる</button></div><h3>旅をするcantāre</h3><p>このラテン語はロマンス語圏の外へも出ていった。アルバニア語<strong>këndoj</strong>（kənˈdɔj）は俗ラテン語を通じて借用された。マルタ語<strong>kanta</strong>（ˈkanta）はシチリア語<em>cantari</em>かイタリア語<em>cantare</em>から来た。フィリピンではスペイン語の<em>canta</em>がセブアノ語<strong>kanta</strong>（ˈkanta）とタガログ語<em>kanta</em>になった。タガログ語はこれに接中辞<em>-um-</em>を入れて動詞<strong>kumanta</strong>（kumanˈta）を作る。タガログ語のセルには、もう一つの語<strong>umawit</strong>（ʔuˈmawit）も並べてある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"sq,mt,ceb,tl,it,es\" data-word=\"sing\">🗣 借用されたkantaを比べる</button></div><p>ケルト語はラテン語を介さずにこの語根を残した。ウェールズ語<strong>canu</strong>（ˈkanɨ）はケルト祖語*kanetiから来ている。ウィクショナリーは<em>cân</em>「歌」に接尾辞<em>-u</em>が付いた形とも分析する。アイルランド語<strong>can</strong>（kan̪ˠ）とブルトン語<strong>kanañ</strong>（ˈkɑ̃ːnã）も同じ*kanetiにさかのぼる。ウィクショナリーが挙げる*keh₂n-の子孫には、ゲルマン祖語の*hanô「雄鶏」と*hanjō「雌鶏」も入っている。雄鶏は、歌い手と同じ語根から名づけられたわけだ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"cy,ga,br,la\" data-word=\"sing\">🗣 ケルト語の動詞を比べる</button></div><h3>*singwaną：58セル</h3><p>英語は別の語根を使う。<strong>sing</strong>（sɪŋ）は古英語<em>singan</em>を経てゲルマン祖語*singwanąにさかのぼる。ウィクショナリーはさらに印欧祖語*sengʷʰ-「唱える、歌う」に結びつけている。この系統は58セルある。ドイツ語<strong>singen</strong>（ˈzɪŋən）、スウェーデン語<strong>sjunga</strong>（ˈɧɵŋːa）、アイスランド語<strong>syngja</strong>（ˈsɪɲca）、イディッシュ語<strong>זינגען</strong>（ˈzɪnɡn̩）、それにスリナムのスラナン語<strong>singi</strong>（ˈsiŋi）がここに入る。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,sv,is,yi,srn\" data-word=\"sing\">🗣 *singwanąの動詞を比べる</button></div><h3>歌を言う</h3><p>「歌」に動詞を添えて「歌う」とする言語は多い。朝鮮語<strong>노래하다</strong>（noɾɛɦada）は<em>노래</em>「歌」に<em>-하다</em>「する」が付いたものだ。トルコ語は<strong>şarkı söylemek</strong>（ʃaɾˈkɯ søjleˈmec）と言う。<em>söylemek</em>の第一の意味は「言う、告げる」である。<em>şarkı</em>はオスマン語を経てアラビア語<em>šarqiyy</em>「東の」から来た。ペルシャ語<strong>آواز خواندن</strong>（ʔɒːˈvɒːz xɒːnˈdæn）は、<em>āvāz</em>「声、音、節」と<em>xândan</em>を組み合わせる。<em>xândan</em>の意味は「読む」「朗唱する」から「歌う」にまで及ぶ。タイ語<strong>ร้องเพลง</strong>（rɔːŋ˦˥pʰleːŋ˧）の<em>ร้อง</em>は、まず大きな声を出す、叫ぶ、吠えると訳される語で、そこに<em>เพลง</em>「歌、音楽」が続く。ハウサ語<strong>rera waƙa</strong>（ɽéːrà wáːkʼàː）では、2語目の<em>waƙa</em>が「歌」だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ko,tr,fa,th,ha\" data-word=\"sing\">🗣 「歌＋動詞」の言い方を比べる</button></div><h3>歌から生まれた動詞</h3><p>名詞の「歌」を1語の動詞にする言語もある。バシキール語<strong>йырлау</strong>（jɯrˈɫaw）は<em>йыр</em>「歌」に動詞を作る<em>-ла-</em>が付いたもので、テュルク祖語*yïrにさかのぼる。この系統は9セルで、タタール語<strong>җырлау</strong>（ʑɤrˈlaw）、キルギス語<strong>ырдоо</strong>（ɯrˈdoː）、チュヴァシ語<strong>юрла</strong>（jurla）などが入る。ハンガリー語<strong>énekelni</strong>（ˈeːnɛkɛlni）は<em>ének</em>「歌」に<em>-el</em>、リトアニア語<strong>dainuoti</strong>（dɐɪˈnuɔtʲɪ）は<em>daina</em>「歌」に<em>-uoti</em>が付いた形だ。日本語の<strong>歌う</strong>（ɯtaɯ）は名詞の歌（うた）と関係がある。ウィクショナリーによれば、動詞としての初出は712年の『古事記』である。</p><p>ギリシャ語は逆の道をたどった。古代ギリシャ語では<strong>ᾄδειν</strong>（áːi̯deːn）で歌った。現代語の<strong>τραγουδώ</strong>（tɾaɣuˈðo）は、古代ギリシャ語の<em>tragōidô</em>「悲劇を演じる、名高くする」から来ている。英語<em>tragedy</em>の背後にある動詞だ。そして現代語で歌を表す名詞<em>τραγούδι</em>は、この動詞から作られた。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ba,tt,ky,cv,hu,lt,ja,el,el_grc\" data-word=\"sing\">🗣 歌から生まれた動詞を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"cantare (Italian: from Latin cantāre, frequentative of canō)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/cantare"
+      },
+      {
+        "text": "\"këndoj\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/këndoj"
+      },
+      {
+        "text": "\"kanta (Maltese, Cebuano, Tagalog)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kanta"
+      },
+      {
+        "text": "\"kumanta\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/kumanta"
+      },
+      {
+        "text": "\"canu (Welsh)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/canu"
+      },
+      {
+        "text": "\"can (Irish)\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/can"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Brythonic/kėnɨd\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Brythonic/kėnɨd"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/keh₂n-\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/keh₂n-"
+      },
+      {
+        "text": "\"sing\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sing"
+      },
+      {
+        "text": "\"노래하다\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/노래하다"
+      },
+      {
+        "text": "\"söylemek\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/söylemek"
+      },
+      {
+        "text": "\"şarkı\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/şarkı"
+      },
+      {
+        "text": "\"آواز\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/آواز"
+      },
+      {
+        "text": "\"خواندن\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/خواندن"
+      },
+      {
+        "text": "\"เพลง\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/เพลง"
+      },
+      {
+        "text": "\"ร้องเพลง\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ร้องเพลง"
+      },
+      {
+        "text": "\"waƙa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/waƙa"
+      },
+      {
+        "text": "\"йырлау\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/йырлау"
+      },
+      {
+        "text": "\"énekel\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/énekel"
+      },
+      {
+        "text": "\"dainuoti\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/dainuoti"
+      },
+      {
+        "text": "\"うたう\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/うたう"
+      },
+      {
+        "text": "\"τραγουδάω\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/τραγουδάω"
+      },
+      {
+        "text": "\"τραγούδι\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/τραγούδι"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Germanic/hanô\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/hanô"
+      },
+      {
+        "text": "\"ร้อง\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ร้อง"
+      }
+    ]
+  },
+  {
+    "id": "wash-hands-yes-shirts-no",
+    "icon": "🫧",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "Wash: Hands Yes, Shirts No",
+      "ja": "洗う：手は洗う、服は別"
+    },
+    "summary": {
+      "en": "Vietnamese rửa washes anything but cloth and rice, and Korean, Thai and Russian keep a separate laundry verb. English wash is built on the root of water, the root of Latin lavāre also gave English lather and lye, and Chinese 洗 and Thai ล้าง also develop photos.",
+      "ja": "ベトナム語のrửaは布と米以外を洗う語で、韓国語、タイ語、ロシア語にも洗濯専用の動詞がある。英語のwashは「水」の語根から、ラテン語lavāreの語根からはlatherとlyeが出た。中国語の洗とタイ語のล้างは写真の現像にも使う。"
+    },
+    "body": {
+      "en": "<p>Vietnamese has a verb for washing, <strong>rửa</strong> (zɨə˧˩˧), and Wiktionary defines it by what it leaves out: to wash something non-fabric and non-rice. You <em>rửa tay</em>, wash your hands, and <em>rửa bát</em>, the dishes. Clothes and bedding take <em>giặt</em>, as in <em>máy giặt</em>, a washing machine. Uncooked rice takes <em>vo</em>, a verb that also means to crumple something into a ball. Hair takes <em>gội</em>. In chữ Nôm, rửa was written <strong>𣳮</strong>. The Word Map asks for the everyday verb, the one for hands and cups, and leaves the laundry verb out wherever a language has one. That rule holds across all 371 cells.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"wash\" data-code=\"vi\">🗺️ Show wash on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"vi,vi_c,vi_s,vi_nom,ja,zh\" data-word=\"wash\">🗣 Compare rửa, 洗う and 洗</button></div><h3>Wash and water</h3><p>English <strong>wash</strong> (wɒʃ) is on a route of 48 cells, 25 of them varieties of English. Wiktionary traces it through Old English <em>wascan</em> to Proto-Germanic <em>*waskaną</em>, earlier <em>*watskaną</em>, a present stem built on Proto-Indo-European <em>*wed-</em>, “wet, water”. The same root gives <em>water</em>. German says <strong>waschen</strong> (ˈvaʃn̩), Dutch <strong>wassen</strong> (ˈʋɑsə), Danish <strong>vaske</strong> (ˈvasɡ̊ə), and Old High German <strong>wascan</strong> (ˈwaskan) still has the <em>sk</em>. Yiddish has <strong>וואַשן</strong> (ˈvaʃn̩), and Sranan Tongo in Suriname took <strong>wasi</strong> (ˈwasi) from English. Gothic <strong>𐌸𐍅𐌰𐌷𐌰𐌽</strong> (ˈθwahan), Icelandic <strong>þvo</strong> (θvɔː) and Swedish <strong>tvätta</strong> (ˈtvɛtːa) use other verbs.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,goh,osx,de,nl,da,yi,srn,got,is,sv\" data-word=\"wash\">🗣 Compare wash, waschen and þvo</button></div><h3>Lavāre, lather and lye</h3><p>The largest named route, 60 cells, starts from Proto-Indo-European <em>*lewh₃-</em>, “to wash”. Latin made it <strong>lavāre</strong> (laˈwaːre). French has <strong>laver</strong> (lave), Italian <strong>lavare</strong> (laˈvaːre), Spanish <strong>lavar</strong> (laˈβaɾ) in 21 cells, Haitian Creole <strong>lave</strong> (lave), and Papiamento and Kabuverdianu <strong>laba</strong>. Romanian hides the root: <strong>a spăla</strong> (a spəˈla) comes from Vulgar Latin <em>*experlavāre</em>, so the <em>l</em> left in it is the <em>l</em> of <em>lavāre</em>. Albanian <strong>laj</strong> (laj) was never Latin. It comes from the same root through Proto-Albanian.</p><p>English has the root too, hidden in two nouns. <em>Lather</em> comes from Old English <em>lēaþor</em>, a kind of soda for soap, from Proto-Indo-European <em>*lówh₃trom</em>, “that which is used for washing”. <em>Lye</em> comes from Proto-Germanic <em>*laugō</em>, from the same <em>*lewh₃-</em>. Latin then lent English <em>lavatory</em> and, through Old French <em>lavandiere</em>, <em>launder</em>. Slavic did the same with its own verb. Russian <strong>мыть</strong> (mɨtʲ), from Proto-Slavic <em>*myti</em>, a route of 13 cells, gave <em>мыло</em>, soap, the thing you wash with.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,es,pt,ro,sq,ht,pap,kea,ru,pl,cs,cu\" data-word=\"wash\">🗣 Compare lavāre, a spăla, laj and мыть</button></div><h3>Water sprites</h3><p>A route of seven cells runs from Proto-Indo-European <em>*neygʷ-</em>. Irish and Scottish Gaelic write <strong>nigh</strong>, said (nʲiɟ) in Irish and (ɲiː) in Gaelic. Manx has <strong>niee</strong> (nʲiː) and Old Irish <strong>nigid</strong> (ˈnʲiɣʲəðʲ). The first sense Wiktionary gives for Ancient Greek <strong>νίζειν</strong> (nízdeːn) is to wash the hands or feet of another person. Modern Greek uses <strong>πλένω</strong> (ˈpleno). Germanic kept the root in its water spirits. German <em>Nix</em> comes from Proto-Germanic <em>*nikwus</em> and that root, and Old English <em>nicor</em>, possibly from the same source, was a water monster. The Old English Letter of Alexander to Aristotle uses <em>nicoras</em> for the hippopotamuses that tear Alexander’s guides apart in a river.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ga,gd,gv,sga,el_grc,el_koi,el\" data-word=\"wash\">🗣 Compare nigh, nigid and νίζειν</button></div><h3>Laundry has its own verb</h3><p>Vietnamese is not alone. Korean washes hands with <strong>씻다</strong> (ɕ͈it̚t͈a) and clothes with <em>빨다</em>. 씻다 was Middle Korean <strong>싯·다</strong> (sista), and the Jīlín lèishì (雞林類事), written in 1103–1104, recorded it in Chinese characters as 時蛇. Thai washes hands with <strong>ล้าง</strong> (laːŋ˦˥) and clothes with <em>ซัก</em>, which Wiktionary derives from Proto-Tai <em>*zak</em>, “to wash clothes”. Lao <strong>ລ້າງ</strong> (laːŋ˥˨) matches Thai, and Khmer has <strong>លាង</strong> (liəŋ). Russian washes with <em>мыть</em> and does laundry with <em>стирать</em>, which in its other sense means to erase. Japanese makes no such split. Old Japanese <strong>安良布</strong> (arapu), now <strong>洗う</strong> (aɾaɯ), covers clothes and rice as well. Book 14 of the Man’yōshū, poem 3440, spells it 安良布 in 朝菜安良布児, a child washing greens in a river.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ko,ko_mid,th,lo,km,ru,ja,ojp,ja_heian\" data-word=\"wash\">🗣 Compare 씻다, ล้าง and 洗う</button></div><h3>Develop, shuffle, kill</h3><p>Chinese <strong>洗</strong> fills 23 cells, from Mandarin (ɕi˨˩˦) to Cantonese (sɐi˧˥). Its Wiktionary entry also lists to develop a photo, to shuffle cards (洗牌), to purge and to loot (洗劫). In Northern Min it means to beget, and the map’s Jian’ou cell reads <strong>洗</strong> (sai˨˩). Thai ล้าง runs the same way: Wiktionary gives to kill, to wipe out, to annul, and to develop photographs. Shanghai does not use 洗 for this word. It says <strong>汏</strong> (da˨˧).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,mnp,wuu,th\" data-word=\"wash\">🗣 Compare 洗, 汏 and ล้าง</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ベトナム語で「洗う」は<strong>rửa</strong>（zɨə˧˩˧）だ。ウィクショナリーはこの語を、除くもので定義している。布でも米でもないものを洗う、と。手を洗うのは<em>rửa tay</em>、皿を洗うのは<em>rửa bát</em>。服や寝具は<em>giặt</em>で、洗濯機は<em>máy giặt</em>と言う。とぐ前の米には<em>vo</em>を使う。この語には、紙などを丸めるという意味もある。髪を洗うのは<em>gội</em>。字喃（チュノム）ではrửaを<strong>𣳮</strong>と書いた。ワードマップが集めるのは手やコップを洗う日常の動詞で、洗濯専用の動詞がある言語ではそちらを採らない。この決まりは全371セルに当てはまる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"wash\" data-code=\"vi\">🗺️ 地図で洗うを見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"vi,vi_c,vi_s,vi_nom,ja,zh\" data-word=\"wash\">🗣 rửa・洗う・洗を比べる</button></div><h3>washと水</h3><p>英語の<strong>wash</strong>（wɒʃ）は48セルの系統に属し、そのうち25セルが英語の変種だ。ウィクショナリーによれば、古英語<em>wascan</em>を経てゲルマン祖語<em>*waskaną</em>、さらに古い<em>*watskaną</em>にさかのぼる。これは印欧祖語<em>*wed-</em>「濡れた、水」から作られた現在語幹で、<em>water</em>も同じ語根から出ている。ドイツ語は<strong>waschen</strong>（ˈvaʃn̩）、オランダ語は<strong>wassen</strong>（ˈʋɑsə）、デンマーク語は<strong>vaske</strong>（ˈvasɡ̊ə）。古高ドイツ語<strong>wascan</strong>（ˈwaskan）にはまだ<em>sk</em>が残っている。イディッシュ語は<strong>וואַשן</strong>（ˈvaʃn̩）。スリナムのスラナン・トンゴ語<strong>wasi</strong>（ˈwasi）は英語から取った語だ。ゴート語<strong>𐌸𐍅𐌰𐌷𐌰𐌽</strong>（ˈθwahan）、アイスランド語<strong>þvo</strong>（θvɔː）、スウェーデン語<strong>tvätta</strong>（ˈtvɛtːa）は別の動詞を使う。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,goh,osx,de,nl,da,yi,srn,got,is,sv\" data-word=\"wash\">🗣 wash・waschen・þvoを比べる</button></div><h3>lavāre、lather、lye</h3><p>名前のついた系統で最大のものは60セルあり、印欧祖語<em>*lewh₃-</em>「洗う」から始まる。ラテン語ではこれが<strong>lavāre</strong>（laˈwaːre）になった。フランス語<strong>laver</strong>（lave）、イタリア語<strong>lavare</strong>（laˈvaːre）、21セルのスペイン語<strong>lavar</strong>（laˈβaɾ）、ハイチ・クレオール語<strong>lave</strong>（lave）、パピアメント語とカーボベルデ・クレオール語の<strong>laba</strong>が並ぶ。ルーマニア語では語根が見えにくい。<strong>a spăla</strong>（a spəˈla）は俗ラテン語<em>*experlavāre</em>から来ていて、残った<em>l</em>が<em>lavāre</em>の<em>l</em>だ。アルバニア語の<strong>laj</strong>（laj）はラテン語を経ていない。アルバニア祖語を通って同じ語根から受け継いだ語だ。</p><p>英語にもこの語根が二つの名詞に残っている。<em>lather</em>（石けんの泡）は古英語<em>lēaþor</em>から来ている。石けんに使うソーダの一種のことで、もとは印欧祖語<em>*lówh₃trom</em>「洗うのに使うもの」だ。<em>lye</em>（灰汁）もゲルマン祖語<em>*laugō</em>を経て同じ<em>*lewh₃-</em>にさかのぼる。さらにラテン語からは<em>lavatory</em>が、古フランス語<em>lavandiere</em>を経て<em>launder</em>が入った。スラヴ語も自前の動詞で同じことをした。ロシア語<strong>мыть</strong>（mɨtʲ）はスラヴ祖語<em>*myti</em>から来た語で、この系統は13セルある。そこから<em>мыло</em>、つまり洗うのに使うもの、石けんが生まれた。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,fr,it,es,pt,ro,sq,ht,pap,kea,ru,pl,cs,cu\" data-word=\"wash\">🗣 lavāre、a spăla、laj、мыть を比べる</button></div><h3>水の精</h3><p>印欧祖語<em>*neygʷ-</em>から出た系統は7セル。アイルランド語とスコットランド・ゲール語は<strong>nigh</strong>と書き、アイルランド語では（nʲiɟ）、ゲール語では（ɲiː）と発音する。マン島語は<strong>niee</strong>（nʲiː）、古アイルランド語は<strong>nigid</strong>（ˈnʲiɣʲəðʲ）。古代ギリシア語の<strong>νίζειν</strong>（nízdeːn）の第一の語義は、他人の手や足を洗うことだ。現代ギリシア語は<strong>πλένω</strong>（ˈpleno）を使う。ゲルマン語ではこの語根が水の精の名に残った。ドイツ語の<em>Nix</em>（水の精）はゲルマン祖語<em>*nikwus</em>を経てこの語根にさかのぼる。古英語の<em>nicor</em>も同じ源かもしれない語で、水の怪物を指した。古英語の『アレクサンドロスのアリストテレス宛て書簡』は、アレクサンドロスの道案内たちを川で引き裂くカバを<em>nicoras</em>と呼んでいる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ga,gd,gv,sga,el_grc,el_koi,el\" data-word=\"wash\">🗣 nigh、nigid、νίζειν を比べる</button></div><h3>洗濯には別の動詞</h3><p>ベトナム語だけではない。韓国語は手を<strong>씻다</strong>（ɕ͈it̚t͈a）で洗い、服は<em>빨다</em>で洗う。씻다は中期朝鮮語で<strong>싯·다</strong>（sista）といい、1103〜1104年に書かれた『鶏林類事』は漢字で「時蛇」と書きとめている。タイ語は手を<strong>ล้าง</strong>（laːŋ˦˥）で洗い、服は<em>ซัก</em>で洗う。ウィクショナリーはซักをタイ祖語<em>*zak</em>「服を洗う」から導いている。ラオス語<strong>ລ້າງ</strong>（laːŋ˥˨）はタイ語と同じ形で、クメール語には<strong>លាង</strong>（liəŋ）がある。ロシア語は洗うのに<em>мыть</em>を使い、洗濯には<em>стирать</em>を使う。стиратьにはもう一つ、消すという意味がある。日本語はこの区別をしない。上代の<strong>安良布</strong>（arapu）、いまの<strong>洗う</strong>（aɾaɯ）は、服にも米にも使える。『万葉集』巻14の3440番は「此の川に朝菜安良布児」と、この語を安良布と書いている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ko,ko_mid,th,lo,km,ru,ja,ojp,ja_heian\" data-word=\"wash\">🗣 씻다、ล้าง、洗うを比べる</button></div><h3>現像、シャッフル、皆殺し</h3><p>中国語の<strong>洗</strong>は23セルで、標準中国語の（ɕi˨˩˦）から広東語の（sɐi˧˥）まである。ウィクショナリーはこの字の意味に、写真を現像する、トランプを切る（洗牌）、粛清する、略奪する（洗劫）も挙げている。閩北語では子をもうけるという意味になり、地図の建甌のセルは<strong>洗</strong>（sai˨˩）だ。タイ語のล้างも同じ方向に広がっていて、ウィクショナリーは殺す、一掃する、無効にする、写真を現像する、を挙げる。上海はこの語に洗を使わず、<strong>汏</strong>（da˨˧）と言う。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,mnp,wuu,th\" data-word=\"wash\">🗣 洗、汏、ล้าง を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"rửa\", \"giặt\", \"vo\". Wiktionary (Vietnamese), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/r%E1%BB%ADa"
+      },
+      {
+        "text": "\"wash\". Wiktionary (English), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/wash"
+      },
+      {
+        "text": "\"*waskaną\". Wiktionary (Proto-Germanic), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/waskan%C4%85"
+      },
+      {
+        "text": "\"*lewh₃-\". Wiktionary (Proto-Indo-European), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/lewh%E2%82%83-"
+      },
+      {
+        "text": "\"lavo\" (Latin lavō). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/lavo"
+      },
+      {
+        "text": "\"spăla\". Wiktionary (Romanian), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/sp%C4%83la"
+      },
+      {
+        "text": "\"laj\". Wiktionary (Albanian), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/laj"
+      },
+      {
+        "text": "\"lather\", \"lye\", \"lavatory\", \"launder\". Wiktionary (English), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/lather"
+      },
+      {
+        "text": "\"мыть\", \"мыло\", \"стирать\". Wiktionary (Russian), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%D0%BC%D1%8B%D0%BB%D0%BE"
+      },
+      {
+        "text": "\"nigh\" (Irish) and \"νίζω\" (Ancient Greek). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%CE%BD%CE%AF%CE%B6%CF%89"
+      },
+      {
+        "text": "\"Nix\" (German) and \"nicor\" (English, Old English). Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/nicor"
+      },
+      {
+        "text": "\"씻다\", \"빨다\". Wiktionary (Korean), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%EC%94%BB%EB%8B%A4"
+      },
+      {
+        "text": "\"ล้าง\", \"ซัก\". Wiktionary (Thai), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87"
+      },
+      {
+        "text": "\"洗\". Wiktionary (Chinese), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E6%B4%97"
+      },
+      {
+        "text": "\"洗う\". Wiktionary (Japanese), accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E6%B4%97%E3%81%86"
+      },
+      {
+        "text": "\"Jilin leishi\". Wikipedia, accessed 2026.",
+        "url": "https://en.wikipedia.org/wiki/Jilin_leishi"
+      },
+      {
+        "text": "\"あらう【洗】\". 精選版 日本国語大辞典 (kotobank), accessed 2026.",
+        "url": "https://kotobank.jp/word/%E6%B4%97%E3%81%86"
+      }
+    ]
+  },
+  {
+    "id": "back-a-blade-a-rib-and-a-ridge",
+    "icon": "🧍",
+    "tags": [
+      "etymology",
+      "body"
+    ],
+    "title": {
+      "en": "Back: A Blade, a Rib and a Ridge",
+      "ja": "背中：刃と肋骨と尾根"
+    },
+    "summary": {
+      "en": "Latin tergum left almost no heirs. Spanish espalda comes from a word for a broad blade, Portuguese costas from “rib”, Italian schiena from a Germanic word related to English shin, and German Rücken shares its root with English ridge.",
+      "ja": "ラテン語のtergumには子孫がほとんどいない。スペイン語espaldaは幅広の刃、ポルトガル語costasは「肋骨」、イタリア語schienaは英語shin「すね」と同源のゲルマン語から来ている。ドイツ語Rückenは英語のridge「尾根」と同じ根を持つ。"
+    },
+    "body": {
+      "en": "<p>The Latin row on the map says <strong>tergum</strong> (ˈterɡum), and almost nothing descends from it: Wiktionary lists one heir, Italian <em>tergo</em>. The Romance languages found other words for the back, and they did not agree. Spanish says <strong>espalda</strong> (esˈpalda), Portuguese <strong>costas</strong> (ˈkɔʃtɐʃ), French <strong>dos</strong> (do), Italian <strong>schiena</strong> (ˈskjɛːna) and Romanian <strong>spate</strong> (ˈspate). Five standard languages, four different sources: a blade, a rib, a Germanic relative of <em>shin</em> and the old Latin <em>dorsum</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"back\" data-code=\"es\">🗺️ Show back on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,pt,fr,it,ro\" data-word=\"back\">🗣 Compare the Romance backs</button></div><h3>A blade: espalda and spate</h3><p>Latin <em>spatha</em> was borrowed from Greek <em>spáthē</em>, “any broad blade, of wood or metal”. In Latin it named a spatula, a weaving batten and the long straight sword of Roman cavalry. Its diminutive, Late Latin <em>spatula</em>, meant “broad, flat piece”, and French <em>épaule</em>, “shoulder”, comes from it too. Vulgar Latin swapped two sounds to make <em>*spatla</em>, and Old Spanish <strong>espalda</strong> came out of it. Modern Spanish keeps the whole family: <em>espátula</em> is the same word borrowed again, and <em>espada</em>, “sword”, is its relative. Romanian reached the back from the sword word by another road. <em>Spată</em> is the shoulder blade, the phrase <em>în spate</em> meant “behind”, and <strong>spate</strong> without the <em>în</em> became the back itself. The blade route has 23 cells: twenty varieties of Spanish, Old Spanish, Ladino and Romanian.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,osp,lad,ro\" data-word=\"back\">🗣 Compare espalda and spate</button></div><h3>A rib, a loin, a shin</h3><p>Portuguese <strong>costas</strong> is Latin <em>costa</em>, “rib”, used only in the plural. All six cells on this route are Portuguese. Galician, next door, says <strong>lombo</strong> (ˈlombo), from Latin <em>lumbus</em>, “loin”, and the same Galician word also means a hill, a ridge and a sandbank. Italian <strong>schiena</strong> is not Latin at all. Wiktionary derives it from Lombardic <em>skina</em>, related to German <em>Schiene</em> and English <em>shin</em>, and Catalan <strong>esquena</strong> (əsˈkɛnə) has the same Germanic source through Frankish. With Friulian <strong>schene</strong> (ˈskɛne) that makes 4 cells. Of the five, only French kept a Latin word that already meant “back”: <strong>dos</strong> comes from <em>dorsum</em> through Vulgar Latin <em>dossum</em>. Its 16 cells include Haitian Creole <strong>do</strong>, Esperanto and Ido <strong>dorso</strong>, and Mauritian <strong>ledo</strong>, which is French <em>le dos</em> with the article fused on.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"pt,gl,it,ca,fur,fr,ht,mfe,crs,eo\" data-word=\"back\">🗣 Compare costas, schiena and dos</button></div><h3>A ridge: Rücken, droim, chrbát</h3><p>Most Germanic languages use a word that also meant “ridge”. Proto-Germanic <em>*hrugjaz</em> meant “back, spine, ridge”, and its 19 cells include German <strong>Rücken</strong> (ˈʁʏkn̩), Dutch <strong>rug</strong> (rʏx), Swedish <strong>rygg</strong> (rʏɡː) and Yiddish <strong>רוקן</strong> (ˈrʊkn̩). Old English had it too, as <strong>hryċġ</strong> (r̥ydʒ). In English it survives as <em>ridge</em>, and the first sense Wiktionary gives for <em>ridge</em> is still “the back of any animal”. Irish <strong>droim</strong> (d̪ˠɾˠɔmʲ) works the same way: it is the back of the body and also a chain of hills. Scottish Gaelic <strong>druim</strong>, Manx <strong>dreeym</strong> and Old Irish <strong>druimm</strong> make four Gaelic cells. Proto-Slavic <em>*xrьbьtъ</em> was “back, spine” and “ridge” as well. Slovak <strong>chrbát</strong> (ˈxr̩baːt), Slovene <strong>hrbet</strong> (ˈxərbət), the two Sorbian languages and Pannonian Rusyn use it for the back, 5 cells in all. Russian has the word as <em>хребет</em>, but its back is <strong>спина</strong>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,sv,yi,ang,ga,gd,gv,sk,sl,hsb\" data-word=\"back\">🗣 Compare the ridge words</button></div><h3>Back itself</h3><p>English <strong>back</strong> (bæk) goes to Proto-Germanic <em>*baką</em>, “back, rear”. Its origin is uncertain; Wiktionary offers Proto-Indo-European <em>*bʰeg-</em>, “to vault, arch”, as a possibility. The route has 34 cells, and 28 of them are varieties of English. Scouse says <strong>back</strong> as (bax), New Zealand as (bɛk). Old Norse said <strong>bak</strong> (bɑk), and Icelandic still does, (paːk), while Swedish and Danish name the body part with the ridge words <strong>rygg</strong> and <strong>ryg</strong>. The word also reached the kitchen. English <em>bacon</em> comes through Middle English <em>bacoun</em>, “meat from the back and sides of a pig”, and Anglo-Norman <em>bacon</em>, “ham, flitch”, from Old Low Frankish <em>*bakō</em>, an extension of the same Germanic word for the back.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,en_scouse,en_nz,sco,enm,osx,non,is,sv,da\" data-word=\"back\">🗣 Compare back and bak</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>地図のラテン語の欄には<strong>tergum</strong>（ˈterɡum）とあるが、この語の子孫はほとんどいない。ウィクショナリーが挙げるのはイタリア語の<em>tergo</em>ひとつだけだ。ロマンス諸語は背中を別の語で呼ぶようになり、しかも言語ごとにばらばらだった。スペイン語は<strong>espalda</strong>（esˈpalda）、ポルトガル語は<strong>costas</strong>（ˈkɔʃtɐʃ）、フランス語は<strong>dos</strong>（do）、イタリア語は<strong>schiena</strong>（ˈskjɛːna）、ルーマニア語は<strong>spate</strong>（ˈspate）。標準語五つに対して出どころは四つある。刃、肋骨、英語<em>shin</em>「すね」と同源のゲルマン語、そして古いラテン語の<em>dorsum</em>である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"back\" data-code=\"es\">🗺️ 地図で背中を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,pt,fr,it,ro\" data-word=\"back\">🗣 ロマンス諸語の背中を比べる</button></div><h3>刃：espaldaとspate</h3><p>ラテン語の<em>spatha</em>はギリシャ語<em>spáthē</em>「木や金属の幅広の刃」からの借用だ。ラテン語ではへら、機織りの筬（おさ）、ローマ騎兵の長い直刀を指した。指小形の後期ラテン語<em>spatula</em>は「幅広の平たいもの」で、フランス語の<em>épaule</em>「肩」もここから来ている。俗ラテン語で二つの音が入れ替わって<em>*spatla</em>となり、そこから古スペイン語の<strong>espalda</strong>が生まれた。現代スペイン語にはこの一族がそろっている。<em>espátula</em>「へら」は同じ語を借り直したもので、<em>espada</em>「剣」も同類だ。ルーマニア語は同じ剣の語から別の道で背中にたどり着いた。<em>spată</em>は肩甲骨で、<em>în spate</em>という句が「後ろに」を意味し、やがて<em>în</em>の取れた<strong>spate</strong>が背中そのものになった。刃の系統は23セルで、スペイン語20変種、古スペイン語、ラディノ語、ルーマニア語である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,osp,lad,ro\" data-word=\"back\">🗣 espaldaとspateを比べる</button></div><h3>肋骨、腰、すね</h3><p>ポルトガル語の<strong>costas</strong>はラテン語<em>costa</em>「肋骨」で、複数形でしか使わない。この系統の6セルはすべてポルトガル語だ。隣のガリシア語は<strong>lombo</strong>（ˈlombo）と言い、ラテン語<em>lumbus</em>「腰」から来ている。ガリシア語のこの語は丘や尾根、砂州も指す。イタリア語の<strong>schiena</strong>はラテン語から来ていない。ウィクショナリーはランゴバルド語の<em>skina</em>から導き、ドイツ語<em>Schiene</em>や英語<em>shin</em>「すね」と同源とする。カタルーニャ語の<strong>esquena</strong>（əsˈkɛnə）もフランク語を経た同じゲルマン語だ。フリウリ語の<strong>schene</strong>（ˈskɛne）を加えて4セルになる。五つのうち、ラテン語ですでに「背中」を意味していた語を受け継いだのはフランス語だけだ。<strong>dos</strong>は<em>dorsum</em>から俗ラテン語<em>dossum</em>を経た形である。16セルの中にはハイチ・クレオール語の<strong>do</strong>、エスペラントとイドの<strong>dorso</strong>、モーリシャス・クレオール語の<strong>ledo</strong>がある。<strong>ledo</strong>はフランス語の<em>le dos</em>が冠詞ごと一語になったものだ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"pt,gl,it,ca,fur,fr,ht,mfe,crs,eo\" data-word=\"back\">🗣 costas・schiena・dosを比べる</button></div><h3>尾根：Rücken、droim、chrbát</h3><p>ゲルマン語の多くは、尾根の意味も持っていた語で背中を呼ぶ。ゲルマン祖語の<em>*hrugjaz</em>は「背中、背骨、尾根」で、19セルにはドイツ語<strong>Rücken</strong>（ˈʁʏkn̩）、オランダ語<strong>rug</strong>（rʏx）、スウェーデン語<strong>rygg</strong>（rʏɡː）、イディッシュ語<strong>רוקן</strong>（ˈrʊkn̩）が並ぶ。古英語にも<strong>hryċġ</strong>（r̥ydʒ）があった。英語では<em>ridge</em>「尾根」として残り、ウィクショナリーが<em>ridge</em>に最初に載せる意味はいまも「動物の背」である。アイルランド語の<strong>droim</strong>（d̪ˠɾˠɔmʲ）も同じで、体の背中であると同時に山並みでもある。スコットランド・ゲール語<strong>druim</strong>、マン島語<strong>dreeym</strong>、古アイルランド語<strong>druimm</strong>と合わせてゲール語派は4セルだ。スラヴ祖語の<em>*xrьbьtъ</em>も「背中、背骨」と「尾根」の両方を指した。スロバキア語<strong>chrbát</strong>（ˈxr̩baːt）、スロベニア語<strong>hrbet</strong>（ˈxərbət）、二つのソルブ語、パンノニア・ルシン語がこれを背中に使い、計5セルになる。ロシア語にもこの語は<em>хребет</em>としてあるが、背中は<strong>спина</strong>と言う。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,sv,yi,ang,ga,gd,gv,sk,sl,hsb\" data-word=\"back\">🗣 尾根の語を比べる</button></div><h3>backそのもの</h3><p>英語の<strong>back</strong>（bæk）はゲルマン祖語<em>*baką</em>「背中、後ろ」にさかのぼる。その先ははっきりせず、ウィクショナリーは印欧祖語<em>*bʰeg-</em>「弓なりにする」を候補に挙げる。この系統は34セルで、うち28セルが英語の変種だ。リヴァプールのスカウス方言は<strong>back</strong>を（bax）、ニュージーランド英語は（bɛk）と発音する。古ノルド語は<strong>bak</strong>（bɑk）と言い、アイスランド語はいまも（paːk）と言う。一方、スウェーデン語とデンマーク語は体の背中を尾根の語<strong>rygg</strong>、<strong>ryg</strong>で呼ぶ。この語は台所にも入った。英語の<em>bacon</em>は中英語<em>bacoun</em>「豚の背と脇の肉」、アングロ・ノルマン語<em>bacon</em>「ハム、脇腹肉」を経て、古低フランク語の<em>*bakō</em>にさかのぼる。これは背中を指す同じゲルマン語を延ばした形である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,en_scouse,en_nz,sco,enm,osx,non,is,sv,da\" data-word=\"back\">🗣 backとbakを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"tergum\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/tergum"
+      },
+      {
+        "text": "\"espalda\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/espalda"
+      },
+      {
+        "text": "\"spatha\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/spatha"
+      },
+      {
+        "text": "\"spate\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/spate"
+      },
+      {
+        "text": "\"costas\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/costas"
+      },
+      {
+        "text": "\"lombo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/lombo"
+      },
+      {
+        "text": "\"schiena\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/schiena"
+      },
+      {
+        "text": "\"esquena\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/esquena"
+      },
+      {
+        "text": "\"dos\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/dos"
+      },
+      {
+        "text": "\"ledo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ledo"
+      },
+      {
+        "text": "\"*hrugjaz\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/hrugjaz"
+      },
+      {
+        "text": "\"ridge\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ridge"
+      },
+      {
+        "text": "\"droim\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/droim"
+      },
+      {
+        "text": "\"*xrьbьtъ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/xrьbьtъ"
+      },
+      {
+        "text": "\"*baką\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/baką"
+      },
+      {
+        "text": "\"bacon\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/bacon"
+      }
+    ]
+  },
+  {
+    "id": "fruit-enjoyment-tree-and-flower",
+    "icon": "🍎",
+    "tags": [
+      "etymology",
+      "food",
+      "plants"
+    ],
+    "title": {
+      "en": "Fruit: Enjoyment, the Tree and the Flower",
+      "ja": "果物：楽しみと木と花"
+    },
+    "summary": {
+      "en": "English fruit goes back to a Latin verb for enjoying. Elsewhere on the map, fruit is named after the tree that bears it, borrowed from Turkic into Hungarian, and in the Philippines named with the old word for flower.",
+      "ja": "英語のfruitは「楽しむ」というラテン語の動詞にさかのぼる。地図のほかの場所では、果物は実をつける木の名で呼ばれ、テュルク語からハンガリー語に借りられ、フィリピンでは古い「花」の語で呼ばれる。"
+    },
+    "body": {
+      "en": "<p>English <strong>fruit</strong> (fɹuːt) started out as a word for pleasure. Wiktionary traces it through Middle English <strong>fruyt</strong> (friu̯t) and Old French <strong>fruit</strong> (fryi̯t) to Latin <em>frūctus</em>, an action noun from the verb <em>fruor</em>, “to enjoy; to derive pleasure from”. The noun kept both sides: its senses include “enjoyment, delight, satisfaction” and “produce, product, fruit”. The same verb is related to English <em>brook</em>, “to tolerate”, and German <em>brauchen</em>, “to need”. The French word partly displaced three Old English ones, and one of them, <strong>ofett</strong> (ˈovet), is on the map as a cell of its own. The Latin cell is not <em>frūctus</em> either. It is <strong>pōmum</strong> (ˈpoːmum), the first word IDS lists for Latin.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"fruit\" data-code=\"en\">🗺️ Show fruit on the map</button></div><h3>One Latin noun, 116 cells</h3><p>The route of <em>frūctus</em> is the largest named route on the map, with 116 cells and 36 different spellings. Varieties of a few languages fill much of it: 28 cells are English, 21 Spanish <strong>fruta</strong>, 10 French <strong>fruit</strong> (fʁɥi) and 6 Portuguese <strong>fruto</strong>. Further out, German has <strong>Frucht</strong> (fʁʊxt), Welsh <strong>ffrwyth</strong> (fruɨθ), Haitian Creole <strong>fwi</strong> (fwi) and Tok Pisin <strong>prut</strong> (prut). Russian and Ukrainian <strong>фрукт</strong> (frukt) are on it too, while Bulgarian <strong>плод</strong> (pɫɔt) and Belarusian <strong>садавіна</strong> (sadavʲiˈna) are not. Russian also has <em>плод</em>: the cell's source note glosses it as fruit in the botanical sense and picks <em>фрукт</em> as the everyday word.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,fro,de,cy,ru,uk,tpi,ht,ang,la,bg\" data-word=\"fruit\">🗣 Compare frūctus and its neighbours</button></div><h3>The tree's share</h3><p>Several languages name fruit after the plant that carries it. Thai <strong>ผลไม้</strong> (pʰon˩˩˦la˦˥maːj˦˥) is ผล, “fruit”, borrowed from Pali or Sanskrit <em>phala</em>, plus ไม้, “plant”. Wiktionary says it displaced the native Thai word หมาก. That word is now archaic for fruit; it survives as the prefix มะ in fruit names and as the word for the areca palm and for betel. Lao kept it. <strong>ໝາກໄມ້</strong> (maːk˧˩ maj˥˨) is ໝາກ, “nut, fruit”, from Proto-Tai *ʰmaːkᴰ, plus ໄມ້, “plant, tree”. The two words end in the same ไม้/ໄມ້ and differ in the first half: Thai uses the Indic loan, Lao the old Tai word.</p><p>The pattern turns up far from Southeast Asia. Tibetan <strong>ཤིང་ཏོག</strong> (ɕiŋ˥to˥˨) is ཤིང, “tree”, plus ཏོག, “top”. Estonian <strong>puuvili</strong> (ˈpuːvili) joins <em>puu</em>, “tree, wood”, to <em>vili</em>, “fruit”. Malagasy <strong>voankazo</strong> (vuanˈkazu) contains <em>voa</em>, whose senses are “fruit”, “seed, grain” and “kidney”, and <em>hazo</em>, “tree”, written here as <em>kazo</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"th,lo,sa,bo,et,mg\" data-word=\"fruit\">🗣 Compare fruit of the tree</button></div><h3>From Turkic to Hungarian</h3><p>Proto-Turkic *yẹ̄miĺč, “vegetable, fruit”, has 14 cells. Kazakh <strong>жеміс</strong> (ʒeˈmɪs) and Tatar <strong>җимеш</strong> (ʑiˈmeʃ) inherited it. Mongolian <strong>жимс</strong> (tɕims) borrowed it through Middle Mongol <em>ǰimis</em>. Hungarian <strong>gyümölcs</strong> (ˈɟymøltʃ) is a loan as well: Wiktionary dates its borrowing from an Oghur language to before the Hungarian conquest of the Carpathian Basin, which came around the turn of the 9th and 10th centuries, and compares Chuvash <em>ҫимӗҫ</em>.</p><p>Turkish has the inherited word, <em>yemiş</em>, but in a narrower sense. Its first senses are “nut” and dried fruits and nuts together. For fruit in general, Turkish says <strong>meyve</strong> (mejˈve), on the route of Middle Persian <em>mēwag</em> with Persian <strong>میوه</strong> (miːˈve), Uzbek <strong>meva</strong> (meˈva) and Azerbaijani <strong>meyvə</strong> (mejˈvæ). That route also has 14 cells.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hu,kk,tt,mn,tr,fa,uz,az\" data-word=\"fruit\">🗣 Compare the Turkic and Persian words</button></div><h3>Flower or fruit</h3><p>Proto-Malayo-Polynesian *buaq gives 37 cells, among them Malay and Indonesian <strong>buah</strong> (ˈbuah), Hawaiian <strong>hua</strong> (hua), Samoan <strong>fua</strong> (fua), Fijian <strong>vua</strong> (βua) and the <em>voa</em> inside Malagasy <em>voankazo</em>. In the Philippines the word for fruit comes from a different root. Tagalog, Cebuano and Ilocano <strong>bunga</strong> (ˈbuŋa) are inherited, Wiktionary says, from Proto-Malayo-Polynesian *buŋa, “flower, blossom”. Malay has the same <em>bunga</em>, and in Malay its first sense is still “flower”. The *buŋa route has 7 cells, all of them languages of the Philippines, including Kapampangan <strong>bunga</strong> and Maranao <strong>bonga</strong> (boŋa).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ms,id,haw,sm,fj,mg,tl,ceb,ilo\" data-word=\"fruit\">🗣 Compare buah and bunga</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>英語の<strong>fruit</strong>（fɹuːt）は、もとは楽しみを表す語だった。ウィクショナリーによれば、中英語<strong>fruyt</strong>（friu̯t）、古フランス語<strong>fruit</strong>（fryi̯t）をさかのぼると、ラテン語<em>frūctus</em>に行き着く。動詞<em>fruor</em>「楽しむ、喜びを得る」から作った動作名詞だ。この名詞は両方の意味を持っていて、「楽しみ、喜び、満足」とも「産物、作物、果実」とも訳される。同じ動詞は英語<em>brook</em>「我慢する」やドイツ語<em>brauchen</em>「必要とする」とも同源である。フランス語から来たこの語は、古英語の語を三つ部分的に押しのけた。そのうちの<strong>ofett</strong>（ˈovet）は、地図にも一つのセルとして載っている。ラテン語のセルも<em>frūctus</em>ではない。IDSがラテン語で最初に挙げる<strong>pōmum</strong>（ˈpoːmum）が入っている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"fruit\" data-code=\"en\">🗺️ 地図で果物を見る</button></div><h3>ラテン語の名詞一つで116セル</h3><p><em>frūctus</em>の系統は、地図で名前のついた系統のなかで最も大きく、116セル、綴りは36通りある。その多くはいくつかの言語の変種だ。英語が28セル、スペイン語<strong>fruta</strong>が21セル、フランス語<strong>fruit</strong>（fʁɥi）が10セル、ポルトガル語<strong>fruto</strong>が6セルを占める。その外側には、ドイツ語<strong>Frucht</strong>（fʁʊxt）、ウェールズ語<strong>ffrwyth</strong>（fruɨθ）、ハイチ・クレオール語<strong>fwi</strong>（fwi）、トク・ピシン<strong>prut</strong>（prut）がある。ロシア語とウクライナ語の<strong>фрукт</strong>（frukt）もこの系統に入るが、ブルガリア語<strong>плод</strong>（pɫɔt）とベラルーシ語<strong>садавіна</strong>（sadavʲiˈna）は入らない。ロシア語にも<em>плод</em>はあるが、セルの典拠メモはこれを植物学でいう果実とし、ふだんの語として<em>фрукт</em>を選んでいる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,enm,fro,de,cy,ru,uk,tpi,ht,ang,la,bg\" data-word=\"fruit\">🗣 frūctusとその周辺を比べる</button></div><h3>木になるもの</h3><p>実をつける植物の名を入れて果物を呼ぶ言語がいくつかある。タイ語<strong>ผลไม้</strong>（pʰon˩˩˦la˦˥maːj˦˥）は、パーリ語かサンスクリット語の<em>phala</em>から借りたผล「果実」に、ไม้「植物」を足した語だ。ウィクショナリーによれば、この語がタイ語固有のหมากを押しのけた。หมากは果物の意味では古語になり、果物の名につく接頭辞มะや、ビンロウの木、キンマを指す語として残っている。ラオ語はこちらを残した。<strong>ໝາກໄມ້</strong>（maːk˧˩ maj˥˨）は、タイ祖語*ʰmaːkᴰから来たໝາກ「木の実、果実」に、ໄມ້「植物、木」を足した語である。二つの語は後半のไม้／ໄມ້が同じで、前半だけが違う。タイ語はインドからの借用語、ラオ語は古いタイ系の語を使っている。</p><p>同じ作り方は東南アジアの外にもある。チベット語<strong>ཤིང་ཏོག</strong>（ɕiŋ˥to˥˨）はཤིང「木」とཏོག「てっぺん」。エストニア語<strong>puuvili</strong>（ˈpuːvili）は<em>puu</em>「木、木材」に<em>vili</em>「果実」をつないだ語だ。マダガスカル語<strong>voankazo</strong>（vuanˈkazu）には、「果実」「種、穀粒」「腎臓」の意味を持つ<em>voa</em>と、「木」を表す<em>hazo</em>が入っている。<em>hazo</em>はここでは<em>kazo</em>の形で書かれる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"th,lo,sa,bo,et,mg\" data-word=\"fruit\">🗣 木になるものを比べる</button></div><h3>テュルク語からハンガリー語へ</h3><p>テュルク祖語*yẹ̄miĺč「野菜、果物」の系統は14セルある。カザフ語<strong>жеміс</strong>（ʒeˈmɪs）とタタール語<strong>җимеш</strong>（ʑiˈmeʃ）はこれを受け継いだ。モンゴル語<strong>жимс</strong>（tɕims）は中期モンゴル語<em>ǰimis</em>を経て借りた語だ。ハンガリー語<strong>gyümölcs</strong>（ˈɟymøltʃ）も借用語だ。ウィクショナリーは、オグル系の言語から借りた時期を、9世紀から10世紀に変わるころのハンガリー人のカルパチア盆地征服より前とし、チュヴァシ語<em>ҫимӗҫ</em>を比較に挙げている。</p><p>トルコ語もこの語を受け継いで<em>yemiş</em>と言うが、意味は狭くなった。最初に挙がる意味は「ナッツ」と、ドライフルーツとナッツをまとめた呼び名だ。果物一般はトルコ語で<strong>meyve</strong>（mejˈve）と言い、こちらは中期ペルシア語<em>mēwag</em>の系統に入る。同じ系統にはペルシア語<strong>میوه</strong>（miːˈve）、ウズベク語<strong>meva</strong>（meˈva）、アゼルバイジャン語<strong>meyvə</strong>（mejˈvæ）があり、この系統も14セルだ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hu,kk,tt,mn,tr,fa,uz,az\" data-word=\"fruit\">🗣 テュルク語とペルシア語の語を比べる</button></div><h3>花か実か</h3><p>マレー・ポリネシア祖語*buaqの系統は37セルある。マレー語とインドネシア語<strong>buah</strong>（ˈbuah）、ハワイ語<strong>hua</strong>（hua）、サモア語<strong>fua</strong>（fua）、フィジー語<strong>vua</strong>（βua）、マダガスカル語<em>voankazo</em>の中の<em>voa</em>もそうだ。フィリピンでは、果実を表す語が別の語根から来ている。タガログ語、セブアノ語、イロカノ語の<strong>bunga</strong>（ˈbuŋa）は、ウィクショナリーによればマレー・ポリネシア祖語*buŋa「花」から受け継いだ語だ。マレー語にも同じ<em>bunga</em>があり、こちらでは今も最初の意味が「花」である。*buŋaの系統は7セルあり、すべてフィリピンの言語だ。カパンパンガン語<strong>bunga</strong>やマラナオ語<strong>bonga</strong>（boŋa）もここに入る。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ms,id,haw,sm,fj,mg,tl,ceb,ilo\" data-word=\"fruit\">🗣 buahとbungaを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"fruit\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fruit"
+      },
+      {
+        "text": "\"fructus\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fructus"
+      },
+      {
+        "text": "\"fruor\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fruor"
+      },
+      {
+        "text": "\"ผลไม้\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ผลไม้"
+      },
+      {
+        "text": "\"ผล\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ผล"
+      },
+      {
+        "text": "\"หมาก\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/หมาก"
+      },
+      {
+        "text": "\"ໝາກ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ໝາກ"
+      },
+      {
+        "text": "\"ໄມ້\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ໄມ້"
+      },
+      {
+        "text": "\"ໝາກໄມ້\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ໝາກໄມ້"
+      },
+      {
+        "text": "\"ཤིང་ཏོག\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ཤིང་ཏོག"
+      },
+      {
+        "text": "\"puuvili\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/puuvili"
+      },
+      {
+        "text": "\"puu\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/puu"
+      },
+      {
+        "text": "\"vili\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/vili"
+      },
+      {
+        "text": "\"voankazo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/voankazo"
+      },
+      {
+        "text": "\"voa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/voa"
+      },
+      {
+        "text": "\"hazo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/hazo"
+      },
+      {
+        "text": "\"gyümölcs\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/gyümölcs"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Turkic/yēmilᶴč\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yēmilᶴč"
+      },
+      {
+        "text": "\"жимс\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/жимс"
+      },
+      {
+        "text": "\"yemiş\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/yemiş"
+      },
+      {
+        "text": "\"bunga\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/bunga"
+      }
+    ]
+  },
+  {
+    "id": "fog-cloud-sky-and-smoke",
+    "icon": "🌫️",
+    "tags": [
+      "etymology",
+      "nature"
+    ],
+    "title": {
+      "en": "Fog: Cloud, Sky and Smoke",
+      "ja": "霧：雲と空と煙"
+    },
+    "summary": {
+      "en": "German Nebel is fog and Russian небо is the sky, both from a root meaning cloud. Russian fog, туман, came from Turkic, and one etymology makes it a twin of дым, smoke. Thai หมอก goes back to Chinese 霧; Japanese kiri was once used in every season.",
+      "ja": "ドイツ語のNebelは霧、ロシア語のнебоは空で、どちらも「雲」を意味する語根から出ている。ロシア語の霧туманはテュルク語から来た語で、ある語源説では煙дымと双子になる。タイ語のหมอกは中国語の霧にさかのぼり、日本語の霧はかつて四季を通じて使われた。"
+    },
+    "body": {
+      "en": "<p>German calls fog <strong>Nebel</strong> (ˈneːbl̩). Russian <strong>небо</strong> (ˈnʲebə) is the sky. Both go back to Proto-Indo-European <em>*nébʰos</em>, which Wiktionary glosses as “cloud”, with a second sense, “mist, moisture”. The same word for wet air settled at different heights: on the ground in German, overhead in Russian, at cloud level in Greek. For fog itself, Russian uses a word borrowed from Turkic.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"fog\" data-code=\"de\">🗺️ Show fog on the map</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,ru,la,el_grc\" data-word=\"fog\">🗣 Compare Nebel, туман, nebula and ὀμίχλη</button></div><h3>Nebel, nebula, небо</h3><p>On the fog map the <em>*nébʰos</em> route has 47 of the 400 cells. German reaches it through Old High German <strong>nebul</strong> (ˈnɛbul) and Proto-Germanic <em>*nebulaz</em>. Latin has <strong>nebula</strong> (ˈnebula), and the route runs on through Italian <strong>nebbia</strong> (ˈnebbja), Spanish <strong>niebla</strong> (ˈnjeβla), Galician <strong>néboa</strong> (ˈnɛβoa) and Portuguese <strong>nevoeiro</strong> (nɨˈvwɐjɾu). Twenty-one of the 47 cells are varieties of Spanish. Yiddish <strong>נעפּל</strong> (ˈnɛpl̩), Luxembourgish <strong>Niwwel</strong> (ˈnivəl) and Esperanto <strong>nebulo</strong> (neˈbulo) are here too.</p><p>The sky map has the same root on 23 cells: Russian <strong>небо</strong> (ˈnʲebə), Polish <strong>niebo</strong> (ˈɲɛbɔ), Czech <strong>nebe</strong> (ˈnɛbɛ), Old Irish <strong>nem</strong> (nʲeβ̃) and Hittite <strong>𒉈𒂊𒁉𒅖</strong> (neːpis). Wiktionary glosses Proto-Balto-Slavic <em>*nébas</em> as “cloud; sky”; Proto-Slavic kept only the sky. On the cloud map the route has five cells, among them Ancient Greek <strong>νέφος</strong> (népʰos) and Lithuanian <strong>debesis</strong> (dɛbɛˈsɪs). Sanskrit <em>nábhas</em> holds the whole range in one word: “mist”, “fog”, “clouds”, “vapour” and “the sky or atmosphere”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,goh,la,it,es,gl,pt,yi,lb,eo\" data-word=\"fog\">🗣 Compare the nebula words</button></div><h3>Mist, mgła and meghá</h3><p>A second root, <em>*h₃meygʰ-</em>, “fog”, “mist”, “cloud”, holds 33 cells. Most Slavic languages use it: Polish <strong>mgła</strong> (mɡwa), Czech <strong>mlha</strong> (ˈml̩ɦa), Serbian <strong>магла</strong> (mǎɡla), Bulgarian <strong>мъгла</strong> (mɐˈɡɫa). So do Latvian <strong>migla</strong> (ˈmiɡla), Greek <strong>ομίχλη</strong> (oˈmixli), Albanian <strong>mjegull</strong> (ˈmjɛɡuɫ) and Persian <strong>مه</strong> (meh). In Sanskrit the root gave <em>meghá</em>, “a cloud”, so this word also moves between the ground and the sky.</p><p>Dutch <strong>mist</strong> (mɪst), Afrikaans <strong>mis</strong> (məs) and Old English <strong>mist</strong> (mist) are on this route. Modern English answers with <strong>fog</strong> (fɒɡ), a route of 29 cells: 28 varieties of English and Jamaican Patois <strong>fag</strong> (faɡ). Wiktionary calls the origin of <em>fog</em> uncertain, “probably of North Germanic origin”. It may be a back-formation from <em>foggy</em>, “covered with tall grass; thick, marshy”, or related to Danish <em>fog</em>, “spray, shower, drift, storm”. The Danish word for fog is <strong>tåge</strong> (ˈtˢɔːʊ), on a five-cell route with Icelandic <strong>þoka</strong> (ˈθɔːka).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"pl,cs,sr,bg,lv,el,sq,fa,nl,af,ang,en,jam,da,is\" data-word=\"fog\">🗣 Compare mgła, mist and fog</button></div><h3>Туман and дым</h3><p>Russian and Ukrainian say <strong>туман</strong> (tʊˈman), and Belarusian has the same word (tuˈman). Wiktionary dates the Russian word to the 17th century and calls it a borrowing from a Turkic source, ultimately Proto-Turkic <em>*tuman</em>, “mist, fog”. The route has 18 cells: Kazakh <strong>тұман</strong> (tʊˈmɑn), Bashkir <strong>томан</strong> (tʊˈman), Yakut <strong>туман</strong> (tuˈman), Uzbek <strong>tuman</strong> (tuˈman), Azerbaijani <strong>duman</strong> (duˈmɑn), Turkmen <strong>duman</strong> (duˈmɑːn). Two Uralic languages of Russia have it too: Moksha <strong>туман</strong> (tuˈman) and Komi-Permyak <strong>туман</strong> (tuman). The Slavic word survives in Russian as a synonym, <em>мгла</em>.</p><p>Wiktionary also names a second possible source, Avestan, going back to Proto-Indo-Iranian <em>*dʰuHmás</em>, and lists <em>туман</em> as a doublet of Russian <strong>дым</strong> (dɨm), smoke. On the smoke map <em>дым</em> sits on a 99-cell route with Latin <strong>fūmus</strong> (ˈfuːmus) and Sanskrit <strong>धूमः</strong> (dʱuːmɐh). Turkish keeps the two senses in one word. Its fog cell is <strong>sis</strong> (sis), and Turkish <em>duman</em>, the same Turkic word, is listed first as smoke and second as fog.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,uk,be,kk,ba,sah,uz,az,tk,tr,mdf,koi\" data-word=\"fog\">🗣 Compare туман, duman and sis</button></div><h3>霧, หมอก and kiri</h3><p>Chinese 霧 has 23 cells: Mandarin <strong>雾</strong> (u˥˩), Cantonese <strong>霧</strong> (mou˨), Xiamen Hokkien <strong>雾</strong> (bu˨˨), Taishanese <strong>雾</strong> (ᵐbu˧˨), and Old Chinese <strong>霧</strong> (*kə.m(r)[o]k-s) in the Baxter–Sagart reconstruction. Wiktionary derives it from Proto-Sino-Tibetan <em>*muːŋ ~ r/s-muːk</em> (or a related root) and lists Burmese <em>mru</em>, “minute particle; haze; fog”, as a cognate; on the map that is <strong>မြူ</strong> (mjù). Thai <strong>หมอก</strong> (mɔːk˨˩), Lao <strong>ໝອກ</strong> (mɔːk˧˩) and Tày <strong>moóc</strong> (mɔk̚˧˥) go back to Proto-Tai <em>*ʰmoːk</em>, which Wiktionary, following Pittayaporn (2014), traces to Old Chinese 霧. Korean has its own word, <strong>안개</strong> (anɡɛ), already Middle Korean <strong>:안·개</strong> (ankaj).</p><p>Japanese <strong>霧</strong> (kiɾi) is a noun made from an old verb, <em>kiru</em>, “to become foggy”. The Seisenban Nihon Kokugo Daijiten says the word was once used in every season. From the Heian period on, a convention took hold: haze rising in spring was 霞 (<em>kasumi</em>), and 霧 belonged to autumn, where haiku still files it. The older Man’yōshū (book 10, poem 1892) has a bush warbler lost in the fog of the spring hills. Japanese weather observers draw a line of their own: under 1 km of visibility it is 霧, and above that 靄 (<em>moya</em>).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,nan_xm,yue_ts,och,my,th,lo,tyz,ko,ko_mid,ja,ja_heian\" data-word=\"fog\">🗣 Compare 霧, หมอก, 안개 and kiri</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ドイツ語で霧は<strong>Nebel</strong>（ˈneːbl̩）という。ロシア語の<strong>небо</strong>（ˈnʲebə）は空だ。どちらも印欧祖語<em>*nébʰos</em>にさかのぼる。ウィクショナリーはこの語を「雲」とし、二つめの意味に「霧、湿り気」を挙げる。空中の湿ったものを指す一つの語が、言語ごとに違う高さに落ち着いた。ドイツ語では地面に、ロシア語では頭上に、ギリシャ語では雲の高さに。そのロシア語は、霧をテュルク語から借りた語で呼ぶ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"fog\" data-code=\"de\">🗺️ 地図で霧を見る</button></div><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,ru,la,el_grc\" data-word=\"fog\">🗣 Nebel、туман、nebula、ὀμίχλη を比べる</button></div><h3>Nebel、nebula、небо</h3><p>霧の地図では、<em>*nébʰos</em>の系統が400セル中47セルを占める。ドイツ語は古高ドイツ語<strong>nebul</strong>（ˈnɛbul）、ゲルマン祖語<em>*nebulaz</em>を経てここにつながる。ラテン語は<strong>nebula</strong>（ˈnebula）で、系統はイタリア語<strong>nebbia</strong>（ˈnebbja）、スペイン語<strong>niebla</strong>（ˈnjeβla）、ガリシア語<strong>néboa</strong>（ˈnɛβoa）、ポルトガル語<strong>nevoeiro</strong>（nɨˈvwɐjɾu）へと続く。47セルのうち21セルはスペイン語の変種だ。イディッシュ語<strong>נעפּל</strong>（ˈnɛpl̩）、ルクセンブルク語<strong>Niwwel</strong>（ˈnivəl）、エスペラント<strong>nebulo</strong>（neˈbulo）もここに入る。</p><p>空の地図では、同じ語根が23セルにある。ロシア語<strong>небо</strong>（ˈnʲebə）、ポーランド語<strong>niebo</strong>（ˈɲɛbɔ）、チェコ語<strong>nebe</strong>（ˈnɛbɛ）、古アイルランド語<strong>nem</strong>（nʲeβ̃）、ヒッタイト語<strong>𒉈𒂊𒁉𒅖</strong>（neːpis）。ウィクショナリーはバルト・スラヴ祖語<em>*nébas</em>を「雲、空」とする。スラヴ祖語に残ったのは空のほうだけだった。雲の地図ではこの系統は5セルで、古代ギリシャ語<strong>νέφος</strong>（népʰos）やリトアニア語<strong>debesis</strong>（dɛbɛˈsɪs）がある。サンスクリット<em>nábhas</em>は一語で全部をまかなう。意味は「もや」「霧」「雲」「蒸気」、そして「空、大気」だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,goh,la,it,es,gl,pt,yi,lb,eo\" data-word=\"fog\">🗣 nebula系の語を比べる</button></div><h3>mist、mgła、meghá</h3><p>もう一つの語根<em>*h₃meygʰ-</em>「霧、もや、雲」は33セル。スラヴ語の多くはこちらを使う。ポーランド語<strong>mgła</strong>（mɡwa）、チェコ語<strong>mlha</strong>（ˈml̩ɦa）、セルビア語<strong>магла</strong>（mǎɡla）、ブルガリア語<strong>мъгла</strong>（mɐˈɡɫa）。ラトビア語<strong>migla</strong>（ˈmiɡla）、ギリシャ語<strong>ομίχλη</strong>（oˈmixli）、アルバニア語<strong>mjegull</strong>（ˈmjɛɡuɫ）、ペルシア語<strong>مه</strong>（meh）も同じだ。サンスクリットではこの語根から<em>meghá</em>「雲」ができた。こちらの語も地面と空のあいだを行き来している。</p><p>オランダ語<strong>mist</strong>（mɪst）、アフリカーンス語<strong>mis</strong>（məs）、古英語<strong>mist</strong>（mist）もこの系統に入る。現代英語は<strong>fog</strong>（fɒɡ）で答える。この系統は29セルで、28セルが英語の変種、残る一つがジャマイカ・パトワ<strong>fag</strong>（faɡ）だ。ウィクショナリーは<em>fog</em>の由来を不確かとし、「おそらく北ゲルマン語起源」と書く。<em>foggy</em>「丈の高い草に覆われた、湿地の」からの逆成か、デンマーク語<em>fog</em>「しぶき、にわか雨、吹きだまり、嵐」の仲間かもしれない。そのデンマーク語で霧は<strong>tåge</strong>（ˈtˢɔːʊ）といい、アイスランド語<strong>þoka</strong>（ˈθɔːka）と5セルの系統をつくる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"pl,cs,sr,bg,lv,el,sq,fa,nl,af,ang,en,jam,da,is\" data-word=\"fog\">🗣 mgła、mist、fogを比べる</button></div><h3>туманとдым</h3><p>ロシア語とウクライナ語は<strong>туман</strong>（tʊˈman）といい、ベラルーシ語も同じ語（tuˈman）を使う。ウィクショナリーによれば、ロシア語の例は17世紀から見え、テュルク系の言語から借りた語で、もとはテュルク祖語<em>*tuman</em>「もや、霧」だ。系統は18セル。カザフ語<strong>тұман</strong>（tʊˈmɑn）、バシキール語<strong>томан</strong>（tʊˈman）、ヤクート語<strong>туман</strong>（tuˈman）、ウズベク語<strong>tuman</strong>（tuˈman）、アゼルバイジャン語<strong>duman</strong>（duˈmɑn）、トルクメン語<strong>duman</strong>（duˈmɑːn）。ロシア国内のウラル系言語にもある。モクシャ語<strong>туман</strong>（tuˈman）とコミ・ペルミャク語<strong>туман</strong>（tuman）だ。スラヴ語の語はロシア語にも同義語<em>мгла</em>として残っている。</p><p>ウィクショナリーはもう一つの出どころとしてアヴェスタ語を挙げ、インド・イラン祖語<em>*dʰuHmás</em>にさかのぼらせる。そのうえで<em>туман</em>を、ロシア語で煙を意味する<strong>дым</strong>（dɨm）の二重語としている。煙の地図で<em>дым</em>は99セルの系統に属し、ラテン語<strong>fūmus</strong>（ˈfuːmus）やサンスクリット<strong>धूमः</strong>（dʱuːmɐh）と並ぶ。トルコ語は二つの意味を一語に収めている。トルコ語の霧のセルは<strong>sis</strong>（sis）で、同じテュルク語の<em>duman</em>は、第一の意味が煙、第二の意味が霧だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,uk,be,kk,ba,sah,uz,az,tk,tr,mdf,koi\" data-word=\"fog\">🗣 туман、duman、sis を比べる</button></div><h3>霧、หมอก、きり</h3><p>中国語の霧は23セル。北京語<strong>雾</strong>（u˥˩）、広東語<strong>霧</strong>（mou˨）、廈門語<strong>雾</strong>（bu˨˨）、台山語<strong>雾</strong>（ᵐbu˧˨）、そしてバクスター＝サガールの再構による上古中国語<strong>霧</strong>（*kə.m(r)[o]k-s）。ウィクショナリーはこれをシナ・チベット祖語<em>*muːŋ ~ r/s-muːk</em>（またはその同族の語根）から導き、ビルマ語<em>mru</em>「微粒子、もや、霧」を同源語に挙げる。地図ではそれが<strong>မြူ</strong>（mjù）だ。タイ語<strong>หมอก</strong>（mɔːk˨˩）、ラオ語<strong>ໝອກ</strong>（mɔːk˧˩）、タイー語<strong>moóc</strong>（mɔk̚˧˥）はタイ祖語<em>*ʰmoːk</em>にさかのぼり、ウィクショナリーはピッタヤーポーン（2014）に従って、その先を上古中国語の霧とする。朝鮮語は固有語の<strong>안개</strong>（anɡɛ）で、中期朝鮮語にもすでに<strong>:안·개</strong>（ankaj）とある。</p><p>日本語の<strong>霧</strong>（kiɾi）は、古い動詞「霧る（きる）」の連用形が名詞になったものだ。精選版日本国語大辞典によれば、古くは四季を通じて使われた。平安時代以降、春に立つものを霞（かすみ）、秋に立つものを霧と呼ぶ決まりができ、霧はいまも秋の季語である。それより前の万葉集（巻十・1892）には、春の山の霧に迷う鶯が詠まれている。気象観測は別の線を引く。見通しが1キロ未満なら霧、それ以上なら靄（もや）だ。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,yue,nan_xm,yue_ts,och,my,th,lo,tyz,ko,ko_mid,ja,ja_heian\" data-word=\"fog\">🗣 霧、หมอก、안개、きりを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/nébʰos\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/n%C3%A9b%CA%B0os"
+      },
+      {
+        "text": "\"Nebel\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Nebel"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Balto-Slavic/nébas\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Balto-Slavic/n%C3%A9bas"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Slavic/nebo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/nebo"
+      },
+      {
+        "text": "\"नभस्\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%AD%E0%A4%B8%E0%A5%8D"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Indo-European/h₃meygʰ-\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%83meyg%CA%B0-"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Slavic/mьgla\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/m%D1%8Cgla"
+      },
+      {
+        "text": "\"मेघ\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A5%87%E0%A4%98"
+      },
+      {
+        "text": "\"fog\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fog"
+      },
+      {
+        "text": "\"туман\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%D1%82%D1%83%D0%BC%D0%B0%D0%BD"
+      },
+      {
+        "text": "\"duman\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/duman"
+      },
+      {
+        "text": "\"霧\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E9%9C%A7"
+      },
+      {
+        "text": "\"หมอก\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%81"
+      },
+      {
+        "text": "「霧（きり）」精選版日本国語大辞典・デジタル大辞泉・世界大百科事典, コトバンク, accessed 2026.",
+        "url": "https://kotobank.jp/word/%E9%9C%A7"
+      }
+    ]
+  },
+  {
+    "id": "heavy-weighed-sallow-and-venerable",
+    "icon": "🏋️",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "Heavy: Weighed, Sallow and Venerable",
+      "ja": "重い：量られ、黄ばみ、敬われる"
+    },
+    "summary": {
+      "en": "Latin gravis survives only in Romanian and Romansh; Spanish pesado is “weighed”, French lourd probably “sallow”, Sanskrit gurú became the teacher, and in Hebrew the liver is the heavy one.",
+      "ja": "ラテン語gravisが残るのはルーマニア語とロマンシュ語だけ。スペイン語pesadoは「量られた」、フランス語lourdはおそらく「黄ばんだ」、サンスクリットgurúは師になり、ヘブライ語では肝臓が「重いもの」だ。"
+    },
+    "body": {
+      "en": "<p>Of the 471 cells for heavy, 188 sit on no shared route. The largest route is Latin <em>pēnsāre</em>, “to weigh”, with 38 cells, followed by Proto-Germanic <em>*habīgaz</em> with 34 and Chinese 重 with 25. Latin itself is on a different route. Its word was <strong>gravis</strong> (ˈɡrawis), and most of its daughter languages dropped it.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"heavy\" data-code=\"sa\">🗺️ Show heavy on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,fr,de,sa,he\" data-word=\"heavy\">🗣 Compare six words for heavy</button></div><h3>Gravis, Weighed and Sallow</h3><p>Spanish <strong>pesado</strong> (peˈsaðo) is the past participle of <em>pesar</em>, “to weigh”. Italian <strong>pesante</strong> (peˈzante) goes back to Latin <em>pensans</em>, “hanging”, a present participle of <em>pēnsāre</em>. With Portuguese <strong>pesado</strong> (pɨˈzadu) and Catalan <strong>pesat</strong> (pəˈzat) they are among the 38 cells of <em>pēnsāre</em>. Wiktionary gives Spanish <em>pesar</em> a doublet from the same Latin verb: <em>pensar</em>, “to think”. Latin <em>pēnsāre</em> already had both senses: Wiktionary glosses it “to ponder, consider” and “to weigh, counterbalance”.</p><p>French went another way. <strong>lourd</strong> (luʁ) comes from Late Latin <em>lurdus</em>, which Wiktionary derives, with a “probably”, from Latin <em>lūridus</em>, “sallow”, perhaps influenced by a Frankish <em>*lort</em>, “crooked, clumsy”. Haitian Creole <strong>lou</strong> (lu) and Mauritian Creole <strong>lour</strong> (luʁ) are among its 13 cells.</p><p>On the map, only the east and the Alps keep <em>gravis</em> as the word for heavy. Romanian, Aromanian and Megleno-Romanian have <strong>greu</strong> (ɡrew), and Romansh has <strong>grev</strong> (ɡrev). Romanian <em>greu</em> also keeps an old sense of <em>gravis</em>. Wiktionary marks it archaic or regional: <em>a rămâne grea</em>, “to get pregnant”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,it,pt,ca,fr,ht,ro,rup,ruq,rm\" data-word=\"heavy\">🗣 Compare gravis, pesado and lourd</button></div><h3>Gurú, the Heavy One</h3><p><em>Gravis</em> has cousins across the Indo-European languages. The route of Proto-Indo-European <em>*gʷréh₂us</em> has 17 cells: Ancient Greek <strong>βαρύς</strong> (barýs), Modern Greek <strong>βαρύ</strong> (vaˈɾi), Pali <strong>garu</strong> (ɡaru), Sindhi <strong>ڳرو</strong> (ɠəro), Kurdish <strong>giran</strong> (ɡɪˈɾɑːn) and Sanskrit <strong>गुरु</strong> (ɡuɾu).</p><p>Sanskrit <em>gurú</em> is the source of English <em>guru</em>, which came in through Hindi and Punjabi. Wiktionary calls the reading of <em>gu</em> as darkness and <em>ru</em> as destroyer a traditional but flawed etymology; the word started as heavy. As an adjective, Wiktionary lists the senses heavy, hard to digest, long (of a vowel), grievous, important, and venerable. As a noun it is a teacher, a sage, or “any venerable or respectable person (father, mother, or any relative older than oneself)”. The Rigveda uses it of a load. In Wiktionary’s translation of verse 4.5.6, Agni is asked for wealth “like a heavy load on a feeble bearer”. The word for load there is <em>bhāra</em>, and it is the base of the Hindi cell, <strong>भारी</strong> (bʱaːɾiː), one of 9 on its own route.</p><p>Persian has a cognate of <em>gravis</em> too, <em>girān</em>, but Wiktionary marks it archaic. The Persian cell is <strong>سنگین</strong> (sæŋˈɡiːn), from <em>sang</em>, “stone”, plus <em>-īn</em>. It can still mean “stony”.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,el_grc,el,sa,pi_edu,sd,ku,zza,fa,hi\" data-word=\"heavy\">🗣 Compare gravis, βαρύς and गुरु</button></div><h3>Heavy, Schwer, Tung</h3><p>The Germanic languages split three ways. English <strong>heavy</strong> (ˈhɛvi), Old English <strong>hefiġ</strong> (ˈhevij), Tok Pisin <strong>hevi</strong> and Sranan <strong>hebi</strong> (ˈhebi) are on the 34-cell route of <em>*habīgaz</em>. Wiktionary traces it to Proto-Indo-European <em>*kap-</em>, “to take, grasp, hold”, and calls <em>heavy</em> equivalent to <em>heave</em> plus <em>-y</em>, related to <em>have</em>. Its Dutch cognate <em>hevig</em> means “violent, severe, intense, acute”.</p><p>German <strong>schwer</strong> (ʃveːɐ̯), Dutch <strong>zwaar</strong> (zʋaːr) and Yiddish <strong>שווער</strong> (ʃvɛr) are on the 16-cell route of <em>*swēraz</em>. In the north, Icelandic <strong>þungur</strong> (ˈθuŋkʏr), Swedish <strong>tung</strong> (tɵŋː) and Danish <strong>tung</strong> (tˢɔŋˀ) are on its 7-cell route, <em>*þunguz</em>. That last root reaches further than it looks. Wiktionary calls Proto-Slavic <em>*tęžьkъ</em> its direct cognate, so Russian <strong>тяжёлый</strong> (tʲɪˈʐoɫɨj), Polish <strong>ciężki</strong> (ˈtɕɛw̃ʂki) and Czech <strong>těžký</strong> (ˈcɛʃkiː), on a route of 15 cells, are relatives of Swedish <em>tung</em>. Lithuanian has the cognate as well, <em>tingùs</em>, but there it means “lazy”. The Lithuanian cell for heavy is a different word, <strong>sunkus</strong> (sʊŋˈkʊs).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,ang,tpi,srn,de,nl,yi,is,sv,da,ru,pl,cs,lt\" data-word=\"heavy\">🗣 Compare heavy, schwer, tung and тяжёлый</button></div><h3>The Liver Sinks</h3><p>Hebrew <strong>כבד</strong> (kaˈved) is one of the cells with no route. The same letters spell the noun <em>kavéd</em>, liver. Wiktionary derives the noun from Proto-Semitic <em>*kabid-</em> and explains it as “heavy (one)”: when the organs of a slaughtered animal are washed, the liver sinks to the bottom. The same entry compares Russian <em>лёгкое</em>, lung, from <em>лёгкий</em>, light, because the lungs float. Arabic takes heavy from another root: its cell is <strong>ثقيل</strong> (θaqiːl), on a route of 11 cells.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"he,ar,ru,en\" data-word=\"heavy\">🗣 Compare כבד, ثقيل and тяжёлый</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>「重い」の地図には471セルある。そのうち188セルはどの系統にも入らない。いちばん大きい系統はラテン語<em>pēnsāre</em>「量る」で38セル、次がゲルマン祖語<em>*habīgaz</em>の34セル、中国語「重」の25セルと続く。ラテン語そのものは別の系統にいる。ラテン語の「重い」は<strong>gravis</strong>（ˈɡrawis）で、娘言語の多くはこの語を手放した。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"heavy\" data-code=\"sa\">🗺️ 地図で「重い」を見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,fr,de,sa,he\" data-word=\"heavy\">🗣 六つの言語の「重い」を比べる</button></div><h3>gravis、量られたもの、黄ばんだもの</h3><p>スペイン語<strong>pesado</strong>（peˈsaðo）は動詞<em>pesar</em>「量る」の過去分詞だ。イタリア語<strong>pesante</strong>（peˈzante）は、<em>pēnsāre</em>の現在分詞であるラテン語<em>pensans</em>「ぶら下がっている」にさかのぼる。ポルトガル語<strong>pesado</strong>（pɨˈzadu）、カタルーニャ語<strong>pesat</strong>（pəˈzat）とともに、<em>pēnsāre</em>の38セルに入る。ウィクショナリーによると、スペイン語<em>pesar</em>には同じラテン語の動詞から来た二重語がある。<em>pensar</em>「考える」だ。ラテン語の<em>pēnsāre</em>の時点で、すでに両方の意味があった。ウィクショナリーの訳語は「熟考する、考慮する」と「量る、釣り合わせる」だ。</p><p>フランス語は別の道を選んだ。<strong>lourd</strong>（luʁ）は後期ラテン語<em>lurdus</em>から来ている。ウィクショナリーは「おそらく」と断ったうえで、これをラテン語<em>lūridus</em>「黄ばんだ、血色の悪い」から導き、フランク語<em>*lort</em>「曲がった、不器用な」の影響もありうるとする。ハイチ・クレオール語<strong>lou</strong>（lu）やモーリシャス・クレオール語<strong>lour</strong>（luʁ）もこの13セルに入る。</p><p>この地図で、「重い」に<em>gravis</em>を残しているのは東とアルプスだけだ。ルーマニア語、アルーマニア語、メグレノ・ルーマニア語は<strong>greu</strong>（ɡrew）、ロマンシュ語は<strong>grev</strong>（ɡrev）。ルーマニア語の<em>greu</em>には<em>gravis</em>の古い意味も残っている。ウィクショナリーは古語・方言として<em>a rămâne grea</em>「身ごもる」を挙げている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,es,it,pt,ca,fr,ht,ro,rup,ruq,rm\" data-word=\"heavy\">🗣 gravis・pesado・lourdを比べる</button></div><h3>グル：重い人</h3><p><em>gravis</em>の親戚は印欧語のあちこちにいる。印欧祖語<em>*gʷréh₂us</em>の系統は17セル。古代ギリシャ語<strong>βαρύς</strong>（barýs）、現代ギリシャ語<strong>βαρύ</strong>（vaˈɾi）、パーリ語<strong>garu</strong>（ɡaru）、シンド語<strong>ڳرو</strong>（ɠəro）、クルド語<strong>giran</strong>（ɡɪˈɾɑːn）、そしてサンスクリット<strong>गुरु</strong>（ɡuɾu）だ。</p><p>サンスクリットの<em>gurú</em>は、ヒンディー語とパンジャーブ語を通って英語に入った<em>guru</em>、日本語でいう「グル」の元の語である。<em>gu</em>を「闇」、<em>ru</em>を「滅ぼす者」と読む説を、ウィクショナリーは伝統的だが誤った語源としている。この語は「重い」から始まった。形容詞としての意味を、ウィクショナリーは重い、消化しにくい、（母音が）長い、つらい、重要な、尊ぶべき、と並べる。名詞になると師、賢者、そして「尊ぶべき人、敬うべき人（父、母、自分より年上の親族）」を指す。『リグ・ヴェーダ』はこの語を荷物に使う。4.5.6節のウィクショナリーの英訳では、アグニに富を求めて「弱い担い手にとっての重い荷のように」と言う。この荷にあたる語が<em>bhāra</em>で、ヒンディー語のセル<strong>भारी</strong>（bʱaːɾiː）のもとになった。こちらは独自の系統で9セルある。</p><p>ペルシア語にも<em>gravis</em>の同族語<em>girān</em>があるが、ウィクショナリーは古語としている。ペルシア語のセルは<strong>سنگین</strong>（sæŋˈɡiːn）で、<em>sang</em>「石」に<em>-īn</em>がついた形だ。今でも「石のような」という意味がある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"la,el_grc,el,sa,pi_edu,sd,ku,zza,fa,hi\" data-word=\"heavy\">🗣 gravis、βαρύς、गुरु を比べる</button></div><h3>heavy、schwer、tung</h3><p>ゲルマン語は三つに分かれる。英語<strong>heavy</strong>（ˈhɛvi）、古英語<strong>hefiġ</strong>（ˈhevij）、トク・ピシン<strong>hevi</strong>、スラナン語<strong>hebi</strong>（ˈhebi）は<em>*habīgaz</em>の34セルに入る。ウィクショナリーはこれを印欧祖語<em>*kap-</em>「取る、つかむ、持つ」にさかのぼらせ、<em>heavy</em>は<em>heave</em>「持ち上げる」に<em>-y</em>がついたものに等しく、<em>have</em>とも関係するという。オランダ語の同族語<em>hevig</em>は「激しい、ひどい、強烈な、鋭い」という意味になっている。</p><p>ドイツ語<strong>schwer</strong>（ʃveːɐ̯）、オランダ語<strong>zwaar</strong>（zʋaːr）、イディッシュ語<strong>שווער</strong>（ʃvɛr）は<em>*swēraz</em>の16セルの系統に入る。北ではアイスランド語<strong>þungur</strong>（ˈθuŋkʏr）、スウェーデン語<strong>tung</strong>（tɵŋː）、デンマーク語<strong>tung</strong>（tˢɔŋˀ）は<em>*þunguz</em>の7セルの系統だ。この語根は見た目より遠くまで届いている。ウィクショナリーはスラヴ祖語<em>*tęžьkъ</em>をその直接の同族語としている。つまりロシア語<strong>тяжёлый</strong>（tʲɪˈʐoɫɨj）、ポーランド語<strong>ciężki</strong>（ˈtɕɛw̃ʂki）、チェコ語<strong>těžký</strong>（ˈcɛʃkiː）など15セルの系統は、スウェーデン語<em>tung</em>の親戚だ。リトアニア語にも同族語<em>tingùs</em>があるが、意味は「怠惰な」。リトアニア語の「重い」のセルは別の語、<strong>sunkus</strong>（sʊŋˈkʊs）である。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,ang,tpi,srn,de,nl,yi,is,sv,da,ru,pl,cs,lt\" data-word=\"heavy\">🗣 heavy、schwer、tung、тяжёлый を比べる</button></div><h3>沈む肝臓</h3><p>ヘブライ語<strong>כבד</strong>（kaˈved）は系統に入らないセルの一つだ。同じ綴りで名詞<em>kavéd</em>「肝臓」にもなる。ウィクショナリーはこの名詞をセム祖語<em>*kabid-</em>から導き、文字どおりには「重いもの」だと説明する。屠った動物の内臓を洗うと、肝臓は底に沈むからだ。同じ項目は、ロシア語の<em>лёгкое</em>「肺」が<em>лёгкий</em>「軽い」から来ていることを引いている。肺は水に浮く。アラビア語の「重い」は別の語根から来ている。セルは<strong>ثقيل</strong>（θaqiːl）で、11セルの系統にある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"he,ar,ru,en\" data-word=\"heavy\">🗣 כבד、ثقيل、тяжёлый を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "Wiktionary: heavy (English etymology)",
+        "url": "https://en.wiktionary.org/wiki/heavy"
+      },
+      {
+        "text": "Wiktionary: pesar (Spanish, doublet pensar)",
+        "url": "https://en.wiktionary.org/wiki/pesar"
+      },
+      {
+        "text": "Wiktionary: pesado",
+        "url": "https://en.wiktionary.org/wiki/pesado"
+      },
+      {
+        "text": "Wiktionary: pesante",
+        "url": "https://en.wiktionary.org/wiki/pesante"
+      },
+      {
+        "text": "Wiktionary: lourd",
+        "url": "https://en.wiktionary.org/wiki/lourd"
+      },
+      {
+        "text": "Wiktionary: greu (Romanian)",
+        "url": "https://en.wiktionary.org/wiki/greu"
+      },
+      {
+        "text": "Wiktionary: gravis (Latin)",
+        "url": "https://en.wiktionary.org/wiki/gravis"
+      },
+      {
+        "text": "Wiktionary: गुरु (Sanskrit)",
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81"
+      },
+      {
+        "text": "Wiktionary: भारी (Hindi)",
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A5%80"
+      },
+      {
+        "text": "Wiktionary: سنگین (Persian)",
+        "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%86%DA%AF%DB%8C%D9%86"
+      },
+      {
+        "text": "Wiktionary: schwer (German)",
+        "url": "https://en.wiktionary.org/wiki/schwer"
+      },
+      {
+        "text": "Wiktionary: tung (Danish)",
+        "url": "https://en.wiktionary.org/wiki/tung"
+      },
+      {
+        "text": "Wiktionary: Reconstruction:Proto-Slavic/tęžьkъ",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/t%C4%99%C5%BE%D1%8Ck%D1%8A"
+      },
+      {
+        "text": "Wiktionary: כבד (Hebrew)",
+        "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%91%D7%93"
+      },
+      {
+        "text": "Wiktionary: guru (English etymology)",
+        "url": "https://en.wiktionary.org/wiki/guru"
+      },
+      {
+        "text": "Wiktionary: pensō (Latin)",
+        "url": "https://en.wiktionary.org/wiki/penso"
+      }
+    ]
+  },
+  {
+    "id": "dig-a-ditch-and-a-grave",
+    "icon": "⛏️",
+    "tags": [
+      "etymology"
+    ],
+    "title": {
+      "en": "Dig: A Ditch and a Grave",
+      "ja": "掘る：溝と墓"
+    },
+    "summary": {
+      "en": "English dig was made from a word for a ditch, while German graben, Dutch graven and Swedish gräva kept the old Germanic verb that English now uses only in grave and engrave. Most Romance languages dig by making something hollow.",
+      "ja": "英語のdigは溝を指す語から作られた。ドイツ語graben、オランダ語graven、スウェーデン語grävaは古いゲルマン語の動詞を保ち、英語ではそれがgrave（墓）やengraveにだけ残る。ロマンス諸語の多くは「くぼみを作る」ことで掘ることを表す。"
+    },
+    "body": {
+      "en": "<p>German says <strong>graben</strong> (ˈɡʁaːbn̩), Dutch <strong>graven</strong> (ˈɣraːvə), Swedish <strong>gräva</strong> (ˈɡrɛːva). English, their close relative, says <strong>dig</strong> (dɪɡ). The map has 396 cells for this word, and the English verb does not sit with its Germanic neighbours. It came from a word for a ditch. The old Germanic verb survived in English too, in the word <em>grave</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"dig\" data-code=\"en\">🗺️ Show dig on the map</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,nl,sv,es,it,fr,la\" data-word=\"dig\">🗣 Compare dig, graben and cavar</button></div><h3>A verb made from a ditch</h3><p>Wiktionary traces <em>dig</em> to Middle English <em>diggen</em>, recorded from the 13th century, as an altered form of <em>dīken</em>. Behind that stands Old English <em>dīcian</em>, \"to dig a ditch, mound up earth\", a verb built on the Proto-Germanic noun <em>*dīkaz</em>, \"pool, puddle; dyke, ditch\". The same noun gave English <em>ditch</em>, and its doublet <em>dike</em>. The <em>g</em> is the puzzle. Old French had a verb <em>dikier</em>, itself from the West Germanic verb, with a variant <em>diguer</em>, and the entry suggests the English <em>g</em> may come from there. The dates point the other way: French forms with <em>g</em> are attested only from the 15th century, 200 years after the English ones. The entry still judges the change from <em>k</em> to <em>g</em> more plausible in French, which also has the noun <em>digue</em>.</p><p>The <em>diggen</em> route has 31 cells. 28 are varieties of English, from Scottish and Geordie to Nigerian and Singapore English. The other three are creoles of the Atlantic: Jamaican <strong>dig</strong> (dɪɡ), Sranan Tongo <strong>diki</strong> (ˈdiki) and Saramaccan <strong>díki</strong> (díki). Wiktionary derives the Sranan word from English <em>dig</em>.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,en_us,en_au,jam,srn,srm\" data-word=\"dig\">🗣 Compare dig and diki</button></div><h3>The old verb went into the grave</h3><p>Proto-Germanic <em>*grabaną</em>, \"to dig\", has 26 cells. Besides the three above there are Icelandic <strong>grafa</strong> (ˈkraːva), Yiddish <strong>גראָבן</strong> (ˈɡrɔbn̩) and Gothic <strong>𐌲𐍂𐌰𐌱𐌰𐌽</strong> (ˈɡraβan). Old English is on this route as well, with <strong>grafan</strong> (ˈɡrɑvɑn). Its meanings, in Wiktionary's list, were \"to dig, dig up, grave, engrave, carve, chisel\". Modern English kept it as <em>grave</em>, an archaic verb that Wiktionary lists with the senses \"to dig\" and \"to carve\", and in <em>engrave</em>, which is <em>en-</em> plus <em>grave</em>. The noun <em>grave</em> comes from Old English <em>græf</em> and <em>grafu</em>, \"cave, grave, trench\", from the same root, and Wiktionary links <em>groove</em> to it as well. A grave is the dug thing, named with the verb English stopped using for digging.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,sv,is,got,yi,ang\" data-word=\"dig\">🗣 Compare graben, grafa and grafan</button></div><h3>Making a hollow</h3><p>Latin had a plain verb for digging, <strong>fodere</strong> (ˈfodere). Most of the Romance languages on the map dropped it. Their largest route, 36 cells, goes back to <em>cavāre</em>, which Wiktionary derives from <em>cavus</em>, \"hollow\". To dig was to hollow out. Spanish <strong>cavar</strong> (kaˈβaɾ) fills 21 of those cells, one for each Spanish variety, and Portuguese <strong>cavar</strong> (kɐˈvaɾ) six more. Italian <strong>scavare</strong> (skaˈvaːre) and Friulian <strong>sgjavâ</strong> (zɟaˈvaː) come from <em>excavāre</em>, with the prefix <em>ex-</em>. For Romansh <strong>stgavar</strong> (ʃtɕaˈvar) Wiktionary gives both verbs as possible sources. Papiamentu <strong>koba</strong> (koba) is listed among the descendants of <em>cavāre</em>. The same adjective gave English <em>cave</em>.</p><p>French did the same thing with a different adjective. <strong>Creuser</strong> (kʁøze) is <em>creux</em>, \"hollow\", plus the verb ending <em>-er</em>; it has 10 cells. Where <em>creux</em> itself comes from is uncertain: Wiktionary offers Latin <em>corrosum</em> or a Vulgar Latin <em>*crosus</em> of Gaulish origin.</p><p><em>Fodere</em> has 5 cells, and only one of them is a spoken language that inherited the verb. Mauritian Creole <strong>fouye</strong> (fuje) comes from French <em>fouiller</em>, which goes back through Vulgar Latin to <em>fodicāre</em> and <em>fodere</em>. The others are Latin itself and three planned languages: Esperanto <strong>fosi</strong> (ˈfosi), Interlingua <strong>foder</strong> (foˈder) and Ido <strong>fodar</strong> (foˈdar). English has the verb inside <em>fossil</em>, from Latin <em>fossilis</em>, \"something which has been dug up\".</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,pt,ca,it,fur,rm,pap,fr,la,eo,ia,io,mfe\" data-word=\"dig\">🗣 Compare cavar, creuser and fodere</button></div><h3>Chopping and digging</h3><p>Proto-Slavic <em>*kopati</em> has 15 cells, among them Russian <strong>копать</strong> (kɐˈpatʲ), Polish <strong>kopać</strong> (ˈkɔpatɕ) and Czech <strong>kopat</strong> (ˈkopat). Its Baltic cousins point elsewhere: Latvian <em>kapāt</em> and Lithuanian <em>kapóti</em> mean \"to chop, hew\". Proto-Austronesian <em>*kalih</em>, \"to dig up; to excavate\", has 18 cells, from Malay <strong>gali</strong> (ˈɡali) and Indonesian <strong>menggali</strong> (məŋˈɡali) to Fijian <strong>keli</strong> (keli), Tongan <strong>keli</strong> (keli), Māori <strong>keri</strong> (keɾi) and Hawaiian <strong>ʻeli</strong> (ʔeli). The map has 19 named routes for this word. 168 cells, 42 percent, belong to none of them.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,pl,cs,uk,ms,id,haw,mi,to,fj\" data-word=\"dig\">🗣 Compare kopać, gali and ʻeli</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>ドイツ語は<strong>graben</strong>（ˈɡʁaːbn̩）、オランダ語は<strong>graven</strong>（ˈɣraːvə）、スウェーデン語は<strong>gräva</strong>（ˈɡrɛːva）。同じゲルマン系の英語は<strong>dig</strong>（dɪɡ）という。この語の地図には396セルあり、英語の動詞は近い親戚たちと同じ系統に入らない。もとは溝を指す語から来ている。ゲルマン語の古い動詞のほうも英語に残っていて、<em>grave</em>（墓）という語の中にある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"dig\" data-code=\"en\">🗺️ 「掘る」を地図で見る</button><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,de,nl,sv,es,it,fr,la\" data-word=\"dig\">🗣 dig・graben・cavarを比べる</button></div><h3>溝から作った動詞</h3><p>ウィクショナリーによると、<em>dig</em>は13世紀から記録のある中英語<em>diggen</em>にさかのぼり、これは<em>dīken</em>が形を変えたものだという。その元は古英語<em>dīcian</em>「溝を掘る、土を盛る」で、ゲルマン祖語の名詞<em>*dīkaz</em>「池、水たまり、土手、溝」から作られた動詞である。英語の<em>ditch</em>（溝）と、その二重語<em>dike</em>（土手）も同じ名詞から出た。わからないのは<em>g</em>の音だ。古フランス語には西ゲルマン語の動詞から来た<em>dikier</em>と、その異形<em>diguer</em>があり、項目は英語の<em>g</em>がそこから来た可能性を挙げる。年代は逆を指している。<em>g</em>のあるフランス語の形は15世紀からしか記録がなく、英語より200年遅い。それでも項目は、<em>k</em>から<em>g</em>への変化はフランス語のほうが起こりやすいと見る。フランス語には名詞<em>digue</em>もある。</p><p><em>diggen</em>の系統は31セルで、そのうち28セルはスコットランド英語やジョーディ（ニューカッスルの英語）から、ナイジェリア英語、シンガポール英語までの変種だ。残る3つは大西洋側のクレオール語で、ジャマイカ・クレオール語<strong>dig</strong>（dɪɡ）、スラナン語<strong>diki</strong>（ˈdiki）、サラマッカ語<strong>díki</strong>（díki）である。ウィクショナリーはスラナン語の語源を「英語のdigから」とする。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"en,en_us,en_au,jam,srn,srm\" data-word=\"dig\">🗣 digとdikiを比べる</button></div><h3>古い動詞は墓に入った</h3><p>ゲルマン祖語<em>*grabaną</em>「掘る」の系統は26セル。冒頭の3つのほかに、アイスランド語<strong>grafa</strong>（ˈkraːva）、イディッシュ語<strong>גראָבן</strong>（ˈɡrɔbn̩）、ゴート語<strong>𐌲𐍂𐌰𐌱𐌰𐌽</strong>（ˈɡraβan）がある。古英語もこの系統にいて、形は<strong>grafan</strong>（ˈɡrɑvɑn）だ。ウィクショナリーの訳語は「掘る、掘り出す、彫る、刻む、彫刻する、のみで削る」と並ぶ。現代英語では、ウィクショナリーが古風と注記する動詞<em>grave</em>（「掘る」「彫る」などの意味が載る）と、<em>en-</em>に<em>grave</em>をつけた<em>engrave</em>（彫り込む）に残っている。名詞の<em>grave</em>（墓）は古英語<em>græf</em>、<em>grafu</em>「洞穴、墓、塹壕」から来ていて、根は同じだ。ウィクショナリーは<em>groove</em>（溝）もここに結びつけている。墓は掘ったもので、その名前は英語が掘る意味では使わなくなった動詞から来ている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"de,nl,sv,is,got,yi,ang\" data-word=\"dig\">🗣 graben・grafa・grafanを比べる</button></div><h3>くぼみを作る</h3><p>ラテン語には掘ることを指すふつうの動詞<strong>fodere</strong>（ˈfodere）があった。地図上のロマンス諸語の多くは、これを使わなくなった。いちばん大きな系統は36セルで、<em>cavāre</em>にさかのぼる。ウィクショナリーはこれを<em>cavus</em>「うつろな」から導く。掘るとは、くぼみを作ることだった。スペイン語<strong>cavar</strong>（kaˈβaɾ）がスペイン語の変種ごとに21セル、ポルトガル語<strong>cavar</strong>（kɐˈvaɾ）がさらに6セルを占める。イタリア語<strong>scavare</strong>（skaˈvaːre）とフリウリ語<strong>sgjavâ</strong>（zɟaˈvaː）は、接頭辞<em>ex-</em>のついた<em>excavāre</em>から来ている。ロマンシュ語<strong>stgavar</strong>（ʃtɕaˈvar）については、ウィクショナリーはどちらの動詞も元の候補に挙げる。パピアメント語<strong>koba</strong>（koba）も<em>cavāre</em>の子孫に数えられている。英語の<em>cave</em>（洞穴）も同じ形容詞から来た。</p><p>フランス語は別の形容詞で同じことをした。<strong>creuser</strong>（kʁøze）は<em>creux</em>「うつろな」に動詞語尾<em>-er</em>をつけた語で、10セルある。<em>creux</em>自体の出どころははっきりしない。ウィクショナリーはラテン語<em>corrosum</em>説と、ガリア語起源の俗ラテン語<em>*crosus</em>説を挙げている。</p><p><em>fodere</em>の系統は5セルしかなく、この動詞を受け継いで今も話されている言語は一つだけだ。モーリシャス・クレオール語<strong>fouye</strong>（fuje）で、フランス語<em>fouiller</em>から来ている。<em>fouiller</em>は俗ラテン語を経て<em>fodicāre</em>、<em>fodere</em>にさかのぼる。残りはラテン語そのものと、3つの計画言語、エスペラント<strong>fosi</strong>（ˈfosi）、インターリングア<strong>foder</strong>（foˈder）、イド語<strong>fodar</strong>（foˈdar）である。英語では<em>fossil</em>（化石）の中にこの動詞がいる。ラテン語<em>fossilis</em>は「掘り出されたもの」という意味だった。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"es,pt,ca,it,fur,rm,pap,fr,la,eo,ia,io,mfe\" data-word=\"dig\">🗣 cavar・creuser・fodereを比べる</button></div><h3>切ることと掘ること</h3><p>スラヴ祖語<em>*kopati</em>の系統は15セルで、ロシア語<strong>копать</strong>（kɐˈpatʲ）、ポーランド語<strong>kopać</strong>（ˈkɔpatɕ）、チェコ語<strong>kopat</strong>（ˈkopat）などが並ぶ。バルト語の同源語は意味が違い、ラトビア語<em>kapāt</em>とリトアニア語<em>kapóti</em>は「たたき切る、切り刻む」である。オーストロネシア祖語<em>*kalih</em>「掘り出す、発掘する」は18セルで、マレー語<strong>gali</strong>（ˈɡali）、インドネシア語<strong>menggali</strong>（məŋˈɡali）から、フィジー語<strong>keli</strong>（keli）、トンガ語<strong>keli</strong>（keli）、マオリ語<strong>keri</strong>（keɾi）、ハワイ語<strong>ʻeli</strong>（ʔeli）まで続く。この語には名前のついた系統が19あり、どれにも入らないセルが168、全体の42パーセントある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"ru,pl,cs,uk,ms,id,haw,mi,to,fj\" data-word=\"dig\">🗣 kopać・gali・ʻeliを比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"dig\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/dig"
+      },
+      {
+        "text": "\"grave\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/grave"
+      },
+      {
+        "text": "\"cavo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/cavo"
+      },
+      {
+        "text": "\"creuser\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/creuser"
+      },
+      {
+        "text": "\"creux\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/creux"
+      },
+      {
+        "text": "\"fodio\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fodio"
+      },
+      {
+        "text": "\"fouiller\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fouiller"
+      },
+      {
+        "text": "\"fosi\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fosi"
+      },
+      {
+        "text": "\"fossil\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/fossil"
+      },
+      {
+        "text": "\"cave\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/cave"
+      },
+      {
+        "text": "\"scavare\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/scavare"
+      },
+      {
+        "text": "\"ditch\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ditch"
+      },
+      {
+        "text": "\"engrave\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/engrave"
+      },
+      {
+        "text": "\"diki\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/diki"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Slavic/kopati\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/kopati"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Austronesian/kalih\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Austronesian/kalih"
+      },
+      {
+        "text": "\"Reconstruction:Proto-Oceanic/kali\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Oceanic/kali"
+      },
+      "Cell source notes in words/dig.js (Wiktionary, IE-CoR, NorthEuraLex, IDS, WOLD)."
+    ]
+  },
+  {
+    "id": "spit-the-sound-in-the-word",
+    "icon": "💦",
+    "tags": [
+      "onomatopoeia",
+      "etymology",
+      "body"
+    ],
+    "title": {
+      "en": "Spit: The Sound in the Word",
+      "ja": "唾を吐く：語に残った音"
+    },
+    "summary": {
+      "en": "Latin spuō, Greek πτύω, German spucken and Russian плевать go back to one Indo-European root. Wiktionary traces Hindi थूक and French cracher to imitations of the sound and compares Tamil துப்பு with தூ, “ptooey”. Of the 306 cells, 55 begin with t and a rounded vowel.",
+      "ja": "ラテン語spuō、ギリシャ語πτύω、ドイツ語spucken、ロシア語плеватьは一つの印欧語の語根にさかのぼる。ウィクショナリーはヒンディー語थूकとフランス語cracherを擬音由来とし、タミル語துப்புを擬音語தூと比べている。地図の306セルのうち55セルはtと円唇母音で始まる。"
+    },
+    "body": {
+      "en": "<p>Ancient Greek <strong>πτύειν</strong> (pty̌ːeːn), to spit, starts with the same pt- as English <em>ptui</em>. Wiktionary’s entry for the Greek verb πτύω tells the reader to compare that interjection, and its entry for <em>ptui</em>, labelled imitative, mentions πτύω too and quotes the King James Version of Mark 7:33, “and he spit, and touched his tongue”. Spitting makes a noise, and many words on the map start the way the noise does. Of the 306 cells for <em>spit</em>, 55 begin with a t followed by a rounded vowel. Some of these words are inherited, some are called imitative by their dictionaries, and for many of them the sources do not say.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"spit\" data-code=\"el_grc\">🗺️ Show spit on the map</button></div><h3>One root, four routes</h3><p>Latin <strong>spuere</strong> (ˈspuere) heads the largest route, with 40 cells: Spanish <strong>escupir</strong> (eskuˈpiɾ), Portuguese <strong>cuspir</strong> (kuʃˈpiɾ), Italian <strong>sputare</strong> (spuˈtaːre), Romanian <strong>a scuipa</strong> (a skujˈpa). Wiktionary lists Greek πτύω, Albanian <em>pështyj</em>, Old English <em>spīwan</em> (modern <em>spew</em>), Old Church Slavonic <em>пльвати</em> and Sanskrit <em>ष्ठीवति</em> as relatives of Latin <em>spuō</em>, and traces the set to Proto-Indo-European *(s)ptyēw-.</p><p>The map splits this family into four routes, 77 cells in all. Proto-Germanic *spīwaną has 12, among them German <strong>spucken</strong> (ˈʃpʊkn̩) and Gothic <strong>𐍃𐍀𐌴𐌹𐍅𐌰𐌽</strong> (ˈspiːwan). Proto-Slavic *pľьvati has 12, such as Russian <strong>плевать</strong> (plʲɪˈvatʲ) and Polish <strong>pluć</strong> (plutɕ). The root itself has 13: Greek <strong>φτύνω</strong> (ˈftino), Sanskrit <strong>ष्ठीवति</strong> (ʂʈʰiːʋɐti), Armenian <strong>թքել</strong> (tʰəˈkʰel), Albanian <strong>pështyj</strong> (pəʃˈtyj). English <strong>spit</strong> (spɪt) has a route of its own, Old English <em>spǣtan</em>, with 35 cells, 28 of them varieties of English. Wiktionary takes it back through Proto-Germanic to a root written *sp(y)ēw, close to the one above, and calls it ultimately imitative. French left the Latin word behind. <strong>cracher</strong> (kʁaʃe) comes from Vulgar Latin *craccare, which Wiktionary calls imitative, and its route has 12 cells, Esperanto <strong>kraĉi</strong> (ˈkratʃi) among them.</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"el_grc,el,la,es,it,ro,de,got,ru,pl,sa,hy,sq,fr\" data-word=\"spit\">🗣 Compare the Indo-European words</button></div><h3>Thu, tu, tof</h3><p>Hindi <strong>थूकना</strong> (tʰuːknaː) heads the Indo-Aryan route *thukk-, with 10 cells, including Nepali <strong>थुक्नु</strong> (tʰuknu) and Odia <strong>ଥୁକିବା</strong> (tʰukibaː). Wiktionary derives the verb from Prakrit <em>थुक्कइ</em> and calls the noun <em>थूक</em>, spittle, ultimately onomatopoeic. Tamil <strong>துப்பு</strong> (t̪upːɯ) and Malayalam <strong>തുപ്പുക</strong> (t̪upːuɡa) are Dravidian, a different family. Wiktionary compares the Tamil verb with <em>தூ</em>, which it glosses as <em>ptooey</em> and labels imitative of spitting. Jordanian Arabic <strong>تف</strong> (taff) gets the same label in Wiktionary’s South Levantine Arabic entry, and its form II means to say <em>тьфу</em>, the Russian interjection.</p><p>Persian <strong>تف کردن</strong> (tof kæɾˈdæn), Tajik <strong>туф кардан</strong> (tuf kardan) and Ossetian <strong>ту кӕнын</strong> (tu kænɨn) sound just as close to the noise, yet Wiktionary traces Persian <em>tof</em> to *(s)ptyēw-, the root of Latin <em>spuō</em>. They sit on that route. Proto-Turkic *tüpkür- adds 9 more cells, such as Turkish <strong>tükürmek</strong> (tycyɾˈmec) and Kazakh <strong>түкіру</strong> (tykɪˈruw).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hi,ne,or,ta,ml,ar_jo,fa,tg,os,tr,kk\" data-word=\"spit\">🗣 Compare thu, tu and tof</button></div><h3>No route at all</h3><p>Of the 55 t-words, 26 are in cells with no named route: Bambara <strong>tu</strong> (tu), Somali <strong>tuf</strong> (tuf), Oromo <strong>tufuu</strong> (tufuː), Zarma <strong>tufa</strong> (tufa), Hausa <strong>tofa</strong> (tóːɸàː), Choctaw <strong>tufa</strong> (tufa), Māori <strong>tuha</strong> (tuha), Yucatec Maya <strong>túub</strong> (tuːɓ), Cusco Quechua <strong>thuqay</strong> (ˈtʰuqaj) and Avar <strong>тузе</strong> (tuze) among them. These come from Africa, the Americas, the Pacific and the Caucasus. Some have histories of their own: Wiktionary derives Choctaw <em>tufa</em> from Proto-Muskogean *toxʷVka, with Creek <em>tof'ketv</em> as a cognate. The map’s sources do not say whether the rest are imitation or chance. The constructed language Klingon is on the same list, with <strong>tuy'</strong> (tʰujʔ).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"bm,so,om,dje,ha,cho,mi,yua,quz,av,tlh\" data-word=\"spit\">🗣 Compare t-words from unrelated languages</button></div><h3>吐 and 呸</h3><p>Mandarin <strong>吐</strong> (tʰu˨˩˦) heads a route of 6 Chinese cells, with Nanchang Gan <strong>吐</strong> (tʰu˨˩˧) and Taiyuan Jin <strong>吐</strong> (tʰu˥˧). Wiktionary derives it from Proto-Sino-Tibetan *taq, to spit. Southern Min uses another word: Xiamen Hokkien <strong>呸</strong> (pʰui˨˩) and Quanzhou <strong>呸</strong> (pʰui˦˩), 4 cells in all. In Mandarin, 呸 (pēi) is only an interjection, which Wiktionary glosses as bah! and ugh!. Eastern Min, in its Fuzhou form, has the same kind of sound written with another character, <strong>啡</strong> (pʰui˨˩˧). Japanese uses the character 吐 too, in the phrase <strong>唾を吐く</strong> (tsɯba o hakɯ), 唾（つば） saliva plus 吐く（はく）. Korean leaves the saliva out: the cell is <strong>뱉다</strong> (pɛt̚t͈a) alone, the verb as the Standard Korean Language Dictionary enters it, without 침 “saliva”. Jeju says <strong>바끄다</strong> (pak͈ɯda).</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,gan,cjy,nan_xm,nan_qz,cdo,ja,ko,ko_jeju\" data-word=\"spit\">🗣 Compare 吐, 呸 and their neighbours</button></div><p><em>A cell is one language's or dialect's entry on the map.</em></p>",
+      "ja": "<p>古代ギリシャ語で「唾を吐く」は<strong>πτύειν</strong>（pty̌ːeːn）といい、英語の<em>ptui</em>（ペッ）と同じpt-で始まる。ウィクショナリーはギリシャ語の動詞πτύωの項でこの間投詞を参照させ、<em>ptui</em>の項ではこれを擬音語としたうえでπτύωにも触れ、欽定訳聖書のマルコによる福音書7章33節「and he spit, and touched his tongue」を引いている。唾を吐けば音が出る。地図にも、その音と同じように始まる語が多い。<em>spit</em>の306セルのうち55セルは、tに円唇母音が続く形で始まる。先祖から受け継いだ語もあれば、辞書が擬音だとしている語もあり、どちらとも書かれていない語も多い。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"setword\" data-word=\"spit\" data-code=\"el_grc\">🗺️ 地図で「唾を吐く」を見る</button></div><h3>一つの語根、四つの系統</h3><p>いちばん大きい系統はラテン語<strong>spuere</strong>（ˈspuere）の系統で、40セルある。スペイン語<strong>escupir</strong>（eskuˈpiɾ）、ポルトガル語<strong>cuspir</strong>（kuʃˈpiɾ）、イタリア語<strong>sputare</strong>（spuˈtaːre）、ルーマニア語<strong>a scuipa</strong>（a skujˈpa）がここに入る。ウィクショナリーはラテン語<em>spuō</em>の親戚として、ギリシャ語πτύω、アルバニア語<em>pështyj</em>、古英語<em>spīwan</em>（今の<em>spew</em>）、古代教会スラヴ語<em>пльвати</em>、サンスクリット語<em>ष्ठीवति</em>を挙げ、全部を印欧祖語*(s)ptyēw-にさかのぼらせている。</p><p>地図はこの一族を四つの系統に分けていて、合わせて77セルになる。ゲルマン祖語*spīwanąが12セルで、ドイツ語<strong>spucken</strong>（ˈʃpʊkn̩）やゴート語<strong>𐍃𐍀𐌴𐌹𐍅𐌰𐌽</strong>（ˈspiːwan）がある。スラヴ祖語<em>*pľьvati</em>も12セルで、ロシア語<strong>плевать</strong>（plʲɪˈvatʲ）、ポーランド語<strong>pluć</strong>（plutɕ）など。語根そのものの系統は13セルで、ギリシャ語<strong>φτύνω</strong>（ˈftino）、サンスクリット語<strong>ष्ठीवति</strong>（ʂʈʰiːʋɐti）、アルメニア語<strong>թքել</strong>（tʰəˈkʰel）、アルバニア語<strong>pështyj</strong>（pəʃˈtyj）が並ぶ。英語<strong>spit</strong>（spɪt）は古英語<em>spǣtan</em>という別の系統で、35セルのうち28セルは英語の変種だ。ウィクショナリーはこれもゲルマン祖語を経て*sp(y)ēwと書かれる語根までたどり、もとは擬音だろうとしている。上の語根とよく似た形だ。フランス語はラテン語の語を手放した。<strong>cracher</strong>（kʁaʃe）は俗ラテン語*craccareから来ていて、ウィクショナリーはこれを擬音由来とする。この系統は12セルで、エスペラント<strong>kraĉi</strong>（ˈkratʃi）も含まれる。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"el_grc,el,la,es,it,ro,de,got,ru,pl,sa,hy,sq,fr\" data-word=\"spit\">🗣 印欧語の語を比べる</button></div><h3>トゥ、トゥー、トフ</h3><p>ヒンディー語<strong>थूकना</strong>（tʰuːknaː）はインド・アーリア語*thukk-の系統の筆頭で、この系統は10セル。ネパール語<strong>थुक्नु</strong>（tʰuknu）、オディア語<strong>ଥୁକିବା</strong>（tʰukibaː）も入る。ウィクショナリーはこの動詞をプラークリット<em>थुक्कइ</em>から導き、名詞の<em>थूक</em>「唾」をもとをたどれば擬音だとしている。タミル語<strong>துப்பு</strong>（t̪upːɯ）とマラヤーラム語<strong>തുപ്പുക</strong>（t̪upːuɡa）はドラヴィダ語族で、別の語族だ。ウィクショナリーはタミル語の動詞を<em>தூ</em>と比べていて、<em>தூ</em>には英語で<em>ptooey</em>という訳をつけ、唾を吐く音をまねた語としている。ヨルダン・アラビア語<strong>تف</strong>（taff）も、ウィクショナリーの南レバント・アラビア語の項で同じく擬音とされ、その第II形は「<em>тьфу</em>と言う」という意味になる。тьфуはロシア語の間投詞だ。</p><p>ペルシア語<strong>تف کردن</strong>（tof kæɾˈdæn）、タジク語<strong>туф кардан</strong>（tuf kardan）、オセット語<strong>ту кӕнын</strong>（tu kænɨn）も音にそっくりだが、ウィクショナリーはペルシア語<em>tof</em>を*(s)ptyēw-、つまりラテン語<em>spuō</em>と同じ語根にさかのぼらせている。地図でもこの三つはその系統に入っている。テュルク祖語*tüpkür-の系統はさらに9セルあり、トルコ語<strong>tükürmek</strong>（tycyɾˈmec）、カザフ語<strong>түкіру</strong>（tykɪˈruw）などがある。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"hi,ne,or,ta,ml,ar_jo,fa,tg,os,tr,kk\" data-word=\"spit\">🗣 トゥ、トゥー、トフを比べる</button></div><h3>系統のない語</h3><p>55のt語のうち26は、名前のついた系統のないセルにある。バンバラ語<strong>tu</strong>（tu）、ソマリ語<strong>tuf</strong>（tuf）、オロモ語<strong>tufuu</strong>（tufuː）、ザルマ語<strong>tufa</strong>（tufa）、ハウサ語<strong>tofa</strong>（tóːɸàː）、チョクトー語<strong>tufa</strong>（tufa）、マオリ語<strong>tuha</strong>（tuha）、ユカテコ・マヤ語<strong>túub</strong>（tuːɓ）、クスコ・ケチュア語<strong>thuqay</strong>（ˈtʰuqaj）、アヴァル語<strong>тузе</strong>（tuze）などで、アフリカ、南北アメリカ、太平洋、カフカスにまたがる。それぞれの歴史がわかっている語もある。ウィクショナリーはチョクトー語<em>tufa</em>をムスコギ祖語*toxʷVkaから導き、クリーク語<em>tof'ketv</em>を同源語に挙げている。残りが音まねなのか偶然なのかは、地図の資料には書かれていない。人工言語のクリンゴン語も<strong>tuy'</strong>（tʰujʔ）でこの仲間に入っている。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"bm,so,om,dje,ha,cho,mi,yua,quz,av,tlh\" data-word=\"spit\">🗣 系統の異なる言語のt語を比べる</button></div><h3>吐と呸</h3><p>中国語（普通話）の<strong>吐</strong>（tʰu˨˩˦）は6セルの系統の筆頭で、南昌の贛語<strong>吐</strong>（tʰu˨˩˧）、太原の晋語<strong>吐</strong>（tʰu˥˧）が続く。ウィクショナリーはこれを「唾を吐く」を意味するシナ・チベット祖語*taqから導いている。閩南語は別の語を使い、厦門閩南語<strong>呸</strong>（pʰui˨˩）、泉州閩南語<strong>呸</strong>（pʰui˦˩）など4セルある。普通話の呸（pēi）は間投詞でしかなく、ウィクショナリーの訳はbah!やugh!。閩東語（福州）も同じような音で、字は別の<strong>啡</strong>（pʰui˨˩˧）を書く。日本語も吐の字を使い、<strong>唾を吐く</strong>（tsɯba o hakɯ）は唾（つば）と吐く（はく）を組み合わせた言い方だ。韓国語は唾を言わない。セルは標準国語大辞典の見出しどおり<strong>뱉다</strong>（pɛt̚t͈a）の一語で、「唾」にあたる침は入らない。済州語では<strong>바끄다</strong>（pak͈ɯda）という。</p><div class=\"trivia-actions\"><button type=\"button\" class=\"trivia-action\" data-action=\"compare\" data-codes=\"zh,gan,cjy,nan_xm,nan_qz,cdo,ja,ko,ko_jeju\" data-word=\"spit\">🗣 吐、呸とその周辺を比べる</button></div><p><em>セルとは、地図上の1言語または1方言の欄のことである。</em></p>"
+    },
+    "sources": [
+      {
+        "text": "\"πτύω\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/πτύω"
+      },
+      {
+        "text": "\"ptui\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/ptui"
+      },
+      {
+        "text": "\"spuo\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/spuo"
+      },
+      {
+        "text": "\"spew\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/spew"
+      },
+      {
+        "text": "\"spit\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/spit"
+      },
+      {
+        "text": "\"spucken\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/spucken"
+      },
+      {
+        "text": "\"cracher\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/cracher"
+      },
+      {
+        "text": "\"थूकना\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/थूकना"
+      },
+      {
+        "text": "\"थूक\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/थूक"
+      },
+      {
+        "text": "\"துப்பு\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/துப்பு"
+      },
+      {
+        "text": "\"تف\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/تف"
+      },
+      {
+        "text": "\"tükürmek\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/tükürmek"
+      },
+      {
+        "text": "\"tufa\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/tufa"
+      },
+      {
+        "text": "\"吐\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/吐"
+      },
+      {
+        "text": "\"呸\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/呸"
+      },
+      {
+        "text": "\"啡\". Wiktionary, accessed 2026.",
+        "url": "https://en.wiktionary.org/wiki/啡"
+      }
+    ]
   }
 ];
 

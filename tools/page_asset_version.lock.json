@@ -20,8 +20,8 @@
     "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 24,
-    "hash": "19449d3ea2c8c7fa"
+    "version": 25,
+    "hash": "90eeb4942a31c837"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -136,8 +136,8 @@
     "hash": "687382022957af9c"
   },
   "progress_data.js": {
-    "version": 877,
-    "hash": "807e55b3b3d62646"
+    "version": 878,
+    "hash": "1c41948926e16ec3"
   },
   "pwa.js": {
     "version": 4,

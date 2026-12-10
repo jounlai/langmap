@@ -1803,7 +1803,8 @@ body.chrome-hidden.is-3d .site-header-bar .logo {
 .share-icon-btn > svg { width: 15px; height: 15px; }
 @media (max-width: 640px) {
     /* In the drawer keep it icon-sized (don't stretch to a full-width row). */
-    .header-collapse .share-icon-btn { align-self: flex-start; }
+    .header-collapse .share-icon-btn { align-self: flex-start; width: 40px; height: 40px; }
+    .header-collapse .share-icon-btn > svg { width: 18px; height: 18px; }
 }
 /* Right-align the Share + language-picker + URL as ONE cluster (2026-07-05).
    Previously only .header-url carried `margin-left: auto`, so it flew to the

@@ -47,7 +47,7 @@
     function loadScript(src) {
         return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
     }
-    const IV = '?v=6';
+    const IV = '?v=7';
     async function loadI18n(ui) {
         try { await loadScript('/polyglot/i18n/' + ui + '.js' + IV); I18N[ui] = window.PQ_I18N; } catch (_) {}
     }
@@ -717,7 +717,7 @@
           <div class="px reveal ${ok ? 'ok' : 'ng'}">
             <div class="ans-h">
               <span class="cap">${esc(T('answerIs'))}</span>
-              <span class="nm">${esc(langName(t))}</span>
+              <span class="nm" data-fit="14">${esc(langName(t))}</span>
               ${isNew ? `<span class="new">${esc(T('newBadge'))}</span>` : ''}
               <span class="native" data-fit="9"><bdi data-s="${t.script}">${t.native && t.native !== langName(t) ? esc(t.native) : ''}</bdi></span>
             </div>
@@ -737,6 +737,10 @@
             </div></div>
           </div>
           <div class="dock"><button class="px btn primary" id="nx">${esc(T('next'))}</button></div>`);
+        // relatives line: whole names only — drop the last relative while the line
+        // still does not fit at its smallest size (it used to be cut mid-name: "Shanghai Wu, J")
+        const relEl = scr.querySelector('.tile-f.fm .ts');
+        for (let k = rel.length - 1; relEl && k >= 1 && relEl.scrollWidth > relEl.clientWidth + 1; k--) { relEl.textContent = T('relatives', { list: rel.slice(0, k).map(langName).join(LIST_SEP) }); fit(relEl); }
         if (ok) { flash('flash'); setTimeout(() => SFX.coin(), 520); if (R.combo >= 5 && R.combo % 5 === 0) confetti(); }
         const spN = $('#spN'); if (spN && t.sp) setTimeout(() => countUp(spN, t.sp, 900), 550);
         if (bigRatio || rank <= 10) setTimeout(() => SFX.item(), 1500);

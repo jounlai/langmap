@@ -1245,6 +1245,7 @@
             .lf-chips { gap: 6px; }
             .lf-chip { min-height: 32px; padding: 6px 11px; font-size: 12px; }
             .lf-close, .lf-reset { min-width: 40px; min-height: 40px; }
+            .lf-chip-more { min-height: 32px; }
             .lf-actions { gap: 10px; }
         }
         `;

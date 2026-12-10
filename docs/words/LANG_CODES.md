@@ -517,7 +517,7 @@ Total: 1218 codes.
 | `kao` | Xaasongaxango | カソンケ語 | Niger-Congo | ~120–150K |
 | `kaw` | Old Javanese | 古ジャワ語 | Austronesian (Malayo-Polynesian, Sundic) | Extinct as L1 |
 | `kbd` | Kabardian | カバルド語 | NW Caucasian (Circassian) | ~1.6M |
-| `kbp` | Kabiye | カビエ語 | Atlantic-Congo (Gur, Eastern Oti-Volta) | ~1.2M |
+| `kbp` | Kabiye | カビエ語 | Atlantic-Congo (Gur, Grusi) | ~1.2M |
 | `kca` | Khanty | ハンティ語 | Uralic (Ob-Ugric) | ~9.5K |
 | `kde` | Makonde | マコンデ語 | Atlantic-Congo (Bantu, Yao-Makonde) | ~2M |
 | `kdt` | Kuy | クイ語 | Austroasiatic (Katuic) | ~450–500K |

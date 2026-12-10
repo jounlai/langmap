@@ -101,7 +101,7 @@
             gtag('config', 'G-JZ7JJBCCHG');
         }
     </script>
-    <link rel="stylesheet" href="styles.css?v=177">
+    <link rel="stylesheet" href="styles.css?v=178">
     <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css" />
     <!-- Webfonts for ancient/rare scripts. Without these the characters render
          as tofu boxes: desktop Linux often ships the Noto historic fonts, but
@@ -2055,7 +2055,7 @@
                border. Chrome desktop already shows a small visual gap
                via its default half-leading; iOS needs explicit padding. */
             padding: 9px 10px 5px;
-            text-align: left; vertical-align: top;
+            text-align: start; vertical-align: top;
         }
         /* Stacked form + IPA inside each cell: line-height stays
            generous enough that iOS Safari's Hiragino half-leading
@@ -2084,6 +2084,10 @@
             }
         }
         .compare-table thead .lang-name { display: block; }
+        /* The native-name line carries dir="auto", so a Korean/Japanese name
+           resolves 'start' against its own LTR direction and stayed on the left
+           under a right-aligned Arabic header. */
+        .compare-panel[dir="rtl"] .compare-table thead .native-name { text-align: right; }
         .compare-table thead .native-name {
             font-size: 11px; color: #5f6368; font-weight: 400; display: block;
             /* Same historical-script fallback chain as the modal native-name. */
@@ -2801,7 +2805,7 @@
             color: #4a3416; font-weight: 700;
         }
         .trivia-modal .trivia-icon {
-            font-size: 22px; margin-right: 6px;
+            font-size: 22px; margin-inline-end: 6px;
             vertical-align: -1px;
         }
         .trivia-modal .trivia-summary {
@@ -2956,7 +2960,7 @@
             display: inline-block;
             font-size: 10px; font-weight: 700;
             color: #7a5a1e;   /* #a07c3a was 3.49:1 on the trivia tint */
-            margin-right: 4px;
+            margin-inline-end: 4px;
         }
         @media (max-width: 600px) {
             .trivia-index { grid-template-columns: 1fr; }
@@ -3422,6 +3426,26 @@
             .right-controls .right-secondary-controls .toggle-btn:not(.toggle-3d-btn),
             .right-secondary-controls .radio-switch.radio-switch-v .radio-opt { font-size: 11px; }
             .right-controls .right-secondary-controls .toggle-btn .onoff { font-size: 9px; }
+        }
+        /* Touch: on phones the map controls were under the 32px tap size: the
+           Modern/Historical switch 18-21px, Filter 20-23, the word button 27, both
+           dice 28, the search field 30, the collapsed legend title 19, the settings
+           drawer toggles 29 and Native/English 17-21, Add to compare 24, Clear 22,
+           the medal 28, the word picker x 30, trivia Back / Show on map 26. Same
+           32px rule as the Han Map, Time Map and Word Order Map (r2, r5, r6); the
+           compact desktop sizes (owner 2026-05-17) are unchanged. */
+        @media (pointer: coarse) {
+            .top-left-controls { --die-w: 32px; }
+            .top-left-controls #word-current-btn, .top-left-controls #lang-search,
+            .top-left-controls .era-filter-row .radio-switch .radio-opt,
+            .top-left-controls .era-filter-row .lf-fab,
+            .tea-legend-title, .compare-add-btn, .compare-clear,
+            .right-secondary-controls .toggle-btn,
+            .right-secondary-controls .radio-switch .radio-opt,
+            .size-step-btn, .trivia-action { min-height: 32px; }
+            .lm-master-pill { width: 32px; height: 32px; }
+            #word-modal-close { min-width: 36px; min-height: 36px; }
+            .trivia-back { min-height: 36px; }
         }
     </style>
 </head>
@@ -4140,7 +4164,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="word_manifest.js?v=1923"></script>
+    <script src="word_manifest.js?v=1924"></script>
     <script src="word_labels.js?v=171"></script>
     <script>
         /* Cache-buster registry. It MUST be declared here, above the per-word
@@ -4161,22 +4185,22 @@
            per-word loader can read it", which was the intent all along — only
            the order was wrong. */
         const WM_ASSET_VERSION = {
-            styles:   177,
+            styles:   178,
             data:      377,
             metaI18n:  21,
-            filter:    65,
+            filter:    66,
             names:   237,
-            meta:     500,
+            meta:     502,
             trivia:   135,
             triviaI18n: 161,
-            words:      1923,
+            words:      1924,
             langWords:    1524,
             labels:      171,
             metaI18nCoverage: 17,
             metaI18nCoverage2: 6,
-            metaI18nCoverage3: 19,
+            metaI18nCoverage3: 20,
             metaI18nEngine: 2,
-            metaI18nUi: 23,
+            metaI18nUi: 24,
         };
         window.WM_ASSET_VERSION = WM_ASSET_VERSION;
     </script>
@@ -4330,7 +4354,7 @@
          loaded. Loading them eagerly meant half a megabyte on every visit for
          data that only matters once a language modal opens. They now load
          inside loadMeta(). See __wmLoadMetaI18n() below. -->
-    <script src="lang-filter.js?v=65"></script>
+    <script src="lang-filter.js?v=66"></script>
     <!-- Translated language names: 1,154 codes × 19 UI languages is ~215 KB
          gzipped, and a reader uses one of them plus English as the fallback.
          Load the shim, then English, then whichever UI language this visitor

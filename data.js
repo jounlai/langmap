@@ -8123,7 +8123,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "gsehn hob"
+          "gsehn hab"
         ]
       ],
       "de_by": [
@@ -12163,7 +12163,7 @@ const SENTENCES = [
       "ar_tn": [
         [
           "A|B",
-          "إسمي"
+          "اسمي"
         ],
         [
           "D",
@@ -23941,7 +23941,7 @@ const SENTENCES = [
           "kàva"
         ],
         [
-          "E",
+          "D",
           "si"
         ],
         [
@@ -41450,7 +41450,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "te ʒav"
+          "te džav"
         ],
         [
           "D",
@@ -41466,7 +41466,7 @@ const SENTENCES = [
         ],
         [
           "G",
-          "berśeske"
+          "beršeske"
         ]
       ],
       "br": [
@@ -80028,7 +80028,7 @@ const SENTENCES = [
         ],
         [
           "B",
-          "hob"
+          "hab"
         ],
         [
           "F",
@@ -83331,7 +83331,7 @@ const SENTENCES = [
           "tàška"
         ],
         [
-          "E",
+          "D",
           "si"
         ],
         [
@@ -126857,7 +126857,7 @@ const SENTENCES = [
       "rom": [
         [
           "A",
-          "Śaj"
+          "Šaj"
         ],
         [
           "B",
@@ -126869,7 +126869,7 @@ const SENTENCES = [
         ],
         [
           "F",
-          "jekh laćho"
+          "jekh lačho"
         ],
         [
           "E",
@@ -140691,7 +140691,7 @@ const SENTENCES = [
       "ar_tn": [
         [
           "A",
-          "الإمتحان"
+          "الامتحان"
         ],
         [
           "D",
@@ -167244,7 +167244,7 @@ const SENTENCES = [
         ],
         [
           "D",
-          "‌geschenk"
+          "‌gschenk"
         ],
         [
           "E",
@@ -305414,7 +305414,7 @@ const SENTENCES = [
       ],
       "xh": [
         [
-          "D",
+          "A|D",
           "Ndinga"
         ],
         [
@@ -330182,7 +330182,7 @@ const SENTENCES = [
       ],
       "nci": [
         [
-          "A",
+          "A|E",
           "nomīztōn"
         ],
         [
@@ -346811,7 +346811,7 @@ const SENTENCES = [
         ],
         [
           "E",
-          "الإمتحان"
+          "الامتحان"
         ]
       ],
       "ar_sd": [
@@ -346953,7 +346953,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "woa"
+          "war"
         ],
         [
           "D",
@@ -390770,7 +390770,7 @@ const SENTENCES = [
           "àpi"
         ],
         [
-          "E",
+          "D",
           "si"
         ],
         [
@@ -398740,7 +398740,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "naśti"
+          "našti"
         ],
         [
           "D",
@@ -416348,7 +416348,11 @@ const SENTENCES = [
         ],
         [
           "C",
-          "mamlakatda"
+          "mamlakat"
+        ],
+        [
+          "A",
+          "‌da"
         ],
         [
           "D",
@@ -421662,7 +421666,7 @@ const SENTENCES = [
       "rom": [
         [
           "A",
-          "Ćhibako"
+          "Čhibako"
         ],
         [
           "B",
@@ -422936,7 +422940,7 @@ const SENTENCES = [
       "de_by": [
         [
           "A",
-          "Sprachn"
+          "Sprochn"
         ],
         [
           "B",
@@ -425564,8 +425568,12 @@ const SENTENCES = [
       ],
       "xh": [
         [
+          "D",
+          "Ndi"
+        ],
+        [
           "C",
-          "Ndiya"
+          "‌ya"
         ],
         [
           "B",

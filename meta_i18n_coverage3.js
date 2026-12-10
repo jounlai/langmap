@@ -12,6 +12,7 @@
   if (typeof META_I18N_ATOMS === 'undefined') return;
   const LANGS = ["ja","ko","zh","yue","vi","th","id","hi","de","fr","it","es","pt","ru","uk","ar","he","sw"];
   const A = {
+    "Grusi": {ja:"グルシ諸語",ko:"그루시어군",zh:"格鲁西语群",yue:"格魯西語群",vi:"nhóm Grusi",th:"กลุ่มกรูซี",id:"Grusi",hi:"ग्रूसी",de:"Grusi",fr:"grusi",it:"grusi",es:"grusi",pt:"grusi",ru:"груси",uk:"грусі",ar:"غروسي",he:"גרוסי",sw:"Grusi"},
     "Ryukyuan": {ja:"琉球諸語",ko:"류큐어파",zh:"琉球语",yue:"琉球語",vi:"nhóm Ryukyu",th:"กลุ่มภาษาริวกิว",id:"Ryukyu",hi:"रयूक्यू",de:"Ryūkyū",fr:"ryukyu",it:"ryukyu",es:"ryukyuense",pt:"riquiuana",ru:"рюкюские",uk:"рюкюські",ar:"الريوكيوية",he:"ריוקיו",sw:"Kiryukyu"},
     "Tibetic": {ja:"チベット諸語",ko:"티베트어군",zh:"藏语群",yue:"藏語群",vi:"nhóm Tạng",th:"กลุ่มภาษาทิเบต",id:"Tibetik",hi:"तिब्बती समूह",de:"tibetisch",fr:"tibétique",it:"tibetico",es:"tibético",pt:"tibético",ru:"тибетские",uk:"тибетські",ar:"التبتية",he:"טיבטי",sw:"Kitibeti"},
     "Qiangic": {ja:"チャン諸語",ko:"창어군",zh:"羌语支",yue:"羌語支",vi:"nhóm Khương",th:"กลุ่มภาษาเชียง",id:"Qiang",hi:"छ्यांगी",de:"qiangisch",fr:"qianguique",it:"qiangico",es:"qiángico",pt:"qiângico",ru:"цянские",uk:"цянські",ar:"التشيانغية",he:"צ'יאנגי",sw:"Kiqiang"},

@@ -4,16 +4,16 @@
     "hash": "1d0a62f4c1ead609"
   },
   "data.js": {
-    "version": 151,
-    "hash": "ba97a4272d7c2da8"
+    "version": 152,
+    "hash": "91eb9dc844ff162d"
   },
   "hanmap_data.js": {
     "version": 238,
     "hash": "c878d30894af4b6e"
   },
   "hanmap_trivia_rt/base.js": {
-    "version": 79,
-    "hash": "464c5c404aaa750b"
+    "version": 80,
+    "hash": "6891de5ef2279a1f"
   },
   "hub.js": {
     "version": 7,
@@ -44,8 +44,8 @@
     "hash": "1692d50f55e126e8"
   },
   "lang-filter.js": {
-    "version": 65,
-    "hash": "4207778dc948809f"
+    "version": 66,
+    "hash": "2331760d9de90517"
   },
   "lang-picker.js": {
     "version": 9,
@@ -96,8 +96,8 @@
     "hash": "48f5885109ba902e"
   },
   "namemap_trivia_rt/base.js": {
-    "version": 54,
-    "hash": "2691d6345ddb7aa1"
+    "version": 55,
+    "hash": "2faf88e81f5c8cc3"
   },
   "nav-short.js": {
     "version": 61,
@@ -108,12 +108,12 @@
     "hash": "46924dd25e9c5ef8"
   },
   "polyglot/game.css": {
-    "version": 28,
-    "hash": "3689babead855b02"
+    "version": 29,
+    "hash": "6d60677b1d1470d8"
   },
   "polyglot/game.js": {
-    "version": 29,
-    "hash": "ba99b334995f8e1a"
+    "version": 30,
+    "hash": "53d057f7bcdbff64"
   },
   "polyglot/music.js": {
     "version": 1,
@@ -136,8 +136,8 @@
     "hash": "687382022957af9c"
   },
   "progress_data.js": {
-    "version": 878,
-    "hash": "1c41948926e16ec3"
+    "version": 879,
+    "hash": "f11c0f847dd7f23b"
   },
   "pwa.js": {
     "version": 4,
@@ -148,16 +148,16 @@
     "hash": "a9a5ec0b06fdab27"
   },
   "styles.css": {
-    "version": 177,
-    "hash": "7238fb20bfa5d10c"
+    "version": 178,
+    "hash": "41be68e7e7d39c83"
   },
   "timemap_calendars.js": {
     "version": 26,
     "hash": "4b90693c0970e099"
   },
   "timemap_trivia_rt/base.js": {
-    "version": 47,
-    "hash": "ee27554a44e0594e"
+    "version": 48,
+    "hash": "91705bb7f4cac69d"
   },
   "tree_names_i18n.js": {
     "version": 2,
@@ -236,7 +236,7 @@
     "hash": "fb10e54a6af38a1b"
   },
   "word_manifest.js": {
-    "version": 1923,
+    "version": 1924,
     "hash": "2fa3baffab63dc4d"
   },
   "wordmap_data.js": {
@@ -244,7 +244,7 @@
     "hash": "4f7f4f793bfbb80d"
   },
   "wordmap_meta_lite.js": {
-    "version": 481,
-    "hash": "acc96682065d6780"
+    "version": 482,
+    "hash": "c2639196191f63ae"
   }
 }

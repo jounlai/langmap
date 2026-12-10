@@ -20,8 +20,8 @@
     "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 22,
-    "hash": "f7fd02bcaddafcde"
+    "version": 23,
+    "hash": "015417c971e3cc20"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -104,8 +104,8 @@
     "hash": "2dac7759e886f96d"
   },
   "polyglot/data.js": {
-    "version": 21,
-    "hash": "58eb0563a81d145d"
+    "version": 22,
+    "hash": "5860f26ad4417234"
   },
   "polyglot/game.css": {
     "version": 28,
@@ -148,8 +148,8 @@
     "hash": "a9a5ec0b06fdab27"
   },
   "styles.css": {
-    "version": 175,
-    "hash": "d7729473bbe4642a"
+    "version": 176,
+    "hash": "3197b82336384bef"
   },
   "timemap_calendars.js": {
     "version": 25,
@@ -244,7 +244,7 @@
     "hash": "412b5af3c526e7d3"
   },
   "wordmap_meta_lite.js": {
-    "version": 478,
-    "hash": "abe1c283dcda03a6"
+    "version": 479,
+    "hash": "7137e3dc03691993"
   }
 }

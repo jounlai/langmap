@@ -19,12 +19,12 @@
     <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LangMap — Word Map: 1,197 Languages on an Interactive World Map (IPA + Pronunciation)</title>
-    <meta name="description" content="Interactive world map of 167 key words (water, fire, sun, mother, hello, thanks…) in 1,197 languages with pronunciation — IPA, broad transcription, and romanization. 2D / 3D globe view, compare panel, language family filter, includes ancient and historical languages like Sumerian, Akkadian, Old Chinese, Vedic Sanskrit, Sogdian.">
+    <title>LangMap — Word Map: 1,218 Languages on an Interactive World Map (IPA + Pronunciation)</title>
+    <meta name="description" content="Interactive world map of 244 key words (water, fire, sun, mother, hello, thanks…) in 1,218 languages with pronunciation — IPA, broad transcription, and romanization. 2D / 3D globe view, compare panel, language family filter, includes ancient and historical languages like Sumerian, Akkadian, Old Chinese, Vedic Sanskrit, Sogdian.">
     <meta name="keywords" content="world language map, IPA, pronunciation, language comparison, linguistic atlas, language family, historical linguistics, ancient languages, Sumerian, Akkadian, Old Chinese, Vedic Sanskrit, dialectology, language typology">
     <meta name="author" content="Jounlai Cho, Heuron Inc.">
-    <meta property="og:title" content="LangMap — Word Map: 1,197 Languages with Pronunciation">
-    <meta property="og:description" content="167 key words in 1,197 languages on an interactive world map — IPA, broad transcription, romanization, plus 3D globe view and a compare panel.">
+    <meta property="og:title" content="LangMap — Word Map: 1,218 Languages with Pronunciation">
+    <meta property="og:description" content="244 key words in 1,218 languages on an interactive world map — IPA, broad transcription, romanization, plus 3D globe view and a compare panel.">
     <meta property="og:type" content="website">
     <!-- No og:url, deliberately. This page's content is chosen by ?w=<word>,
          and a fixed og:url made Facebook replace every shared link with the
@@ -40,15 +40,15 @@
     <meta property="og:image" content="https://langmaps.com/ogp-wordmap.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="LangMap word map showing the word tea across 1,197 languages with pronunciation">
+    <meta property="og:image:alt" content="LangMap word map showing the word tea across 1,218 languages with pronunciation">
     <meta property="og:site_name" content="LangMap">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:locale:alternate" content="ko_KR">
     <meta property="og:locale:alternate" content="zh_CN">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="LangMap — Word Map: 1,197 Languages with Pronunciation">
-    <meta name="twitter:description" content="167 key words in 1,197 languages on an interactive world map — IPA, broad transcription, romanization, plus 3D globe view.">
+    <meta name="twitter:title" content="LangMap — Word Map: 1,218 Languages with Pronunciation">
+    <meta name="twitter:description" content="244 key words in 1,218 languages on an interactive world map — IPA, broad transcription, romanization, plus 3D globe view.">
     <meta name="twitter:image" content="https://langmaps.com/ogp-wordmap.png">
     <meta name="twitter:creator" content="@jounlai">
     <link rel="canonical" href="https://langmaps.com/wordmap.html">
@@ -66,9 +66,9 @@
     {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Word Map: 1,197 Languages with Pronunciation",
+        "name": "Word Map: 1,218 Languages with Pronunciation",
         "url": "https://langmaps.com/wordmap.html",
-        "description": "Interactive world map of 167 key words in 1,197 languages with IPA, broad transcription, and romanization.",
+        "description": "Interactive world map of 244 key words in 1,218 languages with IPA, broad transcription, and romanization.",
         "isPartOf": {"@id": "https://langmaps.com/#website"},
         "inLanguage": ["en", "ja", "ko", "zh", "yue", "vi", "th", "id", "hi", "de", "fr", "it", "es", "pt", "ru", "uk", "ar", "he", "sw"]
     }
@@ -101,7 +101,7 @@
             gtag('config', 'G-JZ7JJBCCHG');
         }
     </script>
-    <link rel="stylesheet" href="styles.css?v=175">
+    <link rel="stylesheet" href="styles.css?v=176">
     <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css" />
     <!-- Webfonts for ancient/rare scripts. Without these the characters render
          as tofu boxes: desktop Linux often ships the Noto historic fonts, but
@@ -598,6 +598,10 @@
         .site-header-bar .header-ui-lang + .header-url { margin-left: 12px; }
 
         /* --- Top-left controls (below header) --- */
+        /* The search results hang below this column and reach the route legend
+           (.tea-legend, z 1001) on a desktop screen: while the list is open the
+           column has to sit above it, or the lower results are hidden under it. */
+        .top-left-controls:has(#lang-search[aria-expanded="true"]) { z-index: 1002; }
         .top-left-controls {
             position: absolute; top: 52px; left: 12px; z-index: 1000;
             display: flex; flex-direction: column; gap: 6px;
@@ -2665,7 +2669,7 @@
             background:
                 linear-gradient(135deg, rgba(255,251,235,0.985), rgba(252,243,221,0.985));
             border: 1px solid #d9a441;
-            border-left: 5px solid #b8860b;
+            border-inline-start: 5px solid #b8860b;
             border-radius: 12px;
             box-shadow: 0 12px 40px rgba(60,40,10,0.35);
             color: #3a2e1a;
@@ -2763,7 +2767,7 @@
                 width: 100%;
                 max-height: 45vh;
                 border-radius: 12px 12px 0 0;
-                border-left: none;
+                border-inline-start: none;
                 border-top: 5px solid #b8860b;
             }
         }
@@ -2802,18 +2806,22 @@
         }
         .trivia-modal .trivia-summary {
             font-size: 14px; font-style: italic; color: #6a4c1c;
-            border-left: 2px solid #d9a441;
-            padding: 6px 0 6px 12px;
+            border-inline-start: 2px solid #d9a441;
+            padding: 6px 0; padding-inline-start: 12px;
             margin: 10px 0 18px;
             background: rgba(255,240,200,0.4);
         }
         .trivia-modal .trivia-body p { margin: 0 0 12px; }
         .trivia-modal .trivia-body ul {
-            margin: 0 0 14px 22px; padding: 0;
+            margin: 0 0 14px; margin-inline-start: 22px; padding: 0;
         }
         .trivia-modal .trivia-body li { margin-bottom: 6px; }
         .trivia-modal .trivia-body strong { color: #4a3416; }
         .trivia-modal .trivia-body em { color: #6a4c1c; }
+        /* Japanese, Korean, Chinese, Thai, Devanagari, Arabic and Hebrew have no italic
+           face: the browser just slants the glyphs, which reads as a rendering fault
+           and is harder to read. The summary, quotes and index intro stay upright there. */
+        .trivia-modal:is(:lang(ja), :lang(ko), :lang(zh), :lang(yue), :lang(th), :lang(hi), :lang(ar), :lang(he)) :is(.trivia-summary, .trivia-body blockquote, .trivia-index-intro) { font-style: normal; }
         /* Example tables in trivia bodies (table.trivia-ex, wrapped in
            .trivia-ex-wrap so a wide table scrolls instead of the page).
            td.g holds the sample in its own script, set large; its font
@@ -2832,18 +2840,18 @@
         .trivia-modal .trivia-body blockquote {
             margin: 14px 0;
             padding: 10px 14px;
-            border-left: 3px solid #b8860b;
+            border-inline-start: 3px solid #b8860b;
             background: rgba(255,237,190,0.55);
             font-style: italic;
             color: #5a3f15;
-            border-radius: 0 6px 6px 0;
+            border-radius: 0; border-start-end-radius: 6px; border-end-end-radius: 6px;
         }
         .trivia-modal .trivia-sources {
             margin-top: 22px;
             padding: 12px 14px;
             background: rgba(255,240,200,0.35);
-            border-left: 2px solid rgba(180,130,30,0.4);
-            border-radius: 0 6px 6px 0;
+            border-inline-start: 2px solid rgba(180,130,30,0.4);
+            border-radius: 0; border-start-end-radius: 6px; border-end-end-radius: 6px;
             font-size: 11.5px;
             line-height: 1.55;
             color: #4a3416;
@@ -2856,7 +2864,7 @@
             margin-bottom: 6px;
         }
         .trivia-modal .trivia-sources ul {
-            margin: 0; padding-left: 18px; list-style: square;
+            margin: 0; padding-inline-start: 18px; list-style: square;
         }
         .trivia-modal .trivia-sources li { margin-bottom: 3px; }
         .trivia-modal .trivia-sources a {
@@ -3069,7 +3077,7 @@
                 letter-spacing: 1px;
                 margin-bottom: 4px;
             }
-            .trivia-modal .trivia-sources ul { padding-left: 14px; }
+            .trivia-modal .trivia-sources ul { padding-inline-start: 14px; }
         }
         /* Mobile layout shim (see #mobile-layout-shim IIFE near the
            bottom of <body>): on mobile, the trivia button is relocated
@@ -4153,13 +4161,13 @@
            per-word loader can read it", which was the intent all along — only
            the order was wrong. */
         const WM_ASSET_VERSION = {
-            styles:   175,
+            styles:   176,
             data:      376,
             metaI18n:  21,
             filter:    65,
             names:   237,
-            meta:     497,
-            trivia:   129,
+            meta:     498,
+            trivia:   130,
             triviaI18n: 159,
             words:      1923,
             langWords:    1524,
@@ -5222,7 +5230,7 @@
             // Audit Task 106: localize remaining ARIA labels for top-bar
             // controls. Updates on every UI lang change so screen readers
             // see the user's chosen language immediately.
-            { const d = /^(ar|he)/.test(String(uiLang || '')) ? 'rtl' : 'ltr'; ['lang-info', 'compare-panel', 'word-modal', 'char-modal'].forEach(i => { const e = document.getElementById(i); if (e) e.dir = d; }); }
+            { const d = /^(ar|he)/.test(String(uiLang || '')) ? 'rtl' : 'ltr'; ['lang-info', 'compare-panel', 'word-modal', 'char-modal', 'lang-search-results'].forEach(i => { const e = document.getElementById(i); if (e) e.dir = d; }); }
             const ariaTargets = [
                 ['word-select',     'ariaSelectWord',  'aria-label'],
                 ['header-ui-lang',  'ariaUiLanguage',  'aria-label'],
@@ -10868,23 +10876,23 @@
                         ? i18n('modernLangTooltip')
                         : i18n('historicalLangTooltip');
                     results.innerHTML = top.map((m, idx) => {
-                        const native = m.native && m.native !== m.display ? ` <span style="color:#5f6368;font-size:11px">${escapeHtml(m.native)}</span>` : '';
-                        const en = m.en !== m.display ? ` <span style="color:#5f6368;font-size:11px">(${escapeHtml(m.en)})</span>` : '';
+                        const native = m.native && m.native !== m.display ? ` <span dir="auto" style="color:#5f6368;font-size:11px">${escapeHtml(m.native)}</span>` : '';
+                        const en = m.en !== m.display ? ` <span dir="auto" style="color:#5f6368;font-size:11px">(${escapeHtml(m.en)})</span>` : '';
                         // Audit Task 115: append disambiguator hint after the row
                         // when present so duplicate-name groups (mn_cn/xng,
                         // omx/mnw) are visually distinguishable in search.
                         const dis = m.disambig
                             ? ` <span style="color:#a04020;font-size:10px;font-style:italic"> — ${escapeHtml(m.disambig)}</span>`
                             : '';
-                        const baseStyle = 'padding:6px 9px;border-bottom:1px solid #f0f0f0';
+                        const baseStyle = 'padding:6px 9px;border-bottom:1px solid #f0f0f0;display:flow-root';
                         // Audit Task 136: combobox/listbox semantics — each
                         // visible result is a role="option" with a stable id.
                         const optId = `lang-search-opt-${idx}`;
                         if (m.disabled) {
                             const tooltip = i18n('eraFilterOffHint').replace('{era}', eraLbl);
-                            return `<div id="${optId}" class="lang-search-item disabled" role="option" aria-disabled="true" aria-selected="false" data-code="${escapeHtml(m.code)}" data-disabled="1" title="${escapeHtml(tooltip)}" style="${baseStyle};opacity:0.4;cursor:not-allowed">${escapeHtml(m.display)}${native}${en}${dis} <span style="float:right;color:#6b6b6b;font-size:10px">${escapeHtml(m.code)} · ${escapeHtml(eraLbl)}</span></div>`;
+                            return `<div id="${optId}" class="lang-search-item disabled" role="option" aria-disabled="true" aria-selected="false" data-code="${escapeHtml(m.code)}" data-disabled="1" title="${escapeHtml(tooltip)}" style="${baseStyle};opacity:0.4;cursor:not-allowed">${escapeHtml(m.display)}${native}${en}${dis} <span style="float:inline-end;color:#6b6b6b;font-size:10px">${escapeHtml(m.code)} · ${escapeHtml(eraLbl)}</span></div>`;
                         }
-                        return `<div id="${optId}" class="lang-search-item" role="option" aria-selected="false" data-code="${escapeHtml(m.code)}" style="${baseStyle};cursor:pointer">${escapeHtml(m.display)}${native}${en}${dis} <span style="float:right;color:#6b6b6b;font-size:10px">${escapeHtml(m.code)}</span></div>`;
+                        return `<div id="${optId}" class="lang-search-item" role="option" aria-selected="false" data-code="${escapeHtml(m.code)}" style="${baseStyle};cursor:pointer">${escapeHtml(m.display)}${native}${en}${dis} <span style="float:inline-end;color:#6b6b6b;font-size:10px">${escapeHtml(m.code)}</span></div>`;
                     }).join('');
                     // Modal only opens on explicit option click (see the
                     // 'click' handler on .lang-search-item below) —

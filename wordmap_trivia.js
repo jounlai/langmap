@@ -59,13 +59,13 @@ const TRIVIA_ARTICLES = [
   <button type="button" class="trivia-action" data-action="setword" data-word="mother" data-code="myp">👩 See Pirahã "Mother"</button>
 </div>
 
-<p>Stranger still, Pirahã is one of a small handful of languages that can be transmitted across <em>five parallel channels</em>: it can be <strong>spoken, whistled, hummed, sung, or shouted</strong>. Everett counts only three vowels and eight consonants for men, and seven consonants for women, one of the smallest sound inventories ever recorded. Its melody (tone, stress and rhythm) carries so much information that speech can be hummed or whistled with no consonants at all.</p>
+<p>Pirahã can also be carried over <em>five parallel channels</em>: it can be <strong>spoken, whistled, hummed, sung, or shouted</strong>. It is one of a small handful of languages that do this. Everett counts only three vowels and eight consonants for men, and seven consonants for women, one of the smallest sound inventories ever recorded. Its melody (tone, stress and rhythm) carries so much information that speech can be hummed or whistled with no consonants at all.</p>
 
 <blockquote>"The Pirahã people communicate almost as much by singing, whistling, and humming as they do using consonants and vowels." — Daniel Everett, <em>Current Anthropology</em> 46(4), 2005, p. 622</blockquote>
 
 <p>Everett's claims are <strong>hotly contested</strong>. In 2009 Andrew Nevins, David Pesetsky and Cilene Rodrigues re-examined Everett's own earlier data and argued that it shows embedded clauses after all, and that the other gaps have ordinary explanations. Everett fired back. In 2016 a team including Everett went through a corpus of recorded Pirahã speech and found no clear case of one sentence inside another. They still stopped short of saying recursion was impossible. The debate is still open.</p>
 
-<p>The cultural norm restricting speech to directly experienced events, and communication by whistling, humming, singing, and shouting, are less contested but still studied. Whatever the outcome of the recursion debate, Pirahã has kept an older question in view: how do language, culture, and thought shape one another?</p>
+<p>Two other findings are less contested and are still being studied: the cultural norm that limits speech to directly experienced events, and the use of whistling, humming, singing and shouting to carry speech.</p>
       `,
       ja: `
 <p>ブラジル・アマゾンの奥地で、数百人ほどが<strong>ピダハン語（Pirahã）</strong>を話す。親縁関係が証明されていない孤立言語で、数詞や再帰構造をめぐる記述は現在も議論されている。</p>
@@ -78,9 +78,9 @@ const TRIVIA_ARTICLES = [
 <p>論争に火をつけたのは、伝道師から言語学者に転じ、長年ピダハン社会に住み込んだ<strong>ダニエル・エヴェレット</strong>である。彼の報告によれば、ピダハン語には、20世紀の言語学が「人類言語の普遍要素」と考えてきたものがいくつも欠けているという。</p>
 
 <ul>
-  <li><strong>正確な数詞がない。</strong> 使われるのは <em>hói</em>（少し）、<em>hoí</em>（多め）、<em>baágiso</em>（たくさん）の三語だけで、これは数ではなく<strong>量の対比</strong>にすぎない。ある実験では、研究者が糸巻きを一つずつ足していきながら「いくつ？」と尋ねた。糸巻き1個には <em>hói</em> が使われた。ところが10個から始めて一つずつ取り除いていくと、同じ語が6個にまで使われた。つまりこれらは「より少ない」のような相対的な語で、数ではない。それでもピダハン語話者は、目の前に並んだ品物を10個までほぼ誤りなく一対一で並べ直せる。つまずくのは、衝立で隠されたり、向きを90度変えられたり、缶に一つずつ落とし込まれたりして、量を別の場所や別の時点まで覚えておかなければならなくなったときだ。</li>
+  <li><strong>正確な数詞がない。</strong> 使われるのは <em>hói</em>（少し）、<em>hoí</em>（多め）、<em>baágiso</em>（たくさん）の三語だけで、これは数ではなく<strong>量の対比</strong>にすぎない。ある実験では、研究者が糸巻きを一つずつ足していきながら「いくつ？」と尋ねた。糸巻き1個には <em>hói</em> が使われた。ところが10個から始めて一つずつ取り除いていくと、同じ語が6個にまで使われた。つまりこれらは「より少ない」のような相対的な語で、数ではない。それでもピダハン語話者は、目の前に並んだ品物を10個までほぼ誤りなく一対一で並べ直せる。つまずくのは、量を別の場所や別の時点まで覚えておく必要があるときだ。衝立で隠す、向きを90度変える、缶に一つずつ落とし込む、といった場合である。</li>
   <li><strong>基本色名がない。</strong> 色は「血のような」「熟れていない」「汚れた」などと比喩的に説明されるだけで、「赤」「緑」のような固定ラベルは存在しない。</li>
-  <li><strong>再帰がない。</strong> 文を文の中に埋め込む構造を持たない。これは、人間の言語だけに固有の要素は再帰ただ一つかもしれない、という2002年のマーク・ハウザー、<strong>ノーム・チョムスキー</strong>、テカムセ・フィッチの提案への挑戦だった。提案を擁護する側は、この提案はすべての人間の脳に<em>できる</em>ことを論じているのであって、すべての言語が実際に使っていることを論じているのではないから、たとえ再帰のないピダハン語があっても自動的に反証にはならない、と応じた。</li>
+  <li><strong>再帰がない。</strong> 文を文の中に埋め込む構造を持たない。これは、人間の言語だけに固有の要素は再帰ただ一つかもしれない、という2002年のマーク・ハウザー、<strong>ノーム・チョムスキー</strong>、テカムセ・フィッチの提案への挑戦だった。提案を擁護する側はこう応じた。この提案が論じているのは、すべての人間の脳に<em>できる</em>ことであり、すべての言語が実際に使っていることではない。だから再帰のないピダハン語があっても、それだけで反証にはならない。</li>
   <li><strong>創世神話も、虚構も、誰も会ったことのない祖先の物語もない。</strong> エヴェレットによれば、ピダハンの人々が語る過去の物語がさかのぼるのは、せいぜい1〜2世代までだという。エヴェレットが「経験の直接性」原理と呼ぶ強い文化規範があり、話し手か、あるいは生きている誰かが実際に見た出来事しか語ってはならない、とされる。</li>
 </ul>
 
@@ -89,13 +89,13 @@ const TRIVIA_ARTICLES = [
   <button type="button" class="trivia-action" data-action="setword" data-word="mother" data-code="myp">👩 ピダハン語の「母」</button>
 </div>
 
-<p>さらに不思議なことに、ピダハン語は世界的にも珍しい<em>五つの並列チャネル</em>で伝達できる。<strong>普通に話す・口笛で吹く・ハミングする・歌う・叫ぶ</strong>──そのいずれでも伝えられる。エヴェレットの数えでは、母音はわずか3つ、子音は男性で8つ、女性では7つ。記録された中でも最小級の音素目録だ。声調・強勢・リズムといったメロディが担う情報量がきわめて大きいため、子音をまったく使わずに、ハミングや口笛で話すことができる。</p>
+<p>ピダハン語は、<strong>普通に話す・口笛で吹く・ハミングする・歌う・叫ぶ</strong>という<em>五つの並列チャネル</em>のどれでも伝えられる。こうした言語は世界でもごく少ない。エヴェレットの数えでは、母音はわずか3つ、子音は男性で8つ、女性では7つ。記録された中でも最小級の音素目録だ。声調・強勢・リズムといったメロディが担う情報量がきわめて大きいため、子音をまったく使わずに、ハミングや口笛で話すことができる。</p>
 
 <blockquote>「ピダハンの人々は、子音と母音を使って話すのとほぼ同じくらい、歌い、口笛を吹き、ハミングすることで意思を伝える」── ダニエル・エヴェレット『Current Anthropology』46(4)、2005年、622ページ</blockquote>
 
 <p>エヴェレットの主張は<strong>学界で激しく争われている</strong>。2009年、アンドリュー・ネヴィンス、デイヴィッド・ペセツキー、シレーネ・ロドリゲスは、エヴェレット自身の以前のデータを再検討し、そこには埋め込み節がちゃんと現れている、ほかの欠落にもありふれた説明がつく、と論じた。エヴェレットは反撃した。2016年には、エヴェレットを含むチームが録音されたピダハン語の発話コーパスを調べ、文の中に文が入った明確な例を一つも見つけられなかった。それでも彼らは、再帰が不可能だとまでは言わなかった。論争はまだ決着していない。</p>
 
-<p>「経験していないことは語らない」という文化規範や、口笛・ハミング・歌・叫びによる多チャネル伝達は、それほど争われてはいないが、研究は今も続く。再帰論争がどう決着するにせよ、ピダハン語は「言語と文化と思考は互いをどう形作るのか」という古い問いを、ずっと私たちの前に置き続けてきた。</p>
+<p>「経験していないことは語らない」という文化規範と、口笛・ハミング・歌・叫びで言葉を伝えることについては、異論はそれほど多くない。どちらも今も研究が続いている。</p>
       `,
     },
     sources: [
@@ -130,7 +130,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="28.10" data-lng="-17.20" data-zoom="7">🗺️ Fly to La Gomera</button>
   </div>
   
-  <p>Silbo is not a code or a set of signals. It is a fully <strong>articulated register of Spanish</strong>: every Spanish word can in principle be whistled, and a fluent silbador can carry on an open-ended conversation about the weather, livestock prices or last night's football match. The trick is that the whistle reduces the full vowel and consonant inventory of Spanish to a much smaller set of <em>pitched gestures</em>. In Ramón Trujillo's classic 1978 analysis, which UNESCO's description follows, there are:</p>
+  <p>Silbo is not a code or a set of signals. It is a fully <strong>articulated register of Spanish</strong>: every Spanish word can in principle be whistled, and a fluent silbador can carry on an open-ended conversation about the weather, livestock prices or last night's football match. The trick is that the whistle reduces the full vowel and consonant inventory of Spanish to a much smaller set of <em>pitched gestures</em>. In the 1978 analysis by linguist <strong>Ramón Trujillo</strong> of the Universidad de La Laguna, which UNESCO's description follows, there are:</p>
   
   <ul>
     <li><strong>Two "vowels"</strong> distinguished by pitch — a higher tone covering Spanish <em>/i, e/</em> and a lower tone covering <em>/a, o, u/</em>.</li>
@@ -138,8 +138,9 @@ const TRIVIA_ARTICLES = [
     <li>Rhythm, stress and intonation survive better than individual sounds, and listeners fill in the rest from context, much as we follow a bad phone line.</li>
     <li>Later studies hear more: four vowel whistles, and in today's school-taught Silbo perhaps all five Spanish vowels, which may mean the whistle itself has changed now that it is used at closer range.</li>
   </ul>
+<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Trujillo's six whistled sounds (1978)</caption><tr><th>Whistle</th><th>Kind</th><th>Spanish sounds it stands for</th></tr><tr><td><strong>i</strong></td><td>vowel, high pitch</td><td><em>i, e</em></td></tr><tr><td><strong>a</strong></td><td>vowel, low pitch</td><td><em>a, o, u</em></td></tr><tr><td><strong>y</strong></td><td>consonant, high, continuous</td><td><em>l, ll, n, ñ, r, rr, d, y</em></td></tr><tr><td><strong>ch</strong></td><td>consonant, high, interrupted</td><td><em>ch, t, s</em></td></tr><tr><td><strong>g</strong></td><td>consonant, low, continuous</td><td><em>g, b, m, y, h</em></td></tr><tr><td><strong>k</strong></td><td>consonant, low, interrupted</td><td><em>k, p</em></td></tr></table></div>
   
-  <p>The whistle is older than Spanish on the islands. The original inhabitants of the Canaries, the <strong>Guanches</strong>, already whistled their own (probably Berber-related) language, on El Hierro, Tenerife and Gran Canaria as well as La Gomera. After the Castilian conquest of the 15th century, settlers adapted the whistle to Spanish during the 16th. Linguist <strong>Ramón Trujillo</strong> of the Universidad de La Laguna gave the whistle its standard linguistic description in his 1978 monograph <em>El silbo gomero: análisis lingüístico</em>, which remains the canonical reference.</p>
+  <p>The whistle is older than Spanish on the islands. The original inhabitants of the Canaries, the <strong>Guanches</strong>, already whistled their own (probably Berber-related) language, on El Hierro, Tenerife and Gran Canaria as well as La Gomera. After the Castilian conquest of the 15th century, settlers adapted the whistle to Spanish during the 16th. Trujillo's 1978 monograph, <em>El silbo gomero: análisis lingüístico</em>, is still the standard linguistic description of the whistle.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="es,kab,shi">🗣 Compare Spanish, Berber and Kabyle</button>
@@ -149,14 +150,13 @@ const TRIVIA_ARTICLES = [
   
   <blockquote>"…the only whistled language in the world that is fully developed and practised by a large community (more than 22,000 inhabitants)." — UNESCO, Representative List of the Intangible Cultural Heritage of Humanity, 2009</blockquote>
   
-  <p>Neuroscientists have taken notice. A 2005 fMRI study by <strong>Manuel Carreiras</strong> and colleagues at the University of La Laguna showed that experienced silbadores process Silbo in <em>the same left-hemisphere language areas</em> that handle spoken Spanish, while Spanish speakers who had never learned Silbo processed the same whistles merely as whistling. To a trained brain, Silbo is language, not music or birdsong, which makes it a natural experiment in how flexible the human language faculty is.</p>
+  <p>A 2005 fMRI study by <strong>Manuel Carreiras</strong> and colleagues at the University of La Laguna found that experienced silbadores process Silbo in <em>the same left-hemisphere language areas</em> that handle spoken Spanish, while Spanish speakers who had never learned Silbo processed the same whistles merely as whistling. To a trained brain, Silbo is language, not music or birdsong, which makes it a natural experiment in how flexible the human language faculty is.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="28.10" data-lng="-17.20" data-zoom="9" data-tiles="terrain">🌋 Zoom into the barrancos</button>
   </div>
   
-  <p>Silbo is not the only surviving whistled register. The "bird language" of Kuşköy in Turkey, Hmong courtship whistles, whistled Mazatec in Oaxaca, Akha in Yunnan and <em>sfyria</em> in the Greek village of Antia all live alongside their spoken parents. But Silbo is the most institutionalised and the best documented, and the only one on UNESCO's Representative List; Kuşköy's whistle went on the Urgent Safeguarding List in 2017. The next time you stand on a ridge in La Gomera and hear what sounds like a very chatty bird, listen again: it might be someone telling their cousin what to pick up from the shop.</p>
-<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Trujillo's six whistled sounds (1978)</caption><tr><th>Whistle</th><th>Kind</th><th>Spanish sounds it stands for</th></tr><tr><td><strong>i</strong></td><td>vowel, high pitch</td><td><em>i, e</em></td></tr><tr><td><strong>a</strong></td><td>vowel, low pitch</td><td><em>a, o, u</em></td></tr><tr><td><strong>y</strong></td><td>consonant, high, continuous</td><td><em>l, ll, n, ñ, r, rr, d, y</em></td></tr><tr><td><strong>ch</strong></td><td>consonant, high, interrupted</td><td><em>ch, t, s</em></td></tr><tr><td><strong>g</strong></td><td>consonant, low, continuous</td><td><em>g, b, m, y, h</em></td></tr><tr><td><strong>k</strong></td><td>consonant, low, interrupted</td><td><em>k, p</em></td></tr></table></div>
+  <p>Silbo is not the only surviving whistled register. The "bird language" of Kuşköy in Turkey, Hmong courtship whistles, whistled Mazatec in Oaxaca, Akha in Yunnan and <em>sfyria</em> in the Greek village of Antia all live alongside their spoken parents. Of these, Silbo is the most institutionalised and the best documented, and it is the only one on UNESCO's Representative List. Kuşköy's whistle went on the Urgent Safeguarding List in 2017. The next time you stand on a ridge in La Gomera and hear what sounds like a very chatty bird, listen again: it might be someone telling their cousin what to pick up from the shop.</p>
         `,
         ja: `
 <p>カナリア諸島の<strong>ラ・ゴメラ島</strong>は、ほぼ垂直に切り立った深い渓谷（バランコ）に幾筋にも刻まれている。目の前に見える隣人の家まで歩けば1時間かかることもある。携帯電話が普及する以前、島の人々はスペイン語の口笛レジスターである<em>シルボ・ゴメロ</em>を使って渓谷越しに会話していた。上手な口笛なら、メッセージは5キロほど先まで届く。</p>
@@ -165,33 +165,33 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="28.10" data-lng="-17.20" data-zoom="7">🗺️ ラ・ゴメラ島へ飛ぶ</button>
   </div>
   
-  <p>シルボはモールス信号のような暗号ではない。スペイン語そのものをまるごと口笛に置き換えた<strong>「音声レジスター」</strong>であり、熟達した話者（シルバドール）は天気・家畜の値段・昨夜のサッカーまで自由に会話できる。仕組みは、スペイン語の母音と子音を、はるかに少数の<em>ピッチ・ジェスチャー</em>に圧縮することにある。ユネスコの説明も依拠しているラモン・トルヒージョの古典的な分析（1978年）によれば、内訳は次のとおりだ。</p>
+  <p>シルボはモールス信号のような暗号ではない。スペイン語そのものをまるごと口笛に置き換えた<strong>「音声レジスター」</strong>であり、熟達した話者（シルバドール）は天気・家畜の値段・昨夜のサッカーまで自由に会話できる。仕組みは、スペイン語の母音と子音を、はるかに少数の<em>ピッチ・ジェスチャー</em>に圧縮することにある。ラ・ラグナ大学の言語学者<strong>ラモン・トルヒージョ</strong>による1978年の分析（ユネスコの説明もこれに拠っている）によれば、内訳は次のとおりだ。</p>
   
   <ul>
     <li><strong>母音は2つ。</strong> 高音が <em>/i, e/</em>、低音が <em>/a, o, u/</em> に対応する。</li>
     <li><strong>子音は4つ。</strong> 口笛が途切れるか連続するか、母音への移行で音程が上がるか下がるかで区別される。</li>
-    <li>個々の音より、リズム・強勢・抑揚のほうがよく伝わる。残りは聞き手が文脈で補う──雑音だらけの電話でも話が通じるのと同じことだ。</li>
-    <li>その後の研究では、もっと多くの区別が聞き取られている。母音の口笛は4種類、さらに学校で教えられる今日のシルボでは、スペイン語の5母音すべてが区別されているかもしれない。近い距離で使われるようになったことで、口笛そのものが変わってきたのかもしれない。</li>
+    <li>個々の音より、リズム・強勢・抑揚のほうがよく伝わる。残りは聞き手が文脈で補う。雑音だらけの電話でも話が通じるのと同じだ。</li>
+    <li>その後の研究では、もっと多くの区別が聞き取られている。母音の口笛は4種類、さらに学校で教えられる今日のシルボでは、スペイン語の5母音すべてが区別されている可能性もある。そうだとすれば、近い距離で使われるようになって、口笛そのものが変わってきたのだろう。</li>
   </ul>
+<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>トルヒージョ（1978年）の6つの口笛音</caption><tr><th>口笛</th><th>種類</th><th>対応するスペイン語の音</th></tr><tr><td><strong>i</strong></td><td>母音・高音</td><td><em>i, e</em></td></tr><tr><td><strong>a</strong></td><td>母音・低音</td><td><em>a, o, u</em></td></tr><tr><td><strong>y</strong></td><td>子音・高音・連続</td><td><em>l, ll, n, ñ, r, rr, d, y</em></td></tr><tr><td><strong>ch</strong></td><td>子音・高音・途切れる</td><td><em>ch, t, s</em></td></tr><tr><td><strong>g</strong></td><td>子音・低音・連続</td><td><em>g, b, m, y, h</em></td></tr><tr><td><strong>k</strong></td><td>子音・低音・途切れる</td><td><em>k, p</em></td></tr></table></div>
   
-  <p>島の口笛はスペイン語より古い。カナリア諸島の先住民<strong>グアンチェ族</strong>は、ラ・ゴメラだけでなくエル・イエロ、テネリフェ、グラン・カナリアでも、自分たちの（おそらくベルベル系の）言語をすでに口笛で話していた。15世紀のカスティーリャによる征服の後、16世紀に入植者たちがこの口笛をスペイン語に合わせて作り変えた。言語学者<strong>ラモン・トルヒージョ</strong>の1978年の研究書がいまも基本文献となっている。</p>
+  <p>島の口笛はスペイン語より古い。カナリア諸島の先住民<strong>グアンチェ族</strong>は、ラ・ゴメラだけでなくエル・イエロ、テネリフェ、グラン・カナリアでも、自分たちの（おそらくベルベル系の）言語をすでに口笛で話していた。15世紀のカスティーリャによる征服の後、16世紀に入植者たちがこの口笛をスペイン語に合わせて作り変えた。トルヒージョの1978年の研究書（<em>El silbo gomero: análisis lingüístico</em>）は、いまも基本文献である。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="es,kab,shi">🗣 スペイン語・ベルベル語・カビル語を比べる</button>
   </div>
   
-  <p>1980年代、シルボはほぼ絶滅寸前まで衰えた。島からの人口流出と舗装道路、そして電話の普及が、口笛を必要としていた牧畜経済を崩したのだ。年配のシルバドールたちが自発的に教えはじめ、保護者会が授業を島じゅうの学校へ広げ、1997年にはカナリア諸島議会がカリキュラムへの導入を求めた。そして1999年7月、<strong>シルボ・ゴメロは島の初等・中等学校の必修科目になった</strong>。授業は週30分から始まり、その後拡充されている。</p>
+  <p>1980年代、シルボは絶滅寸前まで衰えた。島からの人口流出と舗装道路、そして電話の普及が、口笛を必要としていた牧畜経済を崩したのだ。年配のシルバドールたちが自発的に教えはじめ、保護者会が授業を島じゅうの学校へ広げ、1997年にはカナリア諸島議会がカリキュラムへの導入を求めた。そして1999年7月、<strong>シルボ・ゴメロは島の初等・中等学校の必修科目になった</strong>。授業は週30分から始まり、その後拡充されている。</p>
   
   <blockquote>「……大規模な共同体（2万2000人以上の住民）によって完全に発達し、実践されている、世界で唯一の口笛言語である」── ユネスコ「人類の無形文化遺産の代表的な一覧表」（2009年）</blockquote>
   
-  <p>脳科学者も注目した。ラ・ラグナ大学の<strong>マヌエル・カレイラス</strong>らによる2005年のfMRI研究では、熟達したシルバドールは、話されたスペイン語を処理するのと同じ<em>左半球の言語野</em>でシルボを処理していた。一方、シルボを習ったことのないスペイン語話者は、同じ口笛をただの口笛として処理していた。訓練を積んだ脳にとって、シルボは<strong>音楽でも鳥のさえずりでもなく、言語</strong>だ。人間の言語能力がどこまで柔軟かを確かめる、天然の実験場でもある。</p>
+  <p>ラ・ラグナ大学の<strong>マヌエル・カレイラス</strong>らによる2005年のfMRI研究では、熟達したシルバドールは、話されたスペイン語を処理するのと同じ<em>左半球の言語野</em>でシルボを処理していた。一方、シルボを習ったことのないスペイン語話者は、同じ口笛をただの口笛として処理していた。訓練を積んだ脳にとって、シルボは<strong>音楽でも鳥のさえずりでもなく、言語</strong>だ。人間の言語能力がどこまで柔軟かを確かめる、天然の実験場でもある。</p>
 
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="28.10" data-lng="-17.20" data-zoom="9" data-tiles="terrain">🌋 バランコ（峡谷地形）にズーム</button>
   </div>
 
-  <p>今も残る口笛のレジスターはシルボだけではない。トルコのクシュキョイの「鳥の言葉」、モン族の求愛の口笛、メキシコ・オアハカのマサテコ語の口笛、雲南のアカ語、ギリシャのアンティア村の<em>sfyria</em>（スフィリア）──どれも元の話し言葉と並んで生きている。だが制度化と記録の充実ぶりではシルボが群を抜き、ユネスコの「代表一覧表」に載っているのもシルボだけだ（クシュキョイの口笛は2017年に「緊急に保護する必要がある無形文化遺産の一覧表」に登録された）。ラ・ゴメラの尾根道で、よくしゃべる鳥のような音が聞こえたら、もう一度耳を澄ましてほしい。それは誰かが従姉妹に「帰りにパンを買ってきて」と頼んでいる声かもしれない。</p>
-<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>トルヒージョ（1978年）の6つの口笛音</caption><tr><th>口笛</th><th>種類</th><th>対応するスペイン語の音</th></tr><tr><td><strong>i</strong></td><td>母音・高音</td><td><em>i, e</em></td></tr><tr><td><strong>a</strong></td><td>母音・低音</td><td><em>a, o, u</em></td></tr><tr><td><strong>y</strong></td><td>子音・高音・連続</td><td><em>l, ll, n, ñ, r, rr, d, y</em></td></tr><tr><td><strong>ch</strong></td><td>子音・高音・途切れる</td><td><em>ch, t, s</em></td></tr><tr><td><strong>g</strong></td><td>子音・低音・連続</td><td><em>g, b, m, y, h</em></td></tr><tr><td><strong>k</strong></td><td>子音・低音・途切れる</td><td><em>k, p</em></td></tr></table></div>
+  <p>今も残る口笛のレジスターはシルボだけではない。トルコのクシュキョイの「鳥の言葉」、モン族の求愛の口笛、メキシコ・オアハカのマサテコ語の口笛、雲南のアカ語、ギリシャのアンティア村の<em>sfyria</em>（スフィリア）。どれも元の話し言葉と並んで生きている。なかでも制度化と記録の充実ぶりではシルボが群を抜く。ユネスコの「代表一覧表」に載っているのもシルボだけだ。クシュキョイの口笛は、2017年に「緊急に保護する必要がある無形文化遺産の一覧表」に登録された。ラ・ゴメラの尾根道で、よくしゃべる鳥のような音が聞こえたら、もう一度耳を澄ましてほしい。それは誰かが従姉妹に「帰りにパンを買ってきて」と頼んでいる声かもしれない。</p>
         `,
       },
       sources: [
@@ -220,7 +220,7 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>English gets by on 24 distinct consonants. <strong>Taa</strong>, also written <em>!Xóõ</em>, has so many that linguists cannot agree on how to count them. Anthony Traill's monumental 1985 study of the East ǃXoon dialect yields at least <strong>58 phonemic consonants</strong> on the most conservative reckoning, and the later DoBeS description of West ǃXoon at least <strong>87</strong>, but those minima come from treating the most complex clicks as consonant clusters. Count each complex click as a single segment instead and the inventory climbs to around <strong>130</strong> consonants on Traill's material and <strong>122</strong> on DoBeS's. The World Atlas of Language Structures, working from Traill's data, also gives <strong>122</strong>, the highest consonant count in its sample. On the conservative count Taa is merely very large, so whether it holds the world record depends on how you count.</p>
+  <p>English gets by on 24 distinct consonants. <strong>Taa</strong>, also written <em>!Xóõ</em>, has so many that linguists cannot agree on how to count them. Anthony Traill's 1985 study of the East ǃXoon dialect yields at least <strong>58 phonemic consonants</strong> on the most conservative reckoning, and the later DoBeS description of West ǃXoon at least <strong>87</strong>. Those minima come from treating the most complex clicks as consonant clusters. Count each complex click as a single segment instead and the inventory climbs to around <strong>130</strong> consonants on Traill's material and <strong>122</strong> on DoBeS's. The World Atlas of Language Structures, working from Traill's data, also gives <strong>122</strong>, the highest consonant count in its sample. On the conservative count Taa is merely very large, so whether it holds the world record depends on how you count.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="nmn" data-zoom="5">🌍 Show Taa on the map</button>
@@ -229,34 +229,34 @@ const TRIVIA_ARTICLES = [
   
   <p>Taa is a <strong>Tuu language</strong> (formerly grouped with the now-discredited "Southern Khoisan" family) spoken in scattered villages of the southwestern Kalahari, mostly in Botswana with a smaller community in Namibia. In 2011 there were around <strong>2,500 speakers</strong>, a few hundred of them on the Namibian side. In Botswana, Taa children are schooled in Setswana and English, two languages that are not their own.</p>
   
-  <p>The phonological extravagance has three layers:</p>
+  <p>The inventory is built in three layers:</p>
   
   <ul>
     <li><strong>Five primary click types.</strong> Dental <em>|</em>, lateral <em>||</em>, alveolar <em>!</em>, palatal <em>ǂ</em> and bilabial <em>ʘ</em>. Bilabial clicks — made with a kiss-like pop — survive in only a handful of languages worldwide; Taa is one of them.</li>
     <li><strong>Around 19 click accompaniments.</strong> Traill sorts the clicks into nineteen series by what comes with them: voicing, aspiration, glottal closure, nasalisation, and uvular or ejective releases. Not every combination occurs, but even the leanest count gives at least <strong>83 click sounds</strong>. Hawaiian makes do with eight consonants in total.</li>
     <li><strong>A separate non-click consonant series</strong> almost as large as a normal language's whole inventory, with rare contrasts like uvular ejective affricates <em>q'χ</em>.</li>
   </ul>
+<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Five clicks, five Taa words</caption><tr><th>Click</th><th>Word</th><th>Meaning</th></tr><tr><td>dental <strong>ǀ</strong></td><td class="g" lang="nmn">ǀnàn</td><td>head</td></tr><tr><td>lateral <strong>ǁ</strong></td><td class="g" lang="nmn">ǁâe</td><td>three</td></tr><tr><td>alveolar <strong>ǃ</strong></td><td class="g" lang="nmn">ǃqhàa</td><td>water</td></tr><tr><td>palatal <strong>ǂ</strong></td><td class="g" lang="nmn">ǂnûm</td><td>two</td></tr><tr><td>bilabial <strong>ʘ</strong></td><td class="g" lang="nmn">ʘân</td><td>sleep</td></tr></table></div>
+<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>One click ǀ, five accompaniments</caption><tr><th>Accompaniment</th><th>Word</th><th>Meaning</th></tr><tr><td>voiced</td><td class="g" lang="nmn">ǀgūhʼu</td><td>bird</td></tr><tr><td>nasalised</td><td class="g" lang="nmn">ǀnūle</td><td>stone</td></tr><tr><td>glottal closure</td><td class="g" lang="nmn">ǀʼàã</td><td>fire</td></tr><tr><td>uvular ejective release</td><td class="g" lang="nmn">ǀqʼàn</td><td>heart</td></tr><tr><td>velar ejective affricate release</td><td class="g" lang="nmn">ǀkxʼàa</td><td>hand</td></tr></table></div>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="nmn,naq,xh,zu">🗣 Compare click languages (Taa, Khoekhoe, Xhosa, Zulu)</button>
   </div>
   
-  <p>The South African linguist <strong>Anthony Traill</strong> spent more than thirty years documenting Taa, beginning with PhD fieldwork in the 1970s and culminating in his 1994 dictionary, <em>A !Xóõ Dictionary</em>. Traill measured these sounds with instruments: palatography to see where the tongue touches the roof of the mouth, airflow and pressure readings, and X-ray film. Every click needs two closures at once. One is at the front, made with the tip or blade of the tongue. The other is at the back, at the velum or uvula, and the air trapped between them is what makes the pop. He also demonstrated that a single Taa click can recruit <em>all three of the airstream mechanisms available to human speech</em>: the ingressive lingual airstream of the click itself, an egressive pulmonic airstream for the voicing that leads into it, and a glottalic one for the ejective release that follows — while a further series lowers the velum to add nasalisation.</p>
+  <p>The South African linguist <strong>Anthony Traill</strong> spent more than thirty years documenting Taa, beginning with PhD fieldwork in the 1970s and culminating in his 1994 dictionary, <em>A !Xóõ Dictionary</em>. Traill measured these sounds with instruments: palatography to see where the tongue touches the roof of the mouth, airflow and pressure readings, and X-ray film. Every click needs two closures at once. One is at the front, made with the tip or blade of the tongue. The other is at the back, at the velum or uvula, and the air trapped between them is what makes the pop. He also showed that a single Taa click can use <em>all three of the airstream mechanisms available to human speech</em>: the ingressive lingual airstream of the click itself, an egressive pulmonic airstream for the voicing that leads into it, and a glottalic one for the ejective release that follows. A further series lowers the velum to add nasalisation.</p>
   
   <p>Far from being a rare extra, clicks are ordinary Taa consonants and the <em>usual</em> way to begin a word: by one count <strong>82% of basic vocabulary items</strong> start with a click, a far higher rate than for any non-click series.</p>
   
-  <p>Linguists disagree about <em>why</em> Taa's sound system grew so large. One hypothesis comes from genetics. In 2003 <strong>Alec Knight, Peter Underhill and colleagues</strong> found that two click-using peoples, the Hadza of Tanzania and the Juǀʼhoan of the Kalahari, are among the most deeply separated populations in Africa. They suggested that clicks might therefore go back to a very early stage of human language. Specialists on the languages themselves are far more sceptical: <strong>Bonny Sands</strong> and <strong>Tom Güldemann</strong> have argued that clicks are not relics of an ancestral mother tongue, that there is no special linguistic conservatism to be found in the region, and that the spread of clicks belongs to the relatively recent human past rather than to the dawn of language. Whichever side is right, Taa is a useful check on the idea that languages always drift toward simpler sound systems: it shows how large a sound system a language can carry.</p>
+  <p>Linguists disagree about <em>why</em> Taa's sound system grew so large. One hypothesis comes from genetics. In 2003 <strong>Alec Knight, Peter Underhill and colleagues</strong> found that two click-using peoples, the Hadza of Tanzania and the Juǀʼhoan of the Kalahari, are among the most deeply separated populations in Africa. They suggested that clicks might therefore go back to a very early stage of human language. Specialists on the languages themselves are far more sceptical. <strong>Bonny Sands</strong> and <strong>Tom Güldemann</strong> have argued that clicks are not relics of an ancestral mother tongue and that the region shows no special linguistic conservatism. In their view, clicks spread in the relatively recent human past, not at the dawn of language. Whichever side is right, Taa is a useful check on the idea that languages always drift toward simpler sound systems: it shows how large a sound system a language can carry.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="-23.5" data-lng="21.5" data-zoom="6">🌵 Zoom into the Kalahari</button>
   </div>
   
   <p>The Endangered Languages Project lists Taa as <strong>threatened</strong>, and Botswana researchers call it acutely endangered. They point to the relocation of San communities, pressure from larger Bantu-speaking groups, and schooling only in Setswana and English. If transmission breaks, the language will drop out of daily use, and with it an important source of evidence for how complex a consonant inventory can become.</p>
-<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>One click ǀ, five accompaniments</caption><tr><th>Accompaniment</th><th>Word</th><th>Meaning</th></tr><tr><td>voiced</td><td class="g" lang="nmn">ǀgūhʼu</td><td>bird</td></tr><tr><td>nasalised</td><td class="g" lang="nmn">ǀnūle</td><td>stone</td></tr><tr><td>glottal closure</td><td class="g" lang="nmn">ǀʼàã</td><td>fire</td></tr><tr><td>uvular ejective release</td><td class="g" lang="nmn">ǀqʼàn</td><td>heart</td></tr><tr><td>velar ejective affricate release</td><td class="g" lang="nmn">ǀkxʼàa</td><td>hand</td></tr></table></div>
-<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Five clicks, five Taa words</caption><tr><th>Click</th><th>Word</th><th>Meaning</th></tr><tr><td>dental <strong>ǀ</strong></td><td class="g" lang="nmn">ǀnàn</td><td>head</td></tr><tr><td>lateral <strong>ǁ</strong></td><td class="g" lang="nmn">ǁâe</td><td>three</td></tr><tr><td>alveolar <strong>ǃ</strong></td><td class="g" lang="nmn">ǃqhàa</td><td>water</td></tr><tr><td>palatal <strong>ǂ</strong></td><td class="g" lang="nmn">ǂnûm</td><td>two</td></tr><tr><td>bilabial <strong>ʘ</strong></td><td class="g" lang="nmn">ʘân</td><td>sleep</td></tr></table></div>
         `,
         ja: `
-  <p>英語の子音は24個。<strong>タア語</strong>（原綴り <em>!Xóõ</em>）は子音が多すぎて、数え方からして言語学者の意見がそろわない。アンソニー・トレイルの記念碑的記述（1985年、東ǃXoon方言）では、もっとも控えめに数えて音素子音は<strong>58個</strong>以上、のちのDoBeSによる西ǃXoon方言の記述では<strong>87個</strong>以上。ただしこれは複雑な吸着音を子音連続とみなした最小値である。複雑な吸着音をそれぞれ一つの分節音として数えれば、トレイルの資料で約<strong>130個</strong>、DoBeSで<strong>122個</strong>まで膨らむ。『世界言語構造地図』（WALS）もトレイルの資料をもとに<strong>122</strong>としており、これはそのサンプルで最多の子音数だ。控えめな数え方ならタア語は「非常に多い」にとどまるので、世界記録かどうかは数え方しだいである。</p>
+  <p>英語の子音は24個。<strong>タア語</strong>（原綴り <em>!Xóõ</em>）は子音が多すぎて、数え方からして言語学者の意見がそろわない。アンソニー・トレイルの1985年の記述（東ǃXoon方言）では、もっとも控えめに数えて音素子音は<strong>58個</strong>以上、のちのDoBeSによる西ǃXoon方言の記述では<strong>87個</strong>以上。ただしこれは複雑な吸着音を子音連続とみなした最小値である。複雑な吸着音をそれぞれ一つの分節音として数えれば、トレイルの資料で約<strong>130個</strong>、DoBeSで<strong>122個</strong>まで膨らむ。『世界言語構造地図』（WALS）もトレイルの資料をもとに<strong>122</strong>としており、これはそのサンプルで最多の子音数だ。控えめな数え方ならタア語は「非常に多い」にとどまるので、世界記録かどうかは数え方しだいである。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="nmn" data-zoom="5">🌍 地図でタア語を見る</button>
@@ -270,8 +270,10 @@ const TRIVIA_ARTICLES = [
   <ul>
     <li><strong>5系統の吸着音。</strong> 歯音 <em>|</em>、側面 <em>||</em>、歯茎 <em>!</em>、硬口蓋 <em>ǂ</em>、そして両唇 <em>ʘ</em>。キスのようにチュッと鳴る両唇吸着音は、世界でも数言語にしか残っておらず、タア語はその一つである。</li>
     <li><strong>約19の付随特徴。</strong> トレイルは吸着音を、有声、有気、声門閉鎖、鼻音化、口蓋垂や放出音の解放といった、何が伴うかによって19の系列に分けている。すべての組み合わせが現れるわけではないが、もっとも切り詰めた数え方でも、吸着音は少なくとも<strong>83種</strong>にのぼる。ハワイ語の子音は、全部で8つしかない。</li>
-    <li><strong>吸着音とは別の通常子音系列</strong>もあり、それだけで普通の言語の音素目録全体に迫る規模で、口蓋垂放出破擦音 <em>q'χ</em> のような珍しい対立まで含まれる。</li>
+    <li><strong>吸着音とは別の通常子音系列</strong>もある。これだけで、普通の言語の音素目録全体に迫る規模だ。口蓋垂放出破擦音 <em>q'χ</em> のような珍しい対立まで含まれる。</li>
   </ul>
+<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>5系統の吸着音とタア語の単語</caption><tr><th>吸着音</th><th>単語</th><th>意味</th></tr><tr><td>歯音 <strong>ǀ</strong></td><td class="g" lang="nmn">ǀnàn</td><td>頭</td></tr><tr><td>側面 <strong>ǁ</strong></td><td class="g" lang="nmn">ǁâe</td><td>3</td></tr><tr><td>歯茎 <strong>ǃ</strong></td><td class="g" lang="nmn">ǃqhàa</td><td>水</td></tr><tr><td>硬口蓋 <strong>ǂ</strong></td><td class="g" lang="nmn">ǂnûm</td><td>2</td></tr><tr><td>両唇 <strong>ʘ</strong></td><td class="g" lang="nmn">ʘân</td><td>眠る</td></tr></table></div>
+<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>同じ歯音 ǀ に5種の付随特徴</caption><tr><th>付随特徴</th><th>単語</th><th>意味</th></tr><tr><td>有声</td><td class="g" lang="nmn">ǀgūhʼu</td><td>鳥</td></tr><tr><td>鼻音化</td><td class="g" lang="nmn">ǀnūle</td><td>石</td></tr><tr><td>声門閉鎖</td><td class="g" lang="nmn">ǀʼàã</td><td>火</td></tr><tr><td>口蓋垂の放出音解放</td><td class="g" lang="nmn">ǀqʼàn</td><td>心臓</td></tr><tr><td>軟口蓋の放出破擦音解放</td><td class="g" lang="nmn">ǀkxʼàa</td><td>手</td></tr></table></div>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="nmn,naq,xh,zu">🗣 吸着音言語を比べる（タア・コエコエ・コサ・ズールー）</button>
@@ -281,15 +283,13 @@ const TRIVIA_ARTICLES = [
   
   <p>タア語の吸着音は、たまに顔を出すおまけではない。ごく普通の子音で、語はむしろ吸着音で始まるのが<em>ふつう</em>だ。ある調査では基礎語彙の<strong>82%</strong>が吸着音で始まっており、その比率はどの非吸着音系列よりもはるかに高い。</p>
   
-  <p>なぜタア語はここまで「音だくさん」になったのか。ひとつの仮説は遺伝学から来た。2003年、<strong>アレック・ナイト、ピーター・アンダーヒル</strong>らは、吸着音を使う二つの民族、タンザニアのハッザとカラハリのジュホアンが、アフリカでもっとも深く分かれた集団に属することを見いだし、それゆえ吸着音は人類の言語のごく初期の段階にまでさかのぼるのかもしれない、と示唆した。ただし言語そのものの専門家はこれに懐疑的で、ボニー・サンズとトム・ギュルデマンは、吸着音は祖語の遺物ではなく、この地域に特別な言語的保守性があるわけでもない、吸着音の広がりは「言語の始まり」ではなくかなり新しい時代の出来事だ、と論じている。どちらが正しいにせよ、タア語は、ひとつの言語がこれほど大きな音体系を担えることを示し、音体系はいつも単純な方へ流れるという考えに見直しを迫っている。</p>
+  <p>タア語の音体系がなぜここまで大きくなったのかについては、意見が分かれている。ひとつの仮説は遺伝学から来た。2003年、<strong>アレック・ナイト、ピーター・アンダーヒル</strong>らは、吸着音を使う二つの民族、タンザニアのハッザとカラハリのジュホアンが、アフリカでもっとも深く分かれた集団に属することを見いだした。そこから、吸着音は人類の言語のごく初期の段階にまでさかのぼるのかもしれない、と示唆した。言語そのものの専門家は、これにずっと懐疑的だ。<strong>ボニー・サンズ</strong>と<strong>トム・ギュルデマン</strong>は、吸着音は祖語の遺物ではなく、この地域に特別な言語的保守性があるわけでもないと論じている。二人によれば、吸着音が広がったのは「言語の始まり」ではなく、かなり新しい時代のことだ。どちらが正しいにせよ、タア語を見れば、ひとつの言語がこれほど大きな音体系を担えることがわかる。音体系はいつも単純な方へ流れる、という考えを確かめる材料にもなる。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="-23.5" data-lng="21.5" data-zoom="6">🌵 カラハリ砂漠を拡大</button>
   </div>
   
 <p>危機言語プロジェクト（Endangered Languages Project）はタア語を<strong>危機にある</strong>言語としており、ボツワナの研究者たちは深刻な危機にあると言う。サン族の共同体の移住、より大きなバントゥー系集団からの圧力、そしてツワナ語と英語だけによる学校教育が、その理由として挙げられている。継承が途切れれば、共同体は日々の言葉を失い、複雑な子音体系がどう生まれ、どう働くのかを知る貴重な手がかりも消える。</p>
-<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>同じ歯音 ǀ に5種の付随特徴</caption><tr><th>付随特徴</th><th>単語</th><th>意味</th></tr><tr><td>有声</td><td class="g" lang="nmn">ǀgūhʼu</td><td>鳥</td></tr><tr><td>鼻音化</td><td class="g" lang="nmn">ǀnūle</td><td>石</td></tr><tr><td>声門閉鎖</td><td class="g" lang="nmn">ǀʼàã</td><td>火</td></tr><tr><td>口蓋垂の放出音解放</td><td class="g" lang="nmn">ǀqʼàn</td><td>心臓</td></tr><tr><td>軟口蓋の放出破擦音解放</td><td class="g" lang="nmn">ǀkxʼàa</td><td>手</td></tr></table></div>
-<div class="trivia-ex-wrap"><table class="trivia-ex"><caption>5系統の吸着音とタア語の単語</caption><tr><th>吸着音</th><th>単語</th><th>意味</th></tr><tr><td>歯音 <strong>ǀ</strong></td><td class="g" lang="nmn">ǀnàn</td><td>頭</td></tr><tr><td>側面 <strong>ǁ</strong></td><td class="g" lang="nmn">ǁâe</td><td>3</td></tr><tr><td>歯茎 <strong>ǃ</strong></td><td class="g" lang="nmn">ǃqhàa</td><td>水</td></tr><tr><td>硬口蓋 <strong>ǂ</strong></td><td class="g" lang="nmn">ǂnûm</td><td>2</td></tr><tr><td>両唇 <strong>ʘ</strong></td><td class="g" lang="nmn">ʘân</td><td>眠る</td></tr></table></div>
         `,
       },
       sources: [
@@ -320,22 +320,22 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>If Taa is the maximalist's paradise, <strong>Rotokas</strong> is the minimalist's. Spoken by about 4,300 people (a 1981 figure) in the mountainous interior of <strong>Bougainville</strong>, an island that politically belongs to Papua New Guinea but geographically to the Solomons chain, the central dialect of Rotokas has just <strong>eleven distinct phonemes</strong>: six consonants — <em>p, t, k, β, ɾ, ɡ</em> — and five vowels <em>a, e, i, o, u</em>, each of which can be short or long.</p>
+  <p>If Taa is the maximalist's paradise, <strong>Rotokas</strong> is the minimalist's. About 4,300 people (a 1981 figure) speak it in the mountainous interior of <strong>Bougainville</strong>, an island that belongs politically to Papua New Guinea and geographically to the Solomons chain. The central dialect of Rotokas has just <strong>eleven distinct phonemes</strong>: six consonants, <em>p, t, k, β, ɾ, ɡ</em>, and five vowels, <em>a, e, i, o, u</em>, each of which can be short or long.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="roo" data-zoom="7">📍 Open Rotokas on the map</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="-6.30" data-lng="155.20" data-zoom="6">🗺️ Fly to Bougainville</button>
   </div>
 
-  <p>Hawaiian — at thirteen phonemes — is sometimes cited as a competitor for the record, and the <strong>Pirahã</strong> women's register may dip even lower; but the count that linguists usually reach for is Rotokas, based on the careful 1969 description by SIL missionary linguists <strong>Irwin and Jacqueline Firchow</strong> in <em>Anthropological Linguistics</em>. They identified three places of articulation, no nasal consonants at all, and no consonant clusters.</p>
+  <p>Hawaiian, with thirteen phonemes, is sometimes cited as a competitor for the record, and the <strong>Pirahã</strong> women's register may dip even lower. But the count linguists usually reach for is Rotokas, based on the 1969 description by SIL missionary linguists <strong>Irwin and Jacqueline Firchow</strong> in <em>Anthropological Linguistics</em>. They identified three places of articulation, no nasal consonants at all, and no consonant clusters.</p>
   
   <ul>
-    <li><strong>No nasals.</strong> The central dialect of Rotokas is one of the very rare cases where <em>m, n, ng</em> are <strong>entirely absent as phonemes</strong> — though the Aita dialect nearby does have them. Nasal sounds do surface, but never as separate units. They appear only as free variants of the voiced series <em>b, d, g</em>, and only in marginal contexts: when speakers try to pronounce English words (<em>bye-bye</em> comes out [maemae]), or when they mimic a foreigner speaking Rotokas.</li>
+    <li><strong>No nasals.</strong> The central dialect of Rotokas is one of the very rare cases where <em>m, n, ng</em> are <strong>entirely absent as phonemes</strong>. The Aita dialect nearby does have them. Nasal sounds do surface, but never as separate units. They appear only as free variants of the voiced series <em>b, d, g</em>, and only in marginal contexts: when speakers try to pronounce English words (<em>bye-bye</em> comes out [maemae]), or when they mimic a foreigner speaking Rotokas.</li>
     <li><strong>Tiny consonant inventory.</strong> <em>p</em> and <em>β</em> (a soft bilabial fricative similar to Spanish <em>b</em> between vowels), <em>t</em> and <em>ɾ</em> (a tap), <em>k</em> and <em>ɡ</em> — three voiceless and three voiced, paired symmetrically across the mouth.</li>
     <li><strong>Simple syllables.</strong> A syllable is at most one consonant plus a vowel, and many have no consonant at all, so long vowels and strings of vowels are everywhere: <em>uukoa</em> "water", <em>aio</em> "eat".</li>
   </ul>
   
-  <p>One immediate consequence is that Rotokas words tend to be <strong>longer</strong> than words in phonologically rich languages — a small vocabulary of sounds requires more combinations to keep words apart. Body-part words give the flavour: <em>uvareoua</em> "ear", <em>iruvaoto</em> "nose", <em>arevuoto</em> "tongue". With their simple, repeating syllables they sound almost like song.</p>
+  <p>As a result, Rotokas words tend to be <strong>longer</strong> than words in languages with more sounds. With so few sounds to choose from, it takes more combinations to keep words apart. Body-part words give the flavour: <em>uvareoua</em> "ear", <em>iruvaoto</em> "nose", <em>arevuoto</em> "tongue". With their simple, repeating syllables they sound almost like song.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="roo,haw,mi">🗣 Compare Rotokas, Hawaiian and Māori</button>
@@ -361,7 +361,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="-6.30" data-lng="155.20" data-zoom="6">🗺️ ブーゲンビル島へ飛ぶ</button>
   </div>
 
-  <p>最少記録の候補には13音素のハワイ語も挙がり、<strong>ピダハン語</strong>の女性の発音はさらに少ないかもしれないが、例に引かれるのはたいていロトカス語だ。SIL（夏期言語学研究所）所属の宣教師言語学者夫妻<strong>アーウィン＆ジャクリーン・ファーチョウ</strong>が1969年に学術誌『Anthropological Linguistics』で発表した記述が基準となっている。彼らが確認したのは、調音位置は3つ、鼻音ゼロ、子音連続なしという体系だった。</p>
+  <p>最少記録の候補には13音素のハワイ語も挙がり、<strong>ピダハン語</strong>の女性の発音はさらに少ないかもしれない。それでも、例に引かれるのはたいていロトカス語だ。SIL（夏期言語学研究所）所属の宣教師言語学者夫妻<strong>アーウィン＆ジャクリーン・ファーチョウ</strong>が1969年に学術誌『Anthropological Linguistics』で発表した記述が基準となっている。彼らが確認したのは、調音位置は3つ、鼻音ゼロ、子音連続なしという体系だった。</p>
   
   <ul>
     <li><strong>鼻音がない。</strong> 中央方言には <em>m, n, ng</em> が音素として<strong>まったく存在しない</strong>。世界でも稀な例だ。ただし近隣のアイタ方言には鼻音がある。鼻音が現れるのは、英語の単語を発音しようとするとき（<em>bye-bye</em> が [maemae] になるなど）や、外国人のロトカス語をまねるときといった周辺的な場面に限られる。それも <em>b, d, g</em> の自由変異であって、独立した音素ではない。</li>
@@ -375,7 +375,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="compare" data-codes="roo,haw,mi">🗣 ロトカス・ハワイ・マオリを比べる</button>
   </div>
   
-  <p>ロトカス語は<strong>北ブーゲンビル語族</strong>に属する。島の周囲を取り囲むオーストロネシア語族の海岸諸語とも、南ブーゲンビル諸語とも血縁関係はない。この孤立性が音体系の徹底的な簡素化を招いた、と考えたくなるところだが、共同体の規模だけではほとんど説明がつかない。知られている中で最大級の音体系を持つタア語は、話者がさらに少なく、2011年で約2500人なのだ。簡素化の道筋は、隣のアイタ方言が教えてくれる。アイタ方言にはいまも <em>m</em> と <em>n</em> があり（アイタ方言の <em>emaoto</em>「木」は中央方言では <em>ebaoto</em>）、中央ロトカス語は鼻音を有声破裂音に合流させたらしい。</p>
+  <p>ロトカス語は<strong>北ブーゲンビル語族</strong>に属する。島の周囲を取り囲むオーストロネシア語族の海岸諸語とも、南ブーゲンビル諸語とも血縁関係はない。この孤立性が音体系の徹底的な簡素化を招いた、と考えたくなるところだが、共同体の規模だけではほとんど説明がつかない。知られている中で最大級の音体系を持つタア語は、話者がさらに少なく、2011年で約2500人である。簡素化の道筋は、隣のアイタ方言から読み取れる。アイタ方言にはいまも <em>m</em> と <em>n</em> があり（アイタ方言の <em>emaoto</em>「木」は中央方言では <em>ebaoto</em>）、中央ロトカス語は鼻音を有声破裂音に合流させたらしい。</p>
   
   <p>マディソンのUPSID調査──『音のパターン』（1984年）の基礎となった317言語のサンプル──では、音素目録の規模は最少11（ロトカス語とピダハン語）から最多141（!Xũ語）まで広がる。ロトカス語はその最下端に並んでいる。</p>
   
@@ -385,7 +385,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="-6.20" data-lng="155.30" data-zoom="8" data-tiles="terrain">🌋 クラウン・プリンス山脈を拡大</button>
   </div>
   
-  <p>音素目録が小さいからといって、その言語が「やさしい」わけではない。ロトカス語の子どもも、ほかの土地の子どもと同じように自分の言語を身につける。ロトカス語とタア語を並べると、人間の言語の音素目録には、弁別的な音がおよそ11から優に100超まで、驚くほどの幅があることが分かる。</p>
+  <p>音素目録が小さいからといって、その言語が「やさしい」わけではない。ロトカス語の子どもも、ほかの土地の子どもと同じように自分の言語を身につける。ロトカス語とタア語を並べると、人間の言語の音素目録には、弁別的な音がおよそ11から優に100超まで、大きな幅があることが分かる。</p>
         `,
       },
       sources: [
@@ -420,14 +420,14 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="43.60" data-lng="39.70" data-zoom="6" data-label="Sochi">🗺️ Fly to Ubykh's lost homeland (Sochi)</button>
   </div>
   
-  <p>Ubykh belonged to the <strong>Northwest Caucasian</strong> family, alongside Abkhaz, Abaza, Adyghe and Kabardian. Its homeland was the strip of coast around what is now the Russian resort city of <strong>Sochi</strong>. After Imperial Russia's conquest of the Caucasus in the 1860s, almost the entire Ubykh population was forcibly deported across the Black Sea to Ottoman territory — a tragedy now remembered as the <em>muhajir</em> exile. Settled in scattered villages in Anatolia, the community switched, generation by generation, to Turkish and to Circassian. Ubykh retreated first into the home, then to the oldest villagers, until only a few elderly speakers were left for linguists to find.</p>
+  <p>Ubykh belonged to the <strong>Northwest Caucasian</strong> family, alongside Abkhaz, Abaza, Adyghe and Kabardian. Its homeland was the strip of coast around what is now the Russian resort city of <strong>Sochi</strong>. After Imperial Russia's conquest of the Caucasus in the 1860s, almost the entire Ubykh population was forcibly deported across the Black Sea to Ottoman territory. The deportation is remembered as the <em>muhajir</em> exile. Settled in scattered villages in Anatolia, the community switched, generation by generation, to Turkish and to Circassian. Ubykh retreated first into the home, then to the oldest villagers, until only a few elderly speakers were left for linguists to find.</p>
   
   <p>Ubykh is especially well known for its phoneme inventory:</p>
   
   <ul>
     <li><strong>84 phonemic consonants.</strong> Pharyngealised, labialised, palatalised, ejective — every parameter that can multiply a consonant series, Ubykh used. Published counts range from about 80 to 84, depending on whether four consonants found only in loanwords and sound-words are included. Even 84 is a record only among languages without clicks: Guinness once listed Ubykh as the world record holder, but since 2017 it has credited !Xóõ (Taa) of southern Africa, with about 130.</li>
     <li><strong>Two or three vowels.</strong> The classic analysis has just <em>/ə/</em> and <em>/a/</em>, and some linguists reduce even that to one vowel whose colour comes from the consonants around it. Rhona Fenwick's 2011 grammar argues for a third (Dumézil's long <em>aa</em>), citing a minimal triplet: <em>ɐsʃɨn</em> "I milk it", <em>ɐsʃɜn</em> "I reap it", <em>ɐsʃɐn</em> "I milk them / I reap them". Either way, the consonants carry almost all the load.</li>
-    <li><strong>Polypersonal verb morphology.</strong> A single Ubykh verb can encode subject, direct object, indirect object, location, direction, instrument and benefactive arguments in one tightly stacked word — a structural feature shared with its Northwest Caucasian cousins.</li>
+    <li><strong>Polypersonal verb morphology.</strong> A single Ubykh verb can encode subject, direct object, indirect object, location, direction, instrument and benefactive arguments in one tightly stacked word. Its Northwest Caucasian cousins share this feature.</li>
   </ul>
   
   <div class="trivia-actions">
@@ -438,7 +438,7 @@ const TRIVIA_ARTICLES = [
   
   <blockquote>"Tevfik Esenç — recite a Fatiha for his soul — who immortalised the Ubykh language, the last Ubykh who could write and speak this language." — the Turkish epitaph on Esenç's gravestone</blockquote>
   
-  <p>Esenç understood his role with unusual clarity. He memorised proverbs, songs, prayers, place names and folktales specifically so that they could be recorded. The stone that carries his epitaph stands in the village cemetery at Hacıosman, and the words are cut in Turkish — not in the language they commemorate. Norwegian linguist <strong>Hans Vogt</strong> produced the standard dictionary, <em>Dictionnaire de la langue oubykh</em> (1963), whose errors Dumézil later corrected. Dumézil's associate <strong>Georges Charachidzé</strong> worked with Esenç to the very end, and George Hewitt recorded him in Istanbul in 1974. Together with Dumézil's text editions, their work left thousands of pages and hours of audio, enough for Rhona Fenwick to write a full grammar of the language in 2011, nineteen years after it fell silent.</p>
+  <p>Esenç understood his role. He memorised proverbs, songs, prayers, place names and folktales specifically so that they could be recorded. The stone that carries his epitaph stands in the village cemetery at Hacıosman, and the words are cut in Turkish — not in the language they commemorate. Norwegian linguist <strong>Hans Vogt</strong> produced the standard dictionary, <em>Dictionnaire de la langue oubykh</em> (1963), whose errors Dumézil later corrected. Dumézil's associate <strong>Georges Charachidzé</strong> worked with Esenç to the very end, and George Hewitt recorded him in Istanbul in 1974. Together with Dumézil's text editions, their work left thousands of pages and hours of audio, enough for Rhona Fenwick to write a full grammar of the language in 2011, nineteen years after it fell silent.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="39.99" data-lng="27.81" data-zoom="7">🕯️ Zoom into Hacıosman, Turkey</button>
@@ -455,12 +455,12 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="43.60" data-lng="39.70" data-zoom="6" data-label="ソチ">🗺️ ウビフ族の失われた故郷（ソチ）へ</button>
   </div>
   
-  <p>ウビフ語は<strong>北西コーカサス語族</strong>に属し、アブハズ語、アバザ語、アディゲ語、カバルド語と姉妹関係にある。本来の故地は、いまロシアのリゾート都市となっている<strong>ソチ</strong>周辺の細い海岸帯だった。1860年代の帝政ロシアによるコーカサス征服の結果、ウビフ族はほぼ全員が黒海の対岸オスマン領へ強制移住させられた──<em>ムハジル</em>（亡命者）と呼ばれる悲劇である。アナトリアの散在する村々に落ち着いた彼らは、世代ごとにトルコ語とチェルケス語へ切り替えていった。ウビフ語はまず家庭の中へ、次いで村のいちばんの年寄りたちの間へと退き、ついには言語学者が探し当てられるのは数人の老いた話者だけになった。</p>
+  <p>ウビフ語は<strong>北西コーカサス語族</strong>に属し、アブハズ語、アバザ語、アディゲ語、カバルド語と姉妹関係にある。本来の故地は、いまロシアのリゾート都市となっている<strong>ソチ</strong>周辺の細い海岸帯だった。1860年代の帝政ロシアによるコーカサス征服の結果、ウビフ族はほぼ全員が黒海の対岸オスマン領へ強制移住させられた。この追放は<em>ムハジル</em>（亡命者）の悲劇として記憶されている。アナトリアの散在する村々に落ち着いた彼らは、世代ごとにトルコ語とチェルケス語へ切り替えていった。ウビフ語はまず家庭の中へ、次いで村のいちばんの年寄りたちの間へと退き、ついには言語学者が探し当てられるのは数人の老いた話者だけになった。</p>
   
   <p>ウビフ語をとりわけ際立たせているのは、その音素体系だ。</p>
   
   <ul>
-    <li><strong>子音音素84個。</strong> 咽頭化・唇音化・口蓋化・放出音──子音系列を増やす要素はすべて使われている。研究者によって80前後から84まで数え方は揺れる。外来語や擬音語にしか現れない4つの子音を含めるかどうかの違いだ。しかも84が記録と言えるのは、吸着音を持たない言語に限っての話である。ギネスはかつてウビフ語を世界記録保持者としていたが、2017年からは約130の子音を持つ南部アフリカの!Xóõ語（タア語）を認定している。</li>
+    <li><strong>子音音素84個。</strong> 咽頭化・唇音化・口蓋化・放出音と、子音系列を増やす要素はすべて使われている。研究者によって80前後から84まで数え方は揺れる。外来語や擬音語にしか現れない4つの子音を含めるかどうかの違いだ。しかも84が記録と言えるのは、吸着音を持たない言語に限っての話である。ギネスはかつてウビフ語を世界記録保持者としていたが、2017年からは約130の子音を持つ南部アフリカの!Xóõ語（タア語）を認定している。</li>
     <li><strong>母音は2つか3つ。</strong> 古典的な分析では <em>/ə/</em> と <em>/a/</em> の2つだけで、それすら、前後の子音で色合いが決まる1つの母音にまとめる言語学者もいる。ロナ・フェンウィックの2011年の文法書は3つ目の母音（デュメジルの長い <em>aa</em>）を認め、最小三つ組を挙げている。<em>ɐsʃɨn</em>「私はそれの乳を搾る」、<em>ɐsʃɜn</em>「私はそれを刈る」、<em>ɐsʃɐn</em>「私はそれらの乳を搾る／それらを刈る」。いずれにせよ、言葉を支える役目のほとんどは子音が担っている。</li>
     <li><strong>多人称動詞形態。</strong> 一語のウビフ語動詞に主語・直接目的語・間接目的語・場所・方向・道具・受益者を同時に詰め込める。これは北西コーカサス諸語に共通する特徴である。</li>
   </ul>
@@ -473,7 +473,7 @@ const TRIVIA_ARTICLES = [
   
   <blockquote>「テヴフィク・エセンチ──その魂にファーティハを──ウビフ語を不滅にした人、この言語を書き、話すことのできた最後のウビフ人」── エセンチの墓石に刻まれたトルコ語の墓碑銘</blockquote>
   
-  <p>エセンチは自分の役割をはっきりと理解していた。録音に残せるように、ことわざ、歌、祈り、地名、民話を意識して覚えた。上の墓碑銘を刻んだ石はハジオスマン村の墓地に立つ。彫られているのはウビフ語ではなく、トルコ語である。ノルウェーの言語学者<strong>ハンス・フォクト</strong>は標準的な辞典『ウビフ語辞典』（<em>Dictionnaire de la langue oubykh</em>、1963年）を編み、その誤りはのちにデュメジルが訂正した。デュメジルの協力者<strong>ジョルジュ・シャラシゼ</strong>は最後の最後までエセンチとともに仕事をし、ジョージ・ヒューイットは1974年にイスタンブールでエセンチを録音した。デュメジルのテキスト校訂と併せ、彼らの仕事は何千ページもの資料と何時間もの音声を残した。おかげでロナ・フェンウィックは、この言語が沈黙して19年後の2011年に、ウビフ語の本格的な文法書を書き上げることができた。</p>
+  <p>エセンチは自分の役割をはっきりと理解していた。録音に残せるように、ことわざ、歌、祈り、地名、民話を意識して覚えた。上の墓碑銘を刻んだ石はハジオスマン村の墓地に立つ。彫られているのはウビフ語ではなく、トルコ語である。ノルウェーの言語学者<strong>ハンス・フォクト</strong>は標準的な辞典『ウビフ語辞典』（<em>Dictionnaire de la langue oubykh</em>、1963年）を編み、その誤りはのちにデュメジルが訂正した。デュメジルの協力者<strong>ジョルジュ・シャラシゼ</strong>は最後の最後までエセンチとともに仕事をし、ジョージ・ヒューイットは1974年にイスタンブールでエセンチを録音した。デュメジルのテキスト校訂と併せ、彼らの仕事は何千ページもの資料と何時間もの音声を残した。その資料をもとに、ロナ・フェンウィックは、この言語が沈黙して19年後の2011年に、ウビフ語の本格的な文法書を書き上げた。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="39.99" data-lng="27.81" data-zoom="7">🕯️ ハジオスマン村へズーム</button>
@@ -508,7 +508,7 @@ const TRIVIA_ARTICLES = [
       },
       summary: {
         en: 'Damin was used by initiated Lardil men on Mornington Island. Its small vocabulary and use of clicks, ingressive laterals and ejectives set it apart from neighbouring Australian sound systems.',
-        ja: 'ダミン語はモーニントン島で成人儀礼を経たラーディル人の男性が用いた言葉。語彙の少なさと、吸着音・吸気側面音・放出音の使用が、近隣のオーストラリア諸語の音体系とは一線を画している。',
+        ja: 'ダミン語はモーニントン島で成人儀礼を経たラーディル人の男性が用いた言葉。語彙が少なく、吸着音・吸気側面音・放出音を使う点で、近隣のオーストラリア諸語の音体系と大きく異なる。',
       },
       body: {
         en: `
@@ -519,7 +519,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="-16.6" data-lng="139.5" data-zoom="6">🗺️ Fly to Mornington Island</button>
   </div>
   
-  <p>Damin (sometimes spelled <em>Demiin</em>) was the <strong>secret auxiliary register</strong> of the <strong>Lardil</strong> and neighbouring <strong>Yangkaal</strong> peoples of Mornington Island and Forsyth Island, in the southern Gulf of Carpentaria. It was taught only to men who had passed through the second stage of the <em>Warama</em> initiation ceremony, and was used in the ritual seclusion period immediately after. Outside that ceremonial context it was, at least in principle, forbidden to speak. By the time the language was first systematically recorded — by the American linguist <strong>Kenneth Hale</strong> in the 1960s — the last <em>warama</em> ceremony had been held in the 1950s, and only a handful of older men still remembered the system.</p>
+  <p>Damin (sometimes spelled <em>Demiin</em>) was the <strong>secret auxiliary register</strong> of the <strong>Lardil</strong> and neighbouring <strong>Yangkaal</strong> peoples of Mornington Island and Forsyth Island, in the southern Gulf of Carpentaria. It was taught only to men who had passed through the second stage of the <em>Warama</em> initiation ceremony, and was used in the ritual seclusion period immediately after. Outside that ceremonial context it was, at least in principle, forbidden to speak. The American linguist <strong>Kenneth Hale</strong> first recorded the language systematically in the 1960s. The last <em>warama</em> ceremony had been held in the 1950s, and by then only a handful of older men still remembered the system.</p>
   
   <p>Hale found that Damin was not a separate language: it retained Lardil grammar almost wholesale. It did, however, have its own vocabulary of <strong>roughly 200 lexical items</strong>. A rule of semantic compression mapped each item onto a class of Lardil words. <em>n!aa</em>, for example, covered ego and ego's own group, while <em>n!uu</em> covered everyone else; Lardil's nineteen pronouns were thus reduced to two. A speaker who knew the 200 Damin items could in principle express anything that Lardil could express, at a more abstract level. Anything more specific had to be paraphrased: a sandpiper became a "person-burning creature", and opposites were made with <em>kurri-</em> "not", so <em>j2iwu</em> "small" gave <em>kurrij2iwu</em> "large".</p>
   
@@ -531,20 +531,20 @@ const TRIVIA_ARTICLES = [
   
   <ul>
     <li><strong>Nasal clicks</strong> at four places of articulation, among them a bilabial click <em>ʘ</em>, which is otherwise a regular consonant only in a few Khoisan languages of southern Africa. No other Australian language has clicks, and Damin is the only language outside Africa known to have used them as ordinary speech sounds.</li>
-    <li><strong>An ingressive lateral fricative</strong>, articulated by sucking air inward over the sides of the tongue. Outside interjections and paralinguistic noises, speech sounds made on an in-breath are almost unknown: the only other well-documented case is Taa (ǃXóõ), whose nasal clicks can carry ingressive airflow, and no other language is known to have an ingressive fricative like Damin's.</li>
+    <li><strong>An ingressive lateral fricative</strong>, articulated by sucking air inward over the sides of the tongue. Outside interjections and paralinguistic noises, speech sounds made on an in-breath are almost unknown. The only other well-documented case is Taa (ǃXóõ), whose nasal clicks can carry ingressive airflow. No other language is known to have an ingressive fricative like Damin's.</li>
     <li><strong>Two ejectives</strong>, <em>p'</em> and <em>k'</em> — the first of them produced with velaric rather than laryngeal pressure — again unparalleled in the rest of Australia.</li>
     <li><strong>A bilabial trill</strong> (the lip-buzz of a shivering "brrr") and a bilabial "spurt" of air pushed out by the tongue: noises that elsewhere are play or rudeness, here pressed into linguistic service.</li>
   </ul>
   
-  <p>As Hale and Nash (1997) describe it, Damin's phonology was a deliberate departure from Lardil's, not a segment-by-segment recoding of it: alongside ordinary Australian stops — and the plain Lardil consonants that survive mainly in its grammatical suffixes — it used nasal clicks, a velar ejective <em>k'</em>, a bilabial trill and an ingressive lateral fricative, sounds attested nowhere else on the continent.</p>
+  <p>As Hale and Nash (1997) describe it, Damin's phonology was a deliberate departure from Lardil's, not a segment-by-segment recoding of it. Alongside ordinary Australian stops, and the plain Lardil consonants that survive mainly in its grammatical suffixes, it used nasal clicks, a velar ejective <em>k'</em>, a bilabial trill and an ingressive lateral fricative. None of these sounds is attested anywhere else on the continent.</p>
   
-  <p>Damin bears on a broader question about Australian phonology. The familiar "Australian" profile is not an articulatory or biological limit: Lardil speakers, whose everyday sound system resembled those of neighbouring languages, could produce and teach this very different ritual register to teenage initiates. The relative uniformity of sound systems across the continent therefore calls for a cultural and sociolinguistic explanation, rather than an articulatory or cognitive one.</p>
+  <p>Damin shows that the familiar "Australian" sound profile is not an articulatory or biological limit. Lardil speakers used an everyday sound system much like their neighbours', yet they produced this very different ritual register and taught it to teenage initiates. So the similarity of sound systems across the continent needs a cultural and sociolinguistic explanation, not an articulatory or cognitive one.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="-16.55" data-lng="139.45" data-zoom="9">🪨 Zoom into Mornington Island</button>
   </div>
   
-  <p>Damin is no longer in use. A Lardil cultural revival has brought back the first-stage <em>luruku</em> ceremony, but whether the <em>warama</em>, and with it Damin, will return is for the community to decide: a sacred register taught only to initiates cannot simply be "revived" from recordings. What remains is Hale's fieldnotes and a small body of follow-up work by <strong>Norvin Richards</strong> and others. Those records have made Damin an important case in discussions of phonology, despite its vocabulary of only about 200 words.</p>
+  <p>Damin is no longer in use. A Lardil cultural revival has brought back the first-stage <em>luruku</em> ceremony, but whether the <em>warama</em>, and with it Damin, will return is for the community to decide: a sacred register taught only to initiates cannot simply be "revived" from recordings. What remains is Hale's fieldnotes and a small body of follow-up work by <strong>Norvin Richards</strong> and others. They cover a vocabulary of only about 200 words, and they are still the record phonologists cite for the only clicks known as ordinary speech sounds outside Africa.</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Damin words and their unusual sounds (Hale's spelling)</caption><tr><th>Damin</th><th>IPA</th><th>Sound</th><th>Meaning</th></tr><tr><td lang="lbz"><em>n!aa</em></td><td>ŋ͡ǃaː</td><td>alveolar nasal click</td><td>ego and ego's own group</td></tr><tr><td lang="lbz"><em>n!uu</em></td><td>ŋ͡ǃuː</td><td>alveolar nasal click</td><td>everyone else</td></tr><tr><td lang="lbz"><em>nh!2u</em></td><td>ŋ͡ǀŋ͡ǀu</td><td>dental nasal click, rearticulated</td><td>dog</td></tr><tr><td lang="lbz"><em>n!2u</em></td><td>ŋ͡ǃŋ͡ǃu</td><td>alveolar nasal click, rearticulated</td><td>liquid, water</td></tr><tr><td lang="lbz"><em>l*i</em></td><td>ɬ↓ʔi</td><td>ingressive lateral fricative</td><td>bony fish</td></tr><tr><td lang="lbz"><em>k'uu</em></td><td>kʼuː</td><td>velar ejective</td><td>eye</td></tr></table></div>
         `,
         ja: `
@@ -555,7 +555,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="-16.6" data-lng="139.5" data-zoom="6">🗺️ モーニントン島へ飛ぶ</button>
   </div>
   
-  <p>ダミン語（<em>Demiin</em> とも）は、カーペンタリア湾南部のモーニントン島・フォーサイス島の<strong>ラーディル族</strong>および隣接する<strong>ヤンカール族</strong>が用いた<strong>儀礼用の秘密レジスター</strong>である。<em>ワラマ</em>成人儀礼の第二段階を経た男性のみに伝授され、儀礼後の隔離期間中に用いられた。それ以外の場面で話すことは原則として禁じられていた。アメリカの言語学者<strong>ケネス・ヘイル</strong>が1960年代に初めて体系的に記録したときには、最後の<em>ワラマ</em>儀礼が行われたのはすでに1950年代のことで、覚えている老人は数人しかいなかった。</p>
+  <p>ダミン語（<em>Demiin</em> とも）は、カーペンタリア湾南部のモーニントン島・フォーサイス島の<strong>ラーディル族</strong>および隣接する<strong>ヤンカール族</strong>が用いた<strong>儀礼用の秘密レジスター</strong>である。<em>ワラマ</em>成人儀礼の第二段階を経た男性のみに伝授され、儀礼後の隔離期間中に用いられた。それ以外の場面で話すことは原則として禁じられていた。アメリカの言語学者<strong>ケネス・ヘイル</strong>が初めて体系的に記録したのは1960年代である。最後の<em>ワラマ</em>儀礼は1950年代に行われており、そのころには覚えている老人は数人しかいなかった。</p>
   
 <p>ヘイルの分析では、ダミン語はラーディル語と別の文法を持つ言語ではなく、文法の大部分を共有する特殊なレジスターである。一方、独自の語彙は<strong>約200項目</strong>で、各項目がラーディル語の語彙クラスを広く覆う。たとえば <em>n!aa</em> は「自分と自分の側の人間」、<em>n!uu</em> は「それ以外のすべて」を指し、ラーディル語の19の代名詞に対応する領域を2語で表す。理屈の上では、ダミン語の200項目さえ知っていれば、ラーディル語で言えることは何でも、より抽象的なレベルで表現できた。それより具体的なことは言い換えるしかない。シギは「人を焼く生き物」になり、反対語は <em>kurri-</em>「〜でない」をつけて作った。<em>j2iwu</em>「小さい」から <em>kurrij2iwu</em>「大きい」、という具合である。</p>
   
@@ -567,20 +567,20 @@ const TRIVIA_ARTICLES = [
   
   <ul>
     <li><strong>鼻音吸着音（クリック）。</strong> 4つの調音位置にわたり、両唇吸着音 <em>ʘ</em> も含む。両唇吸着音を正規の子音として使うのは、ほかには南部アフリカのごく一部のコイサン系言語だけだ。オーストラリアの他の言語に吸着音はなく、アフリカの外で吸着音を普通の言語音として用いたことが知られているのはダミン語だけである。</li>
-    <li><strong>吸気側面摩擦音。</strong> 舌の両側から空気を吸い込む音で、間投詞やパラ言語的な音を除けば、吸気で作る言語音はほとんど知られていない。ほかによく記述された例はタア語（!Xóõ）だけで、その鼻音吸着音が吸気を伴うことがある。ダミン語のような吸気の摩擦音を持つ言語は、ほかに一つも知られていない。</li>
+    <li><strong>吸気側面摩擦音。</strong> 舌の両側から空気を吸い込んで出す音。間投詞やパラ言語的な音を除けば、吸気で作る言語音はほとんど知られていない。ほかによく記述された例はタア語（!Xóõ）だけで、その鼻音吸着音が吸気を伴うことがある。ダミン語のような吸気の摩擦音を持つ言語は、ほかに一つも知られていない。</li>
     <li><strong>放出音は2つ</strong>、<em>p'</em> と <em>k'</em>。前者は喉頭ではなく軟口蓋の気流圧で作られる。これもオーストラリアでは他に例がない。</li>
     <li><strong>両唇震え音</strong>（寒さに震えて「ブルルッ」と言うときの唇の震え）と、舌で唇から空気を押し出す「噴出音」。よそでは遊びや無作法でしかない音を、言語の要素として取り込んだ例である。</li>
   </ul>
   
-  <p>ヘイルとナッシュ（1997年）によれば、ダミン語の音韻は、ラーディル語の音を一つずつ置き換えたものではなく、意図的な逸脱だった。オーストラリアでありふれた破裂音――そして主に文法接辞に残るラーディル語そのままの子音――に加え、ダミン語は鼻音吸着音、軟口蓋放出音 <em>k'</em>、両唇震え音、吸気側面摩擦音を用いた。いずれも大陸の他のどこにも見られない音である。</p>
+  <p>ヘイルとナッシュ（1997年）によれば、ダミン語の音韻は、ラーディル語の音を一つずつ置き換えたものではなく、意図的な逸脱だった。ダミン語は、オーストラリアでありふれた破裂音や、主に文法接辞に残るラーディル語そのままの子音に加えて、鼻音吸着音、軟口蓋放出音 <em>k'</em>、両唇震え音、吸気側面摩擦音を用いた。いずれも大陸の他のどこにも見られない音である。</p>
   
-  <p>ダミン語は、オーストラリアの音韻をめぐるより大きな問いにかかわっている。おなじみの<strong>「オーストラリアらしい音体系」は、調音上や生物学上の限界ではない</strong>。ラーディル語話者は、日常では近隣の言語に似た音体系を使いながら、これとはまったく異なる儀礼レジスターを発音し、成人儀礼を受ける十代の若者たちに教えることができた。だとすれば、大陸全体の音体系が比較的そろっている理由は、調音や認知ではなく、<strong>文化と社会言語学</strong>に求めるべきだろう。</p>
+  <p>ダミン語を見ると、おなじみの<strong>「オーストラリアらしい音体系」は、調音上や生物学上の限界ではない</strong>ことがわかる。ラーディル語話者は、日常では近隣の言語に似た音体系を使いながら、これとはまったく異なる儀礼レジスターを発音し、成人儀礼を受ける十代の若者たちに教えていた。だとすれば、大陸全体の音体系が比較的そろっている理由は、調音や認知ではなく、<strong>文化と社会言語学</strong>に求めるべきだろう。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="-16.55" data-lng="139.45" data-zoom="9">🪨 モーニントン島を拡大</button>
   </div>
   
-  <p>ダミン語はもう使われていない。ラーディルの文化復興によって成人儀礼の第一段階<em>ルルク</em>は復活したが、<em>ワラマ</em>が、そしてそれとともにダミン語が戻ってくるかどうかは、共同体自身が決めることだ。成人儀礼を経た者だけに授けられる聖なるレジスターは、録音から気軽に「復活」させられるものではない。残されたのはヘイルのフィールドノートと、<strong>ノービン・リチャーズ</strong>らによるその後の少数の研究である。語彙は200語ほどにすぎないが、これらの記録のおかげで、ダミン語は音韻論の議論に欠かせない事例となっている。</p>
+  <p>ダミン語はもう使われていない。ラーディルの文化復興によって成人儀礼の第一段階<em>ルルク</em>は復活したが、<em>ワラマ</em>が、そしてそれとともにダミン語が戻ってくるかどうかは、共同体自身が決めることだ。成人儀礼を経た者だけに授けられる聖なるレジスターは、録音から気軽に「復活」させられるものではない。残されたのはヘイルのフィールドノートと、<strong>ノービン・リチャーズ</strong>らによるその後の少数の研究である。語彙は200語ほどにすぎないが、アフリカの外で吸着音を普通の言語音として使った唯一の例として、音韻論では今もこの記録が引かれる。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>ダミン語の単語と特異な音（ヘイルの綴り）</caption><tr><th>ダミン語</th><th>IPA</th><th>音</th><th>意味</th></tr><tr><td lang="lbz"><em>n!aa</em></td><td>ŋ͡ǃaː</td><td>歯茎鼻音吸着音</td><td>自分と自分の側の人間</td></tr><tr><td lang="lbz"><em>n!uu</em></td><td>ŋ͡ǃuː</td><td>歯茎鼻音吸着音</td><td>それ以外のすべて</td></tr><tr><td lang="lbz"><em>nh!2u</em></td><td>ŋ͡ǀŋ͡ǀu</td><td>歯音の鼻音吸着音（再調音）</td><td>犬</td></tr><tr><td lang="lbz"><em>n!2u</em></td><td>ŋ͡ǃŋ͡ǃu</td><td>歯茎鼻音吸着音（再調音）</td><td>液体、水</td></tr><tr><td lang="lbz"><em>l*i</em></td><td>ɬ↓ʔi</td><td>吸気側面摩擦音</td><td>硬骨魚</td></tr><tr><td lang="lbz"><em>k'uu</em></td><td>kʼuː</td><td>軟口蓋放出音</td><td>目</td></tr></table></div>
         `,
       },
@@ -624,7 +624,7 @@ const TRIVIA_ARTICLES = [
     <li><strong>Kx'a</strong>: a small family containing Juǀ'hoan and ǂHoan, with elaborate click inventories of their own.</li>
   </ul>
   
-  <p>To these three families one usually adds <strong>two isolates of East Africa</strong>: <strong>Hadza</strong>, spoken by perhaps a thousand hunter-gatherers around Lake Eyasi in Tanzania, and <strong>Sandawe</strong>, about 150 km to the south in the rocky uplands of Dodoma Region. Both have clicks, but their family ties differ. <strong>Hadza</strong> has no demonstrated relatives anywhere, while <strong>Sandawe</strong> may be a distant relative of the Khoe family: Tom Güldemann and Edward Elderkin have argued, on lexical and pronominal evidence, that the link is promising, though short of proven. The old umbrella term "Khoisan" lumped all five together, but Güldemann and others have argued — convincingly — that <strong>Khoisan is an areal grouping, not a genetic family</strong>.</p>
+  <p>To these three families one usually adds <strong>two isolates of East Africa</strong>: <strong>Hadza</strong>, spoken by perhaps a thousand hunter-gatherers around Lake Eyasi in Tanzania, and <strong>Sandawe</strong>, about 150 km to the south in the rocky uplands of Dodoma Region. Both have clicks, but their family ties differ. <strong>Hadza</strong> has no demonstrated relatives anywhere, while <strong>Sandawe</strong> may be a distant relative of the Khoe family: Tom Güldemann and Edward Elderkin have argued, on lexical and pronominal evidence, that the link is promising, though short of proven. The old umbrella term "Khoisan" lumped all five together. Güldemann and others have argued that <strong>Khoisan is an areal grouping, not a genetic family</strong>, and that is now the mainstream view.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="hts,sad,naq,xh,zu">🗣 Compare Hadza, Sandawe, Khoekhoe, Xhosa, Zulu</button>
@@ -646,7 +646,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="focus" data-code="naq" data-zoom="6">🌍 Show Khoekhoe (Nama)</button>
   </div>
   
-  <p>Sociolinguistically, the clicks <strong>jumped families</strong>. The Bantu languages <strong>Zulu</strong>, <strong>Xhosa</strong>, <strong>Southern Sotho</strong> and <strong>Swati</strong> all have phonemic clicks — three click types in Zulu and Xhosa, a single one in Southern Sotho and Swati — even though the vast majority of Bantu languages have none. (A second, separate cluster of Bantu click languages, among them Yeyi, Fwe and Mbukushu, lies far to the north-west around the Okavango and Zambezi.) The explanation, pieced together by linguists such as <strong>Anthony Traill</strong> and <strong>Rainer Vossen</strong>, runs roughly as follows: as Bantu-speaking farmers spread into what is now South Africa (pioneers had reached the KwaZulu-Natal coast by about 300 CE), they encountered, intermarried with and partly absorbed Khoe and San communities. The bilingual generations who grew up in mixed households brought clicks across the family boundary, especially in respectful and ritual vocabulary. The name <em>isiXhosa</em> carries one itself: straight after the noun-class prefix, the <em>xh</em> is an aspirated lateral click. And it happened early: comparing the Nguni languages, Hilde Gunnink (2022) reconstructs a whole set of clicks for Proto-Nguni, the common ancestor of Zulu and Xhosa, including a palatal click that no living Nguni language still uses as such.</p>
+  <p>Sociolinguistically, the clicks <strong>jumped families</strong>. The Bantu languages <strong>Zulu</strong>, <strong>Xhosa</strong>, <strong>Southern Sotho</strong> and <strong>Swati</strong> all have phonemic clicks — three click types in Zulu and Xhosa, a single one in Southern Sotho and Swati — even though the vast majority of Bantu languages have none. (A second, separate cluster of Bantu click languages, among them Yeyi, Fwe and Mbukushu, lies far to the north-west around the Okavango and Zambezi.) Linguists such as <strong>Anthony Traill</strong> and <strong>Rainer Vossen</strong> have pieced together the explanation. Bantu-speaking farmers spread into what is now South Africa; pioneers had reached the KwaZulu-Natal coast by about 300 CE. There they met, intermarried with and partly absorbed Khoe and San communities. The bilingual generations who grew up in mixed households brought clicks across the family boundary, especially in respectful and ritual vocabulary. The name <em>isiXhosa</em> carries one itself: straight after the noun-class prefix, the <em>xh</em> is an aspirated lateral click. And it happened early: comparing the Nguni languages, Hilde Gunnink (2022) reconstructs a whole set of clicks for Proto-Nguni, the common ancestor of Zulu and Xhosa, including a palatal click that no living Nguni language still uses as such.</p>
 
   <p style="background:rgba(255,237,190,0.55);border-left:3px solid #b8860b;padding:10px 14px;font-style:italic;border-radius:0 6px 6px 0">If you click <strong>Compare</strong> above, you'll notice how rarely one of this map's everyday basic words actually <em>contains</em> a click in Xhosa or Zulu. That's the second half of the story: clicks in Bantu live almost entirely in <strong>cultural and respectful vocabulary</strong> — names (<em>iXhosa</em>), animals (<em>iqaqa</em> "polecat", <em>ixoxo</em> "frog", <em>uxamu</em> "monitor lizard"), greetings, taboo replacements in <em>hlonipha</em> avoidance speech, and Khoekhoe loans (Xhosa <em>icawa</em> "church", also "Sunday"). Inherited Bantu words for water / fire / sun / hand / eye remain click-free — though <em>iqanda</em> "egg" carries one in both languages, and so does Zulu <em>iqhwa</em> "snow".</p>
 
@@ -676,7 +676,7 @@ const TRIVIA_ARTICLES = [
     <li><strong>クサ語族</strong>：ジュホアン語、ホアン語など。豊富な吸着音体系を持つ。</li>
   </ul>
   
-  <p>これに東アフリカの2つの<strong>孤立言語</strong>──タンザニアのエヤシ湖周辺で約千人の狩猟採集民に話される<strong>ハッザ語</strong>、その南方約150キロ、ドドマ州の岩がちな高地の<strong>サンダウェ語</strong>──を加える。両者とも吸着音を持つが、立場は異なる。ハッザ語には系統関係の立証された親戚がどこにもない。一方サンダウェ語はコエ語族の遠縁である可能性があり、トム・ギュルデマンとエドワード・エルダーキンは語彙と代名詞体系の証拠からこれを有望な仮説だと論じている（ただし証明には至っていない）。古い総称「コイサン語族」は5系統をひとくくりにしていたが、ギュルデマンらの研究により、近年は<strong>「地域的グループ化であって系統的な語族ではない」</strong>と結論されている。</p>
+  <p>これに東アフリカの2つの<strong>孤立言語</strong>を加えるのがふつうだ。タンザニアのエヤシ湖周辺で約千人の狩猟採集民が話す<strong>ハッザ語</strong>と、その南方約150キロ、ドドマ州の岩がちな高地で話される<strong>サンダウェ語</strong>である。両者とも吸着音を持つが、立場は異なる。ハッザ語には系統関係の立証された親戚がどこにもない。一方サンダウェ語は、コエ語族の遠縁かもしれない。トム・ギュルデマンとエドワード・エルダーキンは語彙と代名詞体系を根拠に、この説は有望だが証明には至っていないと論じている。古い総称「コイサン語族」は5系統をひとくくりにしていた。しかしギュルデマンらは、<strong>コイサンは地域的なまとまりであって、系統的な語族ではない</strong>と論じ、いまではこれが主流の見方である。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="hts,sad,naq,xh,zu">🗣 ハッザ・サンダウェ・コエコエ・コサ・ズールーを比較</button>
@@ -698,11 +698,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="focus" data-code="naq" data-zoom="6">🌍 コエコエ（ナマ）語を表示</button>
   </div>
   
-  <p>社会言語学の面では、吸着音は<strong>語族を飛び越えた</strong>。バントゥー諸語の<strong>ズールー語</strong>、<strong>コサ語</strong>、<strong>南ソト語</strong>、<strong>スワティ語</strong>も吸着音を音素として持つ。ズールー語とコサ語は3種、南ソト語とスワティ語は1種だけだが、バントゥー諸語の大多数には吸着音などまったくないのだから、これは際立っている（なお、これとは別系統のバントゥー系吸着音言語の一群──イェイ語、フウェ語、ムブクシュ語など──が、はるか北西のオカヴァンゴ川・ザンベジ川流域にある）。アンソニー・トレイルやライナー・フォッセンら言語学者が組み立ててきた説明は、おおよそこうだ──バントゥー系農耕民が現在の南アフリカへと広がっていく過程で（先駆けの集団は紀元300年ごろまでにクワズール・ナタール沿岸に達していた）、コエ系・サン系の人々と混血・統合し、混合家庭で育ったバイリンガル世代が、敬語や儀礼語彙を中心に吸着音を持ち込んだ、というものだ。民族名 <em>isiXhosa</em> にもそれは残っている──接頭辞のすぐあとの <em>xh</em> が有気の側面吸着音である。しかも、この移入は早い時期に起きていた。ヒルデ・グンニンク（2022）はングニ諸語を比較し、ズールー語とコサ語の共通祖先であるングニ祖語に吸着音のひとそろいを再構している。そこには、現存するどのングニ系言語でももはや本来の形では使われていない硬口蓋吸着音まで含まれる。</p>
+  <p>社会言語学の面では、吸着音は<strong>語族を飛び越えた</strong>。バントゥー諸語の<strong>ズールー語</strong>、<strong>コサ語</strong>、<strong>南ソト語</strong>、<strong>スワティ語</strong>も吸着音を音素として持つ。ズールー語とコサ語は3種、南ソト語とスワティ語は1種だけだが、バントゥー諸語の大多数には吸着音がまったくない。（これとは別に、イェイ語、フウェ語、ムブクシュ語などのバントゥー系吸着音言語の一群が、はるか北西のオカヴァンゴ川・ザンベジ川流域にある。）アンソニー・トレイルやライナー・フォッセンら言語学者が組み立ててきた説明は、おおよそ次のとおりである。バントゥー系農耕民は現在の南アフリカへと広がっていった。先駆けの集団は紀元300年ごろまでにクワズール・ナタール沿岸に達していた。その過程でコエ系・サン系の人々と出会い、通婚し、一部を取り込んだ。混合家庭で育ったバイリンガル世代が、敬語や儀礼語彙を中心に吸着音を持ち込んだ。言語名 <em>isiXhosa</em> にも吸着音が一つ入っている。名詞クラス接頭辞のすぐあとの <em>xh</em> が、有気の側面吸着音である。しかも、この移入は早い時期に起きていた。ヒルデ・グンニンク（2022）はングニ諸語を比較し、ズールー語とコサ語の共通祖先であるングニ祖語に吸着音のひとそろいを再構している。そこには、現存するどのングニ系言語でももはや本来の形では使われていない硬口蓋吸着音まで含まれる。</p>
 
   <p style="background:rgba(255,237,190,0.55);border-left:3px solid #b8860b;padding:10px 14px;font-style:italic;border-radius:0 6px 6px 0">上の「比較」ボタンを押すと、コサ語・ズールー語では、この地図の基本語彙で吸着音を含む語はごくわずかしかないことに気づくはずだ──たとえば両語の「卵」<em>iqanda</em>、ズールー語の「雪」<em>iqhwa</em> がそうである。これがもう一つのポイント。バントゥー語族における吸着音は<strong>文化・敬語・儀礼の語彙</strong>にほぼ集中している──民族名（<em>iXhosa</em>）、動物名（<em>iqaqa</em>「ケナガイタチ」、<em>ixoxo</em>「カエル」、<em>uxamu</em>「オオトカゲ」）、挨拶、義母などへの婉曲語（<em>hlonipha</em> 回避語法）、コエコエ語からの借用語（コサ語の <em>icawa</em>「教会」、「日曜日」の意味にも）など。「水・火・太陽・手・目」といったバントゥー祖語から継承された基本語彙には吸着音は出てこない。</p>
 
-  <p>この移入の経路は、いまではかなり明確に再構されている。Pakendorf・Gunnink・Sands・Bostoen (2017) は言語学と遺伝学の証拠を突き合わせ、吸着音の取り込みは、コイサン系の女性がバントゥー系共同体へ大規模に嫁入りした過程に伴うもので、当時はコイサン系共同体のほうが比較的高い威信を持っていた可能性があると結論づけている。オカヴァンゴ周辺のバントゥー系吸着音言語を扱ったそれ以前の研究（グンニンクら、2015）も、バントゥー語へ言語交替したコイサン系の話者が、自分たちの音や構造の一部をおそらく一緒に持ち込んだのだろうと補足している。つまり吸着音は、ふつうの借用語のように入ってきたのではない。二つの言語が飛び交う家庭で子どもが育ち、その世代が身につけてしまえば、それはもう外来の音ではなく、母語の子音だった。</p>
+  <p>この移入の経路は、いまではかなり明確に再構されている。Pakendorf・Gunnink・Sands・Bostoen (2017) は言語学と遺伝学の証拠を突き合わせ、吸着音の取り込みは、コイサン系の女性がバントゥー系共同体へ大規模に嫁入りした過程に伴うものだと結論づけた。当時はコイサン系共同体のほうが比較的高い威信を持っていた可能性があるという。オカヴァンゴ周辺のバントゥー系吸着音言語を扱ったそれ以前の研究（グンニンクら、2015）も、バントゥー語へ言語交替したコイサン系の話者が、自分たちの音や構造の一部をおそらく一緒に持ち込んだのだろうと補足している。つまり吸着音は、ふつうの借用語のように入ってきたのではない。二つの言語が飛び交う家庭で子どもが育ち、その世代が身につけてしまえば、それはもう外来の音ではなく、母語の子音だった。</p>
   
 <p>南部アフリカ以外で吸着音が確認されるのは、東アフリカの<strong>ハッザ</strong>・<strong>サンダウェ</strong>、ケニア沿岸のクシ系言語<strong>ダハロ語</strong>、オーストラリアの儀礼レジスター<strong>ダミン語</strong>などである。ダハロ語では吸着音が残るのは40語ほどで、話者がクシ系言語へ言語交替した際の基層の名残と見る分析がある。南部アフリカでは、吸着音はコイサン系の3つの語族で数千年にわたって受け継がれ、さらに千年をゆうに超える昔から、4つ目の語族であるバントゥー語族にも流れ込み続けている。</p>
   
@@ -743,16 +743,18 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>When the Romans marched into Hispania in 218 BCE, they encountered dozens of languages. Within four hundred years, almost every one had been replaced by Latin — the seed of Spanish, Portuguese, Catalan, French, and the rest of Romance Europe. Almost every one. In the western Pyrenees, one language refused to die. Its speakers still call themselves <em>euskaldunak</em> — literally "those who have Basque", and their language, <strong>Euskara</strong>, is the last living survivor of a Europe that existed before the Indo-Europeans arrived.</p>
+  <p>When the Romans marched into Hispania in 218 BCE, they encountered dozens of languages. Within four hundred years, almost all of them had been replaced by Latin, the seed of Spanish, Portuguese, Catalan, French, and the rest of Romance Europe. One language in the western Pyrenees was not. Its speakers still call themselves <em>euskaldunak</em>, literally "those who have Basque". Their language, <strong>Euskara</strong>, is the only surviving language of Western Europe known to be older than the region's Indo-European languages.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="eu" data-zoom="7">🌍 Show Basque on the map</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="43.17" data-lng="-2.47" data-zoom="8">⛰️ Fly to the Basque Country</button>
   </div>
   
-  <p>The 2021 sociolinguistic survey counted about <strong>810,000 speakers</strong> aged 16 and over, and another 430,000 who understand Basque but speak it less well. Younger children are not counted, so the real total is higher. They live in four provinces in Spain (Bizkaia, Gipuzkoa, Araba and Navarra) and three in France (Labourd, Lower Navarre, Soule). Genetically, the language is a true <strong>isolate</strong>: no proven relatives. Linguists have spent two centuries trying to connect it to Iberian, Berber, Caucasian, Etruscan, Pictish, Burushaski, and even Ainu, and none of these proposals has won acceptance among specialists.</p>
+  <p>The 2021 sociolinguistic survey counted about <strong>810,000 speakers</strong> aged 16 and over, and another 430,000 who understand Basque but speak it less well. Younger children are not counted, so the real total is higher. They live in four provinces in Spain (Bizkaia, Gipuzkoa, Araba and Navarra) and three in France (Labourd, Lower Navarre, Soule). Genetically, Basque is an <strong>isolate</strong>: it has no proven relatives. Over two centuries, linguists have tried to connect it to Iberian, Berber, Caucasian, Etruscan, Pictish, Burushaski, and even Ainu. None of these proposals has won acceptance among specialists.</p>
   
-  <p>The most serious historical link is to <strong>Aquitanian</strong>, known from some 200 personal names and about 60 names of gods carved on Roman-era stones in southwestern Gaul. The forms look strikingly Basque: <em>NESCATO</em> matches modern <em>neskato</em> "girl"; <em>CISON</em> matches <em>gizon</em> "man"; <em>SEMBE-</em> matches <em>seme</em> "son". Specialists agree the two are related but not on how closely. Trask saw Aquitanian as a near-direct ancestor, others as a sister language. Either way, the link pushes the language's documented history back at least 2,000 years. Whether Basque also descends from a wider <strong>Vasconic substrate</strong> that once blanketed Western Europe — as proposed by Theo Vennemann — is far more controversial.</p>
+  <p>The most serious historical link is to <strong>Aquitanian</strong>, known from some 200 personal names and about 60 names of gods carved on Roman-era stones in southwestern Gaul. Many of the forms match Basque words: <em>NESCATO</em> matches modern <em>neskato</em> "girl"; <em>CISON</em> matches <em>gizon</em> "man"; <em>SEMBE-</em> matches <em>seme</em> "son". Specialists agree the two are related but not on how closely. Trask saw Aquitanian as a near-direct ancestor, others as a sister language. Either way, the link pushes the language's documented history back at least 2,000 years. Theo Vennemann has gone further and proposed that Basque descends from a wider <strong>Vasconic substrate</strong> that once blanketed Western Europe. That idea is far more controversial.</p>
+
+  <p>Some features of Basque grammar:</p>
   
   <ul>
     <li><strong>Ergative-absolutive alignment.</strong> Basque marks the subject of a transitive verb (the "agent") with a special suffix <em>-k</em>, while the object and the subject of an intransitive verb go unmarked. This is rare in Europe but common worldwide.</li>
@@ -766,23 +768,25 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="one" data-code="eu">🔢 See Basque "One"</button>
   </div>
   
-  <p>Basque came close to extinction in the 20th century. Under Francisco Franco's dictatorship (1939–1975), Basque was shut out of schools and public life, teachers who taught regional languages were punished, and from 1938 newborns could not be registered under names in languages other than Spanish. The standardization effort, <strong>Euskara Batua</strong> ("Unified Basque"), was launched under Franco — at the Arantzazu congress of 1968 — by the Basque language academy <em>Euskaltzaindia</em> and the linguist <strong>Koldo Mitxelena</strong>. It pulled together divergent dialects — Bizkaian, Gipuzkoan, Navarrese, Lapurdian, Zuberoan — into a written standard. Unofficial Basque-medium schools, the <em>ikastolak</em>, were already teaching in Basque before Franco died, but only after 1975 could the language be used in state schools and government.</p>
+  <p>Basque came close to extinction in the 20th century. Under Francisco Franco's dictatorship (1939–1975), Basque was shut out of schools and public life, teachers who taught regional languages were punished, and from 1938 newborns could not be registered under names in languages other than Spanish. The standardization effort, <strong>Euskara Batua</strong> ("Unified Basque"), was launched while Franco was still in power, at the Arantzazu congress of 1968. It was led by the Basque language academy <em>Euskaltzaindia</em> and the linguist <strong>Koldo Mitxelena</strong>, and it pulled together divergent dialects — Bizkaian, Gipuzkoan, Navarrese, Lapurdian, Zuberoan — into a written standard. Unofficial Basque-medium schools, the <em>ikastolak</em>, were already teaching in Basque before Franco died, but only after 1975 could the language be used in state schools and government.</p>
   
   <blockquote>"Hizkuntza bat ez da galtzen ez dakitenek ikasten ez dutelako, dakitenek hitz egiten ez dutelako baizik."<br>"A language is not lost because those who don't know it fail to learn it — it is lost because those who know it stop speaking it." — Joxean Artze</blockquote>
   
-  <p>That revival has worked. In 1991 only 24% of people aged 16 and over in the Basque Autonomous Community spoke Basque; by 2021 it was 36%, and among 16-to-24-year-olds it was 74.5%. Basque is now co-official with Spanish in the Basque Autonomous Community, taught throughout the school system in three immersion models (A, B, D), and used on television, in literature, and online. It remains, as it has been for thousands of years, the stubborn pre-Indo-European voice of the western Pyrenees, an echo of a Europe we will never otherwise hear.</p>
+  <p>That revival has worked. In 1991 only 24% of people aged 16 and over in the Basque Autonomous Community spoke Basque; by 2021 it was 36%, and among 16-to-24-year-olds it was 74.5%. Basque is now co-official with Spanish in the Basque Autonomous Community, taught throughout the school system in three immersion models (A, B, D), and used on television, in literature, and online. Its inherited vocabulary and place names are evidence for how Western Europe spoke before Indo-European languages spread there.</p>
         `,
         ja: `
-  <p>紀元前218年、ローマ軍がイベリア半島に進軍した時、そこには数十の言語が話されていた。400年後、そのほとんどはラテン語に置き換わり、やがてスペイン語、ポルトガル語、カタルーニャ語、フランス語といったロマンス諸語の母胎となった。例外はただ一つ。西ピレネーの山岳地帯で、ある言語がラテン化を拒んだ。話者は自らを <em>euskaldunak</em>（「バスク語を持つ者」）と呼び、その言語<strong>エウスカラ（Euskara）</strong>は、印欧語族が到来する以前のヨーロッパから生き残った最後の話し言葉である。</p>
+  <p>紀元前218年、ローマ軍がイベリア半島に進軍した時、そこには数十の言語が話されていた。400年後、そのほとんどはラテン語に置き換わり、やがてスペイン語、ポルトガル語、カタルーニャ語、フランス語といったロマンス諸語の母胎となった。例外は西ピレネーの山岳地帯にあった。そこで話されていた言語は、ラテン語に置き換わらなかった。話者はいまも自らを <em>euskaldunak</em>（「バスク語を持つ者」）と呼ぶ。その言語<strong>エウスカラ（Euskara）</strong>は、西ヨーロッパで印欧語より古いことがわかっている唯一の現存言語である。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="eu" data-zoom="7">🌍 地図でバスク語を見る</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="43.17" data-lng="-2.47" data-zoom="8">⛰️ バスク地方へ飛ぶ</button>
   </div>
   
-  <p>2021年の社会言語学調査では、16歳以上の話者は約<strong>81万人</strong>、さらにバスク語を理解はできるが話すのはそれほど得意でない人が43万人いた。幼い子どもは数に入っていないので、実際の総数はもっと多い。話者はスペイン側のビスカヤ、ギプスコア、アラバ、ナバラと、フランス側のラブール、下ナバラ、スールに分布する。系統的には完全な<strong>孤立言語</strong>で、イベリア語、ベルベル語、コーカサス諸語、エトルリア語、ピクト語、ブルシャスキー語、果てはアイヌ語との関連説まで唱えられてきたが、いずれも専門家の間で受け入れられていない。</p>
+  <p>2021年の社会言語学調査では、16歳以上の話者は約<strong>81万人</strong>、さらにバスク語を理解はできるが話すのはそれほど得意でない人が43万人いた。幼い子どもは数に入っていないので、実際の総数はもっと多い。話者はスペイン側のビスカヤ、ギプスコア、アラバ、ナバラと、フランス側のラブール、下ナバラ、スールに分布する。系統的には<strong>孤立言語</strong>で、親縁関係が証明された言語はない。2世紀にわたり、イベリア語、ベルベル語、コーカサス諸語、エトルリア語、ピクト語、ブルシャスキー語、果てはアイヌ語との関連説まで唱えられてきたが、いずれも専門家の間で受け入れられていない。</p>
   
-  <p>もっとも有力な歴史的つながりは、ガリア南西部のローマ期の石碑に刻まれた約200の人名と約60の神名から知られる<strong>アクィタニア語</strong>である。<em>NESCATO</em> は現代バスク語の <em>neskato</em>「少女」、<em>CISON</em> は <em>gizon</em>「男」、<em>SEMBE-</em> は <em>seme</em>「息子」と驚くほどよく対応する。両者が近縁であることに専門家の異論はないが、どれほど近いかについては意見が分かれる。トラスクはアクィタニア語をほぼ直系の祖先とみなし、姉妹言語とみる研究者もいる。いずれにせよ、このつながりによってバスク語の文献記録は少なくとも2000年遡る。さらに広い<strong>ヴァスコン基層</strong>がかつて西欧全体を覆っていた、というテオ・フェネマン説は依然として論争中である。</p>
+  <p>もっとも有力な歴史的つながりは、ガリア南西部のローマ期の石碑に刻まれた約200の人名と約60の神名から知られる<strong>アクィタニア語</strong>である。<em>NESCATO</em> は現代バスク語の <em>neskato</em>「少女」、<em>CISON</em> は <em>gizon</em>「男」、<em>SEMBE-</em> は <em>seme</em>「息子」とよく対応する。両者が近縁であることに専門家の異論はないが、どれほど近いかについては意見が分かれる。トラスクはアクィタニア語をほぼ直系の祖先とみなし、姉妹言語とみる研究者もいる。いずれにせよ、このつながりによってバスク語の文献記録は少なくとも2000年遡る。テオ・フェネマンはさらに、バスク語はかつて西欧全体を覆っていた<strong>ヴァスコン基層</strong>の子孫だと唱えた。こちらははるかに異論が多い。</p>
+
+  <p>文法の特徴をいくつか挙げる。</p>
   
   <ul>
     <li><strong>能格・絶対格体系。</strong> 他動詞の主語に <em>-k</em> という接辞をつけ、目的語や自動詞の主語は無標で表す。ヨーロッパでは稀だが世界的には珍しくない類型。</li>
@@ -796,7 +800,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="one" data-code="eu">🔢 バスク語の「一」</button>
   </div>
   
-  <p>バスク語は20世紀に消滅の危機に瀕した。フランコ独裁政権下（1939–1975）では、バスク語は学校や公の場から締め出され、地域言語を教えた教師は処罰され、1938年からはスペイン語以外の言語の名前で新生児を登録することができなくなった。標準化運動<strong>エウスカラ・バトゥア</strong>（「統一バスク語」）が始まったのはフランコ政権下、1968年のアランツァツ会議である。バスク語アカデミー <em>Euskaltzaindia</em> と言語学者<strong>コルド・ミチェレナ</strong>が主導し、ビスカヤ、ギプスコア、ナバラ、ラプルディ、スベロアといった分岐方言を一つの書記標準にまとめあげた。フランコの死より前から、非公式のバスク語学校<em>イカストラ</em>がバスク語で授業をしていたが、公立学校や行政でこの言語を使えるようになったのは1975年以降のことである。</p>
+  <p>バスク語は20世紀に消滅の危機に瀕した。フランコ独裁政権下（1939–1975）では、バスク語は学校や公の場から締め出され、地域言語を教えた教師は処罰され、1938年からはスペイン語以外の言語の名前で新生児を登録できなくなった。標準化運動<strong>エウスカラ・バトゥア</strong>（「統一バスク語」）が始まったのはフランコ政権下、1968年のアランツァツ会議である。バスク語アカデミー <em>Euskaltzaindia</em> と言語学者<strong>コルド・ミチェレナ</strong>が主導し、ビスカヤ、ギプスコア、ナバラ、ラプルディ、スベロアといった分岐方言を一つの書記標準にまとめあげた。フランコの死より前から、非公式のバスク語学校<em>イカストラ</em>がバスク語で授業をしていたが、公立学校や行政でこの言語を使えるようになったのは1975年以降のことである。</p>
   
   <blockquote>「言語は、知らない者が学ばないから失われるのではない。知っている者が話さなくなるから失われるのだ」── ホシェアン・アルツェ</blockquote>
   
@@ -839,13 +843,13 @@ const TRIVIA_ARTICLES = [
   
   <blockquote><em>mu-na-(n)-dù</em> — "he built (it) for him" (literally: ventive <em>mu-</em> + "for him" <em>-na-</em> + "he" <em>-n-</em> + "build" <em>dù</em>), the closing formula of many royal building inscriptions, where a king records the temple he built for his god</blockquote>
   
-  <p>Writing began as accountancy. The earliest tablets — the so-called <strong>proto-cuneiform</strong> of Uruk IV (c. 3200 BCE) — are receipts and ration lists: pictographs for sheep, beer, oil, with numbers counted in several systems, one of them sexagesimal (base 60), the ancestor of our 60-minute hour. Over the following centuries the pictographs were simplified into wedge-shaped impressions (and at some point turned 90 degrees on the tablet), and gained a phonetic dimension via the <strong>rebus principle</strong>: a sign for an object came to also stand for the sound of its name. Once a writing system can spell sounds, it can spell anything, and by 2600 BCE Sumerian scribes were writing literature, law, and prayer.</p>
+  <p>Writing began as accountancy. The earliest tablets, the so-called <strong>proto-cuneiform</strong> of Uruk IV (c. 3200 BCE), are receipts and ration lists. They use pictographs for sheep, beer and oil, and count in several number systems. One of them is sexagesimal (base 60), the ancestor of our 60-minute hour. Over the following centuries the pictographs were simplified into wedge-shaped impressions (and at some point turned 90 degrees on the tablet), and gained a phonetic dimension via the <strong>rebus principle</strong>: a sign for an object came to also stand for the sound of its name. Once a writing system can spell sounds, it can spell anything, and by 2600 BCE Sumerian scribes were writing literature, law, and prayer.</p>
   
   <ul>
     <li><strong>The Kish tablet</strong> (sometimes dated as early as c. 3500 BCE, but now usually placed in the Late Uruk period, c. 3200–3000 BCE) and the accounting tablet W 9578,a from Uruk (Uruk IV, c. 3350–3200 BCE) are among the earliest known examples of writing.</li>
     <li><strong>The Instructions of Shuruppak</strong> (c. 2500 BCE) are among the oldest surviving works of literature.</li>
     <li><strong>The Code of Ur-Nammu</strong> (c. 2100 BCE), the oldest known law code, predates Hammurabi by three centuries, and was written in Sumerian.</li>
-    <li><strong>Enheduanna</strong> (c. 2285 BCE), an Akkadian princess and high priestess of the moon god Nanna, is traditionally counted the earliest named author in human history — though the Sumerian hymns to Inanna that bear her name survive only in copies made some five centuries later, and Assyriologists remain divided over whether she composed them.</li>
+    <li><strong>Enheduanna</strong> (c. 2285 BCE), an Akkadian princess and high priestess of the moon god Nanna, is traditionally counted the earliest named author in human history. The Sumerian hymns to Inanna that bear her name, however, survive only in copies made some five centuries later, and Assyriologists remain divided over whether she composed them.</li>
   </ul>
   
   <div class="trivia-actions">
@@ -855,7 +859,7 @@ const TRIVIA_ARTICLES = [
   
   <p>By around 2000 BCE, after the fall of the Third Dynasty of Ur, Sumerian appears to have died out as anybody's mother tongue, displaced by the Semitic Akkadian of the Sumerians' northern neighbours. But it didn't stop being written. For nearly two thousand more years, Sumerian was kept alive in scribal schools (the <em>edubba</em>, "tablet house") as the prestige language of religion, scholarship, divination, and astronomy — the cuneiform world's Latin. Babylonian and Assyrian scribes copied Sumerian texts down into the 1st century BCE, the last datable Sumerian-language tablets postdating Alexander the Great.</p>
   
-  <p>The language was forgotten entirely after the death of cuneiform itself, around the 1st century CE. It re-entered human memory only in the 19th century, when <strong>Henry Rawlinson</strong>, <strong>Edward Hincks</strong> and <strong>Jules Oppert</strong> — three of the decipherers of cuneiform — realized that the bilingual lexical lists they were reading recorded not just Akkadian but an older, non-Semitic language behind it. Oppert proposed the name "Sumerian" in January 1869, taking it from the Akkadian royal title "King of Sumer and Akkad". (The Sumerians' own name for their land was <em>ki-en-gi(-r)</em>.)</p>
+  <p>The language was forgotten entirely after the death of cuneiform itself, around the 1st century CE. It re-entered human memory only in the 19th century, when <strong>Henry Rawlinson</strong>, <strong>Edward Hincks</strong> and <strong>Jules Oppert</strong> — three of the decipherers of cuneiform — realized that the bilingual lexical lists they were reading recorded two languages: Akkadian and an older, non-Semitic language behind it. Oppert proposed the name "Sumerian" in January 1869, taking it from the Akkadian royal title "King of Sumer and Akkad". (The Sumerians' own name for their land was <em>ki-en-gi(-r)</em>.)</p>
   
   <p>Not everyone was convinced. From 1874 the orientalist <strong>Joseph Halévy</strong> argued that "Sumerian" was no language at all but a secret code invented by Babylonian priests, and leading Assyriologists argued over it for years. Friedrich Delitzsch backed Halévy from 1885 and abandoned the idea only in 1897.</p>
   
@@ -870,7 +874,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="31.32" data-lng="45.64" data-zoom="7" data-label="ウルク">𒀭 ウルクへ飛ぶ</button>
   </div>
   
-  <p>シュメール語は<strong>孤立言語</strong>であり、1世紀にわたる研究にもかかわらず親縁関係が証明された言語は一つもない。隣接していたセム系アッカド語とも印欧語族ともドラヴィダ語族ともコーカサス諸語とも結びつかない。型としては<strong>膠着語</strong>かつおおむね<strong>能格</strong>で、動詞語根の前後に決まったスロットで形態素を積み重ねて意味を作る。たとえば <em>mu-na-(n)-dù</em>「彼は（それを）彼のために建てた」は、方向の <em>mu-</em>＋「彼のために」<em>-na-</em>＋「彼が」<em>-n-</em>＋「建てる」<em>dù</em> と分析される。王が神のために建てた神殿を記録する、数多くの王の建築碑文を締めくくる決まり文句だ。</p>
+  <p>シュメール語は<strong>孤立言語</strong>である。1世紀にわたって探されてきたが、親縁関係が証明された言語は一つもない。隣接していたセム系アッカド語とも印欧語族ともドラヴィダ語族ともコーカサス諸語とも結びつかない。型としては<strong>膠着語</strong>かつおおむね<strong>能格</strong>で、動詞語根の前後に決まったスロットで形態素を積み重ねて意味を作る。たとえば <em>mu-na-(n)-dù</em>「彼は（それを）彼のために建てた」は、方向の <em>mu-</em>＋「彼のために」<em>-na-</em>＋「彼が」<em>-n-</em>＋「建てる」<em>dù</em> と分析される。王が神のために建てた神殿を記録する、数多くの王の建築碑文を締めくくる決まり文句だ。</p>
   
   <p>文字は<strong>会計</strong>として始まった。最古層の粘土板（ウルクIV期、紀元前3200年頃）の<strong>原楔形文字</strong>は、羊・ビール・油を表す絵文字と、いくつもの数え方の体系で数を記した領収書や配給簿である。その一つが60進法で、現在の「1時間＝60分」の祖先にあたる。その後の数世紀で絵文字は楔形の刻印へと簡略化され（どこかの時点で、粘土板の上で90度回転もした）、<strong>レブス原理</strong>（物を表す記号が、その物の名の音も表すようになること）によって音も書けるようになった。音を綴れるようになった文字は、何でも書ける。紀元前2600年頃には、シュメールの書記は文学・法・祈りを記し始めた。</p>
   
@@ -888,11 +892,11 @@ const TRIVIA_ARTICLES = [
   
   <p>紀元前2000年頃、ウル第三王朝の崩壊後、シュメール語は母語としては消滅したとみられ、北方のセム系アッカド語に取って代わられた。だが、書き言葉としては使われ続けた。続く約2000年間、シュメール語は書記学校 <em>edubba</em>（「粘土板の家」）で教えられ、宗教・学問・占い・天文の威信言語、いわば楔形文字世界のラテン語として生き続けた。バビロニア人やアッシリア人の書記は紀元前1世紀までシュメール語文書を書写し、確実な年代を持つ最後のシュメール語板はアレクサンドロス大王より後にまで及ぶ。</p>
   
-  <p>楔形文字そのものが紀元1世紀頃に絶えると、シュメール語も人類の記憶から完全に消えた。再発見されたのは19世紀、楔形文字解読者の<strong>ヘンリー・ローリンソン</strong>、<strong>エドワード・ヒンクス</strong>、<strong>ジュール・オペール</strong>が、バイリンガル語彙表の背後にアッカド語ではない、より古い非セム系言語があると気づいた時である。1869年1月、オペールは王号「シュメールとアッカドの王」に含まれるアッカド語の地名から「Sumerian（シュメール語）」という名を提案した。シュメール人自身は自分たちの土地を <em>ki-en-gi(-r)</em> と呼んでいた。</p>
+  <p>楔形文字そのものが紀元1世紀頃に絶えると、シュメール語も人類の記憶から完全に消えた。再発見されたのは19世紀である。楔形文字解読者の<strong>ヘンリー・ローリンソン</strong>、<strong>エドワード・ヒンクス</strong>、<strong>ジュール・オペール</strong>が、読んでいたバイリンガル語彙表の背後に、アッカド語ではない、より古い非セム系言語があることに気づいた。1869年1月、オペールは王号「シュメールとアッカドの王」に含まれるアッカド語の地名から「Sumerian（シュメール語）」という名を提案した。シュメール人自身は自分たちの土地を <em>ki-en-gi(-r)</em> と呼んでいた。</p>
 
   <p>誰もが納得したわけではない。1874年から東洋学者<strong>ジョゼフ・アレヴィ</strong>は、「シュメール語」など言語ではなく、バビロニアの神官が発明した秘密の暗号だと主張し、名だたるアッシリア学者たちが何年にもわたって論争した。フリードリヒ・デーリッチュは1885年からアレヴィを支持し、その説を捨てたのはようやく1897年のことだった。</p>
   
-  <p>現代では、電子版ペンシルバニア・シュメール語辞典（ePSD）と、オックスフォードの<strong>シュメール文学電子テキスト・コーパス</strong>（ETCSL）により、人類最古の詩をスマートフォンで読める。シュメール語版『ギルガメシュと天の牡牛』など、後の『ギルガメシュ叙事詩』の祖型は、人類が書き残した最古級の物語のひとつであり、いまも翻訳が続いている。</p>
+  <p>現代では、電子版ペンシルバニア・シュメール語辞典（ePSD）と、オックスフォードの<strong>シュメール文学電子テキスト・コーパス</strong>（ETCSL）を使えば、人類最古の詩をスマートフォンで読める。シュメール語版『ギルガメシュと天の牡牛』など、後の『ギルガメシュ叙事詩』の祖型は、人類が書き残した最古級の物語のひとつであり、いまも翻訳が続いている。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>楔形文字（ウルクの絵文字ではなく後代の標準字形）</caption><tr><th>文字</th><th>読み</th><th>意味</th></tr><tr><td class="g" lang="sux">𒀀</td><td><em>a</em></td><td>水</td></tr><tr><td class="g" lang="sux">𒂍</td><td><em>e<sub>2</sub></em></td><td>家</td></tr><tr><td class="g" lang="sux">𒀭</td><td><em>an</em> / <em>diĝir</em></td><td>天；神</td></tr><tr><td class="g" lang="sux">𒋾</td><td><em>ti</em></td><td>「矢」。レブス原理で til「生命」も表す</td></tr><tr><td class="g" lang="sux">𒆠𒂗𒄀</td><td><em>ki-en-gi(-r)</em></td><td>シュメール（シュメール人自身による土地の名）</td></tr><tr><td class="g" lang="sux">𒅴𒂠</td><td><em>eme-gir<sub>15</sub></em></td><td>シュメール語（「土地の言葉」）</td></tr><tr><td class="g" lang="sux">𒈬𒈾𒆕</td><td><em>mu-na-dù</em></td><td>「彼は（それを）彼のために建てた」</td></tr></table></div>
         `,
       },
@@ -924,14 +928,14 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>Before Rome was Rome, the dominant power in central Italy was the <strong>Etruscan</strong> civilization: by tradition a league of twelve cities between the Arno and the Tiber, home to master metalworkers and sea-traders. Roman writers credited them with the toga, the triumph and much of Rome's religious ritual. They also left behind one of archaeology's strangest gifts: a language we can <em>read aloud</em> letter for letter, but only partially understand.</p>
+  <p>Before Rome was Rome, the dominant power in central Italy was the <strong>Etruscan</strong> civilization: by tradition a league of twelve cities between the Arno and the Tiber, home to master metalworkers and sea-traders. Roman writers credited them with the toga, the triumph and much of Rome's religious ritual. They also left a language we can <em>read aloud</em> letter for letter but only partly understand.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="ett" data-zoom="6">🌍 Show Etruscan on the map</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="42.4" data-lng="11.9" data-zoom="7">𐌀 Fly to Etruria</button>
   </div>
   
-  <p>Etruscan is written in an <strong>alphabet borrowed from Euboean Greek</strong> around 700 BCE — the very same western Greek alphabet that, passed through Etruscan hands to the Romans, gave the world the Latin letters you are reading right now. The Etruscan detour left a fingerprint: Etruscan had no b, d or g sounds, so the Greek gamma came to be used for a k-sound, which is why Latin C stands for /k/. Early Latin wrote both /k/ and /g/ with C, a habit still visible in the abbreviation C. for the name Gaius. Because the script is alphabetic and well understood, every inscription can be phonetically transcribed. The trouble is the <strong>language behind the script</strong>: Etruscan is not Indo-European, not Semitic, not Italic, not anything else with living relatives. The only widely-accepted relatives are two heavily fragmentary languages — <strong>Raetic</strong> (in the Alps) and <strong>Lemnian</strong> (on the Aegean island of Lemnos, attested in the 6th century BCE stele of Kaminia) — together forming the small <strong>Tyrsenian</strong> family.</p>
+  <p>Etruscan is written in an <strong>alphabet borrowed from Euboean Greek</strong> around 700 BCE. The Romans took this western Greek alphabet over from the Etruscans, and it became the Latin alphabet you are reading now. The Etruscan detour left a fingerprint: Etruscan had no b, d or g sounds, so the Greek gamma came to be used for a k-sound, which is why Latin C stands for /k/. Early Latin wrote both /k/ and /g/ with C, a habit still visible in the abbreviation C. for the name Gaius. Because the script is alphabetic and well understood, every inscription can be phonetically transcribed. The trouble is the <strong>language behind the script</strong>: Etruscan is not Indo-European, not Semitic, not Italic, not anything else with living relatives. Its only widely accepted relatives are two heavily fragmentary languages: <strong>Raetic</strong> in the Alps and <strong>Lemnian</strong> on the Aegean island of Lemnos, attested on the 6th-century BCE stele of Kaminia. Together they form the small <strong>Tyrsenian</strong> family.</p>
   
   <p>Roughly <strong>13,000 inscriptions</strong> are known, the great majority short and funerary: who is buried here, how old they were, who their parents and spouse were. Repetitive formulae like <em>mi larthia</em> "I am of Larth" are easy. Anything beyond name, family, and number is hard. A handful of longer texts are the keys to whatever we do understand:</p>
   
@@ -946,12 +950,12 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="one" data-code="ett">🔢 See Etruscan "One"</button>
   </div>
   
-  <p>What we <em>do</em> know is surprising. Etruscan has the numerals <em>thu, zal, ci, huth, mach, śa</em> for 1–6 — though scholars still argue over which word is 4 and which is 6. The clue is a lone pair of ivory dice from Tuscania in northern Lazio that write the numbers as words instead of dots, with <em>thu</em> opposite <em>huth</em>, <em>zal</em> opposite <em>mach</em>, and <em>ci</em> opposite <em>śa</em>. A 2011 study of 91 Etruscan dice found 3 and 4 always on opposite faces, so if <em>ci</em> is 3, <em>śa</em> should be 4 and <em>huth</em> 6. Etruscan declines nouns by case (genitive in <em>-s</em> or <em>-l</em>, ablative in <em>-is</em>), conjugates verbs for past and present (<em>-ce</em> past, <em>-e</em> present), and has a striking system of <strong>nominal phrase suffixes that stack</strong>: a noun marked for genitive can take a second genitive on top. Only a few hundred words are understood with any confidence (the exact count depends on how forms and expressions are counted); the rest of the lexicon, including most of the Liber Linteus's ritual technical terms, is contextual guesswork.</p>
+  <p>Etruscan has the numerals <em>thu, zal, ci, huth, mach, śa</em> for 1–6 — though scholars still argue over which word is 4 and which is 6. The clue is a lone pair of ivory dice from Tuscania in northern Lazio that write the numbers as words instead of dots, with <em>thu</em> opposite <em>huth</em>, <em>zal</em> opposite <em>mach</em>, and <em>ci</em> opposite <em>śa</em>. A 2011 study of 91 Etruscan dice found 3 and 4 always on opposite faces, so if <em>ci</em> is 3, <em>śa</em> should be 4 and <em>huth</em> 6. Etruscan declines nouns by case (genitive in <em>-s</em> or <em>-l</em>, ablative in <em>-is</em>), and conjugates verbs for past and present (<em>-ce</em> past, <em>-e</em> present). Its <strong>nominal phrase suffixes stack</strong>: a noun marked for genitive can take a second genitive on top. Only a few hundred words are understood with any confidence (the exact count depends on how forms and expressions are counted); the rest of the lexicon, including most of the Liber Linteus's ritual technical terms, is contextual guesswork.</p>
   
   <p>Modern Etruscan studies were essentially founded by the Italian archaeologist <strong>Massimo Pallottino</strong> (1909–1995), whose <em>Etruscologia</em> (first published 1942, revised through a seventh edition in 1984) reset the field. Instead of hunting for a long-lost relative and translating by sound-alike words, Pallottino combined every kind of evidence: patterns within the Etruscan texts themselves, bilinguals, the pictures that accompany inscriptions, and the glosses of Roman writers. Progress would come one inscription at a time.</p>
   
 
-<p>By the 1st century CE, Etruscan was dying. The emperor Claudius (10 BCE–54 CE), whose first wife Plautia Urgulanilla came from an Etruscan family, wrote a now-lost 20-volume history of the Etruscans, the <em>Tyrrhenika</em>, and may have been among the last Romans able to read the language. Within a few generations it had slipped out of living memory. A few words survive in our own mouths: Latin <em>persona</em> "mask", the ancestor of English <em>person</em>, probably comes from Etruscan <em>phersu</em>. For the rest we have 13,000 inscriptions and one ritually-wrapped mummy as the field notebook of a civilization that taught Rome how to be Rome.</p>
+<p>By the 1st century CE, Etruscan was dying. The emperor Claudius (10 BCE–54 CE), whose first wife Plautia Urgulanilla came from an Etruscan family, wrote a now-lost 20-volume history of the Etruscans, the <em>Tyrrhenika</em>, and may have been among the last Romans able to read the language. Within a few generations it had slipped out of living memory. A few words survive in our own mouths: Latin <em>persona</em> "mask", the ancestor of English <em>person</em>, probably comes from Etruscan <em>phersu</em>. Apart from such loans, what survives of the language is 13,000 inscriptions and the linen wrapped around one mummy.</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Etruscan numerals 1–6 in Etruscan letters (shown left to right)</caption><tr><th>Etruscan</th><th>Transliteration</th><th>Value</th></tr><tr><td class="g" lang="ett">𐌈𐌖</td><td><em>thu</em></td><td>1</td></tr><tr><td class="g" lang="ett">𐌆𐌀𐌋</td><td><em>zal</em></td><td>2</td></tr><tr><td class="g" lang="ett">𐌂𐌉</td><td><em>ci</em></td><td>3</td></tr><tr><td class="g" lang="ett">𐌇𐌖𐌈</td><td><em>huth</em></td><td>6 (older view: 4)</td></tr><tr><td class="g" lang="ett">𐌌𐌀𐌙</td><td><em>mach</em></td><td>5</td></tr><tr><td class="g" lang="ett">𐌑𐌀</td><td><em>śa</em></td><td>4 (older view: 6)</td></tr></table></div>
         `,
         ja: `
@@ -962,7 +966,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="42.4" data-lng="11.9" data-zoom="7">𐌀 エトルリアへ飛ぶ</button>
   </div>
   
-  <p>エトルリア語は、紀元前700年頃に<strong>エウボイア式ギリシャ文字</strong>を借りて表記された。これがエトルリア人を経てローマに伝わり、ラテン文字の元になった。エトルリア語を経由したことは、ラテン文字に痕跡を残した。エトルリア語には b・d・g の音がなかったため、ギリシャ文字のガンマが k の音に使われるようになったのだ。ラテン文字の C が /k/ を表すのはそのためである。初期のラテン語は /k/ も /g/ も C で書いており、その名残は、人名ガイウスを C. と略す習慣に今も見られる。文字はアルファベットで、よく理解されているので、どんな碑文も声に出して読むことができる。問題は文字の<strong>背後にある言語</strong>のほうだ──エトルリア語は印欧語族でも、セム語族でも、イタリック語派でもなく、生きた親戚を持つどの系統にも属さない。広く認められている近縁言語は、アルプスの<strong>ラエティア語</strong>とエーゲ海レムノス島で紀元前6世紀のカミニア碑文に残る<strong>レムノス語</strong>のみで、これらを合わせて<strong>テュルセノイ語族</strong>と呼ばれる。</p>
+  <p>エトルリア語は、紀元前700年頃に<strong>エウボイア式ギリシャ文字</strong>を借りて表記された。これがエトルリア人を経てローマに伝わり、ラテン文字の元になった。エトルリア語を経由したことは、ラテン文字に痕跡を残した。エトルリア語には b・d・g の音がなかったため、ギリシャ文字のガンマが k の音に使われるようになったのだ。ラテン文字の C が /k/ を表すのはそのためである。初期のラテン語は /k/ も /g/ も C で書いており、その名残は、人名ガイウスを C. と略す習慣に今も見られる。文字はアルファベットで、よく理解されているので、どんな碑文も声に出して読める。問題は文字の<strong>背後にある言語</strong>のほうだ。エトルリア語は印欧語族でも、セム語族でも、イタリック語派でもなく、生きた親戚を持つどの系統にも属さない。広く認められている近縁言語は、アルプスの<strong>ラエティア語</strong>とエーゲ海レムノス島で紀元前6世紀のカミニア碑文に残る<strong>レムノス語</strong>のみで、これらを合わせて<strong>テュルセノイ語族</strong>と呼ばれる。</p>
   
   <p>現存碑文は約<strong>13,000点</strong>、その大半は短い墓碑で、「ここに誰が葬られている」「何歳だった」「親と配偶者は誰か」を記すだけだ。<em>mi larthia</em>「私はラルトのものだ」のような決まり文句は分かる。だが名前・家系・数を超えると途端に難しくなる。解読の鍵を握るのは、ほんのわずかな長文資料だ。</p>
   
@@ -977,13 +981,13 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="one" data-code="ett">🔢 エトルリア語の「一」</button>
   </div>
   
-  <p>分かっている部分も意外と多い。1から6を表す数詞 <em>thu, zal, ci, huth, mach, śa</em> は知られているが、どれが4でどれが6かをめぐって、学者の意見はいまも割れている。手がかりは、ラツィオ州北部のトゥスカニアで出土した象牙のサイコロ一対だ。数を点ではなく語で書いた唯一の例で、<em>thu</em> の裏が <em>huth</em>、<em>zal</em> の裏が <em>mach</em>、<em>ci</em> の裏が <em>śa</em> になっている。2011年に91個のエトルリアのサイコロを調べた研究では、3と4は必ず向かい合う面にあった。だとすれば、<em>ci</em> が3なら <em>śa</em> は4、<em>huth</em> は6ということになる。エトルリア語は名詞を格変化させ（属格 <em>-s/-l</em>、奪格 <em>-is</em>）、動詞を時制変化させ（過去 <em>-ce</em>、現在 <em>-e</em>）、名詞句接辞を<strong>積み重ねる</strong>独特な体系を持つ──属格に属格をさらにつけられる。ある程度の確信をもって意味がわかる語は数百語ほど（正確な数は語形や表現の数え方による）で、それ以外、特にリーベル・リンテウスの儀礼専門用語の大半は文脈推定に頼っている。</p>
+  <p>1から6を表す数詞 <em>thu, zal, ci, huth, mach, śa</em> は知られているが、どれが4でどれが6かをめぐって、学者の意見はいまも割れている。手がかりは、ラツィオ州北部のトゥスカニアで出土した象牙のサイコロ一対だ。数を点ではなく語で書いた唯一の例で、<em>thu</em> の裏が <em>huth</em>、<em>zal</em> の裏が <em>mach</em>、<em>ci</em> の裏が <em>śa</em> になっている。2011年に91個のエトルリアのサイコロを調べた研究では、3と4は必ず向かい合う面にあった。だとすれば、<em>ci</em> が3なら <em>śa</em> は4、<em>huth</em> は6ということになる。エトルリア語は名詞を格変化させ（属格 <em>-s/-l</em>、奪格 <em>-is</em>）、動詞を時制変化させる（過去 <em>-ce</em>、現在 <em>-e</em>）。名詞句接辞は<strong>積み重ねる</strong>ことができ、属格の名詞にさらに属格がつく。ある程度の確信をもって意味がわかる語は数百語ほど（正確な数は語形や表現の数え方による）で、それ以外、特にリーベル・リンテウスの儀礼専門用語の大半は文脈推定に頼っている。</p>
   
   <p>現代エトルリア学を実質的に確立したのはイタリアの考古学者<strong>マッシモ・パッロッティーノ</strong>（1909–1995）である。1942年初版、1984年の第7版まで改訂を重ねた著書『Etruscologia』で、この分野を仕切り直した。失われた親戚言語を探し、音の似た語を頼りに訳すのではなく、パッロッティーノはあらゆる種類の証拠を組み合わせた。エトルリア語テキスト内部のパターン、二言語碑文、碑文に添えられた絵、そしてローマの著述家たちが書き残した語釈。進歩は、碑文を一つずつ積み重ねることでしか得られない、というわけだ。</p>
   
   
   
-  <p>紀元1世紀にはエトルリア語は絶滅へ向かっていた。最初の妻プラウティア・ウルグラニッラがエトルリア系の家の出だった皇帝クラウディウス（紀元前10–紀元54）は、エトルリア史20巻『テュッレーニカ』（散逸）を著した。彼はこの言語を読めた最後のローマ人の一人だったかもしれない。それから数世代のうちに、言語は人々の記憶から消えた。わずかな語は今も私たちの口に残っている。英語 <em>person</em> の祖先であるラテン語 <em>persona</em>「仮面」は、おそらくエトルリア語の <em>phersu</em> に由来する。ほかに残ったのは、13,000の碑文と、布に巻かれた一体のミイラだけ。ローマに「ローマであること」を教えた文明の記録は、それで全部だ。</p>
+  <p>紀元1世紀にはエトルリア語は絶滅へ向かっていた。最初の妻プラウティア・ウルグラニッラがエトルリア系の家の出だった皇帝クラウディウス（紀元前10–紀元54）は、エトルリア史20巻『テュッレーニカ』（散逸）を著した。彼はこの言語を読めた最後のローマ人の一人だったかもしれない。それから数世代のうちに、言語は人々の記憶から消えた。わずかな語は今も私たちの口に残っている。英語 <em>person</em> の祖先であるラテン語 <em>persona</em>「仮面」は、おそらくエトルリア語の <em>phersu</em> に由来する。ほかに残ったのは、13,000の碑文と、一体のミイラを包んでいた亜麻布だけである。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>エトルリア文字で書いた数詞1〜6（左から右へ表示）</caption><tr><th>エトルリア文字</th><th>翻字</th><th>数</th></tr><tr><td class="g" lang="ett">𐌈𐌖</td><td><em>thu</em></td><td>1</td></tr><tr><td class="g" lang="ett">𐌆𐌀𐌋</td><td><em>zal</em></td><td>2</td></tr><tr><td class="g" lang="ett">𐌂𐌉</td><td><em>ci</em></td><td>3</td></tr><tr><td class="g" lang="ett">𐌇𐌖𐌈</td><td><em>huth</em></td><td>6（旧説では4）</td></tr><tr><td class="g" lang="ett">𐌌𐌀𐌙</td><td><em>mach</em></td><td>5</td></tr><tr><td class="g" lang="ett">𐌑𐌀</td><td><em>śa</em></td><td>4（旧説では6）</td></tr></table></div>
         `,
       },
@@ -1015,13 +1019,17 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>About 1,200 km east of mainland India, in the Bay of Bengal, lies a small forested island of roughly 60 square kilometres. It is called <strong>North Sentinel Island</strong>, and somewhere inside it live an unknown number of people (Indian census estimates have ranged from 15 to about 100, all counted from offshore) who have resisted sustained contact from outsiders. No usable recording or transcription of their language is publicly available, and it has not been classified with confidence.</p>
+  <p>About 1,200 km east of mainland India, in the Bay of Bengal, lies a small forested island of roughly 60 square kilometres. It is called <strong>North Sentinel Island</strong>. An unknown number of people live there, and they have resisted sustained contact from outsiders. Indian census estimates of their number have ranged from 15 to about 100, all counted from offshore. No usable recording or transcription of their language is publicly available, and it has not been classified with confidence.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="11.55" data-lng="92.24" data-zoom="8">🗺️ Fly to North Sentinel Island</button>
   </div>
   
-  <p>The Sentinelese are one of the <strong>Andamanese</strong> peoples — believed to descend from one of the earliest <em>Out of Africa</em> human dispersals that may have reached the Andamans tens of thousands of years ago. No Sentinelese has ever given a DNA sample; but genetic studies of their neighbours the Onge and Jarawa place those groups among the most long-isolated populations on the planet, and the Sentinelese are presumed to share that history. Their neighbours on the wider archipelago — the Great Andamanese, the Onge of Little Andaman, and the Jarawa of South and Middle Andaman — speak languages that fall into <strong>two unrelated families</strong>: Great Andamanese, and the smaller Ongan family (Onge + Jarawa). Because their canoes, bows and material culture resemble those of the Onge and Jarawa, Sentinelese is usually presumed to be an Ongan language. Attempts to actually talk, though, have found no common ground. In the 1880s Portman's Onge companion Tomiti said the Sentinelese spoke a language he could not understand; Onge visitors on later expeditions recognised nothing either; and in 2001 census enumerators tried out Jarawa words, which met no response. Whatever its relatives, Sentinelese is not understood by speakers of any known Andamanese language.</p>
+  <p>The Sentinelese are one of the <strong>Andamanese</strong> peoples, believed to descend from one of the earliest <em>Out of Africa</em> human dispersals, which reached the Andamans tens of thousands of years ago. No Sentinelese has ever given a DNA sample; but genetic studies of their neighbours the Onge and Jarawa place those groups among the most long-isolated populations on the planet, and the Sentinelese are presumed to share that history.</p>
+  
+  <p>Their neighbours on the wider archipelago — the Great Andamanese, the Onge of Little Andaman, and the Jarawa of South and Middle Andaman — speak languages that fall into <strong>two unrelated families</strong>: Great Andamanese, and the smaller Ongan family (Onge + Jarawa). Because their canoes, bows and material culture resemble those of the Onge and Jarawa, Sentinelese is usually presumed to be an Ongan language.</p>
+  
+  <p>Attempts to talk with the islanders have found no common ground. In the 1880s Portman's Onge companion Tomiti said the Sentinelese spoke a language he could not understand. Onge visitors on later expeditions recognised nothing either, and in 2001 census enumerators tried out Jarawa words, which met no response. Whatever its relatives, Sentinelese is not understood by speakers of any known Andamanese language.</p>
   
   <p>Most documented attempts at contact have failed or ended in violence:</p>
   
@@ -1040,7 +1048,7 @@ const TRIVIA_ARTICLES = [
   
   <p>What little we suspect about how Sentinelese works comes by analogy with its neighbours. Andamanese languages divide the world up by the human body: nouns and adjectives take a prefix chosen by the body part a thing is associated with, by shape or by function, and words for body parts and kin cannot be said without a possessor ("my head", "her mother", never just "head"). It is plausible, but unprovable, that Sentinelese works similarly. The Ethnologue, ISO 639-3, and Glottolog list it (code <em>std</em>, languoid <em>sent1241</em>), but they have almost nothing to put in the entry. Apart from a few shouted words, the only word ever attributed to the language, and that tentatively, is a personal name, <em>Dāūwacho-chégálé-bāī</em>, which Portman noted in the 1880s for a Sentinelese man said to have left the island by canoe years before.</p>
   
-  <p>It is the rarest of linguistic situations: a living, breathing human language, used every day, that we have agreed as a species not to study. Whether that agreement will survive the 21st century is uncertain. For now, the Sentinelese remain the people who will not be interviewed. Their language is the one tongue in this collection that we describe not because we know it, but because we know we don't.</p>
+  <p>Sentinelese is a living language, used every day, that the outside world has agreed not to study. Whether that agreement holds through the 21st century is uncertain. For now, the Sentinelese remain the people who will not be interviewed, and their language is the one in this collection described almost entirely by what is not known about it.</p>
         `,
         ja: `
   <p>インド本土から東に約1,200km、ベンガル湾の中に、面積60平方キロほどの森林に覆われた小島がある。<strong>北センチネル島</strong>と呼ばれるその島には、人数のわからない人々が住んでいる（インドの国勢調査の推計は15人から約100人までと幅があり、いずれも沖合から数えたものだ）。彼らは外部との継続的な接触を拒み続けてきた。これが<strong>センチネル族</strong>である。その言語の実用的な録音や転写は公開されておらず、系統も確かには分類されていない。</p>
@@ -1049,7 +1057,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="11.55" data-lng="92.24" data-zoom="8">🗺️ 北センチネル島へ飛ぶ</button>
   </div>
   
-  <p>センチネル族は<strong>アンダマン諸族</strong>の一支族であり、「出アフリカ」の初期の波の一つに連なる人々が数万年前にアンダマン諸島へ到達したものと考えられている。センチネル族がDNA試料を提供したことは一度もない。だが近隣のオンゲ族とジャラワ族の遺伝学的研究によれば、この二つの集団は地球上でもっとも長く孤立してきた人々に数えられ、センチネル族もその歴史を共有していると推定されている。同じ諸島の隣人──大アンダマン人、リトル・アンダマンのオンゲ族、南／中アンダマンのジャラワ族──が話す言語は、互いに無関係な<strong>大アンダマン語族</strong>と<strong>オンガン語族</strong>（オンゲ語＋ジャラワ語）の二つに分類される。カヌーや弓などの物質文化がオンゲ族・ジャラワ族のものに似ていることから、センチネル語はふつうオンガン語族の一員と推定されている。だが実際に言葉を交わそうとした試みでは、通じ合うものは何ひとつ見つからなかった。1880年代、ポートマンに同行したオンゲ族のトミティは、センチネル族は自分にはわからない言葉を話していると言った。その後の探検に加わったオンゲ族の人々も何も聞き分けられず、2001年には国勢調査員がジャラワ語の単語を試してみたが、反応はなかった。系統はどうあれ、既知のどのアンダマン語の話者にも通じない言語だ。</p>
+  <p>センチネル族は<strong>アンダマン諸族</strong>の一つである。その祖先は、「出アフリカ」の初期の波の一つに乗って、数万年前にアンダマン諸島へ到達したと考えられている。センチネル族がDNA試料を提供したことは一度もない。だが近隣のオンゲ族とジャラワ族の遺伝学的研究によれば、この二つの集団は地球上でもっとも長く孤立してきた人々に数えられ、センチネル族もその歴史を共有していると推定されている。</p>
+  
+  <p>同じ諸島の隣人──大アンダマン人、リトル・アンダマンのオンゲ族、南／中アンダマンのジャラワ族──が話す言語は、互いに無関係な<strong>大アンダマン語族</strong>と<strong>オンガン語族</strong>（オンゲ語＋ジャラワ語）の二つに分類される。カヌーや弓などの物質文化がオンゲ族・ジャラワ族のものに似ていることから、センチネル語はふつうオンガン語族の一員と推定されている。</p>
+  
+  <p>だが実際に言葉を交わそうとした試みでは、通じ合うものは何ひとつ見つからなかった。1880年代、ポートマンに同行したオンゲ族のトミティは、センチネル族は自分にはわからない言葉を話していると言った。その後の探検に加わったオンゲ族の人々も何も聞き分けられず、2001年には国勢調査員がジャラワ語の単語を試してみたが、反応はなかった。系統はどうあれ、既知のどのアンダマン語の話者にも通じない言語だ。</p>
   
   <p>記録に残る接触の試みは、たいてい失敗か流血に終わった。</p>
   
@@ -1068,7 +1080,7 @@ const TRIVIA_ARTICLES = [
   
   <p>センチネル語の仕組みについて推測できることは、近隣の言語からの類推に頼るしかない。アンダマン諸語は、世界を人間の体を基準に分類する。名詞や形容詞につく接頭辞は、そのものが形や働きの上でどの体の部位と結びつくかによって選ばれる。また、体の部位や親族を表す語は、持ち主を示さずには言えない（「私の頭」「彼女の母」とは言えても、ただの「頭」とは言えない）。センチネル語も同じような仕組みである可能性は十分あるが、証明する手段はない。Ethnologue、ISO 639-3、Glottolog はセンチネル語を「<em>std</em>／sent1241」として登録しているが、そこに書き込めることはほとんどない。島民が叫んだいくつかの語を除けば、この言語のものとされるのは、暫定的なものではあるが、ある人名ひとつしかない。<em>Dāūwacho-chégálé-bāī</em>──何年も前にカヌーで島を去ったとされるセンチネル族の男性の名として、ポートマンが1880年代に書き留めたものだ。</p>
   
-<p>インド政府は接触を禁じ、感染症や外部からの暴力から共同体を守る方針を採っている。そのため、センチネル語には公開された実用的な録音・転写資料がなく、近隣のアンダマン諸語との関係も確認されていない。資料の欠如は研究上の空白であると同時に、接触を試みないという保護方針の結果でもある。今のところ、センチネル族はインタビューに応じない人々であり続けている。この記事集のなかで、センチネル語だけは、知っているからではなく、知らないと分かっているからこそ取り上げている。</p>
+<p>インド政府が接触を禁じているのは、感染症や外部からの暴力から島の人々を守るためだ。センチネル語に公開された録音も転写もなく、近隣のアンダマン諸語との関係も確かめられていないのは、この保護方針の結果である。毎日話されている生きた言語を、外の世界は調べないと決めた。その取り決めが21世紀を通じて保たれるかどうかは分からない。今のところ、センチネル族はインタビューに応じない人々であり続けている。この記事集でセンチネル語は、分かっていることより分かっていないことで語られる唯一の言語だ。</p>
         `,
       },
       sources: [
@@ -1089,7 +1101,7 @@ const TRIVIA_ARTICLES = [
       tags: ['revival', 'hebrew', 'israel', 'liturgical'],
       title: {
         en: 'Hebrew: an ancient language brought back to everyday life',
-        ja: '日常語として蘇った古代言語、ヘブライ語',
+        ja: 'ヘブライ語：日常語として蘇った古代言語',
       },
       summary: {
         en: 'For many centuries Hebrew continued mainly as a liturgical and literary language rather than a community vernacular. It returned to everyday speech from the late nineteenth century and is now used natively by millions of people.',
@@ -1097,16 +1109,18 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>Somewhere around the <strong>third century CE</strong>, the last households in Roman Palestine in which children grew up hearing Hebrew at the dinner table fell silent. The Mishnah, compiled around 200 CE, is written in a Hebrew that most scholars now think was still a living, spoken language in Judea; but in the following century or two Aramaic replaced it in daily life, and Greek was the language of the cities. For the next 1,700 years, Hebrew survived as the language of the synagogue, the prayer book, the Torah scroll, and the letter from one rabbi to another — a written language used by literate adults, but no child's first words. Then, somehow, that changed. Today Hebrew is spoken by <strong>more than ten million people</strong>, counting fluent and partial speakers, and over six million of them learned it as babies. Smaller-scale revivals exist (Cornish, Manx, Wampanoag), but Hebrew remains the largest-scale and most thoroughly documented case of a language that had ceased to be anyone's mother tongue being brought back to daily community use.</p>
+  <p>Somewhere around the <strong>third century CE</strong>, the last households in Roman Palestine in which children grew up hearing Hebrew at the dinner table fell silent. The Mishnah, compiled around 200 CE, is written in a Hebrew that most scholars now think was still a living, spoken language in Judea; but in the following century or two Aramaic replaced it in daily life, and Greek was the language of the cities. For the next 1,700 years, Hebrew survived as the language of the synagogue, the prayer book, the Torah scroll, and the letter from one rabbi to another — a written language used by literate adults, but no child's first words.</p>
+  
+  <p>That changed in the late nineteenth century. Today Hebrew is spoken by <strong>more than ten million people</strong>, counting fluent and partial speakers, and over six million of them learned it as babies. Smaller-scale revivals exist (Cornish, Manx, Wampanoag), but Hebrew remains the largest-scale and most thoroughly documented case of a language that had ceased to be anyone's mother tongue being brought back to daily community use.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="he" data-zoom="7">🌍 Show Hebrew on the map</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="31.78" data-lng="35.22" data-zoom="9">✡️ Fly to Jerusalem</button>
   </div>
   
-  <p>The single person most associated with the revival is <strong>Eliezer Ben-Yehuda</strong> (1858–1922), born Eliezer Perlman in Luzhki, a Yiddish-speaking village in the Russian Empire's Vilna province (now in Belarus), who emigrated to Ottoman Palestine in 1881 with one obsession: that Jews would only become a nation again if they spoke Hebrew. He made his own household the first laboratory. His son <strong>Itamar Ben-Avi</strong>, born in Jerusalem in 1882, is generally regarded as the <strong>first native speaker of Modern Hebrew in roughly 1,700 years</strong>. Ben-Yehuda forbade any other language in the home; his wife, who didn't speak Hebrew when they married, learned it on the job. Itamar reportedly spoke no language at all until he was around four. Neighbours warned the boy would grow up an idiot, and pious Jews were scandalised that the holy tongue was being used for household chores. Ben-Yehuda didn't relent.</p>
+  <p>The single person most associated with the revival is <strong>Eliezer Ben-Yehuda</strong> (1858–1922). He was born Eliezer Perlman in Luzhki, a Yiddish-speaking village in the Russian Empire's Vilna province (now in Belarus), and emigrated to Ottoman Palestine in 1881 with one obsession: that Jews would only become a nation again if they spoke Hebrew. He made his own household the first laboratory. His son <strong>Itamar Ben-Avi</strong>, born in Jerusalem in 1882, is generally regarded as the <strong>first native speaker of Modern Hebrew in roughly 1,700 years</strong>. Ben-Yehuda forbade any other language in the home; his wife, who didn't speak Hebrew when they married, learned it on the job. Itamar reportedly spoke no language at all until he was around four. Neighbours warned the boy would grow up an idiot, and pious Jews were scandalised that the holy tongue was being used for household chores. Ben-Yehuda didn't relent.</p>
   
-  <p>Ben-Yehuda also waged a vocabulary war. Biblical Hebrew has perhaps 8,000 lemmas — fine for prayer, hopeless for buying a newspaper. So Ben-Yehuda invented words, and so did the writers around him. Many are now plain everyday Israeli speech:</p>
+  <p>Ben-Yehuda also waged a vocabulary war. Biblical Hebrew has perhaps 8,000 dictionary words — fine for prayer, hopeless for buying a newspaper. So Ben-Yehuda invented words, and so did the writers around him. Many are now plain everyday Israeli speech:</p>
   
   <ul>
     <li><strong>milon</strong> (מילון) — "dictionary", from <em>milah</em> "word".</li>
@@ -1116,21 +1130,25 @@ const TRIVIA_ARTICLES = [
     <li><strong>chashmal</strong> (חשמל) — "electricity", a mysterious shining substance in Ezekiel's vision, put to modern use around 1880 by the poet Judah Leib Gordon. The choice was apt: the Greek word behind "electric" means amber, and <em>chashmal</em> has long been read as "amber" too.</li>
   </ul>
   
-  <p>Ben-Yehuda began the gigantic <em>Complete Dictionary of Ancient and Modern Hebrew</em>, 17 volumes in the end. It was completed only in 1959, 37 years after his death, by his widow Hemda, his son Ehud and the scholars they recruited, finally Naftali Herz Tur-Sinai. He also helped found the <strong>Va'ad ha-Lashon ha-Ivrit</strong> (Hebrew Language Committee, 1890), which became today's <strong>Academy of the Hebrew Language</strong> — still the official Israeli body that coins new vocabulary: <em>machshev</em> "computer" (from the root for "think, calculate"), and in 2016 <em>tag hakbatsa</em> for "hashtag".</p>
+  <p>Ben-Yehuda began the gigantic <em>Complete Dictionary of Ancient and Modern Hebrew</em>, 17 volumes in the end. It was completed only in 1959, 37 years after his death, by his widow Hemda, his son Ehud and the scholars they recruited, finally Naftali Herz Tur-Sinai. He also helped found the <strong>Va'ad ha-Lashon ha-Ivrit</strong> (Hebrew Language Committee, 1890), which became today's <strong>Academy of the Hebrew Language</strong>. The Academy is still the official Israeli body that coins new vocabulary, such as <em>machshev</em> "computer" (from the root for "think, calculate") and, in 2016, <em>tag hakbatsa</em> for "hashtag".</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="he">👋 See Hebrew "Hello"</button>
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="he">💧 See Hebrew "Water"</button>
   </div>
   
-  <p>Modern historians of Hebrew (Ghil'ad Zuckermann, Bernard Spolsky and others) are quick to add nuance. Ben-Yehuda was not alone; he was the loudest voice in a wave of teachers, especially the Hebrew-in-Hebrew schoolteachers from the 1890s onward, organized from 1903 in the <strong>Union of Hebrew Teachers</strong>, who switched their classrooms from Yiddish and Russian to Hebrew, building the first generation of fluent users one schoolroom at a time. Zuckermann has argued, controversially, that what was actually born is not strictly "revived Hebrew" but a hybrid he calls <em>Israeli</em>: Hebrew words and word-building on the surface, with much of the sound system and sentence patterns shaped by the revivers' own mother tongues, above all Yiddish, along with Polish, Russian and others. You can hear it in the everyday Israeli "r", pronounced in the throat as in French or German rather than tapped or trilled as in older pronunciations. On his view, native Israelis are heirs both to the Bible and to Yiddish-speaking Eastern Europe.</p>
+  <p>Historians of Hebrew (Ghil'ad Zuckermann, Bernard Spolsky and others) point out that Ben-Yehuda was not alone. He was the loudest voice in a wave of teachers, especially the Hebrew-in-Hebrew schoolteachers from the 1890s onward, organized from 1903 in the <strong>Union of Hebrew Teachers</strong>. They switched their classrooms from Yiddish and Russian to Hebrew and built the first generation of fluent users one schoolroom at a time.</p>
+  
+  <p>Zuckermann goes further, in a view others dispute: what was born, he argues, is not strictly "revived Hebrew" but a hybrid he calls <em>Israeli</em>. Its words and word-building are Hebrew, but much of its sound system and sentence patterns were shaped by the revivers' own mother tongues, above all Yiddish, along with Polish, Russian and others. You can hear it in the everyday Israeli "r", pronounced in the throat as in French or German rather than tapped or trilled as in older pronunciations. On his view, native Israelis are heirs both to the Bible and to Yiddish-speaking Eastern Europe.</p>
   
   <blockquote>"The Jews did not manage to revive the language of Isaiah. It is simply impossible to revive a language as it used to be." — Ghil'ad Zuckermann, quoted by Alex Rawlings in BBC Future, March 2019</blockquote>
   
   <p>By 1922, when Ben-Yehuda died, Hebrew was one of the three official languages of British Mandate Palestine. By 1948 it was the principal language of the newly-founded State of Israel. Today it is used in schools, literature, cinema, technology, shops and playgrounds. No other language is known to have gone from having no native speakers to millions of them. Itamar Ben-Avi, the boy who was not allowed to hear any other language, grew up to edit Hebrew newspapers. Within a lifetime, the language of the prayer book had become the language of playground arguments.</p>
         `,
         ja: `
-  <p>西暦<strong>3世紀</strong>頃、ローマ領パレスチナで、食卓でヘブライ語を聞きながら子供が育つ家庭はついに途絶えた。200年頃に編纂されたミシュナのヘブライ語は、当時のユダヤ地方ではまだ生きた話し言葉だったと、今では多くの学者が考えている。だがその後の1〜2世紀のうちに、日々の暮らしではアラム語がこれに取って代わり、都市ではギリシャ語が使われていた。その後の1,700年間、ヘブライ語はシナゴーグの祈りやトーラーの巻物、ラビ同士の書簡の言葉として生き延びた。読み書きのできる大人が使う書き言葉であり、子どもが最初に覚える言葉ではなかった。ところが、なぜかそれが変わった。今やヘブライ語を話す人は、流暢な話者と部分的な話者を合わせて<strong>1000万人を超え</strong>、そのうち600万人以上が赤ん坊のときに覚えた人々だ。コーンウォール語、マン島語、ワンパノアグ語といった小規模な復興例もあるが、母語話者が絶えた言語が共同体の日常語として戻ってきた事例としては、ヘブライ語が最大規模であり、もっとも詳しく記録されている。</p>
+  <p>西暦<strong>3世紀</strong>頃、ローマ領パレスチナで、食卓でヘブライ語を聞きながら子供が育つ家庭はついに途絶えた。200年頃に編纂されたミシュナのヘブライ語は、当時のユダヤ地方ではまだ生きた話し言葉だったと、今では多くの学者が考えている。だがその後の1〜2世紀のうちに、日々の暮らしではアラム語がこれに取って代わり、都市ではギリシャ語が使われていた。その後の1,700年間、ヘブライ語はシナゴーグの祈りやトーラーの巻物、ラビ同士の書簡の言葉として生き延びた。読み書きのできる大人が使う書き言葉であり、子どもが最初に覚える言葉ではなかった。</p>
+  
+  <p>それが19世紀末に変わった。今やヘブライ語を話す人は、流暢な話者と部分的な話者を合わせて<strong>1000万人を超え</strong>、そのうち600万人以上が赤ん坊のときに覚えた人々だ。コーンウォール語、マン島語、ワンパノアグ語といった小規模な復興例もあるが、母語話者が絶えた言語が共同体の日常語として戻ってきた事例としては、ヘブライ語が最大規模であり、もっとも詳しく記録されている。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="he" data-zoom="7">🌍 地図でヘブライ語を見る</button>
@@ -1156,11 +1174,13 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="he">💧 ヘブライ語の「水」</button>
   </div>
   
-  <p>もっとも、現代の歴史家たち（ギルアド・ツッカーマン、バーナード・スポルスキーら）は、この話に補足を加えるのを忘れない。ベン＝イェフダーは一人で成し遂げたわけではない。1890年代以降、教師たちが次々に教室の言葉をイディッシュ語やロシア語からヘブライ語へ切り替え、1903年には<strong>ヘブライ語教師組合</strong>を結成した。こうした教師たちが、第一世代の流暢な話者を学校単位で育てたのである。さらにツッカーマンは、議論を呼ぶ主張として、生まれたのは厳密には「復活ヘブライ語」ではなく、彼が <em>イスラエル語</em> と呼ぶハイブリッドだと論じている。表面はヘブライ語の単語と造語法だが、音体系や文のパターンの多くは、復興の担い手たち自身の母語、とりわけイディッシュ語と、ポーランド語やロシア語などによって形づくられている、というのだ。母語の影響は、イスラエル人の日常の「r」にも聞き取れる。古い発音のように舌先ではじいたり震わせたりせず、フランス語やドイツ語のように喉の奥で発音するのである。彼の見方では、現代のイスラエル人の母語話者は、聖書の継承者であると同時に、イディッシュ語を話した東欧の継承者でもある。</p>
+  <p>ただし、ヘブライ語の歴史家たち（ギルアド・ツッカーマン、バーナード・スポルスキーら）は、ベン＝イェフダーが一人で成し遂げたわけではないと指摘する。1890年代以降、教師たちが次々に教室の言葉をイディッシュ語やロシア語からヘブライ語へ切り替え、1903年には<strong>ヘブライ語教師組合</strong>を結成した。こうした教師たちが、第一世代の流暢な話者を学校単位で育てた。</p>
+  
+  <p>ツッカーマンはさらに踏み込み、生まれたのは厳密には「復活ヘブライ語」ではなく、彼が <em>イスラエル語</em> と呼ぶハイブリッドだと論じている。この見方には異論もある。表面はヘブライ語の単語と造語法だが、音体系や文のパターンの多くは、復興の担い手たち自身の母語、とりわけイディッシュ語と、ポーランド語やロシア語などによって形づくられている、というのだ。母語の影響は、イスラエル人の日常の「r」にも聞き取れる。古い発音のように舌先ではじいたり震わせたりせず、フランス語やドイツ語のように喉の奥で発音するのである。彼の見方では、現代のイスラエル人の母語話者は、聖書の継承者であると同時に、イディッシュ語を話した東欧の継承者でもある。</p>
   
   <blockquote>「ユダヤ人はイザヤの言語を復活させられたわけではない。言語をかつてのままに復活させることは、そもそも不可能なのだ」── ギルアド・ツッカーマン（BBC Future、2019年3月、アレックス・ローリングスによる記事より）</blockquote>
   
-  <p>ベン＝イェフダーが死去した1922年には、ヘブライ語はイギリス委任統治領パレスチナの公用語の一つになっていた。1948年には建国されたイスラエルの主要な言語となり、今日では学校・映画・ハイテク産業・スーパーの売場・公園の遊具で生きている。母語話者がひとりもいない状態から、何百万人もの母語話者を持つに至った言語は、ほかに知られていない。ほかの言語を一切聞かせてもらえなかった少年イタマル・ベン＝アヴィは、長じてヘブライ語新聞の編集者になった。人ひとりの一生のうちに、祈祷書の言葉は、公園で子どもたちが口げんかする言葉になった。</p>
+  <p>ベン＝イェフダーが死去した1922年には、ヘブライ語はイギリス委任統治領パレスチナの公用語の一つになっていた。1948年には建国されたイスラエルの主要な言語となり、今日では学校でも映画でもハイテク産業でも、スーパーの売場でも公園でも使われている。母語話者がひとりもいない状態から、何百万人もの母語話者を持つに至った言語は、ほかに知られていない。ほかの言語を一切聞かせてもらえなかった少年イタマル・ベン＝アヴィは、長じてヘブライ語新聞の編集者になった。人ひとりの一生のうちに、祈祷書の言葉は、公園で子どもたちが口げんかする言葉になった。</p>
         `,
       },
       sources: [
@@ -1188,16 +1208,18 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>Composed in what is now northwestern Pakistan around <strong>500–400 BCE</strong>, the <strong>Aṣṭādhyāyī</strong> — the "Eight Chapters" of <strong>Pāṇini</strong> — gives a generative description of Sanskrit in just under <strong>4,000 sūtras</strong> (terse aphoristic rules). By Paul Kiparsky's count the whole grammar is 3,981 rules totalling fewer than 10,000 words (editions divide a few rules differently). Linguists including Leonard Bloomfield, Paul Kiparsky, and Noam Chomsky have discussed its formal analysis in relation to later work in linguistics and computer science.</p>
+  <p>Composed in what is now northwestern Pakistan around <strong>500–400 BCE</strong>, the <strong>Aṣṭādhyāyī</strong> — the "Eight Chapters" of <strong>Pāṇini</strong> — gives a generative description of Sanskrit in just under <strong>4,000 sūtras</strong> (terse aphoristic rules). By Paul Kiparsky's count the whole grammar is 3,981 rules totalling fewer than 10,000 words (editions divide a few rules differently). Linguists including Leonard Bloomfield, Paul Kiparsky, and Noam Chomsky have compared its rules with modern phonology, generative grammar and computer-science notation.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="sa" data-zoom="7">🌍 Show Sanskrit on the map</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="34.0" data-lng="72.0" data-zoom="6">🕉️ Fly to Pāṇini's Gandhāra</button>
   </div>
   
-  <p>We know almost nothing about Pāṇini the person. Later tradition places his home at Śalātura: an 8th-century copper-plate inscription calls him Śālāturīya, "the man from Śalātura", and the 7th-century Chinese pilgrim Xuanzang reported his birthplace as a town on the Indus. Śalātura is usually identified with modern Lahor (Lahur), near Attock in northwestern Pakistan, not the major Punjabi city of Lahore. He probably worked in the 5th or 4th century BCE, and his grammar was designed to be <strong>memorized aloud</strong>. The Aṣṭādhyāyī was preserved by recitation for centuries before being written down. To keep the text as short as possible, Pāṇini built an entire <strong>technical metalanguage</strong>: marker letters tagged onto words and affixes to signal how they behave; the <strong>Śiva sūtras</strong>, 14 short lines listing the sounds of Sanskrit in a fixed order, so that any class of sounds can be named by its first member plus a closing marker (<em>ac</em> = every vowel, <em>hal</em> = every consonant); conventions for "context-sensitive" rule application, anuvṛtti (rule inheritance from a previous line that need not be re-stated), and a precedence system for resolving which rule applies when two rules conflict.</p>
+  <p>We know almost nothing about Pāṇini the person. Later tradition places his home at Śalātura: an 8th-century copper-plate inscription calls him Śālāturīya, "the man from Śalātura", and the 7th-century Chinese pilgrim Xuanzang reported his birthplace as a town on the Indus. Śalātura is usually identified with modern Lahor (Lahur), near Attock in northwestern Pakistan, not the major Punjabi city of Lahore. He probably worked in the 5th or 4th century BCE, and his grammar was designed to be <strong>memorized aloud</strong>. The Aṣṭādhyāyī was preserved by recitation for centuries before being written down.</p>
   
-  <p>To a modern eye the result looks uncannily like the context-sensitive rewrite rules of modern phonology. Pāṇini uses no arrows, though: he marks each part of a rule with a grammatical case. The genitive names what is replaced, the nominative its replacement, the ablative the sound before it and the locative the sound after it. In modern notation:</p>
+  <p>To keep the text as short as possible, Pāṇini built an entire <strong>technical metalanguage</strong>. Marker letters tagged onto words and affixes signal how they behave. The <strong>Śiva sūtras</strong>, 14 short lines, list the sounds of Sanskrit in a fixed order, so that any class of sounds can be named by its first member plus a closing marker (<em>ac</em> = every vowel, <em>hal</em> = every consonant). Further conventions cover "context-sensitive" rule application, <em>anuvṛtti</em> (a rule inherits material from a previous line, which need not be re-stated), and precedence: which rule applies when two rules conflict.</p>
+  
+  <p>To a modern eye the result closely resembles the context-sensitive rewrite rules of modern phonology. Pāṇini uses no arrows, though: he marks each part of a rule with a grammatical case. The genitive names what is replaced, the nominative its replacement, the ablative the sound before it and the locative the sound after it. In modern notation:</p>
   
   <blockquote><em>A → B / X _ Y</em><br>"A becomes B in the context where it is preceded by X and followed by Y" — the format that Chomsky and Halle's <em>The Sound Pattern of English</em> (1968) made standard in generative phonology.</blockquote>
   
@@ -1206,7 +1228,7 @@ const TRIVIA_ARTICLES = [
   <p>Examples of what Pāṇini's machinery does:</p>
   
   <ul>
-    <li><strong>Sandhi.</strong> Sanskrit is famous for assimilating sounds across word boundaries (<em>tat + ca → tac ca</em>, <em>tat + na → tan na</em>). Pāṇini covers it with a compact set of rules, many placed in the <em>tripādī</em>, the grammar's final three sections. Rule 8.2.1 declares every rule there "not yet in effect" (<em>asiddha</em>) for the rules before it, so they apply strictly one after another, as in classical generative phonology. Kiparsky shows that this one device handles what phonologists now call opaque rule interactions.</li>
+    <li><strong>Sandhi.</strong> Sanskrit assimilates sounds across word boundaries (<em>tat + ca → tac ca</em>, <em>tat + na → tan na</em>). Pāṇini covers it with a compact set of rules, many placed in the <em>tripādī</em>, the grammar's final three sections. Rule 8.2.1 declares every rule there "not yet in effect" (<em>asiddha</em>) for the rules before it, so they apply strictly one after another, as in classical generative phonology. Kiparsky shows that this one device handles what phonologists now call opaque rule interactions.</li>
     <li><strong>Verbal morphology.</strong> A single Sanskrit verb root yields hundreds of forms: ten sets of tenses and moods, each with three persons, three numbers and up to two voices, before you count participles and derived verbs. Pāṇini generates them from a list of about two thousand roots (the <em>Dhātupāṭha</em>) and affix rules arranged from general to specific, where a more specific rule automatically overrides a general one wherever both could apply. Kiparsky brought a narrower version of this principle into generative grammar in the early 1970s as the <em>Elsewhere Condition</em>.</li>
     <li><strong>Kāraka theory.</strong> Pāṇini analyses verbs not in terms of "subject" and "object" but in terms of <em>kārakas</em> — semantic roles like agent (<em>kartṛ</em>), patient (<em>karman</em>), instrument (<em>karaṇa</em>), recipient (<em>sampradāna</em>), source (<em>apādāna</em>), and locus (<em>adhikaraṇa</em>). Though more than two millennia older, these closely parallel the semantic roles of <strong>thematic role theory</strong> and Charles Fillmore's "case grammar" (1968); Nicholas Ostler's 1979 dissertation drew the connection explicitly.</li>
   </ul>
@@ -1216,7 +1238,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="fire" data-code="sa">🔥 See Sanskrit "Fire"</button>
   </div>
   
-  <p>Pāṇini's influence can be traced directly in later scholarship. <strong>Leonard Bloomfield</strong> (1887–1949), one of the founders of American structural linguistics, studied Pāṇini closely (his 1927 paper "On Some Rules of Pāṇini" is one result), and his grammar of Menomini, an Algonquian language, is built on Pāṇini's model, with layers of rules that apply in sequence. The Dutch Indologist <strong>Frits Staal</strong> argued in "Euclid and Pāṇini" (1965) that Pāṇini's grammar is a formal system of the same order as Euclid's geometry; two years later the computer scientist <strong>Peter Zilahy Ingerman</strong>, in a letter to <em>Communications of the ACM</em>, proposed renaming Backus normal form the "Pāṇini-Backus form" in Pāṇini's honour. In 1985 <strong>Rick Briggs</strong>, of the Research Institute for Advanced Computer Science at NASA Ames, argued in <em>AI Magazine</em> that the way later Sanskrit grammarians analysed sentence meaning closely parallels the semantic networks used in artificial intelligence. (The popular claim that "NASA declared Sanskrit the best language for computers" is a distortion of this paper.) In the preface to his 1965 <em>Aspects of the Theory of Syntax</em>, <strong>Noam Chomsky</strong> wrote that "even Pāṇini's grammar can be interpreted as a fragment of such a 'generative grammar,' in essentially the contemporary sense of this term."</p>
+  <p>Pāṇini's influence can be traced directly in later scholarship. <strong>Leonard Bloomfield</strong> (1887–1949), one of the founders of American structural linguistics, studied Pāṇini closely (his 1927 paper "On Some Rules of Pāṇini" is one result), and his grammar of Menomini, an Algonquian language, is built on Pāṇini's model, with layers of rules that apply in sequence.</p>
+  
+  <p>The Dutch Indologist <strong>Frits Staal</strong> argued in "Euclid and Pāṇini" (1965) that Pāṇini's grammar is a formal system of the same order as Euclid's geometry; two years later the computer scientist <strong>Peter Zilahy Ingerman</strong>, in a letter to <em>Communications of the ACM</em>, proposed renaming Backus normal form the "Pāṇini-Backus form" in Pāṇini's honour.</p>
+  
+  <p>In 1985 <strong>Rick Briggs</strong>, of the Research Institute for Advanced Computer Science at NASA Ames, argued in <em>AI Magazine</em> that the way later Sanskrit grammarians analysed sentence meaning closely parallels the semantic networks used in artificial intelligence. (The popular claim that "NASA declared Sanskrit the best language for computers" is a distortion of this paper.) In the preface to his 1965 <em>Aspects of the Theory of Syntax</em>, <strong>Noam Chomsky</strong> wrote that "even Pāṇini's grammar can be interpreted as a fragment of such a 'generative grammar,' in essentially the contemporary sense of this term."</p>
   
   <blockquote>"This grammar … is one of the greatest monuments of human intelligence. It describes, with the minutest detail, every inflection, derivation, and composition, and every syntactic usage of its author's speech. No other language, to this day, has been so perfectly described." — Leonard Bloomfield, <em>Language</em> (1933)</blockquote>
   
@@ -1224,16 +1250,18 @@ const TRIVIA_ARTICLES = [
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>The 14 Śiva sūtras: the last consonant of each line is a marker. ac = a…c (all vowels), hal = ha…l (all consonants)</caption><tr><th>No.</th><th>Devanagari</th><th>Transliteration</th></tr><tr><td>1</td><td class="g" lang="sa">अ इ उ ण्</td><td><em lang="sa-Latn">a i u ṇ</em></td></tr><tr><td>2</td><td class="g" lang="sa">ऋ ऌ क्</td><td><em lang="sa-Latn">ṛ ḷ k</em></td></tr><tr><td>3</td><td class="g" lang="sa">ए ओ ङ्</td><td><em lang="sa-Latn">e o ṅ</em></td></tr><tr><td>4</td><td class="g" lang="sa">ऐ औ च्</td><td><em lang="sa-Latn">ai au c</em></td></tr><tr><td>5</td><td class="g" lang="sa">ह य व र ट्</td><td><em lang="sa-Latn">ha ya va ra ṭ</em></td></tr><tr><td>6</td><td class="g" lang="sa">ल ण्</td><td><em lang="sa-Latn">la ṇ</em></td></tr><tr><td>7</td><td class="g" lang="sa">ञ म ङ ण न म्</td><td><em lang="sa-Latn">ña ma ṅa ṇa na m</em></td></tr><tr><td>8</td><td class="g" lang="sa">झ भ ञ्</td><td><em lang="sa-Latn">jha bha ñ</em></td></tr><tr><td>9</td><td class="g" lang="sa">घ ढ ध ष्</td><td><em lang="sa-Latn">gha ḍha dha ṣ</em></td></tr><tr><td>10</td><td class="g" lang="sa">ज ब ग ड द श्</td><td><em lang="sa-Latn">ja ba ga ḍa da ś</em></td></tr><tr><td>11</td><td class="g" lang="sa">ख फ छ ठ थ च ट त व्</td><td><em lang="sa-Latn">kha pha cha ṭha tha ca ṭa ta v</em></td></tr><tr><td>12</td><td class="g" lang="sa">क प य्</td><td><em lang="sa-Latn">ka pa y</em></td></tr><tr><td>13</td><td class="g" lang="sa">श ष स र्</td><td><em lang="sa-Latn">śa ṣa sa r</em></td></tr><tr><td>14</td><td class="g" lang="sa">ह ल्</td><td><em lang="sa-Latn">ha l</em></td></tr></table></div>
         `,
         ja: `
-<p><strong>パーニニ</strong>の『<strong>アシュターディヤーイー</strong>』（八章篇）は、紀元前500〜400年頃に現在のパキスタン北西部で成立した。<strong>約4,000のスートラ</strong>（圧縮された規則）を組み合わせて、サンスクリット語の形を導き出す文法である。ポール・キパルスキーの数え方では、文法全体は3,981の規則からなり、総語数は1万語に満たない（いくつかの規則の区切り方は版によって異なる）。後代の言語学者は、その規則体系と適用順序を形式文法との関連で論じてきた。</p>
+<p><strong>パーニニ</strong>の『<strong>アシュターディヤーイー</strong>』（八章篇）は、紀元前500〜400年頃に現在のパキスタン北西部で成立した。<strong>約4,000のスートラ</strong>（圧縮された規則）を組み合わせて、サンスクリット語の形を導き出す文法である。ポール・キパルスキーの数え方では、文法全体は3,981の規則からなり、総語数は1万語に満たない（いくつかの規則の区切り方は版によって異なる）。ブルームフィールド、キパルスキー、チョムスキーらの言語学者は、その規則を現代の音韻論や生成文法、計算機科学の記法と比べてきた。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="sa" data-zoom="7">🌍 地図でサンスクリットを見る</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="34.0" data-lng="72.0" data-zoom="6">🕉️ パーニニのガンダーラへ飛ぶ</button>
   </div>
   
-  <p>パーニニという人物については、ほとんど何も分かっていない。後世の伝承は彼の故郷をシャラートゥラとしている。8世紀の銅板碑文は彼を「シャラートゥラの人」（Śālāturīya）と呼び、7世紀の中国の巡礼僧・玄奘は、彼の生地をインダス川沿いの町と伝えている。シャラートゥラはふつう、パキスタン北西部アトック近郊の現在のラホール（Lahor／Lahur）に比定される。パンジャーブ州の大都市ラホールとは別の場所だ。パーニニが活動したのはおそらく紀元前5〜4世紀で、その文法は<strong>声に出して暗唱する</strong>ことを前提に作られていた。アシュターディヤーイーは、文字に書き留められるまでの何世紀ものあいだ、口承によって伝えられた。テキストをできるかぎり短くするために、パーニニは規則を書くための<strong>独自の専門メタ言語</strong>をまるごと組み上げた。まず、語や接辞に付けてその振る舞いを示す標識文字がある。次に、サンスクリットの音を決まった順に並べた14の短い行<strong>シヴァ・スートラ</strong>がある。これを使えば、どんな音のグループも最初の音と締めくくりの標識だけで名指しできる（<em>ac</em> ＝すべての母音、<em>hal</em> ＝すべての子音）。さらに、前の規則の条件を引き継ぐ <em>anuvṛtti</em> と、規則どうしの衝突を解く優先順位の体系もある。今の目で見ると、こうしてできた規則は現代音韻論の文脈依存書き換え規則に驚くほどよく似ている。</p>
+  <p>パーニニという人物については、ほとんど何も分かっていない。後世の伝承は彼の故郷をシャラートゥラとしている。8世紀の銅板碑文は彼を「シャラートゥラの人」（Śālāturīya）と呼び、7世紀の中国の巡礼僧・玄奘は、彼の生地をインダス川沿いの町と伝えている。シャラートゥラはふつう、パキスタン北西部アトック近郊の現在のラホール（Lahor／Lahur）に比定される。パンジャーブ州の大都市ラホールとは別の場所だ。パーニニが活動したのはおそらく紀元前5〜4世紀で、その文法は<strong>声に出して暗唱する</strong>ことを前提に作られていた。アシュターディヤーイーは、文字に書き留められるまでの何世紀ものあいだ、口承によって伝えられた。</p>
   
-  <p>ただしパーニニは矢印を使わない。規則の各部分を文法上の格で示すのだ。属格は置き換えられるもの、主格はその置き換え先、奪格は直前の音、処格は直後の音を表す。現代の記法で書けばこうなる。</p>
+  <p>テキストをできるかぎり短くするために、パーニニは規則を書くための<strong>独自の専門メタ言語</strong>をまるごと組み上げた。まず、語や接辞に付けてその振る舞いを示す標識文字がある。次に、サンスクリットの音を決まった順に並べた14の短い行<strong>シヴァ・スートラ</strong>がある。これを使えば、どんな音のグループも最初の音と締めくくりの標識だけで名指しできる（<em>ac</em> ＝すべての母音、<em>hal</em> ＝すべての子音）。さらに、前の規則の条件を引き継ぐ <em>anuvṛtti</em> と、規則どうしの衝突を解く優先順位の体系もある。</p>
+  
+  <p>今の目で見ると、こうしてできた規則は現代音韻論の文脈依存書き換え規則によく似ている。ただしパーニニは矢印を使わない。規則の各部分を文法上の格で示すのだ。属格は置き換えられるもの、主格はその置き換え先、奪格は直前の音、処格は直後の音を表す。現代の記法で書けばこうなる。</p>
   
   <blockquote><em>A → B / X _ Y</em><br>「A は、X の後・Y の前という文脈で B になる」──チョムスキーとハレの『英語の音型』（1968年）が生成音韻論の標準にした形式である。</blockquote>
 
@@ -1252,11 +1280,15 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="fire" data-code="sa">🔥 サンスクリット語の「火」</button>
   </div>
   
-  <p>パーニニの影響は、比喩ではなく文字どおりのものだ。アメリカ構造主義言語学の創始者の一人<strong>レナード・ブルームフィールド</strong>（1887–1949）はパーニニを丹念に研究し（1927年の論文「パーニニのいくつかの規則について」はその成果のひとつ）、アルゴンキン語族のメノミニ語の文法を、パーニニを手本にして、順番に適用される何層もの規則で組み立てた。オランダのインド学者<strong>フリッツ・スタール</strong>は1965年の論文「エウクレイデスとパーニニ」で、パーニニの文法はユークリッド幾何学と同格の形式体系だと論じた。その2年後、計算機科学者<strong>ピーター・ジラヒ・インガーマン</strong>は『Communications of the ACM』誌への投書で、バッカス標準形をパーニニに敬意を表して<strong>「パーニニ＝バッカス記法」</strong>と改称するよう提案している。1985年には、NASAエイムズ研究センターの先端計算機科学研究所に所属する<strong>リック・ブリッグス</strong>が『AI Magazine』で、後代のサンスクリット文法家による文の意味の分析は、人工知能で使われる意味ネットワークとよく似ていると論じた。（「NASAがサンスクリットをコンピュータに最適な言語と認定した」という俗説は、この論文を歪めたものだ。）そして<strong>ノーム・チョムスキー</strong>は1965年の『統辞理論の諸相』序文で、「パーニニの文法でさえ、本質的に現代的な意味での『生成文法』の一断片として解釈できる」と述べている。</p>
+  <p>パーニニの影響は、後代の研究者の仕事に直接たどれる。アメリカ構造主義言語学の創始者の一人<strong>レナード・ブルームフィールド</strong>（1887–1949）はパーニニを丹念に研究し（1927年の論文「パーニニのいくつかの規則について」はその成果のひとつ）、アルゴンキン語族のメノミニ語の文法を、パーニニを手本にして、順番に適用される何層もの規則で組み立てた。</p>
+  
+  <p>オランダのインド学者<strong>フリッツ・スタール</strong>は1965年の論文「エウクレイデスとパーニニ」で、パーニニの文法はユークリッド幾何学と同格の形式体系だと論じた。その2年後、計算機科学者<strong>ピーター・ジラヒ・インガーマン</strong>は『Communications of the ACM』誌への投書で、バッカス標準形をパーニニに敬意を表して<strong>「パーニニ＝バッカス記法」</strong>と改称するよう提案している。</p>
+  
+  <p>1985年には、NASAエイムズ研究センターの先端計算機科学研究所に所属する<strong>リック・ブリッグス</strong>が『AI Magazine』で、後代のサンスクリット文法家による文の意味の分析は、人工知能で使われる意味ネットワークとよく似ていると論じた。（「NASAがサンスクリットをコンピュータに最適な言語と認定した」という俗説は、この論文を歪めたものだ。）そして<strong>ノーム・チョムスキー</strong>は1965年の『統辞理論の諸相』序文で、「パーニニの文法でさえ、本質的に現代的な意味での『生成文法』の一断片として解釈できる」と述べている。</p>
   
   <blockquote>「この文法は……人類知性の最大の記念碑の一つである。著者の言葉のあらゆる屈折、派生、複合、あらゆる統語的用法を、微に入り細を穿って記述している。今日に至るまで、これほど完璧に記述された言語は他にない」── レナード・ブルームフィールド『Language』（1933年）</blockquote>
   
-<p>パーニニが記述したのは生きた言語、つまり彼の時代に話されていた標準的なサンスクリットで、ヴェーダ語と古典サンスクリットの中間の段階にあたる（<em>saṃskṛta-</em> という名自体が「磨き上げられた、洗練された」を意味する）。その後、文法と言語の関係は逆転した。言語を記述するものだったパーニニの規則が、カーティヤーヤナとパタンジャリの注釈を経て、正しいサンスクリットの物差しになったのである。ブルームフィールドが示唆したように、この成文化こそ、サンスクリットが誰の母語でもなくなったはるか後まで、インドの学問の言語として生き続けた理由のひとつかもしれない。言語を記述するために書かれた文法が、結局はその言語を生かし続けた。</p>
+<p>パーニニが記述したのは、彼の時代に話されていた生きた言語だった。ヴェーダ語と古典サンスクリットの中間の段階にあたる、当時の標準的なサンスクリットである（<em>saṃskṛta-</em> という名自体が「磨き上げられた、洗練された」を意味する）。その後、文法と言語の関係は逆転した。言語を記述するものだったパーニニの規則が、カーティヤーヤナとパタンジャリの注釈を経て、正しいサンスクリットの物差しになったのである。ブルームフィールドが示唆したように、この成文化は、サンスクリットが誰の母語でもなくなったはるか後まで、インドの学問の言語として生き続けた理由のひとつかもしれない。言語を記述するために書かれた文法が、結局はその言語を生かし続けた。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>14のシヴァ・スートラ。各行末の子音は標識文字で、ac＝a…c（すべての母音）、hal＝ha…l（すべての子音）</caption><tr><th>番号</th><th>デーヴァナーガリー</th><th>翻字</th></tr><tr><td>1</td><td class="g" lang="sa">अ इ उ ण्</td><td><em lang="sa-Latn">a i u ṇ</em></td></tr><tr><td>2</td><td class="g" lang="sa">ऋ ऌ क्</td><td><em lang="sa-Latn">ṛ ḷ k</em></td></tr><tr><td>3</td><td class="g" lang="sa">ए ओ ङ्</td><td><em lang="sa-Latn">e o ṅ</em></td></tr><tr><td>4</td><td class="g" lang="sa">ऐ औ च्</td><td><em lang="sa-Latn">ai au c</em></td></tr><tr><td>5</td><td class="g" lang="sa">ह य व र ट्</td><td><em lang="sa-Latn">ha ya va ra ṭ</em></td></tr><tr><td>6</td><td class="g" lang="sa">ल ण्</td><td><em lang="sa-Latn">la ṇ</em></td></tr><tr><td>7</td><td class="g" lang="sa">ञ म ङ ण न म्</td><td><em lang="sa-Latn">ña ma ṅa ṇa na m</em></td></tr><tr><td>8</td><td class="g" lang="sa">झ भ ञ्</td><td><em lang="sa-Latn">jha bha ñ</em></td></tr><tr><td>9</td><td class="g" lang="sa">घ ढ ध ष्</td><td><em lang="sa-Latn">gha ḍha dha ṣ</em></td></tr><tr><td>10</td><td class="g" lang="sa">ज ब ग ड द श्</td><td><em lang="sa-Latn">ja ba ga ḍa da ś</em></td></tr><tr><td>11</td><td class="g" lang="sa">ख फ छ ठ थ च ट त व्</td><td><em lang="sa-Latn">kha pha cha ṭha tha ca ṭa ta v</em></td></tr><tr><td>12</td><td class="g" lang="sa">क प य्</td><td><em lang="sa-Latn">ka pa y</em></td></tr><tr><td>13</td><td class="g" lang="sa">श ष स र्</td><td><em lang="sa-Latn">śa ṣa sa r</em></td></tr><tr><td>14</td><td class="g" lang="sa">ह ल्</td><td><em lang="sa-Latn">ha l</em></td></tr></table></div>
         `,
       },
@@ -1296,7 +1328,7 @@ const TRIVIA_ARTICLES = [
   
   <p>Zamenhof grew up in Białystok, a multi-ethnic town under Russian rule where Jews, Poles, Germans, Russians and Belarusians lived side by side and frequently in mutual distrust. He later wrote that as a boy he had concluded the linguistic Babel was the root cause of human hatred, and that a neutral common tongue might give people a shared, equal footing. The political project was as important to him as the grammatical one.</p>
   
-  <p>The design is famously simple. The <em>Unua Libro</em> set out the whole grammar as <strong>16 rules</strong>, presented as having no exceptions, and the 1905 <strong>Fundamento de Esperanto</strong> fixed them as the language's permanent base. The same booklet listed just 917 roots, from which tens of thousands of words can be built:</p>
+  <p>The design is simple. The <em>Unua Libro</em> set out the whole grammar as <strong>16 rules</strong>, presented as having no exceptions, and the 1905 <strong>Fundamento de Esperanto</strong> fixed them as the language's permanent base. The same booklet listed just 917 roots, from which tens of thousands of words can be built:</p>
   
   <ul>
     <li>All nouns end in <strong>-o</strong>, adjectives in <strong>-a</strong>, adverbs in <strong>-e</strong>, infinitives in <strong>-i</strong>.</li>
@@ -1322,18 +1354,18 @@ const TRIVIA_ARTICLES = [
   
   <p>How many people speak it today is disputed. The often-quoted <strong>two million</strong> goes back to one researcher's estimate, rounded to the nearest million; other counts put it far lower, at roughly <strong>60,000–100,000</strong>. There are also somewhere between <strong>1,000 and 2,000 native speakers</strong>, the <em>denaskuloj</em> ("people from birth"), usually children of international couples whose shared language is Esperanto. Duolingo's course for English speakers had passed 1.36 million learners by 2018. No other constructed language has a sizeable native-speaking population.</p>
   
-  <p>Zamenhof never claimed Esperanto would replace anyone's mother tongue. He wanted a <em>dua lingvo</em> — a second language — equally foreign to everyone, so that no native speaker would ever have the upper hand at the negotiating table. Nearly a century and a half later, the project is small, but it is still alive, still neutral, and still hopeful — exactly as its founder, <em>Doktoro Esperanto</em>, signed his name.</p>
+  <p>Zamenhof never claimed Esperanto would replace anyone's mother tongue. He wanted a <em>dua lingvo</em> — a second language — equally foreign to everyone, so that no native speaker would ever have the upper hand at the negotiating table. Nearly a century and a half later the movement is small, but it is still going, and it still carries the name its founder signed with: <em>Doktoro Esperanto</em>, the one who hopes.</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>One root, rapid-, through the endings</caption><tr><th>Word</th><th>Ending</th><th>Meaning</th></tr><tr><td class="g" lang="eo">rapido</td><td>-o</td><td>speed (noun)</td></tr><tr><td class="g" lang="eo">rapidoj</td><td>-o + -j</td><td>speeds (plural)</td></tr><tr><td class="g" lang="eo">rapidojn</td><td>-o + -j + -n</td><td>speeds (plural, direct object)</td></tr><tr><td class="g" lang="eo">rapida</td><td>-a</td><td>fast (adjective)</td></tr><tr><td class="g" lang="eo">rapide</td><td>-e</td><td>quickly (adverb)</td></tr><tr><td class="g" lang="eo">rapidi</td><td>-i</td><td>to hurry (infinitive)</td></tr><tr><td class="g" lang="eo">mi / vi / ili rapidas</td><td>-as</td><td>I / you / they hurry (present): same form for every person</td></tr><tr><td class="g" lang="eo">rapidis · rapidos</td><td>-is · -os</td><td>hurried · will hurry (past · future)</td></tr><tr><td class="g" lang="eo">rapidus · rapidu!</td><td>-us · -u</td><td>would hurry · hurry! (conditional · imperative)</td></tr><tr><td class="g" lang="eo">malrapida</td><td>mal- + -a</td><td>slow (mal- reverses the meaning)</td></tr></table></div>
         `,
         ja: `
-  <p>1887年7月26日、ワルシャワに住む若い眼科医が、婚約者の実家が出してくれたお金で、ロシア語の薄い小冊子を出した。ペンネームは<em>Doktoro Esperanto</em>──「希望する者という名の博士」。書名はそっけなく<strong>『国際語』</strong>（<em>Lingvo Internacia</em>）。エスペランチストはこれを<em>Unua Libro</em>、「第一の書」と呼んでいる。初期の話者たちがこの言語をペンネームで呼ぶようになり、その名が定着した。<strong>L・L・ザメンホフ</strong>は、それまでどの言語考案者も長くは保てなかったものを手にした。数年前に大流行したヴォラピュクはあっけなく崩壊し、そのクラブの多くがエスペラントに鞍替えしたほどだ。ザメンホフが作ったのは、普通の人々が「話したい」と思い続ける言語だった。</p>
+  <p>1887年7月26日、ワルシャワに住む若い眼科医が、婚約者の実家が出してくれたお金で、ロシア語の薄い小冊子を出した。ペンネームは<em>Doktoro Esperanto</em>──「希望する者という名の博士」。書名はそっけなく<strong>『国際語』</strong>（<em>Lingvo Internacia</em>）。エスペランチストはこれを<em>Unua Libro</em>、「第一の書」と呼んでいる。初期の話者たちがこの言語をペンネームで呼ぶようになり、その名が定着した。この眼科医<strong>L・L・ザメンホフ</strong>が作ったのは、普通の人々が話したいと思い続ける言語だった。それまでの言語考案者には、これを長く保てた人はいない。数年前に大流行したヴォラピュクはあっけなく崩壊し、そのクラブの多くがエスペラントに鞍替えしたほどだ。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="eo" data-zoom="4">🌍 地図でエスペラントを見る</button>
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="eo">👋 エスペラント語の「こんにちは」</button>
   </div>
   
-  <p>ザメンホフが育ったビャウィストクは、ロシア統治下の多民族都市で、ユダヤ人・ポーランド人・ドイツ人・ロシア人・ベラルーシ人が隣り合い、互いに不信を抱きながら暮らしていた。彼は後に「人類の憎悪の根は言語の混乱（バベル）にある」と確信し、中立の共通語があれば人々は対等な立場に立てるのではないか、と書いている。彼にとって文法設計は、政治的理想と切り離せない営みだった。</p>
+  <p>ザメンホフが育ったビャウィストクは、ロシア統治下の多民族都市で、ユダヤ人・ポーランド人・ドイツ人・ロシア人・ベラルーシ人が隣り合い、互いに不信を抱きながら暮らしていた。彼は後に、言葉がばらばらであること（バベル）こそ人類の憎しみの根本原因だと少年時代に結論した、と書いている。中立の共通語があれば、人々は対等な立場に立てるかもしれないとも考えた。彼にとって文法設計は、政治的理想と切り離せない営みだった。</p>
   
   <p>設計はきわめてシンプルだ。<em>Unua Libro</em>は文法のすべてを、例外なしとうたう<strong>16条の規則</strong>にまとめ、1905年の<strong>『エスペラントの基礎』</strong>（<em>Fundamento de Esperanto</em>）がそれを言語の不変の土台として定めた。同じ小冊子に載った語根はわずか917個だが、そこから何万もの語を組み立てられる。</p>
   
@@ -1361,7 +1393,7 @@ const TRIVIA_ARTICLES = [
   
   <p>現在の話者数には諸説ある。よく引かれる<strong>200万人</strong>は、ある研究者の推計を100万単位で丸めた数字にさかのぼるもので、ほかの集計ではずっと少なく、<strong>6万〜10万人</strong>ほどとされる。さらに<strong>1000〜2000人の母語話者</strong>もいる。<em>denaskuloj</em>（「生まれながらの人」）と呼ばれ、たいていはエスペラントを共通語とする国際結婚の夫婦の子どもたちだ。英語話者向けのDuolingoのコースは、2018年までに学習者136万人を突破した。母語話者人口と呼べるほどの規模を持つ人工言語は、ほかにない。</p>
   
-  <p>ザメンホフは「母語を置き換える」とは決して言わなかった。彼が望んだのは<em>dua lingvo</em>──第二言語──であり、誰にとっても等しく「外国語」であることで、交渉の場で誰も母語話者特権を持たないようにする、という発想だった。140年近くたった今も、運動は小さく、中立で、創始者のペンネーム<em>Doktoro Esperanto</em>──「希望する者」──のとおり、希望を捨てていない。</p>
+  <p>ザメンホフは、エスペラントが誰かの母語に取って代わるとは一度も言っていない。彼が望んだのは<em>dua lingvo</em>、つまり第二言語だった。誰にとっても等しく外国語であれば、交渉の場で母語話者だけが有利になることはない。140年近くたった今、運動の規模は小さい。それでも運動は続いていて、創始者が名乗った<em>Doktoro Esperanto</em>、「希望する者」という名を今も掲げている。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>一つの語根 rapid- に語尾を付けると</caption><tr><th>語</th><th>語尾</th><th>意味</th></tr><tr><td class="g" lang="eo">rapido</td><td>-o</td><td>速さ（名詞）</td></tr><tr><td class="g" lang="eo">rapidoj</td><td>-o + -j</td><td>速さ（複数）</td></tr><tr><td class="g" lang="eo">rapidojn</td><td>-o + -j + -n</td><td>速さを（複数・直接目的語）</td></tr><tr><td class="g" lang="eo">rapida</td><td>-a</td><td>速い（形容詞）</td></tr><tr><td class="g" lang="eo">rapide</td><td>-e</td><td>速く（副詞）</td></tr><tr><td class="g" lang="eo">rapidi</td><td>-i</td><td>急ぐ（不定詞）</td></tr><tr><td class="g" lang="eo">mi / vi / ili rapidas</td><td>-as</td><td>私が／あなたが／彼らが急ぐ（現在）。人称によらず同じ形</td></tr><tr><td class="g" lang="eo">rapidis · rapidos</td><td>-is · -os</td><td>急いだ・急ぐだろう（過去・未来）</td></tr><tr><td class="g" lang="eo">rapidus · rapidu!</td><td>-us · -u</td><td>急ぐだろうに・急げ！（条件法・命令法）</td></tr><tr><td class="g" lang="eo">malrapida</td><td>mal- + -a</td><td>遅い（mal-で反意）</td></tr></table></div>
         `,
       },
@@ -1400,7 +1432,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="tok">👋 "Hello" — <em>toki!</em></button>
   </div>
   
-  <p>The first sketches appeared online in 2001. The canonical reference, <em>Toki Pona: The Language of Good</em>, finally appeared in 2014. Between those dates the language quietly grew a community without any institutional backing, advertising or commercial product. The 2014 book lists <strong>120 core words</strong> (with <em>kin</em>, <em>namako</em> and <em>oko</em> given there only as synonyms); the 2021 dictionary <em>ku</em> then folded in the words the community had actually adopted, and states on its back cover a total of <strong>137 essential words</strong> — <em>nimi ku suli</em> — which is the count most fluent speakers work from today.</p>
+  <p>The first sketches appeared online in 2001. The canonical reference, <em>Toki Pona: The Language of Good</em>, finally appeared in 2014. Between those dates the language quietly grew a community without any institutional backing, advertising or commercial product. The 2014 book lists <strong>120 core words</strong> (with <em>kin</em>, <em>namako</em> and <em>oko</em> given there only as synonyms). The 2021 dictionary <em>ku</em> then folded in the words the community had actually adopted. Its back cover gives a total of <strong>137 essential words</strong> (<em>nimi ku suli</em>), the count most fluent speakers work from today.</p>
   
   <p>The phonology is just as minimal:</p>
   
@@ -1411,9 +1443,9 @@ const TRIVIA_ARTICLES = [
     <li>Stress is always on the first syllable.</li>
   </ul>
   
-  <p>That gives only about <strong>14 phonemes</strong> in total — far fewer than English's ~44, and a sound inventory so widespread cross-linguistically that almost any human can pronounce Toki Pona on first hearing.</p>
+  <p>That gives only about <strong>14 phonemes</strong> in total, against about 44 in English. These sounds are common across the world's languages, so almost anyone can pronounce Toki Pona on first hearing.</p>
   
-  <p>So how do you say anything with so few words? <strong>Composition.</strong> Toki Pona has no word for "friend", "computer" or "library". Instead you describe:</p>
+  <p>With so few words, Toki Pona relies on <strong>composition</strong>. It has no word for "friend", "computer" or "library"; speakers describe the thing instead:</p>
   
   <ul>
     <li><em>jan pona</em> — "good person" → friend</li>
@@ -1433,12 +1465,12 @@ const TRIVIA_ARTICLES = [
   
   <blockquote>"If you can express yourself in a simple way, then you really understand what you're talking about, and that's good. If something is too complicated, that's bad. You're putting too much noise into the equation. That belief is kind of hardwired into the language." — Sonja Lang, interviewed by Roc Morin, <em>The Atlantic</em> (2015)</blockquote>
   
-  <p>Critics call it impractical: you cannot do tax law in Toki Pona, and even basic arithmetic is awkward (the basic system counts <em>wan</em>, <em>tu</em>, <em>mute</em>: "one, two, many". Lang's 2014 book adds a tally-stick system in which <em>luka</em> "hand" is 5, <em>mute</em> is 20 and <em>ale</em> "all" is 100, so 78 comes out as <em>mute mute mute luka luka luka tu wan</em>).</p>
+  <p>Critics call it impractical: you cannot do tax law in Toki Pona, and even basic arithmetic is awkward. The basic system counts <em>wan</em>, <em>tu</em>, <em>mute</em>: "one, two, many". Lang's 2014 book adds a tally-stick system in which <em>luka</em> "hand" is 5, <em>mute</em> is 20 and <em>ale</em> "all" is 100, so 78 comes out as <em>mute mute mute luka luka luka tu wan</em>.</p>
   
-  <p>Yet the community keeps growing. Nobody has a reliable head count, but in January 2022 the language received its own ISO 639-3 code, <em>tok</em>, on its third application. It has a dedicated subreddit, the <em>ma pona pi toki pona</em> Discord server (whose polls Lang used to compile the 2021 dictionary), a 2022 translation of Hesse's <em>Siddhartha</em>, original poetry, music albums, and even a constructed script — <em>sitelen pona</em> — where each glyph is a tiny pictogram of one core word. Whether Toki Pona makes you wiser is debatable. But some speakers say it makes them <em>think harder about what they actually mean</em>; one told <em>The Atlantic</em> it had made him more honest.</p>
+  <p>Yet the community keeps growing. Nobody has a reliable head count, but in January 2022 the language received its own ISO 639-3 code, <em>tok</em>, on its third application. It has a dedicated subreddit and the <em>ma pona pi toki pona</em> Discord server, whose polls Lang used to compile the 2021 dictionary. There is a 2022 translation of Hesse's <em>Siddhartha</em>, original poetry, music albums, and even a script of its own, <em>sitelen pona</em>, in which each glyph is a small pictogram of one core word. Whether Toki Pona makes you wiser is debatable. But some speakers say it makes them <em>think harder about what they actually mean</em>; one told <em>The Atlantic</em> it had made him more honest.</p>
         `,
         ja: `
-  <p>2001年、カナダの言語学者・翻訳家<strong>ソーニャ・ラング</strong>（Sonja Elen Kisa）は鬱に苦しんでいた。回復の過程で、彼女は「本当に必要なものだけで表現を強いる」極小設計の言語を考案しはじめる。それが<strong>トキポナ（toki pona）</strong>だった。意味は「良きものの言葉」、直訳すれば「良い言葉／単純な言葉」である。</p>
+  <p>2001年、カナダの言語学者・翻訳家<strong>ソーニャ・ラング</strong>（Sonja Elen Kisa）は鬱に苦しんでいた。回復の過程で、彼女は、本当に必要なものだけで考えを言い表すしかない極小の言語を作りはじめた。それが<strong>トキポナ（toki pona）</strong>だった。意味は「良きものの言葉」、直訳すれば「良い言葉／単純な言葉」である。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="tok" data-zoom="4">🌍 地図でトキポナを見る</button>
@@ -1456,9 +1488,9 @@ const TRIVIA_ARTICLES = [
     <li>強勢は常に第一音節。</li>
   </ul>
   
-  <p>合計<strong>14音素</strong>程度しかない。英語の約44音素に比べて圧倒的に少なく、世界中のほとんどの言語の話者が、初めて聞いても発音できる。</p>
+  <p>合計で<strong>14音素</strong>程度しかなく、英語の約44音素よりはるかに少ない。どれも世界の言語に広く見られる音なので、たいていの人は初めて聞いても発音できる。</p>
   
-  <p>では、これほど少ない語でどうやって何でも言うのか。答えは<strong>合成</strong>だ。トキポナには「友人」「コンピュータ」「図書館」という語がなく、説明して言い表す。</p>
+  <p>語の少なさは<strong>合成</strong>で補う。トキポナには「友人」「コンピュータ」「図書館」という語がなく、説明して言い表す。</p>
   
   <ul>
     <li><em>jan pona</em>「良い人」→ 友人</li>
@@ -1474,11 +1506,15 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="love" data-code="tok">❤️ 「愛」は<em>olin</em></button>
   </div>
   
-  <p>同じ表現が文脈で別の意味になる。<em>jan pona</em>はふつう「友達」の意味だが、字義どおりには「良い人」なら誰でもよく、友情をはっきり言いたい話者は別の言い回しを使う。<em>kili</em>はあらゆる果物・野菜の総称だ。ラングが影響を受けたのは道家思想、ピジン言語の徹底した簡素さ、そしてサピア＝ウォーフ仮説。根にあるのは、<strong>表現の単純化は思考の単純化を強いる</strong>という直観だ。</p>
+  <p>同じ表現が文脈で別の意味になる。<em>jan pona</em>はふつう「友達」の意味だが、字義どおりには「良い人」なら誰でもよく、友情をはっきり言いたい話者は別の言い回しを使う。<em>kili</em>はあらゆる果物・野菜の総称だ。ラングは道家思想、ピジン言語の徹底した簡素さ、サピア＝ウォーフ仮説から影響を受けた。設計の根にあるのは、<strong>表現の単純化は思考の単純化を強いる</strong>という考えだ。</p>
   
   <blockquote>「単純に言い表せるなら、自分が何を語っているのかを本当に理解しているということで、それは良いことです。複雑すぎるなら、それは悪いこと。式に雑音を入れすぎているのです。その信念は、この言語にいわば組み込まれています」──ソーニャ・ラング（ロック・モーリンによるインタビュー、『ジ・アトランティック』2015年）</blockquote>
   
-  <p>批判もある。トキポナで税法を扱うのは不可能だし、基本の数え方は <em>wan</em>, <em>tu</em>, <em>mute</em>、つまり「1、2、たくさん」だけだ（ラングの2014年の本は、<em>luka</em>「手」を5、<em>mute</em>を20、<em>ale</em>「すべて」を100とする刻み目式の体系を加えていて、78なら <em>mute mute mute luka luka luka tu wan</em> となる）。それでもコミュニティは成長を続けている。確かな話者数は誰にもわからないが、2022年1月には3度目の申請で独自のISO 639-3コード <em>tok</em> を獲得した。専用のサブレディットがあり、Discordサーバー <em>ma pona pi toki pona</em>（ラングはここでのアンケートをもとに2021年の辞典を編んだ）があり、2022年にはヘッセ『シッダールタ』の翻訳も出た。詩・音楽・独自表意文字<em>sitelen pona</em>（一語一絵文字）まで生まれている。トキポナで賢くなれるかは議論の余地がある。だが話者の中には、<em>自分が本当に何を言いたいのか</em>を前より深く考えるようになったと語る人もいる。『ジ・アトランティック』の取材に、おかげで前より正直になったと答えた話者もいた。</p>
+  <p>批判もある。トキポナで税法を扱うのは不可能だし、基本の数え方は <em>wan</em>, <em>tu</em>, <em>mute</em>、つまり「1、2、たくさん」だけだ（ラングの2014年の本は、<em>luka</em>「手」を5、<em>mute</em>を20、<em>ale</em>「すべて」を100とする刻み目式の体系を加えていて、78なら <em>mute mute mute luka luka luka tu wan</em> となる）。</p>
+  
+  <p>それでもコミュニティは成長を続けている。確かな話者数は誰にもわからないが、2022年1月には3度目の申請で独自のISO 639-3コード <em>tok</em> を獲得した。専用のサブレディットがあり、Discordサーバー <em>ma pona pi toki pona</em>（ラングはここでのアンケートをもとに2021年の辞典を編んだ）があり、2022年にはヘッセ『シッダールタ』の翻訳も出た。詩・音楽・独自表意文字<em>sitelen pona</em>（一語一絵文字）まで生まれている。</p>
+  
+  <p>トキポナで賢くなれるかは議論の余地がある。だが話者の中には、<em>自分が本当に何を言いたいのか</em>を前より深く考えるようになったと語る人もいる。『ジ・アトランティック』の取材に、おかげで前より正直になったと答えた話者もいた。</p>
         `,
       },
       sources: [
@@ -1500,11 +1536,11 @@ const TRIVIA_ARTICLES = [
       tags: ['conlang', 'ithkuil', 'engelang', 'complexity'],
       title: {
         en: 'Ithkuil: the conlang so dense its inventor cannot speak it',
-        ja: 'イスクイル──作者自身がすらすら話せない人工言語',
+        ja: 'イスクイル：作者自身がすらすら話せない人工言語',
       },
       summary: {
         en: 'John Quijada spent four decades designing a language meant to express maximum precision in minimum space. The first version had 82 phonemes, a later one 96 grammatical cases, and two words of it can carry a whole English sentence.',
-        ja: 'ジョン・キハダが40年かけて設計した「精密さの極限」言語。音素は初版で82、のちの版では文法格が96。たった2語で英文一文をまるごと運べる。本人ですら流暢には話せない。',
+        ja: 'ジョン・キハダは40年かけて、最小の量で最大の精密さを表す言語を設計した。初版の音素は82、のちの版の文法格は96。2語で英文一文の内容を運べるが、作者本人も流暢には話せない。',
       },
       body: {
         en: `
@@ -1514,18 +1550,18 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="40" data-lng="0" data-zoom="3">🗺️ Fly to Ithkuil's home (nowhere)</button>
   </div>
   
-  <p>The creator is <strong>John Quijada</strong>, an amateur linguist from Los Angeles who studied linguistics at Cal State Fullerton but could not afford to go on, and went to work for the California Department of Motor Vehicles. He began what would become Ithkuil in the late 1970s, after earlier inventions: Mbozo, made at fifteen, and Pskeoj, whose vocabulary he pounded out at random on a typewriter. He published the first complete version in 2004 on his personal site, then a simplified reworking called <strong>Ilaksh</strong> in 2007, then reverted and expanded it as Ithkuil III ("Ithkuil 2011") in 2011, refining that through 2020, and in February 2023 he replaced it outright with a successor language, <strong>New Ithkuil</strong> (TNIL, "The New Ithkuilic Language"), which cuts the sound system to 31 consonants and 9 vowels. He has never claimed Ithkuil should be a community language. He calls it a thought experiment.</p>
+  <p>The creator is <strong>John Quijada</strong>, an amateur linguist from Los Angeles. He studied linguistics at Cal State Fullerton but could not afford to go on, and went to work for the California Department of Motor Vehicles. He began what would become Ithkuil in the late 1970s, after earlier inventions: Mbozo, made at fifteen, and Pskeoj, whose vocabulary he pounded out at random on a typewriter. He published the first complete version in 2004 on his personal site. A simplified reworking called <strong>Ilaksh</strong> followed in 2007. He then reverted and expanded it as Ithkuil III ("Ithkuil 2011") in 2011 and kept refining that through 2020. In February 2023 he replaced it outright with a successor language, <strong>New Ithkuil</strong> (TNIL, "The New Ithkuilic Language"), which cuts the sound system to 31 consonants and 9 vowels. He has never claimed Ithkuil should be a community language. He calls it a thought experiment.</p>
   
   <p>Some of the design parameters are vertigo-inducing:</p>
   
   <ul>
-    <li>The 2004 phonology used <strong>82 phonemes</strong> — 65 consonants and 17 vowels — including ejectives, uvulars, pharyngeals, tone, and length contrasts. The 2011 revision trimmed it to 45 consonants and 13 vowels — far more than most languages, though not a world record: Taa (ǃXóõ) of Botswana is credited with 58 to 87 consonants and 20 to 31 vowels, depending on the analysis.</li>
+    <li>The 2004 phonology used <strong>82 phonemes</strong> (65 consonants and 17 vowels), including ejectives, uvulars, pharyngeals, tone, and length contrasts. The 2011 revision trimmed this to 45 consonants and 13 vowels. That is still far more than most languages, but not a world record: Taa (ǃXóõ) of Botswana is credited with 58 to 87 consonants and 20 to 31 vowels, depending on the analysis.</li>
     <li>The 2011 version has <strong>96 grammatical cases</strong> (the 2004 original had 81), against Hungarian's 18 or Finnish's 15.</li>
     <li>Every word encodes simultaneously: <em>configuration</em>, <em>affiliation</em>, <em>perspective</em>, <em>essence</em>, <em>extension</em>, <em>context</em> and several other categories that have no real equivalent in English.</li>
     <li>Verbs carry obligatory marking for <em>validation</em> — how the speaker knows the information (direct observation, inference, hearsay, intuition, etc.) — in a system more elaborate than most natural evidential systems.</li>
   </ul>
   
-  <p>A famous example sentence from Quijada's grammar:</p>
+  <p>An example sentence from Quijada's grammar:</p>
   
   <blockquote><em>Tram-mļöi hhâsmařpţuktôx.</em><br>"On the contrary, I think it may turn out that this rugged mountain range trails off at some point."</blockquote>
   
@@ -1535,11 +1571,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="34" data-lng="-118" data-zoom="4">🗺️ Fly to California (Quijada's home)</button>
   </div>
   
-  <p>Ithkuil shot to wider fame in <strong>December 2012</strong>, when Joshua Foer published a feature in <em>The New Yorker</em> titled "Utopian for Beginners". Foer reported that a Russian-speaking following had grown up around the language among adherents of "psychonetics", a self-development movement: Quijada was flown out to a conference in Elista, capital of the Russian republic of Kalmykia, in July 2010, and to a second one in Kiev in May 2011. At the Kiev conference, Oleg Bakhtiyarov — the psychologist who led the movement and directed a small private institution called the University of Effective Development, and no linguist — announced that from the following semester Ithkuil would be a mandatory part of that school's curriculum in Kiev and at three satellite campuses. Quijada, increasingly unnerved by the group, declined Bakhtiyarov's next invitation.</p>
+  <p>Ithkuil shot to wider fame in <strong>December 2012</strong>, when Joshua Foer published a feature in <em>The New Yorker</em> titled "Utopian for Beginners". Foer reported that a Russian-speaking following had grown up around the language among adherents of "psychonetics", a self-development movement. Quijada was flown out to a conference in Elista, capital of the Russian republic of Kalmykia, in July 2010, and to a second one in Kiev in May 2011. The movement's leader, Oleg Bakhtiyarov, was a psychologist, not a linguist, and directed a small private institution called the University of Effective Development. At the Kiev conference he announced that from the following semester Ithkuil would be a mandatory part of that school's curriculum in Kiev and at three satellite campuses. Quijada, increasingly unnerved by the group, declined Bakhtiyarov's next invitation.</p>
   
   <p>Quijada himself <strong>does not speak Ithkuil fluently</strong>. Every word requires consciously choosing among dozens of grammatical categories before opening one's mouth. Foer watched him translate the English verb "gawk": for fifteen minutes he paged back and forth through his spiral-bound manuscript, adding an affix for surprise, another for social impropriety, a stem for "non-volitional physiological response", until he emerged with one short word, <em>apq'uxasiu</em>.</p>
   
-  <p>Ithkuil is a failure only if you measure conlangs by community size. As a piece of <em>linguistic architecture</em>, a decades-long demonstration of how much meaning a few seconds of speech can be made to carry, few projects come close. It is to Esperanto what a Saturn V rocket is to a bicycle: nobody commutes on it, but it shows what is physically possible.</p>
+  <p>Measured by community size, Ithkuil is a failure. As <em>linguistic architecture</em> it is a decades-long test of how much meaning a few seconds of speech can be made to carry. It is to Esperanto what a Saturn V rocket is to a bicycle: nobody commutes on it, but it shows what is physically possible.</p>
         `,
         ja: `
   <p>たいていの人工言語は「学びやすさ」を目指す。<strong>イスクイル（Ithkuil）</strong>はその真逆だ。<em>工学言語</em>（engelang）と呼ばれる種類で、掲げる目標は「最小の形態素で最大の認知情報を運ぶこと」。作者の言葉を借りれば「理想化された言語工学の実験」だ。</p>
@@ -1548,18 +1584,18 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="40" data-lng="0" data-zoom="3">🗺️ イスクイルの「故郷」（どこにもない）へ飛ぶ</button>
   </div>
   
-  <p>作者は<strong>ジョン・キハダ</strong>（John Quijada）。ロサンゼルス出身のアマチュア言語学者で、カリフォルニア州立大学フラトン校で言語学を学んだものの、学業を続ける余裕がなく、カリフォルニア州車両管理局に就職した。15歳で作った<em>Mbozo</em>、タイプライターをでたらめに叩いて語彙をこしらえた<em>Pskeoj</em>といった習作を経て、1970年代後半に後のイスクイルとなる言語に着手した。2004年に最初の完成版を個人サイトで公開し、2007年には簡略化した改作<strong>Ilaksh</strong>（イラクシュ）を出した。2011年にはそれを撤回・拡張した第3版「Ithkuil 2011」を発表し、2020年まで改訂を続けた。そして2023年2月、これを後継言語<strong>New Ithkuil</strong>（TNIL＝The New Ithkuilic Language）に置き換えた。こちらは音体系を子音31・母音9にまで絞り込んでいる。彼自身、イスクイルをコミュニティ言語にすべきだと主張したことは一度もない。あくまで思考実験だ。</p>
+  <p>作者は<strong>ジョン・キハダ</strong>（John Quijada）。ロサンゼルス出身のアマチュア言語学者だ。カリフォルニア州立大学フラトン校で言語学を学んだが、学業を続ける余裕がなく、カリフォルニア州車両管理局に就職した。15歳で作った<em>Mbozo</em>、タイプライターをでたらめに叩いて語彙をこしらえた<em>Pskeoj</em>といった習作を経て、1970年代後半に後のイスクイルとなる言語に着手した。2004年に最初の完成版を個人サイトで公開し、2007年には簡略化した改作<strong>Ilaksh</strong>（イラクシュ）を出した。2011年にはそれを撤回・拡張した第3版「Ithkuil 2011」を発表し、2020年まで改訂を続けた。そして2023年2月、これを後継言語<strong>New Ithkuil</strong>（TNIL＝The New Ithkuilic Language）に置き換えた。こちらは音体系を子音31・母音9にまで絞り込んでいる。イスクイルをコミュニティ言語にすべきだと主張したことは一度もなく、本人はこれを思考実験と呼んでいる。</p>
   
   <p>その設計の細かさは、めまいがするほどだ。</p>
   
   <ul>
     <li>2004年版の音素は<strong>82個</strong>（子音65・母音17）。放出音、口蓋垂音、咽頭音、声調、長短対立まで含む。2011年版では子音45・母音13に削減された。大半の言語よりはるかに多いが、世界一というわけではない。ボツワナのタア語（ǃXóõ）は分析次第で子音58〜87、母音20〜31を数える。</li>
-    <li>2011年版の文法格は<strong>96</strong>（2004年の初版では81）。ハンガリー語の18、フィンランド語の15と比べてみてほしい。</li>
+    <li>2011年版の文法格は<strong>96</strong>（2004年の初版では81）。ハンガリー語は18、フィンランド語は15だ。</li>
     <li>すべての語が、<em>configuration（構成）</em>、<em>affiliation（成員間の目的関係）</em>、<em>perspective（視座）</em>、<em>essence（本質）</em>、<em>extension（拡張）</em>、<em>context（文脈）</em>などの情報を同時に表している。英語に対応概念のないカテゴリーが多い。</li>
     <li>動詞には<em>validation（情報源タイプ）</em>──直接観察か、推論か、伝聞か、直観か──を表す義務的標識がある。たいていの自然言語の証拠性体系より精密だ。</li>
   </ul>
   
-  <p>有名な例文を引こう。</p>
+  <p>キハダの文法書から例文を一つ引く。</p>
   
   <blockquote><em>Tram-mļöi hhâsmařpţuktôx.</em><br>「だが私としては、この険しい山脈は、どこかの時点でなだらかに消えていくのかもしれない、と思う。」</blockquote>
   
@@ -1569,11 +1605,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="34" data-lng="-118" data-zoom="4">🗺️ キハダの拠点カリフォルニアへ</button>
   </div>
   
-  <p>2012年12月、ジョシュア・フォアが<em>『ザ・ニューヨーカー』</em>に「Utopian for Beginners（初心者のためのユートピア）」と題する長編記事を発表し、イスクイルは一気に世間に知られた。記事によれば、ロシア語圏では「プシコネチカ（psychonetics）」という自己開発運動の信奉者たちがイスクイルに熱狂しており、キハダは2010年7月にカルムイク共和国の首都エリスタで、2011年5月にはキエフで開かれた大会に招かれた。キエフの会場では、この運動を率いる心理学者オレグ・バフチヤロフ（言語学者ではない）が、自身の主宰する私立校「効果的発展大学」のキエフ本校と三つの分校で、次学期からイスクイルを必修科目にすると宣言した。だがキハダは彼らの奇矯さに戸惑い、次の招待は辞退している。</p>
+  <p>2012年12月、ジョシュア・フォアが<em>『ザ・ニューヨーカー』</em>に「Utopian for Beginners（初心者のためのユートピア）」と題する長編記事を発表し、イスクイルは一気に世間に知られた。記事によれば、ロシア語圏では「プシコネチカ（psychonetics）」という自己開発運動の信奉者たちがイスクイルに熱狂していた。キハダは2010年7月にカルムイク共和国の首都エリスタで、2011年5月にはキエフで開かれた大会に招かれている。運動を率いていたのは心理学者のオレグ・バフチヤロフで、言語学者ではない。彼は私立校「効果的発展大学」を主宰しており、キエフの大会で、キエフ本校と三つの分校で次学期からイスクイルを必修科目にすると宣言した。キハダは彼らの奇矯さに戸惑い、次の招待は辞退している。</p>
   
-  <p>キハダ自身、<strong>イスクイルを流暢には話せない</strong>。一語ごとに、口を開く前に数十の文法カテゴリーから意識的に選ばなければならないのだ。フォアは、キハダが英語の動詞 "gawk"（ぽかんと見とれる）を訳すところを見ている。キハダはらせん綴じの原稿を15分にわたって行きつ戻りつめくり、驚きを表す接辞を足し、社会的な不作法を表す接辞を足し、「意図しない生理的反応」を表す語幹を選び、ようやく短い一語 <em>apq'uxasiu</em> にたどり着いた。</p>
+  <p>キハダ自身、<strong>イスクイルを流暢には話せない</strong>。一語話すたびに、口を開く前に数十の文法カテゴリーから意識して選ばなければならない。フォアは、キハダが英語の動詞 "gawk"（ぽかんと見とれる）を訳すところを見ている。キハダはらせん綴じの原稿を15分にわたって行きつ戻りつめくり、驚きを表す接辞を足し、社会的な不作法を表す接辞を足し、「意図しない生理的反応」を表す語幹を選び、ようやく短い一語 <em>apq'uxasiu</em> にたどり着いた。</p>
   
-  <p>イスクイルは失敗作だろうか。コミュニティ規模で測ればそうかもしれない。だが、ほんの数秒の発話にどれだけの意味を詰め込めるのか──それを何十年もかけて示してみせた<em>言語建築</em>として、これに迫るプロジェクトはほとんどない。エスペラントが自転車なら、イスクイルはサターンV型ロケットだ。誰も通勤には使わない。だが、何が物理的に可能かを示してくれる。</p>
+  <p>話者コミュニティの大きさで測れば、イスクイルは失敗作だ。だが<em>言語建築</em>として見れば、数秒の発話にどれだけの意味を詰め込めるかを何十年もかけて試した実験である。エスペラントが自転車なら、イスクイルはサターンV型ロケットだ。誰も通勤には使わないが、物理的にどこまで可能かを示している。</p>
         `,
       },
       sources: [
@@ -1601,7 +1637,7 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>Most alphabets evolved. They drift over centuries from pictographs to abstractions, until no one quite remembers why a "B" looks the way it does. <strong>Hangul</strong> is not like that. Hangul has a birthday, more or less: South Korea celebrates it on <strong>9 October</strong>, a best estimate for when its explanatory handbook, the <em>Hunminjeongeum Haerye</em>, came out in the ninth lunar month of 1446 (the book is dated only to the first ten days of that month). And it has a named inventor: <strong>King Sejong the Great</strong> (世宗大王, <em>Sejong Daewang</em>; r. 1418–1450) of Joseon Korea, working with the scholars of his Hall of Worthies (集賢殿, <em>Jiphyeonjeon</em>).</p>
+  <p>Most alphabets evolved. They drift over centuries from pictographs to abstractions, until no one quite remembers why a "B" looks the way it does. <strong>Hangul</strong> is not like that. Hangul has a birthday, more or less. South Korea celebrates it on <strong>9 October</strong>. That date is a best estimate for the release of its explanatory handbook, the <em>Hunminjeongeum Haerye</em>, in the ninth lunar month of 1446; the book is dated only to the first ten days of that month. Hangul also has a named inventor: <strong>King Sejong the Great</strong> (世宗大王, <em>Sejong Daewang</em>; r. 1418–1450) of Joseon Korea, working with the scholars of his Hall of Worthies (集賢殿, <em>Jiphyeonjeon</em>).</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="ko" data-zoom="6">🌍 Show Korean on map</button>
@@ -1614,7 +1650,7 @@ const TRIVIA_ARTICLES = [
   
   <p>Before Hangul, Koreans wrote in <em>Hanja</em> (Chinese characters), usually in Classical Chinese, a system so demanding that full literacy was largely confined to the male aristocratic <em>yangban</em> class. The new script was meant to be the opposite. The handbook's closing essay, by the scholar Jeong In-ji, boasts that a clever person could master it before the morning was out, and even a slow one within ten days.</p>
   
-  <p>What Sejong and his scholars produced is the most-cited example of a <strong>featural alphabet</strong>, a category proposed by Geoffrey Sampson in 1985 and not accepted by every scholar, John DeFrancis among the dissenters. The term means that the shapes of the letters reflect the phonetic features of the sounds they represent:</p>
+  <p>What Sejong and his scholars produced is the most-cited example of a <strong>featural alphabet</strong>. Geoffrey Sampson proposed the category in 1985, and not every scholar accepts it; John DeFrancis was among the dissenters. The term means that the shapes of the letters reflect the phonetic features of the sounds they represent:</p>
   
   <ul>
     <li><strong>ㄱ</strong> (g/k) is a side view of the back of the tongue rising to block air at the soft palate.</li>
@@ -1633,15 +1669,15 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="ko">💧 "Water" — <em>물</em></button>
   </div>
   
-  <p>The Korean Confucian elite hated it. Choe Manri, deputy head of the Hall of Worthies itself, led a group of its scholars in a famous 1444 memorial calling Hangul "Mongol- or barbarian-like" and warning that adopting a vernacular script would sever Korea from civilized (i.e. Chinese) learning. Sejong overruled him. Even so, after Sejong's death in 1450, Hangul was sidelined; King Yeonsangun banned it outright in 1504 after anonymous Hangul leaflets criticized him. For most of the next four centuries it survived as a "women's script" (<em>amkeul</em>) and a tool of popular literature, while serious scholarship continued in hanja.</p>
+  <p>The Korean Confucian elite hated it. In 1444 Choe Manri, deputy head of the Hall of Worthies itself, led a group of its scholars in a memorial to the throne. It called Hangul "Mongol- or barbarian-like" and warned that adopting a vernacular script would sever Korea from civilized (i.e. Chinese) learning. Sejong overruled him. Even so, after Sejong's death in 1450, Hangul was sidelined. King Yeonsangun banned it outright in 1504 after anonymous Hangul leaflets criticized him. For most of the next four centuries it survived as a "women's script" (<em>amkeul</em>) and a tool of popular literature, while serious scholarship continued in hanja.</p>
   
-  <p>Hangul's comeback began in the 1890s. In 1894 the Joseon court made it the preferred script for official documents, and the grammarian Ju Si-gyeong and his circle studied it systematically and gave it its modern name, <em>Hangeul</em>, which appears in the early 1910s and can be read as "Korean script" or "great script". Under Japanese colonial rule (1910–1945) Korean language and writing were increasingly suppressed, especially from the late 1930s; in 1942 members of the Korean Language Society were arrested en masse. That same society had founded Hangul Day (한글날, <em>Hangeullal</em>) in 1926. Independent South Korea made it a public holiday in 1949, demoted it in 1990 to save working days, and restored the day off in 2013. North Korea calls the script <em>Chosŏn'gŭl</em> and keeps its own holiday on 15 January, apparently marking the 1443 announcement rather than the 1446 publication. Adult literacy in South Korea is now among the highest in the world.</p>
+  <p>Hangul's comeback began in the 1890s. In 1894 the Joseon court made it the preferred script for official documents. The grammarian Ju Si-gyeong and his circle studied it systematically and gave it its modern name, <em>Hangeul</em>. The name appears in the early 1910s and can be read as "Korean script" or "great script". Under Japanese colonial rule (1910–1945) Korean language and writing were increasingly suppressed, especially from the late 1930s. In 1942 members of the Korean Language Society were arrested en masse. That same society had founded Hangul Day (한글날, <em>Hangeullal</em>) in 1926. Independent South Korea made it a public holiday in 1949, demoted it in 1990 to save working days, and restored the day off in 2013. North Korea calls the script <em>Chosŏn'gŭl</em> and keeps its own holiday on 15 January, apparently marking the 1443 announcement rather than the 1446 publication. Adult literacy in South Korea is now among the highest in the world.</p>
   
   <p>The historians Edwin O. Reischauer and John K. Fairbank described Hangul in 1960 as "perhaps the most scientific system of writing in general use in any country". Its basic letter shapes can be learned quickly, although full reading and writing fluency still takes years. The <em>Hunminjeongeum Haerye</em> preserves an unusually detailed contemporary account of the script's design principles and intended use.</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Building the vowels from three elements</caption><tr><th>Letter</th><th>Built from</th><th>Romanization</th></tr><tr><td class="g" lang="ko">ㆍ</td><td>dot · = heaven</td><td>no longer used</td></tr><tr><td class="g" lang="ko">ㅡ</td><td>horizontal line ─ = earth</td><td><em>eu</em></td></tr><tr><td class="g" lang="ko">ㅣ</td><td>vertical line │ = man</td><td><em>i</em></td></tr><tr><td class="g" lang="ko">ㅗ</td><td>dot above ─</td><td><em>o</em></td></tr><tr><td class="g" lang="ko">ㅜ</td><td>dot below ─</td><td><em>u</em></td></tr><tr><td class="g" lang="ko">ㅏ</td><td>dot to the right of │</td><td><em>a</em></td></tr><tr><td class="g" lang="ko">ㅓ</td><td>dot to the left of │</td><td><em>eo</em></td></tr><tr><td class="g" lang="ko">ㅛ ㅑ ㅠ ㅕ</td><td>two dots: adds a y- sound</td><td><em>yo ya yu yeo</em></td></tr></table></div>
         `,
         ja: `
-  <p>たいていの文字体系は「進化」する。何百年もかけて絵文字から抽象記号へと少しずつ変わり、誰も「なぜBはこの形なのか」を覚えていない。<strong>ハングル</strong>はそうではない。ハングルには誕生日がある──だいたいのところは。韓国では<strong>10月9日</strong>に祝うが、これは解説書『<em>訓民正音解例本</em>』が1446年の陰暦9月に刊行された時期を推定した日付だ（本そのものには「9月上旬」としか記されていない）。そして名前のある発明者がいる。朝鮮王朝第4代国王、<strong>世宗大王</strong>（在位1418〜1450）と、彼の集賢殿（チピョンジョン）の学者たちである。</p>
+  <p>たいていの文字体系は「進化」する。何百年もかけて絵文字から抽象記号へと少しずつ変わり、誰も「なぜBはこの形なのか」を覚えていない。<strong>ハングル</strong>はそうではない。ハングルには、おおよその誕生日がある。韓国では<strong>10月9日</strong>に祝う。解説書『<em>訓民正音解例本</em>』は1446年の陰暦9月に刊行されたが、本には「9月上旬」としか記されていない。10月9日はその時期から推定した日付だ。発明者の名前もわかっている。朝鮮王朝第4代国王、<strong>世宗大王</strong>（在位1418〜1450）と、彼の集賢殿（チピョンジョン）の学者たちである。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="ko" data-zoom="6">🌍 地図で朝鮮語を見る</button>
@@ -1652,20 +1688,20 @@ const TRIVIA_ARTICLES = [
   
   <blockquote>「国の言葉は中国と異なり、漢字とは通じ合わない。それゆえ無学な民が言いたいことがあっても、ついに己の思いを述べることができない者が多い。これを憐れんで、新たに二十八字を作る。誰もが容易に習い、日々の暮らしに役立てんことを願うのみである」──世宗『訓民正音』序、1446年</blockquote>
   
-  <p>ハングル以前の朝鮮では、文章は漢字（ハンジャ）で、たいていは漢文で書かれ、その習得負担ゆえに十分な読み書きができるのはほぼ男性の両班（ヤンバン）階級に限られていた。新しい文字はその正反対を目指した。解説書の巻末に学者・鄭麟趾（チョン・インジ）が寄せた文章は、賢い者なら朝のうちに、愚かな者でも十日あれば覚えられる、と胸を張っている。</p>
+  <p>ハングル以前の朝鮮では、文章は漢字（ハンジャ）で、たいていは漢文で書かれた。習得の負担が大きく、十分に読み書きできるのはほぼ男性の両班（ヤンバン）階級に限られていた。新しい文字はその正反対を目指した。解説書の巻末に学者・鄭麟趾（チョン・インジ）が寄せた文章は、賢い者なら朝のうちに、愚かな者でも十日あれば覚えられる、と胸を張っている。</p>
   
-  <p>その結果生まれた文字は、<strong>素性文字</strong>のもっとも代表的な例とされる。ジェフリー・サンプソンが1985年に提唱した分類で、ジョン・ドフランシスをはじめ異を唱える研究者もいる。文字の形が、その音の調音特徴を直接表しているのだ。</p>
+  <p>その結果生まれた文字は、<strong>素性文字</strong>の例としてもっともよく挙げられる。ジェフリー・サンプソンが1985年に提唱した分類で、ジョン・ドフランシスをはじめ異を唱える研究者もいる。素性文字では、字の形がその音の調音の特徴を表す。</p>
   
   <ul>
     <li><strong>ㄱ</strong>（g/k）は、舌の奥が軟口蓋に向かって上がる側面図。</li>
     <li><strong>ㄴ</strong>（n）は舌先が歯茎に触れる形。</li>
     <li><strong>ㅁ</strong>（m）は閉じた口。</li>
-    <li><strong>ㅅ</strong>（s）は歯の形──摩擦が起きる位置。</li>
+    <li><strong>ㅅ</strong>（s）は歯の形。摩擦は歯のところで起きる。</li>
     <li><strong>ㅇ</strong>（ng／無音）は開いた喉。</li>
     <li>激音は元の字に画を足して作り（加画：ㄱ → ㅋ、ㄷ → ㅌ、ㅂ → ㅍ）、濃音は同じ字を二つ並べて作る（各自並書：ㄱ → ㄲ）。どちらも、字形の複雑さが音の複雑さに対応している。</li>
   </ul>
   
-  <p>母音はさらに思想的だ。基本要素は三つ──横線 ─（地）、縦線 │（人）、点 ·（天、後に短線に）。儒教でいう三才にあたるこの三つを組み合わせて、ㅏ・ㅓ・ㅗ・ㅜ などすべての母音が作られる。</p>
+  <p>母音はさらに思想的だ。基本要素は横線 ─（地）、縦線 │（人）、点 ·（天。のちに短い線になった）の三つ。儒教でいう三才にあたるこの三つを組み合わせて、ㅏ・ㅓ・ㅗ・ㅜ などすべての母音が作られる。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="one" data-code="ko">1️⃣ 「1」は<em>하나</em>／<em>일</em></button>
@@ -1673,9 +1709,9 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="ko">💧 「水」は<em>물</em></button>
   </div>
   
-  <p>儒教官僚はこれを嫌った。集賢殿の副長官にあたる崔萬理（チェ・マンリ）は1444年、殿内の学者たちを率いて出した有名な反対上疏で「ハングルはモンゴル・夷狄の文字に似ており、これを採用すれば中華の学問から遠ざかる」と警告した。世宗は退けたが、1450年の死後ハングルは冷遇され、1504年には燕山君が、自らを批判する匿名のハングルの貼り紙を理由に正式に禁止する。以後400年近く、ハングルは<em>암클</em>（アムクル、女文字）、または民衆文学の道具として生き延びる一方、正格の学問は漢字で続いた。</p>
+  <p>儒教官僚はこれを嫌った。1444年、集賢殿の副長官にあたる崔萬理（チェ・マンリ）は、殿内の学者たちを率いて反対の上疏（国王への意見書）を出した。上疏はハングルを「モンゴルや夷狄のようだ」と呼び、自国語の文字を採れば中華の学問から遠ざかると警告した。世宗はこれを退けた。だが1450年に世宗が亡くなるとハングルは冷遇され、1504年には燕山君が、自分を批判する匿名のハングルの貼り紙をきっかけに正式に禁止した。以後400年近く、ハングルは<em>암클</em>（アムクル、女文字）として、また民衆文学の道具として生き延びた。正格の学問は漢字で続いた。</p>
   
-  <p>復権は1890年代に始まった。1894年、朝鮮王朝は公文書にハングルを優先して用いることを定め、文法学者の周時経（チュ・シギョン）とその周辺の人々がハングルを体系的に研究し、今の名<em>ハングル</em>を与えた。この名は1910年代初めに現れ、「韓の文字」とも「偉大な文字」とも読める。日本統治期（1910〜1945年）には朝鮮語とその文字は次第に抑圧され、1930年代後半からはそれが一段と強まった。1942年には朝鮮語学会の会員が大量に検挙されている。その朝鮮語学会こそ、1926年に「ハングルの日（한글날）」を始めた団体だった。独立後の韓国は1949年にこれを公休日としたが、1990年に労働日確保のため公休日から外し、2013年に再び休日に戻した。北朝鮮はこの文字を<em>チョソングル</em>と呼び、独自の記念日を1月15日に置いている。1446年の刊行ではなく、1443年の創製の発表を記念したものらしい。今日の韓国の成人識字率は世界でも最高水準にある。</p>
+  <p>復権は1890年代に始まった。1894年、朝鮮王朝は公文書にハングルを優先して用いることを定めた。文法学者の周時経（チュ・シギョン）とその周辺の人々はハングルを体系的に研究し、今の名<em>ハングル</em>を与えた。この名は1910年代初めに現れ、「韓の文字」とも「偉大な文字」とも読める。日本統治期（1910〜1945年）には朝鮮語とその文字は次第に抑圧され、1930年代後半からはそれが一段と強まった。1942年には朝鮮語学会の会員が大量に検挙されている。その朝鮮語学会こそ、1926年に「ハングルの日（한글날）」を始めた団体だった。独立後の韓国は1949年にこれを公休日としたが、1990年に労働日確保のため公休日から外し、2013年に再び休日に戻した。北朝鮮はこの文字を<em>チョソングル</em>と呼び、独自の記念日を1月15日に置いている。1446年の刊行ではなく、1443年の創製の発表を記念したものらしい。今日の韓国の成人識字率は世界でも最高水準にある。</p>
   
 <p>歴史家のエドウィン・O・ライシャワーとジョン・K・フェアバンクは1960年、ハングルを「世界で使われている文字体系のうち、おそらく最も科学的なもの」と評した。基本字母は比較的短期間で覚えられるが、読み書きの習熟には他の文字と同じく時間がかかる。『訓民正音解例』には字形の設計原理と使用目的が同時代の資料として詳しく残されている。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>三要素から母音を組み立てる</caption><tr><th>字母</th><th>組み立て</th><th>ローマ字</th></tr><tr><td class="g" lang="ko">ㆍ</td><td>点 ·＝天</td><td>現在は使われない</td></tr><tr><td class="g" lang="ko">ㅡ</td><td>横線 ─＝地</td><td><em>eu</em></td></tr><tr><td class="g" lang="ko">ㅣ</td><td>縦線 │＝人</td><td><em>i</em></td></tr><tr><td class="g" lang="ko">ㅗ</td><td>─ の上に点</td><td><em>o</em></td></tr><tr><td class="g" lang="ko">ㅜ</td><td>─ の下に点</td><td><em>u</em></td></tr><tr><td class="g" lang="ko">ㅏ</td><td>│ の右に点</td><td><em>a</em></td></tr><tr><td class="g" lang="ko">ㅓ</td><td>│ の左に点</td><td><em>eo</em></td></tr><tr><td class="g" lang="ko">ㅛ ㅑ ㅠ ㅕ</td><td>点を二つ：y- の音が加わる</td><td><em>yo ya yu yeo</em></td></tr></table></div>
@@ -1717,11 +1753,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="chr">👋 "Hello" — <em>ᎣᏏᏲ (osiyo)</em></button>
   </div>
   
-  <p>Sequoyah was a silversmith, lame since early life (whether from a wound, a hunting accident or illness is not known), who fought with the Cherokee Regiment under Andrew Jackson in the Creek War of 1813–14. He spoke no English and had had no formal schooling. But he had seen English-speaking soldiers reading and writing letters during the war — what the Cherokee called "talking leaves" — and he became convinced that this was not magic but a technology, and that his own people deserved it too.</p>
+  <p>Sequoyah was a silversmith, lame since early life (whether from a wound, a hunting accident or illness is not known), who fought with the Cherokee Regiment under Andrew Jackson in the Creek War of 1813–14. He spoke no English and had had no formal schooling. But during the war he had seen English-speaking soldiers reading and writing letters, which the Cherokee called "talking leaves". He became convinced that writing was a technology, not magic, and that his own people deserved it too.</p>
   
   <p>From around 1809 he worked obsessively on the problem. His first attempt was logographic: one picture-like symbol per word. It soon became clear that no one could memorise that many signs. His neighbours thought he had lost his mind, and his wife is said to have burned his early work as witchcraft. He started again.</p>
   
-  <p>The breakthrough was the realisation that Cherokee, like Japanese, has a fairly small inventory of distinct syllables — about 85. A <strong>syllabary</strong>, not an alphabet, was the natural fit. He assigned one symbol to each syllable. By his own account he first had about two hundred characters and, with his daughter's help, whittled them down to eighty-six. Many were borrowed shapes: he is thought to have copied letters from printed English (and possibly Greek) texts he could not read, plus shapes of his own, treating each as a blank token to be matched to a Cherokee sound. The result has letters that look familiar but have nothing to do with the sounds of their European counterparts:</p>
+  <p>The breakthrough was the realisation that Cherokee, like Japanese, has a fairly small inventory of distinct syllables — about 85. A <strong>syllabary</strong>, not an alphabet, was the natural fit. He assigned one symbol to each syllable. By his own account he first had about two hundred characters and, with his daughter's help, whittled them down to eighty-six. Many were borrowed shapes. He is thought to have copied letters from printed English (and possibly Greek) texts he could not read, and added shapes of his own. He treated each one as a blank token to be matched to a Cherokee sound. The result has letters that look familiar but have nothing to do with the sounds of their European counterparts:</p>
   
   <ul>
     <li><strong>D</strong> in Cherokee is <em>a</em></li>
@@ -1731,7 +1767,11 @@ const TRIVIA_ARTICLES = [
     <li><strong>Ꮁ</strong> looks like Greek gamma (Γ) but is the Cherokee syllable <em>hu</em></li>
   </ul>
   
-  <p>Around 1821 he demonstrated the system to Cherokee leaders. His six-year-old daughter <em>Ayoka</em> was sent out of earshot while the men named words for him to write down; then she was called back and read them aloud. The leaders were amazed but suspected sorcery. So Sequoyah asked them to pick some bright young men to learn the system. After several months of training the pupils were separated and tested with messages chosen by sceptics, and they passed. Once people saw it worked, the syllabary spread from town to town at astonishing speed: a fluent Cherokee speaker had only to learn 86 signs, with no spelling to master.</p>
+  <p>Around 1821 he demonstrated the system to Cherokee leaders. His six-year-old daughter <em>Ayoka</em> was sent out of earshot while the men named words for him to write down; then she was called back and read them aloud. The leaders were amazed but suspected sorcery. So Sequoyah asked them to pick some bright young men to learn the system. After several months of training the pupils were separated and tested with messages chosen by sceptics, and they passed.</p>
+  
+  <blockquote>"The tribes watched the youths for several months with anxiety; and when they offered themselves for examination, the feelings of all were wrought up to the highest pitch." — Samuel Lorenzo Knapp, <em>Lectures on American Literature</em>, 1829, describing the test of Sequoyah's first pupils</blockquote>
+  
+  <p>Once people saw it worked, the syllabary spread quickly from town to town: a fluent Cherokee speaker had only to learn 86 signs, with no spelling to master.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="chr">💧 "Water" — <em>ᎠᎹ (ama)</em></button>
@@ -1739,18 +1779,16 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="moon" data-code="chr">🌙 "Moon" — <em>ᏅᏓ ᏒᏃᏱ (nvda svnoyi)</em></button>
   </div>
   
-  <p>What happened next has few parallels in the history of literacy. The Cherokee Nation adopted the syllabary officially in 1825, and by then, according to the historian William McLoughlin, most Cherokees could already read and write in it. By 1828 they had begun publishing <em>Tsalagi Tsulehisanvhi / Cherokee Phoenix</em>, the first Native American newspaper, printed bilingually in Cherokee and English on a custom-cast syllabary type. Within roughly ten years of Sequoyah's 1821 demonstration, contemporary observers — including American missionaries — estimated that <strong>Cherokee literacy in their own script exceeded the literacy rate of surrounding white settlers in English</strong>.</p>
+  <p>The Cherokee Nation adopted the syllabary officially in 1825. By then, according to the historian William McLoughlin, most Cherokees could already read and write in it. By 1828 they had begun publishing <em>Tsalagi Tsulehisanvhi / Cherokee Phoenix</em>, the first Native American newspaper, printed bilingually in Cherokee and English on a custom-cast syllabary type. Within roughly ten years of Sequoyah's 1821 demonstration, contemporary observers — including American missionaries — estimated that <strong>Cherokee literacy in their own script exceeded the literacy rate of surrounding white settlers in English</strong>.</p>
   
-  <blockquote>"The tribes watched the youths for several months with anxiety; and when they offered themselves for examination, the feelings of all were wrought up to the highest pitch." — Samuel Lorenzo Knapp, <em>Lectures on American Literature</em>, 1829, describing the test of Sequoyah's first pupils</blockquote>
+  <p>In 1838–1839 the Cherokee Nation was a literate, constitutional state that published its own newspaper. Even so, President Martin Van Buren's administration, carrying out the removal treaty Andrew Jackson had secured, forced the Cherokee westward on the <strong>Trail of Tears</strong>. An estimated 4,000 of 16,000 Cherokee died. The syllabary went with them. Sequoyah himself died in 1843 in Mexico, searching for a rumoured separated band of Cherokee.</p>
   
-  <p>The triumph was followed by tragedy. In 1838–1839, despite the Cherokee Nation's literate, constitutional, newspaper-publishing modern state, President Martin Van Buren's administration — executing the removal treaty Andrew Jackson had secured — forced them westward on the <strong>Trail of Tears</strong>; an estimated 4,000 of 16,000 Cherokee died. The syllabary went with them. Sequoyah himself died in 1843 in Mexico, searching for a rumoured separated band of Cherokee.</p>
-  
-  <p>Today the Cherokee syllabary is taught in immersion schools in Tahlequah, Oklahoma and Cherokee, North Carolina. It is in Unicode — the original block at U+13A0–U+13FF, joined in 2015 by a Cherokee Supplement block for the lowercase letters — supported by Apple and Google operating systems, and has been used to write everything from translations of the Bible to modern social-media posts. The California coast redwood <em>Sequoia sempervirens</em> is traditionally said to be named after him, though how its namer, Endlicher, arrived at the name in 1847 is still argued over.</p>
+  <p>Today the Cherokee syllabary is taught in immersion schools in Tahlequah, Oklahoma and Cherokee, North Carolina. It is in Unicode: the original block is U+13A0–U+13FF, and a Cherokee Supplement block for the lowercase letters joined it in 2015. Apple and Google operating systems support it, and it has been used to write everything from translations of the Bible to modern social-media posts. The California coast redwood <em>Sequoia sempervirens</em> is traditionally said to be named after him, though how its namer, Endlicher, arrived at the name in 1847 is still argued over.</p>
   
   <p>His idea also travelled far beyond the Cherokee. Missionaries and local inventors who heard of it went on to create syllabaries of their own; the linguist Peter Unseth counts 21 scripts, used for more than 65 languages in North America, Africa and Asia, that trace back to Sequoyah's example. The man could not read English. He gave a nation a script, and showed the world it could be done.</p>
         `,
         ja: `
-<p><strong>シクウォイア</strong>（ᏍᏏᏉᏯ、英語名 George Guess、約1770〜1843）は、記録に残る歴史の中でほとんど誰も成し遂げていないことをやってのけた。どの言語の読み書きもできないまま、自分の言語のために、完全に機能する文字体系をまるごと発明したのだ。19世紀には独力でできたはずがないと疑う書き手も少しはいたが、音節文字そのものと、チェロキーの人々がそれを驚くほどの速さで受け入れた経緯は、しっかり記録に残っている。</p>
+<p><strong>シクウォイア</strong>（ᏍᏏᏉᏯ、英語名 George Guess、約1770〜1843）は、記録に残る歴史の中でほとんど誰も成し遂げていないことをやってのけた。どの言語の読み書きもできないまま、自分の言語のために、完全に機能する文字体系をまるごと発明したのだ。19世紀には、独力でできたはずがないと疑う書き手も少しはいた。だが音節文字そのものと、チェロキーの人々がそれを短期間で受け入れた経緯は、しっかり記録に残っている。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="chr" data-zoom="5">🌍 地図でチェロキー語を見る</button>
@@ -1761,7 +1799,7 @@ const TRIVIA_ARTICLES = [
   
   <p>1809年ごろから彼は取り憑かれたように作業した。最初の試みは表語的、すなわち単語ごとに絵のような記号を1つずつ当てるものだった。だが、それほど多くの記号は誰にも覚えきれないことがすぐに明らかになる。近所の人々は彼の気が触れたと思い、妻は初期の原稿を妖術だとして焼いてしまった、という逸話まで残る。彼はゼロから始め直した。</p>
   
-  <p>突破口は、チェロキー語は日本語と同じく、はっきり区別される音節の種類が比較的少ない（約85）と気づいたことだった。それならアルファベットより<strong>音節文字（syllabary）</strong>のほうが向いている。彼は1音節に1記号を割り振った。本人の話では、最初はおよそ200字あったものを、娘の手を借りて86字まで絞り込んだという。字形の多くは借り物だ。読めもしない英語の（もしかするとギリシャ語の）印刷物から文字を写し取ったと考えられており、そこに自作の形も加えて、それぞれを元の読みと切り離した、ただの記号としてチェロキー語の音に当てはめていった。見た目はヨーロッパ文字なのに、読みはまるで違う字が並んだ。</p>
+  <p>突破口は、チェロキー語は日本語と同じく、はっきり区別される音節の種類が比較的少ない（約85）と気づいたことだった。それならアルファベットより<strong>音節文字（syllabary）</strong>のほうが向いている。彼は1音節に1記号を割り振った。本人の話では、最初はおよそ200字あったものを、娘の手を借りて86字まで絞り込んだという。字形の多くは借り物だ。読めもしない英語の（もしかするとギリシャ語の）印刷物から文字を写し取り、自作の形も加えたと考えられている。それぞれを元の読みと切り離し、ただの記号としてチェロキー語の音に当てはめていった。見た目はヨーロッパ文字なのに、読みはまるで違う字が並んだ。</p>
   
   <ul>
     <li><strong>D</strong> はチェロキーでは <em>a</em></li>
@@ -1771,7 +1809,11 @@ const TRIVIA_ARTICLES = [
     <li><strong>Ꮁ</strong> はギリシャ文字のガンマ（Γ）に見えるがチェロキーの <em>hu</em></li>
   </ul>
   
-  <p>1821年ごろ、彼はチェロキーの指導者たちの前でこの文字を実演してみせた。6歳の娘<em>アヨカ</em>を声の届かない場所へ下がらせ、男たちが挙げた言葉を彼が書き留める。それから娘を呼び戻し、読み上げさせたのだ。指導者たちは驚嘆したが、妖術ではないかと疑った。そこでシクウォイアは、利発な若者を何人か選んでこの文字を学ばせてほしいと頼んだ。数か月の訓練ののち、若者たちは別々にされ、疑い深い人々が選んだ文面で試されたが、見事に合格した。本当に使えるとわかると、音節文字は町から町へ驚くべき速さで広まった。チェロキー語を流暢に話す人なら、86の記号を覚えるだけでよく、綴りを学ぶ必要はなかった。</p>
+  <p>1821年ごろ、彼はチェロキーの指導者たちの前でこの文字を実演してみせた。6歳の娘<em>アヨカ</em>を声の届かない場所へ下がらせ、男たちが挙げた言葉を彼が書き留める。それから娘を呼び戻し、読み上げさせたのだ。指導者たちは驚嘆したが、妖術ではないかと疑った。そこでシクウォイアは、利発な若者を何人か選んでこの文字を学ばせてほしいと頼んだ。数か月の訓練ののち、若者たちは別々にされ、疑い深い人々が選んだ文面で試されたが、見事に合格した。</p>
+  
+  <blockquote>「部族は数か月のあいだ不安を抱えたままその若者たちを見守った。そして彼らが試験に臨んだとき、一同の感情は極限にまで高まった」── S・L・ナップ『アメリカ文学講義』1829年。シクウォイアの最初の生徒たちの試験を描いた一節</blockquote>
+  
+  <p>本当に使えるとわかると、音節文字は町から町へすばやく広まった。チェロキー語を流暢に話す人なら、86の記号を覚えるだけでよく、綴りを学ぶ必要はなかった。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="chr">💧 「水」は<em>ᎠᎹ (ama)</em></button>
@@ -1779,11 +1821,9 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="moon" data-code="chr">🌙 「月」は<em>ᏅᏓ ᏒᏃᏱ (nvda svnoyi)</em></button>
   </div>
   
-  <p>そこから先は、識字の歴史でもほとんど類例のない展開となる。チェロキー国は1825年、シラバリーを公式に採用したが、歴史家ウィリアム・マクローリンによれば、その頃にはすでにチェロキーの大半がこの文字で読み書きできた。1828年には全米初の先住民新聞<em>『Tsalagi Tsulehisanvhi / チェロキー・フェニックス』</em>がチェロキー語・英語併載で刊行された。シクウォイアの実証から10年程度の間に、宣教師を含む同時代の観察者は「<strong>チェロキー族のチェロキー文字識字率は、周囲の白人入植者の英語識字率を上回っている</strong>」と推定するに至る。</p>
+  <p>チェロキー国は1825年にこの音節文字を公式に採用した。歴史家ウィリアム・マクローリンによれば、その頃にはすでにチェロキーの大半がこの文字で読み書きできた。1828年には全米初の先住民新聞<em>『Tsalagi Tsulehisanvhi / チェロキー・フェニックス』</em>がチェロキー語・英語併載で刊行された。シクウォイアの実証から10年ほどのうちに、宣教師を含む同時代の観察者たちは、<strong>チェロキー族のチェロキー文字識字率が、周囲の白人入植者の英語識字率を上回っている</strong>と推定した。</p>
   
-  <blockquote>「部族は数か月のあいだ不安を抱えたままその若者たちを見守った。そして彼らが試験に臨んだとき、一同の感情は極限にまで高まった」── S・L・ナップ『アメリカ文学講義』1829年。シクウォイアの最初の生徒たちの試験を描いた一節</blockquote>
-  
-  <p>しかし栄光のあとに悲劇が待っていた。チェロキー国は、読み書きが広まり、憲法と新聞を持つ近代国家だった。それにもかかわらず、1838〜1839年、ヴァン・ビューレン政権は、ジャクソンが取り付けた移住条約を執行する形で、チェロキーを西方へ強制移住させた。<strong>「涙の道（Trail of Tears）」</strong>である。1万6千人のうち約4千人が死んだと推定される。シラバリーは彼らとともに西へ運ばれた。シクウォイア自身は1843年、「西に分かれた同胞がいる」という噂を追ってメキシコ領内で客死した。</p>
+  <p>チェロキー国は、読み書きが広まり、憲法と新聞を持つ近代国家になっていた。それでも1838〜1839年、ヴァン・ビューレン政権は、ジャクソンが取り付けた移住条約を執行する形で、チェロキーを西方へ強制移住させた。<strong>「涙の道（Trail of Tears）」</strong>である。1万6千人のうち約4千人が死んだと推定される。音節文字は彼らとともに西へ運ばれた。シクウォイア自身は1843年、「西に分かれた同胞がいる」という噂を追ってメキシコ領内で客死した。</p>
   
   <p>今日、チェロキー文字はオクラホマ州タレクワやノースカロライナ州チェロキーのイマージョン学校で教えられている。Unicodeに収録され（もとのブロックはU+13A0〜U+13FFで、2015年には小文字用のCherokee Supplementブロックが加わった）、Apple・Googleが標準対応する。聖書翻訳から現代のSNS投稿まで使われている。カリフォルニアのセコイアメスギ（<em>Sequoia sempervirens</em>、コーストレッドウッド）は彼にちなむと伝統的に言われてきたが、命名者のエンドリッヒャーが1847年にこの名をどう思いついたかは今も議論が続いている。</p>
 
@@ -1808,7 +1848,7 @@ const TRIVIA_ARTICLES = [
       tags: ['syllabary', 'vai', 'liberia', 'west-africa', 'dream-script'],
       title: {
         en: 'Vai: the West African script that came in a dream',
-        ja: 'ヴァイ文字──夢から生まれた西アフリカの音節文字',
+        ja: 'ヴァイ文字：夢から生まれた西アフリカの音節文字',
       },
       summary: {
         en: 'In the early 1830s a Vai man named Momolu Duwalu Bukele dreamt that a tall white stranger brought him a book. He and five relatives then built a script for their own language, and today that script is on smartphones.',
@@ -1844,7 +1884,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="vai">👋 See Vai "Hello"</button>
   </div>
   
-  <p>Vai literacy became the subject of a famous <strong>1981 study by Sylvia Scribner and Michael Cole</strong>, <em>The Psychology of Literacy</em>. Vai society was — and to some extent still is — a natural laboratory: many adults are literate in one, two or three scripts (Vai, Arabic, Latin), each acquired in a different setting (Vai informally from kin, Arabic in Qur'an schools, Latin in colonial-style schools). Scribner and Cole compared the cognitive effects of each and concluded that the "intellectual benefits of literacy" famously claimed by earlier scholars were largely <em>specific to schooling</em>, not to literacy as such. Vai script literacy, learned informally, did not by itself transform thinking. It was an enormously influential finding in education research.</p>
+  <p><strong>Sylvia Scribner and Michael Cole's 1981 study</strong>, <em>The Psychology of Literacy</em>, is about Vai literacy. Many Vai adults read one, two or three scripts (Vai, Arabic, Latin), each learned in a different setting: Vai informally from kin, Arabic in Qur'an schools, Latin in colonial-style schools. That let Scribner and Cole compare the cognitive effects of each. They concluded that the "intellectual benefits of literacy" claimed by earlier scholars were largely <em>specific to schooling</em>, not to literacy as such. Vai script literacy, learned informally, did not by itself transform thinking.</p>
   
   <p>Vai script was added to <strong>Unicode 5.1 in 2008</strong> (block U+A500–U+A63F), and is now available on Android, iOS and major Linux distributions. There are Vai keyboard layouts and a small online community. Almost 200 years after Bukele's dream, a phone can send a message in the syllabary that six young men started in the 1830s.</p>
   
@@ -1852,7 +1892,7 @@ const TRIVIA_ARTICLES = [
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Vai signs (modern standard forms; tone is not written)</caption><tr><th>Sign</th><th>Reading</th><th>Meaning</th></tr><tr><td class="g" lang="vai">ꔤ</td><td><em>i</em></td><td>the syllable i</td></tr><tr><td class="g" lang="vai">ꕯ</td><td><em>na</em></td><td>the syllable na</td></tr><tr><td class="g" lang="vai">ꔤꕯ</td><td><em>ina</em></td><td>"come here!" (Bukele's dream example)</td></tr><tr><td class="g" lang="vai">ꕀ</td><td><em>ji</em></td><td>"water" (Koelle: once a picture)</td></tr><tr><td class="g" lang="vai">ꕚ</td><td><em>ta</em></td><td>"fire"</td></tr><tr><td class="g" lang="vai">ꘋ</td><td><em>ŋ</em></td><td>syllable-final nasal, written as a sign of its own</td></tr></table></div>
         `,
         ja: `
-  <p>文字の発明者が、夢や幻視を創案の契機として語る例がある。リベリアの<strong>ヴァイ文字</strong>は、そのもっともよく記録された例のひとつだ。1832〜33年ごろに生まれ、近代西アフリカで発明された最初期の文字のひとつに数えられる。</p>
+  <p>夢や幻の中で文字を授かったと語る文字の発明者は、一人ではない。リベリアの<strong>ヴァイ文字</strong>は、そのもっともよく記録された例のひとつだ。1832〜33年ごろに生まれ、近代西アフリカで発明された最初期の文字のひとつに数えられる。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="vai" data-zoom="6">🌍 地図でヴァイ語を見る</button>
@@ -1867,7 +1907,7 @@ const TRIVIA_ARTICLES = [
   
   <p>その仲間とは、弟のジャラ・バラコラと4人のいとこ、ジャラ・カリ、カリ・バラ、ファ・グバシ、ソ・タバクで、みな20歳から30歳だった。王の後ろ盾を得るため、彼らは塩の棒100本を献上した。王は新しい文字を教えるよう命じ、彼らは自分たちの町ジョンドゥに学校を開いた。そこでは少年も少女も、大人の男たちも、さらには一部の女性まで読み方を学んだ。ところが1年半ほど後、町は戦で焼かれ、書物もろとも灰になった。それでも文字は生き延びた。1962年にリベリア大学の委員会が標準化し、現行の字数はふつう約<strong>212字</strong>とされる。</p>
   
-  <p>ヴァイ語はマンディンカ語やバンバラ語と同じマンデ語族で、明確な (C)V(N) 音節構造と7母音、そして弁別的な声調を持つ。シラバリーはこの構造にほぼ対応しており、各文字が「子音＋母音」の組を表し、末尾の鼻音は別の鼻音字（ꘋ）を添えて書く。ただし声調だけは表記されない。ヴァイ語は声調言語だが、紙の上に声調記号は現れず、読み手が文脈から判断する。ケーレは、いくつかの字は絵から始まったと考えた。「水」を表す <em>dshi</em>（ꕀ）もその一つだが、ほかの字と同じように音のためだけにもよく使われる、と彼は記している。</p>
+  <p>ヴァイ語はマンディンカ語やバンバラ語と同じマンデ語族で、明確な (C)V(N) 音節構造と7母音、そして弁別的な声調を持つ。この音節文字はその構造にほぼそのまま対応する。各文字が「子音＋母音」の組を表し、音節末の鼻音は別の字（ꘋ）を添えて書く。ただし声調だけは表記されない。ヴァイ語は声調言語だが、紙の上に声調記号は現れず、読み手が文脈から判断する。ケーレは、いくつかの字は絵から始まったと考えた。「水」を表す <em>dshi</em>（ꕀ）もその一つだが、ほかの字と同じように音のためだけにもよく使われる、と彼は記している。</p>
   
   <ul>
     <li>ケーレは、ブケレのひらめきの源を、沿岸の商人の手紙を運んでいた日々にたどっている。遠くの町で彼がしでかしたいたずらを、主人が手紙で読み知ったとき、ブケレは不思議に思った。なぜ自分たちの民には、「広い土地を隔てていても互いに話ができる」こういうものがないのだろう、と。</li>
@@ -1880,11 +1920,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="vai">👋 ヴァイ語の「こんにちは」</button>
   </div>
   
-  <p>ヴァイ族の識字は教育学史でも有名な事例となった。<strong>シルヴィア・スクリブナーとマイケル・コールの1981年の研究『The Psychology of Literacy』</strong>がそれだ。ヴァイ社会では多くの成人が1〜3種の文字（ヴァイ／アラビア／ラテン）に通じ、それぞれ異なる場（親族から非公式に／クルアーン学校で／植民地式学校で）で習得していた。スクリブナーとコールは認知効果を比較し、過去の研究者が主張してきた「識字の知的恩恵」は、大部分が<em>学校教育に特有のもの</em>であって識字そのものの効果ではない、と結論づけた。家庭で習うヴァイ文字識字は、それ自体では思考様式を変容させていなかった。この知見は教育研究に絶大な影響を与えた。</p>
+  <p><strong>シルヴィア・スクリブナーとマイケル・コールの1981年の研究『The Psychology of Literacy』</strong>は、ヴァイ族の識字を扱っている。ヴァイ社会では多くの成人が1〜3種の文字（ヴァイ／アラビア／ラテン）を読み書きでき、それぞれを異なる場で身につけていた。ヴァイ文字は親族から非公式に、アラビア文字はクルアーン学校で、ラテン文字は植民地式の学校で習う。そのため二人は、文字ごとの認知効果を比べられた。結論は、過去の研究者が主張してきた「識字の知的恩恵」の大部分は<em>学校教育に特有のもの</em>で、識字そのものの効果ではない、というものだった。家庭で習うヴァイ文字の識字は、それだけでは思考様式を変えていなかった。</p>
   
   <p>ヴァイ文字は<strong>2008年のUnicode 5.1</strong>に収録され（U+A500〜U+A63F）、Android・iOS・主要なLinuxディストリビューションが対応する。ヴァイ文字のキーボード配列も、小さなオンラインコミュニティもある。ブケレの夢から200年近くたった今、6人の若者が1830年代に始めた音節文字で、スマートフォンからメッセージが送れる。</p>
   
-  <p>ブケレはチェロキー文字を目にしていたのではないか、と問う歴史家もいる。チェロキーの入植者オースティン・カーティスが、ヴァイの有力な一族に婿入りしていたからだ。夢の背後に何があったにせよ、ブケレは、同時代の多くのヨーロッパ人が見落としていたことを見抜いていた。文字は魔法ではなく、欲する民族ならどこでも自分の手で作れる、ということを。</p>
+  <p>ブケレはチェロキー文字を目にしていたのではないか、と問う歴史家もいる。チェロキーの入植者オースティン・カーティスが、ヴァイの有力な一族に婿入りしていたからだ。夢の背後に何があったにせよ、ブケレは同時代の多くのヨーロッパ人が見落としていたことに気づいていた。文字は魔法ではない。欲しいと思う民族なら、自分たちの手で作れる。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>ヴァイ文字（現行の標準字形。声調は書かない）</caption><tr><th>字</th><th>読み</th><th>意味</th></tr><tr><td class="g" lang="vai">ꔤ</td><td><em>i</em></td><td>音節 i</td></tr><tr><td class="g" lang="vai">ꕯ</td><td><em>na</em></td><td>音節 na</td></tr><tr><td class="g" lang="vai">ꔤꕯ</td><td><em>ina</em></td><td>「こっちへ来い！」（ブケレの夢の例）</td></tr><tr><td class="g" lang="vai">ꕀ</td><td><em>ji</em></td><td>「水」（ケーレによれば元は絵）</td></tr><tr><td class="g" lang="vai">ꕚ</td><td><em>ta</em></td><td>「火」</td></tr><tr><td class="g" lang="vai">ꘋ</td><td><em>ŋ</em></td><td>音節末の鼻音（独立した一字で書く）</td></tr></table></div>
         `,
       },
@@ -1922,14 +1962,16 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="38.5" data-lng="106" data-zoom="5">🗺️ Fly to the Xixia heartland</button>
   </div>
   
-  <p>The Western Xia empire, centred on what is now Ningxia and Gansu in north-west China, lasted nearly two centuries — long enough to produce a Buddhist canon translated from Chinese and Tibetan, dictionaries, a law code, government schools that taught the script, and a bureaucracy that wrote in it. Then in <strong>1227</strong> the Mongols under Genghis Khan razed it. Tangut outlived its empire by centuries. Communities scattered east kept writing it as a liturgical and scholarly language, and the last datable Tangut texts are two Buddhist dhāraṇī pillars raised at Baoding in Hebei — some 800 km east of the old Xixia capital — in <strong>1502</strong>, the middle of the Ming. After that the script vanished from active use, and for three centuries nobody could even name it. In 1804 the Chinese scholar Zhang Shu noticed that a two-language stele in a Wuwei temple carried a Western Xia era date beside its Chinese text, and realised that the strange characters on the other face must be the lost Xixia script.</p>
+  <p>The Western Xia empire, centred on what is now Ningxia and Gansu in north-west China, lasted nearly two centuries. That was long enough to produce a Buddhist canon translated from Chinese and Tibetan, dictionaries, a law code, government schools that taught the script, and a bureaucracy that wrote in it. Then in <strong>1227</strong> the Mongols under Genghis Khan razed it.</p>
+  
+  <p>Tangut outlived its empire by centuries. Communities scattered east kept writing it as a liturgical and scholarly language. The last datable Tangut texts are two Buddhist dhāraṇī pillars raised in <strong>1502</strong>, the middle of the Ming, at Baoding in Hebei, some 800 km east of the old Xixia capital. After that the script vanished from active use, and for three centuries nobody could even name it. In 1804 the Chinese scholar Zhang Shu noticed that a two-language stele in a Wuwei temple carried a Western Xia era date beside its Chinese text. He realised that the strange characters on the other face must be the lost Xixia script.</p>
   
   <p>What linguists eventually rediscovered was a <strong>Sino-Tibetan</strong> language whose closest living relatives seem to be the <strong>Gyalrongic</strong> languages of western Sichuan (often grouped under Qiangic). Its syllables were simple, a consonant plus a vowel, and each carried one of two tones, level (平聲, <em>píngshēng</em>) or rising (上聲, <em>shǎngshēng</em>); the complexity lay instead in its 105 rhymes. The script was built just as unusually: the Tangut dictionary <em>Sea of Characters</em> (文海, <em>Wénhǎi</em>) explains each character as assembled from pieces of other Tangut characters, not from any Chinese ancestor. About 5,900 distinct characters are known today.</p>
   
   <ul>
     <li><strong>Created, not evolved.</strong> Unlike Chinese, whose characters grew organically over millennia, the core of the Tangut script was designed deliberately, in a few years, by a team working under imperial order. That makes it one of the very few large-scale "constructed" scripts in human history.</li>
     <li><strong>Phonology by table.</strong> Because no native speaker survives, Tangut sounds are pieced together from the Tanguts' own dictionaries. The <em>Sea of Characters</em> and the <em>Homophones</em> (同音, <em>Tóngyīn</em>) are monolingual: they sort characters by initial, rhyme and (in the <em>Sea of Characters</em>) tone, so they show which characters sounded alike without saying how. The key that turns those patterns into actual sounds is the <em>Pearl in the Palm</em> (1190), a Tangut–Chinese phrasebook that spells each Tangut word with Chinese characters, and each Chinese word with Tangut ones.</li>
-    <li><strong>A Buddhist library underground.</strong> In 1908 the Russian explorer <strong>Pyotr Kozlov</strong> reached the ruined city of Khara-Khoto, won permission to dig with a dinner and the gift of a gramophone to the local Mongol lord, and sent ten chests of finds home. Returning in 1909, he opened a stupa about 400 metres outside the walls and found it packed with books: in all, more than 2,000 Tangut books, scrolls and manuscripts went to St Petersburg, still the world's largest collection.</li>
+    <li><strong>A Buddhist library underground.</strong> In 1908 the Russian explorer <strong>Pyotr Kozlov</strong> reached the ruined city of Khara-Khoto. He won permission to dig by giving the local Mongol lord a dinner and a gramophone, and sent ten chests of finds home. Returning in 1909, he opened a stupa about 400 metres outside the walls and found it packed with books. In all, more than 2,000 Tangut books, scrolls and manuscripts went to St Petersburg, still the world's largest collection.</li>
   </ul>
   
   <div class="trivia-actions">
@@ -1937,30 +1979,32 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="txg">💧 See Tangut "Water"</button>
   </div>
   
-  <p>The scholar who did most to crack the script was <strong>Nikolai Nevsky</strong> (1892–1937), a Russian Japanologist who spent the 1920s in Japan and Taiwan. He took up the Khara-Khoto hoard in 1925, while still living in Japan, and after returning to Leningrad in 1929 he spent the following decade working out its phonological structure and compiling the first Tangut–Chinese–English–Russian dictionary. His masterpiece, <em>Tangutskaya Filologiya</em>, was published posthumously in 1960 — Nevsky himself had been shot in Stalin's Great Purge in 1937. He was awarded the Lenin Prize in 1962, a quarter-century after the state that honoured him had shot him. Some of the manuscripts he had at home when he was arrested went missing, and resurfaced at the institute only in 1991, in unexplained circumstances.</p>
+  <p>The scholar who did most to crack the script was <strong>Nikolai Nevsky</strong> (1892–1937), a Russian Japanologist who spent the 1920s in Japan and Taiwan. He took up the Khara-Khoto hoard in 1925, while still living in Japan. After returning to Leningrad in 1929 he spent the following decade working out its phonological structure and compiling the first Tangut–Chinese–English–Russian dictionary. Nevsky was shot in Stalin's Great Purge in 1937, and his main work, <em>Tangutskaya Filologiya</em>, was published posthumously in 1960. He was awarded the Lenin Prize in 1962, a quarter-century after the state that honoured him had shot him. Some of the manuscripts he had at home when he was arrested went missing, and resurfaced at the institute only in 1991, in unexplained circumstances.</p>
+  
+  <p>After Nevsky, <strong>Mikhail Sofronov</strong> refined the phonological reconstruction in the 1960s, and <strong>Ksenia Kepping</strong> worked on grammar and ritual texts. Gong Hwang-cherng in Taipei, Nishida Tatsuo in Kyoto and Li Fanwen in Ningxia built much of the modern framework. Today researchers in Beijing, Kyoto, Taipei and St Petersburg continue to publish editions of newly catalogued manuscripts. Open questions include the exact tone system, the deeper genetic position within Sino-Tibetan, and the meaning of dozens of rare characters that occur only once or twice in the corpus.</p>
   
   <p>In 2016, nearly a thousand years after Yeli Renrong drew them, 6,125 Tangut characters were added to Unicode, with 755 components in a block of their own, so the script can now be typed and searched.</p>
-  
-  <p>After Nevsky, <strong>Mikhail Sofronov</strong> refined the phonological reconstruction in the 1960s; <strong>Ksenia Kepping</strong> worked on grammar and ritual texts; Gong Hwang-cherng in Taipei, Nishida Tatsuo in Kyoto and Li Fanwen in Ningxia built much of the modern framework; today researchers in Beijing, Kyoto, Taipei and St Petersburg continue to publish editions of newly catalogued manuscripts. Significant questions remain — the exact tone system, the deeper genetic position within Sino-Tibetan, the meaning of dozens of rare characters that occur only once or twice in the corpus.</p>
   
   <p>Tangut was invented in a few years, written for nearly five centuries, then forgotten for three. Its revival is a scholarly one: no one will speak Tangut again, but thanks to a phrasebook, a hoard in a stupa and a Japanologist who did not live to see his work in print, people can read it.</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Tangut characters, Gong Hwang-cherng's reconstruction (˧ level tone, ˧˥ rising tone)</caption><tr><th>Character</th><th>Reconstruction</th><th>Meaning</th></tr><tr><td class="g" lang="txg">𘈩</td><td>lew˧</td><td>one</td></tr><tr><td class="g" lang="txg">𗍫</td><td>njɨ˧</td><td>two</td></tr><tr><td class="g" lang="txg">𗏁</td><td>ŋwə˧</td><td>five</td></tr><tr><td class="g" lang="txg">𗢨</td><td>dzjwo˧˥</td><td>person</td></tr><tr><td class="g" lang="txg">𗋽</td><td>zjɨr˧˥</td><td>water</td></tr><tr><td class="g" lang="txg">𗜐</td><td>mə˧</td><td>fire</td></tr><tr><td class="g" lang="txg">𗼑</td><td>lhji˧˥</td><td>moon, month</td></tr></table></div>
         `,
         ja: `
-  <p>西暦1036年、<strong>西夏（せいか）</strong>王朝の初代皇帝<strong>李元昊（り・げんこう）</strong>は、自らの民タングート族にふさわしい文字を持つよう命じた。学者・野利仁栄がわずか数年で<strong>約6000字</strong>の表意文字を一気に設計したとされる。漢字に似ているが漢字から借りていない、完全に新設計の文字体系──それが<strong>西夏文</strong>である。</p>
+  <p>西暦1036年、<strong>西夏（せいか）</strong>王朝の初代皇帝<strong>李元昊（り・げんこう）</strong>は、自らの民タングート族にふさわしい文字を持つよう命じた。学者・野利仁栄がわずか数年で<strong>約6000字</strong>の表意文字を一気に設計したとされる。字形は漢字に似ているが、漢字を借りたものではなく、すべて新たに設計された。これが<strong>西夏文</strong>である。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="txg" data-zoom="5">🌍 地図で西夏語を見る</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="38.5" data-lng="106" data-zoom="5">🗺️ 西夏の中心地へ飛ぶ</button>
   </div>
   
-  <p>現在の寧夏・甘粛を中心に約200年続いた西夏王朝は、漢文やチベット語から訳した仏典、辞書、法典を残し、西夏文を教える官立学校を設け、役所の文書もこの文字で書いた。だが<strong>1227年</strong>、チンギス・ハーン率いるモンゴル軍によって滅亡。それでも西夏文は王朝より長く生き延びた。東へ散ったタングートの人々が仏典・学問の文字として使い続け、年代の確かな最後の西夏文資料は、旧都から東へ約800km離れた河北・保定に<strong>1502年</strong>──明代の半ば──建てられた2基の仏教陀羅尼経幢である。その後、この文字は使われなくなり、3世紀にわたって、その名を言い当てられる者さえいなくなった。1804年、中国の学者・張澍は、武威の寺にある二言語の石碑の漢文の側に西夏の年号が刻まれていることに気づき、もう一方の面の奇妙な文字こそ失われた西夏文字に違いないと悟った。</p>
+  <p>西夏王朝は現在の寧夏・甘粛を中心に約200年続いた。漢文やチベット語から訳した仏典、辞書、法典を残し、西夏文を教える官立学校を設け、役所の文書もこの文字で書いた。だが<strong>1227年</strong>、チンギス・ハーン率いるモンゴル軍に滅ぼされた。</p>
+  
+  <p>それでも西夏文は王朝より長く生き延びた。東へ散ったタングートの人々が、仏典と学問の文字として使い続けた。年代の確かな最後の西夏文資料は、<strong>1502年</strong>（明代の半ば）に河北・保定に建てられた2基の仏教陀羅尼経幢である。保定は旧都から東へ約800km離れている。その後この文字は使われなくなり、3世紀にわたって、その名を言い当てられる者さえいなくなった。1804年、中国の学者・張澍は、武威の寺にある二言語の石碑で、漢文の側に西夏の年号が刻まれていることに気づいた。そして、もう一方の面の奇妙な文字こそ失われた西夏文字に違いないと悟った。</p>
   
   <p>やがて言語学者たちが再発見したのは、<strong>シナ・チベット語族</strong>に属し、現存する最も近い親戚が四川西部の<strong>ギャロン語群</strong>（しばしばチャン語派に含められる）らしい言語だった。音節は子音＋母音という単純なもので、それぞれが平声（ひょうしょう）か上声（じょうしょう）の二つの声調のどちらかを持つ。複雑さはむしろ105に及ぶ韻のほうにあった。文字の作りも負けず劣らず独特だ。西夏の字書『文海』は、各字を中国の祖先からではなく、<em>ほかの西夏文字の部品</em>を組み合わせたものとして説明している。現在知られている字種は約5900である。</p>
   
   <ul>
     <li><strong>進化ではなく設計。</strong> 漢字が数千年かけて自然発生したのに対し、西夏文の中核は、皇帝の命を受けたチームによって、わずか数年のうちに意図的に設計された。人類史でも稀な、大規模な「人工文字」のひとつである。</li>
-    <li><strong>韻書から音を復元。</strong> 母語話者は1人も残っていない。音は西夏人自身の字書からつなぎ合わせて復元する。『文海』と『同音』は単一言語の字書で、字を声母・韻、そして（『文海』では）声調によって分類しているため、どの字が似た音だったかはわかるが、どう発音したかまでは教えてくれない。そのパターンを実際の音に変える鍵が、1190年の『番漢合時掌中珠』だ。西夏語と漢語の対訳語彙集で、西夏語の語には漢字で、漢語の語には西夏文字で読みが添えてある。</li>
+    <li><strong>韻書から音を復元。</strong> 母語話者は1人も残っていない。音は西夏人自身の字書からつなぎ合わせて復元する。『文海』と『同音』は単一言語の字書で、字を声母・韻、そして（『文海』では）声調で分類している。そのため、どの字が似た音だったかはわかるが、どう発音したかまではわからない。そのパターンを実際の音に変える鍵が、1190年の『番漢合時掌中珠』だ。西夏語と漢語の対訳語彙集で、西夏語の語には漢字で、漢語の語には西夏文字で読みが添えてある。</li>
     <li><strong>地下の仏教図書館。</strong> 1908年、ロシアの探検家コズロフがカラ・ホト遺跡に到達した。地元のモンゴル王公を晩餐でもてなし、蓄音機を贈って発掘の許可を取りつけ、出土品を10箱本国へ送った。1909年に再訪すると、城壁の外およそ400メートルにある仏塔を開き、中に書物がぎっしり詰まっているのを見つけた。サンクトペテルブルクへ運ばれた西夏の書物・巻子・写本は、合わせて2000点を超える。今も世界最大のコレクションである。</li>
   </ul>
   
@@ -1969,11 +2013,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="txg">💧 西夏語の「水」</button>
   </div>
   
-  <p>解読を決定的に前進させたのは<strong>ニコライ・ネフスキー</strong>（1892–1937）。1920年代を日本と台湾で過ごしたロシアの日本学者。まだ日本にいた1925年にカラ・ホト文書へ着手し、1929年にレニングラードへ戻ってからの十年を、音韻構造の解明と初の西夏語・漢語・英語・ロシア語辞書の編纂に費やした。代表作『西夏文献学』は没後1960年刊──ネフスキー自身は1937年、スターリンの大粛清で銃殺されていた。1962年にはレーニン賞が贈られた。彼を顕彰したその国家が、彼を銃殺してから四半世紀後のことである。逮捕されたとき自宅にあった写本の一部は行方不明になり、1991年になって、いきさつもわからぬまま研究所に再び姿を現した。</p>
+  <p>解読を決定的に前進させたのは<strong>ニコライ・ネフスキー</strong>（1892–1937）。1920年代を日本と台湾で過ごしたロシアの日本学者。まだ日本にいた1925年にカラ・ホト文書へ着手し、1929年にレニングラードへ戻ってからの十年を、音韻構造の解明と初の西夏語・漢語・英語・ロシア語辞書の編纂に費やした。ネフスキーは1937年、スターリンの大粛清で銃殺され、代表作『西夏文献学』は没後の1960年に刊行された。1962年にはレーニン賞が贈られた。彼を顕彰したその国家が、彼を銃殺してから四半世紀後のことである。逮捕されたとき自宅にあった写本の一部は行方不明になり、1991年になって、いきさつもわからぬまま研究所に再び姿を現した。</p>
+  
+  <p>ネフスキーの後、<strong>ミハイル・ソフロノフ</strong>が1960年代に音韻復元を精緻化し、<strong>クセニア・ケッピング</strong>が文法と儀礼文献を整備した。台北の龔煌城、京都の西田龍雄、寧夏の李範文らは、現代の研究の枠組みの多くを築いた。現在は北京・京都・台北・サンクトペテルブルクの研究者たちが、新出写本の校訂を続けている。未解明の問いも多い。声調体系の細部、シナ・チベット語族内の正確な位置、コーパス中に一・二回しか現れない希少字の意味などである。</p>
   
   <p>2016年、野利仁栄が筆を執ってから千年近くを経て、6125の西夏文字がUnicodeに収録された。755の構成要素も専用のブロックに入り、今ではこの文字を入力することも検索することもできる。</p>
-  
-  <p>その後、<strong>ミハイル・ソフロノフ</strong>が音韻復元を精緻化し、<strong>クセニア・ケッピング</strong>が文法と儀礼文献を整備した。台北の龔煌城、京都の西田龍雄、寧夏の李範文らは、現代の研究の枠組みの多くを築いた。現在は北京・京都・台北・サンクトペテルブルクの研究者たちが、新出写本の校訂を続けている。声調体系の細部、シナ・チベット語族内の正確な位置、コーパス中に一・二回しか現れない希少字の意味──未解明の問いはまだ多い。</p>
   
   <p>西夏文は数年で発明され、5世紀近く書き継がれ、そして3世紀にわたって忘れられた。その復活は学問の上でのものだ。西夏語を再び話す人はいないだろう。だが一冊の対訳語彙集と、仏塔に眠っていた書物の山と、自分の仕事が活字になるのを見ることなく逝った一人の日本学者のおかげで、人々はこの文字を読むことができる。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>西夏文字と龔煌城の再構音（˧＝平声、˧˥＝上声）</caption><tr><th>字</th><th>再構音</th><th>意味</th></tr><tr><td class="g" lang="txg">𘈩</td><td>lew˧</td><td>一</td></tr><tr><td class="g" lang="txg">𗍫</td><td>njɨ˧</td><td>二</td></tr><tr><td class="g" lang="txg">𗏁</td><td>ŋwə˧</td><td>五</td></tr><tr><td class="g" lang="txg">𗢨</td><td>dzjwo˧˥</td><td>人</td></tr><tr><td class="g" lang="txg">𗋽</td><td>zjɨr˧˥</td><td>水</td></tr><tr><td class="g" lang="txg">𗜐</td><td>mə˧</td><td>火</td></tr><tr><td class="g" lang="txg">𗼑</td><td>lhji˧˥</td><td>月</td></tr></table></div>
@@ -2011,9 +2055,9 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="35.30" data-lng="25.15" data-zoom="7">🗺️ Fly to Minoan Crete</button>
   </div>
   
-  <p>Here is the strange situation. In 1952, the young English architect <strong>Michael Ventris</strong>, working with classicist John Chadwick, deciphered a sister script called <strong>Linear B</strong>. He showed, to almost everyone's astonishment (including his own: he had long suspected a language related to Etruscan), that Linear B encoded an <em>early form of Greek</em> — the language of the Mycenaeans who took over Crete around 1450 BCE. Linear B uses many of the same syllabic signs as Linear A, just with slight stylistic differences. So we can pick up a Linear A tablet, look at each sign, and assign it the Linear B sound value with reasonable confidence: <em>ku, ro, pi, te, da</em>…</p>
+  <p>In 1952, the young English architect <strong>Michael Ventris</strong>, working with classicist John Chadwick, deciphered a sister script called <strong>Linear B</strong>. He showed that it encoded an <em>early form of Greek</em>, the language of the Mycenaeans who took over Crete around 1450 BCE. Almost nobody expected this, Ventris included: he had long suspected a language related to Etruscan. Linear B uses many of the same syllabic signs as Linear A, just with slight stylistic differences. So we can pick up a Linear A tablet, look at each sign, and assign it the Linear B sound value with reasonable confidence: <em>ku, ro, pi, te, da</em>…</p>
   
-  <p>And then the trail goes cold. The strings of syllables that emerge are <strong>not Greek</strong>. They are not Semitic in any recognisable way. Scholars have chased parallels with Luwian, Lycian, Phoenician and Ugaritic, but none adds up to a convincing match, and even a real resemblance could be the result of contact rather than kinship. They are simply the <strong>Minoan language</strong>, and we have no living relative, no bilingual text to serve as a key, and no idea where the Minoans came from or what family their tongue belonged to.</p>
+  <p>And then the trail goes cold. The strings of syllables that emerge are <strong>not Greek</strong>. They are not Semitic in any recognisable way. Scholars have chased parallels with Luwian, Lycian, Phoenician and Ugaritic, but none adds up to a convincing match, and even a real resemblance could be the result of contact rather than kinship. They are simply the <strong>Minoan language</strong>. It has no known living relative and no bilingual text to serve as a key, and we do not know where the Minoans came from or what family their tongue belonged to.</p>
   
   <ul>
     <li><strong>The reading problem is mostly solved, with a catch.</strong> Most of the syllable signs have clear Linear B look-alikes, so we can transliterate most tablets, on the assumption that the sounds stayed the same. The word-signs (logograms) are another story: about 80% of Linear A's have no Linear B counterpart.</li>
@@ -2034,7 +2078,7 @@ const TRIVIA_ARTICLES = [
 
 <p>Compare the situation with the still-undeciphered <strong>Cypro-Minoan</strong> script of Bronze Age Cyprus, or the even older <strong>Cretan hieroglyphs</strong> on which Linear A itself appears to be based. Bronze Age Aegean writing is a small forest of related scripts encoding at least two and possibly three or four different languages, and only one of them, the latecomer Linear B, has yielded.</p>
   
-  <p>The hope is that excavations at sites like Zominthos or Petras will eventually yield a long bilingual inscription — perhaps Minoan paired with Egyptian or Akkadian — or simply a Linear A tablet long enough for statistical and morphological analysis to gain traction. Until then, Linear A remains the great unread book of European prehistory, hiding in plain sight on clay tablets we have been holding for more than a century.</p>
+  <p>Progress probably needs new finds. Excavations at sites like Zominthos or Petras could turn up a long bilingual inscription, perhaps Minoan paired with Egyptian or Akkadian. A single Linear A tablet long enough for statistical and morphological analysis would also help. Until then, Linear A stays a script we can sound out but not understand, on clay tablets we have been holding for more than a century.</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>Three Linear A words read with Linear B sound values</caption><tr><th>Linear A</th><th>Transliteration</th><th>Probable meaning</th></tr><tr><td class="g" lang="omn">𐙂𐘁</td><td><em>ku-ro</em></td><td>"total" (at the foot of numerical lists)</td></tr><tr><td class="g" lang="omn">𐘱𐘞𐘞𐘴𐘋</td><td><em>ja-sa-sa-ra-me</em></td><td>part of a libation formula; possibly a divine name</td></tr><tr><td class="g" lang="omn">𐘲𐘸𐘭𐘳</td><td><em>su-ki-ri-ta</em></td><td>place name: the town later called Sybrita</td></tr></table></div>
         `,
         ja: `
@@ -2044,7 +2088,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="35.30" data-lng="25.15" data-zoom="7">🗺️ ミノア時代のクレタ島へ飛ぶ</button>
   </div>
   
-  <p>ここで話が奇妙にねじれる。1952年、若き英国の建築家<strong>マイケル・ヴェントリス</strong>と古典学者ジョン・チャドウィックは、姉妹文字<strong>線文字B</strong>を解読し、その背後にあるのが、紀元前1450年頃にクレタを支配したミケーネ人の言語、<em>初期ギリシャ語</em>であることを示した。ほとんど誰にとっても、ヴェントリス自身にとってさえ、驚きの結果だった。彼は長いあいだ、エトルリア語に近縁の言語を想定していたのである。線文字Bは線文字Aと同じ音節記号を数多く使っており、違いは字形のわずかな癖くらいしかない。そのため、線文字Aの記号一つ一つに線文字Bの音価をかなりの確度で当てはめられる。<em>ku, ro, pi, te, da</em>……と、音は読んでいける。</p>
+  <p>ここで話が奇妙にねじれる。1952年、若き英国の建築家<strong>マイケル・ヴェントリス</strong>と古典学者ジョン・チャドウィックは、姉妹文字<strong>線文字B</strong>を解読した。書かれていたのは<em>初期ギリシャ語</em>、紀元前1450年頃にクレタを支配したミケーネ人の言語だった。ほとんど誰にとっても、ヴェントリス自身にとってさえ、驚きの結果だった。彼は長いあいだ、エトルリア語に近縁の言語を想定していたのである。線文字Bは線文字Aと同じ音節記号を数多く使っており、違いは字形のわずかな癖くらいしかない。そのため、線文字Aの記号一つ一つに線文字Bの音価をかなりの確度で当てはめられる。<em>ku, ro, pi, te, da</em>……と、音は読んでいける。</p>
   
   <p>しかし、そこで道が途切れる。読み上げた音節列は<strong>ギリシャ語ではない</strong>。セム語と見分けられるものでもない。研究者たちはルウィ語、リュキア語、フェニキア語、ウガリト語との類似を追いかけてきたが、どれも説得力のある一致には至っていない。それに、本当に似ていたとしても、それは親族関係ではなく接触の結果かもしれない。ただ<strong>「ミノア語」</strong>と呼ぶしかない言語だ。現存する親縁言語もなく、手がかりになる対訳資料もない。ミノア人がどこから来たのか、その言語がどの語族に属するのかさえ分からない。</p>
   
@@ -2066,9 +2110,9 @@ const TRIVIA_ARTICLES = [
   
   
   
-  <p>同じ青銅器時代エーゲ海には、未解読の<strong>キプロ・ミノア文字</strong>や、線文字A自身が派生したと見られる<strong>クレタ聖刻文字</strong>もある。少なくとも2つ、おそらく3〜4の異なる言語を記す関連文字群が広がっていて、解読されているのは最も新しい線文字Bだけなのだ。</p>
+  <p>同じ青銅器時代エーゲ海には、未解読の<strong>キプロ・ミノア文字</strong>や、線文字A自身が派生したと見られる<strong>クレタ聖刻文字</strong>もある。少なくとも2つ、おそらく3〜4の異なる言語を記す関連文字群が広がっていて、解読されているのは最も新しい線文字Bだけだ。</p>
   
-  <p>ゾミントスやペトラスの発掘で、たとえばミノア語とエジプト語やアッカド語を並べた長文の対訳銘文が出るか、あるいは統計と形態論の手法に耐えうる長い線文字A粘土板が見つかれば、状況は変わる。それまで線文字Aは、ヨーロッパ先史時代最大の「読めるのに読めない本」のままだ。私たちが100年以上も手にしてきた粘土板の上で、堂々と黙り込んでいる。</p>
+  <p>状況を変えるには、新しい出土品が要る。ゾミントスやペトラスの発掘で、ミノア語とエジプト語やアッカド語を並べた長文の対訳銘文が出るかもしれない。統計と形態論の分析にかけられるだけの長さがある線文字A粘土板が1枚見つかるだけでも、手がかりになる。それまで線文字Aは、音には出せても意味の分からない文字のままだ。その粘土板を、私たちはもう100年以上も手にしている。</p>
 <div class="trivia-ex-wrap"><table class="trivia-ex"><caption>線文字Bの音価で読む線文字Aの3語</caption><tr><th>線文字A</th><th>転写</th><th>推定される意味</th></tr><tr><td class="g" lang="omn">𐙂𐘁</td><td><em>ku-ro</em></td><td>「合計」（数値表の末尾）</td></tr><tr><td class="g" lang="omn">𐘱𐘞𐘞𐘴𐘋</td><td><em>ja-sa-sa-ra-me</em></td><td>献酒の定型句の一部（神名か？）</td></tr><tr><td class="g" lang="omn">𐘲𐘸𐘭𐘳</td><td><em>su-ki-ri-ta</em></td><td>地名（のちのシブリタ）</td></tr></table></div>
         `,
       },
@@ -2100,7 +2144,7 @@ const TRIVIA_ARTICLES = [
         en: `
   <p>If you ask an English speaker what is "ahead", they will tell you about meetings <em>next week</em>, deadlines <em>up ahead</em>, futures <em>to look forward to</em>. The future is in front; the past is behind. Almost every Indo-European language packages time this way, and it was widely assumed that this was close to a universal of human thought.</p>
   
-  <p>Then in 2006, building on earlier descriptions by Andrew Miracle and Juan de Dios Yapita, Rafael Núñez and Eve Sweetser published a careful study of <strong>Aymara</strong>, spoken by <strong>roughly two and a half million people</strong> in the high Andes of Bolivia, Peru and northern Chile, and found exactly the opposite mapping.</p>
+  <p>In 2006, Rafael Núñez and Eve Sweetser published a study of <strong>Aymara</strong> that found exactly the opposite mapping. Aymara is spoken by <strong>roughly two and a half million people</strong> in the high Andes of Bolivia, Peru and northern Chile, and the study built on earlier descriptions by Andrew Miracle and Juan de Dios Yapita.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="ay" data-zoom="6">🌍 Show Aymara on map</button>
@@ -2116,7 +2160,7 @@ const TRIVIA_ARTICLES = [
     <li><strong><em>qhipa mara</em></strong> — "back year", meaning <strong>next year</strong>.</li>
   </ul>
   
-  <p>The logic, repeatedly given by Aymara speakers when asked, is beautifully consistent: <em>the past is what you have already seen, so it must be in front of you, where eyes look. The future is unseen, unknown, so it lies behind your back, where you cannot see.</em></p>
+  <p>Asked why, Aymara speakers give the same explanation again and again: <em>the past is what you have already seen, so it must be in front of you, where eyes look. The future is unseen, unknown, so it lies behind your back, where you cannot see.</em></p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="sun" data-code="ay">☀️ See Aymara "Sun"</button>
@@ -2127,21 +2171,21 @@ const TRIVIA_ARTICLES = [
   <p>The pattern was strongest among older speakers who spoke little Spanish. Younger speakers fluent in Spanish mostly gestured the Spanish way, future in front, a sign that contact with Spanish is eroding the older mapping. Aymara is not quite alone: its neighbour Quechua appears to share the front-facing past, and Toba in the Gran Chaco has been described in similar terms.</p>
   
 
-<p>The Aymara findings are often discussed alongside George Lakoff's work on conceptual metaphor and Lera Boroditsky's experiments on time and language. They provide evidence that <strong>spatial metaphors for abstract domains are not universal</strong> and can vary with linguistic and cultural convention.</p>
+<p>The Aymara findings show that <strong>spatial metaphors for abstract domains are not universal</strong>: how a language lays time out in space varies with linguistic and cultural convention. They are usually read alongside George Lakoff's work on conceptual metaphor and Lera Boroditsky's experiments on time and language.</p>
   
-  <p>Other work on Aymara includes Iván Guzmán de Rojas's disputed 1980s proposal that its grammar reflects a <em>three-valued logic</em>, research on its obligatory evidential system, and a growing body of indigenous-language publishing. The front-facing past — the seen past ahead, the unseen future behind the back — is the feature that broke the assumption of a universal time-metaphor.</p>
+  <p>Aymara has drawn other research too. In the 1980s Iván Guzmán de Rojas proposed, controversially, that its grammar reflects a <em>three-valued logic</em>. Linguists have also studied its obligatory evidential system, and publishing in Aymara is growing.</p>
         `,
         ja: `
   <p>英語話者に「先（ahead）」とは何かと聞けば、来週の会議、迫る締切、楽しみな未来──と答えるだろう。未来は前、過去は後ろ。印欧諸語のほぼすべてが時間をこの向きで切り取っており、これは人類の思考にほぼ普遍の比喩だと広く考えられていた。</p>
   
-  <p>その前提に正面から穴を開けたのが、2006年にラファエル・ヌニェスとイヴ・スウィーツァーが発表した綿密な研究である。アンドリュー・ミラクルとフアン・デ・ディオス・ヤピタによる先行の記述を土台に、二人は<strong>アイマラ語</strong>──ボリビア・ペルー・チリ北部の高地で<strong>約250万人</strong>が話す言語──を調べ、まさに正反対の対応関係を見いだした。</p>
+  <p>その前提に正面から穴を開けたのが、2006年にラファエル・ヌニェスとイヴ・スウィーツァーが発表した綿密な研究である。アンドリュー・ミラクルとフアン・デ・ディオス・ヤピタによる先行の記述を土台に、二人は<strong>アイマラ語</strong>を調べ、まさに正反対の対応関係を見いだした。アイマラ語は、ボリビア・ペルー・チリ北部の高地で<strong>約250万人</strong>が話す言語である。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="ay" data-zoom="6">🌍 地図でアイマラ語を見る</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="-16.5" data-lng="-68.15" data-zoom="6">🗺️ ラパスへ飛ぶ</button>
   </div>
   
-  <p>アイマラ語で「前」を表す基本語は <em>nayra</em>。これは同時に<strong>「目」「視覚」</strong>を意味する。「後ろ」は <em>qhipa</em>、これは「背中」でもある。この空間語彙が時間に拡張されたとき、次のような対応関係が生まれる。</p>
+  <p>アイマラ語で「前」を表す基本語は <em>nayra</em>。これは同時に<strong>「目」「視覚」</strong>を意味する。「後ろ」は <em>qhipa</em>、これは「背中」でもある。この空間の語が、そのまま時間にも使われる。</p>
   
   <ul>
     <li><strong><em>nayra mara</em></strong>（直訳「目／前の年」）＝<strong>去年</strong></li>
@@ -2150,7 +2194,7 @@ const TRIVIA_ARTICLES = [
     <li><strong><em>qhipa mara</em></strong>（「背中の年」）＝<strong>来年</strong></li>
   </ul>
   
-  <p>話者がくり返し語る理屈は、実に美しい。<em>過去は自分の目で見たもの──だから目の前にある。未来はまだ見えない・分からない──だから自分の背中側にあるしかない。</em></p>
+  <p>理由を尋ねると、話者は同じ説明をくり返す。<em>過去は自分の目で見たものだから、目の前にある。未来はまだ見えず、分からないから、自分の背中側にあるしかない。</em></p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="sun" data-code="ay">☀️ アイマラ語の「太陽」</button>
@@ -2161,9 +2205,9 @@ const TRIVIA_ARTICLES = [
   <p>このパターンがもっともはっきり出たのは、スペイン語をほとんど話さない年配の話者だった。スペイン語に堪能な若い世代は、たいていスペイン語式に、未来を前にして身振りをした。スペイン語との接触によって、古い対応関係が崩れつつあるしるしだ。とはいえアイマラ語はまったくの孤立例ではない。隣のケチュア語も「過去が前」の見方を共有しているらしく、グラン・チャコのトバ語にも似たような記述がある。</p>
   
 
-<p>この発見は、ジョージ・レイコフの概念メタファー研究やレラ・ボロディツキーの時間言語実験とあわせて論じられてきた。抽象概念を空間で表す方法がすべての言語で同じではなく、言語的・文化的な慣習によって異なることを示す資料である。</p>
+<p>この発見は、抽象的な概念を空間で表す方法がすべての言語で同じではなく、言語や文化の慣習によって変わることを示している。ジョージ・レイコフの概念メタファー研究や、レラ・ボロディツキーの時間と言語の実験とあわせて論じられることが多い。</p>
   
-  <p>アイマラ語にはほかにも興味深い特徴が多い──1980年代にイバン・グスマン・デ・ロハスが提唱した「アイマラ文法には三値論理が反映されている」とする説（現在も言語学者の間で議論が続く論争的な主張）、義務的な証拠性の体系、活発な先住民出版文化。なかでも、見えている過去を前に、見えない未来を背後に置くこの配置こそが、時間のメタファーはどの言語でも同じだという前提を崩した。</p>
+  <p>アイマラ語については、ほかの研究もある。1980年代にイバン・グスマン・デ・ロハスは、アイマラ語の文法には三値論理が反映されていると提唱した。言語学者のあいだでは今も異論の多い説だ。義務的な証拠性の体系も研究されており、アイマラ語による出版も活発になっている。</p>
         `,
       },
       sources: [
@@ -2192,7 +2236,7 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>Imagine you have to recount a small event — say, that John played soccer yesterday. In English you can simply say "John played soccer", and your listener has no idea whether you were on the touchline, heard cheering from the next street, deduced it from his muddy boots, or were told by a friend. Languages of Europe leave the <em>source</em> of information almost entirely unmarked.</p>
+  <p>Take a small event: John played soccer yesterday. In English you can simply say "John played soccer", and your listener has no idea whether you were on the touchline, heard cheering from the next street, deduced it from his muddy boots, or were told by a friend. Languages of Europe leave the <em>source</em> of information almost entirely unmarked.</p>
   
   <p>In <strong>Tuyuca</strong> — an <strong>Eastern Tukanoan</strong> language with roughly <strong>1,000 to 1,400 speakers</strong> in the Vaupés region on the Brazil–Colombia border — you simply cannot leave it out. A statement's main verb must carry an ending that shows <em>how you know what you are claiming</em>. There is no neutral form to fall back on.</p>
   
@@ -2228,12 +2272,12 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="drink" data-code="tue">🥤 See Tuyuca "Drink" (sĩdĩ)</button>
   </div>
   
-  <p>What is clear is that Tuyuca exposes a hidden assumption of much Western philosophy of language: that statements are by default unmarked claims of "fact". For a Tuyuca speaker there is no such default. Every sentence is, in effect, prefaced with the epistemic equivalent of <em>"I saw"</em>, <em>"I heard"</em>, or <em>"I was told"</em>. A grammar of provenance is built into every verb.</p>
+  <p>Tuyuca also exposes an assumption built into much Western philosophy of language: that a plain statement is, by default, an unmarked claim of "fact". Tuyuca has no such default. Every statement carries the grammatical equivalent of <em>"I saw"</em>, <em>"I heard"</em>, or <em>"I was told"</em>.</p>
         `,
         ja: `
-  <p>たとえば「ジョンが昨日サッカーをした」と話すとき、英語ならそれだけで済む。聞き手は、話者がグラウンドで見たのか、隣の通りから歓声を聞いたのか、泥だらけのスパイクから推測したのか、友人から聞いたのか──何も知らされない。ヨーロッパ諸語では<em>情報源</em>はほぼ表に出ない。</p>
+  <p>たとえば「ジョンが昨日サッカーをした」と話すとき、英語ならそれだけで済む。聞き手は、話者がグラウンドで見たのか、隣の通りから歓声を聞いたのか、泥だらけのスパイクから推測したのか、友人から聞いたのか、何も知らされない。ヨーロッパ諸語では<em>情報源</em>はほぼ表に出ない。</p>
   
-  <p>ところが<strong>トゥユカ語（Tuyuca）</strong>──ブラジル＝コロンビア国境のヴァウペス川流域で<strong>約1000〜1400人</strong>が話す<strong>東トゥカノ語派</strong>の言語──では、それが許されない。平叙文の主動詞には、「どう知ったか」を示す語尾が必ず付く。逃げ込める中立形はないのだ。</p>
+  <p>ところが、ブラジル＝コロンビア国境のヴァウペス川流域で<strong>約1000〜1400人</strong>が話す<strong>東トゥカノ語派</strong>の言語、<strong>トゥユカ語（Tuyuca）</strong>では、それが許されない。平叙文の主動詞には、「どう知ったか」を示す語尾が必ず付く。逃げ込める中立形はない。</p>
 
   <p>ヴァウペスには、もうひとつ変わったところがある。この地域のトゥカノ系の民族のあいだでは、自分とは違う言語を話す相手と結婚するのが習わしで、多くの子どもが家庭で複数の言語を聞きながら育つ。</p>
   
@@ -2242,14 +2286,14 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="0.5" data-lng="-69" data-zoom="6">🗺️ ヴァウペス川流域へ飛ぶ</button>
   </div>
   
-  <p>古典的記述はジャネット・バーンズの1984年論文で、トゥユカ語には<strong>5種類の証拠性</strong>が動詞接尾辞として体系的に存在することが示された。</p>
+  <p>最初の本格的な記述は、ジャネット・バーンズの1984年の論文である。バーンズはトゥユカ語に<strong>5種類の証拠性</strong>を見いだし、それぞれが別の動詞語尾で表されることを示した。</p>
   
   <ul>
-    <li><strong>視覚</strong>──話者が自分の目で見た。<em>díiga apé-wi</em>「ジョンはサッカーをした（私はそれを見た）」</li>
-    <li><strong>非視覚知覚</strong>──見てはいないが聞いた・嗅いだ・感じた。<em>díiga apé-ti</em>「（声が聞こえた）」</li>
-    <li><strong>推論</strong>──現場は見ていないが物的痕跡を見た。<em>díiga apé-yi</em>「（泥だらけのグラウンドが見える）」</li>
-    <li><strong>推測</strong>──一般知識からの推断。<em>díiga apé-hĩyi</em>「（土曜日だから当然）」</li>
-    <li><strong>伝聞</strong>──人づてに聞いた。<em>díiga apé-yigi</em>「（そう聞いた）」</li>
+    <li><strong>視覚</strong>：話者が自分の目で見た。<em>díiga apé-wi</em>「ジョンはサッカーをした（私はそれを見た）」</li>
+    <li><strong>非視覚知覚</strong>：見てはいないが聞いた・嗅いだ・感じた。<em>díiga apé-ti</em>「（声が聞こえた）」</li>
+    <li><strong>推論</strong>：現場は見ていないが物的痕跡を見た。<em>díiga apé-yi</em>「（泥だらけのグラウンドが見える）」</li>
+    <li><strong>推測</strong>：一般知識からの推断。<em>díiga apé-hĩyi</em>「（土曜日だから当然）」</li>
+    <li><strong>伝聞</strong>：人づてに聞いた。<em>díiga apé-yigi</em>「（そう聞いた）」</li>
   </ul>
   
   <p>一つの語尾が、いくつもの仕事を同時にこなす。<em>apé-wi</em> の <em>-wi</em> は、たった1音節で「彼が」「過去に」「私は見た」を表している。生きた文法の常で、この体系には穴もある。「〜だそうだ」の語尾は過去時制にしかなく、「痕跡が見える」の語尾を、自分が今まさにしていることの描写に使うことはできない。</p>
@@ -2258,7 +2302,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="eye" data-code="tue">👁️ トゥユカ語の「目」</button>
   </div>
   
-  <p>トゥユカ語だけが特殊なわけではない。<strong>証拠性</strong>はトゥカノ語族全体、ケチュア語、アイマラ語、トルコ語（有名な <em>-miş</em>）、ブルガリア語、韓国語、多くのチベット＝ビルマ系言語、アマゾン諸語に広く文法カテゴリーとして存在する。<strong>アレクサンドラ・アイヘンヴァルト</strong>の類型論的研究（2004）は、500を超える言語の文法書をもとに、世界の言語のおよそ4分の1が情報源を義務的に標示することを見いだした。ただ、トゥユカ語は、多くの言語が2〜3の区別にとどまるところを5つ区別するきめ細かさと、最初に詳細に記述された言語の一つであることで際立っている。</p>
+  <p>トゥユカ語だけが特殊なわけではない。<strong>証拠性</strong>はトゥカノ語族全体、ケチュア語、アイマラ語、トルコ語（有名な <em>-miş</em>）、ブルガリア語、韓国語、多くのチベット＝ビルマ系言語、アマゾン諸語に広く文法カテゴリーとして存在する。<strong>アレクサンドラ・アイヘンヴァルト</strong>の類型論的研究（2004）は、500を超える言語の文法書をもとに、世界の言語のおよそ4分の1が情報源を義務的に標示することを見いだした。ただ、トゥユカ語は区別が細かい。多くの言語が2〜3の区別にとどまるところを、5つに分ける。しかも、最初期に詳しく記述された言語のひとつでもある。</p>
   
   
   
@@ -2268,7 +2312,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="drink" data-code="tue">🥤 トゥユカ語の「飲む」（sĩdĩ）</button>
   </div>
   
-  <p>はっきりしているのは、トゥユカ語が西欧言語哲学の暗黙の前提──「平叙文はふつう、何の印もつけずに事実を主張するものだ」──をあぶり出していることだ。トゥユカ語にそんな「ふつう」はない。すべての文の動詞には、認識論的に言えば「私は見た」「私は聞いた」「人から聞いた」が刻まれている。<strong>情報源の文法</strong>が、動詞そのものに織り込まれている。</p>
+  <p>トゥユカ語は、西欧の言語哲学の多くが暗黙に置いてきた前提もあぶり出す。平叙文はふつう、何の印もつけずに事実を主張するもの、という前提だ。トゥユカ語にそんな「ふつう」はない。どの平叙文の動詞にも、「私は見た」「私は聞いた」「人から聞いた」のどれかにあたる印が付く。</p>
         `,
       },
       sources: [
@@ -2291,8 +2335,8 @@ const TRIVIA_ARTICLES = [
         ja: 'グーグ・イミディル語：絶対方位で空間を語る',
       },
       summary: {
-        en: 'An Australian Aboriginal language of Far North Queensland that describes where things are by north, south, east and west rather than left and right, even for objects on a table. Its older speakers keep track of the compass with startling accuracy.',
-        ja: 'クイーンズランド州極北のアボリジニ言語。物のありかを「左」「右」ではなく「北」「南」「東」「西」で言い表し、それは卓上の物でも変わらない。年配の話者は、驚くほど正確に方位を把握し続けている。',
+        en: 'An Australian Aboriginal language of Far North Queensland that describes where things are by north, south, east and west rather than left and right, even for objects on a table. Its older speakers can point accurately to unseen places, some of them hundreds of kilometres away.',
+        ja: 'クイーンズランド州極北のアボリジニ言語。物のありかを「左」「右」ではなく「北」「南」「東」「西」で言い表し、それは卓上の物でも変わらない。年配の話者は、数百キロ先の見えない場所でも正確に指し示せる。',
       },
       body: {
         en: `
@@ -2320,18 +2364,18 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="hand" data-code="kky">✋ See Guugu Yimithirr "Hand"</button>
   </div>
   
-  <p>The cognitive consequence was documented by Levinson, John Haviland and colleagues at the Max Planck Institute. Speakers of Guugu Yimithirr maintain an unbroken <strong>dead-reckoning</strong> sense of their orientation. In Levinson's tests, Hopevale speakers asked to point at unseen places, some of them hundreds of kilometres away, pointed with remarkable accuracy. Once, after a day-long trek through dense forest to some ancient cave paintings, Levinson, sitting disoriented at the cave mouth, asked his companion Dan to point back to base. Dan did so without hesitation, straight through the hillside, and the compass and maps later showed he was spot on.</p>
+  <p>The cognitive consequence was documented by Levinson, John Haviland and colleagues at the Max Planck Institute. Speakers of Guugu Yimithirr keep an unbroken <strong>dead-reckoning</strong> sense of their orientation: as they move, they keep track of which way they are facing and where they are. In Levinson's tests, Hopevale speakers asked to point at unseen places, some of them hundreds of kilometres away, pointed accurately. Once, after a day-long trek through dense forest to some ancient cave paintings, Levinson, sitting disoriented at the cave mouth, asked his companion Dan to point back to base. Dan did so without hesitation, straight through the hillside, and the compass and maps later showed he was spot on.</p>
   
-  <p>This is not a special skill of a few elders. Among the older, most fluent speakers it is a <strong>property of the whole speech community</strong>, picked up in childhood. Children take the system on gradually rather than all at once: Lourdes de León's fieldwork with young speakers at Hopevale, reported by Haviland, tentatively traces a path from hearing a term like <em>naga</em> as a vague "over there", to tying it to particular places such as the beach, to a region, and only finally to an abstract four-way directional contrast. One man in his late twenties told Haviland he had thought for years that <em>yarra naga</em> just meant "over there, look!", whatever the direction. The system is changing fast: younger Hopevale speakers mix in English devices, and older speakers tease them for it.</p>
+  <p>This is not a special skill of a few elders. Among the older, most fluent speakers it is a <strong>property of the whole speech community</strong>, picked up in childhood. Children take the system on gradually. Lourdes de León's fieldwork with young speakers at Hopevale, reported by Haviland, tentatively traces the path. A child first hears a term like <em>naga</em> as a vague "over there", then ties it to particular places such as the beach, then to a region, and only last to an abstract four-way directional contrast. One man in his late twenties told Haviland he had thought for years that <em>yarra naga</em> just meant "over there, look!", whatever the direction. The system is changing fast: younger Hopevale speakers mix in English devices, and older speakers tease them for it.</p>
   
 
-<p>Comparable absolute-frame systems are now known from <strong>Tzeltal Mayan</strong> in Mexico (uphill/downhill axes), <strong>Marshallese</strong> in Micronesia (seaward/landward), <strong>Balinese</strong> (mountainward/seaward), and numerous Aboriginal Australian languages — Kuuk Thaayorre, Warlpiri and Arrernte among them. Whether language drives this way of thinking, or the other way round, is still debated, and so is the interpretation of the experiments: Peggy Li and Lila Gleitman argued in 2002 that the test setting itself can push English speakers towards absolute answers, and Levinson's team replied the same year that the two studies were measuring different things. What is well documented is that speakers of absolute-frame languages tend to solve non-verbal orientation tasks differently from speakers of left-right languages.</p>
+<p>Comparable absolute-frame systems are now known from <strong>Tzeltal Mayan</strong> in Mexico (uphill/downhill axes), <strong>Marshallese</strong> in Micronesia (seaward/landward), <strong>Balinese</strong> (mountainward/seaward), and numerous Aboriginal Australian languages — Kuuk Thaayorre, Warlpiri and Arrernte among them. Whether language drives this way of thinking, or the other way round, is still debated. So is the interpretation of the experiments. In 2002 Peggy Li and Lila Gleitman argued that the test setting itself can push English speakers towards absolute answers; Levinson's team replied the same year that the two studies were measuring different things. What is well documented is that speakers of absolute-frame languages tend to solve non-verbal orientation tasks differently from speakers of left-right languages.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="sun" data-code="kky">☀️ See Guugu Yimithirr "Sun"</button>
   </div>
   
-  <p>Guugu Yimithirr also has another claim to fame: it is the language from which English borrowed the word <strong>"kangaroo"</strong>. In 1770, while the <em>Endeavour</em> was being repaired near today's Cooktown, James Cook's crew wrote down <em>gangurru</em>, the name of a large dark-coloured kangaroo, making Guugu Yimithirr the first Australian language ever recorded. The same list gave English <em>quoll</em>, from <em>dhigul</em>. (The story that "kangaroo" meant "I don't know" is a myth; Haviland confirmed the real word with speakers in the 1970s.) The 2021 Australian census counted about 800 speakers, mostly at Hopevale, but the language's lessons about space have travelled much further.</p>
+  <p>English borrowed the word <strong>"kangaroo"</strong> from Guugu Yimithirr. In 1770, while the <em>Endeavour</em> was being repaired near today's Cooktown, James Cook's crew wrote down <em>gangurru</em>, the name of a large dark-coloured kangaroo, making Guugu Yimithirr the first Australian language ever recorded. The same list gave English <em>quoll</em>, from <em>dhigul</em>. (The story that "kangaroo" meant "I don't know" is a myth; Haviland confirmed the real word with speakers in the 1970s.) The 2021 Australian census counted about 800 speakers, mostly at Hopevale.</p>
         `,
         ja: `
   <p>英語話者の隣に座って「そのコップを取って」と頼みたいとき、私たちは「あなたの<em>左</em>のコップ」「あなたの<em>前</em>のコップ」と言う。基準は<strong>自己中心的</strong>で、自分の体に固定されている。ヨーロッパ系のほぼ全ての言語はこの方式を取る。</p>
@@ -2343,7 +2387,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="-15.5" data-lng="145.25" data-zoom="6">🗺️ ホープヴェール（ケープ・ヨーク）へ飛ぶ</button>
   </div>
   
-  <p>1980〜90年代のスティーヴン・レヴィンソンによる現地調査により、基本方位語は4つあると明らかになった（英語の東西南北とぴったり同じではなく、4語からなる体系全体が真北からわずかに時計回りにずれている）。</p>
+  <p>基本となる方位語は4つある。ただし、1980〜90年代にスティーヴン・レヴィンソンが現地調査で示したように、英語の東西南北とぴったり同じではない。4語からなる体系全体が、真北からわずかに時計回りにずれている。</p>
   
   <ul>
     <li><strong><em>gungga</em></strong>：北</li>
@@ -2352,15 +2396,15 @@ const TRIVIA_ARTICLES = [
     <li><strong><em>guwa</em></strong>：西（日の入り方向）</li>
   </ul>
   
-  <p>普通の名詞には「〜で／〜へ」の語尾と「〜から」の語尾が1つずつしかない。ところが4つの方位語には、それぞれ7つもある。<em>naga</em>「東」からは、<em>nagaar</em>「東の地点へ」、<em>nagaalu</em>「（何かの目印の）向こうの東で」、<em>naganun</em>「東からこちらへ」などが生まれる。しかも方位語はいたるところに現れる。ジョン・ハヴィランドが集めたグーグ・イミディル語の会話資料では、およそ55語に1語が方位語の何らかの形なのだ。</p><p>方位は記憶にも貼りついている。スティーヴン・レヴィンソンは、語り部ジャック・バンビが、船が難破してサメのいる海を何キロも泳いで岸にたどり着いた話をするところを撮影した。その2年前には、ハヴィランドが同じ話を撮影していた。ジャックは1回目は西を向き、2回目は北を向いて話していたのに、船がどうひっくり返ったか、誰がどこに飛び込んだか、大きなサメがどこにいたかといった細部は、コマ単位で、左右ではなく方位のほうで一致していた。</p>
+  <p>普通の名詞には「〜で／〜へ」の語尾と「〜から」の語尾が1つずつしかない。ところが4つの方位語には、それぞれ7つもある。<em>naga</em>「東」からは、<em>nagaar</em>「東の地点へ」、<em>nagaalu</em>「（何かの目印の）向こうの東で」、<em>naganun</em>「東からこちらへ」などが生まれる。しかも方位語はいたるところに現れる。ジョン・ハヴィランドが集めたグーグ・イミディル語の会話資料では、およそ55語に1語が方位語の何らかの形である。</p><p>方位は記憶にも貼りついている。スティーヴン・レヴィンソンは、語り部ジャック・バンビが、船が難破してサメのいる海を何キロも泳いで岸にたどり着いた話をするところを撮影した。その2年前には、ハヴィランドが同じ話を撮影していた。ジャックは1回目は西を向き、2回目は北を向いて話していたのに、船がどうひっくり返ったか、誰がどこに飛び込んだか、大きなサメがどこにいたかといった細部は、コマ単位で、左右ではなく方位のほうで一致していた。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="hand" data-code="kky">✋ グーグ・イミディル語の「手」</button>
   </div>
   
-  <p>その認知面での帰結を、レヴィンソン、ジョン・ハヴィランドらマックス・プランク研究所のチームが記録している。グーグ・イミディル語話者は常に<strong>推測航法</strong>的に自分の方位を把握し続けている。レヴィンソンの実験で、見えない場所を指さすよう頼まれたホープヴェールの話者たちは、数百キロ離れた場所でも驚くほど正確に指し示した。あるとき、古代の洞窟壁画を見に、うっそうとした森を丸一日歩いたあと、方向感覚をすっかり失って洞窟の入り口に座り込んだレヴィンソンは、同行していたダンに、拠点の方向を指してくれと頼んだ。ダンはためらいもなく、山肌を突き抜けるようにまっすぐ指さした。後でコンパスと地図で確かめると、まさにぴったりだった。</p>
+  <p>その認知面での帰結を、レヴィンソン、ジョン・ハヴィランドらマックス・プランク研究所のチームが記録している。グーグ・イミディル語話者は、<strong>推測航法</strong>のように、移動しながら自分がどちらを向き、どこにいるかを常に把握し続けている。レヴィンソンの実験で、見えない場所を指さすよう頼まれたホープヴェールの話者たちは、数百キロ離れた場所でも正確に指し示した。あるとき、古代の洞窟壁画を見に、うっそうとした森を丸一日歩いたあと、方向感覚をすっかり失って洞窟の入り口に座り込んだレヴィンソンは、同行していたダンに、拠点の方向を指してくれと頼んだ。ダンはためらいもなく、山肌を突き抜けるようにまっすぐ指さした。後でコンパスと地図で確かめると、まさにぴったりだった。</p>
   
-  <p>これは長老の特殊な能力ではない。かつての最も流暢な世代にとっては<strong>話者集団全体に共通する性質</strong>で、子どもの頃に身についたものだった。ただし一息に身につくわけではない。ホープヴェールで子どもの習得を調べたロルデス・デ・レオンの報告（ハヴィランド 1998 による）では、<em>naga</em> のような語はまず漠然とした「あっち」として理解され、やがて浜辺など特定の場所と結びつき、次にその一帯の領域を指すようになり、最後に四方位の抽象的な対立として把握される、という順に進むとみられる。20代後半のある男性はハヴィランドに、何年ものあいだ <em>yarra naga</em> は方角に関係なく「ほら、あっち！」という意味だと思っていた、と打ち明けている。この体系は急速に変わりつつある。ホープヴェールの若い話者は英語流の言い方を混ぜるようになり、年配の話者はそれをからかう。</p>
+  <p>これは長老の特殊な能力ではない。かつての最も流暢な世代にとっては<strong>話者集団全体に共通する性質</strong>で、子どもの頃に身についたものだった。ただし一息に身につくわけではない。ロルデス・デ・レオンは、ホープヴェールで子どもの習得を調べた（ハヴィランド 1998 による報告）。それによると、<em>naga</em> のような語は、まず漠然とした「あっち」として覚えられるらしい。やがて浜辺など特定の場所と結びつき、次にその一帯の領域を指すようになり、最後に四方位の抽象的な対立として身につく。20代後半のある男性はハヴィランドに、何年ものあいだ <em>yarra naga</em> は方角に関係なく「ほら、あっち！」という意味だと思っていた、と打ち明けている。この体系は急速に変わりつつある。ホープヴェールの若い話者は英語流の言い方を混ぜるようになり、年配の話者はそれをからかう。</p>
   
   
   
@@ -2370,7 +2414,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="sun" data-code="kky">☀️ グーグ・イミディル語の「日」</button>
   </div>
   
-  <p>余談として、英語の <strong>kangaroo</strong> はこのグーグ・イミディル語から借りた語である。1770年、現在のクックタウン近くで<em>エンデバー</em>号を修理していたジェームズ・クック隊が、大型で黒っぽい色のカンガルーの名として <em>gangurru</em> を書き留めた。これによってグーグ・イミディル語は、記録された最初のオーストラリアの言語となった。同じ語彙リストからは、英語の <em>quoll</em>（フクロネコ）も生まれている（<em>dhigul</em> から）。（「カンガルー」は「わからない」という意味だった、という話は俗説で、ハヴィランドが1970年代に話者に確かめて本当の語だと確認している。）2021年のオーストラリア国勢調査では話者は約800人で、その多くはホープヴェールに住む。だが、この言語が空間について教えてくれたことは、それよりはるかに遠くまで届いている。</p>
+  <p>余談として、英語の <strong>kangaroo</strong> はこのグーグ・イミディル語から借りた語である。1770年、現在のクックタウン近くで<em>エンデバー</em>号を修理していたジェームズ・クック隊が、大型で黒っぽい色のカンガルーの名として <em>gangurru</em> を書き留めた。これによってグーグ・イミディル語は、記録された最初のオーストラリアの言語となった。同じ語彙リストからは、英語の <em>quoll</em>（フクロネコ）も生まれている（<em>dhigul</em> から）。（「カンガルー」は「わからない」という意味だった、という話は俗説で、ハヴィランドが1970年代に話者に確かめて本当の語だと確認している。）2021年のオーストラリア国勢調査では話者は約800人で、その多くはホープヴェールに住む。</p>
         `,
       },
       sources: [
@@ -2405,7 +2449,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="focus" data-code="moh" data-zoom="6">🌍 Show Mohawk on map</button>
   </div>
   
-  <p>Linguistically Mohawk is the textbook example of a <strong>polysynthetic language</strong> — a type in which a single verb form is built up from a long chain of obligatory and optional affixes, often expressing an entire English clause inside one word. A textbook favourite, popularised by Mark Baker in <em>The Atoms of Language</em> (2001):</p>
+  <p>Mohawk is the textbook example of a <strong>polysynthetic language</strong>. In such a language one verb form is built from a long chain of required and optional affixes, and often says in one word what English says in a whole clause. Mark Baker made this example famous in <em>The Atoms of Language</em> (2001):</p>
   
   <blockquote><em>washakotya'tawitsherahetkvhta'se'</em><br>
   "he ruined her dress"; literally, "he made the thing one puts on the body ugly for her"</blockquote>
@@ -2423,7 +2467,7 @@ const TRIVIA_ARTICLES = [
     <li><em>-e'</em> — punctual aspect (a single completed event)</li>
   </ul>
   
-  <p>The argument structure of a whole English sentence is packed into the morphology of one verb. Mohawk also exhibits <strong>noun incorporation</strong>: a generic object noun (here, "dress") moves inside the verb stem rather than appearing as a separate word. Marianne Mithun has shown that incorporation follows discourse-level choices — incorporated nouns are typically backgrounded, while independent nouns highlight a referent.</p>
+  <p>Who did what to whom, which English spells out in a whole sentence, is packed into one verb. Mohawk also has <strong>noun incorporation</strong>: a generic object noun (here, "dress") goes inside the verb stem instead of standing as a separate word. Marianne Mithun has shown that speakers choose whether to incorporate according to the flow of the conversation. An incorporated noun usually stays in the background, while a separate noun puts the thing it names in focus.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="house" data-code="moh">🏠 See Mohawk "House"</button>
@@ -2432,12 +2476,12 @@ const TRIVIA_ARTICLES = [
   
   <p>Mohawk verbs must also carry a complex <strong>pronominal prefix</strong> that fuses the person, number and gender of subject and object into one portmanteau morpheme. There are <strong>58</strong> such prefixes in the paradigm, distinguishing for instance "I → you (sg)" from "I → you (pl)" from "you (sg) → me"; some are a single consonant, while others, like <em>shako-</em> "he → her", run to two syllables. Learning the prefix table is widely regarded as the steepest climb in the language.</p>
   
-  <p>Polysynthesis also complicates cross-linguistic definitions of a "word". Mark Baker, in <em>The Polysynthesis Parameter</em> (1996), a book built largely on Mohawk data, argued that polysynthetic languages obey their own syntactic constraints — for example, independent pronoun arguments need not appear because the verb already carries them — and that they represent a parametric setting different from languages like English. Others, including Mithun, prefer to describe Mohawk on its own terms rather than fit it into a universalist parameter.</p>
+  <p>Polysynthesis also complicates cross-linguistic definitions of a "word". Mark Baker built <em>The Polysynthesis Parameter</em> (1996) largely on Mohawk data. He argued that polysynthetic languages obey their own syntactic constraints. For example, separate pronouns need not appear, because the verb already carries them. In his account, these languages set a basic grammatical parameter differently from languages like English. Others, including Mithun, prefer to describe Mohawk on its own terms rather than fit it into a universalist parameter.</p>
   
 
-<p>The revival movement matters here. Kanien'kéha immersion schools — the Kahnawà:ke Survival School and the Akwesasne Freedom School are the best known — have produced a new generation of speakers who handle that 58-cell pronominal table fluently. Far from being a fossil, polysynthesis is a living grammatical strategy, as expressive as any analytic one, and communities determined that <em>Kanien'kéha</em> will continue are now consciously rebuilding it.</p>
+<p>Kanien'kéha immersion schools, best known among them the Kahnawà:ke Survival School and the Akwesasne Freedom School, have produced a new generation of speakers who handle that 58-cell pronominal table fluently. In these communities polysynthesis is the grammar children are learning to speak, not only something recorded in old grammars.</p>
   
-  <p>Other classic polysynthetic languages — Inuktitut, Central Siberian Yupik, Chukchi, Ainu, Sora — confirm that the pattern is recurrent across continents. Mohawk, with its tightly fused verbs and productive noun incorporation, remains one of the examples textbooks reach for first.</p>
+  <p>The pattern recurs across continents: Inuktitut, Central Siberian Yupik, Chukchi, Ainu and Sora are other classic polysynthetic languages. Mohawk, with its tightly fused verbs and productive noun incorporation, is still one of the examples textbooks reach for first.</p>
         `,
         ja: `
   <p><strong>モホーク語</strong>（<em>Kanien'kéha</em>「火打石の民の言葉」）は、ハウデノサウニー連邦の6言語のひとつで、ケベック南部、オンタリオ、ニューヨーク州北部のコミュニティで話される。<strong>イロコイ語族</strong>最大の言語で、話者は2011年の推計で約3500人（第一言語として最も流暢に話す人の多くは高齢者だ）、カナワケ、アクウェサスネといった共同体ではイマージョン教育による復興運動が活発である。</p>
@@ -2478,7 +2522,7 @@ const TRIVIA_ARTICLES = [
   
   <p>カナワケ・サバイバル・スクールやアクウェサスネ・フリーダム・スクールなどのイマージョン校では、複雑な代名詞体系を実際の会話の中で教えており、58マスの代名詞表を流暢に使いこなす新しい世代の話者が育っている。多総合性は過去の記録の中だけのものではない。いまも共同体で使われ、次の世代へ受け渡されている文法だ。</p>
   
-  <p>他の代表的多総合的言語──イヌクティトゥット、中央シベリア・ユピック、チュクチ、アイヌ、ソラ──を見ても、この類型は大陸を越えて繰り返し現れる。なかでも、動詞が緊密に融合し、名詞抱合も生産的なモホーク語は、今も教科書が真っ先に取り上げる例のひとつである。</p>
+  <p>多総合的言語の代表例はほかにも、イヌクティトゥット、中央シベリア・ユピック、チュクチ、アイヌ、ソラなどがあり、この類型は大陸を越えて繰り返し現れる。なかでも、動詞が緊密に融合し、名詞抱合も生産的なモホーク語は、今も教科書が真っ先に取り上げる例のひとつである。</p>
         `,
       },
       sources: [
@@ -2502,7 +2546,7 @@ const TRIVIA_ARTICLES = [
       },
       summary: {
         en: 'Some Nuxalk words and utterances can be analysed without a vowel segment, raising questions about syllable structure and the role of sonorant consonants.',
-        ja: 'ヌハルク語の語や発話のなかには、母音分節なしで分析できるものがある。音節の構造や共鳴子音の役割について、疑問を投げかけている。',
+        ja: 'ヌハルク語の語や発話のなかには、母音分節なしで分析できるものがある。こうした語は、音節がどう組み立てられるのか、共鳴子音が何をしているのかという問題に関わる。',
       },
       body: {
         en: `
@@ -2517,7 +2561,7 @@ const TRIVIA_ARTICLES = [
   
   <blockquote><em>xłp̓x̣ʷłtłpłłskʷc̓</em><br>"then he had had in his possession a bunchberry plant"</blockquote>
   
-  <p>Read that again. There is not a single <em>a</em>, <em>e</em>, <em>i</em>, <em>o</em>, or <em>u</em> — not even a schwa. Yet Nuxalk speakers pronounce it as a fluent, unbroken word. Other classics include <em>p̓x̣ʷłt</em> ("bunchberry"), <em>cktskʷc</em> ("he arrived"), <em>łxʷtłcxʷ</em> ("you spat on me"), <em>t̓xt</em> ("stone"), <em>st̓s</em> ("salt") and <em>sps</em> ("northeast wind").</p>
+  <p>The word has no <em>a</em>, <em>e</em>, <em>i</em>, <em>o</em> or <em>u</em>, and not even a schwa. Nuxalk speakers still say it as one fluent, unbroken word. Other classics include <em>p̓x̣ʷłt</em> ("bunchberry"), <em>cktskʷc</em> ("he arrived"), <em>łxʷtłcxʷ</em> ("you spat on me"), <em>t̓xt</em> ("stone"), <em>st̓s</em> ("salt") and <em>sps</em> ("northeast wind").</p>
   
   <p>In most languages, every syllable is built around a <strong>vowel</strong> — an open, sonorous nucleus that carries the breath. Nuxalk seems to break this rule. Linguists have answered in three main ways:</p>
   
@@ -2532,11 +2576,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="sun" data-code="blc">☀️ See Nuxalk "sun" (snχ)</button>
   </div>
   
-  <p>Native speakers themselves do not perceive a "missing vowel". They do not feel they are inserting a covert schwa to make the word pronounceable — the descriptive record, from Newman's 1947 phonology to Nater's fieldwork and recordings, finds no hidden vowel slipped in between the consonants. To the speaker, <em>xłp̓x̣ʷłtłpłłskʷc̓</em> is just a word. Speed does change it, though: Hoard noted that <em>łxʷtłcxʷ</em> "you spat on me" has every consonant carrying its own beat in careful speech, squeezed into about three beats when spoken fast.</p>
+  <p>Native speakers do not hear a vowel as missing, and they do not feel they are adding a hidden schwa to make the word pronounceable. The descriptive record, from Newman's 1947 phonology to Nater's fieldwork and recordings, finds no vowel slipped in between the consonants. To the speaker, <em>xłp̓x̣ʷłtłpłłskʷc̓</em> is just a word. Speed does change it, though: Hoard noted that <em>łxʷtłcxʷ</em> "you spat on me" has every consonant carrying its own beat in careful speech, squeezed into about three beats when spoken fast.</p>
   
-  <p>The implications go far beyond Nuxalk. If a language can build words from pure obstruent strings, then the universal claim that <em>every syllable needs a vowel</em> cannot stand in its strongest form. Phonologists now distinguish more carefully between <strong>sonority</strong> (the acoustic property) and <strong>nucleus-hood</strong> (the structural role), and Nuxalk is the example everyone teaches, alongside Tashlhiyt Berber in Morocco, where Rachid Ridouane's 2008 study used acoustic and imaging data to show that consonant-only syllables have no hidden vowel.</p>
+  <p>The case matters outside Nuxalk too. If a language can build words entirely from obstruents (stops and fricatives), then the claim that <em>every syllable needs a vowel</em> cannot stand in its strongest form. Phonologists now separate <strong>sonority</strong> (the acoustic property) from <strong>nucleus-hood</strong> (the structural role). Nuxalk is the standard teaching example. The other is Tashlhiyt Berber in Morocco, where Rachid Ridouane's 2008 study used acoustic and imaging data to show that consonant-only syllables have no hidden vowel.</p>
   
-  <p>The First Peoples' Cultural Council counts 21 fluent speakers of Nuxalk, 44 semi-speakers and 249 learners, out of a population of 1,762. Nater put the number of native speakers at just three in 2022. The Nuxalk Nation runs immersion programs and a language-house initiative. Alongside the recordings Nater made in the 1970s, more recent documentation supported by the First Peoples' Cultural Council is racing to capture the language while its last native speakers remain.</p>
+  <p>The First Peoples' Cultural Council counts 21 fluent speakers of Nuxalk, 44 semi-speakers and 249 learners, out of a population of 1,762. Nater put the number of native speakers at just three in 2022. The Nuxalk Nation runs immersion programs and a language-house initiative. Alongside the recordings Nater made in the 1970s, more recent documentation supported by the First Peoples' Cultural Council is recording the language while native speakers remain.</p>
         `,
         ja: `
   <p>カナダ・ブリティッシュコロンビア州中央部では、数十人が<strong>ヌハルク語（Nuxalk、別名 Bella Coola）</strong>を話している。サリシュ語族に属し、<strong>母音を含まないと分析される単語</strong>があることで音韻論の研究対象となってきた。</p>
@@ -2550,9 +2594,9 @@ const TRIVIA_ARTICLES = [
   
   <blockquote><em>xłp̓x̣ʷłtłpłłskʷc̓</em><br>「そのとき彼はゴゼンタチバナの株を所有していた」</blockquote>
   
-  <p>もう一度見てほしい──a も e も i も o も u もない。曖昧母音シュワーすら入っていない。それでも話者はこれを一つの流暢な単語として発音する。ほかにも、<em>p̓x̣ʷłt</em>「ゴゼンタチバナ」、<em>cktskʷc</em>「彼が着いた」、<em>łxʷtłcxʷ</em>「お前は私に唾を吐いた」、<em>t̓xt</em>「石」、<em>st̓s</em>「塩」、<em>sps</em>「北東風」といった定番の例がある。</p>
+  <p>この語には a も e も i も o も u もなく、曖昧母音シュワーすら入っていない。それでも話者は、これを途切れのない一語として流暢に発音する。ほかにも、<em>p̓x̣ʷłt</em>「ゴゼンタチバナ」、<em>cktskʷc</em>「彼が着いた」、<em>łxʷtłcxʷ</em>「お前は私に唾を吐いた」、<em>t̓xt</em>「石」、<em>st̓s</em>「塩」、<em>sps</em>「北東風」といった定番の例がある。</p>
   
-  <p>なぜ可能なのか。多くの言語で、音節は<strong>母音</strong>という響きの核を中心に組み立てられる。ヌハルク語はこの原則を破っているように見える。言語学者の答えは、大きく三つに分かれる：</p>
+  <p>多くの言語で、音節は<strong>母音</strong>という響きの核を中心に組み立てられる。ヌハルク語はこの原則を破っているように見える。言語学者の答えは、大きく三つに分かれる：</p>
   
   <ul>
     <li><strong>そもそも音節がない。</strong> スタンリー・ニューマンは1947年、ベラクーラ語にはそもそも音節構造がないと論じた。ネイターは今もこの見方を擁護しており、2024年には、この言語は「本質的に非音節的」だと結論している。</li>
@@ -2565,11 +2609,11 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="sun" data-code="blc">☀️ ヌハルク語の「太陽」（snχ）</button>
   </div>
   
-  <p>ヌハルク語の母語話者自身は、「母音が抜けている」感覚を持たない。ニューマンの1947年の音韻記述からネイターの現地調査と録音にいたるまで、記述研究は、子音と子音のあいだにこっそり母音が入り込んでいるとは認めていない。話者にとって <em>xłp̓x̣ʷłtłpłłskʷc̓</em> は「ふつうの一語」だ。ただし速さによって変わることはある。ホードによれば、<em>łxʷtłcxʷ</em>「お前は私に唾を吐いた」は、丁寧に発音すると子音一つ一つが自分の拍を持つが、速く言うと3拍ほどに詰め込まれるという。</p>
+  <p>ヌハルク語の母語話者自身は、「母音が抜けている」感覚を持たない。ニューマンの1947年の音韻記述からネイターの現地調査と録音にいたるまで、記述研究は、子音と子音のあいだにこっそり母音が入り込んでいるとは認めていない。話者にとって <em>xłp̓x̣ʷłtłpłłskʷc̓</em> は、ただのふつうの一語である。ただし速さによって変わることはある。ホードによれば、<em>łxʷtłcxʷ</em>「お前は私に唾を吐いた」は、丁寧に発音すると子音一つ一つが自分の拍を持つが、速く言うと3拍ほどに詰め込まれるという。</p>
   
-  <p>影響はヌハルク語にとどまらない。阻害音の連なりだけで語を作れる言語があるなら、「すべての音節には母音が必要」という普遍仮説は、その最強の形では成り立たない。現在の音韻論は<strong>響度（音響的性質）</strong>と<strong>核となる役割（構造的性質）</strong>をより慎重に区別しており、ヌハルク語は誰もが教える定番の例だ。並んで挙げられるのがモロッコのタシュリヒート・ベルベル語で、ラシード・リドゥアーヌの2008年の研究は、音響データと画像データを用いて、子音だけの音節に隠れた母音がないことを示している。</p>
+  <p>影響はヌハルク語にとどまらない。阻害音の連なりだけで語を作れる言語があるなら、「すべての音節には母音が必要」という普遍仮説は、その最強の形では成り立たない。現在の音韻論は、<strong>響度（音響的性質）</strong>と<strong>核となる役割（構造的性質）</strong>をより慎重に区別している。ヌハルク語はその定番の教材だ。もう一つよく挙げられるのがモロッコのタシュリヒート・ベルベル語で、ラシード・リドゥアーヌの2008年の研究は、音響データと画像データを用いて、子音だけの音節に隠れた母音がないことを示している。</p>
   
-  <p>ブリティッシュコロンビア州先住民族文化評議会の集計では、人口1,762人のうち、流暢な話者は21人、準話者が44人、学習者が249人。ネイターは2022年、母語話者はわずか3人だとしている。ヌハルク・ネイションはイマージョン教育と「言語ハウス」運動を進めている。ネイターの1970年代の録音に加えて、ブリティッシュコロンビア州先住民族文化評議会の支援による近年の記録活動が、最後の母語話者がいるうちにこの言語を残そうと急いでいる。</p>
+  <p>ブリティッシュコロンビア州先住民族文化評議会の集計では、人口1,762人のうち、流暢な話者は21人、準話者が44人、学習者が249人。ネイターは2022年、母語話者はわずか3人だとしている。ヌハルク・ネイションはイマージョン教育と「言語ハウス」運動を進めている。ネイターの1970年代の録音に加えて、ブリティッシュコロンビア州先住民族文化評議会の支援による近年の記録活動が、母語話者がいるうちにこの言語を記録している。</p>
         `,
       },
       sources: [
@@ -2611,7 +2655,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="haw">👋 See Hawaiian "Hello"</button>
   </div>
   
-  <p>Then came the collapse. The <strong>1893 overthrow of the Hawaiian Kingdom</strong> and the 1898 U.S. annexation set off a generation of cultural repression. In 1896 the Republic of Hawaiʻi passed <strong>Act 57</strong>, requiring English as the sole medium of instruction in schools. Many elders later recalled being punished as children for speaking Hawaiian at school. By 1983 the native speakers left were mostly elders over 70, plus the small community on the island of Niʻihau, and fewer than 50 children under 18 still spoke Hawaiian.</p>
+  <p>The <strong>1893 overthrow of the Hawaiian Kingdom</strong> and the 1898 U.S. annexation set off a generation of cultural repression. In 1896 the Republic of Hawaiʻi passed <strong>Act 57</strong>, requiring English as the sole medium of instruction in schools. Many elders later recalled being punished as children for speaking Hawaiian at school. By 1983 the native speakers left were mostly elders over 70, plus the small community on the island of Niʻihau, and fewer than 50 children under 18 still spoke Hawaiian.</p>
   
   <p>Inspired by Māori <em>Kōhanga Reo</em> ("language nests") in New Zealand, educators including <strong>Larry Kimura</strong>, <strong>William H. "Pila" Wilson</strong>, and <strong>Kauanoe Kamanā</strong> founded <strong>ʻAha Pūnana Leo</strong> in 1983 — Hawaiian-only preschools where elders spoke Hawaiian to toddlers. In 1986, the 90-year ban on Hawaiian-medium schooling was repealed. By 1987 the first <strong>Kula Kaiapuni</strong> Hawaiian-immersion public schools opened. The University of Hawaiʻi at Hilo's <strong>Ka Haka ʻUla O Keʻelikōlani</strong> College of Hawaiian Language runs Hawaiian-medium education from preschool to graduate school, and in 2006 it launched the world's first doctorate specifically in Indigenous language and culture revitalization.</p>
   
@@ -2619,10 +2663,10 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="19.72" data-lng="-155.08" data-zoom="7">🌋 Fly to Hilo, the heart of the revival</button>
   </div>
   
-  <p>A 2016 State of Hawaiʻi report counted <strong>~18,400 people</strong> speaking Hawaiian at home; by 2024 the Office of Hawaiian Affairs put that figure at <strong>27,338</strong> (Census survey data for 2018–2022), a rise of nearly 50% in under a decade, with about 32,700 people speaking Hawaiian at home across the United States. Outside Niʻihau, where the language was never lost, children are once again growing up with Hawaiian as a first language. The phoneme inventory is still 13; the number of people speaking it is not.</p>
+  <p>A 2016 State of Hawaiʻi report counted <strong>~18,400 people</strong> speaking Hawaiian at home; by 2024 the Office of Hawaiian Affairs put that figure at <strong>27,338</strong> (Census survey data for 2018–2022). That is a rise of nearly 50% in under a decade. Across the United States, about 32,700 people speak Hawaiian at home. Outside Niʻihau, where the language was never lost, children are once again growing up with Hawaiian as a first language. The phoneme inventory is still 13; the number of people speaking it is not.</p>
         `,
         ja: `
-  <p>ハワイ語（<strong>ʻŌlelo Hawaiʻi</strong>）は、現在話されている言語としては音素体系が小さい。<strong>音素はたった13個</strong>。子音8つ（<em>p, k, ʻ, h, m, n, l, w</em>）と母音5つ（<em>a, e, i, o, u</em>）、それぞれに短音と長音がある。表記には声門閉鎖音を表す「ʻokina」と長音符「kahakō」を用いる。</p>
+  <p>ハワイ語（<strong>ʻŌlelo Hawaiʻi</strong>）は、現在話されている言語としては音素体系が小さい。音素は<strong>13個</strong>しかない。子音が8つ（<em>p, k, ʻ, h, m, n, l, w</em>）、母音が5つ（<em>a, e, i, o, u</em>）で、母音にはそれぞれ短音と長音がある。表記には声門閉鎖音を表す「ʻokina」と長音符「kahakō」を用いる。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="haw" data-zoom="5">🌍 地図でハワイ語を見る</button>
@@ -2637,15 +2681,15 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="hello" data-code="haw">👋 「アロハ」を見る</button>
   </div>
   
-  <p>そして崩壊が訪れる。<strong>1893年のハワイ王国転覆</strong>と1898年の米国併合とともに、一世代にわたる文化弾圧が始まった。1896年、ハワイ共和国は<strong>第57号法</strong>を制定し、学校の指導言語を英語に限定。のちに多くの長老が、子どものころ学校でハワイ語を話して罰を受けた記憶を語っている。1983年には、残る母語話者は70歳を超える長老がほとんどで、ほかにはニイハウ島の小さな共同体があるだけ。ハワイ語を話す18歳未満の子どもは50人にも満たなかった。</p>
+  <p><strong>1893年のハワイ王国転覆</strong>と1898年の米国併合とともに、一世代にわたる文化弾圧が始まった。1896年、ハワイ共和国は<strong>第57号法</strong>を制定し、学校の指導言語を英語に限定した。のちに多くの長老が、子どものころ学校でハワイ語を話して罰を受けた記憶を語っている。1983年には、残る母語話者は70歳を超える長老がほとんどで、ほかにはニイハウ島の小さな共同体があるだけだった。ハワイ語を話す18歳未満の子どもは50人にも満たなかった。</p>
   
-  <p>ニュージーランドのマオリ「Kōhanga Reo（言語の巣）」に学び、<strong>ラリー・キムラ</strong>、<strong>ピラ・ウィルソン</strong>、<strong>カウアノエ・カマナー</strong>らが1983年に<strong>ʻAha Pūnana Leo</strong>を設立した。長老たちがハワイ語だけで幼児に話しかける、ハワイ語専用の幼稚園である。1986年、90年続いたハワイ語教育禁止令がついに廃止。1987年には公立の<strong>Kula Kaiapuni</strong>イマージョン校が開校した。ハワイ大学ヒロ校のハワイ語カレッジ<strong>Ka Haka ʻUla O Keʻelikōlani</strong>は、就学前から大学院までハワイ語による教育を担い、2006年には先住民の言語・文化の再活性化に特化した、世界初の博士課程を開設した。</p>
+  <p>ニュージーランドのマオリ「Kōhanga Reo（言語の巣）」に学び、<strong>ラリー・キムラ</strong>、<strong>ピラ・ウィルソン</strong>、<strong>カウアノエ・カマナー</strong>らが1983年に<strong>ʻAha Pūnana Leo</strong>を設立した。長老たちがハワイ語だけで幼児に話しかける、ハワイ語専用の幼稚園である。1986年には、90年続いたハワイ語による教育の禁止が撤廃された。1987年には公立の<strong>Kula Kaiapuni</strong>イマージョン校が開校した。ハワイ大学ヒロ校のハワイ語カレッジ<strong>Ka Haka ʻUla O Keʻelikōlani</strong>は、就学前から大学院までハワイ語による教育を担い、2006年には先住民の言語・文化の再活性化に特化した、世界初の博士課程を開設した。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="panto" data-lat="19.72" data-lng="-155.08" data-zoom="7">🌋 復興の中心地ヒロへ飛ぶ</button>
   </div>
   
-  <p>2016年のハワイ州報告書では、家庭でハワイ語を話す人は<strong>約18,400人</strong>。2024年のハワイ人問題局（OHA）の報告ではこれが<strong>27,338人</strong>（2018〜2022年の国勢調査局の調査データ）となり、10年足らずで5割近く増えた（家庭でハワイ語を話す人は全米で約32,700人）。言葉が一度も途絶えなかったニイハウ島の外でも、ハワイ語を第一言語として育つ子どもたちが再び現れている。音素は今も13個のまま。だが、それを話す人の数はもう同じではない。</p>
+  <p>2016年のハワイ州報告書では、家庭でハワイ語を話す人は<strong>約18,400人</strong>。2024年のハワイ人問題局（OHA）の報告ではこれが<strong>27,338人</strong>（2018〜2022年の国勢調査局の調査データ）となり、10年足らずで5割近く増えた。全米では、約32,700人が家庭でハワイ語を話している。言葉が一度も途絶えなかったニイハウ島の外でも、ハワイ語を第一言語として育つ子どもたちが再び現れている。音素は今も13個のまま。だが、それを話す人の数はもう同じではない。</p>
         `,
       },
       sources: [
@@ -2673,24 +2717,24 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>Imagine being a linguist and getting to watch a brand-new human language take shape in real time — not creolised from an existing spoken language, but generated by children in a single generation, starting largely from their own home-sign systems and gestures. That is roughly what happened in Managua, Nicaragua, between 1977 and the early 1990s, producing what we now call <strong>Idioma de Señas de Nicaragua (ISN)</strong>, Nicaraguan Sign Language. Other young or village sign languages (Al-Sayyid Bedouin Sign Language in Israel, Kata Kolok in Bali) have been studied too, but ISN remains the best-documented case for cohort-by-cohort emergence.</p>
+  <p>Between 1977 and the early 1990s, deaf children in Managua, Nicaragua, built a new language within a single generation. It was not creolised from a spoken language: the children started largely from their own home-sign systems and gestures. The result is <strong>Idioma de Señas de Nicaragua (ISN)</strong>, Nicaraguan Sign Language. Other young or village sign languages (Al-Sayyid Bedouin Sign Language in Israel, Kata Kolok in Bali) have been studied too, but ISN remains the best-documented case for cohort-by-cohort emergence.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="ncs" data-zoom="7">🌍 Show Nicaraguan Sign Language on the map</button>
     <button type="button" class="trivia-action" data-action="panto" data-lat="12.13" data-lng="-86.25" data-zoom="7">🗺️ Fly to Managua</button>
   </div>
   
-  <p>Before 1977, deaf Nicaraguans were isolated. Each family invented its own "<strong>home signs</strong>" — small idiolectal gesture systems used between a deaf child and immediate relatives — but the country had no deaf community, no sign language, and almost no education for deaf children. Then, in 1977, the new <strong>Centro Nacional de Educación Especial</strong> opened in Managua, followed by a vocational school in Villa Libertad in 1980. Enrolment grew from 50 children in 1977 to more than 400 across the two schools by 1983: for the first time, hundreds of deaf children were brought together daily.</p>
+  <p>Before 1977, deaf Nicaraguans were isolated. Each family invented its own "<strong>home signs</strong>": small private gesture systems used only between a deaf child and close relatives. The country had no deaf community, no sign language, and almost no education for deaf children. Then, in 1977, the new <strong>Centro Nacional de Educación Especial</strong> opened in Managua, followed by a vocational school in Villa Libertad in 1980. Enrolment grew from 50 children in 1977 to more than 400 across the two schools by 1983: for the first time, hundreds of deaf children were brought together daily.</p>
   
-  <p>The schools taught in spoken Spanish with lip-reading and finger-spelling. Officially, signing was discouraged. The children, however, did what humans always do when forced into proximity: <strong>they communicated</strong>. On the playground and on the school buses, they combined their home signs, invented new ones, and within a few years had built a shared <strong>pidgin sign system</strong>, now called <em>Lenguaje de Signos Nicaragüense (LSN)</em>.</p>
+  <p>The schools taught in spoken Spanish with lip-reading and finger-spelling. Officially, signing was discouraged. Out of class, the children <strong>communicated</strong> anyway. On the playground and on the school buses, they combined their home signs, invented new ones, and within a few years had built a shared <strong>pidgin sign system</strong>, now called <em>Lenguaje de Signos Nicaragüense (LSN)</em>.</p>
   
-  <p>Then the little ones arrived. When younger children — preschoolers and early primary kids — entered the system in the mid-1980s, they took the older kids' pidgin as input and did something only children can do: <strong>they grammaticalised it</strong>. They added consistent spatial agreement, verb morphology, and discourse markers. By the early 1990s the younger cohort was signing a richer, more systematic language, ISN, whose spatial grammar many of the older signers never fully mastered.</p>
+  <p>In the mid-1980s younger children, preschoolers and early primary pupils, entered the schools. They took the older children's pidgin as input and <strong>grammaticalised it</strong>: they added consistent spatial agreement, verb morphology, and discourse markers. By the early 1990s the younger cohort was signing a richer, more systematic language, ISN, whose spatial grammar many of the older signers never fully mastered.</p>
 
-  <p>The American linguist <strong>Judy Kegl</strong> was invited to study the situation in 1986. She quickly realised what she was seeing was unprecedented. Together with <strong>Ann Senghas</strong>, <strong>Marie Coppola</strong>, and others, she has documented the language across cohorts ever since. Their landmark finding:</p>
+  <p>The American linguist <strong>Judy Kegl</strong> was invited to study the situation in 1986. Together with <strong>Ann Senghas</strong>, <strong>Marie Coppola</strong>, and others, she has documented the language across cohorts ever since. One result, from a 2004 paper:</p>
   
   <blockquote>"We found that in their initial creation of the language, children analyzed complex events into basic elements and sequenced these elements into hierarchically structured expressions according to principles not observed in gestures accompanying speech in the surrounding language. Successive cohorts of learners extended this procedure, transforming Nicaraguan signing from its early gestural form into a linguistic system." — Senghas, Kita & Özyürek, <em>Science</em> 2004</blockquote>
   
-  <p>The study documents how children in successive cohorts introduced features such as decomposing motion events into "path" and "manner" components, so that "rolling down" became one sign for rolling followed by another for descending, where hearing Nicaraguans' gestures showed both at once. These patterns are also documented in other established sign languages.</p>
+  <p>One feature the study traces is how successive cohorts split motion events into "path" and "manner". "Rolling down" became one sign for rolling followed by another for descending. Hearing Nicaraguans' gestures showed both at once. These patterns are also documented in other established sign languages.</p>
   
   <p>ISN is now used by a few thousand signers and a Deaf community organised through <em>Asociación Nacional de Sordos de Nicaragua</em>. The first cohort's early signing had to be reconstructed from those signers as adults, but from 1986 onward successive cohorts were recorded on camera and described in linguistic fieldnotes. Those records make changes in the language observable across generations.</p>
         `,
@@ -2702,13 +2746,13 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="panto" data-lat="12.13" data-lng="-86.25" data-zoom="7">🗺️ マナグアへ飛ぶ</button>
   </div>
   
-  <p>1977年以前、ニカラグアのろう者は孤立していた。各家庭でろう児と家族のあいだだけに通じる<strong>「ホームサイン」</strong>が断片的に成立してはいたが、国全体のろうコミュニティも、共通の手話も、ろう児向け教育もほぼ皆無だった。1977年、マナグアに<strong>国立特殊教育センター（Centro Nacional de Educación Especial）</strong>が開校し、1980年にはビジャ・リベルタの職業学校が続く。生徒数は1977年の50人から、1983年には2校合わせて400人を超えた。何百人ものろう児が、初めて毎日同じ場所に集まった。</p>
+  <p>1977年以前、ニカラグアのろう者は孤立していた。各家庭でろう児と家族のあいだだけに通じる<strong>「ホームサイン」</strong>が断片的に成立してはいたが、国全体のろうコミュニティも、共通の手話も、ろう児向け教育もほぼ皆無だった。1977年、マナグアに<strong>国立特殊教育センター（Centro Nacional de Educación Especial）</strong>が開校し、1980年にはビジャ・リベルタの職業学校が続いた。生徒数は1977年の50人から、1983年には2校合わせて400人を超えた。何百人ものろう児が、初めて毎日同じ場所に集まった。</p>
   
-  <p>学校は口話法と指文字で指導した。公式には手話の使用は推奨されていなかった。だが子どもたちは、人が集まれば必ずすることをした。<strong>伝え合った</strong>のだ。校庭やスクールバスで、各自のホームサインを混ぜ、新しいサインを発明し、数年のうちに共有された<strong>ピジン手話</strong>（後に LSN, Lenguaje de Signos Nicaragüense と呼ばれる）を作り上げた。</p>
+  <p>学校は口話法と指文字で指導した。公式には手話の使用は推奨されていなかった。それでも子どもたちは、授業の外で<strong>伝え合った</strong>。校庭やスクールバスで、各自のホームサインを混ぜ、新しいサインを発明し、数年のうちに共有された<strong>ピジン手話</strong>（後に LSN, Lenguaje de Signos Nicaragüense と呼ばれる）を作り上げた。</p>
   
-  <p>そこへ、小さな子どもたちがやってきた。より幼い世代──幼稚園・小学校低学年──が1980年代半ばに合流したのだ。彼らは年長児のピジンを浴びて育ち、子どもにしかできないことをやってのけた。<strong>それを文法化した</strong>のだ。空間的一致、動詞形態論、談話標識が、一貫した形で入り込んだ。1990年代初頭には、若年層はより豊かで体系的な言語──ISN──で手話をしていた。年長の手話者の多くは、その空間文法を最後まで完全には身につけられなかった。</p>
+  <p>1980年代半ばには、幼稚園や小学校低学年の、より幼い子どもたちが加わった。彼らは年長児のピジンを浴びて育ち、<strong>それを文法化した</strong>。空間的一致、動詞の形態、談話標識が、一貫した形で入り込んだ。1990年代初頭には、若い世代はより豊かで体系的な言語であるISNで手話をしていた。年長の手話者の多くは、その空間文法を最後まで完全には身につけられなかった。</p>
 
-  <p>米国の言語学者<strong>ジュディ・ケグル</strong>は1986年に調査を依頼され、目の前で起きていることが前例のない出来事だと即座に気づいた。以後、<strong>アン・センガス</strong>、<strong>マリー・コッポラ</strong>らとともに世代別記録を続けている。彼らの代表的な発見はこうだ：</p>
+  <p>米国の言語学者<strong>ジュディ・ケグル</strong>は1986年に調査を依頼された。以後、<strong>アン・センガス</strong>、<strong>マリー・コッポラ</strong>らとともに世代別記録を続けている。2004年の論文は次のように述べている：</p>
   
   <blockquote>「私たちが見いだしたのは、この言語を最初に作り出す過程で、子どもたちが複雑な出来事を基本的な要素へと分析し、それらの要素を、周囲の言語で発話に伴う身振りには見られない原理に従って、階層的に構造化された表現へと並べたということである。後続の世代の学習者たちはこの手続きを拡張し、ニカラグアの手話を初期の身振り的な形態から言語体系へと変えていった」── センガス、喜多、オズユレク, <em>Science</em>誌, 2004年</blockquote>
   
@@ -2740,7 +2784,7 @@ const TRIVIA_ARTICLES = [
       },
       body: {
         en: `
-  <p>Pick any language at random. Ask how it says "mother". The odds are uncomfortably high that the word is built on a nasal sound, usually <strong>m</strong>, plus an <em>a</em>: English <em>mama</em>, Mandarin <em>māma</em>, Swahili <em>mama</em>, Quechua <em>mama</em>, Navajo <em>amá</em>, Welsh <em>mam</em>, Hebrew <em>imá</em>, Tagalog <em>nanay</em> / <em>mama</em>, Hindi <em>mā</em>, Malayalam <em>amma</em>, and even Hawaiian, where the native <em>makuahine</em> now shares the job with <em>māmā</em>. Now ask how it says "father". Across an equally vast sample you get <strong>papa, baba, tata, dada, abba, atta</strong> — a labial or coronal stop plus <em>a</em>.</p>
+  <p>Pick a language at random and ask how it says "mother". The word is very likely built on a nasal sound, usually <strong>m</strong>, plus an <em>a</em>: English <em>mama</em>, Mandarin <em>māma</em>, Swahili <em>mama</em>, Quechua <em>mama</em>, Navajo <em>amá</em>, Welsh <em>mam</em>, Hebrew <em>imá</em>, Tagalog <em>nanay</em> / <em>mama</em>, Hindi <em>mā</em>, Malayalam <em>amma</em>, and even Hawaiian, where the native <em>makuahine</em> now shares the job with <em>māmā</em>. For "father" the usual forms are <strong>papa, baba, tata, dada, abba, atta</strong>: a labial or coronal stop plus <em>a</em>.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="ja,ko,zh,en,eu,ar,hi,sw" data-word="mother">🗣 Compare "mother" across 8 unrelated languages</button>
@@ -2748,7 +2792,7 @@ const TRIVIA_ARTICLES = [
   
   <p>The pattern is too widespread to be explained by a single shared ancestor. In 1959 the Yale anthropologist <strong>George P. Murdock</strong> tallied the words for "mother" and "father" across his World Ethnographic Sample, which covers societies on every continent and in dozens of unrelated families. Syllables like <em>ma</em> and <em>na</em> turned up for "mother", and syllables like <em>pa</em> and <em>ta</em> for "father", far more often than chance would allow.</p>
   
-  <p>The classical explanation was given a year later by the Russian-American linguist <strong>Roman Jakobson</strong>, in a slim, beautiful 1960 paper titled <em>"Why 'Mama' and 'Papa'?"</em>. His argument runs as follows:</p>
+  <p>The classical explanation was given a year later by the Russian-American linguist <strong>Roman Jakobson</strong>, in a short 1960 paper titled <em>"Why 'Mama' and 'Papa'?"</em>. His argument runs as follows:</p>
   
   <ul>
     <li>When babies start to babble, around six months, among the first consonants they produce are <strong>bilabial nasals</strong> [m] and <strong>bilabial stops</strong> [p, b]. These require only that the lips close and open; no tongue control needed. The default vowel that emerges from a slightly open mouth is <strong>[a]</strong>.</li>
@@ -2762,26 +2806,26 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="father" data-code="en">👨 See "father" worldwide</button>
   </div>
   
-  <p>Jakobson's account elegantly explains the exceptions, too. <strong>Georgian</strong> famously swaps the pair: <em>mama</em> means "father" and <em>deda</em> means "mother". This is no embarrassment to the theory — Jakobson's point was that <em>mama</em> is the easiest first word, not that it must mean "mother". Georgian just attached the easiest form to the slightly less expected referent. Tulu, a Dravidian language of south-west India, does the same: <em>appe</em> is "mother" and <em>amme</em> "father". Likewise, in <strong>Old Japanese</strong> "mother" was <em>papa</em> (spelled with p-row man'yōgana; modern <em>haha</em>, by the regular change of p to h), and "father" was <em>titi</em>, today's <em>chichi</em>.</p>
+  <p>Jakobson's account also covers the exceptions. <strong>Georgian</strong> swaps the pair: <em>mama</em> means "father" and <em>deda</em> means "mother". This does not count against the theory. Jakobson's point was that <em>mama</em> is the easiest first word, not that it must mean "mother". Georgian just attached the easiest form to the slightly less expected referent. Tulu, a Dravidian language of south-west India, does the same: <em>appe</em> is "mother" and <em>amme</em> "father". Likewise, in <strong>Old Japanese</strong> "mother" was <em>papa</em> (spelled with p-row man'yōgana; modern <em>haha</em>, by the regular change of p to h), and "father" was <em>titi</em>, today's <em>chichi</em>.</p>
   
-  <p>So when an English baby says <em>mama</em>, a Mandarin baby says <em>māma</em>, and a Swahili baby says <em>mama</em>, no shared ancestor is needed. The same easy sounds meet the same caregiver, and the same word is born, independently, again and again, on every continent. That is also why linguists throw out <em>mama</em> and <em>papa</em> when they hunt for long-lost language families: a resemblance that babies create anew in every generation proves nothing about common ancestry.</p>
+  <p>So when an English baby says <em>mama</em>, a Mandarin baby says <em>māma</em>, and a Swahili baby says <em>mama</em>, no shared ancestor is needed. Babies everywhere find the same sounds easy, and adults everywhere take them as names for themselves, so the same word arises independently on every continent. That is also why linguists throw out <em>mama</em> and <em>papa</em> when they hunt for long-lost language families: a resemblance that babies create anew in every generation proves nothing about common ancestry.</p>
         `,
         ja: `
-  <p>世界の言語からランダムに一つ選び、「母」をどう言うか聞いてみよう。鼻音──たいていは<strong>m</strong>──に<em>a</em>を組み合わせた語にぶつかる確率は、不気味なほど高い。英語<em>mama</em>、中国語<em>māma</em>、スワヒリ語<em>mama</em>、ケチュア語<em>mama</em>、ナバホ語<em>amá</em>、ウェールズ語<em>mam</em>、ヘブライ語<em>imá</em>、タガログ語<em>nanay</em>/<em>mama</em>、ヒンディー語<em>mā</em>、マラヤーラム語<em>amma</em>、そしてハワイ語でさえ、固有の<em>makuahine</em>が今では<em>māmā</em>と役目を分け合っている。次に「父」を尋ねると、<strong>papa, baba, tata, dada, abba, atta</strong>──唇音または歯茎閉鎖音 + <em>a</em>がやはり並ぶ。</p>
+  <p>世界の言語からランダムに一つ選び、「母」をどう言うか聞いてみよう。鼻音──たいていは<strong>m</strong>──に<em>a</em>を組み合わせた語にぶつかる確率はかなり高い。英語<em>mama</em>、中国語<em>māma</em>、スワヒリ語<em>mama</em>、ケチュア語<em>mama</em>、ナバホ語<em>amá</em>、ウェールズ語<em>mam</em>、ヘブライ語<em>imá</em>、タガログ語<em>nanay</em>/<em>mama</em>、ヒンディー語<em>mā</em>、マラヤーラム語<em>amma</em>、そしてハワイ語でさえ、固有の<em>makuahine</em>が今では<em>māmā</em>と役目を分け合っている。次に「父」を尋ねると、<strong>papa, baba, tata, dada, abba, atta</strong>──唇音または歯茎閉鎖音 + <em>a</em>がやはり並ぶ。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="compare" data-codes="ja,ko,zh,en,eu,ar,hi,sw" data-word="mother">🗣 系統の異なる8言語の「母」を地図で見る</button>
   </div>
   
-  <p>これは偶然ではない。1959年、エール大学の人類学者<strong>ジョージ・P・マードック</strong>は、あらゆる大陸の社会と何十もの互いに無関係な語族を網羅した「世界民族誌標本」について、「母」と「父」を表す語を集計した。すると「母」には <em>ma</em> や <em>na</em> のような音節が、「父」には <em>pa</em> や <em>ta</em> のような音節が、偶然では説明がつかないほど頻繁に現れたのである。共通祖先で説明することは不可能だ。</p>
+  <p>この分布は広すぎて、一つの共通祖先では説明できない。1959年、エール大学の人類学者<strong>ジョージ・P・マードック</strong>は、あらゆる大陸の社会と何十もの互いに無関係な語族を網羅した「世界民族誌標本」について、「母」と「父」を表す語を集計した。すると「母」には <em>ma</em> や <em>na</em> のような音節が、「父」には <em>pa</em> や <em>ta</em> のような音節が、偶然では説明がつかないほど頻繁に現れた。</p>
   
-  <p>その翌1960年、ロシア出身の言語学者<strong>ローマン・ヤコブソン</strong>は『なぜ「ママ」と「パパ」なのか』という美しい短論文で古典的説明を与えた。論旨はこうだ：</p>
+  <p>その翌1960年、ロシア出身の言語学者<strong>ローマン・ヤコブソン</strong>は『なぜ「ママ」と「パパ」なのか』という短い論文で、古典的な説明を示した。論旨はこうだ：</p>
   
   <ul>
     <li>生後6か月ごろに喃語が始まると、乳児が最初に出す子音の中に<strong>両唇鼻音 [m]</strong> と<strong>両唇閉鎖音 [p, b]</strong>がある。唇を閉じて開くだけでよく、舌の制御を必要としない。わずかに開いた口から自然に出る母音は<strong>[a]</strong>だ。</li>
     <li>したがって乳児の最初の原音節は <em>ma, pa, ba</em> となり、反復されて <em>mama, papa, baba</em> になる。</li>
     <li>では、なぜ <em>m</em> が母と結びつくのか。乳房や哺乳瓶に唇を押し当て、口がいっぱいの乳児に出せる音はひとつしかない。鼻にかかった柔らかなハミング、<em>mmm</em> である。このハミングがやがて「食べ物がほしい」という合図になり、さらに「食べ物をくれる人にいてほしい」という合図になる。大人は喃語の <em>mama</em> を母親への呼びかけと受け取り、閉鎖音の音節 <em>papa</em>、<em>tata</em>、<em>baba</em> は父親に回される。</li>
-    <li>大人が反応することで赤ん坊の発音は<strong>強化</strong>され、その語形が言語の慣習語として<strong>定着</strong>する──言語構造上はそうなる必然はなかったのに。</li>
+    <li>大人が反応することで赤ん坊の発音は<strong>強化</strong>され、その語形が言語の慣習語として<strong>定着</strong>する。言語の構造がその形を求めたわけではない。</li>
   </ul>
   
   <div class="trivia-actions">
@@ -2789,7 +2833,7 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="father" data-code="en">👨 世界の「父」を見る</button>
   </div>
   
-  <p>例外もうまく説明できる。<strong>ジョージア語</strong>では<em>mama</em>が「父」、<em>deda</em>が「母」だが、これは理論への反証にはならない。ヤコブソンの主張は「<em>mama</em>は乳児にとって最も発音しやすい語である」というだけで、必ず「母」を指すとは言っていない。ジョージア語ではたまたま「父」に最易形が割り当てられただけだ。南西インドのドラヴィダ系言語<strong>トゥル語</strong>も同じで、<em>appe</em> が「母」、<em>amme</em> が「父」だ。また<strong>上代日本語</strong>では、「母」は<em>papa</em>（p音を表すハ行の万葉仮名で書かれ、規則的な p→h の変化を経て現代の「はは」になった）、「父」は<em>titi</em>、つまり今の「ちち」だった。</p>
+  <p>この説明は例外にも当てはまる。<strong>ジョージア語</strong>では<em>mama</em>が「父」、<em>deda</em>が「母」だが、これは理論への反証にはならない。ヤコブソンの主張は、<em>mama</em>が乳児にとって最も発音しやすい語だということで、それが必ず「母」を指すということではない。ジョージア語では、いちばん発音しやすい形がたまたま「父」に割り当てられた。南西インドのドラヴィダ系言語<strong>トゥル語</strong>も同じで、<em>appe</em> が「母」、<em>amme</em> が「父」だ。また<strong>上代日本語</strong>では、「母」は<em>papa</em>（p音を表すハ行の万葉仮名で書かれ、規則的な p→h の変化を経て現代の「はは」になった）、「父」は<em>titi</em>、つまり今の「ちち」だった。</p>
   
   <p>英語の赤ん坊が<em>mama</em>、中国語の赤ん坊が<em>māma</em>、スワヒリ語の赤ん坊が<em>mama</em>と言うとき、共通祖語は必要ない。どこの赤ん坊にも出しやすい音は同じで、それを聞き取る世話役の大人もいる。こうして同じ語が、あらゆる大陸で何度も独立に生まれる。だからこそ、失われた語族を探す言語学者は <em>mama</em> と <em>papa</em> を証拠から外す。赤ん坊が世代ごとに新しく作り出す類似は、共通の祖先について何ひとつ証明しないからだ。</p>
         `,
@@ -2810,49 +2854,53 @@ const TRIVIA_ARTICLES = [
       tags: ['pie', 'proto-indo-european', 'reconstruction', 'comparative-method'],
       title: {
         en: 'Proto-Indo-European: reconstruction through regular sound correspondences',
-        ja: '誰も書き残さなかった言語、印欧祖語',
+        ja: '印欧祖語：誰も書き残さなかった言語',
       },
       summary: {
         en: 'Proto-Indo-European left no direct texts. Linguists reconstruct its vocabulary and grammar by comparing regular correspondences among its descendant languages.',
-        ja: '印欧祖語は文書を直接には残さなかった。言語学者は子孫の言語どうしの規則的な対応を比べて、その語彙と文法を再建している。',
+        ja: '印欧祖語は文書を直接には残さなかった。言語学者は子孫の言語どうしの規則的な対応を比べて、その語彙と文法を再構している。',
       },
       body: {
         en: `
-  <p>More than two in five people alive today speak, as their first language, a language descended from a single prehistoric ancestor: <strong>Proto-Indo-European</strong> (PIE). English, Spanish, Hindi, Russian, Persian, Bengali, German, French, Greek, Italian, Polish, Punjabi, Marathi — all of them, plus dozens of extinct languages like Latin, Sanskrit, Hittite, Tocharian, and Gothic — descend from a language spoken roughly <strong>6,000 years ago</strong>. Most specialists place it on the Pontic-Caspian steppe north of the Black and Caspian Seas: the steppe hypothesis, which <strong>Marija Gimbutas</strong> formulated in the 1950s as the Kurgan hypothesis and David Anthony later developed. The main rival, Colin Renfrew's theory, puts it in Anatolia with the first farmers. Ancient DNA has strengthened the steppe case: a 2025 study in <em>Nature</em> (Lazaridis, Anthony and colleagues) found that people from the Caucasus and lower Volga supplied about four-fifths of the ancestry of the Yamnaya herders, the likeliest PIE speakers, and at least a tenth of the ancestry of the Hittite-speaking Bronze Age Anatolians.</p>
+  <p>More than two in five people alive today speak, as their first language, a language descended from a single prehistoric ancestor: <strong>Proto-Indo-European</strong> (PIE). English, Spanish, Hindi, Russian, Persian, Bengali, German, French, Greek, Italian, Polish, Punjabi and Marathi all descend from a language spoken roughly <strong>6,000 years ago</strong>. So do dozens of extinct languages such as Latin, Sanskrit, Hittite, Tocharian and Gothic.</p>
+
+  <p>Most specialists place the homeland on the Pontic-Caspian steppe north of the Black and Caspian Seas. This is the steppe hypothesis: <strong>Marija Gimbutas</strong> formulated it in the 1950s as the Kurgan hypothesis, and David Anthony later developed it. The main rival, Colin Renfrew's theory, puts it in Anatolia with the first farmers. Ancient DNA has strengthened the steppe case. A 2025 study in <em>Nature</em> (Lazaridis, Anthony and colleagues) found that people from the Caucasus and lower Volga supplied about four-fifths of the ancestry of the Yamnaya herders, the likeliest PIE speakers. The same people supplied at least a tenth of the ancestry of the Hittite-speaking Bronze Age Anatolians.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="p_ine" data-zoom="3">🌍 Show the Indo-European family</button>
   </div>
   
-  <p>No one ever wrote PIE down. Yet linguists confidently quote PIE words: <em>*ph₂tḗr</em> "father", <em>*méh₂tēr</em> "mother", <em>*wódr̥</em> "water", <em>*ǵneh₃- </em> "to know", <em>*kʷékʷlos</em> "wheel". How can they?</p>
+  <p>No one ever wrote PIE down. Linguists still cite PIE words, with an asterisk marking each as reconstructed rather than attested: <em>*ph₂tḗr</em> "father", <em>*méh₂tēr</em> "mother", <em>*wódr̥</em> "water", <em>*ǵneh₃-</em> "to know", <em>*kʷékʷlos</em> "wheel". They are worked out by comparing the daughter languages, a method that goes back two centuries.</p>
   
-  <p>Others had noticed resemblances before, but the famous statement came in 1786, when the British judge <strong>Sir William Jones</strong> announced before the Asiatic Society of Bengal that Sanskrit, Greek, and Latin showed a relationship "so strong indeed, that no philologer could examine them all three, without believing them to have sprung from some common source, which, perhaps, no longer exists." Over the next century, <strong>Franz Bopp</strong>, <strong>Rasmus Rask</strong>, <strong>Jacob Grimm</strong>, and <strong>August Schleicher</strong> developed the <strong>comparative method</strong>: align cognate words across daughter languages, identify regular sound correspondences, and project them back to a reconstructed parent.</p>
+  <p>Others had noticed resemblances before. The famous statement came in 1786, when the British judge <strong>Sir William Jones</strong> told the Asiatic Society of Bengal that Sanskrit, Greek, and Latin showed a relationship "so strong indeed, that no philologer could examine them all three, without believing them to have sprung from some common source, which, perhaps, no longer exists." Over the next century, <strong>Franz Bopp</strong>, <strong>Rasmus Rask</strong>, <strong>Jacob Grimm</strong>, and <strong>August Schleicher</strong> developed the <strong>comparative method</strong>: align cognate words across daughter languages, identify regular sound correspondences, and project them back to a reconstructed parent.</p>
   
-  <p>The most famous example is <strong>Grimm's Law</strong>, noticed by Rask in 1818 and set out by Grimm in 1822, which describes the systematic shift of stop consonants in the ancestor of Germanic. PIE <em>*p</em> became Germanic <em>*f</em>: hence Latin <em>pater</em> ↔ English <em>father</em>, Latin <em>piscis</em> ↔ English <em>fish</em>, Latin <em>pēs</em> ↔ English <em>foot</em>. PIE <em>*t</em> became <em>*þ</em> (the <em>th</em> sound): Latin <em>trēs</em> ↔ English <em>three</em>. Grimm's law had exceptions, but later rules explained most of them. In 1875 the Dane Karl Verner showed why Gothic has <em>fadar</em> "father" with a <em>d</em> but <em>brōþar</em> "brother" with a <em>þ</em>: the shift depended on where the stress fell in PIE (*ph₂tḗr was stressed after the <em>t</em>, *bʰréh₂tēr before it). Success like this convinced the "Neogrammarians" of the 1870s that sound laws admit no exceptions, the principle the comparative method still rests on.</p>
+  <p>The best-known example is <strong>Grimm's Law</strong>, noticed by Rask in 1818 and set out by Grimm in 1822, which describes the systematic shift of stop consonants in the ancestor of Germanic. PIE <em>*p</em> became Germanic <em>*f</em>: hence Latin <em>pater</em> ↔ English <em>father</em>, Latin <em>piscis</em> ↔ English <em>fish</em>, Latin <em>pēs</em> ↔ English <em>foot</em>. PIE <em>*t</em> became <em>*þ</em> (the <em>th</em> sound): Latin <em>trēs</em> ↔ English <em>three</em>. Grimm's law had exceptions, but later rules explained most of them. In 1875 the Dane Karl Verner showed why Gothic has <em>fadar</em> "father" with a <em>d</em> but <em>brōþar</em> "brother" with a <em>þ</em>: the shift depended on where the stress fell in PIE (*ph₂tḗr was stressed after the <em>t</em>, *bʰréh₂tēr before it). Success like this convinced the "Neogrammarians" of the 1870s that sound laws admit no exceptions, the principle the comparative method still rests on.</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="setword" data-word="father" data-code="en">👨 See "father" across Indo-European</button>
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="en">💧 See English "Water"</button>
   </div>
   
-  <p>Then comes the moment that, for many linguists, settled the question of whether reconstruction is real science. In 1879, the young Swiss linguist <strong>Ferdinand de Saussure</strong> — twenty-one years old, and decades away from the lectures that made him famous as the founder of modern structural linguistics — published <em>Mémoire sur le système primitif des voyelles dans les langues indo-européennes</em>. To make PIE vowel alternations work out cleanly, he proposed that PIE had contained mysterious additional <em>coefficients sonantiques</em> that had since disappeared in every known daughter language — sounds we now call <strong>laryngeals</strong> (<em>*h₁, *h₂, *h₃</em>).</p>
+  <p>In 1879 the Swiss linguist <strong>Ferdinand de Saussure</strong>, then twenty-one, published <em>Mémoire sur le système primitif des voyelles dans les langues indo-européennes</em>. The lectures that made him famous as the founder of modern structural linguistics were still decades away. To make PIE vowel alternations work out cleanly, he proposed extra elements, <em>coefficients sonantiques</em>, that had disappeared in every known daughter language. We now call these sounds <strong>laryngeals</strong> (<em>*h₁, *h₂, *h₃</em>).</p>
   
   <blockquote><em>*péh₂wr̥</em> "fire" → Greek <em>pûr</em>, English <em>fire</em> … and Hittite <em>paḫḫur</em>, where the lost consonant <em>*h₂</em> still shows up as <em>ḫḫ</em></blockquote>
   
-  <p>Saussure's proposal initially rested on internal reconstruction rather than direct attestation. After Bedřich Hrozný deciphered <strong>Hittite</strong> in 1915, the Polish linguist <strong>Jerzy Kuryłowicz</strong> argued in 1927 that the Hittite consonant written <em>ḫ</em> occurred in positions corresponding to some of the coefficients Saussure had proposed. A sound reconstructed purely on paper, half a century earlier, had turned up in a newly deciphered language. For many linguists this is the clearest proof that the comparative method works.</p>
+  <p>Saussure's proposal initially rested on internal reconstruction rather than direct attestation. After Bedřich Hrozný deciphered <strong>Hittite</strong> in 1915, the Polish linguist <strong>Jerzy Kuryłowicz</strong> argued in 1927 that the Hittite consonant written <em>ḫ</em> occurred in positions corresponding to some of the coefficients Saussure had proposed. A sound reconstructed purely on paper, half a century earlier, had turned up in a newly deciphered language. It is the standard example of a reconstruction later confirmed by new evidence.</p>
   
-  <p>Today PIE reconstruction includes hundreds of well-established roots, a grammar conventionally reconstructed with eight cases and three genders, ablaut alternations, and inherited poetic formulas — phrases like <em>*ḱléwos n̥dʰgʷʰitóm</em> "imperishable fame", reflected in both Homeric Greek (<em>kléos áphthiton</em>) and Vedic Sanskrit (<em>śrávas ákṣitam</em>). The reconstruction remains a model rather than a recorded text, and individual forms continue to be revised as the evidence is reassessed.</p>
+  <p>Today PIE reconstruction includes hundreds of well-established roots, a grammar conventionally reconstructed with eight cases and three genders, ablaut (vowel alternation within a root), and inherited poetic formulas. One formula is <em>*ḱléwos n̥dʰgʷʰitóm</em> "imperishable fame", reflected in both Homeric Greek (<em>kléos áphthiton</em>) and Vedic Sanskrit (<em>śrávas ákṣitam</em>). The reconstruction remains a model rather than a recorded text, and individual forms continue to be revised as the evidence is reassessed.</p>
         `,
         ja: `
-  <p>今を生きる人類の5人に2人以上は、同じひとつの先史言語から分かれた言語を第一言語として話している。その先史言語が<strong>印欧祖語（Proto-Indo-European、PIE）</strong>である。英語、スペイン語、ヒンディー語、ロシア語、ペルシャ語、ベンガル語、ドイツ語、フランス語、ギリシャ語、イタリア語、ポーランド語、パンジャーブ語、マラーティー語、そしてラテン語、サンスクリット、ヒッタイト、トカラ語、ゴート語も、すべて約<strong>6,000年前</strong>に話されていた一つの言語の末裔である。専門家の多くは、その故地を黒海・カスピ海の北に広がるポントス・カスピ海ステップに置く。<strong>マリヤ・ギンブタス</strong>が1950年代にクルガン仮説として定式化し、のちにデイヴィッド・アンソニーが発展させた「ステップ仮説」だ。主な対抗説はコリン・レンフルーの説で、故地をアナトリアの最初の農耕民のもとに置く。古代DNAはステップ説を後押ししている。2025年に『ネイチャー』に載った研究（ラザリディス、アンソニーら）によれば、ヤムナヤ文化の牧畜民の祖先の約5分の4は、コーカサスとヴォルガ川下流の人々だった。ヤムナヤは、印欧祖語の話者として最も有力な集団である。ヒッタイト語を話した青銅器時代のアナトリアの人々についても、祖先の少なくとも10分の1を同じ人々が占めていた。</p>
+  <p>今を生きる人類の5人に2人以上は、同じひとつの先史言語から分かれた言語を第一言語として話している。その先史言語が<strong>印欧祖語（Proto-Indo-European、PIE）</strong>である。英語、スペイン語、ヒンディー語、ロシア語、ペルシャ語、ベンガル語、ドイツ語、フランス語、ギリシャ語、イタリア語、ポーランド語、パンジャーブ語、マラーティー語、そしてラテン語、サンスクリット、ヒッタイト、トカラ語、ゴート語も、すべて約<strong>6,000年前</strong>に話されていた一つの言語の末裔である。</p>
+
+  <p>専門家の多くは、その故地を黒海・カスピ海の北に広がるポントス・カスピ海ステップに置く。<strong>マリヤ・ギンブタス</strong>が1950年代にクルガン仮説として定式化し、のちにデイヴィッド・アンソニーが発展させた「ステップ仮説」だ。主な対抗説はコリン・レンフルーの説で、故地をアナトリアの最初の農耕民のもとに置く。古代DNAはステップ説を後押ししている。2025年に『ネイチャー』に載った研究（ラザリディス、アンソニーら）によれば、ヤムナヤ文化の牧畜民の祖先の約5分の4は、コーカサスとヴォルガ川下流の人々だった。ヤムナヤは、印欧祖語の話者として最も有力な集団である。ヒッタイト語を話した青銅器時代のアナトリアの人々についても、祖先の少なくとも10分の1を同じ人々が占めていた。</p>
   
   <div class="trivia-actions">
     <button type="button" class="trivia-action" data-action="focus" data-code="p_ine" data-zoom="3">🌍 印欧語族を地図で見る</button>
   </div>
   
-  <p>誰もPIEを書き残さなかった。それでも言語学者はPIEの単語を堂々と引用する。<em>*ph₂tḗr</em>「父」、<em>*méh₂tēr</em>「母」、<em>*wódr̥</em>「水」、<em>*ǵneh₃-</em>「知る」、<em>*kʷékʷlos</em>「車輪」。なぜそんなことが可能なのか。</p>
+  <p>誰もPIEを書き残さなかった。それでも言語学者はPIEの単語を引用する。再構形であることを示すため、語頭に星印を付ける。<em>*ph₂tḗr</em>「父」、<em>*méh₂tēr</em>「母」、<em>*wódr̥</em>「水」、<em>*ǵneh₃-</em>「知る」、<em>*kʷékʷlos</em>「車輪」などである。</p>
   
-  <p>類似に気づいた人はそれ以前にもいたが、有名なのは1786年の宣言だ。英国の判事<strong>サー・ウィリアム・ジョーンズ</strong>がベンガル・アジア協会で、サンスクリット・ギリシャ語・ラテン語の類似は「実に強く、いかなる文献学者もこの三言語を比較すれば、もはや現存しないかもしれない共通の源泉から生じたと信ぜざるをえない」と宣言した。続く一世紀で、<strong>フランツ・ボップ</strong>、<strong>ラスムス・ラスク</strong>、<strong>ヤーコプ・グリム</strong>、<strong>アウグスト・シュライヒャー</strong>が<strong>比較方法</strong>を発展させた。子孫言語の同根語を並べ、規則的な音対応を見出し、祖語形に投影する技法である。</p>
+  <p>類似に気づいた人はそれ以前にもいたが、よく知られているのは1786年の講演である。英国の判事<strong>サー・ウィリアム・ジョーンズ</strong>はベンガル・アジア協会で、サンスクリット・ギリシャ語・ラテン語の類似は「実に強く、いかなる文献学者もこの三言語を比較すれば、もはや現存しないかもしれない共通の源泉から生じたと信ぜざるをえない」と述べた。続く一世紀で、<strong>フランツ・ボップ</strong>、<strong>ラスムス・ラスク</strong>、<strong>ヤーコプ・グリム</strong>、<strong>アウグスト・シュライヒャー</strong>が<strong>比較方法</strong>を発展させた。子孫言語の同根語を並べ、規則的な音対応を見出し、祖語形に投影する技法である。</p>
   
   <p>もっとも有名な例が、1818年にラスクが気づき、1822年にグリムが定式化した<strong>グリムの法則</strong>だ。PIEの<em>*p</em>はゲルマン語で<em>*f</em>になった。ラテン語<em>pater</em>↔英語<em>father</em>、ラテン語<em>piscis</em>↔英語<em>fish</em>、ラテン語<em>pēs</em>↔英語<em>foot</em>。PIEの<em>*t</em>は<em>*þ</em>（th音）になった。ラテン語<em>trēs</em>↔英語<em>three</em>。グリムの法則には例外もあったが、その多くはのちの規則で説明された。1875年、デンマークのカール・ヴェルナーは、ゴート語でなぜ「父」が <em>d</em> の <em>fadar</em> で、「兄弟」が <em>þ</em> の <em>brōþar</em> なのかを明らかにした。子音の変化は、印欧祖語で強勢がどこにあったかで決まっていたのだ（*ph₂tḗr は <em>t</em> の後に、*bʰréh₂tēr はその前に強勢があった）。こうした成功が1870年代の「青年文法学派」に、音韻法則に例外はないと確信させた。比較方法は今もこの原則の上に立っている。</p>
   
@@ -2861,13 +2909,13 @@ const TRIVIA_ARTICLES = [
     <button type="button" class="trivia-action" data-action="setword" data-word="water" data-code="en">💧 英語の「水」</button>
   </div>
   
-<p>1879年、スイスの言語学者<strong>フェルディナン・ド・ソシュール</strong>が『印欧諸語における母音原始体系に関する覚書』を発表した。当時21歳で、現代構造言語学の創始者として名を馳せることになる講義は、まだ数十年先のことである。彼はPIEの母音交替を説明するため、当時知られていた子孫言語には直接残っていない追加要素 <em>coefficients sonantiques</em> を仮定した。これが現在<strong>喉音（laryngeals、<em>*h₁, *h₂, *h₃</em>）</strong>と呼ばれる音である。</p>
+<p>1879年、スイスの言語学者<strong>フェルディナン・ド・ソシュール</strong>が『印欧諸語における母音原始体系に関する覚書』を発表した。ソシュールは当時21歳で、現代構造言語学の創始者として知られるきっかけになる講義は、まだ数十年先のことだった。彼はPIEの母音交替を説明するため、当時知られていた子孫言語には直接残っていない追加要素 <em>coefficients sonantiques</em> を仮定した。これが現在<strong>喉音（laryngeals、<em>*h₁, *h₂, *h₃</em>）</strong>と呼ばれる音である。</p>
   
   <blockquote><em>*péh₂wr̥</em>「火」→ ギリシャ語 <em>pûr</em>、英語 <em>fire</em>……そしてヒッタイト語 <em>paḫḫur</em>。失われた子音 <em>*h₂</em> が、ここでは <em>ḫḫ</em> としてまだ姿を見せている</blockquote>
   
-  <p>ソシュールの提案は、当初、直接の証拠ではなく内的再構に基づくものだった。1915年にベドジヒ・フロズニーが<strong>ヒッタイト語</strong>を解読すると、1927年、ポーランドの言語学者<strong>イェジー・クリウォヴィチ</strong>は、ヒッタイト語で<em>ḫ</em>と書かれる子音が、ソシュールの仮定した要素の一部に対応する位置に現れると論じた。半世紀前に紙の上だけで再構された音が、新たに解読された言語の中に姿を現したのだ。多くの言語学者にとって、これこそ比較方法が機能することのもっとも明快な証明である。</p>
+  <p>ソシュールの提案は、当初、直接の証拠ではなく内的再構に基づくものだった。1915年にベドジヒ・フロズニーが<strong>ヒッタイト語</strong>を解読すると、1927年、ポーランドの言語学者<strong>イェジー・クリウォヴィチ</strong>は、ヒッタイト語で<em>ḫ</em>と書かれる子音が、ソシュールの仮定した要素の一部に対応する位置に現れると論じた。半世紀前に紙の上だけで再構された音が、新たに解読された言語の中に姿を現したのだ。比較方法による再構があとから新しい証拠で裏づけられた例として、もっともよく引かれるものである。</p>
   
-<p>現在のPIE再構には、確かな語根数百、通例8格・3性で再構される文法、母音交替、継承された詩的定型が含まれる。たとえばホメロスのギリシャ語 <em>kléos áphthiton</em> とヴェーダ・サンスクリットの <em>śrávas ákṣitam</em> は、共通する「不滅の名声」という表現に遡ると分析される。再建形は録音や文献そのものではなく、比較資料に基づくモデルであり、個々の形は研究の進展に応じて改訂される。</p>
+<p>現在のPIE再構には、確立した語根が数百あり、ふつう8格・3性で再構される文法、語根内の母音交替、継承された詩的定型も含まれる。たとえばホメロスのギリシャ語 <em>kléos áphthiton</em> とヴェーダ・サンスクリットの <em>śrávas ákṣitam</em> は、共通する「不滅の名声」という表現に遡ると分析される。再構形は文献に記録された形ではなく、比較資料に基づくモデルである。個々の形は研究の進展に応じて改訂される。</p>
         `,
       },
       sources: [

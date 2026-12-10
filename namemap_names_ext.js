@@ -526,7 +526,7 @@ NAMES.solomon = {
     ur:  { form:'سلیمان', rom:'Sulaimān', ipa:'sʊlɛːˈmaːn', freq:'common' },
     id:  { form:'Sulaiman', rom:'Sulaiman', ipa:'sulaiˈman', freq:'common', note:{en:'also Suleman',ja:'スレマンとも'} },
     ha:  { form:'Sulaiman', rom:'Sulaiman', ipa:'sulaiman', freq:'common', note:{en:'call-form Sule',ja:'愛称スレ'} },
-    sw:  { form:'Suleiman', rom:'Suleiman', ipa:'suleimani', freq:'common' },
+    sw:  { form:'Suleiman', rom:'Suleiman', ipa:'suleiman', freq:'common' },
     fil: { form:'Solomon', rom:'Solomon', ipa:'ˈsɒləmən', freq:'moderate' },
   },
   tree:{
@@ -1268,7 +1268,7 @@ NAMES.nicholas = {
     nicolas_fr: { label:'Nicolas', lang:{en:'French',ja:'フランス語'}, parent:'nicolaus_la' },
     nicolas_es: { label:'Nicolás', lang:{en:'Spanish',ja:'スペイン語'}, parent:'nicolaus_la' },
     niccolo:    { label:'Niccolò', lang:{en:'Italian',ja:'イタリア語'}, parent:'nicolaus_la' },
-    nikolaus_de:{ label:'Nikolaus / Klaus', lang:{en:'German / Dutch',ja:'独・蘭語'}, parent:'nicolaus_la' },
+    nikolaus_de:{ label:'Nikolaus / Nicolaas', lang:{en:'German / Dutch',ja:'独・蘭語'}, parent:'nicolaus_la' },
     miklos:     { label:'Miklós', lang:{en:'Hungarian',ja:'ハンガリー語'}, parent:'nicolaus_la' },
     mikulas:    { label:'Mikuláš / Mikołaj', lang:{en:'West Slavic',ja:'西スラヴ語'}, parent:'nicolaus_la' },
     nikolai:    { label:'Nikolai / Mykola', script:'Николай', lang:{en:'East Slavic',ja:'東スラヴ語'}, parent:'nikolaos' },

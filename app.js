@@ -809,7 +809,7 @@ function applyUILang() {
     { const w = document.querySelector('.map-wrapper');
       if (w && !w._moreBound) {
           w._moreBound = true;
-          const upd = () => { const rtl = getComputedStyle(w).direction === 'rtl'; const x = Math.abs(w.scrollLeft); w.classList.toggle('more-right', !rtl && w.scrollWidth - w.clientWidth - x > 4); };
+          const upd = () => { const rtl = getComputedStyle(w).direction === 'rtl'; const x = Math.abs(w.scrollLeft); const more = w.scrollWidth - w.clientWidth - x > 4; w.classList.toggle('more-right', !rtl && more); w.classList.toggle('more-left', rtl && more); };
           w.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd);
           if (typeof ResizeObserver !== 'undefined') new ResizeObserver(upd).observe(w.firstElementChild || w);
           upd();
@@ -2575,7 +2575,7 @@ function createSegmentWrapper(seg, langCode) {
     moveLeft.type = 'button';
     moveLeft.className = 'seg-move-btn';
     // In a right-to-left row the earlier segment sits on the right: swap the arrows.
-    const _rtlRow = !!(seg.closest && seg.closest('.rtl-native')) || !!(rtlNative && langCode && RTL_LANGS.has(langCode));
+    const _rtlRow = document.documentElement.dir === 'rtl' || !!(seg.closest && seg.closest('.rtl-native')) || !!(rtlNative && langCode && RTL_LANGS.has(langCode));
     moveLeft.textContent = _rtlRow ? '▶' : '◀';
     moveLeft.setAttribute('aria-label', edT('moveEarlier'));
     moveLeft.addEventListener('click', (e) => {

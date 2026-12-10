@@ -152301,7 +152301,7 @@ const SENTENCES = [
           "mluvte"
         ],
         [
-          "B",
+          "B|D",
           "pomaleji"
         ]
       ],
@@ -152361,7 +152361,7 @@ const SENTENCES = [
           "kalbėkite"
         ],
         [
-          "B",
+          "B|D",
           "lėčiau"
         ]
       ],
@@ -152376,7 +152376,11 @@ const SENTENCES = [
         ],
         [
           "B",
-          "më ngadalë"
+          "më"
+        ],
+        [
+          "D",
+          "ngadalë"
         ]
       ],
       "mt": [
@@ -264557,7 +264561,7 @@ const SENTENCES = [
           "noriu"
         ],
         [
-          "D",
+          "C|D",
           "nufotografuoti"
         ],
         [
@@ -315406,7 +315410,7 @@ const SENTENCES = [
           "v"
         ],
         [
-          "E",
+          "E|F",
           "21 hodin"
         ]
       ],
@@ -409833,7 +409837,7 @@ const SENTENCES = [
         ],
         [
           "C",
-          "mangimmo"
+          "mangiammo"
         ],
         [
           "B",

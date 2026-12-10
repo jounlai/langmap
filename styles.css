@@ -461,8 +461,9 @@ body {
     line-height: 1;
 }
 .nav-icon:hover { color: #333; }
-/* Prev/next sit mirrored in Arabic/Hebrew; mirror the chevrons too (r24). */
-html:is([lang=ar], [lang=he]) .nav-icon:not(.nav-random) > span { display: inline-block; transform: scaleX(-1); }
+/* No flip for the prev/next chevrons in Arabic/Hebrew: ‹ › are Bidi_Mirrored, so
+   the RTL row already draws them pointing outward. The r24 scaleX(-1) flipped them
+   back, and both pointed in at the sentence box. */
 .nav-random { display: inline-flex; align-items: center; gap: 3px; font-size: 13px; }
 .random-icon { font-size: 16px; }
 .random-text { font-size: 12px; color: #666; }
@@ -1482,6 +1483,17 @@ select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 }
 .seg-move-btn:hover { background: #f0f2f5; color: #333; }
 .seg-id-badge:focus-visible, .seg-move-btn:focus-visible { position: relative; z-index: 1; }
+/* Touch: Word Order controls under the 32px tap size: prev/next 18x26, the
+   language button 22-25 tall, Default order / save / share buttons 26, the CSV
+   picker 27, row Copy/Edit 28, edit-dialog move arrows 17x13 (same idea as the
+   Han Map filter rule). */
+@media (pointer: coarse) {
+    .sentence-nav .nav-icon:not(.nav-random) { min-width: 32px; min-height: 32px; }
+    .nav-random, .btn-lang-select, .map-toolbar .btn, .footer .btn, .footer select { min-height: 32px; }
+    .copy-btn, .edit-btn { width: 32px; height: 32px; }
+    .seg-move-btns { flex-direction: row; gap: 4px; }
+    .seg-move-btn { min-width: 32px; min-height: 32px; font-size: 12px; }
+}
 
 /* ============================================================
    Chrome-toggle button (clean-view mode) — 2026-05-26
@@ -1916,6 +1928,11 @@ button.seg-delete-btn { background: none; color: #767676; }
     .map-wrapper.more-right {
         -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
         mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    }
+    /* Arabic/Hebrew UI: the chart starts at the right and overflows to the left. */
+    .map-wrapper.more-left {
+        -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent);
+        mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent);
     }
 }
 

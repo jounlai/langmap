@@ -579,7 +579,7 @@ window.TM_I18N["it"] = {
    "type": "Solare (siderale), durata dei mesi fissata ogni anno",
    "epoch": "Vikram Samvat, 57 a.C.",
    "used": "Calendario ufficiale del Nepal: documenti governativi, certificati di cittadinanza, anno fiscale e scolastico",
-   "note": "I mesi durano da 29 a 32 giorni e sono fissati in anticipo dal comitato nepalese del calendario (Nepal Panchanga Nirnayak Samiti), quindi le date provengono dalle sue tabelle pubblicate — disponibili qui fino alla fine del 2083 VS (aprile 2027).",
+   "note": "I mesi durano da 29 a 32 giorni e sono fissati in anticipo dal comitato nepalese del calendario (Nepal Panchanga Nirnayak Samiti), quindi le date provengono dalle sue tabelle pubblicate — disponibili qui fino alla fine del 2085 VS (aprile 2029).",
    "year": "{n} VS"
   },
   "vietnamese": {

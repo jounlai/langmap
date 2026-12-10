@@ -8,20 +8,20 @@
     "hash": "ba97a4272d7c2da8"
   },
   "hanmap_data.js": {
-    "version": 237,
-    "hash": "3b0d6a42497d2b57"
+    "version": 238,
+    "hash": "c878d30894af4b6e"
   },
   "hanmap_trivia_rt/base.js": {
-    "version": 78,
-    "hash": "f2e421a02d82c176"
+    "version": 79,
+    "hash": "464c5c404aaa750b"
   },
   "hub.js": {
     "version": 7,
     "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 25,
-    "hash": "90eeb4942a31c837"
+    "version": 26,
+    "hash": "dbbee7546ecec167"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -96,16 +96,16 @@
     "hash": "48f5885109ba902e"
   },
   "namemap_trivia_rt/base.js": {
-    "version": 53,
-    "hash": "1c5690574698ae70"
+    "version": 54,
+    "hash": "2691d6345ddb7aa1"
   },
   "nav-short.js": {
     "version": 61,
     "hash": "2dac7759e886f96d"
   },
   "polyglot/data.js": {
-    "version": 23,
-    "hash": "38f1a414ce525a8f"
+    "version": 24,
+    "hash": "46924dd25e9c5ef8"
   },
   "polyglot/game.css": {
     "version": 28,
@@ -152,12 +152,12 @@
     "hash": "7238fb20bfa5d10c"
   },
   "timemap_calendars.js": {
-    "version": 25,
-    "hash": "78bede9062767ea6"
+    "version": 26,
+    "hash": "4b90693c0970e099"
   },
   "timemap_trivia_rt/base.js": {
-    "version": 46,
-    "hash": "7515fbcb05339a28"
+    "version": 47,
+    "hash": "ee27554a44e0594e"
   },
   "tree_names_i18n.js": {
     "version": 2,
@@ -244,7 +244,7 @@
     "hash": "4f7f4f793bfbb80d"
   },
   "wordmap_meta_lite.js": {
-    "version": 480,
-    "hash": "dca13f8384000ca8"
+    "version": 481,
+    "hash": "acc96682065d6780"
   }
 }

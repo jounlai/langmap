@@ -579,7 +579,7 @@ window.TM_I18N["fr"] = {
    "type": "Solaire (sidéral), durée des mois fixée chaque année",
    "epoch": "Vikram Samvat, 57 av. J.-C.",
    "used": "Calendrier officiel du Népal : documents administratifs, certificats de citoyenneté, années fiscale et scolaire",
-   "note": "Les mois durent de 29 à 32 jours et sont fixés à l’avance par le comité du calendrier népalais (Nepal Panchanga Nirnayak Samiti) ; les dates proviennent donc de ses tables publiées — disponibles ici jusqu’à la fin de 2083 VS (avril 2027).",
+   "note": "Les mois durent de 29 à 32 jours et sont fixés à l’avance par le comité du calendrier népalais (Nepal Panchanga Nirnayak Samiti) ; les dates proviennent donc de ses tables publiées — disponibles ici jusqu’à la fin de 2085 VS (avril 2029).",
    "year": "{n} VS"
   },
   "vietnamese": {

@@ -579,7 +579,7 @@ window.TM_I18N["pt"] = {
    "type": "Solar (sideral), com a duração dos meses fixada a cada ano",
    "epoch": "Vikram Samvat, 57 a.C.",
    "used": "Calendário oficial do Nepal: documentos do governo, certidões de cidadania e os anos fiscal e escolar",
-   "note": "Os meses têm de 29 a 32 dias e são fixados com antecedência pelo comitê do calendário do Nepal (Nepal Panchanga Nirnayak Samiti), então as datas vêm de suas tabelas publicadas — disponíveis aqui até o fim de 2083 VS (abril de 2027).",
+   "note": "Os meses têm de 29 a 32 dias e são fixados com antecedência pelo comitê do calendário do Nepal (Nepal Panchanga Nirnayak Samiti), então as datas vêm de suas tabelas publicadas — disponíveis aqui até o fim de 2085 VS (abril de 2029).",
    "year": "do ano {n} da era Vikram Samvat"
   },
   "vietnamese": {

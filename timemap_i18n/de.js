@@ -579,7 +579,7 @@ window.TM_I18N["de"] = {
    "type": "Solar (siderisch), Monatslängen jedes Jahr neu festgelegt",
    "epoch": "Vikram Samvat, 57 v. Chr.",
    "used": "Amtlicher Kalender Nepals: Behördendokumente, Staatsbürgerschaftsnachweise, Haushalts- und Schuljahr",
-   "note": "Die Monate haben 29 bis 32 Tage und werden vom nepalesischen Kalenderkomitee (Nepal Panchanga Nirnayak Samiti) im Voraus festgelegt; die Daten stammen daher aus seinen veröffentlichten Tabellen – hier verfügbar bis Ende 2083 VS (April 2027).",
+   "note": "Die Monate haben 29 bis 32 Tage und werden vom nepalesischen Kalenderkomitee (Nepal Panchanga Nirnayak Samiti) im Voraus festgelegt; die Daten stammen daher aus seinen veröffentlichten Tabellen – hier verfügbar bis Ende 2085 VS (April 2029).",
    "year": "{n} VS"
   },
   "vietnamese": {

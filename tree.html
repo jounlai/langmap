@@ -102,6 +102,127 @@
                 U+2964B, U+29D5C, U+2A635, U+2B5D2;
     }
 
+    /* Historic-script native names (36 rows: hit 𒉈𒅆𒇷, egy, got, otk, txg, ii,
+       mn_cn, kho, jv …) rendered as tofu on phones: this page had only the Nôm
+       face. Same self-hosted subsets and ?v= as wordmap.html (keep in step when
+       tools/build_historic_font_subsets.js is re-run); unicode-range means each
+       loads only when a row in that script is actually shown. */
+    @font-face {
+        font-family: 'Brahmic Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansJavanese-subset.woff2?v=88f3fd0d01') format('woff2');
+        unicode-range: U+A980-A9DF;      /* Javanese — kaw */
+    }
+    @font-face {
+        font-family: 'Brahmic Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansBrahmi-subset.woff2?v=ace30c0017') format('woff2');
+        unicode-range: U+11000-1107F;    /* Brahmi — kho, txb, xto */
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansMandaic-subset.woff2?v=d25ca45aa1') format('woff2');
+        unicode-range: U+0840-085F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansLimbu-subset.woff2?v=c6bdc24616') format('woff2');
+        unicode-range: U+1900-194F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansMongolian-subset.woff2?v=1ab86f5af3') format('woff2');
+        unicode-range: U+1800-18AF;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansCoptic-subset.woff2?v=cdd00eab43') format('woff2');
+        unicode-range: U+2C80-2CFF;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansYi-subset.woff2?v=98b5f5dabe') format('woff2');
+        unicode-range: U+A000-A4CF;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansVai-subset.woff2?v=0ba817a49e') format('woff2');
+        unicode-range: U+A500-A63F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansLinearB-subset.woff2?v=d49a30ae42') format('woff2');
+        unicode-range: U+10000-1013F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansGothic-subset.woff2?v=4bce974228') format('woff2');
+        unicode-range: U+10330-1034F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansUgaritic-subset.woff2?v=a94d5a4ee4') format('woff2');
+        unicode-range: U+10380-1039F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansOldPersian-subset.woff2?v=e05e7772e4') format('woff2');
+        unicode-range: U+103A0-103DF;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansImperialAramaic-subset.woff2?v=6b77b9161f') format('woff2');
+        unicode-range: U+10840-1085F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansPhoenician-subset.woff2?v=961de7eacc') format('woff2');
+        unicode-range: U+10900-1091F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansMeroitic-subset.woff2?v=82ce3165cb') format('woff2');
+        unicode-range: U+10980-109FF;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansOldSouthArabian-subset.woff2?v=564e1ed16f') format('woff2');
+        unicode-range: U+10A60-10A7F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansAvestan-subset.woff2?v=f6e1ffd9ed') format('woff2');
+        unicode-range: U+10B00-10B3F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansInscriptionalPahlavi-subset.woff2?v=9bec16f34f') format('woff2');
+        unicode-range: U+10B60-10B7F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansOldTurkic-subset.woff2?v=3971bb5743') format('woff2');
+        unicode-range: U+10C00-10C4F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansCuneiform-subset.woff2?v=901376803d') format('woff2');
+        unicode-range: U+12000-1247F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansEgyptianHieroglyphs-subset.woff2?v=f62fac775d') format('woff2');
+        unicode-range: U+13000-1342F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSansAnatolianHieroglyphs-subset.woff2?v=9d3b7ba089') format('woff2');
+        unicode-range: U+14400-1467F;
+    }
+    @font-face {
+        font-family: 'Historic Script Subset'; font-style: normal; font-weight: 400; font-display: swap;
+        src: url('fonts/NotoSerifTangut-subset.woff2?v=67fa84c0f0') format('woff2');
+        unicode-range: U+17000-18AFF;
+    }
+
     /* Lock the page to the viewport — only .tree-wrap scrolls. iOS
        Safari's overflow:hidden alone doesn't hold against rubber-band
        touch on the header; position:fixed + width/height 100% on
@@ -243,7 +364,7 @@
         /* Tibetan-script native names (e.g. བོད་སྐད, ཆོས་སྐད, རྫོང་ཁ)
          * need a Tibetan font in the cascade. Scoped here — see body
          * rule for why we can't keep Kailasa in the body chain. */
-        font-family: 'Noto Sans KR Old Jamo', 'Nom Serif Subset',
+        font-family: 'Noto Sans KR Old Jamo', 'Nom Serif Subset', 'Historic Script Subset', 'Brahmic Subset',
             -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
             'Liberation Sans', 'DejaVu Sans', 'Noto Sans',   /* Linux: Latin must not reach the Tibetan serif (r25) */
             'Noto Serif Tibetan', 'Kailasa', 'Microsoft Himalaya', 'Jomolhari', 'Tibetan Machine Uni',
@@ -276,6 +397,7 @@
 
     @media (max-width: 600px) {
         .tree-wrap { padding: 8px 10px 80px; }
+        .controls-bar button { min-height: 36px; }   /* Expand/Collapse all were 28px tall: under the 32px phone tap target */
         .tree ul { padding-inline-start: 18px; }
         .tree ul > li::before { inset-inline-start: -10px; width: 8px; }
         .tree ul > li::after { inset-inline-start: -10px; }
@@ -647,7 +769,7 @@ generates lang_names/<ui>.js from lang_names.js. -->
     // The tree only reads structured fields (family / parentCode / speakers) +
     // the base META_I18N table — all in wordmap_meta_lite.js (~1.1 MB), so it
     // no longer pulls the 19 MB wordmap_meta.js (descriptions/sources unused).
-    _loadJS('wordmap_meta_lite.js?v=480')
+    _loadJS('wordmap_meta_lite.js?v=481')
         .then(() => Promise.all([
             // Branches from Glottolog (tools/build_tree_paths.js), and their names in this UI.
             _loadJS('tree_paths.js?v=3'),

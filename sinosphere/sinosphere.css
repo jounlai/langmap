@@ -123,4 +123,6 @@ code { font-size: .9em; background: var(--example); padding: 0 4px; border-radiu
     .body { font-size: 17px; }
     .pn { grid-template-columns: 1fr; }
     .pn .older { grid-column: 1; text-align: left; }
+    .chip { min-height: 34px; }          /* topic filters were 25px tall on phones */
+    .tag { padding: 6px 12px; }          /* article tag links were 27px */
 }

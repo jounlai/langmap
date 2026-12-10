@@ -579,7 +579,7 @@ window.TM_I18N["id"] = {
    "type": "Matahari (sideris), panjang bulan ditetapkan setiap tahun",
    "epoch": "Vikram Samvat, 57 SM",
    "used": "Kalender resmi Nepal: dokumen pemerintah, surat kewarganegaraan, tahun anggaran dan tahun ajaran",
-   "note": "Panjang bulan 29 hingga 32 hari dan ditetapkan sebelumnya oleh komite kalender Nepal (Nepal Panchanga Nirnayak Samiti), sehingga tanggalnya diambil dari tabel terbitannya — tersedia di sini hingga akhir 2083 VS (April 2027).",
+   "note": "Panjang bulan 29 hingga 32 hari dan ditetapkan sebelumnya oleh komite kalender Nepal (Nepal Panchanga Nirnayak Samiti), sehingga tanggalnya diambil dari tabel terbitannya — tersedia di sini hingga akhir 2085 VS (April 2029).",
    "year": "{n} VS"
   },
   "vietnamese": {

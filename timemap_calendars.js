@@ -78,6 +78,7 @@
     function greekNum(n) {
         const U = ['', 'α','β','γ','δ','ε','ϛ','ζ','η','θ'], T = ['', 'ι','κ','λ','μ','ν','ξ','ο','π','ϟ'],
               H = ['', 'ρ','σ','τ','υ','φ','χ','ψ','ω','ϡ'];
+        if (n >= 10000) return String(n);   // no single-letter thousands past 9999 (as roman() past 3999)
         let s = '';
         if (n >= 1000) { s += '͵' + U[Math.floor(n / 1000)]; n %= 1000; }
         s += H[Math.floor(n / 100)] + T[Math.floor(n / 10) % 10] + U[n % 10];
@@ -374,9 +375,9 @@
     const akanDay = j => mod(j - AKAN_REF + 27, 42) + 1;   // 1..42; 1 Fɔdwo, 10 Awukudae, 19 Fofi, 28 Akwasidae
     const AKAN_DABONE = { 1: 'Fɔdwo', 10: 'Awukudae', 19: 'Fofi', 28: 'Akwasidae' };
     // Nepal's Vikram Samvat: month lengths (29 + digit) as fixed by the Nepal Panchanga
-    // Nirnayak Samiti, 2000–2083 BS, from the bikram-sambat library and cross-checked against
-    // nepali-date-converter (they disagree from 2084, not yet fixed). 1 Baisakh 2000 = 14 Apr 1943.
-    const NP_START = gregToJdn(1943, 4, 14), NP_TABLE = '132321110102223222101011223321101011232321110012132321110102223222101011223321101011232321110012222322011002223222101011223321101011232321110012222322011011223222101011223321101011232321110012222322011011223222101011232321101011232321110102222322101011223222101011232321110011232321110102222322101011223222101011232321110012132321110102223222101011223231101011232321110012132321110102223222101011223321101011232321110012132322011002223222101011223321101011232321110012222322011011223222101011223321101011232321110012222322011011223222101011232321101011232321110012222322101011223222101011232321110011232321110102222322101011223222101011232321110011232321110102223222101011223231101011232321110012132321110102223222101011223321101011232321110012132322010102223222101011223321101011232321110012222322011002223222101011223321101011232321110012222322011011223222101011232321101011232321110012222322101011223222101011232321110011232321110102222322101011223222101011232321110011232321110102223222101011223222101011';
+    // Nirnayak Samiti, 2000–2085 BS, from the bikram-sambat library and cross-checked against
+    // nepali-date-converter; 2084–2085 also against Hamro Patro (all three agree). 1 Baisakh 2000 = 14 Apr 1943.
+    const NP_START = gregToJdn(1943, 4, 14), NP_TABLE = '132321110102223222101011223321101011232321110012132321110102223222101011223321101011232321110012222322011002223222101011223321101011232321110012222322011011223222101011223321101011232321110012222322011011223222101011232321101011232321110102222322101011223222101011232321110011232321110102222322101011223222101011232321110012132321110102223222101011223231101011232321110012132321110102223222101011223321101011232321110012132322011002223222101011223321101011232321110012222322011011223222101011223321101011232321110012222322011011223222101011232321101011232321110012222322101011223222101011232321110011232321110102222322101011223222101011232321110011232321110102223222101011223231101011232321110012132321110102223222101011223321101011232321110012132322010102223222101011223321101011232321110012222322011002223222101011223321101011232321110012222322011011223222101011232321101011232321110012222322101011223222101011232321110011232321110102222322101011223222101011232321110011232321110102223222101011223222101011223221110111232312110111';
     function nepali(j) {
         let off = j - NP_START; if (off < 0) return null;
         for (let i = 0; i < NP_TABLE.length; i++) {
@@ -397,8 +398,9 @@
     }
     function bahai(j) {
         let be = yearOfJdn(j) - 1843; const nr = bahaiNawRuz(be);
-        if (nr == null) return null;
-        if (j < nr) be--;
+        // Past the table's last Naw-Rúz, a day before 19 March still belongs to the last tabled year.
+        if (nr == null ? j < gregToJdn(be + 1843, 3, 19) : j < nr) be--;
+        else if (nr == null) return null;
         if (be < 1) return null;
         const start = bahaiNawRuz(be), next = bahaiNawRuz(be + 1), off = j - start;
         if (off < 342) return { y: be, m: Math.floor(off / 19), d: off % 19 + 1 };
@@ -834,7 +836,7 @@
         { id: 'nepali', status: 'current', use: 'official', lat: 27.7, lng: 85.3,
           name: 'Vikram Samvat (Nepal)', region: 'Nepal', type: 'Solar (sidereal), month lengths fixed each year',
           epoch: 'Vikram Samvat, 57 BC', used: 'Official calendar of Nepal: government documents, citizenship papers, the fiscal and school year',
-          note: 'Months run 29 to 32 days and are fixed in advance by Nepal’s calendar committee (Nepal Panchanga Nirnayak Samiti), so dates come from its published tables — available here to the end of 2083 VS (April 2027).',
+          note: 'Months run 29 to 32 days and are fixed in advance by Nepal’s calendar committee (Nepal Panchanga Nirnayak Samiti), so dates come from its published tables — available here to the end of 2085 VS (April 2029).',
           year: '{n} VS',
           from: { y: 1943, m: 4, d: 14 },
           fmt: g => { const n = nepali(gregToJdn(g.y, g.m, g.d)); if (!n) return null;

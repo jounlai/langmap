@@ -133,11 +133,16 @@ label { font-size: 13px; color: var(--muted); }
         ['ɔ̀kɔ́ ọkọ', 'tone marks'], ['ʁ χ ħ ʕ ʔ h', 'back fricatives'], ['ra ɾa ɹa ʀa', 'r sounds'], ['bõ.ʒuʁ', 'French nasal'],
         ['ʃt͡ʃ ʂ ɕ', 'sibilants'], ['i y ɨ ʉ ɯ u', 'close vowels'], ['ŋ̍˨˩', 'syllabic nasal'],
     ];
+    // Japanese chip labels: the chips stayed in English in the ja UI.
+    const EX_JA = { 'English father': '英語 father', 'Mandarin 4 tones': '中国語の四声', 'Mandarin apical vowels': '中国語の舌尖母音',
+        aspiration: '有気音', clicks: '吸着音', ejectives: '放出音', implosives: '入破音', 'tone marks': '声調記号',
+        'back fricatives': '口の奥の摩擦音', 'r sounds': 'r の音', 'French nasal': 'フランス語の鼻母音', sibilants: '歯擦音',
+        'close vowels': '狭母音', 'syllabic nasal': '成節鼻音' };
     const $ = id => document.getElementById(id);
     const ex = $('examples');
     for (const [ipa, label] of EXAMPLES) {
         const b = document.createElement('button');
-        b.innerHTML = ''; b.append(ipa + ' '); const sm = document.createElement('small'); sm.textContent = label; b.append(sm);
+        b.innerHTML = ''; b.append(ipa + ' '); const sm = document.createElement('small'); sm.textContent = (LANG === 'ja' && EX_JA[label]) || label; b.append(sm);
         b.onclick = () => { $('ipa').value = ipa; build(); play(); };
         ex.append(b);
     }

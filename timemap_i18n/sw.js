@@ -579,7 +579,7 @@ window.TM_I18N["sw"] = {
    "type": "Ya jua (kinyota), urefu wa miezi huwekwa kila mwaka",
    "epoch": "Vikram Samvat, 57 KK",
    "used": "Kalenda rasmi ya Nepal: nyaraka za serikali, hati za uraia, mwaka wa fedha na mwaka wa shule",
-   "note": "Miezi huwa na siku 29 hadi 32 na huwekwa mapema na kamati ya kalenda ya Nepal (Nepal Panchanga Nirnayak Samiti), hivyo tarehe hutoka kwenye majedwali yake yaliyochapishwa — yanapatikana hapa hadi mwisho wa 2083 VS (Aprili 2027).",
+   "note": "Miezi huwa na siku 29 hadi 32 na huwekwa mapema na kamati ya kalenda ya Nepal (Nepal Panchanga Nirnayak Samiti), hivyo tarehe hutoka kwenye majedwali yake yaliyochapishwa — yanapatikana hapa hadi mwisho wa 2085 VS (Aprili 2029).",
    "year": "{n} VS"
   },
   "vietnamese": {

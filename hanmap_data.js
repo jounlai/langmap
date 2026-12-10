@@ -1861,7 +1861,7 @@ const HAN_DATA = {
       "hak_cn": "pat̚˩",
       "hak_tw": "pat̚˨",
       "hak_hl": "pat̚˥",
-      "cjy": "paʔ˨",
+      "cjy": "pɐʔ˨",
       "czh": "paʔ˨˩",
       "hsn": "pa˨˦",
       "gan": "pat̚˥",
@@ -9012,7 +9012,7 @@ const HAN_DATA = {
       "hsn": "shan²¹",
       "gan": "sɔŋ²¹",
       "cnp": "ʃɐŋ²²",
-      "zh_yuan": "ʂaŋ4",
+      "zh_yuan": "ʂiaŋ4",
       "zh_phagspa": "šaŋ",
       "yue_hk": "soeng6",
       "yue_mo": "soeng6",
@@ -9106,7 +9106,7 @@ const HAN_DATA = {
       "za_sd": "kɯn˧˩",
       "juc": "wesi",
       "zkt": "—",
-      "zh_yuan": "ʂaŋ˥˩",
+      "zh_yuan": "ʂiaŋ˥˩",
       "zh_phagspa": "ʐjaŋ",
       "yue_hk": "sœːŋ˨",
       "yue_mo": "sœːŋ˨",
@@ -13501,7 +13501,7 @@ const HAN_DATA = {
       "yue_hk": "tsʰɔː˩˧",
       "yue_mo": "tsʰɔː˩˧",
       "sjo": "təm",
-      "ko_mid": "t͈swa˩˥",
+      "ko_mid": "ts͈wa˩˥",
       "ja_ojp": "za",
       "ko_kp": "tswa",
       "pst": "*ĆōjH",
@@ -14547,7 +14547,7 @@ const HAN_DATA = {
       "ptai": "*ɟaː˧",
       "mnc": "tʃai",
       "nan_my": "te˨˦",
-      "vi_ohan": "cɛ˨˩",
+      "vi_ohan": "tɕɛ˨˩",
       "vi_nom": "tɕɛ˨˩",
       "vi_s": "ʈaː˨˩",
       "vi_c": "ʈaː˦˨",
@@ -18550,7 +18550,7 @@ const HAN_DATA = {
       "ko_hun": "deoul",
       "ko_kp": "yŏl",
       "ko": "yeol",
-      "ja_ojp": "netu",
+      "ja_ojp": "neti",
       "ja_kun": "atsui",
       "nan_th": "zuaʔ⁵",
       "msj": "ŋie⁵",
@@ -18648,7 +18648,7 @@ const HAN_DATA = {
       "ko_hun": "tʌul",
       "ko_kp": "jʌl",
       "ko": "jʌl",
-      "ja_ojp": "netu",
+      "ja_ojp": "neti",
       "ja_kun": "atsɯi",
       "nan_th": "zuaʔ˥",
       "msj": "ŋie˥",
@@ -18742,7 +18742,7 @@ const HAN_DATA = {
       "ko_hun": "더울",
       "ko_kp": "열",
       "ko": "열",
-      "ja_ojp": "ネツ",
+      "ja_ojp": "ネチ",
       "ja_kun": "あつい",
       "zh_phagspa": "ꡔꡦ",
       "dng": "жә"
@@ -20536,7 +20536,7 @@ const HAN_DATA = {
       "nan_my": "lír",
       "nan_pn": "lú",
       "nan_zz": "lú",
-      "nan_qz": "lú",
+      "nan_qz": "lír",
       "nan_xm": "lú",
       "nan": "lú",
       "hak_hy": "gi³¹",
@@ -20635,7 +20635,7 @@ const HAN_DATA = {
       "nan_my": "lɯ˥˧",
       "nan_pn": "lu˦˦˥",
       "nan_zz": "lu˥˧",
-      "nan_qz": "lu˥˥˦",
+      "nan_qz": "lɯ˥˥˦",
       "nan_xm": "lu˥˧",
       "nan": "lu˥˧",
       "hak_hy": "ɡi˧˩",
@@ -25506,7 +25506,7 @@ const HAN_DATA = {
       "hsn_hy": "fu²¹³",
       "czh_wy": "fu³¹",
       "cnp_gl": "fu³¹",
-      "cnp": "fu³³",
+      "cnp": "fu²²",
       "czh": "fu²²",
       "gan": "fu²¹",
       "zh_jh": "fʋ̍⁵⁵",
@@ -25599,7 +25599,7 @@ const HAN_DATA = {
       "hsn_hy": "fu˨˩˧",
       "czh_wy": "fu˧˩",
       "cnp_gl": "fu˧˩",
-      "cnp": "fu˧˧",
+      "cnp": "fu˨˨",
       "czh": "fu˨˨",
       "gan": "fu˨˩",
       "zh_jh": "fʋ̍˥˥",
@@ -40217,20 +40217,6 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "nan_qz": [
-      {
-        "native": "",
-        "surface": "lír",
-        "ipa": "lɯ˥˥˦",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "lú",
-        "ipa": "lu˥˥˦",
-        "label": "文讀"
-      }
-    ],
     "nan_xm": [
       {
         "native": "",
@@ -41411,7 +41397,7 @@ const HAN_VARIANTS = {
       {
         "native": "ゼツ",
         "surface": "zetsu",
-        "ipa": "dʑetsɯ",
+        "ipa": "dzetsɯ",
         "label": "漢音 / Kan-on"
       },
       {

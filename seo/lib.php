@@ -331,10 +331,13 @@ function seo_is_rtl(string $ui): bool
     return in_array($ui, SEO_RTL, true);
 }
 
-/** Breadcrumb separator that points along the reading direction (r24). */
+/** Breadcrumb separator. Always U+203A: it is Bidi_Mirrored, so in an RTL
+ *  paragraph the browser already draws it as ‹ (pointing along the reading
+ *  direction). Emitting &lsaquo; for RTL got mirrored back to › between Arabic
+ *  crumbs and stayed ‹ between two Latin crumbs — mixed arrows (r7 2026-12-10). */
 function seo_crumb_sep(string $ui): string
 {
-    return seo_is_rtl($ui) ? '&lsaquo;' : '&rsaquo;';
+    return '&rsaquo;';
 }
 
 /** og:locale for a UI lang (fallback en_US). */
@@ -937,7 +940,7 @@ const SEO_T = [
         'switch_to' => 'Switch to {name}?',
         'sources' => 'Sources', 'languages' => 'Languages',
         'hidden' => 'Historical & hidden varieties',
-        'foot' => 'Part of LangMap — a linguistic visualization project. This is a static, crawlable summary; the interactive maps offer pronunciation audio, filters, and a globe view.',
+        'foot' => 'Part of LangMap, a project that puts the world’s languages on a map. This page is the text version; the interactive maps add pronunciation audio, filters and a globe view.',
         'open_map' => 'Open the interactive map', 'made_by' => 'Made by',
         'words_heading' => '{w} core words in {name}',
         'chars_heading' => 'Han character readings in {name}',
@@ -961,7 +964,7 @@ const SEO_T = [
         'hub_title' => 'LangMap — {n} languages on a map: words, Chinese characters, names, calendars',
         'hub_desc' => 'How do you say water, thank you or mother in {n} languages? Browse every language with pronunciation (IPA), how Chinese characters are read across Asia, and short articles about languages.',
         'hub_h1' => 'LangMap text index',
-        'hub_sub' => 'Server-rendered, crawlable summaries of each language.',
+        'hub_sub' => 'The maps as plain text: one page for each language, word and article.',
         'maps' => 'Maps',
         'wm_link' => 'Word Map — {w} core words',
         'hm_link' => 'Han Map — Han character readings',
@@ -1006,7 +1009,7 @@ const SEO_T = [
         'switch_to' => '{name}に切り替えますか？',
         'sources' => '出典', 'languages' => '言語',
         'hidden' => '歴史的・非表示の変種',
-        'foot' => 'LangMap — 言語の可視化プロジェクトの一部です。これは静的でクロール可能な要約です。インタラクティブマップでは発音音声・フィルター・地球儀ビューを利用できます。',
+        'foot' => 'LangMap（世界の言語を地図で見るプロジェクト）の一部です。このページは文字で読む版で、インタラクティブマップでは発音の音声、絞り込み、地球儀表示が使えます。',
         'open_map' => 'インタラクティブ版を開く', 'made_by' => '制作',
         'words_heading' => '{name}の基本{w}語',
         'chars_heading' => '{name}の漢字の読み',
@@ -1029,7 +1032,7 @@ const SEO_T = [
         'hub_title' => 'LangMap — {n}言語を地図で：単語・漢字・名前・暦',
         'hub_desc' => '「水」「ありがとう」「母」は{n}の言語で何と言う？ 発音（IPA）つきで言語ごとに一覧。漢字のアジア各地での読み方や、言語にまつわる読み物も。',
         'hub_h1' => 'LangMap テキスト索引',
-        'hub_sub' => 'サーバーレンダリングされた、各言語のクロール可能な要約。',
+        'hub_sub' => '地図の中身を文字で読めるページ集。言語・単語・読み物ごとに1ページずつあります。',
         'maps' => 'マップ',
         'wm_link' => 'Word Map — 基本{w}語',
         'hm_link' => 'Han Map — 漢字の読み',
@@ -3857,6 +3860,9 @@ body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 .seo-wrap { max-width: 60rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
 .seo-crumbs { font-size: .95rem; color: var(--muted); margin: 0 0 1rem; }
 .seo-crumbs a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; } /* link-in-text-block: accent vs muted is 1.05:1 */
+/* Each crumb is its own bidi unit: in Arabic/Hebrew, "LangMap › Word Map" was one
+   LTR run, so the two Latin crumbs showed left-to-right inside an RTL trail. */
+.seo-crumbs a { unicode-bidi: isolate; }
 .seo-hero h1 { font-size: clamp(1.9rem, 7vw, 4.5rem); overflow-wrap: break-word; hyphens: auto; line-height: 1.05;
   margin: .2rem 0 .3rem; letter-spacing: -.01em; }
 .seo-hero .native { font-size: clamp(1.6rem, 5vw, 3rem); color: var(--accent);
@@ -4211,7 +4217,11 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
   paint-order: stroke; stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; }
 .trivia-compare figcaption { margin: 0 0 .5rem; }
 .trivia-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.trivia-compare table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.trivia-compare table { border-collapse: collapse; width: 100%; font-size: .95rem;
+  /* .seo-prose sets overflow-wrap:anywhere, which shrinks every cell's min-content
+     width: on phones the table squeezed into the scroller and split words letter by
+     letter ("Southe/rn", "aman/zi", "~250,00/0") instead of scrolling. */
+  overflow-wrap: normal; }
 .trivia-compare th, .trivia-compare td { border: 1px solid var(--tline);
   padding: .45rem .7rem; text-align: start; vertical-align: top; }
 .trivia-compare thead th { background: var(--card); font-size: .85rem;
@@ -4301,6 +4311,8 @@ details.seo-region, nav.seo-section { content-visibility: visible; contain-intri
 .seo-bar nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .92rem; }
 .seo-bar nav a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; gap: .35rem; }
 .seo-bar nav a:hover, .seo-bar nav a:focus-visible { color: var(--accent); }
+/* Phone tap targets: the top-nav links were 22px tall, the language picker 28px. */
+@media (pointer: coarse) { .seo-bar nav a, .seo-langbar select { min-height: 2rem; } }
 .seo-bar .seal { display: inline-flex; align-items: center; justify-content: center; width: 1.25rem; height: 1.25rem;
   border-radius: 4px; background: #c0392b; color: #fff; font-size: .8rem; font-family: "Noto Serif TC", serif; }
 .seo-langbar { display: flex; justify-content: flex-end; align-items: center;
@@ -5713,6 +5725,7 @@ function seo_foot(string $ui = 'en'): void
     'vertical-align:middle;border:1px solid #c9c2b4;border-radius:50%;background:#fff;color:#555;cursor:pointer;font-size:.85em;line-height:1}' +
     '.ipa-say:hover{background:#f1ede4}.ipa-say.on{background:#2e6fb8;border-color:#2e6fb8;color:#fff}.ipa-say svg{width:.95em;height:.95em}' +
     '@media (prefers-color-scheme:dark){.ipa-say{background:#26292e;border-color:#4a4d52;color:#ddd}.ipa-say:hover{background:#30343a}}' +
+    '@media (pointer:coarse){.ipa-say{position:relative}.ipa-say::after{content:"";position:absolute;inset:-6px}}' +
     '@media print{.ipa-say{display:none}}';
   document.head.appendChild(st);
   var ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';

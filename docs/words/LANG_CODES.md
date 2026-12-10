@@ -1121,7 +1121,7 @@ Total: 1218 codes.
 | `wbm` | Wa | ワ語 | Austroasiatic (Palaungic) | ~1M (Wa proper) |
 | `wbp` | Warlpiri | ワルピリ語 | Pama-Nyungan (Ngumpin-Yapa) | ~3K |
 | `wbt` | Warnman | ワーンマン語 | Pama-Nyungan | ~50 fluent + heritage learners |
-| `wic` | Wichita | ウィチタ語 | Caddoan (Northern Caddoan) | ~3 L1 (critically endangered, last speaker d. 2016) |
+| `wic` | Wichita | ウィチタ語 | Caddoan (Northern Caddoan) | Extinct as L1 (last speaker d. 2016) |
 | `win` | Ho-Chunk | ホーチャンク語 | Siouan | ~40 fluent + ~250 L1 |
 | `wls` | Wallisian | ウォリス語 | Austronesian (Polynesian, Tongic) | ~10K |
 | `wmt` | Walmajarri | ワルマジャリ語 | Pama-Nyungan (Ngumpin-Yapa) | ~1K |

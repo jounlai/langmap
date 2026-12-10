@@ -579,7 +579,7 @@ window.TM_I18N["vi"] = {
    "type": "Dương lịch (theo năm sao), độ dài tháng được ấn định mỗi năm",
    "epoch": "Kỷ nguyên Vikram Samvat, năm 57 TCN",
    "used": "Lịch chính thức của Nepal: văn bản nhà nước, giấy tờ quốc tịch, năm tài chính và năm học",
-   "note": "Mỗi tháng dài 29 đến 32 ngày và được ủy ban lịch của Nepal (Nepal Panchanga Nirnayak Samiti) ấn định trước, nên ngày tháng lấy từ các bảng do ủy ban công bố — ở đây có đến hết năm 2083 VS (tháng 4 năm 2027).",
+   "note": "Mỗi tháng dài 29 đến 32 ngày và được ủy ban lịch của Nepal (Nepal Panchanga Nirnayak Samiti) ấn định trước, nên ngày tháng lấy từ các bảng do ủy ban công bố — ở đây có đến hết năm 2085 VS (tháng 4 năm 2029).",
    "year": "Vikram Samvat {n}"
   },
   "vietnamese": {

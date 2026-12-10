@@ -4,12 +4,12 @@
     "hash": "1d0a62f4c1ead609"
   },
   "data.js": {
-    "version": 150,
-    "hash": "e9ba6e2de13795b9"
+    "version": 151,
+    "hash": "ba97a4272d7c2da8"
   },
   "hanmap_data.js": {
-    "version": 236,
-    "hash": "b0fd1998b7d331f5"
+    "version": 237,
+    "hash": "3b0d6a42497d2b57"
   },
   "hanmap_trivia_rt/base.js": {
     "version": 78,
@@ -104,8 +104,8 @@
     "hash": "2dac7759e886f96d"
   },
   "polyglot/data.js": {
-    "version": 22,
-    "hash": "5860f26ad4417234"
+    "version": 23,
+    "hash": "38f1a414ce525a8f"
   },
   "polyglot/game.css": {
     "version": 28,
@@ -224,8 +224,8 @@
     "hash": "21577a6e15c0cf92"
   },
   "trivia_reader.js": {
-    "version": 6,
-    "hash": "1adc390baa30fd72"
+    "version": 8,
+    "hash": "0323c1a546ba01c3"
   },
   "word_journey.js": {
     "version": 4,
@@ -240,11 +240,11 @@
     "hash": "2fa3baffab63dc4d"
   },
   "wordmap_data.js": {
-    "version": 376,
-    "hash": "412b5af3c526e7d3"
+    "version": 377,
+    "hash": "4f7f4f793bfbb80d"
   },
   "wordmap_meta_lite.js": {
-    "version": 479,
-    "hash": "7137e3dc03691993"
+    "version": 480,
+    "hash": "dca13f8384000ca8"
   }
 }

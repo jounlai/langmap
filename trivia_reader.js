@@ -52,7 +52,7 @@
 .trivia-back:hover,.trivia-expand:hover{background:rgba(255,235,180,.95);border-color:#b8860b}
 .trivia-modal .close-btn{background:none;border:none;width:28px;height:26px;font-size:22px;line-height:1;cursor:pointer;color:#7a5a1e;display:inline-flex;align-items:center;justify-content:center;padding:0}
 .trivia-modal .close-btn:hover{color:#5a3f15}
-@media (pointer:coarse){.trivia-expand,.trivia-modal .close-btn{min-width:40px;min-height:40px}}
+@media (pointer:coarse){.trivia-expand,.trivia-modal .close-btn{min-width:40px;min-height:40px}.trivia-back{min-height:36px}.trivia-action,.trivia-btn{min-height:32px}}
 .trivia-modal .trivia-eyebrow{display:inline-block;font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#7a5a1e;margin-bottom:6px}
 .trivia-modal h2{font-size:22px;line-height:1.3;margin:0 0 6px;color:#4a3416;font-weight:700}
 .trivia-modal h2:focus{outline:none}
@@ -83,6 +83,8 @@
 .trivia-index{display:flex;flex-direction:column;gap:4px;padding-top:4px}
 .trivia-index[hidden],.trivia-article-nav[hidden],.trivia-article-nav button[hidden]{display:none}
 .trivia-index-intro{font-size:13px;color:#6a4c1c;margin:0 0 14px;font-style:italic}
+.trivia-modal:is(:lang(ja),:lang(ko),:lang(zh),:lang(yue),:lang(th),:lang(hi),:lang(ar),:lang(he)) :is(.trivia-summary,.trivia-body blockquote,.trivia-index-intro){font-style:normal}
+.trivia-modal:is(:lang(ja),:lang(ko),:lang(zh),:lang(yue),:lang(th),:lang(hi),:lang(ar),:lang(he)) :is(.trivia-eyebrow,.trivia-sources-label,.trivia-article-nav .nav-dir){letter-spacing:normal}
 .trivia-card{display:block;width:100%;text-align:start;background:transparent;border:none;padding:8px 4px;cursor:pointer;font-family:inherit;color:#3a2e1a}
 .trivia-card:hover{background:rgba(255,235,180,.55)}
 .trivia-card-title{font-size:14px;font-weight:700;color:#4a3416;margin:0 0 4px;line-height:1.3}

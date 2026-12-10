@@ -636,7 +636,7 @@ const LANG_DATA = {
 },
   // Nganasan — Samoyedic, ~125 speakers, Taymyr Peninsula. Northernmost Eurasian language.
   // Sources: Ethnologue 27 'nio'; Glottolog ngan1291; Helimski (1998) Nganasan grammar.
-  nio: { name: 'Nganasan', native: 'Ӈаасан', lat: 71.97, lng: 102.50, // Volochanka, Taymyr
+  nio: { name: 'Nganasan', native: 'Ӈаасан', lat: 70.98, lng: 94.54, // Volochanka, Taymyr
 },
   // Selkup — Uralic (Samoyedic, Southern), ~1K, Russia (Tomsk/Krasnoyarsk Krai/Yamalo-Nenets — Taz/Yenisei river basins).
   // Sources: Ethnologue 27 'sel'; Glottolog selk1253; Helimski (1998) Selkup; Kazakevich (2002) Selkup descriptive sketch.
@@ -655,13 +655,13 @@ const LANG_DATA = {
   // within Chukotko-Kamchatkan, ~80 fluent speakers (UNESCO: critically
   // endangered). Western Itelmen standard (Sedanka). Cells with confident
   // sourcing only (Volodin & Khaloimova 2001 dictionary); rest unattested.
-  itl: { name: 'Itelmen', native: 'Итэнмэн', lat: 56.25, lng: 156.83, // Tigil, Kamchatka
+  itl: { name: 'Itelmen', native: 'Итэнмэн', lat: 57.76, lng: 158.68, // Tigil, Kamchatka
 },
   // Audit Task 142 (Tier 2 optional): Tundra Yukaghir — Yukaghir family
   // (or possibly Yukaghir-Uralic, contested), ~370 speakers, Sakha Republic
   // (Lower Kolyma). Most confident-sourced cells from Maslova (2003) "A
   // Grammar of Kolyma Yukaghir" + community Yukaghir-Russian materials.
-  ykg: { name: 'Tundra Yukaghir', native: 'Wadul aruu', lat: 68.74, lng: 161.30, // Andryushkino
+  ykg: { name: 'Tundra Yukaghir', native: 'Wadul aruu', lat: 69.18, lng: 154.47, // Andryushkino
 },
   // Kolyma Yukaghir (Forest / Upper Kolyma Yukaghir) — Yukaghir family (sister to Tundra Yukaghir ykg), ~30-50, Russia (Sakha Republic — Upper Kolyma River). Severely endangered.
   // Sources: Ethnologue 27 'yux'; Glottolog koly1245; Maslova (2003) A Grammar of Kolyma Yukaghir.
@@ -1326,7 +1326,7 @@ const LANG_DATA = {
 },
   ha: { name: 'Hausa', native: 'Hausa', lat: 12.00, lng: 8.52,
 },
-  // Hdi — Chadic (Central, Mafa-Bata subgroup), ~30K, Cameroon (Far North Region — Mokolo) + Nigeria border. Famous for ATR vowel harmony and rich glottal-consonant inventory.
+  // Hdi — Chadic (Central, North Biu-Mandara, Lamang-Hdi subgroup), ~30K, Cameroon (Far North Region — Mokolo) + Nigeria border. Famous for ATR vowel harmony and rich glottal-consonant inventory.
   // Sources: Ethnologue 27 'xed'; Glottolog hdii1240; Frajzyngier (2002) A Grammar of Hdi.
   xed: { name: 'Hdi', native: 'Hədi', lat: 10.74, lng: 13.80, // Mokolo, Cameroon (Mandara Mountains)
 },
@@ -1597,7 +1597,7 @@ const LANG_DATA = {
 },
   // Hote — Austronesian (Oceanic, Western Oceanic, North Huon Gulf — sister to bzh Mapos Buang and other Western Oceanic of PNG), ~3K, PNG (Morobe Province — Mumeng District, Lae area).
   // Sources: Ethnologue 27 'hot'; Glottolog hote1244; Hooley (2002) Western Oceanic linguistics.
-  hot: { name: 'Hote', native: 'Hote', lat: -6.85, lng: 147.05, // Lae area, Morobe Province, PNG
+  hot: { name: 'Hote', native: 'Hote', lat: -7.08, lng: 146.87, // inland south-west of Lae (Mumeng District), Morobe Province, PNG
 },
   // Nalca — Trans-New Guinea (Mek family, sister to other Mek languages of central Highlands New Guinea), ~10K, Indonesia (Papua Highlands — Yahukimo Regency).
   // Sources: Ethnologue 27 'nlc'; Glottolog nalc1240; Heeschen (1992) The Mek Languages of Irian Jaya.
@@ -1624,11 +1624,11 @@ const LANG_DATA = {
   sma: { name: 'Southern Sámi', native: 'Åarjelsaemien gïele', lat: 64.25, lng: 12.38, // Snåase / Snåsa
 },
   // Saami sub-branch completion (Audit Task 142): Lule, Inari, Skolt
-  smj: { name: 'Lule Sámi', native: 'Julevsámegiella', lat: 67.86, lng: 20.22, // Jokkmokk
+  smj: { name: 'Lule Sámi', native: 'Julevsámegiella', lat: 66.62, lng: 19.83, // Jokkmokk
 },
   smn: { name: 'Inari Sámi', native: 'anarâškielâ', lat: 68.91, lng: 27.03, // Inari
 },
-  sms: { name: 'Skolt Sámi', native: 'sääʹmǩiõll', lat: 68.49, lng: 28.22, // Sevettijärvi
+  sms: { name: 'Skolt Sámi', native: 'sääʹmǩiõll', lat: 69.52, lng: 28.63, // Sevettijärvi
 },
   // Kildin Sámi — Uralic (Sami, Eastern), ~340 speakers, Russia (Kola Peninsula). Only Russian-territory Sami language with ongoing literacy program.
   // Sources: Ethnologue 27 'sjd'; Glottolog kild1236; Kuruch (1985) Russian-Kildin Sami Dictionary; Itkonen (1958).
@@ -1698,7 +1698,7 @@ const LANG_DATA = {
 },
   // North Frisian (Frasch/Fering/Halunder/Mooring) — Indo-European Germanic Anglo-Frisian (sister to fy West Frisian and stq Saterland Frisian), ~10K, Germany (Schleswig-Holstein, North Frisian Islands).
   // Sources: Ethnologue 27 'frr'; Glottolog nort2626; Walker (1990) The Languages of Schleswig.
-  frr: { name: 'North Frisian', native: 'Frasch', lat: 54.50, lng: 8.40, // Husum / Bredstedt, Nordfriesland
+  frr: { name: 'North Frisian', native: 'Frasch', lat: 54.62, lng: 8.97, // Bredstedt, Nordfriesland
 },
   // Öömrang — the North Frisian dialect of Amrum island (Föhr-Amrum / insular
   // group), a variety of frr distinct from the mainland Mooring form. Forms
@@ -2267,7 +2267,7 @@ const LANG_DATA = {
 },
   // Adangme — Niger-Congo Kwa (Ga-Adangme), ~1M speakers, southeastern Ghana coastal plain.
   // Sources: Ethnologue 27 'ada'; Glottolog adan1247; Kropp Dakubu (1987) Adangme grammar.
-  ada: { name: 'Adangme', native: 'Dangme', lat: 6.07, lng: 0.10, // Ada Foah, Greater Accra
+  ada: { name: 'Adangme', native: 'Dangme', lat: 5.78, lng: 0.63, // Ada Foah, Greater Accra
 },
   // Ga — Niger-Congo Kwa (Ga-Adangme, sister to Adangme ada within the Ga-Adangme branch; the urban prestige variety of southern Ghana, especially Greater Accra), ~750K, Ghana (Greater Accra Region — Accra, Tema, surrounding Ga traditional areas; small Togo border populations).
   // Sources: Ethnologue 27 'gaa'; Glottolog gaaa1244; Kropp Dakubu (2002) Ga English Dictionary.
@@ -2275,7 +2275,7 @@ const LANG_DATA = {
 },
   // Nzima — Niger-Congo Kwa Bia (sister to Ahanta and more distantly to ak Akan within the Bia/Volta-Comoé branch), ~330K, Ghana (Western Region — Nzema East/West districts) + Côte d'Ivoire (Aboisso area).
   // Sources: Ethnologue 27 'nzi'; Glottolog nzim1238; Annan (1994) Nzema Phonology and Morphology.
-  nzi: { name: 'Nzima', native: 'Nzɛma', lat: 4.85, lng: -2.49, // Axim, Western Region, Ghana
+  nzi: { name: 'Nzima', native: 'Nzɛma', lat: 4.87, lng: -2.24, // Axim, Western Region, Ghana
 },
   // South Slavic
   mk: { name: 'Macedonian', native: 'Македонски', lat: 41.99, lng: 21.43, // Skopje
@@ -2462,11 +2462,11 @@ const LANG_DATA = {
 },
   // Jaqaru — Aymaran (Tupe-Cauqui branch — sister to Aymara within Aymaran family), ~700, Yauyos Province, Peru.
   // Sources: Ethnologue 27 'jqr'; Glottolog jaqa1244; Belleza (1995) Vocabulario Jaqaru-Castellano; Hardman (1983) Jaqaru.
-  jqr: { name: 'Jaqaru', native: 'Jaqaru aru', lat: -12.31, lng: -75.83, // Tupe district, Yauyos, Peru
+  jqr: { name: 'Jaqaru', native: 'Jaqaru aru', lat: -12.74, lng: -75.81, // Tupe district, Yauyos, Peru
 },
   // Asháninka — Arawakan (Kampan), Peruvian Amazon, ~25K-50K speakers. Largest Arawakan in Peru.
   // Sources: Ethnologue 27 'cni'; Glottolog asha1243; Mihas (2010) Asháninka grammar.
-  cni: { name: 'Asháninka', native: 'Asháninka', lat: -10.85, lng: -73.81, // Satipo, Peru
+  cni: { name: 'Asháninka', native: 'Asháninka', lat: -11.25, lng: -74.64, // Satipo, Peru
 },
   // Yanesha (Amuesha) — Arawakan (Western, isolated within Arawakan but part of broader Maipurean macrofamily), ~9K, Peru (Amazon basin — Pasco, Junín, Huánuco regions; Andes-Amazon ecotone).
   // Sources: Ethnologue 27 'ame'; Glottolog yane1238; Duff-Tripp (1997) Gramática del Idioma Yanesha'.
@@ -2580,9 +2580,9 @@ const LANG_DATA = {
 },
   // Udi — NE Caucasian (Lezgic), ~6K, Azerbaijan (Niž village, Qabala) + Georgia. Linear descendant of Caucasian Albanian (5th c. literary language).
   // Sources: Ethnologue 27 'udi'; Glottolog udii1243; Schulze (1982) Die Sprache der Uden; Maisak (2008).
-  udi: { name: 'Udi', native: 'удин муз', lat: 41.30, lng: 48.31, // Niž (Nij), Qabala District, Azerbaijan
+  udi: { name: 'Udi', native: 'удин муз', lat: 40.95, lng: 47.67, // Niž (Nij), Qabala District, Azerbaijan
 },
-  // Tsakhur (Yiqby) — NE Caucasian (Lezgic, Aghul-Tabasaran-Tsakhur subgroup), ~13K, Russia (Daghestan southern villages) + Azerbaijan (Zaqatala/Qax raions).
+  // Tsakhur (Yiqby) — NE Caucasian (Lezgic, Samur, Western Samur — with Rutul), ~13K, Russia (Daghestan southern villages) + Azerbaijan (Zaqatala/Qax raions).
   // Sources: Ethnologue 27 'tkr'; Glottolog tsak1249; Schulze-Fürhoff (1994); Kibrik & Kodzasov (1990).
   tkr: { name: 'Tsakhur', native: 'Цӏаӏхна миз', lat: 41.49, lng: 47.05, // Tsakhur village, Rutul District, Daghestan
 },
@@ -2744,7 +2744,7 @@ const LANG_DATA = {
 },
   // Limbu — Sino-Tibetan (Kiranti), ~340K speakers, eastern Nepal + Sikkim. Has its own native Sirijanga script (Unicode 5.1).
   // Sources: Ethnologue 27 'lif'; Glottolog limb1266; van Driem (1987) A Grammar of Limbu.
-  lif: { name: 'Limbu', native: 'ᤕᤰᤌᤢᤱ ᤐᤠᤴ', lat: 26.66, lng: 87.27, // Dhankuta
+  lif: { name: 'Limbu', native: 'ᤕᤰᤌᤢᤱ ᤐᤠᤴ', lat: 26.98, lng: 87.33, // Dhankuta
 },
   // Thulung — Sino-Tibetan Western Kiranti, ~33K speakers, Solu-Khumbu region E Nepal.
   // Sources: Ethnologue 27 'tdh'; Glottolog thul1246; Allen (1975) Thulung grammar.
@@ -2947,7 +2947,7 @@ const LANG_DATA = {
   // koi Komi-Permyak below is a distinct Permic language.
   kpv: { name: 'Komi-Zyrian', native: 'Коми кыв', lat: 61.67, lng: 50.84, // Syktyvkar
 },
-  koi: { name: 'Komi-Permyak', native: 'Перем коми кыв', lat: 60.40, lng: 56.10, // Kudymkar
+  koi: { name: 'Komi-Permyak', native: 'Перем коми кыв', lat: 59.02, lng: 54.67, // Kudymkar
 },
   udm: { name: 'Udmurt', native: 'удмурт кыл', lat: 56.85, lng: 53.22, // Izhevsk
 },
@@ -2972,7 +2972,7 @@ const LANG_DATA = {
   olo: { name: 'Livvi-Karelian', native: 'Livvinkarjala', lat: 61.00, lng: 32.99, // Olonets, Republic of Karelia
 },
   // Endangered Finnic (Audit Task 142): Veps + Votic
-  vep: { name: 'Veps', native: 'vepsän kel\'', lat: 60.33, lng: 35.63, // Sheltozero
+  vep: { name: 'Veps', native: 'vepsän kel\'', lat: 61.37, lng: 35.36, // Sheltozero
 },
   vot: { name: 'Votic', native: 'vaďďa tšeeli', lat: 59.55, lng: 28.20, // Krakolye
 },

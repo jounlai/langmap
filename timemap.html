@@ -254,6 +254,9 @@
             text-decoration: underline dashed; text-decoration-color: rgba(138,90,28,0.5); text-underline-offset: 3px;
         }
         .tm-label.is-hist .r { font-style: italic; }
+        /* Japanese, Korean, Chinese, Thai, Devanagari, Arabic and Hebrew have no italic face: the
+           browser just slants the glyphs (same rule as the trivia window in wordmap.html). Upright there. */
+        :root:is(:lang(ja), :lang(ko), :lang(zh), :lang(th), :lang(hi), :lang(ar), :lang(he)) .tm-label.is-hist .r { font-style: normal; }
         .tm-label.is-hist .t { color: #6b4a1a; }
         /* Mayan numerals are drawn small inside the em box; give them room to read. */
         .tm-label.cal-maya .w { font-size: calc(26px * var(--tm-scale, 1)); letter-spacing: 3px; line-height: 1; }
@@ -446,6 +449,8 @@
            buttons do not drop 46px; the era switch is filled by script. */
         @media (min-width: 641px) { .tm-map-ctl:not(:has(> .chrome-toggle-btn))::before { content: ''; height: 40px; } }
         #tm-era { min-height: 20px; }
+        /* Touch: the era options were 20-23px tall on phones; 32px like the other maps' touch targets. */
+        @media (pointer: coarse) { #tm-era .radio-opt { min-height: 32px; } }
 
         /* The header matches the other pages' system font: Noto Sans (loaded here
            for the page body) made the logo and nav shift between pages (r26). */
@@ -540,7 +545,7 @@
     <script src="/vendor/leaflet-1.9.4/leaflet.js"></script>
     <script src="timemap_calendars.js?v=25"></script>
     <script type="text/plain" id="trivia-src" src="timemap_trivia_rt/base.js?v=46"></script>
-    <script type="text/plain" id="trivia-reader-src" src="trivia_reader.js?v=6"></script>
+    <script type="text/plain" id="trivia-reader-src" src="trivia_reader.js?v=8"></script>
     <script>
     (function () {
         'use strict';

@@ -19,7 +19,7 @@ Total: 1218 codes.
 | `acn` | Achang | アチャン語 | Sino-Tibetan (Lolo-Burmese, Burmish) | ~30K (Achang nationality ~40K) |
 | `acu` | Achuar | アチュアル語 | Jivaroan | ~5K (Peru ~3K + Ecuador ~2K) |
 | `acw` | Hijazi Arabic | ヒジャーズ・アラビア語 | Afro-Asiatic (Semitic) | ~11M (Hejaz, Saudi Arabia) |
-| `ada` | Adangme | アダンメ語 | Atlantic-Congo (Volta-Niger, Kwa, Ga-Adangme) | ~1M |
+| `ada` | Adangme | アダンメ語 | Niger-Congo (Kwa) | ~1M |
 | `adi` | Adi | アディ語 | Sino-Tibetan (Tibeto-Burman, Tani, Western) | ~250K |
 | `adt` | Adnyamathanha | アドニャマザンハ語 | Pama-Nyungan | ~10 fluent + ~150 partial speakers |
 | `adx` | Amdo Tibetan | アムド・チベット語 | Sino-Tibetan (Bodish) | ~0.8–1.8M |
@@ -219,7 +219,7 @@ Total: 1218 codes.
 | `dak` | Dakota | ダコタ語 | Siouan | ~290 (active) |
 | `dar` | Dargwa | ダルギン語 | NE Caucasian (Dargic) | ~500K |
 | `dbl` | Dyirbal | ジルバル語 | Pama-Nyungan (Dyirbalic) | ~30 (severely endangered) |
-| `dbq` | Daba | ダバ語 | Afro-Asiatic (Chadic, Central, Mafa-Bata — Daba subgroup) | ~30K |
+| `dbq` | Daba | ダバ語 | Afro-Asiatic (Chadic, Central) | ~30K |
 | `ddo` | Tsez | ツェズ語 | NE Caucasian | ~15K (severely endangered) |
 | `dds` | Donno So | ドノ・ソ語 | Niger-Congo | ~50K (vulnerable) |
 | `de` | German | ドイツ語 | Germanic | ~130M |
@@ -566,7 +566,7 @@ Total: 1218 codes.
 | `ko_jeju` | Jeju | 済州語 | Koreanic (Jeju) | ~5K (UNESCO: critically endangered) |
 | `ko_jl` | Jeolla Korean | 全羅方言 | Koreanic | ~5M |
 | `ko_kp` | North Korean | 文化語 | Koreanic | ~26M |
-| `ko_mid` | Late Middle Korean | 後期中世韓国語 | Koreanic | Extinct (~10th-16th c.) |
+| `ko_mid` | Late Middle Korean | 後期中世韓国語 | Koreanic | Extinct (~15th-16th c.) |
 | `ko_yb` | Yanbian Korean | 延辺朝鮮語 | Koreanic | ~1.7M |
 | `koi` | Komi-Permyak | コミ・ペルミャク語 | Uralic (Permic) | ~63K |
 | `kok` | Konkani | コンカニ語 | Indo-Aryan (Southern) | ~2.3M |
@@ -1037,7 +1037,7 @@ Total: 1218 codes.
 | `tji` | Tujia | 土家語 | Sino-Tibetan (Tibeto-Burman, Tujia) | ~830K speakers |
 | `tk` | Turkmen | トルクメン語 | Turkic | ~7M |
 | `tkl` | Tokelauan | トケラウ語 | Austronesian (Polynesian, Ellicean) | ~2K |
-| `tkr` | Tsakhur | ツァフール語 | NE Caucasian (Lezgic, Aghul-Tabasaran-Tsakhur subgroup) | ~13K (Russia ~10K + Azerbaijan ~3K) |
+| `tkr` | Tsakhur | ツァフール語 | NE Caucasian (Lezgic) | ~13K (Russia ~10K + Azerbaijan ~3K) |
 | `tl` | Tagalog | タガログ語 | Austronesian | ~83M (total) |
 | `tlh` | Klingon | クリンゴン語 | Constructed (artistic) | ~30 fluent |
 | `tll` | Tetela | テテラ語 | Atlantic-Congo (Bantu, Tetela) | ~750K |
@@ -1141,7 +1141,7 @@ Total: 1218 codes.
 | `xav` | Xavante | ザヴァンテ語 | Macro-Jê (Jê) | ~12–15K (declining) |
 | `xct` | Classical Tibetan | 古典チベット語 | Sino-Tibetan (Tibeto-Burman, Bodish) | Liturgical (Tibetan Buddhism) |
 | `xct_litpr` | Liturgical Classical Tibetan | チベット仏典朗誦 | Sino-Tibetan (Tibeto-Burman, Bodish; Tibetan Buddhist liturgical pedagogy) | Active liturgical + pedagogical use (Tibetan Buddhism) |
-| `xed` | Hdi | ヒディ語 | Afro-Asiatic (Chadic, Central, Mafa-Bata subgroup) | ~30K |
+| `xed` | Hdi | ヒディ語 | Afro-Asiatic (Chadic, Central) | ~30K |
 | `xfa` | Faliscan | ファリスク語 | Indo-European (Italic, Latino-Faliscan) | 0 (extinct ~150 BCE) |
 | `xh` | Xhosa | コサ語 | Bantu (Nguni) | ~20M |
 | `xht` | Hattic | ハッティ語 | Language isolate (unclassified; sometimes tentatively linked to the Northwest Caucasian languages) | Extinct (last attested 2nd millennium BCE) |

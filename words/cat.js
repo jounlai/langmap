@@ -2035,7 +2035,7 @@ WORDS.cat = {
     krc: ["киштик", "kiʃˈtik"],
     ksw: ["သိမံၣ်", "θomi"],
     pwo: ["မံၭ့ယီၩ", "meɪɴ jaʊʔ"],
-    lhu: ["maˇ-niˆ", "mâníʔ"],
+    lhu: ["mɛ́-ni", "mɛ́ni"],  // Matisoff, English-Lahu Lexicon (2006): cat [Felis domesticus] mɛ́-ni; also mɛ́-mi, mí-mi.
     lis: ["a-nyi", "ɑ˧˩ɲi˧˧"],
     nxq: ["hual'leiq", "xwɑ˥le˨˩"],
     shn: ["မႅဝ်း", "mɛw˥"],

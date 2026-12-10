@@ -236,7 +236,7 @@
     "hash": "fb10e54a6af38a1b"
   },
   "word_manifest.js": {
-    "version": 1928,
+    "version": 1929,
     "hash": "2fa3baffab63dc4d"
   },
   "wordmap_data.js": {
@@ -244,7 +244,7 @@
     "hash": "4f7f4f793bfbb80d"
   },
   "wordmap_meta_lite.js": {
-    "version": 482,
-    "hash": "c2639196191f63ae"
+    "version": 483,
+    "hash": "804843641c4bed06"
   }
 }

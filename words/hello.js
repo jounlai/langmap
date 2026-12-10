@@ -770,7 +770,6 @@ WORDS.hello = {
     krc: "salam",
     ksw: "plain",
     pwo: "plain",
-    lhu: "plain",
     lis: "plain",
     nxq: "plain",
     shn: "plain",
@@ -1099,6 +1098,7 @@ WORDS.hello = {
     plain: {"color":"#94a3b8","emoji":"🔤","en":"a word of its own","ja":"固有の語","ko":"고유어","zh":"自有的词","yue":"自有嘅詞","vi":"từ riêng","th":"คำเฉพาะของภาษา","id":"kata tersendiri","hi":"अपना अलग शब्द","de":"ein eigenes Wort","fr":"un mot propre","it":"una parola propria","es":"una palabra propia","pt":"uma palavra própria","ru":"собственное слово","uk":"власне слово","ar":"كلمة خاصة","he":"מילה משלה","sw":"neno lake lenyewe"},
   },
   data: {
+    lhu: ["—", "—"],
     aqc: ["—", "—"],
       kwa: ["—","—"],
       jup: ["—","—"],
@@ -1947,7 +1947,6 @@ WORDS.hello = {
     krc: ["салам", "saˈlam"],
     ksw: ["ဘၣ်တၢ်ဆၢ", "ba ta sa"],
     pwo: ["အီၪဆီၪ့အီၪချဲၫ့", "ʔau sʰauɴ ʔau kʰlaiɴ"],
-    lhu: ["ô-bo-haˇ", "óbohâʔ"],
     lis: ["ngo-lan", "ŋolan"],
     nxq: ["nyel-bbeq", "ɲɯ˥bɯ˨˩"],
     shn: ["မႂ်ႇသုင်", "maɰ˩ sʰuŋ˨˦"],

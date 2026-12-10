@@ -2036,7 +2036,7 @@ WORDS.love = {
     krc: ["сюймеклик", "syjmekˈlik"],
     ksw: ["အဲၣ်", "ʔɛ"],
     pwo: ["အဲၪ", "ʔai"],
-    lhu: ["haˆ", "hâ"],
+    lhu: ["hàʼ", "hàʔ"],  // Matisoff, English-Lahu Lexicon (2006): love; care for lovingly hàʔ (V); Lahu Bible ha‸ (Hebrews 13:1).
     lis: ["gu-hpa", "ɡupʰa"],
     nxq: ["pieq", "pʰiə˨˩"],
     shn: ["ႁၵ်ႉ", "hak˦˨ˀ"],

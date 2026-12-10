@@ -826,3 +826,18 @@ Left open: thousand myv тёжа (route `strong` rests on resemblance), east zza
 ### yellow
 - `om` kelloo /kelːoː/ → keelloo /keːlːoː/. Source: https://en.wiktionary.org/wiki/kelloo
 
+
+## Follow-up 2026-12-10: Lahu row in one orthography
+
+Owner report: Lahu coffee, orange etc. showed vowels and tone marks apart. Ten `lhu` cells were in the Lahu practical orthography (spacing tone letters ˉ ˇ ˬ ˍ ˆ ‸) in a row otherwise written in Matisoff's notation. Tone mapping from Matisoff, English-Lahu Lexicon (2006), Table 4 "Tone Equivalences in Lahu Orthographies", cross-checked with the Lahu Bible (Hebrews 13): ˉ = á (35), ˇ = â (53), ˬ = à (31), ˍ = ā (11), ˆ = âʼ (54), ‸ = àʼ (21).
+
+- orange maˉ cuˉ → màʼ-vá-šī /màʔváʃȉ/ (lexicon "orange; sweet lime")
+- honey pehˇ gʼuiˬ → pɛ̂-g̈ɨ̀ /pɛ̂ɣɯ̀/
+- thanks a-bo-shaˇ → ɔ̀-bo ɨ̄ jâ /ɔ̀bo ɯ̏ dʑâ/ ("thanks a lot!")
+- love haˆ → hàʼ /hàʔ/ (Bible ha‸, Hebrews 13:1)
+- cat maˇ-niˆ → mɛ́-ni /mɛ́ni/
+- wheel gaˉ yaw → gá-yɔ /ɡájɔ/
+- name a-meh → ɔ̀-mɛ /ɔ̀mɛ/
+- know šī: IPA ʃī → ʃȉ (row writes tone 11 as ȁ)
+- coffee kaˍ fiˍ: no source found; removed (partial word).
+- hello ô-bo-haˇ: no source found (lexicon, STEDT, Wiktionary, Omniglot); now "—" with unattestedReason `unsourced` and a MODERN_UNSOURCED_ALLOW entry.

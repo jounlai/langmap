@@ -1959,7 +1959,7 @@ WORDS.thanks = {
     krc: ["сау бол", "saw bol"],
     ksw: ["တၢ်ဘျုး", "ta̤˥˨ blɨ˨˩ˀ"],
     pwo: ["စံၭခိးစံၭတၩ", "sə kʰouʔ sə ta"],
-    lhu: ["a-bo-shaˇ", "abôʃâʔ"],
+    lhu: ["ɔ̀-bo ɨ̄ jâ", "ɔ̀bo ɯ̏ dʑâ"],  // Matisoff, English-Lahu Lexicon (2006): thanks a lot! ɔ̀-bo ɨ̄ jâ (ɔ̀-bo 'favor worthy of thanks').
     lis: ["ti-tu", "titu"],
     nxq: ["jjuq jjuq", "dʑɯ˨˩dʑɯ˨˩"],
     shn: ["ၶွပ်ႈၸႂ်", "kʰɔp˧˨ tsaɰ˨˦"],

@@ -823,7 +823,7 @@ WORDS.know = {
     lbe: ["кӏулну бикӏан", "kʼulnu bikʼan"],  // lexibank IDS.
     lez: ["чир хьун", "tʃir xun"],  // lexibank IDS/northeuralex.
     lg: ["okumanya", "okumaɲa"],  // Appendix:Bantu Swadesh lists; lexibank grollemundbantu JE15; tls.
-    lhu: ["šī", "ʃī"],  // STEDT Matisoff 74 / 85.
+    lhu: ["šī", "ʃȉ"],  // STEDT Matisoff 74 / 85.
     lic: ["khu:ŋ1 gweɯ1", "kʰuːŋ˥˧ ɡweɯ˥˧"],  // ABVD (lexibank/abvd CLDF).
     lij: ["savéi", "saˈvej"],  // Wiktionary (kaikki) + Saenko.
     liv: ["tīedõ", "ˈtiːɛdə"],  // NorthEuraLex + ASJP.

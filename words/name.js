@@ -2126,7 +2126,7 @@ WORDS.name = {
       krc: ["ат", "at"],
       ksw: ["မံၤ", "mĩ˧"],
       pwo: ["မံၩ့", "meiɴ"],
-      lhu: ["a-meh", "à mɛ"],
+      lhu: ["ɔ̀-mɛ", "ɔ̀mɛ"],  // Matisoff, English-Lahu Lexicon (2006): a name ɔ̀-mɛ (N).
       lis: ["myi", "mi˧˧"],
       nxq: ["miq", "mi˨˩"],  // Pinson, Naxi-Chinese-English Dictionary (webonary.org/naxi): miq /mi21/ 名字 'name'. The cell had held mei /me33/ 母亲 'mother' — the row's own mother cell, one entry away in the same dictionary.
       shn: ["ၸိုဝ်ႈ", "tsɯː˧˨"],

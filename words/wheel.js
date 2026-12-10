@@ -1745,7 +1745,7 @@ WORDS.wheel = {
     zap: ["rueeda", "ɾweːda"],
     cnh: ["kekual", "kekual"],
     bdq: ["tang-wang", "taːŋ waːŋ"],
-    lhu: ["gaˉ yaw", "ɡa jɔ"],
+    lhu: ["gá-yɔ", "ɡájɔ"],  // Matisoff, English-Lahu Lexicon (2006): revolving part; wheel; tire; gear gá-yɔ ~ gá-ywɛ.
     sip: ["འཁོར་ལོ", "kʰorlo"],
     bbo: ["pinii", "piniː"],
     toj: ["rweda", "rweda"],

@@ -2019,7 +2019,7 @@ WORDS.honey = {
     her: ["ouitji", "ouitʃi"],
     bru: ["dỡq khĩal", "dɤʔ kʰial"],
     cnh: ["khuaihliti", "kʰuaihliti"],
-    lhu: ["pehˇ gʼuiˬ", "pɛʔɣɯ"],
+    lhu: ["pɛ̂-g̈ɨ̀", "pɛ̂ɣɯ̀"],  // Matisoff, English-Lahu Lexicon (2006): honey ("bee-juice") pɛ̂-g̈ɨ̀.
     rwk: ["uki", "uki"],
     iso: ["ọnyọ", "ɔɲɔ"],
     bzj: ["honi", "honi"],

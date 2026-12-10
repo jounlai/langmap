@@ -1032,6 +1032,9 @@ for (const code of codes) {
             // after any harvest, because a stale entry silently licenses a marker
             // nobody is still looking for.
             const MODERN_UNSOURCED_ALLOW = {
+                // lhu hello (2026-12-10): Matisoff's English-Lahu Lexicon (2006), STEDT, Wiktionary and
+                // Omniglot give no greeting; the old ô-bo-haˇ had no source and its IPA disagreed with it.
+                lhu: new Set(['hello']),
                 szy: new Set(['chocolate']),   // r109: wrong cell removed; no sourced form found
                 ain: new Set(['wheel']),   // r106: wrong cell removed; no sourced form found
                 tus: new Set(['tree', 'star', 'mother', 'moon', 'drink', 'eat', 'hello']),   // r106: wrong cell removed; no sourced form found

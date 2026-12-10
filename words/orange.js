@@ -902,7 +902,7 @@ WORDS.orange = {
     krc: ["апельсин", ""],
     njo: ["jemben", "tʃemben"], // was ["jemben", "dʒemben"] (vi dialect rules 2026-10-06)
     za: ["makdoengj", ""],
-    lhu: ["maˉ cuˉ", ""],
+    lhu: ["màʼ-vá-šī", "màʔváʃȉ"],  // Matisoff, English-Lahu Lexicon (2006): orange; sweet lime [Citrus sinensis] màʔ-vá(n)=šī; šī 'fruit'.
     quy: ["naranja", ""],
     blk: ["မောက်ꩻစောက်ꩻရာႏ", ""],
     qu: ["naranja", ""],

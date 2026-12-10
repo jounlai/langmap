@@ -1383,7 +1383,7 @@ NAMES.margaret = {
     el:  { form:'Μαργαρίτα', rom:'Margaríta', ipa:'marɣaˈrita', freq:'common', note:{en:'the original',ja:'原形'} },
     ro:  { form:'Margareta', rom:'Margareta', ipa:'marɡaˈreta', freq:'common', people:['Margareta of Romania'] },
     hr:  { form:'Margareta', rom:'Margareta', ipa:'ˈmarɡareta', freq:'moderate' },
-    ko:  { form:'마르가리타', rom:'Margarita', ipa:'ma.ɾɯ.ɡa.ɾi.tʰa', freq:'rare', note:{en:'Catholic baptismal name',ja:'カトリックの洗礼名'} },
+    ko:  { form:'마르가리타', rom:'Mareugarita', ipa:'ma.ɾɯ.ɡa.ɾi.tʰa', freq:'rare', note:{en:'Catholic baptismal name',ja:'カトリックの洗礼名'} },
   },
   tree:{
     margarites:  { label:'Margarítēs / Margaríta', script:'μαργαρίτης', lang:{en:'Greek',ja:'ギリシャ語'} },

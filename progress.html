@@ -157,6 +157,8 @@
         /* #1a73e8 on the #f0f2f5 page was 4.0:1 (axe, r05); the changelog's link colour is 4.8:1. */
         .prog .back { display: inline-block; margin: 0 0 12px; color: #0366d6; text-decoration: none; font-size: 14px; }
         .prog .back:hover { text-decoration: underline; }
+        /* Phone tap targets: the chips were 25px and the back link 16px tall. */
+        @media (max-width: 480px) { .chip { padding: 8px 12px; } .prog .back { padding: 8px 0; margin-bottom: 4px; } }
 </style>
 </head>
 <body>
@@ -217,7 +219,7 @@
         <p class="lead" style="margin-top:22px" id="foot"></p>
     </main>
 
-    <script src="progress_data.js?v=875"></script>
+    <script src="progress_data.js?v=876"></script>
     <script>
     (function () {
         'use strict';

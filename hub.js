@@ -91,7 +91,7 @@
         el('hub-maps').innerHTML = maps.map(function (m) {
             return '<a class="hub-map ' + m[1] + '" href="' + m[0] + '"><span class="m-ico" aria-hidden="true">' + m[2] + '</span>'
                 + '<span class="m-name">' + esc(m[3]) + '</span><span class="m-desc">' + esc(m[4]) + '</span>'
-                + (m[5] ? '<span class="m-num">' + esc(m[5]) + '</span>' : '') + '<span class="m-bg" aria-hidden="true">' + m[2] + '</span></a>';
+                + (m[5] ? '<span class="m-num">' + m[5].split(' · ').map(function (p) { return '<span class="m-p">' + esc(p) + '</span>'; }).join(' · ') + '</span>' : '') + '<span class="m-bg" aria-hidden="true">' + m[2] + '</span></a>';
         }).join('');
     }
 
@@ -103,7 +103,7 @@
             + '<span class="c-big" aria-hidden="true">' + D.words[w] + '</span><span class="c-t">' + esc(wl(w)) + '</span>'
             + '<span class="c-btn">' + esc(s('open')) + '</span></a>';
         if (ch) h += '<a class="hub-card" href="hanmap.html#w=' + encodeURIComponent(ch) + '"><span class="c-k">' + esc(s('cod')) + '</span>'
-            + '<span class="c-big c-han" lang="zh-Hant">' + esc(ch) + '</span><span class="c-s" lang="en">' + esc((D.hanGloss || {})[ch] || '') + '</span>'
+            + '<span class="c-big c-han" lang="zh-Hant">' + esc(ch) + '</span><span class="c-s"' + (I.han && I.han[ch] ? '' : ' lang="en"') + '>' + esc((I.han && I.han[ch]) || (D.hanGloss || {})[ch] || '') + '</span>'
             + '<span class="c-btn">' + esc(s('open')) + '</span></a>';
         if (art) h += '<a class="hub-card" href="' + '/' + ui + '/trivia/' + encodeURIComponent(art.id) + '"><span class="c-k">' + esc(s('rod')) + '</span>'
             + '<span class="c-big" aria-hidden="true">' + art.i + '</span><span class="c-t">' + esc((I.trivia && I.trivia[art.id]) || art.id) + '</span></a>';
@@ -165,8 +165,8 @@
             if (a.indexOf(q) >= 0 || b.indexOf(q) >= 0) hits.push({ s: a.indexOf(q) === 0 || b.indexOf(q) === 0 ? 0 : 1, h: 'wordmap.html#w=' + encodeURIComponent(id), e: D.words[id], t: wl(id), k: navLabel('word') });
         });
         (D.han || []).forEach(function (ch) {
-            var g = fold((D.hanGloss || {})[ch]);
-            if (ch === q || (q.length > 2 && g.indexOf(q) >= 0)) hits.push({ s: ch === q ? 0 : 2, h: 'hanmap.html#w=' + encodeURIComponent(ch), e: ch, t: (D.hanGloss || {})[ch] || ch, k: navLabel('han') });
+            var lg = (I.han && I.han[ch]) || (D.hanGloss || {})[ch] || '', g = fold(lg) + '\n' + fold((D.hanGloss || {})[ch]);
+            if (ch === q || ((q.length > 2 || /[^\x00-\x7f]/.test(q)) && g.indexOf(q) >= 0)) hits.push({ s: ch === q ? 0 : 2, h: 'hanmap.html#w=' + encodeURIComponent(ch), e: ch, t: lg || ch, k: navLabel('han') });
         });
         (D.trivia || []).forEach(function (a) {
             var t = (I.trivia && I.trivia[a.id]) || '';

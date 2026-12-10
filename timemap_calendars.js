@@ -336,7 +336,7 @@
     const KICHE_NUM = ["Jun","Keb'","Oxib'","Kajib'","Job'","Waqib'","Wuqub'","Wajxaqib'","B'elejeb'","Lajuj","Junlajuj","Kablajuj","Oxlajuj"];
     const KU_MONTHS = ['خاکەلێوە','گوڵان','جۆزەردان','پووشپەڕ','گەلاوێژ','خەرمانان','ڕەزبەر','گەڵاڕێزان','سەرماوەز','بەفرانبار','ڕێبەندان','ڕەشەمە'];
     const NP_MONTHS = ['बैशाख','जेठ','असार','साउन','भदौ','असोज','कात्तिक','मंसिर','पुस','माघ','फागुन','चैत'];
-    const BAHAI_FA = ['بهاء','جلال','جمال','عظمت','نور','رحمت','کلمات','کمال','اسماء','عزّت','مشیّت','علم','قدرت','قول','مسائل','شرف','سلطان','ملک','ایّام‌ها','علاء'];
+    const BAHAI_FA = ['بهاء','جلال','جمال','عظمت','نور','رحمت','کلمات','کمال','اسماء','عزّت','مشیّت','علم','قدرت','قول','مسائل','شرف','سلطان','ملک','ایّام هاء','علاء'];
     const BAHAI_LAT = ['Bahá','Jalál','Jamál','ʻAẓamat','Núr','Raḥmat','Kalimát','Kamál','Asmáʼ','ʻIzzat','Mashíyyat','ʻIlm','Qudrat','Qawl','Masáʼil','Sharaf','Sulṭán','Mulk','Ayyám-i-Há','ʻAláʼ'];
     const PARSI_ROJ = ['Hormazd','Bahman','Ardibehesht','Shehrevar','Aspandad','Khordad','Amardad','Dae-pa-Adar','Adar','Avan','Khorshed','Mohor','Tir','Gosh','Dae-pa-Meher',
                        'Meher','Srosh','Rashne','Fravardin','Behram','Ram','Govad','Dae-pa-Din','Din','Ashishvangh','Ashtad','Asman','Zamyad','Mareshpand','Aneran'];
@@ -622,7 +622,7 @@
     // e.g. 2026 = མེ་ཕོ་རྟ་ལོ (fire-male-horse year)
     const tibYearName = Y => { const i = cycleIdx(Y); return TIB_ELEM[(i % 10) >> 1] + '་' + (i % 2 ? 'མོ' : 'ཕོ') + '་' + TIB_ANIMAL[i % 12] + '་ལོ'; };
     const MN_COLOUR = ['Хөх', 'Улаан', 'Шар', 'Цагаан', 'Хар'];     // wood, fire, earth, iron, water
-    const MN_COLOUR_F = ['Хөхөгчин', 'Улаагчин', 'Шаргачин', 'Цагаагчин', 'Харагчин'];   // the same five in odd (female) years
+    const MN_COLOUR_F = ['Хөхөгчин', 'Улаагчин', 'Шарагчин', 'Цагаагчин', 'Харагчин'];   // the same five in odd (female) years
     const MN_ANIMAL = ['хулганан', 'үхэр', 'бар', 'туулай', 'луу', 'могой', 'морин', 'хонин', 'бичин', 'тахиа', 'нохой', 'гахай'];
     const MM_MONTHS = ['ပဌမဝါဆို', 'တန်ခူး', 'ကဆုန်', 'နယုန်', 'ဝါဆို', 'ဝါခေါင်', 'တော်သလင်း', 'သီတင်းကျွတ်', 'တန်ဆောင်မုန်း', 'နတ်တော်', 'ပြာသို',
                        'တပို့တွဲ', 'တပေါင်း', 'နှောင်းတန်ခူး', 'နှောင်းကဆုန်', 'ဒုတိယဝါဆို'];

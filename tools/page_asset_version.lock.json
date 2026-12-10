@@ -4,24 +4,24 @@
     "hash": "2092b1b8406f07ba"
   },
   "data.js": {
-    "version": 148,
-    "hash": "620f88eb9e51f9ca"
+    "version": 149,
+    "hash": "a9428474adbb9c66"
   },
   "hanmap_data.js": {
-    "version": 235,
-    "hash": "72e95b2ac5f20995"
+    "version": 236,
+    "hash": "b0fd1998b7d331f5"
   },
   "hanmap_trivia_rt/base.js": {
     "version": 78,
     "hash": "f2e421a02d82c176"
   },
   "hub.js": {
-    "version": 6,
-    "hash": "7d84723442d1a649"
+    "version": 7,
+    "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 20,
-    "hash": "e221ae91fd1502e6"
+    "version": 22,
+    "hash": "f7fd02bcaddafcde"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -92,8 +92,8 @@
     "hash": "c74e7f808112d7be"
   },
   "namemap_names_ext.js": {
-    "version": 19,
-    "hash": "e5987c9c4e6aab44"
+    "version": 20,
+    "hash": "93c8f408f79ae0b0"
   },
   "namemap_trivia_rt/base.js": {
     "version": 53,
@@ -136,8 +136,8 @@
     "hash": "687382022957af9c"
   },
   "progress_data.js": {
-    "version": 875,
-    "hash": "d791d9e81341c0d4"
+    "version": 876,
+    "hash": "d2c6e7c98529fd9a"
   },
   "pwa.js": {
     "version": 4,
@@ -152,8 +152,8 @@
     "hash": "d7729473bbe4642a"
   },
   "timemap_calendars.js": {
-    "version": 24,
-    "hash": "1f6b91392006ac58"
+    "version": 25,
+    "hash": "78bede9062767ea6"
   },
   "timemap_trivia_rt/base.js": {
     "version": 46,

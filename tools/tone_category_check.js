@@ -214,8 +214,9 @@ const EXCEPTIONS = new Set([
   'yue_hk|八', 'yue_hk|血',
   'yue_mo|八', 'yue_mo|血',
   'yue_ts|耳',
-  // Taishanese 陰入 splits 55/33; 鐵 is het 33 in MCPDict 台山 and Wiktionary (2026-10-06)
-  'yue_ts|鐵',
+  // Taishanese 陰入 splits 55/33; 鐵 is het 33 in MCPDict 台山 and Wiktionary (2026-10-06);
+  // 八 is bat1 (33) in Wiktionary's Taishanese reading, like 百 bak1 (review rally 2026-12-10).
+  'yue_ts|鐵', 'yue_ts|八',
   'zh_km|不',
   'zh_lz|無',
   // tier 7 (2026-11-12): source-given irregulars, each re-read in the row's own table.

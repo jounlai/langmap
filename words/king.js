@@ -979,7 +979,7 @@ WORDS.king = {
     id: ["raja", "ˈradʒa"],  // From Malay raja, from Sanskrit rājan.
     ms: ["raja", "ˈradʒa"],  // From Sanskrit rājan.
     hi: ["राजा", "ɾaːdʒaː"],  // Sanskrit rājā, nominative of rājan; the same root as Latin rēx.
-    sa: ["राजन्", "ɾaːdʑɐn"],
+    sa: ["राजा", "ɾaːdʑaː"],
     bn: ["রাজা", "ˈradʒa"],
     ur: ["راجا", "ɾaːdʒaː"],
     ta: ["மன்னன்", "mɐnːɐn"],
@@ -1120,7 +1120,7 @@ WORDS.king = {
     nyn: ["omugabe", "omuɡaβe"],
     nyo: ["omukama", "omukama"],
     mus: ["mēkko", "míkːo"],
-    lmo: ["rex", "rɛʒ"],
+    lmo: ["rè", "rɛ"],
     dsb: ["kral", "kral"],
     kw: ["mytern", "mɪˈtɛrn"],
     mns: ["хо̄н", "χoːn"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
@@ -1245,7 +1245,7 @@ WORDS.king = {
     ofs: ["kening", "ˈkeniŋ"],  // From Proto-Germanic *kuningaz.
     osx: ["kuning", "ˈkuniŋɡ"],  // From Proto-Germanic *kuningaz.
     cu: ["цѣсарь", "tsæsarĭ"],  // From Latin Caesar through Germanic *kaisaraz; translates Greek βασιλεύς in the Gospels.
-    pi: ["राजा", "raːdʒaː"],  // Stem rājan, from Sanskrit rājan.
+    pi: ["राजन्", "raːdʒan"],  // Stem rājan, from Sanskrit rājan.
     pi_edu: ["rājā", "raːdʒaː"],  // Stem rājan, from Sanskrit rājan.
     sa_edu: ["राजा", "ɾaːdʑaː"],  // From Proto-Indo-European *h₃rḗǵs.
     h_vedic: ["राजा", "ɾáːdʑaː"],  // Rigveda rā́jan.

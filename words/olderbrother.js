@@ -689,7 +689,6 @@ WORDS.olderbrother = {
     maz: "unknown",
     saq: "unknown",
     nch: "unknown",
-    sip: "age",
     toj: "age",
     poh: "age",
     ixl: "age",
@@ -1554,7 +1553,6 @@ WORDS.olderbrother = {
     maz: ["cjuarma", "kʰwaɾma"],  // Mazahua cjuarma is 'brother' in the Mazahua New Testament; no source seen says whether there is a separate older-brother word.
     saq: ["lalache", "lalatʃe"],  // Samburu lalache is 'brother' in the Samburu Bible, the counterpart of Maasai ɔlalashɛ; no source seen says whether an older brother has his own word.
     nch: ["noicni", "noˈikni"],  // Huasteca Nahuatl -icni 'brother' (here with no- 'my', like the row's other kin words) is used in the Bible for both the younger Abel and the older Esau.
-    sip: ["ཨ་ཅུ", "atɕu"],  // Sikkimese splits brothers by age: átɕu (or ágja) is an elder brother, pynlo a younger one; tone not marked, as elsewhere in this row.
     toj: ["bʼankil", "ɓankil"],  // Bʼankil is a man's older brother, and also any man somewhat older than oneself; a woman calls her older brother nuʼ, and a younger brother is ʼijtsʼinal (Lenkersdorf).
     poh: ["asbʼees", "asɓeːs"],  // Asbʼees is an older sibling, brother or sister (was 'my older sibling'); a younger one is chaqʼbʼees (Dobbels 2003).
     ixl: ["atzik", "atsik"],  // Ixil atzik is an older sibling (t-atzik 'his/her older sibling', citation form atzika); a younger one is itzʼin (ALMG vocabulary).

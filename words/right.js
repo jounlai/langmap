@@ -1005,7 +1005,7 @@ WORDS.right = {
     eu: ["eskuin", "eskuin"],  // From esku 'hand'.
     be: ["правы", "ˈpravɨ"],
     bn: ["ডান", "ɖan"],
-    bg: ["дясно", "ˈdʲasno"],
+    bg: ["десен", "ˈdɛsɛn"],
     my: ["ညာ", "ɲà"],
     ca: ["dreta", "ˈdɾɛtə"],
     ceb: ["tuo", "ˈtuʔo"],
@@ -1049,7 +1049,7 @@ WORDS.right = {
     lv: ["labais", "ˈlabais"],  // From labs 'good'.
     lt: ["dešinys", "dʲɛʃʲɪˈnʲiːs"],
     lb: ["riets", "ʁiə̯ts"],
-    mk: ["десно", "ˈdɛsnɔ"],  // Route by resemblance to the neighbouring forms (hr); no etymology of its own.
+    mk: ["десен", "ˈdɛsɛn"],  // Route by resemblance to the neighbouring forms (hr); no etymology of its own.
     ms: ["kanan", "kanan"],
     ml: ["വലത്", "ʋalad̪ɨ"],  // Cognate with Tamil வலது valatu and Kannada ಬಲ bala (Wiktionary).
     mt: ["lemin", "lɛˈmiːn"],
@@ -1120,7 +1120,7 @@ WORDS.right = {
     aln: ["djathtë", "djaθtə"],
     hr: ["desni", "děsniː"],
     no: ["høyre", "ˈhœjrə"],  // Comparative of a word for 'handy'.
-    nn: ["høyre", "ˈhœjrə"],  // Comparative of a word for 'handy'.
+    nn: ["høgre", "ˈhœɡrə"],  // Comparative of a word for 'handy'.
     en: ["right", "ɹaɪt"],
     br: ["dehoù", "ˈdɛhu"],  // Welsh de page gives Breton dehou as a cognate from *dexswos 'right'; no source for 'south' in Breton.
     cv: ["сылтӑм", "ˈsɯltəm"],
@@ -1532,7 +1532,7 @@ WORDS.right = {
     it_dan: ["destro", "ˈdɛstro"],
     mga: ["dess", "dʲes"],
     ohu: ["jobb", "jobː"],
-    orv: ["десныи", "desnɨj"],
+    orv: ["деснъ", "ˈdesnŭ"],
     ak: ["nifa", "nifa"],
     dag: ["nudirigu", "nudiriɡu"],  // The right hand; it also names the south.
     deg: ["ụḅavi", "ʊɓəvi"],
@@ -1731,7 +1731,7 @@ WORDS.right = {
     nzi: ["fema", "fema"],
     cnh: ["orhlei", "orhlei"],
     efi: ["nnasia", "n̩nasia"],
-    gcf: ["dwat", "dwat"],
+    gcf: ["dwèt", "dwɛt"],
     lun: ["chidiilu", "tʃidiːlu"],  // The eating hand, from kudya 'to eat'.
     tsz: ["jurhijkandani", "xuɽixkandani"],
     vmw: ["moono woolopwana", "moːno woːlopwana"],  // The man's side, from mulopwana 'man'.

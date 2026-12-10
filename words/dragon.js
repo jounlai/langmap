@@ -498,7 +498,7 @@ WORDS.dragon = {
     cng: "plain",
     cop: "draco",
     crs: "draco",
-    cv: "draco",
+    cv: "azhdaha",
     en_em: "draco",
     en_sg: "draco",
     gaa: "draco",
@@ -1085,7 +1085,7 @@ WORDS.dragon = {
     cng: ["xuw", "ɕuw"],  // No image is recorded for it, so it counts as a word of its own.
     cop: ["ⲇⲣⲁⲕⲱⲛ", "draˈkoːn"],  // Borrowed from Greek δράκων drákōn; it also means "serpent".
     crs: ["dragon", "draɡɔ̃"],  // From French dragon; the Seychellois Creole Bible (NWT) has gro dragon "great dragon", beside serpan "snake" for the old serpent.
-    cv: ["дракон", "draˈkon"],  // Borrowed from Russian дракон.
+    cv: ["аҫтаха", "aɕtaxa"],  // From Classical Persian اژدها aždahā (Fedotov I:66).
     en_em: ["dragon", "ˈdraɡən"],  // From Old French dragon, from Latin draco; the word of the 1611 King James Bible.
     en_sg: ["dragon", "ˈdrɛɡən"],  // From Latin draco, the English word.
     gaa: ["drako", "drako"],  // A loan of the European dragon word (Greek drákōn, Latin draco).

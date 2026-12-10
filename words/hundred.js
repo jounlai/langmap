@@ -1414,7 +1414,7 @@ WORDS.hundred = {
 
     // --- Austronesian ----------------------------------------------------
     jvn: ["satus", "satus"],
-    hil: ["gatos", "ɡaˈtos"],
+    hil: ["gatus", "ɡaˈtus"],
     war: ["gatos", "ɡaˈtos"],
     bik: ["gatos", "ɡaˈtos"],
     fj: ["drau", "ndrau"],
@@ -1835,7 +1835,7 @@ WORDS.hundred = {
     nmf: ["shakha", "ʃakʰə"],   // sha is the hundred, kha this row's own one
     njo: ["noklang", "noklaŋ"],
     nzm: ["heiket", "heiket"],   // hei is the hundred, ket the enclitic one
-    kac: ["tsa", "tsa˧"],
+    kac: ["latsa", "lətsa˧"],
     tsj: ["gya", "ɡʲa"],   // the Tibetan བརྒྱ carried east into Tshangla
     jya: ["pərjɐ", "pərjɐ"],   // the same Tibetan brgya, behind a Gyalrong prefix
     yiz: ["xo", "xo˨˨"],
@@ -1887,7 +1887,7 @@ WORDS.hundred = {
     gld: ["таӈго", "taŋɡo"],
     sjo: ["ᡨᠠᡢᡤᡡ", "taŋɡuː"],
     eve: ["няма", "ɲama"],
-    evn: ["нама", "nama"],
+    evn: ["нямади", "ɲamaːdʒi"],
     yrk: ["юрˮ", "jurʔ"],
     nio: ["дир", "dʲir"],
     sel: ["тон", "ton"],
@@ -2133,7 +2133,7 @@ WORDS.hundred = {
     deg: ["itany isuwon", "itaɲ isuwon"],
     huv: ["akoik miow", "akoik miow"],
     djk: ["ondoo", "ondoː"],
-    kl: ["untritit", "untʁitit"],
+    kl: ["hundredi", "hundʁedi"],
     acu: ["pachak", "patʃak"],
     ame: ["c̈harroch c̈harraʼ", "tʂaɻotʃ tʂaɻaʔ"],
     moh: ["tewenʼniáwe", "tewʌ̃ʔnjáwe"],

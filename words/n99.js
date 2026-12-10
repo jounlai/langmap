@@ -1086,7 +1086,7 @@ WORDS.n99 = {
     nzi: ["abulahɔnla nee ngɔnla", "abulahɔ̃lã neː ŋɡɔ̃lã"],
     nyo: ["kyenda na mwenda", "tʃenda na mwenda"],
     nym: ["makumi kenda na kenda", "makumi kenda na kenda"],
-    nv: ["náhástʼédiindóó baʼaan náhástʼéí", "nɑ́hɑ́stʼétìːntóː pɑ̀ʔɑ̀ːn nɑ́hɑ́stʼéí"], // was ["náhástʼédiindóó baʼaan náhástʼéí", "náhástʼétiːntóː paʔaːn náhástʼéí"] (vi dialect rules 2026-10-06)
+    nv: ["náhástʼédiin dóó baʼąą náhástʼéí", "nɑ́hɑ́stʼétìːn tóː pɑ̀ʔɑ̃̀ː nɑ́hɑ́stʼéí"], // was ["náhástʼédiindóó baʼaan náhástʼéí", "náhástʼétiːntóː paʔaːn náhástʼéí"] (vi dialect rules 2026-10-06)
     nut: ["cảu slíp cảu", "kaw˨˩˧ ɬip˧˥ kaw˨˩˧"],
     nus: ["jiɛn bäŋuan wi̱cdɛ bäŋuan", "ɟiɛn bəŋwan wicdɛ bəŋwan"], // was ["jiɛn bäŋuan wi̱cdɛ bäŋuan", "ɟiɛn bʌŋwan wicdɛ bʌŋwan"] (vi dialect rules 2026-10-06)
     nog: ["токсан тогыз", "toqsan toʁɯz"],
@@ -1267,7 +1267,7 @@ WORDS.n99 = {
     hne: ["निनानबे", "ninaːnbe"],
     mai: ["निनान्नबे", "ninaːnːəbe"],
     bho: ["निनानबे", "ninaːnbe"],
-    pa: ["ਨੜਿੰਨਵੇਂ", "nəɽɪnːʋẽː"],
+    pa: ["ਨੜ੍ਹਿਨਵੇਂ", "nəɽɪn˩ʋẽː"],
     as: ["নিৰানব্বৈ", "niɹanɔbːɔi"],
     si: ["අනූ නවය", "anuː naʋəjə"],
     mr: ["नव्याण्णव", "nəʋjaːɳːəʋ"],

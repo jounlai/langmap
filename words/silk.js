@@ -1592,7 +1592,7 @@ WORDS.silk = {
     xct_litpr: ["དར", "tʰaː"],
     xqa: ["torqu", "torqu"],
     gez: ["ሐሪር", "ħariːr"],
-    orv: ["шелкъ", "ʃelkŭ"],
+    orv: ["шьлкъ", "ʃĭlkŭ"],
     ohu: ["selyem", "ʃɛʎɛm"],
     sog: ["cγnh", "tʃaɣnaː"],
     pal: ["𐭠𐭯𐭫𐭩𐭱𐭥𐭬", "abreːʃom"],

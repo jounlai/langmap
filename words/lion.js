@@ -997,7 +997,7 @@ WORDS.lion = {
     si: ["සිංහයා", "siŋhəjaː"],  // From Sanskrit siṃha.
     sk: ["lev", "ʎev"],  // From Latin leo or Greek leon, directly or through a later language.
     sm: ["leona", "leona"],  // From Latin leo or Greek leon, directly or through a later language.
-    so: ["aar", "aːr"],
+    so: ["libaax", "libaːħ"],
     sq: ["luan", "luˈan"],  // From Latin leo or Greek leon, directly or through a later language.
     srn: ["lew", "lew"],  // From Latin leo or Greek leon, directly or through a later language.
     ssw: ["silo", "silo"],
@@ -1493,7 +1493,7 @@ WORDS.lion = {
     usp: ["koj", "koχ"],  // Also the puma.
     bci: ["asɔmɔli", "asɔmɔli"],
     chy: ["péhpeʼénanóseʼhame", "péhpeʔénanóseʔhame"],  // Literally 'bushy cougar'.
-    co: ["lione", "liˈone"],
+    co: ["lionu", "liˈonu"],
     lua: ["ntambue", "ntambue"],
     mus: ["este-papv", "isti papə"],  // Literally 'person eater'.
     nzi: ["awenade", "awenade"],

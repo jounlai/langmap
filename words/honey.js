@@ -1692,7 +1692,7 @@ WORDS.honey = {
     sva: ["თუ", "tʰu"],
     tsg: ["tunub", "tunub"],
     tet: ["bani-been", "bani-beːn"],
-    trv: ["biyuq walu", "bijuq walu"],
+    trv: ["beyuq", "bejuq"],
     ttj: ["obwoki", "oβwoki"],
     tpn: ["eíra", "eˈiɾa"],
     io: ["mielo", "ˈmi̯elo"],

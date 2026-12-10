@@ -813,7 +813,6 @@ WORDS.tomorrow = {
     lhu: "unknown",
     pwn: "other",
     tay: "plain",
-    bnn: "plain",
     dsh: "plain",
     dur: "plain",
     ixl: "plain",
@@ -906,7 +905,7 @@ WORDS.tomorrow = {
     bor: "plain",
     zdj: "plain",
     luy: "plain",
-    eve: "plain",
+    eve: "morning",
     ude: "morning",
     ja_kg: "morning",
     ja_osa: "morning",
@@ -1845,7 +1844,6 @@ WORDS.tomorrow = {
     lhu: ["šɔ́-pɔ̄", "ʃɔ́pɔ̏"],  // Lahu šɔ́-pɔ̄ is 'tomorrow' (Matisoff); yesterday is a different word, a-nyi (Hebrews 13:8 'aˉ nyi, ya‸ nyi' — yesterday, today).
     pwn: ["nutiaw", "nutiaw"],  // Nutiaw is 'tomorrow' and katiaw 'yesterday': the ILRDF dictionary glosses the shared root tiaw- as 'yesterday', and many villages say nutiav / katiav. The future nu- on that root is filed with Tahitian ānānahi.
     tay: ["suxan", "suxan"],  // Suxan is the Squliq Atayal word for tomorrow; yesterday is a different word, sheraʼ (also hira). No image is recorded for it, so it counts as a word of its own.
-    bnn: ["kutun", "kutun"],  // Kutun (also kutunin) is the Bunun word for tomorrow; yesterday is a different word, takna. No image is recorded for it, so it counts as a word of its own.
     dsh: ["beríka", "bɛɾika"],  // Beríka is the Daasanach word for tomorrow (James 4:13 'beríka yíekaʼ'); yesterday is gefere and the day after tomorrow burgalia. No image is recorded for it, so it counts as a word of its own.
     dur: ["yɔ́gɔ́", "jɔɡɔ"],  // Yɔ́gɔ́ is the Dii word for tomorrow (Matthew 6:34 'moo hȩn yɔ́gɔ́ máa'); yesterday is a different word, ká bán. No image is recorded for it, so it counts as a word of its own.
     ixl: ["qʼejal", "qʼexal"],  // Qʼejal is the Ixil word for tomorrow (Matthew 6:34 'uve' q'ejal'); yesterday is a different word, eʼte. No image is recorded for it, so it counts as a word of its own.
@@ -1913,7 +1911,7 @@ WORDS.tomorrow = {
     lic: ["ɯ3 hau2", "ɯ˩˩ hau˥˥"],  // From the IDS Hlai (Baoting) list (ʔɨ3 hau2; the row writes no initial glottal stop); yesterday is ɯ3 phan3.
     nzm: ["nchuanai", "ntʃuanai"],  // From Marrison's Naga survey, the source of most of this row; yesterday is nzinai.
     ckv: ["temawaR", "təmawaʁ"],  // Kavalan word for 'tomorrow'; 'yesterday' is siRab.
-    pag: ["nabwas", "nabwas"],  // Pangasinan word for tomorrow (Matthew 6:34; James 4:13 natan o nabwas 'today or tomorrow'); yesterday is karuman.
+    pag: ["nabuas", "nabwas"],  // Pangasinan word for tomorrow (Matthew 6:34; James 4:13 natan o nabwas 'today or tomorrow'); yesterday is karuman.
     pam: ["bukas", "bukas"],  // Kapampangan word for tomorrow (Matthew 6:34 aldo bukas; James 4:13); yesterday is napun.
     agt: ["lakwat", "lakwat"],  // Central Cagayan Agta word for tomorrow (Matthew 6:34; James 4:13 arawin ono lakwat 'today or tomorrow').
     grt: ["knal", "knal"],  // No image is recorded for it, so it counts as a word of its own. Yesterday is mejao.
@@ -1938,7 +1936,7 @@ WORDS.tomorrow = {
     bor: ["barogwato", "baɾoɡwato"],  // The word in James 4:13-14 and Luke 13:32 of the Bororo New Testament. No image is recorded for it, so it counts as a word of its own.
     zdj: ["mauɗu", "mauɗu"],  // The Ngazidja word for tomorrow.
     luy: ["muchuli", "mutʃuli"],  // The Luhya word for tomorrow.
-    eve: ["тиминак", "timinak"],  // Even, glossed «завтра».
+    eve: ["тимана", "timana"],  // Even, glossed «завтра».
     ude: ["тимана", "timana"],  // Udege, glossed «завтра»; the same word as Even тимана and Nanai чимана, from Proto-Tungusic *tima 'morning' (Wiktionary, under Nanai).
     ja_kg: ["あいた", "aita"],  // Kagoshima あいた 'tomorrow' (JLect: Kagoshima, Koshikijima). The 大阪弁 dictionary lists あいた as a variant of あした in Kawachi, so it keeps the 'morning' route.
     ja_osa: ["明日", "aɕita"],  // Osaka headword あした (大阪弁 dictionary).

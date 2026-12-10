@@ -1079,7 +1079,7 @@ WORDS.yellow = {
     nv: ["łitso", "ɬɪ̀tsʰò"],
     ne: ["पहेंलो", "pʌɦẽlo"],
     oc: ["jaune", "ˈʒawne"],
-    om: ["kelloo", "kelːoː"],
+    om: ["keelloo", "keːlːoː"],
     os: ["бур", "bur"],
     ps: ["ژېړ", "ʒeɽ"],
     pl: ["żółty", "ˈʐuwtɨ"],

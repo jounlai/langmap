@@ -1527,7 +1527,7 @@ WORDS.snow = {
     tdh: ["फोमु", "pʰomu"],
     lus: ["vur", "vur"],
     dz: ["ཁཝ", "kʰau"],
-    xsr: ["ཁ་བ", "kʰawa"],
+    xsr: ["ཁ་བ", "kʰaː"],
     xkz: ["ka", "ka"],
     sip: ["ཁ་བོ", "kʰau"],
     min: ["salju", "saldʒu"],
@@ -1654,7 +1654,7 @@ WORDS.snow = {
     sga: ["snechtae", "ˈsʲnʲexte"],
     bsk: ["ge", "ɡe"],
     yai: ["wafr", "wafr"],
-    kwk: ["neʼ", "neʔ"],
+    kwk: ["naʼyi", "naʔji"],
     blc: ["pqʼʷ", "pqʷʼ"],
     pcc: ["nail", "nɐi˨˦"],
     squ: ["máḵa7", "maqaʔ"],
@@ -1723,7 +1723,7 @@ WORDS.snow = {
     fra_jer: ["né", "ne"],
     gsw_w: ["Schnee", "ʃneː"],
     huz: ["әᴴз", "ə̃z"],
-    khv: ["иса", "isa"],
+    khv: ["иᴴса", "ĩsa"],
     kjj: ["ккыза", "kːɨza"],
     kqz: ["abas", "abas"],
     lij_t: ["nàive", "ˈnajve"],
@@ -1808,7 +1808,7 @@ WORDS.snow = {
     hil: ["niyebe", "niˈjebe"], // Spanish nieve
     war: ["niyebe", "niˈjebe"], // Spanish nieve
     bik: ["niyebe", "niˈjebe"], // Spanish nieve
-    pam: ["niebe", "ˈnjebe"], // Spanish nieve
+    pam: ["niebi", "ˈnjebi"], // Spanish nieve
     ch: ["niebe", "ˈnjebe"], // Spanish nieve
     tet: ["neve", "ˈnɛvɛ"], // Portuguese neve
     rar: ["kiona", "kiona"], // Greek khiōn via the LMS Bible

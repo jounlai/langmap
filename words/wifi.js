@@ -110,7 +110,7 @@ WORDS.wifi = {
     si: ["වයි-ෆයි", "ʋajifaji"],
 
     // Middle East — Persian and Sorani Kurdish, native spelling = written form.
-    fa: ["وای‌فای", "vɒːjˈfɒːj"],
+    fa: ["وای-فای", "vɒːjˈfɒːj"],
     ckb: ["وای-فای", "wajfaj"],
 
     // "wee-fee" — w-i-f-i read by the language's own letter values.

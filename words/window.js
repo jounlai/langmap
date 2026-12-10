@@ -982,7 +982,7 @@ WORDS.window = {
     ca: ["finestra", "fiˈnestɾə"],
     ceb: ["bintana", "binˈtanaʔ"],
     ce: ["кор", "ˈku̯or"],
-    ckt: ["кʼэргычьын", "qeɹɣətɕˀən"],
+    ckt: ["ӄэргычьын", "qeɹɣətɕˀən"],
     cv: ["чӳрече", "tɕyrʲeˈdʑe"],
     kw: ["fenester", "ˈfɛnɛstɛr"],
     crh: ["pencere", "pendʒere"],
@@ -1170,7 +1170,7 @@ WORDS.window = {
     frr: ["waning", "ˈvanɪŋ"],  // No image is recorded for it, so it counts as a word of its own; Föhr-Amrum says wöning.
     wuu: ["窗", "tsʰɑ̃˥˧"],  // The plain Chinese word 窗; 窗门 is also heard in Shanghai.
     hsn: ["亮窗", "liæn˨˩ tɕʰyæn˧˧"],  // 亮 'bright' plus 窗 'window'; 窗户 is also used.
-    akk: ["𒀊𒌓", "aptu"],  // Possibly borrowed from Sumerian ab 'window, opening'.
+    akk: ["𒀊", "aptu"],  // Possibly borrowed from Sumerian ab 'window, opening'.
     vls: ["veister", "ˈveːstər"],  // From Middle Dutch veinster, from Latin fenestra.
     gcf: ["finèt", "finɛt"],  // From French fenêtre.
     txb: ["𑀧𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑀸𑀗𑁆𑀓𑁆", "patstsaːŋk"],  // Tocharian B patstsāṅk 'window'. No image is recorded for it, so it counts as a word of its own.
@@ -1303,7 +1303,7 @@ WORDS.window = {
     pyu: ["lataw", "ɭataw"],
     sda: ["pentiroan", "pentiroan"],  // 'A place to look out from', from tiro 'to look'.
     ssf: ["paziwat", "paðiwat"],
-    tay: ["tubung", "tubuŋ"],
+    tay: ["nyaway", "ɲawaj"],
     tsu: ["pethʉʼta", "pethɨʔta"],
     acn: ["tʂhaŋ51tɔŋ31", "tʂʰaŋ˥˩tɔŋ˧˩"],
     bgc: ["खिड़की", "kʰɪɽkiː"],
@@ -1517,7 +1517,7 @@ WORDS.window = {
     yle: ["windówa", "wiɳɖowa"],
     bum: ["vundu", "vundu"],
     fon: ["flɛtɛ́li", "flɛtɛ́li"],
-    ig: ["windo", "windo"],
+    ig: ["mpịo", "mpɪo"],
     pot: ["waséchgen", "wasetʃɡən"],
     pqm: ["possiyantehsok", "possijantehsok"],
     rut: ["гъуӏлʼ", "ʁuˤlʲ"],
@@ -1579,7 +1579,7 @@ WORDS.window = {
     tca: ["beü̃tána", "beɨ̃tána"],
     teo: ["edirisa", "edirisa"],
     prk: ["ndaex ndouh nding", "daɯʔ doh diɲ"],
-    rap: ["ventana", "ventana"],  // Spanish loan; Wiktionary also gives hiʻo hare, 'house glass'.
+    rap: ["hiʻo hare", "hiʔo haɾe"],  // Spanish loan; Wiktionary also gives hiʻo hare, 'house glass'.
     ter: ["njánela", "ˈnʒanela"],
     kab: ["ttaq", "tːaq"],
     niu: ["fakamaama", "fakamaama"],

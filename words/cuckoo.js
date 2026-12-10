@@ -682,7 +682,7 @@ WORDS.cuckoo = {
     pt_br: ["cuco", "ˈkuku"],
     ru: ["кукушка", "kʊˈkuʂkə"],
     ar: ["وَقْوَاق", "waqˈwaːq"],
-    he: ["קוּקִיָּה", "kukiˈja"],
+    he: ["קוקייה", "kukiˈja"],
     tr: ["guguk", "ɡuˈɡuk"],
     fa: ["کوکو", "kuːˈkuː"],
     prs: ["کوکو", "kuːˈkuː"],
@@ -699,7 +699,7 @@ WORDS.cuckoo = {
     ckt: ["ӄэӄӄуӄ", "qeqːuq"],
     kpy: ["ӄаккук", "qakkuk"],
     itl: ["ӄэӄуӄ", "qəquq"],
-    ket: ["ӄопӄунь", "qɔpqʊɲ"],
+    ket: ["ӄоӄпунь", "qɔqpʊɲ"],
     my: ["ဥသြ", "ʔṵ θɔ́"],
     km: ["តាវៅ", "taːˈʋɨw"],  // The Asian koel, a cuckoo-family bird; SEAlang describes it as "a bird which resembles a cuckoo". The common cuckoo does not breed in Cambodia.
     lo: ["ນົກກັກກູ", "nok˧ kak˧˥ kuː˩˧"],

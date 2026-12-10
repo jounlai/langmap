@@ -79,7 +79,7 @@ WORDS.wine = {
     xct_litpr: "other",
     tiw: "other",
     ahk: "other",
-    swb: "other",
+    swb: "ie",
     otq: "other",
     win: "other",
     itb: "other",
@@ -222,7 +222,7 @@ WORDS.wine = {
     za: "other",
     chr: "other",
     tsz: "ie",
-    yua: "ie",
+    yua: "other",
     tzh: "ie",
     tzo: "ie",
     gsw_als: "ie",
@@ -1072,7 +1072,7 @@ WORDS.wine = {
     xct_litpr: ["རྒུན་ཆང", "kỹ tɕaŋ"],
     tiw: ["yingwatinga", "jiŋwatiŋa"],
     ahk: ["a gaq dza ui", "a˨˩ɡa̰˨˩dza˥ɯ˥"],
-    swb: ["maji ya zaɓiɓu", "maʒi ja zaɓiɓu"],
+    swb: ["vinyo", "viɲo"],
     otq: ["ixkatꞌafi", "iʃkatʼafi"],
     win: ["haaznį́", "haːzˈnĩ"],
     itb: ["parek", "parɨk"],
@@ -1216,7 +1216,7 @@ WORDS.wine = {
     za: ["laeujmakit", "lau˥maːk˧˥ʔit˥"],
     chr: ["ᎩᎦᎨ ᎠᏗᏔᏍᏗ", "ɡiɡaɡe aditasdi"],
     tsz: ["binu", "ˈbinu"],
-    yua: ["vino", "bino"],
+    yua: ["taliʼ", "taliʔ"],
     tzh: ["vino", "bino"],
     tzo: ["vino", "vino"],
     gsw_als: ["Win", "viːn"],
@@ -1427,7 +1427,7 @@ WORDS.wine = {
     ar_gulf: ["نبيذ", "nabiːð"],
     abv: ["نبيذ", "nabiːð"],
     afb: ["نبيذ", "nabiːð"],
-    acw: ["نبيد", "nibiːd"],
+    acw: ["خمر", "xamur"],
     ar_eg: ["نبيت", "nebiːt"], // was ["نبيذ", "nabiːð"] (vi dialect rules 2026-10-06)
 
     crh: ["şarap", "ʃaˈrap"],
@@ -1583,7 +1583,7 @@ WORDS.wine = {
     ps: ["شراب", "ʃaˈraːb"],
 
     // --- Uralic ---------------------------------------------------------------
-    se: ["viidna", "ˈviːdna"],
+    se: ["viidni", "ˈviːdni"],
     fkv: ["viini", "ˈʋiːni"],
     fit: ["viini", "ˈʋiːni"],
 
@@ -1958,7 +1958,7 @@ WORDS.wine = {
     mos: ["divẽ", "divẽ"],
     dag: ["wain", "wain"],
     kbp: ["vɛɛ", "vɛː"],
-    ee: ["wain", "wain"],
+    ee: ["wein", "wein"],
     gej: ["vɛ̃", "vɛ̃"],
     aja: ["vɛn", "vɛ̃"],
     fon: ["vɛ̌ɛn", "vɛ̌ɛ̃"],

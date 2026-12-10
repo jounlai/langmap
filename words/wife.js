@@ -530,7 +530,6 @@ WORDS.wife = {
     duu: "woman",
     gqu: "own",
     hmn: "woman",
-    ii: "other",
     jio: "own",
     jiu: "woman",
     kdt: "own",
@@ -1493,7 +1492,6 @@ WORDS.wife = {
     duu: ["pɯmɑ", "pɯmɑ"],  // The same word as woman.
     gqu: ["lai44", "lai˦˦"],
     hmn: ["poj niam", "pɔ˥˨ nia˨˩ˀ"],  // The same word as woman.
-    ii: ["ꑮꃀ", "ɕɿ˨˩mo˨˩"],  // ꑮ 'to marry' + ꃀ 'female'.
     jio: ["naːu", "naːu˥˧"],  // The word for a woman is mɯ taːu.
     jiu: ["khɔ44mɔ44", "kʰɔ˦˦mɔ˦˦"],  // The same word as woman.
     kdt: ["nthɛ̤ːl", "ntʰɛːl"],
@@ -1671,7 +1669,7 @@ WORDS.wife = {
     efi: ["n̄wan", "ŋwan"],  // The same word means 'woman'.
     fon: ["asi", "asi"],
     ig: ["nwunye", "ŋʷúɲè"],
-    iso: ["aye", "aje"],
+    iso: ["ayị", "ajɪ"],
     izz: ["nyee", "ɲeː"],
     kbp: ["halʋ", "halʊ"],
     kpe: ["nɛni", "nɛni"],

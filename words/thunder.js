@@ -1414,7 +1414,7 @@ WORDS.thunder = {
     ja_oki: ["雷", "kannai"],  // Kannai is kami 'god' + nai 'sounding', the same build as Japanese kaminari.
     cr: ["ᐱᔦᓯᐤ", "pijeːsiw"],  // Thunder is the Thunderbird itself: piyêsiw means both, and when it thunders the Cree say the Thunderbirds are calling.
     nog: ["коьк гуьрилдев", "køk ɡyrildew"],  // Literally 'the sky's rumbling': коьк 'sky' + гуьрилдев 'rumbling', like Kumyk кёк кёкюрев.
-    xal: ["оһтрһу", "oɣtrɣu"],  // The same word as оһтрһу 'sky, the heavens' (Mongolian огторгуй 'space, the sky'), so thunder bears the sky's name; its sound is оһтрһун дун, 'the sky's voice' (дун 'voice, sound'), and lightning is цәклһн.
+    xal: ["оһтрһун дун", "oɣtrɣun dun"],  // The same word as оһтрһу 'sky, the heavens' (Mongolian огторгуй 'space, the sky'), so thunder bears the sky's name; its sound is оһтрһун дун, 'the sky's voice' (дун 'voice, sound'), and lightning is цәклһн.
     tru: ["ܪܥܕܐ", "raʕdo"],  // Kept apart from barqo, the lightning; Mark 3:17 uses the older Syriac raʕmo for 'sons of thunder'. Route by resemblance to the neighbouring forms (ar(رعد) ar_qur(رعد)); no etymology of its own.
     nzm: ["tingchei", "tiŋtʃei"],  // It shares its first part, ting-, with tingrui 'rain' and tingkai 'wind'.
     toj: ["chawuk", "tʃawuk"],  // Thunder 'rumbles' (b'otoljuk) in the Tojolabal Bible; the flashing is lijpi. Route by resemblance to the neighbouring forms (tzo(chauk)); no etymology of its own.
@@ -1894,7 +1894,7 @@ WORDS.thunder = {
     ik: ["kalluk", "kalːuk"],  // The verb 'to thunder' is kalluk- too.
     mus: ["tenetke", "tinitki"],  // No image is recorded for it, so it counts as a word of its own.
     win: ["kʼoo", "kʼoː"],  // No image is recorded for it, so it counts as a word of its own.
-    alt: ["кӱкӱрт", "kyˈkyrt"],
+    alt: ["кӱркӱреш", "kyrkyˈreʃ"],
     tdd: ["ᥜᥣᥳᥘᥒ", "faː˥˧laŋ˧"],  // ABVD faa5 laŋ6 (its 5 = tone 4)
     guz: ["enkoba", "eŋkoβa"],
     hay: ["enkuba", "eŋkuba"],

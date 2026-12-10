@@ -1051,7 +1051,7 @@ WORDS.sugar = {
     mbc: ["aʔkiʔku", "aʔkiʔku"],
     bto: ["asukar", "aˈsukaɾ"], // was ["asukar", "aˈsukar"] (vi dialect rules 2026-10-06)
     dje: ["sukar", "sukar"],
-    swg: ["Zucker", ""],
+    swg: ["Zuggå", "ˈtsʊɡɐ"],
     pcm: ["sugar", ""],
     tsu: ["sato", "sato"],
     khb: ["ᦀᦾᧉ", "ʔɔj˩˧"],
@@ -1732,7 +1732,7 @@ WORDS.sugar = {
     nap: ["zùccaro", "ˈtsukkərə"],
     scn: ["zuccuru", "ˈtsukkuru"],
     co: ["zuccheru", "ˈdzukkeru"],
-    lij: ["sùcou", "ˈsykɔw"], // was ["sûccao", "ˈsykaw"] (vi dialect rules 2026-10-06)
+    lij: ["sûccou", "ˈsykɔw"], // was ["sûccao", "ˈsykaw"] (vi dialect rules 2026-10-06)
     ca: ["sucre", "ˈsukɾə"],
     gl: ["azucre", "aˈθukɾe"],
     oc: ["sucre", "ˈsykɾe"],

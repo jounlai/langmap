@@ -855,7 +855,7 @@ WORDS.thousand = {
     ar_sd: "alf",
     ko_em: "qian",
     kjb: "mille",
-    yua: "mille",
+    yua: "plain",
     ja_kanbun: "qian",
     crn: "plain",
     din: "plain",
@@ -991,7 +991,7 @@ WORDS.thousand = {
     mrj: ["тӹжем", "tɯʒem"],  // No opened source supports the route.
     mhr: ["тӱжем", "tyʒem"],  // No opened source supports the route.
     mdf: ["тёжянь", "ˈtʲoʒaɲ"],
-    myv: ["тыща", "tɨʃtʃa"],  // Route by resemblance to the neighbouring forms (kpv,koi); no etymology of its own.
+    myv: ["тёжа", "ˈtʲoʒa"],  // Route by resemblance to the neighbouring forms (kpv,koi); no etymology of its own.
     udm: ["сюрс", "ɕurs"],  // From Indo-Iranian.
     kpv: ["сюрс", "ɕurs"],  // From Indo-Iranian.
     koi: ["тысяча", "tɨɕatɕa"],  // From Russian.
@@ -1005,7 +1005,7 @@ WORDS.thousand = {
     ku: ["hezar", "hɛˈzar"],
     os: ["мин", "min"],
     hyw: ["հազար", "hɑˈzɑɾ"],
-    el: ["χίλιοι", "ˈçiʎi"],
+    el: ["χίλια", "ˈçiʎa"],
     aln: ["mijë", "mijə"],
     sr: ["хиљада", "xǐʎada"],
     bs: ["hiljada", "ˈxiʎada"],
@@ -1016,7 +1016,7 @@ WORDS.thousand = {
     uk: ["тисяча", "ˈtɪsʲɐtʃɐ"],
     ru: ["тысяча", "ˈtɨsʲɪtɕə"],
     lt: ["tūkstantis", "ˈtuːkstantʲɪs"],
-    lv: ["tūkstoš", "ˈtuːkstuɔʃ"],
+    lv: ["tūkstotis", "ˈtuːkstuɔtis"],
     is: ["þúsund", "ˈθuːsʏnt"],
     fo: ["túsund", "ˈtʰʉuːsɪn"],
     no: ["tusen", "ˈtʉːsən"],
@@ -1724,7 +1724,7 @@ WORDS.thousand = {
     ar_sd: ["ألف", "ʔalf"],
     ko_em: ["천", "tɕʰən"],
     kjb: ["mil", "mil"],
-    yua: ["mil", "mil"],
+    yua: ["lajunkʼáal tu óoxbaakʼ", "lahunkʼaːl tu oːʃbaːkʼ"],
     ja_kanbun: ["千", "seɴ"],
     crn: ["viʼiraʼa", "βiʔiɽaʔa"],
     din: ["tiɛm", "tiɛm"],

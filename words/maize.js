@@ -649,7 +649,6 @@ WORDS.maize = {
     luo: "plain",
     mos: "plain",
     nd: "plain",
-    nso: "plain",
     sn: "plain",
     tn: "plain",
     ts: "plain",
@@ -1331,7 +1330,6 @@ WORDS.maize = {
     luo: ["bando", "bando"],
     mos: ["kamaana", "kamaːna"],
     nd: ["umumbu", "umumbu"],
-    nso: ["lefela", "lefela"],
     sn: ["chibage", "tʃibaɡe"],  // No image is recorded for it, so it counts as a word of its own.
     tn: ["mmidi", "mːidi"],
     ts: ["mavele", "maβele"],

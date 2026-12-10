@@ -1119,7 +1119,7 @@ WORDS.bat = {
     guc: ["püsichi", "pɨsitʃi"],  // The Wayuu word for the bat.
     quy: ["masu", "masu"],  // The Ayacucho word; other Quechua varieties say chiñi. Unrelated to ukucha 'mouse' and pisqo 'bird'.
     gor: ["abuhu", "ʔaˈbuhu"],  // The Gorontalo word for the bat. Unrelated to ʔudu 'rat' and buuruŋi 'bird' (ABVD).
-    chy: ["méʼšeoenetsénooʼo", "méʔʃeoenetsénoːʔo"],  // The Cheyenne word for the bat.
+    chy: ["méšenonetsénóne", "méʃenonetsénóne"],  // The Cheyenne word for the bat.
     xct: ["ཕ་ཝང", "pʰawaŋ"],  // The Tibetan word for the bat. Unrelated to བྱི་བ 'mouse' and བྱ 'bird'.
     shn: ["မိင်ႇ", "miŋ˩"],  // The Shan word for the bat. No image is recorded for it, so it counts as a word of its own.
     rif: ["ⵍⵡⴻⴹⵡⴰⴹ", "rwəðˤwaðˤ"],  // The Tarifit word, used in the Bible for the bat of Leviticus 11:19. No image is recorded for it, so it counts as a word of its own.
@@ -1473,7 +1473,7 @@ WORDS.bat = {
     lis: ["wa-la", "uɑ˧˩lɑ˧˩"],  // Sun 1991 (Lisu) uɑ³¹lɑ³¹. Row matches Sun's Lisu 30 of 61. Latin spelling is derived, after the row.
     lhu: ["pò-ngá", "pòŋá"],  // Sun 1991 (Black Lahu) po³¹ŋᴀ³⁵. Tone marks converted using the row's own pairs (53 ^, 31 grave, 35 acute, 21 grave with glottal, 11 macron). Spelling is derived.
     ii: ["ꉌꇑ", "hɛ˧˧lu˨˩"],  // Sun 1991 (Xide Yi) he³³l̩²¹. Yi syllables chosen by me from Unicode names, using the sound-to-syllable pairs in the row (m̩ = MU, he = HXIE, 44 = X, 21 = P); no Yi-script source. Check font and spelling.
-    khb: ["ᦀᦲᦢᦹᧂᧈ", "ʔiː˥ bɯŋ˧˥"],  // IDS 407 (Peiros, Tai Lü), the row's source: ʔi.1 bɨŋ.5.  Tone numbers converted by the row's own pairs (1 ˥, 2 ˥˩, 3 ˩˧, 4 ˩, 5 ˧˥, 6 ˧, 7 ˧˥, 8 ˧, 9 ˧˥). New Tai Lue spelling is derived; the source is Latin.
+    khb: ["ᦀᦲᦰᦢᦹᧂᧈ", "ʔi˥ bɯŋ˧˥"],  // IDS 407 (Peiros, Tai Lü), the row's source: ʔi.1 bɨŋ.5.  Tone numbers converted by the row's own pairs (1 ˥, 2 ˥˩, 3 ˩˧, 4 ˩, 5 ˧˥, 6 ˧, 7 ˧˥, 8 ˧, 9 ˧˥). New Tai Lue spelling is derived; the source is Latin.
     bzh: ["malibeḳ", "mal̪iᵐbəq"],  // "malibek noun fruit bat, flying fox"; IPA from its bracket, k = q respelled ḳ
     roo: ["aatu", "aːtu"],  // "aatu nCF. bat, flying fox, fruit bat"
     jiu: ["pɛ42tɕhi55", "pɛ˦˨tɕʰi˥˥"],  // Sun 1991 (Jinuo) pɛ⁴²tɕhi⁵⁵. Surface and tone letters follow the row's pattern.
@@ -1617,7 +1617,7 @@ WORDS.bat = {
     unr: ["hapu", "hapu"],  // No image is recorded for it, so it counts as a word of its own.
     nez: ["ʼúucʼuc", "ʔúːtsʼuts"],  // No image is recorded.
     gag: ["yarasa", "jaraˈsa"],
-    rm: ["utschè-mezmieur", "utʃɛmɛtsˈmjewr"],  // Literally 'half-mouse bird'.
+    rm: ["utschè mezmieur", "utʃɛ mɛtsˈmjewr"],  // Literally 'half-mouse bird'.
     rup: ["puljiu di noaptea", "ˈpuʎu di ˈno̯aptea"],  // Literally 'the bird of the night'.
     tdd: ["ᥛᥤᥴᥛᥦᥒᥳ", "mi˧˥mɛŋ˥˧"],  // IDS also gives miŋ.5 mɛŋ.4
     guz: ["ekenyamato", "ekeɲamato"],  // the dictionary also has egetaboramato and egesungusama

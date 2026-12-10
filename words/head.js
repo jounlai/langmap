@@ -2020,7 +2020,7 @@ WORDS.head = {
     nn: ["hovud", "ˈhoːvʉ"],
     pcd: ["tiête", "tjɛt"],
     rcf: ["latèt", "latɛt"],
-    pnt: ["κιφάλ", "ciˈfal"],
+    pnt: ["κεφάλιν", "ceˈfalin"],
     cbk: ["cabeza", "kaˈbesa"],
     szl: ["gowa", "ˈɡɔva"],
     sgs: ["galva", "ɡalva"],

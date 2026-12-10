@@ -1073,7 +1073,7 @@ WORDS.butterfly = {
     pa: ["ਤਿਤਲੀ", "ˈtɪtliː"],  // same word as Hindi-Urdu titlī, from Prakrit tittiri- (Turner CDIAL p. 331)
     pjt: ["pinta-pinta", "pintapinta"],  // reduplicated; the dictionary glosses it 'butterfly, moth', so it covers moths too
     qu: ["pillpintu", "piʎˈpintu"],  // covers Lepidoptera generally, i.e. moths as well
-    sat: ["ᱯᱤᱯᱤᱲᱤᱭᱟᱹᱝ", "pipiɽijɔŋ"],  // Ol Chiki spelling varies across sources (ᱯᱤᱯᱲᱤᱚᱝ is also attested); Campbell's 1899 example 'the moth was burnt' shows the word covers moths too
+    sat: ["ᱯᱤᱯᱤᱲᱤᱭᱟᱹᱝ", "pipiɽijəŋ"],  // Ol Chiki spelling varies across sources (ᱯᱤᱯᱲᱤᱚᱝ is also attested); Campbell's 1899 example 'the moth was burnt' shows the word covers moths too
     sr: ["лептир", "lêptiːr"],  // a 19th-century learned coinage from Ancient Greek λεπίς 'scale' + πτερόν 'wing'; covers moths too, which are disambiguated as ноћни лептир 'night butterfly'
     su: ["kukupu", "kukupu"],  // reduplication of kupu, here the reduced type CV-CVCV; Coolsma's gloss shows it covers moths as well ('nachtvlinder, mot')
     tg: ["шапалак", "ʃapalak"],  // covers moths as well (glossed 'бабочка, мотылёк'); the variant шапарак is used as the Tajik Wikipedia headword, and шабпарак in the same dictionaries means 'bat', not 'butterfly'
@@ -1175,7 +1175,7 @@ WORDS.butterfly = {
     ddo: ["кьандилу", "tɬʼandilu"],
     lbe: ["чӏимучӏали", "tʃʼimutʃʼali"],  // Reduplicative tʃʼi-...-tʃʼa-.
     ady: ["хьампӏырашъу", "ħaːmpʼəˈraːʂʷə"],
-    ab: ["аҧарҧалыкь", "apʰarpʰaləkʼʲ"],  // Reduplicated pʰar-pʰal-.
+    ab: ["аԥарԥалыкь", "apʰarpʰaləkʼʲ"],  // Reduplicated pʰar-pʰal-.
     bsk: ["hoólalas", "ˈhoːlalas"],
     kl: ["pakkaluaq", "pakːaluaq"],  // the ordinary word; Ordbogen (2003) gives pakkalugaq unnuarsiooq 'night butterfly' for moth, and Kleinschmidt (1871) marks utsuppaluaq as provincial with paluaq as a short form
     agt: ["lollo", "lolːo"],  // Reduplicated lol-lo.
@@ -1197,7 +1197,7 @@ WORDS.butterfly = {
     haw: ["pulelehua", "pulelehua"],  // IDS also records lepe-lepe-o-hina, a reduplicated form.
     mi: ["pūrerehua", "puːɾeɾehua"],  // Te Aka: 'butterfly, moth', and also the name of the bullroarer; cognate with Hawaiian pulelehua. The older dictionaries' pepe/pēpepe (Williams 1971) is the Proto-Oceanic *bebe word and is listed as a synonym.
     gor: ["alinguwa", "ʔaliˈŋuwa"],  // ACD files it under the PAN prefix *qali-, used for words with a reference to the spirit world
-    pwn: ["pepe", "pəpə"],  // a reduplication, and the dictionary glosses it 'moth; butterfly' — it covers both; Ferrell's older kaliduŋuduŋulʸ (ACD) is not the e-dictionary's word
+    pwn: ["kalidrungudrungulj", "kaɭiɖuŋuɖuŋuʎ"],  // a reduplication, and the dictionary glosses it 'moth; butterfly' — it covers both; Ferrell's older kaliduŋuduŋulʸ (ACD) is not the e-dictionary's word
     ami: ["ʼadipangpang", "ʔaðipaŋpaŋ"],  // reduplicated -pangpang after ʼadi- < PAN *qaNi-/*qali-, the prefix for words touching on the spirit world (ACD)
     kmc: ["ma55 mən323", "ma˥˥ mən˧˨˧"],  // IDS writes the tone numbers after a dot; reformatted to the row's own tone-number surface style (cf. its mok21).
     ha: ["malam-buɗa-littafi", "maːlam buɗa litːaːfiː"],  // a phrase-name, literally 'teacher, open the book' (malam 'teacher' + buɗa 'open' + littafi 'book'), after the opening and closing wings; Newman also records malam buɗa mana littafi
@@ -1296,7 +1296,7 @@ WORDS.butterfly = {
     am: ["ቢራቢሮ", "birrabirro"],  // a reduplication, bira-biro
     sd: ["پوپٽ", "popəʈʊ"],  // masculine noun in -u; Sindhi also uses پتنگ patang for moth-like insects
     zu: ["uvemvane", "uvemˈvaːne"],  // Bryant glosses it 'butterfly; moth, of the larger kinds only', so it covers big moths too
-    ig: ["ulukurubụba", "ulukuɾubʊba"],  // tone marks dropped to match the row's other Igbo cells
+    ig: ["ulukom bụba", "ulukom bʊba"],  // tone marks dropped to match the row's other Igbo cells
     so: ["balanbaalis", "balanbaːlis"],  // Zorc & Osman list three further synonyms (baalalley, baalleybaro, babbisjinni); baalalley is built on baal 'feather, leaf' (review 872)
     xh: ["ibhabhathane", "ibʱabʱaˈtʰaːne"],  // Kropf files it immediately under uku-bhabha 'to flutter like a bird in a trap; to fly'; it covers moths as well as butterflies
     km: ["មេអំបៅ", "meː ʔɑmˈɓaw"],  // first element មេ 'mother, female head'; the same dictionary also records a reduplicated synonym ប្ល៉ាក់ប្ល៉ាត plak-plaat
@@ -1308,11 +1308,11 @@ WORDS.butterfly = {
     pmay: ["*pehpen", "pehpen"],  // a reduplication; reflexes run from Yukatek pepen and Tzeltal pehpen to K'iche' peepeh
     paus: ["*baŋbaŋ", "baŋbaŋ"],  // a reduplication *baŋ-baŋ; ACD glosses it 'butterfly, moth', so it covers moths, and many daughters add the *qali-/kali- prefix (Cebuano ali-baŋbaŋ, Ilokano kuli-baŋbaŋ)
     mixtec: ["tikuva", "tikuβa"],  // other Mixtec varieties use unrelated words: Jamiltepec xicula (which also covers moths), San Juan Colorado tica
-    tzm: ["ⵉⴱⵔⴱⵉⵍⵍⵓ", "ibərbilːu"],  // masculine iberbillu beside a feminine/diminutive tiberbillutt; written in the Latin orthography this row already uses for agḍiḍ and tamellalt
+    tzm: ["ⵉⴱⵍⵉⵍⵍⵉ", "iblilːi"],  // masculine iberbillu beside a feminine/diminutive tiberbillutt; written in the Latin orthography this row already uses for agḍiḍ and tamellalt
     cr: ["ᑲᒫᒪᐠ", "kamaːmak"],  // the diminutive kamâmakos ᑲᒫᒪᑯᐢ is 'small butterfly, moth', so this word is the butterfly proper
     oj: ["memengwaa", "memeŋɡwaː"],
     chr: ["ᎧᎹᎹ", "kʰamaːmã"],  // the same word also means 'elephant'; final syllable is repeated (ka-ma-ma)
-    moh: ["tsiʼktsinén:nawen", "tsiʔktsinéːnawen"],  // its first element tsi'k- is shared with tsi'ks 'fly' and tsi'kskó:wa 'horse fly' in the same list; IPA is my reading of the orthography, not from the source
+    moh: ["tsiktsinón:nawen", "tsiktsinṹːnawen"],  // its first element tsi'k- is shared with tsi'ks 'fly' and tsi'kskó:wa 'horse fly' in the same list; IPA is my reading of the orthography, not from the source
     yua: ["péepen", "peːpen"],  // reduplication, from proto-Mayan *pehpen (Kaufman & Justeson 2003)
     quc: ["pepe", "pepe"],  // reduplication, from proto-Mayan *pehpen; the ALMG vocabulary lists penpen as a second reduplicated variant
     cak: ["palamax", "palamaʃ"],  // Kaqchikel has dropped the pan-Mayan *pehpen word (Kaufman's PMED still records pepe for the Itzapa variety); variants malax / amalax
@@ -1441,7 +1441,7 @@ WORDS.butterfly = {
     bug: ["kalubampa", "kalubampa"],
     pcc: ["mbucmbax", "ɓu˥˧ɓa˧˩"],
     wbm: ["pung piang", "puŋ piaŋ"],
-    zza: ["perperike", "pɛrpɛˈɾike"],
+    zza: ["perperık", "pɛrpɛˈɾɨk"],
     kru: ["पापला", "paːplaː"],
     kok: ["पिसोळें", "piˈsoɭẽ"],
     mzn: ["پاپلی", "pɒːpɪˈli"],
@@ -1484,7 +1484,7 @@ WORDS.butterfly = {
     mk: ["пеперутка", "pɛˈpɛrutka"],
     li: ["kapel", "kaˈpɛl"],
     sc: ["cabagasu", "kabaˈɡazu"],
-    tsg: ["kabaꞌ-kabaꞌ", "kabaʔkabaʔ"],
+    tsg: ["kabakaba", "kabakaba"],
     mdh: ["paro-paro", "paɾoˈpaɾo"],
     ljp: ["halibambang", "halibambaŋ"],
     hoc: ["pampal", "pampal"],
@@ -1564,7 +1564,7 @@ WORDS.butterfly = {
     mic: ["mimiges", "mimikes"],
     apw: ["doolé", "doːlé"],
     alt: ["кӧбӧлӧк", "købøløk"],
-    mwl: ["paxarina", "paʃaˈɾinɐ"],
+    mwl: ["paixarina", "pajʃaˈɾinɐ"],
     pau: ["bangikoi", "baŋiˈkoi"],
     ers: ["nomɑkɑlɛ", "no˧˧mɑ˥˥kɑ˥˥lɛ˥˥"],
     crk: ["ᑲᒫᒪᑯᐢ", "kamaːmakos"],
@@ -1603,7 +1603,7 @@ WORDS.butterfly = {
     chf: ["ajpempem", "ahpempem"],
     gv: ["foillycan", "ˈfolʲəkan"],
     crn: ["átzipaʼu", "ˈatsipaʔu"],
-    crx: ["tsanghoolhtʼah", "tsanɣoːɬtʼah"],
+    crx: ["tsagwelhtʼah", "tsaɡʷeɬtʼah"],
     rm: ["spler", "ʃpler"],
     ame: ["chellpuet̃", "tʃeʎpwetʲ"],
     fax: ["maripoixha", "maɾiˈpoiʒa"],

@@ -946,7 +946,7 @@ WORDS.grandmother = {
     gl: ["avoa", "aˈboa"],  // The Galician word for grandmother. One word for either grandmother.
     be: ["бабуля", "baˈbulʲa"],  // One word for either grandmother.
     cs: ["babička", "ˈbabɪtʃka"],  // One word for either grandmother, also 'old woman'.
-    sk: ["stará mama", "ˈstaraː mama"],  // Literally 'old mother'; one term for either grandmother (babka and babička are synonyms).
+    sk: ["stará matka", "ˈstaraː matka"],  // Literally 'old mother'; one term for either grandmother (babka and babička are synonyms).
     sl: ["babica", "ˈbaːbitsa"],  // One word for either grandmother (also 'midwife'; stara mama is a synonym).
     bg: ["баба", "ˈbabɐ"],  // One word for either grandmother, also 'old woman'.
     lt: ["senelė", "sʲɛˈnʲæːlʲeː"],  // Feminine of senelis 'grandfather'; one word for either grandmother (močiutė is a synonym).
@@ -1182,7 +1182,7 @@ WORDS.grandmother = {
     or: ["ଜେଜେମା", "dʒedʒemaː"],  // Father's mother; the mother's mother is ଆଈ āī.
     mai: ["दादी", "daːdiː"],  // Father's mother; the mother's mother is नानी nānī (Davis 1984; Yadav 2011 also records बाबी babi and आजी aji for a grandmother).
     lua: ["kaku", "kaku"],  // One word for any grandparent, on either side and of either sex.
-    qu: ["hatun mama", "hatun mama"],  // Literally 'big mother' (hatun 'big' + mama 'mother'); Cusco Quechua also says hatucha for the mother's mother, but no source gives the father's-mother term to compare.
+    qu: ["hatun mama", "ˈhatun ˈmama"],  // Literally 'big mother' (hatun 'big' + mama 'mother'); Cusco Quechua also says hatucha for the mother's mother, but no source gives the father's-mother term to compare.
     ln: ["nkɔ́kɔ-mwǎsí", "ŋkɔ́kɔ mwǎsí"],  // Literally 'female grandparent' (nkɔ́kɔ 'grandparent, ancestor' + mwǎsí 'woman'), used for either grandmother; the grandfather is nkɔ́kɔ-mobáli.
     bm: ["mɔmuso", "mɔmuso"],  // Built on muso 'woman'; mamuso and mamamuso are synonyms.
     st: ["nkgono", "ŋxʊnʊ"],  // Literally 'old mother'; every female relative above the parents' generation, on either side, is nkgono (the grandfather is ntatemoholo).

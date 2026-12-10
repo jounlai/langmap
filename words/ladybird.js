@@ -266,7 +266,6 @@ WORDS.ladybird = {
     gmh: "sun",
     an: "holy",
     fra_jer: "holy",
-    frr: "holy",
     fur: "holy",
     io: "coccinella",
     lij: "other",
@@ -513,11 +512,10 @@ WORDS.ladybird = {
     gmh: ["sunnenkalp", "ˈsunːənkalp"],  // 'Sun calf': sunne 'sun' plus kalp 'calf'.
     an: ["cuqueta de Dios", "kuˈketa de ˈdjos"],
     fra_jer: ["bête du Bouôn Dgieu", "bɛːt dy bwɔ̃ ˈdʒø"],
-    frr: ["goodenshån", "ˈɡoːdənshɔn"],  // God's (gooden) beetle
     fur: ["mariutine", "mariuˈtine"],
     io: ["kocinelo", "kotsiˈnelo"],  // Route by resemblance to the neighbouring forms (Italian coccinella, French coccinelle); no etymology of its own.
     lij: ["dëdê", "deːˈdeː"],
-    nrf: ["bête du Bouôn Dgieu", "bɛːt dy bwɔ̃ dʒø"],
+    nrf: ["vaque du Bouôn Dgieu", "vak dy bwɔ̃ dʒø"],
     oc: ["galineta", "ɡaliˈnetɔ"],
     fit: ["auainpiika", "ˈɑuɑinpiːkɑ"],
     fkv: ["leppäkerttu", "ˈlepːæˌkertːu"],

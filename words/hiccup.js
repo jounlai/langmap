@@ -651,7 +651,7 @@ WORDS.hiccup = {
     ban: ["cekutan", "tʃekutan"],  // Balinese cekutan corresponds to Indonesian cegukan. Route by resemblance to the neighbouring forms (id(cegukan)); no etymology of its own.
     bjn: ["mancigu", "mantʃiɡu"],  // The verb 'to hiccup', formed with the verb prefix man- on cigu, which the dictionary glosses with Indonesian ceguk. Route by resemblance to the neighbouring forms (id(cegukan) jv(ceguken)); no etymology of its own.
     bs: ["štucanje", "ˈʃtutsaːɲɛ"],  // The verbal noun of štucati 'to hiccup'. Štucati imitates the sound.
-    zza: ["zıqık", "zɨˈqɨk"],  // Regional synonyms are zıhrık, zınıkı and hiskık, and to hiccup is zıqık vero amayayış.
+    zza: ["zıqlık", "zɨqˈlɨk"],  // Regional synonyms are zıhrık, zınıkı and hiskık, and to hiccup is zıqık vero amayayış.
     lmo: ["sajuter", "saˈjyter"],  // Milanese; the Lombard Wiktionary also lists sangot (sangut, sangiut) as a synonym, and to have hiccups is havégh i sajuter. From Latin singultus, like Venetian sangiuto.
     ga: ["snag", "sˠn̪ˠaɡ"],  // Tá snag orm 'I have the hiccups'; fail is a synonym, and snag on its own also means a gasp or sob.
     pms: ["sangiut", "saŋˈdʒyt"],  // From Latin singultus, like Italian singhiozzo; the verb is sangiuté or sangiutì.
@@ -792,7 +792,7 @@ WORDS.hiccup = {
     tsi: ["sanʼwa̱x", "sanʔwʌχ"],  // 'Hiccup; have hiccups.'
     mic: ["ejgwit", "etʃkwit"],  // 'He or she hiccups.'
     kl: ["niisorarpoq", "niːsoʁaʁpoq"],  // 'Has the hiccups.'
-    chr: ["ᎤᏩᎫᏩᏍᏗ", "uwaɡuwasdi"],
+    chr: ["ᎤᏩᎫᏯᏍᏗ", "uwaɡujasdi"],
     oj: ["onwaawe", "onwaːwe"],  // 'He or she hiccups.'
     yur: ["cheeekorekʼ", "tʃiːkɔɹekʼ"],  // 'I have hiccups', the first-person form the row uses for verbs.
     mwr: ["हिचकी", "hitʃkiː"],  // Lalas's Rajasthani Sabad Kos, p. 6037, headword hicakī; the same word as Hindi हिचकी.

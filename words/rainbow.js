@@ -1433,7 +1433,7 @@ WORDS.rainbow = {
     atj: ["pisimwapi", "pisimʷapi"],  // The Atikamekw form of Cree pîsimoyâpiy 'sun cord' (pîsim 'sun' + -yâpiy 'cord'); its first part is pisimw 'sun'. Route by resemblance to the neighbouring forms (cr(ᐲᓯᒧᔮᐱᕀ) crk(ᐲᓯᒧᔮᐱᕀ)).
     fai: ["salbalum", "salbalum"],  // The Faiwol word for the rainbow. No image is recorded for it, so it counts as a word of its own.
     chk: ["resim", "resim"],  // The Chuukese word for the rainbow. No image is recorded for it, so it counts as a word of its own.
-    kjh: ["тигір хуры", "tiɡɘr xurɯ"],  // Literally 'the sky's belt': тигір 'sky' + хуры, the possessive of хур 'belt' (Old Turkic kur 'belt, girdle'), like Turkish gökkuşağı; Wiktionary also lists кӱгӱрт чолы 'thunder's road'.
+    kjh: ["кӱгӱрт чолы", "kyɡyrt tʃolɯ"],  // Literally 'the sky's belt': тигір 'sky' + хуры, the possessive of хур 'belt' (Old Turkic kur 'belt, girdle'), like Turkish gökkuşağı; Wiktionary also lists кӱгӱрт чолы 'thunder's road'.
     olo: ["ukonkuari", "ˈukoŋkuari"],  // Literally 'Ukko's bow', after the thunder god Ukko.
     tsu: ["hioyu", "hioju"],  // The Tsou word for the rainbow. No image is recorded for it, so it counts as a word of its own.
     ium: ["jung", "tɕuŋ˧"],  // The same word as jung 'dragon', from Proto-Hmong-Mien *-roŋ, borrowed from Old Chinese 龍 (Wiktionary).
@@ -1522,7 +1522,7 @@ WORDS.rainbow = {
     wo: ["xon", "xɔn"],  // The word both Wolof Bible translations use; Wiktionary also lists ngirwi. No image is recorded for it, so it counts as a word of its own.
     ilo: ["bullalayaw", "bullaˈlajaw"],  // Shares its root with Philippine names for the spirit of the shooting star (Proto-Philippine *bulalákaw, ACD).
     dyu: ["sanmuru", "sanmuru"],  // Literally 'sky knife' (san 'sky' + muru 'knife'), like Bambara sánmùrubílen 'red sky-knife'.
-    ti: ["ቀስተ ደመና", "kʼɐstɐ dɐmmɐna"],  // Literally 'bow of the cloud', as in Amharic ቀስተ ደመና; Wiktionary also lists ቀስተ ደበና, with the Tigrinya word ደበና for cloud.
+    ti: ["ቀስተ ደበና", "kʼɐstɐ dɐbɐna"],  // Literally 'bow of the cloud', as in Amharic ቀስተ ደመና; Wiktionary also lists ቀስተ ደበና, with the Tigrinya word ደበና for cloud.
     mad: ["andhâng", "anɖʱɤŋ"],  // The Madurese word for the rainbow; Kiliaan's dictionary adds that some call a rainbow in the west kokobung. No image is recorded for it, so it counts as a word of its own.
     mos: ["saag-gomtɩʋʋg", "saːɡɡomtɪʊːɡ"],  // The Mooré word for the rainbow, used in every Mooré Bible translation.
     kri: ["rembo", "ˈrembo"],  // From English rainbow, 'rain bow'.
@@ -1584,7 +1584,7 @@ WORDS.rainbow = {
     ses: ["beenegondi", "beːneɡondi"],  // Literally "sky snake" (beene "sky" + gondi "snake", both so used in the same Bible); "ay nʼay beenegondoo daŋ duulawey ra" (Genesis 9:13).
     kqn: ["kakongolo", "kakoŋɡolo"],  // The word the Kaonde New Testament uses for the rainbow, "ku jitanda kwazhokolokele ne kakongolo" (Revelation 4:3) and "ne kakongolo pa mutwe wanji" (10:1); IPA read from the spelling. Route by resemblance to the neighbouring forms (umb(olukongolo)); no etymology of its own.
     pis: ["renbo", "renbo"],  // Borrowed from English rainbow, "rain bow"; Jourdan's dictionary also lists the spelling renbou.
-    dv: ["ވިއްސާރަދުނި", "visːaːɾaduni"],  // Ends in ދުނި "bow"; ވިއްސާރަ is glossed "storm" by Wiktionary, which also lists ވާރެޑުނި, built on ވާރޭ "rain".
+    dv: ["ވާރެޑުނި", "vaːɾeɖuni"],  // Ends in ދުނި "bow"; ވިއްސާރަ is glossed "storm" by Wiktionary, which also lists ވާރެޑުނި, built on ވާރޭ "rain".
     nzi: ["nyangondonle", "ɲaŋɡondonle"],  // The word the Nzema Bible uses for the rainbow, "mebado me nyangondonle ne wɔ anwomanyunlu" (Genesis 9:13); it resembles Twi nyankontɔn. IPA read from the spelling. Route by resemblance to the neighbouring forms (ak(nyankontɔn)); no etymology of its own.
     maw: ["sasuu", "sasuː"],  // Literally 'rain knife' (saa 'rain' + suuwa 'knife'), per Naden's Mampruli dictionary (sasuuwa, plural sasuu), like Bambara alakamuru 'God's knife'; the Mampruli New Testament uses it for the rainbow round the throne (Revelation 4:3) and over the angel (10:1). IPA read from the spelling.
     ote: ["ʼbɛjri", "ʔbɛhɾi"],  // The word the Mezquital Otomi New Testament uses for the rainbow, "ne mi ja ꞌnara ꞌbɛjri ja rá ña̱xu" (Revelation 10:1), also 4:3; IPA read from the spelling. Route by resemblance to the neighbouring forms (otq(ꞌbe̱jni)); no etymology of its own.
@@ -1775,7 +1775,7 @@ WORDS.rainbow = {
     ar_sd: ["هيم", "hiːm"],
     kry: ["tʼəm", "tʼæm"],
     ar_tn: ["قوس قزح", "quːs quzaħ"],
-    tzm: ["ⵜⵉⵙⵍⵉⵜ ⵏ ⵓⵏⵣⴰⵔ", "tislitː unzar"],  // 'The rain's bride.'
+    tzm: ["ⵜⴰⵙⵍⵉⵜ ⵏ ⵓⵏⵥⴰⵕ", "taslit n unzˤarˤ"],  // 'The rain's bride.'
     cu: ["дѫга", "dɔ̃ɡa"],
     es_sgl: ["arco del cielo", "ˈaɾko ðel ˈtsjelo"],
     fro: ["arc del ciel", "ˈark del ˈtsjɛl"],
@@ -1821,7 +1821,7 @@ WORDS.rainbow = {
     trn: ["oʔe", "oʔe"],  // No image is recorded for it, so it counts as a word of its own.
     pmt: ["anuanua", "anuanua"],  // Same word as Tahitian ānuanua.
     sma: ["aatjan joekse", "ˈɑːtʃan ˈjuʌksɛ"],  // Literally 'grandfather's bow'.
-    gcf: ["lawkansyèl", "lawkãsjɛl"],
+    gcf: ["akansyèl", "akãsjɛl"],
     bci: ["nyanngondin", "ɲãŋɡondĩ"],
     bin: ["ikpin amẹ", "ikpĩ amɛ̃"],
     nez: ["wacámyos", "watsámjos"],

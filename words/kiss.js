@@ -314,7 +314,7 @@ WORDS.kiss = {
     kea: "basium",
     yua: "plain",
     xmf: "plain",
-    kjh: "op",
+    kjh: "plain",
     rom: "cumb",
     ltg: "plain",
     rgn: "basium",
@@ -380,7 +380,7 @@ WORDS.kiss = {
     kpv: "plain",
     pnb: "plain",
     sva: "plain",
-    ug: "plain",
+    ug: "bosa",
     azb: "op",
     ssy: "plain",
     tab: "plain",
@@ -402,7 +402,6 @@ WORDS.kiss = {
     yo: "mouth",
     aiw: "plain",
     kg: "basium",
-    ln: "basium",
     luo: "plain",
     so: "plain",
     her: "plain",
@@ -608,9 +607,7 @@ WORDS.kiss = {
     skr: "cumb",
     syl: "smell",
     bor: "plain",
-    alt: "plain",
     egl: "basium",
-    gag: "op",
     li: "kus",
     liv: "plain",
     tdd: "plain",
@@ -775,7 +772,7 @@ WORDS.kiss = {
     en_aave: ["kiss", "kɪs"],
     en_au: ["kiss", "kɪs"],
     de_at: ["Kuss", "kʊs"],
-    gsw: ["Kuss", "kʊs"],
+    gsw: ["Chuss", "xʊs"],
     vmf: ["Kuss", "kʊs"],
     wae: ["Kuss", "kʊs"],
     ksh: ["Kuss", "kʊs"],
@@ -883,7 +880,7 @@ WORDS.kiss = {
     kea: ["beju", "ˈbeʒu"],  // From Portuguese beijo.
     yua: ["tsʼuʼutsʼ", "tsʼuʔutsʼ"],
     xmf: ["ჯუნა", "dʒuna"],
-    kjh: ["ӧбӱс", "øˈbys"],
+    kjh: ["охсаныс", "oxsaˈnɯs"],
     rom: ["ćumi", "tʃumi"],  // Inherited from Sanskrit cumba.
     ltg: ["bučīņs", "ˈbutʃiːnʲs"],
     rgn: ["béṣ", "beːz"],
@@ -949,7 +946,7 @@ WORDS.kiss = {
     kpv: ["ок", "ok"],
     pnb: ["مِٹّھی", "mɪʈːʰiː"],
     sva: ["ლიყჰა̈̄ლ", "liqʼhæːl"],
-    ug: ["سۆيۈش", "søjyʃ"],  // Route by resemblance to Kazakh сүйіс; no etymology of its own.
+    ug: ["بوسە", "boˈsɛ"],  // Route by resemblance to Kazakh сүйіс; no etymology of its own.
     azb: ["اؤپوش", "œˈpyʃ"],
     ssy: ["fugto", "fuɡto"],
     tab: ["мак", "mak"],
@@ -971,7 +968,6 @@ WORDS.kiss = {
     yo: ["ìfẹnukonu", "ìfɛnukonu"],
     aiw: ["sonqa", "ˈsonkʼa"],
     kg: ["beze", "beze"],
-    ln: ["beze", "beze"],  // From French baiser.
     luo: ["nyoth", "ɲoθ"],
     so: ["dhunkasho", "ɖunkaʃo"],
     her: ["oruhupito", "oruhupito"],
@@ -1177,9 +1173,7 @@ WORDS.kiss = {
     skr: ["چُمی", "tʃʊmiː"],
     syl: ["হুংগা", "huŋɡa"],  // The same word as হুংগা- 'to smell': the Sylheti Bible smells a scent with it (geran hungia, Genesis 27:27).
     bor: ["okwabi", "okwabi"],  // No image is recorded.
-    alt: ["окшош", "okˈʃoʃ"],
     egl: ["bèṡ", "bɛːz"],  // From Latin basium, like Italian bacio.
-    gag: ["öpüş", "øˈpyʃ"],
     li: ["kös", "kœs"],
     liv: ["mužīņ", "ˈmuʒiːɲ"],  // No image is recorded for it, so it counts as a word of its own.
     tdd: ["ᥓᥧᥙᥴ", "tsup˧˥"],

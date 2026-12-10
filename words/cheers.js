@@ -229,7 +229,6 @@ WORDS.cheers = {
     wuu: "drain",
     cjy: "drain",
     kk: "health",
-    am: "health",
     bar: "wish",
     sw: "health",
     scn: "health",
@@ -523,7 +522,6 @@ WORDS.cheers = {
     wuu: ["干杯", "kø˥ pɛ˨˩"],  // Literally 'dry the cup', the same toast as Standard Chinese, recorded for Shanghai.
     cjy: ["干杯", "kæ̃˩ pei˩"],  // Literally 'dry the cup', the same toast as Standard Chinese, recorded for Taiyuan.
     kk: ["денсаулығыңыз үшін", "densɑwlɯʁɯŋɯz yʃɪn"],  // Literally 'for your health'; the shorter саулығыңыз үшін is also said.
-    am: ["ለጤናችን", "lətʼenatʃːɨn"],  // Literally 'to our health' (ለ 'to' + ጤና 'health' + -አችን 'our').
     bar: ["Prost", "proːst"],  // The Bavarian short form of Latin prosit 'may it do (you) good'; zum Woi 'to (your) well-being' is also said.
     sw: ["afya", "ˈafja"],  // Afya means 'health' (from Arabic ʿāfiya); maisha marefu 'long life' is also said, and afya is the reply to a sneeze too.
     scn: ["â saluti", "a saluti"],  // Literally 'to health' (â = a + la), like Italian alla salute; cin cin is also heard.

@@ -782,7 +782,7 @@ WORDS.language = {
     luo: "mouth",
     mas: "mouth",
     rn: "tongue",
-    sid: "speech",
+    sid: "mouth",
     tll: "speech",
     tum: "speech",
     xed: "speech",
@@ -1335,7 +1335,7 @@ WORDS.language = {
     sa_edu: ["भाषा", "bʱaːʂaː"],  // From bhāṣ "to speak".
     h_vedic: ["वाक्", "ʋáːk"],  // vāc "speech, voice", the Vedic goddess of speech.
     cop: ["ⲁⲥⲡⲉ", "ˈaspə"],  // From Egyptian jspt "language".
-    arc: ["לִישָׁנָא", "liʃʃaːnaː"],
+    arc: ["לִשָּׁנָא", "liʃʃaːnaː"],
     syc: ["ܠܫܢܐ", "leʃʃaːnaː"],  // Also "tongue".
     sux: ["𒅴", "eme"],  // Also "tongue".
     akk: ["𒇷𒊭𒉡", "liʃaːnu"],  // Also "tongue".
@@ -1373,7 +1373,7 @@ WORDS.language = {
     xht: ["alip", "alip"],  // Also "tongue"; written 𒀀𒇷𒅁.
     xag: ["muz", "muz"],  // Also "tongue".
     osc: ["fangva", "faŋɡwa"],  // Also "tongue"; written 𐌚𐌀𐌍𐌂𐌖𐌀.
-    yug: ["каʼ", "kaʔ"],  // From Proto-Yeniseian *qäʔG.
+    yug: ["ха", "xaː"],  // From Proto-Yeniseian *qäʔG.
     el_kath: ["γλῶσσα", "ˈɣlosa"],  // Also "tongue".
     gmh: ["sprāche", "ˈʃpraːxə"],  // From Old High German sprāhha.
     zh_yuan: ["語", "iu"],
@@ -1493,7 +1493,7 @@ WORDS.language = {
     sva: ["ნინ", "nin"],  // ნინ is also 'tongue'.
     bdq: ["nơ̆r", "nər"],
     pmt: ["re'o", "reo"],
-    bqi: ["زوان", "zuwɒːn"],
+    bqi: ["زوان", "zowɒːn"],
     ruq: ["limbă", "ˈlimbə"],
     doi: ["भाशा", "bʱaːʃaː"],
     zgh: ["ⵜⵓⵜⵍⴰⵢⵜ", "tutlajt"],
@@ -1660,7 +1660,7 @@ WORDS.language = {
     ko_jeju: ["말", "mal"],
     koy: ["kkanaak", "kːanaːk"],
     kpy: ["йилыйил", "jiləjil"],  // The same word as tongue.
-    orh: ["ulgur", "ulɡur"],
+    orh: ["ulguur", "ulɡuːr"],
     txg: ["𘒣", "da˧˥"],
     pnb: ["بولی", "boːliː"],  // From بولݨا 'to speak'.
     yai: ["zivōk", "zivoːk"],
@@ -1710,7 +1710,7 @@ WORDS.language = {
     luo: ["dhok", "ðok"],  // The same word as mouth.
     mas: ["ɛnkutuk", "ɛŋkʊtʊk"],  // Also 'mouth'.
     rn: ["ururimi", "uɾuɾimi"],  // Ururimi is also the tongue.
-    sid: ["qaale", "kʼaːle"],
+    sid: ["afoo", "afoː"],
     tll: ["ɔtɛkɛta", "ɔtɛkɛta"],  // Ɔtɛkɛta is also 'word', from tɛkɛta 'to speak'.
     tum: ["chiyowoyero", "tʃijowojeɾo"],
     xed: ["gwàɗá", "ɡʷàɗá"],
@@ -1876,7 +1876,7 @@ WORDS.language = {
     usp: ["chʼabʼal", "tʃʼaɓal"],
     crn: ["niuucari", "niuːkaɽi"],
     emp: ["bed̶ea", "beɗea"],
-    fud: ["māsau", "maːsau"],
+    fud: ["palalau", "palalau"],
     kln: ["kutit", "kutit"],
     mrq: ["ʻeo", "ʔeo"],
     pau: ["tekoi", "təkoi"],

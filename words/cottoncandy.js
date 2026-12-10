@@ -274,7 +274,7 @@ WORDS.cottoncandy = {
     kn: ["ಬೊಂಬಾಯಿ ಮಿಠಾಯಿ", "bombaːji miʈʰaːji"],  // Literally 'Bombay sweet'.
     te: ["పీచుమిఠాయి", "piːtʃumiʈʰaːji"],  // Literally 'fibre sweet' (పీచు 'plant fibre').
     ta: ["பஞ்சு மிட்டாய்", "pɐɲdʒɯ mɪʈːɑːj"],  // Literally 'cotton candy'.
-    ml: ["പഞ്ഞിമിഠായി", "pɐɲɲimiʈʰaːji"],  // Literally 'cotton candy'.
+    ml: ["പഞ്ഞി മിഠായി", "pɐɲɲi miʈʰaːji"],  // Literally 'cotton candy'.
     th: ["สายไหม", "saːj˩˩˦maj˩˩˦"],  // Literally 'silk thread' (สาย 'string' + ไหม 'silk').
     vi: ["kẹo bông", "kɛw˧˨ʔ ɓəwŋ˧"],  // Literally 'cotton candy'; also kẹo bông gòn.
     vi_s: ["kẹo bông gòn", "kɛw˨˩˨ ɓəwŋ͡m˧ ɣɔŋ˨˩"],  // Literally 'cotton-pad candy' (bông gòn 'cotton pad').

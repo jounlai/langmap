@@ -995,7 +995,7 @@ WORDS.louse = {
     da: ["lus", "luːˀs"],  // Inherited from Proto-Germanic *lūs.
     ro: ["păduche", "pəˈduke"],  // Inherited from Latin *pēduculus.
     eu: ["zorri", "s̻ori"],  // Native Basque word.
-    cy: ["lleuen", "ˈɬəɨ̯ɛn"],  // Singulative of the collective llau 'lice'.
+    cy: ["lleuen", "ˈɬeɨ̯ɛn"],  // Singulative of the collective llau 'lice'.
     ka: ["ტილი", "tʼili"],  // Native Georgian word.
     lzz: ["მტი", "mtʼi"],  // Native Kartvelian word.
     sva: ["ტიშ", "tʼiʃ"],  // Native Kartvelian word.

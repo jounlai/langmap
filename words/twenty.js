@@ -1690,7 +1690,7 @@ WORDS.twenty = {
     tkl: ["luahefulu", "luahefulu"],  // Literally ‘two tens’.
     tob: ["vainte", "vainte"],  // From Spanish veinte.
     gil: ["uabwi", "uabʷi"],  // Ua 'two' plus -bwi 'ten', as in the row's ruabwi 'ninety'.
-    hwc: ["twenny", "twɛni"],
+    hwc: ["twenty", "twɛni"],
     kmu: ["tueti", "tueti"],
     mxv: ["oko", "oko"],
     pcm: ["twenty", "twɛnti"],

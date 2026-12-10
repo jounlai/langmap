@@ -202,7 +202,7 @@ WORDS.soap = {
     sah: "wash",
     yi: "sapo",
     yo: "plain",
-    dsb: "sapo",
+    dsb: "wash",
     en: "sapo",
     fa: "sabun",
     zh: "feizao",
@@ -879,7 +879,7 @@ WORDS.soap = {
     sah: ["мыыла", "mɯːla"],  // From Russian.
     yi: ["זייף", "zɛɪ̯f"],
     yo: ["ọṣẹ", "ɔʃɛ"],
-    dsb: ["zejpa", "ˈzɛjpa"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
+    dsb: ["mydło", "ˈmɨdwɔ"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
     en: ["soap", "səʊp"],
     fa: ["صابون", "sɒːˈbun"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
     zh: ["肥皂", "fei˧˥ tsɑʊ̯˥˩"],  // Named after the honey locust.

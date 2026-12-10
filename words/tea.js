@@ -1346,7 +1346,7 @@ WORDS.tea = {
     oj: ["aniibiish", "aniːbiːʃ"],
     tig: ["ሻሂ", "ʃahi"],
     aa: ["shaahí", "ʃaːhi"], // was ["saahí", "ʃaːhi"] (vi dialect rules 2026-10-06)
-    tzm: ["ⴰⵜⴰⴳ", "ataɡ"],
+    tzm: ["ⴰⵜⴰⵢ", "ataj"],
     zgh: ["ⴰⵜⴰⵢ", "ataj"],
     rif: ["ⴰⵜⴰⵢ", "ataj"],
     nan_ph: ["茶", "te˨˦"],

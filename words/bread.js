@@ -1428,7 +1428,7 @@ WORDS.bread = {
     mwr: ["रोटी", "roːʈiː"],
     nzm: ["tingkukuak", "tiŋkukuak"],
     rkt: ["রুটি", "ruʈi"],
-    sip: ["ཁུའུ", "kʰuː"],
+    sip: ["ཁུར", "kʰuː"],
     thr: ["रोटी", "roːʈiː"],
     ace: ["ruti", "ruti"],
     cnh: ["changreu", "tsʰaŋreu"],

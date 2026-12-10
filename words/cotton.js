@@ -200,7 +200,7 @@ WORDS.cotton = {
     ug: "paxta",
     uk: "treewool",
     ur: "karpasa",
-    vec: "pambak",
+    vec: "qutn",
     vep: "treewool",
     vi: "other",
     vot: "treewool",
@@ -824,7 +824,7 @@ WORDS.cotton = {
     ug: ["پاختا", "pɑχtɑ"],
     uk: ["бавовна", "bɐˈwɔu̯nɐ"],  // Literally 'tree wool', or borrowed from such a word.
     ur: ["کپاس", "kəpaːs"],  // From Sanskrit karpāsa.
-    vec: ["bombàxo", "bomˈbazo"],
+    vec: ["coton", "koˈton"],
     vep: ["puvill", "puvill"],  // Route by resemblance to the neighbouring forms (fi(puuvilla) vot(puuvillõ)); no etymology of its own.
     vi: ["bông", "ɓəwŋ˧"],
     vot: ["puuvillõ", "ˈpuːˌvilːɑ"],  // Literally 'tree wool', or borrowed from such a word.

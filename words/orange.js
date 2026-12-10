@@ -456,7 +456,7 @@ WORDS.orange = {
     el: "portakal",
     nl: "china",
     pl: "naranj",
-    szl: "naranj",
+    szl: "china",
     uk: "china",
     sv: "china",
     no: "china",
@@ -513,7 +513,7 @@ WORDS.orange = {
     mey: "local",
     ar_tn: "portakal",
     ar_sd: "portakal",
-    ti: "portakal",
+    ti: "naranj",
     mt: "naranj",
     ig: "local",
     ha: "local",
@@ -538,7 +538,7 @@ WORDS.orange = {
     is: "china",
     gd: "naranj",
     br: "naranj",
-    nap: "naranj",
+    nap: "portakal",
     scn: "naranj",
     vec: "naranj",
     co: "naranj",
@@ -1232,7 +1232,7 @@ WORDS.orange = {
     el: ["πορτοκάλι", "poɾtoˈkali"],
     nl: ["sinaasappel", "ˈsinaːsɑpəl"],
     pl: ["pomarańcza", "pɔmaˈraɲtʂa"],
-    szl: ["pōmerańcza", "pomɛˈraɲtʂa"], // was ["pōmerańcza", "pɔmɛˈraɲtʂa"] (vi dialect rules 2026-10-06)
+    szl: ["apluzina", "apluˈzina"], // was ["pōmerańcza", "pɔmɛˈraɲtʂa"] (vi dialect rules 2026-10-06)
     uk: ["апельсин", "ɐpelʲˈsɪn"],
     sv: ["apelsin", "apɛlˈsiːn"],
     no: ["appelsin", "ɑpəlˈsiːn"],
@@ -1289,7 +1289,7 @@ WORDS.orange = {
     mey: ["ليمون", "lajmuːn"],
     ar_tn: ["برتقان", "bortɡeːn"], // was ["برتقال", "burtɡaːl"] (vi dialect rules 2026-10-06)
     ar_sd: ["برتقان", "burtuˈɡaːn"],
-    ti: ["ብርቱኳን", "bɨrtukʷan"],
+    ti: ["ኣራንሺ", "ʔaranʃi"],
     mt: ["larinġ", "laˈrɪntʃ"], // was ["larinġ", "laˈrɪndʒ"] (vi dialect rules 2026-10-06)
     ig: ["oroma", "òɾòmá"],
     ha: ["lemu", "lèːmúː"],
@@ -1314,13 +1314,13 @@ WORDS.orange = {
     is: ["appelsína", "ˈahpɛlˌsiːna"], // was ["appelsína", "ˈaʰpɛlˌsiːna"] (vi dialect rules 2026-10-06)
     gd: ["orainds", "ˈɔrɪntʲʃ"], // was ["orainds", "ˈɔɾɛntʃ"] (vi dialect rules 2026-10-06)
     br: ["orañjez", "oˈrãʒɛs"],
-    nap: ["arancia", "aˈrantʃə"],
+    nap: ["purtuallo", "purtuˈallə"],
     scn: ["aranciu", "aˈrantʃu"],
     vec: ["naranza", "naˈraŋsa"],
     co: ["aranciu", "aˈrantʃu"],
     lij: ["çetrón", "seˈtruŋ"], // was ["naranza", "naˈraŋza"] (vi dialect rules 2026-10-06)
     rgn: ["naranza", "naˈraŋza"],
-    egl: ["naranza", "naˈraŋza"],
+    egl: ["mlaranza", "mlaˈraŋθa"],
     frp: ["orenge", "orɛ̃ʒ"],
     ca: ["taronja", "təˈɾɔɲʒə"],
     gl: ["laranxa", "laˈɾanʃa"], // was ["laranxa", "laˈɾaŋʃa"] (vi dialect rules 2026-10-06)
@@ -1433,7 +1433,7 @@ WORDS.orange = {
     mwl: ["lharanja", "ʎaˈɾɐ̃ʒɐ"], // was ["laranja", "laˈɾɐ̃ʒa"] (r29 fix 2026-10-02) // was ["lharanja", "ʎaˈɾɐ̃ʒa"] (vi dialect rules 2026-10-06)
     pnt: ["πορτοκάλ", "portoˈkal"],
     dsb: ["apelsina", "ˈapɛlsina"], // was ["pomerantša", "ˈpɔmɛrantʃa"] (vi dialect rules 2026-10-06)
-    gv: ["oarn", "ɔːrn"],
+    gv: ["oranje", "ˈɔrandʒə"],
     kw: ["owraval", "ɔʊˈraval"], // was ["owraval", "ɔwˈraval"] (vi dialect rules 2026-10-06)
     zza: ["pirteqal", "pɪɾtɛˈqal"],
     hr: ["naranča", "nǎraːntʃa"], // was ["naranča", "ˈnaraɲtʃa"] (vi dialect rules 2026-10-06)

@@ -659,7 +659,7 @@ WORDS.sunflower = {
     gl: ["xirasol", "ʃiɾaˈsol"],  // Xira turns + sol sun; the Real Academia Galega dictionary describes its flower as turning toward the sun, and lists mirasol, catasol and tornasol as synonyms.
     bjn: ["kambang matahari", "kambaŋ matahari"],  // Literally sun flower: kambang flower + matahari sun.
     lmo: ["girasô", "dʒiraˈsu"],  // Gira turns + sô sun, Milanese for the sunflower, as in Italian girasole.
-    zza: ["vıla roci", "vɨla ɾodʒɪ"],  // Literally flower of the sun: vıl flower + -a (ezafe) + roc sun; also written vılaroci.
+    zza: ["vılaroci", "vɨlaɾodʒɪ"],  // Literally flower of the sun: vıl flower + -a (ezafe) + roc sun; also written vılaroci.
     shn: ["မွၵ်ႇဝၢႆႇဝၼ်း", "mɔk˩ waːj˩ wan˥"],  // Literally flower that turns (toward) the sun: မွၵ်ႇ flower + ဝၢႆႇ to turn + ဝၼ်း sun; Shan Wiktionary defines it as the flower that turns whichever way the sun goes.
     ace: ["bungong mata uroe", "buŋoŋ mata uroe"],  // Literally sun flower: bungong flower + mata uroe sun.
     ga: ["lus na gréine", "l̪ˠusˠ n̪ˠə ˈɟɾʲeːnʲə"],  // Literally 'plant of the sun': lus 'plant, herb' + na gréine 'of the sun'.

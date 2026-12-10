@@ -1032,7 +1032,7 @@ WORDS.uncle = {
     ja_heian: ["叔父", "wodi"],
     ko_em: ["삼촌", "samtɕʰon"],  // Mother's brother: 외삼촌.
     bdk: ["эми", "emi"],  // Father's brother; the mother's brother is дайи (daji).
-    bqi: ["آقا", "ɒːɣɒː"],  // Father's brother; mother's brother is حالو.
+    bqi: ["کاکا", "kɒːkɒː"],  // Father's brother; mother's brother is حالو.
     kry: ["tılay", "tɨlaj"],  // mother's brother: xalu
     tig: ["ሑ አብ", "ħu ʔab"],  // Literally 'brother of the father'; the mother’s brother is ሓል.
     tkr: ["эмий", "emij"],  // mother's brother: дайий

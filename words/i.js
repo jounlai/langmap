@@ -1813,7 +1813,7 @@ WORDS.i = {
       smn: ["mun", "mun"],
       sms: ["mon", "ˈmonɐ"],
       sjd: ["мунн", "munː"],
-      vro: ["ma", "mɑ"],
+      vro: ["maq", "mɑʔ"],
       gn: ["che", "ʃe"],
       yrl: ["ixé", "iˈʃe"],
       chr: ["ᎠᏴ", "ajə̃"],

@@ -841,7 +841,7 @@ WORDS.elephant = {
     ckb: ["فیل", "fiːl"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.
     cng: ["ʁlɑŋ bu tɕi", "ʁlɑŋ bu tɕi"],  // Route by resemblance to the neighbouring forms (xct(གླང་པོ་ཆེ)); no etymology of its own.
     co: ["elefante", "eleˈfante"],  // From Greek ἐλέφας through Latin elephantus, directly or through a later language.
-    crh: ["pil", "pil"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.
+    crh: ["fil", "fil"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.
     cs: ["slon", "slon"],  // Slavic slon.
     csb: ["słóń", "swoɲ"],  // Inherited from Proto-Slavic *slonъ.
     cu: ["слонь", "slonĭ"],  // Slavic slon.
@@ -1359,7 +1359,7 @@ WORDS.elephant = {
     kpe: ["sele", "sele"],
     maw: ["wɔbgu", "wɔbɡu"],  // No image is recorded for it, so it counts as a word of its own.
     sus: ["sili", "sili"],
-    nci: ["elefānte", "iliˈpaːnteʔ"],
+    nci: ["elepantli", "eleˈpantɬi"],
     p_sit: ["*m-gwi(y)", "m-ɡwi(j)"],
     psem: ["*pīl-", "piːl"],
     dbq: ["mòtùlùm", "mòtùlùm"],
@@ -1430,7 +1430,7 @@ WORDS.elephant = {
     ach: ["lyec", "ljɛtʃ"],
     kr: ["kə̀mówùn", "kə̀mówùn"],
     bej: ["kwirib", "kʷirib"],
-    ctu: ["elefante", "elefante"],
+    ctu: ["elefanti", "elefanti"],
     toj: ["elefante", "elefante"],
     tzh: ["elefante", "elefante"],
     tzo: ["elefante", "elefante"],

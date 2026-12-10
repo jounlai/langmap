@@ -707,7 +707,6 @@ WORDS.monday = {
     fit: "moon",
     fkv: "moon",
     ie: "moon",
-    krl: "count",
     prg: "after",
     agu: "moon",
     cab: "moon",
@@ -1394,7 +1393,7 @@ WORDS.monday = {
     osa: ["hą́ąpa hpahą́le", "hã́ːpa hpahã́le"],
     djr: ["mandi", "mandi"],  // From English Monday.
     pot: ["ngot gishek", "nɡot ɡiʃək"],  // 'One day.'
-    chr: ["ᏙᏓᏉᏅᎢ", "dodakʷohnə̃i"],
+    chr: ["ᎤᎾᏙᏓᏉᏅᎯ", "unadodakʷonə̃hi"],
     kaw: ["ꦱꦺꦴꦩ", "soma"],  // Old Javanese soma-vāra, translated 'Monday' (Humanding, 797 Śaka); soma alone in the weekday slot elsewhere. The source prints it in Latin letters; the Javanese-script spelling is a transliteration.
     ho: ["Mandei", "mandei"],  // "Monday: Mandei"
     gil: ["Mante", "mante"],  // Bingham "Mante, n. (Eng.) Monday"
@@ -1468,13 +1467,12 @@ WORDS.monday = {
     fit: ["maanantai", "ˈmɑːnɑntɑi"],
     fkv: ["maanantai", "ˈmɑːnɑntɑi"],
     ie: ["lunedí", "luneˈdi"],
-    krl: ["enšiarki", "ˈenʃiɑrki"],
-    prg: ["ponadele", "ˈpanadeːleː"],
+    prg: ["panadīli", "panaˈdiːli"],
     agu: ["luntz", "lunts"],
     cab: ["Leindi", "leindi"],
     mix: ["lonix", "lónìʃ"],  // From Spanish lunes.
     poh: ["luunix", "luːniʃ"],
-    dak: ["Aŋpétu Tȟokáhe", "ãpétu txokáhe"],
+    dak: ["Aŋpetutokaheya", "ãpetutokaheja"],
     ess: ["понедельник", "pɔnjɛdjɛlʲnik"],
     hai: ["Sáng Sg̱wáansang", "sáŋ sɢʷɑ́ːnsaŋ"],
     arn: ["lüne antü", "lɨne antɨ"],

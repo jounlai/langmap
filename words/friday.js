@@ -889,7 +889,7 @@ WORDS.friday = {
     tpi: ["Fraide", "fraide"],  // From English Friday.
     se: ["bearjadat", "ˈpea̯rːjaðaht"],
     sma: ["bearjadahke", "ˈpeærjadahkɛ"],
-    smn: ["perjâdâh", "ˈperjɐdɐh"],
+    smn: ["vástuppeivi", "ˈvæstupːeivi"],
     as: ["শুকুৰবাৰ", "xukuɹbɑɹ"],
     or: ["ଶୁକ୍ରବାର", "sukɾɔbaɾɔ"],
     nn: ["fredag", "ˈfreːdaɡ"],
@@ -1067,7 +1067,7 @@ WORDS.friday = {
     sw: ["Ijumaa", "idʒuˈmaa"],
     lt: ["penktadienis", "pʲɛŋkˈtɑːdʲiɛnʲɪs"],  // penktas 'fifth' + diena 'day'.
     mr: ["शुक्रवार", "ʃukɾəʋaːɾ"],
-    yi: ["פרײטיק", "ˈfraɪ̯tɪk"],
+    yi: ["פֿרײַטיק", "ˈfraɪ̯tɪk"],
     km: ["ថ្ងៃសុក្រ", "tʰŋaj sok"],
     cv: ["эрнекун", "erneˈɡun"],  // эрне 'week' + кун 'day'.
     si: ["සිකුරාදා", "sikuraːdaː"],

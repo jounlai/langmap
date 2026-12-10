@@ -1197,7 +1197,7 @@ WORDS.greece = {
     de_lut: ["Griechenland", "ˈɡriːçənlant"],
     en_em: ["Greece", "ɡriːs"],
     gmh: ["Kriechenlant", "ˈkriə̯xənlant"],  // Krieche 'Greek' plus lant, from Latin Graecus.
-    cu: ["Елада", "elada"],
+    cu: ["Грькꙑ", "ɡrĭkɨ"],
     es_sgl: ["Grecia", "ˈɡɾetsja"],
     fr_class: ["Grèce", "ɡrɛs"],
     it_dan: ["Grecia", "ˈɡrɛtʃa"],

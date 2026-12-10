@@ -1312,7 +1312,7 @@ WORDS.bear = {
     abs: ["beruang", "bəruaŋ"],
     ho: ["bea", "bea"],
     fj: ["bea", "mbea"],
-    mg: ["bera", "ˈbera"], // was ["bera", "beɾa"] (vi dialect rules 2026-10-06)
+    mg: ["orsa", "ˈursa"], // was ["bera", "beɾa"] (vi dialect rules 2026-10-06)
     kha: ["dngiem", "dŋiem"],
     sg: ["urse", "urse"],
     lg: ["eddubu", "edːubu"],
@@ -1967,7 +1967,7 @@ WORDS.bear = {
     mrw: ["barowang", "barowaŋ"],
     ban: ["beruang", "bəruaŋ"],
     ceb: ["oso", "ˈʔoso"], // was ["oso", "ˈoso"] (vi dialect rules 2026-10-06)
-    war: ["uso", "ˈʔuso"], // was ["oso", "ˈoso"] (vi dialect rules 2026-10-06)
+    war: ["oso", "ˈʔoso"], // was ["oso", "ˈoso"] (vi dialect rules 2026-10-06)
     bik: ["oso", "ˈʔoso"],
     pam: ["osu", "ˈosu"],
     ami: ["tomay", "tomaj"],
@@ -1994,7 +1994,7 @@ WORDS.bear = {
     tru: ["ܕܒܐ", "debo"],
     ht: ["lous", "lus"],
     bzj: ["byaa", "bjaː"],
-    pap: ["oso", "ˈoso"], // was ["ber", "ber"] (vi dialect rules 2026-10-06)
+    pap: ["ber", "ber"], // was ["ber", "ber"] (vi dialect rules 2026-10-06)
     mfe: ["lours", "luʁs"], // was ["lours", "lurs"] (vi dialect rules 2026-10-06)
     crs: ["lours", "lurs"],
     jbo: ["cribe", "ˈʃribe"],

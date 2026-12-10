@@ -1002,7 +1002,7 @@ WORDS.mirror = {
     nl: ["spiegel", "ˈspiɣəl"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
     nn: ["spegel", "ˈspeːɡəl"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
     no: ["speil", "spæjl"],  // Route by resemblance to the neighbouring forms (Swedish spegel, Danish spejl); no etymology of its own.
-    nog: ["бийала", "bijala"],
+    nog: ["бияла", "bijala"],
     oc: ["espelh", "esˈpeʎ"],  // Route by resemblance to the neighbouring forms (Catalan espill); no etymology of its own.
     olo: ["zirkalo", "ˈzirkalo"],  // Route by resemblance to the neighbouring forms (Russian зеркало); no etymology of its own.
     or: ["ଆଇନା", "aina"],  // From Persian āyina.
@@ -1077,7 +1077,7 @@ WORDS.mirror = {
     xal: ["толь", "tolʲ"],
     xh: ["isipili", "isipiːli"],
     yi: ["שפּיגל", "ʃpɪɡl̩"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
-    yo: ["digi", "diɡi"],  // Also "glass"; from Baatonum diki.
+    yo: ["dígí", "díɡí"],  // Also "glass"; from Baatonum diki.
     yrl: ["waruá", "waɾuˈwa"],
     yue: ["鏡", "kɛːŋ˧"],  // From Chinese 鏡.
     yur: ["chpeesherʼerhl", "tʃpiʃɚʔɚɬ"],
@@ -1449,7 +1449,7 @@ WORDS.mirror = {
     umb: ["olumuĩlo", "olumuĩlo"],
     ve: ["tshivhoni", "tʃʰivʱoni"],
     fra_jer: ["mitheux", "miˈðø"],
-    lmo: ["spègg", "spɛdʒ"],  // Route by resemblance to the neighbouring forms (Italian specchio, Ligurian spêgio); no etymology of its own.
+    lmo: ["specc", "spɛtʃ"],  // Route by resemblance to the neighbouring forms (Italian specchio, Ligurian spêgio); no etymology of its own.
     acf: ["miwè", "miwɛ"],
     srm: ["sipéi", "sipéi"],
     crs: ["laglas", "laɡlas"],

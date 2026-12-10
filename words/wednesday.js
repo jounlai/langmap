@@ -877,7 +877,7 @@ WORDS.wednesday = {
     as: ["বুধবাৰ", "budbɑɹ"],
     or: ["ବୁଧବାର", "budʱɔbaɾɔ"],
     fy: ["woansdei", "ˈvaːnzdi"],
-    li: ["Goustech", "ˈɣɔustəç"],
+    li: ["goonsdig", "ˈɣoːnsdəx"],
     nn: ["onsdag", "ˈɔnːsdaɡ"],
     fo: ["mikudagur", "ˈmiːkʊˌtɛaːvʊɹ"],
     la: ["diēs Mercuriī", "ˈdiːeːs merˈkuriiː"],

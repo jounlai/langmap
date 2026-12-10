@@ -811,7 +811,7 @@ WORDS.cheese = {
     en_aave: ["cheese", "tʃiːz"],
     en_nz: ["cheese", "tʃiːz"],
     en_au: ["cheese", "tʃiːz"],
-    vmf: ["Käse", "ˈkɛːsə"],
+    vmf: ["Kaas", "kaːs"],
     wae: ["Chääs", "xæːs"],
     ksh: ["Käse", "ˈkɛːzə"],
     smj: ["vuosstá", "ˈvuɔsːta"],
@@ -866,7 +866,7 @@ WORDS.cheese = {
     gmh: ["kæse", "ˈkæːsə"],  // From Old High German kāsi.
     sga: ["cáise", "ˈkaːsʲe"],  // Borrowed from Latin cāseus.
     mga: ["grús", "ɡruːs"],
-    gmy: ["𐀶𐀫", "tuːros"],  // Linear B tu-ro; the same word as Greek τυρός.
+    gmy: ["𐀶𐁊", "turros"],  // Linear B tu-ro; the same word as Greek τυρός.
     xct: ["ཕྱུ་ར", "pʰjura"],
     xct_litpr: ["ཕྱུ་ར", "tɕʰura"],
     es_sgl: ["queso", "ˈkeso"],  // From Latin cāseus.
@@ -991,7 +991,7 @@ WORDS.cheese = {
     el_koi: ["τυρός", "tyˈros"],
     la_late: ["caseus", "ˈkasjos"],
     mn_cn: ["ᠪᠢᠰᠢᠯᠠᠭ", "biʃlɑɡ"],
-    ybe: ["čörmi", "tʃørmi"],  // Borrowed from Tibetan chur ba.
+    ybe: ["čörme", "tʃørme"],  // Borrowed from Tibetan chur ba.
     ban: ["kéju", "kedʒu"],
     bew: ["kéju", "kedʒu"],
     hil: ["keso", "ˈkeso"],
@@ -1003,7 +1003,7 @@ WORDS.cheese = {
     lus: ["bawnghnute khal", "bɔŋhnute kʰal"],
     akk: ["𒂊𒆠𒁺", "eqiːdu"],
     xht: ["witanu", "witanu"],
-    mnc: ["ᠰᡠᠨ ᡳ ᡧᠣᠪᡳᠨ", "sun i ʃobin"],
+    mnc: ["ᡝᠵᡳᡥᡝ", "ədʒixə"],
     abq: ["ашвы", "aʃʷə"],
     aqc: ["муртыла", "murtəla"],
     dar: ["нуси", "nusi"],
@@ -1031,10 +1031,10 @@ WORDS.cheese = {
     rut: ["нисе", "nise"],
     tkr: ["ниссе", "nisːe"],
     udi: ["гъусми", "ʁusmi"],
-    ofs: ["zīse", "ˈtsiːze"],
+    ofs: ["tzīse", "ˈtsiːze"],
     rif: ["ⴽⵉⵙⵓ", "kɪsʊ"],
     siz: ["ʒəbnət", "ʒəbnət"],
-    wo: ["formaas", "fɔrmaːs"],
+    wo: ["foromaas", "fɔrɔmaːs"],
     it_dan: ["formaggio", "forˈmaddʒo"],
     ohu: ["sajt", "ʃɒjt"],
     orv: ["сыръ", "sɨrŭ"],
@@ -1043,7 +1043,7 @@ WORDS.cheese = {
     nci: ["tlatetzāuhtli", "tɬateˈtsaːwtɬi"],
     kr: ["cuku", "tʃuku"],
     luo: ["chis", "tʃis"],  // From English cheese.
-    rw: ["foromaje", "foɾomaʒe"],  // From French fromage.
+    rw: ["ifromaje", "ifɾomaʒe"],  // From French fromage.
     seh: ["kejo", "kedʒo"],
     ts: ["chizi", "tʃʰizi"],
     vmw: ["ekeexo", "ekeːʃo"],

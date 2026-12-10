@@ -1321,7 +1321,7 @@ WORDS.foot = {
     anu: ["tielo", "tielo"],  // Bender's Anywa sketch gives tielo, pl. tiel, and the Anuak Bible uses the one word for the feet Jesus washes and the legs the soldiers break; cöö is the bone.
     aoc: ["pʉta", "pɨta"],  // Koch-Grünberg's Taulipáng vocabulary separates Fuß petá from Bein y-ematá, and Swiggers's Pemón grammar has the same pʉta the Akawaio and Galibi rows carry.
     aoz: ["haef", "haef"],  // Uab Meto body parts take the absolute -f that this row's nakaf and ainaf already show, and Matthew 18:8 prints the pair nimaf 'hand' / haef 'foot'; the same stem is washed at John 13:5, broken at John 19:31-32 with nuif 'bone' at John 19:36 as the control, and stands for the legs like marble pillars at Song of Songs 5:15.
-    apw: ["shikee", "ʃikeː"],  // Western Apache washes shikee and breaks bijád, the same -keeʼ / -jáád pair the Navajo row carries.
+    apw: ["shikeeʼ", "ʃikeːʔ"],  // Western Apache washes shikee and breaks bijád, the same -keeʼ / -jáád pair the Navajo row carries.
     aqc: ["ахъ", "aq"],  // IDS 4-370 and 4-350 both answer ахъ; Aghul’s and Rutul’s neighbours build a foot compound, Archi does not.
     ar: ["قدم", "qadam"],  // Written Standard Arabic splits قدم from ساق; the colloquial رجل, which every spoken dialect row below uses, covers both. The hand row يد likewise stands against ذراع.
     ar_eg: ["رجل", "riɡil"],  // Colloquial Arabic collapses what MSA splits.

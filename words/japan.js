@@ -1077,7 +1077,7 @@ WORDS.japan = {
     st: ["Japane", "dʒapane"],
     ve: ["Dzhapani", "dʒapani"],
     xh: ["iJapan", "idʒapan"],
-    zu: ["iJapane", "idʒaˈpaːne"],
+    zu: ["iJaphani", "idʒaˈpʰaːni"],
     bew: ["Jepang", "dʒəpaŋ"],
     gil: ["Tiaban", "siaban"],  // Taken from English Japan, as Tiaina China and Tiaman Germany.
     wls: ["Saponia", "saponia"],

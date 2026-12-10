@@ -178,7 +178,7 @@ WORDS.snake = {
     fud: "ngata",
     fy: "slang",
     ga: "twist",
-    gag: "other",
+    gag: "crawl",
     gay: "plain",
     gd: "twist",
     gl: "crawl",
@@ -1156,7 +1156,7 @@ WORDS.snake = {
     smj: ["germaj", "ˈɡɛrmɑj"],  // From northeuralex smj germaj.
     bdk: ["йер", "jer"],  // From ids Budukh йер.
     aau: ["sok", "sok"],
-    ab: ["ахьӡымҳәа", "aχʲdzəmχʷa"],
+    ab: ["амаҭ", "amatʼ"],
     abe: ["skog", "skoɡ"],
     abq: ["маты", "matə"],
     abs: ["ular", "ular"],
@@ -1166,7 +1166,7 @@ WORDS.snake = {
     af: ["slang", "slaŋ"],
     agx: ["илан", "ilan"],  // The same Turkic loan as Lezgian илан, from Azerbaijani ilan (Turkic *yï̄lan, from *yï̄l- 'to creep'). Route by resemblance to the neighbouring forms (lez(илан)); no etymology of its own.
     aii: ["ܚܘܘܐ", "ˈxuwːweː"],
-    ak: ["aboateaa", "aboateaa"],
+    ak: ["ɔwɔ", "ɔwɔ"],
     akb: ["ulok", "ulok"],
     am: ["እባብ", "ʔɨbab"],
     ami: ["ʼoner", "ʔonər"],
@@ -1253,7 +1253,7 @@ WORDS.snake = {
     fud: ["gata", "ŋata"],
     fy: ["slang", "slaŋ"],
     ga: ["nathair", "ˈn̪ˠɑhəɾʲ"],  // From Proto-Celtic *natrixs, from a root meaning "to spin, twist".
-    gag: ["balaur", "baˈlaur"],  // Borrowed from Romanian balaur "dragon".
+    gag: ["yılan", "jɯˈlan"],  // General Turkic *yïlan (Wiktionary); balaur is "racer; dragon" (Baskakov 1973).
     gay: ["lipé", "lipe"],
     gd: ["nathair", "ˈn̪ˠahəɾʲ"],  // From Proto-Celtic *natrixs, from a root meaning "to spin, twist".
     gl: ["serpe", "ˈsɛɾpe"],  // A "crawler": from the root *serp- "to creep" (Latin serpēns, Sanskrit sarpa), Turkic *yï̄l- "to creep", or Germanic *snakan "to creep".
@@ -1412,7 +1412,7 @@ WORDS.snake = {
     pl: ["wąż", "vɔw̃ʂ"],
     pon: ["sinek", "sinek"],
     pot: ["gnébêk", "knepʊk"],
-    ppl: ["coat", "ˈkuwat"],
+    ppl: ["kuat", "ˈkuwat"],
     pqm: ["athusoss", "athusoss"],
     prg: ["angis", "anɡis"],
     ps: ["مار", "maːr"],  // Route by resemblance to the neighbouring forms (Persian مار); no etymology of its own.
@@ -1953,7 +1953,7 @@ WORDS.snake = {
     nyo: ["enjoka", "endʒoka"],
     rim: ["joka", "dʒoka"],
     rwk: ["shoka", "ʃoka"],
-    sid: ["hamashsho", "hamaʃːo"],
+    sid: ["hamaso", "hamaso"],
     tll: ["oloyi", "oloji"],  // No image is recorded for it, so it counts as a word of its own.
     xed: ["nàxáɗìk", "nàxáɗìk"],
     kj: ["eyoka", "ejoka"],

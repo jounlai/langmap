@@ -128,7 +128,7 @@ WORDS.saturday = {
     ga: "saturn",
     it: "sabbath",
     ja: "saturn",
-    xal: "sabbath",
+    xal: "saturn",
     krl: "sabbath",
     csb: "sabbath",
     kk: "sabbath",
@@ -218,7 +218,7 @@ WORDS.saturday = {
     se: "wash",
     smn: "wash",
     sms: "plain",
-    sjd: "plain",
+    sjd: "sabbath",
     mrj: "other",
     mhr: "plain",
     mdf: "other",
@@ -830,7 +830,7 @@ WORDS.saturday = {
     ga: ["Satharn", "ˈsˠahəɾˠn̪ˠ"],
     it: ["sabato", "ˈsabato"],
     ja: ["土曜日", "dojoːbi"],
-    xal: ["суббот", "suppot"],
+    xal: ["бембә өдр", "bembæ ødr̩"],
     krl: ["suovatta", "ˈsuovɑtːɑ"],
     csb: ["sobòta", "sɔˈbwɛta"],
     kk: ["сенбі", "senbə"],
@@ -917,10 +917,10 @@ WORDS.saturday = {
     vep: ["sobat", "sobat"],
     sma: ["laavvadahke", "ˈlɑːβːadahkɛ"],  // No opened source supports the route.
     smj: ["lávvodahka", "ˈlavːuɔdɑhkɑ"],  // No opened source supports the route.
-    se: ["lávvordat", "ˈlaːvːɔrtɑh"],
+    se: ["lávvardat", "ˈlaːvːɑrtɑh"],
     smn: ["lávurdâh", "ˈlævurdɐh"],  // Route by resemblance to the neighbouring forms (se); no etymology of its own.
     sms: ["sueʹvet", "ˈsuɛvʲɛt"],  // No opened source supports the route.
-    sjd: ["сӯветҍ", "suːvetʲ"],  // No opened source supports the route.
+    sjd: ["сӯвведҍ", "suːvːedʲ"],  // No opened source supports the route.
     mrj: ["кукшыгечӹ", "kukʃəɣetʃɯ"],  // 'Dry day.'
     mhr: ["шуматкече", "ʃumatketʃe"],  // No opened source supports the route.
     mdf: ["ёткши", "ˈjotkʃi"],

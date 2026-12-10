@@ -992,7 +992,7 @@ WORDS.week = {
     smj: ["vahkko", "ˈvɑhːkuɔ"],  // Route by resemblance to the neighbouring forms (se); no etymology of its own.
     se: ["vahkku", "ˈvɑhkːu"],  // From Norse.
     smn: ["okko", "ˈokːo"],
-    sms: ["niä´t´tel", "ˈniatʲtɛl"],  // No opened source supports the route.
+    sms: ["neäʹttel", "ˈniatʲtɛl"],  // No opened source supports the route.
     sjd: ["не̄дтӭль", "ɲeːdtʲeʎ"],
     mrj: ["ӓрня", "ˈærnja"],
     mhr: ["арня", "arˈɲa"],  // Route by resemblance to the neighbouring forms (udm); no etymology of its own.
@@ -1530,7 +1530,7 @@ WORDS.week = {
     mwr: ["स़तवाड़ौ", "sʰətʋaːɽɔ"],
     shn: ["သတၢင်း", "sʰa˨˦taːŋ˥"],
     swi: ["sin3 ȶhi3", "sin˧˧ ȶʰi˧˧"],
-    wo: ["ayu bés", "aju beːs"],
+    wo: ["ayubés", "ajubeːs"],
     bej: ["asarama", "asarama"],
     wuu_hz: ["礼拜", "li˥˧ pᴇ˦˦˥"],  // 'Worship.'
     wuu_jh: ["星期", "siŋ˧˧˦ dʑi˧˩˧"],

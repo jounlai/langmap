@@ -949,7 +949,7 @@ WORDS.germany = {
     ewo: ["Ndzáman", "ndzáman"],  // Germany in Ewondo; the German language is called nkòbò dzaman in Jehovah's Witness Ewondo publications.
     mhr: ["Немыч Эл", "nemətʃ el"],  // Literally "German land" (немыч "German" + эл "country"); Jehovah's Witness Mari publications use the Russian-type name Германий instead.
     xmf: ["გერმანია", "ɡermania"],  // The same form as Georgian გერმანია; stress left unmarked as in the row's other native words (წყარი).
-    gcf: ["Almagn", "almaɲ"],  // Germany in Guadeloupean Creole as written in Jehovah's Witness publications, a form that matches French Allemagne.
+    gcf: ["Almangn", "almãɲ"],  // Germany in Guadeloupean Creole as written in Jehovah's Witness publications, a form that matches French Allemagne.
     rcf: ["Lalmagn", "lalmaɲ"],  // From French l'Allemagne with the article fused into the name, as in Mauritian Lalmagn; the same publications occasionally write Almagn.
     tzo: ["Alemania", "alemania"],  // The Spanish name, used in Tzotzil with the enclitic -e (ta Alemaniae "in Germany").
     zap: ["Alemania", "alemania"],  // The Spanish name, often with guidxi "town, country" before it (guidxi Alemania).
@@ -1059,7 +1059,7 @@ WORDS.germany = {
     osp: ["Alemaña", "aleˈmaɲa"],
     fra_jer: ["Allémangne", "aleˈmɑ̃ɲ"],
     lmo: ["Germania", "dʒerˈmaɲa"],
-    gcr: ["Lalmagn", "lalmaɲ"],
+    gcr: ["Lanlmangn", "lãlmãɲ"],
     fit: ["Saksa", "ˈsɑksɑ"],
     ie: ["Germania", "ʒerˈmania"],
     uby: ["Alamanŝʷabla", "alamanʃʷabla"],

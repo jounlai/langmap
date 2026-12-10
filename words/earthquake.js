@@ -162,7 +162,7 @@ WORDS.earthquake = {
     nzm: "plain",
     or: "earth",
     ote: "earth",
-    pa: "zalzala",
+    pa: "earth",
     pam: "plain",
     pap: "shake",
     pl: "earth",
@@ -428,7 +428,7 @@ WORDS.earthquake = {
     ssy: "plain",
     tab: "earth",
     udi: "zalzala",
-    zza: "zalzala",
+    zza: "earth",
     de_lut: "earth",
     en_em: "earth",
     gmh: "earth",
@@ -823,7 +823,7 @@ WORDS.earthquake = {
     nzm: ["kagetei", "kaɡetei"],
     or: ["ଭୂମିକମ୍ପ", "bʱumikɔmpɔ"],  // Built on the word for earth or land.
     ote: ["hmämhai", "hmãmhai"],  // Built on the word for earth or land.
-    pa: ["ਜ਼ਲਜ਼ਲਾ", "ˈzəlzəlaː"],  // From Arabic زلزلة zalzala.
+    pa: ["ਭੂਚਾਲ", "bʱuːtʃaːl"],  // From Arabic زلزلة zalzala.
     pam: ["ayun", "əˈjun"],
     pap: ["temblor", "temblor"],  // A word for shaking, with no earth in it.
     pl: ["trzęsienie ziemi", "tʂɛ̃ˈɕɛɲɛ ˈʑɛmi"],  // Built on the word for earth or land.
@@ -993,7 +993,7 @@ WORDS.earthquake = {
     el_koi: ["σεισμός", "sizˈmos"],
     la_late: ["terrae motus", "ˈtɛrre ˈmotos"],
     vi_mid: ["đất đụ", "ɗət˧˥ ɗu˧˨ʔ"],
-    arc: ["זִיעָא", "ziːʕaː"],
+    arc: ["זַוְעָא", "zawʕaː"],
     mn_cn: ["ᠭᠠᠵᠠᠷ ᠬᠥᠳᠡᠯᠦᠯᠲᠡ", "ɢɑdʒɑr xɵdlɵlt"],
     jya: ["mbə lə", "mbələ"],
     ahk: ["mi luq luq", "mi˥lṵ˧lṵ˧"],  // mi 'earth'.
@@ -1057,7 +1057,7 @@ WORDS.earthquake = {
     sa_edu: ["भूकम्पः", "bʱuːkɐmpɐh"],
     xct: ["ས་གཡོས", "saɡjos"],
     abq: ["адгьыл цӏсра", "adɡʲəl tsʼsra"],  // Literally 'the earth shaking', with адгьыл 'earth'.
-    av: ["ракь багъари", "ratɬʼ baʁari"],  // Ракь 'earth' + багъари 'moving'.
+    av: ["ракьбагъари", "ratɬʼbaʁari"],  // Ракь 'earth' + багъари 'moving'.
     ce: ["мохк бегор", "moxk beɡor"],  // Мохк is land, country.
     cv: ["ҫӗр чӗтренӗвӗ", "ɕɘr tɕɘtˈrenɘʋɘ"],  // Ҫӗр 'earth' + чӗтренӗвӗ 'shaking'.
     ddo: ["кичуричу", "kitʃuritʃu"],
@@ -1089,7 +1089,7 @@ WORDS.earthquake = {
     ssy: ["kirdidimo", "kiɾdidimo"],
     tab: ["жилар тӏурччвуб", "ʒilar tʼurtʃːʷub"],
     udi: ["заьлзаьлаь", "zælzælæ"],
-    zza: ["zelzele", "zɛlzɛlɛ"],  // Native synonyms are erdlerz and gumlerz.
+    zza: ["erdlerz", "ɛɾdˈleɾz"],  // Native synonyms are erdlerz and gumlerz.
     de_lut: ["Erdbeben", "ˈeːrtbeːbən"],
     en_em: ["earthquake", "ˈɛːrθkweːk"],
     gmh: ["ertbibe", "ˈɛrtbibə"],  // Earth and trembling, from erde 'earth' and biben 'to tremble'.

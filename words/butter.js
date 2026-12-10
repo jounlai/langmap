@@ -471,7 +471,6 @@ WORDS.butter = {
     el_koi: "butyrum",
     la_late: "butyrum",
     egy_dem: "plain",
-    arc: "fat",
     mn_cn: "fat",
     mjg: "fat",
     mvf: "fat",
@@ -547,7 +546,7 @@ WORDS.butter = {
     ie: "butyrum",
     prg: "smear",
     cab: "butyrum",
-    nhe: "manteca",
+    nhe: "plain",
     nhw: "manteca",
     poh: "manteca",
     yua: "manteca",
@@ -824,7 +823,7 @@ WORDS.butter = {
     ddo: ["рилъ", "riɬ"],
     lbe: ["нагь", "nah"],
     ady: ["тхъу", "tχʷə"],
-    ab: ["ахəша", "aχəʂa"],
+    ab: ["ахәша", "aχʷaʂa"],
     os: ["нӕлхӕ", "nælxæ"],  // From Ingush налха.
     mh: ["bōta", "pˠʌdˠɑ"],
     tet: ["manteiga", "manteiɡa"],
@@ -1080,7 +1079,6 @@ WORDS.butter = {
     el_koi: ["βούτυρον", "ˈbutyron"],
     la_late: ["butyrum", "buˈtiro"],
     egy_dem: ["sr", "ˈsaire"],
-    arc: ["שְׁמַן", "ʃman"],
     mn_cn: ["ᠰᠢᠷ᠎ᠠ ᠲᠣᠰᠤ", "ʃɑr tɔs"],
     mjg: ["qighaan tuusi", "tɕʰiʁaːn tuːsɿ"],  // 'White fat': tuusi is fat, oil.
     mvf: ["qighaan tuusi", "ʨaɢaan tuusə"],  // 'White fat': tuusi is fat, oil.
@@ -1156,14 +1154,14 @@ WORDS.butter = {
     ie: ["buttre", "ˈbutre"],
     prg: ["anctan", "ˈanktan"],
     cab: ["beru", "beɾu"],
-    nhe: ["mantequilla", "manteˈkija"],  // From Spanish mantequilla.
+    nhe: ["tlachiacayotl", "tɬatʃiaˈkajotɬ"],  // Wiktionary tlachiacayotl.
     nhw: ["mantequilla", "manteˈkija"],  // From Spanish mantequilla.
     poh: ["mantekiya", "mantekija"],
     yua: ["mantequilla", "mantekija"],
     abe: ["wisôwipemi", "wisɔ̃wipemi"],
     chr: ["ᎪᏢᏅ", "ɡotlə̃nə̃"],
     cr: ["ᑐᐦᑑᓵᐴᐏᐱᒥᕀ", "tohtoːsaːpoːwipimij"],
-    esu: ["maasslaq", "maːsɬaq"],
+    esu: ["masslaaq", "masɬaːq"],
     mic: ["mlagejuʼmi", "məlaɡedʒuːmi"],
     tlh: ["nIm tlhagh", "nɪm tɬɑɣ"],
     tsi: ["ba̱ta̱", "bʌtʌ"],

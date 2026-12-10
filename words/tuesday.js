@@ -831,7 +831,7 @@ WORDS.tuesday = {
     kn: ["ಮಂಗಳವಾರ", "məɡəɭəʋɑːɾə"],
     ml: ["ചൊവ്വാഴ്ച", "tʃoʋʋaːɻtʃɐ"],
     tg: ["сешанбе", "seʃanbe"],
-    ps: ["سه شنبه", "seʃamˈba"],
+    ps: ["سه‌شنبه", "seʃamˈba"],
     az: ["çərşənbə axşamı", "tʃæɾʃænbæ ɑxʃɑmɯ"],  // Literally 'Wednesday eve'.
     ug: ["سەيشەنبە", "sɛjʃɛnbɛ"],
     kk: ["сейсенбі", "sejsenbə"],
@@ -924,7 +924,7 @@ WORDS.tuesday = {
     shn: ["ဢင်ႇၵႃႇ", "ʔaŋ˩kaː˩"],
     ee: ["Brãɖagbe", "brãɖaɡbe"],
     ess: ["вторник", "vtɔrnik"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
-    dak: ["Aŋpétu Inúŋpa", "ãpétu inṹpa"],
+    dak: ["Aŋpetuinoŋpa", "ãpetuinõpa"],
     dsb: ["wałtora", "ˈwawtɔra"],
     gv: ["Mayrt", "maːrt"],
     bjn: ["Salasa", "salasa"],

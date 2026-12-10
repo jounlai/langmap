@@ -797,7 +797,7 @@ WORDS.east = {
     duu: "plain",
     bjn: "timur",
     lua: "dawn",
-    rup: "rising",
+    rup: "plain",
     tig: "rising",
     ar_sd: "rising",
     ote: "rising",
@@ -833,7 +833,7 @@ WORDS.east = {
     rsk: "rising",
     izh: "rising",
     shu: "dawn",
-    btx: "timur",
+    btx: "front",
     mqy: "plain",
     sxn: "plain",
     enf: "rising",
@@ -1376,7 +1376,7 @@ WORDS.east = {
     ssy: ["ayrommaaxa", "ajɾommaːħa"],  // Literally 'where the sun comes': ayro 'sun'.
     tkr: ["машрикь", "maʃriqʼ"],
     udi: ["беъгъчӏегъал", "beˤʁtʃʼeʁal"],  // Built on беъгъ 'sun'.
-    zza: ["rocvetış", "ɾodʒvɛtɨʃ"],  // Literally 'sun coming out'; also rojakewten, 'sun rising'.
+    zza: ["akewten", "akɛwtɛn"],  // Literally 'sun coming out'; also rojakewten, 'sun rising'.
     gmh: ["ōsten", "ˈoːstən"],  // From Proto-Germanic *austanō, related to the word for dawn.
     goh: ["ōstan", "ˈoːstan"],
     osx: ["ōstana", "ˈoːstana"],  // An adverb, 'in or from the east': the Heliand's star shines ōstana for the Magi.
@@ -1585,12 +1585,12 @@ WORDS.east = {
     quc: ["relebʼal qʼij", "releɓal qʼix"],  // Literally 'where the sun comes out'.
     aau: ["ey kaie", "ej kaie"],
     hyw: ["արեւելք", "ɑɾɛˈvɛlkʰ"],
-    xmf: ["ბჟაეიოლი", "bʒaeioli"],
+    xmf: ["ბჟაიოლი", "bʒaioli"],
     ssw: ["imphumalanga", "impʰumalaŋɡa"],
     duu: ["ɕɑɹ", "ɕɑɹ"],
     bjn: ["timur", "timur"],
     lua: ["Est", "ɛst"],
-    rup: ["rãsãrit", "rəsəˈrit"],
+    rup: ["datã", "ˈdatə"],
     tig: ["ምስራቅ", "məsraqʼ"],
     ar_sd: ["شرق", "ʃarɡ"],
     ote: ["mbo̲xu̲hyadi", "mbøʃɨhjadi"],
@@ -1626,7 +1626,7 @@ WORDS.east = {
     rsk: ["восток", "ˈvɔstɔk"],
     izh: ["itä", "ˈitæ"],
     shu: ["صباح", "sabaːh"],  // Also 'morning'
-    btx: ["timur", "timur"],  // Wiktionary has the older compass word purba
+    btx: ["purba", "purba"],  // Wiktionary has the older compass word purba
     mqy: ["awo", "avo"],
     sxn: ["daki", "daki"],
     enf: ["kaya ozima nee", "kaja ɔzima nɛː"],  // NorthEuraLex (Forest Enets).

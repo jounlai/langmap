@@ -763,7 +763,7 @@ WORDS.turkey = {
     lg: ["ssekkoko", "sːekːoko"],  // Snoxall's Luganda-English dictionary gives ssekkoko for the turkey. No origin is recorded for it, so it counts as the language's own word.
     ki: ["mbata mũcinga", "mbaːta motʃiŋɡa"],  // Literally "duck" + mũcinga "gun", the same pairing as Swahili bata mzinga, from which both parts were borrowed.
     ee: ["dɔku", "dɔku"],  // Dictionaries from 1890 onwards give dɔku for the turkey; tone is not marked here. No origin is recorded for it, so it counts as the language's own word.
-    qu: ["pawu", "ˈpawu"],  // Borrowed from Spanish pavo, originally "peacock"; qallqatu is also listed by Wiktionary.
+    qu: ["qallqatu", "ˈqaʎqatu"],  // Borrowed from Spanish pavo, originally "peacock"; qallqatu is also listed by Wiktionary.
     hil: ["pabo", "ˈpabo"],  // From Spanish pavo, originally "peacock", as in Tagalog and Cebuano pabo.
     tzm: ["ⴱⵉⴱⵉ", "bibi"],  // Central Atlas Tamazight bibi, plural id bibi; the female is tabibitt (Amaniss 2012). No origin is recorded for it, so it counts as the language's own word.
     shi: ["ⴱⵉⴱⵉ", "bibi"],  // Tashelhit bibi, plural id bibi. Route by resemblance to the neighbouring forms (tzm(ⴱⵉⴱⵉ)); no etymology of its own.

@@ -111,7 +111,7 @@ WORDS.gold = {
     car: "plain",
     cbk: "aurum",
     ce: "plain",
-    ceb: "yellow",
+    ceb: "bulawan",
     cho: "yellow",
     ckb: "yellow",
     crh: "altun",
@@ -1037,7 +1037,7 @@ WORDS.gold = {
     car: ["karukuri", "kaɺ̢ukkuɺ̢i"],
     cbk: ["oro", "ˈoɾo"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
     ce: ["деши", "ˈdeʃi"],
-    ceb: ["gold", "ɡold"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
+    ceb: ["bulawan", "buˈlawan"],
     cho: ["tʋli lakna", "təlilakna"],  // tʋli "rock, stone" + lakna "yellow".
     ckb: ["زێڕ", "zeːr"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     crh: ["altın", "altɯn"],  // Turkic *altun / Mongolic *altan.
@@ -1119,7 +1119,7 @@ WORDS.gold = {
     lg: ["zaabu", "zaːbu"],  // From Semitic ḏahab, Arabic ذَهَب.
     lij: ["öo", "ˈɔːu"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
     liv: ["kūlda", "ˈkuːldɑ"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
-    lmo: ["oro", "ˈoro"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
+    lmo: ["or", "ɔr"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
     ln: ["wólo", "wólo"],
     lo: ["ຄຳ", "kʰam˧˥"],  // From Chinese 金.
     lt: ["auksas", "ˈauksɐs"],  // From Proto-Indo-European *h₂éh₂usom "dawn; gold"; cognate with Latin aurum.
@@ -1204,7 +1204,7 @@ WORDS.gold = {
     tg: ["зар", "zar"],  // Inherited from Classical Persian zar.
     th: ["ทองคำ", "tʰɔːŋ˧kʰam˧"],  // ทอง "gold" + คำ "gold", the latter from Old Chinese 金.
     tk: ["altyn", "ɑːlˈtɯːn"],  // Turkic *altun / Mongolic *altan.
-    tl: ["oro", "ˈʔoɾo"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
+    tl: ["ginto", "ɡinˈtoʔ"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
     tpi: ["gol", "ɡol"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     tr: ["altın", "alˈtɯn"],  // Turkic *altun / Mongolic *altan.
     trm: ["sōn", "soːn"],  // From Sanskrit suvarṇa "of a good colour".
@@ -1541,7 +1541,7 @@ WORDS.gold = {
     kac: ["ja", "tʃa˧˩"],
     kgg: ["kəbdzaŋ", "kəbdzaŋ"],
     kha: ["ka ksiar", "ka ksiar"],
-    lif: ["ᤛᤠᤶᤔᤩᤠᤱ", "sammjaŋ"],
+    lif: ["ᤛᤠᤶᤕᤠᤱ", "samjaŋ"],
     mag: ["सोन", "soːn"],
     mai: ["सोन", "soːn"],
     nzm: ["gechak", "ɡetʃak"],

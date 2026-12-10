@@ -1113,7 +1113,7 @@ WORDS.money = {
     srn: ["moni", "ˈmoni"],
     pjt: ["mani", "ˈmani"],
     kok: ["दुडू", "duɖuː"],
-    ab: ["аҧара", "apʰara"],
+    ab: ["аԥара", "apʰara"],
     af: ["geld", "χɛlt"],
     ar: ["نقود", "nuquːd"],  // Plural of نقد 'cash'.
     an: ["diners", "diˈnes"],
@@ -1227,7 +1227,7 @@ WORDS.money = {
     hyw: ["փող", "pʰoʁ"],
     aln: ["para", "paɾa"],
     no: ["penger", "ˈpɛŋər"],
-    nn: ["penger", "ˈpɛŋər"],  // Route by resemblance to the neighbouring forms (da,no); no etymology of its own.
+    nn: ["pengar", "ˈpɛŋːɑr"],  // Route by resemblance to the neighbouring forms (da,no); no etymology of its own.
     en: ["money", "ˈmʌnɪ"],  // From Old French moneie, from Latin monēta.
     bxr: ["мүнгэн", "myŋɡeŋ"],
     evn: ["мэӈур", "məŋur"],  // No opened source supports the route.

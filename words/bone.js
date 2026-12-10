@@ -2168,7 +2168,7 @@ WORDS.bone = {
     her: ["eṱupa", "et̪upa"],
     xal: ["ясн", "jasn̩"],
     sg: ["biö", "bio"],
-    toi: ["ifuwa", "ifuwa"],
+    toi: ["cifuwa", "tʃifuwa"],
     peo: ["—", "—"],
     ave: ["𐬀𐬯𐬙", "ast"],
     xto: ["𑀆𑀬𑁆", "aːj"],

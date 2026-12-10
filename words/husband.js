@@ -1091,7 +1091,7 @@ WORDS.husband = {
     nio: ["бәйкаˮа", "bəjˈkaʔa"],
     sel: ["ираты", "jiratɨ"],
     kca: ["ики", "ˈiki"],
-    ckt: ["ыʼвэкʼуч", "əʔβequtɕ"],
+    ckt: ["ыʼвэӄуч", "əʔβequtɕ"],
     itl: ["ӄамзан", "qamzan"],
     ykg: ["көнги", "kønɡi"],
     ket: ["тет", "tɛd"],
@@ -1635,7 +1635,7 @@ WORDS.husband = {
     mad: ["lake", "lake"],
     mdh: ["kaluma", "kaˈluma"],
     min: ["laki", "laki"],
-    mrw: ["kawiŋ", "kawiŋ"],  // The same word means wife.
+    mrw: ["kawing", "kawiŋ"],  // The same word means wife.
     mui: ["laki", "laki"],
     nij: ["bana", "bana"],
     pag: ["asawa", "ʔaˈsawa"],  // Also 'wife': one word for the spouse.

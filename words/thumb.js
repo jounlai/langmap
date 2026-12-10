@@ -1469,7 +1469,7 @@ WORDS.thumb = {
     vmw: ["ekatha yuulupale", "ekatʰa juːlupale"],  // The big finger.
     bin: ["ikpianbọ nogie", "ikpiãbɔ noɡie"],
     bum: ["nnôm ônyui", "nnɔm ɔɲui"],
-    win: ["šaakxete", "ʃaːkxete"],
+    win: ["šaak hoxete", "ʃaːk hoxete"],
     alt: ["башпарак", "baʃpaˈrak"],
     dlg: ["эрбэк", "erbek"],
     xal: ["эркә", "erˈkæ"],
@@ -1478,7 +1478,7 @@ WORDS.thumb = {
     ki: ["kĩara kĩnene", "keaɾa kenɛnɛ"],
     nez: ["ʼipsustéeqʼis", "ʔipsustéːqʼis"],
     omc: ["lecɥcu", "letʃku"],
-    ab: ["анацәкьыс ду", "anatsʷʰkʼʲəs du"],
+    ab: ["анацәа ду", "anatsʷʰa du"],
     sid: ["jawiidi qubbicho", "dʒawiːdi kʼubːitʃo"],
     rap: ["mangamanga tumu", "maŋamaŋa tumu"],
     quy: ["mama dedo", "mama dedo"],  // Literally 'mother finger'.

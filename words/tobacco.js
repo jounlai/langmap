@@ -1090,7 +1090,7 @@ WORDS.tobacco = {
     ebu: ["mbakĩ", "mbake"],
     jmc: ["mbatu", "mbatu"],
     kam: ["mbakĩ", "mbake"],  // Like Kikuyu mbakĩ.
-    kmb: ["makanha", "makaɲa"],
+    kmb: ["dikanya", "dikaɲa"],
     kr: ["tafa", "tafa"],
     lg: ["taaba", "taːba"],
     luo: ["ndawa", "ndawa"],

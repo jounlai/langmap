@@ -568,7 +568,6 @@ WORDS.whale = {
     seh: "balaena",
     ts: "plain",
     tum: "fish",
-    iba: "fish",
     ik: "plain",
     liv: "fish",
     tdd: "fish",
@@ -979,7 +978,7 @@ WORDS.whale = {
     ojp: ["久治良", "kudira"],  // Spelled 久治良 in a song of the Kojiki (712); perhaps from Proto-Japonic *kuntira.
     ko_mid: ["고래", "koɾaj"],  // A native word, continued unchanged as modern 고래; its further origin is unknown.
     hy_grab: ["կէտ", "ket"],  // Borrowed from Greek κῆτος 'sea monster', like Old Church Slavonic китъ.
-    ota: ["قیطس", "kiːˈtus"],  // From Greek κῆτος 'sea monster'; it is also the constellation Cetus.
+    ota: ["قیطس", "kɯˈtus"],  // From Greek κῆτος 'sea monster'; it is also the constellation Cetus.
     arc: ["תַּנִּינָא", "tanniːnaː"],
     hbo: ["תנין", "tanˈniːn"],  // A sea monster or dragon; the King James Bible renders the תנינם of Genesis 1:21 as 'great whales'.
     fa_clas: ["نهنگ", "nihaŋɡ"],  // From Middle Persian nihang, which meant the crocodile; the word also covered the crocodile and other great water beasts.
@@ -1108,7 +1107,6 @@ WORDS.whale = {
     seh: ["bhaleya", "baleja"],
     ts: ["nkava-va-nga-heti", "ŋkaβaβaŋɡaheti"],
     tum: ["chisomba", "tʃisomba"],  // Literally "big fish", from somba "fish".
-    iba: ["ikan paus", "ikan paus"],  // ikan is the row's word for fish; paus is the Malay whale word.
     ik: ["aġviq", "aʁviq"],  // The bowhead whale, the whale of the Iñupiat hunt; the same inherited word as Greenlandic arfeq.
     liv: ["vālkalā", "ˈvɑːlˌkɑlɑː"],
     tdd: ["ᥙᥣᥓᥤᥢᥕᥤᥳ", "paː˧tsin˧ji˥˧"],

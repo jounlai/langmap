@@ -1426,7 +1426,7 @@ WORDS.camel = {
     tvl: ["kamela", "kamela"],
     urh: ["ikamẹl", "ikamɛl"],
     iso: ["ekamẹle", "ekamɛle"],
-    kbp: ["aɖaaɖaa", "aɖaːɖaː"],
+    kbp: ["aɖaɖa", "aɖaɖa"],
     pot: ["bebikwagwekat", "bəbikwaɡwəkat"],
     pqm: ["kamel", "kamel"],
     win: ["wažą huuxašʼok", "waʒã huːxaʃʼok"],

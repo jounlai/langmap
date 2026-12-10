@@ -24,6 +24,11 @@ function counts(id) {
   const w = W[id]; if (!w) return null;
   const c = { cells: Object.values(w.data).filter(v => !(Array.isArray(v) && v[0] === '—')).length };
   for (const r of Object.values(w.family || {})) c['route:' + r] = (c['route:' + r] || 0) + 1;
+  // A word with a second legend axis (kiss: meaning + lineage) is counted on both,
+  // since a story may quote either; a key the main axis also uses (plain) keeps
+  // the main axis's count.
+  const mainKeys = new Set(Object.values(w.family || {}));
+  for (const ax of Object.values(w.axes || {})) for (const r of Object.values(ax.family || {})) { if (!mainKeys.has(r)) c['route:' + r] = (c['route:' + r] || 0) + 1; }
   return c;
 }
 const cache = {};

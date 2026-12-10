@@ -1563,6 +1563,20 @@
             transform: rotate(45deg) translate(-2px, -2px); opacity: .6;
         }
         .tea-legend.collapsed .tl-chev { transform: rotate(-135deg) translate(-2px, -2px); }
+        /* Two classification axes for one word (kiss: meaning vs lineage; owner
+           2026-12-10: a legend mixing 'built on mouth' with 'Latin bāsium' reads
+           as two schemes in one). WORDS[id].axes holds the second set; the
+           switch swaps it into family/routes, so every reader of those works. */
+        .tea-legend-axes { display: flex; margin: 0 0 6px; pointer-events: auto; }
+        .tea-legend-axes button {
+            flex: 1 1 0; font: inherit; font-size: 12px; line-height: 1.2; min-height: 32px; padding: 4px 10px;
+            border: 1px solid rgba(0,0,0,0.22); background: #fff; color: #333; cursor: pointer;
+        }
+        .tea-legend-axes button:first-child { border-start-start-radius: 6px; border-end-start-radius: 6px; }
+        .tea-legend-axes button:last-child { border-start-end-radius: 6px; border-end-end-radius: 6px; }
+        .tea-legend-axes button + button { border-inline-start: 0; }
+        .tea-legend-axes button[aria-pressed="true"] { background: #2e6fb8; border-color: #2e6fb8; color: #fff; font-weight: 700; }
+        .tea-legend-axes button:focus-visible { outline: 2px solid var(--accent, #2e6fb8); outline-offset: 1px; }
         .tea-legend-row { display: flex; align-items: center; gap: 7px; white-space: nowrap; }
         /* The legend itself stays click-through (pointer-events: none above) so
            it never blocks the map; only the rows take clicks. */
@@ -1672,6 +1686,8 @@
         .wm-jp-src a { color: #1a5fb4; word-break: break-word; }
         @media (prefers-color-scheme: dark) {
             .tea-legend .tl-journey { color: #8ab4f8; border-top-color: rgba(255,255,255,0.15); }
+            .tea-legend-axes button { background: #2a2a2a; color: #eee; border-color: rgba(255,255,255,0.25); }
+            .tea-legend-axes button[aria-pressed="true"] { background: #2e6fb8; border-color: #2e6fb8; color: #fff; }
             .wm-journey-panel { background: rgba(30,30,30,0.96); color: #eee; border-color: rgba(255,255,255,0.15); }
             .wm-jp-step, .wm-jp-note { color: #aaa; }
             .wm-jp-n { background: #444; }
@@ -4164,7 +4180,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="word_manifest.js?v=1929"></script>
+    <script src="word_manifest.js?v=1931"></script>
     <script src="word_labels.js?v=171"></script>
     <script>
         /* Cache-buster registry. It MUST be declared here, above the per-word
@@ -4191,9 +4207,9 @@
             filter:    66,
             names:   237,
             meta:     503,
-            trivia:   136,
-            triviaI18n: 162,
-            words:      1929,
+            trivia:   137,
+            triviaI18n: 163,
+            words:      1931,
             langWords:    1529,
             labels:      171,
             metaI18nCoverage: 17,
@@ -6872,6 +6888,28 @@
         // Build + show the localized colour legend for a route-coloured word.
         // Rows come from the word's own `routes` object, so adding a route word
         // needs no markup or stylesheet change.
+        // Swap the reader's chosen axis into family/routes (see .tea-legend-axes).
+        // 'main' is the word's own family/routes; the choice is kept across words.
+        function applyRouteAxis(W) {
+            if (!W || !W.axes) return null;
+            if (!W._axisSets) {
+                W._axisSets = { main: { family: W.family, routes: W.routes, journey: W.journey, label: W.axisLabel } };
+                for (const k in W.axes) W._axisSets[k] = { family: W.axes[k].family, routes: W.axes[k].routes, journey: W.axes[k].journey, label: W.axes[k].label };
+            }
+            let k = 'main';
+            try { const v = localStorage.getItem('wm-route-axis'); if (v && W._axisSets[v]) k = v; } catch (_) {}
+            const s = W._axisSets[k];
+            W.family = s.family; W.routes = s.routes; W.journey = s.journey; W._axis = k;
+            return k;
+        }
+        function routeAxisButtons(W, base) {
+            if (!W._axisSets) return '';
+            return '<div class="tea-legend-axes" role="group">' + Object.keys(W._axisSets).map(k => {
+                const l = W._axisSets[k].label || {};
+                const text = l[uiLang] || l[base] || l.en || k;
+                return `<button type="button" data-axis="${escapeHtml(k)}" aria-pressed="${W._axis === k}">${escapeHtml(text)}</button>`;
+            }).join('') + '</div>';
+        }
         function updateRouteLegend() {
             const el = document.getElementById('tea-legend');
             if (!el) return;
@@ -6879,6 +6917,7 @@
             // redraws this legend on every pan and zoom, so only a word change stops it.
             if (window.__wmJourney) window.__wmJourney.sync();
             const W = (typeof currentWord !== 'undefined' && window.WORDS) ? WORDS[currentWord] : null;
+            applyRouteAxis(W);
             if (!W || !W.routes || !W.family) {
                 el.hidden = true; el.setAttribute('aria-hidden', 'true'); el.innerHTML = ''; el._html = ''; return;
             }
@@ -6913,19 +6952,19 @@
             const open = routeLegendOpen(Object.keys(W.routes).length);
             const html = `<button type="button" class="tea-legend-title" aria-expanded="${open}">`
                          + `<span>${escapeHtml(title)}</span><span class="tl-chev" aria-hidden="true"></span></button>`
-                         + `<div class="tea-legend-rows"${open ? '' : ' hidden'}>${rows}${journeyButtons(W, base)}</div>`;
+                         + `<div class="tea-legend-rows"${open ? '' : ' hidden'}>${routeAxisButtons(W, base)}${rows}${journeyButtons(W, base)}</div>`;
             // Every pan redraws this: leave an unchanged legend alone, and keep the reader's
             // place and focus in one that changed (a new word starts at the top).
             if (html !== el._html) {
                 const old = el.querySelector('.tea-legend-rows'), a = document.activeElement;
                 const same = el._word === currentWord, top = same && old ? old.scrollTop : 0, elTop = same ? el.scrollTop : 0;
-                const at = same && a && el.contains(a) ? { r: a.getAttribute('data-route'), j: a.getAttribute('data-journey') } : null;
+                const at = same && a && el.contains(a) ? { r: a.getAttribute('data-route'), j: a.getAttribute('data-journey'), x: a.getAttribute('data-axis') } : null;
                 el.innerHTML = html; el._html = html; el._word = currentWord;
                 const now = el.querySelector('.tea-legend-rows');
                 if (now) now.scrollTop = top;
                 el.scrollTop = elTop;
                 if (at) {
-                    const t = at.r || at.j ? [...el.querySelectorAll('[data-route], [data-journey]')].find(n => at.r ? n.getAttribute('data-route') === at.r : n.getAttribute('data-journey') === at.j) : el.querySelector('.tea-legend-title');
+                    const t = at.x ? el.querySelector(`.tea-legend-axes [data-axis="${at.x}"]`) : at.r || at.j ? [...el.querySelectorAll('[data-route], [data-journey]')].find(n => at.r ? n.getAttribute('data-route') === at.r : n.getAttribute('data-journey') === at.j) : el.querySelector('.tea-legend-title');
                     if (t) t.focus({ preventScroll: true });
                 }
             }
@@ -6975,6 +7014,12 @@
                 if (rows) rows.hidden = !open;
                 el.classList.toggle('collapsed', !open);
                 try { localStorage.setItem('wm-route-legend', open ? 'open' : 'closed'); } catch (_) {}
+            });
+            el.addEventListener('click', (ev) => {
+                const ab = ev.target.closest('.tea-legend-axes button[data-axis]');
+                if (!ab) return;
+                try { localStorage.setItem('wm-route-axis', ab.getAttribute('data-axis')); } catch (_) {}
+                if (typeof currentWord !== 'undefined') updateMarkers(currentWord);
             });
             el.addEventListener('click', (ev) => {
                 const jb = ev.target.closest('.tl-journey[data-journey]');

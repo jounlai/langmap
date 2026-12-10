@@ -2878,6 +2878,25 @@ function checkPerWordSplit() {
             }
         }
     }
+
+    // (6) A second legend axis (kiss: meaning + lineage) must be as complete as
+    // the main one: every row that has a main route has one on each axis, and
+    // every value names a route of that axis. Both axes need an axis name.
+    for (const id of order) {
+        const w = WORDS[id];
+        if (!w || !w.axes) continue;
+        if (!w.axisLabel || !w.axisLabel.en || !w.axisLabel.ja) E(`[#WS18] words/${id}.js: axes needs axisLabel.en/ja for the main axis`);
+        for (const [k, ax] of Object.entries(w.axes)) {
+            if (!ax.label || !ax.label.en || !ax.label.ja) E(`[#WS18] words/${id}.js: axes.${k} needs label.en/ja`);
+            if (!ax.family || !ax.routes) { E(`[#WS18] words/${id}.js: axes.${k} needs family and routes`); continue; }
+            for (const code of Object.keys(w.family || {})) {
+                const r = ax.family[code];
+                if (!r) E(`[#WS18] words/${id}.js: axes.${k}.family has no route for '${code}'`);
+                else if (!ax.routes[r]) E(`[#WS18] words/${id}.js: axes.${k}.family.${code} = '${r}' is not in axes.${k}.routes`);
+            }
+            for (const code of Object.keys(ax.family)) if (!(code in (w.family || {}))) E(`[#WS18] words/${id}.js: axes.${k}.family.${code} has no main-axis route`);
+        }
+    }
 }
 checkPerWordSplit();
 

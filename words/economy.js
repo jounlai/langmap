@@ -1070,7 +1070,7 @@ WORDS.economy = {
     ur: ["معیشت", "məʔiːʃət"],  // Wiktionary Urdu, via Persian < Arabic maʕīša 'livelihood'
     uz: ["iqtisodiyot", "iqtisɒdiˈjɒt"],  // Wiktionary Uzbek iqtisod + -iyot; < Arabic iqtiṣād, from iqtaṣada 'keep the golden mean, be economical'
     vec: ["economia", "ekonoˈmia"],  // vec.wikipedia Economia, running text; < Greek oikonomia 'management of a household'
-    vi: ["kinh tế", "kiŋ˧ te˧˥"],  // Wiktionary: 經濟 from Japanese keizai; 經世濟民 'govern the world, relieve the people'
+    vi: ["kinh tế", "kiɲ˧ te˧˥"],  // Wiktionary: 經濟 from Japanese keizai; 經世濟民 'govern the world, relieve the people'
     vi_c: ["kinh tế", "kɨn˥ te˨˦"],  // Wiktionary: 經濟 from Japanese keizai; 經世濟民 'govern the world, relieve the people'
     vi_s: ["kinh tế", "kɨn˧ te˧˥"],  // Wiktionary: 經濟 from Japanese keizai; 經世濟民 'govern the world, relieve the people'
     vro: ["majandus", "mɑjɑndus"],  // vro.wikipedia Majandus, running text; same as Estonian maja 'house' + -ndus

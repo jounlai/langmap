@@ -1193,7 +1193,7 @@ WORDS.revolution = {
     ur: ["انقلاب", "ɪnqɪˈlaːb"],  // enwikt: from Classical Persian, from Arabic inqilāb
     uz: ["inqilob", "inqiˈlɒb"],  // enwikt: borrowed from Arabic inqilāb
     vec: ["rivołusion", "rivoluˈsjon"],  // vecwiki article text: "Ła rivołusion (dal tardo łatin revolutio)"; enwikt has revoluẑión
-    vi: ["cách mạng", "kak˧˥ maːŋ˧˨ʔ"],  // enwikt: from Japanese 革命, literally "remove the Mandate of Heaven"
+    vi: ["cách mạng", "kac˧˥ maːŋ˧˨ʔ"],  // enwikt: from Japanese 革命, literally "remove the Mandate of Heaven"
     vi_c: ["cách mạng", "kat˧˦ maːŋ˧˩"],  // enwikt: cách mạng, Huế [kat̚ maːŋ˨˩ʔ]
     vi_s: ["cách mạng", "kat˧˥ maːŋ˨˩˨"],  // enwikt: cách mạng, the southern reading of 革命; Saigon [kat̚ maːŋ˨˩˨]
     vo: ["levolut", "levoˈlut"],  // en. and ja.wiktionary translation tables: Volapük levolut

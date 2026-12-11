@@ -1835,7 +1835,7 @@ WORDS.red = {
     h_goguryeo: ["沙伏", "*sapïk"],  // From place-name glosses: 赤城 'red castle' was 沙伏忽, and 赤木 'red tree' was 沙非斤乙.
     ko_gor: ["—", "—"],
     ko_em: ["붉다", "pulkta"],
-    vi_han: ["赤", "sik˧˥"],
+    vi_han: ["赤", "sic˧˥"],
     vi_nom: ["𧹥", "ɗɔ˧˩˧"],
     eo: ["ruĝa", "ˈrudʒa"],
     vo: ["redik", "reˈdik"],

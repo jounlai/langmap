@@ -1392,7 +1392,7 @@ WORDS.hundred = {
     zh_nj: ["百", "pəʔ˥"],
     zh_hf: ["百", "pəʔ˦"],
     zh_db: ["百", "pai˨˩˧"],
-    vi_han: ["百", "ɓak˧˥"],
+    vi_han: ["百", "ɓac˧˥"],
     ja_kanbun: ["百", "momo"],
     ja_chu: ["百", "momo"],
 

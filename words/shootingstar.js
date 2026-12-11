@@ -634,7 +634,7 @@ WORDS.shootingstar = {
     kpv: ["усян кодзув", "ˈuɕan ˈkodʑuv"],  // Literally 'falling star', from усьны 'to fall' + кодзув 'star'; the Large Komi-Russian Dictionary glosses it 'падающая звезда; метеор' (also усяна кодзув).
     zh_tang: ["流星", "luw seŋ"],  // 'Flowing star'.
     zh_wenyan_edu: ["流星", "lɐu˨˩ sɪŋ˥"],  // 'Flowing star', in the Cantonese literary reading.
-    vi_han: ["流星", "lɨw˧ tiŋ˧"],  // Lưu tinh, 'flowing star'.
+    vi_han: ["流星", "lɨw˧ tiɲ˧"],  // Lưu tinh, 'flowing star'.
     ja_heian: ["流れ星", "naɡaɾebosi"],  // 'Flowing star', attested since 1137.
     ja_edo: ["流れ星", "naɡaɾeboɕi"],  // 'Flowing star'.
     sa: ["उल्का", "ulkaː"],  // Also 'firebrand, torch': the meteor is a fiery brand in the sky.

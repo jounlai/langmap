@@ -1392,7 +1392,7 @@ WORDS.olderbrother = {
     zh_tang: ["兄", "hwiajŋ"],  // younger brother: 弟; colloquial 哥, a Xianbei loan akin to Mongolian aqa, was spreading in the Tang and later replaced 兄 in speech.
     zh_yuan: ["哥哥", "kɔ kɔ"],  // Literary 兄 (xiuŋ in the Zhongyuan Yinyun) survived in writing, but 哥哥, from a Xianbei word akin to Mongolian aqa, was the spoken term.
     zh_wenyan_edu: ["兄", "hɪŋ˥"],  // younger brother: 弟 (dai6); Mencius: a child grown up 'knows to respect his elder brother' (敬其兄).
-    vi_han: ["兄", "hwiŋ˧˧"],  // younger brother: 弟 (đệ); read huynh, as in huynh đệ 兄弟 'brothers'.
+    vi_han: ["兄", "hwiɲ˧˧"],  // younger brother: 弟 (đệ); read huynh, as in huynh đệ 兄弟 'brothers'.
     ojp: ["兄", "je"],  // younger: 弟 oto; ye named the older sibling of either sex, and was replaced by ani in the Heian period.
     ja_heian: ["兄", "ani"],  // younger brother: 弟 (otouto); Heian ani replaced Old Japanese ye, and the dictionary also lists konokami as a synonym.
     ja_chu: ["兄", "ani"],  // younger brother: 弟, usually pronounced ototo in the Middle Japanese period.

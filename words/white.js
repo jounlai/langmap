@@ -1767,7 +1767,7 @@ WORDS.white = {
     ko_mid: ["ᄒᆡ다", "hʌjta"],
     ko_gor: ["漢", "*hʌin"],
     ko_em: ["희다", "hɯjda"],
-    vi_han: ["白", "ɓak˨˩"],
+    vi_han: ["白", "ɓac˨˩"],
     vi_nom: ["𤽸", "tɕaŋ˧˥"],
     eo: ["blanka", "ˈblanka"],
     vo: ["vietik", "vieˈtik"],

@@ -1692,7 +1692,7 @@ WORDS.stone = {
     ko_mid: ["돓", "tolh"],
     ko_gor: ["突", "*twol"],
     ko_em: ["돌", "tol"],
-    vi_han: ["石", "tʰak˨˩"],
+    vi_han: ["石", "tʰac˨˩"],
     vi_nom: ["𥒥", "ɗaː˧˥"],
     eo: ["ŝtono", "ˈʃtono"],
     vo: ["ston", "ston"],

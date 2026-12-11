@@ -120,7 +120,14 @@ const WORD_CATEGORIES = [
         label: {
             en: "Home & things people made", ja: "家と人のつくったもの", ko: "집과 사람이 만든 것", zh: "家居与人造之物", yue: "屋企同人整嘅嘢", vi: "Nhà cửa và đồ người làm ra", th: "บ้านและสิ่งที่มนุษย์สร้าง", id: "Rumah & buatan manusia", hi: "घर और मानव-निर्मित वस्तुएँ", de: "Haus & von Menschen Gemachtes", fr: "Maison et objets fabriqués", it: "Casa e cose fatte dall'uomo", es: "Casa y cosas hechas por el hombre", pt: "Casa e coisas feitas pelo homem", ru: "Дом и вещи, сделанные людьми", uk: "Дім і речі, зроблені людьми", ar: "البيت وما صنعه الإنسان", he: "בית ודברים שאדם עשה", sw: "Nyumba na vitu vilivyotengenezwa na watu"
         },
-        words: ["house", "road", "window", "mirror", "soap", "wheel", "iron", "gold", "silk", "cotton", "rope", "money", "paper", "book", "computer", "mobilephone", "wifi", "usbstick", "atsign"],
+        words: ["house", "road", "window", "mirror", "soap", "wheel", "iron", "gold", "silk", "cotton", "rope", "money", "paper", "book", "newspaper", "electricity", "bicycle", "airplane", "computer", "mobilephone", "wifi", "usbstick", "atsign"],
+    },
+    {
+        key: "ideas",
+        label: {
+            en: "Society & ideas", ja: "社会と考え", ko: "사회와 생각", zh: "社会与思想", yue: "社會同思想", vi: "Xã hội và tư tưởng", th: "สังคมและความคิด", id: "Masyarakat & gagasan", hi: "समाज और विचार", de: "Gesellschaft & Ideen", fr: "Société et idées", it: "Società e idee", es: "Sociedad e ideas", pt: "Sociedade e ideias", ru: "Общество и идеи", uk: "Суспільство та ідеї", ar: "المجتمع والأفكار", he: "חברה ורעיונות", sw: "Jamii na mawazo"
+        },
+        words: ["society", "freedom", "revolution", "economy", "culture"],
     },
     {
         key: "greetings",

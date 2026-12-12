@@ -344,6 +344,7 @@ WORDS.tail = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "xurgu",
     mni: "plain",
     mnp: "wei",
@@ -881,6 +882,7 @@ WORDS.tail = {
     mlm: ["khɣət7", "kʰɣət˥˥"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["sət7", "sət˥˥"],  // ABVD (lexibank/abvd CLDF).
     mn: ["сүүл", "suːl"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠰᠡᠭᠦᠯ", "seɡʉl"],  // Wiktionary сүүл (Mongolian), Mongolian-script spelling ᠰᠡᠭᠦᠯ; IPA reads the script, as this row does.
     mnc: ["ᡠᠨᠴᡝᡥᡝᠨ", "untʃəxən"],  // Wiktionary + NEL uncehen; Oskolskaya unʧəxən.
     mni: ["ꯁꯥꯃꯩ", "samɐj"],  // Wiktionary.
     mnp: ["尾", "myɛ˨˩"],  // Wiktionary 尾 (Jian'ou) + dial-syn + MCPDict.

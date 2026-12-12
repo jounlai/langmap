@@ -275,6 +275,7 @@ WORDS.swim = {
     ml: "nintu",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnk: "plain",
     mnp: "qiu",
     moh: "plain",
@@ -661,6 +662,7 @@ WORDS.swim = {
     ml: ["നീന്തുക", "niːnd̪uɡa"],  // Wiktionary; NorthEuraLex.
     mmd: ["wai1", "wai˦˨"],  // IDS (lexibank/ids CLDF).
     mn: ["сэлэх", "seɮəx"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠰᠡᠯᠢᠬᠦ", "seliχʉ"],  // Wiktionary сэлэх (Mongolian), Mongolian-script spelling ᠰᠡᠯᠢᠬᠦ; IPA reads the script, as this row does.
     mnk: ["newuŋ", "newuŋ"],  // lexibank johanssonsoundsymbolic.
     mnp: ["泅水", "siau˧˧ sy˨˩"],  // Wiktionary dial-syn + Wiktionary.
     moh: ["katá:wens", "katáːwʌ̃s"],  // Wiktionary.

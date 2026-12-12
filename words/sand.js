@@ -359,6 +359,7 @@ WORDS.sand = {
     mlm: "plain",
     mmd: "plain",
     mn: "elesun",
+    mn_cn: "elesun",
     mnc: "plain",
     mni: "plain",
     mnp: "sha",
@@ -923,6 +924,7 @@ WORDS.sand = {
     mlm: ["sa1", "sa˦˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["sa1", "sa˦˨"],  // ABVD (lexibank/abvd CLDF).
     mn: ["элс", "els"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠡᠯᠡᠰᠦ", "elesʉ"],  // Wiktionary элс (Mongolian), Mongolian-script spelling ᠡᠯᠡᠰᠦ; IPA reads the script, as this row does.
     mnc: ["ᠶᠣᠩᡤᠠᠨ", "joŋɡan"],  // Wiktionary + NEL yonggan; Oskolskaya joŋɢan.
     mni: ["ꯂꯩꯉꯣꯏ", "lɐjŋoi"],  // Wiktionary + lexibank.
     mnp: ["沙", "suɛ˥˦"],  // Wiktionary 沙 (Jian'ou) + dial-syn + MCPDict.

@@ -273,6 +273,7 @@ WORDS.many = {
     ml: "plain",
     mlm: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mni: "plain",
     mnp: "ji",
     moc: "plain",
@@ -664,6 +665,7 @@ WORDS.many = {
     ml: ["പല", "pala"],  // Wiktionary പല det "many" /pɐlɐ/; DravLex pala MANY
     mlm: ["koŋ2", "koŋ˩˨˩"],  // IDS Mulam: koŋ.2 (much, many)
     mn: ["олон", "ɔɮɞŋ"],  // Wiktionary олон [ɔ̙.ɮɞ̙ɴ] "many, much"; Wiktionary translation table
+    mn_cn: ["ᠣᠯᠠᠨ", "olan"],  // Wiktionary олон (Mongolian), Mongolian-script spelling ᠣᠯᠠᠨ; IPA reads the script, as this row does.
     mni: ["ꯑꯌꯥꯝꯕ", "əjambə"],  // Wiktionary Manipuri ꯑꯌꯥꯝꯕ "many" [ɐjambɐ]; peirosst Manipuri many yam
     mnp: ["济", "tsai˥˥"],  // Wiktionary Module:dialect synonyms/zh/多/many Jian'ou 濟; Wiktionary 濟 'many' Jian'ou cāi /t͡sai⁵⁵/
     moc: ["ʔʁoik", "ʔʁoik"],  // IDS (lexibank ids) ʔʁoik (Mocoví, much, many); Johansson sound-symbolic (lexibank johanssonsoundsymbolic) ʔʁoik MANY

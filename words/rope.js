@@ -277,6 +277,7 @@ WORDS.rope = {
     mk: "uze",
     mkz: "calis",
     mlm: "plain",
+    mn_cn: "plain",
     mni: "plain",
     moc: "plain",
     mpj: "plain",
@@ -683,6 +684,7 @@ WORDS.rope = {
     mk: ["јаже", "ˈjaʒɛ"],  // Wiktionary јаже (rope) IPA
     mkz: ["tali", "tali"],  // lexibank abvd (Makasae) tali 'rope'
     mlm: ["luk7", "luk˥˥"],  // ABVD (lexibank/abvd) Mulam (Siba) luk7 (rope); IDS Mulam luk.7 (rope, cord); Mulam (Dongmen) has voiceless l̥uk7. Tone 7 = ˥˥ as the row's hɣop7.
+    mn_cn: ["ᠣᠯᠤᠰᠤ", "olusu"],  // Wiktionary олс (Mongolian), Mongolian-script spelling ᠣᠯᠤᠰᠤ; IPA reads the script, as this row does.
     mni: ["ꯊꯧꯔꯤ", "tʰəwɾi"],  // Wiktionary entry ꯊꯧꯔꯤ (rope), IPA [tʰɐwɾi]; lexibank marrisonnaga Manipuri thouri rope
     moc: ["laɲik", "laɲik"],  // IDS (lexibank ids) Mocoví ROPE l-aɲik
     mpj: ["mirrilyi", "miriʎi"],  // lexibank bowernpny (Martu Wangka) mirrilyi 'rope'

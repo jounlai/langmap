@@ -352,6 +352,7 @@ WORDS.child = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mni: "plain",
     mnp: "plain",
@@ -898,6 +899,7 @@ WORDS.child = {
     mlm: ["la:k8 te5", "laːk˩˩ te˦˦"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["la:k8 ce3", "laːk˨˦ ce˥˩"],  // ABVD (lexibank/abvd CLDF).
     mn: ["хүүхэд", "xuːxət"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠬᠡᠦᠬᠡᠳ", "χeʉχed"],  // Wiktionary хүүхэд (Mongolian), Mongolian-script spelling ᠬᠡᠦᠬᠡᠳ; IPA reads the script, as this row does.
     mnc: ["ᠵᡠᡳ", "dʒui"],  // Wiktionary + NorthEuraLex.
     mni: ["ꯑꯉꯥꯡ", "ɐŋaŋ"],  // Wiktionary + LSI.
     mnp: ["囝仔", "kuiŋ˨˩ tsiɛ˨˩"],  // dial-syn 小孩 (Jian'ou) + MCPDict 建甌.

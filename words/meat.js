@@ -973,7 +973,7 @@ WORDS.meat = {
     mlm: ["sik8", "sik˩˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["na:n4", "naːn˨˦"],  // ABVD (lexibank/abvd CLDF).
     mn: ["мах", "max"],  // Wiktionary + NorthEuraLex.
-    mn_cn: ["ᠮᠢᠬ᠎ᠠ", "mɑχ"],  // Wiktionary мах, written ᠮᠢᠬ᠎ᠠ in the traditional script (Wiktionary gives Ulaanbaatar [maχ]); IPA with the back ɑ this row uses for a (fire ᠭᠠᠯ ɡɑl).
+    mn_cn: ["ᠮᠢᠬ᠎ᠠ", "miχa"],  // Wiktionary мах (Mongolian), Mongolian-script spelling ᠮᠢᠬ᠎ᠠ; IPA reads the script, as this row does.
     mnc: ["ᠶᠠᠯᡳ", "jali"],  // Wiktionary + NorthEuraLex.
     mni: ["ꯁꯥ", "sá"],  // Wiktionary + lexibank.
     mnp: ["肉", "ny˦˨"],  // Wiktionary 肉 (Jian'ou).

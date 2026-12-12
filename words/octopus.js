@@ -67,6 +67,7 @@ WORDS.octopus = {
   family: {
     emi: "kurita",
     en: "eight",
+    mn_cn: "unknown",
     zh: "zhangyu",
     ar: "eight",
     fr: "many",
@@ -428,6 +429,7 @@ WORDS.octopus = {
   data: {
     emi: ["uita", "uita"],  // From ACD Mussau: uita.
     en: ["octopus", "ˈɒktəpəs"],  // Borrowed via Latin from Greek oktṓpous, 'eight-foot'.
+    mn_cn: ["ᠨᠠᠢᠮᠠᠯᠵᠢ", "naimaldʒi"],  // Wiktionary наймалж (Mongolian), Mongolian-script spelling ᠨᠠᠢᠮᠠᠯᠵᠢ; IPA reads the script, as this row does.
     zh: ["章鱼", "ʈʂɑŋ˥ y˧˥"],  // The standard name; colloquial 八爪鱼 'eight-claw fish' is also used, and the origin of 章 here is not given in the sources.
     ar: ["أخطبوط", "ʔuxtˤubuːtˤ"],  // From Greek oktṓpous 'eight-foot'; also vocalised ʔaxṭabūṭ.
     fr: ["pieuvre", "pjœvʁ"],  // Popularised by Victor Hugo from Guernsey Norman, ultimately Latin polypus < Greek polýpous 'many-footed'; poulpe is a synonym.

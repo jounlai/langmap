@@ -348,6 +348,7 @@ WORDS.flower = {
     mlm: "plain",
     mmd: "plain",
     mn: "cecek",
+    mn_cn: "cecek",
     mnc: "plain",
     mni: "plain",
     mnp: "hua",
@@ -904,6 +905,7 @@ WORDS.flower = {
     mlm: ["hwa1", "hwa˦˨"],  // ABVD (lexibank/abvd) Mulam (Dongmen) and (Siba) hwa1 (flower); IDS Mulam hwa.1.
     mmd: ["wa1", "wa˦˨"],  // ABVD (lexibank/abvd) Maonan wa1 (flower); IDS Maonan wa.1.
     mn: ["цэцэг", "tsʰetsək"],  // en.Wiktionary цэцэг "flower" [t͜sʰe̞ʰ.t͜sɘ̝̆k] (simplified); en.Wiktionary translation table (English flower)
+    mn_cn: ["ᠴᠡᠴᠡᠭ", "tʃetʃeɡ"],  // Wiktionary цэцэг (Mongolian), Mongolian-script spelling ᠴᠡᠴᠡᠭ; IPA reads the script, as this row does.
     mnc: ["ᡳᠯᡥᠠ", "ilxa"],  // en.Wiktionary Manchu ᡳᠯᡥᠠ (ilha) "flower" [il.χä]; NorthEuraLex ilha [i l x a]; Robbeets Altaic (lexibank)
     mni: ["ꯂꯩ", "ləi"],  // Wiktionary Manipuri ꯂꯩ (noun) 'flower' [lɐj]; marrisonnaga Manipuri lei; ꯩ written əi as in the row (ꯃꯩ mə́i)
     mnp: ["花", "xua˥˦"],  // Wiktionary Module:dialect synonyms/zh/花朵 Jian'ou 花; IPA Wiktionary 花 Jian'ou /xua⁵⁴/; MCPDict 建瓯 花 xua [1]

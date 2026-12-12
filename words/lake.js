@@ -329,6 +329,7 @@ WORDS.lake = {
     ml: "tadaga",
     mlm: "plain",
     mn: "naxur",
+    mn_cn: "naxur",
     mni: "plain",
     mns: "plain",
     moh: "plain",
@@ -809,6 +810,7 @@ WORDS.lake = {
     ml: ["തടാകം", "t̪aɖaːɡam"],  // Wiktionary entry തടാകം (lake, tank, pond); NorthEuraLex തടാകം [t̪aɖaːgam]
     mlm: ["hu2", "hu˩˨˩"],  // ABVD (lexibank/abvd) Mulam (Siba) hu2 (lake); IDS Mulam hu.2. Tone 2 = ˩˨˩ as the row's nan2.
     mn: ["нуур", "nʊːr"],  // Wiktionary entry нуур (lake), IPA [no̙ːr]
+    mn_cn: ["ᠨᠠᠭᠤᠷ", "naɣur"],  // Wiktionary нуур (Mongolian), Mongolian-script spelling ᠨᠠᠭᠤᠷ; IPA reads the script, as this row does.
     mni: ["ꯄꯥꯠ", "pat"],  // Wiktionary entry ꯄꯥꯠ (lake), IPA [pat]; lexibank marrisonnaga Manipuri pat lake
     mns: ["тӯр", "tuːr"],  // Wiktionary entry тӯр (lake); NorthEuraLex тӯр; IDS tur̃
     moh: ["kaniá:tare", "kanjáːdare"],  // en.Wiktionary Mohawk entry "kaniá꞉tare" (lake; Maracle 1990 p.172); also entry "kaniá꞉tara" (lake; wide river; KTD) = dialect spelling variant; intervocalic t→d as row k→ɡ (ohnéːɡanos)

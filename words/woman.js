@@ -419,6 +419,7 @@ WORDS.woman = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mni: "plain",
     mnk: "plain",
@@ -1111,6 +1112,7 @@ WORDS.woman = {
     mlm: ["ti6 pwa2", "ti˩˩ pwa˩˨˩"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["la:k8 bi:k7", "laːk˨˦ biːk˦˦"],  // ABVD (lexibank/abvd CLDF).
     mn: ["эмэгтэй", "eməxtʰeː"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠡᠮᠡᠭᠲᠡᠢ", "emeɡtei"],  // Wiktionary эмэгтэй (Mongolian), Mongolian-script spelling ᠡᠮᠡᠭᠲᠡᠢ; IPA reads the script, as this row does.
     mnc: ["ᡥᡝᡥᡝ", "xəxə"],  // Wiktionary + NorthEuraLex.
     mni: ["ꯅꯨꯄꯤ", "nupi"],  // Wiktionary + lexibank.
     mnk: ["musoo", "musoː"],  // en.wiktionary Appendix:Niger-Congo Swadesh lists.

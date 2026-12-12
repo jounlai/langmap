@@ -272,6 +272,7 @@ WORDS.all = {
     ml: "ellv",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mni: "plain",
     mnk: "plain",
     mns: "plain",
@@ -635,6 +636,7 @@ WORDS.all = {
     ml: ["എല്ലാം", "elːaːm"],  // Wiktionary all trans + എല്ലാം det "all" /ellaːm/; NorthEuraLex എല്ലാം
     mmd: ["ju:n3", "juːn˥˩"],  // IDS Maonan: ju:n.3 (every, all)
     mn: ["бүх", "pux"],  // Wiktionary бүх /pux/ "all, every"
+    mn_cn: ["ᠪᠦᠬᠦ", "bʉχʉ"],  // Wiktionary бүх (Mongolian), Mongolian-script spelling ᠪᠦᠬᠦ; IPA reads the script, as this row does.
     mni: ["ꯄꯨꯝꯅꯃꯛ", "pumnəmək"],  // Wiktionary Manipuri ꯄꯨꯝꯅꯃꯛ "all" [pumnɐmɐk]; peirosst Manipuri all pum=namak
     mnk: ["bee", "beː"],  // lexibank johanssonsoundsymbolic Mandinka ALL bee [b eː]; en.Wiktionary Appendix:Niger-Congo Swadesh lists Mandinka 'all' bee
     mns: ["пуссын", "ˈpusːɪn"],  // NorthEuraLex пуссын [pusːɪn]; IDS pussɨn

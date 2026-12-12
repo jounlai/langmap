@@ -319,6 +319,7 @@ WORDS.feather = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mni: "plain",
     mnk: "plain",
@@ -804,6 +805,7 @@ WORDS.feather = {
     mlm: ["tsən1", "tsən˦˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["sən1", "sən˦˨"],  // ABVD (lexibank/abvd CLDF).
     mn: ["өд", "ɵt"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠥᠳᠦ", "ødʉ"],  // Wiktionary өд (Mongolian), Mongolian-script spelling ᠥᠳᠦ; IPA reads the script, as this row does.
     mnc: ["ᡶᡠᠩᡤᠠᡥᠠ", "fuŋɡaxa"],  // Wiktionary + NEL fungaha; Oskolskaya fuŋɢaχa.
     mni: ["ꯃꯇꯨ", "mɐtu"],  // Wiktionary + lexibank.
     mnk: ["tiyo", "tijo"],  // en.wiktionary Appendix:Niger-Congo Swadesh lists; johanssonsoundsymbolic.

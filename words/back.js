@@ -317,6 +317,7 @@ WORDS.back = {
     mk: "plain",
     ml: "plain",
     mlm: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mns: "plain",
     moh: "plain",
@@ -784,6 +785,7 @@ WORDS.back = {
     mk: ["грб", "ɡr̩p"],  // Wiktionary entry грб "back"; IE-CoR
     ml: ["മുതുക്", "muduɡɨ"],  // Wiktionary മുതുക് (Malayalam noun 'back of the body'); NorthEuraLex മുതുക്; LSI mudugᵃ
     mlm: ["lən2 la:i2", "lən˩˨˩ laːi˩˨˩"],  // ABVD (lexibank/abvd) Mulam (Dongmen) lən2 la:i2 (back) — the row's source list; IDS Mulam u.1 la:i.2 lən.2 la:i.2 contains it. Tone 2 ˩˨˩ as the row's nan2.
+    mn_cn: ["ᠨᠢᠷᠤᠭᠤ", "niruɣu"],  // Wiktionary нуруу (Mongolian), Mongolian-script spelling ᠨᠢᠷᠤᠭᠤ; IPA reads the script, as this row does.
     mnc: ["ᡶᡳᠰᠠ", "fisa"],  // Wiktionary ᡶᡳᠰᠠ (fisa, Manchu noun "back (of a body)"); NEL fisa; robbeets fisa
     mns: ["сыс", "sɪs"],  // NEL сыс (Northern Mansi "back"); IDS sɨs
     moh: ["óhswaʼ", "óhswaʔ"],  // Wiktionary óhswaʼ "back" (ohná꞉ken is "back, behind")

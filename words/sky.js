@@ -354,6 +354,7 @@ WORDS.sky = {
     mlm: "plain",
     mmd: "plain",
     mn: "tangri",
+    mn_cn: "tangri",
     mnc: "plain",
     mni: "plain",
     mns: "plain",
@@ -900,6 +901,7 @@ WORDS.sky = {
     mlm: ["mən1", "mən˦˨"],  // ABVD (lexibank/abvd) Mulam (Dongmen) and (Siba) mən1 (sky); IDS Mulam mən.1. Tone 1 = ˦˨ as the row's fi1.
     mmd: ["bən2", "bən˨˧˩"],  // ABVD (lexibank/abvd) Maonan bən2 (sky); IDS Maonan pən.2 (same word, IDS writes the initial p). Tone 2 = ˨˧˩ as the row's nu:n2.
     mn: ["тэнгэр", "tʰeŋɡer"],  // Wiktionary entry тэнгэр (sky, heaven), IPA /tʰeŋ.ɡer/
+    mn_cn: ["ᠲᠩᠷᠢ", "teŋri"],  // Wiktionary тэнгэр (Mongolian), Mongolian-script spelling ᠲᠩᠷᠢ; IPA reads the script, as this row does.
     mnc: ["ᠠᠪᡴᠠ", "abka"],  // Wiktionary entry ᠠᠪᡴᠠ abka (sky, heaven); NorthEuraLex abka
     mni: ["ꯑꯇꯤꯌꯥ", "ətija"],  // Wiktionary entry ꯑꯇꯤꯌꯥ (sky), IPA [ɐtija] (ɐ written ə as the row does); lexibank marrisonnaga Manipuri atiya sky
     mns: ["то̄рум", "ˈtoːrum"],  // Wiktionary entry то̄рум (1. sky, 2. god); NorthEuraLex то̄рум

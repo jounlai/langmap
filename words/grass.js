@@ -322,6 +322,7 @@ WORDS.grass = {
     ml: "pul",
     mlm: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mni: "plain",
     mnp: "cao",
@@ -830,6 +831,7 @@ WORDS.grass = {
     ml: ["പുല്ല്", "pulːɨ"],  // Wiktionary പുല്ല് 'grass' /pulːɨ/ + translation table; NorthEuraLex പുല്ല്
     mlm: ["ɣɔk8", "ɣɔk˩˨"],  // ABVD (lexibank/abvd) Mulam (Dongmen) and (Siba) ɣɔk8 (grass); IDS Mulam hɣɔk.8. Tone 8 = ˩˨ as the row's nɔk8.
     mn: ["өвс", "ows"],  // en.Wiktionary өвс "grass" (first sense; then hay, herb) /ows/ (Ulaanbaatar); en.Wiktionary translation table (English grass) (also ногоо "herbs, grass, vegetables", not first-gloss grass)
+    mn_cn: ["ᠡᠪᠡᠰᠦ", "ebesʉ"],  // Wiktionary өвс (Mongolian), Mongolian-script spelling ᠡᠪᠡᠰᠦ; IPA reads the script, as this row does.
     mnc: ["ᠣᡵᡥᠣ", "orxo"],  // en.Wiktionary Manchu ᠣᡵᡥᠣ (orho) "grass" [ɔr.χɔ]; NorthEuraLex [ɔ r x ɔ]; Robbeets Altaic (lexibank); IPA in row style (h→x as ɡasxa)
     mni: ["ꯅꯥꯄꯤ", "napi"],  // Wiktionary Manipuri ꯅꯥꯄꯤ 'grass' (first gloss) [napi]; marrisonnaga Manipuri napi
     mnp: ["草", "tsʰau˨˩"],  // Wiktionary 草 'grass' Jian'ou /t͡sʰau²¹/

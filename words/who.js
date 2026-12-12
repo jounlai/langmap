@@ -397,6 +397,7 @@ WORDS.who = {
     mlm: "plain",
     mmd: "plain",
     mn: "ken",
+    mn_cn: "ken",
     mnc: "plain",
     mni: "plain",
     mnp: "plain",
@@ -1002,6 +1003,7 @@ WORDS.who = {
     mlm: ["nau2", "nau˩˨˩"],  // ABVD Mulam (Dongmen) nau2 (who?); ABVD Mulam (Siba) nau2; IDS Mulam nau.2
     mmd: ["ai1 nau1", "ai˦˨ nau˦˨"],  // ABVD Maonan: ai1 nau1 (who?); IDS Maonan ai.1 nau.1 (who?)
     mn: ["хэн", "xeŋ"],  // Wiktionary хэн /ˈxeŋ/; Wiktionary translation table
+    mn_cn: ["ᠬᠡᠨ", "χen"],  // Wiktionary хэн (Mongolian), Mongolian-script spelling ᠬᠡᠨ; IPA reads the script, as this row does.
     mnc: ["ᠸᡝ", "wə"],  // Wiktionary ᠸᡝ we [wə]; NorthEuraLex we; Robbeets Altaic (lexibank) wə
     mni: ["ꯀꯅꯥ", "kəna"],  // Wiktionary Manipuri ꯀꯅꯥ "who" [kɐna]; peirosst/Marrison/LSI kana
     mnp: ["孰人", "su˥˦ neiŋ˧˧"],  // Wiktionary Module:dialect synonyms/zh/誰 Jian'ou 孰人 (first); IPA Wiktionary 孰人 Jian'ou /su⁵⁴ neiŋ³³/

@@ -360,6 +360,7 @@ WORDS.hair = {
     mlm: "plain",
     mmd: "plain",
     mn: "husun",
+    mn_cn: "husun",
     mnc: "plain",
     mni: "plain",
     mnp: "mao",
@@ -939,6 +940,7 @@ WORDS.hair = {
     mlm: ["pɣam1 kɣo3", "pɣam˦˨ kɣo˥˧"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["pjam1", "pjam˦˨"],  // ABVD (lexibank/abvd CLDF).
     mn: ["үс", "us"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠦᠰᠦ", "ʉsʉ"],  // Wiktionary үс (Mongolian), Mongolian-script spelling ᠦᠰᠦ; IPA reads the script, as this row does.
     mnc: ["ᡶᡠᠨᡳᠶᡝᡥᡝ", "funijəxə"],  // Wiktionary + NEL funiyehe [funijɤxɤ]; LSI fuñiyehe.
     mni: ["ꯁꯝ", "sam"],  // Wiktionary + lexibank.
     mnp: ["头毛", "tʰe˧˧ mau˧˧"],  // Wiktionary 頭毛 (Jian'ou) + dial-syn + MCPDict.

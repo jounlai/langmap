@@ -283,6 +283,7 @@ WORDS.wash = {
     ml: "plain",
     mlm: "plain",
     mn: "ugiya",
+    mn_cn: "ugiya",
     mnc: "plain",
     mnp: "xi",
     moc: "plain",
@@ -678,6 +679,7 @@ WORDS.wash = {
     ml: ["കഴുകുക", "kaɻuɡuɡa"],  // Wiktionary entry കഴുകുക (to wash, with water or liquid); NorthEuraLex കഴുകുക [kaɻuguga]
     mlm: ["suk7", "suk˥˥"],  // IDS (lexibank/ids) Mulam suk.7 (wash). Tone 7 = ˥˥.
     mn: ["угаах", "ʊɡaːx"],  // Wiktionary entry угаах (to wash)
+    mn_cn: ["ᠤᠭᠠᠬᠤ", "uɣaχu"],  // Wiktionary угаах (Mongolian), Mongolian-script spelling ᠤᠭᠠᠬᠤ; IPA reads the script, as this row does.
     mnc: ["ᠣᠪᠣᠮᠪᡳ", "obombi"],  // Wiktionary entry ᠣᠪᠣᠮᠪᡳ (to wash); NorthEuraLex obombi
     mnp: ["洗", "sai˨˩"],  // en.wiktionary Module:dialect synonyms/zh/洗 (Jian'ou 洗); en.wiktionary 洗 zh-pron (Jian'ou /sai²¹/)
     moc: ["kijo", "kijo"],  // IDS (lexibank ids) Mocoví WASH kiyo

@@ -340,6 +340,7 @@ WORDS.wing = {
     mkz: "plain",
     ml: "dedr2591",
     mmd: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mns: "plain",
     mnw: "plain",
@@ -828,6 +829,7 @@ WORDS.wing = {
     mkz: ["liakai", "liakai"],  // lexibank abvd (Makasae, source 404) liakai 'wing'
     ml: ["ചിറക്", "tʃiraɡɨ"],  // Wiktionary ചിറക് 'wing' /t͡ʃirɐɡɨ/ + translation table; NorthEuraLex ചിറക്
     mmd: ["va5", "va˦˦"],  // ABVD (lexibank/abvd) Maonan va5 (wing); IDS Maonan va.5. Tone 5 = ˦˦ as the row's leaf va5.
+    mn_cn: ["ᠳᠠᠯᠠᠪᠴᠢ", "dalabtʃi"],  // Wiktionary далавч (Mongolian), Mongolian-script spelling ᠳᠠᠯᠠᠪᠴᠢ; IPA reads the script, as this row does.
     mnc: ["ᠠᠰᡥᠠ", "asxa"],  // en.Wiktionary Manchu ᠠᠰᡥᠠ (asha) "wing" [äs.χä]; NorthEuraLex [a s x a]; Robbeets Altaic (lexibank)
     mns: ["товыл", "ˈtowəl"],  // en.Wiktionary Northern Mansi товыл "wing" [towəl]; NorthEuraLex; IDS towl
     mnw: ["သၞေၚ်", "hneaŋ"],  // English Wiktionary Mon "သၞေၚ်" n. wing; feather; fin, /hneaŋ/; ABVD Mon hneaŋ (wing).

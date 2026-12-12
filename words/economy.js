@@ -226,6 +226,7 @@ WORDS.economy = {
     mk: "household",
     ml: "wealth",
     mn: "wealth",
+    mn_cn: "wealth",
     mr: "wealth",
     ms: "household",
     mt: "household",
@@ -487,6 +488,7 @@ WORDS.economy = {
         mk: "loan",
         ml: "learned",
         mn: "own",
+        mn_cn: "own",
         mr: "learned",
         ms: "loan",
         mt: "loan",
@@ -745,6 +747,7 @@ WORDS.economy = {
         mk: "econ",
         ml: "plain",
         mn: "plain",
+        mn_cn: "plain",
         mr: "artha",
         ms: "econ",
         mt: "econ",
@@ -1004,6 +1007,7 @@ WORDS.economy = {
     mk: ["економија / стопанство", "ɛkɔˈnɔmija / ˈstɔpanstvɔ"],  // Wiktionary entry стопанство 'economy' < стопан 'master, owner' + Wikidata/mk.wikipedia label
     ml: ["സമ്പദ്ഘടന", "sambadɡʱaɖana"],  // Wiktionary: sampad 'wealth' + ghaṭana
     mn: ["эдийн засаг", "ediːn dzasəɡ"],  // Wiktionary: эд 'goods' (genitive) + засаг 'government'; also 'finance'
+    mn_cn: ["ᠡᠳ᠋ ᠦᠨ ᠵᠠᠰᠠᠭ", "edʉn dʒasaɣ"],  // Wiktionary эдийн засаг (Mongolian), Mongolian-script spelling ᠡᠳ᠋ ᠦᠨ ᠵᠠᠰᠠᠭ; IPA reads the script, as this row does.
     mr: ["अर्थव्यवस्था", "əɾtʰəʋjəʋəstʰaː"],  // mr.wikipedia, running text; artha 'wealth, money' + vyavasthā 'system' (Wiktionary)
     ms: ["ekonomi", "ekoˈnomi"],  // Wiktionary Malay, from English economy; < Greek oikonomia 'management of a household'
     mt: ["ekonomija", "ɛkɔnɔˈmiːja"],  // Wiktionary Maltese, from Italian economia; < Greek oikonomia 'management of a household'

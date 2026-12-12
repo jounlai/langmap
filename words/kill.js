@@ -321,6 +321,7 @@ WORDS.kill = {
     ml: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "wa",
     mnp: "sha",
     mns: "wide",
@@ -811,6 +812,7 @@ WORDS.kill = {
     ml: ["കൊല്ലുക", "kolːuɡa"],  // Wiktionary; NorthEuraLex.
     mmd: ["ha3", "ha˥˩"],  // ABVD (lexibank/abvd CLDF).
     mn: ["алах", "aɮax"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠠᠯᠠᠬᠤ", "alaχu"],  // Wiktionary алах (Mongolian), Mongolian-script spelling ᠠᠯᠠᠬᠤ; IPA reads the script, as this row does.
     mnc: ["ᠸᠠᠮᠪᡳ", "wambi"],  // Wiktionary + NorthEuraLex.
     mnp: ["杀", "suɛ˨˦"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     mns: ["алуӈкве", "ˈaluŋkʷe"],  // NorthEuraLex + IDS.

@@ -260,6 +260,7 @@ WORDS.grease = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mns: "plain",
     mrj: "kuje",
     mt: "sahm",
@@ -629,6 +630,7 @@ WORDS.grease = {
     mlm: ["man2", "man˩˨˩"],  // ABVD Mulam (Dongmen) man2 (fat/grease; also jəu2); IDS Mulam man.2 (grease, fat)
     mmd: ["man2", "man˨˧˩"],  // ABVD Maonan: man2 (fat/grease; also ju2); IDS Maonan man.2 (grease, fat)
     mn: ["өөх", "oːx"],  // Wiktionary өөх /oːx/ "fat, grease"; Wiktionary translation table grease (animal fat) өөх
+    mn_cn: ["ᠥᠭᠡᠬᠦ", "øɡeχʉ"],  // Wiktionary өөх (Mongolian), Mongolian-script spelling ᠥᠭᠡᠬᠦ; IPA reads the script, as this row does.
     mns: ["вой", "woj"],  // NorthEuraLex вой [woj]; IDS woy (grease, fat)
     mrj: ["кая", "kɑja"],  // NorthEuraLex кая [kɑja] (fat)
     mt: ["xaħam", "ˈʃaħam"],  // en.Wiktionary xaħam (Maltese) /ˈʃa.ħam/ fat (anatomy, cooking)

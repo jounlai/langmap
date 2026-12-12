@@ -285,6 +285,7 @@ WORDS.ice = {
     mlm: "plain",
     mmd: "plain",
     mn: "molsun",
+    mn_cn: "molsun",
     mnc: "zuke",
     mni: "barf",
     mns: "jane",
@@ -693,6 +694,7 @@ WORDS.ice = {
     mlm: ["nui1", "nui˦˨"],  // IDS (lexibank/ids) Mulam nui.1 (ice).
     mmd: ["tweŋ5", "tweŋ˦˦"],  // IDS (lexibank/ids) Maonan tweŋ.5 (ice).
     mn: ["мөс", "mɘs"],  // en.Wiktionary мөс "ice (frozen water)" /mos/, /mɘs/; en.Wiktionary translation table (English ice)
+    mn_cn: ["ᠮᠥᠰᠥ", "møsø"],  // Wiktionary мөс (Mongolian), Mongolian-script spelling ᠮᠥᠰᠥ; IPA reads the script, as this row does.
     mnc: ["ᠵᡠᡥᡝ", "dʒuxə"],  // en.Wiktionary Manchu ᠵᡠᡥᡝ (juhe) "ice" [t͡ʃu.χə]; NorthEuraLex juhe [dʒ u x ɤ]; Robbeets Altaic (lexibank) ʤuhə; IPA in row style (ᠵᡝᠮᠪᡳ dʒəmbi)
     mni: ["ꯕꯔꯞ", "bəɾəp"],  // Wiktionary Manipuri ꯕꯔꯞ 'ice' [bɐɾɐp] (< Persian barf); ɐ written ə as in the row
     mns: ["я̄ӈк", "jaːŋk"],  // NorthEuraLex я̄ӈк [j aː ŋ k]; IDS yaŋk

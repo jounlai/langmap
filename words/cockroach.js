@@ -66,6 +66,7 @@ WORDS.cockroach = {
     sw: "mende — mdudu msumbufu wa nyumbani. Neno la Kihispania cucaracha liligeuka kwa Kiingereza kuwa cockroach, kana kwamba ni cock + roach; neno la Kiholanzi kakkerlak lilienea katika lugha za Bahari ya Kaskazini, na neno la Kituruki lilifika mashariki kama таракан ya Kirusi. Kifaransa humwita cafard, kutoka Kiarabu kāfir 'kafiri'. Lugha nyingi humwita kwa jina la watu jirani (Kicheki šváb 'Mswabia', Kilatvia prusaks 'Mprasia'), kwa mkate, mafuta au bafu ya umma (Kituruki hamam böceği). Kijapani ゴキブリ kinatoka gokikaburi 'mtafuna bakuli'.",
   },
   family: {
+    mn_cn: "plain",
     ro: "plain",
     sq: "plain",
     za: "plain",
@@ -515,6 +516,7 @@ WORDS.cockroach = {
     unknown: {"color":"#b45309","emoji":"❓","en":"not yet determined · needs a source","ja":"未判定 · 出典待ち","ko":"미판정 · 출처 필요","zh":"尚未判定 · 待查证","yue":"重未判定 · 等考證","vi":"chưa xác định · cần nguồn","th":"ยังไม่ระบุ · รอแหล่งอ้างอิง","id":"belum ditentukan · perlu sumber","hi":"अनिर्धारित · स्रोत चाहिए","de":"noch offen · Beleg fehlt","fr":"non déterminé · source manquante","it":"non determinato · manca la fonte","es":"sin determinar · falta la fuente","pt":"por determinar · falta a fonte","ru":"не определено · нужен источник","uk":"не визначено · потрібне джерело","ar":"لم يُحدَّد بعد · بحاجة إلى مصدر","he":"טרם נקבע · דרוש מקור","sw":"haijabainishwa · chanzo kinahitajika"},
   },
   data: {
+    mn_cn: ["ᠵᠣᠣᠮ᠎ᠠ", "dʒooma"],  // Wiktionary жоом (Mongolian), Mongolian-script spelling ᠵᠣᠣᠮ᠎ᠠ; IPA reads the script, as this row does.
     ro: ["gândac", "ɡɨnˈdak"],  // en.wiktionary gândac "beetle.
     sq: ["kacabu", "katsaˈbu"],  // Albanian dictionary text in sq.wiktionary: black insect living in houses.
     za: ["sap", "θaːp˧˥"],  // en.wiktionary sap.

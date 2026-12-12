@@ -340,6 +340,7 @@ WORDS.heavy = {
     mlm: "plain",
     mmd: "plain",
     mn: "kundu",
+    mn_cn: "kundu",
     mnc: "xorge",
     mns: "plain",
     moc: "plain",
@@ -838,6 +839,7 @@ WORDS.heavy = {
     mlm: ["çan1", "çan˦˨"],  // ABVD Mulam (Dongmen) and (Siba) çan1 (heavy); IDS Mulam śan.1. Tone 1 ˦˨.
     mmd: ["zan1", "zan˦˨"],  // ABVD Maonan zan1 (heavy); IDS Maonan zan.1. Tone 1 ˦˨ as the row's vi1.
     mn: ["хүнд", "xunt"],  // Wiktionary хүнд (Mongolian adj "heavy"), IPA /ˈxunt/
+    mn_cn: ["ᠬᠦᠨᠳᠦ", "χʉndʉ"],  // Wiktionary хүнд (Mongolian), Mongolian-script spelling ᠬᠦᠨᠳᠦ; IPA reads the script, as this row does.
     mnc: ["ᡠᠵᡝᠨ", "udʒən"],  // Wiktionary ᡠᠵᡝᠨ (ujen, Manchu adj, 1st gloss "heavy"); robbeetsaltaic uʤən
     mns: ["та̄рвитыӈ", "ˈtaːrwitɪŋ"],  // NEL та̄рвитыӈ (Northern Mansi "heavy"); IDS tar̃wʸitaŋ
     moc: ["resaʎi", "resaʎi"],  // IDS Mocoví re-salʸi; Johansson ɾesaʎi

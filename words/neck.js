@@ -349,6 +349,7 @@ WORDS.neck = {
     mlm: "plain",
     mmd: "plain",
     mn: "kujuxun",
+    mn_cn: "kujuxun",
     mnc: "plain",
     mni: "plain",
     mns: "sepa",
@@ -900,6 +901,7 @@ WORDS.neck = {
     mlm: ["lən3", "lən˥˧"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["dən4", "dən˨˦"],  // ABVD (lexibank/abvd CLDF).
     mn: ["хүзүү", "xuˈtsu"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠬᠦᠵᠦᠭᠦᠦ", "χʉdʒʉɡʉʉ"],  // Wiktionary хүзүү (Mongolian), Mongolian-script spelling ᠬᠦᠵᠦᠭᠦᠦ; IPA reads the script, as this row does.
     mnc: ["ᠮᠣᠩᡤᠣᠨ", "moŋɡon"],  // Wiktionary + NEL neck.
     mni: ["ꯉꯛ", "ŋak"],  // Wiktionary.
     mns: ["сыплув", "sɪpluw"],  // NorthEuraLex + IDS.

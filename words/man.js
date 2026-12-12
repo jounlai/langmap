@@ -363,6 +363,7 @@ WORDS.man = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mni: "plain",
     mnp: "nan",
@@ -955,6 +956,7 @@ WORDS.man = {
     mlm: ["ti6 kɔŋ1", "ti˩˩ kɔŋ˦˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["ai1 ᵐba:n1", "ai˦˨ ᵐbaːn˦˨"],  // ABVD (lexibank/abvd CLDF).
     mn: ["эр", "er"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠡᠷ᠎ᠡ", "ere"],  // Wiktionary эр (Mongolian), Mongolian-script spelling ᠡᠷ᠎ᠡ; IPA reads the script, as this row does.
     mnc: ["ᡥᠠᡥᠠ", "xaxa"],  // Wiktionary + NorthEuraLex.
     mni: ["ꯅꯨꯄꯥ", "nupɐ"],  // Wiktionary.
     mnp: ["男人", "naŋ˧˧ neiŋ˧˧"],  // Wiktionary 男人 (Jian'ou) + dial-syn.

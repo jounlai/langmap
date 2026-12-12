@@ -295,6 +295,7 @@ WORDS.sing = {
     ml: "patu",
     mlm: "plain",
     mn: "dawu",
+    mn_cn: "dawu",
     mnc: "plain",
     moc: "plain",
     mqy: "plain",
@@ -712,6 +713,7 @@ WORDS.sing = {
     ml: ["പാടുക", "paːɖuɡa"],  // Wiktionary entry പാടുക (to sing); NorthEuraLex പാടുക [paːɖuga]
     mlm: ["thja:ŋ5", "tʰjaːŋ˦˦"],  // IDS (lexibank/ids) Mulam thja:ŋ.5 (sing); th written tʰ. Tone 5 = ˦˦ as the row's fa5.
     mn: ["дуулах", "dʊːlax"],  // Wiktionary entry дуулах Etym.2 (to sing)
+    mn_cn: ["ᠳᠤᠭᠤᠯᠠᠬᠤ", "duɣulaχu"],  // Wiktionary дуулах (Mongolian), Mongolian-script spelling ᠳᠤᠭᠤᠯᠠᠬᠤ; IPA reads the script, as this row does.
     mnc: ["ᡠᠴᡠᠯᡝᠮᠪᡳ", "utʃuləmbi"],  // Wiktionary entry ᡠᠴᡠᠯᡝᠮᠪᡳ (to sing); NorthEuraLex uculembi
     moc: ["joʔwen", "joʔwen"],  // IDS (lexibank ids) Mocoví SING y-oʔwen
     mqy: ["dere", "dere"],  // DiACL Manggarai dere 'sing'

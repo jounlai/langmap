@@ -376,6 +376,7 @@ WORDS.what = {
     ml: "ya",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mni: "plain",
     mns: "mi",
@@ -940,6 +941,7 @@ WORDS.what = {
     ml: ["എന്ത്", "en̪d̪ɨ"],  // Wiktionary എന്ത് "what" /en̪t̪ɨ/ [en̪d̪ɨ]; NorthEuraLex; DravLex endə
     mmd: ["ni4 nam2", "ni˨˦ nam˨˧˩"],  // ABVD Maonan: ni4 nam2 (what?; also short nam2); IDS Maonan ni.4 nam.2 (what?)
     mn: ["юу", "jʊː"],  // Wiktionary юу /ˈjʊː/; Wiktionary translation table
+    mn_cn: ["ᠶᠠᠭᠤ", "jaɣu"],  // Wiktionary юу (Mongolian), Mongolian-script spelling ᠶᠠᠭᠤ; IPA reads the script, as this row does.
     mnc: ["ᠠᡳ", "ai"],  // Wiktionary ᠠᡳ ai; Wiktionary translation table; NorthEuraLex ai; Robbeets Altaic (lexibank) ai
     mni: ["ꯀꯔꯤ", "kəɾi"],  // Wiktionary Manipuri ꯀꯔꯤ "what" [kɐɾi]; peirosst/Marrison/LSI kari
     mns: ["ма̄ныр", "ˈmaːnɪr"],  // Wiktionary translation table ма̄ныр; NorthEuraLex маныр [manɪr]

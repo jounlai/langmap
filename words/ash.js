@@ -333,6 +333,7 @@ WORDS.ash = {
     ml: "plain",
     mlm: "plain",
     mn: "hunesu",
+    mn_cn: "hunesu",
     mnp: "hui",
     mns: "plain",
     mnw: "plain",
@@ -864,6 +865,7 @@ WORDS.ash = {
     ml: ["ചാരം", "tʃaːɾam"],  // Wiktionary + NorthEuraLex.
     mlm: ["pu1", "pu˦˨"],  // ABVD (lexibank/abvd CLDF).
     mn: ["үнс", "uns"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠦᠨᠡᠰᠦ", "ʉnesʉ"],  // Wiktionary үнс (Mongolian), Mongolian-script spelling ᠦᠨᠡᠰᠦ; IPA reads the script, as this row does.
     mnp: ["灰", "xo˥˦"],  // Wiktionary 灰 (Jian'ou) + MCPDict.
     mns: ["хӯлюм", "χuːʎum"],  // NorthEuraLex + IDS.
     mnw: ["ပ္တေၚ်", "katɑɲ"],  // Wiktionary.

@@ -374,6 +374,7 @@ WORDS.cloud = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "togukse",
     mni: "plain",
     mnp: "yun",
@@ -990,6 +991,7 @@ WORDS.cloud = {
     mlm: ["kwa3", "kwa˥˧"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["fa3", "fa˥˩"],  // ABVD (lexibank/abvd CLDF).
     mn: ["үүл", "uːl"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠡᠭᠦᠯᠡ", "eɡʉle"],  // Wiktionary үүл (Mongolian), Mongolian-script spelling ᠡᠭᠦᠯᠡ; IPA reads the script, as this row does.
     mnc: ["ᡨᡠᡤᡳ", "tuɡi"],  // Wiktionary + NorthEuraLex.
     mni: ["ꯂꯩꯆꯤꯟ", "lɐjtʃin"],  // Wiktionary.
     mnp: ["云", "œyŋ˨˩"],  // Wiktionary 雲 (Jian'ou) + dialectal data.

@@ -277,6 +277,7 @@ WORDS.seed = {
     mlm: "plain",
     mmd: "plain",
     mn: "hure",
+    mn_cn: "hure",
     mnc: "plain",
     mns: "plain",
     mnw: "plain",
@@ -687,6 +688,7 @@ WORDS.seed = {
     mlm: ["pan1", "pan˦˨"],  // IDS Mulam 'seed' pan.1
     mmd: ["pu4 van1", "pu˨˦ van˦˨"],  // IDS Maonan 'seed' pu.4 van.1
     mn: ["үр", "ur"],  // Wiktionary Mongolian үр /ur/ (botany: seed); Robbeets ür(in) (NorthEuraLex тариа = grain, dropped)
+    mn_cn: ["ᠦᠷ᠎ᠡ", "ʉre"],  // Wiktionary үр (Mongolian), Mongolian-script spelling ᠦᠷ᠎ᠡ; IPA reads the script, as this row does.
     mnc: ["ᡠᠰᡝ", "usə"],  // Wiktionary Manchu ᡠᠰᡝ (use, seed); NorthEuraLex use; Robbeets usə
     mns: ["сам", "sam"],  // NorthEuraLex (Northern Mansi) сам (seed); IDS sam; en.wikt seed translations
     mnw: ["မ", "mɛ̤ʔ"],  // Wiktionary Mon မ 'seed, kernel, …' /mɛ̤ʔ/

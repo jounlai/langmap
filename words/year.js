@@ -365,6 +365,7 @@ WORDS.year = {
     ml: "varsa",
     mlm: "plain",
     mn: "yil",
+    mn_cn: "yil",
     mnc: "aniga",
     mnw: "cnam",
     moc: "plain",
@@ -919,6 +920,7 @@ WORDS.year = {
     ml: ["വർഷം", "ʋaɾʂam"],  // Wiktionary entry വർഷം (year); NorthEuraLex വർഷം
     mlm: ["mɛ1", "mɛ˦˨"],  // ABVD (lexibank/abvd) Mulam (Dongmen) and (Siba) mɛ1 (year); IDS Mulam mɛ.1.
     mn: ["жил", "dʒil"],  // Wiktionary entry жил (year)
+    mn_cn: ["ᠵᠢᠯ", "dʒil"],  // Wiktionary жил (Mongolian), Mongolian-script spelling ᠵᠢᠯ; IPA reads the script, as this row does.
     mnc: ["ᠠᠨᡳᠶᠠ", "anija"],  // Wiktionary entry ᠠᠨᡳᠶᠠ aniya (year); Robbeets Altaic (lexibank robbeetsaltaic) anija
     mnw: ["သၞာံ", "hnam"],  // English Wiktionary Mon "သၞာံ" n. year, /hnam/ (via kaikki Mon dump); ABVD Mon hnam; year table သၞာံ.
     moc: ["ɲaaʁa", "ɲaaʁa"],  // IDS (lexibank ids) Mocoví YEAR ɲaaʁa

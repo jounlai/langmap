@@ -353,6 +353,7 @@ WORDS.smoke = {
     mlm: "plain",
     mmd: "plain",
     mn: "hutuga",
+    mn_cn: "hutuga",
     mnc: "sangnan",
     mni: "plain",
     mnp: "yan",
@@ -946,6 +947,7 @@ WORDS.smoke = {
     mlm: ["kwan1", "kwan˦˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["kwan2", "kwan˨˧˩"],  // ABVD (lexibank/abvd CLDF).
     mn: ["утаа", "ʊtʰa"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠤᠲᠤᠭ᠎ᠠ", "utuɣa"],  // Wiktionary утаа (Mongolian), Mongolian-script spelling ᠤᠲᠤᠭ᠎ᠠ; IPA reads the script, as this row does.
     mnc: ["ᡧᠠᠩᡤᡳᠶᠠᠨ", "ʃaŋɡijan"],  // Wiktionary + Robbeets.
     mni: ["ꯃꯩꯈꯨ", "mɐjkʰu"],  // Wiktionary + lexibank.
     mnp: ["烟", "iŋ˥˦"],  // Wiktionary 煙 (Jian'ou) + dialectal data.

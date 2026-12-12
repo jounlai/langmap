@@ -104,8 +104,8 @@
     "hash": "2dac7759e886f96d"
   },
   "polyglot/data.js": {
-    "version": 25,
-    "hash": "27e426ee0fa91cf9"
+    "version": 26,
+    "hash": "2ee83584868294c8"
   },
   "polyglot/game.css": {
     "version": 29,
@@ -136,8 +136,8 @@
     "hash": "687382022957af9c"
   },
   "progress_data.js": {
-    "version": 885,
-    "hash": "c83fa73776bb1499"
+    "version": 886,
+    "hash": "c0babc1d72486870"
   },
   "pwa.js": {
     "version": 4,
@@ -236,7 +236,7 @@
     "hash": "52f89430f552eb9a"
   },
   "word_manifest.js": {
-    "version": 1939,
+    "version": 1940,
     "hash": "4f0991bba44bb48d"
   },
   "wordmap_data.js": {

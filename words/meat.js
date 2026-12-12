@@ -386,13 +386,13 @@ WORDS.meat = {
     myv: "siwele",
     myx: "nyama",
     mzh: "plain",
-    nan: "rou",
+    nan: "plain",
     nan_hai: "rou",
-    nan_ph: "rou",
-    nan_qz: "rou",
+    nan_ph: "plain",
+    nan_qz: "plain",
     nan_te: "rou",
-    nan_xm: "rou",
-    nan_zz: "rou",
+    nan_xm: "plain",
+    nan_zz: "plain",
     nap: "caro",
     naq: "plain",
     nbl: "nyama",
@@ -536,6 +536,7 @@ WORDS.meat = {
     th: "nmy",
     ti: "plain",
     tkl: "plain",
+    tl: "plain",
     tn: "nyama",
     to: "plain",
     toi: "nyama",
@@ -627,6 +628,9 @@ WORDS.meat = {
     zh_zz: "rou",
     zu: "nyama",
     zza: "gawsta",
+  },
+  family2: {
+    tl: "caro",
   },
   routes: {
     mems: {"color":"#2563eb","emoji":"🥩","en":"Proto-Indo-European *mḗms (мясо, mish, मांस)","ja":"インド・ヨーロッパ祖語 *mḗms (мясо, mish, मांस)","ko":"인도유럽 조어 *mḗms (мясо, mish, मांस)","zh":"原始印欧语 *mḗms (мясо, mish, मांस)","yue":"原始印歐語 *mḗms (мясо, mish, मांस)","vi":"tiếng Ấn-Âu nguyên thủy *mḗms (мясо, mish, मांस)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mḗms (мясо, mish, मांस)","id":"Proto-Indo-Eropa *mḗms (мясо, mish, मांस)","hi":"आदि-भारोपीय *mḗms (мясо, mish, मांस)","de":"urindogermanisch *mḗms (мясо, mish, मांस)","fr":"le proto-indo-européen *mḗms (мясо, mish, मांस)","it":"il protoindoeuropeo *mḗms (мясо, mish, मांस)","es":"el protoindoeuropeo *mḗms (мясо, mish, मांस)","pt":"o proto-indo-europeu *mḗms (мясо, mish, मांस)","ru":"праиндоевропейское *mḗms (мясо, mish, मांस)","uk":"праіндоєвропейське *mḗms (мясо, mish, मांस)","ar":"الهندية الأوروبية الأم *mḗms (мясо، mish، मांस)","he":"הפרוטו-הודו-אירופית *mḗms (мясо, mish, मांस)","sw":"Kihindi-Ulaya asilia *mḗms (мясо, mish, मांस)"},
@@ -984,13 +988,13 @@ WORDS.meat = {
     myv: ["сывель", "sɨvelʲ"],  // NorthEuraLex + Wiktionary.
     myx: ["inyama", "iɲama"],  // lexibank tls Lumasaaba.
     mzh: ["tʼisan", "tʼisan"],  // WOLD.
-    nan: ["肉", "hik˦"],  // Wiktionary 肉 (Hokkien) + MCPDict 臺北.
+    nan: ["肉", "baʔ˧˨"],  // Wiktionary 肉 (Hokkien) bah, the everyday word for meat (豬肉 ti-bah pork), Taipei [baʔ]; jio̍k / lio̍k is only the literary reading
     nan_hai: ["肉", "hiɔk˧"],  // Wiktionary 肉 dialectal data (Haikou) + MCPDict.
-    nan_ph: ["肉", "hiak˨˦"],  // Wiktionary 肉 (Quanzhou/Philippines) + MCPDict.
-    nan_qz: ["肉", "hiak˨˦"],  // Wiktionary 肉 (Quanzhou/Philippines) + MCPDict.
+    nan_ph: ["肉", "baʔ˥"],  // Wiktionary 肉 (Hokkien) bah, the everyday word for meat (豬肉 ti-bah pork), Philippines [baʔ]; jio̍k / lio̍k is only the literary reading
+    nan_qz: ["肉", "baʔ˥"],  // Wiktionary 肉 (Hokkien) bah, the everyday word for meat (豬肉 ti-bah pork), Quanzhou [baʔ]; jio̍k / lio̍k is only the literary reading
     nan_te: ["肉", "nek˦"],  // Wiktionary 肉 (Teochew) + dialectal data.
-    nan_xm: ["肉", "hik˦"],  // Wiktionary 肉 (Xiamen) + MCPDict 厦門.
-    nan_zz: ["肉", "dziɔk˩˨˩"],  // Wiktionary 肉 (Zhangzhou) + MCPDict 漳州.
+    nan_xm: ["肉", "baʔ˧˨"],  // Wiktionary 肉 (Hokkien) bah, the everyday word for meat (豬肉 ti-bah pork), Xiamen [baʔ]; jio̍k / lio̍k is only the literary reading
+    nan_zz: ["肉", "baʔ˧˨"],  // Wiktionary 肉 (Hokkien) bah, the everyday word for meat (豬肉 ti-bah pork), Zhangzhou [baʔ]; jio̍k / lio̍k is only the literary reading
     nap: ["carne", "ˈkarnə"],  // IE-CoR; Wiktionary trans..
     naq: ["ǁgan-i", "ǁɡani"],  // en.wiktionary Appendix:Khoekhoe Swadesh list; johanssonsoundsymbolic.
     nbl: ["inyama", "iɲama"],  // en.wiktionary inyama (Southern Ndebele).
@@ -1134,6 +1138,7 @@ WORDS.meat = {
     th: ["เนื้อ", "nɯa̯˦˥"],  // Wiktionary.
     ti: ["ስጋ", "sɨɡa"],  // en.wiktionary ስጋ (Tigrinya); kitchensemitic.
     tkl: ["kanofi", "kanofi"],  // ABVD (lexibank abvd).
+    tl: ["laman / karne", "laˈman / kaɾˈne"],  // Wiktionary laman "meat; flesh" (< Proto-Philippine *lamán) and karne "meat" (< Spanish carne)
     tn: ["nama", "nama"],  // en.wiktionary Tswana Swadesh list; Bantu Swadesh; bantubvd.
     to: ["kakano", "kakano"],  // IDS (lexibank ids); ACD (Blust & Trussel, lexibank acd).
     toi: ["nyama", "ɲama"],  // lexibank sawkatokaleya; Bantu Swadesh.

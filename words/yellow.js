@@ -1171,7 +1171,7 @@ WORDS.yellow = {
     hsn_hy: ["黄", "uan˩˩˨"],
     czh_wy: ["黄", "xuɑ̃˩˩"],
     yue: ["黃", "wɔːŋ˨˩"],
-    nan: ["黃", "hɔŋ˨˦"],
+    nan: ["黃", "ŋ̍˨˦"],  // Wiktionary 黃 (Hokkien): n̂g/ûiⁿ vernacular, the everyday colour word; hông is only the literary reading (Taipei ŋ̍²⁴)
     zh_tw: ["黃", "xuaŋ˧˥"],
     wuu: ["黄", "ɦuɑ̃˨˧"],
     zh_db: ["黄", "xuaŋ˨˦"],
@@ -1196,7 +1196,7 @@ WORDS.yellow = {
     hak_tw: ["黃", "voŋ˩˩"],
     wuu_sz: ["黄", "ɦuɑ̃˨˨˧"],
     wuu_wz: ["黄", "ɦuɔ˧˩"],
-    nan_qz: ["黄", "hɔŋ˨˦"],
+    nan_qz: ["黄", "ŋ̍˨˦"],  // Wiktionary 黃 (Hokkien): n̂g/ûiⁿ vernacular, the everyday colour word; hông is only the literary reading (Quanzhou ŋ̍²⁴)
     nan_hai: ["黄", "huaŋ˧˩"],
     zh_wh: ["黄", "xuaŋ˨˩˧"],
     hak_hl: ["黃", "voŋ˥˥"],
@@ -1207,8 +1207,8 @@ WORDS.yellow = {
     zh_jn: ["黄", "xuaŋ˦˨"],
     zh_km: ["黄", "xuᴀ̃˧˩"],
     zh_xa: ["黄", "xuaɣ̃˨˦"],
-    nan_xm: ["黄", "hɔŋ˨˦"],
-    nan_zz: ["黄", "hɔŋ˩˧"],
+    nan_xm: ["黄", "ŋ̍˨˦"],  // Wiktionary 黃 (Hokkien): n̂g/ûiⁿ vernacular, the everyday colour word; hông is only the literary reading (Xiamen ŋ̍²⁴)
+    nan_zz: ["黄", "uĩ˩˧"],  // Wiktionary 黃 (Hokkien): n̂g/ûiⁿ vernacular, the everyday colour word; hông is only the literary reading (Zhangzhou ûiⁿ uĩ¹³)
     wuu_jh: ["黄", "uɑŋ˧˩˧"],
     wuu_jx: ["黄", "ɦuɑ̃˧˩"],
     yue_zs: ["黃", "wɔŋ˥˩"],

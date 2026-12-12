@@ -1254,8 +1254,8 @@ WORDS.blue = {
     zh_wenyan_edu: ["青", "tsʰɪŋ˥"],
     vi_han: ["青", "tʰaɲ˧˧"],
     dng: ["лан", "læ̃˨˦"], // was ["лан", "lan˨˦"] (vi dialect rules 2026-10-06)
-    nan_zz: ["蓝", "lam˩˧"], // was ["藍", "lam˩˧"] (zh simplified 2026-10-05)
-    nan_xm: ["蓝", "lam˨˦"], // was ["藍", "lam˨˦"] (zh simplified 2026-10-05)
+    nan_zz: ["蓝", "nã˩˧"],  // Wiktionary 藍 (Hokkien): nâ vernacular, the everyday colour word; lâm is only the literary reading (Zhangzhou nã¹³)
+    nan_xm: ["蓝", "nã˨˦"],  // Wiktionary 藍 (Hokkien): nâ vernacular, the everyday colour word; lâm is only the literary reading (Xiamen nã²⁴)
     nan: ["藍", "nã˨˦"],
     cpx: ["蓝", "laŋ˩˧"],
     yue_zs: ["藍", "lam˥˩"], // was ["藍", "lam˨˩"] (r46 fix 2026-10-03)

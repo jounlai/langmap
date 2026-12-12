@@ -1545,7 +1545,7 @@ WORDS.green = {
     zh_jh: ["绿", "luʔ˥˥"],
     zh_db: ["绿", "ly˥˧"],
     mnp: ["绿", "ly˦˨"],
-    zh_tj: ["绿", "ly˥˧"],
+    zh_tj: ["绿", "luei˥˧"],  // MCPDict 天津 綠 luei5 白, ly5 文.
     zh_wh: ["绿", "nou˨˩˧"],
     zh_zz: ["绿", "ly˨˦"],
     sd: ["سائو", "saːio"],

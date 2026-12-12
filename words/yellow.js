@@ -1180,7 +1180,7 @@ WORDS.yellow = {
     zh_yuan: ["黃", "xuaŋ"],
     zh_tang: ["黃", "ɦwaŋ"],
     cjy: ["黄", "xuɒ̃˩"],
-    hsn: ["黄", "ɸan˩˧"],
+    hsn: ["黄", "uan˩˧"],  // Wiktionary 黃 (Changsha): u̯an¹³ vernacular, ɸan¹³ literary; MCPDict 長沙 黃 uã2 白, ɸã2 文.
     gan: ["黄", "uɔŋ˦˥"],
     mnp: ["黄", "uaŋ˧˧"],
     nan_te: ["黄", "ŋ̍˥˥"],

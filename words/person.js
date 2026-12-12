@@ -1702,7 +1702,7 @@ WORDS.person = {
     wuu: ["人", "ɲin˨˧"],
     zh_jh: ["人", "ʐəŋ˩˧"],
     zh_db: ["人", "ʐən˨˦"],
-    zh_tj: ["人", "ʐən˦˥"],
+    zh_tj: ["人", "in˦˥"],  // MCPDict 天津 人 in2 白, ʐən2 文 — the well-known Tianjin yín.
     zh_wh: ["人", "nən˨˩˧"],
     zh_zz: ["人", "ʐən˦˨"],
     ta: ["ஆள்", "aːɭ"],

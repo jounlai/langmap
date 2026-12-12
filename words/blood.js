@@ -1432,7 +1432,7 @@ WORDS.blood = {
     ko_bus: ["피", "pʰi"],
     ko_jeju: ["피", "pʰi"],
     ko_yb: ["피", "pʰi"],
-    zh: ["血", "ɕɥɛ˥˩"],
+    zh: ["血", "ɕjɛ˨˩˦"],  // xiě, the colloquial reading used when 血 stands alone (Xiandai Hanyu Cidian 血 xiě 〈口〉; MCPDict 北京 marks xuè 文); xuè is the literary reading in compounds.
     yue: ["血", "hyːt˧"],
     nan: ["血", "huiʔ˧˨"],
     zh_tw: ["血", "ɕjɛ˨˩˦"],
@@ -1553,7 +1553,7 @@ WORDS.blood = {
     haw: ["koko", "koko"],
     mi: ["toto", "toto"],
     qu: ["yawar", "ˈjawaɾ"],
-    zh_db: ["血", "ɕɥɛ˥˧"],
+    zh_db: ["血", "ɕjɛ˨˩˧"],  // MCPDict 哈爾濱 血 ɕiɛ3 / ɕyɛ3 (third tone only; no xuè).
     zh_sc: ["血", "ɕye˨˩"],
     cdo: ["血", "haiʔ˨˦"],
     bo: ["ཁྲག", "ʈʂʰaʔ˥˧"],
@@ -2038,7 +2038,7 @@ WORDS.blood = {
     czh: ["血", "ɕyɛ˥"],
     cnp: ["血", "hyt˧"],
     zh_jh: ["血", "ɕyeʔ˥˥"],
-    zh_tj: ["血", "ɕye˨˩"],
+    zh_tj: ["血", "ɕie˨˩"],  // MCPDict 天津 血 ɕie1 白, ɕye1 文.
     zh_lz: ["血", "ɕyɛ˩˧"],
     dng: ["ще", "ɕiə˨˦"],
     hsb: ["krej", "krɛj"],

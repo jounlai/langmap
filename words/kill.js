@@ -828,7 +828,7 @@ WORDS.kill = {
     mzh: ["ilon", "ilon"],  // WOLD (lexibank wold).
     mzn: ["بکوشتن", "bækuʃten"],  // Wiktionary; IE-CoR.
     nan: ["刣", "tʰai˨˦"],  // Wiktionary dial-syn + Wiktionary.
-    nan_hai: ["杀", "sa˥˥"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
+    nan_hai: ["杀", "tua˥˥"],  // Wiktionary dial-syn 杀; reading MCPDict 海口: 殺 tua9 白, sa9 is the literary reading
     nan_ph: ["刣", "tʰai˨˦"],  // Wiktionary dial-syn + Wiktionary.
     nan_pn: ["刣", "tʰai˨˧"],  // Wiktionary dial-syn + MCPDict.
     nan_qz: ["刣", "tʰai˨˦"],  // Wiktionary dial-syn + Wiktionary.

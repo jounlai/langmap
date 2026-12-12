@@ -1197,7 +1197,7 @@ WORDS.yellow = {
     wuu_sz: ["黄", "ɦuɑ̃˨˨˧"],
     wuu_wz: ["黄", "ɦuɔ˧˩"],
     nan_qz: ["黄", "ŋ̍˨˦"],  // Wiktionary 黃 (Hokkien): n̂g/ûiⁿ vernacular, the everyday colour word; hông is only the literary reading (Quanzhou ŋ̍²⁴)
-    nan_hai: ["黄", "huaŋ˧˩"],
+    nan_hai: ["黄", "ui˧˩"],  // MCPDict 海口: 黃 ui2 白 "～色" (the colour word); huaŋ2 is the literary reading (～昏). Wiktionary 黃 Haikou /huaŋ³¹/, /ui³¹/
     zh_wh: ["黄", "xuaŋ˨˩˧"],
     hak_hl: ["黃", "voŋ˥˥"],
     wuu_hz: ["黄", "ɦuæ̃˨˩˧"],

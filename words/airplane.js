@@ -1381,7 +1381,7 @@ WORDS.airplane = {
     ha: ["jirgin sama", "dʒíɽɡín sámà"],  // Wiktionary: jirgi vehicle + sama; WOLD own compound
     hak_cn: ["飞机", "fi˦ ki˦"],  // Wiktionary 飛機 reading for this place; ly + machine, 1893, calque of English flying machine
     hak_hl: ["飛行機", "fui˥˧ haŋ˥˥ ki˥˧"],  // Wiktionary 飛行機 fuiˋ hang giˋ (Hailu), from Japanese
-    hak_tw: ["飛行機", "fi˨˦ haŋ˩˩ ki˨˦"],  // Wiktionary 飛行機 fî-hàng-kî (Sixian), from Japanese
+    hak_tw: ["飛行機", "pi˨˦ haŋ˩˩ ki˨˦"],  // Taiwan MOE Hakka dictionary (Sixian) 飛行機 bi24 hang11 gi24, also read fi24 (Wiktionary fî-hàng-kî); 飛 bi is the vernacular reading. From Japanese
     haw: ["mokulele", "mokulele"],  // Wiktionary: moku large ship + lele fly; WOLD
     he: ["מטוס", "maˈtos"],  // Wiktionary + he.wikipedia מטוס
     hi: ["हवाई जहाज़ / विमान", "ɦəʋaːiː dʒəɦaːz / ʋɪmaːn"],  // Wiktionary: हवाई जहाज़ air ship, calque of aircraft; विमान from Sanskrit vimāna

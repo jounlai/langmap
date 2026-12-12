@@ -1022,7 +1022,7 @@ WORDS.week = {
     yue: ["星期", "sɪŋ˥ kʰei˨˩"],
     yue_ts: ["星期", "ɬen˧˧ kʰei˨˨"],
     hak_tw: ["禮拜", "li˨˦ pai˥˥"],  // 禮拜 'worship (day)', the Taiwanese Hakka word for week (Wiktionary dialect table for Miaoli); the row's weekdays are 拜一 … already.
-    hak_hl: ["星期", "sen˥˧ kʰi˥˥"],
+    hak_hl: ["星期", "siaŋ˥˧ kʰi˥˥"],  // Taiwan MOE Hakka dictionary (Hailu) 星期: vernacular siang53 ki55, literary sen53 ki55
     hak_cn: ["星期", "sen˦ kʰi˩˩"],
     nan: ["禮拜", "le˥˧ pai˩˩"],  // 'Worship.'
     nan_xm: ["礼拜", "le˥˧ pai˨˩"],  // 'Worship.'

@@ -118,7 +118,7 @@ WORDS.meat = {
     ca_va: "caro",
     cdo: "rou",
     ce: "plain",
-    ceb: "plain",
+    ceb: "caro",
     cgg: "nyama",
     chb: "plain",
     chk: "plain",
@@ -369,6 +369,7 @@ WORDS.meat = {
     mlm: "plain",
     mmd: "plain",
     mn: "mikan",
+    mn_cn: "mikan",
     mnc: "plain",
     mni: "plain",
     mnp: "rou",
@@ -415,6 +416,7 @@ WORDS.meat = {
     non: "ketwa",
     nso: "nyama",
     nv: "plain",
+    nxq: "sjan",
     ny: "nyama",
     nym: "nyama",
     nyn: "nyama",
@@ -720,7 +722,7 @@ WORDS.meat = {
     ca_va: ["carn", "kaɾn"],  // Wiktionary (+lexibank).
     cdo: ["肉", "nyʔ˥"],  // Wiktionary 肉 (Fuzhou) + peirosst.
     ce: ["жижиг", "ʒiʒiɡ"],  // Wiktionary.
-    ceb: ["unod", "ʔuˈnod"],  // en.wiktionary translation table; ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
+    ceb: ["karne / unod", "ˈkaɾne / ʔuˈnod"],  // binisaya.com Cebuano dictionary: meat = karne; unod (karne "meat (food)", from Spanish carne; unod "flesh; content; meat"). unod: en.wiktionary translation table; ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
     cgg: ["enyama", "eɲama"],  // TLS (lexibank).
     chb: ["chihica", "tʃihika"],  // lexibank IDS + pachechibchan.
     chk: ["futuk", "futuk"],  // ABVD (lexibank abvd); Wiktionary entry (kaikki); ACD (Blust & Trussel, lexibank acd).
@@ -971,6 +973,7 @@ WORDS.meat = {
     mlm: ["sik8", "sik˩˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["na:n4", "naːn˨˦"],  // ABVD (lexibank/abvd CLDF).
     mn: ["мах", "max"],  // Wiktionary + NorthEuraLex.
+    mn_cn: ["ᠮᠢᠬ᠎ᠠ", "mɑχ"],  // Wiktionary мах, written ᠮᠢᠬ᠎ᠠ in the traditional script (Wiktionary gives Ulaanbaatar [maχ]); IPA with the back ɑ this row uses for a (fire ᠭᠠᠯ ɡɑl).
     mnc: ["ᠶᠠᠯᡳ", "jali"],  // Wiktionary + NorthEuraLex.
     mni: ["ꯁꯥ", "sá"],  // Wiktionary + lexibank.
     mnp: ["肉", "ny˦˨"],  // Wiktionary 肉 (Jian'ou).
@@ -1017,6 +1020,7 @@ WORDS.meat = {
     non: ["kjǫt", "kjɔt"],  // DiACL; IDS.
     nso: ["nama", "nama"],  // Bantu Swadesh lists.
     nv: ["atsįʼ", "ɑ̀tsʰĩ̀ʔ"],  // Wiktionary.
+    nxq: ["shee", "ʂɯ˧"],  // Sun 1991 (Lijiang Naxi) ʂɯ³³, the same word and tone as Xide Yi ʂɯ³³ in the same source (Nuosu ꎸ). Naxi spelling is derived; the source is IPA.
     ny: ["nyama", "ˈɲama"],  // en.wiktionary nyama (Chichewa); Bantu Swadesh; sawkatokaleya.
     nym: ["nyama", "ɲama"],  // lexibank tls Nyamwezi; bantubvd.
     nyn: ["enyama", "eɲama"],  // lexibank tls Runyankore.

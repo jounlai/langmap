@@ -1878,7 +1878,7 @@ WORDS.nose = {
     hsn: ["鼻子", "pi˨˦ tsɿ"],
     cjy: ["鼻子", "piəʔ˥˦ tsəʔ"],
     // Wu builds it with 頭, and reads 鼻 in the 陽入 class the *-t coda left
-    wuu_sz: ["鼻头", "biɪʔ˧ døʏ˨˨˧"],
+    wuu_sz: ["鼻头", "bəʔ˧ døʏ˨˨˧"],  // Wiktionary 鼻頭 (Suzhou) 8beq 3deu2; biq is the literary reading of 鼻.
     wuu_hz: ["鼻头", "baʔ˨ dei˨˩˧"],
     wuu_nb: ["鼻头", "bɐʔ˨˨ dœʏ˧˥"],
     wuu_jx: ["鼻头", "bieʔ˩˨ de˧˩"],

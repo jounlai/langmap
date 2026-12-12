@@ -1715,7 +1715,7 @@ WORDS.horse = {
     ko_hg: ["말", "mal"],
     cnp: ["马", "ma˨˦"],
     zh_lz: ["马", "ma˦˦˨"],
-    wuu_nb: ["马", "ma˩˩˧"],
+    wuu_nb: ["马", "mo˩˩˧"],  // MCPDict 寧波 馬 mo6; ma6 only in 馬馬虎虎. Wiktionary 馬: mo vernacular, ma literary.
     wuu_sz: ["马", "mu˨˧˩"],
     kln: ["mbartanyit", "mbartaɲit"],
     ja_osa: ["馬", "ɯma"],

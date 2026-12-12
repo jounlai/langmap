@@ -2336,7 +2336,7 @@ WORDS.house = {
     ko_jl: ["집", "tɕip̚"],
     nan_pn: ["厝", "tsʰu˨˩"],
     mra: ["gɛɛŋ", "ɡɛːŋ"],
-    wuu_nb: ["屋里", "oʔ˥˥ li"],
+    wuu_nb: ["屋里", "uɐʔ˥˥ li"],  // MCPDict 寧波 屋 uɐʔ7 "僅限於「屋裏」" (oʔ7 elsewhere).
     yue_gz: ["屋", "ʔʊk̚˥"],
     khb: ["ᦵᦣᦲᧃ", "hɤn˥˩"],
     blt: ["ꪹꪭꪙ", "hɯən˥"],

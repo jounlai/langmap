@@ -137,6 +137,7 @@ WORDS.cottoncandy = {
     yue: "cotton",
     nan: "cotton",
     mn: "air",
+    mn_cn: "air",
     ga: "air",
     es_cr: "cotton",
     es_hn: "cotton",
@@ -287,6 +288,7 @@ WORDS.cottoncandy = {
     yue: ["棉花糖", "miːn˨˩ faː˥ tʰɔːŋ˧˥"],  // Literally 'cotton candy'.
     nan: ["棉絲糖", "mĩ˨˦ si˦˦ tʰŋ̍˨˦"],  // Literally 'cotton-thread candy'.
     mn: ["хөөсөн чихэр", "xɵːsəŋ tʃʰixer"],  // Literally 'foam candy' (хөөс 'foam').
+    mn_cn: ["ᠬᠥᠭᠡᠰᠦᠨ ᠰᠢᠬᠢᠷ", "χøɡesʉn siχir"],  // Wiktionary cotton candy, Mongolian-script translation ᠬᠥᠭᠡᠰᠦᠨ ᠰᠢᠬᠢᠷ (хөөсөн чихэр, 'foam candy'). IPA reads the script, as this row does.
     ga: ["scamall siúcra", "skamˠəl̪ˠ ʃuːkɾˠə"],  // Literally 'sugar cloud'.
     es_cr: ["algodón de azúcar", "alɣodon de asukaɾ"],
     es_hn: ["algodón de azúcar", "alɣodon de asukaɾ"],

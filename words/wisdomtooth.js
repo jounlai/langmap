@@ -196,6 +196,7 @@ WORDS.wisdomtooth = {
     hr: "wisdom",
     be: "wisdom",
     kk: "wisdom",
+    mn_cn: "other",
     sq: "age",
     my: "age",
     zh_jiao: "wisdom",
@@ -431,6 +432,7 @@ WORDS.wisdomtooth = {
     hr: ["umnjak", "ûmɲaːk"],  // Built on um 'mind', so literally 'the mind one'; zub mudrosti 'tooth of wisdom' is also used.
     be: ["зуб мудрасці", "zup ˈmudrasʲtsʲi"],  // Literally 'tooth of wisdom'.
     kk: ["ақыл тіс", "ɑˈqəl təs"],  // Literally 'mind tooth' (ақыл 'mind, reason').
+    mn_cn: ["ᠵᠠᠬ᠎ᠠ ᠠᠷᠠᠭ᠎ᠠ / ᠠᠭᠲᠠ ᠠᠷᠠᠭ᠎ᠠ", "dʒaχa araɣa / aɣta araɣa"],  // 蒙汉词典 (Inner Mongolia University; Tohoku University online edition) gives both for 智齿: jaq-a araγ-a 'edge molar', aγta araγ-a 'gelding molar'. IPA reads the script, as this row does.
     sq: ["dhëmb i pjekurisë", "ðəmb i pjɛkuˈɾisə"],  // Literally 'tooth of maturity' (pjekuri 'maturity, ripeness'), for the adult age at which it comes in.
     my: ["အံဆုံး", "ʔàɴ zóʊɴ"],  // Literally 'the end molar' (အံ 'molar' + ဆုံး 'to end'), the last tooth of the row.
     zh_jiao: ["智齿", "tʃɿ˦˨ tʂʰʅ˥˥"],  // Literally 'wisdom tooth'; same word as Standard Mandarin.

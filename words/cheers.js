@@ -294,6 +294,7 @@ WORDS.cheers = {
     mfe: "other",
     ml: "other",
     mn: "health",
+    mn_cn: "drain",
     mr: "other",
     mt: "health",
     myv: "health",
@@ -587,6 +588,7 @@ WORDS.cheers = {
     mfe: ["chinn-chinn", "ʃin ʃin"],  // Like French tchin-tchin, it imitates the clink of glasses.
     ml: ["ചിയേഴ്സ്", "tʃijeːɻs"],  // Borrowed from English cheers.
     mn: ["эрүүл мэндийн төлөө", "eruːɮ mendiːŋ tʰɵɮɵː"],  // Literally 'for the sake of health'.
+    mn_cn: ["ᠬᠤᠨᠳᠠᠭ᠎ᠠ ᠬᠥᠨᠲᠡᠷᠬᠦ", "χundaɣa χønterχʉ"],  // 蒙汉词典 (Inner Mongolia University; Tohoku University online edition): 干杯; literally 'empty the cup', like 干杯. IPA reads the script, as this row does.
     mr: ["चियर्स", "tʃijəɾs"],  // Borrowed from English cheers, as in Hindi चियर्स.
     mt: ["saħħa", "ˈsaħħa"],  // Saħħa means 'health'; evviva 'long live' is also said.
     myv: ["шумбрачис", "ʃumbratʃis"],  // Literally 'to health', from шумбрачи 'health'.

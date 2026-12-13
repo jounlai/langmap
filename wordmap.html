@@ -12352,8 +12352,11 @@
                 loadTrivia(true).then(() => openTrivia(id, opts));
                 return;
             }
-            // only after the articles: on a slow line the corpus would share the line with them
-            if (!wordsReady()) ensureAllWords().then(() => { _allWordsAttempted = true; });
+            // No whole-corpus load here any more: each button fetches what it
+            // needs (_runTriviaAction). The corpus is 253 files (~23 MB raw),
+            // and word scripts execute in insertion order, so queueing it here
+            // made every later word — the button's own — wait behind all of it
+            // (owner 2026-12-13: "Show spit on the map" took ages).
             const list = window.TRIVIA_ARTICLES || [];
             if (!list.length) return;
             // Back/forward onto the article already showing: nothing to do.
@@ -12592,11 +12595,26 @@
                 } catch (_) { map.setView([lat, lng], zoom); }
             }
         }
-        function _runTriviaAction(btn) {
+        function _runTriviaAction(btn, _fetched) {
             const action = (btn.dataset.action || '').toLowerCase();
             if (!action) return;
-            // the word corpus loads behind the open window: an early click waits for it
-            if (!wordsReady() && action !== 'article') { ensureAllWords().then(() => { _allWordsAttempted = true; _runTriviaAction(btn); }); return; }
+            // Fetch only what this button draws: its data-word's file, or, for a
+            // compare table without a word, the listed languages' rows (the
+            // per-language transpose, as the compare panel does). focus opens
+            // the language modal, which loads its own row; panto / setera /
+            // article draw no word data. One attempt only (_fetched), so an
+            // offline fetch falls through to drawing what is there.
+            if (!_fetched && !wordsReady()) {
+                const need = [];
+                const w = btn.dataset.word;
+                if (w && (action === 'setword' || action === 'compare') && !wordLoaded(w)) need.push(ensureWords([w]));
+                if (action === 'compare' && !w) {
+                    (btn.dataset.codes || '').split(',').map(c => c.trim())
+                        .filter(c => c && LANG_DATA[c] && !langWordsReady(c))
+                        .forEach(c => need.push(ensureLangWords(c)));
+                }
+                if (need.length) { Promise.all(need).then(() => _runTriviaAction(btn, true)); return; }
+            }
             triviaClearBlinks();
             // Tile-mode handling. Explicit data-tiles="…" always wins
             // (terrain / labels / flat). Defaults (user 2026-05-17):

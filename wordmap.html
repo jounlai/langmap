@@ -12595,6 +12595,40 @@
                 } catch (_) { map.setView([lat, lng], zoom); }
             }
         }
+        // Bring a button's languages into view: explicit data-lat/lng wins,
+        // else one language → fly to it, several → fit them. Shared by
+        // 'compare' and 'setword', whose spotlight shows ONLY these languages —
+        // without the pan, a word button for Latin clicked over East Asia left
+        // an empty map (owner 2026-12-13, "Show culture on the map").
+        function _triviaFrame(btn, codes) {
+            if (!codes.length) return;
+            // Pan/zoom: explicit lat/lng wins, else auto-fit bounds.
+            // 2D / 3D both supported.
+            const lat = parseFloat(btn.dataset.lat);
+            const lng = parseFloat(btn.dataset.lng);
+            const z = parseInt(btn.dataset.zoom, 10);
+            if (Number.isFinite(lat) && Number.isFinite(lng)) {
+                _triviaFlyTo(lat, lng, Number.isFinite(z) ? z : 3, 1000);
+            } else {
+                const points = codes.map(c => LANG_DATA[c]);
+                if (points.length === 1) {
+                    const p = points[0];
+                    _triviaFlyTo(p.lat, p.lng, 5, 1000);
+                } else if (is3D) {
+                    // 3D: compute centroid + a wide altitude so all
+                    // points fit on the visible hemisphere.
+                    const latC = points.reduce((s, d) => s + d.lat, 0) / points.length;
+                    const _ul3 = window.__langmap.unwrapLngs(points.map(d => d.lng));
+                    const lngC = (((_ul3.reduce((s, l) => s + l, 0) / points.length) + 540) % 360) - 180;
+                    _triviaFlyTo(latC, lngC, 3, 1000);
+                } else {
+                    const _ul = window.__langmap.unwrapLngs(points.map(d => d.lng));
+                    const bounds = L.latLngBounds(points.map((d, i) => [d.lat, _ul[i]]));
+                    try { map.flyToBounds(bounds, { padding: [60, 60], maxZoom: 5, duration: 1.0 }); }
+                    catch (_) { map.fitBounds(bounds, { padding: [60, 60], maxZoom: 5 }); }
+                }
+            }
+        }
         function _runTriviaAction(btn, _fetched) {
             const action = (btn.dataset.action || '').toLowerCase();
             if (!action) return;
@@ -12747,6 +12781,9 @@
                 }
                 select.value = w;
                 select.dispatchEvent(new Event('change'));
+                if (_triviaSpotlight && _triviaSpotlight.size) {
+                    _triviaFrame(btn, [..._triviaSpotlight].filter(c => LANG_DATA[c]));
+                }
                 if (btn.dataset.code) {
                     setTimeout(() => triviaBlinkMarker(btn.dataset.code), 50);
                 }
@@ -12780,32 +12817,7 @@
                 _triviaSpotlight.clear();
                 validCodes.forEach(c => _triviaSpotlight.add(c));
                 codes.forEach(triviaBlinkMarker);
-                // Pan/zoom: explicit lat/lng wins, else auto-fit bounds.
-                // 2D / 3D both supported.
-                const lat = parseFloat(btn.dataset.lat);
-                const lng = parseFloat(btn.dataset.lng);
-                const z = parseInt(btn.dataset.zoom, 10);
-                if (Number.isFinite(lat) && Number.isFinite(lng)) {
-                    _triviaFlyTo(lat, lng, Number.isFinite(z) ? z : 3, 1000);
-                } else {
-                    const points = validCodes.map(c => LANG_DATA[c]);
-                    if (points.length === 1) {
-                        const p = points[0];
-                        _triviaFlyTo(p.lat, p.lng, 5, 1000);
-                    } else if (is3D) {
-                        // 3D: compute centroid + a wide altitude so all
-                        // points fit on the visible hemisphere.
-                        const latC = points.reduce((s, d) => s + d.lat, 0) / points.length;
-                        const _ul3 = window.__langmap.unwrapLngs(points.map(d => d.lng));
-                        const lngC = (((_ul3.reduce((s, l) => s + l, 0) / points.length) + 540) % 360) - 180;
-                        _triviaFlyTo(latC, lngC, 3, 1000);
-                    } else {
-                        const _ul = window.__langmap.unwrapLngs(points.map(d => d.lng));
-                        const bounds = L.latLngBounds(points.map((d, i) => [d.lat, _ul[i]]));
-                        try { map.flyToBounds(bounds, { padding: [60, 60], maxZoom: 5, duration: 1.0 }); }
-                        catch (_) { map.fitBounds(bounds, { padding: [60, 60], maxZoom: 5 }); }
-                    }
-                }
+                _triviaFrame(btn, validCodes);
                 // Optional `data-word` attribute: when present, switch the
                 // active word AND skip the trivia-compare modal — the user
                 // wants map-only view with a specific word selected

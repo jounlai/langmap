@@ -1020,7 +1020,7 @@ WORDS.economy = {
     nan_zz: ["经济", "kiɪŋ˦˦ tse˨˩"],  // Wiktionary 經濟 Zhangzhou /kiɪŋ⁴⁴ t͡se²¹/; via Japanese keizai, short for 經世濟民 'govern the world, relieve the people'
     nds: ["Weertschop", "ˈveːɐ̯tʃɔp"],  // nds.wikipedia Weertschop, running text; cognate of German Wirtschaft (Wirt 'host')
     ne: ["अर्थतन्त्र", "ʌɾtʰʌtʌntɾʌ"],  // ne.wikipedia नेपालको अर्थतन्त्र, running text; artha 'wealth, money' + tantra 'system'
-    nl: ["economie", "ˌeːkoːnoːˈmi"],  // Wiktionary Dutch economie; first (1440) of running a monastery; < Greek oikonomia 'management of a household'
+    nl: ["economie", "ˌeːkoːnoːˈmi"],  // Wiktionary Dutch economie; EWN (etymologiebank.nl): oeconomie 'huishouding' 1650, 'staatshuishoudkunde' 1854; < Latin oeconomia < Greek oikonomia 'management of a household'
     nl_be: ["economie", "ˌeːkoːnoːˈmi"],  // Standard Dutch (Wiktionary economie); < Greek oikonomia 'management of a household'
     nn: ["økonomi", "økʊnʊˈmiː"],  // Wiktionary Nynorsk økonomi, from Latin oeconomia; < Greek oikonomia 'management of a household'
     no: ["økonomi", "økʊnʊˈmiː"],  // Wiktionary Bokmål økonomi, from Latin oeconomia; < Greek oikonomia 'management of a household'

@@ -1108,7 +1108,7 @@ WORDS.revolution = {
     ml: ["വിപ്ലവം", "ʋiplaʋam"],  // enwikt: borrowed from Sanskrit; Sanskrit viplava "disaster, tumult, shipwreck" < vi-plu "drift apart" (Monier-Williams)
     mn: ["хувьсгал", "ˈxʊwʲsɡaɮ"],  // enwikt: Classical Mongolian word "transformation"; from хувьсга- "transform"
     mn_cn: ["ᠬᠤᠪᠢᠰᠬᠠᠯ", "ˈxʊbsɡal"],  // enwikt table gives the traditional-script form of хувьсгал; bxr.wikipedia cites the same spelling
-    mnc: ["ᡩᠠᠰᠠᠨ ᡥᠠᠯᠠᠨ", "dasan xalan"],  // enwikt: calque of Chinese 革命: dasan "politics" + halan "change"
+    mnc: ["ᡩᠠᠰᠠᠨ ᡥᠠᠯᠠᠨ", "dasan xalan"],  // enwikt: calque of Chinese 革命: dasan "politics" + halan, the Manchu name of 革, the 49th hexagram of the I Ching (enwikt ᡥᠠᠯᠠᠨ)
     mr: ["क्रांती", "ˈkɾaːntiː"],  // enwikt: borrowed from Sanskrit krānti
     mrj: ["революци", "revoˈlʲutsi"],  // mrjwiki running text (Октябрь революци)
     ms: ["revolusi", "revoˈlusi"],  // enwikt: borrowed from Dutch revolutie; first in a 1923 Batavia word list

@@ -726,7 +726,7 @@ window.TM_I18N["de"] = {
    "region": "Peking",
    "type": "Lunisolar, kaiserliche Ärenjahre",
    "epoch": "Chongzhen 1 = 1628, die letzte Ming-Ära in Peking",
-   "used": "1628–1644; das koreanische Joseon zählte die Jahre „nach Chongzhen“ noch über zwei Jahrhunderte weiter",
+   "used": "1628–1644; im 18. Jahrhundert datierten Gelehrte im koreanischen Joseon die Jahre noch nach der Ära Chongzhen statt nach den Ären der Qing-Kaiser",
    "note": "Monat und Tag folgen dem heutigen chinesischen Kalender. Die Ming verwendeten die älteren Datong-Regeln, die einen Schaltmonat anders setzen konnten.",
    "year": "Chongzhen {n}"
   },

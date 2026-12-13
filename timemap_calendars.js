@@ -1014,7 +1014,7 @@
         { id: 'ming', status: 'historical', lat: 39.9, lng: 116.4,
           name: 'Ming dynasty era: Chongzhen', region: 'Beijing', type: 'Lunisolar, imperial era years',
           epoch: 'Chongzhen 1 = 1628, the last Ming era in Beijing',
-          used: '1628–1644; Joseon Korea kept counting years “after Chongzhen” for over two centuries',
+          used: '1628–1644; in the 18th century, Joseon scholars still dated years by the Chongzhen era rather than by the Qing emperors’ era names',
           note: 'Month and day follow today’s Chinese calendar. The Ming used the older Datong rules, which could place a leap month differently.',
           year: 'Chongzhen {n}', gannen: true,
           from: { y: 1628, m: 2, d: 5 }, endYear: 1644,

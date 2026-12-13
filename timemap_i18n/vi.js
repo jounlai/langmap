@@ -726,7 +726,7 @@ window.TM_I18N["vi"] = {
    "region": "Bắc Kinh",
    "type": "Âm dương lịch, năm theo niên hiệu",
    "epoch": "Sùng Trinh 1 = 1628, niên hiệu cuối cùng của nhà Minh tại Bắc Kinh",
-   "used": "1628–1644; nhà Triều Tiên vẫn đếm năm “sau Sùng Trinh” suốt hơn hai thế kỷ",
+   "used": "1628–1644; đến thế kỷ 18, giới học giả Triều Tiên vẫn ghi năm theo niên hiệu Sùng Trinh thay vì niên hiệu của các hoàng đế nhà Thanh",
    "note": "Tháng và ngày theo âm lịch Trung Quốc ngày nay. Nhà Minh dùng quy tắc lịch Đại Thống cũ hơn, có thể đặt tháng nhuận khác đi.",
    "year": "Sùng Trinh thứ {n}"
   },

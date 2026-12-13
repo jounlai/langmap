@@ -726,7 +726,7 @@ window.TM_I18N["it"] = {
    "region": "Pechino",
    "type": "Lunisolare, anni delle ere imperiali",
    "epoch": "Chongzhen 1 = 1628, l’ultima era Ming a Pechino",
-   "used": "1628–1644; la Corea Joseon continuò a contare gli anni «dopo Chongzhen» per oltre due secoli",
+   "used": "1628–1644; nel Settecento i letterati della Corea Joseon datavano ancora gli anni secondo l’era Chongzhen anziché secondo le ere degli imperatori Qing",
    "note": "Mese e giorno seguono l’attuale calendario cinese. I Ming usavano le più antiche regole Datong, che potevano collocare un mese intercalare in modo diverso.",
    "year": "Chongzhen {n}"
   },

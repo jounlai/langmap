@@ -726,7 +726,7 @@ window.TM_I18N["sw"] = {
    "region": "Beijing",
    "type": "Ya mwezi na jua, miaka ya enzi ya kifalme",
    "epoch": "Chongzhen 1 = 1628, enzi ya mwisho ya Ming huko Beijing",
-   "used": "1628–1644; Korea ya Joseon iliendelea kuhesabu miaka “baada ya Chongzhen” kwa zaidi ya karne mbili",
+   "used": "1628–1644; katika karne ya 18, wasomi wa Korea ya Joseon bado waliandika miaka kwa enzi ya Chongzhen badala ya majina ya enzi za watawala wa Qing",
    "note": "Mwezi na siku hufuata kalenda ya Kichina ya leo. Ming ilitumia kanuni za zamani za Datong, ambazo zingeweza kuweka mwezi wa ziada mahali tofauti.",
    "year": "Chongzhen {n}"
   },

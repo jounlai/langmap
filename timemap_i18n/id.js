@@ -726,7 +726,7 @@ window.TM_I18N["id"] = {
    "region": "Beijing",
    "type": "Lunisolar, tahun era kekaisaran",
    "epoch": "Chongzhen 1 = 1628, era Ming terakhir di Beijing",
-   "used": "1628–1644; Joseon Korea terus menghitung tahun “sesudah Chongzhen” selama lebih dari dua abad",
+   "used": "1628–1644; pada abad ke-18, para sarjana Joseon Korea masih menandai tahun dengan era Chongzhen, bukan dengan nama era kaisar Qing",
    "note": "Bulan dan tanggal mengikuti kalender Tionghoa masa kini. Dinasti Ming memakai aturan Datong yang lebih lama, yang bisa menempatkan bulan kabisat secara berbeda.",
    "year": "Chongzhen {n}"
   },

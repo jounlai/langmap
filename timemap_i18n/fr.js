@@ -726,7 +726,7 @@ window.TM_I18N["fr"] = {
    "region": "Pékin",
    "type": "Luni-solaire, années d’ère impériale",
    "epoch": "Chongzhen 1 = 1628, la dernière ère Ming à Pékin",
-   "used": "1628–1644 ; la Corée de Joseon a continué à compter les années « après Chongzhen » pendant plus de deux siècles",
+   "used": "1628–1644 ; au XVIIIᵉ siècle, les lettrés de la Corée de Joseon dataient encore les années selon l’ère Chongzhen plutôt que selon les ères des empereurs Qing",
    "note": "Le mois et le jour suivent le calendrier chinois actuel. Les Ming utilisaient les anciennes règles Datong, qui pouvaient placer un mois intercalaire différemment.",
    "year": "Chongzhen {n}"
   },

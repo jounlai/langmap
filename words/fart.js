@@ -130,6 +130,7 @@ WORDS.fart = {
     sw: "plain",
     tl: "qetut",
     mn: "plain",
+    mn_cn: "plain",
     km: "plain",
     fi: "plain",
     hu: "sound",
@@ -444,6 +445,7 @@ WORDS.fart = {
     sw: ["shuzi", "ˈʃuzi"],  // Native Swahili word.
     tl: ["utot", "ˈʔutot"],  // Native Philippine word.
     mn: ["унгас", "ʊŋɢas"],  // Derived from унгах 'to fart'.
+    mn_cn: ["ᠤᠩᠭᠤᠰᠤ", "uŋɣusu"],  // Mongolian–Chinese Dictionary (via Lotus): 屁; Yamakoshi item 1648: Khorchin noun in ʊŋəs ɑltəx. IPA reads the script, as this row does.
     km: ["ផោម", "pʰaom"],  // Native Khmer word.
     fi: ["pieru", "ˈpieru"],  // Native Finnic word.
     hu: ["fing", "fiŋɡ"],  // Onomatopoeic word.

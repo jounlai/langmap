@@ -107,6 +107,7 @@ WORDS.woof = {
     "mk": ["ав ав", "af af"],
     "ml": ["ബൗ ബൗ", "bau bau"],
     "mn": ["хав хав", "xaw xaw"],  // mn.wiktionary хав, sense V: "хав хав аялга (нохой зэрэг амьтан хуцах аялга)" — the bark of a dog; IPA [xaw] as given there. A reader suggested хов хов (2026-10-09); mn.wiktionary хов has no bark sense (gossip / an intensifier), so the cell stays.
+    "mn_cn": ["ᠬᠠᠪ", "χab"],  // Mongolian–Chinese Dictionary (Inner Mongolia University, 1999), via Lotus: 汪 (dog bark). IPA reads the script, as this row does.
     "mr": ["भो भो", "bʱoː bʱoː"],
     "ms": ["gonggong", "ˈɡoŋɡoŋ"],
     "ne": ["भौ भौ", "bʱʌu bʱʌu"],

@@ -309,6 +309,7 @@ WORDS.jellyfish = {
     tlh: "plain",
     yap: "plain",
     mn: "medusa",
+    mn_cn: "plain",
     ug: "medusa",
     ab: "medusa",
     da: "other",
@@ -598,6 +599,7 @@ WORDS.jellyfish = {
     tlh: ["qeSnoDmaj", "qʰɛʂnoɖmɑdʒ"],
     yap: ["garik", "ɡarik"],
     mn: ["медуз", "meduz"],
+    mn_cn: ["ᠳᠠᠯᠠᠢ ᠶᠢᠨ ᠵᠠᠯᠬᠠᠭ", "dalai jin dʒalχaɣ"],  // Temür, 多功能新汉蒙词典 (2002), p. 731: 水母 (zoology). IPA reads the script, as this row does.
     ug: ["مېدۇزا", "meduzɑ"],
     ab: ["медуза", "meduza"],
     da: ["vandmand", "ˈvanˌmanˀ"],

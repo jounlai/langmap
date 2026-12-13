@@ -271,6 +271,7 @@ WORDS.walk = {
     ml: "nata",
     mlm: "plain",
     mmd: "plain",
+    mn_cn: "plain",
     mni: "plain",
     mnp: "xing",
     mns: "plain",
@@ -678,6 +679,7 @@ WORDS.walk = {
     ml: ["നടക്കുക", "naɖakːuɡa"],  // Wiktionary; NorthEuraLex.
     mlm: ["tsha:m3", "tsʰaːm˥˧"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["sa:m3", "saːm˥˩"],  // ABVD (lexibank/abvd CLDF).
+    mn_cn: ["ᠠᠯᠬᠤᠬᠤ", "alχuχu"],  // Yamakoshi, Comparative Dictionary of Mongolic Languages, item 316 (traditional spelling). IPA reads the script, as this row does.
     mni: ["ꯆꯠꯄ", "tʃətpə"],  // Wiktionary; lexibank.
     mnp: ["行", "kiaŋ˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     mns: ["яласаӈкве", "ˈjalasaŋkʷe"],  // NorthEuraLex + IDS.

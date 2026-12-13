@@ -76,6 +76,7 @@ WORDS.maize = {
   family: {
     pnb: "makka",
     mn: "plain",
+    mn_cn: "plain",
     gd: "place",
     ace: "grain",
     acn: "plain",
@@ -757,6 +758,7 @@ WORDS.maize = {
   data: {
     pnb: ["مکی", "məkːiː"],  // title of the pnb Wikipedia article on maize.
     mn: ["эрдэнэ шиш", "erdene ʃiʃ"],  // translation table + Wikipedia article title mn: Эрдэнэ шиш.
+    mn_cn: ["ᠡᠷᠳᠡᠨᠢ ᠰᠢᠰᠢ", "erdeni sisi"],  // Inner Mongolia Government Work Report (Lotus parallel corpus): 玉米. IPA reads the script, as this row does.
     gd: ["coirce Innseanach", "ˈkʰɔɾ̥kə ˈĩːʃənəx"],  // English Wiktionary, coirce Innseanach.
     ace: ["jagong", "ɟaɡoŋ"],  // Route by resemblance to the neighbouring forms (ms,su,id); no etymology of its own.
     acn: ["xau31tʂhaʔ55", "xau˧˩tʂʰaʔ˥˥"],

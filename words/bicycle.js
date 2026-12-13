@@ -275,6 +275,7 @@ WORDS.bicycle = {
     mk: "swift",
     ml: "wheel",
     mn: "ride",
+    mn_cn: "wheel",
     mnp: "pedal",
     mnw: "two",
     mos: "horse",
@@ -615,6 +616,7 @@ WORDS.bicycle = {
         mk: "loan",
         ml: "loan",
         mn: "own",
+        mn_cn: "own",
         mnp: "own",
         mnw: "loan",
         mos: "own",
@@ -950,6 +952,7 @@ WORDS.bicycle = {
         mk: "velociped",
         ml: "cycle",
         mn: "plain",
+        mn_cn: "plain",
         mnp: "jiaota",
         mnw: "bicycle",
         mos: "plain",
@@ -1294,6 +1297,7 @@ WORDS.bicycle = {
     mk: ["велосипед", "vɛɫɔsiˈpɛt"],  // Wiktionary entry: from French vélocipède (in the east via Russian)
     ml: ["സൈക്കിൾ", "saikːiɭ"],  // Wiktionary entry/table: from English cycle
     mn: ["унадаг дугуй", "ˈʊnatak tʊɣʊi̯"],  // Wiktionary entry: unadag "ridden" + dugui "wheel"
+    mn_cn: ["ᠳᠤᠭᠤᠢ", "duɣui"],  // Mongolian–Chinese Dictionary (via Lotus): 自行车, 脚踏车 and 轮; also attested in A Practical Handbook for Learning Mongolian. IPA reads the script, as this row does.
     mnp: ["跤踏车", "kʰau˥˦ ta˥˥ tsʰia˥˦"],  // Wiktionary dialect list for 自行車; reading from MCPDict / zh-pron: "foot-tread vehicle"
     mnw: ["ဗာၚ်သ္ကေဝ်", "pàiŋsəke"],  // Wiktionary Mon entry
     mos: ["kut weefo", "kut weːfo"],  // Wiktionary Mooré entry: iron + horse

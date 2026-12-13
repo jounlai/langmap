@@ -494,6 +494,7 @@ WORDS.cockcrow = {
     ka: ["ყიყლიყო", "qʼiqʼliqʼo"],
     hy: ["ծուղրուղու", "tsuʁɾuˈʁu"],
     az: ["quqquluqu", "ɡukɡuluˈɡuː"],
+    mn_cn: ["ᠭᠣᠭᠤᠤ", "ɣoɣuu"],  // Mongolian–Chinese Dictionary (Inner Mongolia University, 1999), via Lotus: 喔喔. IPA reads the script, as this row does.
     en_aave: ["cock-a-doodle-doo", "ˌkɔːkəduːdlˈduː"],
     en_nz: ["cock-a-doodle-doo", "ˌkɔkədʉːdlˈdʉː"],
     en_au: ["cock-a-doodle-doo", "ˌkɔkəduːdlˈduː"],

@@ -1,5 +1,29 @@
 # WordMap: Sinitic row-level tone audits still owed
 
+## Literary and colloquial readings follow-up (2026-12-13)
+
+The follow-up compared the current Word Map against the 29 row mappings in the
+previous MCPDict audit. It compared a segment when the entry supplied one IPA
+syllable per character and the character appeared in the corresponding table.
+Removing IPA tie bars and minor diacritics and allowing alternate affricate and
+palatal spellings produced 226 additional segment matches. Of 7,212 comparable
+positions, 1,426 still differ. These counts refer to character positions,
+including positions in compounds. Every reclassified match still needs its
+tone and lexical context checked before it can justify a data change.
+
+The Shanghai Swadesh entry for “bird” gives `gniau5` as the current reading and
+marks `tiau5` obsolete in that sense. The older onset is attested in the compound
+麻鳥 “sparrow”. Fuzhou 脰骨 and 目滓 have whole-word entries that support the
+existing `tau` and `tsai` even though MCPDict lists other readings of 脰 and 滓.
+
+- [MCPDict](https://github.com/osfans/MCPDict)
+- [Shanghai Swadesh list, no. 46](https://zh.wiktionary.org/wiki/Appendix:斯氏核心詞/上海話)
+- [Shanghai 麻鳥](https://zh.wiktionary.org/wiki/麻鳥)
+- [Fuzhou 脰骨](https://en.wiktionary.org/wiki/脰骨)
+- [Fuzhou 目滓](https://en.wiktionary.org/wiki/目滓)
+
+## Earlier tone audits
+
 Found during the long-tail drafting of the ten new concepts (2026-09-15). Each of
 these is a **row-internal inconsistency in tone values**, not a single bad cell,
 so none was patched in passing — the right fix is a deterministic checker plus

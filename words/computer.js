@@ -265,6 +265,7 @@ WORDS.computer = {
     mk: "english",
     ml: "english",
     mn: "english",
+    mn_cn: "english",
     mnp: "brain",
     mr: "english",
     mrj: "english",
@@ -960,6 +961,7 @@ WORDS.computer = {
     "mk": ["компјутер", "kɔmˈpjutɛr"],
     "ml": ["കമ്പ്യൂട്ടർ", "kampjuːʈːar"],
     "mn": ["компьютер", "ˈkʰɔmpʰjʊtʰʲɵr̥"],
+    "mn_cn": ["ᠺᠣᠮᠫᠢᠦ᠋ᠲ᠋ᠧᠷ", "kompiuter"],  // Inner Mongolia and Hohhot government work reports (Lotus). IPA reads the script, as this row does.
     "mnp": ["电脑", "tiŋ˥˥ nau˨˩"],
     "mr": ["कॉम्प्युटर", "kɔmpjuʈəɾ"],
     "mrj": ["компьютер", "kɐmˈpjuter"],

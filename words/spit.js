@@ -249,6 +249,7 @@ WORDS.spit = {
     mk: "plain",
     mkz: "plain",
     ml: "plain",
+    mn_cn: "plain",
     mni: "plain",
     moc: "plain",
     mr: "thukk",
@@ -571,6 +572,7 @@ WORDS.spit = {
     mk: ["плука", "ˈpɫuka"],  // Wiktionary entry плука "to spit"
     mkz: ["ilusupa", "ilusupa"],  // lexibank ABVD Makasae ilusupa 'to spit'
     ml: ["തുപ്പുക", "t̪upːuɡa"],  // Wiktionary തുപ്പുക (Malayalam verb 'to spit'); -ുക citation as row
+    mn_cn: ["ᠨᠢᠯᠪᠤᠬᠤ", "nilbuχu"],  // Yamakoshi, Comparative Dictionary of Mongolic Languages, item 289 (traditional spelling). IPA reads the script, as this row does.
     mni: ["ꯁꯤꯠꯄ", "sitpə"],  // en.wiktionary entry ꯁꯤꯠ Etym.1, Manipuri (verb: to spit), IPA [sit]; marrisonnaga Manipuri tin◦shit; cited with -ꯄ like the row's ꯊꯛꯄ, ꯆꯠꯄ
     moc: ["natoq", "natoq"],  // IDS Mocoví n-atoḳ; Johansson natoq
     mr: ["थुंकणे", "tʰuŋkɳe"],  // Wiktionary entry Marathi थुंकणे "to spit"

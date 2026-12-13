@@ -288,6 +288,7 @@ WORDS.cold = {
     mlm: "plain",
     mmd: "plain",
     mn: "kojiten",
+    mn_cn: "kojiten",
     mni: "plain",
     mnp: "plain",
     mns: "plain",
@@ -708,6 +709,7 @@ WORDS.cold = {
     mlm: ["ȵit7", "ȵit˥˥"],  // ABVD (lexibank/abvd CLDF) + IDS (lexibank/ids CLDF).
     mmd: ["ja:m5", "jaːm˦˦"],  // ABVD (lexibank/abvd CLDF) + IDS (lexibank/ids CLDF).
     mn: ["хүйтэн", "xuitʰəŋ"],  // NorthEuraLex + Wiktionary.
+    mn_cn: ["ᠬᠦᠢᠲᠡᠨ", "χʉiten"],  // Yamakoshi, Comparative Dictionary of Mongolic Languages, item 464 (traditional spelling). IPA reads the script, as this row does.
     mni: ["ꯑꯏꯡꯕ", "əiŋbə"],  // Wiktionary; lexibank peirosst / marrisonnaga.
     mnp: ["凊", "tsʰeiŋ˧˧"],  // Wiktionary dial-syn + MCPDict + Wiktionary.
     mns: ["асирмаӈ", "ˈasirmaŋ"],  // NorthEuraLex + IDS.

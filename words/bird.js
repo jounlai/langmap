@@ -1337,7 +1337,7 @@ WORDS.bird = {
     yue: ["雀仔", "tsœːk̚˧ tsɐi˧˥"],  // The Guangzhou word for a bird; 雀 alone is also used (Wiktionary dialect table and pronunciation).
     nan: ["鳥仔", "tsiau˥˧ a˥˧"],
     zh_tw: ["鳥", "niau˨˩˦"],
-    wuu: ["鸟", "ɲiɔ˧˥"],
+    wuu: ["鸟", "ɲiɔ˧˥"],  // Wiktionary Shanghai Swadesh list: gniau5 means “bird”; tiau5 is marked obsolete in this sense.
     hak_cn: ["鸟", "tiau˦"],
     vi: ["chim", "tɕim˧"],
     vi_c: ["chim", "cim˥"],

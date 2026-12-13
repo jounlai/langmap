@@ -281,6 +281,7 @@ WORDS.full = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mni: "plain",
     mnp: "man",
@@ -679,6 +680,7 @@ WORDS.full = {
     mlm: ["pik7", "pik˥˥"],  // IDS (lexibank/ids CLDF).
     mmd: ["tiʔ7", "tiʔ˥˥"],  // IDS (lexibank/ids CLDF).
     mn: ["дүүрэн", "ˈtuːrəŋ"],  // Wiktionary + NEL.
+    mn_cn: ["ᠳᠦᠭᠦᠷᠡᠩ", "dʉɡʉreŋ"],  // Mongolian–Chinese Dictionary (Inner Mongolia University, 1999), via Lotus: 满的, 装满的. IPA reads the script, as this row does.
     mnc: ["ᠵᠠᠯᡠ", "dʒalu"],  // Wiktionary + full translations.
     mni: ["ꯑꯊꯟꯕ", "ətʰənbə"],  // Wiktionary; Singh 91 (STEDT).
     mnp: ["满", "muiŋ˨˩"],  // Wiktionary dial-syn 滿 + Wiktionary 滿 (Jian'ou).

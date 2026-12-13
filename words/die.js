@@ -325,6 +325,7 @@ WORDS.die = {
     mlm: "plain",
     mmd: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mnp: "sij",
     mr: "mer",
@@ -840,6 +841,7 @@ WORDS.die = {
     mlm: ["tai1", "tai˦˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["tai1", "tai˦˨"],  // ABVD (lexibank/abvd CLDF).
     mn: ["үхэх", "uxex"],  // Wiktionary + Wiktionary үхэх '# to [[die]], [[perish]]'; NEL үхэх [uxĕx].
+    mn_cn: ["ᠦᠬᠦᠬᠦ", "ʉχʉχʉ"],  // Yamakoshi, Comparative Dictionary of Mongolic Languages, item 397 (traditional spelling). IPA reads the script, as this row does.
     mnc: ["ᠪᡠᠴᡝᠮᠪᡳ", "butʃəmbi"],  // Wiktionary + LSI MANCHU buche; ASJP buCe.
     mnp: ["死", "si˨˩"],  // Wiktionary dial-syn 死 + Wiktionary 死 (Jian'ou).
     mr: ["मरणे", "məɾɳe"],  // Wiktionary; IE-CoR.

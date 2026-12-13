@@ -270,6 +270,7 @@ WORDS.meat = {
     id: "plain",
     ig: "plain",
     ii: "sjan",
+    ilo: "plain",
     inh: "plain",
     is: "ketwa",
     it: "caro",
@@ -874,6 +875,7 @@ WORDS.meat = {
     id: ["daging", "ˈdaɡiŋ"],  // en.wiktionary translation table; Wiktionary entry (kaikki); ABVD (lexibank abvd); WOLD (lexibank wold).
     ig: ["anụ", "anʊ"],  // Wiktionary.
     ii: ["ꎸ", "ʂɯ˧˧"],  // Wiktionary.
+    ilo: ["lasag", "laˈsaɡ"],  // Constantino, Ilokano Dictionary, p. 286: lasag (flesh, meat, muscle). Carro, Vocabulario de la lengua Ilocana, p. 146: laság (stress).
     inh: ["дулх", "dulx"],  // Wiktionary translation table.
     is: ["kjöt", "cʰœːt"],  // Wiktionary; NorthEuraLex; IE-CoR.
     it: ["carne", "ˈkarne"],  // Wiktionary; NorthEuraLex; IDS.

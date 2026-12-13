@@ -297,6 +297,7 @@ WORDS.freedom = {
     mk: "ownclan",
     ml: "self",
     mn: "will",
+    mn_cn: "plain",
     mr: "self",
     mrj: "will",
     ms: "plain",
@@ -674,6 +675,7 @@ WORDS.freedom = {
         mk: "own",
         ml: "loan",
         mn: "own",
+        mn_cn: "own",
         mr: "loan",
         mrj: "loan",
         ms: "own",
@@ -1046,6 +1048,7 @@ WORDS.freedom = {
         mk: "svoboda",
         ml: "svatantra",
         mn: "erk",
+        mn_cn: "plain",
         mr: "svatantra",
         mrj: "erk",
         ms: "bebas",
@@ -1426,6 +1429,7 @@ WORDS.freedom = {
     mk: ["слобода", "ˈslɔbɔda"],  // Wiktionary; *svoboda, originally "status of a member of one's own clan" (Vasmer)
     ml: ["സ്വാതന്ത്ര്യം", "sʋaːt̪an̪t̪rjam"],  // Wiktionary സ്വാതന്ത്ര്യം, from Sanskrit svātantrya
     mn: ["эрх чөлөө", "erx tʃʰɵɮɵː"],  // Wiktionary table; UDHR Mongolian; эрх "authority, right" < *erk; чөлөө
+    mn_cn: ["ᠴᠢᠯᠥᠭᠡ", "tʃiløɡe"],  // Mongolian–Chinese Dictionary (Inner Mongolia University, 1999), via Lotus: 自由. IPA reads the script, as this row does.
     mr: ["स्वातंत्र्य", "sʋaːt̪ənt̪rjə"],  // Wiktionary स्वातंत्र्य, from Sanskrit
     mrj: ["ирӹк", "ˈirə̈k"],  // Wiktionary ирӹк, borrowed from Turkic *erk "authority, will, power"
     ms: ["kebebasan", "kəbeˈbasan"],  // Wiktionary kebebasan: bebas + ke- -an; Malay Wikipedia

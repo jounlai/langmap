@@ -320,6 +320,7 @@ WORDS.dry = {
     ml: "plain",
     mlm: "plain",
     mn: "plain",
+    mn_cn: "plain",
     mnc: "plain",
     mnp: "jiao",
     mns: "plain",
@@ -786,6 +787,7 @@ WORDS.dry = {
     ml: ["വരണ്ട", "ʋaɾaɳɖa"],  // English Wiktionary വരണ്ട (dry, lacking moisture); NorthEuraLex വരണ്ട; DravLex varaṇṭa
     mlm: ["khu1", "kʰu˦˨"],  // ABVD Mulam (Dongmen) khu1; IDS Mulam khu.1 (first of khu.1; ha:n.5); tone 1 = ˦˨ per row
     mn: ["хуурай", "xʊːrɛː"],  // Wiktionary Mongolian хуурай (dry); ABVD xɷɷrɛɛ; Robbeets xu:ray (NorthEuraLex хатсан = dried)
+    mn_cn: ["ᠬᠠᠭᠤᠷᠠᠢ", "χaɣurai"],  // Yamakoshi, Comparative Dictionary of Mongolic Languages, item 389 (traditional spelling). IPA reads the script, as this row does.
     mnc: ["ᠣᠯᡥᠣᠨ", "olxon"],  // Wiktionary Manchu ᠣᠯᡥᠣᠨ (olhon, dry); NorthEuraLex olhon [ɔlxɔn]; Robbeets olhon
     mnp: ["焦", "tiau˨˩"],  // dial-syn Jian'ou 焦; Wiktionary 焦 (Etym. 3, dry) Jian'ou diǎu /tiau²¹/
     mns: ["то̄сам", "ˈtoːsam"],  // NorthEuraLex то̄сам (dry); IDS tosam

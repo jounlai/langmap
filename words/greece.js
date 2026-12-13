@@ -183,6 +183,7 @@ WORDS.greece = {
     hr: "graecia",
     sk: "graecia",
     mn: "graecia",
+    mn_cn: "graecia",
     no: "hellas",
     ky: "graecia",
     nds: "graecia",
@@ -822,6 +823,7 @@ WORDS.greece = {
     hr: ["Grčka", "ɡr̩̂tʃkaː"],  // Grčka, from Grk "Greek", from Proto-Slavic *grьkъ, ultimately from Latin Graecus.
     sk: ["Grécko", "ˈɡrɛːtsko"],  // Grécko is Grék "Greek" plus -sko; Old Slovak Grék came from Latin Graecus.
     mn: ["Грек", "kʲɵˈrʲɵkʰ"],  // Grek, from Russian грек "Greek", from Proto-Slavic *grьkъ.
+    mn_cn: ["ᠭᠷᠧᠺ", "ɡrek"],  // Temür, 多功能新汉蒙词典 (2002), p. 1112, list of countries and capitals: Greece (希腊). IPA reads the script, as this row does.
     no: ["Hellas", "ˈhɛlːɑs"],  // Adopted officially in 1932 from the Greek Hellás, replacing the older Grekenland.
     ky: ["Грекия", "ˈɡrekija"],  // Grekiya; Греция from Russian is also used. Route by resemblance to the neighbouring forms (uz(Gretsiya)); no etymology of its own.
     nds: ["Grekenland", "ˈɡreːkənlant"],  // Grekenland is the title of the Low German Wikipedia article on Greece. Route by resemblance to the neighbouring forms (da(Grækenland) de(Griechenland)); no etymology of its own.

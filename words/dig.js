@@ -297,6 +297,7 @@ WORDS.dig = {
     ml: "plain",
     mlm: "plain",
     mn: "malta",
+    mn_cn: "malta",
     mni: "du",
     mns: "plain",
     moc: "plain",
@@ -717,6 +718,7 @@ WORDS.dig = {
     ml: ["കുഴിക്കുക", "kuɻikːjuɡa"],  // Wiktionary കുഴിക്കുക (Malayalam verb 'to dig'); NorthEuraLex കുഴിക്കുക [k u ɻ i kʲː u g a]; IPA in row style (കഴിക്കുക kaɻikːjuɡa)
     mlm: ["ʔwa:t7", "ʔwaːt˦˨"],  // ABVD Mulam (Dongmen) ʔwa:t7 (to dig); IDS Mulam wa:t.7. Long-vowel tone 7 ˦˨ as the row's pa:k7 paːk˦˨.
     mn: ["малтах", "maltax"],  // Wiktionary малтах (Mongolian verb "to dig"); IPA from spelling, row style (унтах ʊntax). ухах = 1st "to understand"
+    mn_cn: ["ᠮᠠᠯᠲᠠᠬᠤ", "maltaχu"],  // Yamakoshi, Comparative Dictionary of Mongolic Languages, item 379 (traditional spelling). IPA reads the script, as this row does.
     mni: ["ꯇꯧꯕ", "təubə"],  // en.wiktionary entry ꯇꯧ Etym.2, Manipuri (verb: to dig), IPA [tɐw]; marrisonnaga Manipuri tou; cited with -ꯕ like the row's ꯆꯥꯕ, ꯊꯛꯄ (ꯧ written əu as in ꯑꯆꯧꯕ ətʃəubə)
     mns: ["хилуӈкве", "ˈχiluŋkʷe"],  // NEL хилуӈкве (Northern Mansi "dig"); IDS xʸiluŋkwʸe. Row citation -уӈкве
     moc: ["niʔja", "niʔja"],  // IDS Mocoví n-iʔya "dig"

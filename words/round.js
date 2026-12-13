@@ -255,6 +255,7 @@ WORDS.round = {
     mhr: "plain",
     mi: "plain",
     mlm: "plain",
+    mn_cn: "plain",
     mns: "plain",
     mr: "gola",
     mrj: "plain",
@@ -593,6 +594,7 @@ WORDS.round = {
     mhr: ["йыргешке", "jərˈɡeʃke"],  // NorthEuraLex йырге́шке [jɤrɡeʃke]; IDS yər̃'ɣeške
     mi: ["porotaka", "porotaka"],  // IDS Maori round: porotaka (first); Wiktionary mi porotaka adj. "spherical"; translation table round → porotaka
     mlm: ["kwa:n2", "kwaːn˩˨˩"],  // IDS Mulam: kwa:n.2 (round)
+    mn_cn: ["ᠲᠥᠭᠥᠷᠢᠭ", "tøɡøriɡ"],  // Mongolian–Chinese Dictionary (Inner Mongolia University, 1999), via Lotus: 圆的, 圆形的. IPA reads the script, as this row does.
     mns: ["е̄ӈта", "ˈjeːŋta"],  // NorthEuraLex е̄ӈта [jeːŋta]; IDS yeŋta
     mr: ["गोल", "ɡol"],  // Wiktionary गोल /ɡol/ "round, circular"; DiACL gol; IE-CoR gola
     mrj: ["тӹртӹш", "tɯrtɯʃ"],  // NorthEuraLex тӹртӹш [tɯrtɯʃ]

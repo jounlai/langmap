@@ -169,7 +169,7 @@ Total: 1218 codes.
 | `ch` | Chamorro | チャモロ語 | Austronesian (Western Malayo-Polynesian) | ~50K |
 | `chb` | Chibcha | チブチャ語 | Chibchan | Extinct (~late 18c.; revival efforts ongoing) |
 | `chf` | Tabasco Chontal | タバスコ・チョンタル語 | Mayan | ~36K |
-| `chk` | Chuukese | チュー語 | Austronesian (Micronesian) | ~45K |
+| `chk` | Chuukese | チューク語 | Austronesian (Micronesian) | ~45K |
 | `cho` | Choctaw | チョクトー語 | Muskogean | ~10K |
 | `chp` | Chipewyan | チペワイアン語 | Na-Dené | ~12K (severely endangered) |
 | `chr` | Cherokee | チェロキー語 | Iroquoian | ~2K fluent + ~10K learners |

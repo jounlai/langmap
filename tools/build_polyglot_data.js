@@ -35,9 +35,9 @@ const OUT = path.join(ROOT, 'polyglot', 'data.js');
 // question card, so each one has to be unambiguous on its own.
 const WORDS = [
     ['water', '💧'], ['fire', '🔥'], ['sun', '☀️'], ['moon', '🌙'], ['star', '⭐'], ['cloud', '☁️'],
-    ['rain', '🌧️'], ['rainbow', '🌈'], ['snow', '❄️'], ['thunder', '⚡'], ['wind', '🌬️'],
+    ['rain', '🌧️'], ['rainbow', '🌈'], ['snow', '❄️'], ['ice', '🧊'], ['fog', '🌫️'], ['thunder', '⚡'], ['wind', '🌬️'],
     ['mountain', '⛰️'], ['island', '🏝️'], ['sea', '🌊'], ['stone', '🪨'], ['sand', '🏖️'],
-    ['tree', '🌳'], ['leaf', '🍃'], ['sunflower', '🌻'],
+    ['tree', '🌳'], ['leaf', '🍃'], ['flower', '🌷'], ['sunflower', '🌻'],
     ['dog', '🐶'], ['cat', '🐱'], ['horse', '🐴'], ['bear', '🐻'], ['lion', '🦁'], ['camel', '🐫'],
     ['elephant', '🐘'], ['monkey', '🐵'], ['bat', '🦇'], ['whale', '🐋'], ['bird', '🐦'],
     ['egg', '🥚'], ['fish', '🐟'], ['snake', '🐍'], ['spider', '🕷️'], ['butterfly', '🦋'],
@@ -48,9 +48,10 @@ const WORDS = [
     ['milk', '🥛'], ['bread', '🍞'], ['rice', '🍚'], ['meat', '🍖'], ['honey', '🍯'], ['salt', '🧂'],
     ['cheese', '🧀'], ['tomato', '🍅'], ['potato', '🥔'], ['orange', '🍊'], ['maize', '🌽'],
     ['tea', '🍵'], ['book', '📖'], ['house', '🏠'], ['window', '🪟'], ['money', '💰'], ['mirror', '🪞'],
+    ['airplane', '✈️'], ['bicycle', '🚲'], ['newspaper', '📰'],
     ['one', '1️⃣'], ['two', '2️⃣'], ['three', '3️⃣'], ['four', '4️⃣'], ['five', '5️⃣'],
     ['red', '🔴'], ['blue', '🔵'], ['green', '🟢'], ['yellow', '🟡'], ['black', '⚫'], ['white', '⚪'],
-    ['cold', '🥶'], ['sleep', '😴'], ['eat', '😋'], ['swim', '🏊'], ['love', '💕'], ['hello', '👋'],
+    ['cold', '🥶'], ['sleep', '😴'], ['eat', '😋'], ['swim', '🏊'], ['love', '💕'], ['laugh', '😆'], ['hello', '👋'],
     ['thanks', '🙏'], ['night', '🌃'],
 ];
 // The site's 19 UI languages. data.js carries English names and labels only;

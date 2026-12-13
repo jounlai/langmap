@@ -20,16 +20,16 @@
     "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 28,
-    "hash": "f2bbfaf34d855e66"
+    "version": 29,
+    "hash": "1e96378e8fc12ef4"
   },
   "ipa_synth/engine.js": {
     "version": 56,
     "hash": "063b6e80b08e9a61"
   },
   "ipa_synth/index_data.js": {
-    "version": 1,
-    "hash": "489727dc1f1d0a3d"
+    "version": 2,
+    "hash": "c3a8f872c782d58b"
   },
   "ipa_synth/regress_cases.js": {
     "version": 1,
@@ -56,7 +56,7 @@
     "hash": "79303aacc79cf6a6"
   },
   "lang_names/en.js": {
-    "version": 237,
+    "version": 238,
     "hash": "b18072bdb7bea504"
   },
   "lang_names_shim.js": {
@@ -68,8 +68,8 @@
     "hash": "3331f819ae4b1265"
   },
   "master.js": {
-    "version": 31,
-    "hash": "7b1a7f5ef57fec4c"
+    "version": 32,
+    "hash": "fa8fed2166422764"
   },
   "meta_i18n_engine.js": {
     "version": 3,
@@ -104,8 +104,8 @@
     "hash": "2dac7759e886f96d"
   },
   "polyglot/data.js": {
-    "version": 30,
-    "hash": "83be1dcc95e1f7e7"
+    "version": 31,
+    "hash": "18b2d7de36e550c3"
   },
   "polyglot/game.css": {
     "version": 29,

@@ -72,3 +72,40 @@ console.log('map_export Task 1: OK');
   assert.strictEqual(canvas.width, 0, 'canvas freed');
   console.log('map_export Task 2: OK');
 })().catch(e => { console.error(e); process.exit(1); });
+
+// ── Task 3: export strings exist for all 19 UI languages ──
+{
+  const LANGS = ['en','ja','ko','zh','yue','vi','th','id','hi','de','fr','it','es','pt','ru','uk','ar','he','sw'];
+  const KEYS = ['download', 'rendering', 'cancel', 'failed', 'languages', 'calendars'];
+  for (const l of LANGS) for (const k of KEYS) assert.ok(M.STRINGS[l] && typeof M.STRINGS[l][k] === 'string' && M.STRINGS[l][k], `${l}.${k}`);
+  for (const l of LANGS) {
+    assert.ok(M.STRINGS[l].rendering.includes('{p}'), l + ' rendering has {p}');
+    assert.ok(M.STRINGS[l].languages.includes('{n}') && M.STRINGS[l].calendars.includes('{n}'), l + ' counts have {n}');
+  }
+  assert.strictEqual(M.strings('xx').cancel, 'Cancel', 'unknown UI language falls back to English');
+  console.log('map_export Task 3 strings: OK');
+}
+
+// ── Task 3: two-route labels draw each form in its own colour; success path ──
+(async () => {
+  await new Promise(r => setTimeout(r, 300));                         // after the abort test
+  const fills = [];
+  const ctx = new Proxy({ fillStyle: '' }, { get: (o, k) => k in o ? o[k]
+      : k === 'measureText' ? (s) => ({ width: String(s).length * 8 })
+      : k === 'fillText' ? (t) => fills.push([t, o.fillStyle]) : () => {}, set: (o, k, v) => { o[k] = v; return true; } });
+  const canvas = { width: 0, height: 0, getContext: () => ctx, toBlob: (cb, type) => cb({ size: 10, type }) };
+  global.document = { createElement: () => canvas, fonts: { load: async () => [] } };
+  global.Image = class { set src(v) { setTimeout(() => this.onload && this.onload(), 0); } };
+  const res = await M.run(() => ({ id: 'tea', title: 'tea', legend: [{ color: '#c00', label: 'cha' }], strings: { languages: '{n} languages' },
+    items: [{ id: 'en', lat: 51.5, lng: -0.1, priority: 1, lines: [{ font: 'bold 15px serif', segments: [
+      { text: 'tea', color: '#111111' }, { text: ' / ', color: '#94a3b8' }, { text: 'chai', color: '#222222' }] }] }] }),
+    { page: 'wordmap', tileStyle: 'flat', ios: true });
+  assert.ok(fills.some(([t, c]) => t === 'tea' && c === '#111111'), 'first form in colour 1');
+  assert.ok(fills.some(([t, c]) => t === 'chai' && c === '#222222'), 'second form in colour 2');
+  assert.ok(fills.some(([t, c]) => t === ' / ' && c === '#94a3b8'), 'grey slash');
+  assert.ok(fills.some(([t]) => t === '1 languages'), 'count drawn');
+  assert.ok(fills.some(([t]) => /© CARTO © OpenStreetMap contributors · langmaps\.com/.test(t)), 'credit drawn');
+  assert.ok(/^langmap-wordmap-tea-\d{8}\.png$/.test(res.filename), res.filename);
+  assert.strictEqual(res.count, 1);
+  console.log('map_export Task 3 segments: OK');
+})().catch(e => { console.error(e); process.exit(1); });

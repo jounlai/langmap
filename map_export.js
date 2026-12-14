@@ -153,32 +153,39 @@
         return d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
     }
 
+    function lineText(line) { return line.segments ? line.segments.map(g => g.text).join('') : line.text; }
+
+    // A line is either { text, color } or { segments: [{ text, color }] }:
+    // two-route words draw "form1 / form2" in two colours with a grey slash,
+    // as the page's twoRouteHtml does.
     function drawLine(ctx, line, x, y) {
         ctx.font = line.font;
         ctx.direction = line.dir === 'rtl' ? 'rtl' : 'ltr';
-        ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.lineJoin = 'round';
         ctx.lineWidth = Math.max(3, fontPx(line.font) / 4);
         ctx.strokeStyle = 'rgba(255,255,255,0.92)';
-        ctx.strokeText(line.text, x, y);
-        ctx.fillStyle = line.color || '#222';
-        ctx.fillText(line.text, x, y);
-        if (line.color2) {                       // two routes: right half in the second colour
-            const w = ctx.measureText(line.text).width, h = fontPx(line.font) * 1.4;
-            ctx.save();
-            ctx.beginPath(); ctx.rect(x, y - h / 2, w / 2 + 2, h); ctx.clip();
-            ctx.fillStyle = line.color2;
+        if (!line.segments) {
+            ctx.textAlign = 'center';
+            ctx.strokeText(line.text, x, y);
+            ctx.fillStyle = line.color || '#222';
             ctx.fillText(line.text, x, y);
-            ctx.restore();
+            return;
         }
+        ctx.direction = 'ltr';
+        ctx.textAlign = 'left';
+        const widths = line.segments.map(g => ctx.measureText(g.text).width);
+        let cx = x - widths.reduce((a, b) => a + b, 0) / 2;
+        line.segments.forEach((g, i) => { ctx.strokeText(g.text, cx, y); cx += widths[i]; });
+        cx = x - widths.reduce((a, b) => a + b, 0) / 2;
+        line.segments.forEach((g, i) => { ctx.fillStyle = g.color || '#222'; ctx.fillText(g.text, cx, y); cx += widths[i]; });
     }
 
     function measureItem(ctx, it) {
         let w = 0, h = 0;
         for (const l of it.lines) {
             ctx.font = l.font;
-            w = Math.max(w, ctx.measureText(l.text).width);
+            w = Math.max(w, ctx.measureText(lineText(l)).width);
             h += fontPx(l.font) * 1.2;
         }
         w += 8; h += 4;
@@ -230,6 +237,99 @@
         });
     }
 
+    // ── UI strings (one table for all three maps) ─────────────────────────
+    const STRINGS = {
+        en:  { download: 'Download map image', rendering: 'Drawing the map… {p}%', cancel: 'Cancel', failed: 'Could not draw the map. Try again.', languages: '{n} languages', calendars: '{n} calendars' },
+        ja:  { download: '地図を画像で保存', rendering: '地図を描いています… {p}%', cancel: 'キャンセル', failed: '地図を描けませんでした。もう一度お試しください。', languages: '{n}言語', calendars: '{n}種類の暦' },
+        ko:  { download: '지도 이미지 저장', rendering: '지도를 그리는 중… {p}%', cancel: '취소', failed: '지도를 그리지 못했습니다. 다시 시도해 주세요.', languages: '{n}개 언어', calendars: '달력 {n}종' },
+        zh:  { download: '下载地图图片', rendering: '正在绘制地图… {p}%', cancel: '取消', failed: '无法绘制地图，请重试。', languages: '{n}种语言', calendars: '{n}种历法' },
+        yue: { download: '下載地圖圖片', rendering: '繪緊地圖… {p}%', cancel: '取消', failed: '畫唔到地圖，請再試一次。', languages: '{n}種語言', calendars: '{n}種曆法' },
+        vi:  { download: 'Tải ảnh bản đồ', rendering: 'Đang vẽ bản đồ… {p}%', cancel: 'Hủy', failed: 'Không vẽ được bản đồ. Hãy thử lại.', languages: '{n} ngôn ngữ', calendars: '{n} lịch' },
+        th:  { download: 'ดาวน์โหลดภาพแผนที่', rendering: 'กำลังวาดแผนที่… {p}%', cancel: 'ยกเลิก', failed: 'วาดแผนที่ไม่สำเร็จ โปรดลองอีกครั้ง', languages: '{n} ภาษา', calendars: 'ปฏิทิน {n} แบบ' },
+        id:  { download: 'Unduh gambar peta', rendering: 'Menggambar peta… {p}%', cancel: 'Batal', failed: 'Peta gagal digambar. Coba lagi.', languages: '{n} bahasa', calendars: '{n} kalender' },
+        hi:  { download: 'मानचित्र की छवि डाउनलोड करें', rendering: 'मानचित्र बन रहा है… {p}%', cancel: 'रद्द करें', failed: 'मानचित्र नहीं बन सका। फिर से कोशिश करें।', languages: '{n} भाषाएँ', calendars: '{n} कैलेंडर' },
+        de:  { download: 'Kartenbild herunterladen', rendering: 'Karte wird gezeichnet … {p} %', cancel: 'Abbrechen', failed: 'Die Karte konnte nicht gezeichnet werden. Bitte erneut versuchen.', languages: '{n} Sprachen', calendars: '{n} Kalender' },
+        fr:  { download: 'Télécharger l’image de la carte', rendering: 'Dessin de la carte… {p} %', cancel: 'Annuler', failed: 'Impossible de dessiner la carte. Réessayez.', languages: '{n} langues', calendars: '{n} calendriers' },
+        it:  { download: 'Scarica l’immagine della mappa', rendering: 'Disegno della mappa… {p}%', cancel: 'Annulla', failed: 'Impossibile disegnare la mappa. Riprova.', languages: '{n} lingue', calendars: '{n} calendari' },
+        es:  { download: 'Descargar imagen del mapa', rendering: 'Dibujando el mapa… {p} %', cancel: 'Cancelar', failed: 'No se pudo dibujar el mapa. Inténtalo de nuevo.', languages: '{n} lenguas', calendars: '{n} calendarios' },
+        pt:  { download: 'Baixar imagem do mapa', rendering: 'Desenhando o mapa… {p}%', cancel: 'Cancelar', failed: 'Não foi possível desenhar o mapa. Tente novamente.', languages: '{n} línguas', calendars: '{n} calendários' },
+        ru:  { download: 'Скачать изображение карты', rendering: 'Рисуем карту… {p}%', cancel: 'Отмена', failed: 'Не удалось нарисовать карту. Попробуйте ещё раз.', languages: 'Языков: {n}', calendars: 'Календарей: {n}' },
+        uk:  { download: 'Завантажити зображення мапи', rendering: 'Малюємо мапу… {p}%', cancel: 'Скасувати', failed: 'Не вдалося намалювати мапу. Спробуйте ще раз.', languages: 'Мов: {n}', calendars: 'Календарів: {n}' },
+        ar:  { download: 'تنزيل صورة الخريطة', rendering: 'جارٍ رسم الخريطة… {p}%', cancel: 'إلغاء', failed: 'تعذّر رسم الخريطة. حاول مرة أخرى.', languages: 'عدد اللغات: {n}', calendars: 'عدد التقاويم: {n}' },
+        he:  { download: 'הורדת תמונת המפה', rendering: 'משרטטים את המפה… {p}%', cancel: 'ביטול', failed: 'לא ניתן לשרטט את המפה. נסו שוב.', languages: '{n} שפות', calendars: '{n} לוחות שנה' },
+        sw:  { download: 'Pakua picha ya ramani', rendering: 'Inachora ramani… {p}%', cancel: 'Ghairi', failed: 'Imeshindwa kuchora ramani. Jaribu tena.', languages: 'lugha {n}', calendars: 'kalenda {n}' },
+    };
+    function strings(lang) { return Object.assign({}, STRINGS.en, STRINGS[lang] || {}); }
+
+    // The font a page's CSS gives a label line, read from a hidden probe so
+    // the canvas uses the same faces (:lang rules, historic-script subsets).
+    const _fontCache = new Map();
+    function cssFont(host, classes, lang) {
+        const k = classes + '|' + (lang || '');
+        if (_fontCache.has(k)) return _fontCache.get(k);
+        const outer = document.createElement('div');
+        outer.style.cssText = 'position:absolute;visibility:hidden;left:-9999px;top:0';
+        const parts = classes.split(' ');
+        let el = outer;
+        for (const c of parts) { const d = document.createElement('div'); d.className = c; el.appendChild(d); el = d; }
+        if (lang) el.setAttribute('lang', lang);
+        el.textContent = 'x';
+        (host || document.body).appendChild(outer);
+        const cs = getComputedStyle(el);
+        const f = { family: cs.fontFamily, weight: cs.fontWeight, size: parseFloat(cs.fontSize) || 12, color: cs.color };
+        outer.remove();
+        _fontCache.set(k, f);
+        return f;
+    }
+
+    // Turn a page's own label HTML into canvas lines, reading font and colour
+    // from the page CSS, so the image says exactly what the screen says. The
+    // map's zoom-* classes are lifted for the read, so sizes are the base
+    // (close-zoom) sizes rather than the shrunken world-view ones.
+    const BLOCK = /^(block|flex|grid|list-item|table)$/;
+    function labelLines(html, host) {
+        host = host || document.body;
+        const zoomCls = Array.from(host.classList).filter(c => /^zoom-/.test(c));
+        zoomCls.forEach(c => host.classList.remove(c));
+        const wrap = document.createElement('div');
+        wrap.style.cssText = 'position:absolute;left:-99999px;top:0;visibility:hidden';
+        wrap.innerHTML = html;
+        host.appendChild(wrap);
+        const label = wrap.querySelector('.lang-label') || wrap.firstElementChild;
+        const lines = [];
+        const visit = (el) => {
+            const kids = Array.from(el.children).filter(k => getComputedStyle(k).display !== 'none');
+            const cs = getComputedStyle(el);
+            const rowFlex = cs.display === 'flex' && !/column/.test(cs.flexDirection);
+            if (el !== label && (!kids.some(k => BLOCK.test(getComputedStyle(k).display)) || rowFlex)) {
+                if (cs.display === 'none' || cs.visibility === 'hidden') return;
+                const segs = [];
+                const walk = (n) => {
+                    if (n.nodeType === 3) { if (n.textContent) segs.push({ text: n.textContent, color: getComputedStyle(n.parentElement).color }); return; }
+                    if (n.nodeType !== 1 || getComputedStyle(n).display === 'none') return;
+                    if (n.classList.contains('lm-map-medal')) return;
+                    n.childNodes.forEach(walk);
+                };
+                el.childNodes.forEach(walk);
+                const text = segs.map(g => g.text).join('').replace(/\s+/g, ' ').trim();
+                if (!text) return;
+                const font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+                const langEl = el.closest('[lang]');
+                const lang = langEl ? langEl.getAttribute('lang') : undefined;
+                const mixed = segs.some(g => g.color !== segs[0].color);
+                lines.push(mixed ? { font, lang, segments: segs.map(g => ({ text: g.text.replace(/\s+/g, ' '), color: g.color })) }
+                                 : { text, font, lang, color: segs[0].color, dir: cs.direction });
+                return;
+            }
+            kids.forEach(visit);
+        };
+        if (label) visit(label);
+        const vertical = !!(label && label.classList.contains('vertical'));
+        wrap.remove();
+        zoomCls.forEach(c => host.classList.add(c));
+        return { lines, vertical };
+    }
+
     async function run(adapter, opts) {
         opts = opts || {};
         const signal = opts.signal, progress = opts.onProgress || function () {};
@@ -243,7 +343,7 @@
             ctx.fillStyle = '#fafaf8'; ctx.fillRect(0, 0, v.width, v.height);
             // Fonts first, so historic scripts do not fall back to tofu.
             const fonts = new Map();
-            for (const it of data.items) for (const l of it.lines) if (!fonts.has(l.font)) fonts.set(l.font, l.text);
+            for (const it of data.items) for (const l of it.lines) if (!fonts.has(l.font)) fonts.set(l.font, lineText(l));
             if (document.fonts && document.fonts.load) {
                 await Promise.all([...fonts].map(([f, t]) => document.fonts.load(f, t).catch(() => null)));
             }
@@ -334,5 +434,24 @@
         return active;
     }
 
-    return { lng0, view, project, tiles, chooseView, layout, run, save, ui };
+    // The download button sits right after the page's simple-display toggle
+    // (#chrome-toggle) wherever that moves, and shows only in simple display
+    // (styles.css: .map-export-btn). opts: { start(), lang() }.
+    function mountButton(opts) {
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.id = 'map-export-btn'; btn.className = 'chrome-toggle-btn map-export-btn';
+        btn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>';
+        const label = () => { const t = strings(String(opts.lang() || 'en').split('_')[0]).download; btn.setAttribute('aria-label', t); btn.title = t; };
+        const place = () => { const t = document.getElementById('chrome-toggle'); if (t && t.nextElementSibling !== btn) t.after(btn); label(); };
+        btn.addEventListener('click', () => { label(); opts.start(); });
+        btn.addEventListener('pointerenter', label);
+        btn.addEventListener('focus', label);
+        place();
+        // The page moves #chrome-toggle on resize; follow it afterwards.
+        window.addEventListener('resize', () => setTimeout(place, 0));
+        new MutationObserver(place).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+        return btn;
+    }
+
+    return { lng0, view, project, tiles, chooseView, layout, run, save, ui, STRINGS, strings, cssFont, labelLines, mountButton };
 });

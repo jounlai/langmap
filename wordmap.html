@@ -101,7 +101,7 @@
             gtag('config', 'G-JZ7JJBCCHG');
         }
     </script>
-    <link rel="stylesheet" href="styles.css?v=178">
+    <link rel="stylesheet" href="styles.css?v=179">
     <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css" />
     <!-- Webfonts for ancient/rare scripts. Without these the characters render
          as tofu boxes: desktop Linux often ships the Noto historic fonts, but
@@ -4201,7 +4201,7 @@
            per-word loader can read it", which was the intent all along — only
            the order was wrong. */
         const WM_ASSET_VERSION = {
-            styles:   178,
+            styles:   179,
             data:      377,
             metaI18n:  21,
             filter:    66,
@@ -6884,6 +6884,43 @@
             return `<span style="color:${c1}">${escaped.slice(0, k)}</span>`
                  + ` <span style="color:#94a3b8">/</span> <span style="color:${c2}">${escaped.slice(k + 3)}</span>`;
         }
+
+        // ── World map image export (simple display) ──
+        // Spec: docs/superpowers/specs/2026-12-14-map-poster-export-design.md
+        // Every language the reader's settings select, with the zoom/priority
+        // thinning switched off (getVisibleLangs at zoom 18). Unattested rows
+        // are left off; the typology filter is applied as the live map does.
+        function wordmapExportAdapter() {
+            const M = window.MapExport;
+            let codes = getVisibleLangs(currentWord, 18).visibleLangs;
+            const lm = window.__langmap;
+            if (lm && typeof lm.anyFilterActive === 'function' && lm.anyFilterActive() && lm.passesFilter) codes = codes.filter(c => lm.passesFilter(c));
+            const host = document.getElementById('map');
+            const W = window.WORDS ? WORDS[currentWord] : null;
+            const fams = new Set();
+            const items = [];
+            for (const code of codes) {
+                const lang = LANG_DATA[code];
+                const entry = lang && lang.words && lang.words[currentWord];
+                if (!entry || isUnattestedEntry(entry)) continue;
+                if (routeColorFor(code) && W && W.family) routeFamiliesOf(W, code).forEach(f => fams.add(f));
+                const html = buildLabelHtml(code, entry[0], entry[1], getDisplayName(code, lang), '', 'lang-label');
+                const { lines, vertical } = M.labelLines(html, host);
+                if (!lines.length) continue;
+                items.push({ id: code, lat: lang.lat, lng: lang.lng, priority: langSpeakerCount(code) || 0, vertical, lines });
+            }
+            const base = uiLang.split('_')[0];
+            const legend = (W && W.routes) ? Object.keys(W.routes).filter(f => fams.has(f)).map(f => {
+                const r = W.routes[f] || {}; return { color: r.color || '#888', label: r[uiLang] || r[base] || r.en || f };
+            }) : [];
+            const t = document.getElementById('word-select-label');
+            const S = M.strings(base);
+            return { id: currentWord, title: (t && t.textContent.trim()) || currentWord, items, legend, strings: { languages: S.languages } };
+        }
+        window.__mapExportStart = function () {
+            const M = window.MapExport, base = uiLang.split('_')[0];
+            return M.ui(wordmapExportAdapter, { page: 'wordmap', tileStyle: _currentTilesMode, strings: M.strings(base) });
+        };
 
         // Build + show the localized colour legend for a route-coloured word.
         // Rows come from the word's own `routes` object, so adding a route word
@@ -14122,6 +14159,11 @@
     <!-- "My languages" share-card feature; poster_geo.js supplies the Natural-Earth
          projection its world-map card is drawn with. -->
     <script src="poster_geo.js?v=12"></script>
+    <script src="map_export.js?v=2" defer></script>
+    <script>document.addEventListener('DOMContentLoaded', function () {
+        if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
+            lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });
+    });</script>
     <script src="my-languages.js?v=43"></script>
     <!-- Language Master game (🏅 in the Play menu). master.js is parked as
          text/plain (not fetched at first paint, as hanmap_trivia.js is) and

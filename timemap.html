@@ -67,7 +67,7 @@
             gtag('config', 'G-JZ7JJBCCHG');
         }
     </script>
-    <link rel="stylesheet" href="styles.css?v=178">
+    <link rel="stylesheet" href="styles.css?v=179">
     <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -543,7 +543,7 @@
 
     <script src="map_boot.js?v=1"></script>
     <script src="/vendor/leaflet-1.9.4/leaflet.js"></script>
-    <script src="timemap_calendars.js?v=27"></script>
+    <script src="timemap_calendars.js?v=28"></script>
     <script type="text/plain" id="trivia-src" src="timemap_trivia_rt/base.js?v=48"></script>
     <script type="text/plain" id="trivia-reader-src" src="trivia_reader.js?v=8"></script>
     <script>
@@ -764,6 +764,36 @@
             pp.once('remove', ()=>{ map.off('moveend', onEnd); pp._tmClamp=null; clearTimeout(tmo); });
             onEnd();
         }
+        // One calendar's map label (also read by the image export, map_export.js).
+        function tmLabelHtml(cal, r){
+        const cls = cal.status==='historical' ? ' is-hist' : cal.status==='gregorian' ? ' is-greg' : '';
+        // native date / the same date in the UI language / calendar name
+        // The native date's language, for speech and glyph choice (3.1.2, r24).
+        const _nl = { greg_jp:'ja', japanese:'ja', roc:'zh-Hant', juche:'ko', buddhist:'th', chinese:'zh', dangi:'ko', hebrew:'he', islamic:'ar', persian:'fa', indian:'hi', bengali:'bn', ethiopic:'am', amazigh:'zgh', nepali:'ne', vietnamese:'vi', javanese:'jv', kurdish:'ckb', iceland:'is', tibetan:'bo', mongolian:'mn', bhutanese:'dz', myanmar:'my', khmer:'km', yuan:'zh-Hant', ming:'zh-Hant', qing:'zh-Hant', ryukyu:'ja', korean_empire:'ko', joseon:'ko', nguyen:'vi', koki:'ja', rattanakosin:'th', iran_imperial:'fa', french_rep:'fr', roman:'la', byzantine:'el', akan:'ak', kiche:'quc' }[cal.id] || '';
+        const _wh=withWeekday(cal, r.native, true);
+        return '<div class="tm-label'+cls+(_wh.indexOf('class="d"')<0?' no-wd':'')+(r.tr?'':' no-tr')+' cal-'+cal.id+'"><span class="w tm-script" dir="auto"'+(_nl?' lang="'+_nl+'"':'')+'>'+_wh+'</span>'
+            +(r.tr ? '<span class="t tm-script" dir="auto">'+esc(r.tr)+'</span>' : '')
+            +'<span class="r tm-script" dir="auto">'+esc(ct(cal,'name'))+'</span></div>';
+        }
+        // World map image export (simple display). Spec:
+        // docs/superpowers/specs/2026-12-14-map-poster-export-design.md
+        function timemapExportAdapter(){
+            const M=window.MapExport, host=map.getContainer(), items=[];
+            const rank={ current:3, gregorian:2, historical:1 };
+            CALENDARS.forEach(cal=>{
+                if(!inEra(cal)) return;
+                const r=dateOf(cal); if(!r) return;
+                const { lines, vertical }=M.labelLines(tmLabelHtml(cal, r), host);
+                if(lines.length) items.push({ id:cal.id, lat:cal.lat, lng:cal.lng, priority:rank[cal.status]||0, vertical, lines });
+            });
+            const S=M.strings(String(uiLang).split('_')[0]);
+            return { id:dateStr.replace(/-/g,''), title:t('title')+' · '+dateStr, items, legend:[], strings:{ languages:S.calendars } };
+        }
+        window.__mapExportStart=function(){
+            const M=window.MapExport;
+            return M.ui(timemapExportAdapter, { page:'timemap', tileStyle:'flat', strings:M.strings(String(uiLang).split('_')[0]) });
+        };
+        window.__mapExportLang=()=>uiLang;
         function drawMarkers(){
             // The marker whose popup is open is kept and updated in place:
             // rebuilding it cross-faded two popups on every date step (the
@@ -778,14 +808,7 @@
             CALENDARS.forEach(cal=>{
                 if(!inEra(cal)) return;
                 const r=dateOf(cal); if(!r) return;
-                const cls = cal.status==='historical' ? ' is-hist' : cal.status==='gregorian' ? ' is-greg' : '';
-                // native date / the same date in the UI language / calendar name
-                // The native date's language, for speech and glyph choice (3.1.2, r24).
-                const _nl = { greg_jp:'ja', japanese:'ja', roc:'zh-Hant', juche:'ko', buddhist:'th', chinese:'zh', dangi:'ko', hebrew:'he', islamic:'ar', persian:'fa', indian:'hi', bengali:'bn', ethiopic:'am', amazigh:'zgh', nepali:'ne', vietnamese:'vi', javanese:'jv', kurdish:'ckb', iceland:'is', tibetan:'bo', mongolian:'mn', bhutanese:'dz', myanmar:'my', khmer:'km', yuan:'zh-Hant', ming:'zh-Hant', qing:'zh-Hant', ryukyu:'ja', korean_empire:'ko', joseon:'ko', nguyen:'vi', koki:'ja', rattanakosin:'th', iran_imperial:'fa', french_rep:'fr', roman:'la', byzantine:'el', akan:'ak', kiche:'quc' }[cal.id] || '';
-                const _wh=withWeekday(cal, r.native, true);
-                const html='<div class="tm-label'+cls+(_wh.indexOf('class="d"')<0?' no-wd':'')+(r.tr?'':' no-tr')+' cal-'+cal.id+'"><span class="w tm-script" dir="auto"'+(_nl?' lang="'+_nl+'"':'')+'>'+_wh+'</span>'
-                    +(r.tr ? '<span class="t tm-script" dir="auto">'+esc(r.tr)+'</span>' : '')
-                    +'<span class="r tm-script" dir="auto">'+esc(ct(cal,'name'))+'</span></div>';
+                const html=tmLabelHtml(cal, r);
                 const icon=L.divIcon({ className:'tm-divicon', html, iconSize:[0,0], iconAnchor:[0,0] });
                 // Visible order (native date, translation, calendar name): a voice-control
                 // user says what they see (WCAG 2.5.3 label-in-name).
@@ -1280,5 +1303,10 @@
 
     <div class="url-watermark"><button type="button" class="lm-credit-btn" aria-haspopup="dialog" dir="ltr" lang="en"><svg class="lm-credit-ico" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span class="lm-credit-txt">LangMap | © Jounlai Cho<i class="lm-bl"></i></span><svg class="lm-dancer" viewBox="0 0 12 15.8" aria-hidden="true"><g class="lm-d-body"><circle cx="6" cy="2.4" r="1.9" fill="currentColor"/><path d="M6 4.4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path class="lm-d-armL" d="M6 5.6L2.2 8.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="lm-d-armR" d="M6 5.6L9.8 8.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="lm-d-legL" d="M6 10L3.4 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path class="lm-d-legR" d="M6 10L8.6 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></g></svg></button></div>
     </footer>
+    <script src="map_export.js?v=2" defer></script>
+    <script>document.addEventListener('DOMContentLoaded', function () {
+        if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
+            lang: function () { return (window.__mapExportLang && window.__mapExportLang()) || 'en'; } });
+    });</script>
 </body>
 </html>

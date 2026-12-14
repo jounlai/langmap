@@ -122,7 +122,7 @@
             gtag('config', 'G-JZ7JJBCCHG');
         }
     </script>
-    <link rel="stylesheet" href="styles.css?v=178">
+    <link rel="stylesheet" href="styles.css?v=179">
     <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css" />
     <!-- Webfonts for ancient/rare scripts (Tangut, Old Turkic Orkhon, Mongolian,
          Sogdian, Phags-Pa, Khitan Small Script, Manichaean). Without these the
@@ -7857,6 +7857,39 @@
         }
         // Ancient/reconstructed codes keep the lighter sepia / red-brown tones so
         // historical languages still stand out; modern codes get their branch hue.
+        // ── World map image export (simple display) ──
+        // Spec: docs/superpowers/specs/2026-12-14-map-poster-export-design.md
+        // Labels come from this page's own buildLabelHtml, so the image shows
+        // the same readings, scripts and colours as the map. Zoom/priority
+        // thinning is off (getVisibleLangs at zoom 18); unattested rows are left off.
+        function hanmapExportAdapter() {
+            const M = window.MapExport;
+            const lm = window.__langmap;
+            const filterOn = lm && typeof lm.anyFilterActive === 'function' && lm.anyFilterActive();
+            const host = document.getElementById('map');
+            const items = [];
+            for (const code of getVisibleLangs(currentWord, 18).visibleLangs) {
+                if (filterOn && !(_triviaSpotlight && _triviaSpotlight.has(code)) && !(lm.passesFilter && lm.passesFilter(code))) continue;
+                const lang = LANG_DATA[code];
+                const entry = lang && lang.words && lang.words[currentWord];
+                if (!entry || isUnattestedEntry(entry)) continue;
+                const html = buildLabelHtml(code, entry[0], entry[1], getDisplayName(code, lang), hanmapLabelColor(code), 'lang-label', false);
+                const { lines, vertical } = M.labelLines(html, host);
+                if (!lines.length) continue;
+                items.push({ id: code, lat: lang.lat, lng: lang.lng, priority: langSpeakerCount(code) || 0, vertical, lines });
+            }
+            const legend = Array.from(document.querySelectorAll('.dialect-legend-row')).map(r => {
+                const sw = r.querySelector('.dialect-legend-sw');
+                return sw ? { color: sw.style.background, label: r.textContent.trim() } : null;
+            }).filter(Boolean);
+            const S = M.strings(uiLang.split('_')[0]);
+            return { id: currentWord, title: currentWord, items, legend, strings: { languages: S.languages } };
+        }
+        window.__mapExportStart = function () {
+            const M = window.MapExport;
+            return M.ui(hanmapExportAdapter, { page: 'hanmap', tileStyle: _currentTilesMode, strings: M.strings(uiLang.split('_')[0]) });
+        };
+
         function hanmapLabelColor(code) {
             if (HAN_ANCIENT_CODES.has(code)) {
                 return hanmapIsSinitic(code) ? '#998270' : '#a48070';
@@ -14584,5 +14617,10 @@
     })();
     </script>
 <script src="ipa_synth/speak.js?v=65" defer></script>
+    <script src="map_export.js?v=2" defer></script>
+    <script>document.addEventListener('DOMContentLoaded', function () {
+        if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
+            lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });
+    });</script>
 </body>
 </html>

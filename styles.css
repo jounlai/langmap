@@ -2026,3 +2026,7 @@ html:is([lang="ar"], [lang="he"]) .header-nav :is(.header-nav-link, .header-nav-
   55%{transform:rotate(-12deg)} 60%{transform:rotate(0)} 65%{transform:rotate(-22deg)}
   76%{transform:rotate(0)} 88%,94%{transform:rotate(-70deg)} 100%{transform:rotate(0)}}
 @media (prefers-reduced-motion: reduce){.lm-dancer *{animation:none!important}}
+
+/* World map image export (map_export.js): only in simple display. */
+.map-export-btn { display: none !important; }
+body.chrome-hidden .map-export-btn { display: inline-flex !important; }

@@ -259,3 +259,12 @@ console.log('map_export Task 1: OK');
   assert.ok(M.project(42.87, 74.59, v).x > v.width || M.project(42.87, 74.59, v).x < 0, 'Dungan (Bishkek) outside the box');
   console.log('map_export home box: OK');
 }
+
+// drop mode follows the live map's rule: never more than 1.3 label heights from the point
+{
+  const items = Array.from({ length: 80 }, (_, i) => ({ id: 'd' + i, ax: 2000 + (i % 9) * 7, ay: 1000 + Math.floor(i / 9) * 7, w: 90, h: 40, priority: 80 - i }));
+  const p = M.layout(items, { width: 4000, height: 2000, drop: true }).filter(o => !o.dropped);
+  assert.ok(p.length > 3, 'some kept');
+  for (const o of p) assert.ok(Math.hypot(o.x - o.ax, o.y - o.ay) <= 1.3 * 40 + 0.5, o.id + ' moved ' + Math.hypot(o.x - o.ax, o.y - o.ay).toFixed(1));
+  console.log('map_export drop distance: OK');
+}

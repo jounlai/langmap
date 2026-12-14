@@ -98,9 +98,10 @@
         return ios ? view({ z: 3, tileScale: 2 }) : view({ z: 4, tileScale: 2 });
     }
 
-    // drop: the live map's behaviour — a label that finds no spot within
-    // maxR (default 2.5 label heights) of its point is left out (dropped),
-    // instead of being forced in with an overlap.
+    // drop: the live map's rule (wordmap _maxR, owner r27/2026-10-25: "hidden
+    // is better than misplaced") — search outward in fine steps (0.13 label
+    // heights) up to maxR (default 1.3 label heights); a label that finds no
+    // spot is left out (dropped) instead of being moved far or overlapped.
     function layout(items, { width, height, ringStep = 6, leaderAt = 1.5, drop = false, maxR: dropR }) {
         const CELL = 64, grid = new Map(), boxes = [];
         const key = (cx, cy) => cx + ',' + cy;
@@ -126,10 +127,10 @@
         const farR = Math.min(width, height) / 4;
         for (const i of order) {
             const it = items[i], hw = it.w / 2, hh = it.h / 2;
-            const maxR = drop ? (dropR != null ? dropR : it.h * 2.5) : farR;
+            const maxR = drop ? (dropR != null ? dropR : it.h * 1.3) : farR;
             let spot = null;
             if (free(it.ax, it.ay, hw, hh)) spot = { x: it.ax, y: it.ay };
-            if (!spot) {
+            if (!spot && !drop) {
                 const dx = hw + 2, dy = hh + 2;
                 for (const [ox, oy] of [[0, -dy], [0, dy], [dx, 0], [-dx, 0], [dx, -dy], [-dx, -dy], [dx, dy], [-dx, dy]]) {
                     if (free(it.ax + ox, it.ay + oy, hw, hh)) { spot = { x: it.ax + ox, y: it.ay + oy }; break; }
@@ -138,9 +139,9 @@
             if (!spot) {
                 // Radial and angular steps scale with the label, so a dense
                 // cluster of 1,000+ labels stays fast.
-                const dr = Math.max(ringStep, hh), da = Math.max(ringStep, Math.min(hw, hh * 2));
+                const dr = drop ? Math.max(4, it.h * 0.13) : Math.max(ringStep, hh), da = drop ? dr : Math.max(ringStep, Math.min(hw, hh * 2));
                 ring:
-                for (let r = Math.max(hh, ringStep) * 2; r <= maxR; r += dr) {
+                for (let r = drop ? dr : Math.max(hh, ringStep) * 2; r <= maxR; r += dr) {
                     const n = Math.max(8, Math.round(2 * Math.PI * r / da));
                     for (let k = 0; k < n; k++) {
                         const a = 2 * Math.PI * k / n, x = it.ax + Math.cos(a) * r, y = it.ay + Math.sin(a) * r;

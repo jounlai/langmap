@@ -268,3 +268,46 @@ console.log('map_export Task 1: OK');
   for (const o of p) assert.ok(Math.hypot(o.x - o.ax, o.y - o.ay) <= 1.3 * 40 + 0.5, o.id + ' moved ' + Math.hypot(o.x - o.ax, o.y - o.ay).toFixed(1));
   console.log('map_export drop distance: OK');
 }
+
+// ── Same look as the screen: country fills, title size, no dots/lines unless pins ──
+{
+  const v = M.view({ z: 4, tileScale: 2 });
+  // a ring crossing the cut at -169° stays in one piece (unwrapped)
+  const xy = M.ringXY([[60, -170], [60, -168], [62, -168], [62, -170]], v);
+  const xs = xy.map(p => p[0]);
+  assert.ok(Math.max(...xs) - Math.min(...xs) < 100, 'unwrapped ring is narrow: ' + xs.map(x => x.toFixed(0)));
+  // vector shapes from a Leaflet-like map: polygons (nested rings) with their style
+  const LL = (lat, lng) => ({ lat, lng });
+  const fakeMap = { eachLayer(fn) {
+    fn({ getLatLngs: () => [[LL(10, 10), LL(10, 20), LL(20, 20)]], options: { fill: true, fillColor: '#abc', fillOpacity: 1, color: '#999', weight: 0.8, opacity: 0.5, stroke: true } });
+    fn({ getLatLngs: () => [[[LL(1, 1), LL(1, 2), LL(2, 2)]], [[LL(5, 5), LL(5, 6), LL(6, 6)]]], options: { fill: true, fillColor: '#def', fillOpacity: 1 } });
+    fn({ getLatLng: () => LL(0, 0), options: {} });                      // a marker: ignored
+  } };
+  const shapes = M.vectorShapes(fakeMap);
+  assert.strictEqual(shapes.length, 2, 'two polygons, marker ignored');
+  assert.strictEqual(shapes[1].rings.length, 2, 'multipolygon flattened to rings');
+  assert.strictEqual(shapes[0].fillColor, '#abc');
+  console.log('map_export screen look (pure): OK');
+}
+(async () => {
+  await new Promise(r => setTimeout(r, 8000));
+  const calls = { arc: 0, fill: 0 }, fonts = [];
+  const ctx = new Proxy({}, { get: (o, k) => k in o ? o[k] : k === 'measureText' ? (s) => ({ width: String(s).length * 8 })
+      : k === 'arc' ? () => calls.arc++ : k === 'fill' ? () => calls.fill++ : () => {}, set: (o, k, v) => { if (k === 'font') fonts.push(v); o[k] = v; return true; } });
+  const canvas = { width: 0, height: 0, getContext: () => ctx, toBlob: (cb) => cb({ size: 10 }) };
+  global.document = { createElement: () => canvas, fonts: { load: async () => [], [Symbol.iterator]: function* () {} } };
+  global.Image = class { set src(v) { setTimeout(() => this.onload(), 0); } };
+  const LL = (lat, lng) => ({ lat, lng });
+  const leaflet = { eachLayer(fn) { fn({ getLatLngs: () => [[LL(40, 0), LL(40, 10), LL(50, 10)]], options: { fill: true, fillColor: '#abc', fillOpacity: 1 } }); } };
+  const items = [{ id: 'a', lat: 45, lng: 5, priority: 1, lines: [{ text: 'x', font: '15px x' }] }];
+  const mk = () => ({ id: 'w', title: 'Water', items: items.map(i => Object.assign({}, i, { lines: i.lines.map(l => Object.assign({}, l)) })), legend: [], strings: { languages: '{n}' } });
+  await M.run(mk, { page: 'wordmap', ios: false, leafletMap: leaflet, frame: { title: { vw: 6.8, vh: 9 }, legend: 12 } });
+  assert.strictEqual(calls.arc, 0, 'no dots when pins are off');
+  assert.ok(calls.fill >= 1, 'country polygon filled');
+  const v = M.view({ z: 4, tileScale: 2 }), want = Math.min(0.068 * v.width, 0.09 * v.height);
+  assert.ok(fonts.some(f => f.startsWith('800 ' + want.toFixed(1) + 'px')), 'title sized like the screen: ' + want.toFixed(1));
+  calls.arc = 0;
+  await M.run(mk, { page: 'wordmap', ios: false, pins: true });
+  assert.strictEqual(calls.arc, 1, 'a dot per label when pins are on');
+  console.log('map_export screen look (run): OK');
+})().catch(e => { console.error(e); process.exit(1); });

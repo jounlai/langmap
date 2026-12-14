@@ -318,11 +318,71 @@
         return best ? { x: best.x, y: best.y } : { x: W - w - margin, y: H - h - margin };
     }
 
+    // Country fills: the live map's polygon layers (L.geoJSON), as shapes.
+    // A Leaflet polygon's getLatLngs() nests rings one or two levels deep.
+    function vectorShapes(map) {
+        const out = [];
+        if (!map || typeof map.eachLayer !== 'function') return out;
+        map.eachLayer(l => {
+            if (typeof l.getLatLngs !== 'function' || !l.options || l.options.fill === false) return;
+            const rings = [];
+            (function walk(a) {
+                if (!Array.isArray(a) || !a.length) return;
+                if (a[0] && a[0].lat != null) rings.push(a.map(p => [p.lat, p.lng]));
+                else a.forEach(walk);
+            })(l.getLatLngs());
+            if (!rings.length) return;
+            const o = l.options;
+            out.push({ rings, fillColor: o.fillColor || o.color || '#ccc', fillOpacity: o.fillOpacity != null ? o.fillOpacity : 0.2,
+                       stroke: o.stroke !== false, color: o.color || '#999', weight: o.weight != null ? o.weight : 1, opacity: o.opacity != null ? o.opacity : 1 });
+        });
+        return out;
+    }
+
+    // A ring's points in canvas px, longitudes unwrapped point to point so a
+    // ring across the cut (Chukotka, Fiji) stays one piece; drawShapes repeats
+    // it a world-width over where it pokes out of the canvas.
+    function ringXY(ring, v) {
+        const a = v.lng0 != null ? v.lng0 : lng0;
+        const out = [];
+        let prev = null;
+        for (const [lat, lng0_] of ring) {
+            let l = lng0_;
+            if (prev == null) { while (l < a) l += 360; while (l >= a + 360) l -= 360; }
+            else l += 360 * Math.round((prev - l) / 360);
+            prev = l;
+            out.push([(l - a) / 360 * v.scale, mercY(Math.max(-85, Math.min(85, lat)), v.scale) - v.y0]);
+        }
+        return out;
+    }
+
+    function drawShapes(ctx, shapes, v, k) {
+        for (const s of shapes) {
+            const rings = s.rings.map(r => ringXY(r, v));
+            let minX = Infinity, maxX = -Infinity;
+            for (const r of rings) for (const [x] of r) { if (x < minX) minX = x; if (x > maxX) maxX = x; }
+            for (const off of [-v.scale, 0, v.scale]) {
+                if (maxX + off < 0 || minX + off > v.width) continue;
+                ctx.beginPath();
+                for (const r of rings) { r.forEach(([x, y], i) => i ? ctx.lineTo(x + off, y) : ctx.moveTo(x + off, y)); ctx.closePath(); }
+                ctx.globalAlpha = s.fillOpacity; ctx.fillStyle = s.fillColor; ctx.fill('evenodd');
+                if (s.stroke && s.weight > 0) { ctx.globalAlpha = s.opacity; ctx.strokeStyle = s.color; ctx.lineWidth = s.weight * k; ctx.stroke(); }
+                ctx.globalAlpha = 1;
+            }
+        }
+    }
+
     // Title and legend at their on-screen CSS sizes (frame.title, frame.legend)
     // times k, the same factor as the labels, so they keep the screen's proportion.
     function drawFrame(ctx, v, data, count, placed, frame, k) {
         frame = frame || { title: 40, legend: 12 }; k = k || 1;
-        const tpx = frame.title * k, pad = Math.max(6, 10 * k);
+        // A title given as { vw, vh } is sized like the page's CSS clamp, with
+        // the image as the viewport: min(vw% of width, vh% of height).
+        const t = frame.title;
+        const tpx = (t && typeof t === 'object')
+            ? Math.min(t.vw != null ? t.vw / 100 * v.width : Infinity, t.vh != null ? t.vh / 100 * v.height : Infinity)
+            : t * k;
+        const pad = Math.max(6, 10 * k);
         // Title, top-left.
         ctx.font = '800 ' + tpx.toFixed(1) + 'px system-ui, sans-serif';
         ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.direction = 'ltr';
@@ -506,6 +566,8 @@
             try { await Promise.all(Array.from({ length: 6 }, worker)); }
             catch (e) { inner.abort(); throw (signal && signal.aborted) ? abortError() : e; }
             check();
+            // Country fills over the base tiles, as on the live map.
+            if (opts.leafletMap) drawShapes(ctx, vectorShapes(opts.leafletMap), v, k);
             // Labels.
             progress({ phase: 'labels', done: 0, total: data.items.length });
             const boxes = data.items.map((it, i) => {
@@ -514,10 +576,12 @@
             });
             const placed = layout(boxes, { width: v.width, height: v.height, drop: !!opts.drop })
                 .filter(p => !p.dropped && p.ax >= 0 && p.ay >= 0 && p.ax <= v.width && p.ay <= v.height);
-            ctx.strokeStyle = '#888'; ctx.lineWidth = 1;
-            for (const p of placed) if (p.leader) { ctx.beginPath(); ctx.moveTo(p.ax, p.ay); ctx.lineTo(p.x, p.y); ctx.stroke(); }
-            ctx.fillStyle = '#c0392b';
-            for (const p of placed) { ctx.beginPath(); ctx.arc(p.ax, p.ay, Math.max(2, 3 * k), 0, 2 * Math.PI); ctx.fill(); }
+            // Labels sit where the live map puts them, so no leader lines; a dot
+            // marks the place only when the page's pin toggle is on.
+            if (opts.pins) {
+                ctx.fillStyle = '#c0392b';
+                for (const p of placed) { ctx.beginPath(); ctx.arc(p.ax, p.ay, Math.max(2, 3 * k), 0, 2 * Math.PI); ctx.fill(); }
+            }
             for (let k = 0; k < placed.length; k++) {
                 drawItem(ctx, data.items[placed[k].id], placed[k]);
                 if (k % 150 === 149) { await nextFrame(); check(); progress({ phase: 'labels', done: k + 1, total: placed.length }); }
@@ -603,5 +667,5 @@
         return btn;
     }
 
-    return { lng0, view, project, tiles, chooseView, fitView, fitBounds, textScale, scaleFont, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, placeBox, _measureItem: measureItem };
+    return { lng0, view, project, tiles, chooseView, fitView, fitBounds, textScale, scaleFont, layout, run, save, vectorShapes, ringXY, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, placeBox, _measureItem: measureItem };
 });

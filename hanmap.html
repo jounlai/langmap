@@ -7891,7 +7891,7 @@
         }
         window.__mapExportStart = function () {
             const M = window.MapExport;
-            return M.ui(hanmapExportAdapter, { page: 'hanmap', bounds: { latN: 50, latS: 0, lngW: 95, lngE: 146 }, pageZoom: 5, drop: true, cssVars: { '--label-scale': '1.4' }, frame: { title: 48, legend: 12 }, tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(uiLang.split('_')[0]) });
+            return M.ui(hanmapExportAdapter, { page: 'hanmap', bounds: { latN: 50, latS: 0, lngW: 95, lngE: 146 }, pageZoom: 5, drop: true, cssVars: { '--label-scale': '1.4' }, frame: { title: { vw: 6.8, vh: 9 }, legend: 12 }, leafletMap: map, pins: showPins, tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(uiLang.split('_')[0]) });
         };
 
         function hanmapLabelColor(code) {
@@ -14621,7 +14621,7 @@
     })();
     </script>
 <script src="ipa_synth/speak.js?v=65" defer></script>
-    <script src="map_export.js?v=7" defer></script>
+    <script src="map_export.js?v=8" defer></script>
     <script>document.addEventListener('DOMContentLoaded', function () {
         if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
             lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });

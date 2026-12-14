@@ -6922,7 +6922,7 @@
         }
         window.__mapExportStart = function () {
             const M = window.MapExport, base = uiLang.split('_')[0];
-            return M.ui(wordmapExportAdapter, { page: 'wordmap', pageZoom: 5, drop: true, cssVars: { '--label-scale': '1.4' }, frame: { title: 48, legend: 12 }, tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(base) });
+            return M.ui(wordmapExportAdapter, { page: 'wordmap', pageZoom: 5, drop: true, cssVars: { '--label-scale': '1.4' }, frame: { title: { vw: 6.8, vh: 9 }, legend: 12 }, leafletMap: map, pins: showPins, tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(base) });
         };
 
         // Build + show the localized colour legend for a route-coloured word.
@@ -14162,7 +14162,7 @@
     <!-- "My languages" share-card feature; poster_geo.js supplies the Natural-Earth
          projection its world-map card is drawn with. -->
     <script src="poster_geo.js?v=12"></script>
-    <script src="map_export.js?v=7" defer></script>
+    <script src="map_export.js?v=8" defer></script>
     <script>document.addEventListener('DOMContentLoaded', function () {
         if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
             lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });

@@ -142,3 +142,23 @@ and check_all afterwards.
 - Whether the antimeridian needs handling. Word Map's _nearLng suggests it
   does: Pacific languages near ±180° must land on the drawn world, not off the
   edge.
+
+## Change 2026-12-14 (owner, after seeing the first images)
+
+"Every language drawn" is dropped. The image is the opening view's
+proportions stretched over the whole world.
+
+- Map-to-text proportion: text, legend and title are drawn at their CSS size
+  times k = image px per CSS px at the page's opening zoom:
+  - Word Map: zoom 5, label scale 1.4.
+  - Kanji Map: zoom 5, label scale 1.4.
+  - Time Map: zoom 2.4, label scale 1.
+- Word Map and Kanji Map: labels are chosen the way the live map chooses them.
+  The candidates are those of zoom 5, and a label that finds no free spot
+  within about 2.5 label heights of its point is dropped, lowest priority
+  (speaker count) first.
+- Time Map: every calendar is drawn, as on screen.
+- Kanji Map: the image is cropped to the page's home box, 0–50°N, 95–146°E
+  (the same box _initialCenter accepts). The far-west rows (Dungan, Xibe,
+  Sino-Tibetan Tibetan) fall outside it.
+- The legend sits wherever it hides the fewest labels.

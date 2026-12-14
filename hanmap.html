@@ -7860,8 +7860,10 @@
         // ── World map image export (simple display) ──
         // Spec: docs/superpowers/specs/2026-12-14-map-poster-export-design.md
         // Labels come from this page's own buildLabelHtml, so the image shows
-        // the same readings, scripts and colours as the map. Zoom/priority
-        // thinning is off (getVisibleLangs at zoom 18); unattested rows are left off.
+        // the same readings, scripts and colours as the map. The image is the
+        // page's home box (0–50°N, 95–146°E, as _initialCenter) at the opening
+        // view's proportions (zoom 5, label scale 1.4); crowded labels drop by
+        // priority like the live map. Unattested rows are left off.
         async function hanmapExportAdapter() {
             const M = window.MapExport;
             const lm = window.__langmap;
@@ -7869,7 +7871,7 @@
             const host = document.getElementById('map');
             const items = [];
             let _n = 0;
-            for (const code of getVisibleLangs(currentWord, 18).visibleLangs) {
+            for (const code of getVisibleLangs(currentWord, 5).visibleLangs) {
                 if (filterOn && !(_triviaSpotlight && _triviaSpotlight.has(code)) && !(lm.passesFilter && lm.passesFilter(code))) continue;
                 if (++_n % 100 === 0) await new Promise(r => setTimeout(r, 0));   // keep the page responsive
                 const lang = LANG_DATA[code];
@@ -7889,7 +7891,7 @@
         }
         window.__mapExportStart = function () {
             const M = window.MapExport;
-            return M.ui(hanmapExportAdapter, { page: 'hanmap', fit: 'data', tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(uiLang.split('_')[0]) });
+            return M.ui(hanmapExportAdapter, { page: 'hanmap', bounds: { latN: 50, latS: 0, lngW: 95, lngE: 146 }, pageZoom: 5, drop: true, cssVars: { '--label-scale': '1.4' }, frame: { title: 48, legend: 12 }, tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(uiLang.split('_')[0]) });
         };
 
         function hanmapLabelColor(code) {
@@ -14619,7 +14621,7 @@
     })();
     </script>
 <script src="ipa_synth/speak.js?v=65" defer></script>
-    <script src="map_export.js?v=5" defer></script>
+    <script src="map_export.js?v=6" defer></script>
     <script>document.addEventListener('DOMContentLoaded', function () {
         if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
             lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });

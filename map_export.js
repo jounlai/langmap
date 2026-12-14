@@ -41,6 +41,17 @@
         return { x: (l - a) / 360 * v.scale, y: mercY(lat, v.scale) - v.y0 };
     }
 
+    // The deepest view of a fixed box (a page's home region) within the size
+    // budget: 8192 px a side on desktop, 16.7 MP on iOS.
+    function fitBounds(b, { ios } = {}) {
+        const maxW = ios ? 4096 : 8192, maxArea = ios ? 16.7e6 : 8192 * 8192;
+        for (let z = 10; z >= 0; z--) {
+            const v = view(Object.assign({ z, tileScale: 2 }, b));
+            if (v.width <= maxW && v.width * v.height <= maxArea) return v;
+        }
+        return view(Object.assign({ z: 0, tileScale: 2 }, b));
+    }
+
     // The deepest view that holds every point (plus padDeg for the labels)
     // within the size budget: 8192 px a side on desktop, 16.7 MP on iOS.
     function fitView(points, { ios, padDeg = 4 } = {}) {
@@ -75,12 +86,22 @@
         return out;
     }
 
+    // Image px per CSS px at the page's opening zoom: drawing text at its CSS
+    // size times this keeps the opening view's map-to-text proportion.
+    function textScale(v, pageZoom) { return v.scale / (256 * Math.pow(2, pageZoom)); }
+    function scaleFont(font, k) {
+        return String(font).replace(/(\d+(?:\.\d+)?)px/, (_, n) => (Math.round(parseFloat(n) * k * 100) / 100) + 'px');
+    }
+
     // iOS Safari caps a canvas at ~16.7 megapixels.
     function chooseView({ ios }) {
         return ios ? view({ z: 3, tileScale: 2 }) : view({ z: 4, tileScale: 2 });
     }
 
-    function layout(items, { width, height, ringStep = 6, leaderAt = 1.5 }) {
+    // drop: the live map's behaviour — a label that finds no spot within
+    // maxR (default 2.5 label heights) of its point is left out (dropped),
+    // instead of being forced in with an overlap.
+    function layout(items, { width, height, ringStep = 6, leaderAt = 1.5, drop = false, maxR: dropR }) {
         const CELL = 64, grid = new Map(), boxes = [];
         const key = (cx, cy) => cx + ',' + cy;
         function cells(x, y, hw, hh, fn) {
@@ -102,9 +123,10 @@
 
         const order = items.map((it, i) => i).sort((a, b) => (items[b].priority || 0) - (items[a].priority || 0));
         const out = new Array(items.length);
-        const maxR = Math.min(width, height) / 4;
+        const farR = Math.min(width, height) / 4;
         for (const i of order) {
             const it = items[i], hw = it.w / 2, hh = it.h / 2;
+            const maxR = drop ? (dropR != null ? dropR : it.h * 2.5) : farR;
             let spot = null;
             if (free(it.ax, it.ay, hw, hh)) spot = { x: it.ax, y: it.ay };
             if (!spot) {
@@ -126,6 +148,8 @@
                     }
                 }
             }
+            if (!spot && drop) { out[i] = { id: it.id, x: it.ax, y: it.ay, w: it.w, h: it.h, ax: it.ax, ay: it.ay, leader: false, overlap: false, dropped: true }; continue; }
+            if (spot && drop && Math.hypot(spot.x - it.ax, spot.y - it.ay) > maxR + 0.5) { out[i] = { id: it.id, x: it.ax, y: it.ay, w: it.w, h: it.h, ax: it.ax, ay: it.ay, leader: false, overlap: false, dropped: true }; continue; }
             const overlap = !spot;
             if (!spot) spot = { x: Math.min(Math.max(it.ax, hw), width - hw), y: Math.min(Math.max(it.ay, hh), height - hh) };
             put({ x: spot.x, y: spot.y, hw, hh });
@@ -293,14 +317,16 @@
         return best ? { x: best.x, y: best.y } : { x: W - w - margin, y: H - h - margin };
     }
 
-    function drawFrame(ctx, v, data, count, placed) {
-        const u = v.height / 100;                // 1% of the image height
-        const pad = u * 1.2;
+    // Title and legend at their on-screen CSS sizes (frame.title, frame.legend)
+    // times k, the same factor as the labels, so they keep the screen's proportion.
+    function drawFrame(ctx, v, data, count, placed, frame, k) {
+        frame = frame || { title: 40, legend: 12 }; k = k || 1;
+        const tpx = frame.title * k, pad = Math.max(6, 10 * k);
         // Title, top-left.
-        ctx.font = 'bold ' + (u * 3).toFixed(1) + 'px system-ui, sans-serif';
+        ctx.font = '800 ' + tpx.toFixed(1) + 'px system-ui, sans-serif';
         ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.direction = 'ltr';
         const tw = ctx.measureText(data.title).width;
-        const titleBox = { x: pad, y: pad, w: tw + pad * 2, h: u * 3 + pad * 2 };
+        const titleBox = { x: pad, y: pad, w: tw + pad * 2, h: tpx + pad * 2 };
         ctx.fillStyle = 'rgba(255,255,255,0.85)';
         ctx.fillRect(titleBox.x, titleBox.y, titleBox.w, titleBox.h);
         ctx.fillStyle = '#111';
@@ -309,7 +335,7 @@
         const rows = (data.legend || []).map(r => ({ text: r.label, color: r.color }));
         rows.push({ text: (data.strings && data.strings.languages || '{n} languages').replace('{n}', count.toLocaleString()) });
         rows.push({ text: '© CARTO © OpenStreetMap contributors · langmaps.com', small: true });
-        const fs = Math.max(11, u * 0.75), lh = fs * 1.4, lp = fs * 0.8;
+        const fs = Math.max(8, frame.legend * k), lh = fs * 1.4, lp = fs * 0.8;
         ctx.font = fs.toFixed(1) + 'px system-ui, sans-serif';
         const bw = Math.max(...rows.map(r => ctx.measureText(r.text).width)) + fs * 1.5 + lp * 2;
         const bh = rows.length * lh + lp * 2;
@@ -354,8 +380,9 @@
     // Turn a page's own label HTML into canvas lines, reading font and colour
     // from the page CSS, so the image says exactly what the screen says. The
     // probe sits off-screen in <body> (label CSS is not scoped to #map), so the
-    // live map is never restyled, and the map's zoom-* shrink rules do not
-    // apply: sizes are the base sizes at label scale 1.
+    // live map is never restyled and the map's zoom-* shrink rules do not
+    // apply. run() sets the page's default label scale on it (opts.cssVars),
+    // so sizes are the opening view's, whatever the reader's slider says.
     const BLOCK = /^(block|flex|grid|list-item|table)$/;
     let _probe = null;
     function probe() {
@@ -363,13 +390,13 @@
         _probe = document.createElement('div');
         _probe.setAttribute('aria-hidden', 'true');
         _probe.style.cssText = 'position:absolute;left:-99999px;top:0;pointer-events:none';
-        _probe.style.setProperty('--label-scale', '1');
-        _probe.style.setProperty('--tm-scale', '1');
         document.body.appendChild(_probe);
         return _probe;
     }
+    let probeVars = {};
     function labelLines(html) {
         const box = probe();
+        for (const k in probeVars) box.style.setProperty(k, probeVars[k]);
         try {
             box.innerHTML = html;
             const label = box.querySelector('.lang-label') || box.firstElementChild;
@@ -428,11 +455,16 @@
         const onOuter = () => inner.abort();
         if (signal) { if (signal.aborted) throw abortError(); signal.addEventListener('abort', onOuter, { once: true }); }
         await nextFrame();                                // let the overlay paint first
+        probeVars = opts.cssVars || {};
         const data = await adapter();
         check();
         // A regional map (the Kanji Map: East Asia) is cropped to its data.
         const ios = opts.ios != null ? opts.ios : isIOS();
-        const v = opts.fit === 'data' ? fitView(data.items, { ios }) : chooseView({ ios });
+        const v = opts.bounds ? fitBounds(opts.bounds, { ios })
+                : opts.fit === 'data' ? fitView(data.items, { ios }) : chooseView({ ios });
+        // Text keeps the opening view's map-to-text proportion (opts.pageZoom).
+        const k = opts.pageZoom != null ? textScale(v, opts.pageZoom) : 1;
+        if (k !== 1) for (const it of data.items) for (const l of it.lines) l.font = scaleFont(l.font, k);
         const canvas = document.createElement('canvas');
         canvas.width = v.width; canvas.height = v.height;
         try {
@@ -479,18 +511,19 @@
                 const p = project(it.lat, it.lng, v), m = measureItem(ctx, it);
                 return { id: i, ax: p.x, ay: p.y, w: m.w, h: m.h, priority: it.priority || 0 };
             });
-            const placed = layout(boxes, { width: v.width, height: v.height });
+            const placed = layout(boxes, { width: v.width, height: v.height, drop: !!opts.drop })
+                .filter(p => !p.dropped && p.ax >= 0 && p.ay >= 0 && p.ax <= v.width && p.ay <= v.height);
             ctx.strokeStyle = '#888'; ctx.lineWidth = 1;
             for (const p of placed) if (p.leader) { ctx.beginPath(); ctx.moveTo(p.ax, p.ay); ctx.lineTo(p.x, p.y); ctx.stroke(); }
             ctx.fillStyle = '#c0392b';
-            for (const p of placed) { ctx.beginPath(); ctx.arc(p.ax, p.ay, 3, 0, 2 * Math.PI); ctx.fill(); }
+            for (const p of placed) { ctx.beginPath(); ctx.arc(p.ax, p.ay, Math.max(2, 3 * k), 0, 2 * Math.PI); ctx.fill(); }
             for (let k = 0; k < placed.length; k++) {
                 drawItem(ctx, data.items[placed[k].id], placed[k]);
                 if (k % 150 === 149) { await nextFrame(); check(); progress({ phase: 'labels', done: k + 1, total: placed.length }); }
             }
             const overlaps = placed.filter(p => p.overlap).map(p => data.items[p.id].id);
             if (overlaps.length && typeof console !== 'undefined') console.info('[map_export] overlaps', overlaps.length, overlaps);
-            drawFrame(ctx, v, data, data.items.length, placed);
+            drawFrame(ctx, v, data, placed.length, placed, Object.assign({ title: 40, legend: 12 }, opts.frame || {}), k);
             check();
             // Encode.
             progress({ phase: 'encode', done: 0, total: 1 });
@@ -500,7 +533,7 @@
             if (!blob) throw new Error('encode failed');
             const id = String(data.id || 'map').replace(/[\\/:*?"<>|\s]+/g, '_');
             return { blob, filename: 'langmap-' + (opts.page || 'map') + '-' + id + '-' + stamp() + '.' + ext,
-                     count: data.items.length, overlaps: overlaps.length };
+                     count: placed.length, overlaps: overlaps.length };
         } finally {
             if (signal) signal.removeEventListener('abort', onOuter);
             inner.abort();
@@ -569,5 +602,5 @@
         return btn;
     }
 
-    return { lng0, view, project, tiles, chooseView, fitView, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, placeBox, _measureItem: measureItem };
+    return { lng0, view, project, tiles, chooseView, fitView, fitBounds, textScale, scaleFont, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, placeBox, _measureItem: measureItem };
 });

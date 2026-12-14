@@ -211,3 +211,51 @@ console.log('map_export Task 1: OK');
   assert.deepStrictEqual(size, [want.width, want.height], 'canvas is the fitted view');
   console.log('map_export run fit: OK');
 })().catch(e => { console.error(e); process.exit(1); });
+
+// ── Default-view proportions: labels thinned like the live map, text scaled with the map ──
+{
+  // drop mode: crowded labels that find no spot near their point are left out
+  const items = Array.from({ length: 60 }, (_, i) => ({ id: 'c' + i, ax: 1000, ay: 1000, w: 80, h: 30, priority: 60 - i }));
+  items.push({ id: 'lonely', ax: 3000, ay: 1500, w: 80, h: 30, priority: 0 });
+  const p = M.layout(items, { width: 4000, height: 2000, drop: true, maxR: 70 });
+  const kept = p.filter(o => !o.dropped);
+  assert.ok(kept.length > 1 && kept.length < 61, 'some dropped, some kept: ' + kept.length);
+  assert.ok(kept.some(o => o.id === 'c0') && kept.some(o => o.id === 'lonely'), 'top priority and lonely label kept');
+  assert.ok(kept.every(o => !o.overlap), 'kept labels never overlap');
+  for (const o of kept) assert.ok(Math.hypot(o.x - o.ax, o.y - o.ay) <= 70 + 1, 'kept within maxR');
+  // text factor: image px per CSS px at the page's opening zoom
+  assert.strictEqual(M.textScale(M.view({ z: 4, tileScale: 2 }), 5), 1, 'Word Map at 8192 px = zoom 5 at 1x');
+  assert.ok(Math.abs(M.textScale(M.view({ z: 4, tileScale: 2 }), 2.4) - 8192 / (256 * Math.pow(2, 2.4))) < 1e-9, 'Time Map zoom 2.4');
+  assert.strictEqual(M.scaleFont('normal 700 21px "A", B', 2), 'normal 700 42px "A", B');
+  console.log('map_export default proportions: OK');
+}
+
+// run(): text scaled by the opening zoom; dropped labels not drawn or counted
+(async () => {
+  await new Promise(r => setTimeout(r, 6000));
+  const fonts = [], fills = [];
+  const ctx = new Proxy({}, { get: (o, k) => k in o ? o[k] : k === 'measureText' ? (s) => ({ width: String(s).length * 8 })
+      : k === 'fillText' ? (t) => fills.push(t) : () => {}, set: (o, k, v) => { if (k === 'font') fonts.push(v); o[k] = v; return true; } });
+  const canvas = { width: 0, height: 0, getContext: () => ctx, toBlob: (cb) => cb({ size: 10 }) };
+  global.document = { createElement: () => canvas, fonts: { load: async () => [], [Symbol.iterator]: function* () {} } };
+  global.Image = class { set src(v) { setTimeout(() => this.onload(), 0); } };
+  const items = Array.from({ length: 30 }, (_, i) => ({ id: 'L' + i, lat: 50, lng: 10, priority: 30 - i, lines: [{ text: 'word' + i, font: '15px x' }] }));
+  const res = await M.run(() => ({ id: 'w', title: 'w', items, legend: [], strings: { languages: '{n} langs' } }),
+    { page: 'wordmap', ios: false, pageZoom: 3, drop: true });
+  assert.ok(fonts.includes('60px x'), 'z4@2x vs opening zoom 3: text ×4');
+  assert.ok(res.count < 30 && res.count >= 1, 'crowded labels dropped: ' + res.count);
+  assert.ok(fills.includes(res.count + ' langs'), 'count is what was drawn');
+  assert.ok(!fills.includes('word29'), 'lowest priority dropped');
+  console.log('map_export run proportions: OK');
+})().catch(e => { console.error(e); process.exit(1); });
+
+// Kanji Map home box (the page's own 0–50°N, 95–146°E)
+{
+  const b = { latN: 50, latS: 0, lngW: 95, lngE: 146 };
+  const v = M.fitBounds(b, { ios: false });
+  assert.ok(v.width <= 8192 && v.height <= 8192 && v.width > 4096, 'deepest zoom within budget: ' + v.width + '×' + v.height);
+  near(M.project(50, 95, v).x, 0, 1, 'west edge'); near(M.project(50, 95, v).y, 0, 1, 'north edge');
+  assert.ok(M.project(35.68, 139.69, v).x < v.width && M.project(1.35, 103.8, v).y < v.height, 'Tokyo and Singapore inside');
+  assert.ok(M.project(42.87, 74.59, v).x > v.width || M.project(42.87, 74.59, v).x < 0, 'Dungan (Bishkek) outside the box');
+  console.log('map_export home box: OK');
+}

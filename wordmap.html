@@ -6887,12 +6887,13 @@
 
         // ── World map image export (simple display) ──
         // Spec: docs/superpowers/specs/2026-12-14-map-poster-export-design.md
-        // Every language the reader's settings select, with the zoom/priority
-        // thinning switched off (getVisibleLangs at zoom 18). Unattested rows
-        // are left off; the typology filter is applied as the live map does.
+        // The whole world at the opening view's proportions (zoom 5, label
+        // scale 1.4): candidates as at zoom 5, crowded ones dropped by
+        // priority like the live map (owner 2026-12-14). Unattested rows are
+        // left off; the typology filter is applied as the live map does.
         async function wordmapExportAdapter() {
             const M = window.MapExport;
-            let codes = getVisibleLangs(currentWord, 18).visibleLangs;
+            let codes = getVisibleLangs(currentWord, 5).visibleLangs;
             const lm = window.__langmap;
             if (lm && typeof lm.anyFilterActive === 'function' && lm.anyFilterActive() && lm.passesFilter) codes = codes.filter(c => lm.passesFilter(c));
             const host = document.getElementById('map');
@@ -6921,7 +6922,7 @@
         }
         window.__mapExportStart = function () {
             const M = window.MapExport, base = uiLang.split('_')[0];
-            return M.ui(wordmapExportAdapter, { page: 'wordmap', tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(base) });
+            return M.ui(wordmapExportAdapter, { page: 'wordmap', pageZoom: 5, drop: true, cssVars: { '--label-scale': '1.4' }, frame: { title: 48, legend: 12 }, tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(base) });
         };
 
         // Build + show the localized colour legend for a route-coloured word.
@@ -14161,7 +14162,7 @@
     <!-- "My languages" share-card feature; poster_geo.js supplies the Natural-Earth
          projection its world-map card is drawn with. -->
     <script src="poster_geo.js?v=12"></script>
-    <script src="map_export.js?v=5" defer></script>
+    <script src="map_export.js?v=6" defer></script>
     <script>document.addEventListener('DOMContentLoaded', function () {
         if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
             lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });

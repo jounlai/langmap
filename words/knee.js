@@ -534,6 +534,8 @@ WORDS.knee = {
     ig: "plain",
     hts: "plain",
     ar_sd: "birk",
+    uz: "tir",
+    scn: "genu",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1033,5 +1035,7 @@ WORDS.knee = {
     ig: ["ikpele", "ikpele"],  // Wiktionary.
     hts: ["guringuri", "ɡuɺinkuɺi"],  // Wiktionary.
     ar_sd: ["ركبة", "rukba"],  // Living Arabic (Sudanese).
+    uz: ["tizza", "tizˈza"],  // en.Wiktionary Uzbek tizza 'knee'; en.Wiktionary knee translations (Uzbek tizza); Savelyev Turkic (lexibank) tiz(za); NorthEuraLex tiz
+    scn: ["ginocchiu", "dʒiˈnɔkkju"],  // Saenko Romance knee: Messinese and Catanian ginocchiu [ǯinˈɔkːyu] (Catanian also dinocchiu, inocchiu; Palermitan rinuocchiu), < Latin genuculum
   }
 };

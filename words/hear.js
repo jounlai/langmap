@@ -506,6 +506,7 @@ WORDS.hear = {
     bej: "plain",
     ki: "plain",
     ar_sd: "samaa",
+    he: "samaa",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -982,5 +983,6 @@ WORDS.hear = {
     bej: ["maasiwa", "maːsiwa"],  // Wiktionary.
     ki: ["kũigua", "koiɣua"],  // Wiktionary.
     ar_sd: ["يسمع", "jasmaʕ"],  // Living Arabic (Sudanese).
+    he: ["לשמוע", "liʃˈmoa"],  // en.wiktionary Hebrew שָׁמַע /ʃaˈma/ (IL) "to hear"; hear translations שָׁמַע; NorthEuraLex שמע [ʃamaʔ]; infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
   }
 };

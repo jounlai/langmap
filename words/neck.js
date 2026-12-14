@@ -583,6 +583,8 @@ WORDS.neck = {
     zh_wenyan_edu: "keng",
     zh_xa: "plain",
     zu: "plain",
+    kn: "plain",
+    mr: "plain",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1142,5 +1144,7 @@ WORDS.neck = {
     zh_wenyan_edu: ["頸", "kɛːŋ˧˥"],  // Wiktionary Cantonese reading.
     zh_xa: ["脖项", "po˨˦ xaŋ"],  // Wiktionary 脖項 (Xi'an) + dial-syn.
     zu: ["intamo", "intaːmo"],  // en.wiktionary intamo; Zulu Swadesh list; neck translations.
+    kn: ["ಕತ್ತು", "katːu"],  // Wiktionary neck trans ಕತ್ತು; Kittel ಕತ್ತು 1 'the neck; the throat'
+    mr: ["मान", "maːn"],  // Wiktionary neck trans मान; Berntsen मान 'f. neck'; Molesworth मान
   }
 };

@@ -426,6 +426,12 @@ WORDS.many = {
     zh_xa: "duo",
     zh_zz: "duo",
     zu: "jingi",
+    el: "polhus",
+    be: "plain",
+    af: "plain",
+    es_an: "multus",
+    pa: "bahu",
+    bn: "plain",
   },
   family2: {
     yi: "polhus",
@@ -824,5 +830,11 @@ WORDS.many = {
     zh_xa: ["多", "tuo˨˩"],  // Wiktionary Module:dialect synonyms/zh/多/many Xi'an 多; liusinitic Xi'an tuo²¹; Wiktionary 多 Xi'an /tuo²¹/
     zh_zz: ["多", "tuo˨˦"],  // Wiktionary Module:dialect synonyms/zh/多/many Zhengzhou 多; reading MCPDict 郑州方言志 多 tuo 1 (yinping = row ˨˦, 吃 tʂʰʅ˨˦)
     zu: ["ningi", "niːŋɡi"],  // Wiktionary zu "-nîngi" (many, much); row cites adjective stems without hyphen (khulu); IPA penult length per row (kʰuːlu)
+    el: ["πολλά", "poˈla"],  // en.Wiktionary 'many' translations (Greek πολλοί, m-pl) + Greek entry πολύς /poˈlis/ 'much, many', inherited from Ancient Greek πολύς (PIE *polh₁ús); given in the neuter as row μεγάλο/καλό (neuter plural πολλά, IPA from the regular spelling)
+    be: ["шмат", "ʂmat"],  // en.Wiktionary 'many' translations (мно́гія, шмат, мно́га, багата) + Belarusian entry шмат [ʂmat] 'many, much, a lot of', borrowed from Polish szmat
+    af: ["baie", "ˈbɑjə"],  // en.Wiktionary 'many' translations (baie, menige) + Afrikaans entry baie /ˈbɑjə/ (determiner) 'many, much, a lot of', from Low German bannig 'very' (perhaps with Malay banyak); veel /fɪəl/ is chiefly used with negatives
+    es_an: ["mucho", "ˈmutʃo"],  // en.Wiktionary mucho det 'many, a lot of' /ˈmut͡ʃo/; IDS, SABOR, DiACL MANY; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style
+    pa: ["ਬਹੁਤ", "bɔː˩˥t"],  // Wiktionary ਬਹੁਤ adj. 'many, much, a lot' /bɔː˩˥.t/ (< Sanskrit bahu); Maya Singh ਬਹੁਤ 'Much, many, enough'
+    bn: ["অনেক", "ɔnek"],  // Wiktionary many trans অনেক; Samsad (Biswas) অনেক 'more than one; many, numerous'. IPA from spelling in row style
   }
 };

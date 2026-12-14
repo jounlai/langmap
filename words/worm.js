@@ -414,6 +414,29 @@ WORDS.worm = {
     zh_wenyan_edu: "yin",
     zh_yuan: "yin",
     zza: "kwrmis",
+    ha: "plain",
+    sw: "plain",
+    zu: "plain",
+    he: "plain",
+    ceb: "qulej",
+    en_ie: "wrmis",
+    en_sco: "wrmis",
+    hu: "plain",
+    ug: "kurt",
+    az: "kurt",
+    pt_br: "plain",
+    th: "plain",
+    lo: "plain",
+    km: "plain",
+    cdo: "yin",
+    pa: "kita",
+    ml: "puzu",
+    bn: "plain",
+    mr: "plain",
+    gu: "kita",
+  },
+  family2: {
+    pt_br: "wrmis",
   },
   routes: {
     wrmis: {"color":"#2563eb","emoji":"🪱","en":"Proto-Indo-European *wr̥mis (worm, Wurm, verme)","ja":"印欧祖語 *wr̥mis (worm, Wurm, verme)","ko":"인도유럽 조어 *wr̥mis (worm, Wurm, verme)","zh":"原始印欧语 *wr̥mis (worm, Wurm, verme)","yue":"原始印歐語 *wr̥mis (worm, Wurm, verme)","vi":"tiếng Ấn-Âu nguyên thủy *wr̥mis (worm, Wurm, verme)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wr̥mis (worm, Wurm, verme)","id":"Proto-Indo-Eropa *wr̥mis (worm, Wurm, verme)","hi":"आदि-हिंद-यूरोपीय *wr̥mis (worm, Wurm, verme)","de":"urindogermanisch *wr̥mis (worm, Wurm, verme)","fr":"le proto-indo-européen *wr̥mis (worm, Wurm, verme)","it":"il protoindoeuropeo *wr̥mis (worm, Wurm, verme)","es":"el protoindoeuropeo *wr̥mis (worm, Wurm, verme)","pt":"o proto-indo-europeu *wr̥mis (worm, Wurm, verme)","ru":"праиндоевропейское *wr̥mis (worm, Wurm, verme)","uk":"праіндоєвропейське *wr̥mis (worm, Wurm, verme)","ar":"الهندية الأوروبية الأم *wr̥mis (worm، Wurm، verme)","he":"הפרוטו-הודו-אירופית *wr̥mis (worm, Wurm, verme)","sw":"Kihindi-Kiulaya asilia *wr̥mis (worm, Wurm, verme)"},
@@ -795,5 +818,25 @@ WORDS.worm = {
     zh_wenyan_edu: ["蚓", "jɐn˩˧"],  // Wiktionary 蚓 (Cantonese).
     zh_yuan: ["蚓", "iən"],  // MCPDict 中原音韻.
     zza: ["qırm", "qɨɾm"],  // Wiktionary.
+    ha: ["tsutsa", "tsúːtsàː"],  // en.wiktionary Hausa tsutsa (tsūtsā̀) "worm"; worm translations tsūtsā̀; WOLD tsúutsàa "the worm"; KraftChadic tsūtsā̀; Module:Swadesh/data/ha tsutsa
+    sw: ["mnyoo", "mˈɲoo"],  // en.Wiktionary Swahili mnyoo "worm (especially a parasitic roundworm)"; WOLD Swahili mnyoo "the worm"; IPA in the row's style (mgongo mˈɠoŋɡo)
+    zu: ["umsundu", "umsuːndu"],  // en.Wiktionary Zulu umsundu (zu-IPA úm.sûndu) "earthworm" (ZED -sundu); worm translations give isibungu, whose own entry glosses "maggot" (not taken); IPA in row style (penult length, tones dropped)
+    he: ["תולעת", "toˈlaʔat"],  // en.wiktionary Hebrew תּוֹלַעַת /toˈla(ʔ)at/ "a worm"; worm translations תּוֹלַעַת (also רִמָּה maggot); NorthEuraLex תולעת [tolaʔat]
+    ceb: ["ulod", "ˈʔulod"],  // en.wiktionary Cebuano ulod (ceb-IPA) "worm; maggot; caterpillar" (< Proto-Philippine/Proto-Malayo-Polynesian *quləj); worm translations ulod; ABVD Cebuano (#153) gives watí for the earthworm specifically
+    en_ie: ["worm", "wɜːɹm"],  // Wiktionary (kaikki.org dump: /wɜːm/ RP, /wɝm/ US). Same word as standard English; IPA from the row's own rhotic cells (bird bɜːɹd, ladybird ˈleːdibɜːɹd).
+    en_sco: ["worm", "wʌɹm"],  // Wiktionary (kaikki.org dump: /wɜːm/ RP, /wɝm/ US). Same word as standard English; IPA from the row's own cells, which keep the Scottish three-way NURSE split (turkey ˈtʌɹki, bird bɪɹd, earth ɛɹθ); wor- falls with -ur-.
+    hu: ["giliszta", "ˈɡilistɒ"],  // en.Wiktionary 'worm' translations (animal: kukac, féreg, giliszta, hernyó) + Hungarian entry giliszta [ˈɡilistɒ] 'worm, especially an earthworm', borrowed from Slavic (cf. Serbo-Croatian glista); kukac (NorthEuraLex) is glossed 'maggot' and féreg is the zoological/pest word
+    ug: ["قۇرت", "qurt"],  // en.Wiktionary worm translations (animal: Uyghur قۇرت); Savelyev Turkic (lexibank) Uyghur 'worm' ḳurut, čuvalčaŋ; Robbeets Altaic (lexibank) ḳurut
+    az: ["qurd", "ɡuɾt"],  // en.Wiktionary Azerbaijani qurd 'wolf; worm' [ɡuɾt] (< Proto-Turkic *kūrt); en.Wiktionary worm translations (qurd, soxulcan 'earthworm'); NorthEuraLex qurd; Savelyev Turkic (lexibank) ġurd
+    pt_br: ["minhoca / verme", "mĩˈɲɔkɐ / ˈvɛʁmi"],  // en.Wiktionary minhoca 'earthworm' /mĩˈɲɔ.kɐ/ (Brazil), of uncertain origin, and verme 'worm' /ˈvɛʁ.mi/ (Brazil) < Latin vermis; NorthEuraLex Portuguese worm verme
+    th: ["ไส้เดือน", "saj˥˩dɯa̯n˧"],  // English Wiktionary Thai "ไส้เดือน" n. earthworm, /saj˥˩.dɯa̯n˧/; earthworm translation table ไส้เดือน (also รากดิน). The generic หนอน (ABVD 'worm (earthworm)' nɔ:n5) is grub/caterpillar; the earthworm word chosen as for ja ミミズ / ko 지렁이
+    lo: ["ໃສ້ເດືອນ", "saj˧˩ dɯːə̯n˩˧"],  // English Wiktionary Lao "ໃສ້ເດືອນ" earthworm, Vientiane [saj˧˩.dɯːə̯n˩(˧)] (written ˩˧ as the row's ກິນ kin˩˧); earthworm translation table ໃສ້ເດືອນ (also ກະເດືອນ); SEAlang Lao dictionary ໃສ້ເດືອນ sȁy dɨaːn 'earthworm'. Same word as Thai ไส้เดือน
+    km: ["ដង្កូវ", "ɗɑŋˈkəw"],  // English Wiktionary Khmer "ដង្កូវ" n. grub, maggot; larva, caterpillar, /ɗɑŋ.ˈkəw/ (syllable dot dropped as in the row's sɑmˈɓɑːʔ); worm (animal) translation table ដង្កូវ; ABVD Khmer 'worm (earthworm)' dɑŋkəv. The specific earthworm word ជន្លេន has no source opened here
+    cdo: ["猴蚓", "ka˥˧ kuŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/蚯蚓 'earthworm' (Fuzhou 猴蚓 first, 地龍; also written 坸蚓); en.wiktionary 猴蚓 zh-pron (Fuzhou gà-gūng /ka⁵³⁻³³ (k-)uŋ³³/, citation values with the k- of gūng restored); lexibank beidasinitic Fuzhou 'earthworm' ka52 uŋ31. 蚓 is the route's Old Chinese 蚓
+    pa: ["ਕੀੜਾ", "kiːɽaː"],  // Maya Singh's Panjabi Dictionary (DSAL) ਕੀੜਾ 'A worm, a reptile, a grub, an insect…'; Wiktionary ਕੀੜਾ (< Sanskrit kīṭá, cognate of Hindi कीड़ा / Urdu کیڑا). IPA from spelling as Urdu row
+    ml: ["പുഴു", "puɻu"],  // Wiktionary പുഴു 'worm …; caterpillar; maggot' /puɻu/, from Proto-Dravidian *puẓu (route example புழு); NorthEuraLex WORM വിര (parasitic worm)
+    bn: ["কেঁচো", "kẽtʃo"],  // Wiktionary কেঁচো 'earthworm' /kẽt͡ʃo/; Samsad (Biswas) কেঁচো 'the earthworm'; bn.wikipedia article কেঁচো
+    mr: ["गांडूळ", "ɡaːɳɖuːɭ"],  // Berntsen गांडूळ 'earthworm'; Molesworth गांडूळ 'The common earth-worm'; mr.wikipedia article गांडूळ
+    gu: ["કીડો", "kiːɽo"],  // Wiktionary કીડો 'insect, bug, worm' /ˈki.ɽo/ (< Sanskrit kīṭá); GujaratiLexicon worm: 'કીડો, જંતુ …, અળસિયું'
   }
 };

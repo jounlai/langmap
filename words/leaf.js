@@ -588,7 +588,7 @@ WORDS.leaf = {
     xog: "plain",
     xpr: "walkas",
     xul: "plain",
-    yai: "plain",
+    yai: "walkas",
     yan: "plain",
     yao: "plain",
     yap: "plain",
@@ -620,6 +620,7 @@ WORDS.leaf = {
     dbq: "plain",
     bsq: "plain",
     hts: "plain",
+    uz: "walkas",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1212,5 +1213,6 @@ WORDS.leaf = {
     dbq: ["vèdit", "vèdit"],  // Kraft Chadic (lexibank).
     bsq: ["mí", "mí"],  // Wiktionary.
     hts: ["hazzape", "ɦatsʼape"],  // Wiktionary.
+    uz: ["barg", "barɡ"],  // NorthEuraLex Uzbek 'leaf' barg [barɡ]; Robbeets Altaic (lexibank) barg (borrowed, Persian برگ); en.Wiktionary leaf translations (yaproq, barg)
   }
 };

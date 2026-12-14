@@ -461,6 +461,19 @@ WORDS.cold = {
     zh_wh: "leng",
     zh_xa: "leng",
     zza: "plain",
+    zu: "plain",
+    ms: "plain",
+    tl: "plain",
+    ceb: "plain",
+    hy: "plain",
+    tt: "sogik",
+    fr_qc: "frigidus",
+    ht: "frigidus",
+    nan: "leng",
+    lo: "plain",
+    my: "plain",
+    or: "thandha",
+    ta: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -882,5 +895,18 @@ WORDS.cold = {
     zh_wh: ["冷", "nən˦˨"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_xa: ["冷", "ləŋ˥˧"],  // Wiktionary dial-syn + Wiktionary.
     zza: ["serd", "seɾd"],  // Wiktionary.
+    zu: ["makhaza", "makʰaːza"],  // en.Wiktionary Zulu makhaza (relative stem) "cold" (ZED -makhaza); also banda "to be cold"; IPA in the row's style (relative stem as mnyama, penult length)
+    ms: ["sejuk", "səˈdʒoʔ"],  // en.wiktionary Malay sejuk "cold (having a low temperature)" (< Proto-Malayic *sAjuk; Johor-Riau sejok); cold translations sejuk (also dingin); IPA in the row's Johor-Riau style (tidur ˈtidor, baik baiʔ)
+    tl: ["malamig", "malaˈmiɡ"],  // en.wiktionary Tagalog malamig (tl-pr malamíg) "cold; cool"; cold translations malamig (of the weather); Module:Swadesh/data/tl malamig; ABVD Tagalog (#277, #408) malamig
+    ceb: ["bugnaw", "ˈbuɡnaw"],  // en.wiktionary Cebuano bugnaw "cold, cool" (ceb-IPA); cold translations bugnaw (also tugnaw of the weather, ABVD túg-naw)
+    hy: ["սառը", "ˈsɑrə"],  // en.Wiktionary 'cold' translations (having a low temperature: սառը, պաղ) + Armenian entry սառը /ˈsɑrə/ (Eastern), the pre-consonantal form of սառն 'cold'; ցուրտ [t͡sʰuɾt] (NorthEuraLex) is glossed '(of the weather) cold'
+    tt: ["суык", "suˈɯq"],  // en.Wiktionary Tatar суык 'cold' (< Proto-Turkic *sogïk); NorthEuraLex Tatar 'cold' суык [suɤk] (also салкын); Savelyev Turkic (lexibank) suïḳ
+    fr_qc: ["froid", "fʁwɑ"],  // en.Wiktionary froid 'cold' /fʁwa/, /fʁwɑ/, < Latin frīgidus; NorthEuraLex froid (standard French word; the back ɑ variant as in the row's boire /bwɑːʁ/)
+    ht: ["frèt", "fɣɛt"],  // en.Wiktionary 'cold (having a low temperature)' translation table: Haitian Creole frèt; English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'cold (a): frèt, glase'; from French froid; IPA from the phonemic spelling
+    nan: ["冷", "liɪŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/冷 'cold' (Taipei 冷 first, 凊, 寒); 教育部臺灣台語常用詞辭典 冷 líng 寒、涼、溫度低; lexibank liusinitic (Liu et al. 2007) Xiamen 'cold' 冷 liŋ53 (also 凊, 寒); en.wiktionary 冷 zh-pron (Hokkien léng, Taipei /liɪŋ⁵³/)
+    lo: ["ເຢັນ", "jen˩˧"],  // English Wiktionary Lao "ເຢັນ" (cool, cold), Vientiane [jen˩(˧)] (written ˩˧ as the row's ກິນ); SEAlang Lao dictionary ເຢັນ yen adj. cool, cold. Same word as the th row's เย็น (cold water). ໜາວ (table, ABVD naːw) is cold weather / feeling cold
+    my: ["အေး", "ʔé"],  // en.wiktionary Burmese "အေး" adj. cool, cold (antonym ပူ, the row's 'hot'), /ʔé/; cold (having a low temperature) translation table အေး first, also ချမ်း (to be cold, of the weather)
+    or: ["ଥଣ୍ଡା", "tʰɔɳɖaː"],  // Praharaj (DSAL) ଥଣ୍ଡା 'Cold; cool' (Hindi ठंडा cognate); Wiktionary cold (low temperature) trans ଥଣ୍ଡା. IPA from spelling in row style
+    ta: ["குளிர்ச்சியான", "kuɭiɾtʃːijaːna"],  // NorthEuraLex COLD குளிர்ச்சியான [kuɭiɾt͡ɕːijɑːnʌ]; Wiktionary குளிர் 'to feel cold; coldness'. Attributive in -ஆன like row கனமான
   }
 };

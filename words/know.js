@@ -545,6 +545,14 @@ WORDS.know = {
     zh_wenyan_edu: "tre",
     zh_yuan: "tre",
     zu: "plain",
+    ar: "arafa",
+    hy: "weyd",
+    be: "weyd",
+    nan: "tre",
+    cdo: "plain",
+    kn: "plain",
+    ta: "plain",
+    te: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1067,5 +1075,13 @@ WORDS.know = {
     zh_wenyan_edu: ["知", "tsiː˥"],  // Wiktionary 知 (Cantonese).
     zh_yuan: ["知", "tʂi"],  // MCPDict 中原音韻.
     zu: ["ukwazi", "ukwaːzi"],  // lexibank grollemundbantu S42; en.wiktionary azi.
+    ar: ["عرف", "ʕarafa"],  // en.wiktionary Arabic عَرَفَ (form I) "to be familiar with; to know"; know translations عَرَفَ (all three senses; also عَلِمَ, دَرَى); Module:Swadesh/data/ar عَرَفَ (NorthEuraLex has عَلِمَ [ʕalima])
+    hy: ["գիտենալ", "ɡiteˈnɑl"],  // en.Wiktionary 'know' translations (be certain about: գիտենալ, իմանալ) + Armenian entry գիտենալ /ɡiteˈnɑl/ (Eastern) 'to know', from Old Armenian գիտենամ = գիտեմ, root *գէտ- from PIE *wóyd- 'to have seen, to know'
+    be: ["ведаць", "ˈvʲedatsʲ"],  // en.Wiktionary 'know' translations (be certain about something: ведаць, знаць) + Belarusian entry ведаць [ˈvʲedat͡sʲ] 'to know', inherited from Proto-Slavic *věděti (PIE *weyd-), the fact-knowing verb like Polish wiedzieć, Czech vědět
+    nan: ["知影", "tsai˦˦ iã˥˧"],  // en.wiktionary Module:dialect synonyms/zh/知道 'to know (something)' (Taipei 知影; Kaohsiung 知影); 教育部臺灣台語常用詞辭典 知影 tsai-iánn 知道、懂得; lexibank liusinitic Xiamen 'know' 知影 tsai55 iã53; en.wiktionary 知影 zh-pron (Hokkien chai-iáⁿ, Taipei /t͡sai⁴⁴⁻³³ iã⁵³/, citation tones kept). 知 is the route's Old Chinese 知
+    cdo: ["捌", "paiʔ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/知道 'to know (something)' (Fuzhou 捌 first, 捌傳, 曉); en.wiktionary 捌 Etym. '(Min) to know; to be familiar with', Fuzhou báik /paiʔ²⁴/; lexibank liusinitic (Liu et al. 2007) Fuzhou 'know' 會仈 / 仈傳 paiʔ24 (same morpheme)
+    kn: ["ತಿಳಿ", "tiɭi"],  // Wiktionary ತಿಳಿ (verb) 'to learn; know; understand' /t̪iɭi/. IPA in row style (ತಿನ್ನು tinːu)
+    ta: ["அறி", "ari"],  // Wiktionary அறி 'to know, understand, recognize' /ɐriː/ (Proto-Dravidian *aṯV- 'to know'; cognate of Malayalam അറിയുക in this row set)
+    te: ["తెలియు", "t̪eliju"],  // Brown's Telugu-English Dictionary తెలియు '… v. a. To know, to perceive'; NorthEuraLex KNOW తెలిసికొను (its compound 'come to know'). IPA from spelling as row తిను
   }
 };

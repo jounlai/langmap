@@ -551,6 +551,7 @@ WORDS.skin = {
     kg: "plain",
     hts: "plain",
     ar_sd: "gild",
+    pa: "carma",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1067,5 +1068,6 @@ WORDS.skin = {
     kg: ["nkanda", "nkanda"],  // Wiktionary.
     hts: ["ahu", "ʔaɦu"],  // Wiktionary.
     ar_sd: ["جلد", "ɟilid"],  // Living Arabic (Sudanese).
+    pa: ["ਚਮੜੀ", "tʃəmɽiː"],  // Wiktionary ਚਮੜੀ 'skin, leather' (Prakrit camma < Sanskrit carman); IPA from spelling in row style
   }
 };

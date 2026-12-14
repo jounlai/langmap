@@ -572,6 +572,13 @@ WORDS.root = {
     zh_xa: "gen",
     zne: "plain",
     zu: "plain",
+    kk: "tamir",
+    es_an: "wrehds",
+    fr_qc: "wrehds",
+    cdo: "gen",
+    pa: "plain",
+    bn: "plain",
+    or: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1114,5 +1121,12 @@ WORDS.root = {
     zh_xa: ["根", "kẽ˨˩"],  // Wiktionary 根 Xi'an /kẽ²¹/; liusinitic Xi_an kẽ²¹
     zne: ["tara", "tara"],  // Wiktionary root translation table, "part of a plant" (Zande) tara
     zu: ["impande", "impaːnde"],  // Wiktionary impande "root (of a plant)" /ímpâːnde/; grollemundbantu S42_Zulu ímpàndè "root"
+    kk: ["тамыр", "tɑˈmɯr"],  // en.Wiktionary Kazakh тамыр '1. root (of plants)' /tɑˈmɯr/ (< Proto-Turkic *tamur); en.Wiktionary root translations (тамыр, түбір); Savelyev Turkic (lexibank) tamïr
+    es_an: ["raíz", "raˈih"],  // en.Wiktionary raíz /raˈiθ/, /raˈis/ (seseo); NorthEuraLex root raíz; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style (final s aspirated as in the row's pez /peh/)
+    fr_qc: ["racine", "ʁasin"],  // en.Wiktionary racine 'root (of a plant)' /ʁa.sin/; IDS, IE-CoR, NorthEuraLex racine (standard French word, no regional label)
+    cdo: ["根", "kyŋ˥˥"],  // en.wiktionary 'root' translation table (Eastern Min 根); lexibank liusinitic (Liu et al. 2007) Fuzhou 'root' 根 kyŋ55; en.wiktionary 根 zh-pron (Fuzhou gṳ̆ng /kyŋ⁵⁵/, first reading)
+    pa: ["ਜੜ੍ਹ", "dʒəɽ˥"],  // Wiktionary ਜੜ੍ਹ 'root' (from Sanskrit jaṭā), same word as Urdu جڑ; IPA in row tone style (ੜ੍ਹ → ɽ + high tone, as Wiktionary ਖੜ੍ਹਨਾ [kʰəɽ˥.näː])
+    bn: ["শিকড়", "ʃikɔɽ"],  // NorthEuraLex ROOT শিকড় [ʃikɔɽɔ]; Samsad (Biswas) শিকড় '(bot.) root'. Wiktionary's table has the learned মূল
+    or: ["ଚେର", "tʃeɾɔ"],  // Praharaj (DSAL) ଚେର '1. Root of a tree' (synonyms Bengali শিকড়, Hindi जड़); Wiktionary's table has ଜଡି
   }
 };

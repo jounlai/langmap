@@ -551,6 +551,7 @@ WORDS.die = {
     ki: "plain",
     bsq: "plain",
     ar_sd: "mawut",
+    he: "mawut",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1074,5 +1075,6 @@ WORDS.die = {
     ki: ["gũkua", "ɣokua"],  // Wiktionary.
     bsq: ["hwɛ̀", "ɣʷɛ̀"],  // Wiktionary.
     ar_sd: ["يموت", "jamuːt"],  // Living Arabic (Sudanese).
+    he: ["למות", "laˈmut"],  // en.wiktionary die translations Hebrew מֵת (met); NorthEuraLex מת [mɛt]; infinitive למות as the row's לאכול; Proto-Semitic *m-w-t. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
   }
 };

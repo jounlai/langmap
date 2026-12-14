@@ -511,6 +511,13 @@ WORDS.hiccup = {
     dyo: "plain",
     aiw: "plain",
     alq: "plain",
+    en_ng: "imitative",
+    en_ph: "imitative",
+    en_za: "imitative",
+    en_au: "imitative",
+    ku: "plain",
+    fr_af: "imitative",
+    ht: "imitative",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -972,5 +979,12 @@ WORDS.hiccup = {
     dyo: ["elicija", "eliciɟa"],  // Sapir, J.D. & B. Goudjabi, Kujamaat Jóola–French–English Dictionary (1994–2011), https://uva.theopenscholar.com/kujamaat.
     aiw: ["tuuqti", "tuːkʼti"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     alq: ["onàwe", "onaːwe"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
+    en_ng: ["hiccup", "ˈhɪkɔp"],  // The same word as general English: the imitative hic plus a diminutive ending (Wiktionary hiccup /ˈhɪkʌp/, /ˈhɪkəp/); the IPA is built from the row's own cells (STRUT vowel ɔ as in blood blɔd, butter ˈbɔtə).
+    en_ph: ["hiccup", "ˈhɪkʌp"],  // The same word as general English: the imitative hic plus a diminutive ending (Wiktionary hiccup /ˈhɪkʌp/, /ˈhɪkəp/); the IPA is built from the row's own cells (STRUT vowel as in blood blʌd).
+    en_za: ["hiccup", "ˈhɪkʌp"],  // The same word as general English: the imitative hic plus a diminutive ending (Wiktionary hiccup /ˈhɪkʌp/, /ˈhɪkəp/); the IPA is built from the row's own cells (STRUT vowel as in blood blʌd).
+    en_au: ["hiccup", "ˈhɪkɐp"],  // The same word as general English: the imitative hic plus a diminutive ending (Wiktionary hiccup /ˈhɪkʌp/, /ˈhɪkəp/); the IPA is built from the row's own cells (STRUT vowel ɐ as in blood blɐd, husband ˈhɐzbənd).
+    ku: ["îsk", "iːsk"],  // en.Wiktionary hiccup translations (spasm of the diaphragm, Northern Kurdish: îsk f., qulpik, hîqik); IPA per row
+    fr_af: ["hoquet", "ɔkɛ"],  // en.Wiktionary hoquet 'hiccup' /ɔ.kɛ/, ultimately onomatopoeic; no regional label (standard French word)
+    ht: ["okèt", "okɛt"],  // English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'hiccup: okèt'; from French hoquet (ultimately onomatopoeic); IPA from the phonemic spelling
   },
 };

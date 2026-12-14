@@ -537,6 +537,26 @@ WORDS.belly = {
     zh_tw: "du",
     zh_wenyan_edu: "fu",
     zu: "plain",
+    ky: "plain",
+    kk: "karin",
+    es: "barriga",
+    es_an: "barriga",
+    es_mx: "barriga",
+    es_co: "barriga",
+    es_ar: "barriga",
+    es_pe: "barriga",
+    es_do: "barriga",
+    es_ve: "barriga",
+    es_ec: "barriga",
+    es_gt: "barriga",
+    es_cu: "barriga",
+    es_cl: "plain",
+    it: "pantex",
+    fr_qc: "venter",
+    lo: "dwung",
+  },
+  family2: {
+    es: "plain",
   },
   routes: {
     bhelgh: {"color":"#2563eb","emoji":"🎈","en":"Proto-Indo-European *bʰelǵʰ- (belly, bolg, bol)","ja":"印欧祖語 *bʰelǵʰ- (belly, bolg, bol)","ko":"인도유럽 조어 *bʰelǵʰ- (belly, bolg, bol)","zh":"原始印欧语 *bʰelǵʰ- (belly, bolg, bol)","yue":"原始印歐語 *bʰelǵʰ- (belly, bolg, bol)","vi":"tiếng Ấn-Âu nguyên thủy *bʰelǵʰ- (belly, bolg, bol)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *bʰelǵʰ- (belly, bolg, bol)","id":"Proto-Indo-Eropa *bʰelǵʰ- (belly, bolg, bol)","hi":"आदि-हिंद-यूरोपीय *bʰelǵʰ- (belly, bolg, bol)","de":"urindogermanisch *bʰelǵʰ- (belly, bolg, bol)","fr":"le proto-indo-européen *bʰelǵʰ- (belly, bolg, bol)","it":"il protoindoeuropeo *bʰelǵʰ- (belly, bolg, bol)","es":"el protoindoeuropeo *bʰelǵʰ- (belly, bolg, bol)","pt":"o proto-indo-europeu *bʰelǵʰ- (belly, bolg, bol)","ru":"праиндоевропейское *bʰelǵʰ- (belly, bolg, bol)","uk":"праіндоєвропейське *bʰelǵʰ- (belly, bolg, bol)","ar":"الهندية الأوروبية الأم *bʰelǵʰ- (belly، bolg، bol)","he":"הפרוטו-הודו-אירופית *bʰelǵʰ- (belly, bolg, bol)","sw":"Kihindi-Kiulaya asilia *bʰelǵʰ- (belly, bolg, bol)"},
@@ -1058,5 +1078,22 @@ WORDS.belly = {
     zh_tw: ["肚子", "tu˥˩ tsɨ"],  // Wiktionary 肚子 (dùzi); dial-syn 肚子 (Taiwan); NorthEuraLex/WOLD
     zh_wenyan_edu: ["腹", "fʊk˥"],  // word: dial-syn Classical 腹; Wiktionary 腹 Cantonese /fʊk̚⁵/
     zu: ["isisu", "isiːsu"],  // Wiktionary isisu "abdomen, belly" /isíːsu/; grollemundbantu S42_Zulu ì-sísù "belly"
+    ky: ["курсак", "qurˈsaq"],  // en.Wiktionary Kyrgyz курсак 'stomach'; en.Wiktionary belly translations (Kyrgyz курсак); Savelyev Turkic (lexibank) ḳursaḳ, ič; IPA row style
+    kk: ["қарын", "qɑˈrɯn"],  // en.Wiktionary Kazakh қарын 'stomach, belly' (< Proto-Turkic *karïn); en.Wiktionary belly translations (қарын, құрсақ, іш); NorthEuraLex Kazakh 'belly' қарын [qɑɾən]; Savelyev Turkic (lexibank) ḳarïn
+    es: ["barriga / tripa", "baˈriɣa / ˈtɾipa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a] (first in the 'abdomen' translation table) and tripa 'belly' /ˈtɾipa/; Saenko Romance (Castilian) belly tripa; NorthEuraLex gives the formal vientre
+    es_an: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word, IPA in this row's style
+    es_mx: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_co: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_ar: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_pe: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_do: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_ve: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_ec: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_gt: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_cu: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it), IPA in this row's style
+    es_cl: ["guata", "ˈɡwata"],  // Diccionario de americanismos guata I.1 'barriga, vientre, panza' (Ec, Pe, Bo, Ch, Ar), pop.; en.Wiktionary guata 'belly' (colloquial; Argentina, Bolivia, Chile, Ecuador, Peru), 'stomach, paunch' (Chile) /ˈɡwata/, borrowed from Mapudungun wata
+    it: ["pancia", "ˈpantʃa"],  // en.Wiktionary pancia 'belly, stomach, paunch' /ˈpan.t͡ʃa/, from Latin panticem; first Italian word in the 'abdomen' translation table (NorthEuraLex and Saenko give the more formal ventre)
+    fr_qc: ["ventre", "vãtʁ"],  // en.Wiktionary ventre 'belly' /vɑ̃tʁ/; IE-CoR, NorthEuraLex ventre (standard French word); row writes ɑ̃ as ã
+    lo: ["ທ້ອງ", "tʰɔːŋ˥˨"],  // SEAlang Lao dictionary ທ້ອງ tʰɔ̑ːŋ n. stomach, abdomen, belly; belly translation table ທ້ອງ (also ໂພ່ນ); ABVD Lao tʰɔːŋ⁵ 'belly' (other ABVD Lao list pʰōːn). Falling tone ˥˨ as the row's ລ້າງ. Same word as Thai ท้อง (Proto-Tai *dwuːŋᶜ)
   }
 };

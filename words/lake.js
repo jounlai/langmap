@@ -515,6 +515,12 @@ WORDS.lake = {
     zh_tw: "hu",
     zh_xa: "hu",
     zu: "plain",
+    no: "saiwiz",
+    ku: "plain",
+    ht: "lacus",
+    te: "plain",
+    mr: "plain",
+    gu: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -996,5 +1002,11 @@ WORDS.lake = {
     zh_tw: ["湖", "xu˧˥"],  // WOLD hu2 [xu35]; NorthEuraLex 湖; lexibank beidasinitic (Beijing Univ. Hanyu fangyan cihui) & lexibank liusinitic (Liu et al. 2007) Beijing 湖 xu35; en.wiktionary 湖 zh-pron (Standard /xu³⁵/)
     zh_xa: ["湖", "xu˨˦"],  // lexibank beidasinitic (Beijing Univ. Hanyu fangyan cihui) & lexibank liusinitic (Liu et al. 2007) Xi'an 湖 xu24; en.wiktionary 湖 zh-pron (Xi'an /xu²⁴/)
     zu: ["ichibi", "iǀʰibi"],  // en.Wiktionary Zulu entry "ichibi" (lake, pond, pool)
+    no: ["sjø", "ʃøː"],  // en.Wiktionary Bokmål entry sjø 'lake' (first sense; also 'sea'), from Old Norse sjór, Proto-Germanic *saiwiz; NorthEuraLex Norwegian (Bokmål) lake = sjø ʃøː; en.Wiktionary 'lake' translations give innsjø /²ɪnʃøː/ (inn + sjø), tjern, vann; as row sv sjö
+    ku: ["gol", "ɡoːl"],  // en.Wiktionary lake translations (body of water, Northern Kurdish gol f.); NorthEuraLex Northern Kurdish 'lake' gol [ɡol]; IPA per row
+    ht: ["lak", "lak"],  // en.Wiktionary 'lake (body of water)' translation table: Haitian Creole lak; English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'lake: lak'; from French lac
+    te: ["సరస్సు", "saɾasːu"],  // Wiktionary lake trans సరస్సు; NorthEuraLex LAKE సరస్సు [s̪ʌrʌs̪ːu]; te.wikipedia article సరస్సు
+    mr: ["सरोवर", "səɾoʋəɾ"],  // Wiktionary lake trans सरोवर (first, beside तलाव); Berntsen सरोवर 'lake' (तलाव 'tank, reservoir'); mr.wikipedia article सरोवर
+    gu: ["સરોવર", "səɾoʋəɾ"],  // Wiktionary lake trans સરોવર; GujaratiLexicon lake: 'સરોવર, મોટું તળાવ'. IPA from spelling
   }
 };

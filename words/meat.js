@@ -631,6 +631,7 @@ WORDS.meat = {
     zh_zz: "rou",
     zu: "nyama",
     zza: "gawsta",
+    tk: "at",
   },
   family2: {
     tl: "caro",
@@ -1242,5 +1243,6 @@ WORDS.meat = {
     zh_zz: ["肉", "ʐou˧˩˨"],  // Wiktionary 肉 dialectal data + MCPDict 鄭州.
     zu: ["inyama", "iˈɲaːma"],  // en.wiktionary inyama (Zulu); Zulu Swadesh list.
     zza: ["goşt", "ɡoʃt"],  // Wiktionary.
+    tk: ["et", "et"],  // en.Wiktionary meat translations (animal flesh used as food, Turkmen: et); Savelyev Turkic (lexibank) Turkmen 'meat' et; Robbeets Altaic (lexibank) et
   }
 };

@@ -671,6 +671,7 @@ WORDS.soap = {
     mwk: "sabun",
     aiw: "plain",
     mkz: "sabao",
+    en_sco: "sapo",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1348,5 +1349,6 @@ WORDS.soap = {
     mwk: ["sahuna", "sahuna"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     aiw: ["toos", "toːs"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     mkz: ["sabaunu", "sabaunu"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
+    en_sco: ["soap", "sop"],  // Same word as standard English; IPA with the row's GOAT vowel (snow sno, road ɹod, smoke smok; Wiktionary smoke gives /smok/ for Scotland).
   },
 };

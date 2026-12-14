@@ -502,6 +502,22 @@ WORDS.dry = {
     zh_wenyan_edu: "gan",
     zh_wh: "gan",
     zh_xa: "gan",
+    ha: "plain",
+    zu: "plain",
+    el: "plain",
+    ky: "kuru",
+    ku: "suskas",
+    it: "siccus",
+    ht: "siccus",
+    es_an: "siccus",
+    kn: "plain",
+    te: "plain",
+    or: "suskas",
+    mr: "plain",
+    si: "plain",
+  },
+  family2: {
+    it: "plain",
   },
   routes: {
     drugiz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *drūgiz ~ *druknaz (dry, droog, trocken)","ja":"ゲルマン祖語 *drūgiz ~ *druknaz (dry, droog, trocken)","ko":"게르만 조어 *drūgiz ~ *druknaz (dry, droog, trocken)","zh":"原始日耳曼语 *drūgiz ~ *druknaz (dry, droog, trocken)","yue":"原始日耳曼語 *drūgiz ~ *druknaz (dry, droog, trocken)","vi":"tiếng German nguyên thủy *drūgiz ~ *druknaz (dry, droog, trocken)","th":"ภาษาเจอร์แมนิกดั้งเดิม *drūgiz ~ *druknaz (dry, droog, trocken)","id":"Proto-Jermanik *drūgiz ~ *druknaz (dry, droog, trocken)","hi":"आदि-जर्मनिक *drūgiz ~ *druknaz (dry, droog, trocken)","de":"urgermanisch *drūgiz ~ *druknaz (dry, droog, trocken)","fr":"le proto-germanique *drūgiz ~ *druknaz (dry, droog, trocken)","it":"il protogermanico *drūgiz ~ *druknaz (dry, droog, trocken)","es":"el protogermánico *drūgiz ~ *druknaz (dry, droog, trocken)","pt":"o protogermânico *drūgiz ~ *druknaz (dry, droog, trocken)","ru":"прагерманское *drūgiz ~ *druknaz (dry, droog, trocken)","uk":"прагерманське *drūgiz ~ *druknaz (dry, droog, trocken)","ar":"الجرمانية الأم *drūgiz ~ *druknaz (dry، droog، trocken)","he":"הפרוטו-גרמאנית *drūgiz ~ *druknaz (dry, droog, trocken)","sw":"Kijerumani asilia *drūgiz ~ *druknaz (dry, droog, trocken)"},
@@ -969,5 +985,18 @@ WORDS.dry = {
     zh_wenyan_edu: ["乾", "kɔːn˥"],  // word: dial-syn Classical 乾; Wiktionary 乾 Cantonese gon1 /kɔːn⁵⁵/
     zh_wh: ["干", "kan˥˥"],  // dial-syn Wuhan 乾 (first); MCPDict 武漢話 乾 kan1 (55, 乾燥)
     zh_xa: ["干", "kã˨˩"],  // Wiktionary 乾 Xi'an /kã²¹/; dial-syn Xi'an 乾; liusinitic/beidasinitic 干 (kæ̃²¹)
+    ha: ["a bushe", "à bùːʃé"],  // WOLD Hausa à bùushé "dry"; KraftChadic yā būshḕ "dry up"; IDS busasshe "dry"
+    zu: ["omile", "omiːle"],  // en.Wiktionary Zulu oma (ôma) "to become dry" (< Proto-Bantu *-jʊ́ma), stative omile "be dry" per its inflection table (stative=true); IPA in row style, penult length
+    el: ["στεγνό", "steˈɣno"],  // en.Wiktionary 'dry' translations (lacking liquid or moisture: στεγνός, ξηρός) + Greek entry στεγνός 'dry (free from or lacking moisture)', from Ancient Greek στεγνός; NorthEuraLex στεγνός steɣnos; neuter as row μεγάλο/κρύο, stress per the spelling στεγνό
+    ky: ["кургак", "qurˈɣaq"],  // Savelyev Turkic (lexibank) Kyrgyz 'dry' ḳurɣaḳ (judakhin1985); Robbeets Altaic (lexibank) ḳurɣaḳ; IPA row style
+    ku: ["hişk", "hɪʃk"],  // en.Wiktionary Northern Kurdish hişk 'dry' /hɪʃk/ (< Proto-Iranian *Hhúškah < Proto-Indo-Iranian *Hsúškas); en.Wiktionary dry translations (hişk); NorthEuraLex has zuwa
+    it: ["secco / asciutto", "ˈsekko / aʃˈʃutto"],  // Saenko Romance (Standard Italian) and NorthEuraLex dry secco; en.Wiktionary secco 'dry' /ˈsek.ko/ (< Latin siccus) and asciutto 'dry' /aʃˈʃut.to/ (< Latin exsūctus), the usual word for dry clothes
+    ht: ["sèk", "sɛk"],  // en.Wiktionary Haitian Creole sèk 'dry' /sɛk/, from French sec; 'dry (lacking moisture)' translation table sèk, chèch
+    es_an: ["seco", "ˈseko"],  // en.Wiktionary seco 'dry' /ˈseko/, no regional label; IDS, IE-CoR, NorthEuraLex seco; pan-Hispanic word, IPA as in the row
+    kn: ["ಒಣ", "oɳa"],  // Wiktionary ಒಣ 'dry; withered' /oɳɐ/; Kittel ಒಣ 'becoming dry; the state of being dry'. Attributive like row ಹೊಸ
+    te: ["ఎండిన", "eɳɖina"],  // NorthEuraLex DRY ఎండిన [ẽɖin̪ʌ]; Brown's Telugu-English Dictionary ఎండు 'to dry up … adj. Dry, dried'. Attributive like row చల్లని
+    or: ["ଶୁଖିଲା", "sukʰilaː"],  // Wiktionary ଶୁଖିଲା 'dry' /sukʰila/ (cognate Hindi सूखा); Praharaj ଶୁଖିଲା 'Dry' (Sanskrit śuṣka)
+    mr: ["कोरडा", "koɾɖaː"],  // Molesworth (DSAL) कोरडा 'Dry. 2 Dry—as bread …'; Berntsen's Basic Marathi-English Dictionary कोरडे 'dry'. Cited masculine like row मोठा
+    si: ["වියලි", "ʋijəli"],  // Carter (DSAL) වියලි 'dried, dry, arid' (also spelled වියළි). IPA from spelling in row style
   }
 };

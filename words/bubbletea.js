@@ -118,6 +118,17 @@ WORDS.bubbletea = {
     my: "pearl",
     nan: "pearl",
     wuu: "pearl",
+    en_ca: "bubble",
+    en_za: "bubble",
+    en_au: "bubble",
+    en_ie: "bubble",
+    en_sco: "bubble",
+    en_yk: "bubble",
+    en_est: "bubble",
+    en_south: "boba",
+    en_app: "boba",
+    en_aave: "boba",
+    vi_s: "pearl",
   },
   routes: {
     pearl: {"color":"#db2777","emoji":"🦪","en":"pearl (珍珠奶茶, trà sữa trân châu, inci çayı)","ja":"真珠 (珍珠奶茶, trà sữa trân châu, inci çayı)","ko":"진주 (珍珠奶茶, trà sữa trân châu, inci çayı)","zh":"珍珠 (珍珠奶茶, trà sữa trân châu, inci çayı)","yue":"珍珠 (珍珠奶茶, trà sữa trân châu, inci çayı)","vi":"ngọc trai (珍珠奶茶, trà sữa trân châu, inci çayı)","th":"ไข่มุก (珍珠奶茶, trà sữa trân châu, inci çayı)","id":"mutiara (珍珠奶茶, trà sữa trân châu, inci çayı)","hi":"मोती (珍珠奶茶, trà sữa trân châu, inci çayı)","de":"Perle (珍珠奶茶, trà sữa trân châu, inci çayı)","fr":"perle (珍珠奶茶, trà sữa trân châu, inci çayı)","it":"perla (珍珠奶茶, trà sữa trân châu, inci çayı)","es":"perla (珍珠奶茶, trà sữa trân châu, inci çayı)","pt":"pérola (珍珠奶茶, trà sữa trân châu, inci çayı)","ru":"жемчуг (珍珠奶茶, trà sữa trân châu, inci çayı)","uk":"перли (珍珠奶茶, trà sữa trân châu, inci çayı)","ar":"لؤلؤ (珍珠奶茶, trà sữa trân châu, inci çayı)","he":"פנינה (珍珠奶茶, trà sữa trân châu, inci çayı)","sw":"lulu (珍珠奶茶, trà sữa trân châu, inci çayı)"},
@@ -174,5 +185,16 @@ WORDS.bubbletea = {
     my: ["ပုလဲနို့လက်ဖက်ရည်", "pəlɛ́ no̰ ləpʰɛʔ jè"],
     nan: ["珍珠奶茶", "tsin˦˦ tsu˦˦ ni˦˦ te˨˦"],
     wuu: ["珍珠奶茶", "tsən˥˥ tsz̩˧˧ na˨˨ zo˦˦"],
+    en_ca: ["bubble tea", "bʌbl̩ tiː"],  // Wiktionary bubble tea (sweetened milk tea with tapioca pearls; no regional label, synonyms boba, boba tea, milk tea); the general English name, as in the en row. IPA from the row's own cells (blood blʌd, tea tiː).
+    en_za: ["bubble tea", "bʌbl̩ tiː"],  // Wiktionary bubble tea (sweetened milk tea with tapioca pearls; no regional label, synonyms boba, boba tea, milk tea); the general English name, as in the en row. IPA from the row's own cells (blood blʌd, tea tiː).
+    en_au: ["bubble tea", "bɐbl̩ tiː"],  // Wiktionary bubble tea (sweetened milk tea with tapioca pearls; no regional label, synonyms boba, boba tea, milk tea); the general English name, as in the en row. IPA from the row's own cells (STRUT ɐ as in blood blɐd, tea tiː).
+    en_ie: ["bubble tea", "bʌbl̩ tiː"],  // Wiktionary bubble tea (sweetened milk tea with tapioca pearls; no regional label, synonyms boba, boba tea, milk tea); the general English name, as in the en row. IPA from the row's own cells (blood blʌd, tea tiː).
+    en_sco: ["bubble tea", "bʌbl̩ tiː"],  // Wiktionary bubble tea (sweetened milk tea with tapioca pearls; no regional label, synonyms boba, boba tea, milk tea); the general English name, as in the en row. IPA from the row's own cells (blood blʌd, tea tiː).
+    en_yk: ["bubble tea", "bʊbl̩ tiː"],  // Wiktionary bubble tea (sweetened milk tea with tapioca pearls; no regional label, synonyms boba, boba tea, milk tea); the general English name, as in the en row. IPA from the row's own cells (STRUT ʊ as in blood blʊd, tea tiː).
+    en_est: ["bubble tea", "bʌbl̩ tiː"],  // Wiktionary bubble tea (sweetened milk tea with tapioca pearls; no regional label, synonyms boba, boba tea, milk tea); the general English name, as in the en row. IPA from the row's own cells (blood blʌd, tea tiː, little ˈlɪtl̩).
+    en_south: ["boba", "ˈboʊbə"],  // From Chinese 波霸, Cantonese slang for the large tapioca balls; Wiktionary boba (ellipsis of boba tea, GA /ˈboʊ.bə/). The same word as the parent en_us row, the usual US name; IPA with the row's GOAT vowel (snow snoʊ, road ɹoʊd).
+    en_app: ["boba", "ˈboʊbə"],  // From Chinese 波霸, Cantonese slang for the large tapioca balls; Wiktionary boba (ellipsis of boba tea, GA /ˈboʊ.bə/). The same word as the parent en_us row, the usual US name; IPA with the row's GOAT vowel (snow snoʊ, road ɹoʊd).
+    en_aave: ["boba", "ˈboʊbə"],  // From Chinese 波霸, Cantonese slang for the large tapioca balls; Wiktionary boba (ellipsis of boba tea, GA /ˈboʊ.bə/). The same word as the parent en_us row, the usual US name; IPA with the row's GOAT vowel (snow snoʊ, road ɹoʊd).
+    vi_s: ["trà sữa trân châu", "ʈaː˨˩ ʂɨə˨˩˦ ʈəŋ˧ cəw˧"],  // English Wiktionary 'bubble tea' translation table Vietnamese trà sữa trân châu (also trà trân châu); Saigon IPA from the English Wiktionary syllable entries trà [ʈaː˨˩] (Southern Vietnam, Northern Vietnam: tea), sữa [ʂɨə˨˩˦], trân [ʈəŋ˧˧], châu [cəw˧˧]; trân châu 'pearl' (Sino-Vietnamese 珍珠), as the vi row
   },
 };

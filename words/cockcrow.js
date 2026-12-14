@@ -622,5 +622,6 @@ WORDS.cockcrow = {
     bm: ["kekereke", "kekereke"],
     liv: ["kikrikik", "ˈkikrikik"],
     rm: ["chicherichi", "kikeriˈki"],
+    kn: ["ಕೊಕ್ಕೊಕ್ಕೋ", "kokːokːoː"],  // Wiktionary cock-a-doodle-doo (imitating the cry of the rooster) trans ಕೊಕ್ಕೊಕ್ಕೋ. IPA from spelling; the word has no routes block
   },
 };

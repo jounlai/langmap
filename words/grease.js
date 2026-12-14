@@ -405,6 +405,22 @@ WORDS.grease = {
     zh_db: "plain",
     zh_tw: "plain",
     zu: "makuta",
+    ms: "plain",
+    ceb: "plain",
+    ug: "yag",
+    ku: "plain",
+    az: "yag",
+    tg: "carb",
+    uz: "yag",
+    es_an: "crassus",
+    ht: "crassus",
+    nan: "plain",
+    cdo: "plain",
+    lo: "plain",
+    bn: "carb",
+    mr: "carb",
+    si: "plain",
+    gu: "carb",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -781,5 +797,21 @@ WORDS.grease = {
     zh_db: ["脂肪", "tʂʅ˨˩˧ faŋ˨˦"],  // liusinitic Harbin 'grease' (FAT (ORGANIC SUBSTANCE)) 脂肪 tʂʅ²¹³⁻²¹ faŋ²⁴ (citation values)
     zh_tw: ["脂肪", "ʈʂɻ̩˥ fɑŋ˧˥"],  // Wiktionary 脂肪 'fat; grease', IPA /ʈ͡ʂɻ̩⁵⁵ fɑŋ³⁵/ tagged Mainland & Taiwan; WOLD/NorthEuraLex Mandarin 脂肪
     zu: ["amafutha", "amafuːtʰa"],  // Wiktionary zu "amafutha" (fat, grease) /ámafûːtʰa/; en "grease" (animal fat) table
+    ms: ["lemak", "ləˈmaʔ"],  // en.wiktionary Malay lemak /ləmaʔ/ [ləˈmäʔ] "fat; grease (animal fat in a melted or soft state)"; grease translations lemak (also minyak, gris)
+    ceb: ["tambok", "tamˈbok"],  // en.wiktionary Cebuano tambok "adipose tissue; flab; pork rind; fat"; ABVD Cebuano (#153) tambók "fat/grease" (also lana, mantíka)
+    ug: ["ياغ", "jɑʁ"],  // en.Wiktionary Uyghur ياغ 'fat, grease, oil' /jɑʁ/ (< Proto-Turkic *yāg); en.Wiktionary fat translations (ياغ, ماي); Savelyev Turkic (lexibank) yaɣ, may
+    ku: ["don", "doːn"],  // en.Wiktionary Northern Kurdish don 'fat, grease' (from Arabic دهن); en.Wiktionary grease translations (animal fat: don); IPA per row
+    az: ["yağ", "jɑɣ"],  // en.Wiktionary Azerbaijani yağ 'oil, butter, fat' [jɑɣ] (< Proto-Turkic *yāg); en.Wiktionary fat translations (yağ, piy); NorthEuraLex Azerbaijani 'fat' yağ; Savelyev Turkic (lexibank) yaɣ
+    tg: ["чарб", "tʃarb"],  // en.Wiktionary Tajik чарб n. 'fat, grease' /t͡ʃarb/ (< Middle Persian čarb); en.Wiktionary grease translations (animal fat: чарб) and fat translations (чарбу, пиҳ)
+    uz: ["yogʻ", "jɒʁ"],  // en.Wiktionary Uzbek yogʻ 'fat, grease' (< Proto-Turkic *yāg); en.Wiktionary fat translations (yogʻ, may); Savelyev Turkic (lexibank) yɔɣ; IPA row style (urugʻ uˈruʁ)
+    es_an: ["grasa", "ˈɡɾasa"],  // en.Wiktionary grasa 'fat or grease used in cooking' /ˈɡɾasa/, < Latin crassus; NorthEuraLex fat (substance) grasa; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style
+    ht: ["grès", "ɡɣɛs"],  // English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'grease: grès, luil', 'fat: grès, gra'; English/Haitian Creole Medical Dictionary (Educa Vision, 2000; archive.org diksyone-medikal) 'fat: grès', 'lard and fat: mantèg ak grès'; from French graisse; IPA from the phonemic spelling (Wiktionary's mantèg is glossed 'lard, grease for cooking')
+    nan: ["油", "iu˨˦"],  // en.wiktionary 油 'oil: fat, grease, lard, etc.', Hokkien iû, Taipei /iu²⁴/; 教育部臺灣台語常用詞辭典 油 iû 動植物中所含的脂肪製造出來的液體; en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Xiamen 肉油, 豬油)
+    cdo: ["油", "ieu˥˧"],  // en.wiktionary 油 'oil: fat, grease, lard, etc.', Fuzhou iù /ieu⁵³/; lexibank liusinitic (Liu et al. 2007) Fuzhou 'grease' 油脂 ieu53 ʒie55 (same head); en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Fuzhou 豬油)
+    lo: ["ໄຂມັນ", "kʰaj˩˧ man˧˥"],  // English Wiktionary Lao "ໄຂມັນ" (animal) fat, lard, Vientiane [kʰaj˩(˧).man˧˥]; fat (specialized animal tissue) translation table ໄຂມັນ; ABVD Lao 'fat/grease' mán (its second part ມັນ)
+    bn: ["চর্বি", "tʃɔɾbi"],  // Samsad (Biswas) চর্বি 'fat; animal fat; lard, tallow'; from Persian čarbī, same word as Urdu چربی (route example)
+    mr: ["चरबी", "tsəɾbiː"],  // Molesworth (DSAL) चरबी 'Fat, suet, grease' (from Persian, same word as Urdu چربی). IPA in row style (च = ts as चालणे tsaːlɳe)
+    si: ["තෙල්", "tel"],  // Carter (DSAL) තෙලා 'oil; fat, grease' (modern form තෙල්). IPA from spelling
+    gu: ["ચરબી", "tʃəɾbiː"],  // GujaratiLexicon grease 'મરેલા પ્રાણીની ઓગળેલી ચરબી …' and fat 'ચરબી'; from Persian čarbī, same word as Urdu چربی. IPA from spelling
   }
 };

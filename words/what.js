@@ -600,6 +600,11 @@ WORDS.what = {
     zh_tw: "shenme",
     zh_wenyan_edu: "he",
     zh_wh: "mo",
+    zu: "plain",
+    es_an: "kwid",
+    nan: "sha",
+    or: "kwid",
+    si: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1165,5 +1170,10 @@ WORDS.what = {
     zh_tw: ["什麼", "ʂən˧˥ mə"],  // Wiktionary Module:dialect synonyms/zh/什麼 Taiwan 什麼; IPA Wiktionary 什麼 /ʂən³⁵ mə³/ (Mainland & Taiwan)
     zh_wenyan_edu: ["何", "hɔː˨˩"],  // Wiktionary Module:dialect synonyms/zh/什麼 Classical 何; Cantonese reading Wiktionary 何 /hɔː²¹/
     zh_wh: ["么事", "mo˦˨ sz̩˧˥"],  // Wiktionary Module:dialect synonyms/zh/什麼 Wuhan 麼事 (first); IPA Wiktionary 麼事 Wuhan /mo⁴² sz̩³⁵/
+    zu: ["ni", "ni"],  // en.Wiktionary what translations Zulu ni / -ni (interrogative); Zulu entry -ni "what (kind of)" (ZED -ni)
+    es_an: ["qué", "ke"],  // en.Wiktionary qué /ˈke/; NorthEuraLex what qué; IDS, SABOR, DiACL WHAT; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style
+    nan: ["啥物", "siã˥˧ mĩʔ˧˨"],  // en.wiktionary Module:dialect synonyms/zh/什麼 'what' (Taipei 啥貨, 啥物, 啥; Tainan 啥物 first); 教育部臺灣台語常用詞辭典 啥物 siánn-mih 什麼; en.wiktionary 啥物 zh-pron (Hokkien siáⁿ-mih, General Taiwanese, Taipei /siã⁵³⁻⁴⁴ mĩʔ³²/, citation tones kept). Built on 啥
+    or: ["କି", "ki"],  // Praharaj (DSAL) କି '(Interrogatory) What; which' (Sanskrit kim), same word as Bengali কী in this row set
+    si: ["මොකක්ද", "mokakdə"],  // Carter (DSAL) මොකද, මොකක්ද 'inter. pron. neu. what, what thing or matter'. IPA from spelling in row style
   }
 };

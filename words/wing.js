@@ -519,6 +519,12 @@ WORDS.wing = {
     zh_tw: "chi",
     zh_wenyan_edu: "yi",
     zu: "plain",
+    el: "plain",
+    sq: "plain",
+    mn: "plain",
+    ku: "plain",
+    pa: "plain",
+    ur: "paksa",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1008,5 +1014,11 @@ WORDS.wing = {
     zh_tw: ["翅膀", "ʈʂʰɨ˥˩ pɑŋ˨˩˦"],  // Wiktionary Module:dialect synonyms/zh/翅膀 Taiwan 翅膀 (first); NorthEuraLex 翅膀, WOLD chi4bang3; IPA Wiktionary 翅膀 /ʈ͡ʂʰɻ̩⁵¹ pɑŋ²¹⁴⁻²¹⁽⁴⁾/ (citation value 214; row writes ɻ̩ as ɨ)
     zh_wenyan_edu: ["翼", "jɪk˨"],  // Wiktionary Module:dialect synonyms/zh/翅膀 Classical 翼 (first); Cantonese reading Wiktionary 翼 /jɪk̚²/
     zu: ["iphiko", "ipʰiɠo"],  // en.Wiktionary iphiko "wing (for flying)" /íːpʰiːɠo/; en.Wiktionary English translation table iphiko
+    el: ["φτερό / φτερούγα", "fteˈɾo / fteˈɾuɣa"],  // en.Wiktionary 'wing' translations (part of an animal: φτερό, φτερούγα, learned πτέρυγα) + Greek entries φτερό /fteˈɾo/ '(anatomy, ornithology) wing' (also 'feather') and φτερούγα /fteˈɾu.ɣa/ 'wing (of a bird)', both from Ancient Greek πτερόν / πτέρυξ
+    sq: ["krah", "kɾah"],  // en.Wiktionary 'wing' translations (part of an animal: krah) + Albanian entry krah [kɾah] 'arm; wing', from Proto-Albanian *krau; NorthEuraLex wing = krah kɾah
+    mn: ["далавч", "taɮawtʃʰ"],  // en.Wiktionary Mongolian далавч 'wing' /ˈtaɮaw̜t͡ɕʰ/; en.Wiktionary wing translations (далавч, жигүүр); NorthEuraLex далавч [taɮawtʃʰ]
+    ku: ["bask", "bɑːsk"],  // en.Wiktionary Northern Kurdish bask '1. wing' /bɑːsk/; en.Wiktionary wing translations (part of an animal: bal, bask)
+    pa: ["ਖੰਭ", "kʰəmb˥"],  // Wiktionary ਖੰਭ 'feather, wing, plume' (< Sanskrit *skambha, CDIAL 13640); Maya Singh ਖੰਭ 'A feather, a wing'. IPA as the row's feather cell
+    ur: ["پنکھ", "pəŋkʰ"],  // Wiktionary wing (part of an animal) trans پَنکْھ; entry 'feather; wing' /pəŋkʰ/, inherited from Sanskrit pakṣá
   }
 };

@@ -445,6 +445,25 @@ WORDS.walk = {
     zh_tw: "zou",
     zh_wh: "zou",
     zh_xa: "zou",
+    zu: "plain",
+    ceb: "lakaw",
+    ru: "xoditi",
+    uk: "xoditi",
+    cs: "xoditi",
+    sk: "xoditi",
+    de: "plain",
+    de_at: "plain",
+    sv: "plain",
+    da: "plain",
+    no: "plain",
+    hu: "plain",
+    mn: "plain",
+    ug: "plain",
+    ky: "yori",
+    ku: "plain",
+    tt: "yori",
+    gu: "plain",
+    ur: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -860,5 +879,24 @@ WORDS.walk = {
     zh_tw: ["走", "tsoʊ̯˧˩˧"],  // Wiktionary dial-syn 走/walk + Wiktionary 走 + WOLD.
     zh_wh: ["走", "tsou˦˨"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_xa: ["走", "tsɤu˥˧"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
+    zu: ["ukuhamba", "ukuhamba"],  // en.Wiktionary Zulu hamba (hámba) "to go, to walk, to move"; walk translations -hamba; infinitive uku- as the row's ukudla
+    ceb: ["lakaw", "laˈkaw"],  // en.wiktionary Cebuano lakaw (ceb-IPA lakáw) "to walk" (< Proto-Malayo-Polynesian *lakaw); ABVD Cebuano (#153) molakáw, lakát "to walk"
+    ru: ["ходить", "xɐˈdʲitʲ"],  // en.Wiktionary 'walk' translations (to move on the feet: ходить, abstract verb) + Russian entry ходить [xɐˈdʲitʲ] 'to go, to walk', inherited from Proto-Slavic *xoditi; imperfective infinitive as row есть
+    uk: ["ходити", "xɔˈdɪte"],  // en.Wiktionary 'walk' translations (to move on the feet: ходити) + Ukrainian entry ходити [xɔˈdɪte] 'to go; to walk', inherited from Proto-Slavic *xoditi; infinitive as row їсти
+    cs: ["chodit", "ˈxoɟɪt"],  // en.Wiktionary 'walk' translations (to move on the feet: jít, chodit) + Czech entry chodit [ˈxoɟɪt] 'to walk', from Proto-Slavic *xoditi; the walking verb (indeterminate) as row pl chodzić, be хадзіць
+    sk: ["chodiť", "ˈxɔɟic"],  // en.Wiktionary 'walk' translations (to move on the feet: ísť, chodiť) + Slovak entry chodiť [ˈxɔɟic] 'to walk', inherited from Proto-Slavic *xoditi; indeterminate verb as row pl chodzić, be хадзіць
+    de: ["gehen", "ˈɡeːən"],  // en.Wiktionary 'walk' translations (to move on the feet: gehen) + German entry gehen /ˈɡeːən/ 'to go, to walk', from Proto-Germanic *gāną
+    de_at: ["gehen", "ˈɡeːən"],  // de.Wiktionary 'laufen' [1]: where northern usage says 'nach Hause laufen', South German and Austrian say 'nach Hause gehen'; de.Wiktionary 'gehen' IPA ˈɡeːən (Austria also ɡeːn, Österreichisches Aussprachewörterbuch); en.Wiktionary German gehen 'to go, to walk'
+    sv: ["gå", "ɡoː"],  // en.Wiktionary 'walk' translations (to move on the feet: gå) + Swedish entry gå /ɡoː/ 'to walk', from Proto-Germanic *gāną
+    da: ["gå", "ɡ̊ɔˀ"],  // en.Wiktionary 'walk' translations (to move on the feet: gå) + Danish entry gå [ˈɡ̊ɔˀ] 'to go, to walk'
+    no: ["gå", "ɡoː"],  // en.Wiktionary 'walk' translations (Norwegian: gå, spasere) + Bokmål entry gå /ɡoː/ 'to walk, go'
+    hu: ["járni", "ˈjaːrni"],  // en.Wiktionary 'walk' translations (to move on the feet: jár, megy, sétál, gyalogol) + Hungarian entry jár [ˈjaːr] 'to walk, to ambulate', from Proto-Finno-Ugric *jorkɜ; infinitive -ni as row enni
+    mn: ["явган явах", "jawɢan jawax"],  // NorthEuraLex Mongolian 'walk' явган явах [jawɢan jawax]; en.Wiktionary walk translations (to move on the feet: Mongolian явган явах)
+    ug: ["ماڭماق", "mɑŋˈmɑq"],  // en.Wiktionary Uyghur ماڭماق 'to go, to walk' /mɑŋmɑq/; en.Wiktionary walk translations (to move on the feet: ماڭماق)
+    ky: ["жүрүү", "dʒyˈryː"],  // en.Wiktionary Kyrgyz жүрүү 'to go, to move, to walk' (< Proto-Turkic *yüri- 'to walk'); en.Wiktionary walk translations (жүрүү, басуу); Savelyev Turkic (lexibank) ǰür
+    ku: ["meşîn", "mɛˈʃiːn"],  // NorthEuraLex Northern Kurdish 'walk' meşîn [mɛʃin]; IPA per row
+    tt: ["йөрү", "jøˈry"],  // NorthEuraLex Tatar йөрү [jœrʉ]; en.Wiktionary Tatar йөрергә 'to walk'; Savelyev Turkic (lexibank) 'walk' yör
+    gu: ["ચાલવું", "tʃaːlʋũ"],  // Wiktionary ચાલવું 'to go, to move; to walk, stroll' /ˈt͡ʃɑl.ʋũ/ (< Sanskrit calati); GujaratiLexicon walk: 'ચાલવું …'. Family as Marathi चालणे
+    ur: ["چلنا", "tʃəlnaː"],  // Wiktionary چلنا 'to go; to walk; to move' /t͡ʃəl.nɑː/ (< Sanskrit calati); Platts چلنا 'To move, stir; to go … to walk'. Family as row-mates चालणे / ચાલવું
   }
 };

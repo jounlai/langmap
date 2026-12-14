@@ -446,6 +446,38 @@ WORDS.stand = {
     zh_xa: "zhan",
     zh_yuan: "rjap",
     zu: "plain",
+    he: "plain",
+    tl: "plain",
+    sq: "plain",
+    ku: "plain",
+    tg: "steh",
+    es: "steh",
+    es_an: "steh",
+    es_mx: "plain",
+    es_co: "plain",
+    es_cl: "plain",
+    es_ar: "plain",
+    es_pe: "plain",
+    es_do: "plain",
+    es_ve: "plain",
+    es_ec: "plain",
+    es_gt: "plain",
+    es_cu: "plain",
+    pt: "steh",
+    pt_br: "steh",
+    it: "steh",
+    ro: "steh",
+    ca: "steh",
+    scn: "steh",
+    fr: "plain",
+    fr_af: "plain",
+    fr_qc: "plain",
+    lo: "plain",
+    pa: "plain",
+    te: "nil",
+    or: "plain",
+    mr: "plain",
+    gu: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -849,5 +881,37 @@ WORDS.stand = {
     zh_xa: ["站", "tsã˥˥"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_yuan: ["立", "li"],  // MCPDict 中原音韻.
     zu: ["ukuma", "ukuma"],  // Wiktionary.
+    he: ["לעמוד", "laʔaˈmod"],  // en.wiktionary Hebrew עָמַד /(ʕ)amad/ "(of a person) to stand (to support oneself on the feet in an erect position)"; stand translations עָמַד; NorthEuraLex עמד [amad]; infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    tl: ["tumayo", "tumaˈjoʔ"],  // en.wiktionary Tagalog tumayo (tl-pr tumayô) "to stand; to stand up"; Module:Swadesh/data/tl tumayo; ABVD Tagalog (#277, #408) tumayo (also tumindig; stand translations tindig)
+    sq: ["rri në këmbë", "ri nə ˈkəmbə"],  // IE-CoR Standard Albanian stand = rri në këmbë 'stay on (one's) feet'; en.Wiktionary 'stand' translations and NorthEuraLex stand = rri [ri]; Albanian entries në [nə] 'on' and këmbë /kəm.bə/ 'leg, foot'; 1sg as row ha, fle, ulem
+    ku: ["rabûn", "rɑːˈbuːn"],  // en.Wiktionary stand translations (to support oneself on the feet in an erect position, Northern Kurdish: rabûn); en.Wiktionary rabûn 'to get up' /rɑːˈbuːn/
+    tg: ["истодан", "istoˈdan"],  // en.Wiktionary Tajik истодан 'to stand' (< Classical Persian ایستادن, PIE *steh₂- as Persian row); en.Wiktionary stand translations (support oneself on the feet: истодан); IPA from phonemic spelling, row verb stress
+    es: ["estar de pie", "esˈtaɾ ðe ˈpje"],  // en.Wiktionary estar de pie 'to stand (to be upright, support oneself on the feet)' /esˌtaɾ de ˈpje/ [esˌt̪aɾ ð̞e ˈpje]; NorthEuraLex and Saenko Romance (Castilian) estar de pie; estar < Latin stāre
+    es_an: ["estar de pie", "ehˈtah ðe ˈpje"],  // en.Wiktionary estar de pie 'to stand' /esˌtaɾ de ˈpje/; NorthEuraLex/Saenko (Castilian) estar de pie; peninsular form (the Latin American pararse is not used in Spain, per Diccionario de americanismos parar(se) 2, which lists only American countries); IPA in this row's style (coda s and final r as in the row's este /ˈehte/, volar /boˈlah/)
+    es_mx: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_co: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_cl: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_ar: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_pe: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_do: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_ve: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_ec: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_gt: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    es_cu: ["pararse", "paˈɾaɾse"],  // Diccionario de americanismos parar(se) I.2 'ponerse alguien de pie' (Mx, Gu, Cu, RD, Co, Ve, Ec, Pe, Ch, Ar and others); en.Wiktionary parar 'to stand up' (tagged Caribbean, Central America, Chile, Colombia, Mexico, Rioplatense, Venezuela), pararse /paˈɾaɾse/; the row gives sit as the reflexive sentarse, so the matching reflexive verb; < Latin parāre
+    pt: ["estar de pé", "ɨʃˈtaɾ dɨ ˈpɛ"],  // en.Wiktionary de pé 'standing (in an erect position)' /dɨ ˈpɛ/ (Portugal) and estar /(i)ʃˈtaɾ/ (Portugal); 'stand' translation table estar em pé; NorthEuraLex estar em pé; estar < Latin stāre
+    pt_br: ["estar de pé", "isˈtaʁ dʒi ˈpɛ"],  // en.Wiktionary de pé 'standing (in an erect position)' /d͡ʒi ˈpɛ/ (Brazil) and estar /isˈta(ʁ)/ (Brazil); 'stand' translation table estar em pé; estar < Latin stāre
+    it: ["stare in piedi", "ˈstaːre im ˈpjɛːdi"],  // en.Wiktionary stare in piedi 'to stand; to be standing' /ˈsta.re im ˈpjɛ.di/; NorthEuraLex and Saenko Romance (Standard Italian) stare in piedi; vowel length as in the row's sedere /seˈdeːre/; stare < Latin stāre
+    ro: ["a sta în picioare", "a sta ɨn piˈtʃo̯are"],  // Saenko Romance (Romanian) a sta în picioare; en.Wiktionary sta 'to stand' (< Latin stāre) and 'stand' translation table sta, sta în picioare; NorthEuraLex sta; picior /piˈt͡ʃor/
+    ca: ["estar dret", "əsˈta ˈðɾɛt"],  // en.Wiktionary estar dret 'to stand; to be standing' [əsˈta ˈðɾɛt] (Central); Saenko Romance (Central, North-Western, Minorcan Catalan) estar dret; 'stand' translation table estar dret; estar < Latin stāre
+    scn: ["stari addritta", "ˈstari aˈɖɖɽitta"],  // Saenko Romance stand: Messinese stari addritta [stˈaɾɨ a ɖːɽˈitːa], Catanian stari additta ~ addritta (Palermitan stari a gritta); stari < Latin stāre; retroflex dr as in the row's dragu /ˈʈɽaɡu/
+    fr: ["être debout", "ɛtʁ dəbu"],  // en.Wiktionary être debout 'stand (be upright, support oneself on the feet)' /ɛ.tʁə d(ə).bu/; NorthEuraLex être debout; 'stand' translation table être debout, se tenir debout (standard French)
+    fr_af: ["être debout", "ɛtʁ dəbu"],  // en.Wiktionary être debout 'stand (be upright, support oneself on the feet)' /ɛ.tʁə d(ə).bu/; NorthEuraLex être debout; 'stand' translation table être debout, se tenir debout (standard French)
+    fr_qc: ["être debout", "ɛːtʁ dəbu"],  // en.Wiktionary être debout 'stand (be upright on the feet)' /ɛ.tʁə d(ə).bu/, être also /ɛːtʁ/; NorthEuraLex être debout; standard French phrase, long ɛː as in the row's arbre /aːʁbʁ/
+    lo: ["ຍືນ", "ɲɯːn˧˥"],  // English Wiktionary 'stand' (support oneself on the feet) translation table Lao ຍືນ; ABVD Lao yɨ̀ːn / jɯːn² 'to stand'; SEAlang Lao dictionary spells ຍືນ ɲɨ́ːn (high tone ˧˥, as the row's ນອນ nɔːn˧˥). Same word as Thai ยืน
+    pa: ["ਖੜ੍ਹਨਾ", "kʰəɽ˥naː"],  // Wiktionary ਖੜ੍ਹਨਾ 'to stand' /kʰə́ɽ.näː/ [ˈkʰəɽ˥.näː]; Maya Singh ਖਲੋਣਾ 'To stand … i.q. Khaṛoṉá'; same root as Urdu کھڑا ہونا
+    te: ["నిలుచు", "nilutʃu"],  // Wiktionary నిలుచు 'to stand' /nilut͡ɕu/ (from Proto-Dravidian *nil); NorthEuraLex STAND నిలుచు
+    or: ["ଠିଆ ହେବା", "ʈʰiaː ɦebaː"],  // Praharaj (DSAL) ଠିଆ '1. Standing up' + ହେବା 'to be' (ଠିଆ ହେବା 'to stand'); Praharaj's etymology is uncertain, so no route. IPA from spelling
+    mr: ["उभे राहणे", "ubʱe ɾaːɦɳe"],  // Berntsen (DSAL) उभे 'erect, standing upright. ० राहणे 1. to stand up. 2. to stand'; Molesworth उभा 'Erect or upright'. IPA in row style
+    gu: ["ઊભું રહેવું", "uːbʱũ ɾəɦeʋũ"],  // GujaratiLexicon stand: 'ઊભા હોવું, ઊભા થવું, (સ્થિર) ઊભા રહેવું'; Wiktionary ઊભું 'standing, erect, upright' /ˈu.bʱũ/ (< Sanskrit ūrdhvá) + રહેવું 'to stay'. Cited in the neuter like row સારું
   }
 };

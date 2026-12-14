@@ -447,6 +447,22 @@ WORDS.seed = {
     zh_wenyan_edu: "zhong",
     zh_xa: "zhong",
     zu: "mbegu",
+    ha: "plain",
+    id: "bija",
+    ms: "binehiq",
+    uk: "plain",
+    be: "plain",
+    fa: "plain",
+    kk: "tawxma",
+    fr: "plain",
+    fr_af: "plain",
+    fr_qc: "plain",
+    ca: "plain",
+    es_an: "sehmn",
+    lo: "plain",
+    my: "plain",
+    or: "plain",
+    si: "bija",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -858,5 +874,21 @@ WORDS.seed = {
     zh_wenyan_edu: ["種", "tsʊŋ˧˥"],  // word: OC lists 種 (sagartst/peirosst); Wiktionary 種 Cantonese zung2 /t͡sʊŋ³⁵/
     zh_xa: ["种子", "pfəŋ˥˧ tsɿ"],  // liusinitic Xi_an pfəŋ⁵³ tsɿ⁰
     zu: ["imbewu", "imbeːwu"],  // Wiktionary imbewu "seed" /ímbêːwu/ (tones dropped per row); seed translation table
+    ha: ["iri", "írìː"],  // WOLD Hausa írìi "the seed"; KraftChadic irī̀ "seed"; IDS iri; Module:Swadesh/data/ha iri (en.wiktionary seed translations also tsaba)
+    id: ["biji", "ˈbidʒi"],  // en.wiktionary Indonesian biji /ˈbid͡ʒi/ "(botany) seed" (< Sanskrit बीज); seed translations biji; WOLD Indonesian biji (also benih) "the seed"; Module:Swadesh/data/id biji
+    ms: ["benih", "bəˈneh"],  // en.wiktionary Malay benih "(botany) seed" (< Proto-Malayic *bənih < Proto-Austronesian *binəhiq; Johor-Riau benéh); seed translations benih, biji benih; IPA in the row's style (putih ˈputeh)
+    uk: ["насіння", "nɐˈsʲinʲːɐ"],  // en.Wiktionary 'seed' translations (botany: сім'я, насінина, насіння collective) + Ukrainian entry насіння [nɐˈsʲinʲːɐ] 'seeds (of plants)', from Proto-Slavic *nasěnьje, the same word as Polish nasiono/nasienie (plain in this file)
+    be: ["насенне", "naˈsʲenʲːe"],  // en.Wiktionary 'seed' translations (botany: насенне, семя) + Belarusian entry насенне [naˈsʲenʲːe] 'seed', from Polish nasienie or Proto-Slavic *nasěnьje (cognate of Ukrainian насіння, Polish nasiono)
+    fa: ["بذر", "bæzɾ"],  // en.Wiktionary Persian بذر 'seed' Iran [bæzɹ] (borrowed from Arabic); en.Wiktionary seed translations (تخم, بذر, دانه); NorthEuraLex Persian 'seed' بذر [bæzɾ]
+    kk: ["тұқым", "tʊˈqɯm"],  // en.Wiktionary Kazakh тұқым '2. seed' (from Persian تخم); NorthEuraLex Kazakh 'seed' тұқым [tʉqəm]; IPA in row style
+    fr: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, < Vulgar Latin *grāna; 'seed' translation table graine, semence (NorthEuraLex gives the more formal semence)
+    fr_af: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, < Vulgar Latin *grāna; 'seed' translation table graine, semence (NorthEuraLex gives the more formal semence)
+    fr_qc: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/ (the entry also records a separate Quebec slang sense), < Vulgar Latin *grāna; 'seed' translation table graine, semence; standard French word
+    ca: ["llavor", "ʎəˈβo"],  // en.Wiktionary llavor 'seed' [ʎəˈβo] (Central), < Vulgar Latin labōrem; Saenko Romance seed llavor (Central [ʎəβˈo], North-Western, Minorcan, Valencian); 'seed' translation table llavor
+    es_an: ["semilla", "seˈmiʝa"],  // en.Wiktionary semilla 'seed (of a plant)', no regional label; Saenko Romance (Castilian) semilla; IDS, IE-CoR semilla; pan-Hispanic word, IPA in this row's style (yeísmo as in the row's camello /kaˈmeʝo/)
+    lo: ["ເມັດ", "met˧"],  // SEAlang Lao dictionary ເມັດ mēt n. grain, seed (ເມັດງາ 'sesame seed'); seed (botany) translation table ເມັດ, ແກ່ນ, ເມັດພືດ. Mid tone ˧ as the row's ດື່ມ. Same word as the th row's เมล็ด/เม็ด
+    my: ["အစေ့", "ʔəsḭ"],  // en.wiktionary Burmese "အစေ့" n. seed (fertilized grain), /ʔəsḭ/; seed (botany) translation table အစေ့ first, also အဆန်
+    or: ["ମଞ୍ଜି", "mɔndʒi"],  // Wiktionary ମଞ୍ଜି 'sprout; seed' /mɔn̪d͡ʒi/; Praharaj ମଞ୍ଜି '1. seed. 2. Paddy and other seeds kept for sowing'
+    si: ["බීජය", "biːdʒəjə"],  // Carter (DSAL) බීජය 'n. seed; germ …' (Sanskrit bīja, same word as Bengali বীজ). IPA from spelling in row style
   }
 };

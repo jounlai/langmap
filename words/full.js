@@ -442,6 +442,17 @@ WORDS.full = {
     zh_wh: "man",
     zh_xa: "man",
     zza: "plhnos",
+    ha: "plain",
+    sw: "plain",
+    zu: "plain",
+    sq: "plhnos",
+    ky: "tolu",
+    pa: "plhnos",
+    ta: "plain",
+    or: "plhnos",
+    mr: "plhnos",
+    gu: "plain",
+    si: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -841,5 +852,16 @@ WORDS.full = {
     zh_wh: ["满", "man˦˨"],  // Wiktionary dial-syn 滿 + MCPDict 武漢.
     zh_xa: ["满", "mã˥˧"],  // Wiktionary dial-syn 滿 + MCPDict 西安.
     zza: ["pırr", "pɨɾ"],  // Wiktionary.
+    ha: ["a cike", "à tʃìké"],  // WOLD Hausa à cìké "full"; KraftChadic yā cikà "fill"; IDS cika (verb) / cikakke "full"
+    sw: ["kujaa", "kuˈdʒaa"],  // en.Wiktionary Swahili jaa (verb, 1st gloss "to be full (of something)") and infinitive page kujaa; WOLD Swahili -jaa "full" (Swahili says full with this verb)
+    zu: ["gcwele", "ɡǀweːle"],  // en.Wiktionary Zulu gcwala (gcwála) "to be full" (intransitive; hlonipha form of zala), stative gcwele "be full" per its inflection table (stative=true); IPA in row style (gc = voiced dental click), penult length
+    sq: ["i plotë", "i ˈplɔtə"],  // en.Wiktionary 'full' translations (containing the maximum amount: plot, ship) + Albanian entry plotë 'full' (adjective, from plot 'fully' < PIE *pleh₁tós, root *pleh₁- 'to fill'); NorthEuraLex full = plotë plɔtə; with the article i as row i madh, i mirë, i bardhë
+    ky: ["толтура", "toltuˈra"],  // Savelyev Turkic (lexibank) Kyrgyz 'full' toltura (judakhin1985); Robbeets Altaic (lexibank) toltura; IPA row style
+    pa: ["ਪੂਰਾ", "puːɾaː"],  // Wiktionary ਪੂਰਾ 'full, complete, entire' /puː.ɾäː/ (< Sanskrit pūraka); Maya Singh ਪੂਰਾ 'Full, complete'; same word as Hindi पूरा / Urdu پورا in this row set
+    ta: ["நிரம்பிய", "niɾambija"],  // NorthEuraLex FULL நிரம்பிய [n̪iɾʌmbijʌ] ('filled'); Wiktionary's table gives முழு, which its entry glosses 'full, entire, whole' (the 'whole' word)
+    or: ["ପୂର୍ଣ୍ଣ", "puːɾɳɔ"],  // Praharaj (DSAL) ପୂର୍ଣ୍ଣ '1. Filled up. 2. Complete; full'; same word as Bengali পূর্ণ in this row set. IPA from spelling
+    mr: ["पूर्ण", "puɾɳə"],  // Wiktionary पूर्ण 'full; whole, entire, complete' /puɾ.ɳə/ (learned, Sanskrit pūrṇa); Berntsen पूर्ण 'whole, entire, complete … full of'
+    gu: ["ભરેલું", "bʱəɾeːlũ"],  // GujaratiLexicon full: 'પૂરેપૂરું ભરેલું, પૂર્ણ, -થી ભરેલું …' (ભરેલું 'filled', the cup sense). IPA from spelling, -ũ as row સારું
+    si: ["පිරුණු", "pirunu"],  // Carter (DSAL) පිරෙනවා 'to become filled or full; pret. පිරුණ', with පිරුණු 'filled' used in its glosses (අති පූර්ණ 'very full, over-full, හොඳට පිරුණු'); also පිරි 'filled, full'. IPA from spelling in row style
   }
 };

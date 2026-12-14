@@ -426,6 +426,16 @@ WORDS.swim = {
     zh_cd: "you",
     zh_sc: "you",
     zh_tw: "you",
+    zu: "plain",
+    he: "plain",
+    ug: "yuz",
+    ky: "yuz",
+    ku: "plain",
+    tg: "sneh",
+    pa: "tarati",
+    bn: "tarati",
+    or: "tarati",
+    si: "plain",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -813,5 +823,15 @@ WORDS.swim = {
     zh_cd: ["游泳", "iəu˨˩ yn˨˩˧"],  // Wiktionary dial-syn + Wiktionary.
     zh_sc: ["游泳", "iəu˨˩ yn˨˩˧"],  // Wiktionary dial-syn + Wiktionary.
     zh_tw: ["游泳", "joʊ̯˧˥ jʊŋ˧˩˧"],  // Wiktionary dial-syn + Wiktionary + lexibank.
+    zu: ["ukubhukuda", "ukubukuda"],  // en.Wiktionary Zulu bhukuda "to bathe; to swim" (ZED); infinitive uku- as the row's ukudla; bh = b as in the row's isibhakabhaka isibakabaka
+    he: ["לשחות", "lisˈχot"],  // en.wiktionary Hebrew שָׂחָה (sakhá) "to swim"; swim translations שָׂחָה; NorthEuraLex שחה [saχa]; infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    ug: ["ئۈزمەك", "yzˈmɛk"],  // en.Wiktionary swim translations (Uyghur ئۈزمەك); Savelyev Turkic (lexibank) Uyghur 'swim' üz (nadzip1968); IPA row style
+    ky: ["жүзүү", "dʒyˈzyː"],  // en.Wiktionary swim translations (Kyrgyz жүзүү); IPA from spelling, row style. Savelyev Turkic (lexibank) gives süz
+    ku: ["avjenîn", "ɑːvʒɛˈniːn"],  // NorthEuraLex Northern Kurdish 'swim' avjenîn [avʒɛnin]; en.Wiktionary also has ajnê kirin 'to swim'; IPA per row
+    tg: ["шино кардан", "ʃino kardan"],  // en.Wiktionary Tajik шино кардан 'to swim' /ʃino kardan/ (шино < Classical Persian شنا, the sneh route word); en.Wiktionary swim translations (Tajik шино кардан)
+    pa: ["ਤਰਨਾ", "təɾnaː"],  // Wiktionary ਤਰਨਾ 'to swim, float' (CDIAL tárati 5702); Maya Singh ਤਰਨਾ 'To swim, to float'. IPA from spelling in row style
+    bn: ["সাঁতার কাটা", "ʃãtaɾ kaʈa"],  // NorthEuraLex SWIM সাঁতার কাটা [ʃãt̪ar_kaʈa]; Samsad (Biswas) 'সাঁতার কাটা … v. to swim'; Wiktionary সাঁতার from Sanskrit saṃtarati, a compound of tarati 'to swim, cross over'
+    or: ["ପହଁରିବା", "pɔɦɔ̃ɾibaː"],  // Wiktionary ପହଁରିବା '…to swim; to float' /pɔhɔ̃ɾiba/, inherited from Sanskrit pratarati (pra- + tarati); Praharaj ପହଁରିବା '2. To swim'
+    si: ["පීනනවා", "piːnənəʋaː"],  // Carter (DSAL) පීනනවා 'v. to swim'. IPA from spelling in row style
   }
 };

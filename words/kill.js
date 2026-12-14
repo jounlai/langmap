@@ -522,6 +522,9 @@ WORDS.kill = {
     zh_xa: "sha",
     zh_yuan: "sha",
     zu: "buda",
+    he: "plain",
+    bn: "marayati",
+    or: "marayati",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1020,5 +1023,8 @@ WORDS.kill = {
     zh_xa: ["杀", "sa˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_yuan: ["殺", "ʂa"],  // MCPDict 中原音韻.
     zu: ["ukubulala", "ukubulala"],  // Wiktionary.
+    he: ["להרוג", "laˈhaʁoɡ"],  // en.wiktionary Hebrew הָרַג (harág) "to kill (put to death)"; kill translations הרג (also קטל, הֵמִית); NorthEuraLex הרג [haʁaɡ]; infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    bn: ["মারা", "maɾa"],  // Samsad (Biswas) মারা 'v. to kill; to strike, to hit …' (first sense 'to kill'); same verb as Marathi मारणे / Punjabi ਮਾਰਨਾ. Wiktionary's table has the learned হত্যা করা
+    or: ["ମାରିବା", "maːɾibaː"],  // Praharaj (DSAL) ମାରିବା '1. To kill; to murder; to slaughter' (Sanskrit √mṛ causative); Wiktionary's table has ମରେଇବା. IPA as row ଖାଇବା
   }
 };

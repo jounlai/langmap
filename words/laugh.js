@@ -548,6 +548,13 @@ WORDS.laugh = {
     zh_tw: "xiao",
     zh_xa: "xiao",
     zu: "ceka",
+    ha: "plain",
+    en_ng: "hlahjan",
+    en_ph: "hlahjan",
+    en_ie: "hlahjan",
+    da: "hlahjan",
+    ml: "plain",
+    si: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1059,5 +1066,12 @@ WORDS.laugh = {
     zh_tw: ["笑", "ɕi̯ɑʊ̯˥˩"],  // Wiktionary Module:dialect synonyms/zh/笑 Taiwan 笑; NorthEuraLex 笑, WOLD xiao4 'to laugh', liusinitic Beijing LAUGH 笑; IPA Wiktionary 笑 /ɕi̯ɑʊ̯⁵¹/
     zh_xa: ["笑", "ɕiau˥˥"],  // Wiktionary Module:dialect synonyms/zh/笑 Xi'an 笑; IPA Wiktionary 笑 Xi'an /ɕiau⁵⁵/ (= row qu ˥˥; liusinitic gives ɕiɑu⁴⁴)
     zu: ["ukuhleka", "ukuɬeka"],  // en.Wiktionary -hleka "to laugh"; en.Wiktionary English translation table hleka; infinitive uku- as row ukudla
+    ha: ["yi dariya", "jí dàːríjáː"],  // WOLD Hausa dàaríyáa "to laugh"; IDS dariya; Module:Swadesh/data/ha yi dariya (yi + noun, as the row cites sleep as yi barci)
+    en_ng: ["laugh", "laːf"],  // Wiktionary 'laugh' verb /lɑːf/ (RP), /lɐːf/ (Australia), /laf/ (Northern England, Scotland), /læf/ (GA); IDS/IE-CoR/NorthEuraLex English laugh. IPA in this row's own accent style: the RP BATH word with the row's START vowel as in bark baːk, fart faːt
+    en_ph: ["laugh", "læf"],  // Wiktionary 'laugh' verb /lɑːf/ (RP), /lɐːf/ (Australia), /laf/ (Northern England, Scotland), /læf/ (GA); IDS/IE-CoR/NorthEuraLex English laugh. IPA in this row's own accent style, GA TRAP vowel as in the row's black blæk, sand sænd
+    en_ie: ["laugh", "laf"],  // Wiktionary 'laugh' verb /lɑːf/ (RP), /lɐːf/ (Australia), /laf/ (Northern England, Scotland), /læf/ (GA); IDS/IE-CoR/NorthEuraLex English laugh. IPA in this row's own accent style: Wiktionary grass gives [ɡɹas] for Ireland, as in the row's grass ɡɹas, black blak
+    da: ["le", "leˀ"],  // en.Wiktionary 'laugh' translations (le, grine) + Danish entry le [leˀ] 'to laugh', from Old Norse hlæja, Proto-Germanic *hlahjaną; NorthEuraLex laugh = le ˈleːˀ
+    ml: ["ചിരിക്കുക", "tʃiɾikːjuɡa"],  // Wiktionary laugh trans + ചിരിക്കുക 'to smile; to laugh' /t͡ʃiɾikkjuɡɐ/; NorthEuraLex LAUGH ചിരിക്കുക. IPA in row style (കഴിക്കുക kaɻikːjuɡa)
+    si: ["හිනා වෙනවා", "hinaː ʋenəʋaː"],  // Wiktionary laugh trans හිනා වෙනවා; Carter හිනාව 'laughter, laugh' (+ වෙනවා 'become'). IPA from spelling in row style
   }
 };

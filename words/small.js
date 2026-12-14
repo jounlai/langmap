@@ -578,6 +578,8 @@ WORDS.small = {
     zh_yuan: "xiao",
     zh_zz: "xiao",
     zu: "plain",
+    en_aave: "smal",
+    en_est: "smal",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1128,5 +1130,7 @@ WORDS.small = {
     zh_yuan: ["小", "siau"],  // MCPDict 中原音韻.
     zh_zz: ["小", "siau˥˧"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zu: ["ncane", "ŋǀaːne"],  // en.wiktionary ncane (Zulu); small translations.
+    en_aave: ["small", "smɔːl"],  // Wiktionary (+lexibank). Same word as standard English; IPA from the row's own cells (all ɔːl, salt sɔːlt).
+    en_est: ["small", "smɔːl"],  // Wiktionary (+lexibank). Same word as standard English; IPA from the row's own cells (all ɔːl, salt sɔːlt).
   }
 };

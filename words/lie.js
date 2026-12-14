@@ -429,6 +429,22 @@ WORDS.lie = {
     zh_sc: "tang",
     zh_tw: "tang",
     zh_wh: "plain",
+    sw: "plain",
+    zu: "plain",
+    am: "plain",
+    sq: "plain",
+    ku: "plain",
+    tg: "plain",
+    tt: "yat",
+    it: "plain",
+    ca: "iacere",
+    scn: "collocare",
+    es_an: "costa",
+    ht: "collocare",
+    my: "plain",
+    or: "key",
+    si: "plain",
+    gu: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -827,5 +843,21 @@ WORDS.lie = {
     zh_sc: ["躺", "tʰaŋ˥˧"],  // Wiktionary 躺 Chengdu /tʰaŋ⁵³/; Swadesh Sichuanese; beidasinitic Chengdu tʰaŋ⁵³; dial-syn Chengdu 躺 (first)
     zh_tw: ["躺", "tʰɑŋ˧˩˧"],  // Wiktionary 躺 (tǎng); dial-syn 躺 (Beijing/Taiwan first); Swadesh cmn; WOLD
     zh_wh: ["睡", "suei˧˥"],  // dial-syn Wuhan 睡; MCPDict 武漢話 睡 suei5 (35)
+    sw: ["kulala", "kuˈlala"],  // en.Wiktionary Swahili lala (2nd gloss "to lie down"; sw-IPA) and infinitive page kulala; lie down translations "lala chini"; WOLD Swahili -lala "to lie down"
+    zu: ["ukulala", "ukulala"],  // en.Wiktionary Zulu lala (zu-IPA lála) "to rest (by lying down); to sleep" (< Proto-Bantu *-dáada); infinitive uku- as the row's ukudla
+    am: ["መጋደም", "məɡadəm"],  // en.wiktionary Amharic መጋደም (tr mägadäm) "to lie (as in a bed)"; Module:Swadesh/data/am መጋደም. Infinitive as the row's መብላት
+    sq: ["rri shtrirë", "ri ʃtɾiɾə"],  // NorthEuraLex Standard Albanian lie (be lying) = rri shtrirë ri ʃtɾiɾə, rri 'I stay' + shtrirë 'stretched out, lying'; Albanian entry rri [ri]; en.Wiktionary 'lie' translations give the reflexive shtrihem 'be in horizontal position' (no IPA); 1sg as row ha, fle, ulem
+    ku: ["paldan", "pɑːlˈdɑːn"],  // NorthEuraLex Northern Kurdish 'lie (down)' paldan [paldan]; IPA per row
+    tg: ["дароз кашидан", "daroz kaʃidan"],  // en.Wiktionary Tajik дароз кашидан 'to lie down' /daroz kaʃidan/; en.Wiktionary lie translations (be in horizontal position: Tajik дароз кашидан)
+    tt: ["яту", "jaˈtu"],  // NorthEuraLex Tatar 'lie (down)' яту [jatu]; en.Wiktionary Tatar ятарга 'to lie' (< Proto-Turkic *yat-); Savelyev Turkic (lexibank) yat
+    it: ["sdraiarsi", "zdraˈjarsi"],  // en.Wiktionary sdraiarsi 'to lie down' /zdraˈjar.si/ (reflexive of sdraiare, probably < Vulgar Latin *exdēradiāre); first Italian word in the 'lie down (assume a horizontal position)' translation table (also distendersi, coricarsi)
+    ca: ["jeure", "ˈʒɛwɾə"],  // en.Wiktionary jeure 'to lie down' and 'to be lying down' [ˈʒɛw.ɾə] (Central), < Latin iacēre; NorthEuraLex Catalan lie jeure; same intransitive verb type as the row's seure 'sit'
+    scn: ["curcàrisi", "kurˈkarisi"],  // en.Wiktionary curcàrisi (reflexive of curcari 'to lie down', < Latin collocāre) /kuɾˈka.ɾi.si/; Saenko Romance lie: Palermitan and Catanian curcarisi, Messinese cuccarisi; reflexive like the row's assittàrisi
+    es_an: ["acostarse", "akosˈtaɾse"],  // en.Wiktionary acostarse /akosˈtaɾse/, no regional label; IDS 'lie down' acostarse, SABOR acostarse; pan-Hispanic word, IPA as in the row's own sentarse /senˈtaɾse/
+    ht: ["kouche", "kuʃe"],  // English/Haitian Creole Medical Dictionary (Educa Vision, 2000; archive.org diksyone-medikal): 'You must lie flat : Fòk ou kouche'; from French coucher (< Latin collocāre); IPA from the phonemic spelling
+    my: ["လှဲ", "l̥ɛ́"],  // en.wiktionary Burmese "လှဲ" v. sense 2 to lie down, recline, be in horizontal position (causative of လဲ), /l̥ɛ́/; lie (be in horizontal position) translation table Burmese လှဲ
+    or: ["ଶୋଇବା", "soibaː"],  // Praharaj (DSAL) ଶୋଇବା '1. To sleep. 2. To lie down on the bed to sleep' (ସଂ. ଶୀ ଧାତୁ, Sanskrit √śī, शेते). IPA as row ଖାଇବା
+    si: ["හාන්සි වෙනවා", "haːnsi ʋenəʋaː"],  // Carter (DSAL) හාන්සිවෙනවා 'v. i. to lean against, recline, repose, lie down' (Carter also uses it to gloss සයනයකරනවා 'to lie down'). IPA from spelling in row style
+    gu: ["સૂવું", "suːʋũ"],  // GujaratiLexicon lie down: 'ભોંય, પથારી, ઇ. ઉપર સૂવું' (to lie on the floor, bed); Wiktionary સૂવું 'to sleep' /ˈsu.ʋũ/ (< Sanskrit svapati)
   }
 };

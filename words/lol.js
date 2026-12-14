@@ -289,6 +289,7 @@ WORDS.lol = {
     zh_hf: "n233",
     la: "ha",
     aii: "kha",
+    uk: "lol",
   },
   routes: {
     lol: {"color":"#2563eb","emoji":"💬","en":"English acronym LOL 'laughing out loud' (lol)","ja":"英語の頭字語 LOL「声を出して笑う」 (lol)","ko":"영어 두문자어 LOL '소리 내어 웃다' (lol)","zh":"英语首字母缩写 LOL“大声笑” (lol)","yue":"英文首字母縮寫 LOL「大聲笑」 (lol)","vi":"từ viết tắt tiếng Anh LOL 'cười thành tiếng' (lol)","th":"อักษรย่อภาษาอังกฤษ LOL 'หัวเราะเสียงดัง' (lol)","id":"akronim Inggris LOL 'tertawa keras' (lol)","hi":"अंग्रेज़ी संक्षिप्त रूप LOL 'ज़ोर से हँसना' (lol)","de":"englisches Akronym LOL „laut lachen“ (lol)","fr":"l'acronyme anglais LOL « rire aux éclats » (lol)","it":"l'acronimo inglese LOL 'ridere forte' (lol)","es":"el acrónimo inglés LOL 'reír a carcajadas' (lol)","pt":"o acrônimo inglês LOL 'rir alto' (lol)","ru":"английская аббревиатура LOL «громко смеяться» (lol)","uk":"англійська абревіатура LOL «голосно сміятися» (lol)","ar":"الاختصار الإنجليزي LOL «الضحك بصوت عالٍ» (lol)","he":"ראשי התיבות האנגליים LOL 'צוחק בקול רם' (lol)","sw":"kifupisho cha Kiingereza LOL 'kucheka kwa sauti' (lol)"},
@@ -545,5 +546,6 @@ WORDS.lol = {
     zh_hf: ["233", "ʔa˥˩ sɐ̃˨˩˨ sɐ̃˨˩˨"],
     la: ["hahahae", "ˈhahahae"],  // There was no texting; hahahae is how Roman comedy wrote out a laugh.
     aii: ["ܚܚܚ", "xaxaxa"],
+    uk: ["ліл", "lʲiɫ"],  // en.Wiktionary 'LOL' translations (expression of laughter: бгг, ліл, )))) + Ukrainian entry ліл [lʲiɫ] '(Internet slang) lol, haha', an adaptation of Russian лол, itself from English lol
   },
 };

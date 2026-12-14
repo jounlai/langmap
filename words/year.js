@@ -581,6 +581,10 @@ WORDS.year = {
     zh_wh: "nian",
     zh_xa: "nian",
     zu: "jaka",
+    el: "plain",
+    nan: "nian",
+    cdo: "nian",
+    kn: "varsa",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1136,5 +1140,9 @@ WORDS.year = {
     zh_wh: ["年", "niɛn˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/年 (Wuhan 年); en.wiktionary 年 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Wuhan niɛn213)
     zh_xa: ["年", "niæ̃˨˦"],  // lexibank liusinitic (Liu et al. 2007) Xi'an 年 niæ̃24
     zu: ["unyaka", "uɲaka"],  // en.Wiktionary Zulu entry "unyaka" (year)
+    el: ["χρόνος", "ˈxɾonos"],  // en.Wiktionary 'year' translations (χρόνος, χρονιά, έτος) + Greek entry χρόνος /ˈxɾo.nos/ 'time; year', from Ancient Greek χρόνος; NorthEuraLex year = έτος, χρόνος; έτος is the formal word
+    nan: ["年", "nĩ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/年 'year' (Kaohsiung 年, 冬; Tainan 年, 冬 — 年 first); 教育部臺灣台語常用詞辭典 年 白 nî 計算時間的單位; en.wiktionary 年 zh-pron (Hokkien nî, Taipei /nĩ²⁴/)
+    cdo: ["年", "nieŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/年 'year' (Fuzhou 年); en.wiktionary 年 zh-pron (Fuzhou nièng /nˡieŋ⁵³/)
+    kn: ["ವರ್ಷ", "ʋarʂa"],  // Kittel ವರ್ಷ '…2, a year' (also tadbhava ವರುಷ 'a year'); same word as Malayalam വർഷം / Gujarati વર્ષ (route example). IPA as row-mate Malayalam ʋaɾʂam
   }
 };

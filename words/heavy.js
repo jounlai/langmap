@@ -528,6 +528,11 @@ WORDS.heavy = {
     zh_tang: "zhong",
     zh_tw: "zhong",
     zza: "gwrehus",
+    zu: "plain",
+    hu: "plain",
+    be: "tezk",
+    es_an: "pensare",
+    si: "bhara",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1027,5 +1032,10 @@ WORDS.heavy = {
     zh_tang: ["重", "ɖuawŋ"],  // en.wiktionary Module:dialect synonyms/zh/重 (Classical 重); en.wiktionary 重 zh-pron (Middle Chinese, Pulleyblank /ɖuawŋX/ (Pron. 1 'heavy'))
     zh_tw: ["重", "ʈʂʊŋ˥˩"],  // NorthEuraLex 重; WOLD zhong4 'heavy'; lexibank liusinitic Beijing 重 tʂuŋ51; sagartst Beijing 重 (first); en.wiktionary Module:dialect synonyms/zh/重 (Taiwan 重); en.wiktionary 重 zh-pron (Standard /ʈ͡ʂʊŋ⁵¹
     zza: ["gıran", "ɡɨˈɾan"],  // Wiktionary entry Zazaki gıran "heavy"; IPA derived in row style
+    zu: ["nzima", "nziːma"],  // en.Wiktionary Zulu nzima (relative) "black; strong; heavy; difficult" (3rd gloss heavy; ZED -nzima); IPA in row style, penult length
+    hu: ["nehéz", "ˈnɛɦeːz"],  // en.Wiktionary 'heavy' translations (having great weight: nehéz) + Hungarian entry nehéz [ˈnɛɦeːz] 'difficult; heavy', of unknown origin; NorthEuraLex heavy = nehéz nɛheːz
+    be: ["цяжкі", "tsʲaʂˈkʲi"],  // en.Wiktionary 'heavy' translations (цяжкі, важкі) + Belarusian entry цяжкі [t͡sʲaʂˈkʲi] (also [ˈt͡sʲaʂkʲi]) 'heavy; difficult', from Proto-Slavic *tęžьkъ; NorthEuraLex heavy = цяжкі
+    es_an: ["pesado", "peˈsaðo"],  // en.Wiktionary pesado 'heavy' /peˈsado/; NorthEuraLex heavy pesado; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style
+    si: ["බර", "barə"],  // Carter (DSAL) බර 'a. heavy, weighty'; Wiktionary බර /ba.ra/ [ba.rə], inherited from Sanskrit bhāra (cognate of Bengali ভারী in this row set)
   }
 };

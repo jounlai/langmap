@@ -663,6 +663,8 @@ WORDS.road = {
     zh_zz: "lu",
     zu: "plain",
     zza: "hratha",
+    en_ng: "raido",
+    en_ph: "raido",
   },
   routes: {
     zalan: {"color":"#2563eb","emoji":"🌴","en":"Austronesian *zalan (jalan, dalan, ala)","ja":"オーストロネシア祖語 *zalan (jalan, dalan, ala)","ko":"오스트로네시아 조어 *zalan (jalan, dalan, ala)","zh":"原始南岛语 *zalan (jalan, dalan, ala)","yue":"原始南島語 *zalan (jalan, dalan, ala)","vi":"tiếng Nam Đảo nguyên thủy *zalan (jalan, dalan, ala)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *zalan (jalan, dalan, ala)","id":"Proto-Austronesia *zalan (jalan, dalan, ala)","hi":"आदि-ऑस्ट्रोनेशियाई *zalan (jalan, dalan, ala)","de":"uraustronesisch *zalan (jalan, dalan, ala)","fr":"le proto-austronésien *zalan (jalan, dalan, ala)","it":"il protoaustronesiano *zalan (jalan, dalan, ala)","es":"el protoaustronesio *zalan (jalan, dalan, ala)","pt":"o proto-austronésio *zalan (jalan, dalan, ala)","ru":"праавстронезийское *zalan (jalan, dalan, ala)","uk":"праавстронезійське *zalan (jalan, dalan, ala)","ar":"الأسترونيزية الأم *zalan (jalan، dalan، ala)","he":"הפרוטו-אוסטרונזית *zalan (jalan, dalan, ala)","sw":"Kiaustronesia asilia *zalan (jalan, dalan, ala)"},
@@ -1309,5 +1311,7 @@ WORDS.road = {
     zh_zz: ["路", "lu˧˩˨"],  // Wiktionary dial-syn 路 + MCPDict 鄭州.
     zu: ["umgwaqo", "umɡwaǃo"],  // en.wiktionary umgwaqo (Zulu); road translations; Bantu Swadesh.
     zza: ["ray", "raj"],  // Wiktionary (translation table).
+    en_ng: ["road", "ɹoːd"],  // Wiktionary. Same word as standard English; IPA with the row's GOAT vowel (snow snoː, stone stoːn, rope ɹoːp).
+    en_ph: ["road", "ɹoʊd"],  // Wiktionary. Same word as standard English; IPA with the row's GOAT vowel (rope ɹoʊp, nose noʊs, snow snoʊ).
   }
 };

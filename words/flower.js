@@ -590,6 +590,11 @@ WORDS.flower = {
     zh_wh: "hua",
     zh_xa: "hua",
     zu: "plain",
+    cs: "kvetu",
+    ug: "gul",
+    ku: "plain",
+    tk: "gul",
+    uz: "gul",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1147,5 +1152,10 @@ WORDS.flower = {
     zh_wh: ["花", "xua˥˥"],  // Wiktionary Module:dialect synonyms/zh/花朵 Wuhan 花; reading MCPDict 武汉 花 xua 55 陰平
     zh_xa: ["花", "xua˨˩"],  // Wiktionary Module:dialect synonyms/zh/花朵 Xi'an 花; IPA Wiktionary 花 Xi'an /xua²¹/ (liusinitic Xi'an gives the erhua form xuɑr²¹)
     zu: ["imbali", "imbali"],  // en.Wiktionary imbali "flower, blossom" /ímbaːli/ (tones/length dropped as row); en.Wiktionary English translation table imbali
+    cs: ["květina", "ˈkvjɛcɪna"],  // en.Wiktionary Czech entry květina [ˈkvjɛcɪna] 'flowering plant', derived from květ (Proto-Slavic *květъ); NorthEuraLex flower = květina; květ [ˈkvjɛt] is the blossom itself
+    ug: ["گۈل", "ɡyl"],  // en.Wiktionary Uyghur گۈل 'flower' /ɡyl/ (< Classical Persian گل); en.Wiktionary flower translations (گۈل, چېچەك)
+    ku: ["kulîlk", "kʊˈliːlk"],  // en.Wiktionary Northern Kurdish kulîlk 'flower' /kʊˈliːlk/; en.Wiktionary flower translations (gul, kulîlk); NorthEuraLex kulînk
+    tk: ["gül", "ɡyl"],  // en.Wiktionary Turkmen gül 'flower' (borrowed from Classical Persian گل); en.Wiktionary flower translations (Turkmen gül)
+    uz: ["gul", "ɡul"],  // en.Wiktionary Uzbek gul 'flower' /ɡʊl/ (< Classical Persian گل); en.Wiktionary flower translations (chechak, gul); NorthEuraLex Uzbek 'flower' gul
   }
 };

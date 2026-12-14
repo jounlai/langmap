@@ -310,6 +310,8 @@ WORDS.economy = {
     zh: "order_people",
     zh_tw: "order_people",
     zu: "plain",
+    en_ph: "household",
+    or: "wealth",
   },
   family2: {
     cs: "master",
@@ -572,6 +574,8 @@ WORDS.economy = {
         zh: "loan",
         zh_tw: "loan",
         zu: "plain",
+        en_ph: "loan",
+        or: "learned",
       },
       family2: {
         cs: "own",
@@ -831,6 +835,8 @@ WORDS.economy = {
         zh: "keizai",
         zh_tw: "keizai",
         zu: "plain",
+        en_ph: "econ",
+        or: "artha",
       },
       family2: {
         cs: "gospod",
@@ -1091,5 +1097,7 @@ WORDS.economy = {
     zh: ["经济", "tɕiŋ˥ tɕi˥˩"],  // Wiktionary 經濟 jīngjì; via Japanese keizai, short for 經世濟民 'govern the world, relieve the people'
     zh_tw: ["經濟", "tɕiŋ˥ tɕi˥˩"],  // Wiktionary 經濟 jīngjì; via Japanese keizai, short for 經世濟民 'govern the world, relieve the people'
     zu: ["umnotho", "umnotʰo"],  // zu.wikipedia Ezomnotho, running text "ukukhula komnotho" (economic growth)
+    en_ph: ["economy", "ɪˈkɔnəmɪ"],  // Standard word (Wiktionary economy), IPA in the row accent (LOT ɔ as in coffee ˈkɔfi, octopus ˈɔktəpəs); < Greek oikonomia 'management of a household'
+    or: ["ଅର୍ଥନୀତି", "ɔɾtʰɔniːti"],  // Praharaj (DSAL) ଅର୍ଥନୀତି 'the science of Wealth', artha 'wealth' + nīti, the same word as Bengali অর্থনীতি in this row set. IPA from spelling
   }
 };

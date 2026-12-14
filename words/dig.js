@@ -453,6 +453,20 @@ WORDS.dig = {
     zh_wh: "wa",
     zh_xa: "wa",
     zu: "cimba",
+    jv: "plain",
+    ceb: "plain",
+    ug: "karz",
+    ku: "plain",
+    uz: "karz",
+    ht: "fodere",
+    yue: "plain",
+    nan: "wa",
+    cdo: "plain",
+    lo: "plain",
+    pa: "plain",
+    kn: "plain",
+    ta: "plain",
+    si: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -874,5 +888,19 @@ WORDS.dig = {
     zh_wh: ["挖", "ua˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/挖 (Wuhan 挖); en.wiktionary 挖 'Dialectal data' table (Wuhan ua213 '～土' (dig earth))
     zh_xa: ["挖", "ua˨˩"],  // en.wiktionary Module:dialect synonyms/zh/挖 (Xi'an 挖); lexibank liusinitic Xi'an 'dig' 挖 uɑ21; en.wiktionary 挖 'Dialectal data' table (Xi'an ua21)
     zu: ["ukumba", "ukumba"],  // Wiktionary Zulu '-mba' 'to dig; to burrow; to dig up' (first sense); infinitive uku- as the row's ukudla/ukubona
+    jv: ["ndhudhuk", "nɖuɖuʔ"],  // en.wiktionary Javanese dhudhuk "to dig" (dig translations dhudhuk); ABVD Javanese (#20) nḍuḍuk "to dig"; nasal active form as the row's ngombe; final k as glottal stop as in the row's apik apiʔ
+    ceb: ["kalot", "ˈkalot"],  // en.wiktionary Cebuano kalot "to dig (to move hard-packed earth out of the way …)"; ABVD Cebuano (#153) mokálot "to dig"; bare root as the row's kaon
+    ug: ["قازماق", "qɑzˈmɑq"],  // en.Wiktionary dig translations (Uyghur قازماق); Savelyev Turkic (lexibank) Uyghur 'dig' ḳaz
+    ku: ["kolandin", "koːlɑːnˈdɪn"],  // NorthEuraLex Northern Kurdish 'dig' kolandin [kolandən]; IPA per row
+    uz: ["qazimoq", "qaziˈmɒq"],  // en.Wiktionary dig translations (Uzbek qazimoq, chopmoq); NorthEuraLex Uzbek 'dig' qazimoq [qazimɒq]; Savelyev Turkic (lexibank) ḳazi
+    ht: ["fouye", "fuje"],  // English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'dig: fouye'; IPA from the phonemic spelling
+    yue: ["掘", "kʷɐt˨"],  // en.wiktionary Module:dialect synonyms/zh/挖 'to dig' (Guangzhou 掘; Hong Kong 掘); en.wiktionary 掘 zh-pron (Cantonese gwat6 /kʷɐt̚²/). lexibank liusinitic Guangzhou gives 挖 uat3 instead
+    nan: ["挖", "ɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/挖 'to dig' (Xiamen 搤, 摀, 挖; Zhangzhou 摀, 挖); en.wiktionary 挖 zh-pron (Hokkien ó͘, General Taiwanese, Taipei /ɔ⁵³/); 教育部臺灣台語常用詞辭典 挖空 óo-khang 挖洞、挖孔; lexibank liusinitic Xiamen 'dig' ɔ53 (same syllable, written 摀)
+    cdo: ["掘", "kuʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/挖 'to dig' (Fuzhou 掘); en.wiktionary 掘 'Dialectal data' table (Fuzhou /kuʔ⁵/). lexibank liusinitic Fuzhou gives 挖 uaʔ24 instead
+    lo: ["ຂຸດ", "kʰut˧˥"],  // English Wiktionary 'dig' (to move hard-packed earth) translation table Lao ຂຸດ; SEAlang Lao dictionary ຂຸດ kʰút v. dig, excavate (ຂຸດຮູ 'dig a pit or hole'); ABVD Lao kʰút / kʰut¹ 'to dig'. High tone written ˧˥ as the row's ກັດ kat˧˥. Same word as Thai ขุด
+    pa: ["ਪੁੱਟਣਾ", "pʊʈːɳaː"],  // Wiktionary ਪੁੱਟਣਾ 'to dig, excavate, uproot', IPA [ˈpʊʈː.ɳäː]; Maya Singh ਪੁੱਟਣਾ 'To dig, to eradicate'
+    kn: ["ಅಗೆ", "aɡe"],  // Kittel's Kannada-English Dictionary ಅಗೆ 2 'to dig'; NorthEuraLex DIG ಅಗೆ [əɡe]
+    ta: ["தோண்டு", "t̪oːɳɖɯ"],  // Wiktionary dig trans தோண்டு; entry 'to dig, hollow, excavate' /t̪oːɳɖɯ/
+    si: ["හාරනවා", "haːrənəʋaː"],  // Carter's Sinhalese-English Dictionary (DSAL) හාරනවා 'to bore, dig, excavate, mine, groove'. IPA from spelling in row style (හපනවා hapənəʋaː)
   }
 };

@@ -293,6 +293,10 @@ WORDS.wisdomtooth = {
     mt: "wisdom",
     wuu_nb: "age",
     btx: "unknown",
+    am: "wisdom",
+    tl: "wisdom",
+    ku: "wisdom",
+    ht: "wisdom",
   },
   routes: {
     wisdom: {"color":"#7c3aed","emoji":"🦉","en":"wisdom · sense","ja":"知恵・分別","ko":"지혜 · 분별","zh":"智慧 · 理智","yue":"智慧 · 理智","vi":"trí khôn · sự hiểu biết","th":"ปัญญา · ความรู้คิด","id":"kebijaksanaan · akal","hi":"बुद्धि · अक़्ल","de":"Weisheit · Verstand","fr":"sagesse · raison","it":"saggezza · giudizio","es":"sabiduría · juicio","pt":"sabedoria · siso","ru":"мудрость · разум","uk":"мудрість · розум","ar":"الحكمة · العقل","he":"חוכמה · בינה","sw":"busara · akili"},
@@ -529,5 +533,9 @@ WORDS.wisdomtooth = {
     mt: ["darsa tal-għaqal", "ˈdarsa talˈaːʔal"],  // English Wiktionary 'għaqal' (Maltese) + 'darsa'.
     wuu_nb: ["净根牙", "ʑiŋ˩˩˧ kəŋ˥˨ ŋo˧˩˧"],  // English Wiktionary Module:dialect synonyms/zh/智齒 + Ningbo readings on 淨/根/牙 pages.
     btx: ["pendem", "pəndəm"],  // Kamus Karo Online (kamuskaro.com, Indonesian–Karo).
+    am: ["የጥበብ ጥርስ", "jətʼɨbəb tʼɨrs"],  // en.wiktionary wisdom tooth translations: Amharic የጥበብ ጥርስ, lit. "tooth of wisdom" (ጥበብ "wisdom" + ጥርስ "tooth"). IPA from the spelling
+    tl: ["bagang-bait", "baˈɡaŋ baˈʔit"],  // en.wiktionary wisdom tooth translations: Tagalog bagang-bait (also ngipin ng karunungan "tooth of wisdom"); bagang (tl-pr bagáng) "molar" + bait (tl-pr ba7ít) "senses; prudence"
+    ku: ["didanê aqilî", "dɪdɑːˈneː ɑːqɪˈliː"],  // en.Wiktionary wisdom tooth translations (rearmost molar, Northern Kurdish: didanê aqilî, diranê jîrî) — 'tooth of reason' (aqil 'wisdom, sense', en.Wiktionary); IPA per row
+    ht: ["dan sajès", "dã saʒɛs"],  // en.Wiktionary 'wisdom tooth (rearmost molar)' translation table: Haitian Creole dan sajès; English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'wisdom teeth: dan zòrèy, dan sajès'; calque of French dent de sagesse (dan 'tooth' /dã/ per Wiktionary)
   },
 };

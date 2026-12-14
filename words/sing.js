@@ -457,6 +457,14 @@ WORDS.sing = {
     zh_tw: "chang",
     zh_xa: "chang",
     zu: "plain",
+    am: "plain",
+    ug: "plain",
+    kk: "plain",
+    az: "plain",
+    tg: "plain",
+    uz: "plain",
+    lo: "plain",
+    my: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -875,5 +883,13 @@ WORDS.sing = {
     zh_tw: ["唱", "ʈʂʰaŋ˥˩"],  // WOLD chang4 [ʈʂʰaŋ51] 'to sing'; lexibank liusinitic (Liu et al. 2007) Beijing 唱 tʂʰɑŋ51; en.wiktionary 唱 zh-pron (Standard /ʈ͡ʂʰɑŋ⁵¹/); NorthEuraLex gives phrase 唱歌
     zh_xa: ["唱", "tʂʰɑŋ˦˦"],  // lexibank liusinitic (Liu et al. 2007) Xi'an 唱 tʂʰɑŋ44; en.wiktionary 唱 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects; Xi'an ʈʂʰaŋ44)
     zu: ["ukucula", "ukuǀula"],  // en.Wiktionary Zulu entry "cula" (to sing, to chant) + grollemundbantu S42_Zulu -cula; infinitive uku- as in ukudla
+    am: ["መዘመር", "məzəmər"],  // en.wiktionary Amharic መዘመር (tr mäzämär) "to sing"; root ዘመረ "to sing; to chant" (< Proto-Semitic *zamar-); Module:Swadesh/data/am መዘመር (sing translations also ዘፈነ). Infinitive as the row's መብላት
+    ug: ["ناخشا ئېيتماق", "nɑxˈʃɑ ejtˈmɑq"],  // en.Wiktionary sing translations (Uyghur ئىرلىماق, ناۋا قىلماق, ناخشا ئېيتماق); Savelyev Turkic (lexibank) Uyghur 'sing' naχša eyt (nadzip1968); IPA row style
+    kk: ["өлең айту", "øˈleŋ ɑjˈtuw"],  // en.Wiktionary sing translations (Kazakh: өлең айту, өлеңдету); Savelyev Turkic (lexibank) Kazakh 'sing' ayt; IPA from spelling, row style (ішу ɪˈʃuw)
+    az: ["oxumaq", "oxuˈmɑx"],  // en.Wiktionary Azerbaijani oxumaq '3. to sing' [oxuˈmɑx]; en.Wiktionary sing translations (oxumaq); NorthEuraLex oxumaq; Savelyev Turkic (lexibank) oχu
+    tg: ["сурудан", "suruˈdan"],  // en.Wiktionary Tajik сурудан 'to sing, to chant' /surudan/; en.Wiktionary sing translations (хондан, сурудан кардан); verb stress as row (хӯрдан xɵrˈdan)
+    uz: ["kuylamoq", "kujlaˈmɒq"],  // en.Wiktionary sing translations (Uzbek: kuylamoq, qoʻshiq aytmoq); IPA from spelling, row style
+    lo: ["ຮ້ອງເພງ", "hɔːŋ˥˨ pʰeːŋ˧˥"],  // English Wiktionary 'sing' translation table Lao ຮ້ອງເພງ, ຮ້ອງ; SEAlang Lao dictionary ຮ້ອງເພງ hɔ̂ːŋpʰéːŋ 'to sing, to perform a song'. Same word as the th row's ร้องเพลง
+    my: ["သီချင်းဆို", "θətɕʰɪ́ɴsʰò"],  // en.wiktionary 'sing' translation table Burmese သီချင်းဆို 'lit. say a song'; en.wiktionary သီချင်း n. song /θət͡ɕʰɪ́ɴ/ + ဆို as the row's 'say' ဆို sʰò
   }
 };

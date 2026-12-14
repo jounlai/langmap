@@ -542,6 +542,27 @@ WORDS.grass = {
     zh_xa: "cao",
     zu: "bujani",
     zza: "plain",
+    ar: "plain",
+    en_ng: "grasaz",
+    en_ph: "grasaz",
+    fa: "plain",
+    ky: "plain",
+    kk: "plain",
+    tt: "plain",
+    es_mx: "plain",
+    es_co: "plain",
+    es_cl: "plain",
+    es_ar: "plain",
+    es_pe: "plain",
+    es_ec: "plain",
+    es_gt: "gramen",
+    pt: "herba",
+    ca: "herba",
+    scn: "herba",
+    pa: "ghasa",
+  },
+  family2: {
+    pt: "plain",
   },
   routes: {
     grasaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *grasą (grass, Gras, gräs)","ja":"ゲルマン祖語 *grasą (grass, Gras, gräs)","ko":"게르만 조어 *grasą (grass, Gras, gräs)","zh":"原始日耳曼语 *grasą (grass, Gras, gräs)","yue":"原始日耳曼語 *grasą (grass, Gras, gräs)","vi":"tiếng German nguyên thủy *grasą (grass, Gras, gräs)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grasą (grass, Gras, gräs)","id":"Proto-Jermanik *grasą (grass, Gras, gräs)","hi":"आदि-जर्मेनिक *grasą (grass, Gras, gräs)","de":"urgermanisch *grasą (grass, Gras, gräs)","fr":"le proto-germanique *grasą (grass, Gras, gräs)","it":"il protogermanico *grasą (grass, Gras, gräs)","es":"el protogermánico *grasą (grass, Gras, gräs)","pt":"o protogermânico *grasą (grass, Gras, gräs)","ru":"прагерманское *grasą (grass, Gras, gräs)","uk":"прагерманське *grasą (grass, Gras, gräs)","ar":"الجرمانية الأم *grasą (grass، Gras، gräs)","he":"הפרוטו-גרמאנית *grasą (grass, Gras, gräs)","sw":"Kijerumani asilia *grasą (grass, Gras, gräs)"},
@@ -1051,5 +1072,23 @@ WORDS.grass = {
     zh_xa: ["草", "tsʰau˥˧"],  // liusinitic Xi'an GRASS 草 tsʰɑu⁵³; Wiktionary 草 Xi'an /t͡sʰau⁵³/
     zu: ["utshani", "utʃani"],  // en.Wiktionary utshani "grass" /útʃâːni/; en.Wiktionary English translation table utshani
     zza: ["vaş", "vaʃ"],  // Wiktionary (Zazaki entry) vaş [vaʃ] "grass"
+    ar: ["عشب / حشيش", "ʕuʃb / ħaʃiːʃ"],  // en.wiktionary Arabic عُشْب "green herbage, green grass; pasture" (ar-pr عُشْب) and حَشِيش "grass, hay; hemp" (1st gloss grass); grass translations حَشِيش, عُشْب; Module:Swadesh/data/ar حَشِيش; NorthEuraLex حشيش [ħaʃiːʃ]
+    en_ng: ["grass", "ɡɹaːs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style: the RP BATH word with the row's START vowel as in bark baːk, fart faːt
+    en_ph: ["grass", "ɡɹæs"],  // Wiktionary 'grass' noun 1 /ɡɹɑːs/ (RP), [ɡɹɐːs] (AU, NZ), /ɡɹæs/ (US, Canada), [ɡɹas] (Northern England, Ireland); IDS/IE-CoR/NorthEuraLex English grass. IPA in this row's own accent style, US-type TRAP vowel as in the row's black blæk, sand sænd
+    fa: ["سبزه / علف", "sæbˈze / ʔæˈlæf"],  // en.Wiktionary grass translations (ground cover plant, Iranian Persian: سبزه, علف, چمن 'lawn'); en.Wiktionary سبزه 'grass' Iran [sæb.zé]; en.Wiktionary علف 'fodder, grass' Iran [ʔæ.lǽf]; NorthEuraLex علف [ælæf]
+    ky: ["чөп", "tʃøp"],  // en.Wiktionary Kyrgyz чөп 'grass' (< Proto-Turkic *čöp); en.Wiktionary grass translations (чөп first); Savelyev Turkic (lexibank) čöp (judakhin1985)
+    kk: ["шөп", "ʃøp"],  // en.Wiktionary Kazakh шөп 'grass, herb' (от 'grass' marked obsolete); en.Wiktionary grass translations (шөп, от); Savelyev Turkic (lexibank) šöp
+    tt: ["үлән", "yˈlæn"],  // en.Wiktionary grass translations (Tatar үлән, чирәм); NorthEuraLex Tatar 'grass' үлән [ʉlæn]; Savelyev Turkic (lexibank) ülän
+    es_mx: ["pasto", "ˈpasto"],  // Diccionario de americanismos pasto I.1 'césped' (Mx, Co, Ec, Pe, Ch, Ar and others); en.Wiktionary pasto 'grass' (tagged Bolivia, Colombia, Mexico, Peru), 'lawn', /ˈpasto/; < Latin pāstus 'pasture'
+    es_co: ["pasto", "ˈpasto"],  // Diccionario de americanismos pasto I.1 'césped' (Mx, Co, Ec, Pe, Ch, Ar and others); en.Wiktionary pasto 'grass' (tagged Bolivia, Colombia, Mexico, Peru), 'lawn', /ˈpasto/; < Latin pāstus 'pasture'
+    es_cl: ["pasto", "ˈpasto"],  // Diccionario de americanismos pasto I.1 'césped' (Mx, Co, Ec, Pe, Ch, Ar and others); en.Wiktionary pasto 'grass' (tagged Bolivia, Colombia, Mexico, Peru), 'lawn', /ˈpasto/; < Latin pāstus 'pasture'
+    es_ar: ["pasto", "ˈpasto"],  // Diccionario de americanismos pasto I.1 'césped' (Mx, Co, Ec, Pe, Ch, Ar and others); en.Wiktionary pasto 'grass' (tagged Bolivia, Colombia, Mexico, Peru), 'lawn', /ˈpasto/; < Latin pāstus 'pasture'
+    es_pe: ["pasto", "ˈpasto"],  // Diccionario de americanismos pasto I.1 'césped' (Mx, Co, Ec, Pe, Ch, Ar and others); en.Wiktionary pasto 'grass' (tagged Bolivia, Colombia, Mexico, Peru), 'lawn', /ˈpasto/; < Latin pāstus 'pasture'
+    es_ec: ["pasto", "ˈpasto"],  // Diccionario de americanismos pasto I.1 'césped' (Mx, Co, Ec, Pe, Ch, Ar and others); en.Wiktionary pasto 'grass' (tagged Bolivia, Colombia, Mexico, Peru), 'lawn', /ˈpasto/; < Latin pāstus 'pasture'
+    es_gt: ["grama", "ˈɡɾama"],  // en.Wiktionary grama 'grass, lawn' (tagged Caribbean, El Salvador, Guatemala, Venezuela) /ˈɡɾama/, < Latin grāmina; Diccionario de americanismos grama I.1 'césped, hierba menuda que cubre un terreno' (Gu and others)
+    pt: ["erva / relva", "ˈɛɾvɐ / ˈʁɛlvɐ"],  // NorthEuraLex Portuguese grass erva; en.Wiktionary erva 'grass' /ˈɛɾ.vɐ/ (Portugal) < Latin herba, and relva 'grass, turf' /ˈʁɛl.vɐ/ (Portugal), both in the 'grass (ground cover plant)' translation table
+    ca: ["herba", "ˈerbə"],  // en.Wiktionary herba 'grass' (also 'herb') [ˈer.bə] (Central), < Latin herba; NorthEuraLex Catalan grass herba; 'grass' translation table herba
+    scn: ["erva", "ˈɛrva"],  // en.Wiktionary 'grass (ground cover plant)' translation table: Sicilian erva (first; also erba, èriva, ierva, jerva); Sicilian erva < Latin herba; IPA from regular spelling
+    pa: ["ਘਾਹ", "kaː˩"],  // Wiktionary ਘਾਹ 'grass, turf, herbage' /käː˩/ (inherited, Prakrit ghāsa); Maya Singh ਘਾਹ 'Grass, hay'; same word as Urdu گھاس / Gujarati ઘાસ
   }
 };

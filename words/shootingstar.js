@@ -393,6 +393,7 @@ WORDS.shootingstar = {
     btx: "plain",
     adi: "plain",
     aiw: "plain",
+    km: "other",
   },
   routes: {
     falling: {"color":"#2563eb","emoji":"⬇️","en":"a falling star","ja":"落ちる星","ko":"떨어지는 별","zh":"落下的星","yue":"跌落嘅星","vi":"sao rơi","th":"ดาวที่ตก","id":"bintang jatuh","hi":"गिरता तारा","de":"fallender Stern","fr":"étoile qui tombe","it":"stella che cade","es":"estrella que cae","pt":"estrela que cai","ru":"падающая звезда","uk":"зірка, що падає","ar":"نجم يسقط","he":"כוכב שנופל","sw":"nyota inayoanguka"},
@@ -731,5 +732,6 @@ WORDS.shootingstar = {
     btx: ["pendawisen", "pəndawisən"],  // Kamus Karo Online (kamuskaro.com, Indonesian–Karo).
     adi: ["karsol", "karsol"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
     aiw: ["sulinsuk", "sulinsuk"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
+    km: ["ទេពច្យុត", "teːpcaʔjot"],  // English Wiktionary 'shooting star' translation table Khmer ទេពច្យុត (no entry); SEAlang Khmer dictionary (Headley) ទេពច្យុត teepcaʔyot n. 1 divinity who has left paradise and come to earth, 2 shooting star; from Sanskrit deva + cyuta 'fallen / death'. Image: a fallen deity rather than a falling star, hence other. IPA from Headley's transcription (ee → eː, y → j), as the row's woof cell
   },
 };

@@ -447,6 +447,13 @@ WORDS.ice = {
     zh_xa: "bing",
     zh_zz: "bing",
     zu: "plain",
+    ceb: "gelu",
+    ku: "plain",
+    yue: "bing",
+    nan: "bing",
+    mr: "barf",
+    si: "isa",
+    gu: "barf",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -856,5 +863,12 @@ WORDS.ice = {
     zh_xa: ["冰", "piŋ˨˩"],  // Wiktionary Module:dialect synonyms/zh/冰 Xi'an 冰 (first); liusinitic/beidasinitic Xi'an piŋ²¹; Wiktionary 冰 Xi'an /piŋ²¹/
     zh_zz: ["冰", "piŋ˨˦"],  // Wiktionary Module:dialect synonyms/zh/冰 Zhengzhou 冰; reading MCPDict 郑州方言志 冰 piŋ 1 (yinping = row ˨˦, 东 tuŋ˨˦)
     zu: ["iqhwa", "iǃʰwa"],  // en.Wiktionary iqhwa "ice; snow" (first gloss ice) /íːǃʰwa/; en.Wiktionary English translation table iqhwa
+    ceb: ["yelo", "ˈjelo"],  // en.wiktionary ice translations (water in frozen form): Cebuano yelo (< Spanish hielo, as Tagalog yelo); IPA as the Tagalog row's yelo ˈjelo
+    ku: ["qeşa", "qɛˈʃɑː"],  // en.Wiktionary ice translations (water in frozen form, Northern Kurdish: cemed, qeşa); NorthEuraLex Northern Kurdish 'ice' qeşa [qɛʃa]; IPA per row
+    yue: ["冰", "pɪŋ˥"],  // en.wiktionary Module:dialect synonyms/zh/冰 'ice' (Hong Kong 冰 first, 雪; Guangzhou 雪, 冰); lexibank liusinitic (Liu et al. 2007) Guangzhou 'ice' 冰 peŋ55; en.wiktionary 冰 zh-pron (Cantonese bing1 /pɪŋ⁵⁵/)
+    nan: ["冰", "piɪŋ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/冰 'ice' (Tainan 冰; Xiamen 冰, 霜); 教育部臺灣台語常用詞辭典 冰 ping 水在攝氏零度以下所凝結成的固體; lexibank liusinitic Xiamen 'ice' 冰 piŋ55; en.wiktionary 冰 zh-pron (Hokkien peng, Taipei /piɪŋ⁴⁴/)
+    mr: ["बर्फ", "bəɾpʰ"],  // Wiktionary ice trans बर्फ; entry 'snow; ice' /bəɾ.pʰə/ (from Persian barf); Berntsen बर्फ 'snow, ice'. Final schwa dropped as row
+    si: ["අයිස්", "ajis"],  // Wiktionary ice trans අයිස්, from English ice (as Malayalam ഐസ് in this row set). IPA from spelling
+    gu: ["બરફ", "bəɾəf"],  // Wiktionary ice trans બરફ; entry 'ice; snow' (from Persian barf); GujaratiLexicon ice: 'થીજેલું ઘનસ્વરૂપ પાણી, બરફ'. IPA from spelling
   }
 };

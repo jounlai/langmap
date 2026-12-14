@@ -615,6 +615,8 @@ WORDS.uncle = {
     alq: "split",
     kqz: "split",
     sad: "split",
+    kk: "split",
+    uz: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1172,5 +1174,7 @@ WORDS.uncle = {
     alq: ["mishòmènj", "miʃoːmeːnʒ"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kqz: ["ǃũǃāb", "ǃũǃaːb"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     sad: ["tata", "tata"],  // Kagaya 1993 A Classified Vocabulary of the Sandawe Language, via lexibank johanssonsoundsymbolic (forms.csv, Language Sa.
+    kk: ["аға", "ɑˈʁɑ"],  // en.Wiktionary Kazakh аға 'elder brother; uncle' /ɑˈʁɑ/; en.Wiktionary uncle translations: ağa (paternal), nağaşı (maternal)
+    uz: ["amaki", "amaˈki"],  // NorthEuraLex Uzbek 'uncle' amaki [amaki] — father's brother; IPA row style
   },
 };

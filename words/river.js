@@ -471,6 +471,20 @@ WORDS.river = {
     yrl: "plain",
     yua: "plain",
     za: "plain",
+    zu: "plain",
+    uk: "reka",
+    fa: "rod",
+    mn: "plain",
+    ky: "ogur",
+    ku: "plain",
+    az: "plain",
+    tg: "darya",
+    tt: "plain",
+    zh: "plain",
+    zh_tw: "plain",
+    yue: "plain",
+    nan: "plain",
+    cdo: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -911,5 +925,19 @@ WORDS.river = {
     yrl: ["paraná", "paɾaˈna"],  // English Wiktionary "paraná" (river, sea), IPA /paraˈna/ [pa.ɾãˈna] + lexibank tuled paranã (alt. form)
     yua: ["ukʼum", "ukʼum"],  // English Wiktionary Yucatec Maya "ukʼum" (river)
     za: ["dah", "ta˧"],  // English Wiktionary Zhuang "dah" n. river (Sawndip 汏 …), /ta˧/; river table dah.
+    zu: ["umfula", "umfuːla"],  // en.Wiktionary Zulu umfula (zu-IPA uḿfula) "river" (syn. umlambo; ZED -fula); river translations umfula; IPA in row style (penult length, tones dropped as umhlane umɬaːne)
+    uk: ["ріка / річка", "rʲiˈka / ˈrʲitʃkɐ"],  // en.Wiktionary 'river' translations (large stream: ріка; річка, marked small) + Ukrainian entries ріка [rʲiˈka] 'river' and річка [ˈrʲit͡ʃkɐ] 'river', both from Proto-Slavic *rěka
+    fa: ["رود / رودخانه", "ɾuːd / ɾuːdxɒːˈne"],  // en.Wiktionary Persian رود 'river' Iran [ɹuːd̪̥] (< Middle Persian rōd < Proto-Iranian *hráwtah) and رودخانه 'river' Iran [ɹuːd̪.xɒː.né]; en.Wiktionary river translations (Iranian Persian رود, رودخانه); NorthEuraLex رود [ɾud]
+    mn: ["гол", "ɢɔɮ"],  // en.Wiktionary Mongolian гол '4. river' /ɢɔɮ/; en.Wiktionary river translations (гол regular, мөрөн big); NorthEuraLex гол [ɢɔɮ]; Robbeets Altaic (lexibank) gol
+    ky: ["өзөн", "øˈzøn"],  // en.Wiktionary Kyrgyz өзөн 'river'; en.Wiktionary river translations (өзөн first); Savelyev Turkic (lexibank) özön (also suu); final stress as row
+    ku: ["çem", "tʃɛm"],  // en.Wiktionary Northern Kurdish çem 'river' /t͡ʃɛm/; en.Wiktionary river translations (çem, robar, ro); NorthEuraLex çem [tʃɛm] (also rûbar)
+    az: ["çay", "tʃɑj"],  // en.Wiktionary Azerbaijani çay '(2) river' [t͡ʃɑj] (< Proto-Turkic *čāy); en.Wiktionary river translations (çay, irmaq); NorthEuraLex çay; Savelyev Turkic (lexibank) čay
+    tg: ["дарё", "darˈjo"],  // en.Wiktionary Tajik дарё '1. river' /darˈjo/ (< Persian daryā); en.Wiktionary river translations (рӯд, дарё, наҳр)
+    tt: ["елга", "jɯlˈɣa"],  // en.Wiktionary Tatar елга 'river'; en.Wiktionary river translations (елга, дәрья); Savelyev Turkic (lexibank) Tatar 'river' yïlɣa [jɯlɣa]
+    zh: ["河", "xɤ˧˥"],  // lexibank liusinitic (Liu et al. 2007) Beijing 'river' 河 xɤ35 (also 江 tɕiɑŋ55); en.wiktionary 河 zh-pron (Standard hé /xɤ³⁵/; sense 'river'); the 江 route is the other Beijing form
+    zh_tw: ["河", "xɤ˧˥"],  // 教育部《重編國語辭典修訂本》河 ㄏㄜˊ; en.wiktionary 河 zh-pron (Standard hé /xɤ³⁵/); lexibank liusinitic (Liu et al. 2007) Beijing 'river' 河 xɤ35
+    yue: ["河", "hɔː˨˩"],  // lexibank liusinitic (Liu et al. 2007) Guangzhou 'river' 河 hɔ21 (also 江 kɔŋ53); en.wiktionary 河 zh-pron (Cantonese ho4 /hɔː²¹/)
+    nan: ["溪", "kʰue˦˦"],  // en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn; 濁水溪 Lô-chúi-khe 'Zhuoshui River'), Hokkien khoe, Taipei /kʰue⁴⁴/; 教育部臺灣台語常用詞辭典 溪 khe/khue 河川; lexibank liusinitic Xiamen 'river' kʰue55 (same word)
+    cdo: ["河", "o˥˧"],  // lexibank liusinitic (Liu et al. 2007) Fuzhou 'river' 河 o53 (also 江); en.wiktionary 河 zh-pron (Fuzhou ò̤ /o⁵³/)
   }
 };

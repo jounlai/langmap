@@ -287,6 +287,7 @@ WORDS.goosebumps = {
     krl: "other",
     wuu_sz: "other",
     vmf: "bird",
+    si: "hair",
   },
   family2: {
     ko: "bird",
@@ -523,5 +524,6 @@ WORDS.goosebumps = {
     krl: ["hipiehiiri", "ˈhipie̯ˌhiːri"],  // en.wiktionary hipiehiiri (ref. KKS).
     wuu_sz: ["寒毛痱子", "ɦɵ˨˨˧ mɐ˨˨˧ bᴇ˨˧˩ tsɿ˥˩"],  // en.wiktionary Module:dialect synonyms/zh/雞皮疙瘩; MCPDict 蘇州.
     vmf: ["Gänshaut", "ˈɡɛnshaʊt"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
+    si: ["ලොමුදැහැගැම්ම", "lomudæhæɡæmmə"],  // Carter (DSAL) ලොමුදැහැය, ලොමුදැහැගැම්ම: ලොම් 'body hair' + උදැහැ 'rising' + ගැම්ම (for ගැනීම 'taking'), the body hair rising. IPA from spelling
   },
 };

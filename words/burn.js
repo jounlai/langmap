@@ -404,6 +404,25 @@ WORDS.burn = {
     za: "plain",
     zh: "plain",
     zu: "plain",
+    ha: "plain",
+    sw: "plain",
+    ar: "harq",
+    he: "plain",
+    jv: "plain",
+    tl: "plain",
+    ceb: "plain",
+    en_ie: "brinnan",
+    en_sco: "brinnan",
+    ky: "plain",
+    tg: "plain",
+    tk: "yan",
+    yue: "plain",
+    nan: "plain",
+    zh_tw: "plain",
+    vi_c: "plain",
+    kn: "plain",
+    bn: "jvalati",
+    gu: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -774,5 +793,24 @@ WORDS.burn = {
     },
     zh: ["烧", "ʂaʊ̯˥"],  // Wiktionary + WOLD + peirosst.
     zu: ["ukusha", "ukuʃa"],  // Wiktionary.
+    ha: ["ƙone", "kʼóːnèː"],  // WOLD Hausa ƙóonèe "to burn" (also ƙóonàa); KraftChadic yā ƙōnḕ "burn"; IDS kˀona (trans.), kˀuna (intrans.); Module:Swadesh/data/ha ƙone
+    sw: ["kuungua / kuchoma", "kuuˈŋɡua / kuˈtʃoma"],  // en.Wiktionary Swahili ungua "to burn, to be on fire" (intransitive) and choma (1st gloss "to burn"; burn translations choma for both senses), infinitive pages kuungua, kuchoma; WOLD Swahili -ungua / -waka "to burn (intr.)", -unguza "to burn (tr.)"
+    ar: ["حرق", "ħaraqa"],  // en.wiktionary Arabic حَرَقَ (form I, transitive) "to burn"; burn translations حَرَقَ (also أَحْرَقَ; intransitive اِحْتَرَقَ); Module:Swadesh/data/ar حَرَقَ; NorthEuraLex حرق [ħaraqa] (and احترق [iħtaraqa])
+    he: ["לשרוף / לבעור", "lisˈʁof / livˈʔoʁ"],  // en.wiktionary Hebrew שָׂרַף /saˈʁaf/ "(transitive) to burn" and בָּעַר /baˈ(ʕ)aʁ/ "(intransitive) to burn"; burn translations שרף; NorthEuraLex שרף [saʁaf], בער [baʔaʁ]; no single verb covers both; infinitives as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    jv: ["ngobong", "ŋɔbɔŋ"],  // ABVD Javanese (#20) ŋoboŋ, Javanese Yogyakarta (#1532) ngobong / obong "to burn" (Malang kobong); ng- active verb as the row's ngombe; IPA o = ɔ as the row's abot abɔt
+    tl: ["magsunog", "maɡsuˈnoɡ"],  // en.wiktionary Tagalog magsunog (tl-pr magsunóg) "to burn; to set on fire" (root sunog < Proto-Malayo-Polynesian *sunuR); Module:Swadesh/data/tl magsunog; burn translations sumunog, sunugin, manunog; mag- verb as the row's maghukay
+    ceb: ["sunog", "ˈsunoɡ"],  // en.wiktionary Cebuano sunog "a fire; burned, burnt" (< Proto-Malayo-Polynesian *sunuR); ABVD Cebuano (#153) súnugon "to burn"; bare root as the row's kaon, inom
+    en_ie: ["burn", "bɜːɹn"],  // Wiktionary (kaikki.org dump: /bɜːn/ RP, /bɝn/ GA). Same word as standard English; IPA from the row's own rhotic cells (bird bɜːɹd, ladybird ˈleːdibɜːɹd).
+    en_sco: ["burn", "bʌɹn"],  // Wiktionary (kaikki.org dump: /bɜːn/ RP, /bɝn/ GA). Same word as standard English; IPA from the row's own cells, which keep the Scottish three-way NURSE split (turkey ˈtʌɹki for -ur-, bird bɪɹd, earth ɛɹθ).
+    ky: ["күйүү", "kyˈjyː"],  // en.Wiktionary Kyrgyz күйүү 'to burn'; en.Wiktionary burn translations (to be consumed by fire: жануу, күйүү); Savelyev Turkic (lexibank) küy (also ? ǰan)
+    tg: ["сӯхтан", "sɵxˈtan"],  // en.Wiktionary Tajik сӯхтан 'burn' /sɵxtan/; en.Wiktionary burn translations (to be consumed by fire: Tajik сӯхтан); verb stress as row
+    tk: ["ýanmak", "janˈmak"],  // Savelyev Turkic (lexibank) Turkmen 'burn (intr.)' yan [jan]; Robbeets Altaic (lexibank) yan; infinitive -mak as row (uçmak utʃˈmak). en.Wiktionary burn translations give köýmek
+    yue: ["燒", "siːu˥"],  // lexibank liusinitic (Liu et al. 2007) Guangzhou 'burn' 烧 siu53; en.wiktionary 燒 zh-pron (Cantonese siu1 /siːu̯⁵⁵/)
+    nan: ["燒", "sio˦˦"],  // 教育部臺灣台語常用詞辭典 燒 sio 使東西著火; lexibank liusinitic Xiamen 'burn' 烧 sio55; en.wiktionary 燒 zh-pron (Hokkien sio, Taipei /sio⁴⁴/)
+    zh_tw: ["燒", "ʂaʊ̯˥"],  // 教育部《重編國語辭典修訂本》燒 ㄕㄠ; en.wiktionary 燒 zh-pron (Standard shāo /ʂɑʊ̯⁵⁵/); lexibank liusinitic Beijing 'burn' 烧; written as the zh row's 烧 ʂaʊ̯˥
+    vi_c: ["cháy", "caj˨˦"],  // English Wiktionary "cháy" v. (intransitive) to burn, to become burnt; to blaze, Huế [t͡ɕaj˨˩˦]; ch written c and sắc ˨˦ as the row's chó cɔ˨˦; ABVD Vietnamese 'to burn' cháy; same word as the vi/vi_s rows
+    kn: ["ಸುಡು", "suɖu"],  // Wiktionary ಸುಡು 'to burn' /suɖu/; Kittel ಸುಡು 'to burn (v.t.) … to burn (v.i.)' (both senses); NorthEuraLex BURN ಸುಡು
+    bn: ["জ্বলা", "dʒɔla"],  // Samsad (Biswas) Bengali-English Dictionary (DSAL) জ্বলা 'to take fire … to burn, to be in flame' (transitive জ্বালানো); Sanskrit jvalati, same word as Hindi जलना / Odia ଜଳିବା. IPA from spelling as row খাওয়া
+    gu: ["બળવું", "bəɭʋũ"],  // Wiktionary બળવું 'to burn' /ˈbəɭ.ʋũ/ (inherited from Sanskrit *dvalati, beside jvalati whence જળવું — not the jvalati word itself)
   }
 };

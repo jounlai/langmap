@@ -527,6 +527,14 @@ WORDS.dragonfly = {
     mkz: "plain",
     alq: "plain",
     kqz: "plain",
+    en_ng: "dragon",
+    en_ph: "dragon",
+    en_za: "dragon",
+    en_au: "dragon",
+    en_aave: "dragon",
+    en_app: "dragon",
+    fr_qc: "libellula",
+    fr_af: "libellula",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1009,5 +1017,13 @@ WORDS.dragonfly = {
     mkz: ["lae-lae", "lae lae"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     alq: ["shìyàweyàgidjìsi", "ʃiːjaːwejaːɡidʒiːsi"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kqz: ["ǁamǂxurib", "ǁamǂxurib"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
+    en_ng: ["dragonfly", "ˈdɹæɡənflaɪ"],  // The same word as general English, a compound of dragon + fly (Wiktionary dragonfly /ˈdɹæɡənˌflaɪ/); the IPA is built from the row's own cells (dragon ˈdɹæɡən, fly flaɪ).
+    en_ph: ["dragonfly", "ˈdɹæɡənflaɪ"],  // The same word as general English, a compound of dragon + fly (Wiktionary dragonfly /ˈdɹæɡənˌflaɪ/); the IPA is built from the row's own cells (dragon ˈdɹæɡən, fly flaɪ).
+    en_za: ["dragonfly", "ˈdɹæɡənflɑɪ"],  // The same word as general English, a compound of dragon + fly (Wiktionary dragonfly /ˈdɹæɡənˌflaɪ/); the IPA is built from the row's own cells (dragon ˈdɹæɡən, fly flɑɪ).
+    en_au: ["dragonfly", "ˈdɹæɡənflɑɪ"],  // The same word as general English, a compound of dragon + fly (Wiktionary dragonfly /ˈdɹæɡənˌflaɪ/); the IPA is built from the row's own cells (black blæk, fly flɑɪ).
+    en_aave: ["dragonfly", "ˈdɹæɡənflaː"],  // The same word as general English, a compound of dragon + fly (Wiktionary dragonfly /ˈdɹæɡənˌflaɪ/); the IPA is built from the row's own cells (black blæk, fly flaː, butterfly ˈbʌɾəflaː).
+    en_app: ["dragonfly", "ˈdɹæɡənflaː"],  // The same word as general English, a compound of dragon + fly (Wiktionary dragonfly /ˈdɹæɡənˌflaɪ/); the IPA is built from the row's own cells (black blæk, fly flaː, butterfly ˈbʌɾɚflaː).
+    fr_qc: ["libellule", "libɛlyl"],  // en.Wiktionary libellule 'dragonfly' /li.bɛ.lyl/, borrowed from scientific Latin libellula; no regional label (standard French word)
+    fr_af: ["libellule", "libɛlyl"],  // en.Wiktionary libellule 'dragonfly' /li.bɛ.lyl/, borrowed from scientific Latin libellula; no regional label (standard French word)
   },
 };

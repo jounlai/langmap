@@ -566,6 +566,8 @@ WORDS.come = {
     zh_xa: "lay",
     zh_yuan: "lay",
     zu: "jija",
+    tl: "datang",
+    ceb: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1106,5 +1108,7 @@ WORDS.come = {
     zh_xa: ["来", "læ˨˦"],  // Wiktionary 來 (Xi'an).
     zh_yuan: ["來", "lai"],  // MCPDict 中原音韻 + dial-syn 來.
     zu: ["ukuza", "ukuza"],  // en.wiktionary come translations; grollemundbantu S42.
+    tl: ["dumating", "dumaˈtiŋ"],  // en.wiktionary Tagalog dumating (tl-pr dumatíng) "to arrive; to come; to reach", root dating < Proto-Malayo-Polynesian *datəŋ (cognate Malay datang); Module:Swadesh/data/tl dumating; ABVD Tagalog (#277) datíŋ (also pumunta)
+    ceb: ["anhi", "ˈʔanhi"],  // en.wiktionary Cebuano anhi (ceb-IPA anhi) "to come; to go here (to a place near the speaker)"; ABVD Cebuano (#153) ánhi, moanhi "to come"
   }
 };

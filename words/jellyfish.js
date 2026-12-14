@@ -337,6 +337,9 @@ WORDS.jellyfish = {
     fud: "plain",
     ik: "plain",
     pau: "plain",
+    es_do: "medusa",
+    es_gt: "medusa",
+    ur: "jelly",
   },
   routes: {
     medusa: {"color":"#7c3aed","emoji":"🐍","en":"named after Medusa","ja":"メドゥーサにちなむ","ko":"메두사에서","zh":"源自美杜莎","yue":"源自美杜莎","vi":"theo tên Medusa","th":"ตั้งตามเมดูซา","id":"dari nama Medusa","hi":"मेडूसा के नाम पर","de":"nach Medusa","fr":"d'après Méduse","it":"da Medusa","es":"por Medusa","pt":"por Medusa","ru":"по имени Медузы","uk":"за ім'ям Медузи","ar":"على اسم ميدوسا","he":"על שם מדוזה","sw":"kwa jina la Medusa"},
@@ -627,5 +630,8 @@ WORDS.jellyfish = {
     fud: ["kalu-ʻi-tai", "kaluʔitai"],  // POLLEX (Moyse-Faurie, East Futunan).
     ik: ["nuvayulġiq", "nuvajulʁiq"],  // SIKU wildlife profile 'Jellyfish'; North Slope Borough Wildlife Management.
     pau: ["bidabd", "biðabð"],  // tekinged.com Palauan-English Dictionary (Palau Language Commission).
+    es_do: ["medusa", "meˈðusa"],  // en.Wiktionary medusa 'jellyfish' /meˈdusa/ [meˈð̞u.sa], from Medusa, no regional label; the 'jellyfish' translation table tags aguamala, aguaviva and malagua for other countries but not this one, and the Diccionario de americanismos records no jellyfish word for it
+    es_gt: ["medusa", "meˈðusa"],  // en.Wiktionary medusa 'jellyfish' /meˈdusa/ [meˈð̞u.sa], from Medusa, no regional label; the 'jellyfish' translation table tags aguamala, aguaviva and malagua for other countries but not this one, and the Diccionario de americanismos records no jellyfish word for it
+    ur: ["جیلیفش", "dʒeːliːfɪʃ"],  // Wiktionary jellyfish trans جیلِیفِش, borrowed from English jellyfish (as Bengali জেলিফিশ). IPA from spelling
   },
 };

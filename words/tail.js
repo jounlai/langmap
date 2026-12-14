@@ -566,6 +566,7 @@ WORDS.tail = {
     zh_xa: "wei",
     zu: "mukida",
     zza: "plain",
+    gu: "puccha",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1111,5 +1112,6 @@ WORDS.tail = {
     zh_xa: ["尾巴", "i˥˧ pa"],  // Wiktionary 尾巴 (Xi'an) + MCPDict 西安.
     zu: ["umsila", "um̩siːla"],  // en.wiktionary umsila; Zulu Swadesh list; tail translations.
     zza: ["poçık", "poˈtʃɨk"],  // Wiktionary.
+    gu: ["પૂંછડી", "pũːtʃʰɖiː"],  // GujaratiLexicon tail: 'પુચ્છ, પૂંછડી …' — a diminutive of the Sanskrit puccha word (route example ਪੂਛ, ପୁଛ). IPA from spelling
   }
 };

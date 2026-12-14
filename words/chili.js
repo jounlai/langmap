@@ -592,6 +592,8 @@ WORDS.chili = {
     dyo: "plain",
     ets: "plain",
     psi: "pepper",
+    fa: "pepper",
+    ky: "pepper",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1124,5 +1126,7 @@ WORDS.chili = {
     dyo: ["ecees", "eceːs"],  // Sapir, J.D. & B. Goudjabi, Kujamaat Jóola–French–English Dictionary (1994–2011), https://uva.theopenscholar.com/kujamaat.
     ets: ["atsọka", "atsɔka"],  // Elimelech, B. (1976) A Tonal Grammar of Etsako, UCLA Working Papers in Phonetics 35, Appendix A 'A Comparative Wordlist'.
     psi: ["مورچ", "moratʃ"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
+    fa: ["فلفل قرمز", "felˈfele ɢeɾˈmez"],  // en.Wiktionary chili translations (spicy fruit of capsicum, Persian: فلفل قرمز felfel-e qermez 'red pepper'); en.Wiktionary فلفل 'pepper (including chilis)' Iran [fel.fél] + قرمز 'red' Iran [qeɹ.mez], ezafe -e; IPA in row style (قرمز ɢeɾˈmez as row red)
+    ky: ["калемпир", "qalemˈpir"],  // en.Wiktionary Kyrgyz калемпир 'pepper, red pepper'; en.Wiktionary pepper translations (fruit of the capsicum: калемпир); IPA from spelling, row style
   },
 };

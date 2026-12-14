@@ -430,6 +430,23 @@ WORDS.bite = {
     yur: "plain",
     zh: "plain",
     zu: "plain",
+    sw: "plain",
+    he: "plain",
+    jv: "plain",
+    en_ca: "bitan",
+    en_south: "bitan",
+    en_sco: "bitan",
+    en_est: "bitan",
+    pl: "plain",
+    sk: "plain",
+    fa: "plain",
+    ku: "plain",
+    ht: "mordere",
+    yue: "plain",
+    nan: "plain",
+    zh_tw: "plain",
+    te: "plain",
+    pa: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -817,5 +834,22 @@ WORDS.bite = {
     yur: ["teykeluemekʼ", "tejkelumekʼ"],  // Wiktionary.
     zh: ["咬", "jaʊ̯˧˩˧"],  // Wiktionary + WOLD + peirosst.
     zu: ["ukuluma", "ukuluma"],  // Wiktionary.
+    sw: ["kuuma", "kuˈuma"],  // en.Wiktionary Swahili uma (Etym. 2 verb, 1st gloss "to bite") and infinitive page kuuma; bite translations -uma; WOLD Swahili -uma "to bite". Row infinitive ku- as kula
+    he: ["לנשוך", "linˈʃoχ"],  // en.wiktionary Hebrew נָשַׁךְ (nashákh) "to bite"; bite translations נשך (hold/clamp with the teeth; נגס = bite off food); NorthEuraLex נשך [naʃaχ]; infinitive לנשוך as the row cites eat as לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    jv: ["nyokot", "ɲɔkɔt"],  // ABVD Javanese (#20) ñokot, Javanese Yogyakarta (#1532) nyokot "to bite"; en.wiktionary ꦕꦺꦴꦏꦺꦴꦠ꧀ cokot /t͡ʃɔ.kɔt/ "to bite" (bite translations cokot); ny- active verb as the row's ngombe
+    en_ca: ["bite", "bʌɪt"],  // Wiktionary (kaikki.org dump). Same word as standard English; IPA with the row's Canadian-raised PRICE vowel before voiceless consonants (white wʌɪt, night nʌɪt, ice ʌɪs).
+    en_south: ["bite", "baɪt"],  // Wiktionary (kaikki.org dump). Same word as standard English; IPA from the row's own cells (white waɪt, ice aɪs, wife waɪf: the diphthong is kept before voiceless consonants).
+    en_sco: ["bite", "bəɪt"],  // Wiktionary (kaikki.org dump). Same word as standard English; IPA from the row's own cells (white wəɪt, night nəɪt, ice əɪs).
+    en_est: ["bite", "bɑɪʔ"],  // Wiktionary (kaikki.org dump). Same word as standard English; IPA from the row's own cells (white wɑɪʔ, night nɑɪʔ, hot hɒʔ).
+    pl: ["gryźć", "ɡrɨɕtɕ"],  // en.Wiktionary 'bite' translations (hold with the teeth / attack with the teeth: gryźć) + Polish entry gryźć /ˈɡrɘɕt͡ɕ/ 'to bite', from Proto-Slavic *grỳzti
+    sk: ["hrýzť", "ɦriːsc"],  // en.Wiktionary 'bite' translations (hold with the teeth / attack with the teeth: hrýzť, kúsať) + Slovak entry hrýzť /ˈɦriːsc/ 'to bite', inherited from Proto-Slavic *gryzti
+    fa: ["گاز زدن", "ɡɒːz zæˈdæn"],  // NorthEuraLex Persian 'bite' گاز زدن [ɡɒːz zædæn]; en.Wiktionary bite translations (cut into by clamping the teeth: گاز زدن); en.Wiktionary گاز n. 'bite' Iran [ɡɒːz]
+    ku: ["gez kirin", "ɡɛz kɪˈɾɪn"],  // en.Wiktionary Northern Kurdish gez kirin 'to bite' /ɡɛz kɪˈɾɪn/; NorthEuraLex Northern Kurdish 'bite' gez kirin [ɡɛz kərən]
+    ht: ["mòde", "mɔde"],  // English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'bite: mòde, kout dan'; from French mordre; IPA from the phonemic spelling
+    yue: ["咬", "ŋaːu˩˧"],  // lexibank liusinitic (Liu et al. 2007) & beidasinitic Guangzhou 'bite' 咬 ŋau23; en.wiktionary 咬 zh-pron (Cantonese ngaau5 /ŋaːu̯¹³/; 'to bite')
+    nan: ["咬", "ka˧˧"],  // 教育部臺灣台語常用詞辭典 咬 白 kā 用上下牙齒夾住或切斷東西; en.wiktionary 咬 zh-pron (Hokkien kā, Taipei /ka³³/); lexibank liusinitic Xiamen 'bite' 咬 ka22
+    zh_tw: ["咬", "jaʊ̯˨˩˦"],  // 教育部《重編國語辭典修訂本》咬 ㄧㄠˇ; en.wiktionary 咬 zh-pron (Standard yǎo /jɑʊ̯²¹⁴/, 'to bite; to snap at'); written as the zh row's 咬 jaʊ̯
+    te: ["కరచు", "kaɾatʃu"],  // Brown's Telugu-English Dictionary (DSAL) కరచు or కరుచు 'to bite, కాటువేయు'; NorthEuraLex BITE కఱచు (older spelling). IPA from spelling as row (తిను)
+    pa: ["ਵੱਢਣਾ", "ʋəɖːəɳaː"],  // Maya Singh, The Panjabi Dictionary (DSAL) ਵੱਢਣਾ 'to cut, to reap; to bite' and s.v. ਬਢੱਣਾ 'to bite (as a dog); i.q. Vaḍḍhṉá'. IPA from spelling in row style (ਉੱਡਣਾ ʊɖːəɳaː)
   }
 };

@@ -402,6 +402,7 @@ WORDS.electricity = {
     zh_xa: "lightning",
     zu: "gas",
     zza: "amber",
+    tk: "amber",
   },
   family2: {
     am: "flow",
@@ -774,6 +775,7 @@ WORDS.electricity = {
         zh_xa: "shift",
         zu: "loan",
         zza: "loan",
+        tk: "loan",
       },
       family2: {
         de: "shift",
@@ -1142,6 +1144,7 @@ WORDS.electricity = {
         zh_xa: "den",
         zu: "gas",
         zza: "elektr",
+        tk: "elektr",
       },
       family2: {
         am: "korent",
@@ -1514,5 +1517,6 @@ WORDS.electricity = {
     zh_xa: ["电", "tiã˥˥"],  // en.wiktionary 電: lightning, since the late 19th c. electricity; reading in its zh-pron block: Xi'an
     zu: ["ugesi", "uɡesi"],  // en.wiktionary: borrowed from English gas; coal gas, electricity
     zza: ["elektrik", "ɛlɛkˈtɾik"],  // diq.wikipedia title + de.wiktionary table (Zazaki)
+    tk: ["elektrik", "elekˈtrik"],  // en.Wiktionary electricity translations (form of energy, Turkmen: elektrik); IPA from spelling, row style
   }
 };

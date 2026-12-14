@@ -627,6 +627,8 @@ WORDS.smoke = {
     zh_zz: "yan",
     zu: "plain",
     zza: "dhuhmos",
+    en_ng: "smuko",
+    en_ph: "smuko",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1221,5 +1223,7 @@ WORDS.smoke = {
     zh_zz: ["烟", "ian˨˦"],  // Wiktionary 煙 dialectal data (Zhengzhou).
     zu: ["intuthu", "inˈtuːtʰu"],  // en.wiktionary intuthu (Zulu); Zulu Swadesh list.
     zza: ["dû", "dʉ"],  // Wiktionary.
+    en_ng: ["smoke", "smoːk"],  // Wiktionary (noun /sməʊk/ RP, /smoːk/ Wales). Same word as standard English; IPA with the row's GOAT vowel (snow snoː, stone stoːn, soap soːp).
+    en_ph: ["smoke", "smoʊk"],  // Wiktionary (noun /smoʊk/ GA). Same word as standard English; IPA with the row's GOAT vowel (rope ɹoʊp, nose noʊs, snow snoʊ).
   }
 };

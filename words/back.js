@@ -498,6 +498,15 @@ WORDS.back = {
     zh_wenyan_edu: "bei",
     zu: "plain",
     zza: "prsth",
+    sq: "plain",
+    mn: "plain",
+    ug: "arka",
+    az: "arka",
+    tk: "arka",
+    es_an: "spatha",
+    zh: "bei",
+    yue: "bei",
+    gu: "prsth",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -966,5 +975,14 @@ WORDS.back = {
     zh_wenyan_edu: ["背", "puːi˧"],  // en.wiktionary Module:dialect synonyms/zh/背 (Classical 背); en.wiktionary 背 zh-pron (Guangzhou–HK bui3 /puːi̯³³/ 'back')
     zu: ["umhlane", "umɬaːne"],  // Wiktionary Zulu 'umhlane' /uḿ̩ɬaːné/ 'back (part of the body)' (first sense); IPA in the row's style (length kept, tones dropped as in khulu kʰuːlu)
     zza: ["pışt", "pɨʃt"],  // Wiktionary entry Zazaki pışt "back"
+    sq: ["kurriz", "kuˈriz"],  // Albanian entry kurriz /kuˈriz/ [kʊˈriz] '(anatomy) back', from Proto-Albanian *kurna; NorthEuraLex back = kurriz kʊriz; en.Wiktionary 'back' translations also give shpinë (from Latin spīna, 'spine, back'), IE-CoR shpinë
+    mn: ["нуруу", "nʊrʊː"],  // en.Wiktionary Mongolian нуруу 'spine, back' /nʊrʊː/; en.Wiktionary back translations (нуруу); NorthEuraLex Mongolian 'back' нуруу [nʊrʊ]; Robbeets Altaic (lexibank) nuru:(n)
+    ug: ["ئارقا", "ɑrˈqɑ"],  // en.Wiktionary Uyghur ئارقا 'back, rear' /ʔɑrqɑ/ (< Proto-Turkic *arka); en.Wiktionary back translations (the rear of body: ئارقا); Savelyev Turkic (lexibank) arḳa
+    az: ["arxa", "ɑɾˈxɑ"],  // en.Wiktionary Azerbaijani arxa n. '1. back' [ɑɾˈxɑ] (< Proto-Turkic *arka); en.Wiktionary back translations (the rear of body: bel, arxa); Savelyev Turkic (lexibank) arχa
+    tk: ["arka", "ɑrˈkɑ"],  // en.Wiktionary back translations (the rear of body, Turkmen: arka, syrt); Savelyev Turkic (lexibank) Turkmen 'back' arḳa; Robbeets Altaic (lexibank) arḳa; IPA from spelling, row style
+    es_an: ["espalda", "ehˈpalda"],  // en.Wiktionary espalda 'back' /esˈpalda/; NorthEuraLex back espalda; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style (coda s as in the row's este /ˈehte/)
+    zh: ["背", "peɪ̯˥˩"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Formal 背 first, also 背部, 後背; Beijing colloquial 後脊樑); en.wiktionary 背 zh-pron (Standard bèi /peɪ̯⁵¹/, first gloss '(anatomy) back'); lexibank liusinitic (Liu et al. 2007) Guangzhou 'back' 背; as the zh_tw row
+    yue: ["背脊", "puːi˧ tsɛːk˧"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Guangzhou 背脊 first, 背脢; Hong Kong 背脊); en.wiktionary 背脊 zh-pron (Cantonese bui3 zek3 /puːi̯³³ t͡sɛːk̚³/)
+    gu: ["પીઠ", "piːʈʰ"],  // GujaratiLexicon back: 'માણસની પીઠ' (a person's back) first; same word as Hindi पीठ (route example). IPA from spelling as Hindi row
   }
 };

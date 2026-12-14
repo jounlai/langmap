@@ -529,6 +529,10 @@ WORDS.say = {
     zh_tw: "shuo",
     zh_wenyan_edu: "yue",
     zh_xa: "shuo",
+    zu: "plain",
+    am: "plain",
+    ceb: "plain",
+    th: "plain",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1032,5 +1036,9 @@ WORDS.say = {
     zh_tw: ["說", "ʂwɔ˥"],  // Wiktionary dial-syn 說 + Wiktionary 說 + WOLD.
     zh_wenyan_edu: ["曰", "jyːt˨"],  // Wiktionary 曰 (Cantonese).
     zh_xa: ["说", "ʂɤ˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
+    zu: ["ukuthi", "ukutʰi"],  // en.Wiktionary Zulu thi "(intransitive) to say; to think" (< Proto-Bantu *-tɪ̀ "say, quote"); infinitive uku- as the row's ukudla
+    am: ["መናገር", "mənaɡər"],  // en.wiktionary Amharic መናገር (tr mänagär) "to say"; Module:Swadesh/data/am መናገር (say translations also አለ "to tell, to say"). Infinitive as the row's መብላት
+    ceb: ["ingon", "ʔiˈŋon"],  // en.wiktionary Cebuano ingon (ceb-pr ingón) "… to say; to tell" (verb sense); ABVD Cebuano (#153) súlti / búngat "to say" (speak, not taken)
+    th: ["พูด", "pʰuːt˥˩"],  // English Wiktionary Thai "พูด" v. to speak ('please say that again' พูดอีกทีได้ไหม), /pʰuːt̚˥˩/; say (to pronounce) translation table กล่าว, พูด. One verb for say and speak, as the lo row's ເວົ້າ
   }
 };

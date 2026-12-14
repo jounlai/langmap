@@ -353,6 +353,34 @@ WORDS.hot = {
     zh_wh: "re",
     zh_xa: "re",
     zh_yuan: "re",
+    ha: "plain",
+    sw: "plain",
+    am: "plain",
+    jv: "plain",
+    en_ph: "haitaz",
+    en_yk: "haitaz",
+    nl: "haitaz",
+    el: "plain",
+    hu: "plain",
+    sv: "haitaz",
+    no: "haitaz",
+    hy: "plain",
+    tr: "isig",
+    fa: "plain",
+    tg: "garmah",
+    tk: "isig",
+    uz: "isig",
+    it: "calidus",
+    ro: "plain",
+    scn: "calidus",
+    cdo: "re",
+    pa: "garmah",
+    kn: "plain",
+    ta: "plain",
+    te: "plain",
+    or: "garmah",
+    si: "plain",
+    gu: "garmah",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -673,5 +701,33 @@ WORDS.hot = {
     zh_wh: ["热", "nɤ˨˩˧"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_xa: ["热", "ʐɤ˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_yuan: ["熱", "ɻiɛ"],  // MCPDict 中原音韻.
+    ha: ["mai zafi", "mài záːfíː"],  // WOLD Hausa mài záafíi "hot"; KraftChadic zāfī "hotness"; en.wiktionary zafi (zāfī) "heat"; IDS zafi (mai + noun, as the row cites cold as mai sanyi)
+    sw: ["moto", "ˈmoto"],  // WOLD Swahili moto (also joto) "hot"; en.Wiktionary Swahili moto (noun: fire; heat, temperature), used for hot as in maji ya moto; IPA as the row's fire cell
+    am: ["ሙቅ", "mukʼ"],  // Feleke Semitic (lexibank felekesemitic) Amharic [m u kʼ] "hot"; en.wiktionary Amharic ሙቅ (adj) "warm"; Module:Swadesh/data/am ሙቅ
+    jv: ["panas", "panas"],  // en.wiktionary Javanese ꦥꦤꦱ꧀ (tr. panas) "hot" (< Proto-Austronesian *panas); hot translations panas; ABVD Javanese (#20, Yogyakarta, Malang) panas "warm/hot"
+    en_ph: ["hot", "hɔt"],  // Wiktionary (kaikki.org dump). Same word as standard English; IPA with the row's LOT vowel (what wɔt, fog fɔɡ, coffee ˈkɔfi).
+    en_yk: ["hot", "ɒt"],  // Wiktionary (kaikki.org dump). Same word as standard English; IPA from the row's own cells (dog dɒɡ; h-dropping as in horse ɔːs, horn ɔːn, hand and).
+    nl: ["heet", "ɦeːt"],  // en.Wiktionary 'hot' translations (having a high temperature: heet, warm) + Dutch entry heet /ɦeːt/ 'hot (very warm)', from Proto-Germanic *haitaz; NorthEuraLex heet ɦeːt
+    el: ["ζεστό", "zeˈsto"],  // en.Wiktionary 'hot' translations (ζεστός, θερμός) + Greek entry ζεστός [zeˈstos] 'warm, hot', from Ancient Greek ζεστός (ζέω 'to heat'); NorthEuraLex ζεστός; neuter as row μεγάλο/καλό/κρύο
+    hu: ["forró", "ˈforːoː"],  // en.Wiktionary 'hot' translations (forró for excessively hot, meleg for pleasantly warm) + Hungarian entry forró [ˈforːoː] '(temperature) very hot', forr 'boil' + -ó; NorthEuraLex forró
+    sv: ["het", "heːt"],  // en.Wiktionary 'hot' translations (het, varm) + Swedish entry het /heːt/ 'hot; having a very high temperature', from Old Norse heitr, Proto-Germanic *haitaz; NorthEuraLex het heːt
+    no: ["het", "heːt"],  // en.Wiktionary 'hot' translations (Bokmål het, varm) + Bokmål entry het 'hot', from Old Norse heitr; NorthEuraLex Norwegian (Bokmål) het heːt
+    hy: ["տաք", "tɑkʰ"],  // en.Wiktionary 'hot' translations (having a high temperature: տաք) + Armenian entry տաք [tɑkʰ] (Eastern) 'warm, hot', from Old Armenian տաք; (NorthEuraLex gives թեժ 'intense, hot')
+    tr: ["sıcak", "sɯˈdʒak"],  // en.Wiktionary sıcak 'hot, warm' /sɯˈdʒɑk/ (etymology: diminutive of Old Anatolian ıssı 'hot' < Proto-Turkic *isig); en.Wiktionary hot translations; Savelyev Turkic (lexibank) sïǰak 'hot'
+    fa: ["داغ", "dɒːɣ"],  // en.Wiktionary Persian داغ adj 'hot', Iran [d̪ɒːɢ̥]; en.Wiktionary hot translations (having a high temperature: Iranian Persian داغ; گرم is warm/of weather); NorthEuraLex داغ [dɒːɣ]
+    tg: ["гарм", "ɡarm"],  // en.Wiktionary Tajik гарм 'warm, hot' /ɡarm/ (< Proto-Iranian *garmáh); en.Wiktionary hot translations (of the weather: гарм; доғ also listed, no entry)
+    tk: ["yssy", "ɯsˈsɯ"],  // en.Wiktionary hot translations (having a high temperature, Turkmen: yssy); the Turkmen reflex of Proto-Turkic *isig like Uzbek issiq; IPA from spelling, row style. Savelyev Turkic (lexibank) gives ġïzġïn 'red-hot'
+    uz: ["issiq", "isˈsiq"],  // en.Wiktionary Uzbek issiq 'hot, warm' (< Proto-Turkic *ïsïg); en.Wiktionary hot translations (Uzbek issiq); Savelyev Turkic (lexibank) issiḳ
+    it: ["caldo", "ˈkaldo"],  // en.Wiktionary caldo 'warm, hot' /ˈkal.do/, < Latin cal(i)dus; NorthEuraLex Italian hot caldo (also bollente); first in the 'hot (having a high temperature)' translation table
+    ro: ["fierbinte", "fjerˈbinte"],  // en.Wiktionary fierbinte 'hot; scorching' [fjerˈbinte], < Latin fervēntem; NorthEuraLex Romanian hot cald, fierbinte; cald also means merely 'warm' (Saenko Romance warm cald), so fierbinte is the 'hot, not just warm' word
+    scn: ["caudu", "ˈkawdu"],  // en.Wiktionary Sicilian caudu 'hot' /ˈkaw.du/ (also /ˈka.vu.du/), through *caldu < Latin cal(i)dus; Saenko Romance warm: Messinese cauddu, South-Eastern cauru, Palermitan cavuru
+    cdo: ["热", "ieʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/熱 'hot' (Fuzhou 熱); lexibank liusinitic (Liu et al. 2007) Fuzhou 'hot' 熱 ieʔ5; lexibank beidasinitic Fuzhou 'hot' ieʔ4; en.wiktionary 熱 zh-pron (Fuzhou iĕk /ieʔ⁵/); row's simplified characters
+    pa: ["ਗਰਮ", "ɡəɾəm"],  // Wiktionary ਗਰਮ 'warm, hot' (from Persian garm); Maya Singh ਗਰਮ 'Warm, hot, glowing, burning'. IPA as row-mates Urdu گرم ɡərəm
+    kn: ["ಬಿಸಿ", "bisi"],  // NorthEuraLex HOT ಬಿಸಿ [bɪsi]; Kittel ಬಿಸಿ 'heat'. Used attributively (ಬಿಸಿ ನೀರು 'hot water')
+    ta: ["சூடான", "tʃuːɖaːna"],  // NorthEuraLex HOT சூடான [t͡ɕuːʈɑːnʌ]; Wiktionary சூடு 'heat, warmth' /tʃuːɖɯ/ + -ஆன. Attributive like row கனமான
+    te: ["వేడి", "ʋeːɖi"],  // Wiktionary వేడి 'heat; hot, warm' /ʋeːɖi/; Brown వేడి 'adj. Hot, warm' (వేడినీళ్లు 'hot water'); NorthEuraLex HOT వేడియైన
+    or: ["ଗରମ", "ɡɔɾɔmɔ"],  // Wiktionary ଗରମ 'warm, hot' /ɡɔɾɔmɔ/ (from Persian garm); Praharaj ଗରମ୍ 'Heat; warmth'
+    si: ["උණු", "unu"],  // Wiktionary hot trans උණු (with රස්නෙ); entry 'hot, warm' /u.nu/, inherited from Sanskrit uṣṇa
+    gu: ["ગરમ", "ɡəɾəm"],  // Wiktionary ગરમ 'hot, warm' /ˈɡə.ɾəm/ (from Persian garm); GujaratiLexicon hot: 'ઊનું, ખૂબ ગરમ …'
   }
 };

@@ -636,6 +636,7 @@ WORDS.big = {
     zh_zz: "da",
     zu: "kudu",
     zza: "plain",
+    ca: "grandis",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1246,5 +1247,6 @@ WORDS.big = {
     zh_zz: ["大", "ta˧˩˨"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zu: ["khulu", "kʰuːlu"],  // en.wiktionary khulu (Zulu); big translations.
     zza: ["gırd", "ɡɨɾd"],  // Wiktionary.
+    ca: ["gran", "ɡɾan"],  // en.Wiktionary gran 'big, large' [ˈɡɾan], < Latin grandis; Saenko Romance big gran (Central, North-Western, Valencian, Castelló, Manises; Minorcan gros); NorthEuraLex gros
   }
 };

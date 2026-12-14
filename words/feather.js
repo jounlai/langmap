@@ -521,6 +521,12 @@ WORDS.feather = {
     zh_xa: "mao",
     zu: "plain",
     zza: "plain",
+    ceb: "plain",
+    en_aave: "peth",
+    kk: "plain",
+    ku: "plain",
+    tt: "plain",
+    si: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1014,5 +1020,11 @@ WORDS.feather = {
     zh_xa: ["毛", "mau˨˦"],  // dial-syn 毛 (Xi'an) + Wiktionary 毛 + MCPDict.
     zu: ["uphaphe", "uːpʰaːpʰe"],  // en.wiktionary uphaphe; Zulu Swadesh list; feather translations.
     zza: ["purte", "purˈte"],  // Wiktionary.
+    ceb: ["balhibo", "balˈhibo"],  // en.wiktionary Cebuano balhibo "body hair; feather"; ABVD Cebuano (#153) balahíbo "feather"
+    en_aave: ["feather", "ˈfɛðə"],  // Wiktionary (+lexibank). Same word as standard English; IPA from the row's own cells (non-rhotic, as in sugar ˈʃʊɡə, thunder ˈθʌndə).
+    kk: ["қауырсын", "qɑwɯrˈsɯn"],  // en.Wiktionary Kazakh қауырсын 'feather' (from Proto-Mongolic *gaxursun); en.Wiktionary feather translations (Kazakh қауырсын); Robbeets Altaic (lexibank) ḳawïrsïn; IPA from spelling, row style
+    ku: ["pûrt", "puːɾt"],  // en.Wiktionary Northern Kurdish pûrt 'short wool; feather' /puːɾt/ (from Armenian); en.Wiktionary feather translations (Northern Kurdish perr, pûrt)
+    tt: ["каурый", "qawˈrɯj"],  // en.Wiktionary feather translations (Tatar каурый); Robbeets Altaic (lexibank) Tatar 'feather' ḳaurïy; IPA from spelling, row style
+    si: ["පිහාටුව", "pihaːʈuʋə"],  // Wiktionary feather trans පිහාටුවක් (indefinite of පිහාටුව); Carter පිහාටුව 'feather, pinion, quill'. IPA from spelling in row style
   }
 };

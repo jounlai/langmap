@@ -543,6 +543,17 @@ WORDS.long = {
     zh_yuan: "chang",
     zh_zz: "chang",
     zza: "dlhgh",
+    ha: "plain",
+    zu: "plain",
+    en_aave: "dlongh",
+    en_app: "dlongh",
+    tg: "drahjah",
+    pt: "plain",
+    kn: "plain",
+    ta: "plain",
+    te: "plain",
+    bn: "lamba",
+    or: "lamba",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1060,5 +1071,16 @@ WORDS.long = {
     zh_yuan: ["長", "tʂʰiaŋ"],  // MCPDict 中原音韻.
     zh_zz: ["长", "tʂʰaŋ˦˨"],  // Wiktionary + MCPDict.
     zza: ["derg", "deɾɡ"],  // Wiktionary.
+    ha: ["dogo", "dóːɡóː"],  // en.wiktionary Hausa dogo (dōgō) "long, tall"; long translations dōgō; KraftChadic dōgō "long"; IDS dogo; Module:Swadesh/data/ha dogo
+    zu: ["de", "de"],  // en.Wiktionary Zulu -de (adjective) "long; tall, high" (< Proto-Bantu *-dàì; ZED -dé); long translations de-; row cites stems without hyphen (khulu)
+    en_aave: ["long", "lɔːŋ"],  // Wiktionary (+lexibank). Same word as standard English; IPA with the row's THOUGHT vowel (dog dɔːɡ, all ɔːl).
+    en_app: ["long", "lɔːŋ"],  // Wiktionary (+lexibank). Same word as standard English; IPA with the row's THOUGHT vowel (small smɔːl).
+    tg: ["дароз", "daˈroz"],  // en.Wiktionary Tajik дароз 'long, tall' /daroz/ (< Classical Persian دراز); en.Wiktionary long translations (having much distance: дароз)
+    pt: ["comprido", "kõˈpɾidu"],  // en.Wiktionary comprido 'long (having great length)' /kõˈpɾi.du/ (Portugal), < Old Galician-Portuguese comprido, past participle of comprir < Latin complēre; NorthEuraLex Portuguese long comprido (same word as the Brazilian row)
+    kn: ["ಉದ್ದ", "udːa"],  // Kittel ಉದ್ದ 'height; tallness; length' with ಉದ್ದಕೂದಲು 'long hair'; Wiktionary ಉದ್ದ 'tall' (< Sanskrit ūrdhva via Indo-Aryan). Wiktionary long table has no Kannada
+    ta: ["நீளமான", "niːɭamaːna"],  // Wiktionary long trans நீளமான; entry 'long or lengthy' /niːɭɐmɑːnɐ/ (நீளம் 'length' + -ஆன)
+    te: ["పొడవైన", "poɖaʋaina"],  // Wiktionary పొడవైన 'long' (also in long trans table); Brown పొడుగు/పొడవు 'adj. High, tall, long'. Attributive like row బరువైన
+    bn: ["লম্বা", "lɔmba"],  // Wiktionary long trans লম্বা (with দীর্ঘ); Samsad (Biswas) লম্বা 'tall; lofty; long'; NorthEuraLex LONG লম্বা [lɔmba]
+    or: ["ଲମ୍ବା", "lɔmbaː"],  // Praharaj (DSAL) ଲମ୍ବା '1. Long; lengthy. … 3. Tall' (Sanskrit lamba); Wiktionary's table has the learned ଦୀର୍ଘ
   }
 };

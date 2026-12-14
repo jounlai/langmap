@@ -456,6 +456,14 @@ WORDS.fog = {
     zh_xa: "wu",
     zne: "plain",
     zu: "kungu",
+    am: "plain",
+    ms: "kabut",
+    fr_qc: "brouillard",
+    ht: "brouillard",
+    kn: "plain",
+    ta: "plain",
+    mr: "plain",
+    gu: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -877,5 +885,13 @@ WORDS.fog = {
     zh_xa: ["雾", "vu˥˥"],  // en.wiktionary Module:dialect synonyms/zh/霧 (Xi'an 霧, 霧氣 — 霧 first); en.wiktionary 霧 zh-pron (Xi'an /vu⁵⁵/); lexibank beidasinitic Xi'an 霧 vu45; lexibank liusinitic Xi'an 霧 vu44
     zne: ["ndura", "ndura"],  // Wiktionary Zande 'ndura' 'fog' (only sense; also in the fog translation table); no tones given by the source
     zu: ["inkungu", "inkuːnɡu"],  // Wiktionary Zulu 'inkungu' /ínkuːnɡú/ 'fog, mist' (first sense)
+    am: ["ጭጋግ", "tʃʼɨɡaɡ"],  // en.wiktionary Amharic ጭጋግ (tr č̣əgag) "fog"; fog translations ጭጋግ; Module:Swadesh/data/am ጭጋግ
+    ms: ["kabus", "ˈkabos"],  // en.wiktionary Malay kabus "mist" (cognate with kabut, < Proto-Malayic/Proto-Austronesian *kabut; Johor-Riau ms-IPA kabos); fog translations kabus (also kabut)
+    fr_qc: ["brouillard", "bʁujaʁ"],  // en.Wiktionary French entry brouillard 'fog' /bʁu.jaʁ/ + IE-CoR/NorthEuraLex brouillard (IDS brume; brouillard); standard French word, no regional label
+    ht: ["bouya", "buja"],  // en.Wiktionary 'fog (cloud at low altitude)' translation table: Haitian Creole bouya; from French brouillard; IPA from the phonemic spelling (Wiktionary also has labrim 'mist, fog' /labɣim/)
+    kn: ["ಮಂಜು", "maɲdʒu"],  // NorthEuraLex FOG ಮಂಜು [məŋd͡ʒu]; Kittel ಮಂಜು 'dew, fog'; kn.wikipedia article ಮಂಜು (fog). IPA as row ಮಂಜುಗಡ್ಡೆ
+    ta: ["மூடுபனி", "muːɖubani"],  // Wiktionary fog trans + entry மூடுபனி 'fog' /muːɖʊbɐniː/ (மூடு 'cover' + பனி 'dew, mist'); ta.wikipedia article மூடுபனி
+    mr: ["धुके", "dʱuke"],  // Molesworth (DSAL) धुकें (old spelling) 'A fog or mist: also haziness or haze'; mr.wikipedia article धुके (fog). IPA from spelling in row style
+    gu: ["ધુમ્મસ", "dʱumːəs"],  // Wiktionary fog trans ધુમ્મસ; GujaratiLexicon fog: ધુમ્મસ (first); gu.wikipedia article ધુમ્મસ. IPA from spelling in row style
   }
 };

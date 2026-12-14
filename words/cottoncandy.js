@@ -214,6 +214,12 @@ WORDS.cottoncandy = {
     br: "air",
     kw: "air",
     rm: "cotton",
+    en_south: "cotton",
+    en_app: "cotton",
+    en_aave: "cotton",
+    en_ie: "thread",
+    en_za: "thread",
+    gu: "cotton",
   },
   routes: {
     cotton: {"color":"#0ea5e9","emoji":"🌱","en":"cotton or cotton wool (棉花糖, algodón de azúcar, Zuckerwatte)","ja":"綿・脱脂綿（棉花糖、algodón de azúcar、Zuckerwatte）","ko":"목화·솜 (棉花糖, algodón de azúcar, Zuckerwatte)","zh":"棉花或棉絮（棉花糖、algodón de azúcar、Zuckerwatte）","yue":"棉花或者棉絮（棉花糖、algodón de azúcar、Zuckerwatte）","vi":"bông, bông gòn (棉花糖, algodón de azúcar, Zuckerwatte)","th":"ฝ้ายหรือสำลี (棉花糖, algodón de azúcar, Zuckerwatte)","id":"kapas (棉花糖, algodón de azúcar, Zuckerwatte)","hi":"कपास या रुई (棉花糖, algodón de azúcar, Zuckerwatte)","de":"Baumwolle oder Watte (棉花糖, algodón de azúcar, Zuckerwatte)","fr":"le coton ou l'ouate (棉花糖, algodón de azúcar, Zuckerwatte)","it":"il cotone o l'ovatta (棉花糖, algodón de azúcar, Zuckerwatte)","es":"el algodón (棉花糖, algodón de azúcar, Zuckerwatte)","pt":"o algodão (棉花糖, algodón de azúcar, Zuckerwatte)","ru":"хлопок или вата (棉花糖, algodón de azúcar, Zuckerwatte)","uk":"бавовна або вата (棉花糖, algodón de azúcar, Zuckerwatte)","ar":"القطن (棉花糖, algodón de azúcar, Zuckerwatte)","he":"כותנה או צמר גפן (棉花糖, algodón de azúcar, Zuckerwatte)","sw":"pamba (棉花糖, algodón de azúcar, Zuckerwatte)"},
@@ -365,5 +371,11 @@ WORDS.cottoncandy = {
     br: ["koumoul-sukr", "kũmulˈsykr"],  // Literally 'sugar clouds', as Welsh cwmwl siwgr.
     kw: ["komolen sugra", "kɔˈmɔlɛn ˈsuɡra"],  // 'Sugar cloud': komolen 'a cloud' + sugra 'sugar'.
     rm: ["vatta da zutger", "vata da tsutɕər"],  // Literally 'sugar cotton wool', as German Zuckerwatte.
+    en_south: ["cotton candy", "ˈkɑːtən kæːndi"],  // The American name, after its cotton-like look: Wiktionary cotton candy is labelled US, Canada (synonyms candy floss UK, Ireland, NZ; fairy floss Australia); as in the en_us row. IPA from the row's own cells (cotton ˈkɑːtən, TRAP æː as in black blæːk).
+    en_app: ["cotton candy", "ˈkɑːtn̩ kændi"],  // The American name, after its cotton-like look: Wiktionary cotton candy is labelled US, Canada (synonyms candy floss UK, Ireland, NZ; fairy floss Australia); as in the en_us row. IPA from the row's own cells (cotton ˈkɑːtn̩, black blæk).
+    en_aave: ["cotton candy", "ˈkɔtən kændi"],  // The American name, after its cotton-like look: Wiktionary cotton candy is labelled US, Canada (synonyms candy floss UK, Ireland, NZ; fairy floss Australia); as in the en_us row. IPA from the row's own cells (cotton ˈkɔtən, black blæk).
+    en_ie: ["candyfloss", "ˈkandiflɒs"],  // Wiktionary candy floss (/ˈkæn.di ˌflɒs/ UK) is labelled UK, Ireland, New Zealand; spun sugar likened to floss thread. IPA from the row's own cells (cat kat, dog dɒɡ).
+    en_za: ["candyfloss", "ˈkændiflɒs"],  // en.Wikipedia Cotton candy: sold 'as candy floss in the United Kingdom, Ireland, India and South Africa, and as fairy floss in Australia'; Wiktionary candy floss /ˈkæn.di ˌflɒs/ (UK), spun sugar likened to floss thread. IPA from the row's own cells (black blæk, hot hɒt).
+    gu: ["મીઠું રૂ", "miːʈʰũ ɾuː"],  // Wiktionary cotton candy (spun sugar confectionery) trans મીઠું રૂ, literally 'sweet cotton' (મીઠું 'sweet' + રૂ 'cotton'). IPA from spelling
   },
 };

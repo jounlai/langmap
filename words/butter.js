@@ -667,6 +667,8 @@ WORDS.butter = {
     aiw: "plain",
     mkz: "manteca",
     alq: "fat",
+    es_gt: "manteca",
+    nan: "fat",
   },
   routes: {
     butyrum: {"color":"#d97706","emoji":"🐄","en":"Greek βούτυρον 'cow cheese' (butter, beurre, バター)","ja":"ギリシャ語 βούτυρον「牛のチーズ」（butter, beurre, バター）","ko":"그리스어 βούτυρον '소의 치즈' (butter, beurre, バター)","zh":"希腊语 βούτυρον“牛的奶酪”（butter、beurre、バター）","yue":"希臘文 βούτυρον「牛嘅芝士」（butter、beurre、バター）","vi":"tiếng Hy Lạp βούτυρον 'pho mát bò' (butter, beurre, バター)","th":"กรีก βούτυρον 'ชีสวัว' (butter, beurre, バター)","id":"Yunani βούτυρον 'keju sapi' (butter, beurre, バター)","hi":"यूनानी βούτυρον 'गाय का पनीर' (butter, beurre, バター)","de":"griechisch βούτυρον „Kuhkäse“ (butter, beurre, バター)","fr":"le grec βούτυρον « fromage de vache » (butter, beurre, バター)","it":"il greco βούτυρον «formaggio di vacca» (butter, beurre, バター)","es":"el griego βούτυρον «queso de vaca» (butter, beurre, バター)","pt":"o grego βούτυρον «queijo de vaca» (butter, beurre, バター)","ru":"греческое βούτυρον «коровий сыр» (butter, beurre, バター)","uk":"грецьке βούτυρον «коров'ячий сир» (butter, beurre, バター)","ar":"اليونانية βούτυρον «جبن البقر» (butter, beurre, バター)","he":"היוונית βούτυρον „גבינת פרה” (butter, beurre, バター)","sw":"Kigiriki βούτυρον 'jibini la ng'ombe' (butter, beurre, バター)"},
@@ -1275,5 +1277,7 @@ WORDS.butter = {
     aiw: ["giini", "ɡiːni"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     mkz: ["mantega", "manteɡa"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     alq: ["tòdòsh-pimide", "toːdoːʃpimide"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
+    es_gt: ["mantequilla", "manteˈkiʝa"],  // en.Wiktionary mantequilla 'butter' /manteˈkiʝa/, diminutive of manteca, no regional label; the 'butter' translation table tags manteca only for Argentina, Paraguay and Uruguay
+    nan: ["牛油", "ɡu˨˦ iu˨˦"],  // en.wiktionary Module:dialect synonyms/zh/奶油 'butter' (Xiamen, Quanzhou, Zhangzhou 牛油); 教育部臺灣台語常用詞辭典 牛油 gû-iû (臺華共同詞); en.wiktionary 牛油 zh-pron (Hokkien gû-iû, Taipei /ɡu²⁴⁻¹¹ iu²⁴/, citation tones kept). Literally 'cow oil', as the yue row's 牛油
   },
 };

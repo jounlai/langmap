@@ -477,6 +477,13 @@ WORDS.fruit = {
     zh_wenyan_edu: "guo",
     zh_xa: "guo",
     zu: "plain",
+    ha: "plain",
+    ku: "fakiha",
+    tk: "mewag",
+    yue: "guo",
+    nan: "guo",
+    cdo: "guo",
+    my: "sej",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -921,5 +928,12 @@ WORDS.fruit = {
     zh_wenyan_edu: ["果", "kʷɔː˧˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Classical 果); en.wiktionary 果 zh-pron (Guangzhou–HK /kʷɔː³⁵/ (first); first gloss 'fruit')
     zh_xa: ["水果", "fei˥˧ kuo˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Xi'an 水果, 鮮果 — 水果 first); lexibank beidasinitic Xi'an 水果 fei53 kuo53; lexibank liusinitic Xi'an 水果; en.wiktionary 水果 zh-pron (Xi'an /fei⁵³⁻²¹ kuo⁵³/, citat
     zu: ["isithelo", "isitʰeːlo"],  // Wiktionary Zulu 'isithelo' /isítʰeːlo/ 'fruit; product, result' (first sense fruit)
+    ha: ["ʼyar itace", "ʔjár ítàːtʃéː"],  // WOLD Hausa ’yár̃ ítàacée "the fruit" (lit. daughter of the tree; itace = KraftChadic itā̀cē "tree"); IDS and Module:Swadesh/data/ha plural ’ya’yan itace
+    ku: ["fêkî", "feːˈkiː"],  // en.Wiktionary Northern Kurdish fêkî 'fruit (part of plant)' /feːˈkiː/, borrowed from Arabic فاكهة fākiha (mêwe /meːˈwɛ/ is a synonym)
+    tk: ["miwe", "miˈwe"],  // en.Wiktionary Turkmen miwe 'fruit' (borrowed from Persian میوه); en.Wiktionary fruit translations (food: miwe, iýmiş); Robbeets Altaic (lexibank) Turkmen 'fruit' iymiš, miwe; IPA from spelling, row style
+    yue: ["生果", "saːŋ˥ kʷɔː˧˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Guangzhou 生果 first, 水果; Hong Kong 生果 first, 水果); lexibank beidasinitic Guangzhou 'fruit' ʃaŋ53 kwɔ35; en.wiktionary 生果 zh-pron (Cantonese saang1 gwo2 /saːŋ⁵⁵ kʷɔː³⁵/)
+    nan: ["果子", "ke˥˧ tsi˥˧"],  // 教育部臺灣台語常用詞辭典 果子 kué-tsí/ké-tsí 水果 (listed first for 華語 水果); en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Xiamen 果子; Taipei, Kaohsiung, Tainan 水果, 果子); en.wiktionary 果子 zh-pron (Hokkien ké-chí, Taipei /ke⁵³⁻⁴⁴ t͡si⁵³/, citation tones kept)
+    cdo: ["果子", "kuo˧˧ tsi˧˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Fuzhou 果子 first, 水果); lexibank liusinitic (Liu et al. 2007) Fuzhou 'fruit' 果子 kuo32 ʒi32 (ʒ the sandhi of ts); lexibank beidasinitic Fuzhou 'fruit' kuɔ31 tsi31; upper-rising tone written ˧˧ as the row's 倒 to˧˧
+    my: ["အသီး", "ʔəθí"],  // en.wiktionary Burmese "အသီး" n. fruit (seed-bearing part of a plant), /ʔəθí/; fruit (part of plant) translation table အသီး first, also သစ်သီး; en.wiktionary သီး Etym. 1 from Proto-Sino-Tibetan *səj 'fruit' (အ- nominal prefix)
   }
 };

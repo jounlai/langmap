@@ -523,6 +523,15 @@ WORDS.sit = {
     zh_zz: "zuo",
     zu: "jikada",
     zza: "plain",
+    sw: "jikada",
+    he: "plain",
+    tg: "sed",
+    pt_br: "sed",
+    pa: "upavis",
+    kn: "plain",
+    te: "plain",
+    or: "plain",
+    si: "plain",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1014,5 +1023,14 @@ WORDS.sit = {
     zh_zz: ["坐", "tsuo˧˩˨"],  // Wiktionary + MCPDict.
     zu: ["ukuhlala", "ukuɬala"],  // Wiktionary.
     zza: ["niştiş", "ˈniʃtiʃ"],  // Wiktionary (translation table).
+    sw: ["kukaa", "kuˈkaa"],  // en.Wiktionary Swahili kaa (Etym. 2 verb, 1st gloss "to sit"; < Proto-Sabaki *-i̧kala, cognate Zulu -hlala, Kikuyu -ikara) and infinitive page kukaa; sit translations kukaa; WOLD Swahili -kaa "to sit"
+    he: ["לשבת", "laˈʃevet"],  // en.wiktionary Hebrew יָשַׁב /jaˈʃav/ "to sit" (infinitive given as לָשֶׁבֶת); sit translations יָשַׁב; NorthEuraLex ישב [jaʃav]. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    tg: ["нишастан", "niʃasˈtan"],  // en.Wiktionary Tajik нишастан 'to sit' /niʃastan/ (< Classical Persian نشستن, PIE *sed- as Persian row); en.Wiktionary sit translations (Tajik нишастан); verb stress as row
+    pt_br: ["sentar-se", "sẽˈtaʁsi"],  // en.Wiktionary sentar '(reflexive) to sit' /sẽˈta(ʁ)/ (Brazil); NorthEuraLex sit down sentar-se; same reflexive form as the Portuguese row's sentar-se and this row's deitar-se /dejˈtaʁsi/
+    pa: ["ਬੈਠਣਾ", "bɛːʈʰəɳaː"],  // Wiktionary ਬੈਠਣਾ 'to sit down' (from Prakrit uvaviṭṭha 'seated'); Maya Singh ਬੈਠਣਾ 'To sit down, to sit'; same word as Urdu بیٹھنا. IPA from spelling in row style (ਵੇਖਣਾ ʋeːkʰəɳaː)
+    kn: ["ಕೂರು", "kuːɾu"],  // Wiktionary ಕೂರು 'to sit' /kuːɾu/ (cognate Telugu కూర్చొను); Kittel ಕುಳಿರ್ = ಕೂರ್ 'to sit down'
+    te: ["కూర్చొను", "kuːɾtʃonu"],  // Wiktionary కూర్చొను 'to sit down, be seated' /kuːɾt͡ɕonu/; Brown కూర్చుండు 'To sit, sit down'; NorthEuraLex SIT కూర్చుండు
+    or: ["ବସିବା", "bɔsibaː"],  // Wiktionary ବସିବା 'to sit' /bɔsiba/; Praharaj ବସିବା '1. To sit; to take one's seat'. Family as row-mate Bengali বসা
+    si: ["ඉඳගන්නවා", "iⁿdəɡanːəʋaː"],  // Carter (DSAL) ඉඳගන්නවා 'v. to sit down, take a seat' (honorific වාඩිවෙනවා). IPA from spelling in row style (prenasalised ඳ as row හොඳ hoⁿdə)
   }
 };

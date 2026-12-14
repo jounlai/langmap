@@ -363,6 +363,23 @@ WORDS.spit = {
     zh_sc: "tu",
     zh_tw: "tu",
     zu: "plain",
+    he: "plain",
+    mn: "plain",
+    ug: "tupkur",
+    ku: "plain",
+    tk: "tupkur",
+    tt: "tupkur",
+    uz: "tupkur",
+    es_an: "spuo",
+    ht: "craccare",
+    yue: "tu",
+    lo: "plain",
+    vi: "plain",
+    vi_c: "plain",
+    vi_s: "plain",
+    kn: "plain",
+    bn: "plain",
+    si: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -686,5 +703,22 @@ WORDS.spit = {
     zh_sc: ["吐", "tʰu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/吐 (Chengdu 吐); lexibank liusinitic Chengdu 'spit' 吐 tʰu53; en.wiktionary 吐 zh-pron (Chengdu tǔ /tʰu⁵³/)
     zh_tw: ["吐", "tʰu˨˩˦"],  // WOLD tu3/tu4 'to spit'; en.wiktionary Module:dialect synonyms/zh/吐 (Taiwan 吐); en.wiktionary 吐 zh-pron (Standard tǔ /tʰu²¹⁴/, first gloss 'to spit; to spew from the mouth')
     zu: ["ukufela", "ukufela"],  // Wiktionary Zulu '-fela' 'to spit; to condemn; to despise' (first sense spit; also in the spit translation table); infinitive uku- as the row's ukudla
+    he: ["לירוק", "liˈʁok"],  // en.wiktionary spit translations Hebrew יָרַק (yarak) "to spit"; saliva רוק (rok); infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    mn: ["нулимах", "nʊɮiməx"],  // en.Wiktionary spit translations (Mongolian нулимах); Robbeets Altaic (lexibank) Khalkha 'spit' nulim-; IPA from spelling, row style (сэлэх seɮəx)
+    ug: ["تۈكۈرمەك", "tykyrˈmɛk"],  // en.Wiktionary spit translations (Uyghur تۈكۈرمەك); Savelyev Turkic (lexibank) Uyghur 'spit' tükür (nadzip1968); IPA row style (ئىچمەك itʃˈmɛk)
+    ku: ["tif kirin", "tɪf kɪˈɾɪn"],  // en.Wiktionary spit translations (to evacuate saliva from the mouth: Northern Kurdish tif kirin; tif 'saliva'); kirin /kɪˈɾɪn/ as row; IPA per row
+    tk: ["tüýkürmek", "tyjkyrˈmek"],  // en.Wiktionary spit translations (Turkmen: tüýkürmek); Savelyev Turkic (lexibank) Turkmen 'spit' tüykür [tyjkyr]; Robbeets Altaic (lexibank) tüykür; IPA row style (içmek itʃˈmek)
+    tt: ["төкерү", "tøkeˈry"],  // Savelyev Turkic (lexibank) Tatar 'spit' töker (dmitrijev1955); Robbeets Altaic (lexibank) töker; verbal noun in -ү as row (эчү eˈtɕy)
+    uz: ["tupurmoq", "tupurˈmɒq"],  // en.Wiktionary spit translations (Uzbek tupurmoq); Savelyev Turkic (lexibank) Uzbek 'spit' tupur; Robbeets Altaic (lexibank) tupur; IPA row style
+    es_an: ["escupir", "ehkuˈpih"],  // en.Wiktionary escupir 'to spit' /eskuˈpiɾ/; IDS/Sabor escupir; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style (coda s and final r as in the row's este /ˈehte/, volar /boˈlah/)
+    ht: ["krache", "kɣaʃe"],  // English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) and English/Haitian Creole Medical Dictionary (Educa Vision, 2000; archive.org diksyone-medikal) 'spit: krache'; from French cracher; IPA from the phonemic spelling (r as ɣ, as in the row's grenn /ɡɣɛ̃n/)
+    yue: ["吐", "tʰou˧"],  // en.wiktionary Module:dialect synonyms/zh/吐 'to spit' (Guangzhou 吐, 𦧲; Hong Kong 吐, 𦧲 — 吐 first); lexibank liusinitic (Liu et al. 2007) Guangzhou 'spit' 吐 tʰou33; en.wiktionary 吐 zh-pron (Cantonese tou3 /tʰou̯³³/)
+    lo: ["ຖົ່ມ", "tʰom˧"],  // SEAlang Lao dictionary ຖົ່ມ tʰōm v. spit ('to spit, to spit out'; ຖົ່ມນ້ຳລາຽ 'spit; salivate'); mid tone written ˧ as the row's ດື່ມ dɯːm˧. Same word as Thai ถ่ม. The spit table gives ຂາກ, ຄາຍ, ຖຸຽ; ABVD Lao gives ຄາຍ kʰáːy (also 'vomit')
+    vi: ["nhổ", "ɲo˧˩˧"],  // English Wiktionary "nhổ" Etym. 1 v. to spit, to spit out, Hà Nội [ɲo˧˩] (hỏi written ˧˩˧ as the row's quả); spit (expectorate) translation table nhổ, khạc nhổ. ABVD Vietnamese gives khạc, phun
+    vi_c: ["nhổ", "ɲow˧˩˨"],  // English Wiktionary "nhổ" Etym. 1 to spit, to spit out, Huế [ɲow˧˨] (hỏi written ˧˩˨ as the row's rửa); no regional label on the word
+    vi_s: ["nhổ", "ɲow˨˩˦"],  // English Wiktionary "nhổ" Etym. 1 to spit, to spit out, Saigon [ɲow˨˩˦]; no regional label on the word
+    kn: ["ಉಗುಳು", "uɡuɭu"],  // Wiktionary ಉಗುಳು 'spit, saliva'; Kittel ಉಗುೞು (old spelling) glossed by Sanskrit niṣṭhīva 'spitting'. IPA from spelling
+    bn: ["থুতু ফেলা", "tʰutu pʰæla"],  // Samsad (Biswas) থুতু 'spittle; saliva … থুতু ফেলা v. to spit'; Wiktionary থুতু 'spit' /t̪ʰut̪u/ (onomatopoeic, Sanskrit thūthū). IPA from Wiktionary in row style
+    si: ["කෙළ ගහනවා", "kelə ɡahənəʋaː"],  // Carter (DSAL) කෙල ගසනවා, කෙල ගහනවා 'v. to spit, expectorate' (also written කෙළ ගසනවා in its glosses). IPA from spelling in row style
   }
 };

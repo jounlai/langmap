@@ -538,6 +538,11 @@ WORDS.breast = {
     zh_wh: "nai",
     zh_xa: "nai",
     zu: "ibeede",
+    ceb: "susu",
+    sr: "plain",
+    hr: "plain",
+    tt: "emcek",
+    pa: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1050,5 +1055,10 @@ WORDS.breast = {
     zh_wh: ["奶", "nai˦˨"],  // Wiktionary dial-syn 乳房.
     zh_xa: ["奶头", "næ˥˧ tʰɤu"],  // Wiktionary dial-syn 乳房 + MCPDict 西安.
     zu: ["ibele", "iɓele"],  // en.wiktionary ibele (Zulu); grollemundbantu S42.
+    ceb: ["suso", "ˈsuso"],  // ABVD Cebuano (#153) suso (also tutoy) "breast"; same word as Tagalog suso (Austronesian *susu "breast, milk"); IPA as the Tagalog row's suso ˈsuso
+    sr: ["дојка", "dôːjka"],  // en.Wiktionary Serbo-Croatian entry dojka / дојка /dôːjka/ 'breast (female organ)', the specific word, as in row mk дојка; grudi /ɡrûːdi/ is 'chest, breast, bosom' and sisa somewhat vulgar
+    hr: ["dojka", "dôːjka"],  // en.Wiktionary Serbo-Croatian entry dojka /dôːjka/ 'breast (female organ)', the specific word (grudi /ɡrûːdi/ 'thorax, chest, breast'; NorthEuraLex Croatian prsa 'chest/breast')
+    tt: ["имчәк", "imˈtɕæk"],  // NorthEuraLex Tatar 'breast' имчәк [imtɕæk] (also күкрәк 'chest'); en.Wiktionary breast translations (milk-producing organ: ими)
+    pa: ["ਛਾਤੀ", "tʃʰaːtiː"],  // Maya Singh, The Panjabi Dictionary (DSAL) ਛਾਤੀ 'The breast; the paps; the teats; the dugs'. IPA from spelling in row style
   }
 };

@@ -409,6 +409,20 @@ WORDS.bark = {
     zh_xa: "shupi",
     zne: "plain",
     zu: "plain",
+    am: "plain",
+    id: "plain",
+    tl: "plain",
+    sq: "plain",
+    ku: "plain",
+    tg: "plain",
+    uz: "plain",
+    es_an: "cortex",
+    fr_qc: "scortea",
+    lo: "plain",
+    bn: "plain",
+    gu: "plain",
+    te: "plain",
+    or: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -777,5 +791,19 @@ WORDS.bark = {
     zh_xa: ["树皮", "fu˥˥ pʰi˨˦"],  // Wiktionary 樹皮 Xi'an /fu⁵⁵ pʰi²⁴/; dial-syn Xi'an 樹皮; liusinitic
     zne: ["fuge", "fuɡe"],  // Wiktionary bark translation table, "exterior covering of a tree" (Zande) fuge
     zu: ["igxolo", "iːᶢǁʱoːlo"],  // Wiktionary igxolo "bark (of a tree)" /îːᶢǁʱôːlo/ (translation table also lists ixolo; grollemundbantu S42 ílixôlo)
+    am: ["ቅርፊት", "kʼɨrfit"],  // en.wiktionary Amharic ቅርፊት "bark (of a tree); scales" (1st gloss); Module:Swadesh/data/am ቅርፊት (bark translations also ልጥ, no entry)
+    id: ["kulit kayu", "ˈkulit ˈkaju"],  // WOLD Indonesian kulit kayu "the bark"; en.wiktionary bark translations kulit pohon, pepagan (Module:Swadesh/data/id pepagan); kulit "skin" + kayu "wood", IPA from the Wiktionary entries kulit /ˈkulit/, kayu /ˈkaju/
+    tl: ["balat ng kahoy", "baˈlat naŋ ˈkahoj"],  // en.wiktionary bark translations (exterior covering of a tree): Tagalog balat ng kahoy (also balatkahoy, a neologism); Tagalog balát (tl-pr balát) "skin; … bark (of a tree)" + kahoy "wood" (tl-pr penult stress); Module:Swadesh/data/tl balat
+    sq: ["lëvore", "ləvɔɾɛ"],  // en.Wiktionary 'bark' translations (exterior covering of a tree: lëvore) + Albanian entry lëvore 'rind, peel', from PIE *lep- 'to peel' (compare Latin liber 'bark'); NorthEuraLex bark = lëvore ləvɔɾɛ; IE-CoR lëvore
+    ku: ["qaqil", "qɑːˈqɪl"],  // NorthEuraLex Northern Kurdish 'bark (of tree)' qaqil [qaqəl]; IPA per row
+    tg: ["пӯстлох", "pɵstˈlox"],  // en.Wiktionary Tajik пӯстлох 'bark, rind' /pɵstlox/ (borrowed from Uzbek poʻstloq); en.Wiktionary bark translations (exterior covering of a tree: пӯст, қишр, пӯстлох); final stress as row
+    uz: ["poʻstloq", "postˈlɒq"],  // en.Wiktionary bark translations (exterior covering of a tree: poʻstloq, poʻst, qobiq); Robbeets Altaic (lexibank) Uzbek 'bark' pọst(lɔḳ); IPA row style (koʻrmoq korˈmɒq)
+    es_an: ["corteza", "koɾˈtesa"],  // en.Wiktionary corteza 'bark (of a tree)' /koɾˈteθa/, /koɾˈtesa/ (seseo); NorthEuraLex corteza; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style (seseo as in the row's ceniza /seˈnisa/)
+    fr_qc: ["écorce", "ekɔʁs"],  // en.Wiktionary écorce 'bark (of a tree)' /e.kɔʁs/, < Latin scortea; IDS, IE-CoR, NorthEuraLex écorce (standard French word, no regional label)
+    lo: ["ເປືອກໄມ້", "pɯːə̯k˧˩ maj˥˨"],  // SEAlang Lao dictionary ເປືອກໄມ້ pɨ̏aːk mȃy n. bark of a tree; ໄມ້ maj˥˨ as in the row's ດອກໄມ້; ເອືອ written ɯːə̯ as the row's ເລືອດ. Same word as Thai เปลือกไม้
+    bn: ["ছাল", "tʃʰal"],  // Wiktionary bark (exterior covering of a tree) trans ছাল; Samsad (Biswas) ছাল '… skin; hide; bark (of trees)'
+    gu: ["છાલ", "tʃʰaːl"],  // GujaratiLexicon bark: 'ઝાડની છાલ' (bark of a tree); same word as Hindi छाल. IPA from spelling
+    te: ["బెరడు", "beɾaɖu"],  // Brown's Telugu-English Dictionary (DSAL) బెరడు 'the bark of a tree, చెట్టుపట్ట'; NorthEuraLex BARK చెట్టుపట్ట (the gloss word). IPA from spelling in row style
+    or: ["ବକଳ", "bɔkɔɭɔ"],  // Praharaj (Purnnachandra Odia Bhashakosha, DSAL) ବକଳ 'Bark of a tree' (< Sanskrit valkala, Prakrit vakkala); ଛାଲି also 'bark of a tree' there. IPA from spelling as row (ବେକ bekɔ)
   }
 };

@@ -441,6 +441,33 @@ WORDS.rope = {
     zh_tw: "sheng",
     zh_xa: "sheng",
     zu: "plain",
+    ceb: "lubid",
+    pl: "plain",
+    uk: "plain",
+    cs: "plain",
+    sk: "plain",
+    da: "plain",
+    no: "plain",
+    mn: "plain",
+    ug: "plain",
+    ku: "plain",
+    az: "plain",
+    tk: "plain",
+    tt: "plain",
+    uz: "plain",
+    es_mx: "mecatl",
+    es_ve: "mecatl",
+    es_gt: "mecatl",
+    ht: "chorda",
+    kn: "plain",
+    ml: "plain",
+    mr: "plain",
+    gu: "plain",
+  },
+  family2: {
+    es_mx: "chorda",
+    es_ve: "chorda",
+    es_gt: "chorda",
   },
   routes: {
     raipaz: {"color":"#2563eb","emoji":"🪢","en":"Proto-Germanic *raipaz (rope, rep, reipi)","ja":"ゲルマン祖語 *raipaz (rope, rep, reipi)","ko":"게르만 조어 *raipaz (rope, rep, reipi)","zh":"原始日耳曼语 *raipaz (rope, rep, reipi)","yue":"原始日耳曼語 *raipaz (rope, rep, reipi)","vi":"tiếng German nguyên thủy *raipaz (rope, rep, reipi)","th":"ภาษาเจอร์แมนิกดั้งเดิม *raipaz (rope, rep, reipi)","id":"Proto-Jermanik *raipaz (rope, rep, reipi)","hi":"आदि-जर्मनिक *raipaz (rope, rep, reipi)","de":"urgermanisch *raipaz (rope, rep, reipi)","fr":"le proto-germanique *raipaz (rope, rep, reipi)","it":"il protogermanico *raipaz (rope, rep, reipi)","es":"el protogermánico *raipaz (rope, rep, reipi)","pt":"o protogermânico *raipaz (rope, rep, reipi)","ru":"прагерманское *raipaz (rope, rep, reipi)","uk":"прагерманське *raipaz (rope, rep, reipi)","ar":"الجرمانية الأم *raipaz (rope، rep، reipi)","he":"הפרוטו-גרמאנית *raipaz (rope, rep, reipi)","sw":"Kijerumani asilia *raipaz (rope, rep, reipi)"},
@@ -848,5 +875,27 @@ WORDS.rope = {
     zh_tw: ["繩子", "ʂəŋ˧˥ tsɨ"],  // lexibank beidasinitic (Beijing Univ. Hanyu fangyan cihui) Beijing 繩子 ʂəŋ35 tsɿ0; en.wiktionary Module:dialect synonyms/zh/繩子 (Beijing 繩子; Taiwan 繩子); en.wiktionary 繩子 zh-pron (Standard shéngzi); WOLD 
     zh_xa: ["绳子", "ʂəŋ˨˦ tsɿ"],  // lexibank beidasinitic (Beijing Univ. Hanyu fangyan cihui) Xi'an 繩子 ʂəŋ24 tsɿ0; en.wiktionary Module:dialect synonyms/zh/繩子 (Xi'an 繩子); Liu has bare 繩
     zu: ["intambo", "intambo"],  // en.Wiktionary Zulu entry "intambo" (rope, cord; string, thread)
+    ceb: ["lubid", "ˈlubid"],  // en.wiktionary Cebuano lubid "rope" (< Proto-Philippine *lúbid); rope translations lubid; ABVD Cebuano (#153) písi "rope" (string, not taken)
+    pl: ["lina", "ˈlina"],  // en.Wiktionary 'rope' translations (thick, strong string: lina, sznur) + Polish entry lina /ˈli.na/ 'line, rope, cord', borrowed from Middle High German līne
+    uk: ["мотузка", "moˈtuzkɐ"],  // en.Wiktionary 'rope' translations (вірьовка, мотузка, шворка, верве́чка) + Ukrainian entry мотузка [moˈtuzkɐ] 'rope', from Proto-Slavic *motovǫzъ; chosen over вірьовка, which Wiktionary marks as borrowed from Russian верёвка
+    cs: ["lano", "ˈlano"],  // en.Wiktionary 'rope' translations (thick, strong string: lano) + Czech entry lano [ˈlano] 'rope, cable', from Middle High German lanne; provaz [ˈprovas] 'rope, cord' is the thinner cord
+    sk: ["lano", "ˈlanɔ"],  // en.Wiktionary 'rope' translations (thick, strong string: lano) + Slovak entry lano /ˈɫanɔ/ 'rope, cable', from Middle High German lanne; l as in the row's popol
+    da: ["tov", "tˢɒw"],  // en.Wiktionary 'rope' translations (tov, reb) + Danish entry tov /tɔv/ [tˢɒw] 'rope', from Old Norse tog, taug (Proto-Germanic *taugō); reb has no Danish entry to give its pronunciation
+    no: ["tau", "tæʉ̯"],  // en.Wiktionary 'rope' translations (Bokmål tau, rep, reip) + Bokmål entry tau /tæʉ̯/ 'a rope', from Danish toug, Old Norse tog; rep has no pronunciation in its entry
+    mn: ["олс", "ɔɮs"],  // en.Wiktionary Mongolian олс 'hemp, rope, chain' (script ᠣᠯᠤᠰᠤ as mn_cn row); en.Wiktionary rope translations (Mongolian олс); IPA from spelling, row style (халуун xaɮʊːŋ)
+    ug: ["ئارقان", "ɑrˈqɑn"],  // en.Wiktionary Uyghur ئارقان 'lasso, rope' /ʔɑrqɑn/; en.Wiktionary rope translations (ئارقان, ئارغامچا)
+    ku: ["ben", "bɛn"],  // en.Wiktionary Northern Kurdish ben 'string, rope'; en.Wiktionary rope translations (Northern Kurdish ben, benik); IPA per row
+    az: ["kəndir", "cænˈdiɾ"],  // en.Wiktionary Azerbaijani kəndir 'rope, cord, string'; en.Wiktionary rope translations (kəndir); Savelyev Turkic (lexibank) 'rope' ip, kändir; IPA from spelling, row style (yemək jeˈmæc)
+    tk: ["ýüp", "jyp"],  // en.Wiktionary rope translations (Turkmen: tanap, ýüp); Savelyev Turkic (lexibank) Turkmen 'rope' yüp [jyp]; Robbeets Altaic (lexibank) yüp
+    tt: ["бау", "baw"],  // en.Wiktionary Tatar бау 'rope, line' (< Proto-Turkic *bā- 'to bind'); Savelyev Turkic (lexibank) Tatar 'rope' baw
+    uz: ["arqon", "arˈqɒn"],  // en.Wiktionary rope translations (Uzbek: arqon, argʻamchi); Savelyev Turkic (lexibank) Uzbek 'rope' arḳɔn; Robbeets Altaic (lexibank) arḳɔn; IPA row style
+    es_mx: ["mecate / cuerda", "meˈkate / ˈkweɾða"],  // en.Wiktionary mecate 'rope, cord' (tagged Central America, Mexico, Philippines, Venezuela) /meˈkate/, borrowed from Nahuatl mecatl; Diccionario de americanismos mecate I.1 'soga o cuerda hecha de fibra natural' (Mx, Gu, Ve and others); cuerda is the pan-Hispanic word (en.Wiktionary cuerda /ˈkweɾda/, IDS cuerda)
+    es_ve: ["mecate / cuerda", "meˈkate / ˈkweɾða"],  // en.Wiktionary mecate 'rope, cord' (tagged Central America, Mexico, Philippines, Venezuela) /meˈkate/, borrowed from Nahuatl mecatl; Diccionario de americanismos mecate I.1 'soga o cuerda hecha de fibra natural' (Mx, Gu, Ve and others); cuerda is the pan-Hispanic word (en.Wiktionary cuerda /ˈkweɾda/, IDS cuerda)
+    es_gt: ["mecate / cuerda", "meˈkate / ˈkweɾða"],  // en.Wiktionary mecate 'rope, cord' (tagged Central America, Mexico, Philippines, Venezuela) /meˈkate/, borrowed from Nahuatl mecatl; Diccionario de americanismos mecate I.1 'soga o cuerda hecha de fibra natural' (Mx, Gu, Ve and others); cuerda is the pan-Hispanic word (en.Wiktionary cuerda /ˈkweɾda/, IDS cuerda)
+    ht: ["kòd", "kɔd"],  // English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'rope: kòd' (My First English-Haitian Creole Illustrated Dictionary (Educa Vision, 2017; archive.org 1st-diksyone) prints kod); Haitian Wikipedia article Kòd (= en Rope); from French corde; IPA from the phonemic spelling
+    kn: ["ಹಗ್ಗ", "haɡːa"],  // Wiktionary rope trans ಹಗ್ಗ; Kittel ಹಗ್ಗ 2 'a rope' (Tbh. of pragraha)
+    ml: ["കയർ", "kajaɾ"],  // Wiktionary കയർ 'coir; thick rope' /kɐjɐr/ (compare Tamil கயிறு)
+    mr: ["दोरी", "doɾiː"],  // Wiktionary rope trans दोरी; Berntsen दोरी 'rope, clothesline'; Molesworth दोरी 'A string, cord, or small rope'
+    gu: ["દોરડું", "doɾɖũ"],  // Wiktionary rope trans દોરડું; GujaratiLexicon rope: 'રાંઢું, દોરડું …'. IPA from spelling
   }
 };

@@ -380,6 +380,17 @@ WORDS.round = {
     zh_wenyan_edu: "yuan",
     zh_wh: "yuan",
     zh_xa: "yuan",
+    sw: "plain",
+    ceb: "plain",
+    mn: "plain",
+    kk: "plain",
+    ku: "plain",
+    az: "plain",
+    uz: "plain",
+    es_an: "rotundus",
+    kn: "plain",
+    ta: "plain",
+    ml: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -719,5 +730,16 @@ WORDS.round = {
     zh_wenyan_edu: ["圓", "jyːn˨˩"],  // Wiktionary Module:dialect synonyms/zh/圓 Classical 圓 (first); Cantonese reading Wiktionary 圓 /jyːn²¹/
     zh_wh: ["圆", "yɛn˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/圓 Wuhan 圓 (first); reading MCPDict 武汉 圓 yɛn 213
     zh_xa: ["圆", "yæ̃˨˦"],  // Wiktionary Module:dialect synonyms/zh/圓 Xi'an 圓; liusinitic/beidasinitic Xi'an yæ̃²⁴
+    sw: ["mviringo", "mviˈriŋɡo"],  // WOLD Swahili mviringo (also duara) "round"; en.Wiktionary Swahili mviringo "sphere; a circular or round shape"
+    ceb: ["lingin", "ˈliŋin"],  // en.wiktionary Cebuano lingin "a circle; circular; round"
+    mn: ["дугуй", "tʊɢʊi"],  // NorthEuraLex Mongolian 'round' дугуй [tʊɢʊi] (also дугариг); en.Wiktionary Mongolian дугуй 'circle'
+    kk: ["домалақ", "domɑˈlɑq"],  // en.Wiktionary Kazakh домалақ 'round, spherical'; NorthEuraLex Kazakh 'round' домалақ [domɑlɑq]; Savelyev Turkic (lexibank) domalaḳ; final stress as row
+    ku: ["gilover", "ɡɪloːˈvɛɾ"],  // NorthEuraLex Northern Kurdish 'round' gilover [ɡəlovɛr]; en.Wiktionary round translations (circular: giloverr); IPA per row
+    az: ["yumru", "jumˈɾu"],  // en.Wiktionary Azerbaijani yumru adj 'round'; en.Wiktionary round translations (circular: yumru); Savelyev Turkic (lexibank) yumru, dövreli; IPA from spelling, row style
+    uz: ["yumaloq", "jumaˈlɒq"],  // en.Wiktionary round translations (circular: yumaloq); NorthEuraLex Uzbek 'round' yumaloq [jumalɒq]; Savelyev Turkic (lexibank) yumalɔḳ
+    es_an: ["redondo", "reˈðondo"],  // en.Wiktionary redondo 'round' [reˈð̞õn̪.d̪o]; NorthEuraLex round redondo; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style
+    kn: ["ದುಂಡು", "duɳɖu"],  // Kittel ದುಂಡು (ದುಣ್ಡು) 'roundness; … that is round' (= Sanskrit vartula); NorthEuraLex ROUND has only learned ವರ್ತುಳ. IPA from spelling
+    ta: ["உருண்டையான", "uɾuɳɖaijaːna"],  // NorthEuraLex ROUND உருண்டையான [uɾuɳʈʌijɑːnʌ]. Attributive in -ஆன like row கனமான
+    ml: ["ഉരുണ്ട", "uɾuɳɖa"],  // Wiktionary ഉരുണ്ട 'round' /uɾuɳɖɐ/; NorthEuraLex ROUND has the phrase വട്ടത്തിലുള്ള 'in a circle'
   }
 };

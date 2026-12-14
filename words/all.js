@@ -404,6 +404,27 @@ WORDS.all = {
     yo: "plain",
     zdj: "plain",
     zh_wenyan_edu: "plain",
+    ar: "kull",
+    sq: "plain",
+    tr: "plain",
+    ky: "plain",
+    kk: "plain",
+    ku: "hamag",
+    az: "plain",
+    tk: "hamag",
+    uz: "plain",
+    pt: "totus",
+    pt_br: "totus",
+    es_an: "totus",
+    fr_qc: "totus",
+    zh: "plain",
+    zh_tw: "plain",
+    yue: "plain",
+    nan: "plain",
+    cdo: "plain",
+    km: "plain",
+    gu: "plain",
+    pa: "sarwas",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -768,5 +789,26 @@ WORDS.all = {
     yo: ["gbogbo", "ɡ͡boɡ͡bo"],  // Wiktionary yo "gbogbo" (all, everything, everyone) /ɡ͡bō.ɡ͡bō/; en "all" table
     zdj: ["pia", "pia"],  // Wiktionary en "all" translation table: Ngazidja Comorian pia
     zh_wenyan_edu: ["皆", "kaːi˥"],  // Wiktionary Module:dialect synonyms/zh/都 ('all; both') Classical 皆 (first); Wiktionary 皆 'all; every' (literary); Cantonese /kaːi̯⁵⁵/
+    ar: ["كل", "kull"],  // en.wiktionary Arabic كُلّ "each; every; whole, all (with following definite noun)"; all translations كُلّ (also جَمِيع); Module:Swadesh/data/ar كُلّ
+    sq: ["gjithë", "ˈɟiθə"],  // en.Wiktionary 'all' translations (every individual of the given class: gjithë) + Albanian entry gjithë /ˈɟʝiθə/ (Tosk) 'all, all of, the whole', from Proto-Albanian *semdza (PIE *sem-); gj = [ɟ] as in the row's gji, gjak
+    tr: ["bütün / tüm", "byˈtyn / tym"],  // en.Wiktionary all translations (every individual of the class): bütün, tüm; en.Wiktionary bütün (determiner, 2. all; Turkish has no separate 'whole' word, bütün covers both) and tüm (adj, 2. all) /tym/; final stress as row
+    ky: ["баары", "bɑːˈrɯ"],  // en.Wiktionary Kyrgyz баары 'all' (with a genitive: биздин баарыбыз 'all of us'); IPA from spelling, row style (суу suː)
+    kk: ["барлық", "ˈbɑrlɯq"],  // en.Wiktionary Kazakh барлық 'all, overall' /ˈbɑrləq/ (ə as row ɯ)
+    ku: ["hemû", "hɛˈmuː"],  // en.Wiktionary Northern Kurdish hemû 'all' (alt. hemî); en.Wiktionary all translations (Northern Kurdish hemî, giş, tev, hemû); the Kurdish form of Persian همه (hamag route); IPA per row
+    az: ["bütün", "byˈtyn"],  // en.Wiktionary Azerbaijani bütün '1. all' /byˈtyn/; en.Wiktionary all translations (every individual: bütün, bütöv)
+    tk: ["hemme", "ˈhemme"],  // en.Wiktionary Turkmen hemme 'all, every' [ˈhem.me], borrowed from Classical Persian هَمَه
+    uz: ["barcha", "barˈtʃa"],  // en.Wiktionary Uzbek barcha 'all, every'; en.Wiktionary all translations (Uzbek barcha); IPA from spelling, row style
+    pt: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus; the same lemma as the other Romance rows' todo, tot, tutto
+    pt_br: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Brazil), < Latin tōtus; standard word in Brazil and Portugal alike
+    es_an: ["todo", "ˈtoðo"],  // en.Wiktionary todo det 'all' [ˈt̪o.ð̞o], no regional label; IDS, SABOR, DiACL ALL; pan-Hispanic word, IPA as in the Spanish rows
+    fr_qc: ["tout", "tu"],  // en.Wiktionary tout det 'all' /tu/; DiACL/IDS tous (plural of the same lemma) (standard French word)
+    zh: ["全部", "tɕʰɥɛn˧˥ pu˥˩"],  // lexibank liusinitic (Liu et al. 2007) Beijing 'all' 全部 tɕʰyɛn35 pu51; en.wiktionary Module:dialect synonyms/zh/全部 'all; everything' (Formal 全部); en.wiktionary 全部 zh-pron (Standard quánbù /t͡ɕʰy̯ɛn³⁵ pu⁵¹/). The 'all' translation table also gives 所有 suǒyǒu
+    zh_tw: ["全部", "tɕʰɥɛn˧˥ pu˥˩"],  // en.wiktionary Module:dialect synonyms/zh/全部 'all; everything' (Taiwan 全部); lexibank liusinitic (Liu et al. 2007) Beijing 'all' 全部 tɕʰyɛn35 pu51; en.wiktionary 全部 zh-pron (Standard quánbù /t͡ɕʰy̯ɛn³⁵ pu⁵¹/)
+    yue: ["全部", "tsʰyːn˨˩ pou˨"],  // en.wiktionary Module:dialect synonyms/zh/全部 'all; everything' (Guangzhou 全部, 冚唪唥; Hong Kong 全部, 冚唪唥 — 全部 first); lexibank liusinitic (Liu et al. 2007) Guangzhou 'all' 全部 tsʰyn21 pou22; en.wiktionary 全部 zh-pron (Cantonese cyun4 bou6)
+    nan: ["攏總", "lɔŋ˥˧ tsɔŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/全部 'all; everything' (Xiamen, Quanzhou, Zhangzhou, Tainan 攏總); 教育部臺灣台語常用詞辭典 攏總 lóng-tsóng 全部、總共; en.wiktionary 攏總 zh-pron (Hokkien lóng-chóng, Taipei /lɔŋ⁵³⁻⁴⁴ t͡sɔŋ⁵³/, citation tones kept)
+    cdo: ["拢总", "l̃uŋ˧˧ tsuŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/全部 'all; everything' (Fuzhou 攏總); en.wiktionary 攏總 zh-pron (Fuzhou lūng-cūng /l̃uŋ³³⁻³⁵ (t͡s-)ʒuŋ³³/, citation values, ʒ the sandhi of ts); row's simplified characters
+    km: ["ទាំងអស់", "tĕəŋ ˈʔɑh"],  // English Wiktionary Khmer "ទាំងអស់" adj. all of, all, /tĕəŋ ˈʔɑh/; 'all' translation table (every individual of the given class) Khmer ទាំងអស់ first. ABVD Khmer gives krup (គ្រប់ 'every')
+    gu: ["બધું", "bədʱũ"],  // Wiktionary all trans (every individual) બધું; GujaratiLexicon all: બધા, તમામ … IPA from spelling in row style
+    pa: ["ਸਭ", "səb˥"],  // Wiktionary all trans ਸਭ (pronoun 'all, every, each'; inherited from Sanskrit sárva, CDIAL 13276); Maya Singh's Panjabi Dictionary ਸਭ 'All, the whole'. IPA in row tone style (final ਭ → high tone, as row ਖੰਭ kʰəmb˥)
   }
 };

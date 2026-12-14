@@ -640,5 +640,6 @@ WORDS.chocolate = {
     liv: ["šokolād", "ˈʃokolɑːd"],
     akl: ["sikolati", "sikoˈlati"],  // dictionary also sokoláti, tsokoláte
     rsk: ["чоколада", "tʃɔkɔˈlada"],
+    en_ng: ["chocolate", "ˈtʃɔklət"],  // Same word as standard English (Wiktionary chocolate /ˈtʃɒk(ə)lət/ RP); IPA with the row's LOT vowel (hot hɔt, coffee ˈkɔfi, octopus ˈɔktəpəs).
   }
 };

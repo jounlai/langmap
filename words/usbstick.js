@@ -148,6 +148,27 @@ WORDS.usbstick = {
     br: "key",
     kw: "stick",
     rm: "key",
+    en_south: "drive",
+    en_app: "drive",
+    en_aave: "drive",
+    en_ie: "stick",
+    en_sco: "stick",
+    en_yk: "stick",
+    en_est: "stick",
+    en_ph: "drive",
+    es_mx: "memory",
+    es_co: "memory",
+    es_cl: "memory",
+    es_ar: "memory",
+    es_pe: "memory",
+    es_do: "memory",
+    es_ve: "memory",
+    es_ec: "memory",
+    es_gt: "memory",
+    es_cu: "memory",
+    es_an: "pen",
+    fr_af: "key",
+    fr_qc: "key",
   },
   routes: {
     stick: {"color":"#2563eb","emoji":"🪵","en":"a stick (USB-Stick, muistitikku, minnepinne)","ja":"棒 (USB-Stick, muistitikku, minnepinne)","ko":"막대 (USB-Stick, muistitikku, minnepinne)","zh":"棒 (USB-Stick, muistitikku, minnepinne)","yue":"棒 (USB-Stick, muistitikku, minnepinne)","vi":"cái que (USB-Stick, muistitikku, minnepinne)","th":"แท่ง (USB-Stick, muistitikku, minnepinne)","id":"batang (USB-Stick, muistitikku, minnepinne)","hi":"छड़ी (USB-Stick, muistitikku, minnepinne)","de":"ein Stab (USB-Stick, muistitikku, minnepinne)","fr":"un bâton (USB-Stick, muistitikku, minnepinne)","it":"un bastoncino (USB-Stick, muistitikku, minnepinne)","es":"un palo (USB-Stick, muistitikku, minnepinne)","pt":"um bastão (USB-Stick, muistitikku, minnepinne)","ru":"палочка (USB-Stick, muistitikku, minnepinne)","uk":"паличка (USB-Stick, muistitikku, minnepinne)","ar":"عصا (USB-Stick, muistitikku, minnepinne)","he":"מקל (USB-Stick, muistitikku, minnepinne)","sw":"fimbo (USB-Stick, muistitikku, minnepinne)"},
@@ -235,5 +256,26 @@ WORDS.usbstick = {
     br: ["alc'hwez USB", "alxwes y ɛs be"],  // Literally 'USB key', as French clé USB.
     kw: ["kyv kov", "kɪːv kɔːv"],  // 'Memory stick': kov 'memory', like Welsh ffon gof.
     rm: ["clavetta USB", "klaˈvɛta u ɛs be"],  // Literally 'little USB key'.
+    en_south: ["flash drive", "flæːʃ dɹaːv"],  // The same word as the parent en_us row: Wiktionary flash drive (small portable storage device using flash memory and a USB interface), so called because it is a drive that uses flash memory. IPA from the row's own cells (black blæːk, five faːv).
+    en_app: ["flash drive", "flæʃ dɹaːv"],  // The same word as the parent en_us row: Wiktionary flash drive (small portable storage device using flash memory and a USB interface), so called because it is a drive that uses flash memory. IPA from the row's own cells (black blæk, five faːv).
+    en_aave: ["flash drive", "flæʃ dɹaːv"],  // The same word as the parent en_us row: Wiktionary flash drive (small portable storage device using flash memory and a USB interface), so called because it is a drive that uses flash memory. IPA from the row's own cells (black blæk, five faːv).
+    en_ie: ["USB stick", "juː ɛs biː stɪk"],  // USB + stick; Wiktionary USB stick (synonym of flash drive); the same word as the parent en row (memory stick is also said). IPA as in the en row.
+    en_sco: ["USB stick", "juː ɛs biː stɪk"],  // USB + stick; Wiktionary USB stick (synonym of flash drive); the same word as the parent en row (memory stick is also said). IPA as in the en row.
+    en_yk: ["USB stick", "juː ɛs biː stɪk"],  // USB + stick; Wiktionary USB stick (synonym of flash drive); the same word as the parent en row (memory stick is also said). IPA as in the en row.
+    en_est: ["USB stick", "juː es biː stɪk"],  // USB + stick; Wiktionary USB stick (synonym of flash drive); the same word as the parent en row (memory stick is also said). IPA with the row's DRESS vowel e (jet lag ˈdʒet læɡ, Wednesday ˈwenzdɛɪ).
+    en_ph: ["flash disk", "flæʃ dɪsk"],  // Wiktionary flash disk 'a flash drive' is labelled Indonesia, Malaysia, Philippines, Singapore; as in the en_sg and en_my rows. IPA from the row's own cells (black blæk, fish fɪʃ).
+    es_mx: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_co: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_cl: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_ar: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_pe: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_do: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_ve: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_ec: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_gt: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_cu: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label) and first in the 'USB flash drive' translation table (memoria USB/flash); memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name (Wikipedia: Memoria USB) — no country-specific source found, so pendrive/USB colloquialisms are not asserted
+    es_an: ["pendrive", "penˈdɾaib"],  // en.Wiktionary pendrive 'flash drive, pen drive, USB drive' /penˈdɾaib/ [pẽn̪ˈd̪ɾai̯β̞], borrowed from English pen drive, no regional label (the colloquial pincho is tagged Spain); same peninsular word as the Spanish row
+    fr_af: ["clé USB", "kle y ɛs be"],  // en.Wiktionary French clé USB 'USB flash drive' /kle y.ɛs.be/, first in the 'USB flash drive' translation table, no regional label; standard French term (Wikipedia: Clé USB)
+    fr_qc: ["clé USB", "kle y ɛs be"],  // en.Wiktionary French clé USB 'USB flash drive' /kle y.ɛs.be/, first in the 'USB flash drive' translation table, no regional label; standard French term (Wikipedia: Clé USB)
   },
 };

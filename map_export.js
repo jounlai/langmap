@@ -249,34 +249,58 @@
         }
     }
 
-    function drawFrame(ctx, v, data, count) {
+    // Where a box (the legend) covers the least label area: scan a grid of
+    // positions, score each by the label area it would hide, skip any that
+    // touch an `avoid` box (the title); ties go to the bottom-right corner.
+    function placeBox(w, h, rects, W, H, { margin = 20, avoid = [] } = {}) {
+        const step = Math.max(16, Math.round(Math.min(w, h) / 4));
+        const xs = [], ys = [];
+        for (let x = margin; x < W - w - margin; x += step) xs.push(x);
+        xs.push(W - w - margin);
+        for (let y = margin; y < H - h - margin; y += step) ys.push(y);
+        ys.push(H - h - margin);
+        const ov = (ax, ay, aw, ah, b) => Math.max(0, Math.min(ax + aw, b.x + b.w) - Math.max(ax, b.x)) * Math.max(0, Math.min(ay + ah, b.y + b.h) - Math.max(ay, b.y));
+        let best = null;
+        for (const x of xs) for (const y of ys) {
+            if (avoid.some(b => ov(x, y, w, h, b) > 0)) continue;
+            let score = 0;
+            for (const r of rects) { score += ov(x - 6, y - 6, w + 12, h + 12, r); if (best && score > best.score) break; }
+            const dist = (W - w - margin - x) + (H - h - margin - y);
+            if (!best || score < best.score || (score === best.score && dist < best.dist)) best = { x, y, score, dist };
+        }
+        return best ? { x: best.x, y: best.y } : { x: W - w - margin, y: H - h - margin };
+    }
+
+    function drawFrame(ctx, v, data, count, placed) {
         const u = v.height / 100;                // 1% of the image height
         const pad = u * 1.2;
         // Title, top-left.
         ctx.font = 'bold ' + (u * 3).toFixed(1) + 'px system-ui, sans-serif';
         ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.direction = 'ltr';
         const tw = ctx.measureText(data.title).width;
+        const titleBox = { x: pad, y: pad, w: tw + pad * 2, h: u * 3 + pad * 2 };
         ctx.fillStyle = 'rgba(255,255,255,0.85)';
-        ctx.fillRect(pad, pad, tw + pad * 2, u * 3 + pad * 2);
+        ctx.fillRect(titleBox.x, titleBox.y, titleBox.w, titleBox.h);
         ctx.fillStyle = '#111';
         ctx.fillText(data.title, pad * 2, pad * 2);
-        // Legend, count and credit, bottom-right.
+        // Legend, count and credit: small, in the emptiest part of the map.
         const rows = (data.legend || []).map(r => ({ text: r.label, color: r.color }));
         rows.push({ text: (data.strings && data.strings.languages || '{n} languages').replace('{n}', count.toLocaleString()) });
         rows.push({ text: '© CARTO © OpenStreetMap contributors · langmaps.com', small: true });
-        const fs = u * 1.4, lh = fs * 1.5;
+        const fs = Math.max(11, u * 0.75), lh = fs * 1.4, lp = fs * 0.8;
         ctx.font = fs.toFixed(1) + 'px system-ui, sans-serif';
-        const bw = Math.max(...rows.map(r => ctx.measureText(r.text).width)) + fs * 2 + pad * 2;
-        const bh = rows.length * lh + pad * 2;
-        const bx = v.width - bw - pad, by = v.height - bh - pad;
+        const bw = Math.max(...rows.map(r => ctx.measureText(r.text).width)) + fs * 1.5 + lp * 2;
+        const bh = rows.length * lh + lp * 2;
+        const rects = (placed || []).map(p => ({ x: p.x - p.w / 2, y: p.y - p.h / 2, w: p.w, h: p.h }));
+        const { x: bx, y: by } = placeBox(bw, bh, rects, v.width, v.height, { margin: pad, avoid: [titleBox] });
         ctx.fillStyle = 'rgba(255,255,255,0.85)';
         ctx.fillRect(bx, by, bw, bh);
         rows.forEach((r, i) => {
-            const y = by + pad + i * lh + (lh - fs) / 2;
-            if (r.color) { ctx.fillStyle = r.color; ctx.fillRect(bx + pad, y, fs, fs); }
+            const y = by + lp + i * lh + (lh - fs) / 2;
+            if (r.color) { ctx.fillStyle = r.color; ctx.fillRect(bx + lp, y, fs, fs); }
             ctx.fillStyle = r.small ? '#555' : '#111';
             ctx.font = (r.small ? fs * 0.85 : fs).toFixed(1) + 'px system-ui, sans-serif';
-            ctx.fillText(r.text, bx + pad + fs * 1.5, y);
+            ctx.fillText(r.text, bx + lp + (r.color ? fs * 1.5 : 0), y);
         });
     }
 
@@ -442,7 +466,7 @@
             }
             const overlaps = placed.filter(p => p.overlap).map(p => data.items[p.id].id);
             if (overlaps.length && typeof console !== 'undefined') console.info('[map_export] overlaps', overlaps.length, overlaps);
-            drawFrame(ctx, v, data, data.items.length);
+            drawFrame(ctx, v, data, data.items.length, placed);
             check();
             // Encode.
             progress({ phase: 'encode', done: 0, total: 1 });
@@ -521,5 +545,5 @@
         return btn;
     }
 
-    return { lng0, view, project, tiles, chooseView, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, _measureItem: measureItem };
+    return { lng0, view, project, tiles, chooseView, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, placeBox, _measureItem: measureItem };
 });

@@ -209,6 +209,7 @@ WORDS.worm = {
     iru: "puzu",
     is: "wrmis",
     it: "wrmis",
+    ja: "plain",
     jbo: "plain",
     jiv: "plain",
     jqr: "plain",
@@ -222,6 +223,7 @@ WORDS.worm = {
     kjj: "plain",
     kk: "kurt",
     kn: "puzu",
+    ko: "plain",
     ko_jeju: "plain",
     kos: "plain",
     kpf: "plain",
@@ -581,6 +583,7 @@ WORDS.worm = {
     iru: ["pū", "puː"],  // Wiktionary (Diffloth 1968).
     is: ["ormur", "ˈɔrmʏr"],  // Wiktionary (kaikki) + NorthEuraLex + IE-CoR.
     it: ["verme", "ˈvɛrme"],  // Wiktionary (kaikki) + NorthEuraLex + Saenko + IE-CoR.
+    ja: ["ミミズ", "mimizɯ"],  // en.wiktionary 蚯蚓 / ミミズ (mimizu); 日本国語大辞典 みみず. Earthworm, the everyday word; 虫 mushi is "bug".
     jbo: ["curnu", "ˈʃurnu"],  // Lojban gismu list.
     jiv: ["aka", "aka"],  // NorthPeruLex.
     jqr: ["ñiqʼu", "ɲiqʼu"],  // CrossAndean.
@@ -594,6 +597,7 @@ WORDS.worm = {
     kjj: ["мок", "mokʰ"],  // lexibank IDS.
     kk: ["құрт", "qʊrt"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + ABVD.
     kn: ["ಹುಳು", "huɭu"],  // Wiktionary; NorthEuraLex.
+    ko: ["지렁이", "tɕiɾʌŋi"],  // en.wiktionary 지렁이 [t͡ɕiɾʌŋi]; 표준국어대사전 지렁이. Earthworm; 벌레 is the general "bug".
     ko_jeju: ["게우리", "keuɾi"],  // 우리말샘 (opendict.korean.go.kr) + Robbeets et al. triangulation (Jeju).
     kos: ["wet", "wet"],  // ABVD.
     kpf: ["guk", "ɡuk"],  // lexibank mcelhanonhuon / transnewguineaorg.

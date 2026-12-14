@@ -109,3 +109,49 @@ console.log('map_export Task 1: OK');
   assert.strictEqual(res.count, 1);
   console.log('map_export Task 3 segments: OK');
 })().catch(e => { console.error(e); process.exit(1); });
+
+// ── Review fixes (pure) ──
+{
+  // Fonts: load, per character, the first face in the stack that covers it.
+  const faces = [
+    { family: 'Latin Sub', unicodeRange: 'U+0-7F' },
+    { family: 'Historic Script Subset', unicodeRange: 'U+10C00-10C4F, U+17000-187FF' },
+    { family: 'Other', unicodeRange: 'U+0-10FFFF' },
+  ];
+  const stack = "'Latin Sub', \"Historic Script Subset\", Other, serif";
+  const pick = M.facesToLoad(stack, 'w𐰽', faces);
+  assert.deepStrictEqual(pick.map(f => f.family), ['Latin Sub', 'Historic Script Subset'], 'per-char first covering face');
+  assert.deepStrictEqual(M.facesToLoad(stack, 'water', faces).map(f => f.family), ['Latin Sub'], 'Latin only loads one face');
+  assert.deepStrictEqual(M.facesToLoad("'Nope'", 'w', faces), [], 'families outside the stack are ignored');
+
+  // Vertical is per line: only the script line stands up.
+  const fakeCtx = { font: '', measureText: (s) => ({ width: [...String(s)].length * 10 }) };
+  const m = M._measureItem(fakeCtx, { lines: [
+    { text: 'ᠮᠣᠩᠭᠣᠯ', font: '20px x', vertical: true }, { text: 'mɔŋɢɔɮ', font: '10px x' }, { text: 'Mongolian', font: '10px x' }] });
+  assert.ok(m.h >= 60 + 24, 'vertical line adds its text length to the height: ' + m.h);
+  assert.ok(m.w >= 90 && m.w < 120, 'width is the widest horizontal line: ' + m.w);
+  console.log('map_export review fixes (pure): OK');
+}
+
+// RTL two-route lines run right to left; failed tiles are retried.
+(async () => {
+  await new Promise(r => setTimeout(r, 600));
+  const fills = [];
+  const ctx = new Proxy({ fillStyle: '' }, { get: (o, k) => k in o ? o[k]
+      : k === 'measureText' ? (s) => ({ width: String(s).length * 8 })
+      : k === 'fillText' ? (t, x) => fills.push([t, x]) : () => {}, set: (o, k, v) => { o[k] = v; return true; } });
+  const canvas = { width: 0, height: 0, getContext: () => ctx, toBlob: (cb) => cb({ size: 10 }) };
+  global.document = { createElement: () => canvas, fonts: { load: async () => [], [Symbol.iterator]: function* () {} } };
+  let tries = 0;
+  global.Image = class { set src(v) { const first = !this.constructor.seen?.has(v); (this.constructor.seen ||= new Set()).add(v); tries++;
+    setTimeout(() => first && tries % 7 === 1 ? this.onerror() : this.onload(), 0); } };
+  const res = await M.run(() => ({ id: 'x', title: 'x', legend: [], strings: { languages: '{n}' },
+    items: [{ id: 'ar', lat: 24, lng: 46, priority: 1, lines: [{ font: '15px x', dir: 'rtl', segments: [
+      { text: 'AAA', color: '#111' }, { text: ' / ', color: '#999' }, { text: 'BBB', color: '#222' }] }] }] }),
+    { page: 'wordmap', tileTemplate: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', ios: true });
+  assert.ok(res, 'run survives a failed tile by retrying');
+  assert.ok(global.Image.seen && [...global.Image.seen][0].includes('/rastertiles/voyager/3/'), 'page tile template used');
+  const xa = fills.find(f => f[0] === 'AAA')[1], xb = fills.find(f => f[0] === 'BBB')[1];
+  assert.ok(xa > xb, 'RTL: first form on the right');
+  console.log('map_export review fixes (run): OK');
+})().catch(e => { console.error(e); process.exit(1); });

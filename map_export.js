@@ -126,11 +126,16 @@
         return /iP(hone|ad|od)/.test(navigator.userAgent || '')
             || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     }
-    function tileUrl(style, t, i) {
-        const layer = style === 'labels' ? 'light_all' : 'light_nolabels';   // terrain → flat
-        const key = (typeof window !== 'undefined' && typeof window.CARTO_BASEMAP_KEY === 'string' && window.CARTO_BASEMAP_KEY)
-            ? '?key=' + encodeURIComponent(window.CARTO_BASEMAP_KEY) : '';
-        return 'https://' + 'abcd'[i % 4] + '.basemaps.cartocdn.com/' + layer + '/' + t.z + '/' + t.tx + '/' + t.ty + '@2x.png' + key;
+    // The page's own Leaflet tile template ({s},{z},{x},{y},{r}); anything
+    // that is not CARTO (OpenTopoMap has unverified CORS) falls back to flat.
+    function tileUrl(template, t, i) {
+        let tpl = template;
+        if (!tpl || !/basemaps\.cartocdn\.com/.test(tpl)) {
+            const key = (typeof window !== 'undefined' && typeof window.CARTO_BASEMAP_KEY === 'string' && window.CARTO_BASEMAP_KEY)
+                ? '?key=' + encodeURIComponent(window.CARTO_BASEMAP_KEY) : '';
+            tpl = 'https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png' + key;
+        }
+        return tpl.replace('{s}', 'abcd'[i % 4]).replace('{z}', t.z).replace('{x}', t.tx).replace('{y}', t.ty).replace('{r}', '@2x');
     }
     function loadImage(url, signal) {
         return new Promise((resolve, reject) => {
@@ -147,6 +152,41 @@
         });
     }
     function fontPx(font) { const m = /(\d+(?:\.\d+)?)px/.exec(font || ''); return m ? parseFloat(m[1]) : 16; }
+    // Which FontFaces to load so every character draws in the face the page
+    // would use: per character, the first family in the stack with a face
+    // whose unicode-range covers it. Loading the whole stack instead would
+    // fetch every matching subset (hundreds of files).
+    function parseRanges(ur) {
+        return String(ur || 'U+0-10FFFF').split(',').map(r => {
+            const m = /U\+([0-9A-F?]+)(?:-([0-9A-F]+))?/i.exec(r.trim());
+            if (!m) return null;
+            const lo = parseInt(m[1].replace(/\?/g, '0'), 16), hi = m[2] ? parseInt(m[2], 16) : parseInt(m[1].replace(/\?/g, 'F'), 16);
+            return [lo, hi];
+        }).filter(Boolean);
+    }
+    function familiesOf(stack) { return String(stack).split(',').map(f => f.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean); }
+    function facesToLoad(stack, text, faces) {
+        const fams = familiesOf(stack), byFam = new Map();
+        for (const f of faces) {
+            const name = String(f.family).replace(/^['"]|['"]$/g, '');
+            if (!fams.includes(name)) continue;
+            if (!byFam.has(name)) byFam.set(name, []);
+            byFam.get(name).push({ face: f, ranges: parseRanges(f.unicodeRange) });
+        }
+        const out = new Set();
+        for (const ch of new Set(Array.from(text))) {
+            const cp = ch.codePointAt(0);
+            if (cp <= 0x20) continue;
+            found:
+            for (const fam of fams) for (const e of byFam.get(fam) || []) {
+                if (e.ranges.some(([lo, hi]) => cp >= lo && cp <= hi)) { out.add(e.face); break found; }
+            }
+        }
+        return [...out];
+    }
+    function stackOf(font) { return String(font).replace(/^.*?\d+(?:\.\d+)?px(?:\s*\/\s*\S+)?\s*/, ''); }
+    const nextFrame = () => new Promise(r => (typeof requestAnimationFrame === 'function' ? requestAnimationFrame(() => setTimeout(r, 0)) : setTimeout(r, 0)));
+
     function toBlob(canvas, type, q) { return new Promise(res => canvas.toBlob(res, type, q)); }
     function stamp() {
         const d = new Date();
@@ -174,36 +214,39 @@
         }
         ctx.direction = 'ltr';
         ctx.textAlign = 'left';
-        const widths = line.segments.map(g => ctx.measureText(g.text).width);
+        // Laid out left to right; an RTL cell reads its first form on the right.
+        const segs = line.dir === 'rtl' ? line.segments.slice().reverse() : line.segments;
+        const widths = segs.map(g => ctx.measureText(g.text).width);
         let cx = x - widths.reduce((a, b) => a + b, 0) / 2;
-        line.segments.forEach((g, i) => { ctx.strokeText(g.text, cx, y); cx += widths[i]; });
+        segs.forEach((g, i) => { ctx.strokeText(g.text, cx, y); cx += widths[i]; });
         cx = x - widths.reduce((a, b) => a + b, 0) / 2;
-        line.segments.forEach((g, i) => { ctx.fillStyle = g.color || '#222'; ctx.fillText(g.text, cx, y); cx += widths[i]; });
+        segs.forEach((g, i) => { ctx.fillStyle = g.color || '#222'; ctx.fillText(g.text, cx, y); cx += widths[i]; });
     }
 
+    // A label is a column of lines; a vertical line (Mongolian, Manchu …)
+    // stands up in its own slot, the rest stay horizontal, as on screen.
+    function lineBox(ctx, l) {
+        ctx.font = l.font;
+        const tw = ctx.measureText(lineText(l)).width, lh = fontPx(l.font) * 1.2;
+        return l.vertical ? { w: lh, h: tw + 4 } : { w: tw, h: lh };
+    }
     function measureItem(ctx, it) {
         let w = 0, h = 0;
-        for (const l of it.lines) {
-            ctx.font = l.font;
-            w = Math.max(w, ctx.measureText(lineText(l)).width);
-            h += fontPx(l.font) * 1.2;
-        }
-        w += 8; h += 4;
-        return it.vertical ? { w: h, h: w } : { w, h };
+        for (const l of it.lines) { const b = lineBox(ctx, l); w = Math.max(w, b.w); h += b.h; }
+        return { w: w + 8, h: h + 4 };
     }
 
     function drawItem(ctx, it, p) {
-        ctx.save();
-        ctx.translate(p.x, p.y);
-        if (it.vertical) ctx.rotate(Math.PI / 2);
-        const bh = it.vertical ? p.w : p.h;
-        let y = -bh / 2 + 2;
+        let y = p.y - p.h / 2 + 2;
         for (const l of it.lines) {
-            const lh = fontPx(l.font) * 1.2;
-            drawLine(ctx, l, 0, y + lh / 2);
-            y += lh;
+            const b = lineBox(ctx, l);
+            ctx.save();
+            ctx.translate(p.x, y + b.h / 2);
+            if (l.vertical) ctx.rotate(Math.PI / 2);
+            drawLine(ctx, l, 0, 0);
+            ctx.restore();
+            y += b.h;
         }
-        ctx.restore();
     }
 
     function drawFrame(ctx, v, data, count) {
@@ -261,106 +304,126 @@
     };
     function strings(lang) { return Object.assign({}, STRINGS.en, STRINGS[lang] || {}); }
 
-    // The font a page's CSS gives a label line, read from a hidden probe so
-    // the canvas uses the same faces (:lang rules, historic-script subsets).
-    const _fontCache = new Map();
-    function cssFont(host, classes, lang) {
-        const k = classes + '|' + (lang || '');
-        if (_fontCache.has(k)) return _fontCache.get(k);
-        const outer = document.createElement('div');
-        outer.style.cssText = 'position:absolute;visibility:hidden;left:-9999px;top:0';
-        const parts = classes.split(' ');
-        let el = outer;
-        for (const c of parts) { const d = document.createElement('div'); d.className = c; el.appendChild(d); el = d; }
-        if (lang) el.setAttribute('lang', lang);
-        el.textContent = 'x';
-        (host || document.body).appendChild(outer);
-        const cs = getComputedStyle(el);
-        const f = { family: cs.fontFamily, weight: cs.fontWeight, size: parseFloat(cs.fontSize) || 12, color: cs.color };
-        outer.remove();
-        _fontCache.set(k, f);
-        return f;
-    }
 
     // Turn a page's own label HTML into canvas lines, reading font and colour
     // from the page CSS, so the image says exactly what the screen says. The
-    // map's zoom-* classes are lifted for the read, so sizes are the base
-    // (close-zoom) sizes rather than the shrunken world-view ones.
+    // probe sits off-screen in <body> (label CSS is not scoped to #map), so the
+    // live map is never restyled, and the map's zoom-* shrink rules do not
+    // apply: sizes are the base sizes at label scale 1.
     const BLOCK = /^(block|flex|grid|list-item|table)$/;
-    function labelLines(html, host) {
-        host = host || document.body;
-        const zoomCls = Array.from(host.classList).filter(c => /^zoom-/.test(c));
-        zoomCls.forEach(c => host.classList.remove(c));
-        const wrap = document.createElement('div');
-        wrap.style.cssText = 'position:absolute;left:-99999px;top:0;visibility:hidden';
-        wrap.innerHTML = html;
-        host.appendChild(wrap);
-        const label = wrap.querySelector('.lang-label') || wrap.firstElementChild;
-        const lines = [];
-        const visit = (el) => {
-            const kids = Array.from(el.children).filter(k => getComputedStyle(k).display !== 'none');
-            const cs = getComputedStyle(el);
-            const rowFlex = cs.display === 'flex' && !/column/.test(cs.flexDirection);
-            if (el !== label && (!kids.some(k => BLOCK.test(getComputedStyle(k).display)) || rowFlex)) {
-                if (cs.display === 'none' || cs.visibility === 'hidden') return;
-                const segs = [];
-                const walk = (n) => {
-                    if (n.nodeType === 3) { if (n.textContent) segs.push({ text: n.textContent, color: getComputedStyle(n.parentElement).color }); return; }
-                    if (n.nodeType !== 1 || getComputedStyle(n).display === 'none') return;
-                    if (n.classList.contains('lm-map-medal')) return;
-                    n.childNodes.forEach(walk);
-                };
-                el.childNodes.forEach(walk);
-                const text = segs.map(g => g.text).join('').replace(/\s+/g, ' ').trim();
-                if (!text) return;
-                const font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
-                const langEl = el.closest('[lang]');
-                const lang = langEl ? langEl.getAttribute('lang') : undefined;
-                const mixed = segs.some(g => g.color !== segs[0].color);
-                lines.push(mixed ? { font, lang, segments: segs.map(g => ({ text: g.text.replace(/\s+/g, ' '), color: g.color })) }
-                                 : { text, font, lang, color: segs[0].color, dir: cs.direction });
-                return;
-            }
-            kids.forEach(visit);
-        };
-        if (label) visit(label);
-        const vertical = !!(label && label.classList.contains('vertical'));
-        wrap.remove();
-        zoomCls.forEach(c => host.classList.add(c));
-        return { lines, vertical };
+    let _probe = null;
+    function probe() {
+        if (_probe && _probe.isConnected) return _probe;
+        _probe = document.createElement('div');
+        _probe.setAttribute('aria-hidden', 'true');
+        _probe.style.cssText = 'position:absolute;left:-99999px;top:0;pointer-events:none';
+        _probe.style.setProperty('--label-scale', '1');
+        _probe.style.setProperty('--tm-scale', '1');
+        document.body.appendChild(_probe);
+        return _probe;
+    }
+    function labelLines(html) {
+        const box = probe();
+        try {
+            box.innerHTML = html;
+            const label = box.querySelector('.lang-label') || box.firstElementChild;
+            const lines = [];
+            const shown = (k) => { const c = getComputedStyle(k); return c.display !== 'none' && c.visibility !== 'hidden'; };
+            // A medal or other absolutely placed decoration never makes its
+            // parent a container of lines.
+            const lineKids = (el) => Array.from(el.children).filter(k => {
+                if (k.classList.contains('lm-map-medal')) return false;
+                const c = getComputedStyle(k);
+                return c.display !== 'none' && c.position !== 'absolute' && c.position !== 'fixed';
+            });
+            const visit = (el) => {
+                const cs = getComputedStyle(el);
+                if (!shown(el)) return;
+                const kids = lineKids(el);
+                const rowFlex = cs.display === 'flex' && !/column/.test(cs.flexDirection);
+                if (el !== label && (rowFlex || !kids.some(k => BLOCK.test(getComputedStyle(k).display)))) {
+                    const segs = [];
+                    const walk = (n) => {
+                        if (n.nodeType === 3) { if (n.textContent) segs.push({ text: n.textContent, color: getComputedStyle(n.parentElement).color }); return; }
+                        if (n.nodeType !== 1 || n.classList.contains('lm-map-medal') || !shown(n)) return;
+                        n.childNodes.forEach(walk);
+                    };
+                    el.childNodes.forEach(walk);
+                    const text = segs.map(g => g.text).join('').replace(/\s+/g, ' ').trim();
+                    if (!text) return;
+                    const font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+                    const langEl = el.closest('[lang]');
+                    const lang = langEl ? langEl.getAttribute('lang') : undefined;
+                    const wm = cs.writingMode || cs.getPropertyValue('writing-mode') || '';
+                    const vertical = /^vertical/.test(wm) || undefined;
+                    const dir = cs.direction === 'rtl' ? 'rtl' : 'ltr';
+                    const mixed = segs.some(g => g.color !== segs[0].color);
+                    if (mixed) {
+                        const t = segs.map(g => ({ text: g.text.replace(/\s+/g, ' '), color: g.color }));
+                        t[0].text = t[0].text.replace(/^\s+/, ''); t[t.length - 1].text = t[t.length - 1].text.replace(/\s+$/, '');
+                        lines.push({ font, lang, dir, vertical, segments: t.filter(g => g.text) });
+                    } else lines.push({ text, font, lang, dir, vertical, color: segs[0].color });
+                    return;
+                }
+                kids.forEach(visit);
+            };
+            if (label) visit(label);
+            return { lines, vertical: lines.some(l => l.vertical) };
+        } finally {
+            box.innerHTML = '';
+        }
     }
 
     async function run(adapter, opts) {
         opts = opts || {};
         const signal = opts.signal, progress = opts.onProgress || function () {};
         const check = () => { if (signal && signal.aborted) throw abortError(); };
-        const data = adapter();
+        const inner = new AbortController();           // stops every worker on failure or Cancel
+        const onOuter = () => inner.abort();
+        if (signal) { if (signal.aborted) throw abortError(); signal.addEventListener('abort', onOuter, { once: true }); }
+        await nextFrame();                                // let the overlay paint first
+        const data = await adapter();
+        check();
         const v = chooseView({ ios: opts.ios != null ? opts.ios : isIOS() });
         const canvas = document.createElement('canvas');
         canvas.width = v.width; canvas.height = v.height;
         try {
             const ctx = canvas.getContext('2d');
             ctx.fillStyle = '#fafaf8'; ctx.fillRect(0, 0, v.width, v.height);
-            // Fonts first, so historic scripts do not fall back to tofu.
-            const fonts = new Map();
-            for (const it of data.items) for (const l of it.lines) if (!fonts.has(l.font)) fonts.set(l.font, lineText(l));
-            if (document.fonts && document.fonts.load) {
-                await Promise.all([...fonts].map(([f, t]) => document.fonts.load(f, t).catch(() => null)));
+            // Fonts first, so historic scripts do not fall back to tofu: for each
+            // font stack, the faces that cover the characters actually drawn.
+            const texts = new Map();
+            for (const it of data.items) for (const l of it.lines) texts.set(l.font, (texts.get(l.font) || '') + lineText(l));
+            const all = (document.fonts && typeof document.fonts[Symbol.iterator] === 'function') ? Array.from(document.fonts) : null;
+            if (all) {
+                const faces = new Set();
+                for (const [f, t] of texts) facesToLoad(stackOf(f), t, all).forEach(x => faces.add(x));
+                await Promise.all([...faces].map(x => (x.status === 'loaded' ? null : x.load().catch(() => null))));
+            } else if (document.fonts && document.fonts.load) {
+                await Promise.all([...texts].map(([f, t]) => document.fonts.load(f, t).catch(() => null)));
             }
             check();
             // Tiles, six at a time.
             const list = tiles(v), ts = 256 * v.tileScale;
             let done = 0, next = 0;
             progress({ phase: 'tiles', done, total: list.length });
+            const fetchTile = async (url) => {
+                for (let a = 0; ; a++) {
+                    try { return await loadImage(url, inner.signal); }
+                    catch (e) { if (e.name === 'AbortError' || a >= 2) throw e; await new Promise(r => setTimeout(r, 300 * (a + 1))); }
+                }
+            };
             const worker = async () => {
-                while (next < list.length) {
+                while (next < list.length && !inner.signal.aborted) {
                     const i = next++, t = list[i];
-                    const img = await loadImage(tileUrl(opts.tileStyle, t, i), signal);
+                    const img = await fetchTile(tileUrl(opts.tileTemplate, t, i));
+                    if (inner.signal.aborted) return;
                     ctx.drawImage(img, t.dx, t.dy, ts, ts);
                     progress({ phase: 'tiles', done: ++done, total: list.length });
                 }
             };
-            await Promise.all(Array.from({ length: 6 }, worker));
+            try { await Promise.all(Array.from({ length: 6 }, worker)); }
+            catch (e) { inner.abort(); throw (signal && signal.aborted) ? abortError() : e; }
             check();
             // Labels.
             progress({ phase: 'labels', done: 0, total: data.items.length });
@@ -373,7 +436,10 @@
             for (const p of placed) if (p.leader) { ctx.beginPath(); ctx.moveTo(p.ax, p.ay); ctx.lineTo(p.x, p.y); ctx.stroke(); }
             ctx.fillStyle = '#c0392b';
             for (const p of placed) { ctx.beginPath(); ctx.arc(p.ax, p.ay, 3, 0, 2 * Math.PI); ctx.fill(); }
-            placed.forEach(p => drawItem(ctx, data.items[p.id], p));
+            for (let k = 0; k < placed.length; k++) {
+                drawItem(ctx, data.items[placed[k].id], placed[k]);
+                if (k % 150 === 149) { await nextFrame(); check(); progress({ phase: 'labels', done: k + 1, total: placed.length }); }
+            }
             const overlaps = placed.filter(p => p.overlap).map(p => data.items[p.id].id);
             if (overlaps.length && typeof console !== 'undefined') console.info('[map_export] overlaps', overlaps.length, overlaps);
             drawFrame(ctx, v, data, data.items.length);
@@ -388,6 +454,8 @@
             return { blob, filename: 'langmap-' + (opts.page || 'map') + '-' + id + '-' + stamp() + '.' + ext,
                      count: data.items.length, overlaps: overlaps.length };
         } finally {
+            if (signal) signal.removeEventListener('abort', onOuter);
+            inner.abort();
             canvas.width = 0; canvas.height = 0;     // free the memory (iOS above all)
         }
     }
@@ -434,15 +502,15 @@
         return active;
     }
 
-    // The download button sits right after the page's simple-display toggle
+    // The download button sits right before the page's simple-display toggle
     // (#chrome-toggle) wherever that moves, and shows only in simple display
     // (styles.css: .map-export-btn). opts: { start(), lang() }.
     function mountButton(opts) {
         const btn = document.createElement('button');
-        btn.type = 'button'; btn.id = 'map-export-btn'; btn.className = 'chrome-toggle-btn map-export-btn';
+        btn.type = 'button'; btn.id = 'map-export-btn'; btn.className = 'map-export-btn';
         btn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>';
         const label = () => { const t = strings(String(opts.lang() || 'en').split('_')[0]).download; btn.setAttribute('aria-label', t); btn.title = t; };
-        const place = () => { const t = document.getElementById('chrome-toggle'); if (t && t.nextElementSibling !== btn) t.after(btn); label(); };
+        const place = () => { const t = document.getElementById('chrome-toggle'); if (t && t.previousElementSibling !== btn) t.before(btn); label(); };
         btn.addEventListener('click', () => { label(); opts.start(); });
         btn.addEventListener('pointerenter', label);
         btn.addEventListener('focus', label);
@@ -453,5 +521,5 @@
         return btn;
     }
 
-    return { lng0, view, project, tiles, chooseView, layout, run, save, ui, STRINGS, strings, cssFont, labelLines, mountButton };
+    return { lng0, view, project, tiles, chooseView, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, _measureItem: measureItem };
 });

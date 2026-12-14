@@ -122,7 +122,7 @@
             gtag('config', 'G-JZ7JJBCCHG');
         }
     </script>
-    <link rel="stylesheet" href="styles.css?v=179">
+    <link rel="stylesheet" href="styles.css?v=180">
     <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css" />
     <!-- Webfonts for ancient/rare scripts (Tangut, Old Turkic Orkhon, Mongolian,
          Sogdian, Phags-Pa, Khitan Small Script, Manichaean). Without these the
@@ -7862,14 +7862,16 @@
         // Labels come from this page's own buildLabelHtml, so the image shows
         // the same readings, scripts and colours as the map. Zoom/priority
         // thinning is off (getVisibleLangs at zoom 18); unattested rows are left off.
-        function hanmapExportAdapter() {
+        async function hanmapExportAdapter() {
             const M = window.MapExport;
             const lm = window.__langmap;
             const filterOn = lm && typeof lm.anyFilterActive === 'function' && lm.anyFilterActive();
             const host = document.getElementById('map');
             const items = [];
+            let _n = 0;
             for (const code of getVisibleLangs(currentWord, 18).visibleLangs) {
                 if (filterOn && !(_triviaSpotlight && _triviaSpotlight.has(code)) && !(lm.passesFilter && lm.passesFilter(code))) continue;
+                if (++_n % 100 === 0) await new Promise(r => setTimeout(r, 0));   // keep the page responsive
                 const lang = LANG_DATA[code];
                 const entry = lang && lang.words && lang.words[currentWord];
                 if (!entry || isUnattestedEntry(entry)) continue;
@@ -7887,7 +7889,7 @@
         }
         window.__mapExportStart = function () {
             const M = window.MapExport;
-            return M.ui(hanmapExportAdapter, { page: 'hanmap', tileStyle: _currentTilesMode, strings: M.strings(uiLang.split('_')[0]) });
+            return M.ui(hanmapExportAdapter, { page: 'hanmap', tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(uiLang.split('_')[0]) });
         };
 
         function hanmapLabelColor(code) {
@@ -14617,7 +14619,7 @@
     })();
     </script>
 <script src="ipa_synth/speak.js?v=65" defer></script>
-    <script src="map_export.js?v=2" defer></script>
+    <script src="map_export.js?v=3" defer></script>
     <script>document.addEventListener('DOMContentLoaded', function () {
         if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
             lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });

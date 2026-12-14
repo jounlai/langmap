@@ -68,8 +68,8 @@
     "hash": "3331f819ae4b1265"
   },
   "map_export.js": {
-    "version": 2,
-    "hash": "71b937a43141c45e"
+    "version": 3,
+    "hash": "ace42bb174983d8f"
   },
   "master.js": {
     "version": 32,
@@ -152,8 +152,8 @@
     "hash": "a9a5ec0b06fdab27"
   },
   "styles.css": {
-    "version": 179,
-    "hash": "ff64c2a9ff9267a5"
+    "version": 180,
+    "hash": "5fbd60e121867955"
   },
   "timemap_calendars.js": {
     "version": 28,

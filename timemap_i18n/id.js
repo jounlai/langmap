@@ -20,6 +20,8 @@ window.TM_I18N["id"] = {
   "subHist": "Kalender-kalender ini sudah ditinggalkan. Tanggalnya menunjukkan apa yang akan tertera hari ini.",
   "subGreg": "Standar dunia, ditampilkan di tempat kelahirannya dan di beberapa negara.",
   "notYet": "Belum dipakai pada tanggal ini",
+  "simpleQModern": "{date} menurut kalender tiap negara?",
+  "simpleQHist": "{date} menurut kalender yang kini sudah tiada?",
   "type": "Jenis",
   "epoch": "Tahun 1",
   "used": "Dipakai",

@@ -20,6 +20,8 @@ window.TM_I18N["vi"] = {
   "subHist": "Những bộ lịch này đã bị bãi bỏ. Ngày hiển thị là ngày chúng sẽ ghi hôm nay.",
   "subGreg": "Chuẩn chung của thế giới, hiển thị tại nơi khai sinh và một vài quốc gia.",
   "notYet": "Chưa được dùng vào ngày này",
+  "simpleQModern": "{date} theo lịch của các nước là ngày nào?",
+  "simpleQHist": "{date} theo những bộ lịch nay không còn là ngày nào?",
   "type": "Loại",
   "epoch": "Năm 1",
   "used": "Thời gian dùng",

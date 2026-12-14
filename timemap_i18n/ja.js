@@ -20,6 +20,8 @@ window.TM_I18N["ja"] = {
   "subHist": "これらの暦は廃止された。今日がその暦で何日になるかを示す。",
   "subGreg": "世界標準の暦。発祥地といくつかの国で表示。",
   "notYet": "この日付ではまだ使われていない",
+  "simpleQModern": "{date}は各国の暦では？",
+  "simpleQHist": "{date}は今はない暦では？",
   "type": "種類",
   "epoch": "紀元（1年）",
   "used": "使用",

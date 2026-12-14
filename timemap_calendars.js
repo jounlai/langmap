@@ -1167,6 +1167,7 @@
             subHist: 'These calendars were abandoned. The date shows what they would read today.',
             subGreg: 'The world standard, shown at its birthplace and in a few countries.',
             notYet: 'Not yet in use on this date',
+            simpleQModern: 'What is {date} in each country’s calendar?', simpleQHist: 'What is {date} in calendars that no longer exist?',
             type: 'Type', epoch: 'Year 1', used: 'In use', ended: 'Ended {n} — continued count',
             simpleDisplay: 'Simple display', settings: 'Settings', fontSize: 'Font Size',
             navOrder: 'Word Order', navWord: 'Word Map', navHan: 'HanMap', navName: 'Name Map', navTime: 'Time Map', navTree: 'Tree',

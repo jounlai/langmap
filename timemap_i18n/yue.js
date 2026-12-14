@@ -20,6 +20,8 @@ window.TM_I18N["yue"] = {
   "subHist": "呢啲曆法已經廢除。日期顯示佢哋如果沿用到今日會係幾時。",
   "subGreg": "世界通用標準，喺發源地同幾個國家顯示。",
   "notYet": "呢個日期仲未開始使用",
+  "simpleQModern": "{date}喺各國嘅曆法係邊日？",
+  "simpleQHist": "{date}喺已經冇咗嘅曆法係邊日？",
   "type": "類型",
   "epoch": "元年",
   "used": "使用時期",

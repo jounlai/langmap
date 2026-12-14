@@ -543,7 +543,7 @@
 
     <script src="map_boot.js?v=1"></script>
     <script src="/vendor/leaflet-1.9.4/leaflet.js"></script>
-    <script src="timemap_calendars.js?v=28"></script>
+    <script src="timemap_calendars.js?v=29"></script>
     <script type="text/plain" id="trivia-src" src="timemap_trivia_rt/base.js?v=48"></script>
     <script type="text/plain" id="trivia-reader-src" src="trivia_reader.js?v=8"></script>
     <script>
@@ -558,7 +558,7 @@
         // The shared UI-language list (nav-short.js): same order and names on every map (r32).
         const LANGS = window.LM_UI_LANGS || [['en','English']];
         const HAS = Object.fromEntries(LANGS.map(([c]) => [c, true]));
-        const I18N_VERSION = 12;
+        const I18N_VERSION = 13;
         window.TM_I18N = window.TM_I18N || {};
         const loading = {};
         function ensureLang(lang){
@@ -787,7 +787,7 @@
                 if(lines.length) items.push({ id:cal.id, lat:cal.lat, lng:cal.lng, priority:rank[cal.status]||0, vertical, lines });
             });
             const S=M.strings(String(uiLang).split('_')[0]);
-            return { id:dateStr.replace(/-/g,''), title:t('title')+' · '+dateStr, items, legend:[], strings:{ languages:S.calendars } };
+            return { id:dateStr.replace(/-/g,''), title:simpleTitle(), items, legend:[], strings:{ languages:S.calendars } };
         }
         window.__mapExportStart=function(){
             const M=window.MapExport;
@@ -951,11 +951,21 @@
             setTimeout(()=>mk.openPopup(), 320);
         }
 
+        // Simple display's title, also the exported image's: the day as a
+        // question, "in each country's calendar?" or, in the historical view,
+        // "in calendars that no longer exist?" (owner 2026-12-14). The date is
+        // the Gregorian card's own line in the UI language.
+        function simpleTitle(){
+            const g=CALENDARS.find(c=>c.id==='greg_uk'), r=g && dateOf(g);
+            const d=(r && (r.tr || r.native)) || dateStr;
+            return t(era==='historical' ? 'simpleQHist' : 'simpleQModern').replace('{date}', String(d).replace(/<[^>]*>/g,''));
+        }
+        function syncSimpleTitle(){ const el=document.getElementById('tm-simple-date'); if(el) el.textContent=simpleTitle(); }
         function setDate(s, opts){
             if(!gregParts(s)) return;
             dateStr=s; document.getElementById('tm-date').value=s;
             renderPanel(); drawMarkers();
-            document.getElementById('tm-simple-date').textContent=s;
+            syncSimpleTitle();
             if(openId && markers[openId]){ if(!markers[openId].isPopupOpen()) markers[openId].openPopup(); } else if(openId){ openId=null; markActive(); }
             if(!opts || opts.hash!==false) updateHash();
             // Step / Today buttons change the date out of sight: announce it.
@@ -1062,7 +1072,7 @@
                 const el=document.getElementById(id); if(!el) return;
                 for(let i=el.childNodes.length-1;i>=0;i--){ const n=el.childNodes[i]; if(n.nodeType===3 && n.textContent.trim()){ n.textContent=t(nav[id]); break; } }
             });
-            renderPanel(); drawMarkers();
+            renderPanel(); drawMarkers(); syncSimpleTitle();
             if(openId && markers[openId]){ if(!markers[openId].isPopupOpen()) markers[openId].openPopup(); } else if(openId){ openId=null; markActive(); }
         }
         function setLang(lang){
@@ -1089,7 +1099,7 @@
         }
         function setEra(e){
             if(e===era) return;
-            era=e; openId=null; syncEra(); renderPanel(); drawMarkers(); updateHash();
+            era=e; openId=null; syncEra(); renderPanel(); drawMarkers(); updateHash(); syncSimpleTitle();
             // Historical calendars include the Americas; fit whatever is shown.
             const pts=Object.values(markers).map(m=>m.getLatLng());
             if(pts.length) map.fitBounds(L.latLngBounds(pts).pad(0.15), { paddingTopLeft: window.matchMedia('(min-width: 781px)').matches ? [PANEL_WIDTH, 40] : [10, 120], maxZoom: 4 });
@@ -1216,7 +1226,7 @@
                 if(o.c && o.z){ const p=o.c.split(','); const lat=+p[0], lng=+p[1], z=+o.z; if(isFinite(lat)&&isFinite(lng)&&isFinite(z)&&Math.abs(lat)<=85&&Math.abs(lng)<=1e4&&z>=0&&z<=20) map.setView([lat,((lng+180)%360+360)%360-180], z, { animate:true }); }
             });
 
-            document.getElementById('tm-simple-date').textContent=dateStr;
+            syncSimpleTitle();
             syncSheetInert();
             applyUILang();   // English (or the fallback) right away…
             ensureLang(uiLang).then(()=>{ applyUILang(); updateHash(); });   // …then the chosen language

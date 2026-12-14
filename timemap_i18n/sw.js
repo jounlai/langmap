@@ -20,6 +20,8 @@ window.TM_I18N["sw"] = {
   "subHist": "Kalenda hizi ziliachwa. Tarehe inaonyesha zingesoma nini leo.",
   "subGreg": "Kiwango cha dunia, kinaonyeshwa mahali kilipozaliwa na katika nchi chache.",
   "notYet": "Bado haitumiki katika tarehe hii",
+  "simpleQModern": "{date} katika kalenda za nchi mbalimbali?",
+  "simpleQHist": "{date} katika kalenda ambazo hazipo tena?",
   "type": "Aina",
   "epoch": "Mwaka 1",
   "used": "Matumizi",

@@ -20,6 +20,8 @@ window.TM_I18N["pt"] = {
   "subHist": "Estes calendários foram abandonados. A data mostra o que marcariam hoje.",
   "subGreg": "O padrão mundial, mostrado em seu local de origem e em alguns países.",
   "notYet": "Ainda não usado nesta data",
+  "simpleQModern": "{date} nos calendários de cada país?",
+  "simpleQHist": "{date} em calendários que já não existem?",
   "type": "Tipo",
   "epoch": "Ano 1",
   "used": "Em uso",

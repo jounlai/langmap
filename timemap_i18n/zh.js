@@ -20,6 +20,8 @@ window.TM_I18N["zh"] = {
   "subHist": "这些历法已被废弃。日期显示的是按它们推算的今天。",
   "subGreg": "世界通用标准，在其发源地和若干国家显示。",
   "notYet": "该日期尚未启用",
+  "simpleQModern": "{date}在各国的历法中是哪一天？",
+  "simpleQHist": "{date}在已经消失的历法中是哪一天？",
   "type": "类型",
   "epoch": "元年",
   "used": "使用",

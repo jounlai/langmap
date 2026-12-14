@@ -52,3 +52,23 @@ assert.strictEqual(pm.length, 1200);
 assert.ok(Date.now() - t0 < 3000, 'layout of 1200 labels under 3 s: ' + (Date.now() - t0));
 
 console.log('map_export Task 1: OK');
+
+// ── Task 2: run() rejects with AbortError and cleans up ──
+(async () => {
+  const requests = [];
+  const fakeCtx = new Proxy({}, { get: (o, k) => k in o ? o[k] : (k === 'measureText' ? (s) => ({ width: String(s).length * 8 }) : () => {}), set: (o, k, v) => { o[k] = v; return true; } });
+  const canvas = { width: 0, height: 0, getContext: () => fakeCtx, toBlob: (cb) => cb({ size: 10 }) };
+  global.document = { createElement: (t) => t === 'canvas' ? canvas : {}, fonts: { load: async () => [] } };
+  global.Image = class { set src(v) { requests.push(v); } };            // never loads
+  const ctl = new AbortController();
+  const adapter = () => ({ id: 'water', title: 'water', legend: [], strings: { languages: '{n} languages' },
+    items: [{ id: 'en', lat: 51.5, lng: -0.1, priority: 1, vertical: false, lines: [{ text: 'water', font: '16px sans-serif', color: '#222' }] }] });
+  const p = M.run(adapter, { page: 'wordmap', tileStyle: 'flat', ios: false, signal: ctl.signal });
+  for (let i = 0; i < 50 && !requests.length; i++) await new Promise(r => setTimeout(r, 5));
+  assert.ok(requests.length > 0, 'a tile was requested');
+  assert.ok(/basemaps\.cartocdn\.com\/light_nolabels\/4\/\d+\/\d+@2x\.png/.test(requests[0]), 'tile URL: ' + requests[0]);
+  ctl.abort();
+  await assert.rejects(p, e => e.name === 'AbortError');
+  assert.strictEqual(canvas.width, 0, 'canvas freed');
+  console.log('map_export Task 2: OK');
+})().catch(e => { console.error(e); process.exit(1); });

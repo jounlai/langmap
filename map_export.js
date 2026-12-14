@@ -114,5 +114,225 @@
         return out;
     }
 
-    return { lng0, view, project, tiles, chooseView, layout };
+    // ── Part 2 (browser): tiles, labels, frame, save ──────────────────────
+    const MAX_BYTES = 20 * 1024 * 1024;          // Reddit's image limit
+
+    function abortError() {
+        try { return new DOMException('Export cancelled', 'AbortError'); }
+        catch (_) { const e = new Error('Export cancelled'); e.name = 'AbortError'; return e; }
+    }
+    function isIOS() {
+        if (typeof navigator === 'undefined') return false;
+        return /iP(hone|ad|od)/.test(navigator.userAgent || '')
+            || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    }
+    function tileUrl(style, t, i) {
+        const layer = style === 'labels' ? 'light_all' : 'light_nolabels';   // terrain → flat
+        const key = (typeof window !== 'undefined' && typeof window.CARTO_BASEMAP_KEY === 'string' && window.CARTO_BASEMAP_KEY)
+            ? '?key=' + encodeURIComponent(window.CARTO_BASEMAP_KEY) : '';
+        return 'https://' + 'abcd'[i % 4] + '.basemaps.cartocdn.com/' + layer + '/' + t.z + '/' + t.tx + '/' + t.ty + '@2x.png' + key;
+    }
+    function loadImage(url, signal) {
+        return new Promise((resolve, reject) => {
+            const img = new Image();
+            const onAbort = () => { img.onload = img.onerror = null; reject(abortError()); };
+            if (signal) {
+                if (signal.aborted) return onAbort();
+                signal.addEventListener('abort', onAbort, { once: true });
+            }
+            img.crossOrigin = 'anonymous';
+            img.onload = () => { if (signal) signal.removeEventListener('abort', onAbort); resolve(img); };
+            img.onerror = () => { if (signal) signal.removeEventListener('abort', onAbort); reject(new Error('tile failed: ' + url)); };
+            img.src = url;
+        });
+    }
+    function fontPx(font) { const m = /(\d+(?:\.\d+)?)px/.exec(font || ''); return m ? parseFloat(m[1]) : 16; }
+    function toBlob(canvas, type, q) { return new Promise(res => canvas.toBlob(res, type, q)); }
+    function stamp() {
+        const d = new Date();
+        return d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
+    }
+
+    function drawLine(ctx, line, x, y) {
+        ctx.font = line.font;
+        ctx.direction = line.dir === 'rtl' ? 'rtl' : 'ltr';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = Math.max(3, fontPx(line.font) / 4);
+        ctx.strokeStyle = 'rgba(255,255,255,0.92)';
+        ctx.strokeText(line.text, x, y);
+        ctx.fillStyle = line.color || '#222';
+        ctx.fillText(line.text, x, y);
+        if (line.color2) {                       // two routes: right half in the second colour
+            const w = ctx.measureText(line.text).width, h = fontPx(line.font) * 1.4;
+            ctx.save();
+            ctx.beginPath(); ctx.rect(x, y - h / 2, w / 2 + 2, h); ctx.clip();
+            ctx.fillStyle = line.color2;
+            ctx.fillText(line.text, x, y);
+            ctx.restore();
+        }
+    }
+
+    function measureItem(ctx, it) {
+        let w = 0, h = 0;
+        for (const l of it.lines) {
+            ctx.font = l.font;
+            w = Math.max(w, ctx.measureText(l.text).width);
+            h += fontPx(l.font) * 1.2;
+        }
+        w += 8; h += 4;
+        return it.vertical ? { w: h, h: w } : { w, h };
+    }
+
+    function drawItem(ctx, it, p) {
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        if (it.vertical) ctx.rotate(Math.PI / 2);
+        const bh = it.vertical ? p.w : p.h;
+        let y = -bh / 2 + 2;
+        for (const l of it.lines) {
+            const lh = fontPx(l.font) * 1.2;
+            drawLine(ctx, l, 0, y + lh / 2);
+            y += lh;
+        }
+        ctx.restore();
+    }
+
+    function drawFrame(ctx, v, data, count) {
+        const u = v.height / 100;                // 1% of the image height
+        const pad = u * 1.2;
+        // Title, top-left.
+        ctx.font = 'bold ' + (u * 3).toFixed(1) + 'px system-ui, sans-serif';
+        ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.direction = 'ltr';
+        const tw = ctx.measureText(data.title).width;
+        ctx.fillStyle = 'rgba(255,255,255,0.85)';
+        ctx.fillRect(pad, pad, tw + pad * 2, u * 3 + pad * 2);
+        ctx.fillStyle = '#111';
+        ctx.fillText(data.title, pad * 2, pad * 2);
+        // Legend, count and credit, bottom-right.
+        const rows = (data.legend || []).map(r => ({ text: r.label, color: r.color }));
+        rows.push({ text: (data.strings && data.strings.languages || '{n} languages').replace('{n}', count.toLocaleString()) });
+        rows.push({ text: '© CARTO © OpenStreetMap contributors · langmaps.com', small: true });
+        const fs = u * 1.4, lh = fs * 1.5;
+        ctx.font = fs.toFixed(1) + 'px system-ui, sans-serif';
+        const bw = Math.max(...rows.map(r => ctx.measureText(r.text).width)) + fs * 2 + pad * 2;
+        const bh = rows.length * lh + pad * 2;
+        const bx = v.width - bw - pad, by = v.height - bh - pad;
+        ctx.fillStyle = 'rgba(255,255,255,0.85)';
+        ctx.fillRect(bx, by, bw, bh);
+        rows.forEach((r, i) => {
+            const y = by + pad + i * lh + (lh - fs) / 2;
+            if (r.color) { ctx.fillStyle = r.color; ctx.fillRect(bx + pad, y, fs, fs); }
+            ctx.fillStyle = r.small ? '#555' : '#111';
+            ctx.font = (r.small ? fs * 0.85 : fs).toFixed(1) + 'px system-ui, sans-serif';
+            ctx.fillText(r.text, bx + pad + fs * 1.5, y);
+        });
+    }
+
+    async function run(adapter, opts) {
+        opts = opts || {};
+        const signal = opts.signal, progress = opts.onProgress || function () {};
+        const check = () => { if (signal && signal.aborted) throw abortError(); };
+        const data = adapter();
+        const v = chooseView({ ios: opts.ios != null ? opts.ios : isIOS() });
+        const canvas = document.createElement('canvas');
+        canvas.width = v.width; canvas.height = v.height;
+        try {
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#fafaf8'; ctx.fillRect(0, 0, v.width, v.height);
+            // Fonts first, so historic scripts do not fall back to tofu.
+            const fonts = new Map();
+            for (const it of data.items) for (const l of it.lines) if (!fonts.has(l.font)) fonts.set(l.font, l.text);
+            if (document.fonts && document.fonts.load) {
+                await Promise.all([...fonts].map(([f, t]) => document.fonts.load(f, t).catch(() => null)));
+            }
+            check();
+            // Tiles, six at a time.
+            const list = tiles(v), ts = 256 * v.tileScale;
+            let done = 0, next = 0;
+            progress({ phase: 'tiles', done, total: list.length });
+            const worker = async () => {
+                while (next < list.length) {
+                    const i = next++, t = list[i];
+                    const img = await loadImage(tileUrl(opts.tileStyle, t, i), signal);
+                    ctx.drawImage(img, t.dx, t.dy, ts, ts);
+                    progress({ phase: 'tiles', done: ++done, total: list.length });
+                }
+            };
+            await Promise.all(Array.from({ length: 6 }, worker));
+            check();
+            // Labels.
+            progress({ phase: 'labels', done: 0, total: data.items.length });
+            const boxes = data.items.map((it, i) => {
+                const p = project(it.lat, it.lng, v), m = measureItem(ctx, it);
+                return { id: i, ax: p.x, ay: p.y, w: m.w, h: m.h, priority: it.priority || 0 };
+            });
+            const placed = layout(boxes, { width: v.width, height: v.height });
+            ctx.strokeStyle = '#888'; ctx.lineWidth = 1;
+            for (const p of placed) if (p.leader) { ctx.beginPath(); ctx.moveTo(p.ax, p.ay); ctx.lineTo(p.x, p.y); ctx.stroke(); }
+            ctx.fillStyle = '#c0392b';
+            for (const p of placed) { ctx.beginPath(); ctx.arc(p.ax, p.ay, 3, 0, 2 * Math.PI); ctx.fill(); }
+            placed.forEach(p => drawItem(ctx, data.items[p.id], p));
+            const overlaps = placed.filter(p => p.overlap).map(p => data.items[p.id].id);
+            if (overlaps.length && typeof console !== 'undefined') console.info('[map_export] overlaps', overlaps.length, overlaps);
+            drawFrame(ctx, v, data, data.items.length);
+            check();
+            // Encode.
+            progress({ phase: 'encode', done: 0, total: 1 });
+            let blob = await toBlob(canvas, 'image/png'), ext = 'png';
+            if (blob && blob.size > MAX_BYTES) { blob = await toBlob(canvas, 'image/jpeg', 0.92); ext = 'jpg'; }
+            check();
+            if (!blob) throw new Error('encode failed');
+            const id = String(data.id || 'map').replace(/[\\/:*?"<>|\s]+/g, '_');
+            return { blob, filename: 'langmap-' + (opts.page || 'map') + '-' + id + '-' + stamp() + '.' + ext,
+                     count: data.items.length, overlaps: overlaps.length };
+        } finally {
+            canvas.width = 0; canvas.height = 0;     // free the memory (iOS above all)
+        }
+    }
+
+    function save(res) {
+        const url = URL.createObjectURL(res.blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = res.filename;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+    }
+
+    // Button handler with a progress overlay and Cancel. A second press while
+    // a run is active is ignored.
+    let active = null;
+    function ui(adapterFn, opts) {
+        if (active) return active;
+        opts = opts || {};
+        const S = Object.assign({ rendering: 'Drawing the map… {p}%', cancel: 'Cancel', failed: 'Could not draw the map. Try again.' }, opts.strings || {});
+        const ctl = new AbortController();
+        const box = document.createElement('div');
+        box.className = 'map-export-overlay';
+        box.setAttribute('role', 'status');
+        box.style.cssText = 'position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:100000;background:#fff;color:#111;padding:16px 20px;border-radius:10px;box-shadow:0 4px 24px rgba(0,0,0,.25);font:15px system-ui,sans-serif;display:flex;gap:14px;align-items:center';
+        const msg = document.createElement('span');
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.textContent = S.cancel;
+        btn.onclick = () => ctl.abort();
+        box.append(msg, btn);
+        document.body.appendChild(box);
+        const W = { tiles: [0, 70], labels: [70, 25], encode: [95, 5] };
+        const show = (pct) => { msg.textContent = S.rendering.replace('{p}', String(Math.round(pct))); };
+        show(0);
+        active = run(adapterFn, Object.assign({}, opts, { signal: ctl.signal, onProgress: (e) => {
+            const [b, span] = W[e.phase] || [0, 0];
+            show(b + (e.total ? span * e.done / e.total : 0));
+        } })).then(res => { save(res); box.remove(); return res; }, err => {
+            if (err && err.name === 'AbortError') { box.remove(); return null; }
+            if (typeof console !== 'undefined') console.error('[map_export]', err);
+            msg.textContent = S.failed; btn.textContent = '×'; btn.onclick = () => box.remove();
+            setTimeout(() => box.remove(), 6000);
+            return null;
+        }).finally(() => { active = null; });
+        return active;
+    }
+
+    return { lng0, view, project, tiles, chooseView, layout, run, save, ui };
 });

@@ -155,3 +155,59 @@ console.log('map_export Task 1: OK');
   assert.ok(xa > xb, 'RTL: first form on the right');
   console.log('map_export review fixes (run): OK');
 })().catch(e => { console.error(e); process.exit(1); });
+
+// ── Legend goes where the fewest labels are ──
+{
+  // Labels fill the right half; the left half is empty.
+  const rects = [];
+  for (let x = 2000; x < 4000; x += 100) for (let y = 0; y < 2000; y += 50) rects.push({ x, y, w: 90, h: 40 });
+  const p = M.placeBox(600, 300, rects, 4000, 2000, { margin: 20 });
+  assert.ok(p.x + 600 <= 2000, 'legend lands in the empty half: x=' + p.x);
+  assert.ok(p.x >= 0 && p.y >= 0 && p.y + 300 <= 2000, 'inside the canvas');
+  // With nothing anywhere, it takes the bottom-right corner.
+  const q = M.placeBox(600, 300, [], 4000, 2000, { margin: 20 });
+  assert.deepStrictEqual([q.x, q.y], [4000 - 600 - 20, 2000 - 300 - 20], 'empty map: bottom-right');
+  // A box to avoid (the title) is respected.
+  const r = M.placeBox(600, 300, [], 4000, 2000, { margin: 20, avoid: [{ x: 3000, y: 1500, w: 1000, h: 500 }] });
+  assert.ok(!(r.x + 600 > 3000 && r.y + 300 > 1500), 'avoid box respected');
+  console.log('map_export legend placement: OK');
+}
+
+// ── Fit the view to the data (Kanji Map: East Asia only) ──
+{
+  const pts = [{ lat: 50, lng: 80 }, { lat: 1.35, lng: 103.8 }, { lat: 43, lng: 141.3 }, { lat: 21, lng: 105.8 }];
+  const v = M.fitView(pts, { ios: false, padDeg: 4 });
+  assert.ok(v.width <= 8192 && v.width > 4096, 'desktop width within the 8192 budget, at the deepest zoom: ' + v.width);
+  for (const p of pts) {
+    const q = M.project(p.lat, p.lng, v);
+    assert.ok(q.x > 0 && q.x < v.width && q.y > 0 && q.y < v.height, `point ${p.lat},${p.lng} inside`);
+  }
+  const vi = M.fitView(pts, { ios: true, padDeg: 4 });
+  assert.ok(vi.width * vi.height <= 16.7e6, 'iOS area cap');
+  // tiles still cover the cropped canvas
+  const tl = M.tiles(v);
+  for (let x = 0; x < v.width; x += 128) for (let y = 0; y < v.height; y += 128) {
+    const cx = Math.min(x + 64, v.width - 1), cy = Math.min(y + 64, v.height - 1);
+    assert.ok(tl.some(o => cx >= o.dx && cx < o.dx + 512 && cy >= o.dy && cy < o.dy + 512), 'gap ' + cx + ',' + cy);
+  }
+  // the whole-world view is unchanged
+  assert.strictEqual(M.view({ z: 4, tileScale: 2 }).width, 8192);
+  console.log('map_export fit view: OK');
+}
+
+// run() crops to the data when asked (after the other async tests: they share globals)
+(async () => {
+  await new Promise(r => setTimeout(r, 4000));
+  const ctx = new Proxy({}, { get: (o, k) => k in o ? o[k] : k === 'measureText' ? (s) => ({ width: String(s).length * 8 }) : () => {}, set: (o, k, v) => { o[k] = v; return true; } });
+  let size = null;
+  const canvas = { set width(v) { if (v) size = [v, size && size[1]]; }, get width() { return 0; }, set height(v) { if (v) size = [size[0], v]; }, get height() { return 0; },
+                   getContext: () => ctx, toBlob: (cb) => cb({ size: 10 }) };
+  global.document = { createElement: () => canvas, fonts: { load: async () => [], [Symbol.iterator]: function* () {} } };
+  global.Image = class { set src(v) { setTimeout(() => this.onload(), 0); } };
+  const items = [{ id: 'ja', lat: 35.7, lng: 139.7, priority: 1, lines: [{ text: 'mizu', font: '15px x' }] },
+                 { id: 'vi', lat: 21, lng: 105.8, priority: 1, lines: [{ text: 'nước', font: '15px x' }] }];
+  await M.run(() => ({ id: '水', title: '水', items, legend: [], strings: { languages: '{n}' } }), { page: 'hanmap', fit: 'data', ios: false });
+  const want = M.fitView(items, { ios: false });
+  assert.deepStrictEqual(size, [want.width, want.height], 'canvas is the fitted view');
+  console.log('map_export run fit: OK');
+})().catch(e => { console.error(e); process.exit(1); });

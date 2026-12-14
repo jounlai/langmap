@@ -23,18 +23,40 @@
         return (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * scale;
     }
 
-    function view({ z, tileScale, latN = 75, latS = -56 }) {
+    // A view is a crop of the Web Mercator world at zoom z: by default the
+    // whole world cut at lng0, or [lngW, lngE] × [latS, latN] for a regional map.
+    function view({ z, tileScale, latN = 75, latS = -56, lngW = lng0, lngE = lngW + 360 }) {
         const scale = 256 * tileScale * Math.pow(2, z);
-        const x0 = (lng0 + 180) / 360 * scale;
+        const x0 = (lngW + 180) / 360 * scale;
         const y0 = mercY(latN, scale);
-        return { z, tileScale, scale, x0, y0, width: scale, height: Math.round(mercY(latS, scale) - y0) };
+        return { z, tileScale, scale, x0, y0, lng0: lngW, width: Math.round((lngE - lngW) / 360 * scale),
+                 height: Math.round(mercY(latS, scale) - y0) };
     }
 
     function project(lat, lng, v) {
+        const a = v.lng0 != null ? v.lng0 : lng0;
         let l = lng;
-        while (l < lng0) l += 360;
-        while (l >= lng0 + 360) l -= 360;
-        return { x: (l - lng0) / 360 * v.scale, y: mercY(lat, v.scale) - v.y0 };
+        while (l < a) l += 360;
+        while (l >= a + 360) l -= 360;
+        return { x: (l - a) / 360 * v.scale, y: mercY(lat, v.scale) - v.y0 };
+    }
+
+    // The deepest view that holds every point (plus padDeg for the labels)
+    // within the size budget: 8192 px a side on desktop, 16.7 MP on iOS.
+    function fitView(points, { ios, padDeg = 4 } = {}) {
+        let n = -90, sth = 90, w = Infinity, e = -Infinity;
+        for (const p of points) {
+            let l = p.lng; while (l < lng0) l += 360; while (l >= lng0 + 360) l -= 360;
+            n = Math.max(n, p.lat); sth = Math.min(sth, p.lat); w = Math.min(w, l); e = Math.max(e, l);
+        }
+        if (!points.length) return chooseView({ ios });
+        const b = { latN: Math.min(80, n + padDeg), latS: Math.max(-80, sth - padDeg), lngW: w - padDeg * 1.5, lngE: e + padDeg * 1.5 };
+        const maxW = ios ? 4096 : 8192, maxArea = ios ? 16.7e6 : 8192 * 8192;
+        for (let z = 10; z >= 0; z--) {
+            const v = view(Object.assign({ z, tileScale: 2 }, b));
+            if (v.width <= maxW && v.width * v.height <= maxArea) return v;
+        }
+        return view(Object.assign({ z: 0, tileScale: 2 }, b));
     }
 
     function tiles(v) {
@@ -408,7 +430,9 @@
         await nextFrame();                                // let the overlay paint first
         const data = await adapter();
         check();
-        const v = chooseView({ ios: opts.ios != null ? opts.ios : isIOS() });
+        // A regional map (the Kanji Map: East Asia) is cropped to its data.
+        const ios = opts.ios != null ? opts.ios : isIOS();
+        const v = opts.fit === 'data' ? fitView(data.items, { ios }) : chooseView({ ios });
         const canvas = document.createElement('canvas');
         canvas.width = v.width; canvas.height = v.height;
         try {
@@ -545,5 +569,5 @@
         return btn;
     }
 
-    return { lng0, view, project, tiles, chooseView, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, placeBox, _measureItem: measureItem };
+    return { lng0, view, project, tiles, chooseView, fitView, layout, run, save, ui, STRINGS, strings, labelLines, mountButton, facesToLoad, placeBox, _measureItem: measureItem };
 });

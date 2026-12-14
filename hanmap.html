@@ -7889,7 +7889,7 @@
         }
         window.__mapExportStart = function () {
             const M = window.MapExport;
-            return M.ui(hanmapExportAdapter, { page: 'hanmap', tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(uiLang.split('_')[0]) });
+            return M.ui(hanmapExportAdapter, { page: 'hanmap', fit: 'data', tileTemplate: (/cartocdn/.test((TILE_LAYERS[_currentTilesMode] || {}).url || '') ? TILE_LAYERS[_currentTilesMode] : TILE_LAYERS.flat).url, strings: M.strings(uiLang.split('_')[0]) });
         };
 
         function hanmapLabelColor(code) {
@@ -14619,7 +14619,7 @@
     })();
     </script>
 <script src="ipa_synth/speak.js?v=65" defer></script>
-    <script src="map_export.js?v=4" defer></script>
+    <script src="map_export.js?v=5" defer></script>
     <script>document.addEventListener('DOMContentLoaded', function () {
         if (window.MapExport) MapExport.mountButton({ start: function () { return window.__mapExportStart && window.__mapExportStart(); },
             lang: function () { return (window.__langmap && window.__langmap.uiLang) || 'en'; } });

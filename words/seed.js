@@ -463,6 +463,14 @@ WORDS.seed = {
     my: "plain",
     or: "plain",
     si: "bija",
+    prs: "tawxma",
+    fr_lu: "plain",
+    fr_cm: "plain",
+    fr_sn: "plain",
+    fr_ci: "plain",
+    fr_ht: "plain",
+    fr_be: "plain",
+    fr_ch: "plain",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -890,5 +898,13 @@ WORDS.seed = {
     my: ["အစေ့", "ʔəsḭ"],  // en.wiktionary Burmese "အစေ့" n. seed (fertilized grain), /ʔəsḭ/; seed (botany) translation table အစေ့ first, also အဆန်
     or: ["ମଞ୍ଜି", "mɔndʒi"],  // Wiktionary ମଞ୍ଜି 'sprout; seed' /mɔn̪d͡ʒi/; Praharaj ମଞ୍ଜି '1. seed. 2. Paddy and other seeds kept for sowing'
     si: ["බීජය", "biːdʒəjə"],  // Carter (DSAL) බීජය 'n. seed; germ …' (Sanskrit bīja, same word as Bengali বীজ). IPA from spelling in row style
+    prs: ["تخم", "tʊxm"],  // en.Wiktionary Persian تخم 'seed, grain', regional table Dari تخم (Tajik тухм), Dari formal/Kabuli [t̪ʰʊxm]; en.Wiktionary seed translations Persian تخم (first listed)
+    fr_lu: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
+    fr_cm: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
+    fr_sn: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
+    fr_ci: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
+    fr_ht: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
+    fr_be: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
+    fr_ch: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
   }
 };

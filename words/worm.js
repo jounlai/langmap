@@ -434,6 +434,8 @@ WORDS.worm = {
     bn: "plain",
     mr: "plain",
     gu: "kita",
+    th_n: "plain",
+    th_s: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -838,5 +840,7 @@ WORDS.worm = {
     bn: ["কেঁচো", "kẽtʃo"],  // Wiktionary কেঁচো 'earthworm' /kẽt͡ʃo/; Samsad (Biswas) কেঁচো 'the earthworm'; bn.wikipedia article কেঁচো
     mr: ["गांडूळ", "ɡaːɳɖuːɭ"],  // Berntsen गांडूळ 'earthworm'; Molesworth गांडूळ 'The common earth-worm'; mr.wikipedia article गांडूळ
     gu: ["કીડો", "kiːɽo"],  // Wiktionary કીડો 'insect, bug, worm' /ˈki.ɽo/ (< Sanskrit kīṭá); GujaratiLexicon worm: 'કીડો, જંતુ …, અળસિયું'
+    th_n: ["หนอน", "nɔːn˩˧"],  // IDS Khamuang (Chiang Mai variety) 'worm' nɔ:n.1; th.wiktionary Thai หนอน (< Proto-Tai *ʰnoːlᴬ) cognate Northern Thai ᩉ᩠ᨶᩬᩁ; tone ˩˧ as the row's หมา maː˩˧ (IDS tone 1). IDS gives no separate earthworm word
+    th_s: ["หนอน", "nɔːn˩˧"],  // IDS Southern Tai (Songkhla variety) 'worm' nɔ:n.1; th.wiktionary Thai หนอน 'larva; other soft legless invertebrate'; tone ˩˧ as the row's หมา maː˩˧ (IDS tone 1)
   }
 };

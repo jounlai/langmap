@@ -464,6 +464,8 @@ WORDS.walk = {
     tt: "yori",
     gu: "plain",
     ur: "plain",
+    de_lu: "plain",
+    gsw: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -898,5 +900,7 @@ WORDS.walk = {
     tt: ["йөрү", "jøˈry"],  // NorthEuraLex Tatar йөрү [jœrʉ]; en.Wiktionary Tatar йөрергә 'to walk'; Savelyev Turkic (lexibank) 'walk' yör
     gu: ["ચાલવું", "tʃaːlʋũ"],  // Wiktionary ચાલવું 'to go, to move; to walk, stroll' /ˈt͡ʃɑl.ʋũ/ (< Sanskrit calati); GujaratiLexicon walk: 'ચાલવું …'. Family as Marathi चालणे
     ur: ["چلنا", "tʃəlnaː"],  // Wiktionary چلنا 'to go; to walk; to move' /t͡ʃəl.nɑː/ (< Sanskrit calati); Platts چلنا 'To move, stir; to go … to walk'. Family as row-mates चालणे / ચાલવું
+    de_lu: ["gehen", "ˈɡeːən"],  // en.Wiktionary 'walk' translations (to move on the feet: gehen) + German entry gehen /ˈɡeːən/ 'to go, to walk', no regional label; from Proto-Germanic *gāną; Standard German as used in Luxembourg; IPA as the row's stehen [ˈʃteːən]
+    gsw: ["laufe", "ˈlæu̯fə"],  // en.Wiktionary 'walk' translation table Alemannic German laufe; Alemannic entry laufe 'to run, go' (move on foot), (Zürich) /ˈlæu̯fə/, (Bern) /ˈlɔu̯fə/ (loufe), citing the Zürichdeutsches Wörterbuch (Weber/Bächtold 1961) lauffe and Wörterbuch Berndeutsch loufe; < MHG loufen < Proto-West Germanic *hlaupan; Zürich form as the row's stah /ʃtɒː/, ässe
   }
 };

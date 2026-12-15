@@ -454,6 +454,13 @@ WORDS.ice = {
     mr: "barf",
     si: "isa",
     gu: "barf",
+    yue_dg: "bing",
+    nan_xm: "bing",
+    nan_qz: "bing",
+    nan_zz: "bing",
+    nan_ph: "plain",
+    nan_pn: "plain",
+    nan_te: "plain",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -870,5 +877,12 @@ WORDS.ice = {
     mr: ["बर्फ", "bəɾpʰ"],  // Wiktionary ice trans बर्फ; entry 'snow; ice' /bəɾ.pʰə/ (from Persian barf); Berntsen बर्फ 'snow, ice'. Final schwa dropped as row
     si: ["අයිස්", "ajis"],  // Wiktionary ice trans අයිස්, from English ice (as Malayalam ഐസ് in this row set). IPA from spelling
     gu: ["બરફ", "bəɾəf"],  // Wiktionary ice trans બરફ; entry 'ice; snow' (from Persian barf); GujaratiLexicon ice: 'થીજેલું ઘનસ્વરૂપ પાણી, બરફ'. IPA from spelling
+    yue_dg: ["冰", "pəŋ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 'ice' (Dongguan 冰, 雪 — 冰 first); reading MCPDict 東莞 冰 pəŋ T1 (yinping ˨˩˧ as 千/东)
+    nan_xm: ["冰", "piɪŋ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/冰 'ice' (Xiamen 冰 first, 霜); lexibank liusinitic Xiamen 'ice' 冰 piŋ55; en.wiktionary 冰 zh-pron (Mainland peng, Xiamen /piɪŋ⁴⁴/)
+    nan_qz: ["冰", "piɪŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Quanzhou 冰 first, 霜); en.wiktionary 冰 zh-pron (Mainland peng, Quanzhou /piɪŋ³³/); MCPDict 泉州 冰 piŋ1
+    nan_zz: ["冰", "piɪŋ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Zhangzhou 冰 first, 霜); en.wiktionary 冰 zh-pron (Mainland peng, Zhangzhou /piɪŋ⁴⁴/); MCPDict 漳州 冰 piŋ1
+    nan_ph: ["霜", "sŋ̍˧˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Philippine-MN 霜 only); en.wiktionary 霜 '(Southern Min) ice', zh-pron ph: sng (vernacular), Philippines /sŋ̍³³/
+    nan_pn: ["霜", "sŋ̍˧˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Malaysia-MN = Penang 霜 first, 冰); en.wiktionary 霜 '(Southern Min) ice', vernacular sng; MCPDict 檳城 霜 sŋ̍1 (Penang tone 1 = 33)
+    nan_te: ["霜", "sɯŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Chaozhou 霜 first, 冰); lexibank beidasinitic Chaozhou 'ice' sɯŋ³³; en.wiktionary 霜 '(Southern Min) ice', zh-pron Teochew seng1 /sɯŋ³³/
   }
 };

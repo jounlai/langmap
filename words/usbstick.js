@@ -169,6 +169,8 @@ WORDS.usbstick = {
     es_an: "pen",
     fr_af: "key",
     fr_qc: "key",
+    es_pr: "memory",
+    es_uy: "memory",
   },
   routes: {
     stick: {"color":"#2563eb","emoji":"🪵","en":"a stick (USB-Stick, muistitikku, minnepinne)","ja":"棒 (USB-Stick, muistitikku, minnepinne)","ko":"막대 (USB-Stick, muistitikku, minnepinne)","zh":"棒 (USB-Stick, muistitikku, minnepinne)","yue":"棒 (USB-Stick, muistitikku, minnepinne)","vi":"cái que (USB-Stick, muistitikku, minnepinne)","th":"แท่ง (USB-Stick, muistitikku, minnepinne)","id":"batang (USB-Stick, muistitikku, minnepinne)","hi":"छड़ी (USB-Stick, muistitikku, minnepinne)","de":"ein Stab (USB-Stick, muistitikku, minnepinne)","fr":"un bâton (USB-Stick, muistitikku, minnepinne)","it":"un bastoncino (USB-Stick, muistitikku, minnepinne)","es":"un palo (USB-Stick, muistitikku, minnepinne)","pt":"um bastão (USB-Stick, muistitikku, minnepinne)","ru":"палочка (USB-Stick, muistitikku, minnepinne)","uk":"паличка (USB-Stick, muistitikku, minnepinne)","ar":"عصا (USB-Stick, muistitikku, minnepinne)","he":"מקל (USB-Stick, muistitikku, minnepinne)","sw":"fimbo (USB-Stick, muistitikku, minnepinne)"},
@@ -277,5 +279,7 @@ WORDS.usbstick = {
     es_an: ["pendrive", "penˈdɾaib"],  // en.Wiktionary pendrive 'flash drive, pen drive, USB drive' /penˈdɾaib/ [pẽn̪ˈd̪ɾai̯β̞], borrowed from English pen drive, no regional label (the colloquial pincho is tagged Spain); same peninsular word as the Spanish row
     fr_af: ["clé USB", "kle y ɛs be"],  // en.Wiktionary French clé USB 'USB flash drive' /kle y.ɛs.be/, first in the 'USB flash drive' translation table, no regional label; standard French term (Wikipedia: Clé USB)
     fr_qc: ["clé USB", "kle y ɛs be"],  // en.Wiktionary French clé USB 'USB flash drive' /kle y.ɛs.be/, first in the 'USB flash drive' translation table, no regional label; standard French term (Wikipedia: Clé USB)
+    es_pr: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label; synonyms lápiz de memoria, lápiz USB, pendrive) and first in the 'USB flash drive' translation table; memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name, as in the es_mx/es_ar rows — no country-specific source found, so colloquial pendrive is not given
+    es_uy: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label; synonyms lápiz de memoria, lápiz USB, pendrive) and first in the 'USB flash drive' translation table; memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name, as in the es_mx/es_ar rows — no country-specific source found, so colloquial pendrive is not given
   },
 };

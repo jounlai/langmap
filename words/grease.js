@@ -421,6 +421,9 @@ WORDS.grease = {
     mr: "carb",
     si: "plain",
     gu: "carb",
+    nan_xm: "plain",
+    nan_ph: "plain",
+    nan_pn: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -813,5 +816,8 @@ WORDS.grease = {
     mr: ["चरबी", "tsəɾbiː"],  // Molesworth (DSAL) चरबी 'Fat, suet, grease' (from Persian, same word as Urdu چربی). IPA in row style (च = ts as चालणे tsaːlɳe)
     si: ["තෙල්", "tel"],  // Carter (DSAL) තෙලා 'oil; fat, grease' (modern form තෙල්). IPA from spelling
     gu: ["ચરબી", "tʃəɾbiː"],  // GujaratiLexicon grease 'મરેલા પ્રાણીની ઓગળેલી ચરબી …' and fat 'ચરબી'; from Persian čarbī, same word as Urdu چربی. IPA from spelling
+    nan_xm: ["油", "iu˨˦"],  // en.wiktionary 油 'oil: fat, grease, lard, etc.', zh-pron Mainland iû, Xiamen /iu²⁴/; en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Xiamen 肉油, 豬油). As the nan row
+    nan_ph: ["油", "iu˨˦"],  // en.wiktionary 油 'oil: fat, grease, lard, etc.', zh-pron ph: iû, Philippines /iu²⁴/
+    nan_pn: ["肉油", "baʔ˧ iu˨˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Malaysia-MN = Penang 肉油); en.wiktionary 肉油 '(Hokkien) lard', zh-pron pn: bah-iû, Penang /baʔ³ iu²³/ (citation tones). Literally 'meat oil'
   }
 };

@@ -554,6 +554,10 @@ WORDS.long = {
     te: "plain",
     bn: "lamba",
     or: "lamba",
+    pt_mo: "plain",
+    pt_mz: "plain",
+    pt_cv: "plain",
+    pt_ao: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1082,5 +1086,9 @@ WORDS.long = {
     te: ["పొడవైన", "poɖaʋaina"],  // Wiktionary పొడవైన 'long' (also in long trans table); Brown పొడుగు/పొడవు 'adj. High, tall, long'. Attributive like row బరువైన
     bn: ["লম্বা", "lɔmba"],  // Wiktionary long trans লম্বা (with দীর্ঘ); Samsad (Biswas) লম্বা 'tall; lofty; long'; NorthEuraLex LONG লম্বা [lɔmba]
     or: ["ଲମ୍ବା", "lɔmbaː"],  // Praharaj (DSAL) ଲମ୍ବା '1. Long; lengthy. … 3. Tall' (Sanskrit lamba); Wiktionary's table has the learned ଦୀର୍ଘ
+    pt_mo: ["comprido", "kõˈpɾidu"],  // Dicionário Priberam comprido 'longo, extenso' (no regional label); en.Wiktionary comprido 'long (having great length)' /kõˈpɾi.du/ (Portugal); NorthEuraLex Portuguese long comprido; the same word in the pt and pt_br rows (standard Portuguese word; European-norm pronunciation)
+    pt_mz: ["comprido", "kõˈpɾidu"],  // Dicionário Priberam comprido 'longo, extenso' (no regional label); en.Wiktionary comprido 'long (having great length)' /kõˈpɾi.du/ (Portugal); NorthEuraLex Portuguese long comprido; the same word in the pt and pt_br rows (standard Portuguese word; European-norm pronunciation)
+    pt_cv: ["comprido", "kõˈpɾidu"],  // Dicionário Priberam comprido 'longo, extenso' (no regional label); en.Wiktionary comprido 'long (having great length)' /kõˈpɾi.du/ (Portugal); NorthEuraLex Portuguese long comprido; the same word in the pt and pt_br rows (standard Portuguese word; European-norm pronunciation)
+    pt_ao: ["comprido", "kõˈpɾidu"],  // Dicionário Priberam comprido 'longo, extenso' (no regional label); en.Wiktionary comprido 'long (having great length)' /kõˈpɾi.du/ (Portugal); NorthEuraLex Portuguese long comprido; the same word in the pt and pt_br rows (standard Portuguese word; European-norm pronunciation)
   }
 };

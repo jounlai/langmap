@@ -553,6 +553,9 @@ WORDS.know = {
     kn: "plain",
     ta: "plain",
     te: "plain",
+    ar_jo: "arafa",
+    ar_ps: "arafa",
+    nan_pn: "tre",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1083,5 +1086,8 @@ WORDS.know = {
     kn: ["ತಿಳಿ", "tiɭi"],  // Wiktionary ತಿಳಿ (verb) 'to learn; know; understand' /t̪iɭi/. IPA in row style (ತಿನ್ನು tinːu)
     ta: ["அறி", "ari"],  // Wiktionary அறி 'to know, understand, recognize' /ɐriː/ (Proto-Dravidian *aṯV- 'to know'; cognate of Malayalam അറിയുക in this row set)
     te: ["తెలియు", "t̪eliju"],  // Brown's Telugu-English Dictionary తెలియు '… v. a. To know, to perceive'; NorthEuraLex KNOW తెలిసికొను (its compound 'come to know'). IPA from spelling as row తిను
+    ar_jo: ["عرف", "ˈʕirif"],  // en.wiktionary South Levantine Arabic عرف ʕirif [ˈʕi.rˤɪf] 'to know' (present بعرف biʕrif); perfect as the row's أكل ˈʔakal; Module:Swadesh/data/ajp no. 103 عرف ʕirif
+    ar_ps: ["يعرف", "ˈjiʕrif"],  // en.wiktionary South Levantine Arabic عرف ʕirif 'to know', present بعرف biʕrif (bare stem yiʕrif, as the row's يشرب ˈjiʃrab); Module:Swadesh/data/ajp no. 103 عرف
+    nan_pn: ["知", "tsai˧˧"],  // en.wiktionary Module:dialect synonyms/zh/知道 'to know' (Malaysia-MN = Penang 知 first, 知影); en.wiktionary 知 zh-pron (Hokkien chai colloquial), Penang tone 1 /t͡sai³³/. As the sibling rows
   }
 };

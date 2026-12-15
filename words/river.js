@@ -485,6 +485,18 @@ WORDS.river = {
     yue: "plain",
     nan: "plain",
     cdo: "plain",
+    prs: "rod",
+    zh_db: "plain",
+    zh_sc: "plain",
+    yue_ts: "plain",
+    zh_jh: "plain",
+    zh_jn: "plain",
+    zh_xa: "plain",
+    zh_cd: "plain",
+    zh_nj: "plain",
+    nan_xm: "plain",
+    nan_qz: "plain",
+    nan_ph: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -939,5 +951,17 @@ WORDS.river = {
     yue: ["河", "hɔː˨˩"],  // lexibank liusinitic (Liu et al. 2007) Guangzhou 'river' 河 hɔ21 (also 江 kɔŋ53); en.wiktionary 河 zh-pron (Cantonese ho4 /hɔː²¹/)
     nan: ["溪", "kʰue˦˦"],  // en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn; 濁水溪 Lô-chúi-khe 'Zhuoshui River'), Hokkien khoe, Taipei /kʰue⁴⁴/; 教育部臺灣台語常用詞辭典 溪 khe/khue 河川; lexibank liusinitic Xiamen 'river' kʰue55 (same word)
     cdo: ["河", "o˥˧"],  // lexibank liusinitic (Liu et al. 2007) Fuzhou 'river' 河 o53 (also 江); en.wiktionary 河 zh-pron (Fuzhou ò̤ /o⁵³/)
+    prs: ["رود / رودخانه", "roːd / roːdxɑːna"],  // en.Wiktionary Persian رود 'river' Dari formal/Kabuli [roːd̪] (rōd) and رودخانه 'river' Dari formal [roːd̪.xɑː.ná] (rōdxāna); دریا in the sense 'river' is labelled Tajik, elsewhere obsolete or fossilized
+    zh_db: ["河", "xɤ˨˦"],  // lexibank liusinitic (Liu et al. 2007) Harbin 'river' 河 xɤ24 (also 江 tɕiaŋ44); MCPDict 哈爾濱 河 xɤ T2
+    zh_sc: ["河", "xo˨˩"],  // lexibank liusinitic (Liu et al. 2007) Chengdu 'river' 河 xo21 (also 江 tɕiaŋ45); en.wiktionary 河 zh-pron (Sichuanese ho2); MCPDict 成都 河 xo T2
+    yue_ts: ["河", "huɔ˨˨"],  // en.wiktionary 河 zh-pron (Taishanese ho3, note 'ho3 - river'); reading MCPDict 台山 河 huɔ T4 (yangping = row ˨˨, as 头 heu˨˨)
+    zh_jh: ["河", "xo˩˧"],  // lexibank liusinitic (Liu et al. 2007) Nanjing 'river' 河 xo13 (also 江 tɕiɑ̃31), the row's Nanjing reading point; en.wiktionary 河 zh-pron (Nanjing hó); MCPDict 南京 河 xo T2
+    zh_jn: ["河", "xə˦˨"],  // lexibank liusinitic (Liu et al. 2007) Jinan 'river' 河 xɤ53 (also 江 tɕiɑŋ214); reading MCPDict 濟南 河 xə T2 (row yangping ˦˨)
+    zh_xa: ["河", "xuo˨˦"],  // lexibank liusinitic (Liu et al. 2007) Xi'an 'river' 河 xuo24 (also 江 tɕiɑŋ21); en.wiktionary 河 zh-pron (Xi'an huó); MCPDict 西安 河 xuɤ T2
+    zh_cd: ["河", "xo˨˩"],  // lexibank liusinitic (Liu et al. 2007) Chengdu 'river' 河 xo21 (also 江 tɕiaŋ45); en.wiktionary 河 zh-pron (Sichuanese ho2); MCPDict 成都 河 xo T2
+    zh_nj: ["河", "xo˨˦"],  // lexibank liusinitic (Liu et al. 2007) Nanjing 'river' 河 xo13 (also 江 tɕiɑ̃31); en.wiktionary 河 zh-pron (Nanjing hó); reading MCPDict 南京 河 xo T2 (row yangping ˨˦ as in 头)
+    nan_xm: ["溪", "kʰue˦˦"],  // lexibank liusinitic (Liu et al. 2007) Xiamen 'river' kʰue55 (same word as the nan row); en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn), zh-pron xm: khoe (Xiamen, Quanzhou: khoe vernacular), Xiamen /kʰue⁴⁴/
+    nan_qz: ["溪", "kʰue˧˧"],  // en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn), zh-pron qz: khoe (note: Xiamen, Quanzhou khoe vernacular), Quanzhou /kʰue³³/; MCPDict 泉州 溪 kʰue1 '~水'
+    nan_ph: ["溪", "kʰue˧˧"],  // en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn), zh-pron ph: khoe, Philippines /kʰue³³/; MCPDict 晉江 溪 kʰue1 白
   }
 };

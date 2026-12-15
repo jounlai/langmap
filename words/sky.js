@@ -581,6 +581,10 @@ WORDS.sky = {
     yue: "tian",
     nan: "tian",
     cdo: "tian",
+    yue_zs: "tian",
+    nan_xm: "tian",
+    nan_ph: "tian",
+    nan_hai: "tian",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1132,5 +1136,9 @@ WORDS.sky = {
     yue: ["天", "tʰiːn˥"],  // en.wiktionary Module:dialect synonyms/zh/天空 'sky' (Guangzhou 天; Hong Kong 天); en.wiktionary 天 zh-pron (Cantonese tin1 /tʰiːn⁵⁵/); lexibank liusinitic Guangzhou 'sky' 天空 tʰin55 hoŋ53 (the formal compound)
     nan: ["天", "tʰĩ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/天空 'sky' (Xiamen 天); 教育部臺灣台語常用詞辭典 天 白 thinn 地球周圍，日月星辰羅列的空間; en.wiktionary 天 zh-pron (Hokkien thiⁿ, Taipei /tʰĩ⁴⁴/). lexibank liusinitic Xiamen gives 天頂 tʰĩ tiŋ 'up in the sky'
     cdo: ["天", "tʰieŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/天空 'sky' (Fuzhou 天); en.wiktionary 天 zh-pron (Fuzhou tiĕng /tʰieŋ⁵⁵/); lexibank liusinitic Fuzhou 'sky' 天中 tʰieŋ55 nøyŋ55 (same head)
+    yue_zs: ["天", "tʰin˥˥"],  // en.wiktionary Module:dialect synonyms/zh/天空 'sky' (Zhongshan 天); reading MCPDict 中山 天 tʰin1 (row yinping ˥˥)
+    nan_xm: ["天", "tʰĩ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/天空 'sky' (Xiamen 天); en.wiktionary 天 zh-pron (Hokkien thiⁿ vernacular 'sky; weather', Xiamen /tʰĩ⁴⁴/)
+    nan_ph: ["天", "tʰĩ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/天空 (Philippine-MN 天 first, 天頂); en.wiktionary 天 zh-pron (ph: thiⁿ vernacular 'sky; weather', Philippines /tʰĩ³³/)
+    nan_hai: ["天", "hi˨˧"],  // MCPDict 海口 天 hi1 白 '~上' (up in the sky; yinping = row ˨˧, as 冰 ɓeŋ˨˧); en.wiktionary 天 'sky'
   }
 };

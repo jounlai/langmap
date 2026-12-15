@@ -560,6 +560,17 @@ WORDS.grass = {
     ca: "herba",
     scn: "herba",
     pa: "ghasa",
+    ar_jo: "plain",
+    ar_ps: "plain",
+    ar_lev: "plain",
+    ar_ma: "plain",
+    prs: "plain",
+    es_uy: "plain",
+    pt_mo: "herba",
+    pt_mz: "herba",
+    pt_cv: "herba",
+    pt_ao: "herba",
+    ca_va: "herba",
   },
   family2: {
     pt: "plain",
@@ -1090,5 +1101,16 @@ WORDS.grass = {
     ca: ["herba", "ˈerbə"],  // en.Wiktionary herba 'grass' (also 'herb') [ˈer.bə] (Central), < Latin herba; NorthEuraLex Catalan grass herba; 'grass' translation table herba
     scn: ["erva", "ˈɛrva"],  // en.Wiktionary 'grass (ground cover plant)' translation table: Sicilian erva (first; also erba, èriva, ierva, jerva); Sicilian erva < Latin herba; IPA from regular spelling
     pa: ["ਘਾਹ", "kaː˩"],  // Wiktionary ਘਾਹ 'grass, turf, herbage' /käː˩/ (inherited, Prakrit ghāsa); Maya Singh ਘਾਹ 'Grass, hay'; same word as Urdu گھاس / Gujarati ઘાસ
+    ar_jo: ["حشيش", "ħaˈʃiːʃ"],  // en.wiktionary South Levantine Arabic حشيش ḥašīš [ħaˈʃiːʃ] 'grass, weeds, herbs' (singulative حشيشة 'blade of grass'); Module:Swadesh/data/ajp no. 60 'grass' حشيش /ħaˈʃiːʃ/
+    ar_ps: ["حشيش", "ħaˈʃiːʃ"],  // en.wiktionary South Levantine Arabic حشيش ḥašīš [ħaˈʃiːʃ] 'grass, weeds, herbs' (singulative حشيشة 'blade of grass'); Module:Swadesh/data/ajp no. 60 'grass' حشيش /ħaˈʃiːʃ/
+    ar_lev: ["حشيش", "ħaʃiːʃ"],  // en.wiktionary South Levantine Arabic حشيش ḥašīš [ħaˈʃiːʃ] 'grass, weeds, herbs' (singulative حشيشة 'blade of grass'); Module:Swadesh/data/ajp no. 60 'grass' حشيش /ħaˈʃiːʃ/
+    ar_ma: ["ربيع", "rbiːʕ"],  // en.wiktionary Moroccan Arabic ربيع rbīʕ /rbiːʕ/ 'spring; grass'; grass translations Moroccan Arabic ربيع; Module:Swadesh/data/ary no. 60 'grass' ربيع rbīʕ (also حشيش ḥšiš)
+    prs: ["سبزه / علف", "sabza / ʔalaf"],  // en.Wiktionary grass translations (ground cover plant), Dari: سَبْزَه, عَلَف; en.Wiktionary Persian سبزه 'grass' Dari formal [säb.zá] and علف 'fodder, grass' Dari formal [ʔä.láf]
+    es_uy: ["pasto", "ˈpasto"],  // Diccionario de americanismos pasto I.1 'césped' (Mx, Ni, Pa, PR, Co, Ec, Pe, Bo, Ch, Py, Ar, Ur — Ur listed); en.Wiktionary pasto 'grass' (tagged Mexico, Colombia, Peru, Bolivia, Southern Cone), 'lawn', /ˈpasto/; < Latin pāstus 'pasture'; same as the es_ar row
+    pt_mo: ["erva", "ˈɛɾvɐ"],  // Dicionário Priberam erva (no regional label) 'plantas de pasto ou forragem', 'extensão de relva ou de plantas herbáceas', < Latin herba; en.Wiktionary erva 'grass' /ˈɛɾ.vɐ/ (Portugal); NorthEuraLex Portuguese grass erva (standard Portuguese word; European-norm pronunciation). The pt row's second form relva is not given: no source found for its use in this variety
+    pt_mz: ["erva", "ˈɛɾvɐ"],  // Dicionário Priberam erva (no regional label) 'plantas de pasto ou forragem', 'extensão de relva ou de plantas herbáceas', < Latin herba; en.Wiktionary erva 'grass' /ˈɛɾ.vɐ/ (Portugal); NorthEuraLex Portuguese grass erva (standard Portuguese word; European-norm pronunciation). The pt row's second form relva is not given: no source found for its use in this variety
+    pt_cv: ["erva", "ˈɛɾvɐ"],  // Dicionário Priberam erva (no regional label) 'plantas de pasto ou forragem', 'extensão de relva ou de plantas herbáceas', < Latin herba; en.Wiktionary erva 'grass' /ˈɛɾ.vɐ/ (Portugal); NorthEuraLex Portuguese grass erva (standard Portuguese word; European-norm pronunciation). The pt row's second form relva is not given: no source found for its use in this variety
+    pt_ao: ["erva", "ˈɛɾvɐ"],  // Dicionário Priberam erva (no regional label) 'plantas de pasto ou forragem', 'extensão de relva ou de plantas herbáceas', < Latin herba; en.Wiktionary erva 'grass' /ˈɛɾ.vɐ/ (Portugal); NorthEuraLex Portuguese grass erva (standard Portuguese word; European-norm pronunciation). The pt row's second form relva is not given: no source found for its use in this variety
+    ca_va: ["herba", "ˈeɾba"],  // AVL Diccionari normatiu valencià herba [éɾba] 2 'conjunt d'herbes' (Florix l'herba dels prats; Van xafar l'herba); en.Wiktionary herba 'grass', < Latin herba; NorthEuraLex Catalan grass herba (AVL gespa [ʤéspa] is the lawn turf)
   }
 };

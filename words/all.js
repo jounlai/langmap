@@ -425,6 +425,28 @@ WORDS.all = {
     km: "plain",
     gu: "plain",
     pa: "sarwas",
+    ar_jo: "kull",
+    ar_ps: "kull",
+    ar_lev: "kull",
+    ar_eg: "kull",
+    ar_ma: "plain",
+    zh_db: "plain",
+    zh_sc: "plain",
+    zh_jh: "plain",
+    zh_jn: "plain",
+    zh_xa: "plain",
+    zh_cd: "plain",
+    zh_nj: "plain",
+    nan_xm: "plain",
+    nan_qz: "plain",
+    nan_zz: "plain",
+    nan_ph: "plain",
+    nan_pn: "plain",
+    nan_te: "plain",
+    pt_mo: "totus",
+    pt_mz: "totus",
+    pt_cv: "totus",
+    pt_ao: "totus",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -810,5 +832,27 @@ WORDS.all = {
     km: ["ទាំងអស់", "tĕəŋ ˈʔɑh"],  // English Wiktionary Khmer "ទាំងអស់" adj. all of, all, /tĕəŋ ˈʔɑh/; 'all' translation table (every individual of the given class) Khmer ទាំងអស់ first. ABVD Khmer gives krup (គ្រប់ 'every')
     gu: ["બધું", "bədʱũ"],  // Wiktionary all trans (every individual) બધું; GujaratiLexicon all: બધા, તમામ … IPA from spelling in row style
     pa: ["ਸਭ", "səb˥"],  // Wiktionary all trans ਸਭ (pronoun 'all, every, each'; inherited from Sanskrit sárva, CDIAL 13276); Maya Singh's Panjabi Dictionary ਸਭ 'All, the whole'. IPA in row tone style (final ਭ → high tone, as row ਖੰਭ kʰəmb˥)
+    ar_jo: ["كل", "kull"],  // en.wiktionary South Levantine Arabic كلّ kull /kull/ [kʊl] (determiner 'every, each'; noun 'whole', كلّهم 'all of them'); Module:Swadesh/data/ajp no. 17 'all' كل kull /ˈkull/
+    ar_ps: ["كل", "kull"],  // en.wiktionary South Levantine Arabic كلّ kull /kull/ [kʊl] (determiner 'every, each'; noun 'whole', كلّهم 'all of them'); Module:Swadesh/data/ajp no. 17 'all' كل kull /ˈkull/
+    ar_lev: ["كل", "kull"],  // en.wiktionary South Levantine Arabic كلّ kull /kull/ [kʊl] (determiner 'every, each'; noun 'whole', كلّهم 'all of them'); Module:Swadesh/data/ajp no. 17 'all' كل kull /ˈkull/
+    ar_eg: ["كل", "kull"],  // en.wiktionary Egyptian Arabic كلّ kull /kull/ 'all' ([kolːe] before a consonant); all translations Egyptian Arabic كل kull
+    ar_ma: ["قاع", "ɡaːʕ"],  // en.wiktionary Moroccan Arabic ڭاع gāʕ /ɡaːʕ/ 'all, every' (alternative spellings قاع, كاع, گاع); Module:Swadesh/data/ary no. 17 'all' كامل, ڭاع, كل; spelt with ق for ɡ as Wiktionary's قاع. (كل kull also listed, mainly 'each/every' and with pronoun suffixes)
+    zh_db: ["全部", "tɕʰyan˨˦ pu˥˧"],  // lexibank liusinitic (Liu et al. 2007) Harbin 'all' 全部 tɕʰyan24 pu53; MCPDict 哈爾濱 全 tɕʰyan T2, 部 pu T5
+    zh_sc: ["全部", "tɕʰyan˨˩ pu˨˩˧"],  // lexibank liusinitic (Liu et al. 2007) Chengdu 'all' 全部 tɕʰyan21(-55) pu213(-21) (citation tones)
+    zh_jh: ["全部", "tɕʰyen˩˧ pu˦˦"],  // lexibank liusinitic (Liu et al. 2007) Nanjing 'all' 全部 tɕʰyen13 pu44 (the row's Nanjing reading point, as for 冰); MCPDict 南京 全 T2, 部 T4
+    zh_jn: ["全部", "tɕʰyæ̃˦˨ pu˨˩"],  // lexibank liusinitic (Liu et al. 2007) Jinan 'all' 全部 tɕʰyæ̃53 pu31; MCPDict 濟南 全 tɕʰyɛ̃ T2, 部 pu T5 (row writes yangping ˦˨, qusheng ˨˩)
+    zh_xa: ["全部", "tsʰuæ̃˨˦ pu˦˦"],  // lexibank liusinitic (Liu et al. 2007) Xi'an 'all' 全部 tsʰuæ̃24 pu44; MCPDict 西安 全 tsʰuã T2, 部 pu T5
+    zh_cd: ["全部", "tɕʰyan˨˩ pu˨˩˧"],  // lexibank liusinitic (Liu et al. 2007) Chengdu 'all' 全部 tɕʰyan21(-55) pu213(-21) (citation tones)
+    zh_nj: ["全部", "tsʰyẽ˨˦ pu˦"],  // lexibank liusinitic (Liu et al. 2007) Nanjing 'all' 全部 tɕʰyen13 pu44; reading MCPDict 南京 全 tsʰyẽ T2, 部 pu T4 (row: yangping ˨˦ as in 头, qusheng ˦)
+    nan_xm: ["拢总", "lɔŋ˥˧ tsɔŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/全部 'all; everything' (Xiamen 攏總); en.wiktionary 攏總 zh-pron (Hokkien lóng-chóng, Mainland, Xiamen tones /lɔŋ⁵³ t͡sɔŋ⁵³/, citation tones); lexibank beidasinitic Xiamen 'all' lɔŋ⁵¹ (攏); in the row's simplified characters
+    nan_qz: ["拢总", "lɔŋ˥˥˦ tsɔŋ˦˩"],  // en.wiktionary Module:dialect synonyms/zh/全部 (Quanzhou 攏總); en.wiktionary 攏總 zh-pron (qz: lóng-chòng, Quanzhou /lɔŋ⁵⁵⁴ t͡sɔŋ⁴¹/, citation tones); MCPDict 泉州 攏 lɔŋ3, 總 tsɔŋ3
+    nan_zz: ["拢总", "lɔŋ˥˧ tsɔŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/全部 (Zhangzhou 攏總); en.wiktionary 攏總 zh-pron (Mainland lóng-chóng, Zhangzhou /lɔŋ⁵³ t͡sɔŋ⁵³/, citation tones); MCPDict 漳州 攏 lɔŋ3 '~總', 總 tsɔŋ3
+    nan_ph: ["攏總", "lɔŋ˥˥˦ tsɔŋ˦˩"],  // en.wiktionary Module:dialect synonyms/zh/全部 (Philippine-MN 攏總 first, 全部); en.wiktionary 攏總 zh-pron (qz,jj,ph: lóng-chòng, Philippines /lɔŋ⁵⁵⁴ t͡sɔŋ⁴¹/, citation tones)
+    nan_pn: ["蘇嗎", "sɔ˧˧ ma˧˧"],  // en.wiktionary Module:dialect synonyms/zh/全部 (Malaysia-MN = Penang 蘇嗎); en.wiktionary 蘇嗎 '(Penang Hokkien) all', pn: so͘-ma (Penang tone 1 = 33 per Module:nan-pron). Borrowed from Malay semua
+    nan_te: ["全部", "tsʰuaŋ˥˥ pou˧˥"],  // en.wiktionary Module:dialect synonyms/zh/全部 (Chaozhou 全部; Shantou, Jieyang 全部); en.wiktionary 全部 zh-pron (Teochew cuang5 bou6 /t͡sʰuaŋ⁵⁵ pou³⁵/); MCPDict 潮州 部 pou6. lexibank beidasinitic Chaozhou 'all' loŋ⁵³ (攏, adverb)
+    pt_mo: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus, no regional label (standard word in Portugal and Brazil alike, as in the pt/pt_br rows); European-norm pronunciation as in this row
+    pt_mz: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus, no regional label (standard word in Portugal and Brazil alike, as in the pt/pt_br rows); European-norm pronunciation as in this row
+    pt_cv: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus, no regional label (standard word in Portugal and Brazil alike, as in the pt/pt_br rows); European-norm pronunciation as in this row
+    pt_ao: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus, no regional label (standard word in Portugal and Brazil alike, as in the pt/pt_br rows); European-norm pronunciation as in this row
   }
 };

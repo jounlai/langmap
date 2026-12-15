@@ -474,6 +474,10 @@ WORDS.cold = {
     my: "plain",
     or: "thandha",
     ta: "plain",
+    hyw: "plain",
+    nan_te: "plain",
+    nan_ph: "plain",
+    nan_hai: "leng",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -908,5 +912,9 @@ WORDS.cold = {
     my: ["အေး", "ʔé"],  // en.wiktionary Burmese "အေး" adj. cool, cold (antonym ပူ, the row's 'hot'), /ʔé/; cold (having a low temperature) translation table အေး first, also ချမ်း (to be cold, of the weather)
     or: ["ଥଣ୍ଡା", "tʰɔɳɖaː"],  // Praharaj (DSAL) ଥଣ୍ଡା 'Cold; cool' (Hindi ठंडा cognate); Wiktionary cold (low temperature) trans ଥଣ୍ଡା. IPA from spelling in row style
     ta: ["குளிர்ச்சியான", "kuɭiɾtʃːijaːna"],  // NorthEuraLex COLD குளிர்ச்சியான [kuɭiɾt͡ɕːijɑːnʌ]; Wiktionary குளிர் 'to feel cold; coldness'. Attributive in -ஆன like row கனமான
+    hyw: ["պաղ", "bɑʁ"],  // en.Wiktionary Armenian պաղ 'cold', Western Armenian /bɑʁ/ [bɑʁ]; IDS Armenian (Western variety) 'cold' baɣ, c̷urd (Eastern IDS lists սառը first; Western lists պաղ first)
+    nan_te: ["凝", "ŋaŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/冷 'cold' (Chaozhou 凝 first, 寒 (weather), 凊); en.wiktionary 凝 '(Teochew) cold', zh-pron Teochew ngang5 vernacular ('cold') /ŋaŋ⁵⁵/; lexibank beidasinitic Chaozhou 'cold' ŋaŋ⁵⁵
+    nan_ph: ["寒", "kuã˨˦"],  // en.wiktionary Module:dialect synonyms/zh/冷 (Philippine-MN 寒 first; 寒人 (weather), 冰 (objects), 凊, 冷); en.wiktionary 寒 'cold', zh-pron jj: kôaⁿ (vernacular), Philippines (Jinjiang values) /kuã²⁴/; MCPDict 晉江 寒 kuã2 白
+    nan_hai: ["冷", "lɛ˨˩˧"],  // MCPDict 海口 冷 lɛ3 白 '天~' (cold weather; also 凊 sin5 '冷'); tone 3 = row ˨˩˧ (as 狗 kau˨˩˧). The dialect-synonyms page 冷 has no Haikou entry
   }
 };

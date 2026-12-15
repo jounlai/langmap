@@ -445,6 +445,7 @@ WORDS.lie = {
     or: "key",
     si: "plain",
     gu: "plain",
+    ca_va: "iacere",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -859,5 +860,6 @@ WORDS.lie = {
     or: ["ଶୋଇବା", "soibaː"],  // Praharaj (DSAL) ଶୋଇବା '1. To sleep. 2. To lie down on the bed to sleep' (ସଂ. ଶୀ ଧାତୁ, Sanskrit √śī, शेते). IPA as row ଖାଇବା
     si: ["හාන්සි වෙනවා", "haːnsi ʋenəʋaː"],  // Carter (DSAL) හාන්සිවෙනවා 'v. i. to lean against, recline, repose, lie down' (Carter also uses it to gloss සයනයකරනවා 'to lie down'). IPA from spelling in row style
     gu: ["સૂવું", "suːʋũ"],  // GujaratiLexicon lie down: 'ભોંય, પથારી, ઇ. ઉપર સૂવું' (to lie on the floor, bed); Wiktionary સૂવું 'to sleep' /ˈsu.ʋũ/ (< Sanskrit svapati)
+    ca_va: ["jaure", "ˈdʒawɾe"],  // AVL Diccionari normatiu valencià jaure [ʤáwɾe] 1 'estar, algú o algun animal, estés en posició horitzontal, especialment per a descansar o per a dormir' (the DNV refers jeure [ʤéwɾe] to jaure); en.Wiktionary jaure, Western Catalan form of jeure 'to lie down; to be lying down'; < Latin iacēre, the same verb as the ca row's jeure (AVL also has gitar-se 'ajaure's, ficar-se al llit' for going to bed)
   }
 };

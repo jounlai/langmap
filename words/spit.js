@@ -380,6 +380,7 @@ WORDS.spit = {
     kn: "plain",
     bn: "plain",
     si: "plain",
+    yue_ts: "tu",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -720,5 +721,6 @@ WORDS.spit = {
     kn: ["ಉಗುಳು", "uɡuɭu"],  // Wiktionary ಉಗುಳು 'spit, saliva'; Kittel ಉಗುೞು (old spelling) glossed by Sanskrit niṣṭhīva 'spitting'. IPA from spelling
     bn: ["থুতু ফেলা", "tʰutu pʰæla"],  // Samsad (Biswas) থুতু 'spittle; saliva … থুতু ফেলা v. to spit'; Wiktionary থুতু 'spit' /t̪ʰut̪u/ (onomatopoeic, Sanskrit thūthū). IPA from Wiktionary in row style
     si: ["කෙළ ගහනවා", "kelə ɡahənəʋaː"],  // Carter (DSAL) කෙල ගසනවා, කෙල ගහනවා 'v. to spit, expectorate' (also written කෙළ ගසනවා in its glosses). IPA from spelling in row style
+    yue_ts: ["吐", "hu˧˧"],  // en.wiktionary Module:dialect synonyms/zh/吐 'to spit' (Taishan 吐, 𦧲 — 吐 first); en.wiktionary 吐 zh-pron (Taishanese hu1); MCPDict 台山 吐 hu T1
   }
 };

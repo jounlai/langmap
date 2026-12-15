@@ -507,6 +507,14 @@ WORDS.back = {
     zh: "bei",
     yue: "bei",
     gu: "prsth",
+    zh_jh: "bei",
+    zh_lz: "bei",
+    zh_wh: "bei",
+    zh_zz: "plain",
+    yue_nn: "bei",
+    zh_jn: "plain",
+    zh_xa: "bei",
+    zh_nj: "bei",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -984,5 +992,13 @@ WORDS.back = {
     zh: ["背", "peɪ̯˥˩"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Formal 背 first, also 背部, 後背; Beijing colloquial 後脊樑); en.wiktionary 背 zh-pron (Standard bèi /peɪ̯⁵¹/, first gloss '(anatomy) back'); lexibank liusinitic (Liu et al. 2007) Guangzhou 'back' 背; as the zh_tw row
     yue: ["背脊", "puːi˧ tsɛːk˧"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Guangzhou 背脊 first, 背脢; Hong Kong 背脊); en.wiktionary 背脊 zh-pron (Cantonese bui3 zek3 /puːi̯³³ t͡sɛːk̚³/)
     gu: ["પીઠ", "piːʈʰ"],  // GujaratiLexicon back: 'માણસની પીઠ' (a person's back) first; same word as Hindi पीठ (route example). IPA from spelling as Hindi row
+    zh_jh: ["脊背", "tsiʔ˥˥ pəi˦˦"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Nanjing 脊背, 脊背心; Yangzhou 脊背, 脊樑, 背; Hefei 脊背, 背, 後背心 — 脊背 first at all three); reading MCPDict 南京 脊 tsiʔ T5, 背 pəi T4 (gloss 脊~)
+    zh_lz: ["脊背", "tɕi˩˧ pei˩˧"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Lanzhou 脊背); reading MCPDict 蘭州 脊 tɕi T5, 背 pei T5
+    zh_wh: ["背心", "pei˧˥ ɕin˥˥"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Wuhan 背心, 背 — 背心 first); reading MCPDict 武漢 背 pei T5 (gloss 背脊), 心 ɕin T1
+    zh_zz: ["脊梁", "tsi˨˦ liaŋ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Zhengzhou 脊樑); reading MCPDict 鄭州 脊 tsi T1, 梁 liaŋ T2
+    yue_nn: ["背脊", "pui˧˧ tʃɛk˧"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Nanning 背脊); reading MCPDict 南寧白話 背 pui3 (gloss 背脊, 後背), 脊 tʃɛk7b
+    zh_jn: ["脊梁", "tɕi˨˩˧ liɑŋ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Jinan 脊樑); reading MCPDict 濟南 脊 tɕi T1, 梁 liɑŋ T2. lexibank liusinitic (Liu et al. 2007) Jinan 'back' gives 背 pei31 instead
+    zh_xa: ["脊背", "tɕi˨˩ pei˨˦"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Xi'an 脊背); lexibank liusinitic (Liu et al. 2007) Xi'an 'back' 脊背 tɕi21 pei24 (also 背 pei24); MCPDict 西安 脊 tɕi T1, 背 pei T2
+    zh_nj: ["脊背", "tsiʔ˥ pəi˦"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Nanjing 脊背 first, 脊背心); reading MCPDict 南京 脊 tsiʔ T5, 背 pəi T4 (gloss 脊~). lexibank liusinitic Nanjing gives plain 背 pei44
   }
 };

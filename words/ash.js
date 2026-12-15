@@ -565,6 +565,10 @@ WORDS.ash = {
     zu: "plain",
     nan: "plain",
     pa: "plain",
+    nan_xm: "plain",
+    nan_qz: "plain",
+    nan_zz: "plain",
+    nan_hai: "hui",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1105,5 +1109,9 @@ WORDS.ash = {
     zu: ["umlotha", "um̩loːtʰa"],  // en.wiktionary umlotha; Zulu Swadesh list; ash translations.
     nan: ["火烌", "he˥˧ hu˦˦"],  // 教育部臺灣台語常用詞辭典 火烌 hué-hu/hé-hu 灰燼。指物體燃燒後所餘留的屑末; en.wiktionary 火烌 '(Southern Min) ash; stove ash', Hokkien hé-hu, Xiamen/Taipei /he⁵³⁻⁴⁴ hu⁴⁴/ (citation tones kept). en.wiktionary lists 灰 as an alternative form of 烌 but gives no etymology, so plain
     pa: ["ਸੁਆਹ", "sʊaː˥"],  // Wiktionary ash (solid remains of a fire) trans ਸੁਆਹ; entry 'ash, soot, cinder', IPA /sʊ.ä́ː/ [sʊ.ˈ(w)äː˥]; Maya Singh ਸੁਆਹ 'Ashes'
+    nan_xm: ["火烌", "he˥˧ hu˦˦"],  // en.wiktionary 火烌 '(Southern Min) ash; stove ash', zh-pron xm: hé-hu, Xiamen /he⁵³ hu⁴⁴/ (citation tones); lexibank liusinitic Xiamen 'ash' he55 (灰). As the nan row
+    nan_qz: ["火烌", "hə˥˥˦ hu˧˧"],  // en.wiktionary 火烌 '(Southern Min) ash; stove ash', zh-pron qz: hér-hu, Quanzhou /hə⁵⁵⁴ hu³³/ (citation tones); MCPDict 泉州 灰 hu1 '火~:草木灰'
+    nan_zz: ["火烌", "hue˥˧ hu˦˦"],  // en.wiktionary 火烌 '(Southern Min) ash; stove ash', zh-pron zz: hóe-hu, Zhangzhou /hue⁵³ hu⁴⁴/ (citation tones); MCPDict 漳州 烌 hu1 '火~:火灰'
+    nan_hai: ["灰", "hu˨˧"],  // MCPDict 海口 灰 hu1 '草~' (plant ash; hue1 白 is lime, hui1 literary); yinping = row ˨˧
   }
 };

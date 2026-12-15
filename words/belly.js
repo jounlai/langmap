@@ -554,6 +554,15 @@ WORDS.belly = {
     it: "pantex",
     fr_qc: "venter",
     lo: "dwung",
+    es_cr: "barriga",
+    es_hn: "barriga",
+    es_ni: "barriga",
+    es_sv: "barriga",
+    es_bo: "barriga",
+    es_py: "barriga",
+    es_pa: "barriga",
+    es_pr: "barriga",
+    es_uy: "barriga",
   },
   family2: {
     es: "plain",
@@ -1095,5 +1104,14 @@ WORDS.belly = {
     it: ["pancia", "ˈpantʃa"],  // en.Wiktionary pancia 'belly, stomach, paunch' /ˈpan.t͡ʃa/, from Latin panticem; first Italian word in the 'abdomen' translation table (NorthEuraLex and Saenko give the more formal ventre)
     fr_qc: ["ventre", "vãtʁ"],  // en.Wiktionary ventre 'belly' /vɑ̃tʁ/; IE-CoR, NorthEuraLex ventre (standard French word); row writes ɑ̃ as ã
     lo: ["ທ້ອງ", "tʰɔːŋ˥˨"],  // SEAlang Lao dictionary ທ້ອງ tʰɔ̑ːŋ n. stomach, abdomen, belly; belly translation table ທ້ອງ (also ໂພ່ນ); ABVD Lao tʰɔːŋ⁵ 'belly' (other ABVD Lao list pʰōːn). Falling tone ˥˨ as the row's ລ້າງ. Same word as Thai ท้อง (Proto-Tai *dwuːŋᶜ)
+    es_cr: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); same as the es/es_mx/es_ar rows
+    es_hn: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); DAMER barriga pelada 'barriga desnuda de alguien' (Ho, ES, Ni); same as the es/es_mx/es_ar rows
+    es_ni: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); DAMER barriga pelada 'barriga desnuda de alguien' (Ho, ES, Ni) and barriga de mono 'panza abultada de alguien' (Ni); same as the es/es_mx/es_ar rows
+    es_sv: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); DAMER barriga pelada 'barriga desnuda de alguien' (Ho, ES, Ni); same as the es/es_mx/es_ar rows
+    es_bo: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it) (DAMER also lists the popular guata 'barriga, vientre, panza' for Ec, Pe, Bo, Ch, Ar); same as the es/es_mx/es_ar rows
+    es_py: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); same as the es/es_mx/es_ar rows
+    es_pa: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); DAMER barriga I.1 'embarazo de una mujer' (Ni, Pa, RD, Co:N, Pe), a sense built on the body-part word; same as the es/es_mx/es_ar rows
+    es_pr: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); same as the es/es_mx/es_ar rows
+    es_uy: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); same as the es/es_mx/es_ar rows
   }
 };

@@ -605,6 +605,12 @@ WORDS.what = {
     nan: "sha",
     or: "kwid",
     si: "plain",
+    nan_xm: "shenme",
+    nan_qz: "sha",
+    nan_zz: "sha",
+    nan_ph: "sha",
+    nan_pn: "he",
+    nan_hai: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1175,5 +1181,11 @@ WORDS.what = {
     nan: ["啥物", "siã˥˧ mĩʔ˧˨"],  // en.wiktionary Module:dialect synonyms/zh/什麼 'what' (Taipei 啥貨, 啥物, 啥; Tainan 啥物 first); 教育部臺灣台語常用詞辭典 啥物 siánn-mih 什麼; en.wiktionary 啥物 zh-pron (Hokkien siáⁿ-mih, General Taiwanese, Taipei /siã⁵³⁻⁴⁴ mĩʔ³²/, citation tones kept). Built on 啥
     or: ["କି", "ki"],  // Praharaj (DSAL) କି '(Interrogatory) What; which' (Sanskrit kim), same word as Bengali কী in this row set
     si: ["මොකක්ද", "mokakdə"],  // Carter (DSAL) මොකද, මොකක්ද 'inter. pron. neu. what, what thing or matter'. IPA from spelling in row style
+    nan_xm: ["什物", "sim˥˧ mĩʔ˦"],  // en.wiktionary Module:dialect synonyms/zh/什麼 'what' (Xiamen 什物 first, 啥物, 啥貨); lexibank liusinitic Xiamen 'what' 什物 sim53 miæʔ5; lexibank beidasinitic Xiamen sim⁵⁵mĩʔ⁵; en.wiktionary 什物 '(Hokkien) what', zh-pron xm: sím-mi̍h, Xiamen /sim⁵³ mĩʔ⁴/ (citation tones)
+    nan_qz: ["啥物", "siã˥˥˦ mĩʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Quanzhou 啥物 first, 乜); en.wiktionary 啥物 '(Hokkien) what', zh-pron qz: siáⁿ-mih, Quanzhou /siã⁵⁵⁴ mĩʔ⁵/ (citation tones); MCPDict 泉州 啥 siã2, 物 mĩʔ7 '什麼'. Built on 啥
+    nan_zz: ["啥物", "sã˥˧ mĩʔ˩˨˩"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Zhangzhou 哪貨仔, 哪貨, …, 什物, 啥物, 啥貨 — 啥物 chosen as the plain form shared with the nan row); en.wiktionary 啥物 zh-pron zz: sáⁿ-mi̍h, Zhangzhou /sã⁵³ mĩʔ¹²¹/ (citation tones)
+    nan_ph: ["啥物", "siam˥˥˦ miʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Philippine-MN 啥物 first, 啥); en.wiktionary 啥物 zh-pron qz,ph: siám-mih, Philippines /siam⁵⁵⁴ miʔ⁵/ (citation tones, no nasalisation in Philippine POJ-IPA)
+    nan_pn: ["何物", "ha˦˦˥ miʔ˦"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Malaysia-MN = Penang 何物); en.wiktionary 何物 '(Penang Hokkien) what', zh-pron md,pn: há-mi̍h, Penang /ha⁴⁴⁵ miʔ⁴/ (citation tones); MCPDict 檳城 何 ha1? '~物:什麼'
+    nan_hai: ["乜", "mi˥˥"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Haikou 乜 first, 個乜); MCPDict 海口 乜 mi9 '什麼' (tone 9 = row ˥˥, as 啜 sue˥˥). As the nan_te row, 乜 is kept plain
   }
 };

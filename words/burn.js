@@ -423,6 +423,12 @@ WORDS.burn = {
     kn: "plain",
     bn: "jvalati",
     gu: "plain",
+    ar_jo: "harq",
+    ar_ps: "harq",
+    jvn: "plain",
+    nan_xm: "plain",
+    nan_ph: "plain",
+    nan_te: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -812,5 +818,11 @@ WORDS.burn = {
     kn: ["ಸುಡು", "suɖu"],  // Wiktionary ಸುಡು 'to burn' /suɖu/; Kittel ಸುಡು 'to burn (v.t.) … to burn (v.i.)' (both senses); NorthEuraLex BURN ಸುಡು
     bn: ["জ্বলা", "dʒɔla"],  // Samsad (Biswas) Bengali-English Dictionary (DSAL) জ্বলা 'to take fire … to burn, to be in flame' (transitive জ্বালানো); Sanskrit jvalati, same word as Hindi जलना / Odia ଜଳିବା. IPA from spelling as row খাওয়া
     gu: ["બળવું", "bəɭʋũ"],  // Wiktionary બળવું 'to burn' /ˈbəɭ.ʋũ/ (inherited from Sanskrit *dvalati, beside jvalati whence જળવું — not the jvalati word itself)
+    ar_jo: ["حرق", "ˈħaraɡ"],  // en.wiktionary South Levantine Arabic حرق 'to burn' (transitive), ḥaraʔ [ˈħa.raʔ] Urban / ḥarag [ˈħɑ.rɑɡ] Bedouin; g-variant as the row's أزرق ˈʔazraɡ, شرق ʃarɡ; perfect as the row's أكل ˈʔakal; Module:Swadesh/data/ajp حرق
+    ar_ps: ["يحرق", "ˈjiħriʔ"],  // en.wiktionary South Levantine Arabic حرق ḥaraʔ [ˈħa.raʔ] 'to burn', present بحرق biḥriʔ (bare stem yiḥriʔ, as the row's ياكل/يشرب); Module:Swadesh/data/ajp حرق ḥaraʔ
+    jvn: ["ngobong", "ŋɔbɔŋ"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) Matt 22:7 kongkon ngobong kutané 'ordered the city burned', Luke 1:9 ngobong menyan 'burn incense' (13× ngobong, 20× diobong, kobong 'burnt'); same word as the jv row's ngobong
+    nan_xm: ["烧", "sio˦˦"],  // lexibank liusinitic (Liu et al. 2007) Xiamen 'burn' 烧 sio55; en.wiktionary 燒 'to burn', zh-pron Mainland sio (vernacular), Xiamen /sio⁴⁴/
+    nan_ph: ["燒", "sio˧˧"],  // en.wiktionary 燒 'to burn', zh-pron ph: sio (vernacular), Philippines /sio³³/
+    nan_te: ["烧", "sie˧˧"],  // en.wiktionary 燒 'to burn', zh-pron Teochew siê1 (Chaozhou; sio1 Shantou, Jieyang) /sie³³/; MCPDict 潮州 燒 sie1
   }
 };

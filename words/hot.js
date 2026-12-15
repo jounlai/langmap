@@ -381,6 +381,10 @@ WORDS.hot = {
     or: "garmah",
     si: "plain",
     gu: "garmah",
+    jvn: "plain",
+    prs: "garmah",
+    hyw: "plain",
+    nl_be: "haitaz",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -729,5 +733,9 @@ WORDS.hot = {
     or: ["ଗରମ", "ɡɔɾɔmɔ"],  // Wiktionary ଗରମ 'warm, hot' /ɡɔɾɔmɔ/ (from Persian garm); Praharaj ଗରମ୍ 'Heat; warmth'
     si: ["උණු", "unu"],  // Wiktionary hot trans උණු (with රස්නෙ); entry 'hot, warm' /u.nu/, inherited from Sanskrit uṣṇa
     gu: ["ગરમ", "ɡəɾəm"],  // Wiktionary ગરમ 'hot, warm' /ˈɡə.ɾəm/ (from Persian garm); GujaratiLexicon hot: 'ઊનું, ખૂબ ગરમ …'
+    jvn: ["panas", "panas"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) panas 'hot' (17×, e.g. Luke 12:55 bakal panas 'it will be hot', Mark 4:5 panas banter 'the heat was strong'); same word as the jv row's panas
+    prs: ["گرم", "ɡaɾm"],  // en.Wiktionary Persian گرم garm 'warm, hot' ('in the desert the weather is very hot'), Dari formal/Kabuli [ɡäɾm] (< Proto-Iranian *garmáh); Tajik гарм; Iranian داغ (the fa row) is not given for Dari
+    hyw: ["տաք", "dɑkʰ"],  // en.Wiktionary Armenian տաք 'warm, hot', Western Armenian /dɑk/ [dɑkʰ]; IDS Armenian (Western variety) 'hot' dak, tež and 'warm' dak
+    nl_be: ["heet", "ɦeːt"],  // en.Wiktionary Dutch heet /ɦeːt/ 'hot (very warm)', no regional label, < Proto-Germanic *haitaz; 'hot' translations (having a high temperature: heet, warm); ANW (Algemeen Nederlands Woordenboek, covering Netherlands and Belgian Dutch) lemma heet. Belgian Dutch: same word; h written ɦ as in the row's hoofd /ɦoːft/
   }
 };

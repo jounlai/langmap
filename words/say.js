@@ -533,6 +533,9 @@ WORDS.say = {
     am: "plain",
     ceb: "plain",
     th: "plain",
+    th_n: "plain",
+    th_s: "plain",
+    th_isan: "plain",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1040,5 +1043,8 @@ WORDS.say = {
     am: ["መናገር", "mənaɡər"],  // en.wiktionary Amharic መናገር (tr mänagär) "to say"; Module:Swadesh/data/am መናገር (say translations also አለ "to tell, to say"). Infinitive as the row's መብላት
     ceb: ["ingon", "ʔiˈŋon"],  // en.wiktionary Cebuano ingon (ceb-pr ingón) "… to say; to tell" (verb sense); ABVD Cebuano (#153) súlti / búngat "to say" (speak, not taken)
     th: ["พูด", "pʰuːt˥˩"],  // English Wiktionary Thai "พูด" v. to speak ('please say that again' พูดอีกทีได้ไหม), /pʰuːt̚˥˩/; say (to pronounce) translation table กล่าว, พูด. One verb for say and speak, as the lo row's ເວົ້າ
+    th_n: ["อู้", "ʔuː˥˥˨"],  // th.wiktionary คำเมือง ᩋᩪ᩶ (Thai-script spelling อู้) 'พูด, คุย, เจรจา' (to speak, talk), Chiang Mai /ʔuː˦˦ʔ/; IDS Khamuang (Chiang Mai) 'say' and 'speak' both ʔu:.5; tone written ˥˥˨ as the row's อ้าย ʔaːj˥˥˨ and หื้อ hɯː˥˥˨ (IDS tone 5). One verb for say and speak
+    th_s: ["แหลง", "lɛːŋ˩˧"],  // th.wiktionary ภาษาปักษ์ใต้ แหลง 'พูด' (to speak) /lɛːŋ˦˥/; IDS Southern Tai (Songkhla) 'say' and 'speak' both lɛ:ŋ.1; tone written ˩˧ as the row's หมา maː˩˧ and สาม saːm˩˧ (IDS tone 1, Songkhla). One verb for say and speak
+    th_isan: ["เว้า", "waw˧˩"],  // th.wiktionary ภาษาอีสาน เว้า 'พูด' (to speak), Khon Kaen /ʋaw˨˧˩/ (alt. เว่า, เหว้า), cognate Lao ເວົ້າ (the lo row); tone written ˧˩ as the row's น้ำ nam˧˩ and ซ้าง saːŋ˧˩ (low class + mai tho)
   }
 };

@@ -433,6 +433,7 @@ WORDS.wash = {
     en_south: "waskan",
     en_app: "waskan",
     uz: "yu",
+    jvn: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -834,5 +835,6 @@ WORDS.wash = {
     en_south: ["wash", "wɑːʃ"],  // Wiktionary 'wash' verb 1 (to clean with water) /wɒʃ/ (RP), /wɑʃ/ (GA), /wɔʃ/, /wɔɹʃ/ (US dialectal); IDS/IE-CoR/NorthEuraLex/WOLD English wash. Accent vowel as in the row's own cells (hot hɑːt, cotton ˈkɑːtən).
     en_app: ["warsh", "wɔɹʃ"],  // Wiktionary 'wash' verb 1 (to clean with water) /wɒʃ/ (RP), /wɑʃ/ (GA), /wɔʃ/, /wɔɹʃ/ (US dialectal); IDS/IE-CoR/NorthEuraLex/WOLD English wash. Wiktionary warsh is the alternative form 'from Appalachian, Midland, Ozarks, Northern Irish' with unetymological /ɹ/; IPA is the US dialectal /wɔɹʃ/ given under wash.
     uz: ["yuvmoq", "juvˈmɒq"],  // en.Wiktionary wash translations (Uzbek yuvmoq, yuvinmoq); NorthEuraLex Uzbek 'wash' yuvmoq [juwmɒq]; Savelyev Turkic (lexibank) yuv
+    jvn: ["ngumbah", "ŋumbah"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) Mark 7:4 ngumbah mangkok, tyangkir lan kendil 'washing bowls, cups and pots', Rev 22:14 ngumbah sandangané (diumbah 'washed'); wisuh is the hand-washing verb; same word as the jv row's ngumbah
   }
 };

@@ -447,6 +447,13 @@ WORDS.bite = {
     zh_tw: "plain",
     te: "plain",
     pa: "plain",
+    jvn: "plain",
+    prs: "plain",
+    nan_xm: "plain",
+    nan_qz: "plain",
+    nan_zz: "plain",
+    nan_ph: "plain",
+    nan_te: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -851,5 +858,12 @@ WORDS.bite = {
     zh_tw: ["咬", "jaʊ̯˨˩˦"],  // 教育部《重編國語辭典修訂本》咬 ㄧㄠˇ; en.wiktionary 咬 zh-pron (Standard yǎo /jɑʊ̯²¹⁴/, 'to bite; to snap at'); written as the zh row's 咬 jaʊ̯
     te: ["కరచు", "kaɾatʃu"],  // Brown's Telugu-English Dictionary (DSAL) కరచు or కరుచు 'to bite, కాటువేయు'; NorthEuraLex BITE కఱచు (older spelling). IPA from spelling as row (తిను)
     pa: ["ਵੱਢਣਾ", "ʋəɖːəɳaː"],  // Maya Singh, The Panjabi Dictionary (DSAL) ਵੱਢਣਾ 'to cut, to reap; to bite' and s.v. ਬਢੱਣਾ 'to bite (as a dog); i.q. Vaḍḍhṉá'. IPA from spelling in row style (ਉੱਡਣਾ ʊɖːəɳaː)
+    jvn: ["nyokot", "ɲɔkɔt"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) Acts 28:3 ulané terus nyokot tangané rasul Paulus 'the snake bit Paul's hand' (also dityokot 'bitten', John 3:14, 1 Cor 10:9); same word as the jv row's nyokot; IPA in the jv row's style
+    prs: ["گزیدن", "ɡaziːdan"],  // en.Wiktionary Persian گزیدن (Etym. 1) 'to bite; to sting', regional table Dari گزیدن (Iran گزیدن, Tajik газидан), Dari formal [ɡä.ziː.d̪án] (Iranian usage labelled bookish; گاز گرفتن is the Iranian colloquial synonym)
+    nan_xm: ["咬", "ka˨˨"],  // lexibank liusinitic (Liu et al. 2007) Xiamen 'bite' 咬 ka22; lexibank beidasinitic Xiamen 'bite' ka³³; en.wiktionary 咬 'to bite', zh-pron xm: kā (vernacular 'to bite'), Xiamen /ka²²/
+    nan_qz: ["咬", "ka˨˨"],  // en.wiktionary 咬 'to bite', zh-pron qz,jj,ph,lk: kǎ (vernacular 'to bite'), Quanzhou tone 6 /ka²²/
+    nan_zz: ["咬", "ka˨˨"],  // en.wiktionary 咬 'to bite', zh-pron zz: kā (vernacular 'to bite'), Zhangzhou /ka²²/; MCPDict 漳州 咬 ka6
+    nan_ph: ["咬", "ka˧˧"],  // en.wiktionary 咬 'to bite', zh-pron qz,jj,ph,lk: kǎ (vernacular 'to bite'), Philippines (Jinjiang values) tone 6 /ka³³/
+    nan_te: ["咬", "ka˧˥"],  // lexibank beidasinitic Chaozhou 'bite' ka³⁵; en.wiktionary 咬 'to bite', zh-pron Teochew ga6 /ka³⁵/; MCPDict 潮州 咬 ka6
   }
 };

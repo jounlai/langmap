@@ -585,6 +585,12 @@ WORDS.year = {
     nan: "nian",
     cdo: "nian",
     kn: "varsa",
+    nan_xm: "plain",
+    nan_qz: "plain",
+    nan_zz: "nian",
+    nan_ph: "nian",
+    nan_te: "nian",
+    nan_hai: "nian",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1144,5 +1150,11 @@ WORDS.year = {
     nan: ["年", "nĩ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/年 'year' (Kaohsiung 年, 冬; Tainan 年, 冬 — 年 first); 教育部臺灣台語常用詞辭典 年 白 nî 計算時間的單位; en.wiktionary 年 zh-pron (Hokkien nî, Taipei /nĩ²⁴/)
     cdo: ["年", "nieŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/年 'year' (Fuzhou 年); en.wiktionary 年 zh-pron (Fuzhou nièng /nˡieŋ⁵³/)
     kn: ["ವರ್ಷ", "ʋarʂa"],  // Kittel ವರ್ಷ '…2, a year' (also tadbhava ವರುಷ 'a year'); same word as Malayalam വർഷം / Gujarati વર્ષ (route example). IPA as row-mate Malayalam ʋaɾʂam
+    nan_xm: ["冬", "taŋ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/年 'year' (Xiamen 冬); en.wiktionary 冬 '(Hokkien) year', zh-pron Mainland tang (colloquial), Xiamen /taŋ⁴⁴/
+    nan_qz: ["冬", "taŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/年 (Quanzhou 冬); en.wiktionary 冬 '(Hokkien) year', zh-pron Mainland tang (colloquial), Quanzhou /taŋ³³/; MCPDict 泉州 冬 taŋ1
+    nan_zz: ["年", "nĩ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/年 (Zhangzhou 年 first, 冬); en.wiktionary 年 zh-pron (vernacular nî, Zhangzhou /nĩ¹³/); MCPDict 漳州 年 nĩ2
+    nan_ph: ["年", "ni˨˦"],  // en.wiktionary Module:dialect synonyms/zh/年 (Philippine-MN 年); en.wiktionary 年 zh-pron (vernacular nî, Philippines /ni²⁴/ — no vowel nasalisation after n in Philippine POJ-IPA)
+    nan_te: ["年", "nĩ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/年 (Jieyang 年; Chaozhou entry blank); en.wiktionary 年 zh-pron Teochew ni5 /nĩ⁵⁵/; MCPDict 潮州 年 nĩ5
+    nan_hai: ["年", "hi˧˩"],  // en.wiktionary Module:dialect synonyms/zh/年 (Haikou 年, from (一)年零, (一)年多); MCPDict 海口 年 hi2 白 (nin2 literary); yangping = row ˧˩ (as 蛇 tua˧˩)
   }
 };

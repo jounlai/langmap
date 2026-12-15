@@ -536,6 +536,7 @@ WORDS.fly = {
     fa: "plain",
     lo: "bil",
     si: "plain",
+    prs: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1040,5 +1041,6 @@ WORDS.fly = {
     fa: ["پریدن", "pæɾiːˈdæn"],  // en.Wiktionary Persian پریدن '1. to fly', Iran [pʰæ.ɹiː.d̪ǽn]; en.Wiktionary fly translations (to travel through air: پرواز کردن, پریدن); NorthEuraLex پریدن [pæɾidæn]
     lo: ["ບິນ", "bin˩˧"],  // English Wiktionary Lao "ບິນ" (to fly), Vientiane [bin˩(˧)] (written ˩˧ as the row's ກິນ); ABVD Lao bìn / bin² 'to fly'. Proto-Tai *ɓilᴬ, as Thai บิน
     si: ["ඉගිලෙනවා", "iɡilenəʋaː"],  // Carter (DSAL) ඉගිලෙනවා 'v. i. to fly'; Wiktionary fly (travel through air) trans ඉගිල්ලෙනවා (variant spelling). IPA from spelling in row style
+    prs: ["پریدن", "paɾiːdan"],  // en.Wiktionary Persian پریدن 'to fly; to jump', Dari formal [pʰä.ɾiː.d̪án], with literary Dari and colloquial Kabuli conjugation tables; Tajik паридан
   }
 };

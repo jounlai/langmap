@@ -467,6 +467,10 @@ WORDS.dig = {
     kn: "plain",
     ta: "plain",
     si: "plain",
+    jvn: "plain",
+    nan_xm: "wa",
+    nan_qz: "plain",
+    nan_zz: "wa",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -902,5 +906,9 @@ WORDS.dig = {
     kn: ["ಅಗೆ", "aɡe"],  // Kittel's Kannada-English Dictionary ಅಗೆ 2 'to dig'; NorthEuraLex DIG ಅಗೆ [əɡe]
     ta: ["தோண்டு", "t̪oːɳɖɯ"],  // Wiktionary dig trans தோண்டு; entry 'to dig, hollow, excavate' /t̪oːɳɖɯ/
     si: ["හාරනවා", "haːrənəʋaː"],  // Carter's Sinhalese-English Dictionary (DSAL) හාරනවා 'to bore, dig, excavate, mine, groove'. IPA from spelling in row style (හපනවා hapənəʋaː)
+    jvn: ["ngeduk", "ŋəduʔ"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) Matt 25:18 ngeduk luwangan 'dug a hole', Luke 6:48 ngeduk luwangan jeru 'dug a deep hole'; Javanese keduk 'dig' with ng- active prefix; final k as ʔ as the row's manuk manuʔ
+    nan_xm: ["挖", "ɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/挖 'to dig' (Xiamen 搤, 摀, 挖); en.wiktionary 挖 (alt form of 摀 'to dig'), zh-pron xm,zz: ó͘, Xiamen /ɔ⁵³/; lexibank liusinitic Xiamen 'dig' ɔ53 (written 摀). Same word and spelling as the nan row
+    nan_qz: ["搤", "iaʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/挖 (Quanzhou 搤 first, 挖); en.wiktionary 搤 'to dig (a small hole); to scoop', zh-pron qz: iah, Quanzhou /iaʔ⁵/; MCPDict 泉州 iaʔ7 '~樹根' (under 挖). As the nan_ph row
+    nan_zz: ["挖", "ɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/挖 (Zhangzhou 摀, 挖); en.wiktionary 摀 '(Zhangzhou) to dig' and 挖 (alt form of 摀), zh-pron zz: ó͘, Zhangzhou /ɔ⁵³/. Same word and spelling as the nan row
   }
 };

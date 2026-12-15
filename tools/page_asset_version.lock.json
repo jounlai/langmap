@@ -20,8 +20,8 @@
     "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 30,
-    "hash": "69ff625ed656e322"
+    "version": 31,
+    "hash": "a737d8bb61e458b9"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -236,11 +236,11 @@
     "hash": "f4d7b18d5b162fbd"
   },
   "word_labels.js": {
-    "version": 173,
-    "hash": "29c23d26fabfe5a9"
+    "version": 174,
+    "hash": "dae2ff55a406404f"
   },
   "word_manifest.js": {
-    "version": 1961,
+    "version": 1962,
     "hash": "4f0991bba44bb48d"
   },
   "wordmap_data.js": {

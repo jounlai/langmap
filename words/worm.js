@@ -8,7 +8,7 @@ WORDS.worm = {
   label: {
     en: "Worm",
     ja: "ミミズ",
-    ko: "벌레",
+    ko: "지렁이",
     zh: "虫",
     yue: "蟲",
     vi: "Giun",
@@ -33,7 +33,7 @@ WORDS.worm = {
   definition: {
     en: "Worm — an earthworm or other small, legless, crawling creature. Where a language uses one word for worm and insect, that word counts here.",
     ja: "ミミズ — ミミズなど、足のない細長い這う生き物。ミミズと虫を一語で言う言語では、その語がここに入る。",
-    ko: "벌레 — 지렁이처럼 발 없이 기어 다니는 가늘고 긴 동물. 지렁이와 곤충을 한 낱말로 부르는 언어에서는 그 낱말이 여기에 든다.",
+    ko: "지렁이 — 지렁이 등 발 없이 기어 다니는 가늘고 긴 동물. 지렁이와 곤충을 한 낱말로 부르는 언어에서는 그 낱말이 여기에 든다.",
     zh: "虫——蚯蚓之类无足、细长、爬行的小动物。若一种语言用同一个词指蠕虫和昆虫，就收这个词。",
     yue: "蟲——曲蟮之類冇腳、幼長、爬行嘅細動物。如果一種語言用同一個詞講蟲同昆蟲，就收呢個詞。",
     vi: "Giun — giun đất hay con vật nhỏ, dài, không chân, bò trườn. Nếu một ngôn ngữ dùng một từ cho giun và côn trùng, từ đó được tính ở đây.",

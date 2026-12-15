@@ -983,7 +983,7 @@ WORDS.coffee = {
     kam: ["kaawa", "kaːwa"],
     nan_te: ["咖啡", "kia˧˧ hui˧˧"],
     nan_zz: ["咖啡", "ko˦˦ pʰi˦˦"],
-    nan_pn: ["咖啡", "ko˧˧ pi˧˧"],
+    nan_pn: ["咖啡", "ko˧˧ pi˧˧"],  // en.wiktionary 咖啡 Hokkien (Penang) POJ ko-pi, Sinological IPA /ko³³⁻²¹ pi³³/ (citation tones kept, as elsewhere in the row); penang-traveltips.com local drinks "Penang Hokkien: Ko3pi1" (Taiji romanisation)
     bum: ["kofi", "kofi"],
     myp: ["kapíi", "kapíi"],
     bal: ["کہوا", "kahwaː"],
@@ -1268,7 +1268,7 @@ WORDS.coffee = {
     zgh: ["ⵍⵇⵀⵡⴰ", "lqahwa"],
     rif: ["ⵔⵇⴻⵀⵡⴰ", "rqəhwa"],
     nan_ph: ["咖啡", "ka˧˧ pe˥˥˦"],
-    vi_nom: ["咖啡", "kaː˨˩ fe˧"],
+    vi_nom: ["咖啡", "kaː˨˩ fe˧"],  // en.wiktionary 咖啡 Vietnamese "chữ Nôm form of cà phê (“coffee”)" (citing Hồ 1976, Trần 2004). 洋茶 dương trà (reader comment, 2026-12-15) is only in a modern word list, not dated, so not used
     es_cr: ["café", "kaˈfe"],
     es_hn: ["café", "kaˈfe"],
     es_ni: ["café", "kaˈfe"],
@@ -1344,7 +1344,7 @@ WORDS.coffee = {
     tr: ["kahve", "kahˈve"],
     fa: ["قهوه", "ɢæhˈve"],
     sw: ["kahawa", "kaˈhawa"],
-    tl: ["kape", "kaˈpe"],
+    tl: ["kape", "kaˈpe"],  // Diksiyonaryo.ph ka•pé sense 2b "ang inúming nagagawâ mula dito"; en.wiktionary kape (Tagalog) /kaˈpe/. "kapi" (reader comment, 2026-12-15) is a pronunciation, not a spelling: Schachter & Otanes 1972 ch.1 give kape pa as /kape pah/ ~ /kapi pah/
     mn: ["кофе", "ˈkʰɔfe"],
     sah: ["кофе", "ˈkofe"],
     alt: ["кофе", "ˈkofe"],
@@ -1475,7 +1475,7 @@ WORDS.coffee = {
     eo: ["kafo", "ˈkafo"],
     ia: ["caffe", "ˈkafe"],
     mk: ["кафе", "ˈkafɛ"], // was ["кафе", "kaˈfɛ"] (vi dialect rules 2026-10-06)
-    ban: ["kopi", "kopi"],
+    ban: ["kopi", "kopi"],  // en.wiktionary kopi (Balinese) "kopi (Balinese script ᬓᭀᬧᬶ)", "(kasar) coffee"; the row writes Latin. Balinese "kupi" (reader comment, 2026-12-15) not found in any written source
     aa: ["buna", "buna"],
     ast: ["café", "kaˈfe"],
     an: ["café", "kaˈfe"],

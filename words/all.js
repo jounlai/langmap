@@ -447,6 +447,12 @@ WORDS.all = {
     pt_mz: "totus",
     pt_cv: "totus",
     pt_ao: "totus",
+    mga: "h2el",
+    och: "plain",
+    he_mis: "kull",
+    ar_qur: "kull",
+    ota: "plain",
+    orv: "wisas",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -854,5 +860,11 @@ WORDS.all = {
     pt_mz: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus, no regional label (standard word in Portugal and Brazil alike, as in the pt/pt_br rows); European-norm pronunciation as in this row
     pt_cv: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus, no regional label (standard word in Portugal and Brazil alike, as in the pt/pt_br rows); European-norm pronunciation as in this row
     pt_ao: ["todo", "ˈtodu"],  // en.Wiktionary Portuguese todo det 'all' /ˈto.du/ (Portugal), < Latin tōtus, no regional label (standard word in Portugal and Brazil alike, as in the pt/pt_br rows); European-norm pronunciation as in this row
+    mga: ["uile", "ˈulʲə"],  // English Wiktionary, Middle Irish uile, with a Middle Irish quotation (Scéla Mucce Meic Dathó) "Middle Irish uile /ˈulʲə/ determiner — all. 'Bui cu oca, no ditned in cu Lagniu uile' — the dog protected all Leinster" https://en.wiktionary.org/wiki/uile; IPA: Wiktionary gives this IPA explicitly for Middle Irish (mga)
+    och: ["皆", "*kˤrij"],  // Baxter–Sagart 2014 (system 1.1) as given in English Wiktionary 皆 "Old Chinese (Baxter–Sagart): /*kˤrij/ … gloss: all; Definitions: (literary) all; every — 自古皆有死" https://en.wiktionary.org/wiki/%E7%9A%86; IPA: Baxter–Sagart 2014 reconstruction, the notation the row uses
+    he_mis: ["כל", "kol"],  // Jastrow (Sefaria lexicon), s.v. כֹּל "כֹּל, constr. כָּל — all, every one. Sot. 5ᵃ הקב"ה הניח כל הרים …" https://www.sefaria.org/Jastrow; IPA: Jastrow's pointing kōl; a single syllable, no stress mark (like the row's הר har)
+    ar_qur: ["كل", "kull"],  // Quranic Arabic Corpus, Quran Dictionary, root ك ل ل "The triliteral root kāf lām lām occurs 377 times … 359 times as the nominal kull (كُلّ) … (2:31:4) kullahā 'all of them'; (2:60:16) kullu 'all'" https://corpus.quran.com/qurandictionary.jsp?q=kll; IPA: the corpus's vowelled form kull (كُلّ), regular reading as in the row (dubb, qitˤtˤ)
+    ota: ["هپ", "hep"],  // Redhouse, Turkish and English Lexicon (1890), p. 2157; Kelekian, Dictionnaire turc-français p. 1321 (cited in English Wiktionary ota هپ) "Ottoman Turkish هپ (hep) adjective — all; adverb — wholly, entirely" https://en.wiktionary.org/wiki/%D9%87%D9%BE; IPA: Ottoman read by Turkish pronunciation, as the row does (ایپ ip, دیز diz); hep is regular
+    orv: ["вьсь", "vĭsĭ"],  // English Wiktionary, Old East Slavic вьсь (Sreznevsky I:471), 'entire, whole; (in the plural) all' "вьсь (vĭsĭ) — entire, whole; (in the plural) all. 'Б҃ъ ѥсть надъ всѣми вѣки…' — God is above all lives; (ca. 11th CE) IPA /ˈʋʲɪsʲɪ/" https://en.wiktionary.org/wiki/%D0%B2%D1%8C%D1%81%D1%8C; IPA: Wiktionary 11th-century IPA /ˈʋʲɪsʲɪ/, with v for ʋ to match the row (въшь vŭʃĭ) [verifier: The word is confirmed. The row, however, writes the yers as ĭ/ŭ (въшь vŭʃĭ, огнь oɡnĭ, пальць palĭtsĭ, съпати sŭpati), not as ɪ with palatalization marks. So th]
   }
 };

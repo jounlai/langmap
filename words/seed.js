@@ -471,6 +471,12 @@ WORDS.seed = {
     fr_ht: "plain",
     fr_be: "plain",
     fr_ch: "plain",
+    got: "fraiwa",
+    mga: "silom",
+    ja_edo: "tanay",
+    he_mis: "zara",
+    ar_qur: "plain",
+    kaw: "bija",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -906,5 +912,11 @@ WORDS.seed = {
     fr_ht: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
     fr_be: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
     fr_ch: ["graine", "ɡʁɛn"],  // en.Wiktionary graine 'seed (fertilized grain)' /ɡʁɛn/, no regional label, < Vulgar Latin *grāna; 'seed' translation table graine, semence (standard French word, as in the fr/fr_af/fr_qc rows)
+    got: ["𐍆𐍂𐌰𐌹𐍅", "frɛːw"],  // Köbler, Gotisches Wörterbuch (4th ed.), s.v. fraiw; 2nd source en.wiktionary 𐍆𐍂𐌰𐌹𐍅 (Mark 4:26-27, Luke 8:11) "fraiw ... st. N. (wa): nhd. Same; ne. seed (N.); ÜG.: gr. σπέρμα, σπόρος; ÜE.: lat. semen ... B.: fraiw Joh 8,33" https://www.koeblergerhard.de/got/3A/got_f.html; IPA: Row's regular reading of 𐌰𐌹 as ɛː (𐌷𐌻𐌰𐌹𐍆𐍃 hlɛːfs, 𐌷𐌰𐌹𐌻𐍃 hɛːls)
+    mga: ["síl", "sʲiːl"],  // eDIL entry 37503 síl "The seed of plants and animals: s. ¤ gl. hoc seminum, Sg. 63 b 9 . s. ¤ gl. semen, Ir. Gl. 1009" https://dil.ie/37503; IPA: Row's regular reading (slender s before í → sʲ, as cích kʲiːx)
+    ja_edo: ["種", "tane"],  // 精選版 日本国語大辞典 (kotobank) たね【種】 "① 草木の発芽のもとになるもの。種子 ... 「Taneuo (タネヲ) マク」(出典：日葡辞書（1603‐04）)" https://kotobank.jp/word/%E7%A8%AE; IPA: Kana reading たね; romanized Tane in 日葡辞書
+    he_mis: ["זרע", "ˈzeraʕ"],  // Mishnah Kilayim 1:8 (vocalized text, he.wikisource) "אֵין נוֹתְנִין זֶרַע דְּלַעַת לְתוֹךְ הַחַלָּמִית ('one may not put a gourd seed into a mallow')" https://he.wikisource.org/wiki/משנה_כלאים_א_ח; IPA: Vocalized זֶרַע, row convention (ʕ for ע as in עצם ʕesˤem)
+    ar_qur: ["حب", "ħabb"],  // Quranic Arabic Corpus dictionary, root ح ب ب (Q 6:95, 2:261, 80:27) "(6:95:4) l-ḥabi (of) the grain إِنَّ اللَّهَ فَالِقُ الْحَبِّ وَالنَّوَىٰ ... (80:27:3) ḥabban grain فَأَنْبَتْنَا فِيهَا حَبًّا" https://corpus.quran.com/qurandictionary.jsp?q=Hbb; IPA: Vocalized Quranic text ḥabb in the row's style (نار naːr, أم ʔumm)
+    kaw: ["ꦮꦶꦗꦶ", "widʒi"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2270:11 wiji "wiji 1. seed, kernel; (fig.) kernel, contents, content, substance" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wiji; IPA: Regular reading of the romanized headword (j = dʒ)
   }
 };

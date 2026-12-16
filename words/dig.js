@@ -471,6 +471,11 @@ WORDS.dig = {
     nan_xm: "wa",
     nan_qz: "plain",
     nan_zz: "wa",
+    he_mis: "hapar",
+    mga: "plain",
+    och: "plain",
+    vi_han: "plain",
+    p_ine: "fodere",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -910,5 +915,10 @@ WORDS.dig = {
     nan_xm: ["挖", "ɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/挖 'to dig' (Xiamen 搤, 摀, 挖); en.wiktionary 挖 (alt form of 摀 'to dig'), zh-pron xm,zz: ó͘, Xiamen /ɔ⁵³/; lexibank liusinitic Xiamen 'dig' ɔ53 (written 摀). Same word and spelling as the nan row
     nan_qz: ["搤", "iaʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/挖 (Quanzhou 搤 first, 挖); en.wiktionary 搤 'to dig (a small hole); to scoop', zh-pron qz: iah, Quanzhou /iaʔ⁵/; MCPDict 泉州 iaʔ7 '~樹根' (under 挖). As the nan_ph row
     nan_zz: ["挖", "ɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/挖 (Zhangzhou 摀, 挖); en.wiktionary 摀 '(Zhangzhou) to dig' and 挖 (alt form of 摀), zh-pron zz: ó͘, Zhangzhou /ɔ⁵³/. Same word and spelling as the nan row
+    he_mis: ["חופר", "ħofer"],  // Jastrow, Dictionary (Sefaria lexicon API), חָפַר "חפַר to dig, hollow out. B. Kam. V, 5 החוֹפֵר בור if one hollows out a pit" https://www.sefaria.org/api/words/חפר; IPA: Present participle חוֹפֵר, as attested in Mishnah Bava Kamma 5:5, gives ħofer. This follows the row's participle convention.
+    mga: ["claidid", "ˈklaðʲiðʲ"],  // eDIL, entry 9329 1 claidid "1 claidid v ... (a) digs, excavates: cladait inna lige i mbiat 'they dig the lairs in which they are', Ml. 76 d 14" https://dil.ie/; IPA: Third-person verb as in the row's ithid /ˈiθʲiðʲ/. Lenited slender d between vowels is ðʲ.
+    och: ["掘", "*[ɡ]ut"],  // Baxter & Sagart 2014 Old Chinese reconstruction (as given on the Wiktionary 掘 page) "Old Chinese (Baxter–Sagart 2014): *[ɡ]ut, *[ɡ]ot; MC gjut; 'to dig; to excavate'" https://en.wiktionary.org/wiki/掘; IPA: Baxter–Sagart notation with asterisk and brackets, as the row uses (e.g. 鳥 *tˤiwʔ). The 物-rhyme reading *[ɡ]ut was chosen.
+    vi_han: ["掘", "kwət˨˩"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) "Âm Hán Việt: quật. Ðào, như quật địa 掘地 đào đất, quật tỉnh 掘井 đào giếng." https://hvdic.thivien.net/whv/掘; IPA: Reading quật (nặng tone, checked syllable). Written ˨˩ like the row's other checked nặng syllables (食 thực tʰɨk˨˩, 蜜 mật mət˨˩).
+    p_ine: ["*bʰedʰh₂-", "bʰedʰh₂"],  // Mallory & Adams 2006, p. 372, and Pokorny IEW 113–114 (as cited on the Wiktionary PIE root page) "*bʰedʰ- ... alternative reconstruction of *bʰedʰh₂- 'to pierce, dig, burrow' [refs: HCHIEL 2249; Mallory 2006: 372; IEW 1. bhedh- 113-114]" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/bʰedʰ-; IPA: A reconstruction written in the row's verb-root style (*h₁ed- /h₁ed): the root without its hyphen.
   }
 };

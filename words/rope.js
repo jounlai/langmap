@@ -463,6 +463,10 @@ WORDS.rope = {
     ml: "plain",
     mr: "plain",
     gu: "plain",
+    mga: "plain",
+    he_mis: "habl",
+    kaw: "calis",
+    vi_han: "sheng",
   },
   family2: {
     es_mx: "chorda",
@@ -897,5 +901,9 @@ WORDS.rope = {
     ml: ["കയർ", "kajaɾ"],  // Wiktionary കയർ 'coir; thick rope' /kɐjɐr/ (compare Tamil கயிறு)
     mr: ["दोरी", "doɾiː"],  // Wiktionary rope trans दोरी; Berntsen दोरी 'rope, clothesline'; Molesworth दोरी 'A string, cord, or small rope'
     gu: ["દોરડું", "doɾɖũ"],  // Wiktionary rope trans દોરડું; GujaratiLexicon rope: 'રાંઢું, દોરડું …'. IPA from spelling
+    mga: ["tét", "tʲeːd"],  // English Wiktionary, Old Irish tét (Milan glosses attest gen. pl. tétae) "tét m — cord; rope; string. IPA /ˈt̠ʲeːd̪/" https://en.wiktionary.org/wiki/t%C3%A9t; IPA: Wiktionary /ˈt̠ʲeːd̪/, written the row's simpler way (dét → dʲeːd, no stress mark on monosyllables)
+    he_mis: ["חבל", "ˈħevel"],  // Jastrow (Sefaria lexicon), s.v. חֶבֶל "חֶבֶל — rope, a measure of dimensions, rope's length. … Erub. V, 4 אין מודדין אלא בח׳ … B. Bath. VII, 2" https://www.sefaria.org/Jastrow; IPA: Jastrow's pointing (segolate ḥével), with the row's ħ for ח (חמה ħamːa) and v for spirant bet (כוכב koˈxav)
+    kaw: ["ꦠꦭꦶ", "tali"],  // Zoetmulder, Old Javanese–English Dictionary (SEAlang OJED), entry tali 1909:6; also English Wiktionary kaw tali (< PMP *talih) "tali 1909:6 — rope, cord, string; bond, tie … tatali, tali-tali 1909:6.10 rope, band, girdle" http://sealang.net/ojed/; IPA: regular romanization to IPA; Javanese script by the row's convention (ꦮꦫꦶꦃ warih)
+    vi_han: ["繩", "tʰaŋ˨˩"],  // English Wiktionary 繩, Vietnamese Hán-Nôm readings (vi-readings: thừng, thằng, xằng); 繩 'string; rope' "Vietnamese readings: thừng, thằng, xằng; Chinese definition: string; rope" https://en.wiktionary.org/wiki/%E7%B9%A9; IPA: Sino-Vietnamese reading thằng (huyền tone ˨˩, as in the row's 虹 hồng hoŋ͡m˨˩); th → tʰ as in 水 tʰwi
   }
 };

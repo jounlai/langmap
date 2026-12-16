@@ -847,6 +847,9 @@ WORDS.grandmother = {
     mkz: "unknown",
     sad: "one",
     en_aave: "one",
+    pi_edu: "unknown",
+    ko_hg: "unknown",
+    ar_lb: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1638,5 +1641,8 @@ WORDS.grandmother = {
     mkz: ["dada-tufurae", "dada tufurae"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     sad: ["mama", "mama"],  // Kagaya 1993 A Classified Vocabulary of the Sandawe Language, via lexibank johanssonsoundsymbolic (forms.csv, Language Sa.
     en_aave: ["big mama", "bɪɡ ˈmɑːmə"],  // Wiktionary big mama is labelled AAVE, 'a grandmother'; one word for either grandmother. IPA from the row's own cells (big, mama ˈmɑːmə).
+    pi_edu: ["ayyikā", "ajːikaː"],  // PTS Pali-English Dictionary (DSAL), s.v. Ayyaka ""f. ayyakā grandmother, granny Vin ii.169; S i.97; J ii.349" … variant ayyikā Th 2, 159; Vism 379" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=ayyaka&searchhws=yes; IPA: Regular Pali romanisation (yy = jː, ā = aː); matches the pi row अय्यिका ajːikaː
+    ko_hg: ["아매", "amɛ"],  // 우리말샘 (opendict.korean.go.kr) 아매「001」 "아매「001」「명사」 ‘할머니’의 방언(함북)." https://opendict.korean.go.kr/search/searchResult?query=아매; IPA: Hangul reading; row writes ㅐ as ɛ (배 pɛ, 새 sɛ). Note: recorded for North Hamgyong; row stands in South Hamgyong
+    ar_lb: ["تيتا", "teːta"],  // Wiktionary تيتا (North Levantine Arabic) "North Levantine Arabic تيتا (tēta, tayta) /ˈteː.ta/ 'grandma' (hypocoristic); synonym سِتّو (sitto)" https://en.wiktionary.org/wiki/تيتا; IPA: Wiktionary IPA /ˈteː.ta/, unstressed as the row writes (ميّ majj). Note: labelled a pet name
   },
 };

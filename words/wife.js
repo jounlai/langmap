@@ -1001,6 +1001,7 @@ WORDS.wife = {
     adi: "own",
     aiw: "woman",
     alq: "spouse",
+    kaw: "own",
   },
   routes: {
     woman: {"color":"#db2777","emoji":"👩","en":"the same word as woman","ja":"「女」と同じ語","ko":"‘여자’와 같은 말","zh":"与“女人”同词","yue":"同「女人」同一個詞","vi":"cùng một từ với “đàn bà”","th":"คำเดียวกับ “ผู้หญิง”","id":"sama dengan kata “perempuan”","hi":"‘औरत’ वाला ही शब्द","de":"dasselbe Wort wie Frau","fr":"le même mot que femme","it":"la stessa parola di donna","es":"la misma palabra que mujer","pt":"a mesma palavra que mulher","ru":"то же слово, что «женщина»","uk":"те саме слово, що «жінка»","ar":"الكلمة نفسها لـ«امرأة»","he":"אותה מילה כמו ״אישה״","sw":"neno sawa na mwanamke"},
@@ -1963,5 +1964,6 @@ WORDS.wife = {
     adi: ["meeng", "meːŋ"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
     aiw: ["maa", "maː"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     alq: ["wìdigèmàgan", "wiːdiɡeːmaːɡan"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
+    kaw: ["ꦱ꧀ꦠꦿꦶ", "stri"],  // Wiktionary Old Javanese strī (from Sanskrit स्त्री) "strī — Noun: woman, female; wife (syn. rabi, patnī, bhāryā ...)" https://en.wiktionary.org/wiki/strī; IPA: Row writes Sanskrit loans without length (ꦱꦸꦂꦪ surja, ꦕꦤ꧀ꦢꦿ tʃandra); cakra ꦿ for r cluster as in the row
   },
 };

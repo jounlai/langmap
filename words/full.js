@@ -453,6 +453,8 @@ WORDS.full = {
     mr: "plhnos",
     gu: "plain",
     si: "plain",
+    ar_qur: "plain",
+    ota: "tolu",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -863,5 +865,7 @@ WORDS.full = {
     mr: ["पूर्ण", "puɾɳə"],  // Wiktionary पूर्ण 'full; whole, entire, complete' /puɾ.ɳə/ (learned, Sanskrit pūrṇa); Berntsen पूर्ण 'whole, entire, complete … full of'
     gu: ["ભરેલું", "bʱəɾeːlũ"],  // GujaratiLexicon full: 'પૂરેપૂરું ભરેલું, પૂર્ણ, -થી ભરેલું …' (ભરેલું 'filled', the cup sense). IPA from spelling, -ũ as row સારું
     si: ["පිරුණු", "pirunu"],  // Carter (DSAL) පිරෙනවා 'to become filled or full; pret. පිරුණ', with පිරුණු 'filled' used in its glosses (අති පූර්ණ 'very full, over-full, හොඳට පිරුණු'); also පිරි 'filled, full'. IPA from spelling in row style
+    ar_qur: ["دهاق", "dihaːq"],  // Quranic Arabic Corpus, root د ه ق "Adjective (78:34:2) dihāqan full وَكَأْسًا دِهَاقًا" https://corpus.quran.com/qurandictionary.jsp?q=dhq; IPA: Vocalised dihāq(an), citation form without tanwīn. It is the only Quranic adjective for 'full' (مَلْآن does not occur; ملأ appears only as a verb)
+    ota: ["طولو", "doˈlu"],  // en.wiktionary Turkish dolu, etymology "From Ottoman Turkish طولو (dolu), from Proto-Turkic *tōlu … # full" https://en.wiktionary.org/wiki/dolu; IPA: ط read d word-initially, as in the row's طاغ daʁ; final stress like بیوك beˈjyk
   }
 };

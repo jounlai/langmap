@@ -571,6 +571,12 @@ WORDS.grass = {
     pt_cv: "herba",
     pt_ao: "herba",
     ca_va: "herba",
+    got: "plain",
+    mga: "wegrom",
+    ja_edo: "cao",
+    vi_han: "cao",
+    ota: "ot",
+    kaw: "zukut",
   },
   family2: {
     pt: "plain",
@@ -1112,5 +1118,11 @@ WORDS.grass = {
     pt_cv: ["erva", "ˈɛɾvɐ"],  // Dicionário Priberam erva (no regional label) 'plantas de pasto ou forragem', 'extensão de relva ou de plantas herbáceas', < Latin herba; en.Wiktionary erva 'grass' /ˈɛɾ.vɐ/ (Portugal); NorthEuraLex Portuguese grass erva (standard Portuguese word; European-norm pronunciation). The pt row's second form relva is not given: no source found for its use in this variety
     pt_ao: ["erva", "ˈɛɾvɐ"],  // Dicionário Priberam erva (no regional label) 'plantas de pasto ou forragem', 'extensão de relva ou de plantas herbáceas', < Latin herba; en.Wiktionary erva 'grass' /ˈɛɾ.vɐ/ (Portugal); NorthEuraLex Portuguese grass erva (standard Portuguese word; European-norm pronunciation). The pt row's second form relva is not given: no source found for its use in this variety
     ca_va: ["herba", "ˈeɾba"],  // AVL Diccionari normatiu valencià herba [éɾba] 2 'conjunt d'herbes' (Florix l'herba dels prats; Van xafar l'herba); en.Wiktionary herba 'grass', < Latin herba; NorthEuraLex Catalan grass herba (AVL gespa [ʤéspa] is the lawn turf)
+    got: ["𐌷𐌰𐍅𐌹", "ˈhawi"],  // Köbler, Gotisches Wörterbuch, s.v. hawi; en.wiktionary 𐌷𐌰𐍅𐌹 (Matthew 6:30, John 6:10) "hawi ... st. N. (ja): nhd. Heu; ne. hay (N.), grass (N.); ÜG.: gr. χόρτος ... hawi Mat 6,30 CA (Akk. Sg.); Joh 6,10 CA (Nom. Sg.)" https://www.koeblergerhard.de/got/3A/got_h.html; IPA: Wiktionary IPA /ˈha.wi/
+    mga: ["fér", "fʲeːr"],  // eDIL (Electronic Dictionary of the Irish Language) entry 21667 fér "Grass (gen. of living grass, but occas. of hay and also of other gra[sses]) ... a s. fér, 90 b 8 . a fér, LU 4733" https://dil.ie/21667; IPA: Row's regular Middle Irish reading (slender f → fʲ before é, as tene ˈtʲenʲe); Wiktionary sga-IPA template
+    ja_edo: ["草", "kɯsa"],  // 精選版 日本国語大辞典 (kotobank) くさ【草・艸】 "① 植物で地上に現われている部分が柔軟で、木質にならないものの総称 ... (ニ)「Cusauo (クサヲ) フルウ」(出典：日葡辞書（1603‐04）)" https://kotobank.jp/word/%E8%8D%89; IPA: Kana reading くさ; romanized Cusa in 日葡辞書 (1603-04)
+    vi_han: ["草", "tʰaːw˧˩˧"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) 草 thảo "① Cỏ, chữ để gọi tóm các loài cỏ, đời xưa viết là 艸" https://hvdic.thivien.net/whv/草; IPA: Sino-Vietnamese reading thảo, regular Vietnamese orthography in the row's tone notation (hỏi ˧˩˧, as 鳥 ɗiəw˧˩˧)
+    ota: ["اوت", "ot"],  // en.wiktionary اوت (Ottoman Turkish noun), which cites Zenker vol.1 p.111b (not opened) "{{head|ota|noun|tr=ot}} # herb, grass, weed" https://en.wiktionary.org/wiki/اوت; IPA: Romanization ot
+    kaw: ["ꦢꦸꦏꦸꦠ꧀", "dukut"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 429:7 dukut "dukut, ḍukut grass; the name of the 29th wuku (ModJ dukut, ḍukut)" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=dukut; IPA: Regular reading of the romanized headword
   }
 };

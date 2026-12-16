@@ -461,6 +461,9 @@ WORDS.ice = {
     nan_ph: "plain",
     nan_pn: "plain",
     nan_te: "plain",
+    mga: "plain",
+    he_mis: "plain",
+    ja_edo: "plain",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -884,5 +887,8 @@ WORDS.ice = {
     nan_ph: ["霜", "sŋ̍˧˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Philippine-MN 霜 only); en.wiktionary 霜 '(Southern Min) ice', zh-pron ph: sng (vernacular), Philippines /sŋ̍³³/
     nan_pn: ["霜", "sŋ̍˧˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Malaysia-MN = Penang 霜 first, 冰); en.wiktionary 霜 '(Southern Min) ice', vernacular sng; MCPDict 檳城 霜 sŋ̍1 (Penang tone 1 = 33)
     nan_te: ["霜", "sɯŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Chaozhou 霜 first, 冰); lexibank beidasinitic Chaozhou 'ice' sɯŋ³³; en.wiktionary 霜 '(Southern Min) ice', zh-pron Teochew seng1 /sɯŋ³³/
+    mga: ["aig", "aɣʲ"],  // eDIL (dil.ie) entry 1 aig "1 aig: n i ice : a. gl. cristallus, Sg. 67 b 19 ... reodh ┐ aigh anacnata ... ar na lecaibh eagha, AFM iv 900" https://dil.ie/909; IPA: Row rule: postvocalic g = /ɣ/ (row og /oɣ/), slender before i; Wiktionary Old Irish aig sga-IPA
+    he_mis: ["גליד", "ɡaˈlid"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli and Yerushalmi (via Sefaria lexicon API) "גָּלִיד m. ice-coating on the water. Ohol. VIII, 5. Mikv. VII, 1." https://www.sefaria.org/api/words/גליד; IPA: Vocalized headword גָּלִיד in Jastrow; row's Tiberian-style reading without spirantization of g
+    ja_edo: ["氷", "koːɾi"],  // デジタル大辞泉 (kotobank.jp/word/氷) こおり〔こほり〕【氷】, citing 蕪村 ' 歯豁に筆の―を噛む夜哉'; 字通: 和名抄 古保利, 名義抄 コホリ "〘名詞〙① 水がこおったもの。こおり。 / 日本大百科全書: 氷 こおり ice 固体の状態の水" https://kotobank.jp/word/氷; IPA: Reading こおり (hist. こほり with Heian ハ行転呼 to /koːri/ well before Edo); row style ɾ (e.g. 雷 kaminaɾi) [verifier: Word and reading confirmed, but the cited quote is wrong. '〘名詞〙① 水がこおったもの。こおり。' is from the 精選版 日本国語大辞典 entry for ひ【氷】, not こおり, and that entry has no Edo-perio]
   }
 };

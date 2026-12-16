@@ -381,6 +381,9 @@ WORDS.spit = {
     bn: "plain",
     si: "plain",
     yue_ts: "tu",
+    vi_han: "plain",
+    och: "plain",
+    he_mis: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -722,5 +725,8 @@ WORDS.spit = {
     bn: ["থুতু ফেলা", "tʰutu pʰæla"],  // Samsad (Biswas) থুতু 'spittle; saliva … থুতু ফেলা v. to spit'; Wiktionary থুতু 'spit' /t̪ʰut̪u/ (onomatopoeic, Sanskrit thūthū). IPA from Wiktionary in row style
     si: ["කෙළ ගහනවා", "kelə ɡahənəʋaː"],  // Carter (DSAL) කෙල ගසනවා, කෙල ගහනවා 'v. to spit, expectorate' (also written කෙළ ගසනවා in its glosses). IPA from spelling in row style
     yue_ts: ["吐", "hu˧˧"],  // en.wiktionary Module:dialect synonyms/zh/吐 'to spit' (Taishan 吐, 𦧲 — 吐 first); en.wiktionary 吐 zh-pron (Taishanese hu1); MCPDict 台山 吐 hu T1
+    vi_han: ["唾", "tʰwaː˧˥"],  // hvdic.thivien.net (Thiều Chửu dictionary; Trần Văn Chánh) "Âm Hán Việt: thoá ... Từ điển Thiều Chửu ① Nhổ, nhổ nước dãi đi gọi là thoá. ... Trần Văn Chánh ② Nhổ (nước bọt)" https://hvdic.thivien.net/whv/唾; IPA: Hán Việt thoá. oa is waː as in this row's 火 hwaː. Sắc tone is ˧˥ as in 黑 hak˧˥
+    och: ["唾", "*tʰˤoj-s"],  // Baxter–Sagart Old Chinese system 1.1 (2014), as tabulated in en.Wiktionary 唾 "Character 唾 ... Middle Chinese ‹ thwa H › Old Chinese /*tʰˁoj-s/ English to spit (Sagart & Ma, 2020)" https://en.wiktionary.org/wiki/唾; IPA: Baxter–Sagart 2014 reconstruction. ˁ is normalised to this row's ˤ
+    he_mis: ["רוקק", "roˈqeq"],  // Jastrow Dictionary (Sefaria lexicon), רָקַק "רָקַק (b. h.) to spit. B. Kam. VIII, 6 ר׳ והגיע בו רוקו ... Snh. 101ᵃ וברוֹקֵק בה" https://www.sefaria.org/api/words/רקק; IPA: Participle רוֹקֵק as Jastrow vocalises it at Snh. 101ᵃ. The row gives verbs as participles (אוכל ʔoxel, שותה ʃote), and ק is q as in ירוק jaˈroq
   }
 };

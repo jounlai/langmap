@@ -1235,6 +1235,7 @@ WORDS.stone = {
     psi: "plain",
     mwk: "plain",
     adi: "plain",
+    nan_hai: "isoi",
   },
   routes: {
     akmo: {"color":"#2563eb","emoji":"🗿","en":"Proto-Indo-European *h₂éḱmō (akmuo, камень, kamień)","ja":"印欧祖語 *h₂éḱmō (akmuo, камень, kamień)","ko":"인도유럽 조어 *h₂éḱmō (akmuo, камень, kamień)","zh":"原始印欧语 *h₂éḱmō (akmuo, камень, kamień)","yue":"原始印歐語 *h₂éḱmō (akmuo, камень, kamień)","vi":"tiếng Ấn-Âu nguyên thủy *h₂éḱmō (akmuo, камень, kamień)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂éḱmō (akmuo, камень, kamień)","id":"Proto-Indo-Eropa *h₂éḱmō (akmuo, камень, kamień)","hi":"आदि-भारोपीय *h₂éḱmō (akmuo, камень, kamień)","de":"urindogermanisch *h₂éḱmō (akmuo, камень, kamień)","fr":"le proto-indo-européen *h₂éḱmō (akmuo, камень, kamień)","it":"il protoindoeuropeo *h₂éḱmō (akmuo, камень, kamień)","es":"el protoindoeuropeo *h₂éḱmō (akmuo, камень, kamień)","pt":"o proto-indo-europeu *h₂éḱmō (akmuo, камень, kamień)","ru":"праиндоевропейское *h₂éḱmō (akmuo, камень, kamień)","uk":"праіндоєвропейське *h₂éḱmō (akmuo, камень, kamień)","ar":"الهندو-أوروبية الأم *h₂éḱmō (akmuo، камень، kamień)","he":"הפרוטו-הודו-אירופית *h₂éḱmō (akmuo, камень, kamień)","sw":"Kihindi-Kiulaya asilia *h₂éḱmō (akmuo, камень, kamień)"},
@@ -2464,5 +2465,6 @@ WORDS.stone = {
     psi: ["واړ", "waːɽ"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     mwk: ["kuru", "kuɾu"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     adi: ["eling", "eliŋ"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
+    nan_hai: ["石", "tsio˧˧"],  // Wiktionary 石, dialectal pronunciation table (Haikou) "Hainanese (Haikou) 石 /sek̚⁵/, /t͡sio³³/; sense 1 'stone; rock'" https://en.wiktionary.org/wiki/石; IPA: Colloquial Haikou reading t͡sio³³ (cf. Hokkien tsio̍h) in row tone letters (跤踏车 ɗa˧˧)
   },
 };

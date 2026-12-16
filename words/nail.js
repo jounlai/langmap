@@ -487,6 +487,12 @@ WORDS.nail = {
     zh_xa: "krap",
     zu: "plain",
     zza: "naxs",
+    vi_han: "plain",
+    och: "plain",
+    he_mis: "tupr",
+    ja_edo: "plain",
+    ar_qur: "tupr",
+    kaw: "kuskus",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -943,5 +949,11 @@ WORDS.nail = {
     zh_xa: ["指甲", "tsɿ˨˩ tɕia"],  // Wiktionary dial-syn + Wiktionary.
     zu: ["uzipho", "uːzipʰo"],  // Wiktionary.
     zza: ["nengu", "neŋɡu"],  // Wiktionary.
+    vi_han: ["爪", "tɕaːw˧˩˧"],  // hvdic.thivien.net (Thiều Chửu dictionary; Trần Văn Chánh) "Âm Hán Việt: trảo ... Từ điển Thiều Chửu ① Móng chân, móng tay. ... Trần Văn Chánh ① Móng tay, móng chân" https://hvdic.thivien.net/whv/爪; IPA: Hán Việt trảo. Initial tr is tɕ as in this row's 中國 tɕuŋ͡m. Hỏi tone is ˧˩˧ as in 鳥 ɗiəw˧˩˧
+    och: ["爪", "*[ts]ˤ<r>uʔ"],  // Baxter–Sagart Old Chinese system 1.1 (2014), as tabulated in en.Wiktionary 爪 "Character 爪 ... Middle Chinese ‹ tsræw X › Old Chinese /*[ts]ˁ<r>uʔ/ English claw" https://en.wiktionary.org/wiki/爪; IPA: Baxter–Sagart 2014 reconstruction. ˁ is normalised to this row's ˤ. 爪 covers nail and claw, which the definition allows
+    he_mis: ["צפורן", "sˤipˈporen"],  // Jastrow Dictionary (Sefaria lexicon), צִפּוֹרֶן "צִפּוֹרֶן c. ... nail (of finger or toe), talon (of a bird). Mikv. IX, 2; 4" https://www.sefaria.org/api/words/צפורן; IPA: Jastrow's vocalised headword צִפּוֹרֶן. צ is sˤ as in this row's עצם ʕesˤem
+    ja_edo: ["爪", "tsɯme"],  // 精選版 日本国語大辞典 (kotobank) つめ【爪】 "① 手の指または足指の先に生じる角質物 ... 古事記（712）; ⑤「あの万野めは大抵の爪ぢゃない」(歌舞伎・伊勢音頭恋寝刃（1796）)" https://kotobank.jp/word/爪; IPA: Kana つめ, in this row's IPA style (ɯ as in 水 midzɯ). Sense ① is attested from 712, and the word is cited in an Edo text (1796)
+    ar_qur: ["ظفر", "ðˤufur"],  // Quranic Arabic Corpus dictionary, root ظ ف ر "noun ẓufur ظُفُر 'claws' — 6:146 (كُلَّ ذِي ظُفُرٍ)" https://corpus.quran.com/qurandictionary.jsp?q=Zfr; IPA: Vocalised Quranic form ظُفُر. ظ is ðˤ as in this row's ظهر ðˤahr
+    kaw: ["ꦏꦸꦏꦸ", "kuku"],  // en.Wiktionary (Old Javanese) kuku: '# nail (anatomy)', from Proto-Malayo-Polynesian *kukuh "kuku I 912:5 nail; sakuku irĕṅ as much as the black rim of a nail" http://sealang.net/ojed/; IPA: Zoetmulder's romanization. Javanese script is a transliteration [verifier: OJED could not be reopened (expired certificate). Confirmed in en.Wiktionary Old Javanese kuku 'nail (anatomy)', from PMP *kukuh, so the source is changed.]
   }
 };

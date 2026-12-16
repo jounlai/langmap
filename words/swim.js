@@ -436,6 +436,10 @@ WORDS.swim = {
     bn: "tarati",
     or: "tarati",
     si: "plain",
+    vi_han: "you",
+    och: "you",
+    ja_edo: "plain",
+    ar_qur: "plain",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -833,5 +837,9 @@ WORDS.swim = {
     bn: ["সাঁতার কাটা", "ʃãtaɾ kaʈa"],  // NorthEuraLex SWIM সাঁতার কাটা [ʃãt̪ar_kaʈa]; Samsad (Biswas) 'সাঁতার কাটা … v. to swim'; Wiktionary সাঁতার from Sanskrit saṃtarati, a compound of tarati 'to swim, cross over'
     or: ["ପହଁରିବା", "pɔɦɔ̃ɾibaː"],  // Wiktionary ପହଁରିବା '…to swim; to float' /pɔhɔ̃ɾiba/, inherited from Sanskrit pratarati (pra- + tarati); Praharaj ପହଁରିବା '2. To swim'
     si: ["පීනනවා", "piːnənəʋaː"],  // Carter (DSAL) පීනනවා 'v. to swim'. IPA from spelling in row style
+    vi_han: ["游", "zu˧˧"],  // hvdic.thivien.net, entry 游 "Âm Hán Việt: du … 1. (Động) Bơi. ◎Như: “du vịnh” 游泳 bơi lội" https://hvdic.thivien.net/whv/游; IPA: Reading du; Hanoi d=z (row: 葉 ziəp˨˩), ngang ˧˧
+    och: ["游", "*[N-]ru"],  // Baxter–Sagart 2014 (table in the en.wiktionary 游 entry) "Middle Chinese ‹yuw› Old Chinese /*[N-]ru/ English float, swim" https://en.wiktionary.org/wiki/游; IPA: B-S 2014 notation. The B-S gloss is 'float, swim'. 泳 *[ɢ]ʷraŋ(ʔ)-s is glossed 'go in water, wade', so 游 was chosen
+    ja_edo: ["泳ぐ", "ojoɡɯ"],  // 精選版 日本国語大辞典 via kotobank, およ・ぐ【泳・游】 "① 人や動物が手足やひれなどを動かして、水中・水面を進む。… 「扨々むつかしい・およぎおよいだ年の暮」(出典：雑俳・化粧紙（1826）)" https://kotobank.jp/word/泳ぐ-455120; IPA: Kana reading およぐ; the row's IPA style (ɯ, ɡ as in 歩く aɾɯkɯ)
+    ar_qur: ["سبح", "sabaħa"],  // Quranic Arabic Corpus (Leeds), root س ب ح "Verb (form I) - to swim, to float (21:33:11) yasbaḥūna … (79:3:2) sabḥan swimming وَالسَّابِحَاتِ سَبْحًا" https://corpus.quran.com/qurandictionary.jsp?q=sbH; IPA: Form I perfect 3ms, the form the row uses for verbs (أكل ʔakala, شرب ʃariba)
   }
 };

@@ -466,6 +466,11 @@ WORDS.walk = {
     ur: "plain",
     de_lu: "plain",
     gsw: "plain",
+    vi_han: "xing",
+    got: "plain",
+    ang: "plain",
+    ota: "yori",
+    he_mis: "halak",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -902,5 +907,10 @@ WORDS.walk = {
     ur: ["چلنا", "tʃəlnaː"],  // Wiktionary چلنا 'to go; to walk; to move' /t͡ʃəl.nɑː/ (< Sanskrit calati); Platts چلنا 'To move, stir; to go … to walk'. Family as row-mates चालणे / ચાલવું
     de_lu: ["gehen", "ˈɡeːən"],  // en.Wiktionary 'walk' translations (to move on the feet: gehen) + German entry gehen /ˈɡeːən/ 'to go, to walk', no regional label; from Proto-Germanic *gāną; Standard German as used in Luxembourg; IPA as the row's stehen [ˈʃteːən]
     gsw: ["laufe", "ˈlæu̯fə"],  // en.Wiktionary 'walk' translation table Alemannic German laufe; Alemannic entry laufe 'to run, go' (move on foot), (Zürich) /ˈlæu̯fə/, (Bern) /ˈlɔu̯fə/ (loufe), citing the Zürichdeutsches Wörterbuch (Weber/Bächtold 1961) lauffe and Wörterbuch Berndeutsch loufe; < MHG loufen < Proto-West Germanic *hlaupan; Zürich form as the row's stah /ʃtɒː/, ässe
+    vi_han: ["行", "haɲ˨˩"],  // hvdic.thivien.net, entry 行 "Âm Hán Việt: hàng, hành … 1. (Động) Đi. … “Tam nhân hành, tất hữu ngã sư yên” 三人行; Thiều Chửu ① Bước đi, bước chân đi" https://hvdic.thivien.net/whv/行; IPA: Reading hành; final -nh=ɲ and huyền ˨˩ as in the row's 明 miɲ˧˧ and 虹 hoŋ͡m˨˩. Same character as the och walk cell
+    got: ["𐌲𐌰𐌲𐌲𐌰𐌽", "ˈɡaŋɡan"],  // Köbler, Gotisches Wörterbuch (3rd ed.), s.v. gaggan; Wulfila 1 Th 2:12 "gaggan … got., def. red. V.: nhd. gehen, wandeln, umhergehen, kommen; ne. … go (V.), come, walk (V.); ÜG.: gr. … περιπατεῖν" https://www.koeblergerhard.de/got/3A/got_g.html; IPA: Gothic gg=ŋg (Wiktionary gives /ˈɡaŋɡan/); infinitive like the row's 𐌳𐍂𐌹𐌲𐌺𐌰𐌽 ˈdriŋkan
+    ang: ["gangan", "ˈɡɑŋɡɑn"],  // Bosworth–Toller Anglo-Saxon Dictionary, gangan (entry 13271) "gangan … To go, walk, turn out; ire, ambulare … to go on foot, walk" https://bosworthtoller.com/13271; IPA: OE spelling read the way the row does (a=ɑ as in etan ˈetɑn; ng=ŋɡ)
+    ota: ["یورمك", "jyryˈmek"],  // en.wiktionary Turkish yürümek, etymology giving the Ottoman form "Inherited from Ottoman Turkish یورمك (yürümek, yürimek, 'to walk, advance')" https://en.wiktionary.org/wiki/yürümek; IPA: Ottoman spelling as given there; IPA follows the row's verb pattern (یوزمك jyzˈmek, گلمك ɡelˈmek). Second source (Redhouse) not consulted
+    he_mis: ["מהלך", "məhalːex"],  // Mishnah Bava Kamma 3:6 (vocalised text, he.wikisource) "שְׁנַיִם שֶׁהָיוּ מְהַלְּכִין בִּרְשׁוּת הָרַבִּים, אֶחָד רָץ וְאֶחָד מְהַלֵּךְ" https://he.wikisource.org/wiki/משנה_בבא_קמא_ג_ו; IPA: Vocalised מְהַלֵּךְ (Piel participle). The row gives verbs as participles (אוכל ʔoxel) and marks gemination with ː (ħamːa)
   }
 };

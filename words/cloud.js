@@ -645,6 +645,10 @@ WORDS.cloud = {
     zh_yuan: "yun",
     zu: "plain",
     zza: "abhras",
+    ja_edo: "yun",
+    he_mis: "anan",
+    mga: "plain",
+    myz: "anan",
   },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
@@ -1269,5 +1273,9 @@ WORDS.cloud = {
     zh_yuan: ["雲", "iuən"],  // MCPDict 中原音韻.
     zu: ["ifu", "ˈiːfu"],  // en.wiktionary ifu (Zulu); Zulu Swadesh list.
     zza: ["hewr", "hɛwɾ"],  // Wiktionary.
+    ja_edo: ["雲", "kɯmo"],  // 精選版 日本国語大辞典 via kotobank, s.v. くも【雲】 "くも【雲】① 大気中の水蒸気が冷却、凝結し…空中に浮游しているもの … (浄瑠璃・曾我五人兄弟（1699頃）); 新ぱん普請方おどけ替詞（1818‐30頃か）" https://kotobank.jp/word/雲; IPA: Kana reading くも, with the row's ɯ (midzɯ, tsɯki)
+    he_mis: ["ענן", "ʕaˈnan"],  // Jastrow Dictionary (via Sefaria lexicon), s.v. עָנָן II "עָנָן II (b. h.) cloud … Gen. R. s. 60 … a cloud was tied over the entrance of her tent … Pl. עֲנָנִים. Taan. 9ᵇ" https://www.sefaria.org/Jastrow; IPA: Vocalised headword עָנָן, ע = ʕ as in the row's ʕajin. Jastrow's citations are rabbinic Hebrew (Genesis Rabbah, a Taanit baraita), not the Mishnah itself.
+    mga: ["nél", "nʲeːl"],  // en.wiktionary Old Irish nél (references Thurneysen p. 79; eDIL 33060); Old Irish line in the translation tables "nél (Old Irish) noun m: cloud; IPA /ˈn̠ʲeːl/; descendants Irish néal, Manx neeal, Scottish Gaelic neul" https://en.wiktionary.org/wiki/nél; IPA: IPA from the source, palatal marks simplified the way the row does (tʲenʲe)
+    myz: ["ࡀࡍࡀࡍࡀ", "anana"],  // en.wiktionary Classical Mandaic ࡀࡍࡀࡍࡀ "ࡀࡍࡀࡍࡀ (tr. anana) noun: cloud; female consort of an uthra in Mandaeism; wife (figurative)" https://en.wiktionary.org/wiki/ࡀࡍࡀࡍࡀ; IPA: Transliteration anana from the source, in the row's style
   }
 };

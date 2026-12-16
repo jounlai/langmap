@@ -533,6 +533,11 @@ WORDS.heavy = {
     be: "tezk",
     es_an: "pensare",
     si: "bhara",
+    got: "gwrehus",
+    mga: "trummos",
+    kaw: "bereqat",
+    orv: "tezk",
+    vi_han: "zhong",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1037,5 +1042,10 @@ WORDS.heavy = {
     be: ["цяжкі", "tsʲaʂˈkʲi"],  // en.Wiktionary 'heavy' translations (цяжкі, важкі) + Belarusian entry цяжкі [t͡sʲaʂˈkʲi] (also [ˈt͡sʲaʂkʲi]) 'heavy; difficult', from Proto-Slavic *tęžьkъ; NorthEuraLex heavy = цяжкі
     es_an: ["pesado", "peˈsaðo"],  // en.Wiktionary pesado 'heavy' /peˈsado/; NorthEuraLex heavy pesado; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style
     si: ["බර", "barə"],  // Carter (DSAL) බර 'a. heavy, weighty'; Wiktionary බර /ba.ra/ [ba.rə], inherited from Sanskrit bhāra (cognate of Bengali ভারী in this row set)
+    got: ["𐌺𐌰𐌿𐍂𐌿𐍃", "ˈkɔrus"],  // Köbler, Gotisches Wörterbuch (koeblergerhard.de/got/3A/got_k.html) "kaúrus* 1, kaúr-u-s*, got., Adj. (u): nhd. schwer, lästig; ne. heavy, burdensome ... ÜG.: gr. βαρύς; ÜE.: lat. gravis ... B.: Nom. Pl. F. kaurjos 2Kr 10,10 B" https://www.koeblergerhard.de/got/3A/got_k.html; IPA: Row orthography rule: short aú = /ɔ/ (row: laufs /lɔːfs/, auhsa-type), stress on first syllable as in row samples
+    mga: ["trom", "trom"],  // eDIL (dil.ie) entry 3 trom; Wiktionary Old Irish trom {{sga-IPA|tromm}} "3 trom: I As adj. o,ā (a) heavy : gravis .i. t., O'Mulc. 623 ... asa trillsib troma, TTebe 1036" https://dil.ie/42031; IPA: Geminate spelling tromm (eDIL citations tromma) = unlenited /m/; Wiktionary sga-IPA of tromm
+    kaw: ["ꦲꦧ꧀ꦮꦠ꧀", "abwat"],  // Wiktionary Old Javanese abwat (citing Zoetmulder 1982, Old Javanese-English Dictionary) "abwat (Javanese script ꦲꦧ꧀ꦮꦠ꧀): Adjective — heavy; burdening; severe ... Further reading: Zoetmulder 1982" https://en.wiktionary.org/wiki/abwat; IPA: Javanese script form given by the source; row reads script phonemically (e.g. ꦲꦔꦶꦤ꧀ haŋin) — here initial ꦲ as vowel carrier per source romanization abwat
+    orv: ["тѧжькъ", "tʲaʒĭkŭ"],  // Wiktionary Old East Slavic тѧжькъ, referencing Sreznevsky, Материалы для словаря древнерусского языка III, col. 1103 (тѧжькꙑи) "тѧжькъ < Proto-Slavic *tęžьkъ — Adjective: heavy. References: Sreznevsky тѧжькꙑи 1103/3" https://en.wiktionary.org/wiki/тѧжькъ; IPA: Row rule: ь = ĭ, ъ = ŭ, ѧ = ʲa after consonant (мѣсѧць mʲesʲatsʲĭ, малъ malŭ)
+    vi_han: ["重", "tɕɔŋ͡m˨˩˨"],  // Từ điển Thiều Chửu (via hvdic.thivien.net) 重 "Từ điển Thiều Chửu: ① Nặng. Ðem hai vật so sánh với nhau gọi là khinh trọng 輕重 nặng nhẹ ... ⑦ Một âm là trùng." https://hvdic.thivien.net/whv/重; IPA: Sino-Vietnamese reading trọng; row rule tr→tɕ (種 tɕuŋ͡m), -ong→ɔŋ͡m (風 fɔŋ͡m), nặng tone ˨˩˨ (象 tɨəŋ˨˩˨)
   }
 };

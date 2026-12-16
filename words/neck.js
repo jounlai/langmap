@@ -585,6 +585,11 @@ WORDS.neck = {
     zu: "plain",
     kn: "plain",
     mr: "plain",
+    och: "keng",
+    ja_edo: "kunpi",
+    mga: "plain",
+    ar_qur: "plain",
+    he_mis: "plain",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1146,5 +1151,10 @@ WORDS.neck = {
     zu: ["intamo", "intaːmo"],  // en.wiktionary intamo; Zulu Swadesh list; neck translations.
     kn: ["ಕತ್ತು", "katːu"],  // Wiktionary neck trans ಕತ್ತು; Kittel ಕತ್ತು 1 'the neck; the throat'
     mr: ["मान", "maːn"],  // Wiktionary neck trans मान; Berntsen मान 'f. neck'; Molesworth मान
+    och: ["頸", "*[k]eŋʔ"],  // Baxter–Sagart 2014 Old Chinese reconstruction (table as given in the en.wiktionary 頸 entry) "Baxter–Sagart system 1.1 (2014) … Middle Chinese ‹kjiengX› Old Chinese /*[k]eŋʔ/" https://en.wiktionary.org/wiki/頸; IPA: B-S 2014 notation, the row's own convention; the kjiengX reading meaning 'neck'. vi_han neck already uses 頸
+    ja_edo: ["首", "kɯbi"],  // デジタル大辞泉 via kotobank, くび【首／頸】 sense 1 '脊椎動物の頭と胴をつないでいる部分。頸部'. The word is in continuous use from Old Japanese to today. "くび【首／頸】 １ 脊椎動物の頭と胴をつないでいる部分。頸部 … 「かかる所には看板の―といふものありて」〈洒・浪花色八卦〉" https://kotobank.jp/word/首; IPA: Reading くび, in the row's ɯ style. The entry cites an Edo sharebon (洒落本) for the word [verifier: The word and IPA are confirmed. The draft's source note is misleading: the Edo sharebon citation 〈洒・浪花色八卦〉 belongs to sense 6 (顔・美人), not to the neck sense. The]
+    mga: ["muinél", "ˈmunʲeːl"],  // Old Irish muinél 'neck' (Wiktionary/Kaikki Old Irish entry; eDIL s.v. muinél, which could not be fetched from this network) "muinél … (anatomy) neck; neck, narrow part (of objects)" https://kaikki.org/dictionary/Old Irish/meaning/m/mu/muinél.html; IPA: Regular Old/Middle Irish spelling: ui before a palatal consonant = u + nʲ, é = eː (row: súil suːlʲ, srón sroːn)
+    ar_qur: ["عنق", "ʕunuq"],  // Quranic Arabic Corpus, root ع ن ق "(17:13:6) ʿunuqihi his neck … فِي عُنُقِهِ ; (17:29:6) ʿunuqika your neck" https://corpus.quran.com/qurandictionary.jsp?q=Enq; IPA: Vocalised Quranic form ʿunuq (pausal citation form, as the row's other nouns)
+    he_mis: ["צוואר", "sˤavːar"],  // Mishnah Shabbat 5:4 (vocalised text, he.wikisource) "וְלֹא בְּסֻלָּם שֶׁבְּצַוָּארוֹ" https://he.wikisource.org/wiki/משנה_שבת_ה_ד; IPA: Vocalised צַוָּאר-; ṣ = sˤ as in the row (ʕesˤem), gemination ː
   }
 };

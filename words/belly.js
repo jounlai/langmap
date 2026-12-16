@@ -563,6 +563,12 @@ WORDS.belly = {
     es_pa: "barriga",
     es_pr: "barriga",
     es_uy: "barriga",
+    och: "hara",
+    ja_edo: "hara",
+    got: "plain",
+    ang: "plain",
+    mga: "plain",
+    he_mis: "plain",
   },
   family2: {
     es: "plain",
@@ -1113,5 +1119,11 @@ WORDS.belly = {
     es_pa: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); DAMER barriga I.1 'embarazo de una mujer' (Ni, Pa, RD, Co:N, Pe), a sense built on the body-part word; same as the es/es_mx/es_ar rows
     es_pr: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); same as the es/es_mx/es_ar rows
     es_uy: ["barriga", "baˈriɣa"],  // en.Wiktionary barriga 'belly, paunch, tummy' /baˈriɡa/ [baˈri.ɣ̞a], no regional label (first in the 'abdomen' translation table); pan-Hispanic everyday word (Diccionario de americanismos lists only special senses for it); same as the es/es_mx/es_ar rows
+    och: ["腹", "*p(r)uk"],  // Baxter & Sagart 2014 (Wiktionary Module:zh/data/och-pron-BS/腹) "{ "fù", "pjuwk", "*p(r)uk", "belly" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/腹; IPA: Baxter–Sagart reconstruction
+    ja_edo: ["腹", "haɾa"],  // 精選版 日本国語大辞典 (via kotobank) "はら【腹・肚】〘名詞〙① 動物の体のうち、胴の下半部。…胃腸などを収めている部分" https://kotobank.jp/word/腹; IPA: Dictionary reading はら, written in the row's style (ɾ)
+    got: ["𐍅𐌰𐌼𐌱𐌰", "ˈwamba"],  // Gothic Bible (Codex Argenteus), Mark 7:19, John 7:38; Codex Ambrosianus, Philippians 3:19 (citations collected in Wiktionary 𐍅𐌰𐌼𐌱𐌰) "Philippians 3:19 'þizeiei guþ wamba ist' (whose God is their belly); Mark 7:19 'ak in wamba' (into the belly)" https://en.wiktionary.org/wiki/𐍅𐌰𐌼𐌱𐌰; IPA: Regular Gothic orthography in the row's style (cf. 𐌼𐌰𐍄𐌾𐌰𐌽 ˈmatjan)
+    ang: ["wamb", "wɑmb"],  // Wiktionary, Old English wamb (Bosworth-Toller was unreachable during this round) "IPA: /wɑmb/ … 1. belly, stomach 2. womb" https://en.wiktionary.org/wiki/wamb; IPA: Wiktionary pronunciation section
+    mga: ["brú", "bruː"],  // eDIL, 1 brú "1 brú … (a) abdomen, belly; bowels, entrails … 'owing to the bigness of his belly', RC xii 86" https://dil.ie/7037; IPA: Regular orthography; Wiktionary gives Old Irish brú /bˠɾˠuː/, simplified to the row's style
+    he_mis: ["כרס", "ˈkeres"],  // Mishnah, Bekhorot 7:5 and Makkot 3:12 (Mechon Mamre) "דדיו שוכבין כשל אישה, כרסו צבה (Bekhorot 7:5); מגעת עד פי כרסו (Makkot 3:12)" https://mechon-mamre.org/b/h/h54.htm; IPA: Segolate noun kéres, with the row's penultimate stress mark (cf. אוזן ˈʔozen)
   }
 };

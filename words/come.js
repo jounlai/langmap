@@ -568,6 +568,8 @@ WORDS.come = {
     zu: "jija",
     tl: "datang",
     ceb: "plain",
+    he_mis: "plain",
+    kaw: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1110,5 +1112,7 @@ WORDS.come = {
     zu: ["ukuza", "ukuza"],  // en.wiktionary come translations; grollemundbantu S42.
     tl: ["dumating", "dumaˈtiŋ"],  // en.wiktionary Tagalog dumating (tl-pr dumatíng) "to arrive; to come; to reach", root dating < Proto-Malayo-Polynesian *datəŋ (cognate Malay datang); Module:Swadesh/data/tl dumating; ABVD Tagalog (#277) datíŋ (also pumunta)
     ceb: ["anhi", "ˈʔanhi"],  // en.wiktionary Cebuano anhi (ceb-IPA anhi) "to come; to go here (to a place near the speaker)"; ABVD Cebuano (#153) ánhi, moanhi "to come"
+    he_mis: ["בא", "ba"],  // Jastrow (via Sefaria) s.v. בּוֹא; Klein Dictionary Qal בָּא "בּוֹא to enter, come. R. Hash. I, 2 בָּאֵי העולם those come into the world" https://www.sefaria.org/api/words/בוא; IPA: Row cites verbs as participle (אוכל ʔoxel, שותה ʃote); participle בָּא /ba/
+    kaw: ["ꦠꦼꦏ", "təka"],  // Wiktionary Old Javanese tĕka (citing Zoetmulder 1982) "tĕka — Pronunciation /təka/ — Verb: to come; to arrive; to reach the goal" https://en.wiktionary.org/wiki/tĕka; IPA: IPA stated in source /təka/; script by row rule (pepet ꦼ = ə, as in ꦭꦼꦩꦃ ləmah)
   }
 };

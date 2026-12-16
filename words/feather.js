@@ -527,6 +527,10 @@ WORDS.feather = {
     ku: "plain",
     tt: "plain",
     si: "plain",
+    ja_edo: "pane",
+    he_mis: "plain",
+    mga: "pluma",
+    kaw: "bulu",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1026,5 +1030,9 @@ WORDS.feather = {
     ku: ["pûrt", "puːɾt"],  // en.Wiktionary Northern Kurdish pûrt 'short wool; feather' /puːɾt/ (from Armenian); en.Wiktionary feather translations (Northern Kurdish perr, pûrt)
     tt: ["каурый", "qawˈrɯj"],  // en.Wiktionary feather translations (Tatar каурый); Robbeets Altaic (lexibank) Tatar 'feather' ḳaurïy; IPA from spelling, row style
     si: ["පිහාටුව", "pihaːʈuʋə"],  // Wiktionary feather trans පිහාටුවක් (indefinite of පිහාටුව); Carter පිහාටුව 'feather, pinion, quill'. IPA from spelling in row style
+    ja_edo: ["羽", "hane"],  // 精選版 日本国語大辞典 via kotobank, s.v. は‐ね【羽根・羽】 "は‐ね【羽根・羽・翅・羽子】② 鳥の羽毛のこと。… ⑥ … 〔俳諧・誹諧初学抄（1641）〕" https://kotobank.jp/word/羽根; IPA: Kana reading はね from the dictionary. The modern ja row has 羽 hane.
+    he_mis: ["נוצה", "noˈsˤa"],  // Jastrow Dictionary s.v. נוֹצָה (Sefaria): 'feathers, down. Ḥull. III, 4 … Zeb. VI, 5'; Klein נוֹצָה 'feather' "נוֹצָה … feathers, down. Ḥull. III, 4 אם נטלה הנ׳ if the down is lost …; Zeb. VI, 5 והסיר את המוראה ואת הנ׳" https://www.sefaria.org/Jastrow; IPA: Vocalised headword נוֹצָה, final stress as the row marks it (boˈrit) [verifier: Word and meaning confirmed in Mishnah citations. The row writes צ as sˤ (ʕesˤem, besˤa, sˤaˈhov), not ts, so the IPA is corrected to noˈsˤa.]
+    mga: ["clúm", "kluːβ̃"],  // en.wiktionary Old Irish clúm (citing eDIL 'clúm, clúim' 9680) "clúm noun f: (collective) feathers, plumage; fur, hair (of an animal); from Latin plūma; IPA /ˈkluːβ̃/; descendants ga clúmh, gd clòimh" https://en.wiktionary.org/wiki/clúm; IPA: IPA from the source
+    kaw: ["ꦮꦸꦭꦸ", "wulu"],  // en.wiktionary Old Javanese wulu (Old Javanese is also listed in the 'hair' translation table) "wulu (Old Javanese) noun: hair; feather; from Proto-Austronesian *bulu, cf. Malay bulu" https://en.wiktionary.org/wiki/wulu; IPA: Romanised wulu written in Javanese script with the row's regular transliteration (ꦮꦫꦶꦃ warih)
   }
 };

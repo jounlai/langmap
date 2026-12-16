@@ -629,6 +629,13 @@ WORDS.smoke = {
     zza: "dhuhmos",
     en_ng: "smuko",
     en_ph: "smuko",
+    mga: "plain",
+    kaw: "plain",
+    ja_edo: "yan",
+    ota: "plain",
+    orv: "dhuhmos",
+    oar: "plain",
+    myz: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1225,5 +1232,12 @@ WORDS.smoke = {
     zza: ["dû", "dʉ"],  // Wiktionary.
     en_ng: ["smoke", "smoːk"],  // Wiktionary (noun /sməʊk/ RP, /smoːk/ Wales). Same word as standard English; IPA with the row's GOAT vowel (snow snoː, stone stoːn, soap soːp).
     en_ph: ["smoke", "smoʊk"],  // Wiktionary (noun /smoʊk/ GA). Same word as standard English; IPA with the row's GOAT vowel (rope ɹoʊp, nose noʊs, snow snoʊ).
+    mga: ["dé", "dʲeː"],  // eDIL (Electronic Dictionary of the Irish Language), entry 1 dé "1 dé n t, f. Smoke, haze, &c. n s. dé, from the Glosses (dæ, Ml. 57 a 10) up to the present day." https://dil.ie/14794; IPA: Old/Middle Irish orthography as used in this row (d before front vowel = dʲ, é = eː; cf. ithid ˈiθʲiðʲ)
+    kaw: ["ꦏꦸꦏꦸꦱ꧀", "kukus"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED), kukus I 913:8 "kukus I 913:8 smoke, spray, cloud (of dust, pollen, etc) ... (m)akukus with smoke, smoking" http://sealang.net/ojed/; IPA: regular Old Javanese romanization to IPA as used in row (manuk, iwak); Javanese script as row
+    ja_edo: ["煙", "kemɯɾi"],  // 精選版 日本国語大辞典 (kotobank), けむり【煙・烟】 / けぶり 語誌 "室町末頃にはケムリが通例となったらしい ... 「初心仮名遣」（一六九一）に ... 「けふ（ム）り 煙」 ... 「父は持仏の前に膝たかく組て、烟くゆらせ空に吹ゐたり」(読本・春雨物語（1808）)" https://kotobank.jp/word/%E7%85%99-59978; IPA: Edo-period reading kemuri stated by NKD (1691 kana guide); row IPA style (ɯ, ɾ)
+    ota: ["دومان", "duˈman"],  // Nişanyan Sözlük, duman; Wiktionary Ottoman Turkish دومان "Nişanyan: Esasen 'sis' anlamına gelen sözcük 17. yy'da ... tütün 'ateş dumanı' sözcüğünün yerine geçmiştir. [Meninski, Thesaurus, 1680] [Ahmed Vefik Paşa, Lehce-i Osmani, 1876] / Wiktionary: IPA [duˈmɑn] # smoke" https://www.nisanyansozluk.com/kelime/duman; IPA: Wiktionary stated IPA [duˈmɑn], row style
+    orv: ["дымъ", "dɨmŭ"],  // Vasmer, Этимологический словарь, s.v. дым; ru.wiktionary дымъ "дым, род. п. ды́ма, укр. дим, др.-русск. дымъ, ст.-слав. дымъ καπνός (Супр.)" https://lexicography.online/etymology/vasmer/%D0%B4/%D0%B4%D1%8B%D0%BC; IPA: row transliteration style (слонъ slonŭ, ъ = ŭ, ы = ɨ; cf. cu дꙑмъ dɨmŭ)
+    oar: ["תנן", "tennaːn"],  // Comprehensive Aramaic Lexicon (CAL), tnn, tnnˀ n.m. 'smoke' — Bukân Stele 9 (Old Aramaic) "tnn, tnnˀ (tennān, tennānā) n.m. smoke ... BukânStele 9: wyˀbd | mn | mth | tnn | ˀšh | wql | rḥyn : may the smoke of fire and the sound of mills disappear from his country" https://cal.huc.edu/oneentry.php?lemma=tnn%20N&cits=all; IPA: CAL vocalization tennān, row style (doubled consonant as in ħiwweː)
+    myz: ["ࡕࡀࡍࡀ", "tana"],  // CAL, tnn, tnnˀ n.m. 'smoke', Mandaic form note "tnn, tnnˀ (tennān, tennānā) n.m. smoke ... 2 vapor, stench JLAtg, Man ... Mand: tana, pl. tanania" https://cal.huc.edu/oneentry.php?lemma=tnn%20N&cits=all; IPA: Mandaic spelling written plene (t-a-n-a), row style (ࡍࡅࡓࡀ nura)
   }
 };

@@ -536,6 +536,11 @@ WORDS.say = {
     th_n: "plain",
     th_s: "plain",
     th_isan: "plain",
+    mga: "plain",
+    p_ine: "plain",
+    kaw: "plain",
+    orv: "reti",
+    oar: "plain",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1046,5 +1051,10 @@ WORDS.say = {
     th_n: ["อู้", "ʔuː˥˥˨"],  // th.wiktionary คำเมือง ᩋᩪ᩶ (Thai-script spelling อู้) 'พูด, คุย, เจรจา' (to speak, talk), Chiang Mai /ʔuː˦˦ʔ/; IDS Khamuang (Chiang Mai) 'say' and 'speak' both ʔu:.5; tone written ˥˥˨ as the row's อ้าย ʔaːj˥˥˨ and หื้อ hɯː˥˥˨ (IDS tone 5). One verb for say and speak
     th_s: ["แหลง", "lɛːŋ˩˧"],  // th.wiktionary ภาษาปักษ์ใต้ แหลง 'พูด' (to speak) /lɛːŋ˦˥/; IDS Southern Tai (Songkhla) 'say' and 'speak' both lɛ:ŋ.1; tone written ˩˧ as the row's หมา maː˩˧ and สาม saːm˩˧ (IDS tone 1, Songkhla). One verb for say and speak
     th_isan: ["เว้า", "waw˧˩"],  // th.wiktionary ภาษาอีสาน เว้า 'พูด' (to speak), Khon Kaen /ʋaw˨˧˩/ (alt. เว่า, เหว้า), cognate Lao ເວົ້າ (the lo row); tone written ˧˩ as the row's น้ำ nam˧˩ and ซ้าง saːŋ˧˩ (low class + mai tho)
+    mga: ["ráidid", "ˈraːðʲiðʲ"],  // eDIL, entry ráidid "ráidid v ī ... Pres. 3 s. radid, SR 6742 ... ni radi, Ml. 35 d 22 (says, speaks)" https://dil.ie/34742; IPA: Middle Irish orthography; 3sg present citation form like row's ithid ˈiθʲiðʲ (intervocalic/final d = ð, palatal before i)
+    p_ine: ["*wekʷ-", "wekʷ"],  // Wiktionary Reconstruction:Proto-Indo-European/wekʷ- (cites LIV² 673-674 *u̯ekʷ-, de Vaan EDL, Kroonen EDPG) "Root: # to speak, to sound out ... *wí-wekʷ-ti > Vedic vívakti; *wṓkʷs; *wékʷ-os > Greek ἔπος" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/wek%CA%B7-; IPA: reconstruction notation, row style
+    kaw: ["ꦩꦺꦴꦗꦂ", "modʒar"],  // Zoetmulder OJED, ujar 2105:4 "ujar 2105:4 words, speech, talk ... (m)ojar 2105:4.1, (subst.) pojar to say, speak" http://sealang.net/ojed/; IPA: Old Javanese romanization (j = dʒ, as row ɡadʒa); actor-verb form like row amaŋan/aminum
+    orv: ["речи", "retʃi"],  // Vasmer, s.v. реку "реку́ речёшь, инф. речи́ ... др.-русск. речи, реку, ст.-слав. решти, рекѫ ... λέγειν" https://lexicography.online/etymology/vasmer/%D1%80/%D1%80%D0%B5%D0%BA%D1%83; IPA: row transliteration style (ч = tʃ as in чьрнъ tʃĭrnŭ)
+    oar: ["אמר", "ʔamar"],  // CAL, ˀmr vb. 'to say' — Sefire III a5 (Old Aramaic) "ˀmr (a/a) vb. to say ... Sf.3 a5: wltˀmr lhm šlw ˁl ˀšrkm : you should not say to them: 'stay in your place'" https://cal.huc.edu/oneentry.php?lemma=%29mr%20V&cits=all; IPA: perfect 3ms pattern as row (אכל ʔakal)
   }
 };

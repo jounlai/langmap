@@ -610,6 +610,9 @@ WORDS.littlefinger = {
     squ: "child",
     alq: "other",
     kqz: "plain",
+    h_vedic: "small",
+    fa_clas: "small",
+    lb: "small",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1171,5 +1174,8 @@ WORDS.littlefinger = {
     squ: ["saw̓tḵwúy̓ach", "sawʔtqʷujʔatʃ"],  // Pincott (2022) Lexical suffixes in Sḵwx̱wú7mesh Sníchim, MA thesis, Simon Fraser University (forms cited from the Squami.
     alq: ["ishkwènindjàn", "iʃkweːnindʒaːn"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kqz: ["ǀgātseǀxunis", "ᶢǀaːtseǀxunis"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
+    h_vedic: ["कनिष्ठिका", "kɐníʂʈʰikaː"],  // Monier-Williams 1899, p. 248 (Cologne Sanskrit Lexicon) "kaníṣṭhikā f. the little finger (aṅguli), ŚBr.; KātyŚr. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: MW gives the accented form kaníṣṭhikā and cites the Śatapatha Brāhmaṇa (Vedic prose). Transcribed in the row's style (ɐ for short a, acute accent kept, ʂʈʰ for ṣṭh).
+    fa_clas: ["انگشت کوچک", "anɡuʃti kuːtʃak"],  // Steingass, Comprehensive Persian-English Dictionary (1892), p. 114, s.v. انگشت (DSAL) "— angushti kūchak, angushti kihīn, The little finger" https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=little%20finger&searchhws=no; IPA: Steingass romanizes it angushti kūchak, with the ezafe and a long ū. Transcribed in the classical style the row uses (a/u/iː/uː, with no modern æ/o).
+    lb: ["klenge Fanger", "ˈklæŋə ˈfɑŋɐ"],  // Lëtzebuergesch Online Dictionnaire (LOD), entries FANGER1 and KLENG1 "Fanger, meaning 2, secondary headword 'klenge Fanger' = 'auriculaire, petit doigt'; IPA Fanger fˈɑŋɐ; kleng klæŋ" https://lod.lu/api/lb/entry/FANGER1; IPA: LOD gives IPA for both parts (Fanger fˈɑŋɐ, kleng klæŋ). The attributive -e is a regular schwa.
   },
 };

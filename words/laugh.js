@@ -555,6 +555,9 @@ WORDS.laugh = {
     da: "hlahjan",
     ml: "plain",
     si: "plain",
+    he_mis: "dhk",
+    mga: "plain",
+    vi_han: "xiao",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1073,5 +1076,8 @@ WORDS.laugh = {
     da: ["le", "leˀ"],  // en.Wiktionary 'laugh' translations (le, grine) + Danish entry le [leˀ] 'to laugh', from Old Norse hlæja, Proto-Germanic *hlahjaną; NorthEuraLex laugh = le ˈleːˀ
     ml: ["ചിരിക്കുക", "tʃiɾikːjuɡa"],  // Wiktionary laugh trans + ചിരിക്കുക 'to smile; to laugh' /t͡ʃiɾikkjuɡɐ/; NorthEuraLex LAUGH ചിരിക്കുക. IPA in row style (കഴിക്കുക kaɻikːjuɡa)
     si: ["හිනා වෙනවා", "hinaː ʋenəʋaː"],  // Wiktionary laugh trans හිනා වෙනවා; Carter හිනාව 'laughter, laugh' (+ වෙනවා 'become'). IPA from spelling in row style
+    he_mis: ["שוחק", "soħeq"],  // Jastrow, Dictionary (Sefaria lexicon API), שָׂחַק "שָׂחַק to be bright; to laugh, jest, play. Tosef. B. Kam. II, 2 ... Deut. R. s. 3 שׂוֹחַקַת" https://www.sefaria.org/api/words/שחק; IPA: Present participle, the citation form the row uses for verbs (אוכל ʔoxel, שותה ʃote). The verb is spelled with sin, so the participle שׂוֹחֵק is soħeq.
+    mga: ["gáirid", "ˈɡaːrʲiðʲ"],  // eDIL, entry 25239 2 gáirid "2 gáirid v i (gáire) laughs: mar atchi cach ben ... braighid ocus banghairidh, Fél. 208.4" https://dil.ie/; IPA: Third-person verb, the row's citation form (ithid /ˈiθʲiðʲ/). á is aː, slender r is rʲ, and the ending -id is iðʲ.
+    vi_han: ["笑", "tiəw˧˥"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) "Âm Hán Việt: tiếu. ① Cười, vui cười." https://hvdic.thivien.net/whv/笑; IPA: Reading tiếu (sắc tone). The row writes iêu as iəw (鳥 điểu ɗiəw) and sắc as ˧˥ (見 kiến kiən˧˥).
   }
 };

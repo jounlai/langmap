@@ -585,6 +585,12 @@ WORDS.sky = {
     nan_xm: "tian",
     nan_ph: "tian",
     nan_hai: "tian",
+    ja_edo: "plain",
+    he_mis: "samay",
+    got: "himinaz",
+    peo: "hacma",
+    mga: "nebhos",
+    myz: "samay",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1140,5 +1146,11 @@ WORDS.sky = {
     nan_xm: ["天", "tʰĩ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/天空 'sky' (Xiamen 天); en.wiktionary 天 zh-pron (Hokkien thiⁿ vernacular 'sky; weather', Xiamen /tʰĩ⁴⁴/)
     nan_ph: ["天", "tʰĩ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/天空 (Philippine-MN 天 first, 天頂); en.wiktionary 天 zh-pron (ph: thiⁿ vernacular 'sky; weather', Philippines /tʰĩ³³/)
     nan_hai: ["天", "hi˨˧"],  // MCPDict 海口 天 hi1 白 '~上' (up in the sky; yinping = row ˨˧, as 冰 ɓeŋ˨˧); en.wiktionary 天 'sky'
+    ja_edo: ["空", "soɾa"],  // 精選版 日本国語大辞典 via kotobank, s.v. そら【空・虚】 "そら【空】① 地上の上方で…地上の上方に広がる空間全体をさしていう … (ハ) 上手 …「もっとそらへつん出なさろ」(滑稽本・東海道中膝栗毛（1802‐09）)" https://kotobank.jp/word/空; IPA: Kana reading そら, with the row's flap ɾ (toɾi, neɾɯ)
+    he_mis: ["שמים", "ʃaˈmajim"],  // Jastrow Dictionary (via Sefaria lexicon), s.v. שָׁמַיִם "שָׁמַיִם (b. h.) heaven … Tam. 32ᵃ מן הש׳ לארץ … is it farther from heaven to earth; Ned. XI, 12" https://www.sefaria.org/Jastrow; IPA: Vocalised headword שָׁמַיִם read in the row's style (majim for water)
+    got: ["𐌷𐌹𐌼𐌹𐌽𐍃", "ˈhimins"],  // Köbler, Gotisches Wörterbuch (koeblergerhard.de), s.v. himins; en.wiktionary 𐌷𐌹𐌼𐌹𐌽𐍃 "Köbler: himins 100, himin-s, got., st. M. (a): nhd. Himmel; ne. heaven (N.), sky; lat. caelum" https://www.koeblergerhard.de/got/3A/got_h.html; IPA: Gothic spelling read in the row's style (𐌼𐌴𐌽𐌰 ˈmeːna, 𐌼𐌹𐌻𐌷𐌼𐌰 ˈmilhma)
+    peo: ["𐎠𐎿𐎶𐎴", "asman"],  // en.wiktionary Old Persian 𐎠𐎿𐎶𐎴 (ts asman), with declension listing the attested accusative 𐎠𐎿𐎶𐎠𐎴𐎶 "𐎠𐎿𐎶𐎴 (asman) noun: sky; accusative 𐎠𐎿𐎶𐎠𐎴𐎶; borrowed from Old Median *asman; descendant Middle Persian asmān" https://en.wiktionary.org/wiki/𐎠𐎿𐎶𐎴; IPA: Transliteration asman from the source, as a stem form the way the row writes its other nouns (𐎲𐎢𐎷𐎡 buːmi)
+    mga: ["nem", "nʲeβ̃"],  // en.wiktionary Old Irish nem (Wb. 6c9, 22b23 quotations) "nem noun n: heaven; sky; radiance; IPA /ˈn̠ʲeβ̃/; descendants ga neamh, gv niau, gd nèamh" https://en.wiktionary.org/wiki/nem; IPA: IPA from the source's Old Irish section
+    myz: ["ࡔࡅࡌࡉࡀ", "ʃumia"],  // en.wiktionary Classical Mandaic ࡔࡅࡌࡉࡀ "ࡔࡅࡌࡉࡀ (tr. šumia) noun: heaven, heavens; sky" https://en.wiktionary.org/wiki/ࡔࡅࡌࡉࡀ; IPA: Transliteration šumia from the source, in the row's style (ࡔࡀࡌࡉࡔ ʃamiʃ, ࡌࡉࡀ mia)
   }
 };

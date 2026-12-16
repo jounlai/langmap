@@ -558,6 +558,8 @@ WORDS.see = {
     ar_iq: "shaf",
     ar_sd: "shaf",
     jv: "plain",
+    mga: "plain",
+    he_mis: "rai",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1095,5 +1097,7 @@ WORDS.see = {
     ar_iq: ["يشوف", "jʃuːf"],  // Wiktionary.
     ar_sd: ["يشوف", "jaʃuːf"],  // Living Arabic (Sudanese).
     jv: ["ndelok", "ndɛlɔʔ"],  // ABVD Javanese Yogyakarta (#1532) ndèlok (also ndèlèng), Javanese Malang (#1534) ndelok "to see"; en.wiktionary Javanese delok "to see" (see translations delok); nasal active form as the row's ngombe
+    mga: ["ad-cí", "aðˈkʲiː"],  // eDIL, ad-cí "ad-cí v. sees. Frequ. (outside O. Ir. Glosses) at-c(h)í with meaningless infix. pron." https://dil.ie/391; IPA: Standard Old Irish values (preverb ad = að, stress on the verbal root cí = kʲiː)
+    he_mis: ["רואה", "roʔe"],  // Mishnah, Berakhot 9:1 and Yoma 7:2 (Mechon Mamre) "הרואה מקום שנעשו בו ניסים לישראל (Berakhot 9:1); הרואה כוהן גדול כשהוא קורא, אינו רואה פר ושעיר הנשרפים (Yoma 7:2)" https://mechon-mamre.org/b/h/h11.htm; IPA: Participle in the row's style (cf. שותה ʃote)
   }
 };

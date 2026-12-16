@@ -983,6 +983,7 @@ WORDS.butterfly = {
     mkz: "plain",
     alq: "plain",
     nmn: "plain",
+    sa_edu: "plain",
   },
   routes: {
     fifalda: {"color":"#2563eb","emoji":"🦋","en":"Proto-Germanic *fifaldǭ (fiðrildi, fjäril, fifaltra)","ja":"ゲルマン祖語 *fifaldǭ (fiðrildi, fjäril, fifaltra)","ko":"게르만 조어 *fifaldǭ (fiðrildi, fjäril, fifaltra)","zh":"原始日耳曼语 *fifaldǭ (fiðrildi, fjäril, fifaltra)","yue":"原始日耳曼語 *fifaldǭ (fiðrildi, fjäril, fifaltra)","vi":"tiếng German nguyên thủy *fifaldǭ (fiðrildi, fjäril, fifaltra)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fifaldǭ (fiðrildi, fjäril, fifaltra)","id":"Proto-Jermanik *fifaldǭ (fiðrildi, fjäril, fifaltra)","hi":"आदि-जर्मनिक *fifaldǭ (fiðrildi, fjäril, fifaltra)","de":"urgermanisch *fifaldǭ (fiðrildi, fjäril, fifaltra)","fr":"le proto-germanique *fifaldǭ (fiðrildi, fjäril, fifaltra)","it":"il protogermanico *fifaldǭ (fiðrildi, fjäril, fifaltra)","es":"el protogermánico *fifaldǭ (fiðrildi, fjäril, fifaltra)","pt":"o protogermânico *fifaldǭ (fiðrildi, fjäril, fifaltra)","ru":"прагерманское *fifaldǭ (fiðrildi, fjäril, fifaltra)","uk":"прагерманське *fifaldǭ (fiðrildi, fjäril, fifaltra)","ar":"الجرمانية الأم *fifaldǭ (fiðrildi، fjäril، fifaltra)","he":"הפרוטו-גרמאנית *fifaldǭ (fiðrildi, fjäril, fifaltra)","sw":"Kijerumani asilia *fifaldǭ (fiðrildi, fjäril, fifaltra)"},
@@ -1943,5 +1944,6 @@ WORDS.butterfly = {
     mkz: ["lilibaka", "lilibaka"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     alq: ["mèmèngwe", "meːmeːŋɡwe"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     nmn: ["dthábi", "dtʰabi"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
+    sa_edu: ["पतङ्गः", "pɐtɐŋɡɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), pataṃga, p. 581 "pataṃ-ga mfn. flying, RV ... any flying insect, a grasshopper, a bee, a butterfly or moth, ŚBr. (˚taṃga), Up.; Mn. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=pataMga&filter=roman&transLit=hk; IPA: regular Devanagari reading in row style (नीलः niːlɐh, nom. -ः = h); same stem as sa row पतङ्ग
   },
 };

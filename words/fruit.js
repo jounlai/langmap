@@ -489,6 +489,15 @@ WORDS.fruit = {
     nan_xm: "guo",
     nan_pn: "guo",
     nan_te: "guo",
+    mga: "plain",
+    prg: "plain",
+    xum: "plain",
+    he_mis: "piry",
+    ohu: "yemis",
+    kaw: "buaq",
+    ota: "mewag",
+    ja_edo: "plain",
+    vi_han: "guo",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -945,5 +954,14 @@ WORDS.fruit = {
     nan_xm: ["果子", "ke˥˧ tsi˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Xiamen 果子); en.wiktionary 果子 'fruit', zh-pron xm: ké-chí, Xiamen /ke⁵³ t͡si⁵³/ (citation tones); lexibank beidasinitic Xiamen 'fruit' ke⁵¹tsi⁵¹
     nan_pn: ["果子", "kue˦˦˥ tsi˦˦˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Malaysia-MN = Penang 果子 first, Malay buah); en.wiktionary 果子 zh-pron pn: kóe-chí, Penang /kue⁴⁴⁵ t͡si⁴⁴⁵/ (citation tones)
     nan_te: ["果子", "kuẽ˥˨ tsi˥˨"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Chaozhou 果子 first, 生果); en.wiktionary 果子 zh-pron Teochew guên2 zi2 /kuẽ⁵² t͡si⁵²/ (citation tones); lexibank beidasinitic Chaozhou 'fruit' kũẽ⁵³tsi⁵³
+    mga: ["torad", "ˈtorəð"],  // eDIL (dil.ie) s.v. torad "fruit (of tree, etc.): ce t.¤ gl. fructum, Wb. 3b29 ... trí toirthi fair cecha bliadne .i. ubla ... ┐ cnōe" https://dil.ie/; IPA: regular Middle Irish orthography, final broad -d lenited as /ð/
+    prg: ["wēisin", "ˈweːisin"],  // IE-CoR, Old Prussian 'fruit' "prg fruit | wēisin | acc.sg." https://iecor.clld.org/; IPA: regular reading of the Enchiridion spelling, ē = /eː/. This is the attested accusative singular, like other inflected attested forms in the row
+    xum: ["frif", "frif"],  // IE-CoR, Umbrian 'fruit' (Iguvine Tables) "xum fruit | frif | Latin script: frif (acc.pl., VIa, 42, 52, VIb 13, VIIa, 17, 30), fri (acc.pl. ...)" https://iecor.clld.org/; IPA: read as written, like the row's trif /trif/. This is the attested accusative plural
+    he_mis: ["פרי", "pəˈri"],  // Mishnah Berakhot 6:1 (Sefaria, Hebrew text) "עַל פֵּרוֹת הָאִילָן אוֹמֵר "בּוֹרֵא פְּרִי הָעֵץ"" https://www.sefaria.org/Mishnah_Berakhot.6.1; IPA: vocalised Mishnah text פְּרִי, with final stress marked as in the row's nəʃiˈqa
+    ohu: ["gyimilcs", "ɟimiltʃ"],  // Halotti beszéd és könyörgés (Pray Codex, c. 1192–95), hu.wikisource "Heon tilutoa wt ig fa gimilce tvl. (also gimilſtwl, gimilſben, gimilſnek)" https://hu.wikisource.org/wiki/Halotti_beszéd_és_könyörgés; IPA: the Old Hungarian reading of gimil(c)s as gyimilcs, spelled in the row's normalised style (macska /mɒtʃkɒ/)
+    kaw: ["ꦮ꧀ꦮꦃ", "wwah"],  // kaikki.org Old Javanese wwah (wiktextract, citing Zoetmulder 1982) "wwah noun ['bwah', 'ꦮ꧀ꦮꦃ', 'ᬯ᭄ᬯᬄ', 'woh'] | fruit | From Proto-Malayo-Polynesian *buaq" https://kaikki.org/dictionary/Old%20Javanese/; IPA: script ꦮ꧀ꦮꦃ read as in the row's ꦮ꧀ꦮꦁ /wwaŋ/
+    ota: ["میوه", "mejˈve"],  // kaikki.org Ottoman Turkish میوه (wiktextract) "میوه • (meyve or meyva) ... (botany) fruit, the seed-bearing part of a plant, often edible; derived میوه آغاجی (meyve ağacı) fruit tree" https://kaikki.org/dictionary/Ottoman%20Turkish/meaning/%D9%85/%D9%85%DB%8C/%D9%85%DB%8C%D9%88%D9%87.html; IPA: romanization meyve, with final stress as in the row's یمك /jeˈmek/
+    ja_edo: ["果物", "kɯdamono"],  // 精選版 日本国語大辞典 (kotobank) くだもの "①木や草になる食用の果実。水菓子。 ... 虎寛本狂言・栗焼「夫成らばくだ物のたぐひでは御座らぬか」" https://kotobank.jp/word/果物-55456; IPA: kana くだもの, with the row's ɯ convention
+    vi_han: ["果", "kwaː˧˩˧"],  // Thiều Chửu via hvdic.thivien.net "Âm Hán Việt: quả. Thiều Chửu: 'Quả, trái cây, như quả đào, quả mận, v.v.'" https://hvdic.thivien.net/whv/果; IPA: Sino-Vietnamese reading quả (hỏi tone), written like the row's 火 /hwaː˧˩˧/
   }
 };

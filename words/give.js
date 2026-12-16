@@ -542,6 +542,9 @@ WORDS.give = {
     zu: "paa",
     zza: "plain",
     ceb: "plain",
+    vi_han: "plain",
+    mga: "plain",
+    he_mis: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1057,5 +1060,8 @@ WORDS.give = {
     zu: ["ukupha", "ukupʰa"],  // lexibank grollemundbantu S42; en.wiktionary pha.
     zza: ["dayîş", "daˈjiːʃ"],  // Wiktionary.
     ceb: ["hatag", "ˈhataɡ"],  // en.wiktionary Cebuano hatag (ceb-IPA) "to give, to provide"; bare root as the row's kaon, inom
+    vi_han: ["與", "zɨ˧˧ˀ˥"],  // Thiều Chửu, Hán Việt Tự Điển (hvdic.thivien.net) "Âm Hán Việt: dư, dữ, dự … ⑤ Cấp cho. Như phó dữ 付與 giao cho, thí dữ 施與 giúp cho" https://hvdic.thivien.net/whv/與; IPA: Sino-Vietnamese reading dữ (ngã tone ˧˧ˀ˥ as in the row's 雨 vu˧˧ˀ˥; d = z as in 葉 ziəp˨˩)
+    mga: ["do-beir", "doˈbʲerʲ"],  // eDIL do-beir (dil.ie/17216); IPA from Wiktionary dobeir (Old/Middle Irish /d̪oˈbʲeɾʲ/) "do-beir v. (* to-ber-) gives, places; brings, gets" https://dil.ie/17216; IPA: Standard Old/Middle Irish values (lenited b after a stressed preverb = βʲ, final palatal r), in the row's 3sg style (ithid ˈiθʲiðʲ) [verifier: The word is confirmed: eDIL do-beir (dil.ie/17216) reads 'gives, places; brings, gets'. The IPA is wrong. Wiktionary 'dobeir' gives /d̪oˈbʲeɾʲ/ for both its Old]
+    he_mis: ["נותן", "noten"],  // Mishnah, Berakhot 4:2 and Peah 1:6 (Mechon Mamre) "וביציאתי אני נותן הודיה על חלקי (Berakhot 4:2); לעולם הוא נותן משום פיאה (Peah 1:6)" https://mechon-mamre.org/b/h/h11.htm; IPA: Participle in the row's style (cf. אוכל ʔoxel)
   }
 };

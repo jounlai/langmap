@@ -581,6 +581,8 @@ WORDS.child = {
     zu: "mwana",
     jv: "plain",
     jvn: "plain",
+    he_mis: "plain",
+    ota: "plain",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1136,5 +1138,7 @@ WORDS.child = {
     zu: ["umntwana", "umˈntwaːna"],  // en.wiktionary umntwana (Zulu); Zulu Swadesh list.
     jv: ["bocah", "bɔtʃah"],  // en.wiktionary Javanese ꦧꦺꦴꦕꦃ (romanization bocah; ngoko) "child" (< Old Javanese boñcah); child translations bocah (also anak, putra, laré); ABVD Javanese Yogyakarta (#1532) bocah "child"
     jvn: ["bocah", "bɔtʃah"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) botyah 'child' (111×, e.g. Matt 2:16 matèni botyah kabèh 'kill all the children'); the Bible spells c as ty (sutyi = suci), the row writes c as in cangkem; same word as the jv row's bocah
+    he_mis: ["תינוק", "tinoq"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli, Yerushalmi and Midrashic Literature (via Sefaria lexicon API) "תִּינוֹק (יָנַק) child, boy. Sabb. 151b ... Yoma VIII, 4" https://www.sefaria.org/api/words/תינוק; IPA: Jastrow's pointing תִּינוֹק gives tinoq. Written in the row's simple phonemic style, with q for ק, as in קרקע /ˈqarqaʕ/.
+    ota: ["چوجق", "tʃoˈdʒuk"],  // Wiktionary Ottoman Turkish entry چوجق, citing Redhouse (1890) p. 734 and Meninski col. 1673 "چوجق (çocuk) noun: 1. pigling, piglet; 2. child, brat, bairn" https://en.wiktionary.org/wiki/چوجق; IPA: Romanization çocuk. Final stress and k for ق follow the row's convention (بالق /baˈlɯk/, كوپك /køˈpek/).
   }
 };

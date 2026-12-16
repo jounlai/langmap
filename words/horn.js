@@ -541,6 +541,7 @@ WORDS.horn = {
     zh_xa: "krew",
     zu: "plain",
     en_aave: "kerh",
+    he_mis: "qarn",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1059,5 +1060,6 @@ WORDS.horn = {
     zh_xa: ["犄角", "tɕi˨˩ tɕyo"],  // Wiktionary dial-syn 角/horn + Wiktionary 犄角 (Xi'an).
     zu: ["uphondo", "upʰondo"],  // en.wiktionary uphondo (Zulu); grollemundbantu S42; Bantu Swadesh.
     en_aave: ["horn", "hɔːn"],  // Wiktionary. Same word as standard English; IPA from the row's own cells (non-rhotic, as in corn kɔːn).
+    he_mis: ["קרן", "ˈqeren"],  // Jastrow Dictionary (Sefaria) "קֶרֶן "horn"; R. Hash. III, 2 (Mishnah): all shofars are fit 'except that of a cow, because it is called ḳeren'" https://www.sefaria.org/api/words/קרן; IPA: Row style (ק = q as in קוף qof, segolate stress as in ספר ˈsefer); vocalisation קֶרֶן from Jastrow
   }
 };

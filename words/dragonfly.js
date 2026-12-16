@@ -535,6 +535,11 @@ WORDS.dragonfly = {
     en_app: "dragon",
     fr_qc: "libellula",
     fr_af: "libellula",
+    vep: "plain",
+    udm: "plain",
+    mhr: "plain",
+    os: "plain",
+    evn: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1025,5 +1030,10 @@ WORDS.dragonfly = {
     en_app: ["dragonfly", "ˈdɹæɡənflaː"],  // The same word as general English, a compound of dragon + fly (Wiktionary dragonfly /ˈdɹæɡənˌflaɪ/); the IPA is built from the row's own cells (black blæk, fly flaː, butterfly ˈbʌɾɚflaː).
     fr_qc: ["libellule", "libɛlyl"],  // en.Wiktionary libellule 'dragonfly' /li.bɛ.lyl/, borrowed from scientific Latin libellula; no regional label (standard French word)
     fr_af: ["libellule", "libɛlyl"],  // en.Wiktionary libellule 'dragonfly' /li.bɛ.lyl/, borrowed from scientific Latin libellula; no regional label (standard French word)
+    vep: ["kelikorend", "ˈkelikorend"],  // VepKar, Open corpus of Veps and Karelian languages (Karelian Research Centre RAS), dictionary search by meaning 'стрекоза' "kelikorend — вепсский — существительное — 1) стрекоза 2) болтун, сплетник (also keričaine — вепсский — стрекоза)" https://dictorpus.krc.karelia.ru/ru/dict/lemma?search_meaning=стрекоза; IPA: Regular Veps Latin orthography with initial stress, as the row has (vezi ˈvezi, purda ˈpurda)
+    udm: ["вувылкарнан", "vuvɨlkarˈnan"],  // ru.wiktionary вувылкарнан (Udmurt), with the Udmurt line in the стрекоза translation table "вувылкарнан (udm): энтомол., зоол. стрекоза (Odonata); синоним вукарнан" https://ru.wiktionary.org/wiki/вувылкарнан; IPA: Regular Udmurt Cyrillic with final stress, as the row writes it (ваньмыз vaɲˈmɨz, тыл tɨl)
+    mhr: ["пелтевуй", "peltevuj"],  // ru.wiktionary пелтевуй (Mari, with illustration), with the Mari line in the стрекоза translation table "пелтевуй (chm): зоол. стрекоза (Odonata); the стрекоза table also gives вӱдагытан, вӱдшырчык, имываштӱр, ӱпкӱршӧ" https://ru.wiktionary.org/wiki/пелтевуй; IPA: Regular Meadow Mari Cyrillic, left without a stress mark as the row does for words with no stated stress (водывычыраҥге)
+    os: ["туасӕн", "twasæn"],  // ru.wiktionary туасӕн (Ossetian), with the Ossetian line in the стрекоза translation table "туасӕн (os): энтомол., зоол. стрекоза (Odonata); частичн. цъыр-цъыраг" https://ru.wiktionary.org/wiki/туасӕн; IPA: Ossetian Cyrillic in the row's style (ӕ → æ as in фӕсонтӕ fæsontæ; у before a vowel → w)
+    evn: ["гидалӯ", "ɡidaluː"],  // ru.wiktionary гидалӯ (Evenki), with the Evenki line in the стрекоза translation table "гидалӯ (evn): зоол. стрекоза" https://ru.wiktionary.org/wiki/гидалӯ; IPA: Regular Evenki Cyrillic, macron = long vowel, as the row has (мӯ muː, того toɡo)
   },
 };

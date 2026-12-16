@@ -454,6 +454,8 @@ WORDS.bite = {
     nan_zz: "plain",
     nan_ph: "plain",
     nan_te: "plain",
+    vi_han: "plain",
+    ja_edo: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -865,5 +867,7 @@ WORDS.bite = {
     nan_zz: ["咬", "ka˨˨"],  // en.wiktionary 咬 'to bite', zh-pron zz: kā (vernacular 'to bite'), Zhangzhou /ka²²/; MCPDict 漳州 咬 ka6
     nan_ph: ["咬", "ka˧˧"],  // en.wiktionary 咬 'to bite', zh-pron qz,jj,ph,lk: kǎ (vernacular 'to bite'), Philippines (Jinjiang values) tone 6 /ka³³/
     nan_te: ["咬", "ka˧˥"],  // lexibank beidasinitic Chaozhou 'bite' ka³⁵; en.wiktionary 咬 'to bite', zh-pron Teochew ga6 /ka³⁵/; MCPDict 潮州 咬 ka6
+    vi_han: ["噬", "fe˨˩˨"],  // hvdic.thivien.net (Thiều Chửu / Từ điển trích dẫn), entry 噬 "Âm Hán Việt: phệ … 1. (Động) Cắn. ◎Như: “thôn phệ” 吞噬 cắn nuốt" https://hvdic.thivien.net/whv/噬; IPA: Sino-Vietnamese reading phệ, Hanoi IPA as the row uses it (ph=f, nặng ˨˩˨, cf. 淚 le˨˩˨). Same character as the och bite cell (噬)
+    ja_edo: ["噛む", "kamɯ"],  // 精選版 日本国語大辞典 via kotobank, か・む【噛・咬・嚼】 "② 上下の歯を強く合わせる。歯をくいしばる。また、歯で傷をつける。" https://kotobank.jp/word/噛む; IPA: Reading かむ, in the row's style (cf. 飲む nomɯ). Continuous from Kojiki to the present; the row already writes 噛 in 御器噛
   }
 };

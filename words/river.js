@@ -497,6 +497,9 @@ WORDS.river = {
     nan_xm: "plain",
     nan_qz: "plain",
     nan_ph: "plain",
+    he_mis: "nahar",
+    vi_han: "plain",
+    orv: "reka",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -963,5 +966,8 @@ WORDS.river = {
     nan_xm: ["溪", "kʰue˦˦"],  // lexibank liusinitic (Liu et al. 2007) Xiamen 'river' kʰue55 (same word as the nan row); en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn), zh-pron xm: khoe (Xiamen, Quanzhou: khoe vernacular), Xiamen /kʰue⁴⁴/
     nan_qz: ["溪", "kʰue˧˧"],  // en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn), zh-pron qz: khoe (note: Xiamen, Quanzhou khoe vernacular), Quanzhou /kʰue³³/; MCPDict 泉州 溪 kʰue1 '~水'
     nan_ph: ["溪", "kʰue˧˧"],  // en.wiktionary 溪 sense '(dialectal) river' (Classifier 條 mn), zh-pron ph: khoe, Philippines /kʰue³³/; MCPDict 晉江 溪 kʰue1 白
+    he_mis: ["נהר", "naˈhar"],  // Jastrow, Dictionary of the Targumim, Talmud Babli and Yerushalmi, and the Midrashic Literature (1903), via Sefaria lexicon API "נָהָר — "river, stream, canal"" https://www.sefaria.org/api/words/נהר; IPA: Row convention (stress-marked Tiberian-style reading, as in גמל ɡaˈmal and ירוק jaˈroq); vocalisation נָהָר from Jastrow and Klein
+    vi_han: ["河", "haː˨˩"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net); Wiktionary 河 sense 2 'river' "Âm Hán Việt: hà — Thiều Chửu ①: "Sông."" https://hvdic.thivien.net/whv/河; IPA: Same reading hà already used in this row for 何 (haː˨˩); huyền tone ˨˩ per row
+    orv: ["рѣка", "rʲeˈka"],  // Wiktionary рѣка (Old East Slavic section) "Old East Slavic рѣка (rěka) f. 'river', from Proto-Slavic *rěka" https://en.wiktionary.org/wiki/рѣка; IPA: Row transliteration flavour (ѣ = ʲe as in медвѣдь medvʲedĭ, горѣти ɡorʲeti); stress as in Russian река́ and row's вода voˈda
   }
 };

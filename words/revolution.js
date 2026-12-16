@@ -341,6 +341,7 @@ WORDS.revolution = {
     zh: "mandate",
     zh_tw: "mandate",
     zu: "overturn",
+    vi_han: "mandate",
   },
   family2: {
     lez: "overturn",
@@ -362,6 +363,7 @@ WORDS.revolution = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        vi_han: "loan",
         aa: "plain",
         ab: "loan",
         ady: "loan",
@@ -647,6 +649,7 @@ WORDS.revolution = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        vi_han: "geming",
         aa: "plain",
         ab: "revolutio",
         ady: "revolutio",
@@ -1208,5 +1211,6 @@ WORDS.revolution = {
     zh: ["革命", "kɤ˧˥ miŋ˥˩"],  // enwikt: zh-pron of 革命; old "change the Mandate of Heaven", modern sense re-adapted in Japan
     zh_tw: ["革命", "kɤ˧˥ miŋ˥˩"],  // enwikt: zh-pron of 革命; old "change the Mandate of Heaven", modern sense re-adapted in Japan
     zu: ["inguqulambuso", "iŋɡuǃulamˈbuso"],  // zuwiki article text (uses inguqulambuso throughout); enwikt guqula "change, turn over" + umbuso "state"
+    vi_han: ["革命", "kac˧˥ meɲ˨˩˨"],  // Thiều Chửu Hán Việt tự điển s.v. 革 "Âm Hán Việt: cách … ② Ðổi, đổi chính thể khác gọi là cách mệnh 革命." https://hvdic.thivien.net/whv/革; IPA: readings cách mệnh in row style (白 bạch ɓac, 星 tinh tiɲ; sắc ˧˥, nặng ˨˩˨ as 象 tượng). 革命 is a Classical term (Yijing 湯武革命)
   }
 };

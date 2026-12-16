@@ -721,6 +721,9 @@ WORDS.woman = {
     zne: "plain",
     zu: "plain",
     zza: "gwen",
+    he_mis: "antat",
+    mga: "gwen",
+    ota: "xatun",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1414,5 +1417,8 @@ WORDS.woman = {
     zne: ["de", "de"],  // en.wiktionary de (Zande); woman translations; ASJP.
     zu: ["umfazi", "umˈfaːzi"],  // en.wiktionary umfazi (Zulu); Zulu Swadesh list.
     zza: ["cıni", "dʒɨni"],  // Wiktionary.
+    he_mis: ["אשה", "ʔiʃʃa"],  // Jastrow, Dictionary (Sefaria lexicon API), אִשָּׁה "אִשָּׁה ... const. אֵשֶׁת, woman, wife. Pes. VIII, 1" https://www.sefaria.org/api/words/אשה; IPA: The pointing אִשָּׁה (dagesh in shin) gives ʔiʃʃa. ʔ for aleph as in the row's אבן /ˈʔeven/.
+    mga: ["ben", "bʲen"],  // eDIL, entry 5644 1 ben "1 ben n ā, f. ... I (a) woman: n s. in b., Wb. 11 c 14" https://dil.ie/; IPA: Same pattern as the row's fer /fʲer/ (C + slender e = Cʲ).
+    ota: ["قادین", "kaˈdɯn"],  // Wiktionary Ottoman Turkish entry قادین (kadın), with quotation from Kadınlar saltanatı "قادین (kadın): lady, matron, consort, spouse ... 'Sultan İbrahim kadına düşkün olduğu gibi' = 'addicted to women'" https://en.wiktionary.org/wiki/قادین; IPA: Romanization kadın. ı is ɯ and stress is final, as in the row's قارن /kaˈrɯn/.
   }
 };

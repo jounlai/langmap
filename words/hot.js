@@ -385,6 +385,9 @@ WORDS.hot = {
     prs: "garmah",
     hyw: "plain",
     nl_be: "haitaz",
+    he_mis: "plain",
+    och: "re",
+    la: "calidus",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -737,5 +740,8 @@ WORDS.hot = {
     prs: ["گرم", "ɡaɾm"],  // en.Wiktionary Persian گرم garm 'warm, hot' ('in the desert the weather is very hot'), Dari formal/Kabuli [ɡäɾm] (< Proto-Iranian *garmáh); Tajik гарм; Iranian داغ (the fa row) is not given for Dari
     hyw: ["տաք", "dɑkʰ"],  // en.Wiktionary Armenian տաք 'warm, hot', Western Armenian /dɑk/ [dɑkʰ]; IDS Armenian (Western variety) 'hot' dak, tež and 'warm' dak
     nl_be: ["heet", "ɦeːt"],  // en.Wiktionary Dutch heet /ɦeːt/ 'hot (very warm)', no regional label, < Proto-Germanic *haitaz; 'hot' translations (having a high temperature: heet, warm); ANW (Algemeen Nederlands Woordenboek, covering Netherlands and Belgian Dutch) lemma heet. Belgian Dutch: same word; h written ɦ as in the row's hoofd /ɦoːft/
+    he_mis: ["חם", "ħam"],  // Jastrow Dictionary (Sefaria), חָם II; Klein Dictionary חַם adj. 'warm' "חָם II m. "warm, hot, boiling"; Makhsh. III, 3 (Mishnah) פת ח׳ 'hot bread'" https://www.sefaria.org/api/words/חם; IPA: Row style (ח = ħ as in שחור ʃaˈħor, אח ʔaħ)
+    och: ["熱", "*C.nat"],  // Baxter–Sagart 2014 (via Wiktionary 熱); attestation Mencius 梁惠王下 10 (zh.wikisource) "Baxter–Sagart (2014): /*C.nat/ (or *C.ŋet?); 'hot; heated'. Mencius: 如水益深，如火益熱，亦運而已矣。" https://en.wiktionary.org/wiki/熱; IPA: Baxter–Sagart 2014 main reconstruction as row uses
+    la: ["calidus", "ˈkalidus"],  // Wiktionary calidus (refs Lewis & Short 1879; de Vaan 2008 p. 83) "calidus: 'warm, hot'; informal synonym caldus, antonym frīgidus; Classical [ˈka.lɪ.dʊs]" https://en.wiktionary.org/wiki/calidus; IPA: Wiktionary Classical IPA, written phonemically as the row does (ignis ˈiŋnis)
   }
 };

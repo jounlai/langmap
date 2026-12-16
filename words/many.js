@@ -432,6 +432,8 @@ WORDS.many = {
     es_an: "multus",
     pa: "bahu",
     bn: "plain",
+    ota: "chok",
+    kaw: "plain",
   },
   family2: {
     yi: "polhus",
@@ -836,5 +838,7 @@ WORDS.many = {
     es_an: ["mucho", "ˈmutʃo"],  // en.Wiktionary mucho det 'many, a lot of' /ˈmut͡ʃo/; IDS, SABOR, DiACL MANY; pan-Hispanic word, no regional label in Wiktionary; IPA in this row's style
     pa: ["ਬਹੁਤ", "bɔː˩˥t"],  // Wiktionary ਬਹੁਤ adj. 'many, much, a lot' /bɔː˩˥.t/ (< Sanskrit bahu); Maya Singh ਬਹੁਤ 'Much, many, enough'
     bn: ["অনেক", "ɔnek"],  // Wiktionary many trans অনেক; Samsad (Biswas) অনেক 'more than one; many, numerous'. IPA from spelling in row style
+    ota: ["چوق", "tʃok"],  // kaikki.org (wiktextract of en.Wiktionary), Ottoman Turkish چوق "چوق • (çok) — much, many, a lot" https://kaikki.org/dictionary/Ottoman%20Turkish/meaning/چ/چو/چوق.html; IPA: From the romanization çok. A monosyllable, so no stress mark, as in this row's كوز ɡøz
+    kaw: ["ꦄꦏ꧀ꦮꦺꦃ", "akweh"],  // en.Wiktionary (Old Javanese) akweh: '# much # many', a- + kweh 'number, amount, great number'; ref. Zoetmulder 1982 Old Javanese–English Dictionary "kweh 946:4 1. number, amount, great number 2. = akweh ... (m)akweh 946:4.4 much, many" http://sealang.net/ojed/; IPA: Zoetmulder's romanization akweh. Initial a is written ꦄ as in this row's ꦄꦱꦸ asu [verifier: OJED could not be reopened. Confirmed in en.Wiktionary Old Javanese akweh 'much; many' (a- + kweh 'number, great number'), Further reading: Zoetmulder 1982. Wik]
   }
 };

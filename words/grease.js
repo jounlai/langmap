@@ -424,6 +424,13 @@ WORDS.grease = {
     nan_xm: "plain",
     nan_ph: "plain",
     nan_pn: "plain",
+    mga: "plain",
+    got: "plain",
+    ja_edo: "plain",
+    ota: "yag",
+    orv: "taukas",
+    prg: "taukas",
+    vi_han: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -819,5 +826,12 @@ WORDS.grease = {
     nan_xm: ["油", "iu˨˦"],  // en.wiktionary 油 'oil: fat, grease, lard, etc.', zh-pron Mainland iû, Xiamen /iu²⁴/; en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Xiamen 肉油, 豬油). As the nan row
     nan_ph: ["油", "iu˨˦"],  // en.wiktionary 油 'oil: fat, grease, lard, etc.', zh-pron ph: iû, Philippines /iu²⁴/
     nan_pn: ["肉油", "baʔ˧ iu˨˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Malaysia-MN = Penang 肉油); en.wiktionary 肉油 '(Hokkien) lard', zh-pron pn: bah-iû, Penang /baʔ³ iu²³/ (citation tones). Literally 'meat oil'
+    mga: ["blonac", "ˈblonəɡ"],  // eDIL, entry blonac "blonac n ā, f. (We. blonec) also blonoc. fat, lard, grease ... blonac géid ┐ lachan 'goose and duck's grease'" https://dil.ie/6177; IPA: Middle Irish orthography (postvocalic c = /ɡ/, unstressed vowel = ə, as in row cámall ˈkaːməl)
+    got: ["𐍃𐌼𐌰𐌹𐍂𐌸𐍂", "ˈsmɛrθr"],  // Köbler, Gotisches Wörterbuch, s.v. smaírþr*; Wiktionary 𐍃𐌼𐌰𐌹𐍂𐌸𐍂 (Rom 11:17) "smaírþr* 1, got., st. N. (a): nhd. Fett, Schmer; ne. fatness ... ÜG.: gr. πιότης; B.: Dat. Sg. smairþra Rom 11,17 A / Wiktionary: '# fat, grease'" https://www.koeblergerhard.de/got/got_s.html; IPA: Gothic reconstructed pronunciation conventions (aí = /ɛ/, þ = θ), as in row 𐍅𐌰𐍄𐍉 ˈwatoː
+    ja_edo: ["脂", "abɯɾa"],  // 精選版 日本国語大辞典 (kotobank), あぶら【油・脂・膏】 "あぶら【油・脂・膏】 ... ② 動物性の脂肪 ... 「纔の畔の作り物、農業の脂 (アブラ) を盗む」(浄瑠璃・祇園女御九重錦（1760）三)" https://kotobank.jp/word/%E6%B2%B9-426540; IPA: kana reading アブラ given by NKD; row IPA style
+    ota: ["یاغ", "jaʁ"],  // Wiktionary Ottoman Turkish یاغ (yağ); Nişanyan Sözlük, yağ "Wiktionary: # oil, grease, ointment, pomade, any greasy substance ... # fat, lard / Nişanyan: Eski Türkçe yāġ 'hayvansal yağ veya süt yağı' sözcüğünden evrilmiştir" https://www.nisanyansozluk.com/kelime/ya%C4%9F; IPA: row convention ğ = ʁ (طاغ daʁ, صاغ saʁ, تره‌یاغی teɾejaˈʁɯ)
+    orv: ["тукъ / сало", "tukŭ / salo"],  // Vasmer, s.v. тук and s.v. сало (citing Sreznevsky III, 1035) "тук род. п. -а «жир» ... др.-русск. тукъ «жир, сало» (см. Срезн. III, 1035 и сл.) / сало ... укр. са́ло, др.-русск. сало" https://lexicography.online/etymology/vasmer/%D1%82/%D1%82%D1%83%D0%BA; IPA: row transliteration style (ъ = ŭ)
+    prg: ["taukis", "ˈtaukis"],  // Vasmer, s.v. тук (Old Prussian cognate, Elbing Vocabulary) "Родственно лит. táukas «кусок сала» ... лтш. tàuks «жирный, тучный», др.-прусск. taukis «сало»" https://lexicography.online/etymology/vasmer/%D1%82/%D1%82%D1%83%D0%BA; IPA: Old Prussian spelling read regularly, row style (dumis ˈdumis)
+    vi_han: ["脂", "tɕi˧˧"],  // Thiều Chửu / Hán Việt tự điển (hvdic.thivien.net), 脂 "Âm Hán Việt: chi, chỉ ... 1. (Danh) Chất dầu mỡ của động vật hay thực vật ... 5. (Động) Bôi dầu mỡ cho trơn tru. ◇Thi Kinh: 遑脂爾車" https://hvdic.thivien.net/whv/%E8%84%82; IPA: Sino-Vietnamese reading chi, row convention ch = tɕ (知 tɕi˧˧), ngang tone ˧˧
   }
 };

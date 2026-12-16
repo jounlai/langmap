@@ -532,6 +532,10 @@ WORDS.sit = {
     te: "plain",
     or: "plain",
     si: "plain",
+    mga: "sed",
+    he_mis: "plain",
+    ar_qur: "qaad",
+    sa: "sed",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1032,5 +1036,9 @@ WORDS.sit = {
     te: ["కూర్చొను", "kuːɾtʃonu"],  // Wiktionary కూర్చొను 'to sit down, be seated' /kuːɾt͡ɕonu/; Brown కూర్చుండు 'To sit, sit down'; NorthEuraLex SIT కూర్చుండు
     or: ["ବସିବା", "bɔsibaː"],  // Wiktionary ବସିବା 'to sit' /bɔsiba/; Praharaj ବସିବା '1. To sit; to take one's seat'. Family as row-mate Bengali বসা
     si: ["ඉඳගන්නවා", "iⁿdəɡanːəʋaː"],  // Carter (DSAL) ඉඳගන්නවා 'v. to sit down, take a seat' (honorific වාඩිවෙනවා). IPA from spelling in row style (prenasalised ඳ as row හොඳ hoⁿdə)
+    mga: ["saidid", "ˈsaðʲəðʲ"],  // English Wiktionary, Old Irish saidid (Wb 26a8 seiss / do·n-essid); GOI §186, EDPC "saidid — to sit (down); IPA /ˈsa.ðʲəðʲ/" https://en.wiktionary.org/wiki/saidid; IPA: Wiktionary IPA; 3sg present form like the row's eat ithid ˈiθʲiðʲ
+    he_mis: ["יושב", "joˈʃev"],  // Jastrow (Sefaria lexicon), s.v. יָשַׁב "יָשַׁב — to sit down, rest; to dwell … Macc. III, 15 … היושב ולא עבר … ‘sit and do nothing’ (Erub. 100ᵃ)" https://www.sefaria.org/Jastrow; IPA: active participle yōšēv, matching the row's participle verbs (אוכל ʔoxel, שותה ʃote); regular reading of the pointing
+    ar_qur: ["قعد", "qaʕada"],  // Quranic Arabic Corpus, Quran Dictionary, root ق ع د "occurs 31 times … 12 times as the form I verb qaʿada (قَعَدَ) … Verb (form I) — to sit (3:168:4) waqaʿadū 'while they sat'" https://corpus.quran.com/qurandictionary.jsp?q=qEd; IPA: vowelled perfect 3sg qaʿada, the same form as the row's eat أكل ʔakala and drink شرب ʃariba
+    sa: ["सीदति", "siːdɐti"],  // Monier-Williams, Sanskrit-English Dictionary (Cologne digital edition), p. 1138, root 2. sad "2. sad cl. 1. or cl. 6. P. (Dhātup. xx, 24) sīdati … to sit down (esp. at a sacrifice), sit upon or in or at, RV.; AV.; VS.; ŚBr." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: regular Devanagari to IPA in the row's style (खादति kʰaːdɐti, 3sg present)
   }
 };

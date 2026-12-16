@@ -403,6 +403,8 @@ WORDS.electricity = {
     zu: "gas",
     zza: "amber",
     tk: "amber",
+    ota: "amber",
+    la: "amber",
   },
   family2: {
     am: "flow",
@@ -441,6 +443,8 @@ WORDS.electricity = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        ota: "loan",
+        la: "learned",
         af: "loan",
         afb: "shift",
         aii: "shift",
@@ -810,6 +814,8 @@ WORDS.electricity = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        ota: "elektr",
+        la: "elektr",
         af: "elektr",
         afb: "kahruba",
         aii: "barq",
@@ -1518,5 +1524,7 @@ WORDS.electricity = {
     zu: ["ugesi", "uɡesi"],  // en.wiktionary: borrowed from English gas; coal gas, electricity
     zza: ["elektrik", "ɛlɛkˈtɾik"],  // diq.wikipedia title + de.wiktionary table (Zazaki)
     tk: ["elektrik", "elekˈtrik"],  // en.Wiktionary electricity translations (form of energy, Turkmen: elektrik); IPA from spelling, row style
+    ota: ["الكتریق", "elekˈtɾik"],  // Nişanyan Sözlük, elektrik (Ottoman attestations); Wiktionary Turkish elektrik etymology (Ottoman spelling) "Nişanyan: [Ebubekir Ratib Ef., Nemçe Sefaretnamesi, 1792] [Ahmed Vefik Paşa, Lehce-i Osmani, 1876]; Elektrik karşılığı olarak 19. yy'da Osmanlıca berkiyye ve kehrübaiyye sözcükleri önerilmiştir / Wiktionary: inherited fr" https://www.nisanyansozluk.com/kelime/elektrik; IPA: row style (stress mark, ɾ) applied to the stated reading elektrik
+    la: ["ēlectricitās", "eːlektrikiˈtaːs"],  // Wiktionary Latin ēlectricitās (New Latin); Vicipaedia 'Electricitas' "Wiktionary: ēlectricitās ... # (New Latin) electricity / Vicipaedia: 'Fulmen est unus ex scaenicissimis electricitatis effectibus.'" https://en.wiktionary.org/wiki/electricitas#Latin; IPA: Wiktionary la-IPA template; classical reading (c = k) as in row
   }
 };

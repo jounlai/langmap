@@ -579,6 +579,12 @@ WORDS.root = {
     pa: "plain",
     bn: "plain",
     or: "plain",
+    ar_qur: "plain",
+    he_mis: "surs",
+    mga: "wrehds",
+    och: "gen",
+    vi_han: "gen",
+    ja_edo: "gen",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1128,5 +1134,11 @@ WORDS.root = {
     pa: ["ਜੜ੍ਹ", "dʒəɽ˥"],  // Wiktionary ਜੜ੍ਹ 'root' (from Sanskrit jaṭā), same word as Urdu جڑ; IPA in row tone style (ੜ੍ਹ → ɽ + high tone, as Wiktionary ਖੜ੍ਹਨਾ [kʰəɽ˥.näː])
     bn: ["শিকড়", "ʃikɔɽ"],  // NorthEuraLex ROOT শিকড় [ʃikɔɽɔ]; Samsad (Biswas) শিকড় '(bot.) root'. Wiktionary's table has the learned মূল
     or: ["ଚେର", "tʃeɾɔ"],  // Praharaj (DSAL) ଚେର '1. Root of a tree' (synonyms Bengali শিকড়, Hindi जड़); Wiktionary's table has ଜଡି
+    ar_qur: ["أصل", "ʔasˤl"],  // Quran 14:24 + Quranic Arabic Corpus word-by-word "كَشَجَرَةࣲ طَیِّبَةٍ أَصۡلُهَا ثَابِتࣱ — corpus (14:24:11) aṣluhā 'its root', N nominative masculine noun" https://corpus.quran.com/wordbyword.jsp?chapter=14&verse=24; IPA: vocalised Quranic text aṣl; row uses sˤ for ص
+    he_mis: ["שורש", "ˈʃoreʃ"],  // Mishnah Avot 3:17 (Mechon Mamre 3,21; he.wikisource) "לאילן שענפיו מרובין ושורשיו מועטין, והרוח באה ועוקרתו" https://he.wikisource.org/wiki/משנה_אבות_ג_יז; IPA: vocalisation שֹׁרֶשׁ (plural with suffix in the quote); row segolate style ˈʔeven, ˈɡeʃem
+    mga: ["frém", "fʲrʲeːv"],  // eDIL s.v. frém "n (= O.Ir. frén q.v.). Later also prém … A root ( a ) in lit. sense … a prémaib in crainnd , LB 142 a 3" https://dil.ie/24278; IPA: lenited postvocalic m = /v/ (row: lám laːv, talam ˈtalav); Wiktionary sga frém /ˈɸʲɾʲeːβ̃/
+    och: ["根", "*[k]ˤə[r"],  // Baxter–Sagart 2014 OC data (Module:zh/data/och-pron-BS/根) "{ "gēn", "kon", "*[k]ˤə[r]", "root, trunk" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/根; IPA: Baxter–Sagart reconstruction
+    vi_han: ["根", "kan˧˧"],  // Thiều Chửu Hán Việt tự điển "Âm Hán Việt: căn … Từ điển Thiều Chửu ① Rễ cây." https://hvdic.thivien.net/whv/根; IPA: reading căn; row writes ă as a (聞 văn van˧˧)
+    ja_edo: ["根", "ne"],  // 精選版 日本国語大辞典 s.v. ね【根】 (https://kotobank.jp/word/根) "ね【根】〘名詞〙[一] 高等植物の基本的な器官の一つ。普通は地中にあって… [二]① 例:「手水鉢の根に金が埋めて有るから」(真景累ケ淵 1869頃) ③ 洒落本・遊子方言(1770)" https://kotobank.jp/word/根-112450; IPA: kana ね; the reading is stable from Old Japanese to the present, and Nikkoku gives Edo-period examples [verifier: The word is confirmed: Nikkoku ね【根】 sense [一] is the plant organ, attested from Kojiki (712) on, with Edo-period examples under senses ② (真景累ケ淵) and ③ (遊子方言 177]
   }
 };

@@ -726,6 +726,7 @@ WORDS.louse = {
     nan_te: "srik",
     nan_ph: "srik",
     nan_hai: "srik",
+    p_ine: "lus",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1414,5 +1415,6 @@ WORDS.louse = {
     nan_te: ["虱母", "sak˨ bo˥˨"],  // en.wiktionary Module:dialect synonyms/zh/蝨子 'louse' (Chaozhou 蝨母); en.wiktionary 蝨母 'louse', zh-pron Teochew sag4 bho2 /sak̚² bo⁵²/; MCPDict 潮州 虱 sak4. 蝨 louse + 母 suffix, in the row's simplified characters
     nan_ph: ["蝨母", "sat˥ bu˥˥˦"],  // en.wiktionary Module:dialect synonyms/zh/蝨子 (Philippine-MN 蝨母); en.wiktionary 蝨母 zh-pron ph: sat-bú, Philippines /sat̚⁵ bu⁵⁵⁴/ (citation tones)
     nan_hai: ["虱母", "tak˥ vo˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/蝨子 (Haikou 蝨母 (big), 蝨囝 (small)); MCPDict 海口 虱 tak7, 母 vo3 白 (as in 豬母); 蝨 louse + 母 suffix, row tones (7 = ˥, 3 = ˨˩˧)
+    p_ine: ["*lewH-", "lewH"],  // English Wiktionary Reconstruction:Proto-Indo-European/lewH-, after Matasović, EDPC p. 250 (*luwā), and IEW 692 (lū̆s) "Proto-Indo-European Noun *lewH- — louse. Derived: *lowH-éh₂ / *luH-éh₂ > Proto-Celtic *luwā; *lúH-s ~ *luHs-és > Proto-Germanic *lūs" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/lewH-; IPA: reconstruction notation, written the row's way (asterisk and hyphen dropped in IPA, as in rain *h₁wers- → h₁wers)
   },
 };

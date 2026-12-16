@@ -925,6 +925,7 @@ WORDS.olderbrother = {
     alq: "age",
     en_ph: "plain",
     sq: "plain",
+    ptrk: "age",
   },
   routes: {
     age: {"color":"#db2777","emoji":"👆","en":"a word just for an older brother","ja":"兄だけを指す語","ko":"형만 가리키는 낱말","zh":"专指哥哥的词","yue":"專指哥哥嘅詞","vi":"từ riêng cho anh","th":"คำเฉพาะสำหรับพี่ชาย","id":"kata khusus untuk kakak","hi":"बड़े भाई का अलग शब्द","de":"eigenes Wort für den älteren Bruder","fr":"un mot propre au frère aîné","it":"una parola solo per il fratello maggiore","es":"una palabra solo para el hermano mayor","pt":"uma palavra só para o irmão mais velho","ru":"отдельное слово для старшего брата","uk":"окреме слово для старшого брата","ar":"كلمة خاصة بالأخ الأكبر","he":"מילה מיוחדת לאח הגדול","sw":"neno maalum kwa kaka mkubwa"},
@@ -1791,5 +1792,6 @@ WORDS.olderbrother = {
     alq: ["sèyenz", "seːjenz"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     en_ph: ["brother", "ˈbɹʌdɚ"],  // Older and younger brothers are both just brother (Wiktionary brother); IPA from the row's own cells (feather ˈfɛdɚ, grandmother ˈɡɹænmʌdɚ, blood blʌd).
     sq: ["vëlla", "vəˈɫa"],  // Albanian entry vëlla /vəˈɫa/ 'brother', from Proto-Albanian *swelaudā; en.Wiktionary 'older brother' has no Albanian, and the standard language uses vëlla (cf. row de Bruder, ru брат); Wiktionary also has bac [bat͡s] 'elder brother; uncle' and colloquial lalë 'older male relative', not taken as the standard word
+    ptrk: ["*āka", "aːka"],  // Starostin, Dybo & Mudrak, Etymological Dictionary of the Altaic Languages: Turkic etymology database (StarLing turcet) "Proto-Turkic: *(i)āka ... Meaning: 1 elder brother; elder uncle; father; grandfather 2 respectful address 3 elder ... Old Turkic: aqa" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=elder+brother&method_meaning=substring; IPA: Reconstruction notation; EDAL writes *(i)āka with an optional i- prefix, which is left out of the cell
   },
 };

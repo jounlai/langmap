@@ -647,6 +647,10 @@ WORDS.who = {
     nan_ph: "sha",
     nan_pn: "shui",
     nan_hai: "plain",
+    he_mis: "plain",
+    mga: "kwis",
+    och: "ta",
+    ja_edo: "ta",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1260,5 +1264,9 @@ WORDS.who = {
     nan_ph: ["誰仔", "siaŋ˨˦ a˨˦"],  // en.wiktionary Module:dialect synonyms/zh/誰 (Philippine-MN 誰仔 first, 啥儂, 誰 (siâng)); en.wiktionary 誰仔 '(Philippine Hokkien) who', zh-pron ph: siâng-â, Philippines /siaŋ²⁴ a²⁴/ (citation tones). en.wiktionary 誰 (siâng) is a contraction of 啥人, hence the 啥 route
     nan_pn: ["誰誰", "tsui˨˧ tsui˨˧"],  // en.wiktionary Module:dialect synonyms/zh/誰 (Malaysia-MN = Penang 誰誰 first, 誰誰儂, 是誰); en.wiktionary 誰誰 '(Penang Hokkien) who', zh-pron pn: chûi-chûi, Penang /t͡sui²³ t͡sui²³/ (citation tones); MCPDict 檳城 誰 tsui2
     nan_hai: ["谁", "ɗiaŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/誰 (Haikou 誰 (tiâng)); en.wiktionary 誰 etymology 3 (tiâng, contraction of 底人, labelled Hainanese among others); MCPDict 海口 ɗiaŋ6 '誰' (written with the sound-loan 仃; tone 6 = row ˧˧). Plain like nan_te 底𫢗, since it is 底人, not 誰
+    he_mis: ["מי", "mi"],  // Mishnah Avot 2:14 (Mechon Mamre 2,17) "ודע לפני מי אתה עמל, ומי הוא בעל מלאכתך" https://mechon-mamre.org/b/h/h49.htm; IPA: vocalisation מִי
+    mga: ["cía", "kʲiːa"],  // eDIL s.v. 1 cía "interr. and indef. pron. … A As interrogative. I General form cía ( ce , ci ) … In later lang. freq. cá , gá" https://dil.ie/8965; IPA: Old/Middle Irish spelling rules the row uses (c before í = kʲ); Wiktionary sga cía /ˈkʲiːa̯/ agrees
+    och: ["誰", "*[d]uj"],  // Baxter–Sagart 2014 OC data (Module:zh/data/och-pron-BS/誰) "{ "shuí", "dzywij", "*[d]uj", "who" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/誰; IPA: Baxter–Sagart reconstruction
+    ja_edo: ["誰", "daɾe"],  // 精選版 日本国語大辞典 s.v. たれ【誰・孰】 (kotobank) "たれ【誰・孰】〘代名詞〙( 近世後期以降「だれ」とも ) 不定称 … 語誌(3)「だれ」と変化したのは、近世後期からの現象と思われ…; デジタル大辞泉: 近世からしだいに「だれ」が一般的となり" https://kotobank.jp/word/誰-539457; IPA: kana だれ (the late-Edo form, matching the row's late-Edo colloquial forms such as おっかさん), written in the row's IPA style (ɾ, as in naɡaɾeboɕi)
   }
 };

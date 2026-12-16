@@ -1168,5 +1168,11 @@
     "proto": "p_jpn",
     "ruling": "circular",
     "note": "OJ 登斯 tosi (otsu-rui to, written ə as the row does: təri, nəmu) is attested in the Kojiki songs (NKD とし); Proto-Japonic *təsi is reconstructed on it (batch 11, review 887)"
+  },
+  "ota|grass": {
+    "form": "ot",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Ottoman Turkish ot 'grass' continues Proto-Turkic *ot (Clauson; Nişanyan) — inheritance on a corpus row, not a leak. Ruled 2026-12-17 (gap survey round 1)."
   }
 }

@@ -580,6 +580,8 @@ WORDS.small = {
     zu: "plain",
     en_aave: "smal",
     en_est: "smal",
+    he_mis: "plain",
+    mga: "biggos",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1132,5 +1134,7 @@ WORDS.small = {
     zu: ["ncane", "ŋǀaːne"],  // en.wiktionary ncane (Zulu); small translations.
     en_aave: ["small", "smɔːl"],  // Wiktionary (+lexibank). Same word as standard English; IPA from the row's own cells (all ɔːl, salt sɔːlt).
     en_est: ["small", "smɔːl"],  // Wiktionary (+lexibank). Same word as standard English; IPA from the row's own cells (all ɔːl, salt sɔːlt).
+    he_mis: ["קטן", "qaˈtˤan"],  // Mishnah Bava Batra 6:4 (he.wikisource) "בית קטן, שש על שמונה; גדול, שמונה על עשר" https://he.wikisource.org/wiki/משנה_בבא_בתרא_ו_ד; IPA: vocalisation קָטָן; row writes ק as q (qof, ˈqeʃet) [verifier: Bava Batra 6:4 confirmed: 'בית קטן, שש על שמונה; גדול, שמונה על עשר'. The row writes ט as tˤ (tˤov, ˈħotˤem, ʕatˤaˈlef), so קָטָן is qaˈtˤan, not qaˈtan.]
+    mga: ["bec", "bʲeɡ"],  // eDIL s.v. bec "adj o, ā small , little , of size , quantity … duine beg gl. homunculus … magnus et minus . . . mor ┐ beg" https://dil.ie/5512; IPA: postvocalic c = /ɡ/ in Middle Irish spelling (the row has dét dʲeːd); Wiktionary sga bec /ˈbʲeɡ/
   }
 };

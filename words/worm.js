@@ -436,6 +436,11 @@ WORDS.worm = {
     gu: "kita",
     th_n: "plain",
     th_s: "plain",
+    he_mis: "plain",
+    vi_han: "plain",
+    och: "plain",
+    got: "mathiko",
+    p_ine: "wrmis",
   },
   family2: {
     pt_br: "wrmis",
@@ -842,5 +847,10 @@ WORDS.worm = {
     gu: ["કીડો", "kiːɽo"],  // Wiktionary કીડો 'insect, bug, worm' /ˈki.ɽo/ (< Sanskrit kīṭá); GujaratiLexicon worm: 'કીડો, જંતુ …, અળસિયું'
     th_n: ["หนอน", "nɔːn˩˧"],  // IDS Khamuang (Chiang Mai variety) 'worm' nɔ:n.1; th.wiktionary Thai หนอน (< Proto-Tai *ʰnoːlᴬ) cognate Northern Thai ᩉ᩠ᨶᩬᩁ; tone ˩˧ as the row's หมา maː˩˧ (IDS tone 1). IDS gives no separate earthworm word
     th_s: ["หนอน", "nɔːn˩˧"],  // IDS Southern Tai (Songkhla variety) 'worm' nɔ:n.1; th.wiktionary Thai หนอน 'larva; other soft legless invertebrate'; tone ˩˧ as the row's หมา maː˩˧ (IDS tone 1)
+    he_mis: ["תולעת", "toˈlaʕat"],  // Jastrow Dictionary (Sefaria), תּוֹלֵעָה / תּוֹלַעַת "Mishnah Middot II, 5: 'wood in which a worm (תולעת) was found was unfit for the altar'" https://www.sefaria.org/api/words/תולעת; IPA: Row style (ע = ʕ as in עוף ʕof, stress-marked); vocalisation תּוֹלַעַת given as headword variant in Jastrow
+    vi_han: ["蚓", "zən˧˧ˀ˥"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net); Mencius 滕文公下 (zh.wikisource) "Âm Hán Việt: dẫn — "Khưu dẫn 蚯蚓 con giun đất." Mencius: 夫蚓上食槁壤，下飲黃泉。" https://hvdic.thivien.net/whv/蚓; IPA: Reading dẫn; row uses z for d/gi (皆 zaːj˧˧) and ngã ˧˧ˀ˥ (尾 vi˧˧ˀ˥, 母 məw˧˧ˀ˥); same character as zh_han/zh_tang 蚓
+    och: ["蚓", "*[ɢ](r)ə[r]ʔ"],  // Baxter–Sagart 2014 reconstruction (via Wiktionary 蚓); attestation Mencius 滕文公下 (zh.wikisource) "蚓 'earthworm' — Baxter–Sagart (2014): /*[ɢ](r)ə[r]ʔ/; Mencius: 夫蚓上食槁壤，下飲黃泉。" https://en.wiktionary.org/wiki/蚓; IPA: Baxter–Sagart 2014 reconstruction as the row uses (尾 *[m]əjʔ)
+    got: ["𐌼𐌰𐌸𐌰", "ˈmaθa"],  // Köbler, Gotisches Wörterbuch (koeblergerhard.de); Wiktionary 𐌼𐌰𐌸𐌰 ""maþa (1) 3, maþ-a, got., sw. M. (n): nhd. Wurm, Made; ne. worm (N.); ÜG.: gr. σκώληξ" — Mark 9:44 þarei maþa izē ni gaswiltiþ" http://www.koeblergerhard.de/got/3A/got_m.html; IPA: Wiktionary Gothic IPA /ˈma.θa/; row style (𐍅𐌰𐍄𐍉 ˈwatoː)
+    p_ine: ["*wr̥mis", "wr̩mis"],  // Wiktionary Reconstruction:Proto-Indo-European/wr̥mis (refs de Vaan 2008 p. 665; Kroonen 2013 p. 600; Derksen 2015) "*wr̥mis 'worm, larva'; synonym *kʷr̥mis; > Latin vermis, Proto-Germanic *wurmiz, Greek ῥόμος" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/wr̥mis; IPA: Reconstruction notation as row uses (*wódr̥ / wódr̩)
   }
 };

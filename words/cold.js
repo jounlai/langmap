@@ -478,6 +478,12 @@ WORDS.cold = {
     nan_te: "plain",
     nan_ph: "plain",
     nan_hai: "leng",
+    mga: "ougros",
+    ja_edo: "plain",
+    he_mis: "plain",
+    och: "plain",
+    vi_han: "plain",
+    kaw: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -916,5 +922,11 @@ WORDS.cold = {
     nan_te: ["凝", "ŋaŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/冷 'cold' (Chaozhou 凝 first, 寒 (weather), 凊); en.wiktionary 凝 '(Teochew) cold', zh-pron Teochew ngang5 vernacular ('cold') /ŋaŋ⁵⁵/; lexibank beidasinitic Chaozhou 'cold' ŋaŋ⁵⁵
     nan_ph: ["寒", "kuã˨˦"],  // en.wiktionary Module:dialect synonyms/zh/冷 (Philippine-MN 寒 first; 寒人 (weather), 冰 (objects), 凊, 冷); en.wiktionary 寒 'cold', zh-pron jj: kôaⁿ (vernacular), Philippines (Jinjiang values) /kuã²⁴/; MCPDict 晉江 寒 kuã2 白
     nan_hai: ["冷", "lɛ˨˩˧"],  // MCPDict 海口 冷 lɛ3 白 '天~' (cold weather; also 凊 sin5 '冷'); tone 3 = row ˨˩˧ (as 狗 kau˨˩˧). The dialect-synonyms page 冷 has no Haikou entry
+    mga: ["úar", "uːər"],  // eDIL entry 42762 úar (adj.) "adj o-ā (later also with prothetic f-) fúar úar ... I (a) cold, cool: is húar allaa nísiu, ZCP viii 175" https://dil.ie/42762; IPA: Row's own úa = uːə (lúaith luːəθʲ); Wiktionary mga IPA /uːə̯ɾ/ for the homograph úar
+    ja_edo: ["寒い", "samɯi"],  // 精選版 日本国語大辞典 (kotobank) さむ・い【寒】 "(ロ) 気温が不快なほどに低いさま ... 「寒けれど二人寝る夜ぞ頼もしき」(出典：俳諧・笈の小文（1690‐91頃）)" https://kotobank.jp/word/%E5%AF%92%E3%81%84-511743; IPA: Kana reading さむい in the row's style (ɯ)
+    he_mis: ["צונן", "sˤoˈnen"],  // Mishnah Shabbat 3:5 (vocalized text, he.wikisource) "הַמֵּחַם שֶׁפִּנָּהוּ, לֹא יִתֵּן לְתוֹכוֹ צוֹנֵן בִּשְׁבִיל שֶׁיֵּחַמּוּ" https://he.wikisource.org/wiki/משנה_שבת_ג_ה; IPA: Vocalized צוֹנֵן; row writes צ as sˤ (עצם ʕesˤem, עטלף ʕatˤaˈlef)
+    och: ["寒", "*Cə.[ɡ]ˤa[n"],  // Baxter–Sagart 2014 Old Chinese reconstruction, as carried in en.wiktionary Module:zh/data/och-pron-BS/寒 "{ "hán", "han", "*Cə.[ɡ]ˤa[n]", "cold" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/寒; IPA: Baxter–Sagart reconstruction notation (the row's style, e.g. 背 *pˤək-s)
+    vi_han: ["寒", "haːn˨˩"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) 寒 hàn "① Rét, khí hậu mùa đông. Như hàn lai thử vãng 寒來暑往 ... ② Lạnh, như hàn thực 寒食 ăn lạnh" https://hvdic.thivien.net/whv/寒; IPA: Reading hàn, row notation (huyền ˨˩, as 蝴 ho˨˩)
+    kaw: ["ꦄꦠꦶꦱ꧀", "atis"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2021:2 tis / atis "tis, tīs cold, coolness ... atis 2021:2.2 cold, cool" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=tis; IPA: Regular reading of the romanized headword; initial ꦄ as in the row's ꦄꦒ꧀ꦤꦶ
   }
 };

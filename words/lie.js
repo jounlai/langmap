@@ -446,6 +446,10 @@ WORDS.lie = {
     si: "plain",
     gu: "plain",
     ca_va: "iacere",
+    he_mis: "plain",
+    vi_han: "plain",
+    mga: "legh",
+    p_ine: "legh",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -861,5 +865,9 @@ WORDS.lie = {
     si: ["හාන්සි වෙනවා", "haːnsi ʋenəʋaː"],  // Carter (DSAL) හාන්සිවෙනවා 'v. i. to lean against, recline, repose, lie down' (Carter also uses it to gloss සයනයකරනවා 'to lie down'). IPA from spelling in row style
     gu: ["સૂવું", "suːʋũ"],  // GujaratiLexicon lie down: 'ભોંય, પથારી, ઇ. ઉપર સૂવું' (to lie on the floor, bed); Wiktionary સૂવું 'to sleep' /ˈsu.ʋũ/ (< Sanskrit svapati)
     ca_va: ["jaure", "ˈdʒawɾe"],  // AVL Diccionari normatiu valencià jaure [ʤáwɾe] 1 'estar, algú o algun animal, estés en posició horitzontal, especialment per a descansar o per a dormir' (the DNV refers jeure [ʤéwɾe] to jaure); en.Wiktionary jaure, Western Catalan form of jeure 'to lie down; to be lying down'; < Latin iacēre, the same verb as the ca row's jeure (AVL also has gitar-se 'ajaure's, ficar-se al llit' for going to bed)
+    he_mis: ["שוכב", "ʃoxev"],  // Jastrow Dictionary (via Sefaria lexicon), s.v. שָׁכַב "שָׁכַב (b. h.) to incline; to lie down, lie, sleep. Bekh. VII, 2 … שׁוֹכְבִין; Ber. I, 3 בשעה … שׁוֹכְבִים at the time of the day when people lie down" https://www.sefaria.org/Jastrow; IPA: Participle, the form the row uses for verbs (eat אוכל ʔoxel, sleep ישן jaʃen). Attested as plural שׁוֹכְבִים in Mishnah Berakhot 1:3.
+    vi_han: ["臥", "ŋwaː˨˩˨"],  // Thiều Chửu Hán Việt tự điển (hvdic.thivien.net) 臥 ngọa '(Động) Nằm'; en.wiktionary 臥 vi-readings ngọa "臥 ngọa … 仰臥 nằm ngửa; ◇Vương Hàn 王翰: 'Túy ngọa sa trường quân mạc tiếu' 醉臥沙場君莫笑 … Say nằm ở sa trường" https://hvdic.thivien.net/whv/臥; IPA: Hán Việt reading ngọa in the row's Hà Nội orthography rule (火 hỏa → hwaː˧˩˧; nặng tone → ˧˨ʔ). Matches the och row's 臥. [verifier: The ngọa reading and the meaning 'nằm' are confirmed. The row writes nặng tone as ˨˩˨ (大 ɗaːj˨˩˨, 地 ɗiə˨˩˨, 20 cells), not ˧˨ʔ, so the tone is corrected.]
+    mga: ["laigid", "ˈlaɣʲəðʲ"],  // en.wiktionary Old Irish laigid (conj. ·laig, verbal noun lige) "laigid: to lie down; to be lying down, to sleep; IPA /ˈl̪a.ɣʲəðʲ/; from Proto-Celtic *legeti < PIE *legʰ-" https://en.wiktionary.org/wiki/laigid; IPA: IPA from the source, in the row's 3sg present style (cotlaid ˈkodləðʲ, ithid ˈiθʲiðʲ)
+    p_ine: ["*legʰ-", "leɡʰ"],  // en.wiktionary Reconstruction:Proto-Indo-European/legʰ- (LIV² p.398; de Vaan EDL) "*legʰ- root: to lie (to be in resting position); *légʰ-e-ti thematic present → Proto-Celtic *legeti, Proto-Balto-Slavic *légtei" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/legʰ-; IPA: Reconstruction notation without the asterisk and hyphen, as the row writes its verb roots (*sed- → sed, *h₁ed- → h₁ed) [verifier: The root and its meaning 'to lie (be in resting position)' are confirmed. The row writes IPA ɡ (U+0261), e.g. *gʷem- → ɡʷem, but the draft used ASCII g. Correct]
   }
 };

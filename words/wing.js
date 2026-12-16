@@ -525,6 +525,10 @@ WORDS.wing = {
     ku: "plain",
     pa: "plain",
     ur: "paksa",
+    vi_han: "yi",
+    och: "yi",
+    ota: "kanat",
+    he_mis: "kanap",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1020,5 +1024,9 @@ WORDS.wing = {
     ku: ["bask", "bɑːsk"],  // en.Wiktionary Northern Kurdish bask '1. wing' /bɑːsk/; en.Wiktionary wing translations (part of an animal: bal, bask)
     pa: ["ਖੰਭ", "kʰəmb˥"],  // Wiktionary ਖੰਭ 'feather, wing, plume' (< Sanskrit *skambha, CDIAL 13640); Maya Singh ਖੰਭ 'A feather, a wing'. IPA as the row's feather cell
     ur: ["پنکھ", "pəŋkʰ"],  // Wiktionary wing (part of an animal) trans پَنکْھ; entry 'feather; wing' /pəŋkʰ/, inherited from Sanskrit pakṣá
+    vi_han: ["翼", "zɨk˨˩"],  // hvdic.thivien.net (Thiều Chửu dictionary) "Âm Hán Việt: dực ... Từ điển Thiều Chửu ① Cánh chim, chỗ cánh mọc lông ra để bay gọi là dực." https://hvdic.thivien.net/whv/翼; IPA: Hán Việt dực. Initial d is z as in this row's 皆 giai zaːj˧˧. Nặng tone with a stop is ˨˩ as in 食 thực tʰɨk˨˩
+    och: ["翼", "*ɢʷrəp"],  // Baxter–Sagart Old Chinese system 1.1 (2014), as tabulated in en.Wiktionary 翼 "Character 翼 ... Middle Chinese ‹ yik › Old Chinese /*ɢʷrəp/ (dialect: *-p > *-k) English wing" https://en.wiktionary.org/wiki/翼; IPA: Baxter–Sagart 2014 reconstruction
+    ota: ["قناد", "kaˈnad"],  // kaikki.org (wiktextract of en.Wiktionary), Ottoman Turkish قناد "قناد • (kanad) (definite accusative قنادی (kanadı), plural قنادلر (kanadlar)) — wing; fin; doorleaf ... Inherited from Proto-Turkic *kānat (“wing”)" https://kaikki.org/dictionary/Ottoman%20Turkish/meaning/ق/قن/قناد.html; IPA: From the given romanization kanad, in this row's Turkish-style IPA with final stress (آتش aˈteʃ, بیوك beˈjyk)
+    he_mis: ["כנף", "kaˈnaf"],  // Jastrow Dictionary (Sefaria lexicon), כָּנָף "כָּנָף ... wing, wing-feather. Kel. XVII, 14 ... Ḥull. III, 4 נמרטו כנָפֶיהָ" https://www.sefaria.org/api/words/כנף; IPA: Jastrow's vocalised headword כָּנָף
   }
 };

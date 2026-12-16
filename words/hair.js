@@ -610,6 +610,11 @@ WORDS.hair = {
     kk: "sac",
     scn: "capillus",
     te: "plain",
+    och: "fa",
+    he_mis: "sar",
+    ar_qur: "sar",
+    orv: "volsu",
+    ja_edo: "fa",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1200,5 +1205,10 @@ WORDS.hair = {
     kk: ["шаш", "ʃɑʃ"],  // en.Wiktionary Kazakh шаш 'hair' (< Proto-Turkic *sač); en.Wiktionary hair translations (mass on the head: шаш); Savelyev Turkic (lexibank) šaš
     scn: ["capiḍḍi", "kaˈpiɖɖi"],  // Saenko Romance hair: capiddi [kapˈiɖːi] at all four Sicilian points; en.Wiktionary capiḍḍi /kaˈpi.ɖɖi/, plural of capiḍḍu 'hair' < Latin capillus, listed for 'mass of filaments on the human head'
     te: ["జుట్టు", "dʒuʈːu"],  // Wiktionary hair trans (జుట్టు beside వెంట్రుకలు); entry జుట్టు 'hair (of the head)' /d͡ʑuʈːu/; Brown జుట్టు
+    och: ["髮", "*pot"],  // Baxter–Sagart Old Chinese reconstruction 1.1 (2014), table on en.wiktionary 髮 "Baxter–Sagart system 1.1 (2014): 髮 fà, Middle Chinese pjot, Old Chinese /*pot/, English 'root; hair (of head)'" https://en.wiktionary.org/wiki/髮; IPA: Baxter–Sagart reconstruction as stated in the source, with the asterisk the row uses (水 *s.turʔ)
+    he_mis: ["שער", "seˈʕar"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli, Yerushalmi and Midrashic Literature (via Sefaria lexicon), s.v. שֵׂעָר "שֵׂעָר … hair. … Naz. I, 2 הכביד שַׂעֲרוֹ (Mishnah Nazir 1:2)" https://www.sefaria.org/Jastrow; IPA: Vocalised headword שֵׂעָר read in the row's style (ʕajin, boˈrit: ע = ʕ, final stress marked)
+    ar_qur: ["شعر", "ʃaʕr"],  // Quranic Arabic Corpus, Quran Dictionary, root ش ع ر "Noun (16:80:21) wa-ashʿārihā 'and their hair' وَمِنْ أَصْوَافِهَا وَأَوْبَارِهَا وَأَشْعَارِهَا" https://corpus.quran.com/qurandictionary.jsp?q=$Er; IPA: Singular شَعْر of the attested plural أَشْعَار, read the way the row reads its other nouns (ʃams, raʔs). Only the plural (animal hair) occurs in the Quran.
+    orv: ["волосъ", "ˈvolosŭ"],  // en.wiktionary Old East Slavic entry волосъ (orv-IPA во́лосъ), with the Old East Slavic line in the 'hair' translation table "волосъ (Old East Slavic) noun m: (strand of) hair; from Proto-Slavic (see Wiktionary); pronunciation во́лосъ" https://en.wiktionary.org/wiki/волосъ; IPA: Stress from the source's accented во́лосъ; yer written ŭ as the row does (nosŭ, sŭlnĭtse)
+    ja_edo: ["髮", "kami"],  // 精選版 日本国語大辞典 via kotobank, s.v. かみ【髪】 "かみ【髪】① 頭に生える毛。髪の毛。頭髪。… ②結った髪の毛 …「縫物髪(カミ)もよく仕おぼえつる」(読本・昔話稲妻表紙（1806）)" https://kotobank.jp/word/髪; IPA: Kana reading かみ from the dictionary. Old character form as the row uses (齒, 寢).
   }
 };

@@ -552,6 +552,11 @@ WORDS.skin = {
     hts: "plain",
     ar_sd: "gild",
     pa: "carma",
+    vi_han: "plain",
+    ja_edo: "plain",
+    mga: "plain",
+    he_mis: "plain",
+    ota: "teri",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1069,5 +1074,10 @@ WORDS.skin = {
     hts: ["ahu", "ʔaɦu"],  // Wiktionary.
     ar_sd: ["جلد", "ɟilid"],  // Living Arabic (Sudanese).
     pa: ["ਚਮੜੀ", "tʃəmɽiː"],  // Wiktionary ਚਮੜੀ 'skin, leather' (Prakrit camma < Sanskrit carman); IPA from spelling in row style
+    vi_han: ["皮", "ɓi˨˩"],  // Thiều Chửu, Hán Việt Tự Điển (hvdic.thivien.net) "Âm Hán Việt: bì … Từ điển Thiều Chửu ① Da." https://hvdic.thivien.net/whv/皮; IPA: Sino-Vietnamese reading bì (huyền tone ˨˩; b = ɓ as in the row's 冰 ɓaŋ˧˧)
+    ja_edo: ["皮", "kawa"],  // 精選版 日本国語大辞典 (via kotobank) "かわ【皮・革】① 動植物の肉、身を包んでいる、外側の膜。表皮。皮膚。" https://kotobank.jp/word/皮; IPA: Reading かわ
+    mga: ["cnes", "kʲnʲes"],  // eDIL, cnes (also Wiktionary, Old Irish cnes) "cnes … (a) skin (of body): surface … taídlech a cniss ┐ a colla, TBC-LL² 193" https://dil.ie/9748; IPA: Wiktionary sga-IPA gives /ˈkʲnʲes/
+    he_mis: ["עור", "ʕor"],  // Mishnah, Ma'aser Sheni 1:3 and Beitzah (Mechon Mamre) "יצא העור לחולין, אף על פי שהעור מרובה על הבשר (Ma'aser Sheni 1:3)" https://mechon-mamre.org/b/h/h18.htm; IPA: Regular vocalisation ʕor in the row's style (ʕ for ע as in עטלף ʕatˤaˈlef)
+    ota: ["دری", "deˈri"],  // Wiktionary, Ottoman Turkish دری (deri) 'skin, hide' (refs Redhouse p.899, Meninski 'Cutis') "Inherited from Ottoman Turkish دری (deri), from Proto-Turkic *tẹri ('skin') … skin, hide, leather" https://en.wiktionary.org/wiki/deri; IPA: Ottoman pronunciation deri, in the row's IPA style (final stress, as in دكز deˈŋiz) [verifier: There is a direct Wiktionary Ottoman Turkish entry دری (deri), glossed 'skin, hide, the outer protective layer of the body'. It quotes Tercüman-i Hakikat (1912)]
   }
 };

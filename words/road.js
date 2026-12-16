@@ -665,6 +665,9 @@ WORDS.road = {
     zza: "hratha",
     en_ng: "raido",
     en_ph: "raido",
+    ja_edo: "miti",
+    he_mis: "plain",
+    kaw: "zalan",
   },
   routes: {
     zalan: {"color":"#2563eb","emoji":"🌴","en":"Austronesian *zalan (jalan, dalan, ala)","ja":"オーストロネシア祖語 *zalan (jalan, dalan, ala)","ko":"오스트로네시아 조어 *zalan (jalan, dalan, ala)","zh":"原始南岛语 *zalan (jalan, dalan, ala)","yue":"原始南島語 *zalan (jalan, dalan, ala)","vi":"tiếng Nam Đảo nguyên thủy *zalan (jalan, dalan, ala)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *zalan (jalan, dalan, ala)","id":"Proto-Austronesia *zalan (jalan, dalan, ala)","hi":"आदि-ऑस्ट्रोनेशियाई *zalan (jalan, dalan, ala)","de":"uraustronesisch *zalan (jalan, dalan, ala)","fr":"le proto-austronésien *zalan (jalan, dalan, ala)","it":"il protoaustronesiano *zalan (jalan, dalan, ala)","es":"el protoaustronesio *zalan (jalan, dalan, ala)","pt":"o proto-austronésio *zalan (jalan, dalan, ala)","ru":"праавстронезийское *zalan (jalan, dalan, ala)","uk":"праавстронезійське *zalan (jalan, dalan, ala)","ar":"الأسترونيزية الأم *zalan (jalan، dalan، ala)","he":"הפרוטו-אוסטרונזית *zalan (jalan, dalan, ala)","sw":"Kiaustronesia asilia *zalan (jalan, dalan, ala)"},
@@ -1313,5 +1316,8 @@ WORDS.road = {
     zza: ["ray", "raj"],  // Wiktionary (translation table).
     en_ng: ["road", "ɹoːd"],  // Wiktionary. Same word as standard English; IPA with the row's GOAT vowel (snow snoː, stone stoːn, rope ɹoːp).
     en_ph: ["road", "ɹoʊd"],  // Wiktionary. Same word as standard English; IPA with the row's GOAT vowel (rope ɹoʊp, nose noʊs, snow snoʊ).
+    ja_edo: ["道", "mitɕi"],  // 精選版 日本国語大辞典 (kotobank) み‐ち【道・路・途・径】 "① 通行するための筋 ... 道路。通路 ... ④ 「アイヤ、お帰りならば私が、どうで道迄お見送り」(出典：歌舞伎・お染久松色読販（1813）中幕)" https://kotobank.jp/word/%E9%81%93; IPA: Kana reading みち in the row's style (ɕ/tɕ as in 年 toɕi)
+    he_mis: ["דרך", "ˈderex"],  // Mishnah Peah 2:1 (vocalized text, he.wikisource) "וְאֵלּוּ מַפְסִיקִין לַפֵּאָה: הַנַּחַל, וְהַשְּׁלוּלִית, וְדֶרֶךְ הַיָּחִיד, וְדֶרֶךְ הָרַבִּים" https://he.wikisource.org/wiki/משנה_פאה_ב_א; IPA: Vocalized דֶּרֶךְ, row convention for segolates (ספר ˈsefer) and spirant x
+    kaw: ["ꦢꦭꦤ꧀", "dalan"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 352:11 dalan "dalan way, road, means of conveyance, means" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=dalan; IPA: Regular reading of the romanized headword
   }
 };

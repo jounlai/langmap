@@ -515,6 +515,8 @@ WORDS.dry = {
     or: "suskas",
     mr: "plain",
     si: "plain",
+    mga: "tirim",
+    he_mis: "plain",
   },
   family2: {
     it: "plain",
@@ -998,5 +1000,7 @@ WORDS.dry = {
     or: ["ଶୁଖିଲା", "sukʰilaː"],  // Wiktionary ଶୁଖିଲା 'dry' /sukʰila/ (cognate Hindi सूखा); Praharaj ଶୁଖିଲା 'Dry' (Sanskrit śuṣka)
     mr: ["कोरडा", "koɾɖaː"],  // Molesworth (DSAL) कोरडा 'Dry. 2 Dry—as bread …'; Berntsen's Basic Marathi-English Dictionary कोरडे 'dry'. Cited masculine like row मोठा
     si: ["වියලි", "ʋijəli"],  // Carter (DSAL) වියලි 'dried, dry, arid' (also spelled වියළි). IPA from spelling in row style
+    mga: ["tírim", "ˈtʲiːrʲəmʲ"],  // English Wiktionary, Old Irish tírim, citing the Milan Glosses Ml. 15b15 "tírim — dry, parched; IPA /ˈt̠ʲiː.ɾʲəmʲ/ … Ml. 15b15: .i. hó tírmai .i. cona·bí tírimi" https://en.wiktionary.org/wiki/t%C3%ADrim; IPA: Wiktionary IPA, written with the row's r and tʲ (cride ˈkʲrʲiðʲe)
+    he_mis: ["יבש", "jaˈveʃ"],  // Jastrow (Sefaria lexicon), s.v. יָבֵשׁ I "יָבֵשׁ — parched, dry, withered, opp. לח moist, green. Dem. II, 3 לח וי׳ fresh or dried fruits" https://www.sefaria.org/Jastrow; IPA: Jastrow's pointing yāvēš, read with the row's rules (final stress as in כוכב koˈxav)
   }
 };

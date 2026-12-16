@@ -434,6 +434,13 @@ WORDS.wash = {
     en_app: "waskan",
     uz: "yu",
     jvn: "plain",
+    och: "xi",
+    vi_han: "xi",
+    ja_edo: "arapa",
+    sa: "plain",
+    p_ine: "lewh",
+    ang: "waskan",
+    he_mis: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -836,5 +843,12 @@ WORDS.wash = {
     en_app: ["warsh", "wɔɹʃ"],  // Wiktionary 'wash' verb 1 (to clean with water) /wɒʃ/ (RP), /wɑʃ/ (GA), /wɔʃ/, /wɔɹʃ/ (US dialectal); IDS/IE-CoR/NorthEuraLex/WOLD English wash. Wiktionary warsh is the alternative form 'from Appalachian, Midland, Ozarks, Northern Irish' with unetymological /ɹ/; IPA is the US dialectal /wɔɹʃ/ given under wash.
     uz: ["yuvmoq", "juvˈmɒq"],  // en.Wiktionary wash translations (Uzbek yuvmoq, yuvinmoq); NorthEuraLex Uzbek 'wash' yuvmoq [juwmɒq]; Savelyev Turkic (lexibank) yuv
     jvn: ["ngumbah", "ŋumbah"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) Mark 7:4 ngumbah mangkok, tyangkir lan kendil 'washing bowls, cups and pots', Rev 22:14 ngumbah sandangané (diumbah 'washed'); wisuh is the hand-washing verb; same word as the jv row's ngumbah
+    och: ["洗", "*[s]ˤərʔ"],  // Baxter & Sagart 2014 Old Chinese reconstruction (dataset as published in Wiktionary Module:zh/data/och-pron-BS/洗) "{ "xǐ", "sejX", "*[s]ˤərʔ", "wash" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/洗; IPA: Baxter–Sagart reconstruction, written in the row's asterisk style
+    vi_han: ["洗", "təj˧˩˧"],  // Thiều Chửu, Hán Việt Tự Điển (hvdic.thivien.net) "Âm Hán Việt: tiển, tẩy … Từ điển Thiều Chửu ① Giặt, rửa." https://hvdic.thivien.net/whv/洗; IPA: Sino-Vietnamese reading tẩy (hỏi tone = ˧˩˧, as the row writes 水 thủy tʰwi˧˩˧)
+    ja_edo: ["洗う", "aɾaɯ"],  // 精選版 日本国語大辞典 (via kotobank) "あら・う【洗】〘他動詞〙① 水などでよごれを落とす。すすぎ清める。… 洒落本・仕懸文庫（1791）" https://kotobank.jp/word/洗う; IPA: Reading あらう, in the dictionary form the row uses for 飲む nomɯ
+    sa: ["क्षालयति", "kʂaːlɐjɐti"],  // Monier-Williams Sanskrit-English Dictionary (Cologne digital edition), p. 327 "2. kṣal … cl. 10. P. kṣālayati to wash, wash off; purify, cleanse, clean" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=kzal; IPA: Regular Devanagari/IAST transliteration in the row's style (ɐ for a, 3sg present as in खादति kʰaːdɐti)
+    p_ine: ["*lewh₃-", "lewh₃"],  // de Vaan, Etymological Dictionary of Latin (2008), s.v. lavō, pp. 330–331 (cited in Wiktionary Reconstruction:Proto-Indo-European/lewh₃-) "*lewh₃- … to wash" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/lewh₃-; IPA: Reconstruction notation, a verb root as the row writes *weyd- / wejd
+    ang: ["wascan", "ˈwɑskɑn"],  // Wiktionary, Old English wascan (Bosworth-Toller was unreachable during this round) "IPA: /ˈwɑs.kɑn/ … to wash" https://en.wiktionary.org/wiki/wascan; IPA: Wiktionary pronunciation section
+    he_mis: ["רוחץ", "roħesˤ"],  // Mishnah, Sotah 9:6 and Shabbat 22:6 (Mechon Mamre edition, after the Maimonides manuscript) "זקני אותה העיר רוחצין את ידיהם במים במקום עריפתה של עגלה (Sotah 9:6); אבל רוחץ כדרכו (Shabbat 22:6)" https://mechon-mamre.org/b/h/h35.htm; IPA: Participle, as the row writes אוכל ʔoxel; Tiberian-style values ħ, sˤ as the row uses them
   }
 };

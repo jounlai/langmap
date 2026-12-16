@@ -918,6 +918,7 @@ WORDS.thousand = {
     mkz: "ribu",
     umu: "strong",
     en_ng: "strong",
+    p_ine: "chilia",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1788,5 +1789,6 @@ WORDS.thousand = {
     mkz: ["rihunu", "rihunu"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     umu: ["nkwət-táawsən", "nkwəttaːwsən"],  // Chan, Numeral Systems of the World's Languages: Munsee (data from John O'Meara, 1994).
     en_ng: ["thousand", "ˈtaʊzənd"],  // Same word as the parent row (Wiktionary thousand /ˈθaʊz(ə)nd/); IPA from the row's own cells (three tɹi, mouth maʊt, tooth tuːt).
+    p_ine: ["*ǵʰéslom", "ǵʰéslom"],  // en.wiktionary Reconstruction:Proto-Indo-European/ǵʰéslom (citing IEW 446 *g̑héslo-, Lipp 2009: 86) "*ǵʰéslom numeral n: thousand; from *ǵʰes- 'hand' + *-lom, as if 'full hand'; syn. *tuHsont-; → Greek χῑ́λιοι" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ǵʰéslom; IPA: Reconstruction notation without the asterisk, as the row does (*pornóm → pornóm). Indo-Iranian and Greek only, so this is a dialectal PIE word.
   },
 };

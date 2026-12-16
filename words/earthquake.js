@@ -716,6 +716,7 @@ WORDS.earthquake = {
     rsk: "earth",
     psi: "plain",
     alq: "plain",
+    kaw: "linur",
   },
   routes: {
     earth: {"color":"#b45309","emoji":"🌍","en":"earth + shaking (Erdbeben, terremoto, भूकंप, 地震)","ja":"大地＋揺れ (Erdbeben, terremoto, भूकंप, 地震)","ko":"땅 + 흔들림 (Erdbeben, terremoto, भूकंप, 地震)","zh":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","yue":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","vi":"đất + rung (Erdbeben, terremoto, भूकंप, 地震)","th":"ดิน + สั่น (Erdbeben, terremoto, भूकंप, 地震)","id":"bumi + guncang (Erdbeben, terremoto, भूकंप, 地震)","hi":"धरती + कंपन (Erdbeben, terremoto, भूकंप, 地震)","de":"Erde + Beben (Erdbeben, terremoto, भूकंप, 地震)","fr":"terre + tremblement (Erdbeben, terremoto, भूकंप, 地震)","it":"terra + tremore (Erdbeben, terremoto, भूकंप, 地震)","es":"tierra + temblor (Erdbeben, terremoto, भूकंप, 地震)","pt":"terra + tremor (Erdbeben, terremoto, भूकंप, 地震)","ru":"земля + тряска (Erdbeben, terremoto, भूकंप, 地震)","uk":"земля + трус (Erdbeben, terremoto, भूकंप, 地震)","ar":"أرض + اهتزاز (Erdbeben, terremoto, भूकंप, 地震)","he":"אדמה + רעד (Erdbeben, terremoto, भूकंप, 地震)","sw":"ardhi + tikisa (Erdbeben, terremoto, भूकंप, 地震)"},
@@ -1377,5 +1378,6 @@ WORDS.earthquake = {
     rsk: ["трешенє жеми", "trɛˈʃɛɲɛ ˈʒɛmi"],  // Руске слово (ruskeslovo.com), Pannonian Rusyn newspaper, news headlines.
     psi: ["بونجیل", "bondʒil"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     alq: ["kwìngwan", "kwiːŋɡwan"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
+    kaw: ["ꦭꦶꦟ꧀ꦝꦹ", "liɳɖu"],  // Austronesian Comparative Dictionary (acd.clld.org), citing Zoetmulder 1982 Old Javanese-English Dictionary. kaikki.org Old Javanese liṇḍū "ACD: Old Javanese linḍū 'to shake, quake; earthquake, tremor' (Zoetmulder 1982); kaikki: liṇḍū noun /lin.du/ 'earthquake, tremor'" https://acd.clld.org/values/660-5e799a6f441129289bd6754fd37a57e0-1; IPA: ṇḍ written /ɳɖ/ as in the row's ꦲꦼꦟ꧀ꦝꦺꦴꦒ꧀ /əɳɖoɡ/; Wiktionary gives /lin.du/. Long ū unmarked as in the row's ꦤꦹꦱ /nusa/
   },
 };

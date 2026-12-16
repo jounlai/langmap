@@ -515,6 +515,8 @@ WORDS.back = {
     zh_jn: "plain",
     zh_xa: "bei",
     zh_nj: "bei",
+    vi_han: "bei",
+    ota: "arka",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1000,5 +1002,7 @@ WORDS.back = {
     zh_jn: ["脊梁", "tɕi˨˩˧ liɑŋ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Jinan 脊樑); reading MCPDict 濟南 脊 tɕi T1, 梁 liɑŋ T2. lexibank liusinitic (Liu et al. 2007) Jinan 'back' gives 背 pei31 instead
     zh_xa: ["脊背", "tɕi˨˩ pei˨˦"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Xi'an 脊背); lexibank liusinitic (Liu et al. 2007) Xi'an 'back' 脊背 tɕi21 pei24 (also 背 pei24); MCPDict 西安 脊 tɕi T1, 背 pei T2
     zh_nj: ["脊背", "tsiʔ˥ pəi˦"],  // en.wiktionary Module:dialect synonyms/zh/背 'back (of the body)' (Nanjing 脊背 first, 脊背心); reading MCPDict 南京 脊 tsiʔ T5, 背 pəi T4 (gloss 脊~). lexibank liusinitic Nanjing gives plain 背 pei44
+    vi_han: ["背", "ɓoj˧˥"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) "Âm Hán Việt: bắc, bối, bội — ① "Vai, hai bên sau lưng ngang với ngực gọi là bối."" https://hvdic.thivien.net/whv/背; IPA: Regular Sino-Vietnamese reading bối; row uses ɓ (蝙蝠 ɓiən˧˧) and sắc ˧˥ (角 zaːk˧˥); same character as och/zh_wenyan_edu 背 'back'
+    ota: ["آرقه", "aɾˈka"],  // Wiktionary Ottoman Turkish آرقه (further reading Meninski, Redhouse, Kélékian); Turkish arka IPA "آرقه (arka) n. 1. The rear of the body, from the neck to the end of the spine. Synonyms ard, püşt, sırt, zahr" https://en.wiktionary.org/wiki/آرقه; IPA: Wiktionary Turkish arka /aɾˈka/ (direct descendant), row style with final stress and ɾ (قویروق kujˈɾuk)
   }
 };

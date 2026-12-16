@@ -633,6 +633,9 @@ WORDS.meat = {
     zu: "nyama",
     zza: "gawsta",
     tk: "at",
+    he_mis: "basar",
+    ar_qur: "lahm",
+    mga: "feoil",
   },
   family2: {
     tl: "caro",
@@ -1246,5 +1249,8 @@ WORDS.meat = {
     zu: ["inyama", "iˈɲaːma"],  // en.wiktionary inyama (Zulu); Zulu Swadesh list.
     zza: ["goşt", "ɡoʃt"],  // Wiktionary.
     tk: ["et", "et"],  // en.Wiktionary meat translations (animal flesh used as food, Turkmen: et); Savelyev Turkic (lexibank) Turkmen 'meat' et; Robbeets Altaic (lexibank) et
+    he_mis: ["בשר", "basar"],  // Jastrow, Dictionary (Sefaria lexicon API), בָּשָׂר "בָּשָׂר ... body (b. h.); flesh, meat. Ḥull. VIII, 1 כל הב׳ any kind of meat" https://www.sefaria.org/api/words/בשר; IPA: Pointing בָּשָׂר gives basar (שׂ = s; b is not spirantized word-initially). The row uses plain phonemic forms.
+    ar_qur: ["لحم", "laħm"],  // Qur'an 2:173 (Uthmani text via alquran.cloud) "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ" https://api.alquran.cloud/v1/ayah/2:173; IPA: The fully vowelled Qur'anic text has laḥm. Pausal stem form, like the row's كلب /kalb/.
+    mga: ["feóil", "fʲoːlʲ"],  // eDIL, entry 21641 feóil "feóil n i, f. ... Flesh, both of living and dead bodies, often of meat" https://dil.ie/; IPA: Regular orthography: f before slender eó is fʲ, as in the row's fer /fʲer/; ó is oː; final il is lʲ.
   }
 };

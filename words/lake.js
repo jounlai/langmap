@@ -521,6 +521,10 @@ WORDS.lake = {
     te: "plain",
     mr: "plain",
     gu: "plain",
+    vi_han: "hu",
+    ja_edo: "hu",
+    sa: "plain",
+    mga: "loku",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1008,5 +1012,9 @@ WORDS.lake = {
     te: ["సరస్సు", "saɾasːu"],  // Wiktionary lake trans సరస్సు; NorthEuraLex LAKE సరస్సు [s̪ʌrʌs̪ːu]; te.wikipedia article సరస్సు
     mr: ["सरोवर", "səɾoʋəɾ"],  // Wiktionary lake trans सरोवर (first, beside तलाव); Berntsen सरोवर 'lake' (तलाव 'tank, reservoir'); mr.wikipedia article सरोवर
     gu: ["સરોવર", "səɾoʋəɾ"],  // Wiktionary lake trans સરોવર; GujaratiLexicon lake: 'સરોવર, મોટું તળાવ'. IPA from spelling
+    vi_han: ["湖", "ho˨˩"],  // Thiều Chửu, Hán Việt Tự Điển (hvdic.thivien.net) "Âm Hán Việt: hồ … Từ điển Thiều Chửu ① Cái hồ." https://hvdic.thivien.net/whv/湖; IPA: Sino-Vietnamese reading hồ (huyền tone ˨˩, as in the row's 熊 huŋ͡m˨˩)
+    ja_edo: ["湖", "midzɯːmi"],  // 精選版 日本国語大辞典 (via kotobank) "みず‐うみ【湖】(「水海」の意) 四面を陸地で囲まれて中に水をたたえたもの。池・沼などより大きく…" https://kotobank.jp/word/湖; IPA: Reading みずうみ; the row writes 水 midzɯ, and ず+う becomes a long ɯː
+    sa: ["सरः", "sɐɾɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 1182 "saras n. 'anything flowing or fluid', a lake, large sheet of water, pond, pool, tank, RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=saras; IPA: Nominative singular saraḥ, visarga = h as in the row's पर्वतः pɐɾʋɐtɐh
+    mga: ["loch", "lox"],  // eDIL (Electronic Dictionary of the Irish Language), 1 loch "1 loch … Lake; inlet of the sea; pool: l. gl. stagnum, Ir. Gl. 781" https://dil.ie/30427; IPA: Regular Old and Middle Irish orthography, as the row writes cloch klox
   }
 };

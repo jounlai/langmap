@@ -391,6 +391,10 @@ WORDS.round = {
     kn: "plain",
     ta: "plain",
     ml: "plain",
+    sa: "plain",
+    he_mis: "plain",
+    ja_edo: "maro",
+    mga: "krundis",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -741,5 +745,9 @@ WORDS.round = {
     kn: ["ದುಂಡು", "duɳɖu"],  // Kittel ದುಂಡು (ದುಣ್ಡು) 'roundness; … that is round' (= Sanskrit vartula); NorthEuraLex ROUND has only learned ವರ್ತುಳ. IPA from spelling
     ta: ["உருண்டையான", "uɾuɳɖaijaːna"],  // NorthEuraLex ROUND உருண்டையான [uɾuɳʈʌijɑːnʌ]. Attributive in -ஆன like row கனமான
     ml: ["ഉരുണ്ട", "uɾuɳɖa"],  // Wiktionary ഉരുണ്ട 'round' /uɾuɳɖɐ/; NorthEuraLex ROUND has the phrase വട്ടത്തിലുള്ള 'in a circle'
+    sa: ["वृत्त", "ʋr̩ttɐ"],  // Monier-Williams Sanskrit-English Dictionary (Cologne MWScan 2020), p. 1009,2 "vṛtta mfn. turned, set in motion (as a wheel), RV. ... round, rounded, circular, ŚBr. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vftta&filter=roman&transLit=slp1; IPA: Regular Sanskrit orthography in this row's style (पूर्ण puːɾɳɐ for 'full', the stem form; ṛ as r̩ as in पृष्ठम् pr̩ʂʈʰɐm; व as ʋ as in संवत्सरः)
+    he_mis: ["עגול", "ʕaˈɡol"],  // Jastrow Dictionary (Sefaria lexicon), עָגוֹל "עָגוֹל round. Nidd. VIII, 4 (58ᵇ) ע׳ a round blood-stain ... Y. Pes. VIII, 36ᵃ גל ע׳ a round heap" https://www.sefaria.org/api/words/עגול; IPA: Jastrow's vocalised headword עָגוֹל. ע is ʕ as in this row's עין ʕajin
+    ja_edo: ["丸い", "maɾɯi"],  // 精選版 日本国語大辞典 (kotobank) まる・い【丸・円】 "① 円形である。球形である。(杜詩続翠抄（1439頃）) ... ③「丸う捌いた男作」(浄瑠璃・夏祭浪花鑑（1745）) ④ (俳諧・毛吹草（1638）)" https://kotobank.jp/word/丸い-636070; IPA: Kana まるい, in this row's style (ɾ as in 黒い kɯɾoi). Sense ① is attested from 1439, with Edo citations from 1638 and 1745
+    mga: ["cruinn", "krunʲ"],  // eDIL (dil.ie 13226) cruinn "cruinn ... forms: cruind, cruínd ... i round, globular, circular: compact, precise. cruind glosses globata; crann cruínd glosses teres" https://dil.ie/13226; IPA: Regular Middle Irish spelling in this row's style (slender nn as nʲ, like cnáim knaːmʲ and fuil fulʲ)
   }
 };

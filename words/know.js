@@ -556,6 +556,10 @@ WORDS.know = {
     ar_jo: "arafa",
     ar_ps: "arafa",
     nan_pn: "tre",
+    he_mis: "wadaa",
+    mga: "weyd",
+    prg: "weyd",
+    p_ine: "gneh",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1089,5 +1093,9 @@ WORDS.know = {
     ar_jo: ["عرف", "ˈʕirif"],  // en.wiktionary South Levantine Arabic عرف ʕirif [ˈʕi.rˤɪf] 'to know' (present بعرف biʕrif); perfect as the row's أكل ˈʔakal; Module:Swadesh/data/ajp no. 103 عرف ʕirif
     ar_ps: ["يعرف", "ˈjiʕrif"],  // en.wiktionary South Levantine Arabic عرف ʕirif 'to know', present بعرف biʕrif (bare stem yiʕrif, as the row's يشرب ˈjiʃrab); Module:Swadesh/data/ajp no. 103 عرف
     nan_pn: ["知", "tsai˧˧"],  // en.wiktionary Module:dialect synonyms/zh/知道 'to know' (Malaysia-MN = Penang 知 first, 知影); en.wiktionary 知 zh-pron (Hokkien chai colloquial), Penang tone 1 /t͡sai³³/. As the sibling rows
+    he_mis: ["יודע", "jodeaʕ"],  // Mishnah Demai 7:8 (Mechon Mamre text) "שורה החיצונה אחת מעשר, ואינו יודע איזו היא--נוטל שתי חבייות לוכסן" https://mechon-mamre.org/b/h/h13.htm; IPA: active participle יוֹדֵעַ (furtive pataḥ), the row's verb form (ʔoxel)
+    mga: ["ro-fitir", "roˈfʲidʲirʲ"],  // eDIL s.v. ro-finnadar, ro-fitir "(3) fit- , fet- in pret. act. with force of pres. ` know '. For -fitir see ZCP xv 204" https://dil.ie/35431; IPA: row spelling rules: intervocalic t = /d/, slender consonants palatal (as in dét dʲeːd, tene ˈtʲenʲe). The eDIL headword is the 3sg form, the same form the row uses for ithid
+    prg: ["waist", "waist"],  // V. Mažiulis, Prūsų kalbos etimologijos žodynas IV 215–216 "waist „wissen – žinoti“ III 73 3 … inf.; praes. 1 pl. waidimai „wissen – žinome“" https://www.prusistika.flf.vu.lt/zodynas/paieska/; IPA: Enchiridion spelling; infinitive, the form the row uses for verbs (īst, poūton)
+    p_ine: ["*ǵneh₃-", "ǵneh₃"],  // UT Austin LRC Indo-European Lexicon (IEW 376–78) + LIV² 168–170, EIEC 336–337 as cited on Wiktionary "LRC: '376-78 g̑en-, g̑enə-, g̑nē-, g̑nō- IE to ken, know, recognize'; Wiktionary: LIV *ǵneh₃- # to recognise; to know" https://lrc.la.utexas.edu/lex/master/0567; IPA: reconstruction notation, laryngeal form as in the row
   }
 };

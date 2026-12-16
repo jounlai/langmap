@@ -465,6 +465,13 @@ WORDS.sing = {
     uz: "plain",
     lo: "plain",
     my: "plain",
+    mga: "keh2n",
+    got: "singwanan",
+    orv: "peti",
+    xpr: "plain",
+    xum: "keh2n",
+    ota: "yir",
+    vi_han: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -891,5 +898,12 @@ WORDS.sing = {
     uz: ["kuylamoq", "kujlaˈmɒq"],  // en.Wiktionary sing translations (Uzbek: kuylamoq, qoʻshiq aytmoq); IPA from spelling, row style
     lo: ["ຮ້ອງເພງ", "hɔːŋ˥˨ pʰeːŋ˧˥"],  // English Wiktionary 'sing' translation table Lao ຮ້ອງເພງ, ຮ້ອງ; SEAlang Lao dictionary ຮ້ອງເພງ hɔ̂ːŋpʰéːŋ 'to sing, to perform a song'. Same word as the th row's ร้องเพลง
     my: ["သီချင်းဆို", "θətɕʰɪ́ɴsʰò"],  // en.wiktionary 'sing' translation table Burmese သီချင်းဆို 'lit. say a song'; en.wiktionary သီချင်း n. song /θət͡ɕʰɪ́ɴ/ + ဆို as the row's 'say' ဆို sʰò
+    mga: ["canaid", "ˈkanəðʲ"],  // eDIL (dil.ie) s.v. canaid "sings, recites. With céol: cansit ceól, LU 3274 ... Of birds: canaid na héanlaithe séis" https://dil.ie/; IPA: regular Middle Irish orthography, -aid as /əðʲ/ like the row's ithid
+    got: ["𐍃𐌹𐌲𐌲𐍅𐌰𐌽", "ˈsiŋɡwan"],  // IE-CoR (Heggarty, Anderson, Scarborough), Gothic 'sing'. Gothic Bible Eph 5:19 (via Wiktionary) "IE-CoR: Gothic sing | siggwan | ˈsiŋɡwan | 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 ; Eph 5:19 '𐍃𐌹𐌲𐌲𐍅𐌰𐌽𐌳𐌰𐌽𐍃 𐌹𐌽 𐌷𐌰𐌹𐍂𐍄𐌰𐌼' = singing ... in your heart" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    orv: ["пѣти", "pʲeti"],  // IE-CoR, Old Novgorod 'sing'. ru.wiktionary пѣти (orv), citing the Слово о полку Игореве "IE-CoR: sing | pěti | ˈpʲetʲi | пѣти ; ru.wiktionary: 'петь ... Дѣвици поютъ на Дунаи' (Слово о походе Игоревом)" https://iecor.clld.org/; IPA: ѣ as /ʲe/, as in the row's снѣгъ /snʲeɡŭ/
+    xpr: ["bāš-", "baːʃ"],  // IE-CoR, Parthian 'sing' "xpr sing | bāšēd | baːʃeːd | bʾšyd | attested bʾšyd PRS.IND.2PL" https://iecor.clld.org/; IPA: IE-CoR phonemic form, given as a bare stem like the row's eat and drink
+    xum: ["kanetu", "ˈkanetu"],  // IE-CoR, Umbrian 'sing' (Iguvine Tables) "xum sing | kanetu | Native script: kanetu (3.sg.imptv., IV 29). Latin script: procanurent" https://iecor.clld.org/; IPA: transliteration read as written, with initial stress like the row's ˈutur. This is the attested imperative form
+    ota: ["ایرلامق", "ɯɾlaˈmak"],  // kaikki.org Ottoman Turkish ایرلامق (wiktextract) "Forms: ırlamak [romanization], ارلامق [alternative] ... (transitive) to sing, to produce musical or harmonious sounds with one's voice" https://kaikki.org/dictionary/Ottoman%20Turkish/; IPA: romanization ırlamak, with infinitive stress as in the row's یمك /jeˈmek/ and اولدرمك /øldyrˈmek/
+    vi_han: ["歌", "kaː˧˧"],  // Thiều Chửu / Trần Văn Chánh via hvdic.thivien.net "Âm Hán Việt: ca. Thiều Chửu: 'Ngợi hát, như ca thi 歌詩 ngâm thơ'; Trần Văn Chánh: 'Hát: 放聲歌唱 Cất cao tiếng hát'" https://hvdic.thivien.net/whv/歌; IPA: Sino-Vietnamese reading ca (ngang tone), written like the row's 沙 /saː˧˧/
   }
 };

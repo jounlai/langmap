@@ -507,6 +507,9 @@ WORDS.hear = {
     ki: "plain",
     ar_sd: "samaa",
     he: "samaa",
+    ja_edo: "kik",
+    ota: "esit",
+    he_mis: "samaa",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -984,5 +987,8 @@ WORDS.hear = {
     ki: ["kũigua", "koiɣua"],  // Wiktionary.
     ar_sd: ["يسمع", "jasmaʕ"],  // Living Arabic (Sudanese).
     he: ["לשמוע", "liʃˈmoa"],  // en.wiktionary Hebrew שָׁמַע /ʃaˈma/ (IL) "to hear"; hear translations שָׁמַע; NorthEuraLex שמע [ʃamaʔ]; infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
+    ja_edo: ["聞く", "kikɯ"],  // 精選版 日本国語大辞典 via kotobank, き・く【聞・聴】 "① 音、声、言葉などを耳に感じとる。耳にする。" https://kotobank.jp/word/聞く; IPA: Reading きく, in the row's style
+    ota: ["ایشیتمك", "iʃitˈmek"],  // en.wiktionary Turkish işitmek, etymology "Inherited from Ottoman Turkish ایشیتمك (işitmek) … to hear, to perceive sounds through the ear" https://en.wiktionary.org/wiki/işitmek; IPA: The row's verb pattern (ایچمك itʃˈmek)
+    he_mis: ["שומע", "ʃomeaʕ"],  // Mishnah Rosh Hashanah 3:7 (vocalised text, he.wikisource) "אִם קוֹל שׁוֹפָר שָׁמַע, יָצָא … וְשָׁמַע קוֹל שׁוֹפָר אוֹ קוֹל מְגִלָּה" https://he.wikisource.org/wiki/משנה_ראש_השנה_ג_ז; IPA: The verb שמע 'hear' is attested here. The surface is the Qal participle שׁוֹמֵעַ, built by rule to match the row's participle citation form (שותה ʃote); the participle itself is not in the quote
   }
 };

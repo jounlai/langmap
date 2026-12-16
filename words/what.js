@@ -611,6 +611,7 @@ WORDS.what = {
     nan_ph: "sha",
     nan_pn: "he",
     nan_hai: "plain",
+    he_mis: "ma",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1187,5 +1188,6 @@ WORDS.what = {
     nan_ph: ["啥物", "siam˥˥˦ miʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Philippine-MN 啥物 first, 啥); en.wiktionary 啥物 zh-pron qz,ph: siám-mih, Philippines /siam⁵⁵⁴ miʔ⁵/ (citation tones, no nasalisation in Philippine POJ-IPA)
     nan_pn: ["何物", "ha˦˦˥ miʔ˦"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Malaysia-MN = Penang 何物); en.wiktionary 何物 '(Penang Hokkien) what', zh-pron md,pn: há-mi̍h, Penang /ha⁴⁴⁵ miʔ⁴/ (citation tones); MCPDict 檳城 何 ha1? '~物:什麼'
     nan_hai: ["乜", "mi˥˥"],  // en.wiktionary Module:dialect synonyms/zh/什麼 (Haikou 乜 first, 個乜); MCPDict 海口 乜 mi9 '什麼' (tone 9 = row ˥˥, as 啜 sue˥˥). As the nan_te row, 乜 is kept plain
+    he_mis: ["מה", "ma"],  // Jastrow Dictionary (Sefaria), מָה 1 "מָה interrogative 'what? which?'; Mishnah Shabbat II, 1 במה ... and Ber. I, 1 כל מה שאמרו" https://www.sefaria.org/api/words/מה; IPA: Row style (unstressed monosyllable, as in דם dam)
   }
 };

@@ -525,6 +525,15 @@ WORDS.kill = {
     he: "plain",
     bn: "marayati",
     or: "marayati",
+    mga: "plain",
+    got: "daudijan",
+    orv: "biti",
+    prg: "plain",
+    xpr: "plain",
+    peo: "plain",
+    oar: "qatal",
+    he_mis: "plain",
+    ja_edo: "plain",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1026,5 +1035,14 @@ WORDS.kill = {
     he: ["להרוג", "laˈhaʁoɡ"],  // en.wiktionary Hebrew הָרַג (harág) "to kill (put to death)"; kill translations הרג (also קטל, הֵמִית); NorthEuraLex הרג [haʁaɡ]; infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
     bn: ["মারা", "maɾa"],  // Samsad (Biswas) মারা 'v. to kill; to strike, to hit …' (first sense 'to kill'); same verb as Marathi मारणे / Punjabi ਮਾਰਨਾ. Wiktionary's table has the learned হত্যা করা
     or: ["ମାରିବା", "maːɾibaː"],  // Praharaj (DSAL) ମାରିବା '1. To kill; to murder; to slaughter' (Sanskrit √mṛ causative); Wiktionary's table has ମରେଇବା. IPA as row ଖାଇବା
+    mga: ["marbaid", "ˈmarvəðʲ"],  // eDIL (dil.ie) s.v. marbaid "marbaid ā, vb. ... (a) kills, slays: nacha-ro-marb-som Dia ..., Ml. 23b5 ... marbais cét lǽch díb, TBC-LL¹ 1575" https://dil.ie/; IPA: Middle Irish lenition of b after r to /v/, final -aid as /əðʲ/, matching the row's ithid /ˈiθʲiðʲ/ convention
+    got: ["𐌳𐌰𐌿𐌸𐌾𐌰𐌽", "ˈdɔːθjan"],  // IE-CoR (Heggarty, Anderson, Scarborough), Gothic 'kill', value 303-86-1: dauþjan, phonemic ˈdɔːθjan, native script 𐌳𐌰𐌿𐌸𐌾𐌰𐌽. Wiktionary 𐌳𐌰𐌿𐌸𐌾𐌰𐌽: 'to kill, murder' "𐌾𐌰𐌷 𐌿𐍃𐍅𐌰𐌹𐍂𐍀𐌰𐌽𐌳𐌰𐌽𐍃 𐌹𐌽𐌰 ... '''𐌿𐍃𐌵𐌴𐌼𐌿𐌽''' — 'So they cast him out of the vineyard, and killed him'" https://en.wiktionary.org/wiki/𐌿𐍃𐌵𐌹𐌼𐌰𐌽; IPA: Gothic q = /kʷ/, with initial stress like the row's ˈmatjan [verifier: The drafted usqiman does mean kill: Wiktionary quotes it at Luke 20:15, Mark 3:6 and John 16:2. But its IPA puts the stress on the prefix (ˈuskʷiman). No source]
+    orv: ["убити", "ubiti"],  // IE-CoR, Old Novgorod (Old East Slavic) 'kill' "orv kill | ubiti | uˈbʲitʲi | убити" https://iecor.clld.org/; IPA: IE-CoR form, written in the row's unpalatalised broad style (cf. пити /piti/)
+    prg: ["gallintwei", "ɡalintwei"],  // IE-CoR, Old Prussian 'kill' (Enchiridion infinitive) "Language: Old Prussian; Meaning: kill; Romanised orthography: gallintwei; Notes: inf.; Cognate set *gʷelH-" https://iecor.clld.org/values/108-86-1; IPA: regular reading of the Enchiridion spelling (double ll = single /l/, as the row's panno /ˈpano/), left unstressed because the stress is not known
+    xpr: ["ōžan-", "oːʒan"],  // IE-CoR, Parthian 'kill' "xpr kill | ōžanēd | oːʒaneːd | ʾwjnyd | Past ʾwjd- /ōžad-/" https://iecor.clld.org/; IPA: IE-CoR phonemic form, given as a bare stem like the row's āxwar- /aːxwar/ and pī- /piː/
+    peo: ["𐎠𐎩", "adʒa"],  // IE-CoR, Old Persian 'kill' "peo kill | aja | a-d͜ʒa | 𐎠𐎩" https://iecor.clld.org/; IPA: IE-CoR transcription. This is an attested finite form of jan- 'smite, kill', not an infinitive
+    oar: ["קטל", "qatˤal"],  // Tel Dan stele line 6 (Old Aramaic), Wikipedia romanization. Wiktionary Aramaic קטל (via kaikki.org) "Tel Dan l.6: '...wʾqtl.ml[kn.šb]ʿn...' = 'and I killed [seve]nty kings'; kaikki Aramaic קטל verb 'to kill, to murder, to slaughter' (qəṭal)" https://en.wikipedia.org/wiki/Tel_Dan_stele; IPA: ṭ written /tˤ/ as in the row's טורא /tˤuːraː/, with the G-stem perfect vocalisation like the row's אכל /ʔakal/
+    he_mis: ["הורג", "horeɡ"],  // Mishnah Makkot 2:1 (Sefaria, Hebrew text) "אֵלּוּ הֵן הַגּוֹלִין: הַהוֹרֵג נֶפֶשׁ בִּשְׁגָגָה" https://www.sefaria.org/Mishnah_Makkot.2.1; IPA: vocalised Mishnah text (הוֹרֵג), given as a participle like the row's אוכל /ʔoxel/ and שותה /ʃote/
+    ja_edo: ["殺す", "koɾosɯ"],  // 精選版 日本国語大辞典 (kotobank) ころす "①他人や動物などの生命を絶つ。命を取る。殺害する。 ... 洒落本・酔姿夢中（1779）「ころす謀(はかりごと)も出来ず」" https://kotobank.jp/word/殺す; IPA: kana ころす, written with the row's ɾ/ɯ convention (流れ星 /naɡaɾeboɕi/)
   }
 };

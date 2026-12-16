@@ -426,6 +426,8 @@ WORDS.bark = {
     sa: "plain",
     mga: "rusko",
     ota: "kapik",
+    och: "plain",
+    vi_han: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -811,5 +813,7 @@ WORDS.bark = {
     sa: ["वल्कलम्", "ʋɐlkɐlɐm"],  // Monier-Williams Sanskrit-English Dictionary (Cologne MW 2020), p.928 "valkala m. n. (ifc. f(ā).) the bark of a tree, a garment made of bark (worn by ascetics &c.), Yājñ.; MBh. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=valkala&filter=roman&transLit=slp1; IPA: Regular Devanagari reading in the row's own style (ʋ, ɐ, neuter nominative -m as in जलम् dʑɐlɐm)
     mga: ["rúsc", "ruːsk"],  // eDIL entry 35804 rúsc "(British loan-word ...) (a) bark (of a tree or shrub): rusc (leg. rúsc), gl. cortex, Sg. 68 b 15 ... mar ṡeacas rusc ím crand, IT iii 102" https://dil.ie/35804; IPA: Row's regular Middle Irish orthography reading (ú = uː, sc = sk)
     ota: ["قبوق", "kaˈbuk"],  // en.wiktionary قبوق (Ottoman Turkish), which cites Redhouse 1890 p.1433, Meninski col. 3572, Zenker vol.2 p.675 (these were not opened) "{{ota-noun|tr=kabuk}} # shell, bark, crust, skin" https://en.wiktionary.org/wiki/قبوق; IPA: Romanization kabuk read in the row's style (final stress, as قارن kaˈrɯn)
+    och: ["皮", "*m-[p](r)aj"],  // Baxter & Sagart 2014 Old Chinese reconstruction (Wiktionary Module:zh/data/och-pron-BS/皮); meaning from Wiktionary 皮 (樹皮 'bark') "{ "pí", "bje", "*m-[p](r)aj", "skin" } ; 皮: skin; peel; shell; rind ... 樹皮 bark" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/皮; IPA: Baxter–Sagart reconstruction, with the asterisk the row uses. Classical 皮 covers skin, hide and bark
+    vi_han: ["皮", "ɓi˨˩"],  // Từ điển Trần Văn Chánh / Thiều Chửu via hvdic.thivien.net, 皮 bì "Từ điển Trần Văn Chánh ① Da, bì, vỏ, giấy (vải) bọc ngoài ...: 牛皮 Da bò; ... 樹皮 Vỏ cây" https://hvdic.thivien.net/whv/皮; IPA: Same reading bì /ɓi˨˩ that the row already uses for 皮 'skin'
   }
 };

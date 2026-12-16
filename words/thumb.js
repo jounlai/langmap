@@ -789,6 +789,7 @@ WORDS.thumb = {
     kim: "big",
     mdf: "palka",
     nap: "pollex",
+    ko_em: "unknown",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1536,5 +1537,6 @@ WORDS.thumb = {
     kim: ["улуғ эргек", "uluɣ erɡek"],  // fr.wiktionary, pouce (translations) and эргек (Tofa entry) "pouce: {{trad|kim|улуғ эргек}}; эргек (kim, nom): Doigt" https://fr.wiktionary.org/wiki/pouce; IPA: regular Tofa Cyrillic spelling (ғ = /ɣ/), as in the row's суғ /suɣ/; literally 'big finger'
     mdf: ["пяльхкя", "ˈpʲalʲ̥kʲa"],  // ru.wiktionary, пяльхкя (Moksha), via kaikki.org ruwiktionary "пяльхкя (мокшанский), сущ.: большой палец; гипероним: сур" https://ru.wiktionary.org/wiki/пяльхкя; IPA: Moksha orthography: льх = voiceless palatal lateral; я after a soft consonant written /a/ as in the row's тядя /ˈtʲadʲa/; first-syllable stress as in the row
     nap: ["pòllice", "ˈpɔllətʃə"],  // it.wiktionary pollice (Traduzione: nap dito gruosso, pòllice) "{{nap}}: [[dito gruosso]], [[pòllice]]" https://it.wiktionary.org/wiki/pollice; IPA: Neapolitan orthography as in the row: ò = /ɔ/ stressed, ll = geminate, ce = /tʃə/ with the final vowel reduced to ə (stella /ˈstellə/, cènnera /ˈtʃɛnnərə/) [verifier: The word is confirmed. The draft IPA kept the post-tonic vowel as /i/, but the row reduces every unstressed vowel after the stress to ə (àrvero ˈarvərə, fecato ]
+    ko_em: ["엄지가락", "əmdʑiɡaɾak"],  // 우리말어휘역사사전 (kdict.korean.go.kr/history), entry 엄지-가락 "[拇指] 엄지가락. ≪1790 몽어유해 상:12ㄴ≫; 엄지가락 [大指]. ≪1880 한불자전 20≫; 엄지가락 [拇]. ≪1897 한영자전≫ (also 1489 구급간이방언해 1:63ㄱ)" https://kdict.korean.go.kr/history/main/searchResult?searchWord=%ec%97%84%ec%a7%80-%ea%b0%80%eb%9d%bd; IPA: Regular hangul reading in the row's style: intervocalic voicing (dʑ, ɡ) as in the row's 소졋기름 sodʑətk͈iɾɯm, intervocalic ㄹ = ɾ as in 푸르다 pʰuɾɯda
   },
 };

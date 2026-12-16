@@ -465,6 +465,7 @@ WORDS.ice = {
     he_mis: "plain",
     ja_edo: "plain",
     p_ine: "plain",
+    xng: "molsun",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -892,5 +893,6 @@ WORDS.ice = {
     he_mis: ["גליד", "ɡaˈlid"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli and Yerushalmi (via Sefaria lexicon API) "גָּלִיד m. ice-coating on the water. Ohol. VIII, 5. Mikv. VII, 1." https://www.sefaria.org/api/words/גליד; IPA: Vocalized headword גָּלִיד in Jastrow; row's Tiberian-style reading without spirantization of g
     ja_edo: ["氷", "koːɾi"],  // デジタル大辞泉 (kotobank.jp/word/氷) こおり〔こほり〕【氷】, citing 蕪村 ' 歯豁に筆の―を噛む夜哉'; 字通: 和名抄 古保利, 名義抄 コホリ "〘名詞〙① 水がこおったもの。こおり。 / 日本大百科全書: 氷 こおり ice 固体の状態の水" https://kotobank.jp/word/氷; IPA: Reading こおり (hist. こほり with Heian ハ行転呼 to /koːri/ well before Edo); row style ɾ (e.g. 雷 kaminaɾi) [verifier: Word and reading confirmed, but the cited quote is wrong. '〘名詞〙① 水がこおったもの。こおり。' is from the 精選版 日本国語大辞典 entry for ひ【氷】, not こおり, and that entry has no Edo-perio]
     p_ine: ["*h₁eyg-", "h₁ejɡ"],  // English Wiktionary, Reconstruction:Proto-Indo-European/h₁eyg- (cites Pokorny IEW 2:503; Mallory & Adams 1997:126; Kloekhorst 2008; Kroonen 2013:273) "*h₁eyg- (root) 'ice, frost'; alt. *h₁yeg-, *yeg-; derivatives: Hittite e-kán 'ice', Proto-Celtic *yegis 'ice', Proto-Germanic *jekô 'piece of ice'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h₁eyg-; IPA: Reconstruction notation. Written as a root, the same way the row writes snow (*sneygʷʰ- /snejɡʷʰ), with y as j
+    xng: ["ᠮᠥᠯᠰᠦᠨ", "mølsyn"],  // Starostin et al., Mongolian etymology database (StarlingDB / Etymological Dictionary of the Altaic Languages), entry *möl-sü "Proto-Mongolian: *möl-sü ... Meaning: 1 ice 2 hail ... Written Mongolian: mösü(n), mölsü(n) (L 546, 550) ... Middle Mongolian: molsun (HY 1, SH), mulsun (MA)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=ice&method_meaning=substring; IPA: Written-Mongolian spelling mölsün and Middle Mongolian molsun (the HY transcription does not mark ö/ü). Uses the row's ø/y convention (øndeɡen, nidyn).
   }
 };

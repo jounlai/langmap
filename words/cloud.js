@@ -650,6 +650,7 @@ WORDS.cloud = {
     mga: "plain",
     myz: "anan",
     kaw: "plain",
+    xng: "plain",
   },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
@@ -1279,5 +1280,6 @@ WORDS.cloud = {
     mga: ["nél", "nʲeːl"],  // en.wiktionary Old Irish nél (references Thurneysen p. 79; eDIL 33060); Old Irish line in the translation tables "nél (Old Irish) noun m: cloud; IPA /ˈn̠ʲeːl/; descendants Irish néal, Manx neeal, Scottish Gaelic neul" https://en.wiktionary.org/wiki/nél; IPA: IPA from the source, palatal marks simplified the way the row does (tʲenʲe)
     myz: ["ࡀࡍࡀࡍࡀ", "anana"],  // en.wiktionary Classical Mandaic ࡀࡍࡀࡍࡀ "ࡀࡍࡀࡍࡀ (tr. anana) noun: cloud; female consort of an uthra in Mandaeism; wife (figurative)" https://en.wiktionary.org/wiki/ࡀࡍࡀࡍࡀ; IPA: Transliteration anana from the source, in the row's style
     kaw: ["ꦄꦩ꧀ꦧꦸꦤ꧀", "ambun"],  // Wiktionary (en) 'ambun', Old Javanese section, citing Zoetmulder 1982 Old Javanese–English Dictionary; read via kaikki.org wiktextract "Old Javanese ... Inherited from Proto-Malayo-Polynesian *ambun ... IPA /am.bun/ ... Noun: cloud. Synonyms: abhra, ambuda, ... ghana, hima, ... megha ... Further reading: Zoetmulder 1982" https://en.wiktionary.org/wiki/ambun; IPA: IPA /am.bun/ is stated in the entry. Javanese-script spelling follows the row's pattern (ꦄ initial a, pangkon for closed syllables, as in ꦄꦒ꧀ꦤꦶ agni).
+    xng: ["ᠡᠭᠦᠯᠡᠨ", "eylen"],  // Nugteren 2011, Mongolic Phonology and the Qinghai-Gansu Languages (LOT 289), Comparative Supplement s.v. *eülen "*eülen 'cloud'. ... MMo SH e'ule(n) H47, HY e'ülen M56, Muq e'ülen P168a, ü:len P383a ... WM egüle(n) L300b." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: MMo e'ülen in the row's conventions. ü is y (ᠨᠢᠳᠦᠨ /nidyn). The hiatus mark ' is dropped (ba'asun becomes ᠪᠠᠭᠠᠰᠤᠨ /baasun; ᠲᠡᠮᠡᠭᠡᠨ /temeen). The surface uses the Uyghur-Mongolian spelling, as in the row's other cells.
   }
 };

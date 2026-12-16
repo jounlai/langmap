@@ -511,6 +511,8 @@ WORDS.hear = {
     ota: "esit",
     he_mis: "samaa",
     kaw: "deger",
+    xng: "plain",
+    myz: "samaa",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -992,5 +994,7 @@ WORDS.hear = {
     ota: ["ایشیتمك", "iʃitˈmek"],  // en.wiktionary Turkish işitmek, etymology "Inherited from Ottoman Turkish ایشیتمك (işitmek) … to hear, to perceive sounds through the ear" https://en.wiktionary.org/wiki/işitmek; IPA: The row's verb pattern (ایچمك itʃˈmek)
     he_mis: ["שומע", "ʃomeaʕ"],  // Mishnah Rosh Hashanah 3:7 (vocalised text, he.wikisource) "אִם קוֹל שׁוֹפָר שָׁמַע, יָצָא … וְשָׁמַע קוֹל שׁוֹפָר אוֹ קוֹל מְגִלָּה" https://he.wikisource.org/wiki/משנה_ראש_השנה_ג_ז; IPA: The verb שמע 'hear' is attested here. The surface is the Qal participle שׁוֹמֵעַ, built by rule to match the row's participle citation form (שותה ʃote); the participle itself is not in the quote
     kaw: ["ꦫꦸꦔꦸ", "ruŋu"],  // English Wiktionary, Old Javanese ruṅu (via kaikki.org Old Javanese extract) "ruṅu verb /ru.ŋu/ :: to hear; from Proto-Malayo-Polynesian *dəŋəR; alt. forms ḍĕṅö, rĕṅö" https://en.wiktionary.org/wiki/ruṅu; IPA: Wiktionary IPA /ru.ŋu/. Written in Javanese script by the regular rule (ra-suku nga-suku)
+    xng: ["ᠰᠣᠨᠣᠰ", "sonos"],  // 華夷譯語 (Hua-Yi yiyu, 1389, Sino-Mongol glossary by Huo Yuanjie), 人事門, zh.wikisource "聽 莎那思" https://zh.wikisource.org/wiki/華夷譯語; IPA: The Chinese transcription 莎那思 reads so-na-s = Middle Mongol sonos- 'hear'. Written as a verb stem in Uyghur-Mongol script, like the row's eat ᠢᠳᠡ/ide and sleep ᠤᠨᠲᠠ/unta
+    myz: ["ࡔࡌࡀ", "ʃma"],  // Comprehensive Aramaic Lexicon (CAL), entry šmˁ (a/a[u]) vb. 'to hear' (sense 1 Common Aramaic; C-stem labelled Man) "šmˁ (a/a[u]) vb. to hear ... 1 to hear (w. d.o. or b_) something Common Aramaic ... (1) to summon with an announcement Syr, Man" https://cal.huc.edu/oneentry.php?lemma=%24m%28%20V&cits=all; IPA: Perfect 3ms šmaʕ. Mandaic loses final ʿ and writes final -a with ࡀ, as in the row's drink ࡔࡕࡀ/ʃta and in Wiktionary's Mandaic ࡔࡅࡁࡀ 'seven' (root šbʿ). This gives ࡔࡌࡀ šma. Weaker than the other cells: CAL does not print the Mandaic spelling for this verb
   }
 };

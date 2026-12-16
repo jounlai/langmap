@@ -456,6 +456,7 @@ WORDS.full = {
     ar_qur: "plain",
     ota: "tolu",
     kaw: "penuq",
+    xum: "plhnos",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -869,5 +870,6 @@ WORDS.full = {
     ar_qur: ["دهاق", "dihaːq"],  // Quranic Arabic Corpus, root د ه ق "Adjective (78:34:2) dihāqan full وَكَأْسًا دِهَاقًا" https://corpus.quran.com/qurandictionary.jsp?q=dhq; IPA: Vocalised dihāq(an), citation form without tanwīn. It is the only Quranic adjective for 'full' (مَلْآن does not occur; ملأ appears only as a verb)
     ota: ["طولو", "doˈlu"],  // en.wiktionary Turkish dolu, etymology "From Ottoman Turkish طولو (dolu), from Proto-Turkic *tōlu … # full" https://en.wiktionary.org/wiki/dolu; IPA: ط read d word-initially, as in the row's طاغ daʁ; final stress like بیوك beˈjyk
     kaw: ["ꦥꦼꦤꦸꦃ", "pənuh"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1341:7; ACD Old Javanese penuh (zoetmulder1982) "pĕnuh 1341:7 1. full 2. filling, filling all; complete in number; in masses, in droves" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=pĕnuh; IPA: ĕ = ə (pepet ꦼ), final h written with wignyan ꦃ, as in the row's ꦭꦼꦩꦃ ləmah
+    xum: ["plener", "ˈplener"],  // IE-CoR, Umbrian, lexeme 132-62-1 "Lexeme: plener Language: Umbrian Meaning: full Cognate Set: *pleh₁- ... Notes: Latin script: plener (abl.pl.n., VIIa 21, 34). Possibly also Paleo-Umbrian: pleno (nom./acc.pl.n.? Um 12-15), but context unclear." https://iecor.clld.org/values/132-62-1; IPA: Read from the spelling with initial stress, as this row does (matrer /ˈmatrer/). The attested form is an ablative plural; the row already shows inflected attested forms (matrer, persi, frif).
   }
 };

@@ -476,6 +476,7 @@ WORDS.dig = {
     och: "plain",
     vi_han: "plain",
     p_ine: "fodere",
+    peo: "kanhati",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -920,5 +921,6 @@ WORDS.dig = {
     och: ["掘", "*[ɡ]ut"],  // Baxter & Sagart 2014 Old Chinese reconstruction (as given on the Wiktionary 掘 page) "Old Chinese (Baxter–Sagart 2014): *[ɡ]ut, *[ɡ]ot; MC gjut; 'to dig; to excavate'" https://en.wiktionary.org/wiki/掘; IPA: Baxter–Sagart notation with asterisk and brackets, as the row uses (e.g. 鳥 *tˤiwʔ). The 物-rhyme reading *[ɡ]ut was chosen.
     vi_han: ["掘", "kwət˨˩"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) "Âm Hán Việt: quật. Ðào, như quật địa 掘地 đào đất, quật tỉnh 掘井 đào giếng." https://hvdic.thivien.net/whv/掘; IPA: Reading quật (nặng tone, checked syllable). Written ˨˩ like the row's other checked nặng syllables (食 thực tʰɨk˨˩, 蜜 mật mət˨˩).
     p_ine: ["*bʰedʰh₂-", "bʰedʰh₂"],  // Mallory & Adams 2006, p. 372, and Pokorny IEW 113–114 (as cited on the Wiktionary PIE root page) "*bʰedʰ- ... alternative reconstruction of *bʰedʰh₂- 'to pierce, dig, burrow' [refs: HCHIEL 2249; Mallory 2006: 372; IEW 1. bhedh- 113-114]" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/bʰedʰ-; IPA: A reconstruction written in the row's verb-root style (*h₁ed- /h₁ed): the root without its hyphen.
+    peo: ["𐎠𐎣𐎴𐎡𐎹", "akanija"],  // IE-CoR (Heggarty et al.), Old Persian, meaning 'dig', form 131-29-1 "Old Persian | dig | akaniya | a-kanii̯a | 𐎠𐎣𐎴𐎡𐎹" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription a-kanii̯a written in the row's style. Attested finite form ('was dug', DSf) of kan- 'dig', like the row's kill 𐎠𐎩 aja
   }
 };

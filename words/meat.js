@@ -638,6 +638,8 @@ WORDS.meat = {
     mga: "feoil",
     tpn: "plain",
     xum: "plain",
+    oar: "basar",
+    myz: "basar",
   },
   family2: {
     tl: "caro",
@@ -1256,5 +1258,7 @@ WORDS.meat = {
     mga: ["feóil", "fʲoːlʲ"],  // eDIL, entry 21641 feóil "feóil n i, f. ... Flesh, both of living and dead bodies, often of meat" https://dil.ie/; IPA: Regular orthography: f before slender eó is fʲ, as in the row's fer /fʲer/; ó is oː; final il is lʲ.
     tpn: ["oʼo", "ɔˈʔɔ"],  // en.wiktionary Old Tupi o'o (kaikki dump; after Navarro's Dicionário de tupi antigo) "o'o noun [to'o] /ɔˈʔɔ/ | meat; flesh (muscle tissue of an animal)"; IPA: Wiktionary IPA /ɔˈʔɔ/; apostrophe written ʼ as in the row (kaʼi, nheʼã)
     xum: ["pelmner", "ˈpelmner"],  // en.wiktionary Umbrian pelmner (kaikki dump) "pelmner noun | meat. Perhaps inherited from Proto-Italic *pelp-m(e)n-. Compare Latin pulmentum and Latin pulpa"; IPA: Transliteration read by the row's rules, initial stress. An attested genitive, like the row's matrer
+    oar: ["בשר", "bəsar"],  // Comprehensive Aramaic Lexicon (CAL), lemma bsr, bsrˀ n.m. 'flesh', citing Dan 7:5 "bsr, bsrˀ (bsar, besrā) n.m. flesh ... Dan 7:5 קוּמִי אֲכֻלִי בְּשַׂר שַׂגִּיא qûmiy ˀəaḵuliy bəśar śagiyˀ ['arise, eat much flesh']" https://cal.huc.edu/oneentry.php?lemma=bsr%20N&cits=all; IPA: Tiberian vocalization בְּשַׂר bəśar of the cited Biblical Aramaic verse (CAL); ś written as s, matching the row's sahr for שהר and səpar for ספר
+    myz: ["ࡁࡉࡎࡓࡀ", "bisra"],  // Comprehensive Aramaic Lexicon (CAL), lemma bsr 'flesh', Mandaic citation DSumqa 34; English Wiktionary ࡁࡉࡎࡓࡀ (Classical Mandaic) as second source "CAL: DSumqa 34 ugilda ubisra ugirmia ugiada : the skin and flesh and bones and sinews. Wiktionary: ࡁࡉࡎࡓࡀ tr=bisra — flesh, meat" https://cal.huc.edu/oneentry.php?lemma=bsr%20N&cits=all; IPA: Standard Mandaic transliteration bisra (CAL, Wiktionary), in the row's style (ࡌࡉࡀ /mia, ࡍࡅࡓࡀ /nura)
   }
 };

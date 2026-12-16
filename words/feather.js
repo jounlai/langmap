@@ -531,6 +531,7 @@ WORDS.feather = {
     he_mis: "plain",
     mga: "pluma",
     kaw: "bulu",
+    xng: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1034,5 +1035,6 @@ WORDS.feather = {
     he_mis: ["נוצה", "noˈsˤa"],  // Jastrow Dictionary s.v. נוֹצָה (Sefaria): 'feathers, down. Ḥull. III, 4 … Zeb. VI, 5'; Klein נוֹצָה 'feather' "נוֹצָה … feathers, down. Ḥull. III, 4 אם נטלה הנ׳ if the down is lost …; Zeb. VI, 5 והסיר את המוראה ואת הנ׳" https://www.sefaria.org/Jastrow; IPA: Vocalised headword נוֹצָה, final stress as the row marks it (boˈrit) [verifier: Word and meaning confirmed in Mishnah citations. The row writes צ as sˤ (ʕesˤem, besˤa, sˤaˈhov), not ts, so the IPA is corrected to noˈsˤa.]
     mga: ["clúm", "kluːβ̃"],  // en.wiktionary Old Irish clúm (citing eDIL 'clúm, clúim' 9680) "clúm noun f: (collective) feathers, plumage; fur, hair (of an animal); from Latin plūma; IPA /ˈkluːβ̃/; descendants ga clúmh, gd clòimh" https://en.wiktionary.org/wiki/clúm; IPA: IPA from the source
     kaw: ["ꦮꦸꦭꦸ", "wulu"],  // en.wiktionary Old Javanese wulu (Old Javanese is also listed in the 'hair' translation table) "wulu (Old Javanese) noun: hair; feather; from Proto-Austronesian *bulu, cf. Malay bulu" https://en.wiktionary.org/wiki/wulu; IPA: Romanised wulu written in Javanese script with the row's regular transliteration (ꦮꦫꦶꦃ warih)
+    xng: ["ᠥᠳᠦᠨ", "ødyn"],  // Starostin-Dybo-Mudrak, Mongolian etymology database (StarLing monget) "Proto-Mongolian: *hödü — Meaning: feather — Written Mongolian: ödü — Middle Mongolian: odun (HY 15, SH), odon (IM), udun (LH), hudun (MA) — Khalkha: öd(ön)"; IPA: Middle Mongolian odun (SH/HY) in the Written Mongolian front-vowel reading ödün, with ö → ø and ü → y as in the row (ᠥᠨᠳᠡᠭᠡᠨ /øndeɡen/, ᠨᠢᠳᠦᠨ /nidyn/).
   }
 };

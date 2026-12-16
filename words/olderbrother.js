@@ -926,6 +926,13 @@ WORDS.olderbrother = {
     en_ph: "plain",
     sq: "plain",
     ptrk: "age",
+    rm: "plain",
+    vo: "plain",
+    mwl: "plain",
+    cbk: "plain",
+    gcf: "plain",
+    ssw: "plain",
+    yai: "age",
   },
   routes: {
     age: {"color":"#db2777","emoji":"👆","en":"a word just for an older brother","ja":"兄だけを指す語","ko":"형만 가리키는 낱말","zh":"专指哥哥的词","yue":"專指哥哥嘅詞","vi":"từ riêng cho anh","th":"คำเฉพาะสำหรับพี่ชาย","id":"kata khusus untuk kakak","hi":"बड़े भाई का अलग शब्द","de":"eigenes Wort für den älteren Bruder","fr":"un mot propre au frère aîné","it":"una parola solo per il fratello maggiore","es":"una palabra solo para el hermano mayor","pt":"uma palavra só para o irmão mais velho","ru":"отдельное слово для старшего брата","uk":"окреме слово для старшого брата","ar":"كلمة خاصة بالأخ الأكبر","he":"מילה מיוחדת לאח הגדול","sw":"neno maalum kwa kaka mkubwa"},
@@ -1793,5 +1800,12 @@ WORDS.olderbrother = {
     en_ph: ["brother", "ˈbɹʌdɚ"],  // Older and younger brothers are both just brother (Wiktionary brother); IPA from the row's own cells (feather ˈfɛdɚ, grandmother ˈɡɹænmʌdɚ, blood blʌd).
     sq: ["vëlla", "vəˈɫa"],  // Albanian entry vëlla /vəˈɫa/ 'brother', from Proto-Albanian *swelaudā; en.Wiktionary 'older brother' has no Albanian, and the standard language uses vëlla (cf. row de Bruder, ru брат); Wiktionary also has bac [bat͡s] 'elder brother; uncle' and colloquial lalë 'older male relative', not taken as the standard word
     ptrk: ["*āka", "aːka"],  // Starostin, Dybo & Mudrak, Etymological Dictionary of the Altaic Languages: Turkic etymology database (StarLing turcet) "Proto-Turkic: *(i)āka ... Meaning: 1 elder brother; elder uncle; father; grandfather 2 respectful address 3 elder ... Old Turkic: aqa" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=elder+brother&method_meaning=substring; IPA: Reconstruction notation; EDAL writes *(i)āka with an optional i- prefix, which is left out of the cell
+    rm: ["frar", "frar"],  // English Wiktionary frar (Romansh), labelled Rumantsch Grischun/Sursilvan/Sutsilvan/Surmiran/Vallader; brother translation table also gives Romansh frar "frar ... # (Rumantsch Grischun, Sursilvan, Sutsilvan, Surmiran, Vallader) brother; alt. frer (Puter)" https://en.wiktionary.org/wiki/frar; IPA: Regular Rumantsch Grischun spelling: f-r-a-r read /frar/, like the row's aua /awa
+    vo: ["blod", "blod"],  // English Wiktionary blod (Volapük), with quotations from Arie de Jong, Leerboek der Wereldtaal (1932) "IPA [blod] ... brother ... 'Blod mena at binom sudik.' — The brother of this man is deaf (de Jong 1932, p. 15)" https://en.wiktionary.org/wiki/blod; IPA: IPA [blod] stated on the page
+    mwl: ["armano", "ɐɾˈmanu"],  // English Wiktionary armano (Mirandese); brother translation table: Mirandese armano "armano ... From Old Leonese ermano, from Latin germānus ... # brother; related: armana" https://en.wiktionary.org/wiki/armano; IPA: Mirandese spelling rules as the row uses them: unstressed a → ɐ, final o → u (fuogo /ˈfwoɣu), stress on the penult
+    cbk: ["hermano", "eɾˈmano"],  // English Wiktionary hermano (Chavacano), {{cbk-IPA}} pronunciation module, hyphenation her-ma-no "Chavacano ... Inherited from Spanish hermano (brother) ... # brother (male sibling)" https://en.wiktionary.org/wiki/hermano; IPA: Chavacano IPA module on the page (silent h, tap r, penult stress), in the row's style (agua /ˈaɡwa)
+    gcf: ["frè", "fʁɛ"],  // English Wiktionary frè (Antillean Creole), citing Tourneux & Barbotin 1990 p. 142, Pinalie 2009 p. 147, Barbotin p. 96 "frè ... From French frère ... # brother ... References: Tourneux and Barbotin 1990, page 142" https://en.wiktionary.org/wiki/frè; IPA: Phonemic GEREC spelling the row uses (difé /dife): è = ɛ, r before a vowel = ʁ
+    ssw: ["bhuti", "bʱuti"],  // English Wiktionary bhuti (Swazi), {{ss-noun|bhutí|1a|2a|bóbhutí}} 'brother' "{{ss-noun|bhutí|1a|2a|bóbhutí}} # brother" https://en.wiktionary.org/wiki/bhuti; IPA: Nguni spelling: bh = plain /b/ (b alone is implosive), other letters regular. Tone left unmarked, as in the row (emanti /emanti) [verifier: The word is confirmed: the Swazi entry has '# brother'. The IPA is wrong for this row, though. The row writes bh as bʱ (sibhakabhaka sibʱakabʱaka, libhele libʱe]
+    yai: ["aka", "aˈka"],  // English Wiktionary ака (Yaghnobi), citing Andreev & Peshchereva's Yaghnobi texts and dictionary; brother translation table: Yaghnobi ако '(older brother)' "ака ... # (older) brother ... References: R:yai:Andreev; translation table: Yaghnobi: буродар, ако (older brother), вирот (younger brother)" IPA: Cyrillic ака written in the row's Latin transliteration, with final stress as in the row's ocha /oˈtʃa. Stress comes from regular Yaghnobi noun stress, not from a stated transcription (verifier should check)
   },
 };

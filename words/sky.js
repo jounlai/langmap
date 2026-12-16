@@ -592,6 +592,8 @@ WORDS.sky = {
     mga: "nebhos",
     myz: "samay",
     kaw: "langic",
+    xlu: "nebhos",
+    pzh: "plain",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1154,5 +1156,7 @@ WORDS.sky = {
     mga: ["nem", "nʲeβ̃"],  // en.wiktionary Old Irish nem (Wb. 6c9, 22b23 quotations) "nem noun n: heaven; sky; radiance; IPA /ˈn̠ʲeβ̃/; descendants ga neamh, gv niau, gd nèamh" https://en.wiktionary.org/wiki/nem; IPA: IPA from the source's Old Irish section
     myz: ["ࡔࡅࡌࡉࡀ", "ʃumia"],  // en.wiktionary Classical Mandaic ࡔࡅࡌࡉࡀ "ࡔࡅࡌࡉࡀ (tr. šumia) noun: heaven, heavens; sky" https://en.wiktionary.org/wiki/ࡔࡅࡌࡉࡀ; IPA: Transliteration šumia from the source, in the row's style (ࡔࡀࡌࡉࡔ ʃamiʃ, ࡌࡉࡀ mia)
     kaw: ["ꦭꦔꦶꦠ꧀", "laŋit"],  // en.wiktionary Old Javanese 'laṅit' (kaikki dump) "laṅit noun | sky"; IPA: Regular Old Javanese spelling (ṅ = ŋ), in the row's plain phonemic style. The modern-looking Wiktionary IPA /ˈlɑːŋɪt̚/ was not used
+    xlu: ["tappaš-", "ˈtapːas"],  // eDiAna (LMU Munich), lemma 1729 tappaš- / /tiPas-/; second source IE-CoR, Luvian 'sky' "eDiAna 1729: Cuneiform Luwian tappaš- 'sky, heaven'; Hieroglyphic Luwian /tiPas-/, ("CAELUM")ti-pa-sá 'sky', attested 64 times (Karkamiš, Amuq, Tell Ahmar...). IE-CoR: xlu sky | tappaš- | native ta-ap-pa-aš-ša (CL)" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=1729; IPA: Cuneiform spelling ta-ap-pa-aš-ša: the -pp- geminate is written as ː and š is read /s/. This follows the row's own transliteration style (wanatti- /ˈwanatːi/). The stem is cited with a hyphen as in the row's wanatti-.
+    pzh: ["kawas", "kawas"],  // Austronesian Comparative Dictionary (ACD, Blust & Trussel), Pazeh form from Ferrell 1968 "Pazeh | kawas | year; sky, heaven | ferrell1968" https://acd.clld.org/; IPA: Plain Pazeh letters read one-to-one, as the row reads its unmarked cells (busubut /busubut/, padalak /padalak/).
   }
 };

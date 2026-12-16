@@ -561,6 +561,8 @@ WORDS.see = {
     mga: "plain",
     he_mis: "rai",
     kaw: "plain",
+    peo: "plain",
+    bzg: "kita",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1101,5 +1103,7 @@ WORDS.see = {
     mga: ["ad-cí", "aðˈkʲiː"],  // eDIL, ad-cí "ad-cí v. sees. Frequ. (outside O. Ir. Glosses) at-c(h)í with meaningless infix. pron." https://dil.ie/391; IPA: Standard Old Irish values (preverb ad = að, stress on the verbal root cí = kʲiː)
     he_mis: ["רואה", "roʔe"],  // Mishnah, Berakhot 9:1 and Yoma 7:2 (Mechon Mamre) "הרואה מקום שנעשו בו ניסים לישראל (Berakhot 9:1); הרואה כוהן גדול כשהוא קורא, אינו רואה פר ושעיר הנשרפים (Yoma 7:2)" https://mechon-mamre.org/b/h/h11.htm; IPA: Participle in the row's style (cf. שותה ʃote)
     kaw: ["ꦠꦺꦴꦤ꧀", "ton"],  // English Wiktionary, Old Javanese ton (via kaikki.org Old Javanese extract) "ton verb /ton/ :: to see | to look (alt. twan; cognate of Indonesian tonton)" https://en.wiktionary.org/wiki/ton; IPA: Wiktionary IPA /ton/. Written in Javanese script by the regular rule (ta + taling-tarung + na + pangkon), as the row does
+    peo: ["𐎺𐎡𐎴𐎠𐏃𐎹", "vainaːhi"],  // Behistun inscription DB IV 70 and 73 (Old Persian text, Livius transliteration after King/Thompson; Kent's lexicon has vain- 'see') "tuvam kâ hya aparam imâm dipim vainâhy … 'You who shall hereafter see this tablet'; yadiy imâm dipim vainâhy imaivâ patikarâ 'If you shall behold this inscription or these sculptures'" https://livius.org/sources/content/behistun-persian-text/behistun-t-40; IPA: Standard transliteration vaināhy (v-i-n-a-h-y = 𐎺𐎡𐎴𐎠𐏃𐎹). An attested inflected form (2sg subjunctive), like the row's existing give = dadaːtuv. Final -hy read as -hi
+    bzg: ["mita", "mita"],  // ACD (Austronesian Comparative Dictionary), Favorlang/Babuza entry in cognate set 8532 (PAn *kita 'see') "Favorlang/Babuza m-ita 'to see' (Atayal m-ita 'to see, to look upon', Egerod 1980, same set)" https://acd.clld.org/; IPA: Read from the regular orthography the row already uses for m-prefixed verbs (micham /mitʃam, summara /sumːara). The hyphen is only ACD's morpheme break
   }
 };

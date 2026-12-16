@@ -910,6 +910,8 @@ WORDS.wheel = {
     rad: "plain",
     vmf: "rathan",
     adi: "plain",
+    ojp: "lun",
+    pmng: "plain",
   },
   routes: {
     kwekwlos: {"color":"#2563eb","emoji":"🎡","en":"Proto-Indo-European *kʷékʷlos (wheel, चक्र, چرخ)","ja":"インド・ヨーロッパ祖語 *kʷékʷlos (wheel, चक्र, چرخ)","ko":"인도유럽 조어 *kʷékʷlos (wheel, चक्र, چرخ)","zh":"原始印欧语 *kʷékʷlos (wheel, चक्र, چرخ)","yue":"原始印歐語 *kʷékʷlos (wheel, चक्र, چرخ)","vi":"tiếng Ấn-Âu nguyên thủy *kʷékʷlos (wheel, चक्र, چرخ)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷékʷlos (wheel, चक्र, چرخ)","id":"Proto-Indo-Eropa *kʷékʷlos (wheel, चक्र, چرخ)","hi":"आदि-भारोपीय *kʷékʷlos (wheel, चक्र, چرخ)","de":"urindogermanisch *kʷékʷlos (wheel, चक्र, چرخ)","fr":"le proto-indo-européen *kʷékʷlos (wheel, चक्र, چرخ)","it":"il protoindoeuropeo *kʷékʷlos (wheel, चक्र, چرخ)","es":"el protoindoeuropeo *kʷékʷlos (wheel, चक्र, چرخ)","pt":"o proto-indo-europeu *kʷékʷlos (wheel, चक्र, چرخ)","ru":"праиндоевропейское *kʷékʷlos (wheel, चक्र, چرخ)","uk":"праіндоєвропейське *kʷékʷlos (wheel, चक्र, چرخ)","ar":"الهندية الأوروبية الأم *kʷékʷlos (wheel، चक्र، چرخ)","he":"הפרוטו-הודו-אירופית *kʷékʷlos (wheel, चक्र, چرخ)","sw":"Kiindo-Ulaya asilia *kʷékʷlos (wheel, चक्र, چرخ)"},
@@ -1883,5 +1885,7 @@ WORDS.wheel = {
     rad: ["pông", "poːŋ"],  // Tharp & Buon-ya 1980, A Rhade-English dictionary (PL C-58), https://openresearch-repository.anu.edu.au/bitstream/1885/14.
     vmf: ["Rad", "raːd"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     adi: ["kelong", "keloŋ"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
+    ojp: ["輪", "wa"],  // Starostin, Japanese etymology database (StarLing, japet; Starostin-Dybo-Mudrak EDAL / JLTT 567) "Proto-Japanese: *bà — Meaning: wheel (колесо) — Old Japanese: wa — Middle Japanese: wà — Tokyo: wá"; IPA: Old Japanese romanisation wa as given in the source; the row writes plain phonemic forms (midu, papa).
+    pmng: ["*kürdün", "kyrdyn"],  // Starostin-Dybo-Mudrak, Mongolian etymology database (StarLing monget) "Proto-Mongolian: *kür-dün — Meaning: wheel — Written Mongolian: kürdü(n) (L 504) — Middle Mongolian: gurdun (HY 17), gurdu(n) (SH) — Ordos: kürdü — Dagur: kurde"; IPA: Turned into IPA by the row's rule ü → y (*kümün /kymyn/, *nidün /nidyn/). The morpheme hyphen is removed, as in the row's other entries.
   }
 };

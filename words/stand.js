@@ -504,6 +504,10 @@ WORDS.stand = {
     oar: "plain",
     myz: "plain",
     ar_qur: "plain",
+    xlu: "steh",
+    xpr: "steh",
+    peo: "steh",
+    xum: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -965,5 +969,9 @@ WORDS.stand = {
     oar: ["קם", "qaːm"],  // CAL, qwm vb. 'to rise; to stand; to last' — Zakkur a3 (Old Aramaic) "qwm (a/u) vb. to rise; to stand; to last ... (1) to be present OA ... Zak.a3: wqm | ˁmy | whmlkny | bˁlšm[yn : Belshamain stood (with me)" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: perfect 3ms of hollow root, CAL vocalization qām
     myz: ["ࡒࡀࡌ", "qam"],  // CAL, qwm vb. — Mandaic citations "(3) to rise from sleep, wake up Qumran, Syr, JBA, Man ... JohnBook 54:10: qam ˁudnai mn mišma : my ears stopped hearing ... (1) to be stuck, stay in one place, remain ... Man" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: Mandaic perfect 3ms qam, same pattern as row's say ࡀࡌࡀࡓ amar
     ar_qur: ["قام", "qaːma"],  // Quranic Arabic Corpus dictionary, root ق و م (form I verb qāma, 33 times) "33 times as the form I verb qāma (قَامَ) ... (2:20:13) qāmū they stand; (2:275:8) yaqūmu stands" https://corpus.quran.com/qurandictionary.jsp?q=qwm; IPA: Vocalised citation form qāma, the 3sg perfect, like the row's eat أكل /ʔakala/ and drink شرب /ʃariba/
+    xlu: ["tā-", "taː"],  // eDiAna lemma 1401 /ta-(i)/; IE-CoR Luvian 'stand' tā(i)- (CL ta-a-i) "eDiAna 1401: Hieroglyphic Luwian /ta-(i)/, ta-, CRUS 'to (come to) stand'; 3sg pres /tai/ ta-i (SULTANHAN §39). IE-CoR: xlu stand | tā(i)- | ta-a-i (CL), 3.sg.pres.act." https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=1401; IPA: The Cuneiform Luwian plene spelling ta-a-i shows a long vowel, given as /taː/ (IE-CoR tā(i)-). This is a stem cell, as for sit: no infinitive is attested.
+    xpr: ["īšt-", "iːʃt"],  // IE-CoR, Parthian, meaning 'stand' "xpr stand | īštēd | phonemic iːʃteːd | native ʿštyd | AF ʿyšt-, past ʿ(y)štʾd- (Durkin-Meisterernst 2004: 94 reads išt-/ēšt-)" https://iecor.clld.org/; IPA: IE-CoR phonemic /iːʃteːd/ with the 3sg ending removed. Durkin-Meisterernst reads the vowel as išt-/ēšt-, so its length is a reading choice; IE-CoR's reading is followed here.
+    peo: ["𐏃𐏁𐎫", "hiʃta"],  // IE-CoR, Old Persian, meaning 'stand' (Kent-based data) "peo stand | hišta | phonemic hiʃta | native 𐏃𐏁𐎫 | The word 𐏃𐏁𐎫𐎫𐎹 : <hštty> is commonly read as 3pl. hištanti" https://iecor.clld.org/; IPA: IE-CoR gives the phonemic form /hiʃta/ and the cuneiform spelling 𐏃𐏁𐎫. The cell stays in Old Persian cuneiform like the row's other cells (give=𐎭𐎭𐎠𐎬𐎢𐎺).
+    xum: ["stahitu", "ˈstahitu"],  // IE-CoR, Umbrian, meaning 'stand' "xum stand | stahu | Native script: staheren (3.pl.fut., Ib 19), Latin script: stahitu (3.sg.imptv., VIb 56), stahituto (3.pl.imptv., VIb 53)" https://iecor.clld.org/; IPA: The 3sg future imperative stahitu was chosen to match the row's titu, and it is read letter by letter as the row does. Caveat: intervocalic Umbrian h may only mark a hiatus or a long vowel.
   }
 };

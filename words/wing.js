@@ -531,6 +531,7 @@ WORDS.wing = {
     he_mis: "kanap",
     mga: "plain",
     kaw: "paksa",
+    xlu: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1032,5 +1033,6 @@ WORDS.wing = {
     he_mis: ["כנף", "kaˈnaf"],  // Jastrow Dictionary (Sefaria lexicon), כָּנָף "כָּנָף ... wing, wing-feather. Kel. XVII, 14 ... Ḥull. III, 4 נמרטו כנָפֶיהָ" https://www.sefaria.org/api/words/כנף; IPA: Jastrow's vocalised headword כָּנָף
     mga: ["ette", "ˈetʲe"],  // eDIL (electronic Dictionary of the Irish Language), entry 'ette' (no. 20940), dil.ie "ette n f. ... I A wing, pinion; fin: (a) in lit. sense: ette (gl. pinna) Sg. 67 a 7 ... tennait [ind eóin] a n-ette fria curpu, LU 2281 ... do chroitis [na heóin] a n-eiteda, RC xxvi 140.1" https://dil.ie/; IPA: Regular Old/Middle Irish orthography in the row's own style (usce /ˈusʲkʲe, tene /ˈtʲenʲe): tt between front vowels = palatal /tʲ/, final -e = /e/. Matches Modern Irish eite /ˈɛtʲə/ (Wiktionary: from Old Irish ette). The LU (Lebor na hUidre) citations are from Middle Irish texts.
     kaw: ["ꦥꦏ꧀ꦰ", "pakʂa"],  // Wiktionary (en) 'pakṣa', Old Javanese section (via kaikki.org wiktextract), from Zoetmulder "pakṣa noun: wing | side | half | half of a lunar month | party, section ... Borrowed from Sanskrit पक्ष (pakṣa, 'wing')" https://en.wiktionary.org/wiki/pakṣa; IPA: Regular romanization: ṣ = /ʂ/. The row writes Sanskrit loans the same literal way (agni /aɡni). This is a Sanskrit loan. The native word (h)lar was not found in an opened source, so it is not given.
+    xlu: ["aruti-", "ˈaruti"],  // IE-CoR, Luvian, lexeme 133-199-1 "Lexeme: aruti- Language: Luvian Meaning: wing Cognate Set: *h₂er- [Proto-Indo-European] Romanised orthography: aruti- Native script: a-ru-ta (CL) Notes: Native script form a-ru-ta (CL) is collective plural." https://iecor.clld.org/values/133-199-1; IPA: Read from the Cuneiform Luwian transliteration of the stem, matching this row's other Cuneiform Luwian stems (tummant- /ˈtumːant/, walwi- /ˈwalwi/).
   }
 };

@@ -980,6 +980,7 @@ WORDS.thunder = {
     wym: "thunraz",
     pdc: "thunraz",
     pal: "plain",
+    myz: "raam",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"⚡","en":"a thunder god","ja":"雷の神","ko":"천둥의 신","zh":"雷神","yue":"雷神","vi":"thần sấm","th":"เทพแห่งสายฟ้า","id":"dewa petir","hi":"वज्र-देवता","de":"ein Donnergott","fr":"un dieu du tonnerre","it":"un dio del tuono","es":"un dios del trueno","pt":"um deus do trovão","ru":"бог грома","uk":"бог грому","ar":"إله الرعد","he":"אל הרעם","sw":"mungu wa radi"},
@@ -1927,5 +1928,6 @@ WORDS.thunder = {
     wym: ["dūner", "ˈduːnɐ"],  // pl.wiktionary 'dūner' (język wilamowski), citing Mojmir 1930, A–R p. 103; en.wiktionary 'dūner' (Vilamovian) "dūner … rzeczownik, rodzaj męski: (1.1) grzmot; kolokacje: dūnervater → burza z piorunami; czasownik dūnən. (en.wiktionary: 'rumble (low pitched noise, such as that of thunder)')" https://pl.wiktionary.org/wiki/dūner; IPA: Taken from the spelling, using rules this row already follows: ū = /uː/ (long vowels with a macron, as in knī /kniː/); final -er = /ɐ/ as in faoder /ˈfaɔdɐ/ and yter /ˈɨtɐ/.
     pdc: ["Dunner", "ˈdʊnər"],  // Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), s.v. dunner; de.wiktionary 'Donner', translations (pdc: Dunner) "dunner[*~], m, thunder, vituperative term applied to a person; — uns gewitter, confound it! damn it! G Donner." https://archive.org/details/dictionaryofnone00lamb; IPA: Taken from the spelling, using rules this row already follows: u = /ʊ/ as in Sunn /sʊn/; -er = /ər/ as in Wasser /vasər/ and Fedder /ˈfɛdər/; stress on the first syllable.
     pal: ["𐭢𐭫𐭠𐭭𐭠𐭪", "ɣarraːnaːɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. γarrānāg (English index 'thunder (n.) γarrānāg'); en.wiktionary Persian رعد etymology "Wiktionary: 'Found widely very early on, so that Middle Persian glʾnʾk' (ɣarrānāg, "thunder") is not at all attested in New Persian.' MacKenzie: 'γarrānāg [… | M grnʾg] thunder; γarrānīdan roar, thunder.'" https://en.wiktionary.org/wiki/رعد; IPA: The transcription ɣarrānāg is stated by MacKenzie and Wiktionary. The script is a letter-for-letter rendering of the Pahlavi spelling glʾnʾk' given by Wiktionary (g-l-ʾ-n-ʾ-k) in Inscriptional Pahlavi letters, as the row does elsewhere.
+    myz: ["ࡓࡉࡌࡀ", "rima"],  // Comprehensive Aramaic Lexicon (CAL), entry rˁm, rˁmˀ n.m. 'thunder' (Drower–Macuch ref.) "rˁm, rˁmˀ n.m. thunder ... 1 thunder JLAtg, Syr, JBA, Man, LJLA ... § Form & Usage ▶ JLAtg רעַם, LJLA רעים ; Mand: rima" https://cal.huc.edu/oneentry.php?lemma=r%28m%20N&cits=all; IPA: CAL gives the Mandaic form as rima. Mandaic script spells it r-i-m-a, matching the row's plain-letter IPA (water ࡌࡉࡀ/mia, fire ࡍࡅࡓࡀ/nura)
   },
 };

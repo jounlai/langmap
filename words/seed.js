@@ -477,6 +477,7 @@ WORDS.seed = {
     he_mis: "zara",
     ar_qur: "plain",
     kaw: "bija",
+    oar: "zara",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -918,5 +919,6 @@ WORDS.seed = {
     he_mis: ["זרע", "ˈzeraʕ"],  // Mishnah Kilayim 1:8 (vocalized text, he.wikisource) "אֵין נוֹתְנִין זֶרַע דְּלַעַת לְתוֹךְ הַחַלָּמִית ('one may not put a gourd seed into a mallow')" https://he.wikisource.org/wiki/משנה_כלאים_א_ח; IPA: Vocalized זֶרַע, row convention (ʕ for ע as in עצם ʕesˤem)
     ar_qur: ["حب", "ħabb"],  // Quranic Arabic Corpus dictionary, root ح ب ب (Q 6:95, 2:261, 80:27) "(6:95:4) l-ḥabi (of) the grain إِنَّ اللَّهَ فَالِقُ الْحَبِّ وَالنَّوَىٰ ... (80:27:3) ḥabban grain فَأَنْبَتْنَا فِيهَا حَبًّا" https://corpus.quran.com/qurandictionary.jsp?q=Hbb; IPA: Vocalized Quranic text ḥabb in the row's style (نار naːr, أم ʔumm)
     kaw: ["ꦮꦶꦗꦶ", "widʒi"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2270:11 wiji "wiji 1. seed, kernel; (fig.) kernel, contents, content, substance" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wiji; IPA: Regular reading of the romanized headword (j = dʒ)
+    oar: ["זרע", "zraʕ"],  // Comprehensive Aramaic Lexicon (CAL), lemma zrˁ n.m. 'seed', Common Aramaic "zrˁ, zrˁˀ (zraˁ, zarˁā) n.m. seed ... 1 seed Common Aramaic ... 4QEnastr d 1 I:2 [טל] ומטר מחתין [ע]ל ארעא וזרע" https://cal.huc.edu/oneentry.php?lemma=zr%28%20N&cits=all; IPA: CAL vocalization of the absolute form, zraˁ
   }
 };

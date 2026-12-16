@@ -541,6 +541,12 @@ WORDS.say = {
     kaw: "plain",
     orv: "reti",
     oar: "plain",
+    peo: "plain",
+    xpr: "plain",
+    xum: "dicere",
+    osc: "dicere",
+    gmy: "plain",
+    prg: "plain",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1056,5 +1062,11 @@ WORDS.say = {
     kaw: ["ꦩꦺꦴꦗꦂ", "modʒar"],  // Zoetmulder OJED, ujar 2105:4 "ujar 2105:4 words, speech, talk ... (m)ojar 2105:4.1, (subst.) pojar to say, speak" http://sealang.net/ojed/; IPA: Old Javanese romanization (j = dʒ, as row ɡadʒa); actor-verb form like row amaŋan/aminum
     orv: ["речи", "retʃi"],  // Vasmer, s.v. реку "реку́ речёшь, инф. речи́ ... др.-русск. речи, реку, ст.-слав. решти, рекѫ ... λέγειν" https://lexicography.online/etymology/vasmer/%D1%80/%D1%80%D0%B5%D0%BA%D1%83; IPA: row transliteration style (ч = tʃ as in чьрнъ tʃĭrnŭ)
     oar: ["אמר", "ʔamar"],  // CAL, ˀmr vb. 'to say' — Sefire III a5 (Old Aramaic) "ˀmr (a/a) vb. to say ... Sf.3 a5: wltˀmr lhm šlw ˁl ˀšrkm : you should not say to them: 'stay in your place'" https://cal.huc.edu/oneentry.php?lemma=%29mr%20V&cits=all; IPA: perfect 3ms pattern as row (אכל ʔakal)
+    peo: ["𐎰𐎠𐎫𐎡𐎹", "θaːtij"],  // English Wiktionary (via kaikki.org Old Persian extract), entry 𐎰𐎠𐎫𐎡𐎹, citing Skjærvø (2016) An Introduction to Old Persian "𐎰𐎠𐎫𐎡𐎹 (θ-a-t-i-y /θātiy/) verb: to say, declare. From earlier *θahatiy, from Proto-Iranian *cánhati ... cognate with Sanskrit शंसति. (Bisitun formula 'θātiy Dārayavauš xšāyaθiya' = 'Darius the King says')" https://kaikki.org/dictionary/Old%20Persian/; IPA: Source transcription /θātiy/; length as ː and y as j, the row's style (cf. give 𐎭𐎭𐎠𐎬𐎢𐎺 dadaːtuv). Attested finite form, as the row already uses for kill (aja) and give (dadātuv)
+    xpr: ["wāč-", "waːtʃ"],  // IE-CoR (Heggarty et al.), Parthian, meaning 'say', form 179-134-1 "Parthian | say | wāčēd | u̯aːtʃeːd | wʾcyd | "speak, say", Past wʾxt /wāxt-/" https://iecor.clld.org/; IPA: Present stem taken from IE-CoR's phonemic form u̯aːtʃeːd, in the row's verb-stem style (eat āxwar- /aːxwar/, drink pī- /piː/, kill ōžan- /oːʒan/)
+    xum: ["teitu", "ˈteitu"],  // English Wiktionary (via kaikki.org Umbrian extract), entry 𐌕𐌄𐌉𐌕𐌖; IE-CoR Umbrian 'say' 132-134-1 "𐌕𐌄𐌉𐌕𐌖 (teitu) verb: to say, declare, pronounce. From Proto-Italic *deikō. Tables of Iguvium IIb 26 '...tiu:puni:tiu:vinu: teitu' = 'They shall say, "(I invoke) thee with mead..."'. IE-CoR: 'Native script: teitu (3.sg.imp" https://kaikki.org/dictionary/Umbrian/; IPA: Romanization of the native-script form read letter for letter, as the row does for give titu /ˈtitu/. Attested imperative, like the row's titu
+    osc: ["deíkum", "deikum"],  // IE-CoR (Heggarty et al.), Oscan, meaning 'say', form 130-134-1 "Oscan | say | deíkum | Native script: deíkum (pres.inf., Cp 36). Latin script: deicum (pres. inf., TB 10), deicans, dicust" https://iecor.clld.org/; IPA: Read letter for letter as the row does (maatreís /maːtreis/, edum /edum/). Present infinitive, like the row's eat edum
+    gmy: ["𐀞𐀯", "pʰaːsi"],  // IE-CoR (Heggarty et al.), Mycenaean Greek, meaning 'say', form 173-134-1 "Greek: Mycenaean | say | pa-si | pʰaːsí | 𐀞𐀯 | 3.sg.pres.act. in PY Ep 704.5 (Dor. φᾱσί, Hom. φησί)" https://iecor.clld.org/; IPA: IE-CoR phonemic pʰaːsí, accent dropped to match the row (give 𐀇𐀈𐀯 didɔːsi). Attested 3sg like the row's give
+    prg: ["billīt", "biliːt"],  // IE-CoR (Heggarty et al.), Old Prussian, meaning 'say', form 108-134-2 "Old Prussian | say | billīt (also listed: gerdaut)" https://iecor.clld.org/; IPA: Regular Old Prussian spelling in the row's style: ī = iː, double consonant as single, as in eat īst /iːst/ and water panno /ˈpano/. Infinitive like the row's īst and dāt
   }
 };

@@ -615,6 +615,9 @@ WORDS.what = {
     mga: "kwid",
     kaw: "apa",
     ja_edo: "nani",
+    osc: "kwid",
+    xpr: "kwid",
+    pzh: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1195,5 +1198,8 @@ WORDS.what = {
     mga: ["cid", "kʲið"],  // en.wiktionary cid (Old Irish entry, with Middle Irish-period citation from the Book of Leinster); descendants Irish cad, Scottish Gaelic ciod "cid (interrogative) what? — 'Ceist, cid do·gén-sa?' olsé ria máthair (Táin Bó Fraích, in Book of Leinster) 'Question: what will I do?'; IPA /kʲið/" https://en.wiktionary.org/wiki/cid; IPA: IPA from the Wiktionary pronunciation section (Old Irish /kʲið/); the word continues unchanged into Middle Irish (12th-c. Book of Leinster citation)
     kaw: ["ꦲꦥ", "apa"],  // en.wiktionary apa (Old Javanese section), Further reading: Zoetmulder 1982 Old Javanese-English Dictionary "Old Javanese apa (Javanese script ꦲꦥ), IPA /a.pa/, pronoun: what; from Proto-Malayo-Polynesian *apa" https://en.wiktionary.org/wiki/apa#Old_Javanese; IPA: IPA stated in the Wiktionary pronunciation section; script form from the entry's kaw-variant (c=ꦲꦥ)
     ja_edo: ["何", "nani"],  // Digital Daijisen / Nihon Kokugo Daijiten 'なに【何】' via kotobank "なに【何】［代］不定称の指示代名詞。はっきりしない事物について問う語 … 「―は来ねえか。蜂の野郎は」〈滑・浮世床・初〉; NKD also cites 何(ナン) in 滑稽本・浮世風呂 (1809‐13)" https://kotobank.jp/word/何-432418; IPA: Kana reading なに given in the dictionary headword; IPA in the row's style (no pitch marks)
+    osc: ["píd", "pid"],  // C. D. Buck, A Grammar of Oscan and Umbrian (1904), Glossary "pis, pid 'quis, quid' ... nom.-acc. sg. n. pid, no. 1 41, pid, no. 19 6" https://archive.org/download/grammarofoscanum00buckuoft/grammarofoscanum00buckuoft_djvu.txt; IPA: Transliteration value in the row's style. This is the neuter nom./acc. of the interrogative-indefinite pronoun pís, glossed 'quid'. Buck lists it under 'Interrogative', but the attested uses are indefinite or relative.
+    xpr: ["čē", "tʃeː"],  // M. Boyce, A Word-List of Manichaean Middle Persian and Parthian (Acta Iranica 9a, 1977; archive.org boyce-2021-reader-word-list) "[če/čē] c., interrog. pro., 'what'; interrog. adj. 'what'; rel. pro. 'which, what'; Pth. only 'who' (rare)" https://archive.org/download/boyce-2021-reader-word-list/Boyce_2021_Reader_Word-List_djvu.txt; IPA: Boyce's transcription [čē], rendered in the row's style (čašm /tʃaʃm).
+    pzh: ["asay", "asaj"],  // Li & Tsuchida (2001) Pazih Dictionary via ABVD language 760; Ferrell 1969 (ABVD 266) ʔasáiʔ "760 188_what | asai ; asay ; sai ; sasay — 266 188_what | ʔaxái ; ʔasáiʔ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Regular orthography: y = /j/, as in the row (hapuy /hapuj).
   }
 };

@@ -526,6 +526,10 @@ WORDS.hiccup = {
     krc: "plain",
     ay: "plain",
     ses: "plain",
+    tkl: "plain",
+    fud: "plain",
+    wls: "plain",
+    tao: "sedu",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1002,5 +1006,9 @@ WORDS.hiccup = {
     krc: ["зуккочукъ", "zukːoˈtʃuq"],  // ru.wiktionary зуккочукъ (Karachay-Balkar); икота table krc=зуккочукъ; en.wiktionary hiccup t|krc|zukko "зуккочукъ … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/зуккочукъ; IPA: Karachay-Balkar orthography: ч=/tʃ/ (Karachay), къ=/q/, and a double кк is a geminate [verifier: The word is confirmed (meaning икота). The row marks final stress on words of more than one syllable (ана /aˈna), so the Turkic final-stress mark is added: zukː]
     ay: ["jikʼu", "ˈxikʼu"],  // ru.wiktionary, entry jik'u (Aymara), also in the translation table of ru.wiktionary икота "jik'u … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/jik'u; IPA: Aymara official alphabet: j=/x/, k'=/kʼ/; stress on the next-to-last syllable as in the row (uma /ˈuma)
     ses: ["heku", "heku"],  // fr.wiktionary, entry heku (Koyraboro Senni, ses), listed in the translation table of fr.wiktionary hoquet; also en.wiktionary hiccup translation table (t|ses|heku) "heku — Nom: Hoquet. Verbe: Hoqueter." https://fr.wiktionary.org/wiki/heku; IPA: Koyraboro Senni Latin orthography is phonemic (row writes hari /hari)
+    tkl: ["tokomaunu", "tokomaunu"],  // POLLEX-Online, PN *TOKO-MAHURU (Tokelau entry citing Simona 1986, Tokelau Dictionary) "Tokelau Tokomaunu Hiccough (Sma)" https://pollex.org.nz/entry/toko-mahuru/; IPA: The row writes Tokelauan with surface equal to IPA (vai /vai, afi /afi). tokomaunu has no long vowels or special letters, so the IPA is the spelling.
+    fud: ["tokamomulu", "tokamomulu"],  // POLLEX-Online, PN *TOKO-MAHURU (East Futuna entry citing Moyse-Faurie 1993, Dictionnaire futunien-français; Grézel 1878 gives tokamoulu) "East Futuna Tokamomulu, tokomomulu Hoquet; avoir le hoquet (Mfr)" https://pollex.org.nz/entry/toko-mahuru/; IPA: The row's surface equals its IPA (vai /vai, tinana /tinana). The spelling has no long vowels, so it maps one-to-one. I used Moyse-Faurie's first form; tokomomulu is a variant.
+    wls: ["lonā", "lonaː"],  // POLLEX-Online, PN *LONA (East Uvea entry citing Rensch 1984, Tikisionalio Fakaʻuvea–Fakafalani) "East Uvea Lonaa Hoquet; avoir le hoquet (Rch)" https://pollex.org.nz/entry/lona/; IPA: POLLEX writes a long vowel as a doubled letter (Lonaa). The row writes length with a macron (faʻē /faʔeː), so the surface is lonā and the IPA /lonaː. Tongan tokomohū is the precedent already on the map.
+    tao: ["masdo", "masdo"],  // Austronesian Comparative Dictionary (Blust & Trussel), PAN *sedu 'hiccough', Yami (Tao) reflex (Rau & Dong) "PAN sedu hiccough ... WMP Yami s<om>o-sdo hiccup, burp; ma-sdo hiccup" https://acd.clld.org/cognatesets/28165; IPA: The row's surface equals its IPA, with o kept as o (ranom /ranom, apoy /apoj). ma-sdo is written without the morpheme hyphen. It is a stative 'hiccup' form, which suits this map's noun-or-condition sense.
   },
 };

@@ -598,6 +598,8 @@ WORDS.flower = {
     mga: "blatus",
     orv: "kvetu",
     p_ine: "plain",
+    ohu: "plain",
+    ar_qur: "plain",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1163,5 +1165,7 @@ WORDS.flower = {
     mga: ["bláth", "blaːθ"],  // eDIL, bláth "bláth … (a) flower, blossom: in cróib n-arggait fua b. ḟind 'with white blossoms', Imr. Brain 2" https://dil.ie/6086; IPA: Regular orthography (á = aː, final th = θ as in the row's gáeth ɡaːiθ)
     orv: ["цвѣтъ", "tsvʲetŭ"],  // Wiktionary, Old East Slavic цвѣтъ "цвѣ́тъ (orv-IPA) # flower # color # best part of something" https://en.wiktionary.org/wiki/цвѣтъ; IPA: orv-IPA template, written in the row's style (ѣ = ʲe, ъ = ŭ as in звѣзда zvʲezda, громъ ɡromŭ)
     p_ine: ["*h₂éndʰos", "h₂éndʰos"],  // en.wiktionary Reconstruction:Proto-Indo-European/h₂éndʰos (from the root *h₂endʰ- 'to bloom'); Ancient Greek ἄνθος 'flower' descends from it "*h₂éndʰos Noun n: bloom; inflection acrostatic h₂éndʰos, h₂éndʰes" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h₂éndʰos; IPA: Reconstruction notation in the row's style. Caveat: Wiktionary glosses it 'bloom'
+    ohu: ["virág", "viraːɡ"],  // Ómagyar Mária-siralom (c. 1300), text and transcription as given in Vizkelety 1986 / hu.wikipedia 'Ómagyar Mária-siralom' "Vylag uila ga / viragnak uiraga — Világ világȧ, virágnȧk virágȧ ('light of the world, flower of flowers')" https://hu.wikipedia.org/wiki/%C3%93magyar_M%C3%A1ria-siralom; IPA: Read from the Old Hungarian text and its standard philological transcription (virágnȧk); the row already uses Hungarian-reading IPA (fëld /føld)
+    ar_qur: ["زهرة", "zahra"],  // Quranic Arabic Corpus, root z-h-r (Q 20:131); Lane's Lexicon zahrah 'flower, blossom' "The triliteral root zāy hā rā occurs only once in the Quran, as the noun zahrat (زَهْرَة) … زَهْرَةَ الْحَيَاةِ الدُّنْيَا (20:131)" https://corpus.quran.com/qurandictionary.jsp?q=zhr; IPA: Pausal reading without the case ending. The row writes tāʾ marbūṭa nouns the same way (شجرة /ʃadʒara, ورقة /waraqa). The corpus gloss in context is 'splendour'; Pickthall translates it 'the flower of the life of the world'. The reviewer should confirm the figurative use is acceptable
   }
 };

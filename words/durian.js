@@ -176,6 +176,7 @@ WORDS.durian = {
     ar: "english",
     sw: "english",
     eo: "europe",
+    kaw: "duri",
   },
   family2: {
     su: "duri",
@@ -298,5 +299,6 @@ WORDS.durian = {
     ar: ["دريان", "durjaːn"],  // English Wiktionary, دريان (Arabic) "{{ar-decl-noun|دُرْيَان}} # [[durian]]; Etymology: borrowed from English durian, from Mala"; Arabic Wikipedia, دوريان (lead cites Al-Mawrid Al-Hadeeth 2008, p. 378 for الدُّرْيَان) "الدُّرْيَان أو الدُّورِيان هي نوع من الثمار ... اشتق اسم «دُريان» من الكلمة الملايوية dūrī". borrowed from English durian, from Malay durian (source: en.wiktionary دريان); ar.wikipedia: from Malay dūrī 'thorn' + -an
     sw: ["duriani", "duriˈani"],  // English Wiktionary, duriani (Swahili) "{{sw-noun|ma}} # [[durian]]; Alternative forms: doriani; Etymology: borrowed from English "; Swahili Wiktionary, duriani "tunda lenye miiba nje, laini na tamu ndani,lakini lina harufu kali sana ... Rafiki yangu a". borrowed from English durian, from Malay durian (source: en.wiktionary duriani); tree = mduriani (class-3 m- + duriani)
     eo: ["durio", "duˈrio"],  // Reta Vortaro (ReVo), duri/o "durio 1. Granda ovoforma kaj bongusta frukto de pluraj specoj de duriarbo, kun dornaspekta"; English Wiktionary, durio (Esperanto) "From Durio, from Malay durian ... # durian; Further reading: PIV 2020, ReVo". from taxonomic Latin Durio, from Malay durian (source: en.wiktionary durio)
+    kaw: ["ꦢꦸꦂꦪꦤ꧀", "durjan"],  // Zoetmulder 1982, Old Javanese-English Dictionary, as cited in the English Wiktionary Old Javanese entry 'duryan' "Old Javanese duryan: Noun — durian (tree and fruit). Borrowed from Malay durian. References: Zoetmulder 1982. Descendant: Javanese durèn ꦢꦸꦫꦺꦤ꧀" https://en.wiktionary.org/wiki/duryan; IPA: Romanised Old Javanese as the row writes it: y = /j/, same as the row's surya → ꦱꦸꦂꦪ /surja/. Written in Javanese script with layar for r, the way the row writes surya.
   },
 };

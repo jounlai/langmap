@@ -518,6 +518,7 @@ WORDS.back = {
     vi_han: "bei",
     ota: "arka",
     mga: "druimm",
+    prg: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1006,5 +1007,6 @@ WORDS.back = {
     vi_han: ["背", "ɓoj˧˥"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) "Âm Hán Việt: bắc, bối, bội — ① "Vai, hai bên sau lưng ngang với ngực gọi là bối."" https://hvdic.thivien.net/whv/背; IPA: Regular Sino-Vietnamese reading bối; row uses ɓ (蝙蝠 ɓiən˧˧) and sắc ˧˥ (角 zaːk˧˥); same character as och/zh_wenyan_edu 背 'back'
     ota: ["آرقه", "aɾˈka"],  // Wiktionary Ottoman Turkish آرقه (further reading Meninski, Redhouse, Kélékian); Turkish arka IPA "آرقه (arka) n. 1. The rear of the body, from the neck to the end of the spine. Synonyms ard, püşt, sırt, zahr" https://en.wiktionary.org/wiki/آرقه; IPA: Wiktionary Turkish arka /aɾˈka/ (direct descendant), row style with final stress and ɾ (قویروق kujˈɾuk)
     mga: ["druim", "drumʲ"],  // eDIL (Electronic Dictionary of the Irish Language), s.v. druim(m) "druim(m) n i, n. ... I back: gl. dorsum, Ir. Gl. 745; Ml. 44a16 ... Back of men or animals: lorc dromma gl. spina; bai Dauid 's a druim fri fraig, SR 6053" https://dil.ie/18862; IPA: Middle Irish spelling: ui = u before a palatal consonant, final (m)m = unlenited /mʲ/; same style as the row's muir /murʲ/
+    prg: ["rikisnan", "ˈrikisnan"],  // IE-CoR (Heggarty, Anderson & Scarborough), Old Prussian, lexeme 108-6-1 (data by Tijmen Pronk) "Lexeme: rikisnan Language: Old Prussian Meaning: back ... Romanised orthography: rikisnan Notes: EV" https://iecor.clld.org/values/108-6-1; IPA: Read from the spelling, the way this row already reads its words (wundan /ˈwundan/), with initial stress. EV = Elbing Vocabulary.
   }
 };

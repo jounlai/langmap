@@ -556,6 +556,9 @@ WORDS.die = {
     he_mis: "mawut",
     orv: "mer",
     prg: "plain",
+    xpr: "mer",
+    pzh: "plain",
+    bzg: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1084,5 +1087,8 @@ WORDS.die = {
     he_mis: ["מת", "met"],  // Jastrow (Sefaria lexicon), s.v. מֵת "מֵת — dying, dead; corpse. Ber. 3ᵇ בפני המת" https://www.sefaria.org/Jastrow; IPA: participle mēt (pointing), matching the row's participle verbs
     orv: ["мерети", "mereti"],  // ru.wiktionary Шаблон:этимология:мереть (Vasmer); en.wiktionary Reconstruction:Proto-Slavic/merti (descendants) and 'die' translations "Vasmer: «др.-русск. мерети, мьру, ст.-слав. мрѣти»; en.wiktionary: East Slavic: {{desc|orv|мерети}}; die translations: Old East Slavic: мерети (impf)" https://ru.wiktionary.org/wiki/Шаблон:этимология:мереть; IPA: Row romanises OES letter by letter for verbs (пити /piti/, ѣсти /jesti/)
     prg: ["aulaūtwei", "aulautwei"],  // en.wiktionary die/translations "* Old Prussian: {{t|prg|aulaūtwei}}" https://en.wiktionary.org/wiki/die/translations; IPA: Row writes Old Prussian IPA as the spelling minus diacritics (poūton /pouton/, īst /iːst/)
+    xpr: ["mīr-", "miːr"],  // M. Boyce, A Word-List of Manichaean Middle Persian and Parthian (1977) "[mir-] c. 'die'; pp. mwrd [murd]" https://archive.org/download/boyce-2021-reader-word-list/Boyce_2021_Reader_Word-List_djvu.txt; IPA: Boyce's transcription of the present stem. The row gives verbs as present stems (pī- /piː, āxwar- /aːxwar). The OCR dropped the macron: the stem is mīr- (long ī), and nawāg on the same page also lost its macron.
+    pzh: ["purihat", "puɾihat"],  // Li & Tsuchida (2001) Pazih Dictionary, as entered in ABVD language 760 'Pazih LTs (Auran)' (also F69: purihát) "760 75_todiebedead | purihat ; puriahat — 266 (Ferrell 1969) 75_todiebedead | purihát" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Regular orthography as in the row (r → ɾ: binayu, ɾiak).
+    bzg: ["macha", "matʃa"],  // Favorlang (Babuza) vocabulary of Happart/Gravius via ABVD languages 257 (Favorlang F69) and 831 (Favorlang OL03); Tsuchida 1982 (ABVD 635) "257 75_todiebedead | macha — 831 75_todiebedead | machá — 635 75_todiebedead | macha (7); maha (3a, 6)" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Favorlang spelling ch = /tʃ/, as the row already uses (micham /mitʃam, chau /tʃau).
   }
 };

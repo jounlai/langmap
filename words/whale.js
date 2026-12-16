@@ -583,6 +583,7 @@ WORDS.whale = {
     squ: "plain",
     alq: "plain",
     mga: "plain",
+    kaw: "timi",
   },
   routes: {
     fish: {"color":"#2563eb","emoji":"🐟","en":"called a fish","ja":"「魚」と呼ぶ","ko":"\"물고기\"라 부름","zh":"称作\"鱼\"","yue":"叫做「魚」","vi":"gọi là cá","th":"เรียกว่าปลา","id":"disebut ikan","hi":"मछली कहा जाता है","de":"als Fisch bezeichnet","fr":"appelée poisson","it":"chiamata pesce","es":"llamada pez","pt":"chamada peixe","ru":"называют рыбой","uk":"називають рибою","ar":"تُسمّى سمكة","he":"נקרא דג","sw":"huitwa samaki"},
@@ -1123,5 +1124,6 @@ WORDS.whale = {
     squ: ["ḵwenís", "qʷənis"],  // Guerrero, Norman (2024) How to Gloss the Squamish Language into English from our Squamish Legends, MA project, Simon Fra.
     alq: ["misameg", "misameɡ"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     mga: ["bled", "bʲlʲeð"],  // eDIL (dil.ie) entry bled; also bledmíl "bled: n ā, [f.] whale, sea-monster : belua marina .i. b. gl. pistrix, Sg. 15 b 10 ... b. gl. ballena, 96 a 2. bledh .i. mil mor" https://dil.ie/6103; IPA: Wiktionary Old Irish bled sga-IPA; row rule postvocalic d lenited /ð/
+    kaw: ["ꦠꦶꦩꦶ", "timi"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry timi (p. 2012) "timi 2012:6 (Skt) a kind of whale or fabulous fish of an enormous size" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=&query=timi; IPA: Old Javanese transliteration read at face value (t-i-m-i) and written in Javanese script, as the row does (water ꦮꦫꦶꦃ/warih). Same word as the sa row's whale तिमिः
   },
 };

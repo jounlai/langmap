@@ -458,6 +458,7 @@ WORDS.all = {
     xng: "plain",
     myz: "kull",
     oar: "kull",
+    gmy: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -876,5 +877,6 @@ WORDS.all = {
     xng: ["ᠪᠦᠷᠢᠨ", "byrin"],  // en.wiktionary 'ꡎꡦꡟ ꡘꡞꡋ' (Middle Mongol), ref. Tumurtogoo, Mongolian Monuments in ʼPhags-pa Script, pp.143, 182 "ʼPhags-pa script spelling of ᠪᠦᠷᠢᠨ (bwyryn, bürin). Adjective (ts=bürin) # all, entire" https://en.wiktionary.org/wiki/ꡎꡦꡟ_ꡘꡞꡋ; IPA: Transcription bürin from the source, in the row's style (ü = y: ᠰᠢᠳᠦᠨ /ʃidyn/)
     myz: ["ࡊࡅࡋ", "kul"],  // en.wiktionary 'ࡊࡅࡋ' (Classical Mandaic) "{{head|myz|adj|tr=kul}} # all" https://en.wiktionary.org/wiki/ࡊࡅࡋ; IPA: Transliteration kul given by the source (row: ࡀࡊࡀࡋ /akal/)
     oar: ["כל", "kul"],  // en.wiktionary 'כל' (Aramaic), refs CAL kl, Jastrow 1903, Payne Smith 1902 "Pronunciation: IPA /kul/. Particle (tr=kol) # all, every, whole" https://en.wiktionary.org/wiki/כל; IPA: Wiktionary IPA /kul/
+    gmy: ["𐀞𐀳", "pantes"],  // English Wiktionary, Mycenaean Greek entry 𐀞𐀳 (pa-te), citing DĀMOS Linear B corpus usage; cognate Ancient Greek πάντες "𐀞𐀳 (pa-te /pántes/) m (pl.) — all. From Proto-Indo-European *pan-. Cognate with Ancient Greek πᾶς (pâs), πάντες (pántes)." https://en.wiktionary.org/wiki/𐀞𐀳; IPA: The entry gives the standard reconstruction /pántes/. The accent is dropped to match the row, which writes no accents (hudɔːr, maːtɛːr).
   }
 };

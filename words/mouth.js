@@ -1281,6 +1281,9 @@ WORDS.mouth = {
     vmf: "munth",
     mwk: "plain",
     squ: "plain",
+    pal: "dahan",
+    wym: "mula",
+    cic: "plain",
   },
   routes: {
     ohs: {"color":"#2563eb","emoji":"👄","en":"Proto-Indo-European *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","ja":"印欧祖語 *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","ko":"인도유럽 조어 *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","zh":"原始印欧语 *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","yue":"原始印歐語 *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","vi":"tiếng Ấn-Âu nguyên thủy *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","id":"Proto-Indo-Eropa *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","hi":"आदि-भारोपीय *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","de":"urindogermanisch *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","fr":"le proto-indo-européen *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","it":"il protoindoeuropeo *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","es":"el protoindoeuropeo *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","pt":"o proto-indo-europeu *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","ru":"праиндоевропейское *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","uk":"праіндоєвропейське *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","ar":"الهندو-أوروبية الأم *h₁óh₃s (ōs، 𒀀𒄿𒅖، ٲس)","he":"הפרוטו-הודו-אירופית *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)","sw":"Kihindi-Kiulaya asilia *h₁óh₃s (ōs, 𒀀𒄿𒅖, ٲس)"},
@@ -2501,5 +2504,8 @@ WORDS.mouth = {
     vmf: ["Mund", "mʊnd"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     mwk: ["da", "da"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     squ: ["tsútsin", "tsutsin"],  // Pincott (2022) Lexical suffixes in Sḵwx̱wú7mesh Sníchim, MA thesis, Simon Fraser University (forms cited from the Squami.
+    pal: ["𐭣𐭧𐭠𐭭", "dahaːn"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text (item a-concise-pahlavi-dictionary), entry dahān; also English index 'mouth dahān; (daevic) zafar' "dahān [PWME < A p(w)m-h | M dh'n, N dahan] mouth." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie's transcription dahān, in the row's style (𐭠𐭯 aːb). Spelled phonetically d-h-ʾ-n, which is the Manichaean spelling MacKenzie gives (M dh'n). Book Pahlavi writes it with the Aramaic logogram PWME, the same way the row's nān note handles LḤMʾ. h is written 𐭧, as in the row's 𐭬𐭠𐭧𐭩𐭪 maːhiːɡ. Second witness: obspm Etymological Dictionary of Astronomy, 'Mid.Pers. dahân "mouth"'.
+    wym: ["maojł", "maɔjw"],  // Polish Wiktionary (pl.wiktionary) entry mauł (język wilamowski), citing Latosiński 1909 pp. 287, 313 and Mojmir 1930 part A–R p. 275. Also the translation table on pl.wiktionary 'usta' "mauł (język wilamowski) … ortografie: maojł • moüł … rzeczownik, rodzaj nijaki (1.1) usta (1.2) gęba; lp mauł; lm maułyn" https://pl.wiktionary.org/wiki/mau%C5%82; IPA: The spelling variant maojł matches the row's spelling (fłotermaojs /ˈfwɔtɛrmaɔjs/ 'bat', with maojs 'mouse'). Read by the row's rule: ao → aɔ, j → j, ł → w (błüt /bwyt/).
+    cic: ["iti", "iti"],  // UCLA Phonetics Lab Archive, Chickasaw word list 1996, item 16. Agrees with the English Wiktionary 'mouth' translation table (Chickasaw: iti) "16. iti, mouth; 17. itihalbi', itialbi', lips" https://archive.phonetics.ucla.edu/Language/CIC/cic_word-list_1996_10.html; IPA: Chickasaw practical spelling is phonemic, read the way the row reads it (okaʼ /okaʔ/, foshiʼ /foʃiʔ/). No glottal stop is written, so none is added. The list contrasts it with itti' 'tree'.
   }
 };

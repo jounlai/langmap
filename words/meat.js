@@ -385,6 +385,7 @@ WORDS.meat = {
     mtq: "plain",
     mus: "plain",
     my: "sjan",
+    lif: "sjan",
     myv: "siwele",
     myx: "nyama",
     mzh: "plain",
@@ -991,6 +992,7 @@ WORDS.meat = {
     mtq: ["nhúc", "ɲuk"],  // sidwellvietic (lexibank) Muong (Barker) + Mương IPA.
     mus: ["vpeswv", "əpiswə"],  // Wiktionary Swadesh appendix.
     my: ["အသား", "ʔəθá"],  // Wiktionary + lexibank.
+    lif: ["ᤛᤠ", "sa"],  // Limbu NT (eBible lifNT / lifNT2): ᤛᤠ = Devanagari सा as meat to eat in 1CO 8:13, ROM 14:6, ACT 15:29, ACT 21:25, 1CO 10:28 (short vowel: no ः in the Devanagari, which marks length); STEDT Limbu sa "meat" (Michailovsky 1989, 1991; Weidert 1987 has saː); lexibank sagartst MEAT sa. Homonym ᤛᤠ "child" in ᤛᤠ-ᤀᤣ; body flesh is ᤌᤰ thak
     myv: ["сывель", "sɨvelʲ"],  // NorthEuraLex + Wiktionary.
     myx: ["inyama", "iɲama"],  // lexibank tls Lumasaaba.
     mzh: ["tʼisan", "tʼisan"],  // WOLD.

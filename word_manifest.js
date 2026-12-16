@@ -113,7 +113,7 @@ const WORD_CATEGORIES = [
         label: {
             en: "Food & drink", ja: "食べものと飲みもの", ko: "먹거리와 마실 것", zh: "饮食", yue: "飲食", vi: "Ăn uống", th: "อาหารและเครื่องดื่ม", id: "Makanan & minuman", hi: "खान-पान", de: "Essen & Trinken", fr: "Nourriture et boisson", it: "Cibo e bevande", es: "Comida y bebida", pt: "Comida e bebida", ru: "Еда и напитки", uk: "Їжа й напої", ar: "الطعام والشراب", he: "אוכל ושתייה", sw: "Chakula na vinywaji"
         },
-        words: ["rice", "bread", "cheese", "butter", "grease", "milk", "meat", "honey", "salt", "sugar", "potato", "tomato", "chili", "maize", "orange", "pineapple", "sushi", "chocolate", "cottoncandy", "tea", "bubbletea", "coffee", "wine", "tobacco"],
+        words: ["rice", "bread", "cheese", "butter", "grease", "milk", "meat", "honey", "salt", "sugar", "potato", "tomato", "chili", "maize", "orange", "pineapple", "durian", "sushi", "chocolate", "cottoncandy", "tea", "bubbletea", "coffee", "wine", "tobacco"],
     },
     {
         key: "made",

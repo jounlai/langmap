@@ -619,6 +619,7 @@ WORDS.coffee = {
     sw: "qahwa",
     tl: "qahwa",
     mn: "qahwa",
+    sjo: "qahwa",
     sah: "qahwa",
     alt: "qahwa",
     cv: "qahwa",
@@ -1346,6 +1347,7 @@ WORDS.coffee = {
     sw: ["kahawa", "kaˈhawa"],
     tl: ["kape", "kaˈpe"],  // Diksiyonaryo.ph ka•pé sense 2b "ang inúming nagagawâ mula dito"; en.wiktionary kape (Tagalog) /kaˈpe/. "kapi" (reader comment, 2026-12-15) is a pronunciation, not a spelling: Schachter & Otanes 1972 ch.1 give kape pa as /kape pah/ ~ /kapi pah/
     mn: ["кофе", "ˈkʰɔfe"],
+    sjo: ["ᠺᠠᡶᡝᡳ", "kafɯj"],  // Mini Buleku: A Recorded Sibe Dictionary (UC Irvine, escholarship qt3kh1q0g4), entry 1428 "kafei (kafɯj) k'afei 咖啡 coffee", script ᠺᠠᡶᡝᡳ from the dictionary's own entry data; a loan via Mandarin 咖啡 kāfēi. Manchu (mnc) kofi/kafi are attested only in romanized lessons, so that row stays empty
     sah: ["кофе", "ˈkofe"],
     alt: ["кофе", "ˈkofe"],
     cv: ["кофе", "ˈkofe"],

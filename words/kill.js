@@ -534,6 +534,7 @@ WORDS.kill = {
     oar: "qatal",
     he_mis: "plain",
     ja_edo: "plain",
+    p_ine: "plain",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1044,5 +1045,6 @@ WORDS.kill = {
     oar: ["קטל", "qatˤal"],  // Tel Dan stele line 6 (Old Aramaic), Wikipedia romanization. Wiktionary Aramaic קטל (via kaikki.org) "Tel Dan l.6: '...wʾqtl.ml[kn.šb]ʿn...' = 'and I killed [seve]nty kings'; kaikki Aramaic קטל verb 'to kill, to murder, to slaughter' (qəṭal)" https://en.wikipedia.org/wiki/Tel_Dan_stele; IPA: ṭ written /tˤ/ as in the row's טורא /tˤuːraː/, with the G-stem perfect vocalisation like the row's אכל /ʔakal/
     he_mis: ["הורג", "horeɡ"],  // Mishnah Makkot 2:1 (Sefaria, Hebrew text) "אֵלּוּ הֵן הַגּוֹלִין: הַהוֹרֵג נֶפֶשׁ בִּשְׁגָגָה" https://www.sefaria.org/Mishnah_Makkot.2.1; IPA: vocalised Mishnah text (הוֹרֵג), given as a participle like the row's אוכל /ʔoxel/ and שותה /ʃote/
     ja_edo: ["殺す", "koɾosɯ"],  // 精選版 日本国語大辞典 (kotobank) ころす "①他人や動物などの生命を絶つ。命を取る。殺害する。 ... 洒落本・酔姿夢中（1779）「ころす謀(はかりごと)も出来ず」" https://kotobank.jp/word/殺す; IPA: kana ころす, written with the row's ɾ/ɯ convention (流れ星 /naɡaɾeboɕi/)
+    p_ine: ["*gʷʰen-", "ɡʷʰen"],  // en.wiktionary Reconstruction:Proto-Indo-European/gʷʰen- (cites IEW 491-493, LIV 218-219) "# to strike, slay, kill" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/gʷʰen-; IPA: Reconstruction notation, written root-style like the row's *gʷem- /ɡʷem/ and *h₁ed- /h₁ed/
   }
 };

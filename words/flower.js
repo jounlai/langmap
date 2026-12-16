@@ -597,6 +597,7 @@ WORDS.flower = {
     uz: "gul",
     mga: "blatus",
     orv: "kvetu",
+    p_ine: "plain",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1161,5 +1162,6 @@ WORDS.flower = {
     uz: ["gul", "ɡul"],  // en.Wiktionary Uzbek gul 'flower' /ɡʊl/ (< Classical Persian گل); en.Wiktionary flower translations (chechak, gul); NorthEuraLex Uzbek 'flower' gul
     mga: ["bláth", "blaːθ"],  // eDIL, bláth "bláth … (a) flower, blossom: in cróib n-arggait fua b. ḟind 'with white blossoms', Imr. Brain 2" https://dil.ie/6086; IPA: Regular orthography (á = aː, final th = θ as in the row's gáeth ɡaːiθ)
     orv: ["цвѣтъ", "tsvʲetŭ"],  // Wiktionary, Old East Slavic цвѣтъ "цвѣ́тъ (orv-IPA) # flower # color # best part of something" https://en.wiktionary.org/wiki/цвѣтъ; IPA: orv-IPA template, written in the row's style (ѣ = ʲe, ъ = ŭ as in звѣзда zvʲezda, громъ ɡromŭ)
+    p_ine: ["*h₂éndʰos", "h₂éndʰos"],  // en.wiktionary Reconstruction:Proto-Indo-European/h₂éndʰos (from the root *h₂endʰ- 'to bloom'); Ancient Greek ἄνθος 'flower' descends from it "*h₂éndʰos Noun n: bloom; inflection acrostatic h₂éndʰos, h₂éndʰes" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h₂éndʰos; IPA: Reconstruction notation in the row's style. Caveat: Wiktionary glosses it 'bloom'
   }
 };

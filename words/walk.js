@@ -471,6 +471,9 @@ WORDS.walk = {
     ang: "plain",
     ota: "yori",
     he_mis: "halak",
+    mga: "plain",
+    p_ine: "plain",
+    xum: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -912,5 +915,8 @@ WORDS.walk = {
     ang: ["gangan", "ˈɡɑŋɡɑn"],  // Bosworth–Toller Anglo-Saxon Dictionary, gangan (entry 13271) "gangan … To go, walk, turn out; ire, ambulare … to go on foot, walk" https://bosworthtoller.com/13271; IPA: OE spelling read the way the row does (a=ɑ as in etan ˈetɑn; ng=ŋɡ)
     ota: ["یورمك", "jyryˈmek"],  // en.wiktionary Turkish yürümek, etymology giving the Ottoman form "Inherited from Ottoman Turkish یورمك (yürümek, yürimek, 'to walk, advance')" https://en.wiktionary.org/wiki/yürümek; IPA: Ottoman spelling as given there; IPA follows the row's verb pattern (یوزمك jyzˈmek, گلمك ɡelˈmek). Second source (Redhouse) not consulted
     he_mis: ["מהלך", "məhalːex"],  // Mishnah Bava Kamma 3:6 (vocalised text, he.wikisource) "שְׁנַיִם שֶׁהָיוּ מְהַלְּכִין בִּרְשׁוּת הָרַבִּים, אֶחָד רָץ וְאֶחָד מְהַלֵּךְ" https://he.wikisource.org/wiki/משנה_בבא_קמא_ג_ו; IPA: Vocalised מְהַלֵּךְ (Piel participle). The row gives verbs as participles (אוכל ʔoxel) and marks gemination with ː (ħamːa)
+    mga: ["siblaid", "ˈsʲiβləðʲ"],  // eDIL (dil.ie) s.v. siblaid, siblaigid; en.wiktionary via kaikki (Middle Irish siblaid) "eDIL: "v (sibal)(a) trans. and intrans. travels, traverses, proceeds, moves, walks"; Wiktionary: siblaid /ˈɕiβləðʲ/ 'to travel, traverse, proceed, move, walk'" https://dil.ie/37410; IPA: Wiktionary IPA /ˈɕiβləðʲ/, with ɕ written as sʲ to match the row (usce /ˈusʲkʲe/). 3sg present, as the row's ithid /ˈiθʲiðʲ/
+    p_ine: ["*ǵʰengʰ-", "ǵʰeŋɡʰ"],  // en.wiktionary Reconstruction:Proto-Indo-European/ǵʰengʰ- "# to walk # to step" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ǵʰengʰ-; IPA: Reconstruction notation; n before a velar written ŋ, as the row does (*h₃éngʷn̥ /h₃éŋɡʷn̩/)
+    xum: ["amboltu", "ˈamboltu"],  // en.wiktionary Umbrian amboltu (kaikki dump) "amboltu verb | walk around. From the prefix am- combined with *alō ... Cognate with Latin ambulō"; IPA: Imperative in -tu, like the row's kanetu /ˈkanetu/; initial stress as the row has it; Latin transliteration as in the row
   }
 };

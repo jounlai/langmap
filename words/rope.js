@@ -467,6 +467,7 @@ WORDS.rope = {
     he_mis: "habl",
     kaw: "calis",
     vi_han: "sheng",
+    orv: "uze",
   },
   family2: {
     es_mx: "chorda",
@@ -905,5 +906,6 @@ WORDS.rope = {
     he_mis: ["חבל", "ˈħevel"],  // Jastrow (Sefaria lexicon), s.v. חֶבֶל "חֶבֶל — rope, a measure of dimensions, rope's length. … Erub. V, 4 אין מודדין אלא בח׳ … B. Bath. VII, 2" https://www.sefaria.org/Jastrow; IPA: Jastrow's pointing (segolate ḥével), with the row's ħ for ח (חמה ħamːa) and v for spirant bet (כוכב koˈxav)
     kaw: ["ꦠꦭꦶ", "tali"],  // Zoetmulder, Old Javanese–English Dictionary (SEAlang OJED), entry tali 1909:6; also English Wiktionary kaw tali (< PMP *talih) "tali 1909:6 — rope, cord, string; bond, tie … tatali, tali-tali 1909:6.10 rope, band, girdle" http://sealang.net/ojed/; IPA: regular romanization to IPA; Javanese script by the row's convention (ꦮꦫꦶꦃ warih)
     vi_han: ["繩", "tʰaŋ˨˩"],  // English Wiktionary 繩, Vietnamese Hán-Nôm readings (vi-readings: thừng, thằng, xằng); 繩 'string; rope' "Vietnamese readings: thừng, thằng, xằng; Chinese definition: string; rope" https://en.wiktionary.org/wiki/%E7%B9%A9; IPA: Sino-Vietnamese reading thằng (huyền tone ˨˩, as in the row's 虹 hồng hoŋ͡m˨˩); th → tʰ as in 水 tʰwi
+    orv: ["ужь", "ˈuʒĭ"],  // en.wiktionary Old East Slavic ѫжь (alternative form ужь), from Proto-Slavic *ǫžь 'rope' "===Alternative forms=== * {{alter|orv|ужь}} ... ====Noun==== # rope"; IPA: Wiktionary gives /ˈõʑɪ/ ~ /ˈuʑɪ/; written in the row's yer style, like мужь /ˈmuʒĭ/. The East Slavic spelling ужь was used rather than the OCS-style ѫжь
   }
 };

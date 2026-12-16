@@ -518,6 +518,14 @@ WORDS.hiccup = {
     ku: "plain",
     fr_af: "imitative",
     ht: "imitative",
+    lbe: "plain",
+    lez: "plain",
+    mdf: "plain",
+    mrj: "plain",
+    udm: "plain",
+    krc: "plain",
+    ay: "plain",
+    ses: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -986,5 +994,13 @@ WORDS.hiccup = {
     ku: ["îsk", "iːsk"],  // en.Wiktionary hiccup translations (spasm of the diaphragm, Northern Kurdish: îsk f., qulpik, hîqik); IPA per row
     fr_af: ["hoquet", "ɔkɛ"],  // en.Wiktionary hoquet 'hiccup' /ɔ.kɛ/, ultimately onomatopoeic; no regional label (standard French word)
     ht: ["okèt", "okɛt"],  // English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'hiccup: okèt'; from French hoquet (ultimately onomatopoeic); IPA from the phonemic spelling
+    lbe: ["гьункӏ", "hunkʼ"],  // ru.wiktionary, entry гьункӏ (Lak), also listed in the translation table of ru.wiktionary икота "гьункӏ … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/гьункӏ; IPA: Lak Cyrillic orthography: гь=/h/, кӏ=/kʼ/ (row writes цӏу /tsʼu, щин /ɕːin the same way)
+    lez: ["хинкӏ", "χinkʼ"],  // ru.wiktionary, entry хинкӏ (Lezgian), also in the translation table of ru.wiktionary икота "хинкӏ … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/хинкӏ; IPA: Lezgian orthography: х=/χ/ (хь=/x/), кӏ=/kʼ/; row writes цӏай /tsʼaj
+    mdf: ["летняма", "ˈlʲetnʲama"],  // ru.wiktionary, entry летняма (Moksha), also in the translation table of ru.wiktionary икота "летняма … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/летняма; IPA: Moksha orthography: the vowel letters е and я palatalize the consonant before them; initial stress as in the row (тядя /ˈtʲadʲa)
+    mrj: ["игӹнзӹш", "iɣɯnzɯʃ"],  // ru.wiktionary, entry игӹнзӹш (Hill Mari), also in the translation table of ru.wiktionary икота (variant йӹгӹнзӹш) "игӹнзӹш … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/игӹнзӹш; IPA: Hill Mari orthography as the row uses it: ӹ=/ɯ/ (вӹд /vɯð), and г between vowels is a fricative /ɣ/, the same way the row writes д as /ð/
+    udm: ["викон / куӵыктон", "vikon / kutʃɨkton"],  // ru.wiktionary, entries викон and куӵыктон (Udmurt); both listed for udm in the translation table of ru.wiktionary икота "викон … Значение: (физиол.) икота; куӵыктон … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/викон; IPA: Udmurt orthography: ӵ=/tʃ/, ы=/ɨ/ (row writes тыл /tɨl, мумы /mumɨ)
+    krc: ["зуккочукъ", "zukːoˈtʃuq"],  // ru.wiktionary зуккочукъ (Karachay-Balkar); икота table krc=зуккочукъ; en.wiktionary hiccup t|krc|zukko "зуккочукъ … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/зуккочукъ; IPA: Karachay-Balkar orthography: ч=/tʃ/ (Karachay), къ=/q/, and a double кк is a geminate [verifier: The word is confirmed (meaning икота). The row marks final stress on words of more than one syllable (ана /aˈna), so the Turkic final-stress mark is added: zukː]
+    ay: ["jikʼu", "ˈxikʼu"],  // ru.wiktionary, entry jik'u (Aymara), also in the translation table of ru.wiktionary икота "jik'u … Значение: (физиол.) икота" https://ru.wiktionary.org/wiki/jik'u; IPA: Aymara official alphabet: j=/x/, k'=/kʼ/; stress on the next-to-last syllable as in the row (uma /ˈuma)
+    ses: ["heku", "heku"],  // fr.wiktionary, entry heku (Koyraboro Senni, ses), listed in the translation table of fr.wiktionary hoquet; also en.wiktionary hiccup translation table (t|ses|heku) "heku — Nom: Hoquet. Verbe: Hoqueter." https://fr.wiktionary.org/wiki/heku; IPA: Koyraboro Senni Latin orthography is phonemic (row writes hari /hari)
   },
 };

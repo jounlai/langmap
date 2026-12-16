@@ -977,6 +977,9 @@ WORDS.thunder = {
     alq: "god",
     kqz: "plain",
     nmn: "plain",
+    wym: "thunraz",
+    pdc: "thunraz",
+    pal: "plain",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"⚡","en":"a thunder god","ja":"雷の神","ko":"천둥의 신","zh":"雷神","yue":"雷神","vi":"thần sấm","th":"เทพแห่งสายฟ้า","id":"dewa petir","hi":"वज्र-देवता","de":"ein Donnergott","fr":"un dieu du tonnerre","it":"un dio del tuono","es":"un dios del trueno","pt":"um deus do trovão","ru":"бог грома","uk":"бог грому","ar":"إله الرعد","he":"אל הרעם","sw":"mungu wa radi"},
@@ -1921,5 +1924,8 @@ WORDS.thunder = {
     alq: ["onimikìg", "onimikiːɡ"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kqz: ["ǃurub", "ǃurub"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     nmn: ["ǃgùũ-sà", "ᶢǃuũsa"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
+    wym: ["dūner", "ˈduːnɐ"],  // pl.wiktionary 'dūner' (język wilamowski), citing Mojmir 1930, A–R p. 103; en.wiktionary 'dūner' (Vilamovian) "dūner … rzeczownik, rodzaj męski: (1.1) grzmot; kolokacje: dūnervater → burza z piorunami; czasownik dūnən. (en.wiktionary: 'rumble (low pitched noise, such as that of thunder)')" https://pl.wiktionary.org/wiki/dūner; IPA: Taken from the spelling, using rules this row already follows: ū = /uː/ (long vowels with a macron, as in knī /kniː/); final -er = /ɐ/ as in faoder /ˈfaɔdɐ/ and yter /ˈɨtɐ/.
+    pdc: ["Dunner", "ˈdʊnər"],  // Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), s.v. dunner; de.wiktionary 'Donner', translations (pdc: Dunner) "dunner[*~], m, thunder, vituperative term applied to a person; — uns gewitter, confound it! damn it! G Donner." https://archive.org/details/dictionaryofnone00lamb; IPA: Taken from the spelling, using rules this row already follows: u = /ʊ/ as in Sunn /sʊn/; -er = /ər/ as in Wasser /vasər/ and Fedder /ˈfɛdər/; stress on the first syllable.
+    pal: ["𐭢𐭫𐭠𐭭𐭠𐭪", "ɣarraːnaːɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. γarrānāg (English index 'thunder (n.) γarrānāg'); en.wiktionary Persian رعد etymology "Wiktionary: 'Found widely very early on, so that Middle Persian glʾnʾk' (ɣarrānāg, "thunder") is not at all attested in New Persian.' MacKenzie: 'γarrānāg [… | M grnʾg] thunder; γarrānīdan roar, thunder.'" https://en.wiktionary.org/wiki/رعد; IPA: The transcription ɣarrānāg is stated by MacKenzie and Wiktionary. The script is a letter-for-letter rendering of the Pahlavi spelling glʾnʾk' given by Wiktionary (g-l-ʾ-n-ʾ-k) in Inscriptional Pahlavi letters, as the row does elsewhere.
   },
 };

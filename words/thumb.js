@@ -786,6 +786,9 @@ WORDS.thumb = {
     alq: "cihcin",
     kqz: "plain",
     jbo: "plain",
+    kim: "big",
+    mdf: "palka",
+    nap: "pollex",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1530,5 +1533,8 @@ WORDS.thumb = {
     alq: ["mindjichin", "mindʒitʃin"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kqz: ["ǃnanib", "ǃnanib"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     jbo: ["tamji", "ˈtamʒi"],  // jbovlaste (official Lojban dictionary), gismu tamji (official data) "tamji, type gismu, rafsi taj — x1 is a/the thumb/big toe [body-part] on limb x2 of x3. Thumb (specifically the hand = xantamji)" https://jbovlaste.lojban.org/dict/tamji; IPA: regular Lojban spelling rules the row already uses (j = ʒ as in genja ˈɡenʒa; penultimate stress)
+    kim: ["улуғ эргек", "uluɣ erɡek"],  // fr.wiktionary, pouce (translations) and эргек (Tofa entry) "pouce: {{trad|kim|улуғ эргек}}; эргек (kim, nom): Doigt" https://fr.wiktionary.org/wiki/pouce; IPA: regular Tofa Cyrillic spelling (ғ = /ɣ/), as in the row's суғ /suɣ/; literally 'big finger'
+    mdf: ["пяльхкя", "ˈpʲalʲ̥kʲa"],  // ru.wiktionary, пяльхкя (Moksha), via kaikki.org ruwiktionary "пяльхкя (мокшанский), сущ.: большой палец; гипероним: сур" https://ru.wiktionary.org/wiki/пяльхкя; IPA: Moksha orthography: льх = voiceless palatal lateral; я after a soft consonant written /a/ as in the row's тядя /ˈtʲadʲa/; first-syllable stress as in the row
+    nap: ["pòllice", "ˈpɔllətʃə"],  // it.wiktionary pollice (Traduzione: nap dito gruosso, pòllice) "{{nap}}: [[dito gruosso]], [[pòllice]]" https://it.wiktionary.org/wiki/pollice; IPA: Neapolitan orthography as in the row: ò = /ɔ/ stressed, ll = geminate, ce = /tʃə/ with the final vowel reduced to ə (stella /ˈstellə/, cènnera /ˈtʃɛnnərə/) [verifier: The word is confirmed. The draft IPA kept the post-tonic vowel as /i/, but the row reduces every unstressed vowel after the stress to ə (àrvero ˈarvərə, fecato ]
   },
 };

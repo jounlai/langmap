@@ -636,6 +636,7 @@ WORDS.smoke = {
     orv: "dhuhmos",
     oar: "plain",
     myz: "plain",
+    ar_qur: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1239,5 +1240,6 @@ WORDS.smoke = {
     orv: ["дымъ", "dɨmŭ"],  // Vasmer, Этимологический словарь, s.v. дым; ru.wiktionary дымъ "дым, род. п. ды́ма, укр. дим, др.-русск. дымъ, ст.-слав. дымъ καπνός (Супр.)" https://lexicography.online/etymology/vasmer/%D0%B4/%D0%B4%D1%8B%D0%BC; IPA: row transliteration style (слонъ slonŭ, ъ = ŭ, ы = ɨ; cf. cu дꙑмъ dɨmŭ)
     oar: ["תנן", "tennaːn"],  // Comprehensive Aramaic Lexicon (CAL), tnn, tnnˀ n.m. 'smoke' — Bukân Stele 9 (Old Aramaic) "tnn, tnnˀ (tennān, tennānā) n.m. smoke ... BukânStele 9: wyˀbd | mn | mth | tnn | ˀšh | wql | rḥyn : may the smoke of fire and the sound of mills disappear from his country" https://cal.huc.edu/oneentry.php?lemma=tnn%20N&cits=all; IPA: CAL vocalization tennān, row style (doubled consonant as in ħiwweː)
     myz: ["ࡕࡀࡍࡀ", "tana"],  // CAL, tnn, tnnˀ n.m. 'smoke', Mandaic form note "tnn, tnnˀ (tennān, tennānā) n.m. smoke ... 2 vapor, stench JLAtg, Man ... Mand: tana, pl. tanania" https://cal.huc.edu/oneentry.php?lemma=tnn%20N&cits=all; IPA: Mandaic spelling written plene (t-a-n-a), row style (ࡍࡅࡓࡀ nura)
+    ar_qur: ["دخان", "duxaːn"],  // Quranic Arabic Corpus dictionary, root د خ ن (Quran 41:11, 44:10) "Noun (41:11:6) dukhānun smoke ثُمَّ اسْتَوَىٰ إِلَى السَّمَاءِ وَهِيَ دُخَانٌ ... (44:10:5) bidukhānin smoke فَارْتَقِبْ يَوْمَ تَأْتِي السَّمَاءُ بِدُخَانٍ مُبِينٍ" https://corpus.quran.com/qurandictionary.jsp?q=dxn; IPA: Vocalised Quranic text dukhān. The row writes nouns without case endings (xubz, qalb)
   }
 };

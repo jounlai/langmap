@@ -613,6 +613,16 @@ WORDS.littlefinger = {
     h_vedic: "small",
     fa_clas: "small",
     lb: "small",
+    tvl: "child",
+    gcf: "small",
+    ar_ma: "small",
+    ar_sy: "khinsir",
+    ar_iq: "khinsir",
+    prs: "small",
+    nds: "small",
+    ext: "menique",
+    csb: "small",
+    sc: "small",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1177,5 +1187,15 @@ WORDS.littlefinger = {
     h_vedic: ["कनिष्ठिका", "kɐníʂʈʰikaː"],  // Monier-Williams 1899, p. 248 (Cologne Sanskrit Lexicon) "kaníṣṭhikā f. the little finger (aṅguli), ŚBr.; KātyŚr. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: MW gives the accented form kaníṣṭhikā and cites the Śatapatha Brāhmaṇa (Vedic prose). Transcribed in the row's style (ɐ for short a, acute accent kept, ʂʈʰ for ṣṭh).
     fa_clas: ["انگشت کوچک", "anɡuʃti kuːtʃak"],  // Steingass, Comprehensive Persian-English Dictionary (1892), p. 114, s.v. انگشت (DSAL) "— angushti kūchak, angushti kihīn, The little finger" https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=little%20finger&searchhws=no; IPA: Steingass romanizes it angushti kūchak, with the ezafe and a long ū. Transcribed in the classical style the row uses (a/u/iː/uː, with no modern æ/o).
     lb: ["klenge Fanger", "ˈklæŋə ˈfɑŋɐ"],  // Lëtzebuergesch Online Dictionnaire (LOD), entries FANGER1 and KLENG1 "Fanger, meaning 2, secondary headword 'klenge Fanger' = 'auriculaire, petit doigt'; IPA Fanger fˈɑŋɐ; kleng klæŋ" https://lod.lu/api/lb/entry/FANGER1; IPA: LOD gives IPA for both parts (Fanger fˈɑŋɐ, kleng klæŋ). The attributive -e is a regular schwa.
+    tvl: ["maikaotama", "maikaotama"],  // pl.wiktionary 'maikaotama' (język tuvalu), citing Jackson 2001 Tuvaluan dictionary p.150 "maikaotama ... rzeczownik: (1.1) anat. mały palec <ref>Jackson2001|strony=150</ref>; antonym maikaomatua" https://pl.wiktionary.org/wiki/maikaotama; IPA: Tuvaluan orthography is phonemic; the row writes IPA the same as the spelling (maatua /maːtua/)
+    gcf: ["tidwèt", "tidwɛt"],  // fr.wiktionary 'auriculaire' (noun, little finger), translation table "* {{T|gcf}} : {{trad|gcf|tidwèt}}" https://fr.wiktionary.org/wiki/auriculaire; IPA: Guadeloupean Creole GEREC spelling is phonemic, è = /ɛ/ (row: difé /dife/)
+    ar_ma: ["صبع صغير", "sˤbəʕ sˤɣiːr"],  // de.wiktionary 'kleiner Finger', Moroccan Arabic entry citing Harrell & Sobelman, A Dictionary of Moroccan Arabic (1963) s.v. little finger p.116, and Moscoso García, Diccionario español–árabe marroquí (2005) p.94 "اصبع صغير ... mundartnah: ṣbeʿ ṣġiṛ (Harrell/Sobelman 1963, »little: little finger«, S. 116); le-ṣbāʿ eṣ-ṣġīr (Moscoso 2005)" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Phonetic transcription given in the cited dictionaries (ṣbeʿ ṣġīr)
+    ar_sy: ["خنصر", "xansˤar"],  // de.wiktionary 'kleiner Finger', Syrian Arabic entry citing Stowasser & Ani, A Dictionary of Syrian Arabic (2004), s.v. finger, little finger, p.90 "Syrisch-Arabisch: خَنْصَر ḫanṣar; mundartnah: ḫaṇṣaṛ (Stowasser/Ani 2004, »finger, little finger«, S. 90)" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Transcription in the cited dictionary (ḫanṣar)
+    ar_iq: ["خنصر", "xunsˤur"],  // de.wiktionary 'kleiner Finger', Iraqi Arabic entry citing Clarity, Stowasser & Wolfe, A Dictionary of Iraqi Arabic (1964) p.70 and Woodhead & Beene (1967) p.147 "Irakisch-Arabisch: خُنْصُر ḫunṣur (Clarity et al. 1964, »finger: little finger«, S. 70; Woodhead/Beene 1967, »x-n-ṣ-r: xunṣur«, S. 147)" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Transcription in the cited dictionaries (xunṣur)
+    prs: ["انگشت خورد", "anɡuʃti xuːɾd"],  // de.wiktionary 'kleiner Finger', Persian section, Dari (DMG) line "Dari: انگشت خورد angušt-i ḫūrd, angošt-e ḫūrd (Farsi: انگشت کوچک angošt-e kūčak)" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: DMG transliteration given for the Dari form (angušt-i ḫurd); written in the row's Dari IPA style [verifier: Word confirmed: Dari انگشت خورد angušt-i ḫūrd. Two IPA fixes. The row writes ezafe as an attached -i with no tie (tuxmi murɣ, mɑːdari kajˈkɑːn), so ‿i becomes -]
+    nds: ["lütt Finger", "lʏt ˈfɪŋɐ"],  // de.wiktionary 'kleiner Finger', translation table "*{{nds}}: {{Ü|nds|lütt Finger}} {{m}}, {{Ü|nds|Pink}} {{m}}" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Regular Low German spelling as the row uses it (Water /ˈvaːtɐ/, final -er = ɐ)
+    ext: ["zeñique", "θeˈɲike"],  // de.wiktionary 'kleiner Finger', translation table "*{{ext}}: {{Ü|ext|zeñique}} {{m}}; regional (Acehúche) meñicli, (Mérida) moñicli, moñiqui" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Regular Extremaduran/Spanish-type spelling (z = θ, ñ = ɲ, qu = k); row augua /ˈawɣwa/
+    csb: ["malëczk", "ˈmalɜtʃk"],  // de.wiktionary 'kleiner Finger', translation table "*{{csb}}: {{Ü|csb|malëczk}} {{m}}, {{Ü|csb|môłi pôlc}} {{m}}" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Regular Kashubian spelling as the row uses it (ë = ɜ in mëma /ˈmɜma/, cz = tʃ, initial stress)
+    sc: ["poddighe minore", "ˈpoɖɖiɡe miˈnore"],  // de.wiktionary 'kleiner Finger', Sardinian, Logudorese list (matches row: abba, fogu) "Logudoresisch: ... poddighe minore {{m}}, poddighe pitzinnu, poddigheddu ..." https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Regular Sardinian spelling (dd = retroflex ɖɖ, gh = ɡ), row writes no lenition (fogu /ˈfoɡu/)
   },
 };

@@ -500,6 +500,10 @@ WORDS.river = {
     he_mis: "nahar",
     vi_han: "plain",
     orv: "reka",
+    tpn: "plain",
+    kaw: "plain",
+    mga: "abu",
+    oar: "nahar",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -969,5 +973,9 @@ WORDS.river = {
     he_mis: ["נהר", "naˈhar"],  // Jastrow, Dictionary of the Targumim, Talmud Babli and Yerushalmi, and the Midrashic Literature (1903), via Sefaria lexicon API "נָהָר — "river, stream, canal"" https://www.sefaria.org/api/words/נהר; IPA: Row convention (stress-marked Tiberian-style reading, as in גמל ɡaˈmal and ירוק jaˈroq); vocalisation נָהָר from Jastrow and Klein
     vi_han: ["河", "haː˨˩"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net); Wiktionary 河 sense 2 'river' "Âm Hán Việt: hà — Thiều Chửu ①: "Sông."" https://hvdic.thivien.net/whv/河; IPA: Same reading hà already used in this row for 何 (haː˨˩); huyền tone ˨˩ per row
     orv: ["рѣка", "rʲeˈka"],  // Wiktionary рѣка (Old East Slavic section) "Old East Slavic рѣка (rěka) f. 'river', from Proto-Slavic *rěka" https://en.wiktionary.org/wiki/рѣка; IPA: Row transliteration flavour (ѣ = ʲe as in медвѣдь medvʲedĭ, горѣти ɡorʲeti); stress as in Russian река́ and row's вода voˈda
+    tpn: ["ʼy", "ʔɨ"],  // English Wiktionary, Old Tupi 'y (further reading: Navarro 2013, 'y, p.513) "Pronunciation: IPA /ʔɨ/ [ˈʔɨ] ... Noun: 1. water 2. river 3. spring (water source)" https://en.wiktionary.org/wiki/%27y; IPA: The IPA comes from the entry. The surface uses the row's own spelling with U+02BC (water=ʼy /ʔɨ). It is the same word as the row's water: in Old Tupi one word covers water and river.
+    kaw: ["ꦭ꧀ꦮꦃ", "lwah"],  // Zoetmulder 1982, Old Javanese-English Dictionary, entry 1070:10, via SEAlang OJED; also English Wiktionary 'lwah' (Old Javanese), which cites Zoetmulder "lwah 1070:10 river; alwah 1070:10.1 with a river; aṅlwah 1070:10.2 like a river" http://sealang.net/ojed/search.pl?service=dictionary&form=short&query=lwah; IPA: Romanised Zoetmulder spelling read with the row's own convention, where the IPA equals the romanisation (sea=ꦭꦺꦴꦢ꧀ /lod, feather=ꦮꦸꦭꦸ /wulu). Javanese script: la + pangkon + wa (forms the pasangan cluster, like the row's ꦄꦒ꧀ꦤꦶ agni) + wignyan for final h.
+    mga: ["ab", "aβ"],  // English Wiktionary, Middle Irish ab (alt. aband, abann; gen. aba; from Old Irish aub); eDIL 1 ab (site search page did not return results to a script) "Middle Irish ... Noun: ab (genitive aba) f ... # river ... Descendants: Irish abha, abhainn; Manx awin; Scottish Gaelic abhainn" https://en.wiktionary.org/wiki/ab; IPA: The source gives no IPA. It comes from the row's own regular rule: final post-vocalic b is lenited /β/, as in the row's dub /duβ, slíab /sʲlʲiːaβ.
+    oar: ["נהר", "nahar"],  // Comprehensive Aramaic Lexicon (CAL), entry nhr, nhrʾ (nhar, nahrā) n.m. 'river'. Old Aramaic attestation: Tell Fekheriye (Fakh. 4) "nhr, nhrˀ (nhar, nahrā) n.m. river — 1 river, canal Common Aramaic ▶ Fakh.4 gwgl | nhr | klm : [Hadad,] canal inspector of all rivers" https://cal.huc.edu/oneentry.php?lemma=nhr%20N&cits=all; IPA: CAL vocalises the later form nhar/nahrā. The absolute nahar (qatal pattern, Proto-Semitic *nahar-) follows the row's convention of unreduced pretonic vowels (cf. row say=ʔamar, eat=ʔakal, kill=qatˤal, rain=maːtˤar). The second /a/ is confirmed by the emphatic nahrā.
   }
 };

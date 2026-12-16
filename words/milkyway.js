@@ -471,6 +471,13 @@ WORDS.milkyway = {
     btx: "other",
     shu: "road",
     tdd: "road",
+    tvl: "other",
+    fud: "other",
+    wls: "other",
+    rtm: "other",
+    fj: "road",
+    kaw: "other",
+    csb: "milk",
   },
   routes: {
     milk: {"color":"#2563eb","emoji":"🥛","en":"milk","ja":"乳","ko":"젖","zh":"乳汁","yue":"奶","vi":"sữa","th":"น้ำนม","id":"susu","hi":"दूध","de":"Milch","fr":"lait","it":"latte","es":"leche","pt":"leite","ru":"молоко","uk":"молоко","ar":"حليب","he":"חלב","sw":"maziwa"},
@@ -885,5 +892,12 @@ WORDS.milkyway = {
     btx: ["serese", "sərəsə"],  // Kamus Karo Online (kamuskaro.com, Indonesian–Karo).
     shu: ["مرحال", "murhaːl"],  // SIL lexicon (Heath & Mahadi 2021, p.126).
     tdd: ["ᥑᥨᥢᥴᥖᥣᥒᥰᥚᥤᥴ", "xon˧˥taːŋ˥pʰi˧˥"],  // Luo Yongxian 1999, A dictionary of Dehong, Southwest China (Pacific Linguistics C-145), ANU Open Research PDF https://op.
+    tvl: ["Kaniva", "kaniva"],  // POLLEX-Online, entry PN *kaniwa 'The Milky Way' (Tuvalu reflex) "Tuvalu | Kaniva | The Milky Way" https://pollex.org.nz/entry/kaniwa/; IPA: Tuvaluan orthography is phonemic and the row reads it letter for letter (vakalele /vakalele/). Same form and style as the existing to/tkl/niu Kaniva /kaniva/ cells
+    fud: ["Kaniva", "kaniva"],  // POLLEX-Online, entry PN *kaniwa (East Futuna reflex, source Rensch) "East Futuna | Kaniva | Voie lactée | (Rch)" https://pollex.org.nz/entry/kaniwa/; IPA: Regular phonemic orthography, read as the row does (manava /manava/)
+    wls: ["Kaniva", "kaniva"],  // POLLEX-Online, entry PN *kaniwa (East Uvea = Wallisian reflex, source Rensch) "East Uvea | Kaniva | Voie lactée | (Rch)" https://pollex.org.nz/entry/kaniwa/; IPA: Regular phonemic orthography, read as the row does (manava /manava/, vakalele /vakalele/)
+    rtm: ["Kaniva", "kaniva"],  // POLLEX-Online, entry PN *kaniwa (Rotuman reflex, Churchward; flagged as borrowed from Polynesian) "Rotuman | Kaniva | The Milky Way Borrowed | (Cwd)" https://pollex.org.nz/entry/kaniwa/; IPA: Plain Rotuman letters with no diacritics, read as the row reads its unmarked cells (kele /kele/, toto /toto/). The row usually leaves stress unmarked
+    fj: ["sala ni cagi", "sala ni ðaŋi"],  // Austronesian Comparative Dictionary (lexibank/acd forms.csv), Fijian, source capell1968 (Capell, A New Fijian Dictionary) "Fijian | sala ni caŋi | the Milky Way | capell1968" https://acd.clld.org/; IPA: Literally 'path of the wind'. ACD writes ŋ for standard Fijian g; the surface uses standard spelling. The row's own words give the reading: sala 'road' = /sala/, cagi 'wind' = /ðaŋi/
+    kaw: ["ꦮꦶꦤ꧀ꦠꦁ ꦮꦸꦮꦸꦂ", "wintaŋ wuwur"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2339:1 wuwur; also in ACD citing zoetmulder1982 "wuwur, wintaṅ wuwur 2339:1 the Milky Way; a galaxy; awuwur 2339:1.1 scattered" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wuwur; IPA: Romanised headword read directly (ṅ = ŋ). The Javanese-script spelling is a transliteration using the row's rules (pangkon cluster as in ꦄꦒ꧀ꦤꦶ, cecak ꦁ = ŋ, layar ꦂ = final r as in ꦠꦶꦩꦸꦂ timur)
+    csb: ["Droga Mlécznô", "ˈdrɔɡa ˈmletʃnɞ"],  // pl.wiktionary, Droga Mlécznô (język kaszubski), referencing Gołąbek 2014 p.68; en.wiktionary Milky Way table has Kashubian Mlecznô Droga "Droga Mlécznô (język kaszubski) ... fraza rzeczownikowa, rodzaj żeński, nazwa własna: (1.1) astr. Droga Mleczna [ref Gołąbek2014, strony=68]" https://pl.wiktionary.org/wiki/Droga_Mlécznô; IPA: Regular Kashubian orthography as the row reads it: ô = ɞ (ptôch /ptɞx/, czôrny /ˈtʃɞrni/), é = e (knéga /ˈkneɡa/), cz = tʃ, fixed initial stress per word (ˈtʃɞrni)
   },
 };

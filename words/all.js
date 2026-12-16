@@ -453,6 +453,11 @@ WORDS.all = {
     ar_qur: "kull",
     ota: "plain",
     orv: "wisas",
+    ohu: "plain",
+    kaw: "plain",
+    xng: "plain",
+    myz: "kull",
+    oar: "kull",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -866,5 +871,10 @@ WORDS.all = {
     ar_qur: ["كل", "kull"],  // Quranic Arabic Corpus, Quran Dictionary, root ك ل ل "The triliteral root kāf lām lām occurs 377 times … 359 times as the nominal kull (كُلّ) … (2:31:4) kullahā 'all of them'; (2:60:16) kullu 'all'" https://corpus.quran.com/qurandictionary.jsp?q=kll; IPA: the corpus's vowelled form kull (كُلّ), regular reading as in the row (dubb, qitˤtˤ)
     ota: ["هپ", "hep"],  // Redhouse, Turkish and English Lexicon (1890), p. 2157; Kelekian, Dictionnaire turc-français p. 1321 (cited in English Wiktionary ota هپ) "Ottoman Turkish هپ (hep) adjective — all; adverb — wholly, entirely" https://en.wiktionary.org/wiki/%D9%87%D9%BE; IPA: Ottoman read by Turkish pronunciation, as the row does (ایپ ip, دیز diz); hep is regular
     orv: ["вьсь", "vĭsĭ"],  // English Wiktionary, Old East Slavic вьсь (Sreznevsky I:471), 'entire, whole; (in the plural) all' "вьсь (vĭsĭ) — entire, whole; (in the plural) all. 'Б҃ъ ѥсть надъ всѣми вѣки…' — God is above all lives; (ca. 11th CE) IPA /ˈʋʲɪsʲɪ/" https://en.wiktionary.org/wiki/%D0%B2%D1%8C%D1%81%D1%8C; IPA: Wiktionary 11th-century IPA /ˈʋʲɪsʲɪ/, with v for ʋ to match the row (въшь vŭʃĭ) [verifier: The word is confirmed. The row, however, writes the yers as ĭ/ŭ (въшь vŭʃĭ, огнь oɡnĭ, пальць palĭtsĭ, съпати sŭpati), not as ɪ with palatalization marks. So th]
+    ohu: ["mend", "mɛnd"],  // Halotti beszéd és könyörgés (Pray Codex, c. 1192–95), hu.wikisource "Eſ mend paradiſumben uolov gimilcictul munda neki elnie ... ge mend w foianec halalut evec ('all his kind ate death')" https://hu.wikisource.org/wiki/Halotti_beszéd_és_könyörgés; IPA: Old Hungarian reading of mend (later mind), written in the row's normalised style (szèm /sɛm/)
+    kaw: ["ꦏꦧꦺꦃ", "kabeh"],  // en.wiktionary 'kabéh' (Old Javanese), ref. ACD *qabis "kabéh — Adverb # all; everything. Descendants: jv kabèh, ban kabéh, mad kabhi" https://en.wiktionary.org/wiki/kabéh; IPA: Regular Old Javanese spelling (é = taling e), row style ꦮꦫꦶꦃ /warih/
+    xng: ["ᠪᠦᠷᠢᠨ", "byrin"],  // en.wiktionary 'ꡎꡦꡟ ꡘꡞꡋ' (Middle Mongol), ref. Tumurtogoo, Mongolian Monuments in ʼPhags-pa Script, pp.143, 182 "ʼPhags-pa script spelling of ᠪᠦᠷᠢᠨ (bwyryn, bürin). Adjective (ts=bürin) # all, entire" https://en.wiktionary.org/wiki/ꡎꡦꡟ_ꡘꡞꡋ; IPA: Transcription bürin from the source, in the row's style (ü = y: ᠰᠢᠳᠦᠨ /ʃidyn/)
+    myz: ["ࡊࡅࡋ", "kul"],  // en.wiktionary 'ࡊࡅࡋ' (Classical Mandaic) "{{head|myz|adj|tr=kul}} # all" https://en.wiktionary.org/wiki/ࡊࡅࡋ; IPA: Transliteration kul given by the source (row: ࡀࡊࡀࡋ /akal/)
+    oar: ["כל", "kul"],  // en.wiktionary 'כל' (Aramaic), refs CAL kl, Jastrow 1903, Payne Smith 1902 "Pronunciation: IPA /kul/. Particle (tr=kol) # all, every, whole" https://en.wiktionary.org/wiki/כל; IPA: Wiktionary IPA /kul/
   }
 };

@@ -1211,6 +1211,7 @@ WORDS.bird = {
     psi: "parande",
     fia: "plain",
     luz: "plain",
+    egy_dem: "plain",
   },
   routes: {
     bird: {"color":"#2563eb","emoji":"🐦","en":"English bird (bird, brid, birdo)","ja":"英語 bird (bird, brid, birdo)","ko":"영어 bird (bird, brid, birdo)","zh":"英语 bird (bird, brid, birdo)","yue":"英語 bird (bird, brid, birdo)","vi":"tiếng Anh bird (bird, brid, birdo)","th":"ภาษาอังกฤษ bird (bird, brid, birdo)","id":"bahasa Inggris bird (bird, brid, birdo)","hi":"अंग्रेज़ी bird (bird, brid, birdo)","de":"englisch bird (bird, brid, birdo)","fr":"l'anglais bird (bird, brid, birdo)","it":"l'inglese bird (bird, brid, birdo)","es":"el inglés bird (bird, brid, birdo)","pt":"o inglês bird (bird, brid, birdo)","ru":"английское bird (bird, brid, birdo)","uk":"англійське bird (bird, brid, birdo)","ar":"الإنجليزية bird (bird، brid، birdo)","he":"האנגלית bird (bird, brid, birdo)","sw":"Kiingereza bird (bird, brid, birdo)"},
@@ -2452,5 +2453,6 @@ WORDS.bird = {
     psi: ["پرنده", "parinda"],  // LSI (Grierson), Eastern Pashai.
     fia: ["kawarti", "kawarti"],  // Lepsius 1880, Nubische Grammatik, Deutsch-Nubisches Wörterbuch (archive.org nubischegrammati00leps_0, djvu OCR; M. = Mah.
     luz: ["bâhenda", "bɑːhenˈda"],  // Persian Wikipedia 'گویش لری جنوبی' vocabulary table (https://fa.wikipedia.org/wiki/لری_جنوبی).
+    egy_dem: ["hꜥleṱ", "haleːt"],  // en.wiktionary Coptic 'ϩⲁⲗⲏⲧ', etymology (refs Černý 280, Crum 671–672, Vycichl 296) "From Demotic hꜥleṱ 'bird', from Demotic ḥl 'to fly' ... Pronunciation: IPA */haˈleːt/" https://en.wiktionary.org/wiki/ϩⲁⲗⲏⲧ; IPA: Coptic-based reconstruction */haˈleːt/, as the row gives Demotic words their Coptic pronunciation (ṯꜣw /teːu/)
   },
 };

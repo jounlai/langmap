@@ -441,6 +441,7 @@ WORDS.wash = {
     p_ine: "lewh",
     ang: "waskan",
     he_mis: "plain",
+    xum: "lewh",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -850,5 +851,6 @@ WORDS.wash = {
     p_ine: ["*lewh₃-", "lewh₃"],  // de Vaan, Etymological Dictionary of Latin (2008), s.v. lavō, pp. 330–331 (cited in Wiktionary Reconstruction:Proto-Indo-European/lewh₃-) "*lewh₃- … to wash" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/lewh₃-; IPA: Reconstruction notation, a verb root as the row writes *weyd- / wejd
     ang: ["wascan", "ˈwɑskɑn"],  // Wiktionary, Old English wascan (Bosworth-Toller was unreachable during this round) "IPA: /ˈwɑs.kɑn/ … to wash" https://en.wiktionary.org/wiki/wascan; IPA: Wiktionary pronunciation section
     he_mis: ["רוחץ", "roħesˤ"],  // Mishnah, Sotah 9:6 and Shabbat 22:6 (Mechon Mamre edition, after the Maimonides manuscript) "זקני אותה העיר רוחצין את ידיהם במים במקום עריפתה של עגלה (Sotah 9:6); אבל רוחץ כדרכו (Shabbat 22:6)" https://mechon-mamre.org/b/h/h35.htm; IPA: Participle, as the row writes אוכל ʔoxel; Tiberian-style values ħ, sˤ as the row uses them
+    xum: ["vutu", "ˈwutu"],  // kaikki.org Umbrian (wiktextract of en.wiktionary) entry 𐌅𐌖𐌕𐌖 (vutu) "𐌅𐌖𐌕𐌖 (vutu) verb: 'to wash'. From Proto-Italic *lowō" https://kaikki.org/dictionary/Umbrian/index.html; IPA: The row reads Umbrian v/u as /w/ (uinu = ˈwiːnu, auif = ˈawif), with initial stress
   }
 };

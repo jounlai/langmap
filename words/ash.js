@@ -573,6 +573,9 @@ WORDS.ash = {
     he_mis: "plain",
     och: "hui",
     prg: "plain",
+    orv: "pepel",
+    ohu: "plain",
+    kaw: "qabu",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1121,5 +1124,8 @@ WORDS.ash = {
     he_mis: ["אפר", "ˈʔefer"],  // Mishnah Parah 9:7 (Mechon Mamre text; also he.wikisource) "אפר כשר שנתערב באפר מקלה--הולכין אחר הרוב ליטמא" https://he.wikisource.org/wiki/משנה_פרה_ט_ז; IPA: standard vocalisation אֵפֶר; row style ˈʔeven for אבן, spirant f after vowel
     och: ["灰", "*m̥ˤə"],  // Baxter–Sagart 2014 OC data (Module:zh/data/och-pron-BS/灰) "{ "huī", "xwoj", "*m̥ˤə", "ashes" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/灰; IPA: Baxter–Sagart reconstruction
     prg: ["pelanne", "pelane"],  // V. Mažiulis, Prūsų kalbos etimologijos žodynas III 246–247 (prusistika.flf.vu.lt) "pelanne „assche (Asche) – pelenai“ E 37 nom. sg. fem. = pr. *pelanē" https://www.prusistika.flf.vu.lt/zodynas/paieska/; IPA: Elbing spelling read as the row reads it (panno ˈpano: double consonant = single; kelan kelan, no stress marked)
+    orv: ["пепелъ", "pepelŭ"],  // ru.wiktionary Шаблон:этимология:пепел (Vasmer); en.wiktionary 'ash' translations "Vasmer: «праслав. (…), родственной др.-русск. пепелъ, попелъ»; en: Old East Slavic: попелъ m, пепелъ m" https://ru.wiktionary.org/wiki/Шаблон:этимология:пепел; IPA: Row's OES transliteration with ъ = ŭ (зубъ /zubŭ/, листъ /listŭ/)
+    ohu: ["homou", "homou"],  // Halotti beszéd és könyörgés (Pray Codex, c. 1192–95), hu.wikisource "Latiatuc feleym zumtuchel mic vogmuc. yſa pur eſ chomuv uogmuc. ('dust and ash are we')" https://hu.wikisource.org/wiki/Halotti_beszéd_és_könyörgés; IPA: Standard Old Hungarian reading of chomuv as homou (isa, por ës homou vogymuk), in the row's normalised style as for gyimilcs from the same text
+    kaw: ["ꦲꦮꦸ", "hawu"],  // en.wiktionary 'hawu' (Old Javanese), further reading Zoetmulder 1982 "hawu: inherited from Proto-Malayo-Polynesian *qabu. Noun # ash # powder. Alternative forms: awu. Descendants: jv ꦲꦮꦸ" https://en.wiktionary.org/wiki/hawu; IPA: Regular Old Javanese spelling as the row uses it (ꦲꦔꦶꦤ꧀ /haŋin/)
   }
 };

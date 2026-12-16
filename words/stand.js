@@ -503,6 +503,7 @@ WORDS.stand = {
     ja_edo: "plain",
     oar: "plain",
     myz: "plain",
+    ar_qur: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -963,5 +964,6 @@ WORDS.stand = {
     ja_edo: ["立つ", "tatsɯ"],  // 精選版 日本国語大辞典 (kotobank), た・つ【立・起・建】 "「イエガ tatçu (タツ)」(日葡辞書 1603‐04) ... 「すぐにたって見やう」(滑稽本・八笑人（1820‐49）四)" https://kotobank.jp/word/%E7%AB%8B%E3%81%A4-561151; IPA: kana reading たつ, Nippo jisho romanization tatçu; row IPA style
     oar: ["קם", "qaːm"],  // CAL, qwm vb. 'to rise; to stand; to last' — Zakkur a3 (Old Aramaic) "qwm (a/u) vb. to rise; to stand; to last ... (1) to be present OA ... Zak.a3: wqm | ˁmy | whmlkny | bˁlšm[yn : Belshamain stood (with me)" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: perfect 3ms of hollow root, CAL vocalization qām
     myz: ["ࡒࡀࡌ", "qam"],  // CAL, qwm vb. — Mandaic citations "(3) to rise from sleep, wake up Qumran, Syr, JBA, Man ... JohnBook 54:10: qam ˁudnai mn mišma : my ears stopped hearing ... (1) to be stuck, stay in one place, remain ... Man" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: Mandaic perfect 3ms qam, same pattern as row's say ࡀࡌࡀࡓ amar
+    ar_qur: ["قام", "qaːma"],  // Quranic Arabic Corpus dictionary, root ق و م (form I verb qāma, 33 times) "33 times as the form I verb qāma (قَامَ) ... (2:20:13) qāmū they stand; (2:275:8) yaqūmu stands" https://corpus.quran.com/qurandictionary.jsp?q=qwm; IPA: Vocalised citation form qāma, the 3sg perfect, like the row's eat أكل /ʔakala/ and drink شرب /ʃariba/
   }
 };

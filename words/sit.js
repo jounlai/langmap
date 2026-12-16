@@ -536,6 +536,7 @@ WORDS.sit = {
     he_mis: "plain",
     ar_qur: "qaad",
     sa: "sed",
+    bzg: "plain",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1040,5 +1041,6 @@ WORDS.sit = {
     he_mis: ["יושב", "joˈʃev"],  // Jastrow (Sefaria lexicon), s.v. יָשַׁב "יָשַׁב — to sit down, rest; to dwell … Macc. III, 15 … היושב ולא עבר … ‘sit and do nothing’ (Erub. 100ᵃ)" https://www.sefaria.org/Jastrow; IPA: active participle yōšēv, matching the row's participle verbs (אוכל ʔoxel, שותה ʃote); regular reading of the pointing
     ar_qur: ["قعد", "qaʕada"],  // Quranic Arabic Corpus, Quran Dictionary, root ق ع د "occurs 31 times … 12 times as the form I verb qaʿada (قَعَدَ) … Verb (form I) — to sit (3:168:4) waqaʿadū 'while they sat'" https://corpus.quran.com/qurandictionary.jsp?q=qEd; IPA: vowelled perfect 3sg qaʿada, the same form as the row's eat أكل ʔakala and drink شرب ʃariba
     sa: ["सीदति", "siːdɐti"],  // Monier-Williams, Sanskrit-English Dictionary (Cologne digital edition), p. 1138, root 2. sad "2. sad cl. 1. or cl. 6. P. (Dhātup. xx, 24) sīdati … to sit down (esp. at a sacrifice), sit upon or in or at, RV.; AV.; VS.; ŚBr." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: regular Devanagari to IPA in the row's style (खादति kʰaːdɐti, 3sg present)
+    bzg: ["mikod", "mikod"],  // Austronesian Comparative Dictionary (lexibank/acd forms.csv), Favorlang/Babuza, cognate set 10690 "Favorlang/Babuza | m-ikod | to sit" https://acd.clld.org/; IPA: Plain Favorlang letters read as the row reads them (man /man/, mado /mado/). The m- verb prefix is kept as in the row's drink micham. ACD's morpheme hyphen is dropped, as the row writes its verbs unhyphenated
   }
 };

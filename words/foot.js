@@ -1240,6 +1240,7 @@ WORDS.foot = {
     dyo: "leg+foot",
     mwk: "leg+foot",
     osc: "distinct",
+    egy_dem: "distinct",
   },
   routes: {
     "distinct": {"color": "#2563eb", "emoji": "🦶", "en": "a word of its own", "ja": "足だけの語", "ko": "발만의 낱말", "zh": "脚有专词", "yue": "腳有專詞", "vi": "có từ riêng", "th": "มีคำเฉพาะ", "id": "punya kata sendiri", "hi": "अपना अलग शब्द", "de": "eigenes Wort", "fr": "un mot à lui", "it": "una parola propria", "es": "palabra propia", "pt": "palavra própria", "ru": "своё слово", "uk": "власне слово", "ar": "كلمة خاصة به", "he": "מילה משלה", "sw": "neno lake lenyewe"},
@@ -2441,5 +2442,6 @@ WORDS.foot = {
     dyo: ["kajaam", "kaɟaːm"],  // Sapir, J.D. & B. Goudjabi, Kujamaat Jóola–French–English Dictionary (1994–2011), https://uva.theopenscholar.com/kujamaat.
     mwk: ["sin", "sin"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     osc: ["pedú", "pedo"],  // IE-CoR, Oscan 'foot' "osc foot | pedú | Native script: pedú (A.pl.? CA B 30)" https://iecor.clld.org/; IPA: Oscan-alphabet ú = /o/, as in the row's trííbúm /triːbom/. IE-CoR itself marks the case as uncertain
+    egy_dem: ["rt", "rat"],  // en.wiktionary, Egyptian rd (Descendants section) "rd: foot, leg ... Descendants: Demotic rt → Coptic ⲣⲁⲧ⸗ (Sahidic, Bohairic)" https://en.wiktionary.org/wiki/rd; IPA: vowels taken from the Coptic descendant ⲣⲁⲧ, the same method the row uses (ḏr.t /toːre/ from ⲧⲱⲣⲉ)
   },
 };

@@ -636,6 +636,8 @@ WORDS.meat = {
     he_mis: "basar",
     ar_qur: "lahm",
     mga: "feoil",
+    tpn: "plain",
+    xum: "plain",
   },
   family2: {
     tl: "caro",
@@ -1252,5 +1254,7 @@ WORDS.meat = {
     he_mis: ["בשר", "basar"],  // Jastrow, Dictionary (Sefaria lexicon API), בָּשָׂר "בָּשָׂר ... body (b. h.); flesh, meat. Ḥull. VIII, 1 כל הב׳ any kind of meat" https://www.sefaria.org/api/words/בשר; IPA: Pointing בָּשָׂר gives basar (שׂ = s; b is not spirantized word-initially). The row uses plain phonemic forms.
     ar_qur: ["لحم", "laħm"],  // Qur'an 2:173 (Uthmani text via alquran.cloud) "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ" https://api.alquran.cloud/v1/ayah/2:173; IPA: The fully vowelled Qur'anic text has laḥm. Pausal stem form, like the row's كلب /kalb/.
     mga: ["feóil", "fʲoːlʲ"],  // eDIL, entry 21641 feóil "feóil n i, f. ... Flesh, both of living and dead bodies, often of meat" https://dil.ie/; IPA: Regular orthography: f before slender eó is fʲ, as in the row's fer /fʲer/; ó is oː; final il is lʲ.
+    tpn: ["oʼo", "ɔˈʔɔ"],  // en.wiktionary Old Tupi o'o (kaikki dump; after Navarro's Dicionário de tupi antigo) "o'o noun [to'o] /ɔˈʔɔ/ | meat; flesh (muscle tissue of an animal)"; IPA: Wiktionary IPA /ɔˈʔɔ/; apostrophe written ʼ as in the row (kaʼi, nheʼã)
+    xum: ["pelmner", "ˈpelmner"],  // en.wiktionary Umbrian pelmner (kaikki dump) "pelmner noun | meat. Perhaps inherited from Proto-Italic *pelp-m(e)n-. Compare Latin pulmentum and Latin pulpa"; IPA: Transliteration read by the row's rules, initial stress. An attested genitive, like the row's matrer
   }
 };

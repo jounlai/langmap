@@ -583,6 +583,7 @@ WORDS.child = {
     jvn: "plain",
     he_mis: "plain",
     ota: "plain",
+    ja_edo: "plain",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1140,5 +1141,6 @@ WORDS.child = {
     jvn: ["bocah", "bɔtʃah"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) botyah 'child' (111×, e.g. Matt 2:16 matèni botyah kabèh 'kill all the children'); the Bible spells c as ty (sutyi = suci), the row writes c as in cangkem; same word as the jv row's bocah
     he_mis: ["תינוק", "tinoq"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli, Yerushalmi and Midrashic Literature (via Sefaria lexicon API) "תִּינוֹק (יָנַק) child, boy. Sabb. 151b ... Yoma VIII, 4" https://www.sefaria.org/api/words/תינוק; IPA: Jastrow's pointing תִּינוֹק gives tinoq. Written in the row's simple phonemic style, with q for ק, as in קרקע /ˈqarqaʕ/.
     ota: ["چوجق", "tʃoˈdʒuk"],  // Wiktionary Ottoman Turkish entry چوجق, citing Redhouse (1890) p. 734 and Meninski col. 1673 "چوجق (çocuk) noun: 1. pigling, piglet; 2. child, brat, bairn" https://en.wiktionary.org/wiki/چوجق; IPA: Romanization çocuk. Final stress and k for ق follow the row's convention (بالق /baˈlɯk/, كوپك /køˈpek/).
+    ja_edo: ["子供", "kodomo"],  // 精選版 日本国語大辞典 (kotobank) s.v. こ‐ども【子供】 "③ ( 大人に対して ) 児童。小児。わらべ。… 語誌: 中世、近世には「こども衆」という語を生じるなど、「大人に対する小児」の用法がいちだんと一般化し… 近世に入り、「子供」の表記を生じた。" https://kotobank.jp/word/%E5%AD%90%E4%BE%9B-503268; IPA: Kana reading こども, in the row's broad IPA (飲む = nomɯ, 良い = joi)
   }
 };

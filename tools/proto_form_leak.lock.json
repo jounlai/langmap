@@ -1174,5 +1174,11 @@
     "proto": "ptrk",
     "ruling": "inherited",
     "note": "Ottoman Turkish ot 'grass' continues Proto-Turkic *ot (Clauson; Nişanyan) — inheritance on a corpus row, not a leak. Ruled 2026-12-17 (gap survey round 1)."
+  },
+  "kaw|breast": {
+    "form": "susu",
+    "proto": "paus",
+    "ruling": "inherited",
+    "note": "Old Javanese susu 'breast' (Zoetmulder) continues Proto-Austronesian *susu — inheritance on a corpus row, not a leak. Ruled 2026-12-17 (gap survey round 2)."
   }
 }

@@ -850,6 +850,8 @@ WORDS.grandmother = {
     pi_edu: "unknown",
     ko_hg: "unknown",
     ar_lb: "one",
+    mga: "one",
+    prg: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1644,5 +1646,7 @@ WORDS.grandmother = {
     pi_edu: ["ayyikā", "ajːikaː"],  // PTS Pali-English Dictionary (DSAL), s.v. Ayyaka ""f. ayyakā grandmother, granny Vin ii.169; S i.97; J ii.349" … variant ayyikā Th 2, 159; Vism 379" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=ayyaka&searchhws=yes; IPA: Regular Pali romanisation (yy = jː, ā = aː); matches the pi row अय्यिका ajːikaː
     ko_hg: ["아매", "amɛ"],  // 우리말샘 (opendict.korean.go.kr) 아매「001」 "아매「001」「명사」 ‘할머니’의 방언(함북)." https://opendict.korean.go.kr/search/searchResult?query=아매; IPA: Hangul reading; row writes ㅐ as ɛ (배 pɛ, 새 sɛ). Note: recorded for North Hamgyong; row stands in South Hamgyong
     ar_lb: ["تيتا", "teːta"],  // Wiktionary تيتا (North Levantine Arabic) "North Levantine Arabic تيتا (tēta, tayta) /ˈteː.ta/ 'grandma' (hypocoristic); synonym سِتّو (sitto)" https://en.wiktionary.org/wiki/تيتا; IPA: Wiktionary IPA /ˈteː.ta/, unstressed as the row writes (ميّ majj). Note: labelled a pet name
+    mga: ["senmáthair", "ˈsʲenβ̃aːθirʲ"],  // English Wiktionary, Old Irish senmáthair (descendant: Middle Irish senmáthair; cites eDIL s.v. senmáthair, dil.ie/37152; Wb. 29d13) "senmáthair f (gen. senmáthar) – grandmother; /ˈsʲen.β̃aː.θəɾʲ/; Descendants: Middle Irish: senmáthair" https://en.wiktionary.org/wiki/senmáthair; IPA: Wiktionary Old Irish IPA /ˈsʲen.β̃aː.θəɾʲ/. The ending follows the row's máthair /maːθirʲ
+    prg: ["ane", "ˈane"],  // Kristina Brazaits, 'Johannes Bobrowski: Pruzzische Vokabeln', Otago German Studies (entry 7), citing Elbing Vocabulary E 172 and Mažiulis PKEŽ 1:76–77 "7 ane 'Großmutter' a) PS: E 172 ane 'altmuter (Großmutter)', 'senelė (tėvo ar motinos motina)', PKEŽ 1 76-77; LBV: ANE Ane: Großmutter / grandmother" https://otagogermanstudies.otago.ac.nz/ogs/en/article/download/325/267/540; IPA: Regular orthography reading, the same style as the row (paute /ˈpaute)
   },
 };

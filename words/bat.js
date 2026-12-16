@@ -840,6 +840,11 @@ WORDS.bat = {
     mez: "plain",
     mkz: "plain",
     nmn: "plain",
+    och: "pek",
+    akk: "plain",
+    sa_edu: "other",
+    mwl: "mouse",
+    bew: "plain",
   },
   routes: {
     mouse: {"color":"#ea580c","emoji":"🐭","en":"a mouse or rat","ja":"ネズミ","ko":"쥐","zh":"老鼠","yue":"老鼠","vi":"con chuột","th":"หนู","id":"tikus","hi":"चूहा","de":"Maus · Ratte","fr":"souris · rat","it":"topo · ratto","es":"ratón · rata","pt":"rato","ru":"мышь · крыса","uk":"миша · щур","ar":"فأر · جرذ","he":"עכבר · חולדה","sw":"panya"},
@@ -1643,5 +1648,10 @@ WORDS.bat = {
     mez: ["wāēnūkānahkwah", "wæːnuːkaːnahkwah"],  // Menominee Language program, menomineelanguage.com Teacher Resources (Nomenclature posters / flashcards).
     mkz: ["siri", "siri"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     nmn: ["dâ̰hn-tê", "da̰̤nte"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
+    och: ["蝠", "*[p]ək"],  // Baxter–Sagart 2014 Old Chinese reconstruction (system 1.1), as shown on en.wiktionary 蝠 "Baxter–Sagart system 1.1 (2014) Character 蝠 ... Middle Chinese ‹ pjuwk › Old Chinese /*[p]ək/ English bat (Sagart, 2017); etymology: From Proto-Sino-Tibetan *pək 'bat'" https://en.wiktionary.org/wiki/蝠; IPA: B–S reconstruction notation as stated in the source; row uses B–S style (*s.turʔ)
+    akk: ["𒋢𒁷𒄷", "sutinːu"],  // Akkadian Dictionary (Association Assyrophile de France), entry 6739; fr.wiktionary 𒋢𒁷𒄷 (Akkadian section, cites the same entry) "AAF: 'suttinnu / sutinnu [SU.TIN.MUŠEN] [Animals → Wild]'; fr.wiktionary: '𒋢𒁷𒄷 suttinnu, sutinnu ... transcription : SU.TIN.MUŠEN — Chauve-souris (mammifère volant)'" http://www.assyrianlanguages.org/akkadian/dosearch.php?searchkey=6739&language=id; IPA: Akkadian normalized reading sutinnu given in the source (variant suttinnu); gemination written with ː as in the row's umːu
+    sa_edu: ["अजिनपत्रा", "ɐdʑinɐpɐtɾaː"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 10,2 "ajina-pattrā or ajina-pattrī or ajina-pattrikā, f. a bat. (also carma-caṭakā f. 'a bat', p. 390)" https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ajinapattrA&input=slp1&output=iast; IPA: Regular reading of Devanagari in this row's style (जलम् /dʑɐlɐm, a = ɐ); same word as the existing sa cell अजिनपत्रा [verifier: MW p. 10,2: 'ajina-pattrā or -pattrī or -pattrikā, f. a bat'. The word is confirmed. The IPA needs the tap ɾ, as in the sa_edu row (सूर्यः suːɾjɐh, तारा taːɾaː)]
+    mwl: ["murciegano", "muɾˈsjeɣɐnu"],  // pt.wiktionary murciegano (Mirandês section); also listed in pt.wiktionary 'morcego' translations (mwl: murciegano, murcielago, murciego) "murciegano — proparoxítona mur·cie·ga·no, m. — (Mamífero) morcego (género Chiroptera); formas alternativas: murcielago, murciego" https://pt.wiktionary.org/wiki/murciegano; IPA: Orthographic reading using rules this row already shows: ci+e = sj (cien sjẽŋ, tierra ˈtjerɐ), intervocalic g = ɣ (auga ˈawɣɐ), unstressed final o = u, unstressed a = ɐ; stress per the source's 'proparoxítona' label (mur-CIE-ga-no)
+    bew: ["kalong", "kalɔŋ"],  // en.wiktionary kalong (Betawi section), via kaikki.org Betawi extract "kalong /kalɔŋ/ — fruit bat; flying fox (especially of the Pteropus genus). Borrowed from Javanese ꦏꦭꦺꦴꦁ (kalong, 'fruit bat')" https://en.wiktionary.org/wiki/kalong; IPA: IPA stated in the Wiktionary pronunciation section
   },
 };

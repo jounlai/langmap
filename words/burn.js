@@ -434,6 +434,7 @@ WORDS.burn = {
     och: "plain",
     vi_han: "plain",
     p_ine: "dhegwh",
+    kaw: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -834,5 +835,6 @@ WORDS.burn = {
     och: ["燒", "*[ŋ̊]ew"],  // Baxter–Sagart 2014 OC data (Wiktionary Module:zh/data/och-pron-BS/燒) "{ "shāo", "syew", "*[ŋ̊]ew", "burn" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/燒; IPA: Baxter–Sagart reconstruction, the notation the row uses
     vi_han: ["燒", "tʰiəw˧˧"],  // Thiều Chửu Hán Việt tự điển (hvdic.thivien.net) "Âm Hán Việt: thiêu , thiếu … Từ điển Thiều Chửu ① Ðốt." https://hvdic.thivien.net/whv/燒; IPA: Sino-Vietnamese reading thiêu, written in the row's style (鳥 điểu ɗiəw˧˩˧, level tone ˧˧)
     p_ine: ["*dʰegʷʰ-", "dʰeɡʷʰ"],  // UT Austin LRC Indo-European Lexicon (Pokorny IEW 240–41) + LIV² 133–134 as cited on Wiktionary "LRC: '240-41 dheg u̯ h- IE to burn'; Wiktionary: {{R:ine:LIV|head=*dʰegʷʰ-|pages=133-134}} # to burn" https://lrc.la.utexas.edu/lex/master/0380; IPA: reconstruction notation as the row writes verb roots (*h₁ed- /h₁ed)
+    kaw: ["ꦠꦸꦤꦸ", "tunu"],  // en.wiktionary via kaikki.org Old Javanese dump (Zoetmulder-based entry) "tunu (verb): to burn. Inherited from Proto-Malayo-Polynesian *tunu" https://en.wiktionary.org/wiki/tunu; IPA: regular Old Javanese orthography, as in the row's turu /turu/; written in Javanese script like the rest of the row
   }
 };

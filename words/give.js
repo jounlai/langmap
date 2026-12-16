@@ -545,6 +545,9 @@ WORDS.give = {
     vi_han: "plain",
     mga: "plain",
     he_mis: "plain",
+    peo: "deh",
+    xum: "deh",
+    gmy: "deh",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1063,5 +1066,8 @@ WORDS.give = {
     vi_han: ["與", "zɨ˧˧ˀ˥"],  // Thiều Chửu, Hán Việt Tự Điển (hvdic.thivien.net) "Âm Hán Việt: dư, dữ, dự … ⑤ Cấp cho. Như phó dữ 付與 giao cho, thí dữ 施與 giúp cho" https://hvdic.thivien.net/whv/與; IPA: Sino-Vietnamese reading dữ (ngã tone ˧˧ˀ˥ as in the row's 雨 vu˧˧ˀ˥; d = z as in 葉 ziəp˨˩)
     mga: ["do-beir", "doˈbʲerʲ"],  // eDIL do-beir (dil.ie/17216); IPA from Wiktionary dobeir (Old/Middle Irish /d̪oˈbʲeɾʲ/) "do-beir v. (* to-ber-) gives, places; brings, gets" https://dil.ie/17216; IPA: Standard Old/Middle Irish values (lenited b after a stressed preverb = βʲ, final palatal r), in the row's 3sg style (ithid ˈiθʲiðʲ) [verifier: The word is confirmed: eDIL do-beir (dil.ie/17216) reads 'gives, places; brings, gets'. The IPA is wrong. Wiktionary 'dobeir' gives /d̪oˈbʲeɾʲ/ for both its Old]
     he_mis: ["נותן", "noten"],  // Mishnah, Berakhot 4:2 and Peah 1:6 (Mechon Mamre) "וביציאתי אני נותן הודיה על חלקי (Berakhot 4:2); לעולם הוא נותן משום פיאה (Peah 1:6)" https://mechon-mamre.org/b/h/h11.htm; IPA: Participle in the row's style (cf. אוכל ʔoxel)
+    peo: ["𐎭𐎭𐎠𐎬𐎢𐎺", "dadaːtuv"],  // kaikki.org Old Persian (wiktextract of en.wiktionary) entry 𐎭𐎭𐎠𐎬𐎢𐎺 "𐎭𐎭𐎠𐎬𐎢𐎺 verb: 'to give'; romanization d-d-a-tu-u-v; 'active imperative present singular third-person of √dā'; from Proto-Iranian *dádaHti < PIE *dédeh₃ti" https://kaikki.org/dictionary/Old%20Persian/index.html; IPA: Attested inflected form (3sg imperative 'let him give'), transliterated dadātuv. The row also uses inflected verb forms (kill = 𐎠𐎩 adʒa); ā = aː as in maːtaː
+    xum: ["titu", "ˈtitu"],  // kaikki.org Umbrian (wiktextract of en.wiktionary) entry 𐌕𐌉𐌕𐌖 (titu) "𐌕𐌉𐌕𐌖 (titu) verb: 'to give', 'to distribute'. From Proto-Italic *didō; compare Latin dō. Perfect 𐌃𐌄𐌃𐌄 dede: 'ahaltrutitis dunum dede' (Imagines Italicae I p. 132)" https://kaikki.org/dictionary/Umbrian/index.html; IPA: Romanized Umbrian read by the row's rule (imperative verb forms like kanetu /ˈkanetu/; initial stress)
+    gmy: ["𐀇𐀈𐀯", "didɔːsi"],  // kaikki.org Mycenaean Greek (wiktextract of en.wiktionary) entry 𐀇𐀈𐀯 di-do-si "𐀇𐀈𐀯 (di-do-si /dídōsi/): 'third-person singular present active indicative of *di-do-e (he/she/it gives)'. Pylos Ma 393: 'o-da-a₂, ma-ra-ne-ni-jo, ⟨o-u-⟩di-do-si' — 'And thus ma-ra-ne-ni-jo(s) gives not...'" https://kaikki.org/dictionary/Mycenaean%20Greek/index.html; IPA: Source transcription /dídōsi/, written in the row's style (ō = ɔː as in hudɔːr; no accent marks). This is the attested finite form; the infinitive *di-do-e is not attested
   }
 };

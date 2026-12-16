@@ -964,6 +964,7 @@ WORDS.rainbow = {
     kqz: "plain",
     nmn: "plain",
     lkt: "other",
+    pmh: "bow",
   },
   routes: {
     bow: {"color":"#2563eb","emoji":"🏹","en":"a bow or arc","ja":"弓・弧","ko":"활 · 호","zh":"弓 · 弧","yue":"弓 · 弧","vi":"cây cung · vòng cung","th":"คันธนู · ส่วนโค้ง","id":"busur","hi":"धनुष · चाप","de":"Bogen","fr":"un arc","it":"un arco","es":"un arco","pt":"um arco","ru":"лук · дуга","uk":"лук · дуга","ar":"قوس","he":"קשת · קשת מעוגלת","sw":"upinde · tao"},
@@ -1880,5 +1881,6 @@ WORDS.rainbow = {
     kqz: ["ǀhoāsǃānãb", "ǀʰoaːsǃaːnãb"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     nmn: ["ǁāhla", "ǁa̤la"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
     lkt: ["wígmuŋke", "wíɡmũke"],  // Comparative Siouan Dictionary (csd.clld.org, 'thunder (1)' set, citing Buechel EB:755a) + en.wiktionary 'rainbow' translation table (Lakota wígmuŋke) "Proto-Dakota *wikrųke Lakota wignų́ke 'rainbow' EB:755a Dakota wíhmuŋke … 'rainbow' SRR:574b" https://csd.clld.org/parameters/130; IPA: Modern orthography wígmuŋke (Wiktionary table) read by the row's rules: acute = stress/high, Vŋ = nasal vowel (row: pȟéta pˣéta). The CSD Buechel spelling marks the accent on the second syllable, so the accent placement should be checked
+    pmh: ["इंदधणु", "indadʱaɳu"],  // Paia-sadda-mahannavo (Sheth), entry इंद inda, compound °धणु (DSAL) "°धणु न °धनुष् १ शक्र-धनु, सूर्य की किरण मेघों पर पड़ने से आकाश में जो धनुष का आकार दीख पड़ता है वह। ... °हणु देखो °धणु (हे १, १८७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%87%E0%A4%82%E0%A4%A6&searchhws=yes; IPA: The PSM headword romanization is inda + dhaṇu. Devanagari Prakrit spelling is regular (ं before a dental stop = n, ध = dʱ, ण = ɳ), in the same style as the row's अग्गि /aɡːi and उदग /udaɡa.
   },
 };

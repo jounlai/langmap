@@ -629,6 +629,8 @@ WORDS.man = {
     he_mis: "plain",
     tpn: "plain",
     ota: "erkek",
+    myz: "gabr",
+    xlu: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1233,5 +1235,7 @@ WORDS.man = {
     he_mis: ["איש", "ʔiʃ"],  // Mishnah, Peah 4:4 (Mechon Mamre) "כדי שלא יכו איש את ריעהו (Peah 4:4)" https://mechon-mamre.org/b/h/h12.htm; IPA: Regular vocalisation ʔiʃ (cf. the row's אש ʔeʃ)
     tpn: ["abá", "aˈβa"],  // Figueira, Arte da Lingua Brasilica (1621), f. 36v, as cited in Wiktionary (Old Tupi abá) "abá: [aˈβ̞a] # male: man (male human) — RQ Figueira Arte … 36v; # human; person" https://en.wiktionary.org/wiki/abá; IPA: Wiktionary phonetic transcription; matches the row's existing person=abá /aˈβa/ (one word for man and person counts here)
     ota: ["اركك", "erˈkek"],  // Wiktionary, Ottoman Turkish اركك (erkek) 'male, of humans and beasts' (refs Redhouse p.71, Meninski) "From Ottoman Turkish اركك (erkek), from Old Anatolian Turkish اركك (erkäk) … male, manly" https://en.wiktionary.org/wiki/erkek; IPA: Ottoman pronunciation erkek, in the row's style (no palatal c, as in ویرمك verˈmek) [verifier: There is a direct Wiktionary Ottoman Turkish entry اركك (erkek), glossed 'male, of humans and beasts', citing Redhouse p.71 and Meninski. It is a better source ]
+    myz: ["ࡂࡀࡁࡓࡀ", "gabra"],  // Wiktionary (en) 'ࡂࡀࡁࡓࡀ', Classical Mandaic; with variant 'ࡂࡁࡓࡀ' (gbra), borrowed from Aramaic 𐡂𐡁𐡓𐡀 gaḇrā "==Classical Mandaic== ===Noun=== {{head|myz|noun|tr=gabra}} # man, person, human being" https://en.wiktionary.org/wiki/ࡂࡀࡁࡓࡀ; IPA: The transliteration gabra is given in the entry. It matches the row's IPA style (ࡌࡉࡀ /mia, ࡍࡅࡓࡀ /nura), with plene-written a.
+    xlu: ["zitis", "ˈtsitis"],  // Wiktionary (en) '𒍣𒋾𒅖' (Luwian), citing eDiAna no. 423 (*k̑ī́do/i-) "Luwian ... Alternative forms: 𒇽𒅖 (LÚ-iš) ... According to Simon, from Proto-Luwic *ḱī́do/i- ... Noun {{head|xlu|noun|ts=zitis}} # husband # man # person" https://en.wiktionary.org/wiki/𒍣𒋾𒅖; IPA: The transcription zitis is given in the entry. Anatolian z = /ts/ by the standard convention. The row's Latin transliteration and IPA style follow wār /waːr and pāḫur /ˈpaːxur.
   }
 };

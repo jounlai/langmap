@@ -498,6 +498,7 @@ WORDS.fruit = {
     ota: "mewag",
     ja_edo: "plain",
     vi_han: "guo",
+    oar: "piry",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -963,5 +964,6 @@ WORDS.fruit = {
     ota: ["میوه", "mejˈve"],  // kaikki.org Ottoman Turkish میوه (wiktextract) "میوه • (meyve or meyva) ... (botany) fruit, the seed-bearing part of a plant, often edible; derived میوه آغاجی (meyve ağacı) fruit tree" https://kaikki.org/dictionary/Ottoman%20Turkish/meaning/%D9%85/%D9%85%DB%8C/%D9%85%DB%8C%D9%88%D9%87.html; IPA: romanization meyve, with final stress as in the row's یمك /jeˈmek/
     ja_edo: ["果物", "kɯdamono"],  // 精選版 日本国語大辞典 (kotobank) くだもの "①木や草になる食用の果実。水菓子。 ... 虎寛本狂言・栗焼「夫成らばくだ物のたぐひでは御座らぬか」" https://kotobank.jp/word/果物-55456; IPA: kana くだもの, with the row's ɯ convention
     vi_han: ["果", "kwaː˧˩˧"],  // Thiều Chửu via hvdic.thivien.net "Âm Hán Việt: quả. Thiều Chửu: 'Quả, trái cây, như quả đào, quả mận, v.v.'" https://hvdic.thivien.net/whv/果; IPA: Sino-Vietnamese reading quả (hỏi tone), written like the row's 火 /hwaː˧˩˧/
+    oar: ["פרי", "preː"],  // Comprehensive Aramaic Lexicon (CAL), lemma pry N "pry, pryˀ (prē, peryā) n.m. fruit; progeny. 1 fruit, produce: OfA Eg-inf, OfA Eg ... TAD D1.17 b.9 להן כלהן פרי" https://cal.huc.edu/oneentry.php?lemma=pry%20N&cits=all; IPA: CAL vocalisation prē (absolute state, as attested in the Official Aramaic Egyptian text)
   }
 };

@@ -1049,6 +1049,11 @@ WORDS.yesterday = {
     nmn: "distinct",
     sad: "unknown",
     yuc: "distinct",
+    wym: "distinct",
+    tly: "distinct",
+    pal: "distinct",
+    ruq: "distinct",
+    dak: "distinct",
   },
   routes: {
     same: {"color":"#db2777","emoji":"🔁","en":"one word for yesterday and tomorrow","ja":"昨日と明日が同じ語","ko":"어제와 내일이 한 낱말","zh":"昨天和明天同一个词","yue":"尋日同聽日同一個詞","vi":"một từ cho hôm qua và ngày mai","th":"คำเดียวทั้งเมื่อวานและพรุ่งนี้","id":"satu kata untuk kemarin dan besok","hi":"बीते और आने वाले कल का एक शब्द","de":"ein Wort für gestern und morgen","fr":"un mot pour hier et demain","it":"una parola per ieri e domani","es":"una palabra para ayer y mañana","pt":"uma palavra para ontem e amanhã","ru":"одно слово для вчера и завтра","uk":"одне слово для учора й завтра","ar":"كلمة واحدة لأمس وغد","he":"מילה אחת לאתמול ולמחר","sw":"neno moja kwa jana na kesho"},
@@ -2043,5 +2048,10 @@ WORDS.yesterday = {
     nmn: ["qà̰m", "qa̰m"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
     sad: ["ute", "ute"],  // Kagaya 1993 A Classified Vocabulary of the Sandawe Language, via lexibank johanssonsoundsymbolic (forms.csv, Language Sa.
     yuc: ["lale", "lale"],  // Linn (2001) A Grammar of Euchee (Yuchi).
+    wym: ["gestyn", "ˈɡɛstɪn"],  // pl.wiktionary 'gestyn' (język wilamowski), citing Latosiński 1909; Mojmir, Wörterbuch der deutschen Mundart von Wilamowice 1930, A–R p. 158; Gara 2003 "gestyn (język wilamowski) … przysłówek: (1.1) wczoraj; see also ejwergestyn | gestyn | hoüt | mün | ejwermün" https://pl.wiktionary.org/wiki/gestyn; IPA: Taken from the spelling, using rules this row already follows: y = /ɪ/ as in wynd /vɪnt/ and hymuł /ˈhɪmuw/; e in a closed syllable = /ɛ/ as in fłotermaojs; stress on the first syllable. The entry has an audio file but no written IPA.
+    tly: ["zinə", "zinə"],  // ru.wiktionary 'зинә' (Talysh adverb, meaning вчера) "= {{-tly-}} = … зинә … Значение: # вчера" https://ru.wiktionary.org/wiki/зинә; IPA: Transliterated from Cyrillic into the row's Latin script (з=z, и=i, н=n, ә=ə), in the same way the row's thunder гүррә became qürrə /ɡyrrə/. The IPA follows the plain Talysh Latin values the row uses. [verifier: Word confirmed: the ru.wiktionary raw entry is a Talysh adverb зинә meaning '# вчера' ('yesterday'). The entry has no bibliography, so the claim that it follows]
+    pal: ["𐭩𐭲𐭬𐭠𐭫", "diːɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), Addenda s.v. dīg: 'dīg [YTMAL < Aram. | N dī] yesterday'; en.wiktionary Persian دی (inherited from Middle Persian dīk) "MacKenzie: 'dīg [YTMAL … | N dī] yesterday.' Wiktionary: '{{inh|pal:<ts:dīk>}} … # (archaic) yester'" https://en.wiktionary.org/wiki/دی; IPA: MacKenzie gives the transcription dīg; the row's IPA follows his late-MP style (tomorrow fradāg /fradaːɡ/). The script is the phonetic spelling d-y-k, matching the row's practice of writing -g as 𐭪 (𐭮𐭲𐭠𐭫𐭪 staːraɡ). Pahlavi normally writes this word with the heterogram YTMAL; the row mostly uses phonetic spellings (mother 𐭬𐭠𐭲𐭫, not the heterogram). [verifier: The word is confirmed in MacKenzie's addenda (archive.org text: 'add dīg [YTMAL < A ... | N dī] yesterday'). The only Pahlavi spelling MacKenzie gives is the he]
+    ruq: ["ieri", "ˈjeri"],  // de.wiktionary 'gestern', translations (Meglenorumänisch: ieri) "*{{ruq}}: {{Ü|ruq|ieri}}" https://de.wiktionary.org/wiki/gestern; IPA: Taken from the spelling, using rules this row already follows: word-initial ie = /je/ (compare steauă /ˈste̯awə/); stress on the penultimate syllable, as in apu /ˈapu/ and munti /ˈmunti/. Only one source has been found (a translation table); a second, such as Capidan's Megleno dictionary, would be useful.
+    dak: ["ȟtánihaŋ", "χtánihã"],  // Riggs, A Dakota-English Dictionary (1890), s.v. ḣtá-ni-haŋ; Williamson, An English-Dakota Dictionary (1902), s.v. yesterday "Riggs: 'ḣtá'-ni-haŋ, n. yesterday; ḣtanihaŋ sanpa … the day before yesterday. T., ḣtalehaŋ.' Williamson: 'yesterday, adv. Ḣtanihaŋ.'" https://archive.org/details/adakotaenglishd00rigggoog; IPA: Riggs's ḣ is rewritten as the row's ȟ = /χ/ (mountain ȟé /χé/). Stress follows Riggs's accent on the second syllable (tá), and final -aŋ = /ã/ as in the row's haŋyétuwí /hãjétuwí/. This is the Santee-Yankton form; the row is Santee-Yankton (bdé 'lake', zitkádaŋ 'bird'). The Teton form ḣtalehaŋ is not used.
   },
 };

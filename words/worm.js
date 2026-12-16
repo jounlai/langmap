@@ -441,6 +441,10 @@ WORDS.worm = {
     och: "plain",
     got: "mathiko",
     p_ine: "wrmis",
+    mga: "kwrmis",
+    orv: "kwrmis",
+    prg: "kwrmis",
+    ja_edo: "yin",
   },
   family2: {
     pt_br: "wrmis",
@@ -852,5 +856,9 @@ WORDS.worm = {
     och: ["蚓", "*[ɢ](r)ə[r]ʔ"],  // Baxter–Sagart 2014 reconstruction (via Wiktionary 蚓); attestation Mencius 滕文公下 (zh.wikisource) "蚓 'earthworm' — Baxter–Sagart (2014): /*[ɢ](r)ə[r]ʔ/; Mencius: 夫蚓上食槁壤，下飲黃泉。" https://en.wiktionary.org/wiki/蚓; IPA: Baxter–Sagart 2014 reconstruction as the row uses (尾 *[m]əjʔ)
     got: ["𐌼𐌰𐌸𐌰", "ˈmaθa"],  // Köbler, Gotisches Wörterbuch (koeblergerhard.de); Wiktionary 𐌼𐌰𐌸𐌰 ""maþa (1) 3, maþ-a, got., sw. M. (n): nhd. Wurm, Made; ne. worm (N.); ÜG.: gr. σκώληξ" — Mark 9:44 þarei maþa izē ni gaswiltiþ" http://www.koeblergerhard.de/got/3A/got_m.html; IPA: Wiktionary Gothic IPA /ˈma.θa/; row style (𐍅𐌰𐍄𐍉 ˈwatoː)
     p_ine: ["*wr̥mis", "wr̩mis"],  // Wiktionary Reconstruction:Proto-Indo-European/wr̥mis (refs de Vaan 2008 p. 665; Kroonen 2013 p. 600; Derksen 2015) "*wr̥mis 'worm, larva'; synonym *kʷr̥mis; > Latin vermis, Proto-Germanic *wurmiz, Greek ῥόμος" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/wr̥mis; IPA: Reconstruction notation as row uses (*wódr̥ / wódr̩)
+    mga: ["cruim", "kruβ̃ʲ"],  // eDIL (dil.ie/13220) s.v. cruim; pronunciation from en.wiktionary Old Irish 'cruim' "eDIL: 'cruim n f. Later also cn-, crum ... Worm, maggot: ... na di ch.¤, LU 187. dá crúim ... .i. c.¤ derg ┐ c.¤ gel, 186' (LU = Lebor na hUidre, Middle Irish). Wiktionary Old Irish cruim: 'IPA: /ˈkɾuβ̃ʲ/ ... worm, maggo" https://dil.ie/13220; IPA: Wiktionary Old Irish IPA /ˈkɾuβ̃ʲ/ (sga-IPA), written in the row's style (plain r, no stress mark on monosyllables, like dub /duβ/)
+    orv: ["чьрвь", "tʃĭrvĭ"],  // en.wiktionary Reconstruction:Proto-Slavic/čьrvь, descendants section "Descendants: '{{desc|orv|чьрвь|червь}}' (Old East Slavic чьрвь, later червь); Russian червь 'worm', from Proto-Slavic *čьrvь" https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/čьrvь; IPA: The row's transliteration-style IPA: чьрнъ = tʃĭrnŭ, so чьрвь = tʃĭrvĭ (ь = ĭ)
+    prg: ["girmis", "ˈɡirmis"],  // en.wiktionary 'girmis' (Old Prussian), citing Mažiulis and Nesselmann p. 48 (Elbing Vocabulary) "Old Prussian girmis, noun, m: 'maggot'. From Proto-Balto-Slavic *kírmis, from PIE *kʷŕ̥mis; cognate with Lithuanian kirmis 'worm' and Proto-Slavic *čьrvь 'worm'" https://en.wiktionary.org/wiki/girmis; IPA: Regular Old Prussian spelling as the row uses it (wundan /ˈwundan/, kirsnan /ˈkirsnan/). Note: the source glosses it 'maggot', which fits the brief's 'other small, legless, crawling creature'
+    ja_edo: ["蚯蚓", "mimidzɯ"],  // 精選版 日本国語大辞典 (kotobank) s.v. みみず【蚯蚓】 "みみず【蚯蚓】〘名詞〙① 貧毛目に属する環形動物の総称。…《季語・夏》[初出の実例]「…骨なき美々須(ミミズ)」(催馬楽) ② ＝みみずがき（蚯蚓書）「能い筆で蚓を書いてしかられる」(雑俳・柳多留‐一〇（1775）)" https://kotobank.jp/word/%E8%9A%AF%E8%9A%93-476598; IPA: Kana reading みみず, written in the row's convention (水 = midzɯ, so ず = dzɯ). The 1775 senryū citation shows the word was in use in the Edo period
   }
 };

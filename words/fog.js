@@ -467,6 +467,7 @@ WORDS.fog = {
     sa: "plain",
     vi_han: "kiri",
     kaw: "plain",
+    tpn: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -899,5 +900,6 @@ WORDS.fog = {
     sa: ["नीहारः", "niːɦaːɾɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne MW 2020), p.565 "nī-hāra m. (once n.) mist, fog, hoar-frost, heavy dew, RV. &c. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=nIhAra&filter=roman&transLit=slp1; IPA: Regular Devanagari reading in the row's style (ɦ as in महत् mɐɦɐt, ɾ as in सर्व sɐɾʋɐ, visarga -h as in अग्निः ɐɡnih)
     vi_han: ["霧", "vu˨˩˨"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) 霧 vụ "① Sương mù ... xa đất là vân 雲 mây, gần đất là vụ 霧 mù" https://hvdic.thivien.net/whv/霧; IPA: Reading vụ, row notation for nặng ˨˩˨ (大 ɗaːj˨˩˨, 象 tɨəŋ˨˩˨)
     kaw: ["ꦥꦼꦝꦸꦠ꧀", "pəɖut"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1332:6 pĕḍut "pĕḍut 1332:6 mist, fog" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=pĕḍut; IPA: Regular reading of the romanized headword (ĕ = ə, ḍ = ɖ, as the row's ꦲꦼꦟ꧀ꦝꦺꦴꦒ꧀ əɳɖoɡ)
+    tpn: ["ybytinga", "ɨβɨˈtĩŋa"],  // English Wiktionary, Old Tupi ybytinga (citing Navarro 2013, ybytinga, p.524) "yby ("earth") + tinga ("whiteness") ... IPA /ɨ.βɨˈtĩ.ŋa/ ... Noun: 1. cloud 2. fog 3. snow" https://en.wiktionary.org/wiki/ybytinga; IPA: The IPA comes from the entry, with syllable dots removed to fit the row. It is identical to the row's existing cloud=ybytinga /ɨβɨˈtĩŋa: one word covers cloud and fog.
   }
 };

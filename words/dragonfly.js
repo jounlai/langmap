@@ -540,6 +540,8 @@ WORDS.dragonfly = {
     mhr: "plain",
     os: "plain",
     evn: "plain",
+    ha: "other",
+    dsb: "other",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1035,5 +1037,7 @@ WORDS.dragonfly = {
     mhr: ["пелтевуй", "peltevuj"],  // ru.wiktionary пелтевуй (Mari, with illustration), with the Mari line in the стрекоза translation table "пелтевуй (chm): зоол. стрекоза (Odonata); the стрекоза table also gives вӱдагытан, вӱдшырчык, имываштӱр, ӱпкӱршӧ" https://ru.wiktionary.org/wiki/пелтевуй; IPA: Regular Meadow Mari Cyrillic, left without a stress mark as the row does for words with no stated stress (водывычыраҥге)
     os: ["туасӕн", "twasæn"],  // ru.wiktionary туасӕн (Ossetian), with the Ossetian line in the стрекоза translation table "туасӕн (os): энтомол., зоол. стрекоза (Odonata); частичн. цъыр-цъыраг" https://ru.wiktionary.org/wiki/туасӕн; IPA: Ossetian Cyrillic in the row's style (ӕ → æ as in фӕсонтӕ fæsontæ; у before a vowel → w)
     evn: ["гидалӯ", "ɡidaluː"],  // ru.wiktionary гидалӯ (Evenki), with the Evenki line in the стрекоза translation table "гидалӯ (evn): зоол. стрекоза" https://ru.wiktionary.org/wiki/гидалӯ; IPA: Regular Evenki Cyrillic, macron = long vowel, as the row has (мӯ muː, того toɡo)
+    ha: ["mazari", "mázáɽíː"],  // Bargery, A Hausa-English Dictionary (1934), online at maguzawa.dyndns.ws, s.v. mazari "mazari [mazar+i/] {n.m.; pl. maza/"r+e/+} 1. A spindle. ... 3. A dragon-fly. (= (Kats.) allurar magajiya.)" http://maguzawa.dyndns.ws/; IPA: Bargery's tone and length marks, checked against entries already in the row: ruwa [r+uwa/] = ɽúwáː, toka [to/"ka/+] = tòːkáː, rak'umi [r+a/"k'u+mi/+] = ɽàːkʼúmíː. Unmarked = high tone, / = long, " = low, r+ = ɽ
+    dsb: ["bogowy kónik", "ˈbɔɡɔwɨ ˈkɨɲik"],  // Niedersorbisch-Deutsche Wörterbücher (Sorbisches Institut, dolnoserbski.de): Starosta 1999, Šwjela 1961, Muka 1911-28 "Libelle: (bogowy) kónik « Starosta 1999; bogowy konik « Šwjela 1961; bogowy kónik • kónik « Muka 1911-28 die Libelle" https://www.dolnoserbski.de/ndw/pytanje?wuraz=Libelle&slownik=*&psistup=nimski; IPA: Lower Sorbian spelling read the way the row does: ó = ɨ (wóda /ˈwɨda/), y = ɨ (dobry /ˈdɔbrɨ/), ni = ɲi (Nimska /ˈɲimska/)
   },
 };

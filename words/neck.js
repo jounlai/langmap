@@ -590,6 +590,7 @@ WORDS.neck = {
     mga: "plain",
     ar_qur: "plain",
     he_mis: "plain",
+    kaw: "plain",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1156,5 +1157,6 @@ WORDS.neck = {
     mga: ["muinél", "ˈmunʲeːl"],  // Old Irish muinél 'neck' (Wiktionary/Kaikki Old Irish entry; eDIL s.v. muinél, which could not be fetched from this network) "muinél … (anatomy) neck; neck, narrow part (of objects)" https://kaikki.org/dictionary/Old Irish/meaning/m/mu/muinél.html; IPA: Regular Old/Middle Irish spelling: ui before a palatal consonant = u + nʲ, é = eː (row: súil suːlʲ, srón sroːn)
     ar_qur: ["عنق", "ʕunuq"],  // Quranic Arabic Corpus, root ع ن ق "(17:13:6) ʿunuqihi his neck … فِي عُنُقِهِ ; (17:29:6) ʿunuqika your neck" https://corpus.quran.com/qurandictionary.jsp?q=Enq; IPA: Vocalised Quranic form ʿunuq (pausal citation form, as the row's other nouns)
     he_mis: ["צוואר", "sˤavːar"],  // Mishnah Shabbat 5:4 (vocalised text, he.wikisource) "וְלֹא בְּסֻלָּם שֶׁבְּצַוָּארוֹ" https://he.wikisource.org/wiki/משנה_שבת_ה_ד; IPA: Vocalised צַוָּאר-; ṣ = sˤ as in the row (ʕesˤem), gemination ː
+    kaw: ["ꦒꦸꦭꦸ", "ɡulu"],  // en.wiktionary Old Javanese 'gulu' (kaikki dump; after Zoetmulder's Old Javanese-English Dictionary) "gulu noun | neck"; IPA: Regular Old Javanese spelling, read the way the row does (ꦩꦠ mata, ꦮꦸꦭꦸ wulu); Javanese script as in the row
   }
 };

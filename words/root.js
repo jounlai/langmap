@@ -585,6 +585,7 @@ WORDS.root = {
     och: "gen",
     vi_han: "gen",
     ja_edo: "gen",
+    kaw: "mula",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1140,5 +1141,6 @@ WORDS.root = {
     och: ["根", "*[k]ˤə[r"],  // Baxter–Sagart 2014 OC data (Module:zh/data/och-pron-BS/根) "{ "gēn", "kon", "*[k]ˤə[r]", "root, trunk" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/根; IPA: Baxter–Sagart reconstruction
     vi_han: ["根", "kan˧˧"],  // Thiều Chửu Hán Việt tự điển "Âm Hán Việt: căn … Từ điển Thiều Chửu ① Rễ cây." https://hvdic.thivien.net/whv/根; IPA: reading căn; row writes ă as a (聞 văn van˧˧)
     ja_edo: ["根", "ne"],  // 精選版 日本国語大辞典 s.v. ね【根】 (https://kotobank.jp/word/根) "ね【根】〘名詞〙[一] 高等植物の基本的な器官の一つ。普通は地中にあって… [二]① 例:「手水鉢の根に金が埋めて有るから」(真景累ケ淵 1869頃) ③ 洒落本・遊子方言(1770)" https://kotobank.jp/word/根-112450; IPA: kana ね; the reading is stable from Old Japanese to the present, and Nikkoku gives Edo-period examples [verifier: The word is confirmed: Nikkoku ね【根】 sense [一] is the plant organ, attested from Kojiki (712) on, with Edo-period examples under senses ② (真景累ケ淵) and ③ (遊子方言 177]
+    kaw: ["ꦩꦹꦭ", "mula"],  // en.wiktionary 'mūla' (Old Javanese), Zoetmulder 1982 "{{kaw-variant|c=ꦩꦹꦭ|r=mūla}} Borrowed from Sanskrit मूल. IPA /mu.la/. Noun # root, edible root" https://en.wiktionary.org/wiki/mūla; IPA: Wiktionary IPA /mu.la/
   }
 };

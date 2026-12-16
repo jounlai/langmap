@@ -184,6 +184,7 @@ WORDS.booger = {
     hay: "plain",
     mqy: "nosedung",
     bah: "goblin",
+    ja_edo: "nosedung",
   },
   routes: {
     nosedung: {"color":"#92400e","emoji":"💩","en":"the nose's dung (鼻屎, crotte de nez, tahi hidung)","ja":"鼻のふん (鼻屎, crotte de nez, tahi hidung)","ko":"코의 똥 (鼻屎, crotte de nez, tahi hidung)","zh":"鼻子的屎 (鼻屎, crotte de nez, tahi hidung)","yue":"鼻嘅屎 (鼻屎, crotte de nez, tahi hidung)","vi":"phân của mũi (鼻屎, crotte de nez, tahi hidung)","th":"ขี้ของจมูก (鼻屎, crotte de nez, tahi hidung)","id":"tahi hidung (鼻屎, crotte de nez, tahi hidung)","hi":"नाक की टट्टी (鼻屎, crotte de nez, tahi hidung)","de":"der Kot der Nase (鼻屎, crotte de nez, tahi hidung)","fr":"la crotte du nez (鼻屎, crotte de nez, tahi hidung)","it":"la cacca del naso (鼻屎, crotte de nez, tahi hidung)","es":"la caca de la nariz (鼻屎, crotte de nez, tahi hidung)","pt":"o cocó do nariz (鼻屎, crotte de nez, tahi hidung)","ru":"носовой помёт (鼻屎, crotte de nez, tahi hidung)","uk":"носовий послід (鼻屎, crotte de nez, tahi hidung)","ar":"براز الأنف (鼻屎، crotte de nez، tahi hidung)","he":"צואת האף (鼻屎, crotte de nez, tahi hidung)","sw":"mavi ya pua (鼻屎, crotte de nez, tahi hidung)"},
@@ -316,5 +317,6 @@ WORDS.booger = {
     hay: ["ekikokyo", "ekikokjo"],  // Kaji, S. (1998) Haya Vocabulary (ハヤ語語彙集), ILCAA, Tokyo Univ. of Foreign Studies, https://tufs.repo.nii.ac.jp/record/2001.
     mqy: ["ta'i isung", "taʔi isuŋ"],  // Lon et al. 2018 Kamus.
     bah: ["boogie", "buɡi"],  // Holm & Shilling (1982) Dictionary of Bahamian English (archive.org dictionaryofbaha00holm, full-text search).
+    ja_edo: ["鼻糞", "hanakɯso"],  // Nihon Kokugo Daijiten 'はな‐くそ【鼻糞・鼻屎】' via kotobank "① 鼻孔の中で、鼻汁とほこりがまじって固まったもの。〔羅葡日辞書（1595）〕 ② …「いろいろに・わびていなして鼻くそめ」(雑俳・三また竹（1730‐36頃）)" https://kotobank.jp/word/鼻糞-603609; IPA: Kana reading はなくそ from the headword; ɯ as in this row's midzɯ
   },
 };

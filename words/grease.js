@@ -431,6 +431,7 @@ WORDS.grease = {
     orv: "taukas",
     prg: "taukas",
     vi_han: "plain",
+    p_ine: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -833,5 +834,6 @@ WORDS.grease = {
     orv: ["тукъ / сало", "tukŭ / salo"],  // Vasmer, s.v. тук and s.v. сало (citing Sreznevsky III, 1035) "тук род. п. -а «жир» ... др.-русск. тукъ «жир, сало» (см. Срезн. III, 1035 и сл.) / сало ... укр. са́ло, др.-русск. сало" https://lexicography.online/etymology/vasmer/%D1%82/%D1%82%D1%83%D0%BA; IPA: row transliteration style (ъ = ŭ)
     prg: ["taukis", "ˈtaukis"],  // Vasmer, s.v. тук (Old Prussian cognate, Elbing Vocabulary) "Родственно лит. táukas «кусок сала» ... лтш. tàuks «жирный, тучный», др.-прусск. taukis «сало»" https://lexicography.online/etymology/vasmer/%D1%82/%D1%82%D1%83%D0%BA; IPA: Old Prussian spelling read regularly, row style (dumis ˈdumis)
     vi_han: ["脂", "tɕi˧˧"],  // Thiều Chửu / Hán Việt tự điển (hvdic.thivien.net), 脂 "Âm Hán Việt: chi, chỉ ... 1. (Danh) Chất dầu mỡ của động vật hay thực vật ... 5. (Động) Bôi dầu mỡ cho trơn tru. ◇Thi Kinh: 遑脂爾車" https://hvdic.thivien.net/whv/%E8%84%82; IPA: Sino-Vietnamese reading chi, row convention ch = tɕ (知 tɕi˧˧), ngang tone ˧˧
+    p_ine: ["*smérus", "smérus"],  // en.wiktionary Reconstruction:Proto-Indo-European/smérus "From *smer- 'anoint' + *-us. Noun: '# [Fats and oils] grease'. Descendants include Proto-Celtic *smerus and Tocharian B ṣmare" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/smérus; IPA: Reconstruction notation written like the row's other cells
   }
 };

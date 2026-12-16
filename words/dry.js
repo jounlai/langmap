@@ -517,6 +517,7 @@ WORDS.dry = {
     si: "plain",
     mga: "tirim",
     he_mis: "plain",
+    xum: "plain",
   },
   family2: {
     it: "plain",
@@ -1002,5 +1003,6 @@ WORDS.dry = {
     si: ["වියලි", "ʋijəli"],  // Carter (DSAL) වියලි 'dried, dry, arid' (also spelled වියළි). IPA from spelling in row style
     mga: ["tírim", "ˈtʲiːrʲəmʲ"],  // English Wiktionary, Old Irish tírim, citing the Milan Glosses Ml. 15b15 "tírim — dry, parched; IPA /ˈt̠ʲiː.ɾʲəmʲ/ … Ml. 15b15: .i. hó tírmai .i. cona·bí tírimi" https://en.wiktionary.org/wiki/t%C3%ADrim; IPA: Wiktionary IPA, written with the row's r and tʲ (cride ˈkʲrʲiðʲe)
     he_mis: ["יבש", "jaˈveʃ"],  // Jastrow (Sefaria lexicon), s.v. יָבֵשׁ I "יָבֵשׁ — parched, dry, withered, opp. לח moist, green. Dem. II, 3 לח וי׳ fresh or dried fruits" https://www.sefaria.org/Jastrow; IPA: Jastrow's pointing yāvēš, read with the row's rules (final stress as in כוכב koˈxav)
+    xum: ["asnata", "ˈasnata"],  // en.wiktionary Umbrian 𐌀𐌔𐌍𐌀𐌕𐌀 asnata (kaikki dump) "𐌀𐌔𐌍𐌀𐌕𐌀 (asnata) | dry, not moist, not wet. From 𐌀- (a-) + 𐌔𐌍𐌀𐌕𐌀 (snata 'wet, moist')"; IPA: Transliteration read by the row's rules, initial stress. This is the attested participial form, as the row also uses attested inflected forms (matrer)
   }
 };

@@ -601,6 +601,7 @@ WORDS.sand = {
     he_mis: "plain",
     mga: "gainem",
     ja_edo: "suna",
+    kaw: "qenay",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1175,5 +1176,6 @@ WORDS.sand = {
     he_mis: ["חול", "ħol"],  // Jastrow, Dictionary (Sefaria lexicon API), חוֹל I "חוֹל I sand, sand-region, esp. the sand used for glass-making. Sabb. VIII, 5 ח׳ הדק fine sand" https://www.sefaria.org/api/words/חול; IPA: Pointing חוֹל gives ħol. ħ for ח as in the row's חתול /ħatul/.
     mga: ["gainem", "ˈɡanʲəv"],  // eDIL, entry 25182 gainem "gainem n ā, f. and o, m. ... (a) sand, gravel: int uisque iarsin ganim, Wb. 11a17" https://dil.ie/; IPA: Regular orthography: n before slender e is nʲ, unstressed e is ə, and lenited final m is v, as in the row's talam /ˈtalav/.
     ja_edo: ["砂", "sɯna"],  // Wiktionary 砂 (Japanese, Etymology 1): すな suna 'sand', attested from the Myōgoki (1275), with an 1894 quotation "すな（砂・沙）: 岩石が崩壊してできた細かな粒 ... 砂子(すなご)。 (earliest citation 名語記 1275)" https://kotobank.jp/word/砂-541592; IPA: The kana reading すな, attested from 1275 through to modern Japanese, written in the row's ɯ style (cf. 鮨 sɯɕi, 月 tsɯki). [verifier: Kotobank could not be reopened (the verifier was blocked). Wiktionary confirms the same facts: すな 'sand; grit', attested from 1275 (Myōgoki) with an 1894 quotat]
+    kaw: ["ꦲꦼꦤꦶ", "həni"],  // en.wiktionary via kaikki.org Old Javanese dump "hĕni (noun): sand. From Proto-Malayo-Polynesian *qenay" https://en.wiktionary.org/wiki/hĕni; IPA: ĕ = /ə/; initial h kept as in the row's ꦲꦔꦶꦤ꧀ /haŋin/ and ꦲꦸꦭꦸ /hulu/
   }
 };

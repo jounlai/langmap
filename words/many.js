@@ -434,6 +434,8 @@ WORDS.many = {
     bn: "plain",
     ota: "chok",
     kaw: "plain",
+    p_ine: "polhus",
+    tpn: "plain",
   },
   family2: {
     yi: "polhus",
@@ -840,5 +842,7 @@ WORDS.many = {
     bn: ["অনেক", "ɔnek"],  // Wiktionary many trans অনেক; Samsad (Biswas) অনেক 'more than one; many, numerous'. IPA from spelling in row style
     ota: ["چوق", "tʃok"],  // kaikki.org (wiktextract of en.Wiktionary), Ottoman Turkish چوق "چوق • (çok) — much, many, a lot" https://kaikki.org/dictionary/Ottoman%20Turkish/meaning/چ/چو/چوق.html; IPA: From the romanization çok. A monosyllable, so no stress mark, as in this row's كوز ɡøz
     kaw: ["ꦄꦏ꧀ꦮꦺꦃ", "akweh"],  // en.Wiktionary (Old Javanese) akweh: '# much # many', a- + kweh 'number, amount, great number'; ref. Zoetmulder 1982 Old Javanese–English Dictionary "kweh 946:4 1. number, amount, great number 2. = akweh ... (m)akweh 946:4.4 much, many" http://sealang.net/ojed/; IPA: Zoetmulder's romanization akweh. Initial a is written ꦄ as in this row's ꦄꦱꦸ asu [verifier: OJED could not be reopened. Confirmed in en.Wiktionary Old Javanese akweh 'much; many' (a- + kweh 'number, great number'), Further reading: Zoetmulder 1982. Wik]
+    p_ine: ["*pélh₁us", "pélh₁us"],  // English Wiktionary, Reconstruction:Proto-Germanic/felu (citing Kroonen 2013, EDPG p.136); also Reconstruction:Proto-Indo-European/pleh₁- (derivative *pélh₁-u-) "Originally the neuter singular form of older *feluz ("many"), from Proto-Indo-European *pélh₁us, derived from the root *pleh₁- ("to fill"). Cognate with Latin plūs, Ancient Greek πολύς." https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/felu; IPA: Reconstruction notation as given in the source. Same style as the row's big=*méǵh₂s /méǵh₂s.
+    tpn: ["etá", "ɛˈta"],  // English Wiktionary, Old Tupi etá (refs: Navarro 2013 p.121; Mello) "Pronunciation: IPA /ɛˈta/ ... Adjective: many; numerous. Noun: many; multitude" https://en.wiktionary.org/wiki/et%C3%A1; IPA: The IPA comes from the entry's pronunciation section. It matches the row's style (stress mark, cf. big=usu /uˈsu).
   }
 };

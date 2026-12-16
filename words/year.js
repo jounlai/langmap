@@ -596,6 +596,8 @@ WORDS.year = {
     he_mis: "sanat",
     orv: "plain",
     kaw: "taqun",
+    p_ine: "plain",
+    xng: "plain",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1166,5 +1168,7 @@ WORDS.year = {
     he_mis: ["שנה", "ʃaˈna"],  // Jastrow, Dictionary of the Targumim, Talmud Babli and Yerushalmi, and the Midrashic Literature (Sefaria lexicon), שָׁנָה II "שָׁנָה II ... year. Ber. 55ᵃ ... ש׳ טובה ... a good year ... R. Hash. I, 1 ראש הש׳" https://www.sefaria.org/api/words/שנה; IPA: Jastrow's vocalised headword שָׁנָה, in this row's style (stress mark, ʃ as in שחור ʃaˈħor)
     orv: ["лѣто", "ˈlʲeto"],  // en.Wiktionary Old East Slavic лѣто, citing Sreznevsky II:77 and the Laurentian Codex "# time # year #* Се повѣсти времѧньнꙑх лѣт. — This is the tale of bygone years. ... {{R:orv:Sreznevsky|лѣто|77|2}}" https://en.wiktionary.org/wiki/лѣто; IPA: Regular in this row's transliteration style: ѣ is ʲe as in медвѣдь medvʲedĭ and горѣти ɡorʲeti. Stress is on лѣ́ per the Wiktionary headword, as in око ˈoko
     kaw: ["ꦠꦲꦸꦤ꧀", "tahun"],  // en.Wiktionary (Old Javanese) tahun: '# year # seasonal crop', inherited from Proto-Malayo-Polynesian *taqun "tahun 1901:5 1. year 2. (seasonal) crop" http://sealang.net/ojed/; IPA: Zoetmulder's romanization, read in this row's style. The source prints it in Latin letters, and the Javanese-script spelling is a transliteration, as for other cells in this row [verifier: SEALang OJED could not be reopened (expired TLS certificate). The word is confirmed in en.Wiktionary Old Javanese tahun 'year; seasonal crop' (kaikki dump), so ]
+    p_ine: ["*wétos", "wétos"],  // en.wiktionary Reconstruction:Proto-Indo-European/wétos "Noun *wétos (n), from *wet- 'year' + *-os: '# year'; synonyms *ǵʰéyōm, *yóh₁r̥. Descendants: Ancient Greek ἔτος, Mycenaean 𐀸𐀵, Proto-Italic *wetos 'year'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/wétos; IPA: Reconstruction notation written like the row's other cells (*wódr̥ / wódr̩)
+    xng: ["ᠣᠨ", "hon"],  // en.wiktionary ᠣᠨ (Middle Mongol) "Middle Mongol ᠣᠨ (alt. ꡜꡡꡋ, 桓): inherited from Proto-Mongolic *hon. Noun (tr=hon): '# year (duration of time)'. Synonym ᠵᠢᠯ ǰil" https://en.wiktionary.org/wiki/ᠣᠨ; IPA: Source transliteration hon. The row keeps Middle Mongol initial h- in the IPA (ᠤᠯᠠᠭᠠᠨ = hulaan)
   }
 };

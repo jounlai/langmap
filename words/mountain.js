@@ -1298,7 +1298,7 @@ WORDS.mountain = {
     eu: ["mendi", "ˈmendi"],
     ga: ["sliabh", "ʃlʲiəvˠ"],
     cy: ["mynydd", "ˈmənɨð"],
-    hy: ["սար", "sɑɾ"],
+    hy: ["սար / լեռ", "sɑɾ / ler"],  // second word լեռ: English Wiktionary, լեռ (Armenian) https://en.wiktionary.org/wiki/լեռ#Armenian (2026-12-17)
     ka: ["მთა", "mtʰa"],
     af: ["berg", "bɛrχ"],
     lb: ["Bierg", "biə̯ɕ"],
@@ -1396,7 +1396,7 @@ WORDS.mountain = {
     chk: ["chuuk", "tʃuːk"],
     chr: ["ᎣᏓᎸ", "odalə̃"],
     cjy: ["山", "sæ̃˩"],
-    ckb: ["شاخ", "ʃaːx"],
+    ckb: ["شاخ / کێو", "ʃaːx / keːw"],  // second word کێو: English Wiktionary, کێو (Central Kurdish), citing Hejar Henbane borîne p.680 and Wahby & Edmonds 1966 p.75 https://en.wiktionary.org/wiki/کێو#Central_Kurdish (2026-12-17)
     ckt: ["ӈэгны", "ŋeɣnə"],
     cmg: ["ᠠᠭᠤᠯᠠ", "aɣula"],
     cnh: ["tlang", "tlaŋ"],

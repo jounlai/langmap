@@ -1690,7 +1690,7 @@ WORDS.sugar = {
     sm: ["suka", "suka"],
     to: ["suka", "suka"],
     sd: ["کنڊ", "kʰənɖʊ"], // was ["کنڊ", "kʰanɖu"] (vi dialect rules 2026-10-06)
-    pa: ["ਖੰਡ", "kʰəɳɖ˥"], // was ["ਖੰਡ", "kʰəɳɖ"] (vi dialect rules 2026-10-06)
+    pa: ["ਖੰਡ / ਚੀਨੀ", "kʰəɳɖ˥ / tʃiːniː"], // was ["ਖੰਡ", "kʰəɳɖ"] (vi dialect rules 2026-10-06); second word ਚੀਨੀ: English Wiktionary, ਚੀਨੀ (Punjabi), citing Punjabi University Punjabi-English Dictionary https://en.wiktionary.org/wiki/ਚੀਨੀ#Punjabi (2026-12-17)
     ne: ["चिनी", "tsini"],
     mr: ["साखर", "ˈsaːkʰəɾ"],
     gu: ["ખાંડ", "kʰaːɳɖ"],

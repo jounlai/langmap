@@ -1540,7 +1540,7 @@ WORDS.tea = {
     sn: ["tii", "tiː"],
     st: ["tee", "teː"],
     sv: ["te", "teː"], // was ["te", "tʰeː"] (vi dialect rules 2026-10-06)
-    ta: ["தேநீர்", "t̪eːniːɾ"],
+    ta: ["தேநீர் / டீ", "t̪eːniːɾ / ʈiː"],  // second word டீ: English Wiktionary, டீ (Tamil) https://en.wiktionary.org/wiki/டீ#Tamil (2026-12-17)
     te: ["టీ", "ʈiː"],
     to: ["tī", "tiː"],
     ty: ["tī", "tiː"],

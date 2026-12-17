@@ -988,7 +988,7 @@ WORDS.say = {
     rm: ["dir", "dir"],  // Wiktionary (kaikki) + DiACL.
     rmy: ["phenel", "pʰenel"],  // DiACL; IDS.
     rn: ["kuvuga", "kuvuɡa"],  // Bantu Swadesh (Rundi); en.wiktionary vuga.
-    ro: ["a zice", "a ˈzitʃe"],  // Wiktionary (kaikki) + IDS + NorthEuraLex.
+    ro: ["a zice / a spune", "a ˈzitʃe / a ˈspune"],  // Wiktionary (kaikki) + IDS + NorthEuraLex.; second word a spune: Wiktionary (Romanian) https://en.wiktionary.org/wiki/spune#Romanian (2026-12-17)
     rom: ["phenel", "pʰenel"],  // Wiktionary.
     rsk: ["гуториц", "ɦuˈtɔrits"],  // Wiktionary.
     rtm: ["ʻea", "ʔea"],  // IDS.

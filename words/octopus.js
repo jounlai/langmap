@@ -438,7 +438,7 @@ WORDS.octopus = {
     mn_cn: ["ᠨᠠᠢᠮᠠᠯᠵᠢ", "naimaldʒi"],  // Wiktionary наймалж (Mongolian), Mongolian-script spelling ᠨᠠᠢᠮᠠᠯᠵᠢ; IPA reads the script, as this row does.
     zh: ["章鱼", "ʈʂɑŋ˥ y˧˥"],  // The standard name; colloquial 八爪鱼 'eight-claw fish' is also used, and the origin of 章 here is not given in the sources.
     ar: ["أخطبوط", "ʔuxtˤubuːtˤ"],  // From Greek oktṓpous 'eight-foot'; also vocalised ʔaxṭabūṭ.
-    fr: ["pieuvre", "pjœvʁ"],  // Popularised by Victor Hugo from Guernsey Norman, ultimately Latin polypus < Greek polýpous 'many-footed'; poulpe is a synonym.
+    fr: ["pieuvre / poulpe", "pjœvʁ / pulp"],  // Popularised by Victor Hugo from Guernsey Norman, ultimately Latin polypus < Greek polýpous 'many-footed'; poulpe is a synonym.; second word poulpe: Wiktionnaire (fr) / Wiktionary https://fr.wiktionary.org/wiki/poulpe (2026-12-17)
     bn: ["অক্টোপাস", "ɔkʈopaʃ"],  // Borrowed from English octopus, Greek 'eight-foot'.
     ru: ["осьминог", "ɐsʲmʲɪˈnok"],  // Literally 'eight-legs': old осмь 'eight' plus нога 'leg, foot'.
     id: ["gurita", "ɡuˈrita"],  // An inherited Austronesian word, from Proto-Austronesian *guʀiCa 'octopus' (Blust & Trussel, ACD).

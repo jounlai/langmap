@@ -1031,7 +1031,7 @@ WORDS.right = {
     haw: ["ʻākau", "ʔaːkau"],  // Also 'north'.
     he: ["ימין", "jaˈmin"],
     hil: ["tuô", "tuʔo"],  // Route by resemblance to the neighbouring forms (ceb(tuo)); no etymology of its own.
-    hi: ["दाहिना", "daːɦɪnaː"],
+    hi: ["दाहिना / दायाँ", "daːɦɪnaː / daːjãː"],  // second word दायाँ: English Wiktionary, दायाँ (Hindi) https://en.wiktionary.org/wiki/दायाँ#Hindi (2026-12-17)
     hu: ["jobb", "jobː"],  // Literally 'better'.
     is: ["hægri", "ˈhaiɣrɪ"],  // Comparative of a word for 'handy'.
     id: ["kanan", "ˈkanan"],

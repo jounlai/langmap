@@ -729,7 +729,7 @@ WORDS.child = {
     ar_gulf: ["ياهل", "jɑːhɪl"],  // Wiktionary.
     ar_iq: ["جاهل", "dʒaːhil"],  // Wiktionary.
     ar_lev: ["طفل", "tˤifl"],  // Wiktionary.
-    ar_ma: ["عايل", "ʕaːjil"],  // Wiktionary.
+    ar_ma: ["عايل / دري", "ʕaːjil / darri"],  // Wiktionary.; second word دري: English Wiktionary, دري (Moroccan Arabic) https://en.wiktionary.org/wiki/دري#Moroccan_Arabic (2026-12-17)
     ar_qur: ["طفل", "tˤifl"],  // Wiktionary.
     ast: ["neñu", "ˈneɲu"],  // Wiktionary (+lexibank).
     av: ["лъимер", "ɬimer"],  // Wiktionary.
@@ -846,7 +846,7 @@ WORDS.child = {
     es_ve: ["niño", "ˈniɲo"],  // Wiktionary (+lexibank).
     ess: ["таӷнуӽаӄ", "taɣnuχaq"],  // NorthEuraLex.
     et: ["laps", "lɑps"],  // Wiktionary entry (kaikki.org) + Wiktionary (en) translation table + IDS.
-    eu: ["haur", "aur"],  // lexibank IDS.
+    eu: ["haur / ume", "aur / ume"],  // lexibank IDS.; second word ume: Wiktionary citing Euskaltzaindiaren Hiztegia https://en.wiktionary.org/wiki/ume#Basque (2026-12-17)
     evn: ["куӈака̄н", "kuŋakaːn"],  // NorthEuraLex.
     fa: ["بچه", "bætʃːe"],  // Wiktionary; NorthEuraLex.
     fa_clas: ["کودک", "koːdak"],  // Wiktionary.
@@ -1226,11 +1226,11 @@ WORDS.child = {
       ],
     },
     zap: ["baʼduʼ", "baʔduʔ"],  // Wiktionary Swadesh appendix.
-    zh: ["小孩", "ɕjɑʊ˨˩˦ xaɪ˧˥"],  // Wiktionary 小孩 + dial-syn + WOLD/NorthEuraLex.
+    zh: ["小孩 / 孩子", "ɕjɑʊ˨˩˦ xaɪ˧˥ / xaɪ˧˥ tsɨ"],  // Wiktionary 小孩 + dial-syn + WOLD/NorthEuraLex.; second word 孩子: en.wiktionary 孩子; CC-CEDICT (MDBG) https://en.wiktionary.org/wiki/%E5%AD%A9%E5%AD%90 (2026-12-17)
     zh_han: ["兒", "ńe"],  // Starling Chinese characters (Eastern Han).
     zh_jn: ["孩子", "xɛ˦˨ tsɿ"],  // dial-syn 小孩 (Jinan) + MCPDict 濟南.
     zh_tang: ["兒", "ȵiə̆"],  // Wiktionary Middle Chinese (Pulleyblank).
-    zh_tw: ["小孩", "ɕi̯ɑʊ̯˨˩˦ xaɪ̯˧˥"],  // Wiktionary 小孩 + dial-syn + WOLD/NorthEuraLex.
+    zh_tw: ["小孩 / 孩子", "ɕi̯ɑʊ̯˨˩˦ xaɪ̯˧˥ / xaɪ̯˧˥ tsɨ"],  // Wiktionary 小孩 + dial-syn + WOLD/NorthEuraLex.; second word 孩子: MOE 重編國語辭典修訂本 (moedict) https://www.moedict.tw/%E5%AD%A9%E5%AD%90 (2026-12-17)
     zh_wenyan_edu: ["兒", "jiː˨˩"],  // Wiktionary Cantonese reading.
     zh_xa: ["娃", "ua˨˦"],  // dial-syn 小孩 (Xi'an) + MCPDict 西安.
     zu: ["umntwana", "umˈntwaːna"],  // en.wiktionary umntwana (Zulu); Zulu Swadesh list.

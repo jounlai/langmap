@@ -836,7 +836,7 @@ WORDS.thumb = {
     vi: ["ngón tay cái", "ŋɔn˧˥ taj˧ kaːj˧˥"],  // Literally 'main finger': cái here means 'big, main', a sense that grew out of its older meaning 'female, mother'.
     vi_s: ["ngón tay cái", "ŋɔŋ˧˥ taj˧ kaːj˧˥"],  // Literally 'main finger', the same word as in the North.
     th: ["นิ้วหัวแม่มือ", "niw˦˥ hua˩˩˦ mɛː˥˩ mɯː˧"],  // Literally 'finger, head-mother of the hand'; colloquially นิ้วโป้ง 'big finger' is also common.
-    id: ["ibu jari", "ibu dʒari"],  // Literally 'mother of the fingers'; the colloquial jempol is also very common.
+    id: ["ibu jari / jempol", "ibu dʒari / ˈdʒəmpɔl"],  // Literally 'mother of the fingers'; the colloquial jempol is also very common.; second word jempol: English Wiktionary, jempol (Indonesian), which cites KBBI Daring https://en.wiktionary.org/wiki/jempol#Indonesian (2026-12-17)
     ms: ["ibu jari", "ibu dʒari"],  // Literally 'mother of the fingers'.
     jv: ["jempol", "dʒəmpɔl"],  // The same word is borrowed into colloquial Indonesian.
     su: ["jempol", "dʒəmpol"],  // The same word as Javanese and colloquial Indonesian jempol.

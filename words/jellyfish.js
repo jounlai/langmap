@@ -345,6 +345,9 @@ WORDS.jellyfish = {
     ko_em: "unknown",
     ar_tn: "other",
   },
+  family2: {
+    pt: "medusa",
+  },
   routes: {
     medusa: {"color":"#7c3aed","emoji":"🐍","en":"named after Medusa","ja":"メドゥーサにちなむ","ko":"메두사에서","zh":"源自美杜莎","yue":"源自美杜莎","vi":"theo tên Medusa","th":"ตั้งตามเมดูซา","id":"dari nama Medusa","hi":"मेडूसा के नाम पर","de":"nach Medusa","fr":"d'après Méduse","it":"da Medusa","es":"por Medusa","pt":"por Medusa","ru":"по имени Медузы","uk":"за ім'ям Медузи","ar":"على اسم ميدوسا","he":"על שם מדוזה","sw":"kwa jina la Medusa"},
     mother: {"color":"#db2777","emoji":"🌊","en":"water / sea mother","ja":"水・海の母","ko":"물·바다의 어머니","zh":"水·海之母","yue":"水·海嘅母親","vi":"mẹ nước / mẹ biển","th":"แม่แห่งน้ำ/ทะเล","id":"ibu air / laut","hi":"पानी/समुद्र की माँ","de":"Wasser-/Meeresmutter","fr":"mère de l'eau / de la mer","it":"madre dell'acqua / del mare","es":"madre del agua / del mar","pt":"mãe da água / do mar","ru":"мать воды / моря","uk":"мати води / моря","ar":"أمّ الماء / البحر","he":"אם המים / הים","sw":"mama wa maji / bahari"},
@@ -489,7 +492,7 @@ WORDS.jellyfish = {
     uz: ["meduza", "meˈduza"],  // Borrowed from Russian медуза; Uzbek Wikipedia notes the shared name with the Gorgon Medusa.
     az: ["meduza", "meˈduzɑ"],  // Via Russian медуза, after Medusa; dəniz anası "sea mother" is also listed.
     si: ["ලොඩි", "loɖi"],  // Carter's dictionary has the animate form ලොඩියා "a sort of jelly-fish". No image is recorded for it, so it counts as a word of its own.
-    pt: ["alforreca", "alfuˈʁɛkɐ"],  // From Arabic for 'the nettle', via Andalusian Arabic; medusa is also used, and Brazil says água-viva.
+    pt: ["alforreca / medusa", "alfuˈʁɛkɐ / mɨˈduzɐ"],  // From Arabic for 'the nettle', via Andalusian Arabic; medusa is also used, and Brazil says água-viva.; second word medusa: Wiktionary citing Priberam / Aulete https://en.wiktionary.org/wiki/medusa#Portuguese (2026-12-17)
     af: ["kwal", "kʋal"],  // Cognate with Dutch kwal; the English loan jellievis is also common. Like Dutch kwal, probably from a verb 'to swell'.
     nds: ["Quall", "kval"],  // Cognate with German Qualle and Dutch kwal. Like German Qualle, probably from a verb 'to swell'.
     be: ["медуза", "mʲeˈduza"],  // Like Russian медуза, after the Gorgon Medusa.

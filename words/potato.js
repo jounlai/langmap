@@ -679,6 +679,10 @@ WORDS.potato = {
     frp: "truffle",
     zh_tj: "earth",
   },
+  family2: {
+    zh_tw: "yangyu",
+    tg: "truffle",
+  },
   routes: {
     papa: {"color":"#ca8a04","emoji":"🏔️","en":"Quechua papa · Taíno batata","ja":"ケチュア語 papa・タイノ語 batata","ko":"케추아어 papa · 타이노어 batata","zh":"克丘亚语 papa · 泰诺语 batata","yue":"克丘亞語 papa · 泰諾語 batata","vi":"Quechua papa · Taíno batata","th":"เกชัว papa · ไตโน batata","id":"Quechua papa · Taíno batata","hi":"क्वेचुआ papa · ताइनो batata","de":"Quechua papa · Taíno batata","fr":"quechua papa · taïno batata","it":"quechua papa · taíno batata","es":"quechua papa · taíno batata","pt":"quéchua papa · taíno batata","ru":"кечуа papa · таино batata","uk":"кечуа papa · таїно batata","ar":"كيتشوا papa · تاينو batata","he":"קצ'ואה papa · טאינו batata","sw":"Kikechua papa · Kitaino batata"},
     earth: {"color":"#dc2626","emoji":"🍎","en":"\"apple of the earth\"","ja":"「大地のりんご」","ko":"\"땅의 사과\"","zh":"「大地的苹果」","yue":"「大地嘅蘋果」","vi":"\"táo của đất\"","th":"\"แอปเปิลแห่งผืนดิน\"","id":"\"apel tanah\"","hi":"\"धरती का सेब\"","de":"„Erdapfel“","fr":"« pomme de terre »","it":"«mela della terra»","es":"«manzana de la tierra»","pt":"«maçã da terra»","ru":"«земляное яблоко»","uk":"«земляне яблуко»","ar":"«تفاحة الأرض»","he":"\"תפוח האדמה\"","sw":"\"tufaha la ardhi\""},
@@ -750,7 +754,7 @@ WORDS.potato = {
     ko: ["감자", "kamdʑa"],  // From Sino-Korean 甘藷 gamjeo, first used for the sweet potato and later shifted to the potato.
     ko_jeju: ["지슬", "tɕisɯl"],  // A Jeju word distinct from Standard Korean 감자.
     zh: ["土豆", "tʰu˧˩˧ tou˥˩"],  // Literally "earth bean", the everyday Mainland word; the formal term is 马铃薯.
-    zh_tw: ["馬鈴薯", "ma˧˩˧ liŋ˧˥ ʂu˧˩˧"],  // Literally "horse-bell tuber", a name first given to the air potato; in Taiwan 土豆 means peanut.
+    zh_tw: ["馬鈴薯 / 洋芋", "ma˧˩˧ liŋ˧˥ ʂu˧˩˧ / jɑŋ˧˥ y˥˩"],  // Literally "horse-bell tuber", a name first given to the air potato; in Taiwan 土豆 means peanut.; second word 洋芋: MOE 重編國語辭典修訂本 (moedict) https://www.moedict.tw/%E6%B4%8B%E8%8A%8B (2026-12-17)
     yue: ["薯仔", "syː˨˩ tsɐi˧˥"],  // Literally "little tuber", from 薯 "yam, tuber".
     nan: ["馬鈴薯", "ma˥˧ liŋ˨˦ tsu˨˦"],  // Literally "horse-bell tuber", the same written word as Mandarin.
     wuu: ["洋山芋", "ɦiã˨˧ sɛ˥˧ ɦy˨˧"],  // Literally "foreign mountain-taro".
@@ -774,7 +778,7 @@ WORDS.potato = {
     it: ["patata", "paˈtaːta"],  // Borrowed from Spanish patata.
     pt: ["batata", "bɐˈtatɐ"],  // From Taíno batata via Spanish; the sweet potato is batata-doce.
     pt_br: ["batata", "baˈtatɐ"],  // From Taíno batata via Spanish; the sweet potato is batata-doce.
-    ru: ["картошка", "kɐrˈtoʂkə"],  // The everyday spoken form of картофель, from German Kartoffel "little truffle".
+    ru: ["картошка / картофель", "kɐrˈtoʂkə / kɐrˈtofʲɪlʲ"],  // The everyday spoken form of картофель, from German Kartoffel "little truffle".; second word картофель: Wiktionary (Russian) https://en.wiktionary.org/wiki/%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C#Russian (2026-12-17)
     ar: ["بطاطس", "baˈtˤaːtˤis"],  // Borrowed via Ottoman Turkish patates from Spanish patata.
     he: ["תפוח אדמה", "taˈpuaχ adaˈma"],  // Literally "apple of the earth", a calque of French pomme de terre.
     tr: ["patates", "pataˈtes"],  // Via Greek patátes from Spanish patata.
@@ -834,7 +838,7 @@ WORDS.potato = {
     te: ["బంగాళాదుంప", "baŋɡaːɭaːd̪umpa"],  // Literally "Bengal root"; Telangana mostly says ఆలుగడ్డ and coastal Andhra ఉర్లగడ్డ.
     kn: ["ಆಲೂಗಡ್ಡೆ", "aːluːɡaɖːe"],  // Hindustani ālū (an old Sanskrit tuber word) plus Kannada gaḍḍe "tuber"; ಬಟಾಟೆ is also used.
     ml: ["ഉരുളക്കിഴങ്ങ്", "uɾuɭakːiɻaŋːɨ"],  // Literally "round tuber".
-    tg: ["себзаминӣ", "sebzamini"],  // Literally "apple of the earth", like Persian سیب‌زمینی; colloquial картошка (from Russian) is also common.
+    tg: ["себзаминӣ / картошка", "sebzamini / kartoʃka"],  // Literally "apple of the earth", like Persian سیب‌زمینی; colloquial картошка (from Russian) is also common.; second word картошка: English Wiktionary, картошка (Tajik), citing Thematic Tajiki Dialect Dictionary https://en.wiktionary.org/wiki/картошка#Tajik (2026-12-17)
     ckb: ["پەتاتە", "pataːta"],  // From the batata/patata word for the potato.
     ps: ["کچالو", "katʃaːlu"],  // The same word as Urdu kachālū "taro", re-used for the potato.
     az: ["kartof", "kɑɾˈtof"],  // Via Russian картофель from German Kartoffel, ultimately Italian tartufolo "truffle".

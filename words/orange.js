@@ -1185,7 +1185,7 @@ WORDS.orange = {
     zh: ["橙", "ʈʂʰɤŋ˧˥"],
     yue: ["橙", "tsʰaːŋ˧˥"], // was ["橙", "tsʰaːŋ˩˧"] (vi dialect rules 2026-10-06)
     nan: ["柳丁", "liu˥˧ tiŋ˦˦"],  // The sweet orange; 柑仔 is the mandarin (Wiktionary dialect table and pronunciation).
-    zh_tw: ["柳丁", "ljoʊ̯˧˩˧ tiŋ˥"], // was ["柳丁", "ljoʊ̯˧˩˧ tiŋ"] (vi dialect rules 2026-10-06)
+    zh_tw: ["柳丁 / 柳橙", "ljoʊ̯˧˩˧ tiŋ˥ / ljoʊ̯˧˩˧ ʈʂʰəŋ˧˥"], // was ["柳丁", "ljoʊ̯˧˩˧ tiŋ"] (vi dialect rules 2026-10-06); second word 柳橙: MOE 重編國語辭典修訂本 (moedict) https://www.moedict.tw/%E6%9F%B3%E6%A9%99 (2026-12-17)
     wuu: ["橙", "zã˨˧"], // was ["橙", "zaŋ˨˧"] (vi dialect rules 2026-10-06)
     hak_cn: ["柑仔", "kam˦ e˧˩"], // was ["柑仔", "kam˨˦ e˧˩"] (vi dialect rules 2026-10-06)
     vi: ["cam", "kaːm˧"],
@@ -1199,7 +1199,7 @@ WORDS.orange = {
     ur: ["سنگترہ", "səŋɡtəɾaː"], // was ["سنگترہ", "səŋɡˈtəɾa"] (vi dialect rules 2026-10-06)
     ta: ["ஆரஞ்சு", "aːɾaɲdʒɯ"], // was ["ஆரஞ்சு", "aːɾaɲtʃu"] (vi dialect rules 2026-10-06)
     en: ["orange", "ˈɒɹɪndʒ"],
-    de: ["Orange", "oˈʁãːʒə"],
+    de: ["Orange / Apfelsine", "oˈʁãːʒə / ˌapfəlˈziːnə"],  // second word Apfelsine: Wiktionary (German) https://en.wiktionary.org/wiki/Apfelsine#German (2026-12-17)
     fr: ["orange", "ɔʁɑ̃ʒ"],
     pcd: ["orinje", "ɔʁɛ̃ʒ"],
     nrf: ["orange", "ɔʁɑ̃ʒ"],

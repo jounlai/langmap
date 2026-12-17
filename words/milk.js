@@ -1152,6 +1152,9 @@ WORDS.milk = {
     rbb: "plain",
     shx: "plain",
   },
+  family2: {
+    ar: "laban",
+  },
   routes: {
     meluks: {"color":"#2563eb","emoji":"🥛","en":"Proto-Germanic *meluks (milk, Milch, mjölk)","ja":"ゲルマン祖語 *meluks (milk, Milch, mjölk)","ko":"게르만 조어 *meluks (milk, Milch, mjölk)","zh":"原始日耳曼语 *meluks (milk, Milch, mjölk)","yue":"原始日耳曼語 *meluks (milk, Milch, mjölk)","vi":"tiếng German nguyên thủy *meluks (milk, Milch, mjölk)","th":"ภาษาเจอร์แมนิกดั้งเดิม *meluks (milk, Milch, mjölk)","id":"Proto-Jermanik *meluks (milk, Milch, mjölk)","hi":"आदि-जर्मेनिक *meluks (milk, Milch, mjölk)","de":"urgermanisch *meluks (milk, Milch, mjölk)","fr":"le proto-germanique *meluks (milk, Milch, mjölk)","it":"il protogermanico *meluks (milk, Milch, mjölk)","es":"el protogermánico *meluks (milk, Milch, mjölk)","pt":"o protogermânico *meluks (milk, Milch, mjölk)","ru":"прагерманское *meluks (milk, Milch, mjölk)","uk":"прагерманське *meluks (milk, Milch, mjölk)","ar":"الجرمانية الأم *meluks (milk، Milch، mjölk)","he":"הפרוטו-גרמאנית *meluks (milk, Milch, mjölk)","sw":"Kijerumani asilia *meluks (milk, Milch, mjölk)"},
     melko: {"color":"#d97706","emoji":"🐄","en":"Proto-Slavic *melko (молоко, mleko, mléko)","ja":"スラヴ祖語 *melko (молоко, mleko, mléko)","ko":"슬라브 조어 *melko (молоко, mleko, mléko)","zh":"原始斯拉夫语 *melko (молоко, mleko, mléko)","yue":"原始斯拉夫語 *melko (молоко, mleko, mléko)","vi":"tiếng Slav nguyên thủy *melko (молоко, mleko, mléko)","th":"ภาษาสลาฟดั้งเดิม *melko (молоко, mleko, mléko)","id":"Proto-Slavia *melko (молоко, mleko, mléko)","hi":"आदि-स्लाव *melko (молоко, mleko, mléko)","de":"urslawisch *melko (молоко, mleko, mléko)","fr":"le proto-slave *melko (молоко, mleko, mléko)","it":"il protoslavo *melko (молоко, mleko, mléko)","es":"el protoeslavo *melko (молоко, mleko, mléko)","pt":"o proto-eslavo *melko (молоко, mleko, mléko)","ru":"праславянское *melko (молоко, mleko, mléko)","uk":"праслов'янське *melko (молоко, mleko, mléko)","ar":"السلافية الأم *melko (молоко، mleko، mléko)","he":"הפרוטו-סלאבית *melko (молоко, mleko, mléko)","sw":"Kislavoni asilia *melko (молоко, mleko, mléko)"},
@@ -1205,7 +1208,7 @@ WORDS.milk = {
     pt_br: ["leite", "ˈlejtʃi"],
     ru: ["молоко", "məɫɐˈko"],
     uk: ["молоко", "mɔɫɔˈkɔ"],
-    ar: ["حليب", "ħaliːb"],
+    ar: ["حليب / لبن", "ħaliːb / laban"],  // second word لبن: English Wiktionary, لبن (Arabic) https://en.wiktionary.org/wiki/لبن#Arabic (2026-12-17)
     he: ["חלב", "χaˈlav"],
     sw: ["maziwa", "maˈziwa"],
 
@@ -1240,7 +1243,7 @@ WORDS.milk = {
     hy_grab: ["կաթն", "katʰn"],
     hy: ["կաթ", "kɑtʰ"],
     sga: ["as", "as"],
-    cy: ["llaeth", "ɬaːɨθ"],
+    cy: ["llaeth / llefrith", "ɬaːɨθ / ˈɬɛvrɪθ"],  // second word llefrith: Wiktionary citing Geiriadur Prifysgol Cymru https://en.wiktionary.org/wiki/llefrith#Welsh (2026-12-17)
     ga: ["bainne", "ˈbˠanʲə"],
     lt: ["pienas", "ˈpʲiɛnɐs"],
     lv: ["piens", "piɛns"],
@@ -1315,7 +1318,7 @@ WORDS.milk = {
     ceb: ["gatas", "ˈɡatas"],
     haw: ["waiū", "waiuː"],
     mi: ["miraka", "miɾaka"],
-    ha: ["madara", "mádáráː"],
+    ha: ["madara / nono", "mádáráː / nóːnòː"],  // second word nono: English Wiktionary, 'nono' (Hausa) https://en.wiktionary.org/wiki/nono (2026-12-17)
     yo: ["wàrà", "wàɾà"],
     am: ["ወተት", "wətət"],
     so: ["caano", "ʕaːno"],

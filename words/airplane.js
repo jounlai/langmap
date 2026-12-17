@@ -1331,7 +1331,7 @@ WORDS.airplane = {
     csb: ["fliger", "ˈfliɡɛr"],  // Wiktionary: from German Flieger
     cv: ["яраплан", "jaraˈplan"],  // cv.wikipedia: яраплан, 'air ship'
     cy: ["awyren", "au̯ˈərɛn"],  // Wiktionary: awyr air + -en
-    da: ["flyvemaskine", "ˈflyːʊmaˌsɡiːnə"],  // Wiktionary: flyve fly + maskine machine
+    da: ["flyvemaskine / fly", "ˈflyːʊmaˌsɡiːnə / flyˀ"],  // Wiktionary: flyve fly + maskine machine; second word fly: Wiktionary (Danish) https://en.wiktionary.org/wiki/fly#Danish (2026-12-17)
     dag: ["matuuka yiɣirigu", "matuːka jiɣiriɡu"],  // dag.wikipedia text matuuka yiɣirigu
     de: ["Flugzeug", "ˈfluːkˌtsɔʏ̯k"],  // Wiktionary: Flug flight + Zeug thing, equipment
     de_at: ["Flugzeug", "ˈfluːkˌtsɔʏ̯k"],  // Wiktionary: Flug flight + Zeug thing, equipment
@@ -1627,7 +1627,7 @@ WORDS.airplane = {
     wuu_wz: ["飞机", "fei˧˧ tsɿ˧˧"],  // Wiktionary dialect table, Wenzhou: 飛機; readings from the row's 飞 and 手机
     xmf: ["ფურინჯი", "pʰurindʒi"],  // xmf.wikipedia title and text
     yi: ["עראָפּלאַן", "ɛrɔˈplan"],  // translation list + yi.wikipedia text
-    yo: ["ọkọ̀ òfurufú", "ɔkɔ̀ òfurufú"],  // translation list + yo.wikipedia text
+    yo: ["ọkọ̀ òfurufú / bààlúù", "ɔkɔ̀ òfurufú / bààlúù"],  // translation list + yo.wikipedia text; second word bààlúù: English Wiktionary, 'baaluu' (Yoruba), Etymology 2 https://en.wiktionary.org/wiki/baaluu (2026-12-17)
     yue: ["飛機", "fei˥ kei˥"],  // Wiktionary 飛機 reading for this place; ly + machine, 1893, calque of English flying machine
     yue_ts: ["飞机", "fei˧˧ kei˧˧"],  // Wiktionary 飛機 reading for this place; ly + machine, 1893, calque of English flying machine
     za: ["feihgih", "fei˧ki˧"],  // Wiktionary: from Mandarin 飛機

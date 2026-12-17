@@ -669,6 +669,10 @@ WORDS.hair = {
     ja_aom: "plain",
     ar_tn: "sar",
   },
+  family2: {
+    fi: "hibus",
+    es: "pilus",
+  },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
     capillus: {"color":"#d97706","emoji":"🏛️","en":"Latin capillus (cabello, cheveu, capello)","ja":"ラテン語 capillus (cabello, cheveu, capello)","ko":"라틴어 capillus (cabello, cheveu, capello)","zh":"拉丁语 capillus (cabello, cheveu, capello)","yue":"拉丁語 capillus (cabello, cheveu, capello)","vi":"tiếng Latinh capillus (cabello, cheveu, capello)","th":"ภาษาละติน capillus (cabello, cheveu, capello)","id":"bahasa Latin capillus (cabello, cheveu, capello)","hi":"लातिन capillus (cabello, cheveu, capello)","de":"lateinisch capillus (cabello, cheveu, capello)","fr":"le latin capillus (cabello, cheveu, capello)","it":"il latino capillus (cabello, cheveu, capello)","es":"el latín capillus (cabello, cheveu, capello)","pt":"o latim capillus (cabello, cheveu, capello)","ru":"латинское capillus (cabello, cheveu, capello)","uk":"латинське capillus (cabello, cheveu, capello)","ar":"اللاتينية capillus (cabello، cheveu، capello)","he":"הלטינית capillus (cabello, cheveu, capello)","sw":"Kilatini capillus (cabello, cheveu, capello)"},
@@ -835,7 +839,7 @@ WORDS.hair = {
     enm: ["her", "heːr"],  // Wiktionary (+lexibank).
     enq: ["iti", "iti"],  // Wiktionary translation table.
     eo: ["hararo", "ˈhararo"],  // Wiktionary.
-    es: ["cabello", "kaˈβeʝo"],  // Wiktionary (+lexibank).
+    es: ["cabello / pelo", "kaˈβeʝo / ˈpelo"],  // Wiktionary (+lexibank).; second word pelo: Wiktionary (Spanish) https://en.wiktionary.org/wiki/pelo#Spanish (2026-12-17)
     es_an: ["cabello", "kaˈβeʝo"],  // Wiktionary (+lexibank).
     es_ar: ["cabello", "kaˈβeʃo"],  // Wiktionary (+lexibank).
     es_cl: ["cabello", "kaˈβeʝo"],  // Wiktionary (+lexibank).
@@ -858,7 +862,7 @@ WORDS.hair = {
     fa: ["مو", "mu"],  // Wiktionary; IDS; NorthEuraLex-ASJP.
     fa_clas: ["مو", "moː"],  // Wiktionary.
     fan: ["esil", "esil"],  // lexibank grollemundbantu A75a; Appendix:Bantu Swadesh lists.
-    fi: ["tukka", "ˈtukːɑ"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.
+    fi: ["tukka / hiukset", "ˈtukːɑ / ˈhiu̯kset"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.; second word hiukset: Wiktionary (Finnish) https://en.wiktionary.org/wiki/hius#Finnish (2026-12-17)
     fo: ["hár", "hɔaːɹ"],  // Wiktionary (+lexibank).
     fr: ["cheveu", "ʃəvø"],  // Wiktionary (+lexibank).
     fr_af: ["cheveu", "ʃəvø"],  // Wiktionary (+lexibank).

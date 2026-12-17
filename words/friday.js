@@ -976,7 +976,7 @@ WORDS.friday = {
     pt_br: ["sexta-feira", "sestɐˈfejɾɐ"],
     zh: ["星期五", "ɕiŋ˥ tɕʰi˥ u˨˩˦"],  // 星期 'week' + 五 'five'.
     zh_tw: ["星期五", "ɕiŋ˥ tɕʰi˧˥ u˨˩˦"],  // 星期 'week' + 五 'five'.
-    yue: ["星期五", "sɪŋ˥ kʰei˨˩ ŋ̍˩˧"],  // 星期 'week' + 五 'five'.
+    yue: ["星期五 / 禮拜五", "sɪŋ˥ kʰei˨˩ ŋ̍˩˧ / lɐi˩˧ paːi˧ ŋ̍˩˧"],  // 星期 'week' + 五 'five'.; second word 禮拜五: 粵典 words.hk https://words.hk/zidin/%E7%A6%AE%E6%8B%9C%E4%BA%94 (2026-12-17)
     es_cr: ["viernes", "ˈbjeɾnes"],
     es_hn: ["viernes", "ˈbjeɾnes"],
     es_ni: ["viernes", "ˈbjeɾnes"],

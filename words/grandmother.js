@@ -916,7 +916,7 @@ WORDS.grandmother = {
     hu: ["nagyanya", "ˈnɒɟɒɲɒ"],  // Literally 'big mother' (nagy + anya); one word for either grandmother, nagymama in family speech.
     fi: ["isoäiti", "ˈisoæiti"],  // Literally 'big mother'; one word for either grandmother, mummo in family speech.
     ga: ["seanmháthair", "ˈʃanˠwɑːhəɾʲ"],  // Literally 'old mother'; one word for either grandmother, mamó in family speech.
-    cy: ["nain", "nain"],  // North Welsh word for either grandmother; South Wales says mam-gu.
+    cy: ["nain / mam-gu", "nain / mamˈɡiː"],  // North Welsh word for either grandmother; South Wales says mam-gu.; second word mam-gu: Wiktionary (Welsh) https://en.wiktionary.org/wiki/mam-gu#Welsh (2026-12-17)
     eu: ["amona", "amona"],  // Built on ama 'mother'; one word for either grandmother (amatxi in the north-east).
     ka: ["ბებია", "bebia"],  // One word for either grandmother; the side is added as 'on the father's/mother's side'.
     hy: ["տատ", "tɑt"],  // One word for either grandmother; տատիկ is the affectionate form.

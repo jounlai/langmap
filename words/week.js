@@ -840,6 +840,11 @@ WORDS.week = {
     iu: "plain",
     ale: "sunday",
   },
+  family2: {
+    yue: "libai",
+    kk: "seven",
+    sr: "seven",
+  },
   routes: {
     seven: {"color":"#2563eb","emoji":"7️⃣","en":"the number seven","ja":"数の七","ko":"일곱이라는 수","zh":"数字七","yue":"數字七","vi":"con số bảy","th":"เลขเจ็ด","id":"angka tujuh","hi":"सात की संख्या","de":"die Zahl Sieben","fr":"le nombre sept","it":"il numero sette","es":"el número siete","pt":"o número sete","ru":"число семь","uk":"число сім","ar":"العدد سبعة","he":"המספר שבע","sw":"namba saba"},
     turn: {"color":"#16a34a","emoji":"🔄","en":"a turn or a change","ja":"めぐり、交替","ko":"돌림, 바뀜","zh":"一轮更替","yue":"一輪更替","vi":"một vòng, một sự đổi","th":"รอบ การหมุนเวียน","id":"putaran, pergantian","hi":"बारी, बदलाव","de":"eine Wende, ein Wechsel","fr":"un tour, un changement","it":"un giro, un cambio","es":"una vuelta, un cambio","pt":"uma volta, uma mudança","ru":"оборот, смена","uk":"оберт, зміна","ar":"دورة وتبدّل","he":"סיבוב, חילוף","sw":"zamu, mabadiliko"},
@@ -905,7 +910,7 @@ WORDS.week = {
     ha: ["mako", "máːkòː"],
     haw: ["pule", "pule"],  // 'Prayer.'
     he: ["שבוע", "ʃaˈvuʔa"],
-    hi: ["सप्ताह", "səptaːɦ"],
+    hi: ["सप्ताह / हफ़्ता", "səptaːɦ / ɦəftaː"],  // second word हफ़्ता: English Wiktionary, हफ़्ता (Hindi) https://en.wiktionary.org/wiki/हफ़्ता#Hindi (2026-12-17)
     hu: ["hét", "heːt"],  // Also 'seven'.
     is: ["vika", "ˈvɪːka"],
     id: ["minggu", "ˈmiŋɡu"],  // From Portuguese domingo.
@@ -918,7 +923,7 @@ WORDS.week = {
     krl: ["netäli", "ˈnetæli"],
     ks: ["ہفتہٕ", "haftɨ"],  // Route by resemblance to the neighbouring forms (dv,lez,tg); no etymology of its own.
     csb: ["tidzéń", "ˈtidzeɲ"],
-    kk: ["жұма", "ʒʊmɑ"],  // Also 'Friday'.
+    kk: ["жұма / апта", "ʒʊmɑ / ɑptɑ"],  // Also 'Friday'.; second word апта: English Wiktionary, апта (Kazakh) https://en.wiktionary.org/wiki/апта#Kazakh (2026-12-17)
     km: ["អាទិត្យ", "ʔaːtɨt"],
     ko: ["주", "tɕu"],
     ky: ["апта", "ɑpˈtɑ"],
@@ -975,7 +980,7 @@ WORDS.week = {
     tt: ["атна", "atna"],  // From Persian for 'Friday'.
     te: ["వారము", "ʋaːɾamu"],  // From Sanskrit vāra 'turn, day'.
     tet: ["semana", "semana"],
-    th: ["สัปดาห์", "sap˨˩daː˧"],
+    th: ["สัปดาห์ / อาทิตย์", "sap˨˩daː˧ / ʔaː˧tʰit˦˥"],  // second word อาทิตย์: English Wiktionary, อาทิตย์ (Thai) https://en.wiktionary.org/wiki/อาทิตย์#Thai (2026-12-17)
     tpi: ["wik", "wik"],  // From English.
     tr: ["hafta", "hafˈta"],
     tk: ["hepde", "hepde"],
@@ -991,7 +996,7 @@ WORDS.week = {
     sah: ["нэдиэлэ", "nediele"],
     yi: ["וואך", "vɔχ"],  // Route by resemblance to the neighbouring forms (lb); no etymology of its own.
     zza: ["hefte", "hefte"],
-    zu: ["iviki", "iˈviki"],  // From Afrikaans.
+    zu: ["iviki / isonto", "iˈviki / iˈsonto"],  // From Afrikaans.; second word isonto: English Wiktionary, 'isonto' (Zulu) https://en.wiktionary.org/wiki/isonto (2026-12-17)
     fkv: ["viikko", "ˈʋiːkːo"],
     olo: ["nedäli", "ˈnedæli"],
     vep: ["nedal'", "nedalʲ"],
@@ -1022,11 +1027,11 @@ WORDS.week = {
     zh: ["星期", "ɕiŋ˥ tɕʰi˥"],
     arn: ["semana", "semana"],
     dsb: ["tyźeń", "ˈtɨʑɛɲ"],
-    sr: ["недеља", "nědeʎa"],
+    sr: ["недеља / седмица", "nědeʎa / sědmitsa"],  // second word седмица: Wiktionary citing Hrvatski jezični portal https://en.wiktionary.org/wiki/%D1%81%D0%B5%D0%B4%D0%BC%D0%B8%D1%86%D0%B0#Serbo-Croatian (2026-12-17)
     fa: ["هفته", "hæfˈte"],
     bs: ["sedmica", "ˈsedmitsa"],
     zh_tw: ["星期", "ɕiŋ˥ tɕʰi˧˥"],
-    yue: ["星期", "sɪŋ˥ kʰei˨˩"],
+    yue: ["星期 / 禮拜", "sɪŋ˥ kʰei˨˩ / lɐi˩˧ paːi˧"],  // second word 禮拜: 粵典 words.hk https://words.hk/zidin/%E7%A6%AE%E6%8B%9C (2026-12-17)
     yue_ts: ["星期", "ɬen˧˧ kʰei˨˨"],
     hak_tw: ["禮拜", "li˨˦ pai˥˥"],  // 禮拜 'worship (day)', the Taiwanese Hakka word for week (Wiktionary dialect table for Miaoli); the row's weekdays are 拜一 … already.
     hak_hl: ["星期", "siaŋ˥˧ kʰi˥˥"],  // Taiwan MOE Hakka dictionary (Hailu) 星期: vernacular siang53 ki55, literary sen53 ki55

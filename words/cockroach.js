@@ -509,6 +509,9 @@ WORDS.cockroach = {
     zh_jh: "plain",
     zh_wh: "warm",
   },
+  family2: {
+    fr: "latin",
+  },
   routes: {
     cucaracha: {"color":"#d97706","emoji":"🇪🇸","en":"from Spanish cucaracha (cockroach)","ja":"スペイン語 cucaracha から (cockroach)","ko":"스페인어 cucaracha에서 (cockroach)","zh":"来自西班牙语 cucaracha (cockroach)","yue":"嚟自西班牙文 cucaracha (cockroach)","vi":"từ tiếng Tây Ban Nha cucaracha (cockroach)","th":"จากภาษาสเปน cucaracha (cockroach)","id":"dari cucaracha Spanyol (cockroach)","hi":"स्पेनी cucaracha से (cockroach)","de":"aus spanisch cucaracha (cockroach)","fr":"de l'espagnol cucaracha (cockroach)","it":"dallo spagnolo cucaracha (cockroach)","es":"del español cucaracha (cockroach)","pt":"do espanhol cucaracha (cockroach)","ru":"от испанского cucaracha (cockroach)","uk":"від іспанського cucaracha (cockroach)","ar":"من الإسبانية cucaracha (cockroach)","he":"מהספרדית cucaracha (cockroach)","sw":"kutoka Kihispania cucaracha (cockroach)"},
     kakkerlak: {"color":"#ea580c","emoji":"🇳🇱","en":"from Dutch kakkerlak (Kakerlake, kakerlak)","ja":"オランダ語 kakkerlak から (Kakerlake, kakerlak)","ko":"네덜란드어 kakkerlak에서 (Kakerlake, kakerlak)","zh":"来自荷兰语 kakkerlak (Kakerlake, kakerlak)","yue":"嚟自荷蘭文 kakkerlak (Kakerlake, kakerlak)","vi":"từ tiếng Hà Lan kakkerlak (Kakerlake, kakerlak)","th":"จากภาษาดัตช์ kakkerlak (Kakerlake, kakerlak)","id":"dari kakkerlak Belanda (Kakerlake, kakerlak)","hi":"डच kakkerlak से (Kakerlake, kakerlak)","de":"aus niederländisch kakkerlak (Kakerlake, kakerlak)","fr":"du néerlandais kakkerlak (Kakerlake, kakerlak)","it":"dall'olandese kakkerlak (Kakerlake, kakerlak)","es":"del neerlandés kakkerlak (Kakerlake, kakerlak)","pt":"do neerlandês kakkerlak (Kakerlake, kakerlak)","ru":"от нидерландского kakkerlak (Kakerlake, kakerlak)","uk":"від нідерландського kakkerlak (Kakerlake, kakerlak)","ar":"من الهولندية kakkerlak (Kakerlake, kakerlak)","he":"מההולנדית kakkerlak (Kakerlake, kakerlak)","sw":"kutoka Kiholanzi kakkerlak (Kakerlake, kakerlak)"},
@@ -605,7 +608,7 @@ WORDS.cockroach = {
     ta: ["கரப்பான் பூச்சி", "kaɾapːaːn puːtʃːi"],  // karappāṉ 'cockroach' + pūcci 'insect', compound.
     en: ["cockroach", "ˈkɒkɹəʊtʃ"],  // From Spanish cucaracha, reshaped by folk etymology as cock + roach.
     de: ["Kakerlake", "kakɐˈlaːkə"],  // Borrowed from Dutch kakkerlak.
-    fr: ["cafard", "kafaʁ"],  // Borrowed from Arabic كافر 'unbeliever'.
+    fr: ["cafard / blatte", "kafaʁ / blat"],  // Borrowed from Arabic كافر 'unbeliever'.; second word blatte: Wiktionnaire (fr) / Wiktionary https://en.wiktionary.org/wiki/blatte#French (2026-12-17)
     it: ["scarafaggio", "skaraˈfaddʒo"],  // From Latin scarabaeus with a suffix.
     es: ["cucaracha", "kukaˈɾatʃa"],  // Spanish derivative of cuca 'bug' with the suffix -aracha.
     es_mx: ["cucaracha", "kukaˈɾatʃa"],  // Spanish derivative of cuca 'bug' with the suffix -aracha.
@@ -616,7 +619,7 @@ WORDS.cockroach = {
     he: ["ג׳וק", "dʒuk"],  // From Russian жук "beetle" (Wiktionary).
     tr: ["hamam böceği", "haˈmam bœdʒeˈi"],  // hamam 'bathhouse' + böcek 'bug', compound.
     fa: ["سوسک", "suːsk"],  // Persian word of uncertain origin.
-    sw: ["mende", "ˈmende"],  // Native Swahili word.
+    sw: ["mende / kombamwiko", "ˈmende / kombaˈmwiko"],  // Native Swahili word.; second word kombamwiko: English Wiktionary, 'kombamwiko' (Swahili) https://en.wiktionary.org/wiki/kombamwiko (2026-12-17)
     tl: ["ipis", "ʔiˈpis"],  // Native Philippine word.
     mn: ["жоом", "dʒɔːm"],  // Mongolian word of uncertain origin.
     my: ["ပိုးဟပ်", "pó haʔ"],  // ပိုး 'insect' + ဟပ်, compound.

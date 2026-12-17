@@ -1336,7 +1336,7 @@ WORDS.salt = {
     tg: ["намак", "naˈmak"],
     ps: ["مالګه", "ˈmɑlɡa"],
     ur: ["نمک", "nəmək"],
-    bn: ["নুন", "nun"],
+    bn: ["নুন / লবণ", "nun / lɔbon"],  // second word লবণ: English Wiktionary, লবণ (Bengali) https://en.wiktionary.org/wiki/লবণ#Bengali (2026-12-17)
     mr: ["मीठ", "miːʈʰ"],
     gu: ["મીઠું", "miːʈʰũ"],
     pa: ["ਲੂਣ", "luːɳ"],
@@ -1365,7 +1365,7 @@ WORDS.salt = {
     sm: ["masima", "masima"],
     ha: ["gishiri", "ɡíʃíɽíː"],
     yo: ["iyọ̀", "ijɔ̀"],
-    zu: ["usawoti", "usaˈwoti"],
+    zu: ["usawoti / itswayi", "usaˈwoti / iˈtswaːji"],  // second word itswayi: English Wiktionary, 'itswayi' (Zulu) https://en.wiktionary.org/wiki/itswayi (2026-12-17)
     xh: ["ityuwa", "icuːwa"],
     so: ["cusbo", "ʕusbo"],
     mg: ["sira", "ˈsira"],

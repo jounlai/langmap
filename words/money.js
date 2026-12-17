@@ -1045,7 +1045,7 @@ WORDS.money = {
     mg: ["vola", "ˈvula"],  // No opened source supports the route.
     nog: ["акша", "aqˈʃa"],  // Route by resemblance to the neighbouring forms (kk,ba,ky); no etymology of its own.
     om: ["qarshii", "kʼarʃiː"],
-    pap: ["plaka", "plaka"],
+    pap: ["plaka / sèn", "plaka / sɛn"],  // second word sèn: English Wiktionary, 'sèn' and 'plaka' (Papiamentu) https://en.wiktionary.org/wiki/sèn (2026-12-17)
     pcm: ["mọní", "mɔni"],
     rcf: ["larzan", "larzã"],  // Route by resemblance to the neighbouring forms (mfe); no etymology of its own.
     rm: ["munaida", "muˈnaidə"],
@@ -1154,7 +1154,7 @@ WORDS.money = {
     gag: ["para", "paˈra"],
     gl: ["diñeiro", "diˈɲejɾo"],
     ka: ["ფული", "pʰuli"],  // From Old Georgian ფოლი.
-    el: ["χρήματα", "ˈxɾimata"],
+    el: ["χρήματα / λεφτά", "ˈxɾimata / leˈfta"],  // second word λεφτά: Wiktionary (Greek) https://en.wiktionary.org/wiki/%CE%BB%CE%B5%CF%86%CF%84%CE%AC#Greek (2026-12-17)
     ht: ["lajan", "laʒã"],
     ha: ["kuɗi", "kúɗíː"],
     hu: ["pénz", "peːnz"],
@@ -1162,14 +1162,14 @@ WORDS.money = {
     io: ["pekunio", "pekunio"],
     id: ["uang", "ˈuaŋ"],
     ga: ["airgead", "ˈɑɾʲəɟədˠ"],  // From Old Irish argat 'silver'.
-    it: ["denaro", "deˈnaro"],  // From Latin dēnārius.
+    it: ["denaro / soldi", "deˈnaro / ˈsɔldi"],  // From Latin dēnārius.; second word soldi: Wiktionary (Italian) https://en.wiktionary.org/wiki/soldi#Italian (2026-12-17)
     xal: ["мөңгн", "møŋˈɡən"],
     kn: ["ಹಣ", "haɳa"],
     krl: ["raha", "ˈrɑhɑ"],
     kg: ["mbongo", "mbonɡo"],
     ky: ["акча", "ɑqˈtʃɑ"],
     lez: ["пул", "pul"],
-    ln: ["mbongo", "mbonɡo"],
+    ln: ["mbongo / mosolo", "mbonɡo / mosolo"],  // second word mosolo: English Wiktionary, 'mosolo' (Lingala); 'money' translation table lists Lingala mbongo, mosolo https://en.wiktionary.org/wiki/mosolo (2026-12-17)
     lt: ["pinigai", "pʲɪnʲɪˈɡɐɪ"],
     liv: ["rǭ’", "rɔːˀ"],
     lb: ["Geld", "ɡælt"],
@@ -1705,7 +1705,7 @@ WORDS.money = {
     crt: ["ot-ʔa", "otʔa"],  // Built on ot 'silver, iron'.
     cuk: ["mani", "mani"],
     emp: ["parata", "paɾata"],
-    gn: ["pirapire", "piɾapiˈɾe"],  // Literally 'fish skin' (pira + pire).
+    gn: ["pirapire / viru", "piɾapiˈɾe / ʋiˈɾu"],  // Literally 'fish skin' (pira + pire).; second word viru: English Wiktionary, 'viru' (Paraguayan Guaraní) https://en.wiktionary.org/wiki/viru (2026-12-17)
     guu: ["pɾata", "pɾata"],
     jup: ["jénu", "jénu"],
     kgp: ["jãnkamy", "jãnkamɨ"],

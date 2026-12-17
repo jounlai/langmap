@@ -323,7 +323,7 @@ WORDS.goosebumps = {
     th: ["ขนลุก", "kʰon˩˩˦ luk˦˥"],  // Literally "body hair stands up".
     nan: ["雞母皮", "ke˦˦ bo˥˧ pʰue˨˦"],  // Literally "hen skin".
     hak_cn: ["鸡嫲皮", "ke˦ ma˩˩ pʰi˩˩"],  // Literally "hen skin".
-    es: ["piel de gallina", "pjel de ɣaʎina"],  // Literally "hen skin"; carne de gallina "hen flesh" is also used.
+    es: ["piel de gallina / carne de gallina", "pjel de ɣaʎina / kaɾne de ɣaʎina"],  // Literally "hen skin"; carne de gallina "hen flesh" is also used.; second word carne de gallina: Wiktionary citing DLE (RAE) https://en.wiktionary.org/wiki/carne_de_gallina#Spanish (2026-12-17)
     pl: ["gęsia skórka", "ɡɛw̃ɕa skurka"],  // Literally "little goose skin".
     my: ["ကြက်သီးထ", "tɕɛʔθéɪɴtʰa̰"],  // Literally "chicken-fruits rise"; Burmese says it with a verb.
     ro: ["piele de găină", "pjele de ɡəinə"],  // Literally "hen skin".

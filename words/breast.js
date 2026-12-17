@@ -1013,7 +1013,7 @@ WORDS.breast = {
     suk: ["mbele", "mbele"],  // en.wiktionary Appendix:Bantu Swadesh lists (Sukuma).
     sux: ["𒁛", "ubur"],  // Wiktionary.
     sv: ["bröst", "brœst"],  // Wiktionary + IDS.
-    sw: ["ziwa", "ˈziwa"],  // en.wiktionary ziwa (Swahili); WOLD; Bantu Swadesh.
+    sw: ["ziwa / titi", "ˈziwa / ˈtiti"],  // en.wiktionary ziwa (Swahili); WOLD; Bantu Swadesh.; second word titi: English Wiktionary, 'titi' (Swahili) https://en.wiktionary.org/wiki/titi (2026-12-17)
     swi: ["tiu4", "tiu˥˩"],  // IDS (lexibank/ids CLDF).
     syc: ["ܬܕܐ", "tðaː"],  // en.wiktionary ܬܕܐ (Classical Syriac); Afroasiatic Swadesh.
     ta: ["முலை", "mulai"],  // Wiktionary.

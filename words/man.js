@@ -1223,7 +1223,7 @@ WORDS.man = {
     uk: ["чоловік", "tʃɔɫɔˈʋʲik"],  // Wiktionary.
     umb: ["ulume", "ulume"],  // Bantu Swadesh lists; grollemundbantu R11.
     unr: ["kora", "koɽa"],  // Peiros Austroasiatic (lexibank/peirosaustroasiatic).
-    ur: ["مرد", "mərd"],  // Wiktionary; IE-CoR.
+    ur: ["مرد / آدمی", "mərd / aːdmiː"],  // Wiktionary; IE-CoR.; second word آدمی: English Wiktionary, آدمی (Urdu) https://en.wiktionary.org/wiki/آدمی#Urdu (2026-12-17)
     uz: ["erkak", "erˈkak"],  // Wiktionary + NorthEuraLex.
     vec: ["omo", "ˈomo"],  // Wiktionary.
     vi: ["đàn ông", "ɗaːn˨˩ əwŋ˧"],  // Wiktionary.

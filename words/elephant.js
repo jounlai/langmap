@@ -801,6 +801,9 @@ WORDS.elephant = {
     gan_fz: "xiang",
     zh_kf: "xiang",
   },
+  family2: {
+    fi: "elephas",
+  },
   routes: {
     elephas: {"color":"#2563eb","emoji":"🏛️","en":"from Greek ἐλέφας, Latin elephantus (elephant, Elefant)","ja":"ギリシャ語 ἐλέφας、ラテン語 elephantus から (elephant, Elefant)","ko":"그리스어 ἐλέφας, 라틴어 elephantus에서 (elephant, Elefant)","zh":"来自希腊语 ἐλέφας、拉丁语 elephantus (elephant, Elefant)","yue":"嚟自希臘語 ἐλέφας、拉丁語 elephantus (elephant, Elefant)","vi":"từ tiếng Hy Lạp ἐλέφας, Latinh elephantus (elephant, Elefant)","th":"จากภาษากรีก ἐλέφας ละติน elephantus (elephant, Elefant)","id":"dari ἐλέφας Yunani, elephantus Latin (elephant, Elefant)","hi":"यूनानी ἐλέφας, लैटिन elephantus से (elephant, Elefant)","de":"aus griechisch ἐλέφας, lateinisch elephantus (elephant, Elefant)","fr":"du grec ἐλέφας, latin elephantus (elephant, Elefant)","it":"dal greco ἐλέφας, latino elephantus (elephant, Elefant)","es":"del griego ἐλέφας, latín elephantus (elephant, Elefant)","pt":"do grego ἐλέφας, latim elephantus (elephant, Elefant)","ru":"от греческого ἐλέφας, латинского elephantus (elephant, Elefant)","uk":"від грецького ἐλέφας, латинського elephantus (elephant, Elefant)","ar":"من اليونانية ἐλέφας واللاتينية elephantus (elephant, Elefant)","he":"מהיוונית ἐλέφας, מהלטינית elephantus (elephant, Elefant)","sw":"kutoka Kigiriki ἐλέφας, Kilatini elephantus (elephant, Elefant)"},
     pil: {"color":"#059669","emoji":"🐪","en":"from Persian pīl, Arabic fīl (فيل, fil, פיל)","ja":"ペルシャ語 pīl、アラビア語 fīl から (فيل, fil, פיל)","ko":"페르시아어 pīl, 아랍어 fīl에서 (فيل, fil, פיל)","zh":"来自波斯语 pīl、阿拉伯语 fīl (فيل, fil, פיל)","yue":"嚟自波斯語 pīl、阿拉伯語 fīl (فيل, fil, פיל)","vi":"từ tiếng Ba Tư pīl, Ả Rập fīl (فيل, fil, פיל)","th":"จากภาษาเปอร์เซีย pīl อาหรับ fīl (فيل, fil, פיל)","id":"dari pīl Persia, fīl Arab (فيل, fil, פיל)","hi":"फ़ारसी pīl, अरबी fīl से (فيل, fil, פיל)","de":"aus persisch pīl, arabisch fīl (فيل, fil, פיל)","fr":"du persan pīl, arabe fīl (فيل, fil, פיל)","it":"dal persiano pīl, arabo fīl (فيل, fil, פיל)","es":"del persa pīl, árabe fīl (فيل, fil, פיל)","pt":"do persa pīl, árabe fīl (فيل, fil, פיל)","ru":"от персидского pīl, арабского fīl (فيل, fil, פיל)","uk":"від перського pīl, арабського fīl (فيل, fil, פיל)","ar":"من الفارسية pīl والعربية فيل (فيل, fil, פיל)","he":"מהפרסית pīl, מהערבית fīl (فيل, fil, פיל)","sw":"kutoka Kiajemi pīl, Kiarabu fīl (فيل, fil, פיל)"},
@@ -887,7 +890,7 @@ WORDS.elephant = {
     fan: ["zɔk", "zɔk"],  // An old Bantu word (Proto-Bantu *njògù or *ntémbó).
     fax: ["elefanti", "eleˈfanti"],  // From Greek ἐλέφας through Latin elephantus, directly or through a later language.
     ff: ["mawba", "mawba"],  // Probably related to maw- "big".
-    fi: ["norsu", "ˈnorsu"],  // Originally a variant of mursu "walrus".
+    fi: ["norsu / elefantti", "ˈnorsu / ˈelefɑntːi"],  // Originally a variant of mursu "walrus".; second word elefantti: Wiktionary (Finnish) https://en.wiktionary.org/wiki/elefantti#Finnish (2026-12-17)
     fj: ["elevaniti", "eleβaniti"],  // From Greek ἐλέφας through Latin elephantus, directly or through a later language.
     fo: ["fílur", "ˈfʊiːlʊɹ"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.
     fr: ["éléphant", "elefɑ̃"],  // From Greek ἐλέφας through Latin elephantus, directly or through a later language.
@@ -1034,7 +1037,7 @@ WORDS.elephant = {
     suk: ["mhuli", "mhuli"],  // An old Bantu word (Proto-Bantu *njògù or *ntémbó).
     sux: ["𒄠𒋛", "amsi"],
     sv: ["elefant", "ɛlɛˈfanːt"],  // From Greek ἐλέφας through Latin elephantus, directly or through a later language.
-    sw: ["tembo", "ˈtembo"],  // Inherited from Proto-Bantu *ntémbó; Swahili also has ndovu.
+    sw: ["tembo / ndovu", "ˈtembo / ˈndovu"],  // Inherited from Proto-Bantu *ntémbó; Swahili also has ndovu.; second word ndovu: English Wiktionary, 'ndovu' and 'tembo' (Swahili) https://en.wiktionary.org/wiki/ndovu (2026-12-17)
     syc: ["ܦܝܠܐ", "pila"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.
     ta: ["யானை", "jaːnaɪ"],  // From Proto-Dravidian *yānay.
     tab: ["фил", "fil"],  // From Persian pīl (ultimately Akkadian pīru), often through Arabic fīl.

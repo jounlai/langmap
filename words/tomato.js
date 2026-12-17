@@ -681,7 +681,7 @@ WORDS.tomato = {
     lzz: ["ბალუჯაღი", "baludʒaɣi"],  // English Wiktionary entry ბალუჯაღი.
     aoz: ["kauliman", "kauliman"],  // English Wiktionary, kauliman.
     en: ["tomato", "təˈmɑːtəʊ"],  // From Spanish tomate, from Nahuatl tomatl.
-    zh: ["番茄", "fan˥ tɕʰjɛ˧˥"],  // 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'; 西红柿 is the other everyday word in Mainland China.
+    zh: ["番茄 / 西红柿", "fan˥ tɕʰjɛ˧˥ / ɕi˥ xʊŋ˧˥ ʂɨ˥˩"],  // 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'; 西红柿 is the other everyday word in Mainland China.; second word 西红柿: en.wiktionary 西紅柿 (also MOE 重編國語辭典 via moedict) https://en.wiktionary.org/wiki/%E8%A5%BF%E7%B4%85%E6%9F%BF (2026-12-17)
     zh_tw: ["番茄", "fan˥ tɕʰjɛ˧˥"],  // 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'.
     yue: ["番茄", "faːn˥ kʰɛː˧˥"],  // 番 'foreign' + 茄 'eggplant', with the second syllable in changed high-rising tone.
     wuu: ["番茄", "fe˥˧ ɡa˨˧"],  // 番 'foreign' + 茄 'eggplant'.

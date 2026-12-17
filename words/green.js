@@ -1163,7 +1163,7 @@ WORDS.green = {
     cs: ["zelený", "ˈzɛlɛniː"],
     el: ["πράσινο", "ˈpɾasino"],
     ja: ["緑", "midoɾi"],
-    ko: ["초록", "tɕʰoɾok̚"],
+    ko: ["초록 / 녹색", "tɕʰoɾok̚ / nok̚s͈ɛk̚"],  // second word 녹색: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EB%85%B9%EC%83%89 (2026-12-17)
     zh: ["绿", "ly˥˩"],
     yue: ["綠", "lʊk˨"],
     vi: ["xanh lá", "saɲ˧ laː˧˥"],

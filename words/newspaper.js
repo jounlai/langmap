@@ -1476,7 +1476,7 @@ WORDS.newspaper = {
     si: ["පුවත්පත", "puʋat̪pat̪ə"],  // en.wikt newspaper; table, wp; පුවත් "news" + පත "leaf"
     sjo: ["ᠰᡝᠷᡣᡞᠨ", "sərkin"],  // en.wikt: from Manchu serkin "news of victory" (Li 1986)
     sk: ["noviny", "ˈnovini"],  // en.wikt: from "new" (nov-); nový + -ina; table, wp
-    sl: ["časnik", "ˈtʃaːsnik"],  // en.wikt: čas "time" + -nik; table (also časopis)
+    sl: ["časnik / časopis", "ˈtʃaːsnik / tʃasɔˈpiːs"],  // en.wikt: čas "time" + -nik; table (also časopis); second word časopis: Wiktionary citing Fran (ZRC SAZU) https://en.wiktionary.org/wiki/%C4%8Dasopis#Slovene (2026-12-17)
     sm: ["nusipepa", "nusipepa"],  // en.wikt: from English newspaper; table
     smn: ["aavis", "ˈaːvis"],  // en.wikt newspaper; table; Scandinavian avis by form
     sms: ["gaʹzaat", "ˈkɑzʲɑːt"],  // en.wikt: from Russian газета; ru.wikt ga´zaat; coin: en.wikt gazzetta

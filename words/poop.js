@@ -1076,7 +1076,7 @@ WORDS.poop = {
     pt_ao: ["cocó", "koˈkɔ"],
     es_ve: ["caca", "ˈkaka"],
     ca_va: ["caca", "ˈkaka"],
-    ja: ["うんち", "ɯ̃ɲtɕi"],
+    ja: ["うんち / うんこ", "ɯ̃ɲtɕi / ɯ̃ŋko"],  // second word うんこ: デジタル大辞泉 / 精選版 日本国語大辞典 (kotobank) https://kotobank.jp/word/%E3%81%86%E3%82%93%E3%81%93-442548 (2026-12-17)
     ja_osa: ["うんち", "ɯ̃ɲtɕi"],
     ja_aom: ["うんち", "ɯ̃ɴtɕi"],
     ja_oki: ["くす", "kusu"],

@@ -1437,7 +1437,7 @@ WORDS.moon = {
     vi: ["mặt trăng", "mat˧˨ʔ tɕaŋ˧"],
     vi_c: ["mặt trăng", "mak˧˩ ʈaŋ˥"],
     vi_s: ["mặt trăng", "mak˨˩ ʈaŋ˧"],
-    th: ["ดวงจันทร์", "duaŋ˧tɕan˧"],
+    th: ["ดวงจันทร์ / พระจันทร์", "duaŋ˧tɕan˧ / pʰra˦˥tɕan˧"],  // second word พระจันทร์: English Wiktionary, จันทร์ (Thai) https://en.wiktionary.org/wiki/จันทร์#Thai (2026-12-17)
     id: ["bulan", "ˈbulan"],
     ms: ["bulan", "ˈbulan"],
     hi: ["चाँद", "tʃãːd"],

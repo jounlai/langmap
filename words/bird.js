@@ -1214,6 +1214,9 @@ WORDS.bird = {
     egy_dem: "plain",
     har: "awp",
   },
+  family2: {
+    xh: "njuni",
+  },
   routes: {
     bird: {"color":"#2563eb","emoji":"🐦","en":"English bird (bird, brid, birdo)","ja":"英語 bird (bird, brid, birdo)","ko":"영어 bird (bird, brid, birdo)","zh":"英语 bird (bird, brid, birdo)","yue":"英語 bird (bird, brid, birdo)","vi":"tiếng Anh bird (bird, brid, birdo)","th":"ภาษาอังกฤษ bird (bird, brid, birdo)","id":"bahasa Inggris bird (bird, brid, birdo)","hi":"अंग्रेज़ी bird (bird, brid, birdo)","de":"englisch bird (bird, brid, birdo)","fr":"l'anglais bird (bird, brid, birdo)","it":"l'inglese bird (bird, brid, birdo)","es":"el inglés bird (bird, brid, birdo)","pt":"o inglês bird (bird, brid, birdo)","ru":"английское bird (bird, brid, birdo)","uk":"англійське bird (bird, brid, birdo)","ar":"الإنجليزية bird (bird، brid، birdo)","he":"האנגלית bird (bird, brid, birdo)","sw":"Kiingereza bird (bird, brid, birdo)"},
     fuglaz: {"color":"#d97706","emoji":"🪶","en":"Proto-Germanic *fuglaz (Vogel, fugl, fågel)","ja":"ゲルマン祖語 *fuglaz (Vogel, fugl, fågel)","ko":"게르만 조어 *fuglaz (Vogel, fugl, fågel)","zh":"原始日耳曼语 *fuglaz (Vogel, fugl, fågel)","yue":"原始日耳曼語 *fuglaz (Vogel, fugl, fågel)","vi":"tiếng German nguyên thủy *fuglaz (Vogel, fugl, fågel)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fuglaz (Vogel, fugl, fågel)","id":"Proto-Jermanik *fuglaz (Vogel, fugl, fågel)","hi":"आदि-जर्मेनिक *fuglaz (Vogel, fugl, fågel)","de":"urgermanisch *fuglaz (Vogel, fugl, fågel)","fr":"le proto-germanique *fuglaz (Vogel, fugl, fågel)","it":"il protogermanico *fuglaz (Vogel, fugl, fågel)","es":"el protogermánico *fuglaz (Vogel, fugl, fågel)","pt":"o protogermânico *fuglaz (Vogel, fugl, fågel)","ru":"прагерманское *fuglaz (Vogel, fugl, fågel)","uk":"прагерманське *fuglaz (Vogel, fugl, fågel)","ar":"الجرمانية الأم *fuglaz (Vogel، fugl، fågel)","he":"הפרוטו-גרמאנית *fuglaz (Vogel, fugl, fågel)","sw":"Kijerumani asilia *fuglaz (Vogel, fugl, fågel)"},
@@ -1501,7 +1504,7 @@ WORDS.bird = {
     om: ["simbirroo", "simbirːoː"],
     rw: ["inyoni", "iɲoni"],
     rn: ["inyoni", "iɲoni"],
-    xh: ["intaka", "inˈtaka"],
+    xh: ["intaka / inyoni", "inˈtaka / iɲoːni"],  // second word inyoni: English Wiktionary, 'inyoni' (Xhosa section) https://en.wiktionary.org/wiki/inyoni (2026-12-17)
     sn: ["shiri", "ʃiri"],
     mxc: ["shiri", "ʃiri"],
     ln: ["ndeke", "ndeke"],

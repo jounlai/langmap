@@ -1532,7 +1532,7 @@ WORDS.dog = {
     fi: ["koira", "ˈkoirɑ"],
     hu: ["kutya", "ˈkucɒ"],
     ohu: ["eb", "ɛb"],
-    el: ["σκύλος", "ˈscilos"],
+    el: ["σκύλος / σκυλί", "ˈscilos / sciˈli"],  // second word σκυλί: Wiktionary (Greek) https://en.wiktionary.org/wiki/%CF%83%CE%BA%CF%85%CE%BB%CE%AF#Greek (2026-12-17)
     nl: ["hond", "ɦɔnt"],
     pl: ["pies", "pjɛs"],
     szl: ["pies", "pjɛs"],

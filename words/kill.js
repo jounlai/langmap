@@ -845,7 +845,7 @@ WORDS.kill = {
     inh: ["ве", "ve"],  // Wiktionary translation table.
     is: ["drepa", "ˈtrɛːpa"],  // Wiktionary (kaikki) + NorthEuraLex + IE-CoR.
     iso: ["kpe", "kpe"],  // en.wiktionary kill translations.
-    it: ["uccidere", "utˈtʃiːdere"],  // Wiktionary (kaikki) + IDS + NorthEuraLex + Saenko.
+    it: ["uccidere / ammazzare", "utˈtʃiːdere / ammatˈtsare"],  // Wiktionary (kaikki) + IDS + NorthEuraLex + Saenko.; second word ammazzare: Wiktionary (Italian) https://en.wiktionary.org/wiki/ammazzare#Italian (2026-12-17)
     ium: ["daix", "tai˨˧"],  // Wiktionary.
     izh: ["surmata", "ˈsurmɑtɑ"],  // Wiktionary.
     ja: ["殺す", "koɾosɯ"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.

@@ -838,7 +838,7 @@ WORDS.road = {
     csb: ["droga", "ˈdrɔɡa"],  // Wiktionary.
     cu: ["пѫть", "pɔ̃tĭ"],  // Wiktionary.
     cv: ["ҫул", "ɕul"],  // Wiktionary entry (kaikki.org) + NEL.
-    cy: ["ffordd", "fɔrð"],  // Wiktionary (+lexibank).
+    cy: ["ffordd / heol", "fɔrð / ˈheːɔl"],  // Wiktionary (+lexibank).; second word heol: Wiktionary citing Gweiadur https://en.wiktionary.org/wiki/heol#Welsh (2026-12-17)
     da: ["vej", "vɑjˀ"],  // Wiktionary (+lexibank).
     dak: ["očaŋkú", "otʃãkú"],  // Wiktionary.
     dar: ["гьуни", "huni"],  // lexibank ids.
@@ -1051,7 +1051,7 @@ WORDS.road = {
     lis: ["ja-gu", "dʑa˧˧ɡu˧˧"],  // Fraser 22 (STEDT); Bradley 94 (STEDT); Lama Nisoic.
     liv: ["radā", "ˈrɑdɑː"],  // Wiktionary + NEL radā [rɑdɑː] (road and way).
     lkt: ["čhaŋkú", "tʃʰãkú"],  // Wiktionary.
-    ln: ["nzelá", "nzelá"],  // Wiktionary + Grollemund.
+    ln: ["nzelá / balabala", "nzelá / balabala"],  // Wiktionary + Grollemund.; second word balabala: English Wiktionary, 'balabala' (Lingala); 'road' translation table lists nzelá, balabala, mofali https://en.wiktionary.org/wiki/balabala (2026-12-17)
     lo: ["ທາງ", "tʰaːŋ˧˥"],  // Wiktionary.
     lol: ["mboka", "mboka"],  // en.wiktionary road translations (Mongo).
     loz: ["nzila", "nzila"],  // grollemundbantu K21_Lozi; sawkatokaleya.
@@ -1242,7 +1242,7 @@ WORDS.road = {
     st: ["tsela", "tsela"],  // en.wiktionary Sotho tsela (kaikki); Bantu Swadesh.
     su: ["jalan", "dʒalan"],  // en.wiktionary translation table; ABVD (lexibank abvd).
     sv: ["väg", "vɛːɡ"],  // Wiktionary + IDS.
-    sw: ["njia", "ˈndʒia"],  // en.wiktionary njia (Swahili); WOLD; Bantu Swadesh.
+    sw: ["njia / barabara", "ˈndʒia / baraˈbara"],  // en.wiktionary njia (Swahili); WOLD; Bantu Swadesh.; second word barabara: English Wiktionary, 'barabara' (Swahili) https://en.wiktionary.org/wiki/barabara (2026-12-17)
     swi: ["khun1", "kʰun˩˩"],  // ABVD (lexibank/abvd CLDF).
     syc: ["ܐܘܪܚܐ", "ʔurħaː"],  // en.wiktionary ܐܘܪܚܐ (Classical Syriac); Afroasiatic Swadesh.
     ta: ["சாலை", "saːlai"],  // Wiktionary; NorthEuraLex.

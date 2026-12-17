@@ -812,6 +812,9 @@ WORDS.monkey = {
     wuu_wz: "hou",
     ja_kg: "plain",
   },
+  family2: {
+    ln: "nkima",
+  },
   routes: {
     maymun: {"color":"#059669","emoji":"🌙","en":"from Arabic maymūn (maymun, majom, mono)","ja":"アラビア語 maymūn から (maymun, majom, mono)","ko":"아랍어 maymūn에서 (maymun, majom, mono)","zh":"来自阿拉伯语 maymūn (maymun, majom, mono)","yue":"嚟自阿拉伯語 maymūn (maymun, majom, mono)","vi":"từ tiếng Ả Rập maymūn (maymun, majom, mono)","th":"จากภาษาอาหรับ maymūn (maymun, majom, mono)","id":"dari maymūn Arab (maymun, majom, mono)","hi":"अरबी maymūn से (maymun, majom, mono)","de":"aus arabisch maymūn (maymun, majom, mono)","fr":"de l'arabe maymūn (maymun, majom, mono)","it":"dall'arabo maymūn (maymun, majom, mono)","es":"del árabe maymūn (maymun, majom, mono)","pt":"do árabe maymūn (maymun, majom, mono)","ru":"от арабского maymūn (maymun, majom, mono)","uk":"від арабського maymūn (maymun, majom, mono)","ar":"من العربية مَيْمُون (maymun, majom, mono)","he":"מהערבית maymūn (maymun, majom, mono)","sw":"kutoka Kiarabu maymūn (maymun, majom, mono)"},
     ape: {"color":"#2563eb","emoji":"🌲","en":"from Germanic *apô (Affe, aap, opice)","ja":"ゲルマン語 *apô から (Affe, aap, opice)","ko":"게르만어 *apô에서 (Affe, aap, opice)","zh":"来自日耳曼语 *apô (Affe, aap, opice)","yue":"嚟自日耳曼語 *apô (Affe, aap, opice)","vi":"từ tiếng German *apô (Affe, aap, opice)","th":"จากภาษาเจอร์แมนิก *apô (Affe, aap, opice)","id":"dari *apô Jermanik (Affe, aap, opice)","hi":"जर्मैनिक *apô से (Affe, aap, opice)","de":"aus germanisch *apô (Affe, aap, opice)","fr":"du germanique *apô (Affe, aap, opice)","it":"dal germanico *apô (Affe, aap, opice)","es":"del germánico *apô (Affe, aap, opice)","pt":"do germânico *apô (Affe, aap, opice)","ru":"от германского *apô (Affe, aap, opice)","uk":"від германського *apô (Affe, aap, opice)","ar":"من الجرمانية *apô (Affe, aap, opice)","he":"מהגרמאנית *apô (Affe, aap, opice)","sw":"kutoka Kijerumani cha kale *apô (Affe, aap, opice)"},
@@ -889,7 +892,7 @@ WORDS.monkey = {
     en: ["monkey", "ˈmʌŋki"],  // Origin uncertain; perhaps from Middle Low German Moneke, the ape's son in Reynard the Fox.
     eo: ["simio", "siˈmio"],  // From Latin sīmia, from Greek σιμός "snub-nosed".
     es: ["mono", "ˈmono"],  // From Arabic maymūn, directly or through Turkish or Persian.
-    et: ["pärdik", "ˈpærdik"],  // Probably from Pärt, a folk form of the apostle Bartholomew.
+    et: ["pärdik / ahv", "ˈpærdik / ɑhv"],  // Probably from Pärt, a folk form of the apostle Bartholomew.; second word ahv: Wiktionary citing Sõnaveeb / EKSS https://en.wiktionary.org/wiki/ahv#Estonian (2026-12-17)
     eu: ["tximino", "tʃimino"],  // Extension of tximio, from Spanish simio.
     fa: ["میمون", "mejˈmuːn"],  // Borrowed from Arabic maymūn.
     ff: ["waandu", "waːndu"],
@@ -945,7 +948,7 @@ WORDS.monkey = {
     lez: ["маймун", "majmun"],  // From Arabic maymūn, directly or through Turkish or Persian.
     lg: ["nkima", "nkima"],
     li: ["Aap", "aːp"],  // From Proto-Germanic *apô "ape", directly or through a neighbour.
-    ln: ["makáko", "makáko"],  // From Portuguese macaco, itself thought to come from a Bantu language.
+    ln: ["makáko / nkema", "makáko / nkema"],  // From Portuguese macaco, itself thought to come from a Bantu language.; second word nkema: English Wiktionary, 'nkema' (Lingala); 'monkey' translation table lists mpunga, makako, nkema https://en.wiktionary.org/wiki/nkema (2026-12-17)
     lo: ["ລີງ", "liːŋ˧˥"],  // Inherited from Proto-Tai *liːŋ.
     lt: ["beždžionė", "bʲɛˈʒʲdʒʲoːnʲeː"],
     lv: ["pērtiķis", "ˈpeːrticis"],

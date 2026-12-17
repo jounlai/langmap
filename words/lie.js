@@ -616,7 +616,7 @@ WORDS.lie = {
     en_za: ["lie", "lɑɪ"],  // Wiktionary 'lie' (be in horizontal position) /laɪ/; IDS/WOLD English 'lie (down)'. IPA rendered in this row's own accent style, copied from the row's existing cells: fly [flɑɪ]
     enm: ["lien", "ˈliːən"],  // IDS Middle English 'lien' (lie down); Wiktionary ME 'lien' 'to lie (be in a horizontal position)' (MED līen v.(1); long ī per MED headword)
     eo: ["kuŝi", "ˈkuʃi"],  // Wiktionary Esperanto kuŝi "to lie, recline (be in a horizontal position)"
-    es: ["acostarse", "akosˈtaɾse"],  // IDS 'lie down': acostarse; echarse; SABOR LIE DOWN: acostarse (first); Wiktionary acostarse /akosˈtaɾse/
+    es: ["acostarse / tumbarse", "akosˈtaɾse / tumˈbaɾse"],  // IDS 'lie down': acostarse; echarse; SABOR LIE DOWN: acostarse (first); Wiktionary acostarse /akosˈtaɾse/; second word tumbarse: Wiktionary (Spanish) https://en.wiktionary.org/wiki/tumbar#Spanish (2026-12-17)
     es_ar: ["acostarse", "akosˈtaɾse"],  // IDS 'lie down': acostarse; echarse; SABOR LIE DOWN: acostarse (first); Wiktionary acostarse /akosˈtaɾse/
     es_bo: ["acostarse", "akosˈtaɾse"],  // IDS 'lie down': acostarse; echarse; SABOR LIE DOWN: acostarse (first); Wiktionary acostarse /akosˈtaɾse/
     es_cl: ["acostarse", "akosˈtaɾse"],  // IDS 'lie down': acostarse; echarse; SABOR LIE DOWN: acostarse (first); Wiktionary acostarse /akosˈtaɾse/
@@ -642,7 +642,7 @@ WORDS.lie = {
     fi: ["maata", "ˈmɑːtɑ"],  // NorthEuraLex maata [mɑːtɑ] (lie); IDS maata; en.wikt lie translations
     fj: ["davo", "ndaβo"],  // ABVD Fijian (Bau) davo + (Suva) davo + ABVD-Oceanic (to lie down)
     fo: ["liggja", "ˈlɪtʃːa"],  // Wiktionary Faroese 'liggja' [ˈlɪt͡ʃːa] 'to lie (on a bed etc.)'
-    fr: ["se coucher", "sə kuʃe"],  // IDS 'lie down': se coucher; Wiktionary coucher /ku.ʃe/ (reflexive 'lie down'; translation table 'lie' gives être couché)
+    fr: ["se coucher / s'allonger", "sə kuʃe / salɔ̃ʒe"],  // IDS 'lie down': se coucher; Wiktionary coucher /ku.ʃe/ (reflexive 'lie down'; translation table 'lie' gives être couché); second word s'allonger: Wiktionnaire (fr) https://fr.wiktionary.org/wiki/s%E2%80%99allonger (2026-12-17)
     fr_af: ["se coucher", "sə kuʃe"],  // IDS 'lie down': se coucher; Wiktionary coucher /ku.ʃe/ (reflexive 'lie down'; translation table 'lie' gives être couché)
     fr_be: ["se coucher", "sə kuʃe"],  // IDS 'lie down': se coucher; Wiktionary coucher /ku.ʃe/ (reflexive 'lie down'; translation table 'lie' gives être couché)
     fr_ch: ["se coucher", "sə kuʃe"],  // IDS 'lie down': se coucher; Wiktionary coucher /ku.ʃe/ (reflexive 'lie down'; translation table 'lie' gives être couché)

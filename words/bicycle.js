@@ -401,6 +401,9 @@ WORDS.bicycle = {
     bru: "pedal",
     saq: "two",
   },
+  family2: {
+    ln: "swift",
+  },
   routes: {
     two: {"color":"#dc2626","emoji":"2️⃣","en":"two wheels (bicycle, دوچرخه, dviratis)","ja":"二つの車輪（bicycle、دوچرخه、dviratis）","ko":"두 바퀴 (bicycle, دوچرخه, dviratis)","zh":"两个轮子（bicycle、دوچرخه、dviratis）","yue":"兩個轆（bicycle、دوچرخه、dviratis）","vi":"hai bánh xe (bicycle, دوچرخه, dviratis)","th":"สองล้อ (bicycle, دوچرخه, dviratis)","id":"dua roda (bicycle, دوچرخه, dviratis)","hi":"दो पहिए (bicycle, دوچرخه, dviratis)","de":"zwei Räder (bicycle, دوچرخه, dviratis)","fr":"deux roues (bicycle, دوچرخه, dviratis)","it":"due ruote (bicycle, دوچرخه, dviratis)","es":"dos ruedas (bicycle, دوچرخه, dviratis)","pt":"duas rodas (bicycle, دوچرخه, dviratis)","ru":"два колеса (bicycle, دوچرخه, dviratis)","uk":"два колеса (bicycle, دوچرخه, dviratis)","ar":"عجلتان (bicycle، دوچرخه، dviratis)","he":"שני גלגלים (bicycle, دوچرخه, dviratis)","sw":"magurudumu mawili (bicycle, دوچرخه, dviratis)"},
     wheel: {"color":"#2563eb","emoji":"🛞","en":"wheel (kolo, rothar, साइकिल)","ja":"車輪（kolo、rothar、साइकिल）","ko":"바퀴 (kolo, rothar, साइकिल)","zh":"轮子（kolo、rothar、साइकिल）","yue":"車轆（kolo、rothar、साइकिल）","vi":"bánh xe (kolo, rothar, साइकिल)","th":"ล้อ (kolo, rothar, साइकिल)","id":"roda (kolo, rothar, साइकिल)","hi":"पहिया (kolo, rothar, साइकिल)","de":"Rad (kolo, rothar, साइकिल)","fr":"roue (kolo, rothar, साइकिल)","it":"ruota (kolo, rothar, साइकिल)","es":"rueda (kolo, rothar, साइकिल)","pt":"roda (kolo, rothar, साइकिल)","ru":"колесо (kolo, rothar, साइकिल)","uk":"колесо (kolo, rothar, साइकिल)","ar":"عجلة (kolo، rothar، साइकिल)","he":"גלגל (kolo, rothar, साइकिल)","sw":"gurudumu (kolo, rothar, साइकिल)"},
@@ -1226,12 +1229,12 @@ WORDS.bicycle = {
     es_uy: ["bicicleta", "bisiˈkleta"],  // Wiktionary entry bicicleta (seseo pronunciation)
     es_ve: ["bicicleta", "bisiˈkleta"],  // Wiktionary entry bicicleta (seseo pronunciation)
     et: ["jalgratas", "ˈjɑlɡrɑtɑs"],  // Wiktionary entry: jalg "foot" + ratas "wheel"
-    eu: ["txirrindu", "tʃirindu"],  // Wiktionary entry: from txirrin "bell"
+    eu: ["txirrindu / bizikleta", "tʃirindu / bis̻ikleta"],  // Wiktionary entry: from txirrin "bell"; second word bizikleta: Wiktionary citing Euskaltzaindiaren Hiztegia https://en.wiktionary.org/wiki/bizikleta#Basque (2026-12-17)
     fa: ["دوچرخه", "dotʃæɾˈxe"],  // Wiktionary entry: do "two" + čarx "wheel"
     fi: ["polkupyörä", "ˈpolkuˌpyøræ"],  // Wiktionary entry: polku- "pedalling" + pyörä "wheel"
     fj: ["basikeli", "mbasikeli"],  // Wiktionary entry: from English bicycle
     fo: ["súkkla", "ˈsʏʰkːla"],  // Wiktionary entry: from English cycle
-    fr: ["vélo", "velo"],  // Wiktionary entry: clipping of vélocipède, coined from Latin "swift" + "foot"
+    fr: ["vélo / bicyclette", "velo / bisiklɛt"],  // Wiktionary entry: clipping of vélocipède, coined from Latin "swift" + "foot"; second word bicyclette: Wiktionnaire (fr) / Wiktionary https://fr.wiktionary.org/wiki/bicyclette (2026-12-17)
     fr_af: ["vélo", "velo"],  // Wiktionary entry: clipping of vélocipède, coined from Latin "swift" + "foot"
     fr_be: ["vélo", "velo"],  // Wiktionary entry: clipping of vélocipède, coined from Latin "swift" + "foot"
     fr_ch: ["vélo", "velɔ"],  // Wiktionary entry: clipping of vélocipède, coined from Latin "swift" + "foot"
@@ -1267,7 +1270,7 @@ WORDS.bicycle = {
     hsn: ["单车", "tan˧˧ tsʰɤ˧˧"],  // Wiktionary dialect list for 自行車; reading from MCPDict / zh-pron: "single vehicle"
     hsn_hy: ["单车", "tan˦˦˥ tɕʰie˦˦˥"],  // Wiktionary dialect list for 自行車; reading from MCPDict / zh-pron: "single vehicle"
     ht: ["bisiklèt", "bisiklɛt"],  // Wiktionary entry: from French bicyclette
-    hu: ["kerékpár", "ˈkɛreːkpaːr"],  // Wiktionary entry: kerék "wheel" + pár "pair"; bicikli is colloquial
+    hu: ["kerékpár / bicikli", "ˈkɛreːkpaːr / ˈbitsikli"],  // Wiktionary entry: kerék "wheel" + pár "pair"; bicikli is colloquial; second word bicikli: Wiktionary (Hungarian) https://en.wiktionary.org/wiki/bicikli#Hungarian (2026-12-17)
     hy: ["հեծանիվ", "hetsɑˈniv"],  // Wiktionary entry: hecanel "to ride" + aniv "wheel"
     hyw: ["հեծանիւ", "hedzɑˈniv"],  // Wiktionary Armenian entry: hecanel "to ride" + aniv "wheel"
     ia: ["bicycletta", "bitsiˈkletta"],  // Wiktionary Interlingua entry
@@ -1302,7 +1305,7 @@ WORDS.bicycle = {
     lb: ["Vëlo", "ˈvəloː"],  // Wiktionary entry: from French vélo
     lg: ["eggaali", "eɡːaːli"],  // Wiktionary Luganda entry: via Swahili gari from Hindi-Urdu gāṛī "cart"
     liv: ["kȭr", "kɨːr"],  // Wiktionary Livonian entry: wheel; bicycle
-    ln: ["nkíngá", "ŋkíŋɡá"],  // Wiktionary Lingala entry
+    ln: ["nkíngá / velo", "ŋkíŋɡá / velo"],  // Wiktionary Lingala entry; second word velo: English Wiktionary, 'velo' (Lingala); 'bicycle' translation table lists nkíngá, nkinga, velo https://en.wiktionary.org/wiki/velo (2026-12-17)
     lo: ["ລົດຖີບ", "lot˧ tʰiːp˧˩"],  // Wiktionary Lao entry: vehicle + push with the foot
     lt: ["dviratis", "ˈdʲvʲɪrɐtʲɪs"],  // Wiktionary entry: dvi- "two" + ratas "wheel"
     lv: ["divritenis", "ˈdivritɛnis"],  // Wiktionary entry: div- "two" + ritenis "wheel"
@@ -1386,7 +1389,7 @@ WORDS.bicycle = {
     sw: ["baiskeli", "baiˈskeli"],  // Wiktionary Swahili entry: from English bicycle
     szl: ["koło", "ˈkɔwɔ"],  // Wiktionary entry: wheel; bicycle (compare German Rad)
     szy: ["batikal", "batikal"],  // Wiktionary Sakizaya entry; origin not stated
-    ta: ["மிதிவண்டி", "mid̪iʋaɳɖi"],  // Wiktionary entry: miti "tread" + vaṇṭi "cart"
+    ta: ["மிதிவண்டி / சைக்கிள்", "mid̪iʋaɳɖi / saikkiɭ"],  // Wiktionary entry: miti "tread" + vaṇṭi "cart"; second word சைக்கிள்: English Wiktionary, சைக்கிள் (Tamil) https://en.wiktionary.org/wiki/சைக்கிள்#Tamil (2026-12-17)
     tay: ["zirensyaʼ", "jiˈrenɕa"],  // Wiktionary entry: from Japanese jitensha
     te: ["సైకిలు", "saikilu"],  // Wiktionary entry/table: from English cycle
     tg: ["дучарха", "dutʃarˈxa"],  // Wiktionary entry: du "two" + čarx "wheel"

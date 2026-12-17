@@ -857,6 +857,9 @@ WORDS.mirror = {
     zdj: "plain",
     tlh: "plain",
   },
+  family2: {
+    my: "glass",
+  },
   routes: {
     speculum: {"color":"#2563eb","emoji":"🏛️","en":"from Latin speculum (espejo, Spiegel)","ja":"ラテン語 speculum から (espejo, Spiegel)","ko":"라틴어 speculum에서 (espejo, Spiegel)","zh":"来自拉丁语 speculum (espejo, Spiegel)","yue":"嚟自拉丁語 speculum (espejo, Spiegel)","vi":"từ tiếng Latinh speculum (espejo, Spiegel)","th":"จากภาษาละติน speculum (espejo, Spiegel)","id":"dari speculum Latin (espejo, Spiegel)","hi":"लैटिन speculum से (espejo, Spiegel)","de":"aus lateinisch speculum (espejo, Spiegel)","fr":"du latin speculum (espejo, Spiegel)","it":"dal latino speculum (espejo, Spiegel)","es":"del latín speculum (espejo, Spiegel)","pt":"do latim speculum (espejo, Spiegel)","ru":"от латинского speculum (espejo, Spiegel)","uk":"від латинського speculum (espejo, Spiegel)","ar":"من اللاتينية speculum (espejo, Spiegel)","he":"מהלטינית speculum (espejo, Spiegel)","sw":"kutoka Kilatini speculum (espejo, Spiegel)"},
     mirari: {"color":"#0891b2","emoji":"✨","en":"from Latin mīrārī (miroir, mirror)","ja":"ラテン語 mīrārī から (miroir, mirror)","ko":"라틴어 mīrārī에서 (miroir, mirror)","zh":"来自拉丁语 mīrārī (miroir, mirror)","yue":"嚟自拉丁語 mīrārī (miroir, mirror)","vi":"từ tiếng Latinh mīrārī (miroir, mirror)","th":"จากภาษาละติน mīrārī (miroir, mirror)","id":"dari mīrārī Latin (miroir, mirror)","hi":"लैटिन mīrārī से (miroir, mirror)","de":"aus lateinisch mīrārī (miroir, mirror)","fr":"du latin mīrārī (miroir, mirror)","it":"dal latino mīrārī (miroir, mirror)","es":"del latín mīrārī (miroir, mirror)","pt":"do latim mīrārī (miroir, mirror)","ru":"от латинского mīrārī (miroir, mirror)","uk":"від латинського mīrārī (miroir, mirror)","ar":"من اللاتينية mīrārī (miroir, mirror)","he":"מהלטינית mīrārī (miroir, mirror)","sw":"kutoka Kilatini mīrārī (miroir, mirror)"},
@@ -944,13 +947,13 @@ WORDS.mirror = {
     gl: ["espello", "esˈpeʎu"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
     gld: ["паня̄чико", "panʲaːtʃikɔ"],
     grt: ["aina", "ajna"],  // From Persian āyina.
-    gu: ["દર્પણ", "ˈdəɾpəɳ"],  // From Sanskrit darpaṇa. Wiktionary's main lemma for mirror is અરીસો; દર્પણ is the Sanskrit tatsama (review 878).
+    gu: ["દર્પણ / અરીસો", "ˈdəɾpəɳ / ˈəɾiso"],  // From Sanskrit darpaṇa. Wiktionary's main lemma for mirror is અરીસો; દર્પણ is the Sanskrit tatsama (review 878).; second word અરીસો: English Wiktionary, અરીસો (Gujarati) https://en.wiktionary.org/wiki/અરીસો#Gujarati (2026-12-17)
     ha: ["madubi", "mádúːbíː"],
     haw: ["aniani kilo", "anianikilo"],  // Calque of English looking-glass: aniani "glass" + kilo "to look".
     he: ["מראה", "maʁˈʔe"],  // The instrumental noun of רָאָה "to see".
     hi: ["आईना", "aːiːnaː"],  // Borrowed from Classical Persian ā'īna.
     hil: ["espeho", "ʔesˈpeho"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
-    hr: ["zrcalo", "zř̩tsalo"],  // Route by resemblance to the neighbouring forms (Czech zrcadlo, from *zьrěti "to look at"); no etymology of its own.
+    hr: ["zrcalo / ogledalo", "zř̩tsalo / oɡlědalo"],  // Route by resemblance to the neighbouring forms (Czech zrcadlo, from *zьrěti "to look at"); no etymology of its own.; second word ogledalo: Wiktionary (Serbo-Croatian) https://en.wiktionary.org/wiki/ogledalo#Serbo-Croatian (2026-12-17)
     hsb: ["špihel", "ˈʃpiɦɛl"],  // Route by resemblance to the neighbouring forms (German Spiegel); no etymology of its own.
     ht: ["glas", "ɡlas"],  // Same as glas "glass".
     hu: ["tükör", "ˈtykør"],  // Borrowed from an Oghur (Turkic) language before the Hungarian conquest.
@@ -1003,7 +1006,7 @@ WORDS.mirror = {
     mrj: ["тӹгӹр", "tɯɣɯr"],
     mt: ["mera", "ˈmɛra"],  // Inherited from Arabic mirʔāh, from the root of "to see".
     mvf: ["xal", "ɕal"],  // From Tibetan ཤེལ.
-    my: ["ကြေးမုံ", "tɕémòʊɴ"],  // Wiktionary: ကြေးမုံ is also 'burnished brass mirror'; syn. မှန်, the everyday glass mirror (review 878).
+    my: ["ကြေးမုံ / မှန်", "tɕémòʊɴ / m̥àɴ"],  // Wiktionary: ကြေးမုံ is also 'burnished brass mirror'; syn. မှန်, the everyday glass mirror (review 878).; second word မှန်: English Wiktionary, မှန် and ကြေးမုံ (Burmese), with audio https://en.wiktionary.org/wiki/မှန်#Burmese (2026-12-17)
     ne: ["ऐना", "ʌina"],  // From Persian āyina.
     new: ["न्ह्याकं", "nʱjakə̃ː"],
     nl: ["spiegel", "ˈspiɣəl"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.

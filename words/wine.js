@@ -1269,7 +1269,7 @@ WORDS.wine = {
     en: ["wine", "waɪn"],
     ja: ["ワイン", "waiɴ"],
     ojp: ["酒", "sakey"],
-    ko: ["포도주", "pʰododʑu"],
+    ko: ["포도주 / 와인", "pʰododʑu / wain"],  // second word 와인: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EC%99%80%EC%9D%B8 (2026-12-17)
     zh: ["葡萄酒", "pʰu˧˥ tʰɑʊ̯˧˥ tɕjoʊ̯˨˩˦"],
     yue: ["葡萄酒", "pʰou˨˩ tʰou˨˩ tsɐu˧˥"],
     vi: ["rượu vang", "zɨəw˧˨ʔ vaːŋ˧"],
@@ -1287,7 +1287,7 @@ WORDS.wine = {
     uk: ["вино", "ʋeˈnɔ"], // was ["вино", "ʋɪˈnɔ"] (vi dialect rules 2026-10-06)
     ar: ["نبيذ", "nabiːð"],
     he: ["יין", "ˈjajin"],
-    sw: ["mvinyo", "mˈviɲo"],
+    sw: ["mvinyo / divai", "mˈviɲo / diˈvai"],  // second word divai: English Wiktionary, 'divai' (Swahili) https://en.wiktionary.org/wiki/divai (2026-12-17)
 
     // --- Indo-European *wóyh₁nom --------------------------------------
     p_ine: ["*wóyh₁nom", "wójh₁nom"],

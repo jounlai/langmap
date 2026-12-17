@@ -1260,6 +1260,9 @@ WORDS.water = {
     mqy: "wahir",
     sxn: "plain",
   },
+  family2: {
+    bn: "paniya",
+  },
   routes: {
     wodr: {"color":"#2563eb","emoji":"🌊","en":"Proto-Indo-European *wódr̥ (water, Wasser, вода)","ja":"印欧祖語 *wódr̥ (water, Wasser, вода)","ko":"인도유럽 조어 *wódr̥ (water, Wasser, вода)","zh":"原始印欧语 *wódr̥ (water, Wasser, вода)","yue":"原始印歐語 *wódr̥ (water, Wasser, вода)","vi":"tiếng Ấn-Âu nguyên thủy *wódr̥ (water, Wasser, вода)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wódr̥ (water, Wasser, вода)","id":"Proto-Indo-Eropa *wódr̥ (water, Wasser, вода)","hi":"आदि-हिंद-यूरोपीय *wódr̥ (water, Wasser, вода)","de":"urindogermanisch *wódr̥ (water, Wasser, вода)","fr":"le proto-indo-européen *wódr̥ (water, Wasser, вода)","it":"il protoindoeuropeo *wódr̥ (water, Wasser, вода)","es":"el protoindoeuropeo *wódr̥ (water, Wasser, вода)","pt":"o proto-indo-europeu *wódr̥ (water, Wasser, вода)","ru":"праиндоевропейское *wódr̥ (water, Wasser, вода)","uk":"праіндоєвропейське *wódr̥ (water, Wasser, вода)","ar":"الهندية الأوروبية الأم *wódr̥ (water، Wasser، вода)","he":"הפרוטו-הודו-אירופית *wódr̥ (water, Wasser, вода)","sw":"Kihindi-Kiulaya asilia *wódr̥ (water, Wasser, вода)"},
     aqua: {"color":"#d97706","emoji":"🏛️","en":"Latin aqua (agua, eau, acqua)","ja":"ラテン語 aqua (agua, eau, acqua)","ko":"라틴어 aqua (agua, eau, acqua)","zh":"拉丁语 aqua (agua, eau, acqua)","yue":"拉丁語 aqua (agua, eau, acqua)","vi":"tiếng Latinh aqua (agua, eau, acqua)","th":"ภาษาละติน aqua (agua, eau, acqua)","id":"bahasa Latin aqua (agua, eau, acqua)","hi":"लैटिन aqua (agua, eau, acqua)","de":"lateinisch aqua (agua, eau, acqua)","fr":"le latin aqua (agua, eau, acqua)","it":"il latino aqua (agua, eau, acqua)","es":"el latín aqua (agua, eau, acqua)","pt":"o latim aqua (agua, eau, acqua)","ru":"латинское aqua (agua, eau, acqua)","uk":"латинське aqua (agua, eau, acqua)","ar":"اللاتينية aqua (agua، eau، acqua)","he":"הלטינית aqua (agua, eau, acqua)","sw":"Kilatini aqua (agua, eau, acqua)"},
@@ -1449,7 +1452,7 @@ WORDS.water = {
     hns: ["paani", "paːni"],
     sa_edu: ["जलम्", "dʑɐlɐm"],
     sa: ["जलम्", "dʑɐlɐm"],
-    bn: ["জল", "dʒɔl"],
+    bn: ["জল / পানি", "dʒɔl / pani"],  // second word পানি: English Wiktionary, পানি (Bengali) https://en.wiktionary.org/wiki/পানি#Bengali (2026-12-17)
     rkt: ["পানি", "pani"],
     ur: ["پانی", "paːniː"],
     ta: ["தண்ணீர்", "t̪aɳːiːɾ"],

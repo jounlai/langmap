@@ -961,7 +961,7 @@ WORDS.wednesday = {
     pt_br: ["quarta-feira", "kwaʁtɐˈfejɾɐ"],
     zh: ["星期三", "ɕiŋ˥ tɕʰi˥ san˥"],  // 星期 'week' + 三 'three'.
     zh_tw: ["星期三", "ɕiŋ˥ tɕʰi˧˥ san˥"],  // 星期 'week' + 三 'three'.
-    yue: ["星期三", "sɪŋ˥ kʰei˨˩ saːm˥"],  // 星期 'week' + 三 'three'.
+    yue: ["星期三 / 禮拜三", "sɪŋ˥ kʰei˨˩ saːm˥ / lɐi˩˧ paːi˧ saːm˥"],  // 星期 'week' + 三 'three'.; second word 禮拜三: 粵典 words.hk https://words.hk/zidin/%E7%A6%AE%E6%8B%9C%E4%B8%89 (2026-12-17)
     es_cr: ["miércoles", "ˈmjeɾkoles"],
     es_hn: ["miércoles", "ˈmjeɾkoles"],
     es_ni: ["miércoles", "ˈmjeɾkoles"],

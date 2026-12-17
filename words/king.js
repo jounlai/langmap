@@ -978,7 +978,7 @@ WORDS.king = {
     ja: ["国王", "kokɯoː"],  // 国 'country' + 王 'king'.
     ko: ["왕", "waŋ"],  // Sino-Korean, from 王.
     vi: ["vua", "vuə˧"],  // Also 'monarch'.
-    th: ["ราชา", "raː˧tɕʰaː˧"],  // Borrowed from Pali or Sanskrit rāja.
+    th: ["ราชา / กษัตริย์", "raː˧tɕʰaː˧ / ka˨˩sat˨˩"],  // Borrowed from Pali or Sanskrit rāja.; second word กษัตริย์: English Wiktionary, กษัตริย์ (Thai) https://en.wiktionary.org/wiki/กษัตริย์#Thai (2026-12-17)
     id: ["raja", "ˈradʒa"],  // From Malay raja, from Sanskrit rājan.
     ms: ["raja", "ˈradʒa"],  // From Sanskrit rājan.
     hi: ["राजा", "ɾaːdʒaː"],  // Sanskrit rājā, nominative of rājan; the same root as Latin rēx.
@@ -996,7 +996,7 @@ WORDS.king = {
     ar: ["ملك", "malik"],  // From Proto-Semitic *malk-.
     he: ["מלך", "ˈmeleχ"],  // From Proto-Semitic *malk-.
     tr: ["kral", "kɾaɫ"],  // From a South Slavic language; compare Proto-Slavic *korľь.
-    fa: ["شاه", "ʃɒːh"],  // Persian šāh, from Old Persian xšāyaθiya 'king'.
+    fa: ["شاه / پادشاه", "ʃɒːh / pɒːdeˈʃɒːh"],  // Persian šāh, from Old Persian xšāyaθiya 'king'.; second word پادشاه: English Wiktionary, پادشاه (Persian) https://en.wiktionary.org/wiki/پادشاه#Persian (2026-12-17)
     tl: ["hari", "ˈhaɾiʔ"],  // Borrowed from Old Javanese haji.
     mn: ["ван", "waŋ"],  // From Classical Mongolian wang, from Mandarin 王.
     sah: ["король", "korolʲ"],  // Borrowed from Russian король.

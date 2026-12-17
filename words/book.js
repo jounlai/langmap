@@ -1136,6 +1136,10 @@ WORDS.book = {
     deg: "plain",
     cjm: "plain",
   },
+  family2: {
+    tl: "liber",
+    ku: "kitab",
+  },
   routes: {
     boks: {"color":"#2563eb","emoji":"📕","en":"Proto-Germanic *bōks (book, Buch, bók)","ja":"ゲルマン祖語 *bōks (book, Buch, bók)","ko":"게르만 조어 *bōks (book, Buch, bók)","zh":"原始日耳曼语 *bōks (book, Buch, bók)","yue":"原始日耳曼語 *bōks (book, Buch, bók)","vi":"tiếng German nguyên thủy *bōks (book, Buch, bók)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bōks (book, Buch, bók)","id":"Proto-Jermanik *bōks (book, Buch, bók)","hi":"आदि-जर्मेनिक *bōks (book, Buch, bók)","de":"urgermanisch *bōks (book, Buch, bók)","fr":"le proto-germanique *bōks (book, Buch, bók)","it":"il protogermanico *bōks (book, Buch, bók)","es":"el protogermánico *bōks (book, Buch, bók)","pt":"o protogermânico *bōks (book, Buch, bók)","ru":"прагерманское *bōks (book, Buch, bók)","uk":"прагерманське *bōks (book, Buch, bók)","ar":"الجرمانية الأم *bōks (book، Buch، bók)","he":"הפרוטו-גרמאנית *bōks (book, Buch, bók)","sw":"Kijerumaniki asilia *bōks (book, Buch, bók)"},
     engbook: {"color":"#d97706","emoji":"📗","en":"English book (puke, buk, búku)","ja":"英語 book (puke, buk, búku)","ko":"영어 book (puke, buk, búku)","zh":"英语 book (puke, buk, búku)","yue":"英語 book (puke, buk, búku)","vi":"tiếng Anh book (puke, buk, búku)","th":"ภาษาอังกฤษ book (puke, buk, búku)","id":"Inggris book (puke, buk, búku)","hi":"अंग्रेज़ी book (puke, buk, búku)","de":"englisch book (puke, buk, búku)","fr":"l’anglais book (puke, buk, búku)","it":"l’inglese book (puke, buk, búku)","es":"el inglés book (puke, buk, búku)","pt":"o inglês book (puke, buk, búku)","ru":"английское book (puke, buk, búku)","uk":"англійське book (puke, buk, búku)","ar":"الإنجليزية book (puke، buk، búku)","he":"האנגלית book (puke, buk, búku)","sw":"Kiingereza book (puke, buk, búku)"},
@@ -1192,7 +1196,7 @@ WORDS.book = {
     th: ["หนังสือ", "naŋ˩˩˦sɯː˩˩˦"],
     id: ["buku", "ˈbuku"],
     ms: ["buku", "ˈbuku"],
-    tl: ["aklat", "ʔakˈlat"],
+    tl: ["aklat / libro", "ʔakˈlat / libˈɾo"],  // second word libro: English Wiktionary, libro and aklat (Tagalog), which cite Pambansang Diksiyonaryo https://en.wiktionary.org/wiki/libro#Tagalog (2026-12-17)
     hi: ["किताब", "kɪˈtaːb"],
     ur: ["کتاب", "kɪˈtaːb"],
     bn: ["বই", "boi"],
@@ -1237,7 +1241,7 @@ WORDS.book = {
     sd: ["ڪتاب", "kɪˈtaːb"],
     ps: ["کتاب", "kiˈtɑb"],
     tg: ["китоб", "kiˈtob"],
-    ku: ["pirtûk", "pɪɾˈtuːk"],
+    ku: ["pirtûk / kitêb", "pɪɾˈtuːk / kɪˈteːb"],  // second word kitêb: English Wiktionary, kitêb (Northern Kurdish) https://en.wiktionary.org/wiki/kitêb#Northern_Kurdish (2026-12-17)
     ckb: ["کتێب", "kɪˈteːb"],
     kk: ["кітап", "kɘˈtap"],
     ky: ["китеп", "kiˈtep"],

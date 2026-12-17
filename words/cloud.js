@@ -694,6 +694,9 @@ WORDS.cloud = {
     emy: "plain",
     zh_han: "yun",
   },
+  family2: {
+    ar: "ghaym",
+  },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
     yun: {"color":"#d97706","emoji":"🏮","en":"Old Chinese 雲 *[ɢ]ʷə[n] (雲, 云)","ja":"上古中国語 雲 *[ɢ]ʷə[n] (雲, 云)","ko":"상고 중국어 雲 *[ɢ]ʷə[n] (雲, 云)","zh":"上古汉语 雲 *[ɢ]ʷə[n] (雲, 云)","yue":"上古漢語 雲 *[ɢ]ʷə[n] (雲, 云)","vi":"tiếng Hán thượng cổ 雲 *[ɢ]ʷə[n] (雲, 云)","th":"ภาษาจีนเก่า 雲 *[ɢ]ʷə[n] (雲, 云)","id":"bahasa Tionghoa Kuno 雲 *[ɢ]ʷə[n] (雲, 云)","hi":"प्राचीन चीनी 雲 *[ɢ]ʷə[n] (雲, 云)","de":"altchinesisch 雲 *[ɢ]ʷə[n] (雲, 云)","fr":"le chinois archaïque 雲 *[ɢ]ʷə[n] (雲, 云)","it":"il cinese antico 雲 *[ɢ]ʷə[n] (雲, 云)","es":"el chino antiguo 雲 *[ɢ]ʷə[n] (雲, 云)","pt":"o chinês antigo 雲 *[ɢ]ʷə[n] (雲, 云)","ru":"древнекитайское 雲 *[ɢ]ʷə[n] (雲, 云)","uk":"давньокитайське 雲 *[ɢ]ʷə[n] (雲, 云)","ar":"الصينية القديمة 雲 *[ɢ]ʷə[n] (雲، 云)","he":"הסינית העתיקה 雲 *[ɢ]ʷə[n] (雲, 云)","sw":"Kichina cha kale 雲 *[ɢ]ʷə[n] (雲, 云)"},
@@ -740,7 +743,7 @@ WORDS.cloud = {
     an: ["boira", "ˈboi̯ɾa"],  // Wiktionary (+lexibank).
     ang: ["wolcn", "wolkn"],  // Wiktionary.
     aqc: ["дилъв", "diɬʷ"],  // lexibank IDS.
-    ar: ["سحابة", "saħaːba"],  // Wiktionary.
+    ar: ["سحابة / غيمة", "saħaːba / ɣajma"],  // Wiktionary.; second word غيمة: English Wiktionary, غيمة (Arabic) https://en.wiktionary.org/wiki/غيمة#Arabic (2026-12-17)
     ar_eg: ["غيم", "ɣeːm"],  // Wiktionary.
     ar_lev: ["غيمة", "ɣeːme"],  // Wiktionary.
     ar_ma: ["غيمة", "ɣiːma"],  // Wiktionary.
@@ -1315,7 +1318,7 @@ WORDS.cloud = {
     zh_wh: ["云", "yn˨˩˧"],  // dial-syn 雲 (Wuhan) + Wiktionary dialectal data.
     zh_xa: ["云", "yẽ˨˦"],  // dial-syn 雲 + Wiktionary 雲 (Xi'an).
     zh_yuan: ["雲", "iuən"],  // MCPDict 中原音韻.
-    zu: ["ifu", "ˈiːfu"],  // en.wiktionary ifu (Zulu); Zulu Swadesh list.
+    zu: ["ifu / iyezi", "ˈiːfu / iˈjeːzi"],  // en.wiktionary ifu (Zulu); Zulu Swadesh list.; second word iyezi: English Wiktionary, 'iyezi' (Zulu) https://en.wiktionary.org/wiki/iyezi (2026-12-17)
     zza: ["hewr", "hɛwɾ"],  // Wiktionary.
     ja_edo: ["雲", "kɯmo"],  // 精選版 日本国語大辞典 via kotobank, s.v. くも【雲】 "くも【雲】① 大気中の水蒸気が冷却、凝結し…空中に浮游しているもの … (浄瑠璃・曾我五人兄弟（1699頃）); 新ぱん普請方おどけ替詞（1818‐30頃か）" https://kotobank.jp/word/雲; IPA: Kana reading くも, with the row's ɯ (midzɯ, tsɯki)
     he_mis: ["ענן", "ʕaˈnan"],  // Jastrow Dictionary (via Sefaria lexicon), s.v. עָנָן II "עָנָן II (b. h.) cloud … Gen. R. s. 60 … a cloud was tied over the entrance of her tent … Pl. עֲנָנִים. Taan. 9ᵇ" https://www.sefaria.org/Jastrow; IPA: Vocalised headword עָנָן, ע = ʕ as in the row's ʕajin. Jastrow's citations are rabbinic Hebrew (Genesis Rabbah, a Taanit baraita), not the Mishnah itself.

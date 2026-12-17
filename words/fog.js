@@ -851,7 +851,7 @@ WORDS.fog = {
     ps: ["لړه", "ˈləɽa"],  // Wiktionary entry Pashto لړه "mist, fog"
     pt: ["nevoeiro", "nɨˈvwɐjɾu"],  // en.Wiktionary Portuguese entry "nevoeiro" + IDS (first)/IE-CoR/NorthEuraLex/ABVD nevoeiro; IPA = Wiktionary Portugal
     pt_ao: ["nevoeiro", "nɨˈvwɐjɾu"],  // en.Wiktionary Portuguese entry "nevoeiro" + IDS (first)/IE-CoR/NorthEuraLex/ABVD nevoeiro; IPA = Wiktionary Portugal; standard Portuguese word
-    pt_br: ["nevoeiro", "nevuˈejɾu"],  // en.Wiktionary Portuguese entry "nevoeiro" + IDS (first)/IE-CoR/NorthEuraLex/ABVD nevoeiro; IPA = Wiktionary Brazil (final r as row)
+    pt_br: ["nevoeiro / neblina", "nevuˈejɾu / neˈblĩnɐ"],  // en.Wiktionary Portuguese entry "nevoeiro" + IDS (first)/IE-CoR/NorthEuraLex/ABVD nevoeiro; IPA = Wiktionary Brazil (final r as row); second word neblina: Wiktionary (Portuguese) https://en.wiktionary.org/wiki/neblina#Portuguese (2026-12-17)
     pt_cv: ["nevoeiro", "nɨˈvwɐjɾu"],  // en.Wiktionary Portuguese entry "nevoeiro" + IDS (first)/IE-CoR/NorthEuraLex/ABVD nevoeiro; IPA = Wiktionary Portugal; standard Portuguese word
     pt_mo: ["nevoeiro", "nɨˈvwɐjɾu"],  // en.Wiktionary Portuguese entry "nevoeiro" + IDS (first)/IE-CoR/NorthEuraLex/ABVD nevoeiro; IPA = Wiktionary Portugal; standard Portuguese word
     pt_mz: ["nevoeiro", "nɨˈvwɐjɾu"],  // en.Wiktionary Portuguese entry "nevoeiro" + IDS (first)/IE-CoR/NorthEuraLex/ABVD nevoeiro; IPA = Wiktionary Portugal; standard Portuguese word

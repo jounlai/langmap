@@ -1258,7 +1258,7 @@ WORDS.kiss = {
     mzn: ["خش", "xeʃ"],  // English Wiktionary entry خش.
     lb: ["Bees", "beːs"],  // Ultimately from Latin bāsiō.
     acw: ["بوسة", "ˈboːsa"],  // From Classical Persian بوسه bōsa.
-    ko: ["입맞춤", "immat̚tɕʰum"],  // 입 'mouth' + 맞춤 'fitting together'.
+    ko: ["입맞춤 / 키스", "immat̚tɕʰum / kʰisɯ"],  // 입 'mouth' + 맞춤 'fitting together'.; second word 키스: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%ED%82%A4%EC%8A%A4 (2026-12-17)
     bn: ["চুম্বন", "tʃumbɔn"],  // A learned word, from Sanskrit cumbana.
     ur: ["بوسہ", "boːsaː"],  // From Classical Persian بوسه bōsa.
     ta: ["முத்தம்", "mʊt̪ːam"],  // Wiktionary முத்தம் 'kiss' and the kiss translation table; முத்து is chiefly 'pearl' (review 878).

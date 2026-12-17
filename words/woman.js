@@ -919,7 +919,7 @@ WORDS.woman = {
     csb: ["białka", "ˈbjawka"],  // Wiktionary.
     cu: ["жена", "ʒena"],  // Wiktionary.
     cv: ["хӗрарӑм", "xɘˈrarəm"],  // Wiktionary entry (kaikki.org) + Wiktionary (en) translation table + NorthEuraLex.
-    cy: ["dynes", "ˈdənɛs"],  // Wiktionary (+lexibank).
+    cy: ["dynes / menyw", "ˈdənɛs / ˈmɛnɪu̯"],  // Wiktionary (+lexibank).; second word menyw: Wiktionary citing Gweiadur https://en.wiktionary.org/wiki/menyw#Welsh (2026-12-17)
     da: ["kvinde", "ˈkvenə"],  // Wiktionary (+lexibank).
     dak: ["wíŋyaŋ", "wĩ́jã"],  // Wiktionary Swadesh appendix.
     dar: ["хьунул адам", "xunul adam"],  // lexibank IDS.
@@ -1064,7 +1064,7 @@ WORDS.woman = {
     iba: ["indu", "induʔ"],  // en.wiktionary translation table; ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
     ibb: ["n̄n̄waan", "ŋ̍ŋwaːn"],  // Wiktionary.
     ibg: ["babay", "babaj"],  // Wiktionary.
-    id: ["perempuan", "pərəmˈpuan"],  // en.wiktionary translation table; ABVD (lexibank abvd); WOLD (lexibank wold).
+    id: ["perempuan / wanita", "pərəmˈpuan / waˈnita"],  // en.wiktionary translation table; ABVD (lexibank abvd); WOLD (lexibank wold).; second word wanita: English Wiktionary, wanita (Indonesian) https://en.wiktionary.org/wiki/wanita#Indonesian (2026-12-17)
     ig: ["nwaanyị", "ŋʷáàɲɪ̀"],  // Wiktionary.
     ilo: ["babai", "baˈbaʔi"],  // en.wiktionary translation table; Wiktionary entry (kaikki); ABVD (lexibank abvd).
     inh: ["кхалсаг", "qalsaɡ"],  // lexibank IDS.
@@ -1187,7 +1187,7 @@ WORDS.woman = {
     mrj: ["ӹдӹрӓмӓш", "ɯðɯræmæʃ"],  // NorthEuraLex.
     mrq: ["vehine", "vehine"],  // en.wiktionary translation table; ABVD (lexibank abvd); Walworth Polynesian (lexibank walworthpolynesian).
     mrw: ["bebay", "bəbaj"],  // en.wiktionary translation table; ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
-    ms: ["perempuan", "pərəmpuan"],  // ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
+    ms: ["perempuan / wanita", "pərəmpuan / wanita"],  // ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).; second word wanita: English Wiktionary, wanita (Malay) https://en.wiktionary.org/wiki/wanita#Malay (2026-12-17)
     mt: ["mara", "ˈmara"],  // en.wiktionary mara (Maltese); ratcliffearabic.
     mus: ["hoktē", "hoktíː"],  // Wiktionary.
     mwl: ["mulhier", "muˈʎjeɾ"],  // Wiktionary.
@@ -1210,7 +1210,7 @@ WORDS.woman = {
     nci: ["cihuātl", "ˈsiwaːtɬ"],  // Wiktionary.
     nd: ["umfazi", "umfazi"],  // en.wiktionary umfazi (Northern Ndebele); woman translations.
     nds: ["Fro", "froː"],  // Wiktionary; DiACL.
-    ne: ["आइमाई", "aːimaːi"],  // Wiktionary.
+    ne: ["आइमाई / महिला", "aːimaːi / mʌhilaː"],  // Wiktionary.; second word महिला: English Wiktionary, महिला (Nepali), citing Nepal Academy नेपाली बृहत् शब्दकोश (2018) https://en.wiktionary.org/wiki/महिला#Nepali (2026-12-17)
     ng: ["omukiintu", "omukiːntu"],  // lexibank grollemundbantu R22.
     nhx: ["sihua̱ꞌ", "ˈsiwaːʔ"],  // Wiktionary.
     nia: ["alawe", "alawe"],  // ABVD (lexibank abvd).

@@ -933,7 +933,7 @@ WORDS.window = {
     sd: ["دري", "dəɾiː"],
     si: ["ජනේලය", "dʒaneːləjə"],  // From Portuguese janela.
     sm: ["faʻamalama", "faʔamalama"],
-    so: ["dariishad", "dariːʃad"],
+    so: ["dariishad / daaqad", "dariːʃad / daːqad"],  // second word daaqad: Harvard University Somali language program, Beginning Lesson 7 'Guriga / The house' vocabulary; English Wiktionary 'window' translation table lists Somali dariishad, daaqad, shubaako https://elias.unix.fas.harvard.edu/languages/Somali/Beginning/7/house (2026-12-17)
     st: ["fenstere", "fɛnstɛrɛ"],  // Route by resemblance to the neighbouring forms (fy,sv,af); no etymology of its own.
     sw: ["dirisha", "diˈriʃa"],  // From Omani Arabic drīša, from Persian دریچه.
     te: ["కిటికీ", "kiʈikiː"],
@@ -1042,7 +1042,7 @@ WORDS.window = {
     ln: ["lininísa", "lininísa"],
     mk: ["прозорец", "ˈprɔzɔrɛts"],
     ms: ["tingkap", "ˈtiŋkap"],
-    ml: ["ജാലകം", "dʒaːlaɡam"],
+    ml: ["ജാലകം / ജനൽ", "dʒaːlaɡam / dʒanal"],  // second word ജനൽ: English Wiktionary, ജനൽ (Malayalam) https://en.wiktionary.org/wiki/ജനൽ#Malayalam (2026-12-17)
     mt: ["tieqa", "ˈtɪːʔa"],  // From Arabic طاقة 'window'.
     gv: ["uinnag", "unʲaɡ"],
     mr: ["खिडकी", "kʰiɖki"],
@@ -1059,7 +1059,7 @@ WORDS.window = {
     ps: ["کړکۍ", "kəɹˈkəj"],
     pl: ["okno", "ˈɔknɔ"],
     pt: ["janela", "ʒaˈnɛlɐ"],  // From Vulgar Latin, a 'little door'.
-    pa: ["ਬਾਰੀ", "baːɾiː"],  // Feminine of ਬਾਰ bār 'door', from Sanskrit द्वार dvāra 'door' (Wiktionary).
+    pa: ["ਬਾਰੀ / ਖਿੜਕੀ", "baːɾiː / kʰɪɽkiː"],  // Feminine of ਬਾਰ bār 'door', from Sanskrit द्वार dvāra 'door' (Wiktionary).; second word ਖਿੜਕੀ: English Wiktionary, ਖਿੜਕੀ (Punjabi) https://en.wiktionary.org/wiki/ਖਿੜਕੀ#Punjabi (2026-12-17)
     ro: ["fereastră", "feˈre̯astrə"],
     ru: ["окно", "ɐkˈno"],  // From Proto-Slavic *okъno, related to the word for an eye.
     sco: ["windae", "ˈwɪndə"],
@@ -1070,7 +1070,7 @@ WORDS.window = {
     es: ["ventana", "benˈtana"],  // From Vulgar Latin *ventāna, from Latin ventus 'wind'.
     srn: ["fensre", "fensre"],
     tg: ["тиреза", "tireˈza"],
-    ta: ["சாளரம்", "tʃaːɭaɾam"],
+    ta: ["சாளரம் / ஜன்னல்", "tʃaːɭaɾam / dʒannal"],  // second word ஜன்னல்: English Wiktionary, ஜன்னல் (Tamil) https://en.wiktionary.org/wiki/ஜன்னல்#Tamil (2026-12-17)
     tt: ["тәрәзә", "tæræzæ"],
     th: ["หน้าต่าง", "naː˥˩taːŋ˨˩"],
     tkl: ["fāmalama", "faːmalama"],

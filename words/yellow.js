@@ -1015,7 +1015,7 @@ WORDS.yellow = {
     ba: ["һары", "hɑˈrɯ̞"],
     eu: ["hori", "hoɾi"],
     be: ["жоўты", "ˈʐou̯tɨ"],
-    bn: ["হলদে", "hɔlde"],  // From Sanskrit haridrā, 'turmeric'.
+    bn: ["হলদে / হলুদ", "hɔlde / holud"],  // From Sanskrit haridrā, 'turmeric'.; second word হলুদ: English Wiktionary, হলুদ (Bengali) https://en.wiktionary.org/wiki/হলুদ#Bengali (2026-12-17)
     bi: ["yelo", "jelo"],
     br: ["melen", "ˈmeːlɛn"],  // From a Celtic word for 'honey'.
     bg: ["жълт", "ʒɤɫt"],

@@ -1055,7 +1055,7 @@ WORDS.rainbow = {
     ms: ["pelangi", "pəˈlaŋi"],  // Related to pelang "striped": the striped one.
     id: ["pelangi", "pəˈlaŋi"],  // From Malay, related to pelang "striped".
     hi: ["इंद्रधनुष", "ɪndɾədʱənʊʂ"],  // Literally "Indra's bow", after the Vedic god of thunder and rain.
-    bn: ["রামধনু", "ramdʱonu"],  // Literally "Rama's bow"; রংধনু "colour bow" is the other common word.
+    bn: ["রামধনু / রংধনু", "ramdʱonu / rɔŋdʱonu"],  // Literally "Rama's bow"; রংধনু "colour bow" is the other common word.; second word রংধনু: English Wiktionary, রংধনু (Bengali) https://en.wiktionary.org/wiki/রংধনু#Bengali (2026-12-17)
     ur: ["قوس قزح", "qɔːs eː qʊzəɦ"],  // The Arabic "bow of Quzah", borrowed via Persian.
     ta: ["வானவில்", "ʋaːnaʋil"],  // Literally "sky bow".
     sa: ["इन्द्रधनुः", "indɾɐdʱɐnuh"],  // Literally "Indra's bow"; given in the nominative, like this row's other nouns.

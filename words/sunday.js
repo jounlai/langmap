@@ -912,7 +912,7 @@ WORDS.sunday = {
     lv: ["svētdiena", "ˈsveːddiɛna"],
     lez: ["базар", "bazar"],
     lij: ["domenega", "doˈmeneɡa"],  // Route by resemblance to the neighbouring forms (co,it,lmo); no etymology of its own.
-    ln: ["eyenga", "ejenɡa"],
+    ln: ["eyenga / lomingo", "ejenɡa / lominɡo"],  // second word lomingo: English Wiktionary, 'lomingo' (Lingala); 'Sunday' translation table lists eyenga, lomingo https://en.wiktionary.org/wiki/lomingo (2026-12-17)
     lt: ["sekmadienis", "sʲɛˈkmɑːdʲiɛnʲɪs"],  // Literally 'seventh day'.
     liv: ["pivāpǟva", "ˈpivɑːˌpæːvɑ"],
     lmo: ["domenica", "duˈmeniɡa"],
@@ -1097,7 +1097,7 @@ WORDS.sunday = {
     ddo: ["гьатӏан", "hatʼan"],  // Same word as Avar гьатӏан, tied to 'law, prayer'.
     lbe: ["алхӏат", "alħat"],  // No opened source supports the route.
     dar: ["алхIят", "alħijat"],  // No opened source supports the route.
-    zh: ["星期日", "ɕiŋ˥ tɕʰi˥ ʐɨ˥˩"],  // 'Week-day'; 星期 is 'star period'.
+    zh: ["星期日 / 星期天", "ɕiŋ˥ tɕʰi˥ ʐɨ˥˩ / ɕiŋ˥ tɕʰi˥ tʰjɛn˥"],  // 'Week-day'; 星期 is 'star period'.; second word 星期天: en.wiktionary 星期天; MOE 重編國語辭典 (moedict); CC-CEDICT https://en.wiktionary.org/wiki/%E6%98%9F%E6%9C%9F%E5%A4%A9 (2026-12-17)
     bdk: ["базар", "bazar"],
     rut: ["базар", "bazar"],
     kjj: ["базар", "bazar"],
@@ -1147,7 +1147,7 @@ WORDS.sunday = {
     lzz: ["ბჟაჩხა", "bʒatʃxa"],  // 'The sun's day': *ბჟა bja 'sun' plus the genitive -შ plus დღა dğa 'day'.
     tpi: ["Sande", "sande"],  // From English Sunday, 'day of the sun'.
     bjn: ["Ahat", "ahat"],  // From Arabic al-ʔaḥad, the first day of the Arabic week.
-    yue: ["星期日", "sɪŋ˥ kʰei˨˩ jɐt˨"],  // 'Week-day', with 星期 'star period' for the week.
+    yue: ["星期日 / 禮拜日", "sɪŋ˥ kʰei˨˩ jɐt˨ / lɐi˩˧ paːi˧ jɐt˨"],  // 'Week-day', with 星期 'star period' for the week.; second word 禮拜日: 粵典 words.hk https://words.hk/zidin/%E7%A6%AE%E6%8B%9C%E6%97%A5 (2026-12-17)
     pdt: ["Sindach", "ˈzɪndax"],  // From Proto-West Germanic *Sunnōn dag, 'the sun's day'.
     xh: ["iCawe", "iǀaːwe"],  // No image is recorded for it in the source, so it counts as a word of its own.
     mwl: ["demingo", "dɨˈmĩɡu"],  // From Late Latin diēs Dominicus, 'the day of the Lord'.
@@ -1453,7 +1453,7 @@ WORDS.sunday = {
     nan_xm: ["礼拜日", "le˥˧ pai˨˩ lit̚˦"],  // 礼拜 'week (lit. worship)' + 日 'day', beside the row's 礼拜六 for Saturday.
     nan_zz: ["礼拜日", "le˥˧ pai˨˩ dzit̚˩˨˩"],  // 禮拜 'week (lit. worship)' + 日 'day'; plain 禮拜 also means Sunday.
     wuu: ["礼拜天", "li˨˨ pa˥˥ tʰi˨˩"],
-    zh_tw: ["星期天", "ɕiŋ˥ tɕʰi˧˥ tʰjɛn˥"],  // Also 星期日, 禮拜天 and 禮拜日.
+    zh_tw: ["星期天 / 星期日", "ɕiŋ˥ tɕʰi˧˥ tʰjɛn˥ / ɕiŋ˥ tɕʰi˧˥ ʐɨ˥˩"],  // Also 星期日, 禮拜天 and 禮拜日.; second word 星期日: MOE 重編國語辭典修訂本 (moedict) https://www.moedict.tw/%E6%98%9F%E6%9C%9F%E6%97%A5 (2026-12-17)
     ada: ["Hɔgba", "hɔɡba"],
     aja: ["Kwɛshilagbe", "kwɛʃilaɡbe"],
     alt: ["воскресен", "voskreˈsen"],

@@ -1241,6 +1241,9 @@ WORDS.bone = {
     mqy: "plain",
     sxn: "plain",
   },
+  family2: {
+    da: "baina",
+  },
   routes: {
     hesth: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃ésth₁ (os, ὀστέον, استخوان)","ja":"印欧祖語 *h₃ésth₁ (os, ὀστέον, استخوان)","ko":"인도유럽 조어 *h₃ésth₁ (os, ὀστέον, استخوان)","zh":"原始印欧语 *h₃ésth₁ (os, ὀστέον, استخوان)","yue":"原始印歐語 *h₃ésth₁ (os, ὀστέον, استخوان)","vi":"tiếng Ấn-Âu nguyên thủy *h₃ésth₁ (os, ὀστέον, استخوان)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃ésth₁ (os, ὀστέον, استخوان)","id":"Proto-Indo-Eropa *h₃ésth₁ (os, ὀστέον, استخوان)","hi":"आदि-भारोपीय *h₃ésth₁ (os, ὀστέον, استخوان)","de":"urindogermanisch *h₃ésth₁ (os, ὀστέον, استخوان)","fr":"le proto-indo-européen *h₃ésth₁ (os, ὀστέον, استخوان)","it":"il protoindoeuropeo *h₃ésth₁ (os, ὀστέον, استخوان)","es":"el protoindoeuropeo *h₃ésth₁ (os, ὀστέον, استخوان)","pt":"o proto-indo-europeu *h₃ésth₁ (os, ὀστέον, استخوان)","ru":"праиндоевропейское *h₃ésth₁ (os, ὀστέον, استخوان)","uk":"праіндоєвропейське *h₃ésth₁ (os, ὀστέον, استخوان)","ar":"الهندو-أوروبية الأم *h₃ésth₁ (os، ὀστέον، استخوان)","he":"הפרוטו-הודו-אירופית *h₃ésth₁ (os, ὀστέον, استخوان)","sw":"Kihindi-Kiulaya asilia *h₃ésth₁ (os, ὀστέον, استخوان)"},
     baina: {"color":"#d97706","emoji":"🍖","en":"Proto-Germanic *bainą (bone, bein, ביין)","ja":"ゲルマン祖語 *bainą (bone, bein, ביין)","ko":"게르만 조어 *bainą (bone, bein, ביין)","zh":"原始日耳曼语 *bainą (bone, bein, ביין)","yue":"原始日耳曼語 *bainą (bone, bein, ביין)","vi":"tiếng German nguyên thủy *bainą (bone, bein, ביין)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bainą (bone, bein, ביין)","id":"Proto-Jermanik *bainą (bone, bein, ביין)","hi":"आदि-जर्मेनिक *bainą (bone, bein, ביין)","de":"urgermanisch *bainą (bone, bein, ביין)","fr":"le proto-germanique *bainą (bone, bein, ביין)","it":"il protogermanico *bainą (bone, bein, ביין)","es":"el protogermánico *bainą (bone, bein, ביין)","pt":"o protogermânico *bainą (bone, bein, ביין)","ru":"прагерманское *bainą (bone, bein, ביין)","uk":"прагерманське *bainą (bone, bein, ביין)","ar":"الجرمانية الأم *bainą (bone، bein، ביין)","he":"הפרוטו-גרמאנית *bainą (bone, bein, ביין)","sw":"Kijerumani asilia *bainą (bone, bein, ביין)"},
@@ -1509,7 +1512,7 @@ WORDS.bone = {
     uk: ["кістка", "ˈkʲistkɐ"],
     sv: ["ben", "beːn"],
     no: ["bein", "bæɪn"],
-    da: ["knogle", "ˈkʰnɔwlə"],
+    da: ["knogle / ben", "ˈkʰnɔwlə / beːˀn"],  // second word ben: Wiktionary citing Den Danske Ordbog https://en.wiktionary.org/wiki/ben#Danish (2026-12-17)
     ro: ["os", "os"],
     ga: ["cnámh", "kn̪ˠaːw"],
     eu: ["hezur", "es̻ur"],

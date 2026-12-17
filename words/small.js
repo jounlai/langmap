@@ -946,7 +946,7 @@ WORDS.small = {
     ml: ["ചെറിയ", "tʃerija"],  // Wiktionary; NorthEuraLex.
     mlm: ["niŋ5", "niŋ˦˦"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["ʔni5", "ʔni˦˦"],  // ABVD (lexibank/abvd CLDF).
-    mn: ["бага", "paɢ"],  // Wiktionary + NorthEuraLex.
+    mn: ["бага / жижиг", "paɢ / dʒidʒəɡ"],  // Wiktionary + NorthEuraLex.; second word жижиг: en.wiktionary бага / жижиг (Mongolian) https://en.wiktionary.org/wiki/%D0%B6%D0%B8%D0%B6%D0%B8%D0%B3 (2026-12-17)
     mn_cn: ["ᠪᠠᠭ᠎ᠠ", "baɣa"],  // Wiktionary.
     mnc: ["ᠠᠵᡳᡤᡝ", "adʒiɡə"],  // Wiktionary + NorthEuraLex.
     mni: ["ꯑꯄꯤꯛꯄ", "əpikpə"],  // Wiktionary; lexibank.
@@ -1115,7 +1115,7 @@ WORDS.small = {
     uz: ["kichik", "kiˈtʃik"],  // NorthEuraLex + Wiktionary.
     ve: ["ṱuku", "t̪uku"],  // Wiktionary.
     vep: ["pen'", "penʲ"],  // NorthEuraLex + UraLex.
-    vi: ["nhỏ", "ɲɔ˧˩˧"],  // Wiktionary.
+    vi: ["nhỏ / bé", "ɲɔ˧˩˧ / ɓɛ˧˥"],  // Wiktionary.; second word bé: vi.wiktionary 'bé' https://vi.wiktionary.org/wiki/b%C3%A9 (2026-12-17)
     vi_c: ["nhỏ", "ɲɔ˧˩˨"],  // Wiktionary.
     vi_han: ["小", "tiəw˧˩˧"],  // Wiktionary 小 (Vietnamese).
     vi_nom: ["𡮈", "ɲɔ˧˩˧"],  // Wiktionary.

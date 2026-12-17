@@ -1047,7 +1047,7 @@ WORDS.meat = {
     mi: ["kiko", "kiko"],  // en.wiktionary translation table; ABVD (lexibank abvd); Walworth Polynesian (lexibank walworthpolynesian).
     mk: ["месо", "ˈmɛsɔ"],  // Wiktionary.
     mkz: ["seu", "seu"],  // ABVD.
-    ml: ["മാംസം", "maːmsam"],  // Wiktionary + NorthEuraLex.
+    ml: ["മാംസം / ഇറച്ചി", "maːmsam / iratʃtʃi"],  // Wiktionary + NorthEuraLex.; second word ഇറച്ചി: English Wiktionary, ഇറച്ചി (Malayalam) https://en.wiktionary.org/wiki/ഇറച്ചി#Malayalam (2026-12-17)
     mlm: ["sik8", "sik˩˨"],  // ABVD (lexibank/abvd CLDF).
     mmd: ["na:n4", "naːn˨˦"],  // ABVD (lexibank/abvd CLDF).
     mn: ["мах", "max"],  // Wiktionary + NorthEuraLex.

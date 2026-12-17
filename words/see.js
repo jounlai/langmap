@@ -1151,7 +1151,7 @@ WORDS.see = {
     yrk: ["маниесь", "maɲijesʲ"],  // NorthEuraLex + IDS maniyesʸ.
     yrl: ["maã", "maˈã"],  // lexibank tuled + gerarditupi.
     yua: ["il", "il"],  // Wiktionary.
-    yue: ["睇見", "tʰɐi˧˥ kiːn˧"],  // Wiktionary 睇見.
+    yue: ["睇見 / 見到", "tʰɐi˧˥ kiːn˧ / kiːn˧ tou˧˥"],  // Wiktionary 睇見.; second word 見到: 粵典 words.hk https://words.hk/zidin/%E8%A6%8B%E5%88%B0 (2026-12-17)
     yur: ["newookʼ", "newɔːkʼ"],  // Wiktionary.
     za: {
       form: "𰴑",   // Wiktionary raen, {{za-head}} first form for this sense (review 873)
@@ -1160,10 +1160,10 @@ WORDS.see = {
         { form: "raen", script: "Latin (Sawcuengh)", source: "1957/1982 official orthography" },
       ],
     },
-    zh: ["看见", "kʰan˥˩ tɕjɛn˥˩"],  // Wiktionary 看見.
+    zh: ["看见 / 看到", "kʰan˥˩ tɕjɛn˥˩ / kʰan˥˩ tɑʊ˥˩"],  // Wiktionary 看見.; second word 看到: en.wiktionary 看到; CC-CEDICT (MDBG) https://en.wiktionary.org/wiki/%E7%9C%8B%E5%88%B0 (2026-12-17)
     zh_han: ["見", "kiānh"],  // Starling Chinese characters (Eastern Han).
     zh_tang: ["見", "kɛn"],  // Wiktionary Middle Chinese (Pulleyblank).
-    zh_tw: ["看見", "kʰan˥˩ tɕjɛn˥˩"],  // Wiktionary 看見.
+    zh_tw: ["看見 / 看到", "kʰan˥˩ tɕjɛn˥˩ / kʰan˥˩ tɑʊ̯˥˩"],  // Wiktionary 看見.; second word 看到: en.wiktionary 看到 (traditional = simplified form) https://en.wiktionary.org/wiki/%E7%9C%8B%E5%88%B0 (2026-12-17)
     zh_wenyan_edu: ["見", "kiːn˧"],  // Wiktionary (Cantonese reading).
     zu: ["ukubona", "ukubona"],  // en.wiktionary ukubona (Zulu); grollemundbantu S42.
     kr: ["ro", "ro"],  // WOLD (lexibank).

@@ -1191,7 +1191,7 @@ WORDS.daughter = {
     pt: ["filha", "ˈfiʎɐ"],
     pt_br: ["filha", "ˈfiʎɐ"],
     ru: ["дочь", "dotɕ"],
-    uk: ["дочка", "dɔtʃˈka"],
+    uk: ["дочка / донька", "dɔtʃˈka / ˈdɔnʲkɐ"],  // second word донька: Wiktionary citing SUM (Bilodid 1970–80) https://en.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BD%D1%8C%D0%BA%D0%B0#Ukrainian (2026-12-17)
     ar: ["بنت", "bint"],
     he: ["בת", "bat"],
     sw: ["binti", "ˈbinti"],

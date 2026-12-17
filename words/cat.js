@@ -1421,11 +1421,11 @@ WORDS.cat = {
     km: ["ឆ្មា", "cʰmaː"],
     lo: ["ແມວ", "mɛːw˧˥"],
     soa: ["แมว", "mɛːw˧˥˦"],
-    yo: ["ológbò", "olóɡbò"],
+    yo: ["ológbò / ológìnní", "olóɡbò / olóɡĩ̀ní"],  // second word ológìnní: English Wiktionary, 'ologinni' (Yoruba) https://en.wiktionary.org/wiki/ologinni (2026-12-17)
     zu: ["ikati", "ikati"],
     am: ["ድመት", "dɨmːət"],
     sgw: ["ድመት", "dɨmɛt"],
-    mg: ["saka", "ˈsaka"],
+    mg: ["saka / piso", "ˈsaka / ˈpisu"],  // second word piso: English Wiktionary, piso and saka (Malagasy) https://en.wiktionary.org/wiki/piso#Malagasy (2026-12-17)
     ain: ["チャペ", "tɕape"],
     fi: ["kissa", "ˈkisːɑ"],
     hu: ["macska", "ˈmɒtʃkɒ"],

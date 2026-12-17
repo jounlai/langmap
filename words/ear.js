@@ -1236,6 +1236,9 @@ WORDS.ear = {
     squ: "plain",
     p_kor: "kwuy",
   },
+  family2: {
+    id: "kupig",
+  },
   routes: {
     hows: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ṓws (ausis, αυτί, vesh)","ja":"印欧祖語 *h₂ṓws (ausis, αυτί, vesh)","ko":"인도유럽 조어 *h₂ṓws (ausis, αυτί, vesh)","zh":"原始印欧语 *h₂ṓws (ausis, αυτί, vesh)","yue":"原始印歐語 *h₂ṓws (ausis, αυτί, vesh)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ṓws (ausis, αυτί, vesh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ṓws (ausis, αυτί, vesh)","id":"Proto-Indo-Eropa *h₂ṓws (ausis, αυτί, vesh)","hi":"आदि-भारोपीय *h₂ṓws (ausis, αυτί, vesh)","de":"urindogermanisch *h₂ṓws (ausis, αυτί, vesh)","fr":"le proto-indo-européen *h₂ṓws (ausis, αυτί, vesh)","it":"il protoindoeuropeo *h₂ṓws (ausis, αυτί, vesh)","es":"el protoindoeuropeo *h₂ṓws (ausis, αυτί, vesh)","pt":"o proto-indo-europeu *h₂ṓws (ausis, αυτί, vesh)","ru":"праиндоевропейское *h₂ṓws (ausis, αυτί, vesh)","uk":"праіндоєвропейське *h₂ṓws (ausis, αυτί, vesh)","ar":"الهندو-أوروبية الأم *h₂ṓws (ausis، αυτί، vesh)","he":"הפרוטו-הודו-אירופית *h₂ṓws (ausis, αυτί, vesh)","sw":"Kihindi-Kiulaya asilia *h₂ṓws (ausis, αυτί, vesh)"},
     auso: {"color":"#d97706","emoji":"🌲","en":"Proto-Germanic *ausô (ear, Ohr, öra)","ja":"ゲルマン祖語 *ausô (ear, Ohr, öra)","ko":"게르만 조어 *ausô (ear, Ohr, öra)","zh":"原始日耳曼语 *ausô (ear, Ohr, öra)","yue":"原始日耳曼語 *ausô (ear, Ohr, öra)","vi":"tiếng German nguyên thủy *ausô (ear, Ohr, öra)","th":"ภาษาเจอร์แมนิกดั้งเดิม *ausô (ear, Ohr, öra)","id":"Proto-Jermanik *ausô (ear, Ohr, öra)","hi":"आदि-जर्मेनिक *ausô (ear, Ohr, öra)","de":"urgermanisch *ausô (ear, Ohr, öra)","fr":"le proto-germanique *ausô (ear, Ohr, öra)","it":"il protogermanico *ausô (ear, Ohr, öra)","es":"el protogermánico *ausô (ear, Ohr, öra)","pt":"o protogermânico *ausô (ear, Ohr, öra)","ru":"прагерманское *ausô (ear, Ohr, öra)","uk":"прагерманське *ausô (ear, Ohr, öra)","ar":"الجرمانية الأم *ausô (ear، Ohr، öra)","he":"הפרוטו-גרמאנית *ausô (ear, Ohr, öra)","sw":"Kijerumani asilia *ausô (ear, Ohr, öra)"},
@@ -1568,7 +1571,7 @@ WORDS.ear = {
     xal: ["чикн", "tʃikn̩"],
     bxr: ["шэхэн", "ʃexeŋ"],
     mnc: ["ᡧᠠᠨ", "ʃan"],
-    id: ["telinga", "təˈliŋa"],
+    id: ["telinga / kuping", "təˈliŋa / ˈkupiŋ"],  // second word kuping: English Wiktionary, kuping (Indonesian); KBBI Daring https://en.wiktionary.org/wiki/kuping#Indonesian (2026-12-17)
     ms: ["telinga", "təˈliŋa"],
     tl: ["tainga", "taˈʔiŋa"],
     ceb: ["dalunggan", "daˈluŋɡan"],

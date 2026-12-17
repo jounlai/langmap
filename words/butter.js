@@ -861,7 +861,7 @@ WORDS.butter = {
     gv: ["eeym", "iːm"],  // From Old Irish imb; compare Latin unguen 'grease'.
     kw: ["amanyn", "əˈmanɪn"],  // From Proto-Celtic *amban, from a root meaning 'anoint'.
     mns: ["во̄й", "woːj"],  // From Proto-Finno-Ugric *waje; cognate with Finnish voi.
-    hr: ["buter", "bûter"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
+    hr: ["buter / maslac", "bûter / mâslats"],  // Route by resemblance to the neighbouring forms; no etymology of its own.; second word maslac: Wiktionary citing Hrvatski jezični portal https://en.wiktionary.org/wiki/maslac#Serbo-Croatian (2026-12-17)
     bs: ["buter", "butɛr"],  // Route by resemblance to the neighbouring forms; no etymology of its own.
     iba: ["buta", "buta"],
     syc: ["ܚܐܘܬܐ", "ħeʔwtɑ"],

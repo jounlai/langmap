@@ -898,7 +898,7 @@ WORDS.monday = {
     ko_kp: ["월요일", "wʌɾjoil"],  // The same Sino-Korean "moon day" as in the South.
     zh: ["星期一", "ɕiŋ˥ tɕʰi˥ i˥"],  // "Week one": 星期 "week" + 一 "one".
     zh_tw: ["星期一", "ɕiŋ˥ tɕʰi˧˥ i˥"],  // "Week one", with Taiwan's rising 期 qí; 禮拜一 is also used.
-    yue: ["星期一", "sɪŋ˥ kʰei˨˩ jɐt˥"],  // "Week one": the first day of the week.
+    yue: ["星期一 / 禮拜一", "sɪŋ˥ kʰei˨˩ jɐt˥ / lɐi˩˧ paːi˧ jɐt˥"],  // "Week one": the first day of the week.; second word 禮拜一: 粵典 words.hk https://words.hk/zidin/%E7%A6%AE%E6%8B%9C%E4%B8%80 (2026-12-17)
     nan: ["拜一", "pai˩˩ it˧˨"],  // Short for 禮拜一, "week (lit. worship) one".
     vi: ["thứ hai", "tʰɨ˧˥ haːj˧"],  // "Second", a calque of Portuguese segunda-feira, "second weekday".
     vi_s: ["thứ hai", "tʰɨ˧˥ haːj˧"],  // "Second", calqued on Portuguese segunda-feira.

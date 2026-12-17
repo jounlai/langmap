@@ -1385,7 +1385,7 @@ WORDS.head = {
     ru: ["голова", "ɡəɫɐˈva"],
     ar: ["رأس", "raʔs"],
     he: ["ראש", "ʁoʃ"],
-    tr: ["baş", "baʃ"],
+    tr: ["baş / kafa", "baʃ / kaˈfa"],  // second word kafa: Wiktionary (Turkish) https://en.wiktionary.org/wiki/kafa#Turkish (2026-12-17)
     fa: ["سر", "sæɾ"],
     sw: ["kichwa", "ˈkitʃwa"],
     suk: ["ntwe", "ntwe"],
@@ -1409,7 +1409,7 @@ WORDS.head = {
     yux: ["йоо", "joː"],
     niv: ["тёӈр̌", "tʲoŋr̥"],
     ket: ["къе", "kʌʲɛ"],
-    my: ["ဦးခေါင်း", "ʔú ɡáʊɴ"],
+    my: ["ဦးခေါင်း / ခေါင်း", "ʔú ɡáʊɴ / ɡáʊɴ"],  // second word ခေါင်း: English Wiktionary, ခေါင်း (Burmese) https://en.wiktionary.org/wiki/ခေါင်း#Burmese (2026-12-17)
     km: ["ក្បាល", "kɓaːl"],
     lo: ["ຫົວ", "huːə̯˩˧"],
     yo: ["orí", "oɾí"],

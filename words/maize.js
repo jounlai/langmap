@@ -741,6 +741,9 @@ WORDS.maize = {
     nan_qz: "grain",
     nan_ph: "grain",
   },
+  family2: {
+    it: "mahiz",
+  },
   routes: {
     mahiz: {"color":"#eab308","emoji":"🌽","en":"from Taíno mahiz (maíz, Mais, maïs)","ja":"タイノ語 mahiz から（maíz, Mais, maïs）","ko":"타이노어 mahiz에서 (maíz, Mais, maïs)","zh":"源自泰诺语 mahiz（maíz, Mais, maïs）","yue":"源自泰諾語 mahiz（maíz, Mais, maïs）","vi":"từ tiếng Taíno mahiz (maíz, Mais, maïs)","th":"จากภาษาไตโน mahiz (maíz, Mais, maïs)","id":"dari bahasa Taíno mahiz (maíz, Mais, maïs)","hi":"ताइनो mahiz से (maíz, Mais, maïs)","de":"aus Taíno mahiz (maíz, Mais, maïs)","fr":"du taïno mahiz (maíz, Mais, maïs)","it":"dal taíno mahiz (maíz, Mais, maïs)","es":"del taíno mahiz (maíz, Mais, maïs)","pt":"do taíno mahiz (maíz, Mais, maïs)","ru":"из таино mahiz (maíz, Mais, maïs)","uk":"з таїно mahiz (maíz, Mais, maïs)","ar":"من mahiz في لغة التاينو (maíz, Mais, maïs)","he":"מ-mahiz בטאינו (maíz, Mais, maïs)","sw":"kutoka Kitaino mahiz (maíz, Mais, maïs)"},
     kukuruz: {"color":"#dc2626","emoji":"🏔️","en":"the Balkan wanderword (кукуруза, kukorica)","ja":"バルカンから広まった語（кукуруза, kukorica）","ko":"발칸에서 퍼진 떠돌이 낱말 (кукуруза, kukorica)","zh":"巴尔干一带流传的词（кукуруза, kukorica）","yue":"巴爾幹一帶流傳嘅詞（кукуруза, kukorica）","vi":"từ lan truyền từ vùng Balkan (кукуруза, kukorica)","th":"คำที่แพร่จากคาบสมุทรบอลข่าน (кукуруза, kukorica)","id":"kata kelana dari Balkan (кукуруза, kukorica)","hi":"बाल्कन से फैला शब्द (кукуруза, kukorica)","de":"das Wanderwort vom Balkan (кукуруза, kukorica)","fr":"le mot voyageur des Balkans (кукуруза, kukorica)","it":"la parola viaggiatrice dei Balcani (кукуруза, kukorica)","es":"la palabra viajera de los Balcanes (кукуруза, kukorica)","pt":"a palavra viajante dos Bálcãs (кукуруза, kukorica)","ru":"бродячее слово с Балкан (кукуруза, kukorica)","uk":"мандрівне слово з Балкан (кукуруза, kukorica)","ar":"كلمة متنقلة من البلقان (кукуруза, kukorica)","he":"מילה נודדת מהבלקן (кукуруза, kukorica)","sw":"neno lililosafiri kutoka Balkani (кукуруза, kukorica)"},
@@ -972,7 +975,7 @@ WORDS.maize = {
     hi: ["मक्का", "məkkaː"],  // Wiktionary traces it to Sanskrit markaka.
     ur: ["مکا", "məkkaː"],
     ga: ["grán buí", "ˈɡɾˠɑːnˠ bˠiː"],  // Literally 'yellow grain'.
-    it: ["granturco", "ɡranˈturko"],  // Literally 'Turkish grain'.
+    it: ["granturco / mais", "ɡranˈturko / ˈmajs"],  // Literally 'Turkish grain'.; second word mais: Wiktionary citing Vocabolario Treccani https://en.wiktionary.org/wiki/mais#Italian (2026-12-17)
     sq: ["misër", "miˈsəɾ"],
     ro: ["porumb", "poˈrumb"],  // Inherited from Latin palumbus 'wood-pigeon'; the word also meant dove.
     uz: ["makkajoʻxori", "makkadʒoχɒɾi"],
@@ -1001,7 +1004,7 @@ WORDS.maize = {
     id: ["jagung", "ˈdʒaɡuŋ"],  // The same word as Malay jagung, which once meant sorghum.
     tl: ["mais", "maˈʔis"],  // Borrowed from Spanish maíz.
     ht: ["mayi", "maji"],
-    ha: ["agwado", "àɡʷàːdóː"],
+    ha: ["agwado / masara", "àɡʷàːdóː / másàráː"],  // second word masara: English Wiktionary, 'masara' and 'agwado' (Hausa) https://en.wiktionary.org/wiki/masara (2026-12-17)
     ab: ["аԥш", "apʰʂ"],
     bn: ["ভুট্টা", "bʱuʈːa"],
     ce: ["хьаьжкӏа", "ˈħæʒkʼa"],  // A compound with 'hajj'.

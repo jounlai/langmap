@@ -757,7 +757,7 @@ WORDS.cold = {
     km: ["ត្រជាក់", "trɑcĕəʔ"],  // Wiktionary.
     kmc: ["ljɐk35", "ljɐk˧˥"],  // ABVD (lexibank/abvd CLDF) + IDS (lexibank/ids CLDF).
     kn: ["ತಣ್ಣನೆಯ", "taɳːanejə"],  // Wiktionary; NorthEuraLex.
-    ko: ["차다", "tɕʰada"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex (lexibank).
+    ko: ["차다 / 차갑다", "tɕʰada / tɕʰaɡap̚t͈a"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex (lexibank).; second word 차갑다: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EC%B0%A8%EA%B0%91%EB%8B%A4 (2026-12-17)
     ko_em: ["ᄎᆞ다", "tɕʰʌda"],  // 우리말어휘역사사전 (kdict.korean.go.kr/history).
     ko_mid: ["ᄎᆞ다", "tsʰʌta"],  // 우리말어휘역사사전 (kdict.korean.go.kr/history) + Robbeets et al. triangulation (LMK).
     koi: ["кӧдзыт", "kədzɨt"],  // NorthEuraLex + UraLex + Wiktionary.

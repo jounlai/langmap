@@ -544,6 +544,9 @@ WORDS.pineapple = {
     fon: "other",
     bci: "other",
   },
+  family2: {
+    tpi: "nanas",
+  },
   routes: {
     nanas: {"color":"#ea580c","emoji":"🌎","en":"from Tupi naná","ja":"トゥピ語 naná から","ko":"투피어 naná에서","zh":"源自图皮语 naná","yue":"源自圖皮語 naná","vi":"từ tiếng Tupi naná","th":"จากภาษาตูปี naná","id":"dari bahasa Tupi naná","hi":"तूपी naná से","de":"aus Tupi naná","fr":"du tupi naná","it":"dal tupi naná","es":"del tupí naná","pt":"do tupi naná","ru":"из тупи naná","uk":"з тупі naná","ar":"من التوبية naná","he":"מטופי naná","sw":"kutoka Kitupi naná"},
     pine: {"color":"#16a34a","emoji":"🌲","en":"a pine cone","ja":"松かさ","ko":"솔방울","zh":"松果","yue":"松果","vi":"quả thông","th":"ลูกสน","id":"buah pinus","hi":"चीड़ का शंकु","de":"ein Kiefernzapfen","fr":"une pomme de pin","it":"una pigna","es":"una piña de pino","pt":"uma pinha","ru":"сосновая шишка","uk":"соснова шишка","ar":"كوز صنوبر","he":"אצטרובל","sw":"koni ya msonobari"},
@@ -849,7 +852,7 @@ WORDS.pineapple = {
     efi: ["eyop mbakara", "ejop m̩bakara"],  // 'Palm of the Europeans': eyop 'palm tree' + mbakara 'white person, European', the same image as Yoruba ọ̀pẹ̀-òyìnbó.
     rhg: ["enác", "enaʃ"],  // Origin not stated in the source. Route by resemblance to the neighbouring forms (bn(আনারস) hi(अनानास)); no etymology of its own.
     bik: ["pinya", "ˈpinja"],  // Borrowed from Spanish piña, a pine cone, which was applied to the pineapple for its shape.
-    tpi: ["painap", "painap"],  // From English pineapple; ananas, from German Ananas, is a synonym.
+    tpi: ["painap / ananas", "painap / ananas"],  // From English pineapple; ananas, from German Ananas, is a synonym.; second word ananas: English Wiktionary, 'ananas' (Tok Pisin), citing Volker et al. 2008, Papua New Guinea Tok Pisin English Dictionary (OUP), p. 3 https://en.wiktionary.org/wiki/ananas#Tok_Pisin (2026-12-17)
     shn: ["မၢၵ်ႇၵဵင်", "maːk˩ keŋ˨˦"],  // မၢၵ်ႇ, the prefix for fruits, + ၵဵင် 'pineapple'; no source traces ၵဵင်. A word of its own, unrelated to Tupi naná and to the pine-cone names.
     bs: ["ananas", "ânanas"],  // The same word as Serbian and Croatian ananas; no Bosnian source traces it. Route by resemblance to the neighbouring forms (sr(ананас) hr(ananas)); no etymology of its own.
     gl: ["piña", "ˈpiɲa"],  // Piña is first of all a pine cone; the RAG dictionary gives ananás as a synonym for the fruit.

@@ -935,7 +935,7 @@ WORDS.who = {
     hsb: ["štó", "ʃtʊ"],  // Wiktionary (Upper Sorbian) štó /ˈʃtʊ/ "who"
     hsn: ["哪个", "lai˦˩ ko˦˥"],  // Wiktionary Module:dialect synonyms/zh/誰 Changsha 哪個 (first); beidasinitic Changsha 哪個 lai⁴¹ko⁵⁵; IPA Wiktionary 哪個 Changsha /lai̯⁴¹ ko⁴⁵/
     hsn_hy: ["哪个", "na˧˧ ko"],  // Wiktionary Module:dialect synonyms/zh/誰 Hengyang 哪個; IPA Wiktionary 哪個 Xiang (Hengyang) /nä³³ ko³/ (light 2nd syllable)
-    ht: ["kimoun", "kiˈmun"],  // Wiktionary Haitian Creole kimoun "who" /kiˈmun/
+    ht: ["kimoun / kiyès", "kiˈmun / kiˈjɛs"],  // Wiktionary Haitian Creole kimoun "who" /kiˈmun/; second word kiyès: English Wiktionary, 'kiyès' (Haitian Creole) https://en.wiktionary.org/wiki/kiyès (2026-12-17)
     hts: ["thame", "tʰame"],  // English Wiktionary 'thame' (Hadza): interrogative pronoun 'who?, what?', /tʰame/; lexibank johanssonsoundsymbolic (starostin2003b) t̪ama for WHO and WHAT
     hu: ["ki", "ki"],  // Wiktionary translation table ki; IDS ki?; NorthEuraLex ki
     hui: ["ai", "ai"],  // lexibank transnewguineaorg: Huli who? = ai (SIL survey 1992; Franklin 1975 ai)

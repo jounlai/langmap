@@ -531,6 +531,9 @@ WORDS.mobilephone = {
     liv: "carry",
     guz: "unknown",
   },
+  family2: {
+    id: "hand",
+  },
   routes: {
     hand: {"color":"#ea580c","emoji":"✋","en":"the hand","ja":"手","ko":"손","zh":"手","yue":"手","vi":"bàn tay","th":"มือ","id":"tangan","hi":"हाथ","de":"die Hand","fr":"la main","it":"la mano","es":"la mano","pt":"a mão","ru":"рука","uk":"рука","ar":"اليد","he":"היד","sw":"mkono"},
     carry: {"color":"#2563eb","emoji":"🚶","en":"mobile · carried with you","ja":"持ち歩ける・動く","ko":"들고 다님 · 움직임","zh":"可携带 · 移动","yue":"可以帶住行 · 流動","vi":"di động · mang theo","th":"พกพา · เคลื่อนที่","id":"bergerak · dibawa","hi":"चलता-फिरता · साथ ले जाने वाला","de":"mobil · zum Mitnehmen","fr":"mobile · qu'on emporte","it":"mobile · da portare con sé","es":"móvil · que se lleva","pt":"móvel · que se leva","ru":"подвижный · носимый","uk":"рухомий · носний","ar":"متنقل · يُحمل","he":"נייד · נישא","sw":"inayohamishika · ya kubeba"},
@@ -545,7 +548,7 @@ WORDS.mobilephone = {
     de_ch: ["Handy", "ˈhɛndi"],  // Swiss usage is split between Handy and the older Swiss term Natel (from Nationales Autotelefon); Handy is the same word as in Germany.
     ca_va: ["mòbil", "ˈmɔβil"],  // Short for telèfon mòbil 'mobile telephone'; listed in the Valencian Academy's normative dictionary.
     ja: ["携帯", "keːtai"],  // Colloquial short form of 携帯電話 'portable telephone', often written ケータイ; for smartphones people now mostly say スマホ.
-    ko: ["휴대폰", "hjudɛpʰon"],  // From 휴대(携帶) 'carrying, portable' + 폰 'phone'; 핸드폰 'hand phone' is an equally common colloquial synonym.
+    ko: ["휴대폰 / 핸드폰", "hjudɛpʰon / hɛndɯpʰon"],  // From 휴대(携帶) 'carrying, portable' + 폰 'phone'; 핸드폰 'hand phone' is an equally common colloquial synonym.; second word 핸드폰: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%ED%95%B8%EB%93%9C%ED%8F%B0 (2026-12-17)
     ko_kp: ["손전화", "sondʑʌnhwa"],  // Literally 'hand telephone' (손 'hand' + 전화 'telephone'); the North Korean term.
     zh: ["手机", "ʂoʊ̯˧˩˧ tɕi˥"],  // Literally 'hand machine'; the formal Mainland term is 移动电话 'mobile telephone'.
     yue: ["手機", "sɐu˧˥ kei˥"],  // Literally 'hand machine'; in Hong Kong 手提(電話) 'hand-carried (telephone)' is also very common.
@@ -555,21 +558,21 @@ WORDS.mobilephone = {
     cdo: ["手机", "tsʰieu˧˧ ki˥˥"],  // Literally 'hand machine'.
     vi: ["điện thoại di động", "ɗiən˧˨ʔ tʰwaːj˧˨ʔ zi˧ ɗəwŋ͡m˧˨ʔ"],  // Literally 'mobile telephone', a calque of Chinese 移動電話; often shortened to di động or just điện thoại.
     th: ["มือถือ", "mɯː˧tʰɯː˩˩˦"],  // Literally 'hand-held', clipped from โทรศัพท์มือถือ 'hand-held telephone'.
-    id: ["ponsel", "ˈponsɛl"],  // Contraction of telepon seluler 'cellular telephone'; in casual speech people very often say HP (hapé, from English 'hand phone').
+    id: ["ponsel / HP", "ˈponsɛl / ˈhape"],  // Contraction of telepon seluler 'cellular telephone'; in casual speech people very often say HP (hapé, from English 'hand phone').; second word HP: English Wiktionary, HP (Indonesian) https://en.wiktionary.org/wiki/HP#Indonesian (2026-12-17)
     ms: ["telefon bimbit", "telefon bimbit"],  // Literally 'dangling-carried telephone': bimbit is to carry something hanging from the fingers.
     hi: ["मोबाइल", "moːbaːɪl"],  // Borrowed from English 'mobile (phone)'.
     bn: ["মোবাইল", "mobai̯l"],  // Borrowed from English 'mobile', a clipping of 'mobile phone'.
     ur: ["موبائل", "moːbaːjl"],  // Borrowed from English 'mobile'.
     de: ["Handy", "ˈhɛndi"],  // A pseudo-anglicism found only in German, usually explained from 'hand' (cf. Handfunktelefon); the formal word is Mobiltelefon.
     fr: ["portable", "pɔʁtabl"],  // Short for téléphone portable 'portable telephone'; Quebec says cellulaire, Switzerland natel, Belgium GSM.
-    it: ["cellulare", "tʃelluˈlaːre"],  // Short for telefono cellulare 'cellular telephone'; the diminutive telefonino is also common.
+    it: ["cellulare / telefonino", "tʃelluˈlaːre / telefoˈnino"],  // Short for telefono cellulare 'cellular telephone'; the diminutive telefonino is also common.; second word telefonino: Wiktionary (Italian) https://en.wiktionary.org/wiki/telefonino#Italian (2026-12-17)
     es: ["móvil", "ˈmoβil"],  // Short for teléfono móvil 'mobile telephone', the word used in Spain; Latin America says celular.
     es_mx: ["celular", "seluˈlaɾ"],  // Short for teléfono celular 'cellular telephone', the Latin American word.
     pt: ["telemóvel", "tɛlɛˈmɔvɛl"],  // Coined from tele- 'far' + móvel 'mobile'; the European Portuguese word, where Brazil says celular.
     pt_br: ["celular", "seluˈlaʁ"],  // Short for telefone celular 'cellular telephone'.
     ru: ["мобильник", "mɐˈbʲilʲnʲɪk"],  // Colloquial noun from мобильный 'mobile'; сотовый 'cellular' is a common alternative and the Russian Wikipedia title.
     ar: ["هاتف محمول", "haːtif maħmuːl"],  // Literally 'carried telephone'; regional words include جوال 'roamer' (Gulf), خلوي 'cellular' (Levant) and نقال 'portable' (Maghreb).
-    he: ["פלאפון", "ˈpelefon"],  // A genericized trademark of the operator Pelephone, a blend of פלא 'wonder' and טלפון 'telephone'; the formal term is טלפון סלולרי 'cellular telephone'.
+    he: ["פלאפון / נייד", "ˈpelefon / naˈjad"],  // A genericized trademark of the operator Pelephone, a blend of פלא 'wonder' and טלפון 'telephone'; the formal term is טלפון סלולרי 'cellular telephone'.; second word נייד: English Wiktionary, נייד (Hebrew) https://en.wiktionary.org/wiki/נייד#Hebrew (2026-12-17)
     tr: ["cep telefonu", "dʒep telefonu"],  // Literally 'pocket telephone', often just cep.
     sw: ["simu ya mkononi", "simu ja mkononi"],  // Literally 'telephone of the hand' (mkononi 'in the hand'); rununu is a coined synonym.
     tl: ["selpon", "ˈselpon"],  // Borrowed from English 'cell phone'.

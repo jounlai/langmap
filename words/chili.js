@@ -644,7 +644,7 @@ WORDS.chili = {
     fi: ["chilipippuri", "ˈtʃiliˌpipːuri"],  // chili + pippuri.
     hu: ["csilipaprika", "ˈtʃilipɒprikɒ"],  // csili + paprika.
     el: ["καυτερή πιπεριά", "kafteˈɾi pipeˈɾʝa"],  // Literally 'hot pepper'; μπούκοβο is the word for chili flakes.
-    nl: ["chilipeper", "ˈtʃiliˌpeːpər"],  // chili + peper.
+    nl: ["chilipeper / Spaanse peper", "ˈtʃiliˌpeːpər / ˌspaːnsə ˈpeːpər"],  // chili + peper.; second word Spaanse peper: Wiktionary (Dutch) https://en.wiktionary.org/wiki/Spaanse_peper#Dutch (2026-12-17)
     pl: ["chilli", "ˈtʂili"],  // From English chilli.
     uk: ["червоний перець", "tʃerˈwɔnei̯ ˈpɛretsʲ"],  // Literally 'red pepper', as Russian красный перец.
     da: ["chili", "ˈtɕiːli"],  // The everyday word; peber is the black-pepper word.

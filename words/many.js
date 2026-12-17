@@ -796,7 +796,7 @@ WORDS.many = {
     pdt: ["väl", "fɛːl"],  // Wiktionary (Plautdietsch) väl "many, much, a lot of" (translation table of many)
     peo: ["𐎱𐎽𐎢𐎺", "paruv"],  // Wiktionary (Old Persian) 𐎱𐎽𐎢𐎺 p-ru-u-v "much, many"; DiACL paru- (MANY)
     pi_edu: ["bahu", "bahu"],  // Wiktionary (Pali) bahu "much, many"; DiACL bahu- (MANY)
-    pl: ["wiele", "ˈvjɛlɛ"],  // Wiktionary wiele "many, much" /ˈvjɛ.lɛ/; IDS wiele; dużo (first listed)
+    pl: ["wiele / dużo", "ˈvjɛlɛ / ˈduʐɔ"],  // Wiktionary wiele "many, much" /ˈvjɛ.lɛ/; IDS wiele; dużo (first listed); second word dużo: Wiktionary (Polish) https://en.wiktionary.org/wiki/du%C5%BCo#Polish (2026-12-17)
     plg: ["halkote", "halkote"],  // IDS (lexibank ids) halkote (Pilagá, much, many)
     pmi: ["ʑɨ55mə53", "ʑɨ˥˥mə˥˧"],  // suntb (Sun 1991 TB lexicon; zh gloss checked) Taoba Pumi 多 ʑɨ⁵⁵mə⁵³; peirosst Pumi1 źɨ.55 mə.53
     ppl: ["miyak", "ˈmijak"],  // Davletshin Aztecan DB (Pipil) miyak 'mucho, muchos'; UA DB miyak 'many'

@@ -1249,6 +1249,10 @@ WORDS.sun = {
     mqy: "qalejaw",
     sxn: "qalejaw",
   },
+  family2: {
+    ja: "taiyang",
+    fa: "aftab",
+  },
   routes: {
     sohwl: {"color":"#2563eb","emoji":"☀️","en":"Proto-Indo-European *sóh₂wl̥ (sun, sol, солнце)","ja":"印欧祖語 *sóh₂wl̥ (sun, sol, солнце)","ko":"인도유럽 조어 *sóh₂wl̥ (sun, sol, солнце)","zh":"原始印欧语 *sóh₂wl̥ (sun, sol, солнце)","yue":"原始印歐語 *sóh₂wl̥ (sun, sol, солнце)","vi":"tiếng Ấn-Âu nguyên thủy *sóh₂wl̥ (sun, sol, солнце)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sóh₂wl̥ (sun, sol, солнце)","id":"Proto-Indo-Eropa *sóh₂wl̥ (sun, sol, солнце)","hi":"आदि-भारोपीय *sóh₂wl̥ (sun, sol, солнце)","de":"urindogermanisch *sóh₂wl̥ (sun, sol, солнце)","fr":"le proto-indo-européen *sóh₂wl̥ (sun, sol, солнце)","it":"il protoindoeuropeo *sóh₂wl̥ (sun, sol, солнце)","es":"el protoindoeuropeo *sóh₂wl̥ (sun, sol, солнце)","pt":"o proto-indo-europeu *sóh₂wl̥ (sun, sol, солнце)","ru":"праиндоевропейское *sóh₂wl̥ (sun, sol, солнце)","uk":"праіндоєвропейське *sóh₂wl̥ (sun, sol, солнце)","ar":"الهندو-أوروبية الأم *sóh₂wl̥ (sun، sol، солнце)","he":"הפרוטו-הודו-אירופית *sóh₂wl̥ (sun, sol, солнце)","sw":"Kihindi-Kiulaya asilia *sóh₂wl̥ (sun, sol, солнце)"},
     surya: {"color":"#d97706","emoji":"🪷","en":"Sanskrit सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","ja":"サンスクリット सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","ko":"산스크리트어 सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","zh":"梵语 सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","yue":"梵語 सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","vi":"tiếng Phạn सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","th":"ภาษาสันสกฤต सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","id":"bahasa Sanskerta सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","hi":"संस्कृत सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","de":"Sanskrit सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","fr":"le sanskrit सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","it":"il sanscrito सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","es":"el sánscrito सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","pt":"o sânscrito सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","ru":"санскритское सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","uk":"санскритське सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","ar":"السنسكريتية सूर्य sūrya (सूर्यः، सूरज، சூரியன்)","he":"הסנסקריט सूर्य sūrya (सूर्यः, सूरज, சூரியன்)","sw":"Kisanskriti सूर्य sūrya (सूर्यः, सूरज, சூரியன்)"},
@@ -1414,7 +1418,7 @@ WORDS.sun = {
       es_ve: ["sol", "sol"],
       ca_va: ["sol", "sɔl"],
     asu: ["izuva", "izuva"],
-    ja: ["日", "çi"],
+    ja: ["日 / 太陽", "çi / taijoː"],  // second word 太陽: デジタル大辞泉 / 精選版 日本国語大辞典 (kotobank) https://kotobank.jp/word/%E5%A4%AA%E9%99%BD-92128 (2026-12-17)
     ja_osa: ["日", "çi"],
     ja_aom: ["日", "çi"],
     ja_oki: ["てぃーだ", "tiːda"],
@@ -1437,7 +1441,7 @@ WORDS.sun = {
     vi: ["mặt trời", "mat˧˨ʔ tɕɤːj˨˩"],
     vi_c: ["mặt trời", "mak˧˩ ʈɤːj˦˨"],
     vi_s: ["mặt trời", "mak˨˩ ʈɤːj˨˩"],
-    th: ["ดวงอาทิตย์", "duaŋ˧ʔaː˧tʰit˦˥"],
+    th: ["ดวงอาทิตย์ / พระอาทิตย์", "duaŋ˧ʔaː˧tʰit˦˥ / pʰra˦˥ʔaː˧tʰit˦˥"],  // second word พระอาทิตย์: English Wiktionary, อาทิตย์ (Thai) https://en.wiktionary.org/wiki/อาทิตย์#Thai (2026-12-17)
     id: ["matahari", "mataˈhari"],
     ms: ["matahari", "mataˈhari"],
     hi: ["सूरज", "suːɾədʒ"],
@@ -1470,7 +1474,7 @@ WORDS.sun = {
     ar: ["شمس", "ʃams"],
     he: ["שמש", "ˈʃemeʃ"],
     tr: ["güneş", "ɟyˈneʃ"],
-    fa: ["خورشید", "xoɾˈʃiːd"],
+    fa: ["خورشید / آفتاب", "xoɾˈʃiːd / ɒːfˈtɒːb"],  // second word آفتاب: English Wiktionary, آفتاب (Persian) https://en.wiktionary.org/wiki/آفتاب#Persian (2026-12-17)
     jpr: ["חורשיד", "xorʃiːd"],
     prs: ["خورشید", "xuɾʃeːd"],
     trm: ["sä̃", "sæ̃"],

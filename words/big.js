@@ -892,7 +892,7 @@ WORDS.big = {
     ewo: ["nen", "nen"],  // lexibank grollemundbantu A72a.
     fa: ["بزرگ", "bozoɾɡ"],  // Wiktionary; NorthEuraLex; IE-CoR.
     fa_clas: ["بزرگ", "buzurɡ"],  // Wiktionary.
-    fi: ["suuri", "ˈsuːri"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.
+    fi: ["suuri / iso", "ˈsuːri / ˈiso"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.; second word iso: Wiktionary (Finnish) https://en.wiktionary.org/wiki/iso#Finnish (2026-12-17)
     fj: ["levu", "leβu"],  // ABVD.
     fo: ["stórur", "ˈstɔuːɹʊɹ"],  // Wiktionary (+lexibank).
     fr: ["grand", "ɡʁɑ̃"],  // Wiktionary (+lexibank).
@@ -1250,7 +1250,7 @@ WORDS.big = {
     uz: ["katta", "katˈta"],  // Wiktionary + ABVD.
     vec: ["grando", "ˈɡrando"],  // Wiktionary trans + Saenko.
     vep: ["sur'", "surʲ"],  // NorthEuraLex + Wiktionary.
-    vi: ["lớn", "ləːn˧˥"],  // Wiktionary.
+    vi: ["lớn / to", "ləːn˧˥ / tɔ˧"],  // Wiktionary.; second word to: vi.wiktionary 'to' https://vi.wiktionary.org/wiki/to (2026-12-17)
     vi_c: ["lớn", "ləːŋ˨˦"],  // Wiktionary.
     vi_han: ["大", "ɗaːj˨˩˨"],  // Wiktionary 大 (Vietnamese).
     vi_nom: ["𡘯", "ləːn˧˥"],  // Wiktionary.

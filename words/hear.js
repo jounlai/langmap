@@ -983,7 +983,7 @@ WORDS.hear = {
     tok: ["kute", "ˈkute"],  // Wiktionary.
     tpi: ["harim", "harim"],  // Wiktionary.
     tpn: ["endub", "eˈnuβ"],  // Wiktionary.
-    tr: ["işitmek", "iʃitˈmec"],  // Wiktionary + NorthEuraLex.
+    tr: ["işitmek / duymak", "iʃitˈmec / dujˈmak"],  // Wiktionary + NorthEuraLex.; second word duymak: Wiktionary (Turkish) https://en.wiktionary.org/wiki/duymak#Turkish (2026-12-17)
     ts: ["ku twa", "ku twa"],  // en.wiktionary twa (Tsonga); grollemund S53.
     tsg: ["magdungug", "maɡduŋuɡ"],  // ABVD (lexibank abvd).
     tsu: ["tmalʉ", "tmalɨ"],  // ABVD Philippines (lexibank abvdphilippines); ACD (lexibank acd, Blust & Trussel).
@@ -1022,11 +1022,11 @@ WORDS.hear = {
     ykg: ["мөри-", "møri"],  // NorthEuraLex.
     yo: ["gbọ́", "ɡbɔ́"],  // en.wiktionary gbọ (Yoruba).
     yrk: ["намдӑсь", "namdəsʲ"],  // NorthEuraLex.
-    yue: ["聽見", "tʰɛːŋ˥ kiːn˧"],  // Wiktionary 聽見.
+    yue: ["聽見 / 聽到", "tʰɛːŋ˥ kiːn˧ / tʰɛːŋ˥ tou˧˥"],  // Wiktionary 聽見.; second word 聽到: 粵典 words.hk (entry 聽見) https://words.hk/zidin/%E8%81%BD%E8%A6%8B (2026-12-17)
     yur: ["koʼmoyokʼ", "kɔʔmɔjɔkʼ"],  // Wiktionary.
-    zh: ["听见", "tʰiŋ˥ tɕjɛn˥˩"],  // Wiktionary 聽見.
+    zh: ["听见 / 听到", "tʰiŋ˥ tɕjɛn˥˩ / tʰiŋ˥ tɑʊ˥˩"],  // Wiktionary 聽見.; second word 听到: CC-CEDICT (MDBG) https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%90%AC%E5%88%B0 (2026-12-17)
     zh_tang: ["聞", "mun"],  // Wiktionary Middle Chinese (Pulleyblank).
-    zh_tw: ["聽見", "tʰiŋ˥ tɕjɛn˥˩"],  // Wiktionary 聽見.
+    zh_tw: ["聽見 / 聽到", "tʰiŋ˥ tɕjɛn˥˩ / tʰiŋ˥ tɑʊ̯˥˩"],  // Wiktionary 聽見.; second word 聽到: CC-CEDICT (MDBG), traditional form 聽到 https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%90%AC%E5%88%B0 (2026-12-17)
     zh_wenyan_edu: ["聞", "mɐn˨˩"],  // Wiktionary (Cantonese reading).
     zu: ["ukuzwa", "ukuzwa"],  // en.wiktionary zwa (Zulu); grollemundbantu S42.
     kr: ["fantə", "fantə"],  // WOLD (lexibank).

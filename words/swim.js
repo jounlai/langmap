@@ -701,7 +701,7 @@ WORDS.swim = {
     kl: ["naluppoq", "nalupːoq"],  // Wiktionary (en) translation table + NorthEuraLex.
     km: ["ហែល", "hael"],  // Wiktionary.
     kn: ["ಈಜು", "iːdʒu"],  // Wiktionary; NorthEuraLex.
-    ko: ["헤엄치다", "heʌmtɕʰida"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.
+    ko: ["헤엄치다 / 수영하다", "heʌmtɕʰida / sujʌŋhada"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.; second word 수영하다: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EC%88%98%EC%98%81%ED%95%98%EB%8B%A4 (2026-12-17)
     kos: ["kofkof", "kofkof"],  // ABVD.
     kpv: ["уявны", "ˈujavnɨ"],  // NorthEuraLex + IDS + UraLex.
     krc: ["джюзерге", "dʒyzerˈɡe"],  // Wiktionary.

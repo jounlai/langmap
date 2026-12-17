@@ -602,6 +602,9 @@ WORDS.skin = {
     pal: "pawastam",
     egy: "plain",
   },
+  family2: {
+    tr: "teri",
+  },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
     kewhtis: {"color":"#d97706","emoji":"🖐️","en":"Proto-Indo-European *kéwHtis (Haut, hud, huid)","ja":"インド・ヨーロッパ祖語 *kéwHtis (Haut, hud, huid)","ko":"인도유럽 조어 *kéwHtis (Haut, hud, huid)","zh":"原始印欧语 *kéwHtis (Haut, hud, huid)","yue":"原始印歐語 *kéwHtis (Haut, hud, huid)","vi":"tiếng Ấn-Âu nguyên thủy *kéwHtis (Haut, hud, huid)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kéwHtis (Haut, hud, huid)","id":"Proto-Indo-Eropa *kéwHtis (Haut, hud, huid)","hi":"आदि-भारोपीय *kéwHtis (Haut, hud, huid)","de":"urindogermanisch *kéwHtis (Haut, hud, huid)","fr":"le proto-indo-européen *kéwHtis (Haut, hud, huid)","it":"il protoindoeuropeo *kéwHtis (Haut, hud, huid)","es":"el protoindoeuropeo *kéwHtis (Haut, hud, huid)","pt":"o proto-indo-europeu *kéwHtis (Haut, hud, huid)","ru":"праиндоевропейское *kéwHtis (Haut, hud, huid)","uk":"праіндоєвропейське *kéwHtis (Haut, hud, huid)","ar":"الهندية الأوروبية الأم *kéwHtis (Haut، hud، huid)","he":"הפרוטו-הודו-אירופית *kéwHtis (Haut, hud, huid)","sw":"Kihindi-Ulaya asilia *kéwHtis (Haut, hud, huid)"},
@@ -853,7 +856,7 @@ WORDS.skin = {
     kmc: ["pi212", "pi˨˩˨"],  // ABVD (lexibank/abvd CLDF).
     kmh: ["wak", "wak"],  // lexibank transnewguineaorg.
     kn: ["ಚರ್ಮ", "tʃaɾma"],  // Wiktionary; NorthEuraLex.
-    ko: ["살갗", "salk͈at̚"],  // Wiktionary (en) translation table + NorthEuraLex.
+    ko: ["살갗 / 피부", "salk͈at̚ / pʰibu"],  // Wiktionary (en) translation table + NorthEuraLex.; second word 피부: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%ED%94%BC%EB%B6%80 (2026-12-17)
     ko_hg: ["살갗", "salɡat̚"],  // Robbeets et al. triangulation (Hamgyong) + 우리말샘 (opendict.korean.go.kr).
     koi: ["кучик", "kutɕik"],  // NorthEuraLex + uralex.
     kos: ["kolo", "kolo"],  // ABVD (lexibank abvd).
@@ -1057,7 +1060,7 @@ WORDS.skin = {
     tok: ["selo", "ˈselo"],  // Wiktionary.
     tpi: ["skin", "skin"],  // Wiktionary.
     tpn: ["pira", "ˈpiɾa"],  // Wiktionary.
-    tr: ["cilt", "dʒilt"],  // Wiktionary + NEL cilt [d͡ʒilt] (human skin; deri = hide/leather).
+    tr: ["cilt / deri", "dʒilt / deˈɾi"],  // Wiktionary + NEL cilt [d͡ʒilt] (human skin; deri = hide/leather).; second word deri: Wiktionary (Turkish) https://en.wiktionary.org/wiki/deri#Turkish (2026-12-17)
     trv: ["qraqil", "qɾaqil"],  // ABVD Philippines (lexibank abvdphilippines).
     ts: ["nhlonge", "n̥ɬoŋɡe"],  // grollemundbantu S53_Tsonga.
     tsi: ["anaas", "anaːs"],  // lexibank IDS + johanssonsoundsymbolic.

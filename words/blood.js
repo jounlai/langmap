@@ -1594,7 +1594,7 @@ WORDS.blood = {
     to: ["toto", "toto"],
     pau: ["rasech", "ɾaˈsəʔ"],
     sd: ["رت", "rət"],
-    pa: ["ਲਹੂ", "ləuː˥˩"],
+    pa: ["ਲਹੂ / ਖ਼ੂਨ", "ləuː˥˩ / xuːn"],  // second word ਖ਼ੂਨ: English Wiktionary, ਖ਼ੂਨ (Punjabi) https://en.wiktionary.org/wiki/ਖ਼ੂਨ#Punjabi (2026-12-17)
     pnb: ["لہو", "ləɦuː"],
     ne: ["रगत", "rʌɡʌt"],
     dty: ["रगत", "rəɡət"],

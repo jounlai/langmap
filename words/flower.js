@@ -664,6 +664,9 @@ WORDS.flower = {
     ko_bus: "plain",
     ko_jl: "plain",
   },
+  family2: {
+    ku: "gul",
+  },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
     blomo: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *blōmô (Blume, bloem, blóm)","ja":"ゲルマン祖語 *blōmô (Blume, bloem, blóm)","ko":"게르만 조어 *blōmô (Blume, bloem, blóm)","zh":"原始日耳曼语 *blōmô (Blume, bloem, blóm)","yue":"原始日耳曼語 *blōmô (Blume, bloem, blóm)","vi":"tiếng German nguyên thủy *blōmô (Blume, bloem, blóm)","th":"ภาษาเจอร์แมนิกดั้งเดิม *blōmô (Blume, bloem, blóm)","id":"Proto-Jermanik *blōmô (Blume, bloem, blóm)","hi":"आदि-जर्मेनिक *blōmô (Blume, bloem, blóm)","de":"urgermanisch *blōmô (Blume, bloem, blóm)","fr":"le proto-germanique *blōmô (Blume, bloem, blóm)","it":"il protogermanico *blōmô (Blume, bloem, blóm)","es":"el protogermánico *blōmô (Blume, bloem, blóm)","pt":"o protogermânico *blōmô (Blume, bloem, blóm)","ru":"прагерманское *blōmô (Blume, bloem, blóm)","uk":"прагерманське *blōmô (Blume, bloem, blóm)","ar":"الجرمانية الأم *blōmô (Blume، bloem، blóm)","he":"הפרוטו-גרמאנית *blōmô (Blume, bloem, blóm)","sw":"Kijerumani asilia *blōmô (Blume, bloem, blóm)"},
@@ -1222,7 +1225,7 @@ WORDS.flower = {
     zu: ["imbali", "imbali"],  // en.Wiktionary imbali "flower, blossom" /ímbaːli/ (tones/length dropped as row); en.Wiktionary English translation table imbali
     cs: ["květina", "ˈkvjɛcɪna"],  // en.Wiktionary Czech entry květina [ˈkvjɛcɪna] 'flowering plant', derived from květ (Proto-Slavic *květъ); NorthEuraLex flower = květina; květ [ˈkvjɛt] is the blossom itself
     ug: ["گۈل", "ɡyl"],  // en.Wiktionary Uyghur گۈل 'flower' /ɡyl/ (< Classical Persian گل); en.Wiktionary flower translations (گۈل, چېچەك)
-    ku: ["kulîlk", "kʊˈliːlk"],  // en.Wiktionary Northern Kurdish kulîlk 'flower' /kʊˈliːlk/; en.Wiktionary flower translations (gul, kulîlk); NorthEuraLex kulînk
+    ku: ["kulîlk / gul", "kʊˈliːlk / ɡʊl"],  // en.Wiktionary Northern Kurdish kulîlk 'flower' /kʊˈliːlk/; en.Wiktionary flower translations (gul, kulîlk); NorthEuraLex kulînk; second word gul: English Wiktionary, gul (Northern Kurdish) https://en.wiktionary.org/wiki/gul#Northern_Kurdish (2026-12-17)
     tk: ["gül", "ɡyl"],  // en.Wiktionary Turkmen gül 'flower' (borrowed from Classical Persian گل); en.Wiktionary flower translations (Turkmen gül)
     uz: ["gul", "ɡul"],  // en.Wiktionary Uzbek gul 'flower' /ɡʊl/ (< Classical Persian گل); en.Wiktionary flower translations (chechak, gul); NorthEuraLex Uzbek 'flower' gul
     mga: ["bláth", "blaːθ"],  // eDIL, bláth "bláth … (a) flower, blossom: in cróib n-arggait fua b. ḟind 'with white blossoms', Imr. Brain 2" https://dil.ie/6086; IPA: Regular orthography (á = aː, final th = θ as in the row's gáeth ɡaːiθ)

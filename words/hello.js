@@ -1248,7 +1248,7 @@ WORDS.hello = {
     th: ["สวัสดี", "sa˨˩wat˨˩diː˧"],
     id: ["halo", "ˈhalo"],
     ms: ["hai", "hai"],
-    hi: ["नमस्ते", "nəməsteː"],
+    hi: ["नमस्ते / नमस्कार", "nəməsteː / nəməskaːɾ"],  // second word नमस्कार: English Wiktionary, नमस्कार (Hindi) https://en.wiktionary.org/wiki/नमस्कार#Hindi (2026-12-17)
     hns: ["namaste", "nəməste"],
     sa_edu: ["नमस्कारः", "nɐmɐskaːɾɐh"],
     sa: ["नमस्ते", "nɐmɐsteː"],

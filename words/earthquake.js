@@ -798,7 +798,7 @@ WORDS.earthquake = {
     gu: ["ભૂકંપ", "bʱukəmp"],  // Built on the word for earth or land.
     haw: ["ōlaʻi", "oːlaʔi"],
     he: ["רעידת אדמה", "reidat adaˈma"],  // Built on the word for earth or land.
-    hi: ["भूकंप", "bʱuːkəmp"],  // Built on the word for earth or land.
+    hi: ["भूकंप / भूचाल", "bʱuːkəmp / bʱuːtʃaːl"],  // Built on the word for earth or land.; second word भूचाल: English Wiktionary, भूचाल (Hindi) https://en.wiktionary.org/wiki/भूचाल#Hindi (2026-12-17)
     hil: ["linog", "ˈlinoɡ"],
     ht: ["tranblemanntè", "tɣãblemãntɛ"],  // Built on the word for earth or land.
     hu: ["földrengés", "ˈføldrɛŋɡeːʃ"],  // Built on the word for earth or land.
@@ -846,7 +846,7 @@ WORDS.earthquake = {
     pam: ["ayun", "əˈjun"],
     pap: ["temblor", "temblor"],  // A word for shaking, with no earth in it.
     pl: ["trzęsienie ziemi", "tʂɛ̃ˈɕɛɲɛ ˈʑɛmi"],  // Built on the word for earth or land.
-    pt: ["sismo", "ˈsiʒmu"],  // A word for shaking, with no earth in it.
+    pt: ["sismo / terramoto", "ˈsiʒmu / tɨʁɐˈmɔtu"],  // A word for shaking, with no earth in it.; second word terramoto: Wiktionary citing Priberam / Aulete https://en.wiktionary.org/wiki/terramoto#Portuguese (2026-12-17)
     rgn: ["taramòt", "taraˈmɔt"],  // Built on the word for earth or land.
     rhg: ["búsal", "busal"],
     ro: ["cutremur", "kuˈtremur"],  // A word for shaking, with no earth in it.

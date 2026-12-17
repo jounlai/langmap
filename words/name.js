@@ -1252,6 +1252,10 @@ WORDS.name = {
     mqy: "ngajan",
     sxn: "ngajan",
   },
+  family2: {
+    fa: "ism",
+    tr: "ism",
+  },
   routes: {
     nomn: {"color":"#2563eb","emoji":"📛","en":"Proto-Indo-European *h₁nómn̥ (name, nōmen, имя)","ja":"印欧祖語 *h₁nómn̥ (name, nōmen, имя)","ko":"인도유럽 조어 *h₁nómn̥ (name, nōmen, имя)","zh":"原始印欧语 *h₁nómn̥ (name, nōmen, имя)","yue":"原始印歐語 *h₁nómn̥ (name, nōmen, имя)","vi":"tiếng Ấn-Âu nguyên thủy *h₁nómn̥ (name, nōmen, имя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁nómn̥ (name, nōmen, имя)","id":"Proto-Indo-Eropa *h₁nómn̥ (name, nōmen, имя)","hi":"आदि-भारोपीय *h₁nómn̥ (name, nōmen, имя)","de":"urindogermanisch *h₁nómn̥ (name, nōmen, имя)","fr":"le proto-indo-européen *h₁nómn̥ (name, nōmen, имя)","it":"il protoindoeuropeo *h₁nómn̥ (name, nōmen, имя)","es":"el protoindoeuropeo *h₁nómn̥ (name, nōmen, имя)","pt":"o proto-indo-europeu *h₁nómn̥ (name, nōmen, имя)","ru":"праиндоевропейское *h₁nómn̥ (name, nōmen, имя)","uk":"праіндоєвропейське *h₁nómn̥ (name, nōmen, имя)","ar":"الهندو-أوروبية الأم *h₁nómn̥ (name، nōmen، имя)","he":"הפרוטו-הודו-אירופית *h₁nómn̥ (name, nōmen, имя)","sw":"Kihindi-Kiulaya asilia *h₁nómn̥ (name, nōmen, имя)"},
     namab: {"color":"#d97706","emoji":"🪷","en":"Sanskrit नामन् nā́man (nama, namo)","ja":"サンスクリット नामन् nā́man (nama, namo)","ko":"산스크리트어 नामन् nā́man (nama, namo)","zh":"梵语 नामन् nā́man (nama, namo)","yue":"梵語 नामन् nā́man (nama, namo)","vi":"tiếng Phạn नामन् nā́man (nama, namo)","th":"ภาษาสันสกฤต नामन् nā́man (nama, namo)","id":"bahasa Sanskerta नामन् nā́man (nama, namo)","hi":"संस्कृत नामन् nā́man (nama, namo)","de":"Sanskrit नामन् nā́man (nama, namo)","fr":"le sanskrit नामन् nā́man (nama, namo)","it":"il sanscrito नामन् nā́man (nama, namo)","es":"el sánscrito नामन् nā́man (nama, namo)","pt":"o sânscrito नामन् nā́man (nama, namo)","ru":"санскритское नामन् nā́man (nama, namo)","uk":"санскритське नामन् nā́man (nama, namo)","ar":"السنسكريتية नामन् nā́man (nama، namo)","he":"הסנסקריט नामन् nā́man (nama, namo)","sw":"Kisanskriti नामन् nā́man (nama, namo)"},
@@ -1452,8 +1456,8 @@ WORDS.name = {
       ar_qur: ["اسم", "ism"],
       ar: ["اسم", "ism"],
       he: ["שם", "ʃem"],
-      tr: ["ad", "ad"],
-      fa: ["نام", "nɒːm"],
+      tr: ["ad / isim", "ad / iˈsim"],  // second word isim: Wiktionary (Turkish) https://en.wiktionary.org/wiki/isim#Turkish (2026-12-17)
+      fa: ["نام / اسم", "nɒːm / esm"],  // second word اسم: English Wiktionary, اسم (Persian), regional synonyms table https://en.wiktionary.org/wiki/اسم#Persian (2026-12-17)
       jpr: ["נאם", "nɒːm"],
       prs: ["نام", "nɑːm"],
       trm: ["nåm", "nɔm"],

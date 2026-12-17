@@ -1277,7 +1277,7 @@ WORDS.egg = {
     ja_hak: ["卵", "tamaɡo"],
     ja_kyo: ["卵", "tamaɡo"],
     ja_hir: ["卵", "tamaɡo"],
-    ko: ["달걀", "talɡjal"],
+    ko: ["달걀 / 계란", "talɡjal / kjeɾan"],  // second word 계란: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EA%B3%84%EB%9E%80 (2026-12-17)
     ko_kp: ["닭알", "talɡal"],
     ko_bus: ["달걀", "talɡjal"],
     ko_jeju: ["독새기", "toksɛɡi"],

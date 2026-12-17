@@ -956,7 +956,7 @@ WORDS.saturday = {
     bs: ["subota", "ˈsubota"],
     fa: ["شنبه", "ʃæmˈbe"],
     prs: ["شنبه", "ʃambe"],
-    yue: ["星期六", "sɪŋ˥ kʰei˨˩ lʊk˨"],
+    yue: ["星期六 / 禮拜六", "sɪŋ˥ kʰei˨˩ lʊk˨ / lɐi˩˧ paːi˧ lʊk˨"],  // second word 禮拜六: 粵典 words.hk https://words.hk/zidin/%E7%A6%AE%E6%8B%9C%E5%85%AD (2026-12-17)
     yue_ts: ["礼拜六", "lai˨˩ pai˧˧ lɵk˧˨"],
     hak_tw: ["禮拜六", "li˨˦ pai˥˥ liuk˨"],
     cdo: ["礼拜六", "lɛ˧˧ pai˨˩˧ løyʔ˥"],

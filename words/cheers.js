@@ -386,7 +386,7 @@ WORDS.cheers = {
     lb: ["prost", "pʁost"],  // Like German prost, from Latin prōsit 'may it do (you) good'.
     de: ["prost", "pʁoːst"],  // Prost is short for Latin prosit 'may it do (you) good'; the formal toast is zum Wohl 'to (your) well-being'.
     fr: ["santé", "sɑ̃te"],  // Short for à votre santé 'to your health'; tchin-tchin, imitating the clink, is also common.
-    it: ["cin cin", "tʃin tʃin"],  // Cin cin came from Chinese Pidgin English chin-chin, a greeting; salute 'health' is also said.
+    it: ["cin cin / salute", "tʃin tʃin / saˈlute"],  // Cin cin came from Chinese Pidgin English chin-chin, a greeting; salute 'health' is also said.; second word salute: Wiktionary (Italian) https://en.wiktionary.org/wiki/salute#Italian (2026-12-17)
     es: ["salud", "saˈluð"],  // ¡Salud! means 'health!' and is also what Spanish speakers say after a sneeze.
     pt: ["saúde", "sɐˈudɨ"],  // Saúde means 'health'.
     pt_br: ["saúde", "saˈudʒi"],  // Saúde means 'health'.

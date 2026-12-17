@@ -1021,6 +1021,11 @@ WORDS.husband = {
     crk: "man",
     pal: "fsautar",
   },
+  family2: {
+    no: "man",
+    nn: "man",
+    es: "spouse",
+  },
   routes: {
     man: {"color":"#2563eb","emoji":"👨","en":"the same word as man","ja":"「男」と同じ語","ko":"'남자'와 같은 낱말","zh":"与“男人”同一个词","yue":"同「男人」同一個詞","vi":"cùng một từ với 'đàn ông'","th":"คำเดียวกับ 'ผู้ชาย'","id":"kata yang sama dengan 'laki-laki'","hi":"'आदमी' वाला ही शब्द","de":"dasselbe Wort wie Mann","fr":"le même mot qu'homme","it":"la stessa parola di uomo","es":"la misma palabra que hombre","pt":"a mesma palavra que homem","ru":"то же слово, что «мужчина»","uk":"те саме слово, що «чоловік (мужчина)»","ar":"الكلمة نفسها لـ«رجل»","he":"אותה מילה כמו „גבר”","sw":"neno lile lile la 'mwanamume'"},
     spouse: {"color":"#0891b2","emoji":"💞","en":"the same word as wife","ja":"「妻」と同じ語","ko":"'아내'와 같은 낱말","zh":"与“妻子”同一个词","yue":"同「老婆」同一個詞","vi":"cùng một từ với 'vợ'","th":"คำเดียวกับ 'ภรรยา'","id":"kata yang sama dengan 'istri'","hi":"'पत्नी' वाला ही शब्द","de":"dasselbe Wort wie Ehefrau","fr":"le même mot qu'épouse","it":"la stessa parola di moglie","es":"la misma palabra que esposa","pt":"a mesma palavra que esposa","ru":"то же слово, что «жена»","uk":"те саме слово, що «дружина»","ar":"الكلمة نفسها لـ«زوجة»","he":"אותה מילה כמו „אישה (רעיה)”","sw":"neno lile lile la 'mke'"},
@@ -1080,7 +1085,7 @@ WORDS.husband = {
     de: ["Mann", "man"],
     fr: ["mari", "maʁi"],
     it: ["marito", "maˈrito"],
-    es: ["marido", "maˈɾido"],
+    es: ["marido / esposo", "maˈɾido / esˈposo"],  // second word esposo: Wiktionary (Spanish) https://en.wiktionary.org/wiki/esposo#Spanish (2026-12-17)
     pt: ["marido", "maˈɾidu"],  // From Latin marītus, from mās 'male'.
     ru: ["муж", "muʂ"],
     tr: ["koca", "koˈdʒa"],
@@ -1105,13 +1110,13 @@ WORDS.husband = {
     lo: ["ຜົວ", "pʰuːə̯˩˧"],
     am: ["ባል", "bal"],  // Also 'master'; from Proto-Semitic *baʕl-.
     fi: ["mies", "ˈmie̯s"],
-    el: ["σύζυγος", "ˈsiziɣos"],  // σύζυγος is the common-gender word for spouse, the same word as this row's wife; everyday speech also says ο άντρας μου 'my man'.
+    el: ["σύζυγος / άνδρας", "ˈsiziɣos / ˈanðɾas"],  // σύζυγος is the common-gender word for spouse, the same word as this row's wife; everyday speech also says ο άντρας μου 'my man'.; second word άνδρας: Wiktionary (Greek) https://en.wiktionary.org/wiki/%CE%AC%CE%BD%CF%84%CF%81%CE%B1%CF%82#Greek (2026-12-17)
     nl: ["man", "mɑn"],
     pl: ["mąż", "mɔw̃ʂ"],
     szl: ["ślubny", "ˈɕlubnɪ"],
     uk: ["чоловік", "tʃɔɫɔˈʋʲik"],
     sv: ["man", "man"],
-    no: ["ektemann", "ˈɛktəmɑn"],
+    no: ["ektemann / mann", "ˈɛktəmɑn / mɑnː"],  // second word mann: Wiktionary citing Bokmålsordboka / NAOB https://en.wiktionary.org/wiki/mann#Norwegian_Bokm%C3%A5l (2026-12-17)
     da: ["mand", "manˀ"],
     ro: ["soț", "sots"],
     ga: ["fear", "fʲaɾˠ"],
@@ -1185,7 +1190,7 @@ WORDS.husband = {
     yrl: ["mena", "ˈmẽna"],  // The word for man is apigawa (Wiktionary).
     as: ["স্বামী", "sɑmi"],
     or: ["ସ୍ୱାମୀ", "swami"],
-    nn: ["ektemann", "ˈɛktəmɑn"],
+    nn: ["ektemann / mann", "ˈɛktəmɑn / mɑnː"],  // second word mann: Wiktionary citing Nynorskordboka https://en.wiktionary.org/wiki/mann#Norwegian_Nynorsk (2026-12-17)
     fo: ["maður", "ˈmɛaːvʊɹ"],
     sc: ["maridu", "maˈridu"],  // From Latin marītus.
     la: ["vir", "wɪr"],

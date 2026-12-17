@@ -677,7 +677,7 @@ WORDS.uncle = {
     bew: ["enciʼ", "ənˈtɕiʔ"],
     bg: ["чичо", "ˈtʃitʃo̟"],  // Father's brother; mother's brother is вуйчо.
     bi: ["angkel", "anɡkel"],
-    bn: ["চাচা", "tʃatʃa"],  // Father's brother; mother's brother is মামা.
+    bn: ["চাচা / কাকা", "tʃatʃa / kaka"],  // Father's brother; mother's brother is মামা.; second word কাকা: English Wiktionary, কাকা (Bengali) https://en.wiktionary.org/wiki/কাকা#Bengali (2026-12-17)
     br: ["eontr", "ˈẽwntʁ"],
     ca: ["tio", "ˈtiu"],
     cab: ["iyawürite", "iˈjawɨɾite"],

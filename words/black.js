@@ -1265,7 +1265,7 @@ WORDS.black = {
     // --- UI languages -------------------------------------------------
     en: ["black", "blæk"],
     ja: ["黒い", "kɯɾoi"],
-    ko: ["까맣다", "k͈amatʰa"],
+    ko: ["까맣다 / 검다", "k͈amatʰa / kʌmt͈a"],  // second word 검다: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EA%B2%80%EB%8B%A4 (2026-12-17)
     zh: ["黑", "xei˥"],
     yue: ["黑", "hɐk˥"],
     vi: ["đen", "ɗɛn˧"],

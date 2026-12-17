@@ -1431,7 +1431,7 @@ WORDS.bear = {
     bg: ["мечка", "ˈmɛtʃkɐ"],  // was ["мечка", "ˈmɛtʃka"] (vi dialect rules 2026-10-06) Route by resemblance to the neighbouring forms (sgs(meška)); no etymology of its own.
     mk: ["мечка", "ˈmɛtʃka"],  // Baltic: "the shaggy one". Route by resemblance to the neighbouring forms (sgs(meška)); no etymology of its own.
     prg: ["clokis", "ˈklokis"],
-    lt: ["lokys", "loːˈkʲiːs"],
+    lt: ["lokys / meška", "loːˈkʲiːs / mʲɛʃˈkɐ"],  // second word meška: Wiktionary (Lithuanian) https://en.wiktionary.org/wiki/me%C5%A1ka#Lithuanian (2026-12-17)
     lv: ["lācis", "ˈlaːtsis"],
 
     // --- Romance: ursus everywhere, articles and all ------------------

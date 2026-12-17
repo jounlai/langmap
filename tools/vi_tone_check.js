@@ -36,6 +36,8 @@ const ALLOW = {
   'butterfly:vi_nom': '𧊉 spells the single syllable bướm of vi bươm bướm',
   'computer:vi_nom': '盤倂 bàn tính, the older word (abacus, reckoning board), kept for the Nôm row instead of the modern máy tính',
   'bread:vi_nom': '餅西 bánh tây, the older Nôm-era word for Western bread; vi has bánh mì',
+  'big:vi_nom': '𡘯 spells lớn, the first word of vi lớn / to (second word added 2026-12-17)',
+  'small:vi_nom': '𡮈 spells nhỏ, the first word of vi nhỏ / bé (second word added 2026-12-17)',
   'sushi:vi_nom': '𩻐 mắm, the fermented-fish counterpart chosen for the Nôm row; vi has the loan sushi',
 };
 

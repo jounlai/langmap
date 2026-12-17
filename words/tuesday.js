@@ -956,7 +956,7 @@ WORDS.tuesday = {
     pt_br: ["terça-feira", "teʁsɐˈfejɾɐ"],
     zh: ["星期二", "ɕiŋ˥ tɕʰi˥ ɚ˥˩"],  // 星期 'week' + 二 'two'.
     zh_tw: ["星期二", "ɕiŋ˥ tɕʰi˧˥ ɚ˥˩"],  // 星期 'week' + 二 'two'.
-    yue: ["星期二", "sɪŋ˥ kʰei˨˩ jiː˨"],  // 星期 'week' + 二 'two'.
+    yue: ["星期二 / 禮拜二", "sɪŋ˥ kʰei˨˩ jiː˨ / lɐi˩˧ paːi˧ jiː˨"],  // 星期 'week' + 二 'two'.; second word 禮拜二: 粵典 words.hk https://words.hk/zidin/%E7%A6%AE%E6%8B%9C%E4%BA%8C (2026-12-17)
     es_cr: ["martes", "ˈmaɾtes"],
     es_hn: ["martes", "ˈmaɾtes"],
     es_ni: ["martes", "ˈmaɾtes"],

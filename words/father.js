@@ -1257,6 +1257,11 @@ WORDS.father = {
     mqy: "amax",
     sxn: "amax",
   },
+  family2: {
+    mi: "papa",
+    ms: "bapa",
+    id: "bapa",
+  },
   routes: {
     pter: {"color":"#2563eb","emoji":"👨","en":"Proto-Indo-European *ph₂tḗr (father, padre, pitā)","ja":"印欧祖語 *ph₂tḗr (father, padre, pitā)","ko":"인도유럽 조어 *ph₂tḗr (father, padre, pitā)","zh":"原始印欧语 *ph₂tḗr (father, padre, pitā)","yue":"原始印歐語 *ph₂tḗr (father, padre, pitā)","vi":"tiếng Ấn-Âu nguyên thủy *ph₂tḗr (father, padre, pitā)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ph₂tḗr (father, padre, pitā)","id":"Proto-Indo-Eropa *ph₂tḗr (father, padre, pitā)","hi":"आदि-हिंद-यूरोपीय *ph₂tḗr (father, padre, pitā)","de":"urindogermanisch *ph₂tḗr (father, padre, pitā)","fr":"le proto-indo-européen *ph₂tḗr (father, padre, pitā)","it":"il protoindoeuropeo *ph₂tḗr (father, padre, pitā)","es":"el protoindoeuropeo *ph₂tḗr (father, padre, pitā)","pt":"o proto-indo-europeu *ph₂tḗr (father, padre, pitā)","ru":"праиндоевропейское *ph₂tḗr (father, padre, pitā)","uk":"праіндоєвропейське *ph₂tḗr (father, padre, pitā)","ar":"الهندية الأوروبية الأم *ph₂tḗr (father، padre، pitā)","he":"הפרוטו-הודו-אירופית *ph₂tḗr (father, padre, pitā)","sw":"Kihindi-Kiulaya asilia *ph₂tḗr (father, padre, pitā)"},
     atta: {"color":"#d97706","emoji":"🧔","en":"Proto-Indo-European *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","ja":"印欧祖語 *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","ko":"인도유럽 조어 *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","zh":"原始印欧语 *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","yue":"原始印歐語 *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","vi":"tiếng Ấn-Âu nguyên thủy *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","id":"Proto-Indo-Eropa *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","hi":"आदि-हिंद-यूरोपीय *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","de":"urindogermanisch *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","fr":"le proto-indo-européen *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","it":"il protoindoeuropeo *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","es":"el protoindoeuropeo *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","pt":"o proto-indo-europeu *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","ru":"праиндоевропейское *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","uk":"праіндоєвропейське *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","ar":"الهندية الأوروبية الأم *átta (отец، ojciec، 𐌰𐍄𐍄𐌰)","he":"הפרוטו-הודו-אירופית *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)","sw":"Kihindi-Kiulaya asilia *átta (отец, ojciec, 𐌰𐍄𐍄𐌰)"},
@@ -1438,8 +1443,8 @@ WORDS.father = {
     vi_c: ["bọ", "ɓɔ˧˩"],
     vi_s: ["ba", "ɓaː˧"],
     th: ["พ่อ", "pʰɔː˥˩"],
-    id: ["ayah", "ˈajah"],
-    ms: ["ayah", "ˈajah"],
+    id: ["ayah / bapak", "ˈajah / ˈbapaʔ"],  // second word bapak: English Wiktionary, bapak (Indonesian), with audio https://en.wiktionary.org/wiki/bapak#Indonesian (2026-12-17)
+    ms: ["ayah / bapa", "ˈajah / ˈbapa"],  // second word bapa: English Wiktionary, bapa (Malay), with audio https://en.wiktionary.org/wiki/bapa#Malay (2026-12-17)
     hi: ["पिता", "pɪtaː"],
     hns: ["baap", "baːp"],
     sa_edu: ["पिता", "pitaː"],
@@ -1483,7 +1488,7 @@ WORDS.father = {
     sbp: ["udaada", "udaːda"],
     rwk: ["nde", "nde"],
     asu: ["vava", "vava"],
-    tl: ["ama", "ʔaˈma"],
+    tl: ["ama / tatay", "ʔaˈma / ˈtataj"],  // second word tatay: English Wiktionary, tatay (Tagalog), which cites Pambansang Diksiyonaryo https://en.wiktionary.org/wiki/tatay#Tagalog (2026-12-17)
     agt: ["ama", "ʔaˈma"],
     itb: ["ama", "ama"],
     ivv: ["ama", "ama"],
@@ -1520,7 +1525,7 @@ WORDS.father = {
     niv: ["ытык", "ɯtɯk"],
     ket: ["өп", "œp"],
     my: ["အဖေ", "ʔəpʰè"],
-    km: ["ប៉ា", "paː"],
+    km: ["ប៉ា / ឪពុក", "paː / ʔəwpuk"],  // second word ឪពុក: English Wiktionary, ឪពុក (Khmer) https://en.wiktionary.org/wiki/ឪពុក#Khmer (2026-12-17)
     lo: ["ພໍ່", "pʰɔː˧"],
     soa: ["พ่อ", "pʰɔː˦"],
     yo: ["bàbá", "bàbá"],
@@ -1553,7 +1558,7 @@ WORDS.father = {
     nv: ["shizhéʼé", "ʃìʒéʔé"],
     koy: ["eetaa", "iːtaː"],
     haw: ["makua kāne", "makua kaːne"],
-    mi: ["matua", "matua"],
+    mi: ["matua / pāpā", "matua / paːpaː"],  // second word pāpā: Te Aka Māori Dictionary, pāpā https://maoridictionary.co.nz/search?keywords=papa (2026-12-17)
     qu: ["tayta", "ˈtajta"],
     zh_db: ["爸爸", "pa˥˧ pa"],
     zh_sc: ["爸爸", "pa˨˩ pa˨˩"],
@@ -1650,7 +1655,7 @@ WORDS.father = {
     deg: ["ọsunomo", "ɔsʊnɔmɔ"],
     ets: ["eθa", "eθa"],
     iso: ["ọsẹ", "ɔsɛ"],
-    ha: ["uba", "ùbáː"],
+    ha: ["uba / baba", "ùbáː / bàːbá"],  // second word baba: English Wiktionary, 'baba' (Hausa, Etymology 1) and 'uba' https://en.wiktionary.org/wiki/baba#Hausa (2026-12-17)
     xed: ["dá", "dá"],
     ker: ["bar", "baɾ"],
     dbq: ["vay", "vaj"],

@@ -1021,6 +1021,10 @@ WORDS.wife = {
     zh_jiao: "laopo",
     wuu_hz: "laopo",
   },
+  family2: {
+    ht: "own",
+    es: "woman",
+  },
   routes: {
     woman: {"color":"#db2777","emoji":"👩","en":"the same word as woman","ja":"「女」と同じ語","ko":"‘여자’와 같은 말","zh":"与“女人”同词","yue":"同「女人」同一個詞","vi":"cùng một từ với “đàn bà”","th":"คำเดียวกับ “ผู้หญิง”","id":"sama dengan kata “perempuan”","hi":"‘औरत’ वाला ही शब्द","de":"dasselbe Wort wie Frau","fr":"le même mot que femme","it":"la stessa parola di donna","es":"la misma palabra que mujer","pt":"a mesma palavra que mulher","ru":"то же слово, что «женщина»","uk":"те саме слово, що «жінка»","ar":"الكلمة نفسها لـ«امرأة»","he":"אותה מילה כמו ״אישה״","sw":"neno sawa na mwanamke"},
     wib: {"color":"#d97706","emoji":"🛡️","en":"Proto-West Germanic *wīb (wife, Wief, waef)","ja":"西ゲルマン祖語 *wīb (wife, Wief, waef)","ko":"서게르만 조어 *wīb (wife, Wief, waef)","zh":"原始西日耳曼语 *wīb (wife, Wief, waef)","yue":"原始西日耳曼語 *wīb (wife, Wief, waef)","vi":"tiếng Tây German nguyên thủy *wīb (wife, Wief, waef)","th":"ภาษาเจอร์แมนิกตะวันตกดั้งเดิม *wīb (wife, Wief, waef)","id":"Proto-Jermanik Barat *wīb (wife, Wief, waef)","hi":"आदि-पश्चिम जर्मनिक *wīb (wife, Wief, waef)","de":"urwestgermanisch *wīb (wife, Wief, waef)","fr":"le proto-germanique occidental *wīb (wife, Wief, waef)","it":"il protogermanico occidentale *wīb (wife, Wief, waef)","es":"el protogermánico occidental *wīb (wife, Wief, waef)","pt":"o protogermânico ocidental *wīb (wife, Wief, waef)","ru":"празападногерманское *wīb (wife, Wief, waef)","uk":"празахідногерманське *wīb (wife, Wief, waef)","ar":"الجرمانية الغربية الأم *wīb (wife، Wief، waef)","he":"הפרוטו-גרמאנית המערבית *wīb (wife, Wief, waef)","sw":"Kijerumani cha Magharibi asilia *wīb (wife, Wief, waef)"},
@@ -1108,27 +1112,27 @@ WORDS.wife = {
     ku: ["kulfet", "kʊlˈfɛt"],
     os: ["ус", "us"],
     hyw: ["կին", "kin"],
-    el: ["σύζυγος", "ˈsiziɣos"],
+    el: ["σύζυγος / γυναίκα", "ˈsiziɣos / ʝiˈneka"],  // second word γυναίκα: Wiktionary (Greek) https://en.wiktionary.org/wiki/%CE%B3%CF%85%CE%BD%CE%B1%CE%AF%CE%BA%CE%B1#Greek (2026-12-17)
     aln: ["grua", "ɡɾua"],
     hr: ["žena", "ʒěna"],
     sk: ["žena", "ˈʒɛna"],
     pl: ["żona", "ˈʐɔna"],
-    uk: ["жінка", "ˈʒinkɐ"],
+    uk: ["жінка / дружина", "ˈʒinkɐ / drʊˈʒɪnɐ"],  // second word дружина: Wiktionary (Ukrainian) https://en.wiktionary.org/wiki/%D0%B4%D1%80%D1%83%D0%B6%D0%B8%D0%BD%D0%B0#Ukrainian (2026-12-17)
     ru: ["жена", "ʐɨˈna"],
     lt: ["žmona", "ʒmoˈna"],
     lv: ["sieva", "ˈsiɛva"],
     is: ["eiginkona", "ˈeijɪnˌkʰɔːna"],  // A compound of kona 'woman'.
-    nn: ["hustru", "ˈhʉstrʉː"],
-    no: ["hustru", "ˈhʉstrʉː"],
-    sv: ["hustru", "ˈhɵsːtrɵ"],
+    nn: ["hustru / kone", "ˈhʉstrʉː / ˈkuːnə"],  // second word kone: Wiktionary citing Nynorskordboka https://en.wiktionary.org/wiki/kone#Norwegian_Nynorsk (2026-12-17)
+    no: ["hustru / kone", "ˈhʉstrʉː / ˈkuːnə"],  // second word kone: Wiktionary citing Bokmålsordboka https://en.wiktionary.org/wiki/kone#Norwegian_Bokm%C3%A5l (2026-12-17)
+    sv: ["hustru / fru", "ˈhɵsːtrɵ / frʉː"],  // second word fru: Wiktionary citing Svenska Akademiens ordböcker https://en.wiktionary.org/wiki/fru#Swedish (2026-12-17)
     de: ["Frau", "fʁaʊ̯"],
     en: ["wife", "waɪf"],
     ga: ["bean chéile", "bʲan̪ˠ ˈçeːlʲə"],  // A compound of bean 'woman'.
     cy: ["gwraig", "ɡwraɪɡ"],
     la: ["uxor", "ˈuksor"],
     fr: ["femme", "fam"],
-    es: ["esposa", "esˈposa"],  // Mujer is also used.
-    pt: ["esposa", "ɨʃˈpozɐ"],  // Mulher is also used.
+    es: ["esposa / mujer", "esˈposa / muˈxeɾ"],  // Mujer is also used.; second word mujer: Wiktionary (Spanish) https://en.wiktionary.org/wiki/mujer#Spanish (2026-12-17)
+    pt: ["esposa / mulher", "ɨʃˈpozɐ / muˈʎɛɾ"],  // Mulher is also used.; second word mulher: Wiktionary (Portuguese) https://en.wiktionary.org/wiki/mulher#Portuguese (2026-12-17)
     it: ["moglie", "ˈmoʎʎe"],
     ro: ["soție", "soˈtsie"],
     tr: ["karı", "kaˈɾɯ"],
@@ -1330,7 +1334,7 @@ WORDS.wife = {
     hsn: ["堂客", "tan˩˧ kʰɤ˨˦"],  // In Xiang the same word also means a (married) woman.
     fro: ["fame", "ˈfãmə"],  // The same word means woman, especially of lower rank; dame was the word for a lady.
     akk: ["𒁮", "aʃʃatu"],  // The word for woman is sinništu; the sign DAM 'spouse' also writes mutu 'husband'.
-    yo: ["aya", "aja"],  // The word for woman is obìnrin, which can also mean wife; ìyàwó is another word for wife.
+    yo: ["aya / ìyàwó", "aja / ìjàwó"],  // The word for woman is obìnrin, which can also mean wife; ìyàwó is another word for wife.; second word ìyàwó: English Wiktionary, 'iyawo' (Yoruba) https://en.wiktionary.org/wiki/iyawo (2026-12-17)
     tab: ["хпиб", "χpib"],  // Glossed both 'female' and 'wife'; no word for woman is set beside it in the same source.
     mnp: ["老妈", "se˥˥ ma˨˩"],  // Literally 'old mother'; in Northern Min this word means wife, elsewhere mum or an old woman, as Eastern Min 老妈.
     tpn: ["emirekó", "ɛ̃miɾɛˈkɔ"],  // Literally 'what someone has with oneself'; the word for woman is kunhã.
@@ -1408,7 +1412,7 @@ WORDS.wife = {
     tcs: ["oman", "oman"],  // From English woman; it is both 'wife' and the word for a (married) woman, with gel for an unmarried one (Wiktionary).
     st: ["mosadi", "mʊsadi"],  // Mosadi means both woman and wife.
     kab: ["tameṭṭut", "tamətˤːut"],  // Tameṭṭut means both woman and wife.
-    ht: ["fanm", "fãm"],  // From French femme; fanm means both wife and woman.
+    ht: ["fanm / madanm", "fãm / madãm"],  // From French femme; fanm means both wife and woman.; second word madanm: English Wiktionary, 'madanm' (Haitian Creole) https://en.wiktionary.org/wiki/madanm (2026-12-17)
     ff: ["debbo", "debːo"],  // Debbo means both woman and wife.
     bfa: ["nakwan", "nakwan"],  // Nakwan means both woman and wife.
     non: ["kona", "ˈkonɑ"],  // The same word means woman; from Proto-Germanic kwenǭ.
@@ -1482,7 +1486,7 @@ WORDS.wife = {
     prs: ["زن", "zan"],
     lij_t: ["mogê", "muˈdʒeː"],
     sr: ["жена", "ʒěna"],  // The same word means woman; супруга is also used.
-    pt_br: ["esposa", "isˈpozɐ"],  // As in Portugal; mulher is also used.
+    pt_br: ["esposa / mulher", "isˈpozɐ / muˈʎɛʁ"],  // As in Portugal; mulher is also used.; second word mulher: Wiktionary (Portuguese) https://en.wiktionary.org/wiki/mulher#Portuguese (2026-12-17)
     pt_ao: ["esposa", "ɨʃˈpozɐ"],  // As in Portugal; mulher is also used.
     pt_mz: ["esposa", "ɨʃˈpozɐ"],  // As in Portugal; mulher is also used.
     pt_mo: ["esposa", "ɨʃˈpozɐ"],  // As in Portugal; mulher is also used.

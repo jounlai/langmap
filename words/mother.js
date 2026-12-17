@@ -1477,7 +1477,7 @@ WORDS.mother = {
     sbp: ["umaayi", "umaːji"],
     rwk: ["maa", "maː"],
     asu: ["mlala", "mlala"],
-    tl: ["ina", "ʔiˈna"],
+    tl: ["ina / nanay", "ʔiˈna / ˈnanaj"],  // second word nanay: English Wiktionary, nanay (Tagalog) https://en.wiktionary.org/wiki/nanay#Tagalog (2026-12-17)
     agt: ["ina", "ʔiˈna"],
     itb: ["ina", "ina"],
     ivv: ["ina", "ina"],
@@ -1514,7 +1514,7 @@ WORDS.mother = {
     niv: ["ымык", "ɯmɯk"],
     ket: ["ам", "am"],
     my: ["အမေ", "ʔəmè"],
-    km: ["ម៉ែ", "mae"],
+    km: ["ម៉ែ / ម្ដាយ", "mae / mɗaːj"],  // second word ម្ដាយ: English Wiktionary, ម្ដាយ and ម៉ែ (Khmer), which cite the Chuon Nath / CED dictionary https://en.wiktionary.org/wiki/ម្ដាយ#Khmer (2026-12-17)
     lo: ["ແມ່", "mɛː˧"],
     soa: ["แม่", "mɛː˦"],
     yo: ["ìyá", "ìjá"],
@@ -1547,7 +1547,7 @@ WORDS.mother = {
     nv: ["shimá", "ʃìmá"],
     koy: ["eenaa", "iːnaː"],
     haw: ["makuahine", "makuahine"],
-    mi: ["whaea", "ɸaea"],
+    mi: ["whaea / māmā", "ɸaea / maːmaː"],  // second word māmā: Te Aka Māori Dictionary, māmā https://maoridictionary.co.nz/search?keywords=mama (2026-12-17)
     qu: ["mama", "ˈmama"],
     zh_db: ["妈妈", "ma˦ ma"],
     zh_sc: ["妈妈", "ma˥ ma˥"],
@@ -1633,7 +1633,7 @@ WORDS.mother = {
     deg: ["onomo", "onomo"],
     ets: ["iye", "ije"],
     iso: ["oni", "oni"],
-    ha: ["uwa", "úwáː"],
+    ha: ["uwa / inna", "úwáː / ínːà"],  // second word inna: English Wiktionary, 'inna' (Hausa) https://en.wiktionary.org/wiki/inna (2026-12-17)
     xed: ["má", "má"],
     ker: ["nər", "nəɾ"],
     dbq: ["məy", "məj"],

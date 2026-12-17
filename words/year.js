@@ -1023,7 +1023,7 @@ WORDS.year = {
     min: ["taun", "taun"],  // ABVD Minangkabau (#172) taun 'year'
     mk: ["година", "ˈɡɔdina"],  // Wiktionary година (year) IPA; IE-CoR godina
     mkz: ["ani", "ani"],  // lexibank abvd (Makasae) ani 'year'
-    ml: ["വർഷം", "ʋaɾʂam"],  // Wiktionary entry വർഷം (year); NorthEuraLex വർഷം
+    ml: ["വർഷം / കൊല്ലം", "ʋaɾʂam / kollam"],  // Wiktionary entry വർഷം (year); NorthEuraLex വർഷം; second word കൊല്ലം: English Wiktionary, കൊല്ലം (Malayalam) https://en.wiktionary.org/wiki/കൊല്ലം#Malayalam (2026-12-17)
     mlm: ["mɛ1", "mɛ˦˨"],  // ABVD (lexibank/abvd) Mulam (Dongmen) and (Siba) mɛ1 (year); IDS Mulam mɛ.1.
     mn: ["жил", "dʒil"],  // Wiktionary entry жил (year)
     mn_cn: ["ᠵᠢᠯ", "dʒil"],  // Wiktionary жил (Mongolian), Mongolian-script spelling ᠵᠢᠯ; IPA reads the script, as this row does.
@@ -1159,13 +1159,13 @@ WORDS.year = {
     swi: ["ᵐbe1", "ᵐbe˩˩"],  // ABVD (lexibank/abvd) Sui ᵐbe1 (year); IDS Sui mbe.1. Tone 1 = ˩˩.
     syc: ["ܫܢܬܐ", "ʃattaː"],  // en.wiktionary ܫܢܬܐ (Classical Syriac Etym.1 noun: year; IPA [ˈʃat.tɑ])
     szl: ["rok", "rɔk"],  // Wiktionary Silesian rok (year) IPA
-    ta: ["வருடம்", "ʋaɾuɖam"],  // Wiktionary entry வருடம் (year); NorthEuraLex வருடம்; Johansson ʋaɾudam
+    ta: ["வருடம் / ஆண்டு", "ʋaɾuɖam / aːɳɖu"],  // Wiktionary entry வருடம் (year); NorthEuraLex வருடம்; Johansson ʋaɾudam; second word ஆண்டு: English Wiktionary, ஆண்டு (Tamil) https://en.wiktionary.org/wiki/ஆண்டு#Tamil (2026-12-17)
     tab: ["йис", "jis"],  // IDS йис (Tabasaran N & S dialects, year); en.wiktionary йис (Tabasaran noun: year)
     tao: ["awan", "awan"],  // ABVD Yami (#254) awan 'year'
     tar: ["bamíbali", "bamibali"],  // utoaztecan Tarahumara YEAR bamíbali
     tay: ["kawas", "kawas"],  // ABVD Atayal - Squliq L04 (#819) kawas 'year'
     tdd: ["ᥙᥤ", "pi˧"],  // English Wiktionary Tai Nüa "ᥙᥤ" (pi) n. year (via kaikki Tai Nüa dump); no IPA on the page — no tone mark read ˧ as the row's ᥐᥤᥢ kin˧; ABVD Dehong pi6, IDS pi.6.
-    te: ["సంవత్సరం", "sãʋat̪saɾam"],  // Wiktionary entry సంవత్సరం (alt. form of సంవత్సరము 'year'); NorthEuraLex సంవత్సరము [s̪ʌ̃ʋʌt̪s̪ʌrʌmu]
+    te: ["సంవత్సరం / ఏడాది", "sãʋat̪saɾam / eːɖaːdi"],  // Wiktionary entry సంవత్సరం (alt. form of సంవత్సరము 'year'); NorthEuraLex సంవత్సరము [s̪ʌ̃ʋʌt̪s̪ʌrʌmu]; second word ఏడాది: English Wiktionary, ఏడాది (Telugu), citing C. P. Brown, A Telugu-English Dictionary (1903) p.196 https://en.wiktionary.org/wiki/ఏడాది#Telugu (2026-12-17)
     tet: ["tinan", "tinan"],  // Wiktionary entry tinan 'year'; ABVD Tetum (#134) tinan
     tg: ["сол", "sol"],  // Wiktionary Tajik сол (year) /sol/
     th: ["ปี", "piː˧"],  // English Wiktionary Thai "ปี" n. year, /piː˧/; WOLD pii; ABVD pi:1; IDS pi:.1.
@@ -1180,7 +1180,7 @@ WORDS.year = {
     tob: ["wiʔi", "wiʔi"],  // IDS (lexibank ids) Toba YEAR wiʔi
     toi: ["mwaka", "mwaka"],  // lexibank sawkatokaleya Tonga mwaka "year"
     tpi: ["yia", "jia"],  // Wiktionary Tok Pisin 'yia' 'year'; Tok Pisin Swadesh list; Wiktionary 'year' translations. Row writes surface = IPA
-    tr: ["yıl", "jɯl"],  // Wiktionary entry yıl (year), IPA /ˈjɯɫ/; NorthEuraLex yıl
+    tr: ["yıl / sene", "jɯl / seˈne"],  // Wiktionary entry yıl (year), IPA /ˈjɯɫ/; NorthEuraLex yıl; second word sene: Wiktionary (Turkish) https://en.wiktionary.org/wiki/sene#Turkish (2026-12-17)
     trv: ["hnkawas", "hnkawas"],  // ABVD Seediq L04 (Truku) (#823) hnkawas 'year'
     tsg: ["tahun", "tahun"],  // ABVD Tausug, Jolo Dialect (#452) tahun 'year'
     tsi: ["kʼoł", "kʼoɬ"],  // IDS (lexibank ids) Tsimshian YEAR kˀoł, gokˀoł (first form); johanssonsoundsymbolic kʼɔɬ

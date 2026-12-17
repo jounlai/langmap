@@ -833,7 +833,7 @@ WORDS.sand = {
     eu: ["harea", "aɾea"],  // Wiktionary.
     evn: ["иӈа̄", "iŋaː"],  // NorthEuraLex + Wiktionary (en) translation table.
     ext: ["arena", "aˈɾena"],  // Wiktionary (+lexibank).
-    fa: ["شن", "ʃen"],  // Wiktionary; IDS.
+    fa: ["شن / ماسه", "ʃen / mɒːˈse"],  // Wiktionary; IDS.; second word ماسه: English Wiktionary, ماسه (Persian) https://en.wiktionary.org/wiki/ماسه#Persian (2026-12-17)
     fa_clas: ["ریگ", "reːɡ"],  // Wiktionary; DiACL.
     fax: ["area", "aˈɾea"],  // Wiktionary.
     fi: ["hiekka", "ˈhie̯kːɑ"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.

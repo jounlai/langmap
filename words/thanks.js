@@ -1081,6 +1081,9 @@ WORDS.thanks = {
     jra: "plain",
     wic: "plain",
   },
+  family2: {
+    az: "sagol",
+  },
   routes: {
     thank: {"color":"#2563eb","emoji":"💡","en":"Germanic *þankaz / *þankōną (thank you, danke, takk)","ja":"ゲルマン祖語 *þankaz / *þankōną (thank you, danke, takk)","ko":"게르만 조어 *þankaz / *þankōną (thank you, danke, takk)","zh":"原始日耳曼语 *þankaz / *þankōną (thank you, danke, takk)","yue":"原始日耳曼語 *þankaz / *þankōną (thank you, danke, takk)","vi":"tiếng German nguyên thủy *þankaz / *þankōną (thank you, danke, takk)","th":"ภาษาเจอร์แมนิกดั้งเดิม *þankaz / *þankōną (thank you, danke, takk)","id":"Proto-Jermanik *þankaz / *þankōną (thank you, danke, takk)","hi":"आदि-जर्मेनिक *þankaz / *þankōną (thank you, danke, takk)","de":"urgermanisch *þankaz / *þankōną (thank you, danke, takk)","fr":"le proto-germanique *þankaz / *þankōną (thank you, danke, takk)","it":"il protogermanico *þankaz / *þankōną (thank you, danke, takk)","es":"el protogermánico *þankaz / *þankōną (thank you, danke, takk)","pt":"o protogermânico *þankaz / *þankōną (thank you, danke, takk)","ru":"прагерманское *þankaz / *þankōną (thank you, danke, takk)","uk":"прагерманське *þankaz / *þankōną (thank you, danke, takk)","ar":"الجرمانية الأم *þankaz / *þankōną (thank you، danke، takk)","he":"הפרוטו-גרמאנית *þankaz / *þankōną (thank you, danke, takk)","sw":"Kijerumaniki asilia *þankaz / *þankōną (thank you, danke, takk)"},
     dekovati: {"color":"#d97706","emoji":"🤝","en":"Old High German dankōn (dziękuję, дякую, děkuji)","ja":"古高ドイツ語 dankōn (dziękuję, дякую, děkuji)","ko":"고대 고지 독일어 dankōn (dziękuję, дякую, děkuji)","zh":"古高地德语 dankōn (dziękuję, дякую, děkuji)","yue":"古高地德語 dankōn (dziękuję, дякую, děkuji)","vi":"tiếng Đức Thượng cổ dankōn (dziękuję, дякую, děkuji)","th":"ภาษาเยอรมันสูงเก่า dankōn (dziękuję, дякую, děkuji)","id":"bahasa Jerman Hulu Kuno dankōn (dziękuję, дякую, děkuji)","hi":"प्राचीन उच्च जर्मन dankōn (dziękuję, дякую, děkuji)","de":"althochdeutsch dankōn (dziękuję, дякую, děkuji)","fr":"le vieux haut allemand dankōn (dziękuję, дякую, děkuji)","it":"l’alto tedesco antico dankōn (dziękuję, дякую, děkuji)","es":"el alto alemán antiguo dankōn (dziękuję, дякую, děkuji)","pt":"o alto alemão antigo dankōn (dziękuję, дякую, děkuji)","ru":"древневерхненемецкое dankōn (dziękuję, дякую, děkuji)","uk":"давньоверхньонімецьке dankōn (dziękuję, дякую, děkuji)","ar":"الألمانية العليا القديمة dankōn (dziękuję، дякую، děkuji)","he":"הגרמנית העילית העתיקה dankōn (dziękuję, дякую, děkuji)","sw":"Kijerumani cha Juu cha kale dankōn (dziękuję, дякую, děkuji)"},
@@ -1243,7 +1246,7 @@ WORDS.thanks = {
     ja_hir: ["ありがとう", "aɾiɡatoː"],
     ja_mvi: ["たんでぃがーたんでぃ", "tandiɡaːtandi"],
     ja_rys: ["みーふぁいゆー", "miːɸaijuː"],
-    ko: ["고맙습니다", "komap̚s͈ɯmnida"],
+    ko: ["고맙습니다 / 감사합니다", "komap̚s͈ɯmnida / kamsahamnida"],  // second word 감사합니다: 표준국어대사전 (감사하다5) https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EA%B0%90%EC%82%AC%ED%95%98%EB%8B%A4 (2026-12-17)
     ko_kp: ["고맙습니다", "komap̚s͈ɯmnida"],
     ko_bus: ["고맙습니다", "komap̚s͈ɯmnida"],
     ko_jeju: ["고맙수다", "komap̚s͈uda"],
@@ -1260,7 +1263,7 @@ WORDS.thanks = {
     th: ["ขอบคุณ", "kʰɔːp˨˩kʰun˧"],
     id: ["terima kasih", "tərima kasih"],
     ms: ["terima kasih", "tərima kasih"],
-    hi: ["धन्यवाद", "dʱənjəʋaːd"],
+    hi: ["धन्यवाद / शुक्रिया", "dʱənjəʋaːd / ʃʊkɾɪjaː"],  // second word शुक्रिया: English Wiktionary, शुक्रिया (Hindi) https://en.wiktionary.org/wiki/शुक्रिया#Hindi (2026-12-17)
     hns: ["dhanyabaad", "dʱənjəbaːd"],
     sa_edu: ["धन्यवादाः", "dʱɐnjɐʋaːdaːh"],
     sa: ["अनुगृहीतोऽस्मि", "ɐnuɡr̩ɦiːtoːsmi"],
@@ -1290,7 +1293,7 @@ WORDS.thanks = {
     ar: ["شكرا", "ˈʃukran"],
     he: ["תודה", "toˈda"],
     tr: ["teşekkürler", "teʃecːyɾˈleɾ"],
-    fa: ["مرسی", "ˈmeɾsiː"],
+    fa: ["مرسی / ممنون", "ˈmeɾsiː / mæmˈnuːn"],  // second word ممنون: English Wiktionary, ممنون (Persian) https://en.wiktionary.org/wiki/ممنون#Persian (2026-12-17)
     jpr: ["ספאס", "sepɒːs"],
     prs: ["تشکر", "taʃakkuɾ"],
     trm: ["shukria", "ʃukria"],
@@ -1367,7 +1370,7 @@ WORDS.thanks = {
     ka: ["მადლობა", "madloba"],
     lzz: ["დიდი მარდი", "didi mardi"],
     sva: ["ივასუ ხარი", "ivasu xari"],
-    hy: ["շնորհակալություն", "ʃnoɾhɑkɑluˈtʰjun"],
+    hy: ["շնորհակալություն / մերսի", "ʃnoɾhɑkɑluˈtʰjun / meɾˈsi"],  // second word մերսի: English Wiktionary, մերսի (Armenian), citing Ačaṙean 1951 https://en.wiktionary.org/wiki/մերսի#Armenian (2026-12-17)
     hyw: ["շնորհակալութիւն", "ʃənoɾhɑɡɑluˈtʰʏn"],
     nv: ["ahéheeʼ", "ʔɑ̀héhèːʔ"],
     koy: ["baaseeʼ", "baːseːʔ"],
@@ -1424,12 +1427,12 @@ WORDS.thanks = {
     te: ["ధన్యవాదాలు", "d̪ʱanjaʋaːd̪aːlu"],
     kn: ["ಧನ್ಯವಾದ", "dʱanjaʋaːda"],
     ml: ["നന്ദി", "nandi"],
-    tg: ["раҳмат", "rahˈmat"],
+    tg: ["раҳмат / ташаккур", "rahˈmat / taʃakˈkur"],  // second word ташаккур: English Wiktionary, ташаккур (Tajik) https://en.wiktionary.org/wiki/ташаккур#Tajik (2026-12-17)
     ku: ["spas", "spɑːs"],
     ckb: ["سوپاس", "supaːs"],
     sdh: ["سپاس", "spɑːs"],
     ps: ["مننه", "məˈnəna"],
-    az: ["təşəkkür", "tæʃæˈcːyɾ"],
+    az: ["təşəkkür / sağ ol", "tæʃæˈcːyɾ / ˈsɑɣ ol"],  // second word sağ ol: English Wiktionary, sağ ol (Azerbaijani) https://en.wiktionary.org/wiki/sağ_ol#Azerbaijani (2026-12-17)
     azb: ["ساغ اول", "saɣ ol"],
     gag: ["saa ol", "saː ol"],
     ug: ["رەھمەت", "rɛhmɛt"],
@@ -1478,7 +1481,7 @@ WORDS.thanks = {
     xh: ["enkosi", "ɛnkosi"],
     sn: ["maita", "maita"],
     mxc: ["mazviita", "mazviita"],
-    ln: ["matɔ́ndi", "matɔ́ndi"],
+    ln: ["matɔ́ndi / melesi", "matɔ́ndi / melesi"],  // second word melesi: English Wiktionary, 'melesi' (Lingala); 'thanks' translation table lists melesi, matondi https://en.wiktionary.org/wiki/melesi (2026-12-17)
     ny: ["zikomo", "zikomo"],
     yao: ["—", "—"],
     en_aave: ["thanks", "θæŋks"],

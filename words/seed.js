@@ -731,7 +731,7 @@ WORDS.seed = {
     kl: ["naatsiiassaq", "naːtsiːasːaq"],  // NorthEuraLex Kalaallisut naatsiiassaq (seed)
     km: ["គ្រាប់ពូជ", "krŏəp puːc"],  // Wiktionary គ្រាប់ពូជ 'seed' /krŏəp ˈpuːc/ (គ្រាប់ alone = 'grain, pit, seed…', first gloss grain); translation table seed
     kn: ["ಬೀಜ", "biːdʒa"],  // English Wiktionary ಬೀಜ (a seed) /biː.d͡ʒɑ/; DravLex bi:dʒa (NEL has ಬಿತ್ತ)
-    ko: ["씨", "ɕ͈i"],  // NorthEuraLex 씨 [ɕ͈i] seed; Robbeets et al. 2021 (lexibank robbeetsaltaic) Korean ssi; 우리말샘 (opendict.korean.go.kr) 씨「001」식물의 열매 속에 있는…새로운 개체가 될 단단한 물질
+    ko: ["씨 / 씨앗", "ɕ͈i / ɕ͈iat̚"],  // NorthEuraLex 씨 [ɕ͈i] seed; Robbeets et al. 2021 (lexibank robbeetsaltaic) Korean ssi; 우리말샘 (opendict.korean.go.kr) 씨「001」식물의 열매 속에 있는…새로운 개체가 될 단단한 물질; second word 씨앗: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EC%94%A8%EC%95%97 (2026-12-17)
     ko_bus: ["씨갓", "ɕ͈iɡat̚"],  // 우리말샘 (opendict.korean.go.kr) 씨갓 ‘씨앗’의 방언(강원, 경남, 전남, 평북, 함경); Robbeets et al. 2021 (lexibank robbeetsaltaic) Southern Gyeongsang ssikas "seed (n.)"
     ko_em: ["씨앗", "ɕ͈iat"],  // 우리말어휘역사사전 (kdict.korean.go.kr/history) 씨앗「명사」곡식이나 채소 따위의 씨: 씨앗 18, 19, 20c
     ko_hg: ["씨갓", "ɕ͈iɡat̚"],  // 우리말샘 (opendict.korean.go.kr) 씨갓 ‘씨앗’의 방언(강원, 경남, 전남, 평북, 함경); Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern & Southern Hamgyong ssikas "seed (n.)"

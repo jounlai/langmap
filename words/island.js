@@ -841,6 +841,9 @@ WORDS.island = {
     tn: "plain",
     zh_han: "sima",
   },
+  family2: {
+    hi: "tappu",
+  },
   routes: {
     insula: {"color":"#2563eb","emoji":"🏛️","en":"from Latin īnsula (isla, île, Insel)","ja":"ラテン語 īnsula から (isla, île, Insel)","ko":"라틴어 īnsula에서 (isla, île, Insel)","zh":"来自拉丁语 īnsula (isla, île, Insel)","yue":"嚟自拉丁語 īnsula (isla, île, Insel)","vi":"từ tiếng Latinh īnsula (isla, île, Insel)","th":"จากภาษาละติน īnsula (isla, île, Insel)","id":"dari īnsula Latin (isla, île, Insel)","hi":"लैटिन īnsula से (isla, île, Insel)","de":"aus lateinisch īnsula (isla, île, Insel)","fr":"du latin īnsula (isla, île, Insel)","it":"dal latino īnsula (isla, île, Insel)","es":"del latín īnsula (isla, île, Insel)","pt":"do latim īnsula (isla, île, Insel)","ru":"от латинского īnsula (isla, île, Insel)","uk":"від латинського īnsula (isla, île, Insel)","ar":"من اللاتينية īnsula (isla, île, Insel)","he":"מהלטינית īnsula (isla, île, Insel)","sw":"kutoka Kilatini īnsula (isla, île, Insel)"},
     water: {"color":"#0891b2","emoji":"🌊","en":"\"land in the water\" (eiland, ø, island, ynys)","ja":"「水の中の陸」 (eiland, ø, island, ynys)","ko":"'물속의 땅' (eiland, ø, island, ynys)","zh":"“水中的陆地” (eiland, ø, island, ynys)","yue":"「水中嘅陸地」 (eiland, ø, island, ynys)","vi":"\"đất giữa nước\" (eiland, ø, island, ynys)","th":"\"แผ่นดินกลางน้ำ\" (eiland, ø, island, ynys)","id":"\"daratan di tengah air\" (eiland, ø, island, ynys)","hi":"\"पानी में ज़मीन\" (eiland, ø, island, ynys)","de":"„Land im Wasser“ (eiland, ø, island, ynys)","fr":"« terre dans l'eau » (eiland, ø, island, ynys)","it":"«terra nell'acqua» (eiland, ø, island, ynys)","es":"«tierra en el agua» (eiland, ø, island, ynys)","pt":"«terra na água» (eiland, ø, island, ynys)","ru":"«земля в воде» (eiland, ø, island, ynys)","uk":"«земля у воді» (eiland, ø, island, ynys)","ar":"«أرض في الماء» (eiland, ø, island, ynys)","he":"\"יבשה במים\" (eiland, ø, island, ynys)","sw":"\"nchi katikati ya maji\" (eiland, ø, island, ynys)"},
@@ -944,12 +947,12 @@ WORDS.island = {
     gd: ["eilean", "ˈelan"],  // From Old Irish ailén, probably influenced by Old Norse eyland.
     gl: ["illa", "ˈiʎa"],  // From Latin īnsula, directly or through a later language.
     gld: ["боача̄к", "bɔatʃaːk"],
-    gu: ["દ્વીપ", "dʋip"],  // From Sanskrit dvīpa.
+    gu: ["દ્વીપ / ટાપુ", "dʋip / ʈapu"],  // From Sanskrit dvīpa.; second word ટાપુ: English Wiktionary, ટાપુ (Gujarati) https://en.wiktionary.org/wiki/ટાપુ#Gujarati (2026-12-17)
     gv: ["ellan", "ˈelʲan"],
     ha: ["tsibiri", "tsìbíɽíː"],
     haw: ["mokupuni", "mokupuni"],  // moku "island, section" + puni "surrounded".
     he: ["אי", "i"],  // Compare Egyptian jw "island" and Phoenician ʾy.
-    hi: ["द्वीप", "dʋiːp"],  // From Sanskrit dvīpa.
+    hi: ["द्वीप / टापू", "dʋiːp / ʈaːpuː"],  // From Sanskrit dvīpa.; second word टापू: English Wiktionary, टापू (Hindi) https://en.wiktionary.org/wiki/टापू#Hindi (2026-12-17)
     hil: ["pulu", "pulu"],
     hr: ["otok", "ǒtok"],  // o- "around" + tok "flow, stream".
     hsb: ["kupa", "ˈkupa"],  // From Proto-Slavic *kupa "pile, heap".

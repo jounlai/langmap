@@ -1239,6 +1239,9 @@ WORDS.tree = {
     ibg: "kasiw",
     krj: "kasiw",
   },
+  family2: {
+    zu: "mti",
+  },
   routes: {
     doru: {"color":"#2563eb","emoji":"🌳","en":"Proto-Indo-European *dóru (tree, дерево, δέντρο)","ja":"印欧祖語 *dóru (tree, дерево, δέντρο)","ko":"인도유럽 조어 *dóru (tree, дерево, δέντρο)","zh":"原始印欧语 *dóru (tree, дерево, δέντρο)","yue":"原始印歐語 *dóru (tree, дерево, δέντρο)","vi":"tiếng Ấn-Âu nguyên thủy *dóru (tree, дерево, δέντρο)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dóru (tree, дерево, δέντρο)","id":"Proto-Indo-Eropa *dóru (tree, дерево, δέντρο)","hi":"आदि-भारोपीय *dóru (tree, дерево, δέντρο)","de":"urindogermanisch *dóru (tree, дерево, δέντρο)","fr":"le proto-indo-européen *dóru (tree, дерево, δέντρο)","it":"il protoindoeuropeo *dóru (tree, дерево, δέντρο)","es":"el protoindoeuropeo *dóru (tree, дерево, δέντρο)","pt":"o proto-indo-europeu *dóru (tree, дерево, δέντρο)","ru":"праиндоевропейское *dóru (tree, дерево, δέντρο)","uk":"праіндоєвропейське *dóru (tree, дерево, δέντρο)","ar":"الهندو-أوروبية الأم *dóru (tree، дерево، δέντρο)","he":"הפרוטו-הודו-אירופית *dóru (tree, дерево, δέντρο)","sw":"Kihindi-Kiulaya asilia *dóru (tree, дерево, δέντρο)"},
     baum: {"color":"#d97706","emoji":"🌲","en":"Proto-Germanic *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","ja":"ゲルマン祖語 *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","ko":"게르만 조어 *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","zh":"原始日耳曼语 *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","yue":"原始日耳曼語 *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","vi":"tiếng German nguyên thủy *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","th":"ภาษาเจอร์แมนิกดั้งเดิม *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","id":"Proto-Jermanik *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","hi":"आदि-जर्मेनिक *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","de":"urgermanisch *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","fr":"le proto-germanique *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","it":"il protogermanico *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","es":"el protogermánico *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","pt":"o protogermânico *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","ru":"прагерманское *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","uk":"прагерманське *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","ar":"الجرمانية الأم *baumaz / *bagmaz (Baum، boom، 𐌱𐌰𐌲𐌼𐍃)","he":"הפרוטו-גרמאנית *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)","sw":"Kijerumani asilia *baumaz / *bagmaz (Baum, boom, 𐌱𐌰𐌲𐌼𐍃)"},
@@ -1512,7 +1515,7 @@ WORDS.tree = {
     lo: ["ຕົ້ນໄມ້", "ton˥˨ maj˥˨"],
     soa: ["ต้นไม้", "ton˧ maj˦˧"],
     yo: ["igi", "iɡi"],
-    zu: ["isihlahla", "isiɬaɬa"],
+    zu: ["isihlahla / umuthi", "isiɬaɬa / umutʰi"],  // second word umuthi: English Wiktionary, 'umuthi' (Zulu) https://en.wiktionary.org/wiki/umuthi (2026-12-17)
     am: ["ዛፍ", "zaf"],
     aiw: ["ahqe", "ahːˈkʼe"],
     sgw: ["ኧጨ", "atʃʼa"],
@@ -1584,7 +1587,7 @@ WORDS.tree = {
     to: ["ʻakau", "ʔakau"],
     pau: ["kerrekar", "kɛrːɛkar"],
     sd: ["وڻ", "vəɳʊ"],
-    pa: ["ਰੁੱਖ", "ɾʊkːʰ"],
+    pa: ["ਰੁੱਖ / ਦਰਖ਼ਤ", "ɾʊkːʰ / dəɾəxət"],  // second word ਦਰਖ਼ਤ: English Wiktionary, ਦਰਖ਼ਤ (Punjabi) https://en.wiktionary.org/wiki/ਦਰਖ਼ਤ#Punjabi (2026-12-17)
     pnb: ["رکھ", "ɾʊkːʰ"],
     ne: ["रूख", "ɾuːkʰ"],
     dty: ["रूख", "ɾuːkʰ"],

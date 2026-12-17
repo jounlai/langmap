@@ -1452,7 +1452,7 @@ WORDS.rain = {
     orv: ["дъждь", "dŭʒdĭ"],
     lt: ["lietus", "ˈlʲiɛtʊs"],
     lv: ["lietus", "ˈliɛtus"],
-    ga: ["báisteach", "ˈbˠaːʃtʲəx"],
+    ga: ["báisteach / fearthainn", "ˈbˠaːʃtʲəx / ˈfʲaɾˠhənʲ"],  // second word fearthainn: Wiktionary citing Ó Dónaill https://en.wiktionary.org/wiki/fearthainn#Irish (2026-12-17)
     gd: ["uisge", "ˈɯʃkʲə"],
     cy: ["glaw", "ɡlaːu"],
     br: ["glav", "ɡlɑːw"],

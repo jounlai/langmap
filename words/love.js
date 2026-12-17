@@ -1163,6 +1163,10 @@ WORDS.love = {
     aiw: "plain",
     mkz: "plain",
   },
+  family2: {
+    ur: "piyara",
+    hi: "preman",
+  },
   routes: {
     lewbh: {"color":"#2563eb","emoji":"❤️","en":"Proto-Indo-European *lewbʰ- (love, Liebe, любовь)","ja":"インド・ヨーロッパ祖語 *lewbʰ- (love, Liebe, любовь)","ko":"인도유럽 조어 *lewbʰ- (love, Liebe, любовь)","zh":"原始印欧语 *lewbʰ- (love, Liebe, любовь)","yue":"原始印歐語 *lewbʰ- (love, Liebe, любовь)","vi":"tiếng Ấn-Âu nguyên thủy *lewbʰ- (love, Liebe, любовь)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *lewbʰ- (love, Liebe, любовь)","id":"Proto-Indo-Eropa *lewbʰ- (love, Liebe, любовь)","hi":"आदि-भारोपीय *lewbʰ- (love, Liebe, любовь)","de":"urindogermanisch *lewbʰ- (love, Liebe, любовь)","fr":"le proto-indo-européen *lewbʰ- (love, Liebe, любовь)","it":"il protoindoeuropeo *lewbʰ- (love, Liebe, любовь)","es":"el protoindoeuropeo *lewbʰ- (love, Liebe, любовь)","pt":"o proto-indo-europeu *lewbʰ- (love, Liebe, любовь)","ru":"праиндоевропейское *lewbʰ- (love, Liebe, любовь)","uk":"праіндоєвропейське *lewbʰ- (love, Liebe, любовь)","ar":"الهندية الأوروبية الأم *lewbʰ- (love، Liebe، любовь)","he":"הפרוטו-הודו-אירופית *lewbʰ- (love, Liebe, любовь)","sw":"Kihindi-Ulaya asilia *lewbʰ- (love, Liebe, любовь)"},
     kaerr: {"color":"#d97706","emoji":"⛵","en":"Old Norse kærr (kær-) (kärlek, kærlighed, kærleiki)","ja":"古ノルド語 kærr (kær-) (kärlek, kærlighed, kærleiki)","ko":"고대 노르드어 kærr (kær-) (kärlek, kærlighed, kærleiki)","zh":"古诺尔斯语 kærr (kær-) (kärlek, kærlighed, kærleiki)","yue":"古諾斯語 kærr (kær-) (kärlek, kærlighed, kærleiki)","vi":"tiếng Bắc Âu cổ kærr (kær-) (kärlek, kærlighed, kærleiki)","th":"ภาษานอร์สเก่า kærr (kær-) (kärlek, kærlighed, kærleiki)","id":"Norse Kuno kærr (kær-) (kärlek, kærlighed, kærleiki)","hi":"पुरानी नॉर्स kærr (kær-) (kärlek, kærlighed, kærleiki)","de":"altnordisch kærr (kær-) (kärlek, kærlighed, kærleiki)","fr":"le vieux norrois kærr (kær-) (kärlek, kærlighed, kærleiki)","it":"l'antico nordico kærr (kær-) (kärlek, kærlighed, kærleiki)","es":"el nórdico antiguo kærr (kær-) (kärlek, kærlighed, kærleiki)","pt":"o nórdico antigo kærr (kær-) (kärlek, kærlighed, kærleiki)","ru":"древнескандинавское kærr (kær-) (kärlek, kærlighed, kærleiki)","uk":"давньоскандинавське kærr (kær-) (kärlek, kærlighed, kærleiki)","ar":"النوردية القديمة kærr (kær-) (kärlek، kærlighed، kærleiki)","he":"הנורדית העתיקה kærr (kær-) (kärlek, kærlighed, kærleiki)","sw":"Kinorse cha kale kærr (kær-) (kärlek, kærlighed, kærleiki)"},
@@ -1340,13 +1344,13 @@ WORDS.love = {
     th: ["รัก", "rak˦˥"],
     id: ["cinta", "ˈtʃinta"],
     ms: ["cinta", "ˈtʃinta"],
-    hi: ["प्यार", "pjaːɾ"],
+    hi: ["प्यार / प्रेम", "pjaːɾ / pɾeːm"],  // second word प्रेम: English Wiktionary, प्रेम (Hindi) https://en.wiktionary.org/wiki/प्रेम#Hindi (2026-12-17)
     hns: ["piaar", "piaːr"],
     sa_edu: ["स्नेहः", "sneːɦɐh"],
     sa: ["प्रेम", "pɾeːmɐ"],
     bn: ["ভালোবাসা", "bʱalobaʃa"],
     rkt: ["মনোয়াব", "monojab"],
-    ur: ["محبت", "mʊɦəbːət"],
+    ur: ["محبت / پیار", "mʊɦəbːət / pjaːɾ"],  // second word پیار: English Wiktionary, پیار (Urdu) https://en.wiktionary.org/wiki/پیار#Urdu (2026-12-17)
     ta: ["காதல்", "kaːdal"],
     iru: ["kāhal", "kaːhal"],
     en: ["love", "lʌv"],
@@ -1383,7 +1387,7 @@ WORDS.love = {
     sbp: ["ulugano", "uluɡano"],
     rwk: ["ikunda", "ikunda"],
     asu: ["lukundo", "lukundo"],
-    tl: ["pag-ibig", "paɡˈʔibiɡ"],
+    tl: ["pag-ibig / pagmamahal", "paɡˈʔibiɡ / paɡmamaˈhal"],  // second word pagmamahal: English Wiktionary, pagmamahal (Tagalog), which cites Pambansang Diksiyonaryo https://en.wiktionary.org/wiki/pagmamahal#Tagalog (2026-12-17)
     agt: ["idduk", "ʔidːuk"],
     itb: ["—", "—"],
     ivv: ["addaw", "addaw"],

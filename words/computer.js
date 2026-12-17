@@ -731,6 +731,9 @@ WORDS.computer = {
     aiw: "english",
     bru: "plain",
   },
+  family2: {
+    sr: "english",
+  },
   routes: {
     english: {"color":"#2563eb","emoji":"💻","en":"English computer (Computer, компьютер, コンピューター)","ja":"英語 computer (Computer, компьютер, コンピューター)","ko":"영어 computer (Computer, компьютер, コンピューター)","zh":"英语 computer (Computer, компьютер, コンピューター)","yue":"英語 computer (Computer, компьютер, コンピューター)","vi":"tiếng Anh computer (Computer, компьютер, コンピューター)","th":"ภาษาอังกฤษ computer (Computer, компьютер, コンピューター)","id":"Inggris computer (Computer, компьютер, コンピューター)","hi":"अंग्रेज़ी computer (Computer, компьютер, コンピューター)","de":"englisch computer (Computer, компьютер, コンピューター)","fr":"l'anglais computer (Computer, компьютер, コンピューター)","it":"l'inglese computer (Computer, компьютер, コンピューター)","es":"el inglés computer (Computer, компьютер, コンピューター)","pt":"o inglês computer (Computer, компьютер, コンピューター)","ru":"английское computer (Computer, компьютер, コンピューター)","uk":"англійське computer (Computer, компьютер, コンピューター)","ar":"الإنجليزية computer (Computer، компьютер، コンピューター)","he":"האנגלית computer (Computer, компьютер, コンピューター)","sw":"Kiingereza computer (Computer, компьютер, コンピューター)"},
     computador: {"color":"#d97706","emoji":"🧮","en":"Spanish and Portuguese computador (from computar “to compute”) (computador, computadora)","ja":"スペイン語・ポルトガル語 computador(computar「計算する」から) (computador, computadora)","ko":"스페인어·포르투갈어 computador (computar ‘계산하다’에서) (computador, computadora)","zh":"西班牙语和葡萄牙语 computador(源自 computar“计算”) (computador, computadora)","yue":"西班牙語同葡萄牙語 computador(嚟自 computar「計算」) (computador, computadora)","vi":"tiếng Tây Ban Nha và Bồ Đào Nha computador (từ computar “tính toán”) (computador, computadora)","th":"ภาษาสเปนและโปรตุเกส computador (จาก computar “คำนวณ”) (computador, computadora)","id":"Spanyol dan Portugis computador (dari computar “menghitung”) (computador, computadora)","hi":"स्पेनी और पुर्तगाली computador (computar “गणना करना” से) (computador, computadora)","de":"spanisch und portugiesisch computador (von computar „rechnen“) (computador, computadora)","fr":"l'espagnol et le portugais computador (de computar « calculer ») (computador, computadora)","it":"lo spagnolo e il portoghese computador (da computar «calcolare») (computador, computadora)","es":"el español y portugués computador (de computar «calcular») (computador, computadora)","pt":"o espanhol e português computador (de computar «calcular») (computador, computadora)","ru":"испанское и португальское computador (от computar «вычислять») (computador, computadora)","uk":"іспанське й португальське computador (від computar «обчислювати») (computador, computadora)","ar":"الإسبانية والبرتغالية computador (من computar «حَسَبَ») (computador، computadora)","he":"הספרדית והפורטוגזית computador (מ-computar „לחשב”) (computador, computadora)","sw":"Kihispania na Kireno computador (kutoka computar “kukokotoa”) (computador, computadora)"},
@@ -1037,7 +1040,7 @@ WORDS.computer = {
     "sn": ["kombiyuta", "kombijuta"],
     "so": ["kombuyuutar", "kombujuːtar"],
     "sq": ["kompjuter", "kɔmˈpjutɛɾ"],
-    "sr": ["рачунар", "ratʃǔnaːr"],
+    "sr": ["рачунар / компјутер", "ratʃǔnaːr / kompjǔter"],  // second word компјутер: Wiktionary (Serbo-Croatian) https://en.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BC%D0%BF%D1%98%D1%83%D1%82%D0%B5%D1%80#Serbo-Croatian (2026-12-17)
     "st": ["khomputa", "kʰomputa"],
     "stq": ["Computer", "kɔmˈpjuːtər"],
     "su": ["komputer", "komputər"],

@@ -669,6 +669,9 @@ WORDS.who = {
     vot: "ke",
     pi: "kwis",
     ja_kanbun: "ta",
+    de_lut: "kwis",
+    fr_class: "kwis",
+    pal: "kwis",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1304,5 +1307,8 @@ WORDS.who = {
     vot: ["čen", "tʃen"],  // English Wiktionary 'čen' (Votic), via kaikki.org "čen (pron) who (interrogative); who, that (relative) — /ˈt͡ʃen/. From Proto-Finnic *ken."; IPA: Source /ˈt͡ʃen/. The row writes tʃ without a tie bar and puts no stress mark on monosyllables (luu /luː/).
     pi: ["को", "ko"],  // PTS Pali-English Dictionary (DSAL), s.v. ka˚ (pron. interr.) "Ka˚ (pron. interr.) [Sk. kaḥ … Ags. hwā (=E. who)] who? — m. ko, f. kā (nt. kiŋ, q.v.)"; IPA: Masculine nominative form, matching the row's pronoun cells (अहं /ahaŋ/, त्वं /tvaŋ/).
     ja_kanbun: ["誰", "taɾe"],  // 精選版 日本国語大辞典 (kotobank), たれ【誰・孰】 "「たれ」は…和文脈、漢文脈にも…用いられる… 「誰(タレ)か母也」(太平記); 「だれ」と変化したのは近世後期から; 文語脈の中では「たれ」"; IPA: Literary (kundoku) reading たれ, transcribed with the row's conventions (ɾ).
+    de_lut: ["wer", "veːr"],  // Luther, Das Newe Testament Deutzsch (1522), Lk 5:21, 8:25, de.wikisource "vnd sprachen, wer ist der, das er Gottis lesterung redet? ... Wer ist diser? denn er gepeut dem wind" https://de.wikisource.org/wiki/Das_Newe_Testament_Deutzsch/Lk; IPA: row-regular ENHG reading (w = /v/ as row Wasser ˈvasːər)
+    fr_class: ["qui", "ki"],  // Nicot, Thresor de la langue françoyse (1606), via ARTFL/DVLF "Qui, com. gen. Quis, interrogatiue, et qui relatiue. ... Qui est cet homme" https://dvlf.uchicago.edu/mot/qui; IPA: row-regular (qu = /k/)
+    pal: ["𐭪𐭩", "keː"],  // ru.wiktionary Pahlavi 'kē — кто' (wiktextract dump) "kē — кто (pron)" https://ru.wiktionary.org/wiki/kē; IPA: transcription kē; phonetic spelling ky in row letters (heterogram MNW not used, as row uses phonetic spellings)
   }
 };

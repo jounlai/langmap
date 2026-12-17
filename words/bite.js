@@ -484,6 +484,12 @@ WORDS.bite = {
     el_kath: "denk",
     ojp: "plain",
     it_dan: "mordere",
+    en_em: "bitan",
+    fr_class: "mordere",
+    de_lut: "bitan",
+    zh_tang: "plain",
+    zh_wenyan_edu: "plain",
+    ja_kanbun: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -925,5 +931,11 @@ WORDS.bite = {
     el_kath: ["δάκνω", "ˈðakno"],  // el.wiktionary δάκνω (Ancient Greek entry, glossed by Modern δαγκώνω) "δάκνω … ρήμα (grc) … δαγκώνω" https://el.wiktionary.org/wiki/δάκνω; IPA: Modern reading of an ancient form, as the row does for ἐσθίω esˈθio (δ = ð, κν = kn)
     ojp: ["噛む", "kamu"],  // 精選版 日本国語大辞典 (kotobank) か・む【噛・咬・嚼】①② "「三段に打ち折りて、〈略〉さがみに迦美 (カミ) て」(古事記 712 上)" https://kotobank.jp/word/噛む; IPA: Man'yōgana 迦美 ka-mi (A type), verb citation in -u as in the row (死ぬ sinu)
     it_dan: ["mordere", "ˈmɔrdere"],  // Dante, Inferno XXXIV 58 (it.wikisource) "A quel dinanzi il mordere era nulla verso 'l graffiar" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXIV; IPA: Regular Italian spelling; infinitive as the row (bevere ˈbevere)
+    en_em: ["bite", "bəit"],  // King James Bible 1611, Ecclesiastes 10:8 (OBD KJB-1611) "whoso breaketh an hedge, a serpent shall bite him" https://freely-given.org/OBD/KJB-1611/byC/ECC_C10.htm; IPA: row-regular: long i as /əi/ (fyre /fəir/, right /rəit/, spider /ˈspəidər/)
+    fr_class: ["mordre", "mɔrdr"],  // Dictionnaire de l'Académie française 1694, s.v. MORDRE "MORDRE. v. act. Serrer avec les dents. Un chien l'a mordu, l'a mordu au bras"; IPA: row-regular: like arbre /aːrbr/, oncle /ɔ̃kl/ (final -re without schwa), or /ɔr/
+    de_lut: ["beissen", "ˈbaɪ̯sən"],  // Luther Bible 1545, Galater 5:15 and Sprüche 23:32 "So jr euch aber vnternander beisset vnd fresset; Aber dar nach beist er wie eine Schlange" https://www.bibel-online.net/buch/luther_1545_letzte_hand/galater/5/; IPA: row-regular: ei /aɪ̯/ (Weib /vaɪ̯p/, Ey /aɪ̯/), infinitive -en /ən/
+    zh_tang: ["齧", "ŋɛt"],  // en.wiktionary 齧 (Classical Chinese quotation; Pulleyblank) "齧 to bite; to gnaw ... 灓水齧其墓 [Classical Chinese]; Middle Chinese ‹ nget ›; Pulleyblank /ŋɛt̚/" https://en.wiktionary.org/wiki/齧; IPA: Wiktionary Pulleyblank /ŋɛt̚/ written as row does (結 kɛt)
+    zh_wenyan_edu: ["齧", "jiːt˨"],  // en.wiktionary 齧 (to bite; Classical Chinese quotation; Jyutping jit6) "齧 to bite; to gnaw ... 灓水齧其墓 [Classical Chinese]; Jyutping: jit6" https://en.wiktionary.org/wiki/齧; IPA: Jyutping jit6 → /jiːt˨/ in row style (葉 jiːp˨)
+    ja_kanbun: ["齧む", "kamɯ"],  // 字通 via kotobank, 齧 "[字音] ケツ [字訓] かむ ...〔説文〕二下に「噬(か)むなり」とあり" https://kotobank.jp/word/齧; IPA: 字訓 かむ given by 字通, row-regular kana→IPA
   }
 };

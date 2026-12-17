@@ -400,6 +400,16 @@ WORDS.spit = {
     it_dan: "spuo",
     pi: "plain",
     hbo: "plain",
+    en_em: "spaetan",
+    fr_class: "craccare",
+    es_sgl: "spuo",
+    de_lut: "spiwan",
+    ja_heian: "plain",
+    ja_chu: "plain",
+    ko_mid: "plain",
+    osx: "spiwan",
+    ofs: "spiwan",
+    fa_clas: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -760,5 +770,15 @@ WORDS.spit = {
     it_dan: ["sputare", "spuˈtare"],  // Dante, Inferno XXV 138 (it.wikisource) "e l’altro dietro a lui parlando sputa." https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXV; IPA: Row convention: Tuscan spelling read regularly (cf. mangiare /manˈdʒare/); modern it sputare /spuˈtaːre/ without length
     pi: ["निट्ठुभति", "niʈːʰubʱati"],  // PTS Pali–English Dictionary p. 357 "Niṭṭhubhati … to spit out, to expectorate Vin i. 271" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=niṭṭhubhati; IPA: Regular Pali romanization in the row's style (aʈːʰi; 3sg present like खादति /kʰaːdati/)
     hbo: ["ירק", "jɔːˈraq"],  // Brown–Driver–Briggs / Strong's H3417 (biblehub) "II. יָרַק verb spit — Qal Perfect and Infinitive absolute יָרֹק יָרַק בְּפָנֶיהָ Numbers 12:14; וְיָרְקָה בְּפָנָיו Deuteronomy 25:9" https://biblehub.com/hebrew/3417.htm; IPA: Qal perfect 3ms in the row's Tiberian IPA (cf. שמע /ʃɔːˈmaʕ/, צחק /sˤɔːˈħaq/)
+    en_em: ["spit", "spɪt"],  // King James Bible 1611, Deuteronomy 25:9 ""...and spit in his face, and shall answer and say...""; IPA: row-regular (short i = /ɪ/ as in row fish /fɪʃ/, kiss /kɪs/)
+    fr_class: ["cracher", "kraʃe"],  // Dictionnaire de l'Académie française, 4th ed. (1762), via CNRTL "CRACHER: Pousser, jeter dehors la salive, le flegme, ou autre chose qui incommode dans la gorge, dans la bouche..." https://www.cnrtl.fr/definition/academie4/cracher; IPA: CNRTL/Wiktionary IPA kʁa.ʃe adapted to row (r, no syllable dots: row tonnerre /tɔnɛr/)
+    es_sgl: ["escupir", "eskuˈpiɾ"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg text ""...y la priesa que ella se da a escupir..."; "...escupió y remondóse el pecho"" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age orthography (row comer /koˈmeɾ/)
+    de_lut: ["speien", "ˈʃpaɪ̯ən"],  // Luther Bible 1545 (letzte Hand), Matthäus 26:67, bibel-online.net ""Da speieten sie aus in sein Angesichte / vnd schlugen jn mit feusten"" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/26/; IPA: row-regular (sp- = ʃp as row Spinne /ˈʃpɪnə/; ei = aɪ̯ as row Ey /aɪ̯/)
+    ja_heian: ["唾を吐く", "tuɸaki wo ɸaku"],  // 精選版 日本国語大辞典 s.v. 唾 (kotobank), citing 古本説話集 (c.1130) "「心地あしげにて、つはきをはき、ふしたり」(古本説話集(1130頃か)一九)" https://kotobank.jp/word/唾; IPA: kana つはきをはき; row keeps ハ行 as ɸ (row 川 kaɸa) and tu for つ (row 月 tuki); を = wo [verifier: kotobank confirms 「心地あしげにて、つはきをはき、ふしたり」. The IPA now has spaces between words, like the row's other multi-word cells (ja 'tsɯba o hakɯ', ja_kanbun 'dʑɯ o nasɯ')]
+    ja_chu: ["唾を吐く", "tsubaki wo ɸaku"],  // 精選版 日本国語大辞典 s.v. 唾 (kotobank), citing 日葡辞書 (1603-04) "「Tçubaqi(ツバキ)。Tçufaqi(ツハキ)よりもまさる。〈訳〉唾液。Tçubaqiuo(ツバキヲ)スル、または、ハク」(日葡辞書(1603‐04))" https://kotobank.jp/word/唾; IPA: Nippo Jisho romanization Tçubaqiuo … faku (f = ɸ); row uses ts (月 tsuki), uwo/wo for を [verifier: kotobank confirms 'Tçubaqiuo (ツバキヲ) スル、または、ハク' (日葡辞書). The IPA now has spaces between words, like the row's other multi-word cells.]
+    ko_mid: ["밭·다", "patʰta"],  // Wiktionary 뱉다, etymology {{ko-etym-native|ws|밭다〮|pàth-tá}} (first attested in the Worin seokbo, 1459) "From Middle Korean doublets 밭다〮 (pàth-tá) and 비왇다〮 (piwàth-tá) … These merged in the modern period to form 뱉다." https://en.wiktionary.org/wiki/뱉다; IPA: Yale pàth-tá; row tone-dot convention and aspirate ʰ (row 닢 /nipʰ/)
+    osx: ["spīwan", "ˈspiːwan"],  // Köbler, Altsächsisches Wörterbuch s.v. spīwan* "spīwan* 1, as., st. V. (1): nhd. speien, ausspucken; ne. spit (V.); ÜG.: lat. exspuere H … H im undar is ôgun spiuuun 5494" https://www.koeblergerhard.de/as/as_s.html; IPA: row-regular Old Saxon (row graban /ˈɡraβan/, fliogan); ī = iː
+    ofs: ["spīa", "ˈspiːa"],  // Köbler, Altfriesisches Wörterbuch s.v. spīa* "spīa* 5, afries., st. V. (1): nhd. speien; ne. spit (V.); … vgl. got. speiwan, an. spȳja, ae. spīwan, as. spīwan" https://www.koeblergerhard.de/afries/afries_s.html; IPA: row-regular Old Frisian (row grava /ˈɡrava/, drinka); ī = iː
+    fa_clas: ["خدو انداختن", "xuduː andaːxtan"],  // Steingass, Comprehensive Persian-English Dictionary (1892), s.v. خدو, via DSAL "خدو ḵẖudū, Spittle; — ḵẖudū andāḵẖtan, To spit, to spawl." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=spit; IPA: Steingass transliteration ḵẖudū andāḵẖtan mapped to row style (ḵẖ = x, ā = aː, ū = uː)
   }
 };

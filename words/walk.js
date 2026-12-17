@@ -511,6 +511,11 @@ WORDS.walk = {
     ty: "plain",
     el_kath: "plain",
     ojp: "plain",
+    fr_class: "markon",
+    en_em: "walkan",
+    de_lut: "plain",
+    es_sgl: "andare",
+    ja_kanbun: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -992,5 +997,10 @@ WORDS.walk = {
     ty: ["haere", "haeɾe"],  // Wiktionary (Tahitian haere) "haere: walk"; IPA: regular Tahitian spelling, as in the row's haere mai /haeɾe mai/
     el_kath: ["βαδίζω", "vaˈðizo"],  // el.wiktionary βαδίζω (learned word from Ancient Greek βαδίζω) "βαδίζω < λόγιο δάνειο αρχαία ελληνική βαδίζω … κινούμαι, προχωρώ, περπατώ" https://el.wiktionary.org/wiki/βαδίζω; IPA: el.wiktionary IPA vaˈði.zo
     ojp: ["歩く", "aruku"],  // 精選版 日本国語大辞典 (kotobank) ある・く【歩】 "「河風の寒き長谷を歎きつつ君が阿流久 (アルク) に似る人も逢へや」(万葉集 3・425)" https://kotobank.jp/word/歩く; IPA: Man'yōgana 阿流久 = a-ru-ku
+    fr_class: ["marcher", "marʃe"],  // Dictionnaire de l'Académie française, 1re édition (1694), s.v. MARCHER "MARCHER. v. n. Aller, s'avancer d'un lieu à un autre par le mouvement des pieds." https://dictionnaire-academie.fr/article/A1M0061; IPA: row-regular Classical French (row: manger /mɑ̃ʒe/, r as /r/)
+    en_em: ["walke", "wɔːk"],  // King James Bible 1611 (original spelling), Genesis 17:1, via Open Bible Data KJB-1611 "I am the almightie God, walke before me, and be thou perfect" https://freely-given.org/OBD/KJB-1611/byC/GEN_C17.htm; IPA: row-regular Early Modern English (row: daughter /ˈdɔːtər/)
+    de_lut: ["gehen", "ˈɡeːən"],  // Luther Bible 1545 (letzte Hand), 1. Mose 3:8, via bibel-online.net "8 VND sie höreten die stimme Gottes des HERRN / der im Garten gieng" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: row-regular Luther-era German (row: stehen /ʃteːən/ in goosebumps)
+    es_sgl: ["andar", "anˈdaɾ"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "porque él no estaba duecho a andar mucho a pie" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: comer /koˈmeɾ/)
+    ja_kanbun: ["步む", "ajɯmɯ"],  // KANJIDIC (via kanjiapi.dev) entry 步 (U+6B65): kun あるく, あゆむ; meanings step, pace, walk (https://kanjiapi.dev/v1/kanji/步) "歩 kun: ある.く, あゆ.む; meanings: walk" https://kanjiapi.dev/v1/kanji/歩; IPA: row-regular kun reading in classical verb form (row: 飲む /nomɯ/); ja_chu row also uses 歩む [verifier: The surface uses the traditional character 步 (U+6B65), but the cited entry was shinjitai 歩. KANJIDIC's 步 entry also gives あゆむ 'walk', so I pointed the source at]
   }
 };

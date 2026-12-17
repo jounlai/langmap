@@ -593,6 +593,9 @@ WORDS.belly = {
     de_lut: "bukaz",
     ja_chu: "hara",
     pdt: "bukaz",
+    fr_class: "venter",
+    ja_heian: "hara",
+    el_koi: "plain",
   },
   family2: {
     es: "plain",
@@ -1173,5 +1176,8 @@ WORDS.belly = {
     de_lut: ["Bauch", "baʊx"],  // Luther Bible 1545, Genesis 3:14, via bibel-online.net "Auff deinem Bauch soltu gehen / vnd erden essen dein leben lang" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: Row convention (Hauß /haʊs/)
     ja_chu: ["腹", "ɸaɾa"],  // 精選版 日本国語大辞典 (kotobank), はら【腹】 "はら【腹・肚】① 動物の体のうち、胴の下半部… [初出の実例]「大猪子が波良(ハラ)にある」(古事記・歌謡)" https://kotobank.jp/word/%E8%85%B9; IPA: Row convention: は=ɸa (母 /ɸaɸa/), r=ɾ
     pdt: ["Buck", "bʊk"],  // en.wiktionary 'Buck' (Plautdietsch) "Buck m (plural Bucks) — stomach, belly, tummy, abdomen; From Middle Low German bûk" https://en.wiktionary.org/wiki/Buck; IPA: Row orthography rule: short u=ʊ (Hunt /hʊnt/, Tung /tʊŋ/)
+    fr_class: ["ventre", "vɑ̃tr"],  // Dictionnaire de l'Académie française 1694 s.v. VENTRE (ARTFL Dictionnaires d'autrefois) "VENTRE. s. m. La capacité du corps de l'animal, où sont enfermez les boyaux. On l'appelle proprement, Le bas ventre. Avoir mal au ventre." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row style for final -tre (quatre /katr/), en = /ɑ̃/ (cent /sɑ̃/)
+    ja_heian: ["腹", "ɸara"],  // 字通 古辞書の訓 (kotobank 腹): 新撰字鏡 (c. 900) 腹 波良; 類聚名義抄 腹 ハラ "〔新撰字鏡〕腹 波良（はら） 〔名義抄〕腹 ムカフ・ハラ・アツクス・フトコロニス" https://kotobank.jp/word/%E8%85%B9; IPA: Phonogram 波良 = fara; the row writes Heian h- as /ɸ/ (火 /ɸi/, 母 /ɸaɸa/)
+    el_koi: ["κοιλία", "kyˈlia"],  // en.Wiktionary κοιλία (Ancient Greek; 4th c. CE Koine pronunciation line); NT usage e.g. Matthew 15:17 "the large hollow or cavity of the body, belly, abdomen, stomach; pronunciation 4th CE Koine /cyˈli.a/" https://en.wiktionary.org/wiki/κοιλία; IPA: Wiktionary Koine /cyˈli.a/ written with the row's k before front vowels (κυάνεος /kyˈaneos/)
   }
 };

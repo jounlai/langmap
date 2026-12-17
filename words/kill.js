@@ -570,6 +570,10 @@ WORDS.kill = {
     ojp: "plain",
     ja_chu: "plain",
     ja_kanbun: "plain",
+    en_em: "kill",
+    es_sgl: "matar_es",
+    fr_class: "tutari",
+    qwc: "plain",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1116,5 +1120,9 @@ WORDS.kill = {
     ojp: ["殺す", "kərəsu"],  // 精選版 日本国語大辞典 (kotobank), ころ・す【殺】; English Wiktionary ko2ro2su (< Proto-Japonic *kərəsu) "[初出の実例]「大き戸より 窺ひて 許呂佐(コロサ)むと すらくを知らに 姫遊びすも」(日本書紀（720）崇神一〇年九月・歌謡)"; IPA: Man'yōgana 許呂 = ko2 ro2 (乙類). The row writes o2 as ə (鳥 /təri/).
     ja_chu: ["殺す", "koɾosu"],  // 精選版 日本国語大辞典 (kotobank), ころ・す【殺】 "「病の莚に沈むで…家にては不殺(ころさ)じと思て」(今昔物語集（1120頃か）三一)"; IPA: Middle Japanese kana ころす, written the way the row writes its verbs (見る /miɾu/, 死ぬる /ɕinuɾu/: ɾ for r, su unchanged).
     ja_kanbun: ["殺す", "koɾosɯ"],  // 普及版 字通 (kotobank), 殺 [字訓] へらす・ころす "殺 … [字音] サツ・サイ・セツ [字訓] へらす・ころす"; IPA: Kun-reading ころす, written in the row's IPA style (ɯ for u: 骨 /hone/, 熊 /kɯma/, 杜鵑 /hototoɡisɯ/).
+    en_em: ["kill", "kɪl"],  // Shakespeare First Folio 1623 (Project Gutenberg #2270, original spelling) "kill him if he came" https://www.gutenberg.org/cache/epub/2270/pg2270.txt; IPA: row-regular: short i = ɪ as in row fish /fɪʃ/
+    es_sgl: ["matar", "maˈtaɾ"],  // Cervantes, Don Quijote (1605/1615), PG #2000 "¡Hijo Sancho, no bebas agua! ¡Hijo, no la bebas, que te matará!" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: as row comer /koˈmeɾ/
+    fr_class: ["tuer", "tɥe"],  // Molière, La Jalousie du Barbouillé (Œuvres complètes t.1, PG #40086) "Tiens, si tu ne m'ouvres, je m'en vais me tuer devant la porte" https://www.gutenberg.org/cache/epub/40086/pg40086.txt; IPA: row-regular: as row pluie /plɥi/, -er = e
+    qwc: ["wañuchiy", "waɲutʃij"],  // González Holguín 1608 (archive.org vocabulariodelal01gonz) "Matar el fuego. Huañuchini. / ... ni huañuchini. Acabar los enemigos" https://archive.org/details/vocabulariodelal01gonz; IPA: row-regular: ñ = ɲ, ch = tʃ as row chiri /tʃiɾi/; -y = j
   }
 };

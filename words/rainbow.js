@@ -966,6 +966,8 @@ WORDS.rainbow = {
     lkt: "other",
     pmh: "bow",
     gsw_als: "bow",
+    th_n: "rung",
+    wym: "bow",
   },
   routes: {
     bow: {"color":"#2563eb","emoji":"🏹","en":"a bow or arc","ja":"弓・弧","ko":"활 · 호","zh":"弓 · 弧","yue":"弓 · 弧","vi":"cây cung · vòng cung","th":"คันธนู · ส่วนโค้ง","id":"busur","hi":"धनुष · चाप","de":"Bogen","fr":"un arc","it":"un arco","es":"un arco","pt":"um arco","ru":"лук · дуга","uk":"лук · дуга","ar":"قوس","he":"קשת · קשת מעוגלת","sw":"upinde · tao"},
@@ -1884,5 +1886,7 @@ WORDS.rainbow = {
     lkt: ["wígmuŋke", "wíɡmũke"],  // Comparative Siouan Dictionary (csd.clld.org, 'thunder (1)' set, citing Buechel EB:755a) + en.wiktionary 'rainbow' translation table (Lakota wígmuŋke) "Proto-Dakota *wikrųke Lakota wignų́ke 'rainbow' EB:755a Dakota wíhmuŋke … 'rainbow' SRR:574b" https://csd.clld.org/parameters/130; IPA: Modern orthography wígmuŋke (Wiktionary table) read by the row's rules: acute = stress/high, Vŋ = nasal vowel (row: pȟéta pˣéta). The CSD Buechel spelling marks the accent on the second syllable, so the accent placement should be checked
     pmh: ["इंदधणु", "indadʱaɳu"],  // Paia-sadda-mahannavo (Sheth), entry इंद inda, compound °धणु (DSAL) "°धणु न °धनुष् १ शक्र-धनु, सूर्य की किरण मेघों पर पड़ने से आकाश में जो धनुष का आकार दीख पड़ता है वह। ... °हणु देखो °धणु (हे १, १८७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%87%E0%A4%82%E0%A4%A6&searchhws=yes; IPA: The PSM headword romanization is inda + dhaṇu. Devanagari Prakrit spelling is regular (ं before a dental stop = n, ध = dʱ, ण = ɳ), in the same style as the row's अग्गि /aɡːi and उदग /udaɡa.
     gsw_als: ["Räjeböje", "rɛjəbøjə"],  // Serge Kornmann, Wörterbüchlein Hochdeutsch–Elsässisch (Yoran Embanner 2005), as excerpted on Far Outliers; the same form appears in the Alsatian translation of en.wiktionary 'rainbow' ""Regenbogen = Räjeböje 'rainbow'" (Kornmann word list); en.wiktionary rainbow translations: {{tt|gsw|Räjeböje|m}} (Alsatian)" https://faroutliers.com/2008/02/04/vun-hochditsch-nooch-elsssisch; IPA: From the row's own spelling rule: the row writes rain Räje /rɛjə, so Räje- = /rɛjə/. In Kornmann's spelling ö is a rounded front vowel (Vogel = Vöjel, while unrounded words are spelled with e: schön = scheen), so -böje = /bøjə/. Length is left unmarked, as the row does for Räje
+    th_n: ["ฮุ้ง", "huŋ˦˥"],  // th.wiktionary ฮุ้ง (ภาษาคำเมือง section) + th.wiktionary รุ้ง translation table (คำเมือง: ᩁᩩ᩶ᨦ) "== ภาษาคำเมือง == * {{IPA|nod|/huŋ˦˥/|a=เชียงใหม่}} ... # {{altform|nod|ᩁᩩ᩶ᨦ}}; รุ้ง translations: 'คำเมือง: {{t|nod|ᩁᩩ᩶ᨦ}}' under 'แสงที่ปรากฏบนท้องฟ้าเป็นแถบโค้งสีต่าง ๆ 7 สี'" https://th.wiktionary.org/wiki/ฮุ้ง; IPA: Dictionary IPA, Chiang Mai (/huŋ˦˥/); tone matches the row's น้ำ nam˦˥ (same tone class and mark)
+    wym: ["ranaböga", "ˈranabøɡa"],  // pl.wiktionary ranaböga (język wilamowski), citing Gara 2003; variants raenaböga (Latosiński 1909 p.312), rǡnabȫga (Mojmir 1930 p.338) "ranaböga (język wilamowski) ... rzeczownik, rodzaj męski: (1.1) meteorol. tęcza; etymologia: rana + böga; por. niemiecki Regenbogen" https://pl.wiktionary.org/wiki/ranaböga; IPA: Row's own Gara orthography (ö = ø as in föguł /ˈføɡuw/, initial stress as in woser /ˈvɔsɐ/); no stated IPA, audio only
   },
 };

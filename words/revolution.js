@@ -343,6 +343,10 @@ WORDS.revolution = {
     zu: "overturn",
     vi_han: "mandate",
     el_kath: "rise",
+    fr_class: "roll",
+    zh_tang: "mandate",
+    zh_wenyan_edu: "mandate",
+    ja_kanbun: "mandate",
   },
   family2: {
     lez: "overturn",
@@ -364,6 +368,10 @@ WORDS.revolution = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        ja_kanbun: "shift",
+        zh_wenyan_edu: "shift",
+        zh_tang: "shift",
+        fr_class: "loan",
         el_kath: "learned",
         vi_han: "loan",
         aa: "plain",
@@ -651,6 +659,10 @@ WORDS.revolution = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        ja_kanbun: "geming",
+        zh_wenyan_edu: "geming",
+        zh_tang: "geming",
+        fr_class: "revolutio",
         el_kath: "plain",
         vi_han: "geming",
         aa: "plain",
@@ -1216,5 +1228,9 @@ WORDS.revolution = {
     zu: ["inguqulambuso", "iŋɡuǃulamˈbuso"],  // zuwiki article text (uses inguqulambuso throughout); enwikt guqula "change, turn over" + umbuso "state"
     vi_han: ["革命", "kac˧˥ meɲ˨˩˨"],  // Thiều Chửu Hán Việt tự điển s.v. 革 "Âm Hán Việt: cách … ② Ðổi, đổi chính thể khác gọi là cách mệnh 革命." https://hvdic.thivien.net/whv/革; IPA: readings cách mệnh in row style (白 bạch ɓac, 星 tinh tiɲ; sắc ˧˥, nặng ˨˩˨ as 象 tượng). 革命 is a Classical term (Yijing 湯武革命)
     el_kath: ["ἐπανάστασις", "epaˈnastasis"],  // LSJ via Logeion "ἐπανά-στᾰσις, εως, ἡ … 3 rising up against, insurrection, Hdt. 3.44" https://logeion.uchicago.edu/ἐπανάστασις; IPA: Modern reading of the learned -ις form (Katharevousa form of modern επανάσταση)
+    fr_class: ["révolution", "revɔlysjɔ̃"],  // Dictionnaire de l'Académie française, 1re éd. 1694, t. 2, s.v. REVOLUTION (ARTFL Dictionnaires d'autrefois) "Il signifie aussi fig. Vicissitude, grand changement dans la fortune, dans les choses du monde... le gain ou la perte d'une bataille cause de grandes revolutions dans un Estat." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular classical French as row writes personne /pɛrsɔnə/, nom /nɔ̃/; Wiktionnaire ʁe.vɔ.ly.sjɔ̃ with row's /r/
+    zh_tang: ["革命", "kəɨjk miajŋ"],  // en.wiktionary 革命 (Classic of Changes 革卦 湯武革命) with Middle Chinese Pulleyblank readings from en.wiktionary 革 and 命 "革命: 'to revolt' ... Attested earliest in the Classic of Changes, Book of Documents ... 湯武革命; 革 Pulleyblank /kəɨjk̚/; 命 Pulleyblank /miajŋH/" https://en.wiktionary.org/wiki/革命; IPA: Pulleyblank EMC as the row uses (名 miajŋ, 百 paɨjk); tone mark dropped per row
+    zh_wenyan_edu: ["革命", "kaːk˧ mɪŋ˨"],  // en.wiktionary 革命 (Classic of Changes 湯武革命; Cantonese Jyutping) "Attested earliest in the Classic of Changes ... 湯武革命 ... Jyutping: gaak3 ming6" https://en.wiktionary.org/wiki/革命; IPA: Jyutping gaak3 ming6 converted in row style (星 sɪŋ˥, 石 sɛːk˨)
+    ja_kanbun: ["革命", "kakɯmeː"],  // デジタル大辞泉 via kotobank, かく‐めい【革命】 "《「易経」革卦の「湯武命を革あらため、天に順したがいて人に応ず」から》 被支配階級が時の支配階級を倒して政治権力を握り…" https://kotobank.jp/word/革命; IPA: kana かくめい stated by the dictionary; row writes ei as /eː/ (流星 ɾʲɯːseː)
   }
 };

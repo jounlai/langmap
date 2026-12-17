@@ -616,6 +616,12 @@ WORDS.year = {
     el_kath: "plain",
     vot: "ede",
     ja_chu: "nian",
+    de_lut: "jera",
+    fr_class: "annus",
+    en_em: "jera",
+    qwc: "plain",
+    zh_wenyan_edu: "nian",
+    gmy: "plain",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1206,5 +1212,11 @@ WORDS.year = {
     el_kath: ["ἔτος", "ˈetos"],  // English Wiktionary 'ἔτος' (Ancient Greek, modern reading) and Greek 'έτος' "ἔτος IPA /é.tos/ → /ˈe.tos/; Greek έτος {{IPA|el|/ˈetos/}} # year" https://en.wiktionary.org/wiki/ἔτος; IPA: Wiktionary modern Greek pronunciation /ˈetos/
     vot: ["voosi", "ˈvoːsi"],  // English Wiktionary 'voosi' (Votic); listed under year translations "From Proto-Finnic *vooci. (Luutsa, Liivčülä) IPA: /ˈvoːsi/ ... (Central Votic) /ˈvoːsi/" https://en.wiktionary.org/wiki/voosi; IPA: Wiktionary phonemic IPA
     ja_chu: ["年", "toɕi"],  // 日本国語大辞典 via kotobank, とし【年】 "「この御子三つになり給年、御袴着のこと〈略〉いみじうせさせ給ふ」(出典：源氏物語（1001‐14頃）桐壺)" https://kotobank.jp/word/年; IPA: Heian とし with the row's convention s before i = ɕ (石 /iɕi/)
+    de_lut: ["Jar", "jaːr"],  // Luther, Das Newe Testament Deutzsch (1522), Lk 2:42, 13:7, de.wikisource "vnnd da er zwelff iar allt war ... Sihe, ich byn nu drey iar lang, alle iar komen" https://de.wikisource.org/wiki/Das_Newe_Testament_Deutzsch/Lk; IPA: row-regular ENHG reading; 1522 print writes i for j (iar), normalised to Jar as in the 1545 Bible; long a (MHG jâr)
+    fr_class: ["an", "ɑ̃"],  // Dictionnaire de l'Académie française, 1re éd. (1694), via ARTFL/DVLF "AN. s. m. Année, le temps que le soleil est à parcourir le Zodiaque. ... par an. le premier jour de l'an." https://dvlf.uchicago.edu/mot/an; IPA: row-regular (row blanc blɑ̃)
+    en_em: ["yeere", "jiːr"],  // King James Bible 1611 original spelling, Genesis 8:13 (en.wikisource) "in the sixe hundredth and one yeere, in the first moneth, the first day of the moneth" https://en.wikisource.org/wiki/Bible_(King_James_Version,_1611)/Genesis; IPA: row-regular EModE (row tree triː, sleepe sliːp: ee = /iː/)
+    qwc: ["wata", "wata"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Quechua-Spanish part (archive.org vocabulariodelal01gonz) "Huata. El año ... Huatan huatan. Todos los años. Huata huntta. Vn año entero." https://archive.org/details/vocabulariodelal01gonz; IPA: row's normalised spelling (hu- = w, as row upyay); /wata/
+    zh_wenyan_edu: ["年", "niːn˨˩"],  // CUHK 粵語審音配詞字庫 (Lexi-can) "年 ... 粵音 nin4 ... 年度, 年代" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/; IPA: Jyutping nin4 → row tone 4 ˨˩ (繩 sɪŋ˨˩, 誰 sɵy˨˩)
+    gmy: ["𐀸𐀵", "wetos"],  // IE-CoR, Mycenaean Greek 'year' (citing DMic.) "we-to | u̯étos | A.sg. in PY Aq 64.2 ... Unanimously interpreted as *ϝέτος (Att. ἔτος) 'year'." https://iecor.clld.org/; IPA: IE-CoR phonemic u̯étos, written in row style without accent (row 𐀕𐀜 mɛːnos, 𐀏𐀡 karpos)
   }
 };

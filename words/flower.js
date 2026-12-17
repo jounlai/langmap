@@ -627,6 +627,11 @@ WORDS.flower = {
     lzz: "plain",
     cmg: "cecek",
     ja_kanbun: "hua",
+    fr_class: "flos",
+    en_em: "flos",
+    de_lut: "blomo",
+    es_sgl: "flos",
+    ko_em: "plain",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1221,5 +1226,10 @@ WORDS.flower = {
     lzz: ["ფუქირი", "pʰukʰiri"],  // Wiktionary Laz entry "ფუქირი (pukiri) noun: flower, leaf; smallpox" https://en.wiktionary.org/wiki/%E1%83%A4%E1%83%A3%E1%83%A5%E1%83%98%E1%83%A0%E1%83%98; IPA: Georgian-script mapping as row uses it (ფ=pʰ ფარფალი /pʰarpʰali, ქ=kʰ ქვა /kʰva)
     cmg: ["ᠴᠡᠴᠡᠭ", "tʃetʃeɡ"],  // Wiktionary Mongolian entry цэцэг (Mongolian-script form) # flower" https://en.wiktionary.org/wiki/%D1%86%D1%8D%D1%86%D1%8D%D0%B3; IPA: row's script transliteration (ᠨᠠᠪᠴᠢ /nabtʃi, ᠲᠡᠮᠡᠭᠡ /temeɡe)
     ja_kanbun: ["花", "hana"],  // デジタル大辞泉 (kotobank) 漢字項目 花 "か【花】［漢字項目］［訓］はな １ はな。" https://kotobank.jp/word/%E8%8A%B1; IPA: kun reading はな; row writes h (母 /haha)
+    fr_class: ["fleur", "flœːr"],  // Dictionnaire de l'Académie française, 1re édition (1694), s.v. FLEUR "Ce que l'arbre ou la plante pousse, & qui se forme aprés, ou en fruit, ou en semence." https://dictionnaire-academie.fr/article/A1F0135; IPA: row-regular Classical French (row: cœur /kœːr/)
+    en_em: ["flowre", "ˈfləuər"],  // King James Bible 1611 (original spelling), Isaiah 40:7-8, via Open Bible Data KJB-1611 "The grasse withereth, the flowre fadeth" https://freely-given.org/OBD/KJB-1611/byC/ISA_C40.htm; IPA: row-regular Early Modern English (row: mountaine /ˈməuntɪn/, mouth /məuθ/)
+    de_lut: ["Blume", "ˈbluːmə"],  // Luther Bible 1545 (letzte Hand), Jesaja 40:7, via bibel-online.net "7 Das Hew verdorret / die Blume verwelcket" https://www.bibel-online.net/buch/luther_1545_letzte_hand/jesaja/40/; IPA: row-regular Luther-era German (row: Sonnenblum /ˈzɔnənbluːm/, Sonne /ˈzɔnə/)
+    es_sgl: ["flor", "floɾ"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000: 'algunas plantas y flores, que hacían el lugar apacible'; 'un hermoso jardín que está lleno de flores y rosas' "el otro de las armas de las flores; … Dulcinea, flor de la fermosura" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: amor /aˈmoɾ/) [verifier: The word and IPA are right, but the drafted quote ('flor de la fermosura') is figurative. I put in literal passages from the same text that I checked.]
+    ko_em: ["곳", "kot"],  // 譯語類解 (1690), 花草 section, Korean Wikisource transcription "藕花 ᄋᆕ화 ○년곳 (lotus = 년 + 곳 'flower')" https://ko.wikisource.org/wiki/%EC%97%AD%EC%96%B4%EC%9C%A0%ED%95%B4_(%EC%A0%95%EC%9E%90)/%E8%8A%B1%E8%8D%89; IPA: row-regular: 17th-c. seven-final spelling 곳 for Middle Korean 곶; row neutralises finals (짗 /tɕit/, 닢 /nip/)
   }
 };

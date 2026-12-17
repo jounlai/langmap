@@ -583,6 +583,10 @@ WORDS.see = {
     ja_kanbun: "mi",
     cmg: "uje",
     it_dan: "weyd",
+    de_lut: "sekw",
+    es_sgl: "weyd",
+    fr_class: "weyd",
+    qwc: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1145,5 +1149,9 @@ WORDS.see = {
     ja_kanbun: ["見る", "miɾɯ"],  // デジタル大辞泉 漢字項目「見」(kotobank) "けん【見】［漢字項目］ ［音］ケン ゲン ［訓］みる みえる みせる" https://kotobank.jp/word/見; IPA: the 訓 みる read in modern pronunciation like the row (飲む /nomɯ/)
     cmg: ["ᠦᠵᠡ-", "ydʒe-"],  // en.wiktionary үзэх (Mongolian), script ᠦᠵᠡᠬᠦ "{{mn-verb|ᠦᠵᠡᠬᠦ}} # to see" IPA: verb stem with hyphen like the row's ᠢᠳᠡ- /ide-/; ǰ = dʒ
     it_dan: ["vedere", "veˈdere"],  // Dante, Inferno XXI 4, 26, 28, it.wikisource "restammo per veder l’altra fessura … che, per veder, non indugia ’l partire" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXI; IPA: regular Italian spelling; full infinitive like the row's mangiare
+    de_lut: ["sehen", "ˈzeːən"],  // Luther Bible 1545, Matthew 13:13 "Denn mit sehenden Augen / sehen sie nicht / vnd mit hörenden Ohren / hören sie nicht" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/13/; IPA: Row-regular (initial s = z; Meer meːr)
+    es_sgl: ["ver", "beɾ"],  // Cervantes, Don Quijote I (1605) "¿Queréis ver si es verdad lo que digo?" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular: b/v merged, initial b as in beuer beˈβeɾ
+    fr_class: ["voir", "vweːr"],  // La Fontaine, Fables (1668), préface "que de voir ainsi croître une jeune plante" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular oi + r = weːr as in noir nweːr, boire bweːr
+    qwc: ["rikuy", "ɾikuj"],  // González Holguín, Vocabulario de la lengua general de todo el Peru llamada lengua Qquichua (1607/1608), archive.org "Ricuni. Ver mirar aduertir. … Ver. Ricuni ccahuani." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín 1sg Ricuni → infinitive rikuy in row normalisation (mikhuy mikʰuj)
   }
 };

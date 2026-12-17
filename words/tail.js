@@ -587,6 +587,7 @@ WORDS.tail = {
     en_em: "tagla",
     el_kath: "plain",
     ja_chu: "wei",
+    ja_kanbun: "wei",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1153,5 +1154,6 @@ WORDS.tail = {
     en_em: ["tail", "teːl"],  // King James Bible 1611, Judges 15:4 (Project Gutenberg #10) "took firebrands, and turned tail to tail, and put a firebrand in the midst" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row convention ai = eː (rain reːn)
     el_kath: ["οὐρά", "uˈra"],  // LSJ via Logeion "οὐρά, Ion. οὐρή, ἡ, (akin to ὄρρος) tail, of a lion … of a dog" https://logeion.uchicago.edu/οὐρά; IPA: Modern reading ου = u (row οὐράνιον uˈranion)
     ja_chu: ["尾", "wo"],  // Gakken Zen'yaku Kogo Jiten (Weblio古語辞典) を【尾】 "を 【尾】 名詞 ① （動物の）尾。 出典 拾遺集 恋三 「あしひきの山鳥のをのしだりをの…」" https://kobun.weblio.jp/content/尾; IPA: Historical kana を = /wo/ (wo and o still distinct in this period)
+    ja_kanbun: ["尾", "o"],  // 精選版 日本国語大辞典 (kotobank) お・を【尾】 "おを【尾】① 鳥獣のしりから細長く伸び出た部分。尻尾。しっぽ。 初出: 古事記（712）下・歌謡 「…鶺鴒(まなばしら) 袁(ヲ)行き合へ」" https://kotobank.jp/word/%E5%B0%BE; IPA: Native kun reading を, in the row's modern reading (水 /mizɯ/, 母 /haha/): を = /o/
   }
 };

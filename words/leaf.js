@@ -633,6 +633,11 @@ WORDS.leaf = {
     el_kath: "plain",
     ltg: "plain",
     ja_chu: "pa",
+    fr_class: "folium",
+    en_em: "laubaz",
+    de_lut: "bladaz",
+    es_sgl: "folium",
+    ja_kanbun: "pa",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1238,5 +1243,10 @@ WORDS.leaf = {
     el_kath: ["φύλλον", "ˈfilon"],  // English Wiktionary 'φύλλον' (Ancient Greek; translation for leaf 'part of a plant') "φύλλον IPA /pʰýl.lon/ → /ˈɸyl.lon/ → /ˈfi.lon/; leaf translations: Ancient Greek φύλλον n" https://en.wiktionary.org/wiki/φύλλον; IPA: Wiktionary modern reading /ˈfi.lon/, matching row (δένδρον /ˈðenðron/)
     ltg: ["lopa", "ˈlɔpa"],  // English Wiktionary 'lopa' (Latgalian); leaf translation table "From Proto-Balto-Slavic *lapāˀ. Cognates include Latvian lapa ... IPA [ˈlɔpa]; Noun: leaf" https://en.wiktionary.org/wiki/lopa; IPA: Wiktionary IPA [ˈlɔpa]
     ja_chu: ["葉", "ɸa"],  // 日本国語大辞典 via kotobank, は【葉】 "は【葉】 ... 古事記（712）中・歌謡 (citation in the entry)" https://kotobank.jp/word/葉; IPA: Heian h- as ɸ as in the row (花 /ɸana/)
+    fr_class: ["feuille", "fœj"],  // Dictionnaire de l'Académie française, 1re édition (1694), s.v. FEUILLE "Cette petite partie verte & mince, qui vient aux petites branches des arbres" https://dictionnaire-academie.fr/article/A1F0087; IPA: row-regular Classical French (row: œil /œːj/)
+    en_em: ["leafe", "leːf"],  // King James Bible 1611 (original spelling), Genesis 8:11, via Open Bible Data KJB-1611 "and loe, in her mouth was an Oliue leafe pluckt off" https://freely-given.org/OBD/KJB-1611/byC/GEN_C8.htm; IPA: row-regular Early Modern English (row: eate /eːt/, sea /seː/)
+    de_lut: ["Blat", "blat"],  // Luther Bible 1545 (letzte Hand), 1. Mose 8:11 with Luther's gloss, via bibel-online.net "Vnd sihe / ein Oleblat … Das blat bedeut das Euangelium" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/8/; IPA: row-regular Luther-era German (row: Handt /hant/)
+    es_sgl: ["hoja", "ˈoʃa"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "que no se mueve la hoja en el árbol sin la voluntad de Dios" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: hija /ˈiʃa/, ojo /ˈoʃo/)
+    ja_kanbun: ["葉", "ha"],  // KANJIDIC (via kanjiapi.dev) kun readings of 葉 "葉 kun: は; meanings: leaf" https://kanjiapi.dev/v1/kanji/葉; IPA: row-regular kun reading (row: 齒 /ha/)
   }
 };

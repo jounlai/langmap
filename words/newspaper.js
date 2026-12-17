@@ -413,6 +413,9 @@ WORDS.newspaper = {
     jbo: "plain",
     ie: "daily",
     el_kath: "daily",
+    en_em: "running",
+    fr_class: "coin",
+    es_sgl: "coin",
   },
   family2: {
     ar: "leaf",
@@ -445,6 +448,9 @@ WORDS.newspaper = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        es_sgl: "loan",
+        fr_class: "loan",
+        en_em: "loan",
         el_kath: "shift",
         ie: "loan",
         jbo: "plain",
@@ -809,6 +815,9 @@ WORDS.newspaper = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        es_sgl: "gazeta",
+        fr_class: "gazeta",
+        en_em: "courant",
         el_kath: "plain",
         ie: "dies",
         jbo: "plain",
@@ -1531,5 +1540,8 @@ WORDS.newspaper = {
     jbo: ["karni", "ˈkarni"],  // jbovlaste (official gismu definition) "karni — x1 is a journal/periodical/magazine/[newspaper] with content x2 published by x3 for audience x4" https://jbovlaste.lojban.org/dict/karni; IPA: regular Lojban spelling, penultimate stress
     ie: ["jurnale", "ʒurˈnale"],  // Haas English–Occidental dictionary (ie.wiktionary appendix n) "NEWSPAPER -- jurnale, gazette" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_n; IPA: Orthography rule: j = ʒ (row: manjar /manˈʒar/); stress on the vowel before the last consonant
     el_kath: ["ἐφημερίς", "efimeˈris"],  // Greek Wiktionary εφημερίδα (etymology, after the Λεξικό της Κοινής Νεοελληνικής) "εφημερίδα < αιτιατική -ίδα από την ἐφημερίς … σημασιολογικό δάνειο από το γαλλικό journal" https://el.wiktionary.org/wiki/εφημερίδα; IPA: Learned nominative form; regular modern reading, stress as in εφημερίδα /e.fi.meˈri.ða/
+    en_em: ["coranto", "kəˈrantoː"],  // John Ford, The Lady's Trial (licensed 1638), quoted in English Wiktionary 'coranto' (sense: historical early news broadsheet) "1638, John Ford, The Lady's Trial: "Of forged Corantos, monger of Gazets." — def. "(Historical) An early informational broadsheet..."" https://en.wiktionary.org/wiki/coranto; IPA: Wiktionary /kəˈɹæntəʊ/ mapped to row style (æ→a as cat /kat/, əʊ→oː as tobacco /təˈbakoː/)
+    fr_class: ["gazette", "ɡazɛt"],  // Dictionnaire de l'Académie française 1694, t.1 (ARTFL Dictionnaires d'autrefois); CNRTL étymologie: news-periodical sense 1611 (Cotgrave) "GAZETTE. sub. f. Cahier, feüille volante qu'on donne au public toutes les semaines, & qui contient des nouvelles de divers pays. Gazette de France, de Hollande." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular Classical French: final -tte = /t/ (no schwa, cf. semaine /səmɛn/), -e- /ɛ/
+    es_sgl: ["gazeta", "ɡaˈdzeta"],  // Gazeta nueva de los sucesos políticos y militares de la mayor parte de la Europa (Madrid, 1661-1662), first title in BOE's historical Gazeta collection "BOE Gazeta collection: earliest title "Gazeta nueva de los sucesos políticos y militares de la mayor parte de la Europa" (01/01/1661 - 01/12/1662)" https://www.boe.es/buscar/gazeta.php; IPA: row-regular Golden Age Spanish: z = /dz/ as nariz /naˈɾidz/, azul /aˈdzul/
   }
 };

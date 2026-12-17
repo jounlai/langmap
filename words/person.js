@@ -1199,6 +1199,8 @@ WORDS.person = {
     vmf: "mennisk",
     mwk: "plain",
     gsw_als: "mennisk",
+    dak: "plain",
+    tcs: "mann",
   },
   routes: {
     ghmo: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *ǵʰmṓ (homo, žmogus, om)","ja":"印欧祖語 *ǵʰmṓ (homo, žmogus, om)","ko":"인도유럽 조어 *ǵʰmṓ (homo, žmogus, om)","zh":"原始印欧语 *ǵʰmṓ (homo, žmogus, om)","yue":"原始印歐語 *ǵʰmṓ (homo, žmogus, om)","vi":"tiếng Ấn-Âu nguyên thủy *ǵʰmṓ (homo, žmogus, om)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵʰmṓ (homo, žmogus, om)","id":"Proto-Indo-Eropa *ǵʰmṓ (homo, žmogus, om)","hi":"आदि-भारोपीय *ǵʰmṓ (homo, žmogus, om)","de":"urindogermanisch *ǵʰmṓ (homo, žmogus, om)","fr":"le proto-indo-européen *ǵʰmṓ (homo, žmogus, om)","it":"il protoindoeuropeo *ǵʰmṓ (homo, žmogus, om)","es":"el protoindoeuropeo *ǵʰmṓ (homo, žmogus, om)","pt":"o proto-indo-europeu *ǵʰmṓ (homo, žmogus, om)","ru":"праиндоевропейское *ǵʰmṓ (homo, žmogus, om)","uk":"праіндоєвропейське *ǵʰmṓ (homo, žmogus, om)","ar":"الهندو-أوروبية الأم *ǵʰmṓ (homo، žmogus، om)","he":"הפרוטו-הודו-אירופית *ǵʰmṓ (homo, žmogus, om)","sw":"Kihindi-Kiulaya asilia *ǵʰmṓ (homo, žmogus, om)"},
@@ -2388,5 +2390,7 @@ WORDS.person = {
     vmf: ["Mensch", "mɛnʃ"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     mwk: ["moko", "moko"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     gsw_als: ["Mensch", "mɛnʃ"],  // Martin & Lienhart, Wörterbuch der elsässischen Mundarten (ElsWB), vol. 1, col. 694a, entry Mensch, Mënsch (Trier Wörterbuchnetz, lemid M00862) ""Mensch, Mënsch [Mèn(S) Lutterb. Rchw. Rapp. Str. K. Z. Han. Wörth Lobs. Lohr; Mant M.; Man Horbg. ...] 1. m. Mensch, Person, bes. Mannsperson. E gueter M. gutmütiger M. allg."" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=M00862; IPA: Strasbourg (Str.) form Mèn(S): è = open e, S = ʃ. The S was dropped in the API's word-by-word output, but the headword shows Mensch/Mënsch. Masculine sense 1 is 'Mensch, Person'; the neuter 'das Mensch' is a separate sense. If the row normalizes Str. è to æ as in Hërz /hærts, use mænʃ.
+    dak: ["wičhášta", "witʃʰáʃta"],  // S. R. Riggs, A Dakota-English Dictionary (Contributions to North American Ethnology VII, 1890), s.v. wi-ća'-śta (archive.org djvu text); the modern spelling wičhášta is from the Comparative Siouan Dictionary (csd.clld.org/parameters/591) "wi-ća'-śta, n. man, a man; mankind ... wi-ća'-śta-a-kan-tu, n. one of human kind, a mortal" https://archive.org/details/adakotaenglishd00rigggoog; IPA: Modern Dakota orthography is phonemic: čh = /tʃʰ/, š = /ʃ/, the acute marks stress/pitch, as in the row's phéta /pʰéta/
+    tcs: ["man", "man"],  // Glosbe English–Torres Strait Creole dictionary (contributor OliverDeBriz); compare the phrase 'man blo gei' (gay person) "man is the translation of "person" into Torres Strait Creole ... Phrases similar to "person": gay person geiman · man blo gei" https://glosbe.com/en/tcs/person; IPA: Phonemic Creole spelling as in the row's wata /wata/, ama /ama/
   }
 };

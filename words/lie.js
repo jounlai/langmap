@@ -467,6 +467,11 @@ WORDS.lie = {
     ie: "iacere",
     en_em: "legh",
     pi: "plain",
+    fr_class: "collocare",
+    de_lut: "legh",
+    zh_tang: "plain",
+    zh_wenyan_edu: "plain",
+    ja_kanbun: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -903,5 +908,10 @@ WORDS.lie = {
     ie: ["jacer", "ʒaˈtser"],  // ie.wiktionary Apéndice:anglés-interlingue l; also ie.wiktionary entry 'lie' "LIE -- v. jacer, reposar; (tell a ~) mentir" https://ie.wiktionary.org/wiki/lie; IPA: row spelling rules: j = ʒ (manjar /manˈʒar/), c before e = ts (pollice /poˈlitse/), regular final-syllable stress; same as the Interlingua row jacer /ʒaˈtser/
     en_em: ["lie", "ləi"],  // King James Bible 1611 (original spelling), Psalm 23:2 "He maketh me to lie downe in greene pastures" https://textusreceptus.thekingsbible.com/KJV1611/19/23; IPA: row convention: ME long i = əi (eye /əi/, right /rəit/, fyre /fəir/)
     pi: ["सेति", "seːti"],  // PTS Pali-English Dictionary (DSAL), s.v. seti & sayati "seti & sayati: to lie down, to sleep; (applied) to be in a condition, to dwell" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=seti&searchhws=yes; IPA: regular Pali spelling; e written long, as in the row's मेघ /meːɡʱa/ and केस /keːsa/; 3sg present, as in खादति
+    fr_class: ["se coucher", "sə kuʃe"],  // Dictionnaire de l'Académie française 1694, s.v. COUCHER "Il signifie aussi, Estendre de son long, soit pour reposer ou autrement. On le coucha sur son lit... il se coucha par"; IPA: row-regular: ou /u/ (pou /pu/), ch /ʃ/ (chien /ʃjɛ̃/), -er /e/, je /ʒə/ schwa
+    de_lut: ["ligen", "ˈliːɡən"],  // Luther Bible 1545, Psalm 4:9; 1. Könige 7:48 "Jch lige vnd schlaffe gantz mit frieden; einen gülden Tisch / darauff die schawbrot ligen" https://www.bibel-online.net/buch/luther_1545_letzte_hand/psalm/4/; IPA: row-regular: open-syllable long vowel as Regen /ˈreːɡən/, Vogel /ˈfoːɡəl/
+    zh_tang: ["臥", "ŋwa"],  // en.wiktionary 臥 (lie down; Pulleyblank) "臥 ... STEDT compare it to Tibetan ཉལ (nyal, 'to lie down, sleep'); Pulleyblank /ŋwaH/" https://en.wiktionary.org/wiki/臥; IPA: Wiktionary Pulleyblank /ŋwaH/, tone mark dropped per row (火 hwa)
+    zh_wenyan_edu: ["臥", "ŋɔː˨"],  // en.wiktionary 臥 (lie down; Jyutping ngo6); kotobank デジタル大辞泉 臥 '横になって寝る' "臥 ... ('to lie down, sleep'); Jyutping: ngo6" https://en.wiktionary.org/wiki/臥; IPA: Jyutping ngo6 → /ŋɔː˨/ in row style (火 fɔː˧˥)
+    ja_kanbun: ["臥す", "ɸɯsɯ"],  // デジタル大辞泉 via kotobank, が【臥】［漢字項目］ "［音］ガ（グヮ）（呉）（漢） ［訓］ふす ふせる 横になって寝る。" https://kotobank.jp/word/臥; IPA: kun reading ふす given by the dictionary; standard ふ = [ɸɯ]
   }
 };

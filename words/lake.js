@@ -540,6 +540,15 @@ WORDS.lake = {
     en_em: "plain",
     fkv: "jawra",
     fit: "jawra",
+    de_lut: "saiwiz",
+    fr_class: "lacus",
+    zh_tang: "hu",
+    zh_wenyan_edu: "hu",
+    zh_yuan: "hu",
+    ja_kanbun: "hu",
+    qwc: "plain",
+    h_vedic: "plain",
+    cmg: "naxur",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1046,5 +1055,14 @@ WORDS.lake = {
     en_em: ["lake", "leːk"],  // KJB 1611 original spelling, Rev 19:20 "These both were cast aliue into a lake of fire burning with brimstone." https://freely-given.org/OBD/KJB-1611/byC/REV_C19.htm; IPA: Row's eː for ME ā (name /neːm/, whale /ʍeːl/)
     fkv: ["järvi", "ˈjærʋi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup innsjø "innsjø (subst.) (subst.) järvi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=innsjø; IPA: Row orthography (ʋ for v, æ for ä)
     fit: ["järvi", "ˈjærʋi"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup sjö "sjö (N) (N) järvi … Lapplands blåa sjöar Lapin sinijärvet" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=sjö; IPA: Row orthography
+    de_lut: ["See", "zeː"],  // Luther Bible 1545 (LUTH1545), Lukas 5:1-2 "daß er stand am See Genezareth und sah zwei Schiffe am See stehen" https://www.biblegateway.com/passage/?search=Lukas+5&version=LUTH1545; IPA: row style: Schnee /ʃneː/, Sonne /ˈzɔnə/ (initial s = z)
+    fr_class: ["lac", "lak"],  // Dictionnaire de l'Académie française 1694 (ARTFL); also Nicot, Thresor 1606 "LAC. s. m. Grand amas, grande estenduë d'eaux dormantes. Un grand lac." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: orthographic, final c pronounced; row style
+    zh_tang: ["湖", "ɦɔ"],  // Wiktionary 湖, Middle Chinese (Baxter) hu, fanqie 戸吳切 (匣 initial, 模 final) "Middle Chinese (Baxter): hu; Fanqie: 戸吳切; Initial 匣; Final 模" https://en.wiktionary.org/wiki/湖; IPA: homophone of 胡, which the row writes ɦɔ (胡蝶 ɦɔ dɛp)
+    zh_wenyan_edu: ["湖", "wuː˨˩"],  // Wiktionary 湖, Cantonese Jyutping wu4 "Cantonese (Jyutping): wu4" https://en.wiktionary.org/wiki/湖; IPA: Jyutping wu4 → wuː˨˩ (tone 4 = 21) in row tone letters
+    zh_yuan: ["湖", "xu"],  // Zhongyuan Yinyun (1324), ytenx: 湖 in 胡小韻 #1830, initial 曉, final 魚模合, yangping "湖 中原音韻胡小韻 ... 聲母 曉 韻母 魚模合 聲調 陽平" https://ytenx.org/trngyan/dzih/湖; IPA: same syllable as 胡, which the row writes xu (胡蝶 xu tiɛ)
+    ja_kanbun: ["湖", "mizɯːmi"],  // Wiktionary 湖 (Japanese kun reading みずうみ) "{{ja-pron|acc=3|みず.うみ}} a lake" https://en.wiktionary.org/wiki/湖; IPA: row style long vowels with ː (流星 /ɾʲɯːseː/)
+    qwc: ["qucha", "qutʃa"],  // González Holguín 1608, Spanish-Quechua book, s.v. Lago (Internet Archive OCR) "Lago sin [suelo] ... cocha" https://archive.org/details/vocabulariodelal01gonz; IPA: the row already writes qucha /qutʃa/ in mama qucha 'sea'
+    h_vedic: ["सरः", "sɐ́rɐɦ"],  // Monier-Williams (Cologne), s.v. saras; Wiktionary सरस् (tr. sáras) "saras n. 'anything flowing or fluid', a lake, large sheet of water, pond, pool, tank, RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=saras; IPA: Wiktionary accent sáras; nominative -aḥ written ɐɦ as in आपः /áːpɐɦ/
+    cmg: ["ᠨᠠᠭᠤᠷ", "naɣur"],  // Wiktionary нуур / ᠨᠠᠭᠤᠷ (inherited from Classical Mongolian ᠨᠠᠭᠤᠷ) "{{inh+|mn|cmg|ᠨᠠᠭᠤᠷ}}, from {{inh|mn|xng|ᠨ᠋ᠠᠭ᠍ᠤᠷ}} ... lake" IPA: row transliteration style (ᠠᠭᠤᠯᠠ /aɣula/)
   }
 };

@@ -471,6 +471,12 @@ WORDS.all = {
     ja_kanbun: "plain",
     hbo: "kull",
     pi: "sarwas",
+    en_em: "h2el",
+    de_lut: "h2el",
+    es_sgl: "totus",
+    qwc: "plain",
+    ja_chu: "plain",
+    ojp: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -902,5 +908,11 @@ WORDS.all = {
     ja_kanbun: ["皆", "mina"],  // en.wiktionary 皆 (kun みな) "みな (mina): everyone, everybody; all, everything" https://en.wiktionary.org/wiki/皆; IPA: Row's modern kun-reading rule
     hbo: ["כֹּל", "koːl"],  // Strong's H3605 (BibleHub) "כֹּל kol: All, every, whole, entire, total ... Genesis 1:31 כָּל־" https://biblehub.com/hebrew/3605.htm; IPA: Row's Tiberian rule (holam = oː, as in דֹּב /doːv/)
     pi: ["सब्ब", "sabːa"],  // en.wiktionary sabba (Pali; Devanagari सब्ब) "sabba: whole; all; Inherited from Sanskrit सर्व (sarva)" https://en.wiktionary.org/wiki/sabba; IPA: Row rule: geminate = ː (अग्गि /aɡːi/)
+    en_em: ["all", "ɔːl"],  // King James Bible (1611), Romans 3:23 "For all have sinned, and come short of the glory of God"; IPA: row-regular: the a before l and the au vowel = /ɔː/, as in the row's daughter /ˈdɔːtər/
+    de_lut: ["alle", "ˈalə"],  // Luther Bible 1545, Matthäus 11:28 "Kommet her zu mir alle, die ihr mühselig und beladen seid"; IPA: row-regular, as in the modern de row alle /ˈalə/; final -e = /ə/ (Affe /ˈafə/)
+    es_sgl: ["todo", "ˈtoðo"],  // Cervantes, Don Quijote I (1605), Project Gutenberg #2000 "era antes y primero de todos los rocines del mundo"; IPA: row-regular: intervocalic d = /ð/ (dedo /ˈdeðo/); same lemma as the modern es row todo
+    qwc: ["llapa", "ʎapa"],  // González Holguín, Vocabulario … Qquichua (1608) "Llapa. Todos. … Llapancilla … Vniuersal (also: Tucuy. Todo, o todos)"; IPA: ll = /ʎ/ as in the row's killa /kiʎa/
+    ja_chu: ["皆", "mina"],  // 精選版 日本国語大辞典 (kotobank) みな【皆】 "① 居合わすすべての人。全部の人。また、あるもの全部 … ② 残らず。すべて。ことごとく。みんな"; IPA: kana みな; the form is the same in every period (row Heian 皆 mina)
+    ojp: ["皆", "mina"],  // 精選版 日本国語大辞典 (kotobank) みな【皆】: 日本書紀 (720) 応神十三年 歌謡「人未那 (ミナ) 取り」; 日本霊異記 (810–824)「恋は未奈 (ミナ)…」 "「下枝 (しづえ) らは 人未那 (ミナ) 取り」(日本書紀（720）応神一三年・歌謡) 「恋は未奈 (ミナ) 我が上に落ち…」(万葉集)"; IPA: man'yōgana 未那/未奈 = mi1 + na; kō-rui mi is written plain mi in the row (耳 mimi) [verifier: The word and IPA are confirmed: 未那 in the Nihon Shoki song. One detail is wrong: kotobank credits the 「恋は未奈…」 example to the 日本霊異記, not the 万葉集, so the source i]
   }
 };

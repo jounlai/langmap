@@ -603,6 +603,12 @@ WORDS.small = {
     vot: "peeni",
     pi: "plain",
     cop: "plain",
+    en_em: "smal",
+    de_lut: "klaini",
+    es_sgl: "plain",
+    fr_class: "pittus",
+    otk: "kicug",
+    pal: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1178,5 +1184,11 @@ WORDS.small = {
     vot: ["peeni", "ˈpeːni"],  // Vadja keele sõnaraamat (Institute of the Estonian Language) "peeni K R-Eur. M Kõ Lu … 1. väike, peen | vn маленький, малый … nii õli peen niku tšärpäne" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=väike&F=V&C06=et; IPA: regular Votic orthography; ee = long e
     pi: ["खुद्द", "kʰudːa"],  // PTS Pali-English Dictionary p. 238 "Khudda (adj.) [Vedic kṣudra] small, inferior, low; trifling" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=khudda; IPA: regular Pali reading; stem form as this row uses (दीघ, पूर)
     cop: ["ⲕⲟⲩⲓ", "kuji"],  // en.wiktionary Coptic ⲕⲟⲩⲓ "IPA [ˈku.ji] (Sahidic) … Adjective # small, little. # young." https://en.wiktionary.org/wiki/ⲕⲟⲩⲓ; IPA: Wiktionary Sahidic IPA; stress dropped as in most row cells
+    en_em: ["small", "smɔːl"],  // King James Bible 1611 (original spelling), Genesis 19:11, Wikisource transcription Page:BibleKJV1611-002.pdf/18 "with blindnes, both ſmall and great" https://en.wikisource.org/wiki/Page:BibleKJV1611-002.pdf/18; IPA: row style: horse /hɔrs/; -all words had /ɔː/ by c. 1600
+    de_lut: ["klein", "klaɪ̯n"],  // Luther Bible 1545 (LUTH1545), 1. Mose 1:16 "und ein kleines Licht, das die Nacht regiere" https://www.biblegateway.com/passage/?search=1+Mose+1&version=LUTH1545; IPA: row style: Stein /ʃtaɪn/, Ey /aɪ̯/
+    es_sgl: ["pequeño", "peˈkeɲo"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "apenas los pequeños y pintados pajarillos" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: araña /aˈɾaɲa/
+    fr_class: ["petit", "pəti"],  // La Fontaine, Fables (1668-94), Project Gutenberg #56327 "Pas un seul petit morceau" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: row style: cheval /ʃəval/ (schwa)
+    otk: ["𐰚𐰃𐰲𐰏", "kitʃiɡ"],  // Wiktionary 𐰚𐰃𐰲𐰏 (Old Turkic) "{{head|otk|adjective|ts=kičig}} small, little, young; ant. 𐰋𐰓𐰜 bedük" https://en.wiktionary.org/wiki/𐰚𐰃𐰲𐰏; IPA: transcription kičig; row style eliɡ, satʃ
+    pal: ["𐭧𐭥𐭫𐭲", "xwurd"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "xwurd [hwlt' | N ~] small, little." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; hwlt spelled with heth as in the row's 𐭧𐭥𐭫𐭱𐭩𐭲 xwaršēd
   }
 };

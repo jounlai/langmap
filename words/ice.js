@@ -485,6 +485,9 @@ WORDS.ice = {
     ja_kanbun: "plain",
     acw: "plain",
     szl: "ledus",
+    de_lut: "isa",
+    es_sgl: "gelu",
+    ko_em: "eoreum",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -932,5 +935,8 @@ WORDS.ice = {
     ja_kanbun: ["氷", "koːɾi"],  // en.wiktionary 氷 (こおり ← こほり) "historical spelling こほり (kofori) ... → /koːri/" https://en.wiktionary.org/wiki/氷; IPA: Row uses historical kana with modern pronunciation (食らふ /kɯɾaɯ/), so こほり = /koːɾi/
     acw: ["ثلج", "taldʒ"],  // en.wiktionary ثلج, Hijazi Arabic section "Hijazi Arabic noun: IPA /tald͡ʒ/ or /θald͡ʒ/: snow; ice cube" https://en.wiktionary.org/wiki/ثلج; IPA: Source IPA; same as the row's snow cell (a genuine snow/ice polysemy)
     szl: ["lōd", "lot"],  // en.wiktionary lōd (Silesian) "Silesian: IPA /ˈlot/; uncountable: ice (water in solid form)" https://en.wiktionary.org/wiki/lōd; IPA: Source IPA; monosyllable shown without stress as in the row (kot /kɔt/)
+    de_lut: ["Eys", "aɪ̯s"],  // Luther Bible 1545 (letzte Hand), Hiob 38:29, via bibel-online.net "29 Aus wes Leib ist das Eys gegangen? vnd wer hat den Reiffen vnter dem Himel gezeuget?" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/38/; IPA: row-regular Luther-era German (row: Ey /aɪ̯/, weis /vaɪ̯s/)
+    es_sgl: ["yelo", "ˈʝelo"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "querer persuadir que el sol no alumbra, ni el yelo enfría, ni la tierra sustenta" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: yo /ʝo/)
+    ko_em: ["어름", "əɾɯm"],  // 譯語類解 (1690), 地理 section, Korean Wikisource transcription "氷牌 빙패 빙빼 ○어름조각 / 氷凌 빙링 ○살어름" https://ko.wikisource.org/wiki/%EC%97%AD%EC%96%B4%EC%9C%A0%ED%95%B4_(%EC%A0%95%EC%9E%90)/%E5%9C%B0%E7%90%86; IPA: row-regular Early Modern Korean hangul reading (row: 구름 /kuɾɯm/, 바람 /paɾam/); same word as ko_mid 어·름 /əɾɨm/
   }
 };

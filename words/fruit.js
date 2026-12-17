@@ -524,6 +524,15 @@ WORDS.fruit = {
     pi: "phala",
     szl: "ovote",
     azb: "mewag",
+    en_em: "fructus",
+    de_lut: "fructus",
+    es_sgl: "fructus",
+    fr_class: "fructus",
+    hbo: "piry",
+    zh_yuan: "guo",
+    ja_chu: "plain",
+    pal: "plain",
+    hy_grab: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1015,5 +1024,14 @@ WORDS.fruit = {
     pi: ["फल", "pʰala"],  // Pali Text Society Pali-English Dictionary (Rhys Davids & Stede), via DSAL "Phala1 (nt.) [cp. Vedic phala ...] 1. (lit.) fruit (of trees etc.)" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=phala&searchhws=yes&matchtype=exact; IPA: PTS form phala; the row's regular Devanagari/Pali transcription (थनित /tʰanita)
     szl: ["ôwoc", "ˈwɔvɔts"],  // Wiktionary Silesian entry (ref. Silling Silesian dictionary) "ôwoc ... Noun ... fruit; Further reading: Silling" https://en.wiktionary.org/wiki/%C3%B4woc; IPA: Wiktionary /ˈwɔ.vɔt͡s/, syllable dot and tie bar dropped per row style (pić /pitɕ)
     azb: ["مئیوه", "mejˈvæ"],  // Wiktionary Azerbaijani entry meyvə IPA [mejˈvæ]; fruit" https://en.wiktionary.org/wiki/meyv%C9%99; IPA: Wiktionary IPA
+    en_em: ["fruit", "fruːt"],  // King James Bible 1611 (original spelling), Genesis 1:11, Wikisource transcription "the fruit tree, yeelding fruit after his kinde" https://en.wikisource.org/wiki/Page:BibleKJV1611-002.pdf/1; IPA: row style: long uː as in moone /muːn/
+    de_lut: ["Frucht", "frʊxt"],  // Luther Bible 1545 (LUTH1545), 1. Mose 1:11 "da ein jeglicher nach seiner Art Frucht trage" https://www.biblegateway.com/passage/?search=1+Mose+1&version=LUTH1545; IPA: row style: Mund /mʊnt/, Drach /drax/
+    es_sgl: ["fruta", "ˈfɾuta"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "todo género de fruta seca para vuestra merced" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: trueno /ˈtɾweno/
+    fr_class: ["fruit", "frɥi"],  // Dictionnaire de l'Académie française 1694 (ARTFL) "FRUIT. substantif masculin. Ce que les arbres & les plantes portent, pour la propagation de leur espece" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row style: pluie /plɥi/
+    hbo: ["פרי", "pəˈriː"],  // Wiktionary פרי (Hebrew, a=hbo IPA); Strong's H6529 "{{IPA|he|/pəˈriː/|a=hbo}} ... (biblical) fruit" https://en.wiktionary.org/wiki/פרי; IPA: Wiktionary Biblical Hebrew IPA
+    zh_yuan: ["果", "kuɔ"],  // Zhongyuan Yinyun (1324), ytenx: 果小韻 #4182, initial 見, final 歌戈合 "小韻 果 序號 4182 聲母 見 韻母 歌戈合 韻部 歌戈 聲調 上聲" https://ytenx.org/trngyan/dzih/果; IPA: same final as 火, which the row writes xuɔ; 見 = k
+    ja_chu: ["果物", "kudamono"],  // Wiktionary 果物 (sense dated from 934, citing 日本国語大辞典) "(from 934) edible fruit that grows on trees or shrubs" https://en.wiktionary.org/wiki/果物; IPA: row style: plain kana reading くだもの (no dz before a/o)
+    pal: ["𐭡𐭫", "bar"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "bar [bl | N ~] fruit, produce, profit. (English index: fruit bar, bār, mēwag)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; bl with L for r
+    hy_grab: ["պտուղ", "ptuɫ"],  // Wiktionary պտուղ (Old Armenian) "{{xcl-noun}} # fruit # (figuratively) fruit, produce, effect, result" https://en.wiktionary.org/wiki/պտուղ; IPA: row-regular orthography: ղ = ɫ (կղզի /kɫzi/, աստղ /astɫ/)
   }
 };

@@ -606,6 +606,10 @@ WORDS.ash = {
     ojp: "hui",
     ja_kanbun: "hui",
     it_dan: "cinis",
+    en_em: "asko",
+    fr_class: "cinis",
+    de_lut: "asko",
+    es_sgl: "cinis",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1187,5 +1191,9 @@ WORDS.ash = {
     ojp: ["灰", "papi"],  // 精選版 日本国語大辞典 (kotobank) はい はひ【灰】① "「斑鳩の宮を焼く。灰 (ハヒ) の中に骨を見でて」(日本書紀 720 皇極二年, 図書寮本訓)" https://kotobank.jp/word/灰; IPA: Historical kana はひ with OJ p for later h, as in the row (骨 pone). The kana is a later reading of the 720 text (medium, like the row's 書 pumi)
     ja_kanbun: ["灰", "hai"],  // 精選版 日本国語大辞典 (kotobank) はい はひ【灰】 "はい はひ【灰】 物の燃え尽きた後に残る粉状の物質。もえがら。" https://kotobank.jp/word/灰; IPA: Kun reading はい in modern pronunciation, the row's rule for single characters (骨 hone)
     it_dan: ["cenere", "ˈtʃenere"],  // Dante, Inferno XXIV 100–101 (it.wikisource) "com'el s'accese e arse, e cener tutto convenne che cascando divenisse" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXIV; IPA: Regular Italian spelling as the row (pane ˈpane); cener is the apocopated form of cenere
+    en_em: ["ashes", "ˈaʃəz"],  // Shakespeare First Folio 1623 (Project Gutenberg #2270), King John ""To ashes, ere our blood shall quench that fire:"" https://www.gutenberg.org/ebooks/2270; IPA: row-regular: short a = /a/ (cat /kat/), unstressed -es /əz/ (husband /ˈhʊzbənd/)
+    fr_class: ["cendre", "sɑ̃dr"],  // Nicot, Thresor de la langue françoyse 1606; Dictionnaire de l'Académie française 1694 (ARTFL) "Nicot 1606: "Cendre, Cinis. Cendre esteincte, Fauilla."" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: en = /ɑ̃/ (vent /vɑ̃/), final -dre /dr/ (cf. vendredy, arbre /aːrbr/)
+    de_lut: ["Asche", "ˈaʃə"],  // Grimm, Deutsches Wörterbuch s.v. Asche (DWDS ¹DWB), citing Luther "Luther 3, 389: "und wollen schlecht gottes haus zu boden und zu aschen haben."" https://www.dwds.de/wb/dwb/Asche; IPA: row-regular ENHG: sch = /ʃ/ (Fisch /fɪʃ/), final -e = /ə/ (Sonne /ˈzɔnə/)
+    es_sgl: ["ceniza", "tseˈnidza"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. CENIZA (archive.org OCR) "CENIZA; propiamente es el polvo menudo que queda de la materia que ha consumido el fuego" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: c(e) = /ts/ (cinco /ˈtsinko/), z = /dz/ (nariz /naˈɾidz/)
   }
 };

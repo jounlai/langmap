@@ -499,6 +499,11 @@ WORDS.sing = {
     azb: "plain",
     frr: "singwanan",
     ja_kanbun: "plain",
+    de_lut: "singwanan",
+    en_em: "singwanan",
+    es_sgl: "keh2n",
+    fr_class: "keh2n",
+    qwc: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -959,5 +964,10 @@ WORDS.sing = {
     azb: ["اوخوماق", "oxuˈmɑɡ"],  // Wiktionary Azerbaijani entry oxumaq (classical Arabic spelling) IPA [oxuˈmɑx]; translation 'sing: oxumaq'" https://en.wiktionary.org/wiki/oxumaq; IPA: Wiktionary [oxuˈmɑx] with row final -ɑɡ convention
     frr: ["schunge", "ˈʃʊŋə"],  // Wiktionary North Frisian entry (Mooring) "schunge (Mooring) [ˈʃʊŋə] to sing" https://en.wiktionary.org/wiki/schunge; IPA: Wiktionary IPA, Mooring-labelled (row is Mooring: wååder, iilj)
     ja_kanbun: ["歌ふ", "ɯtaɯ"],  // デジタル大辞泉 (kotobank) 歌う / 漢字項目 歌 "うた・う〔うたふ〕【歌う／謡う…】［動ワ五（ハ四）］１ 音楽的な高低・調子などをつけて発声する; 歌 ［訓］うた うたう" https://kotobank.jp/word/%E6%AD%8C%E3%81%86; IPA: historical kana うたふ read as row does 食らふ /kɯɾaɯ
+    de_lut: ["singen", "ˈzɪŋən"],  // Luther Bible 1545, Exodus 15:1 "JCh wil dem HERRN singen / Denn er hat ein herrliche That gethan" https://www.bibel-online.net/buch/luther_1545_letzte_hand/2_mose/15/; IPA: Row-regular (initial s = z as in Saltz zalts, Sonne ˈzɔnə)
+    en_em: ["sing", "siŋ"],  // King James Bible (1611), Exodus 15:1 "I will sing unto the LORD, for he hath triumphed gloriously" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row-regular: i before ŋ as in drinke driŋk
+    es_sgl: ["cantar", "kanˈtaɾ"],  // Cervantes, Don Quijote I (1605) "De esa manera, Antonio, bien podrás hacernos placer de cantar un poco" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular
+    fr_class: ["chanter", "ʃɑ̃te"],  // La Fontaine, Fables (1668) "Il entendit chanter un coq du voisinage." https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular (manger mɑ̃ʒe)
+    qwc: ["takiy", "takij"],  // González Holguín, Vocabulario (1607/1608) "Taquini, o taquicuni. Cantar solo sin baylar … Cantar. Taquini taquicuni." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Taquini → takiy (row normalisation)
   }
 };

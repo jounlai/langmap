@@ -499,6 +499,10 @@ WORDS.rope = {
     it_dan: "chorda",
     ja_kanbun: "plain",
     pi: "plain",
+    fr_class: "chorda",
+    h_vedic: "plain",
+    pal: "plain",
+    qwc: "plain",
   },
   family2: {
     es_mx: "chorda",
@@ -969,5 +973,9 @@ WORDS.rope = {
     it_dan: ["corda", "ˈkɔrda"],  // Dante, Inferno XVI 106 (it.wikisource) "Io avea una corda intorno cinta" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XVI; IPA: Regular Tuscan reading; the modern it row gives corda /ˈkɔrda/
     ja_kanbun: ["綱", "tsɯna"],  // 学研全訳古語辞典 (Weblio古語辞典) 綱 "つな【綱】名詞 ① つな。縄の太いもの。" https://kobun.weblio.jp/content/綱; IPA: Kana reading つな in the row's IPA (tsɯ)
     pi: ["रज्जु", "radʒːu"],  // PTS Pali–English Dictionary p. 562 "Rajju (f.) [Vedic rajju, cp. Lat. restis rope] a cord, line, rope S ii. 128; Vin ii. 120" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=rajju; IPA: Regular Pali romanization to IPA with the row's gemination style (aɡːi, asːu)
+    fr_class: ["corde", "kɔrd"],  // Dictionnaire de l'Académie française, 1re éd. (1694), via ARTFL/DVLF; also Nicot, Thresor (1606) "CORDE. s. f. Tortis ordinairement de chanvre. On en fait aussi de cotton, de laine, de soye ... Grosse corde. petite corde." https://dvlf.uchicago.edu/mot/corde; IPA: row-regular classical French (row vert vɛrt, mère mɛːr: final e mute)
+    h_vedic: ["रज्जुः", "rɐ́dʑdʑuɦ"],  // Monier-Williams, Sanskrit-English Dictionary (Cologne), s.v. rajju, p. 861 "rájju f. ... a rope, cord, string, line, RV. &c. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: MW accented form rájju; nominative with visarga as row अग्निः /ɐɡníɦ
+    pal: ["𐭫𐭮𐭭", "rasan"],  // ru.wiktionary (Pahlavi entries, wiktextract dump): rasan 'верёвка'; MacKenzie CPD spelling lsn "rasan — верёвка (noun)" https://ru.wiktionary.org/wiki/rasan; IPA: Pahlavi transcription rasan; row writes r with 𐭫 (𐭮𐭥𐭧𐭫 suxr)
+    qwc: ["waska", "waska"],  // González Holguín, Vocabulario (1608), Spanish-Quechua part "Soga o cordel Huasca." https://archive.org/details/vocabulariodelal01gonz; IPA: row normalised spelling (hua- = wa)
   }
 };

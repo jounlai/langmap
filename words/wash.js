@@ -461,6 +461,13 @@ WORDS.wash = {
     egl: "lewh",
     azb: "yu",
     ja_kanbun: "arapa",
+    de_lut: "waskan",
+    fr_class: "lewh",
+    en_em: "waskan",
+    hbo: "plain",
+    xct: "kraw",
+    pal: "xsawd",
+    qwc: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -890,5 +897,12 @@ WORDS.wash = {
     egl: ["lavèr", "laˈvɛːr"],  // Wiktionary Emilian entry lavèr (Bologna), ref. Vitali 1999 p.139 "lavèr (Bologna) to wash" https://en.wiktionary.org/wiki/lav%C3%A8r; IPA: Wiktionary IPA /laˈvɛːr/; row is Bolognese (mèder, âcua) [verifier: Confirmed: IPA /laˈvɛːr/, Bologna-labelled, 'to wash'. Only the citation changes: the entry cites Vitali 1999 p.139, not Lepri & Vitali 2002.]
     azb: ["یوماق", "juˈmɑɡ"],  // Wiktionary Azerbaijani entry yumaq, Arabic-script variant ... yumaq (transitive) to wash" https://en.wiktionary.org/wiki/yumaq; IPA: Wiktionary [juˈmɑx]; final q written ɡ per row's Iranian convention (یانماق /jɑnˈmɑɡ)
     ja_kanbun: ["洗ふ", "aɾaɯ"],  // デジタル大辞泉 (kotobank) 洗う / 漢字項目 洗 "あら・う〔あらふ〕【洗う】［動ワ五（ハ四）］１ 水などを使って汚れを取り去る; 洗 ［訓］あらう" https://kotobank.jp/word/%E6%B4%97%E3%81%86; IPA: historical kana あらふ read as row does 食らふ /kɯɾaɯ
+    de_lut: ["wasschen", "ˈvaʃən"],  // Luther, Das Newe Testament Deutzsch (1522), Joh 13:5, 13:6, 13:8 (infinitive); Mt 6:17 imperative 'wasche'; de.wikisource "Wenn du aber fastist, so salbe deyn hewbt, vnnd wasche deyn angesicht" https://de.wikisource.org/wiki/Das_Newe_Testament_Deutzsch/Mt; IPA: row-regular ENHG reading (cf. row Wasser ˈvasːər, essen ˈɛsːən); infinitive of attested wasche [verifier: The Mt 6:17 quote checks out ('salbe deyn hewbt, vnnd wasche deyn angesicht'), but that is the imperative. The 1522 print spells the infinitive 'wasschen' (Joh ]
+    fr_class: ["laver", "lave"],  // Dictionnaire de l'Académie française, 1re éd. (1694), via ARTFL/DVLF "LAVER. v.a. Nettoyer avec de l'eau ou quelque autre chose de liquide. ... se laver les mains." https://dvlf.uchicago.edu/mot/laver; IPA: row-regular (row manger mɑ̃ʒe: -er = /e/)
+    en_em: ["wash", "waʃ"],  // King James Bible 1611 original spelling, Genesis 19:2 (en.wikisource 'Bible (King James Version, 1611)/Genesis') "and tarie all night, and wash your feete, and ye shall rise vp early" https://en.wikisource.org/wiki/Bible_(King_James_Version,_1611)/Genesis; IPA: row-regular EModE (row cat kat, hand hand: a = /a/, pre-rounding)
+    hbo: ["רחץ", "rɔːˈħasˤ"],  // Brown-Driver-Briggs / Strong's H7364 (biblehub lexicon) "רָחַץ rachats ... BDB: 'wash, wash off, away, bathe'; Gen 18:4 וְרַחֲצוּ 'and wash your feet'" https://biblehub.com/hebrew/7364.htm; IPA: Tiberian vocalisation רָחַץ read in row style (row אמר ʔɔːˈmar, טוב tˤoːv: qamets ɔː, emphatic ˤ)
+    xct: ["འཁྲུད", "kʰrud"],  // Jäschke, A Tibetan-English Dictionary (1881), English-Tibetan vocabulary (archive.org tibetanenglishdi00jsuoft) "Wash vb. a. ḫkrud-pa, resp. bsil-ba." https://archive.org/details/tibetanenglishdi00jsuoft; IPA: Wylie 'khrud read as row does for drink འཐུང /tʰuŋ/ (prefix འ unwritten in IPA, bare verb stem)
+    pal: ["𐭱𐭥𐭮𐭲𐭭", "ʃustan"],  // IE-CoR, Middle Persian 'wash' (present šōyēd, past stem šwst- /šust-/) "šōyēd | ʃoːj- | šwyd | Past šwst- /šust-/" https://iecor.clld.org/; IPA: infinitive from IE-CoR past stem /šust-/ + -an, as row verbs are infinitives (𐭧𐭥𐭯𐭲𐭭 xuftan)
+    qwc: ["mayllay", "majʎaj"],  // González Holguín, Vocabulario (1608) "Mayllani. Lavar alguna cosa. ... Mayllak ... Lavandero" https://archive.org/details/vocabulariodelal01gonz; IPA: 1sg mayllani → infinitive in -y as row verbs (mikhuy, upyay); ll = /ʎ/ as row lluqʼi
   }
 };

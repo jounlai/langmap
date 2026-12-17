@@ -857,6 +857,10 @@ WORDS.grandmother = {
     kjg: "unknown",
     com: "split",
     ake: "one",
+    alt: "unknown",
+    swb: "one",
+    arc: "unknown",
+    brh: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1658,5 +1662,9 @@ WORDS.grandmother = {
     kjg: ["jaʔ", "jaʔ"],  // Wiktionary, Reconstruction:Proto-Austroasiatic/jaʔ, descendants list: Khmuic > Proto-Khmuic *jaʔ > Khmu (after Sidwell 2024 #AA052) "Khmu: jaʔ (under Proto-Khmuic *jaʔ, PAA *jaʔ 'grandmother')" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/jaʔ; IPA: The source gives the form as a phonemic transcription. The row writes Khmu in IPA in both columns (maʔ /maʔ).
     com: ["huutsi", "huːtsi"],  // Comanche Dictionary (Comanche Language and Cultural Preservation Committee), SIL Webonary "huutsi — grandmother on father's side; huutsi / huutsi̠ — paternal grandmother; grandchild (reciprocal term); kaku — maternal grandmother, grandchild (reciprocal term)" https://www.webonary.work/comanche/?s=grandmother&search=Search; IPA: Regular Comanche orthography as the row uses it: double vowel = long (huupi /huːpi, huutsuu /huːtsuː), ts = /ts/. Paternal term chosen to match the map's convention (hi दादी, th ย่า, sv farmor). The maternal term is kaku.
     ake: ["noʼ", "noʔ"],  // Akawaio–English dictionary, SIL Webonary "noꞌ (poss: ɨnoꞌ) n grandmother; dir add: noꞌnoꞌ; dir add: koꞌkoi" https://www.webonary.work/akawaio/?s=grandmother&search=Search; IPA: ꞌ → ʼ /ʔ/ per the row (tɨʼ /tɨʔ). This is the term of reference, the same register as the row's mother=saŋ (the dictionary's 'san', the indirect-address term for mother).
+    alt: ["јаана", "dʲaːˈna"],  // fr.wiktionary јаана (altaï du Sud) "== {{langue|alt}} == ... '''јаана''' # Grand-mère." IPA: Regular Altai Cyrillic as the row uses it (ј = dʲ as in јылдыс /dʲɯlˈdɯs/, аа = aː, final stress as in эне /eˈne/). Single source; the form is јаан 'big' + ана 'mother'
+    swb: ["koko", "koko"],  // fr.wiktionary koko (shimaoré), imported from Ylangue "== {{langue|swb}} == ... '''koko''' (pl : mahoko) # Grand-mère, veuve, vieille." https://fr.wiktionary.org/wiki/koko; IPA: Transparent Latin orthography as the row uses it (mama /mama/)
+    arc: ["סָבְתָא", "saːvtaː"],  // Comprehensive Aramaic Lexicon (CAL), entry sbh, sbtˀ (sāḇtā) n.f. "sbh, sbtˀ (sāḇā, sāḇtā) n.f. old woman ... 1 old woman JLAtg, Gal, Syr, JBA ... grandmother Gal, JBAmb, JBA ▶ PTSan 27b: אתא על סבתא 'he had sex with the grandmother'" https://cal.huc.edu/oneentry.php?lemma=sbh%20N&cits=all; IPA: CAL vocalization sāḇtā; spirantized ḇ written as v, following the row's θ for ṯ (אֶשָּׁתָא /ʔeʃʃaːθaː/). Attested in Galilean and Babylonian Aramaic only
+    brh: ["امّا", "amːa"],  // en.wiktionary اما (Brahui), citing Bray, Brahui Language II, ammā p.53, and DED 183 "Brahui ... head=اَمّا # mother, grandmother # (occasionally) sister, daughter # respectful term of address to any woman. References: Bray, ammā, page 53" https://en.wiktionary.org/wiki/اما; IPA: Bray's romanization ammā; geminate written ː as in the row's لمّہ /lumːa/. Polysemous: the source glosses mother and grandmother, and the row's 'mother' is لمّہ
   },
 };

@@ -512,6 +512,9 @@ WORDS.nail = {
     de_lut: "naglaz",
     ja_chu: "plain",
     ltg: "noghs",
+    en_em: "naglaz",
+    fr_class: "unguis",
+    es_sgl: "unguis",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -993,5 +996,8 @@ WORDS.nail = {
     de_lut: ["Nagel", "ˈnaːɡəl"],  // Luther Bible 1545, Deuteronomy 21:12 (plural of the fingernail word), via bibel-online.net "So füre sie in dein Haus / vnd las jr das Har abscheren / vnd jre Negel beschneiten" https://www.bibel-online.net/buch/luther_1545_letzte_hand/5_mose/21/; IPA: Row convention (Vogel /ˈfoːɡəl/, Name /ˈnaːmə/). Singular Nagel; the 1545 plural is Negel
     ja_chu: ["爪", "tsume"],  // 精選版 日本国語大辞典 (kotobank), つめ【爪】 "つめ【爪】① 手の指または足指の先に生じる角質物… [初出の実例]「手足の爪(つめ)も抜か令めて」(古事記)" https://kotobank.jp/word/%E7%88%AA; IPA: Row convention for Late Middle Japanese affricates (水 /midzu/), so つ=tsu
     ltg: ["nogs", "nɔks"],  // en.wiktionary 'nogs' (Latgalian), citing Bukšs & Placinskis 1973 p. 379 and Andronov & Leikuma 2008 p. 147 "nogs m (diminutive nadzeņš) — fingernail; IPA: [ˈnɔks]" https://en.wiktionary.org/wiki/nogs; IPA: Source IPA [ˈnɔks]. The stress mark is dropped on the monosyllable, matching the row (guņs /ɡunʲtsʲ/)
+    en_em: ["naile", "neːl"],  // Shakespeare First Folio 1623 (Project Gutenberg #2270), The Comedie of Errors ""But with these nailes, Ile plucke out these false eyes,"" https://www.gutenberg.org/ebooks/2270; IPA: row-regular: ai = /eː/ as rain /reːn/; final -e silent
+    fr_class: ["ongle", "ɔ̃ɡl"],  // Dictionnaire de l'Académie française 1694, t.2 (ARTFL) "ONGLE. s. m. Partie dure & ferme qui couvre le dessus du bout des doigts par dehors. Les ongles des mains." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: on = /ɔ̃/, -gle /ɡl/ as oncle /ɔ̃kl/
+    es_sgl: ["uña", "ˈuɲa"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. VÑA "VÑA, del nombre Latino unguis... Tienen los hombres vñas en los dedos de las manos y de los pies" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: ñ = /ɲ/ (araña /aˈɾaɲa/)
   }
 };

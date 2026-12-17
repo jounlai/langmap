@@ -600,6 +600,14 @@ WORDS.grass = {
     cmg: "plain",
     gez: "plain",
     it_dan: "herba",
+    en_em: "grasaz",
+    de_lut: "grasaz",
+    es_sgl: "herba",
+    fr_class: "herba",
+    zh_tang: "cao",
+    zh_wenyan_edu: "cao",
+    zh_yuan: "cao",
+    pal: "plain",
   },
   family2: {
     pt: "plain",
@@ -1170,5 +1178,13 @@ WORDS.grass = {
     cmg: ["ᠡᠪᠡᠰᠦ", "ebesy"],  // en.wiktionary өвс (Mongolian), traditional-script form "{{mn-noun|ᠡᠪᠡᠰᠦ}} # grass # hay # herb" IPA: transliteration ebesü in the row's style (ᠡᠯᠡᠰᠦ /elesy/)
     gez: ["ሣዕር", "saːʕr"],  // en.wiktionary ሣዕር (Ge'ez; Dillmann 259–260, Leslau Comp. 525a) "{{head|gez|noun|tr1=śaʿr|plural|አሥዕርት}} # herb, grass, herbage, vegetation, hay" https://en.wiktionary.org/wiki/ሣዕር; IPA: Wiktionary transliteration śaʿr in the row's style (ś = s as in ሠናይ /sanaːj/; CaCC like ጸጕር /sˤaɡʷr/) [verifier: The word is confirmed: 'herb, grass, herbage, vegetation, hay'. But ሣ is 4th order (ā), and the row writes 4th order as aː (ዓሣ /ʕaːsaː/, ሣሬት /saːreːt/). So the ]
     it_dan: ["erba", "ˈɛrba"],  // Dante, Purgatorio VII 74, it.wikisource "da l’erba e da li fior, dentr’a quel seno" https://it.wikisource.org/wiki/Divina_Commedia/Purgatorio/Canto_VII; IPA: regular Italian spelling, open ɛ
+    en_em: ["grasse", "ɡras"],  // King James Bible 1611 (original spelling), Genesis 1:11, Wikisource transcription Page:BibleKJV1611-002.pdf/1 "Let the earth bring foorth graſſe, the herbe yeelding ſeed" https://en.wikisource.org/wiki/Page:BibleKJV1611-002.pdf/1; IPA: row style: short TRAP vowel as in cat /kat/
+    de_lut: ["Gras", "ɡraːs"],  // Luther Bible 1545 (LUTH1545, BibleGateway), 1. Mose 1:11 "Es lasse die Erde aufgehen Gras und Kraut" https://www.biblegateway.com/passage/?search=1+Mose+1&version=LUTH1545; IPA: row style: Regen /ˈreːɡən/, Nase /ˈnaːzə/
+    es_sgl: ["yerba", "ˈʝeɾβa"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "él y Sancho se sentaron sobre la yerba verde" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: yo /ʝo/, árbol /ˈaɾβol/ (b/v = β)
+    fr_class: ["herbe", "ɛrb"],  // Dictionnaire de l'Académie française, 1st ed. 1694 (ARTFL Dictionnaires d'autrefois) "HERBE. s. f. Espece de plante dont la substance est molle, tendre ... Herbe nouvelle. herbe verte." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row style: terre /tɛr/, arbre /aːrbr/
+    zh_tang: ["草", "tsʰaw"],  // Wiktionary 草, Middle Chinese (Baxter) tshawX, fanqie 采老切, rhyme 豪 "Middle Chinese (Baxter): tshawX; Fanqie: 采老切; Rhyme: 豪" https://en.wiktionary.org/wiki/草; IPA: row style for 豪 rhyme: 島 /taw/; 清 initial tsʰ as in 蜻 tsʰeŋ; no tone marks
+    zh_wenyan_edu: ["草", "tsʰou˧˥"],  // Wiktionary 草, Cantonese Jyutping cou2 "Cantonese (Jyutping): cou2" https://en.wiktionary.org/wiki/草; IPA: Jyutping cou2 → tsʰou˧˥ in row tone letters (火 fɔː˧˥)
+    zh_yuan: ["草", "tsʰɑu"],  // Zhongyuan Yinyun 中原音韻 (1324), 韻典網 ytenx: 草小韻 #3831, initial 清, final 蕭豪開, rising tone "小韻 草 序號 3831 聲母 清 韻母 蕭豪開 韻部 蕭豪 聲調 上聲" https://ytenx.org/trngyan/dzih/草; IPA: row style for the 豪-type 蕭豪 final: 島 /tɑu/; 清 = tsʰ
+    pal: ["𐭢𐭩𐭠𐭧", "ɡijaːh"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "giyā(h) [gyʾh | (M gyʾw), N ~] grass." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; row writes final h with heth (𐭬𐭠𐭧 māh) and y as j (drajaː)
   }
 };

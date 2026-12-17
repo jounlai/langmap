@@ -528,6 +528,8 @@ WORDS.stand = {
     szl: "steh",
     ofs: "steh",
     ie: "steh",
+    fr_class: "plain",
+    de_lut: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1013,5 +1015,7 @@ WORDS.stand = {
     szl: ["stŏć", "stɔtɕ"],  // en.wiktionary stŏć (Silesian) "# (intransitive) to stand; IPA /stɔt͡ɕ/" https://en.wiktionary.org/wiki/stŏć; IPA: Wiktionary IPA (first variant), tie bar dropped as in the row's pić /pitɕ/
     ofs: ["standa", "ˈstanda"],  // Köbler, Altfriesisches Wörterbuch "standa 70 und häufiger, stonda, afries., st. V. (6): nhd. stehen … ne. stand (V.), stay (V.)" https://www.koeblergerhard.de/afries/afries_s.html; IPA: regular Old Frisian spelling, the row's convention (sitta /ˈsitta/)
     ie: ["star", "star"],  // ie.wiktionary star (Interlingue) "{{ie-verb-ar|sta}} (íntransitiv) … en: to stand; fr: être debout; de: stehen" https://ie.wiktionary.org/wiki/star; IPA: regular Interlingue spelling, the row's rule (manjar /manˈʒar/)
+    fr_class: ["estre debout", "ɛtr dəbu"],  // Nicot, Thresor de la langue francoyse 1606 s.v. Debout; Académie française 1694 s.v. DEBOUT (ARTFL Dictionnaires d'autrefois) "Nicot 1606: 'Debout, Estre ou se tenir debout sur ses pieds, Stare.' Académie 1694: 'Debout. adv. Sur pied, sur ses pieds. Il est debout, debout sur ses pieds. se tenir debout.'" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Period spelling estre (cf. row's isle, roy), s silent; the modern fr row has être debout /ɛtʁ dəbu/, here with the row's r
+    de_lut: ["stehen", "ˈʃteːən"],  // Grimm, Deutsches Wörterbuch s.v. stehen A.2.a.α, citing Luther (Weimarer Ausgabe 24, 575) and Luther's Bible (DWDS) "so das der leib nicht kan auff den fuͤssen stehen (Luther 24, 575, 26 Weim. ausg.); und David der koͤnig stund auff seinen fuͤssen und sprach (1. chron. 29, 2)" https://www.dwds.de/wb/dwb/stehen; IPA: Regular, like the modern de row's stehen /ˈʃteːən/; infinitive like the row's essen, trincken
   }
 };

@@ -671,6 +671,9 @@ WORDS.tobacco = {
     se: "tabaco",
     ar_eg: "tabaco",
     jbo: "plain",
+    fa_clas: "tanbaku",
+    ja_chu: "smoke",
+    xct: "tanbaku",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1317,5 +1320,8 @@ WORDS.tobacco = {
     se: ["duhpát", "ˈduhpaːt"],  // fr.wiktionary duhpát (Same du Nord) "duhpát /ˈduhpat/ — Tabac (à fumer)."; IPA: fr.wiktionary /ˈduhpat/, á written aː as in row (čáhci /ˈtʃaːhtsi/)
     ar_eg: ["تبغ", "tabɣ"],  // Lisaan Masry Egyptian Arabic Dictionary, search 'tobacco' "tobacco n coll ... MS duKKaen د ُخّا َن; EG tabgh tabG تـَبغ m" https://eu.lisaanmasry.org/online/search.php?language=EN&key=tobacco&action=s; IPA: Lisaan Masry transliteration tabgh, marked EG (Egyptian)
     jbo: ["tanko", "ˈtanko"],  // jbovlaste (official gismu definition) "tanko — x1 is a quantity of tobacco [leaf] of species/strain x2. See also sigja" https://jbovlaste.lojban.org/dict/tanko; IPA: regular Lojban spelling, penultimate stress (barda /ˈbarda/)
+    fa_clas: ["تنباکو", "tambaːkuː"],  // Steingass, Comprehensive Persian-English Dictionary (1892), p. 326, via DSAL "تنباكو taṃbākū , Tobacco (Nicotiana persica)." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=tobacco&searchhws=no; IPA: Steingass transliteration taṃbākū (anusvara before b = m); row style aː/uː long vowels as in آتش aːtaʃ
+    ja_chu: ["烟草", "eɴsɔː"],  // 精選版 日本国語大辞典 (kotobank), entry えん‐そう【煙草・烟草】 "えん‐そう ‥サウ【煙草・烟草】〘名詞〙① タバコのこと。〔落葉集（1598）〕" https://kotobank.jp/word/%E7%85%99%E8%8D%89-562163; IPA: Historical kana えんさう given by the dictionary (‥サウ); row renders -au as ɔː (象 zɔː, 唐土 tɔːdo) and ん as ɴ. Attested in the Jesuit kanji dictionary 落葉集 1598, before the Edo たばこ (first 慶長日記 1607, already in ja_edo)
+    xct: ["ཐ་མ་ཁ", "tʰamakʰa"],  // Jäschke, A Tibetan-English Dictionary (1881), p. 229 (citing Csoma de Kőrös 1834), archive.org tibetanenglishdi00jsuoft "tha-ma-kha Cs., vulg. W. *thá-mag*, tobacco, 'thun-ba ... to smoke (tobacco)." https://archive.org/download/tibetanenglishdi00jsuoft/tibetanenglishdi00jsuoft_djvu.txt; IPA: Written Tibetan spelling tha-ma-kha read letter by letter in the row's style (ཐ tʰ, ཁ kʰ, as in ཁྲག kʰrak); Jäschke marks it Cs. (Csoma 1834) and vulg.
   },
 };

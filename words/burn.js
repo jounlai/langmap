@@ -467,6 +467,12 @@ WORDS.burn = {
     el_kath: "plain",
     ja_chu: "plain",
     ojp: "plain",
+    ofs: "brinnan",
+    de_lut: "brinnan",
+    es_sgl: "cremo",
+    fr_class: "brusler",
+    cmg: "plain",
+    zh_wenyan_edu: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -900,5 +906,11 @@ WORDS.burn = {
     el_kath: ["καίω", "ˈceo"],  // English Wiktionary 'καίω' (Greek and Ancient Greek) "Greek καίω {{IPA|el|/ˈce.o/}} # (transitive, intransitive) to burn, burn down, set on fire" https://en.wiktionary.org/wiki/καίω; IPA: Wiktionary IPA /ˈce.o/
     ja_chu: ["焼く", "jaku"],  // 日本国語大辞典 via kotobank, やく【焼く】 "② 燃やして形をなくす ... 古事記（712）下・歌謡; 書紀（720）天智二年二月" https://kotobank.jp/word/焼く; IPA: regular kana reading, verb in the row's shūshikei form (食ふ /kuɸu/)
     ojp: ["焼く", "jaku"],  // 日本国語大辞典 via kotobank, やく【焼く】 "② 燃やして形をなくす ... 古事記（712）下・歌謡" https://kotobank.jp/word/焼く; IPA: Old Japanese yaku in the row's transcription (夜 /jo/, 見る /miru/)
+    ofs: ["barna", "ˈbarna"],  // Köbler, Altfriesisches Wörterbuch, s.v. barna "barna 50 und häufiger, berna, burna (2), afries., sw. V. (1), st. V. (3a): nhd. brennen, verbrennen, anzünden; ne. burn (V.); G.: lat. comburere L 20" https://www.koeblergerhard.de/afries/afries_b.html; IPA: row-regular orthography, infinitive as row cites verbs (eta /ˈeta/)
+    de_lut: ["brennen", "ˈbrɛnən"],  // Luther Bible 1545 (letzte Hand), 3. Mose 6:5-6 (also 2. Mose 3:2 'brandte') "Vnd er sahe / das der Pusch mit fewr brandte / vnd ward doch nicht verzeret" https://www.bibel-online.net/buch/luther_1545_letzte_hand/2_mose/3/; IPA: row-regular orthography (Spinne /ˈʃpɪnə/, essen-type infinitive) [verifier: 2. Mose 3:2 only has the past form 'brandte'. 3. Mose 6 has the infinitive: 'DAs Fewr auff dem Altar sol brennen' and 'Ewig sol das Fewr auff dem Altar brennen']
+    es_sgl: ["quemar", "keˈmaɾ"],  // Cervantes, Don Quijote I.6 (1605), Project Gutenberg #2000 "¡Ay señor! —dijo la sobrina—, bien los puede vuestra merced mandar quemar" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular orthography (comer /koˈmeɾ/)
+    fr_class: ["brûler", "bryle"],  // Littré, s.v. brûler (17th-c. citation) "J'y brûlerai mes livres ou je romprai ce mariage, Molière, Pourc. I, 3" https://www.littre.org/definition/br%C3%BBler; IPA: row-regular French (manger /mɑ̃ʒe/)
+    cmg: ["ᠰᠢᠲᠠ-", "ʃita-"],  // en.wiktionary шатах (Mongolian; script form ᠰᠢᠲᠠᠬᠤ, < Proto-Mongolic *sïta-) # (intransitive) to burn, to catch fire" https://en.wiktionary.org/wiki/%D1%88%D0%B0%D1%82%D0%B0%D1%85; IPA: verb stem with hyphen as the row cites verbs (ᠢᠳᠡ- /ide-/); s before i = ʃ as in ᠰᠢᠬᠢᠷ /ʃikir/
+    zh_wenyan_edu: ["燒", "siːu˥"],  // en.wiktionary 燒 (Cantonese reading; Old/Middle Chinese entries present) "|c=siu1 — 燒 'to burn'" https://en.wiktionary.org/wiki/%E7%87%92; IPA: Jyutping siu1 in row style (東 /tʊŋ˥/, 熱 /jiːt˨/)
   }
 };

@@ -595,6 +595,8 @@ WORDS.chili = {
     fa: "pepper",
     ky: "pepper",
     lb: "pepper",
+    en_em: "pepper",
+    de_lut: "pepper",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1130,5 +1132,7 @@ WORDS.chili = {
     fa: ["فلفل قرمز", "felˈfele ɢeɾˈmez"],  // en.Wiktionary chili translations (spicy fruit of capsicum, Persian: فلفل قرمز felfel-e qermez 'red pepper'); en.Wiktionary فلفل 'pepper (including chilis)' Iran [fel.fél] + قرمز 'red' Iran [qeɹ.mez], ezafe -e; IPA in row style (قرمز ɢeɾˈmez as row red)
     ky: ["калемпир", "qalemˈpir"],  // en.Wiktionary Kyrgyz калемпир 'pepper, red pepper'; en.Wiktionary pepper translations (fruit of the capsicum: калемпир); IPA from spelling, row style
     lb: ["Peperoni", "pæpəˈʀoːniː"],  // Lëtzebuerger Online Dictionnaire (LOD) PEPERONI1 "Peperoni, ipa pæpəʀˈoːniː; sense 2: de Peperoni, fr piment (fort) (fruit) [sense 1 = sweet pepper]" https://lod.lu/artikel/PEPERONI1; IPA: LOD IPA field (stress normalised). LOD also has Chili (de Chilischote, en chilli) but with no IPA, so only Peperoni is given
+    en_em: ["Ginnie pepper", "ˈɡɪni ˈpɛpər"],  // John Gerard, The Herball or Generall Historie of Plantes (London: John Norton, 1597), chapter on Capsicum, as transcribed by Fiery Foods Central "in English it is called Ginnie Pepper and Indian Pepper; in German Indianicher Pfeffer" https://www.fieryfoodscentral.com/?p=4635; IPA: Row-regular Early Modern English reconstruction, matching the row's /ˈwætər/ (water) and /ɪ/ in skinne /skin/; pepper /ˈpɛpər/ as in the row's head /hɛd/. A name for a new thing in its period: Gerard 1597 files Capsicum as 'Ginnie' (Guinea) pepper
+    de_lut: ["Indianischer Pfeffer", "ɪndiˈaːnɪʃər ˈpfɛfər"],  // Leonhart Fuchs, New Kreüterbuch (Basel 1543), the chili woodcut labelled 'Langer Indianischer Pfeffer' (Tenochtitlan Omeka exhibit); confirmed by Gerard 1597, 'in German Indianicher Pfeffer' "In 1543, an image of a chili pepper plant appeared in Leonhart Fuchs' New Kreüterbuch ... identified in German as Langer Indianischer Pfeffer" https://tenochtitlan.omeka.net/exhibits/show/molepoblano/chilipeppers; IPA: Row-regular: the row already writes turkey as 'Indianisch Han' /ɪndiˈaːnɪʃ haːn/; Pfeffer /ˈpfɛfər/ follows the row's Pferd /pfeːrt/ and Wasser /ˈvasːər/. Period-specific name for the New World pepper (16th c.)
   },
 };

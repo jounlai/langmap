@@ -1198,6 +1198,7 @@ WORDS.sleep = {
     nlc: "plain",
     mwk: "plain",
     ake: "plain",
+    adi: "yip",
   },
   routes: {
     swep: {"color":"#2563eb","emoji":"😴","en":"Proto-Indo-European *swep- (sova, спать, सोना)","ja":"印欧祖語 *swep- (sova, спать, सोना)","ko":"인도유럽 조어 *swep- (sova, спать, सोना)","zh":"原始印欧语 *swep- (sova, спать, सोना)","yue":"原始印歐語 *swep- (sova, спать, सोना)","vi":"tiếng Ấn-Âu nguyên thủy *swep- (sova, спать, सोना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *swep- (sova, спать, सोना)","id":"Proto-Indo-Eropa *swep- (sova, спать, सोना)","hi":"आदि-भारोपीय *swep- (sova, спать, सोना)","de":"urindogermanisch *swep- (sova, спать, सोना)","fr":"le proto-indo-européen *swep- (sova, спать, सोना)","it":"il protoindoeuropeo *swep- (sova, спать, सोना)","es":"el protoindoeuropeo *swep- (sova, спать, सोना)","pt":"o proto-indo-europeu *swep- (sova, спать, सोना)","ru":"праиндоевропейское *swep- (sova, спать, सोना)","uk":"праіндоєвропейське *swep- (sova, спать, सोना)","ar":"الهندو-أوروبية الأم *swep- (sova، спать، सोना)","he":"הפרוטו-הודו-אירופית *swep- (sova, спать, सोना)","sw":"Kihindi-Kiulaya asilia *swep- (sova, спать, सोना)"},
@@ -2441,5 +2442,7 @@ WORDS.sleep = {
     nlc: ["hung mab", "huŋ mab"],  // TransNewGuinea.org + ASJP (lexibank).
     mwk: ["sinoko", "sinoko"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     ake: ["eʼnïmï", "eʔnɨmɨ"],  // SIL Akawaio (Kapóng)–English dictionary on Webonary (webonary.work/akawaio), entry nʉmʉ "nʉmʉ vt to put someone to sleep; eꞌnʉmʉ (der.) (var eꞌnʉn) vr sleep — example: 'Mʉre Sises eꞌnʉmʉ' Baby Jesus sleeping" https://www.webonary.work/akawaio/?s=sleep&search=Search&key=&tax=-1; IPA: The dictionary's ʉ is written ï in this row (dictionary 'wʉi enu' = row sun wïi /wɨi), and ꞌ is written ʼ = /ʔ/ (row hand emiyaʼ /emijaʔ). Spelling converted to the row's conventions
+    hak_tw: ["睡目", "soi˥˥ muk˨"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw Hakka JSON, entry 睡目); cross-check en.wiktionary 睡目 (Hakka 'to sleep', pfs soi-muk) "睡目 — 釋義: 睡覺。(動) — 四縣 soi⁵⁵mug² 海陸 shoi³³mug⁵ 大埔 shoi⁵³mug²¹ … example 恁夜了，好睡目了" https://www.moedict.tw/h/%E7%9D%A1%E7%9B%AE.json; IPA: Sixian reading stated in the dictionary (soi⁵⁵ mug²), converted to the row's tone-letter style (55→˥˥, 2→˨) and the row's spelling of 目 as muk˨ (eye=目珠 muk˨ tsu˨˦)
+    adi: ["ip", "ip"],  // STEDT lexicon: LaPolla 1987 (Adi, RJL-DPTB) and Sun 1993 (Padam [Abor], JS-HCST) "ip | sleep | Adi | LaPolla 87; ip | sleep | Padam [Abor] | Sun J 93" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=sleep&lg=Adi&f=; IPA: Phonemic transcription in the source; the row writes the same as its IPA and gives verb roots bare (eat=dod)
   },
 };

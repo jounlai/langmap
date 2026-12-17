@@ -608,6 +608,11 @@ WORDS.neck = {
     ja_kanbun: "kunpi",
     acw: "raqaba",
     hbo: "plain",
+    de_lut: "halsaz",
+    es_sgl: "collum",
+    zh_yuan: "keng",
+    qwc: "plain",
+    pal: "gardan",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1192,5 +1197,10 @@ WORDS.neck = {
     ja_kanbun: ["首", "kɯbi"],  // en.wiktionary 首 (くび) "neck (part of the body connecting head and torso)" https://en.wiktionary.org/wiki/首; IPA: Row's modern kun-reading rule (口 /kɯtɕi/)
     acw: ["رقبة", "raɡaba"],  // en.wiktionary رقبة, Hijazi Arabic section "Hijazi Arabic: IPA /ra.ɡa.ba/, ragaba (plural ragabāt): (anatomy) neck" https://en.wiktionary.org/wiki/رقبة; IPA: Source IPA; stress marked as in the row (ˈmoːja) [verifier: Confirmed: the Hijazi Arabic section gives IPA /ra.ɡa.ba/ and the sense '(anatomy) neck'. The source marks no stress, and the row is mixed (faraːʃa and θaɡaːfa ]
     hbo: ["צַוָּאר", "sˤawˈwɔːr"],  // Strong's H6677 (BibleHub) "צַוָּאר tsavvar, tsav-vawr': the neck ... Genesis 46:29 'and wept on his neck a long time'" https://biblehub.com/hebrew/6677.htm; IPA: Row's Tiberian rule (qamats = ɔː, ṣ = sˤ, dagesh = geminate, as in צִפּוֹר /sˤipˈpoːr/)
+    de_lut: ["Hals", "hals"],  // Luther Bible 1545 (LUTH1545), 1. Mose 27:16 and 27:40 "und wo er glatt war am Halse ... sein Joch von deinem Halse reißen wirst" https://www.biblegateway.com/passage/?search=1+Mose+27&version=LUTH1545; IPA: row style: Wasser /ˈvasːər/ (short a), orthographic
+    es_sgl: ["cuello", "ˈkweʎo"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "diole sobre el cuello un buen golpe" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: camello /kaˈmeʎo/, fuego /ˈfweɣo/
+    zh_yuan: ["頸", "kiəŋ"],  // Zhongyuan Yinyun (1324), ytenx: 頸 in 景小韻 #4976, initial 見, final 庚青齊 "頸 中原音韻景小韻 ... 聲母 見 韻母 庚青齊 韻部 庚青 聲調 上聲" https://ytenx.org/trngyan/dzih/頸; IPA: 庚青齊 final as in 星 /siəŋ/ in the row; 見 = k
+    qwc: ["kunka", "kunka"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Spanish-Quechua book, Internet Archive OCR (vocabulariodelal01gonz) "Cuello. Cunca. / Boz. Cunca." https://archive.org/details/vocabulariodelal01gonz; IPA: row orthography: unified spelling, regular
+    pal: ["𐭢𐭫𐭲𐭭", "ɡardan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "gardan [gltn' | M grdn, N ~] neck. (English index: neck gardan, grīw)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelling gltn
   }
 };

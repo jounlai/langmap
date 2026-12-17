@@ -493,6 +493,15 @@ WORDS.dig = {
     ojp: "plain",
     pi: "kanhati",
     cop: "plain",
+    en_em: "diggen",
+    fr_class: "creux",
+    es_sgl: "cavare",
+    hbo: "hapar",
+    ja_heian: "poru",
+    ja_kanbun: "poru",
+    nci: "plain",
+    qwc: "plain",
+    zh_tang: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -954,5 +963,14 @@ WORDS.dig = {
     ojp: ["掘", "poru"],  // 精選版 日本国語大辞典 (kotobank), ほ・る, quoting Man'yōshū 16.3843 "「何所にそ真朱(まそほ)穿(ほる)岳(をか)…平群の朝臣が鼻の上を穿礼(ほレ)」(万葉集 一六・三八四三)" https://kotobank.jp/word/%E6%8E%98%E3%82%8B; IPA: Row's Old Japanese convention: p for later h (母 /papa/, 火 /pï/). Bare kanji surface, as in row 飛 /təbu/
     pi: ["खणति", "kʰaɳati"],  // Pali Text Society Pali-English Dictionary, p. 231 (via DSAL) "Khaṇati [fr. khan or khaṇ] 1. to dig, dig out, uproot Dh 247, 337; Sn p. 101" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=khaṇati; IPA: Regular transliteration: kh=kʰ, ṇ=ɳ, 3sg present as in row खादति /kʰaːdati/
     cop: ["ϣⲓⲕⲉ", "ʃike"],  // Coptic Dictionary Online, entry C5782 (Crum 555b–556a; KoptHWb 308) "ϣⲓⲕⲉ (S), V 'dig'; example: ϫⲉ ϣⲓⲕⲉ ϩⲙ ⲡⲉⲓⲙⲁ ⲛⲁϣⲏⲣⲉ — 'My sons, dig a grave in this place'" https://coptic-dictionary.org/entry.cgi?tla=C5782; IPA: Sahidic letter values used in the row: ϣ=ʃ, final ⲉ=e (ⲟⲩⲉⲣⲏⲧⲉ /uereːte/)
+    en_em: ["dig", "dɪɡ"],  // King James Bible 1611, Genesis 26:18 / Psalm 7:15 ""And Isaac digged again the wells of water"; "He made a pit, and digged it""; IPA: row-regular (short i = /ɪ/)
+    fr_class: ["creuser", "krøze"],  // Dictionnaire de l'Académie française, 4th ed. (1762), via CNRTL "CREUSER: Caver, rendre creux. Creuser la terre... Creuser un puits." https://www.cnrtl.fr/definition/academie4/creuser; IPA: CNRTL IPA kʁø.ze adapted to row r
+    es_sgl: ["cavar", "kaˈβaɾ"],  // Cervantes, Don Quijote (1605/1615) ""...estaban cavando la sepultura a un lado de una dura peña"; "...a mí de arar y cavar, podar y ensarmentar las viñas"" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: intervocalic v = β (row cavallo /kaˈβaʎo/)
+    hbo: ["חפר", "ħɔːˈfar"],  // Hebrew Bible, Genesis 26:18-19; Wiktionary חפר (wv חָפַר 'to dig', quoting Tanakh Gen 26:19) "Gen 26:19 וַיַּחְפְּרוּ עַבְדֵי־יִצְחָק בַּנָּחַל 'Isaac's servants dug in the valley'" https://en.wiktionary.org/wiki/חפר; IPA: Tiberian חָפַר (qal perfect 3ms); postvocalic פ spirantized = f (cf. row ʔɔːˈχal)
+    ja_heian: ["掘る", "ɸoɾu"],  // 日本国語大辞典 s.v. 掘る (kotobank) "「宮の北の郊原(の)を掘(ホリ)て」(日本書紀(720)仁徳一一年一〇月(前田本訓))" https://kotobank.jp/word/掘る; IPA: Heian kun reading ホル from the Maeda-bon kunten (Heian); row writes ハ行 as ɸ (row 火 ɸi, 花 ɸana) and r as ɾ
+    ja_kanbun: ["掘る", "hoɾɯ"],  // 日本国語大辞典 s.v. 掘る (kotobank) — kundoku gloss of 掘 in the Nihon Shoki "「宮の北の郊原(の)を掘(ホリ)て」(日本書紀(720)仁徳一一年一〇月(前田本訓))" https://kotobank.jp/word/掘る; IPA: kundoku reading ほる; row uses modern reading pronunciation (row 火 hi, 水 mizɯ)
+    nci: ["tataca", "taˈtaka"],  // Wiktionary tataca (Classical Nahuatl), quoting Molina's Vocabulario (1555); Karttunen 1983 p. 215 "(f. 46v:) Cauar haziendo hoyo. nitlatataca. (f. 111r:) Escaruar tierra o cosa assi. nitla,tataca." https://en.wiktionary.org/wiki/tataca; IPA: Wiktionary IPA /tataka/; row marks penultimate stress (row tlacua /ˈtɬakʷa/, patlāni /paˈtɬaːni/)
+    qwc: ["allay", "aʎaj"],  // González Holguín, Vocabulario de la lengua general de todo el Perú (1608), archive.org text "Allani, allacuni. Cauar para sacar raizes, o cauar buscando, o escarbar." https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín 'll' = ʎ; row normalized orthography with -y infinitive (row mikhuy /mikʰuj/, killa /kiʎa/)
+    zh_tang: ["掘", "ɡut"],  // Wiktionary 掘, Middle Chinese table (Qieyun 衢物切; Baxter gjut; Edwin Pulleyblank /gut̚/) "Fanqie 衢物切 … Baxter gjut … Edwin Pulleyblank /gut̚/" https://en.wiktionary.org/wiki/掘; IPA: Row uses Pulleyblank Early Middle Chinese without the unreleased-stop diacritic (row 龍 luawŋ, 月 ŋuat, 石 dʑiajk); 掘 Pulleyblank gut
   }
 };

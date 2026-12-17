@@ -561,6 +561,9 @@ WORDS.breast = {
     ojp: "snew",
     cmg: "plain",
     it_dan: "plain",
+    en_em: "breusta",
+    fr_class: "sinus",
+    vi_mid: "kbuu",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1096,5 +1099,8 @@ WORDS.breast = {
     ojp: ["乳", "ti"],  // 精選版 日本国語大辞典「乳」ち (kotobank) "[初出の実例]「緑児の 知(チ) 乞ふが如く 天つ水 仰ぎてそ待つ」(万葉集（8C後）一八・四一二二)" https://kotobank.jp/word/乳; IPA: Man'yōgana 知 = ti; this word means both milk and breast (② 乳房), which the brief counts
     cmg: ["ᠬᠥᠬᠦ", "køky"],  // en.wiktionary хөх (Mongolian, Etymology 2) From {{inh|mn|cmg|ᠬᠥᠬᠦ}} … # breast (of a woman) # teat" IPA: transliteration kökü in the row's style (ᠬᠥᠯ /køl/)
     it_dan: ["poppa", "ˈpoppa"],  // Dante, Purgatorio XXIII 102, it.wikisource "l’andar mostrando con le poppe il petto." https://it.wikisource.org/wiki/Divina_Commedia/Purgatorio/Canto_XXIII; IPA: regular Italian spelling (geminate written double as in the row's acqua /ˈakkwa/)
+    en_em: ["brest", "brɛst"],  // Shakespeare's First Folio (1623), Macbeth I.v (plural) and Richard II (singular 'brest') "Come to my Womans Brests, / And take my Milke for Gall / O thou that dost inhabit in my brest," https://www.gutenberg.org/cache/epub/2270/pg2270.txt; IPA: Row-regular short /ɛ/ (head /hɛd/, egge /ɛɡ/)
+    fr_class: ["sein", "sɛ̃"],  // La Fontaine, Fables (1668), La Mouche et la Fourmi (Project Gutenberg #56327) "Je le fais, et je baise un beau sein quand je veux;" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular nasal /ɛ̃/ (singe /sɛ̃ʒ/, chien /ʃjɛ̃/)
+    vi_mid: ["ꞗú", "βu˧˥"],  // English Wiktionary, vú, etymology: Northern Middle Vietnamese ꞗú in the Dictionarium Annamiticum Lusitanum et Latinum (1651) "Attested as Northern Middle Vietnamese ꞗú in the Dictionarium Annamiticum Lusitanum et Latinum (1651). ... breast" https://en.wiktionary.org/wiki/vú; IPA: de Rhodes ꞗ = bilabial /β/; sắc tone ˧˥ as in the row's chó /cɔ˧˥/. Row uses de Rhodes letters elsewhere (tlứng, blời, dĕơi)
   }
 };

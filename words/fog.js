@@ -485,6 +485,9 @@ WORDS.fog = {
     ojp: "kiri",
     arc: "plain",
     mwl: "nebhos",
+    de_lut: "nebhos",
+    en_em: "fog",
+    qwc: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -935,5 +938,8 @@ WORDS.fog = {
     ojp: ["霧", "kïri"],  // en.wiktionary Japanese 霧 (etymology, citing Nihon Kokugo Daijiten and Daijirin) "From Old Japanese 霧 (ki2ri)" https://en.wiktionary.org/wiki/霧; IPA: ki2 written kï as this row writes 乙類 vowels (火 /pï/)
     arc: ["עַרְפֶּלָא", "ʕarpelaː"],  // en.wiktionary Aramaic ערפלא "tr=‘arpelā; IPA /ʕarpɛlɑʔ/ # fog, mist # gloom, darkness" https://en.wiktionary.org/wiki/ערפלא; IPA: Wiktionary IPA in row style; pointing follows the given transliteration
     mwl: ["nubrina", "nuˈβɾinɐ"],  // pt.wiktionary nubrina (Mirandês section) "paroxítona nu·bri·na, f. # (Meteorologia) neblina; formas alternativas: nebrina" https://pt.wiktionary.org/wiki/nubrina; IPA: orthographic reading with row rules (intervocalic b = β as lhibro ˈʎiβɾu, final a = ɐ); stress per source label
+    de_lut: ["Nebel", "ˈneːbəl"],  // Luther Bible 1545 (letzte Hand), Genesis 2:6, bibel-online.net "Aber ein Nebel gieng auff von der Erden / vnd feuchtet alles Land." https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/2/; IPA: Row-regular reading (Vogel ˈfoːɡəl, Erde ˈeːrdə)
+    en_em: ["fog", "fɔɡ"],  // Shakespeare, Macbeth (1606) I.i, Project Gutenberg #1533 "Fair is foul, and foul is fair: Hover through the fog and filthy air." https://www.gutenberg.org/cache/epub/1533/pg1533.txt; IPA: Row-regular short o (dogge dɔɡ, cotton ˈkɔtən)
+    qwc: ["wapsi", "wapsi"],  // González Holguín, Vocabulario (1607/1608), Spanish–Quechua part "Niebla, o vapor. Huapci. Niebla hauer. Huacipyan." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Huapci → wapsi (hu = w, c before i = s)
   }
 };

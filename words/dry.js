@@ -535,6 +535,7 @@ WORDS.dry = {
     vot: "kuiva",
     fkv: "kuiva",
     fit: "kuiva",
+    osx: "thursuz",
   },
   family2: {
     it: "plain",
@@ -1038,5 +1039,6 @@ WORDS.dry = {
     vot: ["kuiva", "ˈkuiva"],  // Vadja keele sõnaraamat (EKI) "kuiva … 1. kuiv | vn сухой … Lu kuiva leipä suu reviʙ" https://eki.ee/dict/vadja/index.cgi?Q=kuiva&F=M; IPA: Row orthography (vesi /ˈvesi/), initial stress
     fkv: ["kuiva", "ˈkuiʋɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup tørr "tørr (adj.) (adj.) kuiva Huden er tørr. Iho oon kuiva." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=tørr; IPA: Row orthography (ɑ for a, ʋ for v as in valkkee /ˈʋɑlkːeː/)
     fit: ["kuiva", "ˈkuiʋɑ"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup torr "torr (A) 1. (A) kuiva … upp på torra land kuivale maale" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=torr; IPA: Row orthography (ɑ, ʋ as in valkea /ˈʋɑlkeɑ/)
+    osx: ["thurri", "ˈθurri"],  // English Wiktionary, Old Saxon thurri (from Proto-West Germanic *þurʀī) "thurri (adjective): dry. From Proto-West Germanic *þurʀī, from Proto-Germanic *þursuz" https://en.wiktionary.org/wiki/thurri; IPA: Row-regular: th = /θ/ (cf. sister row ofs thurre /ˈθurre/); geminate rr written double, as in the row's fiur / Old Saxon conventions
   }
 };

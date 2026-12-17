@@ -609,6 +609,12 @@ WORDS.root = {
     dng: "gen",
     nan_pn: "gen",
     wuu_hz: "gen",
+    de_lut: "wrehds",
+    fr_class: "wrehds",
+    pal: "wrehds",
+    zh_wenyan_edu: "gen",
+    osx: "wrehds",
+    osp: "wrehds",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1188,5 +1194,11 @@ WORDS.root = {
     dng: ["гын", "kəŋ˨˦"],  // en.wiktionary Chinese 根, zh-pron Dungan line "(Dungan) Cyrillic and Wiktionary: гын (gɨn, I)" https://en.wiktionary.org/wiki/根; IPA: Dungan tone I = ˨˦ and ын = əŋ as in row cells вынхуа /vəŋ˨˦ xua˥˩/, фынми /fəŋ˨˦mi˦/
     nan_pn: ["根", "kun˧˧"],  // en.wiktionary Chinese 根, zh-pron Hokkien (Penang) "(Hokkien: Penang) Pe̍h-ōe-jī: kun … /kun³³/ (also kin /kin³³/)" https://en.wiktionary.org/wiki/根; IPA: Wiktionary Penang IPA, tone 33 written ˧˧ as in row cells (飛機 pue˧˧ ki˧˧)
     wuu_hz: ["根", "ken˧˧"],  // en.wiktionary Chinese 根, zh-pron Wu (Hangzhou) "Sinological IPA (Hangzhou): /ken³³⁴/" https://en.wiktionary.org/wiki/根; IPA: Wiktionary Hangzhou reading; yinping written ˧˧ as this row does (灰 hui˧˧, 书 sʮ˧˧)
+    de_lut: ["Wurtzel", "ˈvʊrtsəl"],  // Luther, Das Newe Testament Deutzsch (1522), Lk 3:9 / Mt 3:10, de.wikisource "Es ist schon die axt den bawmen an die wurtzel gelegt, wilcher bawm nicht gute frucht bringt" https://de.wikisource.org/wiki/Das_Newe_Testament_Deutzsch/Lk; IPA: row-regular ENHG reading (row Mutter ˈmʊtər); tz = /ts/; noun capitalised as in row samples (Wasser, Mutter)
+    fr_class: ["racine", "rasin"],  // Dictionnaire de l'Académie française, 1re éd. (1694), via ARTFL/DVLF "RACINE. s. f. La partie par où les arbres & les autres plantes tirent leur nourriture de la terre." https://dvlf.uchicago.edu/mot/racine; IPA: row-regular classical French (mute final e)
+    pal: ["𐭫𐭩𐭱𐭪", "reːʃaɡ"],  // IE-CoR, Middle Persian 'root' "rēšag | phonemic reːʃaɡ | *ryšg | Only in ZP lyšk" https://iecor.clld.org/; IPA: IE-CoR phonemic reːʃaɡ; row writes -ag with 𐭪 (𐭮𐭲𐭠𐭫𐭪 staːraɡ)
+    zh_wenyan_edu: ["根", "kɐn˥"],  // CUHK 粵語審音配詞字庫 (Lexi-can) "根 ... 粵音 gan1 ... 樹根, 根深蒂固" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/; IPA: Jyutping gan1 → row tone letters (青 tsʰɪŋ˥ for tone 1)
+    osx: ["wurt", "wurt"],  // IE-CoR, Old Saxon 'root' "uuurt | phonemic wurt" https://iecor.clld.org/; IPA: IE-CoR phonemic wurt; uu normalised to w as row (watar)
+    osp: ["raíz", "raˈidz"],  // IE-CoR, Old Spanish 'root' "raíz | ra.ˈidz" https://iecor.clld.org/; IPA: IE-CoR phonemic ra.ˈidz; matches row affricate z (ceniza tseˈnidza)
   }
 };

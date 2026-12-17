@@ -469,6 +469,8 @@ WORDS.many = {
     ojp: "opo",
     ja_kanbun: "opo",
     it_dan: "multus",
+    fr_class: "beaucoup",
+    de_lut: "polhus",
   },
   family2: {
     yi: "polhus",
@@ -910,5 +912,7 @@ WORDS.many = {
     ojp: ["多し", "oposi"],  // 精選版 日本国語大辞典 (kotobank) おお・い【多】 (文語形 おほ・し) "「思ひわぶれて寝る夜しそ於保伎 (オホキ)」(万葉集 15・3759)" https://kotobank.jp/word/多い; IPA: Man'yōgana 於保伎 = o-po-ki; adjective citation in -si as the row (黒し kurosi); OJ p for later h
     ja_kanbun: ["多し", "oːɕi"],  // 精選版 日本国語大辞典 (kotobank) おお・い【多】 文語形 おほ・し "[文語形] おほ・し 〘形容詞ク活用〙 数量が大である。たくさんである。" https://kotobank.jp/word/多い; IPA: Classical adjective in -し read in modern pronunciation as the row does (黒し kɯɾoɕi, 青し aoɕi); おほ = oː
     it_dan: ["molto", "ˈmolto"],  // Dante, Inferno I 100 (it.wikisource) "Molti son li animali a cui s'ammoglia" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I; IPA: Regular Italian spelling; masculine singular citation as the it row (molto ˈmolto)
+    fr_class: ["beaucoup", "boku"],  // Dictionnaire de l'Académie française 1694, t.1 (ARTFL); Nicot 1606 "BEAUCOUP. adv. ... Il est aussi adv. de quantité, & signifie, En grand nombre... il y a beaucoup de gents." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: eau = /o/ (eau /o/), ou = /u/, final -p silent
+    de_lut: ["viel", "fiːl"],  // Grimm, Deutsches Wörterbuch s.v. viel §1c (DWDS ¹DWB), citing Mathesius, Sarepta (1571) and Pauli, Schimpf und Ernst "Mathesius (1571): "das er hat .. vil feiner leut erziehen lassen"; Pauli: "vil ander unschedlicher tiere"" https://www.dwds.de/wb/dwb/viel; IPA: row-regular: v = /f/ (Vater /ˈfaːtər/, vier /fiːr/), ie/i long = /iː/
   }
 };

@@ -666,6 +666,10 @@ WORDS.cloud = {
     ja_chu: "yun",
     ja_kanbun: "yun",
     it_dan: "nubes",
+    en_em: "klud",
+    es_sgl: "nubes",
+    fr_class: "nubes",
+    qwc: "plain",
   },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
@@ -1311,5 +1315,9 @@ WORDS.cloud = {
     ja_chu: ["雲", "kumo"],  // 精選版 日本国語大辞典 (kotobank) くも【雲】 "「何か思ふ春の嵐に雲晴れてさやけき影は君のみぞ見む」(金葉和歌集 1124‐27); 「雲つけたるひとへ」(たまきはる 1219)" https://kotobank.jp/word/雲; IPA: Kana くも read directly as in the row (熊 kuma)
     ja_kanbun: ["雲", "kɯmo"],  // 精選版 日本国語大辞典 (kotobank) くも【雲】 "くも【雲】 大気中の水蒸気が冷却、凝結し … 空中に浮游しているもの" https://kotobank.jp/word/雲; IPA: The row reads single characters with their kun in modern pronunciation (熊 kɯma)
     it_dan: ["nube", "ˈnube"],  // Dante, Purgatorio XVII 11 and Paradiso XXIII 40 (it.wikisource) "usci' fuor di tal nube ai raggi morti già ne' bassi lidi; Come foco di nube si diserra" https://it.wikisource.org/wiki/Divina_Commedia/Purgatorio/Canto_XVII; IPA: Regular Italian spelling (Dante also has nuvolo, Inferno XXXI 137)
+    en_em: ["cloud", "kləud"],  // Shakespeare First Folio 1623 (PG #2270) "I spy a black suspicious threatning Cloud," https://www.gutenberg.org/cache/epub/2270/pg2270.txt; IPA: row-regular: ou = əu as row mountaine /ˈməuntɪn/
+    es_sgl: ["nube", "ˈnuβe"],  // Cervantes, Don Quijote, PG #2000 "trayendo por el aire, en alguna nube, alguna doncella o enano" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: intervocalic b = β as row nieve /ˈnjeβe/
+    fr_class: ["nuage", "nɥaʒə"],  // Molière, Le Médecin volant (PG #40086) "Le nuage est fort épais, et j'ai bien peur que, s'il vient à crever" https://www.gutenberg.org/cache/epub/40086/pg40086.txt; IPA: row-regular: u+V = ɥ as row pluie; final -e = ə as row neige /nɛʒə/
+    qwc: ["phuyu", "pʰuju"],  // González Holguín 1608 (archive.org vocabulariodelal01gonz) "Ppuyu. Nuue, o nublados" https://archive.org/details/vocabulariodelal01gonz; IPA: row-regular: aspirate ph = pʰ as row mikhuy /mikʰuj/
   }
 };

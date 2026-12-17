@@ -426,6 +426,16 @@ WORDS.hot = {
     en_em: "haitaz",
     egl: "calidus",
     szl: "plain",
+    hbo: "plain",
+    h_vedic: "plain",
+    osx: "haitaz",
+    ofs: "haitaz",
+    gmh: "haitaz",
+    de_lut: "haitaz",
+    es_sgl: "calens",
+    ja_chu: "plain",
+    ja_kanbun: "plain",
+    cmg: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -819,5 +829,15 @@ WORDS.hot = {
     en_em: ["hot", "hɔt"],  // King James Bible 1611 (original spelling), Exodus 16:21 "and when the Sunne waxed hot, it melted." https://textusreceptus.thekingsbible.com/KJV1611/2/16; IPA: row convention: short o = ɔ (dogge /dɔɡ/, horse /hɔrs/)
     egl: ["chèld", "kɛld"],  // Daniele Vitali, preface to C. Tugnoli 'Terra terra inesausta matrice' (2014; bulgnais.com 2022 version), p. 2; also en.Wiktionary Emilian chèld 'hot' "il budriese ha éll, es. chélld, séllt «caldo, salto», mentre il bolognese e il persicetano hanno èl (con è ormai breve), per cui chèld, sèlt." https://www.bulgnais.com/Prefazione-libroBudrio.pdf; IPA: Vitali says the Bolognese è here is now short, so /kɛld/ (Wiktionary gives /ˈkɛːld/ with a long vowel; I followed Vitali, the Bolognese specialist). ch = k; a monosyllable takes no stress mark, as in the row's làt /lat/
     szl: ["gorki", "ˈɡɔrki"],  // en.Wiktionary Silesian gorki (kaikki.org dump) "gorki (adj) — hot; from Proto-Slavic compare Goral gorki; IPA /ˈɡɔr.ki/" https://en.wiktionary.org/wiki/gorki; IPA: Wiktionary IPA, syllable dot removed as in the row (woda /ˈvɔda/)
+    hbo: ["חם", "ħam"],  // Joshua 9:12 (MT, Sefaria) + en.wiktionary חם "זֶה לַחְמֵנוּ חָם ... 'this our bread was hot'; Wiktionary adj. חַם, Tiberian /ˈħam/" https://en.wiktionary.org/wiki/%D7%97%D7%9D; IPA: Wiktionary Tiberian phonemic /ˈħam/
+    h_vedic: ["उष्ण", "uʂɳɐ́"],  // Monier-Williams 1899 (Cologne), s.v. uṣṇá "uṣṇá mf(ā, rarely ī)n. hot, warm ... RV. x, 4, 2; AV. vi, 68, 1; ŚBr." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: accented uṣṇá in row style (cf. पूर्ण /puːrɳɐ́/)
+    osx: ["hēt", "heːt"],  // Köbler, Altsächsisches Wörterbuch, s.v. hêt (2); Wiktionary PGmc *haitaz descendants "hêt (2) 10, as., Adj.: nhd. heiß, brennend; ne. hot (Adj.); ÜG.: lat. (aestus) H [Heliand]" https://www.koeblergerhard.de/as/as_h.html; IPA: row-regular macron long vowel (gōd /ɡoːd/)
+    ofs: ["hēt", "heːt"],  // Köbler, Altfriesisches Wörterbuch, s.v. hēt; Wiktionary PGmc *haitaz (Old Frisian: hēt) "hēt 12, afries., Adj.: nhd. heiß; ne. hot (Adj.); G.: lat. fervidus L 2; Hw.: vgl. an. heitr, ae. hāt, as. hēt" https://www.koeblergerhard.de/afries/afries_h.html; IPA: row-regular macron long vowel (gōd /ɡoːd/, āst /aːst/)
+    gmh: ["heiz", "hei̯s"],  // Lexer, Mittelhochdeutsches Handwörterbuch, s.v. heiʒ adj. (1,1225,32; woerterbuchnetz H01296); Wiktionary OHG heiȥ → gmh heiȥ, gmh-IPA /hei̯s/ "Middle High German: heiȥ (from Proto-Germanic *haitaz 'hot'); MHG pronunciation of heiz given as /ˈhei̯s/" https://en.wiktionary.org/wiki/heiz; IPA: Wiktionary MHG pronunciation /hei̯s/; row writes ȥ as z (wazzer) [verifier: On Wiktionary's heiz page the MHG item is only a verb form (imperative of heiȥen). Lexer confirms the adjective heiʒ, so the source is replaced. The row writes ]
+    de_lut: ["heis", "haɪ̯s"],  // Luther Bible 1545 (letzte Hand), Hiob 6:17; Daniel 3:19 "Vnd wenn es heis wird / werden sie vergehen; Dan 3:19 'man solte den Ofen sieben mal heisser machen'" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/6/; IPA: Early New High German ei = /aɪ̯/ in row style (Fewr /ˈfɔɪ̯ər/)
+    es_sgl: ["caliente", "kaˈljente"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "que les rogaba que le sacasen allí algo de comer que fuese cosa caliente" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Spanish orthography (fuego /ˈfweɣo/)
+    ja_chu: ["熱し", "atsuɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. あつい（熱） "[文語形]あつ・し 〘形容詞ク活用〙① (熱) 物体や液体…の温度が…著しく高く感じられる。「あつき火の中に住まふここちして」(宇津保物語 970‐999頃)" https://kotobank.jp/word/%E7%86%B1%E3%81%84; IPA: row convention: classical -し adjective (良し /joɕi/), late-Middle-Japanese affricated つ (水 /midzu/)
+    ja_kanbun: ["熱し", "atsɯɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. あつい（熱）(文語形 あつし) "[文語形]あつ・し 〘形容詞ク活用〙① (熱) …温度が、自分の体温よりも著しく高く感じられる。" https://kotobank.jp/word/%E7%86%B1%E3%81%84; IPA: kun reading in row style (良し /joɕi/, 水 /mizɯ/)
+    cmg: ["ᠬᠠᠯᠠᠭᠤᠨ", "qalaɣun"],  // en.wiktionary халуун (Mongolian; script form ᠬᠠᠯᠠᠭᠤᠨ, < Proto-Mongolic *kalaun) "{{mn-adj|ᠬᠠᠯᠠᠭᠤᠨ}} # hot (in temperature)" https://en.wiktionary.org/wiki/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD; IPA: transliteration of the script in row style (ᠨᠣᠬᠠᠢ /noqai/, ᠠᠭᠠᠯᠵᠢ /aɣaldʒi/); Middle Mongol row already has ᠬᠠᠯᠠᠭᠤᠨ
   }
 };

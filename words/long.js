@@ -577,6 +577,12 @@ WORDS.long = {
     fr_class: "dlongh",
     en_em: "dlongh",
     szl: "dlhgh",
+    hbo: "arak",
+    de_lut: "dlongh",
+    es_sgl: "largus",
+    ja_chu: "nanka",
+    ja_kanbun: "nanka",
+    cmg: "urtu",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1128,5 +1134,11 @@ WORDS.long = {
     fr_class: ["long", "lɔ̃"],  // Dictionnaire de l'Académie françoise, 1st edition 1694 "long, longue. Il se dit d'un corps consideré seulement dans l'extension qu'il a d'un bout à l'autre." https://dictionnaire-academie.fr/article/A1L0173; IPA: row convention: on = ɔ̃ (montagne /mɔ̃taɲ/, bon /bɔ̃/), silent final g; matches modern /lɔ̃/
     en_em: ["long", "lɔŋ"],  // King James Bible 1611 (original spelling), Psalm 91:16 "With long life wil I satisfie him" https://textusreceptus.thekingsbible.com/KJV1611/19/91; IPA: row convention: short o = ɔ (dogge /dɔɡ/); final ng = ŋ (as the row's shooting /ˈʃuːtɪŋ/)
     szl: ["dugi", "ˈduɡi"],  // en.Wiktionary Silesian dugi (kaikki.org dump) "dugi (adj) — long (having much distance from one terminating point ... to another); IPA /ˈdu.ɡi/" https://en.wiktionary.org/wiki/dugi; IPA: Wiktionary IPA, syllable dot removed as in the row
+    hbo: ["ארך", "ʔɔːˈroːχ"],  // Job 11:9 (MT, Sefaria); en.wiktionary ארוך (BH lemma אָרֹךְ, pattern קָטֹל) "אֲרֻכָּה מֵאֶרֶץ מִדָּהּ 'its measure is longer than the earth'; Wiktionary: dwv=אָרֹךְ, long" https://en.wiktionary.org/wiki/%D7%90%D7%A8%D7%95%D7%9A; IPA: Tiberian vocalisation אָרֹךְ in row style (qamets ɔː, spirant χ as in אכל /ʔɔːˈχal/)
+    de_lut: ["lang", "laŋ"],  // Luther Bible 1545 (letzte Hand), Daniel 3:9 "Herr König / Gott verleihe dir langes leben" https://www.bibel-online.net/buch/luther_1545_letzte_hand/daniel/3/; IPA: row-regular orthography (Hund /hʊnt/, final -ng = /ŋ/)
+    es_sgl: ["largo", "ˈlaɾɣo"],  // Cervantes, Don Quijote (1605), prólogo, Project Gutenberg #2000 "menos servirá aquel largo catálogo de autores" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular orthography with intervocalic/post-liquid spirant ɣ (agua /ˈaɣwa/)
+    ja_chu: ["長し", "naɡaɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. ながい（長） "[文語形]なが・し 〘形容詞ク活用〙① 空間的に連続している線状的なもの…へだたりが、相対的に大きいさま。「生絹の糸をながうむすびて」(蜻蛉日記 974頃)" https://kotobank.jp/word/%E9%95%B7%E3%81%84; IPA: row convention -し /ɕi/ (良し /joɕi/), ɡ as in かげんろ /kaɡeɴɾo/
+    ja_kanbun: ["長し", "naɡaɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. ながい（長）(文語形 ながし) "[文語形]なが・し 〘形容詞ク活用〙「人皆は今は長(ながし)とたけと言へど」(万葉集 2・124)" https://kotobank.jp/word/%E9%95%B7%E3%81%84; IPA: kun reading in row style (良し /joɕi/)
+    cmg: ["ᠤᠷᠲᠤ", "urtu"],  // en.wiktionary урт (Mongolian; script form ᠤᠷᠲᠤ, < Proto-Mongolic *urtu) "{{mn-adj|ᠤᠷᠲᠤ}} # long" https://en.wiktionary.org/wiki/%D1%83%D1%80%D1%82; IPA: transliteration of the script in row style
   }
 };

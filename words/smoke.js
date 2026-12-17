@@ -653,6 +653,14 @@ WORDS.smoke = {
     el_kath: "plain",
     it_dan: "dhuhmos",
     ja_kanbun: "yan",
+    en_em: "smuko",
+    de_lut: "raukiz",
+    es_sgl: "dhuhmos",
+    fr_class: "dhuhmos",
+    fro: "dhuhmos",
+    vi_mid: "khoj",
+    qwc: "plain",
+    ja_chu: "yan",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1273,5 +1281,13 @@ WORDS.smoke = {
     el_kath: ["καπνός", "kaˈpnos"],  // English Wiktionary, Greek καπνός "καπνός … inherited from Ancient Greek καπνός (smoke); IPA /kaˈpnos/" https://en.wiktionary.org/wiki/καπνός; IPA: Dictionary IPA
     it_dan: ["fummo", "ˈfummo"],  // Dante, Inferno IX 75 and VII 123 (it.wikisource) "per indi ove quel fummo è più acerbo … portando dentro accidïoso fummo" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_IX; IPA: Spelled geminate -mm-, read as written (row writes geminates: ˈakkwa, ˈtɛrra)
     ja_kanbun: ["煙", "kebɯɾi"],  // 学研全訳古語辞典 (Weblio古語辞典) 煙 "けぶり【煙・烟】名詞 ① けむり。出典 方丈記「あるいはけぶりにむせびて倒れ伏し」◆「けむり」の古い形。" https://kobun.weblio.jp/content/煙; IPA: Kana reading けぶり in the row's IPA (ɯ, ɾ)
+    en_em: ["smoke", "smoːk"],  // King James Bible (1611), Genesis 19:28 "and, lo, the smoke of the country went up as the smoke of a furnace"; IPA: row-regular: o–e = /oː/ as in the row's stone /stoːn/, bone /boːn/
+    de_lut: ["Rauch", "raʊx"],  // Luther Bible 1545, 1. Mose 19:28 and 2. Mose 19:18 "da ging Rauch auf vom Lande wie ein Rauch vom Ofen"; IPA: row-regular: au = /aʊ/ (Laus /laʊs/), ch = /x/ (Drach /drax/)
+    es_sgl: ["humo", "ˈhumo"],  // Cervantes, Don Quijote I (1605), Project Gutenberg #2000 "allí se hará la hoguera, y no ofenderá el humo"; IPA: row-regular: h from Latin f kept as /h/, as in the row's hierro /ˈhjero/
+    fr_class: ["fumée", "fyme"],  // La Fontaine, Fables (1668), Project Gutenberg #56327 "Il brûla quelques os quand il fut au rivage: Au nez de Jupiter la fumée en monta."; IPA: row-regular: u = /y/, final -ée = /e/ (araignée /arɛɲe/)
+    fro: ["fumee", "fyˈmeə"],  // fr.wiktionary 'fumee' (Old French), citing Benoît de Sainte-Maure, Le Roman de Troie (c. 1165), ed. Constans IV p. 155; Godefroy "Si ont les loges alumees / De Troie en veit om les fumees"; IPA: row-regular: u = /y/ (lune /ˈlynə/), stressed -ee with final schwa like the row's nue /ˈnyə/. The pron-recons on fr.wiktionary is empty
+    vi_mid: ["khói", "xɔj˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "khói ý ra: fumus … (1991 translation: KHÓI : Khói. Khói ra : Khói bốc lên)"; IPA: row-regular: kh = /x/ (khỉ /xi˧˩˧/), ó = /ɔ/ with sắc tone ˧˥ (chó /cɔ˧˥/)
+    qwc: ["qʼusñi", "qʼusɲi"],  // González Holguín, Vocabulario … Qquichua (1608) "Ccozni. Humo. … Ccoznichini. Hazer ahumadas"; IPA: Holguín's cc = ejective /qʼ/, z = /s/, ni = /ɲi/; normalized with ʼ like the row's lluqʼi /ʎuqʼi/
+    ja_chu: ["煙", "kemuɾi"],  // 精選版 日本国語大辞典 (kotobank) けぶり【煙】, usage note "平安末、鎌倉時代にはケブリ、ケムリの両様が用いられていたが、室町末頃にはケムリが通例となったらしい"; IPA: kana けむり per the note; row-regular u and /ɾ/ (砂 suna, 頭 kaɕiɾa)
   }
 };

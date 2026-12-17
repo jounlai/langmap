@@ -559,6 +559,14 @@ WORDS.fly = {
     fkv: "lenta",
     fit: "lenta",
     mwl: "volare",
+    es_sgl: "volare",
+    de_lut: "fleugana",
+    hbo: "plain",
+    ja_heian: "plain",
+    ja_kanbun: "plain",
+    ko_mid: "plain",
+    hy_grab: "plain",
+    cmg: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1086,5 +1094,13 @@ WORDS.fly = {
     fkv: ["lenttäät", "ˈlentːæːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup fly "fly (verb) 1. (verb) lenttäät Vi flyr til Vadsø i morgen. Huomena met lennämä Vesisaarheen." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=fly; IPA: Row orthography: geminates written ː (rapukka /ˈrɑpukːɑ/), long vowels ː
     fit: ["lentää", "ˈlentæː"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup flyga "flyga (V) 1. (V) lentaa Je, (V) lentää Je,Kie,To" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=flyga; IPA: Row orthography; the variant marked for all three dialect areas
     mwl: ["bolar", "buˈlaɾ"],  // pt.wiktionary bolar (Mirandês section) "={{-mwl-}}= … ==Verbo== {{oxítona|bo|lar|língua=mwl}} # voar" https://pt.wiktionary.org/wiki/bolar; IPA: Source gives final stress; row raises pretonic o to u (coraçon /kuɾɐˈsõŋ/) and writes r as ɾ (amor /aˈmoɾ/)
+    es_sgl: ["volar", "boˈlaɾ"],  // Cervantes, Don Quijote (1605/1615) ""...mirándome volar por los aires"; "...salió volando por el..."" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: initial v/b = b (row beuer /beˈβeɾ/, vino /ˈbino/)
+    de_lut: ["fliegen", "ˈfliːɡən"],  // Luther Bible 1545, Hiob 5:7 ""Sondern der Mensch wird zu vnglück geborn / wie die Vögel schweben empor zufliegen."" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/5/; IPA: row-regular (ie = iː; g = ɡ as row Vogel /ˈfoːɡəl/)
+    hbo: ["עף", "ʕɔːf"],  // Wiktionary עף (lemma עָף 'to fly, by one's own power, like a bird'); Biblical Isaiah 6:6 וַיָּעָף אֵלַי "עָף — to fly (by one's own power, like a bird); Isa 6:6 'Then flew one of the seraphim unto me'" https://en.wiktionary.org/wiki/עף; IPA: Tiberian עָף (qal perfect 3ms of hollow root עוף): ʕ + qamets ɔː + spirantized f; Wiktionary Sephardi /ʕaf/
+    ja_heian: ["飛ぶ", "tobu"],  // 日本国語大辞典 s.v. 飛ぶ (kotobank) "「天登夫(トブ)鳥も使そ」(古事記(712)下・歌謡); 「其の馬…龍のごとくに翥(トフ)」(日本書紀(720)雄略九年七月(前田本訓))" https://kotobank.jp/word/飛ぶ; IPA: kana トブ; row-regular Heian transcription
+    ja_kanbun: ["飛ぶ", "tobɯ"],  // 日本国語大辞典 s.v. 飛ぶ (kotobank) — kundoku gloss in the Nihon Shoki "「其の馬、時に濩略にして龍のごとくに翥(トフ)」(日本書紀(720)雄略九年七月(前田本訓)); 飛 read とぶ" https://kotobank.jp/word/飛ぶ; IPA: kundoku reading とぶ; row modern reading style (ɯ)
+    ko_mid: ["ᄂᆞᆯ·다", "nʌlta"],  // Wiktionary 날다, etymology {{ko-etym-native|yb|ᄂᆞᆯ다〮|nòl-tá}} (first attested in the Yongbi eocheonga, 1447) "From Middle Korean ᄂᆞᆯ다〮 (Yale: nòl-tá), first attested in the Yongbi eocheonga (1447)" https://en.wiktionary.org/wiki/날다; IPA: Yale nòl-tá; row places the high-tone dot before the high syllable (row 먹·다 /məkta/), ㆍ = ʌ (row ᄒᆞᆰ /hʌlk/)
+    hy_grab: ["թռչիմ", "tʰɾtʃʰim"],  // Wiktionary թռչիմ (Old Armenian) "թռչիմ: (intransitive) to fly, to take flight, to soar; from *թիռ- 'to fly' < PIE *ptēr-" https://en.wiktionary.org/wiki/թռչիմ; IPA: row-regular: 1sg present citation (row ուտեմ /utem/), no epenthetic schwa (row թքանեմ /tʰkʰanem/), ռ = ɾ (row մեռանիմ /meɾanim/)
+    cmg: ["ᠨᠢᠰ-", "nis-"],  // Wiktionary нисэх (Mongolian), etymology "нисэх (ᠨᠢᠰᠬᠦ) 'to fly': inherited from Classical Mongolian ᠨᠢᠰᠬᠦ, from Middle Mongol ᠨ᠋ᠢᠰᠬᠦ, from Proto-Mongolic *nis-" IPA: row gives verb stems with hyphen (row eat ᠢᠳᠡ- /ide-/, drink ᠤᠭᠤ- /uɣu-/); stem nis- from ᠨᠢᠰᠬᠦ minus -kü
   }
 };

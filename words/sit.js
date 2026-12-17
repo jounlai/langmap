@@ -573,6 +573,10 @@ WORDS.sit = {
     ojp: "plain",
     ja_chu: "plain",
     it_dan: "sed",
+    de_lut: "sed",
+    en_em: "sed",
+    es_sgl: "sed",
+    qwc: "plain",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1114,5 +1118,9 @@ WORDS.sit = {
     ojp: ["居る", "wiru"],  // 精選版 日本国語大辞典 (kotobank) いる ゐる【居】 [一]② 低い姿勢をとる。腰をおろす。すわる "「立ちて為 (ヰ) て 見れどもあやし」(万葉集 17・4003); 「琴がみに来謂屡 (ヰル) 影媛」(日本書紀 歌謡)" https://kotobank.jp/word/居; IPA: Man'yōgana 謂屡 = wi-ru (upper monograde verb, citation in -ru)
     ja_chu: ["居る", "wiɾu"],  // 精選版 日本国語大辞典 (kotobank) いる ゐる【居】 [一]② 腰をおろす。すわる "「立つもはしたゐるもはしたにてゐ給へり」(竹取物語 9C末‐10C初)" https://kotobank.jp/word/居; IPA: Historical kana ゐる, w kept as the row does (魚 uwo), r as ɾ like the row (鳥 toɾi)
     it_dan: ["sedere", "seˈdere"],  // Dante, Inferno XXXIV 86 (it.wikisource) "e puose me in su l'orlo a sedere" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXIV; IPA: Regular Italian spelling, infinitive
+    de_lut: ["sitzen", "ˈzɪtsən"],  // Luther Bible 1545, Matthew 20:23 "Aber das sitzen zu meiner Rechten vnd Lincken zu geben / stehet mir nicht zu" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/20/; IPA: Row-regular (Saltz zalts, Katze ˈkatsə)
+    en_em: ["sit", "sɪt"],  // King James Bible (1611), Psalm 110:1 "The LORD said unto my Lord, Sit thou at my right hand" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row-regular short i (fish fɪʃ, bird bɪrd)
+    es_sgl: ["sentarse", "senˈtaɾse"],  // Cervantes, Don Quijote II (1615) "aunque él quisiera sentarse y ponerse en la silla, no podía" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular
+    qwc: ["tiyay", "tijaj"],  // González Holguín, Vocabulario (1607/1608) "Tiyani tiyacuni. Sentarse estar sentado … Sentarse. Tiyani tiyacuni tiyaycuni." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Tiyani → tiyay (row normalisation)
   }
 };

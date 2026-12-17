@@ -562,6 +562,9 @@ WORDS.feather = {
     szl: "pero",
     egl: "peth",
     ja_kanbun: "pane",
+    en_em: "peth",
+    fr_class: "pluma",
+    de_lut: "peth",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1096,5 +1099,8 @@ WORDS.feather = {
     szl: ["piōro", "ˈpjorɔ"],  // Wiktionary Silesian entry (ref. Silling) "piōro ... feather, plume; fountain pen" https://en.wiktionary.org/wiki/pi%C5%8Dro; IPA: Wiktionary /ˈpjo.rɔ/
     egl: ["panna", "ˈpana"],  // Wiktionary Emilian entry (Bologna), ref. Lepri & Vitali 2002 "panna (Bologna) feather; pen — from Latin penna" https://en.wiktionary.org/wiki/panna; IPA: Wiktionary IPA /ˈpana/
     ja_kanbun: ["羽", "hane"],  // デジタル大辞泉 (kotobank) 漢字項目 羽 "う【羽】［漢字項目］［訓］はね は １ 鳥や虫のはね。「羽化・羽毛」" https://kotobank.jp/word/%E7%BE%BD; IPA: kun reading はね
+    en_em: ["feather", "ˈfɛðər"],  // King James Bible 1611, Job 39:13 (OBD KJB-1611) "or wings and feathers vnto the Ostrich?" https://freely-given.org/OBD/KJB-1611/byC/JOB_C39.htm; IPA: row-regular: short e /ɛ/ as in head /hɛd/; th /ð/ as in mother /ˈmʊðər/
+    fr_class: ["plume", "plym"],  // Dictionnaire de l'Académie française 1694, s.v. PLUME "PLUME. s. f. Ce qui couvre les oiseaux, & sert à les soustenir en l'air."; IPA: row-regular: u /y/ with final -e unpronounced as in lune /lyn/
+    de_lut: ["Fedder", "ˈfɛdər"],  // Luther Bible 1545, Hiob 39:13 "DJe feddern des Pfawen sind schöner denn die flügel vnd feddern des Storcks." https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/39/; IPA: row-regular: doubled consonant marks short vowel (Wasser /ˈvasːər/ style), -er /ər/; noun capitalised per row
   }
 };

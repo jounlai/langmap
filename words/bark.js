@@ -444,6 +444,8 @@ WORDS.bark = {
     it_dan: "scortea",
     es_sgl: "cortex",
     el_kath: "plain",
+    ja_heian: "plain",
+    zh_wenyan_edu: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -847,5 +849,7 @@ WORDS.bark = {
     it_dan: ["scorza", "ˈskɔrtsa"],  // Dante, Divina Commedia, Inferno XIII (Project Gutenberg #1000) "per l'alber giù, rompendo de la scorza" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography; z after r = [ts]
     es_sgl: ["corteza", "koɾˈtedza"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "ninguna que en su lisa corteza no tenga grabado y escrito el nombre de …; las cortezas de los árboles" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row's Golden Age sibilant convention: z = dz (row nariz naˈɾidz), ç/c = ts
     el_kath: ["φλοιός", "fliˈos"],  // LSJ via Logeion "φλοιός, ὁ, (φλέω) bark of trees" https://logeion.uchicago.edu/φλοιός; IPA: Modern reading: φ = f, οι = i (row σεισμός siˈzmos)
+    ja_heian: ["皮", "kaɸa"],  // 精選版 日本国語大辞典 (kotobank), s.v. かわ（皮） "〘名詞〙① 動植物の肉、身を包んでいる、外側の膜。表皮。「白(かかみ)の皮(カハ)を以て舟を為り」(日本書紀 720 神代上)" https://kotobank.jp/word/%E7%9A%AE-46736; IPA: historical kana かは with row-style intervocalic ɸ (食ふ /kuɸu/); ojp row has 皮 /kapa/ for bark
+    zh_wenyan_edu: ["皮", "pʰei˨˩"],  // en.wiktionary 皮 (Cantonese reading); Old Chinese row uses 皮 for bark "|c=pei4 — 皮 'skin; bark'" https://en.wiktionary.org/wiki/%E7%9A%AE; IPA: Jyutping pei4 in row style (長 /tsʰœːŋ˨˩/, 茶 /tsʰaː˨˩/)
   }
 };

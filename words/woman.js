@@ -747,6 +747,9 @@ WORDS.woman = {
     ja_chu: "plain",
     ojp: "plain",
     it_dan: "domina",
+    en_em: "wifmann",
+    fr_class: "femina",
+    de_lut: "wib",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1466,5 +1469,8 @@ WORDS.woman = {
     ja_chu: ["女", "wonna"],  // 精選版 日本国語大辞典「女」おんな／をんな (kotobank) "(「をみな（女）」の変化した語) ① 年齢に関係なく、女性。[初出の実例]「この世の人は、男は女にあふ事をす」(竹取物語（9C末‐10C初）)" https://kotobank.jp/word/女; IPA: historical kana をんな; the row keeps w- (魚 /uwo/)
     ojp: ["女", "me"],  // デジタル大辞泉「女」め (kotobank) "め【女】《「お（男）」に対する語》 １ 女性。おんな。「吾はもよ―にしあれば」〈記・上・歌謡〉" https://kotobank.jp/word/女; IPA: Kojiki song spells it 売 (me, kō-type), which the row writes plain e (手 /te/)
     it_dan: ["donna", "ˈdɔnna"],  // Dante, Divina Commedia, Inferno II (it.wikisource) ""O donna di virtù sola per cui …"; "Donna è gentil nel ciel che si compiange"" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_II; IPA: regular Italian spelling (open ɔ as in the row's foco /ˈfɔko/)
+    en_em: ["woman", "ˈwʊmən"],  // King James Bible 1611, Genesis 3:1 (OBD KJB-1611) "and he said vnto the woman, Yea, hath God said" https://freely-given.org/OBD/KJB-1611/byC/GEN_C3.htm; IPA: row-regular: /ʊ/ as in mother /ˈmʊðər/, foot /fʊt/
+    fr_class: ["femme", "fam"],  // Dictionnaire de l'Académie française 1694, s.v. FEMME "Femme. s. f. La femelle de l'homme. Dieu tira la femme de la coste d'Adam."; IPA: same word and IPA the row already has for wife (femme /fam/)
+    de_lut: ["Weib", "vaɪ̯p"],  // Luther Bible 1545, 1. Mose 2:22 and 3:2 "Vnd Gott der HERR bawet ein Weib aus der Riebe; DA sprach das Weib zu der Schlangen" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: same word and IPA the row already has for wife (Weib /vaɪ̯p/)
   }
 };

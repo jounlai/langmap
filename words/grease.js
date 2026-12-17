@@ -463,6 +463,10 @@ WORDS.grease = {
     pi: "plain",
     hbo: "plain",
     cmg: "plain",
+    en_em: "crassus",
+    fr_class: "crassus",
+    de_lut: "plain",
+    es_sgl: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -897,5 +901,9 @@ WORDS.grease = {
     pi: ["वसा", "vasaː"],  // PTS Pali-English Dictionary (DSAL), s.v. vasā 2 "Vasā 2 (f.) [cp. Vedic vasā] fat, tallow, grease Sn 196; Kh iii.; Pv ii.2 3; J iii.356"; IPA: Regular romanisation rule (ā = aː) as in the row (पठवी /paʈʰaviː/).
     hbo: ["חלב", "ˈħeːlɛv"],  // Strong's H2459 / BDB (biblehub.com) "Original Word: חֶלֶב … KJV: fat(-ness), grease, marrow … NASB: fat, best, portions of fat … 1. fat"; IPA: Tiberian segolate חֵלֶב (absolute form with tsere in BDB), styled like the row's ספר /ˈseːfɛr/. Note: same consonants as milk חָלָב, but a different vocalisation.
     cmg: ["ᠲᠣᠰᠤ", "tosu"],  // English Wiktionary 'тос' (Mongolian, script ᠲᠣᠰᠤ), via kaikki.org "тос, Mongolian script ᠲᠣᠰᠤ: fat, grease, oil, butter. From Proto-Mongolic *tosun."; IPA: Transliteration of the vertical-script form, as in the row (ᠤᠰᠤᠨ /usun/).
+    en_em: ["grease", "ɡreːs"],  // Shakespeare First Folio 1623 (Project Gutenberg #2270), The Merry Wiues of Windsor ""was more then halfe stew'd in grease (like a Dutch-dish)"" https://www.gutenberg.org/ebooks/2270; IPA: row-regular: ea = /eː/ as sea /seː/, eate /eːt/, ear /eːr/
+    fr_class: ["graisse", "ɡrɛs"],  // Dictionnaire de l'Académie française 1694, t.1 (ARTFL) "GRAISSE. s. f. Substance onctueuse & aisée à fondre, répanduë en diverses parties du corps de l'animal... graisse de boeuf." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: ai = /ɛ/, -sse = /s/
+    de_lut: ["Schmalz", "ʃmalts"],  // Grimm, Deutsches Wörterbuch s.v. Schmalz 'melted animal fat' (DWDS ¹DWB), citing Hans Sachs, Fastnachtspiele (16th c.) "H. Sachs: "wil mir fünff ayr in ein schmalcz schlagen."" https://www.dwds.de/wb/dwb/Schmalz; IPA: row-regular: sch = /ʃ/, z/tz = /ts/ (Saltz /zalts/, Hertz /hɛrts/)
+    es_sgl: ["unto", "ˈunto"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. VNTO "VNTO, qualquier grasso, como vnto de puerco" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: transparent orthography (v = vowel u), row-regular
   }
 };

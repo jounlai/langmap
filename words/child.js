@@ -607,6 +607,7 @@ WORDS.child = {
     vot: "lapci",
     fkv: "plain",
     fit: "plain",
+    de_lut: "kintha",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1188,5 +1189,6 @@ WORDS.child = {
     vot: ["lahsi", "ˈlahsi"],  // Vadja keele sõnaraamat (EKI) "lahsi … 1. laps | vn ребёнок, дитя" https://eki.ee/dict/vadja/index.cgi?Q=lahsi&F=M; IPA: Row orthography, initial stress
     fkv: ["kläppi / lapsi", "ˈklæpːi / ˈlɑpsi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup barn "barn (subst.) 1. (subst.) kläppi 2. (subst.) lapsi 3. (subst.) sikkii" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=barn; IPA: Row orthography; both words given by the same source
     fit: ["kläppi / lapsi", "ˈklæpːi / ˈlɑpsi"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup barn "barn (N) (N) kläppi, (N) lapsi, (N) lapsukainen … sju barn seittemän lasta" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=barn; IPA: Row orthography; both words from the same source
+    de_lut: ["Kind", "kɪnt"],  // Luther Bible 1545, Matthäus 18:2 "Jhesus rieff ein Kind zu sich / vnd stellet das mitten vnter sie" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/18/; IPA: row-regular: final devoicing and short i as Wind /vɪnt/
   }
 };

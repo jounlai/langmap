@@ -683,6 +683,8 @@ WORDS.road = {
     de_lut: "wegaz",
     en_em: "wegaz",
     el_kath: "plain",
+    ofs: "wegaz",
+    osp: "camminus",
   },
   routes: {
     zalan: {"color":"#2563eb","emoji":"🌴","en":"Austronesian *zalan (jalan, dalan, ala)","ja":"オーストロネシア祖語 *zalan (jalan, dalan, ala)","ko":"오스트로네시아 조어 *zalan (jalan, dalan, ala)","zh":"原始南岛语 *zalan (jalan, dalan, ala)","yue":"原始南島語 *zalan (jalan, dalan, ala)","vi":"tiếng Nam Đảo nguyên thủy *zalan (jalan, dalan, ala)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *zalan (jalan, dalan, ala)","id":"Proto-Austronesia *zalan (jalan, dalan, ala)","hi":"आदि-ऑस्ट्रोनेशियाई *zalan (jalan, dalan, ala)","de":"uraustronesisch *zalan (jalan, dalan, ala)","fr":"le proto-austronésien *zalan (jalan, dalan, ala)","it":"il protoaustronesiano *zalan (jalan, dalan, ala)","es":"el protoaustronesio *zalan (jalan, dalan, ala)","pt":"o proto-austronésio *zalan (jalan, dalan, ala)","ru":"праавстронезийское *zalan (jalan, dalan, ala)","uk":"праавстронезійське *zalan (jalan, dalan, ala)","ar":"الأسترونيزية الأم *zalan (jalan، dalan، ala)","he":"הפרוטו-אוסטרונזית *zalan (jalan, dalan, ala)","sw":"Kiaustronesia asilia *zalan (jalan, dalan, ala)"},
@@ -1349,5 +1351,7 @@ WORDS.road = {
     de_lut: ["Weg", "veːk"],  // Luther Bible 1545, Matthäus 7:13-14 "Denn die Pforte ist weit / vnd der weg ist breit / der zur Verdamnis abfüret" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/7/; IPA: Final devoicing as row Berg bɛrk, Mond moːnt; long e
     en_em: ["way", "wɛː"],  // King James Bible 1611, Matthew 7:13 (Project Gutenberg #10) "for wide is the gate, and broad is the way, that leadeth to destruction" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row's own milkie way = mɪlki wɛː
     el_kath: ["ὁδός", "oˈðos"],  // LSJ via Logeion "ὁδός, ἡ … I of Place, way, road" https://logeion.uchicago.edu/ὁδός; IPA: Modern reading δ = ð (row δένδρον ˈðenðron)
+    ofs: ["wei", "wei"],  // Köbler, Altfriesisches Wörterbuch s.v. wei (1); Wiktionary Proto-West Germanic *weg (desc. ofs wei) "wei (1) 30, wī (2), afries., st. M. (a): nhd. Weg, Entfernung, Reise; ne. way, distance, journey; ÜG.: lat. via" https://www.koeblergerhard.de/afries/afries_w.html; IPA: row-regular Old Frisian spelling (monosyllable, no stress mark as row koss /kos/)
+    osp: ["camino", "kaˈmino"],  // Menéndez Pidal, Cantar de Mio Cid: texto, gramática y vocabulario (vocabulary vol.), citing a 1231 Sahagún charter "«…et ad quebrantadorem de camino» año 1231, Sahagún n° 185; also «coger su camino, cogí mi camino» in the Cantar" https://archive.org/details/CantarDeMioCidMenend2; IPA: row-regular Old Spanish (row cavallo /kaˈβaʎo/, luna /ˈluna/)
   }
 };

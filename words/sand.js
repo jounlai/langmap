@@ -617,6 +617,14 @@ WORDS.sand = {
     hbo: "plain",
     el_kath: "plain",
     vot: "plain",
+    en_em: "samdaz",
+    de_lut: "samdaz",
+    es_sgl: "harena",
+    fr_class: "sabulum",
+    vi_mid: "skac",
+    qwc: "plain",
+    ja_heian: "suna",
+    ja_kanbun: "suna",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1207,5 +1215,13 @@ WORDS.sand = {
     hbo: ["חול", "ħoːl"],  // Brown-Driver-Briggs via BibleHub Strong's H2344 "חוֺל noun masculine Hos 2:1 sand ... absolute Genesis 22:17 15t." https://biblehub.com/hebrew/2344.htm; IPA: Tiberian חוֹל, ḥet = ħ, ḥolem = oː as row (koːˈχɔːv)
     el_kath: ["ἄμμος", "ˈamos"],  // English Wiktionary 'ἄμμος' (Ancient Greek, modern reading) and Greek 'άμμος' "ἄμμος IPA /ám.mos/ → /ˈam.mos/ → /ˈa.mos/; Greek άμμος # sand (material found on beaches)" https://en.wiktionary.org/wiki/ἄμμος; IPA: Wiktionary modern reading /ˈa.mos/
     vot: ["liivõ", "ˈliːva"],  // English Wiktionary 'liivõ' (Votic), VKS liiva "Spelling variants of liivõ — Wiktionary liivõ, VKS liiva. From Proto-Finnic *liiva. IPA /ˈliːvɑ/" https://en.wiktionary.org/wiki/liivõ; IPA: Wiktionary /ˈliːvɑ/, back a written /a/ as in the row (juvva /ˈjuvːa/); VKS spelling as the row uses (tšäsi) [verifier: Word confirmed: en.wiktionary liivõ (Votic) 'sand', VKS liiva, phonemic /ˈliːvɑ/. The drafter said the row uses VKS spellings, but the row actually uses Wiktion]
+    en_em: ["sand", "sand"],  // King James Bible (1611), Genesis 22:17 (BibleGateway KJV text) "as the stars of the heaven, and as the sand which is upon the sea shore"; IPA: row-regular: short a = /a/ as in the row's cat /kat/, hand /hand/
+    de_lut: ["Sand", "zant"],  // Luther Bible 1545, 1. Mose 22:17 (BibleGateway LUTH1545) "wie die Sterne am Himmel und wie den Sand am Ufer des Meeres"; IPA: row-regular: initial s = /z/ (Sonne /ˈzɔnə/), final d devoiced (Hund /hʊnt/, Mond /moːnt/)
+    es_sgl: ["arena", "aˈɾena"],  // Cervantes, Don Quijote I (1605), Project Gutenberg #2000 "verano, tendido sobre la ardiente arena, envía sus quejas al piadoso cielo"; IPA: row-regular: single r = /ɾ/ (madre /ˈmaðɾe/)
+    fr_class: ["sable", "sabl"],  // La Fontaine, Fables, 'L'Huître et les Plaideurs' (1671), Project Gutenberg #56327 "Un jour deux pèlerins sur le sable rencontrent"; IPA: row-regular, like the row's sucre /sykr/ and livre /livr/; same as the modern fr row sable /sabl/
+    vi_mid: ["cát", "kaːt˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 Vietnamese translation) "Cát: areia; arena … cát, đàng cát: açucar (translation: CÁT : Cát. … CÁT, ĐÀNG CÁT : Đường cát)"; IPA: the row's existing sugar cell đàng cát /ɗaːŋ˨˩ kaːt˧˥/
+    qwc: ["aqu", "aqu"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Perú llamada lengua Qquichua (1608), archive.org vocabulariodelal01gonz "Acco, o ttiu. La arena. Accoacco. Ttiuttiu. Arenal, mucha arena."; IPA: Holguín's cc/c before o = uvular /q/; normalized the way the row writes urqu /uɾqu/
+    ja_heian: ["砂", "isaɡo"],  // 普及版 字通 (kotobank) 砂, 古辞書の訓 quoting 和名類聚抄 (934); 類聚名義抄 "〔和名抄〕砂 以佐古（いさご）。一に云ふ、須奈古（すなご） 〔名義抄〕砂 イサゴ・マスナゴ"; IPA: man'yōgana 以佐古 = isago; row writes g as /ɡ/ (卵 kaɸiɡo)
+    ja_kanbun: ["砂", "sɯna"],  // デジタル大辞泉 / 普及版 字通 (kotobank) 砂・沙 "［訓］ すな いさご … 沙 [字訓] すな"; IPA: kun reading すな in modern pronunciation, as the row does (海 ɯmi)
   }
 };

@@ -550,6 +550,28 @@ WORDS.dragonfly = {
     pcd: "other",
     fr_class: "other",
     men: "plain",
+    en_ng2: "dragon",
+    en_my: "dragon",
+    en_jam: "dragon",
+    en_ke: "dragon",
+    en_nz: "dragon",
+    en_sg: "dragon",
+    en_in: "dragon",
+    fr_cm: "libellula",
+    fr_sn: "libellula",
+    fr_ci: "libellula",
+    fr_ht: "libellula",
+    pt_ao: "libellula",
+    pt_mz: "libellula",
+    pt_cv: "libellula",
+    ar_eg: "other",
+    th_n: "other",
+    th_s: "other",
+    th_isan: "other",
+    lus: "plain",
+    ki: "plain",
+    zh_zz: "dingding",
+    zh_jh: "qingting",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1055,5 +1077,27 @@ WORDS.dragonfly = {
     pcd: ["madame", "madam"],  // G. A. J. Hécart, Dictionnaire rouchi-français (3rd ed. 1834), entry Madame; French Wiktionary libellule translation table (Picard: mademoiselle, madame) "Madame, sorte d'insecte, libellule. ... A Paris on dit demoiselle pour la hie et pour l'insecte." https://archive.org/details/dictionnairerouc00hcuoft; IPA: Regular French-based Picard spelling, as the row writes it (mère /mɛʁ). Rouchi (Valenciennes) is a Picard dialect.
     fr_class: ["demoiselle", "dəmwɛzɛl"],  // Dictionnaire de l'Académie française, 4th ed. (1762), entry DEMOISELLE (ARTFL Dictionnaires d'autrefois); 5th ed. (1798) has the same text "On appelle Demoiselles, Des poules de Numidie ... On appelle aussi de ce nom Certains insectes volans qui ont le corps fort long, les yeux fort gros, & quatre ailes." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: The row reads oi as /wɛ/ (étoile /etwɛl, oiseau /wɛzo, poisson /pwɛsɔ̃), so demoiselle is /dəmwɛzɛl/. Note: this is the 18th-century Académie; the 1694 edition gives only the 'young lady' and 'pavior's rammer' senses.
     men: ["kpakpadia", "k͡pak͡padia"],  // F. W. H. Migeod, Mende Natural History Vocabulary (London: Kegan Paul, 1913), section 'Flies, Wasps, &c.', p. 26 (HathiTrust full text uc2.ark:/13960/t1sf2xc5z) "Kpakpadia (kpakpadie) ... Dragon-fly." https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t1sf2xc5z.txt; IPA: Mende spelling, where kp = labial-velar k͡p; the word has only a and i, so the ɛ/ɔ distinction Migeod's OCR loses doesn't come up. Tone is unmarked, as in the row samples (nja, ngɔmbu). The indefinite form is kpakpadia; kpakpadie is the definite form.
+    en_ng2: ["dragonfly", "ˈdɹæɡənflaɪ"],  // en.wiktionary 'dragonfly' (English) "dragonfly /ˈdɹæɡənˌflaɪ/ — insect of the infraorder Anisoptera" https://en.wiktionary.org/wiki/dragonfly; IPA: Same word as general English; IPA built from the row's own cells (dragon ˈdɹæɡən, butterfly ˈbʌtəflaɪ)
+    en_my: ["dragonfly", "ˈdɹæɡənflaɪ"],  // en.wiktionary 'dragonfly' (English) "dragonfly /ˈdɹæɡənˌflaɪ/" https://en.wiktionary.org/wiki/dragonfly; IPA: Same word as general English; IPA built from the row's own cells (dragon ˈdɹæɡən, butterfly ˈbatəflaɪ)
+    en_jam: ["dragonfly", "ˈdɹaɡənflaɪ"],  // en.wiktionary 'dragonfly' (English) "dragonfly /ˈdɹæɡənˌflaɪ/" https://en.wiktionary.org/wiki/dragonfly; IPA: Same word as general English; IPA built from the row's own cells (dragon ˈdɹaɡən, fly flaɪ)
+    en_ke: ["dragonfly", "ˈdɹæɡənflaɪ"],  // en.wiktionary 'dragonfly' (English) "dragonfly /ˈdɹæɡənˌflaɪ/" https://en.wiktionary.org/wiki/dragonfly; IPA: Same word as general English; IPA built from the row's own cells (dragon ˈdɹæɡən, fly flaɪ)
+    en_nz: ["dragonfly", "ˈdɹæɡənflɑɪ"],  // en.wiktionary 'dragonfly' (English) "dragonfly /ˈdɹæɡənˌflaɪ/" https://en.wiktionary.org/wiki/dragonfly; IPA: Same word as general English; IPA built from the row's own cells (dragon ˈdɹæɡən, fly flɑɪ)
+    en_sg: ["dragonfly", "ˈdrɛɡənflaɪ"],  // en.wiktionary 'dragonfly' (English) "dragonfly /ˈdɹæɡənˌflaɪ/" https://en.wiktionary.org/wiki/dragonfly; IPA: Same word as general English; IPA built from the row's own cells (dragon ˈdrɛɡən, fly flaɪ)
+    en_in: ["dragonfly", "ˈdræɡənflaɪ"],  // en.wiktionary 'dragonfly' (English) "dragonfly /ˈdɹæɡənˌflaɪ/" https://en.wiktionary.org/wiki/dragonfly; IPA: Same word as general English; IPA built from the row's own cells (dragon ˈdræɡən, fly flaɪ)
+    fr_cm: ["libellule", "libɛlyl"],  // TLFi (CNRTL) 'libellule' "Insecte ayant un corps très allongé, très fin, joliment coloré, de gros yeux saillants ... Prononc. [libεl(l)yl]" https://www.cnrtl.fr/definition/libellule; IPA: TLFi pronunciation [libεlyl]; standard French word with no regional label, matching fr libɛlyl and the precedent fr_af cell
+    fr_sn: ["libellule", "libɛlyl"],  // TLFi (CNRTL) 'libellule' "Insecte ayant un corps très allongé ... Prononc. [libεl(l)yl]" https://www.cnrtl.fr/definition/libellule; IPA: TLFi pronunciation; standard French word (fr libɛlyl)
+    fr_ci: ["libellule", "libɛlyl"],  // TLFi (CNRTL) 'libellule' "Insecte ayant un corps très allongé ... Prononc. [libεl(l)yl]" https://www.cnrtl.fr/definition/libellule; IPA: TLFi pronunciation; standard French word (fr libɛlyl)
+    fr_ht: ["libellule", "libɛlyl"],  // TLFi (CNRTL) 'libellule' "Insecte ayant un corps très allongé ... Prononc. [libεl(l)yl]" https://www.cnrtl.fr/definition/libellule; IPA: TLFi pronunciation; standard French word (fr libɛlyl). Haitian Creole has its own demwazèl, but this row is French
+    pt_ao: ["libélula", "liˈbɛlulɐ"],  // Dicionário Priberam da Língua Portuguesa 'libélula' "Designação dada a várias espécies de insectos carnívoros da ordem dos odonatos ... li·bé·lu·la" https://dicionario.priberam.org/libélula; IPA: Same word as European Portuguese pt liˈbɛlulɐ (Wiktionary /liˈbɛ.lu.lɐ/); stress on bé per Priberam; vowels as the row's borboleta/aranha
+    pt_mz: ["libélula", "liˈbɛlulɐ"],  // Dicionário Priberam da Língua Portuguesa 'libélula' "Designação dada a várias espécies de insectos carnívoros da ordem dos odonatos ... li·bé·lu·la" https://dicionario.priberam.org/libélula; IPA: Same word as pt liˈbɛlulɐ; stress per Priberam
+    pt_cv: ["libélula", "liˈbɛlulɐ"],  // Dicionário Priberam da Língua Portuguesa 'libélula' "Designação dada a várias espécies de insectos carnívoros da ordem dos odonatos ... li·bé·lu·la" https://dicionario.priberam.org/libélula; IPA: Same word as pt liˈbɛlulɐ; stress per Priberam
+    ar_eg: ["أبو غرابيل", "ʔabu ɣarabiːl"],  // Badawi & Hinds, A Dictionary of Egyptian Arabic (1986), p. 619, under غربال ɣurbaal (archive.org scan, page image checked) "ɣurbaal /n pl ɣarabiil/ large coarse-meshed sieve, riddle. ... - ʔabu ɣarabiil dragon-fly." https://archive.org/details/ADICTIONARYOFEGYPTIANARABICMARTINHINDSELSAIDBADAWI/page/n648; IPA: Badawi–Hinds phonemic transcription ʔabu ɣarabiil (ii = iː), the 'father of sieves'; also cited in de.wiktionary Libelle (arz)
+    th_n: ["แมงบี้", "mɛːŋ˧ biː˥˥˨"],  // Thipaksorn et al., 'Vernacular names for Odonata in Thailand', Notulae odonatologicae 6(6): 67 (2005) "(2) Mang Bi (แมงบี้) ... ('bi' ... meaning the sound of odonate wing movement). ... — Northern Chiang Mai, Chiang Rai, Lampang, Lamphun, Mae Hong Son, Nan, Phayao, Phrae" https://natuurtijdschriften.nl/pub/593719/NOIOS2005006006008.pdf; IPA: Thai spelling: แมง as the row's แมงสาบ mɛːŋ˧; mid-class บ + mai tho as the row's ป้อ pɔː˥˥˨, เก้า kaːw˥˥˨
+    th_s: ["แมงบี้", "mɛːŋ˥ biː˥˩"],  // Thipaksorn et al., 'Vernacular names for Odonata in Thailand', Notulae odonatologicae 6(6): 67 (2005) "(2) Mang Bi (แมงบี้) ... — Peninsula Chumphon, Nakhon Si Thammarat, Pattani, Phatthalung, Phuket, Ranong, Songkhla, Surat Thani, Trang, Yala" https://natuurtijdschriften.nl/pub/593719/NOIOS2005006006008.pdf; IPA: แมง as the row's แมงสาบ mɛːŋ˥; mid-class + mai tho as the row's บ้าน baːn˥˩, เก้า kaːw˥˩
+    th_isan: ["แมงบี้", "mɛːŋ˧˥˨ biː˧˩"],  // Thipaksorn et al., 'Vernacular names for Odonata in Thailand', Notulae odonatologicae 6(6): 67 (2005) "(2) Mang Bi (แมงบี้) ... — Northeastern Chaiyaphum, Nong Khai, Roi Et, Ubon Ratchathani, Udon Thani, Yasothon" https://natuurtijdschriften.nl/pub/593719/NOIOS2005006006008.pdf; IPA: แมง as the row's แมงกะเบื้อ mɛːŋ˧˥˨; mid-class + mai tho as the row's เก้า kaːw˧˩, อ้าย ʔaːj˧˩
+    lus: ["dai", "dai"],  // Lorrain & Savidge, A Grammar and Dictionary of the Lushai Language (Dulien dialect), 1898 (archive.org grammardictionar00lorr; same in the 1961 reprint) "Dai, (s.) a dragon-fly. ... Dragon fly, (s.) dai, tui-the." https://archive.org/details/grammardictionar00lorr; IPA: Transparent Mizo spelling, as the row's untoned cells (lian lian, sava sava); tui-the is glossed only as 'the name of a dragon fly' (a kind), so not added
+    ki: ["mũnjũri", "moɲdʒoːɾi"],  // T. G. Benson, Kikuyu-English Dictionary (1964), archive.org kikuyu-english-dictionary-tg-benson "mũnjũri [mũnjũũri] / (w.k.) mũnjũni [mũnjũũni] mi-, n. (3/4), dragonfly (great numbers said to be a sign of coming rains)" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Benson's bracketed pronunciation mũnjũũri; row conventions ũ = o (maitũ maito), nj like nd/ng as prenasalised (ndege ndɛɣɛ, ngamĩra ŋɡameɾa), r = ɾ
+    zh_zz: ["虰虰", "tiŋ˨˦ tiŋ˨˦"],  // en.wiktionary 蜻蜓, Dialectal synonyms table (Central Plains Mandarin, Zhengzhou) "Central Plains Mandarin ... Zhengzhou 虰虰, 麥虰虰" https://en.wiktionary.org/wiki/蜻蜓; IPA: 虰 is read like 丁 (Mandarin dīng, yinping); Zhengzhou yinping ˨˦ and -iŋ as the row's 星星 ɕiŋ˨˦, 飞 fi˨˦; citation tone on both syllables as in zh_wh 虰虰
+    zh_jh: ["蜻蜓", "tɕʰiŋ˧˩ tʰiŋ˩˧"],  // en.wiktionary 蜻蜓, Dialectal synonyms table (Jianghuai Mandarin, Nanjing) "Jianghuai Mandarin Nanjing 蜻蜻, 蜻蜓" https://en.wiktionary.org/wiki/蜻蜓; IPA: Row's Nanjing reading point: yinping ˧˩ and -iŋ as 星 ɕiŋ˧˩, tɕʰ as 期 tɕʰi˧˩; yangping ˩˧ as 流 liəu˩˧, 全 tɕʰyen˩˧
   },
 };

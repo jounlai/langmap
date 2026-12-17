@@ -533,6 +533,9 @@ WORDS.river = {
     gez: "plain",
     cmg: "plain",
     ja_kanbun: "plain",
+    en_em: "riparia",
+    fr_class: "riparia",
+    de_lut: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1035,5 +1038,8 @@ WORDS.river = {
     gez: ["ውሒዝ", "wəħiːz"],  // Wiktionary Ge'ez entry, ref. Dillmann Lexicon Linguae Aethiopicae "ውሒዝ (wəḥiz) noun m., pl. ውሒዛት: river, stream" https://en.wiktionary.org/wiki/%E1%8B%8D%E1%88%92%E1%8B%9D; IPA: Wiktionary romanization wəḥiz; row writes 7th-order i as iː (ሐዲስ /ħaddiːs)
     cmg: ["ᠮᠥᠷᠡᠨ", "møren"],  // Wiktionary Mongolian entry мөрөн (Mongolian-script form) # a big river flowing into a big lake or a sea" https://en.wiktionary.org/wiki/%D0%BC%D3%A9%D1%80%D3%A9%D0%BD; IPA: row's script transliteration (ᠮᠥᠰᠦᠨ /møsyn)
     ja_kanbun: ["河", "kawa"],  // デジタル大辞泉 (kotobank) 川 / 漢字項目 河 "かわ〔かは〕【川／河】雨などの自然の水が集まり…; 河 ［訓］かわ" https://kotobank.jp/word/%E5%B7%9D; IPA: kun reading かは read kawa
+    en_em: ["riuer", "ˈrɪvər"],  // King James Bible 1611, Genesis 41:1 and Ezekiel 47:5 (OBD KJB-1611) "And behold, there came vp out of the riuer seuen well fauoured kine" https://freely-given.org/OBD/KJB-1611/byC/GEN_C41.htm; IPA: row-regular: u for v as in loue /lʊv/; short i /ɪ/
+    fr_class: ["rivière", "rivjɛːr"],  // Dictionnaire de l'Académie française 1694, s.v. RIVIERE "Riviere. s. f. Fleuve, Assemblage d'eaux qui coulent tousjours dans un lit... Grande riviere, petite riviere."; IPA: row-regular: -ère /ɛːr/ as mère /mɛːr/, père /pɛːr/
+    de_lut: ["Strom", "ʃtroːm"],  // Luther Bible 1545, 1. Mose 2:10 "VND es gieng aus von Eden ein Strom zu wessern den Garten / vnd teilet sich" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/2/; IPA: row-regular: initial st /ʃt/ (Stein /ʃtaɪn/, Stern /ʃtɛrn/), long o as Mond /moːnt/
   }
 };

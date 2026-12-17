@@ -538,6 +538,7 @@ WORDS.hear = {
     de_lut: "hauz",
     en_em: "hauz",
     el_kath: "hauz",
+    qwc: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1046,5 +1047,6 @@ WORDS.hear = {
     de_lut: ["hören", "ˈhøːrən"],  // Luther Bible 1545, Matthäus 11:15 "Wer ohren hat zu hören / der höre." https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/11/; IPA: Regular orthography; infinitive -en = ən as row essen ˈɛsːən
     en_em: ["hear", "heːr"],  // King James Bible 1611, Matthew 11:15 (Project Gutenberg #10) "He that hath ears to hear, let him hear." https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row convention ear = eːr
     el_kath: ["ἀκούω", "aˈkuo"],  // LSJ via Logeion "ἀκούω: … fut. ἀκούσομαι … aor. ἤκουσα" https://logeion.uchicago.edu/ἀκούω; IPA: Modern reading, 1sg present as row ἐσθίω esˈθio
+    qwc: ["uyariy", "ujaɾij"],  // González Holguín, Vocabulario (1607/1608) "Vyarini. Oyr. … Oyr. Vyarini." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Vyarini → uyariy (row normalisation, y = j, r = ɾ)
   }
 };

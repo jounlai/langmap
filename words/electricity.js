@@ -406,6 +406,8 @@ WORDS.electricity = {
     ota: "amber",
     la: "amber",
     jbo: "plain",
+    en_em: "amber",
+    fr_class: "amber",
   },
   family2: {
     am: "flow",
@@ -444,6 +446,8 @@ WORDS.electricity = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        fr_class: "loan",
+        en_em: "learned",
         jbo: "plain",
         ota: "loan",
         la: "learned",
@@ -816,6 +820,8 @@ WORDS.electricity = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        fr_class: "elektr",
+        en_em: "elektr",
         jbo: "plain",
         ota: "elektr",
         la: "elektr",
@@ -1530,5 +1536,7 @@ WORDS.electricity = {
     ota: ["الكتریق", "elekˈtɾik"],  // Nişanyan Sözlük, elektrik (Ottoman attestations); Wiktionary Turkish elektrik etymology (Ottoman spelling) "Nişanyan: [Ebubekir Ratib Ef., Nemçe Sefaretnamesi, 1792] [Ahmed Vefik Paşa, Lehce-i Osmani, 1876]; Elektrik karşılığı olarak 19. yy'da Osmanlıca berkiyye ve kehrübaiyye sözcükleri önerilmiştir / Wiktionary: inherited fr" https://www.nisanyansozluk.com/kelime/elektrik; IPA: row style (stress mark, ɾ) applied to the stated reading elektrik
     la: ["ēlectricitās", "eːlektrikiˈtaːs"],  // Wiktionary Latin ēlectricitās (New Latin); Vicipaedia 'Electricitas' "Wiktionary: ēlectricitās ... # (New Latin) electricity / Vicipaedia: 'Fulmen est unus ex scaenicissimis electricitatis effectibus.'" https://en.wiktionary.org/wiki/electricitas#Latin; IPA: Wiktionary la-IPA template; classical reading (c = k) as in row
     jbo: ["dikca", "ˈdikʃa"],  // Official Lojban gismu list "dikca dic electric 'charge' x1 is electricity [electric charge or current] in/on x2" https://www.lojban.org/publications/wordlists/gismu.txt; IPA: Regular Lojban orthography as used in row (citka ˈʃitka: c=ʃ, penultimate stress)
+    en_em: ["electricity", "ɪlɛkˈtrɪsɪti"],  // en.Wiktionary 'electricity' (noun sense 1 quotations, Sir Thomas Browne, Pseudodoxia Epidemica 1646) "Cryſtal will calefie unto electricity. [Browne 1646, the first use of the word; From electric + -ity]" https://en.wiktionary.org/wiki/electricity; IPA: Wiktionary UK /ɪˌlɛkˈtɹɪsɪti/, adapted to the row's r and no secondary stress (cf. Germany /ˈdʒɛrməni/)
+    fr_class: ["électricité", "elɛktrisite"],  // CNRTL/TLFi étymologie (first attestation 1720, Coste's translation of Newton's Opticks); Dictionnaire de l'Académie française 4e éd. 1762 s.v. ÉLECTRICITÉ (ARTFL Dictionnaires d'autrefois) "1720: 'Les Corps agissent les uns sur les autres par des attractions de Gravité, de Magnetisme, & d'Électricité' (Coste, Traité d'optique); Académie 1762: 'ÉLECTRICITÉ. s.f. Propriété des corps qui étant frottés, en atti" https://www.cnrtl.fr/etymologie/électricité; IPA: Regular orthography as the row reads it (liberté /libɛrte/); Littré 1873 gives é-lèk-tri-si-té
   }
 };

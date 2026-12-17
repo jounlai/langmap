@@ -636,6 +636,7 @@ WORDS.liver = {
     ja_chu: "gan",
     ja_kanbun: "gan",
     pi: "yakrt",
+    es_sgl: "ficatum",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1246,5 +1247,6 @@ WORDS.liver = {
     ja_chu: ["肝", "kimo"],  // en.wiktionary 肝 (きも) "the liver; from Old Japanese, first attested in the Kojiki (712) as 岐毛" https://en.wiktionary.org/wiki/肝; IPA: Stable form from Old Japanese to modern; the Heian and Old Japanese rows also have /kimo/
     ja_kanbun: ["肝", "kimo"],  // en.wiktionary 肝 (きも) "the liver ... kun reading 訓岐毛" https://en.wiktionary.org/wiki/肝; IPA: Row's modern kun-reading rule
     pi: ["यकन", "jakana"],  // en.wiktionary yakana (Pali; Devanagari यकन) "yakana n: liver; Inherited from Sanskrit यकृत् (yakṛt)" https://en.wiktionary.org/wiki/yakana; IPA: Row's regular Pali reading (y = j, as in हदय /hadaja/)
+    es_sgl: ["hígado", "ˈiɣaðo"],  // Cervantes, Don Quijote, PG #2000 "enamorado hasta los hígados." https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: silent h as row huevo /ˈweβo/; intervocalic g/d = ɣ/ð as row agua, madre
   }
 };

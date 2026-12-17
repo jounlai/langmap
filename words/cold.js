@@ -509,6 +509,9 @@ WORDS.cold = {
     el_kath: "plain",
     ojp: "plain",
     ja_chu: "plain",
+    hbo: "plain",
+    zh_tang: "plain",
+    zh_wenyan_edu: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -978,5 +981,8 @@ WORDS.cold = {
     el_kath: ["ψυχρός", "psiˈxros"],  // LSJ via Logeion "ψῡχρός, ά, όν, cold … freq. of water, ψ. ὕδωρ" https://logeion.uchicago.edu/ψυχρός; IPA: Modern Greek reading of learned spelling, as the row does (ὕδωρ ˈiðor)
     ojp: ["寒し", "samusi"],  // Man'yōshū 5.892 (Hinkyū mondōka), Kamochi Masazumi Man'yōshū kogi reading text; Gakken Zen'yaku Kogo Jiten さむ・し【寒し】 "すべもなく 寒くしあれば 堅塩を 取りつづしろひ … 寒き夜すらを" https://www.asahi-net.or.jp/~sg2h-ymst/manyok/manyok05.html; IPA: OJ adjective in -si as row 与之 jəsi; samu- stem with no otsu vowels
     ja_chu: ["寒し", "samuɕi"],  // Gakken Zen'yaku Kogo Jiten (Weblio古語辞典) さむし "さむ・し 【寒し】 形容詞 ク活用 … ① 寒い。" https://kobun.weblio.jp/content/さむし; IPA: Row convention for -si adjectives: 良し joɕi, 新し ataɾaɕi
+    hbo: ["קר", "qar"],  // Wiktionary קר (Strong's H7119) "קַר qar 'cold'; f. קָרָה, m.pl. קָרִים" https://en.wiktionary.org/wiki/קר; IPA: source transliteration qar; row writes ק = q (קשת /ˈqɛʃɛθ/)
+    zh_tang: ["寒", "ɦan"],  // Baxter–Sagart 2014 Middle Chinese (寒 MC han, 胡安切) "寒 'cold' — MC han, 匣母 寒韻"; IPA: row-regular: 匣 = ɦ (胡 /ɦɔ/, 黃 /ɦwaŋ/), 寒韻 -an as row 肝 /kan/
+    zh_wenyan_edu: ["寒", "hɔːn˨˩"],  // Cantonese literary reading of 寒 (hon4), cf. Baxter–Sagart MC han "寒 hon4 'cold'"; IPA: row-regular Cantonese: 何 /hɔː˨˩/, 肝 /kɔːn˥/ → 寒 hon4 /hɔːn˨˩/
   }
 };

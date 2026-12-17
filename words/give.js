@@ -562,6 +562,10 @@ WORDS.give = {
     el_kath: "deh",
     it_dan: "deh",
     ja_kanbun: "ata",
+    cmg: "og",
+    en_em: "geb",
+    fr_class: "deh",
+    es_sgl: "deh",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1097,5 +1101,9 @@ WORDS.give = {
     el_kath: ["δίδω", "ˈðiðo"],  // English Wiktionary, Greek δίδω "δίδω (formal) alternative form of δίνω; IPA /ˈði.ðo/" https://en.wiktionary.org/wiki/δίδω; IPA: Dictionary IPA
     it_dan: ["dare", "ˈdare"],  // Dante, Inferno VII 58 (it.wikisource) "Mal dare e mal tener lo mondo pulcro" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_VII; IPA: Regular Tuscan reading, row style
     ja_kanbun: ["與ふ", "ataɯ"],  // 学研全訳古語辞典 (Weblio古語辞典) 与ふ "あた・ふ【与ふ】他動詞 ハ行下二段活用 … 与える。出典 徒然草「彼に苦しみをあたへ」" https://kobun.weblio.jp/content/与ふ; IPA: Row reads historical ふ as modern [ɯ] (食らふ /kɯɾaɯ/); old character 與, matching the row's 齒/淚/寢
+    cmg: ["ᠥᠭ-", "øɡ-"],  // English Wiktionary, Mongolian өгөх (Mongolian script ᠥᠭᠬᠦ; inherited from Proto-Mongolic *ög-) "Mongolian script spelling ᠥᠭᠬᠦ ... inherited from Proto-Mongolic *ög- ... 1. to give" IPA: Shown as a bare stem with a hyphen, as the row writes eat ᠢᠳᠡ- /ide-/ and drink ᠤᠭᠤ- /uɣu-/. ö = /ø/ as in the row's ᠬᠥᠪᠦᠩ /købyŋ/
+    en_em: ["giue", "ɡɪv"],  // Shakespeare's First Folio (1623), The Tempest I.i; KJV 1611 Genesis 15:2 (Wikisource transcription) "Gonz. Now would I giue a thousand furlongs of Sea / Lord GOD, what wilt thou giue me" https://www.gutenberg.org/cache/epub/2270/pg2270.txt; IPA: Row-regular short /ɪ/ (skinne /skin/, fish /fɪʃ/). Period spelling with u for v, like the row's eate/drinke
+    fr_class: ["donner", "dɔne"],  // La Fontaine, Fables (1668), Le Loup et le Chien (Project Gutenberg #56327) "Presque rien, dit le chien: donner la chasse aux gens" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Infinitive, as the row's manger /mɑ̃ʒe/; -er = /e/; o before a nasal consonant = /ɔ/ (tonnerre /tɔnɛr/)
+    es_sgl: ["dar", "daɾ"],  // Cervantes, Don Quijote II (1615) (Project Gutenberg #2000); the same infinitive is in Old Spanish dar /daɾ/ "vale un toma que dos te daré" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Infinitive, as the row's comer /koˈmeɾ/; word-initial d = /d/, final r = /ɾ/
   }
 };

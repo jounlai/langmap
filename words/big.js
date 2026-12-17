@@ -656,6 +656,14 @@ WORDS.big = {
     el_kath: "megh2s",
     szl: "plain",
     ltg: "plain",
+    en_em: "grautaz",
+    de_lut: "grautaz",
+    es_sgl: "grandis",
+    fr_class: "grandis",
+    zh_yuan: "da",
+    qwc: "plain",
+    otk: "baduk",
+    pal: "vazrka",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1286,5 +1294,13 @@ WORDS.big = {
     el_kath: ["μέγας", "ˈmeɣas"],  // en.wiktionary Ancient Greek μέγας "μέγᾰς # big; large; Constantinopolitan IPA /ˈme.ɣas/" https://en.wiktionary.org/wiki/μέγας; IPA: Wiktionary modern reading; masculine lemma like this row's νέος
     szl: ["srogi", "ˈsrɔɡi"],  // Dykcjonorz Ślonskij Godki (dykcjonorz.eu, example under 'sztik': 'doś srogi sztik bursztynu' = PL 'duży'); pl.wiktionary srogi (1.2) Górny Śląsk 'duży, ogromny'; en.wiktionary Silesian mały (antonym srogi) "IPA /ˈsrɔ.ɡi/ … big, large; Antonym: mały" https://en.wiktionary.org/wiki/srogi; IPA: Wiktionary Silesian pronunciation [verifier: The drafted source is wrong: en.wiktionary srogi has only a Polish section, so the quoted Silesian entry does not exist. The word is confirmed elsewhere. Dykcjo]
     ltg: ["lels", "lʲɛls"],  // en.wiktionary Latgalian lels "IPA [ˈlʲɛ̀ls] … lels (comparative leluoks) big" https://en.wiktionary.org/wiki/lels; IPA: Wiktionary Latgalian IPA; tone mark and monosyllable stress dropped to match row style (lobs /lɔps/)
+    en_em: ["great", "ɡreːt"],  // King James Bible 1611 (original spelling), Genesis 1:16, Wikisource transcription "And God made two great lights: the greater light to rule the day, and the leſſer light" https://en.wikisource.org/wiki/Page:BibleKJV1611-002.pdf/1; IPA: row style: rain /reːn/, sea /seː/ (ME ē/ai merged to eː)
+    de_lut: ["groß", "ɡroːs"],  // Luther Bible 1545 (LUTH1545), 1. Mose 1:16 "Und Gott machte zwei große Lichter: ein großes Licht, das den Tag regiere" https://www.biblegateway.com/passage/?search=1+Mose+1&version=LUTH1545; IPA: row style: Mond /moːnt/; final devoicing
+    es_sgl: ["grande", "ˈɡɾande"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "por grande y delgada que fuera" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: madre /ˈmaðɾe/, monte /ˈmonte/
+    fr_class: ["grand", "ɡrɑ̃"],  // La Fontaine, Fables (1668-94), Project Gutenberg #56327 "Chacun des trois fait un peuple fort grand" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: row style: vent /vɑ̃/
+    zh_yuan: ["大", "tai"],  // Zhongyuan Yinyun (1324), ytenx: 大 in 帶小韻 #2424, initial 端, final 皆來開, departing tone "大 中原音韻帶小韻 ... 聲母 端 韻母 皆來開 韻部 皆來 聲調 去聲" https://ytenx.org/trngyan/dzih/大; IPA: 皆來開 final = ai; 端 = t; row writes no tones
+    qwc: ["hatun", "hatun"],  // González Holguín 1608, Spanish-Quechua book (Internet Archive OCR) "Grande hazerse crecer. Hatunyani. / Grandeza. Hatuncaynin" https://archive.org/details/vocabulariodelal01gonz; IPA: the row already writes hatun /hatun/ in hatun rukana 'thumb'
+    otk: ["𐰋𐰓𐰜", "bedyk"],  // Wiktionary 𐰋𐰓𐰜 (Old Turkic) "{{head|otk|adjective|ts=bedük}} big, powerful, great; ant. 𐰚𐰃𐰲𐰏 kičig" https://en.wiktionary.org/wiki/𐰋𐰓𐰜; IPA: transcription bedük; row writes ü as y (𐰚𐰇𐰤 /kyn/)
+    pal: ["𐭥𐭰𐭥𐭫𐭢", "wuzurɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971): wuzurg [LBA; wc(w)lg | M wzrg, N buzurg] big, great "wuzurg [LBA < Arb'; wc(w)lg | M wzrg, N buzurg] big, great." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelled wzlg in the row's Inscriptional Pahlavi letters (L for r, as in 𐭬𐭠𐭲𐭫 mādar) [verifier: MacKenzie confirms 'wuzurg [LBA < Arb'; wc(w)lg | M wzrg] big, great'. But the Pahlavi spelling is wc(w)lg, not wzlg, and the row writes c with SADHE (𐭰𐭱𐭬 čašm)]
   }
 };

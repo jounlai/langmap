@@ -530,6 +530,22 @@ WORDS.hiccup = {
     fud: "plain",
     wls: "plain",
     tao: "sedu",
+    en_ng2: "imitative",
+    en_my: "imitative",
+    en_ke: "imitative",
+    en_nz: "imitative",
+    en_scouse: "imitative",
+    en_sg: "imitative",
+    en_in: "imitative",
+    fr_cm: "imitative",
+    fr_sn: "imitative",
+    fr_ci: "imitative",
+    fr_ht: "imitative",
+    pt_cv: "singultus",
+    pt_mz: "singultus",
+    pt_ao: "singultus",
+    swg: "imitative",
+    bar: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1010,5 +1026,21 @@ WORDS.hiccup = {
     fud: ["tokamomulu", "tokamomulu"],  // POLLEX-Online, PN *TOKO-MAHURU (East Futuna entry citing Moyse-Faurie 1993, Dictionnaire futunien-français; Grézel 1878 gives tokamoulu) "East Futuna Tokamomulu, tokomomulu Hoquet; avoir le hoquet (Mfr)" https://pollex.org.nz/entry/toko-mahuru/; IPA: The row's surface equals its IPA (vai /vai, tinana /tinana). The spelling has no long vowels, so it maps one-to-one. I used Moyse-Faurie's first form; tokomomulu is a variant.
     wls: ["lonā", "lonaː"],  // POLLEX-Online, PN *LONA (East Uvea entry citing Rensch 1984, Tikisionalio Fakaʻuvea–Fakafalani) "East Uvea Lonaa Hoquet; avoir le hoquet (Rch)" https://pollex.org.nz/entry/lona/; IPA: POLLEX writes a long vowel as a doubled letter (Lonaa). The row writes length with a macron (faʻē /faʔeː), so the surface is lonā and the IPA /lonaː. Tongan tokomohū is the precedent already on the map.
     tao: ["masdo", "masdo"],  // Austronesian Comparative Dictionary (Blust & Trussel), PAN *sedu 'hiccough', Yami (Tao) reflex (Rau & Dong) "PAN sedu hiccough ... WMP Yami s<om>o-sdo hiccup, burp; ma-sdo hiccup" https://acd.clld.org/cognatesets/28165; IPA: The row's surface equals its IPA, with o kept as o (ranom /ranom, apoy /apoj). ma-sdo is written without the morpheme hyphen. It is a stative 'hiccup' form, which suits this map's noun-or-condition sense.
+    en_ng2: ["hiccup", "ˈhɪkʌp"],  // English Wiktionary 'hiccup' (pronunciation /ˈhɪkʌp/, /ˈhɪkəp/; etymology hic + diminutive) "hiccup — spasm of the diaphragm; IPA /ˈhɪkʌp/" https://en.wiktionary.org/wiki/hiccup; IPA: Wiktionary IPA, written in the row's own vowels (KIT ɪ as fish fɪʃ, STRUT ʌ as butter ˈbʌtə). Same approach as the accepted en_ng/en_za/en_au cells.
+    en_my: ["hiccup", "ˈhɪkap"],  // English Wiktionary 'hiccup' "hiccup — spasm of the diaphragm; IPA /ˈhɪkʌp/" https://en.wiktionary.org/wiki/hiccup; IPA: Row's STRUT vowel is a (butter ˈbatə, sun san, culture ˈkaltʃə); KIT ɪ (fish fɪʃ)
+    en_ke: ["hiccup", "ˈhɪkʌp"],  // English Wiktionary 'hiccup' "hiccup — spasm of the diaphragm; IPA /ˈhɪkʌp/" https://en.wiktionary.org/wiki/hiccup; IPA: Row vowels: KIT ɪ (fish fɪʃ), STRUT ʌ (butter ˈbʌtə, sun sʌn)
+    en_nz: ["hiccup", "ˈhəkɐp"],  // English Wiktionary 'hiccup' "hiccup — spasm of the diaphragm; IPA /ˈhɪkʌp/" https://en.wiktionary.org/wiki/hiccup; IPA: Row's NZ vowels: KIT ə (fish fəʃ, big bəɡ, dig dəɡ), STRUT ɐ (butter ˈbɐtə, culture ˈkɐltʃə)
+    en_scouse: ["hiccup", "ˈhɪkʊp"],  // English Wiktionary 'hiccup' "hiccup — spasm of the diaphragm; IPA /ˈhɪkʌp/" https://en.wiktionary.org/wiki/hiccup; IPA: Row's northern STRUT ʊ (butter ˈbʊt̪sə, sun sʊn, come kʊm). Medial k kept as in the row's cuckoo ˈkʊkuː and chocolate ˈtʃɒklət̪s.
+    en_sg: ["hiccup", "ˈhɪkap"],  // English Wiktionary 'hiccup' "hiccup — spasm of the diaphragm; IPA /ˈhɪkʌp/" https://en.wiktionary.org/wiki/hiccup; IPA: Row's STRUT a (butter ˈbatə, sun san); KIT ɪ (fish fɪʃ)
+    en_in: ["hiccup", "ˈhɪkʌp"],  // English Wiktionary 'hiccup' "hiccup — spasm of the diaphragm; IPA /ˈhɪkʌp/" https://en.wiktionary.org/wiki/hiccup; IPA: Row vowels: KIT ɪ (fish fɪʃ), STRUT ʌ (butter ˈbʌʈər, honey ˈhʌni); h as in hand hænɖ. No retroflex is needed because there are no alveolar stops.
+    fr_cm: ["hoquet", "ɔkɛ"],  // French Wiktionary 'hoquet' (TLFi-based); same word as standard French, as in the accepted fr_be/fr_ch cells "Prononciation ɔ.kɛ; « D'une onomatopée hoc, bruit d'un coup, d'un choc »" https://fr.wiktionary.org/wiki/hoquet; IPA: Wiktionary API ɔ.kɛ, matching the row's standard-French style (eau o, feu fø)
+    fr_sn: ["hoquet", "ɔkɛ"],  // French Wiktionary 'hoquet'; standard French word "Prononciation ɔ.kɛ; « D'une onomatopée hoc »" https://fr.wiktionary.org/wiki/hoquet; IPA: Wiktionary API ɔ.kɛ; row uses standard-French IPA
+    fr_ci: ["hoquet", "ɔkɛ"],  // French Wiktionary 'hoquet'; standard French word "Prononciation ɔ.kɛ; « D'une onomatopée hoc »" https://fr.wiktionary.org/wiki/hoquet; IPA: Wiktionary API ɔ.kɛ; row uses standard-French IPA
+    fr_ht: ["hoquet", "ɔkɛ"],  // French Wiktionary 'hoquet'; standard French word "Prononciation ɔ.kɛ; « D'une onomatopée hoc »" https://fr.wiktionary.org/wiki/hoquet; IPA: Wiktionary API ɔ.kɛ; row uses standard-French IPA
+    pt_cv: ["soluço", "suˈlusu"],  // Dicionário Priberam 'soluço' + English Wiktionary 'soluço' (Portugal /suˈlu.su/) "Priberam: "Contracção espasmódica do diafragma acompanhada de um ruído particular, produzido pela passagem do ar na glote."" https://dicionario.priberam.org/soluço; IPA: Wiktionary European IPA /suˈlu.su/; the row uses European-norm reduction (coração kuɾɐˈsɐ̃w̃, tomate tuˈmatɨ)
+    pt_mz: ["soluço", "suˈlusu"],  // Dicionário Priberam 'soluço' + English Wiktionary 'soluço' (Portugal /suˈlu.su/) "Priberam: "Contracção espasmódica do diafragma acompanhada de um ruído particular..."" https://dicionario.priberam.org/soluço; IPA: Wiktionary European IPA; row uses European-norm pretonic u (coração kuɾɐˈsɐ̃w, tomate tuˈmatɨ)
+    pt_ao: ["soluço", "suˈlusu"],  // Dicionário Priberam 'soluço' + English Wiktionary 'soluço' (Portugal /suˈlu.su/) "Priberam: "Contracção espasmódica do diafragma acompanhada de um ruído particular..."" https://dicionario.priberam.org/soluço; IPA: Wiktionary European IPA; row uses European-norm pretonic u (coração kuɾɐˈsɐ̃w̃, chocolate ʃukuˈlatɨ)
+    swg: ["Hecker", "ˈhɛkɐ"],  // German Wiktionary 'Schluckauf' / 'Schnackerl', Dialektausdrücke section "Schwäbisch: "Hecker, Hägger, Glutzger"" https://de.wiktionary.org/wiki/Schluckauf; IPA: Row orthography rule: unstressed -er = ɐ (Vadder ˈfadɐ, Dochder ˈdɔxdɐ); e = ɛ as in Mensch mɛnʃ; initial stress as in the row
+    bar: ["Schnackla", "ˈʃnaklɐ"],  // German Wiktionary 'Schluckauf' Dialektausdrücke (Bairisch: Schnackla/Schlucksn); 'Schnackerl' entry marked bairisch, IPA [ˈʃnakɐl], citing Duden Österreichisches Deutsch "Bairisch: "Schnackla/Schlucksn"; Schnackerl [ˈʃnakɐl] (bairisch, umgangssprachlich) = Schluckauf" https://de.wiktionary.org/wiki/Schnackerl; IPA: Row orthography: final unstressed -a = ɐ (Wåssa vɔsɐ, Fledamaus ˈfleːdɐmaʊs); stem ʃnak- as in de.wiktionary [ˈʃnakɐl]
   },
 };

@@ -556,6 +556,11 @@ WORDS.wing = {
     arc: "kanap",
     mwl: "ala",
     dng: "chi",
+    en_em: "vaengr",
+    fr_class: "ala",
+    de_lut: "flugilaz",
+    es_sgl: "ala",
+    nci: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1082,5 +1087,10 @@ WORDS.wing = {
     arc: ["כֶּנְפָּא", "kenpaː"],  // en.wiktionary Aramaic כנפא (etymology 1) "tr=kenpā; IPA /kɛnpɑʔ/ # side, edge # wing # lap, bosom" https://en.wiktionary.org/wiki/כנפא; IPA: Wiktionary IPA in row style; pointing follows the given transliteration
     mwl: ["ala", "ˈalɐ"],  // pt.wiktionary ala (Mirandês section) "paroxítona a·la, f. # (Zoologia) asa # (Náutica) vela" https://pt.wiktionary.org/wiki/ala; IPA: orthographic reading with the row's rules (unstressed final a = ɐ); stress per source label
     dng: ["цыбон", "tsʰɹ̩˨˦ pɑŋ˥˩"],  // en.wiktionary Chinese 翅膀, zh-pron Dungan line "(Dungan) Cyrillic and Wiktionary: цыбон (cɨbon, I-II)" https://en.wiktionary.org/wiki/翅膀; IPA: tones I=˨˦, II=˥˩; он = ɑŋ as in row фонзы /fɑŋ˨˦tsɹ̩˦/; цы = tsʰɹ̩
+    en_em: ["wing", "wɪŋ"],  // Shakespeare First Folio 1623 (Project Gutenberg #2270), The Merry Wiues of Windsor ""hath pursued mee, which hath beene on the wing of all"" https://www.gutenberg.org/ebooks/2270; IPA: row-regular: i = /ɪ/ as wind /wɪnd/, kiss /kɪs/; ng = /ŋ/ as king /kɪŋ/
+    fr_class: ["aile", "ɛl"],  // Dictionnaire de l'Académie française 1694, t.1 (ARTFL); Nicot 1606 "AILE. s. f. Partie de l'oiseau, par le moyen de laquelle il se leve & se soustient dans l'air." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: ai = /ɛ/, final -e silent (cf. baleine /balɛn/)
+    de_lut: ["Flügel", "ˈflyːɡəl"],  // Grimm, Deutsches Wörterbuch s.v. Flügel (DWDS ¹DWB), citing the Luther Bible (Ps. 55,7; Matth. 23,37) ""o hette ich flügel wie tauben, das ich flüge und etwa bliebe!" (ps. 55, 7)" https://www.dwds.de/wb/dwb/Flügel; IPA: row-regular: ü long in open syllable (grün /ɡryːn/), -el /əl/ (Vogel /ˈfoːɡəl/)
+    es_sgl: ["ala", "ˈala"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. ALA "ALA, del nombre Latino ala qua aves volant; batir las alas" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: transparent orthography, row-regular
+    nci: ["ahtlapalli", "aʔtɬaˈpalːi"],  // English Wiktionary 'ahtlapalli' (Classical Nahuatl section, IPA /aʔt͡ɬaˈpalːi/) "Classical Nahuatl noun ahtlapalli: "wing"; IPA /aʔt͡ɬaˈpalːi/" https://en.wiktionary.org/wiki/ahtlapalli; IPA: Wiktionary IPA in row style (tɬ without tie bar as ātl /aːtɬ/; geminate written ll) [verifier: The word is confirmed: Wiktionary's Classical Nahuatl section gives 'wing' with IPA /aʔt͡ɬaˈpalːi/. This row writes geminates as lː (calli /ˈkalːi/, tlālli /ˈtɬ]
   }
 };

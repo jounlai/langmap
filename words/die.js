@@ -572,6 +572,11 @@ WORDS.die = {
     el_kath: "plain",
     it_dan: "mer",
     ja_kanbun: "sij",
+    de_lut: "sterban",
+    en_em: "dawjan",
+    es_sgl: "mer",
+    fr_class: "mer",
+    qwc: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1116,5 +1121,10 @@ WORDS.die = {
     el_kath: ["ἀποθνῄσκω", "apoˈθnisko"],  // English Wiktionary, Greek αποθνήσκω "From Ancient Greek ἀποθνῄσκω (I die). (literary) to die; syn. πεθαίνω" https://en.wiktionary.org/wiki/αποθνήσκω; IPA: Regular modern reading of the learned spelling, as the row does (ἐσθίω /esˈθio/)
     it_dan: ["morire", "moˈrire"],  // Dante, Inferno I 102 and XIII 71 (it.wikisource) "verrà, che la farà morir con doglia … credendo col morir fuggir disdegno" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I; IPA: Row style for full infinitives (bevere /ˈbevere/); regular Tuscan reading
     ja_kanbun: ["死す", "ɕisɯ"],  // 学研全訳古語辞典 (Weblio古語辞典) 死す "し－・す【死す】自動詞 サ行変格活用 … 死ぬ。出典 平家物語「宮中に飢ゑてしする女多かりき」" https://kobun.weblio.jp/content/死す; IPA: Kana reading しす, written in the row's IPA (ɕ, ɯ)
+    de_lut: ["sterben", "ˈʃtɛrbən"],  // Luther Bible 1545, Genesis 2:17 "Denn welches tages du da von isset / wirstu des Todes sterben." https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/2/; IPA: Row-regular (Stern ʃtɛrn, Stein ʃtaɪn)
+    en_em: ["die", "dəi"],  // King James Bible (1611), Genesis 2:17, Project Gutenberg #10 "for in the day that thou eatest thereof thou shalt surely die." https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row-regular: ME ī → əi as in fyre fəir, eye əi
+    es_sgl: ["morir", "moˈɾiɾ"],  // Cervantes, Don Quijote I (1605), Project Gutenberg #2000 "desembolsase, si no quería morir por ello" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular (dormir doɾˈmiɾ, comer koˈmeɾ)
+    fr_class: ["mourir", "murir"],  // La Fontaine, Fables (1668), Project Gutenberg #56327 "Dont la condition est de mourir de faim." https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular (dormir dɔrmir)
+    qwc: ["wañuy", "waɲuj"],  // González Holguín, Vocabulario (1607/1608) "Huañuni. Morir, o espirar, o desmayarse. … Morir. Huañuni, o ppittini." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Huañuni → wañuy (hu = w, ñ = ɲ)
   }
 };

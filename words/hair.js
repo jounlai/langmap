@@ -631,6 +631,10 @@ WORDS.hair = {
     ja_chu: "plain",
     ja_kanbun: "fa",
     it_dan: "capillus",
+    fr_class: "capillus",
+    en_em: "hera",
+    de_lut: "hera",
+    es_sgl: "capillus",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1242,5 +1246,9 @@ WORDS.hair = {
     ja_chu: ["髪", "kami"],  // 精選版 日本国語大辞典 (kotobank) かみ【髪】① "「まみのほど、かみのうつくしげにそがれたる末も」(源氏物語 1001‐14頃 若紫)" https://kotobank.jp/word/髪; IPA: Kana かみ read directly; unchanged in Middle Japanese
     ja_kanbun: ["髮", "kami"],  // 精選版 日本国語大辞典 (kotobank) かみ【髪】 "かみ【髪】 ① 頭に生える毛。髪の毛。頭髪。" https://kotobank.jp/word/髪; IPA: Kun reading かみ, the row's rule for single characters; traditional character as the row writes (壽, 中國)
     it_dan: ["capello", "kaˈpello"],  // Dante, Inferno XXXII 103 (it.wikisource) "Io avea già i capelli in mano avvolti, e tratti glien'avea più d'una ciocca" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXII; IPA: Regular Italian spelling, geminate kept as the row (uccello utˈtʃɛllo); singular as the it row (capello kaˈpello)
+    fr_class: ["cheveu", "ʃəvø"],  // Dictionnaire de l'Académie française, 1re édition (1694), s.v. CHEVEU "CHEVEU. Poil de la teste. Il ne se dit que des personnes." https://dictionnaire-academie.fr/article/A1C0333; IPA: row-regular Classical French (row: cheval /ʃəval/, feu /fø/)
+    en_em: ["haire", "heːr"],  // King James Bible 1611 (original spelling), Matthew 10:30, via Open Bible Data KJB-1611 "30 But the very haires of your head are all numbred." https://freely-given.org/OBD/KJB-1611/byC/MAT_C10.htm; IPA: row-regular Early Modern English (row: rain /reːn/, ear /eːr/)
+    de_lut: ["Har", "haːr"],  // Luther Bible 1545 (letzte Hand), Matthäus 10:30, via bibel-online.net "30 Nu aber sind auch ewre hare auff dem Heubt alle gezelet." https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/10/; IPA: row-regular; the row already writes Har /haːr/ in goosebumps 'Har zu Berge stehen'
+    es_sgl: ["cabello", "kaˈβeʎo"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "las doradas hebras de sus hermosos cabellos … tocarme en la punta de un solo cabello" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: cavallo /kaˈβaʎo/)
   }
 };

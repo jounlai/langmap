@@ -462,6 +462,11 @@ WORDS.swim = {
     hbo: "plain",
     ja_kanbun: "plain",
     ja_chu: "plain",
+    en_em: "swimman",
+    fr_class: "navigare",
+    de_lut: "swimman",
+    zh_tang: "you",
+    zh_wenyan_edu: "you",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -885,5 +890,10 @@ WORDS.swim = {
     hbo: ["שחה", "sɔːˈħɔː"],  // Brown-Driver-Briggs via biblehub Strong's H7811 "[ שָׂחָה ] verb swim" https://biblehub.com/hebrew/7811.htm; IPA: Tiberian vocalization שָׂחָה (śin = s), patterned like שתה /ʃɔːˈθɔː/
     ja_kanbun: ["泳ぐ", "ojoɡɯ"],  // デジタル大辞泉 漢字項目「泳」(kotobank) "えい【泳】［漢字項目］ ［音］エイ ［訓］およぐ" https://kotobank.jp/word/泳; IPA: 訓 およぐ in modern pronunciation
     ja_chu: ["泳ぐ", "ojoɡu"],  // 精選版 日本国語大辞典「泳ぐ」(kotobank) "人や動物が手足やひれなどを動かして、水中・水面を進む。[初出の実例]「池にをよく魚、山になく鹿をだに」(源氏物語（1001‐14頃）手習)" https://kotobank.jp/word/泳ぐ; IPA: Heian kana をよく/およく, rendered in the row's style (u not ɯ). The dictionary notes 古くは「およく」ともいったか, so a voiceless g is possible
+    en_em: ["swimme", "swɪm"],  // King James Bible 1611, Ezekiel 47:5 (OBD KJB-1611) "for the waters were risen, waters to swimme in, a riuer that could not be passed ouer" https://freely-given.org/OBD/KJB-1611/byC/EZE_C47.htm; IPA: row-regular: short i /ɪ/ as in wind /wɪnd/, fish /fɪʃ/; doubled final consonant + e as in skinne
+    fr_class: ["nager", "naʒe"],  // Dictionnaire de l'Académie française 1694, s.v. NAGER "NAGER. v. n. Se soustenir sur l'eau par le mouvement du corps. Tous les animaux nagent naturellement."; IPA: row-regular: -er /e/ as manger /mɑ̃ʒe/; g before e /ʒ/
+    de_lut: ["schwimmen", "ˈʃvɪmən"],  // Luther Bible 1545, Hesekiel 47:5 "Denn das Wasser war zu hoch / das man drüber schwimmen muste" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hesekiel/47/; IPA: row-regular: sch /ʃ/ (Schnee /ʃneː/), w /v/ (Wasser /ˈvasːər/), -en /ən/
+    zh_tang: ["游", "juw"],  // en.wiktionary 游 (Middle Chinese section; Baxter–Sagart gloss 'float, swim') "游 to swim ... Middle Chinese ‹ yuw › ... English float, swim; Pulleyblank /juw/" https://en.wiktionary.org/wiki/游; IPA: Wiktionary Pulleyblank /juw/, row style (流 luw)
+    zh_wenyan_edu: ["游", "jɐu˨˩"],  // en.wiktionary 游 (to swim; Cantonese Jyutping jau4) "游 to swim ... Old Chinese /*[N-]ru/ English float, swim; Jyutping: jau4" https://en.wiktionary.org/wiki/游; IPA: Jyutping jau4 → /jɐu˨˩/ in row style (猴 hɐu˨˩)
   }
 };

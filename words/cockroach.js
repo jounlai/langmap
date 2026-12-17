@@ -504,6 +504,7 @@ WORDS.cockroach = {
     hak_hl: "tsua",
     bzg: "plain",
     ie: "latin",
+    en_em: "cucaracha",
   },
   routes: {
     cucaracha: {"color":"#d97706","emoji":"🇪🇸","en":"from Spanish cucaracha (cockroach)","ja":"スペイン語 cucaracha から (cockroach)","ko":"스페인어 cucaracha에서 (cockroach)","zh":"来自西班牙语 cucaracha (cockroach)","yue":"嚟自西班牙文 cucaracha (cockroach)","vi":"từ tiếng Tây Ban Nha cucaracha (cockroach)","th":"จากภาษาสเปน cucaracha (cockroach)","id":"dari cucaracha Spanyol (cockroach)","hi":"स्पेनी cucaracha से (cockroach)","de":"aus spanisch cucaracha (cockroach)","fr":"de l'espagnol cucaracha (cockroach)","it":"dallo spagnolo cucaracha (cockroach)","es":"del español cucaracha (cockroach)","pt":"do espanhol cucaracha (cockroach)","ru":"от испанского cucaracha (cockroach)","uk":"від іспанського cucaracha (cockroach)","ar":"من الإسبانية cucaracha (cockroach)","he":"מהספרדית cucaracha (cockroach)","sw":"kutoka Kihispania cucaracha (cockroach)"},
@@ -961,5 +962,6 @@ WORDS.cockroach = {
     hak_hl: ["蜞蚻", "kʰi˥˥ tsʰat˨"],  // 臺灣客家語常用詞辭典 (MOE), via moedict.tw Hakka data, 蜞蚻 (cross-referenced from 黃蚻) "蜞蚻 海⃞ki⁵⁵cad² … 僅海陸用，四縣為「黃蚻」。動物名。即「蟑螂」"; IPA: Hailu reading ki55 cad2 (Taiwanese Hakka pinyin c = /tsʰ/, final d = /t/, tone 2 = ˨ as in the row's 葉 ʒap˨)
     bzg: ["aiag", "aiaɡ"],  // Happart / Medhurst 1840, Dictionary of the Favorlang dialect, p. 8 "Aiog, a cockroach." https://archive.org/details/dictionaryfavor00happgoog; IPA: Read from the row's regular orthography (g = ɡ as in bog /boɡ/). It is a single OCR line, so a verifier should check it against the page image [verifier: The page image (PDF page 14, printed p. 8) shows the headword as 'Aiag, a cockroach.', and the OCR's 'Aiog' is a misreading. The third letter has the right-hand]
     ie: ["blatte", "ˈblate"],  // ie.wiktionary Apéndice:anglés-interlingue c "COCKROACH -- blatte" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_c; IPA: row convention: double consonant written single in IPA (stelle /ˈstele/, terre /ˈtere/), stress on the vowel before the final consonant
+    en_em: ["cacarootch", "ˈkakəruːtʃ"],  // John Smith, The Generall Historie of Virginia, New-England, and the Summer Isles (1624), Project Gutenberg #56347 (first English attestation of the cockroach word; short-lived form) ""with a certaine India Bug, called by the Spaniards a Cacarootch, the which creeping into Chests they eat and defile with their ill-sented dung"" https://www.gutenberg.org/ebooks/56347; IPA: row-regular EModE reading: short a as cat /kat/, 'oo' = /uː/ as moone /muːn/, tch = /tʃ/; unstressed medial ə
   },
 };

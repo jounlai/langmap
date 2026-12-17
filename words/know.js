@@ -583,6 +583,7 @@ WORDS.know = {
     cmg: "mede",
     ojp: "sir",
     ja_kanbun: "sir",
+    es_sgl: "sapere",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1143,5 +1144,6 @@ WORDS.know = {
     cmg: ["ᠮᠡᠳᠡ-", "mede-"],  // English Wiktionary 'мэдэх' (Mongolian, Classical script ᠮᠡᠳᠡᠬᠦ), via kaikki.org "мэдэх, Mongolian script ᠮᠡᠳᠡᠬᠦ: to know (information, how to do something); to understand. From Proto-Mongolic *mede-."; IPA: The row cites verbs as stems with a hyphen in transliteration (ᠢᠳᠡ- /ide-/); stem of ᠮᠡᠳᠡᠬᠦ.
     ojp: ["知る", "siru"],  // 精選版 日本国語大辞典 (kotobank), し・る【知】 "「世の中は空しきものと志流(シル)時しいよよますます悲しかりけり」(万葉集（８Ｃ後）五・七九三); 「人斯理(シリ)ぬべし」(古事記（712）下・歌謡)"; IPA: Man'yōgana 志流 = si ru; same transcription style as the row's 見る /miru/.
     ja_kanbun: ["知る", "ɕiɾɯ"],  // 普及版 字通 (kotobank), 知 [字訓] しる・さとる・つかさどる "知 … [字音] チ [字訓] しる・さとる・つかさどる"; IPA: Kun-reading しる, written in the row's style (ɕi as in 黒し /kɯɾoɕi/; ɯ).
+    es_sgl: ["saber", "saˈβeɾ"],  // Cervantes, Don Quijote, PG #2000 "— Yo no sé nada de omecillos —respondió Sancho—" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: intervocalic b = β as row beuer /beˈβeɾ/
   }
 };

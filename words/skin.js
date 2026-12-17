@@ -576,6 +576,9 @@ WORDS.skin = {
     ojp: "plain",
     ja_chu: "plain",
     it_dan: "pel",
+    fr_class: "pel",
+    es_sgl: "pel",
+    hy_grab: "plain",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1117,5 +1120,8 @@ WORDS.skin = {
     ojp: ["肌", "pada"],  // 精選版 日本国語大辞典 (kotobank) はだ【肌・膚】①; Wiktionary 肌 /pada/ → /ɸada/ → /hada/ "「赤らひく秦 (はだ) も触れずて寝たれども心を異には我が思はなくに」(万葉集 11・2399)" https://kotobank.jp/word/肌; IPA: OJ initial p for later h, as in the row (骨 pone, 腹 para); Wiktionary gives /pada/
     ja_chu: ["肌", "ɸada"],  // 精選版 日本国語大辞典 (kotobank) はだ【肌・膚】①; Wiktionary 肌 /pada/ → /ɸada/ → /hada/ "① 人などの皮膚。はだえ。〔十巻本 和名抄 934頃〕; Wiktionary: /pada/ → /ɸada/ → /hada/" https://kotobank.jp/word/肌; IPA: Middle Japanese ɸ for h, as in the row (骨 ɸone, 花 ɸana); stage /ɸada/ stated by Wiktionary
     it_dan: ["pelle", "ˈpɛlle"],  // Dante, Inferno XXXIV 59–60 (it.wikisource) "che talvolta la schiena rimanea de la pelle tutta brulla" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXIV; IPA: Regular Italian spelling; open ɛ of pelle (Latin pellem), geminate kept as the row
+    fr_class: ["peau", "po"],  // La Fontaine, Fables (1668), Le Loup et le Chien (Project Gutenberg #56327) "Un loup n'avoit que les os et la peau," https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular: eau = /o/ (eau /o/, chameau /ʃamo/)
+    es_sgl: ["piel", "pjel"],  // Cervantes, Don Quijote I (1605) (Project Gutenberg #2000); same form as Old Spanish piel /pjel/ in the osp row "animalejo que tiene una piel blanquísima" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular diphthong ie = /je/ (tierra /ˈtjera/); monosyllable, so no stress mark
+    hy_grab: ["մորթ", "moɾtʰ"],  // English Wiktionary, Old Armenian մորթ (refs: Ačaṙean, Armenian Etymological Dictionary; NBHL 1836–37) "մորթ (mortʻ): 1. skin, hide, pelt. Example: մորթ մարդոյ ― derma, skin" https://en.wiktionary.org/wiki/մորթ; IPA: Row-regular Classical Armenian: ր = /ɾ/, թ = /tʰ/ (ջուր /dʒuɾ/, շաբաթ /ʃabatʰ/)
   }
 };

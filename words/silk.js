@@ -876,6 +876,7 @@ WORDS.silk = {
     prg: "plain",
     ayl: "harir",
     bzg: "plain",
+    adx: "plain",
   },
   routes: {
     seta: {"color":"#2563eb","emoji":"🏛️","en":"Latin sēta (seda, soie, seta)","ja":"ラテン語 sēta (seda, soie, seta)","ko":"라틴어 sēta (seda, soie, seta)","zh":"拉丁语 sēta (seda, soie, seta)","yue":"拉丁語 sēta (seda, soie, seta)","vi":"tiếng Latinh sēta (seda, soie, seta)","th":"ภาษาละติน sēta (seda, soie, seta)","id":"bahasa Latin sēta (seda, soie, seta)","hi":"लातिन sēta (seda, soie, seta)","de":"lateinisch sēta (seda, soie, seta)","fr":"le latin sēta (seda, soie, seta)","it":"il latino sēta (seda, soie, seta)","es":"el latín sēta (seda, soie, seta)","pt":"o latim sēta (seda, soie, seta)","ru":"латинское sēta (seda, soie, seta)","uk":"латинське sēta (seda, soie, seta)","ar":"اللاتينية sēta (seda، soie، seta)","he":"הלטינית sēta (seda, soie, seta)","sw":"Kilatini sēta (seda, soie, seta)"},
@@ -1717,5 +1718,6 @@ WORDS.silk = {
     prg: ["silkas", "ˈsilkas"],  // Vasmer, s.v. шелк (Old Prussian form, Elbing Vocabulary) "др.-русск. шьлкъ ... Из русск. заимств. лит. šil̃kas — то же, др.-прусск. silkas" https://lexicography.online/etymology/vasmer/%D1%88/%D1%88%D1%91%D0%BB%D0%BA; IPA: Old Prussian spelling read regularly, row style (dumis ˈdumis)
     ayl: ["حرير", "ħriːr"],  // Eerik Dickinson, Spoken Libyan Arabic (Dunwoody Press, 2004), Selection 18 'Handicrafts', text and translation "B. mtaʔ lahriir wi-mtaʔ .... = B. Made of silk and of ...." https://archive.org/details/SpokenLibyanArabic; IPA: The book's transcription gives h (pharyngeal ħ) and ii = /iː/. lahriir is the article l(a)- plus ħriːr. The OCR lost the diacritic that tells pharyngeal h from plain h, but حرير is the Arabic root ḥ-r-r.
     bzg: ["zikakas", "zikakas"],  // Happart / Medhurst 1840, Dictionary of the Favorlang dialect (archive.org dictionaryfavor00happgoog, OCR) "Zikakas, silk, silk stuff. / Kuppi o zikakas, a roll of silk." https://archive.org/details/dictionaryfavor00happgoog; IPA: Read from the row's regular orthography. The row keeps z as z (azioessan /aziusːan/). The headword's OCR 'Zikakdsj' is confirmed by the example 'Kuppi o zikakas'
+    adx: ["གྲུའུ་ཙེ", "tʂʰutsə"],  // STEDT database: Sun Hongkai 1991 (ZMYY) item 389 'silk (cloth)', Amdo Bla-brang and Zeku tʂhu tsə; written Tibetan gruɦu tse in the same item (Huang & Dai 1992 written khruɦu tse 'fabric (silk)') "Tibetan (Amdo:Bla-brang) | tʂhu tsə | silk (cloth) | Sun H 91 ZMYY; Tibetan (Amdo:Zeku) | tʂhu tsə | silk (cloth); Tibetan (Written) | gruɦu tse | silk (cloth) | Sun H 91 ZMYY" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&lexicon.gloss=silk; IPA: Amdo phonetic transcription in Sun 1991 (Bla-brang = Labrang/Xiahe Amdo), with aspiration written ʰ and no spaces to match the row (rain tɕʰarwa). The surface is the written Tibetan form that the same source gives for the item
   }
 };

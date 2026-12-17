@@ -467,6 +467,13 @@ WORDS.worm = {
     pi: "kwrmis",
     frr: "wrmis",
     wym: "wrmis",
+    hbo: "plain",
+    osx: "wrmis",
+    ofs: "wrmis",
+    es_sgl: "plain",
+    fr_class: "wrmis",
+    ja_kanbun: "yin",
+    cmg: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -904,5 +911,12 @@ WORDS.worm = {
     pi: ["किमि", "kimi"],  // Pali Text Society Pali-English Dictionary, p. 215 (via DSAL) "Kimi m. [Vedic kṛmi] a worm, vermin: setā kimī kaṇha-sīsā A iii. 241" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=kimi; IPA: Regular Pali (Devanagari) transliteration, as in the row (सप्प /sapːa/)
     frr: ["wörm", "vœrm"],  // en.wiktionary 'wörem' (North Frisian), which lists the alternative form wörm for Mooring "Alternative forms: wörm (Mooring), Würem (Sylt) … wörem m (Föhr-Amrum) worm" https://en.wiktionary.org/wiki/w%C3%B6rem; IPA: Mooring row rule: w=v (wååder /ˈvɔːdɐ/), short ö=œ (hönj /hœɲ/)
     wym: ["wüm", "vym"],  // pl.wiktionary 'wüm' (język wilamowski), citing Gara 2003 p. 98 "wüm, rzeczownik, rodzaj męski: (1.1) zool. robak; lp wüm, lm wiym; alt. ortografia vūəm" https://pl.wiktionary.org/wiki/w%C3%BCm; IPA: Row orthography rule: w=v (woser /ˈvɔsɐ/), ü=y (mütter /ˈmytɐ/). Monosyllable without a stress mark
+    hbo: ["תולעת", "toːˈlaʕaθ"],  // Isaiah 41:14 (MT, Sefaria); en.wiktionary תולעת "אַל־תִּירְאִי תּוֹלַעַת יַעֲקֹב 'fear not, worm Jacob'; Wiktionary תּוֹלַעַת: a worm" https://en.wiktionary.org/wiki/%D7%AA%D7%95%D7%9C%D7%A2%D7%AA; IPA: Tiberian vocalisation תּוֹלַעַת, row style with postvocalic spirantisation (כלב /ˈkɛlɛv/)
+    osx: ["wurm", "wurm"],  // Köbler, Altsächsisches Wörterbuch, s.v. wurm* 2 "wurm * 2, as., st. M. (i): nhd. Wurm, Schlange; ne. worm (N.), snake (N.); G.: lat. serpens H, vermis H; Q.: H (830)" https://www.koeblergerhard.de/as/as_w.html; IPA: row-regular orthography (hund /hund/)
+    ofs: ["werm", "werm"],  // Köbler, Altfriesisches Wörterbuch, s.v. werm "werm, wirm, afries., st. M. (a): nhd. Wurm; ne. worm; Hw.: vgl. got. warms, ae. wyrm, as. wurm*, ahd. wurm" https://www.koeblergerhard.de/afries/afries_w.html; IPA: row-regular orthography (wetir /ˈwetir/)
+    es_sgl: ["gusano", "ɡuˈsano"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "...gusanos que para el remedio de aquella pobre señora; 'ni a los gusanillos de la tierra'" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular orthography
+    fr_class: ["ver", "vɛr"],  // Littré, s.v. ver (17th-c. citations) "Les vers sur son autel consument tous les jours ? Racine, Athal. III, 3; ...tristement les vers et la poussière, Boileau, Art p. III" https://www.littre.org/definition/ver; IPA: row-regular French (mère /mɛːr/, est /ɛst/)
+    ja_kanbun: ["蚯蚓", "mimizɯ"],  // 精選版 日本国語大辞典 (kotobank), s.v. 蚯蚓 (きゅういん / みみず) "「みみず（蚯蚓）」の異名…〔礼記‐月令〕; みみず: 貧毛目に属する環形動物の総称" https://kotobank.jp/word/%E8%9A%AF%E8%9A%93; IPA: kun reading みみず in row style (水 /mizɯ/)
+    cmg: ["ᠬᠣᠷᠤᠬᠠᠢ", "qoruqai"],  // en.wiktionary хорхой (mn-noun ᠬᠣᠷᠤᠬᠠᠢ); en.wiktionary 'worm' translation table (Mongolian: өт, хорхой) "{{mn-noun|ᠬᠣᠷᠤᠬᠠᠢ}} # maggot, insect, bug" https://en.wiktionary.org/wiki/%D1%85%D0%BE%D1%80%D1%85%D0%BE%D0%B9; IPA: transliteration of the script in row style (ᠨᠣᠬᠠᠢ /noqai/) [verifier: The хорхой entry only glosses 'maggot, insect, bug'. The English 'worm' translation table lists хорхой for Mongolian, so the source now cites both. The translit]
   }
 };

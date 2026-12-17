@@ -563,6 +563,11 @@ WORDS.heavy = {
     ja_kanbun: "onpo",
     cmg: "kundu",
     it_dan: "gwrehus",
+    fr_class: "pensare",
+    de_lut: "swer",
+    ko_mid: "plain",
+    zh_wenyan_edu: "zhong",
+    en_em: "habig",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1097,5 +1102,10 @@ WORDS.heavy = {
     ja_kanbun: ["重し", "omoɕi"],  // 精選版 日本国語大辞典「重い」(kotobank), 文語 おもし "① 目方が多い。重量がある。[初出の実例]「重(ヲモク)濁れるものは…」(日本書紀（720）神代上（水戸本訓）)" https://kotobank.jp/word/重い; IPA: classical form like the row's 良し /joɕi/, modern pronunciation; the cited instance is itself a kundoku gloss
     cmg: ["ᠬᠦᠨᠳᠦ", "kyndy"],  // en.wiktionary хүнд (Mongolian), traditional-script form # heavy" IPA: script transliteration kündü in the row's style (ü = y, as in ᠦᠰᠦ /ysy/)
     it_dan: ["grave", "ˈɡrave"],  // Dante, Inferno XXIII 65 (lead cloaks of the hypocrites), it.wikisource "ma dentro tutte piombo, e gravi tanto …" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXIII; IPA: regular Italian spelling
+    fr_class: ["pesant / lourd", "pəzɑ̃ / lur"],  // Dictionnaire de l'Académie française 1694 s.v. PESANT and s.v. LOURD (ARTFL Dictionnaires d'autrefois) "PESANT ... adj. Qui pese, qui est lourd. Il est opposé à leger. Toutes les choses pesantes tendent en bas ... / LOURD ... adjectif. Pesant, mal aisé à porter, à remuer. Un fardeau bien lourd, trop lourd." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Regular orthography as the row reads it (sang /sɑ̃/, noir /nweːr/ with r); final -t, -d silent
+    de_lut: ["schweer", "ʃveːr"],  // Grimm, Deutsches Wörterbuch s.v. schwer II.1.a, Bible citation in Luther's wording (DWDS) "stein ist schweer, und sand ist last (Spr. Sal. 27, 3); was ist schwerer denn bley? (Syr. 22, 17)" https://www.dwds.de/wb/dwb/schwer; IPA: Regular: ee = /eː/, sch+w = /ʃv/ as in the row's schwartz; adjective lower-case like schwartz, linck
+    ko_mid: ["·므겁·다", "mɨkəpta"],  // en.Wiktionary 무겁다 etymology (first attested in the 석보상절 釋譜詳節, 1447) "First attested in the Seokbo sangjeol (釋譜詳節 / 석보상절), 1447, as Middle Korean 므〮겁다〮 (Yale: múkèptá)" https://en.wiktionary.org/wiki/무겁다; IPA: Row style: ㅡ = /ɨ/ (·믈 /mɨl/), unvoiced stops and -다 /ta/ (먹·다 /məkta/); tone dots moved in front of the syllable as the row writes them
+    zh_wenyan_edu: ["重", "tsʰʊŋ˩˧"],  // 粵典 words.hk 重 (cung5 'heavy') "重 cung5 (形容詞): 形容重量高；唔輕 — heavy" https://words.hk/zidin/重; IPA: Jyutping cung5 in the row's Cantonese IPA (青 /tsʰɪŋ˥/, 龍 /lʊŋ˨˩/, tone 5 = ˩˧ as 鳥 /niːu˩˧/)
+    en_em: ["heavy", "ˈhɛvi"],  // en.Wiktionary 'heavy' (quotations from KJV 1611 and Shakespeare) and 'heauy' (obsolete spelling of heavy) "1611 KJV: 'The hand of the Lord was heavy upon them of Ashdod.' c.1596 Shakespeare, Merchant of Venice: 'A light wife doth make a heavy husband.'" https://en.wiktionary.org/wiki/heavy; IPA: Short e as in the row's head /hɛd/, final -y /i/ as in honey /ˈhʊni/. Note: both period quotes are figurative; Wiktionary's 1500–1700 quotations have none for the literal weight sense
   }
 };

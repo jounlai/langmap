@@ -823,6 +823,7 @@ WORDS.n99 = {
     ota: "dec",
     se: "mult",
     ohu: "dec",
+    es_sgl: "dec",
   },
   routes: {
     dec: {
@@ -1659,5 +1660,6 @@ WORDS.n99 = {
     ota: ["طقسان طقوز", "dokˈsan doˈkuz"],  // kaikki.org Ottoman Turkish طقسان and طقوز (wiktextract) "طقسان: doksan — ninety, the cardinal number occurring after eighty-nine; طقوز: dokuz — nine (9), from Proto-Turkic *tokuŕ" https://kaikki.org/dictionary/Ottoman%20Turkish/; IPA: romanizations doksan + dokuz, tens first as in Turkish; final stress as elsewhere in the row
     se: ["ovccilogiovcci", "ˈovttsiloɡiovttsi"],  // fr.wiktionary ovccilogiovcci (Northern Sami) "=== numéral|se === '''ovccilogiovcci''' {{phono|ˈovtt͡siloɡiovtt͡si|se}} # Quatre-vingt-dix-neuf." https://fr.wiktionary.org/wiki/ovccilogiovcci; IPA: dictionary phonemic transcription, ligature flattened
     ohu: ["kilencvenkilenc", "kilɛntsvɛnkilɛnts"],  // UESz, entry kilencven, uesz-K.pdf "kilencven A: 1508 kilenzven kilencet (DöbrK. 351); 1519 kýlencʒwen (JordK. IIIa) J: 'kilencszer tíz | neunzig'" https://uesz.nytud.hu/files/uesz-K.pdf; IPA: The Döbrentei Codex (1508, still Old Hungarian period) attests 'ninety-nine' itself: kilenzven kilencet, accusative of kilencven kilenc. IPA follows regular orthography (c=/ts/, e=/ɛ/), as in the row's ezer /ɛzɛr/. Written as one word, as Hungarian writes numerals.
+    es_sgl: ["noventa y nueve", "noˈβenta i ˈnweβe"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "las noventa y nueve suelen salir aviesas y torcidas" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: nieve /ˈnjeβe/, viento /ˈbjento/ (β intervocalic)
   }
 };

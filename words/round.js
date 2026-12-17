@@ -413,6 +413,9 @@ WORDS.round = {
     ja_kanbun: "plain",
     szl: "kroglu",
     it_dan: "rotundus",
+    en_em: "rotundus",
+    fr_class: "rotundus",
+    de_lut: "rotundus",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -785,5 +788,8 @@ WORDS.round = {
     ja_kanbun: ["円かなり", "madokanaɾi"],  // 精選版 日本国語大辞典「円か」(kotobank) "まど‐か【円か】〘形容動詞ナリ活用〙( 古くは「まとか」) ① まるいさま。[初出の実例]「方言には筐の員(マトカ)なるを筥と曰ふ」(蘇悉地羯羅経略疏寛平八年点（896）)" https://kotobank.jp/word/円か; IPA: ナリ form like the row's 新たなり /aɾatanaɾi/, in modern pronunciation; attested as a kundoku 訓点 reading
     szl: ["ôkrōngły", "wɔˈkroŋɡwɪ"],  // en.wiktionary ôkrōngły (Silesian) "# round; syn: kolity; IPA /wɔˈkroŋ.ɡwɪ/" https://en.wiktionary.org/wiki/ôkrōngły; IPA: Wiktionary IPA, generated from the spelling
     it_dan: ["tondo", "ˈtondo"],  // Dante, Inferno XXXIV 138, it.wikisource "che porta ’l ciel, per un pertugio tondo." https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXIV; IPA: regular Italian spelling
+    en_em: ["round", "rəund"],  // King James Bible 1611, 1 Kings 7:23 (Open Bible Data KJB-1611 transcription, freely-given.org/OBD/KJB-1611/byC/KI1_C7.htm) "from the one brim to the other: it was round all about" https://freely-given.org/OBD/KJB-1611/byC/KI1_C7.htm; IPA: row-regular: row writes ou as /əu/ (mouth /məuθ/, mountaine /ˈməuntɪn/)
+    fr_class: ["rond", "rɔ̃"],  // Dictionnaire de l'Académie française 1694, s.v. ROND, RONDE "ROND, ronde. adj. Qui est de telle figure que toutes les lignes droites tirées du centre à la circonference sont egales... la terre est ronde."; IPA: row-regular: on /ɔ̃/ (nom /nɔ̃/, papillon), r as /r/ (terre /tɛr/)
+    de_lut: ["rund", "rʊnt"],  // Luther Bible 1545 (letzte Hand), 1. Könige 7:23 (bibel-online.net luther_1545_letzte_hand) "ein Meer gegossen / zehen ellen weit von einem rand zum andern / rund vmbher / vnd fünff ellen hoch" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_koenige/7/; IPA: row-regular: final devoicing and short u as Hund /hʊnt/, Mund /mʊnt/
   }
 };

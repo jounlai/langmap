@@ -538,6 +538,12 @@ WORDS.back = {
     ti: "plain",
     pi: "prsth",
     hbo: "plain",
+    fr_class: "dorsum",
+    de_lut: "hrugjaz",
+    ko_mid: "tung",
+    ja_kanbun: "bei",
+    ja_heian: "bei",
+    en_em: "baka",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1046,5 +1052,11 @@ WORDS.back = {
     ti: ["ዝባን", "zɨban"],  // en.Wiktionary ዝባን (Tigrinya) "ዝባን: back, dorsum"; IPA: Ge'ez-script syllable values (ዝ zɨ, ባ ba, ን n) as row (ማይ maj)
     pi: ["पिट्ठि", "piʈːʰi"],  // English Wiktionary 'piṭṭhi' (Pali), citing PTS Pali-English Dictionary "piṭṭhi — Noun f. # back # upper side, top. References: R:pi:PTS" https://en.wiktionary.org/wiki/piṭṭhi; IPA: regular Pali orthography read as the row does (ṭṭh → ʈːʰ, as in hattha /hatːʰa/)
     hbo: ["גו", "ɡeːw"],  // Brown-Driver-Briggs via BibleHub Strong's H1460 "I. גֵּו noun [masculine] back — ... suffix גֵּוִי Isaiah 50:6 ... back, as beaten, lashed Proverbs 10:13; Proverbs 19:29" https://biblehub.com/hebrew/1460.htm; IPA: Tiberian vocalization גֵּו read with the row's Tiberian conventions (ṣere = eː)
+    fr_class: ["dos", "do"],  // Dictionnaire de l'Académie française 1694 s.v. DOS (ARTFL Dictionnaires d'autrefois) "DOS. s. m. La partie de derriere de l'animal, entre les espaules & les reins. Le dos d'un homme ... il estoit couché sur le dos." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Regular orthography, final -s silent
+    de_lut: ["Rücke", "ˈrʏkə"],  // Grimm, Deutsches Wörterbuch s.v. Rücken, citing Luther's Bible 1545 (DWDS) "ewer rücke wird wie ein leimen hauffen sein (Hiob 13, 12, Luther); sie füren jr gut auf der füllen rücke (Jes. 30, 6, 1545)" https://www.dwds.de/wb/dwb/rücken; IPA: Regular: ü = /ʏ/ before ck, final -e = /ə/ (Erde /ˈeːrdə/); Luther's nominative form rücke
+    ko_mid: ["드ᇰ", "tɨŋ"],  // en.Wiktionary 등 (Etymology 1, 'back') — first attested in the 월인석보 月印釋譜, 1459 "First attested in the Worin seokbo (月印釋譜 / 월인석보), 1459, as Middle Korean 드ᇰ (Yale: tung)" https://en.wiktionary.org/wiki/등; IPA: Row style: ㅡ = /ɨ/, ㄷ = /t/, ᇰ = /ŋ/; no tone dot in the source (low tone)
+    ja_kanbun: ["背", "se"],  // 精選版 日本国語大辞典 (kotobank) せ【背・脊】 "動物の胸腹部の反対側で、首から尻(しり)までの部分。そびら。せなか。 「軽く母(おも)の背(セ)を超ゆ」(日本書紀（720）欽明七年七月（内閣文庫本室町時代訓）)" https://kotobank.jp/word/%E8%83%8C; IPA: Kundoku reading セ in the row's modern reading: /se/
+    ja_heian: ["背", "se"],  // 字通 古辞書の訓 (kotobank 背): 類聚名義抄 (late Heian) 背 … セ; 和名抄 (934) 背 世奈加 "〔和名抄〕背 世奈加（せなか） 〔名義抄〕背 ウシロ・セナカ・ソムク・シリヘ・ヤブル・サル・セ・ソク" https://kotobank.jp/word/%E8%83%8C-551880; IPA: Reading セ (phonogram 世) = /se/; 和名抄 also gives the longer senaka
+    en_em: ["back", "bak"],  // en.Wiktionary 'back' (noun, rear of the body): Shakespeare, Measure for Measure 1604 "Do thou but think / What 'tis to cram a maw or clothe a back / From such a filthy vice (Shakespeare, Measure for Measure, 1604)" https://en.wiktionary.org/wiki/back; IPA: Row writes short a as /a/ (black /blak/, hand /hand/)
   }
 };

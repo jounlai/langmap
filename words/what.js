@@ -637,6 +637,11 @@ WORDS.what = {
     frr: "kwid",
     cmg: "plain",
     ja_kanbun: "nani",
+    en_em: "kwid",
+    es_sgl: "kwid",
+    fr_class: "kwid",
+    de_lut: "kwid",
+    zh_tang: "nani",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1239,5 +1244,10 @@ WORDS.what = {
     frr: ["wat", "vat"],  // Wiktionary North Frisian entry (Föhr-Amrum, Mooring, Sylt) "wat (pron) (Föhr-Amrum, Mooring, Sylt) what (which thing)" https://en.wiktionary.org/wiki/wat; IPA: row orthography rule w=/v/, a=/a/ (wååder /ˈvɔːdɐ, mam /mam)
     cmg: ["ᠶᠠᠭᠤ", "jaɣu"],  // Wiktionary Mongolian entry юу (Mongolian-script form) # what" https://en.wiktionary.org/wiki/%D1%8E%D1%83; IPA: row's script transliteration (ᠶᠢᠨ /jin, ᠮᠢᠭᠤᠢ /miɣui)
     ja_kanbun: ["何", "nani"],  // デジタル大辞泉 (kotobank) 漢字項目 何 "か【何】［漢字項目］［訓］なに なん いずれ なんぞ 物事を問いただす疑問詞" https://kotobank.jp/word/%E4%BD%95; IPA: kun reading なに
+    en_em: ["what", "ʍat"],  // Shakespeare First Folio 1623, The Tempest (PG #2270) "What is the time o'th' day?" https://www.gutenberg.org/cache/epub/2270/pg2270.txt; IPA: row-regular: wh = ʍ as row whale /ʍeːl/; short a = a as row cat /kat/ (pre-rounding)
+    es_sgl: ["qué", "ke"],  // Cervantes, Don Quijote, PG #2000 "Pues, ¿qué es de la cebada y de la paja?" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Spanish orthography qu = k
+    fr_class: ["quoi", "kwɛ"],  // Molière, Œuvres complètes t.1 (PG #40086) "Quoi?" https://www.gutenberg.org/cache/epub/40086/pg40086.txt; IPA: row-regular: oi = wɛ as row boire, étoile
+    de_lut: ["was", "vas"],  // Luther, 'Nun freut euch, lieben Christen g'mein' (1523), in Dr. Martin Luther's Deutsche Geistliche Lieder (PG #417) "Was ich gethan hab' und gelehrt, / Das sollst du thun und lehren" https://www.gutenberg.org/cache/epub/417/pg417.txt; IPA: row-regular: w = v as row Wasser /ˈvasːər/
+    zh_tang: ["何", "ɦa"],  // Baxter–Sagart 2014 Middle Chinese (何 MC ha, 匣母 歌韻, homophone of 河 胡歌切) "何 'what' — MC ha (same reading as 河)"; IPA: row-regular: row writes 河 = ɦa (銀河 /ŋjin ɦa/)
   }
 };

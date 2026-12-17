@@ -494,6 +494,10 @@ WORDS.seed = {
     el_kath: "plain",
     vot: "sehmn",
     arc: "zara",
+    en_em: "sediz",
+    fr_class: "plain",
+    de_lut: "sehmn",
+    es_sgl: "sehmn",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -952,5 +956,9 @@ WORDS.seed = {
     el_kath: ["σπόρος", "ˈsporos"],  // en.wiktionary Ancient Greek σπόρος "# a sowing … # seed …; Constantinopolitan IPA /ˈspo.ros/" https://en.wiktionary.org/wiki/σπόρος; IPA: Wiktionary modern (Constantinopolitan) reading; chosen over σπέρμα, which in later Greek is mainly 'semen'
     vot: ["seemee", "ˈseːmeː"],  // Vadja keele sõnaraamat (Institute of the Estonian Language) "seemee Kett. K-Ahl. M Lu … 1. seeme, tuum | vn семя … miä kasin seemened likkoomaa" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=seeme&F=V&C06=et; IPA: regular Votic orthography; double vowels long as in this row's nahkatiiru /ˈnahkatiːru/
     arc: ["זַרְעָא", "zarʕaː"],  // en.wiktionary Aramaic זרעא "head=זַרְעָא; IPA /zarʕɑʔ/; # seed" https://en.wiktionary.org/wiki/זרעא; IPA: Wiktionary IPA, final ɑʔ written aː as this row does (מַיָּא /majjaː/)
+    en_em: ["seede", "siːd"],  // Shakespeare First Folio 1623 (Project Gutenberg #2270), A Midsommer Nights Dreame ""Bot. Good master Mustard seede, I know your patience"" https://www.gutenberg.org/ebooks/2270; IPA: row-regular: -ee- = /iː/ as sleepe /sliːp/, greene /ɡriːn/
+    fr_class: ["graine / semence", "ɡrɛn / səmɑ̃s"],  // Dictionnaire de l'Académie française 1694 (ARTFL), entries GRAINE and SEMENCE; Nicot 1606 SEMENCE "GRAINE. s. f. La semence des herbes & de quelques arbres. Graine de laictuë, de melon... / SEMENCE. s. f. Grain que l'on seme. Blé de semence." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: ai = /ɛ/ (semaine /səmɛn/), en = /ɑ̃/, unstressed e = /ə/
+    de_lut: ["Samen", "ˈzaːmən"],  // Grimm, Deutsches Wörterbuch s.v. Same, sense 1a Pflanzensamen (DWDS ¹DWB), Luther Bible 1 Mos. 47,23; Tabernaemontanus Kräuterbuch ""sihe, da habt jr samen und beseet das feld." (1 Mos. 47, 23)" https://www.dwds.de/wb/dwb/Same; IPA: row-regular: initial s = /z/ (Sonne /ˈzɔnə/), open-syllable a long (Name /ˈnaːmə/)
+    es_sgl: ["simiente", "siˈmjente"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. SIMIENTE "SIMIENTE, Lat. semen... es el grano, pepita o medula del fruto por el qual todas las plantas y mieses... se propagan" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: ie = /je/ (diente /ˈdjente/)
   }
 };

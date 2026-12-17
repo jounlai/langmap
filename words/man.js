@@ -657,6 +657,8 @@ WORDS.man = {
     en_em: "mann",
     fkv: "mees",
     fit: "mees",
+    de_lut: "mann",
+    qwc: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1289,5 +1291,7 @@ WORDS.man = {
     en_em: ["man", "man"],  // KJB 1611 original spelling, Gen 2:23–24 "she shalbe called woman, because shee was taken out of man. Therefore shall a man leaue his father" https://freely-given.org/OBD/KJB-1611/byC/GEN_C2.htm; IPA: Row's short a (hand /hand/, cat /kat/)
     fkv: ["mies", "mies"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup mann "mann (subst.) 1. (subst.) mies 2. (subst.) äijä" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=mann; IPA: Row orthography, initial stress [verifier: Nettidigisanat 'mann' gives '1. mies' (confirmed). The row writes this word without a stress mark, as a monosyllable (husband cell fkv mies /mies/; also luu /lu]
     fit: ["mies", "mies"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup man "man (N) (N) mies, (N) miesihminen, (N) miehenpuoli … när jag var en ung man ko olin nuorena miehenä" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=man; IPA: Row orthography [verifier: Nettidigisanat 'man' gives 'mies, miesihminen' (confirmed). The row's husband cell is fit mies /mies/ with no stress mark (as also in luu /luː/, voi /ʋoi/), so ]
+    de_lut: ["Man", "man"],  // Luther Bible 1545, Genesis 2:24 "Darumb / wird ein Man seinen Vater vnd seine Mutter verlassen / vnd an seinem Weibe hangen" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/2/; IPA: Row-regular; 1545 spelling Man kept as the row keeps period spellings (Fewr, Fus)
+    qwc: ["qhari", "qʰaɾi"],  // González Holguín, Vocabulario (1607/1608) "Varon. Ccari. … Varonil. Ccari hina ccariruna." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín cc = aspirated uvular qʰ (row writes khuy for kʰ); qhari
   }
 };

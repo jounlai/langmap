@@ -563,6 +563,11 @@ WORDS.say = {
     szl: "plain",
     de_lut: "sekw",
     ojp: "ip",
+    fr_class: "dicere",
+    en_em: "sekw",
+    h_vedic: "plain",
+    xct: "plain",
+    pal: "gawbati",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1100,5 +1105,10 @@ WORDS.say = {
     szl: ["pedzieć", "ˈpɛdʑɛtɕ"],  // en.wiktionary 'pedzieć' (Silesian): 'to say, to tell', pf.; and dykcjonorz.eu/dykcjonorz/pedziec: 'pedzieć – powiedzieć (pol.)', aspekt dok. "pol 'powiedzieć' → szl 'pedzieć', dokōnany czasownik (Metropolijŏ; Świyntŏ Ana; Stare Siołkowice)" https://silling.org/sileslownik/; IPA: Orthography rule, as in row widzieć /ˈvidʑɛtɕ/ [verifier: Silling is paywalled. The word is confirmed in two open sources with the meaning 'say'. The IPA follows the row's spelling rules. Source replaced.]
     de_lut: ["sagen", "ˈzaːɡən"],  // Luther Bible 1545, Genesis 26:7 and Genesis 21:7, via bibel-online.net "Denn er furchtet sich zu sagen / sie ist mein weib" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/26/; IPA: Row convention: initial s=z (Saltz /zalts/), long a before a single consonant (Name /ˈnaːmə/)
     ojp: ["言", "ipu"],  // 精選版 日本国語大辞典 (kotobank), い・う【言】, quoting Kojiki and Man'yōshū phonograms "「泣かじとは汝(な)は伊布(イフ)とも」(古事記・歌謡); 「家の妹がなるべきことを伊波(イハ)ず来ぬかも」(万葉集 二〇・四三六四)" https://kotobank.jp/word/%E8%A8%80%E3%81%86; IPA: Man'yōgana 伊布 = i-pu, written in the row's p-convention. Bare kanji, as in row 飛 /təbu/
+    fr_class: ["dire", "diːr"],  // Dictionnaire de l'Académie française, 1re éd. (1694), via ARTFL/DVLF "DIRE. v. a. Exprimer, enoncer, expliquer, faire entendre par la parole." https://dvlf.uchicago.edu/mot/dire; IPA: row-regular (row boire bweːr, mère mɛːr: lengthened vowel before final r, mute e)
+    en_em: ["say", "seː"],  // King James Bible 1611 original spelling, Genesis 44:4 (en.wikisource) "when thou doest ouertake them, say vnto them, Wherefore haue ye rewarded euill for good?" https://en.wikisource.org/wiki/Bible_(King_James_Version,_1611)/Genesis; IPA: row-regular EModE (row rain reːn, yesterday ˈjɛstərdeː: ai/ay = /eː/)
+    h_vedic: ["ब्रवीति", "brɐ́ʋiːti"],  // Monier-Williams (Cologne) s.v. brū, p. 742; IE-CoR Vedic: Early 'say' = brávī-, brū- "brū cl. 2. P. Ā. brávīti, brūté ... to speak, say, tell" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2014/web/webtc/servepdf.php?page=742; IPA: MW accented 3sg brávīti; IE-CoR phonemic ˈbɾɐʋiː-; row verbs in 3sg present (अत्ति, पिबति)
+    xct: ["ཟེར", "zer"],  // Jäschke, A Tibetan-English Dictionary (1881), English-Tibetan vocabulary "Say sgo-ba, resp. mol-ba W., smra-ba, zer-ba, bsad-pa ... he says, he said zer-ro" https://archive.org/details/tibetanenglishdi00jsuoft; IPA: Wylie zer, bare stem as row eat བཟའ /bza, drink འཐུང /tʰuŋ
+    pal: ["𐭢𐭥𐭯𐭲𐭭", "ɡuftan"],  // ru.wiktionary Pahlavi 'guftan — говорить'; IE-CoR Middle Persian 'say' gōwēd, past gwft-, gwpt- "guftan — говорить (verb); IE-CoR: Past gwft-, gwpt-" https://ru.wiktionary.org/wiki/guftan; IPA: transcription guftan; spelling gwptn parallel to row 𐭧𐭥𐭯𐭲𐭭 xuftan
   }
 };

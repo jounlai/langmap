@@ -572,7 +572,7 @@ WORDS.computer = {
     wls: "plain",
     gcf: "ordinateur",
     ach: "english",
-    hmn: "plain",
+    hmn: "english",
     nzi: "english",
     ve: "english",
     lua: "ordinateur",

@@ -1022,7 +1022,7 @@ WORDS.economy = {
     lmo: ["economia", "ekunuˈmia"],  // lmo.wikipedia Economia, running text; < Greek oikonomia 'management of a household'
     lo: ["ເສດຖະກິດ", "seːt˧˩tʰa˧˥kit˧˥"],  // Wiktionary: Skt/Pali śreṣṭha/seṭṭha 'best, chief' + Pali kicca 'duty'; cf. seṭṭhi 'rich man'
     lt: ["ekonomika", "ɛkɔˈnɔmʲɪkɐ"],  // Wiktionary Lithuanian ekonomika (ūkis also used); < Greek oikonomia 'management of a household'
-    lv: ["ekonomika / saimniecība", "ˈɛkɔnɔmika / ˈsaimniɛtsiːba"],  // Wiktionary entry + lv.wikipedia title Saimniecība; saimnieks < saime 'household'
+    lv: ["ekonomika", "ˈɛkɔnɔmika"],  // Wiktionary entry (second word saimniecība removed 2026-12-17: only a Wikipedia title)
     mad: ["èkonomi", "ɛkɔnɔmi"],  // mad.wikipedia Èkonomi, running text; < Greek oikonomia 'management of a household'
     mg: ["toekarena", "tuekaˈrena"],  // mg.wikipedia Toekarena, running text ("Ny toekarena dia asa sy hetsika…")
     mhr: ["экономике", "ekoˈnomike"],  // mhr.wikipedia Экономике, running text; < Greek oikonomia 'management of a household'

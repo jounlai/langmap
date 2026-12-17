@@ -533,6 +533,9 @@ WORDS.ice = {
     zh_kf: "bing",
   },
   family2: {
+    vi_s: "bing",
+    vi_c: "bing",
+    vi: "bing",
     hak_cn: "bing",
   },
   routes: {

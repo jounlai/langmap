@@ -684,6 +684,10 @@ WORDS.year = {
     gan_yc: "nian",
     gan_ja: "nian",
   },
+  family2: {
+    ar_qur: "am",
+    ar: "am",
+  },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
     annus: {"color":"#d97706","emoji":"🏛️","en":"Latin annus (año, an, anno)","ja":"ラテン語 annus (año, an, anno)","ko":"라틴어 annus (año, an, anno)","zh":"拉丁语 annus (año, an, anno)","yue":"拉丁語 annus (año, an, anno)","vi":"tiếng Latinh annus (año, an, anno)","th":"ภาษาละติน annus (año, an, anno)","id":"bahasa Latin annus (año, an, anno)","hi":"लातिन annus (año, an, anno)","de":"lateinisch annus (año, an, anno)","fr":"le latin annus (año, an, anno)","it":"il latino annus (año, an, anno)","es":"el latín annus (año, an, anno)","pt":"o latim annus (año, an, anno)","ru":"латинское annus (año, an, anno)","uk":"латинське annus (año, an, anno)","ar":"اللاتينية annus (año، an، anno)","he":"הלטינית annus (año, an, anno)","sw":"Kilatini annus (año, an, anno)"},

@@ -607,6 +607,10 @@ WORDS.say = {
     es_sgl: "dicere",
     ja_kanbun: "ip",
   },
+  family2: {
+    rup: "dicere",
+    cu: "reti",
+  },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
     dicere: {"color":"#d97706","emoji":"🏛️","en":"Latin dīcere (dire, decir, dizer)","ja":"ラテン語 dīcere (dire, decir, dizer)","ko":"라틴어 dīcere (dire, decir, dizer)","zh":"拉丁语 dīcere (dire, decir, dizer)","yue":"拉丁語 dīcere (dire, decir, dizer)","vi":"tiếng Latinh dīcere (dire, decir, dizer)","th":"ภาษาละติน dīcere (dire, decir, dizer)","id":"bahasa Latin dīcere (dire, decir, dizer)","hi":"लातिन dīcere (dire, decir, dizer)","de":"lateinisch dīcere (dire, decir, dizer)","fr":"le latin dīcere (dire, decir, dizer)","it":"il latino dīcere (dire, decir, dizer)","es":"el latín dīcere (dire, decir, dizer)","pt":"o latim dīcere (dire, decir, dizer)","ru":"латинское dīcere (dire, decir, dizer)","uk":"латинське dīcere (dire, decir, dizer)","ar":"اللاتينية dīcere (dire، decir، dizer)","he":"הלטינית dīcere (dire, decir, dizer)","sw":"Kilatini dīcere (dire, decir, dizer)"},

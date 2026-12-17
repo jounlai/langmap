@@ -400,6 +400,10 @@ WORDS.society = {
     ja_edo: "other",
     xkz: "plain",
   },
+  family2: {
+    nl_be: "companion",
+    nl: "companion",
+  },
   routes: {
     companion: {"color":"#dc2626","emoji":"🧑‍🤝‍🧑","en":"companions, friends (society, társadalom, חברה)","ja":"仲間、友（society、társadalom、חברה）","ko":"동료, 벗 (society, társadalom, חברה)","zh":"同伴、朋友（society、társadalom、חברה）","yue":"同伴、朋友（society、társadalom、חברה）","vi":"bạn bè, bạn đồng hành (society, társadalom, חברה)","th":"เพื่อนพ้อง มิตรสหาย (society, társadalom, חברה)","id":"kawan, sahabat (society, társadalom, חברה)","hi":"साथी, मित्र (society, társadalom, חברה)","de":"Gefährten, Freunde (society, társadalom, חברה)","fr":"compagnons, amis (society, társadalom, חברה)","it":"compagni, amici (society, társadalom, חברה)","es":"compañeros, amigos (society, társadalom, חברה)","pt":"companheiros, amigos (society, társadalom, חברה)","ru":"товарищи, друзья (society, társadalom, חברה)","uk":"товариші, друзі (society, társadalom, חברה)","ar":"الرفاق والأصدقاء (society، társadalom، חברה)","he":"חברים, רעים (society, társadalom, חברה)","sw":"wenzi, marafiki (society, társadalom, חברה)"},
     gather: {"color":"#2563eb","emoji":"🫂","en":"gathering, coming together (مجتمع, समाज, toplum)","ja":"集まり（مجتمع、समाज、toplum）","ko":"모임 (مجتمع, समाज, toplum)","zh":"聚集（مجتمع、समाज、toplum）","yue":"聚埋一齊（مجتمع、समाज、toplum）","vi":"tụ họp lại (مجتمع, समाज, toplum)","th":"การมารวมกัน (مجتمع, समाज, toplum)","id":"berkumpul (مجتمع, समाज, toplum)","hi":"जुटना, इकट्ठा होना (مجتمع, समाज, toplum)","de":"Versammlung, Zusammenkommen (مجتمع, समाज, toplum)","fr":"rassemblement (مجتمع, समाज, toplum)","it":"raduno, il riunirsi (مجتمع, समाज, toplum)","es":"reunión, juntarse (مجتمع, समाज, toplum)","pt":"reunião, juntar-se (مجتمع, समाज, toplum)","ru":"собрание (مجتمع, समाज, toplum)","uk":"зібрання (مجتمع, समाज, toplum)","ar":"الاجتماع والتجمع (مجتمع، समाज، toplum)","he":"התאספות (مجتمع, समाज, toplum)","sw":"kukusanyika (مجتمع, समाज, toplum)"},

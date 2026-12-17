@@ -454,6 +454,8 @@ WORDS.airplane = {
     bi: "flat",
   },
   family2: {
+    ky: "flyer",
+    bn: "chariot",
     hi: "chariot",
   },
   routes: {
@@ -1557,7 +1559,7 @@ WORDS.airplane = {
     ru: ["самолёт", "səmɐˈlʲɵt"],  // Wiktionary: samo- self + fly
     rw: ["indege", "indeɡe"],  // Wiktionary Rwanda-Rundi indege: from Swahili ndege
     sa_edu: ["विमानम्", "ʋimaːnɐm"],  // Wiktionary vimāna chariot of the gods; translation list विमानम् airplane
-    sah: ["сөмөлүөт / көтөр-аал", "sømølyøt / køtør aːl"],  // WOLD sömölüöt (Russian); көтөр-аал, Wikipedia title
+    sah: ["сөмөлүөт", "sømølyøt"],  // WOLD sömölüöt (Russian); second word көтөр-аал removed 2026-12-17 (only a Wikipedia title)
     sat: ["ᱩᱰᱟᱹᱱ ᱜᱟᱰᱤ", "uɖən ɡaɖi"],  // the Latin full stop stands for the vowel sign ᱹ; sat.wikipedia airport article has ᱩᱰᱟᱹᱱ
     sc: ["aeroplanu", "aeroˈplanu"],  // translation list + sc.wikipedia text (aparèchiu, also aeroplanu)
     scn: ["ariupranu", "arjuˈpranu"],  // scn.wikipedia text ariupranu; de and ru.wiktionary lists

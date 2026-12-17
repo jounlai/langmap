@@ -1233,7 +1233,7 @@ WORDS.two = {
     zag: "plain",
     ttq: "plain",
     gha: "assin",
-    auj: "plain",
+    auj: "thin",
     siz: "assin",
     zh_jiao: "er",
     el_koi: "ie",

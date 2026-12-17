@@ -1188,7 +1188,7 @@ WORDS.wind = {
     zag: "plain",
     ttq: "adu",
     gha: "adu",
-    siz: "plain",
+    siz: "hawa",
     zh_jiao: "prem",
     osa: "plain",
     el_koi: "anemos",

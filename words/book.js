@@ -1085,7 +1085,7 @@ WORDS.book = {
     vls: "boks",
     yur: "plain",
     ruq: "plain",
-    ttq: "plain",
+    ttq: "kitab",
     auj: "plain",
     siz: "plain",
     zh_jiao: "shu",

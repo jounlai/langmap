@@ -184,7 +184,7 @@ WORDS.hangover = {
     te: "hangover",
     ms: "plain",
     bo: "plain",
-    tt: "plain",
+    tt: "mahmur",
     mn: "plain",
     bs: "mahmur",
     km: "plain",

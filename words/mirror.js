@@ -266,7 +266,7 @@ WORDS.mirror = {
     tsg: "cermin",
     tt: "look",
     ty: "look",
-    tyv: "plain",
+    tyv: "look",
     udm: "plain",
     ug: "glass",
     uk: "look",

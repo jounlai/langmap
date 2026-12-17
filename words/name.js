@@ -1229,7 +1229,7 @@ WORDS.name = {
     zag: "plain",
     ttq: "plain",
     gha: "ism",
-    siz: "plain",
+    siz: "ism",
     el_koi: "nomn",
     la_late: "nomn",
     egy_dem: "plain",

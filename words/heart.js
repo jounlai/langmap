@@ -1213,7 +1213,7 @@ WORDS.heart = {
     zag: "plain",
     ttq: "ulb",
     gha: "plain",
-    auj: "plain",
+    auj: "ulb",
     siz: "ulb",
     el_koi: "kardia",
     la_late: "cor",

@@ -1069,7 +1069,7 @@ WORDS.honey = {
     ttq: "plain",
     gha: "tamemt",
     auj: "tamemt",
-    siz: "plain",
+    siz: "asal",
     zh_jiao: "mit",
     abe: "plain",
     el_koi: "melit",

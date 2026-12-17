@@ -1199,7 +1199,7 @@ WORDS.horse = {
     mkz: "ghotaka",
     nmn: "plain",
     ayl: "hisan",
-    p_hmx: "plain",
+    p_hmx: "mrang",
   },
   routes: {
     ekwos: {"color":"#2563eb","emoji":"🏇","en":"Proto-Indo-European *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ja":"印欧祖語 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ko":"인도유럽 조어 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","zh":"原始印欧语 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","yue":"原始印歐語 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","vi":"tiếng Ấn-Âu nguyên thủy *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","id":"Proto-Indo-Eropa *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","hi":"आदि-भारोपीय *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","de":"urindogermanisch *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","fr":"le proto-indo-européen *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","it":"il protoindoeuropeo *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","es":"el protoindoeuropeo *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","pt":"o proto-indo-europeu *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ru":"праиндоевропейское *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","uk":"праіндоєвропейське *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ar":"الهندو-أوروبية الأم *h₁éḱwos (equus، ἵππος، अश्वः، اسب)","he":"הפרוטו-הודו-אירופית *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","sw":"Kihindi-Kiulaya asilia *h₁éḱwos (equus, ἵππος, अश्वः, اسب)"},

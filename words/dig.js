@@ -85,7 +85,7 @@ WORDS.dig = {
     bg: "kopati",
     bjn: "plain",
     blr: "plain",
-    bn: "plain",
+    bn: "khodd",
     bnn: "kalih",
     br: "plain",
     bs: "kopati",

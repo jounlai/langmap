@@ -1115,7 +1115,7 @@ WORDS.sea = {
     gym: "plain",
     dzg: "bahr",
     gha: "bahr",
-    auj: "plain",
+    auj: "bahr",
     siz: "bahr",
     osa: "plain",
     ii: "plain",

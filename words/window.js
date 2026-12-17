@@ -535,7 +535,7 @@ WORDS.window = {
     rkt: "door",
     thr: "khidki",
     twm: "plain",
-    xkz: "plain",
+    xkz: "khidki",
     el_grc: "door",
     el_kath: "door",
     ace: "plain",

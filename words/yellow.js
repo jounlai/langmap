@@ -517,7 +517,7 @@ WORDS.yellow = {
     duu: "plain",
     ers: "plain",
     gqu: "plain",
-    hmn: "plain",
+    hmn: "huang",
     hni: "gold",
     ii: "gold",
     jio: "plain",

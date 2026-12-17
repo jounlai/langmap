@@ -525,7 +525,7 @@ WORDS.camel = {
     izz: "gamal",
     kpe: "other",
     kri: "gamal",
-    maw: "other",
+    maw: "alghem",
     spp: "plain",
     sus: "alghem",
     tiv: "alghem",

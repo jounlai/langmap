@@ -580,7 +580,7 @@ WORDS.china = {
     ia: "cina",
     pau: "cina",
     pis: "cina",
-    bxd: "other",
+    bxd: "zhongguo",
     ko_jeju: "other",
     hsn: "zhongguo",
     kos: "cina",

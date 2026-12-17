@@ -98,7 +98,7 @@ WORDS.hiccup = {
     ceb: "sinok",
     ilo: "sinok",
     hil: "sinok",
-    pam: "plain",
+    pam: "sinok",
     mfe: "imitative",
     srn: "plain",
     kk: "imitative",

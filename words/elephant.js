@@ -115,7 +115,7 @@ WORDS.elephant = {
     ceb: "elephas",
     cgg: "bantu",
     ckb: "pil",
-    cng: "other",
+    cng: "glang",
     co: "elephas",
     crh: "pil",
     cs: "slon",

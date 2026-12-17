@@ -288,7 +288,7 @@ WORDS.rope = {
     mui: "calis",
     my: "plain",
     myv: "plain",
-    na: "plain",
+    na: "raipaz",
     nan: "suo",
     nan_ph: "suo",
     nan_te: "suo",

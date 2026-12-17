@@ -325,7 +325,7 @@ WORDS.hand = {
     khg: "lak",
     cng: "lak",
     ii: "lak",
-    yiz: "plain",
+    yiz: "lak",
     hni: "lak",
     th_isan: "mwu",
     th_n: "mwu",

@@ -441,7 +441,7 @@ WORDS.all = {
     nan_qz: "plain",
     nan_zz: "plain",
     nan_ph: "plain",
-    nan_pn: "plain",
+    nan_pn: "samuha",
     nan_te: "plain",
     pt_mo: "totus",
     pt_mz: "totus",

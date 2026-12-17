@@ -347,7 +347,7 @@ WORDS.east = {
     cop: "other",
     arc: "rising",
     akk: "other",
-    p_tun: "other",
+    p_tun: "jegun",
     txb: "rising",
     fa_clas: "rising",
     fr_class: "dawn",

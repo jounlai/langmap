@@ -263,7 +263,7 @@ WORDS.butterfly = {
     huz: "plain",
     khv: "plain",
     bdk: "plain",
-    kjj: "plain",
+    kjj: "kapalak",
     tab: "plain",
     ay: "plain",
     gn: "plain",

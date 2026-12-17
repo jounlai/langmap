@@ -553,6 +553,11 @@ WORDS.give = {
     ohu: "emta",
     xfa: "deh",
     xve: "deh",
+    lb: "geb",
+    io: "deh",
+    hy_grab: "deh",
+    st: "paa",
+    ts: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1079,5 +1084,10 @@ WORDS.give = {
     ohu: ["adni", "ɒdni"],  // Halotti beszéd és könyörgés (Pray Codex, c. 1192–95), hu.wikisource "eſ odutta vola neki paradiſumut hazoa ... kinec odut hotolm ovdonia ('and he had given him paradise as a home ... to whom power was given')" https://hu.wikisource.org/wiki/Halotti_beszéd_és_könyörgés; IPA: The text spells the verb ad- as od- (odutta 'he gave it', odut 'given'). The o stands for Old Hungarian /ɒ/. The infinitive is written in the row's normalised style, matching eat ènni /ɛnːi/ and drink ìnni /inːi/, and the row writes a as ɒ (madár /mɒdaːr/). So: adni /ɒdni/.
     xfa: ["dedet", "ˈdedet"],  // Bakkum 2009, The Latin dialect of the Ager Faliscus, p. 494 (via en.wiktionary 𐌃𐌄𐌃𐌄𐌕); also O'Brien, Lexicon of Faliscan (2021) s.v. dedit "Verb, 3rd singular perfect active indicative: (s)he gave — 'menerua·sacru la·cotena·la·f·pretod·de·zenatuo·sententiad·uootum dedet·cuando·datu·rected cuncaptum'; O'Brien: 'dedit (#434, 435) 3sg.perf.ind.act. "he/she gave" https://en.wiktionary.org/wiki/𐌃𐌄𐌃𐌄𐌕; IPA: Read as written, in the row's Latin-letter transliteration (filea, pater) with initial stress (ˈpater, ˈmate). The row already gives verbs as their attested finite forms (drink pipafo /ˈpipafoː/), so the attested perfect dedet is used. No infinitive is attested.
     xve: ["donasto", "ˈdonasto"],  // en.wiktionary 𐌃𐌏𐌍𐌀𐌔𐌕𐌏 (Venetic), citing de Vaan EDL p. 179 and Kispert 1971 (TAPA 102:238) "Probably a preterite of a verb derived from Proto-Italic *dōnāō ... Verb: Third-person singular preterite — to give. Conjugation: 𐌃𐌏𐌍𐌀𐌔𐌀𐌍 (third-person plural preterite)" https://en.wiktionary.org/wiki/𐌃𐌏𐌍𐌀𐌔𐌕𐌏; IPA: Read as written in the row's Latin transliteration (ekvon /ˈekwon/), with initial stress as in the row. This is the attested 3sg preterite, the usual citation form for this Venetic votive verb; no infinitive is attested.
+    lb: ["ginn", "ɡin"],  // Lëtzebuerger Online Dictionnaire (LOD), entry GINN1 "ginn [ɡin] VRB … EN: 'to give'" https://lod.lu/api/lb/entry/GINN1; IPA: LOD IPA
+    io: ["donar", "doˈnar"],  // Ido Wiktionary (io.wiktionary), donar "donar (tr.) Igar disponebla da ulu … Antonimo: prenar, aceptar, recevar"; IPA: regular Ido spelling, infinitive stressed on -ar
+    hy_grab: ["տամ", "tam"],  // Wiktionary (Old Armenian տամ), based on Bedrossian "տամ (aorist ետու): to give, to present, to offer … տալ պատասխանի 'to answer'"; IPA: regular Classical Armenian transliteration (տ = /t/), as in the row's գամ /ɡam/
+    st: ["ho fa", "ho fa"],  // Wiktionary (Sotho fa) "fa: to give"; IPA: regular orthography with the infinitive ho, as in the row's ho ja /ho dʒa/
+    ts: ["ku nyika", "ku ɲika"],  // Wiktionary (Tsonga nyika) "nyika: to give"; IPA: regular orthography (ny = /ɲ/) with the infinitive ku, as in the row's ku nwa /ku nwa/
   }
 };

@@ -1195,6 +1195,8 @@ WORDS.nose = {
     psi: "nehs",
     agq: "plain",
     squ: "plain",
+    zdj: "mpuda",
+    com: "plain",
   },
   routes: {
     nehs: {"color":"#2563eb","emoji":"👃","en":"Proto-Indo-European *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ja":"印欧祖語 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ko":"인도유럽 조어 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","zh":"原始印欧语 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","yue":"原始印歐語 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","vi":"tiếng Ấn-Âu nguyên thủy *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","id":"Proto-Indo-Eropa *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","hi":"आदि-भारोपीय *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","de":"urindogermanisch *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","fr":"le proto-indo-européen *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","it":"il protoindoeuropeo *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","es":"el protoindoeuropeo *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","pt":"o proto-indo-europeu *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ru":"праиндоевропейское *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","uk":"праіндоєвропейське *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ar":"الهندو-أوروبية الأم *néh₂s (nosis، नासा، 𐎴𐎠𐏃𐎶)","he":"הפרוטו-הודו-אירופית *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","sw":"Kihindi-Kiulaya asilia *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)"},
@@ -2413,5 +2415,7 @@ WORDS.nose = {
     psi: ["ناس", "naːs"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     agq: ["éwí", "éwí"],  // Attia, Lilian Mbi (2004) Borrowing and Standardization in Aghem, Maîtrise dissertation, University of Yaoundé I (MPI Lan.
     squ: ["méḵsen", "meqsən"],  // Pincott (2022) Lexical suffixes in Sḵwx̱wú7mesh Sníchim, MA thesis, Simon Fraser University (forms cited from the Squami.
+    zdj: ["mbua", "mbua"],  // Grollemund et al. 2015 Bantu basic vocabulary (lexibank/grollemundbantu), G44a Ngazija (Glottolog ngaz1238, ISO zdj), source ALGAB "G44a_Ngazija | nose | mbùa (in the same set: water máʤi, fire ḿ[d]ro)" https://raw.githubusercontent.com/lexibank/grollemundbantu/master/cldf/forms.csv; IPA: Source gives a phonetic transcription. The row does not mark tone (water madji /madʒi, fire mro /mro), so the low-tone mark is dropped: mbùa becomes /mbua/.
+    com: ["muubi", "muːbi"],  // UT Austin Hunter-Gatherer Language Database, Comanche (lexibank/huntergatherer CLDF; data after Robinson & Armagost 1990) "Comanche | nose | muubI" https://raw.githubusercontent.com/lexibank/huntergatherer/master/cldf/forms.csv; IPA: Converted the way the row already treats this database: a capital final vowel (a devoiced vowel) becomes plain i, as in head paapI becoming paapi /paːpi and ear nakI becoming naki; a doubled vowel is long (paa /paː). This is the only source, a heavily used one; no second source was reachable (Webonary Comanche blocked).
   },
 };

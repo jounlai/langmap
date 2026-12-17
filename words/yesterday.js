@@ -1057,6 +1057,8 @@ WORDS.yesterday = {
     sgs: "distinct",
     pmng: "distinct",
     yug: "unknown",
+    pban: "unknown",
+    ayl: "distinct",
   },
   routes: {
     same: {"color":"#db2777","emoji":"🔁","en":"one word for yesterday and tomorrow","ja":"昨日と明日が同じ語","ko":"어제와 내일이 한 낱말","zh":"昨天和明天同一个词","yue":"尋日同聽日同一個詞","vi":"một từ cho hôm qua và ngày mai","th":"คำเดียวทั้งเมื่อวานและพรุ่งนี้","id":"satu kata untuk kemarin dan besok","hi":"बीते और आने वाले कल का एक शब्द","de":"ein Wort für gestern und morgen","fr":"un mot pour hier et demain","it":"una parola per ieri e domani","es":"una palabra para ayer y mañana","pt":"uma palavra para ontem e amanhã","ru":"одно слово для вчера и завтра","uk":"одне слово для учора й завтра","ar":"كلمة واحدة لأمس وغد","he":"מילה אחת לאתמול ולמחר","sw":"neno moja kwa jana na kesho"},
@@ -2059,5 +2061,7 @@ WORDS.yesterday = {
     sgs: ["vakar", "vakar"],  // Wikivoyage, Samogitian phrasebook (time words section) "Yesterday: vakar; Today: šėndėin; Tomorrow: rītuo" https://en.wikivoyage.org/wiki/Samogitian_phrasebook; IPA: Read off the regular Samogitian spelling as the row does (kalns → /kalns/). No stress mark, because the source gives none. The phrasebook is a weak source, so the variety is attested but not checked against Vanagienė's dictionary.
     pmng: ["*öčüge", "øtʃyɡe"],  // Starostin-Dybo-Mudrak, Mongolian etymology database (StarLing monget) "Proto-Mongolian: *öčüge — Meaning: yesterday — Written Mongolian: öčigen, öčüg-edür — Khalkha: öčigdör — Dongxian: učuGudu"; IPA: Turned into IPA by the row's rules ö → ø, č → tʃ, ü → y, g → ɡ (*ečige /etʃiɡe/, *köke /køke/).
     yug: ["кисоӈ", "kisɔŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet) "Proto-Yenisseian: *kVns- — Meaning: yesterday — Yug: kisɔ́ŋ / kisɔ:hŋ — Kottish: hončig"; IPA: IPA from the database transcription. Cyrillic by the row's rules: ɔ → о, ŋ → ӈ (доӈ /doŋ/, отиӈ /ɔtiŋ/). Tone and accent dropped, as the row does.
+    pban: ["*-gʊ̀dò", "-ɡʊ̀dò"],  // Bastin & Schadeberg (eds.), Bantu Lexical Reconstructions 3 (BLR3, RMCA Tervuren), MAIN 1485 "MAIN 1485 *gʊ̀dò (LL) — English: evening; yesterday — Regions 4: NW Ce NE SE; Zones 11: A B E F G J L M N P S (variants 1379 *gɪ̀dò, 1421 *gòdò 'evening: yesterday')" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Index=1485; IPA: Reconstruction notation as given in BLR3, with tones; stem written with a hyphen to match the row (*-jíjɪ̀). Wiktionary has the class-5 form *ìgʊ̀dò 'evening; yesterday'. The meaning is both evening and yesterday.
+    ayl: ["أمس", "aːms"],  // Eerik Dickinson, Spoken Libyan Arabic (Dunwoody Press, 2004), glossary "aams (?aamis, ?aamas) adv yesterday (cf. MSA ?amsi)" https://archive.org/details/SpokenLibyanArabic; IPA: The book uses its own modified IPA transcription (aa = long /aː/). The headword aams = /aːms/; the variant forms ʔaamis and ʔaamas are also listed.
   },
 };

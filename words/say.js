@@ -554,6 +554,11 @@ WORDS.say = {
     tpi: "plain",
     bzg: "plain",
     ohu: "plain",
+    lb: "sekw",
+    io: "dicere",
+    hy_grab: "plain",
+    cu: "plain",
+    sco: "sekw",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1082,5 +1087,10 @@ WORDS.say = {
     tpi: ["tok", "tok"],  // en.wiktionary tok (Tok Pisin) "tok (tpi-verb, tr. tokim) intransitive: to speak, talk; noun: speech, word, language" https://en.wiktionary.org/wiki/tok; IPA: regular Tok Pisin orthography (row kaikai /kaikai)
     bzg: ["pala", "pala"],  // Happart's Favorlang Vocabulary (Medhurst tr.) in Campbell 1896, second headword pala "pala (let the last letter be scarcely heard), pinala, papala, ipala, alanni, inalanni, inoalanni, to say, to tell ; ala, nom. a saying" https://archive.org/download/cu31924026424675/cu31924026424675_djvu.txt; IPA: The headword form is used, as the row does for micham 'drink'; the letters read as written. Not used: pattite 'to speak openly to the people, to preach', and the first headword pala, which is a different verb ('to adorn another').
     ohu: ["mond", "mond"],  // Halotti beszéd és könyörgés (c. 1192–95), Hungarian Wikisource text "Eſ mend paradiſumben uolov gimilcictul munda neki elnie. ... Ge mundoa neki meret nu eneyc." https://hu.wikisource.org/wiki/Halotti_beszéd_és_könyörgés; IPA: Hungarian citation form, the 3sg present stem (the row's 'aluszik' follows the same convention), with the row's modernized spelling and IPA. The text writes it munda/mundoa = mondá 'he said'; Old Hungarian o read /o/.
+    lb: ["soen", "ˈzoːən"],  // Lëtzebuerger Online Dictionnaire (LOD), entry SOEN1 "soen [zˈoːən] VRB — 'to say (to pronounce, to articulate)', 'to say (to express)'" https://lod.lu/artikel/SOEN1; IPA: LOD IPA zˈoːən (stress mark moved to syllable start, row style)
+    io: ["dicar", "diˈtsar"],  // Ido Wikivortaro (io.wiktionary), 'dicar' "Semantiko: (tr.) Savigar per vorto e signi (to quon onu havas komunikenda). Morfologio: dic.ar" https://io.wiktionary.org/wiki/dicar; IPA: Ido orthography c=/ts/, infinitive stress on -ar as row (manjar /manˈʒar/, cielo /ˈtsjelo/)
+    hy_grab: ["ասեմ", "asem"],  // Martirosyan, Etymological Dictionary (asem, pp.103, 117); HAB; Bedrossian (via en.wiktionary 'ասեմ') "ասեմ (asem) verb — to say, to express, to speak, to relate, to tell, to declare" https://en.wiktionary.org/wiki/ասեմ; IPA: Row's 1sg present citation form and reading (ուտեմ /utem/)
+    cu: ["глаголати / рещи", "ɡlaɡolati / reʃti"],  // en.wiktionary 'глаголати' (quoting the Homily against the Bogomils) and 'рещи' (Old Church Slavonic) "глаголати (impf) — say, speak: 'нъ чьто глаголѭтъ еретици?' 'What do the heretics say?'; рещи (alt. решти) biasp. — to speak, to say, < Proto-Slavic *reťi" IPA: Row's OCS transliteration-style IPA (видѣти /vidæti/); щ = /ʃt/
+    sco: ["say", "se"],  // Dictionaries of the Scots Language, SND 'SAY' "SAY, verb; noun. Scots forms and usages: I. v. A. Forms. Pr.t. say; sey, seh (Dundee); pa.t. said" https://dsl.ac.uk/entry/snd/say; IPA: SND variant spellings sey/seh show /e/; row's monophthong style (rain /ren/)
   }
 };

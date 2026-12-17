@@ -1003,6 +1003,7 @@ WORDS.wife = {
     alq: "spouse",
     kaw: "own",
     oar: "woman",
+    zh_sc: "laopo",
   },
   routes: {
     woman: {"color":"#db2777","emoji":"👩","en":"the same word as woman","ja":"「女」と同じ語","ko":"‘여자’와 같은 말","zh":"与“女人”同词","yue":"同「女人」同一個詞","vi":"cùng một từ với “đàn bà”","th":"คำเดียวกับ “ผู้หญิง”","id":"sama dengan kata “perempuan”","hi":"‘औरत’ वाला ही शब्द","de":"dasselbe Wort wie Frau","fr":"le même mot que femme","it":"la stessa parola di donna","es":"la misma palabra que mujer","pt":"a mesma palavra que mulher","ru":"то же слово, что «женщина»","uk":"те саме слово, що «жінка»","ar":"الكلمة نفسها لـ«امرأة»","he":"אותה מילה כמו ״אישה״","sw":"neno sawa na mwanamke"},
@@ -1967,5 +1968,6 @@ WORDS.wife = {
     alq: ["wìdigèmàgan", "wiːdiɡeːmaːɡan"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kaw: ["ꦱ꧀ꦠꦿꦶ", "stri"],  // Wiktionary Old Javanese strī (from Sanskrit स्त्री) "strī — Noun: woman, female; wife (syn. rabi, patnī, bhāryā ...)" https://en.wiktionary.org/wiki/strī; IPA: Row writes Sanskrit loans without length (ꦱꦸꦂꦪ surja, ꦕꦤ꧀ꦢꦿ tʃandra); cakra ꦿ for r cluster as in the row
     oar: ["אנתה", "ʔintaː"],  // Comprehensive Aramaic Lexicon (CAL), entry ˀnth, ˀnttˀ n.f. ""ˀnth, ˀnttˀ (ˀa/i[n]tā, ˀa/i[n]təṯā, ˀa[n]təṯā, ˀattā) n.f. woman, wife ... 2 wife — Common Aramaic ▶ 17 citations Sf.1.a41 nšy mtˁˀl wnšy ˁqrh : may the wives of Matiel and the wives of his line be ...; TAD A2.4 R.3 šl" https://cal.huc.edu/oneentry.php?lemma=%29nth%20N&cits=all; IPA: CAL's vocalization of the absolute singular, ˀintā → /ʔintaː/, in the row's style (אם /ʔem/, ברת /bart/). Verifier please check: in Old Aramaic proper (the Sefire treaty) only the plural נשי nšy 'wives' is attested. The Hermopolis letters (Official Aramaic) write the stem ˀnšt-, and CAL's absolute אנתה spelling is cited from later texts (Genesis Apocryphon lˀnth). So the word and its 'wife' sense are attested for the period, but this exact singular spelling is not.
+    zh_sc: ["老婆", "nau˥˧ pʰo˨˩"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Chengdu) + 老婆 zh-pron (m-s=nao3po2) "["Chengdu"] = { "妻子", "老婆", "女的", ... }; Sichuanese Pinyin nao3 po2, Sinological IPA /nau⁵³ pʰo²¹/" https://en.wiktionary.org/wiki/老婆; IPA: Wiktionary zh-pron Chengdu IPA
   },
 };

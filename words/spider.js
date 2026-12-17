@@ -904,6 +904,7 @@ WORDS.spider = {
     mez: "plain",
     alq: "plain",
     mga: "other",
+    jbo: "plain",
   },
   routes: {
     spin: {"color":"#059669","emoji":"🧶","en":"a spinner (Spinne, spider, örümcek)","ja":"「紡ぐもの」 (Spinne, spider, örümcek)","ko":"'잣는 것' (Spinne, spider, örümcek)","zh":"“纺丝者” (Spinne, spider, örümcek)","yue":"「紡絲嘅」 (Spinne, spider, örümcek)","vi":"\"kẻ kéo tơ\" (Spinne, spider, örümcek)","th":"\"ผู้ปั่นด้าย\" (Spinne, spider, örümcek)","id":"\"pemintal\" (Spinne, spider, örümcek)","hi":"\"कातने वाला\" (Spinne, spider, örümcek)","de":"„Spinner“ (Spinne, spider, örümcek)","fr":"« fileur » (Spinne, spider, örümcek)","it":"«filatore» (Spinne, spider, örümcek)","es":"«hilandero» (Spinne, spider, örümcek)","pt":"«fiandeiro» (Spinne, spider, örümcek)","ru":"«прядильщик» (Spinne, spider, örümcek)","uk":"«прядильник» (Spinne, spider, örümcek)","ar":"«الغازل» (Spinne, spider, örümcek)","he":"\"הטווה\" (Spinne, spider, örümcek)","sw":"\"msokotaji\" (Spinne, spider, örümcek)"},
@@ -1762,5 +1763,6 @@ WORDS.spider = {
     mez: ["otāqnapihkenaew", "otaːʔnapihkenæw"],  // Menominee Language program, menomineelanguage.com Teacher Resources (Nomenclature posters / flashcards).
     alq: ["eyèbig", "ejeːbiɡ"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     mga: ["damán allaid", "ˈdaṽaːn ˈaləðʲ"],  // eDIL, entry 'damán allaid' (dil.ie) "damán allaid n a spider ZCP vii 409, 450.— aranearum . inna ndamán nallaid, Ml. 59 d 1 . item púdar damáin allaidh (a prescription for epilepsy)" https://dil.ie/; IPA: Regular Irish orthography: lenited intervocalic m = nasal /ṽ/, á = /aː/, final -aid = /əðʲ/. Attested from the Milan glosses down to Early Modern Irish (damháin ealluidh), so the Middle Irish form follows. Modern damhán alla is the same word.
+    jbo: ["jukni", "ˈʒukni"],  // jbovlaste, gismu jukni "x1 is a spider/arachnid/crustacean/crab/lobster/non-insect arthropod of species/breed x2" https://jbovlaste.lojban.org/dict/jukni; IPA: regular orthography j=/ʒ/, penultimate stress (row: citka /ˈʃitka/)
   },
 };

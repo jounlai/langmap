@@ -955,6 +955,9 @@ WORDS.rice = {
     agq: "plain",
     alq: "plain",
     myz: "oryza",
+    com: "plain",
+    ake: "oryza",
+    men: "plain",
   },
   routes: {
     oryza: {"color":"#2563eb","emoji":"🏛️","en":"Ancient Greek ὄρυζα (rice, riz, Reis)","ja":"古代ギリシア語 ὄρυζα (rice, riz, Reis)","ko":"고대 그리스어 ὄρυζα (rice, riz, Reis)","zh":"古希腊语 ὄρυζα (rice, riz, Reis)","yue":"古希臘語 ὄρυζα (rice, riz, Reis)","vi":"tiếng Hy Lạp cổ ὄρυζα (rice, riz, Reis)","th":"ภาษากรีกโบราณ ὄρυζα (rice, riz, Reis)","id":"Yunani Kuno ὄρυζα (rice, riz, Reis)","hi":"प्राचीन यूनानी ὄρυζα (rice, riz, Reis)","de":"altgriechisch ὄρυζα (rice, riz, Reis)","fr":"le grec ancien ὄρυζα (rice, riz, Reis)","it":"il greco antico ὄρυζα (rice, riz, Reis)","es":"el griego antiguo ὄρυζα (rice, riz, Reis)","pt":"o grego antigo ὄρυζα (rice, riz, Reis)","ru":"древнегреческое ὄρυζα (rice, riz, Reis)","uk":"давньогрецьке ὄρυζα (rice, riz, Reis)","ar":"اليونانية القديمة ὄρυζα (rice، riz، Reis)","he":"היוונית העתיקה ὄρυζα (rice, riz, Reis)","sw":"Kigiriki cha Kale ὄρυζα (rice, riz, Reis)"},
@@ -1882,5 +1885,8 @@ WORDS.rice = {
     agq: ["ékɔ́é", "ékɔ́é"],  // Attia, Lilian Mbi (2004) Borrowing and Standardization in Aghem, Maîtrise dissertation, University of Yaoundé I (MPI Lan.
     alq: ["wàbi-manòmin", "waːbimanoːmin"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     myz: ["ࡓࡅࡆࡀ", "ruza"],  // Comprehensive Aramaic Lexicon (CAL), entry rwzˀ n.m.; also cites Drower/Macuch 430b "rwzˀ (rūzā) n.m. rice 1 rice Syr, Man ... Page refs. in other dictionaries: ... Drower/Macuch: 430b" https://cal.huc.edu/oneentry.php?lemma=rwz%29%20N&cits=all; IPA: CAL vocalization rūzā; Mandaic plene spelling r-u-z-a; row style writes vowel length plainly (mia, nura)
+    com: ["woʔarʉhkapʉ", "woʔaɾɨhkapɨ"],  // Comanche Dictionary (Comanche Language and Cultural Preservation Committee), SIL Webonary "woʔarʉhkapʉ̠ / woʔatʉʉkapʉ̠ — rice (worm food)" https://www.webonary.work/comanche/?s=rice&search=Search; IPA: Row conventions: ʉ → /ɨ/, r → /ɾ/ (ʉmaarʉ /ɨmaːɾɨ, tʉhkarʉ /tɨhkaɾɨ), ʔ kept, and the voiceless-vowel underline dropped (the row writes ahpʉ /ahpɨ). This is the dictionary's own lexeme ('worm food'), not a compound I made up.
+    ake: ["eriʼsi", "eɾiʔsi"],  // Akawaio–English dictionary, SIL Webonary "eriꞌsi n rice" https://www.webonary.work/akawaio/?s=rice&search=Search; IPA: Row conventions: the saltillo ꞌ is written ʼ and read /ʔ/ (aʼsetun /aʔsetun), r → /ɾ/ (pero /peɾo). The word is a loan from English rice.
+    men: ["mba", "mba"],  // Vocabulary (Mende–English), 19th-c. mission vocabulary, archive.org (VocabularyMendeEnglish) "Mba, n. Rice. / Mba-bele, n. Rice dropped while eating." https://archive.org/details/VocabularyMendeEnglish; IPA: Plain Mende spelling read the way the row reads it: indefinite form, no tones (nja /ndʒa, nje /ndʒe); mb = prenasalized /mb/.
   }
 };

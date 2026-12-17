@@ -528,6 +528,14 @@ WORDS.back = {
     bik: "likud",
     xh: "plain",
     yug: "plain",
+    el_koi: "plain",
+    cu: "xrbt",
+    syc: "plain",
+    goh: "hrugjaz",
+    la_late: "dorsum",
+    li: "hrugjaz",
+    pnb: "plain",
+    ti: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1026,5 +1034,13 @@ WORDS.back = {
     bik: ["likod", "liˈkod"],  // English Wiktionary (via kaikki.org), Central Bikol 'likod' "likod [noun] back | rear; back; hind; IPA /liˈkod/; inherited from Proto-Malayo-Polynesian *likud" https://kaikki.org/dictionary/Central%20Bikol/meaning/l/li/likod.jsonl; IPA: Wiktionary phonemic /liˈkod/
     xh: ["umqolo", "umǃoːlo"],  // English Wiktionary (via kaikki.org), Xhosa 'umqolo' "umqolo [noun] back, spine; IPA [úḿ̩kǃôːlo]; from a Khoe language, compare Khoekhoe ǂhoro" https://kaikki.org/dictionary/Xhosa/meaning/u/um/umqolo.jsonl; IPA: Wiktionary [úḿ̩kǃôːlo], without tones and with q written ǃ, as the row writes clicks (uqoqosho /uǃɔǃɔʃɔ)
     yug: ["хофат", "xɔfat"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *χɔb- "Proto-Yenisseian: *χɔb- — Meaning: back — Ket: qɔv-ǝt 5, pl. qɔvɨrǝŋ 6 ... Yug: xɔf-at 5, pl. xɔfadɨŋ 6 ... Comments: ССЕ 303. Yug displays an assimilative devoicing." https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=back&method_meaning=substring; IPA: IPA from the database transcription; the morpheme hyphen and tone number are dropped, as the row does. Cyrillic by the row's rules: x → х, ɔ → о (кисоӈ /kisɔŋ/). The Ket cognate is the ket row's ӄоват.
+    el_koi: ["νῶτον", "ˈnoton"],  // en.Wiktionary νῶτον (Ancient Greek); IE-CoR Greek: Ancient BACK nō̃ton "νῶτον: back (the rear part of the body); 1st CE Egyptian /ˈno.ton/" https://en.wiktionary.org/wiki/νῶτον; IPA: Wiktionary grc-IPA 1st CE line
+    cu: ["хрьбьтъ", "xrĭbĭtŭ"],  // en.Wiktionary хрьбьтъ (Old Church Slavonic) + IE-CoR Old Church Slavonic BACK "хрьбьтъ: spine; back. IE-CoR: xrĭbĭtŭ [xrɪ̆bɪtʊ̆]; 'An alternative lexeme is зажда but it is much less frequent'"; IPA: IE-CoR transliteration, row jer style
+    syc: ["ܚܨܐ", "ħasˤsˤaː"],  // en.Wiktionary ܚܨܐ (Classical Syriac) "(anatomy) back, hip, haunch, loin; IPA [ħasˤsˤɑ] singular"; IPA: Wiktionary IPA, final -ā written aː as row (ܡܝܐ majjaː)
+    goh: ["rucki", "ˈrukki"],  // en.Wiktionary rucki (Old High German) + IE-CoR Old High German BACK (phonemic ˈrukki) "rucki: back. IE-CoR rucki [ˈrykki]"; IPA: IE-CoR phonetic form [verifier: en.wikt OHG rucki 'back' confirmed. IE-CoR gives phonetic [ˈrykki] but phonemic ˈrukki; the row is phonemic (wazzar ˈwassar), so it uses ˈrukki]
+    la_late: ["dorsum", "ˈdɔrsom"],  // en.Wiktionary dorsum (Latin) "dorsum: (anatomy) the back (part of the body between the neck and buttocks)"; IPA: row's Late Latin rules (short o → ɔ; short u → o as ursus ˈorsos)
+    li: ["rögk", "ʁøk"],  // en.Wiktionary Rök (Limburgish; alt. spelling rögk, Veldeke) + li.wiktionary rögk "Rök: (anatomy) back, backside; IPA /ʁøk/; alternative forms: rögk (Veldeke). li.wikt rögk /rœgʲ/: de kantj vanne rómp taenge de boek"; IPA: en.Wiktionary IPA
+    pnb: ["کنڈ", "kəɳɖ"],  // en.Wiktionary کنڈ (Punjabi, Shahmukhi) "کنڈ /kəɳ.ɖ/: back, behind, rear"; IPA: Wiktionary IPA
+    ti: ["ዝባን", "zɨban"],  // en.Wiktionary ዝባን (Tigrinya) "ዝባን: back, dorsum"; IPA: Ge'ez-script syllable values (ዝ zɨ, ባ ba, ን n) as row (ማይ maj)
   }
 };

@@ -625,6 +625,10 @@ WORDS.leaf = {
     kaw: "dahun",
     ja_edo: "pa",
     p_ine: "plain",
+    lb: "bladaz",
+    io: "folium",
+    tet: "plain",
+    ja_heian: "pa",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1222,5 +1226,9 @@ WORDS.leaf = {
     kaw: ["ꦫ꧀ꦮꦤ꧀", "rwan"],  // Wiktionary Old Javanese rwan (< PMP *dahun; alt. ron) "rwan — Noun: leaf. Alternative forms: ron" https://en.wiktionary.org/wiki/rwan; IPA: Regular transliteration of rwan as used in the row (pangkon/pasangan clusters as in ꦒ꧀ꦭꦥ꧀ ɡlap)
     ja_edo: ["葉", "ha"],  // 精選版 日本国語大辞典 (kotobank) 葉 "〘名詞〙 茎に側生する扁平な構造で、光合成・水分の蒸散・呼吸作用を営む主要な器官 ... 葉 (は)" https://kotobank.jp/word/葉; IPA: Reading は; row renders Edo h-initial as /h/ (火 hi, 花 hana)
     p_ine: ["*bʰolh₃yom", "bʰolh₃jom"],  // en.wiktionary 'folium' (Latin) etymology, citing de Vaan EDL p.230 "Traditionally derived from Proto-Indo-European *bʰolh₃yom 'leaf', from *bʰleh₃- 'blossom, flower', and thus an exact cognate of φῠ́λλον. An alternative theory (Driessen, De Vaan) derives it from *dʰolh₁yom" https://en.wiktionary.org/wiki/folium; IPA: Reconstruction notation as given (row writes PIE without the asterisk in the IPA field) [verifier: Reconstruction confirmed: 'Traditionally derived from PIE *bʰolh₃yom leaf'. In the IPA field the row writes PIE y as j (*léymō /léjmoː/, *sneygʷʰ- /snejɡʷʰ/), s]
+    lb: ["Blat", "blaːt"],  // Lëtzebuerger Online Dictionnaire (LOD) BLAT1 "Blat (SUBST+N), ipa blaːt; de Blatt (einer Pflanze), fr feuille, en leaf" https://lod.lu/artikel/BLAT1; IPA: LOD IPA field
+    io: ["folio", "ˈfoli̯o"],  // Wiktionary (Ido folio, io-IPA) "Ido folio: # (botany) leaf; IPA /ˈfoli̯o/" https://en.wiktionary.org/wiki/folio; IPA: Wiktionary io-IPA output
+    tet: ["ai-tahan", "ai tahan"],  // Wiktionary (Tetum tahan, usage note) "Tetum noun tahan # flap # leaf # page" https://en.wiktionary.org/wiki/tahan; IPA: Regular Tetum orthography; row writes unstressed forms without stress marks (kabun, liman) [verifier: The usage note says tahan is 'usually not used alone in the sense of leaf; ai-tahan (lit. tree leaf) is much more common', so the everyday form is ai-tahan. IPA]
+    ja_heian: ["葉", "ɸa"],  // 精選版 日本国語大辞典 (kotobank) は【葉】 "は【葉】〘名詞〙茎に側生する扁平な構造で… [初出の実例]「畝火山 木の波（ハ）騒ぎぬ」(古事記 712)" https://kotobank.jp/word/葉; IPA: Row's Heian h=ɸ (母 ɸaɸa, 火 ɸi)
   }
 };

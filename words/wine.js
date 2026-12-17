@@ -1033,6 +1033,10 @@ WORDS.wine = {
     ets: "other",
     vmf: "ie",
     yrk: "other",
+    bft: "other",
+    p_tun: "other",
+    p_jpn: "other",
+    kho: "other",
   },
   routes: {
     ie: { color: "#7c2d12", emoji: "🏺", en: "Indo-European *wóyh₁nom", ja: "印欧祖語 *wóyh₁nom", ko: "인도유럽조어 *wóyh₁nom", zh: "原始印欧语 *wóyh₁nom", yue: "原始印歐語 *wóyh₁nom", vi: "Ấn-Âu nguyên thủy *wóyh₁nom", th: "อินโด-ยูโรเปียนดั้งเดิม *wóyh₁nom", id: "Proto-Indo-Eropa *wóyh₁nom", hi: "आदि-भारोपीय *wóyh₁nom", de: "Urindogermanisch *wóyh₁nom", fr: "indo-européen commun *wóyh₁nom", it: "proto-indoeuropeo *wóyh₁nom", es: "protoindoeuropeo *wóyh₁nom", pt: "proto-indo-europeu *wóyh₁nom", ru: "праиндоевроп. *wóyh₁nom", uk: "праіндоєвроп. *wóyh₁nom", ar: "الهندية الأوروبية الأم *wóyh₁nom", he: "הודו-אירופית קדומה *wóyh₁nom", sw: "Kihindi-Ulaya cha kale *wóyh₁nom" },
@@ -2095,5 +2099,9 @@ WORDS.wine = {
     ets: ["anyo", "aɲo"],  // Elimelech, B. (1976) A Tonal Grammar of Etsako, UCLA Working Papers in Phonetics 35, Appendix A 'A Comparative Wordlist'.
     vmf: ["Wei", "vaɪ"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     yrk: ["сярка", "sʲarka"],  // ru.wiktionary, сярка (Nenets), via kaikki.org ruwiktionary "сярка (ненецкий), сущ.: вино" https://ru.wiktionary.org/wiki/сярка; IPA: regular Nenets Cyrillic: с before я is palatal, я = /a/ as in the row's небя /nʲebʲa/
+    bft: ["རྒུན་ཆང", "rɡuntɕʰaŋ"],  // Rangan 1975 Balti Phonetic Reader (via STEDT lexicon, RAN1975 #31); Tibetan spelling from en.wiktionary རྒུན་ཆང "STEDT: 'Tibetan (Balti) | rgunčʰʌŋ | wine | RAN1975 Rangan 75 31'; Wiktionary: རྒུན་ཆང 'From རྒུན (rgun) + ཆང (chang)' — 'wine; grape wine', Old Tibetan /*rɡun.t͡ɕʰaŋ/" https://stedt.berkeley.edu/; IPA: Rangan's phonetic transcription rgunčʰʌŋ; ཆ written tɕʰ as in the row (ཆུ /tɕʰu, ཆར་པ /tɕʰarpa); Rangan's ʌ for short a rendered a as in the row's other cells (སྐར་མ /skarma)
+    p_tun: ["*nure", "nure"],  // StarLing Tungus-Manchu etymology (tunget; Starostin–Dybo–Mudrak EDAL), citing ТМС 1, 625 "'Proto-Tungus-Manchu: *nure Meaning: wine Russian meaning: вино Literary Manchu: nure Jurchen: niu-re (520) Solon: nurē Comments: ТМС 1, 625.'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=wine&method_meaning=substring; IPA: Reconstruction notation, letters read at face value as the row does (*toga /toɡa)
+    p_jpn: ["*sakai", "sakai"],  // en.wiktionary Reconstruction:Proto-Japonic/sakai (via kaikki extract); Starostin's Proto-Japanese *sáká-i (JLTT 517) in StarLing japet "Wiktionary: '*sakai — rice wine, sake', descendant Old Japanese 酒 (sake₂, saka). StarLing: 'Proto-Japanese: *sáká-i Meaning: sake, alcoholic drink Old Japanese: sake ... Comments: JLTT 517.'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=sake&method_meaning=substring; IPA: Reconstruction notation without accents, matching the row (*amay /amaj, *isoi /isoi). The row's ojp cell for wine is already 酒 sakey, so a general rice-wine word fits the row
+    kho: ["𑀫𑁅", "mau"],  // Bailey 1979 Dictionary of Khotan Saka p.340 'mau' (cited in en.wiktionary Reconstruction:Proto-Iranian/mádu); Dragoni 2022, Watañi lāntaṃ (Leiden), on Late Khotanese gūräṇai mau 'grape wine' "Wiktionary Proto-Iranian *mádu 'honey, wine': 'Khotanese: mau (intoxicating drink)' [ref. Bailey 1979, 'mau', p. 340]; Dragoni: TB kuñi-mot 'grape wine' compared with LKh. gūräṇai mau 'id.'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Iranian/m%C3%A1du; IPA: The standard Khotanese transliteration mau maps one-to-one onto Brahmi MA + vowel sign AU, the same sign as the row's snow 𑀩𑁅𑀭 /baura
   },
 };

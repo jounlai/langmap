@@ -465,6 +465,7 @@ WORDS.all = {
     ia: "totus",
     cv: "plain",
     xlu: "plain",
+    ja_heian: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -890,5 +891,6 @@ WORDS.all = {
     ia: ["tote", "ˈtote"],  // pl.wiktionary tote (interlingua) 'cały; każdy'; en.wiktionary tote "tote — cały; każdy (pl); all, the entire (en)"; IPA: Interlingua orthography, penultimate stress as in row (aqua /ˈakwa/)
     cv: ["пӗтӗм", "ˈpətəm"],  // ru.wiktionary пӗтӗм (Чувашский) 'весь'; en.wiktionary пӗтӗм 'all' "пӗтӗм — весь (ru); all (en)"; IPA: Chuvash orthography ӗ = /ə/; with only reduced vowels stress falls on the first syllable
     xlu: ["tanima/i-", "ˈtanima"],  // eDiAna (LMU Munich), lemma 751, Hieroglyphic Luwian /tanima/i-/ "Hieroglyphic Luwian /tanima/i-/, ta-ni-ma- 'all, every, whole' ... Attested 49 times, this lexeme is one of the most well-represented adjectives in the HLuw. corpus, but its occurrence is limited entirely to Iron Age Luw" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=751; IPA: eDiAna's phonological form /tanima/i-/ (fully syllabic spellings ta-ni-ma-, ta-ní-mi-). The surface is the stem, as the row already does for ipala/i- /ˈipala/ and kinuwa- /ˈkinuwa/. Note: eDiAna says earlier Luwian used HLuw. /punad(i)-/ 'all, every' for the same meaning; tanima/i- is the Iron Age word.
+    ja_heian: ["皆", "mina"],  // 学研全訳古語辞典 (Weblio古語辞典), みな【皆】 "みな【皆】[一] 名詞 全部。すべて。… [二] 副詞 すっかり。全く。出典 土佐日記 一・一一「みな夜（よ）明けて」" https://kobun.weblio.jp/content/みな; IPA: Kana みな; Heian citation (Tosa Nikki, 935)
   }
 };

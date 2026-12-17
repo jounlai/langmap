@@ -641,6 +641,13 @@ WORDS.smoke = {
     oc: "dhuhmos",
     gd: "plain",
     smn: "suove",
+    io: "dhuhmos",
+    ar_jo: "plain",
+    ar_ps: "plain",
+    ar_lev: "plain",
+    ar_ma: "plain",
+    tet: "plain",
+    cbk: "dhuhmos",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1249,5 +1256,12 @@ WORDS.smoke = {
     oc: ["fum", "fyn"],  // fr.wiktionary fum (occitan) "fum {{pron|ˈfyn|oc}} m. 1. Fumée … Un fum de chimenèia. Une fumée de cheminée." https://fr.wiktionary.org/wiki/fum; IPA: fr.wiktionary IPA ˈfyn (Languedocian); the row does not mark stress on one-syllable words (cèl sɛl)
     gd: ["smùid", "s̪muːtʲ"],  // Am Faclair Beag smùid; en.wiktionary smùid "smùid /smuːdʲ/ boir. 1 fume, haze, smoke 2 steam, vapour; Wiktionary: smoke, fume, steam" https://www.faclair.com/?txtSearch=sm%C3%B9id; IPA: Am Faclair Beag /smuːdʲ/ (its d = voiceless unaspirated), in the row's Wiktionary-style narrow IPA (sgòth s̪kɔː)
     smn: ["suovâ", "ˈsuovɐ"],  // en.wiktionary suovâ (Inari Sami), ref. Álgu 11401 "suoṿâ … smoke; from Proto-Samic *suovë" https://en.wiktionary.org/wiki/suovâ; IPA: regular Inari Sámi spelling (â = ɐ), as in the row (tullâ ˈtulːɐ, kunnâ ˈkunːɐ)
+    io: ["fumo", "ˈfumo"],  // en.wiktionary fumo (Ido section, io-noun) "Ido ... Borrowed from Esperanto fumo ... # smoke"; IPA: Regular Ido orthography, penultimate stress (row: aquo ˈakwo)
+    ar_jo: ["دخان", "duxˈxaːn"],  // en.wiktionary Module:Swadesh/data/ajp item 166 "m[166] دخان tr duḵḵān ipa /duxˈxaːn/"; IPA: Swadesh list IPA
+    ar_ps: ["دخان", "duxˈxaːn"],  // en.wiktionary Module:Swadesh/data/ajp item 166 "m[166] دخان tr duḵḵān ipa /duxˈxaːn/"; IPA: Swadesh list IPA
+    ar_lev: ["دخان", "duxˈxaːn"],  // en.wiktionary Module:Swadesh/data/ajp item 166 (source already used for this row's cold/ash) "m[166] دخان tr duḵḵān ipa /duxˈxaːn/"; IPA: Swadesh list IPA
+    ar_ma: ["دخان", "duxxaːn"],  // en.wiktionary Module:Swadesh/data/ary item 166 "m[166] دخان tr duḵḵān ipa /dux.xaːn/"; IPA: Swadesh list IPA [verifier: Word confirmed: ary m[166] دخان duḵḵān. The source gives /dux.xaːn/ with no stress mark; the draft added ˈ, which no source states]
+    tet: ["ahi-suar", "ahi suar"],  // en.wiktionary ahi-suar (Tetum) "# smoke"; IPA: Regular Tetum orthography (ahi = row's fire /ahi)
+    cbk: ["humo", "ˈumo"],  // en.wiktionary humo (Chavacano) "cbk-IPA ʔúmo # smoke"; IPA: Wiktionary cbk-IPA; initial glottal stop left unwritten as in row's agua ˈaɡwa
   }
 };

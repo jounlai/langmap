@@ -899,6 +899,7 @@ WORDS.bread = {
     vi_han: "bing",
     omc: "plain",
     bzg: "plain",
+    jbo: "plain",
   },
   routes: {
     panis: {"color":"#d97706","emoji":"🥖","en":"Latin pānis, and Portuguese pão abroad (pain, pan, パン, 빵)","ja":"ラテン語 pānis と、海を渡ったポルトガル語 pão（pain, pan, パン, 빵）","ko":"라틴어 pānis와 바다를 건넌 포르투갈어 pão (pain, pan, パン, 빵)","zh":"拉丁语 pānis，及远渡重洋的葡萄牙语 pão（pain、pan、パン、빵）","yue":"拉丁文 pānis，同漂洋過海嘅葡萄牙文 pão（pain、pan、パン、빵）","vi":"tiếng Latin pānis, và tiếng Bồ Đào Nha pão ra nước ngoài (pain, pan, パン, 빵)","th":"ละติน pānis และโปรตุเกส pão ที่ข้ามทะเล (pain, pan, パン, 빵)","id":"Latin pānis, dan Portugis pão di seberang laut (pain, pan, パン, 빵)","hi":"लैटिन pānis, और समुद्र पार पुर्तगाली pão (pain, pan, パン, 빵)","de":"lateinisch pānis und portugiesisch pão in Übersee (pain, pan, パン, 빵)","fr":"le latin pānis, et le portugais pão outre-mer (pain, pan, パン, 빵)","it":"il latino pānis, e il portoghese pão oltremare (pain, pan, パン, 빵)","es":"el latín pānis, y el portugués pão en ultramar (pain, pan, パン, 빵)","pt":"o latim pānis, e o português pão além-mar (pain, pan, パン, 빵)","ru":"латинское pānis и португальское pão за морем (pain, pan, パン, 빵)","uk":"латинське pānis і португальське pão за морем (pain, pan, パン, 빵)","ar":"اللاتينية pānis، والبرتغالية pão وراء البحار (pain, pan, パン, 빵)","he":"הלטינית pānis, והפורטוגזית pão מעבר לים (pain, pan, パン, 빵)","sw":"Kilatini pānis, na Kireno pão ng'ambo (pain, pan, パン, 빵)"},
@@ -1745,5 +1746,6 @@ WORDS.bread = {
     vi_han: ["餅", "ɓiɲ˧˥"],  // Từ điển Thiều Chửu / Trần Văn Chánh via hvdic.thivien.net, 餅 bính "Từ điển Trần Văn Chánh ① Bánh: 月餅 Bánh Trung thu ... Từ ghép: bính can 餅乾 • chưng bính 蒸餅 ..." https://hvdic.thivien.net/whv/餅; IPA: Sino-Vietnamese bính in the row's spelling-to-IPA style (sắc ˧˥ as in 鐵 /tʰiət˧˥, -nh → -ɲ as in 頸 /kaɲ). Mirrors och bread = 餅
     omc: ["xllonquic", "ɬonkik"],  // Carrera 1644: 202 (Our Father), via Eloranta-Barrera Virhuez 2020 (LOT 563), ch. 4 on inalienable nouns "<xllon-quic> 'food in general', 'bread', according to the Our Father prayer (Carrera 1644: 202)" https://www.lotpublications.nl/Documents/563_fulltext.pdf; IPA: Row rules: xll = /ɬ/ (xllac /ɬak/, xllang /ɬaŋ/) and qu = /k/ (medquic /medkik/). The non-possessed -quic form follows the row's ear cell, medquic. Caveat: the meaning is 'food in general, bread' (it renders panis in the Lord's Prayer).
     bzg: ["uppo", "upːo"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog) "Uppo, Native cakes of ground rice, bread ... borrason a uppo, mouldy bread." https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rule: doubled consonants are long (tullala /tulːala/, chummar /tʃumːar/).
+    jbo: ["nanba", "ˈnanba"],  // jbovlaste, gismu nanba "x1 is a quantity of/contains bread [leavened or unleavened] made from grains x2" https://jbovlaste.lojban.org/dict/nanba; IPA: phonemic Lojban orthography, penultimate stress
   },
 };

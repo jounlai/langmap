@@ -1158,6 +1158,11 @@ WORDS.hundred = {
     mwk: "plain",
     adi: "plain",
     kqz: "plain",
+    dta: "jaxun",
+    gsw_als: "kmtom",
+    yux: "kmtom",
+    squ: "plain",
+    wba: "plain",
   },
   routes: {
     kmtom: {"color":"#2563eb","emoji":"🐺","en":"Proto-Indo-European *ḱm̥tóm (hundred, cent, сто)","ja":"インド・ヨーロッパ祖語 *ḱm̥tóm (hundred, cent, сто)","ko":"인도유럽 조어 *ḱm̥tóm (hundred, cent, сто)","zh":"原始印欧语 *ḱm̥tóm (hundred, cent, сто)","yue":"原始印歐語 *ḱm̥tóm (hundred, cent, сто)","vi":"tiếng Ấn-Âu nguyên thủy *ḱm̥tóm (hundred, cent, сто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱm̥tóm (hundred, cent, сто)","id":"Proto-Indo-Eropa *ḱm̥tóm (hundred, cent, сто)","hi":"आदि-हिन्द-यूरोपीय *ḱm̥tóm (hundred, cent, сто)","de":"urindogermanisch *ḱm̥tóm (hundred, cent, сто)","fr":"le proto-indo-européen *ḱm̥tóm (hundred, cent, сто)","it":"il protoindoeuropeo *ḱm̥tóm (hundred, cent, сто)","es":"el protoindoeuropeo *ḱm̥tóm (hundred, cent, сто)","pt":"o proto-indo-europeu *ḱm̥tóm (hundred, cent, сто)","ru":"праиндоевропейское *ḱm̥tóm (hundred, cent, сто)","uk":"праіндоєвропейське *ḱm̥tóm (hundred, cent, сто)","ar":"الهندية الأوروبية الأم *ḱm̥tóm (hundred، cent، сто)","he":"הפרוטו-הודו-אירופית *ḱm̥tóm (hundred, cent, сто)","sw":"Kihindi-Kiulaya asilia *ḱm̥tóm (hundred, cent, сто)"},
@@ -2359,5 +2364,10 @@ WORDS.hundred = {
     mwk: ["keme", "keme"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     adi: ["lingko", "liŋko"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
     kqz: ["ǀkxʼarutjisi", "ǀkxʼarutʃisi"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
+    dta: ["ǯau", "dʒau"],  // Samuel E. Martin, Dagur Mongolian: Grammar, Texts and Lexicon (Indiana Univ., 1961), English–Dagur index p. 281 (scan: altaica.ru/LIBRARY/Martin_dagur.pdf); also Omniglot Daur numbers, which cites Martin "hundred — jau" https://altaica.ru/LIBRARY/Martin_dagur.pdf; IPA: Martin writes j for the affricate the row writes ǯ = /dʒ/ (row: ǯagusa /dʒaɡusa/), so the surface uses the row's spelling
+    gsw_als: ["hùndert", "hʊntərt"],  // Martin & Lienhart, Wörterbuch der elsässischen Mundarten I 352a (ElsWB via Trier Wörterbuchnetz, lemma hundert, id H01023) "hundert [hùntərt Str. Z. Betschd.; høìntərt Dachstn.; hǿnərt Geisp. …]" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=H01023; IPA: Strasbourg (Str.) form hùntərt; M&L ù = lax /ʊ/, as the row writes Hùnd /hʊnt/ and Sùnn /sʊn/; spelled like the row's Hùnd
+    yux: ["иркин сто", "irkin sto"],  // П. Е. Прокопьева, Русско-юкагирский разговорник (лесной диалект), Якутск 2013, via Omniglot 'Yukaghir (Southern) numbers'; Chan's numeral database (Nagasaki) also notes 100 = kunel' kunel' or sto < Russian "100 | иркин сто | стоштэ" https://omniglot.com/language/numbers/yukaghirsouthern.htm; IPA: Regular Cyrillic reading (и = i, р = r, к = k), as the row does; сто is the Russian loan the sources describe
+    squ: ["náchʼaw̓ich", "natʃʼawʔitʃ"],  // languagesandnumbers.com 'How to count in Squamish' (Squamish numbering rules) and Omniglot Squamish numbers "One hundred is náchʼaw̓ich. … One thousand is úpen kwis náchʼaw̓ich, or ten times one hundred." https://www.languagesandnumbers.com/how-to-count-in-squamish/en/squ/; IPA: Squamish orthography read as the row does: chʼ = tʃʼ, w̓ = wʔ (row: saw̓tḵwúy̓ach /sawʔtqʷujʔatʃ/), a = a, stress unmarked
+    wba: ["warao mohobasi", "waɾao mohobasi"],  // Andrés Romero-Figueroa, A Reference Grammar of Warao (Lincom 1997), via Omniglot Warao numbers "100 | warao mohobasi [five Warao]" https://omniglot.com/language/numbers/warao.htm; IPA: Warao spelling is phonemic; r = ɾ as in the row (hebuɾa, kaɾata). This is a vigesimal expression ('five persons' = 5 × 20) that the grammar gives as the numeral 100
   },
 };

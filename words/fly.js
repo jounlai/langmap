@@ -545,6 +545,12 @@ WORDS.fly = {
     lt: "plain",
     haw: "lele",
     bzg: "plain",
+    lb: "fleugana",
+    io: "plain",
+    evn: "plain",
+    cu: "leteti",
+    ssw: "plain",
+    nd: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1058,5 +1064,11 @@ WORDS.fly = {
     lt: ["skristi", "ˈsʲkʲrʲɪsʲtʲɪ"],  // English Wiktionary 'skristi' (Lithuanian) "IPA [ˈsʲkʲrʲɪsʲtʲɪ]; verb skrìsti (3rd pres. skreñda, 3rd past skrìdo) 'to fly'" https://en.wiktionary.org/wiki/skristi; IPA: Wiktionary IPA [ˈsʲkʲrʲɪsʲtʲɪ]; infinitive, as the row (valgyti, gerti)
     haw: ["lele", "lele"],  // English Wiktionary 'lele' (Hawaiian) "From Proto-Polynesian *lele. IPA /ˈle.le/. Verb (intransitive): to jump, leap … to fly" https://en.wiktionary.org/wiki/lele; IPA: Wiktionary /ˈle.le/; the row writes no stress (makuahine /makuahine/)
     bzg: ["mopa", "mopa"],  // Happart, Favorlang Vocabulary (1650), in Campbell 1896 (archive.org cu31924026424675; the same entry is in archive.org articlesofchrist00campiala) "mopa, minopa, mamopa, as mpa, aupa, nom. flight ; aupaijan, a place to fly to ; aupaijan o chaar, the resort of birds." https://archive.org/details/cu31924026424675; IPA: Plain letters. The m- verb form matches the row's verb cells (mita, mikod, micham). Caveat: the entry gives the meaning through its noun aupa 'flight' and aupaijan 'place to fly to', and never glosses mopa itself as 'to fly'. A verifier should reopen it.
+    lb: ["fléien", "ˈflɜɪ̯ən"],  // en.wiktionary via kaikki.org (Luxembourgish) "fléien /ˈflei̯en/ [ˈflɜɪ̯ən] — to fly"; IPA: dictionary IPA
+    io: ["flugar", "fluˈɡar"],  // en.wiktionary via kaikki.org (Ido) "flugar — to fly"; IPA: regular Ido orthography, infinitive stressed on -ar as in row manjar /manˈʒar/, drinkar /drinˈkar/
+    evn: ["дэгми", "dəɡmiː"],  // en.wiktionary via kaikki.org (Evenki) "дэгми /dəɡmiː/ — to fly"; IPA: dictionary IPA; -ми form like row девми /dʒɛβmiː/
+    cu: ["летѣти", "letæti"],  // en.wiktionary via kaikki.org (Old Church Slavonic) "летѣти — to fly"; IPA: row convention ѣ = æ (горѣти /ɡoræti/); infinitive like ꙗсти /jasti/
+    ssw: ["kuphapha", "kupʰapʰa"],  // en.wiktionary via kaikki.org (Swazi) "phapha — to fly"; IPA: regular orthography (ph = pʰ); ku- infinitive as in row kudla /kuɮa/
+    nd: ["ukundiza", "ukundiza"],  // en.wiktionary via kaikki.org (Northern Ndebele) "ndiza — to fly"; IPA: regular orthography; uku- infinitive as in row ukudla /ukuɮa/
   }
 };

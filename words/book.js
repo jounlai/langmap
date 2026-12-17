@@ -1132,6 +1132,9 @@ WORDS.book = {
     vmf: "boks",
     mkz: "liber",
     nmn: "plain",
+    dta: "bitig",
+    deg: "plain",
+    cjm: "plain",
   },
   routes: {
     boks: {"color":"#2563eb","emoji":"📕","en":"Proto-Germanic *bōks (book, Buch, bók)","ja":"ゲルマン祖語 *bōks (book, Buch, bók)","ko":"게르만 조어 *bōks (book, Buch, bók)","zh":"原始日耳曼语 *bōks (book, Buch, bók)","yue":"原始日耳曼語 *bōks (book, Buch, bók)","vi":"tiếng German nguyên thủy *bōks (book, Buch, bók)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bōks (book, Buch, bók)","id":"Proto-Jermanik *bōks (book, Buch, bók)","hi":"आदि-जर्मेनिक *bōks (book, Buch, bók)","de":"urgermanisch *bōks (book, Buch, bók)","fr":"le proto-germanique *bōks (book, Buch, bók)","it":"il protogermanico *bōks (book, Buch, bók)","es":"el protogermánico *bōks (book, Buch, bók)","pt":"o protogermânico *bōks (book, Buch, bók)","ru":"прагерманское *bōks (book, Buch, bók)","uk":"прагерманське *bōks (book, Buch, bók)","ar":"الجرمانية الأم *bōks (book، Buch، bók)","he":"הפרוטו-גרמאנית *bōks (book, Buch, bók)","sw":"Kijerumaniki asilia *bōks (book, Buch, bók)"},
@@ -2252,5 +2255,8 @@ WORDS.book = {
     vmf: ["Bouch", "bɔʊx"],  // Wiktionary (en) + Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     mkz: ["liburu", "liburu"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     nmn: ["bùu-kù", "buuku"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
+    dta: ["bitəxə", "bitəxə"],  // Samuel E. Martin, Dagur Mongolian: Grammar, Texts and Lexicon (1961), English–Dagur index p. 246; Wikipedia (Dagur language) also gives the genitive битегей biteg+ei 'of the book' "book — bitehe (variant bitege)" https://altaica.ru/LIBRARY/Martin_dagur.pdf; IPA: Martin's e = schwa and h = velar fricative /x/; spelled with the row's ə and x (row: ǯurəgə, xar). The variant bitege would be /bitəɡə/
+    deg: ["ụḅi", "ʊɓi"],  // UCLA Phonetics Lab Archive, Degema word list 1994 (deg_word-list_1994_01), entry 82 "82 | ʊ̀ɓí | book / leaf" https://archive.phonetics.ucla.edu/Language/DEG/deg_word-list_1994_01.html; IPA: IPA from the UCLA list, tones dropped as in the row; spelled in the row's orthography (ụ = ʊ, ḅ = ɓ, as in uḅuwo /uɓuwo/). The same word means leaf (polysemy)
+    cjm: ["ꨓꨚꨭꩀ", "tapuʔ"],  // Sakaya & Arai, チャム語教程 (Cham textbook, ILCAA TUFS 2014), classroom vocabulary "本: Tapuk tp~K; 教科書: Tapuk bac; 辞書（語彙集）: Tapuk inâlang" https://www.aa.tufs.ac.jp/wp-content/uploads/2024/02/2014Cham1.pdf; IPA: EFEO romanization tapuk in Cham script; final -k = /ʔ/ by the row's own rule (ꨝꨪꨓꨭꩀ bituk /bituʔ/)
   }
 };

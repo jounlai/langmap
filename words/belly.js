@@ -578,6 +578,17 @@ WORDS.belly = {
     hak_cn: "du",
     xlu: "plain",
     bzg: "plain",
+    kok: "petta",
+    stq: "bukaz",
+    gag: "karin",
+    jam: "bhelgh",
+    pam: "tian",
+    sat: "plain",
+    inh: "plain",
+    el_grc: "plain",
+    cu: "plain",
+    ti: "plain",
+    mrw: "tian",
   },
   family2: {
     es: "plain",
@@ -1143,5 +1154,16 @@ WORDS.belly = {
     hak_cn: ["肚屎", "tu˧˩ sɨ˧˩"],  // Wiktionary 肚屎 (Hakka, Meixian) "肚屎 belly; stomach (Hainanese, Hakka); Meixian du3 si3 /tu³¹ sɹ̩³¹/"; IPA: Wiktionary Meixian IPA
     xlu: ["šarḫuwanti-", "ˈsarxuwanti"],  // eDiAna (Digital Philological-Etymological Dictionary of the Minor Ancient Anatolian Corpus Languages), lemma 3049 CLuw. šarḫuwant(i)- "Cuneiform Luwian šarḫuwant(i)- 'womb, belly' ... nom. sg. [UZU šar-ḫ]u-wa-an-ti-iš KUB 35.112 ... the exact match of Hitt. šarḫuwant- c. 'womb, belly, fetus, innards'" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=3049; IPA: Transliteration read the way the row already does it (š→s, ḫ→x, initial stress, as in āšḫar- /ˈaːsxar/). Stem written with -i- as in the attested nom. sg. šarḫuwantiš. In its one context the word may mean 'womb' more than 'belly'.
     bzg: ["choan", "tʃoan"],  // Happart, Favorlang Vocabulary (1650), in Campbell 1896 (archive.org cu31924026424675); also Medhurst 1840 edition (archive.org dictionaryfavor00happgoog) "choan, the belly." https://archive.org/details/cu31924026424675; IPA: Row convention: ch → tʃ (chau /tʃau/), oa kept as written (baboan /baboan/)
+    kok: ["पोट", "poʈ"],  // en.wiktionary via kaikki.org (Konkani) "पोट — stomach"; IPA: regular Devanagari reading (ट = ʈ, final schwa deleted) as in row उदक /udək/
+    stq: ["Buuk", "buːk"],  // en.wiktionary via kaikki.org (Saterland Frisian) "Buuk — belly; abdomen; stomach"; IPA: Saterland orthography uu = uː as in row Fjuur /fjuːr/
+    gag: ["karnı", "karˈnɯ"],  // en.wiktionary via kaikki.org (Gagauz) "karnı /kɑˑrˈnɯ/ — stomach, belly"; IPA: dictionary IPA, a written as in row
+    jam: ["beli", "beli"],  // en.wiktionary via kaikki.org (Jamaican Creole) "beli — stomach, belly"; IPA: Cassidy–JLU phonemic orthography, read as in row waata /waːta/
+    pam: ["atian", "əˈtjan"],  // en.wiktionary via kaikki.org (Kapampangan) "atian /əˈtjan/ [əˈt͡ʃan] — stomach"; IPA: dictionary IPA
+    sat: ["ᱞᱟᱡ", "lakʼ"],  // en.wiktionary via kaikki.org (Santali) "ᱞᱟᱡ [lakʼ] — belly"; IPA: dictionary IPA
+    inh: ["гийг", "ɡiːɡ"],  // en.wiktionary via kaikki.org (Ingush) "гийг /ˈɡiːɡ/ — belly, stomach"; IPA: dictionary IPA
+    el_grc: ["γαστήρ", "ɡastɛ̌ːr"],  // en.wiktionary via kaikki.org (Ancient Greek); LSJ s.v. γαστήρ "γαστήρ /ɡas.tɛ̌ːr/ — paunch, belly"; IPA: Attic reconstruction IPA as in row μήτηρ /mɛ̌ːtɛːr/
+    cu: ["чрѣво", "tʃrævo"],  // en.wiktionary via kaikki.org (Old Church Slavonic) "чрѣво — womb; guts; belly"; IPA: row convention ч = tʃ (чрьнъ /tʃrĭnŭ/), ѣ = æ
+    ti: ["ከብዲ", "kɐbdi"],  // en.wiktionary via kaikki.org (Tigrinya) "ከብዲ — liver; belly"; IPA: Ge'ez syllabary reading (1st order = ɐ, 6th order ብ vowelless) as in row ኣደ /ʔaddɐ/
+    mrw: ["tiyan", "tijan"],  // en.wiktionary via kaikki.org (Maranao) "tiyan — stomach; abdomen; belly"; IPA: regular Maranao orthography (y = j)
   }
 };

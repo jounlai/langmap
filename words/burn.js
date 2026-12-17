@@ -454,6 +454,13 @@ WORDS.burn = {
     nan_qz: "plain",
     nan_zz: "plain",
     xng: "plain",
+    io: "plain",
+    lb: "brinnan",
+    co: "plain",
+    hak_hl: "plain",
+    pi_edu: "dhegwh",
+    el_grc: "plain",
+    sga: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -874,5 +881,12 @@ WORDS.burn = {
     nan_qz: ["烧", "sio˧˧"],  // Wiktionary 燒 (Hokkien sio 'to burn', Quanzhou value) "燒 to burn; Hokkien (Xiamen, Quanzhou, Zhangzhou) POJ sio, IPA /sio³³/ among listed values; cf. same page set 斟 Quanzhou /t͡sim³³/"; IPA: Wiktionary IPA; Quanzhou yinping 33 as row (飞机 hui˧˧ ki˧˧)
     nan_zz: ["烧", "sio˦˦"],  // Wiktionary 燒 (Hokkien sio 'to burn'); 教育部臺灣台語常用詞辭典 燒 sio 使東西著火 (as nan row) "燒 to burn; Hokkien POJ sio, IPA /sio⁴⁴/"; IPA: Wiktionary IPA; Zhangzhou yinping 44 as row (飞机 hui˦˦ ki˦˦)
     xng: ["ᠲᠦᠯᠡ", "tyle"],  // StarLing Mongolian etymology database, entry Proto-Mongolian *tüle- "Proto-Mongolian: *tüle- ... Meaning: to burn ... Written Mongolian: tüle- (L 852) Middle Mongolian: tulɛ- (IM), tulä- (MA), tulē- (SH), tūle- (Lig.VMI)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=burn&method_meaning=substring; IPA: Bare verb stem, as the row gives eat (ide) and drink (uu). ü is written y, as in the row's nidyn and ʃidyn.
+    io: ["brular", "bruˈlar"],  // io.wiktionary 'brular' "(1) (netr.) domajar per efiko da fairo … (2) (tr.) parkonsumar, destruktar per efiko da fairo — en: burn" https://io.wiktionary.org/wiki/brular; IPA: regular orthography, infinitive -ar stressed (row: drinkar /drinˈkar/)
+    lb: ["brennen", "ˈbʁænən"],  // Wiktionary 'brennen' (Luxembourgish) "IPA: /ˈbʀænen/, [ˈbʀænən] … (transitive) to burn, to set alight; (intransitive) to burn, to be on fire" https://en.wiktionary.org/wiki/brennen#Luxembourgish; IPA: Wiktionary phonetic form, ʀ→ʁ per row
+    co: ["brusgià", "brusˈdʒa"],  // fr.wiktionary 'brusgià' (corse) "brusgià {{pron|brus.ˈʤa|co}} — Brûler." https://fr.wiktionary.org/wiki/brusgi%C3%A0; IPA: fr.wiktionary pronunciation
+    hak_hl: ["燒", "ʃau˥˧"],  // 教育部臺灣客家語常用詞辭典 (via moedict /h/燒) "燒 海⃞shau⁵³ — 使東西著火。" https://www.moedict.tw/h/燒; IPA: dictionary Hailu reading, sh=/ʃ/ per row (水 ʃui˨˦)
+    pi_edu: ["ḍahati", "ɖahati"],  // PTS Pali-English Dictionary p.291 (DSAL) "Ḍahati (& dahati) [Sk. dahati …] to burn (trs.) consume, torment" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=dahati&searchhws=yes; IPA: regular Pali romanisation, ḍ=/ɖ/; 3sg present as row (bhuñjati)
+    el_grc: ["καίειν", "kǎi̯eːn"],  // LSJ καίω "καίω, Att. κάω … Pass., to be lighted, burn … II. set on fire, burn, μηρία, ὀστέα, Od.9.553" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=kai/w; IPA: infinitive as row (ἐσθίειν /estʰíeːn/); Attic pitch accent marked as in row [verifier: LSJ: 'set on fire, burn'. The row marks acute on a diphthong as rising pitch over the whole diphthong (καθεύδειν /katʰěu̯deːn/, βασιλεύς /basilěu̯s/), so the IP]
+    sga: ["loscaid", "ˈloskəðʲ"],  // eDIL (Electronic Dictionary of the Irish Language) s.v. loiscid "loiscid v i In O. Ir. also loscaid … (a) burns, consumes by fire … co loscaitir gl. ut … urantur, Ml. 24 c 5" https://dil.ie/30563; IPA: Old Irish spelling rules as row (ithid /ˈiθʲəðʲ/): non-palatal sc, final -aid = /əðʲ/
   }
 };

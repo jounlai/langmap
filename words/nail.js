@@ -499,6 +499,13 @@ WORDS.nail = {
     xlu: "plain",
     xng: "kimusun",
     bzg: "plain",
+    lb: "naglaz",
+    io: "unguis",
+    el_grc: "noghs",
+    el_koi: "noghs",
+    fro: "unguis",
+    sco: "naglaz",
+    co: "unguis",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -967,5 +974,12 @@ WORDS.nail = {
     xlu: ["tammūga-", "ˈtamːuːɡa"],  // eDiAna lemma 3570 CLuw. tammūga- (after Starke 1990, Melchert CLL:204, Yakubovich & Mouton 2023) "Cuneiform Luwian tammūga- 'nails' ... Starke 1990a:47 translates CLuw. tammūga with 'nails', which is supported by the genitival adjectives iššaraššanza 'of the hands' and pātaššanza 'of the feet'" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=3570; IPA: Transliteration (the spelling ta-am-mu-u-ga gives a double m and a long ū). Written in the row's style for a geminate, as in āssa- /ˈaːsːa/. The word occurs once, as a collective, meaning fingernails and toenails.
     xng: ["ᠬᠢᠮᠤᠰᠤᠨ", "kimusun"],  // StarLing Mongolian etymology database (Starostin et al.), entry Proto-Mongolian *kimul-su "Meaning: claw, finger-nail ... Written Mongolian: kimusu(n) ... Middle Mongolian: kimusun (HY 46, SH), kimul (SH), qǝmǝrṣǝn (IM), qimusun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=nail&method_meaning=substring; IPA: Middle Mongolian form kimusun from the Hua-yi yiyu and the Secret History. Uyghur-Mongolian script spelled the way the row spells -usun nouns (ᠤᠰᠤᠨ usun).
     bzg: ["aso", "aso"],  // Happart, Favorlang Vocabulary (1650), tr. Medhurst, repr. in Campbell, The Articles of Christian Instruction in Favorlang-Formosan (1896), archive.org cu31924026424675 "aso, a nail of the finger," https://archive.org/details/cu31924026424675; IPA: The Dutch-based Favorlang spelling read as the row already reads it (letters with their face value)
+    lb: ["Nol", "noːl"],  // Lëtzebuerger Online Dictionnaire (LOD), entry NOL1 "Nol [noːl] SUBST+M — en: 'nail (metal fastener)', 'nail (horny covering)'" https://lod.lu/artikel/NOL1; IPA: LOD IPA field noːl
+    io: ["unglo", "ˈunɡlo"],  // Ido Wikivortaro (io.wiktionary), 'unglo' "Semantiko: Lamo kornatra, sur la facio dorsa di l'extremajo di fingri, che homo e che multa animali" https://io.wiktionary.org/wiki/ungulo; IPA: Ido regular penultimate stress, as row (insulo /inˈsulo/) [verifier: io.wiktionary has no page 'ungulo' (404, and a site search finds nothing). The quoted definition 'Lamo kornatra, sur la facio dorsa di l'extremajo di fingri...']
+    el_grc: ["ὄνυξ", "ónyks"],  // fr.wiktionary 'ὄνυξ' (ref. Bailly); en.wiktionary 'ὄνυξ' "ὄνυξ ónux, pron-recons ˈo.nykʰs, m. — 1. (anatomie) Ongle. 1.1 Ongle chez l'homme. 1.2 Griffe ou serre. [R:Bailly]" https://fr.wiktionary.org/wiki/ὄνυξ; IPA: Reconstructed Attic: acute on ο, υ=/y/, ξ=/ks/ as row γαλαξίας /ɡalaksíaːs/
+    el_koi: ["ὄνυξ", "ˈonyks"],  // fr.wiktionary 'ὄνυξ' (Bailly); en.wiktionary 'ὄνυξ' (claw; nail) "ὄνυξ — Ongle chez l'homme; griffe ou serre" https://fr.wiktionary.org/wiki/ὄνυξ; IPA: Row's Koine style (stress accent, υ=/y/, as πῦρ /pyr/, μέγας /ˈmeɡas/)
+    fro: ["ungle", "ˈunɡlə"],  // fr.wiktionary 'ungle' (ancien français); en.wiktionary 'ungle' (Old French) "ungle (fro) — (anatomie) Ongle. 'Ne nis ses ungles recoper' (Partonopeus de Blois, 1175-1200); en.wikt: nail (finger or toenail), alt. form ongle" https://fr.wiktionary.org/wiki/ungle; IPA: Row writes closed o/u before nasal as /u/ (montaigne /munˈtaɲə/); final -e /ə/
+    sco: ["nail", "nel"],  // Dictionaries of the Scots Language, SND 'NAIL' "NAIL, noun; verb. Also † neal. Scots form and usages: I. n. 1. As in English" https://dsl.ac.uk/entry/snd/nail; IPA: SND gives no pronunciation; reading follows the row's ai = /e/ rule (rain /ren/, stane /sten/) and the old spelling neal
+    co: ["unghja", "ˈunɟa"],  // fr.wiktionary 'unghja' (corse) "unghja {{pron|ˈun.dja|co}} f. — Ongle. Synonymes: ugna" https://fr.wiktionary.org/wiki/unghja; IPA: fr.wikt ˈun.dja; the row writes ghj as /ɟ/ (manghjà /manˈɟa/)
   }
 };

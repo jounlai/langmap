@@ -852,6 +852,11 @@ WORDS.grandmother = {
     ar_lb: "one",
     mga: "one",
     prg: "unknown",
+    p_aav: "unknown",
+    p_viet: "unknown",
+    kjg: "unknown",
+    com: "split",
+    ake: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -867,7 +872,7 @@ WORDS.grandmother = {
     zh: ["奶奶", "nai˨˩˦ nai"],  // Father's mother; mother's mother: 外婆 wàipó or, in the north, 姥姥 lǎolao (外 'outside' marks the mother's side).
     zh_tw: ["奶奶", "nai˨˩˦ nai"],  // Father's mother; mother's mother: 外婆 wàipó (the Hokkien loan 阿嬤 is also used for both).
     zh_db: ["奶奶", "nai˨˩˧ nai"],  // Father's mother; mother's mother: 姥姥 lǎolao.
-    zh_sc: ["婆婆", "po˨˩ po˨˩"],  // Father's mother in Chengdu and Chongqing (in Standard Mandarin 婆婆 means a husband's mother); mother's mother: 外婆 or 家家.
+    zh_sc: ["婆婆", "pʰo˨˩ pʰo˨˩"],  // Father's mother in Chengdu and Chongqing (in Standard Mandarin 婆婆 means a husband's mother); mother's mother: 外婆 or 家家.
     yue: ["嫲嫲", "maː˨˩ maː˨˩"],  // Father's mother; mother's mother: 婆婆 or 阿婆 (外婆 when speaking about her).
     nan: ["阿媽", "a˦˦ ma˥˧"],  // Father's mother (also used loosely for both); mother's mother: 外媽 guā-má, 'outside grandma'.
     hak_cn: ["阿婆", "a˦ pʰo˩˩"],  // Father's mother; mother's mother: 外阿婆 or 姐婆 (Meixian).
@@ -1648,5 +1653,10 @@ WORDS.grandmother = {
     ar_lb: ["تيتا", "teːta"],  // Wiktionary تيتا (North Levantine Arabic) "North Levantine Arabic تيتا (tēta, tayta) /ˈteː.ta/ 'grandma' (hypocoristic); synonym سِتّو (sitto)" https://en.wiktionary.org/wiki/تيتا; IPA: Wiktionary IPA /ˈteː.ta/, unstressed as the row writes (ميّ majj). Note: labelled a pet name
     mga: ["senmáthair", "ˈsʲenβ̃aːθirʲ"],  // English Wiktionary, Old Irish senmáthair (descendant: Middle Irish senmáthair; cites eDIL s.v. senmáthair, dil.ie/37152; Wb. 29d13) "senmáthair f (gen. senmáthar) – grandmother; /ˈsʲen.β̃aː.θəɾʲ/; Descendants: Middle Irish: senmáthair" https://en.wiktionary.org/wiki/senmáthair; IPA: Wiktionary Old Irish IPA /ˈsʲen.β̃aː.θəɾʲ/. The ending follows the row's máthair /maːθirʲ
     prg: ["ane", "ˈane"],  // Kristina Brazaits, 'Johannes Bobrowski: Pruzzische Vokabeln', Otago German Studies (entry 7), citing Elbing Vocabulary E 172 and Mažiulis PKEŽ 1:76–77 "7 ane 'Großmutter' a) PS: E 172 ane 'altmuter (Großmutter)', 'senelė (tėvo ar motinos motina)', PKEŽ 1 76-77; LBV: ANE Ane: Großmutter / grandmother" https://otagogermanstudies.otago.ac.nz/ogs/en/article/download/325/267/540; IPA: Regular orthography reading, the same style as the row (paute /ˈpaute)
+    p_aav: ["*jaʔ", "jaʔ"],  // Wiktionary, Reconstruction:Proto-Austroasiatic/jaʔ, which cites Sidwell (2024) '500 Proto Austroasiatic Etyma: Version 1.0', JSEALS 17(1) #AA052, and Shorto (2006) A Mon-Khmer Comparative Dictionary #151 "*jaʔ — 'grandmother' (Sidwell 2024 #AA052; Shorto 2006 #151: Proto-Mon-Khmer *jaʔ ~ *jaaj)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/jaʔ; IPA: Reconstruction notation as given, without the asterisk, matching the row's style (*maʔ /maʔ). Route: inherited Austroasiatic; the page compares Thai ย่า and PAn *aya.
+    p_viet: ["*-jaːʔ", "-jaːʔ"],  // Wiktionary, Reconstruction:Proto-Austroasiatic/jaʔ, descendants list (Vietic branch) "Vietic: Proto-Vietic *-jaːʔ (descendant of PAA *jaʔ 'grandmother'; Muong listed below it)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/jaʔ; IPA: Reconstruction notation as given, matching the row (*meːʔ /meːʔ). Inherited from PAA *jaʔ.
+    kjg: ["jaʔ", "jaʔ"],  // Wiktionary, Reconstruction:Proto-Austroasiatic/jaʔ, descendants list: Khmuic > Proto-Khmuic *jaʔ > Khmu (after Sidwell 2024 #AA052) "Khmu: jaʔ (under Proto-Khmuic *jaʔ, PAA *jaʔ 'grandmother')" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/jaʔ; IPA: The source gives the form as a phonemic transcription. The row writes Khmu in IPA in both columns (maʔ /maʔ).
+    com: ["huutsi", "huːtsi"],  // Comanche Dictionary (Comanche Language and Cultural Preservation Committee), SIL Webonary "huutsi — grandmother on father's side; huutsi / huutsi̠ — paternal grandmother; grandchild (reciprocal term); kaku — maternal grandmother, grandchild (reciprocal term)" https://www.webonary.work/comanche/?s=grandmother&search=Search; IPA: Regular Comanche orthography as the row uses it: double vowel = long (huupi /huːpi, huutsuu /huːtsuː), ts = /ts/. Paternal term chosen to match the map's convention (hi दादी, th ย่า, sv farmor). The maternal term is kaku.
+    ake: ["noʼ", "noʔ"],  // Akawaio–English dictionary, SIL Webonary "noꞌ (poss: ɨnoꞌ) n grandmother; dir add: noꞌnoꞌ; dir add: koꞌkoi" https://www.webonary.work/akawaio/?s=grandmother&search=Search; IPA: ꞌ → ʼ /ʔ/ per the row (tɨʼ /tɨʔ). This is the term of reference, the same register as the row's mother=saŋ (the dictionary's 'san', the indirect-address term for mother).
   },
 };

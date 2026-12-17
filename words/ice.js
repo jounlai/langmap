@@ -473,6 +473,11 @@ WORDS.ice = {
     so: "barf",
     ar_eg: "plain",
     ohu: "jane",
+    el_koi: "plain",
+    la_late: "glacies",
+    hy_grab: "plain",
+    ja_heian: "plain",
+    sco: "isa",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -908,5 +913,10 @@ WORDS.ice = {
     so: ["baraf", "baraf"],  // pl.wiktionary baraf (język somalijski); en.wiktionary baraf "baraf — lód; śnieg (pl); snow; ice; hail (en)"; IPA: en.wiktionary /ˈbɑ́rɑ̀f/, simplified to row style without tone (biyo /bijo/)
     ar_eg: ["تلج", "talɡ"],  // Lisaan Masry Egyptian Arabic Dictionary, search 'ice' (environment: weather) "ice n coll EG talg تـَلج m (also kassaarit talg 'ice pick', gardal talg 'ice bucket')" https://eu.lisaanmasry.org/online/search.php?language=EN&key=ice&action=s; IPA: Lisaan Masry transliteration talg; same word as row's snow=تلج (genuine ice/snow polysemy in Egyptian)
     ohu: ["jég", "jeːɡ"],  // Új magyar etimológiai szótár (UESz, HUN-REN NYTK, online ed.), entry jég, uesz-J.pdf "jég A: 1156 ? Jegu [hn.] ...; 1405 k. ieg (SchlSzj. 86.); 1416 u./¹ ièǵi (BécsiK. 132) ... J: '(meg)fagyott víz | Eis' ... Örökség a finnugor korból." https://uesz.nytud.hu/files/uesz-J.pdf; IPA: Regular Hungarian orthography (j=/j/, é=/eː/, g=/ɡ/), in the row's modern-spelling style (hó /hoː/, kék /keːk/). The Old Hungarian spellings ieg/ièǵi stand for the same form.
+    el_koi: ["κρύσταλλος", "ˈkrystallos"],  // Wiktionary (Ancient Greek κρύσταλλος: '# ice', Il. 22.152, Hdt. 4.28); LSJ "LSJ: κρύσταλλος, ὁ … ice, Il. 22.152 … Th. 3.23; Bailly: glace : eau congelée"; IPA: Koine reading in the row's style (υ = /y/, stress accent, double λ simplified), as in πῦρ /pyr/ and ὕδωρ /ˈydor/ [verifier: Meaning confirmed ('ice'). But the el_koi row keeps double λλ in its IPA (φύλλον /ˈpʰyllon/, φάλλαινα /ˈpʰallɛna/, Ἑλλάς /elˈlas/), so the draft's simplified /ˈ]
+    la_late: ["glacies", "ˈɡlakjes"],  // Lewis & Short and Georges via Logeion; DMLBS (medieval use), s.v. glacies "L&S: glăcĭes, ēi, f. … ice; DMLBS: glacies [CL], ice … Bede HE III 19 'tempus hiemis … glacie constrictum'"; IPA: Late Latin reading in the row's style (unstressed i before a vowel becomes j, as in Graecia /ˈɡrɛkja/ and gratias /ˈɡratsjas/)
+    hy_grab: ["սառն", "sarn"],  // Wiktionary (Old Armenian սառն) "սառն: ice — հատոր սառանց 'piece or block of ice'; glazed frost; crystal"; IPA: regular transliteration; ռ written /r/ as in the row's լեառն /learn/ and ծառ /tsar/
+    ja_heian: ["氷", "ɸi"],  // デジタル大辞泉 / 精選版 日本国語大辞典 via kotobank, ひ【氷】 "ひ【氷】１ 水のこおったもの。こおり。「―を、物の蓋に置きて割るとて」〈源・蜻蛉〉"; IPA: Heian ひ = /ɸi/, as in the row's 火 /ɸi/ (the two words had merged by the Heian period)
+    sco: ["ice", "əis"],  // Scottish National Dictionary (DSL), ICE n. "ICE, noun. Also ise (Sc. 1880 Jam.). Scots usages. [əis] … to play at the ice, to play the game of curling" https://dsl.ac.uk/entry/snd/ice; IPA: SND phonetic transcription [əis]
   }
 };

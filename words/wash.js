@@ -448,6 +448,12 @@ WORDS.wash = {
     oc: "lewh",
     sa_edu: "plain",
     myz: "plain",
+    la_late: "lewh",
+    lmo: "lewh",
+    co: "lewh",
+    rup: "lewh",
+    gag: "yu",
+    non: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -864,5 +870,11 @@ WORDS.wash = {
     oc: ["lavar", "laˈba"],  // English Wiktionary lavar (Occitan); Occitan in the 'wash' translation table "lavar (Occitan) verb: to wash" https://en.wiktionary.org/wiki/lavar; IPA: Languedocien reading the row already uses: v = /b/ (veire /ˈbejre/), silent infinitive -r (cantar /kanˈta/)
     sa_edu: ["क्षालयति", "kʂaːlɐjɐti"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 327 "2. kṣal (related to √kṣar) cl. 10. P. kṣālayati to wash, wash off; purify, cleanse, clean, Śiś. i, 38; Kathās.; Hit." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzal&input=slp1&output=iast; IPA: regular Devanagari reading, 3sg present like the row's खादति /kʰaːdɐti/
     myz: ["ࡀࡔࡉࡂ", "aʃiɡ"],  // Comprehensive Aramaic Lexicon (CAL), entry šwg vb.; also entry ḥll vb. (Ginza Yamina 18:5) "šwg ... C ˀafˁel to wash ... to wash Gal, PTA, CPA, Syr, Man; GY 18:5 'bparzla nkus uhalil uašig unaqid ubašil uakul : slaughter it with an iron utensil, cleanse, wash, de-vein, cook, and eat it'" https://cal.huc.edu/oneentry.php?lemma=%24wg%20V&cits=all; IPA: Mandaic plene spelling a-š-i-g as attested in GY 18:5 (uašig); row romanization style (akal, ʃta)
+    la_late: ["lavare", "laˈβare"],  // Lewis & Short via Logeion "lăvo, lāvi, lautum, lăvātum ... to wash, bathe, lave" https://logeion.uchicago.edu/lavo; IPA: Row rule: v→β (vespertilio βesperˈtiljo, avis ˈaβes); infinitive like manducare/mordere
+    lmo: ["lavà", "laˈva"],  // Wiktionary (Lombard lavà) "Lombard verb lavà # to wash" https://en.wiktionary.org/wiki/lavà; IPA: Regular Lombard orthography as in row (mangià manˈdʒa, final-à stress)
+    co: ["lavà", "laˈβa"],  // Wiktionnaire (fr.wiktionary, Corsican lavà) "lavà {{pron|la.ˈβa|co}} # Laver." https://fr.wiktionary.org/wiki/lavà; IPA: Wiktionnaire pronunciation
+    rup: ["lau", "law"],  // Wiktionary (Aromanian lau) "{{rup-verb|pres3s=la|pp=latã}} # to wash" https://en.wiktionary.org/wiki/lau; IPA: Regular Aromanian orthography (au = /aw/); 1sg lemma as row's dormu
+    gag: ["yıkamaa", "jɯkaˈmaː"],  // Wiktionnaire (fr.wiktionary, Gagauz yıkamaa) "yıkamaa # Laver." https://fr.wiktionary.org/wiki/yıkamaa; IPA: Row's Gagauz rule: ı=ɯ (kız kɯz), -maa infinitive stressed (içmää itʃˈmæː, uyumaa ujuˈmaː)
+    non: ["þvá", "θwɑː"],  // Wiktionary (Old Norse þvá) "{{non-verb|þó|þógu|þveginn}} # to wash" https://en.wiktionary.org/wiki/þvá; IPA: Row's Old Norse rule (sjá sjɑː, hvat hwɑt): þ=θ, v=w, á=ɑː
   }
 };

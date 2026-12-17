@@ -313,6 +313,7 @@ WORDS.economy = {
     en_ph: "household",
     or: "wealth",
     an: "household",
+    vi_nom: "order_people",
   },
   family2: {
     cs: "master",
@@ -334,6 +335,7 @@ WORDS.economy = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        vi_nom: "loan",
         an: "loan",
         acw: "loan",
         af: "loan",
@@ -596,6 +598,7 @@ WORDS.economy = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        vi_nom: "keizai",
         an: "econ",
         acw: "qtisad",
         af: "econ",
@@ -1103,5 +1106,6 @@ WORDS.economy = {
     en_ph: ["economy", "ɪˈkɔnəmɪ"],  // Standard word (Wiktionary economy), IPA in the row accent (LOT ɔ as in coffee ˈkɔfi, octopus ˈɔktəpəs); < Greek oikonomia 'management of a household'
     or: ["ଅର୍ଥନୀତି", "ɔɾtʰɔniːti"],  // Praharaj (DSAL) ଅର୍ଥନୀତି 'the science of Wealth', artha 'wealth' + nīti, the same word as Bengali অর্থনীতি in this row set. IPA from spelling
     an: ["economía", "ekonoˈmia"],  // fr.wiktionary economía (Aragonese) "=== nom|an === '''economía''' # Économie." https://fr.wiktionary.org/wiki/economía; IPA: regular Aragonese orthography, written accent marks stress (row augua /ˈawɡwa)
+    vi_nom: ["經濟", "kiɲ˧ te˧˥"],  // en.wiktionary kinh tế (Vietnamese; vi-etym-sino 經濟) "Sino-Vietnamese word from 經濟, from Japanese 経済 keizai ... # economy"; IPA: Mirrors vi row kinh tế kiɲ˧ te˧˥
   }
 };

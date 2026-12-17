@@ -625,6 +625,10 @@ WORDS.liver = {
     oc: "ficatum",
     rm: "plain",
     su: "qacay",
+    lb: "libro",
+    ar_jo: "kabid",
+    ar_ps: "kabid",
+    io: "yekwr",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1224,5 +1228,9 @@ WORDS.liver = {
     oc: ["fetge", "ˈfedʒe"],  // fr.wiktionary fetge (occitan): {{pron|ˈfe.d͡ʒe|oc}} 'Foie'; en.wiktionary fetge (Occitan), ref. DGLO 271 "fetge m (anatomy) liver; from Late Latin fīcātum" https://en.wiktionary.org/wiki/fetge; IPA: regular Languedocian spelling (tg = /dʒ/, stress on the second-last syllable), as in the row (cendre ˈsendre); the source has only an audio clip [verifier: The word is confirmed. fr.wiktionary states the IPA ˈfe.d͡ʒe, so the source is upgraded to a stated pronunciation. The IPA is unchanged.]
     rm: ["dir", "dir"],  // en.wiktionary dir (Romansh), Etymology 3 "dir (anatomy, Rumantsch Grischun, Sursilvan, Sutsilvan) liver; alt. deir (Surmiran)" https://en.wiktionary.org/wiki/dir; IPA: IPA from the RG spelling, the row's convention
     su: ["ati", "ati"],  // en.wiktionary ati (Sundanese), ref. Coolsma "ati … (anatomy) liver; (figurative) heart (mind, feeling); loma register (lemes haté)" https://en.wiktionary.org/wiki/ati; IPA: regular Sundanese spelling, as in the row (dahar dahar)
+    lb: ["Liewer", "ˈliə̯vɐ"],  // LOD LIEWER1; en.wiktionary Liewer "LOD: Liewer SUBST+F, ipa lˈiəvɐ, 'Leber / foie / liver, organ'" https://lod.lu/artikel/LIEWER1; IPA: LOD IPA lˈiəvɐ, written with the row's ə̯ (iessen /ˈiə̯sən/); Wiktionary [ˈliə̯.vɐ]
+    ar_jo: ["كبد", "kibd"],  // en.wiktionary كبد, South Levantine Arabic "ajp-IPA kibd [ˈkɪ.b(ɪ)d]; Noun: liver (organ)" https://en.wiktionary.org/wiki/كبد; IPA: Wiktionary ajp IPA, written with the row's i
+    ar_ps: ["كبد", "kibd"],  // en.wiktionary كبد, South Levantine Arabic "ajp-IPA kibd [ˈkɪ.b(ɪ)d]; Noun: liver (organ)" https://en.wiktionary.org/wiki/كبد; IPA: Wiktionary ajp IPA
+    io: ["hepato", "heˈpato"],  // io.wiktionary hepato "hepato — Kompundi: moruohepato ∿ hepatomorbo" https://io.wiktionary.org/wiki/hepato; IPA: Regular Ido spelling, penultimate stress (row: matro /ˈmatro/)
   }
 };

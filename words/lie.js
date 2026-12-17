@@ -460,6 +460,9 @@ WORDS.lie = {
     ne: "plain",
     ohu: "plain",
     ja_edo: "plain",
+    la_late: "iacere",
+    el_koi: "key",
+    ja_heian: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -889,5 +892,8 @@ WORDS.lie = {
     ne: ["पल्टिनु", "pəlʈinu"],  // English Wiktionary (via kaikki.org), Nepali 'पल्टिनु'; also in the en.wiktionary 'lie down' translation table "पल्टिनु [verb] to collapse, fall | to lie (as in bed or on a surface); IPA [pʌɭʈinu]" https://kaikki.org/dictionary/Nepali/meaning/%E0%A4%AA/%E0%A4%AA%E0%A4%B2/%E0%A4%AA%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%A8%E0%A5%81.jsonl; IPA: Wiktionary [pʌɭʈinu], with the inherent vowel written ə as the row does (पहाड /pəɦaːɖ). Same -नु infinitive as the row's सुत्नु.
     ohu: ["fekszik", "fɛksik"],  // Szarvas & Simonyi, NySz I, s.v. FEKÜSZ-IK, FEKSZ-IK (archive.org magyarnyelvtrt01szaruoft) "FEKÜSZ-IK, FEKSZ-IK ...: 1) a) jaceo ... C. MA. liegen PP. ... Oloternes fekzén vala az ágban (BécsiC. 37). Lata ő napát fekettő: vidit socrum ejus jacentem (MünchC. 27). ... Gyermekem kezwenben fekzyk (JordC. 375). Zent" https://archive.org/details/magyarnyelvtrt01szaruoft; IPA: 'fekzyk' = fekszik in the Jordánszky-kódex (1516–19) and Virginia-kódex, plus the Bécsi-kódex and Müncheni kódex (15th c.). It is given in the -ik citation form, like the row's other stative -ik verb sleep = aluszik /ɒlusik/. Note for review: the row's eat/drink cells are infinitives (ènni, ìnni); if the infinitive is wanted, re-check feküdni. IPA: e=/ɛ/, sz=/s/.
     ja_edo: ["寝転ぶ", "nekoɾobɯ"],  // 精選版 日本国語大辞典 via kotobank, s.v. ね‐ころ・ぶ【寝転】 "ね‐ころ・ぶ【寝転】〘自動詞 バ五（四）〙ごろっとからだを横にする。無造作に横になる。…「ゑむしろをよこにしきて、人々ねころひゐけるを見」(出典：咄本・私可多咄（1671）二)" https://kotobank.jp/word/%E5%AF%9D%E8%BB%A2%E3%81%B6; IPA: Edo-period attestation: 私可多咄 1671. Kana ねころぶ read with the row's conventions (ɾ for r, ɯ for u, as in 寢る neɾɯ and 来る kɯɾɯ). Chosen over 寝る because the row already has 寢る for sleep.
+    la_late: ["iacere", "jaˈkere"],  // Lewis & Short via Logeion "jăcĕo, cŭi, cĭtum ... v. n. ... to lie. I Lit. ... in lecto, Cic. Phil." https://logeion.uchicago.edu/iaceo; IPA: Row rule: c stays k before e (cinis ˈkines), ē→e (mordere mɔrˈdere); i- consonantal = j
+    el_koi: ["κεῖσθαι", "ˈkistʰɛ"],  // Abbott-Smith, Manual Greek Lexicon of the NT; LSJ (κεῖμαι) via Logeion "Abbott-Smith: κεῖμαι ... to be laid, to lie; (a) of persons: an infant, Lk 2:12, 16" https://logeion.uchicago.edu/κεῖμαι; IPA: Row's Koine rule: ει=i, αι=ɛ, θ=tʰ (καθῆσθαι kaˈtʰe̝stʰɛ)
+    ja_heian: ["臥す", "ɸusu"],  // 精選版 日本国語大辞典 (kotobank) ふす【伏・臥】 "ふ・す【伏・臥】… ② 横になる。横たわる。倒れる。寝る。[初出の実例]「将ち臥（フサ）む具にすべし」(日本書紀 720 神代上)" https://kotobank.jp/word/伏す; IPA: Row's Heian h=ɸ; conclusive form as row (食ふ kuɸu)
   }
 };

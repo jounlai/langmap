@@ -479,6 +479,7 @@ WORDS.milkyway = {
     kaw: "other",
     csb: "milk",
     prs: "straw",
+    com: "unknown",
   },
   routes: {
     milk: {"color":"#2563eb","emoji":"🥛","en":"milk","ja":"乳","ko":"젖","zh":"乳汁","yue":"奶","vi":"sữa","th":"น้ำนม","id":"susu","hi":"दूध","de":"Milch","fr":"lait","it":"latte","es":"leche","pt":"leite","ru":"молоко","uk":"молоко","ar":"حليب","he":"חלב","sw":"maziwa"},
@@ -901,5 +902,6 @@ WORDS.milkyway = {
     kaw: ["ꦮꦶꦤ꧀ꦠꦁ ꦮꦸꦮꦸꦂ", "wintaŋ wuwur"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2339:1 wuwur; also in ACD citing zoetmulder1982 "wuwur, wintaṅ wuwur 2339:1 the Milky Way; a galaxy; awuwur 2339:1.1 scattered" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wuwur; IPA: Romanised headword read directly (ṅ = ŋ). The Javanese-script spelling is a transliteration using the row's rules (pangkon cluster as in ꦄꦒ꧀ꦤꦶ, cecak ꦁ = ŋ, layar ꦂ = final r as in ꦠꦶꦩꦸꦂ timur)
     csb: ["Droga Mlécznô", "ˈdrɔɡa ˈmletʃnɞ"],  // pl.wiktionary, Droga Mlécznô (język kaszubski), referencing Gołąbek 2014 p.68; en.wiktionary Milky Way table has Kashubian Mlecznô Droga "Droga Mlécznô (język kaszubski) ... fraza rzeczownikowa, rodzaj żeński, nazwa własna: (1.1) astr. Droga Mleczna [ref Gołąbek2014, strony=68]" https://pl.wiktionary.org/wiki/Droga_Mlécznô; IPA: Regular Kashubian orthography as the row reads it: ô = ɞ (ptôch /ptɞx/, czôrny /ˈtʃɞrni/), é = e (knéga /ˈkneɡa/), cz = tʃ, fixed initial stress per word (ˈtʃɞrni)
     prs: ["کهکشان", "kahkaʃɑːn"],  // Steingass, Comprehensive Persian-English Dictionary p. 1066 (DSAL). English Wiktionary کهکشان, Pronunciation section (Dari reading) "Steingass: "kahkashān, The milky-way, galaxy." Wiktionary: Dari (formal) [kʰäɦ.kʰä.ʃɑ́ːn]; etymology kâh 'hay' + keš 'pull' + -ân, from the Milky Way's look of a road strewn with scattered hay" https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=kahkashan&searchhws=yes; IPA: The Wiktionary Dari formal reading, written phonemically in the row's style (آتش /ɑːtaʃ/). Caveat: Wiktionary marks the Milky Way sense as archaic for Iranian Persian (where راه شیری is now used). Tajik Роҳи Каҳкашон is the same image, the straw route.
+    com: ["Esitohi", "esitohi"],  // Comanche Dictionary (Comanche Language and Cultural Preservation Committee), SIL Webonary, via the webonary.work mirror, search 'Milky Way' "Esitohi Milky Way (name)" https://www.webonary.work/comanche/?s=Milky+Way&search=Search; IPA: Regular Comanche practical orthography, read the way this row already reads it (paa /paː/, kuuna /kuːna/). Every letter has its plain value and there is no ʉ, r, kw or y to convert. Capitalised as in the source because it is a proper name.
   },
 };

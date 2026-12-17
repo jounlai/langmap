@@ -549,6 +549,10 @@ WORDS.horn = {
     mi: "kerh",
     sm: "plain",
     ohu: "sarwe",
+    sco: "kerh",
+    lb: "kerh",
+    io: "kerh",
+    nap: "kerh",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1075,5 +1079,9 @@ WORDS.horn = {
     mi: ["haona", "haona"],  // Te Aka Māori Dictionary, s.v. haona (852) "haona (loan) (noun) horn — 'The crown's shape was such that it had two horns, like those of a cow.'" https://maoridictionary.co.nz/search?keywords=haona; IPA: regular Māori orthography
     sm: ["nifo", "nifo"],  // en.wiktionary nifo (Samoan); fr.wiktionary nifo "nifo noun: (anatomy) tooth, tusk; horn" https://en.wiktionary.org/wiki/nifo; IPA: regular Samoan orthography. Note: polysemy tooth/horn
     ohu: ["szarv", "sɒrv"],  // Szarvas & Simonyi, Magyar nyelvtörténeti szótár (NySz) III, s.v. SZARV, SZARU (archive.org magyarnyelvtrt03szaruoft) "SZARV, SZARU: 1) cornu C. MA. horn PPB. ... Menc meg engem orozlan zaiabol es eg zarvoknak zarvioktul (DöbrC. 151). Ha mykoron barom zarwaval vala kyt megh ewlend (JordC. 56). [also BécsiC. 'zaruakat']" https://archive.org/details/magyarnyelvtrt03szaruoft; IPA: Pre-1526 codex citations: Döbrentei-kódex 1508 'zarv-', Jordánszky-kódex 1516–19 'zarwa-', Bécsi-kódex 'zaru'. Spelling and IPA follow the row's modernized convention (szél seːl, sárga ʃaːrɡɒ): sz=/s/, a=/ɒ/.
+    sco: ["horn", "horn"],  // Dictionaries of the Scots Language, SND 'Horn n., v.' "HORN, noun; verb. Scots usages. [Scots horn, ‡ Roxburghshire + ʍʌrn] I. n. 1. ... horn, the object, the material" https://dsl.ac.uk/entry/snd/horn; IPA: DSL pronunciation bracket
+    lb: ["Har", "haːχ"],  // en.Wiktionary Har (Luxembourgish) + IE-CoR Luxembourgish HORN "Har: horn (of an animal); IPA /haː(ʀ)/ [haː(χ)]. IE-CoR Har [haːχ], 'rather used in plural Haren'"; IPA: IE-CoR phonetic form
+    io: ["korno", "ˈkorno"],  // en.Wiktionary korno (Ido) "korno: horn (keratinous protrusion); horn (musical instrument)"; IPA: Ido regular spelling and penultimate stress
+    nap: ["cuorno", "ˈkwornə"],  // IE-CoR Neapolitan HORN (only source found) "Neapolitan | horn | cuorno | ˈkwornə"; IPA: IE-CoR phonemic form, row style (fuoco ˈfwokə)
   }
 };

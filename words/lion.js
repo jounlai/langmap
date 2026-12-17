@@ -833,6 +833,8 @@ WORDS.lion = {
     aiw: "plain",
     kqz: "plain",
     kaw: "simha",
+    jbo: "plain",
+    hak_hl: "shi",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1614,5 +1616,7 @@ WORDS.lion = {
     aiw: ["zob", "zob"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     kqz: ["xammi", "xamːi"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     kaw: ["ꦱꦶꦁꦲ", "siŋha"],  // en.wiktionary via kaikki.org Old Javanese dump "singha (noun): lion. From Sanskrit सिंह (siṃha); also siṅha: lion" https://en.wiktionary.org/wiki/singha; IPA: regular orthography: ṅ/ng = /ŋ/; Sanskrit loans are spelled like the row's ꦕꦤ꧀ꦢꦿ /tʃandra/
+    jbo: ["cinfo", "ˈʃinfo"],  // jbovlaste (official Lojban gismu dictionary), cinfo "x1 is a lion/[lioness] of species/breed x2" https://jbovlaste.lojban.org/dict/cinfo; IPA: regular Lojban spelling (c = /ʃ/, stress on the second-to-last syllable)
+    hak_hl: ["獅仔", "sɨ˥˧ ɤ˥˥"],  // 臺灣客家語常用詞辭典 (MOE), via moedict.tw Hakka data, 獅仔 "獅仔 … 海⃞sii⁵³er⁵⁵ … 動物名。哺乳綱食肉目貓科 … 有獸王之稱"; IPA: Hailu (海) reading sii53 er55, written in the row's own style: 絲 sɨ˥˧, 仔 ɤ˥˥ (as in 貓仔 ŋiau˩˩ ɤ˥˥)
   },
 };

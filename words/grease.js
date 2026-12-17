@@ -438,6 +438,24 @@ WORDS.grease = {
     lez: "plain",
     mi: "plain",
     myz: "plain",
+    lb: "plain",
+    mnc: "plain",
+    tyv: "yag",
+    vro: "rasva",
+    lmo: "crassus",
+    cbk: "crassus",
+    sga: "plain",
+    syc: "plain",
+    ny: "makuta",
+    gv: "plain",
+    goh: "plain",
+    el_grc: "plain",
+    non: "plain",
+    enm: "crassus",
+    bxr: "plain",
+    tet: "plain",
+    wo: "plain",
+    mrw: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -847,5 +865,23 @@ WORDS.grease = {
     lez: ["гъери", "ʁeri"],  // en.wiktionary гъери (Lezgi); en.wiktionary fat translation table "гъери noun: fat, grease, butter" IPA: regular Lezgian Cyrillic spelling (гъ = /ʁ/), as in the row (хъун qʰun, яд jad)
     mi: ["ngako", "ŋako"],  // Te Aka Māori Dictionary, ngako "ngako 1. (noun) (chemistry) fats … 2. (noun) fat (on meat), blubber" https://maoridictionary.co.nz/search?keywords=ngako; IPA: regular Māori spelling ng = /ŋ/; unstressed like the row
     myz: ["ࡕࡉࡓࡁࡀ", "tirba"],  // Comprehensive Aramaic Lexicon (CAL), entry trb, trbˀ n.m. 'animal fat' (Drower/Macuch 486b) "trb, trbˀ (traḇ, tarbā) n.m. animal fat — 1 animal fat Common Aramaic ... Pashar Harshia 189: tirba ḏhizura : pig's fat" https://cal.huc.edu/oneentry.php?lemma=trb%20N&cits=all; IPA: CAL's Mandaic citation, in its standard Mandaic transliteration, is tirba. Written letter by letter in Mandaic script, t-i-r-b-a = ࡕࡉࡓࡁࡀ, and read as the row reads transliterations (ࡋࡄࡀࡌࡀ lahma). Pig fat fits the meaning exactly.
+    lb: ["Schmalz", "ʃmɑlts"],  // en.wiktionary via kaikki.org (Luxembourgish) "Schmalz /ʃmɑlt͡s/ — lard, grease"; IPA: dictionary IPA
+    mnc: ["ᠨᡳᠮᡝᠩᡤᡳ", "niməŋɡi"],  // en.wiktionary via kaikki.org (Manchu) "ᠨᡳᠮᡝᠩᡤᡳ nimenggi [ni.məŋ.ŋi] — fat; oil"; IPA: romanization nimenggi read phonemically (e = ə) as in row ᡝᠨᡳᠶᡝ /ənijə/
+    tyv: ["чаг", "tɕaɣ"],  // en.wiktionary via kaikki.org (Tuvan) "чаг — fat"; IPA: row orthography rules: ч = tɕ (чиир /tɕiːr/), final г = ɣ (суг /suɣ/)
+    vro: ["rasõv", "rasɤv"],  // en.wiktionary via kaikki.org (Võro) "rasõv — fat, grease"; IPA: regular Võro orthography (õ = ɤ)
+    lmo: ["grass", "ɡras"],  // en.wiktionary via kaikki.org (Lombard) "grass /ɡras/ (noun) — fat, grease"; IPA: dictionary IPA
+    cbk: ["grasa", "ˈɡɾasa"],  // en.wiktionary via kaikki.org (Chavacano) "grasa — grease"; IPA: regular Chavacano orthography, penultimate stress as in row agua /ˈaɡwa/
+    sga: ["geir", "ɡʲeɾʲ"],  // en.wiktionary via kaikki.org (Old Irish); eDIL s.v. geir "geir /ˈɡʲeɾʲ/ — tallow, animal fat"; IPA: dictionary IPA
+    syc: ["ܚܠܒܐ", "ħelbaː"],  // en.wiktionary via kaikki.org (Classical Syriac) "ܚܠܒܐ [ˈħɛl.bɑ] — fat; membrane; peel"; IPA: dictionary IPA, normalised to row style (ܡܝܐ /majjaː/); distinct from ܚܠܒܐ ḥalbā 'milk'
+    ny: ["mafuta", "mafuta"],  // en.wiktionary via kaikki.org (Chichewa) "mafuta /maˈfú.ta/ — oil; fat"; IPA: dictionary IPA, tone/stress dropped per row style (madzi /madzi/)
+    gv: ["blennick", "ˈblenʲəkʲ"],  // en.wiktionary via kaikki.org (Manx) "blennick /ˈblenʲəkʲ/ — soft fat, lard"; IPA: dictionary IPA
+    goh: ["smalz", "smalts"],  // en.wiktionary via kaikki.org (Old High German); Köbler "smalz /s̠malt͡s/ — lard, fat"; IPA: dictionary IPA
+    el_grc: ["λίπος", "lípos"],  // en.wiktionary via kaikki.org (Ancient Greek); LSJ s.v. λίπος "λίπος /lí.pos/ — animal fat; lard; tallow"; IPA: Attic reconstruction IPA
+    non: ["fita", "ˈfitɑ"],  // en.wiktionary via kaikki.org (Old Norse); Zoëga s.v. fita "fita — fat, grease"; IPA: normalised Old Norse orthography read as in row eta /ˈetɑ/
+    enm: ["grece", "ˈɡrɛːsə"],  // en.wiktionary via kaikki.org (Middle English); MED s.v. grece n.(2) "grece /ˈɡrɛːs(ə)/ — Fat derived from animals; processed and melted animal fat used in cooking; grease"; IPA: dictionary IPA
+    bxr: ["тоһон", "tohoŋ"],  // en.wiktionary via kaikki.org (Buryat) "тоһон — fat, grease, oil"; IPA: row rules: һ = h, final н = ŋ (уһан /uhaŋ/)
+    tet: ["mina", "mina"],  // en.wiktionary via kaikki.org (Tetum) "mina — oil (petroleum-based liquid); fat, grease"; IPA: regular Tetum orthography as in row ahi /ahi/
+    wo: ["diw", "diw"],  // en.wiktionary via kaikki.org (Wolof) "diw — oil, fat, butter, ointment"; IPA: regular Wolof orthography as in row ndox /ndɔx/
+    mrw: ["lemboʼ", "ləmboʔ"],  // en.wiktionary via kaikki.org (Maranao) "lembo' — fat, grease"; IPA: Maranao orthography e = ə, ʼ = ʔ as in row inaʼ /inaʔ/
   }
 };

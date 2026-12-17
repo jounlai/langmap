@@ -588,6 +588,15 @@ WORDS.small = {
     crh: "kicug",
     bik: "plain",
     bzg: "plain",
+    lb: "klaini",
+    ar_jo: "saghir",
+    ar_ps: "saghir",
+    io: "plain",
+    enm: "smal",
+    hy_grab: "plain",
+    rar: "plain",
+    ty: "plain",
+    wo: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1148,5 +1157,14 @@ WORDS.small = {
     crh: ["kiçik", "kiˈtʃik"],  // en.wiktionary kiçik (Crimean Tatar section); ko.wiktionary kiçik (Crimean Tatar adjective, Cyrillic кичик) "Crimean Tatar adjective kiçik: "small, little"" https://en.wiktionary.org/wiki/ki%C3%A7ik; IPA: Regular Crimean Tatar Latin orthography (ç = tʃ), with final stress as in the row (ateş /aˈteʃ/, yahşı /jaχˈʃɯ/)
     bik: ["sadit", "saˈdit"],  // en.wiktionary sadít (Central Bikol) "adjective: diminutive in size; faint or high-pitched voice; low volume. IPA /saˈdit/ [saˈd̪it]" https://en.wiktionary.org/wiki/sadit; IPA: Wiktionary IPA /saˈdit/
     bzg: ["gummo", "ɡumːo"],  // Happart/Medhurst 1840, Dictionary of the Favorlang dialect "Gummo, small. (cf. 'Majed ... small, fine; but it is only said of many'; 'Koezi, few, small of itself')" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rule: a double consonant is long (dasso → dasːo)
+    lb: ["kleng", "klæŋ"],  // LOD KLENG1; en.wiktionary kleng "LOD: kleng ADJ, ipa klæŋ, 'klein / petit / small, in size'" https://lod.lu/artikel/KLENG1; IPA: LOD IPA klæŋ; Wiktionary /klæŋ/
+    ar_jo: ["زغير", "zɣiːr"],  // en.wiktionary زغير, South Levantine Arabic "ajp-IPA zḡīr [zɣiːr]; Adjective: small; ant. كبير" https://en.wiktionary.org/wiki/زغير; IPA: Wiktionary ajp IPA
+    ar_ps: ["زغير", "zɣiːr"],  // en.wiktionary زغير, South Levantine Arabic "ajp-IPA zḡīr [zɣiːr]; Adjective: small" https://en.wiktionary.org/wiki/زغير; IPA: Wiktionary ajp IPA
+    io: ["mikra", "ˈmikra"],  // io.wiktionary mikra "mikra — Qua ne atingas la dimensioni ordinara ... Antonimo: granda" https://io.wiktionary.org/wiki/mikra; IPA: Regular Ido spelling, penultimate stress
+    enm: ["smal", "smal"],  // en.wiktionary smal (Middle English) "IPA /smal/, /smaːl/; enm-adj smale; Small, minuscule" https://en.wiktionary.org/wiki/smal; IPA: Wiktionary IPA /smal/
+    hy_grab: ["փոքր", "pʰokʰɾ"],  // en.wiktionary փոքր (Old Armenian) "xcl-adj: little, small; few — փոքր ինչ 'somewhat, a little'" https://en.wiktionary.org/wiki/փոքր; IPA: Letter-by-letter reading, ր = ɾ as in the row's երկինք /eɾkinkʰ/
+    rar: ["riki / iti", "ɾiki / iti"],  // POLLEX entries riki and qiti (Rarotongan, from Buse's Cook Islands Maori Dictionary) "Rarotongan | Riki | Small | (Bse); Rarotongan | Iti | Small | (Bse)" https://pollex.org.nz/entry/riki/; IPA: Phonemic spelling, r = ɾ as in the row's rangi /ɾaŋi/
+    ty: ["iti", "iti"],  // POLLEX entry qiti (Tahitian, Lemaître); en.wiktionary iti (Tahitian) "Tahitian | Iti | Petit; être petit, diminuer | (Lmt); Wiktionary: adjective small, little" https://pollex.org.nz/entry/qiti/; IPA: Phonemic spelling
+    wo: ["tuuti", "tuːti"],  // en.wiktionary tuuti (Wolof) "tuuti — verb: to be small, to be a little bit; adverb: a little" https://en.wiktionary.org/wiki/tuuti; IPA: Phonemic Wolof spelling (doubled vowel = long), as in the row (baax /baːx/)
   }
 };

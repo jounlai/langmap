@@ -497,6 +497,18 @@ WORDS.walk = {
     eu: "plain",
     crh: "yori",
     bzg: "plain",
+    lb: "plain",
+    io: "markon",
+    non: "plain",
+    goh: "plain",
+    enm: "walkan",
+    cu: "xoditi",
+    el_grc: "plain",
+    hy_grab: "plain",
+    ja_heian: "plain",
+    st: "plain",
+    ts: "plain",
+    ty: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -964,5 +976,17 @@ WORDS.walk = {
     eu: ["ibili", "iβili"],  // en.Wiktionary ibili (Basque) "ibili: to move, walk, go about; IPA /ibili/ [i.β̞i.li] (Navarro-Lapurdian)" https://en.wiktionary.org/wiki/ibili; IPA: Wiktionary IPA with the row's lenition (edan eðan)
     crh: ["yürmek", "jyrˈmek"],  // en.Wiktionary yürmek (Crimean Tatar) "yürmek: to go; to walk" https://en.wiktionary.org/wiki/yürmek; IPA: regular Latin orthography, row style kelmek kelˈmek, yürek jyˈrek
     bzg: ["mosa", "mosa"],  // Austronesian Comparative Dictionary (lexibank/acd forms.csv), Favorlang/Babuza, cognate set 6657 ""19018 (Favorlang/Babuza) | mosa | to walk" — same cognate set: Favorlang/Babuza m-usa 'to go', and m-usa 'to go' in other Formosan languages" https://acd.clld.org/; IPA: Plain Favorlang letters read the way the row reads them (man /man/, mikod /mikod/, mita /mita/). The m- verb form is kept, as in the row's sit mikod and drink micham.
+    lb: ["goen", "ˈɡoːən"],  // Lëtzebuerger Online Dictionnaire (LOD), entry GOEN1 "goen [ɡˈoːən] VRB … EN: 'to walk', 'to walk along'" https://lod.lu/api/lb/entry/GOEN1; IPA: LOD IPA, with the stress mark moved to the front of the syllable
+    io: ["marchar", "marˈtʃar"],  // Ido Wiktionary (io.wiktionary), marchar "marchar (netr.) Pozar un ek sua pedi, e pose l'altra … en: walk, step, tread; Sinonimo: pedirar"; IPA: regular Ido spelling (ch = /tʃ/, infinitive stressed on -ar), as in the row's manjar /manˈʒar/
+    non: ["ganga", "ˈɡɑŋɡɑ"],  // Wiktionary (Old Norse ganga), which cites Zoëga's Concise Dictionary of Old Icelandic "ganga (gekk, gengu, genginn) # to go, walk; IPA /ˈɡɑ̃ŋɡɑ/ (12th-century Icelandic)"; IPA: reconstructed 12th-century IPA given in the entry, with the nasal mark dropped to match the row's eta /ˈetɑ/
+    goh: ["gangan", "ˈɡaŋɡan"],  // Köbler, Althochdeutsches Wörterbuch (cited in Wiktionary: Old High German gangan) "gangan: to go, walk (class 7 strong verb gang–giang–gigangan); ref. R:goh:Kobler"; IPA: regular OHG spelling read the same way as the row's ezzan /ˈɛssan/ and trinkan /ˈtrinkan/
+    enm: ["walken", "ˈwalkən"],  // Middle English Dictionary s.v. walken (summarised in Wiktionary: Middle English walken) "walken … To go or continue on a journey … To walk, especially for recreation; IPA /ˈwalkən/"; IPA: IPA stated in the entry (early ME)
+    cu: ["ходити", "xoditi"],  // Wiktionary (Old Church Slavonic ходити), with a Codex Zographensis citation "ходити: to walk, to go (on foot) — Mt 14:29 хождааше на водахъ 'he walked on the water'"; IPA: regular OCS transliteration, as in the row's видѣти /vidæti/ and пити /piti/
+    el_grc: ["βαδίζειν", "badízdeːn"],  // LSJ and Bailly 2024 via Logeion, s.v. βαδίζω "Bailly: βαδίζω … marcher, aller pas à pas, aller au pas; DGE: andar, caminar, pasear"; IPA: reconstructed Attic: ζ = /zd/, ει = /eː/, acute on a short ί; infinitive in the row's ἐσθίειν /estʰíeːn/ style
+    hy_grab: ["քայլեմ", "kʰajlem"],  // Wiktionary (Old Armenian քայլեմ), ref. Bedrossian "քայլեմ: to step, to take a step, to walk, to stride, to go (from քայլ 'step'); descendant hy քայլել"; IPA: regular transliteration; ք = /kʰ/ as in the row's քար /kʰaɾ/
+    ja_heian: ["歩く", "aɾiku"],  // 精選版 日本国語大辞典 via kotobank (ありき【歩】, the noun formed from ありく; 名義抄 reading アリク for 歩) "( 動詞「ありく（歩）」の連用形の名詞化 ) 歩くこと … 「后の昼の行啓。一の人の御ありき」(出典：枕草子（１０Ｃ終）八八); 〔名義抄〕アユム・オコナフ・ユク・タヅヌ・アリク"; IPA: Heian kana ありく read the row's way (知る /siɾu/ with ɾ)
+    st: ["ho tsamaya", "ho tsamaja"],  // Wiktionary (Sotho tsamaya) "tsamaya: to walk"; IPA: regular orthography (y = /j/) with the infinitive ho
+    ts: ["ku famba", "ku famba"],  // Wiktionary (Tsonga famba) "famba: to walk"; IPA: regular orthography with the infinitive ku
+    ty: ["haere", "haeɾe"],  // Wiktionary (Tahitian haere) "haere: walk"; IPA: regular Tahitian spelling, as in the row's haere mai /haeɾe mai/
   }
 };

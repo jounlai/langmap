@@ -519,6 +519,14 @@ WORDS.hear = {
     sd: "plain",
     wuu: "ting",
     xlu: "plain",
+    lb: "hauz",
+    ar_jo: "samaa",
+    ar_ps: "samaa",
+    ar_lev: "samaa",
+    io: "audire",
+    ko_mid: "tut",
+    la_late: "audire",
+    el_koi: "hauz",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1008,5 +1016,13 @@ WORDS.hear = {
     sd: ["ٻڌڻ", "ɓʊdʱəɳʊ"],  // en.wiktionary ٻڌڻ (Sindhi), lemma ٻُڌَڻُ "verb 'to hear'; romanization ḇudhaṇu; IPA /ɓʊd̪ʱəɳʊ/" https://en.wiktionary.org/wiki/%D9%BB%DA%8C%DA%BB; IPA: Wiktionary IPA /ɓʊd̪ʱəɳʊ/, given as an infinitive like the row's eat کائڻ /kʰaːɪɳʊ/ [verifier: Wiktionary ٻڌڻ 'to hear', /ɓʊd̪ʱəɳʊ/, confirmed. The drafted surface ٻُڌڻ marks only one vowel (a lone damma). Most of the row writes verbs and nouns with no vo]
     wuu: ["听见", "tʰin˥ tɕi˨˩"],  // en.wiktionary 聽見 (Shanghai: Wugniu 1tin-ci, /tin⁵⁵ t͡ɕi²¹/) and 聽 (Wugniu 1thin, /tʰin⁵³/) "聽見 Shanghai: Sinological IPA /tʰin⁵⁵ t͡ɕi²¹/; 聽: Wugniu "1thin", /tʰin⁵³/" https://en.wiktionary.org/wiki/%E8%81%BD%E8%A6%8B; IPA: Wiktionary Shanghainese sandhi IPA ⁵⁵ ²¹, written in the row's tone letters (姆妈 /m̩˥ ma˨˩/). The aspiration comes from the 聽 entry. [verifier: The 聽見 page gives 'to hear', Shanghai /tin⁵⁵ t͡ɕi²¹/. It writes the first syllable unaspirated, so the draft misquoted it as tʰ. Aspiration is supported by the ]
     xlu: ["tummanti-", "ˈtumːanti"],  // eDiAna (Digital Philological-Etymological Dictionary of the Minor Ancient Anatolian Corpus Languages), entry 1645 /tummanti-(ti)/ "/tummanti-(ti)/ 'to hear' (Common Luwian). HLuw. AUDIRE+MI-ti-, 3sg. pres. /tummantitti/; CLuw. tūm(m)anti-(ti), 3sg. pret. tu-um-ma-an-te-et-ta (KUB 35.43 ii 8). Based on the noun /tumman(t)-/ 'ear'." https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/1645; IPA: eDiAna phonemic form /tummanti-/. Geminate and stress written as in the row's 'ear' cell tummant- /ˈtumːant.
+    lb: ["héieren", "ˈhei̯ʁən"],  // en.wiktionary héieren (Luxembourgish) "IPA /ˈhei̯ren/ [ˈhɜɪ̯.ʀən] … # (transitive or intransitive) to hear" https://en.wiktionary.org/wiki/héieren; IPA: Wiktionary phonetic form (row writes phonetic forms: iessen ˈiə̯sən, Feier ˈfɑɪ̯ɐ); infinitive as the row's iessen [verifier: Confirmed: /ˈhei̯ren/ [ˈhɜɪ̯.ʀən], 'to hear'. The row writes r as ʁ (Reen ʁeːn, Mëllechstrooss ...ʃtʁoːs) and writes the éi vowel as ei̯ (Léiw lei̯f), so ʀ and ]
+    ar_jo: ["سمع", "ˈsimiʕ"],  // en.wiktionary سمع, South Levantine Arabic (Jordan/Palestine) section "ajp-IPA simiʕ <p:ˈsi.mɪʕ> … # to hear" https://en.wiktionary.org/wiki/سمع; IPA: Wiktionary phonemic simiʕ; perfect form as the row's أكل ˈʔakal, شرب ˈʃirib
+    ar_ps: ["يسمع", "ˈjismaʕ"],  // en.wiktionary سمع, South Levantine Arabic section (audio from al-Lidd) "ajp-verb I tr=simiʕ pres=بسمع prestr=bismaʕ … # to hear" https://en.wiktionary.org/wiki/سمع; IPA: present stem bismaʕ without the b- indicative prefix = yismaʕ, as the row's يشرب ˈjiʃrab / يحرق ˈjiħriʔ
+    ar_lev: ["يسمع", "jismaʕ"],  // en.wiktionary سمع, South Levantine Arabic section "pres=بسمع prestr=bismaʕ … # to hear" https://en.wiktionary.org/wiki/سمع; IPA: bare present stem as the row's ياكل jaːkol / يشرب jiʃɾab (no stress mark in this row)
+    io: ["audar", "auˈdar"],  // en.wiktionary audar (Ido) "audar # to hear (receive sensations by the ear)" https://en.wiktionary.org/wiki/audar; IPA: regular Ido orthography, infinitive stress on -ar as the row's manjar manˈʒar, dormar dorˈmar
+    ko_mid: ["듣·다", "tɨtta"],  // en.wiktionary 듣다 (Korean), etymology "{{ko-etym-native|yb|듣다〮|tùt-tá|hangul=y}} (Middle Korean 듣다〮, Yale tùt-tá)" https://en.wiktionary.org/wiki/듣다; IPA: Yale tùt-tá in the row's notation (먹·다 məkta, 보·다 pota; ㅡ = ɨ as ·믈 mɨl); side dot on the high-pitch syllable as in 먹·다
+    la_late: ["audire", "auˈdire"],  // en.wiktionary audio (Latin) "audiō … # to hear, listen to" https://en.wiktionary.org/wiki/audio; IPA: infinitive audīre, stress and long ī as in the row's dormire dorˈmire
+    el_koi: ["ἀκούειν", "aˈkuin"],  // en.wiktionary ἀκούω (Ancient Greek, Koine-period pronunciation in grc-IPA) "ἀκούω # (transitive) to hear" https://en.wiktionary.org/wiki/ἀκούω; IPA: infinitive ἀκούειν with Koine ου = u, ει = i, as the row's ἐσθίειν esˈtʰiin, καθεύδειν kaˈtʰewdin
   }
 };

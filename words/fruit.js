@@ -509,6 +509,18 @@ WORDS.fruit = {
     crh: "mewag",
     myz: "piry",
     pzh: "plain",
+    lb: "fructus",
+    sc: "fructus",
+    stq: "fructus",
+    lmo: "fructus",
+    cho: "plain",
+    gag: "mewag",
+    non: "plain",
+    cu: "plain",
+    ti: "piry",
+    lus: "sej",
+    bm: "plain",
+    yua: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -985,5 +997,17 @@ WORDS.fruit = {
     crh: ["meyva", "mejˈva"],  // en.wiktionary meyva (Crimean Tatar), via kaikki.org "meyva Crimean Tatar noun — 'fruit'" https://en.wiktionary.org/wiki/meyva; IPA: regular Crimean Tatar orthography (y=/j/), final stress as row (aşamaq /aʃaˈmaq)
     myz: ["ࡐࡉࡓࡀ", "pira"],  // en.wiktionary ࡐࡉࡓࡀ (Classical Mandaic) "==Classical Mandaic== ===Noun=== {{head|myz|noun|tr=pira}} # fruit" https://en.wiktionary.org/wiki/ࡐࡉࡓࡀ; IPA: The source gives the transliteration pira. Read as the row reads its Wiktionary transliterations (ࡊࡅࡋ kul, ࡌࡉࡀ mia). Cognate with Aramaic pērā (CAL pry 'fruit').
     pzh: ["madu", "madu"],  // ABVD, Pazih LTs (Auran) (Li & Tsuchida) and Pazih F69 (Ferrell 1969), parameter 117 'fruit' "Pazeh-Kahabu | Pazih LTs (Auran) (Paul Jen-kuei Li, Shigeru Tsuchida) | madu ; Pazih F69 (Ferrell (1969)) | madu / madú?" https://abvd.clld.org/valuesets/266-117_fruit-266; IPA: The Li & Tsuchida practical orthography is read phonemically, as in the row (dalum /dalum/). The only F69 variant is madú, which differs from LTs only in its stress mark, and the row writes no stress. F69 buxú was not used: ABVD's editor flags it as doubtful ('Expect [buxay]').
+    lb: ["Fruucht", "fʁuːχt"],  // en.wiktionary via kaikki.org (Luxembourgish) "Fruucht /fʀuːχt/ — fruit"; IPA: dictionary IPA; uvular r written ʁ as in row drénken /ˈdʁeŋkən/
+    sc: ["fruttu", "ˈfruttu"],  // en.wiktionary via kaikki.org (Sardinian) "fruttu /ˈfruttu/ — fruit; fruit (food)"; IPA: dictionary IPA
+    stq: ["Frucht", "frʊxt"],  // en.wiktionary via kaikki.org (Saterland Frisian) "Frucht /frʊxt/ — fruit"; IPA: dictionary IPA
+    lmo: ["frut", "fryt"],  // en.wiktionary via kaikki.org (Lombard) "frut /fryt/, /frøt/ — fruit"; IPA: dictionary IPA
+    cho: ["ani", "ani"],  // en.wiktionary via kaikki.org (Choctaw) "ani /aní(ʔ)/ — fruit"; IPA: dictionary IPA, accent dropped per row style
+    gag: ["meyva", "mejˈva"],  // en.wiktionary via kaikki.org (Gagauz) "meyva /mʲejˈvɑ/ — fruit, a fertilization product in a plant, especially an edible one"; IPA: dictionary IPA, a written as in row ana /aˈna/
+    non: ["ávǫxtr", "ˈaːvɔkstr"],  // en.wiktionary via kaikki.org (Old Norse); Zoëga s.v. ávöxtr "ávǫxtr — fruit"; IPA: normalised orthography (á = aː, ǫ = ɔ, v as row vatn /vɑtn/) [verifier: kaikki: ávǫxtr 'fruit' confirmed, but Old Norse x = /ks/ (row: Saxland /ˈsɑkslɑnd/), so ˈaːvɔxtr → ˈaːvɔkstr]
+    cu: ["плодъ", "plodŭ"],  // en.wiktionary via kaikki.org (Old Church Slavonic) "плодъ — fruit"; IPA: row transliteration convention (ъ = ŭ, as хлѣбъ /xlæbŭ/)
+    ti: ["ፍረ", "fɨrɐ"],  // en.wiktionary via kaikki.org (Tigrinya) "ፍረ — fruit; kernel; outcome, result"; IPA: Ge'ez syllabary reading (6th order ፍ = fɨ, 1st order ረ = rɐ)
+    lus: ["thei", "tʰei"],  // en.wiktionary via kaikki.org (Mizo) "thei (noun) — fruit"; IPA: Mizo orthography th = tʰ, ei as row mei /mei/
+    bm: ["den", "den"],  // en.wiktionary via kaikki.org (Bambara) "den (noun) — child; fruit"; IPA: regular Bambara orthography, tone unmarked as in row ji /dʒi/
+    yua: ["ich", "itʃ"],  // en.wiktionary via kaikki.org (Yucatec Maya) "ich [ˈit͡ʃ] — eye; face; fruit"; IPA: dictionary IPA (genuine polysemy eye/face/fruit)
   }
 };

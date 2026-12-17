@@ -611,6 +611,14 @@ WORDS.flower = {
     mg: "plain",
     mi: "plain",
     crh: "cecek",
+    li: "blomo",
+    ar_jo: "plain",
+    ar_ps: "plain",
+    ar_lev: "plain",
+    zh_tang: "hua",
+    enm: "flos",
+    la_late: "flos",
+    el_koi: "plain",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1189,5 +1197,13 @@ WORDS.flower = {
     mg: ["voninkazo", "vuninˈkazu"],  // fr.wiktionary voninkazo (Malagasy); en.wiktionary 'flower' translation table (voninkazo) "'''voninkazo''' {{pron||mg}} # Fleur." https://fr.wiktionary.org/wiki/voninkazo; IPA: regular Malagasy orthography (o=/u/), penultimate stress for a non-weak ending (-zo), as row writes mihinana /miˈhinana
     mi: ["putiputi", "putiputi"],  // Te Aka Māori Dictionary (maoridictionary.co.nz) search 'flower'; en.wiktionary putiputi IPA "Te Aka: 'Ko ngā putiputi nei he roimata nō tātou… / These flowers were our tears…'; 'He maha ngā putiputi ka manahua i te awatea… / There are many flowers that open in the daytime'; Wiktionary /ˈputiputi/" https://maoridictionary.co.nz/search?keywords=flower; IPA: dictionary IPA (Wiktionary), stress mark dropped to match row (wai /wai)
     crh: ["çiçek", "tʃiˈtʃek"],  // en.wiktionary çiçek (Crimean Tatar), via kaikki.org "çiçek Crimean Tatar noun — 'flower', 'smallpox'" https://en.wiktionary.org/wiki/çiçek; IPA: regular Crimean Tatar Latin orthography with final stress, as row writes aşamaq /aʃaˈmaq, bermek /berˈmek
+    li: ["blom", "blɔm"],  // en.wiktionary blom (Limburgish); also in the en.wiktionary flower translation table (Limburgish: blom f) "IPA /blɔm/ … # flower (plant part)" https://en.wiktionary.org/wiki/blom; IPA: Wiktionary pronunciation section; row writes no stress (kop kɔp)
+    ar_jo: ["زهرة", "ˈzahra"],  // en.wiktionary زهرة, South Levantine Arabic section "ajp-IPA zahra <p:ˈzah.rˤɑ> … # flower" https://en.wiktionary.org/wiki/زهرة; IPA: Wiktionary phonemic zahra
+    ar_ps: ["زهرة", "ˈzahra"],  // en.wiktionary زهرة, South Levantine Arabic section "ajp-IPA zahra <p:ˈzah.rˤɑ> … # flower" https://en.wiktionary.org/wiki/زهرة; IPA: Wiktionary phonemic zahra
+    ar_lev: ["زهرة", "zahra"],  // en.wiktionary زهرة, South Levantine Arabic section "ajp-IPA zahra … # flower" https://en.wiktionary.org/wiki/زهرة; IPA: Wiktionary phonemic zahra; no stress mark in this row
+    zh_tang: ["花", "hwaɨ"],  // en.wiktionary Module:zh/data/ltc-pron/花 (曉麻二合 平) ""曉麻二合 平呼瓜"; BS: { "huā", "xwæ", "*qʷʰˤra", "flower (n.)" }" https://en.wiktionary.org/wiki/Module:zh/data/ltc-pron/花; IPA: Pulleyblank EMC from the Qieyun category 曉 x- + 麻二合 -waɨ, the row's notation (馬 maɨ, 沙 ʂaɨ, 茶 ɖaɨ, 牙 ŋaɨ) [verifier: Confirmed: 曉 initial, 麻 division II closed. But the row writes the 曉 initial as h, not x (火 hwa; 曉 too), and writes 麻 II as -aɨ (馬 maɨ), so the reading becomes ]
+    enm: ["flour", "fluːr"],  // en.wiktionary flour (Middle English), citing Kökeritz 1961 p. 20 "IPA /fluːr/ (ref Kökeritz:1961|20) … # A flower (often representing impermanence or beauty)" https://en.wiktionary.org/wiki/flour; IPA: Wiktionary pronunciation section with a cited reference
+    la_late: ["flos", "flos"],  // en.wiktionary flos (Latin) "flōs # flower, blossom" https://en.wiktionary.org/wiki/flos; IPA: flōs in the row's notation (no length mark, nasus ˈnasos)
+    el_koi: ["ἄνθος", "ˈantʰos"],  // en.wiktionary ἄνθος (Ancient Greek) "ἄνθος # flower; blossom; bloom" https://en.wiktionary.org/wiki/ἄνθος; IPA: Koine with aspirate θ = tʰ, as the row's κεφαλή kepʰaˈle̝, καθεύδειν kaˈtʰewdin
   }
 };

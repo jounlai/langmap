@@ -402,6 +402,12 @@ WORDS.round = {
     rm: "rotundus",
     ia: "rotundus",
     ar_eg: "plain",
+    lij: "rotundus",
+    mni: "plain",
+    quz: "plain",
+    quy: "plain",
+    tsg: "plain",
+    tyv: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -763,5 +769,11 @@ WORDS.round = {
     rm: ["radund", "raˈdund"],  // fr.wiktionary radund (Romanche) 'Rond'; en.wiktionary radund 'round' "radund — Rond. (fr); radund adj. round (en)"; IPA: regular Rumantsch Grischun orthography, row style (aua /awa/)
     ia: ["rotunde", "roˈtunde"],  // pl.wiktionary rotunde (interlingua) "rotunde — okrągły"; IPA: Interlingua orthography, penultimate stress as in row (matre /ˈmatre/)
     ar_eg: ["مدوّر", "miˈdawːaɾ"],  // Lisaan Masry Egyptian Arabic Dictionary, 'round' adj (qualities: shapes) "round adj ... mi dawwar midawwar مـِد َوّ َر m; midawwara f; midawwaryn pl" https://eu.lisaanmasry.org/online/search.php?language=EN&key=round&action=s; IPA: Lisaan Masry pronounced transliteration midawwar [verifier: Confirmed midawwar مـِد َوّ َر, with the Egyptian mi- vowelling. The row writes gemination as ː (ميّه /majːa/), so ww becomes wː]
+    lij: ["tóndo", "ˈtuŋdu"],  // en.wiktionary tóndo (Ligurian), via kaikki.org "tóndo (adj) — round. IPA /ˈtuŋdu/" https://en.wiktionary.org/wiki/tóndo; IPA: dictionary IPA
+    mni: ["ꯑꯀꯣꯏꯕ", "əkoibə"],  // en.wiktionary ꯑꯀꯣꯏꯕ (Manipuri), via kaikki.org "ꯑꯀꯣꯏꯕ (adj) — round, circular. [ɐkoibɐ]" https://en.wiktionary.org/wiki/ꯑꯀꯣꯏꯕ; IPA: dictionary phonetic transcription, in the row's ə style
+    quz: ["muyu", "ˈmuju"],  // en.wiktionary muyu (Quechua), via kaikki.org "muyu (adj) — round" https://en.wiktionary.org/wiki/muyu; IPA: regular orthography, penultimate stress
+    quy: ["muyu", "muju"],  // en.wiktionary muyu (Quechua), via kaikki.org "muyu (adj) — round" https://en.wiktionary.org/wiki/muyu; IPA: regular orthography, in the row's unstressed style
+    tsg: ["tibulung", "tibuˈluŋ"],  // en.wiktionary tibulung (Tausug), via kaikki.org "tibulung (adj) — circular; round; spherical. IPA /tibuluŋ/ [t̪ɪ.βʊˈluŋ]" https://en.wiktionary.org/wiki/tibulung; IPA: dictionary IPA with the stress shown in its phonetic form (row style: marayaw /maraˈjaw/)
+    tyv: ["тырыкы", "tʰɯrɯˈqɯ"],  // en.wiktionary тырыкы (Tuvan); en 'round' translation table (also борбак) "тырыкы (adj) — circular, round. IPA /tʰɯ.rɯˈqɯ/" IPA: dictionary IPA
   }
 };

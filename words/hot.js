@@ -405,6 +405,21 @@ WORDS.hot = {
     mi: "plain",
     to: "plain",
     bzg: "plain",
+    el_grc: "plain",
+    el_koi: "plain",
+    cu: "plain",
+    hy_grab: "plain",
+    goh: "haitaz",
+    fa_clas: "garmah",
+    sco: "haitaz",
+    li: "haitaz",
+    co: "calidus",
+    ar_ps: "plain",
+    ar_jo: "plain",
+    tyv: "isig",
+    gag: "isig",
+    nap: "calidus",
+    bho: "garmah",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -777,5 +792,20 @@ WORDS.hot = {
     mi: ["wera", "weɾa"],  // Te Aka Māori Dictionary (maoridictionary.co.nz), entry wera "wera (stative) 'be hot'; (verb) 'to burn'; (noun) 'heat'" https://maoridictionary.co.nz/search?keywords=wera; IPA: Māori orthography is phonemic; r = /ɾ/ as in the row (miraka /miɾaka/)
     to: ["vela", "vela"],  // English Wiktionary 'vela' (Tongan); translation table of 'hot' (having a high temperature) "Tongan: vela, adjective 1. hot" https://en.wiktionary.org/wiki/vela; IPA: Tongan orthography is phonemic; the row writes IPA = spelling (vai /vai/, lelei /lelei/)
     bzg: ["matadach", "matadatʃ"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog), in the M section between Matacha and Matadicho "[Mata]dach, mi, ma, atadacha, hot. Patadach, trans. to heat. Matadach o baron, the southern monsoon. ... Atadacha warming" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rule: ch = /tʃ/ (chau /tʃau/, macha /matʃa/). The ma- headword follows the row's adjective style (makosum 'black'). The OCR clipped the start of the headword; its alphabetical place fixes it as Matadach.
+    el_grc: ["θερμός", "tʰermós"],  // en.Wiktionary θερμός (Ancient Greek) + IE-CoR Greek: Ancient HOT "θερμός: warm, hot, boiling, glowing; IPA /tʰer.mós/ (5th BCE Attic). IE-CoR: thermós [tʰe̞rmó̞s], θερμός, θερμή, θερμόν" https://en.wiktionary.org/wiki/θερμός; IPA: Wiktionary grc-IPA, Attic
+    el_koi: ["θερμός", "tʰerˈmos"],  // en.Wiktionary θερμός (Ancient Greek), pronunciation by period "1st CE Egyptian IPA /tʰerˈmos/; sense 'warm, hot, boiling'" https://en.wiktionary.org/wiki/θερμός; IPA: Wiktionary grc-IPA 1st CE (Koine) line; row uses tʰ/kʰ/pʰ like ψυχρός psyˈkʰros
+    cu: ["топлъ", "toplŭ"],  // en.Wiktionary топлъ (Old Church Slavonic) + IE-CoR Old Church Slavonic HOT toplŭ [tɔplʊ̆] "топлъ: warm; hot. IE-CoR: 'There was possibly a dialectal variant тєплъ'"; IPA: IE-CoR phonemic form, written in the row's jer convention (огнь oɡnĭ, великъ velikŭ)
+    hy_grab: ["տաք", "takʰ"],  // en.Wiktionary տաք (Old Armenian) "տաք: warm, hot"; IPA: Classical Armenian regular letter values (տ t, ք kʰ) as the row uses (չիղջ tʃʰiʁdʒ)
+    goh: ["heiz", "heis"],  // en.Wiktionary heiz (Old High German) "heiz: hot; IPA /hei̯s/"; IPA: Wiktionary IPA, diphthong written as row (bein bein)
+    fa_clas: ["گرم", "garm"],  // en.Wiktionary گرم (Persian), Classical reading; Steingass "گرم: warm, hot; fa-IPA garm (from Middle Persian glm garm)"; IPA: Wiktionary fa-IPA Classical Persian reading
+    sco: ["het", "hɛt"],  // Dictionaries of the Scots Language, SND 'Het adj.' "HET, adjective. Also hett ... hoat. [Scots hɛt, hæt; het; Caithness heit; hot] 1. Used as adj. and adv. in all senses of English hot" https://dsl.ac.uk/entry/snd/het; IPA: DSL pronunciation bracket
+    li: ["heit", "hɛi̯t"],  // li.wiktionary heit (Algemein Gesjreve Limburgs; Mofers lemma after Bakkes, Mofers Waordebook 2007) "heit (Nederlands: heet) /hɛ́i̯t/ — # hieël werm; # branjendj van smaak"; IPA: li.wiktionary Mofers IPA, tone mark dropped as the row writes no tones
+    co: ["caldu", "ˈkaldu"],  // fr.wiktionary caldu (corse) "caldu {{pron|ˈkal.du|co}} — Chaud." https://fr.wiktionary.org/wiki/caldu; IPA: fr.wiktionary pron
+    ar_ps: ["سخن", "sˤʊxn"],  // en.Wiktionary سخن (South Levantine Arabic) "suḵn /ˈsˤʊ.x(ʊ)n/: hot, warm (of things)"; IPA: Wiktionary ajp-IPA
+    ar_jo: ["سخن", "sˤʊxn"],  // en.Wiktionary سخن (South Levantine Arabic, covering Jordan and Palestine) "suḵn /ˈsˤʊ.x(ʊ)n/: hot, warm (of things)"; IPA: Wiktionary ajp-IPA
+    tyv: ["изиг", "ɪˈzɪɣ"],  // en.Wiktionary изиг (Tuvan) "изиг: heat; warm, hot; IPA /ɪˈzɪɣ/"; IPA: Wiktionary IPA
+    gag: ["sıcak", "sɨˈdʒak"],  // en.Wiktionary sıcak (Gagauz) "sıcak: warm; hot; IPA /sɨˈd͡ʒɑk/"; IPA: Wiktionary IPA, row style (ateş aˈteʃ)
+    nap: ["cavero", "ˈkavərə"],  // IE-CoR Neapolitan HOT (only source found) "Neapolitan | hot | cavero | ˈkavəɾə"; IPA: IE-CoR phonemic form; row writes r for ɾ
+    bho: ["गरम", "ɡərəm"],  // IE-CoR Bhojpuri HOT; same word as Hindi/Marathi गरम "Bhojpuri | hot | garam | ɡəɾəm | गरम"; IPA: IE-CoR phonemic form; row writes r
   }
 };

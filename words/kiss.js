@@ -637,6 +637,7 @@ WORDS.kiss = {
     nan_te: "plain",
     hak_tw: "plain",
     zh_cd: "mouth",
+    sco: "sound",
   },
 
   routes: {
@@ -657,6 +658,7 @@ WORDS.kiss = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        sco: "kus",
         zh_cd: "plain",
         hak_tw: "tsim",
         nan_te: "tsim",
@@ -1782,5 +1784,6 @@ WORDS.kiss = {
     nan_te: ["唚", "tsim˧˧"],  // Wiktionary 唚 'to kiss' (Teochew) "唚 to kiss; Teochew Peng'im zim1, POJ tsim, /t͡sim³³/"; IPA: Wiktionary Teochew IPA
     hak_tw: ["唚", "tsim˨˦"],  // Wiktionary 唚 'to kiss' (Sixian, Miaoli) "唚 to kiss; Sixian Phak-fa-su chîm /t͡sim²⁴/"; IPA: Wiktionary Sixian IPA
     zh_cd: ["亲嘴", "tɕʰin˥˥ tsuei˥˧"],  // Wiktionary 親嘴 (Chengdu Sichuanese) "親嘴 to kiss (on the lips) (colloquial); Chengdu qin1 zui3 /t͡ɕʰin⁵⁵ t͡suei⁵³/"; IPA: Wiktionary Chengdu IPA
+    sco: ["kiss", "kɪs"],  // Dictionaries of the Scots Language, SND 'KISS, verb 2; noun'; DOST 'kis' "KISS, verb 2; noun. Scots usages … 'it being the general rule that every lad should kiss his partner' (Moray 1836)" https://dsl.ac.uk/entry/snd/kiss_v2_n; IPA: Row's short i = /ɪ/ (spit /spɪt/, drink /drɪŋk/)
   },
 };

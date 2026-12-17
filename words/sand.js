@@ -604,6 +604,15 @@ WORDS.sand = {
     kaw: "qenay",
     xng: "elesun",
     pap: "samdaz",
+    io: "sabulum",
+    lb: "samdaz",
+    hak_hl: "sha",
+    rar: "qenay",
+    pi_edu: "valuka",
+    min: "pasir",
+    bbc: "plain",
+    bm: "plain",
+    wo: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1181,5 +1190,14 @@ WORDS.sand = {
     kaw: ["ꦲꦼꦤꦶ", "həni"],  // en.wiktionary via kaikki.org Old Javanese dump "hĕni (noun): sand. From Proto-Malayo-Polynesian *qenay" https://en.wiktionary.org/wiki/hĕni; IPA: ĕ = /ə/; initial h kept as in the row's ꦲꦔꦶꦤ꧀ /haŋin/ and ꦲꦸꦭꦸ /hulu/
     xng: ["ᠡᠯᠡᠰᠦᠨ", "elesyn"],  // Nugteren 2011, Mongolic Phonology and the Qinghai-Gansu Languages (LOT 289), Comparative Supplement s.v. *elesün "*elesün 'sand'. Cf. *kumag ~ *kumakï 'sand' (not listed). MMo SH elet (pl) H43, HY elesün M53, Muq---. WM elesü(n) L306b." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: HY elesün, with ü as y as in the row's other cells (ᠰᠦᠨ /syn, ᠲᠡᠮᠦᠷ /temyr).
     pap: ["santu", "santu"],  // Wiktionary santu (Papiamentu) "santu — Etymology 1: from Dutch zand. Noun: sand" https://en.wiktionary.org/wiki/santu; IPA: Regular Papiamentu spelling, as the row writes kandela /kandela
+    io: ["sablo", "ˈsablo"],  // io.wiktionary 'sablo' "Substanco pulveratra, produktita da la desagregeso di la roki silikoza … en: sand; fr: sable" https://io.wiktionary.org/wiki/sablo; IPA: regular orthography, penultimate stress (row: matro /ˈmatro/)
+    lb: ["Sand", "zɑnt"],  // Wiktionary 'Sand' (Luxembourgish), citing Lëtzebuerger Online Dictionnaire "Pronunciation IPA: /zɑnt/ … Noun Sand m (uncountable) sand" https://en.wiktionary.org/wiki/Sand#Luxembourgish; IPA: Wiktionary pronunciation section
+    hak_hl: ["沙仔", "sa˥˧ ɤ˥˥"],  // 教育部臺灣客家語常用詞辭典 (via moedict /h/沙仔) "沙仔 海⃞sa⁵³er⁵⁵ — 細小的石粒。" https://www.moedict.tw/h/沙仔; IPA: dictionary Hailu (海陸) reading; 仔 er55 rendered ɤ˥˥ as in row (星仔 siaŋ˥˧ ɤ˥˥)
+    rar: ["one", "one"],  // POLLEX entry *qone (citing Buse, Rarotongan dictionary) "Rarotongan | One | Soil, earth, sand | (Bse)" https://pollex.eva.mpg.de/entry/qone/; IPA: regular Cook Islands Māori orthography (row: vai /vai/). Note: same word as the row's earth cell (genuine polysemy)
+    pi_edu: ["vālukā", "vaːlukaː"],  // PTS Pali-English Dictionary p.610 (DSAL) "Vālukā (f.) [cp. Vedic & Epic Sk. vālukā] sand." https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vālukā&searchhws=yes; IPA: regular Pali romanisation, ā=/aː/ (row: mātā /maːtaː/)
+    min: ["pasia", "pasia"],  // Wiktionary 'pasia', citing Kamus Minangkabau–Indonesia (Pusat Pembinaan dan Pengembangan Bahasa, 1985) "Inherited from Proto-Malayic *pasir … Noun pasia: sand" https://en.wiktionary.org/wiki/pasia; IPA: regular Minangkabau orthography (row: aia /aia/)
+    bbc: ["horsik", "horsik"],  // Wiktionary 'horsik', citing Warneck 1906 Tobabataksch-Deutsches Wörterbuch p.96 "Toba Batak Noun horsik: sand" https://en.wiktionary.org/wiki/horsik; IPA: regular Toba Batak orthography (row: aek /aek/)
+    bm: ["cɛncɛn", "tʃɛntʃɛn"],  // Wiktionary 'cɛncɛn', citing Diarra, Lexique bambara-français-anglais (2010) "Bambara Noun cɛncɛn: sand. Derived terms bacɛncɛn, cɛncɛnkulu …" https://en.wiktionary.org/wiki/cɛncɛn; IPA: regular Bambara orthography c=/tʃ/ (row: ji /dʒi/), tones unmarked as row
+    wo: ["suuf", "suːf"],  // Wiktionary 'suuf' (Wolof) "Noun suuf (definite form suuf si): sand" https://en.wiktionary.org/wiki/suuf; IPA: regular Wolof orthography uu=/uː/ (row: muus /muːs/). Note: same word as row's earth cell (soil/sand polysemy)
   }
 };

@@ -595,6 +595,15 @@ WORDS.root = {
     sd: "plain",
     ohu: "plain",
     myz: "surs",
+    la_late: "wrehds",
+    wo: "plain",
+    zh_sc: "gen",
+    hsn: "gen",
+    mnp: "gen",
+    tlh: "plain",
+    fj: "wakar",
+    mrw: "plain",
+    pam: "ramec",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1160,5 +1169,14 @@ WORDS.root = {
     sd: ["پاڙ", "paːɽə"],  // English Wiktionary 'پاڙ' (Sindhi), citing Baloch, Jāmiʻ Sindhī lughāt "پاڙ (f), vocalised پاڙَ, Devanagari पाड़ — # root" https://en.wiktionary.org/wiki/پاڙ; IPA: Sindhi spelling پ-ا-ڙ read as the row reads it (پاڻي /paːɳiː/); Devanagari पाड़ agrees [verifier: Entry gives 'root' (f.), with the vowelled form پاڙَ and Devanagari पाड़. The row writes Sindhi final short vowels (سج /sɪdʒʊ/, برف /bərfə/), and the source mar]
     ohu: ["gyökér", "ɟøkeːr"],  // UESz, entry gyökér, uesz-GY.pdf "gyökér A: ... 1372 u./ gekereben, gewkereknek (JókK. 5, 29); 1395 k. gÿker (BesztSzj. 419.) ... J: ... 2. 1372 u./ 'növénynek a földben szétágazó része | Wurzel einer Pflanze' # (JókK. 29)" https://uesz.nytud.hu/files/uesz-GY.pdf; IPA: Regular Hungarian orthography (gy=/ɟ/, ö=/ø/, é=/eː/), as in the row's hegy /hɛɟ/ and zöld /zøld/. The plant-root sense is attested in 1372.
     myz: ["ࡔࡉࡓࡔࡀ", "ʃirʃa"],  // Comprehensive Aramaic Lexicon (CAL), entry šrš, šršˀ n.m. 'root' "šrš, šršˀ (šreš, šeršā) n.m. root / 1 root / Common (except: OA, OfA) ... § Form & Usage: LJLA abs. שריש ; Mand. širša, šarša ... Page refs.: Drower/Macuch: 463b, 446a" https://cal.huc.edu/oneentry.php?lemma=%24r%24%20N&cits=all; IPA: CAL gives the Mandaic form širša, and the sense 'root' is tagged Common Aramaic, which includes Mandaic. It is written letter for letter in Mandaic script (š ࡔ, i ࡉ, r ࡓ, š ࡔ, final a ࡀ), the same way the row writes talga as ࡕࡀࡋࡂࡀ. IPA follows that transliteration (š=/ʃ/). CAL also lists a variant šarša.
+    la_late: ["radix", "ˈradiks"],  // Wiktionary Latin 'radix' (rādīx); Lewis & Short s.v. radix "rādīx f (third declension) # root (of a plant) # radish …" https://en.wiktionary.org/wiki/radix; IPA: regular spelling; long ī kept as i (the row writes short i as e: cinis /ˈkines/); x = ks as in rex /reks/
+    wo: ["reen", "reːn"],  // fr.wiktionary, Wolof entry 'reen' (with audio Wo-reen.ogg) "Wolof, nom: reen — La racine." https://fr.wiktionary.org/wiki/reen; IPA: regular Wolof spelling: ee = /eː/ (the row's ree /reː/ 'laugh')
+    zh_sc: ["根", "kən˥"],  // zh.wiktionary / en.wiktionary 根, Chengdu (Sichuanese) reading "(成都話) 國際音標: /kən⁵⁵/" https://zh.wiktionary.org/wiki/根; IPA: dictionary IPA /kən⁵⁵/; the row writes Chengdu tone 55 as ˥ (书 su˥, 鸡 tɕi˥)
+    hsn: ["根", "kən˧˧"],  // zh.wiktionary 根, Changsha Xiang reading "(長沙話) 國際音標: /kən³³/" https://zh.wiktionary.org/wiki/根; IPA: dictionary IPA, tone letters as in the row (书 ɕy˧˧)
+    mnp: ["根", "kyiŋ˥˦"],  // zh.wiktionary / en.wiktionary 根, Jian'ou (Northern Min) reading "(建甌話) 國際音標: /kyiŋ⁵⁴/" https://zh.wiktionary.org/wiki/根; IPA: dictionary IPA, tone 54 as in the row (乌 u˥˦)
+    tlh: ["'oQqar", "ʔoqχqʰɑr"],  // Okrand, Klingon for the Galactic Traveler (KGT), via the boQwI' dictionary data (mem-24-o.xml) "'oQqar | root, tuber | [1] {KGT}" https://github.com/De7vID/klingon-assistant-data; IPA: regular romanization in the row's style: ' = ʔ, Q = qχ (QIm /qχɪm/), q = qʰ, a = ɑ
+    fj: ["waka", "waka"],  // Wiktionary, Fijian entry 'waka' "Noun waka-na — # (anatomy, botany) root (part of a plant). ex. Na waka ni kau e titobu sobu ena qele. 'The root of the tree grows down in the soil.'" https://en.wiktionary.org/wiki/waka; IPA: regular Fijian spelling, with no special letters (as in tina /tina/)
+    mrw: ["bekaw", "bəkaw"],  // Wiktionary, Maranao entry 'bekaw' "Maranao, Noun: bekaw — # root" https://en.wiktionary.org/wiki/bekaw; IPA: Maranao spelling e = ə, as the row writes it (bedong /bədoŋ/, kekeb /kəkəb/)
+    pam: ["yamut", "jəˈmut"],  // Wiktionary, Kapampangan entry 'yamut' (from Proto-Philippine *ʀamut) "Pronunciation IPA: /jəˈmut/ [jəˈmʊt]; Hyphenation ya‧mut; Noun yamut — root" https://en.wiktionary.org/wiki/yamut; IPA: dictionary IPA, phonemic form
   }
 };

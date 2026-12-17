@@ -585,6 +585,13 @@ WORDS.grass = {
     liv: "plain",
     ps: "plain",
     mi: "plain",
+    el_koi: "plain",
+    fa_clas: "plain",
+    la_late: "herba",
+    li: "grasaz",
+    pnb: "ghasa",
+    ab: "plain",
+    ks: "ghasa",
   },
   family2: {
     pt: "plain",
@@ -1140,5 +1147,12 @@ WORDS.grass = {
     liv: ["āina", "ˈɑːinɑ"],  // Wiktionary āina (Livonian), citing the Livonian–Estonian–Latvian dictionary (LEL) "āina — from Proto-Finnic *haina. Noun: hay; grass; (chiefly plural) medicine, drug" https://en.wiktionary.org/wiki/āina; IPA: Phonemic Livonian spelling (ā=ɑː, a=ɑ), as the row writes jemā /ˈjɛmɑː
     ps: ["واښه", "wɑʂə"],  // Wiktionary واښه (Pashto) "واښه (wāx̌a) — Noun m-pl: grass. 'غوا په پټي کې واښه خوري — The cow eats grass in the field.'" https://en.wiktionary.org/wiki/واښه; IPA: Wiktionary transliteration wāx̌a, using the row's rules: ښ=ʂ (ښه ʂə, ښکر ʂkar), ā=ɑ, final ه=ə [verifier: Confirmed: the noun m-pl wāx̌a is glossed 'grass' and has a usage example. The row rules (ښ=ʂ, ā=ɑ, masculine-plural ه=ə as in اوبه obə) support wɑʂə. No source]
     mi: ["tarutaru", "taɾutaɾu"],  // Te Aka Māori Dictionary (maoridictionary.co.nz), tarutaru "tarutaru 1. (noun) grass, weeds, small vegetation … 'I saw the sheep and the goats being fed with good grass' (KO 15/3/1883:7)" https://maoridictionary.co.nz/search?keywords=tarutaru; IPA: Regular Māori spelling, r=ɾ as the row writes it (wakarere wakaɾeɾe)
+    el_koi: ["χόρτος", "ˈkʰortos"],  // en.Wiktionary χόρτος (Ancient Greek); New Testament usage (Mt 6:30 τὸν χόρτον τοῦ ἀγροῦ, Jn 6:10 ἦν δὲ χόρτος πολύς) "χόρτος: feeding place, pasture; fodder, hay, grass; 1st CE Egyptian /ˈkʰor.tos/" https://en.wiktionary.org/wiki/χόρτος; IPA: Wiktionary grc-IPA 1st CE line
+    fa_clas: ["گیاه", "ɡijaːh"],  // en.Wiktionary گیاه (Persian) "گیاه: grass; from Middle Persian gyʾh giyāh 'grass'; fa-IPA ɡiyāh"; IPA: Wiktionary fa-IPA Classical reading (ā = aː, y = j)
+    la_late: ["herba", "ˈɛrba"],  // en.Wiktionary herba (Latin); Vulgate Gen 1:11 'germinet terra herbam virentem' "herba: grass, herbage; herb"; IPA: row's Late Latin rules (silent h, stressed short e → ɛ as terrae ˈtɛrre)
+    li: ["graas", "ɣraːs"],  // li.wiktionary graas (AGL; Mofers lemma) "graas (Nederlands: gras) /ɣrá:s/ — Gramineae of Poaceae ...; 'n bestumdje klóch saorte det wuuert gebroek inne häöf, oppe veljer"; IPA: li.wiktionary Mofers IPA, tone mark dropped
+    pnb: ["گھاہ", "kàː"],  // en.Wiktionary گھاہ (Punjabi, Shahmukhi) / ਘਾਹ "گھاہ: grass; fodder; Phonetic: kā̀ /käː˩/"; IPA: Wiktionary IPA, tone written with accent as row (سواہ sʊáː, گھنڈی kə̀ɳɖiː)
+    ab: ["аҳаскьын", "aħaskʼʲən"],  // en.Wiktionary аҳаскьын (Abkhaz) "аҳаскьын [aħaskʼʲən]: grass"; IPA: Wiktionary IPA
+    ks: ["گاسہ", "ɡaːsɨ"],  // IE-CoR Kashmiri GRASS (only source found) "Kashmiri | grass | gaasə | ɡɑːsɨ | گاسہ"; IPA: IE-CoR phonemic form; row writes aː (آب aːb)
   }
 };

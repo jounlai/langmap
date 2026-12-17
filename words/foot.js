@@ -1241,6 +1241,7 @@ WORDS.foot = {
     mwk: "leg+foot",
     osc: "distinct",
     egy_dem: "distinct",
+    auj: "leg+foot",
   },
   routes: {
     "distinct": {"color": "#2563eb", "emoji": "🦶", "en": "a word of its own", "ja": "足だけの語", "ko": "발만의 낱말", "zh": "脚有专词", "yue": "腳有專詞", "vi": "có từ riêng", "th": "มีคำเฉพาะ", "id": "punya kata sendiri", "hi": "अपना अलग शब्द", "de": "eigenes Wort", "fr": "un mot à lui", "it": "una parola propria", "es": "palabra propia", "pt": "palavra própria", "ru": "своё слово", "uk": "власне слово", "ar": "كلمة خاصة به", "he": "מילה משלה", "sw": "neno lake lenyewe"},
@@ -2443,5 +2444,6 @@ WORDS.foot = {
     mwk: ["sin", "sin"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     osc: ["pedú", "pedo"],  // IE-CoR, Oscan 'foot' "osc foot | pedú | Native script: pedú (A.pl.? CA B 30)" https://iecor.clld.org/; IPA: Oscan-alphabet ú = /o/, as in the row's trííbúm /triːbom/. IE-CoR itself marks the case as uncertain
     egy_dem: ["rt", "rat"],  // en.wiktionary, Egyptian rd (Descendants section) "rd: foot, leg ... Descendants: Demotic rt → Coptic ⲣⲁⲧ⸗ (Sahidic, Bohairic)" https://en.wiktionary.org/wiki/rd; IPA: vowels taken from the Coptic descendant ⲣⲁⲧ, the same method the row uses (ḏr.t /toːre/ from ⲧⲱⲣⲉ)
+    auj: ["aṭàr", "aˈtˤar"],  // Wiktionary Appendix:Awjila Swadesh list (Swadesh list auto for auj, after van Putten 2014, A Grammar of Awjila Berber) "80 | foot | aṭàr (in the same list: 150 water imìn, 167 fire afìw, 42 mother mmá, which are the row's existing forms)" https://en.wiktionary.org/wiki/Appendix:Awjila_Swadesh_list; IPA: The row's convention: a grave accent marks stress (imìn /iˈmin) and ṭ is the pharyngealized emphatic /tˤ/.
   },
 };

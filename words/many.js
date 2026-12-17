@@ -452,6 +452,15 @@ WORDS.many = {
     su: "plain",
     csb: "plain",
     bo: "plain",
+    mnc: "plain",
+    la_late: "multus",
+    mdf: "plain",
+    koi: "plain",
+    kab: "plain",
+    kea: "plain",
+    ar_ma: "plain",
+    tzo: "plain",
+    goh: "managaz",
   },
   family2: {
     yi: "polhus",
@@ -876,5 +885,14 @@ WORDS.many = {
     su: ["loba", "loba"],  // en.wiktionary loba (Sundanese) "loba # many; much" https://en.wiktionary.org/wiki/loba; IPA: regular Sundanese orthography (row cai /tʃai, dahar /dahar)
     csb: ["wiele", "ˈvjɛlɛ"],  // en.wiktionary wiele (Kashubian) "wiele numeral (comparative wiãcy, superlative nôwiãcy): many, much + gen." https://en.wiktionary.org/wiki/wiele; IPA: regular Kashubian orthography; w=/v/, ie=/jɛ/ as row big wiôldżi /ˈvjɞldʒi
     bo: ["མང་པོ", "maŋpo˩˧"],  // en.wiktionary མང་པོ (Tibetan), Lhasa /maŋ˩˨.poˑ/ "མང་པོ adjective: many, much — Lhasa /maŋ˩˨.poˑ/" https://en.wiktionary.org/wiki/མང་པོ; IPA: Wiktionary Lhasa IPA (low tone); tone letters normalised to the row's low-register ˩˧ and པོ po˥ as in row big ཆེན་པོ /tɕʰẽ˥po˥ [verifier: Word confirmed ('many, much'). The source gives a low tone, and the row puts one tone letter at the end of the word (ama˥, and other -po words written naʔpo˩˧, ]
+    mnc: ["ᠯᠠᠪᡩᡠ", "labdu"],  // en.wiktionary ᠯᠠᠪᡩᡠ (Manchu) "Adjective: many; much; a lot of. Antonym ᡴᠣᠮᠰᠣ few" https://en.wiktionary.org/wiki/ᠯᠠᠪᡩᡠ; IPA: the row's transliteration-as-IPA convention (labdu)
+    la_late: ["multi", "ˈmolti"],  // Lewis & Short s.v. multus; en.wiktionary many translations (Latin multi) "multus, a, um: much, many (plural multi, many)" https://www.perseus.tufts.edu/hopper/text?doc=multus; IPA: the row's Late Latin merger of short u into o, as in ursus /ˈorsos/
+    mdf: ["лама", "ˈlama"],  // ru.wiktionary лама (Moksha) "{{прил Значение: многий, многие; множественный; лама кизонь, лама шинь" IPA: stress mark in the source (ла́ма); regular Cyrillic reading
+    koi: ["уна", "una"],  // en.wiktionary уна (Komi-Permyak), from Proto-Uralic *enä "==Komi-Permyak== Adjective: many" IPA: regular Komi Cyrillic reading
+    kab: ["aṭas", "atˤas"],  // en.wiktionary aṭas (Kabyle), citing Dallet 1982 "Adverb: a lot, very, many. Aṭas i iruḥen aseggʷas-a uzemmur. 'This year, many olives were lost.'" https://en.wiktionary.org/wiki/aṭas; IPA: kab-IPA template; ṭ = pharyngealised /tˤ/
+    kea: ["txeu", "tʃew"],  // en.wiktionary txeu (Kabuverdianu), alt. tcheu, from Portuguese cheio "Adverb: a lot, many" https://en.wiktionary.org/wiki/txeu; IPA: regular ALUPEC spelling (tx = /tʃ/)
+    ar_ma: ["بزاف", "bizzaːf"],  // en.wiktionary بزاف (Moroccan Arabic), alt. spelling of بالزاف "{{ary-adv|tr=bizzāf}}" https://en.wiktionary.org/wiki/بزاف; IPA: source transliteration bizzāf, with long vowels written ː as in the row's كبير kbiːr
+    tzo: ["ep", "ʔep"],  // en.wiktionary ep (Tzotzil), citing Laughlin 1975 (ˀep); IPA /ʔɛpʰ/ "IPA /ʔɛpʰ/; Adjective: many" https://en.wiktionary.org/wiki/ep; IPA: IPA given in the source [verifier: en.wiktionary ep (Tzotzil, Laughlin 1975): 'many', confirmed. The row writes word-initial ʔ (u ʔu, ikʼ ʔikʼ) but uses plain e and never marks final aspiration (]
+    goh: ["manag", "ˈmanaɡ"],  // en.wiktionary manag (Old High German), alt. manac; cf. Köbler, Althochdeutsches Wörterbuch "From Proto-West Germanic *manag. Determiner: many" https://en.wiktionary.org/wiki/manag; IPA: normalized OHG reading in the row's style (muoter /ˈmuotɛr/)
   }
 };

@@ -561,6 +561,16 @@ WORDS.skin = {
     vep: "plain",
     sd: "plain",
     bzg: "plain",
+    lb: "kewhtis",
+    li: "kewhtis",
+    io: "pel",
+    kok: "plain",
+    tyv: "plain",
+    krl: "plain",
+    stq: "kewhtis",
+    sga: "plain",
+    tsg: "plain",
+    mrw: "plain",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1087,5 +1097,15 @@ WORDS.skin = {
     vep: ["nahk", "nahk"],  // en.wiktionary nahk (Veps) "nahk … skin; leather; (animal) skin, hide; from Proto-Finnic *nahka" https://en.wiktionary.org/wiki/nahk; IPA: regular Veps spelling, as in the row (vezi ˈvezi)
     sd: ["کل", "kʰələ"],  // en.wiktionary کل (Sindhi), refs Mewaram, Baloch "کَلَ khala f … (anatomy) skin; (botany) bark" https://en.wiktionary.org/wiki/کل; IPA: Wiktionary IPA [kʰələ]
     bzg: ["bog", "boɡ"],  // Happart's Favorlang Vocabulary (1650), tr. W.H. Medhurst, in W. Campbell, The Articles of Christian Instruction in Favorlang-Formosan (1896), s.v. bog; also ABVD Babuza Ts82 (Tsuchida 1982) 'skin' bog/bogh, source (7) "bog, or bogh, the body ; the skin of a man or beast before it is stripped off; also the outer bark or shell of anything" https://archive.org/download/cu31924026424675/cu31924026424675_djvu.txt; IPA: The row's Dutch-era Favorlang spelling read letter for letter (o=/o/, g=/ɡ/), as the row already does with to /to/ and bato /bato/. 'bogh' is a spelling variant.
+    lb: ["Haut", "hæʊ̯t"],  // en.wiktionary via kaikki.org (Luxembourgish) "Haut /hæu̯t/ [hæˑʊ̯t] — skin"; IPA: dictionary IPA
+    li: ["Huut", "huːt"],  // en.wiktionary via kaikki.org (Limburgish) "Huut /huːt/ — skin, hide of a person or animal"; IPA: dictionary IPA
+    io: ["pelo", "ˈpelo"],  // en.wiktionary via kaikki.org (Ido) "pelo — skin"; IPA: regular Ido orthography, penultimate stress as in row aquo /ˈakwo/
+    kok: ["कात", "kaːt"],  // en.wiktionary via kaikki.org (Konkani) "कात [kɑːt] — skin"; IPA: dictionary IPA, aː per row style
+    tyv: ["кеш", "keʃ"],  // en.wiktionary via kaikki.org (Tuvan) "кеш /keʃ/ — skin"; IPA: dictionary IPA
+    krl: ["hibie", "ˈhibie̯"],  // en.wiktionary via kaikki.org (Karelian) "hibie /ˈhibie̯/ — skin"; IPA: dictionary IPA
+    stq: ["Häid", "hɛɪ̯d"],  // en.wiktionary via kaikki.org (Saterland Frisian) "Häid /hɛɪ̯d/ — skin"; IPA: dictionary IPA
+    sga: ["cnes", "ˈkʲnʲes"],  // en.wiktionary via kaikki.org (Old Irish); eDIL s.v. cnes "cnes /ˈkʲnʲes/ — skin, surface; body, flesh"; IPA: dictionary IPA (reconstructed Old Irish phonology as in row)
+    tsg: ["pais", "paˈʔis"],  // en.wiktionary via kaikki.org (Tausug) "pais /paʔis/ [paˈʔis] — skin; rind"; IPA: dictionary IPA
+    mrw: ["panit", "panit"],  // en.wiktionary via kaikki.org (Maranao) "panit — skin"; IPA: regular Maranao orthography as in row apoy /apoj/
   }
 };

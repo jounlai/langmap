@@ -591,6 +591,12 @@ WORDS.child = {
     udm: "plain",
     zh_cd: "plain",
     ohu: "plain",
+    lb: "kintha",
+    nds: "kintha",
+    co: "plain",
+    ar_ps: "plain",
+    tlh: "plain",
+    io: "infans",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1156,5 +1162,11 @@ WORDS.child = {
     udm: ["пинал", "piˈnal"],  // Wiktionary Udmurt пинал (udm-IPA [piˈnäl]) "пинал pinal noun: child; IPA [piˈnäl]"; IPA: Wiktionary IPA, row style without stress (мумы mumɨ) [verifier: Wiktionary Udmurt пинал 'child' renders [piˈnäl]. The row stresses nouns as well as verbs (чупан tɕuˈpan), so keep the stress the source states.]
     zh_cd: ["娃儿", "ua˨˩ ɚ˥˥"],  // Wiktionary 娃兒 (Chengdu Sichuanese reading) "娃兒 erhua form of 娃 'child; baby'; Chengdu wa2 er2-1 /ua²¹ ɚ²¹⁻⁵⁵/"; IPA: Wiktionary Chengdu Sinological IPA (sandhi value)
     ohu: ["gyermek", "ɟɛrmɛk"],  // Szarvas & Simonyi, NySz I, s.v. GYERMEK (archive.org magyarnyelvtrt01szaruoft) "GYERMEK (germök TelC. ... gyermók ÉrdyC.): 1) puer C. MA. kind PPB. ... Germekek es neppek kezdenek (EhrC. 57). Menietec es kerdezkeggetec zerelmest a gérmecről (MünchC. 16). ... Az en gyermekem kezwenben fekzyk: puer me" https://archive.org/details/magyarnyelvtrt01szaruoft; IPA: Attested in the Müncheni kódex (1466) and other pre-1526 codices with the sense 'kind/puer'. Row convention: gy=/ɟ/, e=/ɛ/ (hegy hɛɟ).
+    lb: ["Kand", "kɑnt"],  // Wiktionary (Luxembourgish entry 'Kand', citing LOD) "Kand — IPA [kɑnt] — Noun, pl. Kanner — # child" https://en.wiktionary.org/wiki/Kand; IPA: dictionary IPA [kɑnt]
+    nds: ["Kind", "kɪnt"],  // Wiktionary (Low German entry 'Kind') "Low German Kind, IPA /kɪnt/; pl. Kinner or Kinder (various dialects) — # (human) child" https://en.wiktionary.org/wiki/Kind; IPA: dictionary phonemic IPA /kɪnt/
+    co: ["zitellu", "tsiˈtellu"],  // fr.wiktionary, Corsican entry 'zitellu' "zitellu {{pron|t͡si.ˈte.l.lu|co}} m. — Enfant. Synonyme: ziteddu" https://fr.wiktionary.org/wiki/zitellu; IPA: dictionary IPA t͡si.ˈtel.lu, tie bar dropped as in the row (acqua /ˈakwa/)
+    ar_ps: ["ولد", "ˈwalad"],  // Wiktionary, South Levantine Arabic 'ولد' etymology 2 (audio Jerusalem) "ajp-IPA walad<p:ˈwa.lad> … Noun ولد (walad), pl. ولاد ulād — # boy, kid, child; ex. hād walad jdīd bi-ṣaffi 'This is a new kid in my class.'" https://en.wiktionary.org/wiki/ولد; IPA: dictionary IPA ˈwa.lad
+    tlh: ["puq", "pʰuqʰ"],  // Okrand, The Klingon Dictionary (TKD), via the boQwI' dictionary data (klingon-assistant-data mem-11-p.xml) "puq | child, offspring | [1] {TKD}" https://github.com/De7vID/klingon-assistant-data; IPA: regular Klingon romanization in the row's style (puqbe' /pʰuqʰbɛʔ/ 'daughter')
+    io: ["infanto", "inˈfanto"],  // Wiktionary, Ido entry 'infanto' "Ido infanto (io-IPA) — # infant, child (7 years or younger); derived: infanteto 'baby', infanteso 'childhood'" https://en.wiktionary.org/wiki/infanto; IPA: regular Ido spelling, penultimate stress (matro /ˈmatro/)
   }
 };

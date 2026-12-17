@@ -433,6 +433,11 @@ WORDS.bark = {
     oc: "rusko",
     fur: "scortea",
     xng: "plain",
+    el_koi: "plain",
+    cu: "kora",
+    hy_grab: "plain",
+    syc: "plain",
+    la_late: "cortex",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -825,5 +830,10 @@ WORDS.bark = {
     oc: ["rusca", "ˈryskɔ"],  // fr.wiktionary rusca (Occitan) "rusca \ˈrysko̯\ — Écorce."; IPA: fr.wiktionary \ˈrysko̯\; final -a as ɔ per row style
     fur: ["scuarce", "ˈskwartʃe"],  // pl.wiktionary scuarce (język friulski) 'kora'; en.wiktionary scuarce 'bark (of a tree)' "scuarce — kora (pl); bark (of a tree) (en)"; IPA: Friulian orthography: ua = /wa/, c before e = /tʃ/; row aghe /ˈaɡe/
     xng: ["ᠬᠥᠷᠦᠰᠦ", "kørisy"],  // StarLing Mongolic etymological database (EDAL), entry Proto-Mongolian *körü-sü "Meaning: bark, upper stratum ... Written Mongolian: körüsü(n), körüdesü(n) (L 491) Middle Mongolian: korisu (SH) Khalkha: xörs" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=bark&method_meaning=substring; IPA: The Secret History has korisu, which reads körisü (StarLing does not mark ö/ü). The row writes ö as ø and ü as y, so the IPA is kørisy. The surface is Written Mongolian körüsü. The row already pairs a Written Mongolian surface with a Middle Mongol reading: ᠬᠦᠢᠲᠡᠨ /køjiten/.
+    el_koi: ["φλοιός", "pʰlyˈos"],  // en.Wiktionary φλοιός (Ancient Greek); IE-CoR Greek: Ancient BARK phloiós "φλοιός: (botany) bark of trees, especially smooth bark; 1st CE Egyptian /pʰlyˈos/" https://en.wiktionary.org/wiki/φλοιός; IPA: Wiktionary grc-IPA 1st CE line
+    cu: ["кора", "kora"],  // IE-CoR Old Church Slavonic BARK; Vasmer s.v. кора (OCS кора φλοιός, Codex Suprasliensis) "IE-CoR: kora [kɔrɑ] кора — 'not attested in the Canon, but occurs in later' texts; Vasmer cites OCS кора φλοιός (Supr.)"; IPA: IE-CoR phonemic form in row style (вода voda)
+    hy_grab: ["կեղեւ", "keʁev"],  // en.Wiktionary կեղև (Old Armenian; classical spelling կեղեւ) "bark; peel; rind; husk; shell — borrowing from Aramaic, cf. Syriac ܩܠܦܬܐ"; IPA: Classical Armenian letter values as row (ղ ʁ as in չիղջ tʃʰiʁdʒ; եւ ev)
+    syc: ["ܩܠܦܬܐ", "qlaːftaː"],  // CAL (Comprehensive Aramaic Lexicon) qlph, qlptˀ + en.Wiktionary ܩܠܦܬܐ "CAL: qlph, qlptˀ (qlāp̄ā, qlāp̄tā) n.f. 1 bark — Qumran, Syr; P Gn30:37 ܩ̈ܠܦܐ ܚܘܪ̈ܬܐ. Wiktionary IPA [q(ə)lɑftɑ]" https://cal.huc.edu/oneentry.php?lemma=qlph%20N; IPA: Wiktionary IPA, row length style
+    la_late: ["cortex", "ˈkɔrteks"],  // en.Wiktionary cortex (Latin); IE-CoR Latin BARK cortex "cortex: the bark of a tree; the bark of a cork tree"; IPA: row's Late Latin rules (short o → ɔ as focus ˈfɔkos; unstressed short e → e as vespertilio)
   }
 };

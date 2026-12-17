@@ -569,6 +569,15 @@ WORDS.see = {
     xum: "weyd",
     xlu: "plain",
     ohu: "plain",
+    lb: "sekw",
+    li: "sekw",
+    io: "weyd",
+    sc: "weyd",
+    kok: "plain",
+    iba: "plain",
+    mnc: "plain",
+    sn: "bona",
+    bxr: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1117,5 +1126,14 @@ WORDS.see = {
     xum: ["uirseto", "ˈwirseto"],  // IE-CoR, Umbrian lexeme for 'see' (Iguvine Tables, participle 'seen') "see | uirseto | | | | *u̯ei̯d- [Proto-Indo-European]" https://iecor.clld.org/languages/umbrian; IPA: Follows the row's own spelling rule: initial u before a vowel = /w/ (uinu /ˈwiːnu/), with initial stress as in the row's samples. The attested form is a participle; the verb's citation form is not attested.
     xlu: ["manā-", "ˈmanaː"],  // IE-CoR, Luwian lexeme for 'see' (Cuneiform Luwian ma-na-a-ti) "see | manā- | | | ma-na-a-ti (CL) | ?*mneh₂- [Proto-Indo-European]" https://iecor.clld.org/languages/luvian; IPA: Transliteration manā- read the way the row reads its Latin-letter verb stems (isarwili- /ˈisarwili/, tā- /taː/). Long ā = /aː/, initial stress.
     ohu: ["látni", "laːtni"],  // Halotti beszéd és könyörgés (Pray Codex, c. 1192–95), hu.wikisource; en.wiktionary lát (from Proto-Uralic *lᴕttɜ- 'to see') "Latiatuc feleym zumtuchel mic vogmuc. [látjátok, feleim, szemetekkel, mik vagyunk — 'you see, brothers, with your eyes what we are']" https://hu.wikisource.org/wiki/Halotti_beszéd_és_könyörgés; IPA: The verb lát- is attested in the earliest Old Hungarian text (latiatuc). The infinitive in -ni follows the row's verb form (ènni, ìnni). lát = [laːt] per Wiktionary IPA.
+    lb: ["gesinn", "ɡəˈzin"],  // en.wiktionary via kaikki.org (Luxembourgish) "gesinn /ɡeˈzin/ [ɡəˈzin] — to see"; IPA: dictionary IPA (phonetic form, matches row iessen /ˈiə̯sən/)
+    li: ["séëne", "zeə̯nə"],  // en.wiktionary via kaikki.org (Limburgish) "séëne /ˈzeə̯.nə/ — to see (something); to perceive by vision"; IPA: dictionary IPA; stress mark dropped per row style (aete /ɛːtə/)
+    io: ["vidar", "viˈdar"],  // en.wiktionary via kaikki.org (Ido) "vidar /vi.ˈdar/ — to see"; IPA: dictionary IPA
+    sc: ["bidere", "ˈbidere"],  // en.wiktionary via kaikki.org (Sardinian) "bidere /ˈbidere/ [ˈbiː.ð̞ɛ.ɾɛ̆] — to see"; IPA: dictionary IPA (phonemic, matches row mandigare /mandiˈɡare/)
+    kok: ["पळोवप", "pəɭoʋəp"],  // en.wiktionary via kaikki.org (Konkani) "पळोवप [pəɭoʋəp] — to see, look"; IPA: dictionary IPA; -प infinitive like row खावप /kʰaːʋəp/
+    iba: ["peda", "pədaʔ"],  // en.wiktionary via kaikki.org (Iban) "peda /pədaʔ/ — look, see"; IPA: dictionary IPA
+    mnc: ["ᡨᡠᠸᠠᠮᠪᡳ", "tuwambi"],  // en.wiktionary via kaikki.org (Manchu) "ᡨᡠᠸᠠᠮᠪᡳ tuwambi [tʰwäm.pi] — to look; to see; to watch"; IPA: Möllendorff romanization read phonemically as in row ᠵᡝᠮᠪᡳ /dʒəmbi/
+    sn: ["kuona", "kuona"],  // en.wiktionary via kaikki.org (Shona) "ona — to see"; IPA: regular Shona orthography; ku- infinitive as in row kudya /kudja/
+    bxr: ["хараха", "xaraxa"],  // en.wiktionary via kaikki.org (Buryat) "хараха — to see"; IPA: regular Buryat Cyrillic; -ха infinitive as in row эдихэ /edixe/
   }
 };

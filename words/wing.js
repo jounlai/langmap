@@ -543,6 +543,13 @@ WORDS.wing = {
     tpi: "plain",
     xng: "plain",
     yug: "plain",
+    nds: "flugilaz",
+    el_koi: "plain",
+    la_late: "ala",
+    goh: "plain",
+    syc: "plain",
+    pnb: "plain",
+    niu: "kapakau",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1056,5 +1063,12 @@ WORDS.wing = {
     tpi: ["han", "han"],  // Wiktionary Tok Pisin han; English 'wing' translation table (part of an animal: han) "han noun: hand; arm; foreleg (of an animal); wing (of a bird)"; IPA: regular Tok Pisin orthography (row wara /wara)
     xng: ["ᠵᠢᠭᠦᠷ", "dʒiyr"],  // Starostin–Dybo–Mudrak, Mongolian etymology database (StarLing monget), entry Proto-Mongolian *ǯiɣür "Proto-Mongolian: *ǯiɣür — Meaning: wing — Written Mongolian: ǯigür (L 1053) — Middle Mongolian: ǯǝu'ur (HY 15), ǯi'ur (SH), ǯebūr (Lig.VMI)" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Falt%2Fmonget&text_meaning=wing&method_meaning=substring; IPA: Secret History ǯi'ür with the front vowel of Written Mongolian ǯigür. The intervocalic ɣ before ü is dropped, as the row does for ᠵᠡᠭᠦᠨ /dʒewyn/, ᠲᠡᠷᠢᠭᠦᠨ /teriyn/ and ᠡᠭᠦᠯᠡᠨ /eylen/. The script follows Written Mongolian ǯigür.
     yug: ["кэʼй", "kɛʔj"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *geʔj "Proto-Yenisseian: *geʔj — Meaning: wing — Ket: kɛʔj, pl. kēŋ//kɛŋǝn 5 — Yug: kɛʔj, pl. kɛjǝŋ 5 (more often: kɛjat 5, pl. kɛjadɨŋ 5) — Comments: ССЕ 226. Werner 1, 420" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=wing&method_meaning=substring; IPA: IPA from the database transcription (the headword form; the source notes kɛjat as more frequent). Cyrillic by the row's rules: ɛ → э, ʔ → ʼ, j → й (хумылʲей /xumɨʎej/).
+    nds: ["Flögel", "ˈfløːɡəl"],  // nds.wiktionary Flögel "Utspraak [fløːɡəl]; beweeglich, an'n Rump sitten Fleegorgan bi Vagels, Insekten un Fleddermüüs; nl vleugel, de Flügel" https://nds.wiktionary.org/wiki/Flögel; IPA: nds.wiktionary IPA [fløːɡəl]
+    el_koi: ["πτέρυξ", "ˈpteryks"],  // LSJ πτέρυξ; Bailly 2024 (cites Septuagint Ps. 17,12; 103,4) via Logeion "πτέρυξ, ῠγος, ἡ ... wing of a bird; Bailly: aile ... Spt. Ps. 17, 12" https://logeion.uchicago.edu/πτέρυξ; IPA: Koine reading in the row's style (υ = y, as in ὕδωρ /ˈydor/)
+    la_late: ["ala", "ˈala"],  // Lewis & Short āla; DMLBS ala (medieval use) via Logeion "L&S: āla, ae, f. ... Lit., a wing, as of a bird; DMLBS: 1 ala [CL] 1 wing" https://logeion.uchicago.edu/ala; IPA: Regular Late Latin reading, in the row's style (no vowel length)
+    goh: ["feddāh", "ˈfeddaːx"],  // Köbler, Althochdeutsches Wörterbuch (ahd_f) "feddāh 35, fettāh, feddah, ahd., st. M. (a): nhd. Flügel, Fittich; ne. wing (N.); ÜG.: lat. ala ... Q.: Gl, I (Ende 8. Jh.)" https://www.koeblergerhard.de/ahd/ahd_f.html; IPA: Regular OHG reading (ā long, final h = x), in the row's style (hlahhan /ˈhlaxxan/)
+    syc: ["ܓܦܐ", "ɡappaː"],  // SEDRA (Beth Mardutho) lexeme 617; en.wiktionary ܓܦܐ "SEDRA: ܓܦܐ noun, masc., emphatic sg., glosses 'pen., wing, wing, fin'; Wiktionary [ɡappɑ]: wing, feather; fin" https://sedra.bethmardutho.org/api/word/ܓܦܐ.json; IPA: SEDRA vocalisation (gappā) plus Wiktionary IPA, in the row's style (ܡܝܐ /majjaː/)
+    pnb: ["پر", "pəɾ"],  // en.wiktionary ਪਰ (Punjabi), Shahmukhi پر "IPA /pəɾ/; pa-noun m sha=پر; # wing" https://en.wiktionary.org/wiki/ਪਰ; IPA: Wiktionary IPA /pəɾ/
+    niu: ["tapakau", "tapakau"],  // POLLEX entry kapa-kau (Niue, Sperlich; McEwen) "Niue | Tapakau. Kapakau (Lws). | Wing (of any flying thing). Fin of a fish (McE)" https://pollex.org.nz/entry/kapa-kau/; IPA: Phonemic Niuean spelling
   }
 };

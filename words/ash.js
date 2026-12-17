@@ -590,6 +590,16 @@ WORDS.ash = {
     pt_mz: "cinis",
     de_lu: "asko",
     nl_be: "asko",
+    io: "cinis",
+    lb: "asko",
+    ar_jo: "ramad",
+    ar_ps: "ramad",
+    sc: "cinis",
+    hy_grab: "plain",
+    tet: "plain",
+    btx: "qabu",
+    gld: "plain",
+    rap: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1155,5 +1165,15 @@ WORDS.ash = {
     pt_mz: ["cinza", "ˈsĩzɐ"],  // en.Wiktionary cinza (Portuguese) "cinza f: ash, ashes; IPA (Portugal) /ˈsĩ.zɐ/" https://en.wiktionary.org/wiki/cinza; IPA: Wiktionary Portugal IPA
     de_lu: ["Asche", "ˈaʃə"],  // en.Wiktionary Asche (German) "Asche f: ash; ashes; IPA /ˈaʃə/" https://en.wiktionary.org/wiki/Asche; IPA: Wiktionary IPA; same as the de row
     nl_be: ["as", "ɑs"],  // en.Wiktionary as (Dutch) "as: ash (from Middle Dutch asche); IPA /ɑs/" https://en.wiktionary.org/wiki/as; IPA: Wiktionary IPA
+    io: ["cindro", "ˈtsindro"],  // en.wiktionary cindro (Ido section) "IPA /ˈt͡sin.dro/ # ash # cinder # ember"; IPA: Wiktionary IPA
+    lb: ["Äsch", "æʃ"],  // en.wiktionary Äsch (Luxembourgish) "IPA /æʃ/ # ash # grayling"; IPA: Wiktionary IPA
+    ar_jo: ["رماد", "raˈmaːd"],  // en.wiktionary Module:Swadesh/data/ajp item 168 "m[168] رماد tr ramād ipa /raˈmaːd/"; IPA: Swadesh list IPA
+    ar_ps: ["رماد", "raˈmaːd"],  // en.wiktionary Module:Swadesh/data/ajp item 168 "m[168] رماد tr ramād ipa /raˈmaːd/"; IPA: Swadesh list IPA
+    sc: ["chisina", "ˈkisina"],  // en.wiktionary chisina (Sardinian) "IPA /ˈkisina/ # ash"; IPA: Wiktionary IPA
+    hy_grab: ["մոխիր", "moχiɾ"],  // en.wiktionary մոխիր (Old Armenian) "xcl-noun # ash (remains of a fire) — մոխիր լինել 'to burn or reduce to ashes'"; IPA: Classical Armenian orthography (խ = χ, ր = ɾ) as row's ջուր dʒuɾ
+    tet: ["kadesan", "kadesan"],  // en.wiktionary kadesan (Tetum) "# ash"; IPA: Regular Tetum orthography
+    btx: ["abu", "abu"],  // en.wiktionary abu (Karo Batak) "# ash # dust"; IPA: Regular orthography
+    gld: ["пунэктэн", "punəktən"],  // en.wiktionary пунэктэн (Nanai) "# ash"; IPA: Regular Cyrillic orthography, э = ə as row's энин ənin
+    rap: ["ikuvera", "ikuvera"],  // en.wiktionary ikuvera (Rapa Nui) "# ash (solid remains of a fire)"; IPA: Regular orthography
   }
 };

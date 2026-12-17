@@ -566,6 +566,13 @@ WORDS.long = {
     sa_edu: "dlhgh",
     xlu: "plain",
     ohu: "konce",
+    ar_jo: "tawil",
+    ar_ps: "tawil",
+    io: "dlongh",
+    lb: "dlongh",
+    mak: "plain",
+    hy_grab: "plain",
+    gv: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1106,5 +1113,12 @@ WORDS.long = {
     sa_edu: ["दीर्घः", "diːɾɡʱɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 481 "dīrgha mf(ā)n. ... long (in space and time), lofty, high, tall, deep, RV.; AV.; Br. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dIrGa&input=slp1&output=iast; IPA: regular Devanagari reading, masculine nominative -ः like the row's पूर्णः /puːɾɳɐh/
     xlu: ["ārrai(ya)-", "ˈaːrːai"],  // eDiAna, ārrai(ya)- 'long' (lemma 3642, Common Luwian; HLuw /arrai(ya)-/ (LONGUS)a+ra/i-ia-) "Morpurgo Davies 1987a ... was able to distinguish between ar(i)- 'time' ... and ārrai(ya)- 'long' (in 'long years'); HLuw: the word translates Phoenician ʾrk 'long' ... nom./acc. pl. n. /arraiya/" https://www.ediana.gwi.uni-muenchen.de/dictionary.php; IPA: eDiAna phonemic /arraiya/; ā = /aː/ and rr = /rː/ as in the row's āssa- /ˈaːsːa/ [verifier: eDiAna 3642 'ārrai(ya)-' is glossed 'long'. ā = /aː/ and rr = /rː/ follow the row's āssa- /ˈaːsːa/. The optional (ya) should be left out, the same way as for ip]
     ohu: ["hosszú", "hosːuː"],  // Wiktionary 'hosszú' (Hungarian etymology) "From Old Hungarian hoszjú or hozu (*hosszú), from Proto-Uralic *koćɜ ... IPA [ˈhosːuː]" https://en.wiktionary.org/wiki/hosszú; IPA: The row mostly uses standardized Hungarian spelling (eső /ɛʃøː/, tenger); Wiktionary IPA
+    ar_jo: ["طويل", "tˤaˈwiːl"],  // en.wiktionary طويل (South Levantine Arabic) "طويل — long; tall (people). IPA /tˤa.wiːl/, [tˤɑˈwiːl]" https://en.wiktionary.org/wiki/طويل; IPA: dictionary IPA
+    ar_ps: ["طويل", "tˤaˈwiːl"],  // en.wiktionary طويل (South Levantine Arabic, audio from Ramallah) "طويل — long. IPA /tˤa.wiːl/, [tˤɑˈwiːl]; Audio (Ramallah)" https://en.wiktionary.org/wiki/طويل; IPA: dictionary IPA
+    io: ["longa", "ˈlonɡa"],  // en.wiktionary longa (Ido) and the en 'long' translation table "longa: long; antonym kurta; from Esperanto longa" https://en.wiktionary.org/wiki/longa; IPA: regular Ido orthography with penultimate stress, as in the row's bona /ˈbona/
+    lb: ["laang", "laːŋ"],  // lb.wiktionary laang "{{Aussprooch|laːŋ}} — vu grousser Längt" https://lb.wiktionary.org/wiki/laang; IPA: dictionary IPA
+    mak: ["laʼbu", "ˈlaʔbu"],  // en.wiktionary laʼbu (Makasar), via kaikki.org "laʼbu (adj) — long (having great spatial length). IPA /ˈlaʔbu/" https://en.wiktionary.org/wiki/laʼbu; IPA: dictionary IPA
+    hy_grab: ["երկայն", "eɾkajn"],  // en.wiktionary երկայն (Old Armenian), via kaikki.org "երկայն (adj) — long, extended (spatially or temporally)" https://en.wiktionary.org/wiki/երկայն; IPA: regular Classical Armenian transliteration (ր = ɾ as in the row's ջուր /dʒuɾ/)
+    gv: ["liauyr", "lʲaur"],  // en.wiktionary liauyr (Manx), via kaikki.org "liauyr (adj) — long, lengthy, flowing (hair). IPA /lʲaur/" https://en.wiktionary.org/wiki/liauyr; IPA: dictionary IPA
   }
 };

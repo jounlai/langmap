@@ -1216,6 +1216,7 @@ WORDS.rain = {
     khq: "plain",
     mpj: "plain",
     vmf: "regna",
+    bpy: "hwers",
   },
   routes: {
     regna: {"color":"#2563eb","emoji":"☔","en":"Proto-Germanic *regną (rain, Regen, regn)","ja":"ゲルマン祖語 *regną (rain, Regen, regn)","ko":"게르만 조어 *regną (rain, Regen, regn)","zh":"原始日耳曼语 *regną (rain, Regen, regn)","yue":"原始日耳曼語 *regną (rain, Regen, regn)","vi":"tiếng German nguyên thủy *regną (rain, Regen, regn)","th":"ภาษาเจอร์แมนิกดั้งเดิม *regną (rain, Regen, regn)","id":"Proto-Jermanik *regną (rain, Regen, regn)","hi":"आदि-जर्मेनिक *regną (rain, Regen, regn)","de":"urgermanisch *regną (rain, Regen, regn)","fr":"le proto-germanique *regną (rain, Regen, regn)","it":"il protogermanico *regną (rain, Regen, regn)","es":"el protogermánico *regną (rain, Regen, regn)","pt":"o protogermânico *regną (rain, Regen, regn)","ru":"прагерманское *regną (rain, Regen, regn)","uk":"прагерманське *regną (rain, Regen, regn)","ar":"الجرمانية الأم *regną (rain، Regen، regn)","he":"הפרוטו-גרמאנית *regną (rain, Regen, regn)","sw":"Kijerumani asilia *regną (rain, Regen, regn)"},
@@ -2418,5 +2419,6 @@ WORDS.rain = {
     khq: ["bana", "bana"],  // ASJP + Polyglotta Africana (Timbuktu).
     mpj: ["karlkawarta", "kaɭkawaʈa"],  // Bowern Pama-Nyungan (bowernpny).
     vmf: ["Regen", "ˈreːɡn̩"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
+    bpy: ["বরন", "bɔron"],  // Kali Prasad Sinha, Bishnupriya Manipuri to English Dictionary, and Sinha, An Etymological Dictionary of Bishnupriya Manipuri (both archive.org full text); spelling and usage checked in Bishnupriya Manipuri Wikipedia (bpy.wikipedia.org, article বগুড়া জিলা) "Dictionary: "2. Baran - Rain. Td. varsana." Etymological dictionary: "BARAN Rain. Td. varsana." Wikipedia: "বসরে ১৬১০ মি.মি বরন পরের।" ('about 1,610 mm of rain falls each year'); the oldest Bishnupriya text is titled বরন" https://archive.org/details/bishupriya-manipuri-to-english-dictionary-dr.-kali-prasad-sinha; IPA: Sinha romanizes it Baran. The IPA follows the row's reading of inherent অ: ɔ in the first syllable and o in the second, exactly as in বরফ /bɔrof (same initial বর-) and রকত /rɔkot. Two older Sinha entries (Juri 'shower of rain', Phenci) are not the everyday noun.
   },
 };

@@ -484,6 +484,16 @@ WORDS.rope = {
     es_sv: "mecatl",
     zh_wenyan_edu: "sheng",
     bzg: "plain",
+    ar_jo: "habl",
+    ar_ps: "habl",
+    ar_lev: "habl",
+    ar_ma: "habl",
+    la_late: "plain",
+    sga: "plain",
+    cu: "uze",
+    pi_edu: "plain",
+    fa_clas: "plain",
+    mfe: "chorda",
   },
   family2: {
     es_mx: "chorda",
@@ -939,5 +949,15 @@ WORDS.rope = {
     es_sv: ["mecate", "meˈkate"],  // English Wiktionary mecate (Spanish), with a Central America label "mecate m. (Central America, Mexico, Philippines, Venezuela) rope, cord. IPA /meˈkate/" https://en.wiktionary.org/wiki/mecate; IPA: Wiktionary IPA; the regional label covers El Salvador
     zh_wenyan_edu: ["繩", "sɪŋ˨˩"],  // 粵語審音配詞字庫 (CUHK); usage in 周易·繫辭下 「上古結繩而治」 "繩 s ing 4 ... 繩索, 準繩 ... 英譯: rope, string, cord; 《易·繫辭下》「上古結繩而治」" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%C3%B7; IPA: jyutping sing4 written in the row's style (星 sɪŋ˥; tone 4 ˨˩ as in 雲 wɐn˨˩)
     bzg: ["arat", "arat"],  // Happart's Favorlang Vocabulary (Medhurst tr.) in Campbell 1896, s.v. arat; also under taggargar ('fr. takkar and arrat, a rope') "arat, tow, lint, a rope, a cord (lighted for matchlock ; hence a match)." https://archive.org/download/cu31924026424675/cu31924026424675_djvu.txt; IPA: Letters read as written, as elsewhere in the row. The source also spells it arrat, but arat is the headword. Caution: the entry's first senses are tow/lint, but 'a rope, a cord' is glossed directly.
+    ar_jo: ["حبل", "ˈħabil"],  // en.wiktionary Module:Swadesh/data/ajp item 61 "m[61] حبل tr ḥabil ipa /ˈħa.bil/"; IPA: Swadesh list IPA
+    ar_ps: ["حبل", "ˈħabil"],  // en.wiktionary Module:Swadesh/data/ajp item 61 "m[61] حبل tr ḥabil ipa /ˈħa.bil/"; IPA: Swadesh list IPA
+    ar_lev: ["حبل", "ˈħabil"],  // en.wiktionary Module:Swadesh/data/ajp item 61 "m[61] حبل tr ḥabil ipa /ˈħa.bil/"; IPA: Swadesh list IPA
+    ar_ma: ["حبل", "ħbal"],  // en.wiktionary Module:Swadesh/data/ary item 61 "m[61] قنبة qannba /qan.nba/; حبل ḥbal /ħbal/; كوردة kūrda /kuːr.da/"; IPA: Swadesh list IPA (the list also gives قنبة and كوردة)
+    la_late: ["funis", "ˈfunes"],  // en.wiktionary funis (Latin) "la-IPA fūnis; # rope, cord, line"; IPA: Row convention ĭ→e as canis ˈkanes
+    sga: ["tét", "tʲeːd"],  // en.wiktionary tét (Old Irish, Etymology 1; cf. eDIL tét) "sga-noun m # cord # rope # string"; IPA: Old Irish orthography: postvocalic t = /d/, é = /eː/, t before e palatal
+    cu: ["ѫже", "ɔ̃ʒe"],  // en.wiktionary ѫже (Old Church Slavonic) + en rope translations (OCS ѫже) "cu-noun n # rope # handcuff, fetter"; IPA: OCS orthography: ѫ = nasal back vowel ǫ, ж = ʒ
+    pi_edu: ["rajju", "radʒːu"],  // en.wiktionary rajju (Pali) "pi-noun f # rope; cord; line"; IPA: Pali orthography; geminate as ː like row's aggi aɡːi
+    fa_clas: ["رسن", "rasan"],  // en.wiktionary رسن (Persian; Bayhaqi quote; R:fa:Steingass) "رسن: fa-IPA ra`san # (archaic) rope, string, cord; طناب: fa-IPA ta`nāb # rope"; IPA: Wiktionary fa-IPA (classical values, as row's آب aːb) [verifier: رسن rasan is confirmed as the classical word: an 11th-century Bayhaqi quote, from Middle Persian rasan, Steingass. The Wiktionary entry for طناب says it is an A]
+    mfe: ["lakord", "lakɔʁd"],  // en.wiktionary lakord (Mauritian Creole) "# rope, string"; IPA: Phonemic Kreol orthography [verifier: Word confirmed: en.wiktionary lakord (Mauritian Creole) # rope, string (Baker 1987, Carpooran 2011). The row writes r as ʁ (drwat dʁwat, bwar bwaʁ), so the IPA ]
   }
 };

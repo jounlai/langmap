@@ -624,6 +624,8 @@ WORDS.littlefinger = {
     csb: "small",
     sc: "small",
     cmg: "sigeje",
+    hts: "plain",
+    srh: "small",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1199,5 +1201,7 @@ WORDS.littlefinger = {
     csb: ["malëczk", "ˈmalɜtʃk"],  // de.wiktionary 'kleiner Finger', translation table "*{{csb}}: {{Ü|csb|malëczk}} {{m}}, {{Ü|csb|môłi pôlc}} {{m}}" https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Regular Kashubian spelling as the row uses it (ë = ɜ in mëma /ˈmɜma/, cz = tʃ, initial stress)
     sc: ["poddighe minore", "ˈpoɖɖiɡe miˈnore"],  // de.wiktionary 'kleiner Finger', Sardinian, Logudorese list (matches row: abba, fogu) "Logudoresisch: ... poddighe minore {{m}}, poddighe pitzinnu, poddigheddu ..." https://de.wiktionary.org/wiki/kleiner_Finger; IPA: Regular Sardinian spelling (dd = retroflex ɖɖ, gh = ɡ), row writes no lenition (fogu /ˈfoɡu/)
     cmg: ["ᠰᠢᠭᠡᠴᠢ", "ʃiɡetʃi"],  // Lessing, Mongolian-English Dictionary p. 701, as cited in StarLing Mongolic database (EDAL), Proto-Mongolian *sige- / *čige- "Meaning: 1 small finger 2 to pick (with a finger) ... Written Mongolian: sigeči, sigeǯei, čigeǯei 1 (L 701)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=finger&method_meaning=substring; IPA: Transliteration-style IPA as the cmg row uses (ᠤᠰᠤᠨ usun, ᠡᠭᠦᠯᠡ eɡyle, ᠨᠠᠪᠴᠢ nabtʃi): s-i-g-e-č-i gives siɡetʃi. sigeči is the first of the three Written Mongolian forms Lessing lists. [verifier: Confirmed: the entry gives 'small finger' (Russian мизинец), Written Mongolian sigeči, sigeǯei, čigeǯei (L 701). The surface ᠰᠢᠭᠡᠴᠢ is correct. The IPA is wrong]
+    hts: ["cikilinca", "k͜ǀikiliᵑǀa"],  // UCLA Phonetics Lab Archive, Hadza word lists 1991_01 (entry 42) and 1991_03 (entry 183, Swahili kidole kidogo) "42 | kǀikiliŋǀa- | -a | pinky finger" https://archive.phonetics.ucla.edu/Language/HTS/hts_word-list_1991_01.html; IPA: Clicks from the UCLA transcription, written in the row's notation (c = k͜ǀ as in cutiko /k͜ǀutiko/; nasal click ᵑǀ). The surface uses the row's orthography (c, nc); a variant kǀikiŋǀa- is also listed
+    srh: ["zilak ingakht", "zilak inɡaxt"],  // R. B. Shaw, 'On the Ghalchah Languages (Wakhi and Sarikoli)', JASB 45 (1876), English–Wakhi–Sarikoli vocabulary p. 216 (archive.org biostor-281255) "the little finger | ziklai yàngl [Wakhi] | zilak ingàkht [Sarikoli]" https://archive.org/details/biostor-281255; IPA: Read through Shaw's romanization as the row already does (kh = x, as in brukht /bɾuxt/); the stress accent is dropped
   },
 };

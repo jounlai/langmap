@@ -560,6 +560,14 @@ WORDS.die = {
     pzh: "plain",
     bzg: "plain",
     xlu: "plain",
+    io: "mer",
+    lb: "sterban",
+    co: "mer",
+    rar: "acay",
+    la_late: "mer",
+    el_grc: "plain",
+    el_koi: "plain",
+    xct: "sij",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1092,5 +1100,13 @@ WORDS.die = {
     pzh: ["purihat", "puɾihat"],  // Li & Tsuchida (2001) Pazih Dictionary, as entered in ABVD language 760 'Pazih LTs (Auran)' (also F69: purihát) "760 75_todiebedead | purihat ; puriahat — 266 (Ferrell 1969) 75_todiebedead | purihát" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Regular orthography as in the row (r → ɾ: binayu, ɾiak).
     bzg: ["macha", "matʃa"],  // Favorlang (Babuza) vocabulary of Happart/Gravius via ABVD languages 257 (Favorlang F69) and 831 (Favorlang OL03); Tsuchida 1982 (ABVD 635) "257 75_todiebedead | macha — 831 75_todiebedead | machá — 635 75_todiebedead | macha (7); maha (3a, 6)" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Favorlang spelling ch = /tʃ/, as the row already uses (micham /mitʃam, chau /tʃau).
     xlu: ["wala-", "ˈwala"],  // eDiAna (LMU Munich), lemma 1046, Hieroglyphic Luwian /wala-/ "Hieroglyphic Luwian /wala-/, wa/i-la- 'to die' ... There are ten attestations of this lexeme in the HLuw. corpus ... 1sg. pret. /walahha/ (CRUX)wa/i-la-ha KARKAMIŠ A23 §9; 3sg. pret. /walatta/ ("MORI")wa/i-la-tá TELL AHM" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=1046; IPA: eDiAna's phonological form /wala-/, spelled out syllabically (wa/i-la-). The surface is the stem, as in the row's kinuwa- /ˈkinuwa/ 'to burn' (also eDiAna).
+    io: ["mortar", "morˈtar"],  // io.wiktionary 'mortar' "(netr.) Cesar vivar … en: die; fr: mourir; de: sterben" https://io.wiktionary.org/wiki/mortar; IPA: regular orthography, infinitive -ar stressed (row: manjar /manˈʒar/)
+    lb: ["stierwen", "ˈʃtiə̯vən"],  // Wiktionary 'stierwen' (Luxembourgish) "IPA: /ˈʃtie̯ven/, [ˈʃtiə̯.vən] … (intransitive) to die" https://en.wiktionary.org/wiki/stierwen; IPA: Wiktionary phonetic form, matched to row style (iessen /ˈiə̯sən/)
+    co: ["more", "ˈmore"],  // Wiktionary 'more' (Corsican) "(Cismontane) IPA: /ˈmo.re/ [ˈmoɾɛ] … Verb more (intransitive) to die. From Latin morīrī" https://en.wiktionary.org/wiki/more#Corsican; IPA: Wiktionary pronunciation (Cismontane)
+    rar: ["mate", "mate"],  // POLLEX entry *mate.1a (citing Buse) "Description: Die, dead … Rarotongan | Mate | Die" https://pollex.eva.mpg.de/entry/mate.1a/; IPA: regular orthography
+    la_late: ["mori", "ˈmɔri"],  // Lewis & Short (Perseus) mŏrĭor "mŏrĭor, mortŭus, 3 … v. dep. … to die (cf.: pereo, intereo …)" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=morior; IPA: infinitive as row (bibere); short ŏ → ɔ per row (focus /ˈfɔkos/)
+    el_grc: ["ἀποθνῄσκειν", "apotʰnɛ̌ːi̯skeːn"],  // LSJ (Perseus) ἀποθνήσκω / θνῄσκω "ἀποθνήσκω … strengthd. for θνῄσκω, die … in Com. and Prose the common form; θνῄσκω (with ι IG 2.2477…)" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)poqnh/skw; IPA: infinitive as row; ῄ = ηι diphthong in classical Attic (LSJ notes inscriptional ι); rising pitch on long acute vowel as row (πλήρης /plɛ̌ːrɛːs/)
+    el_koi: ["ἀποθνῄσκειν", "apoˈtʰne̝skin"],  // LSJ (Perseus) ἀποθνήσκω (the common prose verb; standard NT verb 'die') "ἀποθνήσκω … die … in Com. and Prose the common form" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)poqnh/skw; IPA: Koine values as row: η=e̝ (μήτηρ /ˈme̝te̝r/), ει=i (πίνειν /ˈpinin/), iota subscript silent
+    xct: ["འཆི", "tɕʰi"],  // Wiktionary 'འཆི' (Tibetan), conj. འཆི/འཆི/ཤི/ཤི "(intransitive) to die; From Proto-Sino-Tibetan *sij 'to die'" https://en.wiktionary.org/wiki/འཆི; IPA: row style drops འ prefix (འཐུང /tʰuŋ/, འབར /bar/), ཆ=/tɕʰ/ (ཆུ /tɕʰu/)
   }
 };

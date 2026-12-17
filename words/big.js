@@ -645,6 +645,14 @@ WORDS.big = {
     mg: "plain",
     xlu: "plain",
     yug: "plain",
+    lb: "grautaz",
+    io: "grandis",
+    enm: "big",
+    hy_grab: "megh2s",
+    syc: "plain",
+    ar_ps: "kabir",
+    ar_jo: "kabir",
+    krl: "suuri",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1264,5 +1272,13 @@ WORDS.big = {
     mg: ["lehibe", "leˈhibe"],  // Tenymalagasy (Rakibolana malagasy); English Wiktionary lehibe "lehibe — Sokajin-teny: mpamaritra (adjective); derived: mihalehibe, fahalehibe ... Wiktionary: lehibe adj 'big; large'" https://tenymalagasy.org/bins/teny2/lehibe; IPA: regular Malagasy spelling, penultimate stress (le-HI-be); final e stays /e/
     xlu: ["ura-", "ˈura"],  // eDiAna (Digital Philological-Etymological Dictionary of the Minor Ancient Anatolian Corpus Languages), lemma 3247 Hieroglyphic Luwian /ura/i-/; cross-checked with IE-CoR Luvian 'big' *ura/i- "Hieroglyphic Luwian /ura/i-/, MAGNUS+ra/i- 'great' ... nom. sg. c. /uris/ MAGNUS KARKAMIŠ A30h ... Semantically, /ura/i-/ is a basic level term, serving as an adjective of quality ... CLuw ura/i- 'great'" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=3247; IPA: eDiAna phonological form /ura/i-/ ('The phonological interpretation can be seen as assured'). Written as a stem, the way the row writes nāwa- /ˈnaːwa/ and kinuwa- /ˈkinuwa/.
     yug: ["хэʼ", "xɛʔ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *χ[e]ʔ "Proto-Yenisseian: *χ[e]ʔ — Meaning: big — Ket: qɛʔ (North. qä 4), pl. qēŋ — Yug: xɛʔ / xɛ:h, pl. xeŋ — Pumpokol: xääse ... Comments: ССЕ 300." https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=big&method_meaning=substring; IPA: IPA from the database transcription (first variant). Cyrillic by the row's rules: x → х, ɛ → э, ʔ → ʼ (дэʼ /dɛʔ/, боʼк /bɔʔk/).
+    lb: ["grouss", "ɡʁəʊ̯s"],  // LOD GROUSS2 (IPA ɡʀəʊs) "grouss [ɡʀəʊs] ADJ — 'big (large)', 'big (tall)'" https://lod.lu/artikel/GROUSS2; IPA: LOD IPA ɡʀəʊs; diphthong tie as in row's Mound /məʊ̯nt/ [verifier: LOD confirms 'big'. I changed ʀ to ʁ to match the row: the same morpheme is in Groussmamm ˈɡʁəʊ̯zmɑm, and the row uses ʁ 26 times against ʀ 7 times. The diphtho]
+    io: ["granda", "ˈɡranda"],  // Ido Wikivortaro (io.wiktionary), 'granda' "Semantiko: (1) Qua transiras la dimensiono ordinara (partikulare pri alteso e longeso). Morfologio: grand.a" https://io.wiktionary.org/wiki/granda; IPA: Ido regular penultimate stress (row bona /ˈbona/)
+    enm: ["bigge", "ˈbiɡə"],  // Middle English Dictionary, bigge adj., MED4453 (via en.wiktionary 'bigge') "bigge (adj.) — big; large; of considerable size [R:MED Online entry=bigge, id=MED4453]" https://quod.lib.umich.edu/m/middle-english-dictionary/dictionary/MED4453; IPA: ME spelling: final -e = /ə/, gg = /ɡ/, row style (ful /ful/)
+    hy_grab: ["մեծ", "mets"],  // Martirosyan, Etymological Dictionary of the Armenian Inherited Lexicon p.458; Bedrossian; NHB (as cited in en.wiktionary 'մեծ', Old Armenian) "մեծ (mec) adj. — great; large, big; by extension strong, powerful" https://en.wiktionary.org/wiki/մեծ#Old_Armenian; IPA: Classical Armenian reading ծ=/ts/, as row ծով /tsov/
+    syc: ["ܪܒܐ", "rabbaː"],  // SEDRA (Beth Mardutho Syriac lexicon), word ܪܒܐ, lexeme 2907 "ܪܰܒ݁ܳܐ, emphatic singular masculine, category adjective — eng: 'great', 'great, large', 'grand', 'eldest'; ara: كبير" https://sedra.bethmardutho.org/api/word/ܪܒܐ.json; IPA: SEDRA vocalised ܪܰܒ݁ܳܐ (doubled b); en.wikt IPA [rabbɑ]; row's length marks (ܢܘܪܐ /nuːraː/)
+    ar_ps: ["كبير", "kbiːr"],  // en.wiktionary 'كبير', South Levantine Arabic (Palestinian–Jordanian) entry "ajp-IPA kbīr [kbiːr]; adj. f. كبيرة kbīre, pl. كبار kbār — large, big; ant. زغير zḡīr" https://en.wiktionary.org/wiki/كبير#South_Levantine_Arabic; IPA: Wiktionary ajp IPA /kbiːr/ (matches ar_lev كبير /kbiːr/). Single source: verifier should find a second
+    ar_jo: ["كبير", "kbiːr"],  // en.wiktionary 'كبير', South Levantine Arabic (covers Jordan) "ajp-IPA kbīr [kbiːr] — large, big" https://en.wiktionary.org/wiki/كبير#South_Levantine_Arabic; IPA: Wiktionary ajp IPA. Single source
+    krl: ["šuuri", "ˈʃuːri"],  // en.wiktionary 'šuuri', Karelian "šuuri {{IPA|krl|/ˈʃuːri/}} — large, big" https://en.wiktionary.org/wiki/šuuri#Karelian; IPA: Wiktionary IPA; š = /ʃ/ as row šyyvvä /ˈʃyːvːæ/. Single source: fi/ru Wiktionary had no entry
   }
 };

@@ -635,6 +635,18 @@ WORDS.man = {
     xal: "plain",
     osc: "aner",
     omc: "plain",
+    lb: "mann",
+    io: "wiros",
+    kok: "plain",
+    iba: "laki",
+    krl: "mees",
+    vro: "mees",
+    co: "homo",
+    cbk: "homo",
+    cho: "plain",
+    gag: "erkek",
+    ks: "mard",
+    jam: "mann",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1245,5 +1257,17 @@ WORDS.man = {
     xal: ["залу", "zaˈlu"],  // ru.wiktionary залу (Калмыцкий); en.wiktionary залу "залу — мужчина (разг.); муж, супруг (ru); man, male; husband (en)"; IPA: en.wiktionary /zaˈlu/
     osc: ["niir", "niːr"],  // Wiktionary, Reconstruction:Proto-Italic/nēr (Oscan descendants) "Proto-Italic *nēr 'man' — Oscan: 𐌍𐌉𐌉𐌓 (niir), nominative singular; 𐌍𐌄𐌓𐌖𐌌 (nerum), genitive plural" https://en.wiktionary.org/wiki/Reconstruction:Proto-Italic/nēr; IPA: Oscan doubled vowel letter = long vowel, as in the row's maatreís /maːtreis/ and trííbúm /triːbom/
     omc: ["ñofæn", "ɲofæn"],  // Leiden University dissertation on Mochica grammar (scholarlypublications.universiteitleiden.nl, item 2965992), citing Carrera 1644; also Middendorf 1892 via a secondary source "Mochica makes use of the following words to refer to male individuals: ñangcu 'male' and ñofæn 'man' (Carrera 1644); ñofæn chisi 'boy' vs mecherræc chisi 'girl'" https://scholarlypublications.universiteitleiden.nl/access/item%3A2965992/view; IPA: Row's Carrera-orthography reading: ñ → ɲ, æ kept as æ (polæng /polæŋ/)
+    lb: ["Mann", "mɑn"],  // en.wiktionary via kaikki.org (Luxembourgish) "Mann /mɑn/ — man (male human); husband"; IPA: dictionary IPA
+    io: ["viro", "ˈviro"],  // en.wiktionary via kaikki.org (Ido) "viro /ˈviro/ — man"; IPA: dictionary IPA (io-IPA)
+    kok: ["दादलो", "daːdlo"],  // en.wiktionary via kaikki.org (Konkani) "दादलो [dɑːdlo] — man"; IPA: dictionary IPA, long a written aː as in row आवय /aːʋəj/
+    iba: ["laki", "laki"],  // en.wiktionary via kaikki.org (Iban) "laki /ˈlaki/ — male, man; husband"; IPA: dictionary IPA, stress mark dropped per row style
+    krl: ["mieš", "ˈmie̯ʃ"],  // en.wiktionary via kaikki.org (Karelian) "mieš /ˈmie̯ʃ/ — man"; IPA: dictionary IPA
+    vro: ["miiś", "miːsʲ"],  // en.wiktionary via kaikki.org (Võro) "miiś /ˈmiːsʲ/ — man (adult male human)"; IPA: dictionary IPA, stress mark dropped per row style (vesi /vesi/)
+    co: ["omu", "ˈomu"],  // fr.wiktionary, omu (corse) "'''omu''' {{pron|ˈo.mu|co}} {{m}} # Homme."; IPA: dictionary IPA
+    cbk: ["hombre", "ˈombɾi"],  // en.wiktionary via kaikki.org (Chavacano) "hombre /ombɾi/ [om.bɾi] — man; boy; guy; male person"; IPA: dictionary IPA (cbk-IPA), initial stress added per row style
+    cho: ["hattak", "hattak"],  // en.wiktionary via kaikki.org (Choctaw) "hattak /hat.ták/ (sense man) — man; person, human"; IPA: dictionary IPA, pitch accent dropped per row style (oka /oka/)
+    gag: ["erkek", "jerˈcec"],  // en.wiktionary via kaikki.org (Gagauz) "erkek /jerˈcec/ — (noun) man; (adj) male"; IPA: dictionary IPA
+    ks: ["مَرٕد", "marɨd"],  // en.wiktionary via kaikki.org (Kashmiri) "مَرٕد [marɨd] — man"; IPA: dictionary IPA
+    jam: ["man", "man"],  // en.wiktionary via kaikki.org (Jamaican Creole) "man /man/ — man (adult male human)"; IPA: dictionary IPA
   }
 };

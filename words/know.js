@@ -568,6 +568,15 @@ WORDS.know = {
     su: "plain",
     ohu: "tumte",
     xpr: "gneh",
+    lb: "weyd",
+    io: "sapere",
+    hy_grab: "weyd",
+    lad: "sapere",
+    om: "plain",
+    nso: "plain",
+    st: "plain",
+    ti: "plain",
+    ty: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1113,5 +1122,14 @@ WORDS.know = {
     su: ["nyaho", "ɲaho"],  // Wiktionary nyaho (Sundanese), citing Coolsma's Soendaneesch-Hollandsch woordenboek "nyaho: (informal, cohag) to know — 'Nyaho can tangtu ngarti.' Speech-level set: lemes uninga/terang, loma apal, cohag nyaho" https://en.wiktionary.org/wiki/nyaho; IPA: Regular Sundanese spelling (ny=ɲ), as the row writes cai /tʃai
     ohu: ["tudni", "tudni"],  // UESz, entry tud, uesz-T.pdf "tud A: 1138/ ? Tuda [sz.] [szn.] (MNy. 32: 203); 13. sz. eleje/ Tudyuc (KT.) J: 1. 13. sz. eleje/ 'tapasztalata, ismerete, értesülése van vmiről | jmdn kennen; von jmdm Kenntnis haben; etw wissen' (KT.)" https://uesz.nytud.hu/files/uesz-T.pdf; IPA: Regular Hungarian orthography. The row gives eat and drink as infinitives (ènni, ìnni), so this cell uses the infinitive tud + regular -ni. The attested form is Tudyuc 'we know' in the 13th-c. Königsberg Fragment. If the reviewer prefers the stem/3sg form, use tud /tud/.
     xpr: ["zān-", "zaːn"],  // IE-CoR, Parthian, meaning 'know'; phonologisation after Durkin-Meisterernst 2004 "Parthian know | zānēd | zɑːneːd zaːneːd | zʾnyd | "know, recognize", Past zʾnʾd- /zānād-/" https://iecor.clld.org/; IPA: Present stem from IE-CoR's 3sg zānēd /zaːneːd/, in the row's stem-with-hyphen style (wāč- /waːtʃ/, mīr- /miːr/).
+    lb: ["wëssen", "ˈvəsən"],  // Lëtzebuerger Online Dictionnaire (LOD), entry WESSEN2 "lemma wëssen, ipa vˈəsən, VRB (weess, gewosst)" https://lod.lu/api/lb/entry/WESSEN2; IPA: LOD IPA
+    io: ["savar", "saˈvar"],  // Ido Wiktionary (io.wiktionary), savar "Savar esas pure mentala ago: posedar ulo en sua stoko de memoraji … Tu savas bone Ido."; IPA: regular Ido spelling, infinitive stressed on -ar
+    hy_grab: ["գիտեմ", "ɡitem"],  // Wiktionary (Old Armenian գիտեմ), based on Bedrossian / NBHL "գիտեմ: to know, to perceive — քաջ, ճարտար գիտեմ զայն 'I know it thoroughly'; չգիտեմ 'I do not know'"; IPA: regular Classical Armenian transliteration, in the row's style (ուտեմ /utem/)
+    lad: ["saver", "saˈveɾ"],  // Wiktionary (Ladino saver) "saver: (ambitransitive) to know; to understand (a fact) (16th c.)"; IPA: regular Aki Yerushalayim spelling, in the row's style (venir /veˈniɾ/, komer /komeɾ/)
+    om: ["beekuu", "beːkuː"],  // Wiktionary (Oromo beekuu, pronunciation from the {{om-IPA}} template) "beekuu (ambitransitive) to know"; IPA: phonemic Qubee spelling (double vowels are long), as in the row's kennuu /kenːuː/ and nyaachuu /ɲaːtʃuː/
+    nso: ["go tseba", "ɣo tseba"],  // Wiktionary (Northern Sotho tseba) "tseba: to know"; IPA: regular orthography with the infinitive go /ɣo/, as in the row's go bona /ɣo bona/ and tsebe /tsebe/
+    st: ["ho tseba", "ho tseba"],  // Wiktionary (Sotho tseba) "tseba: to know"; IPA: regular orthography with the infinitive ho, as in the row's ho bona /ho bona/ and tsebe /tsebe/
+    ti: ["ምፍላጥ", "mɨflatʼ"],  // Wiktionary (Tigrinya ፈለጠ, IPA /fɐlɐtʼɐ/); the row's infinitive pattern ም-CCaC "ፈለጠ /fɐlɐtʼɐ/: to know"; IPA: the stated IPA of the root ፍ-ል-ጥ, put in the row's infinitive form like ምብላዕ /mɨblaʕ/ and ምውሃብ /mɨwhab/; ጥ = /tʼ/ as in the row's ውርጪ /wɨrtʃʼi/
+    ty: ["ʻite", "ʔite"],  // Wiktionary (Tahitian ʻite) "ʻite: to know"; IPA: regular spelling (ʻ = /ʔ/); the same word as the row's see ʻite /ʔite/, a real polysemy (see/know)
   }
 };

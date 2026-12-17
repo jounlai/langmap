@@ -674,6 +674,9 @@ WORDS.soap = {
     en_sco: "sapo",
     ca_va: "sapo",
     hyw: "plain",
+    zh_sc: "feizao",
+    zh_nj: "feizao",
+    jbo: "plain",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1354,5 +1357,8 @@ WORDS.soap = {
     en_sco: ["soap", "sop"],  // Same word as standard English; IPA with the row's GOAT vowel (snow sno, road ɹod, smoke smok; Wiktionary smoke gives /smok/ for Scotland).
     ca_va: ["sabó", "saˈbo"],  // Acadèmia Valenciana de la Llengua, Diccionari normatiu valencià, s.v. sabó; en.wiktionary sabó (Valencia pronunciation) "DNV: pronunciation [sabó]; "Detergent sòlid soluble en l'aigua, que s'obté per l'acció d'un àlcali sobre l'oli o altre greix." Wiktionary Valencia: [saˈbo]" https://www.avl.gva.es/lexicval/?paraula=sab%C3%B3; IPA: Wiktionary Valencian IPA [saˈbo]; DNV gives [sabó] (final stress)
     hyw: ["օճառ", "oˈdʒɑɾ"],  // en.wiktionary օճառ (Armenian), Western Armenian pronunciation "noun 'soap' (colloquial synonym սապոն); Western Armenian IPA /oˈd͡ʒɑɾ/ [od͡ʒɑ́ɾ]" https://en.wiktionary.org/wiki/%D6%85%D5%B3%D5%A1%D5%BC; IPA: Wiktionary Western Armenian IPA, with no stress mark, as in the row (կրակ /ɡɾɑɡ/, մայր /mɑjɾ/) [verifier: Wiktionary օճառ 'soap', Western Armenian /oˈd͡ʒɑɾ/, confirmed. The draft's ipa_basis is wrong: the hyw row does mark stress on words of more than one syllable (]
+    zh_sc: ["肥皂", "fei˨˩ tsau˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Chengdu: 洋鹼, 肥皂) + 肥皂 zh-pron (Sichuanese, Chengdu) "["Chengdu"] = { "洋鹼", "肥皂" }; Sichuanese Pinyin fei2 zao4, Sinological IPA /fei²¹ t͡sau²¹³/" https://en.wiktionary.org/wiki/肥皂; IPA: Wiktionary zh-pron Chengdu IPA, written in the row's tone-letter style
+    zh_nj: ["肥皂", "fəi˨˦ tsɔ"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Nanjing: 洋胰子, 肥皂) + 肥皂 zh-pron (m-nj=féizao) "["Nanjing"] = { "洋胰子", "肥皂" }; Nanjing Pinyin féizao, Sinological IPA /fəi²⁴⁻¹¹ t͡sɔ/" https://en.wiktionary.org/wiki/肥皂; IPA: Wiktionary zh-pron Nanjing IPA, citation tone with the neutral second syllable left unmarked, as in the row's 肚子 tu˦ tsɿ
+    jbo: ["zbabu", "ˈzbabu"],  // jbovlaste (official Lojban dictionary), gismu zbabu "x1 is a quantity of/contains/is made of soap from source x2 of composition including x3" https://jbovlaste.lojban.org/dict/zbabu; IPA: Lojban orthography is fully phonemic, with penultimate stress (row: djacu /ˈdʒaʃu/)
   },
 };

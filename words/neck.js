@@ -594,6 +594,13 @@ WORDS.neck = {
     myz: "plain",
     tpi: "hnakko",
     pap: "plain",
+    lb: "halsaz",
+    ar_jo: "raqaba",
+    ar_ps: "raqaba",
+    io: "collum",
+    co: "collum",
+    koi: "plain",
+    syc: "plain",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1164,5 +1171,12 @@ WORDS.neck = {
     myz: ["ࡀࡐࡒࡅࡕࡀ", "apquta"],  // Comprehensive Aramaic Lexicon (CAL), entry ˀpqwtˀ, pqwtˀ n.m. 'neck' (Drower/Macuch 377a, 32a, 368a) "ˀpqwtˀ, pqwtˀ (ˀapqūṯā, pqūṯā) n.m. neck ... 1 neck JLAtg, JBAmb, JBA, JBAg, Man, LJLA ... § Form & Usage ▶ Mandaic apquta, pquta." https://cal.huc.edu/oneentry.php?lemma=%29pqwt%29%20N&cits=all; IPA: CAL names the Mandaic form apquta. Spelled letter by letter a-p-q-u-t-a in the row's plain style
     tpi: ["nek", "nek"],  // pl.wiktionary nek (tok pisin) 'szyja'; en.wiktionary nek 'neck, throat' "nek — szyja (pl); neck, throat (en)"; IPA: phonemic Tok Pisin orthography (wara /wara/)
     pap: ["garganta", "ɡarɡanta"],  // pl.wiktionary garganta (papiamento) "garganta — szyja; gardło"; IPA: phonemic Papiamentu orthography, row style without stress marks (kandela /kandela/)
+    lb: ["Hals", "hɑls"],  // en.wiktionary Hals (Luxembourgish) "IPA /hals/ [hɑl(t)s] … # neck # throat" https://en.wiktionary.org/wiki/Hals; IPA: Wiktionary phonetic [hɑl(t)s] without optional epenthetic t; row writes Kapp kɑp
+    ar_jo: ["رقبة", "ˈraɡaba"],  // en.wiktionary رقبة, South Levantine Arabic section "raʔabe <ˈrˤɑ.ʔɑ.be> Urban | raʔaba Urban | raɡaba <ˈrˤɑ.ɡɑ.ba> Bedouin … # neck" https://en.wiktionary.org/wiki/رقبة; IPA: Bedouin g-variant, as the row's قلب ɡalb, أزرق ˈʔazraɡ, حرق ˈħaraɡ
+    ar_ps: ["رقبة", "ˈraʔabe"],  // en.wiktionary رقبة, South Levantine Arabic section "raʔabe <p:ˈrˤɑ.ʔɑ.be> <q:Urban> … # neck" https://en.wiktionary.org/wiki/رقبة; IPA: urban ʔ-variant, as the row's قلب ʔalb, قهوة ˈʔahwe
+    io: ["kolo", "ˈkolo"],  // en.wiktionary kolo (Ido) "Ido: kolo … IPA /ˈkolo/ … # (anatomy) neck" https://en.wiktionary.org/wiki/kolo; IPA: Wiktionary io-IPA /ˈkolo/ (penultimate stress, as the row's kapo ˈkapo)
+    co: ["collu", "ˈkɔllu"],  // fr.wiktionary collu (corse) "collu {{pron|ˈkɔl.lu|co}} {{m}} # Cou." https://fr.wiktionary.org/wiki/collu; IPA: fr.wiktionary pronunciation ˈkɔl.lu, syllable dot dropped as in the row's acqua ˈakwa
+    koi: ["голя", "ɡoʎa"],  // en.wiktionary голя (Komi-Permyak); en.wiktionary neck translation table (Komi-Permyak: голя) "голя … /ˈɡoʎa/ [ˈɡo̞ʎä] … # neck" IPA: Wiktionary koi-IPA /ˈɡoʎa/; the row writes no stress mark (кынӧм kɨnəm)
+    syc: ["ܨܘܪܐ", "sˤawraː"],  // en.wiktionary ܨܘܪܐ (Classical Syriac) "IPA [sˤawrɑ] (singular) … # (Body parts) neck, throat" https://en.wiktionary.org/wiki/ܨܘܪܐ; IPA: Wiktionary [sˤawrɑ] in the row's notation (final -ā written aː: ܪܝܫܐ reːʃaː, ܡܝܐ majjaː)
   }
 };

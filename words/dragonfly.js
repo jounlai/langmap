@@ -549,6 +549,7 @@ WORDS.dragonfly = {
     pdc: "creature",
     pcd: "other",
     fr_class: "other",
+    men: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1053,5 +1054,6 @@ WORDS.dragonfly = {
     pdc: ["Schlangedokter", "ˈʃlaŋədɔktər"],  // M. B. Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), under schlange "schlange || biss, m, snake bite; -dokter [~~~], m, dragon-fly, devil's darning needle; ... -hieter, m, dragon-fly" https://archive.org/details/dictionaryofnone00lamb; IPA: Compound of Schlange + Dokter, read with the row's conventions (Wasser /vasər, Mudder /ˈmʊdər; unstressed -e and -er are /ə/, /ər/). Stress falls on the first part, as Lambert's accent marks show.
     pcd: ["madame", "madam"],  // G. A. J. Hécart, Dictionnaire rouchi-français (3rd ed. 1834), entry Madame; French Wiktionary libellule translation table (Picard: mademoiselle, madame) "Madame, sorte d'insecte, libellule. ... A Paris on dit demoiselle pour la hie et pour l'insecte." https://archive.org/details/dictionnairerouc00hcuoft; IPA: Regular French-based Picard spelling, as the row writes it (mère /mɛʁ). Rouchi (Valenciennes) is a Picard dialect.
     fr_class: ["demoiselle", "dəmwɛzɛl"],  // Dictionnaire de l'Académie française, 4th ed. (1762), entry DEMOISELLE (ARTFL Dictionnaires d'autrefois); 5th ed. (1798) has the same text "On appelle Demoiselles, Des poules de Numidie ... On appelle aussi de ce nom Certains insectes volans qui ont le corps fort long, les yeux fort gros, & quatre ailes." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: The row reads oi as /wɛ/ (étoile /etwɛl, oiseau /wɛzo, poisson /pwɛsɔ̃), so demoiselle is /dəmwɛzɛl/. Note: this is the 18th-century Académie; the 1694 edition gives only the 'young lady' and 'pavior's rammer' senses.
+    men: ["kpakpadia", "k͡pak͡padia"],  // F. W. H. Migeod, Mende Natural History Vocabulary (London: Kegan Paul, 1913), section 'Flies, Wasps, &c.', p. 26 (HathiTrust full text uc2.ark:/13960/t1sf2xc5z) "Kpakpadia (kpakpadie) ... Dragon-fly." https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t1sf2xc5z.txt; IPA: Mende spelling, where kp = labial-velar k͡p; the word has only a and i, so the ɛ/ɔ distinction Migeod's OCR loses doesn't come up. Tone is unmarked, as in the row samples (nja, ngɔmbu). The indefinite form is kpakpadia; kpakpadie is the definite form.
   },
 };

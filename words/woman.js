@@ -733,6 +733,13 @@ WORDS.woman = {
     bzg: "plain",
     xlu: "plain",
     oar: "antat",
+    lb: "frawjon",
+    co: "domina",
+    ar_ps: "imraa",
+    ar_jo: "imraa",
+    io: "mulier",
+    kok: "plain",
+    jam: "wifmann",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1438,5 +1445,12 @@ WORDS.woman = {
     bzg: ["sini", "sini"],  // Happart, Dictionary of the Favorlang Dialect of the Formosan Language (1650), tr. W. H. Medhurst, Batavia 1840 (archive.org dictionaryfavor00happgoog) "Sini, a woman. ... Sini, the female among beasts: applied to men, it means a married woman, who has had children: or who is become old" https://archive.org/details/dictionaryfavor00happgoog; IPA: Plain Latin letters at their row values. The row's grandmother cell is boesini /busini/ = boe + sini.
     xlu: ["wanatti-", "ˈwanatːi"],  // eDiAna (LMU Munich) lemma 458 "Lemma /wanatt(i)-/, Common Luwian, 'woman'. 'This lexeme is well attested in the Iron Age period.'" https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/458; IPA: eDiAna phonological form /wanatt(i)-/. The row's wife cell is the same word, wanatti- /ˈwanatːi/, and the brief counts a woman/wife word.
     oar: ["אנשה", "ʔanθaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ˀnth, ˀnttˀ, Form & Usage: 'OA construct: ˀšt; OfA also ˀnšh (i.e. ˀanṯā)' "ˀnth, ˀnttˀ (ˀa/i[n]tā, ˀa/i[n]təṯā, ˀa[n]təṯā, ˀattā) n.f. 1 woman (Common Aramaic) 2 wife ... OA construct: ˀšt" https://cal.huc.edu/oneentry.php?lemma=%29nth%20N; IPA: CAL vocalization ˀi[n]tā, in the absolute form, as the row gives husband בעל /beʕel/ from CAL. Caveat: CAL cites no Old Aramaic text for the absolute form; OA attests only the construct ˀšt. [verifier: The word is confirmed ('1 woman, Common Aramaic'). But the drafted spelling אנתה comes only from Qumran and Targum citations. For the early period CAL gives the]
+    lb: ["Fra", "fʀaː"],  // en.Wiktionary Fra (Luxembourgish) + IE-CoR Luxembourgish WOMAN "Fra: woman, lady; wife; IPA /fraː/ [fʀaː]. IE-CoR Fra [fʀaː]"; IPA: Wiktionary phonetic form (row uses ʀ: Réck ʀek)
+    co: ["donna", "ˈdɔnna"],  // fr.wiktionary donna (corse) "donna {{pron|ˈdɔn.na|co}} {{f}} — Femme." https://fr.wiktionary.org/wiki/donna; IPA: fr.wiktionary pron
+    ar_ps: ["مرة", "marˤa"],  // en.Wiktionary مرة (South Levantine Arabic) "mara /ˈmɑ.rˤɑ/: woman; wife"; IPA: Wiktionary ajp-IPA
+    ar_jo: ["مرة", "marˤa"],  // en.Wiktionary مرة (South Levantine Arabic) "mara /ˈmɑ.rˤɑ/: woman; wife"; IPA: Wiktionary ajp-IPA
+    io: ["muliero", "muliˈero"],  // en.Wiktionary muliero (Ido) "muliero: woman"; IPA: Ido regular spelling, penultimate-vowel stress with hiatus as row (fairo faˈiro)
+    kok: ["बायल", "baːjl"],  // en.Wiktionary बायल (Konkani) "बायल [bɑːjl]: woman; wife"; IPA: Wiktionary IPA in row style (आवय aːʋəj)
+    jam: ["uman", "uman"],  // en.Wiktionary uman (Jamaican Creole) "uman /uman/: woman; female"; IPA: Wiktionary IPA
   }
 };

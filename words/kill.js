@@ -545,6 +545,19 @@ WORDS.kill = {
     rsk: "biti",
     tpi: "kill",
     ohu: "wide",
+    yue_ts: "sha",
+    wuu_nb: "sha",
+    jbo: "plain",
+    mdf: "plain",
+    wo: "plain",
+    lb: "plain",
+    io: "occido",
+    non: "drepan",
+    hy_grab: "plain",
+    cu: "biti",
+    st: "buda",
+    nso: "buda",
+    nd: "buda",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1066,5 +1079,18 @@ WORDS.kill = {
     rsk: ["забиц", "ˈzabits"],  // en.wiktionary забиц (Pannonian Rusyn) "забиц … (transitive) to drive in, to hammer in; (transitive) to kill, to execute; rhymes -abit͡s" IPA: regular Rusyn spelling with fixed penultimate stress (the source's rhyme -abit͡s); row style вода ˈvɔda, пиц pits
     tpi: ["kilim i dai", "kilim i dai"],  // en.wiktionary kilim (Tok Pisin), usage notes "Kilim does not always imply killing, nor does dai always imply death, but kilim i dai does." https://en.wiktionary.org/wiki/kilim; IPA: regular Tok Pisin spelling, as the row (kaikai kaikai, dring driŋ)
     ohu: ["ölni", "ølni"],  // Szarvas & Simonyi, NySz II, s.v. 2. ÖL and még-öl (archive.org magyarnyelvtrt02szaruoft) "2. ÖL (... megh ölneek JordC. 598 ... meg ölni? NagyszC. 140): macto ... occido, neco ... interficio MA. um das leben bringen, töten PPB. Ne ölj: non occides (JordC. 366). ... Az farkas tégedet meg ewl: occidit (EhrC. 14" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: Pre-1526 codex citations: Jordánszky-kódex, Ehrenfeld-kódex, Domonkos-kódex 1517, and the infinitive in the Nagyszombati kódex (1512–13). Infinitive form as the row's eat/drink cells (ènni, ìnni). ö=/ø/.
+    yue_ts: ["杀", "sat˧˧"],  // en.wiktionary 殺 zh-pron (Taishanese, Taicheng) "(Taishanese, Taicheng) Wiktionary: sat1, Sinological IPA /sat̚³³/" https://en.wiktionary.org/wiki/殺; IPA: Wiktionary zh-pron Taishan IPA; the row writes simplified characters (番碱)
+    wuu_nb: ["杀", "sɐʔ˥˥"],  // en.wiktionary 殺 zh-pron (Northern Wu, Ningbo) "Sinological IPA (Ningbo): /sɐʔ⁵⁵/" https://en.wiktionary.org/wiki/殺; IPA: Wiktionary zh-pron Ningbo IPA; same checked-tone style as the row's 黑 hɐʔ˥˥
+    jbo: ["catra", "ˈʃatra"],  // jbovlaste, gismu catra "x1 (agent) kills/slaughters/murders x2 by action/method x3" https://jbovlaste.lojban.org/dict/catra; IPA: Lojban c = /ʃ/, penultimate stress
+    mdf: ["шавомс", "ˈʃavoms"],  // ru.wiktionary шавомс (Moksha) "ша́вомс: бить, колотить, побить; убить" IPA: stress mark in the source; the row's infinitive style (сускомс /ˈsuskoms/)
+    wo: ["rey", "rɛj"],  // fr.wiktionary rey (wolof), with audio Wo-rey.ogg "rey — verbe: Tuer." https://fr.wiktionary.org/wiki/rey; IPA: regular Wolof spelling; bare verb like the row's lekk
+    lb: ["ëmbréngen", "ˈəmbʁeŋən"],  // en.wiktionary ëmbréngen (Luxembourgish); LOD "From ëm- + bréngen. Verb: to kill, to murder" https://en.wiktionary.org/wiki/ëmbréngen; IPA: regular Luxembourgish spelling (ë = ə, é = e, ng = ŋ, r = ʁ), stressed separable prefix, as in the row's drénken /ˈdʁeŋkən/
+    io: ["ocidar", "otsiˈdar"],  // en.wiktionary ocidar (Ido), Progreso vol. reference "transitive: to slay, murder: kill with violence. La kavaliero ocidis la drako." https://en.wiktionary.org/wiki/ocidar; IPA: io-IPA: Ido c = /ts/, stress on the infinitive ending, as in the row's manjar /manˈʒar/
+    non: ["drepa", "ˈdrepɑ"],  // en.wiktionary drepa (Old Norse), citing Zoëga "Verb: to beat, to hit, to push; to kill, to slay" https://en.wiktionary.org/wiki/drepa; IPA: normalized ON reading in the row's style (eta /ˈetɑ/)
+    hy_grab: ["սպանանեմ", "spananem"],  // en.wiktionary սպանանեմ (Old Armenian) "transitive: to kill, to slay, to put to death ... սպանանել զմիմեանս 'to kill each other'" https://en.wiktionary.org/wiki/սպանանեմ; IPA: regular Grabar transliteration; 1sg present lemma as in the row's ուտեմ /utem/
+    cu: ["оубити", "ubiti"],  // en.wiktionary оубити (Old Church Slavonic), from Proto-Slavic *ubiti "Verb (pf): kill" IPA: regular OCS reading (оу = u), infinitive as in the row's пити /piti/
+    st: ["ho bolaya", "ho bolaja"],  // en.wiktionary bolaya (Sotho), from Proto-Bantu *-bʊ́daga "==Sotho== Verb: to kill" https://en.wiktionary.org/wiki/bolaya; IPA: regular Sesotho spelling (y = j), infinitive ho as in the row's ho ja /ho dʒa/
+    nso: ["go bolaya", "ɣo βolaja"],  // en.wiktionary bolaya (Northern Sotho) "==Northern Sotho== Verb: to kill" https://en.wiktionary.org/wiki/bolaya; IPA: regular Sepedi spelling, infinitive go as in the row's go ja /ɣo dʒa/ [verifier: en.wiktionary bolaya, Northern Sotho section: 'to kill', confirmed. The nso row writes b as β (mobu moβu, thaba ˈtʰaβa, seboko seβoko), so the IPA becomes ɣo βo]
+    nd: ["ukubulala", "ukuɓulala"],  // en.wiktionary bulala (Northern Ndebele) "==Ndebele== Verb (búlála): to kill" https://en.wiktionary.org/wiki/bulala; IPA: regular Ndebele spelling, uku- infinitive as in the row's ukudla [verifier: en.wiktionary bulala, Northern Ndebele section: {{nd-verb|búlála}} 'to kill', confirmed. The nd row writes b as implosive ɓ (ukuqabuza ukuǃaɓuza, komhlaba komɬa]
   }
 };

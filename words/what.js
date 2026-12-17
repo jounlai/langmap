@@ -627,6 +627,10 @@ WORDS.what = {
     ilo: "plain",
     bik: "anu",
     prs: "kwid",
+    la_late: "kwid",
+    sc: "plain",
+    lij: "plain",
+    syc: "ma",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1219,5 +1223,9 @@ WORDS.what = {
     ilo: ["ania", "ˈʔanja"],  // English Wiktionary 'ania' (Ilocano), ilo-IPA|ánia "ania — interrogative: what; pronunciation given as ánia" https://en.wiktionary.org/wiki/ania; IPA: Stress on the first syllable as given (ánia); glottal onset written as in the row (ʔaˈpoj)
     bik: ["ano", "ˈʔano"],  // English Wiktionary 'ano' (Central Bikol) "ano — interrogative: what; head forms áno, anó" https://en.wiktionary.org/wiki/ano; IPA: Stress as in the head form áno; glottal onset as in Philippine rows
     prs: ["چه", "tʃiː"],  // English Wiktionary 'چه' (Persian), with Dari pronunciation "چه — interrogative: what?; fa-IPA: či, prs=čī, čē, či" https://en.wiktionary.org/wiki/چه; IPA: The Dari (prs) pronunciation čī given in the source
+    la_late: ["quid", "kʷed"],  // Lewis & Short via Logeion "quis, quid ... pron. interrog. ... who? which? what?" https://logeion.uchicago.edu/quis; IPA: Row rule: short i→e, qu→kʷ (sanguis ˈsaŋɡʷes)
+    sc: ["ite", "ˈite"],  // Wiktionary (Sardinian ite) "Sardinian ite, IPA /ˈite/; pronoun # (interrogative) what" https://en.wiktionary.org/wiki/ite; IPA: Wiktionary IPA
+    lij: ["cöse", "ˈkɔːse"],  // Wiktionary (Ligurian cöse) "Ligurian cöse, IPA /ˈkɔːse/; pronoun # (interrogative) what" https://en.wiktionary.org/wiki/cöse; IPA: Wiktionary IPA
+    syc: ["ܡܢܐ", "maːnaː"],  // Wiktionary (Classical Syriac ܡܢܐ, etym. 4) citing Brockelmann 1995 p. 393b and CAL "IPA [mɑnɑ] Pronoun {{head|syc|pronoun|tr=mānā}} # alternative form of ܡܢ (mān) 'what; why'" https://en.wiktionary.org/wiki/ܡܢܐ; IPA: Wiktionary IPA + translit mānā, in row style (ܫܢܬܐ ʃattaː)
   }
 };

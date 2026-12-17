@@ -572,6 +572,13 @@ WORDS.laugh = {
     ga: "plain",
     ckb: "xand",
     xpr: "xand",
+    li: "hlahjan",
+    el_koi: "plain",
+    la_late: "ridere",
+    pnb: "hasati",
+    kok: "hasati",
+    mfe: "ridere",
+    kea: "ridere",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1107,5 +1114,12 @@ WORDS.laugh = {
     ga: ["déan gáire", "dʲiːnˠ ˈɡɑːɾʲə"],  // focloir.ie 'laugh' verb; Wiktionary déan, gáire "laugh verb 1 be laughing: bheith ag gáire, gáire a dhéanamh; 'he laughed when he heard it: rinne sé gáire nuair a chuala sé é'" https://www.focloir.ie/en/dictionary/ei/laugh; IPA: Wiktionary IPA déan (Connacht /dʲiːnˠ/), gáire /ˈɡɑːɾʲə/
     ckb: ["پێکەنین", "peːkaˈniːn"],  // Wiktionary English 'laugh' translation table, Central Kurdish "show mirth: Central Kurdish پێکەنین (pêkenîn)"; IPA: Wiktionary romanization pêkenîn, row style infinitive stress (xawˈtɪn)
     xpr: ["xand-", "xand"],  // IE-CoR, Parthian lexeme for 'laugh' (cognate set Proto-Indo-Iranian *kʰand-) "laugh | xandēd | xandeːd | xandeːd | xndyd | *kʰand- [Proto-Indo-Iranic]" https://iecor.clld.org/languages/parthian; IPA: The source gives the phonemic form /xandeːd/, cut to the stem as the row does (āxwar-, pī-, xwsp-).
+    li: ["lache", "laxə"],  // li.wiktionary lache (Algemein Gesjreve Limburgs + Mofers sections) "lache (Nederlands: lachen) ... Mofers: lache /laxə/ — zichbaar dan huuerbaar bliej zeen" https://li.wiktionary.org/wiki/lache; IPA: pronunciation given in the li.wiktionary entry: /laxə/
+    el_koi: ["γελᾶν", "ɡeˈlan"],  // LSJ γελάω via Logeion; NT Luke 6:21 γελάσετε "γελάω ... laugh" https://logeion.uchicago.edu/γελάω; IPA: Koine reading of the contracted infinitive, matching the row's κολυμβᾶν /kolymˈban/
+    la_late: ["ridere", "riˈdere"],  // Lewis & Short rīdeo (also Petronius) via Logeion; Georges "rīdĕo, si, sum, 2 (dep. collat. form ridetur, Petr. 57, 3) ... to laugh" https://logeion.uchicago.edu/rideo; IPA: Regular reading of the infinitive, parallel to the row's sedere /seˈdere/
+    pnb: ["ہسنا", "həsːɳaː"],  // en.wiktionary ਹੱਸਣਾ (Punjabi), sha=ہسنا "pa-verb sha=ہسنا; (intransitive) to laugh" https://en.wiktionary.org/wiki/ਹੱਸਣਾ; IPA: Read from the Gurmukhi spelling ਹੱਸਣਾ (adhak = geminate, ਣ = ɳ), in the row's infinitive style (کھانا /kʰaːɳaː/)
+    kok: ["हांसप", "hãːsəp"],  // en.wiktionary हांसप (Konkani) "IPA [hɑ̃ːsəp]; # to smile # to laugh" https://en.wiktionary.org/wiki/हांसप; IPA: Wiktionary IPA, written with the row's a (खावप /kʰaːʋəp/)
+    mfe: ["riye", "ʁije"],  // en.wiktionary riye (Mauritian Creole) "mfe-verb riy — to laugh" https://en.wiktionary.org/wiki/riye; IPA: Phonemic Kreol Morisien spelling, r = ʁ as in the row (bwar /bwaʁ/)
+    kea: ["ri", "ri"],  // en.wiktionary ri (Kabuverdianu) "ri — verb: to laugh" https://en.wiktionary.org/wiki/ri; IPA: Phonemic ALUPEC spelling, as in the row (kume /ˈkume/)
   }
 };

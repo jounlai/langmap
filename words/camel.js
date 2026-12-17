@@ -800,6 +800,10 @@ WORDS.camel = {
     hak_tw: "luotuo",
     nan_te: "luotuo",
     nan_qz: "luotuo",
+    zh_sc: "luotuo",
+    hak_hl: "luotuo",
+    yue_ts: "luotuo",
+    jbo: "plain",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1544,5 +1548,9 @@ WORDS.camel = {
     hak_tw: ["駱駝", "lok˥ tʰo˩˩"],  // English Wiktionary '駱駝', Hakka (Sixian) pronunciation "Hakka (Sixian) Pha̍k-fa-sṳ lo̍k-thò, IPA /lok̚⁵ tʰo¹¹/; 'camel (beast of burden)'" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Sixian IPA with tone letters as the row writes them (食 sɨt˥, 泅 tsʰiu˩˩)
     nan_te: ["骆驼", "loʔ˦ tʰoʔ˦"],  // English Wiktionary '駱駝', Teochew pronunciation "Teochew Peng'im loh8 toh8, IPA /loʔ⁴⁻² tʰoʔ⁴/; 'camel'" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Teochew IPA, citation tones as the row writes them (食 tsiaʔ˦); simplified characters as the row uses (阿妈)
     nan_qz: ["駱駝", "lɔk˨˦ to˨˦"],  // English Wiktionary '駱駝', Hokkien (Quanzhou) pronunciation "Hokkien POJ lo̍k-tô, IPA (Quanzhou) /lɔk̚²⁴⁻² to²⁴/; 'camel'" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Quanzhou IPA, citation tones as the row writes them (食 tsiaʔ˨˦, 泅 siu˨˦)
+    zh_sc: ["骆驼", "no˨˩ tʰo˨˩"],  // zh.wiktionary 駱駝, Chengdu reading "(成都話) 四川話拼音: no2 to2; 國際音標: /no²¹ tʰo²¹/" https://zh.wiktionary.org/wiki/駱駝; IPA: dictionary IPA; simplified characters as in the row
+    hak_hl: ["駱駝", "lok˨ tʰo˥˥"],  // zh.wiktionary 駱駝, Hailu Hakka reading "(海陸，包含竹東) 客家語拼音: logˋ to; 國際音標: /lok² tʰo⁵⁵/" https://zh.wiktionary.org/wiki/駱駝; IPA: dictionary IPA; the row writes a checked tone as ˨ (食 ʃit˨) and uses traditional characters
+    yue_ts: ["骆驼", "lɔk˥˥ huɔ˨˨"],  // zh.wiktionary 駱駝, Taishanese (Taicheng) reading "(台山話，台城) 維基詞典拼音: lok2 ho3; 國際音標: /lɔk̚⁵⁵ hᵘɔ²²/" https://zh.wiktionary.org/wiki/駱駝; IPA: dictionary IPA, with ᵘɔ written uɔ and no unreleased mark, as in the row (火 fuɔ˥˥, 黑 hak˥˥)
+    jbo: ["kumte", "ˈkumte"],  // jbovlaste (official gismu definition) "kumte — x1 is a camel/llama/alpaca/vicuna/dromedary of species/breed x2" https://jbovlaste.lojban.org/dict/kumte; IPA: regular Lojban spelling, penultimate stress
   },
 };

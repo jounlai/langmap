@@ -479,6 +479,19 @@ WORDS.sing = {
     hak_tw: "chang",
     haw: "plain",
     zh_wenyan_edu: "plain",
+    fro: "keh2n",
+    la_late: "keh2n",
+    ar_ps: "plain",
+    wo: "plain",
+    yua: "plain",
+    mnp: "chang",
+    hak_hl: "chang",
+    cpx: "chang",
+    pi_edu: "gayati",
+    fa_clas: "plain",
+    ace: "plain",
+    oj: "plain",
+    sco: "singwanan",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -919,5 +932,18 @@ WORDS.sing = {
     hak_tw: ["唱歌", "tsʰoŋ˥˥ ko˨˦"],  // 臺灣客家語常用詞辭典 (MOE) for 唱 and 歌, via moedict.tw; Wiktionary 唱歌 (Hakka Sixian) "唱：發出歌聲。例：唱山歌。四縣 cong⁵⁵; 歌 四縣 go²⁴; Wiktionary 唱歌 'to sing (songs)' Sixian /t͡sʰoŋ⁵⁵ ko²⁴/" https://www.moedict.tw/h/唱; IPA: MOE Sixian syllables and Wiktionary Sixian IPA, in the row's style (長 tsʰoŋ˩˩)
     haw: ["mele", "mele"],  // English Wiktionary mele (Hawaiian); Hawaiian in the 'sing' translation table "mele verb: to sing, chant; noun: chant, song, poem. IPA /ˈme.le/" https://en.wiktionary.org/wiki/mele; IPA: Wiktionary /ˈme.le/, no stress mark as in the row
     zh_wenyan_edu: ["歌", "kɔː˥"],  // 粵語審音配詞字庫 (CUHK); usage in 論語·述而 「子與人歌而善，必使反之，而後和之」 "歌 g o 1 ... 歌唱, 歌曲 ... 英譯: song, lyrics; sing, chant; 《論語》「子與人歌而善」" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%BAq; IPA: jyutping go1 written in the row's style (火 fɔː˧˥; tone 1 ˥)
+    fro: ["chanter", "tʃanˈter"],  // Wiktionary (Old French entry 'chanter') "Old French chanter, from Latin cantāre; IPA /t͡ʃanˈteːɾ/ (/kan-/ northern); # to pray (to God) # to sing" https://en.wiktionary.org/wiki/chanter; IPA: dictionary IPA written in the row's simpler style (laver /laˈver/, mangier /manˈdʒjer/)
+    la_late: ["cantare", "kanˈtare"],  // Wiktionary Latin 'canto' (cantō, cantāre, frequentative of canō); Lewis & Short s.v. canto "cantō … From canō 'sing' + -tō (frequentative). # syn. of canō: to sing, recite, play; Descendants: sc cantare, it/co cantà, ro cânta …" https://en.wiktionary.org/wiki/canto; IPA: regular Latin spelling written like the row's infinitives (manducare /manduˈkare/); stress on the long ā of the infinitive ending
+    ar_ps: ["يغنّي", "ˈjɣanni"],  // Wiktionary, South Levantine Arabic 'غنّى' (audio al-Lidd), conjugation table "South Levantine Arabic غنّى (ḡanna) II, IPA /ɣan.na/ — to sing. Subjunctive 3sg m يغنّي (yḡanni)" https://en.wiktionary.org/wiki/غنى; IPA: the 3sg subjunctive form yḡanni from the source table, matching the row's form (يضحك ˈjidˤħak)
+    wo: ["woy", "wɔj"],  // fr.wiktionary, Wolof entry 'woy' "Wolof: nom woy — chant ou poème chanté; verbe woy — Chanter." https://fr.wiktionary.org/wiki/woy; IPA: regular Wolof spelling: o = /ɔ/ (as in the row's ndox /ndɔx/), y = /j/
+    yua: ["kʼaay", "kʼàːj"],  // Wiktionary, Yucatec Maya entry 'kʼaay' "IPA /kʼàːj/ … Noun: a song … Verb (intransitive): to sing" https://en.wiktionary.org/wiki/kʼaay; IPA: dictionary IPA with tone, as the row writes taal /tàːl/
+    mnp: ["唱", "tsʰiɔŋ˧˧"],  // en.wiktionary 唱, Jian'ou reading "Northern Min (Jian'ou) Sinological IPA: /t͡sʰiɔŋ³³/" https://en.wiktionary.org/wiki/唱; IPA: dictionary IPA; single-character 唱 as in the other Sinitic rows (zh, gan, hsn, wuu_sz 唱)
+    hak_hl: ["唱", "tʃʰoŋ˩˩"],  // en.wiktionary 唱 / 唱歌, Hailu Hakka reading "Hakka (Hailu, incl. Zhudong) Sinological IPA: /t͡ʃʰoŋ¹¹/; 唱歌 /t͡ʃʰoŋ¹¹ ko⁵³/" https://en.wiktionary.org/wiki/唱; IPA: dictionary IPA, tone 11 as in the row (奶 nen˩˩)
+    cpx: ["唱", "tsʰieu˦˨"],  // en.wiktionary 唱 and 唱歌, Putian reading "唱 Putian: /t͡sʰieu⁴²/ (also literary /t͡sʰyɒŋ⁴²/); 唱歌 Putian: /t͡sʰieu⁴²⁻⁵⁵ kɒ⁵³³/" https://en.wiktionary.org/wiki/唱歌; IPA: dictionary IPA, colloquial reading (the one used in 唱歌 'sing a song'), citation tone without sandhi as in the row
+    pi_edu: ["gāyati", "ɡaːjati"],  // PTS Pali-English Dictionary s.v. Gāyati (via DSAL) "Gāyati [Vedic gai, gāyate] to sing, to recite, often comb. w. naccati to dance; … fut. gāyissati" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=gāyati; IPA: regular Pali romanization, 3sg present as in the row (hasati /hasati/, dadāti /dadaːti/)
+    fa_clas: ["سرودن", "suruːdan"],  // Wiktionary, Persian 'سرودن' (Classical reading from the fa-IPA template; from Middle Persian srūdan, cites MacKenzie) "{{fa-IPA|surūdan}} … Verb سُرودَن — # to sing, chant # to recite # to compose" https://en.wiktionary.org/wiki/سرودن; IPA: classical transliteration surūdan, written like the row's infinitives (مردن murdan, خندیدن xandiːdan)
+    ace: ["meulagu", "mɯlaɡu"],  // Wiktionary, Acehnese 'meulagu', citing Daud & Durie 1999 p. 19 "Acehnese, Verb: meulagu — To sing. References: Daud & Durie 1999, page 19" https://en.wiktionary.org/wiki/meulagu; IPA: regular Acehnese spelling eu = /ɯ/, as the row writes it (aneuk /anɯʔ/, seumantông /sɯmantoŋ/)
+    oj: ["nagamo", "naɡamo"],  // Ojibwe People's Dictionary, entry nagamo vai "nagamo vai — s/he sings; ninagam 1s ind; nagamo 3s ind; nagamod 3s conj; Stem: /nagamo-/" https://ojibwe.lib.umn.edu/main-entry/nagamo-vai; IPA: regular double-vowel spelling (short vowels only here), as in the row (makwa /makwa/)
+    sco: ["sing", "sɪŋ"],  // Dictionaries of the Scots Language (SND) s.v. SING v.1 "SING, verb 1; adverb; noun 1. Scots †forms in pr.p. singan(d) … Scots usages: … singin-cake, singin e'en (Hogmanay, when children went round the doors singing songs for cakes)" https://dsl.ac.uk/entry/snd/sing_v1_adv_n1; IPA: same spelling and vowel as the row's drink /drɪŋk/; DSL gives no special Scots pronunciation for this word
   }
 };

@@ -672,6 +672,10 @@ WORDS.road = {
     oc: "camminus",
     xlu: "plain",
     xag: "plain",
+    lb: "strata",
+    ar_ps: "tariq",
+    io: "via",
+    enm: "wegaz",
   },
   routes: {
     zalan: {"color":"#2563eb","emoji":"🌴","en":"Austronesian *zalan (jalan, dalan, ala)","ja":"オーストロネシア祖語 *zalan (jalan, dalan, ala)","ko":"오스트로네시아 조어 *zalan (jalan, dalan, ala)","zh":"原始南岛语 *zalan (jalan, dalan, ala)","yue":"原始南島語 *zalan (jalan, dalan, ala)","vi":"tiếng Nam Đảo nguyên thủy *zalan (jalan, dalan, ala)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *zalan (jalan, dalan, ala)","id":"Proto-Austronesia *zalan (jalan, dalan, ala)","hi":"आदि-ऑस्ट्रोनेशियाई *zalan (jalan, dalan, ala)","de":"uraustronesisch *zalan (jalan, dalan, ala)","fr":"le proto-austronésien *zalan (jalan, dalan, ala)","it":"il protoaustronesiano *zalan (jalan, dalan, ala)","es":"el protoaustronesio *zalan (jalan, dalan, ala)","pt":"o proto-austronésio *zalan (jalan, dalan, ala)","ru":"праавстронезийское *zalan (jalan, dalan, ala)","uk":"праавстронезійське *zalan (jalan, dalan, ala)","ar":"الأسترونيزية الأم *zalan (jalan، dalan، ala)","he":"הפרוטו-אוסטרונזית *zalan (jalan, dalan, ala)","sw":"Kiaustronesia asilia *zalan (jalan, dalan, ala)"},
@@ -1327,5 +1331,9 @@ WORDS.road = {
     oc: ["camin", "kaˈmi"],  // en.wiktionary camin (Occitan) "camin m … route; way (cf. Catalan camí, French chemin)" https://en.wiktionary.org/wiki/camin; IPA: Wiktionary IPA [kaˈmi]
     xlu: ["ḫarwa-", "ˈxarwa"],  // eDiAna entry 3033 (word family *h2ruu̯éh2- 'path'); see also entry 3037 "HLuw. /harwa-/ (possibly /harw(i)-/) written VIA-wa/i-, 'road'; acc. sg. /harwan/ VIA-wa/i-na (KARATEPE 1 §34, matching Phoenician drk 'road'); CLuw. ḫaruwa- (ḫa-ru-wa-aš), mostly written KASKAL" https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/3033; IPA: eDiAna phonemic /harwa-/. The laryngeal ḫ/h is written as in the row's pāḫur /ˈpaːxur (ḫ → x).
     xag: ["ľaqʼ", "ʎaqʼ"],  // W. Schulze, 'How much Udi is Caucasian Albanian?' (MPI Leipzig workshop abstract, 2011), and Schulze's glossed reading of the Mt Sinai palimpsest M13 77v/76r (2 Cor 11:26), LMU Munich teaching sheet 'Old Udi' "Schulze 2011: 'ľ > y as in ľaq' > yaq' 'way''. Palimpsest 2 Cor 11:26: "l'aq'-m-ox avel-om čar / way-PL-DAT2 much-COLL fold / 'Often on the roads'"" https://www.eva.mpg.de/lingua/conference/2011_caucasian_languages/pdf/Schulze.pdf; IPA: Gippert/Schulze transcription. ľ is the palatal lateral (it became y in Udi). The ejective qʼ is written with ʼ as in the row's hüwqʼen /hyqʼen.
+    lb: ["Strooss", "ʃtʁoːs"],  // en.wiktionary Strooss (Luxembourgish) "IPA /ʃtʀoːs/ … # street, road" https://en.wiktionary.org/wiki/Strooss; IPA: Wiktionary pronunciation section [verifier: Confirmed: /ʃtʀoːs/, 'street, road'. The row writes this same word as ʃtʁoːs inside Mëllechstrooss, so ʀ became ʁ.]
+    ar_ps: ["طريق", "tˤaˈriːʔ"],  // en.wiktionary طريق, South Levantine Arabic section "ajp-IPA ṭarīʔ <p:tˤɑˈriːʔ> … # way, road, track, route" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary phonemic form
+    io: ["voyo", "ˈvojo"],  // en.wiktionary voyo (Ido); en.wiktionary road translation table (Ido: choseo, voyo) "voyo # road, way" https://en.wiktionary.org/wiki/voyo; IPA: regular Ido orthography (y = /j/, penultimate stress) as the row's kapo ˈkapo, nazo ˈnazo
+    enm: ["wey", "wæi̯"],  // en.wiktionary wey (Middle English) "IPA /wæi̯/ … # way" https://en.wiktionary.org/wiki/wey; IPA: Wiktionary pronunciation /wæi̯/; the general Middle English word for a way or road [verifier: Confirmed: /wæi̯/, 'way'. The non-syllabic mark is kept, as in the row's reyn ræi̯n.]
   }
 };

@@ -602,6 +602,11 @@ WORDS.sky = {
     cv: "plain",
     rm: "caelum",
     hak_cn: "tian",
+    gsw: "himinaz",
+    nds: "plain",
+    co: "caelum",
+    pnb: "hacma",
+    niu: "langic",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1174,5 +1179,10 @@ WORDS.sky = {
     cv: ["тӳпе", "tyˈbe"],  // en.wiktionary тӳпе (Chuvash) "тӳпе … 1. top, peak … 6. sky, firmament (illustration: Тӳпе — The sky)" IPA: regular Chuvash rules the row already uses: stress on the last full vowel, voiceless stop voiced between vowels (упа uˈba, хура xuˈra)
     rm: ["tschiel", "tʃie̯l"],  // en.wiktionary tschiel (Romansh) "tschiel m (Rumantsch Grischun, Sursilvan, Sutsilvan, Surmiran) heaven, sky; from Latin caelum" https://en.wiktionary.org/wiki/tschiel; IPA: IPA from the RG spelling, the row's convention (chaschiel tɕaˈʒie̯l, tschintg tʃiŋk)
     hak_cn: ["天", "tʰiɛn˦"],  // en.wiktionary Module:dialect synonyms/zh/天空 (Meixian = 天); 天 zh-pron gd=tiên1 "["Meixian"] = { "天" }; zh-pron h=… gd=tiên1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/天空; IPA: Wiktionary Meixian romanisation tiên1 = /tʰi̯en⁴⁴/ (yinping 44), written with the row's tone letters [verifier: The Meixian 天 entry and the reading tiên1 are confirmed. The row already writes this character as tʰiɛn˦ in 天河 and 天弓, so the cell must match that, not tʰien˦˦.]
+    gsw: ["Himmel", "ˈhiməl"],  // en.wiktionary Himmel (Alemannic German) "IPA /ˈhim(ː)əl/ (Zürich), /ˈhɪmu/ (Bern); # sky # heaven" https://en.wiktionary.org/wiki/Himmel; IPA: Wiktionary Zürich IPA. The row's other cells use Zürich forms
+    nds: ["Heven", "ˈheːvn̩"],  // nds.wiktionary Heven "IPA nds-n [heːvn̩]; Luftruum, allens wat över de Eer is — An de Heven gifft dat vundaag keen Wulk" https://nds.wiktionary.org/wiki/Heven; IPA: nds.wiktionary IPA for Northern Low Saxon; the row also writes syllabic n̩ (eten /ˈeːtn̩/)
+    co: ["celu", "ˈtʃelu"],  // en.wiktionary celu (Corsican) "IPA /ˈt͡ʃe.lu/; (chiefly Cismontane) heaven, sky" https://en.wiktionary.org/wiki/celu; IPA: Wiktionary IPA
+    pnb: ["اسمان", "əsmaːn"],  // en.wiktionary ਅਸਮਾਨ (Punjabi), noun sha=اسمان tr=asmān, alt. sp. of ਆਸਮਾਨ 'sky'; IPA read from the transliteration asmān (the page's IPA is for the homograph 'unequal') "pa-noun m sha=اسمان tr=asmān; IPA /ə.sə̆.maː.n/" https://en.wiktionary.org/wiki/ਅਸਮਾਨ; IPA: Wiktionary IPA (reduced ə̆ left out) [verifier: The word is confirmed: Wiktionary ਅਸਮਾਨ, noun sha=اسمان tr=asmān, alt. spelling of ਆਸਮਾਨ 'sky'. But the cited IPA /ə.sə̆.maː.n/ belongs to the other etymology o]
+    niu: ["lagi", "laŋi"],  // POLLEX entry lagi.2 (Niue, Sperlich) "Niue | Lagi | Sky, heaven; to cloud over, to become overcast | (Sph)" https://pollex.org.nz/entry/lagi.2/; IPA: Niuean g = /ŋ/ (standard orthography)
   }
 };

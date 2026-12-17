@@ -491,6 +491,14 @@ WORDS.cold = {
     tpi: "kaldaz",
     myv: "kulma",
     sl: "xoldinu",
+    io: "plain",
+    lb: "kaldaz",
+    ar_jo: "barid",
+    ar_ps: "barid",
+    co: "frigidus",
+    la_late: "frigidus",
+    ln: "plain",
+    vi_nom: "leng",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -942,5 +950,13 @@ WORDS.cold = {
     tpi: ["kol", "kol"],  // Wiktionary Tok Pisin kol "kol adj: cold"; IPA: regular Tok Pisin orthography
     myv: ["кельме", "ˈkelʲme"],  // Wiktionary Erzya кельме; English 'cold' translation table "кельме keľme adj: cold; IPA /ˈkelʲme/"; IPA: Wiktionary IPA
     sl: ["hladen", "ˈxlaːdən"],  // Wiktionary Slovene hladen "hladen adj: cold; IPA /xláːdən/"; IPA: Wiktionary IPA, tone dropped as row (dober ˈdoːbər)
+    io: ["kolda", "ˈkolda"],  // en.wiktionary kolda (Ido section, io-IPA) "# cold — ant: varma (quote from Progreso 1914)"; IPA: io-IPA template / regular orthography
+    lb: ["kal", "kaːl"],  // en.wiktionary kal (Luxembourgish) + de.wiktionary kal (Luxemburgisch) "en: IPA /kaːl/ # cold; de: [1] kalt, Gegenwort waarm"; IPA: Wiktionary IPA
+    ar_jo: ["بارد", "ˈbaːrid"],  // en.wiktionary Module:Swadesh/data/ajp (South Levantine Arabic, item 181) + entry بارد (South Levantine Arabic) "m[181] بارد tr bārid ipa /ˈbaː.rid/; entry: # cold — الطقس بارد 'The weather is cold'"; IPA: Swadesh list IPA for South Levantine (Jordan/Palestine)
+    ar_ps: ["بارد", "ˈbaːrid"],  // en.wiktionary Module:Swadesh/data/ajp item 181 + entry بارد (South Levantine Arabic) "m[181] بارد tr bārid ipa /ˈbaː.rid/"; IPA: Swadesh list IPA (South Levantine = Palestinian/Jordanian)
+    co: ["freddu", "ˈfrɛddu"],  // fr.wiktionary freddu (corse) + en.wiktionary cold translations (Corsican: freddu) "'''freddu''' {{pron|ˈfrɛddu|co}} # Froid."; IPA: fr.wiktionary pronunciation
+    la_late: ["frigidus", "ˈfriɡʲedos"],  // en.wiktionary frigidus (Latin) "la-IPA frīgidus; # cold, cool, chilling, frigid; ant calidus"; IPA: Row convention: ĭ→e, ŭ→o, g palatal before front vowel (niger ˈneɡʲer)
+    ln: ["malíli", "malíli"],  // en.wiktionary malíli (Lingala) "# cold"; IPA: Tone-marked orthography, as row's máí
+    vi_nom: ["冷", "laɲ˧˨ʔ"],  // en.wiktionary lạnh (Vietnamese; Nôm 冷, 令) "vi-adj|[[冷]], [[令]] # cold (having a low temperature)"; IPA: Mirrors vi row lạnh laɲ˧˨ʔ
   }
 };

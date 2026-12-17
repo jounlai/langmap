@@ -620,6 +620,11 @@ WORDS.hair = {
     bzg: "plain",
     oar: "sar",
     xlu: "plain",
+    lb: "hera",
+    li: "hera",
+    ar_ps: "sar",
+    ar_jo: "sar",
+    io: "plain",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1220,5 +1225,10 @@ WORDS.hair = {
     bzg: ["tau", "tau"],  // Happart, Dictionary of the Favorlang dialect of the Formosan language, tr. W.H. Medhurst (1840), archive.org dictionaryfavor00happgoog (same source as the row: To 'water', Nai 'mother', Abas 'sea') "Tau, the hair of the head. (OCR reads 'Ton'; the alphabetical slot between Tattuppuk and Taugo fixes it as Tau. Compare 'Rattij, a hair' = a single hair)" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row's Dutch-based spelling read as written (chau → tʃau); au = /au/
     oar: ["שער", "saʕar"],  // Comprehensive Aramaic Lexicon (CAL), sˁr n.m. 'hair' (Common Aramaic; Dan 3:27) "sˁr, sˁrˀ (săˁar, saˁrā) n.m. hair 1 hair Common Aramaic ... Dan 3:27 שְׂעַר רֵאשְׁהוֹן śəˁar reˀšəhōn" https://cal.huc.edu/oneentry.php?lemma=s%28r%20N&cits=all; IPA: CAL vocalization śəˁar/săˁar, the construct shape as in the row's זרע /zraʕ/ [verifier: The word is confirmed: CAL sˁr, sˁrˀ (săˁar, saˁrā) n.m. 'hair', Common Aramaic. The row's זרע /zraʕ/ is CAL's own absolute vocalization (zraˁ), not a construct]
     xlu: ["tappān(i)-", "ˈtapːaːn"],  // eDiAna, Cuneiform Luwian tappān(i)- 'hair' (lemma 3190) "Starke 1990a:54, by way of comparison between the Hittite sequence tētana- laplēpa- enera- ... and CLuw. tappān(i)- ... lalp(i)- ... kuwannan(i)- 'hair ... eyelash ... eyebrow' ..., could show that tappān(i)- must denote" https://www.ediana.gwi.uni-muenchen.de/dictionary.php; IPA: Row convention for Cuneiform Luwian stems (tappaš- /ˈtapːas/, tummant- /ˈtumːant/): geminate pp = /pː/, ā = /aː/ [verifier: eDiAna headword 3190 'tappān(i)-' is glossed 'hair'. For stems with optional parts, the row leaves the optional part out (ipala/i- /ˈipala/), and the batch's se]
+    lb: ["Hoer", "ˈhoːɐ"],  // en.Wiktionary Hoer (Luxembourgish) + IE-CoR Luxembourgish HAIR "Hoer: hair; IPA /ˈhoːer/ [ˈhoː.ɐ]. IE-CoR: Hoer [ˈhoːɑ] 'no difference between collective, plural or singular'"; IPA: Wiktionary phonetic form
+    li: ["haor", "hɒːr"],  // li.wiktionary haor (AGL; Mofers lemma after Bakkes) "haor (Nederlands: haar) /hɒ̀:r/ — oetgrujtsele vanne hoed gemaak van keratien die e good deil vanne kop bedèkke"; IPA: li.wiktionary Mofers IPA, tone mark dropped
+    ar_ps: ["شعر", "ʃaʕr"],  // en.Wiktionary شعر (South Levantine Arabic) "šaʕr /ˈʃa.ʕ(ɪ)r/: hair"; IPA: Wiktionary ajp-IPA
+    ar_jo: ["شعر", "ʃaʕr"],  // en.Wiktionary شعر (South Levantine Arabic) "šaʕr /ˈʃa.ʕ(ɪ)r/: hair"; IPA: Wiktionary ajp-IPA
+    io: ["haro", "ˈharo"],  // en.Wiktionary haro (Ido) "haro: a hair (of a person's head)"; IPA: Ido regular spelling and penultimate stress, as row (matro ˈmatro)
   }
 };

@@ -572,6 +572,12 @@ WORDS.tail = {
     xng: "plain",
     so: "plain",
     ohu: "plain",
+    lb: "swanz",
+    io: "cauda",
+    hy_grab: "plain",
+    osp: "rapum",
+    sco: "tagla",
+    co: "cauda",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1123,5 +1129,11 @@ WORDS.tail = {
     xng: ["ᠰᠡᠭᠦᠯ", "seyl"],  // StarLing Mongolic etymological database (EDAL), entry Proto-Mongolian *seɣül "Meaning: tail; end ... Written Mongolian: segül (L 683) Middle Mongolian: se'ul (HY 15, SH), sūl, sɛbūl (IM), sul, siul (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=tail&method_meaning=substring; IPA: Secret History se'ül, rendered by the row's convention for the hiatus (ᠲᠡᠷᠢᠭᠦᠨ teri'ün → teriyn). Surface spelling matches the cmg row's ᠰᠡᠭᠦᠯ.
     so: ["dabo", "dabo"],  // Wiktionary dabo (Somali), citing Reinisch 1902 p. 97 "dabo — Noun (f): (anatomy) tail. Cognate with Rendille dab and Boni debe; related to dib" https://en.wiktionary.org/wiki/dabo; IPA: Regular Somali spelling, as the row writes biyo /bijo
     ohu: ["farok", "fɒrok"],  // UESz, entry farok, uesz-F.pdf "farok A: 1202–1203 k./ Forc [szn.] ...; 1372 u./ farkanac (JókK. 149) ... J: 1. ... 'az állati test hátulsó, többnyire elvékonyodó, kinyúló része | Schwanz, Schweif' ... 1372 u./ 'ua.' (JókK. 149)" https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Regular Hungarian orthography (a=/ɒ/, o=/o/), as in the row's hal /hɒl/ and orr /orː/. Attested in the Jókai Codex in the sense 'animal's tail'.
+    lb: ["Schwanz", "ʃwɑnts"],  // Lëtzebuerger Online Dictionnaire (LOD), entry SCHWANZ1 "Schwanz [ʃwɑnts] SUBST+M — 'tail (of an animal)'" https://lod.lu/artikel/SCHWANZ1; IPA: LOD IPA field
+    io: ["kaudo", "ˈkaudo"],  // Ido Wikivortaro (io.wiktionary), 'kaudo' "Semantiko: (1) Finala apendico di trunko en di multa animali. (Kaudo di la lemuro)" https://io.wiktionary.org/wiki/kaudo; IPA: Ido regular penultimate stress; au is an Ido diphthong
+    hy_grab: ["ագի", "aɡi"],  // Martirosyan, Etymological Dictionary (agi, p.5); HAB; NHB (via en.wiktionary 'ագի') "ագի (agi) noun — tail; instrumental singular ագաւ and ագւով are attested" https://en.wiktionary.org/wiki/ագի; IPA: Classical Armenian reading, as the row's other cells
+    osp: ["rabo", "ˈrabo"],  // Tentative Dictionary of Medieval Spanish p.424; Menéndez Pidal, Vocabulario del Cantar de mio Cid (via en.wiktionary 'rabo', Old Spanish) "rabo — tail (caudal appendage of an animal); syn. cola. [R:osp:TDMS|424] [R:osp:VCM|rabos]" https://en.wiktionary.org/wiki/rabo#Old_Spanish; IPA: Row's Old Spanish style: initial r trilled (rio /ˈrio/); spelling b kept as /b/, not v /β/ (bueno /ˈbweno/)
+    sco: ["tail", "tel"],  // Dictionaries of the Scots Language, SND 'TAIL' "TAIL, noun; verb. Also taill, tale; tjail (Shetland). Scots forms and usages. [′te(ə)l] I. n. 1. As in English" https://dsl.ac.uk/entry/snd/tail; IPA: SND [te(ə)l]; row's ai = /e/ (rain /ren/)
+    co: ["coda", "ˈkoda"],  // fr.wiktionary 'coda' (corse) "coda {{pron|ˈko.da|co}} f. — Queue. Du latin coda" https://fr.wiktionary.org/wiki/coda; IPA: fr.wiktionary IPA ˈko.da
   }
 };

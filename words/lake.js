@@ -529,6 +529,10 @@ WORDS.lake = {
     eu: "plain",
     fo: "plain",
     yi: "ezeran",
+    la_late: "lacus",
+    ja_heian: "hu",
+    fa_clas: "plain",
+    goh: "saiwiz",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1024,5 +1028,9 @@ WORDS.lake = {
     eu: ["aintzira", "ai̯nts̻iɾa"],  // fr.wiktionary aintzira (Basque) 'Lac'; en.wiktionary aintzira "aintzira — Lac. (fr.wiktionary); 'lake' (en.wiktionary)"; IPA: en.wiktionary /ai̯nt͡s̻iɾa/
     fo: ["vatn", "vahtn"],  // de.wiktionary vatn (Färöisch); fr.wiktionary vatn (Féroïen) "vatn — Wasser; Gewässer; Binnensee, See (de) / Eau; mer; Lac (fr)"; IPA: same word as row's water=vatn /vahtn/ (genuine polysemy water/lake)
     yi: ["אָזערע", "ˈɔzərə"],  // pl.wiktionary אָזערע (jidysz); en.wiktionary אָזערע 'lake' "אָזערע [ˈɔzɛʀɛ, ˈɔzəʀə] — jezioro; staw; kałuża"; IPA: pl.wiktionary IPA ˈɔzəʀə, r as in row style
+    la_late: ["lacus", "ˈlakos"],  // Lewis & Short via Logeion "lăcus, ūs, m. ... II A large body of water which rises and falls (opp. stagnum), a lake, pond" https://logeion.uchicago.edu/lacus; IPA: Row's Late Latin rule: short u→o and short a kept (ursus ˈorsos, cinis ˈkines); L&S marks lăcus
+    ja_heian: ["湖", "miduumi"],  // 精選版 日本国語大辞典 (kotobank) みずうみ【湖】 "みず‐うみ みづ‥【湖】〘名詞〙（「水海」の意）四面を陸地で囲まれて中に水をたたえたもの … [初出の実例]「水海は周り七里なり」(出雲風土記 733)" https://kotobank.jp/word/湖; IPA: Historical kana みづうみ read in row style (水 midu, 海 umi)
+    fa_clas: ["دریاچه", "darjaːtʃa"],  // Steingass, Comprehensive Persian-English Dictionary p. 517 (DSAL) "درياچه daryācha, A lake, pool, mere." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=daryacha&searchhws=yes; IPA: Steingass transliteration daryācha in row's Classical Persian style (دریا darˈjaː, برگ barɡ)
+    goh: ["sēo", "ˈseːo"],  // Köbler, Althochdeutsches Wörterbuch "sēo (1) 94, sē, ahd., st. M. (wa): nhd. See (F.), Meer, Teich, ... kleinerer See; ne. sea, lake, water; ÜG.: lat. ... lacus Gl, N" https://www.koeblergerhard.de/ahd/ahd_s.html; IPA: Köbler's vowel length marking in row style (jār jaːr); the row's sea cell is meri, so no clash
   }
 };

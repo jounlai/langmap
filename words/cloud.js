@@ -653,6 +653,14 @@ WORDS.cloud = {
     xng: "plain",
     rm: "nebhos",
     cjy: "yun",
+    lb: "wulkna",
+    io: "nubes",
+    ja_heian: "yun",
+    fro: "nubes",
+    sco: "klud",
+    co: "nubes",
+    ar_ps: "ghaym",
+    ar_jo: "ghaym",
   },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
@@ -1285,5 +1293,13 @@ WORDS.cloud = {
     xng: ["ᠡᠭᠦᠯᠡᠨ", "eylen"],  // Nugteren 2011, Mongolic Phonology and the Qinghai-Gansu Languages (LOT 289), Comparative Supplement s.v. *eülen "*eülen 'cloud'. ... MMo SH e'ule(n) H47, HY e'ülen M56, Muq e'ülen P168a, ü:len P383a ... WM egüle(n) L300b." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: MMo e'ülen in the row's conventions. ü is y (ᠨᠢᠳᠦᠨ /nidyn). The hiatus mark ' is dropped (ba'asun becomes ᠪᠠᠭᠠᠰᠤᠨ /baasun; ᠲᠡᠮᠡᠭᠡᠨ /temeen). The surface uses the Uyghur-Mongolian spelling, as in the row's other cells.
     rm: ["nivel", "ˈnivəl"],  // en.wiktionary nivel (Romansh), Etymology 1 "nivel (Rumantsch Grischun, Sutsilvan) cloud; from Latin nebula" https://en.wiktionary.org/wiki/nivel; IPA: IPA from the RG spelling, the row's convention (unstressed e = ə, as in morder ˈmɔrdər)
     cjy: ["云", "yŋ˩"],  // en.wiktionary Module:dialect synonyms/zh/雲 (Taiyuan 雲彩, 雲); 雲 zh-pron Jin "["Taiyuan"] = { "雲彩", "雲" }; zh-pron j=yng1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/雲; IPA: Wiktionary Jin (Taiyuan) romanisation yng1 = /yŋ¹¹/, written as the row writes the level tone (人 zəŋ˩); simplified script like the row (妈妈)
+    lb: ["Wollek", "ˈvolek"],  // Lëtzebuerger Online Dictionnaire (LOD), entry WOLLEK1 "Wollek [vˈolek] SUBST+F — de Wolke (am Himmel), fr nuage, en 'cloud (in the atmosphere)'; ex. 'et war keng eenzeg Wollek um Himmel'" https://lod.lu/artikel/WOLLEK1; IPA: LOD IPA vˈolek, stress mark moved to syllable start
+    io: ["nubo", "ˈnubo"],  // Ido Wikivortaro (io.wiktionary), 'nubo' "Semantiko: Vaporatra amaso en aero e formacita ek guteti di aquo o kristali di glacio. Morfologio: nub.o" https://io.wiktionary.org/wiki/nubo; IPA: Ido regular penultimate stress (row pluvo /ˈpluvo/)
+    ja_heian: ["雲", "kumo"],  // 学研全訳古語辞典 (Weblio古語辞典), くも【雲】 "くも【雲】名詞 ① 雲。晴れない心や、心の憂いをたとえることも多い。… 出典 新古今集 哀傷「なき人の形見のくもやしをるらむ」" https://kobun.weblio.jp/content/くも; IPA: Kana くも, row's Heian romanised IPA style (cf. 霧 kiɾi)
+    fro: ["nue", "ˈnyə"],  // fr.wiktionary 'nue' (ancien français), with attestations in the Voyage de saint Brandan and the Vie de saint Georges "nue, pron-recons nu.ə, f. — Nuage, nue. 'Nues grandes tenerge funt' (Voyage de saint Brandan, v. 1648); 'Tost après vint une nue' (Vie de saint Georges, fin XIIe s.)" https://fr.wiktionary.org/wiki/nue; IPA: Reconstructed nu.ə; the row writes Old French u as /y/ (lune /ˈlynə/, pluie /ˈplyjə/)
+    sco: ["clood", "klud"],  // Dictionaries of the Scots Language, SND 'CLUD, CLOOD' "CLUD, CLOOD, noun; verb. [klʌd, klud] Scots forms of English cloud (clud Sh., Ork., Bnff.; clood Edb., Ayr., Dmf., Rxb. 2000s). 1. A cloud in the sky" https://dsl.ac.uk/entry/snd/clud; IPA: SND pronunciation [klud] for the clood form
+    co: ["nivulu", "ˈniulu"],  // fr.wiktionary 'nivulu' (corse) "nivulu {{pron|ˈniu.lu|co}} m. — Nuage" https://fr.wiktionary.org/wiki/nivulu; IPA: fr.wiktionary IPA ˈniu.lu
+    ar_ps: ["غيمة", "ˈɣeːme"],  // en.wiktionary 'غيمة', South Levantine Arabic entry "ajp-IPA ḡēme [ˈɣeː.me] / ḡēma; coll. غيم ḡēm, pl. غيوم ḡyūm — cloud" https://en.wiktionary.org/wiki/غيمة#South_Levantine_Arabic; IPA: Wiktionary ajp IPA (matches ar_lev غيمة /ɣeːme/). Single source
+    ar_jo: ["غيمة", "ˈɣeːme"],  // en.wiktionary 'غيمة', South Levantine Arabic (covers Jordan) "ajp-IPA ḡēme [ˈɣeː.me] — cloud" https://en.wiktionary.org/wiki/غيمة#South_Levantine_Arabic; IPA: Wiktionary ajp IPA. Single source
   }
 };

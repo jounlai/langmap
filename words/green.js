@@ -1112,6 +1112,8 @@ WORDS.green = {
     kjp: "plain",
     vmf: "groniz",
     aiw: "plain",
+    ake: "plain",
+    ave: "plain",
   },
   routes: {
     groniz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *grōniz (green, grün, grøn)","ja":"ゲルマン祖語 *grōniz (green, grün, grøn)","ko":"게르만 조어 *grōniz (green, grün, grøn)","zh":"原始日耳曼语 *grōniz (green, grün, grøn)","yue":"原始日耳曼語 *grōniz (green, grün, grøn)","vi":"tiếng German nguyên thủy *grōniz (green, grün, grøn)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grōniz (green, grün, grøn)","id":"Proto-Jermanik *grōniz (green, grün, grøn)","hi":"आदि-जर्मेनिक *grōniz (green, grün, grøn)","de":"urgermanisch *grōniz (green, grün, grøn)","fr":"le proto-germanique *grōniz (green, grün, grøn)","it":"il protogermanico *grōniz (green, grün, grøn)","es":"el protogermánico *grōniz (green, grün, grøn)","pt":"o proto-germânico *grōniz (green, grün, grøn)","ru":"прагерманское *grōniz (green, grün, grøn)","uk":"прагерманське *grōniz (green, grün, grøn)","ar":"الجرمانية الأم *grōniz (green، grün، grøn)","he":"הפרוטו-גרמאנית *grōniz (green, grün, grøn)","sw":"Kijerumani asilia *grōniz (green, grün, grøn)"},
@@ -2205,5 +2207,7 @@ WORDS.green = {
     kjp: ["ယေဝ့်", "jɪ̂"],  // Kato 2009 (AALL 4:169-218) Hp column; Incubator Wp/kjp rainbow article.
     vmf: ["grün", "ɡryːn"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     aiw: ["qalʼabish", "kʼalʔabiʃ"],  // Tsuge, Yoichi (1996) On the Consonant Correspondences of South Omotic Languages, Senri Ethnological Studies 43:163-188, .
+    ake: ["isenan", "isenan"],  // Akawaio–English dictionary, SIL Webonary, via the webonary.work mirror, search 'green' "isenan ( cf : aꞌkʉra ) nom 1 something green; the colour of leaves Isenan pe yʉi esi. The tree is fresh and green. opp : kanpʉ ; opp : aipʉ . 2 something fresh 3 raw" https://www.webonary.work/akawaio/?s=green&search=Search; IPA: Regular Akawaio orthography with plain letter values, as in the row (tuna /tuna/, apok /apok/). It has the same -nan colour nominal pattern as the row's white cell aimuʼnan /aimuʔnan/.
+    ave: ["𐬰𐬀𐬌𐬭𐬌", "zairi"],  // Wiktionary Template:table:colors/ae (green = yellow = 𐬰𐬀𐬌𐬭𐬌). IE-CoR (iecor.clld.org) value 128-66-1: Younger Avestan 'green' = zairi.gaona, 'said of plants, so green as well as yellow'. Kroonen cites Av. zairi- 'yellow, greenish' "IE-CoR: "compound with gaona- 'colour'; said of plants, so 'green' as well as 'yellow'"; Wiktionary colour table: |green={{l-self|ae|𐬰𐬀𐬌𐬭𐬌}} |yellow={{l-self|ae|𐬰𐬀𐬌𐬭𐬌}}" https://iecor.clld.org/values/128-66-1; IPA: Same transliteration as this row's existing yellow cell 𐬰𐬀𐬌𐬭𐬌 /zairi/. This is a genuine yellow–green colour term, the same word as the row's 'yellow' (polysemy, like Akkadian warqum and Sumerian sig₇ on Wiktionary). The verifier may prefer the attested compound 𐬰𐬀𐬌𐬭𐬌.𐬔𐬀𐬊𐬥𐬀 zairi.gaona, which IE-CoR gives with phonemic zariɡau̯na.
   }
 };

@@ -550,6 +550,10 @@ WORDS.breast = {
     sl: "plain",
     bs: "plain",
     eu: "plain",
+    io: "plain",
+    lb: "brusts",
+    rar: "susu",
+    ty: "susu",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1074,5 +1078,9 @@ WORDS.breast = {
     sl: ["dojka", "ˈdoːjka"],  // SSKJ² (Slovar slovenskega knjižnega jezika), fran.si, entry dójka "dójka -e ž (ọ̄): 'vzboklina na ženskem oprsju z mlečnimi žlezami: otrok išče materino dojko'" https://fran.si/iskanje?View=1&Query=dojka; IPA: SSKJ accent ó (ọ̄) = long close o → /oː/, row style (koža /ˈkoːʒa/)
     bs: ["dojka", "ˈdoːjka"],  // English Wiktionary 'dojka' (Serbo-Croatian), citing Hrvatski jezični portal "IPA /dôːjka/; dȏjka f (Cyrillic до̑јка) 'breast (female organ)'" https://en.wiktionary.org/wiki/dojka; IPA: Wiktionary /dôːjka/ with the pitch accent written as stress plus length (the row marks length in sto /stoː/)
     eu: ["bular", "bular"],  // English Wiktionary 'bular' (Basque); translation table of 'breast' (Basque: bular, titi, ugatz) "IPA /bular/ [bu.lar]; noun 1. 'chest, breast', synonym ugatz" https://en.wiktionary.org/wiki/bular; IPA: Wiktionary IPA /bular/
+    io: ["mamo", "ˈmamo"],  // io.wiktionary 'mamo' "Saliajo migloba … di pektoro di la muliero, organo glandatra qua sekrecas lakto — en: breast, mamma" https://io.wiktionary.org/wiki/mamo; IPA: regular orthography, penultimate stress
+    lb: ["Broscht", "bʁoʃt"],  // Wiktionary 'Broscht' (Luxembourgish), citing LOD "IPA: /bʀoʃt/ … Noun Broscht f (plural Brëscht) chest (body part); breast" https://en.wiktionary.org/wiki/Broscht; IPA: Wiktionary pronunciation; ʀ written as ʁ to match row (drénken /ˈdʁeŋkən/)
+    rar: ["ū", "uː"],  // POLLEX entry *huhu (citing Buse) "Rarotongan | Uu | Nipple, breast" https://pollex.eva.mpg.de/entry/huhu/; IPA: macron = long vowel, as in row milk ū /uː/ (breast/milk polysemy)
+    ty: ["ū", "uː"],  // POLLEX entry *huhu (citing Davies 1851 Tahitian dictionary) "Tahitian | Uu | The name for milk; the breasts of any thing that gives milk" https://pollex.eva.mpg.de/entry/huhu/; IPA: macron = long vowel, as in row milk ū /uː/
   }
 };

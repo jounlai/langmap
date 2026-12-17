@@ -1180,5 +1180,11 @@
     "proto": "paus",
     "ruling": "inherited",
     "note": "Old Javanese susu 'breast' (Zoetmulder) continues Proto-Austronesian *susu — inheritance on a corpus row, not a leak. Ruled 2026-12-17 (gap survey round 2)."
+  },
+  "juc|wine": {
+    "form": "nure",
+    "proto": "p_tun",
+    "ruling": "inherited",
+    "note": "Jurchen nure 'wine' continues Proto-Tungusic *nure (Manchu nure) — inheritance on a corpus row, not a leak. Ruled 2026-12-17 (gap survey round 5)."
   }
 }

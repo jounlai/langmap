@@ -539,6 +539,13 @@ WORDS.knee = {
     mga: "glunos",
     he_mis: "birk",
     sd: "plain",
+    io: "genu",
+    lb: "knewa",
+    ar_jo: "birk",
+    ar_ps: "birk",
+    la_late: "genu",
+    osp: "genu",
+    tet: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1043,5 +1050,12 @@ WORDS.knee = {
     mga: ["glún", "ɡluːn"],  // English Wiktionary, Old Irish glún 'knee' (eDIL 26180, which covers Old and Middle Irish) "glún n (genitive glúne or glúnae) — knee; IPA /ˈɡluːn/" https://en.wiktionary.org/wiki/gl%C3%BAn; IPA: Wiktionary Old Irish pronunciation; the row already uses Old-Irish-style IPA (tene ˈtʲenʲe, ordu ˈorðu) [verifier: Confirmed: Wiktionary sga glún = knee, IPA /ˈɡluːn/. The stress mark is dropped because this row leaves single-syllable words unmarked (lám laːv, míl mʲiːl, ól ]
     he_mis: ["ברך", "ˈberex"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli and Yerushalmi, and the Midrashic Literature (Sefaria lexicon), s.v. בֶּרֶךְ "בֶּרֶךְ — knee. Y. Ber. I, 3ᵈ top. … Taan. 25ᵇ כמלא ב׳ המחרישה" https://www.sefaria.org/Jastrow; IPA: Jastrow's vowel pointing (segolate bérekh), read with the row's rules (kaf → x as in אוכל ʔoxel; penultimate stress as in גשם ˈɡeʃem)
     sd: ["گوڏو", "ɡoɗo"],  // Wiktionary گوڏو (Sindhi), citing Baloch's Sindhi dictionary "Pronunciation [ɡoɗo]; Noun گوڏو (goḍ̠o, Devanagari गोॾो) m: (anatomy) knee" https://en.wiktionary.org/wiki/گوڏو; IPA: Wiktionary IPA
+    io: ["genuo", "ˈɡenwo"],  // en.wiktionary genuo (Ido section); io-noun "Ido ... Pronunciation: /ˈɡe.nu.o/, /ˈɡenwo/ ... # (anatomy) knee"; IPA: Wiktionary IPA (second variant matches row style aquo ˈakwo)
+    lb: ["Knéi", "knɜɪ̯"],  // en.wiktionary Knéi (Luxembourgish) "IPA [knɜɪ̯] # knee"; IPA: Wiktionary IPA
+    ar_jo: ["ركبة", "ˈrukbe"],  // en.wiktionary Module:Swadesh/data/ajp item 82 + entry ركبة (South Levantine Arabic) "m[82] ركبة tr rukbe ipa /ˈruk.be/; entry ajp-IPA rukbe / rukba # knee"; IPA: Swadesh list IPA
+    ar_ps: ["ركبة", "ˈrukbe"],  // en.wiktionary Module:Swadesh/data/ajp item 82 + entry ركبة "m[82] ركبة tr rukbe ipa /ˈruk.be/ # knee"; IPA: Swadesh list IPA
+    la_late: ["genu", "ˈɡʲɛnu"],  // en.wiktionary genu (Latin) "la-noun genū 4th decl. # (literally, anatomy) a knee, kneejoint"; IPA: Row convention ĕ→ɛ, g palatal before e (centum ˈkʲɛnto, niger ˈneɡʲer)
+    osp: ["ynojo", "iˈnoʒo"],  // en.wiktionary ynojo (Old Spanish) "IPA /iˈnoʒo/ # knee"; IPA: Wiktionary IPA
+    tet: ["ain-tuur", "ain tuːr"],  // en.wiktionary ain-tuur (Tetum) "# knee"; IPA: Tetum orthography, double vowel long as row's bee beː
   }
 };

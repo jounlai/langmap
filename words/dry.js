@@ -523,6 +523,10 @@ WORDS.dry = {
     sm: "plain",
     bik: "plain",
     ohu: "plain",
+    hak_hl: "plain",
+    la_late: "siccus",
+    syc: "plain",
+    hy_grab: "plain",
   },
   family2: {
     it: "plain",
@@ -1014,5 +1018,9 @@ WORDS.dry = {
     sm: ["mago", "maŋo"],  // Pratt 1911 Samoan dictionary, via POLLEX-Online (MP.MAGO) ""Samoan | MP.MAGO | Mago | Dry up, be dry (as wood, clothes)"" https://pollex.eva.mpg.de/entry/mago/; IPA: Regular Samoan orthography (g = ŋ)
     bik: ["alang", "ʔaˈlaŋ"],  // en.wiktionary aláng (Central Bikol, Naga); Wiktionary 'dry' translation table (Bikol Central: alang, mara) "Adjective aláng: "dry, arid" (Naga); IPA /ʔaˈlaŋ/" https://en.wiktionary.org/wiki/alang; IPA: Wiktionary IPA /ʔaˈlaŋ/. Naga (standard Central Bikol) form chosen over Partido/Legazpi mará
     ohu: ["száraz", "saːrɒz"],  // UESz, entry száraz, uesz-SZ.pdf "száraz A: 1009/ Ʒaraʒwelgh [hn.] ...; 1227 Zarozpotok [hn.] (HOkm. 4: 6) ...; 1416 u./¹ zaꝛꝛaz (BécsiK. 18) J: ‹mn› 1. 1227 'nedvesség nélküli, eredeti nedvtartalmát elveszített | trocken, ausgetrocknet; dürr'" https://uesz.nytud.hu/files/uesz-SZ.pdf; IPA: Regular Hungarian orthography (sz=/s/, á=/aː/, a=/ɒ/), as in the row's szél /seːl/ and sárga /ʃaːrɡɒ/.
+    hak_hl: ["燥", "tsau˥˧"],  // 教育部臺灣客家語常用詞辭典 (via moedict /h/燥) "燥 海⃞zau⁵³ — 乾的、缺少水分的。" https://www.moedict.tw/h/燥; IPA: dictionary Hailu reading, z=/ts/ per row (左 tso˨˦); hak_tw also has 燥
+    la_late: ["siccus", "ˈsekkos"],  // Lewis & Short siccus "siccus, a, um, adj. … dry … 'siccum et sine umore ullo solum,' Quint." https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=siccus; IPA: masculine nominative as row (bonus /ˈbɔnos/), final -us → -os per row [verifier: L&S confirms siccus 'dry'. The row writes short ĭ as e (cinis /ˈkines/, piscis /ˈpeskʲes/, viridis /ˈβeredes/), so sĭccus becomes /ˈsekkos/.]
+    syc: ["ܝܒܝܫܐ", "jaβiːʃaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ybyš A "ybyš (yabbīš) adj. dry … Common … ܩܲܫܵܐ ܝܲܒܼܝܫܵܐ qašāˀ yabiyšāˀ : dry straw" https://cal.huc.edu/oneentry.php?lemma=yby%24%20A&cits=all; IPA: CAL Syriac vocalisation ܝܲܒܼܝܫܵܐ (rukkākhā on b), emphatic state as row (ܛܒܐ /tˤaːβaː/)
+    hy_grab: ["չոր", "tʃʰoɾ"],  // Wiktionary 'չոր' (Old Armenian) "Adjective: dry — չոր հաց 'dry bread'; cognate with Greek ξηρός" https://en.wiktionary.org/wiki/չոր; IPA: regular Classical Armenian values չ=/tʃʰ/, ր=/ɾ/ (row: ջուր /dʒuɾ/)
   }
 };

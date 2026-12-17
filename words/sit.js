@@ -555,6 +555,18 @@ WORDS.sit = {
     de_lu: "sed",
     nl_be: "sed",
     gl: "sed",
+    lb: "sed",
+    ar_ps: "qaad",
+    ar_ma: "plain",
+    co: "plain",
+    io: "sed",
+    el_grc: "plain",
+    fro: "sed",
+    hy_grab: "sed",
+    pnb: "upavis",
+    gn: "plain",
+    nd: "jikada",
+    ssw: "jikada",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1078,5 +1090,17 @@ WORDS.sit = {
     de_lu: ["sitzen", "ˈzɪtsn̩"],  // en.Wiktionary sitzen (German) "sitzen: to sit; IPA /ˈzɪtsn̩/ (Germany)" https://en.wiktionary.org/wiki/sitzen; IPA: Wiktionary IPA; Standard German row, same as the de row
     nl_be: ["zitten", "ˈzɪtən"],  // en.Wiktionary zitten (Dutch) "zitten (intransitive): to sit; IPA /ˈzɪ.tə(n)/" https://en.wiktionary.org/wiki/zitten; IPA: Wiktionary IPA, final -n kept per row style (eten ˈeːtən)
     gl: ["sentar", "senˈtaɾ"],  // Dicionario da Real Academia Galega, sentar "sentar verbo intransitivo 3: Pousar as nádegas sobre un sitio, descansando o peso do corpo sobre elas. O profesor sentou na cadeira." https://academia.gal/dicionario/-/termo/busca/sentar; IPA: regular Galician orthography, row style comer koˈmeɾ / camiñar kamiˈɲaɾ
+    lb: ["sëtzen", "ˈzətsən"],  // LOD SETZEN1; en.wiktionary sëtzen "LOD: sëtzen VRB, ipa zˈətsən, 'sitzen / être (assis) / to sit, in a sitting position'" https://lod.lu/artikel/SETZEN1; IPA: LOD IPA; Wiktionary /ˈzətsən/
+    ar_ps: ["يقعد", "ˈjoʔʕod"],  // en.wiktionary قعد, South Levantine Arabic "ajp-IPA ʔaʕad [ˈʔa.ʕad] (Ramallah); pres=بقعد boʔʕod; to sit down, to sit — قعدت آخر صفّ" https://en.wiktionary.org/wiki/قعد; IPA: Ramallah present boʔʕod, written with y- like the row's other present-tense cells
+    ar_ma: ["يجلس", "jiɡlas"],  // en.wiktionary جلس, Moroccan Arabic section "IPA /ɡlas/; ary-verb I tr=glas, np=يجلس nptr=yiglas; # to sit down" https://en.wiktionary.org/wiki/جلس; IPA: Wiktionary non-past transliteration yiglas. The row cites the non-past (يعوم jʕuːm)
+    co: ["pusà", "puˈza"],  // fr.wiktionary pusà (corse) "pusà {{pron|pu.ˈza|co}} intransitif — S'asseoir" https://fr.wiktionary.org/wiki/pusà; IPA: fr.wiktionary pron pu.ˈza
+    io: ["sidar", "siˈdar"],  // io.wiktionary sidar "sidar (netr.) — La korto di kasaco sidas en Paris; kompundo kunsidar" https://io.wiktionary.org/wiki/sidar; IPA: Regular Ido spelling, final-stressed infinitive
+    el_grc: ["καθῆσθαι", "katʰɛ̂ːstʰai̯"],  // LSJ κάθημαι; Bailly 2024 (inf. καθῆσθαι) via Logeion "Bailly: κάθ·ημαι (... inf. καθῆσθαι ...) : I être assis; GNW: zitten" https://logeion.uchicago.edu/κάθημαι; IPA: Attic reconstruction (η = ɛː, θ = tʰ, diphthong ai̯ as in the row's λευκός /leu̯kós/)
+    fro: ["seoir", "səˈoi̯r"],  // en.wiktionary seoir (Old French) "IPA /səˈoi̯ɾ/; to sit; (reflexive) se seoir to sit down" https://en.wiktionary.org/wiki/seoir; IPA: Wiktionary IPA, ɾ written r as the row does (rire /ˈrirə/)
+    hy_grab: ["նստիմ", "nstim"],  // en.wiktionary նստիմ (Old Armenian) "xcl-verb aor. նստայ; intransitive: to sit down, to be seated — նստել ի սեղան 'to sit down to table'" https://en.wiktionary.org/wiki/նստիմ; IPA: Letter-by-letter reading of the classical spelling. The row cites the 1sg present the same way (ծիծաղիմ /tsitsaɫim/)
+    pnb: ["بیٹھنا", "bɛːʈʰɳaː"],  // en.wiktionary ਬੈਠਣਾ (Punjabi), sha=بیٹھنا "pa-verb tr=baiṭhaṇā sha=بیٹھنا; # to sit down" https://en.wiktionary.org/wiki/ਬੈਠਣਾ; IPA: Read from the transliteration baiṭhaṇā (ai = ɛː, ṭh = ʈʰ, ṇ = ɳ)
+    gn: ["guapy", "ɡʷaˈpɨ"],  // es.wiktionary guapy (guaraní) "guapy — 1: sentarse, posarse" https://es.wiktionary.org/wiki/guapy; IPA: Regular Guaraní spelling (gu = ɡʷ, y = ɨ, final stress), in the row's style (karu /kaˈɾu/)
+    nd: ["ukuhlala", "ukuɬala"],  // en.wiktionary hlala (Northern Ndebele) "nd-verb hlala — to sit" https://en.wiktionary.org/wiki/hlala; IPA: Regular spelling (hl = ɬ), uku- infinitive as in the row (ukuhleka /ukuɬeka/)
+    ssw: ["kuhlala", "kuɬala"],  // en.wiktionary hlala (Swazi) "ss-verb hlala — (intransitive) to sit, to stay" https://en.wiktionary.org/wiki/hlala; IPA: Regular spelling (hl = ɬ), ku- infinitive as in the row (kuhleka /kuɬeka/)
   }
 };

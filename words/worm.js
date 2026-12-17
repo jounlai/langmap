@@ -457,6 +457,10 @@ WORDS.worm = {
     to: "plain",
     sm: "plain",
     bzg: "plain",
+    lb: "wrmis",
+    io: "wrmis",
+    sco: "wrmis",
+    tet: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -884,5 +888,9 @@ WORDS.worm = {
     to: ["ʻunufe", "ʔunufe"],  // en.wiktionary ʻunufe (Tongan) "ʻunufe /ʔu.nu.fe/ noun: worm, caterpillar, grub" https://en.wiktionary.org/wiki/ʻunufe; IPA: Wiktionary to-IPA; ʻ=/ʔ/ as row faʻē /faʔeː
     sm: ["anufe", "anufe"],  // POLLEX-Online, Samoan reflex (Pratt 1911, McP) "Samoan Anufe — Caterpillar. Worms, including intestinal worms (McP)." https://pollex.org.nz/search/?query=anufe&field=entry; IPA: regular Samoan orthography (PPn *ʔ lost in Samoan, so no glottal)
     bzg: ["kilal", "kilal"],  // Happart, Favorlang Vocabulary (1650), in Campbell 1896 (archive.org cu31924026424675) "kilal, an earth-worm." https://archive.org/details/cu31924026424675; IPA: Letters with their face value, as in the row's other plain-letter forms (kier /kier/)
+    lb: ["Wuerm", "vuːə̯m"],  // en.wiktionary Wuerm (Luxembourgish) "Wuerm … IPA /ˈvuːə̯m/ … # worm" https://en.wiktionary.org/wiki/Wuerm; IPA: Wiktionary pronunciation section [verifier: Confirmed: IPA /ˈvuːə̯m/, # worm. Stress mark dropped because the row writes monosyllables without one (Bam baːm, Wand vɑnt).]
+    io: ["vermo", "ˈvermo"],  // io.wiktionary vermo "Reptanta animaleto qua ne havas osti … en: worm; maggot, grub / de: Wurm / fr: ver" https://io.wiktionary.org/wiki/vermo; IPA: regular Ido orthography, penultimate stress as the row's kapo ˈkapo
+    sco: ["worm", "wʌrm"],  // Dictionaries of the Scots Language, SND s.v. WORM "WORM, noun; verb. Also worum …, wirm …; wurrum. [wʌr(ə)m; chiefly Shetland wɪrm] Scots forms and usages. I. n. Scots forms of English worm" https://dsl.ac.uk/entry/snd/worm; IPA: SND pronunciation [wʌr(ə)m] (general, non-Shetland), without the optional epenthetic schwa
+    tet: ["ular", "ular"],  // en.wiktionary ular (Tetum); en.wiktionary worm translation table (Tetum: ular) "ular # worm" https://en.wiktionary.org/wiki/ular; IPA: phonemic Tetum orthography, as the row's ulun ulun, ahi ahi
   }
 };

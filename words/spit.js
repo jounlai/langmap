@@ -389,6 +389,10 @@ WORDS.spit = {
     is: "plain",
     mg: "plain",
     zh_wenyan_edu: "plain",
+    non: "spaetan",
+    enm: "spaetan",
+    fro: "craccare",
+    syc: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -738,5 +742,9 @@ WORDS.spit = {
     is: ["hrækja", "ˈr̥aiːca"],  // English Wiktionary hrækja "hrækja (weak verb, past hrækti, supine hrækt) to spit, to expectorate. IPA: [ˈr̥aiːca]" https://en.wiktionary.org/wiki/hrækja; IPA: Wiktionary IPA, same style as the row (ˈcɛːva, ˈsɪɲca)
     mg: ["mandrora", "manˈɖʐura"],  // Tenymalagasy (Rakibolana malagasy) "mandrora — Fototeny: rora; matoantenin'ny mpanao; Ny lasa: nandrora ... Fanazavàna: Manipy rora (to throw out spittle)" https://tenymalagasy.org/bins/teny2/mandrora; IPA: regular Malagasy spelling in the row's style: dr = retroflex affricate (row misotro /miˈsuʈʂu/), o = u, stress on dro
     zh_wenyan_edu: ["唾", "tʰɔː˧"],  // 粵語審音配詞字庫 (CUHK) for the Cantonese reading; usage in 左傳·僖公三十三年 「不顧而唾」 "唾 t o 3 ... 唾液, 唾棄, 唾罵 ... 英譯: spit; 《左傳》「不顧而唾」(spat without looking back)" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%B3%E8; IPA: jyutping to3 written in the row's style (tone ˧ as in 震 tsɐn˧)
+    non: ["spýta", "ˈspyːtɑ"],  // Zoëga, A Concise Dictionary of Old Icelandic (via en.wiktionary 'spýta', R:non:Zoega) "spýta (spýtta, spýttum, spýttr) — to spit, to skewer; to spit saliva" https://en.wiktionary.org/wiki/spýta#Old_Norse; IPA: Standard Old Norse normalised spelling: ý=/yː/, row writes a as ɑ (vatn /vɑtn/)
+    enm: ["spitten", "ˈspitən"],  // Middle English Dictionary, spitten v.(1), MED42279 (as cited in en.wiktionary 'spit') "enm spitten 'to spit (blood, phlegm, saliva, venom, etc.); of a fire: to emit sparks', from OE spittan" https://quod.lib.umich.edu/m/middle-english-dictionary/dictionary/MED42279; IPA: Row's ME infinitive -en /ən/ style (eten /ˈɛːtən/), short i
+    fro: ["crachier", "kraˈtʃjer"],  // fr.wiktionary 'crachier' (ancien français) "crachier — verbe (fro): Cracher. Synonymes: espuer. Étymologie: onomatopée crac" https://fr.wiktionary.org/wiki/crachier; IPA: Old French ch=/tʃ/, -ier as row mangier /manˈdʒjer/, baisier /bajˈzjer/
+    syc: ["ܪܩ", "raq"],  // SEDRA (Beth Mardutho), word ܪܩ, lexeme 3069 "ܪܰܩ verb — 'spit', 'Ia to spit'; related noun ܪܰܘܩܳܐ 'spittle, spitting'" https://sedra.bethmardutho.org/api/word/ܪܩ.json; IPA: SEDRA vowelling ܪܰܩ; row's perfect 3ms verb form (ܫܡܥ /ʃmaʕ/)
   }
 };

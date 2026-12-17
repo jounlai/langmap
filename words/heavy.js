@@ -543,6 +543,19 @@ WORDS.heavy = {
     xng: "kundu",
     pzh: "plain",
     bzg: "plain",
+    pms: "gwrehus",
+    lij: "gwrehus",
+    mak: "plain",
+    mni: "plain",
+    quz: "plain",
+    tsg: "bereqat",
+    tet: "plain",
+    evn: "xorge",
+    kea: "pensare",
+    cho: "plain",
+    stq: "swer",
+    pdc: "swer",
+    dv: "plain",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1057,5 +1070,18 @@ WORDS.heavy = {
     xng: ["ᠬᠦᠨᠳᠦ", "kyndy"],  // StarLing Mongolic etymological database (Starostin–Dybo–Mudrak, EDAL), entry Proto-Mongolian *kün- "Meaning: 1 heavy, difficult 2 respect, authority ... Written Mongolian: kündü 1,2 (L 501, 502) Middle Mongolian: kundu (HY 52, SH), kundule- 'to respect' (HY t), kondu (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=heavy&method_meaning=substring; IPA: The Secret History and Hua-yi yiyu form is kündü (StarLing writes ü as u on the Middle Mongolian line, as in its kojiten = köjiten). The row writes ü as y (ᠨᠢᠳᠦᠨ /nidyn/), so the IPA is kyndy. The surface is the Written Mongolian spelling kündü.
     pzh: ["haideng", "haidəŋ"],  // ABVD, Pazih F69 (Ferrell 1969) and Pazih LTs (Auran) (Li & Tsuchida), parameter 142 'heavy' "Pazeh-Kahabu | Pazih F69 (Ferrell (1969)) | haiżə́ŋ / haidə́ŋ ; Pazih LTs (Auran) (Paul Jen-kuei Li, Shigeru Tsuchida) | ideng-" https://abvd.clld.org/valuesets/266-142_heavy-266; IPA: The IPA is Ferrell's phonetic haidə́ŋ with the stress mark dropped, as the row writes none. The surface spells it in the row's Li–Tsuchida orthography (ə = e, ŋ = ng, as in terehen /təɾəhən/, urung /uruŋ/), and that orthography's root is ideng-.
     bzg: ["mataoch", "mataotʃ"],  // ABVD parameter 142 'heavy': Favorlang F69 (Ferrell 1969) mataoch; Favorlang OL03 (Ogawa) mata-och 'heavy, pregnant'; Babuza Ts82 (Tsuchida 1982) mattao / mata-och "Babuza | Favorlang F69 (Ferrell (1969)) | mataoch ; Babuza Ts82 (Tsuchida (1982)) | mattao (1-1) ; mata-och (7) ; Favorlang OL03 (Naoyoshi Ogawa) | mata-och | heavy, pregnant" https://abvd.clld.org/values?parameter=142_heavy; IPA: Three listings in Favorlang spelling agree. ch = /tʃ/, as the row reads it (fire chau /tʃau/, burn chummar /tʃumːar/), and the hyphen is dropped.
+    pms: ["gravos", "ɡraˈvus"],  // en.wiktionary gravos (Piedmontese); en 'heavy' translation table "gravos — heavy. IPA /ɡraˈvus/" https://en.wiktionary.org/wiki/gravos; IPA: dictionary IPA
+    lij: ["grâve", "ˈɡraːve"],  // en.wiktionary grâve (Ligurian), via kaikki.org "grâve (adj) — heavy. IPA /ˈɡraːve/" https://en.wiktionary.org/wiki/grâve; IPA: dictionary IPA
+    mak: ["battalaʼ", "ˈbatːalaʔ"],  // en.wiktionary battalaʼ (Makasar; Cense 1979) "battalaʼ (adj) — heavy, burdensome, weighty. IPA /ˈbatːalaʔ/ [ˈɓat̪.t̪ʰa.laʔ]" https://en.wiktionary.org/wiki/battalaʼ; IPA: dictionary IPA, geminate written double as in the row's panno /ˈpanno/ [verifier: The word is confirmed. The rendered IPA is /ˈbatːalaʔ/, and the row writes geminates with ː (ˈamːaʔ, ˈbutːa, ˈtalːu; panno is the outlier). Corrected to the dic]
+    mni: ["ꯑꯔꯨꯝꯕ", "ərumbə"],  // en.wiktionary ꯑꯔꯨꯝꯕ (Manipuri), via kaikki.org "ꯑꯔꯨꯝꯕ (adj) — heavy. [ɐɾumbɐ]" https://en.wiktionary.org/wiki/ꯑꯔꯨꯝꯕ; IPA: dictionary phonetic transcription, written in the row's ə style (ꯑꯆꯧꯕ /ətʃəubə/)
+    quz: ["llasaq", "ˈʎasaq"],  // en.wiktionary llasaq (Quechua); en 'heavy' translation table "llasaq (adj) — heavy" https://en.wiktionary.org/wiki/llasaq; IPA: regular Southern Quechua orthography (ll = ʎ, q = uvular, penultimate stress as in the row's allin /ˈaʎin/)
+    tsg: ["mabuggat", "mabuɡˈɡat"],  // en.wiktionary mabuggat (Tausug); en 'heavy' translation table "mabuggat (adj) — heavy. IPA /mabuɡɡat/ [ma.βʊɡ̚ˈɡɑt̪̚]" https://en.wiktionary.org/wiki/mabuggat; IPA: dictionary IPA with stress from the phonetic form
+    tet: ["todan", "todan"],  // en.wiktionary todan (Tetum); en 'heavy' translation table "todan (adj) — heavy" https://en.wiktionary.org/wiki/todan; IPA: regular Tetum orthography (row: han /han/, boot /boːt/)
+    evn: ["ургэ", "urɡə"],  // en.wiktionary ургэ (Evenki); en 'heavy' translation table "ургэ (adj) — heavy" IPA: regular Evenki Cyrillic (э = ə as in the row's нюриктэ /ɲuriktə/)
+    kea: ["pizadu", "piˈzadu"],  // en.wiktionary pizadu (Kabuverdianu), via kaikki.org "pizadu (adj) — heavy" https://en.wiktionary.org/wiki/pizadu; IPA: phonemic ALUPEC spelling, penultimate stress as in the row's kabelu /kaˈbelu/
+    cho: ["wiki", "wiːki"],  // en.wiktionary wiki (Choctaw; headword wīki, traditional weki) "wiki (adj) — heavy" https://en.wiktionary.org/wiki/wiki; IPA: regular Choctaw orthography (row: chito /tʃito/) [verifier: The word is confirmed ('heavy'). The Wiktionary headword is wīki, with a macron marking a long vowel, and the row writes length where the source marks it (yakni]
+    stq: ["sweer", "sveːr"],  // en.wiktionary sweer (Saterland Frisian), via kaikki.org "sweer (adj) — heavy. IPA /sveːr/" https://en.wiktionary.org/wiki/sweer; IPA: dictionary IPA
+    pdc: ["schwaer", "ʃvɛːr"],  // en.wiktionary schwaer (Pennsylvania German) "schwaer (adj) — heavy" https://en.wiktionary.org/wiki/schwaer; IPA: Buffington–Barba spelling (ae = eː, w = v as in the row's Wasser /vasər/) [verifier: The word is confirmed ('heavy; difficult'). The row writes Buffington–Barba ae as ɛː (Baer bɛːr, Kaes kɛːs, Draen drɛːn), not eː.]
+    dv: ["ބަރު", "baɾu"],  // en.wiktionary ބަރު (Dhivehi), via kaikki.org "ބަރު (adj) — heavy, weighty, burdensome, cumbersome. IPA /ba.ɾu/" https://en.wiktionary.org/wiki/ބަރު; IPA: dictionary IPA
   }
 };

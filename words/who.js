@@ -655,6 +655,16 @@ WORDS.who = {
     as: "kwis",
     oc: "plain",
     xlu: "kwis",
+    io: "kwis",
+    fa_clas: "kwis",
+    la_late: "kwis",
+    syc: "mann",
+    kbd: "plain",
+    zza: "plain",
+    lad: "ken",
+    pag: "plain",
+    evn: "plain",
+    rup: "kwis",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1276,5 +1286,15 @@ WORDS.who = {
     as: ["কোন", "kʊn"],  // en.wiktionary কোন (Assamese), via kaikki.org "কোন Assamese pron /kʊn/ — 'who, which'" https://en.wiktionary.org/wiki/কোন; IPA: dictionary IPA
     oc: ["qual", "kal"],  // fr.wiktionary qual (Occitan, norme classique) "=== pronom interrogatif === '''qual''' {{pron|'kal|oc}} {{mf}} {{invariable}} # Qui, quel (appliqué à des personnes)." https://fr.wiktionary.org/wiki/qual; IPA: dictionary IPA (fr.wiktionary pron) [verifier: Confirmed interrogative pronoun 'Qui' (examples: 'Qual sètz ?'), pron 'kal. The row puts no stress mark on one-syllable words (fuòc fɥɔk), so ˈkal becomes kal.]
     xlu: ["kwis", "kwis"],  // eDiAna lemma 2889 HLuw. /kwi-/kwa-/ kwa/i-i- "Hieroglyphic Luwian /kwi-/kwa-/, kwa/i-i- 'who, what, which' ... nom. sg. c. /kwis/ kwa/i-i-sa KARKAMIŠ A1a, §30" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=2889; IPA: eDiAna's own phonemic form /kwis/ (nom. sg. c.)
+    io: ["qua", "kwa"],  // io.wiktionary 'qua' (Ido Wikivortaro) "(pronomo questionala): "Qua persono … ?" — en: which; what, who; de: wer" https://io.wiktionary.org/wiki/qua; IPA: regular Ido orthography qu=/kw/ (row: aquo /ˈakwo/)
+    fa_clas: ["کی", "kiː"],  // Steingass p.1067 (DSAL) "— kī, Who? which? what? … kiyān (pl. of kī), Who? what persons?" https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=کی&searchhws=yes; IPA: Steingass transliteration kī (long ī)
+    la_late: ["quis", "kʷes"],  // Lewis & Short quis "quis, quid … pron. interrog. … who? which? what? what man?" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=quis1; IPA: qu=/kʷ/ per row (aqua /ˈakʷa/) [verifier: L&S: 'who? which? what?'. Short ĭ becomes e under the row convention (cinis /ˈkines/, lapis /ˈlapes/).]
+    syc: ["ܡܢ", "man"],  // Comprehensive Aramaic Lexicon (CAL), lemma mn R "mn (man) pron. who? 1 who, whom? Common Aramaic" https://cal.huc.edu/oneentry.php?lemma=mn%20R&cits=all; IPA: CAL vocalisation (man)
+    kbd: ["хэт", "xat"],  // Wiktionary 'хэт' (East Circassian/Kabardian) "IPA: [xat] … who" IPA: Wiktionary pronunciation; matches row (анэ /ana/)
+    zza: ["kam", "kam"],  // Wiktionary 'kam' (Zazaki); alt. form kom "Pronoun: who. IPA /cam/" https://en.wiktionary.org/wiki/kam#Zazaki; IPA: row orthography rule k=/k/ (kutık /kutɨk/); Wiktionary records a palatalised /cam/
+    lad: ["ken", "ken"],  // Wiktionary 'ken' (Ladino), citing Folkmasa dictionary "From Old Spanish quien … Pronoun (Hebrew spelling קין) who; whom — 'Dime kon ken andas, te dire ken sos.'" https://en.wiktionary.org/wiki/ken#Ladino; IPA: regular Ladino Aki Yerushalayim orthography (row: komer /komeɾ/)
+    pag: ["siopa", "ˈsjopa"],  // Wiktionary 'siopa' (Pangasinan) "Hyphenation sio‧pa, IPA /ˈsjopa/ … Pronoun: who — Siopa 'yo? Who is this?" https://en.wiktionary.org/wiki/siopa; IPA: Wiktionary pronunciation
+    evn: ["ӈӣ", "ŋiː"],  // Wiktionary ӈи (Evenki), headword ӈӣ "Pronoun ңи (tr. ŋi), alt. spelling of ӈи — who (listed in translations of 'who')" IPA: transliteration ŋi; as in row (ӈинакин /ŋinakin/) [verifier: Wiktionary's Evenki pronoun 'who' has the headword ӈӣ, with a long vowel. The row marks vowel length with a macron (мӯ /muː/), so the cell becomes ӈӣ /ŋiː/.]
+    rup: ["tsini", "ˈtsini"],  // Wiktionary 'tsini' (Aromanian), alt. tsine "Probably from Vulgar Latin *quene, from Latin quem … Pronoun tsini: who. Compare Romanian cine" https://en.wiktionary.org/wiki/tsini; IPA: regular Aromanian orthography ts=/ts/ as row (tser /tser/)
   }
 };

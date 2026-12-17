@@ -1193,6 +1193,8 @@ WORDS.salt = {
     luz: "namak",
     vmf: "sehl",
     nmn: "plain",
+    emy: "atzam",
+    hts: "plain",
   },
   routes: {
     sehl: {"color":"#2563eb","emoji":"🧂","en":"Proto-Indo-European *séh₂ls (salt, sel, соль)","ja":"印欧祖語 *séh₂ls (salt, sel, соль)","ko":"인도유럽 조어 *séh₂ls (salt, sel, соль)","zh":"原始印欧语 *séh₂ls (salt, sel, соль)","yue":"原始印歐語 *séh₂ls (salt, sel, соль)","vi":"tiếng Ấn-Âu nguyên thủy *séh₂ls (salt, sel, соль)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₂ls (salt, sel, соль)","id":"Proto-Indo-Eropa *séh₂ls (salt, sel, соль)","hi":"आदि-भारोपीय *séh₂ls (salt, sel, соль)","de":"urindogermanisch *séh₂ls (salt, sel, соль)","fr":"le proto-indo-européen *séh₂ls (salt, sel, соль)","it":"il protoindoeuropeo *séh₂ls (salt, sel, соль)","es":"el protoindoeuropeo *séh₂ls (salt, sel, соль)","pt":"o proto-indo-europeu *séh₂ls (salt, sel, соль)","ru":"праиндоевропейское *séh₂ls (salt, sel, соль)","uk":"праіндоєвропейське *séh₂ls (salt, sel, соль)","ar":"الهندو-أوروبية الأم *séh₂ls (salt، sel، соль)","he":"הפרוטו-הודו-אירופית *séh₂ls (salt, sel, соль)","sw":"Kihindi-Kiulaya asilia *séh₂ls (salt, sel, соль)"},
@@ -2493,5 +2495,7 @@ WORDS.salt = {
     luz: ["nemek", "nemek"],  // Persian Wikipedia 'گویش لری جنوبی' vocabulary table (https://fa.wikipedia.org/wiki/لری_جنوبی).
     vmf: ["Salz", "salts"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     nmn: ["qáʼna", "qaʔna"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
+    emy: ["atzʼaam", "ʔatsʼaːm"],  // Rogelio Valencia Rivera, 'Aj atz'aam, "los de la sal". El uso de la sal en la ciudad maya de Calakmul', Estudios de Cultura Maya LV (2020), 11-40 (UNAM); hieroglyphic captions of the Chiik Nahb murals, Calakmul Str. Sub 1-4 "El texto jeroglífico asociado indica, AJ-'a-tz'a-mi, aj 'atz'aam, "la persona de la sal" ... Atz'am es la palabra maya para designar a la sal. ... (NE-E3) k'a-sa-ki a-wa-tz'a-mi, k'asa[a]k awatz'aam, '... tu sal'" https://www.redalyc.org/journal/2813/281364929001/html/; IPA: Epigraphic transliteration 'atz'aam (spelled a-tz'a-mi, the disharmonic -mi marking the long vowel). Row style: glottal stop written ʼ, tz = ts, no initial glottal shown in the surface (cf. haʼ /haʔ). IPA ʔatsʼaːm.
+    hts: ["munyoda", "muɲoda"],  // Rosetta Project, Hadza Swadesh List (archive.org item rosettaproject_hts_swadesh-1, file hts.txt) "salt: muɲoda" https://archive.org/download/rosettaproject_hts_swadesh-1/hts.txt; IPA: The source gives IPA muɲoda. The surface follows the Hadza practical spelling the row uses (ny = ɲ, as in its samples atibii, zzoko). Single source, possibly a Bantu loan; the verifier should look for a second source (Miller's Hadza wordlists).
   },
 };

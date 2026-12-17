@@ -547,6 +547,17 @@ WORDS.feather = {
     de_lu: "peth",
     nl_be: "peth",
     se: "tulka",
+    io: "pluma",
+    lb: "peth",
+    pt_cv: "peth",
+    pt_ao: "peth",
+    gld: "plain",
+    quz: "plain",
+    evn: "plain",
+    gag: "plain",
+    grt: "plain",
+    kea: "peth",
+    tyv: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -908,7 +919,7 @@ WORDS.feather = {
     prs: ["پر", "par"],  // Wiktionary; ASJP.
     ps: ["بڼکه", "baˈɳəka"],  // Wiktionary; NorthEuraLex.
     pt: ["pena", "ˈpenɐ"],  // Wiktionary + IDS + NEL.
-    pt_br: ["pena", "ˈpẽnɐ"],  // Wiktionary (Brazil).
+    pt_br: ["pena", "ˈpenɐ"],  // Wiktionary (Brazil).
     pura: ["*tulka", "tulka"],  // Wiktionary (reconstruction).
     pyu: ["gumul", "ɡumul"],  // ABVD Philippines (lexibank abvdphilippines); ACD (Blust & Trussel, lexibank acd).
     pzh: ["pauxut", "pauxut"],  // ABVD (lexibank abvd).
@@ -1066,5 +1077,16 @@ WORDS.feather = {
     de_lu: ["Feder", "ˈfeːdɐ"],  // en.Wiktionary Feder (German) "Feder f: feather; spring; IPA /ˈfeːdər/ [ˈfeː.dɐ]" https://en.wiktionary.org/wiki/Feder; IPA: Wiktionary IPA; same as the de row
     nl_be: ["veer", "veːr"],  // en.Wiktionary veer (Dutch) "veer: feather (contraction of veder); IPA /veːr/" https://en.wiktionary.org/wiki/veer; IPA: Wiktionary IPA
     se: ["dolgi", "ˈtolːki"],  // en.Wiktionary dolgi (Northern Sami) "dolgi: feather; IPA (Kautokeino) /ˈtolːkiː/" https://en.wiktionary.org/wiki/dolgi; IPA: Wiktionary IPA in row style (sealgi ˈsealːki)
+    io: ["plumo", "ˈplumo"],  // en.wiktionary plumo (Ido) "plumo (plural plumi): feather, plume. IPA /ˈplu.mo/" https://en.wiktionary.org/wiki/plumo; IPA: dictionary IPA
+    lb: ["Fieder", "ˈfiə̯dɐ"],  // lb.wiktionary Fieder; en.wiktionary Fieder (Luxembourgish) "lb.wiktionary: {{Aussprooch|fˈiədɐ}} eng Struktur déi um Kierper vu Vulle wiisst; en: Fieder — feather [ˈfiə̯.dɐ]" https://lb.wiktionary.org/wiki/Fieder; IPA: dictionary IPA
+    pt_cv: ["pena", "ˈpenɐ"],  // en.wiktionary pena (Portuguese, etymology 2) "pena f — feather; synonym pluma. (Portugal) IPA /ˈpe.nɐ/" https://en.wiktionary.org/wiki/pena; IPA: dictionary IPA, European norm
+    pt_ao: ["pena", "ˈpenɐ"],  // en.wiktionary pena (Portuguese, etymology 2) "pena f — feather; synonym pluma. (Portugal) IPA /ˈpe.nɐ/" https://en.wiktionary.org/wiki/pena; IPA: dictionary IPA, European norm
+    gld: ["дэктэчэ", "dəktətʃə"],  // en.wiktionary дэктэчэ (Nanai), via kaikki.org "дэктэчэ (noun) — feather" IPA: regular Nanai Cyrillic (э = ə, ч = tʃ as in the row's нӯчи /nuːtʃi/)
+    quz: ["phuru", "ˈpʰuɾu"],  // en.wiktionary phuru (Quechua); en 'feather' translation table "phuru (noun) — feather, plumage" https://en.wiktionary.org/wiki/phuru; IPA: regular Cusco orthography (ph aspirate as in the row's mikhuy /ˈmikʰuj/), penultimate stress
+    evn: ["дэктэннэ", "dəktənnə"],  // en.wiktionary дэктэннэ (Evenki); en 'feather' translation table "дэктэннэ (noun) — feather" IPA: regular Evenki Cyrillic
+    gag: ["tüü", "tyː"],  // en.wiktionary tüü (Gagauz), via kaikki.org "tüü (noun) — feather. IPA /tyː/" https://en.wiktionary.org/wiki/tüü; IPA: dictionary IPA
+    grt: ["kimil", "kimil"],  // en.wiktionary kimil (Garo; Benedict 1972; Ramkhe 1887) "kimil (noun) — feather. IPA /kʰimil/; also do·kimil 'feather'" https://en.wiktionary.org/wiki/kimil; IPA: dictionary IPA [verifier: The word is confirmed ('hair; feather', after Ramkhe). The Garo row never marks aspiration on k (kni, ka·tong /kaʔtoŋ/, ku·sik). Benedict's /kʰimil/ is changed ]
+    kea: ["péna", "ˈpɛna"],  // en.wiktionary péna (Kabuverdianu), via kaikki.org "péna (noun) — feather" https://en.wiktionary.org/wiki/péna; IPA: phonemic ALUPEC spelling (é = stressed open ɛ)
+    tyv: ["чүг", "tɕyɣ"],  // en.wiktionary чүг (Tuvan), via kaikki.org "чүг (noun) — feather" IPA: regular Tuvan Cyrillic as the row writes it (ч = tɕ in чиир /tɕiːr/, final г = ɣ in суг /suɣ/)
   }
 };

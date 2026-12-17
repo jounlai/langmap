@@ -480,6 +480,13 @@ WORDS.dig = {
     cy: "plain",
     qu: "plain",
     eu: "plain",
+    ar_jo: "hapar",
+    la_late: "fodere",
+    el_grc: "plain",
+    el_koi: "plain",
+    enm: "plain",
+    quz: "plain",
+    quy: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -928,5 +935,12 @@ WORDS.dig = {
     cy: ["palu / cloddio", "ˈpalɨ / ˈklɔðjɔ"],  // en.wiktionary palu (Welsh) and cloddio (Welsh); both in the en.wiktionary 'dig' translation table "palu: {{IPA|cy|/ˈpalɨ̞/|a=cy-N}} # to dig (up), unearth, excavate; cloddio: {{IPA|cy|/ˈklɔðjɔ/}} # to dig, delve, excavate" https://en.wiktionary.org/wiki/palu; IPA: dictionary IPA (North Welsh, as row bwyta /ˈbʊɨta)
     qu: ["allay", "ˈaʎaj"],  // en.wiktionary allay (Quechua) "===Verb=== {{head|qu|verb}} # (transitive) to dig, dig up, dig out, excavate; to harvest tubers" https://en.wiktionary.org/wiki/allay; IPA: regular Southern Quechua orthography (ll=/ʎ/, y=/j/), penultimate stress as row mikhuy /ˈmikʰuj
     eu: ["zulatu", "s̻ulatu"],  // en.wiktionary zulatu (Basque), via kaikki.org "zulatu Basque verb /s̻ulatu/, [s̻u.la.t̪u] — 'to pierce, to puncture; to dig'" https://en.wiktionary.org/wiki/zulatu; IPA: dictionary IPA
+    ar_jo: ["حفر", "ˈħafar"],  // en.wiktionary Module:Swadesh/data/ajp item 118 "m[118] حفر tr ḥafar ipa /ˈħa.far/"; IPA: Swadesh list IPA; perfect 3sg like row's أكل
+    la_late: ["fodere", "ˈfɔdere"],  // en.wiktionary fodiō (Latin) "la-verb 3 fodiō, fōdī, fossum # to dig, dig up, dig out"; IPA: Row's Late Latin convention (centum ˈkʲɛnto, focus ˈfɔkos) applied to fŏdĕre infinitive [verifier: en.wiktionary fodiō: la-verb 3, # to dig, dig up, dig out. In this row unstressed ĕ becomes e, not ɛ (bibere ˈbeβere, venire βeˈnire); only a stressed ŏ/ĕ opens]
+    el_grc: ["ὀρύσσειν", "orýsseːn"],  // en.wiktionary ὀρύσσω (Ancient Greek; cf. LSJ ὀρύσσω) "grc-IPA ὀρῠ́σσω; # (transitive) to dig; syn λαχαίνω, σκάπτω"; IPA: Attic reconstruction; infinitive -ειν → eːn as row's ἐσθίειν estʰíeːn
+    el_koi: ["ὀρύσσειν", "oˈrysin"],  // en.wiktionary ὀρύσσω (Ancient/Koine Greek) "# (transitive) to dig"; IPA: Row's Koine convention ει→i (πίνειν ˈpinin, ἐσθίειν esˈtʰiin)
+    enm: ["delven", "ˈdɛlvən"],  // en.wiktionary delven (Middle English; cf. MED delven) "IPA /ˈdɛlvən/ # To dig or delve; to remove earth"; IPA: Wiktionary IPA
+    quz: ["allay", "ˈaʎaj"],  // en.wiktionary allay (Quechua) "# (transitive) to dig, dig up, dig out, excavate; to harvest tubers"; IPA: Regular orthography (ll = ʎ), infinitive -y like row's mikhuy ˈmikʰuj
+    quy: ["allay", "aʎaj"],  // en.wiktionary allay (Quechua) + en dig translations (qu: allay) "# (transitive) to dig, dig up, dig out, excavate"; IPA: Regular orthography, row style without stress (mikuy mikuj)
   }
 };

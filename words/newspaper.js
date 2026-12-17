@@ -409,6 +409,8 @@ WORDS.newspaper = {
     zh_xa: "report",
     zu: "newssheet",
     zza: "coin",
+    zh_sc: "report",
+    jbo: "plain",
   },
   family2: {
     ar: "leaf",
@@ -441,6 +443,8 @@ WORDS.newspaper = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        jbo: "plain",
+        zh_sc: "learned",
         ab: "loan",
         ady: "loan",
         af: "loan",
@@ -801,6 +805,8 @@ WORDS.newspaper = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        jbo: "plain",
+        zh_sc: "bao",
         ab: "gazeta",
         ady: "gazeta",
         af: "courant",
@@ -1515,5 +1521,7 @@ WORDS.newspaper = {
     zh_xa: ["报纸", "pau˥˥ tsɿ˥˧"],  // en.wikt 報紙 (報 "report" + 紙 "paper"; WOLD): Xi'an
     zu: ["iphephandaba", "ipʰepʰandaːɓa"],  // zu.wp article text; de.wikt, fr.wikt tables; iphepha + indaba
     zza: ["qezeta", "qɛzɛˈta"],  // en.wikt table + ru.wikt table; coin: en.wikt gazzetta
+    zh_sc: ["报纸", "pau˨˩˧ tsɹ̩˥˧"],  // en.wiktionary / zh.wiktionary 報紙, Chengdu reading "(Chengdu) Sinological IPA: /pau²¹³ t͡sɹ̩⁵³/" https://en.wiktionary.org/wiki/報紙; IPA: dictionary IPA, tie bar dropped as in the row (肚子 tu˨˩˧ tsɹ̩˥˧)
+    jbo: ["karni", "ˈkarni"],  // jbovlaste (official gismu definition) "karni — x1 is a journal/periodical/magazine/[newspaper] with content x2 published by x3 for audience x4" https://jbovlaste.lojban.org/dict/karni; IPA: regular Lojban spelling, penultimate stress
   }
 };

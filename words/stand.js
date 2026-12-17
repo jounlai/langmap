@@ -513,6 +513,13 @@ WORDS.stand = {
     su: "plain",
     so: "plain",
     xng: "plain",
+    jbo: "plain",
+    lb: "steh",
+    hy_grab: "plain",
+    io: "steh",
+    rup: "steh",
+    el_grc: "steh",
+    el_koi: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -983,5 +990,12 @@ WORDS.stand = {
     su: ["nangtung", "naŋtuŋ"],  // English Wiktionary 'nangtung' (Sundanese) "nangtung — (loma) to stand" https://en.wiktionary.org/wiki/nangtung; IPA: Sundanese phonemic spelling (ng=ŋ), read the way the row does (dahar /dahar/)
     so: ["istaag", "istaːɡ"],  // English Wiktionary 'istaag' (Somali) "istaag — verb: to stop; to stand up" https://en.wiktionary.org/wiki/istaag; IPA: Somali orthography: aa=aː; imperative citation form as in the row (cun /ʕun/)
     xng: ["ᠪᠠᠶᠢ", "baji"],  // Nugteren, H. 2011. Mongolic Phonology and the Qinghai-Gansu Languages (LOT 289), Comparative Supplement s.v. *baï- "*baï- 'to stand still, to stop, to pause'. ... MMo SH baiyi- H12, HY bayi- M39, Muq bai- P109b, bayi- P115a. WM bayi- L72b." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: The Hua-yi yiyu form bayi- is given as a bare stem, as in the row's come ᠢᠷᠡ /ire/, which uses the same source. Caveat: Nugteren's gloss is 'stand still, stop'; *bos- is 'get up, stand up'.
+    jbo: ["sanli", "ˈsanli"],  // Official Lojban gismu list "sanli sa'i stand x1 stands [is vertically oriented] on surface x2" https://www.lojban.org/publications/wordlists/gismu.txt; IPA: Regular Lojban orthography, penultimate stress (as row)
+    lb: ["stoen", "ˈʃtoːən"],  // Lëtzebuerger Online Dictionnaire (LOD) STOEN1; Wiktionary stoen "stoen (VRB), ipa ʃtˈoːən; Wiktionary: to stand (to be upright)" https://lod.lu/artikel/STOEN1; IPA: LOD IPA field (stress mark normalised to word-initial)
+    hy_grab: ["կամ", "kam"],  // Wiktionary (Old Armenian section of կամ) "{{head|xcl|verb|id=stand}} # to stand, to be standing; to remain" https://en.wiktionary.org/wiki/կամ; IPA: Row gives verbs in 1sg present (ուտեմ utem); regular orthography
+    io: ["stacar", "staˈtsar"],  // Wiktionary (Ido stacar) "IPA /staˈt͡sar/ # (intransitive) to stand (upright), be standing" https://en.wiktionary.org/wiki/stacar; IPA: Wiktionary IPA
+    rup: ["stau", "staw"],  // Wiktionary (Aromanian stau) "{{rup-verb|pres3s=sta|pp=statã}} # to stay, stop # to reside # to stand" https://en.wiktionary.org/wiki/stau; IPA: Regular Aromanian orthography; 1sg lemma as row
+    el_grc: ["ἑστάναι", "hestánai̯"],  // Pape, Griechisch-Deutsches Handwörterbuch, and LSJ via Logeion (ἵστημι) "Pape: intr. sind perf. ἕστηκα ... mit Präs.- u. Impft.-Bdtg, ich stehe; Middle Liddell: II intr. to stand, Lat. sto" https://logeion.uchicago.edu/ἵστημι; IPA: Row's Attic reconstruction (ἐσθίειν estʰíeːn, καθεύδειν katʰěu̯deːn); perfect infinitive ἑστάναι = 'to stand'
+    el_koi: ["στήκειν", "ˈste̝kin"],  // Abbott-Smith, Manual Greek Lexicon of the NT; LSJ (στήκω) via Logeion "Abbott-Smith: στήκω late Pres., formed from perf. ἕστηκα ... = ἵστημι, to stand: Mk 3:31 11:25, Jo 1:26" https://logeion.uchicago.edu/στήκω; IPA: Row's Koine rule: η=e̝, ει=i (καθῆσθαι kaˈtʰe̝stʰɛ, ἐσθίειν esˈtʰiin)
   }
 };

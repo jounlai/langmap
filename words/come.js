@@ -577,6 +577,11 @@ WORDS.come = {
     xpr: "plain",
     xlu: "plain",
     xum: "gwem",
+    io: "gwem",
+    lb: "gwem",
+    ar_jo: "jaa",
+    co: "gwem",
+    el_grc: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1128,5 +1133,10 @@ WORDS.come = {
     xpr: ["ās-", "aːs"],  // M. Boyce, A Word-List of Manichaean Middle Persian and Parthian; IE-CoR Parthian 'come' "Boyce: "[ās-] Pth. 'come'; suppletive pp. ʾgd". IE-CoR: "xpr come | āsēd | aːseːd | ʾsyd | AF ʾs-, past ʾgd- /āɣad-/"" https://iecor.clld.org/; IPA: IE-CoR phonemic aːseːd minus the 3sg ending -ēd. The row gives verb stems with a hyphen (mīr- /miːr/, pī- /piː/).
     xlu: ["awī-", "ˈawiː"],  // eDiAna (LMU Munich) lemma 734; IE-CoR Luvian 'come' "eDiAna 734: Hieroglyphic Luwian /awi-(di)/, PES-wa/i- 'to come'; Cuneiform Luwian awī-(di) 'to come' ... a basic level term. IE-CoR: "xlu come | au̯ī- | a-ú-i-ti (CL)"" https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/734; IPA: eDiAna/IE-CoR transcription au̯ī-, written as the row writes stems (tā- /taː/, asa- /ˈasa/), keeping vowel length.
     xum: ["benust", "ˈbenust"],  // IE-CoR Umbrian 'come' (Iguvine Tables); en.wiktionary Umbrian 𐌁𐌄𐌍𐌖𐌔 'to come' (kaikki) "IE-CoR: "xum come | benust | Native script: menes (2.sg.fut., Ib 15), benus (2./3.sg.fut., IIb 16), benurent ..."; Wiktionary: "𐌁𐌄𐌍𐌖𐌔 (benus) verb: to come"" https://iecor.clld.org/; IPA: Latin-script Umbrian letter values, as in the row's attested finite forms (stahitu /ˈstahitu/, kanetu /ˈkanetu/). benust is 3sg future perfect.
+    io: ["venar", "veˈnar"],  // en.wiktionary venar (Ido) + io.wiktionary venar "en: # to come; io.wiktionary: Morfologio ven.ar ... {{en}}: come, {{fr}}: venir, {{de}}: kommen"; IPA: Regular Ido orthography and infinitive stress, as the row's manjar manˈʒar
+    lb: ["kommen", "ˈkomən"],  // en.wiktionary kommen (Luxembourgish) + de.wiktionary kommen (Luxemburgisch) "en: IPA /ˈkomən/ # to come; de: Lautschrift ˈkɔmən [1] kommen"; IPA: Wiktionary IPA (row's eat iessen is the infinitive)
+    ar_jo: ["إجا", "ˈʔiʒa"],  // en.wiktionary Module:Swadesh/data/ajp item 122 + entry إجا (South Levantine Arabic) "m[122] إجا tr ʔija ipa /ˈʔi.ʒa/; entry: # to come (pres. بيجي bīji)"; IPA: Swadesh list IPA; perfect 3sg like the row's أكل ˈʔakal, شرب ˈʃirib
+    co: ["vene", "ˈvɛne"],  // en.wiktionary vene (Corsican) "Cismontane IPA /ˈvɛ.ne/ ... # (intransitive) to come"; IPA: Wiktionary IPA (Cismontane; infinitive like row's beie)
+    el_grc: ["ἔρχεσθαι", "érkʰestʰai"],  // en.wiktionary ἔρχομαι (Ancient Greek; LSJ ἔρχομαι) "# to go ... # to come"; IPA: Attic reconstruction of the present infinitive (row uses infinitives)
   }
 };

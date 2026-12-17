@@ -656,6 +656,15 @@ WORDS.meat = {
     nl_be: "flaiski",
     ia: "caro",
     rm: "caro",
+    io: "caro",
+    lb: "flaiski",
+    ar_jo: "lahm",
+    ar_ps: "lahm",
+    ar_ma: "lahm",
+    krc: "at",
+    quz: "plain",
+    tum: "nyama",
+    cbk: "caro",
   },
   family2: {
     tl: "caro",
@@ -1292,5 +1301,14 @@ WORDS.meat = {
     nl_be: ["vlees", "vleːs"],  // en.Wiktionary vlees (Dutch) "vlees n: meat; flesh; IPA /vleːs/" https://en.wiktionary.org/wiki/vlees; IPA: Wiktionary IPA
     ia: ["carne", "ˈkarne"],  // en.Wiktionary carne (Interlingua) "carne (plural carnes): meat; IPA /ˈkar.ne/" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
     rm: ["charn", "tɕarn"],  // en.Wiktionary charn (Romansh) "charn f: (Rumantsch Grischun, Puter, Vallader) meat; alternative forms carn (Sursilvan), tgarn (Sutsilvan), tgern (Surmiran)" https://en.wiktionary.org/wiki/charn; IPA: regular RG orthography; the row writes ch as tɕ (chamel tɕaˈmɛl)
+    io: ["karno", "ˈkarno"],  // en.wiktionary karno (Ido section) "IPA /ˈkar.no/ # meat, flesh — Ni ofte manjas karno 'We eat meat often'"; IPA: Wiktionary IPA
+    lb: ["Fleesch", "fleːʃ"],  // en.wiktionary Fleesch (Luxembourgish) + fr.wiktionary Fleesch "en: IPA /fleːʃ/ # meat # flesh; fr: Fleesch \fleːʃ\ Viande"; IPA: Wiktionary IPA (two editions agree)
+    ar_jo: ["لحم", "laħm"],  // en.wiktionary Module:Swadesh/data/ajp item 63 + entry لحمة (collective لحم laḥm) "m[63] لحم tr laḥm ipa /ˈlaħm/"; IPA: Swadesh list IPA (monosyllable, stress mark dropped as in row's راس raːs)
+    ar_ps: ["لحم", "laħm"],  // en.wiktionary Module:Swadesh/data/ajp item 63 "m[63] لحم tr laḥm ipa /ˈlaħm/"; IPA: Swadesh list IPA
+    ar_ma: ["لحم", "lħam"],  // en.wiktionary Module:Swadesh/data/ary (Moroccan Arabic) item 63 "m[63] لحم tr lḥam ipa /lħam/"; IPA: Swadesh list IPA
+    krc: ["эт", "et"],  // en.wiktionary эт (Karachay-Balkar) + en meat translations "krc-noun # meat, flesh # body"; IPA: Regular Cyrillic orthography as row's от /ot
+    quz: ["aycha", "ˈajtʃa"],  // en.wiktionary aycha (Quechua) + en meat translations (Cusco Quechua: aycha) "# meat, flesh # body"; IPA: Regular Southern Quechua orthography, penultimate stress as row's ˈmikʰuj
+    tum: ["nyama", "ɲama"],  // en.wiktionary meat translations (Tumbuka: nyama) "Tumbuka: {{t|tum|nyama}}"; IPA: Regular orthography ny = ɲ
+    cbk: ["carne", "ˈkaɾne"],  // en.wiktionary carne (Chavacano, cbk-IPA) "cbk-noun # meat"; IPA: cbk-IPA default (penultimate stress)
   }
 };

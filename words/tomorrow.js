@@ -1077,6 +1077,7 @@ WORDS.tomorrow = {
     mkz: "plain",
     alq: "morning",
     yuc: "plain",
+    com: "morning",
   },
   routes: {
     morning: {"color":"#ea580c","emoji":"🌄","en":"the morning · dawn","ja":"朝・夜明け","ko":"아침 · 새벽","zh":"早晨 · 黎明","yue":"朝早 · 天光","vi":"buổi sáng · bình minh","th":"ยามเช้า · รุ่งอรุณ","id":"pagi · fajar","hi":"सुबह · भोर","de":"der Morgen · die Frühe","fr":"le matin · l'aube","it":"il mattino · l'alba","es":"la mañana · el alba","pt":"a manhã · a alvorada","ru":"утро · рассвет","uk":"ранок · світанок","ar":"الصباح · الفجر","he":"הבוקר · השחר","sw":"asubuhi · alfajiri"},
@@ -2108,5 +2109,6 @@ WORDS.tomorrow = {
     mkz: ["usamale", "usamale"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     alq: ["wàbang", "waːbaŋ"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     yuc: ["ʼagahe", "ʔaɡahe"],  // Linn (2001) A Grammar of Euchee (Yuchi); Crawford (1973) 'Yuchi Phonology' IJAL 39 (Wiktionary Appendix:Yuchi word list).
+    com: ["pʉetsʉku", "pɨetsɨku"],  // Comanche Language and Cultural Preservation Committee, Comanche dictionary on SIL Webonary (webonary.work/comanche), English search 'tomorrow'; the same form appears in Omniglot's Comanche phrases ('noo nʉ pʉetsʉ̱ku ʉ punine' = see you tomorrow) "pʉetsʉ̠ku — tomorrow, in the morning" https://www.webonary.work/comanche/?s=tomorrow&search=Search&key=&tax=-1; IPA: Row orthography rule ʉ = /ɨ/ (nʉmʉ /ˈnɨmɨ). The row drops the voiceless-vowel underline (tekwapʉ̱ is written tekwapʉ /tekʷapɨ), so the underline is dropped here too
   },
 };

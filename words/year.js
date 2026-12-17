@@ -607,6 +607,10 @@ WORDS.year = {
     kl: "plain",
     hak_cn: "nian",
     wuu: "nian",
+    la_late: "annus",
+    hy_grab: "plain",
+    cu: "plain",
+    fro: "annus",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1188,5 +1192,9 @@ WORDS.year = {
     kl: ["ukioq", "ukioq"],  // en.wiktionary ukioq (Greenlandic) "ukioq (plural ukiut) 1. winter … 2. year, age: ukiut marluk qaangiummata 'two years later'" https://en.wiktionary.org/wiki/ukioq; IPA: the row writes IPA the same as the spelling (imeq imeq, isi isi)
     hak_cn: ["年", "ŋian˩˩"],  // en.wiktionary 年, zh-pron (Hakka, Meixian) "h=pfs=ngièn;hrs=h:ngien;gd=ngian2" https://en.wiktionary.org/wiki/年; IPA: Wiktionary Meixian romanisation ngian2 = /ŋi̯an¹¹/, in the row's notation (人 ŋin˩˩)
     wuu: ["年", "ɲi˨˧"],  // en.wiktionary 年, zh-pron (Wu, Shanghai) "w=sh:6gni …" https://en.wiktionary.org/wiki/年; IPA: Wiktionary Shanghainese romanisation 6gni (yang tone 23), in the row's notation (人 ɲin˨˧)
+    la_late: ["annus", "ˈannos"],  // Lewis & Short via Logeion "annus, i, m. ... tempus a brumā ad brumam, dum sol redit, vocatur annus" https://logeion.uchicago.edu/annus; IPA: Row rule: short u→o in -us (ursus ˈorsos)
+    hy_grab: ["տարի", "taɾi"],  // Wiktionary (Old Armenian section of տարի) "Old Armenian ... Noun ... # year" https://en.wiktionary.org/wiki/տարի; IPA: Regular Classical Armenian transliteration as in row (տերեւ teɾew)
+    cu: ["лѣто", "læto"],  // Wiktionary (Old Church Slavonic лѣто) "{{cu-noun|n}} # summer # year" IPA: Row transliteration (сѣдѣти sædæti)
+    fro: ["an", "ãn"],  // Wiktionary (Old French an) "{{fro-noun|m|anz|anz}} # year" https://en.wiktionary.org/wiki/an; IPA: Row marks vowels before nasals as nasal (main mɛ̃j)
   }
 };

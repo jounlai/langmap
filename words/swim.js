@@ -446,6 +446,14 @@ WORDS.swim = {
     csb: "plavati",
     udm: "uje",
     ohu: "uje",
+    lb: "swimman",
+    ar_jo: "plain",
+    ar_ps: "plain",
+    io: "sneh",
+    el_grc: "sneh",
+    niu: "kau",
+    quz: "plain",
+    nso: "plain",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -853,5 +861,13 @@ WORDS.swim = {
     csb: ["płëwac", "ˈpwɜvats"],  // English Wiktionary 'płëwac' (Kashubian) "płëwac (impf-indet; det. płënąc) — intransitive: to swim (move through water); to float" https://en.wiktionary.org/wiki/płëwac; IPA: Kashubian orthography as the row uses it: ł=w, ë=ɜ (mëma /ˈmɜma/), c=ts (jesc /jɛsts/); stress on the first syllable
     udm: ["уяны", "ujaˈnɨ"],  // English Wiktionary 'уяны' (Udmurt) "уяны — intransitive: to swim, to float, to sail" IPA: Udmurt Cyrillic with final stress, the same infinitive pattern as the row (сиыны /ɕiɨˈnɨ/)
     ohu: ["úszni", "uːsni"],  // Szarvas & Simonyi, NySz III, s.v. ÚSZ- and által-úsz (archive.org magyarnyelvtrt03szaruoft) "ÚSZ-: no C. nato MA. schwimmen PPB. (EhrC. 160). ... által-úsz: trano, transnato C. My uzhatya atal az thengert: quis poterit transfretare mare? (JordC. 267). ... az vizet úszni kellene (Kár: Bibl. 153)." https://archive.org/details/magyarnyelvtrt03szaruoft; IPA: The verb ús(z)- 'to swim' is attested before 1526 in the Ehrenfeld-kódex and Jordánszky-kódex (1516–19). Infinitive form as the row's eat/drink cells. ú=/uː/, sz=/s/.
+    lb: ["schwammen", "ˈʃwɑmən"],  // Lëtzebuerger Online Dictionnaire (LOD) SCHWAMMEN1; en.wiktionary schwammen "LOD: schwammen VRB, ipa ʃwˈɑmən, 'schwimmen / nager / to swim'" https://lod.lu/artikel/SCHWAMMEN1; IPA: LOD IPA ʃwˈɑmən (stress mark moved to the front); Wiktionary [ˈʃwɑmən]
+    ar_jo: ["سبح", "ˈsabaħ"],  // en.wiktionary سبح, South Levantine Arabic section (ajp: Jordan/Palestine) "ajp-IPA sabaḥ [ˈsa.baħ]; Verb: to swim — الناس عم تسبح في البحر" https://en.wiktionary.org/wiki/سبح; IPA: Wiktionary ajp pronunciation. Past 3sg citation, as the row does (أكل ˈʔakal)
+    ar_ps: ["يسبح", "ˈjisbaħ"],  // en.wiktionary سبح, South Levantine Arabic "ajp-verb tr=sabaḥ, pres=بسبح bisbaḥ; 'in-nās ʕam tisbaḥ fi-l-baḥar — People are swimming in the sea'" https://en.wiktionary.org/wiki/سبح; IPA: Present stem yisbaḥ from the Wiktionary present bisbaḥ / tisbaḥ. The row cites the y-present (يشرب ˈjiʃrab)
+    io: ["natar", "naˈtar"],  // io.wiktionary natar; en.wiktionary natar (Ido) "natar (netr.) Subtenar su e avancar en aquo per la movo di certa parti di korpo; en: to swim" https://io.wiktionary.org/wiki/natar; IPA: Ido spelling is regular, and infinitives take final stress (row: manjar /manˈʒar/)
+    el_grc: ["νεῖν", "nêːn"],  // LSJ νέω (A) via Logeion; Bailly; Grieks–Nederlands "νέω (A) ... inf. νεῖν Epich. 53, Th. 7.30 ... ; GNW: zwemmen" https://logeion.uchicago.edu/νέω; IPA: Attic reconstructed pronunciation of the contracted infinitive (ει = /eː/, circumflex), in the row's style (πίνειν /pǐːneːn/)
+    niu: ["kakau", "kakau"],  // POLLEX entry ka-kau.1 (Niue, from Sperlich's Niuean dictionary) "Niue | Kakau | Swim | (Sph)" https://pollex.org.nz/entry/ka-kau.1/; IPA: Niuean spelling is phonemic (surface = IPA, as the row writes vai /vai/)
+    quz: ["waytʼay", "ˈwajtʼaj"],  // en.wiktionary wayt'ay (Quechua) "wayt'ay — (intransitive) to swim, to wallow in mud" https://en.wiktionary.org/wiki/wayt'ay; IPA: Regular Cusco Quechua spelling with ejective tʼ, stress on the penult as in the row (upyay /ˈupjaj/)
+    nso: ["go rutha", "ɣo rutʰa"],  // en.wiktionary rutha (Northern Sotho) "rutha — verb: to swim" https://en.wiktionary.org/wiki/rutha; IPA: Regular Sepedi spelling (th = tʰ), infinitive go = /ɣo/ as in the row (go ja /ɣo dʒa/)
   }
 };

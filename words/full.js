@@ -471,6 +471,12 @@ WORDS.full = {
     pt_mz: "plhnos",
     de_lu: "plhnos",
     nl_be: "plhnos",
+    lb: "plhnos",
+    ar_jo: "mla",
+    ar_ps: "mla",
+    io: "plhnos",
+    rar: "plain",
+    ty: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -899,5 +905,11 @@ WORDS.full = {
     pt_mz: ["cheio", "ˈʃɐju"],  // en.Wiktionary cheio (Portuguese) "cheio: full; IPA (Portugal) /ˈʃɐj.u/" https://en.wiktionary.org/wiki/cheio; IPA: Wiktionary Portugal IPA
     de_lu: ["voll", "fɔl"],  // en.Wiktionary voll (German) "voll: full; IPA /fɔl/" https://en.wiktionary.org/wiki/voll; IPA: Wiktionary IPA; same as the de row
     nl_be: ["vol", "vɔl"],  // en.Wiktionary vol (Dutch) "vol: full, replete; De emmer is vol met water; IPA /vɔl/" https://en.wiktionary.org/wiki/vol; IPA: Wiktionary IPA
+    lb: ["voll", "fol"],  // LOD VOLL1; en.wiktionary voll (Luxembourgish) "LOD: voll ADJ, ipa fol, 'voll, gefüllt / plein / full (of)'" https://lod.lu/artikel/VOLL1; IPA: LOD IPA fol; Wiktionary /fol/
+    ar_jo: ["مليان", "malˈjæːn"],  // en.wiktionary مليان, South Levantine Arabic "ajp-IPA malyān [malˈjæːn]; Adjective: full; ant. فاضي" https://en.wiktionary.org/wiki/مليان; IPA: Wiktionary ajp IPA
+    ar_ps: ["مليان", "malˈjæːn"],  // en.wiktionary مليان, South Levantine Arabic "ajp-IPA malyān [malˈjæːn]; Adjective: full" https://en.wiktionary.org/wiki/مليان; IPA: Wiktionary ajp IPA
+    io: ["plena", "ˈplena"],  // io.wiktionary plena "plena — Exemplaro: botelo plena de aquo; Antonimo: vakua" https://io.wiktionary.org/wiki/plena; IPA: Regular Ido spelling, penultimate stress (row: bona /ˈbona/)
+    rar: ["kī", "kiː"],  // POLLEX entry kii.2 (Rarotongan, Buse) "Rarotongan | Kii | Be full, fill (intr.), teem; fullness, bounty, wealth | (Bse)" https://pollex.org.nz/entry/kii.2/; IPA: Phonemic spelling. POLLEX's doubled vowel is written with a macron, as the row does (māmā)
+    ty: ["ʻī", "ʔiː"],  // POLLEX entry kii.2 (Tahitian, from Lemaître's Lexique du tahitien contemporain) "Tahitian | ʔIi | Plein, rempli | (Lmt)" https://pollex.org.nz/entry/kii.2/; IPA: Phonemic spelling, ʻ = ʔ as in the row's ʻamu /ʔamu/
   }
 };

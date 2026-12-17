@@ -466,6 +466,19 @@ WORDS.bite = {
     kw: "plain",
     ohu: "plain",
     xpr: "plain",
+    ar_jo: "plain",
+    ar_ps: "plain",
+    io: "mordere",
+    lb: "bitan",
+    pt_cv: "mordere",
+    pt_ao: "mordere",
+    gld: "plain",
+    mnc: "plain",
+    quy: "plain",
+    iba: "plain",
+    ny: "plain",
+    nd: "plain",
+    ssw: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -889,5 +902,18 @@ WORDS.bite = {
     kw: ["bratha", "ˈbraθa"],  // English Wiktionary 'bratha' (Cornish) "bratha — verb: to bite" https://en.wiktionary.org/wiki/bratha; IPA: Cornish SWF orthography (th=θ), penultimate stress as in the row (dybri /ˈdɪbri/)
     ohu: ["harapni", "hɒrɒpni"],  // UESz, entry harap¹, uesz-H.pdf "harap¹ A: 1427 harapou [sz.] (SzegFüz. 3: 73) J: 'fogait belemélyeszti, fogával tép | beißen' # Sz: ~ál 1456 k. harapalÿa 'harapdál | öfters beißen' (SermDom. 2: 542)" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Regular Hungarian orthography (a=/ɒ/). The infinitive (harap + -ni) matches the row's ènni/ìnni. The attested form is the participle harapou (1427). If the reviewer prefers the stem, use harap /hɒrɒp/.
     xpr: ["gaz-", "ɡaz"],  // IE-CoR (Indo-European Cognate Relationships), Parthian, meaning 'bite'; phonologisation after Durkin-Meisterernst 2004 "Parthian bite | gazēd | ɡazeːd | gzyd | "bite, pierce" Past gšt (3SG reconstructed)" https://iecor.clld.org/; IPA: The row gives verbs as present stems with a hyphen (āxwar- /aːxwar/, pī- /piː/). Stem gaz- comes from IE-CoR's 3sg gazēd /ɡazeːd/ minus the ending -ēd.
+    ar_jo: ["عضّ", "ʕadˤdˤ"],  // en.wiktionary عض (South Levantine Arabic), via kaikki.org "عضّ • (ʕaḍḍ) I (present بعضّ (biʕoḍḍ)) — to bite; IPA /ʕadˤdˤ/, [ˈʕɑdˤ]" https://en.wiktionary.org/wiki/عض; IPA: dictionary IPA; past 3sg m citation, matching the row's أكل/شرب
+    ar_ps: ["يعضّ", "jʕodˤdˤ"],  // en.wiktionary عض (South Levantine Arabic, audio al-Lidd), conjugation table subjunctive yʕoḍḍ "present 3sg m بعضّ (biʕoḍḍ); to bite; IPA /ʕadˤdˤ/" https://en.wiktionary.org/wiki/عض; IPA: Wiktionary conjugation biʕoḍḍ minus the b- indicative prefix, to match the row's imperfect ياكل /ˈjaːkol/ [verifier: The word is confirmed. The rendered ajp-conj table gives the b-less subjunctive as yʕoḍḍ, not yiʕoḍḍ. Also, ˈji- stress is wrong before a final CVCC syllable. I]
+    io: ["mordar", "morˈdar"],  // en.wiktionary mordar (Ido) "mordar: (transitive) to bite. IPA /morˈdar/" https://en.wiktionary.org/wiki/mordar; IPA: dictionary IPA (same style as the row's manjar /manˈʒar/)
+    lb: ["bäissen", "ˈbæɪ̯sən"],  // en.wiktionary bäissen (Luxembourgish); LOD cited there "bäissen — (transitive) to bite. IPA /ˈbæi̯sen/ [ˈbæˑɪ̯sən]" https://en.wiktionary.org/wiki/bäissen; IPA: dictionary IPA (phonetic schwa, matching the row's iessen /ˈiə̯sən/)
+    pt_cv: ["morder", "muɾˈdeɾ"],  // pt.wiktionary morder; en.wiktionary morder (Portugal) "AFI /muɾ.ˈdeɾ/; en: (Portugal) IPA /muɾˈdeɾ/ [muɾˈðeɾ]" https://pt.wiktionary.org/wiki/morder; IPA: dictionary IPA, European norm (row: comer /kuˈmeɾ/)
+    pt_ao: ["morder", "muɾˈdeɾ"],  // pt.wiktionary morder; en.wiktionary morder (Portugal) "AFI /muɾ.ˈdeɾ/; en: (Portugal) IPA /muɾˈdeɾ/" https://pt.wiktionary.org/wiki/morder; IPA: dictionary IPA, European norm (row: comer /kuˈmeɾ/)
+    gld: ["сиаори", "siaori"],  // en.wiktionary сиаори (Nanai), via kaikki.org; en 'bite' translation table "сиаори (verb) — to bite" IPA: regular Nanai Cyrillic, as in the row's депӯри /dʒəpuːri/ (same -ри citation form)
+    mnc: ["ᠰᠠᡳᠮᠪᡳ", "saimbi"],  // en.wiktionary ᠰᠠᡳᠮᠪᡳ saimbi (Manchu); en 'bite' translation table "ᠰᠠᡳ᠌ᠮᠪᡳ (verb) — to bite" https://en.wiktionary.org/wiki/ᠰᠠᡳᠮᠪᡳ; IPA: regular Manchu romanization saimbi, same -mbi citation as the row's ᠵᡝᠮᠪᡳ /dʒəmbi/
+    quy: ["kaniy", "kanij"],  // en.wiktionary kaniy (Quechua); en 'bite' translation table "kaniy (verb) — to bite, sting" https://en.wiktionary.org/wiki/kaniy; IPA: regular orthography; same -y infinitive as the row's mikuy /mikuj/ (unstressed style)
+    iba: ["ketup", "kətʊp"],  // en.wiktionary ketup (Iban), via kaikki.org "ketup (verb) — to bite. IPA /kətʊp/" https://en.wiktionary.org/wiki/ketup; IPA: dictionary IPA
+    ny: ["kuluma", "kuluma"],  // en.wiktionary -luma (Chichewa) "-luma (infinitive kulúma) — to bite, to nibble, to gnaw. IPA /ˈɽu.ma/" https://en.wiktionary.org/wiki/luma; IPA: infinitive as the row's kudya /kudja/; row's plain orthographic style (l kept as l)
+    nd: ["ukuluma", "ukuluma"],  // en.wiktionary luma (Northern Ndebele), via kaikki.org "luma (verb) — to bite" https://en.wiktionary.org/wiki/luma; IPA: uku- infinitive as the row's ukudla /ukuɮa/; regular orthography
+    ssw: ["kuluma", "kuluma"],  // en.wiktionary luma (Swazi), via kaikki.org "luma (verb) — to bite" https://en.wiktionary.org/wiki/luma; IPA: ku- infinitive as the row's kudla /kuɮa/; regular orthography
   }
 };

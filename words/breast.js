@@ -571,6 +571,16 @@ WORDS.breast = {
     zh_sc: "nai",
     zh_cd: "nai",
     hsn_hy: "nai",
+    dsh: "plain",
+    maw: "plain",
+    saq: "plain",
+    nxq: "plain",
+    bru: "plain",
+    ake: "plain",
+    com: "plain",
+    szy: "susu",
+    uga: "plain",
+    slr: "emcek",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1116,5 +1126,15 @@ WORDS.breast = {
     zh_sc: ["奶奶", "nai˥ nai˥"],  // en.wiktionary 奶奶 (Etymology 2) + Module:dialect synonyms/zh/乳房 (Chengdu) "奶奶 'breast (dialectal); milk; breast milk (Sichuanese, Wu, childish)', Chengdu /nai⁵⁵ nai⁵⁵/; ["Chengdu"] = { "奶奶", "包子<qq:humorous>" }" https://en.wiktionary.org/wiki/奶奶; IPA: Wiktionary Chengdu IPA. The row writes 55 as ˥ (飞机 fei˥ tɕi˥, 妈妈 ma˥ ma˥)
     zh_cd: ["奶奶", "nai˥˥ nai˥˥"],  // en.wiktionary 奶奶 (Etymology 2) + Module:dialect synonyms/zh/乳房 (Chengdu) "奶奶 'breast (dialectal)', Chengdu Sinological-IPA /nai⁵⁵ nai⁵⁵/; ["Chengdu"] = { "奶奶", … }" https://en.wiktionary.org/wiki/奶奶; IPA: Wiktionary Chengdu IPA; the row writes 55 as ˥˥ (飞机 fei˥˥ tɕi˥˥)
     hsn_hy: ["奶婆", "nai˧˨˦ po˩˩˨"],  // en.wiktionary Module:dialect synonyms/zh/乳房 (Hengyang) + MCPDict 衡陽（修訂）.tsv "["Hengyang"] = { "奶婆" }; 衡陽: nai 5 奶[人～]; po 2 婆薄搏" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/衡陽（修訂）.tsv; IPA: MCPDict 衡陽: 5 = ˧˨˦ as in the row's 炸 tsa˧˨˦; 2 = ˩˩˨ as in 婆 po˩˩˨ (油炸婆). 奶 in its human-milk/breast reading [人～]
+    dsh: ["odho", "oðo"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "ódho N breast; decoration for a mans headdress titi" https://www.webonary.work/daasanach/?s=breast&search=Search; IPA: regular orthography dh=ð (row aadh /aːð/); tone unmarked
+    maw: ["bisiri", "bisiri"],  // Mampruli Dictionary (GILLBT/SIL, Webonary) "bisiri n a breast ... The milk which comes from a woman's breasts has Vitamin A" https://www.webonary.work/mampruli/?s=breast&search=Search; IPA: regular orthography
+    saq: ["lkina", "lkina"],  // Samburu Dictionary (SIL, Webonary) "lkina l-kɪ́na ... n. m. 1 woman's breast 2 man's or woman's nipple 3 cow's teat" https://www.webonary.work/samburu/?s=lkina&search=Search; IPA: dictionary IPA l-kɪ́na in the row's plain style (no ATR or tone)
+    nxq: ["alboq", "ɑ˥pø˨˩"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "alboq ʔɑ⁵⁵pø²¹ COM 名 n 1 乳房 mammary glands (i.e. breast, teat, udder) 2 奶水 breast milk" https://www.webonary.work/naxi/?s=breast&search=Search; IPA: dictionary IPA; tone numbers turned into tone letters [verifier: Confirmed: 'alboq ʔɑ⁵⁵pø²¹ 乳房 breast'. The row drops the dictionary's initial ʔ (the dictionary has alqersso ʔɑ⁵⁵tɕʰɚ³³zø³³, the row has /ɑ˥tɕʰɚ˧.../; eqmo is /]
+    bru: ["tóh", "tɔh"],  // Bru Dictionary (SIL, Webonary) "tóh ຕັອຮ tɔh N breast vú ນົມ Gen 32:15." https://www.webonary.work/bru/?s=breast&search=Search; IPA: dictionary phonemic transcription tɔh
+    ake: ["manaʼ", "manaʔ"],  // Akawaio-English Dictionary (Stegeman et al., Webonary) "manaꞌ ( poss : amanatʉ ) n breast ... manaꞌ eku breast milk" https://www.webonary.work/akawaio/?s=breast&search=Search; IPA: regular orthography ꞌ=ʔ (row tɨʼ /tɨʔ/)
+    com: ["pitsi", "pitsi"],  // Comanche Dictionary (Webonary) "pitsi / pitsii breast of woman" https://www.webonary.work/comanche/?s=breast&search=Search; IPA: regular orthography
+    szy: ["cucu", "tsutsu"],  // English Wiktionary, Sakizaya entry cucu "cucu noun: breast; milk. Inherited from Proto-Austronesian *susu. /t͡su.ˈt͡su/" https://en.wiktionary.org/wiki/cucu; IPA: Wiktionary IPA, with c=ts as in the row (cacay /tsatsaj/)
+    uga: ["𐎇𐎄", "zaduː"],  // English Wiktionary, Ugaritic entry 𐎇𐎄 "𐎇𐎄 (zd, zadû) noun: breast" https://en.wiktionary.org/wiki/%F0%90%8E%87%F0%90%8E%84; IPA: Wiktionary vocalisation zadû in the row's reconstruction style (𐎉𐎁 /tˤaːbu/)
+    slr: ["emcek", "emʝex"],  // English Wiktionary, Salar entry emcek "emcek noun: breast (emciği, emcekler). /emʝex/, /ent͡ɕix/" https://en.wiktionary.org/wiki/emcek; IPA: Wiktionary IPA (first variant)
   }
 };

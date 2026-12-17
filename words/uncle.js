@@ -644,6 +644,8 @@ WORDS.uncle = {
     wuu_nb: "split",
     wuu_wz: "split",
     yug: "unknown",
+    saq: "split",
+    com: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1230,5 +1232,7 @@ WORDS.uncle = {
     wuu_nb: ["阿叔", "ɐʔ˥˥ soʔ˥˥"],  // en.wiktionary 叔父 dial-syn (Ningbo 阿叔) + MCPDict 宁波江北 "Ningbo | 阿叔; MCPDict 宁波: #oʔ s [5]...叔" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict soʔ 陰入 5; 阿 ɐʔ˥˥ as row (阿爸 ɐʔ˥˥). Mother's brother 娘舅
     wuu_wz: ["阿叔", "a˧˩˧ ɕɤu˧˩˧"],  // en.wiktionary 叔父 dial-syn (Wenzhou 阿叔, 阿大) + MCPDict 温州方言同音字表2.0 "Wenzhou | 阿叔, 阿大; MCPDict 温州: 阿 a 阴入 詞頭; 叔 ɕɤu 阴入" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict 阴入 both; row writes 阴入 阿 as ˧˩˧ (阿爸 a˧˩˧). Mother's brother 舅舅/娘舅
     yug: ["хой", "xoj"],  // StarLing Yenisseian etymological database, entry PY *χɔj 'uncle, aunt', citing Werner 2, 127 and SSE 304 "Proto-Yenisseian: *χɔj ... Meaning: uncle, aunt Ket: qōj ... Yug: xoj, pl. xoje:ŋ 3 Kottish: hai, pl. hajan "uncle"" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cyenisey%5Cyenet&first=1&text_meaning=uncle&method_meaning=substring; IPA: Phonemic transcription in the source (xoj); Cyrillic х = x as in the row (хем /xem). Note: the source glosses the word 'uncle, aunt', and Kottish cognate hai = 'uncle'
+    saq: ["lmenye", "lmeɲe"],  // Samburu Dictionary (SIL, Webonary) "lmenye l-mɛ́ɲɛ́ nom. sg. l-mɛɲɛ́ n. m. uncle syn lalache menyei (brother of my father)" https://www.webonary.work/samburu/?s=uncle&search=Search; IPA: dictionary IPA l-mɛ́ɲɛ́ in the row's plain e/o style
+    com: ["ahra", "ahɾa"],  // Comanche Dictionary (Webonary) "ahra uncle, mother's brother ... taa ara our uncle" https://www.webonary.work/comanche/?s=uncle&search=Search; IPA: regular orthography r=ɾ (row ʉmaarʉ /ɨmaːɾɨ/)
   },
 };

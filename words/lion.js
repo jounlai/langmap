@@ -851,6 +851,8 @@ WORDS.lion = {
     zh_hf: "shi",
     nan_pn: "shi",
     nan_hai: "shi",
+    nxq: "shi",
+    com: "plain",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1650,5 +1652,7 @@ WORDS.lion = {
     zh_hf: ["狮子", "sɿ˨˩˨ tə"],  // English Wiktionary 獅: dialect data Hefei /sz̩²¹/ + 獅子 table (Hefei 獅子) "Dialectal data ... Hefei /sz̩²¹/; Jianghuai Mandarin ... Hefei 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Hefei 獅 /sz̩²¹/. The row writes 子 as toneless tə (金子 tɕiən˨˩˨ tə). Note: the row's other tone-1 cells use ˨˩˨ [verifier: The word and tone 1 are confirmed. The zh_hf row writes tone 1 as ˨˩˨ everywhere (星 ɕiən˨˩˨, 风 fəŋ˨˩˨, 妈妈 ma˨˩˨), so the row's value is used. Suffix tə as in th]
     nan_pn: ["獅", "sai˧˧"],  // English Wiktionary 獅: 獅子 dialectal synonyms (Penang (Hokkien): 獅) + Hokkien POJ sai "Dialectal synonyms of 獅子 ... Penang (Hokkien) 獅; Southern Min (Hokkien) Pe̍h-ōe-jī: sai" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: POJ sai (tone 1), using the row's tone-1 value ˧˧ (東 taŋ˧˧, 風 hɔŋ˧˧)
     nan_hai: ["狮", "si˨˧"],  // English Wiktionary 獅 (Dialectal data: Haikou (Hainanese) /si²³/) + 獅子 dialectal synonyms (Haikou: 獅) "Dialectal data ... Haikou (Hainanese) /si²³/; Dialectal synonyms of 獅子 ... Wenchang 獅 Haikou 獅" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Haikou reading /si²³/, same as the row's tone-1 ˨˧ (天 hi˨˧)
+    nxq: ["sheeq", "ʂʅ˨˩"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "sheeq 2 ʂʅ²¹ COM 名 n pul 1 1 狮子 lion" https://www.webonary.work/naxi/?s=lion&search=Search; IPA: dictionary IPA ʂʅ²¹, tone 21 written ˨˩ like the row (jjiq dʑi˨˩)
+    com: ["pʉhʉ kukweya", "pɨhɨ kukʷeja"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "pʉhʉ kukweya / pʉhʉkukweʔya lion" https://www.webonary.work/comanche/?s=lion&search=Search; IPA: row rule: ʉ=ɨ, kw=kʷ, y=j (cf. kwahi /kʷahi, noyo /nojo)
   },
 };

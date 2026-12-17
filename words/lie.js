@@ -480,6 +480,10 @@ WORDS.lie = {
     yue_dg: "plain",
     es_sgl: "plain",
     it_dan: "iacere",
+    kbp: "plain",
+    bru: "plain",
+    saq: "plain",
+    bci: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -929,5 +933,9 @@ WORDS.lie = {
     yue_dg: ["瞓", "fɐn˦˦˧"],  // Wiktionary Module:dialect_synonyms/zh/躺 (Dongguan) + en.wiktionary 瞓 zh-pron (Dongguan, Guancheng) "["Dongguan"] = { "瞓" }; 瞓 (Dongguan, Guancheng) Jyutping++: fan 3 — Sinological IPA /fɐn³²/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/躺; IPA: Segments fɐn and the departing tone come from Wiktionary (written 32 there). The row writes the Dongguan departing tone as 443, after MCPDict 東莞 (去 = 443), and already has 瞓觉 fɐn˦˦˧ kau˦˦˧, so ˦˦˧ is used.
     es_sgl: ["echarse", "eˈtʃaɾse"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "echarse a dormir un poco sobre la verde yerba, a uso de caballeros" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row orthography: ch → tʃ, r → ɾ, s → s (row's comer koˈmeɾ). Infinitive, as the row writes eat and drink.
     it_dan: ["giacere", "dʒaˈtʃere"],  // Dante, Divina Commedia, Inferno XIV 22 (Project Gutenberg #1012) "Supin giacea in terra alcuna gente" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row orthography gi → dʒ, ce → tʃe (row's mangiare manˈdʒare, cielo ˈtʃɛlo); infinitive like sedere seˈdere
+    kbp: ["hɛnʋʋ", "hɛnʊː"],  // SIL Webonary, Dictionnaire kabiye–français "hɛnʋʋ₂ [ hɛ́nʋʋ ] var. hɩnʋʋ. A v.3 • (se) coucher v. Nɔ ɛɛ hɛnɩɣ nɛ ɛtɔɔ ñɩtʋ. Le boeuf ne broute pas couché." https://www.webonary.work/kabiye/?s=coucher; IPA: orthography ʋ=/ʊ/ (row: wiyaʋ /wijaʊ), ʋʋ long
+    bru: ["padếh", "padeh"],  // SIL Webonary, Bru (Eastern Bru) dictionary "padếh ປາເດັຮ pa.deh v 1 lie down nằm; ນອນລົງ 1Sa 19:24. 2 sprout" https://www.webonary.work/bru/?s=lie%20down; IPA: the dictionary transcription pa.deh with the syllable dot removed (the row's sleep cell bếq already holds the sleep/lie word)
+    saq: ["aper", "aper"],  // SIL Webonary, Samburu dictionary "a-per a-péɾ v. intr. 1 to lie down Tepero tene. Lie down here. 2 to sleep" https://www.webonary.work/samburu/?s=lie%20down; IPA: the dictionary's transcription a-péɾ; the row writes verbs without the hyphen and its IPA uses r for the tap (eat anya /aɲa, nkare /ŋkare)
+    bci: ["la", "la"],  // fr.wiktionary, la (Baoulé) "la, verbe : se coucher — Côte d'Ivoire" https://fr.wiktionary.org/wiki/la; IPA: regular Baoulé orthography, as in the row (nzue /nzue)
   }
 };

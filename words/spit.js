@@ -422,6 +422,10 @@ WORDS.spit = {
     zh_xa: "tu",
     nan_ph: "pei",
     ar_ps: "plain",
+    nxq: "plain",
+    maw: "plain",
+    kbp: "plain",
+    saq: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -804,5 +808,9 @@ WORDS.spit = {
     zh_xa: ["吐", "tʰu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/吐 ('to spit'); en.wiktionary 吐 zh-pron (Xi'an) "dial-syn ["Xi'an"] = { "吐" }; 吐 tǔ (Xi'an) Guanzhong Pinyin tù, Sinological IPA /tʰu⁵³/"; IPA: Wiktionary Xi'an tʰu⁵³ under the tǔ ('spit') heading; shang ˥˧ as row 水 fei˥˧. Liu 2007 records tʰou⁵³ for SPIT, so the vowel may be checked
     nan_ph: ["呸", "pʰui˦˩"],  // en.wiktionary Module:dialect synonyms/zh/吐; en.wiktionary 呸 Etymology 2 (Hokkien phùi) "dial-syn ["Philippine-MN"] = { "呸" }; Pe̍h-ōe-jī: phùi … Sinological IPA (Quanzhou): /pʰui⁴¹/; '(Southern Min) to spit'"; IPA: Wiktionary's Quanzhou reading, as the row's earlier cells do (butter 牛油, 'reading from Wiktionary (Quanzhou)'). Wiktionary groups Philippines with Quanzhou and Jinjiang, and the row uses the Quanzhou tone system (水 tsui˥˥˦)
     ar_ps: ["تفّ", "taff"],  // en.wiktionary تف (South Levantine Arabic; audio from al-Lidd) "{{ajp-IPA|taff<p:taf>}} … {{ajp-verb|head=تفّ|I|tr=taff}} # to spit"; IPA: Wiktionary South Levantine phonemic taff, with the geminate kept as the row writes (ʔemm)
+    nxq: ["pil", "pʰi˥"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "pil 1 pʰi⁵⁵ COM 动 vt 吐（例：嘴里的水、唾沫等） to spit (liquid, including saliva)" https://www.webonary.work/naxi/?s=spit&search=Search; IPA: dictionary IPA pʰi⁵⁵, tone 55 written as ˥ like the row
+    maw: ["tusi", "tusi"],  // Mampruli Dictionary (SIL Ghana, Webonary) "tusi ... v to spit, spatter ... n-tusi nantoori to spit (spittle)" https://www.webonary.work/mampruli/?s=spit&search=Search; IPA: regular orthography
+    kbp: ["huzuu", "huzuː"],  // Dictionnaire kabiye (SIL Togo, Webonary) "huzuu [ huzúu ] v.3 • cracher v. Ɖalʋ huzi haɣ ɛza taa. Le cobra a craché dans les yeux du chien." https://www.webonary.work/kabiye/?s=cracher&search=Search; IPA: row rule: double vowel = long, tones not written (cf. tɔɔ /tɔː)
+    saq: ["anataa", "anataː"],  // Samburu Dictionary (SIL Kenya, Webonary) "a-nataa a-nata̩á̩ v. and. to spit, with the lips" https://www.webonary.work/samburu/?s=spit&search=Search; IPA: row writes verbs with a- and no hyphen (eat anya); double vowel = long (cf. nkueenyi /ŋkueːɲi); tone and ATR not written by the row
   }
 };

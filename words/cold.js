@@ -524,6 +524,13 @@ WORDS.cold = {
     zh_nj: "leng",
     zh_lz: "leng",
     zh_km: "leng",
+    txb: "plain",
+    egy: "plain",
+    shy: "plain",
+    iu: "plain",
+    mzn: "plain",
+    lep: "plain",
+    cic: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1008,5 +1015,12 @@ WORDS.cold = {
     zh_nj: ["冷", "lən˨˩˨"],  // en.wiktionary 冷 Dialectal data table (Nanjing) "冷 ... Nanjing /lən²¹²/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Nanjing /lən²¹²/
     zh_lz: ["冷", "lə̃n˦˦˨"],  // en.wiktionary 冷 Dialectal data table (Lanzhou) "冷 ... Lanzhou /lə̃n⁴⁴²/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Lanzhou /lə̃n⁴⁴²/
     zh_km: ["冷", "lə̃˥˧"],  // en.wiktionary 冷 Dialectal data table (Kunming) "冷 ... Kunming /lə̃⁵³/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Kunming /lə̃⁵³/
+    txb: ["𑀓𑁆𑀭𑁄𑀰𑁆𑀘𑁂", "kroɕtɕe"],  // CEToM Tocharian B lexicon; en.wiktionary krośce citing Adams 2013:236 (< PToch *kʷroscē < PIE *krews-) "krośce : TB; “cold” nom.sg.m" https://cetom.univie.ac.at/; IPA: Row convention ś→ɕ, c→tɕ (cf. star 𑀰𑁆𑀘𑀺𑀭𑁆𑀬𑁂 ɕtɕirje)
+    egy: ["𓈎𓃀𓃀𓏁𓈗𓏛", "kebeb"],  // en.wiktionary qbb (Egyptian), head q-b-b-W15-N35A-Y1V; Loprieno p.42; Coptic ⲕⲃⲟ/ⲭⲃⲟⲃ "qbb — (intransitive) to cool, to be(come) cool" https://en.wiktionary.org/wiki/qbb; IPA: Row Egyptological convention q→k (bone qs → kes)
+    shy: ["asemmaḍ", "asəmːadˤ"],  // fr.wiktionary asemmaḍ (chaoui, adjectif), synonym asemmiḍ "asemmaḍ — adjectif — Froid." https://fr.wiktionary.org/wiki/asemmaḍ; IPA: Row rules e→ə, geminate→ː, ḍ→dˤ (aḍu /adˤu)
+    iu: ["ᐃᒃᑮ", "ikːiː"],  // fr.wiktionary ikkii (inuktitut), antonym uqquu 'warm' "ikkii (ᐃᒃᑮ) \ikːiː\ — Froid, froidure. Ex. ᐃᒃᑮ! Ikkii! 'Que c’est froid !'" https://fr.wiktionary.org/wiki/ikkii; IPA: Source IPA (row geminate ː convention)
+    mzn: ["بچا", "betʃɒː"],  // en.wiktionary بچا (Mazanderani adj), romanized bečâ (kaikki extract) "بچا (bečâ) adj — cold" https://en.wiktionary.org/wiki/بچا; IPA: Romanization č→tʃ, â→ɒː as in row
+    lep: ["ᰣᰦᰝᰤᰵᰶ", "ʔahjəŋ"],  // fr.wiktionary ᰣᰦᰝᰤᰵᰶ ʔáhyâng (lepcha, adjectif), citing Plaisier 2007 "ᰣᰦᰝᰤᰵᰶ ʔáhyâng \ʔa.hjəŋ\ — adjectif — Froid." https://fr.wiktionary.org/wiki/ᰣᰦᰝᰤᰵᰶ; IPA: Source IPA
+    cic: ["kapassa", "kapasːa"],  // en.wiktionary kapassa (Chickasaw adj), cognate Choctaw kápassa (kaikki extract) "kapassa adj — cold. Cognate with Choctaw kápassa (“cold”)" https://en.wiktionary.org/wiki/kapassa; IPA: Row orthography rule doubled consonant→ː (issoba /isːoba)
   }
 };

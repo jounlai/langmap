@@ -595,6 +595,9 @@ WORDS.laugh = {
     zh_wh: "xiao",
     zh_db: "plain",
     wuu_nb: "xiao",
+    shi: "plain",
+    slr: "kul",
+    blc: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1153,5 +1156,8 @@ WORDS.laugh = {
     zh_wh: ["笑", "ɕiau˧˥"],  // en.wiktionary Module:dialect synonyms/zh/笑 (Southwestern Mandarin, Wuhan) "meaning = "to laugh; to smile"; ["Wuhan"] = { "笑", "奢" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/笑; IPA: Row-regular: 笑 shares initial and rhyme with the row's 小 ɕiau˦˨ (心母 宵韵); departing tone ˧˥ as in row 四 sɿ˧˥, 爱 ŋai˧˥
     zh_db: ["乐", "lɤ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/笑 (Northeastern Mandarin, Harbin) + 樂 zh-pron (lè) "["Harbin"] = { "樂" } (under meaning "to laugh; to smile"); 樂 Mandarin Pinyin lè /lɤ⁵¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/笑; IPA: Wiktionary Mandarin IPA; the row writes tone 51 as ˥˧ (蛋 tan˥˧, 力 li˥˧); simplified 乐 because the row writes simplified characters
     wuu_nb: ["笑", "ɕiɔ˥˥"],  // en.wiktionary 笑 zh-pron (Northern Wu, Ningbo) "笑 "to laugh; to smile" … Sinological IPA (Ningbo): /ɕiɔ⁵⁵/" https://en.wiktionary.org/wiki/笑; IPA: Wiktionary Ningbo IPA; 55 written ˥˥ as in the row (国 koʔ˥˥); ɔ as in row 巧 tɕʰiɔ˧˨˥
+    shi: ["ⴹⵚⵚⴰ", "dˤsˤːa"],  // en.wiktionary 'ḍṣṣa' (Tashelhit), citing DBTF I p.738a "ḍṣṣa ... to laugh; ur ssinɣ max ar ḍṣṣat 'I don't know why you're laughing.'" https://en.wiktionary.org/wiki/%E1%B8%8D%E1%B9%A3%E1%B9%A3a; IPA: Wiktionary pronunciation /dˤsˤːa/
+    slr: ["küliğüsi", "kʰyliɣysi"],  // en.wiktionary 'küliğüsi' (Salar), citing Lin Lianyun 1992, Yakup p.137, Ma Wei p.283 "küliğüsi ... to laugh; /kʰyli(ɣysi)/ Xunhua" https://en.wiktionary.org/wiki/k%C3%BCli%C4%9F%C3%BCsi; IPA: Wiktionary IPA with the -ɣysi citation suffix written out, as in the row's eat yiğüsi /jiɣysi
+    blc: ["qʷʼł", "qʷʼɬ"],  // en.wiktionary Nuxalk qw’lh "qw’lh ... to laugh; /qʷʼɬ/"; IPA: Wiktionary IPA; surface in the row's ʷ/ʼ/ł spelling (pqʼʷ, smłk)
   }
 };

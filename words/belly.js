@@ -617,6 +617,15 @@ WORDS.belly = {
     wuu_jh: "du",
     ar_ps: "batn",
     ar_jo: "batn",
+    txb: "plain",
+    egy: "plain",
+    shy: "plain",
+    ses: "plain",
+    iu: "plain",
+    kim: "plain",
+    zdj: "plain",
+    lep: "dpuk",
+    atj: "plain",
   },
   family2: {
     es: "plain",
@@ -1221,5 +1230,14 @@ WORDS.belly = {
     wuu_jh: ["肚皮", "tu˥˧˥ bi˧˩˧"],  // en.wiktionary 肚子 dial-syn (Jinhua 肚皮, 肚) + MCPDict 金华 "Jinhua | 肚皮, 肚; MCPDict 金华: t u [3] 肚 1～皮; b i [2] 皮" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict tu [3], bi [2]; row tones [3]=˥˧˥ (水), [2]=˧˩˧ (人)
     ar_ps: ["بطن", "batˤn"],  // en.wiktionary بطن (South Levantine Arabic) "South Levantine Arabic ... IPA /batˤn/ Noun بطن (baṭn) belly, stomach, abdomen" https://en.wiktionary.org/wiki/بطن; IPA: Wiktionary /batˤn/
     ar_jo: ["بطن", "batˤn"],  // en.wiktionary بطن (South Levantine Arabic) "South Levantine Arabic ... IPA /batˤn/ Noun بطن (baṭn) belly, stomach, abdomen" https://en.wiktionary.org/wiki/بطن; IPA: Wiktionary /batˤn/
+    txb: ["𑀓𑀸𑀢𑁆𑀲𑁄", "kaːtso"],  // CEToM (Univ. Vienna) Tocharian B lexicon quicksearch; en.wiktionary kātso citing Adams 2013:165-166 "kātso : TB; “belly, stomach, abdomen” “womb” f.nom.sg" https://cetom.univie.ac.at/; IPA: Row transliteration convention (ā→aː, ts→ts; Brahmi as in 𑀓𑁆𑀮𑁅𑀢𑁆𑀲𑁄 klau̯tso)
+    egy: ["𓄡𓏏𓏤", "xet"],  // en.wiktionary ẖt (Egyptian), head X:t*Z1, pron. ref. Loprieno p.41 "ẖt (f) — abdomen, belly; stomach, belly as the place where eaten food goes (Shipwrecked Sailor 136–138)" https://en.wiktionary.org/wiki/ẖt; IPA: Row Egyptological convention ẖ→x (child 𓄡𓂋𓂧𓀔 xered)
+    shy: ["aɛeddis", "aʕədːis"],  // fr.wiktionary aɛeddis (chaoui), Lingua Libre native recording "aɛeddis — nom — Ventre." https://fr.wiktionary.org/wiki/aɛeddis; IPA: Row orthography rules ɛ→ʕ, e→ə, geminate→ː (lɛafit /lʕafit, yemma /jəmːa)
+    ses: ["gunda", "ɡunda"],  // fr.wiktionary gunda (songhaï koyraboro senni), noun 2 anatomie "gunda — nom — (anatomie) Ventre. Diarrhée. (syn. gunde)" https://fr.wiktionary.org/wiki/gunda; IPA: Regular row orthography (g→ɡ)
+    iu: ["ᓈᖅ", "naːq"],  // fr.wiktionary naaq (inuktitut), citing Nunavut Ministry of Culture and Heritage, Terminology on Human Anatomy (2015) "naaq (ᓈᖅ) \naːq\ — (anatomie) Ventre." https://fr.wiktionary.org/wiki/naaq; IPA: Source IPA; matches row syllabics convention
+    kim: ["иъшті", "iʔʃti"],  // fr.wiktionary иъшті (tofalar); ru.wiktionary живот translations (kim иъшті) "иъшті — nom — (anatomie) Ventre." IPA: Row convention (иъжер /iʔʒer),
+    zdj: ["mɓa", "mɓa"],  // fr.wiktionary mɓa (shingazidja), variant mba "mɓa \mɓa\ cl.9/10 — Ventre (abdomen). Ventre (estomac)." https://fr.wiktionary.org/wiki/mɓa; IPA: Source IPA (row writes ɓ, cf. mɓwa /mɓwa)
+    lep: ["ᰊᰓᰩᰭ", "təbɔk"],  // fr.wiktionary ᰊᰓᰩᰭ tabók (lepcha), citing Plaisier 2007 (A Grammar of Lepcha) "ᰊᰓᰩᰭ tabók \tə.bɔk\ — Abdomen, estomac, ventre, utérus." https://fr.wiktionary.org/wiki/ᰊᰓᰩᰭ; IPA: Source IPA (syllable dot dropped as in row)
+    atj: ["omisitai", "omisitaiʷ"],  // fr.wiktionary omisitai (atikamekw); kaikki fr extract "omisitai \omisitaiʷ\ — nom — Ventre." https://fr.wiktionary.org/wiki/omisitai; IPA: Source IPA (row marks final ʷ, cf. mitcitcin /mitʃitʃinʷ)
   }
 };

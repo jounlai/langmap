@@ -451,6 +451,15 @@ WORDS.bark = {
     srn: "plain",
     ja_edo: "plain",
     bzg: "plain",
+    dsh: "plain",
+    maw: "plain",
+    bru: "plain",
+    com: "plain",
+    cic: "plain",
+    mzn: "plain",
+    ik: "plain",
+    shi: "plain",
+    uby: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -861,5 +870,14 @@ WORDS.bark = {
     srn: ["buba", "buba"],  // English Wiktionary buba (Sranan Tongo) "{{IPA|srn|/bu.ba/}} … # shell, husk, crust, bark" https://en.wiktionary.org/wiki/buba; IPA: Wiktionary IPA /bu.ba/
     ja_edo: ["木肌", "kihada"],  // 精選版 日本国語大辞典 (via kotobank), entry き‐はだ【木肌】 "〘名詞〙① 木のはだ。樹木の外皮。[初出の実例]「松の節高く、木はだは茨(いばら)蹈み付(つく)る」(出典：浄瑠璃・浦島年代記（1722）三)" https://kotobank.jp/word/%E6%9C%A8%E8%82%8C; IPA: kana reading きはだ given by the dictionary; Edo IPA style of the row (h before a = [h], e.g. hana, haɾa)
     bzg: ["bog", "boɡ"],  // Happart, Dictionary of the Favorlang Dialect of the Formosan Language, tr. W. H. Medhurst (Batavia 1840), archive.org dictionaryfavor00happgoog "Bog, the body, the skin of a man or beast; bark, shell. / Bogh, the body; also the skin ... also the outer bark or shell of anything ... boch o barren, the bark of a tree." https://archive.org/details/dictionaryfavor00happgoog; IPA: same lexeme as the row's existing skin=bog /boɡ; row's regular orthography-to-IPA mapping
+    dsh: ["shobodo", "ʃobodo"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "shobodo N shells of coffee beans; tree bark maganda ya buni; gome ya miti" https://www.webonary.work/daasanach/?s=bark&search=Search; IPA: regular orthography sh=ʃ (row shugut /ʃuɡut/)
+    maw: ["dapɛkku", "dapɛkːu"],  // Mampruli Dictionary (GILLBT/SIL, Webonary) "dapɛkku n bark (of tree) ... hid under the bark of a nalga tree" https://www.webonary.work/mampruli/?s=bark&search=Search; IPA: regular orthography; geminate kept as written, like the row's jalli /dʒalli/ [verifier: Confirmed: 'dapɛkku n bark (of tree)'. The row writes kk as kː (bukku /bukːu/), so the IPA becomes dapɛkːu. The drafter's comparison with jalli does not fit thi]
+    bru: ["ndŏh", "ʔndɒːh"],  // Bru Dictionary (SIL, Webonary) "ndŏh ອຶນດ້ອໍຮ ʔn.dɒ:h N bark, rind vỏ cây, vỏ trái cây" https://www.webonary.work/bru/?s=bark&search=Search; IPA: dictionary phonemic transcription ʔn.dɒ:h
+    com: ["poʔa", "poʔa"],  // Comanche Dictionary (Webonary) "huupita poʔa tree bark ... poʔa / poʔa bark, cover, peel, skin" https://www.webonary.work/comanche/?s=bark&search=Search; IPA: regular orthography (row moʔo /moʔo/)
+    cic: ["hakshop", "hakʃop"],  // English Wiktionary, Chickasaw entry hakshop "hakshop noun: skin; rind; shell; bark. /hak.ʃop/ Inherited from Proto-Muskogean *axʷakšopi" https://en.wiktionary.org/wiki/hakshop; IPA: Wiktionary IPA
+    mzn: ["کول", "kul"],  // English Wiktionary, Mazandarani entry کول "کول (kul) noun: tree bark; skin" https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%84; IPA: Wiktionary romanisation kul read with the row's conventions (پوس /pus/)
+    ik: ["amiġaq", "amiʁaq"],  // English Wiktionary, Inupiaq entry amiġaq "amiġaq noun: bark (plural amiqqat)" https://en.wiktionary.org/wiki/ami%C4%A1aq; IPA: regular Inupiaq orthography ġ=ʁ, as in the row (uyaġak /ujaʁak/)
+    shi: ["ⵜⵉⴼⵔⴽⴽⵉⵜ", "tifrkːit"],  // English Wiktionary, Tashelhit entry tifrkkit "tifrkkit noun: bark (of a tree), cork (plural tifrkkay). /tifrkːit/" https://en.wiktionary.org/wiki/tifrkkit; IPA: Wiktionary IPA; written in Neo-Tifinagh
+    uby: ["tɕʰʷaʒʷa", "tɕʰʷaʒʷa"],  // English Wiktionary, Ubykh entry цәажәа "цәажәа (cʷaẑʷa) noun: bark (of a tree). [tɕʰʷaʒʷa]" https://en.wiktionary.org/wiki/%D1%86%D3%99%D0%B0%D0%B6%D3%99%D0%B0; IPA: Wiktionary IPA; IPA-style surface like the row's tɕʰʷa 'sleep'
   }
 };

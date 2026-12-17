@@ -473,6 +473,10 @@ WORDS.swim = {
     zh_wh: "you",
     yue_dg: "you",
     zh_db: "you",
+    txb: "plain",
+    slr: "plain",
+    uby: "plain",
+    iu: "plain",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -907,5 +911,9 @@ WORDS.swim = {
     zh_wh: ["游水", "iou˨˩˧ suei˦˨"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Southwestern Mandarin, Wuhan) "["Wuhan"] = { "游泳", "游水", "泅水", "玩水" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: Row-regular: 游 is an exact homophone of 油 (以母 尤韵 平), which the row writes iou˨˩˧ (巴得油 butter); 水 suei˦˨ is the row's own water cell
     yue_dg: ["游水", "jau˧˩ ʃɵ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Cantonese, Dongguan) "["Dongguan"] = { "游水" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: Row-regular: 游 is a homophone of 油, and the row writes 牛油 ŋau˧˩ jau˧˩ (butter); 水 ʃɵ˧˥ is the row's water cell
     zh_db: ["游泳", "joʊ̯˨˦ jʊŋ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Northeastern Mandarin, Harbin) + 游泳 zh-pron "["Harbin"] = { "游泳", "洑水" }; 游泳 Mandarin Sinological IPA /joʊ̯³⁵ jʊŋ²¹⁴/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: Wiktionary Mandarin IPA (the row follows Standard Mandarin readings: 喉结 xoʊ̯˨˦, 中国 tʂʊŋ˦ kwo˨˩˧); 35→˨˦, 214→˨˩˧ as in the row
+    txb: ["𑀦𑀸𑀲𑁆𑀓𑁆", "naːsk"],  // English Wiktionary, Tocharian B lemma nāsk- "nāsk- verb — to swim; to bathe" https://en.wiktionary.org/wiki/n%C4%81sk-; IPA: transliteration; verb root as row drink 𑀬𑁄𑀓𑁆 jok
+    slr: ["çömgüsi", "tɕømɣysi"],  // English Wiktionary, Salar lemma çömgüsi "çömgüsi verb — to swim; /t͡ɕøm(ɣysi)/, /t͡ɕom(ɣysi)/" https://en.wiktionary.org/wiki/%C3%A7%C3%B6mg%C3%BCsi; IPA: Wiktionary IPA; -güsi verbal form as row eat yiğüsi /jiɣysi
+    uby: ["dźaśa", "dʑaɕa"],  // English Wiktionary, Ubykh lemma ӡьаҫа (dźaśa) "ӡьаҫа (dźaśa) verb — to swim; [dʑaɕa]" https://en.wiktionary.org/wiki/%D3%A1%D1%8C%D0%B0%D2%AB%D0%B0; IPA: Wiktionary IPA; surface in row's Latin transliteration (snow źʷadzə)
+    iu: ["ᐳᐃᔾᔪᕋᖅ-", "puijːuʁaq"],  // English Wiktionary, Inuktitut lemma ᐳᐃᔾᔪᕋᖅᑐᖅ (puijjuraqtuq) "ᐳᐃᔾᔪᕋᖅᑐᖅ (Latin puijjuraqtuq) verb — to swim" https://en.wiktionary.org/wiki/%E1%90%B3%E1%90%83%E1%94%BE%E1%94%AA%E1%95%8B%E1%96%85%E1%91%90%E1%96%85; IPA: regular syllabics/Latin orthography; stem with hyphen and r=ʁ as row (eat ᓂᕆ- /niʁi, drink ᐃᒥᖅ- /imiq)
   }
 };

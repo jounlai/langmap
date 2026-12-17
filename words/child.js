@@ -620,6 +620,26 @@ WORDS.child = {
     es_bo: "plain",
     es_py: "plain",
     oko: "plain",
+    shi: "plain",
+    sg: "plain",
+    zdj: "plain",
+    swb: "mwana",
+    ses: "plain",
+    atj: "plain",
+    esu: "plain",
+    iu: "plain",
+    pcd: "plain",
+    cic: "plain",
+    afb: "plain",
+    mzn: "bacce",
+    lep: "plain",
+    mag: "bacce",
+    sce: "plain",
+    ale: "plain",
+    ebu: "plain",
+    tpy: "plain",
+    alq: "plain",
+    dlg: "plain",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1214,5 +1234,25 @@ WORDS.child = {
     es_bo: ["chango", "ˈtʃaŋɡo"],  // Diccionario de americanismos (ASALE), s.v. chango "chango, -a. I. 1. m. y f. Bo, Ar:NO. Niño de corta edad. pop + cult → espon." https://www.asale.org/damer/chango; IPA: Regular Spanish orthography (ɡ after nasal, nasal assimilation ŋ)
     es_py: ["mitá", "miˈta"],  // Diccionario de americanismos (ASALE), s.v. mitá (variant mitaí) "mitá. (Del guar. mitaí, niño). I. 1. m-f. Py, Ar:NE. Niño o adolescente. pop. (mitaí)." https://www.asale.org/damer/mitá; IPA: Regular Spanish orthography of the DAMER headword
     oko: ["阿孩", "*ahʌj"],  // English Wiktionary, Old Korean entry 阿孩 (attested in Chungdamsa, 安民歌, 765, in 三國遺事) "Old Korean 阿孩 (*ahoy), noun: child. This spelling is generally thought to be phonographic, representing a form close to Middle Korean (Yale: àhóy). Descendants: Middle Korean 아ᄒᆡ, Korean 아이" https://en.wiktionary.org/wiki/阿孩; IPA: Wiktionary gives the reconstruction *ahoy in Yale romanization; converted using the standard Yale-to-IPA value o = /ʌ/ (Middle Korean ㆍ), y = /j/. This matches the row's IPA style (*muɾ, *əzi).
+    shi: ["ⴰⵣⵣⴰⵏ", "azːan"],  // en.wiktionary azzan (Tashelhit); fr.wiktionary gives ⴰⵔⵔⴰⵡ arraw 'enfant' as an alternative "azzan — child" https://en.wiktionary.org/wiki/azzan; IPA: regular Tashelhit orthography as used by the row (doubled letter = ː, e.g. ⵉⵎⵎⴰ /imːa)
+    sg: ["môlengê", "mɔlɛŋɡɛ"],  // fr.wiktionary môlengê (Sango) "môlengê \mɔ˥.lɛ˩.ŋ͡ɡɛ˥\ — Enfant." https://fr.wiktionary.org/wiki/môlengê; IPA: fr.wiktionary IPA with tones removed per row convention
+    zdj: ["motro", "moʈo"],  // fr.wiktionary motro (Shingazidja) "motro \moʈo\ cl. 1/2 (pl. watrotro) — Enfant." https://fr.wiktionary.org/wiki/motro; IPA: fr.wiktionary IPA
+    swb: ["mwana", "mwana"],  // fr.wiktionary mwana (Shimaoré section) "mwana (pl. wana) — Enfant." https://fr.wiktionary.org/wiki/mwana; IPA: regular row orthography (surface = IPA)
+    ses: ["zanka", "zanka"],  // fr.wiktionary zanka (Songhaï koyraboro senni) "zanka — Enfant." https://fr.wiktionary.org/wiki/zanka; IPA: regular row orthography (surface = IPA)
+    atj: ["awacic", "awaʃiʃ"],  // fr.wiktionary awacic (Atikamekw), citing Dictionnaire atikamekw (atlas-ling.ca) "awacic, animé — enfant" https://fr.wiktionary.org/wiki/awacic; IPA: row: c = ʃ (ickote /iʃkote, minoc /minoʃ)
+    esu: ["mikelnguq", "mikəlŋuq"],  // fr.wiktionary mikelnguq (Yupik central); fr 'enfant' translations "mikelnguq [mi.ˈkəl.ŋʊq] — Enfant." https://fr.wiktionary.org/wiki/mikelnguq; IPA: fr.wiktionary IPA, normalised to row's phonemic style (e = ə, ng = ŋ, no stress)
+    iu: ["ᓱᕈᓯᖅ", "suʁusiq"],  // fr.wiktionary surusiq (Inuktitut); fr 'enfant' translations give ᓱᕈᓯᖅ "surusiq \sʊʁusɪq\ — Enfant. Garçon." https://fr.wiktionary.org/wiki/surusiq; IPA: fr.wiktionary IPA, phonemic per row style
+    pcd: ["tiot", "tjo"],  // fr.wiktionary tiot (Picard), ref. Freelang "tiot \ˈtjo\ m. — Enfant." https://fr.wiktionary.org/wiki/tiot; IPA: fr.wiktionary IPA (stress dropped on monosyllable)
+    cic: ["chipota", "tʃipota"],  // en.wiktionary chipota (Chickasaw) "chipota — child; baby. IPA /t͡ʃi.po.ta/" https://en.wiktionary.org/wiki/chipota; IPA: en.wiktionary IPA
+    afb: ["ياهل", "jaːhil"],  // en.wiktionary ياهل (Gulf Arabic, code afb) "ياهل yāhil — kid, child; infant. IPA /ˈjɑː.hɪl/ (Kuwait)" https://en.wiktionary.org/wiki/ياهل; IPA: en.wiktionary IPA (Kuwaiti; Gulf Arabic entry, Qatari shares the j < ǧ reflex)
+    mzn: ["وچه", "vætʃe"],  // en.wiktionary وچه (Mazanderani) "وچه vaĉe — child, kid" https://en.wiktionary.org/wiki/وچه; IPA: romanization vaĉe mapped with row convention a = æ (سَگ /sæɡ), ĉ = tʃ
+    lep: ["ᰣᰦᰀᰪᰱ", "ʔakɯp"],  // fr.wiktionary ᰣᰦᰀᰪᰱ (Lepcha); fr 'enfant' translations "ᰣᰦᰀᰪᰱ \ʔa.kɯp\ — Enfant." https://fr.wiktionary.org/wiki/ᰣᰦᰀᰪᰱ; IPA: fr.wiktionary IPA; ᰪ = ɯ as in row sun ᰠᰗᰪᰭ /sətsɯk
+    mag: ["बच्चा", "bətːʃaː"],  // en.wiktionary 𑂥𑂒𑂹𑂒𑂰 baccā (Magahi, Kaithi script) "𑂥𑂒𑂹𑂒𑂰 baccā — child" https://en.wiktionary.org/wiki/𑂥𑂒𑂹𑂒𑂰; IPA: Kaithi transliterated to the row's Devanagari; row schwa/length style (पत्थल /pətːʰəl)
+    sce: ["kewosi", "kʰəˈwosi"],  // en.wiktionary kewosi (Dongxiang), ref. Ma 2012 p. 221 "kewosi — child (one's offspring); child, kid (minor). IPA /kʰəˈwosi/" https://en.wiktionary.org/wiki/kewosi; IPA: en.wiktionary IPA (sce-IPA), same style as row (stress mark, kʰ)
+    ale: ["aniqdux̂", "aniqðuχ"],  // fr.wiktionary aniqdux̂ (Aléoute), ref. R:aleut "aniqdux̂ — (Famille) Enfant." https://fr.wiktionary.org/wiki/aniqdux̂; IPA: row Aleut orthography: d = ð, x̂ = χ (tugidax̂ /tuɣiðaχ)
+    ebu: ["kaana", "kaːna"],  // fr.wiktionary kaana (Embu), ref. R:Kiembu "kaana — Enfant." https://fr.wiktionary.org/wiki/kaana; IPA: Kiembu orthography: doubled vowel = long (row ndogo /ndɔːɣɔ shows length marking)
+    tpy: ["axos", "axos"],  // fr.wiktionary axos (Trumai); fr 'enfant' translations "axos — (Famille) Enfant." https://fr.wiktionary.org/wiki/axos; IPA: row convention: surface = IPA (soxden /soxden)
+    alq: ["abinòdjìnjish", "abinɔːdʒiːnʒiʃ"],  // fr.wiktionary abinòdjìnjish (Algonquin); fr 'enfant' translations "abinòdjìnjish — (Famille, puériculture) Enfant. (also: Hérisson)" https://fr.wiktionary.org/wiki/abinòdjìnjish; IPA: row Algonquin orthography: ò = ɔː, ì = iː (kòn /kɔːn, kìzis /kiːzɪs); dj = dʒ, j = ʒ, sh = ʃ
+    dlg: ["ого", "oɡo"],  // fr.wiktionary ого (Dolgane); fr 'enfant' translations "ого — Enfant." IPA: regular Cyrillic reading as in row (таас /taːs)
   }
 };

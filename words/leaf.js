@@ -645,6 +645,18 @@ WORDS.leaf = {
     hsn_hy: "ye",
     it_dan: "folium",
     la_late: "folium",
+    cic: "plain",
+    zdj: "plain",
+    kim: "plain",
+    sgs: "plain",
+    fon: "plain",
+    sce: "plain",
+    duu: "lap",
+    hop: "plain",
+    one: "plain",
+    txb: "plain",
+    gun: "plain",
+    luy: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1262,5 +1274,17 @@ WORDS.leaf = {
     hsn_hy: ["叶子", "ie˩˩˨ tsɿ"],  // English Wiktionary 葉: dialect synonyms of 葉子 (Hengyang 葉子) + Hengyang ie2 /i̯e̞¹¹/ "Xiang ... Hengyang 葉子; (Hengyang) Wiktionary: ie2 Sinological IPA /i̯e̞¹¹/" https://en.wiktionary.org/wiki/%E8%91%89; IPA: Hengyang 葉 /i̯e̞¹¹/ from Wiktionary. Toneless suffix 子 as in the row's 星子 ɕin˦˦˥ tsɿ. Note: the row's other yangping cells use ˩˩˨, but the source gives 11 [verifier: The word and the tone (tone 2) are confirmed. Wiktionary writes Hengyang tone 2 as 11, but the hsn_hy row writes it ˩˩˨ everywhere (蛇 ɕia˩˩˨, 鱼 y˩˩˨, 龙 ləŋ˩˩˨, ]
     it_dan: ["foglia", "ˈfɔʎʎa"],  // Dante, La Divina Commedia (Project Gutenberg #1012), Paradiso "e frutta sempre e mai non perde foglia" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography (gli = geminate ʎʎ), in the row's style (montagna /monˈtaɲɲa/)
     la_late: ["folium", "ˈfɔljom"],  // Vulgate (Jerome), Psalm 1:3, vulgate.org "et erit tamquam lignum transplantatum iuxta rivulos aquarum quod fructum suum dabit in tempore suo et folium eius non defluet" https://www.vulgate.org/ot/psalms_1.htm; IPA: Late Latin vowel values as the row uses them (longus /ˈlɔŋɡos/, bonus /ˈbɔnos/). i before a vowel becomes j
+    cic: ["hishiʼ", "hiʃiʔ"],  // en.wiktionary 'hishiꞌ' (Chickasaw), via kaikki extract "hishiꞌ noun: body hair; fur; feather; leaf, needle — IPA /hi.ʃiʔ/" https://en.wiktionary.org/wiki/hishi%EA%9E%8C; IPA: Wiktionary pronunciation /hi.ʃiʔ/; ꞌ written ʼ as in row (okaʼ)
+    zdj: ["wani", "wani"],  // fr.wiktionary 'feuille' + en.wiktionary 'leaf' translations "* {{T|zdj}} : {{trad|zdj|wani}}, {{trad|zdj|kuri}} (feuille de cocotier) ; Ngazidja Comorian: {{tt|zdj|wani|c11|c10}}" https://fr.wiktionary.org/wiki/feuille; IPA: Regular orthography
+    kim: ["бүр", "byr"],  // fr.wiktionary 'feuille' + ru.wiktionary 'лист' translations "* {{T|kim}} : ; https://fr.wiktionary.org/wiki/feuille; IPA: Regular Cyrillic, ү = y
+    sgs: ["laps", "laps"],  // ru.wiktionary 'лист' translations "|sgs=[[laps]]" https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%81%D1%82; IPA: Row's Samogitian orthography (no palatalisation before a)
+    fon: ["ama", "ama"],  // fr.wiktionary 'feuille' + en.wiktionary 'leaf' translations "* {{T|fon}} : {{trad|fon|ama}} ; * Fon: {{tt|fon|ama}}" https://fr.wiktionary.org/wiki/feuille; IPA: Regular orthography; tone not given by source, row water sin /sĩ also untoned
+    sce: ["lachin", "lɑˈtʂʰin"],  // en.wiktionary 'leaf' translation table "* Dongxiang: {{t|sce|lachin}}" https://en.wiktionary.org/wiki/leaf; IPA: Row's Dongxiang convention: ch = tʂʰ (chusun /tʂʰuˈsun), a = ɑ, final stress
+    duu: ["ɯŋlɯp", "ɯŋlɯp"],  // en.wiktionary 'leaf' translation table (Dulong pinyin) "* Drung: {{tt|duu|vng'lvp}}" https://en.wiktionary.org/wiki/leaf; IPA: Dulong pinyin v = ɯ, ng = ŋ, ' = syllable break; row writes IPA as surface (ɑŋlɯm 'egg')
+    hop: ["nàapi", "nàːpi"],  // en.wiktionary 'nàapi' (Hopi) + 'leaf' translation table "nàapi Noun: # leaf (part of a plant); # tea" https://en.wiktionary.org/wiki/n%C3%A0api; IPA: Row convention: double vowel long, grave kept (pòoko /pòːko)
+    one: ["ónlahteʼ", "ónlahteʔ"],  // en.wiktionary 'leaf' translation table "* Oneida: {{tt|one|ónlahteʼ}}" https://en.wiktionary.org/wiki/leaf; IPA: Row's Oneida convention: ʼ = ʔ, accent kept (oká:laʼ /okáːlaʔ)
+    txb: ["𑀧𑀺𑀮𑁆𑀢", "pilta"],  // en.wiktionary 'pilta' (Tocharian B) "Noun (n): # leaf # blade. Compare Tocharian A pält." https://en.wiktionary.org/wiki/pilta; IPA: Transliteration pilta; Brahmi spelled per row (𑀰𑀼𑀯 /ɕuwa final inherent a)
+    gun: ["ogue", "oɡʷe"],  // en.wiktionary 'leaf' translation table "*: Mbya Guarani: {{t|gun|ogue}}" https://en.wiktionary.org/wiki/leaf; IPA: Row convention gu = ɡʷ (kãgue /kãŋɡʷe, guyra /ɡʷɨˈɾa)
+    luy: ["lisafu", "lisafu"],  // en.wiktionary 'leaf' translation table "* Luhya: {{tt|luy|lisafu}}" https://en.wiktionary.org/wiki/leaf; IPA: Regular orthography as in row (lichina /litʃina li- class prefix)
   }
 };

@@ -595,6 +595,14 @@ WORDS.tail = {
     zh_tj: "wei",
     zh_hf: "wei",
     zh_zz: "wei",
+    kbp: "plain",
+    bru: "plain",
+    saq: "plain",
+    iu: "plain",
+    ses: "plain",
+    myp: "plain",
+    atj: "plain",
+    swb: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1165,9 +1173,17 @@ WORDS.tail = {
     hsn_hy: ["尾巴", "mi˧˧ pa˧˧"],  // en.wiktionary 尾巴 zh-pron (Xiang, Hengyang) + dialectal-synonyms table of 尾巴 (Hengyang 尾巴) "(Hengyang) Wiktionary: mi3 ba3 — Sinological IPA /mi³³ pä³³/; dial-syn: Hengyang 尾巴" https://en.wiktionary.org/wiki/尾巴; IPA: Wiktionary Hengyang Sinological IPA, tones as letters (ä written a as in the row's 嘴巴子 pa)
     zh_nj: ["尾巴", "uəi˨˩˨ pa"],  // en.wiktionary 尾巴 zh-pron (Nanjing) + dial-syn 尾巴 (Nanjing 尾巴) + MCPDict 南京總合 (尾 ③ uəi) "(Nanjing) Nanjing Pinyin wěiba / yǐba — Sinological IPA /uəi¹¹ pa/, /i¹¹ pa/; dial-syn Jianghuai Mandarin Nanjing 尾巴" https://en.wiktionary.org/wiki/尾巴; IPA: Wiktionary syllables (first listed reading); shang tone written with the row's own shang value ˨˩˨ (row 水 ʂuəi˨˩˨, 奶子 lɛ˨˩˨), neutral second syllable untoned like row 金子 tsɿ
     wuu_sz: ["尾巴", "ȵi˨˧˩ pu˦˦"],  // en.wiktionary 尾巴 zh-pron (Wu, Suzhou) + dial-syn (Suzhou 尾巴) + MCPDict 苏州 (正心整合修改版) "(Northern: Suzhou) Wugniu 2 gni0-po1 — Sinological IPA /n̠ʲi²² po³³/; MCPDict 苏州: 尾 ȵ iᶽ tone 6; 巴 p u tone 1" https://en.wiktionary.org/wiki/尾巴; IPA: Citation tones from MCPDict as the row does (tone 6 = ˨˧˩ as row 马 mu˨˧˩; tone 1 = ˦˦ as row 花 hu˦˦); row writes MCPDict u for this rhyme
-    zh_wh: ["尾巴", "uei˦˨ pa"],  // Wiktionary dial-syn 尾巴 (Wuhan 尾巴) + MCPDict 武汉.tsv "dial-syn: Southwestern Mandarin … Wuhan 尾巴; MCPDict 武汉: 尾 ∅ uei 42 上; 巴 p a 55 陰平" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict Wuhan readings; second syllable neutral/untoned as in row 金子 tɕin˥˥ tsɿ
+    zh_wh: ["尾巴", "uei˦˨ pa˥˥"],  // Wiktionary dial-syn 尾巴 (Wuhan 尾巴) + MCPDict 武汉.tsv "dial-syn: Southwestern Mandarin … Wuhan 尾巴; MCPDict 武汉: 尾 ∅ uei 42 上; 巴 p a 55 陰平" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict Wuhan readings; second syllable neutral/untoned as in row 金子 tɕin˥˥ tsɿ
     zh_tj: ["尾巴", "vei˩˧ pa"],  // Wiktionary dial-syn 尾巴 (Tianjin 尾巴) + MCPDict 天津话音档 "dial-syn: Jilu Mandarin Tianjin 尾巴; MCPDict 天津 [ei] v … [3]委伪尾伟; [ɑ] p [1]巴疤" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict Tianjin; tone [3] = ˩˧ as row 水 suei˩˧ (水 also [3] in this file); neutral 巴 untoned as row 金子 tɕin˨˩ tsɿ
     zh_hf: ["尾巴", "uɪ˨˦ pa"],  // Wiktionary dial-syn 尾巴 (Hefei 尾巴) + MCPDict 合肥11.18 "dial-syn: Hefei 尾巴; MCPDict 合肥 [uɪ] ③委尾偉 (③=24); [a] p ①巴" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict Hefei, ③ = ˨˦ as row 水 ʂuɪ˨˦; neutral second syllable untoned as row 金子 … tə
     zh_zz: ["尾巴", "i˥˧ pa"],  // Wiktionary dial-syn 尾巴 (Zhengzhou 尾巴) + MCPDict 郑州方言志-同音字汇 "dial-syn: Zhengzhou 尾巴; MCPDict 郑州: i 3 倚椅矣已以尾乙; uei 3 … 尾{（文）}; ʂ uei 3 水" https://en.wiktionary.org/wiki/尾巴; IPA: Colloquial (non-文) reading i, tone 3 = ˥˧ as row 水 ʂuei˥˧; neutral 巴 untoned as row 鼻子 pi˦˨ tsɿ
+    kbp: ["suu", "suː"],  // SIL Webonary, Dictionnaire kabiye–français "suu₂ suŋ [ suú, súŋ ] • queue n.f." https://www.webonary.work/kabiye/?s=queue; IPA: Kabiye orthography is regular (double vowel = long); tones left out, as in the row (ɖoo /ɖoː)
+    bru: ["soi", "sɔːj"],  // SIL Webonary, Bru (Eastern Bru) dictionary "soi ຊອຍ sɔːj N tail đuôi ຫາງ Exo 4:4." https://www.webonary.work/bru/?s=tail; IPA: the dictionary's own phonemic transcription
+    saq: ["lkidoŋoi", "lkidoŋoi"],  // SIL Webonary, Samburu dictionary "lkidong'oi l-kidoŋôî pl. lkidong'o l-kidoŋó ... n. m. 1 tail Sheep and aardwark have nkidong'oi." https://www.webonary.work/samburu/?s=tail; IPA: the dictionary's transcription l-kidoŋôî; the surface writes ng' as ŋ, as the row does (eye nkoŋu for dictionary nkong'u)
+    iu: ["ᐸᒥᐅᖅ", "pamiuq"],  // fr.wiktionary, pamiuq (Inuktitut), with an example from Revue Inuktitut no. 88 "pamiuq ᐸᒥᐅᖅ \pamiʊq\ (Anatomie) queue (généralement de tout animal excepté les oiseaux)." https://fr.wiktionary.org/wiki/pamiuq; IPA: the entry's IPA, written in the row's plain phonemic style (imaq)
+    ses: ["nsunfay", "nsunfaj"],  // fr.wiktionary, nsunfay (Songhaï koyraboro senni) "nsunfay, nom : Queue." https://fr.wiktionary.org/wiki/nsunfay; IPA: regular orthography (y=/j/)
+    myp: ["xígai", "ʔíɡai"],  // fr.wiktionary, xígai (Pirahã), word given by Daniel L. Everett "xígai : Queue. — Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/x%C3%ADgai; IPA: orthography x=/ʔ/, tones kept as in the row
+    atj: ["oso", "oso"],  // fr.wiktionary, oso (Atikamekw), with a Manawan audio recording "oso : Coccyx. Queue. — Canada (Manawan)" https://fr.wiktionary.org/wiki/oso; IPA: regular Atikamekw orthography, as in the row (nipi /nipi)
+    swb: ["mushia", "muʃia"],  // fr.wiktionary, mushia (Shimaoré) "mushia, nom : Queue." https://fr.wiktionary.org/wiki/mushia; IPA: orthography sh=/ʃ/; the row writes j as /ʒ/ (maji /maʒi)
   }
 };

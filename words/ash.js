@@ -612,6 +612,11 @@ WORDS.ash = {
     es_sgl: "cinis",
     izh: "tuhka",
     hil: "qabu",
+    shi: "plain",
+    slr: "kul",
+    bbl: "plain",
+    cic: "plain",
+    ik: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1199,5 +1204,10 @@ WORDS.ash = {
     es_sgl: ["ceniza", "tseˈnidza"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. CENIZA (archive.org OCR) "CENIZA; propiamente es el polvo menudo que queda de la materia que ha consumido el fuego" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: c(e) = /ts/ (cinco /ˈtsinko/), z = /dz/ (nariz /naˈɾidz/)
     izh: ["tuhka", "ˈtuhkɑ"],  // en.wiktionary tuhka (Ingrian), refs Nirvi 1971 p.605, Laanest 1997 p.203 "(Soikkola) IPA /ˈtuhkɑ/; Noun tuhka: ash" https://en.wiktionary.org/wiki/tuhka; IPA: phonemic IPA stated
     hil: ["abó", "ʔaˈbo"],  // en.wiktionary abo (Hiligaynon), noun abó "Etymology 1 from Proto-Philippine *qabu; Noun abó: ash" https://en.wiktionary.org/wiki/abo; IPA: stress shown by the accent; initial glottal stop as in row ʔiˈtom, ʔaˈsul
+    shi: ["ⵉⵖⴷ", "iɣd"],  // en.wiktionary 'iɣd' (Tashelhit), citing Tunirt; example ايڭا زوند تيرڭيت، ايحبّا ييغد "iɣd ... ash; from Proto-Berber *eɣəd 'ash'" https://en.wiktionary.org/wiki/i%C9%A3d; IPA: Transcription iɣd read one-to-one as in row
+    slr: ["kül", "kʰyl"],  // en.wiktionary 'kül' (Salar), citing Tenishev p.402, Lin Lianyun 1992 p.97, Yakup p.147 "kül ... ash; /kʰyl/ (Xunhua, Qinghai; Ili)" https://en.wiktionary.org/wiki/k%C3%BCl; IPA: Wiktionary IPA
+    bbl: ["ჲოპყ", "jopʼqʼ"],  // en.wiktionary Bats ჲოპყ "ჲოპყ ... ash, ashes; /ˈjopʼqʼ/"; IPA: Wiktionary IPA, stress mark dropped as in the row's other cells
+    cic: ["hottok", "hotːok"],  // en.wiktionary 'hottok' (Chickasaw) "hottok ... ash (specifically unsifted ashes); /hot.tok/" https://en.wiktionary.org/wiki/hottok; IPA: Wiktionary /hot.tok/, geminate written ː as in the row's ittiʼ /itːiʔ
+    ik: ["aġra", "aʁʐa"],  // en.wiktionary 'aġra' (Inupiaq) "aġra ... ash; 'Aġra ikniġmiñ piraqtuq sut ikipmagich.' Ashes are left after something burns." https://en.wiktionary.org/wiki/a%C4%A1ra; IPA: Regular orthography as the row uses it (ġ = ʁ, r = ʐ: niġiruq /niʁiʐuq)
   }
 };

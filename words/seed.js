@@ -499,6 +499,12 @@ WORDS.seed = {
     de_lut: "sehmn",
     es_sgl: "sehmn",
     xag: "plain",
+    szy: "plain",
+    mez: "plain",
+    txb: "plain",
+    ach: "plain",
+    apw: "plain",
+    syl: "plain",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -962,5 +968,11 @@ WORDS.seed = {
     de_lut: ["Samen", "ˈzaːmən"],  // Grimm, Deutsches Wörterbuch s.v. Same, sense 1a Pflanzensamen (DWDS ¹DWB), Luther Bible 1 Mos. 47,23; Tabernaemontanus Kräuterbuch ""sihe, da habt jr samen und beseet das feld." (1 Mos. 47, 23)" https://www.dwds.de/wb/dwb/Same; IPA: row-regular: initial s = /z/ (Sonne /ˈzɔnə/), open-syllable a long (Name /ˈnaːmə/)
     es_sgl: ["simiente", "siˈmjente"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. SIMIENTE "SIMIENTE, Lat. semen... es el grano, pepita o medula del fruto por el qual todas las plantas y mieses... se propagan" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: ie = /je/ (diente /ˈdjente/)
     xag: ["ruɣ", "ruɣ"],  // en.wiktionary 𐕙𐕒𐕡𐕘 (Aghwan), citing Gippert, Schulze, Aleksidze & Mahé (eds.) 2009, The Caucasian Albanian Palimpsests of Mount Sinai, vol. 2, p. 68 "𐕙𐕒𐕡𐕘 (ruġ) Noun: 1. seed 2. root. Also attested as adessive 𐕙𐕒𐕡𐕘𐔴𐕊 (ruġeč̣) in Hebrews 2:16 'the seed of Abraham'" https://en.wiktionary.org/wiki/𐕙𐕒𐕡𐕘; IPA: Read letter by letter from Gippert's transliteration. The row writes ġ as ɣ (heġe- → heɣe-, ġun → ɣun), so ruġ becomes ruɣ in both surface and IPA. Note: the same word also means 'root'. If the xag root cell is filled, this is a polysemy.
+    szy: ["paenu", "paənu"],  // en.wiktionary 'paenu' (Sakizaya), via kaikki extract "paenu noun: seed — IPA /pa.ə.ˈnu/" https://en.wiktionary.org/wiki/paenu; IPA: Wiktionary IPA /pa.ə.ˈnu/; stress dropped to match row style (nanum /nanum)
+    mez: ["ohkānǣmen", "ohkaːnæːmen"],  // en.wiktionary 'ohkānǣmen' (Menominee) "Noun (inanimate): # seed. From Proto-Algonquian *weθkanimini." https://en.wiktionary.org/wiki/ohk%C4%81n%C7%A3men; IPA: Row's Menominee convention: macron = long, ǣ = æː (menǣs /menæːs)
+    txb: ["𑀲𑀸𑀭𑁆𑀫𑁆", "saːrm"],  // en.wiktionary 'sārm' (Tocharian B) + 'seed' translation table "sārm Noun: # seed" https://en.wiktionary.org/wiki/s%C4%81rm; IPA: Transliteration sārm (ā = aː); Brahmi with viramas as in row (𑀲𑁆𑀢𑀸𑀫𑁆 /staːm)
+    ach: ["kodi", "kodi"],  // en.wiktionary 'seed' translation table "* Acholi: {{tt|ach|kodi}}" https://en.wiktionary.org/wiki/seed; IPA: Regular Acholi orthography as in row (kidi /kidi)
+    apw: ["iyigéʼ", "ijiɡéʔ"],  // en.wiktionary 'seed' translation table "*: Western Apache: {{tt|apw|iyigéʼ}}" https://en.wiktionary.org/wiki/seed; IPA: Row convention y = j, ʼ = ʔ, acute kept (iyęęzh /ijẽːʒ)
+    syl: ["গুটা", "ɡuʈa"],  // en.wiktionary 'seed' translation table (Syloti Nagri) "* Sylheti: {{tt|syl|ꠉꠥꠐꠣ}}" https://en.wiktionary.org/wiki/seed; IPA: Syloti Nagri ꠉ go + ꠥ u + ꠐ tto + ꠣ a = guṭa, written in the row's Bengali script; ʈ as in row (haɖːi)
   }
 };

@@ -611,6 +611,17 @@ WORDS.small = {
     pal: "plain",
     ce: "plain",
     zh_nj: "xiao",
+    cic: "plain",
+    shi: "plain",
+    hit: "plain",
+    txb: "plain",
+    slr: "kicug",
+    tyz: "plain",
+    bbl: "plain",
+    sva: "plain",
+    uby: "plain",
+    fax: "plain",
+    syl: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1194,5 +1205,16 @@ WORDS.small = {
     pal: ["𐭧𐭥𐭫𐭲", "xwurd"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "xwurd [hwlt' | N ~] small, little." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; hwlt spelled with heth as in the row's 𐭧𐭥𐭫𐭱𐭩𐭲 xwaršēd
     ce: ["жима", "ˈʒima"],  // en.wiktionary жима (Chechen) "{{IPA|ce|/ˈʒima/}} … Adjective # small, little # young" IPA: Dictionary IPA
     zh_nj: ["小", "siɔ˨˩˨"],  // English Wiktionary, 小: zh-pron Nanjing and Dialectal synonyms (small) "Nanjing (Mandarin): /siɔ¹¹/; dial-syn small: Jianghuai Mandarin Nanjing 小" https://en.wiktionary.org/wiki/小; IPA: Wiktionary Nanjing segments. Tone written as shangsheng ˨˩˨ to match the row (水 ʂuəi˨˩˨) and the Wiktionary Dialectal data value for Nanjing shangsheng (走 /tsəɯ²¹²/). Wiktionary's Nanjing zh-pron writes the same tone as 11.
+    cic: ["iskannoʼsi", "iskanːoʔsi"],  // English Wiktionary, Chickasaw lemma iskannoꞌsi "iskannoꞌsi verb — to be small, to be little, to be tiny, to be petite; /is.kan.noʔ.si/" https://en.wiktionary.org/wiki/iskanno%EA%9E%8Csi; IPA: Wiktionary IPA /is.kan.noʔ.si/, geminate written ː as in row (itːiʔ)
+    shi: ["ⵉⵎⵥⵉⵢ", "imzˤij"],  // English Wiktionary, Tashelhit lemma imẓiy "imẓiy verb — to be small, to be little, to be young; /imzˤij/" https://en.wiktionary.org/wiki/im%E1%BA%93iy; IPA: Wiktionary IPA
+    hit: ["𒄠𒈪𒅀𒀭𒍝", "amːijants"],  // English Wiktionary, Hittite lemma am-mi-ya-an-za (Kloekhorst) "𒄠𒈪𒅀𒀭𒍝 (amiyanza) adj — small; nom. sg. c. ammiyanza" https://en.wiktionary.org/wiki/%F0%92%84%A0%F0%92%88%AA%F0%92%85%80%F0%92%80%AD%F0%92%8D%9D; IPA: transliteration am-mi-ya-an-za; row conventions geminate→ː, z→ts, š→s, nom. sg. like big 𒊩𒇷𒅖 salːis
+    txb: ["𑀬𑁂𑀓𑁆𑀢𑁂", "jekte"],  // English Wiktionary, Tocharian B lemma yekte "yekte — small, little" https://en.wiktionary.org/wiki/yekte; IPA: transliteration, y=j as row (jakwe)
+    slr: ["kiçi", "kʰitɕi"],  // English Wiktionary, Salar lemma kiçi "kiçi adj — little, small; [kʰi̥ˈtɕi], [kʰiˈt͡si]" https://en.wiktionary.org/wiki/ki%C3%A7i; IPA: Wiktionary IPA
+    tyz: ["mư̱n", "mɨn˩˩"],  // English Wiktionary, Tày lemma mư̱n "mư̱n adj — small; little; tiny; [mɨn˩˩] (Thạch An – Tràng Định), [mɨn˧] (Trùng Khánh)" https://en.wiktionary.org/wiki/m%C6%B0%CC%B1n; IPA: Wiktionary IPA, Thạch An value as row uses (nặm /nam˧˨ʔ)
+    bbl: ["ჟომეჼ", "ʒomẽ"],  // English Wiktionary, Bats lemma ჟომეჼ "ჟომეჼ (žomẽ) adj — small; /ˈʒomẽ/" https://en.wiktionary.org/wiki/%E1%83%9F%E1%83%9D%E1%83%9B%E1%83%94%E1%83%BC; IPA: Wiktionary IPA, row nasal ჼ → tilde (მალʻაჼ /maɬã)
+    sva: ["კოტო̄ლ", "kʼotʼoːl"],  // English Wiktionary, Svan lemma კოტო̄ლ "კოტო̄ლ (ḳoṭōl) adj — small" https://en.wiktionary.org/wiki/%E1%83%99%E1%83%9D%E1%83%A2%E1%83%9D%CC%84%E1%83%9A; IPA: regular script values, macron = length as row (დეცა̈ლა̈̄რტყ /…æː…)
+    uby: ["tsatsa", "tsʰatsʰa"],  // English Wiktionary, Ubykh lemma цаца (caca) "цаца (caca) adj — small, little; [tsʰatsʰa]" https://en.wiktionary.org/wiki/%D1%86%D0%B0%D1%86%D0%B0; IPA: Wiktionary IPA; row surfaces omit aspiration and write ts (fish psa /pʰsa, name pʼtsʼa)
+    fax: ["pequenu", "peˈkenu"],  // English Wiktionary, Fala lemma pequenu "pequenu adj — small; little; /peˈkenu/" https://en.wiktionary.org/wiki/pequenu; IPA: Wiktionary IPA
+    syl: ["হুরু", "huɾu"],  // English Wiktionary, Sylheti lemma ꠢꠥꠞꠥ (huru) "ꠢꠥꠞꠥ (huru) adj — small; little; /ɦuɾu/" https://en.wiktionary.org/wiki/%EA%A0%A2%EA%A0%A5%EA%A0%9E%EA%A0%A5; IPA: Wiktionary IPA; row writes ɦ as h (হাফ /haf)
   }
 };

@@ -656,6 +656,10 @@ WORDS.liver = {
     en_my: "libro",
     hsn_hy: "gan",
     de_lut: "libro",
+    nxq: "msin",
+    com: "plain",
+    maw: "plain",
+    kbp: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1286,5 +1290,9 @@ WORDS.liver = {
     en_my: ["liver", "ˈlɪvə"],  // en.wiktionary liver "liver (RP) /ˈlɪvə/ — A large organ in the body that stores and metabolizes nutrients, destroys toxins and produces bile." https://en.wiktionary.org/wiki/liver; IPA: Wiktionary RP /ˈlɪvə/ (non-rhotic as row water ˈwɔːtə)
     hsn_hy: ["肝", "kan˦˦˥"],  // English Wiktionary 肝 (definition 'liver'), Xiang Hengyang pronunciation "肝 liver ... Xiang (Hengyang) Wiktionary: gan1 Sinological IPA /kan⁴⁴⁵/" https://en.wiktionary.org/wiki/%E8%82%9D; IPA: Wiktionary Hengyang IPA /kan⁴⁴⁵/, same as the row's tone-1 ˦˦˥. There is no dialect-synonym table for 肝; the attestation is the Hengyang reading on the 'liver' entry
     de_lut: ["Lebber", "ˈlɛbər"],  // Luther Bible 1545, Lamentations (Klagelieder) 2:11, bibel-online.net "Meine Lebber ist auff die Erde ausgeschüt vber dem jamer der Tochter meines Volcks" https://www.bibel-online.net/buch/luther_1545_letzte_hand/klagelieder/2/; IPA: 1545 spelling Lebber (doubled b = short vowel). Final -er as /ər/ as in the row (Donner /ˈdɔnər/)
+    nxq: ["serl", "sɚ˥"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "serl 2 sɚ⁵⁵ COM 名 n liu 1 肝 liver" https://www.webonary.work/naxi/?s=liver&search=Search; IPA: dictionary IPA sɚ⁵⁵
+    com: ["nʉʉmʉ", "nɨːmɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "nʉʉmʉ / nʉʉmʉ̠ liver" https://www.webonary.work/comanche/?s=liver&search=Search; IPA: row rule: ʉ=ɨ, double vowel = long (cf. huupi /huːpi)
+    maw: ["sɔbri", "sɔbri"],  // Mampruli Dictionary (SIL Ghana, Webonary) "sɔbri 1 syn sikyiri 2 n liver" https://www.webonary.work/mampruli/?s=liver&search=Search; IPA: regular orthography
+    kbp: ["hɔyɛ", "hɔjɛ"],  // Dictionnaire kabiye (SIL Togo, Webonary) "hɔyɛ hɔ [ hɔ́yɛ, hɔ́ ] n.ɖI, a • foie n.m. syn : wɔyɛ" https://www.webonary.work/kabiye/?s=foie&search=Search; IPA: row rule y = j (cf. pɩyɛ /pɪjɛ)
   }
 };

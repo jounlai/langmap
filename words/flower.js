@@ -637,6 +637,12 @@ WORDS.flower = {
     ar_gulf: "plain",
     ar_lb: "plain",
     ar_sy: "plain",
+    woe: "flos",
+    myp: "plain",
+    ik: "plain",
+    shi: "plain",
+    shy: "plain",
+    cjs: "cecek",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1241,5 +1247,11 @@ WORDS.flower = {
     ar_gulf: ["زهرة", "zəhrə"],  // English Wiktionary, زهرة, Gulf Arabic section "Gulf Arabic ... Pronunciation ( Kuwait ) IPA ( key ) : /ˈzəhrə/ Noun زهرة • ( zahra ) f ... flower" https://en.wiktionary.org/wiki/زهرة; IPA: Wiktionary Gulf Arabic (Kuwait) IPA; stress mark dropped because the row writes none
     ar_lb: ["وردة", "warde"],  // English Wiktionary, ورد / وردة, North Levantine Arabic sections "North Levantine Arabic ... Noun ورد • ( ward ) m ( collective , singulative وردة f ( warde ) ...) rose , roses ... flower , flowers; وردة IPA /warde/" https://en.wiktionary.org/wiki/ورد; IPA: Wiktionary North Levantine IPA /warde/ for the singulative; ورد is glossed 'flower, flowers' as its second sense
     ar_sy: ["وردة", "warde"],  // English Wiktionary, ورد / وردة, North Levantine Arabic sections "North Levantine Arabic ... ورد ( ward ) ... singulative وردة f ( warde ) ... flower , flowers; وردة IPA ( key ) : /warde/" https://en.wiktionary.org/wiki/وردة; IPA: Wiktionary North Levantine (Syria–Lebanon) IPA for the singulative
+    woe: ["filooras", "filoːɻas"],  // fr.wiktionary 'filōras' (refs Sohn 1975, Sohn 1976): Fleur; en particulier hibiscus "filōras {{pron|fi.ɾoː.ɻa.si̥|woe}} — Fleur; en particulier hibiscus." https://fr.wiktionary.org/wiki/filōras; IPA: source pron [verifier: The word and meaning are confirmed. But the row spells long vowels doubled (filoowa, baabiyor), not with macrons. Its IPA keeps l as l, writes r as ɻ, and leave]
+    myp: ["xaóobaí", "ʔaóobaí"],  // fr.wiktionary 'xaóobaí' citing Everett 1983 p.361 "xaóobaí — (botanique) Fleur. Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/xaóobaí; IPA: row orthography rule x→ʔ
+    ik: ["nautchiaq", "nautːʃiaq"],  // ru.wiktionary 'цветок' translation table "Инупиак (ik): [[nautchiaq]]" IPA: orthography tch→tːʃ as row (nigatchiaq /niɣatːʃiaq)
+    shi: ["ⴰⵊⴷⴷⵉⴳ", "aʒdːiɡ"],  // fr.wiktionary 'ⴰⵊⴷⴷⵉⴳ' (Tachelhit) "ⴰⵊⴷⴷⵉⴳ — Fleur." https://fr.wiktionary.org/wiki/ⴰⵊⴷⴷⵉⴳ; IPA: regular Tifinagh; matches row sunflower ⴰⵊⴷⴷⵉⴳ ⵏ ⵜⴰⴼⵓⴽⵜ /aʒdːiɡ n tafukt
+    shy: ["ajjig", "aʒːiɡ"],  // fr.wiktionary 'ajjig' (Chaoui) "ajjig — Fleur." https://fr.wiktionary.org/wiki/ajjig; IPA: row orthography j→ʒ, geminate ː
+    cjs: ["чайақ", "tʃajaq"],  // ru.wiktionary 'цветок' translation table "Шорский (cjs): [[чайақ]]; [[чайық]]" IPA: row rule
   }
 };

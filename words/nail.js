@@ -537,6 +537,12 @@ WORDS.nail = {
     hsn_hy: "krap",
     nan_te: "krap",
     ja_kanbun: "plain",
+    shi: "plain",
+    slr: "tirngak",
+    syl: "nakha",
+    kim: "tirngak",
+    cjs: "tirngak",
+    swb: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1043,5 +1049,11 @@ WORDS.nail = {
     hsn_hy: ["指甲", "tɕi˧˧ ka˨˨"],  // en.wiktionary 指甲 (zh-pron Xiang Hengyang + Dialectal synonyms of 指甲 'fingernail') "Xiang (Hengyang) Wiktionary: ji3 ga6 — Sinological IPA /t͡ɕi³³ kä²²/; dial-syn table: 'Hengyang 指甲'" https://en.wiktionary.org/wiki/指甲; IPA: Wiktionary Hengyang IPA; the row writes bare affricates and plain a (脚 tɕio˨˨, 吃 tɕʰia˨˨)
     nan_te: ["掌甲", "tsɯŋ˥˨ kaʔ˨"],  // en.wiktionary 掌甲 (Teochew pron) + Dialectal synonyms of 指甲 "(Teochew) Peng'im: zeng2 gah4 — Sinological IPA /t͡sɯŋ⁵²⁻³⁵ kaʔ²/; dial-syn: 'Chaozhou 掌甲'" https://en.wiktionary.org/wiki/掌甲; IPA: Wiktionary Teochew IPA in citation tones, which is how the row writes words (手 tsʰiu˥˨, 血 hueʔ˨)
     ja_kanbun: ["爪", "tsɯme"],  // en.wiktionary 爪 (Japanese, kun'yomi つめ) "つめ kun'yomi … From Old Japanese … IPA [t͡sɨme̞] … 爪(つめ) (tsume) nail; claw" https://en.wiktionary.org/wiki/爪; IPA: Kun reading in the row's modern-reading style (土 tsɯtɕi, 四 jotsɯ)
+    shi: ["ⵉⵙⴽⵔ", "iskr"],  // en.wiktionary 'iskr' (Tashelhit), citing DBTF; Tifinagh by the standard IRCAM letter mapping the row uses "iskr ... nail (of a finger or toe); pl. askarn" https://en.wiktionary.org/wiki/iskr; IPA: Latin transcription iskr → IPA one-to-one, row style (ⴰⵙⴽⵍⵓ /asklu)
+    slr: ["dırnaq", "tɨrnɑχ"],  // en.wiktionary 'dırnaq' (Salar), citing Tenishev (Stroy) p.529, Lin Lianyun p.4, Yakup p.79, Ma Wei "dırnaq ... nail; IPA [tɨrnɑχ] (Qingshui, Xunhua)" https://en.wiktionary.org/wiki/d%C4%B1rnaq; IPA: Wiktionary IPA, Xunhua; matches the row (dağ /tɑʁ)
+    syl: ["নউখ", "nɔuk"],  // en.wiktionary Sylheti ꠘꠃꠈ, rewritten in the row's Bengali script "ꠘꠃꠈ ... nail; /nɔuk/" https://en.wiktionary.org/wiki/%EA%A0%98%EA%A0%83%EA%A0%88; IPA: Wiktionary IPA /nɔuk/; spelt like the row's eye চউখ /sɔuk
+    kim: ["дырбаӄ", "dɯrbaq"],  // ru.wiktionary 'дырбаӄ' (Tofa), listed in the ноготь translation table "дырбаӄ ... ноготь; коготь. От *dɨrŋa-k"; IPA: Regular Cyrillic as the row uses it (ы = ɯ in тыл /tɯl; ӄ = q in ӄол /qol)
+    cjs: ["тырбақ", "tɯrbaq"],  // ru.wiktionary 'тырбақ' (Shor), listed in the ноготь translation table "тырбақ ... (анат.) ноготь. От *dɨrŋa-k"; IPA: Regular Cyrillic as the row uses it (қ = q in қол /qol; ы = ɯ in палық /paˈlɯq)
+    swb: ["kofu", "kofu"],  // fr.wiktionary 'kofu' (shimaore), imported from the Ylangue dictionary "kofu (pluriel : mahofu) ... (anatomie) Griffe, ongle." https://fr.wiktionary.org/wiki/kofu; IPA: Regular orthography (surface = IPA)
   }
 };

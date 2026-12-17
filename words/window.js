@@ -841,6 +841,10 @@ WORDS.window = {
     bzg: "other",
     hak_hl: "chuang",
     zh_sc: "chuang",
+    myp: "plain",
+    shy: "plain",
+    ses: "plain",
+    kim: "plain",
   },
   routes: {
     wind: {"color":"#0891b2","emoji":"🌬️","en":"built on the wind (window, vindue, ventana)","ja":"風からできた語（window, vindue, ventana）","ko":"바람에서 나온 말 (window, vindue, ventana)","zh":"由“风”构成（window, vindue, ventana）","yue":"由「風」構成（window, vindue, ventana）","vi":"tạo từ chữ gió (window, vindue, ventana)","th":"สร้างจากคำว่าลม (window, vindue, ventana)","id":"dibentuk dari kata angin (window, vindue, ventana)","hi":"हवा के शब्द से बना (window, vindue, ventana)","de":"vom Wind gebildet (window, vindue, ventana)","fr":"construit sur le vent (window, vindue, ventana)","it":"costruito sul vento (window, vindue, ventana)","es":"formado sobre el viento (window, vindue, ventana)","pt":"formado sobre o vento (window, vindue, ventana)","ru":"построено на слове для ветра (window, vindue, ventana)","uk":"побудоване на слові для вітру (window, vindue, ventana)","ar":"مبني على الريح (window, vindue, ventana)","he":"בנוי על הרוח (window, vindue, ventana)","sw":"limejengwa juu ya upepo (window, vindue, ventana)"},
@@ -1632,5 +1636,9 @@ WORDS.window = {
     bzg: ["tochab", "totʃab"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog) "Tochab, a hole, a door, a window. From tummochab, tattochab, an opening." https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rule: ch = /tʃ/. The word also means 'hole, door'.
     hak_hl: ["窗門", "tsʰuŋ˥˧ mun˥˥"],  // 教育部臺灣客家語常用詞辭典 (via moedict /h/窗門) "窗門 海⃞cung⁵³mun⁵⁵ — 窗戶。裝置於牆上可通風、透光的設備。" https://www.moedict.tw/h/窗門; IPA: dictionary Hailu reading, c=/tsʰ/ per row (草 tsʰo˨˦)
     zh_sc: ["窗子", "tsʰaŋ˥ tsɹ̩˥˧"],  // en.wiktionary 窗子 (Chengdu Sichuanese pronunciation) + en.wiktionary Module:dialect synonyms/zh/窗戶 (Chengdu and Chongqing rows) "(Chengdu) Sichuanese Pinyin: cang1 zi3 … Sinological IPA: /t͡sʰaŋ⁵⁵ t͡sɹ̩⁵³/; dial-syn ["Chengdu"] = { "窗子", "窗戶" }, ["Chongqing"] = { "窗子" }" https://en.wiktionary.org/wiki/窗子; IPA: Wiktionary Chengdu Sinological IPA. Written the way this row writes things: bare affricates, 55 as ˥ (as in 飞机 fei˥ tɕi˥) and 子 as tsɹ̩˥˧ (as in 肚子 tu˨˩˧ tsɹ̩˥˧). The zh_cd row already has the same word, 窗子 tsʰaŋ˥˥ tsɿ˥˧
+    myp: ["kaoí", "kaoí"],  // Everett 1983, Apêndice I p.356–357 (LOCALIZAÇÕES 'abertura kaoí'; OUTROS OBJETOS 'janela kaoi'); fr.wiktionary kaoí 'ouverture; fenêtre' "abertura — kaoí ... janela — kaoi" https://daneverettbooks.com//wp-content/uploads/2014/04/everett_90_A-Lingua-Pirah.pdf; IPA: Regular row orthography (surface = IPA)
+    shy: ["tanuzeṛt", "tanuzərˤt"],  // fr.wiktionary tanuzeṛt (chaoui), Lingua Libre recording (Batna) "tanuzeṛt — nom — Fenêtre." https://fr.wiktionary.org/wiki/tanuzeṛt; IPA: Row rules e→ə, emphatic dot→ˤ
+    ses: ["tokora", "tokora"],  // fr.wiktionary tokora (songhaï koyraboro senni) "tokora — nom — (architecture) Fenêtre." https://fr.wiktionary.org/wiki/tokora; IPA: Regular row orthography
+    kim: ["солооӄай", "soloːqaj"],  // fr.wiktionary солооӄай (tofalar) "солооӄай — nom — Fenêtre." IPA: Row convention doubled vowel→ː (һортооӄа /hortoːqa)
   },
 };

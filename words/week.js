@@ -835,6 +835,10 @@ WORDS.week = {
     zh_sc: "stars",
     zh_nj: "libai",
     nan_pn: "libai",
+    ses: "plain",
+    lep: "seven",
+    iu: "plain",
+    ale: "sunday",
   },
   routes: {
     seven: {"color":"#2563eb","emoji":"7️⃣","en":"the number seven","ja":"数の七","ko":"일곱이라는 수","zh":"数字七","yue":"數字七","vi":"con số bảy","th":"เลขเจ็ด","id":"angka tujuh","hi":"सात की संख्या","de":"die Zahl Sieben","fr":"le nombre sept","it":"il numero sette","es":"el número siete","pt":"o número sete","ru":"число семь","uk":"число сім","ar":"العدد سبعة","he":"המספר שבע","sw":"namba saba"},
@@ -1615,5 +1619,9 @@ WORDS.week = {
     zh_sc: ["星期", "ɕin˥ tɕʰi˨˩"],  // en.wiktionary 星期 dial-syn 'week' (Southwestern Mandarin, Chengdu 星期, 禮拜); MCPDict 成都 "Chengdu | 星期 , 禮拜 ; 成都: ɕ|[1]…星 ; [2]…期" https://en.wiktionary.org/wiki/星期; IPA: Same syllables the row already writes in 星期五 ɕin˥ tɕʰi˨˩
     zh_nj: ["礼拜", "li˨˩˨ pɛ˦"],  // en.wiktionary 星期 dial-syn 'week' (Jianghuai Mandarin, Nanjing 禮拜); MCPDict 南京總合 "Nanjing | 禮拜 ; 南京: l ③…禮… ; aæ p①… ③擺 ④拜" https://en.wiktionary.org/wiki/星期; IPA: ③ = row ˨˩˨ and ④ = ˦. The row writes this rime ɛ (来 lɛ, 太 tʰɛ)
     nan_pn: ["礼拜", "le˦˦˥ pai˨˩"],  // en.wiktionary 星期 dial-syn 'week' (Southern Min, Penang (Hokkien) 禮拜); en.wiktionary 禮拜 zh-pron (Hokkien POJ lé-pài) "Penang (Hokkien) | 禮拜 ; Hokkien POJ lé-pài" https://en.wiktionary.org/wiki/星期; IPA: 拜 pai˨˩ as in the row's 拜五/拜一. 禮 is POJ lé (upper rising), given with the row's 上 value ˦˦˥ (水 tsui˦˦˥). No Penang-specific IPA was available
+    ses: ["jirbiiyye", "dʒirbiːjːe"],  // fr.wiktionary 'jirbiiyye' (Songhaï koyraboro senni) "jirbiiyye (nom): Semaine." https://fr.wiktionary.org/wiki/jirbiiyye; IPA: Row rules j = /dʒ/ (jirbi /dʒirbi), double vowel = long, yy = /jː/ (woyyagga /wojːaɡːa)
+    lep: ["ᰌᰪᰰᰀ᰷ᰥᰩᰭ", "dɯnʈɔk"],  // fr.wiktionary 'ᰌᰪᰰᰀ᰷ᰥᰩᰭ' (Lepcha), ref. Plaisier 2007 (A Grammar of Lepcha) "ᰌᰪᰰᰀ᰷ᰥᰩᰭ duntrók {{pron|dɯn.ʈɔk}} — Semaine." https://fr.wiktionary.org/wiki/ᰌᰪᰰᰀ᰷ᰥᰩᰭ; IPA: IPA stated in the entry (syllable dot removed, as in the row ʔamik)
+    iu: ["ᐱᓇᓱᐊᕈᓯᖅ", "pinasuaʁusiq"],  // fr.wiktionary 'pinasuarusiq' / 'ᐱᓇᓱᐊᕈᓯᖅ' (Inuktitut) "pinasuarusiq /pinasuaʁusɪq/ — Semaine. 'Airrili 20-mi pinasuarusiit tisamakasait.'" https://fr.wiktionary.org/wiki/pinasuarusiq; IPA: IPA stated in the entry; row writes plain i for ɪ and ʁ for r (isaʁuq)
+    ale: ["nidilix̂", "nidiliχ"],  // fr.wiktionary 'nidilix̂' (Aleut), ref. R:aleut (Bergsland, Aleut Dictionary) "nidilix̂ — Semaine. Du russe неделя. Dialecte atkan d'Alaska." https://fr.wiktionary.org/wiki/nidilix̂; IPA: Row rule x̂ = /χ/; other letters as written. Note: Atkan dialect label
   },
 };

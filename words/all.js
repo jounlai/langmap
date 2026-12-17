@@ -491,6 +491,8 @@ WORDS.all = {
     ckb: "hamag",
     liv: "plain",
     oko: "plain",
+    sg: "plain",
+    lep: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -942,5 +944,7 @@ WORDS.all = {
     ckb: ["ھەموو", "hamuː"],  // ku.wiktionary هەموو (ckb: giş, hemû, tev); en.wiktionary 'all' translations (Central Kurdish ھەموو) "== {{ziman|ckb}} == Cînav: # giş, hemû, tev" https://ku.wiktionary.org/wiki/هەموو; IPA: regular Sorani orthography: ە = a, وو = uː, as row writes (گەورە /ɡawɾa/) [verifier: The word and its IPA are confirmed (cf. row دووکەڵ duːkaɫ, ھەور hawr). The row spells /h/ with ھ (U+06BE) 12 times and never with ه (U+0647) word-initially. en.]
     liv: ["amā", "ˈɑmɑː"],  // en.wiktionary amā (Livonian) "From Proto-Finnic *hama … Adjective: (predicative) entire, whole; all; also Pronoun" https://en.wiktionary.org/wiki/amā; IPA: regular Livonian orthography as row writes (a = ɑ, ā = ɑː, initial stress: mustā /ˈmustɑː/)
     oko: ["悉良", "*ta"],  // English Wiktionary, Old Korean 悉良 (adverb) "悉良 *Ta, *TA-a — 'all, completely'; 悉 gives the meaning, 良 is a phonogram for final *-a; attested in an interpretive gugyeol gloss to Avatamsaka Sutra vol. 35 (c. 1170); becomes Middle Korean 다〯 tǎ, Korean 다 da" https://en.wiktionary.org/wiki/悉良; IPA: Wiktionary reconstruction *Ta in the row's lowercase notation. The bisyllabic *TA-a variant is left out. This is an adverb ('all/completely') from a late (12th-c.) gugyeol source
+    sg: ["kwê", "kwɛ"],  // fr.wiktionary 'kwê' (Sango), adjectif/pronom 'Tout' ('Âla mû kwê!'), variant kûê "kwê (adjectif): Tout — 'Âla mû kwê!' (variant kûê)" https://fr.wiktionary.org/wiki/kwê; IPA: Regular orthography; circumflex is tone, dropped in IPA as in the row (hôn /hõ, wâlï /wali) [verifier: The word and meaning are confirmed. The IPA is wrong for this row, which reads ê as /ɛ/ (lê /lɛ, mê /mɛ, bê /bɛ, sêse /sɛsɛ, mênë /mɛnɛ), so kwê is /kwɛ/, not /]
+    lep: ["ᰃᰪᰰ", "ɡɯn"],  // fr.wiktionary 'ᰃᰪᰰ' (Lepcha) "ᰃᰪᰰ /ɡɯn/ — Tout, tous." https://fr.wiktionary.org/wiki/ᰃᰪᰰ; IPA: IPA stated in the entry
   }
 };

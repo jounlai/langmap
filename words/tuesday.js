@@ -749,6 +749,8 @@ WORDS.tuesday = {
     he_mis: "count",
     prs: "count",
     cmg: "mars",
+    com: "count",
+    kbp: "plain",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1437,5 +1439,7 @@ WORDS.tuesday = {
     he_mis: ["שלישי", "ʃəliʃi"],  // Mishnah Tamid 7:4 (Hebrew Wikisource, משנה תמיד ז ד) "השיר שהיו הלוים אומרים במקדש: ביום הראשון היו אומרים ... בשני היו אומרים ... בשלישי היו אומרים (שם פב) ... ברביעי ... בחמישי ... בששי ... בשבת" https://he.wikisource.org/wiki/משנה_תמיד_ז_ד; IPA: The ordinal שְׁלִישִׁי 'third (day)' names the weekday in the Mishnah's numbered series (ביום הראשון, בשני, בשלישי ...). Read by standard Hebrew vocalization in the row's simple IPA style (מים /majim). The form is elliptical for (יום) שלישי. Confidence is medium: the IPA is not taken from a vocalized Mishnah manuscript.
     prs: ["سه‌شنبه", "seːʃamˈbeː"],  // en.wiktionary سه‌شنبه (Persian), Dari pronunciation line, via kaikki.org "سه‌شنبه Persian noun — 'Tuesday'; IPA [seː.ʃäm.béː] tagged Dari, formal / Kabuli" https://en.wiktionary.org/wiki/سه‌شنبه; IPA: dictionary IPA tagged Dari (Kabuli), syllable dots removed, acute → ˈ
     cmg: ["ᠮᠢᠬᠮᠠᠷ", "miqmar"],  // English Wiktionary, Mongolian мягмар: Mongolian-script form and etymology (borrowed from Tibetan མིག་དམར mig dmar 'Mars') "мягмар (mjagmar), Mongolian script ᠮᠢᠬᠮᠠᠷ (miqmar): Tuesday; Borrowed from Tibetan མིག་དམར (mig dmar)" IPA: The row's transliteration-like IPA (meat ᠮᠢᠬ᠎ᠠ /miqa/, friday ᠪᠠᠰᠠᠩ /basaŋ/). Tibetan planetary day name like the row's existing Saturday ᠪᠢᠮᠪᠠ
+    com: ["Waha Habiitʉ", "waha habiːtɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "Tapuharaabetuwahahabi / Puha Tabeeni Waha Habi / Waha Habiitʉ̠ Tuesday" https://www.webonary.work/comanche/?s=Tuesday&search=Search; IPA: row rule: ʉ=ɨ, double vowel = long; the shortest of the three listed forms
+    kbp: ["piya", "pija"],  // Dictionnaire kabiye (SIL Togo, Webonary) "piya₁ -naa [ píyá, -náa ] • mardi n.m." https://www.webonary.work/kabiye/?s=mardi&search=Search; IPA: row rule y = j
   },
 };

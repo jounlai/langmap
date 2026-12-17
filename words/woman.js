@@ -756,6 +756,14 @@ WORDS.woman = {
     zh_tj: "nu",
     cjy_xz: "nu",
     xag: "plain",
+    cic: "plain",
+    woe: "bahi",
+    ale: "plain",
+    szy: "plain",
+    slr: "xatun",
+    uby: "plain",
+    ik: "arnar",
+    syl: "plain",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1484,5 +1492,13 @@ WORDS.woman = {
     zh_tj: ["女的", "ny˩˧ ti"],  // en.wiktionary 女人 dial-syn (Jilu Mandarin, Tianjin 女的, 娘們兒); MCPDict 天津话音档 "Tianjin | 女的 , 娘們兒 ; 天津 y: n [3]女 ; i: t …[0]的{我~，卖菜~}" https://en.wiktionary.org/wiki/女人; IPA: [3] = ˩˧; neutral 的 left toneless as in the row's 男的 nan˦˥ ti
     cjy_xz: ["女人", "ny˧˩˧ ʐəŋ˧˩"],  // en.wiktionary 女人 dial-syn (Jin, Xinzhou 女人, 女的, 女人家, 婦道人家) "Xinzhou | 女人 , 女的 , 女人家 , 婦道人家" https://en.wiktionary.org/wiki/女人; IPA: Same reading the row already gives 女人 in its 'wife' cell (ny˧˩˧ ʐəŋ˧˩, MCPDict 忻州)
     xag: ["xiˁu", "xiuˤ"],  // Gippert & Schulze, in Gippert & Dum-Tragut (eds.), Caucasian Albania: An International Handbook (De Gruyter 2023, open access), lexicon comparison section, p. 212 "Albanian xiʕow ‘woman, wife’ ~ is probably concealed in Udi xuni ‘female’, xun-či ‘sister’ … its suppletive plural čibowx̣ appears in Udi as čibux / čubux / čuhux ‘woman’" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Source form xiʕow, rewritten in this row's own transcription: Gippert's ow is written u (row tur < towr, šu), and ʕ before a vowel is written ˁ and marked as a pharyngealised vowel (row ˁi /iˤ/). That gives xiˁu /xiuˤ/. The meaning 'woman, wife' is the one the brief allows.
+    cic: ["ihoo", "ihoː"],  // English Wiktionary, Chickasaw 'ihoo' (ref. Willmond & Munro, Let's Speak Chickasaw) "ihoo — IPA /i.hoː/ — woman, female" https://en.wiktionary.org/wiki/ihoo; IPA: Wiktionary pronunciation section /i.hoː/ (syllable dot dropped to match row)
+    woe: ["faifil", "faifile"],  // English Wiktionary 'faifil' citing Sohn 1976 (Woleaian-English Dictionary) p.20 "faifil [faifile̥] — woman; from Proto-Micronesian *faifine" https://en.wiktionary.org/wiki/faifil; IPA: Wiktionary [faifile̥]; final voiceless vowel written plain as in row (shal /ʃalʉ, yaf /jaːfi)
+    ale: ["ayagax̂", "ajaɣaχ"],  // English Wiktionary, Aleut 'ayagax̂' (also Bergsland, Aleut Dictionary: ayaga-x̂ woman, wife) "Aleut ayagax̂ — noun: woman" https://en.wiktionary.org/wiki/ayagax̂; IPA: regular Aleut orthography as in row (g=ɣ, x̂=χ: qignax̂ /qiɣnaχ)
+    szy: ["tatayna", "tatajna"],  // English Wiktionary (kaikki.org Sakizaya dump), 'tatayna' "tatayna /ta.taj.ˈna/ — woman; female" https://en.wiktionary.org/wiki/tatayna; IPA: Wiktionary phonemic IPA
+    slr: ["qadın", "qɑdɨn"],  // English Wiktionary (kaikki.org Salar dump), 'qadın' "qadın /qɑdɨn/ (Xunhua; Ili) — woman" https://en.wiktionary.org/wiki/qadın; IPA: Wiktionary IPA
+    uby: ["bzəlfəğa", "bzəlfəʁa"],  // English Wiktionary (kaikki.org Ubykh dump), 'бзылфыӷа' "бзылфыӷа (bzəlfəğa) [bzəlfəʁa] — woman; from West Circassian бзылъфыгъэ" IPA: Wiktionary IPA
+    ik: ["aġnaq", "aʁnaq"],  // English Wiktionary (kaikki.org Inupiaq dump), 'aġnaq' "aġnaq (dual aġnak, plural aġnat) — woman; from Proto-Inuit *aʀnaq" https://en.wiktionary.org/wiki/aġnaq; IPA: regular Iñupiaq orthography as in row (ġ=ʁ: niġiruq /niʁiʐuq)
+    syl: ["বেটি", "beʈi"],  // English Wiktionary, Sylheti 'ꠛꠦꠐꠤ' (beṭi) "ꠛꠦꠐꠤ (beṭi) /beʈi/ — woman; cognate with Hindi बेटी" https://en.wiktionary.org/wiki/ꠛꠦꠐꠤ; IPA: Wiktionary IPA; Syloti Nagri ꠛꠦꠐꠤ transliterated to the row's Bengali script
   }
 };

@@ -677,6 +677,17 @@ WORDS.meat = {
     crs: "vivenda",
     ban: "plain",
     zh_lz: "rou",
+    cic: "plain",
+    iu: "plain",
+    zdj: "nyama",
+    kim: "at",
+    lep: "plain",
+    sce: "mikan",
+    duu: "sjan",
+    pmt: "kiko",
+    esu: "plain",
+    uga: "plain",
+    txb: "mems",
   },
   family2: {
     tl: "caro",
@@ -1334,5 +1345,16 @@ WORDS.meat = {
     crs: ["lavyann", "lavjãn"],  // WOLD Seychelles Creole (lexibank/wold forms.csv) 'the meat' "crs | the meat | lavyann | l a v j ã n | 5. no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments l a v j ã n (the row already cites WOLD for lour luː, riye ɣie)
     ban: ["be", "be"],  // en.wiktionary bé (Balinese), ref. Kamus Bali–Indonesia (KBB) "bé (ᬩᬾ) # fish # meat, fish, tofu, egg (everything that is eaten with rice except vegetables); be: alt sp of bé" https://en.wiktionary.org/wiki/bé; IPA: Same spelling/IPA as the row's fish cell be /be/; genuine polysemy fish/meat stated by the source
     zh_lz: ["肉", "ʐəu˩˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) + en.wiktionary 肉 Dialectal data (Lanzhou /ʐou¹³/) "MCPDict 蘭州: ʐ əu 去聲 肉" https://en.wiktionary.org/wiki/肉; IPA: MCPDict ʐəu 去聲 (row 去聲 ˩˧, 大 ta˩˧); dialectal data tone 13
+    cic: ["nipiʼ", "nipiʔ"],  // en.wiktionary 'nipiꞌ' (Chickasaw), via kaikki extract "nipiꞌ noun: flesh" https://en.wiktionary.org/wiki/nipi%EA%9E%8C; IPA: Regular Munro-Willmond orthography as used in row (ʼ = ʔ, e.g. okaʼ /okaʔ)
+    iu: ["ᓂᕿ", "niqi"],  // fr.wiktionary 'viande' translations; en.wiktionary Inupiaq/Inuit niqi "* {{T|iu}} : {{trad+|iu|ᓂᕿ|R=[[niqi]]}}" https://fr.wiktionary.org/wiki/viande; IPA: Syllabics read regularly (ᓂ ni, ᕿ qi); romanisation niqi given
+    zdj: ["nyama", "ɲama"],  // fr.wiktionary 'viande' + en.wiktionary 'meat' + ru.wiktionary 'мясо' translations "* {{T|zdj}} : {{trad|zdj|nyama}} ; Ngazidja Comorian: {{tt|zdj|nyama|c9|c10}}" https://fr.wiktionary.org/wiki/viande; IPA: Regular Latin orthography, ny = ɲ
+    kim: ["эът", "eʔt"],  // fr.wiktionary 'viande' + ru.wiktionary 'мясо' translations "* {{T|kim}} : ; https://ru.wiktionary.org/wiki/%D0%BC%D1%8F%D1%81%D0%BE; IPA: Row's Tofa convention: = Vʔ (ыът /ɯʔt, аът /aʔt)
+    lep: ["ᰕᰰᰶ", "mən"],  // fr.wiktionary 'viande' translations "* {{T|lep}} : {{trad|lep|ᰕᰰᰶ}}" https://fr.wiktionary.org/wiki/viande; IPA: Lepcha script read per row: ᰕ ma, ᰰ final n (ᰠᰦᰍᰩᰰ /sanɔn); ran ᰶ not transcribed (ᰣᰦᰕᰧᰭᰶ /ʔamik) [verifier: fr 'viande' lists ᰕᰰᰶ (MA + CONSONANT SIGN N + RAN), with no vowel sign. The row writes the inherent vowel as ə (ᰌᰶ/də, ᰜᰴ/ləŋ, ᰠᰗᰪᰭ/sətsɯk), so the IPA should ]
+    sce: ["migva", "miˈʁɑ"],  // en.wiktionary 'meat' translation table "* Dongxiang: {{tt|sce|migva}}" https://en.wiktionary.org/wiki/meat; IPA: Row convention gv = ʁ (nogvei /noˈʁəj), final stress
+    duu: ["ɕɑ", "ɕɑ"],  // en.wiktionary 'meat' translation table (Dulong pinyin) "* Drung: {{tt|duu|sha}}" https://en.wiktionary.org/wiki/meat; IPA: Dulong pinyin sh = ɕ (row ɕiŋ 'tree'), a = ɑ
+    pmt: ["kiko", "kiko"],  // en.wiktionary 'meat' translation table "* Tuamotuan: {{t|pmt|kiko}}" https://en.wiktionary.org/wiki/meat; IPA: Regular Polynesian orthography as in row
+    esu: ["kemek", "kəmək"],  // en.wiktionary 'meat' translation table "* Yup'ik: {{tt|esu|kemek}}" https://en.wiktionary.org/wiki/meat; IPA: Row's Yugtun convention e = ə (meq /məq, keneq /kənəq)
+    uga: ["𐎌𐎛𐎗", "ʃiʔru"],  // en.wiktionary '𐎌𐎛𐎗' (Ugaritic) "{{head|uga|noun|ts=šiʾru}} # flesh, meat. From Proto-Semitic *šiʔr-" https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%9B%F0%90%8E%97; IPA: Transcription šiʾru given; row style with case vowel (kalbu, damu)
+    txb: ["𑀫𑀺𑀲", "misa"],  // en.wiktionary 'misa' (Tocharian B) + 'meat' translation table "Alternative forms: mīsa. Noun: # meat. From PIE *mḗms" https://en.wiktionary.org/wiki/misa; IPA: Transliteration misa; Brahmi per row convention
   }
 };

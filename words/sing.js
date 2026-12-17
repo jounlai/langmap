@@ -505,6 +505,10 @@ WORDS.sing = {
     fr_class: "keh2n",
     qwc: "plain",
     so: "plain",
+    ik: "plain",
+    myp: "plain",
+    lep: "plain",
+    pcd: "keh2n",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -971,5 +975,9 @@ WORDS.sing = {
     fr_class: ["chanter", "ʃɑ̃te"],  // La Fontaine, Fables (1668) "Il entendit chanter un coq du voisinage." https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular (manger mɑ̃ʒe)
     qwc: ["takiy", "takij"],  // González Holguín, Vocabulario (1607/1608) "Taquini, o taquicuni. Cantar solo sin baylar … Cantar. Taquini taquicuni." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Taquini → takiy (row normalisation)
     so: ["hees", "heːs"],  // en.wiktionary heesid / hees (Somali); sing translations 'Somali: heesid' "heesid: From hees (“to sing”) +‎ -id (“the act of”) ... the act of singing; hees f song" https://en.wiktionary.org/wiki/heesid; IPA: regular Somali spelling (ee = eː as hooyo hoːjo); imperative stem as row (cun, qosol)
+    ik: ["atuqtuq", "atuqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "atuq- vi. 1) to sing. ... English index: sing, to ~ vi. atuq- (1)." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row cites verbs in 3sg intransitive (-tuq after consonant stem, cf. imiqtuq 'drink'); stem atuq- + -tuq; orthography phonemic. Note: inflected citation built by row convention
+    myp: ["xisaí", "ʔisaí"],  // Everett 1983, vocabulary appendix (VERBOS) and §verbs; also fr.wiktionary xisaí "cantar ... xi saí; text: xísa- "cantar" [+V] (fr.wikt: xisaí — Chanter.)"; IPA: row orthography rule x=ʔ; verb cited like row's eat xohoái
+    lep: ["ᰋᰬᰵ", "tʰeŋ"],  // French Wiktionary, entry ᰋᰬᰵ (lepcha) "ᰋᰬᰵ \tʰeŋ\ (verbe) — Chanter." https://fr.wiktionary.org/wiki/ᰋᰬᰵ; IPA: source IPA
+    pcd: ["canter", "kɑ̃te"],  // French Wiktionary, entry canter (picard) "canter (verbe) — Chanter." https://fr.wiktionary.org/wiki/canter; IPA: Picard orthography as used in row: an=ɑ̃ (langue→lɑ̃ɡ), infinitive -er=e (pié→pje)
   }
 };

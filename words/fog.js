@@ -504,6 +504,13 @@ WORDS.fog = {
     cjy_xz: "wu",
     cjy_lv: "wu",
     yug: "plain",
+    shi: "plain",
+    shy: "plain",
+    myp: "plain",
+    atj: "plain",
+    iu: "plain",
+    mag: "kuha",
+    cjs: "tuman",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -973,5 +980,12 @@ WORDS.fog = {
     cjy_xz: ["雾", "u˥˨"],  // en.wiktionary 霧 dial-syn (Jin, Xinzhou 霧); MCPDict 忻州秀容 "Xinzhou | 霧 ; 忻州秀容 u: Ǿ…[5]误悟恶…务雾戊" https://en.wiktionary.org/wiki/霧; IPA: MCPDict Xinzhou [5] = row ˥˨ (树 su˥˨, also [5])
     cjy_lv: ["雾", "u˥˨"],  // en.wiktionary 霧 dial-syn (Jin, Lüliang (Lishi) 霧); MCPDict 离石话同音字表 (李小平 2004) "Lüliang (Lishi) | 霧 ; 离石 #u Ø ［5］…误悟巫诬务雾戊" https://en.wiktionary.org/wiki/霧; IPA: MCPDict Lishi ［5］ = row ˥˨ (树 su˥˨)
     yug: ["хоаӈ", "χoaŋ"],  // StarLing Yenisseian etymological database, entry PY *qo(ʔ)ŋ 'fog' (Yug form from Castrén), citing Werner 2, 390 and SSE 261 "Proto-Yenisseian: *qo(ʔ)ŋ (~χ-) ... Meaning: fog Yug: χoaŋ (Кастр.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cyenisey%5Cyenet&first=1&text_meaning=fog&method_meaning=substring; IPA: Transcription in the source (χoaŋ); the row already uses χ in IPA (ахтах /aχtaχ) and ӈ for ŋ
+    shi: ["ⵜⴰⴳⵓⵜ", "taɡut"],  // en.wiktionary tagut (Tashelhit); fr.wiktionary has ⵜⴰⴳⴳⵓⵜ taggut 'brume' (geminate variant) "tagut — fog, IPA /taɡut/" https://en.wiktionary.org/wiki/tagut; IPA: en.wiktionary IPA /taɡut/
+    shy: ["tayut", "tajut"],  // fr.wiktionary tayut (Chaoui), also in the Chaoui translation of fr 'brouillard' "tayut — (Nuages) Brouillard." https://fr.wiktionary.org/wiki/tayut; IPA: regular Shawiya Latin orthography as in row (y = j, e.g. yemma /jəmːa)
+    myp: ["hóáxaí", "hóáʔaí"],  // fr.wiktionary hóáxaí (Pirahã); fr 'brouillard' translations "hóáxaí — Nuage. Brouillard." https://fr.wiktionary.org/wiki/hóáxaí; IPA: row: x = ʔ (baíxi /baíʔi)
+    atj: ["kickonoc", "kiʃkonoʃ"],  // fr.wiktionary kickonoc (Atikamekw) "kickonoc — (Météorologie) Brume." https://fr.wiktionary.org/wiki/kickonoc; IPA: row: c = ʃ
+    iu: ["ᑕᒃᑐᒃ", "taktuk"],  // en.wiktionary ᑕᒃᑐᒃ + fr.wiktionary taktuk (Inuktitut) "ᑕᒃᑐᒃ — fog / taktuk — Brouillard." https://en.wiktionary.org/wiki/ᑕᒃᑐᒃ; IPA: regular syllabics/Latin orthography (surface transliteration = IPA)
+    mag: ["कुहासा", "kuɦaːsaː"],  // en.wiktionary 𑂍𑂳𑂯𑂰𑂮𑂰 kuhāsā (Magahi, Kaithi script) "𑂍𑂳𑂯𑂰𑂮𑂰 kuhāsā — mist" https://en.wiktionary.org/wiki/𑂍𑂳𑂯𑂰𑂮𑂰; IPA: Kaithi→Devanagari; row style h = ɦ (हवा /ɦəʋaː)
+    cjs: ["тубан", "tuban"],  // fr.wiktionary тубан (Shor); fr 'brouillard' translations "тубан — (Nuages) Brouillard." IPA: regular Cyrillic reading as in row (таш /taʃ)
   }
 };

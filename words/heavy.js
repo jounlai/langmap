@@ -572,6 +572,9 @@ WORDS.heavy = {
     es_sgl: "pensare",
     la_late: "gwrehus",
     lbz_damin: "plain",
+    lep: "plain",
+    iu: "plain",
+    shy: "plain",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1115,5 +1118,8 @@ WORDS.heavy = {
     es_sgl: ["pesado", "peˈsaðo"],  // Don Quijote I.8, Project Gutenberg #2000 "desgajó de una encina un pesado ramo o tronco" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular rule as in the row (beso /ˈbeso/ with s; ð between vowels)
     la_late: ["gravis", "ˈɡraβes"],  // Vulgate (Jerome), Proverbs 27:3, vulgate.org "grave est saxum et onerosa harena sed ira stulti utroque gravior" https://www.vulgate.org/ot/proverbs_27.htm; IPA: Late Latin values as in the row (grandis /ˈɡrandes/, parvus /ˈparβos/: v = β, short i = e)
     lbz_damin: ["kurrikawukawu", "kurikawukawu"],  // Wikipedia 'Damin' vocabulary table (after Hale 1973 / Hale & Nash 1997, Damin and Lardil phonotactics) "kurrikawukawu 'heavy' (not light) — antonym of kawukawu 'light'" https://en.wikipedia.org/wiki/Damin; IPA: Regular Lardil/Damin practical orthography: rr = alveolar trill [r]; k, w, u, i have their IPA values. Contains no clicks, so the row's click notation does not apply. No stress marked, matching the row sample /ŋ͡ǃŋ͡ǃu
+    lep: ["ᰣᰦᰜᰧᰮᰶ", "ʔalim"],  // fr.wiktionary 'ᰣᰦᰜᰧᰮᰶ' (Lepcha) "ᰣᰦᰜᰧᰮᰶ /ʔa.lim/ adj. — Lourd, pesant. Composé de ᰣᰦ (préfixe d'adjectivation) et de ᰜᰧ (« porter »)." https://fr.wiktionary.org/wiki/ᰣᰦᰜᰧᰮᰶ; IPA: IPA stated in the entry
+    iu: ["ᐅᖁᒪᐃᑦᑐᖅ", "uqumaitːuq"],  // fr.wiktionary 'uqumaittuq' (Inuktitut) "uqumaittuq /uqumaitːuq/ adj. — Lourd, pesant. De ᐅᖁᒪᐃᑦ-, uqumait- (« être lourd ») et -ᔪᖅ" https://fr.wiktionary.org/wiki/uqumaittuq; IPA: IPA stated in the entry; syllabics built from the stated ᐅᖁᒪᐃᑦ- + -tuq
+    shy: ["yiẓay", "jizˤaj"],  // fr.wiktionary 'yiẓay' (Chaoui) "yiẓay (adj.): Lourd. Lent." https://fr.wiktionary.org/wiki/yiẓay; IPA: Row rules y = /j/, ẓ = /zˤ/ (ameẓẓuɣ /amɛzˤːuɣ); 3sg stative form as the row's good = yeḥla
   }
 };

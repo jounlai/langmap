@@ -626,6 +626,14 @@ WORDS.grass = {
     cjy_lv: "cao",
     gan_fz: "cao",
     zh_kf: "cao",
+    dsh: "plain",
+    nxq: "plain",
+    mag: "ghasa",
+    szy: "plain",
+    mzn: "plain",
+    bbl: "plain",
+    blc: "plain",
+    shi: "plain",
   },
   family2: {
     pt: "plain",
@@ -1222,5 +1230,13 @@ WORDS.grass = {
     cjy_lv: ["草", "tsʰou˧˩˨"],  // MCPDict 离石话同音字表 (李小平 2004《山西离石方言音系》) "#ou tsʰ ［3］草騲炒吵" https://github.com/osfans/MCPDict; IPA: Lishi ［3］ = row 上 ˧˩˨ (水 su˧˩˨); rime ou as in the row's 脑 nou
     gan_fz: ["草", "tsʰau˧˥"],  // MCPDict 临川音系 (罗常培《临川音系》1958) "tsʰau | 3 | 草吵炒 (3上声)" https://github.com/osfans/MCPDict; IPA: Linchuan 上声, written with the row's 上 contour ˧˥ (好 xau˧˥, 水 suøi˧˥); the table gives 45
     zh_kf: ["草", "tsʰaɔ˦˦"],  // MCPDict 开封 "aɔ section: tsh[24]操[53]曹槽[44]草蚤" https://github.com/osfans/MCPDict; IPA: Kaifeng [44] = row ˦˦ (好 xaɔ˦˦, 水 ʂuei˦˦)
+    dsh: ["iish", "iːʃ"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "iish ʔìːʃ N grass nyasi" https://www.webonary.work/daasanach/?s=grass&search=Search; IPA: dictionary IPA ʔìːʃ; the row writes vowel-initial words without ʔ and without tone (afo /afo/)
+    nxq: ["ssee", "zɿ˧"],  // Naxi–Chinese–English Dictionary 纳西汉英词典 (SIL, Webonary) "ssee 1 zɿ³³ DYZ ➡ ssi 1 名 n 1 草 grass" https://www.webonary.work/naxi/?s=%E8%8D%89&search=Search; IPA: dictionary IPA (DYZ); tone letters
+    mag: ["घास", "ɡʱaːs"],  // Magahi Dictionary (Webonary) "घास हरि पतिदार फल रहित जमीन पर पसरा हुआ (sem. domains: घास, जड़ी-बूटी, बेल)" https://www.webonary.work/magahi/?s=%E0%A4%98%E0%A4%BE%E0%A4%B8&search=Search; IPA: regular Devanagari reading as used in the row (पानी /paːni/)
+    szy: ["lutuk", "lutuk"],  // English Wiktionary, Sakizaya entry lutuk "lutuk noun: grass. /lu.ˈtuk/" https://en.wiktionary.org/wiki/lutuk; IPA: Wiktionary IPA (phonemic)
+    mzn: ["واش", "vɒːʃ"],  // English Wiktionary, Mazandarani entry واش "واش (vâš) noun: grass, herb. Akin to Talysh واش (vâš), Gilaki واش (vâš)" https://en.wiktionary.org/wiki/%D9%88%D8%A7%D8%B4; IPA: romanisation vâš with the row's â=ɒː (آو /ɒːv/)
+    bbl: ["ბუც", "buts"],  // English Wiktionary, Bats entry ბუც "ბუც (buc), class j, noun: grass. /ˈbut͡s/" https://en.wiktionary.org/wiki/%E1%83%91%E1%83%A3%E1%83%AA; IPA: Wiktionary IPA /ˈbut͡s/ (the row marks no stress)
+    blc: ["slaws", "slaws"],  // English Wiktionary, Nuxalk entry slaws "slaws (Nuxalk) noun: grass. /slaws/" https://en.wiktionary.org/wiki/slaws; IPA: Wiktionary IPA
+    shi: ["ⵜⵓⴳⴰ", "tuɡa"],  // English Wiktionary, Tashelhit entry tuga "tuga noun: grass (Arabic script توڭا). /tuɡa/" https://en.wiktionary.org/wiki/tuga; IPA: Wiktionary IPA; written in Neo-Tifinagh
   }
 };

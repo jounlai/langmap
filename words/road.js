@@ -685,6 +685,10 @@ WORDS.road = {
     el_kath: "plain",
     ofs: "wegaz",
     osp: "camminus",
+    nxq: "plain",
+    com: "plain",
+    maw: "plain",
+    kbp: "plain",
   },
   routes: {
     zalan: {"color":"#2563eb","emoji":"🌴","en":"Austronesian *zalan (jalan, dalan, ala)","ja":"オーストロネシア祖語 *zalan (jalan, dalan, ala)","ko":"오스트로네시아 조어 *zalan (jalan, dalan, ala)","zh":"原始南岛语 *zalan (jalan, dalan, ala)","yue":"原始南島語 *zalan (jalan, dalan, ala)","vi":"tiếng Nam Đảo nguyên thủy *zalan (jalan, dalan, ala)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *zalan (jalan, dalan, ala)","id":"Proto-Austronesia *zalan (jalan, dalan, ala)","hi":"आदि-ऑस्ट्रोनेशियाई *zalan (jalan, dalan, ala)","de":"uraustronesisch *zalan (jalan, dalan, ala)","fr":"le proto-austronésien *zalan (jalan, dalan, ala)","it":"il protoaustronesiano *zalan (jalan, dalan, ala)","es":"el protoaustronesio *zalan (jalan, dalan, ala)","pt":"o proto-austronésio *zalan (jalan, dalan, ala)","ru":"праавстронезийское *zalan (jalan, dalan, ala)","uk":"праавстронезійське *zalan (jalan, dalan, ala)","ar":"الأسترونيزية الأم *zalan (jalan، dalan، ala)","he":"הפרוטו-אוסטרונזית *zalan (jalan, dalan, ala)","sw":"Kiaustronesia asilia *zalan (jalan, dalan, ala)"},
@@ -1353,5 +1357,9 @@ WORDS.road = {
     el_kath: ["ὁδός", "oˈðos"],  // LSJ via Logeion "ὁδός, ἡ … I of Place, way, road" https://logeion.uchicago.edu/ὁδός; IPA: Modern reading δ = ð (row δένδρον ˈðenðron)
     ofs: ["wei", "wei"],  // Köbler, Altfriesisches Wörterbuch s.v. wei (1); Wiktionary Proto-West Germanic *weg (desc. ofs wei) "wei (1) 30, wī (2), afries., st. M. (a): nhd. Weg, Entfernung, Reise; ne. way, distance, journey; ÜG.: lat. via" https://www.koeblergerhard.de/afries/afries_w.html; IPA: row-regular Old Frisian spelling (monosyllable, no stress mark as row koss /kos/)
     osp: ["camino", "kaˈmino"],  // Menéndez Pidal, Cantar de Mio Cid: texto, gramática y vocabulario (vocabulary vol.), citing a 1231 Sahagún charter "«…et ad quebrantadorem de camino» año 1231, Sahagún n° 185; also «coger su camino, cogí mi camino» in the Cantar" https://archive.org/details/CantarDeMioCidMenend2; IPA: row-regular Old Spanish (row cavallo /kaˈβaʎo/, luna /ˈluna/)
+    nxq: ["sseeggv", "zɿ˧ɡv̩˧"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "sseeggv zɿ³³ɡv̩³³ COM ... 名 n 路 road, path, way, trail syn ree" https://www.webonary.work/naxi/?s=road&search=Search; IPA: dictionary IPA zɿ³³ɡv̩³³
+    com: ["puʔe", "puʔe"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "puʔe 2 road, path, way" https://www.webonary.work/comanche/?s=road&search=Search; IPA: regular orthography
+    maw: ["soori", "soːri"],  // Mampruli Dictionary (SIL Ghana, Webonary) "soori ... n 1 a road, path, way" https://www.webonary.work/mampruli/?s=path&search=Search; IPA: row rule: double vowel = long (cf. zoori /zoːri)
+    kbp: ["nʋmɔʋ", "nʊmɔʊ"],  // Dictionnaire kabiye (SIL Togo, Webonary) "nʋmɔʋ nʋmɔŋ [ nʋ́mɔ́ʋ, nʋ́mɔ́ŋ ] A • chemin n.m." https://www.webonary.work/kabiye/?s=chemin&search=Search; IPA: row rule ʋ = ʊ (cf. tɛʋ /tɛʊ)
   }
 };

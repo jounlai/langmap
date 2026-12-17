@@ -569,6 +569,13 @@ WORDS.wing = {
     nan_ph: "yi",
     nan_pn: "yi",
     it_dan: "ala",
+    myp: "plain",
+    shy: "plain",
+    ses: "plain",
+    kim: "kanat",
+    zdj: "plain",
+    mzn: "bal",
+    esu: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1108,5 +1115,12 @@ WORDS.wing = {
     nan_ph: ["翼 / 翼股", "sit˨˦ / sit˨˦ kɔ˥˥˦"],  // English Wiktionary 翼 and 翼股 (Hokkien, Philippines named) + 翅膀 dialectal synonyms (Manila (Hokkien): 翼, 翼股) "翼: Southern Min (Hokkien: ... Jinjiang, General Taiwanese, Singapore, Philippines) si̍t ... Sinological IPA (Quanzhou, Jinjiang, Philippines): /sit̚²⁴/; 翼股: (... Philippines) si̍t-kó͘ Sinological IPA (Quanzhou, Jinjiang," https://en.wiktionary.org/wiki/%E7%BF%BC%E8%82%A1; IPA: Wiktionary IPA labelled 'Philippines', in citation tones as the row writes (日頭 lit˨˦ tʰau˨˦)
     nan_pn: ["翼", "sit˦"],  // English Wiktionary 翅膀 dialectal synonyms (Penang (Hokkien): 翼) + 翼 Hokkien POJ si̍t "Dialectal synonyms of 翅膀 ... Penang (Hokkien) 翼; 翼 Southern Min (Hokkien) Pe̍h-ōe-jī: si̍t" https://en.wiktionary.org/wiki/%E7%BF%BC; IPA: POJ si̍t (tone 8), using the row's tone-8 value ˦ (石頭 tsioʔ˦, 日頭 dzit˦)
     it_dan: ["ala", "ˈala"],  // Dante, Inferno V 40 and passim (Project Gutenberg #1012) "E come li stornei ne portan l'ali (plural of ala; also 'con l'ali alzate e ferme al dolce nido')" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular orthography. The Commedia attests the plural ali; the singular ala is the citation form
+    myp: ["xisipóai", "ʔisipóai"],  // Everett 1983, Apêndice I p.359 (PARTES DO CORPO); fr.wiktionary xisipóai "PARTES DO CORPO: asa — xisipóai" https://daneverettbooks.com//wp-content/uploads/2014/04/everett_90_A-Lingua-Pirah.pdf; IPA: Row orthography rule x→ʔ
+    shy: ["afer", "afər"],  // fr.wiktionary afer (chaoui), pl. afriwen, Lingua Libre recording (Batna) "afer — nom, au pluriel afriwen — Aile." https://fr.wiktionary.org/wiki/afer; IPA: Row rule e→ə (iles /iləs)
+    ses: ["fata", "fata"],  // fr.wiktionary fata (songhaï koyraboro senni) "fata — nom — (zoologie) Aile." https://fr.wiktionary.org/wiki/fata; IPA: Regular row orthography
+    kim: ["һанат", "hanat"],  // fr.wiktionary һанат (tofalar) "һанат — nom — (zoologie) Aile." IPA: Row convention (һүн /hyn)
+    zdj: ["piho", "piho"],  // fr.wiktionary piho (shingazidja), pl. mapviho, from Proto-Bantu *-piko "piho (pl. mapviho) — Aile. Du proto-bantou *-piko 'aile'." https://fr.wiktionary.org/wiki/piho; IPA: Regular row orthography (surface = IPA)
+    mzn: ["بال", "bɒːl"],  // en.wiktionary بال (Mazanderani), romanized bâl, from Middle Persian bālag 'wing' (kaikki extract) "بال (bâl) noun — hand; wing. From Middle Persian b’lk’ (bālag, “wing”)." https://en.wiktionary.org/wiki/بال; IPA: Romanization â→ɒː as in row (دار /dɒːɾ)
+    esu: ["yaquq", "jaquq"],  // fr.wiktionary yaquq (yupik central), base yaqur-, derived yaqulek 'bird' "yaquq (base : yaqur-) — Aile (d’animal). Prononciation (bas Kuskokwim) ja.qʊq" https://fr.wiktionary.org/wiki/yaquq; IPA: Source phonetic form, written with row vowel u (nasquq /nasquq)
   }
 };

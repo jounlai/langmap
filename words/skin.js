@@ -583,6 +583,9 @@ WORDS.skin = {
     ar_ps: "gild",
     de_lut: "kewhtis",
     la_late: "pel",
+    nxq: "plain",
+    com: "plain",
+    maw: "plain",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1131,5 +1134,8 @@ WORDS.skin = {
     ar_ps: ["جلد", "ʒild"],  // en.wiktionary جلد, South Levantine Arabic section (audio from Ramallah) "South Levantine Arabic … Pronunciation IPA: /ʒild/, [ʒɪld]; Audio (Ramallah) … Noun جلد (jild) m (plural جلود (jlūd)) skin, leather" https://en.wiktionary.org/wiki/جلد; IPA: Stated IPA /ʒild/; matches the parent ar_lev cell جلد ʒild
     de_lut: ["Haut", "haʊt"],  // Luther Bible 1545 letzte Hand, Hiob 19:20 (bibel-online.net) "MEin gebein hanget an meiner haut vnd fleisch / vnd kan meine zeene mit der haut nicht bedecken." https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/19/ "Mein Gebein hanget an mir an Haut und Fleisch, und ich kann meine Zähne mit der Haut nicht bedecken." https://www.biblegateway.com/passage/?search=Hiob+19%3A20&version=LUTH1545; IPA: Row orthography au/aw → aʊ, final d/t → t (row's Bawm baʊm, Hund hʊnt) [verifier: BibleGateway's LUTH1545 is modernized text, while the row uses original 1545 spelling (Fewr, Bawm, Heubt). The original 1545 text, checked, also has 'haut', so ]
     la_late: ["pellis", "ˈpɛlles"],  // Vulgate, Job 19:20 (BibleGateway VULGATE) "Pelli meae, consumptis carnibus, adhaesit os meum" https://www.biblegateway.com/passage/?search=Job+19%3A20&version=VULGATE; IPA: Row's Late Latin vowel rule: short ĕ → ɛ, short ĭ → e (row's focus ˈfɔkos, cinis ˈkines, lacrima ˈlakrema)
+    nxq: ["eepiq", "ɰɯ˧pʰi˨˩"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "eepiq ɰɯ³³pʰi²¹ COM ➡ ee 3 名 n peil 1 皮，皮肤 skin, hide, leather" https://www.webonary.work/naxi/?s=%E7%9A%AE%E8%82%A4&search=Search; IPA: dictionary IPA ɰɯ³³pʰi²¹
+    com: ["tuʔku", "tuʔku"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "tuʔku / hʉnʉpoʔa / mapóʔa human skin; skin of something" https://www.webonary.work/comanche/?s=skin&search=Search; IPA: regular orthography, ʔ = glottal stop
+    maw: ["gbaŋŋu", "ɡbaŋːu"],  // Mampruli Dictionary (SIL Ghana, Webonary) "gbaŋŋu ... n 1 skin (of a living body) ... 2 a hide or skin from an animal, leather" https://www.webonary.work/mampruli/?s=skin&search=Search; IPA: row rule ŋŋ = ŋː (cf. wuntaŋŋa /wuntaŋːa)
   }
 };

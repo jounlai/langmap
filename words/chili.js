@@ -599,6 +599,10 @@ WORDS.chili = {
     de_lut: "pepper",
     ca_va: "other",
     ga: "chilli",
+    ses: "plain",
+    shy: "pepper",
+    fon: "plain",
+    bci: "plain",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1138,5 +1142,9 @@ WORDS.chili = {
     de_lut: ["Indianischer Pfeffer", "ɪndiˈaːnɪʃər ˈpfɛfər"],  // Leonhart Fuchs, New Kreüterbuch (Basel 1543), the chili woodcut labelled 'Langer Indianischer Pfeffer' (Tenochtitlan Omeka exhibit); confirmed by Gerard 1597, 'in German Indianicher Pfeffer' "In 1543, an image of a chili pepper plant appeared in Leonhart Fuchs' New Kreüterbuch ... identified in German as Langer Indianischer Pfeffer" https://tenochtitlan.omeka.net/exhibits/show/molepoblano/chilipeppers; IPA: Row-regular: the row already writes turkey as 'Indianisch Han' /ɪndiˈaːnɪʃ haːn/; Pfeffer /ˈpfɛfər/ follows the row's Pferd /pfeːrt/ and Wasser /ˈvasːər/. Period-specific name for the New World pepper (16th c.)
     ca_va: ["vitet / bitxo", "viˈtet / ˈbitʃo"],  // Acadèmia Valenciana de la Llengua, Diccionari normatiu valencià (DNV), entries vitet and bitxo "vitet [vitét] 2. m. BOT./AGR. Fruit del vitet, prim i allargat en forma de corn, i molt picant. | bitxo [bíʧo] m. BOT./AGR. Vitet 1 i 2." https://www.avl.gva.es/lexicval/?paraula=vitet; IPA: DNV gives the pronunciations [vitét] and [bíʧo], written here in the row's IPA style
     ga: ["cillí", "ˈcɪlʲiː"],  // Ó Dónaill, Foclóir Gaeilge–Béarla (1977), via teanglann.ie "cillí, f. (gs. ~). Chilli." https://www.teanglann.ie/en/fgb/cillí; IPA: Regular Irish spelling in the row's style: slender c = /c/ (uisce /ˈɪʃcə/), slender ll = /lʲ/, í = /iː/
+    ses: ["cirinfi", "tʃirinfi"],  // fr.wiktionary 'cirinfi' (Songhaï koyraboro senni) "cirinfi (nom): Piment." https://fr.wiktionary.org/wiki/cirinfi; IPA: Row orthography rule c = /tʃ/ (ciraw /tʃiraw, ciiri /tʃiːri)
+    shy: ["ifelfel", "ifəlfəl"],  // fr.wiktionary 'ifelfel' (Chaoui), with Lingua Libre audio (Batna) "ifelfel (nom): Piment. [Catégorie: Légumes en chaoui]" https://fr.wiktionary.org/wiki/ifelfel; IPA: Row rule e = /ə/ (yemma /jəmːa, ixef /ixəf)
+    fon: ["atakín", "atakĩ́"],  // fr.wiktionary 'atakin' (Fon), headword atakín; synonym takin "atakin (nom): Piment. — takin (nom): Piment." https://fr.wiktionary.org/wiki/atakin; IPA: Row rule word-final Vn = nasal vowel (atin /atĩ) [verifier: The word and meaning (Piment) are confirmed. The fix restores the tone: the headword is atakín, and the row writes tone on nasal vowels (linfín /lĩfĩ́).]
+    bci: ["mankun", "mãkũ"],  // fr.wiktionary 'mankun' (Baoulé) "mankun (nom): Piment. 'Insan le Mankun fie konan.'" https://fr.wiktionary.org/wiki/mankun; IPA: Row rule Vn = nasal vowel (anunman /anũmã, taaman /taːmã)
   },
 };

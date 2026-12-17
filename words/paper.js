@@ -795,6 +795,8 @@ WORDS.paper = {
     yue_ts: "chinese",
     hsn_hy: "chinese",
     wuu_jh: "chinese",
+    lep: "plain",
+    woe: "papyrus",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1571,5 +1573,7 @@ WORDS.paper = {
     yue_ts: ["纸", "tsi˥˥"],  // en.wiktionary 紙 zh-pron (Taishanese, Taicheng) + dial-syn 紙 (Taishan (Guanghai) 紙) "(Taishanese, Taicheng) Sinological IPA /t͡si⁵⁵/; dial-syn Taishan (Guanghai) 紙" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Taicheng IPA, bare affricate as row convention
     hsn_hy: ["纸", "tsɿ˧˧"],  // en.wiktionary 紙 zh-pron (Xiang, Hengyang) "(Hengyang) Sinological IPA /t͡sɹ̩³³/" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Hengyang IPA; row writes ɿ (屎 sɿ˧˧)
     wuu_jh: ["纸", "tsɿ˥˧˥"],  // en.wiktionary 紙 zh-pron (Wu, Jinhua) "(Jinhua) Sinological IPA (Jinhua) /t͡sɹ̩⁵³⁵/" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Jinhua IPA; matches row 报纸 … tsɿ˥˧˥
+    lep: ["ᰇᰨᰀᰨ", "cʰoko"],  // fr.wiktionary 'ᰇᰨᰀᰨ' (ref. Plaisier 2007) "ᰇᰨᰀᰨ {{pron|cʰo.ko|lep}} — (papeterie) Papier." https://fr.wiktionary.org/wiki/ᰇᰨᰀᰨ; IPA: source pron, syllable dot removed
+    woe: ["baabiyor", "baːbijoɻ"],  // fr.wiktionary 'bābiyor' (Sohn): Livre, papier, lettre; the row's book cell is the same word, baabiyor /baːbijoɻ "bābiyor {{pron|ɸʷaː.βʷi.jo.ɻo̥|woe}} — (papeterie) Livre, papier, lettre." https://fr.wiktionary.org/wiki/bābiyor; IPA: source pron [verifier: Confirmed: one word for book/paper/letter. Match the row's existing book cell (same word, doubled-vowel spelling, row IPA) rather than fr.wiktionary's macron sp]
   },
 };

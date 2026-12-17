@@ -667,6 +667,15 @@ WORDS.man = {
     wuu_jh: "nan",
     ar_ps: "plain",
     xag: "plain",
+    kbp: "plain",
+    saq: "plain",
+    shy: "plain",
+    ik: "plain",
+    ses: "plain",
+    lep: "plain",
+    atj: "plain",
+    bci: "plain",
+    zdj: "dume",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1309,5 +1318,14 @@ WORDS.man = {
     wuu_jh: ["男个", "nɤ˧˩˧ kəʔ˦"],  // en.wiktionary 男人 dial-syn (Jinhua 男個, 男子人, 男人) + MCPDict 金华 + Wiktionary 男 (Jinhua /nɤ³¹³/) "Jinhua | 男個; MCPDict 金华: n ɤ [2] 男; k əʔ [7] 個 (的)" https://en.wiktionary.org/wiki/男人; IPA: Wiktionary Jinhua 男 /nɤ³¹³/; MCPDict 個 kəʔ [7] (row 阿 əʔ˦)
     ar_ps: ["زلمة", "zalame"],  // en.wiktionary زلمة (South Levantine Arabic = Palestinian/Jordanian) "South Levantine Arabic ... IPA /za.la.me/ Noun زلمة (zalame) man, guy, dude" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary /za.la.me/
     xag: ["išu", "iʃu"],  // en.wiktionary 𐔼𐕐𐕒𐕡 (Aghwan), citing Gippert et al. 2009, CAP "From Proto-Lezghian *(i)łʷə-. 𐔼𐕐𐕒𐕡 (išu) man, human, person, someone … Udi: ишу. Compound 𐕀𐔼𐔽𐕒𐕡 (xiˁu) 'wife', literally 'female man'" https://en.wiktionary.org/wiki/𐔼𐕐𐕒𐕡; IPA: Same form and IPA as the row's existing person cell (išu /iʃu). The brief says a word meaning both man and person counts for man. Glossed 'man' first, and the compound 'female man' = wife shows its male default.
+    kbp: ["abalʋ", "abalʊ"],  // SIL Webonary, Dictionnaire kabiye–français "abalʋ abalaa [ abalʋ́, abaláa ] n.E, pA • homme n.m. ; mâle n.m." https://www.webonary.work/kabiye/?s=m%C3%A2le; IPA: orthography ʋ=/ʊ/
+    saq: ["lee", "lɛː"],  // SIL Webonary, Samburu dictionary "lee lɛ̩́ɛ̩ pl. lewa lɛ́wa ... n. m. 1 male human being 2 gentleman" https://www.webonary.work/samburu/?s=lewa; IPA: the dictionary's transcription lɛ̩́ɛ̩: the vowel is ɛ, the doubled vowel is long, and tone/ATR marks are left out
+    shy: ["argaz", "arɡaz"],  // fr.wiktionary, argaz (Chaoui), which cites El Hadi Meziani, Comment parler le Tamazight (2016) p.16 "argaz (au pluriel : irgazen) (Famille) Homme." https://fr.wiktionary.org/wiki/argaz; IPA: regular Berber Latin orthography, as used in the row (aman /aman)
+    ik: ["aŋun", "aŋun"],  // fr.wiktionary, aŋun (Inupiaq), with an example citing amerindia.cnrs.fr "aŋun : Homme. Aŋutim ayaupiaq navikkaa. — L’homme cassa le bâton." https://fr.wiktionary.org/wiki/a%C5%8Bun; IPA: regular Inupiaq orthography (ŋ = /ŋ/), as in the row (imiq /imiq)
+    ses: ["aru", "aru"],  // fr.wiktionary, aru (Songhaï koyraboro senni) "aru, nom : Homme." https://fr.wiktionary.org/wiki/aru; IPA: regular Koyraboro Senni orthography, as in the row (hari /hari)
+    lep: ["ᰕᰛᰩ", "mərɔ"],  // fr.wiktionary, ᰕᰛᰩ (Lepcha) "ᰕᰛᰩ \mə.rɔ\ : Homme." https://fr.wiktionary.org/wiki/%E1%B0%95%E1%B0%9B%E1%B0%A9; IPA: the entry's IPA without the syllable dot (row: ᰣᰦᰕᰫ /ʔamu)
+    atj: ["iriniw", "iɾiniw"],  // fr.wiktionary iriniw (Atikamekw) "iriniw \i.ri.nju\ : Homme. Du proto-algonquien *elenyiwa." https://fr.wiktionary.org/wiki/iriniw; IPA: the entry gives \i.ri.nju\; written phonemically from the regular orthography as the row does (okawi /okawi) [verifier: Reopened: 'iriniw \i.ri.nju\ Homme.' The row writes r as ɾ, and an existing atj cell already holds iriniw /iɾiniw, so the IPA becomes iɾiniw.]
+    bci: ["yasua", "jasua"],  // fr.wiktionary, yasua (Baoulé) "yasua, nom : Homme. Garçon. Mâle." https://fr.wiktionary.org/wiki/yasua; IPA: orthography y=/j/
+    zdj: ["mndru-mme", "mndʳu mːe"],  // fr.wiktionary mndru-mme (Shingazidja) "mndru-mme \mɖumme\ (pl. \wanɖwaʷume\) : Homme." https://fr.wiktionary.org/wiki/mndru-mme; IPA: the entry's IPA, with the double m written as length [verifier: Reopened: 'mndru-mme \mɖumme\ cl.1/2: Homme.' The word is confirmed, but the IPA needs the row's style: the row writes dr as dʳ and turns the hyphen into a spac]
   }
 };

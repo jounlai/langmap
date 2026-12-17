@@ -509,6 +509,9 @@ WORDS.bite = {
     zh_hf: "plain",
     yue_nn: "plain",
     nan_hai: "plain",
+    shi: "plain",
+    hit: "plain",
+    slr: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -975,5 +978,8 @@ WORDS.bite = {
     zh_hf: ["咬", "jiɔ˨˦"],  // MCPDict 合肥 (《安徽省方言志》) + en.wiktionary 咬 Dialectal data (Hefei /iɔ²⁴/) "#iɔ j ③窈杳咬｛「齩」...｝; 調值 ③24" https://github.com/osfans/MCPDict/tree/master/tools/tables/data; IPA: MCPDict 合肥 jiɔ tone ③=24; Wiktionary dialectal data Hefei /iɔ²⁴/; row writes j (叶 jiɐʔ)
     yue_nn: ["咬", "ŋɛu˨˦"],  // MCPDict 南寧白話單字讀音表 + en.wiktionary 咬 Dialectal data (Nanning /ŋɛu²⁴/) "咬 ŋɛu24 ngeu5 咬人，反咬 (白)" https://en.wiktionary.org/wiki/咬; IPA: MCPDict Nanning colloquial ŋɛu24; Wiktionary dialectal data Nanning /ŋɛu²⁴/
     nan_hai: ["咬", "ka˧˧"],  // en.wiktionary 咬 Dialectal data (Haikou) + MCPDict 海口 "Haikou (Hainanese) /ka³³/; MCPDict 海口: 咬 ka6" https://en.wiktionary.org/wiki/咬; IPA: Dialectal data Haikou /ka³³/
+    shi: ["ⴱⴱⵉ", "bːi"],  // English Wiktionary, Tashelhit lemma bbi "bbi verb — to cut; to bite, to be bitten; to sting; /bːi/" https://en.wiktionary.org/wiki/bbi; IPA: Wiktionary IPA; bare verb stem as row eat ⵛⵛ /ʃː
+    hit: ["𒉿𒀀𒆠", "waːki"],  // English Wiktionary, Hittite lemma wa-a-ki (Kloekhorst etymology cited) "𒉿𒀀𒆠 (wa-a-ki, wāki) verb — to bite; from PIE *weh₂g-" https://en.wiktionary.org/wiki/%F0%92%89%BF%F0%92%80%80%F0%92%86%A0; IPA: Hittite transliteration convention used in row (plene a-a = aː); 3sg pres like eat 𒂊𒄑𒍝𒊍𒍣
+    slr: ["çilleğüsi", "tɕilːeɣysi"],  // English Wiktionary, Salar lemma çilleğüsi "çilleğüsi verb — to bite; /t͡ɕilleɣysi/" https://en.wiktionary.org/wiki/%C3%A7ille%C4%9F%C3%BCsi; IPA: Wiktionary IPA (ll written ː)
   }
 };

@@ -671,6 +671,13 @@ WORDS.big = {
     cjy_xz: "da",
     cjy_lv: "da",
     wuu_hz: "da",
+    cic: "plain",
+    shi: "plain",
+    xto: "plain",
+    slr: "plain",
+    blc: "plain",
+    sva: "plain",
+    mag: "plain",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1316,5 +1323,12 @@ WORDS.big = {
     cjy_xz: ["大", "tɛ˥˨"],  // en.wiktionary 大 dial-syn (Xinzhou 大) + MCPDict 忻州秀容 "Xinzhou 大; MCPDict 忻州: ɛ t[1]多当裆[5]大" https://en.wiktionary.org/wiki/大; IPA: MCPDict tɛ tone 5; row's 大拇指头 tɛ˥˨
     cjy_lv: ["大", "tɔ˥˨"],  // en.wiktionary 大 dial-syn (Lüliang (Lishi) 大) + MCPDict 离石 (李小平2004《山西离石方言音系》) "Lüliang (Lishi) 大; MCPDict 离石: #ɔ t ［5］大{～小}; #调值 ［5］52" https://en.wiktionary.org/wiki/大; IPA: MCPDict tɔ tone 5 = 52
     wuu_hz: ["大", "doᵘ˩˩˧"],  // en.wiktionary 大 dial-syn (Hangzhou 大) + zh-pron Hangzhou + MCPDict 杭州 "Hangzhou 大; (Northern: Hangzhou, Shaoxing) Wugniu: 6 do ... (Hangzhou): /do¹¹³/; MCPDict 杭州 #oᵘ d [6] 大（~手：右手）" https://en.wiktionary.org/wiki/大; IPA: Wiktionary Hangzhou /do¹¹³/, vowel written oᵘ as in row (火 hoᵘ˥˧)
+    cic: ["ishtoʼ", "iʃtoʔ"],  // English Wiktionary, Chickasaw lemma ishtoꞌ (kaikki extract) "ishtoꞌ adj — big; also verb ishto 'to be big' /iʃ.to/" https://en.wiktionary.org/wiki/ishto%EA%9E%8C; IPA: regular Chickasaw orthography as already used in row (elephant haksibish ishtoʼ = iʃtoʔ)
+    shi: ["ⵉⵎⵖⵓⵔ", "imɣur"],  // English Wiktionary, Tashelhit lemma imɣur "imɣur verb — to be big, great; to be old; to grow; /imɣur/" https://en.wiktionary.org/wiki/im%C9%A3ur; IPA: Wiktionary IPA; stative verb matches row good=ⵉⴼⵓⵍⴽⵉ (ifulki)
+    xto: ["𑀫𑀸𑀓𑁆", "maːk"],  // English Wiktionary, Tocharian A lemma māk "māk adj — large" https://en.wiktionary.org/wiki/m%C4%81k; IPA: transliteration, ā=aː as row (ʂtaːm)
+    slr: ["ullı", "ulːɨ"],  // English Wiktionary, Salar lemma ullı "ullı adj — big; /ul(l)ɨ/, /ulu/" https://en.wiktionary.org/wiki/ull%C4%B1; IPA: Wiktionary IPA
+    blc: ["łkʼʷ", "ɬkʷʼ"],  // English Wiktionary, Nuxalk lemma lhkwʼ (Nater 2022 p.95; UCLA Phonetics Lab Archive) "lhkw’ adj — big; /ɬkʷʼ/" https://en.wiktionary.org/wiki/lhkw%E2%80%99; IPA: Wiktionary IPA; surface in row's Americanist spelling (snow pqʼʷ, ł) [verifier: Confirmed adj 'big', IPA /ɬkʷʼ/. The draft URL (U+2019 apostrophe) returns 404; the real page is lhkwʼ with U+02BC. Only the source is corrected.]
+    sva: ["ძღჷდ", "dzɣəd"],  // English Wiktionary, Svan lemma ძღჷდ "ძღჷდ (ʒɣəd) adj — big, large" https://en.wiktionary.org/wiki/%E1%83%AB%E1%83%A6%E1%83%B7%E1%83%93; IPA: regular Georgian-script Svan values as row (ძ=dz, ჷ=ə; ძუღუ̂ა /dzuɣwa)
+    mag: ["बड़गो", "bəɽɡoː"],  // English Wiktionary, Magahi lemma 𑂥𑂚𑂏𑂷 (baṛgo) "𑂥𑂚𑂏𑂷 (baṛgo) adj — big, large" https://en.wiktionary.org/wiki/%F0%91%82%A5%F0%91%82%9A%F0%91%82%8F%F0%91%82%B7; IPA: romanization baṛgo; Devanagari values as row (पहाड़ /pəɦaːɽ)
   }
 };

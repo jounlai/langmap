@@ -640,6 +640,15 @@ WORDS.year = {
     ja_kanbun: "nian",
     xag: "plain",
     zkt: "plain",
+    shi: "plain",
+    txb: "plain",
+    slr: "yil",
+    szy: "plain",
+    tyz: "pi",
+    ett: "plain",
+    xkz: "sning",
+    syl: "vatsara",
+    mag: "vatsara",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1254,5 +1263,14 @@ WORDS.year = {
     ja_kanbun: ["年", "toɕi"],  // en.wiktionary 年 (Japanese, kun'yomi とし) "とし kun'yomi … ⟨to2si⟩ → /tosi/ → /toɕi/ … From Old Japanese" https://en.wiktionary.org/wiki/年; IPA: Wiktionary's modern phonemic form, matching the row's ɕ (黒し kɯɾoɕi)
     xag: ["usen", "usen"],  // en.wiktionary 𐕒𐕡𐕚𐔴𐕎 (Aghwan), citing Gippert et al. 2009, The Caucasian Albanian Palimpsests of Mount Sinai "From Proto-Lezghian *sːän. 𐕒𐕡𐕚𐔴𐕎 (usen) year. Udi: усен (usen)" https://en.wiktionary.org/wiki/𐕒𐕡𐕚𐔴𐕎; IPA: Read letter by letter from the transliteration, as the row does (xe /xe, muz /muz). The Udi cognate усен agrees.
     zkt: ["𘲐", "ai"],  // en.wiktionary 𘲐 (Khitan small script graph no. 122) "Etymology 1: Noun: year (plural 𘲐𘰷 ai:s). Etymology 2: Noun: father; man (in the plural) (plural 𘲐𘰴 ai:d). Pronunciation IPA /ai/" https://en.wiktionary.org/wiki/𘲐; IPA: Wiktionary gives IPA /ai/. This is the same graph and reading the row already uses for father (𘲐 ai, from Kane 2009). It is a homograph and needs a polysemy lock, because the two words take different plurals (ai:s 'years' vs ai:d 'fathers'). Caveat: the Wiktionary page cites no reference, so the verifier should check Kane 2009 graph 122. Another candidate is 𘮗 po 'time, year' (Wu & Róna-Tas, cognate with Proto-Mongolic *hon).
+    shi: ["ⴰⵙⴳⴳⵯⴰⵙ", "asɡʷːas"],  // English Wiktionary, Tashelhit lemma asggʷas "asggʷas noun — year; /asɡʷːas/" https://en.wiktionary.org/wiki/asgg%CA%B7as; IPA: Wiktionary IPA; Tifinagh is a one-to-one rendering of the Latin lemma as row does (ⴰⵙⴳⴳⴰⵏ)
+    txb: ["𑀧𑀺𑀓𑀼𑀮𑁆", "pikul"],  // English Wiktionary, Tocharian B lemma pikul (Adams) "pikul f — year" https://en.wiktionary.org/wiki/pikul; IPA: standard Tocharian transliteration → Brahmi, row style (ā=aː, y=j)
+    slr: ["yil", "jil"],  // English Wiktionary, Salar lemma yil "yil noun — year" https://en.wiktionary.org/wiki/yil; IPA: regular Salar Latin orthography as in row (yel /jel)
+    szy: ["mihcaan", "mihtsaan"],  // English Wiktionary, Sakizaya lemma mihcaan "mihcaan noun — year; /mih.t͡sa.ˈan/" https://en.wiktionary.org/wiki/mihcaan; IPA: Wiktionary IPA, row style
+    tyz: ["pi", "pi˧˧"],  // English Wiktionary, Tày Nôm entry 𪪈 "𪪈 noun — Nôm form of pi ('year'); also quá: 'pi quá' – last year" https://en.wiktionary.org/wiki/%F0%AA%AA%88; IPA: regular Tày orthography, unmarked (ngang) tone = ˧˧ as row (ma /maː˧˧)
+    ett: ["avil", "ˈawil"],  // English Wiktionary, Etruscan lemma 𐌀𐌅𐌉𐌋 avil "𐌀𐌅𐌉𐌋 (avil) noun — year; /ˈɑwɪl/" https://en.wiktionary.org/wiki/%F0%90%8C%80%F0%90%8C%85%F0%90%8C%89%F0%90%8C%8B; IPA: Wiktionary IPA, simplified to row style (neri /ˈneri)
+    xkz: ["’neng", "néŋ"],  // English Wiktionary, Kurtöp lemma ནེ́ང ('neng) (Hyslop's Kurtöp dictionary) "ནེ́ང ('neng) noun — year; [néŋ]" https://en.wiktionary.org/wiki/%E0%BD%93%E0%BD%BA%CC%81%E0%BD%84; IPA: Wiktionary IPA; row marks high tone with ’ (’langpoche /láŋpotɕʰe)
+    syl: ["বছর", "bɔsɔɾ"],  // English Wiktionary, Sylheti lemma ꠛꠍꠞ (bosór) "ꠛꠍꠞ (bosór) noun — year; /bɔsɔɾ˥/" https://en.wiktionary.org/wiki/%EA%A0%9B%EA%A0%8D%EA%A0%9E; IPA: Wiktionary IPA without tone (row has no tones); Syloti Nagri ꠛꠍꠞ rendered letter-for-letter in Bengali script as row does
+    mag: ["बच्छर", "bətʃːʰər"],  // English Wiktionary, Magahi lemma 𑂥𑂒𑂹𑂓𑂩 (bacchar) "𑂥𑂒𑂹𑂓𑂩 (bacchar) noun — year (unit of time)" https://en.wiktionary.org/wiki/%F0%91%82%A5%F0%91%82%92%F0%91%82%B9%F0%91%82%93%F0%91%82%A9; IPA: Kaithi → Devanagari letter-for-letter; regular Devanagari reading with ə as row (पत्थल /pətːʰəl)
   }
 };

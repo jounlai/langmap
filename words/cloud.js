@@ -673,6 +673,16 @@ WORDS.cloud = {
     kl: "plain",
     zh_jn: "yun",
     hsn_hy: "yun",
+    ik: "plain",
+    esu: "plain",
+    zdj: "plain",
+    myp: "plain",
+    ses: "plain",
+    pcd: "nubes",
+    shy: "plain",
+    dlg: "bulit",
+    kim: "bulit",
+    cjs: "bulit",
   },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
@@ -1325,5 +1335,15 @@ WORDS.cloud = {
     kl: ["nuiaq", "nuiaq"],  // en.wiktionary 'nuiaq' (Greenlandic) "From Proto-Inuit *nụvə̣ja (“cloud, be cloudy”). (Nuuk) IPA(key): /nuiaq/, [nʊ.ʷɪ.ɑq] Noun nuiaq (plural nuissat) cloud" https://en.wiktionary.org/wiki/nuiaq; IPA: Wiktionary phonemic IPA /nuiaq/ (row writes phonemic: imeq /imeq/)
     zh_jn: ["云", "yɪ̃˦˨"],  // Wiktionary Module:dialect_synonyms/zh/雲 (Jinan) + MCPDict 濟南 table "meaning "cloud" … ["Jinan"] = { "雲", "雲彩" }; MCPDict 濟南: yɪ̃ 陽平42 芸, 云, 勻, 雲" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/雲; IPA: MCPDict 濟南 yɪ̃, yangping 42; the row uses nasalized vowels (眼泪 iɛ̃) and ˦˨ for yangping. Only the first listed form, 雲, is recorded: 雲彩 has no whole-word reading.
     hsn_hy: ["云", "yn˩˩˨"],  // Wiktionary Module:dialect_synonyms/zh/雲 (Hengyang) + en.wiktionary 雲 zh-pron (Hengyang) + MCPDict 衡陽 table "["Hengyang"] = { "雲" }; 雲 (Hengyang) Wiktionary: yn 2 — Sinological IPA /yn¹¹/; MCPDict 衡陽: 云 yn2" https://en.wiktionary.org/wiki/雲; IPA: Segments yn from both Wiktionary and MCPDict. Tone is yangping: Wiktionary writes 11, MCPDict 衡陽 writes 112. The row follows MCPDict (雷 lui˩˩˨), so ˩˩˨ is used.
+    ik: ["nuviya", "nuvija"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "nuviya n. cloud. Variant: nuvuya." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule (y=j), as in uyaġak→ujaʁak
+    esu: ["amirlu", "amiʁlu"],  // French Wiktionary (via kaikki fr dump), entry amirlu (yupik central) "amirlu [amiʁlu] — Nuage." https://fr.wiktionary.org/wiki/amirlu; IPA: source IPA [amiʁlu]
+    zdj: ["ɓingu", "ɓiŋɡu"],  // French Wiktionary, entry ɓingu (shingazidja) "ɓingu \ɓiŋɡu\ (pl. \majiŋɡu\) — Nuage." https://fr.wiktionary.org/wiki/ɓingu; IPA: source IPA
+    myp: ["hóáxaí", "hóáʔaí"],  // Everett 1983, A língua pirahã e a teoria da sintaxe (vocabulary appendix, NATUREZA); also fr.wiktionary hóáxaí "nuvem ... hóáxaí (fr.wikt: hóáxaí — Nuage.)"; IPA: row orthography rule x=ʔ (baíxi→baíʔi)
+    ses: ["duula", "duːla"],  // French Wiktionary (kaikki fr dump), entry duula "duula (nom) — Nuage, cumulonimbus." https://fr.wiktionary.org/wiki/duula; IPA: row orthography rule uu=uː
+    pcd: ["nuache", "nyaʃ"],  // French Wiktionary, entry nuache (picard) "nuache \ny.aʃ\ — Nuage." https://fr.wiktionary.org/wiki/nuache; IPA: source IPA
+    shy: ["asegna", "asəɡna"],  // French Wiktionary (kaikki fr dump), entry asegna (chaoui) "asegna (nom) — Nuage." https://fr.wiktionary.org/wiki/asegna; IPA: row orthography rule e=ə (isem→isəm)
+    dlg: ["былыт", "bɯlɯt"],  // French Wiktionary, entry былыт (dolgane), ref. Barbolina 2003 Картинный словарь долганского языка "былыт — (météorologie) Nuage. Réf.: A. A. Barbolina, 2003, Картинный словарь долганского языка" IPA: row Cyrillic transliteration rule (ы=ɯ, as
+    kim: ["булут", "bulut"],  // French Wiktionary, entry булут (tofalar) "== tofalar == булут — Nuage." IPA: row Cyrillic transliteration rule
+    cjs: ["пулут", "pulut"],  // French Wiktionary entry пулут (shor); Russian Wiktionary (kaikki ru dump) пулут "пулут — (météorologie) Nuage. / ru: пулут — облако" IPA: row Cyrillic transliteration rule
   }
 };

@@ -643,6 +643,7 @@ WORDS.kiss = {
     zh_jn: "mouth",
     zh_hf: "mouth",
     wuu_sz: "smell",
+    lep: "plain",
   },
 
   routes: {
@@ -663,6 +664,7 @@ WORDS.kiss = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        lep: "plain",
         wuu_sz: "plain",
         zh_hf: "plain",
         zh_jn: "plain",
@@ -1800,5 +1802,6 @@ WORDS.kiss = {
     zh_jn: ["亲嘴", "tɕʰiɪ̃˨˩˧ tsuei˥˥"],  // en.wiktionary 接吻 dial-syn (Jinan 親嘴) + MCPDict 济南 + 嘴 Dialectal data "Jilu Mandarin | Jinan | 親嘴; MCPDict 济南 ʨʰiɪ̃ 陰平213 親; 嘴 Jinan /t͡suei⁵⁵/" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict 親 213 + dialectal data 嘴 55
     zh_hf: ["疼嘴", "tʰən˦˥ tse˨˦"],  // en.wiktionary 接吻 dial-syn (Hefei 疼嘴) + MCPDict 合肥 #ən tʰ ②疼 + 嘴 Dialectal data Hefei /t͡se²⁴/ "Hefei | 疼嘴; MCPDict 合肥 #ən tʰ ②屯臀豚騰疼; 調值 ②55; 嘴 Hefei /t͡se²⁴/" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict 疼 tone ②=55; dialectal data 嘴 /tse²⁴/ (row 嘴 tse˨˦) [verifier: Word and segments confirmed, but the tone letter is wrong for this row. The row writes 陽平 (tone ②) as ˦˥ every time (黄 xuɑ̃˦˥, 猴 xɤɯ˦˥, 牙 jia˦˥, 王 uɑ̃˦˥), so ˥˥]
     wuu_sz: ["香面孔", "ɕiã˦˦ mi˨˧˩ kʰoŋ˥˩"],  // en.wiktionary 接吻 dial-syn (Suzhou 香鼻頭, 香面孔) + MCPDict 蘇州 "Suzhou | 香鼻頭, 香面孔; MCPDict 蘇州: 香 ɕ iã 1; 面 m i 6; 孔 kʰ oŋ 3" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict segments; tones by row mapping 1=˦˦ (金), 6=˨˧˩ (冷/大), 3=˥˩ (子)
+    lep: ["ᰆᰫᰭ", "cuk"],  // fr.wiktionary 'ᰆᰫᰭ' (ref. Plaisier 2007) "ᰆᰫᰭ {{pron|cuk|lep}} — Baiser, bisou." https://fr.wiktionary.org/wiki/ᰆᰫᰭ; IPA: source pron
   },
 };

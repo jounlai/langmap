@@ -542,6 +542,13 @@ WORDS.dry = {
     sd: "suskas",
     nan_pn: "jiao",
     nan_ph: "jiao",
+    shi: "plain",
+    txb: "plain",
+    xto: "plain",
+    slr: "plain",
+    szy: "plain",
+    tyz: "plain",
+    blc: "plain",
   },
   family2: {
     it: "plain",
@@ -1052,5 +1059,12 @@ WORDS.dry = {
     sd: ["سڪل", "sʊkəlʊ"],  // en.wiktionary سڪل (Sindhi), citing Baloch's Jāmiʻ Sindhī lughāta "Adjective سُڪَلُ • (sukalu) (Devanagari सुकलु) dry" https://en.wiktionary.org/wiki/سڪل; IPA: vocalised spelling سُڪَلُ / translit sukalu, in the row style (ڀريل bʱərjəlʊ, سٺو sʊʈʰo)
     nan_pn: ["焦", "ta˧˧"],  // English Wiktionary, 乾/焦: Dialectal synonyms of 乾 ('dry') + 焦 Hokkien pronunciation "Penang (Hokkien) 焦 ... 焦: Pe̍h-ōe-jī : ta ... Sinological IPA ( Quanzhou ) : /ta³³/ ... Definitions 焦 ( Min ) dry" https://en.wiktionary.org/wiki/焦; IPA: The word for Penang comes from the dialect table. The POJ reading ta is tone 1, and Penang tone 1 is ˧˧ in this row (新 sin˧˧, 飛 pue˧˧) and in Wiktionary's Penang IPA (花 hua³³, 千 tsʰeŋ³³)
     nan_ph: ["焦", "ta˧˧"],  // English Wiktionary, 乾/焦: Dialectal synonyms of 乾 ('dry') + 焦 Hokkien pronunciation "Manila (Hokkien) 焦 ... Pe̍h-ōe-jī : ta ... Sinological IPA ( Quanzhou ) : /ta³³/" https://en.wiktionary.org/wiki/焦; IPA: The word for Manila comes from the dialect table. POJ ta is tone 1, which is ˧˧ in this row (新 sin˧˧, 飛 pe˧˧) and in Wiktionary's Philippines IPA (花 hue³³)
+    shi: ["ⵉⵖⴰⵔ", "iɣar"],  // English Wiktionary, Tashelhit lemma iɣar "iɣar verb — to be dry, to dry out; to wither; /iɣar/" https://en.wiktionary.org/wiki/i%C9%A3ar; IPA: Wiktionary IPA
+    txb: ["𑀅𑀲𑀸𑀭𑁂", "asaːre"],  // English Wiktionary, Tocharian B lemma asāre "asāre adj — dry; from a form of ās ('to become dry'), compare Tocharian A āsar" https://en.wiktionary.org/wiki/as%C4%81re; IPA: transliteration, row style ā=aː
+    xto: ["𑀆𑀲𑀭𑁆", "aːsar"],  // English Wiktionary, Tocharian A lemma āsar (cross-ref from TB asāre) "āsar adj — dry" https://en.wiktionary.org/wiki/%C4%81sar; IPA: transliteration, ā=aː
+    slr: ["qurı", "quɻɨ"],  // English Wiktionary, Salar lemma qurı "qurı adj — dry; /quɻɨ/" https://en.wiktionary.org/wiki/qur%C4%B1; IPA: Wiktionary IPA (row black qara /qɑɻɑ uses ɻ)
+    szy: ["acak", "atsak"],  // English Wiktionary, Sakizaya lemma acak "acak adj — dry; /a.ˈt͡sak/" https://en.wiktionary.org/wiki/acak; IPA: Wiktionary IPA, row style (c=ts, no stress)
+    tyz: ["bốc", "ɓəwk͡p̚˧˥"],  // English Wiktionary, Tày lemma bốc "bốc adj — no longer containing any liquid; dry; [ɓəwk͡p̚˧˥] (Thạch An – Tràng Định)" https://en.wiktionary.org/wiki/b%E1%BB%91c; IPA: Wiktionary IPA, Thạch An
+    blc: ["ƛ̓ł", "tɬʼɬ"],  // English Wiktionary, Nuxalk lemma tlʼlh (Nater 2022 p.227; UCLA Phonetics Lab Archive) "tl’lh adj — dry; /t͡ɬʼɬ/" https://en.wiktionary.org/wiki/tl%E2%80%99lh; IPA: Wiktionary IPA; row spells tl' as ƛ̓ with IPA tɬʼ (east ʔaƛ̓s) [verifier: Confirmed adj 'dry', IPA /t͡ɬʼɬ/. The draft URL (U+2019) returns 404; the real page is tlʼlh with U+02BC. Only the source is corrected.]
   }
 };

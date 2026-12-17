@@ -579,6 +579,10 @@ WORDS.feather = {
     hsn_hy: "mao",
     es_sgl: "pluma",
     it_dan: "peth",
+    ik: "plain",
+    esu: "plain",
+    myp: "plain",
+    iu: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1130,5 +1134,9 @@ WORDS.feather = {
     hsn_hy: ["毛", "mau˩˩˨"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Hengyang) + MCPDict 衡陽 table; en.wiktionary 毛 (Hengyang /mɑʊ̯¹¹/) "["Hengyang"] = { "毛" }; MCPDict 衡陽: 毛 mau2 (陽平 112)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 衡陽 mau, yangping 112; same as the row's 雷 lui˩˩˨, 鸟 tiau˧˧
     es_sgl: ["pluma", "ˈpluma"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "un sombrero lleno de plumas de diversas colores … volábanle sobre la celada grande cantidad de plumas verdes, amarillas y blancas" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular row orthography (no sibilants or digraphs involved); compare the row's luna ˈluna
     it_dan: ["penna", "ˈpenna"],  // Dante, Divina Commedia, Inferno XXXIV 49 (Project Gutenberg #1012) "Non avean penne, ma di vispistrello / era lor modo" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row orthography with geminate nn, closed e (row's stella ˈstella, vispistrello vispisˈtrɛllo from the same line)
+    ik: ["mitquq", "mitquq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "mitquq n. feather; animal fur. / English index: feather n. mitquq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule (phonemic, as niaquq)
+    esu: ["melquq", "məlquq"],  // French Wiktionary (via kaikki fr dump), entry melquq (yupik central) "melquq [ˈməɬ.qʊq] — Plume." https://fr.wiktionary.org/wiki/melquq; IPA: source IPA [ˈməɬ.qʊq], normalised to row's phonemic style (row keeps single l as l: teggalquq→təxalquq)
+    myp: ["xisitaí", "ʔisitaí"],  // Everett 1983, vocabulary appendix (PARTES DO CORPO); also fr.wiktionary xisitaí "pena xisitaí (fr.wikt: xisitaí — Plume.)"; IPA: row orthography rule x=ʔ
+    iu: ["ᓱᓗᒃ", "suluk"],  // French Wiktionary, entry suluk (inuktitut) and translation table of plume "suluk \suluk\ — Plume. (plume: {{trad-|iu|ᓱᓗᒃ|R=suluk}})" https://fr.wiktionary.org/wiki/suluk; IPA: source IPA
   }
 };

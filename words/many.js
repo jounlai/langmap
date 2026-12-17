@@ -480,6 +480,11 @@ WORDS.many = {
     oc: "plain",
     th_isan: "hlaj",
     lbz_damin: "plain",
+    dsh: "plain",
+    nxq: "plain",
+    pcc: "hlaj",
+    ybe: "kop",
+    mag: "plain",
   },
   family2: {
     yi: "polhus",
@@ -932,5 +937,10 @@ WORDS.many = {
     oc: ["fòrça", "ˈfɔɾsɔ"],  // English Wiktionary fòrça (Occitan) "# very # very many, very much; a lot of" https://en.wiktionary.org/wiki/fòrça; IPA: Regular Occitan (Lengadocian) orthography: ò=ɔ, ç=s, final -a=ɔ, as in the row's aiga /ˈajɡɔ
     th_isan: ["หลาย", "laːj˨˦"],  // English Wiktionary, หลาย, Isan section "Isan — Adjective: many, much; Adverb: very, very much" https://en.wiktionary.org/wiki/หลาย; IPA: Regular Isan tone rule the row already uses: a high-class live syllable with no tone mark gets ˨˦ (หมา maː˨˦, หู huː˨˦, หมี miː˨˦)
     lbz_damin: ["kurrithuuku", "kuɾit̻uːku"],  // Wikipedia 'Damin' (vocabulary after Hale 1973 / Hale & Nash) "Antonymic derivations with kurri 'not': thuuku 'one', kurrithuuku 'many' (not one)" https://en.wikipedia.org/wiki/Damin; IPA: Row orthography rule: the row already writes thuuku as /t̻uːku/ and kurrijpi as /kuɾit̠ʲpi/ (rr = ɾ, th = t̻, uu = uː). kurri + thuuku gives /kuɾit̻uːku/
+    dsh: ["burnab", "burnab"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "burnab ADJ many; much ... búrnab V be many uwe nyingi" https://www.webonary.work/daasanach/?s=many&search=Search; IPA: regular orthography (same adjective pattern as the row's midhab /miðab/)
+    nxq: ["bbeeq", "bɯ˨˩"],  // Naxi–Chinese–English Dictionary 纳西汉英词典 (SIL, Webonary) "bbeeq 1 bɯ²¹ COM 1 形 adj 数量大，多 large quantity, many, much, numerous" https://www.webonary.work/naxi/?s=%E5%A4%9A&search=Search; IPA: dictionary IPA; tone letters
+    pcc: ["laail", "laːi˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "laail 2 q Many. ant neec 2" https://www.webonary.work/bouyei/?s=many&search=Search; IPA: orthography read with the row's own values: aai=aːi (haaic /xaːi˥˧/), final -l = ˨˦
+    ybe: ["köp", "køp"],  // Western Yugur Dictionary (SIL, Webonary) "göp 'køʰp̚ adjective many; much 多；很多" https://www.webonary.work/westernyugur/?s=many&search=Search; IPA: dictionary IPA køʰp̚, written in the row's Turkological transcription (kün /kyn/); the dictionary's practical spelling is göp
+    mag: ["ढेर", "ɖʱeːr"],  // English Wiktionary, Magahi entry 𑂛𑂵𑂩 (Devanagari ढेर) "𑂛𑂵𑂩 (ḍher, ढेर) adj: many; much" https://en.wiktionary.org/wiki/%F0%91%82%9B%F0%91%82%B5%F0%91%82%A9; IPA: regular Devanagari reading of ढेर (romanised ḍher)
   }
 };

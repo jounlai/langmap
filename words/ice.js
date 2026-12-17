@@ -498,6 +498,12 @@ WORDS.ice = {
     ar_lev: "plain",
     ar_jo: "plain",
     ar_ps: "plain",
+    iu: "plain",
+    ik: "plain",
+    esu: "plain",
+    sgs: "ledus",
+    cjs: "bur",
+    kim: "plain",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -958,5 +964,11 @@ WORDS.ice = {
     ar_lev: ["تلج", "talʒ"],  // en.wiktionary South Levantine Arabic تلج (via kaikki.org) "تلج (talj) /talʒ/ [talʒ] — snow | ice" https://en.wiktionary.org/wiki/تلج; IPA: Wiktionary ajp IPA. Polysemy note: same word as the row's snow تلج talʒ (genuine snow/ice polysemy per the dictionary)
     ar_jo: ["تلج", "talʒ"],  // en.wiktionary South Levantine Arabic تلج (via kaikki.org) "تلج (talj) /talʒ/ — snow | ice" https://en.wiktionary.org/wiki/تلج; IPA: Wiktionary ajp IPA. Polysemy with the row's snow cell تلج talʒ
     ar_ps: ["تلج", "talʒ"],  // en.wiktionary South Levantine Arabic تلج (via kaikki.org) "تلج (talj) /talʒ/ — snow | ice" https://en.wiktionary.org/wiki/تلج; IPA: Wiktionary ajp IPA. Polysemy with the row's snow cell تلج talʒ
+    iu: ["ᓯᑯ", "siku"],  // fr.wiktionary 'ᓯᑯ'; ru.wiktionary лёд translations (iu: siku) "ᓯᑯ — (météorologie) Écriture en syllabaire inuktitut de siku (glace)." https://fr.wiktionary.org/wiki/ᓯᑯ; IPA: regular syllabics→IPA
+    ik: ["siku", "siku"],  // ru.wiktionary 'лёд' translation table "Инупиак (ik): [[siku]]" IPA: regular Iñupiaq orthography as row
+    esu: ["ciku", "tʃiku"],  // fr.wiktionary 'ciku' (Yup'ik) "ciku — Glace, eau gelée." https://fr.wiktionary.org/wiki/ciku; IPA: Yup'ik orthography c→tʃ as row (ciun /tʃiun)
+    sgs: ["leds", "lʲɛds"],  // en.wiktionary 'leds' (Samogitian); ru.wiktionary лёд (sgs: leds) "leds — From Proto-Balto-Slavic *ledús 'ice'. Noun: ice." https://en.wiktionary.org/wiki/leds; IPA: row orthography rule (medis /mʲɛdʲɪs, snėigs /snʲeːiɡs)
+    cjs: ["мус", "mus"],  // fr.wiktionary 'мус' (Shor); ru.wiktionary лёд (cjs: мус) "мус — (météorologie) Glace." IPA: regular Shor Cyrillic as row
+    kim: ["тоъш", "toʔʃ"],  // fr.wiktionary 'тоъш' (Tofa) "тоъш — Glace, eau à l'état solide." IPA: row rule ъ→ʔ (баъш /baʔʃ)
   }
 };

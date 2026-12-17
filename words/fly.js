@@ -571,6 +571,8 @@ WORDS.fly = {
     ar_eg: "tara",
     ar_ps: "tara",
     xpr: "plain",
+    lep: "plain",
+    myp: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1110,5 +1112,7 @@ WORDS.fly = {
     ar_eg: ["يطير", "jitˤiːr"],  // English Wiktionary, طار, Egyptian Arabic section "Egyptian Arabic ... IPA ( key ) : /tˤaːr/ Verb طار • ( ṭār ) I ( non-past يطير ( yiṭīr ) ) ( intransitive ) to fly" https://en.wiktionary.org/wiki/طار; IPA: The row gives verbs in the non-past (ياكل jaːkol). IPA is built from Wiktionary's non-past transliteration yiṭīr, using the base form /tˤaːr/. Note: the entry carries an rfv tag but cites a 2018 Cairo book
     ar_ps: ["يطير", "jtˤiːr"],  // English Wiktionary, طار, South Levantine Arabic section "South Levantine Arabic ... IPA ( key ) : /tˤaːr/ ... Verb طار • ( ṭār ) I ( present بطير ( biṭīr ) ) ( intransitive ) to fly ... subjunctive ... يطير ( yṭīr )" https://en.wiktionary.org/wiki/طار; IPA: Subjunctive/bare non-past yṭīr from the Wiktionary conjugation table. This matches the row's يقعد ˈjoʔʕod and the sibling ar_lev cell يطير jtˤiːr
     xpr: ["waz-", "waz"],  // English Wiktionary, Reconstruction:Proto-Indo-Iranian/waȷ́ʰ- (Proto-Iranian *waj- descendants; page cites Cheung 2007, Etymological Dictionary of the Iranian Verb, p. 430) "Manichaean Parthian: wz- (waz-, "to move swiftly, fly; to travel; to blow (of wind)")" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-Iranian/waȷ́ʰ-; IPA: Transliteration waz- in the row's verb-stem style (āxwar- → aːxwar). Short a, no length marks
+    lep: ["ᰜᰮᰶ", "ləm"],  // fr.wiktionary 'ᰜᰮᰶ' (Lepcha) "ᰜᰮᰶ /ləm/ verbe — Voler (dans les airs)." https://fr.wiktionary.org/wiki/ᰜᰮᰶ; IPA: IPA stated in the entry
+    myp: ["kobabáabopí", "kobabáabopí"],  // fr.wiktionary 'kobabáabopí' (Pirahã), word given by Daniel L. Everett "kobabáabopí (verbe): Voler (dans l'air)." https://fr.wiktionary.org/wiki/kobabáabopí; IPA: Row convention surface = IPA except x = ʔ and g = ɡ (none here)
   }
 };

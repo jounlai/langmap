@@ -619,6 +619,13 @@ WORDS.root = {
     srn: "wrehds",
     lez: "plain",
     kl: "plain",
+    dsh: "plain",
+    maw: "plain",
+    pcc: "raak",
+    szy: "ramec",
+    shi: "plain",
+    uby: "plain",
+    slr: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1208,5 +1215,12 @@ WORDS.root = {
     srn: ["rutu", "ˈrutu"],  // en.wiktionary rutu (Sranan Tongo); fr.wiktionary rutu (srn) and 'racine' translations "Noun: # descendence (of family) # root; fr.wikt: rutu (srn) nom # Racine" https://fr.wiktionary.org/wiki/rutu; IPA: Regular Sranan spelling, with initial stress as the row's bere ˈbere / baisigri ˈbaisiɡri
     lez: ["пун", "pun"],  // en.wiktionary пун (Lezgi) "Noun: # root # stump # bottom, base" IPA: Regular Lezgian Cyrillic orthography
     kl: ["sorlak", "soʁɬak"],  // de.wiktionary Wurzel translations (kl sorlak, manngoq, niulutaq); en.wiktionary root translations (Greenlandic sorlak) "{{Ü|kl|sorlak}}; en: Greenlandic: {{tt|kl|sorlak}}" https://de.wiktionary.org/wiki/Wurzel; IPA: Regular Greenlandic orthography (rl = ʁɬ), as the row's nerivoq neʁivoq
+    dsh: ["hidh", "hið"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "hídh híð N root; morning star; vein mzizi" https://www.webonary.work/daasanach/?s=root&search=Search; IPA: dictionary IPA híð, without tone as in the row (dh=ð as in aadh /aːð/)
+    maw: ["nya'ari", "ɲaʔari"],  // Mampruli Dictionary (GILLBT/SIL, Webonary) "nya'ari n a root ... they will go and dig some nauclea roots" https://www.webonary.work/mampruli/?s=root&search=Search; IPA: regular orthography ny=ɲ, '=ʔ (row pɔ'a /pɔʔa/, nyusi /ɲusi/)
+    pcc: ["rah", "ða˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "rah n Root (of a plant or tree)." https://www.webonary.work/bouyei/?s=root&search=Search; IPA: orthography read with the row's own values: r=ð (ramx /ðɐm˧˩/), final -h = ˧ (ronh /ðon˧/)
+    szy: ["lamit", "lamit"],  // English Wiktionary, Sakizaya entry lamit "lamit noun: root (part of a plant); origin. /la.ˈmit/" https://en.wiktionary.org/wiki/lamit; IPA: Wiktionary IPA
+    shi: ["ⴰⵥⵓⵔ", "azˤur"],  // English Wiktionary, Tashelhit entry aẓur "aẓur noun: root (plural iẓuran; Arabic script آژور). /azˤur/" https://en.wiktionary.org/wiki/a%E1%BA%93ur; IPA: Wiktionary IPA; written in Neo-Tifinagh (ẓ=ⵥ)
+    uby: ["łamsa", "ɬamsa"],  // English Wiktionary, Ubykh entry ԯамса "ԯамса (lˢamsa) noun: root, origin. [ɬamsa]" https://en.wiktionary.org/wiki/%D4%AF%D0%B0%D0%BC%D1%81%D0%B0; IPA: Wiktionary IPA; ɬ written ł as in the row (ła:pʼa /ɬaːpʼa/)
+    slr: ["özek", "ozex"],  // English Wiktionary, Salar entry özek "özek noun: root (özeği, özekler). /ozex/" https://en.wiktionary.org/wiki/%C3%B6zek; IPA: Wiktionary IPA
   }
 };

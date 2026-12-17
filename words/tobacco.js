@@ -681,6 +681,10 @@ WORDS.tobacco = {
     cjy: "smoke",
     hak_cn: "smoke",
     nan_te: "smoke",
+    ik: "plain",
+    ses: "tabaco",
+    lep: "other",
+    iu: "tabaco",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1337,5 +1341,9 @@ WORDS.tobacco = {
     cjy: ["烟叶子", "ie˩ iəʔ˨ tsəʔ"],  // en.wiktionary 煙草 (Dialectal synonyms of 煙葉, Jin Taiyuan 煙葉子) + 煙葉子 zh-pron (Taiyuan) "Jin Taiyuan 煙葉子; (Taiyuan) Wiktionary: ie1 ieh4 zeh … Sinological IPA (old-style, no sandhi): /ie¹¹ iəʔ² t͡səʔ³/" https://en.wiktionary.org/wiki/煙葉子; IPA: Wiktionary Taiyuan IPA in row style (tone 11 → ˩, 2 → ˨, toneless 子 as in row 肚子 tsəʔ)
     hak_cn: ["烟叶", "ian˦ iap˥"],  // en.wiktionary 煙草 (Dialectal synonyms of 煙葉, Hakka Meixian 煙葉) + 煙葉 zh-pron (Meixian) "Hakka Meixian 煙葉; (Meixian) Guangdong: yan1 yab6 … Sinological IPA /ian⁴⁴ iap̚⁵/" https://en.wiktionary.org/wiki/煙葉; IPA: Wiktionary Meixian IPA; row writes tone 44 as ˦
     nan_te: ["薰草", "huŋ˧˧ tsʰau˥˨"],  // en.wiktionary tobacco translations (Teochew 薰草 hung1 cao2) + 薰草 zh-pron (Teochew) "Teochew: 薰草 (hung1 cao2); 薰草 (Teochew) Peng'im: hung1 cao2 … Sinological IPA /huŋ³³⁻²³ t͡sʰau⁵²/" https://en.wiktionary.org/wiki/薰草; IPA: Wiktionary IPA, citation tones (33, 52) as row writes 水 tsui˥˨
+    ik: ["tauġaaqiq", "tauʁaːqiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "tauġaaqiq n. tobacco. tauġaaqiq- vi. to smoke tobacco." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule ġ→ʁ, aa→aː (PDF font renders ġ as à; confirmed by intro example niġiruq)
+    ses: ["taba", "taba"],  // French Wiktionary (kaikki fr dump), entry taba (nom) "taba (nom) — Tabac." https://fr.wiktionary.org/wiki/taba; IPA: row orthography rule
+    lep: ["ᰋᰴᰀᰫ", "tʰəŋku"],  // French Wiktionary, entry ᰋᰴᰀᰫ (lepcha) "ᰋᰴᰀᰫ \tʰəŋ.ku\ — Tabac." https://fr.wiktionary.org/wiki/ᰋᰴᰀᰫ; IPA: source IPA
+    iu: ["ᑕᕝᕚᑭ", "tavːaːki"],  // French Wiktionary, entry tavvaaki (inuktitut) "tavvaaki — Tabac." https://fr.wiktionary.org/wiki/tavvaaki; IPA: regular Inuktitut romanisation→syllabics; row style geminate ː, long vowel ː (qimːiq, napaːqtuq)
   },
 };

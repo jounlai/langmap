@@ -601,6 +601,16 @@ WORDS.die = {
     zh_jh: "sij",
     cjy_xz: "sij",
     xag: "plain",
+    cic: "plain",
+    dlg: "ol",
+    ksh: "sterban",
+    slr: "ol",
+    shi: "mawut",
+    tyz: "ptaj",
+    uby: "plain",
+    p_ryu: "sin",
+    mzn: "mer",
+    xkz: "sij",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1174,5 +1184,15 @@ WORDS.die = {
     zh_jh: ["死", "si˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/死 (Jianghuai Mandarin, Nanjing, which is the row's point) + 死 zh-pron (Nanjing) "["Nanjing"] = { "死", "過世", ... }; 死 (Nanjing) Sinological IPA /si¹¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/死; IPA: Wiktionary Nanjing segment /si/; shang tone ˨˩˨ as row 水 suei˨˩˨, 给 ki˨˩˨, 五 u˨˩˨ (row point Nanjing, as in earlier zh_jh cells)
     cjy_xz: ["死", "sɿ˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/死 (Jin, Xinzhou) "["Xinzhou"] = { "死", "回老家", "硬", ... } --死, 硬 given with 啢" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/死; IPA: Row-regular: 死 is 心母 止摄 like the row's 四 sɿ˥˨ (Taiyuan Jin 死 /sɹ̩⁵³/ on the Wiktionary 死 page); shang tone ˧˩˧ as row 水 suei˧˩˧, 手 ʂəu˧˩˧, 五 u˧˩˧
     xag: ["biľa-", "biʎa"],  // Gippert & Schulze 2023, 'The Language of the Caucasian Albanians', Caucasian Albania handbook, Table XV and §verbs "bil'a- 'kill, die' (present stem) ... ṗowri < ṗow-ar-i (?) 'dead, having come to death' (pres. stem bil'a-) ... owṗ 'death' with present stem bil'a and past ṗowri ~ [Udi] bi(y)esun / bisun" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: /l'/ written ľ = /ʎ/ as in the row (ľaqʼ /ʎaqʼ); present stem used because the source says there is no infinitive stem
+    cic: ["illi", "ílli"],  // English Wiktionary (via kaikki.org Chickasaw dump), 'illi' "illi /íl.li/ — verb: to die" https://en.wiktionary.org/wiki/illi; IPA: Wiktionary IPA /íl.li/
+    dlg: ["өл", "øl"],  // English Wiktionary, Dolgan 'өл' "Dolgan өл (öl) — to die; from Proto-Turkic *öl-" IPA: regular Dolgan Cyrillic as row уот /uot
+    ksh: ["sterve", "ˈʃtɛʀvə"],  // English Wiktionary, Central Franconian 'sterve' (Ripuarian form; Moselle-Franconian alt. sterwe listed separately) "sterve /ˈʃtɛʀvə/ — to die (3sg stirv/sterv, past storv, pp. jestorve)" https://en.wiktionary.org/wiki/sterve; IPA: Wiktionary IPA
+    slr: ["ülğüsi", "ylɣysi"],  // English Wiktionary (kaikki.org Salar dump), 'ülğüsi' "ülğüsi /ylˈɣysi/ — to die; from Proto-Turkic *öl-" https://en.wiktionary.org/wiki/ülğüsi; IPA: Wiktionary IPA; row verb form matches eat yiğüsi /jiɣysi (no stress)
+    shi: ["ⵎⵎⵜ", "mːt"],  // English Wiktionary (kaikki.org Tashelhit dump), 'mmt' "mmt /mːt/ — to die, to be dead (Tifinagh spelling ⵎⵎⵜ); from Proto-Berber *ămmət" https://en.wiktionary.org/wiki/mmt; IPA: Wiktionary IPA
+    tyz: ["thai", "tʰaːj˧˧"],  // English Wiktionary (kaikki.org Tày dump), 'thai' "thai [tʰaːj˧˧] (Thạch An – Tràng Định) — to die; from Proto-Tai *p.taːjᴬ" https://en.wiktionary.org/wiki/thai; IPA: Wiktionary IPA, Thạch An–Tràng Định variety matching row tones (nặm ˧˨ʔ, mẻ ˨˩˧)
+    uby: ["dwa", "dəwa"],  // English Wiktionary (kaikki.org Ubykh dump), 'дуа' "дуа (dwa) [dəwa] — verb: to die" IPA: Wiktionary IPA; Latin romanization used as in row (bzə, mzʼə)
+    p_ryu: ["*sini", "sini"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/sini "*sini — to die; from Proto-Japonic *sinu" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/sini; IPA: reconstruction notation, as row see *mi- /mi
+    mzn: ["بمردن", "bæmeɾden"],  // English Wiktionary (kaikki.org Mazanderani dump), 'بمردن' "بمردن (bamerden) — to die; present stem میر, past stem مرد" https://en.wiktionary.org/wiki/بمردن; IPA: romanization bamerden rendered in row style of eat بخردن /bæxeɾden
+    xkz: ["se", "se"],  // English Wiktionary (kaikki.org Kurtöp dump), 'སེ' "སེ (se) [sé] — to die; from Proto-Bodish *si" https://en.wiktionary.org/wiki/སེ; IPA: Wiktionary [sé]; tone omitted and Latin romanization used as the row does (zu /zu, khwe /kʰwe)
   }
 };

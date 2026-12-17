@@ -783,6 +783,9 @@ WORDS.elephant = {
     mga: "elephas",
     azb: "pil",
     jbo: "plain",
+    sg: "plain",
+    fon: "plain",
+    kjg: "xiang",
   },
   routes: {
     elephas: {"color":"#2563eb","emoji":"🏛️","en":"from Greek ἐλέφας, Latin elephantus (elephant, Elefant)","ja":"ギリシャ語 ἐλέφας、ラテン語 elephantus から (elephant, Elefant)","ko":"그리스어 ἐλέφας, 라틴어 elephantus에서 (elephant, Elefant)","zh":"来自希腊语 ἐλέφας、拉丁语 elephantus (elephant, Elefant)","yue":"嚟自希臘語 ἐλέφας、拉丁語 elephantus (elephant, Elefant)","vi":"từ tiếng Hy Lạp ἐλέφας, Latinh elephantus (elephant, Elefant)","th":"จากภาษากรีก ἐλέφας ละติน elephantus (elephant, Elefant)","id":"dari ἐλέφας Yunani, elephantus Latin (elephant, Elefant)","hi":"यूनानी ἐλέφας, लैटिन elephantus से (elephant, Elefant)","de":"aus griechisch ἐλέφας, lateinisch elephantus (elephant, Elefant)","fr":"du grec ἐλέφας, latin elephantus (elephant, Elefant)","it":"dal greco ἐλέφας, latino elephantus (elephant, Elefant)","es":"del griego ἐλέφας, latín elephantus (elephant, Elefant)","pt":"do grego ἐλέφας, latim elephantus (elephant, Elefant)","ru":"от греческого ἐλέφας, латинского elephantus (elephant, Elefant)","uk":"від грецького ἐλέφας, латинського elephantus (elephant, Elefant)","ar":"من اليونانية ἐλέφας واللاتينية elephantus (elephant, Elefant)","he":"מהיוונית ἐλέφας, מהלטינית elephantus (elephant, Elefant)","sw":"kutoka Kigiriki ἐλέφας, Kilatini elephantus (elephant, Elefant)"},
@@ -1510,5 +1513,8 @@ WORDS.elephant = {
     mga: ["elefaint", "ˈelʲefənʲtʲ"],  // eDIL, entry elef(a)int "elef(a)int n ... elephant: n s f. elifáint gl. elifantos ... ind elifaint, CCath. 3650 ... romarb in elefint, Alex. 436" https://dil.ie/19944; IPA: Middle Irish orthography (e before l palatalising, unstressed ai = ə with palatal cluster nt), row style ˈkaːməl
     azb: ["فیل", "fil"],  // Wiktionary Azerbaijani entry fil IPA [fil]" https://en.wiktionary.org/wiki/fil; IPA: Wiktionary IPA
     jbo: ["xanto", "ˈxanto"],  // jbovlaste xanto (gismu) "xanto — x1 is an elephant of species/breed x2" https://jbovlaste.lojban.org/dict/xanto; IPA: regular Lojban orthography (x = /x/ as row pinxe ˈpinxe), penultimate stress
+    sg: ["doli", "doli"],  // fr.wiktionary 'doli' (Sango), via kaikki frwiktionary Sango extract "doli — Éléphant ; mammifère herbivore de très grande taille, de l'ordre des proboscidiens" https://fr.wiktionary.org/wiki/doli; IPA: Regular Sango orthography; the row drops tone in IPA (ngu /ŋɡu, ndeke /ndeke)
+    fon: ["ajinakú", "adʒinakú"],  // fr.wiktionary 'ajinaku' (Fon), headword ajinakú; synonym geli "ajinaku (nom): Éléphant. 'Ajinaku ɔ klo. : L'éléphant est gros.'" https://fr.wiktionary.org/wiki/ajinaku; IPA: Row rule j = /dʒ/ (jɔhɔn /dʒɔhɔ̃, majatlɛ́ /madʒatlɛ́); no tone marks in source [verifier: The word and meaning are confirmed. The fix restores the tone: the entry's headword is ajinakú with a high tone, and the Fon row keeps written tones where the s]
+    kjg: ["scaːŋ", "stʃaːŋ"],  // fr.wiktionary 'ສຈາງ' (Khmu), ref. Vovin 2021, Names of Large Exotic Animals and the Urheimat of Japonic, p. 107 "scaːŋ {{pron|st͡ʃaːŋ|kjg}} — Éléphant." https://fr.wiktionary.org/wiki/ສຈາງ; IPA: IPA stated in the entry; the row writes phonemic Latin (pʰrɨə), bare affricate without a tie bar
   },
 };

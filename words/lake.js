@@ -562,6 +562,14 @@ WORDS.lake = {
     crh: "kol",
     yue_ts: "hu",
     zh_cq: "hu",
+    kbp: "plain",
+    bru: "plain",
+    saq: "plain",
+    shy: "plain",
+    esu: "plain",
+    ses: "plain",
+    myp: "plain",
+    atj: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1090,5 +1098,13 @@ WORDS.lake = {
     crh: ["göl", "ɡøl"],  // French Wiktionary göl (Tatar de Crimée); English Wiktionary lake translations (Crimean Tatar: göl) "göl {{pron|crh}} # Lac." https://fr.wiktionary.org/wiki/göl; IPA: Regular Crimean Tatar Latin orthography (ö=ø), as in the row's suv /suv
     yue_ts: ["湖", "vu˨˨"],  // en.wiktionary 湖 zh-pron (Taishanese, Taicheng) "(Taishanese, Taicheng) Sinological IPA /vu²²/" https://en.wiktionary.org/wiki/湖; IPA: Wiktionary Taicheng IPA (no dial-syn table exists for 湖)
     zh_cq: ["湖", "fu˨˩"],  // MCPDict 重庆方言字表 + en.wiktionary 湖 (Chengdu /fu²¹/, same Sichuanese reading) "MCPDict 重庆: 湖 fu2; Wiktionary 湖 (Chengdu) Sinological IPA /fu²¹/" https://en.wiktionary.org/wiki/湖; IPA: Chongqing yangping = ˨˩ as row 韩国 xan˨˩; no Chongqing dial-syn table for 湖
+    kbp: ["lɩŋgamʋʋ", "lɪŋɡamʊː"],  // SIL Webonary, Dictionnaire kabiye–français "lɩŋgamʋʋ lɩŋgamɩŋ [ lɩŋgamʋʋ́, lɩŋgamɩ́ŋ ] 1 • gouffre n.m. 2 • étang n.m. ; point d'eau n.m. ... 3 • barrage n.m. ; lac n.m. dérivé de lɩm et kam" https://www.webonary.work/kabiye/?s=%C3%A9tang; IPA: orthography ɩ=/ɪ/ (row: lɩm /lɪm), ʋ=/ʊ/
+    bru: ["clóng", "klɔŋ"],  // SIL Webonary, Bru (Eastern Bru) dictionary "clóng ກຼັອງ klɔŋ N 1 lake a hồ nước ບຶງ ບ່ອນນ້ຳເລິກ Num 34:11. 2 deep water" https://www.webonary.work/bru/?s=lake; IPA: the dictionary's own phonemic transcription
+    saq: ["mpaso", "mpaso"],  // SIL Webonary, Samburu dictionary "mpaso m-páso pl. mpasoi m-pasoí ... n. f. 1 a large lake 2 (with capital M-) Lake Turkana" https://www.webonary.work/samburu/?s=lake; IPA: the dictionary's transcription m-páso without the tone mark
+    shy: ["tala", "tala"],  // fr.wiktionary, tala (Chaoui) "tala, pluriel taliwin : Étang. Flaque. Lac." https://fr.wiktionary.org/wiki/tala; IPA: regular orthography
+    esu: ["nanvaq", "nanvaq"],  // fr.wiktionary, nanvaq (Yupik central) "nanvaq [ˈnan.vaq] nom commun : Lac." https://fr.wiktionary.org/wiki/nanvaq; IPA: the entry's IPA, without the stress mark or syllable dot (row: meq /məq)
+    ses: ["bangu", "baŋɡu"],  // fr.wiktionary, bangu (Songhaï koyraboro senni) "bangu, nom : Mare. Lac." https://fr.wiktionary.org/wiki/bangu; IPA: regular orthography (n before g = ŋ)
+    myp: ["xaabói", "ʔaabói"],  // fr.wiktionary, xaabói (Pirahã), word recorded by Daniel L. Everett "xaabói : Bras étroit et peu profond de rivière ... (igarapé). Lac." https://fr.wiktionary.org/wiki/xaab%C3%B3i; IPA: Pirahã orthography x=/ʔ/ with the tone accents kept, as in the row (baíxi /baíʔi)
+    atj: ["sakihikan", "sakihikan"],  // fr.wiktionary, sakihikan (Atikamekw) "sakihikan, nom commun : Lac." https://fr.wiktionary.org/wiki/sakihikan; IPA: regular Atikamekw orthography
   }
 };

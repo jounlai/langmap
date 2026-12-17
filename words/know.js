@@ -595,6 +595,15 @@ WORDS.know = {
     wuu_sz: "plain",
     wuu_jh: "plain",
     xag: "plain",
+    shi: "plain",
+    sg: "plain",
+    zdj: "jijiba",
+    swb: "jijiba",
+    bci: "plain",
+    iu: "plain",
+    vls: "weyd",
+    lep: "plain",
+    gun: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1167,5 +1176,14 @@ WORDS.know = {
     wuu_sz: ["晓得", "ɕiɐ˥˩ təʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Suzhou) + MCPDict 苏州 (正心整合修改版) "["Suzhou"] = { "曉得" }; MCPDict 苏州: 曉 ɕ iɐ 3; 得 t əʔ 7" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/苏州 (正心整合修改版）.tsv; IPA: MCPDict 苏州. Tone 3 = ˥˩ as in the row's 鸟 ȵiɐ˥˩; tone 7 = ˥ as in 黑 həʔ˥
     wuu_jh: ["晓得", "ɕiɑu˥˧˥ təʔ˦"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Jinhua) + MCPDict 金华2026-9-27.tsv "["Jinhua"] = { "曉得", "曉著" }; MCPDict 金华: ɕ iɑu [3] 曉 1; ɕ i [5] 曉 2～着:知道; t əʔ [7] 得" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/金华2026-9-27.tsv; IPA: MCPDict 金华 reading 1 of 曉, since reading 2 is noted for 曉着 only. [3] = ˥˧˥ as in the row's 奶 nɑ˥˧˥; [7] = ˦ as in 黑 xəʔ˦
     xag: ["aa-", "aa"],  // Gippert & Schulze, 'The Language of the Caucasian Albanians', in Caucasian Albania: An International Handbook (De Gruyter 2023), pp. 210, 214; also Gippert 2017 (jg2017a), on n-aa-za "n-aa-za 'I do not know' (John 9.12) ... with only the experiencer clitic attached to aa- 'know' ... possibly also in aa- 'know' (present stem) ~ aba/ava- 'id.' [Udi]" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: The present stem aa- is given exactly as transliterated: two a graphemes, written aa. The sources say nothing about vowel length, so it is not marked as ː. There is also čalx- 'realise, know' (čalxesown), which could be a second form if the reviewer prefers it.
+    shi: ["ⵙⵙⵏ", "sːn"],  // fr.wiktionary ⵙⵙⵏ (Chleuh) + en.wiktionary ssn (Tashelhit) "ⵙⵙⵏ verbe: Connaître. Savoir. / en: ssn — to know, IPA /sːn/" https://fr.wiktionary.org/wiki/ⵙⵙⵏ; IPA: en.wiktionary IPA /sːn/; matches row drink ⵙⵙⵓ /sːu
+    sg: ["hînga", "hiŋɡa"],  // fr.wiktionary hînga (Sango); fr 'savoir' translations "hînga — Savoir; connaître" https://fr.wiktionary.org/wiki/hînga; IPA: row convention: tone diacritics kept on surface, dropped in IPA; ng = ŋɡ (ngu /ŋɡu)
+    zdj: ["udjua", "udʒua"],  // fr.wiktionary -djua (Shingazidja, 'Connaître'); en.wiktionary 'know' translation table: zdj djua, alt udjua "-djua — Connaître. / {{t|zdj|djua|alt=udjua}}" https://fr.wiktionary.org/wiki/-djua; IPA: row orthography: dj = dʒ (djua 'sun' /dʒua); infinitive u- as in row ulala 'sleep'
+    swb: ["ujua", "uʒuʷa"],  // fr.wiktionary ujua (Shimaoré) "ujua \uʒuʷa\ — Savoir." https://fr.wiktionary.org/wiki/ujua; IPA: fr.wiktionary IPA; row j = ʒ (maji /maʒi), infinitive u- as row ula 'eat'
+    bci: ["nuan", "nuã"],  // fr.wiktionary nuan (Baoulé, verb) "nuan — Savoir, connaître (separate homonym nuan 'bouche')" https://fr.wiktionary.org/wiki/nuan; IPA: row: final n = nasal vowel (mouth nuan /nuã). NOTE: homonym of row's mouth cell — genuine polysemy/homonymy, intra-row lock needed
+    iu: ["ᖃᐅᔨᒪ-", "qaujima"],  // fr.wiktionary ᖃᐅᔨᒪ- / qaujima- (Inuktitut); fr 'savoir' translations "ᖃᐅᔨᒪ- — Écriture en syllabaire inuktitut de qaujima- (savoir)" https://fr.wiktionary.org/wiki/ᖃᐅᔨᒪ-; IPA: regular orthography; stem form matches row eat ᓂᕆ- /niʁi
+    vls: ["weetn", "ˈweːtn̩"],  // fr.wiktionary weetn (Flamand occidental, Ostende), quotation from Hergé, D'aveteurn van Kuiftsje (2015) "weetn — (Ostende) Savoir. « Me weetn der gin dém van. » Nous n'en savons rien." https://fr.wiktionary.org/wiki/weetn; IPA: row orthography: parallels eetn /ˈeːtn̩, w = w (woater /ˈwɔːtər)
+    lep: ["ᰚᰶ", "jə"],  // fr.wiktionary ᰚᰶ (Lepcha); fr 'savoir' translations "ᰚᰶ \jʌ\ — Savoir, savoir faire quelque chose." https://fr.wiktionary.org/wiki/ᰚᰶ; IPA: fr.wiktionary IPA, vowel normalised to row's ᰶ = ə (lake ᰌᰶ /də)
+    gun: ["kuaa", "kʷaˈa"],  // en.wiktionary kuaa (Mbyá Guaraní) "kuaa — to know, to be aware of; to know how to do; to be familiar with" https://en.wiktionary.org/wiki/kuaa; IPA: Guarani orthography rule as in row (karugua /kaɾuˈɡʷa: u+a = ʷa, final stress); same IPA /kʷaˈa/ given in the Paraguayan Guarani section
   }
 };

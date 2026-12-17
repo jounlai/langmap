@@ -515,6 +515,14 @@ WORDS.rope = {
     srn: "plain",
     ar_eg: "habl",
     nan_zz: "suo",
+    cic: "plain",
+    shi: "plain",
+    hit: "plain",
+    slr: "plain",
+    bbl: "plain",
+    fax: "chorda",
+    syl: "plain",
+    mag: "plain",
   },
   family2: {
     es_mx: "chorda",
@@ -1001,5 +1009,13 @@ WORDS.rope = {
     srn: ["titei", "tːei"],  // English Wiktionary titei (Sranan Tongo); rope translation table "titei {{srn-IPA|ttei}} … # rope — IPA /tːei̯/" https://en.wiktionary.org/wiki/titei; IPA: Wiktionary srn-IPA /tːei̯/
     ar_eg: ["حبل", "ħabl"],  // en.wiktionary 'rope' translation table (thick, strong string), Egyptian Arabic line "Egyptian Arabic: حبل m (ḥabl)" https://en.wiktionary.org/wiki/rope; IPA: Read from Wiktionary's Egyptian Arabic transliteration ḥabl using the row's rule ḥ = ħ (as in حرية ħorˈrejːa). A monosyllable, so no stress mark
     nan_zz: ["索", "soʔ˧˨"],  // English Wiktionary 索 (Hokkien soh, vernacular 'rope') "Pe̍h-ōe-jī: soh … Sinological IPA (Xiamen, Zhangzhou, Taipei, Kinmen, Singapore): /soʔ³²/ … soh - vernacular" https://en.wiktionary.org/wiki/索; IPA: Wiktionary Zhangzhou Sinological IPA
+    cic: ["ishtalakchiʼ", "iʃtalaktʃiʔ"],  // English Wiktionary, Chickasaw lemma ishtalakchiꞌ "ishtalakchiꞌ noun — 1. cord 2. leash 3. rope" https://en.wiktionary.org/wiki/ishtalakchi%EA%9E%8C; IPA: regular Chickasaw orthography (sh=ʃ, ch=tʃ, ʼ=ʔ) as used in row
+    shi: ["ⵉⵣⵉⴽⵔ", "izikr"],  // English Wiktionary, Tashelhit lemma izikr "izikr noun — rope; /izikr/ (Medieval Tashelhit form ازكر)" https://en.wiktionary.org/wiki/izikr; IPA: Wiktionary IPA
+    hit: ["𒅖𒄭𒈠𒀀𒀸", "isximaːs"],  // English Wiktionary, Hittite lemma iš-ḫi-ma-a-aš "𒅖𒄭𒈠𒀀𒀸 (iš-ḫi-ma-a-aš) noun — cord, rope; from PIE *sh₂i-mḗn-s" https://en.wiktionary.org/wiki/%F0%92%85%96%F0%92%84%AD%F0%92%88%A0%F0%92%80%80%F0%92%80%B8; IPA: row convention š→s, ḫ→x, plene →ː
+    slr: ["urxan", "urχɑn"],  // English Wiktionary, Salar lemma urxan "urxan noun — rope; /urχɑn/, /orχɑn/" https://en.wiktionary.org/wiki/urxan; IPA: Wiktionary IPA
+    bbl: ["თოკ", "tokʼ"],  // English Wiktionary, Bats lemma თოკ "თოკ (toḳ) noun — rope; /ˈtokʼ/" https://en.wiktionary.org/wiki/%E1%83%97%E1%83%9D%E1%83%99; IPA: Wiktionary IPA
+    fax: ["corda", "ˈkoɾda"],  // English Wiktionary, Fala lemma corda "corda noun — rope, cord; /ˈkoɾda/" https://en.wiktionary.org/wiki/corda; IPA: Wiktionary IPA
+    syl: ["রছি", "ɾɔsi"],  // English Wiktionary, Sylheti lemma ꠞꠍꠤ (rosí) "ꠞꠍꠤ (rosí) noun — rope; /ɾɔsi/" https://en.wiktionary.org/wiki/%EA%A0%9E%EA%A0%8D%EA%A0%A4; IPA: Wiktionary IPA; ꠍ = Bengali ছ (row মাছ /mas)
+    mag: ["उबनी", "ubəniː"],  // English Wiktionary, Magahi lemma 𑂇𑂥𑂢𑂲 (ubanī) "𑂇𑂥𑂢𑂲 (ubanī) noun — rope" https://en.wiktionary.org/wiki/%F0%91%82%87%F0%91%82%A5%F0%91%82%A2%F0%91%82%B2; IPA: romanization ubanī; row keeps medial ə (मछरी /mətʃʰəriː)
   }
 };

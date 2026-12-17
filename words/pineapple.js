@@ -541,6 +541,8 @@ WORDS.pineapple = {
     alq: "pine",
     en_em: "pine",
     fa_clas: "nanas",
+    fon: "other",
+    bci: "other",
   },
   routes: {
     nanas: {"color":"#ea580c","emoji":"🌎","en":"from Tupi naná","ja":"トゥピ語 naná から","ko":"투피어 naná에서","zh":"源自图皮语 naná","yue":"源自圖皮語 naná","vi":"từ tiếng Tupi naná","th":"จากภาษาตูปี naná","id":"dari bahasa Tupi naná","hi":"तूपी naná से","de":"aus Tupi naná","fr":"du tupi naná","it":"dal tupi naná","es":"del tupí naná","pt":"do tupi naná","ru":"из тупи naná","uk":"з тупі naná","ar":"من التوبية naná","he":"מטופי naná","sw":"kutoka Kitupi naná"},
@@ -1062,5 +1064,7 @@ WORDS.pineapple = {
     alq: ["shingwàkomin", "ʃiŋɡwaːkomin"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     en_em: ["pine-apple", "ˈpəinapəl"],  // Hobson-Jobson s.v. ANANAS (quoting Fryer 1673); Wiktionary 'pineapple' (alt. form pine-apple, archaic) "1673, Fryer: "The fruit the English call Pine-Apple (the Moors Ananas) because of the Resemblance."" https://www.bibliomania.com/2/3/260/1268/19847/3.html; IPA: row-regular: pine = /əi/ as in row eye /əi/, butterfly ˈbʊtərfləi; apple as row tomato 'apple of love' /ˈapəl/
     fa_clas: ["انناس", "annanaːs"],  // Steingass, Comprehensive Persian-English Dictionary (1892), via DSAL "انناس annanās, A pine-apple." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=pine%20apple; IPA: Steingass transliteration annanās mapped to row style (ā = aː)
+    fon: ["agɔ̀ndé", "aɡɔ̃̀dé"],  // fr.wiktionary agɔnde (Fon), ref. R:fon (Segurola & Rassinoux, Dictionnaire fon-français) "agɔ̀ndé — Fruit de l’ananas." https://fr.wiktionary.org/wiki/agɔnde; IPA: row Fon convention: Vn before consonant = nasal vowel (jɔhɔn /dʒɔhɔ̃, kinnikínní /kĩnikĩ́ní), tones kept
+    bci: ["ablɛlɛ", "ablɛlɛ"],  // fr.wiktionary ablɛlɛ (Baoulé); fr 'ananas' translations "ablɛlɛ — (Fruits) Ananas." https://fr.wiktionary.org/wiki/ablɛlɛ; IPA: regular row orthography (surface = IPA)
   },
 };

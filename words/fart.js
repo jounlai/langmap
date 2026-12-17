@@ -378,6 +378,8 @@ WORDS.fart = {
     ohu: "sound",
     non: "perd",
     ja_chu: "pi",
+    maw: "plain",
+    saq: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -704,5 +706,7 @@ WORDS.fart = {
     ohu: ["fing", "fiŋɡ"],  // UESz, entry fing, uesz-F.pdf "fing A: 1258/ Hotfyng [szn.] (Györffy: ÁMTF. 1: 366); 1565 fing (NySz.) J: 'szellentés | Furz' ... Örökség, uráli kori tő magyar képzővel." https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Regular Hungarian orthography (ng before a vowel-less end = /ŋɡ/). Caveat for the reviewer: the only Old Hungarian-period attestation (before 1526) is inside the personal name Hotfyng (1258). The first free-standing use is 1565, which is Middle Hungarian. UESz dates the word from 1258.
     non: ["fretr", "fretr"],  // Cleasby-Vigfusson, An Icelandic-English Dictionary (online), s.v. fretr "fretr, m. a fart, Fms. vi. 280." https://cleasby-vigfusson-dictionary.vercel.app/word/fretr; IPA: row-regular Old Norse orthography (cf. ormr /ormr/, eldr /eldr/)
     ja_chu: ["屁", "ɸe"],  // 精選版 日本国語大辞典 (kotobank), s.v. 屁; 字通 古辞書の訓 "〘名詞〙腸内の…ガス。おなら。[初出の実例]「屁 出気也 戸」(新撰字鏡 898‐901頃); 〔名義抄〕屁 ヘヒル・ヘ" https://kotobank.jp/word/%E5%B1%81-607561; IPA: row style h- = ɸ (火 /ɸi/, 母 /ɸaɸa/)
+    maw: ["binfaasim", "binfaːsim"],  // Mampruli Dictionary (GILLBT/SIL, Webonary) "binfaasim n an emission of anal wind, fart" https://www.webonary.work/mampruli/?s=fart&search=Search; IPA: regular orthography; a double vowel is long, as in the row (baaga /baːɡa/)
+    saq: ["nchikati", "ntʃikati"],  // Samburu Dictionary (SIL, Webonary) "nchikati n-cɪkáti ... n. f. flatulence, fart" https://www.webonary.work/samburu/?s=fart&search=Search; IPA: dictionary IPA n-cɪkáti in the row's plain style (ch=tʃ as in nchan /ntʃan/; no ATR or tone)
   },
 };

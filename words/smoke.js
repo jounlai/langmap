@@ -662,6 +662,10 @@ WORDS.smoke = {
     qwc: "plain",
     ja_chu: "yan",
     zh_cd: "yan",
+    kbp: "plain",
+    saq: "plain",
+    swb: "mujiki",
+    zdj: "mujiki",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1291,5 +1295,9 @@ WORDS.smoke = {
     qwc: ["qʼusñi", "qʼusɲi"],  // González Holguín, Vocabulario … Qquichua (1608) "Ccozni. Humo. … Ccoznichini. Hazer ahumadas"; IPA: Holguín's cc = ejective /qʼ/, z = /s/, ni = /ɲi/; normalized with ʼ like the row's lluqʼi /ʎuqʼi/
     ja_chu: ["煙", "kemuɾi"],  // 精選版 日本国語大辞典 (kotobank) けぶり【煙】, usage note "平安末、鎌倉時代にはケブリ、ケムリの両様が用いられていたが、室町末頃にはケムリが通例となったらしい"; IPA: kana けむり per the note; row-regular u and /ɾ/ (砂 suna, 頭 kaɕiɾa)
     zh_cd: ["烟", "iɛn˥˥"],  // en.wiktionary 煙 zh-pron (Mandarin, Chengdu) "煙 Mandarin Chengdu Sinological-IPA /iɛn⁵⁵/ (sense 'smoke')" https://en.wiktionary.org/wiki/煙; IPA: Wiktionary Chengdu IPA; same final as the row's 檐 iɛn˨˩
+    kbp: ["ñɔyaɣ", "ɲɔjaɣ"],  // SIL Webonary, Dictionnaire kabiye–français "ñɔyaɣ ñɔsɩ [ ñɔ́yáɣ́, ñɔ́sɩ ] 1 A; B • cheveu n.m. 2 • fumée n.f." https://www.webonary.work/kabiye/?s=fum%C3%A9e; IPA: orthography ñ=/ɲ/ (row: ñɔɔ /ɲɔː), y=/j/
+    saq: ["mpuro", "mpuro"],  // SIL Webonary, Samburu dictionary "mpuro m-púɾó a-puru pl. mpurochi m-púɾóci ... n. f. smoke" https://www.webonary.work/samburu/?s=smoke; IPA: the dictionary's transcription m-púɾó, in the row's r style
+    swb: ["mwesi", "mwesi"],  // fr.wiktionary, mwesi (Shimaoré) "mwesi, nom : Fumée." https://fr.wiktionary.org/wiki/mwesi; IPA: regular orthography
+    zdj: ["djosi", "dʒosi"],  // fr.wiktionary, djosi (Shingazidja) "djosi \d͡ʒosi\ : Fumée." https://fr.wiktionary.org/wiki/djosi; IPA: the entry's IPA, with dʒ written without the tie bar as in the row (madji /madʒi)
   }
 };

@@ -571,6 +571,7 @@ WORDS.give = {
     zh_hf: "plain",
     nan_ph: "plain",
     wuu_sz: "plain",
+    slr: "ber",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1115,5 +1116,6 @@ WORDS.give = {
     zh_hf: ["给", "ke˨˦"],  // en.wiktionary 給 dial-syn (Hefei 給) + MCPDict 合肥 "Hefei 給; MCPDict 合肥: #e k ③給｛新音｝; #调值 ③24" https://en.wiktionary.org/wiki/給; IPA: MCPDict ke tone ③=24
     nan_ph: ["予", "hɔ˦˩"],  // en.wiktionary 給 dial-syn (Manila (Hokkien) 予) + en.wiktionary 予 zh-pron "Manila (Hokkien) 予; 予 Pe̍h-ōe-jī hō͘ ... Sinological IPA (Philippines): /hɔ⁴¹/" https://en.wiktionary.org/wiki/予; IPA: Wiktionary Philippines /hɔ⁴¹/
     wuu_sz: ["拨", "poʔ˥"],  // en.wiktionary 給 dial-syn (Suzhou 撥) + 撥 zh-pron + MCPDict 蘇州 "Suzhou 撥; 撥 (Northern: Suzhou, Hangzhou, Ningbo) Sinological IPA (Suzhou): /poʔ⁴³/; MCPDict 蘇州 撥 p oʔ 7" https://en.wiktionary.org/wiki/撥; IPA: Wiktionary/MCPDict poʔ, 陰入 written ˥ as in row (國 kuəʔ˥)
+    slr: ["viğüsi", "ʋiːɣysi"],  // en.wiktionary 'viğüsi' (Salar), citing Tenishev p.543, Lin Lianyun 1992 p.37, Yakup p.176 "viğüsi ... to give; Maña heli beş fun verdoğo 'Give me five bucks.'" https://en.wiktionary.org/wiki/vi%C4%9F%C3%BCsi; IPA: Wiktionary /ʋiːˈɣysi/, stress mark dropped to match the row's verbs
   }
 };

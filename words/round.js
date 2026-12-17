@@ -430,6 +430,9 @@ WORDS.round = {
     wuu_hz: "plain",
     zh_tang: "yuan",
     la_late: "rotundus",
+    kbp: "plain",
+    iu: "plain",
+    ses: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -819,5 +822,8 @@ WORDS.round = {
     wuu_hz: ["团", "duõ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/圓 ('round; circular'); en.wiktionary 團 zh-pron (Wu, Hangzhou) "dial-syn ["Hangzhou"] = { "團" }; Sinological IPA (Hangzhou): /duõ²³/"; IPA: Wiktionary duõ, yangping. The row writes Hangzhou yangping as ˨˩˧ where Wiktionary has 23 (row 蓝 lᴇ̃˨˩˧ vs Wiktionary 藍 /lẽ̞²³/)
     zh_tang: ["圓", "ɦwian"],  // en.wiktionary 圓 zh-pron (Middle Chinese, Pulleyblank); Wang Wei 王維 使至塞上 '長河落日圓' "Pulleyblank /zwian/, /ɦwian/"; IPA: The Pulleyblank reading ɦwian (王權切 'round'), without tone, in the row's style (熊 ɦuwŋ)
     la_late: ["rotundus", "rɔˈtondos"],  // en.wiktionary rotundus (Latin) "rotundus … # round, circular # spherical, rotund"; IPA: Row's Late Latin rules: short o → ɔ (focus ˈfɔkos), short u → o (ursus ˈorsos)
+    kbp: ["kulukulu", "kulukulu"],  // SIL Webonary, Dictionnaire kabiye–français "kulukulu₂ [ kulukulu ou kúlúkúlú ] n.E • rond(e) adj. ; circulaire adj. Pɩyɛ nɖɩ ɖɩwɛ kulukulu. Ce caillou est rond." https://www.webonary.work/kabiye/?s=rond(e); IPA: regular orthography; tones left out
+    iu: ["ᐊᒻᒪᓗᖅᑐᖅ", "amːaluqtuq"],  // fr.wiktionary, ammaluqtuq (Inuktitut) "ammaluqtuq ᐊᒻᒪᓗᖅᑐᖅ \amːaluqtuq\ ... Adjectif: Rond, circulaire, ovale." https://fr.wiktionary.org/wiki/ammaluqtuq; IPA: the entry's IPA
+    ses: ["gunguli", "ɡuŋɡuli"],  // fr.wiktionary, gunguli (Songhaï koyraboro senni) "gunguli, adjectif : Rond. ; verbe : Être rond." https://fr.wiktionary.org/wiki/gunguli; IPA: regular orthography
   }
 };

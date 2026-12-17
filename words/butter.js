@@ -671,6 +671,10 @@ WORDS.butter = {
     nan: "fat",
     nan_te: "fat",
     jbo: "plain",
+    ik: "plain",
+    ses: "plain",
+    pcd: "butyrum",
+    shy: "plain",
   },
   routes: {
     butyrum: {"color":"#d97706","emoji":"🐄","en":"Greek βούτυρον 'cow cheese' (butter, beurre, バター)","ja":"ギリシャ語 βούτυρον「牛のチーズ」（butter, beurre, バター）","ko":"그리스어 βούτυρον '소의 치즈' (butter, beurre, バター)","zh":"希腊语 βούτυρον“牛的奶酪”（butter、beurre、バター）","yue":"希臘文 βούτυρον「牛嘅芝士」（butter、beurre、バター）","vi":"tiếng Hy Lạp βούτυρον 'pho mát bò' (butter, beurre, バター)","th":"กรีก βούτυρον 'ชีสวัว' (butter, beurre, バター)","id":"Yunani βούτυρον 'keju sapi' (butter, beurre, バター)","hi":"यूनानी βούτυρον 'गाय का पनीर' (butter, beurre, バター)","de":"griechisch βούτυρον „Kuhkäse“ (butter, beurre, バター)","fr":"le grec βούτυρον « fromage de vache » (butter, beurre, バター)","it":"il greco βούτυρον «formaggio di vacca» (butter, beurre, バター)","es":"el griego βούτυρον «queso de vaca» (butter, beurre, バター)","pt":"o grego βούτυρον «queijo de vaca» (butter, beurre, バター)","ru":"греческое βούτυρον «коровий сыр» (butter, beurre, バター)","uk":"грецьке βούτυρον «коров'ячий сир» (butter, beurre, バター)","ar":"اليونانية βούτυρον «جبن البقر» (butter, beurre, バター)","he":"היוונית βούτυρον „גבינת פרה” (butter, beurre, バター)","sw":"Kigiriki βούτυρον 'jibini la ng'ombe' (butter, beurre, バター)"},
@@ -1283,5 +1287,9 @@ WORDS.butter = {
     nan: ["牛油", "ɡu˨˦ iu˨˦"],  // en.wiktionary Module:dialect synonyms/zh/奶油 'butter' (Xiamen, Quanzhou, Zhangzhou 牛油); 教育部臺灣台語常用詞辭典 牛油 gû-iû (臺華共同詞); en.wiktionary 牛油 zh-pron (Hokkien gû-iû, Taipei /ɡu²⁴⁻¹¹ iu²⁴/, citation tones kept). Literally 'cow oil', as the yue row's 牛油
     nan_te: ["牛油", "ɡu˥˥ iu˥˥"],  // en.wiktionary Module:dialect synonyms/zh/奶油 'butter' (Jieyang 牛油; Chaozhou entry blank with editor note 牛油, 黃油?); en.wiktionary 牛油 '(regional) butter', zh-pron Teochew ghu5 iu5 /ɡu⁵⁵ iu⁵⁵/. Literally 'cow oil'
     jbo: ["matne", "ˈmatne"],  // jbovlaste (Lojban dictionary), gismu matne "matne: x1 is a quantity of/contains butter/oleo/margarine/shortening from source x2." https://jbovlaste.lojban.org/dict/matne; IPA: regular Lojban orthography, penultimate stress (row: djacu /ˈdʒaʃu/)
+    ik: ["para", "paʐa"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "para n. butter. / English index: butter n. para." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule r→ʐ (iri→iʐi)
+    ses: ["jii", "dʒiː"],  // French Wiktionary (kaikki fr dump), entry jii (songhaï koyraboro senni) "jii (nom) — Beurre." https://fr.wiktionary.org/wiki/jii; IPA: row orthography rule j=dʒ (jiŋjiŋ→dʒiŋdʒiŋ), ii=iː
+    pcd: ["burre", "byʁ"],  // French Wiktionary, entry burre (picard) "burre \byʁ\ — Beurre." https://fr.wiktionary.org/wiki/burre; IPA: source IPA
+    shy: ["tlussi", "tlusːi"],  // French Wiktionary (kaikki fr dump), entry tlussi (chaoui) "tlussi (nom) — Beurre." https://fr.wiktionary.org/wiki/tlussi; IPA: row orthography rule, geminate as ː (iɣess→iɣəsː)
   },
 };

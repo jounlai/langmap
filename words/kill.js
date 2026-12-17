@@ -580,6 +580,10 @@ WORDS.kill = {
     ar_jo: "qatal",
     xlu: "plain",
     xag: "plain",
+    nxq: "sat",
+    com: "plain",
+    maw: "plain",
+    saq: "plain",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1136,5 +1140,9 @@ WORDS.kill = {
     ar_jo: ["قتل", "ˈʔatal"],  // en.wiktionary قتل (South Levantine Arabic = Palestinian–Jordanian), Pronunciation "IPA: /ʔa.tal/ [ˈʔa.tal], /ɡa.tal/ ; 'to kill, to murder'" https://en.wiktionary.org/wiki/قتل; IPA: The row uses the 3ms past (أكل ˈʔakal). Urban ʔ- variant chosen; the rural/Bedouin variant is /ɡa.tal/. The source is the South Levantine lemma, not a Jordan-only one
     xlu: ["walanu-", "ˈwalanu"],  // eDiAna (Digital Philological-Etymological Dictionary of the Minor Ancient Anatolian Corpus Languages), lemma 1048 "Hieroglyphic Luwian /walanu-(i)/, MORI-nu- 'to kill' ... 2sg. impv. act. /walanu/ MORI-nu-i, ASSUR letter e, §14 ... a meaning 'to make die = to kill' can be regarded as certain" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=1048; IPA: eDiAna phonological interpretation /walanu-/; row style matches die=wala- /ˈwala (stem with hyphen, initial stress)
     xag: ["biľa-", "biʎa"],  // Gippert & Schulze 2023, 'The Language of the Caucasian Albanians', Caucasian Albania handbook, §2 phonology and Table XV (suppletive stems) "The palatalised lateral /l'/ is warranted, e.g., by ... bil'a- 'kill, die' (present stem, ~ Udi bi(y)a- 'id.') ... Tab. XV: 'die/kill' (owṗ-) bil'a- ṗowr- owṗar- ... for 'dying / killing' there exists no infinitive stem " https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: source phoneme /l'/ (palatal lateral); row writes it ľ = /ʎ/ (road=ľaqʼ /ʎaqʼ). Present stem is used because the source says there is no infinitive stem. The same verb means both kill and die
+    nxq: ["siul", "ɕy˥"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "siul 1 ɕy⁵⁵ COM sy⁵⁵ BD 动 vt 杀 to kill" https://www.webonary.work/naxi/?s=kill&search=Search; IPA: dictionary IPA ɕy⁵⁵ (COM)
+    com: ["pehkarʉ", "pehkaɾɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "peeka / pehkarʉ̠ kill" https://www.webonary.work/comanche/?s=kill&search=Search; IPA: Comanche orthography as used by the row: ʉ=ɨ, r=ɾ, final voiceless-vowel underline dropped (cf. eat tʉhkarʉ /tɨhkaɾɨ)
+    maw: ["ku", "ku"],  // Mampruli Dictionary (SIL Ghana, Webonary) "ku 2 ... v to kill, damage" https://www.webonary.work/mampruli/?s=kill&search=Search; IPA: regular orthography
+    saq: ["aar", "aːr"],  // Samburu Dictionary (SIL Kenya, Webonary) "a-ar a̩-á̩ɾ v. tr. 1 to beat severely 2 to kill Kechomo ninye lowua aar lowuoru. He went to the mountain to kill the predator." https://www.webonary.work/samburu/?s=kill&search=Search; IPA: row verb style a- + root (eat anya); aa = long; r as the row writes it
   }
 };

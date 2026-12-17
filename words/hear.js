@@ -540,6 +540,8 @@ WORDS.hear = {
     el_kath: "hauz",
     qwc: "plain",
     ar_eg: "samaa",
+    shi: "plain",
+    cic: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1050,5 +1052,7 @@ WORDS.hear = {
     el_kath: ["ἀκούω", "aˈkuo"],  // LSJ via Logeion "ἀκούω: … fut. ἀκούσομαι … aor. ἤκουσα" https://logeion.uchicago.edu/ἀκούω; IPA: Modern reading, 1sg present as row ἐσθίω esˈθio
     qwc: ["uyariy", "ujaɾij"],  // González Holguín, Vocabulario (1607/1608) "Vyarini. Oyr. … Oyr. Vyarini." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Vyarini → uyariy (row normalisation, y = j, r = ɾ)
     ar_eg: ["يسمع", "jismaʕ"],  // English Wiktionary, Egyptian Arabic سمع: 'to hear'; conjugation non-past يسمع (yismaʕ) "سمع (samaʕ) verb: to hear (to perceive with the ear); to listen. IPA /simiʕ/, /samaʕ/" https://en.wiktionary.org/wiki/%D8%B3%D9%85%D8%B9#Egyptian_Arabic; IPA: Wiktionary Egyptian Arabic IPA /simiʕ/ (colloquial form) [verifier: The word is confirmed (Egyptian سمع 'to hear', /simiʕ/). But the ar_eg row cites verbs in the yi- non-past form (ياكل jaːkol, يشرب jiʃɾab, يشوف jiʃuːf, يعرف jiʕ]
+    shi: ["ⵙⵍⵍⴰ", "slːa"],  // en.wiktionary 'slla' (Tashelhit), citing DBTF III p.1997b "slla ... (intransitive) to hear, to listen; is tsllat i wuccn 'Did you hear the wolf?'" https://en.wiktionary.org/wiki/slla; IPA: geminate ll → lː, as the row writes ⵉⵍⵍ /ilː
+    cic: ["haklo", "haklo"],  // en.wiktionary 'haklo' (Chickasaw), from Proto-Muskogean *xaklo "haklo ... (active, transitive) to listen to, to hear" https://en.wiktionary.org/wiki/haklo; IPA: Wiktionary /hak.lo/
   }
 };

@@ -810,6 +810,9 @@ WORDS.camel = {
     zh_lz: "luotuo",
     zh_db: "luotuo",
     nan_pn: "luotuo",
+    ik: "plain",
+    zdj: "gamal",
+    shy: "alghem",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1564,5 +1567,8 @@ WORDS.camel = {
     zh_lz: ["骆驼", "nuɤ˩˧ tʰuɤ˦˦˨"],  // en.wiktionary 駱駝 dial-syn (Lanzhou 駱駝) + MCPDict 蘭州 "Lanzhou | 駱駝; MCPDict 蘭州: n uɤ 去聲 ... 駱{~駝}; tʰ uɤ 上聲 駝{駱~}" https://en.wiktionary.org/wiki/駱駝; IPA: MCPDict tone classes; row 去聲=˩˧ (大), 上聲=˦˦˨ (水 fei˦˦˨)
     zh_db: ["骆驼", "lwo˥˧ tʰwo"],  // en.wiktionary 駱駝 dial-syn (Harbin 駱駝) + MCPDict 哈尔滨 "Harbin | 駱駝; MCPDict 哈尔滨: uo l [5]洛骆络; uo tʰ [0]驼{骆~}" https://en.wiktionary.org/wiki/駱駝; IPA: MCPDict 骆 tone 5 (53), 驼 neutral in 骆驼; uo written wo as in row (火 xwo)
     nan_pn: ["駱駝", "lɔk˦ to˨˧"],  // en.wiktionary 駱駝 zh-pron (Penang) + dial-syn (Penang (Hokkien) 駱駝) "Sinological IPA (Penang): /lɔk̚⁴⁻³ to²³/" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Penang, citation tones
+    ik: ["pikukturuaq", "pikuktuʐuaq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "pikukturuaq n. camel." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule r→ʐ
+    zdj: ["ngamia", "ŋɡamia"],  // French Wiktionary, entry ngamia (shingazidja) "ngamia — Chameau, chamelle." https://fr.wiktionary.org/wiki/ngamia; IPA: orthography rule ng=ŋɡ as given by the same source for ɓingu \ɓiŋɡu\; dj=dʒ etc. as in row
+    shy: ["alɣem", "alɣəm"],  // French Wiktionary (kaikki fr dump), entry alɣem (chaoui) "alɣem (nom) — Dromadaire." https://fr.wiktionary.org/wiki/alɣem; IPA: row orthography rule e=ə
   },
 };

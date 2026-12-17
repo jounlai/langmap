@@ -482,6 +482,12 @@ WORDS.worm = {
     zh_nj: "plain",
     zh_hf: "plain",
     hsn_hy: "plain",
+    lep: "plain",
+    iu: "plain",
+    ik: "plain",
+    atj: "plain",
+    agu: "plain",
+    cjs: "kurt",
   },
   family2: {
     pt_br: "wrmis",
@@ -934,5 +940,11 @@ WORDS.worm = {
     zh_nj: ["曲蟮", "tɕʰiʔ˥ ʂã˦"],  // en.wiktionary Module:dialect synonyms/zh/蚯蚓 (Nanjing) + Wiktionary 曲蟮 zh-pron (Nanjing) "["Nanjing"] = { "曲蟮" }; 曲蟮 Nanjing Sinological-IPA /t͡ɕʰiʔ⁵ ʂã⁴⁴/" https://en.wiktionary.org/wiki/曲蟮; IPA: Wiktionary Nanjing IPA (row: 黑 xəʔ˥, 大 ta˦). MCPDict 南京 lists 蟮 under tʂ①, which disagrees; Wiktionary followed
     zh_hf: ["曲蟮", "tɕʰyəʔ˦ ʂən˥˩"],  // en.wiktionary Module:dialect synonyms/zh/蚯蚓 (Hefei) + MCPDict 合肥11.18.tsv "["Hefei"] = { "曲蟮" }; MCPDict 合肥: tɕʰ ⑦曲蛐屈; #ən ʂ ⑤…鱔贍蟮" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/合肥11.18.tsv; IPA: MCPDict 合肥 citation readings (⑦4 as in the row's 黑 xɐʔ˦; ⑤51)
     hsn_hy: ["泥虫子", "ni˩˩˨ tsəŋ˩˩˨ tsɿ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/蚯蚓 (Hengyang) + MCPDict 衡陽（修訂）.tsv "["Hengyang"] = { "泥蟲子" }; 衡陽: ni 2 尼泥; tsəŋ 2 从丛虫崇; tsɿ 3 …子" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/衡陽（修訂）.tsv; IPA: MCPDict 衡陽 citation tones (row: 龙 ləŋ˩˩˨, 鸟 tiau˧˧)
+    lep: ["ᰋᰦᰮᰓᰪ", "tʰambɯ"],  // fr.wiktionary 'ᰋᰦᰮᰓᰪ' (ref. Plaisier 2007) "ᰋᰦᰮᰓᰪ {{pron|tʰam.bɯ|lep}} — Ver." https://fr.wiktionary.org/wiki/ᰋᰦᰮᰓᰪ; IPA: source pron, syllable dot removed
+    iu: ["ᖁᐱᓪᕈᖅ", "qupilʁuq"],  // fr.wiktionary 'ᖁᐱᓪᕈᖅ'; ru.wiktionary червь (iu: qupilruq) "ᖁᐱᓪᕈᖅ — Écriture en syllabaire inuktitut de qupilruq (ver)." https://fr.wiktionary.org/wiki/ᖁᐱᓪᕈᖅ; IPA: regular syllabics→IPA, r→ʁ as row (ᐊᓄᕆ /anuʁi)
+    ik: ["qupilġuq", "qupilʁuq"],  // ru.wiktionary 'червь' translation table "Инупиак (ik): [[qupilġuq]]" IPA: orthography ġ→ʁ as row (anuġi /anuʁi)
+    atj: ["okwew", "okwew"],  // fr.wiktionary 'okwew' (Atikamekw) "okwew — (zoologie) Ver." https://fr.wiktionary.org/wiki/okwew; IPA: row orthography = IPA for these letters (wow /wow)
+    agu: ["amluuʼ", "amluːʔ"],  // fr.wiktionary 'amluuʼ' (Awakatek) "amluuʼ — Ver." https://fr.wiktionary.org/wiki/amluuʼ; IPA: row orthography uu→uː, ʼ→ʔ (ntxuuʼ /nʈʂuːʔ)
+    cjs: ["қурт", "qurt"],  // fr.wiktionary 'қурт' (Shor) "қурт — Ver." IPA: row rule (қар /qar)
   }
 };

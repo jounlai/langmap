@@ -583,6 +583,11 @@ WORDS.sit = {
     oc: "sed",
     nan_xm: "zuo",
     ar_tn: "qaad",
+    cic: "plain",
+    dlg: "plain",
+    slr: "olur",
+    shi: "plain",
+    p_ryu: "plain",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1134,5 +1139,10 @@ WORDS.sit = {
     oc: ["s'assetar", "saseˈta"],  // en.wiktionary assetar (Occitan) "assetar — (reflexive, s'assetar) to sit down, to take a seat" https://en.wiktionary.org/wiki/assetar; IPA: regular Occitan orthography in the row's style (manjar manˈdʒa: final -ar → ˈa)
     nan_xm: ["坐", "tse˨˨"],  // English Wiktionary, 坐, Pronunciation: Southern Min (Hokkien: Xiamen) "Pe̍h-ōe-jī : chē ... Sinological IPA ( Xiamen , Zhangzhou , Singapore ) : /t͡se²²/ ... Note : chē/chěr/chě/chēr, chǒ - vernacular" https://en.wiktionary.org/wiki/坐; IPA: Wiktionary Xiamen IPA for the vernacular reading chē; the 22 tone matches the row's 大 tua˨˨
     ar_tn: ["يقعد", "joqʕəd"],  // English Wiktionary, قعد, Tunisian Arabic section "Tunisian Arabic ... IPA ( key ) : [qʕɐd] Verb قعد ( qʕad ) to sit down ... non-past ... يُقعِد ( yoqʕed )" https://en.wiktionary.org/wiki/قعد; IPA: Non-past yoqʕed from Wiktionary's conjugation table, with the row's ə for short e (as in يشرب joʃrəb, ياكل jeːkəl)
+    cic: ["biniili", "biníːli"],  // English Wiktionary (via kaikki.org Chickasaw dump), 'biniili' "biniili /bi.níː.li/ — verb: to sit down" https://en.wiktionary.org/wiki/biniili; IPA: Wiktionary IPA /bi.níː.li/
+    dlg: ["олор", "olor"],  // English Wiktionary, Dolgan 'олор' "Dolgan олор (olor) — to sit; to reside; from Proto-Turkic *oltur-" IPA: regular Dolgan Cyrillic
+    slr: ["otırğusı", "otʰɨrʁusɨ"],  // English Wiktionary (kaikki.org Salar dump), 'otırğusı' "otırğusı /oʰtqusɨ/, /otʰɨrʁusɨ/ — to sit down; to settle down; from Proto-Turkic *oltur-" https://en.wiktionary.org/wiki/otırğusı; IPA: Wiktionary IPA (full variant)
+    shi: ["ⴳⴳⴰⵡⵔ", "ɡːawr"],  // English Wiktionary (kaikki.org Tashelhit dump), 'ggawr' "ggawr /ɡːawr/ — to sit; to stay (Tifinagh spelling ⴳⴳⴰⵡⵔ); from Proto-Berber *əGGawăr" https://en.wiktionary.org/wiki/ggawr; IPA: Wiktionary IPA
+    p_ryu: ["*wi-", "wi"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/wi- "*wi- — to sit; from Proto-Japonic *wo-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/wi-; IPA: reconstruction notation
   }
 };

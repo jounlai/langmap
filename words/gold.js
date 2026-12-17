@@ -976,6 +976,8 @@ WORDS.gold = {
     mwk: "sanu",
     mkz: "other",
     bzg: "plain",
+    ik: "yellow",
+    zdj: "dahab",
   },
   routes: {
     yellow: {"color":"#ca8a04","emoji":"💛","en":"from a \"yellow\" word (gold, золото, zar, vàng)","ja":"「黄色」の語から (gold, золото, zar, vàng)","ko":"'노랑'의 말에서 (gold, золото, zar, vàng)","zh":"来自表示“黄”的词 (gold, золото, zar, vàng)","yue":"嚟自解「黃」嘅詞 (gold, золото, zar, vàng)","vi":"từ một từ chỉ \"màu vàng\" (gold, золото, zar, vàng)","th":"จากคำว่า \"เหลือง\" (gold, золото, zar, vàng)","id":"dari kata \"kuning\" (gold, золото, zar, vàng)","hi":"\"पीले\" के शब्द से (gold, золото, zar, vàng)","de":"von einem Wort für „gelb“ (gold, золото, zar, vàng)","fr":"d'un mot pour « jaune » (gold, золото, zar, vàng)","it":"da una parola per «giallo» (gold, золото, zar, vàng)","es":"de una palabra para «amarillo» (gold, золото, zar, vàng)","pt":"de uma palavra para «amarelo» (gold, золото, zar, vàng)","ru":"от слова «жёлтый» (gold, золото, zar, vàng)","uk":"від слова «жовтий» (gold, золото, zar, vàng)","ar":"من كلمة «أصفر» (gold, золото, zar, vàng)","he":"ממילה ל\"צהוב\" (gold, золото, zar, vàng)","sw":"kutoka neno la \"manjano\" (gold, золото, zar, vàng)"},
@@ -1903,5 +1905,7 @@ WORDS.gold = {
     mwk: ["sanu", "sanu"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     mkz: ["lawa-imiri", "lawa imiri"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     bzg: ["so-e kakan", "soe kakan"],  // Happart, Favorlang vocabulary (1650), tr. Medhurst, in Campbell 1896 (archive.org cu31924026424675) "so-e, silver-gilt ; so-e kakan, gold." https://archive.org/details/cu31924026424675; IPA: Row orthography: the hyphen only splits vowels (bi-ini /biini/), so so-e = /soe/; kakan as in makakas 'red' /makakas/. A two-word noun phrase, as the source gives it, spelled the way the row writes multi-word items (borroch o ta).
+    ik: ["kuulu", "kuːlu"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "kuulu n. gold." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule uu→uː (kuuk→kuːk)
+    zdj: ["dhahaɓu", "ðahaɓu"],  // French Wiktionary, entry dhahaɓu (shingazidja) "dhahaɓu \ðahaɓu\ — Or." https://fr.wiktionary.org/wiki/dhahaɓu; IPA: source IPA
   },
 };

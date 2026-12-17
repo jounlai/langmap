@@ -554,6 +554,11 @@ WORDS.back = {
     scn: "skina",
     lez: "plain",
     tyv: "plain",
+    myp: "plain",
+    iu: "plain",
+    atj: "plain",
+    cjs: "plain",
+    kim: "arka",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1078,5 +1083,10 @@ WORDS.back = {
     scn: ["schina", "ˈskina"],  // it.wiktionary schina (Sicilian) "== {{-scn-}} == # [[schiena]]" https://it.wiktionary.org/wiki/schina; IPA: Regular Sicilian spelling, sch = sk as in the row's scorcia ˈskɔrtʃa
     lez: ["далу", "dalu"],  // en.wiktionary далу (Lezgi); ru.wiktionary 'спина' translations (lez далу) "Noun: # back; ru.wikt спина: IPA: Regular Lezgian Cyrillic orthography, as the row's яд jad
     tyv: ["оорга", "ɔːrˈʁa"],  // en.wiktionary оорга (Tuvan); fr.wiktionary оорга (tyv) "IPA /ɔːrˈʁa/; Noun: (anatomy) back, spine; fr.wikt: (anatomie) Dos" IPA: Wiktionary IPA (with final stress, as the row's ава aˈβa)
+    myp: ["xigaó", "ʔiɡaó"],  // fr.wiktionary 'xigaó' citing Everett 1983 p.356 "xigaó — (anatomie) Dos. Mot recueilli par Daniel L. Everett (A lingua pirahã et a teoria da sintaxe, p. 356)." https://fr.wiktionary.org/wiki/xigaó; IPA: row orthography rule x→ʔ, g→ɡ (head xapapai /ʔapapai)
+    iu: ["ᑐᓄ", "tunu"],  // fr.wiktionary 'ᑐᓄ'; ru.wiktionary спина (iu: ᑐᓄ tunu) "ᑐᓄ — (anatomie) Écriture en syllabaire inuktitut de tunu (dos)." https://fr.wiktionary.org/wiki/ᑐᓄ; IPA: regular syllabics→IPA
+    atj: ["ospiskon", "ospiskonʷ"],  // fr.wiktionary 'ospiskon' (Atikamekw) "ospiskon {{pron|ospiskonʷ|atj}} — (anatomie) Dos." https://fr.wiktionary.org/wiki/ospiskon; IPA: source pron (row uses ʷ, e.g. mitcitcin /mitʃitʃinʷ)
+    cjs: ["сырт", "sɯrt"],  // ru.wiktionary 'спина' translation table "Шорский (cjs): [[сырт]]" IPA: row rule ы→ɯ
+    kim: ["оорһа", "oːrha"],  // fr.wiktionary 'оорһа' (Tofa); ru.wiktionary спина (kim: оорһа) "оорһа — (anatomie) Dos." IPA: row rule: doubled vowel ː, (нюмурһа /ɲumurha)
   }
 };

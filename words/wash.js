@@ -483,6 +483,9 @@ WORDS.wash = {
     es_sgl: "lewh",
     el_kath: "plain",
     xag: "plain",
+    iu: "plain",
+    zdj: "joga",
+    myp: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -934,5 +937,8 @@ WORDS.wash = {
     es_sgl: ["lavar", "laˈβaɾ"],  // Cervantes, Don Quijote (Project Gutenberg #2000) "Acabóse de lavar los hermosos pies" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular orthography with the row's intervocalic lenition (agua ˈaɣwa): v = β, final r = ɾ
     el_kath: ["πλύνω", "ˈplino"],  // el.wiktionary πλύνω; el.wiktionary πλένω "πλύνω {{ΔΦΑ|el|ˈpli.no}} (variant of πλένω); πλένω < grc πλύνω: με νερό … καθαρίζω τα ρούχα, τα πιάτα"; IPA: el.wiktionary IPA ˈpli.no
     xag: ["bockʼe-", "botskʼe"],  // Gippert & Schulze 2023, 'The Language of the Caucasian Albanians', Caucasian Albania handbook, §verbs (complex verbs with petrified auxiliaries) "boc-ḳ-esown 'wash' ... present stems ... boc-e-ḳa- (bocḳ-esown 'wash') ... bocḳesown 'wash' vs. [Udi] oc̣ḳesun 'id.'" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Gippert's transliteration c = /ts/, ḳ = /kʼ/; row writes the infinitive stem minus -sown with ḳ as kʼ (cf. sleep=baskʼe- from bas-ḳ-esown, fire cʼe /tsʼe)
+    iu: ["ᐅᐊᓴᖅ-", "uasaq"],  // fr.wiktionary 'laver' translations "* {{T|iu}} : {{trad-|iu|ᐅᐊᓴᖅ-|tr=[[uasaq-]]}}" https://fr.wiktionary.org/wiki/laver; IPA: Transliteration uasaq- given; verb stem with hyphen as in row
+    zdj: ["uhosa", "uhosa"],  // fr.wiktionary 'laver' translations "* {{T|zdj}} : {{trad|zdj|-hosa|dif=uhosa}}, {{trad|zdj|-fua|dif=ufua}} (nguo)" https://fr.wiktionary.org/wiki/laver; IPA: Regular orthography; infinitive as in row
+    myp: ["xopíi", "ʔopíi"],  // fr.wiktionary 'laver' translations "* {{T|myp}} : {{trad|myp|xopíi}}" https://fr.wiktionary.org/wiki/laver; IPA: Row convention x = ʔ, acute kept (pií /pií)
   }
 };

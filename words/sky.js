@@ -629,6 +629,20 @@ WORDS.sky = {
     zh_xa: "tian",
     wuu_wz: "tian",
     de_lut: "himil",
+    lep: "plain",
+    iu: "plain",
+    ik: "plain",
+    sgs: "plain",
+    bal: "hacma",
+    egy: "plain",
+    shi: "plain",
+    ses: "plain",
+    zdj: "plain",
+    aae: "caelum",
+    shy: "plain",
+    dlg: "plain",
+    ale: "plain",
+    cjs: "tangri",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1228,5 +1242,19 @@ WORDS.sky = {
     zh_xa: ["天", "tʰiã˨˩"],  // en.wiktionary Module:dialect synonyms/zh/天空 ('sky'); en.wiktionary 天 zh-pron (Xi'an) "dial-syn ["Xi'an"] = { "天" }; (Xi'an) Guanzhong Pinyin: tiǎn, Sinological IPA /tʰiã²¹/"; IPA: Wiktionary Xi'an IPA. The row uses yinping ˨˩ and nasal ã (灰 xuei˨˩, 蓝 lã˨˦)
     wuu_wz: ["天", "tʰi˧˧"],  // en.wiktionary Module:dialect synonyms/zh/天空 ('sky'); lexibank liusinitic Wenzhou SKY "dial-syn ["Wenzhou"] = { "天" }; liusinitic Wenzhou,136_sky,tʰi⁴⁴ lei⁴⁴"; IPA: The syllable 天 tʰi is from Liu. The tone is the row's Wenzhou yinping ˧˧ (飞 fei˧˧, 灰 fai˧˧)
     de_lut: ["Himel", "ˈhɪməl"],  // Luther Bible 1545 (letzte Hand), Genesis 1:8, bibel-online.net "Vnd Gott nennet die Festen / Himel. Da ward aus abend vnd morgen der ander tag" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/1/; IPA: Luther's spelling Himel (= Himmel), with a short i before a single written m. Row style (Mutter ˈmʊtər)
+    lep: ["ᰊᰜᰤᰦᰵ", "təljaŋ"],  // fr.wiktionary 'ᰊᰜᰤᰦᰵ' (ref. Plaisier 2007) "ᰊᰜᰤᰦᰵ {{pron|tə.ljaŋ|lep}} — Ciel, paradis." https://fr.wiktionary.org/wiki/ᰊᰜᰤᰦᰵ; IPA: source pron, syllable dot removed
+    iu: ["ᕿᓚᒃ", "qilak"],  // fr.wiktionary 'ᕿᓚᒃ' (syllabic spelling of qilak); ru.wiktionary небо "ᕿᓚᒃ — Écriture en syllabaire inuktitut de qilak (ciel)." https://fr.wiktionary.org/wiki/ᕿᓚᒃ; IPA: regular syllabics→IPA as in row (ᐃᒪᖅ /imaq)
+    ik: ["qiḷak", "qiʎak"],  // ru.wiktionary 'небо' translation table "Инупиак (ik): [[qiḷak]]" IPA: orthography ḷ→ʎ as row (siḷaluk /siʎaluk)
+    sgs: ["dongus", "dɔnɡus"],  // ru.wiktionary 'небо' translation table "Жемайтский (sgs): [[dongus]]" IPA: row orthography rule o→ɔ (ondou /ɔndɔu)
+    bal: ["آزمان / آسمان", "aːzmaːn / aːsmaːn"],  // ru.wiktionary 'небо' translation table "Белуджский (bal): [[آزمان]] (ázmán), [[آسمان]] (ásmán)" IPA: source romanization á=aː, as row (آپ /aːp)
+    egy: ["𓊪𓏏𓇯", "pet"],  // ru.wiktionary 'небо' translation table (Egyptian pt) "Древнеегипетский (egy): [[𓊪𓏏𓇯]]" IPA: Egyptological pronunciation convention as row (iner, weneb): pt → pet
+    shi: ["ⵉⴳⵏⵏⴰ", "iɡnːa"],  // fr.wiktionary 'ⵉⴳⵏⵏⴰ' (Tachelhit) "ⵉⴳⵏⵏⴰ — Ciel." https://fr.wiktionary.org/wiki/ⵉⴳⵏⵏⴰ; IPA: regular Tifinagh reading, gemination ː as row
+    ses: ["beene", "beːne"],  // fr.wiktionary 'beene' (Koyraboro Senni; ref. PC Niger 2001) "beene — Ciel. Haut. Espace." https://fr.wiktionary.org/wiki/beene; IPA: orthography ee→eː as row (rainbow beenegondi /beːneɡondi)
+    zdj: ["uwingu", "wuwiŋɡu"],  // fr.wiktionary 'uwingu' (Shingazidja) "uwingu {{pron|wuwiŋɡu|zdj}} cl. 11 — Ciel." https://fr.wiktionary.org/wiki/uwingu; IPA: source pron
+    aae: ["qiell", "ciɛɫ"],  // fr.wiktionary 'qiell' (Arbëresh) "qiell — Ciel." https://fr.wiktionary.org/wiki/qiell; IPA: row orthography rule q→c, ll→ɫ, e→ɛ (diell /diɛɫ, qeni /cɛni)
+    shy: ["ajenna", "aʒənːa"],  // fr.wiktionary 'ajenna' (Chaoui, with Batna audio) "ajenna, pl. ijenwan — Ciel." https://fr.wiktionary.org/wiki/ajenna; IPA: row orthography j→ʒ, e→ə, geminate ː (ijdi /iʒdi, yemma /jəmːa)
+    dlg: ["каллаан", "kalːaːn"],  // fr.wiktionary 'каллаан' (Dolgan) "каллаан — Ciel." IPA: row Cyrillic rule, doubled letters → ː (каар /kaːr)
+    ale: ["inkax̂", "inkaχ"],  // fr.wiktionary 'inkax̂' (Aleut; ref R:aleut) "inkax̂ — Ciel." https://fr.wiktionary.org/wiki/inkax̂; IPA: row orthography x̂→χ (kinkax̂ /kinkaχ)
+    cjs: ["тегри", "teɡri"],  // fr.wiktionary 'тегри' (Shor); ru.wiktionary небо (cjs: тегри) "тегри — Ciel." IPA: regular Shor Cyrillic
   }
 };

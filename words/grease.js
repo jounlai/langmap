@@ -494,6 +494,9 @@ WORDS.grease = {
     nan_qz: "plain",
     la_late: "plain",
     el_kath: "plain",
+    shi: "plain",
+    ses: "plain",
+    myp: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -959,5 +962,8 @@ WORDS.grease = {
     nan_qz: ["肉油 / 猪油", "mãʔ˥ iu˨˦ / tɯ˧˧ iu˨˦"],  // en.wiktionary Module:dialect synonyms/zh/豬油; en.wiktionary 肉油; en.wiktionary 豬油 "dial-syn ["Quanzhou"] = { "肉油", "豬油" }; 肉油 (Hokkien: Quanzhou) mah-iû, Sinological IPA (Quanzhou) /mã(ʔ)⁵ iu²⁴/; 豬油 (Quanzhou) tir-iû /tɯ³³ iu²⁴/"; IPA: Wiktionary Quanzhou IPA, matching the row's tones (牛油 ɡu˨˦ iu˨˦; 星 tsʰĩ˧˧; 疶 tsʰuaʔ˥)
     la_late: ["adeps", "ˈadeps"],  // en.wiktionary adeps (Latin) "adeps … # fat, lard, grease"; IPA: Row's Late Latin rules; short vowels kept (mater ˈmater)
     el_kath: ["λίπος", "ˈlipos"],  // el.wiktionary λίπος "{{ΔΦΑ|el|ˈli.pos}} # κάθε λιπαρή ουσία"; IPA: el.wiktionary IPA
+    shi: ["ⵜⴰⴷⵓⵏⵜ", "tadunt"],  // en.wiktionary tadunt (Tashelhit) "tadunt — grease; fat; tallow. IPA /tadunt/" https://en.wiktionary.org/wiki/tadunt; IPA: en.wiktionary IPA; Tifinagh by the row's regular letter mapping
+    ses: ["maani", "maːni"],  // fr.wiktionary maani (Songhaï koyraboro senni); fr 'graisse' translations "maani — Graisse." https://fr.wiktionary.org/wiki/maani; IPA: row: doubled vowel = long (nuune /nuːne)
+    myp: ["xahíai", "ʔahíai"],  // fr.wiktionary xahíai (Pirahã) "xahíai — Graisse." https://fr.wiktionary.org/wiki/xahíai; IPA: row: x = ʔ
   }
 };

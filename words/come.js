@@ -600,6 +600,9 @@ WORDS.come = {
     ar_lev: "jaa",
     hsn_hy: "lay",
     ar_ps: "jaa",
+    cic: "plain",
+    iu: "plain",
+    lep: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1174,5 +1177,8 @@ WORDS.come = {
     ar_lev: ["ييجي", "jiːʒi"],  // en.wiktionary إجا (North and South Levantine Arabic entries) "North Levantine: إجا (ʔija) 'to come' (non-past يجي (yiji) or ييجي (yīji)), IPA /ˈʔi.ʒa/; South Levantine: subjunctive 3sg m ييجي (yīji), IPA of stem /ʔi.ʒa/" https://en.wiktionary.org/wiki/إجا; IPA: Bare imperfective 3sg, as the row uses for eat/drink (ياكل jaːkol). j = ʒ per the entries' IPA; ī = iː
     hsn_hy: ["来", "lai˩˩˨"],  // en.wiktionary 來 (zh-pron Xiang Hengyang) "(Hengyang) Wiktionary: lai2 — Sinological IPA /lai̯¹¹/" https://en.wiktionary.org/wiki/來; IPA: Tone 2 (yangping), which the row writes as ˩˩˨
     ar_ps: ["ييجي", "ˈjiːʒi"],  // en.wiktionary إجا (South Levantine Arabic, audio al-Lidd) "South Levantine Arabic إجا (ʔija) 'to come', IPA /ʔi.ʒa/ … subjunctive m ييجي (yīji)" https://en.wiktionary.org/wiki/إجا; IPA: Bare imperfective 3sg as in the row (ياكل ˈjaːkol), with the row's stress mark
+    cic: ["minti", "minti"],  // en.wiktionary 'minti' (Chickasaw), via kaikki extract "minti verb: To come. Inherited from Proto-Muskogean *ominti." https://en.wiktionary.org/wiki/minti; IPA: Regular orthography, all letters phonemic as in row
+    iu: ["ᖃᐃ-", "qai"],  // fr.wiktionary 'venir' translations "* {{T|iu}} : {{trad-|iu|ᖃᐃ-|R=[[qai-]]}}" https://fr.wiktionary.org/wiki/venir; IPA: Romanisation qai- given; row writes verb stems with hyphen (ᓂᕆ- /niʁi)
+    lep: ["ᰌᰧ", "di"],  // fr.wiktionary 'venir' translations "* {{T|lep}} : {{trad|lep|ᰌᰧ}}, {{trad|lep|ᰌᰧᰳᰶ}}" https://fr.wiktionary.org/wiki/venir; IPA: ᰌ = d (ᰌᰶ /də), ᰧ = i (ᰕᰧ /mi)
   }
 };

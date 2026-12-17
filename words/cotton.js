@@ -646,6 +646,11 @@ WORDS.cotton = {
     zh_sc: "mian",
     zh_xa: "mian",
     zh_nj: "mian",
+    sg: "plain",
+    zdj: "pambak",
+    fon: "plain",
+    bci: "plain",
+    myp: "plain",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1280,5 +1285,10 @@ WORDS.cotton = {
     zh_sc: ["棉花", "miɛn˨˩ xua˥˥"],  // English Wiktionary, 棉花, zh-pron (Southwestern Mandarin, Chengdu, Sichuanese) and Dialectal synonyms "Chengdu (Sichuanese): /miɛn²¹ xua⁵⁵/; dial-syn: Southwestern Mandarin Chengdu 棉花" https://en.wiktionary.org/wiki/棉花; IPA: Wiktionary Sichuanese (Chengdu) Sinological IPA; this row uses the same Chengdu tones (水 suei˥˧)
     zh_xa: ["棉花", "miã˨˦ xua˨˩"],  // English Wiktionary: 棉花 dial-syn; 棉 Dialectal data; 花 zh-pron (Xi'an) "dial-syn: Central Plains Mandarin Xi'an 棉花, 花; 棉 Dialectal data: Xi'an /miã²⁴/; 花 Xi'an: /xua²¹/" https://en.wiktionary.org/wiki/棉花; IPA: Citation readings of each character in Xi'an taken from Wiktionary (character table and zh-pron); the row's yinping is ˨˩ (妈 ma˨˩)
     zh_nj: ["棉花", "mien˨˦ xua˧˩"],  // English Wiktionary: 棉花 dial-syn; 棉 Dialectal data; 花 zh-pron (Nanjing) "dial-syn: Jianghuai Mandarin Nanjing 棉花; 棉 Dialectal data: Nanjing /mien²⁴/; 花 Nanjing: /xua³¹/" https://en.wiktionary.org/wiki/棉花; IPA: Citation readings of each character in Nanjing taken from Wiktionary; the row's yinping is ˧˩ (妈 ma˧˩)
+    sg: ["tukîa", "tukia"],  // fr.wiktionary tukîa (Sango), ref. Grasser "tukîa \tu˩.kia˥˩\ — Coton." https://fr.wiktionary.org/wiki/tukîa; IPA: fr.wiktionary IPA with tones removed per row convention
+    zdj: ["upvamɓa", "wuβamɓa"],  // fr.wiktionary upvamɓa (Shingazidja) "upvamɓa \wuβamɓa\ cl. 11 — Coton." https://fr.wiktionary.org/wiki/upvamɓa; IPA: fr.wiktionary IPA
+    fon: ["avɔkanfún", "avɔkãfṹ"],  // fr.wiktionary avɔkanfun (Fon), ref. R:fon (Segurola & Rassinoux) "avɔkanfún — Coton en touffe, ouate. (plant: avɔkanfuntin 'cotonnier')" https://fr.wiktionary.org/wiki/avɔkanfun; IPA: row Fon nasal-vowel rule (an/un before consonant or finally = ã/ũ), tones kept
+    bci: ["jese", "dʒese"],  // fr.wiktionary jese (Baoulé) "jese — Épaule. Porter sur l'épaule. Coton." https://fr.wiktionary.org/wiki/jese; IPA: row: j = dʒ (je /dʒe 'tooth')
+    myp: ["piisi", "piisi"],  // fr.wiktionary piisi (Pirahã); fr 'coton' translations "piisi — (Plantes) Coton, cotonnier." https://fr.wiktionary.org/wiki/piisi; IPA: row convention (surface = IPA)
   },
 };

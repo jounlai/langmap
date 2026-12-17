@@ -731,6 +731,8 @@ WORDS.maize = {
     zh_jn: "grain",
     yue_ts: "grain",
     wuu_hz: "other",
+    myp: "plain",
+    shy: "plain",
   },
   routes: {
     mahiz: {"color":"#eab308","emoji":"🌽","en":"from Taíno mahiz (maíz, Mais, maïs)","ja":"タイノ語 mahiz から（maíz, Mais, maïs）","ko":"타이노어 mahiz에서 (maíz, Mais, maïs)","zh":"源自泰诺语 mahiz（maíz, Mais, maïs）","yue":"源自泰諾語 mahiz（maíz, Mais, maïs）","vi":"từ tiếng Taíno mahiz (maíz, Mais, maïs)","th":"จากภาษาไตโน mahiz (maíz, Mais, maïs)","id":"dari bahasa Taíno mahiz (maíz, Mais, maïs)","hi":"ताइनो mahiz से (maíz, Mais, maïs)","de":"aus Taíno mahiz (maíz, Mais, maïs)","fr":"du taïno mahiz (maíz, Mais, maïs)","it":"dal taíno mahiz (maíz, Mais, maïs)","es":"del taíno mahiz (maíz, Mais, maïs)","pt":"do taíno mahiz (maíz, Mais, maïs)","ru":"из таино mahiz (maíz, Mais, maïs)","uk":"з таїно mahiz (maíz, Mais, maïs)","ar":"من mahiz في لغة التاينو (maíz, Mais, maïs)","he":"מ-mahiz בטאינו (maíz, Mais, maïs)","sw":"kutoka Kitaino mahiz (maíz, Mais, maïs)"},
@@ -1437,5 +1439,7 @@ WORDS.maize = {
     zh_jn: ["玉米", "y˨˩ mi˥˥"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Jinan) "["Jinan"] = { "玉米", "棒子" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 米 mi˥˥ is the row's rice cell; 玉 (次浊入 → departing, Mandarin yù) in the row's departing tone ˨˩ (四 sɿ˨˩, 面 miɛ̃˨˩, 大 ta˨˩)
     yue_ts: ["粟米", "ɬɵk˥˥ mai˥˥"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Taishan) + 粟, 米 zh-pron (Taishanese, Taicheng) "["Taishan"] = { "粟米" }; 粟 (Taicheng) /ɬɵk̚⁵⁵/; 米 /ᵐbai⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: Wiktionary Taicheng IPA, without the unreleased mark as in the row (黑 hak˥˥); 米 mai˥˥ is the row's rice cell
     wuu_hz: ["六谷", "loʔ˨ koʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Hangzhou) + 穀 zh-pron (Hangzhou) "["Hangzhou"] = { "六穀", "玉粟", "玉米" }; 穀 Sinological IPA (Hangzhou) /koʔ⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 六 loʔ˨ is the row's own (礼拜六); 穀 from Hangzhou /koʔ⁵⁵/, written koʔ˥ as the row writes 国 koʔ˥
+    myp: ["tihoahai", "tihoahai"],  // Everett 1983, vocabulary appendix (PLANTAS); also fr.wiktionary tihoahai "milho tihoahai (fr.wikt: tihoahai — Maïs.)"; IPA: row orthography rule (surface=ipa when no x/g)
+    shy: ["lmesṭura", "lməstˤura"],  // French Wiktionary (kaikki fr dump), entry lmesṭura (chaoui) "lmesṭura (nom) — Maïs." https://fr.wiktionary.org/wiki/lmesṭura; IPA: row orthography rule e=ə, ṭ=tˤ (tiṭ→titˤ)
   },
 };

@@ -608,6 +608,16 @@ WORDS.see = {
     ar_jo: "shaf",
     ar_ps: "shaf",
     ar_tn: "shaf",
+    saq: "plain",
+    nxq: "plain",
+    ybe: "kor",
+    tyz: "plain",
+    cic: "plain",
+    mzn: "daih",
+    fax: "weyd",
+    shi: "plain",
+    uby: "plain",
+    slr: "kor",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1195,5 +1205,15 @@ WORDS.see = {
     ar_jo: ["شاف", "ʃaːf"],  // en.wiktionary South Levantine Arabic شاف (via kaikki.org) "شاف (šāf) /ʃaːf/ [ʃæːf] — to see | to consider" https://en.wiktionary.org/wiki/شاف; IPA: Wiktionary ajp phonemic IPA. Perfect citation form, as in the row's عرف ˈʕirif and أكل
     ar_ps: ["يشوف", "jʃuːf"],  // en.wiktionary South Levantine Arabic شاف (via kaikki.org) "شاف (šāf) /ʃaːf/ — to see; present بشوف (bišūf)" https://en.wiktionary.org/wiki/شاف; IPA: Bare imperfect, as the row's يعرف ˈjiʕrif (from biʕrif) and يعضّ jʕodˤdˤ
     ar_tn: ["يشوف", "jʃuːf"],  // en.wiktionary Tunisian Arabic شاف (via kaikki.org) "شاف (šēf) [ʃe̞ːf] — to see, to look; non-past 3sg m يشُوف" https://en.wiktionary.org/wiki/شاف; IPA: Wiktionary conjugation gives vocalised يشُوف. Read with the regular ـُو = uː, as the row's imperfects ياكل jeːkəl / يشرب joʃrəb
+    saq: ["adol", "adol"],  // Samburu Dictionary (SIL, Webonary) "a-dol a-dɔ́l v. tr. to see Idolita sii iyie..." https://www.webonary.work/samburu/?s=a-dol&search=Search; IPA: dictionary IPA a-dɔ́l; the row shows verbs as a+stem without a hyphen (anya /aɲa/), with no ATR or tone
+    nxq: ["ddoq", "dø˨˩"],  // Naxi–Chinese–English Dictionary (SIL, Webonary), entry ddoq 1 "liuq 1 ly²¹ COM 动 vt 1 看 to look, to watch ... liuq ddoq 看见 to look and see" https://www.webonary.work/naxi/?s=%E7%9C%8B%E8%A7%81&search=Search; IPA: dictionary IPA; tone letters [verifier: liuq is glossed '看 to look, to watch', and 'see' only comes with ddoq (liuq ddoq 看见). The dictionary has 'ddoq 1 dø²¹ COM vt 见 to see', which is the true percep]
+    ybe: ["kör", "kør"],  // Western Yugur Dictionary (SIL, Webonary) "gör 'kʲør verb to see 看见 2.3.1 See" https://www.webonary.work/westernyugur/?s=see&search=Search; IPA: dictionary IPA kʲør in the row's transcription (verbs given as bare stems: ji, ič); practical spelling gör
+    tyz: ["bưng", "ɓɨŋ˧˥"],  // English Wiktionary, Tày entry bưng "bưng (verb) to see; to look — (Thạch An – Tràng Định) [ɓɨŋ˧˥], (Trùng Khánh) [ɓɨŋ˦]" https://en.wiktionary.org/wiki/b%C6%B0ng; IPA: Wiktionary pronunciation, using the Thạch An variant that the row follows (nặm /nam˧˨ʔ/)
+    cic: ["pisa", "pisa"],  // English Wiktionary, Chickasaw entry pisa "pisa verb: to see, to look at. /pi.sa/ Inherited from Proto-Muskogean *pi¢a (to see)" https://en.wiktionary.org/wiki/pisa; IPA: Wiktionary IPA; bare verb as in the row (apa 'eat')
+    mzn: ["بدی‌ین", "bædijen"],  // English Wiktionary, Mazandarani entry بدی‌ین "بدی‌ین (badiyen) verb: to see" https://en.wiktionary.org/wiki/%D8%A8%D8%AF%DB%8C%E2%80%8C%DB%8C%D9%86; IPA: romanisation badiyen with the row's a=æ in the b- infinitive (بخردن /bæxeɾden/)
+    fax: ["vel", "bel"],  // English Wiktionary, Fala entry vel "vel (Fala) verb: to see. /ˈbel/" https://en.wiktionary.org/wiki/vel; IPA: Wiktionary IPA; -el infinitive as in the row (cumel /kuˈmel/)
+    shi: ["ⵥⵔ", "zˤr"],  // English Wiktionary, Tashelhit entry ẓr "ẓr verb: to see, to look at (forms ẓrra, iẓri). /zˤrˤ/, /zˤr/" https://en.wiktionary.org/wiki/%E1%BA%93r; IPA: Wiktionary IPA; written in Neo-Tifinagh (ẓ=ⵥ, ṛ=ⵕ), bare stem as in the row (ⵛⵛ /ʃː/) [verifier: Confirmed: ẓr 'to see, to look at'. The headword is spelled ẓr, which is ⵥⵔ in Neo-Tifinagh, not ⵥⵕ. The pronunciation line lists both ẓṛ and ẓr. The plain /zˤr]
+    uby: ["bja", "bja"],  // English Wiktionary, Ubykh entry биа "биа (bja) verb: to see. [bja]" https://en.wiktionary.org/wiki/%D0%B1%D0%B8%D0%B0; IPA: Wiktionary IPA; the row uses Latin transcription
+    slr: ["görğüsi", "kørɣysi"],  // English Wiktionary, Salar entry görğüsi "görğüsi verb: to see (görer, görci). /korʁusɨ/, /kørɣysi/" https://en.wiktionary.org/wiki/g%C3%B6r%C4%9F%C3%BCsi; IPA: Wiktionary IPA; the front-vowel variant fits the row's -güsi verbs (yiğüsi /jiɣysi/)
   }
 };

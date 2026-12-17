@@ -770,6 +770,13 @@ WORDS.friday = {
     mkz: "count",
     alq: "unknown",
     vai: "assembly",
+    kbp: "plain",
+    bru: "count",
+    shy: "plain",
+    ses: "assembly",
+    bci: "plain",
+    zdj: "assembly",
+    pcd: "venus",
   },
   routes: {
     goddess: {"color":"#db2777","emoji":"👸","en":"the day of Frigg (Friday, Freitag, fredag)","ja":"女神フリッグの日（Friday, Freitag, fredag）","ko":"여신 프리그의 날 (Friday, Freitag, fredag)","zh":"女神弗丽嘉之日（Friday、Freitag、fredag）","yue":"女神弗麗嘉嘅日（Friday、Freitag、fredag）","vi":"ngày của nữ thần Frigg (Friday, Freitag, fredag)","th":"วันของเทพีฟริกก์ (Friday, Freitag, fredag)","id":"hari Dewi Frigg (Friday, Freitag, fredag)","hi":"देवी फ़्रिग का दिन (Friday, Freitag, fredag)","de":"Tag der Frigg (Friday, Freitag, fredag)","fr":"jour de Frigg (Friday, Freitag, fredag)","it":"giorno di Frigg (Friday, Freitag, fredag)","es":"día de Frigg (Friday, Freitag, fredag)","pt":"dia de Frigg (Friday, Freitag, fredag)","ru":"день Фригг (Friday, Freitag, fredag)","uk":"день Фріґґ (Friday, Freitag, fredag)","ar":"يوم فريغ (Friday, Freitag, fredag)","he":"יומה של פריג (Friday, Freitag, fredag)","sw":"siku ya Frigg (Friday, Freitag, fredag)"},
@@ -1479,5 +1486,12 @@ WORDS.friday = {
     mkz: ["watu-sesta", "watu sesta"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     alq: ["chìbayàtigo-gìjigad", "tʃiːbajaːtiɡoɡiːʒiɡad"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     vai: ["ꕉꔤꕀꕮ", "aidʒima"],  // CLDR common/main/vai.xml (+ vai_Latn.xml) https://github.com/unicode-org/cldr/blob/main/common/main/vai.xml; en.wiktiona.
+    kbp: ["Kemeɣa wiye", "kemeɣa wije"],  // SIL Webonary, Dictionnaire kabiye–français (kemeɣa 'vendredi'; example 'Kpaɣnɩ Hodo wiye nɛ pɩsɩɩnɩ Kemeɣa wiye' = de lundi à vendredi) "kemeɣa kemeɣsi [ kemeɣ́a, kemeɣ́si ] n.kA, sI • vendredi (le jour néfaste de la semaine) n.m." https://www.webonary.work/kabiye/?s=vendredi; IPA: regular orthography; tones left out as in the row [verifier: The headword kemeɣa 'vendredi' is confirmed. But the row writes weekdays as 'Hodo wiye' /hodo wije (monday), and the dictionary's own example gives 'Kemeɣa wiye]
+    bru: ["thưq thráuq", "tʰɨːʔ tʰrawʔ"],  // SIL Webonary, Bru (Eastern Bru) dictionary "thưq thráuq ທື້ອ໌ ເທຣົາອ໌ tʰɨːʔ tʰrawʔ NP Friday thứ sáu ວັນສຸກ" https://www.webonary.work/bru/?s=Friday; IPA: the dictionary's own phonemic transcription
+    shy: ["sam", "sam"],  // fr.wiktionary, sam (Chaoui) "sam : Vendredi. Prononciation Algérie (Batna)" https://fr.wiktionary.org/wiki/sam; IPA: regular orthography
+    ses: ["alzuma", "alzuma"],  // fr.wiktionary, alzuma (Songhaï koyraboro senni) "alzuma, nom : Vendredi. Étymologie : Mot arabe." https://fr.wiktionary.org/wiki/alzuma; IPA: regular orthography
+    bci: ["ya", "ja"],  // fr.wiktionary, ya (Baoulé) "ya, nom : Vendredi. ; mal" https://fr.wiktionary.org/wiki/ya; IPA: orthography y=/j/
+    zdj: ["djumwa", "dʒumwa"],  // fr.wiktionary, djumwa (Shingazidja) "djumwa, nom : Vendredi." https://fr.wiktionary.org/wiki/djumwa; IPA: orthography dj=/dʒ/, as in the row (madji /madʒi)
+    pcd: ["vérdi", "veʁdi"],  // fr.wiktionary, vérdi (Picard), also given in the Picard translation of fr.wiktionary vendredi "vérdi, nom : Vendredi." https://fr.wiktionary.org/wiki/v%C3%A9rdi; IPA: no IPA in the entry; read from regular Picard orthography (é=/e/, r=/ʁ/), as the row does (mère /mɛʁ)
   },
 };

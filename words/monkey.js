@@ -806,6 +806,8 @@ WORDS.monkey = {
     csb: "ape",
     hsn_hy: "hou",
     yue_dg: "plain",
+    myp: "plain",
+    shy: "plain",
   },
   routes: {
     maymun: {"color":"#059669","emoji":"🌙","en":"from Arabic maymūn (maymun, majom, mono)","ja":"アラビア語 maymūn から (maymun, majom, mono)","ko":"아랍어 maymūn에서 (maymun, majom, mono)","zh":"来自阿拉伯语 maymūn (maymun, majom, mono)","yue":"嚟自阿拉伯語 maymūn (maymun, majom, mono)","vi":"từ tiếng Ả Rập maymūn (maymun, majom, mono)","th":"จากภาษาอาหรับ maymūn (maymun, majom, mono)","id":"dari maymūn Arab (maymun, majom, mono)","hi":"अरबी maymūn से (maymun, majom, mono)","de":"aus arabisch maymūn (maymun, majom, mono)","fr":"de l'arabe maymūn (maymun, majom, mono)","it":"dall'arabo maymūn (maymun, majom, mono)","es":"del árabe maymūn (maymun, majom, mono)","pt":"do árabe maymūn (maymun, majom, mono)","ru":"от арабского maymūn (maymun, majom, mono)","uk":"від арабського maymūn (maymun, majom, mono)","ar":"من العربية مَيْمُون (maymun, majom, mono)","he":"מהערבית maymūn (maymun, majom, mono)","sw":"kutoka Kiarabu maymūn (maymun, majom, mono)"},
@@ -1567,5 +1569,7 @@ WORDS.monkey = {
     csb: ["môłpa", "ˈmɞwpa"],  // pl.wiktionary môłpa (język kaszubski), citing Drzeżdżon & Schramke, Słowniczek polsko-kaszubski (Gdynia 2003-2012) "môłpa (język kaszubski) rzeczownik, rodzaj żeński (1.1) zool. małpa" https://pl.wiktionary.org/wiki/môłpa; IPA: regular Kashubian spelling as row (ô = ɞ: ptôch ptɞx, czôrny ˈtʃɞrni; ł = w: słuńce ˈswuɲtsɛ)
     hsn_hy: ["猴子", "xəu˩˩˨ tsɿ"],  // English Wiktionary 猴子: Hengyang hou2 zr /xɘu̯¹¹ t͡sɹ̩³/; 猴子 dialect table (on 馬騮) Hengyang 猴子 "Xiang (Hengyang) Wiktionary: hou2 zr Sinological IPA /xɘu̯¹¹ t͡sɹ̩³/; Dialectal synonyms ... Hengyang 猴子" https://en.wiktionary.org/wiki/%E7%8C%B4%E5%AD%90; IPA: Wiktionary Hengyang word IPA /xɘu̯¹¹ t͡sɹ̩³/, written in the row's symbols (əu as in 狗 kəu; toneless tsɿ suffix) [verifier: The word is confirmed. Tone 2 is written in the row's value ˩˩˨. Toneless tsɿ follows the row (星子 ɕin˦˦˥ tsɿ).]
     yue_dg: ["马骝", "ma˧˦ ŋau˥˥"],  // English Wiktionary 馬騮: Dongguan maa5 ngaau4-0 /ma¹³ ŋau²¹⁻⁵⁵/; 猴子 dialect table Dongguan 馬騮 "(Dongguan, Guancheng) Jyutping++: maa5 ngaau4-0 Sinological IPA /ma¹³ ŋau²¹⁻⁵⁵/; Dialectal synonyms of 猴子 ... Dongguan 馬騮" https://en.wiktionary.org/wiki/%E9%A6%AC%E9%A8%AE; IPA: Wiktionary Dongguan IPA /ma¹³ ŋau²¹⁻⁵⁵/, giving the surface (changed) tone ˥˥ on the second syllable [verifier: The word is confirmed. The yue_dg row writes tone 5 as ˧˦, not ˩˧ (马 horse ma˧˦, 雨 jy˧˦, 耳 ŋɐi˧˦, 眼 ŋɛŋ˧˦), so 马 is ma˧˦. The changed tone ˥˥ on 骝 is kept.]
+    myp: ["kóxoí", "kóʔoí"],  // Everett 1983, A língua pirahã e a teoria da sintaxe, Apêndice I p.353 (ANIMAIS); fr.wiktionary kóxoí "ANIMAIS ... macaco — kóxoí" https://daneverettbooks.com//wp-content/uploads/2014/04/everett_90_A-Lingua-Pirah.pdf; IPA: Row orthography rule x→ʔ, tone accents kept (baíxi /baíʔi)
+    shy: ["cadi", "ʃadi"],  // fr.wiktionary cadi (chaoui; forms شادي / ⵛⴰⴷⵉ), Lingua Libre recording "cadi — nom — Singe. (ber-formes: شادي, cadi, ⵛⴰⴷⵉ)" https://fr.wiktionary.org/wiki/cadi; IPA: Row rule c→ʃ (cek /ʃək)
   },
 };

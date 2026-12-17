@@ -763,6 +763,8 @@ WORDS.saturday = {
     tpn: "sabbath",
     oar: "sabbath",
     myz: "sabbath",
+    iu: "other",
+    bla: "plain",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1468,5 +1470,7 @@ WORDS.saturday = {
     tpn: ["sabaru", "saβaˈɾu"],  // en.wiktionary sabaru (Old Tupi), via kaikki.org Old Tupi extract "sabaru [sa.β̞aˈɾu] — Saturday. Borrowed from Portuguese sábado" https://en.wiktionary.org/wiki/sabaru; IPA: Wiktionary transcription [sa.β̞aˈɾu] written as β, as in the row's oby oˈβɨ
     oar: ["שבה", "ʃabbaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma šbh, šbtˀ N "šbh, šbtˀ (šabbā [šubbā], šabbəṯā) n.f. sabbath; week. 1 sabbath, Common Aramaic ... TAD D7.16 2 ערקי אלפא מחר בשבה : meet the boat tomorrow on the sabbath" https://cal.huc.edu/oneentry.php?lemma=%24bh%20N&cits=all; IPA: CAL vocalises the absolute as šabbā. This is the Official Aramaic spelling שבה in an Elephantine ostracon (TAD), the same kind of evidence the row already uses (פרי, יקיר, בעל from TAD). š→ʃ.
     myz: ["ࡔࡀࡐࡕࡀ", "ʃapta"],  // Comprehensive Aramaic Lexicon (CAL), lemma šbh, šbtˀ N, Mandaic citation (Rahmi 149.173:12) "Rahmi 149.173:12 bšapta abda ˁbidata ubhabšaba naṭra ˁda : she does her chores on the Sabbath, and on Sunday stays her hand" https://cal.huc.edu/oneentry.php?lemma=%24bh%20N&cits=all; IPA: CAL gives the Mandaic transliteration šapta, which sits next to habšaba 'Sunday' as a day name. It is written letter by letter in Mandaic script, š-a-p-t-a = ࡔࡀࡐࡕࡀ, the way the row writes tirba ࡕࡉࡓࡁࡀ and akal ࡀࡊࡀࡋ. š→ʃ as in the row's ʃta.
+    iu: ["ᓯᕙᑖᖅᕕᒃ", "sivataːqvik"],  // Kenn Harper, 'Sivataaqvik — Biscuit Day', Nunatsiaq News (Taissumani column) "siva + taaq ... + vik ... becomes "sivataaqvik" – the time when you get your biscuits. Today in most Baffin communities the word "Sivataaqvik" still means Saturday." https://nunatsiaq.com/stories/article/Sivataaqvik_/; IPA: Romanised sivataaqvik read regularly (aa = aː); syllabics written from the source romanisation (ICC calendar spells Sivataarvik)
+    bla: ["toʼtohtáátoyiiksistsiko", "toʔtoxtáːtojiːksistsiko"],  // en.wiktionary 'Saturday' translation table "* Blackfoot: {{t|bla|to'tohtáátoyiiksistsiko}}" https://en.wiktionary.org/wiki/Saturday; IPA: Row's Blackfoot convention: ' = ʔ (yoʼkaa /joʔkaː), h = x (aohkíí /aoxkíː), double vowel long, y = j
   },
 };

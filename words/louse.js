@@ -748,6 +748,14 @@ WORDS.louse = {
     zh_sc: "srik",
     ia: "pediculus",
     jbo: "plain",
+    shi: "plain",
+    ses: "plain",
+    myp: "plain",
+    atj: "plain",
+    vls: "lus",
+    cic: "plain",
+    ik: "plain",
+    ngu: "ati",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1458,5 +1466,13 @@ WORDS.louse = {
     zh_sc: ["虱子", "sɛ˨˩ tsɹ̩˥˧"],  // en.wiktionary 蝨子 / 虱子 (Sichuanese, Chengdu) "louse … (Chengdu) Sichuanese Pinyin: se2 zi3 … Sinological IPA: /sɛ²¹ t͡sɹ̩⁵³/" https://en.wiktionary.org/wiki/蝨子; IPA: Wiktionary Chengdu IPA in the row's notation (肚子 tu˨˩˧ tsɹ̩˥˧, 黑 xɛ˨˩)
     ia: ["pediculo", "peˈdikulo"],  // en.wiktionary pediculo (Interlingua) "Interlingua Noun pediculo (plural pediculos) louse" https://en.wiktionary.org/wiki/pediculo; IPA: Interlingua spelling rule: the suffix -ulo is unstressed, so stress falls on the syllable before it (Latin pedīculus); row style foco ˈfoko
     jbo: ["civla", "ˈʃivla"],  // jbovlaste (Lojban dictionary), gismu civla "civla type gismu … x1 is a louse/flea [blood-sucking arthropod] of species/breed x2, parasitic on x3" https://jbovlaste.lojban.org/dict/civla; IPA: regular Lojban spelling: c = ʃ, stress on the penultimate (row djacu ˈdʒaʃu)
+    shi: ["ⵜⵉⵍⴽⵉⵜ", "tilkit"],  // fr.wiktionary ⵜⵉⵍⴽⵉⵜ (Chleuh) + en.wiktionary tilkit (Tashelhit) "ⵜⵉⵍⴽⵉⵜ, tilkit, f. — Pou. / en: tilkit — louse /tilkit/" https://fr.wiktionary.org/wiki/ⵜⵉⵍⴽⵉⵜ; IPA: en.wiktionary IPA /tilkit/
+    ses: ["gani", "ɡani"],  // fr.wiktionary gani (Songhaï koyraboro senni, second homonym); fr 'pou' translations "gani — Pou. [Catégorie: Insectes en songhaï koyraboro senni]" https://fr.wiktionary.org/wiki/gani; IPA: row g = ɡ
+    myp: ["tihíihi", "tihíihi"],  // fr.wiktionary tihíihi (Pirahã); fr 'pou' translations "tihíihi — (Insectes) Pou." https://fr.wiktionary.org/wiki/tihíihi; IPA: row convention: surface = IPA except x = ʔ
+    atj: ["iko", "iko"],  // fr.wiktionary iko (Atikamekw); fr 'pou' translations "iko — (Zoologie) Pou." https://fr.wiktionary.org/wiki/iko; IPA: regular row orthography
+    vls: ["luus", "lyːs"],  // fr.wiktionary luus (Flamand occidental, Ostende), citing Hergé, D’aveteurn van Kuiftsje (2015) "luus — (Ostende) (Insectes) Pou." https://fr.wiktionary.org/wiki/luus; IPA: row orthography: uu = yː (wuuf /wyːf)
+    cic: ["issap", "isːap"],  // en.wiktionary issap (Chickasaw) "issap — louse. IPA /is.sap/" https://en.wiktionary.org/wiki/issap; IPA: en.wiktionary IPA, geminate written ː per row (ittiʼ /itːiʔ)
+    ik: ["kumak", "kumak"],  // en.wiktionary kumak (Inupiaq) "kumak (dual kumaak, pl. kumaich) — louse" https://en.wiktionary.org/wiki/kumak; IPA: regular Inupiaq orthography (surface = IPA, as imiq /imiq)
+    ngu: ["atintli", "atintɬi"],  // fr.wiktionary atintli (Nahuatl du Guerrero); fr 'pou' translations "atintli — Pou." https://fr.wiktionary.org/wiki/atintli; IPA: row: tl = tɬ (metztli /metstɬi)
   },
 };

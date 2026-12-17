@@ -637,6 +637,11 @@ WORDS.sand = {
     nan_ph: "sha",
     ar_ps: "raml",
     ar_jo: "raml",
+    ik: "plain",
+    ses: "plain",
+    dlg: "kum",
+    kim: "kum",
+    cjs: "kum",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1247,5 +1252,10 @@ WORDS.sand = {
     nan_ph: ["沙", "sua˧˧"],  // Wiktionary dial-syn 沙子 (Manila (Hokkien) 沙) + en.wiktionary 沙 Hokkien zh-pron (Quanzhou) "dial-syn: Manila (Hokkien) 沙; 沙 Hokkien soa — Sinological IPA (Quanzhou) /sua³³/" https://en.wiktionary.org/wiki/沙; IPA: Quanzhou reading, which the row follows (row 汝 li˥˥˦ = Quanzhou tone); no Philippines-labelled IPA on the page, so this rests on the Quanzhou reading
     ar_ps: ["رمل", "raml"],  // en.wiktionary رمل, South Levantine Arabic section (audio Ramallah) "South Levantine Arabic … Inherited from Arabic رَمْل (raml). IPA: /raml/, [ˈra.m(ɪ)l]; Audio (Ramallah); Noun رمل (raml) m — sand" https://en.wiktionary.org/wiki/رمل; IPA: Wiktionary South Levantine phonemic IPA
     ar_jo: ["رمل", "raml"],  // en.wiktionary رمل, South Levantine Arabic section (South Levantine = Jordan/Palestine) "South Levantine Arabic … IPA: /raml/, [ˈra.m(ɪ)l]; Noun رمل (raml) m — sand" https://en.wiktionary.org/wiki/رمل; IPA: Wiktionary South Levantine phonemic IPA
+    ik: ["qavia", "qavia"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "qavia n. sand (small, loose grains of disintegrated rock). Syn: qaviaq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule
+    ses: ["labutaasi", "labutaːsi"],  // French Wiktionary (kaikki fr dump), entry labutaasi "labutaasi (nom) — Sable." https://fr.wiktionary.org/wiki/labutaasi; IPA: row orthography rule aa=aː
+    dlg: ["кумак", "kumak"],  // French Wiktionary, entry кумак (dolgane), ref. Barbolina 2003 "кумак — Sable. Apparenté au turc kum (sable)." IPA: row Cyrillic transliteration rule as
+    kim: ["һум", "hum"],  // French Wiktionary, entry һум (tofalar) "һум — Sable." IPA: row rule
+    cjs: ["қум", "qum"],  // Russian Wiktionary (kaikki ru dump), Shor entry қум "қум — песок (also қумақ — песок)" IPA: row rule
   }
 };

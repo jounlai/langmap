@@ -558,6 +558,18 @@ WORDS.knee = {
     ia: "genu",
     bxr: "ebudug",
     el_kath: "gonu",
+    dsh: "plain",
+    maw: "plain",
+    nxq: "plain",
+    pcc: "plain",
+    kbp: "plain",
+    ake: "plain",
+    com: "plain",
+    ybe: "tir",
+    szy: "tudus",
+    shi: "plain",
+    otk: "tir",
+    xkz: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1081,5 +1093,17 @@ WORDS.knee = {
     ia: ["genu", "ˈɡenu"],  // Interlingua-English Dictionary (IALA/Gode 1951), archive.org scan "genu n knee" https://archive.org/details/interlingua-english-dictionary; IPA: IED pronunciation table: 'g like g in good'. Stress falls on the vowel before the last consonant (IED rule), giving ˈge-; the row likewise writes rege /ˈreɡe/
     bxr: ["үбдэг", "ybdek"],  // ru.wiktionary үбдэг (бурятский) "Значение: # (анат.) колено" IPA: Row orthography: (дүүрэн /dyːreŋ/), (хэбтэхэ /xebtexe/), word-final (хоног /xɔnɔk/)
     el_kath: ["γόνυ", "ˈɣoni"],  // English Wiktionary, γόνυ, Greek section (archaic/learned form) "Greek ... Alternative forms γόνατο ( standard form ) ... IPA ( key ) : /ˈɣoni/ ... Noun γόνυ • ( góny ) n ( plural γόνατα ) ( archaic , expression ) knee" https://en.wiktionary.org/wiki/γόνυ; IPA: Wiktionary Modern Greek IPA for the learned form that Katharevousa keeps. It follows the row's pattern of ancient-form surfaces with modern pronunciation (χείρ çir, κεφαλή cefaˈli)
+    dsh: ["kur", "kur"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "kúr N knee goti M SG 1 Pl kurro" https://www.webonary.work/daasanach/?s=knee&search=Search; IPA: regular orthography; the row leaves tone unmarked
+    maw: ["dunni", "dunːi"],  // Mampruli Dictionary (GILLBT/SIL, Webonary) "dunni 1 ... n knee Sakpigri deaai daŋŋa ka dunni lu wɔbri." https://www.webonary.work/mampruli/?s=knee&search=Search; IPA: regular orthography (row jalli /dʒalli/) [verifier: Confirmed: 'dunni n knee'. The row always writes nn as nː (zilinni /zilinːi/, binni /binːi/, kawanni /kawanːi/), so the IPA becomes dunːi.]
+    nxq: ["bbaigvq dvllv", "ba˧kv̩˨˩tv̩˥lv̩˧"],  // Naxi–Chinese–English Dictionary 纳西汉英词典 (SIL, Webonary) "bbaigvq dvllv ba³³kv̩²¹ tv̩⁵⁵lv̩³³ DYZ 名 n 膝盖 knee" https://www.webonary.work/naxi/?s=knee&search=Search; IPA: dictionary IPA for the Dayanzhen (Lijiang) variety; tone numbers turned into the row's tone letters
+    pcc: ["jauchoos", "tɕɐu˥˧xoː˧˥"],  // Luodian Bouyei Dictionary (SIL, Webonary) "jauchoos n Knee." https://www.webonary.work/bouyei/?s=knee&search=Search; IPA: Bouyei orthography read with the row's own values: jauc = tɕɐu˥˧ (row 'head'), h=x, oo=oː, final -s = ˧˥ (row bas /pa˧˥/)
+    kbp: ["nʋmbɔɖɛ", "nʊmbɔɖɛ"],  // Dictionnaire kabiye (SIL, Webonary) "nʋmbɔɖɛ nʋmbɔla [ nʋmbɔɖɛ, nʋmbɔla ] • genou n.m." https://www.webonary.work/kabiye/?s=genou&search=Search; IPA: regular orthography, with the row's ʋ=ʊ (tɛʋ /tɛʊ/)
+    ake: ["eseʼmu", "eseʔmu"],  // Akawaio-English Dictionary (Stegeman et al., Webonary) "eseꞌmu ₁ ( poss : ɨeseꞌmu ) n knee" https://www.webonary.work/akawaio/?s=knee&search=Search; IPA: regular orthography ꞌ=ʔ, written ʼ as in the row (aʼsetun /aʔsetun/)
+    com: ["tanapʉ", "tanapɨ"],  // Comanche Dictionary (Webonary) "tanapʉ̠ knee ... tanakue kneecap" https://www.webonary.work/comanche/?s=knee&search=Search; IPA: regular orthography ʉ=ɨ; the row leaves the devoicing underline unmarked (sonipʉ /sonipɨ/)
+    ybe: ["tïz", "tɯz"],  // Western Yugur Dictionary (SIL, Webonary) "dəz 'dɯz 1 noun knee 膝盖 2.1.6 Bone, joint" https://www.webonary.work/westernyugur/?s=%E8%86%9D%E7%9B%96&search=Search; IPA: dictionary IPA dɯz; ɯ written ï as in the row (tïs /tɯs/) [verifier: Confirmed: "dəz 'dɯz noun knee 膝盖". The row turns the dictionary's d into t: dictionary dəs 'dɯs 'tooth' is row tïs /tɯs/. So the cell is tïz /tɯz/, not dïz.]
+    szy: ["tusuz", "tusuz"],  // English Wiktionary, Sakizaya entry tusuz "tusuz noun: knee. From Proto-Austronesian *tuduS. /tu.ˈsuz/" https://en.wiktionary.org/wiki/tusuz; IPA: Wiktionary IPA /tu.ˈsuz/ (the row marks no stress)
+    shi: ["ⴰⴼⵓⴷ", "afud"],  // English Wiktionary, Tashelhit entry afud "afud noun: knee; knee height (plural ifaddn). /afud/" https://en.wiktionary.org/wiki/afud; IPA: Wiktionary IPA; Latin spelling written letter for letter in the row's Neo-Tifinagh
+    otk: ["𐱅𐰃𐰔", "tiz"],  // English Wiktionary, Old Turkic entry 𐱅𐰃𐰔 "𐱅𐰃𐰔 (tiz) noun: knee" https://en.wiktionary.org/wiki/%F0%90%B1%85%F0%90%B0%83%F0%90%B0%94; IPA: transliteration tiz read like the row's other runic forms (𐰚𐰕 /køz/)
+    xkz: ["puskum", "puskum"],  // English Wiktionary, Kurtöp entry པུས་ཀུམ "པུས་ཀུམ (puskum) noun: knee. [pús.kum]" https://en.wiktionary.org/wiki/%E0%BD%94%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%80%E0%BD%B4%E0%BD%98; IPA: Wiktionary IPA [pús.kum], without tone as in the row's romanised Latin style (khwe /kʰwe/)
   }
 };

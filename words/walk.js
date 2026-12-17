@@ -520,6 +520,8 @@ WORDS.walk = {
     xh: "plain",
     hsn_hy: "zou",
     th_isan: "plain",
+    nxq: "plain",
+    com: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1010,5 +1012,7 @@ WORDS.walk = {
     xh: ["ukuhamba", "ukuhaːmba"],  // en.wiktionary hamba (Xhosa -hámba) "Xhosa -hámba — to go, to walk, to move; to travel" https://en.wiktionary.org/wiki/hamba; IPA: regular Xhosa orthography, infinitive uku- as row ukusela/ukulala [verifier: en.wiktionary Xhosa -hámba 'to go, to walk' confirmed, but the xh row marks penultimate vowel length (ukutya ukuːca, ukufa ukuːfa, amanzi amaːnzi, isibindi isiɓ]
     hsn_hy: ["走", "tsɘu̯˧˧"],  // English Wiktionary, 走: zh-pron Xiang Hengyang and Dialectal synonyms of 走 (to walk) "Hengyang Xiang: /t͡sɘu̯³³/; dial-syn (to walk), Xiang: Changsha 走, Shuangfeng 行, Hengyang 走" https://en.wiktionary.org/wiki/走; IPA: Wiktionary Hengyang Sinological IPA; the shangsheng ˧˧ matches the row's 水 ɕy˧˧ and 火 xo˧˧
     th_isan: ["ย่าง", "ɲaːŋ˦"],  // English Wiktionary, ย่าง, Isan section "Isan — from Proto-Southwestern Tai *ɲaːŋᴮ² 'to step'; verb: to walk" https://en.wiktionary.org/wiki/ย่าง; IPA: Regular Isan rule the row already uses: a low-class syllable with mai ek gets ˦ (แม่ mɛː˦, พ่อ pʰɔː˦), and Isan ย is ɲ (row: ย่า ɲaː˦)
+    nxq: ["jji", "dʑi˧"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "jji 1 dʑi³³ ... 动 vi 1 走 to walk, to travel" https://www.webonary.work/naxi/?s=walk&search=Search; IPA: dictionary IPA dʑi³³ (COM standard)
+    com: ["miarʉ", "miaɾɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "miarʉ / miarʉ̠ go, walk" https://www.webonary.work/comanche/?s=walk&search=Search; IPA: row rule: r=ɾ, ʉ=ɨ; same -rʉ verb form as eat tʉhkarʉ
   }
 };

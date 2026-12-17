@@ -590,6 +590,12 @@ WORDS.long = {
     jbo: "plain",
     hsn_hy: "chang",
     it_dan: "dlongh",
+    dlg: "urin",
+    ksh: "dlongh",
+    bbl: "plain",
+    slr: "urin",
+    tyz: "plain",
+    blc: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1154,5 +1160,11 @@ WORDS.long = {
     jbo: ["clani", "ˈʃlani"],  // jbovlaste (official Lojban dictionary), gismu clani "x1 is long in dimension/direction x2 (default longest dimension) by measurement standard x3. — long" https://jbovlaste.lojban.org/dict/clani; IPA: Lojban spelling is fully regular: c = /ʃ/, stress on the penultimate syllable (culno /ˈʃulno/)
     hsn_hy: ["长", "tɕian˩˩˨"],  // English Wiktionary 長 (Pronunciation 1 'long'), Hengyang jian2 /t͡ɕi̯an¹¹/ "長 long (of distance) ... (Hengyang) Wiktionary: jian2 Sinological IPA /t͡ɕi̯an¹¹/" https://en.wiktionary.org/wiki/%E9%95%B7; IPA: Wiktionary Hengyang IPA /t͡ɕi̯an¹¹/, written in the row's segment style (tɕ, ian). The row's other yangping cells use ˩˩˨ [verifier: The word is confirmed. Tone 2 is written in the row's value ˩˩˨ (same tone category as Wiktionary's 11).]
     it_dan: ["lungo", "ˈluŋɡo"],  // Dante, Inferno I 63 (Project Gutenberg #1012) "chi per lungo silenzio parea fioco." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography
+    dlg: ["уһун", "uhun"],  // English Wiktionary, Dolgan 'уһун' (Etymology 1) "Dolgan уһун (uhun) — adj. long, tall, high; from Proto-Turkic *uŕïn" IPA: regular Dolgan Cyrillic
+    ksh: ["lank", "laŋk"],  // English Wiktionary, Central Franconian 'lank' (Kölsch declension template gmw-cfr-decl-adj-ksh2) "lank /laŋk/ — long (masc. lange, fem. lang, comp. länger)" https://en.wiktionary.org/wiki/lank; IPA: Wiktionary IPA
+    bbl: ["დახხეჼ", "daxːẽ"],  // English Wiktionary 'დახხეჼ' (IPA /ˈdaxːen/; Kakashvili 2022 p.19) "დ-ახხეჼ (d-axxẽ) /ˈdaxːẽ/ — long; from Proto-Nakh *dHaaxeᶰ" https://en.wiktionary.org/wiki/დახხეჼ; IPA: Wiktionary IPA [verifier: Word confirmed: en.wiktionary დახხეჼ, Bats adjective 'long' (Kakashvili 2022 p.19). The drafted IPA ˈdaxːẽ is not what the source gives: the source has /ˈdaxːen]
+    slr: ["uzın", "uzɨn"],  // English Wiktionary (kaikki.org Salar dump), 'uzın' "uzın /uzɨn/ (Hualong, Xunhua) — long (physical); from Proto-Turkic *uŕïn" https://en.wiktionary.org/wiki/uzın; IPA: Wiktionary IPA
+    tyz: ["cẳng", "kaŋ˨˩˧"],  // English Wiktionary (kaikki.org Tày dump), 'cẳng' "cẳng [kaŋ˨˩˧] (Thạch An – Tràng Định) — adj. long" https://en.wiktionary.org/wiki/cẳng; IPA: Wiktionary IPA
+    blc: ["tsakw", "tsakʷ"],  // English Wiktionary (kaikki.org Nuxalk dump), 'tsakw' "tsakw /t͡sakʷ/ — adj. long" https://en.wiktionary.org/wiki/tsakw; IPA: Wiktionary IPA (bare affricate per row convention)
   }
 };

@@ -677,6 +677,10 @@ WORDS.who = {
     yue_ts: "shui",
     yue_nn: "plain",
     xag: "plain",
+    ksh: "kwis",
+    szy: "ima",
+    ik: "plain",
+    iu: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1320,5 +1324,9 @@ WORDS.who = {
     yue_ts: ["阿谁", "ʔa˧˧ sui˨˨"],  // en.wiktionary 阿誰 zh-pron (Taishanese, Taicheng) + dial-syn 誰 (Taishan 阿誰) "(Taishanese, Taicheng) Sinological IPA /a³³ sui²²⁻²²⁵/; dial-syn Taishan 阿誰" https://en.wiktionary.org/wiki/阿誰; IPA: Wiktionary Taicheng IPA, citation tone (changed tone 225 not written) [verifier: Wiktionary 阿誰 Taicheng /a³³ sui²²⁻²²⁵/ ('who', Cantonese), and dial-syn 誰 has Taishan 阿誰. The word is confirmed, but the row writes the zero-initial 阿 with a gl]
     yue_nn: ["边个", "pin˥˥ kɔ˧˧"],  // Wiktionary dial-syn 誰 (Cantonese, Nanning 邊個) + MCPDict 南寧白話單字讀音表 "dial-syn: Nanning 邊個; MCPDict 南寧白話: 邊 pin55 旁邊，邊緣; 個 kɔ33 一個，個人" https://en.wiktionary.org/wiki/誰; IPA: MCPDict Nanning Cantonese readings
     xag: ["hašu", "haʃu"],  // Gippert & Schulze, 'The Language of the Caucasian Albanians', in Gippert & Dum-Tragut (eds.), Caucasian Albania: An International Handbook (De Gruyter 2023, open access), §3.3.4 "The two referential interrogative pronouns are ha-š(ow) 'who' (erg. ha-še; probably < ha- + išow / iše 'man') and ya 'what' ... ha-šow 'who' (< *ha-išow 'what a man'?) ~ [Udi] šu 'id.'" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Gippert's transliteration with ow = /u/, š = /ʃ/; the row writes ow as u (e.g. eat=uk- from owk-esown, fish šu /ʃu)
+    ksh: ["wä", "ʋɛː"],  // English Wiktionary, Central Franconian 'wä' "wä /ʋɛː/ — (interrogative) who, whom; proverb 'wä de Musik bestellt, dä bestemmp, wat se spillt'" https://en.wiktionary.org/wiki/wä; IPA: Wiktionary IPA
+    szy: ["cima", "tsima"],  // English Wiktionary (kaikki.org Sakizaya dump), 'cima' "cima /t͡si.ˈma/ [t͡ɕi.ˈma] — pron. who" https://en.wiktionary.org/wiki/cima; IPA: Wiktionary phonemic IPA, dots/stress removed and bare affricate as in row
+    ik: ["kiña", "kiɲa"],  // English Wiktionary (kaikki.org Inupiaq dump), 'kiña' "kiña (dual kisuk, plural kisut) — who" https://en.wiktionary.org/wiki/kiña; IPA: regular Iñupiaq orthography (ñ=ɲ)
+    iu: ["ᑭᓇ", "kina"],  // English Wiktionary (kaikki.org Inuktitut dump), 'ᑭᓇ' "ᑭᓇ (Latin kina) — who (in a question)" https://en.wiktionary.org/wiki/ᑭᓇ; IPA: regular syllabics/Latin orthography
   }
 };

@@ -618,6 +618,14 @@ WORDS.neck = {
     av: "plain",
     nan_xm: "plain",
     nan_zz: "plain",
+    shi: "plain",
+    syl: "plain",
+    blc: "plain",
+    fax: "plain",
+    cjs: "boyin",
+    dlg: "boyin",
+    zdj: "kingo",
+    swb: "kingo",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1212,5 +1220,13 @@ WORDS.neck = {
     av: ["габур", "ɡabur"],  // en.wiktionary габур (Avar); ru.wiktionary 'шея' translations "Akin to Andi гару. Noun: # neck; шея: IPA: Regular Avar Cyrillic orthography
     nan_xm: ["頷頸", "am˨˨ kun˥˧"],  // English Wiktionary, 頷頸 (Hokkien), zh-pron and Dialectal synonyms of 脖子 "頷頸 ām-kún 'neck' (Hokkien); Xiamen and Zhangzhou: /am²²⁻²¹ kun⁵³/; dial-syn: Southern Min Xiamen 頷頸" https://en.wiktionary.org/wiki/頷頸; IPA: Wiktionary Sinological IPA for Xiamen, written with citation tones only (sandhi 22-21 dropped), the same way the row writes 老母 /lau˨˨ bu˥˧/
     nan_zz: ["頷頸", "am˨˨ kun˥˧"],  // English Wiktionary, 頷頸 (Hokkien), zh-pron and Dialectal synonyms of 脖子 "Xiamen and Zhangzhou: /am²²⁻²¹ kun⁵³/; dial-syn: Southern Min Zhangzhou 頷頸" https://en.wiktionary.org/wiki/頷頸; IPA: Wiktionary Sinological IPA for Zhangzhou, citation tones as in the row's 老母 /lau˨˨ bo˥˧/
+    shi: ["ⴰⴳⵔⴹ", "aɡrdˤ"],  // en.wiktionary 'agrḍ' (Tashelhit) "agrḍ ... neck, throat; 'We call the neck what's between the trunk and the head.'" https://en.wiktionary.org/wiki/agr%E1%B8%8D; IPA: ḍ = dˤ, as the row writes ⴰⴹⵓ /adˤu
+    syl: ["গলা", "ɡɔla"],  // en.wiktionary Sylheti ꠉꠟꠣ, rewritten in the row's Bengali script "ꠉꠟꠣ ... neck; /ɡɔla/" https://en.wiktionary.org/wiki/%EA%A0%89%EA%A0%9F%EA%A0%A3; IPA: Wiktionary IPA
+    blc: ["skułapsm", "skʷuɬapsm"],  // en.wiktionary Nuxalk 'skulhapsm' (lh = ł; written with ł as in the row's kułulmx) "skulhapsm ... neck; /skʷuɬapsm/" https://en.wiktionary.org/wiki/skulhapsm; IPA: Wiktionary IPA
+    fax: ["pescozu / cuellu", "pesˈkoθu / ˈkweʎu"],  // en.wiktionary Fala 'pescozu' and 'cuellu' (neck sense; cuellu is borrowed from Spanish cuello) "pescozu m ... neck (body part); synonym cuellu /ˈkweʎu/ neck (body part)" https://en.wiktionary.org/wiki/pescozu; IPA: Wiktionary IPA for both words
+    cjs: ["мойун", "mojun"],  // ru.wiktionary 'мойун' (Shor), listed in the шея translation table "мойун ... (анат.) шея. Происходит от *bōjn"; IPA: Regular Cyrillic (й = j)
+    dlg: ["муой", "muoj"],  // ru.wiktionary 'муой' (Dolgan), listed in the шея translation table "муой ... (анат.) шея. Происходит от *bōjn"; IPA: Regular Cyrillic, diphthong уо as in the row's уот /uot
+    zdj: ["ntsingo", "ⁿtsiŋɡo"],  // fr.wiktionary 'ntsingo' (shingazidja) "ntsingo {{pron|nt͡siŋɡo|zdj}} cl. 9/10 ... Cou, nuque." https://fr.wiktionary.org/wiki/ntsingo; IPA: fr.wiktionary IPA; affricate written without a tie bar, as the row writes madji /madʒi [verifier: Confirmed 'Cou, nuque' (neck, nape), {{pron|nt͡siŋɡo}}. The row writes initial prenasalized nts as ⁿts (ntsi /ⁿtsi, ntsanu /ⁿtsanu), so the IPA becomes ⁿtsiŋɡo ]
+    swb: ["tsingo", "tsiŋɡo"],  // fr.wiktionary 'tsingo' (shimaore), imported from the Ylangue dictionary "tsingo ... Cou." https://fr.wiktionary.org/wiki/tsingo; IPA: Regular Maore orthography (ts, ng = ŋɡ)
   }
 };

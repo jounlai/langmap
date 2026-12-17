@@ -1042,7 +1042,7 @@ WORDS.grandmother = {
     zh_jn: ["奶奶", "nɛ˥˥ nɛ"],  // Father's mother; mother's mother: 姥娘 lǎoniáng.
     zh_zz: ["奶奶", "nai˥˧ nai"],  // Father's mother; mother's mother: 姥娘 or 姥姥.
     zh_xa: ["奶", "næ˥˧"],  // Father's mother; mother's mother: 外奶 'outside grandma' or 舅家奶 'grandma at the uncle's house'.
-    zh_cd: ["婆婆", "po˨˩ po˨˩"],  // Father's mother here (in Standard Mandarin 婆婆 is a husband's mother); mother's mother: 外婆 or 家家.
+    zh_cd: ["婆婆", "pʰo˨˩ pʰo˨˩"],  // Father's mother here (in Standard Mandarin 婆婆 is a husband's mother); mother's mother: 外婆 or 家家.
     zh_cq: ["婆婆", "po˨˩ po˨˩"],  // Father's mother here (in Standard Mandarin 婆婆 is a husband's mother); mother's mother: 外婆 or 家家.
     zh_wh: ["奶奶", "nai˦˨ nai"],  // Father's mother (Wuhan also says 太); mother's mother: 家家 or 家婆.
     zh_km: ["奶", "næ˥˧"],  // Father's mother; mother's mother: 婆婆 or 外婆.

@@ -549,6 +549,12 @@ WORDS.river = {
     zh_tang: "plain",
     it_dan: "flumen",
     el_kath: "plain",
+    sg: "plain",
+    ses: "plain",
+    zdj: "plain",
+    esu: "plain",
+    fon: "plain",
+    bci: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1067,5 +1073,11 @@ WORDS.river = {
     zh_tang: ["河", "ɦa"],  // en.wiktionary 河 zh-pron (Middle Chinese, Pulleyblank); Wang Wei 王維 使至塞上 '大漠孤煙直，長河落日圓' "Pulleyblank /ɦa/"; IPA: Pulleyblank EMC as the row writes it
     it_dan: ["fiume", "ˈfjume"],  // Dante, Divina Commedia, Inferno III 71 (Project Gutenberg #1000) "vidi genti a la riva d'un gran fiume;" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography: i before a vowel = j
     el_kath: ["ποταμός", "potaˈmos"],  // el.wiktionary ποταμός "{{ΔΦΑ|el|po.taˈmos}} # (γεωγρ) μεγάλη υδάτινη μάζα που ρέει σε μεγάλη απόσταση με φυσική ροή"; IPA: el.wiktionary IPA (the row's modern reading)
+    sg: ["ngû", "ŋɡu"],  // fr.wiktionary 'ngû' (Sango) "ngû (nom): 1. Eau. 2. Rivière. — 'Mamâ ague na ngû tî tö ngû'" https://fr.wiktionary.org/wiki/ngû; IPA: Same word as the row's water ngu /ŋɡu (polysemy water/river given in the source); the row writes ng as ŋɡ and drops tone
+    ses: ["isa", "isa"],  // fr.wiktionary 'isa' (Songhaï koyraboro senni); variant issaa also listed "isa (nom): Fleuve. — derivatives isafay 'branche d'un fleuve', isakoy 'propriétaire du fleuve'" https://fr.wiktionary.org/wiki/isa; IPA: Regular orthography as in the row
+    zdj: ["mro", "mro"],  // fr.wiktionary 'mro' (Shingazidja), second homonym entry "mro /mdʳo/ (nom 1): Feu. Enfer. — mro (nom 2): Rivière." https://fr.wiktionary.org/wiki/mro; IPA: Homonym of the row's fire mro /mro; written with the row's own transcription of the same form (source gives /mdʳo/)
+    esu: ["kuik", "kuik"],  // fr.wiktionary 'kuik' (Yupik central) "kuik [kuik] (nom): Rivière." https://fr.wiktionary.org/wiki/kuik; IPA: IPA stated in the entry
+    fon: ["tɔ̀", "tɔ̀"],  // fr.wiktionary 'tɔ' (Fon), nom num=2 headword tɔ̀ "tɔ (nom): Fleuve, lac, lagune, marigot, rivière, source. 'Tɔ ɖò flíflɛ́ wɛ̀ : le fleuve coule abondamment'" https://fr.wiktionary.org/wiki/tɔ; IPA: Regular orthography [verifier: Confirmed: nom 2 tɔ̀ = Fleuve, lac, lagune, marigot, rivière, source. The fix adds the low tone to tell it apart from tɔ́ 'father'; the row writes tones (sea xù]
+    bci: ["aboliɛ", "aboliɛ"],  // fr.wiktionary 'aboliɛ' (Baoulé); also alusu, nzueba listed "aboliɛ (nom): Rivière. 'Aya wun aboliɛ.'" https://fr.wiktionary.org/wiki/aboliɛ; IPA: Regular orthography
   }
 };

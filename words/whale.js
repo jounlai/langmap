@@ -587,6 +587,7 @@ WORDS.whale = {
     nan_zz: "fish",
     nan_qz: "fish",
     nan_te: "fish",
+    esu: "plain",
   },
   routes: {
     fish: {"color":"#2563eb","emoji":"🐟","en":"called a fish","ja":"「魚」と呼ぶ","ko":"\"물고기\"라 부름","zh":"称作\"鱼\"","yue":"叫做「魚」","vi":"gọi là cá","th":"เรียกว่าปลา","id":"disebut ikan","hi":"मछली कहा जाता है","de":"als Fisch bezeichnet","fr":"appelée poisson","it":"chiamata pesce","es":"llamada pez","pt":"chamada peixe","ru":"называют рыбой","uk":"називають рибою","ar":"تُسمّى سمكة","he":"נקרא דג","sw":"huitwa samaki"},
@@ -1131,5 +1132,6 @@ WORDS.whale = {
     nan_zz: ["鲸鱼", "kiɪŋ˦˦ hi˩˧"],  // en.wiktionary 鯨魚 Hokkien zh-pron (Zhangzhou) "Hokkien: Xiamen, Zhangzhou, Kaohsiung — Sinological IPA (Zhangzhou) /kiɪŋ⁴⁴⁻²² hi¹³/" https://en.wiktionary.org/wiki/鯨魚; IPA: Wiktionary Zhangzhou IPA, citation tones (row 经济 kiɪŋ˦˦)
     nan_qz: ["鲸鱼", "kiɪŋ˧˧ hɯ˨˦"],  // en.wiktionary 鯨魚 Hokkien zh-pron (Quanzhou) "Hokkien: Quanzhou, Singapore — Sinological IPA (Quanzhou) /kiɪŋ³³ hɯ²⁴/" https://en.wiktionary.org/wiki/鯨魚; IPA: Wiktionary Quanzhou IPA (first listed Quanzhou form; row 经济 kiɪŋ˧˧)
     nan_te: ["鲸鱼", "kʰeŋ˥˥ hɯ˥˥"],  // en.wiktionary 鯨魚 zh-pron (Teochew) "(Teochew) Sinological IPA /kʰeŋ⁵⁵⁻¹¹ hɯ⁵⁵/" https://en.wiktionary.org/wiki/鯨魚; IPA: Wiktionary Teochew IPA, citation tones
+    esu: ["arveq", "aʁvəq"],  // fr.wiktionary arveq (Yupik central) "arveq [aʁ.vəq] — Baleine boréale." https://fr.wiktionary.org/wiki/arveq; IPA: fr.wiktionary IPA
   },
 };

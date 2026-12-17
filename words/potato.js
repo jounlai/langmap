@@ -672,6 +672,11 @@ WORDS.potato = {
     psi: "alu",
     adi: "alu",
     wic: "other",
+    myp: "unknown",
+    vls: "earth",
+    atj: "papa",
+    koy: "papa",
+    frp: "truffle",
   },
   routes: {
     papa: {"color":"#ca8a04","emoji":"🏔️","en":"Quechua papa · Taíno batata","ja":"ケチュア語 papa・タイノ語 batata","ko":"케추아어 papa · 타이노어 batata","zh":"克丘亚语 papa · 泰诺语 batata","yue":"克丘亞語 papa · 泰諾語 batata","vi":"Quechua papa · Taíno batata","th":"เกชัว papa · ไตโน batata","id":"Quechua papa · Taíno batata","hi":"क्वेचुआ papa · ताइनो batata","de":"Quechua papa · Taíno batata","fr":"quechua papa · taïno batata","it":"quechua papa · taíno batata","es":"quechua papa · taíno batata","pt":"quéchua papa · taíno batata","ru":"кечуа papa · таино batata","uk":"кечуа papa · таїно batata","ar":"كيتشوا papa · تاينو batata","he":"קצ'ואה papa · טאינו batata","sw":"Kikechua papa · Kitaino batata"},
@@ -1328,5 +1333,10 @@ WORDS.potato = {
     psi: ["آلو", "alu"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     adi: ["aluguti", "aluɡuti"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
     wic: ["kakickharik", "kakitskʰaɾik"],  // Wichita and Affiliated Tribes, Dept. of Preservation, Language Class Dictionary.
+    myp: ["báagaháí", "báaɡaháí"],  // fr.wiktionary 'báagaháí' (Pirahã), ref. Everett 1983 p. 360 "báagaháí (nom): Pomme de terre. Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/báagaháí; IPA: Row convention: surface = IPA with g → ɡ (piibigi /piibiɡi)
+    vls: ["eerdappel", "ˈɛːrapəl"],  // fr.wiktionary 'eerdappel' (Flamand occidental, French Flemish) "eerdappel [ˈɛˑrapəl], [ˈɛˑrpəl] (nom): Pomme de terre. (Flamand français)" https://fr.wiktionary.org/wiki/eerdappel; IPA: IPA stated in the entry (half-long ˑ written ː); variety label is French Flemish
+    atj: ["patak", "patak"],  // fr.wiktionary 'patak' (Atikamekw) "patak (nom): patate. Emprunt du français patate." https://fr.wiktionary.org/wiki/patak; IPA: Regular Atikamekw orthography as used in the row (atikw /atikʷ, aski /aski)
+    koy: ["bedeedes", "pətiːtəs"],  // fr.wiktionary 'bedeedes' (Koyukon) "bedeedes {{pron|pətiːtəs|koy}} — Pomme de terre. De l'anglais potatoes." https://fr.wiktionary.org/wiki/bedeedes; IPA: IPA stated in the entry
+    frp: ["trofolla", "troˈfɔlla"],  // fr.wiktionary 'trofolla' (Francoprovençal, valdôtain de Brusson/Montjovet) "trofolla {{pron|tɾo.ˈfɔl.la}} — Pomme de terre. (Valdôtain)" https://fr.wiktionary.org/wiki/trofolla; IPA: IPA stated in the entry; written without stress and with r, as the row does [verifier: Confirmed: {{pron|tɾo.ˈfɔl.la}} = Pomme de terre (Valdôtain). The fix keeps the stated stress, as the row does on polysyllables; ɾ is written r.]
   },
 };

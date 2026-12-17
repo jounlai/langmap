@@ -652,6 +652,9 @@ WORDS.what = {
     zh_nj: "shenme",
     yue_ts: "plain",
     it_dan: "kwid",
+    iu: "plain",
+    zdj: "plain",
+    bci: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1269,5 +1272,8 @@ WORDS.what = {
     zh_nj: ["什么", "ʂəʔ˥ məʔ˥"],  // English Wiktionary 什麼: Nanjing pronunciation + Dialectal synonyms (Jianghuai Mandarin, Nanjing: 什麼) "(Nanjing) Nanjing Pinyin: she̊qme̊q ... Sinological IPA /ʂəʔ⁵⁻³ məʔ⁵/; Dialectal synonyms ... Nanjing 什麼" https://en.wiktionary.org/wiki/%E4%BB%80%E9%BA%BC; IPA: Wiktionary Nanjing IPA, given in citation tones (row style: 石头 ʂʅʔ˥ tʰəu)
     yue_ts: ["乜嘢", "ᵐbᵘɔt˥˥ jiɛ˧˧"],  // English Wiktionary 乜嘢: Taishanese pronunciation + 什麼 dialectal synonyms (Taishan: 乜, 乜嘢) "(Taishanese, Taicheng) Wiktionary: mot2 yie1 Sinological IPA /ᵐbᵘɔt̚⁵⁵ jiɛ³³/" https://en.wiktionary.org/wiki/%E4%B9%9C%E5%98%A2; IPA: Wiktionary Taicheng IPA. The row writes ᵐb (雾 ᵐbu) and leaves stops unmarked
     it_dan: ["che", "ke"],  // Dante, Inferno III 32 (Project Gutenberg #1012) "dissi: «Maestro, che è quel ch'i' odo?" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography (ch = k)
+    iu: ["ᓱᓇ", "suna"],  // fr.wiktionary 'suna' (Inuktitut), pronoun "suna /suna/ pron. — Quoi, quelle chose (singulier). 'ᒫᓐᓇᐅᑎᓪᓗᒍ ᑐᑭᓯᒍᓐᓇᖏᑦᑐᒍᑦ ᓱᓇ ...'" https://fr.wiktionary.org/wiki/suna; IPA: IPA stated in the entry; syllabic spelling ᓱᓇ in the entry's example
+    zdj: ["hindri", "hinɖi"],  // fr.wiktionary 'hindri' (Shingazidja) "hindri /hinɖi/ pron. — Quoi." https://fr.wiktionary.org/wiki/hindri; IPA: IPA stated in the entry
+    bci: ["nzɛ", "nzɛ"],  // fr.wiktionary 'nzɛ' (Baoulé), pronoun "nzɛ (pron.): Quoi. 'be wan nzɛ.'" https://fr.wiktionary.org/wiki/nzɛ; IPA: Regular orthography (row nzue /nzue)
   }
 };

@@ -644,6 +644,13 @@ WORDS.hair = {
     zh_zz: "fa",
     zh_lz: "fa",
     zh_km: "fa",
+    lep: "tsam",
+    myp: "plain",
+    iu: "plain",
+    ik: "plain",
+    shi: "plain",
+    zdj: "plain",
+    atj: "plain",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1268,5 +1275,12 @@ WORDS.hair = {
     zh_zz: ["头发", "tʰou˦˨ fa˨˦"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Central Plains Mandarin, Zhengzhou) "["Zhengzhou"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰou˦˨ from the row (石头, 头); 发 is 清入, which the row writes in yinping ˨˦ (一 i˨˦, 吃 tʂʰʅ˨˦, 谷 ku˨˦): fa˨˦
     zh_lz: ["头发", "tʰəu˥˧ fa˩˧"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Lanyin Mandarin, Lanzhou) "["Lanzhou"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰəu˥˧ from the row (骨头); 发 is 清入, which the row writes ˩˧ (谷 ku˩˧, 一 ji˩˧, 德 tə˩˧): fa˩˧
     zh_km: ["头发", "tʰəu˧˩ fa˧˩"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Southwestern Mandarin, Kunming) "["Kunming"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰəu˧˩ from the row; 发 is 清入, which Kunming merges into yangping, as the row writes 一 i˧˩ and 吃 tʂʰʅ˧˩: fa˧˩
+    lep: ["ᰣᰦᰗᰩᰮ", "ʔatsɔm"],  // fr.wiktionary 'ᰣᰦᰗᰩᰮ' (ref. Plaisier 2007, A Grammar of Lepcha) "ᰣᰦᰗᰩᰮ {{pron|ʔa.t͡sɔm|lep}} — (anatomie) Cheveu." https://fr.wiktionary.org/wiki/ᰣᰦᰗᰩᰮ; IPA: source pron; dots/tie removed to match row (sətsɯk)
+    myp: ["xapaitaí", "ʔapaitaí"],  // fr.wiktionary 'xapaitaí' citing Everett 1983 p.359 "xapaitaí — (anatomie) Cheveu. Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/xapaitaí; IPA: row orthography rule x→ʔ
+    iu: ["ᓄᔭᖅ", "nujaq"],  // fr.wiktionary 'ᓄᔭᖅ'; ru.wiktionary волосы (iu ᓄᔭᐃᑦ pl.) "ᓄᔭᖅ — (anatomie) Écriture en syllabaire inuktitut de nujaq (cheveu)." https://fr.wiktionary.org/wiki/ᓄᔭᖅ; IPA: regular syllabics→IPA (cf. Yupik row nuyaq /nujaq)
+    ik: ["nuyaq", "nujaq"],  // ru.wiktionary 'волосы' translation table "Инупиак (ik): [[nuyaq]]" IPA: orthography y→j
+    shi: ["ⴰⵣⵣⴰⵔ", "azːar"],  // fr.wiktionary 'ⴰⵣⵣⴰⵔ' (Tachelhit) "ⴰⵣⵣⴰⵔ — Cheveux." https://fr.wiktionary.org/wiki/ⴰⵣⵣⴰⵔ; IPA: regular Tifinagh reading
+    zdj: ["nyile", "ɲile"],  // fr.wiktionary 'nyile' (Shingazidja) "nyile {{pron|ɲile|zdj}} cl. 9/10 — Cheveu." https://fr.wiktionary.org/wiki/nyile; IPA: source pron
+    atj: ["wirsis", "wiɾsisʷ"],  // fr.wiktionary 'wirsis' (Atikamekw) "wirsis {{pron|wirsisʷ|atj}} — (anatomie) Cheveu." https://fr.wiktionary.org/wiki/wirsis; IPA: source pron; r→ɾ per row convention (rotin /ɾotin)
   }
 };

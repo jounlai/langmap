@@ -565,6 +565,10 @@ WORDS.horn = {
     tet: "plain",
     vo: "plain",
     ja_heian: "krew",
+    myp: "plain",
+    pcd: "kerh",
+    kim: "bunur",
+    cjs: "bunur",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1107,5 +1111,9 @@ WORDS.horn = {
     tet: ["dikur", "dikur"],  // Cliff Morris, Tetun–English Dictionary (GNU Tetum project), sections D and English H "DIKUR, horn, antlers | horns, antlers, DIKUR" https://www.gnu.org/software/tetum/contributors/cliffMorris-xhtml/ch06s03.html; IPA: Regular Tetum spelling; the row marks no stress (ahi /ahi/)
     vo: ["hon", "hon"],  // M. W. Wood, Dictionary of Volapük (1889), archive.org scan "HON : horn (of horned animals). ... Horn : hon" https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük spelling is phonemic, as in the row (vat /vat/)
     ja_heian: ["角", "tuno"],  // en.wiktionary 角 (Japanese つの) "つの kun'yomi — From Old Japanese. First attested in the Nihon Shoki of 720 CE. From Proto-Japonic *tuno. … (zootomy) horn, antler" https://en.wiktionary.org/wiki/角; IPA: Attested in Old Japanese in 720 and kept unchanged into modern つの. Written in the row's Heian style, where つ = tu (冷たし tumetasi, 土 tuti)
+    myp: ["xisapaí", "ʔisapaí"],  // Everett 1983, vocabulary appendix (PARTES DO CORPO); also fr.wiktionary xisapaí "chifre ... xisapaí (fr.wikt: xisapaí — Corne.)"; IPA: row orthography rule x=ʔ
+    pcd: ["corne", "kɔʁn"],  // French Wiktionary, entry corne (picard) "corne (nom, picard) — Corne." https://fr.wiktionary.org/wiki/corne; IPA: row orthography rule (ors→ɔʁs, final e mute)
+    kim: ["миис", "miːs"],  // French Wiktionary, entry миис (tofalar) "миис — Corne." IPA: row rule: doubled vowel = ː
+    cjs: ["мӱӱс", "myːs"],  // French Wiktionary, entry мӱӱс (shor) "мӱӱс — Corne, excroissance chez les animaux." IPA: row rule doubled vowel ː
   }
 };

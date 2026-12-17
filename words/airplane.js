@@ -449,6 +449,7 @@ WORDS.airplane = {
     ar_lb: "flyer",
     ar_sy: "flyer",
     ar_sa: "flyer",
+    apw: "flyer",
   },
   routes: {
     bird: {"color":"#dc2626","emoji":"🐦","en":"bird (avion, ndege, tepoztototl)","ja":"鳥（avion、ndege、tepoztototl）","ko":"새 (avion, ndege, tepoztototl)","zh":"鸟（avion、ndege、tepoztototl）","yue":"雀鳥（avion、ndege、tepoztototl）","vi":"con chim (avion, ndege, tepoztototl)","th":"นก (avion, ndege, tepoztototl)","id":"burung (avion, ndege, tepoztototl)","hi":"पक्षी (avion, ndege, tepoztototl)","de":"Vogel (avion, ndege, tepoztototl)","fr":"oiseau (avion, ndege, tepoztototl)","it":"uccello (avion, ndege, tepoztototl)","es":"pájaro (avion, ndege, tepoztototl)","pt":"pássaro (avion, ndege, tepoztototl)","ru":"птица (avion, ndege, tepoztototl)","uk":"птах (avion, ndege, tepoztototl)","ar":"طائر (avion، ndege، tepoztototl)","he":"ציפור (avion, ndege, tepoztototl)","sw":"ndege wa angani (avion, ndege, tepoztototl)"},
@@ -468,6 +469,7 @@ WORDS.airplane = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        apw: "own",
         ar_sa: "loan",
         ar_sy: "loan",
         ar_lb: "loan",
@@ -862,6 +864,7 @@ WORDS.airplane = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        apw: "plain",
         ar_sa: "tayyare",
         ar_sy: "tayyare",
         ar_lb: "tayyare",
@@ -1646,5 +1649,6 @@ WORDS.airplane = {
     ar_lb: ["تيارة", "tijˈjaːra"],  // en.wiktionary North Levantine Arabic تيارة (via kaikki.org) "تيارة (tiyāra) /tij.jaː.ra/ [tɪˈjɑːɾɑ] — aeroplane, airplane, plane" https://en.wiktionary.org/wiki/تيارة; IPA: Wiktionary apc phonemic IPA, with the stress from its phonetic transcription (row marks stress: ˈkeːsak, ʃukuˈlaː)
     ar_sy: ["تيارة", "tijˈjaːra"],  // en.wiktionary North Levantine Arabic تيارة (via kaikki.org) "تيارة (tiyāra) /tij.jaː.ra/ [tɪˈjɑːɾɑ] — aeroplane, airplane, plane" https://en.wiktionary.org/wiki/تيارة; IPA: Wiktionary apc (North Levantine = Syria/Lebanon) IPA, stress from the phonetic form
     ar_sa: ["طيارة", "tˤajjaːra"],  // en.wiktionary Hijazi Arabic طيارة (via kaikki.org) "طيارة (ṭayyāra) /tˤaj.jaːra/ — airplane, aircraft" https://en.wiktionary.org/wiki/طيارة; IPA: Wiktionary Hijazi IPA (ar_sa already cites Hijazi entries, e.g. 'big', 'burn')
+    apw: ["naʼiniihí", "naʔiniːhí"],  // English Wiktionary (kaikki.org Western Apache dump), 'naʼiniihí' "naʼiniihí [na˨inĩ˨hi˦] — airplane; literally 'something that flies'" https://en.wiktionary.org/wiki/naʼiniihí; IPA: regular Western Apache orthography as in row (ʼ=ʔ, ii=iː, acute=high: yoʼįį /joʔĩː); Wiktionary phonetic given as check
   }
 };

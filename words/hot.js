@@ -442,6 +442,9 @@ WORDS.hot = {
     hsn_hy: "re",
     ar_lev: "plain",
     yug: "plain",
+    lep: "plain",
+    myp: "plain",
+    pcd: "calidus",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -851,5 +854,8 @@ WORDS.hot = {
     hsn_hy: ["热", "ɕie˩˩˨"],  // en.wiktionary 熱 (zh-pron Xiang Hengyang) + dial-syn 熱 'hot' (Xiang Changsha 熱) "(Hengyang) Wiktionary: xie2 — Sinological IPA /ɕi̯e̞¹¹/" https://en.wiktionary.org/wiki/熱; IPA: Tone 2, which the row writes as ˩˩˨; the 次濁入 syllable 绿 lu˩˩˨ in the row has the same tone; rime written ie as in 铁 tʰie
     ar_lev: ["سخن", "suxn"],  // en.wiktionary سخن (South Levantine Arabic, Etymology 3, adjective; audio Ramallah) "Inherited from Arabic سُخْن (suḵn). IPA(key): /suxn/, [ˈsˤʊ.x(ʊ)n] Adjective; temperature box: 'Hot: سخن (suḵn), حارّ (ḥārr)'" https://en.wiktionary.org/wiki/سخن; IPA: Phonemic IPA from the entry, unstressed monosyllable like the row's بارد baːred
     yug: ["афыӈ", "afɨŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔapV "Meaning: hotness; sweat ... Yug: āp; āfɛ 1 "hot(ly)"; afɨŋ 5 "hot"; afɨŋet́ "to warm up" ... Werner 1, 92-93" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fyenisey%2fyenet&table=0&text_meaning=hot&method_meaning=substring&single=1; IPA: IPA taken from the database's transcription afɨŋ, the form glossed as plain 'hot'. Cyrillic follows the row's existing rules: ɨ → ы (оксы /oksɨ/), ŋ → ӈ (еӈ /eŋ/).
+    lep: ["ᰝᰥᰫᰰ", "r̥un"],  // fr.wiktionary 'ᰝᰥᰫᰰ' (ref. Plaisier 2007) "ᰝᰥᰫᰰ {{pron|r̥un|lep}} — Chaud, épicé." https://fr.wiktionary.org/wiki/ᰝᰥᰫᰰ; IPA: source pron (row uses voiceless marking, cf. mountain l̥o)
+    myp: ["hoaí", "hoaí"],  // fr.wiktionary 'hoaí' citing Everett 1983, A língua pirahã e a teoria da sintaxe "hoaí — 1. Feu. 2. Chaud. 3. Donner. Mot recueilli par Daniel L. Everett." https://fr.wiktionary.org/wiki/hoaí; IPA: row convention: IPA = orthography (fire=hoaí /hoaí)
+    pcd: ["caud", "ko"],  // fr.wiktionary 'caud' (Picard; refs Héron p.39, Moisy p.116, Lo Congrès) "caud {{pron|ˈko|pcd}} — Chaud." https://fr.wiktionary.org/wiki/caud; IPA: source pron (stress mark dropped as row monosyllables)
   }
 };

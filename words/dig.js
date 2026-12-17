@@ -505,6 +505,10 @@ WORDS.dig = {
     tyv: "karz",
     wuu_sz: "plain",
     wuu_wz: "plain",
+    kbp: "plain",
+    bru: "plain",
+    saq: "plain",
+    ses: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -978,5 +982,9 @@ WORDS.dig = {
     tyv: ["казар", "kaˈzar"],  // ru.wiktionary казар (Tuvan); ru.wiktionary 'копать' translations "# копать; копать: IPA: Regular Tuvan orthography, verb in the row's -ар citation (ызырар ɯzɯˈrar)
     wuu_sz: ["掘", "dʑyəʔ˧"],  // en.wiktionary 挖 dial-syn 'to dig' (Wu, Suzhou 掘); MCPDict 苏州 (正心整合修改版) "Suzhou | 掘 ; 苏州: 掘|dʑ|yəʔ|8" https://en.wiktionary.org/wiki/挖; IPA: MCPDict 阳入 (8), written with the row's 阳入 ˧ (肉 ȵioʔ˧, 日 zəʔ˧)
     wuu_wz: ["掘", "dʑai˨˩˧"],  // en.wiktionary 挖 dial-syn (Wu, Wenzhou 掘); MCPDict 温州方言同音字表2.0 "Wenzhou | 掘 ; 温州: 掘 dʑai 阳入 白" https://en.wiktionary.org/wiki/挖; IPA: MCPDict colloquial (白) reading; 阳入 = row ˨˩˧ (肉 ȵɤu˨˩˧)
+    kbp: ["wuyuu", "wujuː"],  // SIL Webonary, Dictionnaire kabiye–français "wuyuu₂ [ wuyúu ] 1 A; B • creuser v. Kpacaa wuyuu pɔʋ. Kpacaa creuse un trou." https://www.webonary.work/kabiye/?s=creuser; IPA: orthography: y=/j/, uu=/uː/; tones left out as in the row. This is the dictionary headword (the row's eat cell tɔɔ drops the -ʋ of headword tɔɔʋ, so a verifier may want to check the verb form)
+    bru: ["píq", "piʔ"],  // SIL Webonary, Bru (Eastern Bru) dictionary "píq ປິ piʔ v dig đào ຂຸດ Gen 26:18." https://www.webonary.work/bru/?s=dig; IPA: the dictionary's own phonemic transcription (q=ʔ as in the row: dỡq /dɤʔ)
+    saq: ["atur", "atur"],  // SIL Webonary, Samburu dictionary "a-tur a-túɾ v. tr. 1 to dig, deep, with an implement 2 to cultivate" https://www.webonary.work/samburu/?s=dig; IPA: the dictionary's transcription a-túɾ, with the row's verb format and r style
+    ses: ["zooru", "zoːru"],  // fr.wiktionary, zooru (Songhaï koyraboro senni) "zooru, verbe : Donner un coup de boutoir. Creuser." https://fr.wiktionary.org/wiki/zooru; IPA: regular orthography; double vowel = long, as in the row (nuune /nuːne). fansi 'creuser' is also listed
   }
 };

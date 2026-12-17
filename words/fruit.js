@@ -543,6 +543,9 @@ WORDS.fruit = {
     cjy_lv: "guo",
     ar_sa: "fakiha",
     ar_ma: "fakiha",
+    nxq: "plain",
+    com: "plain",
+    maw: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1053,5 +1056,8 @@ WORDS.fruit = {
     cjy_lv: ["水果", "su˧˩˨ kuo˧˩˨"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Lishi) + MCPDict 离石话同音字表 (李小平 2004) "["Lishi"] = { "水果" }; 离石: #u s ［3］…水; #uo k ［3］果裹广; 调值 ［3］312" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/离石话同音字表20220511.tsv; IPA: MCPDict 离石 ［3］312. Matches the row's 水 su˧˩˨ / 火 xuo˧˩˨
     ar_sa: ["فاكهة", "faːkha"],  // en.wiktionary Hijazi Arabic فاكهة (via kaikki.org) "فاكهة (fākha) /faːk.ha/ — fruit" https://en.wiktionary.org/wiki/فاكهة; IPA: Wiktionary Hijazi IPA
     ar_ma: ["فاكية", "faːkja"],  // en.wiktionary Moroccan Arabic فاكية (via kaikki.org) "فاكية (fākya) /faːk.ja/ — dried fruit | fruit" https://en.wiktionary.org/wiki/فاكية; IPA: Wiktionary Moroccan IPA. The first gloss is 'dried fruit'; the verifier should confirm the general sense
+    nxq: ["zzerqliu", "dzɚ˨˩ly˧"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "zzerqliu dzɚ²¹ly³³ COM 名 n liu 1 水果 fruit of a tree" https://www.webonary.work/naxi/?s=fruit&search=Search; IPA: dictionary IPA dzɚ²¹ly³³
+    com: ["pokopi", "pokopi"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "pokopi̠ / pokopʉ̠ berry, fruit, candy" https://www.webonary.work/comanche/?s=fruit&search=Search; IPA: regular orthography
+    maw: ["walli", "walli"],  // Mampruli Dictionary (SIL Ghana, Webonary) "walli cf -wanni bunni tiwalli wali n a fruit" https://www.webonary.work/mampruli/?s=fruit&search=Search; IPA: row keeps ll as written (cf. jalli /dʒalli, sabilli /sabilli)
   }
 };

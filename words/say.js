@@ -579,6 +579,8 @@ WORDS.say = {
     it_dan: "dicere",
     el_kath: "plain",
     xag: "plain",
+    ses: "plain",
+    lep: "plain",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1132,5 +1134,7 @@ WORDS.say = {
     it_dan: ["dire", "ˈdire"],  // Dante, Divina Commedia, Inferno I 4 (Project Gutenberg #1000) "Ahi quanto a dir qual era è cosa dura" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography, in the row's style (madre ˈmadre)
     el_kath: ["λέγω", "ˈleɣo"],  // el.wiktionary λέγω "{{ΔΦΑ|el|ˈle.ɣo}}; Ancient Greek sense # λέω, μιλώ, αναφέρω"; IPA: el.wiktionary modern IPA, which is the row's modern reading of learned forms
     xag: ["up-", "up"],  // Gippert & Schulze (2022) 'The Language of the Caucasian Albanians', in Caucasian Albania: An International Handbook (TITUS jg2022f.pdf), §verbs and §lexicon ""(ow)p-esown ‘say’, present stem (ow)ḳa‑, imperative stem owpa-"; "(ow)pesown ‘say, tell’ with present stem (ow)ḳa and past pē ~ pesun"" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: The row gives verbs as the infinitive stem without -esown, with ow→u (owk-esown 'eat' → uk- /uk). So owp-esown → up- /up.
+    ses: ["har", "har"],  // fr.wiktionary 'har' (Songhaï koyraboro senni), verbe "har (verbe): Dire." https://fr.wiktionary.org/wiki/har; IPA: Regular orthography, letters read as in the row (hari /hari)
+    lep: ["ᰜᰧ", "li"],  // fr.wiktionary 'ᰜᰧ' (Lepcha) "ᰜᰧ /li/ verbe — Dire, parler. (homonym ᰜᰧ 'porter'); also ᰌᰪᰰ /dɯn/ 'Dire, raconter, narrer'" https://fr.wiktionary.org/wiki/ᰜᰧ; IPA: IPA stated in the entry
   }
 };

@@ -478,6 +478,12 @@ WORDS.burn = {
     mg: "plain",
     it_dan: "ardeo",
     xag: "plain",
+    cic: "plain",
+    szy: "plain",
+    shi: "plain",
+    hit: "plain",
+    p_jpn: "plain",
+    mzn: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -922,5 +928,11 @@ WORDS.burn = {
     mg: ["mandoro", "manˈduru"],  // mg.wiktionary mandoro (Malagasy) "Mampirehitra na mampamely afo zavatra iray." https://mg.wiktionary.org/wiki/mandoro; IPA: Regular Malagasy orthography (o = u, penultimate stress), verb in the row's active m- form (mahita maˈhita)
     it_dan: ["ardere", "ˈardere"],  // Dante, Inferno XXIX (Project Gutenberg #1012) "ardere a tal che l'avea per figliuolo." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography. Verb infinitive as the row cites (bevere /ˈbevere/)
     xag: ["bokʼokʼ-", "bokʼokʼ"],  // Gippert & Schulze, 'The Language of the Caucasian Albanians', in Gippert & Dum-Tragut (eds.), Caucasian Albania: An International Handbook (De Gruyter 2023, open access), pp. 213-214 "boḳo-ḳ-esown 'burn' ... boḳoḳesown 'burn' ~ boḳsun 'id.' [Udi]" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Taken from the scholarly transliteration, using the same mapping the row already uses (ḳ → kʼ, as in swim ˁockʼ-). Verb stem with a hyphen, the same as eat uk- and drink uɣ-. The masdar ending -esown is removed.
+    cic: ["lowa", "lowa"],  // English Wiktionary, Chickasaw 'lowa' "lowa /lo.wa/ — (stative, intransitive) to burn, to catch fire" https://en.wiktionary.org/wiki/lowa; IPA: Wiktionary IPA /lo.wa/
+    szy: ["tuduh", "tuduh"],  // English Wiktionary (kaikki.org Sakizaya dump), 'tuduh' "tuduh /tu.ˈduh/ — to burn; from Proto-Austronesian *CuNuh" https://en.wiktionary.org/wiki/tuduh; IPA: Wiktionary phonemic IPA
+    shi: ["ⵊⴷⵔ", "ʒdr"],  // English Wiktionary (kaikki.org Tashelhit dump), 'jdr' "jdr /ʒdr/ — to burn, to be burned (Tifinagh spelling ⵊⴷⵔ)" https://en.wiktionary.org/wiki/jdr; IPA: Wiktionary IPA
+    hit: ["𒉿𒊏𒀀𒉌", "waraːni"],  // English Wiktionary (kaikki.org Hittite dump), '𒉿𒊏𒀀𒉌' "𒉿𒊏𒀀𒉌 (wa-ra-a-ni) — to burn; inf. waranna, part. warant-; from PIE *wer-" https://en.wiktionary.org/wiki/𒉿𒊏𒀀𒉌; IPA: transliteration wa-ra-a-ni with plene a = long vowel; 3sg present cited as in row eat 𒂊𒄑𒍝𒊍𒍣 /eːtsːatsːi
+    p_jpn: ["*yak-", "jak"],  // English Wiktionary, Reconstruction:Proto-Japonic/yak- "*yak- — to burn; to cook, to grill" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yak-; IPA: reconstruction notation (y=j), as row see *mi- /mi
+    mzn: ["بسوتن", "bæsuten"],  // English Wiktionary (kaikki.org Mazanderani dump), 'بسوتن' "بسوتن (basuten) — to burn, to be burnt; present stem سوج, past stem سوت" https://en.wiktionary.org/wiki/بسوتن; IPA: romanization basuten in row style (ba- → bæ-)
   }
 };

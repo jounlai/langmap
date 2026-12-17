@@ -397,6 +397,7 @@ WORDS.society = {
     zu: "other",
     zza: "plain",
     hyw: "common",
+    ja_edo: "other",
   },
   routes: {
     companion: {"color":"#dc2626","emoji":"🧑‍🤝‍🧑","en":"companions, friends (society, társadalom, חברה)","ja":"仲間、友（society、társadalom、חברה）","ko":"동료, 벗 (society, társadalom, חברה)","zh":"同伴、朋友（society、társadalom、חברה）","yue":"同伴、朋友（society、társadalom、חברה）","vi":"bạn bè, bạn đồng hành (society, társadalom, חברה)","th":"เพื่อนพ้อง มิตรสหาย (society, társadalom, חברה)","id":"kawan, sahabat (society, társadalom, חברה)","hi":"साथी, मित्र (society, társadalom, חברה)","de":"Gefährten, Freunde (society, társadalom, חברה)","fr":"compagnons, amis (society, társadalom, חברה)","it":"compagni, amici (society, társadalom, חברה)","es":"compañeros, amigos (society, társadalom, חברה)","pt":"companheiros, amigos (society, társadalom, חברה)","ru":"товарищи, друзья (society, társadalom, חברה)","uk":"товариші, друзі (society, társadalom, חברה)","ar":"الرفاق والأصدقاء (society، társadalom، חברה)","he":"חברים, רעים (society, társadalom, חברה)","sw":"wenzi, marafiki (society, társadalom, חברה)"},
@@ -417,6 +418,7 @@ WORDS.society = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        ja_edo: "shift",
         hyw: "shift",
         abs: "loan",
         ace: "loan",
@@ -758,6 +760,7 @@ WORDS.society = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        ja_edo: "plain",
         hyw: "plain",
         abs: "sharika",
         ace: "sharika",
@@ -1432,5 +1435,6 @@ WORDS.society = {
     zu: ["umphakathi", "umpʰaˈɡaːtʰi"],  // Wiktionary umphakathi "community, public society" (from phakathi "inside, among"); UDHR
     zza: ["şêlıg", "ʃeːˈlɨɡ"],  // Wiktionary Zazaki şêlıg "society; community"
     hyw: ["հասարակութիւն", "hɑsɑɾɑɡuˈtʰʏn"],  // en.wiktionary հասարակություն (Armenian; traditional spelling -ութիւն), via kaikki.org "society (community of humans); company, society; IPA Western Armenian /hɑsɑɾɑɡuˈtʏn/ [hɑsɑɾɑɡutʰʏ́n]" https://en.wiktionary.org/wiki/հասարակություն; IPA: Wiktionary Western Armenian IPA, written like the row's ազատութիւն ɑzɑduˈtʰʏn
+    ja_edo: ["世間", "sekeɴ"],  // 精選版 日本国語大辞典 (kotobank), せ‐けん【世間】 sense ② "② 人が生活し、構成する現世社会。この世の中。この世。… 「…世間 (セケン) 恐れぬ人のたよるべき所にはあらず」(出典：浮世草子・好色一代女（1686）六)" https://kotobank.jp/word/%E4%B8%96%E9%96%93; IPA: The kana reading セケン is given in the Edo citation (1686). Moraic nasal written ɴ, as the row writes おっかさん /okkasaɴ/. (社会 in this sense is a Meiji coinage, so 世間 is the period word.)
   }
 };

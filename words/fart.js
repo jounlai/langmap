@@ -375,6 +375,7 @@ WORDS.fart = {
     sl: "perd",
     eu: "plain",
     prs: "plain",
+    ohu: "sound",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -698,5 +699,6 @@ WORDS.fart = {
     sl: ["prdec", "ˈpəːrdəts"],  // SSKJ² (Slovar slovenskega knjižnega jezika) via fran.si, pŕdec "pŕdec -dca m (ȓ) 1. vulg. glas, ki nastane pri izločitvi plinov iz črevesja: spuščati prdce" https://fran.si/iskanje?View=1&Query=prdec; IPA: SSKJ accent ȓ (long syllabic r) plus the regular Slovene reading of syllabic r as [əɾ]/[ər]; row style hrbet ˈxərbət
     eu: ["puzker", "pus̻ker"],  // Euskaltzaindiaren Hiztegia, puzker "puzker iz. Uzkitik behingoan kanporatzen den haizea, bereziki zarata egiten duena. Puzkerrak bota." https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&view=frontpage&Itemid=410&lang=eu&bila=bai&sarrera=puzker; IPA: regular Basque spelling z = /s̻/, as in the row (hotz ots̻, beltz belts̻)
     prs: ["گوز", "ɡoːz"],  // en.wiktionary گوز (Persian), via kaikki.org "گوز noun … (vulgar) fart; IPA [ɡoːz] (Dari, formal), [ɡoːz] (Kabuli)" https://en.wiktionary.org/wiki/گوز; IPA: Wiktionary Dari IPA [ɡoːz]
+    ohu: ["fing", "fiŋɡ"],  // UESz, entry fing, uesz-F.pdf "fing A: 1258/ Hotfyng [szn.] (Györffy: ÁMTF. 1: 366); 1565 fing (NySz.) J: 'szellentés | Furz' ... Örökség, uráli kori tő magyar képzővel." https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Regular Hungarian orthography (ng before a vowel-less end = /ŋɡ/). Caveat for the reviewer: the only Old Hungarian-period attestation (before 1526) is inside the personal name Hotfyng (1258). The first free-standing use is 1565, which is Middle Hungarian. UESz dates the word from 1258.
   },
 };

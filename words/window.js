@@ -838,6 +838,7 @@ WORDS.window = {
     hak_tw: "chuang",
     nan_qz: "chuang",
     nan_te: "chuang",
+    bzg: "other",
   },
   routes: {
     wind: {"color":"#0891b2","emoji":"🌬️","en":"built on the wind (window, vindue, ventana)","ja":"風からできた語（window, vindue, ventana）","ko":"바람에서 나온 말 (window, vindue, ventana)","zh":"由“风”构成（window, vindue, ventana）","yue":"由「風」構成（window, vindue, ventana）","vi":"tạo từ chữ gió (window, vindue, ventana)","th":"สร้างจากคำว่าลม (window, vindue, ventana)","id":"dibentuk dari kata angin (window, vindue, ventana)","hi":"हवा के शब्द से बना (window, vindue, ventana)","de":"vom Wind gebildet (window, vindue, ventana)","fr":"construit sur le vent (window, vindue, ventana)","it":"costruito sul vento (window, vindue, ventana)","es":"formado sobre el viento (window, vindue, ventana)","pt":"formado sobre o vento (window, vindue, ventana)","ru":"построено на слове для ветра (window, vindue, ventana)","uk":"побудоване на слові для вітру (window, vindue, ventana)","ar":"مبني على الريح (window, vindue, ventana)","he":"בנוי על הרוח (window, vindue, ventana)","sw":"limejengwa juu ya upepo (window, vindue, ventana)"},
@@ -1626,5 +1627,6 @@ WORDS.window = {
     hak_tw: ["窗仔", "tsʰuŋ˨˦ e˧˩"],  // Wiktionary 窗仔 (Hakka Sixian, Miaoli) "窗仔 window (Hakka, Hokkien); Sixian chhûng-é /t͡sʰuŋ²⁴ e³¹/"; IPA: Wiktionary Sixian IPA
     nan_qz: ["窗仔", "tʰaŋ˧˧ a˥˥˦"],  // Wiktionary 窗仔 (Hokkien thang-á; Quanzhou citation values) "窗仔 window; Hokkien thang-á, IPA /tʰaŋ³³ a⁵⁵⁴/"; IPA: Wiktionary IPA (Quanzhou 33 + 554 as row 水 tsui˥˥˦)
     nan_te: ["窗", "tʰeŋ˧˧"],  // Wiktionary 窗 (Teochew reading) and 窗戶 Teochew têng1 hou6 "窗 window; Teochew Peng'im têng1; 窗戶 /tʰeŋ³³⁻²³ hou³⁵/"; IPA: Wiktionary Teochew IPA citation value 33
+    bzg: ["tochab", "totʃab"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog) "Tochab, a hole, a door, a window. From tummochab, tattochab, an opening." https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rule: ch = /tʃ/. The word also means 'hole, door'.
   },
 };

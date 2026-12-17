@@ -654,6 +654,7 @@ WORDS.who = {
     osc: "kwis",
     as: "kwis",
     oc: "plain",
+    xlu: "kwis",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1274,5 +1275,6 @@ WORDS.who = {
     osc: ["pís", "pis"],  // C. D. Buck, A Grammar of Oscan and Umbrian (1904), Glossary (archive.org grammarofoscanum00buckuoft) "pis, pid 'quis, quid'. Interrogative, nom. sg. m. pis, no. 55. Indefinite, nom. sg. m. pis, no. 2 (passim)" https://archive.org/download/grammarofoscanum00buckuoft/grammarofoscanum00buckuoft_djvu.txt; IPA: Regular Oscan transliteration value, in the row's style (trís /triːs, maatreís /maːtreis). Short í from *kʷis is given as plain /i/.
     as: ["কোন", "kʊn"],  // en.wiktionary কোন (Assamese), via kaikki.org "কোন Assamese pron /kʊn/ — 'who, which'" https://en.wiktionary.org/wiki/কোন; IPA: dictionary IPA
     oc: ["qual", "kal"],  // fr.wiktionary qual (Occitan, norme classique) "=== pronom interrogatif === '''qual''' {{pron|'kal|oc}} {{mf}} {{invariable}} # Qui, quel (appliqué à des personnes)." https://fr.wiktionary.org/wiki/qual; IPA: dictionary IPA (fr.wiktionary pron) [verifier: Confirmed interrogative pronoun 'Qui' (examples: 'Qual sètz ?'), pron 'kal. The row puts no stress mark on one-syllable words (fuòc fɥɔk), so ˈkal becomes kal.]
+    xlu: ["kwis", "kwis"],  // eDiAna lemma 2889 HLuw. /kwi-/kwa-/ kwa/i-i- "Hieroglyphic Luwian /kwi-/kwa-/, kwa/i-i- 'who, what, which' ... nom. sg. c. /kwis/ kwa/i-i-sa KARKAMIŠ A1a, §30" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=2889; IPA: eDiAna's own phonemic form /kwis/ (nom. sg. c.)
   }
 };

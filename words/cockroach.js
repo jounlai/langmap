@@ -499,6 +499,7 @@ WORDS.cockroach = {
     vi_nom: "plain",
     fr_af: "kafir",
     tpn: "plain",
+    vi_han: "plain",
   },
   routes: {
     cucaracha: {"color":"#d97706","emoji":"🇪🇸","en":"from Spanish cucaracha (cockroach)","ja":"スペイン語 cucaracha から (cockroach)","ko":"스페인어 cucaracha에서 (cockroach)","zh":"来自西班牙语 cucaracha (cockroach)","yue":"嚟自西班牙文 cucaracha (cockroach)","vi":"từ tiếng Tây Ban Nha cucaracha (cockroach)","th":"จากภาษาสเปน cucaracha (cockroach)","id":"dari cucaracha Spanyol (cockroach)","hi":"स्पेनी cucaracha से (cockroach)","de":"aus spanisch cucaracha (cockroach)","fr":"de l'espagnol cucaracha (cockroach)","it":"dallo spagnolo cucaracha (cockroach)","es":"del español cucaracha (cockroach)","pt":"do espanhol cucaracha (cockroach)","ru":"от испанского cucaracha (cockroach)","uk":"від іспанського cucaracha (cockroach)","ar":"من الإسبانية cucaracha (cockroach)","he":"מהספרדית cucaracha (cockroach)","sw":"kutoka Kihispania cucaracha (cockroach)"},
@@ -951,5 +952,6 @@ WORDS.cockroach = {
     vi_nom: ["𧍴", "zaːn˧˥"],  // Nôm for gián: Unihan U+27374 kVietnamese "gián", an insect-radical character (suggested by a reader; Wiktionary lists 間 諫 柬 𫋨).
     fr_af: ["cafard", "kafaʁ"],  // en.Wiktionary cafard 'cockroach' /ka.faʁ/, francized form of Arabic كَافِر kāfir 'unbeliever'; no regional label (standard French word; the Quebec coquerelle is tagged Canada)
     tpn: ["arabé", "aɾaˈβɛ"],  // E. A. Navarro, Dicionário de tupi antigo (2013) p. 58, as cited in English Wiktionary's Old Tupi entry arabé (pronunciation /aɾaβe/ [aɾaˈβɛ]) "arabé — wood cockroach (Descendants: Nheengatu arawé; Portuguese araué)" https://en.wiktionary.org/wiki/arab%C3%A9; IPA: The pronunciation is stated in the source ([aɾaˈβɛ]). The row writes final stressed é as ɛ, with a stress mark (tapiʼirapé /tapiʔiɾaˈpɛ).
+    vi_han: ["蜚蠊", "fi˧˩˧ liəm˧˧"],  // hvdic.thivien.net (Thiều Chửu; Từ điển trích dẫn; Nguyễn Quốc Hùng), entries 蜚 / 蠊 / 蜚蠊; en.wiktionary 蜚蠊 (literary 'cockroach') "Thiều Chửu 蜚: '② Phỉ liêm 蜚鐮 con gián, một thứ sâu bay hay ở bếp, chạm đến thì toả hơi thối ra tục gọi là chương lang 蟑螂'; Nguyễn Quốc Hùng: 'Phỉ liêm 蜚蠊: Con gián.'; 蠊 Âm Hán Việt: liêm" https://hvdic.thivien.net/whv/蜚; IPA: The Sino-Vietnamese reading phỉ liêm is stated by the source. It is transcribed as the row does: ph = f, hỏi tone ˧˩˧ (as in thủy 水 /tʰwi˧˩˧/), ngang tone ˧˧, and iê = iə.
   },
 };

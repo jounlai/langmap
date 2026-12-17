@@ -933,6 +933,7 @@ WORDS.olderbrother = {
     gcf: "plain",
     ssw: "plain",
     yai: "age",
+    bzg: "age",
   },
   routes: {
     age: {"color":"#db2777","emoji":"👆","en":"a word just for an older brother","ja":"兄だけを指す語","ko":"형만 가리키는 낱말","zh":"专指哥哥的词","yue":"專指哥哥嘅詞","vi":"từ riêng cho anh","th":"คำเฉพาะสำหรับพี่ชาย","id":"kata khusus untuk kakak","hi":"बड़े भाई का अलग शब्द","de":"eigenes Wort für den älteren Bruder","fr":"un mot propre au frère aîné","it":"una parola solo per il fratello maggiore","es":"una palabra solo para el hermano mayor","pt":"uma palavra só para o irmão mais velho","ru":"отдельное слово для старшего брата","uk":"окреме слово для старшого брата","ar":"كلمة خاصة بالأخ الأكبر","he":"מילה מיוחדת לאח הגדול","sw":"neno maalum kwa kaka mkubwa"},
@@ -1807,5 +1808,6 @@ WORDS.olderbrother = {
     gcf: ["frè", "fʁɛ"],  // English Wiktionary frè (Antillean Creole), citing Tourneux & Barbotin 1990 p. 142, Pinalie 2009 p. 147, Barbotin p. 96 "frè ... From French frère ... # brother ... References: Tourneux and Barbotin 1990, page 142" https://en.wiktionary.org/wiki/frè; IPA: Phonemic GEREC spelling the row uses (difé /dife): è = ɛ, r before a vowel = ʁ
     ssw: ["bhuti", "bʱuti"],  // English Wiktionary bhuti (Swazi), {{ss-noun|bhutí|1a|2a|bóbhutí}} 'brother' "{{ss-noun|bhutí|1a|2a|bóbhutí}} # brother" https://en.wiktionary.org/wiki/bhuti; IPA: Nguni spelling: bh = plain /b/ (b alone is implosive), other letters regular. Tone left unmarked, as in the row (emanti /emanti) [verifier: The word is confirmed: the Swazi entry has '# brother'. The IPA is wrong for this row, though. The row writes bh as bʱ (sibhakabhaka sibʱakabʱaka, libhele libʱe]
     yai: ["aka", "aˈka"],  // English Wiktionary ака (Yaghnobi), citing Andreev & Peshchereva's Yaghnobi texts and dictionary; brother translation table: Yaghnobi ако '(older brother)' "ака ... # (older) brother ... References: R:yai:Andreev; translation table: Yaghnobi: буродар, ако (older brother), вирот (younger brother)" IPA: Cyrillic ака written in the row's Latin transliteration, with final stress as in the row's ocha /oˈtʃa. Stress comes from regular Yaghnobi noun stress, not from a stated transcription (verifier should check)
+    bzg: ["macnen", "maknen"],  // Happart's Favorlang Vocabulary (Medhurst tr.) in Campbell 1896, s.v. macnen; the contrasting word for younger is beries ('a younger brother or sister') "macnen, an elder brother or sister, cousin or nephew." https://archive.org/download/cu31924026424675/cu31924026424675_djvu.txt; IPA: Dutch-style c before a consonant = /k/ (the row writes /k/ with c in similar spellings); other letters read as written. Caution: this is an elder-SIBLING word (it also covers elder sister), set against beries 'younger sibling'.
   },
 };

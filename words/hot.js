@@ -404,6 +404,7 @@ WORDS.hot = {
     mg: "plain",
     mi: "plain",
     to: "plain",
+    bzg: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -775,5 +776,6 @@ WORDS.hot = {
     mg: ["mafana", "maˈfana"],  // English Wiktionary 'mafana' (Malagasy) "Malagasy: mafana — 'hot'" https://en.wiktionary.org/wiki/mafana; IPA: Regular Malagasy stress on the penult, final -a kept as the row does (tsara /ˈtsara/, mangatsiaka /maŋɡaˈtsiaka/)
     mi: ["wera", "weɾa"],  // Te Aka Māori Dictionary (maoridictionary.co.nz), entry wera "wera (stative) 'be hot'; (verb) 'to burn'; (noun) 'heat'" https://maoridictionary.co.nz/search?keywords=wera; IPA: Māori orthography is phonemic; r = /ɾ/ as in the row (miraka /miɾaka/)
     to: ["vela", "vela"],  // English Wiktionary 'vela' (Tongan); translation table of 'hot' (having a high temperature) "Tongan: vela, adjective 1. hot" https://en.wiktionary.org/wiki/vela; IPA: Tongan orthography is phonemic; the row writes IPA = spelling (vai /vai/, lelei /lelei/)
+    bzg: ["matadach", "matadatʃ"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog), in the M section between Matacha and Matadicho "[Mata]dach, mi, ma, atadacha, hot. Patadach, trans. to heat. Matadach o baron, the southern monsoon. ... Atadacha warming" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rule: ch = /tʃ/ (chau /tʃau/, macha /matʃa/). The ma- headword follows the row's adjective style (makosum 'black'). The OCR clipped the start of the headword; its alphabetical place fixes it as Matadach.
   }
 };

@@ -412,6 +412,7 @@ WORDS.octopus = {
     yle: "plain",
     mkz: "plain",
     lo: "ink",
+    kaw: "kurita",
   },
   routes: {
     eight: {"color":"#2563eb","emoji":"8️⃣","en":"eight feet","ja":"8本の足","ko":"여덟 발","zh":"八条腿","yue":"八隻腳","vi":"tám chân","th":"แปดเท้า","id":"delapan kaki","hi":"आठ पैर","de":"acht Füße","fr":"huit pieds","it":"otto piedi","es":"ocho pies","pt":"oito pés","ru":"восемь ног","uk":"вісім ніг","ar":"ثماني أقدام","he":"שמונה רגליים","sw":"miguu minane"},
@@ -775,5 +776,6 @@ WORDS.octopus = {
     yle: ["kpé", "k͡pe"],  // English Wiktionary kpé (Levinson 2022 Yélî Dnye dictionary p.557).
     mkz: ["taladau", "taladau"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     lo: ["ປາມຶກ", "paː˩˧ mɯk˧"],  // English Wiktionary 'octopus' translation table Lao ປາມຶກ (cuttlefish, squid or octopus); SEAlang Lao dictionary ປາມຶກ paː mɨ̄k 'cuttlefish, squid, octopus' and ມຶກ mɨ̄k n. ink: literally 'ink fish'. One word for octopus and squid
+    kaw: ["ꦒꦸꦫꦶꦠ", "ɡurita"],  // Zoetmulder, Old Javanese–English Dictionary (1982), p. 560:9, via SEAlang OJED "gurita 560:9 a kind of polyp" http://sealang.net/ojed/; IPA: Regular Old Javanese romanization as the row uses it (warih, agni); 'polyp' is the older English word for an octopus, and the word is gurita 'octopus' in modern Javanese and Malay
   },
 };

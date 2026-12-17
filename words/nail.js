@@ -496,6 +496,9 @@ WORDS.nail = {
     nn: "naglaz",
     hsb: "nogut",
     csb: "nogut",
+    xlu: "plain",
+    xng: "kimusun",
+    bzg: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -961,5 +964,8 @@ WORDS.nail = {
     nn: ["nagl", "nɑɡl"],  // Nynorskordboka (ord.uib.no article 51781) s.v. nagl "nagl — tynn hornplate på dei ytste ledda av fingrar og tær hos menneske og aper; klippe neglene" https://ord.uib.no/nn/article/51781.json; IPA: Norwegian orthography, a = /ɑ/ as in row (vatn /vɑtn/)
     hsb: ["nochć", "nɔxtʃ"],  // pl.wiktionary nochć (język górnołużycki); en.wiktionary nochć "nochć [ˈnɔxt͡ʃ] — paznokieć"; IPA: pl.wiktionary and en.wiktionary /ˈnɔxt͡ʃ/
     csb: ["paznokc", "ˈpaznɔkts"],  // pl.wiktionary paznokc (język kaszubski); en.wiktionary paznokc "paznokc — paznokieć (pl); nail, fingernail (en)"; IPA: en.wiktionary /ˈpaz.nɔkt͡s/ (initial stress, as row wòda /ˈwɛda/); pl.wiktionary pɑ̈ˈznɔkts
+    xlu: ["tammūga-", "ˈtamːuːɡa"],  // eDiAna lemma 3570 CLuw. tammūga- (after Starke 1990, Melchert CLL:204, Yakubovich & Mouton 2023) "Cuneiform Luwian tammūga- 'nails' ... Starke 1990a:47 translates CLuw. tammūga with 'nails', which is supported by the genitival adjectives iššaraššanza 'of the hands' and pātaššanza 'of the feet'" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=3570; IPA: Transliteration (the spelling ta-am-mu-u-ga gives a double m and a long ū). Written in the row's style for a geminate, as in āssa- /ˈaːsːa/. The word occurs once, as a collective, meaning fingernails and toenails.
+    xng: ["ᠬᠢᠮᠤᠰᠤᠨ", "kimusun"],  // StarLing Mongolian etymology database (Starostin et al.), entry Proto-Mongolian *kimul-su "Meaning: claw, finger-nail ... Written Mongolian: kimusu(n) ... Middle Mongolian: kimusun (HY 46, SH), kimul (SH), qǝmǝrṣǝn (IM), qimusun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=nail&method_meaning=substring; IPA: Middle Mongolian form kimusun from the Hua-yi yiyu and the Secret History. Uyghur-Mongolian script spelled the way the row spells -usun nouns (ᠤᠰᠤᠨ usun).
+    bzg: ["aso", "aso"],  // Happart, Favorlang Vocabulary (1650), tr. Medhurst, repr. in Campbell, The Articles of Christian Instruction in Favorlang-Formosan (1896), archive.org cu31924026424675 "aso, a nail of the finger," https://archive.org/details/cu31924026424675; IPA: The Dutch-based Favorlang spelling read as the row already reads it (letters with their face value)
   }
 };

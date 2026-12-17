@@ -615,6 +615,7 @@ WORDS.china = {
     khq: "cina",
     mkz: "cina",
     vai: "cina",
+    kaw: "cina",
   },
   family2: {
     bo: "zhongguo",
@@ -1176,5 +1177,6 @@ WORDS.china = {
     khq: ["Šiin", "ʃiːn"],  // Unicode CLDR locale data, Koyra Chiini (khq), common/main/khq.xml.
     mkz: ["Sina", "sina"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     vai: ["ꕦꔤꕯ", "tʃaina"],  // CLDR common/main/vai.xml (+ vai_Latn.xml) https://github.com/unicode-org/cldr/blob/main/common/main/vai.xml.
+    kaw: ["ꦕꦶꦤ", "tʃina"],  // en.wiktionary 'Cina' (Old Javanese), citing Zoetmulder & Robson, Old Javanese-English Dictionary (1982), s.v. Cina "Old Javanese Cina: Borrowed from Sanskrit चीन (Cīna), itself likely deriving from Old Chinese 秦 (*zin) ... IPA /t͡ʃi.na/ ... Proper noun: China (a cultural region and civilization in East Asia ...) Synonym: Tatar. Furthe" https://en.wiktionary.org/wiki/Cina; IPA: Wiktionary gives /t͡ʃi.na/. Written in the row's Javanese script (ca + i, na), with c = /tʃ/ as in the row's ꦕꦤ꧀ꦢꦿ /tʃandra/. Route: the Sanskrit Cīna road. Caveat: the English Wiktionary entry is the only source I opened. I could not reach SEAlang's OJED page to read the Zoetmulder entry directly.
   },
 };

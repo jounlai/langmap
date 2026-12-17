@@ -544,6 +544,7 @@ WORDS.kill = {
     mi: "plain",
     rsk: "biti",
     tpi: "kill",
+    ohu: "wide",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1064,5 +1065,6 @@ WORDS.kill = {
     mi: ["patu", "patu"],  // Te Aka Māori Dictionary, patu "patu 1. (verb) (-a) to strike, hit, beat, assault, kill, subdue, ill-treat … whales which are killed (patua) here" https://maoridictionary.co.nz/search?keywords=patu; IPA: regular Māori spelling, unstressed like the row (kai, inu)
     rsk: ["забиц", "ˈzabits"],  // en.wiktionary забиц (Pannonian Rusyn) "забиц … (transitive) to drive in, to hammer in; (transitive) to kill, to execute; rhymes -abit͡s" IPA: regular Rusyn spelling with fixed penultimate stress (the source's rhyme -abit͡s); row style вода ˈvɔda, пиц pits
     tpi: ["kilim i dai", "kilim i dai"],  // en.wiktionary kilim (Tok Pisin), usage notes "Kilim does not always imply killing, nor does dai always imply death, but kilim i dai does." https://en.wiktionary.org/wiki/kilim; IPA: regular Tok Pisin spelling, as the row (kaikai kaikai, dring driŋ)
+    ohu: ["ölni", "ølni"],  // Szarvas & Simonyi, NySz II, s.v. 2. ÖL and még-öl (archive.org magyarnyelvtrt02szaruoft) "2. ÖL (... megh ölneek JordC. 598 ... meg ölni? NagyszC. 140): macto ... occido, neco ... interficio MA. um das leben bringen, töten PPB. Ne ölj: non occides (JordC. 366). ... Az farkas tégedet meg ewl: occidit (EhrC. 14" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: Pre-1526 codex citations: Jordánszky-kódex, Ehrenfeld-kódex, Domonkos-kódex 1517, and the infinitive in the Nagyszombati kódex (1512–13). Infinitive form as the row's eat/drink cells (ènni, ìnni). ö=/ø/.
   }
 };

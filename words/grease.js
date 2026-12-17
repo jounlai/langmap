@@ -437,6 +437,7 @@ WORDS.grease = {
     eu: "plain",
     lez: "plain",
     mi: "plain",
+    myz: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -845,5 +846,6 @@ WORDS.grease = {
     eu: ["gantz", "ɡants̻"],  // Euskaltzaindiaren Hiztegia gantz: 'Gai koipetsua… Frijitzeko gantza'; en.wiktionary gantz 'animal fat, grease' "gantz iz. Gai koipetsua, erraz urtzen dena, animalien gorputzaren hainbat ehunetan eratzen dena … Frijitzeko gantza." https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&view=frontpage&Itemid=410&lang=eu&bila=bai&sarrera=gantz; IPA: regular Basque spelling tz = /ts̻/, as in the row (beltz belts̻) [verifier: The word is confirmed. The IPA must use the IPA letter ɡ (U+0261), as the row does (suge s̺uɡe), not ASCII g.]
     lez: ["гъери", "ʁeri"],  // en.wiktionary гъери (Lezgi); en.wiktionary fat translation table "гъери noun: fat, grease, butter" IPA: regular Lezgian Cyrillic spelling (гъ = /ʁ/), as in the row (хъун qʰun, яд jad)
     mi: ["ngako", "ŋako"],  // Te Aka Māori Dictionary, ngako "ngako 1. (noun) (chemistry) fats … 2. (noun) fat (on meat), blubber" https://maoridictionary.co.nz/search?keywords=ngako; IPA: regular Māori spelling ng = /ŋ/; unstressed like the row
+    myz: ["ࡕࡉࡓࡁࡀ", "tirba"],  // Comprehensive Aramaic Lexicon (CAL), entry trb, trbˀ n.m. 'animal fat' (Drower/Macuch 486b) "trb, trbˀ (traḇ, tarbā) n.m. animal fat — 1 animal fat Common Aramaic ... Pashar Harshia 189: tirba ḏhizura : pig's fat" https://cal.huc.edu/oneentry.php?lemma=trb%20N&cits=all; IPA: CAL's Mandaic citation, in its standard Mandaic transliteration, is tirba. Written letter by letter in Mandaic script, t-i-r-b-a = ࡕࡉࡓࡁࡀ, and read as the row reads transliterations (ࡋࡄࡀࡌࡀ lahma). Pig fat fits the meaning exactly.
   }
 };

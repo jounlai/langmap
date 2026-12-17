@@ -512,6 +512,8 @@ WORDS.river = {
     fur: "flumen",
     xh: "plain",
     ban: "plain",
+    myz: "nahar",
+    xag: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -993,5 +995,7 @@ WORDS.river = {
     fur: ["flum", "flum"],  // English Wiktionary (via kaikki.org), Friulian 'flum'; also in the 'river' translation table "flum [noun] river; inherited from Latin flūmen" https://kaikki.org/dictionary/Friulian/meaning/f/fl/flum.jsonl; IPA: Regular Friulian spelling, one syllable, in the row's style (pes /pɛs)
     xh: ["umlambo", "umlaːmbo"],  // English Wiktionary (via kaikki.org), Xhosa 'umlambo'; also in the 'river' translation table "umlambo [noun] river" https://kaikki.org/dictionary/Xhosa/meaning/u/um/umlambo.jsonl; IPA: Regular Xhosa spelling with the long penultimate vowel the row marks (amanzi /amaːnzi, umama /umaːma)
     ban: ["tukad", "tukad"],  // English Wiktionary (via kaikki.org), Balinese 'tukad' "tukad [noun] river, stream" https://kaikki.org/dictionary/Balinese/meaning/t/tu/tukad.jsonl; IPA: Regular Balinese spelling written as is, as the row does (punyan /puɲan, gunung /ɡunuŋ)
+    myz: ["ࡍࡀࡄࡓࡀ", "nahra"],  // Comprehensive Aramaic Lexicon (CAL), entry nhr, nhrʾ n.m. 'river, canal', Mandaic citation from the Mandaean Book of John 109:14 (Lidzbarski 1915); cf. Drower/Macuch "JohnBook 109:14: damit lnahra iabiša ḏšitlia ˁlẖ lašatlia, 'you are like a dry river along which they do not plant plantings'" https://cal.huc.edu/oneentry.php?lemma=nhr%20N&cits=all; IPA: Mandaic transliteration nahra as printed in CAL (l-nahra = 'to/like a river'). The script follows the row's plain-letter spelling (n-a-h-r-a, like ࡊࡀࡋࡁࡀ kalba). The IPA follows the row's style (no length marks).
+    xag: ["tʼur", "tʼur"],  // W. Schulze, glossed reading of the Caucasian Albanian palimpsest, Mt Sinai M13 77v/76r, 2 Cor 11:26 (LMU Munich 'Old Udi' sheet, after Aleksidze 2003 and Schulze 2003) ""marak'esun-ux t'ur-m-oxoc / danger-PL river-PL-ABL / 'in danger of rivers'"" https://www.ats.uni-muenchen.de/service/milb/old_udi.pdf; IPA: Stem t'ur as segmented in Schulze's interlinear gloss. The ejective tʼ is written with ʼ as in the row (cʼe /tsʼe). It is distinct from the row's 'foot' tur, which has a plain t.
   }
 };

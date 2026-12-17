@@ -456,6 +456,7 @@ WORDS.worm = {
     as: "plain",
     to: "plain",
     sm: "plain",
+    bzg: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -882,5 +883,6 @@ WORDS.worm = {
     as: ["কেঁচু", "kẽsu"],  // Xobdo Assamese dictionary, s.v. কেঁচু; en.wiktionary কেঁচু "Xobdo: pron. ke~.su, 'any of numerous long, slender, soft-bodied, legless ... invertebrates'; Wiktionary: earthworm (kẽsu)" https://www.xobdo.org/dic/কেঁচু; IPA: Xobdo romanisation ke~.su; Assamese চ=/s/ as row জুই /zui
     to: ["ʻunufe", "ʔunufe"],  // en.wiktionary ʻunufe (Tongan) "ʻunufe /ʔu.nu.fe/ noun: worm, caterpillar, grub" https://en.wiktionary.org/wiki/ʻunufe; IPA: Wiktionary to-IPA; ʻ=/ʔ/ as row faʻē /faʔeː
     sm: ["anufe", "anufe"],  // POLLEX-Online, Samoan reflex (Pratt 1911, McP) "Samoan Anufe — Caterpillar. Worms, including intestinal worms (McP)." https://pollex.org.nz/search/?query=anufe&field=entry; IPA: regular Samoan orthography (PPn *ʔ lost in Samoan, so no glottal)
+    bzg: ["kilal", "kilal"],  // Happart, Favorlang Vocabulary (1650), in Campbell 1896 (archive.org cu31924026424675) "kilal, an earth-worm." https://archive.org/details/cu31924026424675; IPA: Letters with their face value, as in the row's other plain-letter forms (kier /kier/)
   }
 };

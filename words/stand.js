@@ -512,6 +512,7 @@ WORDS.stand = {
     csb: "steh",
     su: "plain",
     so: "plain",
+    xng: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -981,5 +982,6 @@ WORDS.stand = {
     csb: ["stojec", "ˈstɔjɛts"],  // English Wiktionary 'stojec' (Kashubian) "stojec (impf; pf stac) — intransitive: to stand (to be positioned vertically; on one's feet)" https://en.wiktionary.org/wiki/stojec; IPA: Kashubian orthography (c=ts, as in the row's jesc /jɛsts/); stress on the first syllable
     su: ["nangtung", "naŋtuŋ"],  // English Wiktionary 'nangtung' (Sundanese) "nangtung — (loma) to stand" https://en.wiktionary.org/wiki/nangtung; IPA: Sundanese phonemic spelling (ng=ŋ), read the way the row does (dahar /dahar/)
     so: ["istaag", "istaːɡ"],  // English Wiktionary 'istaag' (Somali) "istaag — verb: to stop; to stand up" https://en.wiktionary.org/wiki/istaag; IPA: Somali orthography: aa=aː; imperative citation form as in the row (cun /ʕun/)
+    xng: ["ᠪᠠᠶᠢ", "baji"],  // Nugteren, H. 2011. Mongolic Phonology and the Qinghai-Gansu Languages (LOT 289), Comparative Supplement s.v. *baï- "*baï- 'to stand still, to stop, to pause'. ... MMo SH baiyi- H12, HY bayi- M39, Muq bai- P109b, bayi- P115a. WM bayi- L72b." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: The Hua-yi yiyu form bayi- is given as a bare stem, as in the row's come ᠢᠷᠡ /ire/, which uses the same source. Caveat: Nugteren's gloss is 'stand still, stop'; *bos- is 'get up, stand up'.
   }
 };

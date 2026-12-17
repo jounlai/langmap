@@ -560,6 +560,7 @@ WORDS.skin = {
     kl: "plain",
     vep: "plain",
     sd: "plain",
+    bzg: "plain",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1085,5 +1086,6 @@ WORDS.skin = {
     kl: ["ameq", "ameq"],  // en.wiktionary ameq (Greenlandic), refs DAKA, Katersat "ameq (plural amiit) skin … qaamasunik amillit 'light-skinned people'" https://en.wiktionary.org/wiki/ameq; IPA: the row writes IPA the same as the spelling (imeq imeq)
     vep: ["nahk", "nahk"],  // en.wiktionary nahk (Veps) "nahk … skin; leather; (animal) skin, hide; from Proto-Finnic *nahka" https://en.wiktionary.org/wiki/nahk; IPA: regular Veps spelling, as in the row (vezi ˈvezi)
     sd: ["کل", "kʰələ"],  // en.wiktionary کل (Sindhi), refs Mewaram, Baloch "کَلَ khala f … (anatomy) skin; (botany) bark" https://en.wiktionary.org/wiki/کل; IPA: Wiktionary IPA [kʰələ]
+    bzg: ["bog", "boɡ"],  // Happart's Favorlang Vocabulary (1650), tr. W.H. Medhurst, in W. Campbell, The Articles of Christian Instruction in Favorlang-Formosan (1896), s.v. bog; also ABVD Babuza Ts82 (Tsuchida 1982) 'skin' bog/bogh, source (7) "bog, or bogh, the body ; the skin of a man or beast before it is stripped off; also the outer bark or shell of anything" https://archive.org/download/cu31924026424675/cu31924026424675_djvu.txt; IPA: The row's Dutch-era Favorlang spelling read letter for letter (o=/o/, g=/ɡ/), as the row already does with to /to/ and bato /bato/. 'bogh' is a spelling variant.
   }
 };

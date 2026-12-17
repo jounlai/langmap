@@ -541,6 +541,8 @@ WORDS.wing = {
     si: "plain",
     myv: "plain",
     tpi: "plain",
+    xng: "plain",
+    yug: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1052,5 +1054,7 @@ WORDS.wing = {
     si: ["පියාපත", "pijaːpətə"],  // Wiktionary Sinhalese පියාපත "පියාපත piyāpata noun: feather, wing; IPA /pijaːpət̪ə/"; IPA: Wiktionary IPA (dental mark dropped as row ʋaturə)
     myv: ["паця", "ˈpatsʲa"],  // Wiktionary Erzya паця; English 'wing' translation table (паця, сёлмо) "паця paća noun: wing; IPA /pat͡sʲa/"; IPA: Wiktionary IPA, row style (ава ˈava)
     tpi: ["han", "han"],  // Wiktionary Tok Pisin han; English 'wing' translation table (part of an animal: han) "han noun: hand; arm; foreleg (of an animal); wing (of a bird)"; IPA: regular Tok Pisin orthography (row wara /wara)
+    xng: ["ᠵᠢᠭᠦᠷ", "dʒiyr"],  // Starostin–Dybo–Mudrak, Mongolian etymology database (StarLing monget), entry Proto-Mongolian *ǯiɣür "Proto-Mongolian: *ǯiɣür — Meaning: wing — Written Mongolian: ǯigür (L 1053) — Middle Mongolian: ǯǝu'ur (HY 15), ǯi'ur (SH), ǯebūr (Lig.VMI)" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Falt%2Fmonget&text_meaning=wing&method_meaning=substring; IPA: Secret History ǯi'ür with the front vowel of Written Mongolian ǯigür. The intervocalic ɣ before ü is dropped, as the row does for ᠵᠡᠭᠦᠨ /dʒewyn/, ᠲᠡᠷᠢᠭᠦᠨ /teriyn/ and ᠡᠭᠦᠯᠡᠨ /eylen/. The script follows Written Mongolian ǯigür.
+    yug: ["кэʼй", "kɛʔj"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *geʔj "Proto-Yenisseian: *geʔj — Meaning: wing — Ket: kɛʔj, pl. kēŋ//kɛŋǝn 5 — Yug: kɛʔj, pl. kɛjǝŋ 5 (more often: kɛjat 5, pl. kɛjadɨŋ 5) — Comments: ССЕ 226. Werner 1, 420" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=wing&method_meaning=substring; IPA: IPA from the database transcription (the headword form; the source notes kɛjat as more frequent). Cyrillic by the row's rules: ɛ → э, ʔ → ʼ, j → й (хумылʲей /xumɨʎej/).
   }
 };

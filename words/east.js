@@ -853,6 +853,8 @@ WORDS.east = {
     psi: "plain",
     alq: "dawn",
     kqz: "rising",
+    xlu: "plain",
+    bzg: "plain",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1646,5 +1648,7 @@ WORDS.east = {
     psi: ["سور آلېک", "sor alek"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     alq: ["wàbanong", "waːbanoŋ"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kqz: ["sorebnaǂoaxaǀxāb", "sorebnaǂoaxaǀxaːb"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
+    xlu: ["kistami-", "ˈkistami"],  // eDiAna lemma 2410 HLuw. /kistam(i)-/ (ORIENS)ki-sà-ta-mi- "Hieroglyphic Luwian /kistam(i)-/, (ORIENS)ki-sà-ta-mi- 'east' ... elucidated by way of the bilingual inscription KARATEPE 1, where it translates Phoenician b-mṣʾ šmš 'in the rising of the sun'" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=2410; IPA: eDiAna's phonemic form /kistam(i)-/ with initial stress, as elsewhere in the row. eDiAna says the sibilant may have been [ʃ]. The row writes every sibilant as s.
+    bzg: ["bajan", "bajan"],  // Happart, Favorlang Vocabulary (1650), in Campbell 1896 (archive.org cu31924026424675) "bajan, the east. ... bayan, the east. ... bar-bayan, the east wind" https://archive.org/details/cu31924026424675; IPA: Row convention: Dutch j = /j/ (ijo /ijo/). The variant spelling bayan gives the same /bajan/.
   },
 };

@@ -571,6 +571,7 @@ WORDS.laugh = {
     kw: "plain",
     ga: "plain",
     ckb: "xand",
+    xpr: "xand",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1105,5 +1106,6 @@ WORDS.laugh = {
     kw: ["hwerthin", "ˈhwɛrθɪn"],  // Wiktionary Cornish hwerthin "hwerthin verb: to laugh"; IPA: regular SWF Cornish orthography as row (dybri ˈdɪbri, koska ˈkɔska)
     ga: ["déan gáire", "dʲiːnˠ ˈɡɑːɾʲə"],  // focloir.ie 'laugh' verb; Wiktionary déan, gáire "laugh verb 1 be laughing: bheith ag gáire, gáire a dhéanamh; 'he laughed when he heard it: rinne sé gáire nuair a chuala sé é'" https://www.focloir.ie/en/dictionary/ei/laugh; IPA: Wiktionary IPA déan (Connacht /dʲiːnˠ/), gáire /ˈɡɑːɾʲə/
     ckb: ["پێکەنین", "peːkaˈniːn"],  // Wiktionary English 'laugh' translation table, Central Kurdish "show mirth: Central Kurdish پێکەنین (pêkenîn)"; IPA: Wiktionary romanization pêkenîn, row style infinitive stress (xawˈtɪn)
+    xpr: ["xand-", "xand"],  // IE-CoR, Parthian lexeme for 'laugh' (cognate set Proto-Indo-Iranian *kʰand-) "laugh | xandēd | xandeːd | xandeːd | xndyd | *kʰand- [Proto-Indo-Iranic]" https://iecor.clld.org/languages/parthian; IPA: The source gives the phonemic form /xandeːd/, cut to the stem as the row does (āxwar-, pī-, xwsp-).
   }
 };

@@ -453,6 +453,7 @@ WORDS.burn = {
     cjy: "plain",
     nan_qz: "plain",
     nan_zz: "plain",
+    xng: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -872,5 +873,6 @@ WORDS.burn = {
     cjy: ["烧", "sau˩"],  // Wiktionary 燒 (Jin, Taiyuan) "燒 to burn; Jin Taiyuan sau1 /sau¹¹/ (dated)"; IPA: Wiktionary Taiyuan IPA, row writes 11 as ˩ (灰 xuei˩)
     nan_qz: ["烧", "sio˧˧"],  // Wiktionary 燒 (Hokkien sio 'to burn', Quanzhou value) "燒 to burn; Hokkien (Xiamen, Quanzhou, Zhangzhou) POJ sio, IPA /sio³³/ among listed values; cf. same page set 斟 Quanzhou /t͡sim³³/"; IPA: Wiktionary IPA; Quanzhou yinping 33 as row (飞机 hui˧˧ ki˧˧)
     nan_zz: ["烧", "sio˦˦"],  // Wiktionary 燒 (Hokkien sio 'to burn'); 教育部臺灣台語常用詞辭典 燒 sio 使東西著火 (as nan row) "燒 to burn; Hokkien POJ sio, IPA /sio⁴⁴/"; IPA: Wiktionary IPA; Zhangzhou yinping 44 as row (飞机 hui˦˦ ki˦˦)
+    xng: ["ᠲᠦᠯᠡ", "tyle"],  // StarLing Mongolian etymology database, entry Proto-Mongolian *tüle- "Proto-Mongolian: *tüle- ... Meaning: to burn ... Written Mongolian: tüle- (L 852) Middle Mongolian: tulɛ- (IM), tulä- (MA), tulē- (SH), tūle- (Lig.VMI)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=burn&method_meaning=substring; IPA: Bare verb stem, as the row gives eat (ide) and drink (uu). ü is written y, as in the row's nidyn and ʃidyn.
   }
 };

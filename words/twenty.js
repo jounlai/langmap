@@ -967,6 +967,7 @@ WORDS.twenty = {
     kqz: "tens",
     umu: "plain",
     wic: "plain",
+    yug: "plain",
   },
   routes: {
     tens: {"color":"#2563eb","emoji":"🔟","en":"two and the free word for ten","ja":"二と「十」の語","ko":"둘과 ‘열’이라는 낱말","zh":"二加“十”这个词","yue":"二加「十」呢個詞","vi":"hai và từ “mười”","th":"สองกับคำว่าสิบ","id":"dua dan kata untuk sepuluh","hi":"दो और दस का शब्द","de":"zwei und das Wort für zehn","fr":"deux et le mot pour dix","it":"due e la parola per dieci","es":"dos y la palabra para diez","pt":"dois e a palavra para dez","ru":"два и слово «десять»","uk":"два і слово «десять»","ar":"اثنان وكلمة عشرة","he":"שתיים והמילה עשר","sw":"mbili na neno la kumi"},
@@ -1873,5 +1874,6 @@ WORDS.twenty = {
     kqz: ["ǀam tjisi", "ǀam tʃisi"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     umu: ["takwiːnnáxke", "takwiːnnaxke"],  // Chan, Numeral Systems of the World's Languages: Munsee (data from John O'Meara, 1994).
     wic: ["ʔass hakiːcksiʔih", "ʔass hakiːtsksiʔih"],  // Chan, Eugene S. L. Numeral Systems of the World's Languages: Wichita (data from David S. Rood, 1995/2016).
+    yug: ["эʼк", "ɛʔk"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔeʔk "Proto-Yenisseian: *ʔeʔk (~x-) — Meaning: twenty — Ket: ɛʔk, pred. ɛkśeń 5; South. ɛkś 5 — Yug: ɛʔk, pred. ɛksɨ 5 — Comments: ССЕ 186. Werner 1, 256." https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=twenty&method_meaning=substring; IPA: IPA from the database transcription. Cyrillic by the row's rules: ɛ → э, ʔ → ʼ. This matches the ket row's эʼк /ɛʔk/.
   },
 };

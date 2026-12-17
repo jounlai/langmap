@@ -496,6 +496,7 @@ WORDS.walk = {
     nn: "plain",
     eu: "plain",
     crh: "yori",
+    bzg: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -962,5 +963,6 @@ WORDS.walk = {
     nn: ["gå", "ɡoː"],  // en.Wiktionary gå (Norwegian Nynorsk) "gå: IPA /ɡoː/; from Old Norse gá; to walk, to go" https://en.wiktionary.org/wiki/gå; IPA: Wiktionary IPA
     eu: ["ibili", "iβili"],  // en.Wiktionary ibili (Basque) "ibili: to move, walk, go about; IPA /ibili/ [i.β̞i.li] (Navarro-Lapurdian)" https://en.wiktionary.org/wiki/ibili; IPA: Wiktionary IPA with the row's lenition (edan eðan)
     crh: ["yürmek", "jyrˈmek"],  // en.Wiktionary yürmek (Crimean Tatar) "yürmek: to go; to walk" https://en.wiktionary.org/wiki/yürmek; IPA: regular Latin orthography, row style kelmek kelˈmek, yürek jyˈrek
+    bzg: ["mosa", "mosa"],  // Austronesian Comparative Dictionary (lexibank/acd forms.csv), Favorlang/Babuza, cognate set 6657 ""19018 (Favorlang/Babuza) | mosa | to walk" — same cognate set: Favorlang/Babuza m-usa 'to go', and m-usa 'to go' in other Formosan languages" https://acd.clld.org/; IPA: Plain Favorlang letters read the way the row reads them (man /man/, mikod /mikod/, mita /mita/). The m- verb form is kept, as in the row's sit mikod and drink micham.
   }
 };

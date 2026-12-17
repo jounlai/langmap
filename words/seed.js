@@ -484,6 +484,7 @@ WORDS.seed = {
     oc: "plain",
     ast: "sehmn",
     to: "plain",
+    xlu: "plain",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -932,5 +933,6 @@ WORDS.seed = {
     oc: ["grana", "ˈɡɾanɔ"],  // oc.wiktionary grana (Occitan Wiktionary) ""Semença d'una planta"; "Ovul fecondat que dona una planta novèla après dispersion e germinacion"; Languedocian /ˈgɾano̞/" https://oc.wiktionary.org/wiki/grana; IPA: Occitan Wiktionary Languedocian IPA; final -a written ɔ as in the row (aiga /ˈajɡɔ/)
     ast: ["semiente", "seˈmjente"],  // en.wiktionary semiente (Asturian section: 'seed', synonym grana); Wiktionary 'seed' translation table (Asturian pebilla, semiente) "Asturian semiente f, pl. semientes: "seed"" https://en.wiktionary.org/wiki/semiente; IPA: Regular Asturian spelling, which matches Spanish here (Wiktionary Spanish semiente /seˈmjente/), in the row's style (madre /ˈmaðɾe/)
     to: ["tenga", "teŋa"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (PN.TEGA.1C) ""Tongan | PN.TEGA.1C | Tenga | Seed, pip, grain"" https://pollex.eva.mpg.de/entry/tega.1c/; IPA: Regular Tongan orthography (ng = ŋ), in the row's style (faʻē /faʔeː/)
+    xlu: ["warwalan(a)-", "ˈwarwalan"],  // eDiAna, HLuw. /warwala(n)-/ and Luwian warwalan(a)- "the meaning of the noun is clear, both because of its cognate link with CLuw. warwalan(a)- 'seed' ... ALEPPO 2, §16 ... /taskwaradi=ba=wa=tta urwalan=za ni sarra awidi/, meaning 'The seed shall not come up for him ... fr" https://www.ediana.gwi.uni-muenchen.de/dictionary.php; IPA: eDiAna phonemic stem /warwalan-/; row style for Luwian stems (zurni- /ˈtsurni/)
   }
 };

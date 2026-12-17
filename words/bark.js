@@ -432,6 +432,7 @@ WORDS.bark = {
     nn: "barkuz",
     oc: "rusko",
     fur: "scortea",
+    xng: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -823,5 +824,6 @@ WORDS.bark = {
     nn: ["bork", "bɔrk"],  // Nynorskordboka (ordbokene.no) s.v. bork 1 "bork 1 (substantiv, hankjønn) 1. ytste vernande lag på tre og buskar" https://ordbokene.no/nob/nn/bork; IPA: Norwegian orthography: short o before rk = /ɔ/, as in row style (vatn /vɑtn/)
     oc: ["rusca", "ˈryskɔ"],  // fr.wiktionary rusca (Occitan) "rusca \ˈrysko̯\ — Écorce."; IPA: fr.wiktionary \ˈrysko̯\; final -a as ɔ per row style
     fur: ["scuarce", "ˈskwartʃe"],  // pl.wiktionary scuarce (język friulski) 'kora'; en.wiktionary scuarce 'bark (of a tree)' "scuarce — kora (pl); bark (of a tree) (en)"; IPA: Friulian orthography: ua = /wa/, c before e = /tʃ/; row aghe /ˈaɡe/
+    xng: ["ᠬᠥᠷᠦᠰᠦ", "kørisy"],  // StarLing Mongolic etymological database (EDAL), entry Proto-Mongolian *körü-sü "Meaning: bark, upper stratum ... Written Mongolian: körüsü(n), körüdesü(n) (L 491) Middle Mongolian: korisu (SH) Khalkha: xörs" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=bark&method_meaning=substring; IPA: The Secret History has korisu, which reads körisü (StarLing does not mark ö/ü). The row writes ö as ø and ü as y, so the IPA is kørisy. The surface is Written Mongolian körüsü. The row already pairs a Written Mongolian surface with a Middle Mongol reading: ᠬᠦᠢᠲᠡᠨ /køjiten/.
   }
 };

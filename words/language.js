@@ -989,6 +989,7 @@ WORDS.language = {
     aiw: "mouth",
     dbl: "plain",
     yuc: "speech",
+    myz: "tongue",
   },
   routes: {
     tongue: {"color":"#dc2626","emoji":"👅","en":"the tongue (langue, язык, dil)","ja":"舌（langue, язык, dil）","ko":"혀 (langue, язык, dil)","zh":"舌头（langue、язык、dil）","yue":"脷（langue、язык、dil）","vi":"cái lưỡi (langue, язык, dil)","th":"ลิ้น (langue, язык, dil)","id":"lidah (langue, язык, dil)","hi":"जीभ (langue, язык, dil)","de":"die Zunge (langue, язык, dil)","fr":"l'organe, la langue (langue, язык, dil)","it":"l'organo, la lingua (langue, язык, dil)","es":"el órgano, la lengua (langue, язык, dil)","pt":"o órgão, a língua (langue, язык, dil)","ru":"орган язык (langue, язык, dil)","uk":"орган язик (langue, язык, dil)","ar":"اللسان (langue, язык, dil)","he":"הלשון (langue, язык, dil)","sw":"ulimi (langue, язык, dil)"},
@@ -1917,5 +1918,6 @@ WORDS.language = {
     aiw: ["af", "af"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     dbl: ["guwal", "ˈɡuwal"],  // Dixon, R. M. W. (2025) The Anatomy of Avoidance, Data base 2: Complete lexicon of Dyirbal Jalnguy (De Gruyter), col. 6 =.
     yuc: ["goʼwedene", "ɡoʔwedene"],  // Linn (2001) A Grammar of Euchee (Yuchi).
+    myz: ["ࡋࡉࡔࡀࡍࡀ", "liʃana"],  // Comprehensive Aramaic Lexicon (CAL), lšn, lšnˀ: sense 2 'language' tagged Common Aramaic, with Mandaic citations for other senses of the same lexeme; the Mandaic endonym Lishāna d-Mandāyi (Wikipedia, Mandaic language) "lšn, lšnˀ (liššān, liššānā), n.m. 1 tongue ... 2 language; also a group speaking the same language [Common Aramaic]; native name of Mandaic: 'Lishāna d-Mandāyì'" https://cal.huc.edu/oneentry.php?lemma=l%24n%20N&cits=all; IPA: Same word and same IPA as the row's existing tongue cell (ࡋࡉࡔࡀࡍࡀ /liʃana/), so this is a tongue/language polysemy. Caution: CAL gives no Mandaic-specific citation for the 'language' sense; the support is the Common Aramaic tag plus the endonym.
   },
 };

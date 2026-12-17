@@ -587,6 +587,7 @@ WORDS.small = {
     su: "plain",
     crh: "kicug",
     bik: "plain",
+    bzg: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1146,5 +1147,6 @@ WORDS.small = {
     su: ["leutik", "lɯtik"],  // su.wiktionary leutik (Sundanese Wiktionary) "adjective: "ukuran anu teu gedé" (Indonesian: kecil)" https://su.wiktionary.org/wiki/leutik; IPA: Regular Sundanese orthography, using the row's convention eu = ɯ (seuneu /sɯnɯ/)
     crh: ["kiçik", "kiˈtʃik"],  // en.wiktionary kiçik (Crimean Tatar section); ko.wiktionary kiçik (Crimean Tatar adjective, Cyrillic кичик) "Crimean Tatar adjective kiçik: "small, little"" https://en.wiktionary.org/wiki/ki%C3%A7ik; IPA: Regular Crimean Tatar Latin orthography (ç = tʃ), with final stress as in the row (ateş /aˈteʃ/, yahşı /jaχˈʃɯ/)
     bik: ["sadit", "saˈdit"],  // en.wiktionary sadít (Central Bikol) "adjective: diminutive in size; faint or high-pitched voice; low volume. IPA /saˈdit/ [saˈd̪it]" https://en.wiktionary.org/wiki/sadit; IPA: Wiktionary IPA /saˈdit/
+    bzg: ["gummo", "ɡumːo"],  // Happart/Medhurst 1840, Dictionary of the Favorlang dialect "Gummo, small. (cf. 'Majed ... small, fine; but it is only said of many'; 'Koezi, few, small of itself')" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rule: a double consonant is long (dasso → dasːo)
   }
 };

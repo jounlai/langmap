@@ -447,6 +447,7 @@ WORDS.wash = {
     eu: "plain",
     oc: "lewh",
     sa_edu: "plain",
+    myz: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -862,5 +863,6 @@ WORDS.wash = {
     eu: ["garbitu", "ɡarbitu"],  // English Wiktionary garbitu; Basque in the 'wash' translation table (garbitu, ikuzi) "garbitu: to clean, to wipe; to clear. IPA /ɡarbitu/. Listed under 'wash: to clean with water': Basque garbitu, ikuzi" https://en.wiktionary.org/wiki/garbitu; IPA: Wiktionary phonemic IPA. Note: garbitu is the everyday verb (eskuak garbitu 'wash your hands'); ikuzi is the narrower word
     oc: ["lavar", "laˈba"],  // English Wiktionary lavar (Occitan); Occitan in the 'wash' translation table "lavar (Occitan) verb: to wash" https://en.wiktionary.org/wiki/lavar; IPA: Languedocien reading the row already uses: v = /b/ (veire /ˈbejre/), silent infinitive -r (cantar /kanˈta/)
     sa_edu: ["क्षालयति", "kʂaːlɐjɐti"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 327 "2. kṣal (related to √kṣar) cl. 10. P. kṣālayati to wash, wash off; purify, cleanse, clean, Śiś. i, 38; Kathās.; Hit." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzal&input=slp1&output=iast; IPA: regular Devanagari reading, 3sg present like the row's खादति /kʰaːdɐti/
+    myz: ["ࡀࡔࡉࡂ", "aʃiɡ"],  // Comprehensive Aramaic Lexicon (CAL), entry šwg vb.; also entry ḥll vb. (Ginza Yamina 18:5) "šwg ... C ˀafˁel to wash ... to wash Gal, PTA, CPA, Syr, Man; GY 18:5 'bparzla nkus uhalil uašig unaqid ubašil uakul : slaughter it with an iron utensil, cleanse, wash, de-vein, cook, and eat it'" https://cal.huc.edu/oneentry.php?lemma=%24wg%20V&cits=all; IPA: Mandaic plene spelling a-š-i-g as attested in GY 18:5 (uašig); row romanization style (akal, ʃta)
   }
 };

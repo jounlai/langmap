@@ -617,6 +617,9 @@ WORDS.hair = {
     ja_edo: "fa",
     sah: "plain",
     xal: "husun",
+    bzg: "plain",
+    oar: "sar",
+    xlu: "plain",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1214,5 +1217,8 @@ WORDS.hair = {
     ja_edo: ["髮", "kami"],  // 精選版 日本国語大辞典 via kotobank, s.v. かみ【髪】 "かみ【髪】① 頭に生える毛。髪の毛。頭髪。… ②結った髪の毛 …「縫物髪(カミ)もよく仕おぼえつる」(読本・昔話稲妻表紙（1806）)" https://kotobank.jp/word/髪; IPA: Kana reading かみ from the dictionary. Old character form as the row uses (齒, 寢).
     sah: ["баттах", "batˈtax"],  // English Wiktionary 'баттах' (Yakut) "баттах — noun (topic Hair): hair" IPA: Sakha Cyrillic with final stress, as in the row (ийэ /iˈje/)
     xal: ["үсн", "ysn̩"],  // English Wiktionary 'үсн' (Kalmyk) "үсн (ᡉᠰᡉᠨ) — hair; IPA /yˈsən/" IPA: Wiktionary /yˈsən/, written in the row's style for the same ending (усн /usn̩/)
+    bzg: ["tau", "tau"],  // Happart, Dictionary of the Favorlang dialect of the Formosan language, tr. W.H. Medhurst (1840), archive.org dictionaryfavor00happgoog (same source as the row: To 'water', Nai 'mother', Abas 'sea') "Tau, the hair of the head. (OCR reads 'Ton'; the alphabetical slot between Tattuppuk and Taugo fixes it as Tau. Compare 'Rattij, a hair' = a single hair)" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row's Dutch-based spelling read as written (chau → tʃau); au = /au/
+    oar: ["שער", "saʕar"],  // Comprehensive Aramaic Lexicon (CAL), sˁr n.m. 'hair' (Common Aramaic; Dan 3:27) "sˁr, sˁrˀ (săˁar, saˁrā) n.m. hair 1 hair Common Aramaic ... Dan 3:27 שְׂעַר רֵאשְׁהוֹן śəˁar reˀšəhōn" https://cal.huc.edu/oneentry.php?lemma=s%28r%20N&cits=all; IPA: CAL vocalization śəˁar/săˁar, the construct shape as in the row's זרע /zraʕ/ [verifier: The word is confirmed: CAL sˁr, sˁrˀ (săˁar, saˁrā) n.m. 'hair', Common Aramaic. The row's זרע /zraʕ/ is CAL's own absolute vocalization (zraˁ), not a construct]
+    xlu: ["tappān(i)-", "ˈtapːaːn"],  // eDiAna, Cuneiform Luwian tappān(i)- 'hair' (lemma 3190) "Starke 1990a:54, by way of comparison between the Hittite sequence tētana- laplēpa- enera- ... and CLuw. tappān(i)- ... lalp(i)- ... kuwannan(i)- 'hair ... eyelash ... eyebrow' ..., could show that tappān(i)- must denote" https://www.ediana.gwi.uni-muenchen.de/dictionary.php; IPA: Row convention for Cuneiform Luwian stems (tappaš- /ˈtapːas/, tummant- /ˈtumːant/): geminate pp = /pː/, ā = /aː/ [verifier: eDiAna headword 3190 'tappān(i)-' is glossed 'hair'. For stems with optional parts, the row leaves the optional part out (ipala/i- /ˈipala/), and the batch's se]
   }
 };

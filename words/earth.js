@@ -1231,6 +1231,7 @@ WORDS.earth = {
     ets: "plain",
     psi: "plain",
     mwk: "plain",
+    yug: "plain",
   },
   routes: {
     dheghom: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *dʰéǵʰōm (земля, žemė, dhe)","ja":"インド・ヨーロッパ祖語 *dʰéǵʰōm (земля, žemė, dhe)","ko":"인도유럽 조어 *dʰéǵʰōm (земля, žemė, dhe)","zh":"原始印欧语 *dʰéǵʰōm (земля, žemė, dhe)","yue":"原始印歐語 *dʰéǵʰōm (земля, žemė, dhe)","vi":"tiếng Ấn-Âu nguyên thủy *dʰéǵʰōm (земля, žemė, dhe)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰéǵʰōm (земля, žemė, dhe)","id":"Proto-Indo-Eropa *dʰéǵʰōm (земля, žemė, dhe)","hi":"आदि-भारोपीय *dʰéǵʰōm (земля, žemė, dhe)","de":"urindogermanisch *dʰéǵʰōm (земля, žemė, dhe)","fr":"le proto-indo-européen *dʰéǵʰōm (земля, žemė, dhe)","it":"il protoindoeuropeo *dʰéǵʰōm (земля, žemė, dhe)","es":"el protoindoeuropeo *dʰéǵʰōm (земля, žemė, dhe)","pt":"o proto-indo-europeu *dʰéǵʰōm (земля, žemė, dhe)","ru":"праиндоевропейское *dʰéǵʰōm (земля, žemė, dhe)","uk":"праіндоєвропейське *dʰéǵʰōm (земля, žemė, dhe)","ar":"الهندية الأوروبية الأم *dʰéǵʰōm (земля، žemė، dhe)","he":"הפרוטו-הודו-אירופית *dʰéǵʰōm (земля, žemė, dhe)","sw":"Kihindi-Ulaya asilia *dʰéǵʰōm (земля, žemė, dhe)"},
@@ -2473,5 +2474,6 @@ WORDS.earth = {
     ets: ["ọtọ", "ɔtɔ"],  // Elimelech, B. (1976) A Tonal Grammar of Etsako, UCLA Working Papers in Phonetics 35, Appendix A 'A Comparative Wordlist'.
     psi: ["پو", "po"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     mwk: ["banku", "banku"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
+    yug: ["баʼӈ", "baʔŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *baʔŋ "Proto-Yenisseian: *baʔŋ — Meaning: earth — Ket: baʔŋ; baŋŋus 5, pl. baŋŋuŋ 5 "dug-out" — Yug: baʔŋ — Kottish: paŋ, pl. -an "Erde, Land; Stelle; Thon"" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=earth&method_meaning=substring; IPA: IPA from the database transcription. Cyrillic by the row's rules: ʔ → ʼ, ŋ → ӈ (доӈ /doŋ/). This matches the ket row's баʼӈ /baʔŋ/.
   }
 };

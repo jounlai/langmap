@@ -571,6 +571,7 @@ WORDS.tail = {
     kaw: "buntut",
     xng: "plain",
     so: "plain",
+    ohu: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1121,5 +1122,6 @@ WORDS.tail = {
     kaw: ["ꦧꦸꦤ꧀ꦠꦸꦠ꧀", "buntut"],  // en.wiktionary, Old Javanese buntut (read through kaikki.org Old Javanese), from Proto-Malayo-Polynesian *buntut "buntut (noun): tail (of an animal)" https://en.wiktionary.org/wiki/buntut; IPA: Old Javanese transliteration is phonemic (row: warih /warih); written in Javanese script as the row does
     xng: ["ᠰᠡᠭᠦᠯ", "seyl"],  // StarLing Mongolic etymological database (EDAL), entry Proto-Mongolian *seɣül "Meaning: tail; end ... Written Mongolian: segül (L 683) Middle Mongolian: se'ul (HY 15, SH), sūl, sɛbūl (IM), sul, siul (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=tail&method_meaning=substring; IPA: Secret History se'ül, rendered by the row's convention for the hiatus (ᠲᠡᠷᠢᠭᠦᠨ teri'ün → teriyn). Surface spelling matches the cmg row's ᠰᠡᠭᠦᠯ.
     so: ["dabo", "dabo"],  // Wiktionary dabo (Somali), citing Reinisch 1902 p. 97 "dabo — Noun (f): (anatomy) tail. Cognate with Rendille dab and Boni debe; related to dib" https://en.wiktionary.org/wiki/dabo; IPA: Regular Somali spelling, as the row writes biyo /bijo
+    ohu: ["farok", "fɒrok"],  // UESz, entry farok, uesz-F.pdf "farok A: 1202–1203 k./ Forc [szn.] ...; 1372 u./ farkanac (JókK. 149) ... J: 1. ... 'az állati test hátulsó, többnyire elvékonyodó, kinyúló része | Schwanz, Schweif' ... 1372 u./ 'ua.' (JókK. 149)" https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Regular Hungarian orthography (a=/ɒ/, o=/o/), as in the row's hal /hɒl/ and orr /orː/. Attested in the Jókai Codex in the sense 'animal's tail'.
   }
 };

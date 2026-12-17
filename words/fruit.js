@@ -507,6 +507,8 @@ WORDS.fruit = {
     qu: "plain",
     gmh: "plain",
     crh: "mewag",
+    myz: "piry",
+    pzh: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -981,5 +983,7 @@ WORDS.fruit = {
     qu: ["ruru", "ˈɾuɾu"],  // en.wiktionary ruru (Quechua), via kaikki.org; en.wiktionary 'fruit' translation table (Quechua: ruru) "ruru Quechua noun — 'fruit, seed, pit; product, produce'" https://en.wiktionary.org/wiki/ruru; IPA: regular Southern Quechua orthography, penultimate stress as in row (yaku /ˈjaku)
     gmh: ["obez", "ˈobəs"],  // en.wiktionary obez (Middle High German), via kaikki.org "obez Middle High German noun /ˈo.bəs/ — 'fruit; a fruit'" https://en.wiktionary.org/wiki/obez; IPA: reconstruction-style IPA from Wiktionary pronunciation section
     crh: ["meyva", "mejˈva"],  // en.wiktionary meyva (Crimean Tatar), via kaikki.org "meyva Crimean Tatar noun — 'fruit'" https://en.wiktionary.org/wiki/meyva; IPA: regular Crimean Tatar orthography (y=/j/), final stress as row (aşamaq /aʃaˈmaq)
+    myz: ["ࡐࡉࡓࡀ", "pira"],  // en.wiktionary ࡐࡉࡓࡀ (Classical Mandaic) "==Classical Mandaic== ===Noun=== {{head|myz|noun|tr=pira}} # fruit" https://en.wiktionary.org/wiki/ࡐࡉࡓࡀ; IPA: The source gives the transliteration pira. Read as the row reads its Wiktionary transliterations (ࡊࡅࡋ kul, ࡌࡉࡀ mia). Cognate with Aramaic pērā (CAL pry 'fruit').
+    pzh: ["madu", "madu"],  // ABVD, Pazih LTs (Auran) (Li & Tsuchida) and Pazih F69 (Ferrell 1969), parameter 117 'fruit' "Pazeh-Kahabu | Pazih LTs (Auran) (Paul Jen-kuei Li, Shigeru Tsuchida) | madu ; Pazih F69 (Ferrell (1969)) | madu / madú?" https://abvd.clld.org/valuesets/266-117_fruit-266; IPA: The Li & Tsuchida practical orthography is read phonemically, as in the row (dalum /dalum/). The only F69 variant is madú, which differs from LTs only in its stress mark, and the row writes no stress. F69 buxú was not used: ABVD's editor flags it as doubtful ('Expect [buxay]').
   }
 };

@@ -445,6 +445,7 @@ WORDS.swim = {
     mi: "kau",
     csb: "plavati",
     udm: "uje",
+    ohu: "uje",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -851,5 +852,6 @@ WORDS.swim = {
     mi: ["kauhoe", "kauhoe"],  // English Wiktionary 'kauhoe' (Māori) "kauhoe — verb: to swim" https://en.wiktionary.org/wiki/kauhoe; IPA: Māori phonemic spelling, read the way the row does (kai /kai/)
     csb: ["płëwac", "ˈpwɜvats"],  // English Wiktionary 'płëwac' (Kashubian) "płëwac (impf-indet; det. płënąc) — intransitive: to swim (move through water); to float" https://en.wiktionary.org/wiki/płëwac; IPA: Kashubian orthography as the row uses it: ł=w, ë=ɜ (mëma /ˈmɜma/), c=ts (jesc /jɛsts/); stress on the first syllable
     udm: ["уяны", "ujaˈnɨ"],  // English Wiktionary 'уяны' (Udmurt) "уяны — intransitive: to swim, to float, to sail" IPA: Udmurt Cyrillic with final stress, the same infinitive pattern as the row (сиыны /ɕiɨˈnɨ/)
+    ohu: ["úszni", "uːsni"],  // Szarvas & Simonyi, NySz III, s.v. ÚSZ- and által-úsz (archive.org magyarnyelvtrt03szaruoft) "ÚSZ-: no C. nato MA. schwimmen PPB. (EhrC. 160). ... által-úsz: trano, transnato C. My uzhatya atal az thengert: quis poterit transfretare mare? (JordC. 267). ... az vizet úszni kellene (Kár: Bibl. 153)." https://archive.org/details/magyarnyelvtrt03szaruoft; IPA: The verb ús(z)- 'to swim' is attested before 1526 in the Ehrenfeld-kódex and Jordánszky-kódex (1516–19). Infinitive form as the row's eat/drink cells. ú=/uː/, sz=/s/.
   }
 };

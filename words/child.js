@@ -590,6 +590,7 @@ WORDS.child = {
     rm: "infans",
     udm: "plain",
     zh_cd: "plain",
+    ohu: "plain",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1154,5 +1155,6 @@ WORDS.child = {
     rm: ["uffant", "ufant"],  // Wiktionary Romansh uffant; English 'child' translation table ('a minor': uffant, Rumantsch Grischun) "uffant noun: child"; IPA: regular Rumantsch Grischun orthography, row style without stress (mamma mama)
     udm: ["пинал", "piˈnal"],  // Wiktionary Udmurt пинал (udm-IPA [piˈnäl]) "пинал pinal noun: child; IPA [piˈnäl]"; IPA: Wiktionary IPA, row style without stress (мумы mumɨ) [verifier: Wiktionary Udmurt пинал 'child' renders [piˈnäl]. The row stresses nouns as well as verbs (чупан tɕuˈpan), so keep the stress the source states.]
     zh_cd: ["娃儿", "ua˨˩ ɚ˥˥"],  // Wiktionary 娃兒 (Chengdu Sichuanese reading) "娃兒 erhua form of 娃 'child; baby'; Chengdu wa2 er2-1 /ua²¹ ɚ²¹⁻⁵⁵/"; IPA: Wiktionary Chengdu Sinological IPA (sandhi value)
+    ohu: ["gyermek", "ɟɛrmɛk"],  // Szarvas & Simonyi, NySz I, s.v. GYERMEK (archive.org magyarnyelvtrt01szaruoft) "GYERMEK (germök TelC. ... gyermók ÉrdyC.): 1) puer C. MA. kind PPB. ... Germekek es neppek kezdenek (EhrC. 57). Menietec es kerdezkeggetec zerelmest a gérmecről (MünchC. 16). ... Az en gyermekem kezwenben fekzyk: puer me" https://archive.org/details/magyarnyelvtrt01szaruoft; IPA: Attested in the Müncheni kódex (1466) and other pre-1526 codices with the sense 'kind/puer'. Row convention: gy=/ɟ/, e=/ɛ/ (hegy hɛɟ).
   }
 };

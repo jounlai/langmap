@@ -464,6 +464,8 @@ WORDS.bite = {
     oc: "morsicare",
     as: "plain",
     kw: "plain",
+    ohu: "plain",
+    xpr: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -885,5 +887,7 @@ WORDS.bite = {
     oc: ["mossegar", "museˈɣa"],  // French Wiktionary 'mossegar' (Occitan, classical norm) "mossegar {{pron|museˈɣa|oc}} — Mordre, mordiller" https://fr.wiktionary.org/wiki/mossegar; IPA: French Wiktionary IPA museˈɣa (final -r silent, as in the row's manjar /manˈdʒa/)
     as: ["কামোৰা", "kamʊɹa"],  // English Wiktionary 'কামোৰা' and 'কামোৰ' (Assamese) "কামোৰা — verb: to bite; কামোৰ — IPA /kɑ.mʊɹ/" https://en.wiktionary.org/wiki/কামোৰা; IPA: Wiktionary /kɑ.mʊɹ/ for the stem plus the verbal-noun -আ /a/, in the row's style (খোৱা /kʰʊa/, পানী /pani/)
     kw: ["bratha", "ˈbraθa"],  // English Wiktionary 'bratha' (Cornish) "bratha — verb: to bite" https://en.wiktionary.org/wiki/bratha; IPA: Cornish SWF orthography (th=θ), penultimate stress as in the row (dybri /ˈdɪbri/)
+    ohu: ["harapni", "hɒrɒpni"],  // UESz, entry harap¹, uesz-H.pdf "harap¹ A: 1427 harapou [sz.] (SzegFüz. 3: 73) J: 'fogait belemélyeszti, fogával tép | beißen' # Sz: ~ál 1456 k. harapalÿa 'harapdál | öfters beißen' (SermDom. 2: 542)" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Regular Hungarian orthography (a=/ɒ/). The infinitive (harap + -ni) matches the row's ènni/ìnni. The attested form is the participle harapou (1427). If the reviewer prefers the stem, use harap /hɒrɒp/.
+    xpr: ["gaz-", "ɡaz"],  // IE-CoR (Indo-European Cognate Relationships), Parthian, meaning 'bite'; phonologisation after Durkin-Meisterernst 2004 "Parthian bite | gazēd | ɡazeːd | gzyd | "bite, pierce" Past gšt (3SG reconstructed)" https://iecor.clld.org/; IPA: The row gives verbs as present stems with a hyphen (āxwar- /aːxwar/, pī- /piː/). Stem gaz- comes from IE-CoR's 3sg gazēd /ɡazeːd/ minus the ending -ēd.
   }
 };

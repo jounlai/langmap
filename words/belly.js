@@ -576,6 +576,8 @@ WORDS.belly = {
     izh: "mago",
     xh: "plain",
     hak_cn: "du",
+    xlu: "plain",
+    bzg: "plain",
   },
   family2: {
     es: "plain",
@@ -1139,5 +1141,7 @@ WORDS.belly = {
     izh: ["mako", "ˈmɑko"],  // Wiktionary Ingrian mako; English 'belly' translation table "mako noun: belly; IPA /ˈmɑko/ (Ala-Laukaa, Soikkola)"; IPA: Wiktionary IPA
     xh: ["isisu", "isiːsu"],  // Wiktionary Xhosa isisu "isisu noun: stomach; IPA [ísíːsu]"; IPA: Wiktionary IPA, tones dropped as row (amanzi amaːnzi)
     hak_cn: ["肚屎", "tu˧˩ sɨ˧˩"],  // Wiktionary 肚屎 (Hakka, Meixian) "肚屎 belly; stomach (Hainanese, Hakka); Meixian du3 si3 /tu³¹ sɹ̩³¹/"; IPA: Wiktionary Meixian IPA
+    xlu: ["šarḫuwanti-", "ˈsarxuwanti"],  // eDiAna (Digital Philological-Etymological Dictionary of the Minor Ancient Anatolian Corpus Languages), lemma 3049 CLuw. šarḫuwant(i)- "Cuneiform Luwian šarḫuwant(i)- 'womb, belly' ... nom. sg. [UZU šar-ḫ]u-wa-an-ti-iš KUB 35.112 ... the exact match of Hitt. šarḫuwant- c. 'womb, belly, fetus, innards'" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=3049; IPA: Transliteration read the way the row already does it (š→s, ḫ→x, initial stress, as in āšḫar- /ˈaːsxar/). Stem written with -i- as in the attested nom. sg. šarḫuwantiš. In its one context the word may mean 'womb' more than 'belly'.
+    bzg: ["choan", "tʃoan"],  // Happart, Favorlang Vocabulary (1650), in Campbell 1896 (archive.org cu31924026424675); also Medhurst 1840 edition (archive.org dictionaryfavor00happgoog) "choan, the belly." https://archive.org/details/cu31924026424675; IPA: Row convention: ch → tʃ (chau /tʃau/), oa kept as written (baboan /baboan/)
   }
 };

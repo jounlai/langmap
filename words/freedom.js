@@ -431,6 +431,7 @@ WORDS.freedom = {
     zu: "loose",
     kaw: "self",
     mi: "loose",
+    xpr: "noble",
   },
   routes: {
     people: {"color":"#dc2626","emoji":"👥","en":"belonging to the people (libertad, liberté, ελευθερία)","ja":"「民」の一員（libertad、liberté、ελευθερία）","ko":"'백성'의 일원 (libertad, liberté, ελευθερία)","zh":"属于“民众”的一员（libertad、liberté、ελευθερία）","yue":"屬於「民眾」嘅一員（libertad、liberté、ελευθερία）","vi":"thuộc về 'dân' (libertad, liberté, ελευθερία)","th":"เป็นคนของ 'ผู้คน' (libertad, liberté, ελευθερία)","id":"bagian dari 'rakyat' (libertad, liberté, ελευθερία)","hi":"'लोगों' में से एक (libertad, liberté, ελευθερία)","de":"zum „Volk“ gehörig (libertad, liberté, ελευθερία)","fr":"appartenir au « peuple » (libertad, liberté, ελευθερία)","it":"appartenere al «popolo» (libertad, liberté, ελευθερία)","es":"pertenecer al «pueblo» (libertad, liberté, ελευθερία)","pt":"pertencer ao «povo» (libertad, liberté, ελευθερία)","ru":"принадлежащий к «народу» (libertad, liberté, ελευθερία)","uk":"належний до «народу» (libertad, liberté, ελευθερία)","ar":"الانتماء إلى «الناس» (libertad، liberté، ελευθερία)","he":"שייך ל„עם” (libertad, liberté, ελευθερία)","sw":"kuwa mmoja wa 'watu' (libertad, liberté, ελευθερία)"},
@@ -449,6 +450,7 @@ WORDS.freedom = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        xpr: "own",
         mi: "own",
         kaw: "loan",
         ab: "plain",
@@ -824,6 +826,7 @@ WORDS.freedom = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        xpr: "azad",
         mi: "plain",
         kaw: "svatantra",
         ab: "plain",
@@ -1569,5 +1572,6 @@ WORDS.freedom = {
     zu: ["inkululeko", "iŋkuluˈleːko"],  // Wiktionary inkululeko: khululeka < khulula "to free, release"
     kaw: ["ꦱ꧀ꦮꦠꦤ꧀ꦠꦿ", "swatantra"],  // en.wiktionary via kaikki.org Old Javanese dump "swatantra (noun) /swa.tan.tra/: self-dependence; independence; self-will, freedom. Borrowed from Sanskrit स्वतन्त्र" https://en.wiktionary.org/wiki/swatantra; IPA: dictionary IPA /swa.tan.tra/
     mi: ["herekorenga", "heɾekoɾeŋa"],  // Te Aka Māori Dictionary (maoridictionary.co.nz), search 'freedom' "herekorenga: 'freedom, liberty' (also noho herekore 'freedom, liberty')" https://maoridictionary.co.nz/search?keywords=freedom; IPA: Māori orthography is phonemic; r = /ɾ/, ng = /ŋ/ as in the row
+    xpr: ["āzādīft", "aːzaːdiːft"],  // M. Boyce, A Word-List of Manichaean Middle Persian and Parthian (1977), archive.org djvu text; second source W. B. Henning, Selected Papers I p. 308, as cited in 'Freemen and nobles in Iranian and Semitic languages' (JRAS, Cambridge) "Boyce: "[azadift] Pth. 'freedom, liberty'" (the OCR dropped the macrons; the entry follows "[azad] c. 'noble; free'" and is set apart from "[azadih] Pe. 'freedom, liberty'"). JRAS article, citing Henning: Parthian "dādum" https://archive.org/download/boyce-2021-reader-word-list/Boyce_2021_Reader_Word-List_djvu.txt; IPA: Boyce's transcription, with the macrons confirmed by the Henning citation (āzādīft). Written in the row's style (āb /aːb/, ādur /aːdur/): ā = aː, ī = iː. This is the Parthian abstract noun from āzād 'free', so it is a native noun for freedom (Middle Persian uses āzādīh instead).
   }
 };

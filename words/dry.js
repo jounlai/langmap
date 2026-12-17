@@ -522,6 +522,7 @@ WORDS.dry = {
     gl: "siccus",
     sm: "plain",
     bik: "plain",
+    ohu: "plain",
   },
   family2: {
     it: "plain",
@@ -1012,5 +1013,6 @@ WORDS.dry = {
     gl: ["seco", "ˈseko"],  // Dicionario da Real Academia Galega (academia.gal), s.v. seco; en.wiktionary seco (Galician) "RAG: "Que secou, que non ten humidade. Xa está a roupa seca." Wiktionary: IPA [ˈsekʊ], 'dry'" https://academia.gal/dicionario/-/termo/busca/seco; IPA: Wiktionary IPA [ˈsekʊ], written phonemically in the row's style (auga /ˈawɣa/, lume /ˈlume/)
     sm: ["mago", "maŋo"],  // Pratt 1911 Samoan dictionary, via POLLEX-Online (MP.MAGO) ""Samoan | MP.MAGO | Mago | Dry up, be dry (as wood, clothes)"" https://pollex.eva.mpg.de/entry/mago/; IPA: Regular Samoan orthography (g = ŋ)
     bik: ["alang", "ʔaˈlaŋ"],  // en.wiktionary aláng (Central Bikol, Naga); Wiktionary 'dry' translation table (Bikol Central: alang, mara) "Adjective aláng: "dry, arid" (Naga); IPA /ʔaˈlaŋ/" https://en.wiktionary.org/wiki/alang; IPA: Wiktionary IPA /ʔaˈlaŋ/. Naga (standard Central Bikol) form chosen over Partido/Legazpi mará
+    ohu: ["száraz", "saːrɒz"],  // UESz, entry száraz, uesz-SZ.pdf "száraz A: 1009/ Ʒaraʒwelgh [hn.] ...; 1227 Zarozpotok [hn.] (HOkm. 4: 6) ...; 1416 u./¹ zaꝛꝛaz (BécsiK. 18) J: ‹mn› 1. 1227 'nedvesség nélküli, eredeti nedvtartalmát elveszített | trocken, ausgetrocknet; dürr'" https://uesz.nytud.hu/files/uesz-SZ.pdf; IPA: Regular Hungarian orthography (sz=/s/, á=/aː/, a=/ɒ/), as in the row's szél /seːl/ and sárga /ʃaːrɡɒ/.
   }
 };

@@ -566,6 +566,8 @@ WORDS.know = {
     zh_cd: "plain",
     cjy: "plain",
     su: "plain",
+    ohu: "tumte",
+    xpr: "gneh",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1109,5 +1111,7 @@ WORDS.know = {
     zh_cd: ["晓得", "ɕiau˥˧ tɛ˨˩"],  // Wiktionary 曉得 (Chengdu reading) "(Chengdu) Sichuanese Pinyin xiao3 de2 … Sinological IPA /ɕiau⁵³ tɛ²¹/; 'to know'" https://en.wiktionary.org/wiki/曉得; IPA: Wiktionary Chengdu IPA, turned into tone letters
     cjy: ["晓得", "ɕiau˥˧ tiəʔ˩"],  // Wiktionary 曉得 (Jin, Taiyuan reading) "Jin (Taiyuan) Wiktionary: xiau2 dieh; Sinological IPA (old-style) /ɕiau⁵³ tiəʔ¹/; 'to know'" https://en.wiktionary.org/wiki/曉得; IPA: Wiktionary Taiyuan IPA, turned into tone letters
     su: ["nyaho", "ɲaho"],  // Wiktionary nyaho (Sundanese), citing Coolsma's Soendaneesch-Hollandsch woordenboek "nyaho: (informal, cohag) to know — 'Nyaho can tangtu ngarti.' Speech-level set: lemes uninga/terang, loma apal, cohag nyaho" https://en.wiktionary.org/wiki/nyaho; IPA: Regular Sundanese spelling (ny=ɲ), as the row writes cai /tʃai
+    ohu: ["tudni", "tudni"],  // UESz, entry tud, uesz-T.pdf "tud A: 1138/ ? Tuda [sz.] [szn.] (MNy. 32: 203); 13. sz. eleje/ Tudyuc (KT.) J: 1. 13. sz. eleje/ 'tapasztalata, ismerete, értesülése van vmiről | jmdn kennen; von jmdm Kenntnis haben; etw wissen' (KT.)" https://uesz.nytud.hu/files/uesz-T.pdf; IPA: Regular Hungarian orthography. The row gives eat and drink as infinitives (ènni, ìnni), so this cell uses the infinitive tud + regular -ni. The attested form is Tudyuc 'we know' in the 13th-c. Königsberg Fragment. If the reviewer prefers the stem/3sg form, use tud /tud/.
+    xpr: ["zān-", "zaːn"],  // IE-CoR, Parthian, meaning 'know'; phonologisation after Durkin-Meisterernst 2004 "Parthian know | zānēd | zɑːneːd zaːneːd | zʾnyd | "know, recognize", Past zʾnʾd- /zānād-/" https://iecor.clld.org/; IPA: Present stem from IE-CoR's 3sg zānēd /zaːneːd/, in the row's stem-with-hyphen style (wāč- /waːtʃ/, mīr- /miːr/).
   }
 };

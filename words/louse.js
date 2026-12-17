@@ -735,6 +735,7 @@ WORDS.louse = {
     hak_cn: "srik",
     bs: "vosh",
     prs: "spis",
+    ohu: "taje",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1432,5 +1433,6 @@ WORDS.louse = {
     hak_cn: ["虱嫲", "sɛt˩ ma˩˩"],  // Wiktionary 蝨嫲 (Hakka, Meixian) + dial-syn 蝨子 (Meixian 蝨嫲) "(Meixian) Guangdong: sêd5 ma2; Sinological IPA /sɛt̚¹ ma¹¹/; Noun 蝨嫲 (Hakka, Northern Min) louse; dial-syn: Meixian 蝨嫲" https://en.wiktionary.org/wiki/蝨嫲; IPA: Wiktionary Meixian IPA; unreleased-stop mark dropped and simplified characters used, as the hak_cn row does
     bs: ["uš", "uːʃ"],  // Wiktionary uš (Serbo-Croatian, which covers Bosnian) "uš — Pronunciation /ûːʃ/; Noun ȗš f: louse; syn. vȃš, vȁška" https://en.wiktionary.org/wiki/uš; IPA: Wiktionary IPA, with the pitch accent dropped as the row does (trava ˈtraːʋa)
     prs: ["شپش", "ʃɪpɪʃ"],  // Wiktionary شپش (Persian, with a Dari reading) "(Dari, formal) IPA [ʃɪ.pʰɪ́ʃ]; (Kabuli) [ʃɪ.pʰɪ́ʃ]; Dari reading šipiš; Noun شپش louse" https://en.wiktionary.org/wiki/شپش; IPA: Wiktionary Dari/Kabuli IPA, written broad without aspiration or stress as in the row (آتش ɑːtaʃ)
+    ohu: ["tetű", "tɛtyː"],  // UESz, entry tetű, uesz-T.pdf "tetű A: 1395 k. tethew (BesztSzj. 1143.); 1405 k. tetw (SchlSzj. 1727.) ... J: 'emberen, állaton élősködő apró, szárnyatlan rovar | Laus' ... Valószínűleg örökség a finnugor korból." https://uesz.nytud.hu/files/uesz-T.pdf; IPA: Regular Hungarian orthography (e=/ɛ/, ű=/yː/), using the row's e→ɛ convention (fekete /fɛkɛtɛ/). Attested in the Beszterce and Schlägl glossaries. The 1395 spelling tethew could also be read with a diphthong (row style -ēw), so the reviewer may prefer that reading.
   },
 };

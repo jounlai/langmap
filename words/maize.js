@@ -708,6 +708,7 @@ WORDS.maize = {
     umu: "plain",
     wic: "plain",
     en_ng: "mahiz",
+    omc: "plain",
   },
   routes: {
     mahiz: {"color":"#eab308","emoji":"🌽","en":"from Taíno mahiz (maíz, Mais, maïs)","ja":"タイノ語 mahiz から（maíz, Mais, maïs）","ko":"타이노어 mahiz에서 (maíz, Mais, maïs)","zh":"源自泰诺语 mahiz（maíz, Mais, maïs）","yue":"源自泰諾語 mahiz（maíz, Mais, maïs）","vi":"từ tiếng Taíno mahiz (maíz, Mais, maïs)","th":"จากภาษาไตโน mahiz (maíz, Mais, maïs)","id":"dari bahasa Taíno mahiz (maíz, Mais, maïs)","hi":"ताइनो mahiz से (maíz, Mais, maïs)","de":"aus Taíno mahiz (maíz, Mais, maïs)","fr":"du taïno mahiz (maíz, Mais, maïs)","it":"dal taíno mahiz (maíz, Mais, maïs)","es":"del taíno mahiz (maíz, Mais, maïs)","pt":"do taíno mahiz (maíz, Mais, maïs)","ru":"из таино mahiz (maíz, Mais, maïs)","uk":"з таїно mahiz (maíz, Mais, maïs)","ar":"من mahiz في لغة التاينو (maíz, Mais, maïs)","he":"מ-mahiz בטאינו (maíz, Mais, maïs)","sw":"kutoka Kitaino mahiz (maíz, Mais, maïs)"},
@@ -1391,5 +1392,6 @@ WORDS.maize = {
     umu: ["xwáskwiim", "xwaskwiːm"],  // munseedelaware.com Munsee Nouns flashcards (Lunaapeew); Native Languages of the Americas Munsee Food.
     wic: ["teːss", "teːss"],  // Wichita and Affiliated Tribes, Dept. of Preservation, Language Class Dictionary.
     en_ng: ["maize", "meːz"],  // Wiktionary corn: the maize sense is labelled US, Canada, Australia, New Zealand, while in the Commonwealth corn means any cereal crop; maize /meɪz/ is the general word, as in the en_za, en_jam rows. IPA with the row's FACE vowel (rain ɹeːn, snake sneːk).
+    omc: ["mang", "maŋ"],  // Carrera de la Vega 1644, Arte de la lengua yunga, p. 186, as cited in Eloranta-Barrera Virhuez 2020, Mochica: grammatical topics and external relations (LOT 563), ch. 8 "na col mang / na-col-mang / one- NUM.CLF: load that a horse can carry -corn / 'one horse of corn' ... In the example provided in Carrera (1644) the load consists of maize." https://www.lotpublications.nl/Documents/563_fulltext.pdf; IPA: Row orthography rule: Carrera's <ng> is /ŋ/ (row polæng /polæŋ/, pong /poŋ/). Wikipedia's Mochica possession table, following Hovdhaugen 2004, gives the possessed form mangæ.
   },
 };

@@ -483,6 +483,7 @@ WORDS.rope = {
     es_ni: "mecatl",
     es_sv: "mecatl",
     zh_wenyan_edu: "sheng",
+    bzg: "plain",
   },
   family2: {
     es_mx: "chorda",
@@ -937,5 +938,6 @@ WORDS.rope = {
     es_ni: ["mecate", "meˈkate"],  // English Wiktionary mecate (Spanish), with a Central America label "mecate m. (Central America, Mexico, Philippines, Venezuela) rope, cord. IPA /meˈkate/" https://en.wiktionary.org/wiki/mecate; IPA: Wiktionary IPA; the regional label covers Nicaragua
     es_sv: ["mecate", "meˈkate"],  // English Wiktionary mecate (Spanish), with a Central America label "mecate m. (Central America, Mexico, Philippines, Venezuela) rope, cord. IPA /meˈkate/" https://en.wiktionary.org/wiki/mecate; IPA: Wiktionary IPA; the regional label covers El Salvador
     zh_wenyan_edu: ["繩", "sɪŋ˨˩"],  // 粵語審音配詞字庫 (CUHK); usage in 周易·繫辭下 「上古結繩而治」 "繩 s ing 4 ... 繩索, 準繩 ... 英譯: rope, string, cord; 《易·繫辭下》「上古結繩而治」" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%C3%B7; IPA: jyutping sing4 written in the row's style (星 sɪŋ˥; tone 4 ˨˩ as in 雲 wɐn˨˩)
+    bzg: ["arat", "arat"],  // Happart's Favorlang Vocabulary (Medhurst tr.) in Campbell 1896, s.v. arat; also under taggargar ('fr. takkar and arrat, a rope') "arat, tow, lint, a rope, a cord (lighted for matchlock ; hence a match)." https://archive.org/download/cu31924026424675/cu31924026424675_djvu.txt; IPA: Letters read as written, as elsewhere in the row. The source also spells it arrat, but arat is the headword. Caution: the entry's first senses are tow/lint, but 'a rope, a cord' is glossed directly.
   }
 };

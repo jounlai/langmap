@@ -477,6 +477,20 @@ WORDS.all = {
     qwc: "plain",
     ja_chu: "plain",
     ojp: "plain",
+    hak_tw: "plain",
+    hak_hl: "plain",
+    wuu: "plain",
+    jbo: "plain",
+    sah: "plain",
+    kum: "plain",
+    vep: "plain",
+    srn: "h2el",
+    as: "plain",
+    kl: "plain",
+    su: "plain",
+    ckb: "hamag",
+    liv: "plain",
+    oko: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -914,5 +928,19 @@ WORDS.all = {
     qwc: ["llapa", "ʎapa"],  // González Holguín, Vocabulario … Qquichua (1608) "Llapa. Todos. … Llapancilla … Vniuersal (also: Tucuy. Todo, o todos)"; IPA: ll = /ʎ/ as in the row's killa /kiʎa/
     ja_chu: ["皆", "mina"],  // 精選版 日本国語大辞典 (kotobank) みな【皆】 "① 居合わすすべての人。全部の人。また、あるもの全部 … ② 残らず。すべて。ことごとく。みんな"; IPA: kana みな; the form is the same in every period (row Heian 皆 mina)
     ojp: ["皆", "mina"],  // 精選版 日本国語大辞典 (kotobank) みな【皆】: 日本書紀 (720) 応神十三年 歌謡「人未那 (ミナ) 取り」; 日本霊異記 (810–824)「恋は未奈 (ミナ)…」 "「下枝 (しづえ) らは 人未那 (ミナ) 取り」(日本書紀（720）応神一三年・歌謡) 「恋は未奈 (ミナ) 我が上に落ち…」(万葉集)"; IPA: man'yōgana 未那/未奈 = mi1 + na; kō-rui mi is written plain mi in the row (耳 mimi) [verifier: The word and IPA are confirmed: 未那 in the Nihon Shoki song. One detail is wrong: kotobank credits the 「恋は未奈…」 example to the 日本霊異記, not the 万葉集, so the source i]
+    hak_tw: ["全部", "tsʰion˩˩ pʰu˥˥"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/全部; en.wiktionary Module:dialect synonyms/zh/全部 (Miaoli N. Sixian 全部) "全部 四⃞qion¹¹pu⁵⁵ 海⃞cion⁵⁵pu³³ … 全體、所有的。例：昨晡日正買个柑仔全部分老弟食淨淨了" https://www.moedict.tw/h/%E5%85%A8%E9%83%A8.json; IPA: Wiktionary Sixian Sinological IPA /t͡sʰi̯on¹¹ pʰu⁵⁵/, bare affricate per row (cf. 錢 tsʰien˩˩)
+    hak_hl: ["全部", "tsʰion˥˥ pʰu˧˧"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/全部; en.wiktionary dial-syn (Hsinchu Zhudong; Hailu 全部) "全部 … 海⃞cion⁵⁵pu³³ … 全體、所有的。" https://www.moedict.tw/h/%E5%85%A8%E9%83%A8.json; IPA: Wiktionary Hailu IPA /t͡sʰion⁵⁵ pʰu³³/
+    wuu: ["全部", "ʑi˨˨ bu˦˦"],  // en.wiktionary Module:dialect synonyms/zh/全部 + 全部 zh-pron (Shanghai) "Wu Shanghai 全部, 亨八冷 …; Wugniu: 6zhi-bu6 … Sinological IPA (Shanghai): /ʑi²² bu⁴⁴/" https://en.wiktionary.org/wiki/全部; IPA: Wiktionary Shanghai IPA (first reading), same notation as row 肥皂 bi˨˨ zɔ˦˦
+    jbo: ["ro", "ro"],  // jbovlaste (Lojban dictionary), cmavo ro "ro — definition: digit/number: each, all. gloss words: each" https://jbovlaste.lojban.org/dict/ro; IPA: regular Lojban orthography; monosyllable
+    sah: ["бары", "baˈrɯ"],  // SakhaTyla.Ru Yakut dictionary "бары a. all; барыта … Все, что имеется (the form for 'everything')" IPA: regular Sakha orthography (ы = ɯ), final stress as row writes (улахан /ulaˈxan/)
+    kum: ["бары", "baˈrɯ"],  // en.wiktionary бары (Kumyk) "Kumyk — Determiner: бары • (barı) — all" IPA: regular Kumyk Cyrillic (ы = ɯ), final stress as row (ана /aˈna/)
+    vep: ["kaik", "kaik"],  // en.wiktionary kaik (Veps), ref. Zajceva & Mullonen 2007, Novyj russko-vepsskij slovarʹ, s.v. весь "From Proto-Finnic *kaikki. Determiner: kaik — all, all of; (used alone) everyone, everything, all" https://en.wiktionary.org/wiki/kaik; IPA: regular Veps orthography; diphthong written as row does (lämoi /ˈlæmoi/), monosyllable unstressed
+    srn: ["ala", "ala"],  // en.wiktionary ala (Sranan Tongo) "IPA: /ala/, [a̠la̠], [ɑ̟lɑ̟] … Pronoun: ala — everything; Determiner: ala — every; all" https://en.wiktionary.org/wiki/ala; IPA: Wiktionary phonemic IPA
+    as: ["সকলো", "xɔkɔlʊ"],  // en.wiktionary সকলো (Assamese) "From সকল (xokol) + -ও, from Sanskrit सकल. IPA: /xɔ.kɔ.lʊ/ … Determiner: সকলো (xokolü) — all" https://en.wiktionary.org/wiki/সকলো; IPA: Wiktionary IPA (syllable dots dropped as row)
+    kl: ["tamarmik", "tamarmik"],  // en.wiktionary tamarmik (Greenlandic), further reading Oqaasileriffik daka.gl "From tamaq. (Nuuk) IPA: /tamarmik/, [tə.mɑm.mɪk] … Particle: tamarmik — all, all of them" https://en.wiktionary.org/wiki/tamarmik; IPA: Wiktionary phonemic IPA (row writes phonemic: imeq /imeq/)
+    su: ["sadaya", "sadaja"],  // en.wiktionary sadaya (Sundanese); 'all' translation table (Sundanese: sadaya) "Sundanese — From Old Javanese sadaya ('all'). Determiner: sadaya (Sundanese spelling ᮞᮓᮚ) — all" https://en.wiktionary.org/wiki/sadaya; IPA: regular Sundanese orthography (y = j), as row (cai /tʃai/)
+    ckb: ["ھەموو", "hamuː"],  // ku.wiktionary هەموو (ckb: giş, hemû, tev); en.wiktionary 'all' translations (Central Kurdish ھەموو) "== {{ziman|ckb}} == Cînav: # giş, hemû, tev" https://ku.wiktionary.org/wiki/هەموو; IPA: regular Sorani orthography: ە = a, وو = uː, as row writes (گەورە /ɡawɾa/) [verifier: The word and its IPA are confirmed (cf. row دووکەڵ duːkaɫ, ھەور hawr). The row spells /h/ with ھ (U+06BE) 12 times and never with ه (U+0647) word-initially. en.]
+    liv: ["amā", "ˈɑmɑː"],  // en.wiktionary amā (Livonian) "From Proto-Finnic *hama … Adjective: (predicative) entire, whole; all; also Pronoun" https://en.wiktionary.org/wiki/amā; IPA: regular Livonian orthography as row writes (a = ɑ, ā = ɑː, initial stress: mustā /ˈmustɑː/)
+    oko: ["悉良", "*ta"],  // English Wiktionary, Old Korean 悉良 (adverb) "悉良 *Ta, *TA-a — 'all, completely'; 悉 gives the meaning, 良 is a phonogram for final *-a; attested in an interpretive gugyeol gloss to Avatamsaka Sutra vol. 35 (c. 1170); becomes Middle Korean 다〯 tǎ, Korean 다 da" https://en.wiktionary.org/wiki/悉良; IPA: Wiktionary reconstruction *Ta in the row's lowercase notation. The bisyllabic *TA-a variant is left out. This is an adverb ('all/completely') from a late (12th-c.) gugyeol source
   }
 };

@@ -744,6 +744,10 @@ WORDS.louse = {
     egl: "pediculus",
     ja_chu: "plain",
     ja_heian: "plain",
+    hak_hl: "srik",
+    zh_sc: "srik",
+    ia: "pediculus",
+    jbo: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1450,5 +1454,9 @@ WORDS.louse = {
     egl: ["bdòc'", "bdɔːtʃ"],  // en.Wiktionary Emilian bdòc' (tagged Bologna, from Latin peduculus); also the Bolognese syncope study (Vitali) found by search, which lists bdòc' 'pidocchio' "bdòc' (Bologna) — louse; IPA /ˈbdɔːt͡ʃ/" https://en.wiktionary.org/wiki/bdòc%27; IPA: Wiktionary /ˈbdɔːt͡ʃ/, written with a plain tʃ (the row's bare-affricate convention) and no stress mark on a monosyllable, as in làt /lat/
     ja_chu: ["虱", "ɕiɾami"],  // 精選版 日本国語大辞典 (kotobank) しらみ【虱・蝨】 "[初出の実例]「彼人多かる住処にして虱 (シラミ) を拾ひて地に棄つ」(小川本願経四分律平安初期点（810頃）)"; IPA: row-regular: し = /ɕi/ (島 ɕima), r = /ɾ/
     ja_heian: ["虱", "siɾami"],  // 精選版 日本国語大辞典 (kotobank) しらみ【虱・蝨】 "「彼人多かる住処にして虱 (シラミ) を拾ひて地に棄つ」(出典：小川本願経四分律平安初期点（810頃）)"; IPA: row-regular Heian: し = /si/ (島 sima, 頭 kasiɾa), r = /ɾ/
+    hak_hl: ["蝨嫲", "set˥ ma˥˥"],  // 臺灣客家語常用詞辭典 (MOE) via moedict.tw/h "蝨嫲 動物名。即「頭蝨」… 四⃞sed²ma¹¹ 海⃞sed⁵ma⁵⁵" https://www.moedict.tw/h/蝨嫲; IPA: MOE Hailu reading sed5 ma55 (final d = /t/), written like the hak_tw row's 蝨嫲 set˨ ma˩˩
+    zh_sc: ["虱子", "sɛ˨˩ tsɹ̩˥˧"],  // en.wiktionary 蝨子 / 虱子 (Sichuanese, Chengdu) "louse … (Chengdu) Sichuanese Pinyin: se2 zi3 … Sinological IPA: /sɛ²¹ t͡sɹ̩⁵³/" https://en.wiktionary.org/wiki/蝨子; IPA: Wiktionary Chengdu IPA in the row's notation (肚子 tu˨˩˧ tsɹ̩˥˧, 黑 xɛ˨˩)
+    ia: ["pediculo", "peˈdikulo"],  // en.wiktionary pediculo (Interlingua) "Interlingua Noun pediculo (plural pediculos) louse" https://en.wiktionary.org/wiki/pediculo; IPA: Interlingua spelling rule: the suffix -ulo is unstressed, so stress falls on the syllable before it (Latin pedīculus); row style foco ˈfoko
+    jbo: ["civla", "ˈʃivla"],  // jbovlaste (Lojban dictionary), gismu civla "civla type gismu … x1 is a louse/flea [blood-sucking arthropod] of species/breed x2, parasitic on x3" https://jbovlaste.lojban.org/dict/civla; IPA: regular Lojban spelling: c = ʃ, stress on the penultimate (row djacu ˈdʒaʃu)
   },
 };

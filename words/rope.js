@@ -503,6 +503,18 @@ WORDS.rope = {
     h_vedic: "plain",
     pal: "plain",
     qwc: "plain",
+    bik: "lubid",
+    war: "lubid",
+    as: "rasmi",
+    ne: "rasmi",
+    os: "plain",
+    izh: "plain",
+    hyw: "plain",
+    kum: "plain",
+    vep: "plain",
+    srn: "plain",
+    ar_eg: "habl",
+    nan_zz: "suo",
   },
   family2: {
     es_mx: "chorda",
@@ -977,5 +989,17 @@ WORDS.rope = {
     h_vedic: ["रज्जुः", "rɐ́dʑdʑuɦ"],  // Monier-Williams, Sanskrit-English Dictionary (Cologne), s.v. rajju, p. 861 "rájju f. ... a rope, cord, string, line, RV. &c. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: MW accented form rájju; nominative with visarga as row अग्निः /ɐɡníɦ
     pal: ["𐭫𐭮𐭭", "rasan"],  // ru.wiktionary (Pahlavi entries, wiktextract dump): rasan 'верёвка'; MacKenzie CPD spelling lsn "rasan — верёвка (noun)" https://ru.wiktionary.org/wiki/rasan; IPA: Pahlavi transcription rasan; row writes r with 𐭫 (𐭮𐭥𐭧𐭫 suxr)
     qwc: ["waska", "waska"],  // González Holguín, Vocabulario (1608), Spanish-Quechua part "Soga o cordel Huasca." https://archive.org/details/vocabulariodelal01gonz; IPA: row normalised spelling (hua- = wa)
+    bik: ["lubid", "ˈlubid"],  // English Wiktionary lubid (Central Bikol) "{{bcl-noun|lúbid}} # rope; cord # string; twine" https://en.wiktionary.org/wiki/lubid; IPA: Accented headword lúbid gives the stress; regular Bikol orthography, as in the row's tubig /ˈtubiɡ
+    war: ["lubid", "lubid"],  // English Wiktionary lubid (Waray-Waray) "Waray-Waray … {{war-noun}} # rope" https://en.wiktionary.org/wiki/lubid; IPA: Regular Waray orthography; the source marks no stress, so it is left unmarked as in the row's kalayo /kalajo
+    as: ["ৰছী", "ɹɔsi"],  // English Wiktionary ৰছী (Assamese); rope translation table (Assamese: জৰী, ৰছী, ডোৰ) "ৰছী … # root, cord (as-noun-clso rosi)" https://en.wiktionary.org/wiki/ৰছী; IPA: Wiktionary as-IPA /ɹɔ.si/
+    ne: ["रसी", "rʌsi"],  // English Wiktionary रसी (Nepali; refs Nepal Academy बृहत् शब्दकोश), synonym डोरी "रसी {{ne-noun}} # rope" https://en.wiktionary.org/wiki/रसी; IPA: Wiktionary ne-IPA [rʌsi]
+    os: ["бӕндӕн", "bændæn"],  // English Wiktionary бӕндӕн (Ossetian); rope translation table "бӕндӕн {{os-noun}} # rope, cord" IPA: Regular Ossetian Cyrillic as in the row's дон /don
+    izh: ["köys", "ˈkøys"],  // English Wiktionary köys (Ingrian); rope translation table "köys {{head|izh|noun}} # rope" https://en.wiktionary.org/wiki/köys; IPA: Regular Ingrian orthography, initial stress as in the row's vesi /ˈʋesi
+    hyw: ["պարան", "bɑɾɑn"],  // English Wiktionary պարան (Armenian, with Western pronunciation) "# rope, cord, line, string … /bɑˈɾɑn/ [bɑɾɑ́n]" https://en.wiktionary.org/wiki/պարան; IPA: Wiktionary hy-IPA Western /bɑˈɾɑn/, without stress like the row's կրակ /ɡɾɑɡ
+    kum: ["аркъан", "arˈqan"],  // English Wiktionary аркъан (Kumyk) "аркъан {{head|kum|noun}} # rope, cord (thick twisted fiber)" IPA: Regular Kumyk Cyrillic final stress as in the row's ана /aˈna
+    vep: ["nor", "nor"],  // English Wiktionary nor (Veps) "Veps … {{head|vep|noun}} # rope" https://en.wiktionary.org/wiki/nor; IPA: Regular Veps Latin orthography, as in the row's mam /mam
+    srn: ["titei", "tːei"],  // English Wiktionary titei (Sranan Tongo); rope translation table "titei {{srn-IPA|ttei}} … # rope — IPA /tːei̯/" https://en.wiktionary.org/wiki/titei; IPA: Wiktionary srn-IPA /tːei̯/
+    ar_eg: ["حبل", "ħabl"],  // en.wiktionary 'rope' translation table (thick, strong string), Egyptian Arabic line "Egyptian Arabic: حبل m (ḥabl)" https://en.wiktionary.org/wiki/rope; IPA: Read from Wiktionary's Egyptian Arabic transliteration ḥabl using the row's rule ḥ = ħ (as in حرية ħorˈrejːa). A monosyllable, so no stress mark
+    nan_zz: ["索", "soʔ˧˨"],  // English Wiktionary 索 (Hokkien soh, vernacular 'rope') "Pe̍h-ōe-jī: soh … Sinological IPA (Xiamen, Zhangzhou, Taipei, Kinmen, Singapore): /soʔ³²/ … soh - vernacular" https://en.wiktionary.org/wiki/索; IPA: Wiktionary Zhangzhou Sinological IPA
   }
 };

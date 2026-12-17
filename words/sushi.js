@@ -502,5 +502,6 @@ WORDS.sushi = {
     arc: ["טְרִיתָא", "tˤaːriːθaː"],  // There was no sushi; ṭārīṯā was salted, pickled fish, the preserved fish of the Galilee trade.
     tlh: ["Su'SIy", "ʂuʔʂɪj"],
     rsk: ["суши", "ˈsuʃi"],
+    oko: ["助史", "*tɕəsi"],  // English Wiktionary, Old Korean 助史, citing Lee Seungjae 2017, 목간에 기록된 고대 한국어 (Ilchogak) "助史 *cesi — noun: salted preserved meat or seafood. Attested on Anapji wooden tablet #188 (c. 766): 加火魚助史 'salted ray'. Descendants: Middle Korean 젓 cès, Korean 젓 jeot" https://en.wiktionary.org/wiki/助史; IPA: Wiktionary reconstruction *cesi turned into the row's own notation (c→tɕ, e→ə, as in 千隱 *tɕɨmɨn and 星利 *pjəli). Ancestral-dish sense: salted or fermented fish (jeot)
   },
 };

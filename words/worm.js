@@ -474,6 +474,14 @@ WORDS.worm = {
     fr_class: "wrmis",
     ja_kanbun: "yin",
     cmg: "plain",
+    sa_edu: "kwrmis",
+    dsb: "plain",
+    rsk: "plain",
+    izh: "mato",
+    wa: "plain",
+    zh_nj: "plain",
+    zh_hf: "plain",
+    hsn_hy: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -918,5 +926,13 @@ WORDS.worm = {
     fr_class: ["ver", "vɛr"],  // Littré, s.v. ver (17th-c. citations) "Les vers sur son autel consument tous les jours ? Racine, Athal. III, 3; ...tristement les vers et la poussière, Boileau, Art p. III" https://www.littre.org/definition/ver; IPA: row-regular French (mère /mɛːr/, est /ɛst/)
     ja_kanbun: ["蚯蚓", "mimizɯ"],  // 精選版 日本国語大辞典 (kotobank), s.v. 蚯蚓 (きゅういん / みみず) "「みみず（蚯蚓）」の異名…〔礼記‐月令〕; みみず: 貧毛目に属する環形動物の総称" https://kotobank.jp/word/%E8%9A%AF%E8%9A%93; IPA: kun reading みみず in row style (水 /mizɯ/)
     cmg: ["ᠬᠣᠷᠤᠬᠠᠢ", "qoruqai"],  // en.wiktionary хорхой (mn-noun ᠬᠣᠷᠤᠬᠠᠢ); en.wiktionary 'worm' translation table (Mongolian: өт, хорхой) "{{mn-noun|ᠬᠣᠷᠤᠬᠠᠢ}} # maggot, insect, bug" https://en.wiktionary.org/wiki/%D1%85%D0%BE%D1%80%D1%85%D0%BE%D0%B9; IPA: transliteration of the script in row style (ᠨᠣᠬᠠᠢ /noqai/) [verifier: The хорхой entry only glosses 'maggot, insect, bug'. The English 'worm' translation table lists хорхой for Mongolian, so the source now cites both. The translit]
+    sa_edu: ["कृमिः", "kr̩mih"],  // Monier-Williams Sanskrit-English Dictionary p.305 (Cologne) "kṛmi m. or krimi, a worm, insect, VS.; TS.; AV.; ŚBr.; Mn. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=kfmi&filter=roman&noLit=off&transLit=slp1; IPA: nom. sg. in the row's notation (वृक्षः /ʋr̩kʂɐh, भूमिः /bʱuːmih)
+    dsb: ["wužeńc", "ˈuʒɛɲts"],  // Wiktionary (via kaikki.org Lower Sorbian extract) 'wužeńc' "wužeńc noun: worm; earthworm — [ˈuʒɛnʲt͡s]" https://kaikki.org/dictionary/Lower%20Sorbian/; IPA: Wiktionary transcription, written in the row's style (słyńco /ˈswɨɲtsɔ: ń=/ɲ/, c=/ts/)
+    rsk: ["хробак", "ˈxrɔbak"],  // Wiktionary (via kaikki.org Pannonian Rusyn extract) 'хробак' "хробак noun: worm — [ˈxrɔbak]" https://kaikki.org/dictionary/Pannonian%20Rusyn/; IPA: Wiktionary transcription
+    izh: ["mato", "ˈmɑto"],  // Wiktionary (via kaikki.org Ingrian extract) 'mato' "mato noun: worm — /ˈmɑto/" https://kaikki.org/dictionary/Ingrian/; IPA: Wiktionary phonemic IPA /ˈmɑto/
+    wa: ["halene", "halɛn"],  // Wiktionary (via kaikki.org Walloon extract) 'halene' "halene noun: worm — /ha.lɛn/" https://kaikki.org/dictionary/Walloon/; IPA: Wiktionary IPA /ha.lɛn/ (syllable dot dropped)
+    zh_nj: ["曲蟮", "tɕʰiʔ˥ ʂã˦"],  // en.wiktionary Module:dialect synonyms/zh/蚯蚓 (Nanjing) + Wiktionary 曲蟮 zh-pron (Nanjing) "["Nanjing"] = { "曲蟮" }; 曲蟮 Nanjing Sinological-IPA /t͡ɕʰiʔ⁵ ʂã⁴⁴/" https://en.wiktionary.org/wiki/曲蟮; IPA: Wiktionary Nanjing IPA (row: 黑 xəʔ˥, 大 ta˦). MCPDict 南京 lists 蟮 under tʂ①, which disagrees; Wiktionary followed
+    zh_hf: ["曲蟮", "tɕʰyəʔ˦ ʂən˥˩"],  // en.wiktionary Module:dialect synonyms/zh/蚯蚓 (Hefei) + MCPDict 合肥11.18.tsv "["Hefei"] = { "曲蟮" }; MCPDict 合肥: tɕʰ ⑦曲蛐屈; #ən ʂ ⑤…鱔贍蟮" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/合肥11.18.tsv; IPA: MCPDict 合肥 citation readings (⑦4 as in the row's 黑 xɐʔ˦; ⑤51)
+    hsn_hy: ["泥虫子", "ni˩˩˨ tsəŋ˩˩˨ tsɿ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/蚯蚓 (Hengyang) + MCPDict 衡陽（修訂）.tsv "["Hengyang"] = { "泥蟲子" }; 衡陽: ni 2 尼泥; tsəŋ 2 从丛虫崇; tsɿ 3 …子" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/衡陽（修訂）.tsv; IPA: MCPDict 衡陽 citation tones (row: 龙 ləŋ˩˩˨, 鸟 tiau˧˧)
   }
 };

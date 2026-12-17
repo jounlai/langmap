@@ -1004,6 +1004,15 @@ WORDS.wife = {
     kaw: "own",
     oar: "woman",
     zh_sc: "laopo",
+    nan_xm: "own",
+    nan_zz: "own",
+    nan_qz: "own",
+    nan_te: "laopo",
+    zh_cd: "laopo",
+    zh_lz: "woman",
+    zh_jh: "woman",
+    zh_km: "other",
+    zh_db: "laopo",
   },
   routes: {
     woman: {"color":"#db2777","emoji":"👩","en":"the same word as woman","ja":"「女」と同じ語","ko":"‘여자’와 같은 말","zh":"与“女人”同词","yue":"同「女人」同一個詞","vi":"cùng một từ với “đàn bà”","th":"คำเดียวกับ “ผู้หญิง”","id":"sama dengan kata “perempuan”","hi":"‘औरत’ वाला ही शब्द","de":"dasselbe Wort wie Frau","fr":"le même mot que femme","it":"la stessa parola di donna","es":"la misma palabra que mujer","pt":"a mesma palavra que mulher","ru":"то же слово, что «женщина»","uk":"те саме слово, що «жінка»","ar":"الكلمة نفسها لـ«امرأة»","he":"אותה מילה כמו ״אישה״","sw":"neno sawa na mwanamke"},
@@ -1969,5 +1978,14 @@ WORDS.wife = {
     kaw: ["ꦱ꧀ꦠꦿꦶ", "stri"],  // Wiktionary Old Javanese strī (from Sanskrit स्त्री) "strī — Noun: woman, female; wife (syn. rabi, patnī, bhāryā ...)" https://en.wiktionary.org/wiki/strī; IPA: Row writes Sanskrit loans without length (ꦱꦸꦂꦪ surja, ꦕꦤ꧀ꦢꦿ tʃandra); cakra ꦿ for r cluster as in the row
     oar: ["אנתה", "ʔintaː"],  // Comprehensive Aramaic Lexicon (CAL), entry ˀnth, ˀnttˀ n.f. ""ˀnth, ˀnttˀ (ˀa/i[n]tā, ˀa/i[n]təṯā, ˀa[n]təṯā, ˀattā) n.f. woman, wife ... 2 wife — Common Aramaic ▶ 17 citations Sf.1.a41 nšy mtˁˀl wnšy ˁqrh : may the wives of Matiel and the wives of his line be ...; TAD A2.4 R.3 šl" https://cal.huc.edu/oneentry.php?lemma=%29nth%20N&cits=all; IPA: CAL's vocalization of the absolute singular, ˀintā → /ʔintaː/, in the row's style (אם /ʔem/, ברת /bart/). Verifier please check: in Old Aramaic proper (the Sefire treaty) only the plural נשי nšy 'wives' is attested. The Hermopolis letters (Official Aramaic) write the stem ˀnšt-, and CAL's absolute אנתה spelling is cited from later texts (Genesis Apocryphon lˀnth). So the word and its 'wife' sense are attested for the period, but this exact singular spelling is not.
     zh_sc: ["老婆", "nau˥˧ pʰo˨˩"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Chengdu) + 老婆 zh-pron (m-s=nao3po2) "["Chengdu"] = { "妻子", "老婆", "女的", ... }; Sichuanese Pinyin nao3 po2, Sinological IPA /nau⁵³ pʰo²¹/" https://en.wiktionary.org/wiki/老婆; IPA: Wiktionary zh-pron Chengdu IPA
+    nan_xm: ["某", "bɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Hokkien, Xiamen) + 某 zh-pron "["Xiamen"] = { "某", "牽手", ... }; 某 Hokkien bó͘, Sinological IPA (Xiamen, Zhangzhou, Taipei) /bɔ⁵³/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Wiktionary Xiamen IPA; the same syllable the row already writes in 查某 bɔ˥˧
+    nan_zz: ["某", "bɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Hokkien, Zhangzhou) + 某 zh-pron "["Zhangzhou"] = { "某", "牽手", ... }; 某 Sinological IPA (Xiamen, Zhangzhou, Taipei) /bɔ⁵³/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Wiktionary Zhangzhou IPA; the same syllable as the row's 查某 bɔ˥˧
+    nan_qz: ["某", "bɔ˥˥˦"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Hokkien, Quanzhou) + 某 zh-pron "["Quanzhou"] = { "某", "牽手", ... }; 某 Sinological IPA (Quanzhou, Jinjiang) /bɔ⁵⁵⁴/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Wiktionary Quanzhou IPA; 554 written ˥˥˦ as in the row (水 tsui˥˥˦, 查某 bɔ˥˥˦)
+    nan_te: ["老婆", "lau˧˥ pʰua˥˥"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Teochew, Shantou) + 老婆 zh-pron (Teochew) "["Shantou"] = { "𡚸", "老婆" }; 老婆 Teochew Sinological IPA /lau³⁵⁻¹¹ pʰua⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Wiktionary Teochew IPA in citation tones, as the row writes them (水 tsui˥˨, 婆 ˥˥); 𡚸 skipped because it is an Ext-B glyph
+    zh_cd: ["老婆", "nau˥˧ pʰo˨˩"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Chengdu) + 老婆 zh-pron (Sichuanese) "["Chengdu"] = { "妻子", "老婆", "女的", ... }; 老婆 (Chengdu) Sichuanese Pinyin nao3 po2, Sinological IPA /nau⁵³ pʰo²¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Wiktionary Chengdu IPA in the row's tone letters (晓得 ɕiau˥˧ tɛ˨˩); same form as the accepted zh_sc wife cell
+    zh_lz: ["女人", "ny˦˦˨ ʐən˥˧"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Lanyin Mandarin, Lanzhou) "["Lanzhou"] = { "女人", "媳婦", "屋裡的", "家裡的" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Both syllables are the row's own readings: 女 ny˦˦˨ (女儿, daughter) and 人 ʐən˥˧ (男人, man)
+    zh_jh: ["女人", "ly˨˩˨ ʐəŋ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Jianghuai Mandarin, Nanjing, which is the row's point) "["Nanjing"] = { "女的", "女人", "老婆", "媽媽" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Both syllables are the row's own readings: 女 ly˨˩˨ and 人 ʐəŋ˩˧ (from its daughter and man cells)
+    zh_km: ["婆娘", "pʰo˧˩ niᴀ̃"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Southwestern Mandarin, Kunming) "["Kunming"] = { "婆娘", "老婆", "媳婦", "女人", "家首" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: The row's own readings: 婆 pʰo˧˩ (偷油婆, cockroach) and unstressed 娘 niᴀ̃ (姑娘, daughter)
+    zh_db: ["老婆", "laʊ̯˨˩˧ pʰwo"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Northeastern Mandarin, Harbin) + 老婆 zh-pron (lǎopo) "["Harbin"] = { "老婆", "媳婦兒", "屋裡的", ... }; 老婆 Mandarin Pinyin lǎopo" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: The row follows Standard Mandarin: 老 like row 好 xaʊ̯˨˩˧; 婆 is neutral and untoned, with the row's -wo (火 xwo, 多 two)
   },
 };

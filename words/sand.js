@@ -625,6 +625,18 @@ WORDS.sand = {
     qwc: "plain",
     ja_heian: "suna",
     ja_kanbun: "suna",
+    ia: "harena",
+    tet: "plain",
+    hsn_hy: "sha",
+    yue_ts: "sha",
+    zh_wh: "sha",
+    zh_tj: "sha",
+    cjy_xz: "sha",
+    cjy_lv: "sha",
+    nan_hai: "sha",
+    nan_ph: "sha",
+    ar_ps: "raml",
+    ar_jo: "raml",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1223,5 +1235,17 @@ WORDS.sand = {
     qwc: ["aqu", "aqu"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Perú llamada lengua Qquichua (1608), archive.org vocabulariodelal01gonz "Acco, o ttiu. La arena. Accoacco. Ttiuttiu. Arenal, mucha arena."; IPA: Holguín's cc/c before o = uvular /q/; normalized the way the row writes urqu /uɾqu/
     ja_heian: ["砂", "isaɡo"],  // 普及版 字通 (kotobank) 砂, 古辞書の訓 quoting 和名類聚抄 (934); 類聚名義抄 "〔和名抄〕砂 以佐古（いさご）。一に云ふ、須奈古（すなご） 〔名義抄〕砂 イサゴ・マスナゴ"; IPA: man'yōgana 以佐古 = isago; row writes g as /ɡ/ (卵 kaɸiɡo)
     ja_kanbun: ["砂", "sɯna"],  // デジタル大辞泉 / 普及版 字通 (kotobank) 砂・沙 "［訓］ すな いさご … 沙 [字訓] すな"; IPA: kun reading すな in modern pronunciation, as the row does (海 ɯmi)
+    ia: ["arena", "aˈrena"],  // Interlingua-English Dictionary (IALA/Gode 1951), archive.org scan "arena n I. sand; II. arena (1. place of com-…" https://archive.org/details/interlingua-english-dictionary; IPA: IED letter values, with stress on the vowel before the last consonant; the row writes aqua /ˈakwa/ the same way
+    tet: ["henek", "henek"],  // en.wiktionary henek (Tetum), citing Infopédia Tetum dictionary and Hull 2000 "# sand #: Synonym: rai-henek" https://en.wiktionary.org/wiki/henek; IPA: Regular Tetum spelling, as the row writes kulit /kulit/, kabun /kabun/
+    hsn_hy: ["沙子", "sa˦˦˥ tsɿ"],  // en.wiktionary 沙子 zh-pron (Xiang, Hengyang) "(Hengyang) Sinological IPA /sä⁴⁴⁵ t͡sɹ̩³/" https://en.wiktionary.org/wiki/沙子; IPA: Wiktionary Hengyang IPA; the row writes this light 子 as untoned tsɿ (row 金子 tɕin˦˦˥ tsɿ from the same Wiktionary /t͡ɕin⁴⁴⁵ t͡sɹ̩³/)
+    yue_ts: ["沙", "sa˧˧"],  // en.wiktionary 沙 zh-pron (Taishanese, Taicheng) + dial-syn 沙子 (Taishan 沙) "(Taishanese, Taicheng) Sinological IPA /sa³³/; dial-syn Taishan 沙" https://en.wiktionary.org/wiki/沙; IPA: Wiktionary Taicheng IPA
+    zh_wh: ["沙", "sa˥˥"],  // Wiktionary dial-syn 沙子 (Wuhan 沙, 沙子) + MCPDict 武汉.tsv "dial-syn: Wuhan 沙 , 沙子; MCPDict 武汉: 沙 s a 55 陰平" https://en.wiktionary.org/wiki/沙子; IPA: MCPDict Wuhan reading (first-listed dial-syn word)
+    zh_tj: ["沙子", "sɑ˨˩ tsɿ"],  // Wiktionary dial-syn 沙子 (Tianjin 沙子) + MCPDict 天津话音档 "dial-syn: Jilu Mandarin Tianjin 沙子; MCPDict 天津 [ɑ] s [1]沙纱杀" https://en.wiktionary.org/wiki/沙子; IPA: Tone [1] = ˨˩ as row 金子 tɕin˨˩ tsɿ (金 also [1]); row writes ɑ (辣子 lɑ˥˧)
+    cjy_xz: ["沙子", "sɑ˧˩˧ tsɿ˧˩˧"],  // Wiktionary dial-syn 沙子 (Xinzhou 沙子, 沙) + MCPDict 忻州秀容 "dial-syn: Jin … Xinzhou 沙子 , 沙; MCPDict 忻州: [ɑ] s [1]莎沙纱" https://en.wiktionary.org/wiki/沙子; IPA: Tone [1] = ˧˩˧ (row 水 suei˧˩˧, 水 in [1]); 子 as row 金子 tsɿ˧˩˧
+    cjy_lv: ["沙子", "sa˨˦ tsəʔ˦"],  // Wiktionary dial-syn 沙子 (Lüliang (Lishi) 沙子, 沙) + MCPDict 离石话同音字表 "dial-syn: Lüliang (Lishi) 沙子 , 沙; MCPDict 离石: [a] s ［1］沙纱" https://en.wiktionary.org/wiki/沙子; IPA: Tone ［1］ = ˨˦ as row 车子 tɕʰiɛ˨˦ tsəʔ˦; suffix 子 tsəʔ˦ as in the row
+    nan_hai: ["沙", "tua˨˧"],  // Wiktionary dial-syn 沙子 (Haikou 沙, 塗沙) + MCPDict 海口2026-12-14 "dial-syn: Haikou 沙 , 塗沙; MCPDict 海口: 沙 tua1 白，～粒；塗～：沙子" https://en.wiktionary.org/wiki/沙子; IPA: Colloquial (白) reading; tone 1 = ˨˧ as row 飞 ɓue˨˧
+    nan_ph: ["沙", "sua˧˧"],  // Wiktionary dial-syn 沙子 (Manila (Hokkien) 沙) + en.wiktionary 沙 Hokkien zh-pron (Quanzhou) "dial-syn: Manila (Hokkien) 沙; 沙 Hokkien soa — Sinological IPA (Quanzhou) /sua³³/" https://en.wiktionary.org/wiki/沙; IPA: Quanzhou reading, which the row follows (row 汝 li˥˥˦ = Quanzhou tone); no Philippines-labelled IPA on the page, so this rests on the Quanzhou reading
+    ar_ps: ["رمل", "raml"],  // en.wiktionary رمل, South Levantine Arabic section (audio Ramallah) "South Levantine Arabic … Inherited from Arabic رَمْل (raml). IPA: /raml/, [ˈra.m(ɪ)l]; Audio (Ramallah); Noun رمل (raml) m — sand" https://en.wiktionary.org/wiki/رمل; IPA: Wiktionary South Levantine phonemic IPA
+    ar_jo: ["رمل", "raml"],  // en.wiktionary رمل, South Levantine Arabic section (South Levantine = Jordan/Palestine) "South Levantine Arabic … IPA: /raml/, [ˈra.m(ɪ)l]; Noun رمل (raml) m — sand" https://en.wiktionary.org/wiki/رمل; IPA: Wiktionary South Levantine phonemic IPA
   }
 };

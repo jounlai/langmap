@@ -568,6 +568,17 @@ WORDS.say = {
     h_vedic: "plain",
     xct: "plain",
     pal: "gawbati",
+    xh: "plain",
+    tet: "plain",
+    om: "plain",
+    zh_km: "shuo",
+    hsn_hy: "jiang",
+    ar_jo: "plain",
+    ja_osa: "ip",
+    ja_kyo: "ip",
+    it_dan: "dicere",
+    el_kath: "plain",
+    xag: "plain",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1110,5 +1121,16 @@ WORDS.say = {
     h_vedic: ["ब्रवीति", "brɐ́ʋiːti"],  // Monier-Williams (Cologne) s.v. brū, p. 742; IE-CoR Vedic: Early 'say' = brávī-, brū- "brū cl. 2. P. Ā. brávīti, brūté ... to speak, say, tell" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2014/web/webtc/servepdf.php?page=742; IPA: MW accented 3sg brávīti; IE-CoR phonemic ˈbɾɐʋiː-; row verbs in 3sg present (अत्ति, पिबति)
     xct: ["ཟེར", "zer"],  // Jäschke, A Tibetan-English Dictionary (1881), English-Tibetan vocabulary "Say sgo-ba, resp. mol-ba W., smra-ba, zer-ba, bsad-pa ... he says, he said zer-ro" https://archive.org/details/tibetanenglishdi00jsuoft; IPA: Wylie zer, bare stem as row eat བཟའ /bza, drink འཐུང /tʰuŋ
     pal: ["𐭢𐭥𐭯𐭲𐭭", "ɡuftan"],  // ru.wiktionary Pahlavi 'guftan — говорить'; IE-CoR Middle Persian 'say' gōwēd, past gwft-, gwpt- "guftan — говорить (verb); IE-CoR: Past gwft-, gwpt-" https://ru.wiktionary.org/wiki/guftan; IPA: transcription guftan; spelling gwptn parallel to row 𐭧𐭥𐭯𐭲𐭭 xuftan
+    xh: ["ukuthi", "ukuːtʰi"],  // en.wiktionary 'thi' (Xhosa section): from Proto-Bantu *-tɪ̀ 'say, quote'; Verb (intransitive) to say "From Proto-Bantu *-tɪ̀ (“say, quote”). Verb -thi (intransitive) to say" https://en.wiktionary.org/wiki/-thi; IPA: regular Xhosa spelling in row's infinitive style with penultimate length (ukuva ukuːva, ukutya ukuːca); th = tʰ [verifier: The word is confirmed, but the cited page '-thi' has no Xhosa section (it only has Tariana). The Xhosa verb is on the page 'thi' (https://en.wiktionary.org/wiki]
+    tet: ["dehan", "dehan"],  // en.wiktionary dehan (Tetum); en.wiktionary say translations 'Tetum: dehan' "Tetum Verb dehan to tell, to say" https://en.wiktionary.org/wiki/dehan; IPA: phonemic Tetum spelling as row (han han, rona rona)
+    om: ["jedhuu", "dʒeɗuː"],  // en.wiktionary jedhuu (Oromo); say translations list 'Oromo: jechuu' "Oromo Verb jedhuu to say" https://en.wiktionary.org/wiki/jedhuu; IPA: regular Oromo orthography as row (j = dʒ as jirbii dʒirbiː; dh = ɗ as dhiiga ɗiːɡa; uu = uː)
+    zh_km: ["说", "ʂuo˧˩"],  // lexibank beidasinitic Kunming SPEAK (說) "Kunming,610_speak,ʂuo³¹ 說"; IPA: beida ʂuo³¹. ˧˩ is the row's tone for old entering-tone syllables (黑 xə˧˩, 血 ɕie˧˩)
+    hsn_hy: ["讲", "kuan˧˧"],  // en.wiktionary Module:dialect synonyms/zh/說 ('to say, to speak'); en.wiktionary 講 zh-pron (Xiang, Hengyang) "dial-syn ["Hengyang"] = { "講" }; (Hengyang) Wiktionary: guan3 / jian3, Sinological IPA /ku̯an³³/, /t͡ɕi̯an³³/; Note: guan3 - vernacular; jian3 - literary"; IPA: Vernacular reading /ku̯an³³/, with the non-syllabic mark dropped as the row does (鼠 sui˧˧); shang ˧˧ as row 水 ɕy˧˧
+    ar_jo: ["حكى", "ˈħaka"],  // en.wiktionary حكى (South Levantine Arabic) "{{ajp-IPA|ḥaka<p:ˈħa.ka>}} … # to talk, to speak # to say"; IPA: Wiktionary South Levantine IPA ˈħa.ka. South Levantine covers Jordan. Stress is dropped as in the row (maːj, ʔumː) [verifier: Wiktionary South Levantine gives حكى (ḥaka) /ħa.ka/, [ˈħa.ka], meaning 'to talk, to speak; to say'. But ar_jo verb cells carry stress marks (أكل ˈʔakal, شرب ˈʃi]
+    ja_osa: ["言う", "jɯː"],  // Kansai Dialect Self-study Site (MIT), Ch3 Basic Grammar, た form "言う is usually pronounced ゆう in Kansai, therefore, its た form is ゆうた" https://web.mit.edu/kansai/3.BasicGrammar/1a.Verb/2.Grammar/3G.html; IPA: Source gives the Kansai pronunciation ゆう; kana ゆう = jɯː in the row's ɯ notation (水 mizɯ)
+    ja_kyo: ["言う", "jɯː"],  // Kansai Dialect Self-study Site (MIT), Ch3 Basic Grammar, た form "言う is usually pronounced ゆう in Kansai, therefore, its た form is ゆうた" https://web.mit.edu/kansai/3.BasicGrammar/1a.Verb/2.Grammar/3G.html; IPA: Source covers Kansai, which includes Kyoto: ゆう = jɯː
+    it_dan: ["dire", "ˈdire"],  // Dante, Divina Commedia, Inferno I 4 (Project Gutenberg #1000) "Ahi quanto a dir qual era è cosa dura" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography, in the row's style (madre ˈmadre)
+    el_kath: ["λέγω", "ˈleɣo"],  // el.wiktionary λέγω "{{ΔΦΑ|el|ˈle.ɣo}}; Ancient Greek sense # λέω, μιλώ, αναφέρω"; IPA: el.wiktionary modern IPA, which is the row's modern reading of learned forms
+    xag: ["up-", "up"],  // Gippert & Schulze (2022) 'The Language of the Caucasian Albanians', in Caucasian Albania: An International Handbook (TITUS jg2022f.pdf), §verbs and §lexicon ""(ow)p-esown ‘say’, present stem (ow)ḳa‑, imperative stem owpa-"; "(ow)pesown ‘say, tell’ with present stem (ow)ḳa and past pē ~ pesun"" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: The row gives verbs as the infinitive stem without -esown, with ow→u (owk-esown 'eat' → uk- /uk). So owp-esown → up- /up.
   }
 };

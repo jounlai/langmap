@@ -835,6 +835,22 @@ WORDS.lion = {
     kaw: "simha",
     jbo: "plain",
     hak_hl: "shi",
+    zh_sc: "shi",
+    zh_cd: "shi",
+    hak_tw: "shi",
+    nan_qz: "shi",
+    nan_te: "shi",
+    yue_ts: "shi",
+    zh_xa: "shi",
+    zh_nj: "shi",
+    zh_jh: "shi",
+    zh_wh: "shi",
+    zh_jn: "shi",
+    zh_zz: "shi",
+    zh_lz: "shi",
+    zh_hf: "shi",
+    nan_pn: "shi",
+    nan_hai: "shi",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1618,5 +1634,21 @@ WORDS.lion = {
     kaw: ["ꦱꦶꦁꦲ", "siŋha"],  // en.wiktionary via kaikki.org Old Javanese dump "singha (noun): lion. From Sanskrit सिंह (siṃha); also siṅha: lion" https://en.wiktionary.org/wiki/singha; IPA: regular orthography: ṅ/ng = /ŋ/; Sanskrit loans are spelled like the row's ꦕꦤ꧀ꦢꦿ /tʃandra/
     jbo: ["cinfo", "ˈʃinfo"],  // jbovlaste (official Lojban gismu dictionary), cinfo "x1 is a lion/[lioness] of species/breed x2" https://jbovlaste.lojban.org/dict/cinfo; IPA: regular Lojban spelling (c = /ʃ/, stress on the second-to-last syllable)
     hak_hl: ["獅仔", "sɨ˥˧ ɤ˥˥"],  // 臺灣客家語常用詞辭典 (MOE), via moedict.tw Hakka data, 獅仔 "獅仔 … 海⃞sii⁵³er⁵⁵ … 動物名。哺乳綱食肉目貓科 … 有獸王之稱"; IPA: Hailu (海) reading sii53 er55, written in the row's own style: 絲 sɨ˥˧, 仔 ɤ˥˥ (as in 貓仔 ŋiau˩˩ ɤ˥˥)
+    zh_sc: ["狮子", "sɹ̩˥ tsɹ̩˥˧"],  // English Wiktionary 獅子: Chengdu (Sichuanese) pronunciation + Dialectal synonyms (Chengdu, Chongqing: 獅子) "(Chengdu) Sichuanese Pinyin: si1 zi3 ... Sinological IPA /sɹ̩⁵⁵ t͡sɹ̩⁵³/" https://en.wiktionary.org/wiki/%E7%8D%85%E5%AD%90; IPA: Wiktionary Chengdu IPA, written in the row's style (沙子 sa˥ tsɹ̩˥˧)
+    zh_cd: ["狮子", "sɿ˥˥ tsɿ˥˧"],  // English Wiktionary 獅子: Chengdu pronunciation + Dialectal synonyms (Chengdu: 獅子) "(Chengdu) Sichuanese Pinyin: si1 zi3 ... Sinological IPA /sɹ̩⁵⁵ t͡sɹ̩⁵³/" https://en.wiktionary.org/wiki/%E7%8D%85%E5%AD%90; IPA: Wiktionary Chengdu IPA, written in the row's symbols (沙子 sa˥˥ tsɿ˥˧)
+    hak_tw: ["獅仔", "sɨ˨˦ e˧˩"],  // en.wiktionary Module:dialect synonyms/zh/獅子 (Miaoli (N. Sixian) 獅仔) + en.wiktionary 獅仔 zh-pron "Miaoli (N. Sixian) 獅仔; (Sixian, incl. Miaoli and Neipu) Pha̍k-fa-sṳ: sṳ̂-é ... Sinological IPA: /sɨ²⁴ e³¹/" https://en.wiktionary.org/wiki/獅仔; IPA: Wiktionary Sixian IPA with row tone letters (cf. 狗仔 kieu˧˩ e˧˩)
+    nan_qz: ["狮", "sai˧˧"],  // English Wiktionary 獅: Hokkien Quanzhou pronunciation + 獅子 dialectal synonyms (Quanzhou: 獅) "Southern Min (Hokkien: Xiamen, Quanzhou, ...) Pe̍h-ōe-jī: sai ... Sinological IPA (Quanzhou): /sai³³/; Dialectal synonyms ... Quanzhou 獅" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Wiktionary Quanzhou IPA /sai³³/
+    nan_te: ["狮", "sai˧˧"],  // English Wiktionary 獅: Teochew pronunciation + 獅子 dialectal synonyms (Chaozhou, Shantou: 獅) "(Teochew) Peng'im: sai1 ... Sinological IPA /sai³³/; Dialectal synonyms ... Chaozhou 獅 Shantou 獅" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Wiktionary Teochew IPA /sai³³/
+    yue_ts: ["狮子", "ɬu˧˧ tu˥˥"],  // English Wiktionary 獅子: Taishanese pronunciation + Dialectal synonyms (Taishan: 獅子) "(Taishanese, Taicheng) Wiktionary: lhu1 du2 Sinological IPA /ɬu³³ tu⁵⁵/" https://en.wiktionary.org/wiki/%E7%8D%85%E5%AD%90; IPA: Wiktionary Taicheng word IPA
+    zh_xa: ["狮子", "sɿ˨˩ tsɿ"],  // English Wiktionary 獅 (Dialectal data: Xi'an /sz̩²¹/) + 獅子 dialectal synonyms (Xi'an: 獅子) "Dialectal data ... Xi'an /sz̩²¹/; Dialectal synonyms of 獅子 ... Central Plains Mandarin ... Xi'an 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Xi'an reading of 獅 from Wiktionary's dialect data table. Toneless suffix 子 as in the row (沙子 sa˨˩ tsɿ)
+    zh_nj: ["狮子", "sɿ˧˩ tsɿ"],  // English Wiktionary 獅 (Dialectal data: Nanjing /sz̩³¹/) + 獅子 dialectal synonyms (Nanjing: 獅子) "Dialectal data ... Nanjing /sz̩³¹/; Jianghuai Mandarin Nanjing 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Nanjing 獅 /sz̩³¹/. Toneless 子 as in the row (沙子 ʂa˧˩ tsɿ)
+    zh_jh: ["狮子", "sɿ˧˩ tsɿ"],  // English Wiktionary 獅 (Dialectal data: Nanjing /sz̩³¹/) + 獅子 dialectal synonyms (Jianghuai Mandarin: Nanjing, Yangzhou, Hefei all 獅子) "Jianghuai Mandarin Nanjing 獅子 Yangzhou 獅子 Hefei 獅子; Dialectal data Nanjing /sz̩³¹/" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: zh_jh is pinned at Nanjing. 獅 /sz̩³¹/ with toneless 子 as in the row (沙子 ʂa˧˩ tsɿ)
+    zh_wh: ["狮子", "sɿ˥˥ tsɿ"],  // English Wiktionary 獅 (Dialectal data: Wuhan /sz̩⁵⁵/) + 獅子 dialectal synonyms (Wuhan: 獅子) "Dialectal data ... Wuhan /sz̩⁵⁵/; Southwestern Mandarin ... Wuhan 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Wuhan 獅 /sz̩⁵⁵/. Toneless 子 as in the row (金子 tɕin˥˥ tsɿ)
+    zh_jn: ["狮子", "ʂʅ˨˩˧ tsɿ"],  // English Wiktionary 獅 (Dialectal data: Jinan /ʂʐ̩²¹³/) + 獅子 dialectal synonyms (Jilu Mandarin, Jinan: 獅子) "Dialectal data ... Jinan /ʂʐ̩²¹³/; Jilu Mandarin Jinan 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Jinan 獅 /ʂʐ̩²¹³/ (ʂʐ̩ written ʂʅ). Toneless 子 as in the row (金子 tɕiɪ̃˨˩˧ tsɿ)
+    zh_zz: ["狮子", "ʂʅ˨˦ tsɿ"],  // English Wiktionary 獅: dialect data Zhengzhou /ʂʐ̩²⁴/ + 獅子 table (Zhengzhou 獅子) "Dialectal data ... Zhengzhou /sz̩²⁴/; Central Plains Mandarin ... Zhengzhou 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Zhengzhou 獅 /sz̩²⁴/, same as the row's tone 1 (星 ɕiŋ˨˦). Toneless 子 as in 鼻子 pi˦˨ tsɿ [verifier: The source gives a retroflex initial for Zhengzhou (/ʂʐ̩²⁴/), not sz̩. The draft's sɿ was wrong. The row writes retroflex syllables as ʂʅ (石 ʂʅ˦˨, 屎 ʂʅ˥˧).]
+    zh_lz: ["狮子", "ʂʅ˧˩ tsɨ"],  // English Wiktionary 獅 (Dialectal data: Lanzhou /ʂʐ̩³¹/) + 獅子 dialectal synonyms (Lanyin Mandarin, Lanzhou: 獅子) "Dialectal data ... Lanzhou /ʂʐ̩³¹/; Lanyin Mandarin ... Lanzhou 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Lanzhou 獅 /ʂʐ̩³¹/. The row writes the suffix as toneless tsɨ (金子 tɕiŋ˧˩ tsɨ)
+    zh_hf: ["狮子", "sɿ˨˩˨ tə"],  // English Wiktionary 獅: dialect data Hefei /sz̩²¹/ + 獅子 table (Hefei 獅子) "Dialectal data ... Hefei /sz̩²¹/; Jianghuai Mandarin ... Hefei 獅子" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Hefei 獅 /sz̩²¹/. The row writes 子 as toneless tə (金子 tɕiən˨˩˨ tə). Note: the row's other tone-1 cells use ˨˩˨ [verifier: The word and tone 1 are confirmed. The zh_hf row writes tone 1 as ˨˩˨ everywhere (星 ɕiən˨˩˨, 风 fəŋ˨˩˨, 妈妈 ma˨˩˨), so the row's value is used. Suffix tə as in th]
+    nan_pn: ["獅", "sai˧˧"],  // English Wiktionary 獅: 獅子 dialectal synonyms (Penang (Hokkien): 獅) + Hokkien POJ sai "Dialectal synonyms of 獅子 ... Penang (Hokkien) 獅; Southern Min (Hokkien) Pe̍h-ōe-jī: sai" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: POJ sai (tone 1), using the row's tone-1 value ˧˧ (東 taŋ˧˧, 風 hɔŋ˧˧)
+    nan_hai: ["狮", "si˨˧"],  // English Wiktionary 獅 (Dialectal data: Haikou (Hainanese) /si²³/) + 獅子 dialectal synonyms (Haikou: 獅) "Dialectal data ... Haikou (Hainanese) /si²³/; Dialectal synonyms of 獅子 ... Wenchang 獅 Haikou 獅" https://en.wiktionary.org/wiki/%E7%8D%85; IPA: Haikou reading /si²³/, same as the row's tone-1 ˨˧ (天 hi˨˧)
   },
 };

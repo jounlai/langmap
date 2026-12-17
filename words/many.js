@@ -471,6 +471,15 @@ WORDS.many = {
     it_dan: "multus",
     fr_class: "beaucoup",
     de_lut: "polhus",
+    nds: "polhus",
+    vep: "plain",
+    pap: "plain",
+    rsk: "plain",
+    izh: "plain",
+    ban: "plain",
+    oc: "plain",
+    th_isan: "hlaj",
+    lbz_damin: "plain",
   },
   family2: {
     yi: "polhus",
@@ -914,5 +923,14 @@ WORDS.many = {
     it_dan: ["molto", "ˈmolto"],  // Dante, Inferno I 100 (it.wikisource) "Molti son li animali a cui s'ammoglia" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I; IPA: Regular Italian spelling; masculine singular citation as the it row (molto ˈmolto)
     fr_class: ["beaucoup", "boku"],  // Dictionnaire de l'Académie française 1694, t.1 (ARTFL); Nicot 1606 "BEAUCOUP. adv. ... Il est aussi adv. de quantité, & signifie, En grand nombre... il y a beaucoup de gents." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: eau = /o/ (eau /o/), ou = /u/, final -p silent
     de_lut: ["viel", "fiːl"],  // Grimm, Deutsches Wörterbuch s.v. viel §1c (DWDS ¹DWB), citing Mathesius, Sarepta (1571) and Pauli, Schimpf und Ernst "Mathesius (1571): "das er hat .. vil feiner leut erziehen lassen"; Pauli: "vil ander unschedlicher tiere"" https://www.dwds.de/wb/dwb/viel; IPA: row-regular: v = /f/ (Vater /ˈfaːtər/, vier /fiːr/), ie/i long = /iː/
+    nds: ["veel", "feːl"],  // English Wiktionary veel (Low German) "{{IPA|nds|/feːl/}} … # many (when used in the plural)" https://en.wiktionary.org/wiki/veel; IPA: Wiktionary IPA /feːl/
+    vep: ["äi", "æi"],  // English Wiktionary äi (Veps) "äi {{head|vep|determiner}} # many, much" https://en.wiktionary.org/wiki/äi; IPA: Regular Veps orthography (ä=æ)
+    pap: ["hopi", "hopi"],  // English Wiktionary hopi (Papiamentu) "hopi {{head|pap|adv}} # much # many # a lot of" https://en.wiktionary.org/wiki/hopi; IPA: Regular Papiamentu orthography, as in the row's kandela /kandela
+    rsk: ["вельо", "ˈvɛʎɔ"],  // English Wiktionary вельо (Pannonian Rusyn) "вельо … # many, much, a lot" IPA: Wiktionary rsk-IPA [ˈvɛʎɔ]
+    izh: ["paljo", "ˈpɑljo"],  // English Wiktionary paljo (Ingrian) "{{head|izh|determiner|+ partitive}} … # much, many, a lot" https://en.wiktionary.org/wiki/paljo; IPA: Regular Ingrian orthography, initial stress as in the row's tuli /ˈtuli [verifier: Determiner sense 'much, many, a lot' confirmed. Wiktionary Ingrian IPA is /ˈpɑljo/, so a→ɑ to follow the source]
+    ban: ["liu", "liu"],  // English Wiktionary liu (Balinese, Balinese script ᬮᬶᬬᬸ) "liu {{head|ban|determiner|Balinese script|ᬮᬶᬬᬸ}} # many" https://en.wiktionary.org/wiki/liu; IPA: Regular Balinese Latin orthography, as in the row's meme /meme
+    oc: ["fòrça", "ˈfɔɾsɔ"],  // English Wiktionary fòrça (Occitan) "# very # very many, very much; a lot of" https://en.wiktionary.org/wiki/fòrça; IPA: Regular Occitan (Lengadocian) orthography: ò=ɔ, ç=s, final -a=ɔ, as in the row's aiga /ˈajɡɔ
+    th_isan: ["หลาย", "laːj˨˦"],  // English Wiktionary, หลาย, Isan section "Isan — Adjective: many, much; Adverb: very, very much" https://en.wiktionary.org/wiki/หลาย; IPA: Regular Isan tone rule the row already uses: a high-class live syllable with no tone mark gets ˨˦ (หมา maː˨˦, หู huː˨˦, หมี miː˨˦)
+    lbz_damin: ["kurrithuuku", "kuɾit̻uːku"],  // Wikipedia 'Damin' (vocabulary after Hale 1973 / Hale & Nash) "Antonymic derivations with kurri 'not': thuuku 'one', kurrithuuku 'many' (not one)" https://en.wikipedia.org/wiki/Damin; IPA: Row orthography rule: the row already writes thuuku as /t̻uːku/ and kurrijpi as /kuɾit̠ʲpi/ (rr = ɾ, th = t̻, uu = uː). kurri + thuuku gives /kuɾit̻uːku/
   }
 };

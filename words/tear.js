@@ -883,6 +883,8 @@ WORDS.tear = {
     prs: "hacru",
     hak_tw: "eye",
     pt_cv: "lacrima",
+    vo: "plain",
+    yue_ts: "eye",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1725,5 +1727,7 @@ WORDS.tear = {
     prs: ["اشک", "aʃk"],  // en.wiktionary اشک (Persian, Dari/Kabuli pronunciation) ""tear (from the eye)"; Dari (formal) IPA [ʔäʃk], Kabuli [ʔäʃk], transliteration ašk" https://en.wiktionary.org/wiki/%D8%A7%D8%B4%DA%A9; IPA: Wiktionary Dari IPA, written in the row's style (آب /ɑːb/, آتش /ɑːtaʃ/, with no initial ʔ)
     hak_tw: ["目汁", "muk˨ tsɨp˨"],  // en.wiktionary 目汁 (Sixian Hakka) "Sixian Pha̍k-fa-sṳ "muk-chṳp", IPA /muk̚² t͡sɨp̚²/; 'tears'" https://en.wiktionary.org/wiki/%E7%9B%AE%E6%B1%81; IPA: Wiktionary Sixian IPA, in the row's tone letters (eye 目珠 /muk˨ tsu˨˦/)
     pt_cv: ["lágrima", "ˈlaɡɾimɐ"],  // pt.wiktionary lágrima (Portugal pronunciation) "Portugal: AFI /ˈla.ɡɾi.mɐ/" https://pt.wiktionary.org/wiki/lágrima; IPA: dictionary IPA, European norm
+    vo: ["dren", "dren"],  // vo.wiktionary dren (Volapük) "|vöd=dren |klad=subsat |pron=dɾen |WW=Träne, Zähre." https://vo.wiktionary.org/wiki/dren; IPA: Source pron dɾen, written with r as the row writes drinön /driˈnøn/; monosyllable, so no stress mark
+    yue_ts: ["眼泪", "ᵑɡan˥˥ lui˨˩"],  // Wiktionary Module:dialect_synonyms/zh/眼淚 (Taishan) + en.wiktionary 眼淚 zh-pron (Taishanese, Taicheng) "["Taishan"] = { "眼淚<qq:†>", "眼水<qq:‡>" }; 眼淚 (Taishanese, Taicheng) Wiktionary: ngan 2 lui 5-4 — Sinological IPA /ᵑɡan⁵⁵ lui³²⁻²¹/" https://en.wiktionary.org/wiki/眼淚; IPA: Wiktionary's whole-word reading, with 淚 in its realized changed tone 21 (the row also records changed tones, e.g. 单车 tsʰiɛ˧˧˥). If citation tones are preferred, use lui˧˨. Prenasalized ᵑɡ as in the row's 二十 ᵑɡei.
   },
 };

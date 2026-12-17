@@ -586,6 +586,15 @@ WORDS.laugh = {
     fr_class: "ridere",
     de_lut: "hlahjan",
     es_sgl: "ridere",
+    zh_wenyan_edu: "xiao",
+    nv: "plain",
+    tet: "plain",
+    mg: "plain",
+    myv: "plain",
+    bxr: "hinixe",
+    zh_wh: "xiao",
+    zh_db: "plain",
+    wuu_nb: "xiao",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1135,5 +1144,14 @@ WORDS.laugh = {
     fr_class: ["rire", "rir"],  // Dictionnaire de l'Académie française 1694, t.2 (ARTFL); Nicot 1606 "RIRE. v. n. Faire un certain mouvement de la bouche causé par l'impression qu'excite en nous quelque chose de plaisant." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: -ir(e) = /ir/ as dormir /dɔrmir/
     de_lut: ["lachen", "ˈlaxən"],  // Grimm, Deutsches Wörterbuch s.v. lachen (DWDS ¹DWB), citing Luther 3, 66b ""ich wolt des affenspieles gerne lachen, wenns nicht so grosze ernste sachen betreffe."" https://www.dwds.de/wb/dwb/lachen; IPA: row-regular: ch after a = /x/ (Nacht /naxt/, Drach /drax/), -en /ən/
     es_sgl: ["reyr", "reˈiɾ"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), headword REYR "REYR, Latine ridere" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: period y = vowel i (veynte /ˈbeinte/, rey /ˈrei/), final r = /ɾ/ (comer /koˈmeɾ/)
+    zh_wenyan_edu: ["笑", "siːu˧"],  // en.wiktionary 笑 (zh-pron) + Module:dialect_synonyms/zh/笑 "笑 zh-pron |c=siu3; dial-syn meaning "to laugh; to smile"" https://en.wiktionary.org/wiki/笑; IPA: Cantonese siu3 from Wiktionary zh-pron; tone 3 = ˧, written siːu as in the row's 小 siːu˧˥ / 鳥 niːu˩˧
+    nv: ["yishdloh", "jìʃtɬòh"],  // en.wiktionary yidloh (Navajo), progressive paradigm "yidloh /jɪ̀t͡lòh/ # he is smiling, laughing, giggling ... {{nv-verbtable|PROGRESSIVE|yishdloh|yiidloh|...}}" https://en.wiktionary.org/wiki/yidloh; IPA: 1sg form like the row's eat yishą́ / drink yishdlą́ (jìʃtɬɑ̃́): dl = tɬ, low tones marked ̀ as in the row
+    tet: ["hamnasa", "hamˈnasa"],  // en.wiktionary hamnasa (Tetum) + 'laugh' translation table "==Tetum== ===Verb=== hamnasa # to laugh; laugh (noun table): Tetum: hamnasa" https://en.wiktionary.org/wiki/hamnasa; IPA: Regular Tetum orthography with penultimate stress, as the row writes ikan ˈikan / toba ˈtoba
+    mg: ["mihomehy", "mihuˈmehi"],  // WOLD Malagasy (lexibank/wold forms.csv) 'to laugh' + mg.wiktionary mihomehy "WOLD: mg | to laugh | mihomèhy | m i h o m è/e h y; mg.wiktionary: mihomehy # Mampiseho fifaliana amin'ny alalan'ny fisokafan'ny molotra..." https://wold.clld.org/; IPA: WOLD segments; grave accent marks stress on -mè-; o = u, y = i as in the row's rano ˈranu / reny ˈreni
+    myv: ["пейдемс", "ˈpejdʲems"],  // ru.wiktionary пейдемс (Erzya) "= {{-myv-}} = ... Значение: # смеяться" IPA: Regular Erzya Cyrillic: й = j, д before е palatalized dʲ, infinitive -мс, initial stress as the row's неемс ˈɲejems / куломс ˈkuloms
+    bxr: ["энеэхэ", "eneːxe"],  // ru.wiktionary энеэхэ (Buryat) "= {{-bua-}} = ... Значение: # смеяться" IPA: Regular Buryat Cyrillic: э = e, ээ = eː, х = x; -хэ citation form as the row's эдихэ edixe / үхэхэ yxexe
+    zh_wh: ["笑", "ɕiau˧˥"],  // en.wiktionary Module:dialect synonyms/zh/笑 (Southwestern Mandarin, Wuhan) "meaning = "to laugh; to smile"; ["Wuhan"] = { "笑", "奢" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/笑; IPA: Row-regular: 笑 shares initial and rhyme with the row's 小 ɕiau˦˨ (心母 宵韵); departing tone ˧˥ as in row 四 sɿ˧˥, 爱 ŋai˧˥
+    zh_db: ["乐", "lɤ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/笑 (Northeastern Mandarin, Harbin) + 樂 zh-pron (lè) "["Harbin"] = { "樂" } (under meaning "to laugh; to smile"); 樂 Mandarin Pinyin lè /lɤ⁵¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/笑; IPA: Wiktionary Mandarin IPA; the row writes tone 51 as ˥˧ (蛋 tan˥˧, 力 li˥˧); simplified 乐 because the row writes simplified characters
+    wuu_nb: ["笑", "ɕiɔ˥˥"],  // en.wiktionary 笑 zh-pron (Northern Wu, Ningbo) "笑 "to laugh; to smile" … Sinological IPA (Ningbo): /ɕiɔ⁵⁵/" https://en.wiktionary.org/wiki/笑; IPA: Wiktionary Ningbo IPA; 55 written ˥˥ as in the row (国 koʔ˥˥); ɔ as in row 巧 tɕʰiɔ˧˨˥
   }
 };

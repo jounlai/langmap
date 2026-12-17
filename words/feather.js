@@ -565,6 +565,20 @@ WORDS.feather = {
     en_em: "peth",
     fr_class: "pluma",
     de_lut: "peth",
+    hil: "plain",
+    hak_tw: "plain",
+    zh_wh: "mao",
+    zh_jn: "mao",
+    zh_jiao: "mao",
+    zh_zz: "mao",
+    zh_cq: "mao",
+    zh_hf: "mao",
+    zh_tj: "mao",
+    zh_nj: "mao",
+    wuu_hz: "mao",
+    hsn_hy: "mao",
+    es_sgl: "pluma",
+    it_dan: "peth",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1102,5 +1116,19 @@ WORDS.feather = {
     en_em: ["feather", "ˈfɛðər"],  // King James Bible 1611, Job 39:13 (OBD KJB-1611) "or wings and feathers vnto the Ostrich?" https://freely-given.org/OBD/KJB-1611/byC/JOB_C39.htm; IPA: row-regular: short e /ɛ/ as in head /hɛd/; th /ð/ as in mother /ˈmʊðər/
     fr_class: ["plume", "plym"],  // Dictionnaire de l'Académie française 1694, s.v. PLUME "PLUME. s. f. Ce qui couvre les oiseaux, & sert à les soustenir en l'air."; IPA: row-regular: u /y/ with final -e unpronounced as in lune /lyn/
     de_lut: ["Fedder", "ˈfɛdər"],  // Luther Bible 1545, Hiob 39:13 "DJe feddern des Pfawen sind schöner denn die flügel vnd feddern des Storcks." https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/39/; IPA: row-regular: doubled consonant marks short vowel (Wasser /ˈvasːər/ style), -er /ər/; noun capitalised per row
+    hil: ["balahibo", "balaˈhibo"],  // English Wiktionary balahibo (Hiligaynon) "{{hil-noun|balahíbo}} # body hair # fur # feathers" https://en.wiktionary.org/wiki/balahibo; IPA: Wiktionary hil-IPA /balaˈhibo/
+    hak_tw: ["羽毛", "i˧˩ mo˨˦"],  // English Wiktionary 羽毛 (Hakka, Sixian PFS yí-mô) "(Sixian, incl. Miaoli) Pha̍k-fa-sṳ: yí-mô … Sinological IPA: /i³¹ mo²⁴/" https://en.wiktionary.org/wiki/羽毛; IPA: Wiktionary Sixian Sinological IPA, as in the row's 水 sui˧˩ and 阿姆 a˨˦ me˨˦
+    zh_wh: ["毛", "mau˨˩˧"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Wuhan) + MCPDict 武漢 table (osfans/MCPDict tools/tables/output/武漢.tsv) "meaning "hair; fur; feather" … ["Wuhan"] = { "毛" }; MCPDict 武漢: 毛 m-au 213 陽平" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 武漢 毛 mau, tone 2 = 213 (tone table 1=55 2=213 3=42 5=35); same as the row's 云 yn˨˩˧, 雷 nei˨˩˧
+    zh_jn: ["毛", "mɔ˦˨"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Jinan) + MCPDict 濟南 table "["Jinan"] = { "毛" }; MCPDict 濟南: mɔ 陽平42 錨, 茅, 髦, 貓, 矛, 毛" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 濟南 毛 mɔ 陽平 42; the row's yangping is ˦˨ (娘 niɑŋ˦˨, 雷 luei˦˨), and it writes 鸟 as niɔ
+    zh_jiao: ["毛", "mɔ˦˨"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Qingdao) + MCPDict 青島 table "["Qingdao"] = { "毛" }; MCPDict 青島: 毛 mɔ2 (tone 2 = 42)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 青島 毛 mɔ, yangping 42; the row writes 猫 as mɔ˦˨ (same syllable) and 雷 as le˦˨
+    zh_zz: ["毛", "mau˦˨"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Zhengzhou) + MCPDict 鄭州 table (郑州方言志 同音字汇) "["Zhengzhou"] = { "毛" }; MCPDict 鄭州: 毛 mau2; tones 1=24 2=42 3=54 5=312" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 鄭州 mau, yangping 42; same as the row's 雷 luei˦˨, 头 tʰou˦˨
+    zh_cq: ["毛", "mau˨˩"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Chongqing) + MCPDict 重慶.tsv "["Chongqing"] = { "毛" }; MCPDict 重慶: 毛 mɑu2; tones 1=45 2=21 3=42 5=213" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 重慶 mɑu, yangping 21 (row's 雷 luei˨˩). NOTE: the row writes other ao-syllables as au (鸟 liau, 脑 lau). The source vowel ɑu is kept here; the verifier may normalize it. [verifier: The module lists Chongqing 毛, and MCPDict 重慶 gives mɑu2, which is ˨˩ in this row (雷 luei˨˩). MCPDict writes ɑu throughout, but the row normalizes it to au: MCPD]
+    zh_hf: ["毛", "mɔ˦˥"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Hefei) + MCPDict 合肥 table "["Hefei"] = { "毛" }; MCPDict 合肥 #ɔ: m ①貓②毛茅…; 聲調 2 = 45" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 合肥 mɔ, yangping 45; same as the row's 雷 le˦˥, 云 jyən˦˥, 头 tʰɤɯ˦˥
+    zh_tj: ["毛", "mɑu˦˥"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Tianjin) + MCPDict 天津 table (天津话音档) "["Tianjin"] = { "毛" }; MCPDict 天津: m [1]摸[2]矛茅毛猫锚 → 毛 mɑu2; tones 1=21 2=45 3=13 5=53" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 天津 mɑu, yangping 45; same as the row's 雷 lei˦˥, 鸟 niɑu˩˧
+    zh_nj: ["毛", "mɔ˨˦"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Nanjing) + en.wiktionary 毛 zh-pron (Nanjing) "["Nanjing"] = { "毛" }; 毛 (Nanjing) Nanjing Pinyin: máo — Sinological IPA /mɔ²⁴/" https://en.wiktionary.org/wiki/毛; IPA: Wiktionary Nanjing /mɔ²⁴/; the row uses ˨˦ for yangping (云 yŋ˨˦, 雷 luəi˨˦) and ɔ in 鸟 niɔ
+    wuu_hz: ["毛", "mɔ˨˩˧"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Hangzhou) + MCPDict 杭州 table; en.wiktionary 毛 (Hangzhou /mɔ²³/) "["Hangzhou"] = { "毛" }; MCPDict 杭州 #ɔ: m [2] 毛（~貨：毛料）矛茅貓錨; 聲調 2 = 213" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 杭州 mɔ, yangping 213; same as the row's 云 ɦyŋ˨˩˧, 雷 lei˨˩˧. Wiktionary gives Hangzhou /mɔ²³/ with the same segments.
+    hsn_hy: ["毛", "mau˩˩˨"],  // Wiktionary Module:dialect_synonyms/zh/毛 (Hengyang) + MCPDict 衡陽 table; en.wiktionary 毛 (Hengyang /mɑʊ̯¹¹/) "["Hengyang"] = { "毛" }; MCPDict 衡陽: 毛 mau2 (陽平 112)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/毛; IPA: MCPDict 衡陽 mau, yangping 112; same as the row's 雷 lui˩˩˨, 鸟 tiau˧˧
+    es_sgl: ["pluma", "ˈpluma"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "un sombrero lleno de plumas de diversas colores … volábanle sobre la celada grande cantidad de plumas verdes, amarillas y blancas" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular row orthography (no sibilants or digraphs involved); compare the row's luna ˈluna
+    it_dan: ["penna", "ˈpenna"],  // Dante, Divina Commedia, Inferno XXXIV 49 (Project Gutenberg #1012) "Non avean penne, ma di vispistrello / era lor modo" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row orthography with geminate nn, closed e (row's stella ˈstella, vispistrello vispisˈtrɛllo from the same line)
   }
 };

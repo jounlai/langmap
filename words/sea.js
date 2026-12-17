@@ -1154,6 +1154,7 @@ WORDS.sea = {
     pmi: "plain",
     cng: "plain",
     lhm: "gyatso",
+    zh_jiao: "omi",
   },
   routes: {
     mori: {"color":"#2563eb","emoji":"🌊","en":"Proto-Indo-European *móri (Meer, mare, море)","ja":"印欧祖語 *móri (Meer, mare, море)","ko":"인도유럽 조어 *móri (Meer, mare, море)","zh":"原始印欧语 *móri (Meer, mare, море)","yue":"原始印歐語 *móri (Meer, mare, море)","vi":"tiếng Ấn-Âu nguyên thủy *móri (Meer, mare, море)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *móri (Meer, mare, море)","id":"Proto-Indo-Eropa *móri (Meer, mare, море)","hi":"आदि-भारोपीय *móri (Meer, mare, море)","de":"urindogermanisch *móri (Meer, mare, море)","fr":"le proto-indo-européen *móri (Meer, mare, море)","it":"il protoindoeuropeo *móri (Meer, mare, море)","es":"el protoindoeuropeo *móri (Meer, mare, море)","pt":"o proto-indo-europeu *móri (Meer, mare, море)","ru":"праиндоевропейское *móri (Meer, mare, море)","uk":"праіндоєвропейське *móri (Meer, mare, море)","ar":"الهندو-أوروبية الأم *móri (Meer، mare، море)","he":"הפרוטו-הודו-אירופית *móri (Meer, mare, море)","sw":"Kihindi-Kiulaya asilia *móri (Meer, mare, море)"},
@@ -2279,5 +2280,6 @@ WORDS.sea = {
     pmi: ["xuɐ53", "xuɐ˥˧"],  // STEDT lexicon: Pumi (Taoba), Sun Hongkai et al. 1991 Zangmianyu yuyin he cihui (ZMYY) "Pumi (Taoba) | xuɐ⁵³ | sea | Sun H 91 ZMYY (same source gives Taoba water tɕɨ⁵³, fire mɐ³⁵, mother ma⁵⁵, matching the row)" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=sea; IPA: Source phonetic transcription; Chao tone numerals 53 converted to tone letters ˥˧ as in the row
     cng: ["ɕi", "ɕi"],  // STEDT lexicon: Qiang (Mawo), Sun Hongkai et al. 1991 ZMYY "Qiang (Mawo) | ɕi | sea | Sun H 91 ZMYY (same source: water tsə, fire mə, mother a ma, matching the row). Note: Huang & Dai 1992 TBL gives Mawo 'ʂu bɹɛ' sea; Taoping ɕye³³ and Longxi ɕó 'ocean' are cognate with ɕi" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=sea; IPA: Source phonetic transcription (Sun 1991); row has no tone marks
     lhm: ["རྒྱ་མཚོ་", "dzjʌmdzo˩"],  // Lhomi–Nepali–English Dictionary (SIL International Nepal / NELHOS 2022), Webonary "ज्यम्जो dzjʌmdzo n. ocean (Nepali सागर); छ्‍यु ज्यम्जो tsʰju dzjʌmdzo n. sea; ocean (Nepali समुद्र)" https://www.webonary.work/lhomi/?s=sea&search=Search&key=en; IPA: Dictionary phonemic romanization; low tone from voiced initial (no high-tone mark). Surface is the Tibetan-script spelling of the cognate (WT rgya mtsho)
+    zh_jiao: ["海", "xɛ˥˥"],  // en.wiktionary 海 Dialectal data (Qingdao) "海 ... Qingdao /xɛ⁵⁵/" https://en.wiktionary.org/wiki/海; IPA: Dialectal data Qingdao /xɛ⁵⁵/
   }
 };

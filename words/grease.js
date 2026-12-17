@@ -467,6 +467,33 @@ WORDS.grease = {
     fr_class: "crassus",
     de_lut: "plain",
     es_sgl: "plain",
+    el_koi: "plain",
+    fa_clas: "plain",
+    bik: "tabeq",
+    ar_eg: "plain",
+    sm: "plain",
+    haw: "plain",
+    gmh: "plain",
+    zh_wenyan_edu: "plain",
+    sa_edu: "plain",
+    ast: "plain",
+    wa: "crassus",
+    ia: "crassus",
+    as: "carb",
+    kl: "plain",
+    rsk: "mast",
+    izh: "rasva",
+    csb: "plain",
+    zh_nj: "plain",
+    zh_xa: "plain",
+    zh_cd: "plain",
+    zh_sc: "plain",
+    yue_ts: "plain",
+    nan_te: "plain",
+    nan_zz: "plain",
+    nan_qz: "plain",
+    la_late: "plain",
+    el_kath: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -905,5 +932,32 @@ WORDS.grease = {
     fr_class: ["graisse", "ɡrɛs"],  // Dictionnaire de l'Académie française 1694, t.1 (ARTFL) "GRAISSE. s. f. Substance onctueuse & aisée à fondre, répanduë en diverses parties du corps de l'animal... graisse de boeuf." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: ai = /ɛ/, -sse = /s/
     de_lut: ["Schmalz", "ʃmalts"],  // Grimm, Deutsches Wörterbuch s.v. Schmalz 'melted animal fat' (DWDS ¹DWB), citing Hans Sachs, Fastnachtspiele (16th c.) "H. Sachs: "wil mir fünff ayr in ein schmalcz schlagen."" https://www.dwds.de/wb/dwb/Schmalz; IPA: row-regular: sch = /ʃ/, z/tz = /ts/ (Saltz /zalts/, Hertz /hɛrts/)
     es_sgl: ["unto", "ˈunto"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. VNTO "VNTO, qualquier grasso, como vnto de puerco" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: transparent orthography (v = vowel u), row-regular
+    el_koi: ["στέαρ", "ˈstear"],  // en.wiktionary στέαρ (Ancient Greek) "# hard fat; tallow; suet … IPA /ˈste.ar/ (1st CE Egyptian)"; IPA: Wiktionary 1st CE Egyptian IPA (the row's stage)
+    fa_clas: ["پیه", "piːh"],  // Steingass, Comprehensive Persian-English Dictionary p.271 (DSAL); English Wiktionary 'پیه' fa-IPA Classical Persian line "پیه pīh, Fat, grease, tallow" https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=pih&searchhws=yes; IPA: Wiktionary fa-IPA classical reading /ˈpiːh/; Steingass transliteration pīh
+    bik: ["taba", "taˈbaʔ"],  // English Wiktionary 'taba' (Central Bikol), bcl-IPA "taba (tabá, tabâ) n. 1 fat, lard ... 3 grease (for food, meat)" https://en.wiktionary.org/wiki/taba; IPA: Wiktionary bcl-IPA for tabâ /taˈbaʔ/
+    ar_eg: ["دهن", "dihn"],  // English Wiktionary 'دهن', Egyptian Arabic Etymology 2 (ref. Hinds & Badawi p.307) "fat n. for cooking — EG dihn دِهن (food); Wiktionary: /dihn/ 'fat, grease'" https://www.lisaanmasry.org/online/search.php?language=EN&key=fat&action=s; IPA: Wiktionary arz IPA /dihn/, Lisaan Masry romanization dihn [verifier: Wiktionary Egyptian Arabic دهن (dihn) 'fat, grease', IPA /dihn/ [dihn]: confirmed. I could not reach the Lisaan Masry page (the request timed out), so I removed]
+    sm: ["gaʻo", "ŋaʔo"],  // Pratt 1911, Grammar & Dictionary of the Samoan Language, as indexed in POLLEX-Online (PN *GAKO) "Samoan Gaʔo — Fat (Grease) (Prt)" https://pollex.eva.mpg.de/entry/gako/; IPA: regular Samoan orthography g=/ŋ/, ʻ=/ʔ/ (row: vaʻalele /vaʔalele)
+    haw: ["hinu", "hinu"],  // Pukui & Elbert Hawaiian Dictionary, as indexed in POLLEX-Online (FJ *SINU.1) "Hawaiian Hinu — Oil, grease, ointment (Pki)" https://pollex.eva.mpg.de/entry/sinu.1/; IPA: regular Hawaiian orthography (row: manu /manu)
+    gmh: ["smër", "smɛr"],  // Lexer, Mittelhochdeutsches Handwörterbuch 2,1008 (woerterbuchnetz API) "smër, -wes stn. m. fett, schmer, adeps, arvina, axungia, sagimen" https://woerterbuchnetz.de/?sigle=Lexer&lemid=S05256; IPA: MHG normalized spelling: ë=/ɛ/ (row style: wazzer /ˈwasːər)
+    zh_wenyan_edu: ["脂", "tsiː˥"],  // 說文解字 (肉部) via 漢典 zdic; zdic 方言讀音 廣東話 zi1 "脂，戴角者脂，無角者膏 —《說文》; 脂，肪也 —《廣蒼》; 廣東話 zi1" https://www.zdic.net/hant/脂; IPA: Cantonese zi1 → /tsiː˥/ in the row's notation (蜘蛛 tsiː˥ tsyː˥)
+    sa_edu: ["वसा", "ʋɐsaː"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 930,2 "vasā … f. … marrow, fat, grease, lard, suet, melted fat, any fatty or oily substance, VS. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vasA; IPA: Row's orthography rule: v = ʋ, a = ɐ, ā = aː (माता maːtaː)
+    ast: ["untu", "ˈuntu"],  // Wiktionary (via kaikki.org Asturian extract) 'untu' "untu noun: fat, grease; lard, pig fat — /ˈuntu/" https://kaikki.org/dictionary/Asturian/; IPA: Wiktionary IPA /ˈuntu/
+    wa: ["cråxhe", "kʁɔːʃ"],  // Wiktionary (via kaikki.org Walloon extract) 'cråxhe' "cråxhe noun: fat — /kʀɔːç/" https://kaikki.org/dictionary/Walloon/; IPA: Wiktionary /kʀɔːç/, written in the row's conventions (r=/ʁ/ as in cîr /siːʁ; xh=/ʃ/ as in pexhon /pɛʃɔ̃/)
+    ia: ["grassia", "ˈɡrasja"],  // English Wiktionary 'grassia' (Interlingua) "grassia noun: fat, grease (related: grasse)" https://en.wiktionary.org/wiki/grassia; IPA: Interlingua stress and spelling rules as in the row (avion /aˈvjon: unstressed i before a vowel = /j/; stress on the vowel before the last consonant)
+    as: ["চৰ্বি", "sɔɹbi"],  // Wiktionary (via kaikki.org Assamese extract) 'চৰ্বি' "চৰ্বি noun: fat — /sɔɹ.bi/" https://kaikki.org/dictionary/Assamese/; IPA: Wiktionary IPA /sɔɹ.bi/, in the row's style (তৰা /tɔɹa)
+    kl: ["orsoq", "oʁsoq"],  // English Wiktionary 'orsoq' (Greenlandic): 'blubber, fat; grease, oil', /ursuq/ [ɔs.sɔq] "orsoq noun: grease, oil — /ursuq/, [ɔs.sɔq]" https://kaikki.org/dictionary/Greenlandic/; IPA: Wiktionary phonetic [ɔs.sɔq] (r+consonant gives a geminate), written in the row's style with o before q and ː for length (aappaluttoq /aːpːalutːoq) [verifier: Word confirmed. But this row writes r before a consonant as ʁ, not as a geminate (erinarsorpoq /eʁinaʁsoʁpoq, timmisartoq /timːisaʁtoq, ulikkaarpoq /ulikːaːʁpoq]
+    rsk: ["масц", "masts"],  // Wiktionary (via kaikki.org Pannonian Rusyn extract) 'масц' "масц noun: fat, grease; lard, schmaltz (melted animal fat); grease, lubricant — [ˈmast͡s]" https://kaikki.org/dictionary/Pannonian%20Rusyn/; IPA: Wiktionary transcription, written in the row's style (єсц /jɛsts)
+    izh: ["rasva", "ˈrɑsʋɑ"],  // Wiktionary (via kaikki.org Ingrian extract) 'rasva' "rasva noun: fat — /ˈrɑsʋɑ/; cf. rasvamuila 'tallow soap'" https://kaikki.org/dictionary/Ingrian/; IPA: Wiktionary phonemic IPA /ˈrɑsʋɑ/
+    csb: ["sadło", "ˈsadwɔ"],  // Wiktionary (via kaikki.org Kashubian extract) 'sadło' "sadło noun: fat from the belly of slaughtered pigs — /ˈsa.dwɔ/" https://kaikki.org/dictionary/Kashubian/; IPA: Wiktionary IPA /ˈsa.dwɔ/ (syllable dot dropped)
+    zh_nj: ["荤油", "xuə̃˧˩ iəɯ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/豬油 ('lard'); en.wiktionary 葷油 zh-pron (Nanjing) "dial-syn ["Nanjing"] = { "葷油", "大油<qq:Hui>" }; 葷油 'animal fat, especially lard'; (Nanjing) hun1 you2, Sinological IPA /xuə̃³¹ iəɯ²⁴/"; IPA: Wiktionary Nanjing IPA. Yinping ˧˩ and yangping ˨˦ match the row (姆妈 m̩˧˩, 来 lɛ˨˦)
+    zh_xa: ["荤油", "xuẽ˨˩ iɤu˨˦"],  // en.wiktionary Module:dialect synonyms/zh/豬油 ('lard'); en.wiktionary 葷油 zh-pron (Xi'an) "dial-syn ["Xi'an"] = { "大油", "豬油", "葷油" }; 葷油 'animal fat, especially lard'; (Xi'an) hǔnyóu, Sinological IPA /xuẽ²¹ iɤu²⁴/"; IPA: Wiktionary Xi'an IPA (the row's ˨˩/˨˦ values). 大油 and 猪油 have no Xi'an reading on Wiktionary, so only 荤油 is recorded
+    zh_cd: ["猪油", "tsu˥˥ iəu˨˩"],  // en.wiktionary Module:dialect synonyms/zh/豬油 ('lard'); en.wiktionary 豬 and 油 zh-pron (Chengdu) "dial-syn ["Chengdu"] = { "豬油" }; 豬 (Chengdu) /t͡su⁵⁵/; 油 (Chengdu) /iəu²¹/"; IPA: Wiktionary Chengdu readings of each character, with bare affricates as the row writes them (妈妈 ma˥˥, 流 niəu˨˩)
+    zh_sc: ["猪油", "tsu˥ iəu˨˩"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Chengdu, Sichuanese); en.wiktionary 豬, 油 zh-pron (Chengdu, Sichuanese Pinyin) "dial-syn ["Chengdu"] = { "豬油" }; 豬 /t͡su⁵⁵/; 油 /iəu²¹/"; IPA: Sichuanese (Chengdu) readings, with yinping written ˥ as the row does (妈妈 ma˥ ma˥; 星 ɕin˥)
+    yue_ts: ["猪膏", "tsi˧˧ kau˧˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 ('lard'); en.wiktionary 豬膏 "dial-syn ["Taishan"] = { "豬膏" }; 豬膏 '(literary or Cantonese, Gan, Hakka) lard'; (Taishanese, Taicheng) zi1 gau1, Sinological IPA /t͡si³³ kau³³/"; IPA: Wiktionary Taishanese IPA, with a bare affricate (row 飞机 fei˧˧ kei˧˧)
+    nan_te: ["膫", "la˥˥"],  // en.wiktionary Module:dialect synonyms/zh/豬油; en.wiktionary 膫 "dial-syn ["Chaozhou"] = { "膫" }; 膫 (Teochew) lard; Peng'im la5, Sinological IPA /la⁵⁵/"; IPA: Wiktionary Teochew IPA (the row's system)
+    nan_zz: ["肉油 / 猪油", "baʔ˧˨ iu˩˧ / ti˦˦ iu˩˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油; en.wiktionary 肉油; en.wiktionary 豬油 "dial-syn ["Zhangzhou"] = { "肉油", "豬油" }; 肉油 (Hokkien) lard, Sinological IPA (Zhangzhou) /ba(ʔ)³²⁻⁵³ iu¹³/; 豬油 lard, Sinological IPA (Zhangzhou) /ti⁴⁴⁻²² iu¹³/"; IPA: Wiktionary Zhangzhou citation tones, kept as the row does (牛油 ɡu˩˧ iu˩˧; 疶 tsʰuaʔ˧˨)
+    nan_qz: ["肉油 / 猪油", "mãʔ˥ iu˨˦ / tɯ˧˧ iu˨˦"],  // en.wiktionary Module:dialect synonyms/zh/豬油; en.wiktionary 肉油; en.wiktionary 豬油 "dial-syn ["Quanzhou"] = { "肉油", "豬油" }; 肉油 (Hokkien: Quanzhou) mah-iû, Sinological IPA (Quanzhou) /mã(ʔ)⁵ iu²⁴/; 豬油 (Quanzhou) tir-iû /tɯ³³ iu²⁴/"; IPA: Wiktionary Quanzhou IPA, matching the row's tones (牛油 ɡu˨˦ iu˨˦; 星 tsʰĩ˧˧; 疶 tsʰuaʔ˥)
+    la_late: ["adeps", "ˈadeps"],  // en.wiktionary adeps (Latin) "adeps … # fat, lard, grease"; IPA: Row's Late Latin rules; short vowels kept (mater ˈmater)
+    el_kath: ["λίπος", "ˈlipos"],  // el.wiktionary λίπος "{{ΔΦΑ|el|ˈli.pos}} # κάθε λιπαρή ουσία"; IPA: el.wiktionary IPA
   }
 };

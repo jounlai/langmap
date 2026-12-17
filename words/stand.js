@@ -530,6 +530,13 @@ WORDS.stand = {
     ie: "steh",
     fr_class: "plain",
     de_lut: "steh",
+    nan_qz: "khia",
+    yo: "plain",
+    kum: "tur",
+    myv: "plain",
+    hyw: "plain",
+    ar_ps: "plain",
+    yug: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1017,5 +1024,12 @@ WORDS.stand = {
     ie: ["star", "star"],  // ie.wiktionary star (Interlingue) "{{ie-verb-ar|sta}} (íntransitiv) … en: to stand; fr: être debout; de: stehen" https://ie.wiktionary.org/wiki/star; IPA: regular Interlingue spelling, the row's rule (manjar /manˈʒar/)
     fr_class: ["estre debout", "ɛtr dəbu"],  // Nicot, Thresor de la langue francoyse 1606 s.v. Debout; Académie française 1694 s.v. DEBOUT (ARTFL Dictionnaires d'autrefois) "Nicot 1606: 'Debout, Estre ou se tenir debout sur ses pieds, Stare.' Académie 1694: 'Debout. adv. Sur pied, sur ses pieds. Il est debout, debout sur ses pieds. se tenir debout.'" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Period spelling estre (cf. row's isle, roy), s silent; the modern fr row has être debout /ɛtʁ dəbu/, here with the row's r
     de_lut: ["stehen", "ˈʃteːən"],  // Grimm, Deutsches Wörterbuch s.v. stehen A.2.a.α, citing Luther (Weimarer Ausgabe 24, 575) and Luther's Bible (DWDS) "so das der leib nicht kan auff den fuͤssen stehen (Luther 24, 575, 26 Weim. ausg.); und David der koͤnig stund auff seinen fuͤssen und sprach (1. chron. 29, 2)" https://www.dwds.de/wb/dwb/stehen; IPA: Regular, like the modern de row's stehen /ˈʃteːən/; infinitive like the row's essen, trincken
+    nan_qz: ["徛", "kʰia˨˨"],  // en.wiktionary 徛 (Hokkien pron) + Dialectal synonyms of 站 'to stand' "(Hokkien: Quanzhou, Jinjiang, Dehua, Philippines) POJ khiǎ — Sinological IPA (Quanzhou): /kʰia²²/; dial-syn: 'Quanzhou 徛'" https://en.wiktionary.org/wiki/徛; IPA: Wiktionary Quanzhou IPA; the row writes this tone as ˨˨ (咬 ka˨˨)
+    yo: ["dúró", "dúɾó"],  // en.wiktionary duro (Yoruba) "IPA: /dú.ɾó/ Verb dúró … (intransitive) to stand: Ó dúró bí igi. ― It stood like a tree." https://en.wiktionary.org/wiki/duro; IPA: Wiktionary IPA
+    kum: ["турмакъ", "turˈmaq"],  // en.wiktionary турмакъ (Kumyk) "Verb турмакъ • (turmaq) to stand; to stand up; to live, to reside" IPA: regular Kumyk spelling in the row style (олтурмакъ olturˈmaq, ашамакъ aʃaˈmaq)
+    myv: ["аштемс", "aʃtʲems"],  // en.wiktionary аштемс (Erzya) "IPA: /aʃtʲems/ Verb аштемс (aštems) … to stay, be located … to stand" IPA: Wiktionary IPA
+    hyw: ["կենալ", "ɡeˈnɑl"],  // en.wiktionary կենալ (Armenian) "(Western Armenian) IPA: /ɡeˈnɑl/ … Verb կենալ (kenal) (archaic or Western Armenian) to stand, be standing" https://en.wiktionary.org/wiki/կենալ; IPA: Wiktionary Western Armenian IPA
+    ar_ps: ["يوقف", "ˈjuːʔaf"],  // en.wiktionary وقف (South Levantine Arabic) "وقف (wiʔif) 'to stand, to be standing', IPA (Urban) /wi.ʔif/ … subjunctive m يوقف (yūʔaf)" https://en.wiktionary.org/wiki/وقف; IPA: Urban (q→ʔ) form, as in the row's يقعد ˈjoʔʕod; bare imperfective 3sg
+    yug: ["ифын", "ifɨn"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔipɨn "Proto-Yenisseian: *ʔipɨn (~x-) Meaning: to stand Ket: īn Yug: ifɨn 6; tīp, tífɨŋ 'to stop still' Comments: ССЕ 194. Werner 1, 393-394" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fyenisey%2fyenet&table=0&text_meaning=stand&method_meaning=substring&single=1; IPA: IPA taken from the database's transcription ifɨn, the citation form of the verb, the same kind of form as сий /sij/ 'eat' and доп /dɔp/ 'drink'. Cyrillic: ɨ → ы as in оксы.
   }
 };

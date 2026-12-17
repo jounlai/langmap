@@ -416,6 +416,20 @@ WORDS.round = {
     en_em: "rotundus",
     fr_class: "rotundus",
     de_lut: "rotundus",
+    el_koi: "plain",
+    bik: "plain",
+    hil: "plain",
+    tpi: "rotundus",
+    non: "plain",
+    fo: "rotundus",
+    sa_edu: "plain",
+    kw: "rotundus",
+    zh_hf: "yuan",
+    zh_km: "yuan",
+    zh_nj: "yuan",
+    wuu_hz: "plain",
+    zh_tang: "yuan",
+    la_late: "rotundus",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -791,5 +805,19 @@ WORDS.round = {
     en_em: ["round", "rəund"],  // King James Bible 1611, 1 Kings 7:23 (Open Bible Data KJB-1611 transcription, freely-given.org/OBD/KJB-1611/byC/KI1_C7.htm) "from the one brim to the other: it was round all about" https://freely-given.org/OBD/KJB-1611/byC/KI1_C7.htm; IPA: row-regular: row writes ou as /əu/ (mouth /məuθ/, mountaine /ˈməuntɪn/)
     fr_class: ["rond", "rɔ̃"],  // Dictionnaire de l'Académie française 1694, s.v. ROND, RONDE "ROND, ronde. adj. Qui est de telle figure que toutes les lignes droites tirées du centre à la circonference sont egales... la terre est ronde."; IPA: row-regular: on /ɔ̃/ (nom /nɔ̃/, papillon), r as /r/ (terre /tɛr/)
     de_lut: ["rund", "rʊnt"],  // Luther Bible 1545 (letzte Hand), 1. Könige 7:23 (bibel-online.net luther_1545_letzte_hand) "ein Meer gegossen / zehen ellen weit von einem rand zum andern / rund vmbher / vnd fünff ellen hoch" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_koenige/7/; IPA: row-regular: final devoicing and short u as Hund /hʊnt/, Mund /mʊnt/
+    el_koi: ["στρογγύλος", "stroŋˈɡylos"],  // en.wiktionary στρογγύλος (Ancient Greek) "spherical, round … IPA: /stroŋˈɡy.los/ (1st CE Egyptian)"; IPA: Wiktionary 1st CE Egyptian IPA, the stage the row uses (ὕδωρ ˈydor)
+    bik: ["bilog", "ˈbiloɡ"],  // Wiktionary (via kaikki.org Central Bikol extract) 'bilog' "bilog adj. round; circular; spherical — /ˈbiloɡ/" https://kaikki.org/dictionary/Central%20Bikol/; IPA: Wiktionary bcl-IPA /ˈbiloɡ/
+    hil: ["timbolog", "timˈboloɡ"],  // Wiktionary (via kaikki.org Hiligaynon extract) 'timbolog' "timbolog adj. round, spherical — /timˈboloɡ/" https://kaikki.org/dictionary/Hiligaynon/; IPA: Wiktionary IPA /timˈboloɡ/
+    tpi: ["raun", "raun"],  // Wikibooks 'English / Tok Pisin dictionary' "round - raun" https://en.wikibooks.org/wiki/English_/_Tok_Pisin_dictionary; IPA: regular Tok Pisin orthography (row: kiau /kiau)
+    non: ["kringlóttr", "ˈkriŋɡloːtːr"],  // Cleasby & Vigfusson, An Icelandic-English Dictionary, s.v. kringlóttr (also Fritzner) "kringlóttr adj. round, circular; hón (the earth) er kringlótt, Edda" https://cleasby-vigfusson-dictionary.vercel.app/word/kringlottr; IPA: reconstructed Old Norse phonology as in the row (fullr /fulːr, góðr /ɡoːðr): ng=/ŋɡ/, ó=/oː/, tt=/tː/
+    fo: ["rundur", "ˈɹʊntʊɹ"],  // English Wiktionary 'rundur' (Faroese adj., from MLG runt) "rundur adj. round (comparative rundari, superlative rundastur)" https://en.wiktionary.org/wiki/rundur; IPA: regular Faroese orthography exactly as in the row's hundur /ˈhʊntʊɹ/ and r- = /ɹ/ (regn /ɹɛkn)
+    sa_edu: ["वर्तुलः", "ʋɐɾtulɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 925,3 "vartula mf(ā)n. round, circular, globular, BhP.; Vet.; Hcat." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vartula; IPA: Row's orthography rule: a = ɐ, v = ʋ, r = ɾ, masculine nominative -ḥ = h (नीलः niːlɐh)
+    kw: ["rond", "rɔnd"],  // Wiktionary (via kaikki.org Cornish extract) 'rond' "rond adj. round, circular — /rɔnd/" https://kaikki.org/dictionary/Cornish/; IPA: Wiktionary IPA /rɔnd/
+    zh_hf: ["圆", "jyĩ˦˥"],  // lexibank beidasinitic Hefei 709_circularround; en.wiktionary Module:dialect synonyms/zh/圓 "Hefei,709_circularround,yĩ⁵⁵ (Benzi 園 [sic]); dial-syn ["Hefei"] = { "圓", "團" }"; IPA: beida yĩ, yangping. The row writes Hefei yangping as ˦˥ (熊 ɕiəŋ˦˥, 蓝 lɐ̃˦˥), so tone 55 is mapped to ˦˥ [verifier: The word is confirmed: beida Hefei yĩ⁵⁵ (Segments y/ɥ ĩ), and dial-syn lists Hefei 圓, 團. The row turns beida's y- glide into jy and beida's iĩ into jĩ (beida 雨 ]
+    zh_km: ["圆", "iɛ̃˧˩"],  // lexibank beidasinitic Kunming 709_circularround "Kunming,709_circularround,iɛ³¹"; IPA: beida iɛ³¹. Yangping ˧˩ matches the row (熊 ɕioŋ˧˩, 蓝 lᴀ̃˧˩) [verifier: beida Kunming gives iɛ³¹ 園 for 'circular, round'. The row nasalizes the final that beida writes iɛ: beida 眼睛 iɛ⁵³ is row 眼睛 iɛ̃˥˧, and the row has 烟 iɛ̃˦˦. So i]
+    zh_nj: ["圆", "yẽ˨˦"],  // lexibank liusinitic Nanjing ROUND "Nanjing,177_round,yen¹³"; IPA: Liu yen¹³, yangping. The row writes Nanjing yangping as ˨˦ and the -en final as ẽ (全部 tsʰyẽ˨˦ from Liu tɕʰyen13)
+    wuu_hz: ["团", "duõ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/圓 ('round; circular'); en.wiktionary 團 zh-pron (Wu, Hangzhou) "dial-syn ["Hangzhou"] = { "團" }; Sinological IPA (Hangzhou): /duõ²³/"; IPA: Wiktionary duõ, yangping. The row writes Hangzhou yangping as ˨˩˧ where Wiktionary has 23 (row 蓝 lᴇ̃˨˩˧ vs Wiktionary 藍 /lẽ̞²³/)
+    zh_tang: ["圓", "ɦwian"],  // en.wiktionary 圓 zh-pron (Middle Chinese, Pulleyblank); Wang Wei 王維 使至塞上 '長河落日圓' "Pulleyblank /zwian/, /ɦwian/"; IPA: The Pulleyblank reading ɦwian (王權切 'round'), without tone, in the row's style (熊 ɦuwŋ)
+    la_late: ["rotundus", "rɔˈtondos"],  // en.wiktionary rotundus (Latin) "rotundus … # round, circular # spherical, rotund"; IPA: Row's Late Latin rules: short o → ɔ (focus ˈfɔkos), short u → o (ursus ˈorsos)
   }
 };

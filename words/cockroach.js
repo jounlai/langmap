@@ -505,6 +505,9 @@ WORDS.cockroach = {
     bzg: "plain",
     ie: "latin",
     en_em: "cucaracha",
+    zh_lz: "plain",
+    zh_jh: "plain",
+    zh_wh: "warm",
   },
   routes: {
     cucaracha: {"color":"#d97706","emoji":"🇪🇸","en":"from Spanish cucaracha (cockroach)","ja":"スペイン語 cucaracha から (cockroach)","ko":"스페인어 cucaracha에서 (cockroach)","zh":"来自西班牙语 cucaracha (cockroach)","yue":"嚟自西班牙文 cucaracha (cockroach)","vi":"từ tiếng Tây Ban Nha cucaracha (cockroach)","th":"จากภาษาสเปน cucaracha (cockroach)","id":"dari cucaracha Spanyol (cockroach)","hi":"स्पेनी cucaracha से (cockroach)","de":"aus spanisch cucaracha (cockroach)","fr":"de l'espagnol cucaracha (cockroach)","it":"dallo spagnolo cucaracha (cockroach)","es":"del español cucaracha (cockroach)","pt":"do espanhol cucaracha (cockroach)","ru":"от испанского cucaracha (cockroach)","uk":"від іспанського cucaracha (cockroach)","ar":"من الإسبانية cucaracha (cockroach)","he":"מהספרדית cucaracha (cockroach)","sw":"kutoka Kihispania cucaracha (cockroach)"},
@@ -963,5 +966,8 @@ WORDS.cockroach = {
     bzg: ["aiag", "aiaɡ"],  // Happart / Medhurst 1840, Dictionary of the Favorlang dialect, p. 8 "Aiog, a cockroach." https://archive.org/details/dictionaryfavor00happgoog; IPA: Read from the row's regular orthography (g = ɡ as in bog /boɡ/). It is a single OCR line, so a verifier should check it against the page image [verifier: The page image (PDF page 14, printed p. 8) shows the headword as 'Aiag, a cockroach.', and the OCR's 'Aiog' is a misreading. The third letter has the right-hand]
     ie: ["blatte", "ˈblate"],  // ie.wiktionary Apéndice:anglés-interlingue c "COCKROACH -- blatte" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_c; IPA: row convention: double consonant written single in IPA (stelle /ˈstele/, terre /ˈtere/), stress on the vowel before the final consonant
     en_em: ["cacarootch", "ˈkakəruːtʃ"],  // John Smith, The Generall Historie of Virginia, New-England, and the Summer Isles (1624), Project Gutenberg #56347 (first English attestation of the cockroach word; short-lived form) ""with a certaine India Bug, called by the Spaniards a Cacarootch, the which creeping into Chests they eat and defile with their ill-sented dung"" https://www.gutenberg.org/ebooks/56347; IPA: row-regular EModE reading: short a as cat /kat/, 'oo' = /uː/ as moone /muːn/, tch = /tʃ/; unstressed medial ə
+    zh_lz: ["蟑螂", "tʂaŋ˧˩ laŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/蟑螂 (Lanyin Mandarin, Lanzhou) "meaning = "cockroach"; ["Lanzhou"] = { "蟑螂" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蟑螂; IPA: Row-regular: 蟑 like the row's 丈 tʂaŋ (丈夫) in yinping ˧˩ (飞机 fei˧˩ tɕi˧˩); 螂 like 房 faŋ˥˧ in yangping ˥˧ (头 tʰəu˥˧)
+    zh_jh: ["蟑螂", "tʂã˧˩ laŋ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/蟑螂 (Nanjing, the row's point) "["Nanjing"] = { "蟑螂", "灶馬雞" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蟑螂; IPA: Row-regular: yinping ˧˩ (三 san˧˩, 包 paɔ˧˩) and yangping ˩˧ (来 lɛ˩˧, 头 tʰəu˩˧); -aŋ as in row 亮 niaŋ; retroflex tʂ as in row 吃 tʂʰʅʔ [verifier: Nanjing lists 蟑螂, and the tones are right: yinping ˧˩ and yangping ˩˧. But the row writes the 阳-rhyme after retroflex initials as ã (长 tʂʰã˩˧, 站 tʂã˦˦), not aŋ.]
+    zh_wh: ["灶马子", "tsau˧˥ ma˦˨ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/蟑螂 (Southwestern Mandarin, Wuhan) "["Wuhan"] = { "灶馬子" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蟑螂; IPA: 马 ma˦˨ and unstressed 子 tsɿ are the row's own (马, 金子); 灶 (精母 号韵 去) takes the row's -au (老 nau, 包 pau) and departing tone ˧˥ (四 sɿ˧˥)
   },
 };

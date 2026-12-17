@@ -608,6 +608,18 @@ WORDS.child = {
     fkv: "plain",
     fit: "plain",
     de_lut: "kintha",
+    tyv: "plain",
+    csb: "plain",
+    ilo: "plain",
+    zh_sc: "plain",
+    yue_ts: "plain",
+    es_hn: "plain",
+    es_sv: "plain",
+    es_ni: "plain",
+    es_cr: "plain",
+    es_bo: "plain",
+    es_py: "plain",
+    oko: "plain",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1190,5 +1202,17 @@ WORDS.child = {
     fkv: ["kläppi / lapsi", "ˈklæpːi / ˈlɑpsi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup barn "barn (subst.) 1. (subst.) kläppi 2. (subst.) lapsi 3. (subst.) sikkii" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=barn; IPA: Row orthography; both words given by the same source
     fit: ["kläppi / lapsi", "ˈklæpːi / ˈlɑpsi"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup barn "barn (N) (N) kläppi, (N) lapsi, (N) lapsukainen … sju barn seittemän lasta" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=barn; IPA: Row orthography; both words from the same source
     de_lut: ["Kind", "kɪnt"],  // Luther Bible 1545, Matthäus 18:2 "Jhesus rieff ein Kind zu sich / vnd stellet das mitten vnter sie" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/18/; IPA: row-regular: final devoicing and short i as Wind /vɪnt/
+    tyv: ["уруг", "uˈruɣ"],  // en.wiktionary уруг (Tuvan); also en.wiktionary child translations 'Tuvan: уруг' "IPA(key): /ʊˈrʊɣ/ Noun уруг (urug) child — Мону уруглар безин билип турар. 'Even children know this.'" IPA: Wiktionary IPA /ʊˈrʊɣ/ normalised to row vowels (суг suɣ)
+    csb: ["dzeckò", "ˈdzɛtskwɛ"],  // en.wiktionary dzeckò (Kashubian) "IPA(key): /ˈd͡zɛt͡s.kwɛ/ ... Noun dzeckò n child (non-adult person)" https://en.wiktionary.org/wiki/dzeckò; IPA: Wiktionary IPA, bare affricates as row (jesc jɛsts)
+    ilo: ["ubing", "ʔuˈbiŋ"],  // en.wiktionary ubing (Ilocano) "Noun ubíng (plural ubbing) child" https://en.wiktionary.org/wiki/ubing; IPA: accent mark in source (ubíng) + row convention of initial glottal stop (apoy ʔaˈpoj, ulep ˈʔulep)
+    zh_sc: ["娃儿", "ua˨˩ ɚ˥"],  // en.wiktionary 娃兒 zh-pron (Sichuanese, Chengdu) + dial-syn 小孩 (Chengdu 娃兒 first) "(Chengdu) Sinological IPA /ua²¹ ɚ²¹⁻⁵⁵/; dial-syn Southwestern Mandarin Chengdu 娃兒 , 小娃兒 , 娃娃 …" https://en.wiktionary.org/wiki/娃兒; IPA: Same Wiktionary reading as sibling zh_cd cell 娃儿 ua˨˩ ɚ˥˥, with the zh_sc row's ˥ for 55
+    yue_ts: ["细民仔", "ɬam˧˧ ᵐbin˥˥ tᵘɔi˥˥"],  // en.wiktionary 細民仔 zh-pron (Taishanese) + dial-syn 小孩 (Taishan 細民仔, 細佬哥) "(Taishanese, Taicheng) Sinological IPA /ɬam³³ ᵐbin⁵⁵ tᵘɔi⁵⁵/; dial-syn Taishan 細民仔 , 細佬哥" https://en.wiktionary.org/wiki/細民仔; IPA: Wiktionary Taicheng IPA (row uses ɬ, ᵐb, ᵘ e.g. 雾 ᵐbu, 背脊 pᵘɔi)
+    es_hn: ["cipote", "siˈpote"],  // Diccionario de americanismos (ASALE), s.v. cipote "cipote, -a. (Quizás del nahua cipotl). … II. 1. m. y f. Ho, ES, Ni. Niño, muchacho." https://www.asale.org/damer/cipote; IPA: Regular Spanish orthography with seseo as the row (ceniza seˈnisa)
+    es_sv: ["cipote", "siˈpote"],  // Diccionario de americanismos (ASALE), s.v. cipote "II. 1. m. y f. Ho, ES, Ni. Niño, muchacho." https://www.asale.org/damer/cipote; IPA: Regular Spanish orthography with seseo as the row
+    es_ni: ["chigüín", "tʃiˈɣwin"],  // Diccionario de americanismos (ASALE), s.v. chigüín "chigüín, -na. I. 1. m. y f. Ho, ES, Ni, CR:NO. Niño. pop." https://www.asale.org/damer/chigüín; IPA: Regular Spanish orthography, row's bare tʃ (chile ˈtʃile) and intervocalic ɣ (barriga baˈriɣa)
+    es_cr: ["güila", "ˈɡwila"],  // Diccionario de americanismos (ASALE), s.v. güila "güila … V. 1. m-f. CR. Niño pequeño." https://www.asale.org/damer/güila; IPA: Regular Spanish orthography
+    es_bo: ["chango", "ˈtʃaŋɡo"],  // Diccionario de americanismos (ASALE), s.v. chango "chango, -a. I. 1. m. y f. Bo, Ar:NO. Niño de corta edad. pop + cult → espon." https://www.asale.org/damer/chango; IPA: Regular Spanish orthography (ɡ after nasal, nasal assimilation ŋ)
+    es_py: ["mitá", "miˈta"],  // Diccionario de americanismos (ASALE), s.v. mitá (variant mitaí) "mitá. (Del guar. mitaí, niño). I. 1. m-f. Py, Ar:NE. Niño o adolescente. pop. (mitaí)." https://www.asale.org/damer/mitá; IPA: Regular Spanish orthography of the DAMER headword
+    oko: ["阿孩", "*ahʌj"],  // English Wiktionary, Old Korean entry 阿孩 (attested in Chungdamsa, 安民歌, 765, in 三國遺事) "Old Korean 阿孩 (*ahoy), noun: child. This spelling is generally thought to be phonographic, representing a form close to Middle Korean (Yale: àhóy). Descendants: Middle Korean 아ᄒᆡ, Korean 아이" https://en.wiktionary.org/wiki/阿孩; IPA: Wiktionary gives the reconstruction *ahoy in Yale romanization; converted using the standard Yale-to-IPA value o = /ʌ/ (Middle Korean ㆍ), y = /j/. This matches the row's IPA style (*muɾ, *əzi).
   }
 };

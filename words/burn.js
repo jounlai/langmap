@@ -473,6 +473,11 @@ WORDS.burn = {
     fr_class: "brusler",
     cmg: "plain",
     zh_wenyan_edu: "plain",
+    ia: "ardeo",
+    qu: "plain",
+    mg: "plain",
+    it_dan: "ardeo",
+    xag: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -912,5 +917,10 @@ WORDS.burn = {
     fr_class: ["brûler", "bryle"],  // Littré, s.v. brûler (17th-c. citation) "J'y brûlerai mes livres ou je romprai ce mariage, Molière, Pourc. I, 3" https://www.littre.org/definition/br%C3%BBler; IPA: row-regular French (manger /mɑ̃ʒe/)
     cmg: ["ᠰᠢᠲᠠ-", "ʃita-"],  // en.wiktionary шатах (Mongolian; script form ᠰᠢᠲᠠᠬᠤ, < Proto-Mongolic *sïta-) # (intransitive) to burn, to catch fire" https://en.wiktionary.org/wiki/%D1%88%D0%B0%D1%82%D0%B0%D1%85; IPA: verb stem with hyphen as the row cites verbs (ᠢᠳᠡ- /ide-/); s before i = ʃ as in ᠰᠢᠬᠢᠷ /ʃikir/
     zh_wenyan_edu: ["燒", "siːu˥"],  // en.wiktionary 燒 (Cantonese reading; Old/Middle Chinese entries present) "|c=siu1 — 燒 'to burn'" https://en.wiktionary.org/wiki/%E7%87%92; IPA: Jyutping siu1 in row style (東 /tʊŋ˥/, 熱 /jiːt˨/)
+    ia: ["arder", "arˈder"],  // Sexton, English–Interlingua: A Basic Vocabulary; de.wiktionary brennen translations (ia arder) "burn vt/vi arder" https://interlingua.com/archivos/en/English-Interlingua%20-%20A%20basic%20vocabulary.pdf; IPA: Regular Interlingua spelling, infinitive stress on the ending as the row's foder foˈder / manducar manduˈkar
+    qu: ["kañay", "ˈkaɲaj"],  // en.wiktionary kañay (Quechua) "Verb: # (transitive) to set fire to, light, burn" https://en.wiktionary.org/wiki/kañay; IPA: Regular Quechua orthography, as the row's mikhuy ˈmikʰuj
+    mg: ["mandoro", "manˈduru"],  // mg.wiktionary mandoro (Malagasy) "Mampirehitra na mampamely afo zavatra iray." https://mg.wiktionary.org/wiki/mandoro; IPA: Regular Malagasy orthography (o = u, penultimate stress), verb in the row's active m- form (mahita maˈhita)
+    it_dan: ["ardere", "ˈardere"],  // Dante, Inferno XXIX (Project Gutenberg #1012) "ardere a tal che l'avea per figliuolo." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography. Verb infinitive as the row cites (bevere /ˈbevere/)
+    xag: ["bokʼokʼ-", "bokʼokʼ"],  // Gippert & Schulze, 'The Language of the Caucasian Albanians', in Gippert & Dum-Tragut (eds.), Caucasian Albania: An International Handbook (De Gruyter 2023, open access), pp. 213-214 "boḳo-ḳ-esown 'burn' ... boḳoḳesown 'burn' ~ boḳsun 'id.' [Udi]" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Taken from the scholarly transliteration, using the same mapping the row already uses (ḳ → kʼ, as in swim ˁockʼ-). Verb stem with a hyphen, the same as eat uk- and drink uɣ-. The masdar ending -esown is removed.
   }
 };

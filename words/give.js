@@ -566,6 +566,11 @@ WORDS.give = {
     en_em: "geb",
     fr_class: "deh",
     es_sgl: "deh",
+    zh_jn: "plain",
+    zh_xa: "plain",
+    zh_hf: "plain",
+    nan_ph: "plain",
+    wuu_sz: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1105,5 +1110,10 @@ WORDS.give = {
     en_em: ["giue", "ɡɪv"],  // Shakespeare's First Folio (1623), The Tempest I.i; KJV 1611 Genesis 15:2 (Wikisource transcription) "Gonz. Now would I giue a thousand furlongs of Sea / Lord GOD, what wilt thou giue me" https://www.gutenberg.org/cache/epub/2270/pg2270.txt; IPA: Row-regular short /ɪ/ (skinne /skin/, fish /fɪʃ/). Period spelling with u for v, like the row's eate/drinke
     fr_class: ["donner", "dɔne"],  // La Fontaine, Fables (1668), Le Loup et le Chien (Project Gutenberg #56327) "Presque rien, dit le chien: donner la chasse aux gens" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Infinitive, as the row's manger /mɑ̃ʒe/; -er = /e/; o before a nasal consonant = /ɔ/ (tonnerre /tɔnɛr/)
     es_sgl: ["dar", "daɾ"],  // Cervantes, Don Quijote II (1615) (Project Gutenberg #2000); the same infinitive is in Old Spanish dar /daɾ/ "vale un toma que dos te daré" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Infinitive, as the row's comer /koˈmeɾ/; word-initial d = /d/, final r = /ɾ/
+    zh_jn: ["给", "kei˦˨"],  // en.wiktionary 給 dial-syn 'to give' (Jinan 給) + MCPDict 济南 "Jilu Mandarin | Tianjin 給 | Jinan 給; MCPDict 济南: kei 陽平42 給" https://en.wiktionary.org/wiki/給; IPA: MCPDict Jinan kei 42
+    zh_xa: ["给", "kei˥˧"],  // en.wiktionary 給 dial-syn (Xi'an 給) + MCPDict 西安 "Central Plains Mandarin | Xi'an 給; MCPDict 西安: kei 上聲53 給" https://en.wiktionary.org/wiki/給; IPA: MCPDict Xi'an kei 53
+    zh_hf: ["给", "ke˨˦"],  // en.wiktionary 給 dial-syn (Hefei 給) + MCPDict 合肥 "Hefei 給; MCPDict 合肥: #e k ③給｛新音｝; #调值 ③24" https://en.wiktionary.org/wiki/給; IPA: MCPDict ke tone ③=24
+    nan_ph: ["予", "hɔ˦˩"],  // en.wiktionary 給 dial-syn (Manila (Hokkien) 予) + en.wiktionary 予 zh-pron "Manila (Hokkien) 予; 予 Pe̍h-ōe-jī hō͘ ... Sinological IPA (Philippines): /hɔ⁴¹/" https://en.wiktionary.org/wiki/予; IPA: Wiktionary Philippines /hɔ⁴¹/
+    wuu_sz: ["拨", "poʔ˥"],  // en.wiktionary 給 dial-syn (Suzhou 撥) + 撥 zh-pron + MCPDict 蘇州 "Suzhou 撥; 撥 (Northern: Suzhou, Hangzhou, Ningbo) Sinological IPA (Suzhou): /poʔ⁴³/; MCPDict 蘇州 撥 p oʔ 7" https://en.wiktionary.org/wiki/撥; IPA: Wiktionary/MCPDict poʔ, 陰入 written ˥ as in row (國 kuəʔ˥)
   }
 };

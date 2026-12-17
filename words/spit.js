@@ -410,6 +410,18 @@ WORDS.spit = {
     osx: "spiwan",
     ofs: "spiwan",
     fa_clas: "plain",
+    hak_cn: "plain",
+    nan_te: "pei",
+    br: "plain",
+    ar_eg: "plain",
+    ar_ma: "plain",
+    scn: "spuo",
+    rm: "plain",
+    hsb: "plivati",
+    zh_nj: "tu",
+    zh_xa: "tu",
+    nan_ph: "pei",
+    ar_ps: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -780,5 +792,17 @@ WORDS.spit = {
     osx: ["spīwan", "ˈspiːwan"],  // Köbler, Altsächsisches Wörterbuch s.v. spīwan* "spīwan* 1, as., st. V. (1): nhd. speien, ausspucken; ne. spit (V.); ÜG.: lat. exspuere H … H im undar is ôgun spiuuun 5494" https://www.koeblergerhard.de/as/as_s.html; IPA: row-regular Old Saxon (row graban /ˈɡraβan/, fliogan); ī = iː
     ofs: ["spīa", "ˈspiːa"],  // Köbler, Altfriesisches Wörterbuch s.v. spīa* "spīa* 5, afries., st. V. (1): nhd. speien; ne. spit (V.); … vgl. got. speiwan, an. spȳja, ae. spīwan, as. spīwan" https://www.koeblergerhard.de/afries/afries_s.html; IPA: row-regular Old Frisian (row grava /ˈɡrava/, drinka); ī = iː
     fa_clas: ["خدو انداختن", "xuduː andaːxtan"],  // Steingass, Comprehensive Persian-English Dictionary (1892), s.v. خدو, via DSAL "خدو ḵẖudū, Spittle; — ḵẖudū andāḵẖtan, To spit, to spawl." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=spit; IPA: Steingass transliteration ḵẖudū andāḵẖtan mapped to row style (ḵẖ = x, ā = aː, ū = uː)
+    hak_cn: ["唾", "to˥˧"],  // en.wiktionary 唾 (Chinese) + Module:dialect_synonyms/zh/吐 (Meixian 唾 first) "dial-syn meaning "to spit": ["Meixian"] = { "唾", "哯" }; 唾 zh-pron |h=...gd=to4/tui4 ; # to spit" https://en.wiktionary.org/wiki/唾; IPA: Meixian Guangdong romanization to4; tone 4 (去) = ˥˧ as in the row's 细 se˥˧
+    nan_te: ["呸", "pʰui˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/吐; en.wiktionary 呸 Etymology 2 "dial-syn ["Chaozhou"] = { "呸" }; 呸 (Southern Min) to spit; (Teochew) Peng'im: pui3, Sinological IPA /pʰui²¹³/"; IPA: Wiktionary Teochew IPA, the same system as the row (水 tsui˥˨ = Wiktionary /t͡sui⁵²/)
+    br: ["skopañ", "ˈskopːɑ̃"],  // fr.wiktionary skopañ (Breton) "'''skopañ''' {{pron|ˈsko.pːã|br}} ... # Cracher." https://fr.wiktionary.org/wiki/skopañ; IPA: fr.wiktionary IPA ˈsko.pːã; final -añ written ɑ̃ as the row's evañ ˈeːvɑ̃
+    ar_eg: ["يبزق", "jubzuʔ"],  // en.wiktionary بزق (Egyptian Arabic, Etymology 1) "{{IPA|arz|/ba.zaʔ/|[ˈbæzæʔ]}} … # (transitive) to spit"; IPA: Wiktionary Egyptian phonemic /ba.zaʔ/ [verifier: Wiktionary Egyptian gives بزق (bazaʔ) /ba.zaʔ/ 'to spit', non-past يبزق (yubzuʔ). ar_eg verbs use the 3sg imperfect (يشرب jiʃɾab, يقول jiʔuːl), so the form is ي]
+    ar_ma: ["يبزق", "jibzaq"],  // en.wiktionary بزق (Moroccan Arabic) "{{IPA|ary|/bzaq/}} … # to spit; syn تفل tfal"; IPA: Wiktionary Moroccan Arabic phonemic IPA [verifier: Wiktionary Moroccan Arabic gives بزق (bzaq) /bzaq/ 'to spit', non-past يبزق (yibzaq). ar_ma verbs use the 3sg imperfect (يشرب jiʃrəb, يعرف jiʕraf), so the form ]
+    scn: ["sputari", "spuˈtari"],  // scn.wiktionary sputari + en.wiktionary 'spit' translation table "scn.wiktionary: '''sputari''' {{-pron-}} [sputàri] ... Stu verbu sicilianu veni di lu latinu aquivalenti "sputàre"; en table: Sicilian: sputari, sputazzari, scraccari" https://scn.wiktionary.org/wiki/sputari; IPA: Stress from scn.wiktionary [sputàri]; initial s as the row's stidda ˈstiɖːa
+    rm: ["spidar", "ʃpiˈdar"],  // en.wiktionary 'spit' (verb) translation table (Romansh) "to evacuate (saliva...) from the mouth: Romansh: {{t|rm|spidar}}" https://en.wiktionary.org/wiki/spit; IPA: Rumantsch Grischun orthography as the row: sp- = ʃp (row spler ʃpler, spievel ˈʃpiəvəl), -ar infinitive stressed (row stgavar ʃtɕaˈvar)
+    hsb: ["pluwać", "ˈpluwatʃ"],  // en.wiktionary 'spit' (verb) translation table (Upper Sorbian); WOLD Lower Sorbian pluwaś as cognate check "Upper Sorbian: {{t|hsb|pluwać|impf}}; WOLD: dsb | to spit | pluwaś | p l u w a ɕ" https://en.wiktionary.org/wiki/spit; IPA: Regular Upper Sorbian orthography as the row: ć = tʃ (row pić pitʃ, spać spatʃ), w = w, initial stress (row woda ˈwɔda)
+    zh_nj: ["吐", "tʰu˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/吐 ('to spit'); en.wiktionary 吐 zh-pron (Nanjing); lexibank liusinitic Nanjing SPIT "dial-syn ["Nanjing"] = { "吐" }; 吐 tǔ (Nanjing) Nanjing Pinyin tu3, Sinological IPA /tʰu¹¹/; liusinitic Nanjing,141_spit,tʰu¹¹"; IPA: Shang reading tʰu¹¹, written with the row's shang ˨˩˨ (土 tʰu˨˩˨)
+    zh_xa: ["吐", "tʰu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/吐 ('to spit'); en.wiktionary 吐 zh-pron (Xi'an) "dial-syn ["Xi'an"] = { "吐" }; 吐 tǔ (Xi'an) Guanzhong Pinyin tù, Sinological IPA /tʰu⁵³/"; IPA: Wiktionary Xi'an tʰu⁵³ under the tǔ ('spit') heading; shang ˥˧ as row 水 fei˥˧. Liu 2007 records tʰou⁵³ for SPIT, so the vowel may be checked
+    nan_ph: ["呸", "pʰui˦˩"],  // en.wiktionary Module:dialect synonyms/zh/吐; en.wiktionary 呸 Etymology 2 (Hokkien phùi) "dial-syn ["Philippine-MN"] = { "呸" }; Pe̍h-ōe-jī: phùi … Sinological IPA (Quanzhou): /pʰui⁴¹/; '(Southern Min) to spit'"; IPA: Wiktionary's Quanzhou reading, as the row's earlier cells do (butter 牛油, 'reading from Wiktionary (Quanzhou)'). Wiktionary groups Philippines with Quanzhou and Jinjiang, and the row uses the Quanzhou tone system (水 tsui˥˥˦)
+    ar_ps: ["تفّ", "taff"],  // en.wiktionary تف (South Levantine Arabic; audio from al-Lidd) "{{ajp-IPA|taff<p:taf>}} … {{ajp-verb|head=تفّ|I|tr=taff}} # to spit"; IPA: Wiktionary South Levantine phonemic taff, with the geminate kept as the row writes (ʔemm)
   }
 };

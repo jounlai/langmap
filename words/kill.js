@@ -574,6 +574,12 @@ WORDS.kill = {
     es_sgl: "matar_es",
     fr_class: "tutari",
     qwc: "plain",
+    enm: "plain",
+    wuu_jh: "sha",
+    ar_ps: "qatal",
+    ar_jo: "qatal",
+    xlu: "plain",
+    xag: "plain",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1124,5 +1130,11 @@ WORDS.kill = {
     es_sgl: ["matar", "maˈtaɾ"],  // Cervantes, Don Quijote (1605/1615), PG #2000 "¡Hijo Sancho, no bebas agua! ¡Hijo, no la bebas, que te matará!" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: as row comer /koˈmeɾ/
     fr_class: ["tuer", "tɥe"],  // Molière, La Jalousie du Barbouillé (Œuvres complètes t.1, PG #40086) "Tiens, si tu ne m'ouvres, je m'en vais me tuer devant la porte" https://www.gutenberg.org/cache/epub/40086/pg40086.txt; IPA: row-regular: as row pluie /plɥi/, -er = e
     qwc: ["wañuchiy", "waɲutʃij"],  // González Holguín 1608 (archive.org vocabulariodelal01gonz) "Matar el fuego. Huañuchini. / ... ni huañuchini. Acabar los enemigos" https://archive.org/details/vocabulariodelal01gonz; IPA: row-regular: ñ = ɲ, ch = tʃ as row chiri /tʃiɾi/; -y = j
+    enm: ["sleen / killen", "slɛːn / ˈkilən"],  // en.wiktionary sleen and killen (Middle English), citing MED killen (MED24236) "sleen: from Old English slēan, IPA /slɛ̝ːn/; killen: c1220, IPA /ˈkilən/" https://en.wiktionary.org/wiki/sleen; IPA: IPA stated, row writes the long open-mid vowel as ɛː (eten ˈɛːtən)
+    wuu_jh: ["杀", "suɑ˥˥"],  // en.wiktionary 殺 dial-syn 'to kill (a person)' (Wu, Jinhua 殺); en.wiktionary 殺 zh-pron (Jinhua); MCPDict 金华 "Jinhua | 殺 ; Sinological IPA (Jinhua): /suɑ⁵⁵/, /səʔ⁴⁴/ ; 5sua - vernacular" https://en.wiktionary.org/wiki/殺; IPA: Vernacular reading 55 (MCPDict s uɑ [5]); stop-less 阴去 ˥˥ as in the row's 血 ɕyɤ˥˥
+    ar_ps: ["يقتل", "ˈjoʔtol"],  // en.wiktionary قتل (South Levantine Arabic), conjugation table "قتل ʔatal 'to kill, to murder' … subjunctive 3sg m يقتل yoʔtol" https://en.wiktionary.org/wiki/قتل; IPA: The row's verb form is 3ms subjunctive/imperfect (ياكل ˈjaːkol); roman yoʔtol converted y→j
+    ar_jo: ["قتل", "ˈʔatal"],  // en.wiktionary قتل (South Levantine Arabic = Palestinian–Jordanian), Pronunciation "IPA: /ʔa.tal/ [ˈʔa.tal], /ɡa.tal/ ; 'to kill, to murder'" https://en.wiktionary.org/wiki/قتل; IPA: The row uses the 3ms past (أكل ˈʔakal). Urban ʔ- variant chosen; the rural/Bedouin variant is /ɡa.tal/. The source is the South Levantine lemma, not a Jordan-only one
+    xlu: ["walanu-", "ˈwalanu"],  // eDiAna (Digital Philological-Etymological Dictionary of the Minor Ancient Anatolian Corpus Languages), lemma 1048 "Hieroglyphic Luwian /walanu-(i)/, MORI-nu- 'to kill' ... 2sg. impv. act. /walanu/ MORI-nu-i, ASSUR letter e, §14 ... a meaning 'to make die = to kill' can be regarded as certain" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=1048; IPA: eDiAna phonological interpretation /walanu-/; row style matches die=wala- /ˈwala (stem with hyphen, initial stress)
+    xag: ["biľa-", "biʎa"],  // Gippert & Schulze 2023, 'The Language of the Caucasian Albanians', Caucasian Albania handbook, §2 phonology and Table XV (suppletive stems) "The palatalised lateral /l'/ is warranted, e.g., by ... bil'a- 'kill, die' (present stem, ~ Udi bi(y)a- 'id.') ... Tab. XV: 'die/kill' (owṗ-) bil'a- ṗowr- owṗar- ... for 'dying / killing' there exists no infinitive stem " https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: source phoneme /l'/ (palatal lateral); row writes it ľ = /ʎ/ (road=ľaqʼ /ʎaqʼ). Present stem is used because the source says there is no infinitive stem. The same verb means both kill and die
   }
 };

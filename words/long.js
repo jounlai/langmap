@@ -583,6 +583,13 @@ WORDS.long = {
     ja_chu: "nanka",
     ja_kanbun: "nanka",
     cmg: "urtu",
+    hil: "plain",
+    sm: "plain",
+    bxr: "urtu",
+    srn: "dlongh",
+    jbo: "plain",
+    hsn_hy: "chang",
+    it_dan: "dlongh",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1140,5 +1147,12 @@ WORDS.long = {
     ja_chu: ["長し", "naɡaɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. ながい（長） "[文語形]なが・し 〘形容詞ク活用〙① 空間的に連続している線状的なもの…へだたりが、相対的に大きいさま。「生絹の糸をながうむすびて」(蜻蛉日記 974頃)" https://kotobank.jp/word/%E9%95%B7%E3%81%84; IPA: row convention -し /ɕi/ (良し /joɕi/), ɡ as in かげんろ /kaɡeɴɾo/
     ja_kanbun: ["長し", "naɡaɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. ながい（長）(文語形 ながし) "[文語形]なが・し 〘形容詞ク活用〙「人皆は今は長(ながし)とたけと言へど」(万葉集 2・124)" https://kotobank.jp/word/%E9%95%B7%E3%81%84; IPA: kun reading in row style (良し /joɕi/)
     cmg: ["ᠤᠷᠲᠤ", "urtu"],  // en.wiktionary урт (Mongolian; script form ᠤᠷᠲᠤ, < Proto-Mongolic *urtu) "{{mn-adj|ᠤᠷᠲᠤ}} # long" https://en.wiktionary.org/wiki/%D1%83%D1%80%D1%82; IPA: transliteration of the script in row style
+    hil: ["malaba", "maˈlabaʔ"],  // Kaufmann, Visayan-English Dictionary (1934), via bohol.ph "malábà, Long, lengthy, extended, extended in length. (cf. lábà, malábug, láwhan)" https://bohol.ph/kved.php?sw=malaba; IPA: Kaufmann's accent marks: stress on lá, and the final grave marks a glottal stop. The row writes the ma- adjective without accents (maayo /maˈʔajo/)
+    sm: ["ʻumi", "ʔumi"],  // Pratt, Grammar & Dictionary of the Samoan Language (1911), via Pollex-Online "Samoan | ʔUmi | Long, tall, (to be), long (in time or space)" https://pollex.eva.mpg.de/source/46/; IPA: The source gives the glottal stop. The row writes ʻ in the surface and ʔ in the IPA (ʻeleʻele /ʔeleʔele/)
+    bxr: ["ута", "uta"],  // Russian Wiktionary ута (Buryat); Tsyrenov & Abaeva 2019, 'Adjectives long and short in Buryat', Mongolovedenie (DOI 10.22162/2500-1523-2019-2-257-271); ru.wiktionary Swadesh list for Mongolic "= {{-bua-}} = # длинный # долгий; Swadesh list: длинный | урт (mn) | ута (bua) | ут (xal)" IPA: Regular Buryat Cyrillic, no stress marked, as in the row (һайн /hajn/)
+    srn: ["langa", "ˈlaŋa"],  // Sranan–English word list, ifarm.nl 'The languages of Suriname: Sranan' "langa - long / long - langa" https://www.ifarm.nl/suriname/sranan.html; IPA: Regular Sranan spelling: ng = /ŋ/, stress on the first syllable as in watra /ˈwatra/
+    jbo: ["clani", "ˈʃlani"],  // jbovlaste (official Lojban dictionary), gismu clani "x1 is long in dimension/direction x2 (default longest dimension) by measurement standard x3. — long" https://jbovlaste.lojban.org/dict/clani; IPA: Lojban spelling is fully regular: c = /ʃ/, stress on the penultimate syllable (culno /ˈʃulno/)
+    hsn_hy: ["长", "tɕian˩˩˨"],  // English Wiktionary 長 (Pronunciation 1 'long'), Hengyang jian2 /t͡ɕi̯an¹¹/ "長 long (of distance) ... (Hengyang) Wiktionary: jian2 Sinological IPA /t͡ɕi̯an¹¹/" https://en.wiktionary.org/wiki/%E9%95%B7; IPA: Wiktionary Hengyang IPA /t͡ɕi̯an¹¹/, written in the row's segment style (tɕ, ian). The row's other yangping cells use ˩˩˨ [verifier: The word is confirmed. Tone 2 is written in the row's value ˩˩˨ (same tone category as Wiktionary's 11).]
+    it_dan: ["lungo", "ˈluŋɡo"],  // Dante, Inferno I 63 (Project Gutenberg #1012) "chi per lungo silenzio parea fioco." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography
   }
 };

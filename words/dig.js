@@ -502,6 +502,9 @@ WORDS.dig = {
     nci: "plain",
     qwc: "plain",
     zh_tang: "plain",
+    tyv: "karz",
+    wuu_sz: "plain",
+    wuu_wz: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -972,5 +975,8 @@ WORDS.dig = {
     nci: ["tataca", "taˈtaka"],  // Wiktionary tataca (Classical Nahuatl), quoting Molina's Vocabulario (1555); Karttunen 1983 p. 215 "(f. 46v:) Cauar haziendo hoyo. nitlatataca. (f. 111r:) Escaruar tierra o cosa assi. nitla,tataca." https://en.wiktionary.org/wiki/tataca; IPA: Wiktionary IPA /tataka/; row marks penultimate stress (row tlacua /ˈtɬakʷa/, patlāni /paˈtɬaːni/)
     qwc: ["allay", "aʎaj"],  // González Holguín, Vocabulario de la lengua general de todo el Perú (1608), archive.org text "Allani, allacuni. Cauar para sacar raizes, o cauar buscando, o escarbar." https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín 'll' = ʎ; row normalized orthography with -y infinitive (row mikhuy /mikʰuj/, killa /kiʎa/)
     zh_tang: ["掘", "ɡut"],  // Wiktionary 掘, Middle Chinese table (Qieyun 衢物切; Baxter gjut; Edwin Pulleyblank /gut̚/) "Fanqie 衢物切 … Baxter gjut … Edwin Pulleyblank /gut̚/" https://en.wiktionary.org/wiki/掘; IPA: Row uses Pulleyblank Early Middle Chinese without the unreleased-stop diacritic (row 龍 luawŋ, 月 ŋuat, 石 dʑiajk); 掘 Pulleyblank gut
+    tyv: ["казар", "kaˈzar"],  // ru.wiktionary казар (Tuvan); ru.wiktionary 'копать' translations "# копать; копать: IPA: Regular Tuvan orthography, verb in the row's -ар citation (ызырар ɯzɯˈrar)
+    wuu_sz: ["掘", "dʑyəʔ˧"],  // en.wiktionary 挖 dial-syn 'to dig' (Wu, Suzhou 掘); MCPDict 苏州 (正心整合修改版) "Suzhou | 掘 ; 苏州: 掘|dʑ|yəʔ|8" https://en.wiktionary.org/wiki/挖; IPA: MCPDict 阳入 (8), written with the row's 阳入 ˧ (肉 ȵioʔ˧, 日 zəʔ˧)
+    wuu_wz: ["掘", "dʑai˨˩˧"],  // en.wiktionary 挖 dial-syn (Wu, Wenzhou 掘); MCPDict 温州方言同音字表2.0 "Wenzhou | 掘 ; 温州: 掘 dʑai 阳入 白" https://en.wiktionary.org/wiki/挖; IPA: MCPDict colloquial (白) reading; 阳入 = row ˨˩˧ (肉 ȵɤu˨˩˧)
   }
 };

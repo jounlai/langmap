@@ -832,6 +832,9 @@ WORDS.week = {
     mkz: "seven",
     kqz: "turn",
     vai: "turn",
+    zh_sc: "stars",
+    zh_nj: "libai",
+    nan_pn: "libai",
   },
   routes: {
     seven: {"color":"#2563eb","emoji":"7️⃣","en":"the number seven","ja":"数の七","ko":"일곱이라는 수","zh":"数字七","yue":"數字七","vi":"con số bảy","th":"เลขเจ็ด","id":"angka tujuh","hi":"सात की संख्या","de":"die Zahl Sieben","fr":"le nombre sept","it":"il numero sette","es":"el número siete","pt":"o número sete","ru":"число семь","uk":"число сім","ar":"العدد سبعة","he":"המספר שבע","sw":"namba saba"},
@@ -1609,5 +1612,8 @@ WORDS.week = {
     mkz: ["semana", "semana"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     kqz: ["vekheb", "vekʰeb"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     vai: ["ꔨꔤꕃ", "wiki"],  // CLDR common/main/vai.xml (+ vai_Latn.xml) https://github.com/unicode-org/cldr/blob/main/common/main/vai.xml.
+    zh_sc: ["星期", "ɕin˥ tɕʰi˨˩"],  // en.wiktionary 星期 dial-syn 'week' (Southwestern Mandarin, Chengdu 星期, 禮拜); MCPDict 成都 "Chengdu | 星期 , 禮拜 ; 成都: ɕ|[1]…星 ; [2]…期" https://en.wiktionary.org/wiki/星期; IPA: Same syllables the row already writes in 星期五 ɕin˥ tɕʰi˨˩
+    zh_nj: ["礼拜", "li˨˩˨ pɛ˦"],  // en.wiktionary 星期 dial-syn 'week' (Jianghuai Mandarin, Nanjing 禮拜); MCPDict 南京總合 "Nanjing | 禮拜 ; 南京: l ③…禮… ; aæ p①… ③擺 ④拜" https://en.wiktionary.org/wiki/星期; IPA: ③ = row ˨˩˨ and ④ = ˦. The row writes this rime ɛ (来 lɛ, 太 tʰɛ)
+    nan_pn: ["礼拜", "le˦˦˥ pai˨˩"],  // en.wiktionary 星期 dial-syn 'week' (Southern Min, Penang (Hokkien) 禮拜); en.wiktionary 禮拜 zh-pron (Hokkien POJ lé-pài) "Penang (Hokkien) | 禮拜 ; Hokkien POJ lé-pài" https://en.wiktionary.org/wiki/星期; IPA: 拜 pai˨˩ as in the row's 拜五/拜一. 禮 is POJ lé (upper rising), given with the row's 上 value ˦˦˥ (水 tsui˦˦˥). No Penang-specific IPA was available
   },
 };

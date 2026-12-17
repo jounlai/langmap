@@ -394,6 +394,10 @@ WORDS.bicycle = {
     zh_xa: "self",
     zh_zz: "self",
     zu: "two",
+    jbo: "two",
+    os: "swift",
+    lez: "swift",
+    to: "two",
   },
   routes: {
     two: {"color":"#dc2626","emoji":"2️⃣","en":"two wheels (bicycle, دوچرخه, dviratis)","ja":"二つの車輪（bicycle、دوچرخه、dviratis）","ko":"두 바퀴 (bicycle, دوچرخه, dviratis)","zh":"两个轮子（bicycle、دوچرخه、dviratis）","yue":"兩個轆（bicycle、دوچرخه、dviratis）","vi":"hai bánh xe (bicycle, دوچرخه, dviratis)","th":"สองล้อ (bicycle, دوچرخه, dviratis)","id":"dua roda (bicycle, دوچرخه, dviratis)","hi":"दो पहिए (bicycle, دوچرخه, dviratis)","de":"zwei Räder (bicycle, دوچرخه, dviratis)","fr":"deux roues (bicycle, دوچرخه, dviratis)","it":"due ruote (bicycle, دوچرخه, dviratis)","es":"dos ruedas (bicycle, دوچرخه, dviratis)","pt":"duas rodas (bicycle, دوچرخه, dviratis)","ru":"два колеса (bicycle, دوچرخه, dviratis)","uk":"два колеса (bicycle, دوچرخه, dviratis)","ar":"عجلتان (bicycle، دوچرخه، dviratis)","he":"שני גלגלים (bicycle, دوچرخه, dviratis)","sw":"magurudumu mawili (bicycle, دوچرخه, dviratis)"},
@@ -412,6 +416,10 @@ WORDS.bicycle = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        to: "loan",
+        lez: "loan",
+        os: "loan",
+        jbo: "own",
         aa: "loan",
         acw: "loan",
         ady: "plain",
@@ -748,6 +756,10 @@ WORDS.bicycle = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        to: "bicycle",
+        lez: "velociped",
+        os: "velociped",
+        jbo: "plain",
         aa: "bicycle",
         acw: "bicyclette",
         ady: "plain",
@@ -1416,5 +1428,9 @@ WORDS.bicycle = {
     zh_xa: ["自行车", "tsɿ˥˥ ɕiŋ˨˦ tʂʰɤ˨˩"],  // Wiktionary dialect list for 自行車; reading from MCPDict / zh-pron: "self-moving vehicle"
     zh_zz: ["自行车", "tsɿ˧˩˨ ɕiŋ˦˨ tʂʰʅɛ˨˦"],  // Wiktionary dialect list for 自行車; reading from MCPDict / zh-pron: "self-moving vehicle"
     zu: ["ibhayisikili", "ibajisiˈkiːli"],  // Wiktionary Zulu entry
+    jbo: ["relxilma'e", "relxilˈmahe"],  // jbovlaste (Lojban dictionary), lujvo relxilma'e "relxilma'e type lujvo … m1 is a bicycle/motorcycle carrying m2 on surface m3, propelled by m4. gloss words bicycle bike" https://jbovlaste.lojban.org/dict/relxilma'e; IPA: regular Lojban spelling: ' = h, x = x, stress on the penultimate syllable ma
+    os: ["велосипед", "velosiped"],  // ru.wiktionary велосипед, translation table (Осетинский) IPA: Cyrillic spelling read regularly, no stress marked like the row (хӕдтӕхӕг xædtæxæɡ)
+    lez: ["велосипед", "velosiped"],  // ru.wiktionary велосипед, translation table (Лезгинский) IPA: Cyrillic spelling read regularly, no stress marked like the row (хъсан qʰsan)
+    to: ["pasikala", "pasikala"],  // fr.wiktionary bicyclette, translation table (tongien) "* {{T|to}} : {{trad-|to|pasikala}}" https://fr.wiktionary.org/wiki/bicyclette; IPA: regular Tongan spelling, no stress marked like the row (vakapuna vakapuna)
   }
 };

@@ -564,6 +564,13 @@ WORDS.breast = {
     en_em: "breusta",
     fr_class: "sinus",
     vi_mid: "kbuu",
+    xal: "plain",
+    lez: "plain",
+    nv: "plain",
+    ia: "plain",
+    zh_sc: "nai",
+    zh_cd: "nai",
+    hsn_hy: "nai",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1102,5 +1109,12 @@ WORDS.breast = {
     en_em: ["brest", "brɛst"],  // Shakespeare's First Folio (1623), Macbeth I.v (plural) and Richard II (singular 'brest') "Come to my Womans Brests, / And take my Milke for Gall / O thou that dost inhabit in my brest," https://www.gutenberg.org/cache/epub/2270/pg2270.txt; IPA: Row-regular short /ɛ/ (head /hɛd/, egge /ɛɡ/)
     fr_class: ["sein", "sɛ̃"],  // La Fontaine, Fables (1668), La Mouche et la Fourmi (Project Gutenberg #56327) "Je le fais, et je baise un beau sein quand je veux;" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular nasal /ɛ̃/ (singe /sɛ̃ʒ/, chien /ʃjɛ̃/)
     vi_mid: ["ꞗú", "βu˧˥"],  // English Wiktionary, vú, etymology: Northern Middle Vietnamese ꞗú in the Dictionarium Annamiticum Lusitanum et Latinum (1651) "Attested as Northern Middle Vietnamese ꞗú in the Dictionarium Annamiticum Lusitanum et Latinum (1651). ... breast" https://en.wiktionary.org/wiki/vú; IPA: de Rhodes ꞗ = bilabial /β/; sắc tone ˧˥ as in the row's chó /cɔ˧˥/. Row uses de Rhodes letters elsewhere (tlứng, blời, dĕơi)
+    xal: ["көкн", "køˈkən"],  // en.wiktionary көкн (Kalmyk) "IPA: /køˈkən/ Noun көкн (kökn) … breast (of a woman)" IPA: Wiktionary IPA
+    lez: ["хур", "χur"],  // en.wiktionary хур (Lezgi) + breast table, sense 'milk-producing organ' "Noun хур • (ꭓur) breast; breast table (milk-producing organ): Lezgi: хур" IPA: Wiktionary translit ꭓur = uvular χ, as the row writes х (чӏехи tʃʼeχi)
+    nv: ["abeʼ", "ʔɑ̀pèʔ"],  // en.wiktionary breast table (milk-producing organ) + abeʼ (Navajo), Young & Morgan "breast (milk-producing organ): Navajo: abeʼ; abeʼ IPA /ʔɑ̀pɛ̀ʔ/ … shibeʼ ― my milk (from my breasts)" https://en.wiktionary.org/wiki/abeʼ; IPA: Wiktionary IPA in the row's form for abeʼ 'milk' (ʔɑ̀pèʔ). This is a breast/milk polysemy, which the word's rule allows (one word for breast and milk)
+    ia: ["mamma", "ˈmamma"],  // en.wiktionary mamma (Interlingua; related term mammari) + Interlingua wiki (mamma, breast; plural mammae) "Interlingua Noun mamma (plural mammas) mamma; Related terms: mammari" https://en.wiktionary.org/wiki/mamma; IPA: Interlingua spelling: double consonants are said single, stress on the vowel before the last consonant (row matre ˈmatre) [verifier: Breast sense supported by the en.wiktionary gloss (related term mammari) and the Interlingua fandom entry 'mamma, breast'. Note ia.wiktionary also gives the sen]
+    zh_sc: ["奶奶", "nai˥ nai˥"],  // en.wiktionary 奶奶 (Etymology 2) + Module:dialect synonyms/zh/乳房 (Chengdu) "奶奶 'breast (dialectal); milk; breast milk (Sichuanese, Wu, childish)', Chengdu /nai⁵⁵ nai⁵⁵/; ["Chengdu"] = { "奶奶", "包子<qq:humorous>" }" https://en.wiktionary.org/wiki/奶奶; IPA: Wiktionary Chengdu IPA. The row writes 55 as ˥ (飞机 fei˥ tɕi˥, 妈妈 ma˥ ma˥)
+    zh_cd: ["奶奶", "nai˥˥ nai˥˥"],  // en.wiktionary 奶奶 (Etymology 2) + Module:dialect synonyms/zh/乳房 (Chengdu) "奶奶 'breast (dialectal)', Chengdu Sinological-IPA /nai⁵⁵ nai⁵⁵/; ["Chengdu"] = { "奶奶", … }" https://en.wiktionary.org/wiki/奶奶; IPA: Wiktionary Chengdu IPA; the row writes 55 as ˥˥ (飞机 fei˥˥ tɕi˥˥)
+    hsn_hy: ["奶婆", "nai˧˨˦ po˩˩˨"],  // en.wiktionary Module:dialect synonyms/zh/乳房 (Hengyang) + MCPDict 衡陽（修訂）.tsv "["Hengyang"] = { "奶婆" }; 衡陽: nai 5 奶[人～]; po 2 婆薄搏" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/衡陽（修訂）.tsv; IPA: MCPDict 衡陽: 5 = ˧˨˦ as in the row's 炸 tsa˧˨˦; 2 = ˩˩˨ as in 婆 po˩˩˨ (油炸婆). 奶 in its human-milk/breast reading [人～]
   }
 };

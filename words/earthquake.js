@@ -720,6 +720,20 @@ WORDS.earthquake = {
     prs: "zalzala",
     ca_va: "earth",
     hak_tw: "earth",
+    zh_sc: "earth",
+    zh_cd: "earth",
+    hak_hl: "earth",
+    nan_qz: "earth",
+    nan_te: "earth",
+    zh_jn: "earth",
+    zh_xa: "earth",
+    zh_lz: "earth",
+    zh_nj: "earth",
+    zh_zz: "earth",
+    zh_tj: "earth",
+    zh_cq: "earth",
+    zh_wh: "earth",
+    zh_hf: "earth",
   },
   routes: {
     earth: {"color":"#b45309","emoji":"🌍","en":"earth + shaking (Erdbeben, terremoto, भूकंप, 地震)","ja":"大地＋揺れ (Erdbeben, terremoto, भूकंप, 地震)","ko":"땅 + 흔들림 (Erdbeben, terremoto, भूकंप, 地震)","zh":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","yue":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","vi":"đất + rung (Erdbeben, terremoto, भूकंप, 地震)","th":"ดิน + สั่น (Erdbeben, terremoto, भूकंप, 地震)","id":"bumi + guncang (Erdbeben, terremoto, भूकंप, 地震)","hi":"धरती + कंपन (Erdbeben, terremoto, भूकंप, 地震)","de":"Erde + Beben (Erdbeben, terremoto, भूकंप, 地震)","fr":"terre + tremblement (Erdbeben, terremoto, भूकंप, 地震)","it":"terra + tremore (Erdbeben, terremoto, भूकंप, 地震)","es":"tierra + temblor (Erdbeben, terremoto, भूकंप, 地震)","pt":"terra + tremor (Erdbeben, terremoto, भूकंप, 地震)","ru":"земля + тряска (Erdbeben, terremoto, भूकंप, 地震)","uk":"земля + трус (Erdbeben, terremoto, भूकंप, 地震)","ar":"أرض + اهتزاز (Erdbeben, terremoto, भूकंप, 地震)","he":"אדמה + רעד (Erdbeben, terremoto, भूकंप, 地震)","sw":"ardhi + tikisa (Erdbeben, terremoto, भूकंप, 地震)"},
@@ -1385,5 +1399,19 @@ WORDS.earthquake = {
     prs: ["زلزله", "zɪlzɪla"],  // English Wiktionary زلزله (Persian, Dari pronunciation) "زلزله: earthquake, seism. Dari formal [zɪl.zɪ.lá]; Kabuli [zɪl.zɪ.lá]" https://en.wiktionary.org/wiki/زلزله; IPA: Wiktionary Dari/Kabuli IPA
     ca_va: ["terratrémol", "ˌtɛraˈtɾemol"],  // Diccionari normatiu valencià (Acadèmia Valenciana de la Llengua) "terratrémol (o terratrèmol) [tɛ̀ratɾémol] 1. m. GEOL. Moviment vibratori, sacseig o tremolor de la superfície de la Terra ..." https://www.avl.gva.es/lexicval/?paraula=terratr%C3%A9mol; IPA: AVL's own transcription [tɛ̀ratɾémol], stress marks in the row's style; Wiktionary Valencia [ˌtɛ.raˈtɾe.mol] agrees
     hak_tw: ["地動", "tʰi˥˥ tʰuŋ˨˦"],  // 臺灣客家語常用詞辭典 (MOE), via moedict.tw/h; Wiktionary 地動 (Hakka Sixian) "地動：名 地震。由地球內部變動所引起的地殼位移。例：今年大地動 ... 四縣 ti⁵⁵tung²⁴; Wiktionary Sixian /tʰi⁵⁵ tʰuŋ²⁴/" https://www.moedict.tw/h/地動; IPA: MOE Sixian romanization (t = tʰ) and Wiktionary Sixian IPA, written with the row's tone letters (大 tʰai˥˥, 滿 man˨˦)
+    zh_sc: ["地震", "ti˨˩˧ tsən˥˧"],  // en.wiktionary 地震 dial-syn (Chengdu 地震, 地動); en.wiktionary 地震 zh-pron (Chengdu, Sichuanese) "Chengdu | 地震 , 地動 ; Sinological IPA (Chengdu): /ti²¹³ t͡sən⁵³/" https://en.wiktionary.org/wiki/地震; IPA: Wiktionary Sichuanese (Chengdu) IPA; the row's 去 is ˨˩˧ and 上 ˥˧ (树皮 su˨˩˧)
+    zh_cd: ["地震", "ti˨˩˧ tsən˥˧"],  // en.wiktionary 地震 dial-syn (Southwestern Mandarin, Chengdu 地震, 地動); en.wiktionary 地震 zh-pron (Chengdu) "Chengdu | 地震 , 地動 ; Sinological IPA (Chengdu): /ti²¹³ t͡sən⁵³/" https://en.wiktionary.org/wiki/地震; IPA: Wiktionary Chengdu IPA, which matches the row's tones
+    hak_hl: ["地動", "tʰi˧˧ tʰuŋ˥˧"],  // English Wiktionary 地動 (Hakka, Hailu HRS ti˖ tungˋ) "h=pfs=thi-thûng;hrs=h:ti˖ tungˋ … Sinological IPA: /tʰi³³ tʰuŋ⁵³/" https://en.wiktionary.org/wiki/地動; IPA: Wiktionary Hailu Sinological IPA
+    nan_qz: ["地动", "tue˦˩ taŋ˨˨"],  // en.wiktionary 地震 dial-syn (Southern Min, Quanzhou 地動, 地牛翻身); en.wiktionary 地動 zh-pron (Hokkien: Quanzhou) "Quanzhou | 地動 , 地牛翻身 ; Sinological IPA (Quanzhou): /tue⁴¹⁻²² taŋ²²/" https://en.wiktionary.org/wiki/地動; IPA: Citation tones, as the row uses (拢总 lɔŋ˥˥˦ tsɔŋ˦˩)
+    nan_te: ["地震", "ti˩˩ tsiŋ˥˨"],  // en.wiktionary 地震 dial-syn (Chaozhou 地震; Shantou 地震); en.wiktionary 地震 zh-pron (Teochew) "Chaozhou | 地震 ; Shantou | 地震 ; Teochew /ti¹¹ t͡siŋ⁵²/" https://en.wiktionary.org/wiki/地震; IPA: Wiktionary Teochew IPA; 地 ˩˩ as in the row's 树 tsʰiu˩˩
+    zh_jn: ["地震", "ti˨˩ tʂẽ˨˩"],  // en.wiktionary 地震 dial-syn (Jilu Mandarin, Jinan 地震, 地動); MCPDict 济南 "Jinan | 地震 , 地動 ; 济南: ti 去聲21 地 ; tʂẽ 去聲21 震" https://en.wiktionary.org/wiki/地震; IPA: MCPDict Jinan 去 21 = row ˨˩ (大 ta˨˩)
+    zh_xa: ["地震", "ti˥˥ tʂẽ˥˥"],  // en.wiktionary 地震 dial-syn (Central Plains Mandarin, Xi'an 地震, 地動); MCPDict 西安 "Xi'an | 地震 , 地動 ; 西安: ti 去聲44 地 ; tʂẽ 去聲44 震" https://en.wiktionary.org/wiki/地震; IPA: Xi'an 去聲, written with the row's 去 contour ˥˥ (大 ta˥˥, 电 tiã˥˥; Wiktionary's Xi'an 去 is 55)
+    zh_lz: ["地震", "ti˩˧ tʂə̃˩˧"],  // en.wiktionary 地震 dial-syn (Lanzhou 地震, 地動); MCPDict 蘭州 (HSD) "Lanzhou | 地震 , 地動 ; 蘭州: t i 去聲 第 地 ; tʂ ə̃ 去聲 振 震" https://en.wiktionary.org/wiki/地震; IPA: Lanzhou 去聲 = row ˩˧ (大 ta˩˧, 路 nu˩˧)
+    zh_nj: ["地震", "ti˦ tʂəŋ˦"],  // en.wiktionary 地震 dial-syn (Jianghuai Mandarin, Nanjing 地震, 地動, 鰲魚翻身…); MCPDict 南京總合 "Nanjing | 地震 , 地動 , 鰲魚翻身 ; 南京: t④地 ; əŋ section tʂ④…震" https://en.wiktionary.org/wiki/地震; IPA: Nanjing ④ = row 去 ˦ (大 ta˦); final əŋ as in the row's 人 ɻəŋ
+    zh_zz: ["地动", "ti˧˩˨ tuŋ˧˩˨"],  // en.wiktionary 地震 dial-syn (Zhengzhou 地動); MCPDict 郑州方言志 "Zhengzhou | 地動 ; 郑州: t|i|5|帝弟第遞地 ; t|uŋ|5|凍棟動洞" https://en.wiktionary.org/wiki/地震; IPA: Zhengzhou tone 5 = row 去 ˧˩˨
+    zh_tj: ["地震", "ti˥˧ tsən˥˧"],  // en.wiktionary 地震 dial-syn (Jilu Mandarin, Tianjin 地震); MCPDict 天津话音档 "Tianjin | 地震 ; 天津 i: t|…[5]弟第递地帝 ; ən: ts|…[5]阵2镇2震2" https://en.wiktionary.org/wiki/地震; IPA: [5] = row ˥˧; the ts- variant (2) matches the row's 中国 tsuŋ
+    zh_cq: ["地震", "ti˨˩˧ tsən˦˨"],  // en.wiktionary 地震 dial-syn (Chongqing 地震, 鰲魚翻身); MCPDict 重庆方言字表 "Chongqing | 地震 , 鰲魚翻身 ; 重庆: 地|ti5 ; 震|ʦən3" https://en.wiktionary.org/wiki/地震; IPA: Tone 5 = row ˨˩˧, tone 3 = row ˦˨ (震 is rising here, as in Chengdu 53)
+    zh_wh: ["地震", "ti˧˥ tsən˧˥"],  // en.wiktionary 地震 dial-syn (Wuhan 地震, 鰲魚翻身); MCPDict 武漢 "Wuhan | 地震 , 鰲魚翻身 ; 武漢: 地 t i 35 去 ; 震 ts ən 35 去 正" https://en.wiktionary.org/wiki/地震; IPA: MCPDict 35 = row 去 ˧˥
+    zh_hf: ["地震", "tsɿ˥˩ tʂən˥˩"],  // en.wiktionary 地震 dial-syn (Hefei 地震); MCPDict 合肥11.18 (安徽省方言志) "Hefei | 地震 ; 合肥 #ɿ ts|①雞低…⑤…地… ; tʂ|…⑤鎮陣朕震振" https://en.wiktionary.org/wiki/地震; IPA: MCPDict Hefei (old-style): 地 is tsɿ (t- before i became ts-), ⑤ = 51 = row 去 ˥˩
   },
 };

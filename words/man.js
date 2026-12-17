@@ -659,6 +659,14 @@ WORDS.man = {
     fit: "mees",
     de_lut: "mann",
     qwc: "plain",
+    hak_cn: "nan",
+    nan_te: "zhangfu",
+    zh_kf: "nan",
+    cjy_lv: "nan",
+    wuu_hz: "nan",
+    wuu_jh: "nan",
+    ar_ps: "plain",
+    xag: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1293,5 +1301,13 @@ WORDS.man = {
     fit: ["mies", "mies"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup man "man (N) (N) mies, (N) miesihminen, (N) miehenpuoli … när jag var en ung man ko olin nuorena miehenä" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=man; IPA: Row orthography [verifier: Nettidigisanat 'man' gives 'mies, miesihminen' (confirmed). The row's husband cell is fit mies /mies/ with no stress mark (as also in luu /luː/, voi /ʋoi/), so ]
     de_lut: ["Man", "man"],  // Luther Bible 1545, Genesis 2:24 "Darumb / wird ein Man seinen Vater vnd seine Mutter verlassen / vnd an seinem Weibe hangen" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/2/; IPA: Row-regular; 1545 spelling Man kept as the row keeps period spellings (Fewr, Fus)
     qwc: ["qhari", "qʰaɾi"],  // González Holguín, Vocabulario (1607/1608) "Varon. Ccari. … Varonil. Ccari hina ccariruna." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín cc = aspirated uvular qʰ (row writes khuy for kʰ); qhari
+    hak_cn: ["男仔人", "nam˩˩ me˧˩ ŋin˩˩"],  // en.wiktionary 男仔人 zh-pron (Meixian nam2 ê3 ngin2) + dial-syn 男人 (Meixian 男個, 男仔人) "["Meixian"] = { "男個", "男仔人" }; 男仔人 zh-pron gd=nam2 ê3 ngin2 … # man; male" https://en.wiktionary.org/wiki/男仔人; IPA: Meixian Guangdong romanization tones 2 = 11, 3 = 31 (as row writes 仔 e˧˩, 蓝 lam˩˩) [verifier: The word is confirmed, but Wiktionary's Meixian IPA is /nam¹¹ me³¹ ŋin¹¹/: 仔 takes on the m of 男. The row also writes the assimilated form (星仔 sen˦ ne˧˩), so e ]
+    nan_te: ["丈夫", "ta˥˨ pou˧˧"],  // en.wiktionary Module:dialect synonyms/zh/男人 (Chaozhou, Shantou 丈夫) + 丈夫 Etymology 2 zh-pron "["Chaozhou"] = { "丈夫" }, ["Shantou"] = { "丈夫" }; mn-t=da1 bou1/da7 bou1/da2 bou1 (da1 - Jieyang, Raoping; da7 - Shantou) … # (Southern Min) man; (adult) male" https://en.wiktionary.org/wiki/丈夫; IPA: Peng'im da2 bou1 (the reading left unlabelled, i.e. Chaozhou) → tone 2 = 52, tone 1 = 33 in row style; verifier may prefer Shantou ta˩˩ pou˧˧
+    zh_kf: ["男人家", "nan˥˧ ʐən˥˧ tɕia˨˦"],  // en.wiktionary 男人 dial-syn (Kaifeng 男人家) + MCPDict 开封 "Kaifeng | 男人家; MCPDict 开封: n[53]男; ʐ[53]人; ʨ[24]...家" https://en.wiktionary.org/wiki/男人; IPA: MCPDict tone values stated in file (53, 53, 24)
+    cjy_lv: ["男人", "næ˦˦ zʌŋ˦˦"],  // en.wiktionary 男人 dial-syn (Lüliang (Lishi) 男人) + MCPDict 离石 "Lüliang (Lishi) | 男人, 男人家, 男的, 男子漢; MCPDict 离石 #æ n ［2］男南; #ʌŋ z ［2］壬任人仁; #调值 ［2］44" https://en.wiktionary.org/wiki/男人; IPA: MCPDict tone ［2］=44
+    wuu_hz: ["男人家", "nᴇ̃˨˩˧ zəŋ˨˩˧ tɕiɑ˧˧"],  // en.wiktionary 男人 dial-syn (Hangzhou 男人家, 男人, 男的) + MCPDict 杭州 "Hangzhou | 男人家, 男人, 男的; MCPDict 杭州 #ᴇ̃ n [2] 南男; #iɑ tɕ [1] 家" https://en.wiktionary.org/wiki/男人; IPA: MCPDict segments; row tones [2]=˨˩˧ (人 zəŋ˨˩˧), [1]=˧˧ (金 tɕiŋ˧˧)
+    wuu_jh: ["男个", "nɤ˧˩˧ kəʔ˦"],  // en.wiktionary 男人 dial-syn (Jinhua 男個, 男子人, 男人) + MCPDict 金华 + Wiktionary 男 (Jinhua /nɤ³¹³/) "Jinhua | 男個; MCPDict 金华: n ɤ [2] 男; k əʔ [7] 個 (的)" https://en.wiktionary.org/wiki/男人; IPA: Wiktionary Jinhua 男 /nɤ³¹³/; MCPDict 個 kəʔ [7] (row 阿 əʔ˦)
+    ar_ps: ["زلمة", "zalame"],  // en.wiktionary زلمة (South Levantine Arabic = Palestinian/Jordanian) "South Levantine Arabic ... IPA /za.la.me/ Noun زلمة (zalame) man, guy, dude" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary /za.la.me/
+    xag: ["išu", "iʃu"],  // en.wiktionary 𐔼𐕐𐕒𐕡 (Aghwan), citing Gippert et al. 2009, CAP "From Proto-Lezghian *(i)łʷə-. 𐔼𐕐𐕒𐕡 (išu) man, human, person, someone … Udi: ишу. Compound 𐕀𐔼𐔽𐕒𐕡 (xiˁu) 'wife', literally 'female man'" https://en.wiktionary.org/wiki/𐔼𐕐𐕒𐕡; IPA: Same form and IPA as the row's existing person cell (išu /iʃu). The brief says a word meaning both man and person counts for man. Glossed 'man' first, and the compound 'female man' = wife shows its male default.
   }
 };

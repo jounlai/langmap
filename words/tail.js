@@ -588,6 +588,13 @@ WORDS.tail = {
     el_kath: "plain",
     ja_chu: "wei",
     ja_kanbun: "wei",
+    hsn_hy: "wei",
+    zh_nj: "wei",
+    wuu_sz: "wei",
+    zh_wh: "wei",
+    zh_tj: "wei",
+    zh_hf: "wei",
+    zh_zz: "wei",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1155,5 +1162,12 @@ WORDS.tail = {
     el_kath: ["οὐρά", "uˈra"],  // LSJ via Logeion "οὐρά, Ion. οὐρή, ἡ, (akin to ὄρρος) tail, of a lion … of a dog" https://logeion.uchicago.edu/οὐρά; IPA: Modern reading ου = u (row οὐράνιον uˈranion)
     ja_chu: ["尾", "wo"],  // Gakken Zen'yaku Kogo Jiten (Weblio古語辞典) を【尾】 "を 【尾】 名詞 ① （動物の）尾。 出典 拾遺集 恋三 「あしひきの山鳥のをのしだりをの…」" https://kobun.weblio.jp/content/尾; IPA: Historical kana を = /wo/ (wo and o still distinct in this period)
     ja_kanbun: ["尾", "o"],  // 精選版 日本国語大辞典 (kotobank) お・を【尾】 "おを【尾】① 鳥獣のしりから細長く伸び出た部分。尻尾。しっぽ。 初出: 古事記（712）下・歌謡 「…鶺鴒(まなばしら) 袁(ヲ)行き合へ」" https://kotobank.jp/word/%E5%B0%BE; IPA: Native kun reading を, in the row's modern reading (水 /mizɯ/, 母 /haha/): を = /o/
+    hsn_hy: ["尾巴", "mi˧˧ pa˧˧"],  // en.wiktionary 尾巴 zh-pron (Xiang, Hengyang) + dialectal-synonyms table of 尾巴 (Hengyang 尾巴) "(Hengyang) Wiktionary: mi3 ba3 — Sinological IPA /mi³³ pä³³/; dial-syn: Hengyang 尾巴" https://en.wiktionary.org/wiki/尾巴; IPA: Wiktionary Hengyang Sinological IPA, tones as letters (ä written a as in the row's 嘴巴子 pa)
+    zh_nj: ["尾巴", "uəi˨˩˨ pa"],  // en.wiktionary 尾巴 zh-pron (Nanjing) + dial-syn 尾巴 (Nanjing 尾巴) + MCPDict 南京總合 (尾 ③ uəi) "(Nanjing) Nanjing Pinyin wěiba / yǐba — Sinological IPA /uəi¹¹ pa/, /i¹¹ pa/; dial-syn Jianghuai Mandarin Nanjing 尾巴" https://en.wiktionary.org/wiki/尾巴; IPA: Wiktionary syllables (first listed reading); shang tone written with the row's own shang value ˨˩˨ (row 水 ʂuəi˨˩˨, 奶子 lɛ˨˩˨), neutral second syllable untoned like row 金子 tsɿ
+    wuu_sz: ["尾巴", "ȵi˨˧˩ pu˦˦"],  // en.wiktionary 尾巴 zh-pron (Wu, Suzhou) + dial-syn (Suzhou 尾巴) + MCPDict 苏州 (正心整合修改版) "(Northern: Suzhou) Wugniu 2 gni0-po1 — Sinological IPA /n̠ʲi²² po³³/; MCPDict 苏州: 尾 ȵ iᶽ tone 6; 巴 p u tone 1" https://en.wiktionary.org/wiki/尾巴; IPA: Citation tones from MCPDict as the row does (tone 6 = ˨˧˩ as row 马 mu˨˧˩; tone 1 = ˦˦ as row 花 hu˦˦); row writes MCPDict u for this rhyme
+    zh_wh: ["尾巴", "uei˦˨ pa"],  // Wiktionary dial-syn 尾巴 (Wuhan 尾巴) + MCPDict 武汉.tsv "dial-syn: Southwestern Mandarin … Wuhan 尾巴; MCPDict 武汉: 尾 ∅ uei 42 上; 巴 p a 55 陰平" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict Wuhan readings; second syllable neutral/untoned as in row 金子 tɕin˥˥ tsɿ
+    zh_tj: ["尾巴", "vei˩˧ pa"],  // Wiktionary dial-syn 尾巴 (Tianjin 尾巴) + MCPDict 天津话音档 "dial-syn: Jilu Mandarin Tianjin 尾巴; MCPDict 天津 [ei] v … [3]委伪尾伟; [ɑ] p [1]巴疤" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict Tianjin; tone [3] = ˩˧ as row 水 suei˩˧ (水 also [3] in this file); neutral 巴 untoned as row 金子 tɕin˨˩ tsɿ
+    zh_hf: ["尾巴", "uɪ˨˦ pa"],  // Wiktionary dial-syn 尾巴 (Hefei 尾巴) + MCPDict 合肥11.18 "dial-syn: Hefei 尾巴; MCPDict 合肥 [uɪ] ③委尾偉 (③=24); [a] p ①巴" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict Hefei, ③ = ˨˦ as row 水 ʂuɪ˨˦; neutral second syllable untoned as row 金子 … tə
+    zh_zz: ["尾巴", "i˥˧ pa"],  // Wiktionary dial-syn 尾巴 (Zhengzhou 尾巴) + MCPDict 郑州方言志-同音字汇 "dial-syn: Zhengzhou 尾巴; MCPDict 郑州: i 3 倚椅矣已以尾乙; uei 3 … 尾{（文）}; ʂ uei 3 水" https://en.wiktionary.org/wiki/尾巴; IPA: Colloquial (non-文) reading i, tone 3 = ˥˧ as row 水 ʂuei˥˧; neutral 巴 untoned as row 鼻子 pi˦˨ tsɿ
   }
 };

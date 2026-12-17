@@ -664,6 +664,13 @@ WORDS.big = {
     qwc: "plain",
     otk: "baduk",
     pal: "vazrka",
+    bxr: "plain",
+    zh_jiao: "da",
+    zh_cq: "da",
+    hsn_hy: "da",
+    cjy_xz: "da",
+    cjy_lv: "da",
+    wuu_hz: "da",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1302,5 +1309,12 @@ WORDS.big = {
     qwc: ["hatun", "hatun"],  // González Holguín 1608, Spanish-Quechua book (Internet Archive OCR) "Grande hazerse crecer. Hatunyani. / Grandeza. Hatuncaynin" https://archive.org/details/vocabulariodelal01gonz; IPA: the row already writes hatun /hatun/ in hatun rukana 'thumb'
     otk: ["𐰋𐰓𐰜", "bedyk"],  // Wiktionary 𐰋𐰓𐰜 (Old Turkic) "{{head|otk|adjective|ts=bedük}} big, powerful, great; ant. 𐰚𐰃𐰲𐰏 kičig" https://en.wiktionary.org/wiki/𐰋𐰓𐰜; IPA: transcription bedük; row writes ü as y (𐰚𐰇𐰤 /kyn/)
     pal: ["𐭥𐭰𐭥𐭫𐭢", "wuzurɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971): wuzurg [LBA; wc(w)lg | M wzrg, N buzurg] big, great "wuzurg [LBA < Arb'; wc(w)lg | M wzrg, N buzurg] big, great." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelled wzlg in the row's Inscriptional Pahlavi letters (L for r, as in 𐭬𐭠𐭲𐭫 mādar) [verifier: MacKenzie confirms 'wuzurg [LBA < Arb'; wc(w)lg | M wzrg] big, great'. But the Pahlavi spelling is wc(w)lg, not wzlg, and the row writes c with SADHE (𐭰𐭱𐭬 čašm)]
+    bxr: ["ехэ", "jexe"],  // Wiktionary (via kaikki.org Buryat extract) 'ехэ' "ехэ adj. big — [je.xɤ]" https://kaikki.org/dictionary/Buryat/; IPA: Wiktionary [je.xɤ], written in the row's broad style (эхэ 'mother' /exe)
+    zh_jiao: ["大", "ta˨˩˧"],  // en.wiktionary 大 dial-syn 'big' (Qingdao 大) + Dialectal data "Dialectal synonyms of 大 (big; large): Qingdao 大; Dialectal data Qingdao /ta²¹³/" https://en.wiktionary.org/wiki/大; IPA: Dialectal data Qingdao /ta²¹³/
+    zh_cq: ["大", "ta˨˩˧"],  // en.wiktionary 大 dial-syn (Chongqing 大) + MCPDict 重庆方言字表 "Southwestern Mandarin ... Chongqing 大; MCPDict 重庆: 大 ta5" https://en.wiktionary.org/wiki/大; IPA: MCPDict tone 5; row writes tone 5 as ˨˩˧ (大指拇儿 ta˨˩˧)
+    hsn_hy: ["大", "tai˨˩˧"],  // en.wiktionary 大 dial-syn (Hengyang 大) + MCPDict 衡陽（修訂） "Hengyang 大; MCPDict 衡陽: tai 6 怠殆代袋贷逮待大" https://en.wiktionary.org/wiki/大; IPA: MCPDict tai tone 6; row's own 大手脑 tai˨˩˧
+    cjy_xz: ["大", "tɛ˥˨"],  // en.wiktionary 大 dial-syn (Xinzhou 大) + MCPDict 忻州秀容 "Xinzhou 大; MCPDict 忻州: ɛ t[1]多当裆[5]大" https://en.wiktionary.org/wiki/大; IPA: MCPDict tɛ tone 5; row's 大拇指头 tɛ˥˨
+    cjy_lv: ["大", "tɔ˥˨"],  // en.wiktionary 大 dial-syn (Lüliang (Lishi) 大) + MCPDict 离石 (李小平2004《山西离石方言音系》) "Lüliang (Lishi) 大; MCPDict 离石: #ɔ t ［5］大{～小}; #调值 ［5］52" https://en.wiktionary.org/wiki/大; IPA: MCPDict tɔ tone 5 = 52
+    wuu_hz: ["大", "doᵘ˩˩˧"],  // en.wiktionary 大 dial-syn (Hangzhou 大) + zh-pron Hangzhou + MCPDict 杭州 "Hangzhou 大; (Northern: Hangzhou, Shaoxing) Wugniu: 6 do ... (Hangzhou): /do¹¹³/; MCPDict 杭州 #oᵘ d [6] 大（~手：右手）" https://en.wiktionary.org/wiki/大; IPA: Wiktionary Hangzhou /do¹¹³/, vowel written oᵘ as in row (火 hoᵘ˥˧)
   }
 };

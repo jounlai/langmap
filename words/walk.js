@@ -516,6 +516,10 @@ WORDS.walk = {
     de_lut: "plain",
     es_sgl: "andare",
     ja_kanbun: "plain",
+    pt_ao: "andare",
+    xh: "plain",
+    hsn_hy: "zou",
+    th_isan: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1002,5 +1006,9 @@ WORDS.walk = {
     de_lut: ["gehen", "ˈɡeːən"],  // Luther Bible 1545 (letzte Hand), 1. Mose 3:8, via bibel-online.net "8 VND sie höreten die stimme Gottes des HERRN / der im Garten gieng" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: row-regular Luther-era German (row: stehen /ʃteːən/ in goosebumps)
     es_sgl: ["andar", "anˈdaɾ"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "porque él no estaba duecho a andar mucho a pie" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: comer /koˈmeɾ/)
     ja_kanbun: ["步む", "ajɯmɯ"],  // KANJIDIC (via kanjiapi.dev) entry 步 (U+6B65): kun あるく, あゆむ; meanings step, pace, walk (https://kanjiapi.dev/v1/kanji/步) "歩 kun: ある.く, あゆ.む; meanings: walk" https://kanjiapi.dev/v1/kanji/歩; IPA: row-regular kun reading in classical verb form (row: 飲む /nomɯ/); ja_chu row also uses 歩む [verifier: The surface uses the traditional character 步 (U+6B65), but the cited entry was shinjitai 歩. KANJIDIC's 步 entry also gives あゆむ 'walk', so I pointed the source at]
+    pt_ao: ["andar", "ɐ̃ˈdaɾ"],  // en.wiktionary andar (Portuguese) "andar (Portugal) /ɐ̃ˈdaɾ/ — to walk (to move on one's feet)" https://en.wiktionary.org/wiki/andar; IPA: Wiktionary Portugal IPA; same as pt_mz/pt_mo rows
+    xh: ["ukuhamba", "ukuhaːmba"],  // en.wiktionary hamba (Xhosa -hámba) "Xhosa -hámba — to go, to walk, to move; to travel" https://en.wiktionary.org/wiki/hamba; IPA: regular Xhosa orthography, infinitive uku- as row ukusela/ukulala [verifier: en.wiktionary Xhosa -hámba 'to go, to walk' confirmed, but the xh row marks penultimate vowel length (ukutya ukuːca, ukufa ukuːfa, amanzi amaːnzi, isibindi isiɓ]
+    hsn_hy: ["走", "tsɘu̯˧˧"],  // English Wiktionary, 走: zh-pron Xiang Hengyang and Dialectal synonyms of 走 (to walk) "Hengyang Xiang: /t͡sɘu̯³³/; dial-syn (to walk), Xiang: Changsha 走, Shuangfeng 行, Hengyang 走" https://en.wiktionary.org/wiki/走; IPA: Wiktionary Hengyang Sinological IPA; the shangsheng ˧˧ matches the row's 水 ɕy˧˧ and 火 xo˧˧
+    th_isan: ["ย่าง", "ɲaːŋ˦"],  // English Wiktionary, ย่าง, Isan section "Isan — from Proto-Southwestern Tai *ɲaːŋᴮ² 'to step'; verb: to walk" https://en.wiktionary.org/wiki/ย่าง; IPA: Regular Isan rule the row already uses: a low-class syllable with mai ek gets ˦ (แม่ mɛː˦, พ่อ pʰɔː˦), and Isan ย is ɲ (row: ย่า ɲaː˦)
   }
 };

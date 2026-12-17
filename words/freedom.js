@@ -436,6 +436,9 @@ WORDS.freedom = {
     de_lut: "dear",
     ja_chu: "self",
     ja_kanbun: "self",
+    zh_wenyan_edu: "self",
+    mhr: "will",
+    wa: "people",
   },
   routes: {
     people: {"color":"#dc2626","emoji":"👥","en":"belonging to the people (libertad, liberté, ελευθερία)","ja":"「民」の一員（libertad、liberté、ελευθερία）","ko":"'백성'의 일원 (libertad, liberté, ελευθερία)","zh":"属于“民众”的一员（libertad、liberté、ελευθερία）","yue":"屬於「民眾」嘅一員（libertad、liberté、ελευθερία）","vi":"thuộc về 'dân' (libertad, liberté, ελευθερία)","th":"เป็นคนของ 'ผู้คน' (libertad, liberté, ελευθερία)","id":"bagian dari 'rakyat' (libertad, liberté, ελευθερία)","hi":"'लोगों' में से एक (libertad, liberté, ελευθερία)","de":"zum „Volk“ gehörig (libertad, liberté, ελευθερία)","fr":"appartenir au « peuple » (libertad, liberté, ελευθερία)","it":"appartenere al «popolo» (libertad, liberté, ελευθερία)","es":"pertenecer al «pueblo» (libertad, liberté, ελευθερία)","pt":"pertencer ao «povo» (libertad, liberté, ελευθερία)","ru":"принадлежащий к «народу» (libertad, liberté, ελευθερία)","uk":"належний до «народу» (libertad, liberté, ελευθερία)","ar":"الانتماء إلى «الناس» (libertad، liberté، ελευθερία)","he":"שייך ל„עם” (libertad, liberté, ελευθερία)","sw":"kuwa mmoja wa 'watu' (libertad, liberté, ελευθερία)"},
@@ -454,6 +457,9 @@ WORDS.freedom = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        wa: "loan",
+        mhr: "loan",
+        zh_wenyan_edu: "shift",
         ja_kanbun: "shift",
         ja_chu: "shift",
         de_lut: "own",
@@ -834,6 +840,9 @@ WORDS.freedom = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        wa: "liber",
+        mhr: "erk",
+        zh_wenyan_edu: "ziyou",
         ja_kanbun: "ziyou",
         ja_chu: "ziyou",
         de_lut: "frij",
@@ -1589,5 +1598,8 @@ WORDS.freedom = {
     de_lut: ["Freiheit", "ˈfraɪ̯haɪ̯t"],  // Luther Bible 1545, Galater 5:1 and 2. Korinther 3:17; also Luther's treatise 'Von der Freiheit eines Christenmenschen' (1520) "So bestehet nun in der Freiheit, zu der uns Christus befreit hat … wo aber der Geist des HERRN ist, da ist Freiheit"; IPA: row-regular: ei = /aɪ̯/ as in the row's Freitag /ˈfraɪ̯taːk/
     ja_chu: ["自由", "ʑijuː"],  // 精選版 日本国語大辞典 (kotobank) じゆう【自由】 ①(イ), citing the Kirishitan text こんてむつすむん地 (Contemptus mundi, 1610) "思いどおりにふるまえて、束縛や障害がないこと … 「心のじゆうをえ、ぜんだうに入べきため」(こんてむつすむん地（1610）三)"; IPA: row-regular: じ = /ʑi/ (虹 niʑi, 銭 ʑeni), long u for -いう (cf. 二十 niʑuː)
     ja_kanbun: ["自由", "dʑijɯː"],  // 精選版 日本国語大辞典 (kotobank) じゆう【自由】 ①(イ), citing 続日本紀 and 後漢書・閻皇后紀 "思いどおりにふるまえて、束縛や障害がないこと … 「専レ政得レ志、升降自由」(続日本紀‐宝亀八年（777）) [その他の文献]〔後漢書‐閻皇后紀〕"; IPA: on reading じゆう in the row's modern style (二十 nidʑɯː)
+    zh_wenyan_edu: ["自由", "tsiː˨ jɐu˨˩"],  // en.wiktionary 自由 (Chinese) "Attestable from at least the Han dynasty, initially as a verb phrase meaning "to follow oneself" then an adjective meaning "to be free." ... 去止不敢自由 (Zheng Xuan, 2nd c.); 進退自由 (Zhao Qi, 2nd c.); zh-pron |c=zi6 jau4" https://en.wiktionary.org/wiki/自由; IPA: Cantonese zi6 jau4 from Wiktionary zh-pron; tone 6 = ˨, tone 4 = ˨˩ (as the row's 魚 jyː˨˩)
+    mhr: ["эрык", "erək"],  // ru.wiktionary эрык (Mari) "= {{-chm-}} = ... Значение: # свобода" IPA: Regular Meadow Mari Cyrillic: ы = ə as in the row's шыл ʃəl; no stress mark (as row вӱд, кочкаш)
+    wa: ["lîbèrté", "liːbɛʁte"],  // en.wiktionary 'freedom' translation table (Walloon) "state of not being imprisoned or enslaved: Walloon: {{tt|wa|lîbèrté|f}}" https://en.wiktionary.org/wiki/freedom; IPA: Walloon Feller orthography as the row: î = iː (row rire ʁiːʁ), è = ɛ, é = e, r = ʁ
   }
 };

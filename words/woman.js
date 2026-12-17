@@ -750,6 +750,12 @@ WORDS.woman = {
     en_em: "wifmann",
     fr_class: "femina",
     de_lut: "wib",
+    hak_cn: "plain",
+    hak_hl: "plain",
+    nv: "plain",
+    zh_tj: "nu",
+    cjy_xz: "nu",
+    xag: "plain",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1472,5 +1478,11 @@ WORDS.woman = {
     en_em: ["woman", "ˈwʊmən"],  // King James Bible 1611, Genesis 3:1 (OBD KJB-1611) "and he said vnto the woman, Yea, hath God said" https://freely-given.org/OBD/KJB-1611/byC/GEN_C3.htm; IPA: row-regular: /ʊ/ as in mother /ˈmʊðər/, foot /fʊt/
     fr_class: ["femme", "fam"],  // Dictionnaire de l'Académie française 1694, s.v. FEMME "Femme. s. f. La femelle de l'homme. Dieu tira la femme de la coste d'Adam."; IPA: same word and IPA the row already has for wife (femme /fam/)
     de_lut: ["Weib", "vaɪ̯p"],  // Luther Bible 1545, 1. Mose 2:22 and 3:2 "Vnd Gott der HERR bawet ein Weib aus der Riebe; DA sprach das Weib zu der Schlangen" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: same word and IPA the row already has for wife (Weib /vaɪ̯p/)
+    hak_cn: ["妇人家", "fu˥˧ ŋin˩˩ ka˦"],  // en.wiktionary 婦人家 (Chinese) + Module:dialect_synonyms/zh/女人 (Meixian) "婦人家 |h=pfs=fu-ngìn-kâ;hrs=h:fu˖ ngin gaˋ;gd=fu4 ngin2 ga1 — # (literary or Hakka) (married) woman # (Meixian) wife; dial-syn "woman": ["Meixian"] = { "女個", "婦人家", "妹仔人", "大細姑" }" https://en.wiktionary.org/wiki/婦人家; IPA: Meixian gd fu4 ngin2 ga1; tones 4 = ˥˧, 2 = ˩˩, 1 = ˦ as the row's 细 se˥˧ / 鱼 ŋ̍˩˩ / 新 sin˦; simplified script as the row
+    hak_hl: ["婦人家", "fu˧˧ ŋin˥˥ ka˥˧"],  // en.wiktionary 婦人家 (Chinese), Hailu reading "|h=pfs=fu-ngìn-kâ;hrs=h:fu˖ ngin gaˋ;gd=fu4 ngin2 ga1 — # (literary or Hakka) (married) woman" https://en.wiktionary.org/wiki/婦人家; IPA: Hailu HRS fu˖ ngin gaˋ: ˖ = 33 (row 大 tʰai˧˧), unmarked = 55 (row 魚 ŋ˥˥), ˋ = 53 (row 新 sin˥˧)
+    nv: ["asdzání", "ʔɑ̀stsɑ́ní"],  // en.wiktionary asdzání (Navajo); asdzáán entry lists 'asdzání t=woman'; asdzą́ą́ IPA /ʔɑ̀st͡sɑ̃́ː/ "asdzání: # young woman, wife, lady ... Antonyms: hastiin; asdzáán Synonyms: asdzání|t=woman" https://en.wiktionary.org/wiki/asdzání; IPA: Navajo orthography as the row writes it: initial ʔ (row ałhosh ʔɑ̀ɬhòʃ), a = ɑ, unmarked = low tone ̀, dz = ts (Wiktionary asdzą́ą́ /ʔɑ̀st͡sɑ̃́ː/, tie bar dropped as in row); pairs with the row's man = hastiin
+    zh_tj: ["女的", "ny˩˧ ti"],  // en.wiktionary 女人 dial-syn (Jilu Mandarin, Tianjin 女的, 娘們兒); MCPDict 天津话音档 "Tianjin | 女的 , 娘們兒 ; 天津 y: n [3]女 ; i: t …[0]的{我~，卖菜~}" https://en.wiktionary.org/wiki/女人; IPA: [3] = ˩˧; neutral 的 left toneless as in the row's 男的 nan˦˥ ti
+    cjy_xz: ["女人", "ny˧˩˧ ʐəŋ˧˩"],  // en.wiktionary 女人 dial-syn (Jin, Xinzhou 女人, 女的, 女人家, 婦道人家) "Xinzhou | 女人 , 女的 , 女人家 , 婦道人家" https://en.wiktionary.org/wiki/女人; IPA: Same reading the row already gives 女人 in its 'wife' cell (ny˧˩˧ ʐəŋ˧˩, MCPDict 忻州)
+    xag: ["xiˁu", "xiuˤ"],  // Gippert & Schulze, in Gippert & Dum-Tragut (eds.), Caucasian Albania: An International Handbook (De Gruyter 2023, open access), lexicon comparison section, p. 212 "Albanian xiʕow ‘woman, wife’ ~ is probably concealed in Udi xuni ‘female’, xun-či ‘sister’ … its suppletive plural čibowx̣ appears in Udi as čibux / čubux / čuhux ‘woman’" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Source form xiʕow, rewritten in this row's own transcription: Gippert's ow is written u (row tur < towr, šu), and ʕ before a vowel is written ˁ and marked as a pharyngealised vowel (row ˁi /iˤ/). That gives xiˁu /xiuˤ/. The meaning 'woman, wife' is the one the brief allows.
   }
 };

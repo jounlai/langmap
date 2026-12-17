@@ -579,6 +579,10 @@ WORDS.skin = {
     fr_class: "pel",
     es_sgl: "pel",
     hy_grab: "plain",
+    ps: "plain",
+    ar_ps: "gild",
+    de_lut: "kewhtis",
+    la_late: "pel",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1123,5 +1127,9 @@ WORDS.skin = {
     fr_class: ["peau", "po"],  // La Fontaine, Fables (1668), Le Loup et le Chien (Project Gutenberg #56327) "Un loup n'avoit que les os et la peau," https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular: eau = /o/ (eau /o/, chameau /ʃamo/)
     es_sgl: ["piel", "pjel"],  // Cervantes, Don Quijote I (1605) (Project Gutenberg #2000); same form as Old Spanish piel /pjel/ in the osp row "animalejo que tiene una piel blanquísima" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular diphthong ie = /je/ (tierra /ˈtjera/); monosyllable, so no stress mark
     hy_grab: ["մորթ", "moɾtʰ"],  // English Wiktionary, Old Armenian մորթ (refs: Ačaṙean, Armenian Etymological Dictionary; NBHL 1836–37) "մորթ (mortʻ): 1. skin, hide, pelt. Example: մորթ մարդոյ ― derma, skin" https://en.wiktionary.org/wiki/մորթ; IPA: Row-regular Classical Armenian: ր = /ɾ/, թ = /tʰ/ (ջուր /dʒuɾ/, շաբաթ /ʃabatʰ/)
+    ps: ["پوټکی", "poʈˈkai"],  // en.wiktionary پوټکی (Pashto) "{{ps-noun|g=m|tr=poṭkáy}} # skin پوټکی مې نرم دی۔ 'My skin is soft.'" https://en.wiktionary.org/wiki/پوټکی; IPA: Accented transliteration poṭkáy (final stress); the row writes final -ی as -ai (وړوکی /waˈɺukai/)
+    ar_ps: ["جلد", "ʒild"],  // en.wiktionary جلد, South Levantine Arabic section (audio from Ramallah) "South Levantine Arabic … Pronunciation IPA: /ʒild/, [ʒɪld]; Audio (Ramallah) … Noun جلد (jild) m (plural جلود (jlūd)) skin, leather" https://en.wiktionary.org/wiki/جلد; IPA: Stated IPA /ʒild/; matches the parent ar_lev cell جلد ʒild
+    de_lut: ["Haut", "haʊt"],  // Luther Bible 1545 letzte Hand, Hiob 19:20 (bibel-online.net) "MEin gebein hanget an meiner haut vnd fleisch / vnd kan meine zeene mit der haut nicht bedecken." https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/19/ "Mein Gebein hanget an mir an Haut und Fleisch, und ich kann meine Zähne mit der Haut nicht bedecken." https://www.biblegateway.com/passage/?search=Hiob+19%3A20&version=LUTH1545; IPA: Row orthography au/aw → aʊ, final d/t → t (row's Bawm baʊm, Hund hʊnt) [verifier: BibleGateway's LUTH1545 is modernized text, while the row uses original 1545 spelling (Fewr, Bawm, Heubt). The original 1545 text, checked, also has 'haut', so ]
+    la_late: ["pellis", "ˈpɛlles"],  // Vulgate, Job 19:20 (BibleGateway VULGATE) "Pelli meae, consumptis carnibus, adhaesit os meum" https://www.biblegateway.com/passage/?search=Job+19%3A20&version=VULGATE; IPA: Row's Late Latin vowel rule: short ĕ → ɛ, short ĭ → e (row's focus ˈfɔkos, cinis ˈkines, lacrima ˈlakrema)
   }
 };

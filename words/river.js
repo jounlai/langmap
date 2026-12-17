@@ -536,6 +536,19 @@ WORDS.river = {
     en_em: "riparia",
     fr_class: "riparia",
     de_lut: "plain",
+    hak_tw: "plain",
+    hak_hl: "plain",
+    nan_zz: "plain",
+    aii: "nahar",
+    ce: "plain",
+    os: "plain",
+    tpi: "plain",
+    crs: "riparia",
+    haw: "plain",
+    mg: "plain",
+    zh_tang: "plain",
+    it_dan: "flumen",
+    el_kath: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1041,5 +1054,18 @@ WORDS.river = {
     en_em: ["riuer", "ˈrɪvər"],  // King James Bible 1611, Genesis 41:1 and Ezekiel 47:5 (OBD KJB-1611) "And behold, there came vp out of the riuer seuen well fauoured kine" https://freely-given.org/OBD/KJB-1611/byC/GEN_C41.htm; IPA: row-regular: u for v as in loue /lʊv/; short i /ɪ/
     fr_class: ["rivière", "rivjɛːr"],  // Dictionnaire de l'Académie française 1694, s.v. RIVIERE "Riviere. s. f. Fleuve, Assemblage d'eaux qui coulent tousjours dans un lit... Grande riviere, petite riviere."; IPA: row-regular: -ère /ɛːr/ as mère /mɛːr/, père /pɛːr/
     de_lut: ["Strom", "ʃtroːm"],  // Luther Bible 1545, 1. Mose 2:10 "VND es gieng aus von Eden ein Strom zu wessern den Garten / vnd teilet sich" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/2/; IPA: row-regular: initial st /ʃt/ (Stein /ʃtaɪn/, Stern /ʃtɛrn/), long o as Mond /moːnt/
+    hak_tw: ["河壩", "ho˩˩ pa˥˥"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw/h) 河壩 "河壩: 大小河流的通稱。四縣 ho¹¹ba⁵⁵" https://www.moedict.tw/h/河壩; IPA: dictionary Sixian tones 11/55
+    hak_hl: ["河壩", "ho˥˥ pa˩˩"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw/h) 河壩 "河壩: 大小河流的通稱。海陸 ho⁵⁵ba¹¹" https://www.moedict.tw/h/河壩; IPA: dictionary Hailu tones 55/11
+    nan_zz: ["溪", "kʰe˦˦"],  // en.wiktionary 溪 (sense '(dialectal) river', Hokkien example 濁水溪) zh-pron Zhangzhou "POJ khe; Sinological IPA (Xiamen, Zhangzhou, Kaohsiung, Tainan, Yilan): /kʰe⁴⁴/" https://en.wiktionary.org/wiki/溪; IPA: Sinological IPA stated for Zhangzhou
+    aii: ["ܢܗܪܐ", "nahrɑː"],  // en.wiktionary ܢܗܪܐ (Assyrian Neo-Aramaic) "Inherited from Aramaic נַהֲרָא ... (Standard) IPA [nah.rɑː] ... Noun ܢܲܗܪܵܐ (nahrā) m: river" https://en.wiktionary.org/wiki/ܢܗܪܐ; IPA: Standard IPA stated
+    ce: ["хи", "xi"],  // en.wiktionary хи (Chechen) "Pronunciation IPA /ˈxi/; Noun хи (xi) class dd: water; river" IPA: IPA stated; same word as the row's water (genuine polysemy)
+    os: ["дон", "don"],  // en.wiktionary дон (Ossetian), citing Bigulajev et al. 1970 Осетинско-русский словарь "From Alanic *δan ('river, water'). Noun дон (don): water; river; juice" IPA: identical to the row's water cell дон /don/; regular Cyrillic
+    tpi: ["wara", "wara"],  // en.wiktionary wara (Tok Pisin), Buk Baibel Jenesis 2:10 quotation "Noun wara: water; river, stream (Na wanpela wara i kamap long Iden ... 4-pela han wara)" https://en.wiktionary.org/wiki/wara; IPA: IPA /ˈwara/ stated; row writes water wara /wara/
+    crs: ["larivyer", "larivjer"],  // en.wiktionary larivyer, citing D'Offay & Lionnet 1982 Diksyonner kreol-franse "larivyer: From French rivière. Noun: river" https://en.wiktionary.org/wiki/larivyer; IPA: phonemic Seychellois orthography (y = j), as row delo /delo
+    haw: ["kahawai", "kahawai"],  // en.wiktionary kahawai (Hawaiian), ref. Combined Hawaiian Dictionary "From kaha ('place') + wai ('water'). IPA /ˌka.haˈwai̯/. Noun: stream, creek; ravine, gulch" https://en.wiktionary.org/wiki/kahawai; IPA: IPA stated, written without stress like the row (makuahine)
+    mg: ["renirano", "reniˈranu"],  // mg.wiktionary renirano "renirano: Rano be mikoriana avy amin'ny fihaonan'ny renirano madinika maromaro ... (large flowing water) / Rano mikoriana ao anatin'ny faritra iray" https://mg.wiktionary.org/wiki/renirano; IPA: regular Malagasy orthography (o = u, penultimate stress) as row rano /ˈranu/
+    zh_tang: ["河", "ɦa"],  // en.wiktionary 河 zh-pron (Middle Chinese, Pulleyblank); Wang Wei 王維 使至塞上 '大漠孤煙直，長河落日圓' "Pulleyblank /ɦa/"; IPA: Pulleyblank EMC as the row writes it
+    it_dan: ["fiume", "ˈfjume"],  // Dante, Divina Commedia, Inferno III 71 (Project Gutenberg #1000) "vidi genti a la riva d'un gran fiume;" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography: i before a vowel = j
+    el_kath: ["ποταμός", "potaˈmos"],  // el.wiktionary ποταμός "{{ΔΦΑ|el|po.taˈmos}} # (γεωγρ) μεγάλη υδάτινη μάζα που ρέει σε μεγάλη απόσταση με φυσική ροή"; IPA: el.wiktionary IPA (the row's modern reading)
   }
 };

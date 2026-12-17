@@ -613,6 +613,11 @@ WORDS.neck = {
     zh_yuan: "keng",
     qwc: "plain",
     pal: "gardan",
+    rm: "collum",
+    ne: "plain",
+    av: "plain",
+    nan_xm: "plain",
+    nan_zz: "plain",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1202,5 +1207,10 @@ WORDS.neck = {
     zh_yuan: ["頸", "kiəŋ"],  // Zhongyuan Yinyun (1324), ytenx: 頸 in 景小韻 #4976, initial 見, final 庚青齊 "頸 中原音韻景小韻 ... 聲母 見 韻母 庚青齊 韻部 庚青 聲調 上聲" https://ytenx.org/trngyan/dzih/頸; IPA: 庚青齊 final as in 星 /siəŋ/ in the row; 見 = k
     qwc: ["kunka", "kunka"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Spanish-Quechua book, Internet Archive OCR (vocabulariodelal01gonz) "Cuello. Cunca. / Boz. Cunca." https://archive.org/details/vocabulariodelal01gonz; IPA: row orthography: unified spelling, regular
     pal: ["𐭢𐭫𐭲𐭭", "ɡardan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "gardan [gltn' | M grdn, N ~] neck. (English index: neck gardan, grīw)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelling gltn
+    rm: ["culiez", "kuljɛts"],  // de.wiktionary Hals translations (rm culiez); en.wiktionary neck translations (Romansh culiez, culöz); fr.wiktionary culiez "== rm == culiez {{m}} # (anatomie) Cou; de.wikt Hals: {{Ü|rm|culiez}}" https://fr.wiktionary.org/wiki/culiez; IPA: Regular Rumantsch Grischun spelling (ie = iɛ, z = ts), unstressed in the row's style (venter vɛnter) [verifier: The word is confirmed. The row writes 'ie' as jɛ (fieu fjew), so the IPA becomes kuljɛts, not kuliɛts. fr.wikt labels the form Sutsilvan, but de.wikt and en.wik]
+    ne: ["घाँटी", "ɡʱãːʈiː"],  // ne.wiktionary घाँटी (definition taken from the Nepali dictionary) "ना॰ १. धडमाथि र शिरमुनि रहेको गोलाकार तथा लामो ... अङ्ग; कण्ठ; गलो । २. गर्धन" https://ne.wiktionary.org/wiki/घाँटी; IPA: Regular Devanagari reading in the row's style (पानी paːniː; ँ = nasal vowel)
+    av: ["габур", "ɡabur"],  // en.wiktionary габур (Avar); ru.wiktionary 'шея' translations "Akin to Andi гару. Noun: # neck; шея: IPA: Regular Avar Cyrillic orthography
+    nan_xm: ["頷頸", "am˨˨ kun˥˧"],  // English Wiktionary, 頷頸 (Hokkien), zh-pron and Dialectal synonyms of 脖子 "頷頸 ām-kún 'neck' (Hokkien); Xiamen and Zhangzhou: /am²²⁻²¹ kun⁵³/; dial-syn: Southern Min Xiamen 頷頸" https://en.wiktionary.org/wiki/頷頸; IPA: Wiktionary Sinological IPA for Xiamen, written with citation tones only (sandhi 22-21 dropped), the same way the row writes 老母 /lau˨˨ bu˥˧/
+    nan_zz: ["頷頸", "am˨˨ kun˥˧"],  // English Wiktionary, 頷頸 (Hokkien), zh-pron and Dialectal synonyms of 脖子 "Xiamen and Zhangzhou: /am²²⁻²¹ kun⁵³/; dial-syn: Southern Min Zhangzhou 頷頸" https://en.wiktionary.org/wiki/頷頸; IPA: Wiktionary Sinological IPA for Zhangzhou, citation tones as in the row's 老母 /lau˨˨ bo˥˧/
   }
 };

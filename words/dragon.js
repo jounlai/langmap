@@ -649,6 +649,8 @@ WORDS.dragon = {
     mr: "draco",
     mga: "draco",
     orv: "zmey",
+    haw: "draco",
+    dsb: "plain",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1239,5 +1241,7 @@ WORDS.dragon = {
     mr: ["ड्रॅगन", "ɖɾæɡən"],  // Wiktionary dragon (mythical creature) trans ड्रॅगन, borrowed from English dragon. IPA from spelling (ॅ = æ)
     mga: ["draic", "draɡʲ"],  // eDIL, entry draic "draic n m. and f. (Lat. draco) Also drec, dracon ... n s. drauc, Imr. Brain § 53. draic, FA § 20 ... Dragon, generally conceived of as a fire-breathing serpent or monster" https://dil.ie/18561; IPA: Middle Irish orthography (postvocalic c = /ɡ/, palatal after i)
     orv: ["змии", "ˈzmiji"],  // Vasmer, s.v. змея "др.-русск. змии, род. п. змия, часто начиная с ХI в. ... ст.-слав. змиꙗ ὄφις, змии δράκων, ὄφις (Супр.)" https://lexicography.online/etymology/vasmer/%D0%B7/%D0%B7%D0%BC%D0%B5%D1%8F; IPA: same form and IPA as this row's snake cell (змии ˈzmiji)
+    haw: ["kalekona", "kalekona"],  // Pukui & Elbert, Hawaiian Dictionary (1986), via Wehewehe Wikiwiki; also Māmaka Kaiao "kalekona — Pukui-Elbert (1986): n., Dragon. Probably Greek: drakon." https://wehe.colo.hawaii.edu/?q=kalekona; IPA: Regular Hawaiian spelling; the row marks no stress (makuahine /makuahine/)
+    dsb: ["plon", "plɔn"],  // Starosta, Hannusch & Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), dolnoserbski.de "Drache Fabelwesen plon m 17, paliwaka f 3 lit — Der Ritter kämpfte gegen den Drachen. Ryśaŕ jo wójował pśeśiwo plonoju / paliwace." https://www.dolnoserbski.de/dnw/woerterbuch/drache; IPA: Regular Lower Sorbian spelling: o = /ɔ/ as in the row (wogeń /ˈɔɡʲɛɲ/). One syllable, so no stress mark
   },
 };

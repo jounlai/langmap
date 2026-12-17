@@ -567,6 +567,10 @@ WORDS.fly = {
     ko_mid: "plain",
     hy_grab: "plain",
     cmg: "plain",
+    zh_xa: "fei",
+    ar_eg: "tara",
+    ar_ps: "tara",
+    xpr: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1102,5 +1106,9 @@ WORDS.fly = {
     ko_mid: ["ᄂᆞᆯ·다", "nʌlta"],  // Wiktionary 날다, etymology {{ko-etym-native|yb|ᄂᆞᆯ다〮|nòl-tá}} (first attested in the Yongbi eocheonga, 1447) "From Middle Korean ᄂᆞᆯ다〮 (Yale: nòl-tá), first attested in the Yongbi eocheonga (1447)" https://en.wiktionary.org/wiki/날다; IPA: Yale nòl-tá; row places the high-tone dot before the high syllable (row 먹·다 /məkta/), ㆍ = ʌ (row ᄒᆞᆰ /hʌlk/)
     hy_grab: ["թռչիմ", "tʰɾtʃʰim"],  // Wiktionary թռչիմ (Old Armenian) "թռչիմ: (intransitive) to fly, to take flight, to soar; from *թիռ- 'to fly' < PIE *ptēr-" https://en.wiktionary.org/wiki/թռչիմ; IPA: row-regular: 1sg present citation (row ուտեմ /utem/), no epenthetic schwa (row թքանեմ /tʰkʰanem/), ռ = ɾ (row մեռանիմ /meɾanim/)
     cmg: ["ᠨᠢᠰ-", "nis-"],  // Wiktionary нисэх (Mongolian), etymology "нисэх (ᠨᠢᠰᠬᠦ) 'to fly': inherited from Classical Mongolian ᠨᠢᠰᠬᠦ, from Middle Mongol ᠨ᠋ᠢᠰᠬᠦ, from Proto-Mongolic *nis-" IPA: row gives verb stems with hyphen (row eat ᠢᠳᠡ- /ide-/, drink ᠤᠭᠤ- /uɣu-/); stem nis- from ᠨᠢᠰᠬᠦ minus -kü
+    zh_xa: ["飞", "fei˨˩"],  // English Wiktionary, 飛, Pronunciation: Mandarin (Xi'an, Guanzhong Pinyin) "( Xi'an ) Guanzhong Pinyin : fěi / fǐ Sinological IPA ( key ) : /fei²¹/, /fi²¹/" https://en.wiktionary.org/wiki/飛; IPA: First of the two Xi'an readings given; tone 21 matches the row's 新 ɕiẽ˨˩ and 千 tɕʰiã˨˩
+    ar_eg: ["يطير", "jitˤiːr"],  // English Wiktionary, طار, Egyptian Arabic section "Egyptian Arabic ... IPA ( key ) : /tˤaːr/ Verb طار • ( ṭār ) I ( non-past يطير ( yiṭīr ) ) ( intransitive ) to fly" https://en.wiktionary.org/wiki/طار; IPA: The row gives verbs in the non-past (ياكل jaːkol). IPA is built from Wiktionary's non-past transliteration yiṭīr, using the base form /tˤaːr/. Note: the entry carries an rfv tag but cites a 2018 Cairo book
+    ar_ps: ["يطير", "jtˤiːr"],  // English Wiktionary, طار, South Levantine Arabic section "South Levantine Arabic ... IPA ( key ) : /tˤaːr/ ... Verb طار • ( ṭār ) I ( present بطير ( biṭīr ) ) ( intransitive ) to fly ... subjunctive ... يطير ( yṭīr )" https://en.wiktionary.org/wiki/طار; IPA: Subjunctive/bare non-past yṭīr from the Wiktionary conjugation table. This matches the row's يقعد ˈjoʔʕod and the sibling ar_lev cell يطير jtˤiːr
+    xpr: ["waz-", "waz"],  // English Wiktionary, Reconstruction:Proto-Indo-Iranian/waȷ́ʰ- (Proto-Iranian *waj- descendants; page cites Cheung 2007, Etymological Dictionary of the Iranian Verb, p. 430) "Manichaean Parthian: wz- (waz-, "to move swiftly, fly; to travel; to blow (of wind)")" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-Iranian/waȷ́ʰ-; IPA: Transliteration waz- in the row's verb-stem style (āxwar- → aːxwar). Short a, no length marks
   }
 };

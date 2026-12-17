@@ -960,6 +960,7 @@ WORDS.yellow = {
     wic: "plain",
     omc: "plain",
     h_vedic: "ghel",
+    zh_zz: "huang",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1874,5 +1875,6 @@ WORDS.yellow = {
     wic: ["narisis", "naɾisis"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197-213, .
     omc: ["tsām", "tsaːm"],  // Middendorf (1892), as given in Urban (2021) Lexis 50(2), Cuadro 1. Carrera's column is empty for this word "yellow | amarillo | Montjoy <Zam> | De la Carrera (1644) — | Middendorf (1892) <tsām> | Lehmann (1931) <tsāmū> | Brüning (2004) <jam>, <ts̆ăm>" https://www.redalyc.org/journal/126/12678200002/html/; IPA: Middendorf's macron marks a long vowel; the row writes long vowels with ː (water là /laː)
     h_vedic: ["हरि", "hɐ́ri"],  // English Wiktionary हरि (Sanskrit adj. hári: yellow or green; yellow), EWAia 2:805 "Vedic IPA /ɦɐ́.ɾi/ ... hári: yellow or green; yellow; tawny" https://en.wiktionary.org/wiki/हरि; IPA: Wiktionary Vedic IPA, with row-style r (क्षीर /kʂiːrɐ́/) and ɐ for short a. Covers yellow and green, like the old yellow/green root in the map's note [verifier: Wiktionary Sanskrit हरि hári (sa-IPA, accented) has the senses 'yellow or green; yellow; tawny', < PIE *ǵʰelh₃-. The word is confirmed, but this row writes ह as]
+    zh_zz: ["黄", "xuaŋ˦˨"],  // en.wiktionary 黃 Dialectal data (Zhengzhou) + MCPDict 鄭州方言志 "黃 ... Zhengzhou /xuaŋ⁴²/; MCPDict 鄭州 x uaŋ 2 黃簧皇蝗" https://en.wiktionary.org/wiki/黃; IPA: Dialectal data Zhengzhou /xuaŋ⁴²/
   },
 };

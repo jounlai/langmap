@@ -813,6 +813,9 @@ WORDS.sunday = {
     squ: "plain",
     alq: "unknown",
     kqz: "lord",
+    zh_sc: "other",
+    jbo: "count",
+    vi_han: "lord",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1566,5 +1569,8 @@ WORDS.sunday = {
     squ: ["Sx̱ex̱elhnát", "sχəχəɬnat"],  // Pincott (2022) Lexical suffixes in Sḵwx̱wú7mesh Sníchim, MA thesis, Simon Fraser University (forms cited from the Squami.
     alq: ["manàdjitàganiwan", "manaːdʒitaːɡaniwan"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     kqz: ["Kxʼaotseb", "kxʼaotseb"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
+    zh_sc: ["星期天", "ɕin˥ tɕʰi˥ tʰiɛn˥"],  // English Wiktionary 星期天, zh-pron Sichuanese (Chengdu) section "Sichuanese Pinyin: xin1 qi1 tian1 ... Sinological IPA: /ɕin⁵⁵ t͡ɕʰi⁵⁵ tʰiɛn⁵⁵/" https://en.wiktionary.org/wiki/星期天; IPA: Source IPA; the row writes tone 55 as ˥ (星星 ɕin˥ ɕin˥). Note: the row's existing 星期一/星期六 give 期 as tɕʰi˨˩, while the source gives qi1 (˥). Reviewer may want to align them.
+    jbo: ["zeldei / nondei", "ˈzeldei / ˈnondei"],  // jbovlaste, entries zeldei and nondei "x1 is a Sunday of week x2 in calendar x3. ... Sunday is either day seven or day zero, depending on your perspective." https://jbovlaste.lojban.org/dict/zeldei; IPA: Regular Lojban spelling, stress on the penultimate syllable; same pattern as the row's pavdei /ˈpavdei/
+    vi_han: ["主日", "tɕu˧˩˧ ɲət˨˩"],  // hvdic.thivien.net, Từ điển Hán Nôm, entry 主日 (Từ điển trích dẫn; Từ điển Nguyễn Quốc Hùng) "主日 chủ nhật … 2. Theo Cơ đốc giáo … gọi là “chúa nhật” 主日 ngày của Chúa. — Từ điển Nguyễn Quốc Hùng: Ngày của Chúa, ngày cuối cùng của tuần lễ." https://hvdic.thivien.net/whv/%E4%B8%BB%E6%97%A5; IPA: Sino-Vietnamese reading chủ nhật as given in the dictionary. IPA follows this row's own convention: 主 is hỏi ˧˩˧ (same as 土 tʰo˧˩˧) and 日 is ɲət˨˩, as in the row's 日 / 明日 / 日本 cells. Route: lord, the same word as the vi_nom row's 主日.
   },
 };

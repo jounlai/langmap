@@ -395,6 +395,8 @@ WORDS.shootingstar = {
     aiw: "plain",
     km: "other",
     kaw: "plain",
+    ia: "other",
+    mk: "plain",
   },
   routes: {
     falling: {"color":"#2563eb","emoji":"⬇️","en":"a falling star","ja":"落ちる星","ko":"떨어지는 별","zh":"落下的星","yue":"跌落嘅星","vi":"sao rơi","th":"ดาวที่ตก","id":"bintang jatuh","hi":"गिरता तारा","de":"fallender Stern","fr":"étoile qui tombe","it":"stella che cade","es":"estrella que cae","pt":"estrela que cai","ru":"падающая звезда","uk":"зірка, що падає","ar":"نجم يسقط","he":"כוכב שנופל","sw":"nyota inayoanguka"},
@@ -735,5 +737,7 @@ WORDS.shootingstar = {
     aiw: ["sulinsuk", "sulinsuk"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     km: ["ទេពច្យុត", "teːpcaʔjot"],  // English Wiktionary 'shooting star' translation table Khmer ទេពច្យុត (no entry); SEAlang Khmer dictionary (Headley) ទេពច្យុត teepcaʔyot n. 1 divinity who has left paradise and come to earth, 2 shooting star; from Sanskrit deva + cyuta 'fallen / death'. Image: a fallen deity rather than a falling star, hence other. IPA from Headley's transcription (ee → eː, y → j), as the row's woof cell
     kaw: ["ꦲꦤ꧀ꦢꦫꦸ", "handaru"],  // en.wiktionary via kaikki.org Old Javanese dump "handaru (noun): fireball (bolide or meteor)" https://en.wiktionary.org/wiki/handaru; IPA: regular Old Javanese orthography, with h kept as in the row's ꦲꦔꦶꦤ꧀ /haŋin/
+    ia: ["meteoro", "meteˈoro"],  // Interlingua-English Dictionary (IALA/Gode 1951), archive.org scan "meteoro » meteor (1. atmospheric phenomenon; 2. shooting star)" https://archive.org/details/interlingua-english-dictionary; IPA: IED letter values, with stress on the vowel before the last consonant (mete-O-ro)
+    mk: ["метеор", "mɛtɛˈɔr"],  // Дигитален речник на македонскиот јазик (drmj.eu) метеор; en.wiktionary метеор (Macedonian, mk-IPA метео́р) "метеор … 1. Мало небесно тело што при навлегувањето во повисоките слоеви на Земјината атмосфера гори и создава светлечка линија, ѕвезда што паѓа." IPA: Regular Macedonian spelling with fixed antepenultimate stress, as the row writes колено /ˈkɔlɛnɔ/ [verifier: drmj.eu sense 1 confirms 'ѕвезда што паѓа'. But this loanword breaks the antepenultimate rule: en.wiktionary marks the stress метео́р, on the last syllable. The]
   },
 };

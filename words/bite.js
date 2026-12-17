@@ -490,6 +490,25 @@ WORDS.bite = {
     zh_tang: "plain",
     zh_wenyan_edu: "plain",
     ja_kanbun: "plain",
+    el_grc: "denk",
+    hak_tw: "plain",
+    hak_hl: "plain",
+    hak_cn: "plain",
+    zh_sc: "plain",
+    zh_cd: "plain",
+    wuu: "plain",
+    br: "plain",
+    ia: "mordere",
+    vec: "morsicare",
+    yue_ts: "plain",
+    zh_jiao: "plain",
+    zh_tj: "plain",
+    zh_zz: "plain",
+    zh_db: "plain",
+    zh_lz: "plain",
+    zh_hf: "plain",
+    yue_nn: "plain",
+    nan_hai: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -937,5 +956,24 @@ WORDS.bite = {
     zh_tang: ["齧", "ŋɛt"],  // en.wiktionary 齧 (Classical Chinese quotation; Pulleyblank) "齧 to bite; to gnaw ... 灓水齧其墓 [Classical Chinese]; Middle Chinese ‹ nget ›; Pulleyblank /ŋɛt̚/" https://en.wiktionary.org/wiki/齧; IPA: Wiktionary Pulleyblank /ŋɛt̚/ written as row does (結 kɛt)
     zh_wenyan_edu: ["齧", "jiːt˨"],  // en.wiktionary 齧 (to bite; Classical Chinese quotation; Jyutping jit6) "齧 to bite; to gnaw ... 灓水齧其墓 [Classical Chinese]; Jyutping: jit6" https://en.wiktionary.org/wiki/齧; IPA: Jyutping jit6 → /jiːt˨/ in row style (葉 jiːp˨)
     ja_kanbun: ["齧む", "kamɯ"],  // 字通 via kotobank, 齧 "[字音] ケツ [字訓] かむ ...〔説文〕二下に「噬(か)むなり」とあり" https://kotobank.jp/word/齧; IPA: 字訓 かむ given by 字通, row-regular kana→IPA
+    el_grc: ["δάκνειν", "dákneːn"],  // en.wiktionary δάκνω (grc-IPA); LSJ s.v. δάκνω "δάκνω: to bite; 5th BCE Attic /dá.knɔː/" https://en.wiktionary.org/wiki/δάκνω; IPA: Attic reconstruction /dá.knɔː/ from Wiktionary; infinitive -ειν = -eːn as in the row's ἐσθίειν estʰíeːn
+    hak_tw: ["咬", "ŋau˨˦"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw/h) 咬 "咬: 用牙齒夾住或切斷東西。四縣 ngau²⁴" https://www.moedict.tw/h/咬; IPA: dictionary Sixian tone value 24
+    hak_hl: ["咬", "ŋau˥˧"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw/h) 咬 "咬: 用牙齒夾住或切斷東西。海陸 ngau⁵³" https://www.moedict.tw/h/咬; IPA: dictionary Hailu tone value 53
+    hak_cn: ["咬", "ŋau˦"],  // en.wiktionary 咬 zh-pron (Meixian) "Meixian Guangdong: ngau1, Sinological IPA /ŋau⁴⁴/" https://en.wiktionary.org/wiki/咬; IPA: Sinological IPA stated; row writes 44 as ˦
+    zh_sc: ["咬", "ŋau˥˧"],  // en.wiktionary 咬 (zh-pron, Sichuanese, Chengdu standard) "(Chengdu) Sichuanese Pinyin: ngao3 ... Sinological IPA: /ŋau⁵³/" https://en.wiktionary.org/wiki/咬; IPA: Wiktionary Sichuanese IPA /ŋau⁵³/
+    zh_cd: ["咬", "ŋau˥˧"],  // en.wiktionary 咬 (zh-pron, Sichuanese Chengdu) "(Chengdu) Sichuanese Pinyin: ngao3 ... Sinological IPA: /ŋau⁵³/" https://en.wiktionary.org/wiki/咬; IPA: Wiktionary Chengdu IPA /ŋau⁵³/ (dialectal data also Chengdu /ŋau⁵³/)
+    wuu: ["咬", "ŋɔ˨˧"],  // en.wiktionary 咬 zh-pron (Wu, Shanghai) "Shanghai Wugniu: 6 ngau; 6 yau; Sinological IPA (Shanghai): /ŋɔ²³/, /ɦiɔ²³/" https://en.wiktionary.org/wiki/咬; IPA: Sinological IPA stated (first reading)
+    br: ["kregiñ", "ˈkreːɡĩ"],  // fr.wiktionary kregiñ (Breton); en.wiktionary kregiñ citing Devri "kregiñ {{pron|ˈkreː.ɡĩ|br}} ... # Mordre." https://fr.wiktionary.org/wiki/kregiñ; IPA: IPA stated in fr.wiktionary
+    ia: ["morder", "morˈder"],  // fr.wiktionary morder (Interlingua) "morder {{pron|mɔr.ˈdɛr|ia}} # Mordre." https://fr.wiktionary.org/wiki/morder; IPA: IPA stated, normalised to the row's plain e/o (manduˈkar, biˈber)
+    vec: ["morsegar", "morseˈɡar"],  // en.wiktionary morsegar (Venetan) "morsegar: (transitive) to nibble, gnaw (at); (transitive) to bite. From Latin morsicāre" https://en.wiktionary.org/wiki/morsegar; IPA: regular Venetian orthography, infinitive stressed on -ar as in row magnàr maˈɲar
+    yue_ts: ["咬", "ŋau˥˥"],  // en.wiktionary 咬 (zh-pron, Taishanese Taicheng) "(Taishanese, Taicheng) Wiktionary: ngau2 Sinological IPA: /ᵑɡau⁵⁵/" https://en.wiktionary.org/wiki/咬; IPA: Wiktionary /ᵑɡau⁵⁵/, prenasalised stop written ŋ as in row (男人 nam˨˨ ŋin˨˨ from /ⁿdam ᵑɡin/)
+    zh_jiao: ["咬", "iɔ˥˥"],  // en.wiktionary 咬, Dialectal data table (漢語方音字匯) "咬 ... Qingdao /iɔ⁵⁵/" https://en.wiktionary.org/wiki/咬; IPA: Dialectal data Qingdao /iɔ⁵⁵/
+    zh_tj: ["咬", "iɑu˩˧"],  // en.wiktionary 咬, Dialectal data table "咬 ... Tianjin /iɑu¹³/" https://en.wiktionary.org/wiki/咬; IPA: Dialectal data Tianjin /iɑu¹³/ (row 鸟 niɑu˩˧ same notation)
+    zh_zz: ["咬", "iau˥˧"],  // en.wiktionary 咬, Dialectal data table "咬 ... Zhengzhou /iau⁵³/" https://en.wiktionary.org/wiki/咬; IPA: Dialectal data Zhengzhou /iau⁵³/
+    zh_db: ["咬", "iau˨˩˧"],  // en.wiktionary 咬, Dialectal data table (Harbin) "咬 ... Harbin /iau²¹³/" https://en.wiktionary.org/wiki/咬; IPA: Dialectal data Harbin /iau²¹³/ (row 鸟 niau˨˩˧)
+    zh_lz: ["咬", "iɔ˦˦˨"],  // en.wiktionary 咬 Dialectal data (Lanzhou) + MCPDict 蘭州 (高葆泰《蘭州方言音系》) "Lanzhou /iɔ⁴⁴²/; MCPDict 蘭州: Ø iɔ 上聲 咬 癢 舀" https://en.wiktionary.org/wiki/咬; IPA: Dialectal data Lanzhou /iɔ⁴⁴²/
+    zh_hf: ["咬", "jiɔ˨˦"],  // MCPDict 合肥 (《安徽省方言志》) + en.wiktionary 咬 Dialectal data (Hefei /iɔ²⁴/) "#iɔ j ③窈杳咬｛「齩」...｝; 調值 ③24" https://github.com/osfans/MCPDict/tree/master/tools/tables/data; IPA: MCPDict 合肥 jiɔ tone ③=24; Wiktionary dialectal data Hefei /iɔ²⁴/; row writes j (叶 jiɐʔ)
+    yue_nn: ["咬", "ŋɛu˨˦"],  // MCPDict 南寧白話單字讀音表 + en.wiktionary 咬 Dialectal data (Nanning /ŋɛu²⁴/) "咬 ŋɛu24 ngeu5 咬人，反咬 (白)" https://en.wiktionary.org/wiki/咬; IPA: MCPDict Nanning colloquial ŋɛu24; Wiktionary dialectal data Nanning /ŋɛu²⁴/
+    nan_hai: ["咬", "ka˧˧"],  // en.wiktionary 咬 Dialectal data (Haikou) + MCPDict 海口 "Haikou (Hainanese) /ka³³/; MCPDict 海口: 咬 ka6" https://en.wiktionary.org/wiki/咬; IPA: Dialectal data Haikou /ka³³/
   }
 };

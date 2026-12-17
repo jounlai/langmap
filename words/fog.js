@@ -488,6 +488,22 @@ WORDS.fog = {
     de_lut: "nebhos",
     en_em: "fog",
     qwc: "plain",
+    hak_hl: "plain",
+    hak_tw: "plain",
+    tet: "plain",
+    nv: "plain",
+    zh_wh: "wu",
+    yue_dg: "wu",
+    yue_nn: "wu",
+    zh_cq: "wu",
+    zh_hf: "wu",
+    zh_tj: "wu",
+    zh_zz: "wu",
+    wuu_nb: "wu",
+    wuu_wz: "plain",
+    cjy_xz: "wu",
+    cjy_lv: "wu",
+    yug: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -941,5 +957,21 @@ WORDS.fog = {
     de_lut: ["Nebel", "ˈneːbəl"],  // Luther Bible 1545 (letzte Hand), Genesis 2:6, bibel-online.net "Aber ein Nebel gieng auff von der Erden / vnd feuchtet alles Land." https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/2/; IPA: Row-regular reading (Vogel ˈfoːɡəl, Erde ˈeːrdə)
     en_em: ["fog", "fɔɡ"],  // Shakespeare, Macbeth (1606) I.i, Project Gutenberg #1533 "Fair is foul, and foul is fair: Hover through the fog and filthy air." https://www.gutenberg.org/cache/epub/1533/pg1533.txt; IPA: Row-regular short o (dogge dɔɡ, cotton ˈkɔtən)
     qwc: ["wapsi", "wapsi"],  // González Holguín, Vocabulario (1607/1608), Spanish–Quechua part "Niebla, o vapor. Huapci. Niebla hauer. Huacipyan." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Huapci → wapsi (hu = w, c before i = s)
+    hak_hl: ["濛煙", "muŋ˥˥ ʒan˥˧"],  // 臺灣客家語常用詞辭典 (MOE) via moedict.tw/h "濛煙 僅海陸用，四縣為「濛沙煙」。霧。 海⃞mung⁵⁵rhan⁵³" https://www.moedict.tw/h/濛煙; IPA: MOE Hailu mung55 rhan53; rh = ʒ as in the row's 煙 ʒan˥˧
+    hak_tw: ["濛沙煙", "muŋ˩˩ sa˨˦ ien˨˦"],  // 臺灣客家語常用詞辭典 (MOE) via moedict.tw/h "濛沙煙 僅四縣用，海陸為「濛煙」。霧。 四⃞mung¹¹sa²⁴ien²⁴" https://www.moedict.tw/h/濛沙煙; IPA: MOE Sixian mung11 sa24 ien24; row writes 煙 ien˨˦
+    tet: ["abuabu", "abuabu"],  // en.wiktionary abuabu (Tetum), citing Dicionário infopédia Tetum-English "Noun abuabu fog; Adjective abuabu gray. References: 'abuabu', in Dicionário infopédia: Tetum-English" https://en.wiktionary.org/wiki/abuabu; IPA: regular Tetum spelling, no stress marked like the row (bee beː, inan inan)
+    nv: ["áhí", "ʔáhí"],  // en.wiktionary áhí (Navajo), citing Young, Morgan & Midgette 1992 "Noun áhí fog, mist. Usage notes: This is the normal form of the word in Navajo speech" https://en.wiktionary.org/wiki/áhí; IPA: regular Navajo spelling (acute = high tone), initial glottal stop as the row writes vowel-initial nouns (anááʼ ʔanáːʔ)
+    zh_wh: ["雾", "u˧˥"],  // en.wiktionary 霧, Dialectal synonyms of 霧 'fog' (Wuhan); MCPDict 武漢 table "Wuhan | 霧 ; MCPDict 武漢: 霧 ∅ u 35 去" https://en.wiktionary.org/wiki/霧; IPA: MCPDict 武漢 霧 u35; row writes 去 as ˧˥ (大 ta˧˥)
+    yue_dg: ["雾", "mɐu˦˦˧"],  // en.wiktionary 霧 dial-syn (Dongguan 霧, 霧水); MCPDict 东莞 (莞城 column) "Dongguan | 霧 , 霧水 ; MCPDict 东莞 莞城: 雾 mɐu⁴⁴³" https://en.wiktionary.org/wiki/霧; IPA: MCPDict 莞城 value, the same column the row uses (大 tai˦˦˧, 鼻 pɐi˦˦˧)
+    yue_nn: ["雾", "mu˨˨"],  // en.wiktionary 霧 dial-syn (Cantonese, Nanning 霧); MCPDict 南寧白話單字讀音表 "Nanning | 霧 ; MCPDict 南寧: 霧 mu22 '霧水，大霧'" https://en.wiktionary.org/wiki/霧; IPA: MCPDict Nanning mu22; row 阳去 ˨˨ (大 tai˨˨, 路 lu˨˨)
+    zh_cq: ["雾罩", "vu˨˩˧ tsau˨˩˧"],  // en.wiktionary 霧 dial-syn (Chongqing 霧罩; Chongqing (Changshou) 霧罩); MCPDict 重庆方言字表 "Chongqing | 霧罩 ; MCPDict 重庆: 霧 vu5, 罩 ʦɑu5" https://en.wiktionary.org/wiki/霧; IPA: MCPDict 重庆 tone 5 = row 去 ˨˩˧ (路 lu˨˩˧); ɑu written au as in the row's 包 pau
+    zh_hf: ["雾", "ʉ˥˩"],  // en.wiktionary 霧 dial-syn (Hefei 霧); MCPDict 合肥 table (#ʉ section) "Hefei | 霧 ; MCPDict 合肥 #ʉ, zero initial: ⑤…霧… (⑤ = 51)" https://en.wiktionary.org/wiki/霧; IPA: MCPDict 合肥 ʉ final ⑤51, the same final as the row's 路 lʉ˥˩
+    zh_tj: ["雾", "u˥˧"],  // en.wiktionary 霧 dial-syn (Jilu Mandarin, Tianjin 霧); MCPDict 天津话音档 "Tianjin | 霧 ; MCPDict 天津 u, zero initial: [5]误悟务雾" https://en.wiktionary.org/wiki/霧; IPA: MCPDict Tianjin [5] = row 去 ˥˧ (大 tɑ˥˧, 路 lu˥˧)
+    zh_zz: ["雾", "u˧˩˨"],  // en.wiktionary 霧 dial-syn (Zhengzhou 霧); MCPDict 郑州方言志-同音字汇 "Zhengzhou | 霧 ; MCPDict 郑州: |u|5|誤悟惡務霧|" https://en.wiktionary.org/wiki/霧; IPA: MCPDict tone 5 = row 去 ˧˩˨ (路 lu˧˩˨, 树 ʂu˧˩˨)
+    wuu_nb: ["雾露", "ɦu˩˩˧ lu˩˩˧"],  // en.wiktionary 霧 dial-syn (Wu, Ningbo 霧露); en.wiktionary 霧 zh-pron (Ningbo /ɦu¹¹³/); MCPDict 宁波江北 "Ningbo | 霧露 ; Sinological IPA (Ningbo): /ɦu¹¹³/ ; 宁波江北 l|[213]炉芦路露" https://en.wiktionary.org/wiki/霧; IPA: Wiktionary Ningbo 113 for 霧; 露 is a homophone of 路 in the Ningbo table, and the row writes 路 lu˩˩˧
+    wuu_wz: ["幔", "mø˨˨"],  // en.wiktionary 霧 dial-syn (Wu, Wenzhou 幔, 幔露); MCPDict 温州方言同音字表2.0 "Wenzhou | 幔 , 幔露 ; MCPDict 温州: 幔 mø 阳去" https://en.wiktionary.org/wiki/霧; IPA: MCPDict 温州 阳去 = row ˨˨ (大 da˨˨, 路 løy˨˨)
+    cjy_xz: ["雾", "u˥˨"],  // en.wiktionary 霧 dial-syn (Jin, Xinzhou 霧); MCPDict 忻州秀容 "Xinzhou | 霧 ; 忻州秀容 u: Ǿ…[5]误悟恶…务雾戊" https://en.wiktionary.org/wiki/霧; IPA: MCPDict Xinzhou [5] = row ˥˨ (树 su˥˨, also [5])
+    cjy_lv: ["雾", "u˥˨"],  // en.wiktionary 霧 dial-syn (Jin, Lüliang (Lishi) 霧); MCPDict 离石话同音字表 (李小平 2004) "Lüliang (Lishi) | 霧 ; 离石 #u Ø ［5］…误悟巫诬务雾戊" https://en.wiktionary.org/wiki/霧; IPA: MCPDict Lishi ［5］ = row ˥˨ (树 su˥˨)
+    yug: ["хоаӈ", "χoaŋ"],  // StarLing Yenisseian etymological database, entry PY *qo(ʔ)ŋ 'fog' (Yug form from Castrén), citing Werner 2, 390 and SSE 261 "Proto-Yenisseian: *qo(ʔ)ŋ (~χ-) ... Meaning: fog Yug: χoaŋ (Кастр.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cyenisey%5Cyenet&first=1&text_meaning=fog&method_meaning=substring; IPA: Transcription in the source (χoaŋ); the row already uses χ in IPA (ахтах /aχtaχ) and ӈ for ŋ
   }
 };

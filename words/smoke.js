@@ -661,6 +661,7 @@ WORDS.smoke = {
     vi_mid: "khoj",
     qwc: "plain",
     ja_chu: "yan",
+    zh_cd: "yan",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1289,5 +1290,6 @@ WORDS.smoke = {
     vi_mid: ["khói", "xɔj˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "khói ý ra: fumus … (1991 translation: KHÓI : Khói. Khói ra : Khói bốc lên)"; IPA: row-regular: kh = /x/ (khỉ /xi˧˩˧/), ó = /ɔ/ with sắc tone ˧˥ (chó /cɔ˧˥/)
     qwc: ["qʼusñi", "qʼusɲi"],  // González Holguín, Vocabulario … Qquichua (1608) "Ccozni. Humo. … Ccoznichini. Hazer ahumadas"; IPA: Holguín's cc = ejective /qʼ/, z = /s/, ni = /ɲi/; normalized with ʼ like the row's lluqʼi /ʎuqʼi/
     ja_chu: ["煙", "kemuɾi"],  // 精選版 日本国語大辞典 (kotobank) けぶり【煙】, usage note "平安末、鎌倉時代にはケブリ、ケムリの両様が用いられていたが、室町末頃にはケムリが通例となったらしい"; IPA: kana けむり per the note; row-regular u and /ɾ/ (砂 suna, 頭 kaɕiɾa)
+    zh_cd: ["烟", "iɛn˥˥"],  // en.wiktionary 煙 zh-pron (Mandarin, Chengdu) "煙 Mandarin Chengdu Sinological-IPA /iɛn⁵⁵/ (sense 'smoke')" https://en.wiktionary.org/wiki/煙; IPA: Wiktionary Chengdu IPA; same final as the row's 檐 iɛn˨˩
   }
 };

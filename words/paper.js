@@ -782,6 +782,19 @@ WORDS.paper = {
     tus: "plain",
     yuc: "plain",
     co: "charta",
+    hak_tw: "chinese",
+    hak_hl: "chinese",
+    zh_cd: "chinese",
+    nan_zz: "chinese",
+    nan_qz: "chinese",
+    nan_te: "chinese",
+    jbo: "plain",
+    zh_xa: "chinese",
+    zh_wh: "chinese",
+    zh_jn: "chinese",
+    yue_ts: "chinese",
+    hsn_hy: "chinese",
+    wuu_jh: "chinese",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1545,5 +1558,18 @@ WORDS.paper = {
     tus: ["uhyatéhsteh", "uhjatehsteh"],  // Rudes (1999:244) Tuscarora-English Dictionary, cited in Julian (2010) A History of the Iroquoian Languages, App. B.
     yuc: ["kʼaso", "kʼaso"],  // Crawford (1973) 'Yuchi Phonology' IJAL 39 (Wiktionary Appendix:Yuchi word list); Linn (2001) A Grammar of Euchee (Yuchi).
     co: ["carta", "ˈkarta"],  // co.wiktionary carta (translations: fr papier, en paper, es papel; IPA /'karta/); en.wiktionary carta (Corsican) "carta f (plural carte) — from Latin charta; IPA /ˈkarta/ [ˈkaɾta]; senses incl. map, card, wallpaper (paper)" https://en.wiktionary.org/wiki/carta; IPA: dictionary IPA [verifier: The en.wiktionary senses are map, card, charter, playing card and wallpaper, with no plain 'paper'. co.wiktionary carta does confirm the paper sense and gives I]
+    hak_tw: ["紙", "tsɨ˧˩"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw/h) 紙 "紙: 主要是以植物纖維為原料製成，可供書畫、印刷、包裝用的片狀物。四縣 zii³¹" https://www.moedict.tw/h/紙; IPA: dictionary Sixian zii31 = tsɨ 31; Wiktionary Sixian /t͡sɨ³¹/
+    hak_hl: ["紙", "tʃi˨˦"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw/h) 紙 "紙 ... 海陸 zhi²⁴" https://www.moedict.tw/h/紙; IPA: dictionary Hailu zhi24; Wiktionary Hailu /t͡ʃi²⁴/
+    zh_cd: ["纸", "tsɿ˥˧"],  // en.wiktionary 紙 zh-pron (Chengdu) + dial-syn 紙 (Chengdu 紙) "(Chengdu) Sinological IPA /t͡sɹ̩⁵³/; dial-syn Southwestern Mandarin Chengdu 紙" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Chengdu IPA; row writes ɿ (肚子 tsɿ˥˧)
+    nan_zz: ["纸", "tsua˥˧"],  // en.wiktionary 紙 Hokkien zh-pron (Zhangzhou) "Hokkien choá — Sinological IPA (Xiamen, Zhangzhou, Taipei) /t͡sua⁵³/" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Zhangzhou IPA
+    nan_qz: ["纸", "tsua˥˥˦"],  // en.wiktionary 紙 Hokkien zh-pron (Quanzhou) "Hokkien choá — Sinological IPA (Quanzhou, Jinjiang, Philippines) /t͡sua⁵⁵⁴/" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Quanzhou IPA
+    nan_te: ["纸", "tsua˥˨"],  // en.wiktionary 紙 zh-pron (Teochew) + dial-syn 紙 (Chaozhou 紙, Shantou 紙) "(Teochew) Sinological IPA /t͡sua⁵²/; dial-syn Chaozhou 紙 | Shantou 紙" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Teochew IPA (row 尾 bue˥˨ same tone)
+    jbo: ["pelji", "ˈpelʒi"],  // jbovlaste (official gismu list) pelji "pelji: x1 is paper from source x2. gloss words: paper" https://jbovlaste.lojban.org/dict/pelji; IPA: regular Lojban orthography (j = ʒ), penultimate stress as in row cells (cribe ˈʃribe)
+    zh_xa: ["纸", "tsɿ˥˧"],  // en.wiktionary 紙 zh-pron (Xi'an) + dial-syn 紙 (Xi'an 紙) "(Xi'an) Sinological IPA /t͡sɹ̩⁵³/; dial-syn Xi'an 紙" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Xi'an IPA; row writes the apical vowel ɿ (金子 tsɿ)
+    zh_wh: ["纸", "tsɿ˦˨"],  // Wiktionary dial-syn 紙 (Wuhan 紙) + MCPDict 武汉.tsv "dial-syn: Wuhan 紙; MCPDict 武汉: 紙 ts ɿ 42 上" https://en.wiktionary.org/wiki/紙; IPA: MCPDict Wuhan reading
+    zh_jn: ["纸", "tʂʅ˥˥"],  // Wiktionary dial-syn 紙 (Jinan 紙) + MCPDict 济南 "dial-syn: Jilu Mandarin Jinan 紙; MCPDict 济南: tʂʅ 上聲55 指, 址, 趾, 旨, 止, 紙, 只" https://en.wiktionary.org/wiki/紙; IPA: MCPDict Jinan reading, 上聲 ˥˥ as row 水 ʂuei˥˥
+    yue_ts: ["纸", "tsi˥˥"],  // en.wiktionary 紙 zh-pron (Taishanese, Taicheng) + dial-syn 紙 (Taishan (Guanghai) 紙) "(Taishanese, Taicheng) Sinological IPA /t͡si⁵⁵/; dial-syn Taishan (Guanghai) 紙" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Taicheng IPA, bare affricate as row convention
+    hsn_hy: ["纸", "tsɿ˧˧"],  // en.wiktionary 紙 zh-pron (Xiang, Hengyang) "(Hengyang) Sinological IPA /t͡sɹ̩³³/" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Hengyang IPA; row writes ɿ (屎 sɿ˧˧)
+    wuu_jh: ["纸", "tsɿ˥˧˥"],  // en.wiktionary 紙 zh-pron (Wu, Jinhua) "(Jinhua) Sinological IPA (Jinhua) /t͡sɹ̩⁵³⁵/" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Jinhua IPA; matches row 报纸 … tsɿ˥˧˥
   },
 };

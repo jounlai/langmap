@@ -609,6 +609,8 @@ WORDS.small = {
     fr_class: "pittus",
     otk: "kicug",
     pal: "plain",
+    ce: "plain",
+    zh_nj: "xiao",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1190,5 +1192,7 @@ WORDS.small = {
     fr_class: ["petit", "pəti"],  // La Fontaine, Fables (1668-94), Project Gutenberg #56327 "Pas un seul petit morceau" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: row style: cheval /ʃəval/ (schwa)
     otk: ["𐰚𐰃𐰲𐰏", "kitʃiɡ"],  // Wiktionary 𐰚𐰃𐰲𐰏 (Old Turkic) "{{head|otk|adjective|ts=kičig}} small, little, young; ant. 𐰋𐰓𐰜 bedük" https://en.wiktionary.org/wiki/𐰚𐰃𐰲𐰏; IPA: transcription kičig; row style eliɡ, satʃ
     pal: ["𐭧𐭥𐭫𐭲", "xwurd"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "xwurd [hwlt' | N ~] small, little." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; hwlt spelled with heth as in the row's 𐭧𐭥𐭫𐭱𐭩𐭲 xwaršēd
+    ce: ["жима", "ˈʒima"],  // en.wiktionary жима (Chechen) "{{IPA|ce|/ˈʒima/}} … Adjective # small, little # young" IPA: Dictionary IPA
+    zh_nj: ["小", "siɔ˨˩˨"],  // English Wiktionary, 小: zh-pron Nanjing and Dialectal synonyms (small) "Nanjing (Mandarin): /siɔ¹¹/; dial-syn small: Jianghuai Mandarin Nanjing 小" https://en.wiktionary.org/wiki/小; IPA: Wiktionary Nanjing segments. Tone written as shangsheng ˨˩˨ to match the row (水 ʂuəi˨˩˨) and the Wiktionary Dialectal data value for Nanjing shangsheng (走 /tsəɯ²¹²/). Wiktionary's Nanjing zh-pron writes the same tone as 11.
   }
 };

@@ -635,6 +635,15 @@ WORDS.hair = {
     en_em: "hera",
     de_lut: "hera",
     es_sgl: "capillus",
+    zh_wh: "fa",
+    zh_hf: "fa",
+    wuu_wz: "fa",
+    zh_jn: "fa",
+    zh_db: "fa",
+    yue_zs: "mao",
+    zh_zz: "fa",
+    zh_lz: "fa",
+    zh_km: "fa",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1250,5 +1259,14 @@ WORDS.hair = {
     en_em: ["haire", "heːr"],  // King James Bible 1611 (original spelling), Matthew 10:30, via Open Bible Data KJB-1611 "30 But the very haires of your head are all numbred." https://freely-given.org/OBD/KJB-1611/byC/MAT_C10.htm; IPA: row-regular Early Modern English (row: rain /reːn/, ear /eːr/)
     de_lut: ["Har", "haːr"],  // Luther Bible 1545 (letzte Hand), Matthäus 10:30, via bibel-online.net "30 Nu aber sind auch ewre hare auff dem Heubt alle gezelet." https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/10/; IPA: row-regular; the row already writes Har /haːr/ in goosebumps 'Har zu Berge stehen'
     es_sgl: ["cabello", "kaˈβeʎo"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "las doradas hebras de sus hermosos cabellos … tocarme en la punta de un solo cabello" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: cavallo /kaˈβaʎo/)
+    zh_wh: ["头发", "tʰou˨˩˧ fa˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Wuhan) "meaning = "hair (on the head)"; ["Wuhan"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰou˨˩˧ from the row (骨头, 头); 发 (清入, 山摄) read like the row's 杀 sa˨˩˧, with f- as in 飞 fei˥˥: fa˨˩˧
+    zh_hf: ["头发", "tʰɤɯ˦˥ fɐʔ˦"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Jianghuai Mandarin, Hefei) "["Hefei"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰɤɯ˦˥ from the row; 发 (清入 山摄) like the row's 杀 ʂɐʔ˦, with f- as in row 蝠 fəʔ˦: fɐʔ˦
+    wuu_wz: ["头发", "dɤu˧˩ fa˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Wu, Wenzhou) "["Wenzhou"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 dɤu˧˩ from the row (鼻头恶, 指头儿); 发 (清入 山摄) like the row's 杀 sa˧˩˧: fa˧˩˧
+    zh_jn: ["头发", "tʰou˦˨ fa˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Jilu Mandarin, Jinan) "["Jinan"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 in yangping ˦˨ like the row's yangping syllables (河 xə˦˨, 螂 lɑŋ˦˨, 蝴蝶 xu˦˨ tiə˦˨); 发 (清入) like the row's 杀 ʂa˨˩˧: fa˨˩˧
+    zh_db: ["头发", "tʰoʊ̯˨˦ fa"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Harbin) + 頭髮 zh-pron (Mandarin tóufa) "["Harbin"] = { "頭髮" }; 頭髮 Mandarin Pinyin tóufa" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: The row follows Standard Mandarin: 头 tʰoʊ̯˨˦ is the row's own reading (喉 xoʊ̯˨˦ / 头); the second syllable is neutral and left untoned, as in the row's 骨头 ku˨˩˧ tʰou
+    yue_zs: ["頭毛", "tʰɐu˥˩ mou˥˩"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Cantonese, Zhongshan) "["Zhongshan"] = { "頭毛" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 頭 tʰɐu˥˩ from the row (熱頭, 石頭); 毛 (明母 豪韵 阳平) takes the row's 豪-rhyme ou (老 lou˨˩˧, 好 hou˨˩˧, 腦 nou˨˩˧) and yangping ˥˩: mou˥˩
+    zh_zz: ["头发", "tʰou˦˨ fa˨˦"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Central Plains Mandarin, Zhengzhou) "["Zhengzhou"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰou˦˨ from the row (石头, 头); 发 is 清入, which the row writes in yinping ˨˦ (一 i˨˦, 吃 tʂʰʅ˨˦, 谷 ku˨˦): fa˨˦
+    zh_lz: ["头发", "tʰəu˥˧ fa˩˧"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Lanyin Mandarin, Lanzhou) "["Lanzhou"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰəu˥˧ from the row (骨头); 发 is 清入, which the row writes ˩˧ (谷 ku˩˧, 一 ji˩˧, 德 tə˩˧): fa˩˧
+    zh_km: ["头发", "tʰəu˧˩ fa˧˩"],  // en.wiktionary Module:dialect synonyms/zh/頭髮 (Southwestern Mandarin, Kunming) "["Kunming"] = { "頭髮" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: 头 tʰəu˧˩ from the row; 发 is 清入, which Kunming merges into yangping, as the row writes 一 i˧˩ and 吃 tʂʰʅ˧˩: fa˧˩
   }
 };

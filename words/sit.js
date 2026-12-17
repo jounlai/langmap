@@ -577,6 +577,12 @@ WORDS.sit = {
     en_em: "sed",
     es_sgl: "sed",
     qwc: "plain",
+    jbo: "plain",
+    ar_eg: "qaad",
+    pt_ao: "sed",
+    oc: "sed",
+    nan_xm: "zuo",
+    ar_tn: "qaad",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1122,5 +1128,11 @@ WORDS.sit = {
     en_em: ["sit", "sɪt"],  // King James Bible (1611), Psalm 110:1 "The LORD said unto my Lord, Sit thou at my right hand" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row-regular short i (fish fɪʃ, bird bɪrd)
     es_sgl: ["sentarse", "senˈtaɾse"],  // Cervantes, Don Quijote II (1615) "aunque él quisiera sentarse y ponerse en la silla, no podía" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular
     qwc: ["tiyay", "tijaj"],  // González Holguín, Vocabulario (1607/1608) "Tiyani tiyacuni. Sentarse estar sentado … Sentarse. Tiyani tiyacuni tiyaycuni." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Tiyani → tiyay (row normalisation)
+    jbo: ["zutse", "ˈzutse"],  // jbovlaste zutse (gismu) "zutse — x1 sits [assumes sitting position] on surface x2" https://jbovlaste.lojban.org/dict/zutse; IPA: regular Lojban orthography, penultimate stress
+    ar_eg: ["يقعد", "jiʔʕud"],  // English Wiktionary, قعد, Egyptian Arabic section "Egyptian Arabic ... IPA ( key ) : /ʔa.ʕad/ ... Verb قعد • ( ɡaʕad ) I ( non-past يقعد ( yiʔʕud, yiɡʕud ) ) to sit , to stay" https://en.wiktionary.org/wiki/قعد; IPA: Non-past yiʔʕud from Wiktionary (the Cairene ʔ variant, as in its IPA /ʔa.ʕad/), in the row's non-past verb style
+    pt_ao: ["sentar-se", "sẽˈtaɾsɨ"],  // en.wiktionary sentar (Portuguese) "sentar (Portugal) /sẽˈtaɾ/ — (reflexive) to sit" https://en.wiktionary.org/wiki/sentar; IPA: Wiktionary Portugal IPA + enclitic -se [sɨ], as row's deitar-se dɐjˈtaɾsɨ and pt_mz sentar-se
+    oc: ["s'assetar", "saseˈta"],  // en.wiktionary assetar (Occitan) "assetar — (reflexive, s'assetar) to sit down, to take a seat" https://en.wiktionary.org/wiki/assetar; IPA: regular Occitan orthography in the row's style (manjar manˈdʒa: final -ar → ˈa)
+    nan_xm: ["坐", "tse˨˨"],  // English Wiktionary, 坐, Pronunciation: Southern Min (Hokkien: Xiamen) "Pe̍h-ōe-jī : chē ... Sinological IPA ( Xiamen , Zhangzhou , Singapore ) : /t͡se²²/ ... Note : chē/chěr/chě/chēr, chǒ - vernacular" https://en.wiktionary.org/wiki/坐; IPA: Wiktionary Xiamen IPA for the vernacular reading chē; the 22 tone matches the row's 大 tua˨˨
+    ar_tn: ["يقعد", "joqʕəd"],  // English Wiktionary, قعد, Tunisian Arabic section "Tunisian Arabic ... IPA ( key ) : [qʕɐd] Verb قعد ( qʕad ) to sit down ... non-past ... يُقعِد ( yoqʕed )" https://en.wiktionary.org/wiki/قعد; IPA: Non-past yoqʕed from Wiktionary's conjugation table, with the row's ə for short e (as in يشرب joʃrəb, ياكل jeːkəl)
   }
 };

@@ -561,6 +561,14 @@ WORDS.wing = {
     de_lut: "flugilaz",
     es_sgl: "ala",
     nci: "plain",
+    nan_xm: "yi",
+    ady: "plain",
+    bxr: "plain",
+    ia: "ala",
+    yue_ts: "yi",
+    nan_ph: "yi",
+    nan_pn: "yi",
+    it_dan: "ala",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1092,5 +1100,13 @@ WORDS.wing = {
     de_lut: ["Flügel", "ˈflyːɡəl"],  // Grimm, Deutsches Wörterbuch s.v. Flügel (DWDS ¹DWB), citing the Luther Bible (Ps. 55,7; Matth. 23,37) ""o hette ich flügel wie tauben, das ich flüge und etwa bliebe!" (ps. 55, 7)" https://www.dwds.de/wb/dwb/Flügel; IPA: row-regular: ü long in open syllable (grün /ɡryːn/), -el /əl/ (Vogel /ˈfoːɡəl/)
     es_sgl: ["ala", "ˈala"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. ALA "ALA, del nombre Latino ala qua aves volant; batir las alas" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: transparent orthography, row-regular
     nci: ["ahtlapalli", "aʔtɬaˈpalːi"],  // English Wiktionary 'ahtlapalli' (Classical Nahuatl section, IPA /aʔt͡ɬaˈpalːi/) "Classical Nahuatl noun ahtlapalli: "wing"; IPA /aʔt͡ɬaˈpalːi/" https://en.wiktionary.org/wiki/ahtlapalli; IPA: Wiktionary IPA in row style (tɬ without tie bar as ātl /aːtɬ/; geminate written ll) [verifier: The word is confirmed: Wiktionary's Classical Nahuatl section gives 'wing' with IPA /aʔt͡ɬaˈpalːi/. This row writes geminates as lː (calli /ˈkalːi/, tlālli /ˈtɬ]
+    nan_xm: ["翼股", "sit˦ kɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/翅膀 (Xiamen) and entry 翼股 "Xiamen = { "翼", "翼股", "翼仔" }; 翼股 (Xiamen, Taipei) /sit̚⁴⁻³² kɔ⁵³/" https://en.wiktionary.org/wiki/翼股; IPA: Wiktionary Xiamen IPA, citation tones (as the row's 腹肚 pak˧˨ tɔ˥˧ / 食 tsiaʔ˦)
+    ady: ["тамэ", "taːma"],  // en.wiktionary тамэ (West Circassian); ru.wiktionary тамэ (Adyghe) "IPA [taːma]; # shoulder # wing; ru.wikt transcription taːma: крыло, плечо" IPA: Wiktionary IPA
+    bxr: ["дали", "dali"],  // ru.wiktionary дали (Buryat) and 'крыло' translations "сущ bua: # (анат.) крыло; крыло: IPA: Regular Buryat Cyrillic orthography
+    ia: ["ala", "ˈala"],  // Sexton, English–Interlingua: A Basic Vocabulary (interlingua.com); de.wiktionary Flügel and fr.wiktionary aile translations "wing (all senses) ala" https://interlingua.com/archivos/en/English-Interlingua%20-%20A%20basic%20vocabulary.pdf; IPA: Regular Interlingua spelling with penultimate stress, as the row's aqua ˈakwa
+    yue_ts: ["翼", "jet˨˩"],  // English Wiktionary 翼: Taishanese pronunciation + 翅膀 dialectal synonyms (Taishan: 翼) "(Taishanese, Taicheng) Wiktionary: yet4 Sinological IPA /jet̚²¹/; Dialectal synonyms of 翅膀 ... Taishan 翼" https://en.wiktionary.org/wiki/%E7%BF%BC; IPA: Wiktionary Taicheng IPA, written without ̚ as in the row
+    nan_ph: ["翼 / 翼股", "sit˨˦ / sit˨˦ kɔ˥˥˦"],  // English Wiktionary 翼 and 翼股 (Hokkien, Philippines named) + 翅膀 dialectal synonyms (Manila (Hokkien): 翼, 翼股) "翼: Southern Min (Hokkien: ... Jinjiang, General Taiwanese, Singapore, Philippines) si̍t ... Sinological IPA (Quanzhou, Jinjiang, Philippines): /sit̚²⁴/; 翼股: (... Philippines) si̍t-kó͘ Sinological IPA (Quanzhou, Jinjiang," https://en.wiktionary.org/wiki/%E7%BF%BC%E8%82%A1; IPA: Wiktionary IPA labelled 'Philippines', in citation tones as the row writes (日頭 lit˨˦ tʰau˨˦)
+    nan_pn: ["翼", "sit˦"],  // English Wiktionary 翅膀 dialectal synonyms (Penang (Hokkien): 翼) + 翼 Hokkien POJ si̍t "Dialectal synonyms of 翅膀 ... Penang (Hokkien) 翼; 翼 Southern Min (Hokkien) Pe̍h-ōe-jī: si̍t" https://en.wiktionary.org/wiki/%E7%BF%BC; IPA: POJ si̍t (tone 8), using the row's tone-8 value ˦ (石頭 tsioʔ˦, 日頭 dzit˦)
+    it_dan: ["ala", "ˈala"],  // Dante, Inferno V 40 and passim (Project Gutenberg #1012) "E come li stornei ne portan l'ali (plural of ala; also 'con l'ali alzate e ferme al dolce nido')" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular orthography. The Commedia attests the plural ali; the singular ala is the citation form
   }
 };

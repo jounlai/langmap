@@ -984,6 +984,7 @@ WORDS.thunder = {
     bft: "brug",
     gsw_als: "thunraz",
     tmh: "plain",
+    yug: "plain",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"⚡","en":"a thunder god","ja":"雷の神","ko":"천둥의 신","zh":"雷神","yue":"雷神","vi":"thần sấm","th":"เทพแห่งสายฟ้า","id":"dewa petir","hi":"वज्र-देवता","de":"ein Donnergott","fr":"un dieu du tonnerre","it":"un dio del tuono","es":"un dios del trueno","pt":"um deus do trovão","ru":"бог грома","uk":"бог грому","ar":"إله الرعد","he":"אל הרעם","sw":"mungu wa radi"},
@@ -1935,5 +1936,6 @@ WORDS.thunder = {
     bft: ["འབྲུག", "bruk"],  // A. F. C. Read, Balti Grammar (Royal Asiatic Society, 1934), English–Balti vocabulary (archive.org dli.pahar.2560 / balti-grammar) "thunder, bruk ; (to) bruk bospa." https://archive.org/details/dli.pahar.2560; IPA: Read's romanized phonetics 'bruk'. The Tibetan-script spelling is the classical spelling 'brug, which Balti pronounces with its cluster kept. The row already writes final -g as k (མིག mik, ལག་པ lakpa).
     gsw_als: ["Dunner", "dunər"],  // Martin & Lienhart, Wörterbuch der elsässischen Mundarten (ElsWB) II 688b, lemma 'Dunner' (via woerterbuchnetz.de API, lemid T00822) "Dunner [Tùnər Olti. Liebsd. Geberschw. Dü. Bf. Str. ; Tǿnər Reichstett] m. Donner." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=T00822; IPA: ElsWB phonetic notation [Tùnər] (T = unaspirated lenis stop, ù = short u, ə = schwa), widespread including Strasbourg (Str.). It is rendered with lenis /d/, as the row renders lenis stops (Müeter /myətər).
     tmh: ["ⴻⴳⴳⴰⴳ", "eɡːaɡ"],  // David Sudlow, The Tamasheq of North-East Burkina Faso: Notes on Grammar and Syntax including a Key Vocabulary (Berber Studies 1, Köppe, 2nd ed.), key vocabulary 'Weather' "Sa Thunder eggag eggagăn / Za Thunder eggag eggagăn" https://archive.org/details/the-tamasheq-of-burkina-faso-second-edition; IPA: Sudlow's phonemic transcription eggag, the same in both the Sa and Za dialects. The Neo-Tifinagh spelling follows the row's convention: ⴻ for e, doubled letter for gemination, as in ⵜⴰⵎⵥⵥⵓⴽⴽ and ⴻⵎⵎ. The row's ear cell matches Sudlow's tamázzukk.
+    yug: ["екӈ", "ekŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔaj[a]k "Proto-Yenisseian: *ʔaj[a]k (~x-,-g) Meaning: thunder Ket: ēkŋ 1 / ɛkkiń 5 ... Yug: ekŋ 1 Kottish: ajak ... Comments: ССЕ 179. Werner 19, 272" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fyenisey%2fyenet&table=0&text_meaning=thunder&method_meaning=substring&single=1; IPA: IPA taken from the database's transcription ekŋ. Cyrillic follows the row's rules: e → е (еп /ep/, еӈ /eŋ/), ŋ → ӈ.
   },
 };

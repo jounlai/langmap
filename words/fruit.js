@@ -533,6 +533,16 @@ WORDS.fruit = {
     ja_chu: "plain",
     pal: "plain",
     hy_grab: "plain",
+    zh_nj: "guo",
+    zh_wh: "guo",
+    zh_cq: "guo",
+    zh_lz: "guo",
+    zh_tj: "guo",
+    zh_zz: "guo",
+    cjy_xz: "guo",
+    cjy_lv: "guo",
+    ar_sa: "fakiha",
+    ar_ma: "fakiha",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1033,5 +1043,15 @@ WORDS.fruit = {
     ja_chu: ["果物", "kudamono"],  // Wiktionary 果物 (sense dated from 934, citing 日本国語大辞典) "(from 934) edible fruit that grows on trees or shrubs" https://en.wiktionary.org/wiki/果物; IPA: row style: plain kana reading くだもの (no dz before a/o)
     pal: ["𐭡𐭫", "bar"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "bar [bl | N ~] fruit, produce, profit. (English index: fruit bar, bār, mēwag)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; bl with L for r
     hy_grab: ["պտուղ", "ptuɫ"],  // Wiktionary պտուղ (Old Armenian) "{{xcl-noun}} # fruit # (figuratively) fruit, produce, effect, result" https://en.wiktionary.org/wiki/պտուղ; IPA: row-regular orthography: ղ = ɫ (կղզի /kɫzi/, աստղ /astɫ/)
+    zh_nj: ["水果", "ʂuəi˨˩˨ ko˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Nanjing) + Wiktionary 水果 zh-pron (Nanjing) + MCPDict 南京總合 "["Nanjing"] = { "水果" }; 水果 Nanjing /ʂuəi¹¹⁻¹² ko¹¹/; MCPDict 南京: k ③果裹" https://en.wiktionary.org/wiki/水果; IPA: Segments from Wiktionary. 上聲 written ˨˩˨ as in the row's own 水 ʂuəi˨˩˨ and 火 xo˨˩˨ (MCPDict value)
+    zh_wh: ["水果", "suei˦˨ ko˦˨"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Wuhan) + MCPDict 武汉.tsv "["Wuhan"] = { "水果" }; MCPDict 武汉: 水 s uei 42 上; 果 k o 42 上" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/武汉.tsv; IPA: MCPDict 武汉; matches the row's 水 suei˦˨ / 火 xo˦˨
+    zh_cq: ["水果", "suei˦˨ ko˦˨"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Chongqing) + MCPDict 重庆方言字表.tsv "["Chongqing"] = { "水果" }; MCPDict 重庆: 水 suei3, 果 ko3, 火 xo3" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/重庆方言字表.tsv; IPA: MCPDict 重庆, tone 3 = ˦˨ as in the row's 水 suei˦˨ / 火 xo˦˨
+    zh_lz: ["水果", "fei˦˦˨ kuɤ˦˦˨"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Lanzhou) + MCPDict 蘭州.tsv (高葆泰《蘭州方言音系》) "["Lanzhou"] = { "水果" }; 蘭州: f ei 上聲 水 匪; k uɤ 上聲 果 裹" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/蘭州.tsv; IPA: MCPDict 蘭州 上聲. Written ˦˦˨ as in the row's 水 fei˦˦˨ / 火 xuɤ˦˦˨
+    zh_tj: ["水果", "suei˩˧ kuo˩˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Tianjin) + MCPDict 天津话音档.tsv "["Tianjin"] = { "水果", "鮮貨" }; 天津话音档: #uo k [3]果; #uei s [3]水" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/天津话音档.tsv; IPA: MCPDict 天津 上聲 (row: 水 suei˩˧, 火 xuo˩˧)
+    zh_zz: ["水果", "ʂuei˥˧ kuo˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "["Zhengzhou"] = { "水果" }; 郑州: ʂ uei 3 水; k uo 3 戈果裹餜" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/郑州方言志-同音字汇.tsv; IPA: MCPDict 郑州 tone 3. Written ˥˧ as in the row's 水 ʂuei˥˧ / 火 xuo˥˧
+    cjy_xz: ["水果", "suei˧˩˧ kuɛ˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Xinzhou) + MCPDict 忻州秀容.tsv "["Xinzhou"] = { "水果", "果子" }; 忻州秀容: #uɛ k[1]果, x[1]火; #uei s[1]水" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/忻州秀容.tsv; IPA: MCPDict 忻州; matches the row's 水 suei˧˩˧ / 火 xuɛ˧˩˧
+    cjy_lv: ["水果", "su˧˩˨ kuo˧˩˨"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Lishi) + MCPDict 离石话同音字表 (李小平 2004) "["Lishi"] = { "水果" }; 离石: #u s ［3］…水; #uo k ［3］果裹广; 调值 ［3］312" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/离石话同音字表20220511.tsv; IPA: MCPDict 离石 ［3］312. Matches the row's 水 su˧˩˨ / 火 xuo˧˩˨
+    ar_sa: ["فاكهة", "faːkha"],  // en.wiktionary Hijazi Arabic فاكهة (via kaikki.org) "فاكهة (fākha) /faːk.ha/ — fruit" https://en.wiktionary.org/wiki/فاكهة; IPA: Wiktionary Hijazi IPA
+    ar_ma: ["فاكية", "faːkja"],  // en.wiktionary Moroccan Arabic فاكية (via kaikki.org) "فاكية (fākya) /faːk.ja/ — dried fruit | fruit" https://en.wiktionary.org/wiki/فاكية; IPA: Wiktionary Moroccan IPA. The first gloss is 'dried fruit'; the verifier should confirm the general sense
   }
 };

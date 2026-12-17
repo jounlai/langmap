@@ -672,6 +672,11 @@ WORDS.who = {
     de_lut: "kwis",
     fr_class: "kwis",
     pal: "kwis",
+    kl: "plain",
+    aii: "mann",
+    yue_ts: "shui",
+    yue_nn: "plain",
+    xag: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1310,5 +1315,10 @@ WORDS.who = {
     de_lut: ["wer", "veːr"],  // Luther, Das Newe Testament Deutzsch (1522), Lk 5:21, 8:25, de.wikisource "vnd sprachen, wer ist der, das er Gottis lesterung redet? ... Wer ist diser? denn er gepeut dem wind" https://de.wikisource.org/wiki/Das_Newe_Testament_Deutzsch/Lk; IPA: row-regular ENHG reading (w = /v/ as row Wasser ˈvasːər)
     fr_class: ["qui", "ki"],  // Nicot, Thresor de la langue françoyse (1606), via ARTFL/DVLF "Qui, com. gen. Quis, interrogatiue, et qui relatiue. ... Qui est cet homme" https://dvlf.uchicago.edu/mot/qui; IPA: row-regular (qu = /k/)
     pal: ["𐭪𐭩", "keː"],  // ru.wiktionary Pahlavi 'kē — кто' (wiktextract dump) "kē — кто (pron)" https://ru.wiktionary.org/wiki/kē; IPA: transcription kē; phonetic spelling ky in row letters (heterogram MNW not used, as row uses phonetic spellings)
+    kl: ["kina", "kina"],  // en.wiktionary 'kina' (Greenlandic), citing Bjørnum, Grønlandsk grammatik (2003) p.25-26 "(Nuuk) IPA(key): /kina/, [kɪ.na] ... Pronoun kina — who" https://en.wiktionary.org/wiki/kina; IPA: Wiktionary phonemic IPA /kina/
+    aii: ["ܡܲܢ", "man"],  // en.wiktionary 'ܡܢ' Assyrian Neo-Aramaic, Etymology 2 "Alternative forms ܡܲܢܲܘ (mannaw), ܡܵܢܝܼ (mānī). (Standard) IPA(key): [man.] Pronoun ܡ̇ܢ or ܡܲܢ • (man) m or f (interrogatively) who? which?" https://en.wiktionary.org/wiki/ܡܢ; IPA: Wiktionary Standard IPA [man]
+    yue_ts: ["阿谁", "ʔa˧˧ sui˨˨"],  // en.wiktionary 阿誰 zh-pron (Taishanese, Taicheng) + dial-syn 誰 (Taishan 阿誰) "(Taishanese, Taicheng) Sinological IPA /a³³ sui²²⁻²²⁵/; dial-syn Taishan 阿誰" https://en.wiktionary.org/wiki/阿誰; IPA: Wiktionary Taicheng IPA, citation tone (changed tone 225 not written) [verifier: Wiktionary 阿誰 Taicheng /a³³ sui²²⁻²²⁵/ ('who', Cantonese), and dial-syn 誰 has Taishan 阿誰. The word is confirmed, but the row writes the zero-initial 阿 with a gl]
+    yue_nn: ["边个", "pin˥˥ kɔ˧˧"],  // Wiktionary dial-syn 誰 (Cantonese, Nanning 邊個) + MCPDict 南寧白話單字讀音表 "dial-syn: Nanning 邊個; MCPDict 南寧白話: 邊 pin55 旁邊，邊緣; 個 kɔ33 一個，個人" https://en.wiktionary.org/wiki/誰; IPA: MCPDict Nanning Cantonese readings
+    xag: ["hašu", "haʃu"],  // Gippert & Schulze, 'The Language of the Caucasian Albanians', in Gippert & Dum-Tragut (eds.), Caucasian Albania: An International Handbook (De Gruyter 2023, open access), §3.3.4 "The two referential interrogative pronouns are ha-š(ow) 'who' (erg. ha-še; probably < ha- + išow / iše 'man') and ya 'what' ... ha-šow 'who' (< *ha-išow 'what a man'?) ~ [Udi] šu 'id.'" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Gippert's transliteration with ow = /u/, š = /ʃ/; the row writes ow as u (e.g. eat=uk- from owk-esown, fish šu /ʃu)
   }
 };

@@ -674,6 +674,9 @@ WORDS.meat = {
     en_em: "flaiski",
     el_kath: "plain",
     ojp: "plain",
+    crs: "vivenda",
+    ban: "plain",
+    zh_lz: "rou",
   },
   family2: {
     tl: "caro",
@@ -1328,5 +1331,8 @@ WORDS.meat = {
     en_em: ["flesh", "flɛʃ"],  // King James Bible 1611, Exodus 16:8 (Project Gutenberg #10) "when the LORD shall give you in the evening flesh to eat" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row convention short e = ɛ (head hɛd); in this period 'meat' still meant food in general, 'flesh' the animal food
     el_kath: ["κρέας", "ˈkreas"],  // LSJ via Logeion "κρέας, τό, Dor. κρῆς … gen. κρεῶν Od. 15.98" https://logeion.uchicago.edu/κρέας; IPA: Modern reading
     ojp: ["宍", "sisi"],  // Gakken Zen'yaku Kogo Jiten (Weblio古語辞典) しし【肉・宍】; Man'yōshū 16.3885 "しし 【肉・宍】 名詞 にく。; MYS 3885: 吾が肉(しし)は 御膾(みなます)栄やし" https://kobun.weblio.jp/content/しし; IPA: Kana reading しし, OJ s as in row samples
+    crs: ["lavyann", "lavjãn"],  // WOLD Seychelles Creole (lexibank/wold forms.csv) 'the meat' "crs | the meat | lavyann | l a v j ã n | 5. no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments l a v j ã n (the row already cites WOLD for lour luː, riye ɣie)
+    ban: ["be", "be"],  // en.wiktionary bé (Balinese), ref. Kamus Bali–Indonesia (KBB) "bé (ᬩᬾ) # fish # meat, fish, tofu, egg (everything that is eaten with rice except vegetables); be: alt sp of bé" https://en.wiktionary.org/wiki/bé; IPA: Same spelling/IPA as the row's fish cell be /be/; genuine polysemy fish/meat stated by the source
+    zh_lz: ["肉", "ʐəu˩˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) + en.wiktionary 肉 Dialectal data (Lanzhou /ʐou¹³/) "MCPDict 蘭州: ʐ əu 去聲 肉" https://en.wiktionary.org/wiki/肉; IPA: MCPDict ʐəu 去聲 (row 去聲 ˩˧, 大 ta˩˧); dialectal data tone 13
   }
 };

@@ -587,6 +587,27 @@ WORDS.see = {
     es_sgl: "weyd",
     fr_class: "weyd",
     qwc: "plain",
+    hil: "kita",
+    bik: "plain",
+    ar_lev: "shaf",
+    el_koi: "plain",
+    kl: "plain",
+    av: "plain",
+    zh_xa: "plain",
+    zh_sc: "plain",
+    zh_nj: "plain",
+    zh_jn: "plain",
+    zh_wh: "plain",
+    zh_hf: "plain",
+    wuu_hz: "plain",
+    wuu_nb: "plain",
+    wuu_jh: "plain",
+    yue_nn: "plain",
+    yue_ts: "plain",
+    nan_hai: "plain",
+    ar_jo: "shaf",
+    ar_ps: "shaf",
+    ar_tn: "shaf",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1153,5 +1174,26 @@ WORDS.see = {
     es_sgl: ["ver", "beɾ"],  // Cervantes, Don Quijote I (1605) "¿Queréis ver si es verdad lo que digo?" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular: b/v merged, initial b as in beuer beˈβeɾ
     fr_class: ["voir", "vweːr"],  // La Fontaine, Fables (1668), préface "que de voir ainsi croître une jeune plante" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular oi + r = weːr as in noir nweːr, boire bweːr
     qwc: ["rikuy", "ɾikuj"],  // González Holguín, Vocabulario de la lengua general de todo el Peru llamada lengua Qquichua (1607/1608), archive.org "Ricuni. Ver mirar aduertir. … Ver. Ricuni ccahuani." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín 1sg Ricuni → infinitive rikuy in row normalisation (mikhuy mikʰuj)
+    hil: ["kita", "ˈkitaʔ"],  // Kaufmann, Visayan-English Dictionary (1934), via bohol.ph; English Wiktionary kita (Hiligaynon, Etymology 2) "kítà, To see, behold, discern, perceive, descry, sight, make out ... (cf. tán-aw, túluk)" https://bohol.ph/kved.php?sw=kita; IPA: Kaufmann's accents: stress on the first syllable, and the final grave accent marks a glottal stop. The row uses a bare root (kaon, inom)
+    bik: ["hiling", "hiˈliŋ"],  // English Wiktionary hiling (Central Bikol) "Verb {{bcl-verb|hilíng}} # to look, to see" https://en.wiktionary.org/wiki/hiling; IPA: Stress mark hilíng and bcl-IPA from the source; ng = /ŋ/. The row uses a bare root (kakan /kaˈkan/)
+    ar_lev: ["يشوف", "jʃuːf"],  // en.wiktionary South Levantine Arabic شاف (via kaikki.org) "شاف (šāf) /ʃaːf/ [ʃæːf] — to see; present بشوف (bišūf)" https://en.wiktionary.org/wiki/شاف; IPA: Wiktionary ajp present بشوف bišūf without the indicative b-, giving the bare imperfect the row uses (ياكل/يشرب). Same form as ar_lb يشوف jʃuːf
+    el_koi: ["βλέπειν", "ˈblepin"],  // English Wiktionary βλέπω (Ancient Greek), New Testament quote Matthew 7:3 "# to see #* NT MAT 7:3 τί δὲ βλέπεις τὸ κάρφος τὸ ἐν τῷ ὀφθαλμῷ τοῦ ἀδελφοῦ σου" https://en.wiktionary.org/wiki/βλέπω; IPA: Infinitive, as the row uses (ἐσθίειν esˈtʰiin, πίνειν ˈpinin). Row conventions: ει → i, β → b (βροντή bronˈte̝). Stress follows the accent
+    kl: ["takuvoq", "takuvoq"],  // English Wiktionary takuaa (Greenlandic), with its quote from the Greenlandic Harry Potter translation (Hammeken 2002) "{{kl-verb|takuvoq}} # (transitive) see, notice — 'ukiorpassuarni takusimanngisaa' (hadn't seen each other for several years)" https://en.wiktionary.org/wiki/takuaa; IPA: Regular Greenlandic spelling as in the row (nerivoq /neʁivoq/). The row uses the intransitive -voq form, which this is
+    av: ["бихьизе", "bixize"],  // Russian Wiktionary бихьизе (Avar) "= {{-av-}} = ... ==== Значение ==== # видеть" IPA: Regular Avar Cyrillic: хь = /x/. The row uses the -зе infinitive (кваназе /kʷanaze/), which this is
+    zh_xa: ["看", "kʰã˥˥"],  // en.wiktionary Module:dialect synonyms/zh/看 (Xi'an) + Wiktionary 看 zh-pron (Xi'an) "["Xi'an"] = { "看" }; 看 Mandarin Xi'an Sinological-IPA /kʰã⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/看; IPA: Wiktionary Xi'an Sinological IPA; 55 written ˥˥ as in the row's 大 ta˥˥
+    zh_sc: ["看", "kʰan˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/看 (Chengdu) + Wiktionary 看 zh-pron (Chengdu) "["Chengdu"] = { "看", "𧢭" }; 看 Chengdu Sinological-IPA /kʰan²¹³/" https://en.wiktionary.org/wiki/看; IPA: Wiktionary Chengdu IPA; 213 as in the row's 大 ta˨˩˧
+    zh_nj: ["看", "kʰã˦"],  // en.wiktionary Module:dialect synonyms/zh/看 (Nanjing) + Wiktionary 看 zh-pron (Nanjing) + MCPDict 南京總合 "["Nanjing"] = { "看", "瞧" }; 看 Nanjing /kʰã⁴⁴/; MCPDict 南京 kʰ ④看瞰…" https://en.wiktionary.org/wiki/看; IPA: Wiktionary Nanjing IPA. The row writes 44 as ˦ (大 ta˦)
+    zh_jn: ["看", "kʰã˨˩"],  // en.wiktionary Module:dialect synonyms/zh/看 (Jinan) + MCPDict 济南.tsv "["Jinan"] = { "看" }; MCPDict 济南: kʰã 去聲21 瞰, 看" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/济南.tsv; IPA: MCPDict 济南 (去聲21 = ˨˩, as in the row's 大 ta˨˩)
+    zh_wh: ["看", "kʰan˧˥"],  // en.wiktionary Module:dialect synonyms/zh/看 (Wuhan) + MCPDict 武汉.tsv "["Wuhan"] = { "看", "睄", "瞄" }; MCPDict 武汉: 看 kʰ an 35 去 看見" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/武汉.tsv; IPA: MCPDict 武汉 (去 35, as in the row's 大 ta˧˥)
+    zh_hf: ["看", "kʰɐ̃˥˩"],  // en.wiktionary Module:dialect synonyms/zh/看 (Hefei) + MCPDict 合肥11.18.tsv "["Hefei"] = { "看", "望" }; MCPDict 合肥 #ɐ̃ kʰ ⑤…看｛~見｝ (調值 ⑤51)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/合肥11.18.tsv; IPA: MCPDict 合肥, 'see' reading ⑤51 (row: 大 ta˥˩, 蓝 lɐ̃˦˥)
+    wuu_hz: ["看", "kʰᴇ̃˦˦˥"],  // en.wiktionary Module:dialect synonyms/zh/看 (Hangzhou) + Wiktionary 看 (Hangzhou /kʰẽ̞⁴⁵/) + MCPDict 杭州.tsv (#ᴇ̃ kʰ [5]看) "["Hangzhou"] = { "看" }; 看 Wu Northern Hangzhou /kʰẽ̞⁴⁵/; MCPDict 杭州 kʰ ᴇ̃ [5]" https://en.wiktionary.org/wiki/看; IPA: Wiktionary Hangzhou 去聲 45. Vowel written ᴇ̃ as in the row's 蓝 lᴇ̃˨˩˧ and 干杯 kᴇ̃˧˧ [verifier: The word and its segments are confirmed (Wiktionary Hangzhou /kʰẽ̞⁴⁵/, MCPDict kʰᴇ̃ [5]). The row writes the 陰去 tone as ˦˦˥ in every cell (鲎 hei˦˦˥, 屁 pʰi˦˦˥, 爱]
+    wuu_nb: ["看", "kʰe˥˥"],  // en.wiktionary Module:dialect synonyms/zh/看 (Ningbo) + Wiktionary 看 zh-pron (Wu, Ningbo) + MCPDict 宁波江北.tsv "["Ningbo"] = { "看", "相" }; 看 Wu Northern Ningbo /kʰi⁵⁵/, /kʰe⁵⁵/; MCPDict 宁波江北 kʰ e 44 看" https://en.wiktionary.org/wiki/看; IPA: Wiktionary Ningbo 55 (the row writes Wiktionary values, e.g. 黑 hɐʔ˥˥). Vowel e follows the reading shared by Wiktionary and MCPDict. Verifier: Wiktionary also lists kʰi⁵⁵
+    wuu_jh: ["望", "moŋ˩˦"],  // en.wiktionary Module:dialect synonyms/zh/看 (Jinhua) + MCPDict 金华2026-9-27.tsv "["Jinhua"] = { "望" }; MCPDict 金华: m oŋ [6] 望 1～見" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/金华2026-9-27.tsv; IPA: MCPDict 金华 colloquial reading (as in 望見). [6] = ˩˦ as in the row's 大 duɤ˩˦
+    yue_nn: ["睇", "tʰɐi˧˥"],  // en.wiktionary Module:dialect synonyms/zh/看 (Nanning) + MCPDict 南寧白話單字讀音表 "["Nanning"] = { "睇" }; MCPDict 南寧白話: 睇 tʰɐi35 tai2 看" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/南寧白話單字讀音表(總表).tsv; IPA: MCPDict 南寧白話 (35 as in the row's 水 ʃui˧˥)
+    yue_ts: ["睇", "hai˥˥"],  // en.wiktionary Module:dialect synonyms/zh/看 (Taishan) + Wiktionary 睇 zh-pron (Taishanese, Taicheng) "["Taishan"] = { "睇", "望" }; 睇 Cantonese Taishanese Taicheng /hai⁵⁵/" https://en.wiktionary.org/wiki/睇; IPA: Wiktionary Taishanese IPA (55 as in the row's 水 sui˥˥)
+    nan_hai: ["望", "mo˨˧"],  // en.wiktionary Module:dialect synonyms/zh/看 (Haikou) + MCPDict 海口2026-12-14.tsv "["Haikou"] = { "望", "䁐" }, --望 = mɔ24; MCPDict 海口: 望 mo1 白，～書" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/海口2026-12-14.tsv; IPA: MCPDict 海口 colloquial reading. Tone 1 = ˨˧ as in the row's 灰 hu˨˧ (MCPDict hu1). The Wiktionary note writes the vowel mɔ; MCPDict's o is followed because the row uses MCPDict
+    ar_jo: ["شاف", "ʃaːf"],  // en.wiktionary South Levantine Arabic شاف (via kaikki.org) "شاف (šāf) /ʃaːf/ [ʃæːf] — to see | to consider" https://en.wiktionary.org/wiki/شاف; IPA: Wiktionary ajp phonemic IPA. Perfect citation form, as in the row's عرف ˈʕirif and أكل
+    ar_ps: ["يشوف", "jʃuːf"],  // en.wiktionary South Levantine Arabic شاف (via kaikki.org) "شاف (šāf) /ʃaːf/ — to see; present بشوف (bišūf)" https://en.wiktionary.org/wiki/شاف; IPA: Bare imperfect, as the row's يعرف ˈjiʕrif (from biʕrif) and يعضّ jʕodˤdˤ
+    ar_tn: ["يشوف", "jʃuːf"],  // en.wiktionary Tunisian Arabic شاف (via kaikki.org) "شاف (šēf) [ʃe̞ːf] — to see, to look; non-past 3sg m يشُوف" https://en.wiktionary.org/wiki/شاف; IPA: Wiktionary conjugation gives vocalised يشُوف. Read with the regular ـُو = uː, as the row's imperfects ياكل jeːkəl / يشرب joʃrəb
   }
 };

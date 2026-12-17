@@ -610,6 +610,8 @@ WORDS.ash = {
     fr_class: "cinis",
     de_lut: "asko",
     es_sgl: "cinis",
+    izh: "tuhka",
+    hil: "qabu",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1195,5 +1197,7 @@ WORDS.ash = {
     fr_class: ["cendre", "sɑ̃dr"],  // Nicot, Thresor de la langue françoyse 1606; Dictionnaire de l'Académie française 1694 (ARTFL) "Nicot 1606: "Cendre, Cinis. Cendre esteincte, Fauilla."" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: en = /ɑ̃/ (vent /vɑ̃/), final -dre /dr/ (cf. vendredy, arbre /aːrbr/)
     de_lut: ["Asche", "ˈaʃə"],  // Grimm, Deutsches Wörterbuch s.v. Asche (DWDS ¹DWB), citing Luther "Luther 3, 389: "und wollen schlecht gottes haus zu boden und zu aschen haben."" https://www.dwds.de/wb/dwb/Asche; IPA: row-regular ENHG: sch = /ʃ/ (Fisch /fɪʃ/), final -e = /ə/ (Sonne /ˈzɔnə/)
     es_sgl: ["ceniza", "tseˈnidza"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. CENIZA (archive.org OCR) "CENIZA; propiamente es el polvo menudo que queda de la materia que ha consumido el fuego" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: c(e) = /ts/ (cinco /ˈtsinko/), z = /dz/ (nariz /naˈɾidz/)
+    izh: ["tuhka", "ˈtuhkɑ"],  // en.wiktionary tuhka (Ingrian), refs Nirvi 1971 p.605, Laanest 1997 p.203 "(Soikkola) IPA /ˈtuhkɑ/; Noun tuhka: ash" https://en.wiktionary.org/wiki/tuhka; IPA: phonemic IPA stated
+    hil: ["abó", "ʔaˈbo"],  // en.wiktionary abo (Hiligaynon), noun abó "Etymology 1 from Proto-Philippine *qabu; Noun abó: ash" https://en.wiktionary.org/wiki/abo; IPA: stress shown by the accent; initial glottal stop as in row ʔiˈtom, ʔaˈsul
   }
 };

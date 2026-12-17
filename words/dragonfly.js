@@ -572,6 +572,7 @@ WORDS.dragonfly = {
     ki: "plain",
     zh_zz: "dingding",
     zh_jh: "qingting",
+    ar_sa: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1099,5 +1100,6 @@ WORDS.dragonfly = {
     ki: ["mũnjũri", "moɲdʒoːɾi"],  // T. G. Benson, Kikuyu-English Dictionary (1964), archive.org kikuyu-english-dictionary-tg-benson "mũnjũri [mũnjũũri] / (w.k.) mũnjũni [mũnjũũni] mi-, n. (3/4), dragonfly (great numbers said to be a sign of coming rains)" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Benson's bracketed pronunciation mũnjũũri; row conventions ũ = o (maitũ maito), nj like nd/ng as prenasalised (ndege ndɛɣɛ, ngamĩra ŋɡameɾa), r = ɾ
     zh_zz: ["虰虰", "tiŋ˨˦ tiŋ˨˦"],  // en.wiktionary 蜻蜓, Dialectal synonyms table (Central Plains Mandarin, Zhengzhou) "Central Plains Mandarin ... Zhengzhou 虰虰, 麥虰虰" https://en.wiktionary.org/wiki/蜻蜓; IPA: 虰 is read like 丁 (Mandarin dīng, yinping); Zhengzhou yinping ˨˦ and -iŋ as the row's 星星 ɕiŋ˨˦, 飞 fi˨˦; citation tone on both syllables as in zh_wh 虰虰
     zh_jh: ["蜻蜓", "tɕʰiŋ˧˩ tʰiŋ˩˧"],  // en.wiktionary 蜻蜓, Dialectal synonyms table (Jianghuai Mandarin, Nanjing) "Jianghuai Mandarin Nanjing 蜻蜻, 蜻蜓" https://en.wiktionary.org/wiki/蜻蜓; IPA: Row's Nanjing reading point: yinping ˧˩ and -iŋ as 星 ɕiŋ˧˩, tɕʰ as 期 tɕʰi˧˩; yangping ˩˧ as 流 liəu˩˧, 全 tɕʰyen˩˧
+    ar_sa: ["يعسوب", "jaʕˈsuːb"],  // en.wiktionary Hijazi Arabic يعسوب (via kaikki.org) "يعسوب (yaʕsūb) /jaʕˈsuːb/ — dragonfly" https://en.wiktionary.org/wiki/يعسوب; IPA: Wiktionary Hijazi IPA
   },
 };

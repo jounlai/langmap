@@ -172,6 +172,9 @@ WORDS.usbstick = {
     es_pr: "memory",
     es_uy: "memory",
     el: "stick",
+    lb: "stick",
+    lv: "flash",
+    gd: "stick",
   },
   routes: {
     stick: {"color":"#2563eb","emoji":"🪵","en":"a stick (USB-Stick, muistitikku, minnepinne)","ja":"棒 (USB-Stick, muistitikku, minnepinne)","ko":"막대 (USB-Stick, muistitikku, minnepinne)","zh":"棒 (USB-Stick, muistitikku, minnepinne)","yue":"棒 (USB-Stick, muistitikku, minnepinne)","vi":"cái que (USB-Stick, muistitikku, minnepinne)","th":"แท่ง (USB-Stick, muistitikku, minnepinne)","id":"batang (USB-Stick, muistitikku, minnepinne)","hi":"छड़ी (USB-Stick, muistitikku, minnepinne)","de":"ein Stab (USB-Stick, muistitikku, minnepinne)","fr":"un bâton (USB-Stick, muistitikku, minnepinne)","it":"un bastoncino (USB-Stick, muistitikku, minnepinne)","es":"un palo (USB-Stick, muistitikku, minnepinne)","pt":"um bastão (USB-Stick, muistitikku, minnepinne)","ru":"палочка (USB-Stick, muistitikku, minnepinne)","uk":"паличка (USB-Stick, muistitikku, minnepinne)","ar":"عصا (USB-Stick, muistitikku, minnepinne)","he":"מקל (USB-Stick, muistitikku, minnepinne)","sw":"fimbo (USB-Stick, muistitikku, minnepinne)"},
@@ -283,5 +286,8 @@ WORDS.usbstick = {
     es_pr: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label; synonyms lápiz de memoria, lápiz USB, pendrive) and first in the 'USB flash drive' translation table; memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name, as in the es_mx/es_ar rows — no country-specific source found, so colloquial pendrive is not given
     es_uy: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish memoria USB 'flash drive, pen drive' (no regional label; synonyms lápiz de memoria, lápiz USB, pendrive) and first in the 'USB flash drive' translation table; memoria /meˈmoɾja/, USB /u ˌese ˈbe/ [u ˌe.se ˈβ̞e]; the general Spanish name, as in the es_mx/es_ar rows — no country-specific source found, so colloquial pendrive is not given
     el: ["στικάκι", "stiˈkaci"],  // Greek Wiktionary (el.wiktionary) 'στικάκι' "στικάκι — μικρό στικ; (πληροφορική) μεταφερόμενη κάρτα μνήμης χωρίς μηχανικά μέρη για την αποθήκευση υπολογιστικών πληροφοριών" https://el.wiktionary.org/wiki/στικάκι; IPA: Greek orthography with the written stress; κ before ι is palatal [c], as the row writes palatals (φωτιά /foˈtça/)
+    lb: ["USB-Stick", "uːæsˈbeːstik"],  // Lëtzebuerger Online Dictionnaire (LOD), entry USBSTICK1 "lemma: USB-Stick, SUBST+M, ipa: uːæsbˈeːstik, pl. USB-Sticken" https://lod.lu/artikel/USBSTICK1; IPA: LOD IPA. LOD puts the stress mark before the vowel; here it is moved to the start of the syllable (ˈbeː), the row's style
+    lv: ["zibatmiņa", "ˈzibatmiɲa"],  // Tēzaurs.lv zibatmiņa (with korpuss.lv examples) "zibatmiņa — joma: informātika … 'Nevajag datus sev pārsūtīt uz e-pastu vai nēsāt līdzi zibatmiņas.'" https://tezaurs.lv/zibatmiņa; IPA: Regular Latvian spelling with initial stress; ņ=ɲ as the row writes tauriņš /ˈtauriɲʃ/
+    gd: ["bioran-cuimhne", "piɾan kʰɯ̃ĩɲə"],  // Am Faclair Beag (faclair.com): bioran-cuimhne; bioran; cuimhne "bioran-cuimhne fir. gin. -ain-chuimhne, iol. -an-cuimhne memory stick; bioran /biran/ … staff, pointed stick; cuimhne /kɯ̃ĩNʲə/ … memory" https://www.faclair.com/?txtSearch=memory+stick; IPA: AFB's own phonemic forms for both parts (bioran /biran/, cuimhne /kɯ̃ĩNʲə/), converted to the row's IPA: AFB b → p as in beag /pek/, initial c → kʰ as in craiceann /ˈkʰɾaʰkən̪ˠ/, Nʲ → ɲ. This is the least certain cell.
   },
 };

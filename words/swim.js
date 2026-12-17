@@ -467,6 +467,12 @@ WORDS.swim = {
     de_lut: "swimman",
     zh_tang: "you",
     zh_wenyan_edu: "you",
+    jbo: "plain",
+    myv: "uje",
+    vec: "sneh",
+    zh_wh: "you",
+    yue_dg: "you",
+    zh_db: "you",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -895,5 +901,11 @@ WORDS.swim = {
     de_lut: ["schwimmen", "ˈʃvɪmən"],  // Luther Bible 1545, Hesekiel 47:5 "Denn das Wasser war zu hoch / das man drüber schwimmen muste" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hesekiel/47/; IPA: row-regular: sch /ʃ/ (Schnee /ʃneː/), w /v/ (Wasser /ˈvasːər/), -en /ən/
     zh_tang: ["游", "juw"],  // en.wiktionary 游 (Middle Chinese section; Baxter–Sagart gloss 'float, swim') "游 to swim ... Middle Chinese ‹ yuw › ... English float, swim; Pulleyblank /juw/" https://en.wiktionary.org/wiki/游; IPA: Wiktionary Pulleyblank /juw/, row style (流 luw)
     zh_wenyan_edu: ["游", "jɐu˨˩"],  // en.wiktionary 游 (to swim; Cantonese Jyutping jau4) "游 to swim ... Old Chinese /*[N-]ru/ English float, swim; Jyutping: jau4" https://en.wiktionary.org/wiki/游; IPA: Jyutping jau4 → /jɐu˨˩/ in row style (猴 hɐu˨˩)
+    jbo: ["limna", "ˈlimna"],  // jbovlaste (official gismu list) limna "limna: x1 (agent) swims in fluid x2. gloss words: swim" https://jbovlaste.lojban.org/dict/limna; IPA: regular Lojban orthography, penultimate stress (row citka ˈʃitka)
+    myv: ["уемс", "ujems"],  // en.wiktionary уемс (Erzya), ref. ERSA ujuma, Uralonet 1088 "From Proto-Mordvinic *ujəms. Verb: to swim, to float" IPA: regular Erzya Cyrillic, unstressed transcription as row (ярсамс jarsams)
+    vec: ["noar", "noˈar"],  // en.wiktionary noar (Venetan) "noar (alt. nuar, nodar), from Latin natāre: (intransitive) to swim" https://en.wiktionary.org/wiki/noar; IPA: regular Venetian orthography, infinitive stressed on -ar as in row magnàr maˈɲar
+    zh_wh: ["游水", "iou˨˩˧ suei˦˨"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Southwestern Mandarin, Wuhan) "["Wuhan"] = { "游泳", "游水", "泅水", "玩水" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: Row-regular: 游 is an exact homophone of 油 (以母 尤韵 平), which the row writes iou˨˩˧ (巴得油 butter); 水 suei˦˨ is the row's own water cell
+    yue_dg: ["游水", "jau˧˩ ʃɵ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Cantonese, Dongguan) "["Dongguan"] = { "游水" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: Row-regular: 游 is a homophone of 油, and the row writes 牛油 ŋau˧˩ jau˧˩ (butter); 水 ʃɵ˧˥ is the row's water cell
+    zh_db: ["游泳", "joʊ̯˨˦ jʊŋ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Northeastern Mandarin, Harbin) + 游泳 zh-pron "["Harbin"] = { "游泳", "洑水" }; 游泳 Mandarin Sinological IPA /joʊ̯³⁵ jʊŋ²¹⁴/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: Wiktionary Mandarin IPA (the row follows Standard Mandarin readings: 喉结 xoʊ̯˨˦, 中国 tʂʊŋ˦ kwo˨˩˧); 35→˨˦, 214→˨˩˧ as in the row
   }
 };

@@ -749,6 +749,7 @@ WORDS.wednesday = {
     vai: "count",
     en_ng: "god",
     en_ph: "god",
+    prs: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"🐦‍⬛","en":"Woden's day (Wednesday, woensdag, onsdag)","ja":"ウォーデンの日（Wednesday, woensdag, onsdag）","ko":"보탄의 날 (Wednesday, woensdag, onsdag)","zh":"沃登之日（Wednesday、woensdag、onsdag）","yue":"沃登嘅日（Wednesday、woensdag、onsdag）","vi":"ngày của thần Woden (Wednesday, woensdag, onsdag)","th":"วันของเทพโวเดน (Wednesday, woensdag, onsdag)","id":"hari Dewa Woden (Wednesday, woensdag, onsdag)","hi":"वोडेन का दिन (Wednesday, woensdag, onsdag)","de":"Wodans Tag (Wednesday, woensdag, onsdag)","fr":"jour de Wotan (Wednesday, woensdag, onsdag)","it":"giorno di Wotan (Wednesday, woensdag, onsdag)","es":"día de Wotan (Wednesday, woensdag, onsdag)","pt":"dia de Wotan (Wednesday, woensdag, onsdag)","ru":"день Вотана (Wednesday, woensdag, onsdag)","uk":"день Вотана (Wednesday, woensdag, onsdag)","ar":"يوم وودن (Wednesday, woensdag, onsdag)","he":"יומו של וודן (Wednesday, woensdag, onsdag)","sw":"siku ya Woden (Wednesday, woensdag, onsdag)"},
@@ -1436,5 +1437,6 @@ WORDS.wednesday = {
     vai: ["ꕉꕞꕒ", "alaɓa"],  // CLDR common/main/vai.xml (+ vai_Latn.xml) https://github.com/unicode-org/cldr/blob/main/common/main/vai.xml; en.wiktiona.
     en_ng: ["Wednesday", "ˈwɛnzdeː"],  // From Old English wōdnesdæġ, 'Woden's day' (Wiktionary, /ˈwɛnz.deɪ/). Same word as standard English; IPA from the row's own cells (Monday ˈmɔndeː, Friday ˈfɹaɪdeː).
     en_ph: ["Wednesday", "ˈwɛnzdeɪ"],  // From Old English wōdnesdæġ, 'Woden's day' (Wiktionary, GA /ˈwɛnz.deɪ/). Same word as standard English; IPA from the row's own cells (Monday ˈmʌndeɪ, Friday ˈfɹaɪdeɪ).
+    prs: ["چهارشنبه", "tʃahɑːɾʃamˈbeː"],  // en.wiktionary چهارشنبه (Persian, fa-IPA dari=čahāršan`bē) "(Dari, formal) IPA [t͡ʃʰä.ɦɑːɾ.ʃäm.béː]; Dari reading čahāršanbē; Noun: Wednesday" https://en.wiktionary.org/wiki/چهارشنبه; IPA: Dari IPA stated, in the row's notation (سه‌شنبه seːʃamˈbeː) [verifier: Confirmed: Dari reading čahāršanbē, 'Wednesday'. The prs row writes ā as ɑː (آب ɑːb, باران bɑːˈɾɑːn), so the drafted 'aː' changes to ɑː, giving tʃahɑːɾʃamˈbeː. ]
   },
 };

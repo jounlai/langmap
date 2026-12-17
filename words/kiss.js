@@ -639,6 +639,10 @@ WORDS.kiss = {
     zh_cd: "mouth",
     sco: "sound",
     bzg: "plain",
+    zh_sc: "mouth",
+    zh_jn: "mouth",
+    zh_hf: "mouth",
+    wuu_sz: "smell",
   },
 
   routes: {
@@ -659,6 +663,10 @@ WORDS.kiss = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        wuu_sz: "plain",
+        zh_hf: "plain",
+        zh_jn: "plain",
+        zh_sc: "plain",
         bzg: "plain",
         sco: "kus",
         zh_cd: "plain",
@@ -1788,5 +1796,9 @@ WORDS.kiss = {
     zh_cd: ["亲嘴", "tɕʰin˥˥ tsuei˥˧"],  // Wiktionary 親嘴 (Chengdu Sichuanese) "親嘴 to kiss (on the lips) (colloquial); Chengdu qin1 zui3 /t͡ɕʰin⁵⁵ t͡suei⁵³/"; IPA: Wiktionary Chengdu IPA
     sco: ["kiss", "kɪs"],  // Dictionaries of the Scots Language, SND 'KISS, verb 2; noun'; DOST 'kis' "KISS, verb 2; noun. Scots usages … 'it being the general rule that every lad should kiss his partner' (Moray 1836)" https://dsl.ac.uk/entry/snd/kiss_v2_n; IPA: Row's short i = /ɪ/ (spit /spɪt/, drink /drɪŋk/)
     bzg: ["babassos", "babasːos"],  // Happart, Favorlang vocabulary (1650), tr. Medhurst 1840, reprinted in W. Campbell, The Articles of Christian Instruction in Favorlang-Formosan (1896) "passos, pi, pa, bassosa, bassosan, binassosan, inobassosan, to kiss ; pabassos, ... ; babassos, a kiss, nom. (also the nouns list: 'babassoes, a kiss ; fr. pabassoes')" https://archive.org/details/cu31924026424675; IPA: Row orthography rule: double consonant = long (sassi /sasːi/, tarran /tarːan/), o = /o/. Took the main-dictionary spelling babassos rather than the 'oe' spelling in the nouns list.
+    zh_sc: ["亲嘴", "tɕʰin˥ tsuei˥˧"],  // en.wiktionary 親嘴 (Sichuanese) + dial-syn 接吻 (Chengdu 親嘴) "(Chengdu) Sichuanese Pinyin: qin1 zui3 ... Sinological IPA: /t͡ɕʰin⁵⁵ t͡suei⁵³/" https://en.wiktionary.org/wiki/親嘴; IPA: Wiktionary Sichuanese IPA; row writes 55 as ˥ (妈妈 ma˥ ma˥)
+    zh_jn: ["亲嘴", "tɕʰiɪ̃˨˩˧ tsuei˥˥"],  // en.wiktionary 接吻 dial-syn (Jinan 親嘴) + MCPDict 济南 + 嘴 Dialectal data "Jilu Mandarin | Jinan | 親嘴; MCPDict 济南 ʨʰiɪ̃ 陰平213 親; 嘴 Jinan /t͡suei⁵⁵/" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict 親 213 + dialectal data 嘴 55
+    zh_hf: ["疼嘴", "tʰən˦˥ tse˨˦"],  // en.wiktionary 接吻 dial-syn (Hefei 疼嘴) + MCPDict 合肥 #ən tʰ ②疼 + 嘴 Dialectal data Hefei /t͡se²⁴/ "Hefei | 疼嘴; MCPDict 合肥 #ən tʰ ②屯臀豚騰疼; 調值 ②55; 嘴 Hefei /t͡se²⁴/" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict 疼 tone ②=55; dialectal data 嘴 /tse²⁴/ (row 嘴 tse˨˦) [verifier: Word and segments confirmed, but the tone letter is wrong for this row. The row writes 陽平 (tone ②) as ˦˥ every time (黄 xuɑ̃˦˥, 猴 xɤɯ˦˥, 牙 jia˦˥, 王 uɑ̃˦˥), so ˥˥]
+    wuu_sz: ["香面孔", "ɕiã˦˦ mi˨˧˩ kʰoŋ˥˩"],  // en.wiktionary 接吻 dial-syn (Suzhou 香鼻頭, 香面孔) + MCPDict 蘇州 "Suzhou | 香鼻頭, 香面孔; MCPDict 蘇州: 香 ɕ iã 1; 面 m i 6; 孔 kʰ oŋ 3" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict segments; tones by row mapping 1=˦˦ (金), 6=˨˧˩ (冷/大), 3=˥˩ (子)
   },
 };

@@ -637,6 +637,25 @@ WORDS.liver = {
     ja_kanbun: "gan",
     pi: "yakrt",
     es_sgl: "ficatum",
+    es_cr: "ficatum",
+    es_hn: "ficatum",
+    es_ni: "ficatum",
+    es_sv: "ficatum",
+    es_bo: "ficatum",
+    es_py: "ficatum",
+    es_pa: "ficatum",
+    fr_lu: "ficatum",
+    fr_cm: "ficatum",
+    fr_sn: "ficatum",
+    de_lu: "libro",
+    nl_be: "libro",
+    pt_mo: "ficatum",
+    pt_mz: "ficatum",
+    pt_ao: "ficatum",
+    en_ng2: "libro",
+    en_my: "libro",
+    hsn_hy: "gan",
+    de_lut: "libro",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1248,5 +1267,24 @@ WORDS.liver = {
     ja_kanbun: ["肝", "kimo"],  // en.wiktionary 肝 (きも) "the liver ... kun reading 訓岐毛" https://en.wiktionary.org/wiki/肝; IPA: Row's modern kun-reading rule
     pi: ["यकन", "jakana"],  // en.wiktionary yakana (Pali; Devanagari यकन) "yakana n: liver; Inherited from Sanskrit यकृत् (yakṛt)" https://en.wiktionary.org/wiki/yakana; IPA: Row's regular Pali reading (y = j, as in हदय /hadaja/)
     es_sgl: ["hígado", "ˈiɣaðo"],  // Cervantes, Don Quijote, PG #2000 "enamorado hasta los hígados." https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: silent h as row huevo /ˈweβo/; intervocalic g/d = ɣ/ð as row agua, madre
+    es_cr: ["hígado", "ˈiɣaðo"],  // es.wiktionary hígado (standard Spanish word, no regional label) "hígado [ˈiɣ̞að̞o] — Órgano presente en los animales vertebrados que almacena y metaboliza nutrientes, destruye toxinas y produce bilis." https://es.wiktionary.org/wiki/h%C3%ADgado; IPA: es.wiktionary AFI [ˈiɣ̞að̞o], diacritics dropped as in row es_mx ˈiɣaðo
+    es_hn: ["hígado", "ˈiɣaðo"],  // es.wiktionary hígado "hígado [ˈiɣ̞að̞o] — Órgano … que almacena y metaboliza nutrientes, destruye toxinas y produce bilis." https://es.wiktionary.org/wiki/h%C3%ADgado; IPA: es.wiktionary AFI
+    es_ni: ["hígado", "ˈiɣaðo"],  // es.wiktionary hígado "hígado [ˈiɣ̞að̞o] — Órgano … que almacena y metaboliza nutrientes, destruye toxinas y produce bilis." https://es.wiktionary.org/wiki/h%C3%ADgado; IPA: es.wiktionary AFI
+    es_sv: ["hígado", "ˈiɣaðo"],  // es.wiktionary hígado "hígado [ˈiɣ̞að̞o] — Órgano … que almacena y metaboliza nutrientes, destruye toxinas y produce bilis." https://es.wiktionary.org/wiki/h%C3%ADgado; IPA: es.wiktionary AFI
+    es_bo: ["hígado", "ˈiɣaðo"],  // es.wiktionary hígado "hígado [ˈiɣ̞að̞o] — Órgano … que almacena y metaboliza nutrientes, destruye toxinas y produce bilis." https://es.wiktionary.org/wiki/h%C3%ADgado; IPA: es.wiktionary AFI
+    es_py: ["hígado", "ˈiɣaðo"],  // es.wiktionary hígado "hígado [ˈiɣ̞að̞o] — Órgano … que almacena y metaboliza nutrientes, destruye toxinas y produce bilis." https://es.wiktionary.org/wiki/h%C3%ADgado; IPA: es.wiktionary AFI
+    es_pa: ["hígado", "ˈiɣaðo"],  // es.wiktionary hígado "hígado [ˈiɣ̞að̞o] — Órgano … que almacena y metaboliza nutrientes, destruye toxinas y produce bilis." https://es.wiktionary.org/wiki/h%C3%ADgado; IPA: es.wiktionary AFI
+    fr_lu: ["foie", "fwa"],  // fr.wiktionary foie; Larousse foie "foie \fwa\ — Organe présent chez l’être humain et chez la plupart des vertébrés … (Larousse: Volumineuse glande annexe du tube digestif, aux fonctions multiples)" https://fr.wiktionary.org/wiki/foie; IPA: fr.wiktionary \fwa\
+    fr_cm: ["foie", "fwa"],  // fr.wiktionary foie; Larousse foie "foie \fwa\ — Organe présent chez l’être humain et chez la plupart des vertébrés" https://fr.wiktionary.org/wiki/foie; IPA: fr.wiktionary \fwa\
+    fr_sn: ["foie", "fwa"],  // fr.wiktionary foie; Larousse foie "foie \fwa\ — Organe présent chez l’être humain et chez la plupart des vertébrés" https://fr.wiktionary.org/wiki/foie; IPA: fr.wiktionary \fwa\
+    de_lu: ["Leber", "ˈleːbɐ"],  // Duden Leber; de.wiktionary Leber "Duden: Körperorgan, das der Regelung des Stoffwechsels sowie der Entgiftung des Blutes dient. de.wikt: [ˈleːbɐ]" https://de.wiktionary.org/wiki/Leber; IPA: de.wiktionary IPA [ˈleːbɐ]
+    nl_be: ["lever", "ˈleːvər"],  // nl.wiktionary lever "lever / ˈlevər / — een groot, bruinrood orgaan rechtsboven in de buikholte, vlak onder het middenrif." https://nl.wiktionary.org/wiki/lever; IPA: nl.wiktionary /ˈlevər/ with row long-vowel notation (regen ˈreːɣən); as nl row lever ˈleːvər
+    pt_mo: ["fígado", "ˈfiɣɐðu"],  // Priberam fígado; en.wiktionary fígado "Priberam: Víscera no hipocôndrio direito, órgão secretor da bílis. en.wikt: Portugal /ˈfi.ɡɐ.du/, [ˈfi.ɣɐ.ðu]" https://en.wiktionary.org/wiki/f%C3%ADgado; IPA: Wiktionary Portugal phonetic [ˈfi.ɣɐ.ðu]; row uses intervocalic ɣ/ð (pesado pɨˈzaðu, morcego muɾˈseɣu)
+    pt_mz: ["fígado", "ˈfiɡɐdu"],  // Priberam fígado; en.wiktionary fígado "Víscera no hipocôndrio direito, órgão secretor da bílis. Portugal /ˈfi.ɡɐ.du/" https://en.wiktionary.org/wiki/f%C3%ADgado; IPA: Wiktionary Portugal phonemic /ˈfi.ɡɐ.du/ (row uses ɡ: água ˈaɡwɐ)
+    pt_ao: ["fígado", "ˈfiɡɐdu"],  // Priberam fígado; en.wiktionary fígado "Víscera no hipocôndrio direito, órgão secretor da bílis. Portugal /ˈfi.ɡɐ.du/" https://en.wiktionary.org/wiki/f%C3%ADgado; IPA: Wiktionary Portugal phonemic /ˈfi.ɡɐ.du/ (row uses ɡ: fogo ˈfoɡu)
+    en_ng2: ["liver", "ˈlɪvə"],  // en.wiktionary liver "liver (RP) /ˈlɪvə/ — A large organ in the body that stores and metabolizes nutrients, destroys toxins and produces bile." https://en.wiktionary.org/wiki/liver; IPA: Wiktionary RP /ˈlɪvə/ (non-rhotic as row water ˈwɔːtə)
+    en_my: ["liver", "ˈlɪvə"],  // en.wiktionary liver "liver (RP) /ˈlɪvə/ — A large organ in the body that stores and metabolizes nutrients, destroys toxins and produces bile." https://en.wiktionary.org/wiki/liver; IPA: Wiktionary RP /ˈlɪvə/ (non-rhotic as row water ˈwɔːtə)
+    hsn_hy: ["肝", "kan˦˦˥"],  // English Wiktionary 肝 (definition 'liver'), Xiang Hengyang pronunciation "肝 liver ... Xiang (Hengyang) Wiktionary: gan1 Sinological IPA /kan⁴⁴⁵/" https://en.wiktionary.org/wiki/%E8%82%9D; IPA: Wiktionary Hengyang IPA /kan⁴⁴⁵/, same as the row's tone-1 ˦˦˥. There is no dialect-synonym table for 肝; the attestation is the Hengyang reading on the 'liver' entry
+    de_lut: ["Lebber", "ˈlɛbər"],  // Luther Bible 1545, Lamentations (Klagelieder) 2:11, bibel-online.net "Meine Lebber ist auff die Erde ausgeschüt vber dem jamer der Tochter meines Volcks" https://www.bibel-online.net/buch/luther_1545_letzte_hand/klagelieder/2/; IPA: 1545 spelling Lebber (doubled b = short vowel). Final -er as /ər/ as in the row (Donner /ˈdɔnər/)
   }
 };

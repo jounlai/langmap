@@ -637,6 +637,15 @@ WORDS.cotton = {
     aiw: "plain",
     ker: "qutn",
     kaw: "karpasa",
+    tyv: "kobung",
+    kum: "pambak",
+    se: "treewool",
+    fur: "qutn",
+    nan_qz: "mian",
+    zh_cd: "mian",
+    zh_sc: "mian",
+    zh_xa: "mian",
+    zh_nj: "mian",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1262,5 +1271,14 @@ WORDS.cotton = {
     aiw: ["fuutta", "fuːtːa"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     ker: ["godoŋ", "ɡɔ̀dɔ̀ŋ"],  // Pearce, Mary (2007) The interaction of tone with voicing and foot structure: evidence from Kera phonetics and phonology..
     kaw: ["ꦏꦥꦱ꧀", "kapas"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry kapas (797:7) "kapas 797:7 (Skt karpāsa) cotton-tree, cotton; pakapasan plantation of cotton-trees" http://sealang.net/ojed/; IPA: Old Javanese romanization is phonemic, as in the row's other cells. Javanese script with pangkon on the final s, the same way the row writes ꦄꦒ꧀ꦤꦶ.
+    tyv: ["хөвең", "xøˈβeŋ"],  // ru.wiktionary хөвең (Tuvan); ru.wiktionary 'хлопок' translations "(ботан.) хлопок, хлопчатник; хлопок: IPA: Regular Tuvan orthography (в = β as the row's ава aˈβa; ң = ŋ; final stress)
+    kum: ["мамукъ", "maˈmuq"],  // fr.wiktionary мамукъ (kum) and 'coton' translations "== kum == мамукъ: (textile) Coton; coton: IPA: Regular Kumyk orthography in the row's style (къ = q, final stress: къабукъ qaˈbuq)
+    se: ["bummol", "ˈpumːol"],  // fr.wiktionary bummol (Northern Sami) and 'coton' translations (se bummol, bupmol) "== se == bummol nom: # Coton; coton: {{trad|se|bummol}} {{trad|se|bupmol}}" https://fr.wiktionary.org/wiki/bummol; IPA: Regular Northern Sami orthography in the row's style (initial b devoiced, geminate marked: buollit ˈpuolːit)
+    fur: ["coton", "koˈtoŋ"],  // de.wiktionary Baumwolle translations (Friulian) "{{Ü|fur|coton}}" https://de.wiktionary.org/wiki/Baumwolle; IPA: Regular Friulian orthography (final n = ŋ as the row's bon bɔŋ; final stress)
+    nan_qz: ["棉花", "mĩ˨˦ hue˧˧"],  // English Wiktionary, 棉花, zh-pron and Dialectal synonyms of cotton "Southern Min, Quanzhou: /mĩ²⁴⁻²² hue³³/; dial-syn: Southern Min Quanzhou 棉花" https://en.wiktionary.org/wiki/棉花; IPA: Wiktionary Sinological IPA for Quanzhou, citation tones (sandhi dropped)
+    zh_cd: ["棉花", "miɛn˨˩ xua˥˥"],  // English Wiktionary, 棉花, zh-pron (Chengdu) and Dialectal synonyms "Chengdu: /miɛn²¹ xua⁵⁵/; dial-syn: Southwestern Mandarin Chengdu 棉花" https://en.wiktionary.org/wiki/棉花; IPA: Wiktionary Sinological IPA for Chengdu, written with tone letters
+    zh_sc: ["棉花", "miɛn˨˩ xua˥˥"],  // English Wiktionary, 棉花, zh-pron (Southwestern Mandarin, Chengdu, Sichuanese) and Dialectal synonyms "Chengdu (Sichuanese): /miɛn²¹ xua⁵⁵/; dial-syn: Southwestern Mandarin Chengdu 棉花" https://en.wiktionary.org/wiki/棉花; IPA: Wiktionary Sichuanese (Chengdu) Sinological IPA; this row uses the same Chengdu tones (水 suei˥˧)
+    zh_xa: ["棉花", "miã˨˦ xua˨˩"],  // English Wiktionary: 棉花 dial-syn; 棉 Dialectal data; 花 zh-pron (Xi'an) "dial-syn: Central Plains Mandarin Xi'an 棉花, 花; 棉 Dialectal data: Xi'an /miã²⁴/; 花 Xi'an: /xua²¹/" https://en.wiktionary.org/wiki/棉花; IPA: Citation readings of each character in Xi'an taken from Wiktionary (character table and zh-pron); the row's yinping is ˨˩ (妈 ma˨˩)
+    zh_nj: ["棉花", "mien˨˦ xua˧˩"],  // English Wiktionary: 棉花 dial-syn; 棉 Dialectal data; 花 zh-pron (Nanjing) "dial-syn: Jianghuai Mandarin Nanjing 棉花; 棉 Dialectal data: Nanjing /mien²⁴/; 花 Nanjing: /xua³¹/" https://en.wiktionary.org/wiki/棉花; IPA: Citation readings of each character in Nanjing taken from Wiktionary; the row's yinping is ˧˩ (妈 ma˧˩)
   },
 };

@@ -515,6 +515,28 @@ WORDS.nail = {
     en_em: "naglaz",
     fr_class: "unguis",
     es_sgl: "unguis",
+    es_cr: "unguis",
+    es_hn: "unguis",
+    es_ni: "unguis",
+    es_sv: "unguis",
+    es_bo: "unguis",
+    es_py: "unguis",
+    es_pa: "unguis",
+    fr_lu: "unguis",
+    fr_cm: "unguis",
+    fr_sn: "unguis",
+    fr_be: "unguis",
+    fr_ch: "unguis",
+    de_lu: "naglaz",
+    nl_be: "naglaz",
+    pt_mo: "unguis",
+    pt_mz: "unguis",
+    pt_ao: "unguis",
+    en_ng2: "naglaz",
+    en_my: "naglaz",
+    hsn_hy: "krap",
+    nan_te: "krap",
+    ja_kanbun: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -999,5 +1021,27 @@ WORDS.nail = {
     en_em: ["naile", "neːl"],  // Shakespeare First Folio 1623 (Project Gutenberg #2270), The Comedie of Errors ""But with these nailes, Ile plucke out these false eyes,"" https://www.gutenberg.org/ebooks/2270; IPA: row-regular: ai = /eː/ as rain /reːn/; final -e silent
     fr_class: ["ongle", "ɔ̃ɡl"],  // Dictionnaire de l'Académie française 1694, t.2 (ARTFL) "ONGLE. s. m. Partie dure & ferme qui couvre le dessus du bout des doigts par dehors. Les ongles des mains." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular: on = /ɔ̃/, -gle /ɡl/ as oncle /ɔ̃kl/
     es_sgl: ["uña", "ˈuɲa"],  // Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. VÑA "VÑA, del nombre Latino unguis... Tienen los hombres vñas en los dedos de las manos y de los pies" https://archive.org/details/tesoro-de-la-lengua-castellana-o-espanola; IPA: row-regular: ñ = /ɲ/ (araña /aˈɾaɲa/)
+    es_cr: ["uña", "ˈuɲa"],  // es.wiktionary uña; DLE uña (pan-Hispanic, no regional mark) "uña [ˈuɲa] — Capa queratinosa (córnea) que recubre el extremo de los dedos del hombre y de algunos animales." https://es.wiktionary.org/wiki/u%C3%B1a; IPA: es.wiktionary AFI [ˈuɲa]; same as row es_mx cell
+    es_hn: ["uña", "ˈuɲa"],  // es.wiktionary uña (standard Spanish word, no regional label) "uña [ˈuɲa] — Capa queratinosa (córnea) que recubre el extremo de los dedos del hombre y de algunos animales." https://es.wiktionary.org/wiki/u%C3%B1a; IPA: es.wiktionary AFI [ˈuɲa]
+    es_ni: ["uña", "ˈuɲa"],  // es.wiktionary uña (standard Spanish word, no regional label) "uña [ˈuɲa] — Capa queratinosa (córnea) que recubre el extremo de los dedos" https://es.wiktionary.org/wiki/u%C3%B1a; IPA: es.wiktionary AFI [ˈuɲa]
+    es_sv: ["uña", "ˈuɲa"],  // es.wiktionary uña (standard Spanish word, no regional label) "uña [ˈuɲa] — Capa queratinosa (córnea) que recubre el extremo de los dedos" https://es.wiktionary.org/wiki/u%C3%B1a; IPA: es.wiktionary AFI [ˈuɲa]
+    es_bo: ["uña", "ˈuɲa"],  // es.wiktionary uña (standard Spanish word, no regional label) "uña [ˈuɲa] — Capa queratinosa (córnea) que recubre el extremo de los dedos" https://es.wiktionary.org/wiki/u%C3%B1a; IPA: es.wiktionary AFI [ˈuɲa]
+    es_py: ["uña", "ˈuɲa"],  // es.wiktionary uña (standard Spanish word, no regional label) "uña [ˈuɲa] — Capa queratinosa (córnea) que recubre el extremo de los dedos" https://es.wiktionary.org/wiki/u%C3%B1a; IPA: es.wiktionary AFI [ˈuɲa]
+    es_pa: ["uña", "ˈuɲa"],  // es.wiktionary uña (standard Spanish word, no regional label) "uña [ˈuɲa] — Capa queratinosa (córnea) que recubre el extremo de los dedos" https://es.wiktionary.org/wiki/u%C3%B1a; IPA: es.wiktionary AFI [ˈuɲa]
+    fr_lu: ["ongle", "ɔ̃ɡl"],  // fr.wiktionary ongle; Larousse ongle "ongle /ɔ̃ɡl/ — Lame dure, cornée, translucide, qui revêt le dessus du bout des doigts et des orteils. (Larousse: Lame cornée d'origine épidermique qui couvre le dessus du bout...)" https://fr.wiktionary.org/wiki/ongle; IPA: fr.wiktionary API /ɔ̃ɡl/
+    fr_cm: ["ongle", "ɔ̃ɡl"],  // fr.wiktionary ongle; Larousse ongle "ongle /ɔ̃ɡl/ — Lame dure, cornée, translucide, qui revêt le dessus du bout des doigts et des orteils." https://fr.wiktionary.org/wiki/ongle; IPA: fr.wiktionary API /ɔ̃ɡl/
+    fr_sn: ["ongle", "ɔ̃ɡl"],  // fr.wiktionary ongle; Larousse ongle "ongle /ɔ̃ɡl/ — Lame dure, cornée, translucide, qui revêt le dessus du bout des doigts et des orteils." https://fr.wiktionary.org/wiki/ongle; IPA: fr.wiktionary API /ɔ̃ɡl/
+    fr_be: ["ongle", "ɔ̃ɡl"],  // fr.wiktionary ongle; Larousse ongle "ongle /ɔ̃ɡl/ — Lame dure, cornée, translucide, qui revêt le dessus du bout des doigts et des orteils." https://fr.wiktionary.org/wiki/ongle; IPA: fr.wiktionary API /ɔ̃ɡl/
+    fr_ch: ["ongle", "ɔ̃ɡl"],  // fr.wiktionary ongle (lists a Geneva pronunciation [ɔ̃gl̪]) "ongle /ɔ̃ɡl/ … [ɔ̃gl̪] (Genève) — Lame dure, cornée, translucide, qui revêt le dessus du bout des doigts et des orteils." https://fr.wiktionary.org/wiki/ongle; IPA: fr.wiktionary API /ɔ̃ɡl/, Geneva variant same
+    de_lu: ["Nagel", "ˈnaːɡl̩"],  // de.wiktionary Nagel "Nagel [ˈnaːɡl̩] — Anatomie: Horngebilde, bestehend aus mehreren übereinander geschichteten Keratinplatten an Fingern und Fußzehen" https://de.wiktionary.org/wiki/Nagel; IPA: de.wiktionary IPA [ˈnaːɡl̩]; row uses syllabic n̩/l̩ (essen ˈɛsn̩)
+    nl_be: ["nagel", "ˈnaːɣəl"],  // nl.wiktionary nagel "nagel / ˈnaɣəl / — Een vingernagel." https://nl.wiktionary.org/wiki/nagel; IPA: nl.wiktionary /ˈnaɣəl/ with the row's long-vowel notation (regen ˈreːɣən); same as nl row nagel ˈnaːɣəl
+    pt_mo: ["unha", "ˈuɲɐ"],  // Priberam unha; en.wiktionary unha (Portugal IPA) "Priberam: unha — Lâmina córnea que reveste a extremidade dorsal dos dedos. en.wikt: (Portugal) /ˈu.ɲɐ/ nail; fingernail" https://dicionario.priberam.org/unha; IPA: en.wiktionary Portugal IPA /ˈu.ɲɐ/
+    pt_mz: ["unha", "ˈuɲɐ"],  // Priberam unha; en.wiktionary unha (Portugal IPA) "unha — Lâmina córnea que reveste a extremidade dorsal dos dedos; (Portugal) /ˈu.ɲɐ/" https://dicionario.priberam.org/unha; IPA: en.wiktionary Portugal IPA /ˈu.ɲɐ/ (row follows European norm)
+    pt_ao: ["unha", "ˈuɲɐ"],  // Priberam unha; en.wiktionary unha (Portugal IPA) "unha — Lâmina córnea que reveste a extremidade dorsal dos dedos; (Portugal) /ˈu.ɲɐ/" https://dicionario.priberam.org/unha; IPA: en.wiktionary Portugal IPA /ˈu.ɲɐ/
+    en_ng2: ["nail", "neːl"],  // en.wiktionary nail "nail /neɪl/ — The thin, flat type of such a plate on the fingers and toes of humans" https://en.wiktionary.org/wiki/nail; IPA: Wiktionary /neɪl/ rendered in row accent style (row rain ɹeːn: /eɪ/→eː)
+    en_my: ["nail", "neːl"],  // en.wiktionary nail "nail /neɪl/ — The thin, flat type of such a plate on the fingers and toes of humans" https://en.wiktionary.org/wiki/nail; IPA: Wiktionary /neɪl/ rendered in row accent style (row rain ɹeːn)
+    hsn_hy: ["指甲", "tɕi˧˧ ka˨˨"],  // en.wiktionary 指甲 (zh-pron Xiang Hengyang + Dialectal synonyms of 指甲 'fingernail') "Xiang (Hengyang) Wiktionary: ji3 ga6 — Sinological IPA /t͡ɕi³³ kä²²/; dial-syn table: 'Hengyang 指甲'" https://en.wiktionary.org/wiki/指甲; IPA: Wiktionary Hengyang IPA; the row writes bare affricates and plain a (脚 tɕio˨˨, 吃 tɕʰia˨˨)
+    nan_te: ["掌甲", "tsɯŋ˥˨ kaʔ˨"],  // en.wiktionary 掌甲 (Teochew pron) + Dialectal synonyms of 指甲 "(Teochew) Peng'im: zeng2 gah4 — Sinological IPA /t͡sɯŋ⁵²⁻³⁵ kaʔ²/; dial-syn: 'Chaozhou 掌甲'" https://en.wiktionary.org/wiki/掌甲; IPA: Wiktionary Teochew IPA in citation tones, which is how the row writes words (手 tsʰiu˥˨, 血 hueʔ˨)
+    ja_kanbun: ["爪", "tsɯme"],  // en.wiktionary 爪 (Japanese, kun'yomi つめ) "つめ kun'yomi … From Old Japanese … IPA [t͡sɨme̞] … 爪(つめ) (tsume) nail; claw" https://en.wiktionary.org/wiki/爪; IPA: Kun reading in the row's modern-reading style (土 tsɯtɕi, 四 jotsɯ)
   }
 };

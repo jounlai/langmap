@@ -314,6 +314,7 @@ WORDS.economy = {
     or: "wealth",
     an: "household",
     vi_nom: "order_people",
+    wuu_sz: "order_people",
   },
   family2: {
     cs: "master",
@@ -335,6 +336,7 @@ WORDS.economy = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        wuu_sz: "loan",
         vi_nom: "loan",
         an: "loan",
         acw: "loan",
@@ -598,6 +600,7 @@ WORDS.economy = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        wuu_sz: "keizai",
         vi_nom: "keizai",
         an: "econ",
         acw: "qtisad",
@@ -1107,5 +1110,6 @@ WORDS.economy = {
     or: ["ଅର୍ଥନୀତି", "ɔɾtʰɔniːti"],  // Praharaj (DSAL) ଅର୍ଥନୀତି 'the science of Wealth', artha 'wealth' + nīti, the same word as Bengali অর্থনীতি in this row set. IPA from spelling
     an: ["economía", "ekonoˈmia"],  // fr.wiktionary economía (Aragonese) "=== nom|an === '''economía''' # Économie." https://fr.wiktionary.org/wiki/economía; IPA: regular Aragonese orthography, written accent marks stress (row augua /ˈawɡwa)
     vi_nom: ["經濟", "kiɲ˧ te˧˥"],  // en.wiktionary kinh tế (Vietnamese; vi-etym-sino 經濟) "Sino-Vietnamese word from 經濟, from Japanese 経済 keizai ... # economy"; IPA: Mirrors vi row kinh tế kiɲ˧ te˧˥
+    wuu_sz: ["经济", "tɕin˦˦ tsi"],  // English Wiktionary, 經濟, Pronunciation: Wu (Northern: Suzhou) "( Northern : Suzhou ) Wugniu : 1 cin-tsi 5 MiniDict : cin 平 tsi 去 Sinological IPA ( Suzhou ) : /t͡ɕin⁴⁴ t͡si/" https://en.wiktionary.org/wiki/經濟; IPA: Wiktionary Suzhou Sinological IPA, tie bars dropped to match the row; the second syllable has no tone in the source (sandhi), so it is left toneless
   }
 };

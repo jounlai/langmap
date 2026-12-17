@@ -615,6 +615,10 @@ WORDS.root = {
     zh_wenyan_edu: "gen",
     osx: "wrehds",
     osp: "wrehds",
+    zh_cd: "gen",
+    srn: "wrehds",
+    lez: "plain",
+    kl: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1200,5 +1204,9 @@ WORDS.root = {
     zh_wenyan_edu: ["根", "kɐn˥"],  // CUHK 粵語審音配詞字庫 (Lexi-can) "根 ... 粵音 gan1 ... 樹根, 根深蒂固" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/; IPA: Jyutping gan1 → row tone letters (青 tsʰɪŋ˥ for tone 1)
     osx: ["wurt", "wurt"],  // IE-CoR, Old Saxon 'root' "uuurt | phonemic wurt" https://iecor.clld.org/; IPA: IE-CoR phonemic wurt; uu normalised to w as row (watar)
     osp: ["raíz", "raˈidz"],  // IE-CoR, Old Spanish 'root' "raíz | ra.ˈidz" https://iecor.clld.org/; IPA: IE-CoR phonemic ra.ˈidz; matches row affricate z (ceniza tseˈnidza)
+    zh_cd: ["根", "kən˥˥"],  // lexibank liusinitic (Liu et al. 2007) Chengdu 40_root + en.wiktionary 根 zh-pron (Chengdu Sichuanese) "Chengdu-40_root-1, kən⁴⁵, root/根; Wiktionary: (Chengdu) Sichuanese Pinyin: gen1 … Sinological IPA: /kən⁵⁵/" https://en.wiktionary.org/wiki/根; IPA: Wiktionary Chengdu IPA /kən⁵⁵/, written with the row's yinping ˥˥ (as in 窗子 tsʰaŋ˥˥, 干杯 kan˥˥ pei˥˥). Liu et al. give the same syllable as 45. The zh_sc row has 根 kən˥
+    srn: ["rutu", "ˈrutu"],  // en.wiktionary rutu (Sranan Tongo); fr.wiktionary rutu (srn) and 'racine' translations "Noun: # descendence (of family) # root; fr.wikt: rutu (srn) nom # Racine" https://fr.wiktionary.org/wiki/rutu; IPA: Regular Sranan spelling, with initial stress as the row's bere ˈbere / baisigri ˈbaisiɡri
+    lez: ["пун", "pun"],  // en.wiktionary пун (Lezgi) "Noun: # root # stump # bottom, base" IPA: Regular Lezgian Cyrillic orthography
+    kl: ["sorlak", "soʁɬak"],  // de.wiktionary Wurzel translations (kl sorlak, manngoq, niulutaq); en.wiktionary root translations (Greenlandic sorlak) "{{Ü|kl|sorlak}}; en: Greenlandic: {{tt|kl|sorlak}}" https://de.wiktionary.org/wiki/Wurzel; IPA: Regular Greenlandic orthography (rl = ʁɬ), as the row's nerivoq neʁivoq
   }
 };

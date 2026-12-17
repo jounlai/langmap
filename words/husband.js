@@ -1016,6 +1016,7 @@ WORDS.husband = {
     kqz: "unknown",
     en_yk: "house",
     oar: "lord",
+    zh_jh: "zhangfu",
   },
   routes: {
     man: {"color":"#2563eb","emoji":"👨","en":"the same word as man","ja":"「男」と同じ語","ko":"'남자'와 같은 낱말","zh":"与“男人”同一个词","yue":"同「男人」同一個詞","vi":"cùng một từ với 'đàn ông'","th":"คำเดียวกับ 'ผู้ชาย'","id":"kata yang sama dengan 'laki-laki'","hi":"'आदमी' वाला ही शब्द","de":"dasselbe Wort wie Mann","fr":"le même mot qu'homme","it":"la stessa parola di uomo","es":"la misma palabra que hombre","pt":"a mesma palavra que homem","ru":"то же слово, что «мужчина»","uk":"те саме слово, що «чоловік (мужчина)»","ar":"الكلمة نفسها لـ«رجل»","he":"אותה מילה כמו „גבר”","sw":"neno lile lile la 'mwanamume'"},
@@ -1994,5 +1995,6 @@ WORDS.husband = {
     kqz: ["xaib", "xaib"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     en_yk: ["husband", "ˈʊzbənd"],  // Same word as standard English; IPA from the row's own cells (STRUT ʊ as in blood blʊd, Monday ˈmʊndeː; h-dropping as in horse ɔːs, hand and).
     oar: ["בעל", "beʕel"],  // Comprehensive Aramaic Lexicon (CAL), lemma bˁl N "bˁl, bˁlˀ (bˁel, baˁlā) n.m. husband; lord; master. 1 husband, Common Aramaic. TAD B3.8 R.24 והן יהוישמע תשנא לבעלה ענניה: should PN1 hate her husband PN2" https://cal.huc.edu/oneentry.php?lemma=b(l%20N&cits=all; IPA: CAL vocalisation bˁel, written the way the row writes segolates (רגל /reɡel/, אבן /ʔaben/)
+    zh_jh: ["丈夫", "tʂã˦˦ fu"],  // English Wiktionary 丈夫: Nanjing pronunciation + Dialectal synonyms of 丈夫 'husband' (Nanjing: 丈夫, 當家的, 男的...) "(Nanjing) Nanjing Pinyin: zhānfu ... (numbered) zhan4 fu0 Sinological IPA /ʈ͡ʂã⁴⁴ fu/" https://en.wiktionary.org/wiki/%E4%B8%88%E5%A4%AB; IPA: Wiktionary Nanjing IPA /ʈ͡ʂã⁴⁴ fu/. zh_jh is pinned at Nanjing and uses ˦˦ for qusheng (镜子 tɕiŋ˦˦)
   },
 };

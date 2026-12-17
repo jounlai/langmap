@@ -555,6 +555,9 @@ WORDS.knee = {
     ja_kanbun: "pinsa",
     fr_class: "genu",
     de_lut: "knewa",
+    ia: "genu",
+    bxr: "ebudug",
+    el_kath: "gonu",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1075,5 +1078,8 @@ WORDS.knee = {
     ja_kanbun: ["膝", "hiza"],  // 普及版 字通 (kotobank), 膝 [字訓] ひざ・ひざこぶし "膝 … [字音] シツ [字訓] ひざ・ひざこぶし … 〔説文〕九上に「脛頭の卩（節）なり」"; IPA: Kun-reading ひざ, in the row's modern-reading style (腹 /haɾa/).
     fr_class: ["genou", "ʒənu"],  // Dictionnaire de l'Académie française 1694 s.v. GENOUIL (ARTFL Dictionnaires d'autrefois) "GENOUIL ou Genou. s. m. Partie du corps humain qui joint la cuisse avec la jambe par devant. L'os du genouil. avoir les genoux souples." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Regular orthography (ou = /u/ as in amour /amur/, unstressed e = /ə/ as in cheval /ʃəval/); the variant form genou chosen to avoid the uncertain final -il
     de_lut: ["Knie", "kniː"],  // Grimm, Deutsches Wörterbuch s.v. Knie, citing Luther's Bible (DWDS) "meine knie sind schwach von fasten (Ps. 109, 24); und füret mich durchs wasser bis mirs an die knie gieng (Ezech. 47, 4)" https://www.dwds.de/wb/dwb/knie; IPA: Regular: ie = /iː/ (vier /fiːr/)
+    ia: ["genu", "ˈɡenu"],  // Interlingua-English Dictionary (IALA/Gode 1951), archive.org scan "genu n knee" https://archive.org/details/interlingua-english-dictionary; IPA: IED pronunciation table: 'g like g in good'. Stress falls on the vowel before the last consonant (IED rule), giving ˈge-; the row likewise writes rege /ˈreɡe/
+    bxr: ["үбдэг", "ybdek"],  // ru.wiktionary үбдэг (бурятский) "Значение: # (анат.) колено" IPA: Row orthography: (дүүрэн /dyːreŋ/), (хэбтэхэ /xebtexe/), word-final (хоног /xɔnɔk/)
+    el_kath: ["γόνυ", "ˈɣoni"],  // English Wiktionary, γόνυ, Greek section (archaic/learned form) "Greek ... Alternative forms γόνατο ( standard form ) ... IPA ( key ) : /ˈɣoni/ ... Noun γόνυ • ( góny ) n ( plural γόνατα ) ( archaic , expression ) knee" https://en.wiktionary.org/wiki/γόνυ; IPA: Wiktionary Modern Greek IPA for the learned form that Katharevousa keeps. It follows the row's pattern of ancient-form surfaces with modern pronunciation (χείρ çir, κεφαλή cefaˈli)
   }
 };

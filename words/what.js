@@ -642,6 +642,16 @@ WORDS.what = {
     fr_class: "kwid",
     de_lut: "kwid",
     zh_tang: "nani",
+    wuu: "sha",
+    kl: "plain",
+    rsk: "kwid",
+    io: "kwid",
+    tet: "plain",
+    ar_tn: "ayshay",
+    ko_mid: "plain",
+    zh_nj: "shenme",
+    yue_ts: "plain",
+    it_dan: "kwid",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1249,5 +1259,15 @@ WORDS.what = {
     fr_class: ["quoi", "kwɛ"],  // Molière, Œuvres complètes t.1 (PG #40086) "Quoi?" https://www.gutenberg.org/cache/epub/40086/pg40086.txt; IPA: row-regular: oi = wɛ as row boire, étoile
     de_lut: ["was", "vas"],  // Luther, 'Nun freut euch, lieben Christen g'mein' (1523), in Dr. Martin Luther's Deutsche Geistliche Lieder (PG #417) "Was ich gethan hab' und gelehrt, / Das sollst du thun und lehren" https://www.gutenberg.org/cache/epub/417/pg417.txt; IPA: row-regular: w = v as row Wasser /ˈvasːər/
     zh_tang: ["何", "ɦa"],  // Baxter–Sagart 2014 Middle Chinese (何 MC ha, 匣母 歌韻, homophone of 河 胡歌切) "何 'what' — MC ha (same reading as 河)"; IPA: row-regular: row writes 河 = ɦa (銀河 /ŋjin ɦa/)
+    wuu: ["啥", "sa˧˥"],  // en.wiktionary Module:dialect synonyms/zh/什麼 + 啥 zh-pron (Shanghai) "["Shanghai"] = { "啥", "啥個", "啥物事" }; Wugniu: 5sa … Sinological IPA (Shanghai): /sa³⁴/; 侬辣做啥？ What are you doing?" https://en.wiktionary.org/wiki/啥; IPA: Wiktionary Shanghai IPA; row writes tone 34 as ˧˥ (水 sz̩˧˥, 狗 kɤ˧˥)
+    kl: ["suna", "suna"],  // en.wiktionary suna (Greenlandic), after Bjørnum, Grønlandsk grammatik "From Proto-Inuit *cu-na … (Nuuk) IPA: /suna/, [sʉ.na] … Pronoun: suna — what" https://en.wiktionary.org/wiki/suna; IPA: Wiktionary phonemic IPA
+    rsk: ["цо", "tsɔ"],  // en.wiktionary цо (Pannonian Rusyn) "Inherited from Old Slovak co … IPA: [ˈt͡sɔ] … цо (co) (interrogative) what" IPA: Wiktionary IPA; bare affricate as row (мац /mats), no stress on monosyllable
+    io: ["quo", "kwo"],  // en.wiktionary quo (Ido) "From qua + -o. IPA: /kwo/, /kwɔ/ … (interrogative pronoun) what — Quo eventis? What happened?" https://en.wiktionary.org/wiki/quo; IPA: Wiktionary IPA, first variant (row: aquo /ˈakwo/)
+    tet: ["sá", "sa"],  // en.wiktionary sá (Tetum); en.wiktionary 'what' translation table (Tetum: sá) "Tetum — Pronoun: sá — # what" https://en.wiktionary.org/wiki/sá; IPA: regular Tetum orthography (acute marks stress only); row style without stress marks
+    ar_tn: ["شنوّة", "ˈʃnʊwwə"],  // English Wiktionary, Tunisian Arabic entry شنوة (kaikki.org Tunisian Arabic dump) "شنوة (šnowwə) adv: what...? IPA [ˈʃnʊw.wə]" https://en.wiktionary.org/wiki/%D8%B4%D9%86%D9%88%D8%A9#Tunisian_Arabic; IPA: Wiktionary Tunisian Arabic IPA [ˈʃnʊw.wə]. The ar_tn row also uses phonetic values (me, sme)
+    ko_mid: ["므·슥 / 므·스", "mɨsɨk / mɨsɨ"],  // English Wiktionary, Middle Korean entries 므슥 and 므스 (kaikki.org Middle Korean dump) "므슥〮 (mùsúk) pron: (interrogative) what. IPA /mɨsɨk/; 므스〮 (mùsú) pron: (interrogative) what. IPA /mɨsɨ/" https://en.wiktionary.org/wiki/%EB%AF%80%EC%8A%A5; IPA: Wiktionary Middle Korean IPA. The surface marks the high-pitch dot as the row does (·믈, 하·ᄂᆞᆶ)
+    zh_nj: ["什么", "ʂəʔ˥ məʔ˥"],  // English Wiktionary 什麼: Nanjing pronunciation + Dialectal synonyms (Jianghuai Mandarin, Nanjing: 什麼) "(Nanjing) Nanjing Pinyin: she̊qme̊q ... Sinological IPA /ʂəʔ⁵⁻³ məʔ⁵/; Dialectal synonyms ... Nanjing 什麼" https://en.wiktionary.org/wiki/%E4%BB%80%E9%BA%BC; IPA: Wiktionary Nanjing IPA, given in citation tones (row style: 石头 ʂʅʔ˥ tʰəu)
+    yue_ts: ["乜嘢", "ᵐbᵘɔt˥˥ jiɛ˧˧"],  // English Wiktionary 乜嘢: Taishanese pronunciation + 什麼 dialectal synonyms (Taishan: 乜, 乜嘢) "(Taishanese, Taicheng) Wiktionary: mot2 yie1 Sinological IPA /ᵐbᵘɔt̚⁵⁵ jiɛ³³/" https://en.wiktionary.org/wiki/%E4%B9%9C%E5%98%A2; IPA: Wiktionary Taicheng IPA. The row writes ᵐb (雾 ᵐbu) and leaves stops unmarked
+    it_dan: ["che", "ke"],  // Dante, Inferno III 32 (Project Gutenberg #1012) "dissi: «Maestro, che è quel ch'i' odo?" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography (ch = k)
   }
 };

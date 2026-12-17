@@ -544,6 +544,16 @@ WORDS.back = {
     ja_kanbun: "bei",
     ja_heian: "bei",
     en_em: "baka",
+    ar_eg: "zahr",
+    cjy: "bei",
+    hak_cn: "bei",
+    wuu: "bei",
+    tpi: "baka",
+    srn: "baka",
+    mg: "plain",
+    scn: "skina",
+    lez: "plain",
+    tyv: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1058,5 +1068,15 @@ WORDS.back = {
     ja_kanbun: ["背", "se"],  // 精選版 日本国語大辞典 (kotobank) せ【背・脊】 "動物の胸腹部の反対側で、首から尻(しり)までの部分。そびら。せなか。 「軽く母(おも)の背(セ)を超ゆ」(日本書紀（720）欽明七年七月（内閣文庫本室町時代訓）)" https://kotobank.jp/word/%E8%83%8C; IPA: Kundoku reading セ in the row's modern reading: /se/
     ja_heian: ["背", "se"],  // 字通 古辞書の訓 (kotobank 背): 類聚名義抄 (late Heian) 背 … セ; 和名抄 (934) 背 世奈加 "〔和名抄〕背 世奈加（せなか） 〔名義抄〕背 ウシロ・セナカ・ソムク・シリヘ・ヤブル・サル・セ・ソク" https://kotobank.jp/word/%E8%83%8C-551880; IPA: Reading セ (phonogram 世) = /se/; 和名抄 also gives the longer senaka
     en_em: ["back", "bak"],  // en.Wiktionary 'back' (noun, rear of the body): Shakespeare, Measure for Measure 1604 "Do thou but think / What 'tis to cram a maw or clothe a back / From such a filthy vice (Shakespeare, Measure for Measure, 1604)" https://en.wiktionary.org/wiki/back; IPA: Row writes short a as /a/ (black /blak/, hand /hand/)
+    ar_eg: ["ضهر", "dˤahr"],  // en.wiktionary 'back' translations (body sense), Egyptian Arabic "Egyptian Arabic: {{tt|arz|ضهر|m|tr=ḍahr}}" https://en.wiktionary.org/wiki/back; IPA: Wiktionary transliteration ḍahr with the row's emphatic notation (as in بطن batˤn); ar_lev has the same word as ضهر dˤahr
+    cjy: ["脊背", "tsəʔ˨ pei˦˥"],  // en.wiktionary Module:dialect synonyms/zh/背 (Taiyuan) and entry 脊背 (Jin) "Taiyuan = { "脊背" }; Jin (Taiyuan) zeh4 bei3 Sinological IPA (old-style) /t͡səʔ² pei⁴⁵/" https://en.wiktionary.org/wiki/脊背; IPA: Wiktionary Taiyuan IPA, in tone letters
+    hak_cn: ["背囊", "poi˥˧ nɔŋ˩˩"],  // en.wiktionary Module:dialect synonyms/zh/背 (Meixian) and entry 背囊 "Meixian = { "背囊", "背脊" }; 背囊 Meixian boi4 nong2 /poɪ⁵³⁻⁵⁵ nɔŋ¹¹/; '(Hakka) back (rear of the body)'" https://en.wiktionary.org/wiki/背囊; IPA: Wiktionary Meixian IPA, citation tones in the row's style (树皮 su˥˧ pʰi˩˩). Matches hak_hl's existing 背囊 poi˩˩ noŋ˥˥
+    wuu: ["背脊", "pe˧˧ tɕiɪʔ˦˦"],  // en.wiktionary 背脊 (zh-pron, Wu) "(Shanghai) Wugniu 5pe-ciq; Sinological IPA (Shanghai) /pe³³ t͡ɕiɪʔ⁴⁴/; '(formal or dialectal) back (of the body)'" https://en.wiktionary.org/wiki/背脊; IPA: Wiktionary Shanghai IPA (with tone sandhi, as the row's 骨头 kuəʔ˧ dɤ˦˦)
+    tpi: ["baksait", "baksait"],  // en.wiktionary baksait (Tok Pisin), citing Volker et al. 2008 p. 6 "From English backside. Noun: # back (rear of the body)" https://en.wiktionary.org/wiki/baksait; IPA: Regular Tok Pisin orthography, as the row's wara /wara
+    srn: ["baka", "ˈbaka"],  // en.wiktionary baka (Sranan Tongo); fr.wiktionary 'dos' translations (srn baka) "From English back. ... ====Noun==== # back; fr.wikt dos: {{trad|srn|baka}}" https://en.wiktionary.org/wiki/baka; IPA: Wiktionary srn-IPA template and regular spelling, with initial stress as the row's bere ˈbere
+    mg: ["lamosina", "laˈmusina"],  // mg.wiktionary lamosina (Malagasy monolingual definition) "Ny tapany ara-batana eo anelanelan'ny tratra sy ny kibo, eo ivohony." https://mg.wiktionary.org/wiki/lamosina; IPA: Regular Malagasy orthography (o = u; stress on the antepenult before final -na), as the row's mahita maˈhita and rano ˈranu
+    scn: ["schina", "ˈskina"],  // it.wiktionary schina (Sicilian) "== {{-scn-}} == # [[schiena]]" https://it.wiktionary.org/wiki/schina; IPA: Regular Sicilian spelling, sch = sk as in the row's scorcia ˈskɔrtʃa
+    lez: ["далу", "dalu"],  // en.wiktionary далу (Lezgi); ru.wiktionary 'спина' translations (lez далу) "Noun: # back; ru.wikt спина: IPA: Regular Lezgian Cyrillic orthography, as the row's яд jad
+    tyv: ["оорга", "ɔːrˈʁa"],  // en.wiktionary оорга (Tuvan); fr.wiktionary оорга (tyv) "IPA /ɔːrˈʁa/; Noun: (anatomy) back, spine; fr.wikt: (anatomie) Dos" IPA: Wiktionary IPA (with final stress, as the row's ава aˈβa)
   }
 };

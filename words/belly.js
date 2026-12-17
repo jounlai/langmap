@@ -596,6 +596,27 @@ WORDS.belly = {
     fr_class: "venter",
     ja_heian: "hara",
     el_koi: "plain",
+    af: "bukaz",
+    ar_lev: "batn",
+    ar_ma: "plain",
+    ban: "plain",
+    nv: "plain",
+    bik: "plain",
+    aii: "plain",
+    kum: "karin",
+    zh_xa: "du",
+    zh_hf: "du",
+    zh_lz: "du",
+    zh_db: "du",
+    zh_zz: "du",
+    cjy_xz: "du",
+    nan_pn: "plain",
+    nan_hai: "du",
+    wuu_hz: "du",
+    wuu_nb: "du",
+    wuu_jh: "du",
+    ar_ps: "batn",
+    ar_jo: "batn",
   },
   family2: {
     es: "plain",
@@ -1179,5 +1200,26 @@ WORDS.belly = {
     fr_class: ["ventre", "vɑ̃tr"],  // Dictionnaire de l'Académie française 1694 s.v. VENTRE (ARTFL Dictionnaires d'autrefois) "VENTRE. s. m. La capacité du corps de l'animal, où sont enfermez les boyaux. On l'appelle proprement, Le bas ventre. Avoir mal au ventre." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row style for final -tre (quatre /katr/), en = /ɑ̃/ (cent /sɑ̃/)
     ja_heian: ["腹", "ɸara"],  // 字通 古辞書の訓 (kotobank 腹): 新撰字鏡 (c. 900) 腹 波良; 類聚名義抄 腹 ハラ "〔新撰字鏡〕腹 波良（はら） 〔名義抄〕腹 ムカフ・ハラ・アツクス・フトコロニス" https://kotobank.jp/word/%E8%85%B9; IPA: Phonogram 波良 = fara; the row writes Heian h- as /ɸ/ (火 /ɸi/, 母 /ɸaɸa/)
     el_koi: ["κοιλία", "kyˈlia"],  // en.Wiktionary κοιλία (Ancient Greek; 4th c. CE Koine pronunciation line); NT usage e.g. Matthew 15:17 "the large hollow or cavity of the body, belly, abdomen, stomach; pronunciation 4th CE Koine /cyˈli.a/" https://en.wiktionary.org/wiki/κοιλία; IPA: Wiktionary Koine /cyˈli.a/ written with the row's k before front vowels (κυάνεος /kyˈaneos/)
+    af: ["buik", "bœyk"],  // en.wiktionary buik (Afrikaans) "Noun: # abdomen, belly, stomach, paunch" https://en.wiktionary.org/wiki/buik; IPA: Regular Afrikaans ui=œy, as the row writes luis /lœys/, duim /dœym/
+    ar_lev: ["بطن", "batˤn"],  // en.wiktionary بطن (South Levantine Arabic) "{{ajp-IPA|baṭn<p:ˈbɑ.tˤ(ɪ)n>}} … # belly, stomach, abdomen" https://en.wiktionary.org/wiki/بطن; IPA: Dictionary IPA ˈbɑ.tˤ(ɪ)n, written in the row's broad style (as ar_eg بطن /batˤn/)
+    ar_ma: ["كرش", "kərʃ"],  // en.wiktionary كرش (Moroccan Arabic) "{{ary-noun|g=m|tr=kerš}} # (informal) potbelly, paunch, belly" https://en.wiktionary.org/wiki/كرش; IPA: Transliteration kerš with the row's schwa convention (يشرب /jiʃrəb/)
+    ban: ["basang", "basaŋ"],  // en.wiktionary basang (Balinese) "# stomach 'basang layah, celagi manisé' if you are hungry, the tamarind is sweet" https://en.wiktionary.org/wiki/basang; IPA: Regular Balinese spelling, ng=ŋ; -a- is not word-final, so it stays a (compare the row's bintang ulung /bintaŋ uluŋ/)
+    nv: ["abid", "ʔɑ̀pɪ̀t"],  // en.wiktionary -bid and abid (Navajo), citing Hargus & Rice 2005 Athabaskan Prosody "-bid {{IPA|nv|/-pɪ̀t/}} … # stomach, belly, paunch; abid # (anatomy) stomach" https://en.wiktionary.org/wiki/-bid; IPA: Stem IPA /-pɪ̀t/ from the source, with the row's unpossessed a- prefix /ʔɑ̀/ (as in agod /ʔɑ̀kòt/, akágí /ʔɑ̀kʰɑ́kɪ́/)
+    bik: ["tulak", "tuˈlak"],  // en.wiktionary tulak (Central Bikol) "{{bcl-IPA|tulák}} … # stomach # abdomen, belly # womb" https://en.wiktionary.org/wiki/tulak; IPA: Accented form tulák (final stress), written the way the row writes kakan /kaˈkan/
+    aii: ["ܟܪܣܐ", "ˈkarsɑː"],  // en.wiktionary ܟܪܣܐ (Assyrian Neo-Aramaic) "{{IPA|aii|[ˈkar.sɑː]|a=Standard}} … # (anatomy) belly, abdomen, stomach" https://en.wiktionary.org/wiki/ܟܪܣܐ; IPA: Dictionary IPA (Standard); surface left unvocalized as the row does (ܓܠܕܐ)
+    kum: ["къарын", "qaˈrɯn"],  // en.wiktionary къарын (Kumyk), citing KRS-2013 (Kumyk-Russian dictionary) "Значение: # желудок {{пример|Къарыным ач|перевод=Я голоден}}" IPA: Row orthography: ы=ɯ, final stress (тобукъ /toˈbuq/). The word means belly and stomach, as Turkic qarın does; the word definition allows that. [verifier: The cited ru.wiktionary page is the Krymchak (jct) entry, not Kumyk, so the source was wrong. en.wiktionary has a Kumyk entry къарын '(anatomy) stomach' (ref. K]
+    zh_xa: ["肚子", "tu˥˥ tsɿ"],  // en.wiktionary 肚子 dial-syn (Xi'an 肚子) + MCPDict 西安 "Xi'an | 肚子; MCPDict 西安: tu 去聲44 杜, 肚, 鍍" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict 去聲 tu; row writes 去聲 as ˥˥ (Wiktionary Guanzhong convention: 大 ta˥˥, 樹 fu˥˥); 子 neutral as row (鼻子 pi˨˦ tsɿ)
+    zh_hf: ["肚子", "tʉ˥˩ tə"],  // en.wiktionary 肚子 dial-syn (Hefei 肚子) + MCPDict 合肥 "Hefei | 肚子; MCPDict 合肥 #ʉ t ③睹賭堵肚⑤杜肚｛又音｝" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict tʉ ⑤ (row ⑤ = ˥˩, 大 ta˥˩); 子 tə as row (鼻子 piəʔ˦ tə)
+    zh_lz: ["肚子", "tu˩˧ tsɨ"],  // en.wiktionary 肚子 dial-syn (Lanzhou 肚子) + MCPDict 蘭州 "Lanzhou | 肚子; MCPDict 蘭州: t u 去聲 杜 度 渡 鍍 肚{~子}" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict 去聲 (row 大 ta˩˧); dialectal data Lanzhou 肚 /tu¹³/
+    zh_db: ["肚子", "tu˥˧ tsɨ"],  // en.wiktionary 肚子 dial-syn (Harbin 肚子) + MCPDict 哈尔滨 "Harbin | 肚子; MCPDict 哈尔滨 u t ... [5]杜肚匮妒度; dialectal data Harbin /tu⁵³/" https://en.wiktionary.org/wiki/肚子; IPA: Dialectal data Harbin 肚 /tu⁵³/; 子 tsɨ neutral as row
+    zh_zz: ["肚", "tu˧˩˨"],  // en.wiktionary 肚子 dial-syn (Zhengzhou 肚) + MCPDict 鄭州方言志 "Zhengzhou | 肚; MCPDict 鄭州: t u 5 妬杜肚{腹~}度渡鍍" https://en.wiktionary.org/wiki/肚子; IPA: Dialectal data Zhengzhou 肚 /tu³¹²/
+    cjy_xz: ["肚子", "tu˥˨ tsɿ˧˩˧"],  // en.wiktionary 肚子 dial-syn (Xinzhou 肚子) + MCPDict 忻州秀容 "Xinzhou | 肚子; MCPDict 忻州: u t[1]...肚{鱼~}[5]妒杜肚{~子}度" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict tu tone 5 (row 大 tɛ˥˨); 子 tsɿ˧˩˧ as row
+    nan_pn: ["腹肚", "pak˧ tɔ˦˦˥"],  // en.wiktionary 肚子 dial-syn (Penang (Hokkien) 腹肚) + MCPDict 馬來西亞檳城閩南話字表 "Penang (Hokkien) | 腹肚; MCPDict 檳城: *ak p [7]北腹; *ɔ t [3]肚{...腹～：肚子}" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict pak [7], tɔ [3]; row tones [7]=˧ (國 kɔk˧), [3]=˦˦˥ (水 tsui˦˦˥)
+    nan_hai: ["肚", "ɗɔu˨˩˧"],  // en.wiktionary 肚子 dial-syn (Haikou 肚, 肚屎) + 肚 Dialectal data "Haikou | 肚, 肚屎; 肚 ... Haikou (Hainanese) /ʔdɔu²¹³/" https://en.wiktionary.org/wiki/肚子; IPA: Dialectal data /ʔdɔu²¹³/, implosive written ɗ as in row (脰 ɗau˨˧)
+    wuu_hz: ["肚皮", "du˩˩˧ bi˨˩˧"],  // en.wiktionary 肚子 dial-syn (Hangzhou 肚皮) + MCPDict 杭州 "Hangzhou | 肚皮; MCPDict 杭州 #u d [6] 杜肚（~皮）; #i b [2] 皮" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict du [6], bi [2]; tone 6 = 113 (Wiktionary Hangzhou 大 /do¹¹³/), tone 2 = ˨˩˧ as row (人 zəŋ˨˩˧)
+    wuu_nb: ["肚皮", "du˩˩˧ bi˧˩˧"],  // en.wiktionary 肚子 dial-syn (Ningbo 肚皮) + MCPDict 宁波江北 "Ningbo | 肚皮; MCPDict 宁波: #u d [213]徒屠途图杜肚{~皮}; #i b [23]...皮" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict segments du/bi; tones by row mapping (陽去 ˩˩˧ as 大 dəu˩˩˧, 陽平 ˧˩˧ as 男 nɐɪ˧˩˧)
+    wuu_jh: ["肚皮", "tu˥˧˥ bi˧˩˧"],  // en.wiktionary 肚子 dial-syn (Jinhua 肚皮, 肚) + MCPDict 金华 "Jinhua | 肚皮, 肚; MCPDict 金华: t u [3] 肚 1～皮; b i [2] 皮" https://en.wiktionary.org/wiki/肚子; IPA: MCPDict tu [3], bi [2]; row tones [3]=˥˧˥ (水), [2]=˧˩˧ (人)
+    ar_ps: ["بطن", "batˤn"],  // en.wiktionary بطن (South Levantine Arabic) "South Levantine Arabic ... IPA /batˤn/ Noun بطن (baṭn) belly, stomach, abdomen" https://en.wiktionary.org/wiki/بطن; IPA: Wiktionary /batˤn/
+    ar_jo: ["بطن", "batˤn"],  // en.wiktionary بطن (South Levantine Arabic) "South Levantine Arabic ... IPA /batˤn/ Noun بطن (baṭn) belly, stomach, abdomen" https://en.wiktionary.org/wiki/بطن; IPA: Wiktionary /batˤn/
   }
 };

@@ -984,6 +984,7 @@ WORDS.left = {
     kqz: "plain",
     nmn: "plain",
     pal: "sewyos",
+    yue_ts: "zuo",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1923,5 +1924,6 @@ WORDS.left = {
     kqz: ["ǁʼare", "ǁʔare"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     nmn: ["ǃgàhm", "ᶢǃa̤m"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
     pal: ["𐭧𐭥𐭩", "hoːj"],  // IE-CoR, Middle Persian 'left' "hōy | phonemic hoːj | hwy | AF xwy /xōy/; ZP hwyk" https://iecor.clld.org/; IPA: IE-CoR phonemic hoːj; spelling hwy
+    yue_ts: ["左边", "tuɔ˥˥ pen˧˧"],  // en.wiktionary Module:dialect synonyms/zh/左邊 (Taishan) + 左, 邊 zh-pron (Taishanese, Taicheng) "["Taishan"] = { "左便", "左邊" }; 左 (Taicheng) /tᵘɔ⁵⁵/; 邊 (Taicheng) /pen³³/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/左邊; IPA: Wiktionary Taicheng IPA; ᵘɔ written uɔ as in the row (火 fuɔ˥˥); simplified 边 because the row writes simplified characters
   },
 };

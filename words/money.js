@@ -983,6 +983,10 @@ WORDS.money = {
     kaw: "silver",
     cmg: "silver",
     fa_clas: "coin",
+    yue_dg: "coin",
+    zh_sc: "coin",
+    nan_hai: "coin",
+    hsn_hy: "coin",
   },
   routes: {
     silver: {"color":"#64748b","emoji":"🥈","en":"a word for silver or gold (argent, כסף, เงิน)","ja":"銀や金を指す語（argent, כסף, เงิน）","ko":"은이나 금을 뜻하는 말 (argent, כסף, เงิน)","zh":"指银或金的词（argent, כסף, เงิน）","yue":"指銀或者金嘅詞（argent, כסף, เงิน）","vi":"từ chỉ bạc hoặc vàng (argent, כסף, เงิน)","th":"คำที่หมายถึงเงินหรือทอง (argent, כסף, เงิน)","id":"kata untuk perak atau emas (argent, כסף, เงิน)","hi":"चाँदी या सोने का शब्द (argent, כסף, เงิน)","de":"ein Wort für Silber oder Gold (argent, כסף, เงิน)","fr":"un mot pour l'argent métal ou l'or (argent, כסף, เงิน)","it":"una parola per l'argento o l'oro (argent, כסף, เงิน)","es":"una palabra para la plata o el oro (argent, כסף, เงิน)","pt":"uma palavra para a prata ou o ouro (argent, כסף, เงิน)","ru":"слово для серебра или золота (argent, כסף, เงิน)","uk":"слово для срібла чи золота (argent, כסף, เงิน)","ar":"كلمة للفضة أو الذهب (argent, כסף, เงิน)","he":"מילה לכסף המתכת או לזהב (argent, כסף, เงิน)","sw":"neno la fedha au dhahabu (argent, כסף, เงิน)"},
@@ -1907,5 +1911,9 @@ WORDS.money = {
     kaw: ["ꦥꦶꦫꦏ꧀", "pirak"],  // Wiktionary Old Javanese pirak (Austroasiatic loan, cf. Khmer ប្រាក់) "pirak — Noun: silver; money (syn. artha, dhana, pisis ...); wealth" https://en.wiktionary.org/wiki/pirak; IPA: Regular transliteration pirak, row convention (final consonant with pangkon)
     cmg: ["ᠮᠥᠩᠭᠦ", "møŋɡy"],  // en.wiktionary мөнгө (Mongolian script ᠮᠥᠩᠭᠦ mönggü) "ᠮᠥᠩᠭᠦ (mönggü): 1. silver 2. money" IPA: Row's style: ö = ø, ü = y, ng = ŋ (ᠮᠥᠰᠦᠨ /møsyn/, ᠠᠷᠰᠯᠠᠩ /arslaŋ/)
     fa_clas: ["پول", "puːl"],  // Steingass, Comprehensive Persian-English Dictionary (1892), DSAL "پول pūl, A bridge; a small piece of copper coin; money; ... pūli naqd ready money" https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=%D9%BE%D9%88%D9%84&searchhws=yes; IPA: Steingass transliteration pūl; row style uː (دود /duːd/)
+    yue_dg: ["錢", "tsʰin˨˩"],  // English Wiktionary, 錢 (sense 'money; cash'), zh-pron Cantonese Dongguan "Dongguan, Jyutping++: cin4; Sinological IPA /t͡sʰin²¹/" https://en.wiktionary.org/wiki/錢; IPA: Wiktionary Dongguan IPA given on the 錢 'money' entry
+    zh_sc: ["錢", "tɕʰiɛn˨˩"],  // English Wiktionary, 錢: zh-pron (Chengdu, Sichuanese) and Dialectal synonyms of 錢 (money) "Chengdu, Sichuanese Pinyin qian2: /t͡ɕʰiɛn²¹/; dial-syn: Southwestern Mandarin Chengdu 錢, 數數" https://en.wiktionary.org/wiki/錢; IPA: Wiktionary Sichuanese (Chengdu) Sinological IPA, written with tone letters
+    nan_hai: ["錢", "tsi˧˩"],  // English Wiktionary, 錢: Dialectal synonyms (money) and Dialectal data "dial-syn: Southern Min Wenchang 錢; Singapore (Hainanese) 錢; Dialectal data: Haikou (Hainanese) /t͡si³¹/" https://en.wiktionary.org/wiki/錢; IPA: Wiktionary Haikou reading (the row follows Haikou, e.g. 水 tui˨˩˧)
+    hsn_hy: ["錢", "tɕi̯ɛn˩˩"],  // English Wiktionary, 錢 (sense 'money'), zh-pron Xiang Hengyang "Hengyang, Wiktionary: jien2; Sinological IPA /t͡ɕi̯ɛn¹¹/; dial-syn Xiang: Changsha 錢, Shuangfeng 錢" https://en.wiktionary.org/wiki/錢; IPA: Wiktionary Hengyang Sinological IPA, written with tone letters
   },
 };

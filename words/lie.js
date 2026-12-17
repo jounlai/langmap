@@ -472,6 +472,14 @@ WORDS.lie = {
     zh_tang: "plain",
     zh_wenyan_edu: "plain",
     ja_kanbun: "plain",
+    haw: "plain",
+    ady: "plain",
+    xh: "plain",
+    sd: "plain",
+    zh_xa: "plain",
+    yue_dg: "plain",
+    es_sgl: "plain",
+    it_dan: "iacere",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -913,5 +921,13 @@ WORDS.lie = {
     zh_tang: ["臥", "ŋwa"],  // en.wiktionary 臥 (lie down; Pulleyblank) "臥 ... STEDT compare it to Tibetan ཉལ (nyal, 'to lie down, sleep'); Pulleyblank /ŋwaH/" https://en.wiktionary.org/wiki/臥; IPA: Wiktionary Pulleyblank /ŋwaH/, tone mark dropped per row (火 hwa)
     zh_wenyan_edu: ["臥", "ŋɔː˨"],  // en.wiktionary 臥 (lie down; Jyutping ngo6); kotobank デジタル大辞泉 臥 '横になって寝る' "臥 ... ('to lie down, sleep'); Jyutping: ngo6" https://en.wiktionary.org/wiki/臥; IPA: Jyutping ngo6 → /ŋɔː˨/ in row style (火 fɔː˧˥)
     ja_kanbun: ["臥す", "ɸɯsɯ"],  // デジタル大辞泉 via kotobank, が【臥】［漢字項目］ "［音］ガ（グヮ）（呉）（漢） ［訓］ふす ふせる 横になって寝る。" https://kotobank.jp/word/臥; IPA: kun reading ふす given by the dictionary; standard ふ = [ɸɯ]
+    haw: ["moe", "moe"],  // en.wiktionary moe (Hawaiian), citing Pukui & Elbert 1986 Hawaiian Dictionary p.249 "Verb: # to sleep # to lie down" https://en.wiktionary.org/wiki/moe; IPA: Regular Hawaiian spelling, as the row writes ʻai /ʔai/, inu /inu/; it is the same verb as the row's sleep cell (one verb for lie and sleep)
+    ady: ["гъолъын", "ʁʷaɬən"],  // en.wiktionary гъолъын (West Circassian) "{{IPA|ady|[ʁʷaɬən]}} … # to lie down … 'Кӏалэр гъолъыгъ' The boy lay down." IPA: Dictionary IPA [ʁʷaɬən]; masdar in -ын like the row's шхэн, ешъон
+    xh: ["ukulala", "ukulala"],  // en.wiktionary lala (Xhosa) "{{IPA|xh|[láːla]}} … # (intransitive) to rest (by lying down) # (intransitive) to sleep" https://en.wiktionary.org/wiki/lala; IPA: Source IPA [láːla] with the infinitive prefix uku-, matching the row's sleep cell ukulala /ukulala/ (no tones in this row). Same verb as sleep.
+    sd: ["ليٽڻ", "leːʈəɳʊ"],  // en.wiktionary ليٽڻ (Sindhi), citing Baloch's Sindhi dictionary "{{sd-verb|ليٽَڻُ|tr=leṭaṇu|d=लेटणु}} # to lie down" https://en.wiktionary.org/wiki/ليٽڻ; IPA: Transliteration leṭaṇu read with the row's conventions (e→eː, ṭ→ʈ, ṇ→ɳ, final -u→ʊ, as in کائڻ /kʰaːɪɳʊ/)
+    zh_xa: ["睡", "fei˥˥"],  // Wiktionary Module:dialect_synonyms/zh/躺 (Xi'an) + en.wiktionary 睡 zh-pron (Xi'an) "meaning "to lie down" … ["Xi'an"] = { "睡", "躺" }; 睡 (Xi'an) Guanzhong Pinyin: fēi — Sinological IPA /fei⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/躺; IPA: Wiktionary Xi'an /fei⁵⁵/; the row already writes 睡觉 as fei˥˥ tɕiau˥˥. 躺 (second form) has no Xi'an reading in either source, so it is not added.
+    yue_dg: ["瞓", "fɐn˦˦˧"],  // Wiktionary Module:dialect_synonyms/zh/躺 (Dongguan) + en.wiktionary 瞓 zh-pron (Dongguan, Guancheng) "["Dongguan"] = { "瞓" }; 瞓 (Dongguan, Guancheng) Jyutping++: fan 3 — Sinological IPA /fɐn³²/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/躺; IPA: Segments fɐn and the departing tone come from Wiktionary (written 32 there). The row writes the Dongguan departing tone as 443, after MCPDict 東莞 (去 = 443), and already has 瞓觉 fɐn˦˦˧ kau˦˦˧, so ˦˦˧ is used.
+    es_sgl: ["echarse", "eˈtʃaɾse"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "echarse a dormir un poco sobre la verde yerba, a uso de caballeros" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row orthography: ch → tʃ, r → ɾ, s → s (row's comer koˈmeɾ). Infinitive, as the row writes eat and drink.
+    it_dan: ["giacere", "dʒaˈtʃere"],  // Dante, Divina Commedia, Inferno XIV 22 (Project Gutenberg #1012) "Supin giacea in terra alcuna gente" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row orthography gi → dʒ, ce → tʃe (row's mangiare manˈdʒare, cielo ˈtʃɛlo); infinitive like sedere seˈdere
   }
 };

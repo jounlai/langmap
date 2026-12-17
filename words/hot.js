@@ -436,6 +436,12 @@ WORDS.hot = {
     ja_chu: "plain",
     ja_kanbun: "plain",
     cmg: "plain",
+    zh_jiao: "re",
+    zh_lz: "re",
+    zh_km: "re",
+    hsn_hy: "re",
+    ar_lev: "plain",
+    yug: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -839,5 +845,11 @@ WORDS.hot = {
     ja_chu: ["熱し", "atsuɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. あつい（熱） "[文語形]あつ・し 〘形容詞ク活用〙① (熱) 物体や液体…の温度が…著しく高く感じられる。「あつき火の中に住まふここちして」(宇津保物語 970‐999頃)" https://kotobank.jp/word/%E7%86%B1%E3%81%84; IPA: row convention: classical -し adjective (良し /joɕi/), late-Middle-Japanese affricated つ (水 /midzu/)
     ja_kanbun: ["熱し", "atsɯɕi"],  // 精選版 日本国語大辞典 (kotobank), s.v. あつい（熱）(文語形 あつし) "[文語形]あつ・し 〘形容詞ク活用〙① (熱) …温度が、自分の体温よりも著しく高く感じられる。" https://kotobank.jp/word/%E7%86%B1%E3%81%84; IPA: kun reading in row style (良し /joɕi/, 水 /mizɯ/)
     cmg: ["ᠬᠠᠯᠠᠭᠤᠨ", "qalaɣun"],  // en.wiktionary халуун (Mongolian; script form ᠬᠠᠯᠠᠭᠤᠨ, < Proto-Mongolic *kalaun) "{{mn-adj|ᠬᠠᠯᠠᠭᠤᠨ}} # hot (in temperature)" https://en.wiktionary.org/wiki/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD; IPA: transliteration of the script in row style (ᠨᠣᠬᠠᠢ /noqai/, ᠠᠭᠠᠯᠵᠢ /aɣaldʒi/); Middle Mongol row already has ᠬᠠᠯᠠᠭᠤᠨ
+    zh_jiao: ["热", "iə˦˨"],  // en.wiktionary 熱: Dialectal data + Dialectal synonyms of 熱 'hot' "Dialectal data 熱: 'Qingdao /iə⁴²/'; dial-syn 熱 'hot': Jiaoliao Mandarin 'Yantai (Muping) 熱'" https://en.wiktionary.org/wiki/熱; IPA: Wiktionary city reading (only one reading given for Qingdao); the row uses ˦˨
+    zh_lz: ["热", "ʐə˩˧"],  // en.wiktionary 熱: Dialectal data + Dialectal synonyms of 熱 'hot' "Dialectal data 熱: 'Lanzhou /ʐə¹³/'; dial-syn: Lanyin Mandarin 'Yinchuan 熱'" https://en.wiktionary.org/wiki/熱; IPA: Wiktionary city reading; the row writes this tone as ˩˧ (面 miɛ̃˩˧, 黑 xə˩˧)
+    zh_km: ["热", "ʐə˧˩"],  // en.wiktionary 熱: Dialectal data + Dialectal synonyms of 熱 'hot' "Dialectal data 熱: 'Kunming /ʐə³¹/'; dial-syn: Southwestern Mandarin 'Chengdu 熱', 'Wuhan 熱'" https://en.wiktionary.org/wiki/熱; IPA: Wiktionary city reading; matches the row's 黑 xə˧˩
+    hsn_hy: ["热", "ɕie˩˩˨"],  // en.wiktionary 熱 (zh-pron Xiang Hengyang) + dial-syn 熱 'hot' (Xiang Changsha 熱) "(Hengyang) Wiktionary: xie2 — Sinological IPA /ɕi̯e̞¹¹/" https://en.wiktionary.org/wiki/熱; IPA: Tone 2, which the row writes as ˩˩˨; the 次濁入 syllable 绿 lu˩˩˨ in the row has the same tone; rime written ie as in 铁 tʰie
+    ar_lev: ["سخن", "suxn"],  // en.wiktionary سخن (South Levantine Arabic, Etymology 3, adjective; audio Ramallah) "Inherited from Arabic سُخْن (suḵn). IPA(key): /suxn/, [ˈsˤʊ.x(ʊ)n] Adjective; temperature box: 'Hot: سخن (suḵn), حارّ (ḥārr)'" https://en.wiktionary.org/wiki/سخن; IPA: Phonemic IPA from the entry, unstressed monosyllable like the row's بارد baːred
+    yug: ["афыӈ", "afɨŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔapV "Meaning: hotness; sweat ... Yug: āp; āfɛ 1 "hot(ly)"; afɨŋ 5 "hot"; afɨŋet́ "to warm up" ... Werner 1, 92-93" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fyenisey%2fyenet&table=0&text_meaning=hot&method_meaning=substring&single=1; IPA: IPA taken from the database's transcription afɨŋ, the form glossed as plain 'hot'. Cyrillic follows the row's existing rules: ɨ → ы (оксы /oksɨ/), ŋ → ӈ (еӈ /eŋ/).
   }
 };

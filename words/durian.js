@@ -177,6 +177,8 @@ WORDS.durian = {
     sw: "english",
     eo: "europe",
     kaw: "duri",
+    et: "duri",
+    gl: "english",
   },
   family2: {
     su: "duri",
@@ -300,5 +302,7 @@ WORDS.durian = {
     sw: ["duriani", "duriˈani"],  // English Wiktionary, duriani (Swahili) "{{sw-noun|ma}} # [[durian]]; Alternative forms: doriani; Etymology: borrowed from English "; Swahili Wiktionary, duriani "tunda lenye miiba nje, laini na tamu ndani,lakini lina harufu kali sana ... Rafiki yangu a". borrowed from English durian, from Malay durian (source: en.wiktionary duriani); tree = mduriani (class-3 m- + duriani)
     eo: ["durio", "duˈrio"],  // Reta Vortaro (ReVo), duri/o "durio 1. Granda ovoforma kaj bongusta frukto de pluraj specoj de duriarbo, kun dornaspekta"; English Wiktionary, durio (Esperanto) "From Durio, from Malay durian ... # durian; Further reading: PIV 2020, ReVo". from taxonomic Latin Durio, from Malay durian (source: en.wiktionary durio)
     kaw: ["ꦢꦸꦂꦪꦤ꧀", "durjan"],  // Zoetmulder 1982, Old Javanese-English Dictionary, as cited in the English Wiktionary Old Javanese entry 'duryan' "Old Javanese duryan: Noun — durian (tree and fruit). Borrowed from Malay durian. References: Zoetmulder 1982. Descendant: Javanese durèn ꦢꦸꦫꦺꦤ꧀" https://en.wiktionary.org/wiki/duryan; IPA: Romanised Old Javanese as the row writes it: y = /j/, same as the row's surya → ꦱꦸꦂꦪ /surja/. Written in Javanese script with layar for r, the way the row writes surya.
+    et: ["durian", "ˈdurian"],  // EKI Sõnaveeb (EKI ühendsõnastik 2026) "durian 1 nimisõna — Kagu-Aasias levinud durianipuu suur ogaline, maitsev, aga haisev vili. Durian meenutab hiiglaslikku kastanimuna." https://sonaveeb.ee/search/unif/dlall/dsall/durian/1/est; IPA: regular Estonian orthography, initial stress (row: vesi /ˈʋesi/)
+    gl: ["durián", "duˈɾjaŋ"],  // en.wiktionary durián (Galician) "Galician — From English durian, from Malay durian … Noun: durián m (plural duriáns) — durian" https://en.wiktionary.org/wiki/durián; IPA: regular Galician orthography: stressed á, word-final n = ŋ as row writes (avión /aˈβjoŋ/, can /kaŋ/)
   },
 };

@@ -549,6 +549,19 @@ WORDS.lake = {
     qwc: "plain",
     h_vedic: "plain",
     cmg: "naxur",
+    hak_tw: "hu",
+    hak_hl: "hu",
+    wuu: "hu",
+    nan_zz: "hu",
+    nan_qz: "hu",
+    ar_lev: "buhayra",
+    as: "plain",
+    non: "plain",
+    an: "lacus",
+    war: "danaw",
+    crh: "kol",
+    yue_ts: "hu",
+    zh_cq: "hu",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1064,5 +1077,18 @@ WORDS.lake = {
     qwc: ["qucha", "qutʃa"],  // González Holguín 1608, Spanish-Quechua book, s.v. Lago (Internet Archive OCR) "Lago sin [suelo] ... cocha" https://archive.org/details/vocabulariodelal01gonz; IPA: the row already writes qucha /qutʃa/ in mama qucha 'sea'
     h_vedic: ["सरः", "sɐ́rɐɦ"],  // Monier-Williams (Cologne), s.v. saras; Wiktionary सरस् (tr. sáras) "saras n. 'anything flowing or fluid', a lake, large sheet of water, pond, pool, tank, RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=saras; IPA: Wiktionary accent sáras; nominative -aḥ written ɐɦ as in आपः /áːpɐɦ/
     cmg: ["ᠨᠠᠭᠤᠷ", "naɣur"],  // Wiktionary нуур / ᠨᠠᠭᠤᠷ (inherited from Classical Mongolian ᠨᠠᠭᠤᠷ) "{{inh+|mn|cmg|ᠨᠠᠭᠤᠷ}}, from {{inh|mn|xng|ᠨ᠋ᠠᠭ᠍ᠤᠷ}} ... lake" IPA: row transliteration style (ᠠᠭᠤᠯᠠ /aɣula/)
+    hak_tw: ["湖", "fu˩˩"],  // English Wiktionary 湖 (Hakka, Sixian, PFS fù) "湖: lake; loch … Sixian Pha̍k-fa-sṳ: fù … Sinological IPA: /fu¹¹/" https://en.wiktionary.org/wiki/湖; IPA: Wiktionary Sinological IPA, Sixian /fu¹¹/, written with the row's tone letters
+    hak_hl: ["湖", "fu˥˥"],  // English Wiktionary 湖 (Hakka, Hailu HRS fu) "(Hailu, incl. Zhudong) Hakka Romanization System: fu Sinological IPA: /fu⁵⁵/" https://en.wiktionary.org/wiki/湖; IPA: Wiktionary Sinological IPA for Hailu
+    wuu: ["湖", "ɦu˨˧"],  // English Wiktionary 湖 (Wu, Shanghai) "Wugniu: 6wu … Sinological IPA (Shanghai): /ɦu²³/" https://en.wiktionary.org/wiki/湖; IPA: Wiktionary Shanghai Sinological IPA
+    nan_zz: ["湖", "ɔ˩˧"],  // en.wiktionary 湖 Hokkien zh-pron (Zhangzhou) "Hokkien POJ ô͘ / hô͘ … ô͘ - vernacular; hô͘ - literary; Sinological IPA (Zhangzhou) /ɔ¹³/" https://en.wiktionary.org/wiki/湖; IPA: Wiktionary Zhangzhou IPA of the vernacular reading
+    nan_qz: ["湖", "ɔ˨˦"],  // en.wiktionary 湖 Hokkien zh-pron (Quanzhou) "Sinological IPA (Xiamen, Quanzhou, Jinjiang, Taipei) /ɔ²⁴/ (ô͘ - vernacular)" https://en.wiktionary.org/wiki/湖; IPA: Wiktionary Quanzhou IPA, tone as row 头 tʰau˨˦
+    ar_lev: ["بحيرة", "buħajra"],  // en.wiktionary بحيرة, South Levantine Arabic section "South Levantine Arabic … IPA: /bu.ħaj.ra/, [bʊˈħaj.rˤɑ]; Noun — lake" https://en.wiktionary.org/wiki/بحيرة; IPA: Wiktionary Levantine phonemic IPA, syllable dots removed as row style
+    as: ["বিল", "bil"],  // English Wiktionary বিল (Assamese) "{{IPA|as|/bil/}} … # lake" https://en.wiktionary.org/wiki/বিল; IPA: Wiktionary IPA /bil/
+    non: ["vatn", "vɑtn"],  // English Wiktionary vatn (Old Norse); lake translation table lists vatn "vatn n. # water # a body of freshwater; lake, waterway" https://en.wiktionary.org/wiki/vatn; IPA: Wiktionary /ˈwɑtn/; row already writes vatn as /vɑtn (water)
+    an: ["laco", "ˈlako"],  // English Wiktionary laco (Aragonese); lake translation table: ibón, laco "laco … {{an-noun|m}} # lake" https://en.wiktionary.org/wiki/laco; IPA: Wiktionary an-pr renders /ˈlako/
+    war: ["danaw", "ˈdanaw"],  // English Wiktionary danaw (Waray-Waray) "danaw {{war-noun}} # lake" https://en.wiktionary.org/wiki/danaw; IPA: Wiktionary war-IPA /ˈdanaw/ [ˈda.naʊ̯]
+    crh: ["göl", "ɡøl"],  // French Wiktionary göl (Tatar de Crimée); English Wiktionary lake translations (Crimean Tatar: göl) "göl {{pron|crh}} # Lac." https://fr.wiktionary.org/wiki/göl; IPA: Regular Crimean Tatar Latin orthography (ö=ø), as in the row's suv /suv
+    yue_ts: ["湖", "vu˨˨"],  // en.wiktionary 湖 zh-pron (Taishanese, Taicheng) "(Taishanese, Taicheng) Sinological IPA /vu²²/" https://en.wiktionary.org/wiki/湖; IPA: Wiktionary Taicheng IPA (no dial-syn table exists for 湖)
+    zh_cq: ["湖", "fu˨˩"],  // MCPDict 重庆方言字表 + en.wiktionary 湖 (Chengdu /fu²¹/, same Sichuanese reading) "MCPDict 重庆: 湖 fu2; Wiktionary 湖 (Chengdu) Sinological IPA /fu²¹/" https://en.wiktionary.org/wiki/湖; IPA: Chongqing yangping = ˨˩ as row 韩国 xan˨˩; no Chongqing dial-syn table for 湖
   }
 };

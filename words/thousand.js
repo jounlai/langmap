@@ -923,6 +923,9 @@ WORDS.thousand = {
     fy: "strong",
     omc: "plain",
     ja_heian: "qian",
+    nan_pn: "qian",
+    zh_lz: "qian",
+    zh_zz: "qian",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1798,5 +1801,8 @@ WORDS.thousand = {
     fy: ["tûzen", "ˈtuzən"],  // French Wiktionary, entry 'tûzen' (frison) "tûzen (adjectif numéral, fy) — Mille." https://fr.wiktionary.org/wiki/t%C3%BBzen; IPA: Regular Frisian spelling: û = /u/, z = /z/, unstressed e = /ə/, first-syllable stress, matching the row (wetter /ˈvɛtər)
     omc: ["na cunô", "na kunoː"],  // Carrera 1644: 186, via Eloranta-Barrera Virhuez 2020 (LOT 563), §8.3.3 "(247) na cunȏ (Carrera 1644: 186) na- cunȏ one.BOUND thousand 'one thousand 1000'" https://www.lotpublications.nl/Documents/563_fulltext.pdf; IPA: c = /k/ (row rule, cul /kul/). The vowel length of ô follows Middendorf's na-kunō, where the macron marks length; this matches the row's grave-accent length (là /laː/). Written the same way as the row's hundred cell, na palæc.
     ja_heian: ["千", "ti"],  // en.wiktionary 千, Old Japanese section (numeral, tr=ti, kana ち) "{{head|ojp|numeral|tr=ti|kana|ち}} # a thousand, 1000" https://en.wiktionary.org/wiki/千; IPA: ち = [ti] before Muromachi affrication, as the row's 水 midu (ぢ = di)
+    nan_pn: ["千", "tsʰeŋ˧˧"],  // English Wiktionary, 千, Pronunciation: Southern Min (Hokkien) incl. Penang "Pe̍h-ōe-jī : chheng ... Sinological IPA ( Penang ) : /t͡sʰeŋ³³/ ... Note : chheng/chhuiⁿ/chhaiⁿ - ( colloquial )" https://en.wiktionary.org/wiki/千; IPA: Wiktionary Penang IPA for the colloquial reading, tie bar dropped
+    zh_lz: ["千", "tɕʰiɛ̃n˧˩"],  // English Wiktionary, 千, Dialectal data "Dialectal data ... 千 Mandarin ... Lanzhou /t͡ɕʰiɛ̃n³¹/" https://en.wiktionary.org/wiki/千; IPA: Wiktionary Lanzhou reading in tone letters. The row agrees with this table: 水 fei˦˦˨ = Lanzhou fei⁴⁴², 新 ɕin˧˩ = ɕĩn³¹
+    zh_zz: ["千", "tsʰian˨˦"],  // English Wiktionary, 千, Dialectal data "Dialectal data ... 千 Mandarin ... Zhengzhou /t͡sʰian²⁴/" https://en.wiktionary.org/wiki/千; IPA: Wiktionary Zhengzhou reading in tone letters. It matches the row's 水 ʂuei˥˧ and 白 pɛ˦˨; the row writes 新 as ɕin, but the source gives an unpalatalised ts- for 千
   },
 };

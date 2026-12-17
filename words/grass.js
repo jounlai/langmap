@@ -608,6 +608,24 @@ WORDS.grass = {
     zh_wenyan_edu: "cao",
     zh_yuan: "cao",
     pal: "plain",
+    zh_wh: "cao",
+    yue_nn: "cao",
+    nan_zz: "cao",
+    nan_qz: "cao",
+    wuu_hz: "cao",
+    wuu_nb: "cao",
+    zh_jiao: "cao",
+    zh_cq: "cao",
+    zh_hf: "cao",
+    zh_km: "cao",
+    zh_lz: "cao",
+    zh_nj: "cao",
+    zh_tj: "cao",
+    zh_zz: "cao",
+    cjy_xz: "cao",
+    cjy_lv: "cao",
+    gan_fz: "cao",
+    zh_kf: "cao",
   },
   family2: {
     pt: "plain",
@@ -1186,5 +1204,23 @@ WORDS.grass = {
     zh_wenyan_edu: ["草", "tsʰou˧˥"],  // Wiktionary 草, Cantonese Jyutping cou2 "Cantonese (Jyutping): cou2" https://en.wiktionary.org/wiki/草; IPA: Jyutping cou2 → tsʰou˧˥ in row tone letters (火 fɔː˧˥)
     zh_yuan: ["草", "tsʰɑu"],  // Zhongyuan Yinyun 中原音韻 (1324), 韻典網 ytenx: 草小韻 #3831, initial 清, final 蕭豪開, rising tone "小韻 草 序號 3831 聲母 清 韻母 蕭豪開 韻部 蕭豪 聲調 上聲" https://ytenx.org/trngyan/dzih/草; IPA: row style for the 豪-type 蕭豪 final: 島 /tɑu/; 清 = tsʰ
     pal: ["𐭢𐭩𐭠𐭧", "ɡijaːh"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "giyā(h) [gyʾh | (M gyʾw), N ~] grass." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; row writes final h with heth (𐭬𐭠𐭧 māh) and y as j (drajaː)
+    zh_wh: ["草", "tsʰau˦˨"],  // en.wiktionary 草, Dialectal data (Wuhan); MCPDict 武漢 "Wuhan /t͡sʰau⁴²/ ; MCPDict 武漢: 草 tsʰ au 42 上" https://en.wiktionary.org/wiki/草; IPA: Both sources give 42; row 上 ˦˨ (水 suei˦˨)
+    yue_nn: ["草", "tʃʰu˧˥"],  // MCPDict 南寧白話單字讀音表; en.wiktionary 草 Dialectal data (Cantonese, Nanning) "MCPDict 南寧: 草 tʃʰu35 cu2 ; Wiktionary Nanning /t͡sʰu³⁵/" https://en.wiktionary.org/wiki/草; IPA: MCPDict tʃʰu35, written with the row's tʃ (曱甴 kat tʃat)
+    nan_zz: ["草", "tsʰau˥˧"],  // en.wiktionary 草 zh-pron, Southern Min, Hokkien (Xiamen, Quanzhou, Zhangzhou…) "chháu … Sinological IPA (Xiamen, Zhangzhou, Taipei): /t͡sʰau⁵³/ ; Note: chháu - vernacular" https://en.wiktionary.org/wiki/草; IPA: Wiktionary Zhangzhou IPA for the vernacular (grass) reading; row 上 ˥˧
+    nan_qz: ["草", "tsʰau˥˥˦"],  // en.wiktionary 草 zh-pron, Hokkien "chháu … Sinological IPA (Quanzhou, Nan'an, Jinjiang): /t͡sʰau⁵⁵⁴/" https://en.wiktionary.org/wiki/草; IPA: Wiktionary Quanzhou vernacular reading; row 上 ˥˥˦ (水 tsui˥˥˦)
+    wuu_hz: ["草", "tsʰɔ˥˧"],  // en.wiktionary 草 zh-pron, Wu (Northern) and Dialectal data (Hangzhou) "Sinological IPA (Hangzhou): /t͡sʰɔ⁵³/" https://en.wiktionary.org/wiki/草; IPA: Wiktionary Hangzhou 53; row 上 ˥˧ (水 sʮei˥˧)
+    wuu_nb: ["草", "tsʰɔ˧˨˥"],  // en.wiktionary 草 zh-pron, Wu (Northern); MCPDict 宁波江北 "Sinological IPA (Ningbo): /t͡sʰɔ³²⁵/ ; 宁波江北 #ɔ tsʰ|[424]草抄钞吵" https://en.wiktionary.org/wiki/草; IPA: Wiktionary Ningbo 325, which is the value the row uses (水 sɿ˧˨˥)
+    zh_jiao: ["草", "tsʰɔ˥˥"],  // en.wiktionary 草, Dialectal data (Jiaoliao Mandarin, Qingdao) "Qingdao /t͡sʰɔ⁵⁵/" https://en.wiktionary.org/wiki/草; IPA: Wiktionary dialectal data, Qingdao 55; row 上 ˥˥ (水 ʂue˥˥)
+    zh_cq: ["草", "tsʰau˦˨"],  // MCPDict 重庆方言字表 "草|ʦʰɑu3" https://github.com/osfans/MCPDict; IPA: Chongqing tone 3 = row 上 ˦˨ (水 suei˦˨); ɑu written au as in the row's 包 pau
+    zh_hf: ["草", "tsʰɔ˨˦"],  // en.wiktionary 草 Dialectal data (Hefei); MCPDict 合肥 (#ɔ) "Hefei /t͡sʰɔ²⁴/ ; 合肥 #ɔ tsʰ|①操②漕槽③草" https://en.wiktionary.org/wiki/草; IPA: Both give 24 (③ = 24); row 上 ˨˦ (水 ʂuɪ˨˦)
+    zh_km: ["草", "tsʰɔ˥˧"],  // en.wiktionary 草, Dialectal data (Southwestern Mandarin, Kunming) "Kunming /t͡sʰɔ⁵³/" https://en.wiktionary.org/wiki/草; IPA: Wiktionary dialectal data 53; row 上 ˥˧ (水 ʂuəe˥˧)
+    zh_lz: ["草", "tsʰɔ˦˦˨"],  // en.wiktionary 草, Dialectal data (Lanyin Mandarin, Lanzhou) "Lanzhou /t͡sʰɔ⁴⁴²/" https://en.wiktionary.org/wiki/草; IPA: Wiktionary dialectal data 442; row 上 ˦˦˨ (水 fei˦˦˨)
+    zh_nj: ["草", "tsʰɔ˨˩˨"],  // en.wiktionary 草 Dialectal data (Nanjing); MCPDict 南京總合 "Nanjing /t͡sʰɔo²¹²/ ; 南京 tsʰ①操②曹槽③艸草" https://en.wiktionary.org/wiki/草; IPA: 212 is the row's 上 (水 ʂuəi˨˩˨); the row writes this rime ɔ (面包 pɔ)
+    zh_tj: ["草", "tsʰɑu˩˧"],  // en.wiktionary 草 Dialectal data (Jilu Mandarin, Tianjin); MCPDict 天津话音档 "Tianjin /t͡sʰɑu¹³/ ; 天津 tsʰ|…[3]草炒吵" https://en.wiktionary.org/wiki/草; IPA: 13 = row 上 ˩˧ (水 suei˩˧); ɑu as in the row's 好 xɑu˩˧
+    zh_zz: ["草", "tsʰau˥˧"],  // en.wiktionary 草 Dialectal data (Zhengzhou); MCPDict 郑州方言志 "Zhengzhou /t͡sʰau⁵³/ ; 郑州 tsʰ|au|3|草騲|" https://en.wiktionary.org/wiki/草; IPA: 53 = row 上 ˥˧ (水 ʂuei˥˧)
+    cjy_xz: ["草", "tsʰɔ˧˩˧"],  // MCPDict 忻州秀容 "ɔ section: tsʰ[1]操草抄炒吵" https://github.com/osfans/MCPDict; IPA: Xinzhou [1] = row ˧˩˧ (水, 火, 好 xɔ˧˩˧ all [1]); final ɔ as in the row's 脑 nɔ
+    cjy_lv: ["草", "tsʰou˧˩˨"],  // MCPDict 离石话同音字表 (李小平 2004《山西离石方言音系》) "#ou tsʰ ［3］草騲炒吵" https://github.com/osfans/MCPDict; IPA: Lishi ［3］ = row 上 ˧˩˨ (水 su˧˩˨); rime ou as in the row's 脑 nou
+    gan_fz: ["草", "tsʰau˧˥"],  // MCPDict 临川音系 (罗常培《临川音系》1958) "tsʰau | 3 | 草吵炒 (3上声)" https://github.com/osfans/MCPDict; IPA: Linchuan 上声, written with the row's 上 contour ˧˥ (好 xau˧˥, 水 suøi˧˥); the table gives 45
+    zh_kf: ["草", "tsʰaɔ˦˦"],  // MCPDict 开封 "aɔ section: tsh[24]操[53]曹槽[44]草蚤" https://github.com/osfans/MCPDict; IPA: Kaifeng [44] = row ˦˦ (好 xaɔ˦˦, 水 ʂuei˦˦)
   }
 };

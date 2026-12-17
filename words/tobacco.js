@@ -674,6 +674,13 @@ WORDS.tobacco = {
     fa_clas: "tanbaku",
     ja_chu: "smoke",
     xct: "tanbaku",
+    hak_tw: "smoke",
+    hak_hl: "smoke",
+    zh_cd: "smoke",
+    zh_sc: "smoke",
+    cjy: "smoke",
+    hak_cn: "smoke",
+    nan_te: "smoke",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1323,5 +1330,12 @@ WORDS.tobacco = {
     fa_clas: ["تنباکو", "tambaːkuː"],  // Steingass, Comprehensive Persian-English Dictionary (1892), p. 326, via DSAL "تنباكو taṃbākū , Tobacco (Nicotiana persica)." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=tobacco&searchhws=no; IPA: Steingass transliteration taṃbākū (anusvara before b = m); row style aː/uː long vowels as in آتش aːtaʃ
     ja_chu: ["烟草", "eɴsɔː"],  // 精選版 日本国語大辞典 (kotobank), entry えん‐そう【煙草・烟草】 "えん‐そう ‥サウ【煙草・烟草】〘名詞〙① タバコのこと。〔落葉集（1598）〕" https://kotobank.jp/word/%E7%85%99%E8%8D%89-562163; IPA: Historical kana えんさう given by the dictionary (‥サウ); row renders -au as ɔː (象 zɔː, 唐土 tɔːdo) and ん as ɴ. Attested in the Jesuit kanji dictionary 落葉集 1598, before the Edo たばこ (first 慶長日記 1607, already in ja_edo)
     xct: ["ཐ་མ་ཁ", "tʰamakʰa"],  // Jäschke, A Tibetan-English Dictionary (1881), p. 229 (citing Csoma de Kőrös 1834), archive.org tibetanenglishdi00jsuoft "tha-ma-kha Cs., vulg. W. *thá-mag*, tobacco, 'thun-ba ... to smoke (tobacco)." https://archive.org/download/tibetanenglishdi00jsuoft/tibetanenglishdi00jsuoft_djvu.txt; IPA: Written Tibetan spelling tha-ma-kha read letter by letter in the row's style (ཐ tʰ, ཁ kʰ, as in ཁྲག kʰrak); Jäschke marks it Cs. (Csoma 1834) and vulg.
+    hak_tw: ["菸", "ien˨˦"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/菸 "菸 四⃞ien²⁴ 海⃞rhan⁵³ … 植物名。菸草，茄科菸草屬…葉為製香菸的材料。 / 指菸草的製成品。例：食菸。" https://www.moedict.tw/h/%E8%8F%B8.json; IPA: MOE Sixian ien24 → ien˨˦
+    hak_hl: ["菸", "ʒan˥˧"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/菸 "菸 四⃞ien²⁴ 海⃞rhan⁵³ … 植物名。菸草…" https://www.moedict.tw/h/%E8%8F%B8.json; IPA: MOE Hailu rhan53 (rh = ʒ, as row writes 熊 ʒuŋ) → ʒan˥˧
+    zh_cd: ["烟叶子", "iɛn˥˥ iɛ˨˩ tsɿ˥˧"],  // en.wiktionary 煙草 (Dialectal synonyms of 煙葉 'tobacco leaf') + 煙葉子 zh-pron "Southwestern Mandarin Chengdu 煙葉子; 煙葉子 (Chengdu) Sichuanese Pinyin: yan1 ye2 zi3 … Sinological IPA /iɛn⁵⁵ iɛ²¹ t͡sɹ̩⁵³/" https://en.wiktionary.org/wiki/煙葉子; IPA: Wiktionary Sinological IPA (Chengdu); row writes 子 as tsɿ
+    zh_sc: ["烟叶子", "iɛn˥ iɛ˨˩ tsɹ̩˥˧"],  // en.wiktionary 煙草 (Dialectal synonyms of 煙葉, Chengdu) + 煙葉子 zh-pron "Southwestern Mandarin Chengdu 煙葉子; Sichuanese Pinyin yan1 ye2 zi3 … /iɛn⁵⁵ iɛ²¹ t͡sɹ̩⁵³/" https://en.wiktionary.org/wiki/煙葉子; IPA: Wiktionary Sinological IPA; row writes tone 55 as ˥ and 子 as tsɹ̩ (cf. 肚子)
+    cjy: ["烟叶子", "ie˩ iəʔ˨ tsəʔ"],  // en.wiktionary 煙草 (Dialectal synonyms of 煙葉, Jin Taiyuan 煙葉子) + 煙葉子 zh-pron (Taiyuan) "Jin Taiyuan 煙葉子; (Taiyuan) Wiktionary: ie1 ieh4 zeh … Sinological IPA (old-style, no sandhi): /ie¹¹ iəʔ² t͡səʔ³/" https://en.wiktionary.org/wiki/煙葉子; IPA: Wiktionary Taiyuan IPA in row style (tone 11 → ˩, 2 → ˨, toneless 子 as in row 肚子 tsəʔ)
+    hak_cn: ["烟叶", "ian˦ iap˥"],  // en.wiktionary 煙草 (Dialectal synonyms of 煙葉, Hakka Meixian 煙葉) + 煙葉 zh-pron (Meixian) "Hakka Meixian 煙葉; (Meixian) Guangdong: yan1 yab6 … Sinological IPA /ian⁴⁴ iap̚⁵/" https://en.wiktionary.org/wiki/煙葉; IPA: Wiktionary Meixian IPA; row writes tone 44 as ˦
+    nan_te: ["薰草", "huŋ˧˧ tsʰau˥˨"],  // en.wiktionary tobacco translations (Teochew 薰草 hung1 cao2) + 薰草 zh-pron (Teochew) "Teochew: 薰草 (hung1 cao2); 薰草 (Teochew) Peng'im: hung1 cao2 … Sinological IPA /huŋ³³⁻²³ t͡sʰau⁵²/" https://en.wiktionary.org/wiki/薰草; IPA: Wiktionary IPA, citation tones (33, 52) as row writes 水 tsui˥˨
   },
 };

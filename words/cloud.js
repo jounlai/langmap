@@ -670,6 +670,9 @@ WORDS.cloud = {
     es_sgl: "nubes",
     fr_class: "nubes",
     qwc: "plain",
+    kl: "plain",
+    zh_jn: "yun",
+    hsn_hy: "yun",
   },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
@@ -1319,5 +1322,8 @@ WORDS.cloud = {
     es_sgl: ["nube", "ˈnuβe"],  // Cervantes, Don Quijote, PG #2000 "trayendo por el aire, en alguna nube, alguna doncella o enano" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: intervocalic b = β as row nieve /ˈnjeβe/
     fr_class: ["nuage", "nɥaʒə"],  // Molière, Le Médecin volant (PG #40086) "Le nuage est fort épais, et j'ai bien peur que, s'il vient à crever" https://www.gutenberg.org/cache/epub/40086/pg40086.txt; IPA: row-regular: u+V = ɥ as row pluie; final -e = ə as row neige /nɛʒə/
     qwc: ["phuyu", "pʰuju"],  // González Holguín 1608 (archive.org vocabulariodelal01gonz) "Ppuyu. Nuue, o nublados" https://archive.org/details/vocabulariodelal01gonz; IPA: row-regular: aspirate ph = pʰ as row mikhuy /mikʰuj/
+    kl: ["nuiaq", "nuiaq"],  // en.wiktionary 'nuiaq' (Greenlandic) "From Proto-Inuit *nụvə̣ja (“cloud, be cloudy”). (Nuuk) IPA(key): /nuiaq/, [nʊ.ʷɪ.ɑq] Noun nuiaq (plural nuissat) cloud" https://en.wiktionary.org/wiki/nuiaq; IPA: Wiktionary phonemic IPA /nuiaq/ (row writes phonemic: imeq /imeq/)
+    zh_jn: ["云", "yɪ̃˦˨"],  // Wiktionary Module:dialect_synonyms/zh/雲 (Jinan) + MCPDict 濟南 table "meaning "cloud" … ["Jinan"] = { "雲", "雲彩" }; MCPDict 濟南: yɪ̃ 陽平42 芸, 云, 勻, 雲" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/雲; IPA: MCPDict 濟南 yɪ̃, yangping 42; the row uses nasalized vowels (眼泪 iɛ̃) and ˦˨ for yangping. Only the first listed form, 雲, is recorded: 雲彩 has no whole-word reading.
+    hsn_hy: ["云", "yn˩˩˨"],  // Wiktionary Module:dialect_synonyms/zh/雲 (Hengyang) + en.wiktionary 雲 zh-pron (Hengyang) + MCPDict 衡陽 table "["Hengyang"] = { "雲" }; 雲 (Hengyang) Wiktionary: yn 2 — Sinological IPA /yn¹¹/; MCPDict 衡陽: 云 yn2" https://en.wiktionary.org/wiki/雲; IPA: Segments yn from both Wiktionary and MCPDict. Tone is yangping: Wiktionary writes 11, MCPDict 衡陽 writes 112. The row follows MCPDict (雷 lui˩˩˨), so ˩˩˨ is used.
   }
 };

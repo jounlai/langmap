@@ -468,6 +468,21 @@ WORDS.wash = {
     xct: "kraw",
     pal: "xsawd",
     qwc: "plain",
+    ar_lev: "ghasala",
+    tpi: "waskan",
+    tyv: "yu",
+    kum: "yu",
+    smn: "pese",
+    pa: "dhauvati",
+    zh_hf: "xi",
+    zh_nj: "xi",
+    wuu_wz: "xi",
+    wuu_jh: "plain",
+    zh_tang: "xi",
+    it_dan: "lewh",
+    es_sgl: "lewh",
+    el_kath: "plain",
+    xag: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -904,5 +919,20 @@ WORDS.wash = {
     xct: ["འཁྲུད", "kʰrud"],  // Jäschke, A Tibetan-English Dictionary (1881), English-Tibetan vocabulary (archive.org tibetanenglishdi00jsuoft) "Wash vb. a. ḫkrud-pa, resp. bsil-ba." https://archive.org/details/tibetanenglishdi00jsuoft; IPA: Wylie 'khrud read as row does for drink འཐུང /tʰuŋ/ (prefix འ unwritten in IPA, bare verb stem)
     pal: ["𐭱𐭥𐭮𐭲𐭭", "ʃustan"],  // IE-CoR, Middle Persian 'wash' (present šōyēd, past stem šwst- /šust-/) "šōyēd | ʃoːj- | šwyd | Past šwst- /šust-/" https://iecor.clld.org/; IPA: infinitive from IE-CoR past stem /šust-/ + -an, as row verbs are infinitives (𐭧𐭥𐭯𐭲𐭭 xuftan)
     qwc: ["mayllay", "majʎaj"],  // González Holguín, Vocabulario (1608) "Mayllani. Lavar alguna cosa. ... Mayllak ... Lavandero" https://archive.org/details/vocabulariodelal01gonz; IPA: 1sg mayllani → infinitive in -y as row verbs (mikhuy, upyay); ll = /ʎ/ as row lluqʼi
+    ar_lev: ["يغسل", "jiɣsil"],  // English Wiktionary 'غسل' (South Levantine Arabic, form I ḡasal, conjugation table: subjunctive 3sg m. يغسل yiḡsil) "غسل ḡasal 'to wash (things)'; Form II غسّل ḡassal 'to wash (one's hands, face etc.)'" https://en.wiktionary.org/wiki/غسل; IPA: Wiktionary ajp-IPA /ˈɣa.sal/ [verifier: Verb confirmed: 'to wash (things)'. But this row cites verbs in the imperfect 3sg (ياكل /jaːkol, يشرب /jiʃɾab, يعرف /jiʕrif), not the past-tense lemma غسل. I us]
+    tpi: ["wasim", "wasim"],  // Wikibooks 'English / Tok Pisin dictionary' "wash - wasim; dish cloth - hap laplap bilong wasim plet" https://en.wikibooks.org/wiki/English_/_Tok_Pisin_dictionary; IPA: regular Tok Pisin orthography (row: wara /wara, liklik /liklik)
+    tyv: ["чуур", "tɕuːr"],  // English Wiktionary 'чуур' (Tuvan) "чуур verb: to clean, to wash (from Proto-Turkic *yu(b)- 'to wash')" IPA: regular Tuvan orthography (row: чиир /tɕiːr, чуурга /tɕuːrˈɣa)
+    kum: ["жувмакъ", "dʒuwˈmaq"],  // English Wiktionary 'жувмакъ' (Kumyk), via kaikki.org "жувмакъ (juwmaq) verb: to wash; cognate Tuvan чуур, Turkish yumak" https://kaikki.org/dictionary/Kumyk/; IPA: Kumyk orthography as used in the row: (жума /dʒuˈma), (сув /suw), with final stress (ашамакъ /aʃaˈmaq)
+    smn: ["poossâđ", "ˈpoːsːɐð"],  // Wiktionary (via kaikki.org Inari Sami extract) 'poossâđ' "poossâđ verb: to wash" https://kaikki.org/dictionary/Inari%20Sami/; IPA: Inari Sami orthography as in the row (juuhâđ /ˈjuːhɐð, purrâđ /ˈpurːɐð): oo=/oː/, ss=/sː/, â=/ɐ/, đ=/ð/
+    pa: ["ਧੋਣਾ", "t̪ʰoː˨ɳaː"],  // English Wiktionary 'ਧੋਣਾ' (Punjabi; ref. Singh), IPA /t̪ʰoː˨.ɳɑː/ "ਧੋਣਾ verb: to wash with water — IPA /t̪ʰoː˨.ɳɑː/" https://en.wiktionary.org/wiki/ਧੋਣਾ; IPA: IPA copied from the Wiktionary entry (only the syllable dot dropped) [verifier: Confirmed: 'to wash with water', IPA /t̪ʰoː˨.ɳɑː/. The row writes ā as /aː/, not /ɑː/ (ਖਾਣਾ /kʰaːɳaː, ਪੀਣਾ /piːɳaː), so I changed ɑː to aː and kept the tone mar]
+    zh_hf: ["洗", "sɿ˨˦"],  // lexibank beidasinitic (Beijing Univ. 汉语方言词汇) Hefei WASH; en.wiktionary Module:dialect synonyms/zh/洗 "Hefei,585_wash,sɿ²⁴ (Segments 's ɿ ²⁴'; Value field has a mis-encoded ɿ); dial-syn: ["Hefei"] = { "洗" }" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beidasinitic Hefei sɿ²⁴; tone 24 is the row's shang value (水 ʂuɪ˨˦, 鸟 ȵiɔ˨˦)
+    zh_nj: ["洗", "ɕi˨˩˨"],  // lexibank liusinitic (Liu et al. 2007) Nanjing WASH "Nanjing,154_wash,ɕi¹¹" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Liu gives ɕi¹¹ (shang). The row writes Nanjing shang as ˨˩˨ (水 ʂuəi˨˩˨, 土 tʰu˨˩˨), so the tone is mapped to that
+    wuu_wz: ["洗", "sei˧˥"],  // en.wiktionary Module:dialect synonyms/zh/洗; lexibank beidasinitic Wenzhou WASH; lexibank liusinitic Wenzhou WASH "dial-syn ["Wenzhou"] = { "洗", "盪" }; beidasinitic Wenzhou,585_wash,sei⁴⁵ (also duɔ²⁴ 盪); liusinitic Wenzhou,154_wash,sei²⁴²"; IPA: Segments sei come from both datasets. The tone is the row's Wenzhou shang ˧˥ (水 sɿ˧˥, 火 fu˧˥), and beida gives 45, also shang
+    wuu_jh: ["汏", "dɑ˩˦"],  // en.wiktionary Module:dialect synonyms/zh/洗; en.wiktionary 汏 zh-pron (Wu, Jinhua) "dial-syn ["Jinhua"] = { "洗", "汏" }; 汏 (Jinhua) Wugniu: 6da, Sinological IPA (Jinhua): /dɑ¹⁴/"; IPA: Wiktionary Jinhua /dɑ¹⁴/. The row uses yangqu ˩˦ (大 duɤ˩˦). 洗 is listed too, but Wiktionary gives no Jinhua reading for it, so only 汏 is recorded
+    zh_tang: ["洗", "sɛj"],  // en.wiktionary 洗 zh-pron (Middle Chinese, Pulleyblank); Du Fu 杜甫 poem title 洗兵馬 'Washing the weapons and horses' "Pulleyblank /sɛjX/"; IPA: Pulleyblank EMC without the tone letter, as the row writes (天 tʰɛn, 背 pwəj)
+    it_dan: ["lavare", "laˈvare"],  // Dante, Divina Commedia, Purgatorio I 95–96 (Project Gutenberg #1000) "d'un giunco schietto e che li lavi 'l viso," https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography; the infinitive is given as the row's verb form
+    es_sgl: ["lavar", "laˈβaɾ"],  // Cervantes, Don Quijote (Project Gutenberg #2000) "Acabóse de lavar los hermosos pies" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular orthography with the row's intervocalic lenition (agua ˈaɣwa): v = β, final r = ɾ
+    el_kath: ["πλύνω", "ˈplino"],  // el.wiktionary πλύνω; el.wiktionary πλένω "πλύνω {{ΔΦΑ|el|ˈpli.no}} (variant of πλένω); πλένω < grc πλύνω: με νερό … καθαρίζω τα ρούχα, τα πιάτα"; IPA: el.wiktionary IPA ˈpli.no
+    xag: ["bockʼe-", "botskʼe"],  // Gippert & Schulze 2023, 'The Language of the Caucasian Albanians', Caucasian Albania handbook, §verbs (complex verbs with petrified auxiliaries) "boc-ḳ-esown 'wash' ... present stems ... boc-e-ḳa- (bocḳ-esown 'wash') ... bocḳesown 'wash' vs. [Udi] oc̣ḳesun 'id.'" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: Gippert's transliteration c = /ts/, ḳ = /kʼ/; row writes the infinitive stem minus -sown with ḳ as kʼ (cf. sleep=baskʼe- from bas-ḳ-esown, fire cʼe /tsʼe)
   }
 };

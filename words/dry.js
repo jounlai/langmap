@@ -536,6 +536,12 @@ WORDS.dry = {
     fkv: "kuiva",
     fit: "kuiva",
     osx: "thursuz",
+    ar_lev: "nashif",
+    nds: "drugiz",
+    aii: "plain",
+    sd: "suskas",
+    nan_pn: "jiao",
+    nan_ph: "jiao",
   },
   family2: {
     it: "plain",
@@ -1040,5 +1046,11 @@ WORDS.dry = {
     fkv: ["kuiva", "ˈkuiʋɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup tørr "tørr (adj.) (adj.) kuiva Huden er tørr. Iho oon kuiva." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=tørr; IPA: Row orthography (ɑ for a, ʋ for v as in valkkee /ˈʋɑlkːeː/)
     fit: ["kuiva", "ˈkuiʋɑ"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup torr "torr (A) 1. (A) kuiva … upp på torra land kuivale maale" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=torr; IPA: Row orthography (ɑ, ʋ as in valkea /ˈʋɑlkeɑ/)
     osx: ["thurri", "ˈθurri"],  // English Wiktionary, Old Saxon thurri (from Proto-West Germanic *þurʀī) "thurri (adjective): dry. From Proto-West Germanic *þurʀī, from Proto-Germanic *þursuz" https://en.wiktionary.org/wiki/thurri; IPA: Row-regular: th = /θ/ (cf. sister row ofs thurre /ˈθurre/); geminate rr written double, as in the row's fiur / Old Saxon conventions
+    ar_lev: ["ناشف", "naːʃif"],  // English Wiktionary, ناشف, South Levantine Arabic section "South Levantine Arabic ... IPA ( key ) : /naː.ʃif/ , [ˈnæː.ʃɪf] ... Adjective ناشف • ( nāšef ) ... dry Synonym: جافّ ( jāff )" https://en.wiktionary.org/wiki/ناشف; IPA: Wiktionary phonemic IPA, the same as the sibling ar_ps/ar_jo cells (ناشف naːʃif)
+    nds: ["dröög", "drøːç"],  // en.wiktionary dröög (Low German) + dry translation table "Low German … Adjective dröög (comparative dröger, superlative dröögst) (most northern dialects) dry" https://en.wiktionary.org/wiki/dröög; IPA: regular Low German spelling: öö = /øː/, final g after a front vowel = [ç]; row style goot ɡoːt, vull fʊl
+    aii: ["ܝܒܝܫܐ", "jabbiːʃa"],  // en.wiktionary ܝܒܝܫܐ (Assyrian Neo-Aramaic) "(Standard) IPA: [jabbiːʃɑː] Adjective ܝܲܒܝܼܫܵܐ (yabīšā) … dry, arid (not wet; lacking moisture or humidity)" https://en.wiktionary.org/wiki/ܝܒܝܫܐ; IPA: Wiktionary IPA, final vowel as 'a' in the row style (ܛܒܐ tˤaːwa, ܡܠܝܐ milja); unvocalised spelling like the row
+    sd: ["سڪل", "sʊkəlʊ"],  // en.wiktionary سڪل (Sindhi), citing Baloch's Jāmiʻ Sindhī lughāta "Adjective سُڪَلُ • (sukalu) (Devanagari सुकलु) dry" https://en.wiktionary.org/wiki/سڪل; IPA: vocalised spelling سُڪَلُ / translit sukalu, in the row style (ڀريل bʱərjəlʊ, سٺو sʊʈʰo)
+    nan_pn: ["焦", "ta˧˧"],  // English Wiktionary, 乾/焦: Dialectal synonyms of 乾 ('dry') + 焦 Hokkien pronunciation "Penang (Hokkien) 焦 ... 焦: Pe̍h-ōe-jī : ta ... Sinological IPA ( Quanzhou ) : /ta³³/ ... Definitions 焦 ( Min ) dry" https://en.wiktionary.org/wiki/焦; IPA: The word for Penang comes from the dialect table. The POJ reading ta is tone 1, and Penang tone 1 is ˧˧ in this row (新 sin˧˧, 飛 pue˧˧) and in Wiktionary's Penang IPA (花 hua³³, 千 tsʰeŋ³³)
+    nan_ph: ["焦", "ta˧˧"],  // English Wiktionary, 乾/焦: Dialectal synonyms of 乾 ('dry') + 焦 Hokkien pronunciation "Manila (Hokkien) 焦 ... Pe̍h-ōe-jī : ta ... Sinological IPA ( Quanzhou ) : /ta³³/" https://en.wiktionary.org/wiki/焦; IPA: The word for Manila comes from the dialect table. POJ ta is tone 1, which is ˧˧ in this row (新 sin˧˧, 飛 pe˧˧) and in Wiktionary's Philippines IPA (花 hue³³)
   }
 };

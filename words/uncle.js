@@ -624,6 +624,26 @@ WORDS.uncle = {
     quy: "split",
     tum: "split",
     alt: "split",
+    hak_hl: "split",
+    nan_te: "split",
+    nan_qz: "split",
+    zh_cd: "split",
+    zh_sc: "split",
+    zh_wh: "split",
+    zh_jn: "split",
+    zh_nj: "split",
+    zh_db: "split",
+    zh_zz: "split",
+    yue_ts: "split",
+    yue_nn: "split",
+    yue_dg: "split",
+    nan_pn: "split",
+    wuu_hz: "split",
+    wuu_jh: "split",
+    wuu_sz: "split",
+    wuu_nb: "split",
+    wuu_wz: "split",
+    yug: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1190,5 +1210,25 @@ WORDS.uncle = {
     quy: ["kaka", "kaka"],  // en.wiktionary kaka (Quechua) + en uncle translations (quy) "# maternal uncle # father-in-law of a man"; IPA: Regular orthography
     tum: ["sibweni", "sibweni"],  // en.wiktionary sibweni (Tumbuka) "tum-noun 1a # maternal uncle"; IPA: Regular orthography as row's maji madʒi
     alt: ["таай", "taːj"],  // en.wiktionary таай (Southern Altai) + en uncle translations (ага, таай) "alt-noun # maternal uncle"; IPA: Regular orthography (doubled vowel long, as суу suː)
+    hak_hl: ["阿叔", "a˧˧ ʃuk˥"],  // 臺灣客家語常用詞辭典 (MOE) via moedict.tw/h "阿叔 稱謂。用以稱呼自己父親的弟弟。 四⃞a²⁴sug² 海⃞a³³shug⁵" https://www.moedict.tw/h/阿叔; IPA: MOE Hailu (海) reading a33 shug5; also Wiktionary 阿叔 Hailu /a³³ ʃuk⁵/; row tone letters (阿 a˧˧) and sh→ʃ. Father's younger brother, as the nan/hak_tw rows give
+    nan_te: ["阿叔", "a˧˧ tsek˨"],  // en.wiktionary 阿叔 (Teochew pronunciation) + uncle translation table "Teochew Peng'im: a1 zêg4 … Sinological IPA: /a³³⁻²³ t͡sek̚²/; uncle table: Teochew 阿叔 (father's younger brother)" https://en.wiktionary.org/wiki/阿叔; IPA: Wiktionary Teochew IPA in citation tones, unreleased mark dropped as the row does (骨 kuk˨, 阿妈 a˧˧). Father's brother; mother's brother is 阿舅
+    nan_qz: ["阿叔", "a˥˥˦ tsiak˥"],  // en.wiktionary 阿叔 (Hokkien, Quanzhou) "(Quanzhou, Jinjiang, Philippines) POJ: á-chiak … Sinological IPA: /a⁵⁵⁴⁻²⁴ t͡siak̚⁵/" https://en.wiktionary.org/wiki/阿叔; IPA: Wiktionary Quanzhou IPA, citation tones as the row writes them (水 tsui˥˥˦, 骨头 kut˥)
+    zh_cd: ["叔叔", "su˨˩ su"],  // en.wiktionary 叔父 dial-syn (Chengdu 叔叔, 伯兒) + 叔 zh-pron (Chengdu) "Southwestern Mandarin | Chengdu | 叔叔, 伯兒; 叔 (Chengdu) Sinological IPA: /su²¹/" https://en.wiktionary.org/wiki/叔叔; IPA: Wiktionary Chengdu /su²¹/; second syllable neutral as row (妈妈 ma˥˥ ma). Father's younger brother; mother's brother 舅舅
+    zh_sc: ["叔叔", "su˨˩ su˨˩"],  // en.wiktionary 叔父 dial-syn (Chengdu 叔叔) + 叔 zh-pron (Sichuanese) "Chengdu | 叔叔, 伯兒; 叔 (Chengdu) Sichuanese ... /su²¹/" https://en.wiktionary.org/wiki/叔叔; IPA: Wiktionary Sichuanese /su²¹/; row repeats tone (妈妈 ma˥ ma˥). Father's younger brother; mother's brother 舅舅
+    zh_wh: ["叔叔", "sou˨˩˧ sou"],  // en.wiktionary 叔父 dial-syn (Wuhan 叔叔, 小爹) + MCPDict 武汉 "Wuhan | 叔叔, 小爹; MCPDict 武汉: 叔 s ou 213 陽平" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict Wuhan 213; neutral second syllable as row (妈妈 ma˥˥ ma). Mother's brother: 舅爺/舅伯/舅舅
+    zh_jn: ["叔叔", "ʂu˨˩˧ ʂu"],  // en.wiktionary 叔父 dial-syn (Jinan 叔叔, 叔) + MCPDict 济南 "Jinan | 叔叔, 叔; MCPDict 济南: ʂu 陰平213 ...叔" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict Jinan 213; neutral second syllable as row (肚子 tu˥˥ tsɿ). Mother's brother 舅舅
+    zh_nj: ["叔叔", "ʂuʔ˥ ʂuʔ"],  // en.wiktionary 叔父 dial-syn (Nanjing 叔叔, 阿屋) + 叔 zh-pron (Nanjing) "Jianghuai Mandarin | Nanjing | 叔叔, 阿屋; 叔 Nanjing Pinyin shuq5 Sinological IPA /ʂuʔ⁵/" https://en.wiktionary.org/wiki/叔叔; IPA: Wiktionary Nanjing /ʂuʔ⁵/; neutral second syllable as row (肚子 tu˦ tsɿ). Mother's brother 舅舅
+    zh_db: ["叔叔", "ʂu˨˦ ʂu"],  // en.wiktionary 叔父 dial-syn (Harbin 叔叔, 叔) + MCPDict 哈尔滨 "Harbin | 叔叔, 叔; MCPDict 哈尔滨: u ʂ ... [2]赎孰熟=叔" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict tone 2 (24, row 树皮 pʰi˨˦); neutral second syllable as row. Mother's brother 舅/舅舅
+    zh_zz: ["叔", "ʂu˥˧"],  // en.wiktionary 叔父 dial-syn (Zhengzhou 叔) + MCPDict 鄭州方言志 "Zhengzhou | 叔; MCPDict 鄭州: ʂ u 3 暑鼠黍署叔" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict tone 3 = 53 (row 嘴 tsuei˥˧). Mother's brother 舅
+    yue_ts: ["阿叔", "ʔa˧˧ sɵk˥˥"],  // en.wiktionary 阿叔 zh-pron (Taishanese) + 叔父 dial-syn (Taishan 阿叔) "(Taishanese, Taicheng) ... /a³³ sɵk̚⁵⁵/; Taishan | 阿叔" https://en.wiktionary.org/wiki/阿叔; IPA: Wiktionary Taishan IPA; glottal onset as row (阿爸 ʔa˧˧). Mother's brother 舅/阿舅
+    yue_nn: ["阿叔", "a˧˧ ʃʊk˥"],  // en.wiktionary 叔父 dial-syn (Nanning 阿叔, 叔) + MCPDict 南寧白話 "Nanning | 阿叔, 叔; MCPDict 南寧: 阿 ∅a33 aa3; 叔 ʃʊk5 suk1" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict Nanning tone values (33, 5). Mother's brother 舅父
+    yue_dg: ["阿叔", "ʔa˨˧ ʃok˥"],  // en.wiktionary 叔父 dial-syn (Dongguan 阿叔, 叔) + MCPDict 东莞 (莞城) + Wiktionary 阿叔 (Dongguan, Guancheng /a³² sɔk̚⁴⁴/) "Dongguan | 阿叔, 叔; MCPDict 东莞 莞城 叔 ʃok⁵" https://en.wiktionary.org/wiki/阿叔; IPA: MCPDict 莞城 叔 ʃok⁵; 阿 as row (阿妈 ʔa˨˧). Mother's brother 阿舅/母舅
+    nan_pn: ["叔", "tsek˧"],  // en.wiktionary 叔父 dial-syn (Penang (Hokkien) 叔) + MCPDict 檳城閩南話字表 "Penang (Hokkien) | 叔; MCPDict 檳城: *ek ts [7]積叔燭績寂" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict tsek [7]; row [7]=˧ (國 kɔk˧). Mother's brother 阿舅
+    wuu_hz: ["叔叔", "soʔ˥ soʔ˥"],  // en.wiktionary 叔父 dial-syn (Hangzhou 小伯伯, 叔叔) + 阿叔 zh-pron (Hangzhou 叔 soʔ⁵⁵) "Hangzhou | 小伯伯, 叔叔; 阿叔 (Northern: Hangzhou) /ɑ³³ soʔ⁵⁵/" https://en.wiktionary.org/wiki/叔叔; IPA: Wiktionary Hangzhou 叔 soʔ⁵⁵, 陰入 written ˥ as row (國 koʔ˥). Mother's brother 娘舅
+    wuu_jh: ["叔叔", "ɕioʔ˦ ɕioʔ˦"],  // en.wiktionary 叔父 dial-syn (Jinhua 叔叔, 叔) + 叔 zh-pron (Jinhua) "Jinhua | 叔叔, 叔叔兒, 叔...; 叔 (Jinhua) Sinological IPA: /ɕioʔ⁴⁴/" https://en.wiktionary.org/wiki/叔叔; IPA: Wiktionary Jinhua /ɕioʔ⁴⁴/, written ˦ as row (阿 əʔ˦). Mother's brother 娘舅
+    wuu_sz: ["阿叔", "aʔ˥ soʔ˥"],  // en.wiktionary 叔父 dial-syn (Suzhou 阿叔, 叔叔, 好叔) + 阿叔 zh-pron (Suzhou) + MCPDict 蘇州 "Suzhou | 阿叔...; 阿叔 (Northern: Suzhou) /aʔ⁴⁴ soʔ⁴⁴/; MCPDict 蘇州 阿 aʔ 7, 叔 s oʔ 7" https://en.wiktionary.org/wiki/阿叔; IPA: MCPDict citation tone 7 (陰入) written ˥ as row (國 kuəʔ˥). Mother's brother 娘舅
+    wuu_nb: ["阿叔", "ɐʔ˥˥ soʔ˥˥"],  // en.wiktionary 叔父 dial-syn (Ningbo 阿叔) + MCPDict 宁波江北 "Ningbo | 阿叔; MCPDict 宁波: #oʔ s [5]...叔" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict soʔ 陰入 5; 阿 ɐʔ˥˥ as row (阿爸 ɐʔ˥˥). Mother's brother 娘舅
+    wuu_wz: ["阿叔", "a˧˩˧ ɕɤu˧˩˧"],  // en.wiktionary 叔父 dial-syn (Wenzhou 阿叔, 阿大) + MCPDict 温州方言同音字表2.0 "Wenzhou | 阿叔, 阿大; MCPDict 温州: 阿 a 阴入 詞頭; 叔 ɕɤu 阴入" https://en.wiktionary.org/wiki/叔叔; IPA: MCPDict 阴入 both; row writes 阴入 阿 as ˧˩˧ (阿爸 a˧˩˧). Mother's brother 舅舅/娘舅
+    yug: ["хой", "xoj"],  // StarLing Yenisseian etymological database, entry PY *χɔj 'uncle, aunt', citing Werner 2, 127 and SSE 304 "Proto-Yenisseian: *χɔj ... Meaning: uncle, aunt Ket: qōj ... Yug: xoj, pl. xoje:ŋ 3 Kottish: hai, pl. hajan "uncle"" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cyenisey%5Cyenet&first=1&text_meaning=uncle&method_meaning=substring; IPA: Phonemic transcription in the source (xoj); Cyrillic х = x as in the row (хем /xem). Note: the source glosses the word 'uncle, aunt', and Kottish cognate hai = 'uncle'
   },
 };

@@ -831,6 +831,11 @@ WORDS.island = {
     fia: "plain",
     alq: "menehsi",
     jbo: "plain",
+    nan_xm: "dao",
+    nan_zz: "dao",
+    nan_qz: "dao",
+    nan_te: "dao",
+    wuu_nb: "dao",
   },
   routes: {
     insula: {"color":"#2563eb","emoji":"🏛️","en":"from Latin īnsula (isla, île, Insel)","ja":"ラテン語 īnsula から (isla, île, Insel)","ko":"라틴어 īnsula에서 (isla, île, Insel)","zh":"来自拉丁语 īnsula (isla, île, Insel)","yue":"嚟自拉丁語 īnsula (isla, île, Insel)","vi":"từ tiếng Latinh īnsula (isla, île, Insel)","th":"จากภาษาละติน īnsula (isla, île, Insel)","id":"dari īnsula Latin (isla, île, Insel)","hi":"लैटिन īnsula से (isla, île, Insel)","de":"aus lateinisch īnsula (isla, île, Insel)","fr":"du latin īnsula (isla, île, Insel)","it":"dal latino īnsula (isla, île, Insel)","es":"del latín īnsula (isla, île, Insel)","pt":"do latim īnsula (isla, île, Insel)","ru":"от латинского īnsula (isla, île, Insel)","uk":"від латинського īnsula (isla, île, Insel)","ar":"من اللاتينية īnsula (isla, île, Insel)","he":"מהלטינית īnsula (isla, île, Insel)","sw":"kutoka Kilatini īnsula (isla, île, Insel)"},
@@ -1617,5 +1622,10 @@ WORDS.island = {
     fia: ["áarti", "áːrti"],  // Satzinger 2018, Short Archaeological Wordlist in English, Sudani Arabic and Nobiin (AcrossBorders, web.archive.org copy .
     alq: ["minitig", "minitiɡ"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     jbo: ["daplu", "ˈdaplu"],  // jbovlaste (Lojban official dictionary), gismu daplu "x1 is an island/atoll/key of [material/properties] x2 in surroundings/body x3" https://jbovlaste.lojban.org/dict/daplu; IPA: regular Lojban orthography, penultimate stress (row: djacu /ˈdʒaʃu/)
+    nan_xm: ["岛", "to˥˧"],  // en.wiktionary 島 zh-pron (Hokkien: Xiamen, Zhangzhou…) "Sinological IPA (Xiamen, Zhangzhou, Kinmen): /to⁵³/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Xiamen reading of 島 'island'. The dial-syn table lists no Xiamen form, so this rests on the word's own Xiamen reading
+    nan_zz: ["岛", "to˥˧"],  // en.wiktionary 島 zh-pron (Hokkien: Xiamen, Zhangzhou…) "Sinological IPA (Xiamen, Zhangzhou, Kinmen): /to⁵³/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Zhangzhou reading of the word 島 'island'
+    nan_qz: ["岛", "tɔ˥˥˦"],  // en.wiktionary 島 zh-pron (Hokkien: Quanzhou, Jinjiang…) "Sinological IPA (Quanzhou, Jinjiang): /tɔ⁵⁵⁴/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Quanzhou reading; row 上 ˥˥˦
+    nan_te: ["岛", "tau˥˨"],  // en.wiktionary 島 zh-pron (Teochew) "( Teochew ) Peng'im: dao2 … Sinological IPA /tau⁵²/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Teochew; row 上 ˥˨ (水 tsui˥˨)
+    wuu_nb: ["岛", "tɔ˧˨˥"],  // en.wiktionary 島 zh-pron (Wu, Northern) "Sinological IPA (Ningbo): /tɔ³²⁵/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Ningbo 325 = row 上 (水 sɿ˧˨˥)
   },
 };

@@ -638,6 +638,13 @@ WORDS.leaf = {
     de_lut: "bladaz",
     es_sgl: "folium",
     ja_kanbun: "pa",
+    ar_ps: "waraq",
+    ar_jo: "waraq",
+    yue_ts: "ye",
+    nan_ph: "ruo",
+    hsn_hy: "ye",
+    it_dan: "folium",
+    la_late: "folium",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1248,5 +1255,12 @@ WORDS.leaf = {
     de_lut: ["Blat", "blat"],  // Luther Bible 1545 (letzte Hand), 1. Mose 8:11 with Luther's gloss, via bibel-online.net "Vnd sihe / ein Oleblat … Das blat bedeut das Euangelium" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/8/; IPA: row-regular Luther-era German (row: Handt /hant/)
     es_sgl: ["hoja", "ˈoʃa"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "que no se mueve la hoja en el árbol sin la voluntad de Dios" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: hija /ˈiʃa/, ojo /ˈoʃo/)
     ja_kanbun: ["葉", "ha"],  // KANJIDIC (via kanjiapi.dev) kun readings of 葉 "葉 kun: は; meanings: leaf" https://kanjiapi.dev/v1/kanji/葉; IPA: row-regular kun reading (row: 齒 /ha/)
+    ar_ps: ["ورقة", "ˈwaraʔa"],  // English Wiktionary, South Levantine Arabic entry ورقة (kaikki.org South Levantine Arabic dump) "ورقة (waraʔa) noun: leaf; sheet of paper, piece of paper. IPA (Urban) /wa.ra.ʔe/, /wa.ra.ʔa/; (Bedouin) /wa.ra.ɡa/" https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%82%D8%A9#South_Levantine_Arabic; IPA: Wiktionary urban South Levantine (Palestinian) IPA /wa.ra.ʔa/; stress marked like the row's ˈʃaʒara
+    ar_jo: ["ورقة", "waraɡa"],  // English Wiktionary, South Levantine Arabic entry ورقة (kaikki.org dump) "ورقة noun: leaf; sheet of paper. IPA (Bedouin) /wa.ra.ɡa/" https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%82%D8%A9#South_Levantine_Arabic; IPA: Wiktionary Bedouin-type South Levantine IPA /wa.ra.ɡa/. The ar_jo row uses ɡ for qaf (ɡamar, ɡird, ʃarɡ), and leaves stress unmarked as in ʃaʒara
+    yue_ts: ["叶", "jiap˨˩"],  // English Wiktionary 葉: Dialectal synonyms of 葉子 'leaf' (Taishan: 葉) + Taishanese pronunciation "Cantonese ... Taishan 葉 ... (Taishanese, Taicheng) Wiktionary: yiap4 / yiap5 Sinological IPA /jiap̚²¹/, /jiap̚³²/ Note: yiap5 - surname." https://en.wiktionary.org/wiki/%E8%91%89; IPA: Wiktionary Taicheng IPA /jiap̚²¹/ (the non-surname reading). The row writes stops without ̚ (ŋit˧˨) and uses simplified characters
+    nan_ph: ["箬", "hioʔ˨˦"],  // English Wiktionary 葉/箬: Dialectal synonyms of 葉子 'leaf' (Manila (Hokkien): 箬) + Hokkien pronunciation hio̍h "Southern Min ... Manila (Hokkien) 箬 ... Pe̍h-ōe-jī: hio̍h ... Sinological IPA (Quanzhou): /hioʔ²⁴/" https://en.wiktionary.org/wiki/%E8%91%89; IPA: Quanzhou-type IPA /hioʔ²⁴/ (Philippine Hokkien is Quanzhou/Jinjiang based). The row gives yang-entering as ˨˦ (tsioʔ˨˦, lit˨˦)
+    hsn_hy: ["叶子", "ie˩˩˨ tsɿ"],  // English Wiktionary 葉: dialect synonyms of 葉子 (Hengyang 葉子) + Hengyang ie2 /i̯e̞¹¹/ "Xiang ... Hengyang 葉子; (Hengyang) Wiktionary: ie2 Sinological IPA /i̯e̞¹¹/" https://en.wiktionary.org/wiki/%E8%91%89; IPA: Hengyang 葉 /i̯e̞¹¹/ from Wiktionary. Toneless suffix 子 as in the row's 星子 ɕin˦˦˥ tsɿ. Note: the row's other yangping cells use ˩˩˨, but the source gives 11 [verifier: The word and the tone (tone 2) are confirmed. Wiktionary writes Hengyang tone 2 as 11, but the hsn_hy row writes it ˩˩˨ everywhere (蛇 ɕia˩˩˨, 鱼 y˩˩˨, 龙 ləŋ˩˩˨, ]
+    it_dan: ["foglia", "ˈfɔʎʎa"],  // Dante, La Divina Commedia (Project Gutenberg #1012), Paradiso "e frutta sempre e mai non perde foglia" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular Italian orthography (gli = geminate ʎʎ), in the row's style (montagna /monˈtaɲɲa/)
+    la_late: ["folium", "ˈfɔljom"],  // Vulgate (Jerome), Psalm 1:3, vulgate.org "et erit tamquam lignum transplantatum iuxta rivulos aquarum quod fructum suum dabit in tempore suo et folium eius non defluet" https://www.vulgate.org/ot/psalms_1.htm; IPA: Late Latin vowel values as the row uses them (longus /ˈlɔŋɡos/, bonus /ˈbɔnos/). i before a vowel becomes j
   }
 };

@@ -710,6 +710,27 @@ WORDS.maize = {
     en_ng: "mahiz",
     omc: "plain",
     de_lut: "place",
+    hak_tw: "grain",
+    hak_hl: "grain",
+    zh_cd: "grain",
+    zh_sc: "grain",
+    nan_zz: "grain",
+    nan_te: "grain",
+    hyw: "place",
+    ca_va: "plain",
+    jbo: "plain",
+    zh_wh: "grain",
+    zh_lz: "grain",
+    zh_cq: "grain",
+    zh_km: "grain",
+    zh_xa: "grain",
+    zh_nj: "grain",
+    zh_jh: "grain",
+    zh_db: "grain",
+    zh_tj: "grain",
+    zh_jn: "grain",
+    yue_ts: "grain",
+    wuu_hz: "other",
   },
   routes: {
     mahiz: {"color":"#eab308","emoji":"🌽","en":"from Taíno mahiz (maíz, Mais, maïs)","ja":"タイノ語 mahiz から（maíz, Mais, maïs）","ko":"타이노어 mahiz에서 (maíz, Mais, maïs)","zh":"源自泰诺语 mahiz（maíz, Mais, maïs）","yue":"源自泰諾語 mahiz（maíz, Mais, maïs）","vi":"từ tiếng Taíno mahiz (maíz, Mais, maïs)","th":"จากภาษาไตโน mahiz (maíz, Mais, maïs)","id":"dari bahasa Taíno mahiz (maíz, Mais, maïs)","hi":"ताइनो mahiz से (maíz, Mais, maïs)","de":"aus Taíno mahiz (maíz, Mais, maïs)","fr":"du taïno mahiz (maíz, Mais, maïs)","it":"dal taíno mahiz (maíz, Mais, maïs)","es":"del taíno mahiz (maíz, Mais, maïs)","pt":"do taíno mahiz (maíz, Mais, maïs)","ru":"из таино mahiz (maíz, Mais, maïs)","uk":"з таїно mahiz (maíz, Mais, maïs)","ar":"من mahiz في لغة التاينو (maíz, Mais, maïs)","he":"מ-mahiz בטאינו (maíz, Mais, maïs)","sw":"kutoka Kitaino mahiz (maíz, Mais, maïs)"},
@@ -1395,5 +1416,26 @@ WORDS.maize = {
     en_ng: ["maize", "meːz"],  // Wiktionary corn: the maize sense is labelled US, Canada, Australia, New Zealand, while in the Commonwealth corn means any cereal crop; maize /meɪz/ is the general word, as in the en_za, en_jam rows. IPA with the row's FACE vowel (rain ɹeːn, snake sneːk).
     omc: ["mang", "maŋ"],  // Carrera de la Vega 1644, Arte de la lengua yunga, p. 186, as cited in Eloranta-Barrera Virhuez 2020, Mochica: grammatical topics and external relations (LOT 563), ch. 8 "na col mang / na-col-mang / one- NUM.CLF: load that a horse can carry -corn / 'one horse of corn' ... In the example provided in Carrera (1644) the load consists of maize." https://www.lotpublications.nl/Documents/563_fulltext.pdf; IPA: Row orthography rule: Carrera's <ng> is /ŋ/ (row polæng /polæŋ/, pong /poŋ/). Wikipedia's Mochica possession table, following Hovdhaugen 2004, gives the possessed form mangæ.
     de_lut: ["Türckisch Korn", "ˈtʏrkɪʃ kɔrn"],  // Leonhart Fuchs, New Kreüterbuch (Basel 1543), chapter 'Von Türckischem Korn'. The woodcut is catalogued as 'Neu Kräuterbuch, Türkisch Korn (Mais)' (Deutsche Digitale Bibliothek item BXESTDWMZEX7ZCLMFJECRNN4JV3JZPJL). Egenolff's 1546 copy of the cut is captioned 'Milium indicum (Turckisch korn, Welschen korn)' (URUS impression 51281). "Von Türckischem Korn … woodcut labelled 'Türckisch korn' (Mais); first brought into our land from Turkey, now common in many gardens" https://www.milavanilla.lima-city.de/Mais/Leonhart%20Fuchs_%20Das%20Kr%e4uterbuch%20von%201543%20-.pdf; IPA: row-regular Early New High German spelling (row style: Indianisch Han /ɪndiˈaːnɪʃ haːn/, Korn as in Berg/Stern) [verifier: The drafted PDF URL is dead (the host says 'Webseite inaktiv') and has no Wayback copy. I replaced it with sources I opened: the DDB record names Fuchs's Neu Kr]
+    hak_tw: ["包粟", "pau˨˦ siuk˨"],  // en.wiktionary 包粟 (zh-pron) and Module:dialect synonyms/zh/玉米 (Miaoli: 包粟) "h=pfs=pâu-siuk; '(chiefly Cantonese, Gan, Hakka) corn; maize'; Miaoli = { "包粟" } --also written as 包黍" https://en.wiktionary.org/wiki/包粟; IPA: Sixian Pha̍k-fa-sṳ pâu (yin ping 24) siuk (yin ru 2), in the row's tone letters (阿姆 a˨˦, 肉 ŋiuk˨)
+    hak_hl: ["包粟", "pau˥˧ siuk˥"],  // en.wiktionary 包粟 (zh-pron, Hailu) and Module:dialect synonyms/zh/玉米 (Hsinchu: 包粟) "hrs=h:bauˋ siug; Hsinchu = { "包粟" }" https://en.wiktionary.org/wiki/包粟; IPA: Hailu HRS bauˋ (yin ping 53), siug (yin ru 5), in the row's tone letters (灰 foi˥˧, 一 ʒit˥)
+    zh_cd: ["包谷", "pau˥˥ ku˨˩"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Chengdu) + 穀 zh-pron (Chengdu) "["Chengdu"] = { "玉麥", "玉米", "包穀" }; 穀 (Chengdu) Sinological IPA /ku²¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 包 pau˥˥ is the row's own (面包); 谷 from Wiktionary Chengdu /ku²¹/, written ˨˩
+    zh_sc: ["包谷", "pau˥ ku˨˩"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Chengdu, which is the row's point) + 穀 zh-pron (Chengdu) "["Chengdu"] = { "玉麥", "玉米", "包穀" }; 穀 (Chengdu) Sinological IPA /ku²¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 包 pau˥ is the row's own (面包); 谷 from Wiktionary Chengdu /ku²¹/, written ˨˩ as in row 肥 fei˨˩
+    nan_zz: ["麦穗", "bɛʔ˩˨˩ sui˨˨"],  // en.wiktionary 麥穗 (Hokkien: Zhangzhou be̍eh-sūi, /bɛ(ʔ)¹²¹⁻²¹ sui²²/; sense '(Xiamen and Zhangzhou Hokkien) corn; maize') + Module:dialect synonyms/zh/玉米 (Zhangzhou = 麥穗, 番黍, 番麥<dated>, 蘆黍<dated>) "mn=...zz:hoan-be̍eh; Sinological IPA (Zhangzhou) /huan⁴⁴⁻²² bɛʔ¹²¹/; '(chiefly ... Hokkien ...) corn; maize'" https://en.wiktionary.org/wiki/番麥; IPA: Wiktionary Zhangzhou IPA, citation tones (the row cites citation tones: 食 tsiaʔ˩˨˩) [verifier: The module marks 番麥 as dated in Zhangzhou and lists 麥穗 first. Changed to the current word, written in citation tones.]
+    nan_te: ["包谷", "pau˧˧ kok˨"],  // en.wiktionary 包穀 (Teochew Peng'im bao1 gog4, /pau³³⁻²³ kok̚²/; labelled Teochew) + Module:dialect synonyms/zh/玉米 (Shantou = 金黍米, 幼米仁, 薏米仁, 田螺米, 包穀) "mn-t=huang1 bhêh8; Teochew Peng'im huang1 bhêh8 /huaŋ³³⁻²³ beʔ⁴/; labelled 'Cambodian Teochew' among the regions" https://en.wiktionary.org/wiki/番麥; IPA: Wiktionary Teochew IPA, citation tones (as the row's 食 tsiaʔ˦) [verifier: The entry labels 番麥 only for Vietnam and Cambodian Teochew. The module gives Chaozhou, Shantou and Jieyang other words, and none of them is 番麥. 包穀 is attested f]
+    hyw: ["եգիպտացորեն", "jekʰibdɑtsʰoɾen"],  // en.wiktionary եգիպտացորեն (Armenian), Western Armenian pronunciation; fr.wiktionary maïs translations "(Western Armenian) IPA /jekibdɑt͡soˈɾen/ [jekʰibdɑt͡sʰoɾén]; Noun: maize, corn, Zea mays" https://en.wiktionary.org/wiki/եգիպտացորեն; IPA: Wiktionary Western Armenian phonetic IPA, in the row's style (ջուր tʃʰuɾ, no stress mark)
+    ca_va: ["dacsa", "ˈdaksa"],  // en.wiktionary dacsa (Catalan), citing DNV (Diccionari normatiu valencià) and DCVB "From Andalusian Arabic دَقْسَة daqsa; Noun: # corn, maize; Further reading: R:ca:DNV, R:ca:DCVB" https://en.wiktionary.org/wiki/dacsa; IPA: Regular Catalan/Valencian spelling (cs = ks, unstressed final a = a in Valencian), as the row's aigua ˈajɣwa
+    jbo: ["zumri", "ˈzumri"],  // jbovlaste (Lojban dictionary), gismu zumri "x1 is a quantity of maize/corn [grain] of species/strain x2" https://jbovlaste.lojban.org/dict/zumri; IPA: Regular Lojban orthography with penultimate stress, as the row's djacu ˈdʒaʃu
+    zh_wh: ["包谷", "pau˥˥ ku˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Wuhan) "["Wuhan"] = { "玉米", "包穀" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: Both syllables are the row's own: 包 pau˥˥ (面包) and 谷 ku˨˩˧ (布谷鸟)
+    zh_lz: ["包谷", "pau˧˩ ku˩˧"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Lanzhou) "["Lanzhou"] = { "包穀" } --written as 苞穀" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: Both syllables are the row's own: 包 pau˧˩ (面包) and 谷 ku˩˧ (布谷鸟)
+    zh_cq: ["包谷", "pau˥ ku˨˩"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Southwestern Mandarin, Chongqing) "["Chongqing"] = { "包穀" } --written as 苞穀" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 包 pau˥ is the row's own (面包); 谷 is 清入, which Chongqing merges into yangping, written ˨˩ in the row (一 i˨˩, 吃 tsʰɿ˨˩); Wiktionary gives the same value for Chengdu 穀 /ku²¹/
+    zh_km: ["包谷", "pʌo˦˦ ku˧˩"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Southwestern Mandarin, Kunming) "["Kunming"] = { "包穀", "玉麥" } --包穀 written as 苞穀" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 包 pʌo˦˦ is the row's own (面包); 谷 is 清入, which goes to yangping ˧˩ as in row 一 i˧˩, 吃 tʂʰʅ˧˩
+    zh_xa: ["玉米", "y˨˩ mi˥˧"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Xi'an) + 玉, 米 zh-pron (Xi'an) "["Xi'an"] = { "玉米", "包穀", "玉麥" }; 玉 (Xi'an) /y²¹/; 米 (Xi'an) /mi⁵³/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: Wiktionary Xi'an IPA; 米 mi˥˧ is also the row's rice cell
+    zh_nj: ["玉米", "y˦ mi˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Nanjing) + 玉 zh-pron (Nanjing) "["Nanjing"] = { "包蘆", "包穀", "玉蜀黍", "玉米" }; 玉 (Nanjing) /y⁴⁴/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 玉 from Wiktionary Nanjing /y⁴⁴/, written ˦ as the row writes 44 (四 sɿ˦, 大 ta˦); 米 mi˨˩˨ is the row's rice cell
+    zh_jh: ["玉米", "y˦˦ mi˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Nanjing, which is the row's point) + 玉 zh-pron (Nanjing) "["Nanjing"] = { "包蘆", "包穀", "玉蜀黍", "玉米" }; 玉 (Nanjing) /y⁴⁴/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 玉 /y⁴⁴/ written ˦˦ as in the row (四 sɿ˦˦, 大 ta˦˦); 米 mi˨˩˨ is the row's rice cell
+    zh_db: ["玉米", "y˥˧ mi˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Harbin) + 玉米 zh-pron (yùmǐ) "["Harbin"] = { "玉米", "包米" }; 玉米 Mandarin Pinyin yùmǐ" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: The row follows Standard Mandarin; 51 → ˥˧ (蛋 tan˥˧); 米 mi˨˩˧ is the row's rice cell
+    zh_tj: ["玉米", "y˥˧ mi˩˧"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Tianjin) "["Tianjin"] = { "玉米", "棒子" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 米 mi˩˧ is the row's rice cell; 玉 (次浊入 → departing, Mandarin yù) in the row's departing tone ˥˧ (四 sɿ˥˧, 大 tɑ˥˧)
+    zh_jn: ["玉米", "y˨˩ mi˥˥"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Jinan) "["Jinan"] = { "玉米", "棒子" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 米 mi˥˥ is the row's rice cell; 玉 (次浊入 → departing, Mandarin yù) in the row's departing tone ˨˩ (四 sɿ˨˩, 面 miɛ̃˨˩, 大 ta˨˩)
+    yue_ts: ["粟米", "ɬɵk˥˥ mai˥˥"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Taishan) + 粟, 米 zh-pron (Taishanese, Taicheng) "["Taishan"] = { "粟米" }; 粟 (Taicheng) /ɬɵk̚⁵⁵/; 米 /ᵐbai⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: Wiktionary Taicheng IPA, without the unreleased mark as in the row (黑 hak˥˥); 米 mai˥˥ is the row's rice cell
+    wuu_hz: ["六谷", "loʔ˨ koʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Hangzhou) + 穀 zh-pron (Hangzhou) "["Hangzhou"] = { "六穀", "玉粟", "玉米" }; 穀 Sinological IPA (Hangzhou) /koʔ⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 六 loʔ˨ is the row's own (礼拜六); 穀 from Hangzhou /koʔ⁵⁵/, written koʔ˥ as the row writes 国 koʔ˥
   },
 };

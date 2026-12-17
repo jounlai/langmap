@@ -804,6 +804,12 @@ WORDS.camel = {
     hak_hl: "luotuo",
     yue_ts: "luotuo",
     jbo: "plain",
+    zh_cd: "luotuo",
+    zh_wh: "luotuo",
+    zh_jn: "luotuo",
+    zh_lz: "luotuo",
+    zh_db: "luotuo",
+    nan_pn: "luotuo",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1552,5 +1558,11 @@ WORDS.camel = {
     hak_hl: ["駱駝", "lok˨ tʰo˥˥"],  // zh.wiktionary 駱駝, Hailu Hakka reading "(海陸，包含竹東) 客家語拼音: logˋ to; 國際音標: /lok² tʰo⁵⁵/" https://zh.wiktionary.org/wiki/駱駝; IPA: dictionary IPA; the row writes a checked tone as ˨ (食 ʃit˨) and uses traditional characters
     yue_ts: ["骆驼", "lɔk˥˥ huɔ˨˨"],  // zh.wiktionary 駱駝, Taishanese (Taicheng) reading "(台山話，台城) 維基詞典拼音: lok2 ho3; 國際音標: /lɔk̚⁵⁵ hᵘɔ²²/" https://zh.wiktionary.org/wiki/駱駝; IPA: dictionary IPA, with ᵘɔ written uɔ and no unreleased mark, as in the row (火 fuɔ˥˥, 黑 hak˥˥)
     jbo: ["kumte", "ˈkumte"],  // jbovlaste (official gismu definition) "kumte — x1 is a camel/llama/alpaca/vicuna/dromedary of species/breed x2" https://jbovlaste.lojban.org/dict/kumte; IPA: regular Lojban spelling, penultimate stress
+    zh_cd: ["骆驼", "no˨˩ tʰo˨˩"],  // en.wiktionary 駱駝 (Sichuanese) + dial-syn 駱駝 (Chengdu 駱駝) "(Chengdu) Sichuanese Pinyin: no2 to2 ... Sinological IPA: /no²¹ tʰo²¹/" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Chengdu IPA
+    zh_wh: ["骆驼", "no˨˩˧ tʰo˨˩˧"],  // en.wiktionary 駱駝 dial-syn (Wuhan 駱駝) + MCPDict 武汉 "Wuhan | 駱駝; MCPDict 武汉: 駱 n o 213 陽平; 駝 tʰ o 213 陽平" https://en.wiktionary.org/wiki/駱駝; IPA: MCPDict Wuhan, tone values stated (213)
+    zh_jn: ["骆驼", "luə˨˩ tʰuə˦˨"],  // en.wiktionary 駱駝 dial-syn (Jinan 駱駝) + MCPDict 济南 "Jilu Mandarin | Jinan | 駱駝; MCPDict 济南: luə 去聲21 ...駱; tʰuə 陽平42 ...駝" https://en.wiktionary.org/wiki/駱駝; IPA: MCPDict Jinan (21, 42)
+    zh_lz: ["骆驼", "nuɤ˩˧ tʰuɤ˦˦˨"],  // en.wiktionary 駱駝 dial-syn (Lanzhou 駱駝) + MCPDict 蘭州 "Lanzhou | 駱駝; MCPDict 蘭州: n uɤ 去聲 ... 駱{~駝}; tʰ uɤ 上聲 駝{駱~}" https://en.wiktionary.org/wiki/駱駝; IPA: MCPDict tone classes; row 去聲=˩˧ (大), 上聲=˦˦˨ (水 fei˦˦˨)
+    zh_db: ["骆驼", "lwo˥˧ tʰwo"],  // en.wiktionary 駱駝 dial-syn (Harbin 駱駝) + MCPDict 哈尔滨 "Harbin | 駱駝; MCPDict 哈尔滨: uo l [5]洛骆络; uo tʰ [0]驼{骆~}" https://en.wiktionary.org/wiki/駱駝; IPA: MCPDict 骆 tone 5 (53), 驼 neutral in 骆驼; uo written wo as in row (火 xwo)
+    nan_pn: ["駱駝", "lɔk˦ to˨˧"],  // en.wiktionary 駱駝 zh-pron (Penang) + dial-syn (Penang (Hokkien) 駱駝) "Sinological IPA (Penang): /lɔk̚⁴⁻³ to²³/" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Penang, citation tones
   },
 };

@@ -441,6 +441,14 @@ WORDS.airplane = {
     jv: "vehicle",
     fkv: "machine",
     fit: "ship",
+    jbo: "plain",
+    liv: "machine",
+    xh: "vehicle",
+    zh_xa: "machine",
+    cjy_xz: "machine",
+    ar_lb: "flyer",
+    ar_sy: "flyer",
+    ar_sa: "flyer",
   },
   routes: {
     bird: {"color":"#dc2626","emoji":"🐦","en":"bird (avion, ndege, tepoztototl)","ja":"鳥（avion、ndege、tepoztototl）","ko":"새 (avion, ndege, tepoztototl)","zh":"鸟（avion、ndege、tepoztototl）","yue":"雀鳥（avion、ndege、tepoztototl）","vi":"con chim (avion, ndege, tepoztototl)","th":"นก (avion, ndege, tepoztototl)","id":"burung (avion, ndege, tepoztototl)","hi":"पक्षी (avion, ndege, tepoztototl)","de":"Vogel (avion, ndege, tepoztototl)","fr":"oiseau (avion, ndege, tepoztototl)","it":"uccello (avion, ndege, tepoztototl)","es":"pájaro (avion, ndege, tepoztototl)","pt":"pássaro (avion, ndege, tepoztototl)","ru":"птица (avion, ndege, tepoztototl)","uk":"птах (avion, ndege, tepoztototl)","ar":"طائر (avion، ndege، tepoztototl)","he":"ציפור (avion, ndege, tepoztototl)","sw":"ndege wa angani (avion, ndege, tepoztototl)"},
@@ -460,6 +468,14 @@ WORDS.airplane = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        ar_sa: "loan",
+        ar_sy: "loan",
+        ar_lb: "loan",
+        cjy_xz: "calque",
+        zh_xa: "calque",
+        xh: "own",
+        liv: "own",
+        jbo: "plain",
         fit: "own",
         fkv: "loan",
         aa: "loan",
@@ -846,6 +862,14 @@ WORDS.airplane = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        ar_sa: "tayyare",
+        ar_sy: "tayyare",
+        ar_lb: "tayyare",
+        cjy_xz: "feiji",
+        zh_xa: "feiji",
+        xh: "plain",
+        liv: "plain",
+        jbo: "plain",
         fit: "plain",
         fkv: "fleug",
         aa: "tayyare",
@@ -1614,5 +1638,13 @@ WORDS.airplane = {
     jv: ["montor mabur", "mɔntɔr mabur"],  // en.wiktionary Javanese montor mabur (noun) "airplane"; airplane translations ꦩꦺꦴꦤ꧀ꦠꦺꦴꦂꦩꦧꦸꦂ (tr. montor mabur): montor "motor vehicle" + mabur "flying"; IPA in the row's style (o = ɔ as abot abɔt)
     fkv: ["flyyi", "ˈflyːi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup fly (noun) "fly (subst.) (subst.) flyyi, (subst.) ilmalaiva, (subst.) lentolaiva, (subst.) lentokonet" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=fly; IPA: Row orthography: yy = yː; the first-listed equivalent
     fit: ["lentolaiva", "ˈlentolɑiʋɑ"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup flygplan "flygplan (N) (N) lentolaiva, (N) lentokone To, (N) lentokonet Kie, (N) kone To" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=flygplan; IPA: Row orthography; the first-listed equivalent, with no dialect restriction
+    jbo: ["vinji", "ˈvinʒi"],  // jbovlaste Lojban dictionary, gismu 'vinji' (rafsi vij) "vinji — x1 ist ein Flugzeug/Fluggerät [fliegendes Transportmittel] zum Transportieren von Passagieren/Fracht x2 (gloss: airplane)" https://jbovlaste.lojban.org/dict/vinji; IPA: Lojban orthography j=/ʒ/, penultimate stress (row: djacu /ˈdʒaʃu)
+    liv: ["līndamašīn", "ˈliːndɑˌmɑʃiːn"],  // Wiktionary (via kaikki.org Livonian extract) 'līndamašīn' "līndamašīn noun: airplane, aeroplane — /ˈliːndɑˌmɑʃiːn/" https://kaikki.org/dictionary/Livonian/; IPA: Wiktionary phonemic IPA
+    xh: ["inqwelo-moya", "iŋǃʷelomoːja"],  // Wiktionary (via kaikki.org Xhosa extract) 'inqwelo-moya' "inqwelo-moya noun: airplane — [íŋǃʷélomôːja]" https://kaikki.org/dictionary/Xhosa/; IPA: Wiktionary phonetic transcription with tones removed, as in the row's toneless style (iqanda /iǃaːnda)
+    zh_xa: ["飞机", "fi˨˩ tɕi˨˩"],  // en.wiktionary Module:dialect synonyms/zh/飛機 (Xi'an) + MCPDict 西安.tsv "["Xi'an"] = { "飛機" }; MCPDict 西安: fi 陰平21 妃, 飛, 非; ʨi 陰平21 … 機" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/西安.tsv; IPA: MCPDict 西安 citation readings (陰平21 = ˨˩, as in the row's 灰 xuei˨˩)
+    cjy_xz: ["飞机", "fei˧˩˧ tɕi˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/飛機 (Xinzhou) + MCPDict 忻州秀容.tsv "["Xinzhou"] = { "飛機" }; 忻州秀容: #ei f[1]飞; #i tɕ[1]…机" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/忻州秀容.tsv; IPA: MCPDict 忻州 tone [1] (平上 313), as in the row's 书 su˧˩˧ and 水 suei˧˩˧
+    ar_lb: ["تيارة", "tijˈjaːra"],  // en.wiktionary North Levantine Arabic تيارة (via kaikki.org) "تيارة (tiyāra) /tij.jaː.ra/ [tɪˈjɑːɾɑ] — aeroplane, airplane, plane" https://en.wiktionary.org/wiki/تيارة; IPA: Wiktionary apc phonemic IPA, with the stress from its phonetic transcription (row marks stress: ˈkeːsak, ʃukuˈlaː)
+    ar_sy: ["تيارة", "tijˈjaːra"],  // en.wiktionary North Levantine Arabic تيارة (via kaikki.org) "تيارة (tiyāra) /tij.jaː.ra/ [tɪˈjɑːɾɑ] — aeroplane, airplane, plane" https://en.wiktionary.org/wiki/تيارة; IPA: Wiktionary apc (North Levantine = Syria/Lebanon) IPA, stress from the phonetic form
+    ar_sa: ["طيارة", "tˤajjaːra"],  // en.wiktionary Hijazi Arabic طيارة (via kaikki.org) "طيارة (ṭayyāra) /tˤaj.jaːra/ — airplane, aircraft" https://en.wiktionary.org/wiki/طيارة; IPA: Wiktionary Hijazi IPA (ar_sa already cites Hijazi entries, e.g. 'big', 'burn')
   }
 };

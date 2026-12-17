@@ -577,6 +577,30 @@ WORDS.die = {
     es_sgl: "mer",
     fr_class: "mer",
     qwc: "plain",
+    es_cr: "mer",
+    es_hn: "mer",
+    es_ni: "mer",
+    es_sv: "mer",
+    es_bo: "mer",
+    es_py: "mer",
+    es_pa: "mer",
+    fr_lu: "mer",
+    fr_cm: "mer",
+    fr_sn: "mer",
+    de_lu: "sterban",
+    nl_be: "sterban",
+    pt_mo: "mer",
+    pt_mz: "mer",
+    pt_ao: "mer",
+    en_ng2: "dawjan",
+    en_my: "dawjan",
+    ar_lev: "mawut",
+    jbo: "plain",
+    hsn_hy: "sij",
+    zh_nj: "sij",
+    zh_jh: "sij",
+    cjy_xz: "sij",
+    xag: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1126,5 +1150,29 @@ WORDS.die = {
     es_sgl: ["morir", "moˈɾiɾ"],  // Cervantes, Don Quijote I (1605), Project Gutenberg #2000 "desembolsase, si no quería morir por ello" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular (dormir doɾˈmiɾ, comer koˈmeɾ)
     fr_class: ["mourir", "murir"],  // La Fontaine, Fables (1668), Project Gutenberg #56327 "Dont la condition est de mourir de faim." https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row-regular (dormir dɔrmir)
     qwc: ["wañuy", "waɲuj"],  // González Holguín, Vocabulario (1607/1608) "Huañuni. Morir, o espirar, o desmayarse. … Morir. Huañuni, o ppittini." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín Huañuni → wañuy (hu = w, ñ = ɲ)
+    es_cr: ["morir", "moˈɾiɾ"],  // es.wiktionary morir (standard Spanish verb) "morir [moˈɾiɾ] — Llegar al fin de la vida propia. Dejar de estar vivo." https://es.wiktionary.org/wiki/morir; IPA: es.wiktionary AFI [moˈɾiɾ]
+    es_hn: ["morir", "moˈɾiɾ"],  // es.wiktionary morir "morir [moˈɾiɾ] — Llegar al fin de la vida propia. Dejar de estar vivo." https://es.wiktionary.org/wiki/morir; IPA: es.wiktionary AFI
+    es_ni: ["morir", "moˈɾiɾ"],  // es.wiktionary morir "morir [moˈɾiɾ] — Llegar al fin de la vida propia. Dejar de estar vivo." https://es.wiktionary.org/wiki/morir; IPA: es.wiktionary AFI
+    es_sv: ["morir", "moˈɾiɾ"],  // es.wiktionary morir "morir [moˈɾiɾ] — Llegar al fin de la vida propia. Dejar de estar vivo." https://es.wiktionary.org/wiki/morir; IPA: es.wiktionary AFI
+    es_bo: ["morir", "moˈɾiɾ"],  // es.wiktionary morir "morir [moˈɾiɾ] — Llegar al fin de la vida propia. Dejar de estar vivo." https://es.wiktionary.org/wiki/morir; IPA: es.wiktionary AFI
+    es_py: ["morir", "moˈɾiɾ"],  // es.wiktionary morir "morir [moˈɾiɾ] — Llegar al fin de la vida propia. Dejar de estar vivo." https://es.wiktionary.org/wiki/morir; IPA: es.wiktionary AFI
+    es_pa: ["morir", "moˈɾiɾ"],  // es.wiktionary morir "morir [moˈɾiɾ] — Llegar al fin de la vida propia. Dejar de estar vivo." https://es.wiktionary.org/wiki/morir; IPA: es.wiktionary AFI
+    fr_lu: ["mourir", "muʁiʁ"],  // fr.wiktionary mourir "mourir [mu.ʁiʁ] — Cesser de vivre ; devenir mort." https://fr.wiktionary.org/wiki/mourir; IPA: fr.wiktionary API [mu.ʁiʁ], syllable dot dropped as in row (manger mɑ̃ʒe)
+    fr_cm: ["mourir", "muʁiʁ"],  // fr.wiktionary mourir "mourir [mu.ʁiʁ] — Cesser de vivre ; devenir mort." https://fr.wiktionary.org/wiki/mourir; IPA: fr.wiktionary API
+    fr_sn: ["mourir", "muʁiʁ"],  // fr.wiktionary mourir "mourir [mu.ʁiʁ] — Cesser de vivre ; devenir mort." https://fr.wiktionary.org/wiki/mourir; IPA: fr.wiktionary API
+    de_lu: ["sterben", "ˈʃtɛʁbn̩"],  // de.wiktionary sterben "sterben [ˈʃtɛʁbn̩], [ˈʃtɛʁbm̩] — [1] intransitiv, von Lebewesen: aufhören zu leben" https://de.wiktionary.org/wiki/sterben; IPA: de.wiktionary IPA [ˈʃtɛʁbn̩]; row uses ʁ and n̩ (trinken ˈtʁɪŋkn̩)
+    nl_be: ["sterven", "ˈstɛrvən"],  // nl.wiktionary sterven "sterven / ˈstɛrvə(n) / — overgaan van levende toestand naar dode toestand" https://nl.wiktionary.org/wiki/sterven; IPA: nl.wiktionary /ˈstɛrvə(n)/ with final n kept as in row eten ˈeːtən
+    pt_mo: ["morrer", "muˈʁeɾ"],  // Priberam morrer; en.wiktionary morrer "Priberam: Cessar de viver. = FALECER… en.wikt: (Portugal) /muˈʁeɾ/ to die (to stop living)" https://en.wiktionary.org/wiki/morrer; IPA: Wiktionary Portugal IPA /muˈʁeɾ/ (row uses ʁ: terra ˈtɛʁɐ)
+    pt_mz: ["morrer", "muˈʁeɾ"],  // Priberam morrer; en.wiktionary morrer "Cessar de viver; (Portugal) /muˈʁeɾ/ to die" https://en.wiktionary.org/wiki/morrer; IPA: Wiktionary Portugal IPA
+    pt_ao: ["morrer", "muˈʁeɾ"],  // Priberam morrer; en.wiktionary morrer "Cessar de viver; (Portugal) /muˈʁeɾ/ to die" https://en.wiktionary.org/wiki/morrer; IPA: Wiktionary Portugal IPA
+    en_ng2: ["die", "daɪ"],  // en.wiktionary die "die /daɪ/ — To stop living; to become dead; to undergo death." https://en.wiktionary.org/wiki/die; IPA: Wiktionary /daɪ/ (row eye aɪ)
+    en_my: ["die", "daɪ"],  // en.wiktionary die "die /daɪ/ — To stop living; to become dead; to undergo death." https://en.wiktionary.org/wiki/die; IPA: Wiktionary /daɪ/ (row eye aɪ)
+    ar_lev: ["يموت", "jmuːt"],  // en.wiktionary مات (North Levantine Arabic) "North Levantine Arabic: māt (non-past ymūt) — to die; South Levantine: māt /maːt/, present bimūt — to die" https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AA; IPA: Wiktionary North Levantine non-past romanization ymūt; non-past 3sg as row ياكل
+    jbo: ["mrobi'o", "mroˈbiho"],  // jbovlaste mrobi'o (lujvo) "mrobi'o — b1 dies under conditions b3; x1 binxo lo morsi x2" https://jbovlaste.lojban.org/dict/mrobi'o; IPA: regular Lojban orthography (' = /h/), penultimate stress as row
+    hsn_hy: ["死", "sɿ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/死 + 死 zh-pron (Xiang, Hengyang) "["Hengyang"] = { "死" }; 死 (Hengyang) Sinological IPA /sɹ̩³³/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/死; IPA: Wiktionary Hengyang IPA; ɹ̩ written ɿ as in the row (四 sɿ˧˨˦), 33 written ˧˧ as in the row (水 ɕy˧˧)
+    zh_nj: ["死", "si˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/死 (Nanjing) + 死 zh-pron (Nanjing) "["Nanjing"] = { "死", "過世", "歸天", ... }; 死 (Nanjing) Nanjing Pinyin sǐ, Sinological IPA /si¹¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/死; IPA: Wiktionary Nanjing segment /si/; shang tone written ˨˩˨ as the row writes its shang syllables (水 ʂuəi˨˩˨, 火 xo˨˩˨, 手 ʂəu˨˩˨)
+    zh_jh: ["死", "si˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/死 (Jianghuai Mandarin, Nanjing, which is the row's point) + 死 zh-pron (Nanjing) "["Nanjing"] = { "死", "過世", ... }; 死 (Nanjing) Sinological IPA /si¹¹/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/死; IPA: Wiktionary Nanjing segment /si/; shang tone ˨˩˨ as row 水 suei˨˩˨, 给 ki˨˩˨, 五 u˨˩˨ (row point Nanjing, as in earlier zh_jh cells)
+    cjy_xz: ["死", "sɿ˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/死 (Jin, Xinzhou) "["Xinzhou"] = { "死", "回老家", "硬", ... } --死, 硬 given with 啢" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/死; IPA: Row-regular: 死 is 心母 止摄 like the row's 四 sɿ˥˨ (Taiyuan Jin 死 /sɹ̩⁵³/ on the Wiktionary 死 page); shang tone ˧˩˧ as row 水 suei˧˩˧, 手 ʂəu˧˩˧, 五 u˧˩˧
+    xag: ["biľa-", "biʎa"],  // Gippert & Schulze 2023, 'The Language of the Caucasian Albanians', Caucasian Albania handbook, Table XV and §verbs "bil'a- 'kill, die' (present stem) ... ṗowri < ṗow-ar-i (?) 'dead, having come to death' (pres. stem bil'a-) ... owṗ 'death' with present stem bil'a and past ṗowri ~ [Udi] bi(y)esun / bisun" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: /l'/ written ľ = /ʎ/ as in the row (ľaqʼ /ʎaqʼ); present stem used because the source says there is no infinitive stem
   }
 };

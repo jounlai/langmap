@@ -622,6 +622,24 @@ WORDS.year = {
     qwc: "plain",
     zh_wenyan_edu: "nian",
     gmy: "plain",
+    hak_hl: "nian",
+    sa_edu: "varsa",
+    nds: "jera",
+    ar_lev: "sanat",
+    zh_tj: "nian",
+    zh_jiao: "nian",
+    zh_zz: "nian",
+    zh_lz: "nian",
+    zh_km: "nian",
+    yue_nn: "nian",
+    wuu_hz: "nian",
+    wuu_nb: "nian",
+    wuu_jx: "nian",
+    hsn_hy: "nian",
+    zh_tang: "nian",
+    ja_kanbun: "nian",
+    xag: "plain",
+    zkt: "plain",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1218,5 +1236,23 @@ WORDS.year = {
     qwc: ["wata", "wata"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Quechua-Spanish part (archive.org vocabulariodelal01gonz) "Huata. El año ... Huatan huatan. Todos los años. Huata huntta. Vn año entero." https://archive.org/details/vocabulariodelal01gonz; IPA: row's normalised spelling (hu- = w, as row upyay); /wata/
     zh_wenyan_edu: ["年", "niːn˨˩"],  // CUHK 粵語審音配詞字庫 (Lexi-can) "年 ... 粵音 nin4 ... 年度, 年代" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/; IPA: Jyutping nin4 → row tone 4 ˨˩ (繩 sɪŋ˨˩, 誰 sɵy˨˩)
     gmy: ["𐀸𐀵", "wetos"],  // IE-CoR, Mycenaean Greek 'year' (citing DMic.) "we-to | u̯étos | A.sg. in PY Aq 64.2 ... Unanimously interpreted as *ϝέτος (Att. ἔτος) 'year'." https://iecor.clld.org/; IPA: IE-CoR phonemic u̯étos, written in row style without accent (row 𐀕𐀜 mɛːnos, 𐀏𐀡 karpos)
+    hak_hl: ["年", "ŋien˥˥"],  // en.wiktionary 年 zh-pron (Hailu, incl. Zhudong) "(Hailu, incl. Zhudong) Hakka Romanization System: ngien Sinological IPA: /ŋien⁵⁵/" https://en.wiktionary.org/wiki/年; IPA: Wiktionary Hailu IPA in tone letters
+    sa_edu: ["वर्षम्", "ʋɐɾʂɐm"],  // en.wiktionary वर्ष (Sanskrit, m/n) + Hindi entry etymology "Borrowed from Sanskrit वर्ष (varṣa, “rain, raining; year”) ... The "year" sense developed ... (Classical Sanskrit) IPA(key): /ʋɐɾ.ʂɐ/" https://en.wiktionary.org/wiki/वर्ष; IPA: Wiktionary Classical IPA + neuter nom. sg. -म् as row (विमानम् ʋimaːnɐm)
+    nds: ["Johr", "joːɐ"],  // en.wiktionary 'Johr' (Low German); en.wiktionary year translations 'Low German: Jåhr, Johr' "Johr n (plural Johren ...) year — Fritz Reuter, Kein Hüsung: 'De sünst des Johrs in Noth un Leid'" https://en.wiktionary.org/wiki/Johr; IPA: regular spelling as the row writes it (oh = oː, final r vocalised ɐ: Füer fyːɐ, Moder ˈmoːdɐ)
+    ar_lev: ["سنة", "ˈsane"],  // en.wiktionary سنة (South Levantine Arabic; audio Amman) "South Levantine Arabic … IPA(key): /sa.ne/, [ˈsa.ne] … Noun سنة (sane) f — year" https://en.wiktionary.org/wiki/سنة; IPA: Entry IPA, with stress written as in the row's بيضة ˈbeːdˤa
+    zh_tj: ["年", "nian˦˥"],  // en.wiktionary 年: Dialectal data (city readings) + Dialectal synonyms of 年 'year' "Dialectal data 年: 'Tianjin /nian⁴⁵/'; the dial-syn table shows 年 as the word for 'year' in every Mandarin point listed" https://en.wiktionary.org/wiki/年; IPA: City reading from Wiktionary Dialectal data; the row writes yangping as ˦˥ (熊 ɕyŋ˦˥). Tianjin is not named in the dial-syn table: the word rests on 年 being the only Mandarin word for 'year'
+    zh_jiao: ["年", "niã˦˨"],  // en.wiktionary 年: Dialectal data "Dialectal data 年: 'Qingdao /niã⁴²/'" https://en.wiktionary.org/wiki/年; IPA: Wiktionary city reading; same rime and tone as the row's 盐 iã˦˨
+    zh_zz: ["年", "nian˦˨"],  // en.wiktionary 年: Dialectal data "Dialectal data 年: 'Zhengzhou /nian⁴²/'" https://en.wiktionary.org/wiki/年; IPA: Wiktionary city reading; matches the row's 盐 ian˦˨
+    zh_lz: ["年", "ȵiɛ̃n˥˧"],  // en.wiktionary 年: Dialectal data "Dialectal data 年: 'Lanzhou /ȵiɛ̃n⁵³/'" https://en.wiktionary.org/wiki/年; IPA: Wiktionary city reading; the row writes yangping as ˥˧ (盐 jɛn˥˧, 鱼 y˥˧)
+    zh_km: ["年", "niɛ̃˧˩"],  // en.wiktionary 年: Dialectal data "Dialectal data 年: 'Kunming /niɛ̃³¹/'" https://en.wiktionary.org/wiki/年; IPA: Wiktionary city reading; matches the row's 盐 iɛ̃˧˩
+    yue_nn: ["年", "nin˨˩"],  // en.wiktionary 年: Dialectal data "Dialectal data 年 (Cantonese): 'Nanning /nin²¹/'" https://en.wiktionary.org/wiki/年; IPA: Wiktionary city reading; matches the row's 盐 jim˨˩, 烟 jin˥˥
+    wuu_hz: ["年", "ȵiᴇ̃˨˩˧"],  // en.wiktionary 年: Dialectal data (and Wugniu Hangzhou /n̠ʲiẽ̞²³/) "Dialectal data 年: 'Hangzhou /ȵiẽ̞²¹³/'" https://en.wiktionary.org/wiki/年; IPA: The row writes this rime as iᴇ̃ with yangping ˨˩˧ (盐 ɦiᴇ̃˨˩˧), so ẽ̞ is rendered as ᴇ̃
+    wuu_nb: ["年", "ȵi˧˩˧"],  // en.wiktionary 年 (zh-pron Wu, Wugniu) "(Northern: Songjiang, Ningbo) Wugniu 2gni … Sinological IPA (Ningbo): /n̠ʲi³¹³/" https://en.wiktionary.org/wiki/年; IPA: Wiktionary Ningbo IPA; the row writes n̠ʲ as ȵ and yangping as ˧˩˧ (鸟 ȵiɔ, 盐 ɦi˧˩˧)
+    wuu_jx: ["年", "ȵie˧˩"],  // en.wiktionary 年 (zh-pron Wu, Wugniu) "(Northern: Jiading, Chongming, Suzhou, Kunshan, Changzhou, Jiaxing) Wugniu 2gnie … Sinological IPA (Jiaxing): /n̠ʲie³¹/" https://en.wiktionary.org/wiki/年; IPA: Wiktionary Jiaxing IPA; matches the row's 盐 ɦie˧˩, and the row uses ȵ
+    hsn_hy: ["年", "nien˩˩˨"],  // en.wiktionary 年 (zh-pron Xiang Hengyang) "(Hengyang) Wiktionary: nien2 — Sinological IPA /n̠ʲi̯ɛn¹¹/" https://en.wiktionary.org/wiki/年; IPA: Tone 2 (yangping), which the row writes as ˩˩˨ (熊 ɕin˩˩˨, 鱼 y˩˩˨). The row writes palatal n as n (语言 ny˧˧ nien˩˩˨)
+    zh_tang: ["年", "nɛn"],  // en.wiktionary 年: Middle Chinese reconstructions table (Pulleyblank) "Middle Chinese: nen … Reconstructions: Edwin Pulleyblank /nɛn/" https://en.wiktionary.org/wiki/年; IPA: The row follows Pulleyblank EMC without tone marks (東 təwŋ, 青 tsʰɛjŋ, 鳥 tɛw)
+    ja_kanbun: ["年", "toɕi"],  // en.wiktionary 年 (Japanese, kun'yomi とし) "とし kun'yomi … ⟨to2si⟩ → /tosi/ → /toɕi/ … From Old Japanese" https://en.wiktionary.org/wiki/年; IPA: Wiktionary's modern phonemic form, matching the row's ɕ (黒し kɯɾoɕi)
+    xag: ["usen", "usen"],  // en.wiktionary 𐕒𐕡𐕚𐔴𐕎 (Aghwan), citing Gippert et al. 2009, The Caucasian Albanian Palimpsests of Mount Sinai "From Proto-Lezghian *sːän. 𐕒𐕡𐕚𐔴𐕎 (usen) year. Udi: усен (usen)" https://en.wiktionary.org/wiki/𐕒𐕡𐕚𐔴𐕎; IPA: Read letter by letter from the transliteration, as the row does (xe /xe, muz /muz). The Udi cognate усен agrees.
+    zkt: ["𘲐", "ai"],  // en.wiktionary 𘲐 (Khitan small script graph no. 122) "Etymology 1: Noun: year (plural 𘲐𘰷 ai:s). Etymology 2: Noun: father; man (in the plural) (plural 𘲐𘰴 ai:d). Pronunciation IPA /ai/" https://en.wiktionary.org/wiki/𘲐; IPA: Wiktionary gives IPA /ai/. This is the same graph and reading the row already uses for father (𘲐 ai, from Kane 2009). It is a homograph and needs a polysemy lock, because the two words take different plurals (ai:s 'years' vs ai:d 'fathers'). Caveat: the Wiktionary page cites no reference, so the verifier should check Kane 2009 graph 122. Another candidate is 𘮗 po 'time, year' (Wu & Róna-Tas, cognate with Proto-Mongolic *hon).
   }
 };

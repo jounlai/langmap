@@ -677,6 +677,10 @@ WORDS.soap = {
     zh_sc: "feizao",
     zh_nj: "feizao",
     jbo: "plain",
+    hak_tw: "other",
+    hak_hl: "other",
+    zh_cd: "feizao",
+    nan_pn: "sabun",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1360,5 +1364,9 @@ WORDS.soap = {
     zh_sc: ["肥皂", "fei˨˩ tsau˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Chengdu: 洋鹼, 肥皂) + 肥皂 zh-pron (Sichuanese, Chengdu) "["Chengdu"] = { "洋鹼", "肥皂" }; Sichuanese Pinyin fei2 zao4, Sinological IPA /fei²¹ t͡sau²¹³/" https://en.wiktionary.org/wiki/肥皂; IPA: Wiktionary zh-pron Chengdu IPA, written in the row's tone-letter style
     zh_nj: ["肥皂", "fəi˨˦ tsɔ"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Nanjing: 洋胰子, 肥皂) + 肥皂 zh-pron (m-nj=féizao) "["Nanjing"] = { "洋胰子", "肥皂" }; Nanjing Pinyin féizao, Sinological IPA /fəi²⁴⁻¹¹ t͡sɔ/" https://en.wiktionary.org/wiki/肥皂; IPA: Wiktionary zh-pron Nanjing IPA, citation tone with the neutral second syllable left unmarked, as in the row's 肚子 tu˦ tsɿ
     jbo: ["zbabu", "ˈzbabu"],  // jbovlaste (official Lojban dictionary), gismu zbabu "x1 is a quantity of/contains/is made of soap from source x2 of composition including x3" https://jbovlaste.lojban.org/dict/zbabu; IPA: Lojban orthography is fully phonemic, with penultimate stress (row: djacu /ˈdʒaʃu/)
+    hak_tw: ["茶箍", "tsʰa˩˩ ku˨˦"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/茶箍; en.wiktionary soap translations (Hakka 茶箍 chhà-kû) "茶箍 四⃞ca¹¹gu²⁴ 海⃞ca⁵⁵gu⁵³ … 一種清潔用品。早期的肥皂是用茶子榨過茶油的渣…故稱「茶箍」… 例：食東西个時節，愛先用茶箍洗手。" https://www.moedict.tw/h/%E8%8C%B6%E7%AE%8D.json; IPA: MOE Sixian ca11 gu24 (c = tsʰ, g = k) → tsʰa˩˩ ku˨˦
+    hak_hl: ["茶箍", "tsʰa˥˥ ku˥˧"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/茶箍 "茶箍 四⃞ca¹¹gu²⁴ 海⃞ca⁵⁵gu⁵³ … 一種清潔用品。" https://www.moedict.tw/h/%E8%8C%B6%E7%AE%8D.json; IPA: MOE Hailu ca55 gu53 → tsʰa˥˥ ku˥˧
+    zh_cd: ["肥皂", "fei˨˩ tsau˨˩˧"],  // en.wiktionary 肥皂 (Chengdu pron + Dialectal synonyms of 肥皂) "(Chengdu) Sichuanese Pinyin fei2 zao4 — Sinological IPA /fei²¹ t͡sau²¹³/; dial-syn: 'Chengdu 洋鹼, 肥皂'" https://en.wiktionary.org/wiki/肥皂; IPA: Wiktionary Chengdu IPA; the row writes yangping as ˨˩ (熊 ɕioŋ˨˩) and uses bare affricates
+    nan_pn: ["雪文", "sa˦˦˥ bun˨˧"],  // en.wiktionary 雪文 (Hokkien Penang pron) + Dialectal synonyms of 肥皂 "(Hokkien: Penang, Singapore) ... Sinological IPA (Penang): /sa⁴⁴⁵⁻⁴⁴ bun²³/; dial-syn: 'Penang (Hokkien) 雪文'" https://en.wiktionary.org/wiki/雪文; IPA: Wiktionary Penang IPA in citation tones, as the row writes them (火 hue˦˦˥, 雲 hun˨˧)
   },
 };

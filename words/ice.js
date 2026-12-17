@@ -488,6 +488,16 @@ WORDS.ice = {
     de_lut: "isa",
     es_sgl: "gelu",
     ko_em: "eoreum",
+    hak_cn: "plain",
+    aii: "plain",
+    sd: "barf",
+    bxr: "molsun",
+    scn: "glacies",
+    zh_hf: "bing",
+    zh_jiao: "bing",
+    ar_lev: "plain",
+    ar_jo: "plain",
+    ar_ps: "plain",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -938,5 +948,15 @@ WORDS.ice = {
     de_lut: ["Eys", "aɪ̯s"],  // Luther Bible 1545 (letzte Hand), Hiob 38:29, via bibel-online.net "29 Aus wes Leib ist das Eys gegangen? vnd wer hat den Reiffen vnter dem Himel gezeuget?" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hiob/38/; IPA: row-regular Luther-era German (row: Ey /aɪ̯/, weis /vaɪ̯s/)
     es_sgl: ["yelo", "ˈʝelo"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000 "querer persuadir que el sol no alumbra, ni el yelo enfría, ni la tierra sustenta" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: yo /ʝo/)
     ko_em: ["어름", "əɾɯm"],  // 譯語類解 (1690), 地理 section, Korean Wikisource transcription "氷牌 빙패 빙빼 ○어름조각 / 氷凌 빙링 ○살어름" https://ko.wikisource.org/wiki/%EC%97%AD%EC%96%B4%EC%9C%A0%ED%95%B4_(%EC%A0%95%EC%9E%90)/%E5%9C%B0%E7%90%86; IPA: row-regular Early Modern Korean hangul reading (row: 구름 /kuɾɯm/, 바람 /paɾam/); same word as ko_mid 어·름 /əɾɨm/
+    hak_cn: ["凝 / 冰", "kʰɛn˥˧ / pɛn˦"],  // en.wiktionary dialectal synonyms of 冰 'ice' (Meixian 凝, 冰); zh-pron of 凝 and 冰 (Meixian) "Meixian 凝 , 冰 ... 凝 Meixian kên4 /kʰɛn⁵³/ Note: kên4 - 'ice'; 冰 Meixian bên1 /pɛn⁴⁴/" https://en.wiktionary.org/wiki/凝; IPA: Sinological IPA stated for both
+    aii: ["ܓܠܝܕܐ", "ɡəliːðɑː"],  // en.wiktionary ܓܠܝܕܐ (Assyrian Neo-Aramaic) "(Standard) IPA [ɡəliːðɑː] ... Noun ܓܠܝܼܕܵܐ (glīdā) m: ice (water in its frozen state)" https://en.wiktionary.org/wiki/ܓܠܝܕܐ; IPA: Standard IPA stated
+    sd: ["برف", "bərfə"],  // en.wiktionary برف (Sindhi), citing Balocu, Jāmiʻ Sindhī lughāta "IPA /bərfə/, [bərf]; Noun بَرفَ (barfa) f: snow; ice" https://en.wiktionary.org/wiki/برف; IPA: phonemic IPA stated (row keeps final short vowels)
+    bxr: ["мүльһэн", "mylʲheŋ"],  // en.wiktionary мүльһэн (Buryat) "From Proto-Mongolic *mölsün. Compare Mongolian мөс. Noun мүльһэн (mülʹhen): ice" IPA: regular Buryat Cyrillic as in row (үнэһэн yneheŋ, final -һэн heŋ)
+    scn: ["ghiacciu", "ˈɡjattʃu"],  // en.wiktionary ghiacciu (Sicilian), citing AIS map 381 "Noun ghiacciu m: ice. Synonyms: chiatru, jelu" https://en.wiktionary.org/wiki/ghiacciu; IPA: regular Sicilian orthography (ghi = ɡj, cci = ttʃ), as row acqua /ˈakkwa/
+    zh_hf: ["冰", "piən˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Hefei) + MCPDict 合肥11.18.tsv "["Hefei"] = { "冰凍", "冰" }; MCPDict 合肥 #iən p ①冰兵賓" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/合肥11.18.tsv; IPA: MCPDict 合肥 ①212 (row: 飞机 fe˨˩˨ tsɿ˨˩˨; 自行车 ɕiən)
+    zh_jiao: ["冰", "piəŋ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/冰 (Qingdao) + MCPDict 青岛城阳.tsv (#iŋ p[1]冰) "["Qingdao"] = { "冰" }; 青岛城阳: p[1]冰" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/青岛城阳.tsv; IPA: MCPDict 青岛城阳 tone [1] 陰平, written ˨˩˧ as in the row's 飞机 fe˨˩˧ / 灰 xue˨˩˧. Caveat: Chengyang is a suburban district of Qingdao [verifier: The module has Qingdao = 冰, and MCPDict 城阳 puts 冰 in the same rime and tone [1] as 星. The row writes that rime as iəŋ (星 siəŋ˨˩˧) and the tone as ˨˩˧, so piŋ is]
+    ar_lev: ["تلج", "talʒ"],  // en.wiktionary South Levantine Arabic تلج (via kaikki.org) "تلج (talj) /talʒ/ [talʒ] — snow | ice" https://en.wiktionary.org/wiki/تلج; IPA: Wiktionary ajp IPA. Polysemy note: same word as the row's snow تلج talʒ (genuine snow/ice polysemy per the dictionary)
+    ar_jo: ["تلج", "talʒ"],  // en.wiktionary South Levantine Arabic تلج (via kaikki.org) "تلج (talj) /talʒ/ — snow | ice" https://en.wiktionary.org/wiki/تلج; IPA: Wiktionary ajp IPA. Polysemy with the row's snow cell تلج talʒ
+    ar_ps: ["تلج", "talʒ"],  // en.wiktionary South Levantine Arabic تلج (via kaikki.org) "تلج (talj) /talʒ/ — snow | ice" https://en.wiktionary.org/wiki/تلج; IPA: Wiktionary ajp IPA. Polysemy with the row's snow cell تلج talʒ
   }
 };

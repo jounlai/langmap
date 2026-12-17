@@ -492,6 +492,7 @@ WORDS.full = {
     xct: "plain",
     pal: "plhnos",
     qwc: "plain",
+    nan_te: "man",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -941,5 +942,6 @@ WORDS.full = {
     xct: ["གང་བ", "ɡaŋba"],  // Jäschke, A Tibetan-English Dictionary (1881), English-Tibetan vocabulary "Full gaṅ-ba; ..." https://archive.org/details/tibetanenglishdi00jsuoft; IPA: Wylie gang ba read in row style (row bzaŋpo, tʰakpa)
     pal: ["𐭯𐭥𐭫", "purr"],  // IE-CoR, Middle Persian 'full'; ru.wiktionary Pahlavi 'purr — полный' "IE-CoR: purr | phonemic purr | Pahlavi pwr | ZP pwl" https://iecor.clld.org/; IPA: IE-CoR phonemic purr; spelling pwr in row letters (r = 𐭫)
     qwc: ["huntʼa", "huntʼa"],  // González Holguín, Vocabulario (1608) "Huntta ... lleno ... Hunttarayak. Lo que está lleno, que no cabe mas." https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín doubled tt marks the ejective; row writes ejectives with ʼ (lluqʼi)
+    nan_te: ["满", "mũã˥˨"],  // en.wiktionary 滿 (Teochew pron) + Dialectal synonyms of 滿 'full' "(Teochew) Peng'im: muan2 — Sinological IPA /mũã⁵²/; dial-syn 'full': 'Chaozhou 滿, 滇'" https://en.wiktionary.org/wiki/滿; IPA: Wiktionary Teochew IPA, with nasal vowels written as in the row (囝 kĩã˥˨). Only 滿 is given because no Teochew IPA was found for the second word 滇
   }
 };

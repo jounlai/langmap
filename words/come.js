@@ -594,6 +594,12 @@ WORDS.come = {
     es_sgl: "gwem",
     de_lut: "gwem",
     qwc: "plain",
+    kl: "plain",
+    om: "plain",
+    csb: "heyti",
+    ar_lev: "jaa",
+    hsn_hy: "lay",
+    ar_ps: "jaa",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1162,5 +1168,11 @@ WORDS.come = {
     es_sgl: ["venir", "beˈniɾ"],  // Cervantes, Don Quijote, PG #2000 "venir un hombre de aquella suerte, armado y con lanza y adarga" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: initial v = b as row viento /ˈbjento/
     de_lut: ["kommen", "ˈkɔmən"],  // Luther hymns, PG #417: 'Von Himmel hoch da komm ich her' (1535) and the infinitive in 'Zum Himmel kommen frei und rein' "Vom Himmel hoch da komm ich her," https://www.gutenberg.org/cache/epub/417/pg417.txt; IPA: row-regular: short o = ɔ as row Sonne /ˈzɔnə/, Donner [verifier: The PG text reads 'Von Himmel hoch', not 'Vom', so the quote is corrected. The infinitive kommen is attested in PG #417 (line 1907). ɔ as in the row's Sonne /ˈz]
     qwc: ["hamuy", "hamuj"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz "Hamuni. Venir del lugar ... / Venir Hamuni." https://archive.org/details/vocabulariodelal01gonz; IPA: row-regular: infinitive -y = j as row mikhuy /mikʰuj/
+    kl: ["tikippoq", "tikipːoq"],  // en.wiktionary tikippoq (Greenlandic), referencing Katersat 35037 "# (intransitive) has come, has come home" https://en.wiktionary.org/wiki/tikippoq; IPA: Regular Greenlandic spelling, with pp read as pː as in the row's sinippoq /sinipːoq/; the row's verbs are 3sg indicative
+    om: ["dhufuu", "ɗufuː"],  // om.wiktionary dhufuu (Oromoo) "Gochima: # bakka biraatii ka'anii bakka asii ga'uu. (Gama sanaa ka'eetu dhufe)." https://om.wiktionary.org/wiki/dhufuu; IPA: Regular Oromo spelling: dh=ɗ, uu=uː, as in the row's dhuguu /ɗuɡuː/
+    csb: ["przińc", "pʂɘ̟ɲts"],  // pl.wiktionary przińc (język kaszubski), referencing IE-CoR Kashubian "wymowa: {{IPA|pʂɘ̟ɲts}} … (1.1) przyjść" https://pl.wiktionary.org/wiki/przińc; IPA: Dictionary IPA from pl.wiktionary; final c = ts as in the row's jesc /jɛsts/
+    ar_lev: ["ييجي", "jiːʒi"],  // en.wiktionary إجا (North and South Levantine Arabic entries) "North Levantine: إجا (ʔija) 'to come' (non-past يجي (yiji) or ييجي (yīji)), IPA /ˈʔi.ʒa/; South Levantine: subjunctive 3sg m ييجي (yīji), IPA of stem /ʔi.ʒa/" https://en.wiktionary.org/wiki/إجا; IPA: Bare imperfective 3sg, as the row uses for eat/drink (ياكل jaːkol). j = ʒ per the entries' IPA; ī = iː
+    hsn_hy: ["来", "lai˩˩˨"],  // en.wiktionary 來 (zh-pron Xiang Hengyang) "(Hengyang) Wiktionary: lai2 — Sinological IPA /lai̯¹¹/" https://en.wiktionary.org/wiki/來; IPA: Tone 2 (yangping), which the row writes as ˩˩˨
+    ar_ps: ["ييجي", "ˈjiːʒi"],  // en.wiktionary إجا (South Levantine Arabic, audio al-Lidd) "South Levantine Arabic إجا (ʔija) 'to come', IPA /ʔi.ʒa/ … subjunctive m ييجي (yīji)" https://en.wiktionary.org/wiki/إجا; IPA: Bare imperfective 3sg as in the row (ياكل ˈjaːkol), with the row's stress mark
   }
 };

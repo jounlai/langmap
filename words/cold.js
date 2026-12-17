@@ -512,6 +512,18 @@ WORDS.cold = {
     hbo: "plain",
     zh_tang: "plain",
     zh_wenyan_edu: "plain",
+    ar_eg: "plain",
+    bxr: "kojiten",
+    lez: "plain",
+    av: "plain",
+    wuu_hz: "leng",
+    zh_db: "leng",
+    zh_jiao: "leng",
+    zh_tj: "leng",
+    zh_zz: "leng",
+    zh_nj: "leng",
+    zh_lz: "leng",
+    zh_km: "leng",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -984,5 +996,17 @@ WORDS.cold = {
     hbo: ["קר", "qar"],  // Wiktionary קר (Strong's H7119) "קַר qar 'cold'; f. קָרָה, m.pl. קָרִים" https://en.wiktionary.org/wiki/קר; IPA: source transliteration qar; row writes ק = q (קשת /ˈqɛʃɛθ/)
     zh_tang: ["寒", "ɦan"],  // Baxter–Sagart 2014 Middle Chinese (寒 MC han, 胡安切) "寒 'cold' — MC han, 匣母 寒韻"; IPA: row-regular: 匣 = ɦ (胡 /ɦɔ/, 黃 /ɦwaŋ/), 寒韻 -an as row 肝 /kan/
     zh_wenyan_edu: ["寒", "hɔːn˨˩"],  // Cantonese literary reading of 寒 (hon4), cf. Baxter–Sagart MC han "寒 hon4 'cold'"; IPA: row-regular Cantonese: 何 /hɔː˨˩/, 肝 /kɔːn˥/ → 寒 hon4 /hɔːn˨˩/
+    ar_eg: ["ساقع", "saːʔiʕ"],  // en.wiktionary ساقع (Egyptian Arabic) "Egyptian Arabic ... IPA: /saː.ʔiʕ/, [ˈsæː.ʔeʕ] Adjective ساقع (sāʔiʕ) cold" https://en.wiktionary.org/wiki/ساقع; IPA: Wiktionary Egyptian Arabic phonemic /saːʔiʕ/
+    bxr: ["хүйтэн", "xyjteŋ"],  // en.wiktionary хүйтэн (Buryat) "==Buryat== # cold" IPA: Regular Buryat orthography in the row's style (final н = ŋ as in үнэһэн yneheŋ; ү = y)
+    lez: ["къайи / мекьи", "qaji / meqʼi"],  // ru.wiktionary къайи and мекьи (Lezgi); ru.wiktionary 'холодный' translations "холодный: [[къайи]]; each entry: (lez) холодный" IPA: Regular Lezgian orthography (къ = q, кь = qʼ), in the row's style (хъсан qʰsan)
+    av: ["цӏорораб", "tsʼororab"],  // ru.wiktionary цӏорораб (Avar) and 'холодный' translations "прил av: # холодный; холодный: [[квачараб]]" IPA: Regular Avar orthography (цӏ = tsʼ), adjective in -аб as the row's лъикӏаб ɬikʼab
+    wuu_hz: ["冷", "len˥˧"],  // en.wiktionary 冷 dial-syn 'cold' (Hangzhou 冷) + zh-pron Hangzhou "Dialectal synonyms of 冷 (cold): Hangzhou 冷; (Hangzhou) Wugniu: 3 len ... Sinological IPA (Hangzhou): /len⁵³/" https://en.wiktionary.org/wiki/冷; IPA: Wiktionary Hangzhou /len⁵³/
+    zh_db: ["冷", "ləŋ˨˩˧"],  // en.wiktionary 冷 ('cold') Dialectal data table (Harbin) "冷 ... Harbin /ləŋ²¹³/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Harbin /ləŋ²¹³/
+    zh_jiao: ["冷", "ləŋ˥˥"],  // en.wiktionary 冷 Dialectal data table (Qingdao) "冷 ... Qingdao /ləŋ⁵⁵/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Qingdao /ləŋ⁵⁵/
+    zh_tj: ["冷", "ləŋ˩˧"],  // en.wiktionary 冷 Dialectal data table (Tianjin) "冷 ... Tianjin /ləŋ¹³/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Tianjin /ləŋ¹³/
+    zh_zz: ["冷", "ləŋ˥˧"],  // en.wiktionary 冷 Dialectal data table (Zhengzhou) "冷 ... Zhengzhou /ləŋ⁵³/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Zhengzhou /ləŋ⁵³/
+    zh_nj: ["冷", "lən˨˩˨"],  // en.wiktionary 冷 Dialectal data table (Nanjing) "冷 ... Nanjing /lən²¹²/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Nanjing /lən²¹²/
+    zh_lz: ["冷", "lə̃n˦˦˨"],  // en.wiktionary 冷 Dialectal data table (Lanzhou) "冷 ... Lanzhou /lə̃n⁴⁴²/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Lanzhou /lə̃n⁴⁴²/
+    zh_km: ["冷", "lə̃˥˧"],  // en.wiktionary 冷 Dialectal data table (Kunming) "冷 ... Kunming /lə̃⁵³/" https://en.wiktionary.org/wiki/冷; IPA: Dialectal data Kunming /lə̃⁵³/
   }
 };

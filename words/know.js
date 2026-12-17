@@ -584,6 +584,17 @@ WORDS.know = {
     ojp: "sir",
     ja_kanbun: "sir",
     es_sgl: "sapere",
+    enm: "weyd",
+    zh_sc: "plain",
+    bik: "plain",
+    zh_xa: "tre",
+    zh_nj: "tre",
+    zh_wh: "plain",
+    zh_hf: "plain",
+    wuu_hz: "plain",
+    wuu_sz: "plain",
+    wuu_jh: "plain",
+    xag: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1145,5 +1156,16 @@ WORDS.know = {
     ojp: ["知る", "siru"],  // 精選版 日本国語大辞典 (kotobank), し・る【知】 "「世の中は空しきものと志流(シル)時しいよよますます悲しかりけり」(万葉集（８Ｃ後）五・七九三); 「人斯理(シリ)ぬべし」(古事記（712）下・歌謡)"; IPA: Man'yōgana 志流 = si ru; same transcription style as the row's 見る /miru/.
     ja_kanbun: ["知る", "ɕiɾɯ"],  // 普及版 字通 (kotobank), 知 [字訓] しる・さとる・つかさどる "知 … [字音] チ [字訓] しる・さとる・つかさどる"; IPA: Kun-reading しる, written in the row's style (ɕi as in 黒し /kɯɾoɕi/; ɯ).
     es_sgl: ["saber", "saˈβeɾ"],  // Cervantes, Don Quijote, PG #2000 "— Yo no sé nada de omecillos —respondió Sancho—" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular: intervocalic b = β as row beuer /beˈβeɾ/
+    enm: ["witen", "ˈwitən"],  // en.wiktionary witen (Middle English) "From Old English witan ... Verb witen (third-person singular simple present woot ...) to know (a fact with certainty): god wot ― God only knows" https://en.wiktionary.org/wiki/witen; IPA: regular ME spelling as row (water ˈwatər, moder ˈmoːdər); short i in witen (OE witan)
+    zh_sc: ["晓得", "ɕiau˥˧ tɛ˨˩"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Chengdu) + Wiktionary 曉得 zh-pron (Chengdu) "["Chengdu"] = { "曉得", "知道", "懂了" }; 曉得 Chengdu Sinological-IPA /ɕiau⁵³ tɛ²¹/" https://en.wiktionary.org/wiki/曉得; IPA: Wiktionary Chengdu IPA (row writes 黑 xɛ˨˩, 鸟 ȵiau˥˧)
+    bik: ["aram", "ˈʔaɾam"],  // en.wiktionary aram (Central Bikol) "IPA(key): /ˈʔaɾam/ [ˈʔa.ɾam] Verb áram (Basahan spelling ᜀᜍᜋ᜔) to know Synonym: batid" https://en.wiktionary.org/wiki/aram; IPA: Wiktionary IPA; root form as row (kakan, inom, ulok)
+    zh_xa: ["知道", "tʂʅ˨˩ tau"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Xi'an) + Wiktionary 知道 zh-pron (Xi'an) "["Xi'an"] = { "知道" }; 知道 Xi'an Sinological-IPA /ʈ͡ʂɻ̩²¹ tau/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/知道; IPA: Wiktionary Xi'an IPA. Neutral second syllable left toneless, as in the row's 骨头 ku˨˩ tʰɤu. Retroflex written tʂʅ as in MCPDict 西安 (知 tʂʅ 陰平21)
+    zh_nj: ["知道", "tʂʅ˧˩ tɔ"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Nanjing) + Wiktionary 知道 zh-pron (Nanjing) "["Nanjing"] = { "知道", "曉得" }; 知道 Nanjing /ʈ͡ʂɻ̩³¹ tɔ/" https://en.wiktionary.org/wiki/知道; IPA: Wiktionary Nanjing IPA. Neutral second syllable toneless, as in the row's 肚子 tu˦ tsɿ. Initial written tʂ as in the row's 自行车
+    zh_wh: ["晓得", "ɕiau˦˨ tɤ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Wuhan) + MCPDict 武汉.tsv "["Wuhan"] = { "曉得", "找得到" }; MCPDict 武汉: 曉 ɕ iau 42 上; 得 t ɤ 213 陽平" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/武汉.tsv; IPA: MCPDict 武汉 citation tones (row: 鸟 niau˦˨, 黑 xɤ˨˩˧)
+    zh_hf: ["晓得", "ɕiɔ˨˦ tən˥˩"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Hefei) + MCPDict 合肥11.18.tsv "["Hefei"] = { "曉得" }; MCPDict 合肥: #iɔ ɕ ③小僥曉; #ən t ⑤…得｛曉~｝" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/合肥11.18.tsv; IPA: MCPDict 合肥, which gives the special reading of 得 inside 曉得 (tən⑤51). ③24 as in the row's 鸟 ȵiɔ˨˦
+    wuu_hz: ["晓得", "ɕiɔ˥˧ təʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Hangzhou) + MCPDict 杭州.tsv "["Hangzhou"] = { "曉得" }; MCPDict 杭州: ɕ iɔ [3] 曉; t əʔ [7] 得" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/杭州.tsv; IPA: MCPDict 杭州 segments. Tones as the row's 上 (鸟 ȵiɔ˥˧) and 陰入 (黑 haʔ˥)
+    wuu_sz: ["晓得", "ɕiɐ˥˩ təʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Suzhou) + MCPDict 苏州 (正心整合修改版) "["Suzhou"] = { "曉得" }; MCPDict 苏州: 曉 ɕ iɐ 3; 得 t əʔ 7" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/苏州 (正心整合修改版）.tsv; IPA: MCPDict 苏州. Tone 3 = ˥˩ as in the row's 鸟 ȵiɐ˥˩; tone 7 = ˥ as in 黑 həʔ˥
+    wuu_jh: ["晓得", "ɕiɑu˥˧˥ təʔ˦"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Jinhua) + MCPDict 金华2026-9-27.tsv "["Jinhua"] = { "曉得", "曉著" }; MCPDict 金华: ɕ iɑu [3] 曉 1; ɕ i [5] 曉 2～着:知道; t əʔ [7] 得" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/金华2026-9-27.tsv; IPA: MCPDict 金华 reading 1 of 曉, since reading 2 is noted for 曉着 only. [3] = ˥˧˥ as in the row's 奶 nɑ˥˧˥; [7] = ˦ as in 黑 xəʔ˦
+    xag: ["aa-", "aa"],  // Gippert & Schulze, 'The Language of the Caucasian Albanians', in Caucasian Albania: An International Handbook (De Gruyter 2023), pp. 210, 214; also Gippert 2017 (jg2017a), on n-aa-za "n-aa-za 'I do not know' (John 9.12) ... with only the experiencer clitic attached to aa- 'know' ... possibly also in aa- 'know' (present stem) ~ aba/ava- 'id.' [Udi]" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: The present stem aa- is given exactly as transliterated: two a graphemes, written aa. The sources say nothing about vowel length, so it is not marked as ː. There is also čalx- 'realise, know' (čalxesown), which could be a second form if the reviewer prefers it.
   }
 };

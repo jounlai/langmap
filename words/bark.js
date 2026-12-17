@@ -446,6 +446,11 @@ WORDS.bark = {
     el_kath: "plain",
     ja_heian: "plain",
     zh_wenyan_edu: "plain",
+    as: "plain",
+    mi: "plain",
+    srn: "plain",
+    ja_edo: "plain",
+    bzg: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -851,5 +856,10 @@ WORDS.bark = {
     el_kath: ["φλοιός", "fliˈos"],  // LSJ via Logeion "φλοιός, ὁ, (φλέω) bark of trees" https://logeion.uchicago.edu/φλοιός; IPA: Modern reading: φ = f, οι = i (row σεισμός siˈzmos)
     ja_heian: ["皮", "kaɸa"],  // 精選版 日本国語大辞典 (kotobank), s.v. かわ（皮） "〘名詞〙① 動植物の肉、身を包んでいる、外側の膜。表皮。「白(かかみ)の皮(カハ)を以て舟を為り」(日本書紀 720 神代上)" https://kotobank.jp/word/%E7%9A%AE-46736; IPA: historical kana かは with row-style intervocalic ɸ (食ふ /kuɸu/); ojp row has 皮 /kapa/ for bark
     zh_wenyan_edu: ["皮", "pʰei˨˩"],  // en.wiktionary 皮 (Cantonese reading); Old Chinese row uses 皮 for bark "|c=pei4 — 皮 'skin; bark'" https://en.wiktionary.org/wiki/%E7%9A%AE; IPA: Jyutping pei4 in row style (長 /tsʰœːŋ˨˩/, 茶 /tsʰaː˨˩/)
+    as: ["বাকলি", "bakɔli"],  // English Wiktionary বাকলি (Assamese); bark translation table (Assamese: বাকলি) "# peel, skin # shell # bark (of a tree)" https://en.wiktionary.org/wiki/বাকলি; IPA: Wiktionary as-IPA /bɑ.kɔ.li/, with the row's a for আ (পানী /pani)
+    mi: ["kiri", "kiri"],  // English Wiktionary kiri (Māori) "# (anatomy) skin # peel, bark, rind" https://en.wiktionary.org/wiki/kiri; IPA: Wiktionary mi-IPA /ˈkiri/; row writes Māori without stress
+    srn: ["buba", "buba"],  // English Wiktionary buba (Sranan Tongo) "{{IPA|srn|/bu.ba/}} … # shell, husk, crust, bark" https://en.wiktionary.org/wiki/buba; IPA: Wiktionary IPA /bu.ba/
+    ja_edo: ["木肌", "kihada"],  // 精選版 日本国語大辞典 (via kotobank), entry き‐はだ【木肌】 "〘名詞〙① 木のはだ。樹木の外皮。[初出の実例]「松の節高く、木はだは茨(いばら)蹈み付(つく)る」(出典：浄瑠璃・浦島年代記（1722）三)" https://kotobank.jp/word/%E6%9C%A8%E8%82%8C; IPA: kana reading きはだ given by the dictionary; Edo IPA style of the row (h before a = [h], e.g. hana, haɾa)
+    bzg: ["bog", "boɡ"],  // Happart, Dictionary of the Favorlang Dialect of the Formosan Language, tr. W. H. Medhurst (Batavia 1840), archive.org dictionaryfavor00happgoog "Bog, the body, the skin of a man or beast; bark, shell. / Bogh, the body; also the skin ... also the outer bark or shell of anything ... boch o barren, the bark of a tree." https://archive.org/details/dictionaryfavor00happgoog; IPA: same lexeme as the row's existing skin=bog /boɡ; row's regular orthography-to-IPA mapping
   }
 };

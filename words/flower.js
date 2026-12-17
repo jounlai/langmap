@@ -632,6 +632,11 @@ WORDS.flower = {
     de_lut: "blomo",
     es_sgl: "flos",
     ko_em: "plain",
+    nan_pn: "hua",
+    nan_ph: "hua",
+    ar_gulf: "plain",
+    ar_lb: "plain",
+    ar_sy: "plain",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1231,5 +1236,10 @@ WORDS.flower = {
     de_lut: ["Blume", "ˈbluːmə"],  // Luther Bible 1545 (letzte Hand), Jesaja 40:7, via bibel-online.net "7 Das Hew verdorret / die Blume verwelcket" https://www.bibel-online.net/buch/luther_1545_letzte_hand/jesaja/40/; IPA: row-regular Luther-era German (row: Sonnenblum /ˈzɔnənbluːm/, Sonne /ˈzɔnə/)
     es_sgl: ["flor", "floɾ"],  // Cervantes, Don Quijote de la Mancha (1605/1615), Project Gutenberg #2000: 'algunas plantas y flores, que hacían el lugar apacible'; 'un hermoso jardín que está lleno de flores y rosas' "el otro de las armas de las flores; … Dulcinea, flor de la fermosura" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row-regular Golden Age Spanish (row: amor /aˈmoɾ/) [verifier: The word and IPA are right, but the drafted quote ('flor de la fermosura') is figurative. I put in literal passages from the same text that I checked.]
     ko_em: ["곳", "kot"],  // 譯語類解 (1690), 花草 section, Korean Wikisource transcription "藕花 ᄋᆕ화 ○년곳 (lotus = 년 + 곳 'flower')" https://ko.wikisource.org/wiki/%EC%97%AD%EC%96%B4%EC%9C%A0%ED%95%B4_(%EC%A0%95%EC%9E%90)/%E8%8A%B1%E8%8D%89; IPA: row-regular: 17th-c. seven-final spelling 곳 for Middle Korean 곶; row neutralises finals (짗 /tɕit/, 닢 /nip/)
+    nan_pn: ["花", "hua˧˧"],  // English Wiktionary, 花: Dialectal synonyms of 花朵 (Penang (Hokkien) 花) + Hokkien pronunciation "Penang (Hokkien) 花 ... ( Hokkien : ... Penang ) Pe̍h-ōe-jī : hoa ... Sinological IPA ( Quanzhou , Jinjiang , Penang ) : /hua³³/" https://en.wiktionary.org/wiki/花; IPA: Wiktionary Penang IPA; the dialect table gives 花 for Penang (hoe is listed as vernacular only for Xiamen/Quanzhou/Taiwan)
+    nan_ph: ["花", "hue˧˧"],  // English Wiktionary, 花: Dialectal synonyms of 花朵 (Manila (Hokkien) 花) + Hokkien pronunciation "Manila (Hokkien) 花 ... Pe̍h-ōe-jī : hoe ... Sinological IPA ( Quanzhou , Jinjiang , Philippines ) : /hue³³/" https://en.wiktionary.org/wiki/花; IPA: Wiktionary Philippines IPA; tone 33 matches the row's 新 sin˧˧
+    ar_gulf: ["زهرة", "zəhrə"],  // English Wiktionary, زهرة, Gulf Arabic section "Gulf Arabic ... Pronunciation ( Kuwait ) IPA ( key ) : /ˈzəhrə/ Noun زهرة • ( zahra ) f ... flower" https://en.wiktionary.org/wiki/زهرة; IPA: Wiktionary Gulf Arabic (Kuwait) IPA; stress mark dropped because the row writes none
+    ar_lb: ["وردة", "warde"],  // English Wiktionary, ورد / وردة, North Levantine Arabic sections "North Levantine Arabic ... Noun ورد • ( ward ) m ( collective , singulative وردة f ( warde ) ...) rose , roses ... flower , flowers; وردة IPA /warde/" https://en.wiktionary.org/wiki/ورد; IPA: Wiktionary North Levantine IPA /warde/ for the singulative; ورد is glossed 'flower, flowers' as its second sense
+    ar_sy: ["وردة", "warde"],  // English Wiktionary, ورد / وردة, North Levantine Arabic sections "North Levantine Arabic ... ورد ( ward ) ... singulative وردة f ( warde ) ... flower , flowers; وردة IPA ( key ) : /warde/" https://en.wiktionary.org/wiki/وردة; IPA: Wiktionary North Levantine (Syria–Lebanon) IPA for the singulative
   }
 };

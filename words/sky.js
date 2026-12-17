@@ -622,6 +622,13 @@ WORDS.sky = {
     h_vedic: "plain",
     osx: "himil",
     ja_heian: "plain",
+    hak_tw: "tian",
+    hak_hl: "tian",
+    nan_te: "tian",
+    ar_lev: "samay",
+    zh_xa: "tian",
+    wuu_wz: "tian",
+    de_lut: "himil",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1214,5 +1221,12 @@ WORDS.sky = {
     h_vedic: ["द्यौः", "djáːuɦ"],  // English Wiktionary द्यौस् (Vedic IPA /djɑ́ːu̯s/, nominative singular of द्यु dyú) and द्यु (senses 'heaven; the sky'; ṚV 10.108.5 divó) "dyáus, nominative singular of द्यु (dyú) ... द्यु: heaven; the sky" https://en.wiktionary.org/wiki/द्यौस्; IPA: Wiktionary Vedic IPA /djɑ́ːu̯s/, recast in row style: ā = áː, visarga = ɦ (आपः /áːpɐɦ/, अग्निः /ɐɡníɦ/)
     osx: ["himil", "ˈhimil"],  // English Wiktionary, Old Saxon himil (Heliand example) "himil: heaven, sky ... hêdro fon himiles tunglun (Heliand)" https://en.wiktionary.org/wiki/himil; IPA: IPA /ˈhimil/ as given on the page; same style as the row's watar /ˈwatar/
     ja_heian: ["空", "soɾa"],  // 精選版 日本国語大辞典 そら【空・虚】 via Kotobank: sense ① first attested in the 古事記 (712), with Heian citations under the related senses (後撰和歌集 951–953, 宇津保物語 970–999, 竹取物語) "地上の上方で、神の世界と想像した天より下の空間。虚空。中天。[初出の実例] 古事記(712)中・歌謡「…蘇良(ソラ)は行かず…」" https://kotobank.jp/word/空-54809; IPA: Row-regular: ra = /ɾa/ (the row's 雷 kaminaɾi); s = /s/ in Heian style (星 ɸosi)
+    hak_tw: ["天", "tʰien˨˦"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/天 "天 四⃞tien²⁴ 海⃞tien⁵³ … 泛指日月星辰所在的廣大空間。與「地」相對。 例：天空。" https://www.moedict.tw/h/%E5%A4%A9.json; IPA: MOE Sixian romanization tien24 (MOE t = aspirated) → tʰien˨˦, matching row tone-letter style
+    hak_hl: ["天", "tʰien˥˧"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/天 "天 四⃞tien²⁴ 海⃞tien⁵³ … 泛指日月星辰所在的廣大空間。" https://www.moedict.tw/h/%E5%A4%A9.json; IPA: MOE Hailu romanization tien53 → tʰien˥˧
+    nan_te: ["天", "tʰĩ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/天空 + 天 zh-pron (Teochew) "Dialectal synonyms of 天空 ('sky'): Singapore (Teochew) 天; Teochew Peng'im: tin1 … Sinological IPA /tʰĩ³³/ … tin1 - vernacular" https://en.wiktionary.org/wiki/天; IPA: Wiktionary Sinological IPA, vernacular reading, tone 33 → ˧˧ as row writes tone 1
+    ar_lev: ["سما", "ˈsama"],  // en.wiktionary سما, South Levantine Arabic section "Inherited from Arabic سَمَاء (samāʔ). IPA /sa.ma/, [ˈsa.ma] … سما (sama) f … sky; heaven" https://en.wiktionary.org/wiki/سما; IPA: Wiktionary IPA (Ramallah audio)
+    zh_xa: ["天", "tʰiã˨˩"],  // en.wiktionary Module:dialect synonyms/zh/天空 ('sky'); en.wiktionary 天 zh-pron (Xi'an) "dial-syn ["Xi'an"] = { "天" }; (Xi'an) Guanzhong Pinyin: tiǎn, Sinological IPA /tʰiã²¹/"; IPA: Wiktionary Xi'an IPA. The row uses yinping ˨˩ and nasal ã (灰 xuei˨˩, 蓝 lã˨˦)
+    wuu_wz: ["天", "tʰi˧˧"],  // en.wiktionary Module:dialect synonyms/zh/天空 ('sky'); lexibank liusinitic Wenzhou SKY "dial-syn ["Wenzhou"] = { "天" }; liusinitic Wenzhou,136_sky,tʰi⁴⁴ lei⁴⁴"; IPA: The syllable 天 tʰi is from Liu. The tone is the row's Wenzhou yinping ˧˧ (飞 fei˧˧, 灰 fai˧˧)
+    de_lut: ["Himel", "ˈhɪməl"],  // Luther Bible 1545 (letzte Hand), Genesis 1:8, bibel-online.net "Vnd Gott nennet die Festen / Himel. Da ward aus abend vnd morgen der ander tag" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/1/; IPA: Luther's spelling Himel (= Himmel), with a short i before a single written m. Row style (Mutter ˈmʊtər)
   }
 };

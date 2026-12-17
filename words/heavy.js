@@ -568,6 +568,10 @@ WORDS.heavy = {
     ko_mid: "plain",
     zh_wenyan_edu: "zhong",
     en_em: "habig",
+    wa: "pensare",
+    es_sgl: "pensare",
+    la_late: "gwrehus",
+    lbz_damin: "plain",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1107,5 +1111,9 @@ WORDS.heavy = {
     ko_mid: ["·므겁·다", "mɨkəpta"],  // en.Wiktionary 무겁다 etymology (first attested in the 석보상절 釋譜詳節, 1447) "First attested in the Seokbo sangjeol (釋譜詳節 / 석보상절), 1447, as Middle Korean 므〮겁다〮 (Yale: múkèptá)" https://en.wiktionary.org/wiki/무겁다; IPA: Row style: ㅡ = /ɨ/ (·믈 /mɨl/), unvoiced stops and -다 /ta/ (먹·다 /məkta/); tone dots moved in front of the syllable as the row writes them
     zh_wenyan_edu: ["重", "tsʰʊŋ˩˧"],  // 粵典 words.hk 重 (cung5 'heavy') "重 cung5 (形容詞): 形容重量高；唔輕 — heavy" https://words.hk/zidin/重; IPA: Jyutping cung5 in the row's Cantonese IPA (青 /tsʰɪŋ˥/, 龍 /lʊŋ˨˩/, tone 5 = ˩˧ as 鳥 /niːu˩˧/)
     en_em: ["heavy", "ˈhɛvi"],  // en.Wiktionary 'heavy' (quotations from KJV 1611 and Shakespeare) and 'heauy' (obsolete spelling of heavy) "1611 KJV: 'The hand of the Lord was heavy upon them of Ashdod.' c.1596 Shakespeare, Merchant of Venice: 'A light wife doth make a heavy husband.'" https://en.wiktionary.org/wiki/heavy; IPA: Short e as in the row's head /hɛd/, final -y /i/ as in honey /ˈhʊni/. Note: both period quotes are figurative; Wiktionary's 1500–1700 quotations have none for the literal weight sense
+    wa: ["pezant", "pɛzã"],  // en.wiktionary pezant (Walloon) "==Walloon== ===Pronunciation=== {{IPA|wa|/pɛ.zã/}} ===Adjective=== # heavy" https://en.wiktionary.org/wiki/pezant; IPA: Wiktionary IPA /pɛ.zã/, syllable dot dropped (row grand ɡʁã)
+    es_sgl: ["pesado", "peˈsaðo"],  // Don Quijote I.8, Project Gutenberg #2000 "desgajó de una encina un pesado ramo o tronco" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular rule as in the row (beso /ˈbeso/ with s; ð between vowels)
+    la_late: ["gravis", "ˈɡraβes"],  // Vulgate (Jerome), Proverbs 27:3, vulgate.org "grave est saxum et onerosa harena sed ira stulti utroque gravior" https://www.vulgate.org/ot/proverbs_27.htm; IPA: Late Latin values as in the row (grandis /ˈɡrandes/, parvus /ˈparβos/: v = β, short i = e)
+    lbz_damin: ["kurrikawukawu", "kurikawukawu"],  // Wikipedia 'Damin' vocabulary table (after Hale 1973 / Hale & Nash 1997, Damin and Lardil phonotactics) "kurrikawukawu 'heavy' (not light) — antonym of kawukawu 'light'" https://en.wikipedia.org/wiki/Damin; IPA: Regular Lardil/Damin practical orthography: rr = alveolar trill [r]; k, w, u, i have their IPA values. Contains no clicks, so the row's click notation does not apply. No stress marked, matching the row sample /ŋ͡ǃŋ͡ǃu
   }
 };

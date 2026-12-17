@@ -532,6 +532,15 @@ WORDS.wing = {
     mga: "plain",
     kaw: "paksa",
     xlu: "plain",
+    ga: "plain",
+    eu: "plain",
+    nn: "vaengr",
+    sl: "kridlo",
+    mg: "plain",
+    ps: "plain",
+    si: "plain",
+    myv: "plain",
+    tpi: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1034,5 +1043,14 @@ WORDS.wing = {
     mga: ["ette", "ˈetʲe"],  // eDIL (electronic Dictionary of the Irish Language), entry 'ette' (no. 20940), dil.ie "ette n f. ... I A wing, pinion; fin: (a) in lit. sense: ette (gl. pinna) Sg. 67 a 7 ... tennait [ind eóin] a n-ette fria curpu, LU 2281 ... do chroitis [na heóin] a n-eiteda, RC xxvi 140.1" https://dil.ie/; IPA: Regular Old/Middle Irish orthography in the row's own style (usce /ˈusʲkʲe, tene /ˈtʲenʲe): tt between front vowels = palatal /tʲ/, final -e = /e/. Matches Modern Irish eite /ˈɛtʲə/ (Wiktionary: from Old Irish ette). The LU (Lebor na hUidre) citations are from Middle Irish texts.
     kaw: ["ꦥꦏ꧀ꦰ", "pakʂa"],  // Wiktionary (en) 'pakṣa', Old Javanese section (via kaikki.org wiktextract), from Zoetmulder "pakṣa noun: wing | side | half | half of a lunar month | party, section ... Borrowed from Sanskrit पक्ष (pakṣa, 'wing')" https://en.wiktionary.org/wiki/pakṣa; IPA: Regular romanization: ṣ = /ʂ/. The row writes Sanskrit loans the same literal way (agni /aɡni). This is a Sanskrit loan. The native word (h)lar was not found in an opened source, so it is not given.
     xlu: ["aruti-", "ˈaruti"],  // IE-CoR, Luvian, lexeme 133-199-1 "Lexeme: aruti- Language: Luvian Meaning: wing Cognate Set: *h₂er- [Proto-Indo-European] Romanised orthography: aruti- Native script: a-ru-ta (CL) Notes: Native script form a-ru-ta (CL) is collective plural." https://iecor.clld.org/values/133-199-1; IPA: Read from the Cuneiform Luwian transliteration of the stem, matching this row's other Cuneiform Luwian stems (tummant- /ˈtumːant/, walwi- /ˈwalwi/).
+    ga: ["sciathán / eite", "ˈʃcɪhɑːn / ˈɛtʲə"],  // focloir.ie (Foras na Gaeilge English-Irish) 'wing' 1 zoology; en.Wiktionary sciathán, eite "wing noun 1 zoology, of bird, insect, etc: sciathán masc1, eite fem4, eiteog fem2; Wiktionary sciathán Aran /ˈʃcɪhɑːn/, eite /ˈɛtʲə/ 'wing (of bird; of army)'" https://www.focloir.ie/en/dictionary/ei/wing; IPA: Wiktionary pronunciation sections (Aran for sciathán)
+    eu: ["hego", "eɣo"],  // Wiktionary (kaikki) Basque hego "hego noun: south; south wind / hego noun: wing; fin. IPA Southern /eɡo/ [e.ɣ̞o]"; IPA: Wiktionary Southern Basque IPA, row writes ɣ (lo eɣin)
+    nn: ["veng", "vɛŋ"],  // Nynorskordboka (ordbokene.no, art. 88731) veng m1 "veng: kroppsdel til å flyge med hos fuglar og insekt; 'fuglen flaksa med vengene'"; IPA: regular Nynorsk orthography (e before ng = ɛ, ng = ŋ), as row eld /ɛld
+    sl: ["krilo", "ˈkriːlɔ"],  // Wiktionary Slovene krílo (refs Fran/SSKJ) "krilo noun: skirt (clothing); wing. IPA /krìːlɔ/"; IPA: Wiktionary IPA, tone mark dropped to match row (voda ˈʋɔːda)
+    mg: ["elatra", "ˈelaʈʂa"],  // Wiktionary Malagasy elatra (inherited from PMP *qelad; ref Malagasy Wiki dictionary) "elatra noun: wing (limb used for flying)"; IPA: regular Malagasy orthography as used in row (manaikitra maˈnaikiʈʂa, kankafotra kanˈkafuʈʂa)
+    ps: ["وزر", "waˈzaɾ"],  // Wiktionary Pashto وزر (ref NEVP) "وزر wazár: wing; 'مرغۍ دوه وزر لري۔ A bird has two wings.'"; IPA: Wiktionary stressed transliteration wazár
+    si: ["පියාපත", "pijaːpətə"],  // Wiktionary Sinhalese පියාපත "පියාපත piyāpata noun: feather, wing; IPA /pijaːpət̪ə/"; IPA: Wiktionary IPA (dental mark dropped as row ʋaturə)
+    myv: ["паця", "ˈpatsʲa"],  // Wiktionary Erzya паця; English 'wing' translation table (паця, сёлмо) "паця paća noun: wing; IPA /pat͡sʲa/"; IPA: Wiktionary IPA, row style (ава ˈava)
+    tpi: ["han", "han"],  // Wiktionary Tok Pisin han; English 'wing' translation table (part of an animal: han) "han noun: hand; arm; foreleg (of an animal); wing (of a bird)"; IPA: regular Tok Pisin orthography (row wara /wara)
   }
 };

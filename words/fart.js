@@ -372,6 +372,9 @@ WORDS.fart = {
     lo: "plain",
     si: "plain",
     mga: "plain",
+    sl: "perd",
+    eu: "plain",
+    prs: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -692,5 +695,8 @@ WORDS.fart = {
     lo: ["ຕົດ", "tot˧˥"],  // SEAlang Lao dictionary ຕົດ tót v. break wind, fart; n. gas; fart translation table (noun) Lao ຕົດ. High tone ˧˥ as the row's ກັດ. Same word as the th row's ตด
     si: ["පඩ", "paɖə"],  // Carter's Sinhalese-English Dictionary (DSAL) පඩ 'n. breaking wind' (verb පඩිනවා 'to break wind'). IPA from spelling in row style
     mga: ["broimm", "bromʲ"],  // eDIL, entry 6944 broimm "broimm n [n, n.] vn. of braigid. fart(ing): b. crúaid iar n-ithi arba, LL 36865" https://dil.ie/; IPA: Regular orthography: mm is an unlenited m, and the i of oi marks it palatal (mʲ).
+    sl: ["prdec", "ˈpəːrdəts"],  // SSKJ² (Slovar slovenskega knjižnega jezika) via fran.si, pŕdec "pŕdec -dca m (ȓ) 1. vulg. glas, ki nastane pri izločitvi plinov iz črevesja: spuščati prdce" https://fran.si/iskanje?View=1&Query=prdec; IPA: SSKJ accent ȓ (long syllabic r) plus the regular Slovene reading of syllabic r as [əɾ]/[ər]; row style hrbet ˈxərbət
+    eu: ["puzker", "pus̻ker"],  // Euskaltzaindiaren Hiztegia, puzker "puzker iz. Uzkitik behingoan kanporatzen den haizea, bereziki zarata egiten duena. Puzkerrak bota." https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&view=frontpage&Itemid=410&lang=eu&bila=bai&sarrera=puzker; IPA: regular Basque spelling z = /s̻/, as in the row (hotz ots̻, beltz belts̻)
+    prs: ["گوز", "ɡoːz"],  // en.wiktionary گوز (Persian), via kaikki.org "گوز noun … (vulgar) fart; IPA [ɡoːz] (Dari, formal), [ɡoːz] (Kabuli)" https://en.wiktionary.org/wiki/گوز; IPA: Wiktionary Dari IPA [ɡoːz]
   },
 };

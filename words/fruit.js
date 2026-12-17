@@ -499,6 +499,14 @@ WORDS.fruit = {
     ja_edo: "plain",
     vi_han: "guo",
     oar: "piry",
+    to: "buaq",
+    hsb: "plain",
+    dsb: "plain",
+    br: "fructus",
+    oc: "fructus",
+    qu: "plain",
+    gmh: "plain",
+    crh: "mewag",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -965,5 +973,13 @@ WORDS.fruit = {
     ja_edo: ["果物", "kɯdamono"],  // 精選版 日本国語大辞典 (kotobank) くだもの "①木や草になる食用の果実。水菓子。 ... 虎寛本狂言・栗焼「夫成らばくだ物のたぐひでは御座らぬか」" https://kotobank.jp/word/果物-55456; IPA: kana くだもの, with the row's ɯ convention
     vi_han: ["果", "kwaː˧˩˧"],  // Thiều Chửu via hvdic.thivien.net "Âm Hán Việt: quả. Thiều Chửu: 'Quả, trái cây, như quả đào, quả mận, v.v.'" https://hvdic.thivien.net/whv/果; IPA: Sino-Vietnamese reading quả (hỏi tone), written like the row's 火 /hwaː˧˩˧/
     oar: ["פרי", "preː"],  // Comprehensive Aramaic Lexicon (CAL), lemma pry N "pry, pryˀ (prē, peryā) n.m. fruit; progeny. 1 fruit, produce: OfA Eg-inf, OfA Eg ... TAD D1.17 b.9 להן כלהן פרי" https://cal.huc.edu/oneentry.php?lemma=pry%20N&cits=all; IPA: CAL vocalisation prē (absolute state, as attested in the Official Aramaic Egyptian text)
+    to: ["fua", "fua"],  // en.wiktionary fua (Tongan), via kaikki.org "fua Tongan noun /fu.a/ — 'fruit'" https://en.wiktionary.org/wiki/fua; IPA: dictionary IPA
+    hsb: ["płód", "pwʊt"],  // en.wiktionary płód (Upper Sorbian), via kaikki.org "płód Upper Sorbian noun /ˈpwʊt/ — 'fruit (an edible fruit)'" https://en.wiktionary.org/wiki/płód; IPA: dictionary IPA
+    dsb: ["płod", "pwɔt"],  // en.wiktionary płod (Lower Sorbian), via kaikki.org "płod Lower Sorbian noun [pwɔt] — 'fruit (part of plant)'" https://en.wiktionary.org/wiki/płod; IPA: dictionary IPA
+    br: ["frouezh", "fʁwɛs"],  // en.wiktionary frouezh (Breton) "* {{IPA|br|/fʁwɛs/}} … {{br-noun|is=c|s=frouezhenn}} # fruits" https://en.wiktionary.org/wiki/frouezh; IPA: dictionary IPA
+    oc: ["fruch", "fɾytʃ"],  // fr.wiktionary fruch (Occitan, norme classique) "'''fruch''' {{pron|fɾyt͡ʃ|oc}} {{oc-norme classique}} {{m}} # Fruit." https://fr.wiktionary.org/wiki/fruch; IPA: dictionary IPA, ligature flattened
+    qu: ["ruru", "ˈɾuɾu"],  // en.wiktionary ruru (Quechua), via kaikki.org; en.wiktionary 'fruit' translation table (Quechua: ruru) "ruru Quechua noun — 'fruit, seed, pit; product, produce'" https://en.wiktionary.org/wiki/ruru; IPA: regular Southern Quechua orthography, penultimate stress as in row (yaku /ˈjaku)
+    gmh: ["obez", "ˈobəs"],  // en.wiktionary obez (Middle High German), via kaikki.org "obez Middle High German noun /ˈo.bəs/ — 'fruit; a fruit'" https://en.wiktionary.org/wiki/obez; IPA: reconstruction-style IPA from Wiktionary pronunciation section
+    crh: ["meyva", "mejˈva"],  // en.wiktionary meyva (Crimean Tatar), via kaikki.org "meyva Crimean Tatar noun — 'fruit'" https://en.wiktionary.org/wiki/meyva; IPA: regular Crimean Tatar orthography (y=/j/), final stress as row (aşamaq /aʃaˈmaq)
   }
 };

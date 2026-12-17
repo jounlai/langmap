@@ -560,6 +560,17 @@ WORDS.laugh = {
     vi_han: "xiao",
     kaw: "plain",
     xng: "hinixe",
+    eu: "plain",
+    fo: "hlahjan",
+    cv: "kul",
+    crh: "kul",
+    oc: "ridere",
+    hyw: "plain",
+    su: "plain",
+    gmh: "hlahjan",
+    kw: "plain",
+    ga: "plain",
+    ckb: "xand",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1083,5 +1094,16 @@ WORDS.laugh = {
     vi_han: ["笑", "tiəw˧˥"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) "Âm Hán Việt: tiếu. ① Cười, vui cười." https://hvdic.thivien.net/whv/笑; IPA: Reading tiếu (sắc tone). The row writes iêu as iəw (鳥 điểu ɗiəw) and sắc as ˧˥ (見 kiến kiən˧˥).
     kaw: ["ꦒꦸꦩꦸꦪꦸ", "ɡumuju"],  // Zoetmulder 1982, Old Javanese-English Dictionary, entry 565:1 guyu, via SEAlang OJED "guyu 565:1 laugh, laughter ... gumuyu, gumuyu-guyu 565:1.4 to laugh" http://sealang.net/ojed/search.pl?service=dictionary&form=short&query=guyu; IPA: Active -um- verb, matching the row's active citation forms for verbs (eat=amaŋan, drink=aminum, say=modʒar). The romanisation is read with the row's rules: y→j (as in row j→dʒ, ṅ→ŋ), g→ɡ (row aɡni).
     xng: ["ᠢᠨᠢᠶᠡ", "jinie"],  // StarLing Mongolic etymological database (EDAL), entry Proto-Mongolian *(h)inije- "Meaning: to laugh ... Written Mongolian: inije-, inige-, inege- (L 411) ... Middle Mongolian: jine'e (HY 36), jini'e- (SH), inä-bä (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=laugh&method_meaning=substring; IPA: Secret History jini'e-, with the glottal hiatus dropped as the row already does (teme'en → temeen, teri'ün → teriyn). Bare stem as in eat/sleep. Surface is Written Mongolian inije-.
+    eu: ["barre egin", "bare eɣin"],  // Wiktionary Basque barre egin / barre; English 'laugh' translation table "barre egin: to laugh (syn. irri egin); barre noun laughter IPA /bare/"; IPA: Wiktionary IPA for barre; egin as row's sleep 'lo egin /lo eɣin'
+    fo: ["læa", "ˈleːa"],  // Wiktionary Faroese læa "læa verb: to laugh; IPA /ˈle̞ːa/"; IPA: Wiktionary IPA (row eta ˈeːta)
+    cv: ["кул", "kul"],  // Wiktionary Chuvash кул "кул kul verb: to smile; to laugh; to grin"; IPA: Wiktionary romanization; regular Chuvash orthography, stem form as row eat ҫи /ɕi
+    crh: ["külmek", "kylˈmek"],  // Wiktionary Crimean Tatar külmek "külmek verb: to laugh"; IPA: regular Crimean Tatar Latin orthography (ü = y), final stress as row aʃaˈmaq
+    oc: ["rire", "ˈriɾe"],  // Wiktionary Occitan rire; English 'laugh' translation table (rire, rider) "rire verb: to laugh; noun laughter"; IPA: regular Languedocien orthography as row (maire ˈmajɾe)
+    hyw: ["խնդալ", "χənˈtʰɑl"],  // Wiktionary Armenian խնդալ (hy-IPA, Western) "խնդալ xndal verb: to laugh; Western Armenian /χənˈtɑl/ [χəntʰɑ́l]"; IPA: Wiktionary Western Armenian IPA
+    su: ["seuri", "sɯri"],  // Wiktionary Sundanese seuri "seuri verb (loma): to laugh; IPA /ˈsɨ.ri/"; IPA: Wiktionary IPA; row writes eu as ɯ (seuneu sɯnɯ)
+    gmh: ["lachen", "ˈlaxːən"],  // Wiktionary Middle High German lachen (gmh-IPA lach.chen) "lachen: (intransitive) to smile; to laugh; (transitive) to laugh (at someone)"; IPA: Wiktionary gmh-IPA (geminate ch)
+    kw: ["hwerthin", "ˈhwɛrθɪn"],  // Wiktionary Cornish hwerthin "hwerthin verb: to laugh"; IPA: regular SWF Cornish orthography as row (dybri ˈdɪbri, koska ˈkɔska)
+    ga: ["déan gáire", "dʲiːnˠ ˈɡɑːɾʲə"],  // focloir.ie 'laugh' verb; Wiktionary déan, gáire "laugh verb 1 be laughing: bheith ag gáire, gáire a dhéanamh; 'he laughed when he heard it: rinne sé gáire nuair a chuala sé é'" https://www.focloir.ie/en/dictionary/ei/laugh; IPA: Wiktionary IPA déan (Connacht /dʲiːnˠ/), gáire /ˈɡɑːɾʲə/
+    ckb: ["پێکەنین", "peːkaˈniːn"],  // Wiktionary English 'laugh' translation table, Central Kurdish "show mirth: Central Kurdish پێکەنین (pêkenîn)"; IPA: Wiktionary romanization pêkenîn, row style infinitive stress (xawˈtɪn)
   }
 };

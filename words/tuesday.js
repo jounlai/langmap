@@ -747,6 +747,7 @@ WORDS.tuesday = {
     alq: "unknown",
     vai: "count",
     he_mis: "count",
+    prs: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1433,5 +1434,6 @@ WORDS.tuesday = {
     alq: ["ànjènì-gìjigad", "aːnʒeːniːɡiːʒiɡad"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     vai: ["ꕚꕞꕚ", "talata"],  // CLDR common/main/vai.xml (+ vai_Latn.xml) https://github.com/unicode-org/cldr/blob/main/common/main/vai.xml; en.wiktiona.
     he_mis: ["שלישי", "ʃəliʃi"],  // Mishnah Tamid 7:4 (Hebrew Wikisource, משנה תמיד ז ד) "השיר שהיו הלוים אומרים במקדש: ביום הראשון היו אומרים ... בשני היו אומרים ... בשלישי היו אומרים (שם פב) ... ברביעי ... בחמישי ... בששי ... בשבת" https://he.wikisource.org/wiki/משנה_תמיד_ז_ד; IPA: The ordinal שְׁלִישִׁי 'third (day)' names the weekday in the Mishnah's numbered series (ביום הראשון, בשני, בשלישי ...). Read by standard Hebrew vocalization in the row's simple IPA style (מים /majim). The form is elliptical for (יום) שלישי. Confidence is medium: the IPA is not taken from a vocalized Mishnah manuscript.
+    prs: ["سه‌شنبه", "seːʃamˈbeː"],  // en.wiktionary سه‌شنبه (Persian), Dari pronunciation line, via kaikki.org "سه‌شنبه Persian noun — 'Tuesday'; IPA [seː.ʃäm.béː] tagged Dari, formal / Kabuli" https://en.wiktionary.org/wiki/سه‌شنبه; IPA: dictionary IPA tagged Dari (Kabuli), syllable dots removed, acute → ˈ
   },
 };

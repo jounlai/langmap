@@ -437,6 +437,22 @@ WORDS.burn = {
     kaw: "plain",
     xlu: "plain",
     xpr: "plain",
+    ne: "jvalati",
+    as: "jvalati",
+    sd: "plain",
+    hyw: "plain",
+    prs: "plain",
+    haw: "plain",
+    xh: "plain",
+    so: "plain",
+    mi: "plain",
+    hsb: "plain",
+    zh_cd: "plain",
+    hak_tw: "plain",
+    hak_cn: "plain",
+    cjy: "plain",
+    nan_qz: "plain",
+    nan_zz: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -840,5 +856,21 @@ WORDS.burn = {
     kaw: ["ꦠꦸꦤꦸ", "tunu"],  // en.wiktionary via kaikki.org Old Javanese dump (Zoetmulder-based entry) "tunu (verb): to burn. Inherited from Proto-Malayo-Polynesian *tunu" https://en.wiktionary.org/wiki/tunu; IPA: regular Old Javanese orthography, as in the row's turu /turu/; written in Javanese script like the rest of the row
     xlu: ["kinuwa-", "ˈkinuwa"],  // eDiAna lemma 2606 Hieroglyphic Luwian /kinu(wa)-(i)/ "Hieroglyphic Luwian /kinu(wa)-(i)/, ("FLAMMAE")ki-nu-wa/i- 'to burn, set fire to'; 3pl pres /kinuwanti/ (MARAŞ 5, §1), 1sg pret /kinuwahha/ (MARAŞ 3, §4)" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=2606; IPA: eDiAna phonological form /kinuwa-/ (fully syllabic spelling ki-nu-wa/i-). The cell is a stem, as above.
     xpr: ["sōč-", "soːtʃ"],  // IE-CoR, Parthian, meaning 'burn' "xpr burn | sōčēd | phonemic soːtʃeːd | native swcyd" https://iecor.clld.org/; IPA: IE-CoR phonemic /soːtʃeːd/ with the 3sg ending -ēd removed, giving the present stem as the row writes stems.
+    ne: ["जल्नु", "dzʌlnu"],  // Wiktionary Nepali जल्नु; English 'burn' translation table "जल्नु jalnu verb: to burn, kindle, burn down, to be burned; IPA [d͡zʌlnu]"; IPA: Wiktionary IPA
+    as: ["জ্বলা", "zɔla"],  // Wiktionary Assamese জ্বলা / জলা; English 'burn' translation table "to be consumed by fire: জলা, জ্বলা (zola); IPA /zɔ.lɑ/"; IPA: Wiktionary IPA, row writes আ as a (পানী pani)
+    sd: ["ٻرڻ", "ɓərəɳʊ"],  // Wiktionary Sindhi ٻرڻ (ḇaraṇu) "ٻرڻ ḇaraṇu verb: to burn"; IPA: Wiktionary romanization + regular Sindhi rule as row (کائڻ kʰaːɪɳʊ) [verifier: Wiktionary Sindhi ٻرڻ ḇaraṇu 'to burn' (refs Mewaram, Baloch). The row writes ر as r, not ɾ (ڪڪر kəkər, پٿر pətʰərʊ), with an -ɳʊ ending (هلڻ ɦələɳʊ).]
+    hyw: ["այրել", "ɑjˈɾɛl"],  // Wiktionary Armenian այրել (Western Armenian pronunciation) "այրել ayrel verb: to set on fire; to burn, scorch; Western /ɑjˈɾel/"; IPA: Wiktionary Western IPA, row writes ե as ɛ (ուտել uˈdɛl)
+    prs: ["سوختن", "soːxtan"],  // Wiktionary Persian سوختن (Dari formal / Kabuli) "سوختن verb: to burn, to be burnt; Dari formal [soːx.t̪ʰán]"; IPA: Wiktionary Dari IPA
+    haw: ["ʻā", "ʔaː"],  // Wiktionary Hawaiian ʻā "ʻā verb: to burn; noun: fire, burning"; IPA: regular Hawaiian orthography (ʻ = ʔ, macron = long)
+    xh: ["ukutsha", "ukuːtʃʼa"],  // Wiktionary Xhosa -tsha "tsha verb: to catch fire, to burn"; IPA: regular Xhosa orthography (tsh = tʃʼ), infinitive uku- + penultimate length as row eat ukutya ukuːca
+    so: ["gub", "ɡub"],  // Wiktionary Somali gub; English 'burn' translation table (gubid) "gub verb: ignite; IPA [ˈɡ̊ūʔ͡p]"; IPA: Wiktionary IPA, phonemic stem as row eat cun ʕun
+    mi: ["kā", "kaː"],  // Wiktionary English 'burn' translation table, Māori "to be consumed by fire: Māori kā, pāhunu; act of burning: kā"; IPA: regular Māori orthography (macron = long)
+    hsb: ["palić", "ˈpalitʃ"],  // Wiktionary English 'burn' translation table, Upper Sorbian "to cause to be consumed by fire: Upper Sorbian palić (impf), spalić (pf)"; IPA: regular Upper Sorbian orthography (ć = tʃ as row mać matʃ), initial stress
+    zh_cd: ["烧", "sau˥˥"],  // Wiktionary 燒 (Chengdu Sichuanese reading) "燒 to burn; Chengdu sao1 /sau⁵⁵/"; IPA: Wiktionary Chengdu Sinological IPA
+    hak_tw: ["燒", "seu˨˦"],  // Wiktionary 燒 (Sixian, Miaoli) "燒 to burn; Sixian Phak-fa-su sêu /seu̯²⁴/"; IPA: Wiktionary Sixian IPA
+    hak_cn: ["烧", "sau˦"],  // Wiktionary 燒 (Meixian) "燒 to burn; Meixian sau1 /sau⁴⁴/"; IPA: Wiktionary Meixian IPA, row writes 44 as ˦ (阿姆 a˦ me˦)
+    cjy: ["烧", "sau˩"],  // Wiktionary 燒 (Jin, Taiyuan) "燒 to burn; Jin Taiyuan sau1 /sau¹¹/ (dated)"; IPA: Wiktionary Taiyuan IPA, row writes 11 as ˩ (灰 xuei˩)
+    nan_qz: ["烧", "sio˧˧"],  // Wiktionary 燒 (Hokkien sio 'to burn', Quanzhou value) "燒 to burn; Hokkien (Xiamen, Quanzhou, Zhangzhou) POJ sio, IPA /sio³³/ among listed values; cf. same page set 斟 Quanzhou /t͡sim³³/"; IPA: Wiktionary IPA; Quanzhou yinping 33 as row (飞机 hui˧˧ ki˧˧)
+    nan_zz: ["烧", "sio˦˦"],  // Wiktionary 燒 (Hokkien sio 'to burn'); 教育部臺灣台語常用詞辭典 燒 sio 使東西著火 (as nan row) "燒 to burn; Hokkien POJ sio, IPA /sio⁴⁴/"; IPA: Wiktionary IPA; Zhangzhou yinping 44 as row (飞机 hui˦˦ ki˦˦)
   }
 };

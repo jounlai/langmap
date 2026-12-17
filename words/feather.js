@@ -532,6 +532,21 @@ WORDS.feather = {
     mga: "pluma",
     kaw: "bulu",
     xng: "plain",
+    es_cr: "pluma",
+    es_hn: "pluma",
+    es_ni: "pluma",
+    es_sv: "pluma",
+    es_bo: "pluma",
+    es_py: "pluma",
+    es_pa: "pluma",
+    fr_lu: "pluma",
+    fr_cm: "pluma",
+    fr_sn: "pluma",
+    pt_mo: "peth",
+    pt_mz: "peth",
+    de_lu: "peth",
+    nl_be: "peth",
+    se: "tulka",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1036,5 +1051,20 @@ WORDS.feather = {
     mga: ["clúm", "kluːβ̃"],  // en.wiktionary Old Irish clúm (citing eDIL 'clúm, clúim' 9680) "clúm noun f: (collective) feathers, plumage; fur, hair (of an animal); from Latin plūma; IPA /ˈkluːβ̃/; descendants ga clúmh, gd clòimh" https://en.wiktionary.org/wiki/clúm; IPA: IPA from the source
     kaw: ["ꦮꦸꦭꦸ", "wulu"],  // en.wiktionary Old Javanese wulu (Old Javanese is also listed in the 'hair' translation table) "wulu (Old Javanese) noun: hair; feather; from Proto-Austronesian *bulu, cf. Malay bulu" https://en.wiktionary.org/wiki/wulu; IPA: Romanised wulu written in Javanese script with the row's regular transliteration (ꦮꦫꦶꦃ warih)
     xng: ["ᠥᠳᠦᠨ", "ødyn"],  // Starostin-Dybo-Mudrak, Mongolian etymology database (StarLing monget) "Proto-Mongolian: *hödü — Meaning: feather — Written Mongolian: ödü — Middle Mongolian: odun (HY 15, SH), odon (IM), udun (LH), hudun (MA) — Khalkha: öd(ön)"; IPA: Middle Mongolian odun (SH/HY) in the Written Mongolian front-vowel reading ödün, with ö → ø and ü → y as in the row (ᠥᠨᠳᠡᠭᠡᠨ /øndeɡen/, ᠨᠢᠳᠦᠨ /nidyn/).
+    es_cr: ["pluma", "ˈpluma"],  // en.Wiktionary pluma (Spanish) "pluma f: feather; IPA /ˈpluma/" https://en.wiktionary.org/wiki/pluma; IPA: Wiktionary IPA (no regional split)
+    es_hn: ["pluma", "ˈpluma"],  // en.Wiktionary pluma (Spanish) "pluma f: feather; IPA /ˈpluma/" https://en.wiktionary.org/wiki/pluma; IPA: Wiktionary IPA (no regional split)
+    es_ni: ["pluma", "ˈpluma"],  // en.Wiktionary pluma (Spanish) "pluma f: feather; IPA /ˈpluma/" https://en.wiktionary.org/wiki/pluma; IPA: Wiktionary IPA (no regional split)
+    es_sv: ["pluma", "ˈpluma"],  // en.Wiktionary pluma (Spanish) "pluma f: feather; IPA /ˈpluma/" https://en.wiktionary.org/wiki/pluma; IPA: Wiktionary IPA (no regional split)
+    es_bo: ["pluma", "ˈpluma"],  // en.Wiktionary pluma (Spanish) "pluma f: feather; IPA /ˈpluma/" https://en.wiktionary.org/wiki/pluma; IPA: Wiktionary IPA (no regional split)
+    es_py: ["pluma", "ˈpluma"],  // en.Wiktionary pluma (Spanish) "pluma f: feather; IPA /ˈpluma/" https://en.wiktionary.org/wiki/pluma; IPA: Wiktionary IPA (no regional split)
+    es_pa: ["pluma", "ˈpluma"],  // en.Wiktionary pluma (Spanish) "pluma f: feather; IPA /ˈpluma/" https://en.wiktionary.org/wiki/pluma; IPA: Wiktionary IPA (no regional split)
+    fr_lu: ["plume", "plym"],  // en.Wiktionary plume (French) "plume f: feather; IPA /plym/" https://en.wiktionary.org/wiki/plume; IPA: Wiktionary IPA
+    fr_cm: ["plume", "plym"],  // en.Wiktionary plume (French) "plume f: feather; IPA /plym/" https://en.wiktionary.org/wiki/plume; IPA: Wiktionary IPA
+    fr_sn: ["plume", "plym"],  // en.Wiktionary plume (French) "plume f: feather; IPA /plym/" https://en.wiktionary.org/wiki/plume; IPA: Wiktionary IPA
+    pt_mo: ["pena", "ˈpenɐ"],  // en.Wiktionary pena (Portuguese, the 'feather' sense, from Latin penna) "pena f: feather; IPA (Portugal) /ˈpe.nɐ/" https://en.wiktionary.org/wiki/pena; IPA: Wiktionary Portugal IPA
+    pt_mz: ["pena", "ˈpenɐ"],  // en.Wiktionary pena (Portuguese, the 'feather' sense, from Latin penna) "pena f: feather; IPA (Portugal) /ˈpe.nɐ/" https://en.wiktionary.org/wiki/pena; IPA: Wiktionary Portugal IPA
+    de_lu: ["Feder", "ˈfeːdɐ"],  // en.Wiktionary Feder (German) "Feder f: feather; spring; IPA /ˈfeːdər/ [ˈfeː.dɐ]" https://en.wiktionary.org/wiki/Feder; IPA: Wiktionary IPA; same as the de row
+    nl_be: ["veer", "veːr"],  // en.Wiktionary veer (Dutch) "veer: feather (contraction of veder); IPA /veːr/" https://en.wiktionary.org/wiki/veer; IPA: Wiktionary IPA
+    se: ["dolgi", "ˈtolːki"],  // en.Wiktionary dolgi (Northern Sami) "dolgi: feather; IPA (Kautokeino) /ˈtolːkiː/" https://en.wiktionary.org/wiki/dolgi; IPA: Wiktionary IPA in row style (sealgi ˈsealːki)
   }
 };

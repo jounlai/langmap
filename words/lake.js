@@ -526,6 +526,9 @@ WORDS.lake = {
     sa: "plain",
     mga: "loku",
     yug: "plain",
+    eu: "plain",
+    fo: "plain",
+    yi: "ezeran",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1018,5 +1021,8 @@ WORDS.lake = {
     sa: ["सरः", "sɐɾɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 1182 "saras n. 'anything flowing or fluid', a lake, large sheet of water, pond, pool, tank, RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=saras; IPA: Nominative singular saraḥ, visarga = h as in the row's पर्वतः pɐɾʋɐtɐh
     mga: ["loch", "lox"],  // eDIL (Electronic Dictionary of the Irish Language), 1 loch "1 loch … Lake; inlet of the sea; pool: l. gl. stagnum, Ir. Gl. 781" https://dil.ie/30427; IPA: Regular Old and Middle Irish orthography, as the row writes cloch klox
     yug: ["дэʼ", "dɛʔ"],  // Starostin, Yeniseian etymology database (StarLing yenet) "Proto-Yenisseian: *deʔG — Meaning: lake — Ket: dɛʔ, pl. dēŋ — Yug: dɛʔ, pl. deŋ"; IPA: IPA from the database transcription. Cyrillic by the row's rules: ɛ → э, ʔ → ʼ (сурбэс /surbɛs/, боʼк /bɔʔk/).
+    eu: ["aintzira", "ai̯nts̻iɾa"],  // fr.wiktionary aintzira (Basque) 'Lac'; en.wiktionary aintzira "aintzira — Lac. (fr.wiktionary); 'lake' (en.wiktionary)"; IPA: en.wiktionary /ai̯nt͡s̻iɾa/
+    fo: ["vatn", "vahtn"],  // de.wiktionary vatn (Färöisch); fr.wiktionary vatn (Féroïen) "vatn — Wasser; Gewässer; Binnensee, See (de) / Eau; mer; Lac (fr)"; IPA: same word as row's water=vatn /vahtn/ (genuine polysemy water/lake)
+    yi: ["אָזערע", "ˈɔzərə"],  // pl.wiktionary אָזערע (jidysz); en.wiktionary אָזערע 'lake' "אָזערע [ˈɔzɛʀɛ, ˈɔzəʀə] — jezioro; staw; kałuża"; IPA: pl.wiktionary IPA ˈɔzəʀə, r as in row style
   }
 };

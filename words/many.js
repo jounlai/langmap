@@ -436,6 +436,22 @@ WORDS.many = {
     kaw: "plain",
     p_ine: "polhus",
     tpn: "plain",
+    eu: "plain",
+    mi: "plain",
+    gd: "plain",
+    mg: "plain",
+    sah: "plain",
+    cv: "plain",
+    mhr: "plain",
+    myv: "plain",
+    kpv: "plain",
+    se: "managaz",
+    as: "bahu",
+    sm: "plain",
+    to: "plain",
+    su: "plain",
+    csb: "plain",
+    bo: "plain",
   },
   family2: {
     yi: "polhus",
@@ -844,5 +860,21 @@ WORDS.many = {
     kaw: ["ꦄꦏ꧀ꦮꦺꦃ", "akweh"],  // en.Wiktionary (Old Javanese) akweh: '# much # many', a- + kweh 'number, amount, great number'; ref. Zoetmulder 1982 Old Javanese–English Dictionary "kweh 946:4 1. number, amount, great number 2. = akweh ... (m)akweh 946:4.4 much, many" http://sealang.net/ojed/; IPA: Zoetmulder's romanization akweh. Initial a is written ꦄ as in this row's ꦄꦱꦸ asu [verifier: OJED could not be reopened. Confirmed in en.Wiktionary Old Javanese akweh 'much; many' (a- + kweh 'number, great number'), Further reading: Zoetmulder 1982. Wik]
     p_ine: ["*pélh₁us", "pélh₁us"],  // English Wiktionary, Reconstruction:Proto-Germanic/felu (citing Kroonen 2013, EDPG p.136); also Reconstruction:Proto-Indo-European/pleh₁- (derivative *pélh₁-u-) "Originally the neuter singular form of older *feluz ("many"), from Proto-Indo-European *pélh₁us, derived from the root *pleh₁- ("to fill"). Cognate with Latin plūs, Ancient Greek πολύς." https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/felu; IPA: Reconstruction notation as given in the source. Same style as the row's big=*méǵh₂s /méǵh₂s.
     tpn: ["etá", "ɛˈta"],  // English Wiktionary, Old Tupi etá (refs: Navarro 2013 p.121; Mello) "Pronunciation: IPA /ɛˈta/ ... Adjective: many; numerous. Noun: many; multitude" https://en.wiktionary.org/wiki/et%C3%A1; IPA: The IPA comes from the entry's pronunciation section. It matches the row's style (stress mark, cf. big=usu /uˈsu).
+    eu: ["asko", "as̺ko"],  // Euskaltzaindiaren Hiztegia (Basque Academy dictionary), s.v. asko; IPA fr.wiktionary asko "asko zenbtz. 'Kopuru handi zehaztugabea adierazten duen hitza.' Irakasle asko bildu zen. — fr.wikt: asko {{pron|as̺.ko|eu}} Beaucoup" https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&task=bilaketa&Itemid=410&lang=eu&query=asko; IPA: fr.wiktionary pronunciation as̺.ko; apical s̺ as in row (s̺abel)
+    mi: ["maha", "maha"],  // Te Aka Māori Dictionary, s.v. maha "maha (stative) be many, numerous, abundant - usually takes the prefix toko- when referring to people" https://maoridictionary.co.nz/search?keywords=maha; IPA: regular Māori orthography (h=/h/, short vowels), as row samples (wai /wai)
+    gd: ["mòran", "ˈmoːɾan"],  // Am Faclair Beag (faclair.com), s.v. mòran; en.wiktionary mòran (IPA ref. Oftedal, Borgstrøm 1937) "Faclair Beag: '1 a lot, many (followed by the gen. pl.) 2 a great deal of, much 3 multitude', pron. /moːran/; Wiktionary IPA /ˈmoːɾan/" https://www.faclair.com/?txtSearch=mòran; IPA: Wiktionary IPA citing Oftedal/Borgstrøm; matches row mòr /moːɾ
+    mg: ["maro", "ˈmaru"],  // Tenymalagasy (Malagasy dictionary and encyclopedia), s.v. maro "maro — mpamaritra; English: many; French: beaucoup, nombreux" https://tenymalagasy.org/bins/teny2/maro; IPA: regular Malagasy orthography: final o = /u/, penultimate stress, as row (rano /ˈranu)
+    sah: ["элбэх", "elˈbex"],  // Sakha–Russian dictionary (sakhatyla.ru), s.v. элбэх "элбэх даҕ. многочисленный; обильный; много — элбэх сүөһү многочисленный скот, много скота" IPA: regular Sakha orthography final stress as in row улахан /ulaˈxan
+    cv: ["нумай", "nuˈmaj"],  // ru.wiktionary нумай (Chuvash), example from the Chuvash bilingual corpus (ru.corpus.chv.su) "нумай {{transcription|nuˈmaj}} # много — 'Кӗслине лайӑх кала, нумай юрӑ юрла' (Играй складно, пой много песен)" IPA: ru.wiktionary transcription nuˈmaj
+    mhr: ["шуко", "ʃuˈko"],  // ru.wiktionary шуко (Meadow Mari) "шуко {{transcriptions|ʃuko}} # многие # много" IPA: ru.wiktionary transcription ʃuko; stress on the last full vowel (Meadow Mari rule), as row кугу /kuˈɡu
+    myv: ["ламо", "lamo"],  // en.wiktionary ламо (Erzya) "ламо /lamo/ adverb: a lot, plenty, many" IPA: Wiktionary IPA /lamo/; row style without stress (ава /ava)
+    kpv: ["уна", "ˈuna"],  // en.wiktionary уна (Komi-Zyrian) "уна (attributive) many, a lot — IPA /ˈuna/" IPA: Wiktionary kpv-IPA /ˈuna/; initial stress as row ыджыд /ˈɨdʒɨd
+    se: ["máŋga", "ˈmaːŋːka"],  // en.wiktionary máŋga (Northern Sami) "máŋga determiner: many — IPA /ˈmaːŋːka/" https://en.wiktionary.org/wiki/máŋga; IPA: Wiktionary se-IPA; style matches row čáhci /ˈtʃaːhtsi (devoiced g after nasal)
+    as: ["বহুত", "bɔɦut"],  // Xobdo Assamese dictionary, s.v. বহুত; en.wiktionary বহুত "Xobdo: pron. bo.hut, 'A lot of, over-abundance'; Wiktionary IPA [bɔɦut], adjective 'a lot'" https://www.xobdo.org/dic/বহুত; IPA: Wiktionary IPA [bɔɦut]
+    sm: ["tele", "tele"],  // POLLEX-Online, Samoan reflex of PN *tele (Pratt/Milner) "Samoan Tele — Large, big, great; much, many, numerous" https://pollex.org.nz/search/?query=tele&field=entry; IPA: regular Samoan orthography; identical to the row's big cell tele /tele
+    to: ["lahi", "lahi"],  // POLLEX-Online, Tongan reflex of PN *lasi (Churchward) "Tongan Lahi — Big, large, great...; large in number or quantity, much, many" https://pollex.org.nz/search/?query=lahi&field=entry; IPA: regular Tongan orthography; identical to row big cell lahi /lahi
+    su: ["loba", "loba"],  // en.wiktionary loba (Sundanese) "loba # many; much" https://en.wiktionary.org/wiki/loba; IPA: regular Sundanese orthography (row cai /tʃai, dahar /dahar)
+    csb: ["wiele", "ˈvjɛlɛ"],  // en.wiktionary wiele (Kashubian) "wiele numeral (comparative wiãcy, superlative nôwiãcy): many, much + gen." https://en.wiktionary.org/wiki/wiele; IPA: regular Kashubian orthography; w=/v/, ie=/jɛ/ as row big wiôldżi /ˈvjɞldʒi
+    bo: ["མང་པོ", "maŋpo˩˧"],  // en.wiktionary མང་པོ (Tibetan), Lhasa /maŋ˩˨.poˑ/ "མང་པོ adjective: many, much — Lhasa /maŋ˩˨.poˑ/" https://en.wiktionary.org/wiki/མང་པོ; IPA: Wiktionary Lhasa IPA (low tone); tone letters normalised to the row's low-register ˩˧ and པོ po˥ as in row big ཆེན་པོ /tɕʰẽ˥po˥ [verifier: Word confirmed ('many, much'). The source gives a low tone, and the row puts one tone letter at the end of the word (ama˥, and other -po words written naʔpo˩˧, ]
   }
 };

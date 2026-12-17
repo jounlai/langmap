@@ -175,6 +175,7 @@ WORDS.jetlag = {
     en_south: "jetlag",
     en_ie: "jetlag",
     es_gt: "jetlag",
+    pl: "jetlag",
   },
   routes: {
     jetlag: {"color":"#2563eb","emoji":"✈️","en":"English jet lag, or the word borrowed (jet lag, Jetlag, джетлаг)","ja":"英語の jet lag とその借用（jet lag、Jetlag、джетлаг）","ko":"영어 jet lag와 그 차용어 (jet lag, Jetlag, джетлаг)","zh":"英语 jet lag 及其借词（jet lag、Jetlag、джетлаг）","yue":"英文 jet lag 同埋佢嘅借詞（jet lag、Jetlag、джетлаг）","vi":"jet lag của tiếng Anh và từ vay mượn (jet lag, Jetlag, джетлаг)","th":"jet lag ในภาษาอังกฤษและคำยืม (jet lag, Jetlag, джетлаг)","id":"jet lag dalam bahasa Inggris dan pinjamannya (jet lag, Jetlag, джетлаг)","hi":"अंग्रेज़ी jet lag और उससे लिए गए शब्द (jet lag, Jetlag, джетлаг)","de":"englisch jet lag und Entlehnungen davon (jet lag, Jetlag, джетлаг)","fr":"l'anglais jet lag et ses emprunts (jet lag, Jetlag, джетлаг)","it":"l'inglese jet lag e i suoi prestiti (jet lag, Jetlag, джетлаг)","es":"el inglés jet lag y sus préstamos (jet lag, Jetlag, джетлаг)","pt":"o inglês jet lag e os seus empréstimos (jet lag, Jetlag, джетлаг)","ru":"английское jet lag и заимствования (jet lag, Jetlag, джетлаг)","uk":"англійське jet lag і запозичення (jet lag, Jetlag, джетлаг)","ar":"الإنجليزية jet lag وما اقتُرض منها (jet lag, Jetlag, джетлаг)","he":"jet lag האנגלית והשאילות ממנה (jet lag, Jetlag, джетлаг)","sw":"jet lag ya Kiingereza na maneno yaliyokopwa (jet lag, Jetlag, джетлаг)"},
@@ -288,5 +289,6 @@ WORDS.jetlag = {
     en_south: ["jet lag", "ˈdʒɛt læːɡ"],  // From jet, the jet aircraft, and lag, a delay (Wiktionary jet lag /ˈd͡ʒɛt.læɡ/). Same word as standard English; IPA from the row's own cells (TRAP æː as in black blæːk, cat kæːt).
     en_ie: ["jet lag", "ˈdʒɛt laɡ"],  // From jet, the jet aircraft, and lag, a delay (Wiktionary jet lag /ˈd͡ʒɛt.læɡ/). Same word as standard English; IPA from the row's own cells (TRAP a as in black blak, cat kat).
     es_gt: ["jet lag", "ˈʝet laɣ"],  // en.Wiktionary Spanish jet lag 'jet lag' /ˈʝet ˌlaɡ/ [ˈɟ͡ʝet̪ ˌlaɣ̞], unadapted borrowing from English, no regional label (the alternative trastorno por desfase horario is formal); IPA as in the other Spanish rows
+    pl: ["jet lag", "ˈdʐɛtlak"],  // Wielki słownik języka polskiego PAN (WSJP), entry 'jet lag' "jet lag — zaburzenie funkcjonowania organizmu człowieka spowodowane zmianą strefy czasowej ... Zapisywane też łącznie: jetlag. Wymowa [dżetlak]. Pochodzenie ang." https://wsjp.pl/haslo/podglad/72303; IPA: WSJP gives the pronunciation [dżetlak], written here in IPA in the row's style. Route: jetlag (English loan). Synonym dług czasowy left out.
   },
 };

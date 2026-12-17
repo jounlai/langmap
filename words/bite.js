@@ -458,6 +458,12 @@ WORDS.bite = {
     ja_edo: "plain",
     kaw: "plain",
     p_ine: "denk",
+    mk: "kansti",
+    cy: "plain",
+    xh: "plain",
+    oc: "morsicare",
+    as: "plain",
+    kw: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -873,5 +879,11 @@ WORDS.bite = {
     ja_edo: ["噛む", "kamɯ"],  // 精選版 日本国語大辞典 via kotobank, か・む【噛・咬・嚼】 "② 上下の歯を強く合わせる。歯をくいしばる。また、歯で傷をつける。" https://kotobank.jp/word/噛む; IPA: Reading かむ, in the row's style (cf. 飲む nomɯ). Continuous from Kojiki to the present; the row already writes 噛 in 御器噛
     kaw: ["ꦒꦼꦒꦼꦠ꧀", "ɡəɡət"],  // en.wiktionary, Old Javanese gĕgĕt (read through kaikki.org Old Javanese) "gĕgĕt (verb): to bite" https://en.wiktionary.org/wiki/gĕgĕt; IPA: Old Javanese transliteration: ĕ=/ə/ (kaikki gives cĕmĕr /t͡ʃə.mər/); written with pepet ꦼ in Javanese script. Bare stem, as the row's ꦠꦸꦫꦸ turu 'sleep'
     p_ine: ["*denḱ-", "denḱ"],  // en.wiktionary Reconstruction:Proto-Indo-European/denḱ-, citing LIV pp. 117–18, Beekes s.v. δάκνω, EWAia I 688, NIL 82–8 "*denḱ- Root: to bite; synonyms *(s)merd-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/denḱ-; IPA: Reconstruction notation in the row's style (eat *h₁ed- / h₁ed)
+    mk: ["каса", "ˈkasa"],  // English Wiktionary 'каса' (Macedonian), Etymology 2 "каса — verb, transitive: to bite; pronunciation [ˈkasa]" IPA: Wiktionary mk-IPA [ˈkasa]; 3sg present citation form as in the row (јаде)
+    cy: ["brathu", "ˈbraθɨ"],  // English Wiktionary 'brathu' (Welsh) "cnoi — verb: to chew; (South Wales) to bite; IPA /knɔi̯/" https://en.wiktionary.org/wiki/cnoi; IPA: Wiktionary IPA [verifier: Wiktionary's main sense of cnoi is 'to chew'; it means 'to bite' only in South Wales. The general Welsh verb is brathu, glossed 'to bite, to sting', with IPA /ˈ]
+    xh: ["ukuluma", "ukuluːma"],  // English Wiktionary 'luma' (Xhosa) "luma — transitive and intransitive: to bite; IPA [luːma]" https://en.wiktionary.org/wiki/luma; IPA: Wiktionary [luːma] with the infinitive prefix uku-, as the row cites verbs (ukutya /ukuːca/)
+    oc: ["mossegar", "museˈɣa"],  // French Wiktionary 'mossegar' (Occitan, classical norm) "mossegar {{pron|museˈɣa|oc}} — Mordre, mordiller" https://fr.wiktionary.org/wiki/mossegar; IPA: French Wiktionary IPA museˈɣa (final -r silent, as in the row's manjar /manˈdʒa/)
+    as: ["কামোৰা", "kamʊɹa"],  // English Wiktionary 'কামোৰা' and 'কামোৰ' (Assamese) "কামোৰা — verb: to bite; কামোৰ — IPA /kɑ.mʊɹ/" https://en.wiktionary.org/wiki/কামোৰা; IPA: Wiktionary /kɑ.mʊɹ/ for the stem plus the verbal-noun -আ /a/, in the row's style (খোৱা /kʰʊa/, পানী /pani/)
+    kw: ["bratha", "ˈbraθa"],  // English Wiktionary 'bratha' (Cornish) "bratha — verb: to bite" https://en.wiktionary.org/wiki/bratha; IPA: Cornish SWF orthography (th=θ), penultimate stress as in the row (dybri /ˈdɪbri/)
   }
 };

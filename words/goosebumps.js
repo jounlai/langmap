@@ -288,6 +288,9 @@ WORDS.goosebumps = {
     wuu_sz: "other",
     vmf: "bird",
     si: "hair",
+    sl: "bird",
+    lt: "bird",
+    oc: "bird",
   },
   family2: {
     ko: "bird",
@@ -525,5 +528,8 @@ WORDS.goosebumps = {
     wuu_sz: ["寒毛痱子", "ɦɵ˨˨˧ mɐ˨˨˧ bᴇ˨˧˩ tsɿ˥˩"],  // en.wiktionary Module:dialect synonyms/zh/雞皮疙瘩; MCPDict 蘇州.
     vmf: ["Gänshaut", "ˈɡɛnshaʊt"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     si: ["ලොමුදැහැගැම්ම", "lomudæhæɡæmmə"],  // Carter (DSAL) ලොමුදැහැය, ලොමුදැහැගැම්ම: ලොම් 'body hair' + උදැහැ 'rising' + ගැම්ම (for ගැනීම 'taking'), the body hair rising. IPA from spelling
+    sl: ["kurja polt", "ˈkuːrja pɔːu̯t"],  // SSKJ², fran.si, entries pôlt and kúrji "pôlt -í ž (ȏ) [pou̯t] … 'kurja polt zaradi mraza ali groze naježena koža'; kúrji -a -e prid. (ȗ)" https://fran.si/iskanje?View=1&Query=polt; IPA: SSKJ accents: kúrji (ȗ) long u; pôlt (ȏ) long open o, izgovor [pou̯t] (l → u̯)
+    lt: ["žąsies oda", "ʒɑːˈsʲiɛs ˈoːdɐ"],  // English Wiktionary 'goose bump' translations (Lithuanian: žąsies oda f); Wiktionary 'žąsis' [ʒɑːˈsʲɪs], gen. žąsiẽs "Lithuanian: žąsies oda f (goose bump). žąsis IPA [ʒɑːˈsʲɪs]; gen. sg. žąsiẽs" https://en.wiktionary.org/wiki/goose_bump; IPA: Stem IPA from Wiktionary žąsis [ʒɑːˈsʲɪs] with the stressed genitive ending -iẽs; oda copied from the row's skin cell /ˈoːdɐ/ [verifier: en.wikt 'goose bump' confirms the translation žąsies oda f. The genitive ending -iẽs is the diphthong ie, so it should be [ˈsʲiɛs], not [ˈsʲɛs]. The stem follow]
+    oc: ["carn de galina", "kar de ɡaˈlinɔ"],  // French Wiktionary 'chair de poule', Traductions; English Wiktionary translation table at 'goose bump' "Occitan : carn de galina (fr.wikt); Occitan: carn de galina f (en.wikt)" https://fr.wiktionary.org/wiki/chair_de_poule; IPA: Languedocien spelling read regularly, as the row does: final -rn read /r/, final -a = /ɔ/ (row ladybird galineta /ɡaliˈnetɔ/, aiga /ˈajɡɔ/); no dictionary IPA for the phrase
   },
 };

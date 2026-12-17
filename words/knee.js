@@ -538,6 +538,7 @@ WORDS.knee = {
     scn: "genu",
     mga: "glunos",
     he_mis: "birk",
+    sd: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1041,5 +1042,6 @@ WORDS.knee = {
     scn: ["ginocchiu", "dʒiˈnɔkkju"],  // Saenko Romance knee: Messinese and Catanian ginocchiu [ǯinˈɔkːyu] (Catanian also dinocchiu, inocchiu; Palermitan rinuocchiu), < Latin genuculum
     mga: ["glún", "ɡluːn"],  // English Wiktionary, Old Irish glún 'knee' (eDIL 26180, which covers Old and Middle Irish) "glún n (genitive glúne or glúnae) — knee; IPA /ˈɡluːn/" https://en.wiktionary.org/wiki/gl%C3%BAn; IPA: Wiktionary Old Irish pronunciation; the row already uses Old-Irish-style IPA (tene ˈtʲenʲe, ordu ˈorðu) [verifier: Confirmed: Wiktionary sga glún = knee, IPA /ˈɡluːn/. The stress mark is dropped because this row leaves single-syllable words unmarked (lám laːv, míl mʲiːl, ól ]
     he_mis: ["ברך", "ˈberex"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli and Yerushalmi, and the Midrashic Literature (Sefaria lexicon), s.v. בֶּרֶךְ "בֶּרֶךְ — knee. Y. Ber. I, 3ᵈ top. … Taan. 25ᵇ כמלא ב׳ המחרישה" https://www.sefaria.org/Jastrow; IPA: Jastrow's vowel pointing (segolate bérekh), read with the row's rules (kaf → x as in אוכל ʔoxel; penultimate stress as in גשם ˈɡeʃem)
+    sd: ["گوڏو", "ɡoɗo"],  // Wiktionary گوڏو (Sindhi), citing Baloch's Sindhi dictionary "Pronunciation [ɡoɗo]; Noun گوڏو (goḍ̠o, Devanagari गोॾो) m: (anatomy) knee" https://en.wiktionary.org/wiki/گوڏو; IPA: Wiktionary IPA
   }
 };

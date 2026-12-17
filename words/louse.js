@@ -729,6 +729,12 @@ WORDS.louse = {
     p_ine: "lus",
     kaw: "plain",
     xng: "bogesun",
+    zh_cd: "srik",
+    wuu: "srik",
+    cjy: "srik",
+    hak_cn: "srik",
+    bs: "vosh",
+    prs: "spis",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1420,5 +1426,11 @@ WORDS.louse = {
     p_ine: ["*lewH-", "lewH"],  // English Wiktionary Reconstruction:Proto-Indo-European/lewH-, after Matasović, EDPC p. 250 (*luwā), and IEW 692 (lū̆s) "Proto-Indo-European Noun *lewH- — louse. Derived: *lowH-éh₂ / *luH-éh₂ > Proto-Celtic *luwā; *lúH-s ~ *luHs-és > Proto-Germanic *lūs" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/lewH-; IPA: reconstruction notation, written the row's way (asterisk and hyphen dropped in IPA, as in rain *h₁wers- → h₁wers)
     kaw: ["ꦠꦸꦩ", "tuma"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2060:3; ACD Old Javanese tuma (zoetmulder1982) "tuma 2060:3 louse" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=tuma; IPA: Romanised headword read directly. The script spelling is a regular transliteration (as in ꦩꦠ mata)
     xng: ["ᠪᠥᠭᠡᠰᠦᠨ", "bøesyn"],  // Nugteren 2011 (LOT 289), Comparative Supplement s.v. *böesün "*böesün 'louse'. ... MMo SH bo'esun H16, HY bö'esün M43, Muq böwesün (P: bö'e:sün) P123a, RH bö:sün 200A7. WM bögesü(n) L125a." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: HY bö'esün in the row's conventions. ö is ø (ᠬᠥᠬᠡ /køke), ü is y, and the hiatus mark ' is dropped (ᠪᠠᠭᠠᠰᠤᠨ /baasun). [verifier: The word is confirmed: '*böesün ‘louse’ ... MMo SH bo’esun H16, HY bö’esün M43, Muq böwesün ... WM bögesü(n) L125a.' The IPA bøesyn follows the row's rules. The]
+    zh_cd: ["虱子", "sɛ˨˩ tsɿ˥˧"],  // Wiktionary 蝨子 (Chengdu reading) + dial-syn 蝨子 (Chengdu 蝨子) "(Chengdu) Sichuanese Pinyin se2 zi3 … Sinological IPA /sɛ²¹ t͡sɹ̩⁵³/; Noun 蝨子 louse; dial-syn: Chengdu 蝨子" https://en.wiktionary.org/wiki/蝨子; IPA: Wiktionary Chengdu IPA; ɹ̩ written ɿ as the row does (吃 tsʰɿ˨˩)
+    wuu: ["虱子", "səʔ˧˧ tsz̩˦˦"],  // Wiktionary 蝨子 (Shanghai reading) + dial-syn (Shanghai 蝨子, 白蝨, 老白蝨) "Wu (Northern: Shanghai) Wugniu 7seq-tsy … Sinological IPA (Shanghai): /səʔ³³ t͡sɹ̩⁴⁴/; dial-syn Shanghai 蝨子, 白蝨, 老白蝨" https://en.wiktionary.org/wiki/蝨子; IPA: Wiktionary Shanghai IPA; ɹ̩ written z̩ as the row does (书 sz̩˥˧)
+    cjy: ["虱子", "saʔ˨ tsəʔ˧"],  // Wiktionary 蝨子 (Jin, Taiyuan) + dial-syn (Taiyuan 蝨子) "Jin (Taiyuan) Wiktionary: sah4 zeh; Sinological IPA (old-style) /saʔ² t͡səʔ³/; dial-syn Taiyuan 蝨子" https://en.wiktionary.org/wiki/蝨子; IPA: Wiktionary Taiyuan IPA, turned into tone letters
+    hak_cn: ["虱嫲", "sɛt˩ ma˩˩"],  // Wiktionary 蝨嫲 (Hakka, Meixian) + dial-syn 蝨子 (Meixian 蝨嫲) "(Meixian) Guangdong: sêd5 ma2; Sinological IPA /sɛt̚¹ ma¹¹/; Noun 蝨嫲 (Hakka, Northern Min) louse; dial-syn: Meixian 蝨嫲" https://en.wiktionary.org/wiki/蝨嫲; IPA: Wiktionary Meixian IPA; unreleased-stop mark dropped and simplified characters used, as the hak_cn row does
+    bs: ["uš", "uːʃ"],  // Wiktionary uš (Serbo-Croatian, which covers Bosnian) "uš — Pronunciation /ûːʃ/; Noun ȗš f: louse; syn. vȃš, vȁška" https://en.wiktionary.org/wiki/uš; IPA: Wiktionary IPA, with the pitch accent dropped as the row does (trava ˈtraːʋa)
+    prs: ["شپش", "ʃɪpɪʃ"],  // Wiktionary شپش (Persian, with a Dari reading) "(Dari, formal) IPA [ʃɪ.pʰɪ́ʃ]; (Kabuli) [ʃɪ.pʰɪ́ʃ]; Dari reading šipiš; Noun شپش louse" https://en.wiktionary.org/wiki/شپش; IPA: Wiktionary Dari/Kabuli IPA, written broad without aspiration or stress as in the row (آتش ɑːtaʃ)
   },
 };

@@ -640,6 +640,22 @@ WORDS.meat = {
     xum: "plain",
     oar: "basar",
     myz: "basar",
+    es_cr: "caro",
+    es_hn: "caro",
+    es_ni: "caro",
+    es_sv: "caro",
+    es_bo: "caro",
+    es_py: "caro",
+    es_pa: "caro",
+    fr_lu: "vivenda",
+    fr_cm: "vivenda",
+    fr_sn: "vivenda",
+    pt_mo: "caro",
+    pt_mz: "caro",
+    de_lu: "flaiski",
+    nl_be: "flaiski",
+    ia: "caro",
+    rm: "caro",
   },
   family2: {
     tl: "caro",
@@ -1260,5 +1276,21 @@ WORDS.meat = {
     xum: ["pelmner", "ˈpelmner"],  // en.wiktionary Umbrian pelmner (kaikki dump) "pelmner noun | meat. Perhaps inherited from Proto-Italic *pelp-m(e)n-. Compare Latin pulmentum and Latin pulpa"; IPA: Transliteration read by the row's rules, initial stress. An attested genitive, like the row's matrer
     oar: ["בשר", "bəsar"],  // Comprehensive Aramaic Lexicon (CAL), lemma bsr, bsrˀ n.m. 'flesh', citing Dan 7:5 "bsr, bsrˀ (bsar, besrā) n.m. flesh ... Dan 7:5 קוּמִי אֲכֻלִי בְּשַׂר שַׂגִּיא qûmiy ˀəaḵuliy bəśar śagiyˀ ['arise, eat much flesh']" https://cal.huc.edu/oneentry.php?lemma=bsr%20N&cits=all; IPA: Tiberian vocalization בְּשַׂר bəśar of the cited Biblical Aramaic verse (CAL); ś written as s, matching the row's sahr for שהר and səpar for ספר
     myz: ["ࡁࡉࡎࡓࡀ", "bisra"],  // Comprehensive Aramaic Lexicon (CAL), lemma bsr 'flesh', Mandaic citation DSumqa 34; English Wiktionary ࡁࡉࡎࡓࡀ (Classical Mandaic) as second source "CAL: DSumqa 34 ugilda ubisra ugirmia ugiada : the skin and flesh and bones and sinews. Wiktionary: ࡁࡉࡎࡓࡀ tr=bisra — flesh, meat" https://cal.huc.edu/oneentry.php?lemma=bsr%20N&cits=all; IPA: Standard Mandaic transliteration bisra (CAL, Wiktionary), in the row's style (ࡌࡉࡀ /mia, ࡍࡅࡓࡀ /nura)
+    es_cr: ["carne", "ˈkaɾne"],  // en.Wiktionary carne (Spanish) "carne f: flesh; an animal's meat; IPA /ˈkaɾne/, audio (Latin America)" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    es_hn: ["carne", "ˈkaɾne"],  // en.Wiktionary carne (Spanish) "carne f: flesh; an animal's meat; IPA /ˈkaɾne/, audio (Latin America)" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    es_ni: ["carne", "ˈkaɾne"],  // en.Wiktionary carne (Spanish) "carne f: flesh; an animal's meat; IPA /ˈkaɾne/, audio (Latin America)" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    es_sv: ["carne", "ˈkaɾne"],  // en.Wiktionary carne (Spanish) "carne f: flesh; an animal's meat; IPA /ˈkaɾne/, audio (Latin America)" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    es_bo: ["carne", "ˈkaɾne"],  // en.Wiktionary carne (Spanish) "carne f: flesh; an animal's meat; IPA /ˈkaɾne/, audio (Latin America)" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    es_py: ["carne", "ˈkaɾne"],  // en.Wiktionary carne (Spanish) "carne f: flesh; an animal's meat; IPA /ˈkaɾne/, audio (Latin America)" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    es_pa: ["carne", "ˈkaɾne"],  // en.Wiktionary carne (Spanish) "carne f: flesh; an animal's meat; IPA /ˈkaɾne/, audio (Latin America)" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    fr_lu: ["viande", "vjɑ̃d"],  // en.Wiktionary viande (French) "viande f: meat; IPA /vjɑ̃d/" https://en.wiktionary.org/wiki/viande; IPA: Wiktionary IPA
+    fr_cm: ["viande", "vjɑ̃d"],  // en.Wiktionary viande (French) "viande f: meat; IPA /vjɑ̃d/" https://en.wiktionary.org/wiki/viande; IPA: Wiktionary IPA
+    fr_sn: ["viande", "vjɑ̃d"],  // en.Wiktionary viande (French) "viande f: meat; IPA /vjɑ̃d/" https://en.wiktionary.org/wiki/viande; IPA: Wiktionary IPA
+    pt_mo: ["carne", "ˈkaɾnɨ"],  // en.Wiktionary carne (Portuguese) "carne f: meat, flesh; IPA (Portugal) /ˈkaɾ.nɨ/" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary Portugal IPA, as in the pt row
+    pt_mz: ["carne", "ˈkaɾnɨ"],  // en.Wiktionary carne (Portuguese) "carne f: meat, flesh; IPA (Portugal) /ˈkaɾ.nɨ/" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary Portugal IPA, as in the pt row (the row's final -e is mixed: sangue ˈsɐ̃ɡe vs saúde sɐˈudɨ)
+    de_lu: ["Fleisch", "flaɪ̯ʃ"],  // en.Wiktionary Fleisch (German) "Fleisch n: flesh; meat; IPA /flaɪ̯ʃ/" https://en.wiktionary.org/wiki/Fleisch; IPA: Wiktionary IPA; same as the de row
+    nl_be: ["vlees", "vleːs"],  // en.Wiktionary vlees (Dutch) "vlees n: meat; flesh; IPA /vleːs/" https://en.wiktionary.org/wiki/vlees; IPA: Wiktionary IPA
+    ia: ["carne", "ˈkarne"],  // en.Wiktionary carne (Interlingua) "carne (plural carnes): meat; IPA /ˈkar.ne/" https://en.wiktionary.org/wiki/carne; IPA: Wiktionary IPA
+    rm: ["charn", "tɕarn"],  // en.Wiktionary charn (Romansh) "charn f: (Rumantsch Grischun, Puter, Vallader) meat; alternative forms carn (Sursilvan), tgarn (Sutsilvan), tgern (Surmiran)" https://en.wiktionary.org/wiki/charn; IPA: regular RG orthography; the row writes ch as tɕ (chamel tɕaˈmɛl)
   }
 };

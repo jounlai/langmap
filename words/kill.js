@@ -535,6 +535,15 @@ WORDS.kill = {
     he_mis: "plain",
     ja_edo: "plain",
     p_ine: "plain",
+    hi: "marayati",
+    oc: "tutari",
+    so: "plain",
+    ps: "plain",
+    su: "plain",
+    yi: "daudijan",
+    mi: "plain",
+    rsk: "biti",
+    tpi: "kill",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1046,5 +1055,14 @@ WORDS.kill = {
     he_mis: ["הורג", "horeɡ"],  // Mishnah Makkot 2:1 (Sefaria, Hebrew text) "אֵלּוּ הֵן הַגּוֹלִין: הַהוֹרֵג נֶפֶשׁ בִּשְׁגָגָה" https://www.sefaria.org/Mishnah_Makkot.2.1; IPA: vocalised Mishnah text (הוֹרֵג), given as a participle like the row's אוכל /ʔoxel/ and שותה /ʃote/
     ja_edo: ["殺す", "koɾosɯ"],  // 精選版 日本国語大辞典 (kotobank) ころす "①他人や動物などの生命を絶つ。命を取る。殺害する。 ... 洒落本・酔姿夢中（1779）「ころす謀(はかりごと)も出来ず」" https://kotobank.jp/word/殺す; IPA: kana ころす, written with the row's ɾ/ɯ convention (流れ星 /naɡaɾeboɕi/)
     p_ine: ["*gʷʰen-", "ɡʷʰen"],  // en.wiktionary Reconstruction:Proto-Indo-European/gʷʰen- (cites IEW 491-493, LIV 218-219) "# to strike, slay, kill" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/gʷʰen-; IPA: Reconstruction notation, written root-style like the row's *gʷem- /ɡʷem/ and *h₁ed- /h₁ed/
+    hi: ["मारना", "maːɾnaː"],  // en.wiktionary मारना (Hindi): 'to kill, murder'; IPA /mɑːɾ.nɑː/ "मारना (mārnā) … to beat, hit, strike … to kill, murder; मार डालना ― to kill" https://en.wiktionary.org/wiki/मारना; IPA: Wiktionary Standard Hindi IPA /mɑːɾ.nɑː/; written in the row's style (ur مارنا maːrnaː, hi खाना kʰaːnaː) [verifier: The word and its 'kill' sense are confirmed. The Hindi row writes the tap as ɾ (तारा taːɾaː, सूरज suːɾədʒ), so the IPA becomes maːɾnaː, not maːrnaː.]
+    oc: ["tuar", "tyˈa"],  // en.wiktionary tuar (Occitan) "tuar … (transitive) to kill, to murder" https://en.wiktionary.org/wiki/tuar; IPA: Wiktionary IPA /tyˈa/
+    so: ["dil", "dil"],  // en.wiktionary dil (Somali), ref. Reinisch 1902 p.109 "dil … (transitive) beat! (transitive) kill!" https://en.wiktionary.org/wiki/dil; IPA: Wiktionary IPA [ˈd̪̥ɪ̄l], written plainly like the row (cun ʕun)
+    ps: ["وژل", "waʒəl"],  // en.wiktionary وژل (Pashto) "وژل wažəl … (transitive) to kill; to put out, extinguish (fire)" https://en.wiktionary.org/wiki/وژل; IPA: Wiktionary Standard IPA /waˈʒəl/; the row does not mark stress (خوړل xwaɽəl)
+    su: ["maéhan", "maehan"],  // en.wiktionary maéhan (Sundanese): 'to kill' (loma register) "maéhan … to kill (paéh + N- -an; loma register, lemes nelasan/niwas)" https://en.wiktionary.org/wiki/maéhan; IPA: regular Sundanese spelling: é = /ɛ/, as in the row (seuneu sɯnɯ) [verifier: The word and its meaning are confirmed. The Sundanese row writes é as e (béntang bentaŋ, méga meɡa, wétan wetan), not ɛ, so the IPA becomes maehan.]
+    yi: ["טייטן", "ˈtɛjtn̩"],  // en.wiktionary טייטן (Yiddish) "טייטן teytn … to kill (from Old High German tōden; cf. German töten)" https://en.wiktionary.org/wiki/טייטן; IPA: Wiktionary IPA [ˈtɛjtn̩]
+    mi: ["patu", "patu"],  // Te Aka Māori Dictionary, patu "patu 1. (verb) (-a) to strike, hit, beat, assault, kill, subdue, ill-treat … whales which are killed (patua) here" https://maoridictionary.co.nz/search?keywords=patu; IPA: regular Māori spelling, unstressed like the row (kai, inu)
+    rsk: ["забиц", "ˈzabits"],  // en.wiktionary забиц (Pannonian Rusyn) "забиц … (transitive) to drive in, to hammer in; (transitive) to kill, to execute; rhymes -abit͡s" IPA: regular Rusyn spelling with fixed penultimate stress (the source's rhyme -abit͡s); row style вода ˈvɔda, пиц pits
+    tpi: ["kilim i dai", "kilim i dai"],  // en.wiktionary kilim (Tok Pisin), usage notes "Kilim does not always imply killing, nor does dai always imply death, but kilim i dai does." https://en.wiktionary.org/wiki/kilim; IPA: regular Tok Pisin spelling, as the row (kaikai kaikai, dring driŋ)
   }
 };

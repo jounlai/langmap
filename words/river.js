@@ -504,6 +504,14 @@ WORDS.river = {
     kaw: "plain",
     mga: "abu",
     oar: "nahar",
+    ne: "nadi",
+    fy: "riparia",
+    fo: "ahwo",
+    ps: "plain",
+    xal: "plain",
+    fur: "flumen",
+    xh: "plain",
+    ban: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -977,5 +985,13 @@ WORDS.river = {
     kaw: ["ꦭ꧀ꦮꦃ", "lwah"],  // Zoetmulder 1982, Old Javanese-English Dictionary, entry 1070:10, via SEAlang OJED; also English Wiktionary 'lwah' (Old Javanese), which cites Zoetmulder "lwah 1070:10 river; alwah 1070:10.1 with a river; aṅlwah 1070:10.2 like a river" http://sealang.net/ojed/search.pl?service=dictionary&form=short&query=lwah; IPA: Romanised Zoetmulder spelling read with the row's own convention, where the IPA equals the romanisation (sea=ꦭꦺꦴꦢ꧀ /lod, feather=ꦮꦸꦭꦸ /wulu). Javanese script: la + pangkon + wa (forms the pasangan cluster, like the row's ꦄꦒ꧀ꦤꦶ agni) + wignyan for final h.
     mga: ["ab", "aβ"],  // English Wiktionary, Middle Irish ab (alt. aband, abann; gen. aba; from Old Irish aub); eDIL 1 ab (site search page did not return results to a script) "Middle Irish ... Noun: ab (genitive aba) f ... # river ... Descendants: Irish abha, abhainn; Manx awin; Scottish Gaelic abhainn" https://en.wiktionary.org/wiki/ab; IPA: The source gives no IPA. It comes from the row's own regular rule: final post-vocalic b is lenited /β/, as in the row's dub /duβ, slíab /sʲlʲiːaβ.
     oar: ["נהר", "nahar"],  // Comprehensive Aramaic Lexicon (CAL), entry nhr, nhrʾ (nhar, nahrā) n.m. 'river'. Old Aramaic attestation: Tell Fekheriye (Fakh. 4) "nhr, nhrˀ (nhar, nahrā) n.m. river — 1 river, canal Common Aramaic ▶ Fakh.4 gwgl | nhr | klm : [Hadad,] canal inspector of all rivers" https://cal.huc.edu/oneentry.php?lemma=nhr%20N&cits=all; IPA: CAL vocalises the later form nhar/nahrā. The absolute nahar (qatal pattern, Proto-Semitic *nahar-) follows the row's convention of unreduced pretonic vowels (cf. row say=ʔamar, eat=ʔakal, kill=qatˤal, rain=maːtˤar). The second /a/ is confirmed by the emphatic nahrā.
+    ne: ["नदी", "nədiː"],  // English Wiktionary (via kaikki.org), Nepali 'नदी'; also in the 'river' translation table "नदी [noun] (large) river; IPA [nʌd̪i]; borrowed from Sanskrit नदी (nadī́)" https://kaikki.org/dictionary/Nepali/meaning/%E0%A4%A8/%E0%A4%A8%E0%A4%A6/%E0%A4%A8%E0%A4%A6%E0%A5%80.jsonl; IPA: Wiktionary [nʌd̪i], in the row's style: inherent vowel ə, ी written iː (पानी /paːniː)
+    fy: ["rivier", "riˈviər"],  // English Wiktionary (via kaikki.org), West Frisian 'rivier' "rivier [noun] river; IPA /riˈviər/, /rəˈviər/; from Dutch rivier, from Old French riviere" https://kaikki.org/dictionary/West%20Frisian/meaning/r/ri/rivier.jsonl; IPA: Wiktionary phonemic /riˈviər/
+    fo: ["á", "ɔaː"],  // English Wiktionary (via kaikki.org), Faroese 'á' (noun 2) "á [noun] brook, stream, river; IPA [ɔaː]; from Old Norse á ('river'), from Proto-Germanic *ahwō" https://kaikki.org/dictionary/Faroese/meaning/%C3%A1/%C3%A1/%C3%A1.jsonl; IPA: Wiktionary [ɔaː], in the row's style (træ /tʰɹɛaː)
+    ps: ["سيند", "sind"],  // English Wiktionary (via kaikki.org), Pashto 'سيند' "سيند [noun] river | Indus; IPA /sin̪d̪/; ultimately from Proto-Indo-Iranian *síndʰuš ('river; stream')" https://kaikki.org/dictionary/Pashto/meaning/%D8%B3/%D8%B3%D9%8A/%D8%B3%D9%8A%D9%86%D8%AF.jsonl; IPA: Wiktionary /sin̪d̪/ without the dental diacritics, as the row writes (سر /sar). Written with Pashto ی as the row's spelling does. [verifier: Checked kaikki: 'river | Indus', /sin̪d̪/. The source spells it سيند with ي, and the row also uses medial ي (ختيځ, پيل, بيزو). The drafted سیند with ی is not wh]
+    xal: ["һол", "ɣol"],  // English Wiktionary (via kaikki.org), Kalmyk 'һол'; also in the 'river' translation table (һол, мөрн) "һол [noun] middle, center | river; IPA /ʁol/; cognate with Mongolian гол (gol)" https://kaikki.org/dictionary/Kalmyk/meaning/%D2%BB/%D2%BB%D0%BE/%D2%BB%D0%BE%D0%BB.jsonl; IPA: Wiktionary /ʁol/. The row writes һ as ɣ (һал /ɣal, һар /ɣar), so it is ɣol.
+    fur: ["flum", "flum"],  // English Wiktionary (via kaikki.org), Friulian 'flum'; also in the 'river' translation table "flum [noun] river; inherited from Latin flūmen" https://kaikki.org/dictionary/Friulian/meaning/f/fl/flum.jsonl; IPA: Regular Friulian spelling, one syllable, in the row's style (pes /pɛs)
+    xh: ["umlambo", "umlaːmbo"],  // English Wiktionary (via kaikki.org), Xhosa 'umlambo'; also in the 'river' translation table "umlambo [noun] river" https://kaikki.org/dictionary/Xhosa/meaning/u/um/umlambo.jsonl; IPA: Regular Xhosa spelling with the long penultimate vowel the row marks (amanzi /amaːnzi, umama /umaːma)
+    ban: ["tukad", "tukad"],  // English Wiktionary (via kaikki.org), Balinese 'tukad' "tukad [noun] river, stream" https://kaikki.org/dictionary/Balinese/meaning/t/tu/tukad.jsonl; IPA: Regular Balinese spelling written as is, as the row does (punyan /puɲan, gunung /ɡunuŋ)
   }
 };

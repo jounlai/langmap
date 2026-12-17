@@ -622,6 +622,9 @@ WORDS.liver = {
     zza: "plain",
     he_mis: "kabid",
     xng: "heligen",
+    oc: "ficatum",
+    rm: "plain",
+    su: "qacay",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1218,5 +1221,8 @@ WORDS.liver = {
     zza: ["kezebe", "kɛzɛbɛ"],  // Wiktionary (translation table).
     he_mis: ["כבד", "kaˈved"],  // Jastrow Dictionary (Sefaria), כָּבֵד III "כָּבֵד III "[heaviness, seat of anger and melancholy,] liver"; Ḥull. III, 1–2 (Mishnah) ניטלה הכ׳ 'if the liver of an animal is gone'" https://www.sefaria.org/api/words/כבד; IPA: Row style (כ = k as in כלב kelev, spirant ב = v); vocalisation כָּבֵד from Jastrow
     xng: ["ᠡᠯᠢᠭᠡ", "helige"],  // StarLing Mongolic etymological database (EDAL), entry Proto-Mongolian *helige "Meaning: liver ... Written Mongolian: elige (L 309) Middle Mongolian: xeligan (HY 47), xelige(n) (SH), hilgä (IM), iligän (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=liver&method_meaning=substring; IPA: Secret History xelige(n) with the initial h-, which the row keeps elsewhere (ᠤᠯᠠᠭᠠᠨ hulaan, ᠡᠷᠪᠡᠬᠡᠢ herbekei, ᠠᠭᠠᠯᠵᠢᠨ haaldʒin). Surface is Written Mongolian elige.
+    oc: ["fetge", "ˈfedʒe"],  // fr.wiktionary fetge (occitan): {{pron|ˈfe.d͡ʒe|oc}} 'Foie'; en.wiktionary fetge (Occitan), ref. DGLO 271 "fetge m (anatomy) liver; from Late Latin fīcātum" https://en.wiktionary.org/wiki/fetge; IPA: regular Languedocian spelling (tg = /dʒ/, stress on the second-last syllable), as in the row (cendre ˈsendre); the source has only an audio clip [verifier: The word is confirmed. fr.wiktionary states the IPA ˈfe.d͡ʒe, so the source is upgraded to a stated pronunciation. The IPA is unchanged.]
+    rm: ["dir", "dir"],  // en.wiktionary dir (Romansh), Etymology 3 "dir (anatomy, Rumantsch Grischun, Sursilvan, Sutsilvan) liver; alt. deir (Surmiran)" https://en.wiktionary.org/wiki/dir; IPA: IPA from the RG spelling, the row's convention
+    su: ["ati", "ati"],  // en.wiktionary ati (Sundanese), ref. Coolsma "ati … (anatomy) liver; (figurative) heart (mind, feeling); loma register (lemes haté)" https://en.wiktionary.org/wiki/ati; IPA: regular Sundanese spelling, as in the row (dahar dahar)
   }
 };

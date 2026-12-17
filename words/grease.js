@@ -432,6 +432,11 @@ WORDS.grease = {
     prg: "taukas",
     vi_han: "plain",
     p_ine: "plain",
+    nn: "faitaz",
+    ga: "plain",
+    eu: "plain",
+    lez: "plain",
+    mi: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -835,5 +840,10 @@ WORDS.grease = {
     prg: ["taukis", "ˈtaukis"],  // Vasmer, s.v. тук (Old Prussian cognate, Elbing Vocabulary) "Родственно лит. táukas «кусок сала» ... лтш. tàuks «жирный, тучный», др.-прусск. taukis «сало»" https://lexicography.online/etymology/vasmer/%D1%82/%D1%82%D1%83%D0%BA; IPA: Old Prussian spelling read regularly, row style (dumis ˈdumis)
     vi_han: ["脂", "tɕi˧˧"],  // Thiều Chửu / Hán Việt tự điển (hvdic.thivien.net), 脂 "Âm Hán Việt: chi, chỉ ... 1. (Danh) Chất dầu mỡ của động vật hay thực vật ... 5. (Động) Bôi dầu mỡ cho trơn tru. ◇Thi Kinh: 遑脂爾車" https://hvdic.thivien.net/whv/%E8%84%82; IPA: Sino-Vietnamese reading chi, row convention ch = tɕ (知 tɕi˧˧), ngang tone ˧˧
     p_ine: ["*smérus", "smérus"],  // en.wiktionary Reconstruction:Proto-Indo-European/smérus "From *smer- 'anoint' + *-us. Noun: '# [Fats and oils] grease'. Descendants include Proto-Celtic *smerus and Tocharian B ṣmare" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/smérus; IPA: Reconstruction notation written like the row's other cells
+    nn: ["feitt", "fɛɪt"],  // Nynorskordboka (ord.uib.no) article 17080 feitt: 'organisk stoff av glyserol og feittsyrer … animalsk og vegetabilsk feitt' "feitt … organisk stoff av glyserol og feittsyrer … feitt i fast el. flytande form til næringsmiddel el. teknisk bruk: steikje i feitt" https://ord.uib.no/nn/article/17080; IPA: regular Norwegian spelling ei = /æɪ/, as in the row (kjøt çøːt) [verifier: The word is confirmed. The Nynorsk row writes ei as ɛɪ (stein stɛɪn), not æɪ, so the IPA becomes fɛɪt.]
+    ga: ["geir", "ɟeɾʲ"],  // Ó Dónaill, Foclóir Gaeilge–Béarla (teanglann.ie), geir; en.wiktionary geir "geir, f. Fat; suet, tallow. ~ chaorach, mutton fat. ~ rósta, dripping." https://www.teanglann.ie/en/fgb/geir; IPA: Wiktionary IPA /ɟeɾʲ/
+    eu: ["gantz", "ɡants̻"],  // Euskaltzaindiaren Hiztegia gantz: 'Gai koipetsua… Frijitzeko gantza'; en.wiktionary gantz 'animal fat, grease' "gantz iz. Gai koipetsua, erraz urtzen dena, animalien gorputzaren hainbat ehunetan eratzen dena … Frijitzeko gantza." https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&view=frontpage&Itemid=410&lang=eu&bila=bai&sarrera=gantz; IPA: regular Basque spelling tz = /ts̻/, as in the row (beltz belts̻) [verifier: The word is confirmed. The IPA must use the IPA letter ɡ (U+0261), as the row does (suge s̺uɡe), not ASCII g.]
+    lez: ["гъери", "ʁeri"],  // en.wiktionary гъери (Lezgi); en.wiktionary fat translation table "гъери noun: fat, grease, butter" IPA: regular Lezgian Cyrillic spelling (гъ = /ʁ/), as in the row (хъун qʰun, яд jad)
+    mi: ["ngako", "ŋako"],  // Te Aka Māori Dictionary, ngako "ngako 1. (noun) (chemistry) fats … 2. (noun) fat (on meat), blubber" https://maoridictionary.co.nz/search?keywords=ngako; IPA: regular Māori spelling ng = /ŋ/; unstressed like the row
   }
 };

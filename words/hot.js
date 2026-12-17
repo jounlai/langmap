@@ -390,6 +390,20 @@ WORDS.hot = {
     la: "calidus",
     xng: "plain",
     ar_qur: "plain",
+    eu: "plain",
+    br: "plain",
+    mt: "plain",
+    oc: "calidus",
+    as: "garmah",
+    hi: "garmah",
+    mk: "plain",
+    nn: "haitaz",
+    hil: "plain",
+    crh: "isig",
+    so: "plain",
+    mg: "plain",
+    mi: "plain",
+    to: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -747,5 +761,19 @@ WORDS.hot = {
     la: ["calidus", "ˈkalidus"],  // Wiktionary calidus (refs Lewis & Short 1879; de Vaan 2008 p. 83) "calidus: 'warm, hot'; informal synonym caldus, antonym frīgidus; Classical [ˈka.lɪ.dʊs]" https://en.wiktionary.org/wiki/calidus; IPA: Wiktionary Classical IPA, written phonemically as the row does (ignis ˈiŋnis)
     xng: ["ᠬᠠᠯᠠᠭᠤᠨ", "qalaun"],  // Apatóczky Ákos Bertalan, Yiyu: a sixteenth-century Sino-Mongol glossary (PhD diss., ELTE), entry 144 and its index "144. re4 熱 'hot' (ha1-lao2-wu4 哈牢兀) qalawu … qalawu 144. (ha-lao-wu Chin. re) „hot” MNT qala'un, Hy qala'un, MA qala'ūn" https://doktori.btk.elte.hu/lingv/apatoczky/diss.pdf; IPA: Secret History (MNT) and Hua-yi yiyu (Hy) form qala'un, as cited. Written in the row's Mongolian script as ᠬᠠᠯᠠᠭᠤᠨ (Classical qalaγun). The intervocalic ' is dropped, as in the row's ᠰᠢᠪᠠᠭᠤᠨ ʃibaun and ᠲᠡᠮᠡᠭᠡᠨ temeen.
     ar_qur: ["حامية", "ħaːmija"],  // Quranic Arabic Corpus dictionary, root ح م ي "Active participle: ḥāmiyatan (حَامِيَةً) 'intensely hot' 88:4:3 تَصْلَىٰ نَارًا حَامِيَةً; ḥāmiyatun (حَامِيَةٌ) 'intensely hot' 101:11:2 نَارٌ حَامِيَةٌ" https://corpus.quran.com/qurandictionary.jsp?q=Hmy; IPA: Fully vocalised Quranic text ḥāmiya(tan), given without tanwīn as in the row's دهاق dihaːq. Caveat: only the feminine form occurs (it qualifies نار 'fire', which is feminine). The masculine حامٍ in 5:103 is a different noun, a kind of camel. Verifier should decide whether a feminine-only attestation is acceptable.
+    eu: ["bero", "beɾo"],  // Euskaltzaindia, Hiztegia (Basque Academy dictionary), entry bero; English Wiktionary 'bero' (Basque) for IPA "bero adj.: 'Gorputzarena baino tenperatura garaiagoa duena; bero sentipena eragiten duena.' Wiktionary: IPA /beɾo/ [be.ɾo]" https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&task=bilaketa&Itemid=1693&lang=eu&query=bero; IPA: Wiktionary Basque pronunciation /beɾo/
+    br: ["tomm", "tɔmː"],  // English Wiktionary 'tomm' (Breton); translation table of 'hot' (having a high temperature) "Breton: tomm — IPA /ˈtɔmː/; adjective; listed under hot 'having a high temperature'" https://en.wiktionary.org/wiki/tomm; IPA: Wiktionary IPA /ˈtɔmː/ (stress mark dropped for monosyllable, as the row does)
+    mt: ["sħun", "sħuːn"],  // English Wiktionary 'sħun' (Maltese) "From a Maghrebi variant of Arabic سُخْن. IPA /sħuːn/. Adjective, f sħuna, pl sħan; listed under hot 'having a high temperature'" https://en.wiktionary.org/wiki/sħun; IPA: Wiktionary IPA /sħuːn/
+    oc: ["caud", "kawt"],  // English Wiktionary 'caud' (Occitan), pronunciation section citing Müller 2011 "IPA [ˈkau̯t] (West Languedocien); [ˈkau̯] Provençal; adjective 'hot'" https://en.wiktionary.org/wiki/caud; IPA: Wiktionary West Languedocien [ˈkau̯t], written with glide w as the row does (béure /ˈbewre/); row is Languedocien (aiga /ˈajɡɔ/, lach /latʃ/)
+    as: ["গৰম", "ɡɔɹɔm"],  // English Wiktionary 'গৰম' (Assamese) "Pronunciation: IPA /ɡɔɹɔm/. Adjective; listed under hot 'having a high temperature' (Assamese: গৰম, তপত)" https://en.wiktionary.org/wiki/গৰম; IPA: Wiktionary IPA /ɡɔɹɔm/; matches row's ɹ for ৰ (ঘোঁৰা ɡʱʊ̃ɹa)
+    hi: ["गरम", "ɡərəm"],  // English Wiktionary 'गरम' (Hindi); Platts, Dictionary of Urdu, Classical Hindi and English, garm/garam 'warm, hot' as second source "गरम (garam) indeclinable, alternative form of गर्म (garm, 'warm, hot'); IPA /ɡə.ɾəm/" https://en.wiktionary.org/wiki/गरम; IPA: Wiktionary /ɡə.ɾəm/, written with r as the row writes र (पूरा puːraː, तैरना tɛːrnaː)
+    mk: ["жежок", "ˈʒɛʒɔk"],  // English Wiktionary 'жежок' (Macedonian); translation table of 'hot' "Inherited from Proto-Slavic IPA [ˈʒɛʒɔk]. Adjective жежок (žežok) 'hot'; f жешка, n жешко" IPA: Wiktionary IPA [ˈʒɛʒɔk]
+    nn: ["heit", "hæɪt"],  // Nynorskordboka (Språkrådet / UiB, ordbokene.no), entry heit adj. "heit (adjektiv): 1 'særs varm' (very warm, i.e. hot); also 'intens, heftig, populær, lidenskapeleg'" https://ordbokene.no/nob/nn/heit; IPA: Regular Nynorsk orthography: ei = /æɪ/, h /h/, t /t/; no dictionary IPA (ordbokene gives none)
+    hil: ["mainit", "maˈʔinit"],  // English Wiktionary 'mainit' (Hiligaynon) "From ma- + init. IPA /maˈʔinit/ [maˈʔi.nit]. Adjective maínit 'hot'. Antonym: malamig" https://en.wiktionary.org/wiki/mainit; IPA: Wiktionary IPA /maˈʔinit/
+    crh: ["issi", "isˈsi"],  // English Wiktionary 'issi' (Crimean Tatar) "From Proto-Turkic *isig. Cognate to Karachay-Balkar исси, Kumyk исси. Adjective issi 'hot, warm'. Synonyms: sıcaq" https://en.wiktionary.org/wiki/issi; IPA: Crimean Tatar Latin orthography is phonemic (ss = geminate s); final stress, as in the row (ateş /aˈteʃ/, tolu /toˈlu/)
+    so: ["kulul", "kulul"],  // English Wiktionary 'kulul' (Somali) "Somali, Adjective: kulul 'hot'" https://en.wiktionary.org/wiki/kulul; IPA: Somali orthography is phonemic; the row writes IPA = spelling without tone or stress (biyo /bijo/, dab /dab/)
+    mg: ["mafana", "maˈfana"],  // English Wiktionary 'mafana' (Malagasy) "Malagasy: mafana — 'hot'" https://en.wiktionary.org/wiki/mafana; IPA: Regular Malagasy stress on the penult, final -a kept as the row does (tsara /ˈtsara/, mangatsiaka /maŋɡaˈtsiaka/)
+    mi: ["wera", "weɾa"],  // Te Aka Māori Dictionary (maoridictionary.co.nz), entry wera "wera (stative) 'be hot'; (verb) 'to burn'; (noun) 'heat'" https://maoridictionary.co.nz/search?keywords=wera; IPA: Māori orthography is phonemic; r = /ɾ/ as in the row (miraka /miɾaka/)
+    to: ["vela", "vela"],  // English Wiktionary 'vela' (Tongan); translation table of 'hot' (having a high temperature) "Tongan: vela, adjective 1. hot" https://en.wiktionary.org/wiki/vela; IPA: Tongan orthography is phonemic; the row writes IPA = spelling (vai /vai/, lelei /lelei/)
   }
 };

@@ -725,6 +725,10 @@ WORDS.woman = {
     mga: "gwen",
     ota: "xatun",
     yug: "plain",
+    br: "plain",
+    av: "plain",
+    kum: "xatun",
+    rm: "domina",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1422,5 +1426,9 @@ WORDS.woman = {
     mga: ["ben", "bʲen"],  // eDIL, entry 5644 1 ben "1 ben n ā, f. ... I (a) woman: n s. in b., Wb. 11 c 14" https://dil.ie/; IPA: Same pattern as the row's fer /fʲer/ (C + slender e = Cʲ).
     ota: ["قادین", "kaˈdɯn"],  // Wiktionary Ottoman Turkish entry قادین (kadın), with quotation from Kadınlar saltanatı "قادین (kadın): lady, matron, consort, spouse ... 'Sultan İbrahim kadına düşkün olduğu gibi' = 'addicted to women'" https://en.wiktionary.org/wiki/قادین; IPA: Romanization kadın. ı is ɯ and stress is final, as in the row's قارن /kaˈrɯn/.
     yug: ["хем", "xem"],  // Starostin, Yeniseian etymology database (StarLing yenet) "Proto-Yenisseian: *qVm- — Meaning: woman — Ket: qīm, pl. -n — Yug: xem / xim, pl. -n; xem-mas 'to marry'"; IPA: IPA from the database transcription (first variant). Cyrillic by the row's rules: x → х, e → е (еп /ep/, хус /xus/).
+    br: ["maouez", "ˈmɔwːes"],  // fr.wiktionary maouez (Breton); en.wiktionary maouez "maouez {{pron|ˈmɔwː.es|br}} f. # Femme. # Compagne. — en.wikt: woman; (female) companion" https://fr.wiktionary.org/wiki/maouez; IPA: fr.wiktionary pronunciation
+    av: ["чӏужу", "tʃːʼuˈʒu"],  // en.wiktionary чӏужу (Avar) "чӏужу /t͡ʃːʼu.ˈʒu/ noun (pl. руччаби): wife; women" IPA: Wiktionary IPA; row style лълъар /ɬːar. Note: one word for woman/wife
+    kum: ["къатын", "qaˈtɯn"],  // en.wiktionary къатын (Kumyk) "къатын noun: woman; wife" IPA: regular Kumyk orthography ы=/ɯ/), final stress as row айтмакъ /ajtˈmaq, мююз /myˈjyz
+    rm: ["dunna", "duna"],  // en.wiktionary dunna (Romansh, Rumantsch Grischun / Sursilvan) "dunna f. # (Rumantsch Grischun, Sursilvan) woman # wife # lady, Mrs." https://en.wiktionary.org/wiki/dunna; IPA: Romansh orthography; double consonant written single and no stress mark, as row mamma /mama
   }
 };

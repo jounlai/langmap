@@ -485,6 +485,12 @@ WORDS.cold = {
     vi_han: "plain",
     kaw: "plain",
     xng: "kojiten",
+    mt: "plain",
+    ps: "plain",
+    prs: "plain",
+    tpi: "kaldaz",
+    myv: "kulma",
+    sl: "xoldinu",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -930,5 +936,11 @@ WORDS.cold = {
     vi_han: ["寒", "haːn˨˩"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) 寒 hàn "① Rét, khí hậu mùa đông. Như hàn lai thử vãng 寒來暑往 ... ② Lạnh, như hàn thực 寒食 ăn lạnh" https://hvdic.thivien.net/whv/寒; IPA: Reading hàn, row notation (huyền ˨˩, as 蝴 ho˨˩)
     kaw: ["ꦄꦠꦶꦱ꧀", "atis"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2021:2 tis / atis "tis, tīs cold, coolness ... atis 2021:2.2 cold, cool" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=tis; IPA: Regular reading of the romanized headword; initial ꦄ as in the row's ꦄꦒ꧀ꦤꦶ
     xng: ["ᠬᠦᠢᠲᠡᠨ", "køjiten"],  // StarLing Mongolic etymological database (EDAL), entry Proto-Mongolian *köji-ten "Meaning: cold ... Written Mongolian: köiten (L 498: küiten, küitün) Middle Mongolian: kojiten (HY 5), kojiten (SH), kuitän (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=cold&method_meaning=substring; IPA: Secret History / Hua-yi yiyu köjiten (StarLing o = ö). The row writes ö as ø (køke 'blue'). Surface is Lessing's küiten.
+    mt: ["kiesaħ", "ˈkɪːsaħ"],  // Wiktionary Maltese kiesaħ "kiesaħ adj: cold; IPA /ˈkɪː.saħ/"; IPA: Wiktionary IPA
+    ps: ["سوړ", "soɽ"],  // Wiktionary Pashto سوړ; English 'cold' translation table "سوړ soṛ adj: cold; IPA /soɻ/"; IPA: Wiktionary IPA, retroflex written ɽ as row (خوړل xwaɽəl)
+    prs: ["سرد", "sard"],  // Wiktionary Persian سرد (Dari formal / Kabuli pronunciation) "سرد sard adj: cold (of temperature); Dari formal [sáɹd̪]"; IPA: Wiktionary Dari IPA, row style (آتش ɑːtaʃ)
+    tpi: ["kol", "kol"],  // Wiktionary Tok Pisin kol "kol adj: cold"; IPA: regular Tok Pisin orthography
+    myv: ["кельме", "ˈkelʲme"],  // Wiktionary Erzya кельме; English 'cold' translation table "кельме keľme adj: cold; IPA /ˈkelʲme/"; IPA: Wiktionary IPA
+    sl: ["hladen", "ˈxlaːdən"],  // Wiktionary Slovene hladen "hladen adj: cold; IPA /xláːdən/"; IPA: Wiktionary IPA, tone dropped as row (dober ˈdoːbər)
   }
 };

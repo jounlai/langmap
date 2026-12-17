@@ -508,6 +508,10 @@ WORDS.stand = {
     xpr: "steh",
     peo: "steh",
     xum: "steh",
+    ps: "plain",
+    csb: "steh",
+    su: "plain",
+    so: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -973,5 +977,9 @@ WORDS.stand = {
     xpr: ["īšt-", "iːʃt"],  // IE-CoR, Parthian, meaning 'stand' "xpr stand | īštēd | phonemic iːʃteːd | native ʿštyd | AF ʿyšt-, past ʿ(y)štʾd- (Durkin-Meisterernst 2004: 94 reads išt-/ēšt-)" https://iecor.clld.org/; IPA: IE-CoR phonemic /iːʃteːd/ with the 3sg ending removed. Durkin-Meisterernst reads the vowel as išt-/ēšt-, so its length is a reading choice; IE-CoR's reading is followed here.
     peo: ["𐏃𐏁𐎫", "hiʃta"],  // IE-CoR, Old Persian, meaning 'stand' (Kent-based data) "peo stand | hišta | phonemic hiʃta | native 𐏃𐏁𐎫 | The word 𐏃𐏁𐎫𐎫𐎹 : <hštty> is commonly read as 3pl. hištanti" https://iecor.clld.org/; IPA: IE-CoR gives the phonemic form /hiʃta/ and the cuneiform spelling 𐏃𐏁𐎫. The cell stays in Old Persian cuneiform like the row's other cells (give=𐎭𐎭𐎠𐎬𐎢𐎺).
     xum: ["stahitu", "ˈstahitu"],  // IE-CoR, Umbrian, meaning 'stand' "xum stand | stahu | Native script: staheren (3.pl.fut., Ib 19), Latin script: stahitu (3.sg.imptv., VIb 56), stahituto (3.pl.imptv., VIb 53)" https://iecor.clld.org/; IPA: The 3sg future imperative stahitu was chosen to match the row's titu, and it is read letter by letter as the row does. Caveat: intervocalic Umbrian h may only mark a hiatus or a long vowel.
+    ps: ["درېدل", "dredəl"],  // English Wiktionary 'درېدل' (Pashto) "درېدل (dredël) — intransitive: to stand, to stop; IPA /d̪re.ˈd̪əl/" https://en.wiktionary.org/wiki/درېدل; IPA: Wiktionary IPA, simplified to the row's style (خوړل /xwaɽəl/: no dental or stress marks)
+    csb: ["stojec", "ˈstɔjɛts"],  // English Wiktionary 'stojec' (Kashubian) "stojec (impf; pf stac) — intransitive: to stand (to be positioned vertically; on one's feet)" https://en.wiktionary.org/wiki/stojec; IPA: Kashubian orthography (c=ts, as in the row's jesc /jɛsts/); stress on the first syllable
+    su: ["nangtung", "naŋtuŋ"],  // English Wiktionary 'nangtung' (Sundanese) "nangtung — (loma) to stand" https://en.wiktionary.org/wiki/nangtung; IPA: Sundanese phonemic spelling (ng=ŋ), read the way the row does (dahar /dahar/)
+    so: ["istaag", "istaːɡ"],  // English Wiktionary 'istaag' (Somali) "istaag — verb: to stop; to stand up" https://en.wiktionary.org/wiki/istaag; IPA: Somali orthography: aa=aː; imperative citation form as in the row (cun /ʕun/)
   }
 };

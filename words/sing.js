@@ -475,6 +475,10 @@ WORDS.sing = {
     p_ine: "singwanan",
     xng: "dawu",
     myz: "plain",
+    eu: "plain",
+    hak_tw: "chang",
+    haw: "plain",
+    zh_wenyan_edu: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -911,5 +915,9 @@ WORDS.sing = {
     p_ine: ["*sengʷʰ-", "senɡʷʰ"],  // Wiktionary Reconstruction:Proto-Indo-European/sengʷʰ-, citing Kroonen, Etymological Dictionary of Proto-Germanic s.v. *singwan- p.437 and Beekes EDG s.v. ὀμφή p.1081 "*sengʷʰ- root: # to recite # to sing ... *séngʷʰ-e-ti thematic root present > Proto-Germanic *singwaną" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/sengʷʰ-; IPA: Reconstruction notation written the way the row writes its roots (lie *legʰ-/leɡʰ, snow *sneygʷʰ-/snejɡʷʰ): root without the hyphen, g→ɡ
     xng: ["ᠳᠠᠭᠤᠯᠠ", "daula"],  // 華夷譯語 (1389), 人事門, zh.wikisource "唱 倒剌" https://zh.wikisource.org/wiki/華夷譯語; IPA: 倒剌 dau-la is the 14th-c. reading of daγula- 'sing', with intervocalic γ already gone. The row does the same for drink: ᠤᠭᠤ/uu. Script spelling daγula, IPA from the transcription
     myz: ["ࡆࡌࡀࡓ", "zmar"],  // Comprehensive Aramaic Lexicon (CAL), entry zmr (a/a) vb. 'to sing' (Drower/Macuch 169b) "zmr (a/a) vb. to sing ... G pəˁal to sing ... Common (except: OA, OfA, BA, MidAr) ... Page refs.: Drower/Macuch: 169b" https://cal.huc.edu/oneentry.php?lemma=zmr%20V&cits=all; IPA: Perfect 3ms zmar from CAL's a/a vowel class, shaped like the row's akal/dmak. CAL gives no separate Mandaic vowel note, so the class is the general one. The verifier should check D/M 169b
+    eu: ["abestu", "abes̺tu"],  // English Wiktionary abestu (via kaikki); Basque in the translation table of 'sing' "abestu: to sing. IPA /abes̺tu/ [a.β̞es̺.t̪u]" https://en.wiktionary.org/wiki/abestu; IPA: Wiktionary phonemic IPA; the row uses s̺ the same way (ikus̺i)
+    hak_tw: ["唱歌", "tsʰoŋ˥˥ ko˨˦"],  // 臺灣客家語常用詞辭典 (MOE) for 唱 and 歌, via moedict.tw; Wiktionary 唱歌 (Hakka Sixian) "唱：發出歌聲。例：唱山歌。四縣 cong⁵⁵; 歌 四縣 go²⁴; Wiktionary 唱歌 'to sing (songs)' Sixian /t͡sʰoŋ⁵⁵ ko²⁴/" https://www.moedict.tw/h/唱; IPA: MOE Sixian syllables and Wiktionary Sixian IPA, in the row's style (長 tsʰoŋ˩˩)
+    haw: ["mele", "mele"],  // English Wiktionary mele (Hawaiian); Hawaiian in the 'sing' translation table "mele verb: to sing, chant; noun: chant, song, poem. IPA /ˈme.le/" https://en.wiktionary.org/wiki/mele; IPA: Wiktionary /ˈme.le/, no stress mark as in the row
+    zh_wenyan_edu: ["歌", "kɔː˥"],  // 粵語審音配詞字庫 (CUHK); usage in 論語·述而 「子與人歌而善，必使反之，而後和之」 "歌 g o 1 ... 歌唱, 歌曲 ... 英譯: song, lyrics; sing, chant; 《論語》「子與人歌而善」" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%BAq; IPA: jyutping go1 written in the row's style (火 fɔː˧˥; tone 1 ˥)
   }
 };

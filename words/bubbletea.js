@@ -129,6 +129,7 @@ WORDS.bubbletea = {
     en_app: "boba",
     en_aave: "boba",
     vi_s: "pearl",
+    mk: "bubble",
   },
   routes: {
     pearl: {"color":"#db2777","emoji":"🦪","en":"pearl (珍珠奶茶, trà sữa trân châu, inci çayı)","ja":"真珠 (珍珠奶茶, trà sữa trân châu, inci çayı)","ko":"진주 (珍珠奶茶, trà sữa trân châu, inci çayı)","zh":"珍珠 (珍珠奶茶, trà sữa trân châu, inci çayı)","yue":"珍珠 (珍珠奶茶, trà sữa trân châu, inci çayı)","vi":"ngọc trai (珍珠奶茶, trà sữa trân châu, inci çayı)","th":"ไข่มุก (珍珠奶茶, trà sữa trân châu, inci çayı)","id":"mutiara (珍珠奶茶, trà sữa trân châu, inci çayı)","hi":"मोती (珍珠奶茶, trà sữa trân châu, inci çayı)","de":"Perle (珍珠奶茶, trà sữa trân châu, inci çayı)","fr":"perle (珍珠奶茶, trà sữa trân châu, inci çayı)","it":"perla (珍珠奶茶, trà sữa trân châu, inci çayı)","es":"perla (珍珠奶茶, trà sữa trân châu, inci çayı)","pt":"pérola (珍珠奶茶, trà sữa trân châu, inci çayı)","ru":"жемчуг (珍珠奶茶, trà sữa trân châu, inci çayı)","uk":"перли (珍珠奶茶, trà sữa trân châu, inci çayı)","ar":"لؤلؤ (珍珠奶茶, trà sữa trân châu, inci çayı)","he":"פנינה (珍珠奶茶, trà sữa trân châu, inci çayı)","sw":"lulu (珍珠奶茶, trà sữa trân châu, inci çayı)"},
@@ -196,5 +197,6 @@ WORDS.bubbletea = {
     en_app: ["boba", "ˈboʊbə"],  // From Chinese 波霸, Cantonese slang for the large tapioca balls; Wiktionary boba (ellipsis of boba tea, GA /ˈboʊ.bə/). The same word as the parent en_us row, the usual US name; IPA with the row's GOAT vowel (snow snoʊ, road ɹoʊd).
     en_aave: ["boba", "ˈboʊbə"],  // From Chinese 波霸, Cantonese slang for the large tapioca balls; Wiktionary boba (ellipsis of boba tea, GA /ˈboʊ.bə/). The same word as the parent en_us row, the usual US name; IPA with the row's GOAT vowel (snow snoʊ, road ɹoʊd).
     vi_s: ["trà sữa trân châu", "ʈaː˨˩ ʂɨə˨˩˦ ʈəŋ˧ cəw˧"],  // English Wiktionary 'bubble tea' translation table Vietnamese trà sữa trân châu (also trà trân châu); Saigon IPA from the English Wiktionary syllable entries trà [ʈaː˨˩] (Southern Vietnam, Northern Vietnam: tea), sữa [ʂɨə˨˩˦], trân [ʈəŋ˧˧], châu [cəw˧˧]; trân châu 'pearl' (Sino-Vietnamese 珍珠), as the vi row
+    mk: ["чај со меурчиња", "tʃaj sɔ mɛˈurtʃiɲa"],  // Macedonian Wikipedia, Чај со меурчиња "Чај со меурчиња, наречен и како чај со балончиња, чај со топчиња, бисерен чај или меурав чај — чаен пијалак создаден во Тајван во раните 1980-ти." IPA: regular Macedonian orthography + fixed antepenultimate stress (row: вода ˈvɔda, чај tʃaj)
   },
 };

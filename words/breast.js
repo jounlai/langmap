@@ -547,6 +547,9 @@ WORDS.breast = {
     kaw: "susu",
     xng: "plain",
     pzh: "plain",
+    sl: "plain",
+    bs: "plain",
+    eu: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1068,5 +1071,8 @@ WORDS.breast = {
     kaw: ["ꦱꦸꦱꦸ", "susu"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry susu I (1872:12) "susu I 1872:12 1. woman's breasts, udder 2. milk ... anuswani to suckle, feed (baby)" http://sealang.net/ojed/; IPA: Old Javanese romanization is phonemic, and the row already writes it this way (warih /warih). Written in Javanese script to match the row.
     xng: ["ᠬᠥᠬᠦ", "køkø"],  // Wiktionary Middle Mongol ᠬᠥᠬᠦ 'breast' (Han 可可 ts=kökö; also Han 闊刋 / Arabic کوکان köken; Haenisch p.103, Muqaddimat p.220) "Middle Mongol ᠬᠥᠬᠦ, alt. Han 闊刋 kuòqiàn ts=köken, Arabic کوکان ts=köken — 'breast'; from Proto-Mongolic *köken, from *köke- 'to suck'" https://en.wiktionary.org/wiki/%E1%A0%AC%E1%A0%A5%E1%A0%AC%E1%A0%A6; IPA: Transcription köken given in the source (Haenisch, Muqaddimat). The row's style is e.g. egg ᠥᠨᠳᠡᠭᠡᠨ /øndeɡen. The surface keeps the source's Uighur-Mongol lemma spelling [verifier: The entry ᠬᠥᠬᠦ 'breast' is confirmed. But /køken/ does not fit the surface: ᠬᠥᠬᠦ has no final ᠨ, and the row writes final n in both script and IPA (egg ᠥᠨᠳᠡᠭᠡᠨ ]
     pzh: ["nunuh", "nunuh"],  // ACD (Blust & Trussel), Pazeh form from Ferrell 1968; Li & Tsuchida, Pazih Dictionary (BZCD) p. 217 via Wiktionary "nunuh | breast (of woman); milk | ferrell1968" https://acd.clld.org/; IPA: Pazeh's practical orthography is phonemic, and the row writes surface = IPA (dalum /dalum). This is a real polysemy: the row's milk cell is already nunuh
+    sl: ["dojka", "ˈdoːjka"],  // SSKJ² (Slovar slovenskega knjižnega jezika), fran.si, entry dójka "dójka -e ž (ọ̄): 'vzboklina na ženskem oprsju z mlečnimi žlezami: otrok išče materino dojko'" https://fran.si/iskanje?View=1&Query=dojka; IPA: SSKJ accent ó (ọ̄) = long close o → /oː/, row style (koža /ˈkoːʒa/)
+    bs: ["dojka", "ˈdoːjka"],  // English Wiktionary 'dojka' (Serbo-Croatian), citing Hrvatski jezični portal "IPA /dôːjka/; dȏjka f (Cyrillic до̑јка) 'breast (female organ)'" https://en.wiktionary.org/wiki/dojka; IPA: Wiktionary /dôːjka/ with the pitch accent written as stress plus length (the row marks length in sto /stoː/)
+    eu: ["bular", "bular"],  // English Wiktionary 'bular' (Basque); translation table of 'breast' (Basque: bular, titi, ugatz) "IPA /bular/ [bu.lar]; noun 1. 'chest, breast', synonym ugatz" https://en.wiktionary.org/wiki/bular; IPA: Wiktionary IPA /bular/
   }
 };

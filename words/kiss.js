@@ -632,6 +632,11 @@ WORDS.kiss = {
     mqy: "plain",
     kqz: "plain",
     nha: "plain",
+    nan_qz: "plain",
+    nan_zz: "plain",
+    nan_te: "plain",
+    hak_tw: "plain",
+    zh_cd: "mouth",
   },
 
   routes: {
@@ -652,6 +657,11 @@ WORDS.kiss = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        zh_cd: "plain",
+        hak_tw: "tsim",
+        nan_te: "tsim",
+        nan_zz: "tsim",
+        nan_qz: "tsim",
         mzn: "plain",
         lb: "basium",
         acw: "bosa",
@@ -1767,5 +1777,10 @@ WORDS.kiss = {
     mqy: ["omo", "omo"],  // Manggarai NT 2013 (archive.org MQYIBS_DBS_HS) + Lon et al. 2018 Kamus.
     kqz: ["ǁũa", "ǁũa"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     nha: ["inida", "inida"],  // Bowern, C. (2012) Pama-Nyungan lexical database (CLDF bowernpny, Nhanta, compiled from Blevins 2001 orthography).
+    nan_qz: ["唚", "tsim˧˧"],  // Wiktionary 唚 'to kiss' (Hokkien chim; Quanzhou) "唚 to kiss (Eastern/Southern Min, Hakka); Hokkien Xiamen, Quanzhou, Zhangzhou chim /t͡sim³³/"; IPA: Wiktionary IPA; Quanzhou 33
+    nan_zz: ["唚", "tsim˦˦"],  // Wiktionary 唚 'to kiss'; 斟 page lists Zhangzhou /t͡sim⁴⁴/ "唚 to kiss; Hokkien POJ chim, /t͡sim⁴⁴/"; IPA: Wiktionary IPA (Zhangzhou 44), same as nan_xm 唚 tsim˦˦
+    nan_te: ["唚", "tsim˧˧"],  // Wiktionary 唚 'to kiss' (Teochew) "唚 to kiss; Teochew Peng'im zim1, POJ tsim, /t͡sim³³/"; IPA: Wiktionary Teochew IPA
+    hak_tw: ["唚", "tsim˨˦"],  // Wiktionary 唚 'to kiss' (Sixian, Miaoli) "唚 to kiss; Sixian Phak-fa-su chîm /t͡sim²⁴/"; IPA: Wiktionary Sixian IPA
+    zh_cd: ["亲嘴", "tɕʰin˥˥ tsuei˥˧"],  // Wiktionary 親嘴 (Chengdu Sichuanese) "親嘴 to kiss (on the lips) (colloquial); Chengdu qin1 zui3 /t͡ɕʰin⁵⁵ t͡suei⁵³/"; IPA: Wiktionary Chengdu IPA
   },
 };

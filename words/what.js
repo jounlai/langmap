@@ -618,6 +618,15 @@ WORDS.what = {
     osc: "kwid",
     xpr: "kwid",
     pzh: "plain",
+    bs: "kwid",
+    gd: "plain",
+    rm: "kwid",
+    ia: "kwid",
+    gl: "kwid",
+    pap: "plain",
+    ilo: "plain",
+    bik: "anu",
+    prs: "kwid",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1201,5 +1210,14 @@ WORDS.what = {
     osc: ["píd", "pid"],  // C. D. Buck, A Grammar of Oscan and Umbrian (1904), Glossary "pis, pid 'quis, quid' ... nom.-acc. sg. n. pid, no. 1 41, pid, no. 19 6" https://archive.org/download/grammarofoscanum00buckuoft/grammarofoscanum00buckuoft_djvu.txt; IPA: Transliteration value in the row's style. This is the neuter nom./acc. of the interrogative-indefinite pronoun pís, glossed 'quid'. Buck lists it under 'Interrogative', but the attested uses are indefinite or relative.
     xpr: ["čē", "tʃeː"],  // M. Boyce, A Word-List of Manichaean Middle Persian and Parthian (Acta Iranica 9a, 1977; archive.org boyce-2021-reader-word-list) "[če/čē] c., interrog. pro., 'what'; interrog. adj. 'what'; rel. pro. 'which, what'; Pth. only 'who' (rare)" https://archive.org/download/boyce-2021-reader-word-list/Boyce_2021_Reader_Word-List_djvu.txt; IPA: Boyce's transcription [čē], rendered in the row's style (čašm /tʃaʃm).
     pzh: ["asay", "asaj"],  // Li & Tsuchida (2001) Pazih Dictionary via ABVD language 760; Ferrell 1969 (ABVD 266) ʔasáiʔ "760 188_what | asai ; asay ; sai ; sasay — 266 188_what | ʔaxái ; ʔasáiʔ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Regular orthography: y = /j/, as in the row (hapuy /hapuj).
+    bs: ["šta", "ʃta"],  // English Wiktionary 'šta' (Serbo-Croatian) "šta — interrogative (Bosnia, Serbia, Dalmatia, also Croatia informal) what; IPA /ʃtâ/" https://en.wiktionary.org/wiki/šta; IPA: Wiktionary IPA /ʃtâ/ without the tone mark (the bs row has no tone marks: ˈʋoda)
+    gd: ["dè", "dʒeː"],  // English Wiktionary 'dè' (Scottish Gaelic), refs Mac Gill-Fhinnein 1966, Borgstrøm 1937/1941 "dè — pronoun: what; IPA /d̥ʒeː/" https://en.wiktionary.org/wiki/dè; IPA: Wiktionary IPA /d̥ʒeː/ (devoicing diacritic dropped)
+    rm: ["tge", "tɕɛ"],  // English Wiktionary 'tge' (Romansh) "tge — Rumantsch Grischun, Sutsilvan, Surmiran: what; IPA [tʂɛ]" https://en.wiktionary.org/wiki/tge; IPA: Wiktionary IPA [tʂɛ] [verifier: Confirmed: 'what' in Rumantsch Grischun, Sutsilvan and Surmiran. The source writes [tʂɛ], but every tg in the rm row is written tɕ (artg /artɕ/, fritg /fritɕ/, ]
+    ia: ["que", "ke"],  // English Wiktionary 'que' (Interlingua) "que — pronoun: what (interrogative); IPA /k(w)e/" https://en.wiktionary.org/wiki/que; IPA: Wiktionary IPA /k(w)e/, using the plain variant
+    gl: ["que", "ke"],  // English Wiktionary 'que' (Galician) "que — pronoun: what (interrogative only); adjective: what, which (interrogative only)" https://en.wiktionary.org/wiki/que; IPA: Galician orthography qu=/k/, e=/e/ (stressed interrogative). Wiktionary's /kɪ/ is the unstressed conjunction, so it was not used
+    pap: ["kiko", "kiko"],  // English Wiktionary 'kiko' (Papiamentu) "kiko — pronoun: what" https://en.wiktionary.org/wiki/kiko; IPA: Papiamentu phonemic spelling, read the way the row does (kandela /kandela/)
+    ilo: ["ania", "ˈʔanja"],  // English Wiktionary 'ania' (Ilocano), ilo-IPA|ánia "ania — interrogative: what; pronunciation given as ánia" https://en.wiktionary.org/wiki/ania; IPA: Stress on the first syllable as given (ánia); glottal onset written as in the row (ʔaˈpoj)
+    bik: ["ano", "ˈʔano"],  // English Wiktionary 'ano' (Central Bikol) "ano — interrogative: what; head forms áno, anó" https://en.wiktionary.org/wiki/ano; IPA: Stress as in the head form áno; glottal onset as in Philippine rows
+    prs: ["چه", "tʃiː"],  // English Wiktionary 'چه' (Persian), with Dari pronunciation "چه — interrogative: what?; fa-IPA: či, prs=čī, čē, či" https://en.wiktionary.org/wiki/چه; IPA: The Dari (prs) pronunciation čī given in the source
   }
 };

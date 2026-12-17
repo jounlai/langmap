@@ -547,6 +547,11 @@ WORDS.say = {
     osc: "dicere",
     gmy: "plain",
     prg: "plain",
+    sl: "reti",
+    mi: "plain",
+    sah: "ayit",
+    srn: "plain",
+    tpi: "plain",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1068,5 +1073,10 @@ WORDS.say = {
     osc: ["deíkum", "deikum"],  // IE-CoR (Heggarty et al.), Oscan, meaning 'say', form 130-134-1 "Oscan | say | deíkum | Native script: deíkum (pres.inf., Cp 36). Latin script: deicum (pres. inf., TB 10), deicans, dicust" https://iecor.clld.org/; IPA: Read letter for letter as the row does (maatreís /maːtreis/, edum /edum/). Present infinitive, like the row's eat edum
     gmy: ["𐀞𐀯", "pʰaːsi"],  // IE-CoR (Heggarty et al.), Mycenaean Greek, meaning 'say', form 173-134-1 "Greek: Mycenaean | say | pa-si | pʰaːsí | 𐀞𐀯 | 3.sg.pres.act. in PY Ep 704.5 (Dor. φᾱσί, Hom. φησί)" https://iecor.clld.org/; IPA: IE-CoR phonemic pʰaːsí, accent dropped to match the row (give 𐀇𐀈𐀯 didɔːsi). Attested 3sg like the row's give
     prg: ["billīt", "biliːt"],  // IE-CoR (Heggarty et al.), Old Prussian, meaning 'say', form 108-134-2 "Old Prussian | say | billīt (also listed: gerdaut)" https://iecor.clld.org/; IPA: Regular Old Prussian spelling in the row's style: ī = iː, double consonant as single, as in eat īst /iːst/ and water panno /ˈpano/. Infinitive like the row's īst and dāt
+    sl: ["reči", "ˈrɛːtʃi"],  // SSKJ² via fran.si, s.v. rêči "réči rêčem dov. 1. izoblikovati glasove, besede z govorilnimi organi 2. izraziti z govorjenjem" https://fran.si/iskanje?View=1&Query=reči; IPA: Wiktionary accentuation réči (long close é); row style without tone (voda /ˈʋɔːda, jesti /ˈjeːsti) [verifier: Word confirmed. SSKJ² actually writes 'rêči rêčem dov. 1. izoblikovati glasove, besede z govorilnimi organi', with circumflex ê (long open-mid). The draft misqu]
+    mi: ["kī", "kiː"],  // Te Aka Māori Dictionary, s.v. kī (2) "kī (verb) to say, speak, express, utter, call, mention, tell, designate" https://maoridictionary.co.nz/search?keywords=kī; IPA: macron = long vowel, as row kōiwi /koːiwi
+    sah: ["эт", "et"],  // Sakha–Russian dictionary (sakhatyla.ru), s.v. эт= "эт= 1. говорить; сказать: тугу эттилэр? что они сказали?" IPA: regular Sakha orthography; verb stem as row eat сиэ /sie
+    srn: ["taki", "ˈtaki"],  // en.wiktionary taki (Sranan Tongo) "taki /ˈta.ki/ verb: to talk; noun: saying, expression; conjunction: that" https://en.wiktionary.org/wiki/taki; IPA: Wiktionary IPA; row style uma /ˈuma
+    tpi: ["tok", "tok"],  // en.wiktionary tok (Tok Pisin) "tok (tpi-verb, tr. tokim) intransitive: to speak, talk; noun: speech, word, language" https://en.wiktionary.org/wiki/tok; IPA: regular Tok Pisin orthography (row kaikai /kaikai)
   }
 };

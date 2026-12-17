@@ -385,6 +385,10 @@ WORDS.spit = {
     och: "plain",
     he_mis: "plain",
     tpn: "plain",
+    sl: "plivati",
+    is: "plain",
+    mg: "plain",
+    zh_wenyan_edu: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -730,5 +734,9 @@ WORDS.spit = {
     och: ["唾", "*tʰˤoj-s"],  // Baxter–Sagart Old Chinese system 1.1 (2014), as tabulated in en.Wiktionary 唾 "Character 唾 ... Middle Chinese ‹ thwa H › Old Chinese /*tʰˁoj-s/ English to spit (Sagart & Ma, 2020)" https://en.wiktionary.org/wiki/唾; IPA: Baxter–Sagart 2014 reconstruction. ˁ is normalised to this row's ˤ
     he_mis: ["רוקק", "roˈqeq"],  // Jastrow Dictionary (Sefaria lexicon), רָקַק "רָקַק (b. h.) to spit. B. Kam. VIII, 6 ר׳ והגיע בו רוקו ... Snh. 101ᵃ וברוֹקֵק בה" https://www.sefaria.org/api/words/רקק; IPA: Participle רוֹקֵק as Jastrow vocalises it at Snh. 101ᵃ. The row gives verbs as participles (אוכל ʔoxel, שותה ʃote), and ק is q as in ירוק jaˈroq
     tpn: ["endy", "ɛ̃ˈⁿdɨ"],  // en.wiktionary Old Tupi endy (read through kaikki.org/wiktextract Old Tupi), verb sense "endy verb (transitive; asendy 'I spit') — to spit (to evacuate saliva from the mouth); noun endy 'saliva' [ɛ̃ˈⁿdɨ]" https://en.wiktionary.org/wiki/endy; IPA: The source gives the IPA [ɛ̃ˈⁿdɨ] for the same form (noun endy). The row writes bare verb stems with a stress mark (ʼytab /ʔɨˈtaβ)
+    sl: ["pljuvati", "ˈpljuːʋati"],  // SSKJ (Slovar slovenskega knjižnega jezika), fran.si "pljúvati -am in pljújem nedov. ... 1. izmetavati iz ust, navadno slino, sluz: pljuvati kri; ... ne pljuvajte na tla" https://fran.si/iskanje?View=1&Query=pljuvati; IPA: SSKJ accent pljúvati (ú = long stressed u); rendered in row style (ʋ for v, length mark like ˈpiːti)
+    is: ["hrækja", "ˈr̥aiːca"],  // English Wiktionary hrækja "hrækja (weak verb, past hrækti, supine hrækt) to spit, to expectorate. IPA: [ˈr̥aiːca]" https://en.wiktionary.org/wiki/hrækja; IPA: Wiktionary IPA, same style as the row (ˈcɛːva, ˈsɪɲca)
+    mg: ["mandrora", "manˈɖʐura"],  // Tenymalagasy (Rakibolana malagasy) "mandrora — Fototeny: rora; matoantenin'ny mpanao; Ny lasa: nandrora ... Fanazavàna: Manipy rora (to throw out spittle)" https://tenymalagasy.org/bins/teny2/mandrora; IPA: regular Malagasy spelling in the row's style: dr = retroflex affricate (row misotro /miˈsuʈʂu/), o = u, stress on dro
+    zh_wenyan_edu: ["唾", "tʰɔː˧"],  // 粵語審音配詞字庫 (CUHK) for the Cantonese reading; usage in 左傳·僖公三十三年 「不顧而唾」 "唾 t o 3 ... 唾液, 唾棄, 唾罵 ... 英譯: spit; 《左傳》「不顧而唾」(spat without looking back)" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%B3%E8; IPA: jyutping to3 written in the row's style (tone ˧ as in 震 tsɐn˧)
   }
 };

@@ -625,6 +625,7 @@ WORDS.tomato = {
     psi: "foreign",
     aiw: "nahuatl",
     alq: "other",
+    xal: "apple",
   },
   routes: {
     nahuatl: {"color":"#dc2626","emoji":"🌽","en":"from Nahuatl tomatl","ja":"ナワトル語 tomatl から","ko":"나우아틀어 tomatl에서","zh":"源自纳瓦特尔语 tomatl","yue":"源自納瓦特爾語 tomatl","vi":"từ tiếng Nahuatl tomatl","th":"จากภาษานาวาตล์ tomatl","id":"dari bahasa Nahuatl tomatl","hi":"नाहुआत्ल tomatl से","de":"aus Nahuatl tomatl","fr":"du nahuatl tomatl","it":"dal nahuatl tomatl","es":"del náhuatl tomatl","pt":"do náuatle tomatl","ru":"из науатль tomatl","uk":"з науатль tomatl","ar":"من الناواتلية tomatl","he":"מנאוואטל tomatl","sw":"kutoka Kinahuatl tomatl"},
@@ -1235,5 +1236,6 @@ WORDS.tomato = {
     psi: ["رومی", "rumi"],  // Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     aiw: ["tomatom", "tomatom"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     alq: ["oshinimin", "oʃinimin"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
+    xal: ["помидор", "pomidor"],  // Russian Wiktionary помидор (Kalmyk section) "= Калмыцкий = помидор, сущ.; Значение: (ботан.) помидор, томат (растение, Solanum lycopersicum); Этимология: от русск. помидор" IPA: Regular Kalmyk Cyrillic spelling, with no stress mark as in the row (һал ɣal, усн usn̩)
   },
 };

@@ -478,6 +478,12 @@ WORDS.seed = {
     ar_qur: "plain",
     kaw: "bija",
     oar: "zara",
+    mi: "plain",
+    ckb: "tawxma",
+    ce: "plain",
+    oc: "plain",
+    ast: "sehmn",
+    to: "plain",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -920,5 +926,11 @@ WORDS.seed = {
     ar_qur: ["حب", "ħabb"],  // Quranic Arabic Corpus dictionary, root ح ب ب (Q 6:95, 2:261, 80:27) "(6:95:4) l-ḥabi (of) the grain إِنَّ اللَّهَ فَالِقُ الْحَبِّ وَالنَّوَىٰ ... (80:27:3) ḥabban grain فَأَنْبَتْنَا فِيهَا حَبًّا" https://corpus.quran.com/qurandictionary.jsp?q=Hbb; IPA: Vocalized Quranic text ḥabb in the row's style (نار naːr, أم ʔumm)
     kaw: ["ꦮꦶꦗꦶ", "widʒi"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2270:11 wiji "wiji 1. seed, kernel; (fig.) kernel, contents, content, substance" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wiji; IPA: Regular reading of the romanized headword (j = dʒ)
     oar: ["זרע", "zraʕ"],  // Comprehensive Aramaic Lexicon (CAL), lemma zrˁ n.m. 'seed', Common Aramaic "zrˁ, zrˁˀ (zraˁ, zarˁā) n.m. seed ... 1 seed Common Aramaic ... 4QEnastr d 1 I:2 [טל] ומטר מחתין [ע]ל ארעא וזרע" https://cal.huc.edu/oneentry.php?lemma=zr%28%20N&cits=all; IPA: CAL vocalization of the absolute form, zraˁ
+    mi: ["kākano", "kaːkano"],  // Te Aka Māori Dictionary (maoridictionary.co.nz), s.v. kākano; en.wiktionary kākano "Te Aka: kākano (noun) 1. seed, pip, berry, grain; 2. ovum; 3. descent, lineage. Wiktionary: /ˈkaːkano/" https://maoridictionary.co.nz/search?keywords=k%C4%81kano; IPA: Wiktionary phonemic /ˈkaːkano/, with no stress mark, as in the row's style (whaea /ɸaea/)
+    ckb: ["تۆو", "toːw"],  // en.wiktionary تۆو (Central Kurdish); listed in Wiktionary 'seed' translations (Sorani تۆو tow, تۆم tom) "noun 'seed' (cytology: 'sperm'); IPA /toːu̯/" https://en.wiktionary.org/wiki/%D8%AA%DB%86%D9%88; IPA: Wiktionary IPA /toːu̯/, written with w as the row writes ئاو /ʔaːw/
+    ce: ["хӏу", "hu"],  // en.wiktionary хӏу (Chechen) "noun хӏу (hu): "seed"; "breed, line, lineage"; IPA /ˈhu/" https://en.wiktionary.org/wiki/%D1%85%D3%8F%D1%83; IPA: Wiktionary IPA /ˈhu/; no stress mark on a monosyllable, as the row writes хи /xi/ [verifier: Wiktionary хӏу 'seed', /ˈhu/, confirmed. The draft's surface uses the capital palochka Ӏ (U+04C0). The row and the Wiktionary lemma use the lowercase ӏ (U+04CF)]
+    oc: ["grana", "ˈɡɾanɔ"],  // oc.wiktionary grana (Occitan Wiktionary) ""Semença d'una planta"; "Ovul fecondat que dona una planta novèla après dispersion e germinacion"; Languedocian /ˈgɾano̞/" https://oc.wiktionary.org/wiki/grana; IPA: Occitan Wiktionary Languedocian IPA; final -a written ɔ as in the row (aiga /ˈajɡɔ/)
+    ast: ["semiente", "seˈmjente"],  // en.wiktionary semiente (Asturian section: 'seed', synonym grana); Wiktionary 'seed' translation table (Asturian pebilla, semiente) "Asturian semiente f, pl. semientes: "seed"" https://en.wiktionary.org/wiki/semiente; IPA: Regular Asturian spelling, which matches Spanish here (Wiktionary Spanish semiente /seˈmjente/), in the row's style (madre /ˈmaðɾe/)
+    to: ["tenga", "teŋa"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (PN.TEGA.1C) ""Tongan | PN.TEGA.1C | Tenga | Seed, pip, grain"" https://pollex.eva.mpg.de/entry/tega.1c/; IPA: Regular Tongan orthography (ng = ŋ), in the row's style (faʻē /faʔeː/)
   }
 };

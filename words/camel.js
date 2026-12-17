@@ -797,6 +797,9 @@ WORDS.camel = {
     dyo: "alghem",
     fia: "plain",
     kaw: "ushtra",
+    hak_tw: "luotuo",
+    nan_te: "luotuo",
+    nan_qz: "luotuo",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1538,5 +1541,8 @@ WORDS.camel = {
     dyo: ["eñonkoma", "eɲonkoma"],  // Sapir, J.D. & B. Goudjabi, Kujamaat Jóola–French–English Dictionary (1994–2011), https://uva.theopenscholar.com/kujamaat.
     fia: ["kám", "kám"],  // en.wikipedia 'Nobiin' (examples from Werner 1987); glosbe.com/en/fia; Lepsius 1880, Nubische Grammatik, Deutsch-Nubische.
     kaw: ["ꦎꦤ꧀ꦠ", "onta"],  // Zoetmulder OJED, onta 1217:13 (also konta, uṣṭra) "onta 1217:13 camel; konta II 887:6 camel (= onta, q.v.); uṣṭra 2149:9 (Skt) camel" http://sealang.net/ojed/; IPA: Old Javanese romanization read directly
+    hak_tw: ["駱駝", "lok˥ tʰo˩˩"],  // English Wiktionary '駱駝', Hakka (Sixian) pronunciation "Hakka (Sixian) Pha̍k-fa-sṳ lo̍k-thò, IPA /lok̚⁵ tʰo¹¹/; 'camel (beast of burden)'" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Sixian IPA with tone letters as the row writes them (食 sɨt˥, 泅 tsʰiu˩˩)
+    nan_te: ["骆驼", "loʔ˦ tʰoʔ˦"],  // English Wiktionary '駱駝', Teochew pronunciation "Teochew Peng'im loh8 toh8, IPA /loʔ⁴⁻² tʰoʔ⁴/; 'camel'" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Teochew IPA, citation tones as the row writes them (食 tsiaʔ˦); simplified characters as the row uses (阿妈)
+    nan_qz: ["駱駝", "lɔk˨˦ to˨˦"],  // English Wiktionary '駱駝', Hokkien (Quanzhou) pronunciation "Hokkien POJ lo̍k-tô, IPA (Quanzhou) /lɔk̚²⁴⁻² to²⁴/; 'camel'" https://en.wiktionary.org/wiki/駱駝; IPA: Wiktionary Quanzhou IPA, citation tones as the row writes them (食 tsiaʔ˨˦, 泅 siu˨˦)
   },
 };

@@ -920,6 +920,7 @@ WORDS.thousand = {
     en_ng: "strong",
     p_ine: "chilia",
     oar: "alf",
+    fy: "strong",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1792,5 +1793,6 @@ WORDS.thousand = {
     en_ng: ["thousand", "ˈtaʊzənd"],  // Same word as the parent row (Wiktionary thousand /ˈθaʊz(ə)nd/); IPA from the row's own cells (three tɹi, mouth maʊt, tooth tuːt).
     p_ine: ["*ǵʰéslom", "ǵʰéslom"],  // en.wiktionary Reconstruction:Proto-Indo-European/ǵʰéslom (citing IEW 446 *g̑héslo-, Lipp 2009: 86) "*ǵʰéslom numeral n: thousand; from *ǵʰes- 'hand' + *-lom, as if 'full hand'; syn. *tuHsont-; → Greek χῑ́λιοι" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ǵʰéslom; IPA: Reconstruction notation without the asterisk, as the row does (*pornóm → pornóm). Indo-Iranian and Greek only, so this is a dialectal PIE word.
     oar: ["אלף", "ʔelep"],  // Daniel 7:10 (Biblical Aramaic, Masoretic text with Tiberian vocalization, via Sefaria) "אֶ֤לֶף אַלְפִין֙ יְשַׁמְּשׁוּנֵּ֔הּ — 'Thousands upon thousands rendered service'" https://www.sefaria.org/Daniel.7.10; IPA: Tiberian vocalization אֶלֶף ʾelep̄. The row writes פ as p (səpar, kasp)
+    fy: ["tûzen", "ˈtuzən"],  // French Wiktionary, entry 'tûzen' (frison) "tûzen (adjectif numéral, fy) — Mille." https://fr.wiktionary.org/wiki/t%C3%BBzen; IPA: Regular Frisian spelling: û = /u/, z = /z/, unstressed e = /ə/, first-syllable stress, matching the row (wetter /ˈvɛtər)
   },
 };

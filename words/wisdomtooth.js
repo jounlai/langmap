@@ -297,6 +297,7 @@ WORDS.wisdomtooth = {
     tl: "wisdom",
     ku: "wisdom",
     ht: "wisdom",
+    ca_va: "wisdom",
   },
   routes: {
     wisdom: {"color":"#7c3aed","emoji":"🦉","en":"wisdom · sense","ja":"知恵・分別","ko":"지혜 · 분별","zh":"智慧 · 理智","yue":"智慧 · 理智","vi":"trí khôn · sự hiểu biết","th":"ปัญญา · ความรู้คิด","id":"kebijaksanaan · akal","hi":"बुद्धि · अक़्ल","de":"Weisheit · Verstand","fr":"sagesse · raison","it":"saggezza · giudizio","es":"sabiduría · juicio","pt":"sabedoria · siso","ru":"мудрость · разум","uk":"мудрість · розум","ar":"الحكمة · العقل","he":"חוכמה · בינה","sw":"busara · akili"},
@@ -537,5 +538,6 @@ WORDS.wisdomtooth = {
     tl: ["bagang-bait", "baˈɡaŋ baˈʔit"],  // en.wiktionary wisdom tooth translations: Tagalog bagang-bait (also ngipin ng karunungan "tooth of wisdom"); bagang (tl-pr bagáng) "molar" + bait (tl-pr ba7ít) "senses; prudence"
     ku: ["didanê aqilî", "dɪdɑːˈneː ɑːqɪˈliː"],  // en.Wiktionary wisdom tooth translations (rearmost molar, Northern Kurdish: didanê aqilî, diranê jîrî) — 'tooth of reason' (aqil 'wisdom, sense', en.Wiktionary); IPA per row
     ht: ["dan sajès", "dã saʒɛs"],  // en.Wiktionary 'wisdom tooth (rearmost molar)' translation table: Haitian Creole dan sajès; English Haitian-Creole Science Dictionary (Educa Vision, 1996; archive.org kreyol-science) 'wisdom teeth: dan zòrèy, dan sajès'; calque of French dent de sagesse (dan 'tooth' /dã/ per Wiktionary)
+    ca_va: ["queixal de l'enteniment / queixal del seny", "kejˈʃal de lenteniˈment / kejˈʃal del ˈseɲ"],  // AVL Diccionari normatiu valencià, queixal; en.Wiktionary queixal del seny, enteniment "DNV queixal: 6. queixal de l'enteniment m. ANAT. Tercera dent molar de cada costat que no ix fins a l'edat adulta. 7. queixal del seny m. ANAT. Queixal de l'enteniment." https://www.avl.gva.es/lexicval/?paraula=queixal; IPA: Wiktionary IPA labelled (Valencia): queixal del seny [kejˈʃal del ˈseɲ]; enteniment [en.te.niˈment]
   },
 };

@@ -600,6 +600,17 @@ WORDS.flower = {
     p_ine: "plain",
     ohu: "plain",
     ar_qur: "plain",
+    mk: "kvetu",
+    sl: "kvetu",
+    eu: "flos",
+    gd: "flos",
+    sd: "gul",
+    se: "plain",
+    br: "blatus",
+    qu: "plain",
+    mg: "plain",
+    mi: "plain",
+    crh: "cecek",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1167,5 +1178,16 @@ WORDS.flower = {
     p_ine: ["*h₂éndʰos", "h₂éndʰos"],  // en.wiktionary Reconstruction:Proto-Indo-European/h₂éndʰos (from the root *h₂endʰ- 'to bloom'); Ancient Greek ἄνθος 'flower' descends from it "*h₂éndʰos Noun n: bloom; inflection acrostatic h₂éndʰos, h₂éndʰes" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h₂éndʰos; IPA: Reconstruction notation in the row's style. Caveat: Wiktionary glosses it 'bloom'
     ohu: ["virág", "viraːɡ"],  // Ómagyar Mária-siralom (c. 1300), text and transcription as given in Vizkelety 1986 / hu.wikipedia 'Ómagyar Mária-siralom' "Vylag uila ga / viragnak uiraga — Világ világȧ, virágnȧk virágȧ ('light of the world, flower of flowers')" https://hu.wikipedia.org/wiki/%C3%93magyar_M%C3%A1ria-siralom; IPA: Read from the Old Hungarian text and its standard philological transcription (virágnȧk); the row already uses Hungarian-reading IPA (fëld /føld)
     ar_qur: ["زهرة", "zahra"],  // Quranic Arabic Corpus, root z-h-r (Q 20:131); Lane's Lexicon zahrah 'flower, blossom' "The triliteral root zāy hā rā occurs only once in the Quran, as the noun zahrat (زَهْرَة) … زَهْرَةَ الْحَيَاةِ الدُّنْيَا (20:131)" https://corpus.quran.com/qurandictionary.jsp?q=zhr; IPA: Pausal reading without the case ending. The row writes tāʾ marbūṭa nouns the same way (شجرة /ʃadʒara, ورقة /waraqa). The corpus gloss in context is 'splendour'; Pickthall translates it 'the flower of the life of the world'. The reviewer should confirm the figurative use is acceptable
+    mk: ["цвет", "tsvɛt"],  // en.wiktionary цвет (Macedonian), via kaikki.org "цвет Macedonian noun IPA [t͡svɛt] — 'flower'" IPA: dictionary IPA (Wiktionary pronunciation section), ligature flattened to row style
+    sl: ["cvet", "tsʋeːt"],  // en.wiktionary cvet (Slovene), via kaikki.org "cvet Slovene noun /t͡sʋéːt/ — 'flower, blossom, bloom'" https://en.wiktionary.org/wiki/cvet; IPA: dictionary IPA; pitch accent mark dropped to match row (ˈ/ː style)
+    eu: ["lore", "loɾe"],  // en.wiktionary lore (Basque), via kaikki.org "lore Basque noun /loɾe/, [lo.ɾe] — 'flower'" https://en.wiktionary.org/wiki/lore; IPA: dictionary IPA
+    gd: ["flùr", "fluːɾ"],  // en.wiktionary flùr (Scottish Gaelic), via kaikki.org; flùr also listed first in the en.wiktionary 'flower' translation table "flùr Scottish Gaelic noun /fluːɾ/ — 'blossom, bloom, flower'" https://en.wiktionary.org/wiki/flùr; IPA: dictionary IPA
+    sd: ["گل", "ɡʊlʊ"],  // en.wiktionary گل (Sindhi), via kaikki.org "گل Sindhi noun [ɡʊlʊ] — 'flower'" https://en.wiktionary.org/wiki/گل; IPA: dictionary IPA
+    se: ["lieđđi", "ˈlieðːi"],  // en.wiktionary lieđđi (Northern Sami); fr.wiktionary lieđđi 'Fleur' "lieđđi Northern Sami noun /ˈlie̯ððiː/ — 'flower; blossom, bloom'; fr.wiktionary: '''lieđđi''' {{phono|ˈʎːeðːi|se}} # Fleur" https://en.wiktionary.org/wiki/lieđđi; IPA: dictionary IPA (final length dropped as in row čáhci /ˈtʃaːhtsi) [verifier: Word confirmed: en gives 'flower', IPA /ˈlie̯ððiː/; fr phono ˈʎːeðːi. The row writes double consonants with ː (dolla ˈtolːa, mánnu ˈmaːnːu) and diphthongs with ]
+    br: ["bleunienn", "ˈblœ̃njɛn"],  // fr.wiktionary bleunienn (Breton) "'''bleunienn''' {{pron|ˈblœ̃njɛn|br}} {{f}} # (botanique) Fleur." https://fr.wiktionary.org/wiki/bleunienn; IPA: dictionary IPA (fr.wiktionary pron); singulative chosen for 'a flower' (bleuñv is collective)
+    qu: ["tʼika", "ˈtʼika"],  // en.wiktionary t'ika (Quechua), via kaikki.org; also in en.wiktionary 'flower' translation table (tuktu, t'ika, sisa) "t'ika Quechua noun — 'flower, bloom'" https://en.wiktionary.org/wiki/t'ika; IPA: regular Southern Quechua orthography with penultimate stress, as row uses (mikhuy /ˈmikʰuj, yaku /ˈjaku); apostrophe written as the row's ʼ convention
+    mg: ["voninkazo", "vuninˈkazu"],  // fr.wiktionary voninkazo (Malagasy); en.wiktionary 'flower' translation table (voninkazo) "'''voninkazo''' {{pron||mg}} # Fleur." https://fr.wiktionary.org/wiki/voninkazo; IPA: regular Malagasy orthography (o=/u/), penultimate stress for a non-weak ending (-zo), as row writes mihinana /miˈhinana
+    mi: ["putiputi", "putiputi"],  // Te Aka Māori Dictionary (maoridictionary.co.nz) search 'flower'; en.wiktionary putiputi IPA "Te Aka: 'Ko ngā putiputi nei he roimata nō tātou… / These flowers were our tears…'; 'He maha ngā putiputi ka manahua i te awatea… / There are many flowers that open in the daytime'; Wiktionary /ˈputiputi/" https://maoridictionary.co.nz/search?keywords=flower; IPA: dictionary IPA (Wiktionary), stress mark dropped to match row (wai /wai)
+    crh: ["çiçek", "tʃiˈtʃek"],  // en.wiktionary çiçek (Crimean Tatar), via kaikki.org "çiçek Crimean Tatar noun — 'flower', 'smallpox'" https://en.wiktionary.org/wiki/çiçek; IPA: regular Crimean Tatar Latin orthography with final stress, as row writes aşamaq /aʃaˈmaq, bermek /berˈmek
   }
 };

@@ -561,6 +561,9 @@ WORDS.long = {
     ar_qur: "tawil",
     he_mis: "arak",
     mga: "plain",
+    hi: "lamba",
+    haw: "plain",
+    sa_edu: "dlhgh",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1096,5 +1099,8 @@ WORDS.long = {
     ar_qur: ["طويل", "tˤawiːl"],  // Quranic Arabic Corpus dictionary, root ṭ-w-l "twice as the adjective ṭawīl (طَوِيل) … (76:26:7) ṭawīlan 'long' وَمِنَ اللَّيْلِ فَاسْجُدْ لَهُ وَسَبِّحْهُ لَيْلًا طَوِيلًا" https://corpus.quran.com/qurandictionary.jsp?q=Twl; IPA: vocalised Quranic text ṭawīl; row writes ط as tˤ (tˤajjib)
     he_mis: ["ארוך", "ʔaˈrox"],  // Mishnah Negaim 10:1 (Mechon Mamre; he.wikisource) "רבי יוחנן בן נורי אומר, אפילו ארוך … דק לקוי קצר, או דק לקוי ארוך" https://he.wikisource.org/wiki/משנה_נגעים_י_א; IPA: vocalisation אָרוֹךְ; row style ʔaˈri, ɡaˈmal
     mga: ["fota", "ˈfoda"],  // eDIL s.v. fota, fata "adj io-iā … fota , LU 1365 … n p. fotai , Sg. 5 b 1 . In later Mid. Ir. sometimes with slender stem in pl." https://dil.ie/24135; IPA: intervocalic t = /d/ (row: dét dʲeːd); Wiktionary sga fota /ˈɸo.d̪a/ [ˈfota]
+    hi: ["लंबा", "ləmbaː"],  // English Wiktionary लंबा "लंबा (lambā) adj: tall (of people); long (of objects, duration, etc). IPA /ləm.bɑː/ (Standard Hindi)" https://en.wiktionary.org/wiki/लंबा; IPA: Wiktionary phonemic IPA, ɑː written aː as the row does (बड़ा /bəɽaː/)
+    haw: ["lōʻihi", "loːʔihi"],  // English Wiktionary lōʻihi (Hawaiian) "lōʻihi verb (stative): long, tall; noun: length, distance, height" https://en.wiktionary.org/wiki/lōʻihi; IPA: regular Hawaiian spelling as the row writes it (ō = oː, ʻ = ʔ; cf. hāʻawi /haːʔawi/)
+    sa_edu: ["दीर्घः", "diːɾɡʱɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 481 "dīrgha mf(ā)n. ... long (in space and time), lofty, high, tall, deep, RV.; AV.; Br. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dIrGa&input=slp1&output=iast; IPA: regular Devanagari reading, masculine nominative -ः like the row's पूर्णः /puːɾɳɐh/
   }
 };

@@ -445,6 +445,17 @@ WORDS.worm = {
     orv: "kwrmis",
     prg: "kwrmis",
     ja_edo: "yin",
+    eu: "plain",
+    af: "wrmis",
+    oc: "wrmis",
+    kw: "kwrmis",
+    ba: "kurt",
+    cv: "kurt",
+    sah: "plain",
+    nv: "plain",
+    as: "plain",
+    to: "plain",
+    sm: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -860,5 +871,16 @@ WORDS.worm = {
     orv: ["чьрвь", "tʃĭrvĭ"],  // en.wiktionary Reconstruction:Proto-Slavic/čьrvь, descendants section "Descendants: '{{desc|orv|чьрвь|червь}}' (Old East Slavic чьрвь, later червь); Russian червь 'worm', from Proto-Slavic *čьrvь" https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/čьrvь; IPA: The row's transliteration-style IPA: чьрнъ = tʃĭrnŭ, so чьрвь = tʃĭrvĭ (ь = ĭ)
     prg: ["girmis", "ˈɡirmis"],  // en.wiktionary 'girmis' (Old Prussian), citing Mažiulis and Nesselmann p. 48 (Elbing Vocabulary) "Old Prussian girmis, noun, m: 'maggot'. From Proto-Balto-Slavic *kírmis, from PIE *kʷŕ̥mis; cognate with Lithuanian kirmis 'worm' and Proto-Slavic *čьrvь 'worm'" https://en.wiktionary.org/wiki/girmis; IPA: Regular Old Prussian spelling as the row uses it (wundan /ˈwundan/, kirsnan /ˈkirsnan/). Note: the source glosses it 'maggot', which fits the brief's 'other small, legless, crawling creature'
     ja_edo: ["蚯蚓", "mimidzɯ"],  // 精選版 日本国語大辞典 (kotobank) s.v. みみず【蚯蚓】 "みみず【蚯蚓】〘名詞〙① 貧毛目に属する環形動物の総称。…《季語・夏》[初出の実例]「…骨なき美々須(ミミズ)」(催馬楽) ② ＝みみずがき（蚯蚓書）「能い筆で蚓を書いてしかられる」(雑俳・柳多留‐一〇（1775）)" https://kotobank.jp/word/%E8%9A%AF%E8%9A%93-476598; IPA: Kana reading みみず, written in the row's convention (水 = midzɯ, so ず = dzɯ). The 1775 senryū citation shows the word was in use in the Edo period
+    eu: ["har", "ar"],  // Euskaltzaindiaren Hiztegia, s.v. har; fr.wiktionary har (Basque) "har iz. 'Animalia txikia, gorputz luzea, biguna, zilindro erakoa eta uzkurkorra duena' — fr.wikt: Ver; Chenille" https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&task=bilaketa&Itemid=410&lang=eu&query=har; IPA: standard Basque silent h, as row handi /andi, hartz /arts̻
+    af: ["wurm", "vœrm"],  // af.wiktionary wurm (citing HAT6, AWS11) "wurm (s.nw., mv. wurms): 'n dier met 'n swak, meestal gesegmenteerde, langwerpige liggaam ... Annelida, Nematoda" https://af.wiktionary.org/wiki/wurm; IPA: regular Afrikaans orthography: w=/v/, short u=/œ/ as row rug /rœχ, water /ˈvɑːtər
+    oc: ["vèrm", "bɛɾ"],  // fr.wiktionary vèrm (Occitan, classical norm) "vèrm {{pron|βɛɾ|oc}} {{oc-norme classique}} m. # Ver." https://fr.wiktionary.org/wiki/vèrm; IPA: fr.wiktionary [βɛɾ] (lenited); citation-initial v=/b/ as row ventre /ˈbentre
+    kw: ["pryv", "prɪːv"],  // en.wiktionary pryv (Cornish, SWF) "pryv /prɪːv/ m (pl. preves, prevyon): insect, bug; worm; weevil" https://en.wiktionary.org/wiki/pryv; IPA: Wiktionary IPA /prɪːv/
+    ba: ["ҡорт", "qʊrt"],  // ru.wiktionary ҡорт (Bashkir); en.wiktionary ҡорт "ҡорт {{transcription|qʊ̞rt}} # червь, червяк (лат. Vermes) — en.wikt: worm; bee" IPA: ru/en Wiktionary transcription [qʊ̞rt]
+    cv: ["хурт", "xurt"],  // en.wiktionary хурт (Chuvash) "хурт (gen. хурчӗ) # worm # bee" IPA: regular Chuvash orthography as Kumyk/Khakas хурт; row шыв /ʃɯv
+    sah: ["үөн", "yøn"],  // Sakha–Russian dictionary (sakhatyla.ru), s.v. үөн; en.wiktionary үөн "үөн — общее название разных насекомых-личинок, гусениц и т.п.; Wiktionary: worm; larva" IPA: regular Sakha orthography үө diphthong written as row уот /uot)
+    nv: ["chʼosh", "tʃʼòʃ"],  // en.wiktionary chʼosh (Navajo) "chʼosh /t͡ʃʼòʃ/ noun: insect, bug, maggot, worm" https://en.wiktionary.org/wiki/chʼosh; IPA: Wiktionary IPA; low tone grave as row shimá /ʃìmá
+    as: ["কেঁচু", "kẽsu"],  // Xobdo Assamese dictionary, s.v. কেঁচু; en.wiktionary কেঁচু "Xobdo: pron. ke~.su, 'any of numerous long, slender, soft-bodied, legless ... invertebrates'; Wiktionary: earthworm (kẽsu)" https://www.xobdo.org/dic/কেঁচু; IPA: Xobdo romanisation ke~.su; Assamese চ=/s/ as row জুই /zui
+    to: ["ʻunufe", "ʔunufe"],  // en.wiktionary ʻunufe (Tongan) "ʻunufe /ʔu.nu.fe/ noun: worm, caterpillar, grub" https://en.wiktionary.org/wiki/ʻunufe; IPA: Wiktionary to-IPA; ʻ=/ʔ/ as row faʻē /faʔeː
+    sm: ["anufe", "anufe"],  // POLLEX-Online, Samoan reflex (Pratt 1911, McP) "Samoan Anufe — Caterpillar. Worms, including intestinal worms (McP)." https://pollex.org.nz/search/?query=anufe&field=entry; IPA: regular Samoan orthography (PPn *ʔ lost in Samoan, so no glottal)
   }
 };

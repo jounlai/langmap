@@ -459,6 +459,11 @@ WORDS.all = {
     myz: "kull",
     oar: "kull",
     gmy: "plain",
+    mk: "wisas",
+    ga: "h2el",
+    mg: "plain",
+    ia: "totus",
+    cv: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -878,5 +883,10 @@ WORDS.all = {
     myz: ["ࡊࡅࡋ", "kul"],  // en.wiktionary 'ࡊࡅࡋ' (Classical Mandaic) "{{head|myz|adj|tr=kul}} # all" https://en.wiktionary.org/wiki/ࡊࡅࡋ; IPA: Transliteration kul given by the source (row: ࡀࡊࡀࡋ /akal/)
     oar: ["כל", "kul"],  // en.wiktionary 'כל' (Aramaic), refs CAL kl, Jastrow 1903, Payne Smith 1902 "Pronunciation: IPA /kul/. Particle (tr=kol) # all, every, whole" https://en.wiktionary.org/wiki/כל; IPA: Wiktionary IPA /kul/
     gmy: ["𐀞𐀳", "pantes"],  // English Wiktionary, Mycenaean Greek entry 𐀞𐀳 (pa-te), citing DĀMOS Linear B corpus usage; cognate Ancient Greek πάντες "𐀞𐀳 (pa-te /pántes/) m (pl.) — all. From Proto-Indo-European *pan-. Cognate with Ancient Greek πᾶς (pâs), πάντες (pántes)." https://en.wiktionary.org/wiki/𐀞𐀳; IPA: The entry gives the standard reconstruction /pántes/. The accent is dropped to match the row, which writes no accents (hudɔːr, maːtɛːr).
+    mk: ["сите", "ˈsitɛ"],  // Дигитален речник на македонскиот јазик (makedonski.info) s.v. сиот / сите "сиот зам. ... Укажува на целокупноста на одделни предмети, лица, појави; секој, без исклучок. Англиски: all. Примери: Донесете ги сите столови. Сите ученици се тука." IPA: en.wiktionary сите [ˈsitɛ]; plural chosen to parallel Bulgarian всички in the bg row
+    ga: ["uile", "ˈilʲə"],  // Ó Dónaill (teanglann.ie) s.v. uile; en.wiktionary uile (Munster, Connacht /ˈilʲə/) "uile, a., s. & adv. 1. (Lenites following noun) All, every." https://www.teanglann.ie/en/fgb/uile; IPA: en.wiktionary pronunciation /ˈilʲə/ ~ /ˈɪlʲə/; row's Connacht-style lax vowel [verifier: FGB confirms 'All, every'. en.wiktionary gives only /ˈilʲə/ (Munster, Connacht) and /ˈɨlʲə/ (Ulster); it has no /ˈɪlʲə/ variant, so the IPA follows the source]
+    mg: ["rehetra", "reʔetʂa"],  // fr.wiktionary rehetra (Malgache) "rehetra \ɾeʔet͡ʂạ\ — Tout."; IPA: fr.wiktionary \ɾeʔet͡ʂạ\
+    ia: ["tote", "ˈtote"],  // pl.wiktionary tote (interlingua) 'cały; każdy'; en.wiktionary tote "tote — cały; każdy (pl); all, the entire (en)"; IPA: Interlingua orthography, penultimate stress as in row (aqua /ˈakwa/)
+    cv: ["пӗтӗм", "ˈpətəm"],  // ru.wiktionary пӗтӗм (Чувашский) 'весь'; en.wiktionary пӗтӗм 'all' "пӗтӗм — весь (ru); all (en)"; IPA: Chuvash orthography ӗ = /ə/; with only reduced vowels stress falls on the first syllable
   }
 };

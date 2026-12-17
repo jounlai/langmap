@@ -519,6 +519,14 @@ WORDS.back = {
     ota: "arka",
     mga: "druimm",
     prg: "plain",
+    oc: "skina",
+    ia: "dorsum",
+    crh: "arka",
+    ast: "plain",
+    wa: "dorsum",
+    ne: "plain",
+    bik: "likud",
+    xh: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1008,5 +1016,13 @@ WORDS.back = {
     ota: ["آرقه", "aɾˈka"],  // Wiktionary Ottoman Turkish آرقه (further reading Meninski, Redhouse, Kélékian); Turkish arka IPA "آرقه (arka) n. 1. The rear of the body, from the neck to the end of the spine. Synonyms ard, püşt, sırt, zahr" https://en.wiktionary.org/wiki/آرقه; IPA: Wiktionary Turkish arka /aɾˈka/ (direct descendant), row style with final stress and ɾ (قویروق kujˈɾuk)
     mga: ["druim", "drumʲ"],  // eDIL (Electronic Dictionary of the Irish Language), s.v. druim(m) "druim(m) n i, n. ... I back: gl. dorsum, Ir. Gl. 745; Ml. 44a16 ... Back of men or animals: lorc dromma gl. spina; bai Dauid 's a druim fri fraig, SR 6053" https://dil.ie/18862; IPA: Middle Irish spelling: ui = u before a palatal consonant, final (m)m = unlenited /mʲ/; same style as the row's muir /murʲ/
     prg: ["rikisnan", "ˈrikisnan"],  // IE-CoR (Heggarty, Anderson & Scarborough), Old Prussian, lexeme 108-6-1 (data by Tijmen Pronk) "Lexeme: rikisnan Language: Old Prussian Meaning: back ... Romanised orthography: rikisnan Notes: EV" https://iecor.clld.org/values/108-6-1; IPA: Read from the spelling, the way this row already reads its words (wundan /ˈwundan/), with initial stress. EV = Elbing Vocabulary.
+    oc: ["esquina", "esˈkinɔ"],  // French Wiktionary, entry 'esquina' (occitan) "esquina {{pron|esˈkino̞|oc}} {{f}} — (Anatomie) Échine, dos." https://fr.wiktionary.org/wiki/esquina; IPA: fr.wiktionary esˈkino̞, with final -a written ɔ as the row does (aiga /ˈajɡɔ, tèsta /ˈtɛstɔ). Also in the en.wiktionary 'back' (body) table.
+    ia: ["dorso", "ˈdorso"],  // French Wiktionary, entry 'dorso' (interlingua) "dorso {{pron|ˈdɔr.sɔ|ia}} — (Anatomie) Dos." https://fr.wiktionary.org/wiki/dorso; IPA: fr.wiktionary gives ˈdɔr.sɔ. The row writes Interlingua o as o (foco /ˈfoko, oculo /ˈokulo), so it is normalised to ˈdorso.
+    crh: ["arqa", "arˈqa"],  // French Wiktionary, entry 'arqa' (tatar de Crimée) "arqa (nom, crh) — (Anatomie) Dos." https://fr.wiktionary.org/wiki/arqa; IPA: Regular Crimean Tatar Latin spelling (q = /q/) with final stress, as the row does (ana /aˈna, balıq /baˈlɯq)
+    ast: ["llombu", "ˈʎombu"],  // English Wiktionary (via kaikki.org), Asturian 'llombu'; also in the 'back' (rear of body) translation table "llombu [noun] back; IPA /ˈʎombu/, [ˈʎõm.bu]; inherited from Old Leonese lombo, from Latin lumbus" https://kaikki.org/dictionary/Asturian/meaning/l/ll/llombu.jsonl; IPA: Wiktionary phonemic /ˈʎombu/
+    wa: ["dos", "dɔ"],  // English Wiktionary (via kaikki.org), Walloon 'dos' "dos [noun] back; IPA /dɔ/; from Old French dos, from Vulgar Latin *dossum, from Latin dorsum" https://kaikki.org/dictionary/Walloon/meaning/d/do/dos.jsonl; IPA: Wiktionary /dɔ/
+    ne: ["ढाड", "ɖʱaːɖ"],  // English Wiktionary (via kaikki.org), Nepali 'ढाड'; also in the 'back' translation table (ढाड, पीठ) "ढाड [noun] back, backbone; IPA [ɖʱä̤ɽ]" https://kaikki.org/dictionary/Nepali/meaning/%E0%A4%A2/%E0%A4%A2%E0%A4%BE/%E0%A4%A2%E0%A4%BE%E0%A4%A1.jsonl; IPA: Wiktionary [ɖʱä̤ɽ], in the row's style: आ = aː, final ड = ɖ as in the row's पहाड /pəɦaːɖ
+    bik: ["likod", "liˈkod"],  // English Wiktionary (via kaikki.org), Central Bikol 'likod' "likod [noun] back | rear; back; hind; IPA /liˈkod/; inherited from Proto-Malayo-Polynesian *likud" https://kaikki.org/dictionary/Central%20Bikol/meaning/l/li/likod.jsonl; IPA: Wiktionary phonemic /liˈkod/
+    xh: ["umqolo", "umǃoːlo"],  // English Wiktionary (via kaikki.org), Xhosa 'umqolo' "umqolo [noun] back, spine; IPA [úḿ̩kǃôːlo]; from a Khoe language, compare Khoekhoe ǂhoro" https://kaikki.org/dictionary/Xhosa/meaning/u/um/umqolo.jsonl; IPA: Wiktionary [úḿ̩kǃôːlo], without tones and with q written ǃ, as the row writes clicks (uqoqosho /uǃɔǃɔʃɔ)
   }
 };

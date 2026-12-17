@@ -586,6 +586,13 @@ WORDS.root = {
     vi_han: "gen",
     ja_edo: "gen",
     kaw: "mula",
+    hi: "plain",
+    ne: "plain",
+    ckb: "plain",
+    sl: "kory",
+    oc: "wrehds",
+    rm: "wrehds",
+    sd: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1142,5 +1149,12 @@ WORDS.root = {
     vi_han: ["根", "kan˧˧"],  // Thiều Chửu Hán Việt tự điển "Âm Hán Việt: căn … Từ điển Thiều Chửu ① Rễ cây." https://hvdic.thivien.net/whv/根; IPA: reading căn; row writes ă as a (聞 văn van˧˧)
     ja_edo: ["根", "ne"],  // 精選版 日本国語大辞典 s.v. ね【根】 (https://kotobank.jp/word/根) "ね【根】〘名詞〙[一] 高等植物の基本的な器官の一つ。普通は地中にあって… [二]① 例:「手水鉢の根に金が埋めて有るから」(真景累ケ淵 1869頃) ③ 洒落本・遊子方言(1770)" https://kotobank.jp/word/根-112450; IPA: kana ね; the reading is stable from Old Japanese to the present, and Nikkoku gives Edo-period examples [verifier: The word is confirmed: Nikkoku ね【根】 sense [一] is the plant organ, attested from Kojiki (712) on, with Edo-period examples under senses ② (真景累ケ淵) and ③ (遊子方言 177]
     kaw: ["ꦩꦹꦭ", "mula"],  // en.wiktionary 'mūla' (Old Javanese), Zoetmulder 1982 "{{kaw-variant|c=ꦩꦹꦭ|r=mūla}} Borrowed from Sanskrit मूल. IPA /mu.la/. Noun # root, edible root" https://en.wiktionary.org/wiki/mūla; IPA: Wiktionary IPA /mu.la/
+    hi: ["जड़", "dʒəɽ"],  // English Wiktionary 'जड़' (Hindi), pronunciation section; Platts as background "Hindi noun f. जड़ — # root (of a tree, tooth, etc.); IPA(key): /d͡ʒəɽ/" https://en.wiktionary.org/wiki/जड़; IPA: Wiktionary Standard Hindi IPA /d͡ʒəɽ/, tie bar dropped to match row (kʰaːnaː)
+    ne: ["जरा", "dzʌɾaː"],  // English Wiktionary 'जरा' (Nepali), citing नेपाली बृहत् शब्दकोश (Nepal Academy 2018) "जरा — root (of plants, nails, teeth); source, main cause; IPA [d͡zʌɾä]" https://en.wiktionary.org/wiki/जरा; IPA: Wiktionary IPA [d͡zʌɾä]; final आ written aː as in row (aːmaː, paːniː)
+    ckb: ["ڕەگ", "raɡ"],  // English Wiktionary 'ڕەگ' (Central Kurdish) "ڕەگ — root; IPA(key): /raɡ/" https://en.wiktionary.org/wiki/ڕەگ; IPA: Wiktionary IPA
+    sl: ["korenina", "kɔrɛˈniːna"],  // English Wiktionary 'korenina' (Slovene) "korenina — root (of a plant); IPA(key): /kɔrɛnìːna/" https://en.wiktionary.org/wiki/korenina; IPA: Wiktionary tonal IPA /kɔrɛnìːna/ rendered with stress mark as the row does (ˈʋɔːda)
+    oc: ["raiç", "raˈis"],  // English Wiktionary 'raiç' (Occitan), with Languedoc audio "raiç — root; IPA /raˈis/ (from Latin rādīcem)" https://en.wiktionary.org/wiki/raiç; IPA: Wiktionary IPA
+    rm: ["ragisch", "raˈdʑiʃ"],  // English Wiktionary 'ragisch' (Romansh) "ragisch (f) — Rumantsch Grischun, Sursilvan, Sutsilvan, Puter, Vallader: root" https://en.wiktionary.org/wiki/ragisch; IPA: Romansh orthography as the row uses it: gi→dʑ (mangiar /mandʑar/), sch→ʃ; no stress marks, as in the row [verifier: Confirmed: 'root' in Rumantsch Grischun, Sursilvan, Sutsilvan, Puter and Vallader. The row reads gi as dʑ (giat /dʑat/, plievgia /ˈpljɛvdʑa/) and sch as ʃ. Agai]
+    sd: ["پاڙ", "paːɽə"],  // English Wiktionary 'پاڙ' (Sindhi), citing Baloch, Jāmiʻ Sindhī lughāt "پاڙ (f), vocalised پاڙَ, Devanagari पाड़ — # root" https://en.wiktionary.org/wiki/پاڙ; IPA: Sindhi spelling پ-ا-ڙ read as the row reads it (پاڻي /paːɳiː/); Devanagari पाड़ agrees [verifier: Entry gives 'root' (f.), with the vowelled form پاڙَ and Devanagari पाड़. The row writes Sindhi final short vowels (سج /sɪdʒʊ/, برف /bərfə/), and the source mar]
   }
 };

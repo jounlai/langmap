@@ -601,6 +601,12 @@ WORDS.year = {
     xum: "annus",
     osc: "annus",
     xlu: "plain",
+    rm: "annus",
+    cv: "yil",
+    oc: "annus",
+    kl: "plain",
+    hak_cn: "nian",
+    wuu: "nian",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1176,5 +1182,11 @@ WORDS.year = {
     xum: ["acnu", "ˈaknu"],  // C. D. Buck, A Grammar of Oscan and Umbrian (1904), glossary; Untermann / de Vaan EDL p. 43 s.v. annus (via Wiktionary Umbrian acnu) "acnu 'annos' (?), acc. pl. n., V b 8 etc. (Iguvine Tables V b: 'posti acnu uef X cahriner ...')" https://archive.org/details/cu31924074486501; IPA: Regular Latin-alphabet Umbrian, read as the row reads it (utur /ˈutur, matrer /ˈmatrer). The row also gives attested inflected forms (matrer is a genitive). acnu is the accusative plural. Buck queries the meaning; de Vaan's EDL accepts it.
     osc: ["akenei", "akenei"],  // C. D. Buck, A Grammar of Oscan and Umbrian (1904), glossary and §159a; de Vaan EDL p. 43 s.v. annus (via Wiktionary Oscan 𐌀𐌊𐌄𐌍𐌄𐌉) "akenei 'in anno'(?), loc. sg., no. 45; acunum, gen. pl. — 'alttrei püterei-pid akenei' 'in every other year'" https://archive.org/details/cu31924074486501; IPA: Native-alphabet Oscan transliteration, as in the row (maatreís /maːtreis keeps ei as a diphthong, no stress marks). The form is a locative singular. Buck adds a query; EDL accepts it.
     xlu: ["ušši-", "ˈusːi"],  // eDiAna lemma 1140 *ussi- 'year' (HLuw /uss(i)-/, 33 attestations; 'an exact match in CLuw. ušš(i)- year', citing Melchert CLL:245); English Wiktionary Luwian entry (cuneiform instr. uš-ša-a-ti) "…miyantinziha ussinzi sannawisahawa tammihisa — '…and many years and good old age' (Karatepe bilingual, Hu 51); ins. uš-ša-a-ti" https://en.wiktionary.org/wiki/%F0%92%88%AC%F0%92%86%9A%F0%92%85%96; IPA: Stem written the way the row writes stems (ipala/i- /ˈipala, tummant- /ˈtumːant). The cuneiform spelling has a double šš, so /sː/. [verifier: Through the eDiAna API I confirmed lemma 1140 is 'year': HLuw /uss(i)-/, nom. sg. /ussis/, acc. pl. /ussinzi/, and CLuw cognate ušš(i)- (CLL:245). No source I o]
+    rm: ["onn", "ɔn"],  // en.wiktionary onn (Romansh) "onn (Rumantsch Grischun, Sursilvan, Surmiran) year; from Latin annus" https://en.wiktionary.org/wiki/onn; IPA: IPA from the RG spelling, the row's convention (oss ɔs)
+    cv: ["ҫул", "ɕul"],  // en.wiktionary ҫул (Chuvash), Etymology 2 "ҫул … (Etymology 2, from Volga Bulgar ǰāl) age; year" IPA: regular Chuvash spelling ҫ = /ɕ/, as in the row (куҫ kuɕ)
+    oc: ["an", "an"],  // fr.wiktionary an (occitan): {{pron|an|oc}} 'An, année' (Languedocian examples); en.wiktionary an (Occitan) 'year' "an m … year (from Old Occitan an, Latin annus); also used with aver to give age" https://en.wiktionary.org/wiki/an; IPA: regular Occitan spelling; the source has a Béarn audio clip but no IPA [verifier: The word is confirmed. fr.wiktionary states the IPA an outright, so the source is upgraded from a bare spelling rule to a stated pronunciation.]
+    kl: ["ukioq", "ukioq"],  // en.wiktionary ukioq (Greenlandic) "ukioq (plural ukiut) 1. winter … 2. year, age: ukiut marluk qaangiummata 'two years later'" https://en.wiktionary.org/wiki/ukioq; IPA: the row writes IPA the same as the spelling (imeq imeq, isi isi)
+    hak_cn: ["年", "ŋian˩˩"],  // en.wiktionary 年, zh-pron (Hakka, Meixian) "h=pfs=ngièn;hrs=h:ngien;gd=ngian2" https://en.wiktionary.org/wiki/年; IPA: Wiktionary Meixian romanisation ngian2 = /ŋi̯an¹¹/, in the row's notation (人 ŋin˩˩)
+    wuu: ["年", "ɲi˨˧"],  // en.wiktionary 年, zh-pron (Wu, Shanghai) "w=sh:6gni …" https://en.wiktionary.org/wiki/年; IPA: Wiktionary Shanghainese romanisation 6gni (yang tone 23), in the row's notation (人 ɲin˨˧)
   }
 };

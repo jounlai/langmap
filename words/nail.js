@@ -493,6 +493,9 @@ WORDS.nail = {
     ja_edo: "plain",
     ar_qur: "tupr",
     kaw: "kuskus",
+    nn: "naglaz",
+    hsb: "nogut",
+    csb: "nogut",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -955,5 +958,8 @@ WORDS.nail = {
     ja_edo: ["爪", "tsɯme"],  // 精選版 日本国語大辞典 (kotobank) つめ【爪】 "① 手の指または足指の先に生じる角質物 ... 古事記（712）; ⑤「あの万野めは大抵の爪ぢゃない」(歌舞伎・伊勢音頭恋寝刃（1796）)" https://kotobank.jp/word/爪; IPA: Kana つめ, in this row's IPA style (ɯ as in 水 midzɯ). Sense ① is attested from 712, and the word is cited in an Edo text (1796)
     ar_qur: ["ظفر", "ðˤufur"],  // Quranic Arabic Corpus dictionary, root ظ ف ر "noun ẓufur ظُفُر 'claws' — 6:146 (كُلَّ ذِي ظُفُرٍ)" https://corpus.quran.com/qurandictionary.jsp?q=Zfr; IPA: Vocalised Quranic form ظُفُر. ظ is ðˤ as in this row's ظهر ðˤahr
     kaw: ["ꦏꦸꦏꦸ", "kuku"],  // en.Wiktionary (Old Javanese) kuku: '# nail (anatomy)', from Proto-Malayo-Polynesian *kukuh "kuku I 912:5 nail; sakuku irĕṅ as much as the black rim of a nail" http://sealang.net/ojed/; IPA: Zoetmulder's romanization. Javanese script is a transliteration [verifier: OJED could not be reopened (expired certificate). Confirmed in en.Wiktionary Old Javanese kuku 'nail (anatomy)', from PMP *kukuh, so the source is changed.]
+    nn: ["nagl", "nɑɡl"],  // Nynorskordboka (ord.uib.no article 51781) s.v. nagl "nagl — tynn hornplate på dei ytste ledda av fingrar og tær hos menneske og aper; klippe neglene" https://ord.uib.no/nn/article/51781.json; IPA: Norwegian orthography, a = /ɑ/ as in row (vatn /vɑtn/)
+    hsb: ["nochć", "nɔxtʃ"],  // pl.wiktionary nochć (język górnołużycki); en.wiktionary nochć "nochć [ˈnɔxt͡ʃ] — paznokieć"; IPA: pl.wiktionary and en.wiktionary /ˈnɔxt͡ʃ/
+    csb: ["paznokc", "ˈpaznɔkts"],  // pl.wiktionary paznokc (język kaszubski); en.wiktionary paznokc "paznokc — paznokieć (pl); nail, fingernail (en)"; IPA: en.wiktionary /ˈpaz.nɔkt͡s/ (initial stress, as row wòda /ˈwɛda/); pl.wiktionary pɑ̈ˈznɔkts
   }
 };

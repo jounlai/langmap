@@ -474,6 +474,28 @@ WORDS.walk = {
     mga: "plain",
     p_ine: "plain",
     xum: "plain",
+    es_cr: "camminare",
+    es_hn: "camminare",
+    es_ni: "camminare",
+    es_sv: "camminare",
+    es_bo: "camminare",
+    es_py: "camminare",
+    es_pa: "camminare",
+    fr_lu: "markon",
+    fr_cm: "markon",
+    fr_sn: "markon",
+    pt_mo: "andare",
+    pt_mz: "andare",
+    nl_be: "plain",
+    hi: "plain",
+    mk: "xoditi",
+    ba: "yori",
+    udm: "plain",
+    qu: "plain",
+    yi: "plain",
+    nn: "plain",
+    eu: "plain",
+    crh: "yori",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -918,5 +940,27 @@ WORDS.walk = {
     mga: ["siblaid", "ˈsʲiβləðʲ"],  // eDIL (dil.ie) s.v. siblaid, siblaigid; en.wiktionary via kaikki (Middle Irish siblaid) "eDIL: "v (sibal)(a) trans. and intrans. travels, traverses, proceeds, moves, walks"; Wiktionary: siblaid /ˈɕiβləðʲ/ 'to travel, traverse, proceed, move, walk'" https://dil.ie/37410; IPA: Wiktionary IPA /ˈɕiβləðʲ/, with ɕ written as sʲ to match the row (usce /ˈusʲkʲe/). 3sg present, as the row's ithid /ˈiθʲiðʲ/
     p_ine: ["*ǵʰengʰ-", "ǵʰeŋɡʰ"],  // en.wiktionary Reconstruction:Proto-Indo-European/ǵʰengʰ- "# to walk # to step" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ǵʰengʰ-; IPA: Reconstruction notation; n before a velar written ŋ, as the row does (*h₃éngʷn̥ /h₃éŋɡʷn̩/)
     xum: ["amboltu", "ˈamboltu"],  // en.wiktionary Umbrian amboltu (kaikki dump) "amboltu verb | walk around. From the prefix am- combined with *alō ... Cognate with Latin ambulō"; IPA: Imperative in -tu, like the row's kanetu /ˈkanetu/; initial stress as the row has it; Latin transliteration as in the row
+    es_cr: ["caminar", "kamiˈnaɾ"],  // en.Wiktionary caminar (Spanish) "caminar: (intransitive) to walk; IPA /kamiˈnaɾ/" https://en.wiktionary.org/wiki/caminar; IPA: Wiktionary IPA (no regional split); same word as es_mx/es_co/es_gt rows
+    es_hn: ["caminar", "kamiˈnaɾ"],  // en.Wiktionary caminar (Spanish) "caminar: (intransitive) to walk; IPA /kamiˈnaɾ/" https://en.wiktionary.org/wiki/caminar; IPA: Wiktionary IPA (no regional split); same word as es_mx/es_co/es_gt rows
+    es_ni: ["caminar", "kamiˈnaɾ"],  // en.Wiktionary caminar (Spanish) "caminar: (intransitive) to walk; IPA /kamiˈnaɾ/" https://en.wiktionary.org/wiki/caminar; IPA: Wiktionary IPA (no regional split); same word as es_mx/es_co/es_gt rows
+    es_sv: ["caminar", "kamiˈnaɾ"],  // en.Wiktionary caminar (Spanish) "caminar: (intransitive) to walk; IPA /kamiˈnaɾ/" https://en.wiktionary.org/wiki/caminar; IPA: Wiktionary IPA (no regional split); same word as es_mx/es_co/es_gt rows
+    es_bo: ["caminar", "kamiˈnaɾ"],  // en.Wiktionary caminar (Spanish) "caminar: (intransitive) to walk; IPA /kamiˈnaɾ/" https://en.wiktionary.org/wiki/caminar; IPA: Wiktionary IPA (no regional split); same word as es_mx/es_co/es_gt rows
+    es_py: ["caminar", "kamiˈnaɾ"],  // en.Wiktionary caminar (Spanish) "caminar: (intransitive) to walk; IPA /kamiˈnaɾ/" https://en.wiktionary.org/wiki/caminar; IPA: Wiktionary IPA (no regional split); same word as es_mx/es_co/es_gt rows
+    es_pa: ["caminar", "kamiˈnaɾ"],  // en.Wiktionary caminar (Spanish) "caminar: (intransitive) to walk; IPA /kamiˈnaɾ/" https://en.wiktionary.org/wiki/caminar; IPA: Wiktionary IPA (no regional split); same word as es_mx/es_co/es_gt rows
+    fr_lu: ["marcher", "maʁʃe"],  // en.Wiktionary marcher (French) "marcher: to walk; IPA /maʁ.ʃe/" https://en.wiktionary.org/wiki/marcher; IPA: Wiktionary IPA; standard French word, same as fr_af/fr_be/fr_ci rows
+    fr_cm: ["marcher", "maʁʃe"],  // en.Wiktionary marcher (French) "marcher: to walk; IPA /maʁ.ʃe/" https://en.wiktionary.org/wiki/marcher; IPA: Wiktionary IPA; standard French word, same as fr_af/fr_be/fr_ci rows
+    fr_sn: ["marcher", "maʁʃe"],  // en.Wiktionary marcher (French) "marcher: to walk; IPA /maʁ.ʃe/" https://en.wiktionary.org/wiki/marcher; IPA: Wiktionary IPA; standard French word, same as fr_af/fr_be/fr_ci rows
+    pt_mo: ["andar", "ɐ̃ˈdaɾ"],  // en.Wiktionary andar (Portuguese) "andar: to walk; IPA (Portugal) /ɐ̃ˈdaɾ/" https://en.wiktionary.org/wiki/andar; IPA: Wiktionary Portugal IPA; row follows the European norm, no intervocalic stop to lenite
+    pt_mz: ["andar", "ɐ̃ˈdaɾ"],  // en.Wiktionary andar (Portuguese) "andar: to walk; IPA (Portugal) /ɐ̃ˈdaɾ/" https://en.wiktionary.org/wiki/andar; IPA: Wiktionary Portugal IPA, as in the row's cavar kɐˈvaɾ / cantar kɐ̃ˈtaɾ
+    nl_be: ["stappen", "ˈstɑpən"],  // nl.Wiktionary stappen + lopen "stappen: het lichaam vooruit bewegen door een of meer keer een voet naar voren te zetten; IPA ˈstɑpə(n). lopen: (Noord-Nederlands) stappen, gaan, wandelen; (Zuid-Nederlands) rennen" https://nl.wiktionary.org/wiki/stappen; IPA: nl.Wiktionary IPA, final -n kept per row style (eten ˈeːtən); in Belgium lopen means run, so the walking verb is stappen
+    hi: ["चलना", "tʃəlnaː"],  // en.Wiktionary चलना (Hindi) "चलना (calnā): to go, to move; to walk, stroll; IPA /t͡ʃəl.nɑː/" https://en.wiktionary.org/wiki/चलना; IPA: Wiktionary Standard Hindi IPA in row style (खाना kʰaːnaː)
+    mk: ["оди", "ˈɔdi"],  // en.Wiktionary оди (Macedonian) "оди impf: to go, walk; Одам по патот 'I walk on the road'; IPA [ˈɔdi]" IPA: Wiktionary IPA; 3sg citation like the row's јаде/пие
+    ba: ["йөрөү", "jøˈrøw"],  // en.Wiktionary йөрөү (Bashkir) "йөрөү (yöröw): to move around on a regular basis; travel, go; to walk; IPA [jʏ̞ˈrʏ̞w] (action noun)" IPA: Wiktionary IPA, ө written ø as in the row's көл køl / бөтә bøˈtæ; action noun like ашау aˈʃaw
+    udm: ["ветлыны", "vetlɨˈnɨ"],  // en.Wiktionary ветлыны (Udmurt) "ветлыны (vetlyny): to go, to walk, to drive, to ride; IPA [ʋɛtlɯ̈ˈnɯ̈]" IPA: Wiktionary IPA in row style (сиыны ɕiɨˈnɨ, лыктыны lɨktɨˈnɨ)
+    qu: ["puriy", "ˈpuɾij"],  // en.Wiktionary puriy (Quechua) "puriy (intransitive): to go; (intransitive) to walk" https://en.wiktionary.org/wiki/puriy; IPA: regular Quechua orthography, row style mikhuy ˈmikʰuj, yawar ˈjawaɾ
+    yi: ["גיין", "ɡɛɪ̯n"],  // en.Wiktionary גיין (Yiddish) "גיין (geyn): to go; to walk. Usage: the sense 'to go' can only be used if the subject goes by walking; IPA /ɡɛɪ̯n/" https://en.wiktionary.org/wiki/גיין; IPA: Wiktionary IPA
+    nn: ["gå", "ɡoː"],  // en.Wiktionary gå (Norwegian Nynorsk) "gå: IPA /ɡoː/; from Old Norse gá; to walk, to go" https://en.wiktionary.org/wiki/gå; IPA: Wiktionary IPA
+    eu: ["ibili", "iβili"],  // en.Wiktionary ibili (Basque) "ibili: to move, walk, go about; IPA /ibili/ [i.β̞i.li] (Navarro-Lapurdian)" https://en.wiktionary.org/wiki/ibili; IPA: Wiktionary IPA with the row's lenition (edan eðan)
+    crh: ["yürmek", "jyrˈmek"],  // en.Wiktionary yürmek (Crimean Tatar) "yürmek: to go; to walk" https://en.wiktionary.org/wiki/yürmek; IPA: regular Latin orthography, row style kelmek kelˈmek, yürek jyˈrek
   }
 };

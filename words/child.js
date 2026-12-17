@@ -585,6 +585,11 @@ WORDS.child = {
     ota: "plain",
     ja_edo: "plain",
     yug: "plain",
+    gl: "ninnus",
+    oc: "infans",
+    rm: "infans",
+    udm: "plain",
+    zh_cd: "plain",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1144,5 +1149,10 @@ WORDS.child = {
     ota: ["چوجق", "tʃoˈdʒuk"],  // Wiktionary Ottoman Turkish entry چوجق, citing Redhouse (1890) p. 734 and Meninski col. 1673 "چوجق (çocuk) noun: 1. pigling, piglet; 2. child, brat, bairn" https://en.wiktionary.org/wiki/چوجق; IPA: Romanization çocuk. Final stress and k for ق follow the row's convention (بالق /baˈlɯk/, كوپك /køˈpek/).
     ja_edo: ["子供", "kodomo"],  // 精選版 日本国語大辞典 (kotobank) s.v. こ‐ども【子供】 "③ ( 大人に対して ) 児童。小児。わらべ。… 語誌: 中世、近世には「こども衆」という語を生じるなど、「大人に対する小児」の用法がいちだんと一般化し… 近世に入り、「子供」の表記を生じた。" https://kotobank.jp/word/%E5%AD%90%E4%BE%9B-503268; IPA: Kana reading こども, in the row's broad IPA (飲む = nomɯ, 良い = joi)
     yug: ["дыл", "dɨl"],  // Starostin, Yeniseian etymology database (StarLing yenet) "Proto-Yenisseian: *ʒVl — Meaning: child — Ket: dɨ̄ĺ, pl. dɨĺget — Yug: dɨl, pl. dɨlǝt / dɨĺgǝt"; IPA: IPA from the database transcription. Cyrillic by the row's rule ɨ → ы (ын /ɨn/, оксы /oksɨ/).
+    gl: ["neno", "ˈneno"],  // Wiktionary Galician neno; English 'child' translation table (neno m, nena f) "neno noun: boy; male child, especially before puberty; (plural) children; IPA [ˈnẽ.nʊ]"; IPA: Wiktionary IPA, phonemic as row (lume ˈlume)
+    oc: ["enfant", "enˈfan"],  // Wiktionary Occitan enfant "enfant noun: child"; IPA: regular Languedocien orthography as row (final t silent, cf. dormir durˈmi)
+    rm: ["uffant", "ufant"],  // Wiktionary Romansh uffant; English 'child' translation table ('a minor': uffant, Rumantsch Grischun) "uffant noun: child"; IPA: regular Rumantsch Grischun orthography, row style without stress (mamma mama)
+    udm: ["пинал", "piˈnal"],  // Wiktionary Udmurt пинал (udm-IPA [piˈnäl]) "пинал pinal noun: child; IPA [piˈnäl]"; IPA: Wiktionary IPA, row style without stress (мумы mumɨ) [verifier: Wiktionary Udmurt пинал 'child' renders [piˈnäl]. The row stresses nouns as well as verbs (чупан tɕuˈpan), so keep the stress the source states.]
+    zh_cd: ["娃儿", "ua˨˩ ɚ˥˥"],  // Wiktionary 娃兒 (Chengdu Sichuanese reading) "娃兒 erhua form of 娃 'child; baby'; Chengdu wa2 er2-1 /ua²¹ ɚ²¹⁻⁵⁵/"; IPA: Wiktionary Chengdu Sinological IPA (sandhi value)
   }
 };

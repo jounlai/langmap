@@ -395,6 +395,13 @@ WORDS.round = {
     he_mis: "plain",
     ja_edo: "maro",
     mga: "krundis",
+    mk: "plain",
+    oc: "rotundus",
+    br: "rotundus",
+    mg: "plain",
+    rm: "rotundus",
+    ia: "rotundus",
+    ar_eg: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -749,5 +756,12 @@ WORDS.round = {
     he_mis: ["עגול", "ʕaˈɡol"],  // Jastrow Dictionary (Sefaria lexicon), עָגוֹל "עָגוֹל round. Nidd. VIII, 4 (58ᵇ) ע׳ a round blood-stain ... Y. Pes. VIII, 36ᵃ גל ע׳ a round heap" https://www.sefaria.org/api/words/עגול; IPA: Jastrow's vocalised headword עָגוֹל. ע is ʕ as in this row's עין ʕajin
     ja_edo: ["丸い", "maɾɯi"],  // 精選版 日本国語大辞典 (kotobank) まる・い【丸・円】 "① 円形である。球形である。(杜詩続翠抄（1439頃）) ... ③「丸う捌いた男作」(浄瑠璃・夏祭浪花鑑（1745）) ④ (俳諧・毛吹草（1638）)" https://kotobank.jp/word/丸い-636070; IPA: Kana まるい, in this row's style (ɾ as in 黒い kɯɾoi). Sense ① is attested from 1439, with Edo citations from 1638 and 1745
     mga: ["cruinn", "krunʲ"],  // eDIL (dil.ie 13226) cruinn "cruinn ... forms: cruind, cruínd ... i round, globular, circular: compact, precise. cruind glosses globata; crann cruínd glosses teres" https://dil.ie/13226; IPA: Regular Middle Irish spelling in this row's style (slender nn as nʲ, like cnáim knaːmʲ and fuil fulʲ)
+    mk: ["тркалезен", "tr̩ˈkalɛzɛn"],  // Дигитален речник на македонскиот јазик (makedonski.info) s.v. тркалезен; en.wiktionary тркалезен (IPA) "тркалезен прид. ... Со форма на круг, топка. Примери: тркалезна (тркалеста) кутија, тркалезно лице" IPA: en.wiktionary pronunciation [tr̩ˈkalɛzɛn]; Macedonian antepenultimate stress
+    oc: ["redond", "reˈðun"],  // fr.wiktionary redond (Occitan); de.wiktionary redond (Okzitanisch) "redond \reˈðun\ (graphie normalisée) — Rond, cylindrique, circulaire, sphérique. / de: redond [reˈðun] rund"; IPA: fr.wiktionary and de.wiktionary both give [reˈðun]
+    br: ["ront", "rɔ̃nt"],  // fr.wiktionary ront (Breton); en.wiktionary ront "ront \ˈrɔ̃nt\ — Circulaire, rond. Sphérique, rond."; IPA: fr.wiktionary \ˈrɔ̃nt\
+    mg: ["boribory", "buriˈburi"],  // fr.wiktionary boribory (Malagasy) "boribory \buɾibuɾʲ\ — Rond."; IPA: fr.wiktionary \buɾibuɾʲ\, r written as in row (rano /ˈranu/) [verifier: Word confirmed (glossed 'Rond', source IPA buɾibuɾʲ). The draft's 'buribur' drops the final vowel; row style writes final -y as i with a penultimate stress mark]
+    rm: ["radund", "raˈdund"],  // fr.wiktionary radund (Romanche) 'Rond'; en.wiktionary radund 'round' "radund — Rond. (fr); radund adj. round (en)"; IPA: regular Rumantsch Grischun orthography, row style (aua /awa/)
+    ia: ["rotunde", "roˈtunde"],  // pl.wiktionary rotunde (interlingua) "rotunde — okrągły"; IPA: Interlingua orthography, penultimate stress as in row (matre /ˈmatre/)
+    ar_eg: ["مدوّر", "miˈdawːaɾ"],  // Lisaan Masry Egyptian Arabic Dictionary, 'round' adj (qualities: shapes) "round adj ... mi dawwar midawwar مـِد َوّ َر m; midawwara f; midawwaryn pl" https://eu.lisaanmasry.org/online/search.php?language=EN&key=round&action=s; IPA: Lisaan Masry pronounced transliteration midawwar [verifier: Confirmed midawwar مـِد َوّ َر, with the Egyptian mi- vowelling. The row writes gemination as ː (ميّه /majːa/), so ww becomes wː]
   }
 };

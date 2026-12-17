@@ -672,6 +672,8 @@ WORDS.soap = {
     aiw: "plain",
     mkz: "sabao",
     en_sco: "sapo",
+    ca_va: "sapo",
+    hyw: "plain",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1350,5 +1352,7 @@ WORDS.soap = {
     aiw: ["toos", "toːs"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     mkz: ["sabaunu", "sabaunu"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     en_sco: ["soap", "sop"],  // Same word as standard English; IPA with the row's GOAT vowel (snow sno, road ɹod, smoke smok; Wiktionary smoke gives /smok/ for Scotland).
+    ca_va: ["sabó", "saˈbo"],  // Acadèmia Valenciana de la Llengua, Diccionari normatiu valencià, s.v. sabó; en.wiktionary sabó (Valencia pronunciation) "DNV: pronunciation [sabó]; "Detergent sòlid soluble en l'aigua, que s'obté per l'acció d'un àlcali sobre l'oli o altre greix." Wiktionary Valencia: [saˈbo]" https://www.avl.gva.es/lexicval/?paraula=sab%C3%B3; IPA: Wiktionary Valencian IPA [saˈbo]; DNV gives [sabó] (final stress)
+    hyw: ["օճառ", "oˈdʒɑɾ"],  // en.wiktionary օճառ (Armenian), Western Armenian pronunciation "noun 'soap' (colloquial synonym սապոն); Western Armenian IPA /oˈd͡ʒɑɾ/ [od͡ʒɑ́ɾ]" https://en.wiktionary.org/wiki/%D6%85%D5%B3%D5%A1%D5%BC; IPA: Wiktionary Western Armenian IPA, with no stress mark, as in the row (կրակ /ɡɾɑɡ/, մայր /mɑjɾ/) [verifier: Wiktionary օճառ 'soap', Western Armenian /oˈd͡ʒɑɾ/, confirmed. The draft's ipa_basis is wrong: the hyw row does mark stress on words of more than one syllable (]
   },
 };

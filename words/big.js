@@ -642,6 +642,7 @@ WORDS.big = {
     he_mis: "plain",
     kaw: "plain",
     xng: "plain",
+    mg: "plain",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1258,5 +1259,6 @@ WORDS.big = {
     he_mis: ["גדול", "ɡaˈdol"],  // Mishnah Yoma 1:1 (vocalised text, he.wikisource) "שִׁבְעַת יָמִים קֹדֶם יוֹם הַכִּפּוּרִים, מַפְרִישִׁין כֹּהֵן גָּדוֹל מִבֵּיתוֹ" https://he.wikisource.org/wiki/משנה_יומא_א_א; IPA: Vocalised גָּדוֹל; stressed like the row's adjectives (לבן laˈvan). The quote has the 'great/high (priest)' use; the word is the everyday 'big'
     kaw: ["ꦄꦒꦼꦁ", "aɡəŋ"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 517:9 göṅ I, gĕṅ "göṅ I, gĕṅ 517:9 1. largeness, bigness, strength 2. (adj.) = agöṅ ... (m)agöṅ 517:9.1 great, big, large, strong" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=göṅ; IPA: Zoetmulder's ö/ĕ = pepet ə, ṅ = ŋ. Initial a is written ꦄ as in the row's ꦄꦱꦸ asu. Zoetmulder also lists agĕḍe 'big, large' (506:15.1); agöṅ is the main 'great, big' entry
     xng: ["ᠶᠡᠬᠡ", "jeke"],  // Wiktionary, Middle Mongol ᠶᠡᠬᠡ (citing Nugteren 2011 p.545; Haenisch, Secret History dictionary p.169; Muqaddimat p.388; Phags-pa ꡗꡠ ꡀꡦ) "ᠶᠡᠬᠡ ... Arabic script ییکه ts=yeke; Han script 也客 ts=yeke; Phags-pa ꡗꡠ ꡀꡦ ts=yeke ... Adjective: big, great, large; from Proto-Mongolic *yeke" https://en.wiktionary.org/wiki/ᠶᠡᠬᠡ; IPA: Transcription yeke stated by the source, read as the row reads its transcriptions (ᠰᠠᠶᠢᠨ sajin, ᠬᠥᠬᠡ køke)
+    mg: ["lehibe", "leˈhibe"],  // Tenymalagasy (Rakibolana malagasy); English Wiktionary lehibe "lehibe — Sokajin-teny: mpamaritra (adjective); derived: mihalehibe, fahalehibe ... Wiktionary: lehibe adj 'big; large'" https://tenymalagasy.org/bins/teny2/lehibe; IPA: regular Malagasy spelling, penultimate stress (le-HI-be); final e stays /e/
   }
 };

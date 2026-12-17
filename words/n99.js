@@ -821,6 +821,7 @@ WORDS.n99 = {
     cr: "sub",
     izh: "mult",
     ota: "dec",
+    se: "mult",
   },
   routes: {
     dec: {
@@ -1655,5 +1656,6 @@ WORDS.n99 = {
     cr: ["ᑫᑳᐨ ᒥᑖᑕᐦᑐᒥᑕᓇᐤ", "keːkaːtʃ mitaːtahtomitanaw"],  // Literally 'almost a hundred'.
     izh: ["yheksänkymment yheksän", "ˈyheksænˌkymːeːnt ˈyheksæn"],  // V. Chernyavsky, Ižoran keel (Ittseopastaja) / Ижорский язык (Самоучитель), 'Kardinaalit 20-99' (archived http://lingvist.
     ota: ["طقسان طقوز", "dokˈsan doˈkuz"],  // kaikki.org Ottoman Turkish طقسان and طقوز (wiktextract) "طقسان: doksan — ninety, the cardinal number occurring after eighty-nine; طقوز: dokuz — nine (9), from Proto-Turkic *tokuŕ" https://kaikki.org/dictionary/Ottoman%20Turkish/; IPA: romanizations doksan + dokuz, tens first as in Turkish; final stress as elsewhere in the row
+    se: ["ovccilogiovcci", "ˈovttsiloɡiovttsi"],  // fr.wiktionary ovccilogiovcci (Northern Sami) "=== numéral|se === '''ovccilogiovcci''' {{phono|ˈovtt͡siloɡiovtt͡si|se}} # Quatre-vingt-dix-neuf." https://fr.wiktionary.org/wiki/ovccilogiovcci; IPA: dictionary phonemic transcription, ligature flattened
   }
 };

@@ -442,6 +442,11 @@ WORDS.wash = {
     ang: "waskan",
     he_mis: "plain",
     xum: "lewh",
+    sl: "myti",
+    lt: "plain",
+    eu: "plain",
+    oc: "lewh",
+    sa_edu: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -852,5 +857,10 @@ WORDS.wash = {
     ang: ["wascan", "ˈwɑskɑn"],  // Wiktionary, Old English wascan (Bosworth-Toller was unreachable during this round) "IPA: /ˈwɑs.kɑn/ … to wash" https://en.wiktionary.org/wiki/wascan; IPA: Wiktionary pronunciation section
     he_mis: ["רוחץ", "roħesˤ"],  // Mishnah, Sotah 9:6 and Shabbat 22:6 (Mechon Mamre edition, after the Maimonides manuscript) "זקני אותה העיר רוחצין את ידיהם במים במקום עריפתה של עגלה (Sotah 9:6); אבל רוחץ כדרכו (Shabbat 22:6)" https://mechon-mamre.org/b/h/h35.htm; IPA: Participle, as the row writes אוכל ʔoxel; Tiberian-style values ħ, sˤ as the row uses them
     xum: ["vutu", "ˈwutu"],  // kaikki.org Umbrian (wiktextract of en.wiktionary) entry 𐌅𐌖𐌕𐌖 (vutu) "𐌅𐌖𐌕𐌖 (vutu) verb: 'to wash'. From Proto-Italic *lowō" https://kaikki.org/dictionary/Umbrian/index.html; IPA: The row reads Umbrian v/u as /w/ (uinu = ˈwiːnu, auif = ˈawif), with initial stress
+    sl: ["umiti", "uˈmiːti"],  // SSKJ, fran.si; English Wiktionary umiti "umíti umíjem dov. 1. očistiti telo, del telesa navadno z vodo in milom: umiti glavo, noge, roke ... 2. pomiti: umiti posodo, tla (Wiktionary: umiti /umìːti/ 'to wash')" https://fran.si/iskanje?View=1&Query=umiti; IPA: Wiktionary /umìːti/ and SSKJ umíti (long stressed i); row style. prati is the laundry verb, so not used
+    lt: ["plauti", "ˈplɐʊtʲɪ"],  // English Wiktionary pláuti (via kaikki); Lithuanian translation table of 'wash' "pláuti (third-person present tense pláuna, past plóvė) (transitive) to wash, to rinse; to bathe; to scrub. IPA: [¹ˈplɑˑʊtʲɪ]" https://en.wiktionary.org/wiki/plauti; IPA: Wiktionary [ˈplɑˑʊtʲɪ], a written ɐ as the row does (dainuoti /dɐɪˈnuɔtʲɪ/)
+    eu: ["garbitu", "ɡarbitu"],  // English Wiktionary garbitu; Basque in the 'wash' translation table (garbitu, ikuzi) "garbitu: to clean, to wipe; to clear. IPA /ɡarbitu/. Listed under 'wash: to clean with water': Basque garbitu, ikuzi" https://en.wiktionary.org/wiki/garbitu; IPA: Wiktionary phonemic IPA. Note: garbitu is the everyday verb (eskuak garbitu 'wash your hands'); ikuzi is the narrower word
+    oc: ["lavar", "laˈba"],  // English Wiktionary lavar (Occitan); Occitan in the 'wash' translation table "lavar (Occitan) verb: to wash" https://en.wiktionary.org/wiki/lavar; IPA: Languedocien reading the row already uses: v = /b/ (veire /ˈbejre/), silent infinitive -r (cantar /kanˈta/)
+    sa_edu: ["क्षालयति", "kʂaːlɐjɐti"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 327 "2. kṣal (related to √kṣar) cl. 10. P. kṣālayati to wash, wash off; purify, cleanse, clean, Śiś. i, 38; Kathās.; Hit." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzal&input=slp1&output=iast; IPA: regular Devanagari reading, 3sg present like the row's खादति /kʰaːdɐti/
   }
 };

@@ -542,6 +542,8 @@ WORDS.fly = {
     kaw: "plain",
     ja_edo: "plain",
     orv: "leteti",
+    lt: "plain",
+    haw: "lele",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1052,5 +1054,7 @@ WORDS.fly = {
     kaw: ["ꦩꦶꦧꦼꦂ", "mibər"],  // Zoetmulder OJED, ibĕr 664:6 "ibĕr 664:6 (subst.) flying; (u)mibĕr 664:6.1 to fly, fly up, fly away, fly about" http://sealang.net/ojed/; IPA: Old Javanese romanization (ĕ = ə)
     ja_edo: ["飛ぶ", "tobɯ"],  // 精選版 日本国語大辞典 (kotobank), と・ぶ【飛・跳】 "① 空をかける。鳥や飛行機などが空中を行く ... 「たった一まひのどてらは、大家がたて催促に飛 (ト) んでしまふし」(歌舞伎・東海道四谷怪談（1825）)" https://kotobank.jp/word/%E9%A3%9B%E3%81%B6-22294; IPA: kana reading とぶ; row IPA style (言う iɯ)
     orv: ["летѣти", "letʲeti"],  // ru.wiktionary летѣти (Old East Slavic section); Vasmer s.v. лететь "ru.wiktionary: = {{-orv-}} = ... # [[лететь]] / Vasmer: лете́ть ... ст.-слав. летѣти" https://ru.wiktionary.org/wiki/%D0%BB%D0%B5%D1%82%D1%A3%D1%82%D0%B8; IPA: row convention ѣ = ʲe (горѣти ɡorʲeti)
+    lt: ["skristi", "ˈsʲkʲrʲɪsʲtʲɪ"],  // English Wiktionary 'skristi' (Lithuanian) "IPA [ˈsʲkʲrʲɪsʲtʲɪ]; verb skrìsti (3rd pres. skreñda, 3rd past skrìdo) 'to fly'" https://en.wiktionary.org/wiki/skristi; IPA: Wiktionary IPA [ˈsʲkʲrʲɪsʲtʲɪ]; infinitive, as the row (valgyti, gerti)
+    haw: ["lele", "lele"],  // English Wiktionary 'lele' (Hawaiian) "From Proto-Polynesian *lele. IPA /ˈle.le/. Verb (intransitive): to jump, leap … to fly" https://en.wiktionary.org/wiki/lele; IPA: Wiktionary /ˈle.le/; the row writes no stress (makuahine /makuahine/)
   }
 };

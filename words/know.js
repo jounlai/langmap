@@ -562,6 +562,10 @@ WORDS.know = {
     p_ine: "gneh",
     kaw: "plain",
     xng: "mede",
+    wuu: "plain",
+    zh_cd: "plain",
+    cjy: "plain",
+    su: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1101,5 +1105,9 @@ WORDS.know = {
     p_ine: ["*ǵneh₃-", "ǵneh₃"],  // UT Austin LRC Indo-European Lexicon (IEW 376–78) + LIV² 168–170, EIEC 336–337 as cited on Wiktionary "LRC: '376-78 g̑en-, g̑enə-, g̑nē-, g̑nō- IE to ken, know, recognize'; Wiktionary: LIV *ǵneh₃- # to recognise; to know" https://lrc.la.utexas.edu/lex/master/0567; IPA: reconstruction notation, laryngeal form as in the row
     kaw: ["ꦮꦿꦸꦃ", "wruh"],  // Wiktionary (en) 'wruh', Old Javanese section (via kaikki.org wiktextract) "==Old Javanese== ===Verb=== wruh # to know" https://en.wiktionary.org/wiki/wruh; IPA: Regular Old Javanese romanization read one letter to one sound, as in the row's warih /warih (w, cakra r, u, final h = wignyan ꦃ).
     xng: ["ᠮᠡᠳᠡ", "mede"],  // Starostin-Dybo-Mudrak, Mongolian etymology database (StarLing monget), Middle Mongolian reflexes from the Secret History (SH) and Hua-Yi Yiyu (HY) "Proto-Mongolian: *mede- — Meaning: to know — Written Mongolian: mede- — Middle Mongolian: mede- (HY 33, SH), mēdɛ-, mīdɛ- (IM)"; IPA: Given as the bare stem, as the row does for verbs (eat ᠢᠳᠡ /ide/, drink ᠤᠭᠤ /uu/). Written Mongolian spelling ᠮᠡᠳᠡ.
+    wuu: ["晓得", "ɕiɔ˧˧ təʔ˦˦"],  // Wiktionary 曉得 (Shanghai Sinological IPA) "Wu (Northern: Shanghai) Wugniu 5shiau-teq7 … Sinological IPA (Shanghai): /ɕiɔ³³ təʔ⁴⁴/; Verb 曉得 (colloquial) to know; 儂曉得伊啥辰光轉來𠲎？ [Shanghainese]" https://en.wiktionary.org/wiki/曉得; IPA: Wiktionary Shanghai IPA, tone numbers turned into tone letters; simplified characters as the row writes them
+    zh_cd: ["晓得", "ɕiau˥˧ tɛ˨˩"],  // Wiktionary 曉得 (Chengdu reading) "(Chengdu) Sichuanese Pinyin xiao3 de2 … Sinological IPA /ɕiau⁵³ tɛ²¹/; 'to know'" https://en.wiktionary.org/wiki/曉得; IPA: Wiktionary Chengdu IPA, turned into tone letters
+    cjy: ["晓得", "ɕiau˥˧ tiəʔ˩"],  // Wiktionary 曉得 (Jin, Taiyuan reading) "Jin (Taiyuan) Wiktionary: xiau2 dieh; Sinological IPA (old-style) /ɕiau⁵³ tiəʔ¹/; 'to know'" https://en.wiktionary.org/wiki/曉得; IPA: Wiktionary Taiyuan IPA, turned into tone letters
+    su: ["nyaho", "ɲaho"],  // Wiktionary nyaho (Sundanese), citing Coolsma's Soendaneesch-Hollandsch woordenboek "nyaho: (informal, cohag) to know — 'Nyaho can tangtu ngarti.' Speech-level set: lemes uninga/terang, loma apal, cohag nyaho" https://en.wiktionary.org/wiki/nyaho; IPA: Regular Sundanese spelling (ny=ɲ), as the row writes cai /tʃai
   }
 };

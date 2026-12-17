@@ -519,6 +519,9 @@ WORDS.dry = {
     he_mis: "plain",
     xum: "plain",
     peo: "suskas",
+    gl: "siccus",
+    sm: "plain",
+    bik: "plain",
   },
   family2: {
     it: "plain",
@@ -1006,5 +1009,8 @@ WORDS.dry = {
     he_mis: ["יבש", "jaˈveʃ"],  // Jastrow (Sefaria lexicon), s.v. יָבֵשׁ I "יָבֵשׁ — parched, dry, withered, opp. לח moist, green. Dem. II, 3 לח וי׳ fresh or dried fruits" https://www.sefaria.org/Jastrow; IPA: Jastrow's pointing yāvēš, read with the row's rules (final stress as in כוכב koˈxav)
     xum: ["asnata", "ˈasnata"],  // en.wiktionary Umbrian 𐌀𐌔𐌍𐌀𐌕𐌀 asnata (kaikki dump) "𐌀𐌔𐌍𐌀𐌕𐌀 (asnata) | dry, not moist, not wet. From 𐌀- (a-) + 𐌔𐌍𐌀𐌕𐌀 (snata 'wet, moist')"; IPA: Transliteration read by the row's rules, initial stress. This is the attested participial form, as the row also uses attested inflected forms (matrer)
     peo: ["𐎢𐏁𐎣", "uʃka"],  // IE-CoR (Heggarty et al.), Old Persian, meaning 'dry', form 131-33-1 "Old Persian | dry | uška | uʃka | 𐎢𐏁𐎣" https://iecor.clld.org/; IPA: IE-CoR phonemic form uʃka
+    gl: ["seco", "ˈseko"],  // Dicionario da Real Academia Galega (academia.gal), s.v. seco; en.wiktionary seco (Galician) "RAG: "Que secou, que non ten humidade. Xa está a roupa seca." Wiktionary: IPA [ˈsekʊ], 'dry'" https://academia.gal/dicionario/-/termo/busca/seco; IPA: Wiktionary IPA [ˈsekʊ], written phonemically in the row's style (auga /ˈawɣa/, lume /ˈlume/)
+    sm: ["mago", "maŋo"],  // Pratt 1911 Samoan dictionary, via POLLEX-Online (MP.MAGO) ""Samoan | MP.MAGO | Mago | Dry up, be dry (as wood, clothes)"" https://pollex.eva.mpg.de/entry/mago/; IPA: Regular Samoan orthography (g = ŋ)
+    bik: ["alang", "ʔaˈlaŋ"],  // en.wiktionary aláng (Central Bikol, Naga); Wiktionary 'dry' translation table (Bikol Central: alang, mara) "Adjective aláng: "dry, arid" (Naga); IPA /ʔaˈlaŋ/" https://en.wiktionary.org/wiki/alang; IPA: Wiktionary IPA /ʔaˈlaŋ/. Naga (standard Central Bikol) form chosen over Partido/Legazpi mará
   }
 };

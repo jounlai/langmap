@@ -457,6 +457,20 @@ WORDS.full = {
     ota: "tolu",
     kaw: "penuq",
     xum: "plhnos",
+    es_cr: "plhnos",
+    es_hn: "plhnos",
+    es_ni: "plhnos",
+    es_sv: "plhnos",
+    es_pa: "plhnos",
+    es_bo: "plhnos",
+    es_py: "plhnos",
+    fr_lu: "plhnos",
+    fr_cm: "plhnos",
+    fr_sn: "plhnos",
+    pt_mo: "plhnos",
+    pt_mz: "plhnos",
+    de_lu: "plhnos",
+    nl_be: "plhnos",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -871,5 +885,19 @@ WORDS.full = {
     ota: ["طولو", "doˈlu"],  // en.wiktionary Turkish dolu, etymology "From Ottoman Turkish طولو (dolu), from Proto-Turkic *tōlu … # full" https://en.wiktionary.org/wiki/dolu; IPA: ط read d word-initially, as in the row's طاغ daʁ; final stress like بیوك beˈjyk
     kaw: ["ꦥꦼꦤꦸꦃ", "pənuh"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1341:7; ACD Old Javanese penuh (zoetmulder1982) "pĕnuh 1341:7 1. full 2. filling, filling all; complete in number; in masses, in droves" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=pĕnuh; IPA: ĕ = ə (pepet ꦼ), final h written with wignyan ꦃ, as in the row's ꦭꦼꦩꦃ ləmah
     xum: ["plener", "ˈplener"],  // IE-CoR, Umbrian, lexeme 132-62-1 "Lexeme: plener Language: Umbrian Meaning: full Cognate Set: *pleh₁- ... Notes: Latin script: plener (abl.pl.n., VIIa 21, 34). Possibly also Paleo-Umbrian: pleno (nom./acc.pl.n.? Um 12-15), but context unclear." https://iecor.clld.org/values/132-62-1; IPA: Read from the spelling with initial stress, as this row does (matrer /ˈmatrer/). The attested form is an ablative plural; the row already shows inflected attested forms (matrer, persi, frif).
+    es_cr: ["lleno", "ˈʝeno"],  // en.Wiktionary lleno (Spanish) "lleno: full; IPA /ˈʝeno/ (Spain, most of Latin America, Equatorial Guinea)" https://en.wiktionary.org/wiki/lleno; IPA: Wiktionary regional IPA naming this area; row writes ll/y as ʝ
+    es_hn: ["lleno", "ˈʝeno"],  // en.Wiktionary lleno (Spanish) "lleno: full; IPA /ˈʝeno/ (Spain, most of Latin America, Equatorial Guinea)" https://en.wiktionary.org/wiki/lleno; IPA: Wiktionary regional IPA naming this area; row writes ll/y as ʝ
+    es_ni: ["lleno", "ˈʝeno"],  // en.Wiktionary lleno (Spanish) "lleno: full; IPA /ˈʝeno/ (Spain, most of Latin America, Equatorial Guinea)" https://en.wiktionary.org/wiki/lleno; IPA: Wiktionary regional IPA naming this area; row writes ll/y as ʝ
+    es_sv: ["lleno", "ˈʝeno"],  // en.Wiktionary lleno (Spanish) "lleno: full; IPA /ˈʝeno/ (Spain, most of Latin America, Equatorial Guinea)" https://en.wiktionary.org/wiki/lleno; IPA: Wiktionary regional IPA naming this area; row writes ll/y as ʝ
+    es_pa: ["lleno", "ˈʝeno"],  // en.Wiktionary lleno (Spanish) "lleno: full; IPA /ˈʝeno/ (Spain, most of Latin America, Equatorial Guinea)" https://en.wiktionary.org/wiki/lleno; IPA: Wiktionary regional IPA naming this area; row writes ll/y as ʝ
+    es_bo: ["lleno", "ˈʎeno"],  // en.Wiktionary lleno (Spanish) "lleno: full; IPA /ˈʎeno/ (rustic northern Spain, northern and central Andes Mountains, Bolivia, Paraguay, northeastern Argentina, Philippines)" https://en.wiktionary.org/wiki/lleno; IPA: Wiktionary IPA naming Bolivia; row already writes ll as ʎ (lluvia ˈʎuβja, caballo kaˈβaʎo)
+    es_py: ["lleno", "ˈʎeno"],  // en.Wiktionary lleno (Spanish) "lleno: full; IPA /ˈʎeno/ (rustic northern Spain, northern and central Andes Mountains, Bolivia, Paraguay, northeastern Argentina, Philippines)" https://en.wiktionary.org/wiki/lleno; IPA: Wiktionary IPA naming Paraguay; row already writes ll as ʎ (lluvia ˈʎuβja, caballo kaˈβaʎo)
+    fr_lu: ["plein", "plɛ̃"],  // en.Wiktionary plein (French) "plein: full; IPA /plɛ̃/" https://en.wiktionary.org/wiki/plein; IPA: Wiktionary IPA
+    fr_cm: ["plein", "plɛ̃"],  // en.Wiktionary plein (French) "plein: full; IPA /plɛ̃/" https://en.wiktionary.org/wiki/plein; IPA: Wiktionary IPA
+    fr_sn: ["plein", "plɛ̃"],  // en.Wiktionary plein (French) "plein: full; IPA /plɛ̃/" https://en.wiktionary.org/wiki/plein; IPA: Wiktionary IPA
+    pt_mo: ["cheio", "ˈʃɐju"],  // en.Wiktionary cheio (Portuguese) "cheio: full; IPA (Portugal) /ˈʃɐj.u/" https://en.wiktionary.org/wiki/cheio; IPA: Wiktionary Portugal IPA
+    pt_mz: ["cheio", "ˈʃɐju"],  // en.Wiktionary cheio (Portuguese) "cheio: full; IPA (Portugal) /ˈʃɐj.u/" https://en.wiktionary.org/wiki/cheio; IPA: Wiktionary Portugal IPA
+    de_lu: ["voll", "fɔl"],  // en.Wiktionary voll (German) "voll: full; IPA /fɔl/" https://en.wiktionary.org/wiki/voll; IPA: Wiktionary IPA; same as the de row
+    nl_be: ["vol", "vɔl"],  // en.Wiktionary vol (Dutch) "vol: full, replete; De emmer is vol met water; IPA /vɔl/" https://en.wiktionary.org/wiki/vol; IPA: Wiktionary IPA
   }
 };

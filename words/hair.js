@@ -615,6 +615,8 @@ WORDS.hair = {
     ar_qur: "sar",
     orv: "volsu",
     ja_edo: "fa",
+    sah: "plain",
+    xal: "husun",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1210,5 +1212,7 @@ WORDS.hair = {
     ar_qur: ["شعر", "ʃaʕr"],  // Quranic Arabic Corpus, Quran Dictionary, root ش ع ر "Noun (16:80:21) wa-ashʿārihā 'and their hair' وَمِنْ أَصْوَافِهَا وَأَوْبَارِهَا وَأَشْعَارِهَا" https://corpus.quran.com/qurandictionary.jsp?q=$Er; IPA: Singular شَعْر of the attested plural أَشْعَار, read the way the row reads its other nouns (ʃams, raʔs). Only the plural (animal hair) occurs in the Quran.
     orv: ["волосъ", "ˈvolosŭ"],  // en.wiktionary Old East Slavic entry волосъ (orv-IPA во́лосъ), with the Old East Slavic line in the 'hair' translation table "волосъ (Old East Slavic) noun m: (strand of) hair; from Proto-Slavic (see Wiktionary); pronunciation во́лосъ" https://en.wiktionary.org/wiki/волосъ; IPA: Stress from the source's accented во́лосъ; yer written ŭ as the row does (nosŭ, sŭlnĭtse)
     ja_edo: ["髮", "kami"],  // 精選版 日本国語大辞典 via kotobank, s.v. かみ【髪】 "かみ【髪】① 頭に生える毛。髪の毛。頭髪。… ②結った髪の毛 …「縫物髪(カミ)もよく仕おぼえつる」(読本・昔話稲妻表紙（1806）)" https://kotobank.jp/word/髪; IPA: Kana reading かみ from the dictionary. Old character form as the row uses (齒, 寢).
+    sah: ["баттах", "batˈtax"],  // English Wiktionary 'баттах' (Yakut) "баттах — noun (topic Hair): hair" IPA: Sakha Cyrillic with final stress, as in the row (ийэ /iˈje/)
+    xal: ["үсн", "ysn̩"],  // English Wiktionary 'үсн' (Kalmyk) "үсн (ᡉᠰᡉᠨ) — hair; IPA /yˈsən/" IPA: Wiktionary /yˈsən/, written in the row's style for the same ending (усн /usn̩/)
   }
 };

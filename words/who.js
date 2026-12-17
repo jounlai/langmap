@@ -652,6 +652,8 @@ WORDS.who = {
     och: "ta",
     ja_edo: "ta",
     osc: "kwis",
+    as: "kwis",
+    oc: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1270,5 +1272,7 @@ WORDS.who = {
     och: ["誰", "*[d]uj"],  // Baxter–Sagart 2014 OC data (Module:zh/data/och-pron-BS/誰) "{ "shuí", "dzywij", "*[d]uj", "who" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/誰; IPA: Baxter–Sagart reconstruction
     ja_edo: ["誰", "daɾe"],  // 精選版 日本国語大辞典 s.v. たれ【誰・孰】 (kotobank) "たれ【誰・孰】〘代名詞〙( 近世後期以降「だれ」とも ) 不定称 … 語誌(3)「だれ」と変化したのは、近世後期からの現象と思われ…; デジタル大辞泉: 近世からしだいに「だれ」が一般的となり" https://kotobank.jp/word/誰-539457; IPA: kana だれ (the late-Edo form, matching the row's late-Edo colloquial forms such as おっかさん), written in the row's IPA style (ɾ, as in naɡaɾeboɕi)
     osc: ["pís", "pis"],  // C. D. Buck, A Grammar of Oscan and Umbrian (1904), Glossary (archive.org grammarofoscanum00buckuoft) "pis, pid 'quis, quid'. Interrogative, nom. sg. m. pis, no. 55. Indefinite, nom. sg. m. pis, no. 2 (passim)" https://archive.org/download/grammarofoscanum00buckuoft/grammarofoscanum00buckuoft_djvu.txt; IPA: Regular Oscan transliteration value, in the row's style (trís /triːs, maatreís /maːtreis). Short í from *kʷis is given as plain /i/.
+    as: ["কোন", "kʊn"],  // en.wiktionary কোন (Assamese), via kaikki.org "কোন Assamese pron /kʊn/ — 'who, which'" https://en.wiktionary.org/wiki/কোন; IPA: dictionary IPA
+    oc: ["qual", "kal"],  // fr.wiktionary qual (Occitan, norme classique) "=== pronom interrogatif === '''qual''' {{pron|'kal|oc}} {{mf}} {{invariable}} # Qui, quel (appliqué à des personnes)." https://fr.wiktionary.org/wiki/qual; IPA: dictionary IPA (fr.wiktionary pron) [verifier: Confirmed interrogative pronoun 'Qui' (examples: 'Qual sètz ?'), pron 'kal. The row puts no stress mark on one-syllable words (fuòc fɥɔk), so ˈkal becomes kal.]
   }
 };

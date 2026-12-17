@@ -592,6 +592,8 @@ WORDS.neck = {
     he_mis: "plain",
     kaw: "plain",
     myz: "plain",
+    tpi: "hnakko",
+    pap: "plain",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1160,5 +1162,7 @@ WORDS.neck = {
     he_mis: ["צוואר", "sˤavːar"],  // Mishnah Shabbat 5:4 (vocalised text, he.wikisource) "וְלֹא בְּסֻלָּם שֶׁבְּצַוָּארוֹ" https://he.wikisource.org/wiki/משנה_שבת_ה_ד; IPA: Vocalised צַוָּאר-; ṣ = sˤ as in the row (ʕesˤem), gemination ː
     kaw: ["ꦒꦸꦭꦸ", "ɡulu"],  // en.wiktionary Old Javanese 'gulu' (kaikki dump; after Zoetmulder's Old Javanese-English Dictionary) "gulu noun | neck"; IPA: Regular Old Javanese spelling, read the way the row does (ꦩꦠ mata, ꦮꦸꦭꦸ wulu); Javanese script as in the row
     myz: ["ࡀࡐࡒࡅࡕࡀ", "apquta"],  // Comprehensive Aramaic Lexicon (CAL), entry ˀpqwtˀ, pqwtˀ n.m. 'neck' (Drower/Macuch 377a, 32a, 368a) "ˀpqwtˀ, pqwtˀ (ˀapqūṯā, pqūṯā) n.m. neck ... 1 neck JLAtg, JBAmb, JBA, JBAg, Man, LJLA ... § Form & Usage ▶ Mandaic apquta, pquta." https://cal.huc.edu/oneentry.php?lemma=%29pqwt%29%20N&cits=all; IPA: CAL names the Mandaic form apquta. Spelled letter by letter a-p-q-u-t-a in the row's plain style
+    tpi: ["nek", "nek"],  // pl.wiktionary nek (tok pisin) 'szyja'; en.wiktionary nek 'neck, throat' "nek — szyja (pl); neck, throat (en)"; IPA: phonemic Tok Pisin orthography (wara /wara/)
+    pap: ["garganta", "ɡarɡanta"],  // pl.wiktionary garganta (papiamento) "garganta — szyja; gardło"; IPA: phonemic Papiamentu orthography, row style without stress marks (kandela /kandela/)
   }
 };

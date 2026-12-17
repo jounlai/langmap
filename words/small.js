@@ -582,6 +582,11 @@ WORDS.small = {
     en_est: "smal",
     he_mis: "plain",
     mga: "biggos",
+    prs: "plain",
+    sm: "plain",
+    su: "plain",
+    crh: "kicug",
+    bik: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1136,5 +1141,10 @@ WORDS.small = {
     en_est: ["small", "smɔːl"],  // Wiktionary (+lexibank). Same word as standard English; IPA from the row's own cells (all ɔːl, salt sɔːlt).
     he_mis: ["קטן", "qaˈtˤan"],  // Mishnah Bava Batra 6:4 (he.wikisource) "בית קטן, שש על שמונה; גדול, שמונה על עשר" https://he.wikisource.org/wiki/משנה_בבא_בתרא_ו_ד; IPA: vocalisation קָטָן; row writes ק as q (qof, ˈqeʃet) [verifier: Bava Batra 6:4 confirmed: 'בית קטן, שש על שמונה; גדול, שמונה על עשר'. The row writes ט as tˤ (tˤov, ˈħotˤem, ʕatˤaˈlef), so קָטָן is qaˈtˤan, not qaˈtan.]
     mga: ["bec", "bʲeɡ"],  // eDIL s.v. bec "adj o, ā small , little , of size , quantity … duine beg gl. homunculus … magnus et minus . . . mor ┐ beg" https://dil.ie/5512; IPA: postvocalic c = /ɡ/ in Middle Irish spelling (the row has dét dʲeːd); Wiktionary sga bec /ˈbʲeɡ/
+    prs: ["خرد", "xuɾd"],  // en.wiktionary خرد (Persian) ""Little, small (physical size)": marked "normal in Dari", "archaic in Iran"; Dari formal [xʊɹd̪], Kabuli [xʊɹd̪]" https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D8%AF; IPA: Wiktionary Dari IPA, written in the row's style (خوب /xuːb/, مادر /mɑːdaɾ/ with ɾ)
+    sm: ["itiiti", "itiiti"],  // Pratt 1911 Samoan dictionary, via POLLEX-Online (PN.QITI) ""Samoan | Iti/iti | Small | (Prt)"" https://pollex.eva.mpg.de/entry/qiti/; IPA: Regular Samoan orthography; reduplicated iti-iti
+    su: ["leutik", "lɯtik"],  // su.wiktionary leutik (Sundanese Wiktionary) "adjective: "ukuran anu teu gedé" (Indonesian: kecil)" https://su.wiktionary.org/wiki/leutik; IPA: Regular Sundanese orthography, using the row's convention eu = ɯ (seuneu /sɯnɯ/)
+    crh: ["kiçik", "kiˈtʃik"],  // en.wiktionary kiçik (Crimean Tatar section); ko.wiktionary kiçik (Crimean Tatar adjective, Cyrillic кичик) "Crimean Tatar adjective kiçik: "small, little"" https://en.wiktionary.org/wiki/ki%C3%A7ik; IPA: Regular Crimean Tatar Latin orthography (ç = tʃ), with final stress as in the row (ateş /aˈteʃ/, yahşı /jaχˈʃɯ/)
+    bik: ["sadit", "saˈdit"],  // en.wiktionary sadít (Central Bikol) "adjective: diminutive in size; faint or high-pitched voice; low volume. IPA /saˈdit/ [saˈd̪it]" https://en.wiktionary.org/wiki/sadit; IPA: Wiktionary IPA /saˈdit/
   }
 };

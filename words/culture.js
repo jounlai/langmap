@@ -371,6 +371,7 @@ WORDS.culture = {
     zu: "custom",
     zza: "till",
     or: "refine",
+    se: "till",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -390,6 +391,7 @@ WORDS.culture = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        se: "loan",
         ab: "loan",
         acw: "loan",
         af: "loan",
@@ -708,6 +710,7 @@ WORDS.culture = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        se: "kultur",
         ab: "kultur",
         acw: "thaqafa",
         af: "kultur",
@@ -1330,5 +1333,6 @@ WORDS.culture = {
     zu: ["isiko", "iˈsiːko"],  // Wiktionary entry: cut; imitation; custom; culture (from -sika); wp text isiko
     zza: ["kultur", "kulˈtuɾ"],  // Wiktionary table; diq.wikipedia text: zagon "is also called kultur"
     or: ["ସଂସ୍କୃତି", "sɔŋskɾuti"],  // Wiktionary culture (arts, customs and habits) trans ସଂସ୍କୃତି; from Sanskrit saṃskṛti, the same word as Hindi/Bengali in this row set. IPA from spelling
+    se: ["kultuvra", "ˈkultuvra"],  // Wiktionary Northern Sami kultuvra "kultuvra noun: culture"; IPA: regular Northern Sami orthography, initial stress as row (čáhci ˈtʃaːhtsi)
   }
 };

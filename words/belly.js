@@ -569,6 +569,13 @@ WORDS.belly = {
     ang: "plain",
     mga: "plain",
     he_mis: "plain",
+    kw: "plain",
+    gl: "barriga",
+    ast: "barriga",
+    rm: "venter",
+    izh: "mago",
+    xh: "plain",
+    hak_cn: "du",
   },
   family2: {
     es: "plain",
@@ -1125,5 +1132,12 @@ WORDS.belly = {
     ang: ["wamb", "wɑmb"],  // Wiktionary, Old English wamb (Bosworth-Toller was unreachable during this round) "IPA: /wɑmb/ … 1. belly, stomach 2. womb" https://en.wiktionary.org/wiki/wamb; IPA: Wiktionary pronunciation section
     mga: ["brú", "bruː"],  // eDIL, 1 brú "1 brú … (a) abdomen, belly; bowels, entrails … 'owing to the bigness of his belly', RC xii 86" https://dil.ie/7037; IPA: Regular orthography; Wiktionary gives Old Irish brú /bˠɾˠuː/, simplified to the row's style
     he_mis: ["כרס", "ˈkeres"],  // Mishnah, Bekhorot 7:5 and Makkot 3:12 (Mechon Mamre) "דדיו שוכבין כשל אישה, כרסו צבה (Bekhorot 7:5); מגעת עד פי כרסו (Makkot 3:12)" https://mechon-mamre.org/b/h/h54.htm; IPA: Segolate noun kéres, with the row's penultimate stress mark (cf. אוזן ˈʔozen)
+    kw: ["torr", "tɔːr"],  // Wiktionary Cornish torr "torr noun: break; abdomen, belly, stomach, tummy, womb; Revived Late Cornish /ˈtɔːr/"; IPA: Wiktionary IPA
+    gl: ["barriga", "baˈriɣa"],  // Wiktionary Galician barriga; English 'belly' translation table "barriga noun: belly, paunch; IPA /baˈriɡa/ [baˈri.ɣ̞ɐ]"; IPA: Wiktionary IPA, row writes ɣ (auga ˈawɣa)
+    ast: ["barriga", "baˈriɣa"],  // Wiktionary Asturian barriga; English 'belly' translation table (barriga, vientre) "barriga noun: belly; IPA /baˈriɣa/"; IPA: Wiktionary IPA
+    rm: ["venter", "vɛnter"],  // Wiktionary English 'belly' translation table, Romansh (venter, vainter) "abdomen: Romansh venter, vainter"; IPA: regular Rumantsch Grischun orthography, row style without stress [verifier: Confirmed in the belly translation table (abdomen sense): Romansh venter, vainter. The row writes final -er as 'er', not 'ər' (baiver bai̯ver), so the IPA is ad]
+    izh: ["mako", "ˈmɑko"],  // Wiktionary Ingrian mako; English 'belly' translation table "mako noun: belly; IPA /ˈmɑko/ (Ala-Laukaa, Soikkola)"; IPA: Wiktionary IPA
+    xh: ["isisu", "isiːsu"],  // Wiktionary Xhosa isisu "isisu noun: stomach; IPA [ísíːsu]"; IPA: Wiktionary IPA, tones dropped as row (amanzi amaːnzi)
+    hak_cn: ["肚屎", "tu˧˩ sɨ˧˩"],  // Wiktionary 肚屎 (Hakka, Meixian) "肚屎 belly; stomach (Hainanese, Hakka); Meixian du3 si3 /tu³¹ sɹ̩³¹/"; IPA: Wiktionary Meixian IPA
   }
 };

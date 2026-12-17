@@ -540,6 +540,21 @@ WORDS.sit = {
     xlu: "plain",
     xpr: "sed",
     xum: "sed",
+    es_cr: "sed",
+    es_hn: "sed",
+    es_ni: "sed",
+    es_sv: "sed",
+    es_bo: "sed",
+    es_py: "sed",
+    es_pa: "sed",
+    fr_lu: "sed",
+    fr_cm: "sed",
+    fr_sn: "sed",
+    pt_mo: "sed",
+    pt_mz: "sed",
+    de_lu: "sed",
+    nl_be: "sed",
+    gl: "sed",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1048,5 +1063,20 @@ WORDS.sit = {
     xlu: ["asa-", "ˈasa"],  // eDiAna lemma 1456 Hieroglyphic Luwian /asa-(i)/; IE-CoR Luvian 'sit' ás- (á-sa-ta, KARATEPE 1 §31) "eDiAna 1456: Hieroglyphic Luwian /asa-(i)/, (SOLIUM)á-sa- 'to sit, dwell'. 3sg pres /asai/, 3pl pret /asanta/ (á-sa-tá, KARKAMIŠ A11b+c). IE-CoR: xlu sit | ás- | á-sa-ta (HL)" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=1456; IPA: Taken from eDiAna's phonological stem /asa-/. Note: the row writes eat/drink as infinitives (-una), but no infinitive of this verb is attested, so the cell gives the stem the way the row gives wanatti-.
     xpr: ["nišīδ-", "niʃiːð"],  // IE-CoR (Indo-European Cognate Relationships), Parthian, meaning 'sit' (Manichaean Parthian data) "xpr sit | nišīδēd | phonemic niʃiːðeːd | native nšydyd | "sit, settle oneself", Past nšst /nišast-/" https://iecor.clld.org/; IPA: IE-CoR phonemic /niʃiːðeːd/ with the 3sg ending -ēd removed. This gives the present stem in the row's style (eat=āxwar- /aːxwar/, drink=pī- /piː/).
     xum: ["sersitu", "ˈsersitu"],  // IE-CoR, Umbrian, meaning 'sit'; en.wiktionary sersitu (Late Iguvine Umbrian 'to sit') "IE-CoR: xum sit | sersitu | Native script: zeřef (pres.part.nom.sg.m., Ia 25, 33, 34). Latin script: sersitu (3.sg.imptv., VIb 41), serse (pres.part.nom.sg.m., VIa 2, 16 ...)" https://iecor.clld.org/; IPA: A Latin-script Iguvine form read letter by letter, as the row does (give=titu /ˈtitu/, also a 3sg future imperative). The cell has the same verb form as titu.
+    es_cr: ["sentarse", "senˈtaɾse"],  // en.Wiktionary sentarse / sentar (Spanish) "sentar: (pronominal) to sit down, have a seat; sentarse IPA /senˈtaɾse/" https://en.wiktionary.org/wiki/sentarse; IPA: Wiktionary IPA; same form as es_mx/es_co rows
+    es_hn: ["sentarse", "senˈtaɾse"],  // en.Wiktionary sentarse / sentar (Spanish) "sentar: (pronominal) to sit down, have a seat; sentarse IPA /senˈtaɾse/" https://en.wiktionary.org/wiki/sentarse; IPA: Wiktionary IPA; same form as es_mx/es_co rows
+    es_ni: ["sentarse", "senˈtaɾse"],  // en.Wiktionary sentarse / sentar (Spanish) "sentar: (pronominal) to sit down, have a seat; sentarse IPA /senˈtaɾse/" https://en.wiktionary.org/wiki/sentarse; IPA: Wiktionary IPA; same form as es_mx/es_co rows
+    es_sv: ["sentarse", "senˈtaɾse"],  // en.Wiktionary sentarse / sentar (Spanish) "sentar: (pronominal) to sit down, have a seat; sentarse IPA /senˈtaɾse/" https://en.wiktionary.org/wiki/sentarse; IPA: Wiktionary IPA; same form as es_mx/es_co rows
+    es_bo: ["sentarse", "senˈtaɾse"],  // en.Wiktionary sentarse / sentar (Spanish) "sentar: (pronominal) to sit down, have a seat; sentarse IPA /senˈtaɾse/" https://en.wiktionary.org/wiki/sentarse; IPA: Wiktionary IPA; same form as es_mx/es_co rows
+    es_py: ["sentarse", "senˈtaɾse"],  // en.Wiktionary sentarse / sentar (Spanish) "sentar: (pronominal) to sit down, have a seat; sentarse IPA /senˈtaɾse/" https://en.wiktionary.org/wiki/sentarse; IPA: Wiktionary IPA; same form as es_mx/es_co rows
+    es_pa: ["sentarse", "senˈtaɾse"],  // en.Wiktionary sentarse / sentar (Spanish) "sentar: (pronominal) to sit down, have a seat; sentarse IPA /senˈtaɾse/" https://en.wiktionary.org/wiki/sentarse; IPA: Wiktionary IPA; same form as es_mx/es_co rows
+    fr_lu: ["s'asseoir", "saswaʁ"],  // en.Wiktionary asseoir (French) "asseoir / s'asseoir: to sit (down); IPA /a.swaʁ/" https://en.wiktionary.org/wiki/asseoir; IPA: Wiktionary IPA + elided reflexive s'; same as fr_af/fr_be rows
+    fr_cm: ["s'asseoir", "saswaʁ"],  // en.Wiktionary asseoir (French) "asseoir / s'asseoir: to sit (down); IPA /a.swaʁ/" https://en.wiktionary.org/wiki/asseoir; IPA: Wiktionary IPA + elided reflexive s'; same as fr_af/fr_be rows
+    fr_sn: ["s'asseoir", "saswaʁ"],  // en.Wiktionary asseoir (French) "asseoir / s'asseoir: to sit (down); IPA /a.swaʁ/" https://en.wiktionary.org/wiki/asseoir; IPA: Wiktionary IPA + elided reflexive s'; same as fr_af/fr_be rows
+    pt_mo: ["sentar-se", "sẽˈtaɾsɨ"],  // en.Wiktionary sentar (Portuguese) "sentar: (reflexive) to sit; IPA (Portugal) /sẽˈtaɾ/" https://en.wiktionary.org/wiki/sentar; IPA: Wiktionary Portugal IPA + enclitic -se [sɨ], as in the pt row's sentar-se
+    pt_mz: ["sentar-se", "sẽˈtaɾsɨ"],  // en.Wiktionary sentar (Portuguese) "sentar: (reflexive) to sit; IPA (Portugal) /sẽˈtaɾ/" https://en.wiktionary.org/wiki/sentar; IPA: Wiktionary Portugal IPA + enclitic -se [sɨ], as in the pt row's sentar-se (note: the row's final -e is mixed, e.g. sangue ˈsɐ̃ɡe and saúde sɐˈudɨ)
+    de_lu: ["sitzen", "ˈzɪtsn̩"],  // en.Wiktionary sitzen (German) "sitzen: to sit; IPA /ˈzɪtsn̩/ (Germany)" https://en.wiktionary.org/wiki/sitzen; IPA: Wiktionary IPA; Standard German row, same as the de row
+    nl_be: ["zitten", "ˈzɪtən"],  // en.Wiktionary zitten (Dutch) "zitten (intransitive): to sit; IPA /ˈzɪ.tə(n)/" https://en.wiktionary.org/wiki/zitten; IPA: Wiktionary IPA, final -n kept per row style (eten ˈeːtən)
+    gl: ["sentar", "senˈtaɾ"],  // Dicionario da Real Academia Galega, sentar "sentar verbo intransitivo 3: Pousar as nádegas sobre un sitio, descansando o peso do corpo sobre elas. O profesor sentou na cadeira." https://academia.gal/dicionario/-/termo/busca/sentar; IPA: regular Galician orthography, row style comer koˈmeɾ / camiñar kamiˈɲaɾ
   }
 };

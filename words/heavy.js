@@ -539,6 +539,7 @@ WORDS.heavy = {
     orv: "tezk",
     vi_han: "zhong",
     oar: "plain",
+    udm: "plain",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1049,5 +1050,6 @@ WORDS.heavy = {
     orv: ["тѧжькъ", "tʲaʒĭkŭ"],  // Wiktionary Old East Slavic тѧжькъ, referencing Sreznevsky, Материалы для словаря древнерусского языка III, col. 1103 (тѧжькꙑи) "тѧжькъ < Proto-Slavic *tęžьkъ — Adjective: heavy. References: Sreznevsky тѧжькꙑи 1103/3" https://en.wiktionary.org/wiki/тѧжькъ; IPA: Row rule: ь = ĭ, ъ = ŭ, ѧ = ʲa after consonant (мѣсѧць mʲesʲatsʲĭ, малъ malŭ)
     vi_han: ["重", "tɕɔŋ͡m˨˩˨"],  // Từ điển Thiều Chửu (via hvdic.thivien.net) 重 "Từ điển Thiều Chửu: ① Nặng. Ðem hai vật so sánh với nhau gọi là khinh trọng 輕重 nặng nhẹ ... ⑦ Một âm là trùng." https://hvdic.thivien.net/whv/重; IPA: Sino-Vietnamese reading trọng; row rule tr→tɕ (種 tɕuŋ͡m), -ong→ɔŋ͡m (風 fɔŋ͡m), nặng tone ˨˩˨ (象 tɨəŋ˨˩˨)
     oar: ["יקיר", "jaqqiːr"],  // Comprehensive Aramaic Lexicon (CAL), lemma yqyr adj. 'heavy; precious', sense 1 'heavy', Official Aramaic (Egypt), Ahiqar "yqyr (yaqqīr) adj. heavy; precious ... 1 heavy OfA Eg ... TAD C1.1(Ahiqar).159 נשאית חלא וטענת מלח ולא איתי זי יקיר מן נכרי : I have lifted up sand and loaded salt, but there is nothing heavier than a foreigner" https://cal.huc.edu/oneentry.php?lemma=yqyr%20A&cits=all; IPA: CAL vocalization yaqqīr
+    udm: ["секыт", "ɕeˈkɨt"],  // English Wiktionary 'секыт' (Udmurt), refs Kirillova 2008 p.213 "секыт — adjective: difficult, heavy, hard" IPA: Udmurt Cyrillic read letter by letter, with regular final stress as in the row (сиыны /ɕiɨˈnɨ/) [verifier: Confirmed: 'difficult, heavy, hard'. The rendered udm-IPA is [ɕɛˈkɯ̈t]. с before е is ɕ, which the row also writes (кизили /kiʑiʎi/, сяська /ɕaɕˈka/), so the dr]
   }
 };

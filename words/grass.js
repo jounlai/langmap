@@ -577,6 +577,14 @@ WORDS.grass = {
     vi_han: "cao",
     ota: "ot",
     kaw: "zukut",
+    gl: "herba",
+    ast: "herba",
+    an: "herba",
+    mg: "plain",
+    ckb: "plain",
+    liv: "plain",
+    ps: "plain",
+    mi: "plain",
   },
   family2: {
     pt: "plain",
@@ -1124,5 +1132,13 @@ WORDS.grass = {
     vi_han: ["草", "tʰaːw˧˩˧"],  // Thiều Chửu, Hán Việt tự điển (hvdic.thivien.net) 草 thảo "① Cỏ, chữ để gọi tóm các loài cỏ, đời xưa viết là 艸" https://hvdic.thivien.net/whv/草; IPA: Sino-Vietnamese reading thảo, regular Vietnamese orthography in the row's tone notation (hỏi ˧˩˧, as 鳥 ɗiəw˧˩˧)
     ota: ["اوت", "ot"],  // en.wiktionary اوت (Ottoman Turkish noun), which cites Zenker vol.1 p.111b (not opened) "{{head|ota|noun|tr=ot}} # herb, grass, weed" https://en.wiktionary.org/wiki/اوت; IPA: Romanization ot
     kaw: ["ꦢꦸꦏꦸꦠ꧀", "dukut"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 429:7 dukut "dukut, ḍukut grass; the name of the 29th wuku (ModJ dukut, ḍukut)" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=dukut; IPA: Regular reading of the romanized headword
+    gl: ["herba", "ˈɛɾβa"],  // Wiktionary herba (Galician), citing the Royal Galician Academy dictionary (DRAG) "herba — IPA [ˈɛɾ.βɐ]; Noun f: herb; weed; grass (syn. grama); grass, herbage, pasture" https://en.wiktionary.org/wiki/herba; IPA: Wiktionary IPA; final [ɐ] written a as the row does (auga ˈawɣa)
+    ast: ["yerba", "ˈʝeɾβa"],  // Wiktionary yerba (Asturian), citing DALLA (Academia de la Llingua Asturiana) and DGLA "yerba — Noun f (pl. yerbes): grass (especially that which has been cut)" https://en.wiktionary.org/wiki/yerba; IPA: Regular Asturian spelling: y=ʝ, and b after r becomes β as in the row (morder moɾˈðeɾ, muyer muˈʝeɾ)
+    an: ["yerba", "ˈʝeɾba"],  // Wiktionary yerba (Aragonese), citing Aragonario and DBLA "yerba — Etymology: inherited from Latin herba. Noun f: grass. Derived terms: yerba negra, yerba luisa …" https://en.wiktionary.org/wiki/yerba; IPA: Regular Aragonese spelling; the row keeps b/d after r as stops (morder moɾˈdeɾ)
+    mg: ["ahitra", "aˈhiʈʂa"],  // Wiktionary ahitra (Malagasy), citing the Malagasy Wiktionary/Dictionnaire (MGW) "ahitra — IPA /aʔit͡ʂạ/; Noun: grass; herbaceous plants in general" https://en.wiktionary.org/wiki/ahitra; IPA: Wiktionary IPA, written in the row's style: tr as ʈʂ (manaikitra maˈnaikiʈʂa), h kept (vehivavy vehiˈvavi), stress on the second-to-last syllable
+    ckb: ["گیا", "ɟəjaː"],  // Wiktionary گیا (Central Kurdish), citing Hejar (p. 738) and Wahby "گیا (giya) — IPA /ɟəjaː/; Noun: plant; grass" https://en.wiktionary.org/wiki/گیا; IPA: Wiktionary IPA
+    liv: ["āina", "ˈɑːinɑ"],  // Wiktionary āina (Livonian), citing the Livonian–Estonian–Latvian dictionary (LEL) "āina — from Proto-Finnic *haina. Noun: hay; grass; (chiefly plural) medicine, drug" https://en.wiktionary.org/wiki/āina; IPA: Phonemic Livonian spelling (ā=ɑː, a=ɑ), as the row writes jemā /ˈjɛmɑː
+    ps: ["واښه", "wɑʂə"],  // Wiktionary واښه (Pashto) "واښه (wāx̌a) — Noun m-pl: grass. 'غوا په پټي کې واښه خوري — The cow eats grass in the field.'" https://en.wiktionary.org/wiki/واښه; IPA: Wiktionary transliteration wāx̌a, using the row's rules: ښ=ʂ (ښه ʂə, ښکر ʂkar), ā=ɑ, final ه=ə [verifier: Confirmed: the noun m-pl wāx̌a is glossed 'grass' and has a usage example. The row rules (ښ=ʂ, ā=ɑ, masculine-plural ه=ə as in اوبه obə) support wɑʂə. No source]
+    mi: ["tarutaru", "taɾutaɾu"],  // Te Aka Māori Dictionary (maoridictionary.co.nz), tarutaru "tarutaru 1. (noun) grass, weeds, small vegetation … 'I saw the sheep and the goats being fed with good grass' (KO 15/3/1883:7)" https://maoridictionary.co.nz/search?keywords=tarutaru; IPA: Regular Māori spelling, r=ɾ as the row writes it (wakarere wakaɾeɾe)
   }
 };

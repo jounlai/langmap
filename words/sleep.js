@@ -2003,7 +2003,6 @@ WORDS.sleep = {
     gan_ja: ["睏觉", "kʰun˦˥ kau˦˥"],
     gan_fz: ["睏觉", "kʰun˦˨ kau˦˨"],
     hak_cn: ["睡目", "soi˥˧ muk˩"],
-    hak_tw: ["睡目", "soi˥˥ muk˥"],
     hak_hl: ["睡目", "ʃoi˧˧ muk˥"],
     yue_dg: ["瞓觉", "fɐn˦˦˧ kau˦˦˧"],
     yue_nn: ["瞓觉", "fɐn˧˧ kɛu˧˧"],

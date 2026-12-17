@@ -594,6 +594,14 @@ WORDS.sky = {
     kaw: "langic",
     xlu: "nebhos",
     pzh: "plain",
+    af: "himil",
+    cy: "plain",
+    fy: "plain",
+    gd: "plain",
+    tpi: "sky",
+    cv: "plain",
+    rm: "caelum",
+    hak_cn: "tian",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1158,5 +1166,13 @@ WORDS.sky = {
     kaw: ["ꦭꦔꦶꦠ꧀", "laŋit"],  // en.wiktionary Old Javanese 'laṅit' (kaikki dump) "laṅit noun | sky"; IPA: Regular Old Javanese spelling (ṅ = ŋ), in the row's plain phonemic style. The modern-looking Wiktionary IPA /ˈlɑːŋɪt̚/ was not used
     xlu: ["tappaš-", "ˈtapːas"],  // eDiAna (LMU Munich), lemma 1729 tappaš- / /tiPas-/; second source IE-CoR, Luvian 'sky' "eDiAna 1729: Cuneiform Luwian tappaš- 'sky, heaven'; Hieroglyphic Luwian /tiPas-/, ("CAELUM")ti-pa-sá 'sky', attested 64 times (Karkamiš, Amuq, Tell Ahmar...). IE-CoR: xlu sky | tappaš- | native ta-ap-pa-aš-ša (CL)" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=1729; IPA: Cuneiform spelling ta-ap-pa-aš-ša: the -pp- geminate is written as ː and š is read /s/. This follows the row's own transliteration style (wanatti- /ˈwanatːi/). The stem is cited with a hyphen as in the row's wanatti-.
     pzh: ["kawas", "kawas"],  // Austronesian Comparative Dictionary (ACD, Blust & Trussel), Pazeh form from Ferrell 1968 "Pazeh | kawas | year; sky, heaven | ferrell1968" https://acd.clld.org/; IPA: Plain Pazeh letters read one-to-one, as the row reads its unmarked cells (busubut /busubut/, padalak /padalak/).
+    af: ["hemel", "ˈɦiəməl"],  // en.wiktionary hemel (Afrikaans) "hemel … 1. sky 2. (religion) heaven" https://en.wiktionary.org/wiki/hemel; IPA: Wiktionary IPA /ˈɦiə̯məl/
+    cy: ["awyr", "ˈauɨr"],  // en.wiktionary awyr (Welsh) "awyr … air, sky" https://en.wiktionary.org/wiki/awyr; IPA: Wiktionary IPA /ˈau̯.ɨ̞r/ (North), written like the row (haul haɨl)
+    fy: ["loft", "loft"],  // en.wiktionary loft (West Frisian), ref. WFT 59655 "loft c (plural loften) 1. sky 2. group of clouds" https://en.wiktionary.org/wiki/loft; IPA: Wiktionary IPA /loft/
+    gd: ["speur / adhar", "s̪piəɾ / ˈaəɾ"],  // Am Faclair Beag: speur /sbiər/ '1 sky 2 heaven(s)'; adhar /a.ər/ '1 air 2 sky'; en.wiktionary adhar (sky, heaven) "speur /sbiər/ fir. 1 sky 2 heaven(s); adhar /a.ər/ fir. 1 air 2 sky" https://www.faclair.com/?txtSearch=speur; IPA: Am Faclair Beag phonemic forms (its b = unaspirated p), written in the row's Wiktionary-style IPA (sgòth s̪kɔː) [verifier: Both words are confirmed with a 'sky' sense in Am Faclair Beag. The syllable dot in the IPA is dropped because the row writes no dots (eilean ˈelan, bogha poə).]
+    tpi: ["skai", "skai"],  // en.wiktionary skai (Tok Pisin) "skai … heaven; the sky (from English sky)" https://en.wiktionary.org/wiki/skai; IPA: regular Tok Pisin spelling, as the row (san san, klaut klaut)
+    cv: ["тӳпе", "tyˈbe"],  // en.wiktionary тӳпе (Chuvash) "тӳпе … 1. top, peak … 6. sky, firmament (illustration: Тӳпе — The sky)" IPA: regular Chuvash rules the row already uses: stress on the last full vowel, voiceless stop voiced between vowels (упа uˈba, хура xuˈra)
+    rm: ["tschiel", "tʃie̯l"],  // en.wiktionary tschiel (Romansh) "tschiel m (Rumantsch Grischun, Sursilvan, Sutsilvan, Surmiran) heaven, sky; from Latin caelum" https://en.wiktionary.org/wiki/tschiel; IPA: IPA from the RG spelling, the row's convention (chaschiel tɕaˈʒie̯l, tschintg tʃiŋk)
+    hak_cn: ["天", "tʰiɛn˦"],  // en.wiktionary Module:dialect synonyms/zh/天空 (Meixian = 天); 天 zh-pron gd=tiên1 "["Meixian"] = { "天" }; zh-pron h=… gd=tiên1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/天空; IPA: Wiktionary Meixian romanisation tiên1 = /tʰi̯en⁴⁴/ (yinping 44), written with the row's tone letters [verifier: The Meixian 天 entry and the reading tiên1 are confirmed. The row already writes this character as tʰiɛn˦ in 天河 and 天弓, so the cell must match that, not tʰien˦˦.]
   }
 };

@@ -468,6 +468,21 @@ WORDS.rope = {
     kaw: "calis",
     vi_han: "sheng",
     orv: "uze",
+    sl: "plain",
+    ga: "plain",
+    lv: "plain",
+    nn: "plain",
+    fo: "raipaz",
+    ast: "plain",
+    fur: "chorda",
+    oc: "chorda",
+    wa: "chorda",
+    cv: "plain",
+    es_cr: "mecatl",
+    es_hn: "mecatl",
+    es_ni: "mecatl",
+    es_sv: "mecatl",
+    zh_wenyan_edu: "sheng",
   },
   family2: {
     es_mx: "chorda",
@@ -907,5 +922,20 @@ WORDS.rope = {
     kaw: ["ꦠꦭꦶ", "tali"],  // Zoetmulder, Old Javanese–English Dictionary (SEAlang OJED), entry tali 1909:6; also English Wiktionary kaw tali (< PMP *talih) "tali 1909:6 — rope, cord, string; bond, tie … tatali, tali-tali 1909:6.10 rope, band, girdle" http://sealang.net/ojed/; IPA: regular romanization to IPA; Javanese script by the row's convention (ꦮꦫꦶꦃ warih)
     vi_han: ["繩", "tʰaŋ˨˩"],  // English Wiktionary 繩, Vietnamese Hán-Nôm readings (vi-readings: thừng, thằng, xằng); 繩 'string; rope' "Vietnamese readings: thừng, thằng, xằng; Chinese definition: string; rope" https://en.wiktionary.org/wiki/%E7%B9%A9; IPA: Sino-Vietnamese reading thằng (huyền tone ˨˩, as in the row's 虹 hồng hoŋ͡m˨˩); th → tʰ as in 水 tʰwi
     orv: ["ужь", "ˈuʒĭ"],  // en.wiktionary Old East Slavic ѫжь (alternative form ужь), from Proto-Slavic *ǫžь 'rope' "===Alternative forms=== * {{alter|orv|ужь}} ... ====Noun==== # rope"; IPA: Wiktionary gives /ˈõʑɪ/ ~ /ˈuʑɪ/; written in the row's yer style, like мужь /ˈmuʒĭ/. The East Slavic spelling ужь was used rather than the OCS-style ѫжь
+    sl: ["vrv", "ʋərʋ"],  // SSKJ², fran.si "vŕv -í ž (ȓ) izdelek iz spletenih ali sesukanih rastlinskih vlaken, žic za povezovanje, privezovanje: vrv se je pretrgala ... dolga, močna vrv" https://fran.si/iskanje?View=1&Query=vrv; IPA: SSKJ ŕ/ȓ = long stressed syllabic r, read [əːr]; final v written ʋ as the row does (dolg /dɔːʋk/) [verifier: SSKJ² has 'vŕv -í ž (ȓ) izdelek iz spletenih ali sesukanih rastlinskih vlaken ... dolga, močna vrv', so the word is right. The IPA drops the length mark to matc]
+    ga: ["téad", "tʲeːd̪ˠ"],  // Ó Dónaill, Foclóir Gaeilge–Béarla (teanglann.ie); Wiktionary téad "téad, f. (gs. téide, npl. ~a, gpl. ~). 1. Rope. ~ a theannadh, a scaoileadh, to tighten, loosen, let out, a rope. Wiktionary: /tʲeːd̪ˠ/ (Connacht, Ulster)" https://www.teanglann.ie/en/fgb/t%C3%A9ad; IPA: Wiktionary Connacht/Ulster pronunciation, matching the row's IPA style
+    lv: ["virve", "ˈvirvɛ"],  // Tēzaurs.lv (from LLVV) "virve sieviešu dzimtes 5. deklinācijas lietvārds ... Samērā resns, parasti tekstilšķiedru, auklu, savijums. Virves vilkšana. Avoti: LLVV" https://tezaurs.lv/virve; IPA: regular Latvian spelling, initial stress; final e written ɛ as the row does (māte /ˈmaːtɛ/)
+    nn: ["tau", "tœʊ"],  // Nynorskordboka (ordbokene.no, article 77764) "tau n (tauet, tau, taua) — 'reip som er tjukkare enn line og snor, men tynnare …' (norr. tog)" https://ord.uib.no/nn/article/77764.json; IPA: regular Norwegian spelling: au = /æʉ/ [verifier: The article confirms tau, n (tauet, tau, taua), and the Wiktionary 'rope' table lists nn tau first. The row writes au as œʊ (aust /œʊst/), not æʉ, so the IPA is]
+    fo: ["reip", "ɹaiːp"],  // English Wiktionary reip (Faroese); Faroese in the 'rope' translation table (reip, tog) "reip (Faroese) noun: rope" https://en.wiktionary.org/wiki/reip; IPA: regular Faroese spelling: ei = /ai/, long before a single consonant; r written ɹ as the row does (eldur /ˈɛltʊɹ/)
+    ast: ["soga", "ˈsoɣa"],  // English Wiktionary soga (Asturian); Asturian in the 'rope' translation table (cuerda, soga) "soga (Asturian) noun: rope. IPA /ˈsoɣa/ [ˈso.ɣa]" https://en.wiktionary.org/wiki/soga; IPA: Wiktionary IPA, same style as the row (ˈaɣwa)
+    fur: ["cuarde", "ˈkwarde"],  // English Wiktionary cuarde (Friulian); Friulian in the 'rope' translation table "cuarde (Friulian) noun: rope" https://en.wiktionary.org/wiki/cuarde; IPA: regular Friulian spelling (cu = /kw/, penultimate stress, final e = /e/), as in the row's ˈaɡe
+    oc: ["còrda", "ˈkɔɾdɔ"],  // English Wiktionary 'rope' translation table (Occitan còrda) "rope — thick, strong string: Occitan: còrda" https://en.wiktionary.org/wiki/rope; IPA: regular Occitan spelling: ò = /ɔ/, unstressed final -a = /ɔ/ as in the row (aiga /ˈajɡɔ/) [verifier: The table lists còrda with a linked entry (t+). The row writes r before a consonant as ɾ (arbre /ˈaɾbɾe/, ors /uɾs/), so ˈkɔrdɔ becomes ˈkɔɾdɔ.]
+    wa: ["coide", "kwat"],  // English Wiktionary coide (Walloon) "coide (Walloon) noun: rope. IPA /kwat/" https://en.wiktionary.org/wiki/coide; IPA: Wiktionary IPA
+    cv: ["вӗрен", "ʋɘren"],  // English Wiktionary вӗрен (Chuvash) "вӗрен (Chuvash) noun: rope" IPA: regular Chuvash spelling in the row's style: в = ʋ (вӑрӑм /ʋərəm/), ӗ = ɘ (ӗҫ /ɘɕ/)
+    es_cr: ["mecate", "meˈkate"],  // English Wiktionary mecate (Spanish), with a Central America label "mecate m. (Central America, Mexico, Philippines, Venezuela) rope, cord. Borrowed from a Nahuan language; cf. Classical Nahuatl mecatl. IPA /meˈkate/" https://en.wiktionary.org/wiki/mecate; IPA: Wiktionary IPA. Note: the variety label is 'Central America' (I could not open DLE: it is behind Cloudflare)
+    es_hn: ["mecate", "meˈkate"],  // English Wiktionary mecate (Spanish), with a Central America label "mecate m. (Central America, Mexico, Philippines, Venezuela) rope, cord. IPA /meˈkate/" https://en.wiktionary.org/wiki/mecate; IPA: Wiktionary IPA; the regional label covers Honduras
+    es_ni: ["mecate", "meˈkate"],  // English Wiktionary mecate (Spanish), with a Central America label "mecate m. (Central America, Mexico, Philippines, Venezuela) rope, cord. IPA /meˈkate/" https://en.wiktionary.org/wiki/mecate; IPA: Wiktionary IPA; the regional label covers Nicaragua
+    es_sv: ["mecate", "meˈkate"],  // English Wiktionary mecate (Spanish), with a Central America label "mecate m. (Central America, Mexico, Philippines, Venezuela) rope, cord. IPA /meˈkate/" https://en.wiktionary.org/wiki/mecate; IPA: Wiktionary IPA; the regional label covers El Salvador
+    zh_wenyan_edu: ["繩", "sɪŋ˨˩"],  // 粵語審音配詞字庫 (CUHK); usage in 周易·繫辭下 「上古結繩而治」 "繩 s ing 4 ... 繩索, 準繩 ... 英譯: rope, string, cord; 《易·繫辭下》「上古結繩而治」" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%C3%B7; IPA: jyutping sing4 written in the row's style (星 sɪŋ˥; tone 4 ˨˩ as in 雲 wɐn˨˩)
   }
 };

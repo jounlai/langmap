@@ -550,6 +550,12 @@ WORDS.wing = {
     syc: "plain",
     pnb: "plain",
     niu: "kapakau",
+    el_kath: "plain",
+    pi: "paksa",
+    ojp: "yi",
+    arc: "kanap",
+    mwl: "ala",
+    dng: "chi",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1070,5 +1076,11 @@ WORDS.wing = {
     syc: ["ܓܦܐ", "ɡappaː"],  // SEDRA (Beth Mardutho) lexeme 617; en.wiktionary ܓܦܐ "SEDRA: ܓܦܐ noun, masc., emphatic sg., glosses 'pen., wing, wing, fin'; Wiktionary [ɡappɑ]: wing, feather; fin" https://sedra.bethmardutho.org/api/word/ܓܦܐ.json; IPA: SEDRA vocalisation (gappā) plus Wiktionary IPA, in the row's style (ܡܝܐ /majjaː/)
     pnb: ["پر", "pəɾ"],  // en.wiktionary ਪਰ (Punjabi), Shahmukhi پر "IPA /pəɾ/; pa-noun m sha=پر; # wing" https://en.wiktionary.org/wiki/ਪਰ; IPA: Wiktionary IPA /pəɾ/
     niu: ["tapakau", "tapakau"],  // POLLEX entry kapa-kau (Niue, Sperlich; McEwen) "Niue | Tapakau. Kapakau (Lws). | Wing (of any flying thing). Fin of a fish (McE)" https://pollex.org.nz/entry/kapa-kau/; IPA: Phonemic Niuean spelling
+    el_kath: ["πτέρυξ", "ˈpteriks"],  // en.wiktionary Ancient Greek πτέρυξ "# (usually in the plural) wing of a bird; Constantinopolitan IPA /ˈpte.riks/" https://en.wiktionary.org/wiki/πτέρυξ; IPA: Wiktionary modern (Constantinopolitan) reading
+    pi: ["पक्ख", "pakːʰa"],  // PTS Pali-English Dictionary p. 380 "Pakkha 1 [Ved. pakṣa] 1. side of the body, flank, wing, feathers … wing of a bird at S ii. 231" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=pakkha; IPA: regular Pali reading; geminate aspirate written kːʰ as in this row's चक्खु /tʃakːʰu/
+    ojp: ["翼", "tubasa"],  // en.wiktionary Old Japanese 翼 (Man'yōshū 10/2238) "tubasa つばさ # a wing (of a bird) — 天飛也鴈之翅乃覆羽之… amato2bu ya kari no2 tubasa no2 opopi1ba" https://en.wiktionary.org/wiki/翼; IPA: Old Japanese romanization from the cited Man'yōshū transcription, row style (midu, papa)
+    arc: ["כֶּנְפָּא", "kenpaː"],  // en.wiktionary Aramaic כנפא (etymology 1) "tr=kenpā; IPA /kɛnpɑʔ/ # side, edge # wing # lap, bosom" https://en.wiktionary.org/wiki/כנפא; IPA: Wiktionary IPA in row style; pointing follows the given transliteration
+    mwl: ["ala", "ˈalɐ"],  // pt.wiktionary ala (Mirandês section) "paroxítona a·la, f. # (Zoologia) asa # (Náutica) vela" https://pt.wiktionary.org/wiki/ala; IPA: orthographic reading with the row's rules (unstressed final a = ɐ); stress per source label
+    dng: ["цыбон", "tsʰɹ̩˨˦ pɑŋ˥˩"],  // en.wiktionary Chinese 翅膀, zh-pron Dungan line "(Dungan) Cyrillic and Wiktionary: цыбон (cɨbon, I-II)" https://en.wiktionary.org/wiki/翅膀; IPA: tones I=˨˦, II=˥˩; он = ɑŋ as in row фонзы /fɑŋ˨˦tsɹ̩˦/; цы = tsʰɹ̩
   }
 };

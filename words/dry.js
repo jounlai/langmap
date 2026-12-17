@@ -527,6 +527,14 @@ WORDS.dry = {
     la_late: "siccus",
     syc: "plain",
     hy_grab: "plain",
+    el_kath: "plain",
+    it_dan: "siccus",
+    es_sgl: "siccus",
+    fr_class: "siccus",
+    en_em: "drugiz",
+    vot: "kuiva",
+    fkv: "kuiva",
+    fit: "kuiva",
   },
   family2: {
     it: "plain",
@@ -1022,5 +1030,13 @@ WORDS.dry = {
     la_late: ["siccus", "ˈsekkos"],  // Lewis & Short siccus "siccus, a, um, adj. … dry … 'siccum et sine umore ullo solum,' Quint." https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=siccus; IPA: masculine nominative as row (bonus /ˈbɔnos/), final -us → -os per row [verifier: L&S confirms siccus 'dry'. The row writes short ĭ as e (cinis /ˈkines/, piscis /ˈpeskʲes/, viridis /ˈβeredes/), so sĭccus becomes /ˈsekkos/.]
     syc: ["ܝܒܝܫܐ", "jaβiːʃaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ybyš A "ybyš (yabbīš) adj. dry … Common … ܩܲܫܵܐ ܝܲܒܼܝܫܵܐ qašāˀ yabiyšāˀ : dry straw" https://cal.huc.edu/oneentry.php?lemma=yby%24%20A&cits=all; IPA: CAL Syriac vocalisation ܝܲܒܼܝܫܵܐ (rukkākhā on b), emphatic state as row (ܛܒܐ /tˤaːβaː/)
     hy_grab: ["չոր", "tʃʰoɾ"],  // Wiktionary 'չոր' (Old Armenian) "Adjective: dry — չոր հաց 'dry bread'; cognate with Greek ξηρός" https://en.wiktionary.org/wiki/չոր; IPA: regular Classical Armenian values չ=/tʃʰ/, ր=/ɾ/ (row: ջուր /dʒuɾ/)
+    el_kath: ["ξηρός", "ksiˈros"],  // el.wiktionary ξηρός "* {{ετ|λόγιο}} ξερός, κυρίως για επιστημονικούς όρους ή καθιερωμένες εκφράσεις" https://el.wiktionary.org/wiki/ξηρός; IPA: Row's modern reading rule (ξ=ks, η=i, final stress per the accent), as in λευκός /lefˈkos/, ἐρυθρός /eriˈθros/
+    it_dan: ["secco", "ˈsekko"],  // Dante, Divina Commedia (Gutenberg #1012) "secco vapor non surge più avante" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row writes geminates double (bocca /ˈbokka/); close e from Latin siccus
+    es_sgl: ["seco", "ˈseko"],  // Cervantes, Don Quijote I.1 (Gutenberg #2000) "complexión recia, seco de carnes, enjuto de rostro" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular row orthography (boca-type /k/)
+    fr_class: ["sec", "sɛk"],  // La Fontaine, Fables (Gutenberg #56327) "Enfin du sec et du mouillé, / Mettra la mer à sec, et tous ses habitants." https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row's open ɛ before a pronounced consonant (est /ɛst/, mer /mɛr/)
+    en_em: ["drie", "drəi"],  // KJB 1611 original spelling, Gen 1:10 "And God called the drie land, Earth" https://freely-given.org/OBD/KJB-1611/byC/GEN_C1.htm; IPA: Row's əi for ME ī (white /ʍəit/, right /rəit/)
+    vot: ["kuiva", "ˈkuiva"],  // Vadja keele sõnaraamat (EKI) "kuiva … 1. kuiv | vn сухой … Lu kuiva leipä suu reviʙ" https://eki.ee/dict/vadja/index.cgi?Q=kuiva&F=M; IPA: Row orthography (vesi /ˈvesi/), initial stress
+    fkv: ["kuiva", "ˈkuiʋɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup tørr "tørr (adj.) (adj.) kuiva Huden er tørr. Iho oon kuiva." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=tørr; IPA: Row orthography (ɑ for a, ʋ for v as in valkkee /ˈʋɑlkːeː/)
+    fit: ["kuiva", "ˈkuiʋɑ"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup torr "torr (A) 1. (A) kuiva … upp på torra land kuivale maale" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=torr; IPA: Row orthography (ɑ, ʋ as in valkea /ˈʋɑlkeɑ/)
   }
 };

@@ -629,6 +629,13 @@ WORDS.liver = {
     ar_jo: "kabid",
     ar_ps: "kabid",
     io: "yekwr",
+    ohu: "meksa",
+    el_kath: "yekwr",
+    fr_class: "ficatum",
+    en_em: "libro",
+    ja_chu: "gan",
+    ja_kanbun: "gan",
+    pi: "yakrt",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1232,5 +1239,12 @@ WORDS.liver = {
     ar_jo: ["كبد", "kibd"],  // en.wiktionary كبد, South Levantine Arabic "ajp-IPA kibd [ˈkɪ.b(ɪ)d]; Noun: liver (organ)" https://en.wiktionary.org/wiki/كبد; IPA: Wiktionary ajp IPA, written with the row's i
     ar_ps: ["كبد", "kibd"],  // en.wiktionary كبد, South Levantine Arabic "ajp-IPA kibd [ˈkɪ.b(ɪ)d]; Noun: liver (organ)" https://en.wiktionary.org/wiki/كبد; IPA: Wiktionary ajp IPA
     io: ["hepato", "heˈpato"],  // io.wiktionary hepato "hepato — Kompundi: moruohepato ∿ hepatomorbo" https://io.wiktionary.org/wiki/hepato; IPA: Regular Ido spelling, penultimate stress (row: matro /ˈmatro/)
+    ohu: ["máj", "maːj"],  // Új magyar etimológiai szótár (ÚESz, uesz.nytud.hu), entry máj "máj A: 1405 k. maÿ (SchlSzj. 427.) ... J: 1. 1405 k. 'a felszívódott tápanyagokat átalakító és az epét kiválasztó szerv | Leber' ... Örökség az uráli korból" https://uesz.nytud.hu/files/uesz-M.pdf; IPA: Hungarian orthography read as the row does (á=aː, j=j); Schlägl Glossary c.1405 attests maÿ
+    el_kath: ["ἧπαρ", "ˈipar"],  // el.wiktionary ἧπαρ / ήπαρ (λόγιο) "ἧπαρ (ανατομία): ήπαρ, συκώτι; modern ήπαρ tagged λόγιο" https://el.wiktionary.org/wiki/ἧπαρ; IPA: Row's modern-reading rule (η = i, rough breathing silent, as in ἥλιος /ˈilios/)
+    fr_class: ["foye", "fwɛ"],  // Dictionnaire de l'Académie française 1694 (ARTFL) "FOYE. s. m. Une des parties nobles de l'animal, située au dessus du diaphragme, du costé droit." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row's rule oi/oy = /wɛ/ (oiseau /wɛzo/, poisson /pwɛsɔ̃/)
+    en_em: ["liver", "ˈlɪvər"],  // King James Bible 1611, Exodus 29:13 "and the caul that is above the liver, and the two kidneys" https://bible-api.com/exodus+29:13?translation=kjv; IPA: Row rule: short i = /ɪ/ (milk /mɪlk/), final -er = /ər/ (mother /ˈmʊðər/)
+    ja_chu: ["肝", "kimo"],  // en.wiktionary 肝 (きも) "the liver; from Old Japanese, first attested in the Kojiki (712) as 岐毛" https://en.wiktionary.org/wiki/肝; IPA: Stable form from Old Japanese to modern; the Heian and Old Japanese rows also have /kimo/
+    ja_kanbun: ["肝", "kimo"],  // en.wiktionary 肝 (きも) "the liver ... kun reading 訓岐毛" https://en.wiktionary.org/wiki/肝; IPA: Row's modern kun-reading rule
+    pi: ["यकन", "jakana"],  // en.wiktionary yakana (Pali; Devanagari यकन) "yakana n: liver; Inherited from Sanskrit यकृत् (yakṛt)" https://en.wiktionary.org/wiki/yakana; IPA: Row's regular Pali reading (y = j, as in हदय /hadaja/)
   }
 };

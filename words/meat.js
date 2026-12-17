@@ -665,6 +665,15 @@ WORDS.meat = {
     quz: "plain",
     tum: "nyama",
     cbk: "caro",
+    xpr: "plain",
+    ie: "caro",
+    fr_class: "vivenda",
+    it_dan: "caro",
+    es_sgl: "caro",
+    de_lut: "flaiski",
+    en_em: "flaiski",
+    el_kath: "plain",
+    ojp: "plain",
   },
   family2: {
     tl: "caro",
@@ -1310,5 +1319,14 @@ WORDS.meat = {
     quz: ["aycha", "ˈajtʃa"],  // en.wiktionary aycha (Quechua) + en meat translations (Cusco Quechua: aycha) "# meat, flesh # body"; IPA: Regular Southern Quechua orthography, penultimate stress as row's ˈmikʰuj
     tum: ["nyama", "ɲama"],  // en.wiktionary meat translations (Tumbuka: nyama) "Tumbuka: {{t|tum|nyama}}"; IPA: Regular orthography ny = ɲ
     cbk: ["carne", "ˈkaɾne"],  // en.wiktionary carne (Chavacano, cbk-IPA) "cbk-noun # meat"; IPA: cbk-IPA default (penultimate stress)
+    xpr: ["pid", "pid"],  // IE-CoR (iecor.clld.org), Parthian, meaning 'meat' (local CLDF dump forms.csv) "Parthian | meat | Form: pid | native script: pyd | phon_form: pɪd | Phonemic: pid | Comment: "flesh, meat"" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription /pid/ (short i, as given); the row writes IPA without stress for monosyllables
+    ie: ["carne", "ˈkarne"],  // en.wiktionary Appendix:Interlingue Swadesh list "63 | meat (as in flesh) | carne" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Regular spelling; stress on vowel before last consonant (row monte ˈmonte)
+    fr_class: ["viande", "vjɑ̃d"],  // Dictionnaire de l'Académie française, 1694 (ARTFL) "Viande. s. f. La chair des animaux terrestres, & des oiseaux dont on se nourrit. Le mouton est une bonne viande." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: an = ɑ̃ as in row vent vɑ̃, serpent sɛrpɑ̃; final -e mute
+    it_dan: ["carne", "ˈkarne"],  // Dante, Divina Commedia, Inferno VI/IX (Project Gutenberg #1000) "ripiglierà sua carne e sua figura; Di poco era di me la carne nuda" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography; meat/flesh one word
+    es_sgl: ["carne", "ˈkaɾne"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "fueron verdaderamente damas de carne y hueso" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular orthography; meat/flesh one word
+    de_lut: ["Fleisch", "flaɪʃ"],  // Luther Bible 1545, 2. Mose 16:8 and 1. Mose 9:4 "Der HERR wird euch am abend Fleisch zu essen geben; ALleine esset das Fleisch nicht / das noch lebt in seinem Blut" https://www.bibel-online.net/buch/luther_1545_letzte_hand/2_mose/16/; IPA: ei = aɪ as row Stein ʃtaɪn
+    en_em: ["flesh", "flɛʃ"],  // King James Bible 1611, Exodus 16:8 (Project Gutenberg #10) "when the LORD shall give you in the evening flesh to eat" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row convention short e = ɛ (head hɛd); in this period 'meat' still meant food in general, 'flesh' the animal food
+    el_kath: ["κρέας", "ˈkreas"],  // LSJ via Logeion "κρέας, τό, Dor. κρῆς … gen. κρεῶν Od. 15.98" https://logeion.uchicago.edu/κρέας; IPA: Modern reading
+    ojp: ["宍", "sisi"],  // Gakken Zen'yaku Kogo Jiten (Weblio古語辞典) しし【肉・宍】; Man'yōshū 16.3885 "しし 【肉・宍】 名詞 にく。; MYS 3885: 吾が肉(しし)は 御膾(みなます)栄やし" https://kobun.weblio.jp/content/しし; IPA: Kana reading しし, OJ s as in row samples
   }
 };

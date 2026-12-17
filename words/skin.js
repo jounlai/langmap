@@ -571,6 +571,11 @@ WORDS.skin = {
     sga: "plain",
     tsg: "plain",
     mrw: "plain",
+    pi: "tvac",
+    el_kath: "plain",
+    ojp: "plain",
+    ja_chu: "plain",
+    it_dan: "pel",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1107,5 +1112,10 @@ WORDS.skin = {
     sga: ["cnes", "ˈkʲnʲes"],  // en.wiktionary via kaikki.org (Old Irish); eDIL s.v. cnes "cnes /ˈkʲnʲes/ — skin, surface; body, flesh"; IPA: dictionary IPA (reconstructed Old Irish phonology as in row)
     tsg: ["pais", "paˈʔis"],  // en.wiktionary via kaikki.org (Tausug) "pais /paʔis/ [paˈʔis] — skin; rind"; IPA: dictionary IPA
     mrw: ["panit", "panit"],  // en.wiktionary via kaikki.org (Maranao) "panit — skin"; IPA: regular Maranao orthography as in row apoy /apoj/
+    pi: ["तच", "tatʃa"],  // PTS Pali-English Dictionary (DSAL), s.v. Taca "Taca (& taco nt.) [Vedic tvak] 1. bark. - 2. skin, hide ... kesā lomā nakhā dantā, taco (hair of head, other hair, nails, teeth, skin or epidermis)" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=taca; IPA: Regular Pali transliteration (c = tʃ as in the row's चीनरट्ठ tʃiːnaraʈːʰa); stem form. One word for skin and bark, which the brief allows
+    el_kath: ["δέρμα", "ˈðerma"],  // el.wiktionary δέρμα (with an 1892 katharevousa quote from Estia) "το εξωτερικό στρώμα του σώματος …; Εστία 1892: «ὑποδηματάκια ἀπό λεπτότατον δέρμα»" https://el.wiktionary.org/wiki/δέρμα; IPA: el.wiktionary IPA ˈðeɾ.ma
+    ojp: ["肌", "pada"],  // 精選版 日本国語大辞典 (kotobank) はだ【肌・膚】①; Wiktionary 肌 /pada/ → /ɸada/ → /hada/ "「赤らひく秦 (はだ) も触れずて寝たれども心を異には我が思はなくに」(万葉集 11・2399)" https://kotobank.jp/word/肌; IPA: OJ initial p for later h, as in the row (骨 pone, 腹 para); Wiktionary gives /pada/
+    ja_chu: ["肌", "ɸada"],  // 精選版 日本国語大辞典 (kotobank) はだ【肌・膚】①; Wiktionary 肌 /pada/ → /ɸada/ → /hada/ "① 人などの皮膚。はだえ。〔十巻本 和名抄 934頃〕; Wiktionary: /pada/ → /ɸada/ → /hada/" https://kotobank.jp/word/肌; IPA: Middle Japanese ɸ for h, as in the row (骨 ɸone, 花 ɸana); stage /ɸada/ stated by Wiktionary
+    it_dan: ["pelle", "ˈpɛlle"],  // Dante, Inferno XXXIV 59–60 (it.wikisource) "che talvolta la schiena rimanea de la pelle tutta brulla" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXIV; IPA: Regular Italian spelling; open ɛ of pelle (Latin pellem), geminate kept as the row
   }
 };

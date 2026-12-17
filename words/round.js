@@ -408,6 +408,11 @@ WORDS.round = {
     quy: "plain",
     tsg: "plain",
     tyv: "plain",
+    bzg: "plain",
+    hbo: "plain",
+    ja_kanbun: "plain",
+    szl: "kroglu",
+    it_dan: "rotundus",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -775,5 +780,10 @@ WORDS.round = {
     quy: ["muyu", "muju"],  // en.wiktionary muyu (Quechua), via kaikki.org "muyu (adj) — round" https://en.wiktionary.org/wiki/muyu; IPA: regular orthography, in the row's unstressed style
     tsg: ["tibulung", "tibuˈluŋ"],  // en.wiktionary tibulung (Tausug), via kaikki.org "tibulung (adj) — circular; round; spherical. IPA /tibuluŋ/ [t̪ɪ.βʊˈluŋ]" https://en.wiktionary.org/wiki/tibulung; IPA: dictionary IPA with the stress shown in its phonetic form (row style: marayaw /maraˈjaw/)
     tyv: ["тырыкы", "tʰɯrɯˈqɯ"],  // en.wiktionary тырыкы (Tuvan); en 'round' translation table (also борбак) "тырыкы (adj) — circular, round. IPA /tʰɯ.rɯˈqɯ/" IPA: dictionary IPA
+    bzg: ["maromorromo", "maromorːomo"],  // Happart, Favorlang vocabulary (1650), tr. Medhurst, in Campbell 1896 (archive.org cu31924026424675) "maromorromo, round, neut. ; fr. rummomorromo, mi, ma, rommorromo, roundness" https://archive.org/details/cu31924026424675; IPA: Row orthography: rr = /rː/ (tarran /tarːan/); a ma- stative adjective like the row's makakas, mabukkas. (The source also has mokarini 'round like a ball, also to roll', which is narrower, so I left it out.)
+    hbo: ["עגל", "ʕɔːˈɡoːl"],  // Brown-Driver-Briggs via biblehub Strong's H5696 "עָגֹל, עָגוֺל adjective round; — absolute עָגֹל 1 Kings 7:23" https://biblehub.com/hebrew/5696.htm; IPA: Tiberian vocalization עָגֹל in the row's style (גדול /ɡɔːˈðoːl/)
+    ja_kanbun: ["円かなり", "madokanaɾi"],  // 精選版 日本国語大辞典「円か」(kotobank) "まど‐か【円か】〘形容動詞ナリ活用〙( 古くは「まとか」) ① まるいさま。[初出の実例]「方言には筐の員(マトカ)なるを筥と曰ふ」(蘇悉地羯羅経略疏寛平八年点（896）)" https://kotobank.jp/word/円か; IPA: ナリ form like the row's 新たなり /aɾatanaɾi/, in modern pronunciation; attested as a kundoku 訓点 reading
+    szl: ["ôkrōngły", "wɔˈkroŋɡwɪ"],  // en.wiktionary ôkrōngły (Silesian) "# round; syn: kolity; IPA /wɔˈkroŋ.ɡwɪ/" https://en.wiktionary.org/wiki/ôkrōngły; IPA: Wiktionary IPA, generated from the spelling
+    it_dan: ["tondo", "ˈtondo"],  // Dante, Inferno XXXIV 138, it.wikisource "che porta ’l ciel, per un pertugio tondo." https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXIV; IPA: regular Italian spelling
   }
 };

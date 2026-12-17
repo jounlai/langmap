@@ -761,6 +761,8 @@ WORDS.saturday = {
     mkz: "sabbath",
     alq: "unknown",
     tpn: "sabbath",
+    oar: "sabbath",
+    myz: "sabbath",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1464,5 +1466,7 @@ WORDS.saturday = {
     mkz: ["watu-sabadu", "watu sabadu"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     alq: ["mànì-gìjigad", "maːniːɡiːʒiɡad"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     tpn: ["sabaru", "saβaˈɾu"],  // en.wiktionary sabaru (Old Tupi), via kaikki.org Old Tupi extract "sabaru [sa.β̞aˈɾu] — Saturday. Borrowed from Portuguese sábado" https://en.wiktionary.org/wiki/sabaru; IPA: Wiktionary transcription [sa.β̞aˈɾu] written as β, as in the row's oby oˈβɨ
+    oar: ["שבה", "ʃabbaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma šbh, šbtˀ N "šbh, šbtˀ (šabbā [šubbā], šabbəṯā) n.f. sabbath; week. 1 sabbath, Common Aramaic ... TAD D7.16 2 ערקי אלפא מחר בשבה : meet the boat tomorrow on the sabbath" https://cal.huc.edu/oneentry.php?lemma=%24bh%20N&cits=all; IPA: CAL vocalises the absolute as šabbā. This is the Official Aramaic spelling שבה in an Elephantine ostracon (TAD), the same kind of evidence the row already uses (פרי, יקיר, בעל from TAD). š→ʃ.
+    myz: ["ࡔࡀࡐࡕࡀ", "ʃapta"],  // Comprehensive Aramaic Lexicon (CAL), lemma šbh, šbtˀ N, Mandaic citation (Rahmi 149.173:12) "Rahmi 149.173:12 bšapta abda ˁbidata ubhabšaba naṭra ˁda : she does her chores on the Sabbath, and on Sunday stays her hand" https://cal.huc.edu/oneentry.php?lemma=%24bh%20N&cits=all; IPA: CAL gives the Mandaic transliteration šapta, which sits next to habšaba 'Sunday' as a day name. It is written letter by letter in Mandaic script, š-a-p-t-a = ࡔࡀࡐࡕࡀ, the way the row writes tirba ࡕࡉࡓࡁࡀ and akal ࡀࡊࡀࡋ. š→ʃ as in the row's ʃta.
   },
 };

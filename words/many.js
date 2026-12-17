@@ -461,6 +461,14 @@ WORDS.many = {
     ar_ma: "plain",
     tzo: "plain",
     goh: "managaz",
+    xlu: "plain",
+    pi: "bahu",
+    hbo: "plain",
+    el_kath: "polhus",
+    ie: "multus",
+    ojp: "opo",
+    ja_kanbun: "opo",
+    it_dan: "multus",
   },
   family2: {
     yi: "polhus",
@@ -894,5 +902,13 @@ WORDS.many = {
     ar_ma: ["بزاف", "bizzaːf"],  // en.wiktionary بزاف (Moroccan Arabic), alt. spelling of بالزاف "{{ary-adv|tr=bizzāf}}" https://en.wiktionary.org/wiki/بزاف; IPA: source transliteration bizzāf, with long vowels written ː as in the row's كبير kbiːr
     tzo: ["ep", "ʔep"],  // en.wiktionary ep (Tzotzil), citing Laughlin 1975 (ˀep); IPA /ʔɛpʰ/ "IPA /ʔɛpʰ/; Adjective: many" https://en.wiktionary.org/wiki/ep; IPA: IPA given in the source [verifier: en.wiktionary ep (Tzotzil, Laughlin 1975): 'many', confirmed. The row writes word-initial ʔ (u ʔu, ikʼ ʔikʼ) but uses plain e and never marks final aspiration (]
     goh: ["manag", "ˈmanaɡ"],  // en.wiktionary manag (Old High German), alt. manac; cf. Köbler, Althochdeutsches Wörterbuch "From Proto-West Germanic *manag. Determiner: many" https://en.wiktionary.org/wiki/manag; IPA: normalized OHG reading in the row's style (muoter /ˈmuotɛr/)
+    xlu: ["miyant(i)-", "ˈmijant"],  // eDiAna dictionary entry 1625 (Hieroglyphic Luwian /miyant(i)-/, mi-ia-ti- 'many') "/miyant(i)-/, mi-ia-ti- ; meaning 'many'; acc.pl. /miyantinzi/ mi-ia-ti-zi (KARATEPE 1 Hu.), mì-ia-tí-zi4 (KARATEPE 1 Ho.)" https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/1625; IPA: eDiAna phonemic form /miyant(i)-/ (y = /j/); written as a stem with a hyphen and initial stress, like the row's ārrai(ya)- and tanima/i-. Hieroglyphic signs not composed: transliteration kept, as for other Latin stems in the row [verifier: Checked in eDiAna 1625: /miyant(i)-/ 'many', acc. pl. /miyantinzi/ in KARATEPE 1, which translates Phoenician 'multitude of years'. The word is confirmed. The I]
+    pi: ["बहु", "bahu"],  // PTS Pali-English Dictionary (DSAL), s.v. Bahu "Bahu (adj.) [Vedic bahu ...] much, many, large, abundant; plenty" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=bahu; IPA: Regular Pali transliteration, stem form as in the row (उदक udaka)
+    hbo: ["רב", "rav"],  // Hebrew Bible, Numbers 21:6 עַם־רָב 'many people' and Isaiah 2:3 עַמִּים רַבִּים (Sefaria, Masoretic text); lemma רַב (BDB) "וְהָלְכוּ עַמִּים רַבִּים — 'and many peoples shall go'" https://www.sefaria.org/Isaiah.2.3; IPA: Tiberian vocalization רַבִּים read in the row's style (gemination, long iː as in צִפּוֹר sˤipˈpoːr) [verifier: The word is confirmed, but the brief asks for many in the form the row uses for big, which is the masculine singular lemma (גדול ɡɔːˈðoːl). So the cell takes th]
+    el_kath: ["πολύς", "poˈlis"],  // el.wiktionary πολύς (Modern Greek section, IPA poˈlis; inherited from Ancient Greek πολύς) "πολλοί: πληθυντικός του πολύς; πολύς < κληρονομημένο αρχαία ελληνική πολύς" https://el.wiktionary.org/wiki/πολύς; IPA: Modern reading of the spelling, as the row does (πολύς poˈlis in el.wiktionary; -οί = i) [verifier: The brief asks for the form the row uses for adjectives, which is the masculine singular lemma (μέλας, νέος, κίτρινος). The el_grc and el_koi rows also give πολ]
+    ie: ["mult", "mult"],  // ie.wiktionary 'many' "many — mult, mani" https://ie.wiktionary.org/wiki/many; IPA: Monosyllable, spelling read letter by letter as the row does (cat kat, blu blu)
+    ojp: ["多し", "oposi"],  // 精選版 日本国語大辞典 (kotobank) おお・い【多】 (文語形 おほ・し) "「思ひわぶれて寝る夜しそ於保伎 (オホキ)」(万葉集 15・3759)" https://kotobank.jp/word/多い; IPA: Man'yōgana 於保伎 = o-po-ki; adjective citation in -si as the row (黒し kurosi); OJ p for later h
+    ja_kanbun: ["多し", "oːɕi"],  // 精選版 日本国語大辞典 (kotobank) おお・い【多】 文語形 おほ・し "[文語形] おほ・し 〘形容詞ク活用〙 数量が大である。たくさんである。" https://kotobank.jp/word/多い; IPA: Classical adjective in -し read in modern pronunciation as the row does (黒し kɯɾoɕi, 青し aoɕi); おほ = oː
+    it_dan: ["molto", "ˈmolto"],  // Dante, Inferno I 100 (it.wikisource) "Molti son li animali a cui s'ammoglia" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I; IPA: Regular Italian spelling; masculine singular citation as the it row (molto ˈmolto)
   }
 };

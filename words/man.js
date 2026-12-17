@@ -647,6 +647,16 @@ WORDS.man = {
     gag: "erkek",
     ks: "mard",
     jam: "mann",
+    xpg: "aner",
+    el_kath: "aner",
+    ja_chu: "wotoko",
+    ojp: "wotoko",
+    it_dan: "homo",
+    es_sgl: "homo",
+    fr_class: "homo",
+    en_em: "mann",
+    fkv: "mees",
+    fit: "mees",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1269,5 +1279,15 @@ WORDS.man = {
     gag: ["erkek", "jerˈcec"],  // en.wiktionary via kaikki.org (Gagauz) "erkek /jerˈcec/ — (noun) man; (adj) male"; IPA: dictionary IPA
     ks: ["مَرٕد", "marɨd"],  // en.wiktionary via kaikki.org (Kashmiri) "مَرٕد [marɨd] — man"; IPA: dictionary IPA
     jam: ["man", "man"],  // en.wiktionary via kaikki.org (Jamaican Creole) "man /man/ — man (adult male human)"; IPA: dictionary IPA
+    xpg: ["anar", "ˈanar"],  // English Wiktionary 'αναρ' (Phrygian), citing Orel 1997: 413 and Obrador-Cursach 2020: 176, 527 (inscription W-21) "αναρ — Phrygian noun, nominative singular, m. man, husband. From PIE *h₂nḗr ... 'ξευνη ταν ειξα ... ιοι αναρ δορυκα[νος]' — 'For Xeune, her husband Dorykanos (has placed)...'" https://en.wiktionary.org/wiki/αναρ; IPA: The row writes Phrygian in Latin transliteration even for Greek-alphabet Neo-Phrygian forms (bread = bekos from βεκος), so αναρ → anar. IPA read letter for letter, with initial stress as in the row's two-syllable cells (ˈbedu, ˈmatar, ˈbekos).
+    el_kath: ["ἀνήρ", "aˈnir"],  // el.wiktionary ἀνήρ "{{ΔΦΑ|grc-koi|aˈniɾ}} κοινή προφορά; Ἀτρεΐδης τε ἄναξ ἀνδρῶν" https://el.wiktionary.org/wiki/ἀνήρ; IPA: Koine IPA aˈniɾ with r, the same as the row's husband cell ἀνήρ /aˈnir/ (man/husband polysemy)
+    ja_chu: ["男", "wotoko"],  // 精選版 日本国語大辞典 / デジタル大辞泉 (kotobank) をとこ【男】 "おと‐こ〔をと‐〕【男】… 11 元服した男子。「汝七歳にならば―になして」〈平家・二〉" https://kotobank.jp/word/男; IPA: Historical kana をとこ; the row keeps を as wo (夫 /wotto/, 叔父 /wodʑi/)
+    ojp: ["乎等古", "wotəko"],  // 精選版 日本国語大辞典 (kotobank) をとこ, citing Man'yōshū 20.4317 "「秋野には今こそ行かめもののふの乎等古 (ヲトコ) 女 (をみな) の花にほひ見に」(万葉集 二〇・四三一七)" https://kotobank.jp/word/男; IPA: Man'yōgana 乎=wo, 等=tö (乙類, row writes ə as in 人 /pitə/), 古=ko (甲類)
+    it_dan: ["omo", "ˈɔmo"],  // Dante, Divina Commedia (Gutenberg #1012), Inf. I "Rispuosemi: «Non omo, omo già fui," https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Undiphthongized form that the row prefers (foco /ˈfɔko/, novo /ˈnɔvo/); omo 22× vs uomo 5× in the poem
+    es_sgl: ["hombre", "ˈombɾe"],  // Cervantes, Don Quijote (Gutenberg #2000) "hombre erudito en letras humanas y cosmógrafo" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row pattern nombre /ˈnombɾe/; h from Latin h is silent (hermano /eɾˈmano/)
+    fr_class: ["homme", "ɔm"],  // La Fontaine, Fables (Gutenberg #56327), preface "ne rend pas l'homme meilleur, à quoi bon s'y attacher? Il falloit" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Row drops final e in most cells (femme /fam/, langue /lɑ̃ɡ/)
+    en_em: ["man", "man"],  // KJB 1611 original spelling, Gen 2:23–24 "she shalbe called woman, because shee was taken out of man. Therefore shall a man leaue his father" https://freely-given.org/OBD/KJB-1611/byC/GEN_C2.htm; IPA: Row's short a (hand /hand/, cat /kat/)
+    fkv: ["mies", "mies"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup mann "mann (subst.) 1. (subst.) mies 2. (subst.) äijä" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=mann; IPA: Row orthography, initial stress [verifier: Nettidigisanat 'mann' gives '1. mies' (confirmed). The row writes this word without a stress mark, as a monosyllable (husband cell fkv mies /mies/; also luu /lu]
+    fit: ["mies", "mies"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup man "man (N) (N) mies, (N) miesihminen, (N) miehenpuoli … när jag var en ung man ko olin nuorena miehenä" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=man; IPA: Row orthography [verifier: Nettidigisanat 'man' gives 'mies, miesihminen' (confirmed). The row's husband cell is fit mies /mies/ with no stress mark (as also in luu /luː/, voi /ʋoi/), so ]
   }
 };

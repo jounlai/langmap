@@ -648,6 +648,11 @@ WORDS.smoke = {
     ar_ma: "plain",
     tet: "plain",
     cbk: "dhuhmos",
+    ohu: "plain",
+    ie: "dhuhmos",
+    el_kath: "plain",
+    it_dan: "dhuhmos",
+    ja_kanbun: "yan",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1263,5 +1268,10 @@ WORDS.smoke = {
     ar_ma: ["دخان", "duxxaːn"],  // en.wiktionary Module:Swadesh/data/ary item 166 "m[166] دخان tr duḵḵān ipa /dux.xaːn/"; IPA: Swadesh list IPA [verifier: Word confirmed: ary m[166] دخان duḵḵān. The source gives /dux.xaːn/ with no stress mark; the draft added ˈ, which no source states]
     tet: ["ahi-suar", "ahi suar"],  // en.wiktionary ahi-suar (Tetum) "# smoke"; IPA: Regular Tetum orthography (ahi = row's fire /ahi)
     cbk: ["humo", "ˈumo"],  // en.wiktionary humo (Chavacano) "cbk-IPA ʔúmo # smoke"; IPA: Wiktionary cbk-IPA; initial glottal stop left unwritten as in row's agua ˈaɡwa
+    ohu: ["füst", "fyʃt"],  // Új magyar etimológiai szótár (ÚESz), entry füst "füst A: ... 1395 k. feſteleu [sz.] (BesztSzj. 517.); 1416 u. fu̇ſt (BécsiK. 199) ... 2. 1395 k. 'égéstermékek levegőbe illanó tömege | Rauch' (BesztSzj. 517.)" https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Hungarian orthography as used in row (ü=y, s=ʃ); attested in Besztercei szójegyzék c.1395 and Vienna Codex
+    ie: ["fum", "fum"],  // Haas English–Occidental dictionary (ie.wiktionary appendix s) "SMOKE -- n. fum. vapore; v. fumar" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_s; IPA: Interlingue spelling is phonemic, and a one-syllable word takes no stress mark (cf. vent /vent/)
+    el_kath: ["καπνός", "kaˈpnos"],  // English Wiktionary, Greek καπνός "καπνός … inherited from Ancient Greek καπνός (smoke); IPA /kaˈpnos/" https://en.wiktionary.org/wiki/καπνός; IPA: Dictionary IPA
+    it_dan: ["fummo", "ˈfummo"],  // Dante, Inferno IX 75 and VII 123 (it.wikisource) "per indi ove quel fummo è più acerbo … portando dentro accidïoso fummo" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_IX; IPA: Spelled geminate -mm-, read as written (row writes geminates: ˈakkwa, ˈtɛrra)
+    ja_kanbun: ["煙", "kebɯɾi"],  // 学研全訳古語辞典 (Weblio古語辞典) 煙 "けぶり【煙・烟】名詞 ① けむり。出典 方丈記「あるいはけぶりにむせびて倒れ伏し」◆「けむり」の古い形。" https://kobun.weblio.jp/content/煙; IPA: Kana reading けぶり in the row's IPA (ɯ, ɾ)
   }
 };

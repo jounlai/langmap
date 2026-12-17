@@ -506,6 +506,12 @@ WORDS.nail = {
     fro: "unguis",
     sco: "naglaz",
     co: "unguis",
+    gmy: "noghs",
+    xpr: "naxs",
+    szl: "plain",
+    de_lut: "naglaz",
+    ja_chu: "plain",
+    ltg: "noghs",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -981,5 +987,11 @@ WORDS.nail = {
     fro: ["ungle", "ˈunɡlə"],  // fr.wiktionary 'ungle' (ancien français); en.wiktionary 'ungle' (Old French) "ungle (fro) — (anatomie) Ongle. 'Ne nis ses ungles recoper' (Partonopeus de Blois, 1175-1200); en.wikt: nail (finger or toenail), alt. form ongle" https://fr.wiktionary.org/wiki/ungle; IPA: Row writes closed o/u before nasal as /u/ (montaigne /munˈtaɲə/); final -e /ə/
     sco: ["nail", "nel"],  // Dictionaries of the Scots Language, SND 'NAIL' "NAIL, noun; verb. Also † neal. Scots form and usages: I. n. 1. As in English" https://dsl.ac.uk/entry/snd/nail; IPA: SND gives no pronunciation; reading follows the row's ai = /e/ rule (rain /ren/, stane /sten/) and the old spelling neal
     co: ["unghja", "ˈunɟa"],  // fr.wiktionary 'unghja' (corse) "unghja {{pron|ˈun.dja|co}} f. — Ongle. Synonymes: ugna" https://fr.wiktionary.org/wiki/unghja; IPA: fr.wikt ˈun.dja; the row writes ghj as /ɟ/ (manghjà /manˈɟa/)
+    gmy: ["𐀃𐀝", "onukʰs"],  // IE-CoR (Indo-European Cognate Relationships), Greek: Mycenaean, meaning 'nail', lexeme 173-49-1 (CLDF lexibank/iecor forms.csv) "173-49-1 | o-nu | phonemic ónukʰs | native 𐀃𐀝 | 'N.sg.m.(?) in KN Od 681.a. See DMic. for the full range of attestations.' (also listed under 'claw')" https://iecor.clld.org/values/173-49-1; IPA: IE-CoR phonemic ónukʰs with the accent dropped, as the row writes no accents (hudɔːr, maːtɛːr, pantes). Verifier: the Knossos context may refer to onyx-type decoration, but IE-CoR counts it under nail/claw. Ancient Greek ὄνυξ is the same word.
+    xpr: ["nāxun", "naːxun"],  // IE-CoR, Parthian, meaning 'nail', lexeme 179-49-1 "179-49-1 | nāxun | phonemic naːxun | segments n aː x u n | native nʾxwn" https://iecor.clld.org/values/179-49-1; IPA: IE-CoR phonemic /naːxun/. The surface uses the row's Latin transliteration (āb, ādur, nēw).
+    szl: ["pazur", "ˈpazur"],  // Dykcjōnorz Ślōnskij Godki, dykcjonorz.eu/dykcjonorz/pazur: 'pazur – paznokieć (pol.)'; example 'Niy ôgryzej tych pazurów' = 'Nie obgryzaj tych paznokci' "pol 'paznokieć' → szl 'pazur' (k1: anatōmijŏ, Świyntŏ Ana; Olesch R., Der Wortschatz der polnischen Mundart von Sankt Annaberg, 1958)" https://silling.org/sileslownik/; IPA: Regular Silesian orthography, penultimate stress (row: matka /ˈmatka/) [verifier: Silling is paywalled, so it could not be reopened. dykcjonorz.eu confirms pazur = paznokieć 'fingernail', with examples. The IPA follows the row's spelling rule]
+    de_lut: ["Nagel", "ˈnaːɡəl"],  // Luther Bible 1545, Deuteronomy 21:12 (plural of the fingernail word), via bibel-online.net "So füre sie in dein Haus / vnd las jr das Har abscheren / vnd jre Negel beschneiten" https://www.bibel-online.net/buch/luther_1545_letzte_hand/5_mose/21/; IPA: Row convention (Vogel /ˈfoːɡəl/, Name /ˈnaːmə/). Singular Nagel; the 1545 plural is Negel
+    ja_chu: ["爪", "tsume"],  // 精選版 日本国語大辞典 (kotobank), つめ【爪】 "つめ【爪】① 手の指または足指の先に生じる角質物… [初出の実例]「手足の爪(つめ)も抜か令めて」(古事記)" https://kotobank.jp/word/%E7%88%AA; IPA: Row convention for Late Middle Japanese affricates (水 /midzu/), so つ=tsu
+    ltg: ["nogs", "nɔks"],  // en.wiktionary 'nogs' (Latgalian), citing Bukšs & Placinskis 1973 p. 379 and Andronov & Leikuma 2008 p. 147 "nogs m (diminutive nadzeņš) — fingernail; IPA: [ˈnɔks]" https://en.wiktionary.org/wiki/nogs; IPA: Source IPA [ˈnɔks]. The stress mark is dropped on the monosyllable, matching the row (guņs /ɡunʲtsʲ/)
   }
 };

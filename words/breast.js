@@ -554,6 +554,13 @@ WORDS.breast = {
     lb: "brusts",
     rar: "susu",
     ty: "susu",
+    el_kath: "plain",
+    hbo: "tdy",
+    ja_kanbun: "snew",
+    ja_chu: "snew",
+    ojp: "snew",
+    cmg: "plain",
+    it_dan: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1082,5 +1089,12 @@ WORDS.breast = {
     lb: ["Broscht", "bʁoʃt"],  // Wiktionary 'Broscht' (Luxembourgish), citing LOD "IPA: /bʀoʃt/ … Noun Broscht f (plural Brëscht) chest (body part); breast" https://en.wiktionary.org/wiki/Broscht; IPA: Wiktionary pronunciation; ʀ written as ʁ to match row (drénken /ˈdʁeŋkən/)
     rar: ["ū", "uː"],  // POLLEX entry *huhu (citing Buse) "Rarotongan | Uu | Nipple, breast" https://pollex.eva.mpg.de/entry/huhu/; IPA: macron = long vowel, as in row milk ū /uː/ (breast/milk polysemy)
     ty: ["ū", "uː"],  // POLLEX entry *huhu (citing Davies 1851 Tahitian dictionary) "Tahitian | Uu | The name for milk; the breasts of any thing that gives milk" https://pollex.eva.mpg.de/entry/huhu/; IPA: macron = long vowel, as in row milk ū /uː/
+    el_kath: ["μαστός", "maˈstos"],  // el.wiktionary μαστός "γαλακτοφόρος αδένας των θηλαστικών ... οτιδήποτε μοιάζει με μαστό γυναίκας" https://el.wiktionary.org/wiki/μαστός; IPA: modern Greek reading of the spelling, the row's rule
+    hbo: ["שד", "ʃað"],  // Brown-Driver-Briggs via biblehub Strong's H7699 "[ שַׁד ] noun masculine Hosea 9:14 female breast; — absolute שָׁ֑ד Lamentations 4:3" https://biblehub.com/hebrew/7699.htm; IPA: Tiberian vocalization שַׁד, final spirant ḏ = ð as in the row
+    ja_kanbun: ["乳", "tɕitɕi"],  // デジタル大辞泉 漢字項目「乳」(kotobank) "にゅう【乳】［漢字項目］ ［訓］ちち ち" https://kotobank.jp/word/乳; IPA: 訓 ちち, modern pronunciation
+    ja_chu: ["乳", "tɕi"],  // 精選版 日本国語大辞典「乳」ち (kotobank) "② 乳房。…[初出の実例]「ふところに入れて、うつくしげなる御ちをくくめ給ひつつ」(源氏物語（1001‐14頃）薄雲)" https://kotobank.jp/word/乳; IPA: row writes ち as tɕi (小さし /tɕiɸisaɕi/)
+    ojp: ["乳", "ti"],  // 精選版 日本国語大辞典「乳」ち (kotobank) "[初出の実例]「緑児の 知(チ) 乞ふが如く 天つ水 仰ぎてそ待つ」(万葉集（8C後）一八・四一二二)" https://kotobank.jp/word/乳; IPA: Man'yōgana 知 = ti; this word means both milk and breast (② 乳房), which the brief counts
+    cmg: ["ᠬᠥᠬᠦ", "køky"],  // en.wiktionary хөх (Mongolian, Etymology 2) From {{inh|mn|cmg|ᠬᠥᠬᠦ}} … # breast (of a woman) # teat" IPA: transliteration kökü in the row's style (ᠬᠥᠯ /køl/)
+    it_dan: ["poppa", "ˈpoppa"],  // Dante, Purgatorio XXIII 102, it.wikisource "l’andar mostrando con le poppe il petto." https://it.wikisource.org/wiki/Divina_Commedia/Purgatorio/Canto_XXIII; IPA: regular Italian spelling (geminate written double as in the row's acqua /ˈakkwa/)
   }
 };

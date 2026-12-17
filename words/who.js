@@ -665,6 +665,10 @@ WORDS.who = {
     pag: "plain",
     evn: "plain",
     rup: "kwis",
+    omc: "plain",
+    vot: "ke",
+    pi: "kwis",
+    ja_kanbun: "ta",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1296,5 +1300,9 @@ WORDS.who = {
     pag: ["siopa", "ˈsjopa"],  // Wiktionary 'siopa' (Pangasinan) "Hyphenation sio‧pa, IPA /ˈsjopa/ … Pronoun: who — Siopa 'yo? Who is this?" https://en.wiktionary.org/wiki/siopa; IPA: Wiktionary pronunciation
     evn: ["ӈӣ", "ŋiː"],  // Wiktionary ӈи (Evenki), headword ӈӣ "Pronoun ңи (tr. ŋi), alt. spelling of ӈи — who (listed in translations of 'who')" IPA: transliteration ŋi; as in row (ӈинакин /ŋinakin/) [verifier: Wiktionary's Evenki pronoun 'who' has the headword ӈӣ, with a long vowel. The row marks vowel length with a macron (мӯ /muː/), so the cell becomes ӈӣ /ŋiː/.]
     rup: ["tsini", "ˈtsini"],  // Wiktionary 'tsini' (Aromanian), alt. tsine "Probably from Vulgar Latin *quene, from Latin quem … Pronoun tsini: who. Compare Romanian cine" https://en.wiktionary.org/wiki/tsini; IPA: regular Aromanian orthography ts=/ts/ as row (tser /tser/)
+    omc: ["eiñ", "eiɲ"],  // Carrera, Arte de la lengua yunga (1644: 21), cited in Eloranta-Barrera Virhuez, Mochica: grammatical topics and external relations (Leiden diss. 2020), §4.3.3 "There are three interrogative pronoun roots: <eiñ> 'who', <ech> 'what' and <in> 'where'. ... (85) <Eiñ æz?> (Carrera 1644: 21)" https://www.lotpublications.nl/Documents/563_fulltext.pdf; IPA: Row follows Carrera's spelling, with ñ = /ɲ/ and i kept as written (ñaiñ /ɲaiɲ/, moiñ /moiɲ/).
+    vot: ["čen", "tʃen"],  // English Wiktionary 'čen' (Votic), via kaikki.org "čen (pron) who (interrogative); who, that (relative) — /ˈt͡ʃen/. From Proto-Finnic *ken."; IPA: Source /ˈt͡ʃen/. The row writes tʃ without a tie bar and puts no stress mark on monosyllables (luu /luː/).
+    pi: ["को", "ko"],  // PTS Pali-English Dictionary (DSAL), s.v. ka˚ (pron. interr.) "Ka˚ (pron. interr.) [Sk. kaḥ … Ags. hwā (=E. who)] who? — m. ko, f. kā (nt. kiŋ, q.v.)"; IPA: Masculine nominative form, matching the row's pronoun cells (अहं /ahaŋ/, त्वं /tvaŋ/).
+    ja_kanbun: ["誰", "taɾe"],  // 精選版 日本国語大辞典 (kotobank), たれ【誰・孰】 "「たれ」は…和文脈、漢文脈にも…用いられる… 「誰(タレ)か母也」(太平記); 「だれ」と変化したのは近世後期から; 文語脈の中では「たれ」"; IPA: Literary (kundoku) reading たれ, transcribed with the row's conventions (ɾ).
   }
 };

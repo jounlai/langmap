@@ -556,6 +556,13 @@ WORDS.heavy = {
     stq: "swer",
     pdc: "swer",
     dv: "plain",
+    xlu: "plain",
+    el_kath: "gwrehus",
+    pi: "gwrehus",
+    hbo: "plain",
+    ja_kanbun: "onpo",
+    cmg: "kundu",
+    it_dan: "gwrehus",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1083,5 +1090,12 @@ WORDS.heavy = {
     stq: ["sweer", "sveːr"],  // en.wiktionary sweer (Saterland Frisian), via kaikki.org "sweer (adj) — heavy. IPA /sveːr/" https://en.wiktionary.org/wiki/sweer; IPA: dictionary IPA
     pdc: ["schwaer", "ʃvɛːr"],  // en.wiktionary schwaer (Pennsylvania German) "schwaer (adj) — heavy" https://en.wiktionary.org/wiki/schwaer; IPA: Buffington–Barba spelling (ae = eː, w = v as in the row's Wasser /vasər/) [verifier: The word is confirmed ('heavy; difficult'). The row writes Buffington–Barba ae as ɛː (Baer bɛːr, Kaes kɛːs, Draen drɛːn), not eː.]
     dv: ["ބަރު", "baɾu"],  // en.wiktionary ބަރު (Dhivehi), via kaikki.org "ބަރު (adj) — heavy, weighty, burdensome, cumbersome. IPA /ba.ɾu/" https://en.wiktionary.org/wiki/ބަރު; IPA: dictionary IPA
+    xlu: ["kuwanzu-", "ˈkuwantsu"],  // eDiAna (ediana-remake.gwi.uni-muenchen.de), dictionary entry 4110 (Proto-Anatolian *C(u̯)énsu- 'heavy') and the Cuneiform Luwian kuwanzu- entry "Cuneiform Luwian: kuwanzu-, 'heavy, important'; Hieroglyphic Luwian /kwanzu-/, GRAVIS-zú, 'heavy, important'; the meaning is shown by a parallel with Hittite daššu gun-an 'heavy burden'" https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/4110; IPA: Regular reading of the transliteration, as the row already does: z = /ts/ (zitis /ˈtsitis/), initial stress as in the row's other stems
+    el_kath: ["βαρύς", "vaˈris"],  // el.wiktionary βαρύς (Modern Greek, learned < Ancient βαρύς) "{{ΔΦΑ|el|vaˈɾis}} # που έχει μεγάλο βάρος, που ζυγίζει πολλά κιλά" https://el.wiktionary.org/wiki/βαρύς; IPA: Wiktionary IPA; row writes r (δένδρον /ˈðenðron/)
+    pi: ["गरु", "ɡaru"],  // en.wiktionary garu (Pali; inherited from Sanskrit gurú) "Adjective: # heavy # venerable" https://en.wiktionary.org/wiki/garu; IPA: regular Pali spelling, same transliteration-IPA the row uses
+    hbo: ["כבד", "kɔːˈveːð"],  // Brown-Driver-Briggs via biblehub Strong's H3515 "כָּבֵד adjective heavy; — Genesis 41:31 + 34 t." https://biblehub.com/hebrew/3515.htm; IPA: Tiberian vocalization כָּבֵד read in the row's style (qamets ɔː, spirant ḇ=v, ḏ=ð as in ɡɔːˈðoːl)
+    ja_kanbun: ["重し", "omoɕi"],  // 精選版 日本国語大辞典「重い」(kotobank), 文語 おもし "① 目方が多い。重量がある。[初出の実例]「重(ヲモク)濁れるものは…」(日本書紀（720）神代上（水戸本訓）)" https://kotobank.jp/word/重い; IPA: classical form like the row's 良し /joɕi/, modern pronunciation; the cited instance is itself a kundoku gloss
+    cmg: ["ᠬᠦᠨᠳᠦ", "kyndy"],  // en.wiktionary хүнд (Mongolian), traditional-script form # heavy" IPA: script transliteration kündü in the row's style (ü = y, as in ᠦᠰᠦ /ysy/)
+    it_dan: ["grave", "ˈɡrave"],  // Dante, Inferno XXIII 65 (lead cloaks of the hypocrites), it.wikisource "ma dentro tutte piombo, e gravi tanto …" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXIII; IPA: regular Italian spelling
   }
 };

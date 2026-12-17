@@ -463,6 +463,10 @@ WORDS.lie = {
     la_late: "iacere",
     el_koi: "key",
     ja_heian: "plain",
+    xlu: "plain",
+    ie: "iacere",
+    en_em: "legh",
+    pi: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -895,5 +899,9 @@ WORDS.lie = {
     la_late: ["iacere", "jaˈkere"],  // Lewis & Short via Logeion "jăcĕo, cŭi, cĭtum ... v. n. ... to lie. I Lit. ... in lecto, Cic. Phil." https://logeion.uchicago.edu/iaceo; IPA: Row rule: c stays k before e (cinis ˈkines), ē→e (mordere mɔrˈdere); i- consonantal = j
     el_koi: ["κεῖσθαι", "ˈkistʰɛ"],  // Abbott-Smith, Manual Greek Lexicon of the NT; LSJ (κεῖμαι) via Logeion "Abbott-Smith: κεῖμαι ... to be laid, to lie; (a) of persons: an infant, Lk 2:12, 16" https://logeion.uchicago.edu/κεῖμαι; IPA: Row's Koine rule: ει=i, αι=ɛ, θ=tʰ (καθῆσθαι kaˈtʰe̝stʰɛ)
     ja_heian: ["臥す", "ɸusu"],  // 精選版 日本国語大辞典 (kotobank) ふす【伏・臥】 "ふ・す【伏・臥】… ② 横になる。横たわる。倒れる。寝る。[初出の実例]「将ち臥（フサ）む具にすべし」(日本書紀 720 神代上)" https://kotobank.jp/word/伏す; IPA: Row's Heian h=ɸ; conclusive form as row (食ふ kuɸu)
+    xlu: ["zī-", "tsiː"],  // eDiAna lemma 422, Cuneiform Luwian zī- 'to lie and/or to be present, there is' "Cuneiform Luwian zī- 'to lie and/or to be present, there is' ... 3sg. pres. med. zi-ia-ar KUB 35.54 ii 31' (CTH 758, MS), ˹zi˺-i-ia-ri KBo 29.2 ii 9', zi-i-ia-˹ri˺ KUB 35.68, 8' ... the meaning of this word was establish" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=422; IPA: The plene spelling zi-i-ia-ri shows a long vowel, so eDiAna's zī- gives /ziː/. It is a stem cell, as the row writes stand tā- /taː/. The Hieroglyphic Luwian hapax zi-ti is doubtful, so the Cuneiform Luwian stem is used. [verifier: Confirmed through the eDiAna API (entry 422). It lists Cuneiform Luwian zī- 'to lie and/or to be present', 3sg. pres. med. zi-ia-ar and zi-i-ia-ri, and says the]
+    ie: ["jacer", "ʒaˈtser"],  // ie.wiktionary Apéndice:anglés-interlingue l; also ie.wiktionary entry 'lie' "LIE -- v. jacer, reposar; (tell a ~) mentir" https://ie.wiktionary.org/wiki/lie; IPA: row spelling rules: j = ʒ (manjar /manˈʒar/), c before e = ts (pollice /poˈlitse/), regular final-syllable stress; same as the Interlingua row jacer /ʒaˈtser/
+    en_em: ["lie", "ləi"],  // King James Bible 1611 (original spelling), Psalm 23:2 "He maketh me to lie downe in greene pastures" https://textusreceptus.thekingsbible.com/KJV1611/19/23; IPA: row convention: ME long i = əi (eye /əi/, right /rəit/, fyre /fəir/)
+    pi: ["सेति", "seːti"],  // PTS Pali-English Dictionary (DSAL), s.v. seti & sayati "seti & sayati: to lie down, to sleep; (applied) to be in a condition, to dwell" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=seti&searchhws=yes; IPA: regular Pali spelling; e written long, as in the row's मेघ /meːɡʱa/ and केस /keːsa/; 3sg present, as in खादति
   }
 };

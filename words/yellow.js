@@ -958,6 +958,7 @@ WORDS.yellow = {
     kqz: "plain",
     umu: "wesawi",
     wic: "plain",
+    omc: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1870,5 +1871,6 @@ WORDS.yellow = {
     kqz: ["ǀhai", "ǀʰai"],  // du Plessis, Menán (2018) Kora: A Lost Khoisan Language of the Early Cape and the Gariep (UNISA Press), ch. 6 Kora-Englis.
     umu: ["wiisaaweew", "wiːsaːweːw"],  // Native Languages of the Americas: Munsee Animate Nouns lesson and Munsee Colors worksheet.
     wic: ["narisis", "naɾisis"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197-213, .
+    omc: ["tsām", "tsaːm"],  // Middendorf (1892), as given in Urban (2021) Lexis 50(2), Cuadro 1. Carrera's column is empty for this word "yellow | amarillo | Montjoy <Zam> | De la Carrera (1644) — | Middendorf (1892) <tsām> | Lehmann (1931) <tsāmū> | Brüning (2004) <jam>, <ts̆ăm>" https://www.redalyc.org/journal/126/12678200002/html/; IPA: Middendorf's macron marks a long vowel; the row writes long vowels with ː (water là /laː)
   },
 };

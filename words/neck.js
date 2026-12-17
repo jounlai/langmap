@@ -601,6 +601,13 @@ WORDS.neck = {
     co: "collum",
     koi: "plain",
     syc: "plain",
+    el_kath: "plain",
+    fr_class: "collum",
+    en_em: "hnakko",
+    ja_chu: "kunpi",
+    ja_kanbun: "kunpi",
+    acw: "raqaba",
+    hbo: "plain",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1178,5 +1185,12 @@ WORDS.neck = {
     co: ["collu", "ˈkɔllu"],  // fr.wiktionary collu (corse) "collu {{pron|ˈkɔl.lu|co}} {{m}} # Cou." https://fr.wiktionary.org/wiki/collu; IPA: fr.wiktionary pronunciation ˈkɔl.lu, syllable dot dropped as in the row's acqua ˈakwa
     koi: ["голя", "ɡoʎa"],  // en.wiktionary голя (Komi-Permyak); en.wiktionary neck translation table (Komi-Permyak: голя) "голя … /ˈɡoʎa/ [ˈɡo̞ʎä] … # neck" IPA: Wiktionary koi-IPA /ˈɡoʎa/; the row writes no stress mark (кынӧм kɨnəm)
     syc: ["ܨܘܪܐ", "sˤawraː"],  // en.wiktionary ܨܘܪܐ (Classical Syriac) "IPA [sˤawrɑ] (singular) … # (Body parts) neck, throat" https://en.wiktionary.org/wiki/ܨܘܪܐ; IPA: Wiktionary [sˤawrɑ] in the row's notation (final -ā written aː: ܪܝܫܐ reːʃaː, ܡܝܐ majjaː)
+    el_kath: ["τράχηλος", "ˈtraçilos"],  // el.wiktionary τράχηλος "τράχηλος: ο λαιμός; Ancient Greek τράχηλος, λαιμός (Demosthenes: ἐν βρόχῳ τὸν τράχηλον ἔχων)" https://el.wiktionary.org/wiki/τράχηλος; IPA: Row's modern-reading rule (χ before ι = ç, η = i, as in χιών /çiˈon/)
+    fr_class: ["cou", "ku"],  // Dictionnaire de l'Académie française 1694, art. COL (ARTFL) "COL. s. m. La partie du corps qui joint la teste aux espaules, la prononciation ordinaire dans la pluspart des phrases, c'est Cou. Long cou. grand cou." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: The source says the usual pronunciation is 'cou'; ou = /u/ as in pou /pu/
+    en_em: ["neck", "nɛk"],  // King James Bible 1611, Genesis 27:16 "and upon the smooth of his neck" https://bible-api.com/genesis+27:16?translation=kjv; IPA: Row rule: short e = /ɛ/ (head /hɛd/)
+    ja_chu: ["首", "kubi"],  // en.wiktionary 首 (くび) "neck (part of the body connecting head and torso); From Old Japanese, from Proto-Japonic *kunpi" https://en.wiktionary.org/wiki/首; IPA: Row's kana reading rule (u = u, as in 口 /kutɕi/)
+    ja_kanbun: ["首", "kɯbi"],  // en.wiktionary 首 (くび) "neck (part of the body connecting head and torso)" https://en.wiktionary.org/wiki/首; IPA: Row's modern kun-reading rule (口 /kɯtɕi/)
+    acw: ["رقبة", "raɡaba"],  // en.wiktionary رقبة, Hijazi Arabic section "Hijazi Arabic: IPA /ra.ɡa.ba/, ragaba (plural ragabāt): (anatomy) neck" https://en.wiktionary.org/wiki/رقبة; IPA: Source IPA; stress marked as in the row (ˈmoːja) [verifier: Confirmed: the Hijazi Arabic section gives IPA /ra.ɡa.ba/ and the sense '(anatomy) neck'. The source marks no stress, and the row is mixed (faraːʃa and θaɡaːfa ]
+    hbo: ["צַוָּאר", "sˤawˈwɔːr"],  // Strong's H6677 (BibleHub) "צַוָּאר tsavvar, tsav-vawr': the neck ... Genesis 46:29 'and wept on his neck a long time'" https://biblehub.com/hebrew/6677.htm; IPA: Row's Tiberian rule (qamats = ɔː, ṣ = sˤ, dagesh = geminate, as in צִפּוֹר /sˤipˈpoːr/)
   }
 };

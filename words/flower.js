@@ -619,6 +619,14 @@ WORDS.flower = {
     enm: "flos",
     la_late: "flos",
     el_koi: "plain",
+    pi: "puspa",
+    vot: "kukka",
+    szl: "kvetu",
+    egl: "flos",
+    azb: "cecek",
+    lzz: "plain",
+    cmg: "cecek",
+    ja_kanbun: "hua",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1205,5 +1213,13 @@ WORDS.flower = {
     enm: ["flour", "fluːr"],  // en.wiktionary flour (Middle English), citing Kökeritz 1961 p. 20 "IPA /fluːr/ (ref Kökeritz:1961|20) … # A flower (often representing impermanence or beauty)" https://en.wiktionary.org/wiki/flour; IPA: Wiktionary pronunciation section with a cited reference
     la_late: ["flos", "flos"],  // en.wiktionary flos (Latin) "flōs # flower, blossom" https://en.wiktionary.org/wiki/flos; IPA: flōs in the row's notation (no length mark, nasus ˈnasos)
     el_koi: ["ἄνθος", "ˈantʰos"],  // en.wiktionary ἄνθος (Ancient Greek) "ἄνθος # flower; blossom; bloom" https://en.wiktionary.org/wiki/ἄνθος; IPA: Koine with aspirate θ = tʰ, as the row's κεφαλή kepʰaˈle̝, καθεύδειν kaˈtʰewdin
+    pi: ["पुप्फ", "pupːʰa"],  // Pali Text Society Pali-English Dictionary, via DSAL "Puppha1 (nt.) [Vedic puṣpa ...] a flower Vin ii.123; S i.204" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=puppha&searchhws=yes&matchtype=exact; IPA: PTS form puppha; row writes aspirated geminates as Cːʰ (रुक्ख /rukːʰa)
+    vot: ["kukkõ", "ˈkukːɑ"],  // Wiktionary Votic entry (kaikki.org extract) "kukkõ (noun) /ˈkukːɑ/ :: flower" https://en.wiktionary.org/wiki/kukk%C3%B5; IPA: Wiktionary phonemic IPA
+    szl: ["kwiŏtek", "ˈkfjɔtɛk"],  // Wiktionary Silesian entry (ref. Silling) "kwiŏtek (noun) :: flower; syn. bluma" https://en.wiktionary.org/wiki/kwi%C5%8Ftek; IPA: Wiktionary /ˈkfjɔ.tɛk/ (first of three variants)
+    egl: ["fiåur", "ˈfjʌu̯r"],  // Wiktionary Emilian entry (Bologna), ref. Lepri & Vitali 2002 "fiåur (Bologna) flower; from Latin florem" https://en.wiktionary.org/wiki/fi%C3%A5ur; IPA: Wiktionary IPA /ˈfjʌu̯r/
+    azb: ["چیچک", "tʃiˈtʃæk"],  // Wiktionary Azerbaijani entry çiçək IPA [t͡ʃiˈt͡ʃæk]; flower" https://en.wiktionary.org/wiki/%C3%A7i%C3%A7%C9%99k; IPA: Wiktionary IPA, tie bars dropped
+    lzz: ["ფუქირი", "pʰukʰiri"],  // Wiktionary Laz entry "ფუქირი (pukiri) noun: flower, leaf; smallpox" https://en.wiktionary.org/wiki/%E1%83%A4%E1%83%A3%E1%83%A5%E1%83%98%E1%83%A0%E1%83%98; IPA: Georgian-script mapping as row uses it (ფ=pʰ ფარფალი /pʰarpʰali, ქ=kʰ ქვა /kʰva)
+    cmg: ["ᠴᠡᠴᠡᠭ", "tʃetʃeɡ"],  // Wiktionary Mongolian entry цэцэг (Mongolian-script form) # flower" https://en.wiktionary.org/wiki/%D1%86%D1%8D%D1%86%D1%8D%D0%B3; IPA: row's script transliteration (ᠨᠠᠪᠴᠢ /nabtʃi, ᠲᠡᠮᠡᠭᠡ /temeɡe)
+    ja_kanbun: ["花", "hana"],  // デジタル大辞泉 (kotobank) 漢字項目 花 "か【花】［漢字項目］［訓］はな １ はな。" https://kotobank.jp/word/%E8%8A%B1; IPA: kun reading はな; row writes h (母 /haha)
   }
 };

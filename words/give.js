@@ -558,6 +558,10 @@ WORDS.give = {
     hy_grab: "deh",
     st: "paa",
     ts: "plain",
+    ie: "deh",
+    el_kath: "deh",
+    it_dan: "deh",
+    ja_kanbun: "ata",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1089,5 +1093,9 @@ WORDS.give = {
     hy_grab: ["տամ", "tam"],  // Wiktionary (Old Armenian տամ), based on Bedrossian "տամ (aorist ետու): to give, to present, to offer … տալ պատասխանի 'to answer'"; IPA: regular Classical Armenian transliteration (տ = /t/), as in the row's գամ /ɡam/
     st: ["ho fa", "ho fa"],  // Wiktionary (Sotho fa) "fa: to give"; IPA: regular orthography with the infinitive ho, as in the row's ho ja /ho dʒa/
     ts: ["ku nyika", "ku ɲika"],  // Wiktionary (Tsonga nyika) "nyika: to give"; IPA: regular orthography (ny = /ɲ/) with the infinitive ku, as in the row's ku nwa /ku nwa/
+    ie: ["dar", "dar"],  // Haas English–Occidental dictionary (appendix g); ie.wiktionary entry dar "GIVE -- v. dar; (present) donar / dar: to give" https://ie.wiktionary.org/wiki/dar; IPA: Phonemic spelling, one syllable
+    el_kath: ["δίδω", "ˈðiðo"],  // English Wiktionary, Greek δίδω "δίδω (formal) alternative form of δίνω; IPA /ˈði.ðo/" https://en.wiktionary.org/wiki/δίδω; IPA: Dictionary IPA
+    it_dan: ["dare", "ˈdare"],  // Dante, Inferno VII 58 (it.wikisource) "Mal dare e mal tener lo mondo pulcro" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_VII; IPA: Regular Tuscan reading, row style
+    ja_kanbun: ["與ふ", "ataɯ"],  // 学研全訳古語辞典 (Weblio古語辞典) 与ふ "あた・ふ【与ふ】他動詞 ハ行下二段活用 … 与える。出典 徒然草「彼に苦しみをあたへ」" https://kobun.weblio.jp/content/与ふ; IPA: Row reads historical ふ as modern [ɯ] (食らふ /kɯɾaɯ/); old character 與, matching the row's 齒/淚/寢
   }
 };

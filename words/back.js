@@ -536,6 +536,8 @@ WORDS.back = {
     li: "hrugjaz",
     pnb: "plain",
     ti: "plain",
+    pi: "prsth",
+    hbo: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1042,5 +1044,7 @@ WORDS.back = {
     li: ["rögk", "ʁøk"],  // en.Wiktionary Rök (Limburgish; alt. spelling rögk, Veldeke) + li.wiktionary rögk "Rök: (anatomy) back, backside; IPA /ʁøk/; alternative forms: rögk (Veldeke). li.wikt rögk /rœgʲ/: de kantj vanne rómp taenge de boek"; IPA: en.Wiktionary IPA
     pnb: ["کنڈ", "kəɳɖ"],  // en.Wiktionary کنڈ (Punjabi, Shahmukhi) "کنڈ /kəɳ.ɖ/: back, behind, rear"; IPA: Wiktionary IPA
     ti: ["ዝባን", "zɨban"],  // en.Wiktionary ዝባን (Tigrinya) "ዝባን: back, dorsum"; IPA: Ge'ez-script syllable values (ዝ zɨ, ባ ba, ን n) as row (ማይ maj)
+    pi: ["पिट्ठि", "piʈːʰi"],  // English Wiktionary 'piṭṭhi' (Pali), citing PTS Pali-English Dictionary "piṭṭhi — Noun f. # back # upper side, top. References: R:pi:PTS" https://en.wiktionary.org/wiki/piṭṭhi; IPA: regular Pali orthography read as the row does (ṭṭh → ʈːʰ, as in hattha /hatːʰa/)
+    hbo: ["גו", "ɡeːw"],  // Brown-Driver-Briggs via BibleHub Strong's H1460 "I. גֵּו noun [masculine] back — ... suffix גֵּוִי Isaiah 50:6 ... back, as beaten, lashed Proverbs 10:13; Proverbs 19:29" https://biblehub.com/hebrew/1460.htm; IPA: Tiberian vocalization גֵּו read with the row's Tiberian conventions (ṣere = eː)
   }
 };

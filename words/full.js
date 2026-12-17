@@ -477,6 +477,17 @@ WORDS.full = {
     io: "plhnos",
     rar: "plain",
     ty: "plain",
+    ohu: "tawde",
+    bzg: "plain",
+    el_kath: "plhnos",
+    it_dan: "plhnos",
+    es_sgl: "plhnos",
+    fr_class: "plhnos",
+    en_em: "plhnos",
+    vot: "tawde",
+    fkv: "tawde",
+    fit: "tawde",
+    hbo: "mla",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -911,5 +922,16 @@ WORDS.full = {
     io: ["plena", "ˈplena"],  // io.wiktionary plena "plena — Exemplaro: botelo plena de aquo; Antonimo: vakua" https://io.wiktionary.org/wiki/plena; IPA: Regular Ido spelling, penultimate stress (row: bona /ˈbona/)
     rar: ["kī", "kiː"],  // POLLEX entry kii.2 (Rarotongan, Buse) "Rarotongan | Kii | Be full, fill (intr.), teem; fullness, bounty, wealth | (Bse)" https://pollex.org.nz/entry/kii.2/; IPA: Phonemic spelling. POLLEX's doubled vowel is written with a macron, as the row does (māmā)
     ty: ["ʻī", "ʔiː"],  // POLLEX entry kii.2 (Tahitian, from Lemaître's Lexique du tahitien contemporain) "Tahitian | ʔIi | Plein, rempli | (Lmt)" https://pollex.org.nz/entry/kii.2/; IPA: Phonemic spelling, ʻ = ʔ as in the row's ʻamu /ʔamu/
+    ohu: ["tele", "tɛlɛ"],  // Új magyar etimológiai szótár (ÚESz), entry tele "tele A: 1372 u./ tele tewlt (JókK. 51) ... J: ‹hsz› 1. 1372 u./ 'a peremig érően, színültig levő állapotban | (bis an den Rand) voll' (JókK. 51)" https://uesz.nytud.hu/files/uesz-T.pdf; IPA: Hungarian orthography (e=ɛ) as in row; Jókai Codex (copy of c.1372 text) attests tele 'full to the brim'
+    bzg: ["matapo", "matapo"],  // Happart's Favorlang Vocabulary (tr. Medhurst), reprinted in W. Campbell 1896, Articles of Christian Instruction in Favorlang-Formosan (archive.org cu31924026424675) "matapo, full, spoken also of the mind; patapo, to fill, trans. and act." http://www.archive.org/details/cu31924026424675; IPA: The row writes Happart's Dutch-based spelling and reads it letter by letter (mataoch /mataotʃ/); matapo has no ambiguous letters
+    el_kath: ["πλήρης", "ˈpliris"],  // el.wiktionary πλήρης "{{ΔΦΑ|el|ˈpli.ɾis}} # που έχει γεμίσει και δε χωράει άλλο" https://el.wiktionary.org/wiki/πλήρης; IPA: el.wiktionary IPA ˈpli.ɾis; row writes r for ɾ (ἐρυθρός /eriˈθros/)
+    it_dan: ["pieno", "ˈpjɛno"],  // Dante, Divina Commedia (Project Gutenberg #1012) "anzi n’è questo loco tanto pieno" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row's Tuscan reading with open ɛ in the ie diphthong, as in pietra /ˈpjɛtra/, piede /ˈpjɛde/
+    es_sgl: ["lleno", "ˈʎeno"],  // Cervantes, Don Quijote (Project Gutenberg #2000, modernized edition) "historia de un hijo seco, avellanado, antojadizo y lleno de pensamientos" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row reads ll as ʎ (estrella /esˈtɾeʎa/); spelling the same in the 1605 printing
+    fr_class: ["plein", "plɛ̃"],  // La Fontaine, Fables (Project Gutenberg #56327, period spelling: pouvoit, sauroit) "Le monde est plein de gens qui ne sont pas plus sages:" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Nasal ɛ̃ as in the row's main /mɛ̃/
+    en_em: ["full", "fʊl"],  // King James Bible 1611, original spelling (Open Bible Data KJB-1611), Gen 41:7 "And the seuen thinne eares deuoured the seuen ranke and full eares" https://freely-given.org/OBD/KJB-1611/byC/GEN_C41.htm; IPA: Row's ʊ for short u (foot /fʊt/, sunne /sʊn/)
+    vot: ["täüsi", "ˈtæysi"],  // Vadja keele sõnaraamat (EKI, Votic dictionary) "täüsi … 2. adj täis | vn полный K pasibo tähä taloose, täzä täüsii annettie" https://eki.ee/dict/vadja/index.cgi?Q=täüsi&F=M; IPA: Regular Votic orthography, as in the row (üvä /ˈyvæ/, emä /ˈemæ/); initial stress
+    fkv: ["täysi", "ˈtæysi"],  // Kven–Norwegian dictionary (Giellatekno/Kainun institutti, Nettidigisanat), lookup full "full (adj.) 1. (adj.) täysi Vi kom hjem med fulle blåbærspann. Met tulima kothiin täyssiin mustikkaämpäriitten kans." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=full; IPA: Finnic orthography read as in the row (hyvä /ˈhyʋæ/, uusi /ˈuːsi/)
+    fit: ["täysi", "ˈtæysi"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup full "full (A) … 2. (A) täysi, (A) kokonhainen en full hink täysi hinkki" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=full; IPA: Finnic orthography read as in the row (hyvä /ˈhyʋæ/)
+    hbo: ["מלא", "mɔːˈleː"],  // BDB Augmented Strong (Sefaria lexicon), מָלֵא adj. "BDB Augmented Strong מָלֵא {morphology: a} full, fulness, that which fills" https://www.sefaria.org/api/words/מלא; IPA: Tiberian vocalization מָלֵא read by the row's style (qamets = ɔː as in לָבָן /lɔːˈvɔːn/, tsere = eː)
   }
 };

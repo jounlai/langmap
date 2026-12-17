@@ -494,6 +494,11 @@ WORDS.rope = {
     pi_edu: "plain",
     fa_clas: "plain",
     mfe: "chorda",
+    ie: "chorda",
+    el_kath: "plain",
+    it_dan: "chorda",
+    ja_kanbun: "plain",
+    pi: "plain",
   },
   family2: {
     es_mx: "chorda",
@@ -959,5 +964,10 @@ WORDS.rope = {
     pi_edu: ["rajju", "radʒːu"],  // en.wiktionary rajju (Pali) "pi-noun f # rope; cord; line"; IPA: Pali orthography; geminate as ː like row's aggi aɡːi
     fa_clas: ["رسن", "rasan"],  // en.wiktionary رسن (Persian; Bayhaqi quote; R:fa:Steingass) "رسن: fa-IPA ra`san # (archaic) rope, string, cord; طناب: fa-IPA ta`nāb # rope"; IPA: Wiktionary fa-IPA (classical values, as row's آب aːb) [verifier: رسن rasan is confirmed as the classical word: an 11th-century Bayhaqi quote, from Middle Persian rasan, Steingass. The Wiktionary entry for طناب says it is an A]
     mfe: ["lakord", "lakɔʁd"],  // en.wiktionary lakord (Mauritian Creole) "# rope, string"; IPA: Phonemic Kreol orthography [verifier: Word confirmed: en.wiktionary lakord (Mauritian Creole) # rope, string (Baker 1987, Carpooran 2011). The row writes r as ʁ (drwat dʁwat, bwar bwaʁ), so the IPA ]
+    ie: ["corde", "ˈkorde"],  // Haas English–Occidental dictionary (ie.wiktionary appendix r) "ROPE -- n. corde, fune." https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_r; IPA: Orthography rule: c before o = k; stress on the vowel before the last consonant (cf. monte /ˈmonte/)
+    el_kath: ["σχοινίον", "sçiˈnion"],  // Greek Wiktionary σχοινίον (grc) and σχοινί "σχοινί < μεσαιωνική σχοινί(ον) < αρχαία σχοινίον; ΔΦΑ sçiˈni" https://el.wiktionary.org/wiki/σχοινί; IPA: Learned -ίον form with the modern reading of σχοινί /sçiˈni/, like the row's δένδρον and ᾠόν
+    it_dan: ["corda", "ˈkɔrda"],  // Dante, Inferno XVI 106 (it.wikisource) "Io avea una corda intorno cinta" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XVI; IPA: Regular Tuscan reading; the modern it row gives corda /ˈkɔrda/
+    ja_kanbun: ["綱", "tsɯna"],  // 学研全訳古語辞典 (Weblio古語辞典) 綱 "つな【綱】名詞 ① つな。縄の太いもの。" https://kobun.weblio.jp/content/綱; IPA: Kana reading つな in the row's IPA (tsɯ)
+    pi: ["रज्जु", "radʒːu"],  // PTS Pali–English Dictionary p. 562 "Rajju (f.) [Vedic rajju, cp. Lat. restis rope] a cord, line, rope S ii. 128; Vin ii. 120" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=rajju; IPA: Regular Pali romanization to IPA with the row's gemination style (aɡːi, asːu)
   }
 };

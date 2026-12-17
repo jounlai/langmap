@@ -521,6 +521,9 @@ WORDS.fruit = {
     lus: "sej",
     bm: "plain",
     yua: "plain",
+    pi: "phala",
+    szl: "ovote",
+    azb: "mewag",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1009,5 +1012,8 @@ WORDS.fruit = {
     lus: ["thei", "tʰei"],  // en.wiktionary via kaikki.org (Mizo) "thei (noun) — fruit"; IPA: Mizo orthography th = tʰ, ei as row mei /mei/
     bm: ["den", "den"],  // en.wiktionary via kaikki.org (Bambara) "den (noun) — child; fruit"; IPA: regular Bambara orthography, tone unmarked as in row ji /dʒi/
     yua: ["ich", "itʃ"],  // en.wiktionary via kaikki.org (Yucatec Maya) "ich [ˈit͡ʃ] — eye; face; fruit"; IPA: dictionary IPA (genuine polysemy eye/face/fruit)
+    pi: ["फल", "pʰala"],  // Pali Text Society Pali-English Dictionary (Rhys Davids & Stede), via DSAL "Phala1 (nt.) [cp. Vedic phala ...] 1. (lit.) fruit (of trees etc.)" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=phala&searchhws=yes&matchtype=exact; IPA: PTS form phala; the row's regular Devanagari/Pali transcription (थनित /tʰanita)
+    szl: ["ôwoc", "ˈwɔvɔts"],  // Wiktionary Silesian entry (ref. Silling Silesian dictionary) "ôwoc ... Noun ... fruit; Further reading: Silling" https://en.wiktionary.org/wiki/%C3%B4woc; IPA: Wiktionary /ˈwɔ.vɔt͡s/, syllable dot and tie bar dropped per row style (pić /pitɕ)
+    azb: ["مئیوه", "mejˈvæ"],  // Wiktionary Azerbaijani entry meyvə IPA [mejˈvæ]; fruit" https://en.wiktionary.org/wiki/meyv%C9%99; IPA: Wiktionary IPA
   }
 };

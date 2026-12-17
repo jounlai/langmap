@@ -478,6 +478,13 @@ WORDS.ice = {
     hy_grab: "plain",
     ja_heian: "plain",
     sco: "isa",
+    el_kath: "plain",
+    fr_class: "glacies",
+    en_em: "isa",
+    ja_chu: "plain",
+    ja_kanbun: "plain",
+    acw: "plain",
+    szl: "ledus",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -918,5 +925,12 @@ WORDS.ice = {
     hy_grab: ["սառն", "sarn"],  // Wiktionary (Old Armenian սառն) "սառն: ice — հատոր սառանց 'piece or block of ice'; glazed frost; crystal"; IPA: regular transliteration; ռ written /r/ as in the row's լեառն /learn/ and ծառ /tsar/
     ja_heian: ["氷", "ɸi"],  // デジタル大辞泉 / 精選版 日本国語大辞典 via kotobank, ひ【氷】 "ひ【氷】１ 水のこおったもの。こおり。「―を、物の蓋に置きて割るとて」〈源・蜻蛉〉"; IPA: Heian ひ = /ɸi/, as in the row's 火 /ɸi/ (the two words had merged by the Heian period)
     sco: ["ice", "əis"],  // Scottish National Dictionary (DSL), ICE n. "ICE, noun. Also ise (Sc. 1880 Jam.). Scots usages. [əis] … to play at the ice, to play the game of curling" https://dsl.ac.uk/entry/snd/ice; IPA: SND phonetic transcription [əis]
+    el_kath: ["πάγος", "ˈpaɣos"],  // el.wiktionary πάγος "η στερεά μορφή που παίρνει το νερό, όταν ψυχθεί σε θερμοκρασία κάτω των 0 βαθμών Κελσίου; IPA /ˈpa.ɣos/" https://el.wiktionary.org/wiki/πάγος; IPA: Source IPA (modern reading, which the row uses: ὕδωρ /ˈiðor/)
+    fr_class: ["glace", "ɡlas"],  // Dictionnaire de l'Académie française, 1st ed. 1694 (ARTFL Dictionnaires d'autrefois) "GLACE. s. f. Eau congelée & endurcie par le froid. ... j'ay passé la riviere sur la glace." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row's classical orthography rule (final -e silent, as in langue /lɑ̃ɡ/)
+    en_em: ["ice", "əis"],  // King James Bible 1611, Job 38:29 (bible-api.com KJV text) "Out of whose womb came the ice? and the hoary frost of heaven, who hath gendered it?" https://bible-api.com/job+38:29?translation=kjv; IPA: Row rule: ME ī = /əi/, as in fyre /fəir/
+    ja_chu: ["氷", "koɸoɾi"],  // en.wiktionary 氷 (こおり), historical kana こほり "⟨ko2pori⟩ → */kəpori/ → /koɸori/ → /kowori/ → /koːri/; historical spelling こほり" https://en.wiktionary.org/wiki/氷; IPA: Source stage /koɸori/. The row keeps medial ɸ (母 /ɸaɸa/, 与ふ /ataɸu/) and writes ɾ
+    ja_kanbun: ["氷", "koːɾi"],  // en.wiktionary 氷 (こおり ← こほり) "historical spelling こほり (kofori) ... → /koːri/" https://en.wiktionary.org/wiki/氷; IPA: Row uses historical kana with modern pronunciation (食らふ /kɯɾaɯ/), so こほり = /koːɾi/
+    acw: ["ثلج", "taldʒ"],  // en.wiktionary ثلج, Hijazi Arabic section "Hijazi Arabic noun: IPA /tald͡ʒ/ or /θald͡ʒ/: snow; ice cube" https://en.wiktionary.org/wiki/ثلج; IPA: Source IPA; same as the row's snow cell (a genuine snow/ice polysemy)
+    szl: ["lōd", "lot"],  // en.wiktionary lōd (Silesian) "Silesian: IPA /ˈlot/; uncountable: ice (water in solid form)" https://en.wiktionary.org/wiki/lōd; IPA: Source IPA; monosyllable shown without stress as in the row (kot /kɔt/)
   }
 };

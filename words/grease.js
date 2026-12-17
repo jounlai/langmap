@@ -456,6 +456,13 @@ WORDS.grease = {
     tet: "plain",
     wo: "plain",
     mrw: "plain",
+    ohu: "kuje",
+    xlu: "plain",
+    yug: "plain",
+    vot: "rasva",
+    pi: "plain",
+    hbo: "plain",
+    cmg: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -883,5 +890,12 @@ WORDS.grease = {
     tet: ["mina", "mina"],  // en.wiktionary via kaikki.org (Tetum) "mina — oil (petroleum-based liquid); fat, grease"; IPA: regular Tetum orthography as in row ahi /ahi/
     wo: ["diw", "diw"],  // en.wiktionary via kaikki.org (Wolof) "diw — oil, fat, butter, ointment"; IPA: regular Wolof orthography as in row ndox /ndɔx/
     mrw: ["lemboʼ", "ləmboʔ"],  // en.wiktionary via kaikki.org (Maranao) "lembo' — fat, grease"; IPA: Maranao orthography e = ə, ʼ = ʔ as in row inaʼ /inaʔ/
+    ohu: ["háj", "haːj"],  // Új magyar etimológiai szótár (UESz), entry háj (uesz-H.pdf) "háj A: 1211 ? Hoiud [szn.]; 1405 k. haÿ (SchlSzj. 425.) ... J: 1. 1211 ? 'az emberi, állati test zsírszövete | Schmer' (OklSz.), 1405 k. 'ua.' (SchlSzj. 425.) ■ Örökség a finnugor korból ... [fgr. *kuje 'zsír']" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Regular Hungarian spelling (á = aː, j = j), as in the row (száj /saːj/)
+    xlu: ["tāin-", "ˈtaːin"],  // eDiAna (Dictionary of the Minor Ancient Anatolian Languages), lemma 4067 tāin- "Cuneiform Luwian tāin- 'oil, fat' ... nom./acc. sg. ta-a-in KUB 25.39 i 26' ... Starke 1990a:239-242 ... drew attention to the fact that Ì denotes solid fat in addition to fluid oil" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=4067; IPA: eDiAna transliteration tāin- (it says plene a probably marks a long ā). Written like the row's other stems: a stem hyphen in the surface, initial stress and long vowel in the IPA (lāli- /ˈlaːli/, walwi- /ˈwalwi/)
+    yug: ["кыʼт", "kɨʔt"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *gɨʔd "Meaning: fat. Ket: kɨʔt. Yug: kɨʔt. Kottish: kīr ... 'fat'; Ass. kir 'oil, butter' ... Werner 1, 481" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=fat&method_meaning=substring; IPA: IPA is the database transcription. Cyrillic follows the row's letters: ɨ→ы (дыл /dɨl/), ʔ→ʼ (боʼк /bɔʔk/),
+    vot: ["razvõ", "ˈrɑzvɑ"],  // English Wiktionary 'razvõ' (Votic), via kaikki.org "razvõ (noun) fat, grease — /ˈrɑzvɑ/. From Proto-Finnic *rasva."; IPA: Source phonemic IPA; same õ→ɑ convention as the row's siirõ /ˈsiːrɑ/.
+    pi: ["वसा", "vasaː"],  // PTS Pali-English Dictionary (DSAL), s.v. vasā 2 "Vasā 2 (f.) [cp. Vedic vasā] fat, tallow, grease Sn 196; Kh iii.; Pv ii.2 3; J iii.356"; IPA: Regular romanisation rule (ā = aː) as in the row (पठवी /paʈʰaviː/).
+    hbo: ["חלב", "ˈħeːlɛv"],  // Strong's H2459 / BDB (biblehub.com) "Original Word: חֶלֶב … KJV: fat(-ness), grease, marrow … NASB: fat, best, portions of fat … 1. fat"; IPA: Tiberian segolate חֵלֶב (absolute form with tsere in BDB), styled like the row's ספר /ˈseːfɛr/. Note: same consonants as milk חָלָב, but a different vocalisation.
+    cmg: ["ᠲᠣᠰᠤ", "tosu"],  // English Wiktionary 'тос' (Mongolian, script ᠲᠣᠰᠤ), via kaikki.org "тос, Mongolian script ᠲᠣᠰᠤ: fat, grease, oil, butter. From Proto-Mongolic *tosun."; IPA: Transliteration of the vertical-script form, as in the row (ᠤᠰᠤᠨ /usun/).
   }
 };

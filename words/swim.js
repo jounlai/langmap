@@ -454,6 +454,14 @@ WORDS.swim = {
     niu: "kau",
     quz: "plain",
     nso: "plain",
+    xpr: "sneh",
+    omc: "plain",
+    xag: "plain",
+    el_kath: "plain",
+    pi: "plavati",
+    hbo: "plain",
+    ja_kanbun: "plain",
+    ja_chu: "plain",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -869,5 +877,13 @@ WORDS.swim = {
     niu: ["kakau", "kakau"],  // POLLEX entry ka-kau.1 (Niue, from Sperlich's Niuean dictionary) "Niue | Kakau | Swim | (Sph)" https://pollex.org.nz/entry/ka-kau.1/; IPA: Niuean spelling is phonemic (surface = IPA, as the row writes vai /vai/)
     quz: ["waytʼay", "ˈwajtʼaj"],  // en.wiktionary wayt'ay (Quechua) "wayt'ay — (intransitive) to swim, to wallow in mud" https://en.wiktionary.org/wiki/wayt'ay; IPA: Regular Cusco Quechua spelling with ejective tʼ, stress on the penult as in the row (upyay /ˈupjaj/)
     nso: ["go rutha", "ɣo rutʰa"],  // en.wiktionary rutha (Northern Sotho) "rutha — verb: to swim" https://en.wiktionary.org/wiki/rutha; IPA: Regular Sepedi spelling (th = tʰ), infinitive go = /ɣo/ as in the row (go ja /ɣo dʒa/)
+    xpr: ["snāč-", "snaːtʃ"],  // IE-CoR (iecor.clld.org), Parthian, meaning 'swim' (form 179-166-1) "swim | snāčēd | snɑːtʃeːd | Manichaean snʾcyd"; IPA: IE-CoR phonemic form snɑːtʃeːd (3sg pres.). The row cites the stem without the -ēd ending, the same way it turns IE-CoR āsēd into ās- for 'come' and dahēd into dah- for 'give'.
+    omc: ["uid", "uid"],  // Wikipedia 'Mochica language', Swadesh table (Carrera 1644 and Middendorf 1892 columns; refs Hovdhaugen 2004, Peters 2018 Mochica-English dictionary) "63 | swim | Carrera (1644): uid | Middendorf (1892): uid"; IPA: Read letter by letter, the same way the row reads Carrera spellings (funo /funo, peñaeñ /peɲaeɲ). The Carrera and Middendorf columns agree on the spelling.
+    xag: ["ˁockʼ-", "oˤtskʼ"],  // en.wiktionary 𐔽𐕒𐕠𐕄 (Aghwan), citing Gippert et al. 2009 CAP vol. 1, p. II-71 and Nikolaev & Starostin 1994 "𐔽𐕒𐕠𐕄 (ˁocḳ) Verb: to swim. From Proto-Lezghian *ʔoc̣:ʷɨ-. Udi: оцӏк (oc̣k)"; IPA: Row conventions: ḳ is written kʼ (basḳe → baskʼe-); c = /ts/ (cʼe /tsʼe); ˁ before the vowel is shown in IPA as ˤ after it (ˁi /iˤ, bˁeɣ /beˤɣ); verbs are stems with a hyphen.
+    el_kath: ["κολυμβῶ", "koliˈmvo"],  // el.wiktionary κολυμβάω (Ancient form behind modern κολυμπώ) "κολυμβάω: βουτώ στο νερό ... # κολυμπώ" https://el.wiktionary.org/wiki/κολυμβάω; IPA: modern Greek reading (μβ = [mv]); contracted 1sg like the row's verbs
+    pi: ["प्लवति", "plavati"],  // en.wiktionary plavati (Pali) "plavati ... # to float # to swim" https://en.wiktionary.org/wiki/plavati; IPA: regular spelling (v as in पिवति /pivati/)
+    hbo: ["שחה", "sɔːˈħɔː"],  // Brown-Driver-Briggs via biblehub Strong's H7811 "[ שָׂחָה ] verb swim" https://biblehub.com/hebrew/7811.htm; IPA: Tiberian vocalization שָׂחָה (śin = s), patterned like שתה /ʃɔːˈθɔː/
+    ja_kanbun: ["泳ぐ", "ojoɡɯ"],  // デジタル大辞泉 漢字項目「泳」(kotobank) "えい【泳】［漢字項目］ ［音］エイ ［訓］およぐ" https://kotobank.jp/word/泳; IPA: 訓 およぐ in modern pronunciation
+    ja_chu: ["泳ぐ", "ojoɡu"],  // 精選版 日本国語大辞典「泳ぐ」(kotobank) "人や動物が手足やひれなどを動かして、水中・水面を進む。[初出の実例]「池にをよく魚、山になく鹿をだに」(源氏物語（1001‐14頃）手習)" https://kotobank.jp/word/泳ぐ; IPA: Heian kana をよく/およく, rendered in the row's style (u not ɯ). The dictionary notes 古くは「およく」ともいったか, so a voiceless g is possible
   }
 };

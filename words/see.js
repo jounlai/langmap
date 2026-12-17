@@ -578,6 +578,11 @@ WORDS.see = {
     mnc: "plain",
     sn: "bona",
     bxr: "plain",
+    el_kath: "plain",
+    pi: "pasyati",
+    ja_kanbun: "mi",
+    cmg: "uje",
+    it_dan: "weyd",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1135,5 +1140,10 @@ WORDS.see = {
     mnc: ["ᡨᡠᠸᠠᠮᠪᡳ", "tuwambi"],  // en.wiktionary via kaikki.org (Manchu) "ᡨᡠᠸᠠᠮᠪᡳ tuwambi [tʰwäm.pi] — to look; to see; to watch"; IPA: Möllendorff romanization read phonemically as in row ᠵᡝᠮᠪᡳ /dʒəmbi/
     sn: ["kuona", "kuona"],  // en.wiktionary via kaikki.org (Shona) "ona — to see"; IPA: regular Shona orthography; ku- infinitive as in row kudya /kudja/
     bxr: ["хараха", "xaraxa"],  // en.wiktionary via kaikki.org (Buryat) "хараха — to see"; IPA: regular Buryat Cyrillic; -ха infinitive as in row эдихэ /edixe/
+    el_kath: ["βλέπω", "ˈvlepo"],  // el.wiktionary βλέπω "{{ΔΦΑ|el|ˈvle.po}} # αντιλαμβάνομαι την ύπαρξη αντικειμένων με τα μάτια μου" https://el.wiktionary.org/wiki/βλέπω; IPA: Wiktionary IPA; 1sg like the row's ἐσθίω/πίνω
+    pi: ["पस्सति", "pasːati"],  // en.wiktionary passati (Pali) "passati ... # to see (Sinhala Dīghanikāya quote)" https://en.wiktionary.org/wiki/passati; IPA: regular spelling; the row writes double consonants with ː (अग्गि /aɡːi/)
+    ja_kanbun: ["見る", "miɾɯ"],  // デジタル大辞泉 漢字項目「見」(kotobank) "けん【見】［漢字項目］ ［音］ケン ゲン ［訓］みる みえる みせる" https://kotobank.jp/word/見; IPA: the 訓 みる read in modern pronunciation like the row (飲む /nomɯ/)
+    cmg: ["ᠦᠵᠡ-", "ydʒe-"],  // en.wiktionary үзэх (Mongolian), script ᠦᠵᠡᠬᠦ "{{mn-verb|ᠦᠵᠡᠬᠦ}} # to see" IPA: verb stem with hyphen like the row's ᠢᠳᠡ- /ide-/; ǰ = dʒ
+    it_dan: ["vedere", "veˈdere"],  // Dante, Inferno XXI 4, 26, 28, it.wikisource "restammo per veder l’altra fessura … che, per veder, non indugia ’l partire" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXI; IPA: regular Italian spelling; full infinitive like the row's mangiare
   }
 };

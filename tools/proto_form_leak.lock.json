@@ -1186,5 +1186,17 @@
     "proto": "p_tun",
     "ruling": "inherited",
     "note": "Jurchen nure 'wine' continues Proto-Tungusic *nure (Manchu nure) — inheritance on a corpus row, not a leak. Ruled 2026-12-17 (gap survey round 5)."
+  },
+  "cmg|come": {
+    "form": "ire-",
+    "proto": "pmng",
+    "ruling": "inherited",
+    "note": "Middle Mongol (Secret History / Muqaddimat al-Adab) attests the verb stem directly; it is identical to the reconstructed Proto-Mongolic form because Middle Mongol is close to it. Attested, not reconstructed (gap survey 2026-12-17)."
+  },
+  "cmg|know": {
+    "form": "mede-",
+    "proto": "pmng",
+    "ruling": "inherited",
+    "note": "Middle Mongol (Secret History / Muqaddimat al-Adab) attests the verb stem directly; it is identical to the reconstructed Proto-Mongolic form because Middle Mongol is close to it. Attested, not reconstructed (gap survey 2026-12-17)."
   }
 }

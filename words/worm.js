@@ -461,6 +461,12 @@ WORDS.worm = {
     io: "wrmis",
     sco: "wrmis",
     tet: "plain",
+    szl: "plain",
+    de_lut: "wrmis",
+    ja_chu: "yin",
+    pi: "kwrmis",
+    frr: "wrmis",
+    wym: "wrmis",
   },
   family2: {
     pt_br: "wrmis",
@@ -892,5 +898,11 @@ WORDS.worm = {
     io: ["vermo", "ˈvermo"],  // io.wiktionary vermo "Reptanta animaleto qua ne havas osti … en: worm; maggot, grub / de: Wurm / fr: ver" https://io.wiktionary.org/wiki/vermo; IPA: regular Ido orthography, penultimate stress as the row's kapo ˈkapo
     sco: ["worm", "wʌrm"],  // Dictionaries of the Scots Language, SND s.v. WORM "WORM, noun; verb. Also worum …, wirm …; wurrum. [wʌr(ə)m; chiefly Shetland wɪrm] Scots forms and usages. I. n. Scots forms of English worm" https://dsl.ac.uk/entry/snd/worm; IPA: SND pronunciation [wʌr(ə)m] (general, non-Shetland), without the optional epenthetic schwa
     tet: ["ular", "ular"],  // en.wiktionary ular (Tetum); en.wiktionary worm translation table (Tetum: ular) "ular # worm" https://en.wiktionary.org/wiki/ular; IPA: phonemic Tetum orthography, as the row's ulun ulun, ahi ahi
+    szl: ["glizda", "ˈɡlizda"],  // Dykcjōnorz Ślōnskij Godki, dykcjonorz.eu/dykcjonorz/glizda: 'glizda – dżdżownica (pol.)', rodzaj ż.; example 'Po deszczu glizdy wylazujōm ze ziymie' "pol 'dżdżownica' → szl 'glizda', rzeczownik, żyński rōd; zdrzodlo: Nikel E., Die polnische Mundart des oberschlesischen Industriebezirks, Berlin 1908" https://silling.org/sileslownik/; IPA: Regular Ślabikŏrz spelling with penultimate stress, as in the row's own samples (woda /ˈvɔda/) [verifier: Silling SileSłownik is behind a patron login, so the drafted source could not be reopened. The word is confirmed in dykcjonorz.eu with the meaning dżdżownica 'e]
+    de_lut: ["Wurm", "vʊrm"],  // Luther Bible 1545 (Biblia Deudsch, letzte Hand), Isaiah 66:24 and Job 25:6, via bibel-online.net "Denn jr Wurm wird nicht sterben vnd jr Fewr wird nicht verlesschen (Jes 66:24); ein Menschen Kind / der wurm (Hiob 25:6)" https://www.bibel-online.net/buch/luther_1545_letzte_hand/jesaja/66/; IPA: Row convention, which gives Early New High German modern-type IPA (Mutter /ˈmʊtər/, Hund /hʊnt/). Monosyllable, so no stress mark
+    ja_chu: ["蚯蚓", "mimizu"],  // 精選版 日本国語大辞典 (kotobank), みみず【蚯蚓】 "みみず【蚯蚓】① 貧毛目に属する環形動物の総称… [初出の実例]「力なき蝦 骨なき美々須(ミミズ)」(催馬楽)" https://kotobank.jp/word/%E8%9A%AF%E8%9A%93; IPA: Row convention for historical kana: ず=zu, distinct from づ=dzu as in row 水 /midzu/
+    pi: ["किमि", "kimi"],  // Pali Text Society Pali-English Dictionary, p. 215 (via DSAL) "Kimi m. [Vedic kṛmi] a worm, vermin: setā kimī kaṇha-sīsā A iii. 241" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=kimi; IPA: Regular Pali (Devanagari) transliteration, as in the row (सप्प /sapːa/)
+    frr: ["wörm", "vœrm"],  // en.wiktionary 'wörem' (North Frisian), which lists the alternative form wörm for Mooring "Alternative forms: wörm (Mooring), Würem (Sylt) … wörem m (Föhr-Amrum) worm" https://en.wiktionary.org/wiki/w%C3%B6rem; IPA: Mooring row rule: w=v (wååder /ˈvɔːdɐ/), short ö=œ (hönj /hœɲ/)
+    wym: ["wüm", "vym"],  // pl.wiktionary 'wüm' (język wilamowski), citing Gara 2003 p. 98 "wüm, rzeczownik, rodzaj męski: (1.1) zool. robak; lp wüm, lm wiym; alt. ortografia vūəm" https://pl.wiktionary.org/wiki/w%C3%BCm; IPA: Row orthography rule: w=v (woser /ˈvɔsɐ/), ü=y (mütter /ˈmytɐ/). Monosyllable without a stress mark
   }
 };

@@ -631,6 +631,12 @@ WORDS.what = {
     sc: "plain",
     lij: "plain",
     syc: "ma",
+    pi: "kwid",
+    vot: "mi",
+    bar: "kwid",
+    frr: "kwid",
+    cmg: "plain",
+    ja_kanbun: "nani",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1227,5 +1233,11 @@ WORDS.what = {
     sc: ["ite", "ˈite"],  // Wiktionary (Sardinian ite) "Sardinian ite, IPA /ˈite/; pronoun # (interrogative) what" https://en.wiktionary.org/wiki/ite; IPA: Wiktionary IPA
     lij: ["cöse", "ˈkɔːse"],  // Wiktionary (Ligurian cöse) "Ligurian cöse, IPA /ˈkɔːse/; pronoun # (interrogative) what" https://en.wiktionary.org/wiki/cöse; IPA: Wiktionary IPA
     syc: ["ܡܢܐ", "maːnaː"],  // Wiktionary (Classical Syriac ܡܢܐ, etym. 4) citing Brockelmann 1995 p. 393b and CAL "IPA [mɑnɑ] Pronoun {{head|syc|pronoun|tr=mānā}} # alternative form of ܡܢ (mān) 'what; why'" https://en.wiktionary.org/wiki/ܡܢܐ; IPA: Wiktionary IPA + translit mānā, in row style (ܫܢܬܐ ʃattaː)
+    pi: ["किं", "kiŋ"],  // Pali Text Society Pali-English Dictionary, entry Ka˚, via DSAL "Ka˚ (pron. interr.) ... who? — m. ko, f. kā (nt. kiŋ, q. v.)" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=ka&searchhws=yes&matchtype=exact; IPA: PTS writes kiŋ; row writes niggahita as ŋ (अहं /ahaŋ, त्वं /tvaŋ)
+    vot: ["mikä", "ˈmikæ"],  // Wiktionary Votic entry (kaikki.org extract) "mikä (pron) /ˈmikæ/ :: what | which, that, what" https://en.wiktionary.org/wiki/mik%C3%A4; IPA: Wiktionary phonemic IPA
+    bar: ["wos", "vɔːs"],  // Wiktionary Bavarian entry (Central/East Bavarian) "(interrogative) what — Wos gibts'n heid z'Mittåg? 'What's for lunch today?'" https://en.wiktionary.org/wiki/wos; IPA: Wiktionary IPA /vɔːs/
+    frr: ["wat", "vat"],  // Wiktionary North Frisian entry (Föhr-Amrum, Mooring, Sylt) "wat (pron) (Föhr-Amrum, Mooring, Sylt) what (which thing)" https://en.wiktionary.org/wiki/wat; IPA: row orthography rule w=/v/, a=/a/ (wååder /ˈvɔːdɐ, mam /mam)
+    cmg: ["ᠶᠠᠭᠤ", "jaɣu"],  // Wiktionary Mongolian entry юу (Mongolian-script form) # what" https://en.wiktionary.org/wiki/%D1%8E%D1%83; IPA: row's script transliteration (ᠶᠢᠨ /jin, ᠮᠢᠭᠤᠢ /miɣui)
+    ja_kanbun: ["何", "nani"],  // デジタル大辞泉 (kotobank) 漢字項目 何 "か【何】［漢字項目］［訓］なに なん いずれ なんぞ 物事を問いただす疑問詞" https://kotobank.jp/word/%E4%BD%95; IPA: kun reading なに
   }
 };

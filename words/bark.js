@@ -438,6 +438,12 @@ WORDS.bark = {
     hy_grab: "plain",
     syc: "plain",
     la_late: "cortex",
+    tpn: "plain",
+    ie: "cortex",
+    fr_class: "scortea",
+    it_dan: "scortea",
+    es_sgl: "cortex",
+    el_kath: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -835,5 +841,11 @@ WORDS.bark = {
     hy_grab: ["կեղեւ", "keʁev"],  // en.Wiktionary կեղև (Old Armenian; classical spelling կեղեւ) "bark; peel; rind; husk; shell — borrowing from Aramaic, cf. Syriac ܩܠܦܬܐ"; IPA: Classical Armenian letter values as row (ղ ʁ as in չիղջ tʃʰiʁdʒ; եւ ev)
     syc: ["ܩܠܦܬܐ", "qlaːftaː"],  // CAL (Comprehensive Aramaic Lexicon) qlph, qlptˀ + en.Wiktionary ܩܠܦܬܐ "CAL: qlph, qlptˀ (qlāp̄ā, qlāp̄tā) n.f. 1 bark — Qumran, Syr; P Gn30:37 ܩ̈ܠܦܐ ܚܘܪ̈ܬܐ. Wiktionary IPA [q(ə)lɑftɑ]" https://cal.huc.edu/oneentry.php?lemma=qlph%20N; IPA: Wiktionary IPA, row length style
     la_late: ["cortex", "ˈkɔrteks"],  // en.Wiktionary cortex (Latin); IE-CoR Latin BARK cortex "cortex: the bark of a tree; the bark of a cork tree"; IPA: row's Late Latin rules (short o → ɔ as focus ˈfɔkos; unstressed short e → e as vespertilio)
+    tpn: ["pé", "pɛ"],  // en.wiktionary 'pé', Old Tupi, Etymology 2 (refs: Navarro 2013, Dicionário de tupi antigo, pp. 44–45 s.v. (a)pé; Nikulin 2020; Rodrigues) "pé (noun): # shell; carapace ... # scale ... # bark (exterior covering of a tree) #: Synonyms: apé, ypé ... Pronunciation: IPA /ˈpɛ/" https://en.wiktionary.org/wiki/p%C3%A9#Old_Tupi; IPA: Wiktionary pronunciation /ˈpɛ/; stress mark dropped because the row writes monosyllables without stress (ʼy /ʔɨ/, sy /sɨ/)
+    ie: ["cortice", "korˈtitse"],  // en.wiktionary Appendix:Interlingue Swadesh list "58 | bark (of tree) | cortice" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: c before e/i = [ts]; stress on the vowel before the last consonant (same pattern as row pollice poˈlitse)
+    fr_class: ["escorce", "ekɔrs"],  // Dictionnaire de l'Académie française, 1694 (ARTFL) "ESCORCE. s. f. Peau d'un arbre, ou d'une plante boiseuse … peler l'escorce" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: 1694 spelling with silent preconsonantal s (row isle /il/); final -e mute as in row pierre pjɛr
+    it_dan: ["scorza", "ˈskɔrtsa"],  // Dante, Divina Commedia, Inferno XIII (Project Gutenberg #1000) "per l'alber giù, rompendo de la scorza" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography; z after r = [ts]
+    es_sgl: ["corteza", "koɾˈtedza"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "ninguna que en su lisa corteza no tenga grabado y escrito el nombre de …; las cortezas de los árboles" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row's Golden Age sibilant convention: z = dz (row nariz naˈɾidz), ç/c = ts
+    el_kath: ["φλοιός", "fliˈos"],  // LSJ via Logeion "φλοιός, ὁ, (φλέω) bark of trees" https://logeion.uchicago.edu/φλοιός; IPA: Modern reading: φ = f, οι = i (row σεισμός siˈzmos)
   }
 };

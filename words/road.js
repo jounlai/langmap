@@ -676,6 +676,13 @@ WORDS.road = {
     ar_ps: "tariq",
     io: "via",
     enm: "wegaz",
+    ie: "strata",
+    fr_class: "camminus",
+    it_dan: "via",
+    es_sgl: "camminus",
+    de_lut: "wegaz",
+    en_em: "wegaz",
+    el_kath: "plain",
   },
   routes: {
     zalan: {"color":"#2563eb","emoji":"🌴","en":"Austronesian *zalan (jalan, dalan, ala)","ja":"オーストロネシア祖語 *zalan (jalan, dalan, ala)","ko":"오스트로네시아 조어 *zalan (jalan, dalan, ala)","zh":"原始南岛语 *zalan (jalan, dalan, ala)","yue":"原始南島語 *zalan (jalan, dalan, ala)","vi":"tiếng Nam Đảo nguyên thủy *zalan (jalan, dalan, ala)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *zalan (jalan, dalan, ala)","id":"Proto-Austronesia *zalan (jalan, dalan, ala)","hi":"आदि-ऑस्ट्रोनेशियाई *zalan (jalan, dalan, ala)","de":"uraustronesisch *zalan (jalan, dalan, ala)","fr":"le proto-austronésien *zalan (jalan, dalan, ala)","it":"il protoaustronesiano *zalan (jalan, dalan, ala)","es":"el protoaustronesio *zalan (jalan, dalan, ala)","pt":"o proto-austronésio *zalan (jalan, dalan, ala)","ru":"праавстронезийское *zalan (jalan, dalan, ala)","uk":"праавстронезійське *zalan (jalan, dalan, ala)","ar":"الأسترونيزية الأم *zalan (jalan، dalan، ala)","he":"הפרוטו-אוסטרונזית *zalan (jalan, dalan, ala)","sw":"Kiaustronesia asilia *zalan (jalan, dalan, ala)"},
@@ -1335,5 +1342,12 @@ WORDS.road = {
     ar_ps: ["طريق", "tˤaˈriːʔ"],  // en.wiktionary طريق, South Levantine Arabic section "ajp-IPA ṭarīʔ <p:tˤɑˈriːʔ> … # way, road, track, route" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary phonemic form
     io: ["voyo", "ˈvojo"],  // en.wiktionary voyo (Ido); en.wiktionary road translation table (Ido: choseo, voyo) "voyo # road, way" https://en.wiktionary.org/wiki/voyo; IPA: regular Ido orthography (y = /j/, penultimate stress) as the row's kapo ˈkapo, nazo ˈnazo
     enm: ["wey", "wæi̯"],  // en.wiktionary wey (Middle English) "IPA /wæi̯/ … # way" https://en.wiktionary.org/wiki/wey; IPA: Wiktionary pronunciation /wæi̯/; the general Middle English word for a way or road [verifier: Confirmed: /wæi̯/, 'way'. The non-syllabic mark is kept, as in the row's reyn ræi̯n.]
+    ie: ["strada / via", "ˈstrada / ˈvia"],  // en.wiktionary Appendix:Interlingue Swadesh list "170 | road | strada, via" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Regular spelling; row already has Via Galactic ˈvia
+    fr_class: ["chemin", "ʃəmɛ̃"],  // Dictionnaire de l'Académie française, 1694 (ARTFL) "CHEMIN. s. m. Voye, route, espace par lequel on va d'un lieu à un autre … chemin battu, frayé" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: ch = ʃ, e = ə (row cheval ʃəval), in = ɛ̃ (row chien ʃjɛ̃)
+    it_dan: ["via / cammino", "ˈvia / kamˈmino"],  // Dante, Divina Commedia, Inferno I (Project Gutenberg #1000) "Nel mezzo del cammin di nostra vita … ché la diritta via era smarrita; anzi 'mpediva tanto il mio cammino" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography, geminate mm
+    es_sgl: ["camino", "kaˈmino"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "volvieron al camino real y siguieron por él a la ventura" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular orthography
+    de_lut: ["Weg", "veːk"],  // Luther Bible 1545, Matthäus 7:13-14 "Denn die Pforte ist weit / vnd der weg ist breit / der zur Verdamnis abfüret" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/7/; IPA: Final devoicing as row Berg bɛrk, Mond moːnt; long e
+    en_em: ["way", "wɛː"],  // King James Bible 1611, Matthew 7:13 (Project Gutenberg #10) "for wide is the gate, and broad is the way, that leadeth to destruction" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row's own milkie way = mɪlki wɛː
+    el_kath: ["ὁδός", "oˈðos"],  // LSJ via Logeion "ὁδός, ἡ … I of Place, way, road" https://logeion.uchicago.edu/ὁδός; IPA: Modern reading δ = ð (row δένδρον ˈðenðron)
   }
 };

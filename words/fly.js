@@ -551,6 +551,14 @@ WORDS.fly = {
     cu: "leteti",
     ssw: "plain",
     nd: "plain",
+    ja_chu: "plain",
+    it_dan: "volare",
+    fr_class: "volare",
+    en_em: "fleugana",
+    vot: "lenta",
+    fkv: "lenta",
+    fit: "lenta",
+    mwl: "volare",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1070,5 +1078,13 @@ WORDS.fly = {
     cu: ["летѣти", "letæti"],  // en.wiktionary via kaikki.org (Old Church Slavonic) "летѣти — to fly"; IPA: row convention ѣ = æ (горѣти /ɡoræti/); infinitive like ꙗсти /jasti/
     ssw: ["kuphapha", "kupʰapʰa"],  // en.wiktionary via kaikki.org (Swazi) "phapha — to fly"; IPA: regular orthography (ph = pʰ); ku- infinitive as in row kudla /kuɮa/
     nd: ["ukundiza", "ukundiza"],  // en.wiktionary via kaikki.org (Northern Ndebele) "ndiza — to fly"; IPA: regular orthography; uku- infinitive as in row ukudla /ukuɮa/
+    ja_chu: ["飛ぶ", "tobu"],  // 精選版 日本国語大辞典 (kotobank) と・ぶ【飛・跳】 "① 空をかける。鳥や飛行機などが空中を行く。… 「天登夫 (トブ) 鳥も使そ」(古事記)" https://kotobank.jp/word/飛ぶ; IPA: Kana とぶ, row's dictionary-form verbs (飲む /nomu/)
+    it_dan: ["volare", "voˈlare"],  // Dante, Divina Commedia (Gutenberg #1012), Purg. XXV "per voglia di volare, e non s’attenta" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row's infinitives in -are (mangiare /manˈdʒare/)
+    fr_class: ["voler", "vɔle"],  // La Fontaine, Fables (Gutenberg #56327) "Pour voler et prendre l'essor," https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Infinitive -er = e as in manger /mɑ̃ʒe/; open ɔ as in dormir /dɔrmir/
+    en_em: ["flie", "fləi"],  // KJB 1611 original spelling, Gen 1:20 "and foule that may flie aboue the earth in the open firmament of heauen" https://freely-given.org/OBD/KJB-1611/byC/GEN_C1.htm; IPA: Row's əi; same element in butterfly /ˈbʊtərfləi/
+    vot: ["lentää", "ˈlentæː"],  // Vadja keele sõnaraamat (EKI) "lentää … lennata | vn летать, лететь … P kultanokka esimeizess tševääl lennäʙ" https://eki.ee/dict/vadja/index.cgi?Q=lentää&F=M; IPA: Infinitive headword like the row's süüvvä /ˈsyːvːæ/; ää = æː
+    fkv: ["lenttäät", "ˈlentːæːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup fly "fly (verb) 1. (verb) lenttäät Vi flyr til Vadsø i morgen. Huomena met lennämä Vesisaarheen." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=fly; IPA: Row orthography: geminates written ː (rapukka /ˈrɑpukːɑ/), long vowels ː
+    fit: ["lentää", "ˈlentæː"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup flyga "flyga (V) 1. (V) lentaa Je, (V) lentää Je,Kie,To" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=flyga; IPA: Row orthography; the variant marked for all three dialect areas
+    mwl: ["bolar", "buˈlaɾ"],  // pt.wiktionary bolar (Mirandês section) "={{-mwl-}}= … ==Verbo== {{oxítona|bo|lar|língua=mwl}} # voar" https://pt.wiktionary.org/wiki/bolar; IPA: Source gives final stress; row raises pretonic o to u (coraçon /kuɾɐˈsõŋ/) and writes r as ɾ (amor /aˈmoɾ/)
   }
 };

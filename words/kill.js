@@ -558,6 +558,18 @@ WORDS.kill = {
     st: "buda",
     nso: "buda",
     nd: "buda",
+    bzg: "plain",
+    vot: "tappa",
+    egl: "plain",
+    pi: "plain",
+    cop: "plain",
+    h_vedic: "plain",
+    hbo: "plain",
+    arc: "qatal",
+    cmg: "plain",
+    ojp: "plain",
+    ja_chu: "plain",
+    ja_kanbun: "plain",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1092,5 +1104,17 @@ WORDS.kill = {
     st: ["ho bolaya", "ho bolaja"],  // en.wiktionary bolaya (Sotho), from Proto-Bantu *-bʊ́daga "==Sotho== Verb: to kill" https://en.wiktionary.org/wiki/bolaya; IPA: regular Sesotho spelling (y = j), infinitive ho as in the row's ho ja /ho dʒa/
     nso: ["go bolaya", "ɣo βolaja"],  // en.wiktionary bolaya (Northern Sotho) "==Northern Sotho== Verb: to kill" https://en.wiktionary.org/wiki/bolaya; IPA: regular Sepedi spelling, infinitive go as in the row's go ja /ɣo dʒa/ [verifier: en.wiktionary bolaya, Northern Sotho section: 'to kill', confirmed. The nso row writes b as β (mobu moβu, thaba ˈtʰaβa, seboko seβoko), so the IPA becomes ɣo βo]
     nd: ["ukubulala", "ukuɓulala"],  // en.wiktionary bulala (Northern Ndebele) "==Ndebele== Verb (búlála): to kill" https://en.wiktionary.org/wiki/bulala; IPA: regular Ndebele spelling, uku- infinitive as in the row's ukudla [verifier: en.wiktionary bulala, Northern Ndebele section: {{nd-verb|búlála}} 'to kill', confirmed. The nd row writes b as implosive ɓ (ukuqabuza ukuǃaɓuza, komhlaba komɬa]
+    bzg: ["pacha", "patʃa"],  // ABVD, Favorlang (Ogawa 2003 edition of Happart's 1650 Favorlang vocabulary, FavOL03) and Ferrell 1969 (FavF69); also Tsuchida 1982 Babuza list item (7) = Favorlang "to kill | pacha (FavOL03); to kill | pacha (FavF69); to kill | pacha (7) (Babuza Ts82)" https://abvd.eva.mpg.de/austronesian/language.php?id=831; IPA: Row orthography rule: Favorlang ch = /tʃ/ (row: die macha /matʃa/, fire chau /tʃau/); row draws on the same Favorlang source
+    vot: ["tappa", "ˈtɑpːɑ"],  // English Wiktionary 'tappa' (Votic), via kaikki.org "tappa (verb) to kill; to beat (flax) — /ˈtɑpːɑː/, [ˈtɑpːɑ]. From Proto-Finnic *tappadak."; IPA: Source phonetic form [ˈtɑpːɑ], written the way the row writes verbs (süüvvä /ˈsyːvːæ/ with a short final vowel).
+    egl: ["amazèr", "amaˈθɛːr"],  // English Wiktionary 'amazèr' (Emilian, Bologna), via kaikki.org "amazèr (verb) to kill; to slay [Bologna] — /amaˈθɛːr/. From mâza."; IPA: Source IPA for Bolognese. The infinitive matches the row's verb form (magnèr /maˈɲɛːr/).
+    pi: ["हनति", "hanati"],  // PTS Pali-English Dictionary (DSAL), s.v. hanati "Hanati 1 (& hanti) [han or ghan to smite … Av. jainti to kill] … 3rd pl. hananti Sn 669 … ppr. a-hanaŋ not killing D i.116"; IPA: Regular romanisation rule; 3sg present, as the row uses for eat (खादति /kʰaːdati/).
+    cop: ["ϩⲱⲧⲃ", "hoːtəb"],  // English Wiktionary 'ϩⲱⲧⲃ' (Coptic, Sahidic; cites Crum), via kaikki.org "ϩⲱⲧⲃ (verb) to kill [Sahidic, transitive/intransitive]; noun: murder. Inherited from Demotic ẖtb 'to kill', Egyptian ẖdb."; IPA: The row's Sahidic reading convention: ⲱ = oː, epenthetic ə between final consonants (ⲡⲱϩⲥ /poːhəs/). Compare Bohairic ϧⲱⲧⲉⲃ /ˈxoːtəb/ in the same source.
+    h_vedic: ["हन्ति", "ɦɐ́nti"],  // Monier-Williams (Cologne), s.v. han; accent from English Wiktionary हन्ति (tr. hánti) "1. han cl. 2. P. hanti (3 pl. ghnanti …) to strike, beat … RV. &c.; to smite, slay, hit, kill, mar, destroy"; IPA: Accented 3sg present hánti, written in the row's style (अत्ति /ɐ́tti/).
+    hbo: ["הרג", "hɔːˈraɣ"],  // Strong's H2026 / BDB (biblehub.com), הָרַג "Original Word: הָרַג … Transliteration: harag … NASB: killed, kill, slain, slay … 1. to smite with deadly intent"; IPA: Tiberian vocalisation הָרַג, read the way the row reads its qal perfects (אכל /ʔɔːˈχal/); unpointed surface, as in the row. [verifier: Confirmed הָרַג 'kill, slay'. The row marks post-vocalic begadkefat spirantization (דֹּב /doːv/, אכל /ʔɔːˈχal/, ילד /ˈjɛlɛð/), so the final gimel without dagesh]
+    arc: ["קְטַל", "qətˤal"],  // Strong's H6992 (Biblical Aramaic), biblehub.com "Original Word: קְטַל … Transliteration: qtal … KJV: slay NASB: slain, kill, killed, slay, slew … 1. to kill"; IPA: Pointed form read with the row's conventions: ט = tˤ (טוּרָא /tˤuːraː/), q, vocal shewa = ə.
+    cmg: ["ᠠᠯᠠ-", "ala-"],  // English Wiktionary 'алах' (Mongolian), via kaikki.org "алах: to kill, assassinate, execute, massacre, murder, slaughter, slay … From Proto-Mongolic *ala-."; IPA: Stem written as the row writes verbs (ᠤᠭᠤ- /uɣu-/). The source gave no script form here; the vertical spelling of the stem ala- follows the regular orthography.
+    ojp: ["殺す", "kərəsu"],  // 精選版 日本国語大辞典 (kotobank), ころ・す【殺】; English Wiktionary ko2ro2su (< Proto-Japonic *kərəsu) "[初出の実例]「大き戸より 窺ひて 許呂佐(コロサ)むと すらくを知らに 姫遊びすも」(日本書紀（720）崇神一〇年九月・歌謡)"; IPA: Man'yōgana 許呂 = ko2 ro2 (乙類). The row writes o2 as ə (鳥 /təri/).
+    ja_chu: ["殺す", "koɾosu"],  // 精選版 日本国語大辞典 (kotobank), ころ・す【殺】 "「病の莚に沈むで…家にては不殺(ころさ)じと思て」(今昔物語集（1120頃か）三一)"; IPA: Middle Japanese kana ころす, written the way the row writes its verbs (見る /miɾu/, 死ぬる /ɕinuɾu/: ɾ for r, su unchanged).
+    ja_kanbun: ["殺す", "koɾosɯ"],  // 普及版 字通 (kotobank), 殺 [字訓] へらす・ころす "殺 … [字音] サツ・サイ・セツ [字訓] へらす・ころす"; IPA: Kun-reading ころす, written in the row's IPA style (ɯ for u: 骨 /hone/, 熊 /kɯma/, 杜鵑 /hototoɡisɯ/).
   }
 };

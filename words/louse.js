@@ -740,6 +740,8 @@ WORDS.louse = {
     lb: "lus",
     li: "lus",
     om: "plain",
+    ie: "pediculus",
+    egl: "pediculus",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1442,5 +1444,7 @@ WORDS.louse = {
     lb: ["Laus", "læːʊ̯s"],  // en.Wiktionary Laus (Luxembourgish) + IE-CoR Luxembourgish LOUSE "Laus: louse (insect); IPA /læu̯s/ [læˑʊ̯s]. IE-CoR Laus [læːʊs]"; IPA: Wiktionary/IE-CoR phonetic form
     li: ["loes", "luːs"],  // li.wiktionary loes (AGL; Mofers lemma) "loes v (Nederlands: luis) /lú:s/ — e deil vleugelloze bieëster ... die es parresiet laeven op plantje, bieëster en miense"; IPA: li.wiktionary Mofers IPA, tone mark dropped
     om: ["injiraan", "indʒiraːn"],  // en.Wiktionary injiraan (Oromo) "injiraan: lice (Animals, Arthropods)"; IPA: Oromo regular Qubee spelling (j = dʒ, aa = aː) as row (bishaan biʃaːn)
+    ie: ["pedicul", "peˈdikul"],  // ie.wiktionary Apéndice:anglés-interlingue l "LOUSE -- pedicul (-at, -ut)" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_l; IPA: Interlingue stress rule: the ending -ul does not take stress (as in the row's insul /ˈinsul/, ocul /ˈokul/), so stress falls on -dic-
+    egl: ["bdòc'", "bdɔːtʃ"],  // en.Wiktionary Emilian bdòc' (tagged Bologna, from Latin peduculus); also the Bolognese syncope study (Vitali) found by search, which lists bdòc' 'pidocchio' "bdòc' (Bologna) — louse; IPA /ˈbdɔːt͡ʃ/" https://en.wiktionary.org/wiki/bdòc%27; IPA: Wiktionary /ˈbdɔːt͡ʃ/, written with a plain tʃ (the row's bare-affricate convention) and no stress mark on a monosyllable, as in làt /lat/
   },
 };

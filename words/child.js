@@ -597,6 +597,16 @@ WORDS.child = {
     ar_ps: "plain",
     tlh: "plain",
     io: "infans",
+    xlu: "plain",
+    el_kath: "pehw",
+    ojp: "plain",
+    it_dan: "infans",
+    es_sgl: "ninnus",
+    fr_class: "infans",
+    en_em: "kelthaz",
+    vot: "lapci",
+    fkv: "plain",
+    fit: "plain",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1168,5 +1178,15 @@ WORDS.child = {
     ar_ps: ["ولد", "ˈwalad"],  // Wiktionary, South Levantine Arabic 'ولد' etymology 2 (audio Jerusalem) "ajp-IPA walad<p:ˈwa.lad> … Noun ولد (walad), pl. ولاد ulād — # boy, kid, child; ex. hād walad jdīd bi-ṣaffi 'This is a new kid in my class.'" https://en.wiktionary.org/wiki/ولد; IPA: dictionary IPA ˈwa.lad
     tlh: ["puq", "pʰuqʰ"],  // Okrand, The Klingon Dictionary (TKD), via the boQwI' dictionary data (klingon-assistant-data mem-11-p.xml) "puq | child, offspring | [1] {TKD}" https://github.com/De7vID/klingon-assistant-data; IPA: regular Klingon romanization in the row's style (puqbe' /pʰuqʰbɛʔ/ 'daughter')
     io: ["infanto", "inˈfanto"],  // Wiktionary, Ido entry 'infanto' "Ido infanto (io-IPA) — # infant, child (7 years or younger); derived: infanteto 'baby', infanteso 'childhood'" https://en.wiktionary.org/wiki/infanto; IPA: regular Ido spelling, penultimate stress (matro /ˈmatro/)
+    xlu: ["niwarann(i)-", "ˈniwaran"],  // eDiAna (Munich), lemma /niwarann(i)-/ (INFANS), dictionary entry 1389 "/niwarann(i)-/ (INFANS) ni-wa/i+ra/i-ni- 'child'; HLuw., attested 37 times; nom.sg. INFANS-ní-i-sa ... 'besides these two gender-specific terms, there is also the gender-indifferent /niwarann(i)- ‘child’'" https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/1389; IPA: eDiAna gives the phonemic stem /niwarann(i)-/. I followed this row's convention for stems with a bracketed final vowel (warwalan(a)- → ˈwarwalan, tappān(i)- → ˈtapːaːn): initial stress, bracketed vowel dropped. The final geminate is simplified to n because ː is never written word-finally in this row.
+    el_kath: ["παιδίον", "peˈðion"],  // el.wiktionary παιδίον (grc; refs Liddell, Logeion) "παιδίον, -ου το (υποκ.) # μικρό παιδί" https://el.wiktionary.org/wiki/παιδίον; IPA: Row's modern reading (αι=e, δ=ð), as in καρδία /karˈðia/, πτηνόν /ptiˈnon/
+    ojp: ["子", "ko"],  // 精選版 日本国語大辞典 (kotobank) こ【子・児】, citing Man'yōshū 5.803 "「銀も金も玉も何せむにまされる宝古 (コ) にしかめやも」(万葉集 五・八〇三)" https://kotobank.jp/word/子; IPA: Man'yōgana 古 = ko (甲類); the row writes kō1 as plain o (雲 /kumo/)
+    it_dan: ["fanciullo", "fanˈtʃullo"],  // Dante, Divina Commedia (Gutenberg #1012), Purg. XVI "che sempre a guisa di fanciullo scherza" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row rules: ci = tʃ, geminate ll doubled (cavallo /kaˈvallo/)
+    es_sgl: ["niño", "ˈniɲo"],  // Cervantes, Don Quijote (Gutenberg #2000) "a lo cual este niño dijo: ''Señor, no me azota" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row reads ñ as ɲ (araña /aˈɾaɲa/)
+    fr_class: ["enfant", "ɑ̃fɑ̃"],  // La Fontaine, Fables (Gutenberg #56327), preface "Dites à un enfant que Crassus…" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Nasal ɑ̃ as in the row's dent /dɑ̃/, éléphant /elefɑ̃/
+    en_em: ["child", "tʃəild"],  // KJB 1611 original spelling, Gen 21:8 "And the child grew, and was weaned" https://freely-given.org/OBD/KJB-1611/byC/GEN_C21.htm; IPA: Row's əi for ME ī before -ld (wife /wəif/)
+    vot: ["lahsi", "ˈlahsi"],  // Vadja keele sõnaraamat (EKI) "lahsi … 1. laps | vn ребёнок, дитя" https://eki.ee/dict/vadja/index.cgi?Q=lahsi&F=M; IPA: Row orthography, initial stress
+    fkv: ["kläppi / lapsi", "ˈklæpːi / ˈlɑpsi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup barn "barn (subst.) 1. (subst.) kläppi 2. (subst.) lapsi 3. (subst.) sikkii" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=barn; IPA: Row orthography; both words given by the same source
+    fit: ["kläppi / lapsi", "ˈklæpːi / ˈlɑpsi"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup barn "barn (N) (N) kläppi, (N) lapsi, (N) lapsukainen … sju barn seittemän lasta" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=barn; IPA: Row orthography; both words from the same source
   }
 };

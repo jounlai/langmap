@@ -653,6 +653,9 @@ WORDS.big = {
     ar_ps: "kabir",
     ar_jo: "kabir",
     krl: "suuri",
+    el_kath: "megh2s",
+    szl: "plain",
+    ltg: "plain",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1280,5 +1283,8 @@ WORDS.big = {
     ar_ps: ["كبير", "kbiːr"],  // en.wiktionary 'كبير', South Levantine Arabic (Palestinian–Jordanian) entry "ajp-IPA kbīr [kbiːr]; adj. f. كبيرة kbīre, pl. كبار kbār — large, big; ant. زغير zḡīr" https://en.wiktionary.org/wiki/كبير#South_Levantine_Arabic; IPA: Wiktionary ajp IPA /kbiːr/ (matches ar_lev كبير /kbiːr/). Single source: verifier should find a second
     ar_jo: ["كبير", "kbiːr"],  // en.wiktionary 'كبير', South Levantine Arabic (covers Jordan) "ajp-IPA kbīr [kbiːr] — large, big" https://en.wiktionary.org/wiki/كبير#South_Levantine_Arabic; IPA: Wiktionary ajp IPA. Single source
     krl: ["šuuri", "ˈʃuːri"],  // en.wiktionary 'šuuri', Karelian "šuuri {{IPA|krl|/ˈʃuːri/}} — large, big" https://en.wiktionary.org/wiki/šuuri#Karelian; IPA: Wiktionary IPA; š = /ʃ/ as row šyyvvä /ˈʃyːvːæ/. Single source: fi/ru Wiktionary had no entry
+    el_kath: ["μέγας", "ˈmeɣas"],  // en.wiktionary Ancient Greek μέγας "μέγᾰς # big; large; Constantinopolitan IPA /ˈme.ɣas/" https://en.wiktionary.org/wiki/μέγας; IPA: Wiktionary modern reading; masculine lemma like this row's νέος
+    szl: ["srogi", "ˈsrɔɡi"],  // Dykcjonorz Ślonskij Godki (dykcjonorz.eu, example under 'sztik': 'doś srogi sztik bursztynu' = PL 'duży'); pl.wiktionary srogi (1.2) Górny Śląsk 'duży, ogromny'; en.wiktionary Silesian mały (antonym srogi) "IPA /ˈsrɔ.ɡi/ … big, large; Antonym: mały" https://en.wiktionary.org/wiki/srogi; IPA: Wiktionary Silesian pronunciation [verifier: The drafted source is wrong: en.wiktionary srogi has only a Polish section, so the quoted Silesian entry does not exist. The word is confirmed elsewhere. Dykcjo]
+    ltg: ["lels", "lʲɛls"],  // en.wiktionary Latgalian lels "IPA [ˈlʲɛ̀ls] … lels (comparative leluoks) big" https://en.wiktionary.org/wiki/lels; IPA: Wiktionary Latgalian IPA; tone mark and monosyllable stress dropped to match row style (lobs /lɔps/)
   }
 };

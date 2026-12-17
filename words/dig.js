@@ -487,6 +487,12 @@ WORDS.dig = {
     enm: "plain",
     quz: "plain",
     quy: "plain",
+    szl: "kopati",
+    de_lut: "grabana",
+    ja_chu: "poru",
+    ojp: "plain",
+    pi: "kanhati",
+    cop: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -942,5 +948,11 @@ WORDS.dig = {
     enm: ["delven", "ˈdɛlvən"],  // en.wiktionary delven (Middle English; cf. MED delven) "IPA /ˈdɛlvən/ # To dig or delve; to remove earth"; IPA: Wiktionary IPA
     quz: ["allay", "ˈaʎaj"],  // en.wiktionary allay (Quechua) "# (transitive) to dig, dig up, dig out, excavate; to harvest tubers"; IPA: Regular orthography (ll = ʎ), infinitive -y like row's mikhuy ˈmikʰuj
     quy: ["allay", "aʎaj"],  // en.wiktionary allay (Quechua) + en dig translations (qu: allay) "# (transitive) to dig, dig up, dig out, excavate"; IPA: Regular orthography, row style without stress (mikuy mikuj)
+    szl: ["kopać", "ˈkɔpatɕ"],  // Dykcjōnorz Ślōnskij Godki, dykcjonorz.eu/dykcjonorz/kopac: 'kopać (sie) – kopać (pol.)', aspekt niedok., 1sg kopia, 3sg kopie "pol 'kopać' → szl 'kopać', niydokōnany czasownik, odmiana -iã, -iesz, -ie" https://silling.org/sileslownik/; IPA: Orthography rule: o=ɔ, ć=tɕ, as in row pić /pitɕ/ and widzieć /ˈvidʑɛtɕ/ [verifier: Silling is paywalled. dykcjonorz.eu confirms the Silesian verb kopać = Polish kopać 'dig', with full conjugation. The IPA follows the row's rules (o=ɔ, ć=tɕ). S]
+    de_lut: ["graben", "ˈɡraːbən"],  // Luther Bible 1545, Luke 16:3, via bibel-online.net "Was sol ich thun? mein Herr nimpt das Ampt von mir / Graben mag ich nicht / So scheme ich mich zu betteln" https://www.bibel-online.net/buch/luther_1545_letzte_hand/lukas/16/; IPA: Row convention (essen /ˈɛsːən/, Name /ˈnaːmə/)
+    ja_chu: ["掘る", "ɸoɾu"],  // 精選版 日本国語大辞典 (kotobank), ほ・る【掘】 "ほ・る【掘】① 地面、岩、木材などに穴をあける。うがつ。[初出の実例]「宮の北の郊原を掘(ホリ)て」(日本書紀)" https://kotobank.jp/word/%E6%8E%98%E3%82%8B; IPA: Row convention: h-row=ɸ (火 /ɸi/, 蛇 /ɸebi/), r=ɾ (見る /miɾu/)
+    ojp: ["掘", "poru"],  // 精選版 日本国語大辞典 (kotobank), ほ・る, quoting Man'yōshū 16.3843 "「何所にそ真朱(まそほ)穿(ほる)岳(をか)…平群の朝臣が鼻の上を穿礼(ほレ)」(万葉集 一六・三八四三)" https://kotobank.jp/word/%E6%8E%98%E3%82%8B; IPA: Row's Old Japanese convention: p for later h (母 /papa/, 火 /pï/). Bare kanji surface, as in row 飛 /təbu/
+    pi: ["खणति", "kʰaɳati"],  // Pali Text Society Pali-English Dictionary, p. 231 (via DSAL) "Khaṇati [fr. khan or khaṇ] 1. to dig, dig out, uproot Dh 247, 337; Sn p. 101" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=khaṇati; IPA: Regular transliteration: kh=kʰ, ṇ=ɳ, 3sg present as in row खादति /kʰaːdati/
+    cop: ["ϣⲓⲕⲉ", "ʃike"],  // Coptic Dictionary Online, entry C5782 (Crum 555b–556a; KoptHWb 308) "ϣⲓⲕⲉ (S), V 'dig'; example: ϫⲉ ϣⲓⲕⲉ ϩⲙ ⲡⲉⲓⲙⲁ ⲛⲁϣⲏⲣⲉ — 'My sons, dig a grave in this place'" https://coptic-dictionary.org/entry.cgi?tla=C5782; IPA: Sahidic letter values used in the row: ϣ=ʃ, final ⲉ=e (ⲟⲩⲉⲣⲏⲧⲉ /uereːte/)
   }
 };

@@ -578,6 +578,15 @@ WORDS.tail = {
     osp: "rapum",
     sco: "tagla",
     co: "cauda",
+    omc: "plain",
+    ie: "cauda",
+    fr_class: "cauda",
+    it_dan: "cauda",
+    es_sgl: "cauda",
+    de_lut: "swanz",
+    en_em: "tagla",
+    el_kath: "plain",
+    ja_chu: "wei",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1135,5 +1144,14 @@ WORDS.tail = {
     osp: ["rabo", "ˈrabo"],  // Tentative Dictionary of Medieval Spanish p.424; Menéndez Pidal, Vocabulario del Cantar de mio Cid (via en.wiktionary 'rabo', Old Spanish) "rabo — tail (caudal appendage of an animal); syn. cola. [R:osp:TDMS|424] [R:osp:VCM|rabos]" https://en.wiktionary.org/wiki/rabo#Old_Spanish; IPA: Row's Old Spanish style: initial r trilled (rio /ˈrio/); spelling b kept as /b/, not v /β/ (bueno /ˈbweno/)
     sco: ["tail", "tel"],  // Dictionaries of the Scots Language, SND 'TAIL' "TAIL, noun; verb. Also taill, tale; tjail (Shetland). Scots forms and usages. [′te(ə)l] I. n. 1. As in English" https://dsl.ac.uk/entry/snd/tail; IPA: SND [te(ə)l]; row's ai = /e/ (rain /ren/)
     co: ["coda", "ˈkoda"],  // fr.wiktionary 'coda' (corse) "coda {{pron|ˈko.da|co}} f. — Queue. Du latin coda" https://fr.wiktionary.org/wiki/coda; IPA: fr.wiktionary IPA ˈko.da
+    omc: ["semsem", "semsem"],  // Middendorf, Das Muchik oder die Chimu-Sprache (1892: 62), cited in Eloranta-Barrera Virhuez 2020 (reduplicated nouns table) "<semsem>/<somsom> 'tail' (Middendorf 1892: 62)" https://www.lotpublications.nl/Documents/563_fulltext.pdf; IPA: Plain letters with their regular values, as in the row (nepæt /nepæt/). Took the first of Middendorf's two variant spellings, which are one word, not two.
+    ie: ["caude", "ˈkaude"],  // en.wiktionary Appendix:Interlingue Swadesh list "69 | tail | caude" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Regular spelling; stress on vowel before last consonant (row cane ˈkane)
+    fr_class: ["queue", "kø"],  // Dictionnaire de l'Académie française, 1694 (ARTFL) "QUEUE. s. f. Ce mot se dit de toutes sortes de bestes … cette partie qui est au bout de l'espine du dos" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: eu = ø as in row feu fø
+    it_dan: ["coda", "ˈkoda"],  // Dante, Divina Commedia, Inferno V and XVII (Project Gutenberg #1000) "cignesi con la coda tante volte; «Ecco la fiera con la coda aguzza»" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography
+    es_sgl: ["cola", "ˈkola"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "era hecha de la cola de un buey" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular orthography
+    de_lut: ["Schwantz", "ʃvants"],  // Luther Bible 1545, Richter 15:4 "fieng drey hundert Füchse / Vnd nam Brende / vnd keret ja einen Schwantz zum andern" https://www.bibel-online.net/buch/luther_1545_letzte_hand/richter/15/; IPA: Luther spelling as row (Fewr, Bawm); sch = ʃ, w = v, tz = ts
+    en_em: ["tail", "teːl"],  // King James Bible 1611, Judges 15:4 (Project Gutenberg #10) "took firebrands, and turned tail to tail, and put a firebrand in the midst" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row convention ai = eː (rain reːn)
+    el_kath: ["οὐρά", "uˈra"],  // LSJ via Logeion "οὐρά, Ion. οὐρή, ἡ, (akin to ὄρρος) tail, of a lion … of a dog" https://logeion.uchicago.edu/οὐρά; IPA: Modern reading ου = u (row οὐράνιον uˈranion)
+    ja_chu: ["尾", "wo"],  // Gakken Zen'yaku Kogo Jiten (Weblio古語辞典) を【尾】 "を 【尾】 名詞 ① （動物の）尾。 出典 拾遺集 恋三 「あしひきの山鳥のをのしだりをの…」" https://kobun.weblio.jp/content/尾; IPA: Historical kana を = /wo/ (wo and o still distinct in this period)
   }
 };

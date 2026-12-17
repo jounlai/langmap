@@ -613,6 +613,10 @@ WORDS.sand = {
     bbc: "plain",
     bm: "plain",
     wo: "plain",
+    pi: "valuka",
+    hbo: "plain",
+    el_kath: "plain",
+    vot: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1199,5 +1203,9 @@ WORDS.sand = {
     bbc: ["horsik", "horsik"],  // Wiktionary 'horsik', citing Warneck 1906 Tobabataksch-Deutsches Wörterbuch p.96 "Toba Batak Noun horsik: sand" https://en.wiktionary.org/wiki/horsik; IPA: regular Toba Batak orthography (row: aek /aek/)
     bm: ["cɛncɛn", "tʃɛntʃɛn"],  // Wiktionary 'cɛncɛn', citing Diarra, Lexique bambara-français-anglais (2010) "Bambara Noun cɛncɛn: sand. Derived terms bacɛncɛn, cɛncɛnkulu …" https://en.wiktionary.org/wiki/cɛncɛn; IPA: regular Bambara orthography c=/tʃ/ (row: ji /dʒi/), tones unmarked as row
     wo: ["suuf", "suːf"],  // Wiktionary 'suuf' (Wolof) "Noun suuf (definite form suuf si): sand" https://en.wiktionary.org/wiki/suuf; IPA: regular Wolof orthography uu=/uː/ (row: muus /muːs/). Note: same word as row's earth cell (soil/sand polysemy)
+    pi: ["वालुका", "vaːlukaː"],  // PTS Pali-English Dictionary p.610 (via DSAL) "Vālukā (f.) [cp. Vedic & Epic Sk. vālukā] sand. In comp n usually vāluka˚" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vālukā&searchhws=yes; IPA: regular Pali orthography; row writes v as /v/ (pivati) and long vowels with ː
+    hbo: ["חול", "ħoːl"],  // Brown-Driver-Briggs via BibleHub Strong's H2344 "חוֺל noun masculine Hos 2:1 sand ... absolute Genesis 22:17 15t." https://biblehub.com/hebrew/2344.htm; IPA: Tiberian חוֹל, ḥet = ħ, ḥolem = oː as row (koːˈχɔːv)
+    el_kath: ["ἄμμος", "ˈamos"],  // English Wiktionary 'ἄμμος' (Ancient Greek, modern reading) and Greek 'άμμος' "ἄμμος IPA /ám.mos/ → /ˈam.mos/ → /ˈa.mos/; Greek άμμος # sand (material found on beaches)" https://en.wiktionary.org/wiki/ἄμμος; IPA: Wiktionary modern reading /ˈa.mos/
+    vot: ["liivõ", "ˈliːva"],  // English Wiktionary 'liivõ' (Votic), VKS liiva "Spelling variants of liivõ — Wiktionary liivõ, VKS liiva. From Proto-Finnic *liiva. IPA /ˈliːvɑ/" https://en.wiktionary.org/wiki/liivõ; IPA: Wiktionary /ˈliːvɑ/, back a written /a/ as in the row (juvva /ˈjuvːa/); VKS spelling as the row uses (tšäsi) [verifier: Word confirmed: en.wiktionary liivõ (Votic) 'sand', VKS liiva, phonemic /ˈliːvɑ/. The drafter said the row uses VKS spellings, but the row actually uses Wiktion]
   }
 };

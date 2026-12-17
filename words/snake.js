@@ -1118,6 +1118,7 @@ WORDS.snake = {
     yuc: "plain",
     pt_br: "colubra",
     jbo: "plain",
+    omc: "plain",
   },
   routes: {
     crawl: {"color":"#059669","emoji":"🐾","en":"a \"crawler\" (serpent, सर्प, yılan, snake)","ja":"「這うもの」 (serpent, सर्प, yılan, snake)","ko":"'기는 것' (serpent, सर्प, yılan, snake)","zh":"“爬行者” (serpent, सर्प, yılan, snake)","yue":"「爬嘅嘢」 (serpent, सर्प, yılan, snake)","vi":"\"kẻ bò\" (serpent, सर्प, yılan, snake)","th":"\"ตัวที่เลื้อย\" (serpent, सर्प, yılan, snake)","id":"\"si perayap\" (serpent, सर्प, yılan, snake)","hi":"\"रेंगने वाला\" (serpent, सर्प, yılan, snake)","de":"„der Kriechende“ (serpent, सर्प, yılan, snake)","fr":"« celui qui rampe » (serpent, सर्प, yılan, snake)","it":"«quello che striscia» (serpent, सर्प, yılan, snake)","es":"«el que se arrastra» (serpent, सर्प, yılan, snake)","pt":"«o que rasteja» (serpent, सर्प, yılan, snake)","ru":"«ползущий» (serpent, सर्प, yılan, snake)","uk":"«повзучий» (serpent, सर्प, yılan, snake)","ar":"«الزاحف» (serpent, सर्प, yılan, snake)","he":"\"הזוחל\" (serpent, सर्प, yılan, snake)","sw":"\"mtambaaji\" (serpent, सर्प, yılan, snake)"},
@@ -2195,5 +2196,6 @@ WORDS.snake = {
     yuc: ["sha", "ʃa"],  // Linn (2001) A Grammar of Euchee (Yuchi), Univ. of Kansas diss. (OCR at vdoc.pub).
     pt_br: ["cobra", "ˈkɔbɾɐ"],  // en.Wiktionary cobra 'snake; serpent (any reptile of the suborder Serpentes)' /ˈkɔ.bɾɐ/ (Brazil), < Vulgar Latin *colŏbra < Latin colubra (NorthEuraLex gives the learned serpente)
     jbo: ["since", "ˈʃinse"],  // jbovlaste (official Lojban gismu dictionary), since "x1 is a snake/serpent of species/breed x2" https://jbovlaste.lojban.org/dict/since; IPA: regular Lojban spelling (c = /ʃ/, stress on the second-to-last syllable), as in the row's djacu /ˈdʒaʃu/
+    omc: ["cɥæfæt", "tʃæfæt"],  // De la Carrera (1644), as given in Urban, M. (2021) 'Una nueva lista de palabras de la lengua mochica del siglo XIX', Lexis 50(2):117-146, Cuadro 1 "snake | culebra | Montjoy <Chubet> | De la Carrera (1644) <cɥæfæt> | Middendorf (1892) <ch̓uvet>, <tsůvät> | Brüning (2004) <tsubet>, <tsúbe̊t>" https://www.redalyc.org/journal/126/12678200002/html/; IPA: The row follows Carrera spelling and reads cɥ as /tʃ/ (head lecɥ /letʃ, tooth cɥang /tʃaŋ) and keeps æ (nopæt /nopæt)
   },
 };

@@ -604,6 +604,11 @@ WORDS.root = {
     fj: "wakar",
     mrw: "plain",
     pam: "ramec",
+    el_kath: "wrehds",
+    arc: "surs",
+    dng: "gen",
+    nan_pn: "gen",
+    wuu_hz: "gen",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1178,5 +1183,10 @@ WORDS.root = {
     fj: ["waka", "waka"],  // Wiktionary, Fijian entry 'waka' "Noun waka-na — # (anatomy, botany) root (part of a plant). ex. Na waka ni kau e titobu sobu ena qele. 'The root of the tree grows down in the soil.'" https://en.wiktionary.org/wiki/waka; IPA: regular Fijian spelling, with no special letters (as in tina /tina/)
     mrw: ["bekaw", "bəkaw"],  // Wiktionary, Maranao entry 'bekaw' "Maranao, Noun: bekaw — # root" https://en.wiktionary.org/wiki/bekaw; IPA: Maranao spelling e = ə, as the row writes it (bedong /bədoŋ/, kekeb /kəkəb/)
     pam: ["yamut", "jəˈmut"],  // Wiktionary, Kapampangan entry 'yamut' (from Proto-Philippine *ʀamut) "Pronunciation IPA: /jəˈmut/ [jəˈmʊt]; Hyphenation ya‧mut; Noun yamut — root" https://en.wiktionary.org/wiki/yamut; IPA: dictionary IPA, phonemic form
+    el_kath: ["ῥίζα", "ˈriza"],  // en.wiktionary Ancient Greek ῥίζα "# root (of a plant); Constantinopolitan IPA /ˈri.za/" https://en.wiktionary.org/wiki/ῥίζα; IPA: Wiktionary modern reading
+    arc: ["שֶׁרְשָׁא", "ʃerʃaː"],  // en.wiktionary Aramaic שרשא "IPA /ʃɛrʃɑʔ/ # root # ground, base, foundation" https://en.wiktionary.org/wiki/שרשא; IPA: Wiktionary IPA in row style (segol e, final aː); pointing follows that IPA
+    dng: ["гын", "kəŋ˨˦"],  // en.wiktionary Chinese 根, zh-pron Dungan line "(Dungan) Cyrillic and Wiktionary: гын (gɨn, I)" https://en.wiktionary.org/wiki/根; IPA: Dungan tone I = ˨˦ and ын = əŋ as in row cells вынхуа /vəŋ˨˦ xua˥˩/, фынми /fəŋ˨˦mi˦/
+    nan_pn: ["根", "kun˧˧"],  // en.wiktionary Chinese 根, zh-pron Hokkien (Penang) "(Hokkien: Penang) Pe̍h-ōe-jī: kun … /kun³³/ (also kin /kin³³/)" https://en.wiktionary.org/wiki/根; IPA: Wiktionary Penang IPA, tone 33 written ˧˧ as in row cells (飛機 pue˧˧ ki˧˧)
+    wuu_hz: ["根", "ken˧˧"],  // en.wiktionary Chinese 根, zh-pron Wu (Hangzhou) "Sinological IPA (Hangzhou): /ken³³⁴/" https://en.wiktionary.org/wiki/根; IPA: Wiktionary Hangzhou reading; yinping written ˧˧ as this row does (灰 hui˧˧, 书 sʮ˧˧)
   }
 };

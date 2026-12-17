@@ -546,6 +546,13 @@ WORDS.knee = {
     la_late: "genu",
     osp: "genu",
     tet: "plain",
+    bzg: "plain",
+    vot: "polwe",
+    egl: "genu",
+    bar: "knewa",
+    pi: "janu",
+    ja_chu: "pinsa",
+    ja_kanbun: "pinsa",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1057,5 +1064,12 @@ WORDS.knee = {
     la_late: ["genu", "ˈɡʲɛnu"],  // en.wiktionary genu (Latin) "la-noun genū 4th decl. # (literally, anatomy) a knee, kneejoint"; IPA: Row convention ĕ→ɛ, g palatal before e (centum ˈkʲɛnto, niger ˈneɡʲer)
     osp: ["ynojo", "iˈnoʒo"],  // en.wiktionary ynojo (Old Spanish) "IPA /iˈnoʒo/ # knee"; IPA: Wiktionary IPA
     tet: ["ain-tuur", "ain tuːr"],  // en.wiktionary ain-tuur (Tetum) "# knee"; IPA: Tetum orthography, double vowel long as row's bee beː
+    bzg: ["po-o", "poo"],  // Happart's Favorlang vocabulary (1650), ed. W. Campbell 1896, s.v. po-o. Medhurst 1840 has the same entry between Pollol 'navel' and Pook 'night owl', though the OCR text there is garbled. "po-o, the knee, the marrow in the bones." https://archive.org/details/cu31924026424675; IPA: The row drops Happart's hyphen in the IPA (ka-ina → kaina, bi-ini → biini), so po-o becomes /poo/. The same entry also means 'marrow', which may need an intra-row lock note. Compare chachap o po-o 'the knee-pan'.
+    vot: ["põlvi", "ˈpɤlvi"],  // English Wiktionary 'põlvi' (Votic), via kaikki.org wiktextract "põlvi (noun) knee; generation — /ˈpɤlvi/ (Luutsa, Liivčülä; Jõgõperä; Central; Eastern Votic). From Proto-Finnic *polvi."; IPA: Phonemic IPA as given in the source; no syllable dots, matching the row (veri /ˈveri/).
+    egl: ["żnòc'", "ðnɔːtʃ"],  // English Wiktionary 'żnòc'' (Emilian, Bologna), via kaikki.org "żnòc' (noun, masculine) knee [Bologna] — /ˈðnɔːt͡ʃ/. From Latin genuculum."; IPA: Source IPA for the Bolognese variety, which this row uses (Zéṅna /ˈθeŋna/). Tie bar and monosyllable stress mark dropped, as in òs /ɔːs/.
+    bar: ["Knia", "ɡ̥niɐ̯"],  // English Wiktionary 'Knia' (Bavarian), via kaikki.org "Knia (noun, neuter) knee — /ˈɡ̥niɐ̯/. From Middle High German kniu."; IPA: Source IPA. The row uses devoiced lenis marks (Brod /b̥rɔud̥/) and no stress mark on monosyllables.
+    pi: ["जानु", "dʒaːnu"],  // PTS Pali-English Dictionary (DSAL), s.v. jānu; also jaṇṇu, jannu "Jānu … (also as jaṇṇu(ka), q.v.) the knee J ii.311; iv 41; vi.471; DA i.254. -maṇḍala the knee…"; IPA: Regular Pali romanisation-to-IPA rule already used by the row (जीव /dʒiːva/); Devanagari as in the row.
+    ja_chu: ["膝", "ɸiza"],  // 精選版 日本国語大辞典 (kotobank), ひざ【膝】 "「このひざのうへにおほとのごもれよ」(源氏物語（1001‐14頃）若紫)"; IPA: ひざ, with Middle Japanese h = ɸ as in the row (母 /ɸaɸa/).
+    ja_kanbun: ["膝", "hiza"],  // 普及版 字通 (kotobank), 膝 [字訓] ひざ・ひざこぶし "膝 … [字音] シツ [字訓] ひざ・ひざこぶし … 〔説文〕九上に「脛頭の卩（節）なり」"; IPA: Kun-reading ひざ, in the row's modern-reading style (腹 /haɾa/).
   }
 };

@@ -461,6 +461,12 @@ WORDS.burn = {
     pi_edu: "dhegwh",
     el_grc: "plain",
     sga: "plain",
+    pi: "dhegwh",
+    hbo: "plain",
+    arc: "plain",
+    el_kath: "plain",
+    ja_chu: "plain",
+    ojp: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -888,5 +894,11 @@ WORDS.burn = {
     pi_edu: ["ḍahati", "ɖahati"],  // PTS Pali-English Dictionary p.291 (DSAL) "Ḍahati (& dahati) [Sk. dahati …] to burn (trs.) consume, torment" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=dahati&searchhws=yes; IPA: regular Pali romanisation, ḍ=/ɖ/; 3sg present as row (bhuñjati)
     el_grc: ["καίειν", "kǎi̯eːn"],  // LSJ καίω "καίω, Att. κάω … Pass., to be lighted, burn … II. set on fire, burn, μηρία, ὀστέα, Od.9.553" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=kai/w; IPA: infinitive as row (ἐσθίειν /estʰíeːn/); Attic pitch accent marked as in row [verifier: LSJ: 'set on fire, burn'. The row marks acute on a diphthong as rising pitch over the whole diphthong (καθεύδειν /katʰěu̯deːn/, βασιλεύς /basilěu̯s/), so the IP]
     sga: ["loscaid", "ˈloskəðʲ"],  // eDIL (Electronic Dictionary of the Irish Language) s.v. loiscid "loiscid v i In O. Ir. also loscaid … (a) burns, consumes by fire … co loscaitir gl. ut … urantur, Ml. 24 c 5" https://dil.ie/30563; IPA: Old Irish spelling rules as row (ithid /ˈiθʲəðʲ/): non-palatal sc, final -aid = /əðʲ/
+    pi: ["डहति", "ɖahati"],  // PTS Pali-English Dictionary p.291 (via DSAL) "Ḍahati (& dahati) [Sk. dahati, pp. dagdha ...] to burn (trs.) consume, torment M i. 365; ii. 73; ... Dh 31, 71, 140" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=dahati&searchhws=yes; IPA: regular Pali orthography; 3sg present as row verbs (khādati /kʰaːdati/)
+    hbo: ["בער", "bɔːˈʕar"],  // Brown-Driver-Briggs via BibleHub Strong's H1197; Exodus 3:2 (quoted in en.wiktionary בער) "I. [בָּעַר] verb burn, consume ... Qal Perfect 3fs בָּֽעֲרָה Numbers 11:3; 'וְהִנֵּה הַסְּנֶה בֹּעֵר בָּאֵשׁ' (Ex 3:2)" https://biblehub.com/hebrew/1197.htm; IPA: Tiberian בָּעַר with the row's qal perfect pattern (אכל /ʔɔːˈχal/)
+    arc: ["יְקַד", "jəqað"],  // Brown-Driver-Briggs (Aramaic) via BibleHub Strong's H3345 "יְקַד ... (Aramaic) corresponding to H3344 ... Definition: to burn; occurs exclusively in Daniel chapter 3" https://biblehub.com/hebrew/3345.htm; IPA: pointed Aramaic read like row's יְהַב /jəhaβ/ (post-vocalic d spirantized to ð)
+    el_kath: ["καίω", "ˈceo"],  // English Wiktionary 'καίω' (Greek and Ancient Greek) "Greek καίω {{IPA|el|/ˈce.o/}} # (transitive, intransitive) to burn, burn down, set on fire" https://en.wiktionary.org/wiki/καίω; IPA: Wiktionary IPA /ˈce.o/
+    ja_chu: ["焼く", "jaku"],  // 日本国語大辞典 via kotobank, やく【焼く】 "② 燃やして形をなくす ... 古事記（712）下・歌謡; 書紀（720）天智二年二月" https://kotobank.jp/word/焼く; IPA: regular kana reading, verb in the row's shūshikei form (食ふ /kuɸu/)
+    ojp: ["焼く", "jaku"],  // 日本国語大辞典 via kotobank, やく【焼く】 "② 燃やして形をなくす ... 古事記（712）下・歌謡" https://kotobank.jp/word/焼く; IPA: Old Japanese yaku in the row's transcription (夜 /jo/, 見る /miru/)
   }
 };

@@ -638,6 +638,7 @@ WORDS.kiss = {
     hak_tw: "plain",
     zh_cd: "mouth",
     sco: "sound",
+    bzg: "plain",
   },
 
   routes: {
@@ -658,6 +659,7 @@ WORDS.kiss = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        bzg: "plain",
         sco: "kus",
         zh_cd: "plain",
         hak_tw: "tsim",
@@ -1785,5 +1787,6 @@ WORDS.kiss = {
     hak_tw: ["唚", "tsim˨˦"],  // Wiktionary 唚 'to kiss' (Sixian, Miaoli) "唚 to kiss; Sixian Phak-fa-su chîm /t͡sim²⁴/"; IPA: Wiktionary Sixian IPA
     zh_cd: ["亲嘴", "tɕʰin˥˥ tsuei˥˧"],  // Wiktionary 親嘴 (Chengdu Sichuanese) "親嘴 to kiss (on the lips) (colloquial); Chengdu qin1 zui3 /t͡ɕʰin⁵⁵ t͡suei⁵³/"; IPA: Wiktionary Chengdu IPA
     sco: ["kiss", "kɪs"],  // Dictionaries of the Scots Language, SND 'KISS, verb 2; noun'; DOST 'kis' "KISS, verb 2; noun. Scots usages … 'it being the general rule that every lad should kiss his partner' (Moray 1836)" https://dsl.ac.uk/entry/snd/kiss_v2_n; IPA: Row's short i = /ɪ/ (spit /spɪt/, drink /drɪŋk/)
+    bzg: ["babassos", "babasːos"],  // Happart, Favorlang vocabulary (1650), tr. Medhurst 1840, reprinted in W. Campbell, The Articles of Christian Instruction in Favorlang-Formosan (1896) "passos, pi, pa, bassosa, bassosan, binassosan, inobassosan, to kiss ; pabassos, ... ; babassos, a kiss, nom. (also the nouns list: 'babassoes, a kiss ; fr. pabassoes')" https://archive.org/details/cu31924026424675; IPA: Row orthography rule: double consonant = long (sassi /sasːi/, tarran /tarːan/), o = /o/. Took the main-dictionary spelling babassos rather than the 'oe' spelling in the nouns list.
   },
 };

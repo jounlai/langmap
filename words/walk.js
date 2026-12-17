@@ -509,6 +509,8 @@ WORDS.walk = {
     st: "plain",
     ts: "plain",
     ty: "plain",
+    el_kath: "plain",
+    ojp: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -988,5 +990,7 @@ WORDS.walk = {
     st: ["ho tsamaya", "ho tsamaja"],  // Wiktionary (Sotho tsamaya) "tsamaya: to walk"; IPA: regular orthography (y = /j/) with the infinitive ho
     ts: ["ku famba", "ku famba"],  // Wiktionary (Tsonga famba) "famba: to walk"; IPA: regular orthography with the infinitive ku
     ty: ["haere", "haeɾe"],  // Wiktionary (Tahitian haere) "haere: walk"; IPA: regular Tahitian spelling, as in the row's haere mai /haeɾe mai/
+    el_kath: ["βαδίζω", "vaˈðizo"],  // el.wiktionary βαδίζω (learned word from Ancient Greek βαδίζω) "βαδίζω < λόγιο δάνειο αρχαία ελληνική βαδίζω … κινούμαι, προχωρώ, περπατώ" https://el.wiktionary.org/wiki/βαδίζω; IPA: el.wiktionary IPA vaˈði.zo
+    ojp: ["歩く", "aruku"],  // 精選版 日本国語大辞典 (kotobank) ある・く【歩】 "「河風の寒き長谷を歎きつつ君が阿流久 (アルク) に似る人も逢へや」(万葉集 3・425)" https://kotobank.jp/word/歩く; IPA: Man'yōgana 阿流久 = a-ru-ku
   }
 };

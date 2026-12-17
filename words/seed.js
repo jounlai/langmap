@@ -491,6 +491,9 @@ WORDS.seed = {
     el_koi: "plain",
     xct: "plain",
     goh: "sehmn",
+    el_kath: "plain",
+    vot: "sehmn",
+    arc: "zara",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -946,5 +949,8 @@ WORDS.seed = {
     el_koi: ["σπέρμα", "ˈsperma"],  // LSJ (Perseus) σπέρμα "σπέρμ-α, ατος, τό, (σπείρω) A. seed … I. mostly, seed of plants" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=spe/rma; IPA: Koine reading as row (stress accent, πῦρ /pyr/)
     xct: ["ས་བོན", "sabon"],  // THL Tibetan-English Dictionary (via Wiktionary ས་བོན) "ས་བོན — Noun: seed (syn. སོན)" https://en.wiktionary.org/wiki/ས་བོན; IPA: row's transliteration-style IPA (བཟང་པོ /bzaŋpo/)
     goh: ["sāmo", "ˈsaːmo"],  // Köbler, Althochdeutsches Wörterbuch (6. Aufl.) "sāmo 65, ahd., sw. M. (n): nhd. Same … Keim, Saat …; ne. seed" https://www.koeblergerhard.de/ahd/ahd_s.html; IPA: OHG normalized spelling, macron = long vowel (row: muoter /ˈmuotɛr/)
+    el_kath: ["σπόρος", "ˈsporos"],  // en.wiktionary Ancient Greek σπόρος "# a sowing … # seed …; Constantinopolitan IPA /ˈspo.ros/" https://en.wiktionary.org/wiki/σπόρος; IPA: Wiktionary modern (Constantinopolitan) reading; chosen over σπέρμα, which in later Greek is mainly 'semen'
+    vot: ["seemee", "ˈseːmeː"],  // Vadja keele sõnaraamat (Institute of the Estonian Language) "seemee Kett. K-Ahl. M Lu … 1. seeme, tuum | vn семя … miä kasin seemened likkoomaa" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=seeme&F=V&C06=et; IPA: regular Votic orthography; double vowels long as in this row's nahkatiiru /ˈnahkatiːru/
+    arc: ["זַרְעָא", "zarʕaː"],  // en.wiktionary Aramaic זרעא "head=זַרְעָא; IPA /zarʕɑʔ/; # seed" https://en.wiktionary.org/wiki/זרעא; IPA: Wiktionary IPA, final ɑʔ written aː as this row does (מַיָּא /majjaː/)
   }
 };

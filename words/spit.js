@@ -393,6 +393,13 @@ WORDS.spit = {
     enm: "spaetan",
     fro: "craccare",
     syc: "plain",
+    pzh: "plain",
+    xag: "plain",
+    ie: "spuo",
+    el_kath: "ptyew",
+    it_dan: "spuo",
+    pi: "plain",
+    hbo: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -746,5 +753,12 @@ WORDS.spit = {
     enm: ["spitten", "ˈspitən"],  // Middle English Dictionary, spitten v.(1), MED42279 (as cited in en.wiktionary 'spit') "enm spitten 'to spit (blood, phlegm, saliva, venom, etc.); of a fire: to emit sparks', from OE spittan" https://quod.lib.umich.edu/m/middle-english-dictionary/dictionary/MED42279; IPA: Row's ME infinitive -en /ən/ style (eten /ˈɛːtən/), short i
     fro: ["crachier", "kraˈtʃjer"],  // fr.wiktionary 'crachier' (ancien français) "crachier — verbe (fro): Cracher. Synonymes: espuer. Étymologie: onomatopée crac" https://fr.wiktionary.org/wiki/crachier; IPA: Old French ch=/tʃ/, -ier as row mangier /manˈdʒjer/, baisier /bajˈzjer/
     syc: ["ܪܩ", "raq"],  // SEDRA (Beth Mardutho), word ܪܩ, lexeme 3069 "ܪܰܩ verb — 'spit', 'Ia to spit'; related noun ܪܰܘܩܳܐ 'spittle, spitting'" https://sedra.bethmardutho.org/api/word/ܪܩ.json; IPA: SEDRA vowelling ܪܰܩ; row's perfect 3ms verb form (ܫܡܥ /ʃmaʕ/)
+    pzh: ["tixepes", "tixəpəs"],  // Austronesian Comparative Dictionary (ACD) CLDF forms, Pazeh, citing Ferrell 1968 "Pazeh tixepes 'to spit'; tixepes-i 'Spit!' (ferrell1968)"; IPA: Row's Pazeh spelling rule: e = /ə/, x = /x/ (lepeng /ləpəŋ, ezet /əzət, xasep /xasəp).
+    xag: ["ću-", "tɕu"],  // en.wiktionary 𐕉𐕒𐕡 (Aghwan), citing Gippert et al. 2009 CAP vol. 1, p. II-75; derived 𐕉𐕒𐕡𐕢𐔴𐕚𐕒𐕡𐕎 ćupesun used in John 9:6 "𐕉𐕒𐕡 (ću) Verb: to spit. Udi: ч́у (č́u). John 9:6 ... hol ćupesun ax̣oc 'he spat on the ground'"; IPA: The row writes verbs as stems with a hyphen (uk- from Wiktionary uk; baskʼe- from basḳe). Plain ć is /tɕ/ in the row's system (baćʼ /batɕʼ is the ejective; ʒ́ /dʑ).
+    ie: ["sputar", "spuˈtar"],  // Haas English–Occidental dictionary, as Apéndice:anglés-interlingue s on ie.wiktionary "SPIT -- v. sputar (-age), expectorar" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_s; IPA: Interlingue orthography rule used by the row: stress on the vowel before the last consonant (cf. manjar /manˈʒar/)
+    el_kath: ["πτύω", "ˈptio"],  // Greek Wiktionary (el.wiktionary) πτύω "πτύω < αρχαία πτύω … (λόγιο) φτύνω, βγάζω απ' το στόμα μου σάλιο" https://el.wiktionary.org/wiki/πτύω; IPA: Regular modern reading of the learned spelling (υ = i), matching the row
+    it_dan: ["sputare", "spuˈtare"],  // Dante, Inferno XXV 138 (it.wikisource) "e l’altro dietro a lui parlando sputa." https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXV; IPA: Row convention: Tuscan spelling read regularly (cf. mangiare /manˈdʒare/); modern it sputare /spuˈtaːre/ without length
+    pi: ["निट्ठुभति", "niʈːʰubʱati"],  // PTS Pali–English Dictionary p. 357 "Niṭṭhubhati … to spit out, to expectorate Vin i. 271" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=niṭṭhubhati; IPA: Regular Pali romanization in the row's style (aʈːʰi; 3sg present like खादति /kʰaːdati/)
+    hbo: ["ירק", "jɔːˈraq"],  // Brown–Driver–Briggs / Strong's H3417 (biblehub) "II. יָרַק verb spit — Qal Perfect and Infinitive absolute יָרֹק יָרַק בְּפָנֶיהָ Numbers 12:14; וְיָרְקָה בְּפָנָיו Deuteronomy 25:9" https://biblehub.com/hebrew/3417.htm; IPA: Qal perfect 3ms in the row's Tiberian IPA (cf. שמע /ʃɔːˈmaʕ/, צחק /sˤɔːˈħaq/)
   }
 };

@@ -479,6 +479,11 @@ WORDS.bite = {
     ny: "plain",
     nd: "plain",
     ssw: "plain",
+    pi: "denk",
+    hbo: "plain",
+    el_kath: "denk",
+    ojp: "plain",
+    it_dan: "mordere",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -915,5 +920,10 @@ WORDS.bite = {
     ny: ["kuluma", "kuluma"],  // en.wiktionary -luma (Chichewa) "-luma (infinitive kulúma) — to bite, to nibble, to gnaw. IPA /ˈɽu.ma/" https://en.wiktionary.org/wiki/luma; IPA: infinitive as the row's kudya /kudja/; row's plain orthographic style (l kept as l)
     nd: ["ukuluma", "ukuluma"],  // en.wiktionary luma (Northern Ndebele), via kaikki.org "luma (verb) — to bite" https://en.wiktionary.org/wiki/luma; IPA: uku- infinitive as the row's ukudla /ukuɮa/; regular orthography
     ssw: ["kuluma", "kuluma"],  // en.wiktionary luma (Swazi), via kaikki.org "luma (verb) — to bite" https://en.wiktionary.org/wiki/luma; IPA: ku- infinitive as the row's kudla /kuɮa/; regular orthography
+    pi: ["डसति", "ɖasati"],  // PTS Pali-English Dictionary (DSAL), s.v. Ḍasati "Ḍasati (& ḍaŋsati) [cp. Sk. daśati ...] to bite (esp. of flies, snakes, scorpions, etc.), pres. ḍasati M i.519" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=ḍasati; IPA: Regular Pali transliteration (retroflex ḍ = ɖ, like ʈ/ɳ in the row); present 3sg as in the row (पिवति, मरति)
+    hbo: ["נשך", "nɔːˈʃaχ"],  // Hebrew Bible, Genesis 49:17 and Numbers 21:6 (Sefaria, Masoretic text) "הַנֹּשֵׁךְ עִקְּבֵי־סוּס — 'that bites the horse's heels'; וַיְנַשְּׁכוּ אֶת־הָעָם — 'they bit the people'" https://www.sefaria.org/Genesis.49.17; IPA: Qal perfect 3ms נָשַׁךְ, the citation form the row uses (שתה ʃɔːˈθɔː, אכל ʔɔːˈχal); Tiberian qamets ɔː and final spirant χ as in the row
+    el_kath: ["δάκνω", "ˈðakno"],  // el.wiktionary δάκνω (Ancient Greek entry, glossed by Modern δαγκώνω) "δάκνω … ρήμα (grc) … δαγκώνω" https://el.wiktionary.org/wiki/δάκνω; IPA: Modern reading of an ancient form, as the row does for ἐσθίω esˈθio (δ = ð, κν = kn)
+    ojp: ["噛む", "kamu"],  // 精選版 日本国語大辞典 (kotobank) か・む【噛・咬・嚼】①② "「三段に打ち折りて、〈略〉さがみに迦美 (カミ) て」(古事記 712 上)" https://kotobank.jp/word/噛む; IPA: Man'yōgana 迦美 ka-mi (A type), verb citation in -u as in the row (死ぬ sinu)
+    it_dan: ["mordere", "ˈmɔrdere"],  // Dante, Inferno XXXIV 58 (it.wikisource) "A quel dinanzi il mordere era nulla verso 'l graffiar" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXIV; IPA: Regular Italian spelling; infinitive as the row (bevere ˈbevere)
   }
 };

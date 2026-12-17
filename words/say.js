@@ -559,6 +559,10 @@ WORDS.say = {
     hy_grab: "plain",
     cu: "plain",
     sco: "sekw",
+    omc: "plain",
+    szl: "plain",
+    de_lut: "sekw",
+    ojp: "ip",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1092,5 +1096,9 @@ WORDS.say = {
     hy_grab: ["ասեմ", "asem"],  // Martirosyan, Etymological Dictionary (asem, pp.103, 117); HAB; Bedrossian (via en.wiktionary 'ասեմ') "ասեմ (asem) verb — to say, to express, to speak, to relate, to tell, to declare" https://en.wiktionary.org/wiki/ասեմ; IPA: Row's 1sg present citation form and reading (ուտեմ /utem/)
     cu: ["глаголати / рещи", "ɡlaɡolati / reʃti"],  // en.wiktionary 'глаголати' (quoting the Homily against the Bogomils) and 'рещи' (Old Church Slavonic) "глаголати (impf) — say, speak: 'нъ чьто глаголѭтъ еретици?' 'What do the heretics say?'; рещи (alt. решти) biasp. — to speak, to say, < Proto-Slavic *reťi" IPA: Row's OCS transliteration-style IPA (видѣти /vidæti/); щ = /ʃt/
     sco: ["say", "se"],  // Dictionaries of the Scots Language, SND 'SAY' "SAY, verb; noun. Scots forms and usages: I. v. A. Forms. Pr.t. say; sey, seh (Dundee); pa.t. said" https://dsl.ac.uk/entry/snd/say; IPA: SND variant spellings sey/seh show /e/; row's monophthong style (rain /ren/)
+    omc: ["eng", "eŋ"],  // Carrera 1644: 60, cited in Eloranta-Barrera Virhuez 2020 "verbs meaning 'to wish' <loc-> and 'to say' <eng-> (Carrera 1644: 60)" https://www.lotpublications.nl/Documents/563_fulltext.pdf; IPA: Row writes verbs as bare stems (drink man, come ta); ng = /ŋ/ as in xllang /ɬaŋ/. NOTE: same spelling as the row's mother = eng /eŋ/. Eloranta lists both as separate lexemes (<eng> 'mother', <eng-> 'to say'), so this is a homonym for the polysemy lock.
+    szl: ["pedzieć", "ˈpɛdʑɛtɕ"],  // en.wiktionary 'pedzieć' (Silesian): 'to say, to tell', pf.; and dykcjonorz.eu/dykcjonorz/pedziec: 'pedzieć – powiedzieć (pol.)', aspekt dok. "pol 'powiedzieć' → szl 'pedzieć', dokōnany czasownik (Metropolijŏ; Świyntŏ Ana; Stare Siołkowice)" https://silling.org/sileslownik/; IPA: Orthography rule, as in row widzieć /ˈvidʑɛtɕ/ [verifier: Silling is paywalled. The word is confirmed in two open sources with the meaning 'say'. The IPA follows the row's spelling rules. Source replaced.]
+    de_lut: ["sagen", "ˈzaːɡən"],  // Luther Bible 1545, Genesis 26:7 and Genesis 21:7, via bibel-online.net "Denn er furchtet sich zu sagen / sie ist mein weib" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/26/; IPA: Row convention: initial s=z (Saltz /zalts/), long a before a single consonant (Name /ˈnaːmə/)
+    ojp: ["言", "ipu"],  // 精選版 日本国語大辞典 (kotobank), い・う【言】, quoting Kojiki and Man'yōshū phonograms "「泣かじとは汝(な)は伊布(イフ)とも」(古事記・歌謡); 「家の妹がなるべきことを伊波(イハ)ず来ぬかも」(万葉集 二〇・四三六四)" https://kotobank.jp/word/%E8%A8%80%E3%81%86; IPA: Man'yōgana 伊布 = i-pu, written in the row's p-convention. Bare kanji, as in row 飛 /təbu/
   }
 };

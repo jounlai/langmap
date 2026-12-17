@@ -568,6 +568,10 @@ WORDS.die = {
     el_grc: "plain",
     el_koi: "plain",
     xct: "sij",
+    ie: "mer",
+    el_kath: "plain",
+    it_dan: "mer",
+    ja_kanbun: "sij",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1108,5 +1112,9 @@ WORDS.die = {
     el_grc: ["ἀποθνῄσκειν", "apotʰnɛ̌ːi̯skeːn"],  // LSJ (Perseus) ἀποθνήσκω / θνῄσκω "ἀποθνήσκω … strengthd. for θνῄσκω, die … in Com. and Prose the common form; θνῄσκω (with ι IG 2.2477…)" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)poqnh/skw; IPA: infinitive as row; ῄ = ηι diphthong in classical Attic (LSJ notes inscriptional ι); rising pitch on long acute vowel as row (πλήρης /plɛ̌ːrɛːs/)
     el_koi: ["ἀποθνῄσκειν", "apoˈtʰne̝skin"],  // LSJ (Perseus) ἀποθνήσκω (the common prose verb; standard NT verb 'die') "ἀποθνήσκω … die … in Com. and Prose the common form" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)poqnh/skw; IPA: Koine values as row: η=e̝ (μήτηρ /ˈme̝te̝r/), ει=i (πίνειν /ˈpinin/), iota subscript silent
     xct: ["འཆི", "tɕʰi"],  // Wiktionary 'འཆི' (Tibetan), conj. འཆི/འཆི/ཤི/ཤི "(intransitive) to die; From Proto-Sino-Tibetan *sij 'to die'" https://en.wiktionary.org/wiki/འཆི; IPA: row style drops འ prefix (འཐུང /tʰuŋ/, འབར /bar/), ཆ=/tɕʰ/ (ཆུ /tɕʰu/)
+    ie: ["morir", "moˈrir"],  // Haas English–Occidental dictionary (appendix d); ie.wiktionary entry morir "DIE -- v. morir; (perish) perir / morir: Si un person o animale mori, su vive cessa." https://ie.wiktionary.org/wiki/morir; IPA: Orthography rule: stress on the vowel before the final consonant (cf. trincar /trinˈkar/)
+    el_kath: ["ἀποθνῄσκω", "apoˈθnisko"],  // English Wiktionary, Greek αποθνήσκω "From Ancient Greek ἀποθνῄσκω (I die). (literary) to die; syn. πεθαίνω" https://en.wiktionary.org/wiki/αποθνήσκω; IPA: Regular modern reading of the learned spelling, as the row does (ἐσθίω /esˈθio/)
+    it_dan: ["morire", "moˈrire"],  // Dante, Inferno I 102 and XIII 71 (it.wikisource) "verrà, che la farà morir con doglia … credendo col morir fuggir disdegno" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I; IPA: Row style for full infinitives (bevere /ˈbevere/); regular Tuscan reading
+    ja_kanbun: ["死す", "ɕisɯ"],  // 学研全訳古語辞典 (Weblio古語辞典) 死す "し－・す【死す】自動詞 サ行変格活用 … 死ぬ。出典 平家物語「宮中に飢ゑてしする女多かりき」" https://kobun.weblio.jp/content/死す; IPA: Kana reading しす, written in the row's IPA (ɕ, ɯ)
   }
 };

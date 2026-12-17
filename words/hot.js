@@ -420,6 +420,12 @@ WORDS.hot = {
     gag: "isig",
     nap: "calidus",
     bho: "garmah",
+    myz: "plain",
+    ie: "calidus",
+    fr_class: "calidus",
+    en_em: "haitaz",
+    egl: "calidus",
+    szl: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -807,5 +813,11 @@ WORDS.hot = {
     gag: ["sıcak", "sɨˈdʒak"],  // en.Wiktionary sıcak (Gagauz) "sıcak: warm; hot; IPA /sɨˈd͡ʒɑk/"; IPA: Wiktionary IPA, row style (ateş aˈteʃ)
     nap: ["cavero", "ˈkavərə"],  // IE-CoR Neapolitan HOT (only source found) "Neapolitan | hot | cavero | ˈkavəɾə"; IPA: IE-CoR phonemic form; row writes r for ɾ
     bho: ["गरम", "ɡərəm"],  // IE-CoR Bhojpuri HOT; same word as Hindi/Marathi गरम "Bhojpuri | hot | garam | ɡəɾəm | गरम"; IPA: IE-CoR phonemic form; row writes r
+    myz: ["ࡄࡀࡌࡉࡌࡀ", "hamima"],  // Comprehensive Aramaic Lexicon (CAL), lemma ḥmym adj. "ḥmym (ḥammīm) adj. hot √ ḥmm vb. 1 hot JLAtg, Gal, Sam, Syr, JBA, Man, JudSyr ... AM 90:4 hamima ugazuma hauia urgiza hauia : he will be hot tempered ... AM 188:2 umutana hamima ninpulbun : a severe plague" https://cal.huc.edu/oneentry.php?lemma=xmym%20A&cits=all; IPA: CAL lists Man(daic) among the dialects for sense 1 'hot', and its Mandaic transliteration is hamima (Mandaic ḥ > h). It is written letter by letter h-a-m-i-m-a = ࡄࡀࡌࡉࡌࡀ, in the emphatic adjective form the row uses (ࡈࡀࡁࡀ tˤaba, ࡓࡁࡀ rabbɔ). Verifier: the Mandaic citations quoted are figurative ('hot-tempered', 'severe'); CAL lists Mandaic under the literal sense but cites no literal Mandaic example.
+    ie: ["calid", "kaˈlid"],  // ie.wiktionary Apéndice:anglés-interlingue h (English–Occidental dictionary) "HOT -- calid" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_h; IPA: Interlingue stress rule (stress on the vowel before the final consonant; unaccented spelling, so regular stress), as in the row's monte /ˈmonte/ and leon /leˈon/
+    fr_class: ["chaud", "ʃo"],  // Dictionnaire de l'Académie françoise, 2nd edition 1718, tome 1 p. 247 "CHAUD, AUDE. Qui a de la chaleur." https://dictionnaire-academie.fr/article/A2C0742; IPA: row convention: au = o (chameau /ʃamo/), ch = ʃ (chien /ʃjɛ̃/, cheval); silent final d; matches modern /ʃo/
+    en_em: ["hot", "hɔt"],  // King James Bible 1611 (original spelling), Exodus 16:21 "and when the Sunne waxed hot, it melted." https://textusreceptus.thekingsbible.com/KJV1611/2/16; IPA: row convention: short o = ɔ (dogge /dɔɡ/, horse /hɔrs/)
+    egl: ["chèld", "kɛld"],  // Daniele Vitali, preface to C. Tugnoli 'Terra terra inesausta matrice' (2014; bulgnais.com 2022 version), p. 2; also en.Wiktionary Emilian chèld 'hot' "il budriese ha éll, es. chélld, séllt «caldo, salto», mentre il bolognese e il persicetano hanno èl (con è ormai breve), per cui chèld, sèlt." https://www.bulgnais.com/Prefazione-libroBudrio.pdf; IPA: Vitali says the Bolognese è here is now short, so /kɛld/ (Wiktionary gives /ˈkɛːld/ with a long vowel; I followed Vitali, the Bolognese specialist). ch = k; a monosyllable takes no stress mark, as in the row's làt /lat/
+    szl: ["gorki", "ˈɡɔrki"],  // en.Wiktionary Silesian gorki (kaikki.org dump) "gorki (adj) — hot; from Proto-Slavic compare Goral gorki; IPA /ˈɡɔr.ki/" https://en.wiktionary.org/wiki/gorki; IPA: Wiktionary IPA, syllable dot removed as in the row (woda /ˈvɔda/)
   }
 };

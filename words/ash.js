@@ -600,6 +600,12 @@ WORDS.ash = {
     btx: "qabu",
     gld: "plain",
     rap: "plain",
+    pi: "plain",
+    hbo: "plain",
+    el_kath: "plain",
+    ojp: "hui",
+    ja_kanbun: "hui",
+    it_dan: "cinis",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1175,5 +1181,11 @@ WORDS.ash = {
     btx: ["abu", "abu"],  // en.wiktionary abu (Karo Batak) "# ash # dust"; IPA: Regular orthography
     gld: ["пунэктэн", "punəktən"],  // en.wiktionary пунэктэн (Nanai) "# ash"; IPA: Regular Cyrillic orthography, э = ə as row's энин ənin
     rap: ["ikuvera", "ikuvera"],  // en.wiktionary ikuvera (Rapa Nui) "# ash (solid remains of a fire)"; IPA: Regular orthography
+    pi: ["छारिका", "tʃʰaːrikaː"],  // PTS Pali-English Dictionary (DSAL), s.v. Chārikā "Chārikā (f.) [Cp. kṣāyati to burn, kṣāra ...] Ashes Vin i.210; ii.220; D ii.164" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=chārikā; IPA: Regular Pali transliteration, feminine stem in -ā as in the row (माता maːtaː)
+    hbo: ["אפר", "ˈʔeːfɛr"],  // Hebrew Bible, Genesis 18:27 (Sefaria, Masoretic text) "וְאָנֹכִי עָפָר וָאֵפֶר — 'I who am but dust and ashes'" https://www.sefaria.org/Genesis.18.27; IPA: Tiberian אֵפֶר (tsere eː, segol ɛ, penultimate stress of segolates) in the row's style (סֵפֶר ˈseːfɛr)
+    el_kath: ["τέφρα", "ˈtefra"],  // el.wiktionary τέφρα (learned word from Ancient Greek) "τέφρα < λόγιο δάνειο αρχαία ελληνική τέφρα … η στάχτη" https://el.wiktionary.org/wiki/τέφρα; IPA: el.wiktionary IPA ˈte.fɾa (the row writes plain r)
+    ojp: ["灰", "papi"],  // 精選版 日本国語大辞典 (kotobank) はい はひ【灰】① "「斑鳩の宮を焼く。灰 (ハヒ) の中に骨を見でて」(日本書紀 720 皇極二年, 図書寮本訓)" https://kotobank.jp/word/灰; IPA: Historical kana はひ with OJ p for later h, as in the row (骨 pone). The kana is a later reading of the 720 text (medium, like the row's 書 pumi)
+    ja_kanbun: ["灰", "hai"],  // 精選版 日本国語大辞典 (kotobank) はい はひ【灰】 "はい はひ【灰】 物の燃え尽きた後に残る粉状の物質。もえがら。" https://kotobank.jp/word/灰; IPA: Kun reading はい in modern pronunciation, the row's rule for single characters (骨 hone)
+    it_dan: ["cenere", "ˈtʃenere"],  // Dante, Inferno XXIV 100–101 (it.wikisource) "com'el s'accese e arse, e cener tutto convenne che cascando divenisse" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXIV; IPA: Regular Italian spelling as the row (pane ˈpane); cener is the apocopated form of cenere
   }
 };

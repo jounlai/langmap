@@ -579,6 +579,9 @@ WORDS.laugh = {
     kok: "hasati",
     mfe: "ridere",
     kea: "ridere",
+    ie: "ridere",
+    egl: "ridere",
+    pi: "hasati",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1121,5 +1124,8 @@ WORDS.laugh = {
     kok: ["हांसप", "hãːsəp"],  // en.wiktionary हांसप (Konkani) "IPA [hɑ̃ːsəp]; # to smile # to laugh" https://en.wiktionary.org/wiki/हांसप; IPA: Wiktionary IPA, written with the row's a (खावप /kʰaːʋəp/)
     mfe: ["riye", "ʁije"],  // en.wiktionary riye (Mauritian Creole) "mfe-verb riy — to laugh" https://en.wiktionary.org/wiki/riye; IPA: Phonemic Kreol Morisien spelling, r = ʁ as in the row (bwar /bwaʁ/)
     kea: ["ri", "ri"],  // en.wiktionary ri (Kabuverdianu) "ri — verb: to laugh" https://en.wiktionary.org/wiki/ri; IPA: Phonemic ALUPEC spelling, as in the row (kume /ˈkume/)
+    ie: ["rider", "riˈder"],  // ie.wiktionary Apéndice:anglés-interlingue l "LAUGH -- v. riDer (-sion, -sibil); (to ~ at) deriDer, mocar; n. rise" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_l; IPA: Interlingue regular stress (vowel before the final consonant; -er is not one of the unstressed endings -bil/-ic/-im/-ul/-um); the capital D marks de Wahl's d→s alternation, not stress. Same form and IPA as the Interlingua row rider /riˈder/
+    egl: ["rédder", "ˈreder"],  // en.Wiktionary Emilian rédder (Bologna; ref Lepri-Vitali 2002) "rédder (Bologna) — to laugh; IPA /ˈreder/; from Latin ridere" https://en.wiktionary.org/wiki/rédder; IPA: Wiktionary /ˈreder/. The row writes the written double consonant after a short vowel as long (bevvre /ˈbevːre/), so I give /ˈredːer/; the verifier may prefer Wiktionary's /ˈreder/ [verifier: Wiktionary confirms rédder 'to laugh' (Bologna) with IPA /ˈreder/ a=Bologna. The source states the IPA, and most of the row writes a spelled double consonant as]
+    pi: ["हसति", "hasati"],  // PTS Pali-English Dictionary (DSAL), s.v. hasati "owing to similarity of meaning the two roots has to laugh (Sk. hasati, pp. hasita) ... to laugh, to be merry" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=hasati&searchhws=yes; IPA: regular Pali spelling, as in the row's खादति /kʰaːdati/ (3sg present citation)
   }
 };

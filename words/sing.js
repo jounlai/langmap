@@ -492,6 +492,13 @@ WORDS.sing = {
     ace: "plain",
     oj: "plain",
     sco: "singwanan",
+    ohu: "plain",
+    omc: "plain",
+    pi: "gayati",
+    vot: "laula",
+    azb: "plain",
+    frr: "singwanan",
+    ja_kanbun: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -945,5 +952,12 @@ WORDS.sing = {
     ace: ["meulagu", "mɯlaɡu"],  // Wiktionary, Acehnese 'meulagu', citing Daud & Durie 1999 p. 19 "Acehnese, Verb: meulagu — To sing. References: Daud & Durie 1999, page 19" https://en.wiktionary.org/wiki/meulagu; IPA: regular Acehnese spelling eu = /ɯ/, as the row writes it (aneuk /anɯʔ/, seumantông /sɯmantoŋ/)
     oj: ["nagamo", "naɡamo"],  // Ojibwe People's Dictionary, entry nagamo vai "nagamo vai — s/he sings; ninagam 1s ind; nagamo 3s ind; nagamod 3s conj; Stem: /nagamo-/" https://ojibwe.lib.umn.edu/main-entry/nagamo-vai; IPA: regular double-vowel spelling (short vowels only here), as in the row (makwa /makwa/)
     sco: ["sing", "sɪŋ"],  // Dictionaries of the Scots Language (SND) s.v. SING v.1 "SING, verb 1; adverb; noun 1. Scots †forms in pr.p. singan(d) … Scots usages: … singin-cake, singin e'en (Hogmanay, when children went round the doors singing songs for cakes)" https://dsl.ac.uk/entry/snd/sing_v1_adv_n1; IPA: same spelling and vowel as the row's drink /drɪŋk/; DSL gives no special Scots pronunciation for this word
+    ohu: ["énekel", "eːnɛkɛl"],  // Új magyar etimológiai szótár (ÚESz), entry ének, derivative ~el "ének ... Sz: ... ~el 1372 u./ Enekleſt [sz.] (JókK. 74) | ~lés 1372 u./ Enekleſt (JókK. 74)" https://uesz.nytud.hu/files/uesz-E.pdf; IPA: Hungarian orthography (é=eː, e=ɛ); 3sg citation form like the row's mond; verb attested via derivative in Jókai Codex
+    omc: ["fill", "fiʎ"],  // Urban, M. 2021, Bull. IFEA 50(2), Cuadro 1, row 'sing / cantar' (<fill>, from the De la Carrera 1644 or Middendorf 1892 column; the extracted table does not show which) "sing | cantar | Montjoy <Guchean> | Middendorf (1892) <fill> | Brüning (2004) <gä́tšk>, <kétšk>, <kötšk>" https://doi.org/10.4000/bifea.13465; IPA: Row reads ll as ʎ (mellu /meʎu/); form is from Middendorf 1892 (no Carrera form given in the table) [verifier: I read the article PDF. Cuadro 1 has the row 'sing cantar <Guchean> <fill> <gä́tšk>, <kétšk>, <kötšk>', so the word and its meaning are confirmed. The drafter's]
+    pi: ["गायति", "ɡaːjati"],  // Pali Text Society Pali-English Dictionary, via DSAL "Gāyati [Vedic gai, gāyate] to sing, to recite, often comb w. naccati to dance" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=g%C4%81yati&searchhws=yes&matchtype=exact; IPA: PTS gāyati; row rules y=j (सुरिय /surija), ā=aː, 3sg citation
+    vot: ["laula", "ˈlaulɑː"],  // Wiktionary Votic entry (kaikki.org extract) "laula (verb) /ˈlɑu̯lɑː/ :: to sing | to cry" https://en.wiktionary.org/wiki/laula; IPA: Wiktionary /ˈlɑu̯lɑː/ adapted to row style (a for short a, final long ɑː as in kurra /ˈkurɑː)
+    azb: ["اوخوماق", "oxuˈmɑɡ"],  // Wiktionary Azerbaijani entry oxumaq (classical Arabic spelling) IPA [oxuˈmɑx]; translation 'sing: oxumaq'" https://en.wiktionary.org/wiki/oxumaq; IPA: Wiktionary [oxuˈmɑx] with row final -ɑɡ convention
+    frr: ["schunge", "ˈʃʊŋə"],  // Wiktionary North Frisian entry (Mooring) "schunge (Mooring) [ˈʃʊŋə] to sing" https://en.wiktionary.org/wiki/schunge; IPA: Wiktionary IPA, Mooring-labelled (row is Mooring: wååder, iilj)
+    ja_kanbun: ["歌ふ", "ɯtaɯ"],  // デジタル大辞泉 (kotobank) 歌う / 漢字項目 歌 "うた・う〔うたふ〕【歌う／謡う…】［動ワ五（ハ四）］１ 音楽的な高低・調子などをつけて発声する; 歌 ［訓］うた うたう" https://kotobank.jp/word/%E6%AD%8C%E3%81%86; IPA: historical kana うたふ read as row does 食らふ /kɯɾaɯ
   }
 };

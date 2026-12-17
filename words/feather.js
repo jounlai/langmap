@@ -558,6 +558,10 @@ WORDS.feather = {
     grt: "plain",
     kea: "peth",
     tyv: "plain",
+    vot: "sulka",
+    szl: "pero",
+    egl: "peth",
+    ja_kanbun: "pane",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1088,5 +1092,9 @@ WORDS.feather = {
     grt: ["kimil", "kimil"],  // en.wiktionary kimil (Garo; Benedict 1972; Ramkhe 1887) "kimil (noun) — feather. IPA /kʰimil/; also do·kimil 'feather'" https://en.wiktionary.org/wiki/kimil; IPA: dictionary IPA [verifier: The word is confirmed ('hair; feather', after Ramkhe). The Garo row never marks aspiration on k (kni, ka·tong /kaʔtoŋ/, ku·sik). Benedict's /kʰimil/ is changed ]
     kea: ["péna", "ˈpɛna"],  // en.wiktionary péna (Kabuverdianu), via kaikki.org "péna (noun) — feather" https://en.wiktionary.org/wiki/péna; IPA: phonemic ALUPEC spelling (é = stressed open ɛ)
     tyv: ["чүг", "tɕyɣ"],  // en.wiktionary чүг (Tuvan), via kaikki.org "чүг (noun) — feather" IPA: regular Tuvan Cyrillic as the row writes it (ч = tɕ in чиир /tɕiːr/, final г = ɣ in суг /suɣ/)
+    vot: ["sulkõ", "ˈsulkɑ"],  // Wiktionary Votic entry (kaikki.org extract) "sulkõ (noun) /ˈsulkɑ/ :: feather | pen" https://en.wiktionary.org/wiki/sulk%C3%B5; IPA: Wiktionary phonemic IPA; row also writes final õ as ɑ (siirõ /ˈsiːrɑ)
+    szl: ["piōro", "ˈpjorɔ"],  // Wiktionary Silesian entry (ref. Silling) "piōro ... feather, plume; fountain pen" https://en.wiktionary.org/wiki/pi%C5%8Dro; IPA: Wiktionary /ˈpjo.rɔ/
+    egl: ["panna", "ˈpana"],  // Wiktionary Emilian entry (Bologna), ref. Lepri & Vitali 2002 "panna (Bologna) feather; pen — from Latin penna" https://en.wiktionary.org/wiki/panna; IPA: Wiktionary IPA /ˈpana/
+    ja_kanbun: ["羽", "hane"],  // デジタル大辞泉 (kotobank) 漢字項目 羽 "う【羽】［漢字項目］［訓］はね は １ 鳥や虫のはね。「羽化・羽毛」" https://kotobank.jp/word/%E7%BE%BD; IPA: kun reading はね
   }
 };

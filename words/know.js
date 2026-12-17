@@ -577,6 +577,12 @@ WORDS.know = {
     st: "plain",
     ti: "plain",
     ty: "plain",
+    vot: "teeta",
+    szl: "weyd",
+    ltg: "gneh",
+    cmg: "mede",
+    ojp: "sir",
+    ja_kanbun: "sir",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1131,5 +1137,11 @@ WORDS.know = {
     st: ["ho tseba", "ho tseba"],  // Wiktionary (Sotho tseba) "tseba: to know"; IPA: regular orthography with the infinitive ho, as in the row's ho bona /ho bona/ and tsebe /tsebe/
     ti: ["ምፍላጥ", "mɨflatʼ"],  // Wiktionary (Tigrinya ፈለጠ, IPA /fɐlɐtʼɐ/); the row's infinitive pattern ም-CCaC "ፈለጠ /fɐlɐtʼɐ/: to know"; IPA: the stated IPA of the root ፍ-ል-ጥ, put in the row's infinitive form like ምብላዕ /mɨblaʕ/ and ምውሃብ /mɨwhab/; ጥ = /tʼ/ as in the row's ውርጪ /wɨrtʃʼi/
     ty: ["ʻite", "ʔite"],  // Wiktionary (Tahitian ʻite) "ʻite: to know"; IPA: regular spelling (ʻ = /ʔ/); the same word as the row's see ʻite /ʔite/, a real polysemy (see/know)
+    vot: ["täätä", "ˈtæːtæ"],  // English Wiktionary 'täätä' (Votic), via kaikki.org "täätä (verb) to know; to know how, to be able — /ˈtæːtæː/, [ˈtʲæːtʲæ]. From Proto-Finnic *teetädäk."; IPA: Source IPA with a short final vowel, as in the row's verb cells; palatalisation not marked (the row doesn't mark it).
+    szl: ["wiedzieć", "ˈvjɛdʑɛtɕ"],  // English Wiktionary 'wiedzieć' (Silesian), via kaikki.org "wiedzieć (verb, imperfective) to know (to possess knowledge) — /ˈvjɛ.d͡ʑɛt͡ɕ/. Inherited from Old Polish wiedzieć."; IPA: Source IPA with syllable dots and tie bars removed, as in the row (umiyrać /uˈmjɪratɕ/, pić /pitɕ/).
+    ltg: ["zynuot", "ˈzɨnuɔ̯tʲ"],  // English Wiktionary 'zynuot' (Latgalian), via kaikki.org "zynuot (verb) to know, to be aware of something — /ˈzɨnuɔ̯tʲ/. Cognate with Lithuanian žinoti, Latvian zināt."; IPA: Source IPA as given; matches the row's infinitive style (rakt /rakʲtʲ/, dzert /dzʲærtʲ/).
+    cmg: ["ᠮᠡᠳᠡ-", "mede-"],  // English Wiktionary 'мэдэх' (Mongolian, Classical script ᠮᠡᠳᠡᠬᠦ), via kaikki.org "мэдэх, Mongolian script ᠮᠡᠳᠡᠬᠦ: to know (information, how to do something); to understand. From Proto-Mongolic *mede-."; IPA: The row cites verbs as stems with a hyphen in transliteration (ᠢᠳᠡ- /ide-/); stem of ᠮᠡᠳᠡᠬᠦ.
+    ojp: ["知る", "siru"],  // 精選版 日本国語大辞典 (kotobank), し・る【知】 "「世の中は空しきものと志流(シル)時しいよよますます悲しかりけり」(万葉集（８Ｃ後）五・七九三); 「人斯理(シリ)ぬべし」(古事記（712）下・歌謡)"; IPA: Man'yōgana 志流 = si ru; same transcription style as the row's 見る /miru/.
+    ja_kanbun: ["知る", "ɕiɾɯ"],  // 普及版 字通 (kotobank), 知 [字訓] しる・さとる・つかさどる "知 … [字音] チ [字訓] しる・さとる・つかさどる"; IPA: Kun-reading しる, written in the row's style (ɕi as in 黒し /kɯɾoɕi/; ɯ).
   }
 };

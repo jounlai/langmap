@@ -525,6 +525,14 @@ WORDS.river = {
     wo: "plain",
     fro: "riparia",
     enm: "riparia",
+    ohu: "plain",
+    omc: "plain",
+    egl: "flumen",
+    azb: "plain",
+    lld: "rivus",
+    gez: "plain",
+    cmg: "plain",
+    ja_kanbun: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1019,5 +1027,13 @@ WORDS.river = {
     wo: ["dex", "dɛx"],  // fr.wiktionary dex (wolof) "dex — nom: Fleuve." https://fr.wiktionary.org/wiki/dex; IPA: regular Wolof spelling (e = /ɛ/, x = /x/), as in the row's deret /dɛrɛt/
     fro: ["riviere", "riˈvjɛrə"],  // en.wiktionary riviere (Old French), alt. rivere, from Medieval Latin rīpāria "Noun, f: river. Descendants: nrf riviéthe, enm ryver, nl rivier" https://en.wiktionary.org/wiki/riviere; IPA: Old French reading in the row's style (mere /ˈmɛrə/)
     enm: ["ryver", "ˈrivər"],  // en.wiktionary ryver / rivere (Middle English), borrowed from Old French riviere; MED s.v. river(e) "rivere: alternative form of ryver; en river translations: enm strem, ryver, flod" https://en.wiktionary.org/wiki/ryver; IPA: ME reading in the row's style (water /ˈwatər/)
+    ohu: ["folyó", "foʎoː"],  // Új magyar etimológiai szótár (ÚESz), entry folyik, derivative ~ó "Sz: ~ó 1295 ? [hn.] '(nagyobb) vízfolyás | Fluss' (OklSz.); 1405 k. 'ua.' (SchlSzj. 719.)" https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Hungarian orthography (ly=j, ó=oː) as row reads fejér /fɛjeːr/; Schlägl Glossary c.1405 gives the noun 'Fluss' [verifier: Confirmed in uesz-F.pdf: '~ó 1295 ? [hn.] (nagyobb) vízfolyás | Fluss (OklSz.); 1405 k. ua. (SchlSzj. 719.)'. The IPA was wrong. This row reads the letters ly a]
+    omc: ["nech", "netʃ"],  // Urban, M. 2021, 'Una nueva lista de palabras de la lengua mochica del siglo XIX', Bull. IFEA 50(2), Cuadro 1 (columns De la Carrera 1644 and Middendorf 1892) "river | río | Montjoy <Neh> | De la Carrera (1644) <nech> | Middendorf (1892) <nech> | ... Brüning (2004) <näts̆>" https://doi.org/10.4000/bifea.13465; IPA: Carrera spelling, the row's own source; row reads ch as tʃ (quichcu /kitʃku/); Brüning näts̆ confirms the final affricate
+    egl: ["fiómm", "fjom"],  // Wiktionary Emilian entry (Bologna), ref. Lepri & Vitali 2002 "fiómm (Bologna) river; from Latin flumen" https://en.wiktionary.org/wiki/fi%C3%B3mm; IPA: Wiktionary IPA /ˈfjom/ (stress mark dropped on a monosyllable, row style)
+    azb: ["چای", "tʃɑj"],  // Wiktionary Azerbaijani entry çay (Etymology 2), ref. ADIL p.453 ... Etymology 2 ... river — Çay düzənlikdən axır və dənizə tökülür" https://en.wiktionary.org/wiki/%C3%A7ay; IPA: Wiktionary [t͡ʃɑj], tie bar dropped per row
+    lld: ["ruf", "ruf"],  // Wiktionary Ladin entry (Gherdëina, Fascian) "(Gherdëina, Fascian) river — N gran ruf 'A big river'; Badiot rü" https://en.wiktionary.org/wiki/ruf; IPA: transparent Gherdëina orthography; row is Gherdëina (uma, fuech) and writes monosyllables unstressed (pel /pel)
+    gez: ["ውሒዝ", "wəħiːz"],  // Wiktionary Ge'ez entry, ref. Dillmann Lexicon Linguae Aethiopicae "ውሒዝ (wəḥiz) noun m., pl. ውሒዛት: river, stream" https://en.wiktionary.org/wiki/%E1%8B%8D%E1%88%92%E1%8B%9D; IPA: Wiktionary romanization wəḥiz; row writes 7th-order i as iː (ሐዲስ /ħaddiːs)
+    cmg: ["ᠮᠥᠷᠡᠨ", "møren"],  // Wiktionary Mongolian entry мөрөн (Mongolian-script form) # a big river flowing into a big lake or a sea" https://en.wiktionary.org/wiki/%D0%BC%D3%A9%D1%80%D3%A9%D0%BD; IPA: row's script transliteration (ᠮᠥᠰᠦᠨ /møsyn)
+    ja_kanbun: ["河", "kawa"],  // デジタル大辞泉 (kotobank) 川 / 漢字項目 河 "かわ〔かは〕【川／河】雨などの自然の水が集まり…; 河 ［訓］かわ" https://kotobank.jp/word/%E5%B7%9D; IPA: kun reading かは read kawa
   }
 };

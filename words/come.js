@@ -582,6 +582,15 @@ WORDS.come = {
     ar_jo: "jaa",
     co: "gwem",
     el_grc: "plain",
+    xag: "plain",
+    el_kath: "plain",
+    fr_class: "gwem",
+    en_em: "gwem",
+    ja_chu: "ku",
+    ja_kanbun: "ku",
+    acw: "jaa",
+    ar_tn: "jaa",
+    cmg: "ire",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1138,5 +1147,14 @@ WORDS.come = {
     ar_jo: ["إجا", "ˈʔiʒa"],  // en.wiktionary Module:Swadesh/data/ajp item 122 + entry إجا (South Levantine Arabic) "m[122] إجا tr ʔija ipa /ˈʔi.ʒa/; entry: # to come (pres. بيجي bīji)"; IPA: Swadesh list IPA; perfect 3sg like the row's أكل ˈʔakal, شرب ˈʃirib
     co: ["vene", "ˈvɛne"],  // en.wiktionary vene (Corsican) "Cismontane IPA /ˈvɛ.ne/ ... # (intransitive) to come"; IPA: Wiktionary IPA (Cismontane; infinitive like row's beie)
     el_grc: ["ἔρχεσθαι", "érkʰestʰai"],  // en.wiktionary ἔρχομαι (Ancient Greek; LSJ ἔρχομαι) "# to go ... # to come"; IPA: Attic reconstruction of the present infinitive (row uses infinitives)
+    xag: ["heɣe-", "heɣe"],  // en.wiktionary 𐕆𐔴𐕘𐔴𐕚𐕒𐕡𐕎 (Aghwan), citing Gippert et al. 2009 CAP vol. 1, p. II-45 "𐕆𐔴𐕘𐔴𐕚𐕒𐕡𐕎 (heġesun) to come (hither). From 𐕆𐔴- (he-, venitive preverb) + 𐕘𐔴𐕚𐕒𐕡𐕎 (ġesun, 'to come'). Udi: ейсун (ejsun)"; IPA: The verbal-noun suffix -sun is removed to give the stem, as for basḳesun → row baskʼe-. ġ is written ɣ in the row (Wiktionary ġun 'mirror' = row ɣun). Stem segmentation follows Wiktionary's -sun analysis. Verifier: please confirm the stem is heġe- and not heġ-.
+    el_kath: ["ἔρχομαι", "ˈerxome"],  // el.wiktionary ἔρχομαι "ἔρχομαι: "έρχομαι" ή "πηγαίνω"" https://el.wiktionary.org/wiki/ἔρχομαι; IPA: Row's modern-reading rule (αι = e; 1sg present like ἐσθίω /esˈθio/)
+    fr_class: ["venir", "vənir"],  // Dictionnaire de l'Académie française 1694 (ARTFL) "VENIR. v. n. ... marquer le mouvement qui se fait d'un lieu esloigné à un plus proche. Il vint à nous tout effrayé." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row's orthography rule (unstressed e = ə, as in cheval /ʃəval/; infinitive like manger /mɑ̃ʒe/)
+    en_em: ["come", "kʊm"],  // King James Bible 1611, Matthew 11:28 "Come unto me, all ye that labour and are heavy laden" https://bible-api.com/matthew+11:28?translation=kjv; IPA: Row rule: o for ME short u = /ʊ/ (mother /ˈmʊðər/, tongue /tʊŋ/)
+    ja_chu: ["来る", "kuɾu"],  // en.wiktionary 来る (classical conjugation: terminal く, attributive くる) "From Old Japanese 來 (ku) ... classical table: terminal く (ku), attributive くる (kuru)" https://en.wiktionary.org/wiki/来る; IPA: The row cites verbs in the attributive-as-terminal form (死ぬる /ɕinuɾu/), so くる /kuɾu/
+    ja_kanbun: ["来たる", "kitaɾɯ"],  // ja.wikibooks 論語/巻第一 学而第一/第一 (kundoku: 有リ朋自リ遠方来タル); en.wiktionary 来る (きたる) "有朋自遠方来 → 朋有り、遠方より来たる。亦楽しからずや。" https://ja.wikibooks.org/wiki/論語巻第一学而第一; IPA: Standard kanbun reading of 来 as きたる; row's modern pronunciation rule [verifier: The drafted wikibooks URL returns a Wikimedia error. The page that exists is 論語/巻第一 学而第一/第一, and it shows the kundoku '有リ朋自リ遠方来タル'. en.wiktionary also has 来る re]
+    acw: ["يجي", "jidʒi"],  // en.wiktionary جا, Hijazi Arabic section "Hijazi Arabic جا /d͡ʒaː/: to come, to arrive; non-past يجي (yiji)" https://en.wiktionary.org/wiki/جا; IPA: Source romanization yiji, with ج = /dʒ/ as in the row (ثلج /taldʒ/). Imperfect 3sg like يشرب /jiʃrab/
+    ar_tn: ["يجي", "jʒi"],  // en.wiktionary جا, Tunisian Arabic section "Tunisian Arabic جا [ʒe̞]: to come, to arrive; non-past يجي (yji) in usage examples" https://en.wiktionary.org/wiki/جا; IPA: Source romanization yji, with ج = /ʒ/ as in the row (ثلج /θəlʒ/). Imperfect 3sg like ياكل /jeːkəl/
+    cmg: ["ᠢᠷᠡ-", "ire-"],  // en.wiktionary ирэх (Mongolian script ᠢᠷᠡᠬᠦ irekü) "ᠢᠷᠡᠬᠦ (irekü): to come (move from further to closer); from Proto-Mongolic *irä-kü" IPA: Row cites the verb stem with a hyphen (ᠢᠳᠡ- /ide-/), so the stem ire- without -kü
   }
 };

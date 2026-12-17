@@ -611,6 +611,11 @@ WORDS.year = {
     hy_grab: "plain",
     cu: "plain",
     fro: "annus",
+    pi: "vatsara",
+    h_vedic: "vatsara",
+    el_kath: "plain",
+    vot: "ede",
+    ja_chu: "nian",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1196,5 +1201,10 @@ WORDS.year = {
     hy_grab: ["տարի", "taɾi"],  // Wiktionary (Old Armenian section of տարի) "Old Armenian ... Noun ... # year" https://en.wiktionary.org/wiki/տարի; IPA: Regular Classical Armenian transliteration as in row (տերեւ teɾew)
     cu: ["лѣто", "læto"],  // Wiktionary (Old Church Slavonic лѣто) "{{cu-noun|n}} # summer # year" IPA: Row transliteration (сѣдѣти sædæti)
     fro: ["an", "ãn"],  // Wiktionary (Old French an) "{{fro-noun|m|anz|anz}} # year" https://en.wiktionary.org/wiki/an; IPA: Row marks vowels before nasals as nasal (main mɛ̃j)
+    pi: ["संवच्छर", "saŋvatʃːʰara"],  // English Wiktionary 'saṃvacchara' (Pali), citing PTS s.v. Saŋvacchara "saṃvacchara — Noun m. # a year. References: R:pi:PTS|Saŋvacchara" https://en.wiktionary.org/wiki/saṃvacchara; IPA: regular Pali orthography; ṃ before v as ŋ (PTS spells saŋ-), cch → tːʃʰ [verifier: Word confirmed: en.wiktionary saṃvacchara (Pali) 'a year', citing PTS s.v. Saŋvacchara. ṃ → ŋ matches the row (लोमहंस /lomahaŋsa/). But the row writes cch as tʃ]
+    h_vedic: ["संवत्सरः", "sɐ̃ʋɐtsɐrɐ́ɦ"],  // English Wiktionary 'संवत्सर' (Sanskrit), with Vedic accent saṃvatsará; Monier-Williams "संवत्सर — IPA /sɐ̃.ʋɐt.sɐ.ɾɐ́/ (Vedic); a year" https://en.wiktionary.org/wiki/संवत्सर; IPA: Wiktionary Vedic IPA /sɐ̃.ʋɐt.sɐ.ɾɐ́/ adapted to row style (nominative -ḥ as /ɐɦ/, r not ɾ, as hastaḥ /hɐ́stɐɦ/)
+    el_kath: ["ἔτος", "ˈetos"],  // English Wiktionary 'ἔτος' (Ancient Greek, modern reading) and Greek 'έτος' "ἔτος IPA /é.tos/ → /ˈe.tos/; Greek έτος {{IPA|el|/ˈetos/}} # year" https://en.wiktionary.org/wiki/ἔτος; IPA: Wiktionary modern Greek pronunciation /ˈetos/
+    vot: ["voosi", "ˈvoːsi"],  // English Wiktionary 'voosi' (Votic); listed under year translations "From Proto-Finnic *vooci. (Luutsa, Liivčülä) IPA: /ˈvoːsi/ ... (Central Votic) /ˈvoːsi/" https://en.wiktionary.org/wiki/voosi; IPA: Wiktionary phonemic IPA
+    ja_chu: ["年", "toɕi"],  // 日本国語大辞典 via kotobank, とし【年】 "「この御子三つになり給年、御袴着のこと〈略〉いみじうせさせ給ふ」(出典：源氏物語（1001‐14頃）桐壺)" https://kotobank.jp/word/年; IPA: Heian とし with the row's convention s before i = ɕ (石 /iɕi/)
   }
 };

@@ -499,6 +499,16 @@ WORDS.cold = {
     la_late: "frigidus",
     ln: "plain",
     vi_nom: "leng",
+    xag: "plain",
+    ie: "frigidus",
+    fr_class: "frigidus",
+    it_dan: "frigidus",
+    es_sgl: "frigidus",
+    de_lut: "kaldaz",
+    en_em: "kaldaz",
+    el_kath: "plain",
+    ojp: "plain",
+    ja_chu: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -958,5 +968,15 @@ WORDS.cold = {
     la_late: ["frigidus", "ˈfriɡʲedos"],  // en.wiktionary frigidus (Latin) "la-IPA frīgidus; # cold, cool, chilling, frigid; ant calidus"; IPA: Row convention: ĭ→e, ŭ→o, g palatal before front vowel (niger ˈneɡʲer)
     ln: ["malíli", "malíli"],  // en.wiktionary malíli (Lingala) "# cold"; IPA: Tone-marked orthography, as row's máí
     vi_nom: ["冷", "laɲ˧˨ʔ"],  // en.wiktionary lạnh (Vietnamese; Nôm 冷, 令) "vi-adj|[[冷]], [[令]] # cold (having a low temperature)"; IPA: Mirrors vi row lạnh laɲ˧˨ʔ
+    xag: ["mii", "mii"],  // en.wiktionary 𐕌𐔼𐔼 (Aghwan), citing Gippert, Schulze, Aleksidze & Mahé 2009, The Caucasian Albanian Palimpsests of Mount Sinai, vol. 1, p. II-73 "𐕌𐔼𐔼 (mii) Adjective: cold. From Proto-Lezghian *meƛ̣ä-. Udi: ми (mi)"; IPA: Gippert's transliteration read letter by letter, as the row does with vowel sequences (dai /dai, buqʼaun /buqʼaun).
+    ie: ["frigid", "friˈʒid"],  // en.wiktionary Appendix:Interlingue Swadesh list "181 | cold (as in weather) | frigid" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue spelling rules (Wikipedia, Interlingue): g before e/i = [ʒ]; stress on the vowel before the final consonant (row: camel kaˈmel, orel oˈrel)
+    fr_class: ["froid", "frwɛ"],  // Dictionnaire de l'Académie française, 1re éd. 1694 (ARTFL Dictionnaires d'autrefois) "FROID, FROIDE. adj. Qui participe actuellement à la nature du froid … temps froid … l'eau est froide" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row convention oi = wɛ (étoile etwɛl, oiseau wɛzo), final d silent
+    it_dan: ["freddo", "ˈfreddo"],  // Dante, Divina Commedia, Inferno V (Project Gutenberg #1000) "nel freddo tempo, a schiera larga e piena" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography, row style (geminates written double, e.g. acqua ˈakkwa)
+    es_sgl: ["frío", "ˈfɾio"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "y bebíase luego un gran jarro de agua fría, y quedaba sano" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular orthography in row style (r tap ɾ)
+    de_lut: ["kalt", "kalt"],  // Luther Bible 1545 (letzte Hand), Matthäus 10:42 (bibel-online.net) "Vnd wer dieser Geringsten einen nur mit einem Becher kaltes Wassers trenckt" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/10/; IPA: Regular orthography, row style
+    en_em: ["cold", "koːld"],  // King James Bible 1611, Matthew 10:42 (Project Gutenberg #10) "a cup of cold water only in the name of a disciple" https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row convention o = oː (stone stoːn, bone boːn)
+    el_kath: ["ψυχρός", "psiˈxros"],  // LSJ via Logeion "ψῡχρός, ά, όν, cold … freq. of water, ψ. ὕδωρ" https://logeion.uchicago.edu/ψυχρός; IPA: Modern Greek reading of learned spelling, as the row does (ὕδωρ ˈiðor)
+    ojp: ["寒し", "samusi"],  // Man'yōshū 5.892 (Hinkyū mondōka), Kamochi Masazumi Man'yōshū kogi reading text; Gakken Zen'yaku Kogo Jiten さむ・し【寒し】 "すべもなく 寒くしあれば 堅塩を 取りつづしろひ … 寒き夜すらを" https://www.asahi-net.or.jp/~sg2h-ymst/manyok/manyok05.html; IPA: OJ adjective in -si as row 与之 jəsi; samu- stem with no otsu vowels
+    ja_chu: ["寒し", "samuɕi"],  // Gakken Zen'yaku Kogo Jiten (Weblio古語辞典) さむし "さむ・し 【寒し】 形容詞 ク活用 … ① 寒い。" https://kobun.weblio.jp/content/さむし; IPA: Row convention for -si adjectives: 良し joɕi, 新し ataɾaɕi
   }
 };

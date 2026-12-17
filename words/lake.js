@@ -533,6 +533,13 @@ WORDS.lake = {
     ja_heian: "hu",
     fa_clas: "plain",
     goh: "saiwiz",
+    el_kath: "leymo",
+    ja_chu: "hu",
+    it_dan: "lacus",
+    es_sgl: "lacus",
+    en_em: "plain",
+    fkv: "jawra",
+    fit: "jawra",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1032,5 +1039,12 @@ WORDS.lake = {
     ja_heian: ["湖", "miduumi"],  // 精選版 日本国語大辞典 (kotobank) みずうみ【湖】 "みず‐うみ みづ‥【湖】〘名詞〙（「水海」の意）四面を陸地で囲まれて中に水をたたえたもの … [初出の実例]「水海は周り七里なり」(出雲風土記 733)" https://kotobank.jp/word/湖; IPA: Historical kana みづうみ read in row style (水 midu, 海 umi)
     fa_clas: ["دریاچه", "darjaːtʃa"],  // Steingass, Comprehensive Persian-English Dictionary p. 517 (DSAL) "درياچه daryācha, A lake, pool, mere." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=daryacha&searchhws=yes; IPA: Steingass transliteration daryācha in row's Classical Persian style (دریا darˈjaː, برگ barɡ)
     goh: ["sēo", "ˈseːo"],  // Köbler, Althochdeutsches Wörterbuch "sēo (1) 94, sē, ahd., st. M. (wa): nhd. See (F.), Meer, Teich, ... kleinerer See; ne. sea, lake, water; ÜG.: lat. ... lacus Gl, N" https://www.koeblergerhard.de/ahd/ahd_s.html; IPA: Köbler's vowel length marking in row style (jār jaːr); the row's sea cell is meri, so no clash
+    el_kath: ["λίμνη", "ˈlimni"],  // el.wiktionary λίμνη "{{ΔΦΑ|el|ˈli.mni}} # μικρή ή μεγαλύτερη σε έκταση εδαφική κοιλότητα, που είναι γεμάτη με γλυκό νερό" https://el.wiktionary.org/wiki/λίμνη; IPA: el.wiktionary IPA; the same word in Herodotus (λίμνῃσι), so it fits the learned register
+    ja_chu: ["湖", "midzuumi"],  // 精選版 日本国語大辞典 (kotobank) みず‐うみ みづ‥【湖】 "みず‐うみ みづ‥ 【湖】 ( 「水海」の意 ) 四面を陸地で囲まれて中に水をたたえたもの" https://kotobank.jp/word/湖; IPA: Historical kana みづうみ; the row reads づ as dzu (水 /midzu/); ja_heian has /miduumi/
+    it_dan: ["lago", "ˈlaɡo"],  // Dante, Divina Commedia (Gutenberg #1012), Inf. XXXII "e sotto i piedi un lago che per gelo" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Regular row orthography (drago /ˈdraɡo/)
+    es_sgl: ["lago", "ˈlaɣo"],  // Cervantes, Don Quijote I.50 (Gutenberg #2000) "lago de pez hirviendo a borbollones, y que andan nadando y cruzando por él" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row spirantizes intervocalic g (fuego /ˈfweɣo/)
+    en_em: ["lake", "leːk"],  // KJB 1611 original spelling, Rev 19:20 "These both were cast aliue into a lake of fire burning with brimstone." https://freely-given.org/OBD/KJB-1611/byC/REV_C19.htm; IPA: Row's eː for ME ā (name /neːm/, whale /ʍeːl/)
+    fkv: ["järvi", "ˈjærʋi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup innsjø "innsjø (subst.) (subst.) järvi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=innsjø; IPA: Row orthography (ʋ for v, æ for ä)
+    fit: ["järvi", "ˈjærʋi"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup sjö "sjö (N) (N) järvi … Lapplands blåa sjöar Lapin sinijärvet" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=sjö; IPA: Row orthography
   }
 };

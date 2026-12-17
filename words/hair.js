@@ -625,6 +625,12 @@ WORDS.hair = {
     ar_ps: "sar",
     ar_jo: "sar",
     io: "plain",
+    hbo: "sar",
+    ie: "capillus",
+    ojp: "plain",
+    ja_chu: "plain",
+    ja_kanbun: "fa",
+    it_dan: "capillus",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1230,5 +1236,11 @@ WORDS.hair = {
     ar_ps: ["شعر", "ʃaʕr"],  // en.Wiktionary شعر (South Levantine Arabic) "šaʕr /ˈʃa.ʕ(ɪ)r/: hair"; IPA: Wiktionary ajp-IPA
     ar_jo: ["شعر", "ʃaʕr"],  // en.Wiktionary شعر (South Levantine Arabic) "šaʕr /ˈʃa.ʕ(ɪ)r/: hair"; IPA: Wiktionary ajp-IPA
     io: ["haro", "ˈharo"],  // en.Wiktionary haro (Ido) "haro: a hair (of a person's head)"; IPA: Ido regular spelling and penultimate stress, as row (matro ˈmatro)
+    hbo: ["שער", "seːˈʕɔːr"],  // Hebrew Bible, Judges 16:22 (Sefaria, Masoretic text); absolute form שֵׂעָר in Leviticus 13:3 "וַיָּחֶל שְׂעַר־רֹאשׁוֹ לְצַמֵּחַ — 'the hair of his head began to grow back'" https://www.sefaria.org/Judges.16.22; IPA: Tiberian absolute שֵׂעָר (śin = s, ʕayin = ʕ, qamets ɔː) in the row's style (ענן ʕɔːˈnɔːn)
+    ie: ["capille", "kaˈpile"],  // en.wiktionary Appendix:Interlingue/capille "capille (Interlingue noun): hair" https://en.wiktionary.org/wiki/Appendix:Interlingue/capille; IPA: Interlingue stress on the vowel before the last consonant, double consonant simple, as in the row (pollice poˈlitse, coccinelle koktsiˈnele)
+    ojp: ["髪", "kami"],  // 精選版 日本国語大辞典 (kotobank) かみ【髪】① "「爾に其の神の髪 (かみ) を握りて、其の室の椽毎に結ひ著けて」(古事記 712 上)" https://kotobank.jp/word/髪; IPA: Old Japanese kami, mi of the A type (plain i as in the row's 耳 mimi)
+    ja_chu: ["髪", "kami"],  // 精選版 日本国語大辞典 (kotobank) かみ【髪】① "「まみのほど、かみのうつくしげにそがれたる末も」(源氏物語 1001‐14頃 若紫)" https://kotobank.jp/word/髪; IPA: Kana かみ read directly; unchanged in Middle Japanese
+    ja_kanbun: ["髮", "kami"],  // 精選版 日本国語大辞典 (kotobank) かみ【髪】 "かみ【髪】 ① 頭に生える毛。髪の毛。頭髪。" https://kotobank.jp/word/髪; IPA: Kun reading かみ, the row's rule for single characters; traditional character as the row writes (壽, 中國)
+    it_dan: ["capello", "kaˈpello"],  // Dante, Inferno XXXII 103 (it.wikisource) "Io avea già i capelli in mano avvolti, e tratti glien'avea più d'una ciocca" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXXII; IPA: Regular Italian spelling, geminate kept as the row (uccello utˈtʃɛllo); singular as the it row (capello kaˈpello)
   }
 };

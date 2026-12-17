@@ -466,6 +466,11 @@ WORDS.all = {
     cv: "plain",
     xlu: "plain",
     ja_heian: "plain",
+    el_kath: "plain",
+    fr_class: "totus",
+    ja_kanbun: "plain",
+    hbo: "kull",
+    pi: "sarwas",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -892,5 +897,10 @@ WORDS.all = {
     cv: ["пӗтӗм", "ˈpətəm"],  // ru.wiktionary пӗтӗм (Чувашский) 'весь'; en.wiktionary пӗтӗм 'all' "пӗтӗм — весь (ru); all (en)"; IPA: Chuvash orthography ӗ = /ə/; with only reduced vowels stress falls on the first syllable
     xlu: ["tanima/i-", "ˈtanima"],  // eDiAna (LMU Munich), lemma 751, Hieroglyphic Luwian /tanima/i-/ "Hieroglyphic Luwian /tanima/i-/, ta-ni-ma- 'all, every, whole' ... Attested 49 times, this lexeme is one of the most well-represented adjectives in the HLuw. corpus, but its occurrence is limited entirely to Iron Age Luw" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=751; IPA: eDiAna's phonological form /tanima/i-/ (fully syllabic spellings ta-ni-ma-, ta-ní-mi-). The surface is the stem, as the row already does for ipala/i- /ˈipala/ and kinuwa- /ˈkinuwa/. Note: eDiAna says earlier Luwian used HLuw. /punad(i)-/ 'all, every' for the same meaning; tanima/i- is the Iron Age word.
     ja_heian: ["皆", "mina"],  // 学研全訳古語辞典 (Weblio古語辞典), みな【皆】 "みな【皆】[一] 名詞 全部。すべて。… [二] 副詞 すっかり。全く。出典 土佐日記 一・一一「みな夜（よ）明けて」" https://kobun.weblio.jp/content/みな; IPA: Kana みな; Heian citation (Tosa Nikki, 935)
+    el_kath: ["πᾶς", "pas"],  // el.wiktionary πᾶς "πᾶς, πᾶσα, πᾶν: ο καθένας, όλοι χωρίς εξαίρεση" https://el.wiktionary.org/wiki/πᾶς; IPA: Row's modern-reading rule; monosyllable, so no stress mark
+    fr_class: ["tout", "tu"],  // Dictionnaire de l'Académie française 1694 (ARTFL) "TOUT, toute. adj. Qui comprend entierement, universellement, & sans exception ... les differents individus d'une espece" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row's orthography rule (ou = u, final t silent, as in pou /pu/)
+    ja_kanbun: ["皆", "mina"],  // en.wiktionary 皆 (kun みな) "みな (mina): everyone, everybody; all, everything" https://en.wiktionary.org/wiki/皆; IPA: Row's modern kun-reading rule
+    hbo: ["כֹּל", "koːl"],  // Strong's H3605 (BibleHub) "כֹּל kol: All, every, whole, entire, total ... Genesis 1:31 כָּל־" https://biblehub.com/hebrew/3605.htm; IPA: Row's Tiberian rule (holam = oː, as in דֹּב /doːv/)
+    pi: ["सब्ब", "sabːa"],  // en.wiktionary sabba (Pali; Devanagari सब्ब) "sabba: whole; all; Inherited from Sanskrit सर्व (sarva)" https://en.wiktionary.org/wiki/sabba; IPA: Row rule: geminate = ː (अग्गि /aɡːi/)
   }
 };

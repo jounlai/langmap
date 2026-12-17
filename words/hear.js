@@ -527,6 +527,17 @@ WORDS.hear = {
     ko_mid: "tut",
     la_late: "audire",
     el_koi: "hauz",
+    peo: "xsnaw",
+    ohu: "plain",
+    yug: "plain",
+    bzg: "plain",
+    ie: "audire",
+    fr_class: "audire",
+    it_dan: "audire",
+    es_sgl: "audire",
+    de_lut: "hauz",
+    en_em: "hauz",
+    el_kath: "hauz",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1024,5 +1035,16 @@ WORDS.hear = {
     ko_mid: ["듣·다", "tɨtta"],  // en.wiktionary 듣다 (Korean), etymology "{{ko-etym-native|yb|듣다〮|tùt-tá|hangul=y}} (Middle Korean 듣다〮, Yale tùt-tá)" https://en.wiktionary.org/wiki/듣다; IPA: Yale tùt-tá in the row's notation (먹·다 məkta, 보·다 pota; ㅡ = ɨ as ·믈 mɨl); side dot on the high-pitch syllable as in 먹·다
     la_late: ["audire", "auˈdire"],  // en.wiktionary audio (Latin) "audiō … # to hear, listen to" https://en.wiktionary.org/wiki/audio; IPA: infinitive audīre, stress and long ī as in the row's dormire dorˈmire
     el_koi: ["ἀκούειν", "aˈkuin"],  // en.wiktionary ἀκούω (Ancient Greek, Koine-period pronunciation in grc-IPA) "ἀκούω # (transitive) to hear" https://en.wiktionary.org/wiki/ἀκούω; IPA: infinitive ἀκούειν with Koine ου = u, ει = i, as the row's ἐσθίειν esˈtʰiin, καθεύδειν kaˈtʰewdin
+    peo: ["𐎠𐎧𐏁𐎴𐎢𐎫𐎡𐎹", "aːxʃnautij"],  // IE-CoR (Heggarty et al. 2023), CLDF forms table, Old Persian, meaning 'hear', value 131-72-1 "āxšnauti | PRS.IND.A.3SG | phonemic aːχʃnau̯ti | native script 𐎠𐎧𐏁𐎴𐎢𐎫𐎡𐎹" https://iecor.clld.org/values/131-72-1; IPA: IE-CoR phonemic aːχʃnau̯ti, put in the row's style: the row writes x for χ (𐏋 xʃaːjaθija, 𐎧𐏁𐎱 xʃapa) and final -iy as -ij (𐎰𐎠𐎫𐎡𐎹 θaːtij); the spelling ends in 𐎹 (y), as θaːtij does
+    ohu: ["hallani", "hɒlːɒni"],  // Új magyar etimológiai szótár (UESz), entry hall¹ (uesz-H.pdf) "hall¹ A: 12. sz. vége/ Hadlaua (HB.); 1280 Hallomas ...; 1372 u./ haluan (JókK. 6) J: 1. 12. sz. vége/ 'füllel hangot érzékel | hören' (HB.)" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Regular Hungarian spelling. The row gives verbs as infinitives in -ni (látni /laːtni/, tudni). The Halotti beszéd stem is hadl- (hadlaua); from 1372 on it is spelled hal(l)- (Jókai Codex)
+    yug: ["ахтах", "aχtaχ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔeq- "Meaning: to hear. Ket: ɛ́q-saq, ɛ́q-tij (Werner 1, 237). Yug: áχ-taχ 'to hear', d-äχti-saχ / d-ɛ́χti-saχ 'I hear' (Werner 1, 238)" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=hear&method_meaning=substring; IPA: IPA is the database transcription with the morpheme hyphen and accent dropped (the row has no stress marks). The uvular χ is kept in the IPA and written х in Cyrillic, like the row's
+    bzg: ["masini", "masini"],  // Happart / Medhurst 1840, Dictionary of the Favorlang dialect of the Formosan language (archive.org dictionaryfavor00happgoog, OCR) "Masini, minasini, mamasini, asinia, asinian, inasini, inoasiniau, to hear. Pasini, pi, pa, ipasini, trans. Asini, a hearing: ma-asini, a hearer." https://archive.org/details/dictionaryfavor00happgoog; IPA: Read from the row's regular orthography (same source and m- verb form as mita 'see', man 'eat')
+    ie: ["audir", "auˈdir"],  // Interlingue Wiktionary (ie.wiktionary) 'audir'; also Interlingue Swadesh list no. 102 "{{ie-verb|audir|audi|audit|audient}} … {{en}}: to [[hear]]; Swadesh: '102 | to hear | audir'" https://ie.wiktionary.org/wiki/audir; IPA: Regular spelling; infinitive stressed before the final consonant like row manjar manˈʒar, trincar trinˈkar
+    fr_class: ["ouïr", "uir"],  // Dictionnaire de l'Académie française, 1694 (ARTFL); Nicot, Thresor 1606 "OUIR. v. a. Entendre, Recevoir les sons par l'oreille … Avez-vous oüy ce grand bruit?" https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Diaeresis marks hiatus u-i; final r pronounced
+    it_dan: ["udire", "uˈdire"],  // Dante, Divina Commedia, Inferno V (Project Gutenberg #1000) "Di quel che udire e che parlar vi piace, / noi udiremo e parleremo a voi" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular orthography; infinitive stress as row mangiare manˈdʒare
+    es_sgl: ["oír", "oˈiɾ"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "Las mozas, que no estaban hechas a oír semejantes retóricas" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular orthography; infinitive as row comer koˈmeɾ
+    de_lut: ["hören", "ˈhøːrən"],  // Luther Bible 1545, Matthäus 11:15 "Wer ohren hat zu hören / der höre." https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/11/; IPA: Regular orthography; infinitive -en = ən as row essen ˈɛsːən
+    en_em: ["hear", "heːr"],  // King James Bible 1611, Matthew 11:15 (Project Gutenberg #10) "He that hath ears to hear, let him hear." https://www.gutenberg.org/cache/epub/10/pg10.txt; IPA: Row convention ear = eːr
+    el_kath: ["ἀκούω", "aˈkuo"],  // LSJ via Logeion "ἀκούω: … fut. ἀκούσομαι … aor. ἤκουσα" https://logeion.uchicago.edu/ἀκούω; IPA: Modern reading, 1sg present as row ἐσθίω esˈθio
   }
 };

@@ -589,6 +589,10 @@ WORDS.belly = {
     cu: "plain",
     ti: "plain",
     mrw: "tian",
+    omc: "plain",
+    de_lut: "bukaz",
+    ja_chu: "hara",
+    pdt: "bukaz",
   },
   family2: {
     es: "plain",
@@ -1165,5 +1169,9 @@ WORDS.belly = {
     cu: ["чрѣво", "tʃrævo"],  // en.wiktionary via kaikki.org (Old Church Slavonic) "чрѣво — womb; guts; belly"; IPA: row convention ч = tʃ (чрьнъ /tʃrĭnŭ/), ѣ = æ
     ti: ["ከብዲ", "kɐbdi"],  // en.wiktionary via kaikki.org (Tigrinya) "ከብዲ — liver; belly"; IPA: Ge'ez syllabary reading (1st order = ɐ, 6th order ብ vowelless) as in row ኣደ /ʔaddɐ/
     mrw: ["tiyan", "tijan"],  // en.wiktionary via kaikki.org (Maranao) "tiyan — stomach; abdomen; belly"; IPA: regular Maranao orthography (y = j)
+    omc: ["polæng", "polæŋ"],  // Urban, Matthias (2021), 'Una nueva lista de palabras de la lengua mochica del siglo XIX', Bulletin de l'Institut français d'études andines 50(2): 117-146, Cuadro 1 (columns: Lista Montjoy | De la Carrera (1644) | Middendorf (1892) | Lehmann (1931) | Brüning (2004)) "belly barriga <Pojan> <polæng> <ieta> <fḁ̄́la͡ĕǹ> <pójkik>, <pŏ́jkik>, <pŏ́jan>, <pójan>" https://www.redalyc.org/journal/126/12678200002/12678200002.pdf; IPA: De la Carrera's 1644 spelling read the way the row already reads it: ng→ŋ, æ kept as æ. This is the same word the row already has for heart (polæng /polæŋ/), and the same table also gives <polæng> under heart for Carrera. So it is one word covering belly and heart, and the reviewer should add it to the intra-row polysemy lock. Brüning's Eten forms pójkik/pójan are a second witness to the same stem.
+    de_lut: ["Bauch", "baʊx"],  // Luther Bible 1545, Genesis 3:14, via bibel-online.net "Auff deinem Bauch soltu gehen / vnd erden essen dein leben lang" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: Row convention (Hauß /haʊs/)
+    ja_chu: ["腹", "ɸaɾa"],  // 精選版 日本国語大辞典 (kotobank), はら【腹】 "はら【腹・肚】① 動物の体のうち、胴の下半部… [初出の実例]「大猪子が波良(ハラ)にある」(古事記・歌謡)" https://kotobank.jp/word/%E8%85%B9; IPA: Row convention: は=ɸa (母 /ɸaɸa/), r=ɾ
+    pdt: ["Buck", "bʊk"],  // en.wiktionary 'Buck' (Plautdietsch) "Buck m (plural Bucks) — stomach, belly, tummy, abdomen; From Middle Low German bûk" https://en.wiktionary.org/wiki/Buck; IPA: Row orthography rule: short u=ʊ (Hunt /hʊnt/, Tung /tʊŋ/)
   }
 };

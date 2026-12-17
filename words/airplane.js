@@ -439,6 +439,8 @@ WORDS.airplane = {
     zh_zz: "machine",
     zu: "balloon",
     jv: "vehicle",
+    fkv: "machine",
+    fit: "ship",
   },
   routes: {
     bird: {"color":"#dc2626","emoji":"🐦","en":"bird (avion, ndege, tepoztototl)","ja":"鳥（avion、ndege、tepoztototl）","ko":"새 (avion, ndege, tepoztototl)","zh":"鸟（avion、ndege、tepoztototl）","yue":"雀鳥（avion、ndege、tepoztototl）","vi":"con chim (avion, ndege, tepoztototl)","th":"นก (avion, ndege, tepoztototl)","id":"burung (avion, ndege, tepoztototl)","hi":"पक्षी (avion, ndege, tepoztototl)","de":"Vogel (avion, ndege, tepoztototl)","fr":"oiseau (avion, ndege, tepoztototl)","it":"uccello (avion, ndege, tepoztototl)","es":"pájaro (avion, ndege, tepoztototl)","pt":"pássaro (avion, ndege, tepoztototl)","ru":"птица (avion, ndege, tepoztototl)","uk":"птах (avion, ndege, tepoztototl)","ar":"طائر (avion، ndege، tepoztototl)","he":"ציפור (avion, ndege, tepoztototl)","sw":"ndege wa angani (avion, ndege, tepoztototl)"},
@@ -458,6 +460,8 @@ WORDS.airplane = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        fit: "own",
+        fkv: "loan",
         aa: "loan",
         acw: "loan",
         af: "own",
@@ -842,6 +846,8 @@ WORDS.airplane = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        fit: "plain",
+        fkv: "fleug",
         aa: "tayyare",
         acw: "tayyare",
         af: "fleug",
@@ -1606,5 +1612,7 @@ WORDS.airplane = {
     zh_zz: ["飞机", "fi˨˦ tɕi˨˦"],  // Wiktionary dialect table, Zhengzhou: 飛機; readings from the row's 飞 and 手机
     zu: ["ibhanoyi", "ibanoːji"],  // en.Wiktionary Zulu ibhanoyi (îbhanóyi) "1. balloon; 2. plane, aeroplane, aircraft" (ZED stem -banoyi): the balloon word extended to the aeroplane; IPA in the row's style (bh = b, penult length, tones dropped)
     jv: ["montor mabur", "mɔntɔr mabur"],  // en.wiktionary Javanese montor mabur (noun) "airplane"; airplane translations ꦩꦺꦴꦤ꧀ꦠꦺꦴꦂꦩꦧꦸꦂ (tr. montor mabur): montor "motor vehicle" + mabur "flying"; IPA in the row's style (o = ɔ as abot abɔt)
+    fkv: ["flyyi", "ˈflyːi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup fly (noun) "fly (subst.) (subst.) flyyi, (subst.) ilmalaiva, (subst.) lentolaiva, (subst.) lentokonet" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=fly; IPA: Row orthography: yy = yː; the first-listed equivalent
+    fit: ["lentolaiva", "ˈlentolɑiʋɑ"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup flygplan "flygplan (N) (N) lentolaiva, (N) lentokone To, (N) lentokonet Kie, (N) kone To" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=flygplan; IPA: Row orthography; the first-listed equivalent, with no dialect restriction
   }
 };

@@ -607,6 +607,16 @@ WORDS.sky = {
     co: "caelum",
     pnb: "hacma",
     niu: "langic",
+    omc: "plain",
+    el_kath: "plain",
+    ja_chu: "plain",
+    it_dan: "caelum",
+    es_sgl: "caelum",
+    fr_class: "caelum",
+    en_em: "sky",
+    vot: "taivas",
+    fkv: "taivas",
+    fit: "taivas",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1184,5 +1194,15 @@ WORDS.sky = {
     co: ["celu", "ˈtʃelu"],  // en.wiktionary celu (Corsican) "IPA /ˈt͡ʃe.lu/; (chiefly Cismontane) heaven, sky" https://en.wiktionary.org/wiki/celu; IPA: Wiktionary IPA
     pnb: ["اسمان", "əsmaːn"],  // en.wiktionary ਅਸਮਾਨ (Punjabi), noun sha=اسمان tr=asmān, alt. sp. of ਆਸਮਾਨ 'sky'; IPA read from the transliteration asmān (the page's IPA is for the homograph 'unequal') "pa-noun m sha=اسمان tr=asmān; IPA /ə.sə̆.maː.n/" https://en.wiktionary.org/wiki/ਅਸਮਾਨ; IPA: Wiktionary IPA (reduced ə̆ left out) [verifier: The word is confirmed: Wiktionary ਅਸਮਾਨ, noun sha=اسمان tr=asmān, alt. spelling of ਆਸਮਾਨ 'sky'. But the cited IPA /ə.sə̆.maː.n/ belongs to the other etymology o]
     niu: ["lagi", "laŋi"],  // POLLEX entry lagi.2 (Niue, Sperlich) "Niue | Lagi | Sky, heaven; to cloud over, to become overcast | (Sph)" https://pollex.org.nz/entry/lagi.2/; IPA: Niuean g = /ŋ/ (standard orthography)
+    omc: ["cuçia", "kusia"],  // Fernando de la Carrera, Arte de la lengua yunga (1644), possessive paradigm as tabulated in Wikipedia 'Mochica language'; corroborated by the Martínez Compañón wordlist (Madrid copy, 1780s), 'sky: cúcía' "'heaven' | cuçia | cuçias … sky: cúcía" https://en.wikipedia.org/wiki/Mochica_language; IPA: Row orthography rule: Carrera ç = /s/ (row: moon çi /si/), c before u = /k/ (row: cul /kul/); single word covers sky/heaven (Spanish cielo) in both colonial sources
+    el_kath: ["οὐρανός", "uraˈnos"],  // el.wiktionary ουρανός "{{ΔΦΑ|el|u.ɾaˈnos}} # ο αέρας της ατμόσφαιρας και το διάστημα πέρα από αυτόν, όπως φαίνονται από τη γη" https://el.wiktionary.org/wiki/ουρανός; IPA: el.wiktionary IPA; polytonic spelling as in the row's οὐράνιον τόξον /uˈranion/
+    ja_chu: ["空", "soɾa"],  // 精選版 日本国語大辞典 (kotobank) そら【空】 "① 地上の上方で、神の世界と想像した天より下の空間… 「浅小竹原 腰泥む 蘇良 (ソラ) は行かず」(古事記)" https://kotobank.jp/word/空; IPA: Kana そら read by the row's rules (ɾ for r, as in 鳥 /toɾi/)
+    it_dan: ["cielo", "ˈtʃɛlo"],  // Dante, Divina Commedia (Gutenberg #1012), Inf. III "Non isperate mai veder lo cielo" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Row reads ci as tʃ (bacio /ˈbatʃo/); open ɛ as in standard Tuscan
+    es_sgl: ["cielo", "ˈtsjelo"],  // Cervantes, Don Quijote (Gutenberg #2000) "que estáis tan lejos de serlo como lo está el cielo de la tierra" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Copied from the row's rainbow cell arco del cielo /ˈaɾko ðel ˈtsjelo/
+    fr_class: ["ciel", "sjɛl"],  // La Fontaine, Fables (Gutenberg #56327), preface "comme ils n'ont point fait descendre du ciel ces mêmes fables" https://www.gutenberg.org/cache/epub/56327/pg56327.txt; IPA: Copied from the row's arc-en-ciel /arkɑ̃sjɛl/
+    en_em: ["skie", "skəi"],  // KJB 1611 original spelling, Job 37:18 "Hast thou with him spread out the skie, which is strong" https://freely-given.org/OBD/KJB-1611/byC/JOB_C37.htm; IPA: Row's əi for ME ī (eye /əi/)
+    vot: ["taivaz", "ˈtaivaz"],  // Vadja keele sõnaraamat (EKI), headword taivaᴢ "taivaᴢ … taevas | vn небо … Li siitiä taivaᴢ selge taevas" https://eki.ee/dict/vadja/index.cgi?Q=taivaᴢ&F=M; IPA: Row orthography with z for the dictionary's half-voiced ᴢ; initial stress
+    fkv: ["taivas", "ˈtɑiʋɑs"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup himmel "himmel (subst.) (subst.) taivas" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=himmel; IPA: Row orthography (ɑ, ʋ)
+    fit: ["taivas", "ˈtɑiʋɑs"],  // Swedish–Meänkieli dictionary (Nettidigisanat), lookup himmel "himmel (N) (N) taivas sova under öppen himmel nukkua palhjaan taivhaan alla" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=himmel; IPA: Row orthography
   }
 };

@@ -553,6 +553,14 @@ WORDS.horn = {
     lb: "kerh",
     io: "kerh",
     nap: "kerh",
+    el_kath: "kerh",
+    fr_class: "kerh",
+    en_em: "kerh",
+    ja_chu: "krew",
+    ja_kanbun: "krew",
+    acw: "qarn",
+    pi: "kerh",
+    cmg: "eber",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1083,5 +1091,13 @@ WORDS.horn = {
     lb: ["Har", "haːχ"],  // en.Wiktionary Har (Luxembourgish) + IE-CoR Luxembourgish HORN "Har: horn (of an animal); IPA /haː(ʀ)/ [haː(χ)]. IE-CoR Har [haːχ], 'rather used in plural Haren'"; IPA: IE-CoR phonetic form
     io: ["korno", "ˈkorno"],  // en.Wiktionary korno (Ido) "korno: horn (keratinous protrusion); horn (musical instrument)"; IPA: Ido regular spelling and penultimate stress
     nap: ["cuorno", "ˈkwornə"],  // IE-CoR Neapolitan HORN (only source found) "Neapolitan | horn | cuorno | ˈkwornə"; IPA: IE-CoR phonemic form, row style (fuoco ˈfwokə)
+    el_kath: ["κέρας", "ˈceras"],  // el.wiktionary κέρας (learned, from Ancient Greek) "(λόγιο) κέρατο; IPA /ˈce.ɾas/; Ancient Greek: κέρατο ζώου" https://el.wiktionary.org/wiki/κέρας; IPA: Source IPA /ˈceɾas/, with r written as in the row (ὄρος /ˈoros/)
+    fr_class: ["corne", "kɔrn"],  // Dictionnaire de l'Académie française 1694 (ARTFL) "CORNE. s. f. Partie dure qui sort de la teste de quelques animaux pour deffense & pour ornement." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: Row's orthography rule (r kept as /r/, as in terre /tɛr/; final -e silent)
+    en_em: ["horn", "hɔrn"],  // King James Bible 1611, Daniel 8:5 "the goat had a notable horn between his eyes" https://bible-api.com/daniel+8:5?translation=kjv; IPA: Row rule: postvocalic r kept (heart /hɛrt/, mother /ˈmʊðər/)
+    ja_chu: ["角", "tsuno"],  // en.wiktionary 角 (つの) "(zootomy) horn, antler; from Old Japanese, Proto-Japonic *tuno; first attested in the Nihon Shoki (720)" https://en.wiktionary.org/wiki/角; IPA: Row writes つ as /tsu/ (月 /tsuki/, 妻 /tsuma/)
+    ja_kanbun: ["角", "tsɯno"],  // en.wiktionary 角 (つの) "(zootomy) horn, antler" https://en.wiktionary.org/wiki/角; IPA: Row's modern kun-reading rule (ɯ)
+    acw: ["قرن", "ɡarn"],  // en.wiktionary قرن, Hijazi Arabic section "Hijazi Arabic: IPA /ɡarn/ horn ([qarn] for the 'century' sense)" https://en.wiktionary.org/wiki/قرن; IPA: Source IPA; monosyllable unstressed as in the row (قلب /ɡalb/)
+    pi: ["सिङ्ग", "siŋɡa"],  // en.wiktionary siṅga (Pali; Devanagari सिङ्ग) "siṅga n (anatomy): horn; Inherited from Sanskrit शृङ्ग (śṛ́ṅga)" https://en.wiktionary.org/wiki/siṅga; IPA: Regular reading ṅg = ŋɡ
+    cmg: ["ᠡᠪᠡᠷ", "eber"],  // en.wiktionary эвэр (Mongolian script ᠡᠪᠡᠷ eber) "Mongolian script ᠡᠪᠡᠷ (eber): horn; from Proto-Mongolic *eber" IPA: Row's transliteration-style IPA (ᠡᠬᠡ /eke/)
   }
 };

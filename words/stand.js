@@ -520,6 +520,14 @@ WORDS.stand = {
     rup: "steh",
     el_grc: "steh",
     el_koi: "steh",
+    pi: "steh",
+    hbo: "plain",
+    ja_kanbun: "plain",
+    ja_chu: "plain",
+    ojp: "plain",
+    szl: "steh",
+    ofs: "steh",
+    ie: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -997,5 +1005,13 @@ WORDS.stand = {
     rup: ["stau", "staw"],  // Wiktionary (Aromanian stau) "{{rup-verb|pres3s=sta|pp=statã}} # to stay, stop # to reside # to stand" https://en.wiktionary.org/wiki/stau; IPA: Regular Aromanian orthography; 1sg lemma as row
     el_grc: ["ἑστάναι", "hestánai̯"],  // Pape, Griechisch-Deutsches Handwörterbuch, and LSJ via Logeion (ἵστημι) "Pape: intr. sind perf. ἕστηκα ... mit Präs.- u. Impft.-Bdtg, ich stehe; Middle Liddell: II intr. to stand, Lat. sto" https://logeion.uchicago.edu/ἵστημι; IPA: Row's Attic reconstruction (ἐσθίειν estʰíeːn, καθεύδειν katʰěu̯deːn); perfect infinitive ἑστάναι = 'to stand'
     el_koi: ["στήκειν", "ˈste̝kin"],  // Abbott-Smith, Manual Greek Lexicon of the NT; LSJ (στήκω) via Logeion "Abbott-Smith: στήκω late Pres., formed from perf. ἕστηκα ... = ἵστημι, to stand: Mk 3:31 11:25, Jo 1:26" https://logeion.uchicago.edu/στήκω; IPA: Row's Koine rule: η=e̝, ει=i (καθῆσθαι kaˈtʰe̝stʰɛ, ἐσθίειν esˈtʰiin)
+    pi: ["तिट्ठति", "tiʈːʰati"],  // en.wiktionary tiṭṭhati (Pali, root ṭhā) "tiṭṭhati ... # to stand" https://en.wiktionary.org/wiki/tiṭṭhati; IPA: regular spelling; gemination as ː like रुक्ख /rukːʰa/
+    hbo: ["עמד", "ʕɔːˈmað"],  // Brown-Driver-Briggs via biblehub Strong's H5975 "עָמַד 520 take one's stand, stand" https://biblehub.com/hebrew/5975.htm; IPA: Tiberian vocalization עָמַד, perfect 3ms like the row's אכל /ʔɔːˈχal/
+    ja_kanbun: ["立つ", "tatsɯ"],  // デジタル大辞泉 漢字項目「立」(kotobank) "りつ【立】［漢字項目］ ［訓］たつ たてる … １ 足場を定めてたつ" https://kotobank.jp/word/立; IPA: 訓 たつ in modern pronunciation (row: 月 /tsɯki/)
+    ja_chu: ["立つ", "tatsu"],  // en.wiktionary 立つ (ONCOJ L031043, first attested in Kojiki 712) + 日本国語大辞典「立つ」 with 伊勢物語 example "# to stand, to stand up, to rise; 「浪のいと白くたつを見て」(伊勢物語（10C前）七)" https://en.wiktionary.org/wiki/立つ; IPA: row's convention for つ (月 /tsuki/)
+    ojp: ["立つ", "tatu"],  // en.wiktionary 立つ, citing ONCOJ entry tat- (L031043); 日本国語大辞典 Kojiki/Man'yōshū examples 多都 (タツ) "From Old Japanese. ONCOJ entry=tat- number=L031043. First attested in the Kojiki of 712 CE. # to stand, to stand up" https://en.wiktionary.org/wiki/立つ; IPA: OJ phonographic 多都 = tatu, in the row's style (龍 /tatu/)
+    szl: ["stŏć", "stɔtɕ"],  // en.wiktionary stŏć (Silesian) "# (intransitive) to stand; IPA /stɔt͡ɕ/" https://en.wiktionary.org/wiki/stŏć; IPA: Wiktionary IPA (first variant), tie bar dropped as in the row's pić /pitɕ/
+    ofs: ["standa", "ˈstanda"],  // Köbler, Altfriesisches Wörterbuch "standa 70 und häufiger, stonda, afries., st. V. (6): nhd. stehen … ne. stand (V.), stay (V.)" https://www.koeblergerhard.de/afries/afries_s.html; IPA: regular Old Frisian spelling, the row's convention (sitta /ˈsitta/)
+    ie: ["star", "star"],  // ie.wiktionary star (Interlingue) "{{ie-verb-ar|sta}} (íntransitiv) … en: to stand; fr: être debout; de: stehen" https://ie.wiktionary.org/wiki/star; IPA: regular Interlingue spelling, the row's rule (manjar /manˈʒar/)
   }
 };

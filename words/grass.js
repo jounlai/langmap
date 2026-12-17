@@ -592,6 +592,14 @@ WORDS.grass = {
     pnb: "ghasa",
     ab: "plain",
     ks: "ghasa",
+    bzg: "plain",
+    el_kath: "plain",
+    pi: "trnos",
+    hbo: "plain",
+    ja_kanbun: "cao",
+    cmg: "plain",
+    gez: "plain",
+    it_dan: "herba",
   },
   family2: {
     pt: "plain",
@@ -1154,5 +1162,13 @@ WORDS.grass = {
     pnb: ["گھاہ", "kàː"],  // en.Wiktionary گھاہ (Punjabi, Shahmukhi) / ਘਾਹ "گھاہ: grass; fodder; Phonetic: kā̀ /käː˩/"; IPA: Wiktionary IPA, tone written with accent as row (سواہ sʊáː, گھنڈی kə̀ɳɖiː)
     ab: ["аҳаскьын", "aħaskʼʲən"],  // en.Wiktionary аҳаскьын (Abkhaz) "аҳаскьын [aħaskʼʲən]: grass"; IPA: Wiktionary IPA
     ks: ["گاسہ", "ɡaːsɨ"],  // IE-CoR Kashmiri GRASS (only source found) "Kashmiri | grass | gaasə | ɡɑːsɨ | گاسہ"; IPA: IE-CoR phonemic form; row writes aː (آب aːb)
+    bzg: ["aras", "aras"],  // Happart's Favorlang vocabulary (1650), ed. W. Campbell, The Articles of Christian Instruction in Favorlang-Formosan (1896), vocabulary s.v. aras; also Medhurst's 1840 translation, Dictionary of the Favorlang dialect, s.v. Aras "aras, grass. / arassa, a kind of breeches made of the bark of a tree." https://archive.org/details/cu31924026424675; IPA: Read straight from the spelling, as the row already does with Happart forms (barri /barːi/, abo /abo/). The plain vowels and single consonants give /aras/.
+    el_kath: ["χόρτος", "ˈxortos"],  // el.wiktionary χόρτος (Ancient/learned) "φυτό με το οποίο τρέφονται τα ζώα, χόρτο, χορτάρι" https://el.wiktionary.org/wiki/χόρτος; IPA: modern Greek reading of the spelling, the rule the row uses (ἰχθύς /ixˈθis/)
+    pi: ["तिण", "tiɳa"],  // en.wiktionary tiṇa (Pali), refers to PTS "tiṇa ... Noun n. # grass" https://en.wiktionary.org/wiki/tiṇa; IPA: regular Pali spelling (ṇ = ɳ, as in सकुण /sakuɳa/)
+    hbo: ["דשא", "ˈdɛʃɛ"],  // Brown-Driver-Briggs via biblehub Strong's H1877 "דֶּ֫שֶׁא noun masculine Isaiah 15:6 grass" https://biblehub.com/hebrew/1877.htm; IPA: Tiberian vocalization דֶּשֶׁא (penultimate stress, like כלב /ˈkɛlɛv/)
+    ja_kanbun: ["草", "kɯsa"],  // デジタル大辞泉 漢字項目「草」(kotobank) "そう【草】［漢字項目］ ［音］ソウ ［訓］くさ" https://kotobank.jp/word/草; IPA: 訓 くさ, modern pronunciation
+    cmg: ["ᠡᠪᠡᠰᠦ", "ebesy"],  // en.wiktionary өвс (Mongolian), traditional-script form "{{mn-noun|ᠡᠪᠡᠰᠦ}} # grass # hay # herb" IPA: transliteration ebesü in the row's style (ᠡᠯᠡᠰᠦ /elesy/)
+    gez: ["ሣዕር", "saːʕr"],  // en.wiktionary ሣዕር (Ge'ez; Dillmann 259–260, Leslau Comp. 525a) "{{head|gez|noun|tr1=śaʿr|plural|አሥዕርት}} # herb, grass, herbage, vegetation, hay" https://en.wiktionary.org/wiki/ሣዕር; IPA: Wiktionary transliteration śaʿr in the row's style (ś = s as in ሠናይ /sanaːj/; CaCC like ጸጕር /sˤaɡʷr/) [verifier: The word is confirmed: 'herb, grass, herbage, vegetation, hay'. But ሣ is 4th order (ā), and the row writes 4th order as aː (ዓሣ /ʕaːsaː/, ሣሬት /saːreːt/). So the ]
+    it_dan: ["erba", "ˈɛrba"],  // Dante, Purgatorio VII 74, it.wikisource "da l’erba e da li fior, dentr’a quel seno" https://it.wikisource.org/wiki/Divina_Commedia/Purgatorio/Canto_VII; IPA: regular Italian spelling, open ɛ
   }
 };

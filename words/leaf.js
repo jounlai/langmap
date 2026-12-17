@@ -629,6 +629,10 @@ WORDS.leaf = {
     io: "folium",
     tet: "plain",
     ja_heian: "pa",
+    pi: "parnam",
+    el_kath: "plain",
+    ltg: "plain",
+    ja_chu: "pa",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1230,5 +1234,9 @@ WORDS.leaf = {
     io: ["folio", "ˈfoli̯o"],  // Wiktionary (Ido folio, io-IPA) "Ido folio: # (botany) leaf; IPA /ˈfoli̯o/" https://en.wiktionary.org/wiki/folio; IPA: Wiktionary io-IPA output
     tet: ["ai-tahan", "ai tahan"],  // Wiktionary (Tetum tahan, usage note) "Tetum noun tahan # flap # leaf # page" https://en.wiktionary.org/wiki/tahan; IPA: Regular Tetum orthography; row writes unstressed forms without stress marks (kabun, liman) [verifier: The usage note says tahan is 'usually not used alone in the sense of leaf; ai-tahan (lit. tree leaf) is much more common', so the everyday form is ai-tahan. IPA]
     ja_heian: ["葉", "ɸa"],  // 精選版 日本国語大辞典 (kotobank) は【葉】 "は【葉】〘名詞〙茎に側生する扁平な構造で… [初出の実例]「畝火山 木の波（ハ）騒ぎぬ」(古事記 712)" https://kotobank.jp/word/葉; IPA: Row's Heian h=ɸ (母 ɸaɸa, 火 ɸi)
+    pi: ["पण्ण", "paɳːa"],  // English Wiktionary 'paṇṇa' (Pali), further reading PTS "paṇṇa — Noun n. # leaf # feather, quill # letter, book" https://en.wiktionary.org/wiki/paṇṇa; IPA: regular Pali orthography; geminate ṇṇ → ɳː as row geminates (ratti /ratːi/)
+    el_kath: ["φύλλον", "ˈfilon"],  // English Wiktionary 'φύλλον' (Ancient Greek; translation for leaf 'part of a plant') "φύλλον IPA /pʰýl.lon/ → /ˈɸyl.lon/ → /ˈfi.lon/; leaf translations: Ancient Greek φύλλον n" https://en.wiktionary.org/wiki/φύλλον; IPA: Wiktionary modern reading /ˈfi.lon/, matching row (δένδρον /ˈðenðron/)
+    ltg: ["lopa", "ˈlɔpa"],  // English Wiktionary 'lopa' (Latgalian); leaf translation table "From Proto-Balto-Slavic *lapāˀ. Cognates include Latvian lapa ... IPA [ˈlɔpa]; Noun: leaf" https://en.wiktionary.org/wiki/lopa; IPA: Wiktionary IPA [ˈlɔpa]
+    ja_chu: ["葉", "ɸa"],  // 日本国語大辞典 via kotobank, は【葉】 "は【葉】 ... 古事記（712）中・歌謡 (citation in the entry)" https://kotobank.jp/word/葉; IPA: Heian h- as ɸ as in the row (花 /ɸana/)
   }
 };

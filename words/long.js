@@ -573,6 +573,10 @@ WORDS.long = {
     mak: "plain",
     hy_grab: "plain",
     gv: "plain",
+    ie: "dlongh",
+    fr_class: "dlongh",
+    en_em: "dlongh",
+    szl: "dlhgh",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1120,5 +1124,9 @@ WORDS.long = {
     mak: ["laʼbu", "ˈlaʔbu"],  // en.wiktionary laʼbu (Makasar), via kaikki.org "laʼbu (adj) — long (having great spatial length). IPA /ˈlaʔbu/" https://en.wiktionary.org/wiki/laʼbu; IPA: dictionary IPA
     hy_grab: ["երկայն", "eɾkajn"],  // en.wiktionary երկայն (Old Armenian), via kaikki.org "երկայն (adj) — long, extended (spatially or temporally)" https://en.wiktionary.org/wiki/երկայն; IPA: regular Classical Armenian transliteration (ր = ɾ as in the row's ջուր /dʒuɾ/)
     gv: ["liauyr", "lʲaur"],  // en.wiktionary liauyr (Manx), via kaikki.org "liauyr (adj) — long, lengthy, flowing (hair). IPA /lʲaur/" https://en.wiktionary.org/wiki/liauyr; IPA: dictionary IPA
+    ie: ["long", "loŋɡ"],  // ie.wiktionary Apéndice:anglés-interlingue l; ie.wiktionary entry 'long' "LONG -- a. long (-atri) adv. long(men)" https://ie.wiktionary.org/wiki/long; IPA: row convention n before g = ŋɡ (lingue /ˈliŋɡue/, sangue /ˈsaŋɡue/); monosyllable, so no stress mark (cp. blanc /blaŋk/)
+    fr_class: ["long", "lɔ̃"],  // Dictionnaire de l'Académie françoise, 1st edition 1694 "long, longue. Il se dit d'un corps consideré seulement dans l'extension qu'il a d'un bout à l'autre." https://dictionnaire-academie.fr/article/A1L0173; IPA: row convention: on = ɔ̃ (montagne /mɔ̃taɲ/, bon /bɔ̃/), silent final g; matches modern /lɔ̃/
+    en_em: ["long", "lɔŋ"],  // King James Bible 1611 (original spelling), Psalm 91:16 "With long life wil I satisfie him" https://textusreceptus.thekingsbible.com/KJV1611/19/91; IPA: row convention: short o = ɔ (dogge /dɔɡ/); final ng = ŋ (as the row's shooting /ˈʃuːtɪŋ/)
+    szl: ["dugi", "ˈduɡi"],  // en.Wiktionary Silesian dugi (kaikki.org dump) "dugi (adj) — long (having much distance from one terminating point ... to another); IPA /ˈdu.ɡi/" https://en.wiktionary.org/wiki/dugi; IPA: Wiktionary IPA, syllable dot removed as in the row
   }
 };

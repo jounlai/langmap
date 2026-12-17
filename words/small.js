@@ -597,6 +597,12 @@ WORDS.small = {
     rar: "plain",
     ty: "plain",
     wo: "plain",
+    el_kath: "plain",
+    szl: "mal",
+    ltg: "plain",
+    vot: "peeni",
+    pi: "plain",
+    cop: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1166,5 +1172,11 @@ WORDS.small = {
     rar: ["riki / iti", "ɾiki / iti"],  // POLLEX entries riki and qiti (Rarotongan, from Buse's Cook Islands Maori Dictionary) "Rarotongan | Riki | Small | (Bse); Rarotongan | Iti | Small | (Bse)" https://pollex.org.nz/entry/riki/; IPA: Phonemic spelling, r = ɾ as in the row's rangi /ɾaŋi/
     ty: ["iti", "iti"],  // POLLEX entry qiti (Tahitian, Lemaître); en.wiktionary iti (Tahitian) "Tahitian | Iti | Petit; être petit, diminuer | (Lmt); Wiktionary: adjective small, little" https://pollex.org.nz/entry/qiti/; IPA: Phonemic spelling
     wo: ["tuuti", "tuːti"],  // en.wiktionary tuuti (Wolof) "tuuti — verb: to be small, to be a little bit; adverb: a little" https://en.wiktionary.org/wiki/tuuti; IPA: Phonemic Wolof spelling (doubled vowel = long), as in the row (baax /baːx/)
+    el_kath: ["μικρός", "miˈkros"],  // en.wiktionary Ancient Greek μικρός "μῑκρός # little, small; Constantinopolitan IPA /miˈkros/" https://en.wiktionary.org/wiki/μικρός; IPA: Wiktionary modern reading; masculine lemma like this row's νέος (new)
+    szl: ["mały", "ˈmawɪ"],  // en.wiktionary Silesian mały "IPA /ˈma.wɪ/ … little, small (not big); Antonym: srogi" https://en.wiktionary.org/wiki/mały; IPA: Wiktionary Silesian pronunciation
+    ltg: ["mozs", "mɔss"],  // en.wiktionary Latgalian mozs "IPA [ˈmɔss] … mozs (comparative mozuoks) small" https://en.wiktionary.org/wiki/mozs; IPA: Wiktionary Latgalian IPA; stress mark dropped on the monosyllable as in this row's lobs /lɔps/
+    vot: ["peeni", "ˈpeːni"],  // Vadja keele sõnaraamat (Institute of the Estonian Language) "peeni K R-Eur. M Kõ Lu … 1. väike, peen | vn маленький, малый … nii õli peen niku tšärpäne" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=väike&F=V&C06=et; IPA: regular Votic orthography; ee = long e
+    pi: ["खुद्द", "kʰudːa"],  // PTS Pali-English Dictionary p. 238 "Khudda (adj.) [Vedic kṣudra] small, inferior, low; trifling" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=khudda; IPA: regular Pali reading; stem form as this row uses (दीघ, पूर)
+    cop: ["ⲕⲟⲩⲓ", "kuji"],  // en.wiktionary Coptic ⲕⲟⲩⲓ "IPA [ˈku.ji] (Sahidic) … Adjective # small, little. # young." https://en.wiktionary.org/wiki/ⲕⲟⲩⲓ; IPA: Wiktionary Sahidic IPA; stress dropped as in most row cells
   }
 };

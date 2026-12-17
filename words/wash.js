@@ -454,6 +454,13 @@ WORDS.wash = {
     rup: "lewh",
     gag: "yu",
     non: "plain",
+    xpr: "xsawd",
+    pi: "dhauvati",
+    vot: "pese",
+    bar: "waskan",
+    egl: "lewh",
+    azb: "yu",
+    ja_kanbun: "arapa",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -876,5 +883,12 @@ WORDS.wash = {
     rup: ["lau", "law"],  // Wiktionary (Aromanian lau) "{{rup-verb|pres3s=la|pp=latã}} # to wash" https://en.wiktionary.org/wiki/lau; IPA: Regular Aromanian orthography (au = /aw/); 1sg lemma as row's dormu
     gag: ["yıkamaa", "jɯkaˈmaː"],  // Wiktionnaire (fr.wiktionary, Gagauz yıkamaa) "yıkamaa # Laver." https://fr.wiktionary.org/wiki/yıkamaa; IPA: Row's Gagauz rule: ı=ɯ (kız kɯz), -maa infinitive stressed (içmää itʃˈmæː, uyumaa ujuˈmaː)
     non: ["þvá", "θwɑː"],  // Wiktionary (Old Norse þvá) "{{non-verb|þó|þógu|þveginn}} # to wash" https://en.wiktionary.org/wiki/þvá; IPA: Row's Old Norse rule (sjá sjɑː, hvat hwɑt): þ=θ, v=w, á=ɑː
+    xpr: ["šōδ-", "ʃoːð"],  // IE-CoR (iecor.clld.org), Parthian, meaning WASH "Parthian | wash | šōδēd | phonemic ʃoːðeːd | native script šwdyd | 'AF šwwd-, past šwst /šust/; attested šwdyd IMV.2PL'" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription ʃoːðeːd; cut to the stem, which is how the row cites verbs (die = mīr- /miːr, see = wēn- /weːn)
+    pi: ["धोवति", "dʱoːvati"],  // Pali Text Society Pali-English Dictionary, via DSAL "Dhovati [Sk. dhāvati] to rinse, wash, cleanse, purify Vin ii.208" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=dhovati&searchhws=yes&matchtype=exact; IPA: PTS dhovati; row rules dh=dʱ (धूम /dʱuːma), o=oː before single consonant (मेघ /meːɡʱa), 3sg citation like खादति
+    vot: ["pesse", "ˈpesːæ"],  // Wiktionary Votic entry (kaikki.org extract) "pesse (verb) /ˈpesːæ/ :: to wash" https://en.wiktionary.org/wiki/pesse; IPA: Wiktionary phonemic IPA
+    bar: ["wåschn", "ˈvɔʃn̩"],  // Wiktionary Bavarian entry "IPA /ˈvɔʃn̩/ ... to wash" https://en.wiktionary.org/wiki/w%C3%A5schn; IPA: Wiktionary IPA
+    egl: ["lavèr", "laˈvɛːr"],  // Wiktionary Emilian entry lavèr (Bologna), ref. Vitali 1999 p.139 "lavèr (Bologna) to wash" https://en.wiktionary.org/wiki/lav%C3%A8r; IPA: Wiktionary IPA /laˈvɛːr/; row is Bolognese (mèder, âcua) [verifier: Confirmed: IPA /laˈvɛːr/, Bologna-labelled, 'to wash'. Only the citation changes: the entry cites Vitali 1999 p.139, not Lepri & Vitali 2002.]
+    azb: ["یوماق", "juˈmɑɡ"],  // Wiktionary Azerbaijani entry yumaq, Arabic-script variant ... yumaq (transitive) to wash" https://en.wiktionary.org/wiki/yumaq; IPA: Wiktionary [juˈmɑx]; final q written ɡ per row's Iranian convention (یانماق /jɑnˈmɑɡ)
+    ja_kanbun: ["洗ふ", "aɾaɯ"],  // デジタル大辞泉 (kotobank) 洗う / 漢字項目 洗 "あら・う〔あらふ〕【洗う】［動ワ五（ハ四）］１ 水などを使って汚れを取り去る; 洗 ［訓］あらう" https://kotobank.jp/word/%E6%B4%97%E3%81%86; IPA: historical kana あらふ read as row does 食らふ /kɯɾaɯ
   }
 };

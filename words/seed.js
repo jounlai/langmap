@@ -505,6 +505,34 @@ WORDS.seed = {
     ach: "plain",
     apw: "plain",
     syl: "plain",
+    dv: "plain",
+    mdf: "plain",
+    vro: "sehmn",
+    ak: "plain",
+    rif: "plain",
+    tzm: "plain",
+    eve: "plain",
+    lzz: "plain",
+    egl: "sehmn",
+    kjh: "plain",
+    mh: "plain",
+    ko_jeju: "plain",
+    tly: "plain",
+    car: "plain",
+    rcf: "plain",
+    qwc: "plain",
+    pal: "tawxma",
+    egy: "plain",
+    ko_jl: "psi",
+    zh_jiao: "zhong",
+    zh_kf: "zhong",
+    zh_hf: "zhong",
+    ar_lev: "plain",
+    ar_jo: "plain",
+    ar_ps: "plain",
+  },
+  family2: {
+    fr_class: "sehmn",
   },
   routes: {
     sehmn: {"color":"#7c3aed","emoji":"🌾","en":"Proto-Indo-European *séh₁mn̥ (Samen, semilla, семя)","ja":"印欧祖語 *séh₁mn̥ (Samen, semilla, семя)","ko":"인도유럽 조어 *séh₁mn̥ (Samen, semilla, семя)","zh":"原始印欧语 *séh₁mn̥ (Samen, semilla, семя)","yue":"原始印歐語 *séh₁mn̥ (Samen, semilla, семя)","vi":"tiếng Ấn-Âu nguyên thủy *séh₁mn̥ (Samen, semilla, семя)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₁mn̥ (Samen, semilla, семя)","id":"Proto-Indo-Eropa *séh₁mn̥ (Samen, semilla, семя)","hi":"आदि-भारोपीय *séh₁mn̥ (Samen, semilla, семя)","de":"urindogermanisch *séh₁mn̥ (Samen, semilla, семя)","fr":"le proto-indo-européen *séh₁mn̥ (Samen, semilla, семя)","it":"il protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","es":"el protoindoeuropeo *séh₁mn̥ (Samen, semilla, семя)","pt":"o proto-indo-europeu *séh₁mn̥ (Samen, semilla, семя)","ru":"праиндоевропейское *séh₁mn̥ (Samen, semilla, семя)","uk":"праіндоєвропейське *séh₁mn̥ (Samen, semilla, семя)","ar":"الهندو-أوروبية الأم *séh₁mn̥ (Samen، semilla، семя)","he":"הפרוטו-הודו-אירופית *séh₁mn̥ (Samen, semilla, семя)","sw":"Kihindi-Kiulaya asilia *séh₁mn̥ (Samen, semilla, семя)"},
@@ -974,5 +1002,30 @@ WORDS.seed = {
     ach: ["kodi", "kodi"],  // en.wiktionary 'seed' translation table "* Acholi: {{tt|ach|kodi}}" https://en.wiktionary.org/wiki/seed; IPA: Regular Acholi orthography as in row (kidi /kidi)
     apw: ["iyigéʼ", "ijiɡéʔ"],  // en.wiktionary 'seed' translation table "*: Western Apache: {{tt|apw|iyigéʼ}}" https://en.wiktionary.org/wiki/seed; IPA: Row convention y = j, ʼ = ʔ, acute kept (iyęęzh /ijẽːʒ)
     syl: ["গুটা", "ɡuʈa"],  // en.wiktionary 'seed' translation table (Syloti Nagri) "* Sylheti: {{tt|syl|ꠉꠥꠐꠣ}}" https://en.wiktionary.org/wiki/seed; IPA: Syloti Nagri ꠉ go + ꠥ u + ꠐ tto + ꠣ a = guṭa, written in the row's Bengali script; ʈ as in row (haɖːi)
+    dv: ["އޮށް", "oʂ"],  // English Wiktionary (via kaikki.org Dhivehi dump), entry އޮށް "އޮށް noun /oʂ/ — seed, germ; stone (of a fruit)" https://kaikki.org/dictionary/Dhivehi/; IPA: Wiktionary pronunciation /oʂ/
+    mdf: ["видьме", "vʲidʲmʲæ"],  // English Wiktionary (via kaikki.org Moksha dump), entry видьме "видьме noun /vʲidʲmʲæ/ — seed" https://kaikki.org/dictionary/Moksha/; IPA: Wiktionary pronunciation /vʲidʲmʲæ/
+    vro: ["seemen", "seːmen"],  // English Wiktionary (via kaikki.org Võro dump), entry seemen "seemen noun — seed" https://kaikki.org/dictionary/V%C3%B5ro/; IPA: Regular Võro spelling: ee=eː, other letters read as IPA, as in the row (vesi /vesi/, imä /imæ/)
+    ak: ["aba", "aba"],  // English Wiktionary (via kaikki.org Akan dump), entry aba "aba noun — seed(s)" https://kaikki.org/dictionary/Akan/; IPA: Regular Akan spelling, letters read as IPA as in the row (ɛna /ɛna/, nsuo /nsuo/)
+    rif: ["ⵔⵃⴻⴱⴱ", "rħəbː"],  // WOLD Tarifiyt Berber 'the seed' "řħəbb, segments r ħ ə bː (clearly borrowed, from Arabic)"; IPA: WOLD segments; ř written ⵔ as in row ⵔⴻⴱⵃⴰⵔ
+    tzm: ["ⴰⵎⵓⴷ", "amud"],  // en.wiktionary Central Atlas Tamazight ⴰⵎⵓⴷ "ⴰⵎⵓⴷ /amud/ [æmu̞ð] 'seed'"; IPA: Wiktionary phonemic
+    eve: ["чэинэ", "tʃəjiːnə"],  // en.wiktionary Even чэинэ "чэӣнэ, cəjīnə 'seed'"; IPA: Wiktionary romanisation (c=tʃ, ī=iː)
+    lzz: ["თასი", "tasi"],  // en.wiktionary Laz თასი "თასი (tasi) 'seed (of plants)'; inherited from Proto-Georgian-Zan *tes-l-"; IPA: regular Georgian-script orthography as row
+    egl: ["smänt", "smæŋt"],  // en.wiktionary Emilian smänt "smänt /ˈsmæŋt/ 'seed'; from Latin sementis"; IPA: Wiktionary IPA; monosyllable stress dropped
+    kjh: ["ниміс", "niˈmis"],  // en.wiktionary Khakas ниміс "ниміс (nimìs) 'seed'; from Proto-Turkic *yẹ̄miĺč"; IPA: regular Cyrillic orthography, final stress as row (іӌе iˈdʒe)
+    mh: ["kwōle", "kʷɛlʲɛj"],  // en.wiktionary Marshallese kwōle "kwōle [kʷʌlʲɛ] /kʷɛlʲɛj/ 'a kernel, a fruit, a seed'"; IPA: Wiktionary phonemic (Bender-style, as row)
+    ko_jeju: ["쿨", "kʰul"],  // en.wiktionary Jeju 쿨 "쿨 (kul) [kʰuɭ] 'seed'"; IPA: Wiktionary IPA, final ㄹ as l per row (물 mul)
+    tly: ["donə", "donə"],  // en.wiktionary Talysh donə "donə (noun) 'seed'"; IPA: regular orthography
+    car: ["epypo", "epɨpo"],  // WOLD Kali'na 'the seed' "epɨpo, segments e p ɨ p o, no evidence for borrowing"; IPA: WOLD segments; ɨ written y per row (wypy wɨpɨ)
+    rcf: ["grin", "ɡrɛ̃"],  // fr.wiktionary graine, translations: créole réunionnais "{{trad|rcf|grin}}, {{trad|rcf|lo grin}}"; IPA: row orthography in=ɛ̃ (lisien lisjɛ̃)
+    qwc: ["muhu", "muhu"],  // González Holguín 1608 (archive.org OCR) "Muhu. Grano pepita semilla. ... Simiente de otras cosas. Muhu." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: regular orthography (h = h)
+    pal: ["𐭲𐭥𐭧𐭬𐭪", "toːhmaɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR); IE-CoR Middle Persian 'seed' (tōhm, ZP twhmk) "tōhmag [twhmk' | M twhmg, N tuxma] seed; stock, family." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription tōhmag; row style -ag = aɡ (ēwēnag eːweːnaɡ), h written with heth as in hōy
+    egy: ["𓉐𓂋𓏏𓇠", "peret"],  // en.wiktionary prt Etymology 2 (Egyptian), citing Loprieno "prt (pr:r-t:M33) — fruit (of a tree); crops, grain; seed corn (since the Old Kingdom); seed, offspring (since the Middle Kingdom)" https://en.wiktionary.org/wiki/prt; IPA: row Egyptological convention (pr = per as house 𓉐 per)
+    ko_jl: ["시앗", "ɕiat̚"],  // 우리말샘, 지역어(방언) entry 시앗 「002」 "시앗 「002」 「명사」 「방언」 ‘씨앗’의 방언(전라)." https://opendict.korean.go.kr/search/searchResult?query=시앗; IPA: Regular hangul reading; 시 /ɕi/, final ㅅ = t̚ (as row siblings 씨갓 /ɕ͈iɡat̚/)
+    zh_jiao: ["种子", "tʂəŋ˥˥ tsɿ˥˥"],  // MCPDict table 青島 (字表來源《青岛话音档》), osfans/MCPDict tools/tables/data "種 tʂəŋ3 「又 ~子」; 子 tsɿ3; tone 3 (上) = 55" https://github.com/osfans/MCPDict; IPA: MCPDict Qingdao readings with tone 3 = 55; row writes 子 as tsɿ˥˥ (岛子 tɔ˥˥ tsɿ˥˥)
+    zh_kf: ["种子", "tʂuəŋ˦˦ tsɿ"],  // MCPDict table 開封 (字表來源《河南开封方言语音研究》) "種 tʂuəŋ3 「~子」; 種 tʂuəŋ5 「~地」; tone 3 (上) = 44" https://github.com/osfans/MCPDict; IPA: MCPDict Kaifeng reading, tone 3 = 44 (row 水 ʂuei˦˦); suffix 子 neutral as row 鼻子 pi˥˧ tsɿ, 轮子 luən˥˧ tsɿ
+    zh_hf: ["种子", "tʂəŋ˨˦ tə"],  // MCPDict table 合肥 (合肥話, 母語者製表) "種 tʂəŋ3 「~子」; 種 tʂəŋ5 「動詞」; tone 3 (上) = 24" https://github.com/osfans/MCPDict; IPA: MCPDict Hefei reading, tone 3 = 24 (row 水 ʂuɪ˨˦); suffix 子 written tə as in row 叶子 jiɐʔ˦ tə, 狮子 sɿ˨˩˨ tə
+    ar_lev: ["بذر", "bizr"],  // English Wiktionary بذر, South Levantine Arabic section (via kaikki.org South Levantine Arabic dump) "بذر noun (bizr) /bizr/ [ˈbi.z(ɪ)r] — seeds; sing. بذرة; Semi-learned borrowing from Arabic بَذْر (baḏr)." https://en.wiktionary.org/wiki/بذر; IPA: Source IPA /bizr/
+    ar_jo: ["بذر", "bizr"],  // English Wiktionary بذر, South Levantine Arabic section (South Levantine = Jordan/Palestine) "بذر noun (bizr) /bizr/ [ˈbi.z(ɪ)r] — seeds; sing. بذرة" https://en.wiktionary.org/wiki/بذر; IPA: Source IPA /bizr/
+    ar_ps: ["بذر", "bizr"],  // English Wiktionary بذر, South Levantine Arabic section "بذر noun (bizr) /bizr/ [ˈbi.z(ɪ)r] — seeds; sing. بذرة" https://en.wiktionary.org/wiki/بذر; IPA: Source IPA /bizr/
   }
 };

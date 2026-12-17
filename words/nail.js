@@ -543,6 +543,24 @@ WORDS.nail = {
     kim: "tirngak",
     cjs: "tirngak",
     swb: "plain",
+    sc: "unguis",
+    hbo: "tupr",
+    ny: "plain",
+    iba: "kuskus",
+    shn: "plain",
+    acw: "tupr",
+    cr: "plain",
+    mic: "plain",
+    ptrk: "tirngak",
+    rif: "plain",
+    jup: "plain",
+    kjh: "tirngak",
+    qwc: "plain",
+    pal: "naxs",
+    egy: "plain",
+    zh_hf: "krap",
+    yue_zs: "krap",
+    ko_jl: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1055,5 +1073,23 @@ WORDS.nail = {
     kim: ["дырбаӄ", "dɯrbaq"],  // ru.wiktionary 'дырбаӄ' (Tofa), listed in the ноготь translation table "дырбаӄ ... ноготь; коготь. От *dɨrŋa-k"; IPA: Regular Cyrillic as the row uses it (ы = ɯ in тыл /tɯl; ӄ = q in ӄол /qol)
     cjs: ["тырбақ", "tɯrbaq"],  // ru.wiktionary 'тырбақ' (Shor), listed in the ноготь translation table "тырбақ ... (анат.) ноготь. От *dɨrŋa-k"; IPA: Regular Cyrillic as the row uses it (қ = q in қол /qol; ы = ɯ in палық /paˈlɯq)
     swb: ["kofu", "kofu"],  // fr.wiktionary 'kofu' (shimaore), imported from the Ylangue dictionary "kofu (pluriel : mahofu) ... (anatomie) Griffe, ongle." https://fr.wiktionary.org/wiki/kofu; IPA: Regular orthography (surface = IPA)
+    sc: ["ungia", "ˈundʒa"],  // IE-CoR, Sardinian: Logudoro, FINGERNAIL; Wiktionary Sardinian unga 'fingernail' (variant) "Sardinian: Logudoro nail | ungia | ˈundʒa (Nuoro úngara ˈuŋɡara)" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    hbo: ["צפרן", "sˤipˈpoːrɛn"],  // Strong's H6856 / BDB via Bible Hub; Deut 21:12, Jer 17:1 "צִפֹּרֶן tsipporen (tsip-po'-ren): a claw, especially a human fingernail … Deut 21:12 צִפָּרְנֶֽיהָ 'her nails'" https://biblehub.com/hebrew/6856.htm; IPA: Tiberian vocalisation ṣippōren, rendered in the row's style (צִפּוֹר sˤipˈpoːr, segolate -ɛn)
+    ny: ["khadabo", "kʰaˈdabo"],  // en.wiktionary khadabo (Chichewa) 'fingernail', ny-IPA /kʰáˈɗa.ɓo/ "khadabo noun 'fingernail' /kʰáˈɗa.ɓo/, class 5, plural makádabo" https://en.wiktionary.org/wiki/khadabo; IPA: Wiktionary IPA with tone dropped [verifier: The word is confirmed. The row writes Chewa b and d as plain stops (bingu ˈbiŋɡu, dothi ˈdotʰi), so the implosives ɗ/ɓ are written d/b. The stress mark is kept ]
+    iba: ["kukut", "kukut"],  // Wiktionary Iban kukut (kaikki extract) "kukut noun 'nail (on fingers and toes)' /ku.kut/, from Proto-Malayic *kuku" https://en.wiktionary.org/wiki/kukut; IPA: Wiktionary phonemic IPA
+    shn: ["ၵၢပ်ႇၼဵပ်ႉမိုဝ်း", "kaːp˩ nep˦˨ˀ mɯː˥"],  // Wiktionary Shan ၵၢပ်ႇၼဵပ်ႉမိုဝ်း (kaikki extract) "ၵၢပ်ႇၼဵပ်ႉမိုဝ်း noun 'fingernail' /kaːp̚˩.nep̚˦˨ˀ.mɯː˥/" https://en.wiktionary.org/wiki/ၵၢပ်ႇၼဵပ်ႉမိုဝ်း; IPA: Wiktionary IPA; unreleased-stop mark dropped as the row does (လုပ်ႇ lup˩)
+    acw: ["ظفر", "dˤifir"],  // en.wiktionary ظفر, Hijazi Arabic /dˤi.fir/ [dˤɪfɪr] 'nail; fingernail' "ظفر noun 'nail; fingernail' /dˤi.fir/ (ḍifir), pl. أظافر; inherited from Arabic ظُفْر" https://en.wiktionary.org/wiki/ظفر; IPA: Wiktionary phonemic IPA with initial stress in the row's style [verifier: The word is confirmed. The source gives no stress, and the row's closest pattern (ظهر dˤahar) has none, so the added ˈ is removed.]
+    cr: ["ᒪᐢᑲᓯᕀ", "maskasij"],  // itwêwina Plains Cree dictionary (CW, MD, AECD) "maskasiy ... -askasiy- fingernail, toenail CW ... claw ... a fingernail AECD" https://itwewina.altlab.app/search?q=fingernail; IPA: SRO phonemic. Same m- body-part form as the row's mitoːn and miːpit
+    mic: ["ugqosiʼl", "ukxosiːl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "ugqosi'l Translation: His/her fingernail or toenail ... Pronunciation Guide: uk·hko·siil" https://mikmaqonline.org/entries/u/ugqosi'l/ugqosi'l.html; IPA: Pronunciation guide uk·hko·siil. Possessed 3sg ug- form, as in the row's ugpitn hand and uggwat foot
+    ptrk: ["*tïrŋak", "tɯrŋak"],  // English Wiktionary (Proto-Turkic *tïrŋak 'finger-nail, claw', cited in the Crimean Tatar tırnaq etymology); EDAL *dɨrŋa-k "Proto-Turkic: *dɨrŋa-k Meaning: finger-nail, claw" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%5Cdata%5Calt%5Cturcet&text_meaning=nail; IPA: EDAL reconstruction. The row writes ɨ as ï, with IPA ɯ (cf. *agïŕ /aɣɯŕ/) [verifier: starlingdb was down (502), so I could not reopen EDAL. en.wiktionary (Crimean Tatar tırnaq etymology) confirms Proto-Turkic *tïrŋak, *tïrŋa-k 'finger-nail, claw]
+    rif: ["ⵉⵛⵛⴰ", "iʃːaː"],  // WOLD Tarifiyt Berber vocabulary "'the fingernail': iššā [i ʃː aː] — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; Tifinagh is a direct transliteration (Wiktionnaire 'ongle' gives the r-spelling ⵉⵛⵛⴰⵔ)
+    jup: ["cob bʼɔ́k", "cob bʼɔ́k"],  // WOLD Hup vocabulary "'the fingernail': cob b’ɔ́k [c o b + b’ ɔ́ k]" https://wold.clld.org/; IPA: WOLD segments; ejective/glottalised marker written ʼ as in the row's dʼapṹh
+    kjh: ["тырғах", "tɯrˈɣax"],  // Russian Wiktionary, Khakas (kjh) entry тырғах "{{-kjh-}} Значение: (анат.) ноготь; коготь" IPA: Regular Khakas Cyrillic (ы=ɯ, ғ=ɣ, with final stress, as the row writes узирға /uzirˈɣa/
+    qwc: ["sillu", "siʎu"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabvlario-qqichua-de-holguin-1607 "Sillu. Vñas de qualquier animal. ... Sillu capa. El de grandes vñas. Silluyan. Nacer las vñas." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: row orthography rule (ll = ʎ, as killa kiʎa)
+    pal: ["𐭭𐭠𐭧𐭥𐭭", "naːxun"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR) "nāxun [nʾhwn' | N ~] (finger) nail. English index: nail mēx; (finger) nāxun, srū." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription nāxun (x as in row xwardan)
+    egy: ["𓂝𓈖𓏏𓂷", "aːnet"],  // en.wiktionary ꜥnt (Egyptian) "ꜥnt (a:n-t:D51) — claw; nail, fingernail, toenail; jrj ꜥnwt 'to trim and prepare one's nails'" https://en.wiktionary.org/wiki/%EA%9C%A5nt; IPA: row Egyptological convention ꜥ = aː (ꜥb horn aːb, ꜥnḫ aːnx), e inserted
+    zh_hf: ["指甲", "tʂʅ˨˦ tɕiɐʔ˦"],  // Wiktionary dial-syn 指甲 (Hefei: 指甲); readings MCPDict 合肥 "Hefei | 指甲; MCPDict 合肥 指 tʂʅ3(24), 甲 tɕiɐʔ7(4)" https://en.wiktionary.org/wiki/指甲; IPA: MCPDict Hefei; entering ˦ as in the row's 叶子 jiɐʔ˦
+    yue_zs: ["指甲", "tsi˨˩˧ kap˧"],  // Wiktionary dial-syn 指甲 (Zhongshan (Shiqi): 指甲); readings MCPDict 中山 "Zhongshan (Shiqi) | 指甲; MCPDict 中山 指 tsi2(213), 甲 kap6(3)" https://en.wiktionary.org/wiki/指甲; IPA: MCPDict Zhongshan; row 血 hyt˧ same entering value
+    ko_jl: ["손툽", "sontʰup̚"],  // 우리말샘 손툽 「001」 "‘손톱’의 방언(강원, 경상, 전라, 충청, 평남, 중국 흑룡강성)." https://opendict.korean.go.kr/search/searchResult?query=손툽; IPA: Regular Hangul reading; final unreleased stop written ̚ as in the row's 흙 hɯk̚
   }
 };

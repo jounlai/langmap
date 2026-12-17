@@ -588,6 +588,17 @@ WORDS.sit = {
     slr: "olur",
     shi: "plain",
     p_ryu: "plain",
+    crk: "plain",
+    cr: "plain",
+    mic: "plain",
+    ptrk: "olur",
+    rif: "plain",
+    car: "plain",
+    jup: "plain",
+    bar: "sed",
+    pal: "sed",
+    egy: "plain",
+    ko_jl: "plain",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1144,5 +1155,16 @@ WORDS.sit = {
     slr: ["otırğusı", "otʰɨrʁusɨ"],  // English Wiktionary (kaikki.org Salar dump), 'otırğusı' "otırğusı /oʰtqusɨ/, /otʰɨrʁusɨ/ — to sit down; to settle down; from Proto-Turkic *oltur-" https://en.wiktionary.org/wiki/otırğusı; IPA: Wiktionary IPA (full variant)
     shi: ["ⴳⴳⴰⵡⵔ", "ɡːawr"],  // English Wiktionary (kaikki.org Tashelhit dump), 'ggawr' "ggawr /ɡːawr/ — to sit; to stay (Tifinagh spelling ⴳⴳⴰⵡⵔ); from Proto-Berber *əGGawăr" https://en.wiktionary.org/wiki/ggawr; IPA: Wiktionary IPA
     p_ryu: ["*wi-", "wi"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/wi- "*wi- — to sit; from Proto-Japonic *wo-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/wi-; IPA: reconstruction notation
+    crk: ["ᐊᐱᐤ", "apiw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words; Maskwacîs Dictionary) "apiw V He sits. MD ... RapidWords category: Sit (7.1.2)" https://itwewina.altlab.app/search?q=apiw; IPA: SRO apiw is phonemic. Written in syllabics like the row (3sg form, as in drink ᒥᓂᐦᑵᐤ)
+    cr: ["ᐊᐱᐤ", "apiw"],  // itwêwina Plains Cree dictionary "apiw V He sits. ... He is sitting." https://itwewina.altlab.app/search?q=apiw; IPA: SRO phonemic; cr row uses the same Plains Cree syllabics as crk
+    mic: ["epit", "ebit"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "epit Translation: He/she is sitting ... verb animate intransitive ... Pronunciation Guide: e·bit" https://mikmaqonline.org/entries/e/epit/epit.html; IPA: The dictionary's pronunciation guide e·bit (intervocalic voicing as in the row's ugpitn /ukpidən/). 3sg, like drink esamqwat
+    ptrk: ["*olur-", "olur"],  // EDAL Turkic etymology database (starlingdb.org) "Proto-Turkic: *ol-ur-, *ol(u)-tur- Meaning: to sit ... Old Turkic: oltur- (OUygh.), olur- (Orkh., OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%5Cdata%5Calt%5Cturcet&text_proto=olu; IPA: EDAL reconstruction; verb stem with hyphen like the row's *ič- /itʃ/
+    rif: ["ⵇⵇⵉⵎ", "qːim"],  // WOLD Tarifiyt Berber vocabulary "'to sit': qqim [qː i m] — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments. Imperative stem, as in the row's drink ⵙⵓ and sleep ⵟⵟⵙ
+    car: ["wotantymo", "wotantɨmo"],  // WOLD Kali'na vocabulary (Renault-Lescure) "'to sit': wotantɨmo [w o t a n t ɨ m o] — *erew-ta/ma (Gildea & Payne 2006)" https://wold.clld.org/; IPA: WOLD segments [verifier: WOLD Kali'na: wotantɨmo 'to sit' (wot-antɨmo REFL-sit), segments w o t a n t ɨ m o. The row spells ɨ as y in the surface (enyry, ònyky).]
+    jup: ["pæm", "pæm"],  // WOLD Hup vocabulary "'to sit': pæm- [p æ m]" https://wold.clld.org/; IPA: WOLD segments; bare stem without hyphen like the row's drink ʔǝg
+    bar: ["sitzn", "ˈsid̥sn̩"],  // English Wiktionary, Bavarian entry sitzn "IPA /ˈsid̥sn̩/ ... (intransitive) to sit (+ aux sei)" https://en.wiktionary.org/wiki/sitzn; IPA: Source phonemic IPA
+    pal: ["𐭩𐭲𐭩𐭡𐭥𐭭𐭮𐭲𐭭", "niʃastan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971): 'nišastan, nišīn- [YTYBWN-stn' ...| M nšst ... N ~] sit.' ""nišastan, nišīn- [YTYBWN-stn' ...| M nšst, ...N ~] sit." English index: "sit (abar) nišastan."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription. Spelled phonetically n-š-s-t-n after Manichaean nšst, because the Book Pahlavi form is the heterogram YTYBWN-stn' (the scan's OCR of the phonetic spelling is unreadable). The verifier should check the spelling [verifier: The word and reading are confirmed (index: 'sit (abar) nišastan'). The drafted phonetic spelling n-š-s-t-n is not given for this verb in the source: the OCR of ]
+    egy: ["𓈟𓋴𓀂", "hemesi"],  // Wiktionary Egyptian entry ḥmsj (via kaikki.org dump) "ḥmsj verb: "to sit down, to sit (+ ḥr: on, at ...)"; hieroglyphs N42-s-A3" https://kaikki.org/dictionary/Egyptian/; IPA: The source gives only reconstructions, so this uses the row's regular Egyptological rule: e between consonants, ḥ→h, final j→i (msḏr → mesedʒer, šnj → ʃeni). The verifier may drop it if 'hemsi' is preferred
+    ko_jl: ["앙그다", "aŋɡɯda"],  // 우리말샘, entry 앙그다 "앙그다 「001」 ‘앉다’의 방언(전라)." https://opendict.korean.go.kr/search/searchResult?query=앉다; IPA: Regular Hangul reading, intervocalic voicing as in the row's samples. Citation -다 form, like ko_jl 묵다 for eat.
   }
 };

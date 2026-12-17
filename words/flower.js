@@ -643,6 +643,26 @@ WORDS.flower = {
     shi: "plain",
     shy: "plain",
     cjs: "cecek",
+    hbo: "plain",
+    kea: "flos",
+    rif: "plain",
+    eve: "plain",
+    ltg: "plain",
+    quc: "plain",
+    ket: "plain",
+    tly: "gul",
+    jup: "plain",
+    ext: "flos",
+    rhg: "phulla",
+    gcf: "flos",
+    acf: "flos",
+    rcf: "flos",
+    ie: "flos",
+    rom: "plain",
+    pal: "gul",
+    ko_hg: "plain",
+    ko_bus: "plain",
+    ko_jl: "plain",
   },
   routes: {
     flos: {"color":"#d97706","emoji":"🏛️","en":"Latin flōs, flōrem (flor, fleur, flower)","ja":"ラテン語 flōs, flōrem (flor, fleur, flower)","ko":"라틴어 flōs, flōrem (flor, fleur, flower)","zh":"拉丁语 flōs, flōrem (flor, fleur, flower)","yue":"拉丁語 flōs, flōrem (flor, fleur, flower)","vi":"tiếng Latinh flōs, flōrem (flor, fleur, flower)","th":"ภาษาละติน flōs, flōrem (flor, fleur, flower)","id":"bahasa Latin flōs, flōrem (flor, fleur, flower)","hi":"लातिन flōs, flōrem (flor, fleur, flower)","de":"lateinisch flōs, flōrem (flor, fleur, flower)","fr":"le latin flōs, flōrem (flor, fleur, flower)","it":"il latino flōs, flōrem (flor, fleur, flower)","es":"el latín flōs, flōrem (flor, fleur, flower)","pt":"o latim flōs, flōrem (flor, fleur, flower)","ru":"латинское flōs, flōrem (flor, fleur, flower)","uk":"латинське flōs, flōrem (flor, fleur, flower)","ar":"اللاتينية flōs, flōrem (flor، fleur، flower)","he":"הלטינית flōs, flōrem (flor, fleur, flower)","sw":"Kilatini flōs, flōrem (flor, fleur, flower)"},
@@ -1253,5 +1273,25 @@ WORDS.flower = {
     shi: ["ⴰⵊⴷⴷⵉⴳ", "aʒdːiɡ"],  // fr.wiktionary 'ⴰⵊⴷⴷⵉⴳ' (Tachelhit) "ⴰⵊⴷⴷⵉⴳ — Fleur." https://fr.wiktionary.org/wiki/ⴰⵊⴷⴷⵉⴳ; IPA: regular Tifinagh; matches row sunflower ⴰⵊⴷⴷⵉⴳ ⵏ ⵜⴰⴼⵓⴽⵜ /aʒdːiɡ n tafukt
     shy: ["ajjig", "aʒːiɡ"],  // fr.wiktionary 'ajjig' (Chaoui) "ajjig — Fleur." https://fr.wiktionary.org/wiki/ajjig; IPA: row orthography j→ʒ, geminate ː
     cjs: ["чайақ", "tʃajaq"],  // ru.wiktionary 'цветок' translation table "Шорский (cjs): [[чайақ]]; [[чайық]]" IPA: row rule
+    hbo: ["ציץ", "sˤiːsˤ"],  // BDB via Blue Letter Bible, Strong's H6731 צִיץ "ṣîṣ ... 1. blossom, flower ... KJV: flower (10x), plate (3x), blossom (1x), wings (1x)" https://www.blueletterbible.org/lexicon/h6731/kjv/wlc/0-1/; IPA: Tiberian ṣîṣ; ṣade as sˤ per row convention (צִפּוֹר sˤipˈpoːr)
+    kea: ["flor", "floɾ"],  // English Wiktionary, Kabuverdianu flor "Kabuverdianu: flor — flower; inherited from Portuguese flor" https://en.wiktionary.org/wiki/flor; IPA: regular ALUPEC orthography (unaccented o, r = ɾ), monosyllable with no stress mark as in row bon bɔ̃
+    rif: ["ⵜⴰⵏⴻⵡⵡⴰⵛⵜ", "θɛnəwːɛʃt"],  // WOLD Tarifiyt 'the flower' + en.wiktionary Tarifit tanewwact "WOLD: ŧanəwwašŧ (θ a n ə wː a ʃ θ), no evidence for borrowing; Wiktionary: tanewwact [θɛ.nə̹w.wɛʃt] singulative of nnewwac; en.wiktionary translation table flower: Tarifit ṯanewwašt"; IPA: Wiktionary IPA, row-style length mark
+    eve: ["нөчэ", "nøtʃəː"],  // en.wiktionary Even нөчэ "нөчэ̄, nöcə̄ 'flower'"; IPA: romanisation: ö=ø, c=tʃ, ə̄=əː as in row (эмдэй əmdəːj)
+    ltg: ["zīds", "zʲiːts"],  // en.wiktionary Latgalian zīds; en.wiktionary flower translations (Latgalian zīds, puke) "zīds (noun) 'flower'"; IPA: row orthography rule: palatalised before ī (snīgs sʲnʲiːks), final devoicing (lads lats)
+    quc: ["kotzʼiʼj", "kotsʼiʔx"],  // en.wiktionary flower translations (Kʼicheʼ kotz’i’j); Wiktionary Kʼicheʼ cotzih 'flower' (old spelling) "Kʼicheʼ: kotz’i’j; cotzih (noun) 'flower'"; IPA: ALMG orthography: tzʼ=tsʼ, ʼ=ʔ, j=x as row (jaʼ xaʔ)
+    ket: ["аӄта даань", "aqta daːn"],  // WOLD Ket (Vajda) 'the flower' aqta daan, segments a q t a + d aː n, no evidence for borrowing; en.wiktionary lists а́ӄта даань as the synonym of а́ӄта ъ́ъӈ "аӄта ъъӈ /⁵aqta ³əːŋ/ [aq˩˧ta˧˩ ʌːŋ˩˥˧] 'flower'"; IPA: Wiktionary phonetic, tones dropped as row; ъъ=ʌː as row leaf ъъ /ʌː [verifier: en.wiktionary tags аӄта ъъӈ as rare. The everyday form is WOLD's aqta daan (а́ӄта даань), so the IPA follows the WOLD segments, tones dropped as in the row.]
+    tly: ["vıl", "vɨl"],  // en.wiktionary Talysh vıl "vıl [vɪˈl] 'flower' (also Perso-Arabic ول)"; IPA: row orthography ı=ɨ (hıte hɨte)
+    jup: ["cʼɔ́", "cʼɔ́"],  // WOLD Hup (Epps) 'the flower' "c’ɔ́, segments cʼ ɔ́, no evidence for borrowing"; IPA: WOLD segments; surface ʼ as row (bʼɔk)
+    ext: ["frol", "fɾol"],  // en.wiktionary Extremaduran frol "frol /ˈfɾol/ 'flower', from Latin flōrem (with quotation 'Bella es la frol el cirgüelu')"; IPA: Wiktionary IPA, monosyllable stress dropped
+    rhg: ["fúl", "ful"],  // en.wiktionary Rohingya fúl "fúl (noun) 'flower'; en.wiktionary flower translations Rohingya: fúl"; IPA: Rohingyalish orthography as row (accent not phonemic: zíb zib, háf haf)
+    gcf: ["flè", "flɛ"],  // en.wiktionary Antillean Creole flè citing Tourneux & Barbotin 1990 (Guadeloupe) p.134 and Barbotin p.93 "flè — # flower; From French fleur"; IPA: regular creole orthography è=ɛ
+    acf: ["flè", "flɛ"],  // Frank, Kwéyòl Dictionary (Saint Lucia, Webonary) as cited in en.wiktionary flè (R:gcf:Frank) "flè — flower (refs: Frank Kwéyòl Dictionary id g4112f54f…)"; IPA: regular orthography è=ɛ
+    rcf: ["flèr", "flɛr"],  // fr.wiktionary fleur, translations: créole réunionnais "{{trad|rcf|flèr}}"; IPA: row orthography è=ɛ, r=r (latèr latɛr)
+    ie: ["flor", "flor"],  // en.wiktionary Appendix:Interlingue/flor "==Interlingue== flor (noun) # flower"; IPA: regular Occidental orthography (foy foj)
+    rom: ["luludǐ", "luludi"],  // en.wiktionary Romani luludǐ citing Courthiade 2009 p.229a; WOLD Selice Romani luluďi "luludǐ — International Standard: flower (pl. luludǎ)"; IPA: row convention ǐ→i (morthǐ mortʰi)
+    pal: ["𐭢𐭥𐭫", "ɡul"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. gul "gul [gwl | N ~] flower, rose. (index: 'flower (n.) gul, sprahm, škōfag')"; IPA: MacKenzie transcription gul; surface = spelling gwl
+    ko_hg: ["꼳", "k͈ot̚"],  // 우리말샘, 지역어(방언) entry 꼳 "꼳 「001」 「명사」 「방언」 ‘꽃’의 방언(강원, 경상, 함경)." https://opendict.korean.go.kr/search/searchResult?query=꼳; IPA: Regular hangul reading; same as standard ko 꽃 /k͈ot̚/ (final ㄷ unreleased)
+    ko_bus: ["꼳", "k͈ot̚"],  // 우리말샘, 지역어(방언) entry 꼳 "꼳 「001」 「명사」 「방언」 ‘꽃’의 방언(강원, 경상, 함경)." https://opendict.korean.go.kr/search/searchResult?query=꼳; IPA: Regular hangul reading; standard ko 꽃 /k͈ot̚/
+    ko_jl: ["꽅", "k͈ot̚"],  // 우리말샘, 지역어(방언) entry 꽅 「002」 "꽅 「002」 「명사」 「방언」 ‘꽃’의 방언(강원, 경기, 경상, 전남, 충청)." https://opendict.korean.go.kr/search/searchResult?query=꽅; IPA: Regular hangul reading; final ㅌ neutralised to t̚ as in standard 꽃 /k͈ot̚/
   }
 };

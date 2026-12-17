@@ -523,8 +523,30 @@ WORDS.rope = {
     fax: "chorda",
     syl: "plain",
     mag: "plain",
+    sco: "raipaz",
+    pnb: "rasmi",
+    mnc: "plain",
+    kok: "plain",
+    aa: "plain",
+    akk: "plain",
+    sux: "plain",
+    egl: "chorda",
+    ltg: "plain",
+    xmf: "plain",
+    ket: "plain",
+    eve: "plain",
+    rom: "plain",
+    sid: "plain",
+    car: "plain",
+    crk: "plain",
+    cr: "plain",
+    egy: "plain",
+    osx: "saila",
+    ko_jl: "plain",
+    de_lut: "saila",
   },
   family2: {
+    tl: "calis",
     es_mx: "chorda",
     es_ve: "chorda",
     es_gt: "chorda",
@@ -1017,5 +1039,26 @@ WORDS.rope = {
     fax: ["corda", "ˈkoɾda"],  // English Wiktionary, Fala lemma corda "corda noun — rope, cord; /ˈkoɾda/" https://en.wiktionary.org/wiki/corda; IPA: Wiktionary IPA
     syl: ["রছি", "ɾɔsi"],  // English Wiktionary, Sylheti lemma ꠞꠍꠤ (rosí) "ꠞꠍꠤ (rosí) noun — rope; /ɾɔsi/" https://en.wiktionary.org/wiki/%EA%A0%9E%EA%A0%8D%EA%A0%A4; IPA: Wiktionary IPA; ꠍ = Bengali ছ (row মাছ /mas)
     mag: ["उबनी", "ubəniː"],  // English Wiktionary, Magahi lemma 𑂇𑂥𑂢𑂲 (ubanī) "𑂇𑂥𑂢𑂲 (ubanī) noun — rope" https://en.wiktionary.org/wiki/%F0%91%82%87%F0%91%82%A5%F0%91%82%A2%F0%91%82%B2; IPA: romanization ubanī; row keeps medial ə (मछरी /mətʃʰəriː)
+    sco: ["raip", "rep"],  // Dictionaries of the Scots Language, SND 'Raip n., v.1' "RAIP, noun; verb1. Also rape; raep; rep; reap; reip ... [rep; rɛp] ... 1. As in English; specif. applied to a straw or hay rope" https://dsl.ac.uk/entry/snd/raip_n_v1; IPA: DSL phonetic transcription [rep]
+    pnb: ["رسّی", "ɾəsːiː"],  // English Wiktionary, Punjabi ਰੱਸੀ (Shahmukhi رسّی) "Shahmukhi رسّی; IPA /ɾəs.iː/; rope, string, cord" https://en.wiktionary.org/wiki/ਰੱਸੀ; IPA: Wiktionary IPA /ɾəs.iː/, gemination written as ː per row convention (کتا kʊtːaː)
+    mnc: ["ᡶᡠᡨᠠ", "futa"],  // English Wiktionary, Manchu ᡶᡠᡨᠠ (futa) "futa, IPA [fu.tʰä]; noun: rope; string; from Proto-Tungusic *pute" https://en.wiktionary.org/wiki/ᡶᡠᡨᠠ; IPA: Wiktionary IPA, written in the row's plain transliteration style (ᡨᡠᠸᠠ tuwa)
+    kok: ["दोरी", "doːɾiː"],  // English Wiktionary, Konkani दोरी "Konkani: IPA [doːɾiː]; noun (f): string, rope" https://en.wiktionary.org/wiki/दोरी; IPA: Wiktionary IPA
+    aa: ["akátta", "aˈkatːa"],  // English Wiktionary 'akatta' (headword akátta, pl. akootá; refs Parker 1985 p.37, Capomazza 1907) "akatta (noun) — rope; IPA /aˈkatːa/" https://en.wiktionary.org/wiki/akatta; IPA: Wiktionary phonemic IPA; matches row style (iˈna) [verifier: Confirmed: noun 'rope', aa-IPA renders /aˈkatːa/. The surface needs the accent from the headword, akátta, because the row writes accented citation forms (iná, á]
+    akk: ["𒈥𒅗𒋢", "markasu"],  // English Wiktionary 'markasum' citing CAD markasu and CDA markasu "markasum, alt. markasu — bond, tie; rope, cable; spellings 𒈥𒅗𒋢 mar-ka-su, 𒈥𒅗𒋧 mar-ka-sum" https://en.wiktionary.org/wiki/markasum; IPA: Akkadian transliteration; row uses mimation-less -u forms (kalbu, zunnu)
+    sux: ["𒂠", "eʃ"],  // English Wiktionary 𒂠, Sumerian Etymology 4 "noun tr=eš₂ — a rope, string" https://en.wiktionary.org/wiki/𒂠; IPA: transliteration eš₂ → /eʃ/ (index number dropped, as for other row cells)
+    egl: ["côrda", "ˈkoːrda"],  // English Wiktionary, Emilian 'côrda' (tagged Bologna) "côrda (Bologna) — rope; string; cord. IPA /ˈkoːrda/" https://en.wiktionary.org/wiki/côrda; IPA: Wiktionary IPA
+    ltg: ["vērve", "ˈvʲæːrvʲæ"],  // English Wiktionary, Latgalian 'vērve' "vērve (noun, f.) — rope, cord. IPA [ˈvʲæ̀ːrvʲæ]; cognate Latvian virve, Lithuanian virvė" https://en.wiktionary.org/wiki/vērve; IPA: Wiktionary IPA, tone mark dropped to match row style
+    xmf: ["თოკი", "tʰokʼi"],  // English Wiktionary 'თოკი' Mingrelian section (Kajaia p.603) "თოკი (noun) — rope, cord. See Georgian თოკი (toḳi)" https://en.wiktionary.org/wiki/თოკი; IPA: regular Georgian-script reading as used in the row (წყარი /tsʼqʼari/) [verifier: Confirmed: Mingrelian noun 'rope, cord', plural თოკეფი. The row reads თ as tʰ (თუთა tʰutʰa, თირი tʰiri, თუნთი tʰuntʰi), so the IPA becomes tʰokʼi.]
+    ket: ["аӈ", "aŋ"],  // English Wiktionary, Ket 'аӈ'; WOLD Ket (Vajda) 'the rope' àŋ "аӈ (noun, neuter) — rope, cord; garter. IPA [aŋ̥˥˩]. Inherited from Proto-Yeniseian *aˀəŋə; WOLD: the rope = àŋ" https://wold.clld.org/; IPA: Wiktionary IPA and WOLD segments a ŋ; tone not marked, as in the row
+    eve: ["усӣ", "usiː"],  // English Wiktionary 'уси' (headword усӣ; Tsintsius 1952) "уси (noun) — rope" IPA: regular Even Cyrillic reading as used in the row (энин /enin/) [verifier: Confirmed: Even noun 'rope'. The headword has a long ī, and the row marks length with a macron (ока̄т okaːt), so the cell becomes усӣ /usiː/.]
+    rom: ["śelo", "ʃelo"],  // English Wiktionary, Romani 'śelo'; WOLD Selice Romani 'the rope' šéllo "śelo (noun, m.) — rope. Inherited from Sanskrit शुल्ब (śulba)" https://en.wiktionary.org/wiki/śelo; IPA: row reads ś as /ʃ/ (śing /ʃiŋɡ/); stress left unmarked as for jilo, kirmo
+    sid: ["siiwo", "siːwo"],  // English Wiktionary, Sidamo 'siiwo', citing Kawachi 2007 p.64 and SAED "siiwo (noun, f., pl. siibba) — rope. IPA /ˈsiːwo/" https://en.wiktionary.org/wiki/siiwo; IPA: Wiktionary IPA, stress mark dropped to match row (ɡiːra)
+    car: ["kurawa", "kuɾawa"],  // WOLD Kali'na vocabulary (Renault-Lescure), vocabulary/38, meaning 9.19 'the rope': kulawa (no evidence for borrowing) "the rope: kulawa (no evidence for borrowing); kapuya (clearly borrowed)" https://wold.clld.org/vocabulary/37; IPA: WOLD segments k u l a w a [verifier: Confirmed in WOLD, but the cited URL vocabulary/37 is Imbabura Quechua; the correct one is vocabulary/38. The row respells WOLD l as r/ɾ throughout (WOLD siliko]
+    crk: ["ᐲᒥᓇᐦᒁᐣ", "piːminahkwaːn"],  // itwêwina Plains Cree dictionary (Cree: Words; Maskwacîs Dictionary) "pîminahkwân ᐲᒥᓇᐦᒁᐣ NI-1 — rope (CW, MD); cord" https://itwewina.altlab.app/search?q=pîminahkwân; IPA: regular SRO reading
+    cr: ["ᐲᒥᓇᐦᒁᐣ", "piːminahkwaːn"],  // itwêwina Plains Cree dictionary (CW, MD); the cr row uses Plains Cree forms "pîminahkwân ᐲᒥᓇᐦᒁᐣ — rope; cord" https://itwewina.altlab.app/search?q=pîminahkwân; IPA: regular SRO reading
+    egy: ["𓈖𓍇𓏌𓅱𓎛𓍢", "nuːh"],  // Wiktionary Egyptian entry nwḥ (via kaikki.org dump) "nwḥ noun: "rope, cord"; hieroglyphs n:U19-nw-w-H-V1; pronunciation /nuːh/" https://kaikki.org/dictionary/Egyptian/; IPA: Egyptological pronunciation given by the source (matches row muː, huːt)
+    osx: ["sēl", "seːl"],  // Gerhard Köbler, Altsächsisches Wörterbuch (online) ""sêl * 2, as., st. N. (a): nhd. Seil, Strick (M.) (1), Zügel (M.); ne. rope (N.), bridle (N.); ÜG.: lat. lorum GlPP; Q.: GlPP, H (830) ... B.: H Dat. Pl. selun 2313"" https://www.koeblergerhard.de/as/as_s.html; IPA: Regular row orthography (long vowel macron → ː, as gōd ɡoːd); Heliand attestation
+    ko_jl: ["바줄", "padʑul"],  // 국립국어원 우리말샘, 지역어 entry 바-줄 "바-줄 「001」 「명사」 「방언」 ‘밧줄’의 방언(전남)." https://opendict.korean.go.kr/search/searchResult?query=바줄; IPA: Regular reading. Intervocalic ㅈ is dʑ as in the row (모가지 moɡadʑi)
+    de_lut: ["Seil", "zaɪ̯l"],  // Luther Bible 1545 (letzte Hand), Josua 2:18 and 2:21, via bibel-online.net "Wenn wir komen ins Land / vnd du nicht dis rote Seil in das fenster knüpffest ... Vnd sie knüpfft das rote Seil ins fenster." https://www.bibel-online.net/buch/luther_1545_letzte_hand/josua/2/; IPA: Row conventions: initial s before a vowel is voiced (Sonne ˈzɔnə, Sand zant) and ei is aɪ̯ (Eys aɪ̯s). Monosyllables carry no stress mark
   }
 };

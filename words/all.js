@@ -493,6 +493,24 @@ WORDS.all = {
     oko: "plain",
     sg: "plain",
     lep: "plain",
+    mnc: "plain",
+    quz: "plain",
+    ti: "kull",
+    alt: "plain",
+    lmo: "totus",
+    tlh: "plain",
+    bi: "plain",
+    pis: "plain",
+    mh: "plain",
+    azb: "plain",
+    cmg: "plain",
+    ptrk: "plain",
+    pdt: "h2el",
+    egy: "plain",
+    otk: "plain",
+    h_tagalog: "plain",
+    it_dan: "totus",
+    sa_edu: "sarwas",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -946,5 +964,23 @@ WORDS.all = {
     oko: ["悉良", "*ta"],  // English Wiktionary, Old Korean 悉良 (adverb) "悉良 *Ta, *TA-a — 'all, completely'; 悉 gives the meaning, 良 is a phonogram for final *-a; attested in an interpretive gugyeol gloss to Avatamsaka Sutra vol. 35 (c. 1170); becomes Middle Korean 다〯 tǎ, Korean 다 da" https://en.wiktionary.org/wiki/悉良; IPA: Wiktionary reconstruction *Ta in the row's lowercase notation. The bisyllabic *TA-a variant is left out. This is an adverb ('all/completely') from a late (12th-c.) gugyeol source
     sg: ["kwê", "kwɛ"],  // fr.wiktionary 'kwê' (Sango), adjectif/pronom 'Tout' ('Âla mû kwê!'), variant kûê "kwê (adjectif): Tout — 'Âla mû kwê!' (variant kûê)" https://fr.wiktionary.org/wiki/kwê; IPA: Regular orthography; circumflex is tone, dropped in IPA as in the row (hôn /hõ, wâlï /wali) [verifier: The word and meaning are confirmed. The IPA is wrong for this row, which reads ê as /ɛ/ (lê /lɛ, mê /mɛ, bê /bɛ, sêse /sɛsɛ, mênë /mɛnɛ), so kwê is /kwɛ/, not /]
     lep: ["ᰃᰪᰰ", "ɡɯn"],  // fr.wiktionary 'ᰃᰪᰰ' (Lepcha) "ᰃᰪᰰ /ɡɯn/ — Tout, tous." https://fr.wiktionary.org/wiki/ᰃᰪᰰ; IPA: IPA stated in the entry
+    mnc: ["ᡤᡝᠮᡠ", "ɡəmu"],  // en.wiktionary 'ᡤᡝᠮᡠ' (Manchu, gemu) "ᡤᡝᠮᡠ: all, in every case; even" https://en.wiktionary.org/wiki/ᡤᡝᠮᡠ; IPA: regular Manchu romanization gemu as used in row (ᠠᡤᠠ /aɡa, ᠵᡝᠮᠪᡳ /dʒəmbi)
+    quz: ["llapan", "ˈʎapan"],  // en.wiktionary 'llapan' (Quechua) "llapan (pronoun): all, everyone, everything" https://en.wiktionary.org/wiki/llapan; IPA: regular orthography ll=/ʎ/ (row llasaq /ˈʎasaq)
+    ti: ["ኩሉ", "kulu"],  // en.wiktionary 'ኩሉ' (Tigrinya) "ኩሉ /kulu/: total, entire, all, any; cf. Ge'ez ኵል፟-" https://en.wiktionary.org/wiki/ኩሉ; IPA: Wiktionary IPA
+    alt: ["барча", "barˈtʃa"],  // en.wiktionary 'барча' (Southern Altai; Radloff p.1157) "барча (determiner): all" IPA: regular Altai Cyrillic, final stress (row уур, улу /uˈlu)
+    lmo: ["tutt", "tyt"],  // en.wiktionary 'tutt' (Lombard) "tutt (adjective): all; akin to Italian tutto" https://en.wiktionary.org/wiki/tutt; IPA: Milanese orthography u=/y/, final tt=/t/ (row fœg /føːk)
+    tlh: ["Hoch", "xotʃ"],  // boQwI' Klingon dictionary data (mem-05-H) "Hoch | n | everyone, all, everything, each" https://github.com/De7vID/klingon-assistant-data; IPA: standard Klingon orthography H=/x/ as in row Hagh /xɑɣ
+    bi: ["olgeta", "olɡeta"],  // English Wiktionary 'olgeta' (Bislama), citing Crowley 2004 p.46 "Determiner: olgeta — all, every; IPA /ˈolɡeta/" https://en.wiktionary.org/wiki/olgeta; IPA: Wiktionary pronunciation /ˈolɡeta/; stress dropped to match the row (wota /wota)
+    pis: ["olketa", "olketa"],  // English Wiktionary 'olketa' (Pijin), citing Jourdan 2002 pp.155–6 "Adjective: olketa — all; every" https://en.wiktionary.org/wiki/olketa; IPA: Spelled as pronounced; same convention as the row (wata /wata, tri /tri)
+    mh: ["aolep", "ɰæwɛlʲɛpʲ"],  // English Wiktionary 'aolep' (Marshallese), citing the Marshallese–English Online Dictionary "Determiner: aolep — all, every, each; Pronunciation [ɑɔlʲɛpʲ] (phonemic /ɰæwɛlʲɛpʲ/)" https://en.wiktionary.org/wiki/aolep; IPA: Wiktionary phonetic IPA, the same phonetic style as the row (jinō /tʲinə, kijeek /kitʲɛjɛk) [verifier: Word confirmed ('all, every, each'). But the row uses phonemic IPA (aļ /ɰælˠ, aij /ɰæjitʲ, kijeek /kitʲɛjɛk). So the IPA should be Wiktionary's phonemic /ɰæwɛlʲ]
+    azb: ["بۆتۆن", "byˈtyn"],  // English Wiktionary 'bütün' (Azerbaijani), Arabic-script spelling بۆتۆن "Determiner: bütün — all; Other scripts: Arabic بۆتۆن; IPA [byˈtyn]" https://en.wiktionary.org/wiki/bütün; IPA: Wiktionary IPA [byˈtyn]; the row writes ü as ۆ the same way (سۆمۆک /syˈmyk)
+    cmg: ["ᠪᠦᠬᠦ", "byky"],  // English Wiktionary 'бүх' (Mongolian), giving the Mongolian-script spelling ᠪᠦᠬᠦ "бүх (büx) (Mongolian spelling ᠪᠦᠬᠦ) — all, every" IPA: Transliteration bükü written the row's way (ü→y, as in ᠮᠥᠰᠦᠨ /møsyn)
+    ptrk: ["*kamug", "kamuɡ"],  // English Wiktionary Reconstruction:Proto-Turkic/kamug "*kamug — all, everything" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/kamug; IPA: Reconstruction notation written in the row's style (*sub /sub)
+    pdt: ["aule", "ˈaʊlə"],  // English Wiktionary 'aule' (Plautdietsch) "Adjective: aule — all" https://en.wiktionary.org/wiki/aule; IPA: Read from the spelling the way the row does: au = /aʊ/ (Haunt /haʊnt), final -e = /ə/ (Knoaken /ˈknoakən)
+    egy: ["𓎟", "neb"],  // Wiktionary 'nb' (Egyptian, etym. 1 determiner), citing TLA, Erman & Grapow Wb II, Faulkner CDME, Hoch 1997 "nb 𓎟 — determiner: all, every; every other; all sorts of; Egyptological pronunciation /nɛb/ 'neb'" https://en.wiktionary.org/wiki/nb; IPA: Egyptological conventional pronunciation stated by source, ɛ→e per row style
+    otk: ["𐰴𐰢𐰍", "qamaɣ"],  // Wiktionary Old Turkic 𐰴𐰢𐰍, citing Tekin 1968 p.340 and Clauson 1972 p.627 "𐰴𐰢𐰍 k¹mg¹ /ḳamaġ/ — 'all, everything'; < Proto-Turkic *kamug" https://en.wiktionary.org/wiki/𐰴𐰢𐰍; IPA: Source phonemic /ḳamaġ/; row writes ḳ as q (qan, qulqaq) and ġ as ɣ (taɣ, adɯɣ)
+    h_tagalog: ["ᜎᜑᜆ᜔", "laˈhat"],  // Noceda & Sanlúcar, Vocabulario de la lengua Tagala (Manila 1754), archive.org vocabulariodelal00noce "Lahat. pc. Todo, ó todos. Mag. hazer todos juntos alguna cosa" https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda accent mark pc. (penúltima correpta) = final stress, calibrated against the row's existing Bato pc. → baˈto; Baybayin with virama as in row (ᜀᜉᜓᜌ᜔)
+    it_dan: ["tutto", "ˈtutto"],  // Dante, Divina Commedia, Inferno III.123 (it.wikisource text) "tutti convegnon qui d'ogne paese (Inf. III.123); also Inf. I.57 'che 'n tutti suoi pensier piange e s'attrista'" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_III; IPA: Regular Tuscan orthography, written like the row's geminates (acqua ˈakkwa, gatto ˈɡatto). Cited in the masculine singular, as the row cites adjectives (molto).
+    sa_edu: ["सर्व", "sɐɾʋɐ"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), sarva "sarva, mf(ā)n. whole, entire, all, every" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: Regular Devanagari reading in the row's style (र ɾ, व ʋ, schwa ɐ). The row cites adjectives as bare stems (बहु bɐɦu), and the sa row has सर्व sɐɾʋɐ.
   }
 };

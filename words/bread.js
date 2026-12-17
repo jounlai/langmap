@@ -906,6 +906,7 @@ WORDS.bread = {
     bru: "plain",
     shy: "agrum",
     myp: "plain",
+    pnb: "roti",
   },
   routes: {
     panis: {"color":"#d97706","emoji":"🥖","en":"Latin pānis, and Portuguese pão abroad (pain, pan, パン, 빵)","ja":"ラテン語 pānis と、海を渡ったポルトガル語 pão（pain, pan, パン, 빵）","ko":"라틴어 pānis와 바다를 건넌 포르투갈어 pão (pain, pan, パン, 빵)","zh":"拉丁语 pānis，及远渡重洋的葡萄牙语 pão（pain、pan、パン、빵）","yue":"拉丁文 pānis，同漂洋過海嘅葡萄牙文 pão（pain、pan、パン、빵）","vi":"tiếng Latin pānis, và tiếng Bồ Đào Nha pão ra nước ngoài (pain, pan, パン, 빵)","th":"ละติน pānis และโปรตุเกส pão ที่ข้ามทะเล (pain, pan, パン, 빵)","id":"Latin pānis, dan Portugis pão di seberang laut (pain, pan, パン, 빵)","hi":"लैटिन pānis, और समुद्र पार पुर्तगाली pão (pain, pan, パン, 빵)","de":"lateinisch pānis und portugiesisch pão in Übersee (pain, pan, パン, 빵)","fr":"le latin pānis, et le portugais pão outre-mer (pain, pan, パン, 빵)","it":"il latino pānis, e il portoghese pão oltremare (pain, pan, パン, 빵)","es":"el latín pānis, y el portugués pão en ultramar (pain, pan, パン, 빵)","pt":"o latim pānis, e o português pão além-mar (pain, pan, パン, 빵)","ru":"латинское pānis и португальское pão за морем (pain, pan, パン, 빵)","uk":"латинське pānis і португальське pão за морем (pain, pan, パン, 빵)","ar":"اللاتينية pānis، والبرتغالية pão وراء البحار (pain, pan, パン, 빵)","he":"הלטינית pānis, והפורטוגזית pão מעבר לים (pain, pan, パン, 빵)","sw":"Kilatini pānis, na Kireno pão ng'ambo (pain, pan, パン, 빵)"},
@@ -1759,5 +1760,6 @@ WORDS.bread = {
     bru: ["bễng", "ɓeːŋ"],  // SIL Webonary, Bru (Eastern Bru) dictionary "bễng ເບ້ງ beːŋ 1 N bread bánh ຂະນົມປັງ Gen 19:3." https://www.webonary.work/bru/?s=bread; IPA: the dictionary's own phonemic transcription [verifier: Reopened: 'bễng ເບ້ງ beːŋ 1 N bread'. The row writes orthographic b as ɓ (bếq /ɓeʔ, bỗq /ɓoʔ, bar /ɓaːr, bac /ɓak), so the IPA becomes ɓeːŋ.]
     shy: ["aɣṛum", "aɣrˤum"],  // fr.wiktionary, aɣṛum (Chaoui) "aɣṛum, au pluriel iɣeṛman : Pain." https://fr.wiktionary.org/wiki/a%C9%A3%E1%B9%9Bum; IPA: orthography: ṛ = emphatic rˤ (the row writes ṭṭ as tˤtˤ)
     myp: ["páohoi", "páohoi"],  // fr.wiktionary, páohoi (Pirahã), word given by Daniel L. Everett "páohoi : Pain. — Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/p%C3%A1ohoi; IPA: Pirahã orthography matches its phonemes here; tone kept as in the row (hoaí /hoaí)
+    pnb: ["روٹی", "roːʈiː"],  // en.wiktionary translations of 'bread' (Western Punjabi روٹی f; Punjabi ਰੋਟੀ) "Western Punjabi: روٹی f" https://en.wiktionary.org/wiki/bread; IPA: regular Shahmukhi reading roṭī (و=oː, ٹ=ʈ, ی=iː) as in row (پانی /paːɳiː)
   },
 };

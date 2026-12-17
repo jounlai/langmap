@@ -572,6 +572,22 @@ WORDS.give = {
     nan_ph: "plain",
     wuu_sz: "plain",
     slr: "ber",
+    acw: "plain",
+    pnb: "deh",
+    min: "plain",
+    bjn: "beray",
+    dv: "deh",
+    gez: "plain",
+    akk: "plain",
+    rif: "plain",
+    jup: "plain",
+    tn: "plain",
+    pis: "geb",
+    ho: "plain",
+    luo: "plain",
+    pal: "deh",
+    egy: "plain",
+    yue_zs: "bi",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1117,5 +1133,21 @@ WORDS.give = {
     nan_ph: ["予", "hɔ˦˩"],  // en.wiktionary 給 dial-syn (Manila (Hokkien) 予) + en.wiktionary 予 zh-pron "Manila (Hokkien) 予; 予 Pe̍h-ōe-jī hō͘ ... Sinological IPA (Philippines): /hɔ⁴¹/" https://en.wiktionary.org/wiki/予; IPA: Wiktionary Philippines /hɔ⁴¹/
     wuu_sz: ["拨", "poʔ˥"],  // en.wiktionary 給 dial-syn (Suzhou 撥) + 撥 zh-pron + MCPDict 蘇州 "Suzhou 撥; 撥 (Northern: Suzhou, Hangzhou, Ningbo) Sinological IPA (Suzhou): /poʔ⁴³/; MCPDict 蘇州 撥 p oʔ 7" https://en.wiktionary.org/wiki/撥; IPA: Wiktionary/MCPDict poʔ, 陰入 written ˥ as in row (國 kuəʔ˥)
     slr: ["viğüsi", "ʋiːɣysi"],  // en.wiktionary 'viğüsi' (Salar), citing Tenishev p.543, Lin Lianyun 1992 p.37, Yakup p.176 "viğüsi ... to give; Maña heli beş fun verdoğo 'Give me five bucks.'" https://en.wiktionary.org/wiki/vi%C4%9F%C3%BCsi; IPA: Wiktionary /ʋiːˈɣysi/, stress mark dropped to match the row's verbs
+    acw: ["يدي", "jiddi"],  // en.wiktionary أدى (Hijazi Arabic) "أَدَّى /ʔad.da/ verb 'to give'; non-past يِدِّي yiddi" https://en.wiktionary.org/wiki/أدى; IPA: Wiktionary romanization yiddi; non-past 3sg as in the row's verb cells [verifier: The Hijazi section of en.wiktionary أدى gives /ʔad.da/ 'to give', non-past يِدِّي yiddi, so the word is confirmed. The row writes surfaces without vowel marks o]
+    pnb: ["دینا", "deːnaː"],  // en.wiktionary دینا (Punjabi, Shahmukhi), via kaikki.org "دینا verb /d̪eː.näː/ [ˈd̪eː.näː] 'to give'" https://en.wiktionary.org/wiki/دینا; IPA: Wiktionary IPA, dental mark dropped as in the row
+    min: ["agiah", "aɡiah"],  // min.wiktionary agiah "agiah (v): bagi — 'agiah rokok ciek'; derivatives baagiah, baragiah" https://min.wiktionary.org/wiki/agiah; IPA: Regular Minangkabau spelling (surface = IPA, like makan /makan)
+    bjn: ["mambari", "mambari"],  // bjn.wiktionary mambari / bari (Banjar) "mambari (v): Manyarahakan sasuatu sagan urang lain. 'Aku mambari kawanku makanan'" https://bjn.wiktionary.org/wiki/mambari; IPA: Regular Banjar spelling; active nasal form like the row's nginum
+    dv: ["ދިނުން", "dinun"],  // en.wiktionary ދިނުން / ދެނީ (Dhivehi), via kaikki.org "ދިނުން /d̪i.n̪un̪/ 'stem of ދެނީ (denī)'; ދެނީ /d̪e.n̪iː/ 'To give, grant, donate, impart, bestow, offer'" https://en.wiktionary.org/wiki/ދިނުން; IPA: Wiktionary IPA; verbal noun in -un like the row's ކެއުން keun, ބުއިން buin
+    gez: ["ወሀበ", "wahaba"],  // Leslau, Comparative Dictionary of Geʿez (1987), p.~613 (archive.org djvu text) "wahaba (impf. yahub, subj. yahab) ... 'give, grant, confer upon, offer, bestow'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration; all first-order syllables = /a/, row style (በልዐ /balʕa/)
+    akk: ["𒈾𒁕𒉡", "nadaːnu"],  // Black, George & Postgate, A Concise Dictionary of Akkadian (CDA), s.v. nadānu(m) II "nadānu(m) II "to give" G (pres. OAkk ... inaddan, Bab. inaddin ... pret. iddin" https://archive.org/details/concisedictionaryofakkadian_202002; IPA: CDA normalised form nadānu; syllabic na-da-nu spelling in row's convention (𒀀𒅗𒇻 a-ka-lu /akaːlu/)
+    rif: ["ⴻⵡⵛ", "əwʃ"],  // WOLD, Tarifiyt Berber, meaning 11-21 'to give' "əwš — segments ə w ʃ — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; bare verb stem like row's eat ⵛⵛ /ʃː/
+    jup: ["nɔʔ", "nɔʔ"],  // WOLD, Hup (Epps), meaning 11-21 'to give' "nɔʔ- — segments n ɔ ʔ — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; bare stem as in row's eat wæd
+    tn: ["go naya", "χo naja"],  // Matumo, Setswana-English-Setswana Dictionary (Botswana Book Centre 1993), English-Setswana part "give v.t., naya; ntsha; ... for another, nééla" https://archive.org/details/setswana-en; IPA: regular Tswana orthography, infinitive with go as row (go ja /χo dʒa/)
+    pis: ["givim", "ɡivim"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (Pacific Linguistics PL-526, 2002) "givim act. vt. 1) give; donner. Bae mi givim ..." https://archive.org/details/pijindictionary; IPA: phonemic Pijin orthography; transitive -im form like row (drinkim, kilim)
+    ho: ["henia", "henia"],  // A Dictionary of Police Motu (1961) (Police Motu = Hiri Motu) "give, to: henia / henia: to give, to administer, to contribute, to deliver" https://archive.org/details/police-motu; IPA: phonemic orthography; row writes IPA = spelling (ania /ania)
+    luo: ["miyo", "mijo"],  // Odaga, English-Dholuo Dictionary (1997) "give, gives, giving, gave (vt & i) chiwo, miyo" https://archive.org/details/eng-dho; IPA: regular Dholuo orthography (y = j)
+    pal: ["𐭣𐭠𐭲𐭭", "daːdan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "dādan, dah- [YHBWN-tn < A √yhb; dʾtn, dh- | M dʾdn, (dy-), P dh-, N ~, dih-] 1. give; 2. create. (English index: give dādan)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription dādan; uses the phonetic spelling dʾtn MacKenzie lists (not the heterogram), infinitive in -tn like row eat 𐭧𐭥𐭫𐭲𐭭 xwardan
+    egy: ["𓂋𓏙", "redʒi"],  // en.wiktionary rḏj; head r-di (WikiHiero: r=D21, di=X8) "rḏj ... Verb: (transitive) to give, to provide with" https://en.wiktionary.org/wiki/rḏj; IPA: Row's Egyptological reading: ḏ→dʒ (ḏrt dʒeret, sḏm sedʒem), final j→i (mrj meri, wnmj wenmi), e inserted between consonants
+    yue_zs: ["畀", "pi˨˩˧"],  // MCPDict 中山 "MCPDict 中山: 畀 pi˨˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent yue uses 畀
   }
 };

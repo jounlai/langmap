@@ -512,6 +512,37 @@ WORDS.bite = {
     shi: "plain",
     hit: "plain",
     slr: "plain",
+    mnp: "plain",
+    cpx: "plain",
+    gan: "plain",
+    wuu_sz: "plain",
+    nso: "plain",
+    st: "plain",
+    rn: "plain",
+    gez: "plain",
+    akk: "plain",
+    rif: "plain",
+    jup: "plain",
+    mic: "plain",
+    tn: "plain",
+    pis: "bitan",
+    ho: "plain",
+    luo: "plain",
+    mdr: "plain",
+    kgp: "plain",
+    pal: "plain",
+    qwc: "plain",
+    egy: "plain",
+    zh_jn: "plain",
+    zh_xa: "plain",
+    zh_kf: "plain",
+    zh_jh: "plain",
+    zh_nj: "plain",
+    zh_km: "plain",
+    zh_cq: "plain",
+    yue_dg: "plain",
+    yue_gz: "plain",
+    yue_zs: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -981,5 +1012,36 @@ WORDS.bite = {
     shi: ["ⴱⴱⵉ", "bːi"],  // English Wiktionary, Tashelhit lemma bbi "bbi verb — to cut; to bite, to be bitten; to sting; /bːi/" https://en.wiktionary.org/wiki/bbi; IPA: Wiktionary IPA; bare verb stem as row eat ⵛⵛ /ʃː
     hit: ["𒉿𒀀𒆠", "waːki"],  // English Wiktionary, Hittite lemma wa-a-ki (Kloekhorst etymology cited) "𒉿𒀀𒆠 (wa-a-ki, wāki) verb — to bite; from PIE *weh₂g-" https://en.wiktionary.org/wiki/%F0%92%89%BF%F0%92%80%80%F0%92%86%A0; IPA: Hittite transliteration convention used in row (plene a-a = aː); 3sg pres like eat 𒂊𒄑𒍝𒊍𒍣
     slr: ["çilleğüsi", "tɕilːeɣysi"],  // English Wiktionary, Salar lemma çilleğüsi "çilleğüsi verb — to bite; /t͡ɕilleɣysi/" https://en.wiktionary.org/wiki/%C3%A7ille%C4%9F%C3%BCsi; IPA: Wiktionary IPA (ll written ː)
+    mnp: ["咬", "kau˦˨"],  // en.Wiktionary 咬, Northern Min (Jian'ou) pronunciation "咬 'to bite' — Jian'ou /kau⁴²/" https://en.wiktionary.org/wiki/咬; IPA: Wiktionary Jian'ou IPA kau42 in tone letters (row eat 食 iɛ˦˨ uses the same tone)
+    cpx: ["咬", "kɒ˩˩"],  // en.Wiktionary 咬, Puxian Min (Putian) pronunciation "Putian: gor5 (vernacular) /kɒ¹¹/; gao3 (literary) /kau⁴⁵³/" https://en.wiktionary.org/wiki/咬; IPA: Wiktionary Putian vernacular reading /kɒ¹¹/ (literary reading not used), in tone letters as row (雨 hɔu˩˩)
+    gan: ["咬", "ŋau˨˩˧"],  // Liu et al. 2007 Swadesh lists of Chinese dialects (lexibank/liusinitic, cldf forms.csv) + en.Wiktionary 咬 dialectal data (Nanchang ŋɑu213) "Nanchang 168_bite ŋau²¹³ 咬 bite/咬" https://github.com/lexibank/liusinitic; IPA: Liu 2007 transcription ŋau213 in tone letters (row 海 hai˨˩˧)
+    wuu_sz: ["咬", "ŋæ˨˧˩"],  // Liu et al. 2007 (lexibank/liusinitic) Suzhou + en.Wiktionary 咬 dialectal data (Suzhou ŋæ31) "Suzhou 168_bite ŋæ²³¹ 咬 bite/咬" https://github.com/lexibank/liusinitic; IPA: Liu 2007 ŋæ231 in tone letters; row uses 231 for yang-shang (雨 ɦy˨˧˩)
+    nso: ["go loma", "ɣo loma"],  // en.Wiktionary 'loma' (Northern Sotho) "Northern Sotho verb loma — # to bite" https://en.wiktionary.org/wiki/loma; IPA: Transparent orthography; infinitive go + verb as in row eat 'go ja' /ɣo dʒa/
+    st: ["ho loma", "ho loma"],  // en.Wiktionary 'loma' (Sotho) "Sotho verb loma — # to bite" https://en.wiktionary.org/wiki/loma; IPA: Transparent orthography; infinitive ho + verb as in row eat 'ho ja' /ho dʒa/
+    rn: ["kuryana", "kuɾjaːna"],  // matana.de Kirundi–English dictionary "kuryāna (-ryānye) v ▶ to bite (of animals, insects)" https://www.matana.de/index1.php?deep&q=bite; IPA: Dictionary marks the long ā; Kirundi spelling in row style (kurya /kuɾja/)
+    gez: ["ነሰከ", "nasaka"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. nasaka; English index 'bite nakasa, nasaka' "nasaka (yansak) ... 'bite'; tanaska 'be bitten'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration, perfect 3sg m. like row's በልዐ /balʕa/
+    akk: ["𒈾𒊭𒆪", "naʃaːku"],  // Black, George & Postgate, A Concise Dictionary of Akkadian (CDA), s.v. našāku(m) "našāku(m) "to bite" O/jB G (a/u ...) [ZU.KUD]; "bite, gnaw" o.'s tongue, lips" https://archive.org/details/concisedictionaryofakkadian_202002; IPA: CDA normalised form našāku; syllabic na-ša-ku per row convention
+    rif: ["ⵎⵎⴰⵎⴻⵛ", "mːaˤːməʃ"],  // WOLD, Tarifiyt Berber, meaning 4-58 'to bite' "mmā'məš — segments mː aˤː m ə ʃ — no evidence for borrowing (zʕəf listed as clearly borrowed)" https://wold.clld.org/; IPA: WOLD segments
+    jup: ["gʼǝç", "ɡʼəç"],  // WOLD, Hup (Epps), meaning 4-58 'to bite' "g'ǝç- — segments g' ə ç — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments (g' glottalized stop as given)
+    mic: ["paqaʼlatl", "baxaːladəl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry paqa'latl "paqa'latl — verb animate transitive — pronunciation guide ba·hgaa·la·dêl — 'bite'" https://mikmaqonline.org/entries/p/paqa'latl/paqa'latl.html; IPA: dictionary guide ba·hgaa·la·dêl; q rendered x as in row (gaqtugwaw /ɡaxtuɡwaw/)
+    tn: ["go loma", "χo loma"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "bite v.t, loma; each other; lomana" https://archive.org/details/setswana-en; IPA: regular Tswana orthography, go-infinitive per row
+    pis: ["baetem", "baetem"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) "baetem Variant: baetim. act. vt. bite; mordre. Wanfala dogi ia baetem smol boe ..." https://archive.org/details/pijindictionary; IPA: phonemic Pijin orthography
+    ho: ["koria", "koria"],  // A Dictionary of Police Motu (1961) "bite, to: koria / koria: to sting, to bite" https://archive.org/details/police-motu; IPA: phonemic orthography
+    luo: ["kayo", "kajo"],  // Odaga, English-Dholuo Dictionary (Lake Publishers, Kisumu 1997) "bite (vt & i) kayo, njiyo; nyamo." https://archive.org/details/eng-dho; IPA: regular Dholuo orthography, -o verb form like row (chiemo /tʃiemo/)
+    mdr: ["mambokko", "mambɔkːɔ"],  // en.wiktionary mambokko (Mandar), citing Sagitta, Kamus Mandar-Indonesia p.17 "Pronunciation /mambɔkːɔ/ — Verb: to bite" https://en.wiktionary.org/wiki/mambokko; IPA: stated IPA; man- verb as row's drink mandundu
+    kgp: ["pra", "pɾa"],  // en.wiktionary pra (Kaingang) "Pronunciation /pɾa/ — Verb (transitive) to bite" https://en.wiktionary.org/wiki/pra; IPA: stated IPA; bare verb like row's eat ko
+    pal: ["𐭢𐭦𐭩𐭲𐭭", "ɡaziːdan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. gazīdan "gazīdan, gaz- [gc-, gz-ytn' | N ~] bite, sting. ~išn: biting. (index: 'bite gazīdan')"; IPA: MacKenzie transcription gazīdan; infinitive -īdan like row's drink xwārīdan; surface from spelling gzytn' (cf. drink 𐭧𐭥𐭠𐭫𐭩𐭲𐭭)
+    qwc: ["kaniy", "kanij"],  // González Holguín, Vocabulario de la lengua general ... Qquichua (1608) "Canini. Morder. / Caniscca. Lo mordido. / Caninacuni. Morderse entre dos."; IPA: Holguín 1sg Canini → row's -y infinitive citation (mikhuy, rikuy); single c = k
+    egy: ["𓊪𓊃𓎛𓄑𓀁", "pezeh"],  // en.wiktionary pzḥ (Egyptian), citing Wb. 1, 550.1–550.10 "head=p:z-H-bH-A2 ... # (transitive) to bite # (of insects and scorpions) to sting; Descendants: Coptic ⲡⲱϩⲥ"; IPA: conventional Egyptological pronunciation with inserted e (row: sedʒet, nehet, weneb); hieroglyphs Q3 O34 V28 F18 A2 from the Wiktionary head
+    zh_jn: ["咬", "iɔ˥˥"],  // MCPDict 濟南 (《济南话音档》, 汉语多功能字库) "濟南 咬 iɔ3 (上 = 55)"; IPA: Locale tone table 上=55; MCPDict 濟南 水 ʂuei˥˥ / 火 xuə˥˥ match the row's own cells exactly
+    zh_xa: ["咬", "niau˥˧"],  // MCPDict 西安 (《西安话音档》, 汉语多功能字库) "西安 咬 niau3 (上 = 53)"; IPA: Tone 上=53; 水 fei˥˧ / 火 xuo˥˧ match the row
+    zh_kf: ["咬", "iaɔ˦˦"],  // MCPDict 開封 (《河南开封方言语音研究》) "開封 咬 iaɔ (上 = 44)"; IPA: 上=44, same tone as the row's 水 ʂuei˦˦; 黃 xuaŋ˥˧ also matches the row's yellow
+    zh_jh: ["咬", "iaɔ˨˩˨"],  // MCPDict 新南京 (新派南京話; 《南京市志》《南京方言语音研究》) "新南京 咬 iaɔ 上 = 212"; IPA: This locale matches the row on 水 suei˨˩˨, 火 xo˨˩˨, 黃 xuaŋ˩˧ and 妈 ˧˩
+    zh_nj: ["咬", "iɔo˨˩˨"],  // MCPDict 南京 (《江苏省志·方言志》《南京方言志》) "南京 咬 iɔo 上 = 212"; IPA: 上=212 as in the row's 水/火
+    zh_km: ["咬", "iʌo˥˧"],  // MCPDict 昆明 (《现代汉语方言音库·昆明话音档》) "昆明 咬 iʌo 上 = 53"; IPA: 上=53, as in the row's 水 ʂuəe˥˧
+    zh_cq: ["咬", "ŋau˦˨"],  // MCPDict 重慶 (《重庆方言志》《重庆市志》) "重慶 咬 ŋɑu3 / iɑu3 (上 = 42)"; IPA: Takes the colloquial ŋ- form, as sibling zh_sc does (ŋau˥˧). The source's ɑ is written a because the row writes a, e.g. 黄 xuaŋ˨˩ where the source has xuɑŋ. 上=42 as in the row's 水 suei˦˨
+    yue_dg: ["咬", "ŋau˧˦"],  // MCPDict 東莞 (東莞莞城話; 《东莞方言调查报告》) "東莞 咬 ŋau (陽上 = 34)"; IPA: Locale matches the row's 水 ʃɵ˧˥ / 火 fɔ˧˥ / 黃 wɔŋ˧˩
+    yue_gz: ["咬", "ŋaːw˨˩˦"],  // MCPDict 化州 (化州上江話; 《粤西湛茂地区粤语语音研究》) "化州 咬 ŋaːw (214)"; IPA: Locale matches the row's narrow 水 sʋ̩j˧˥ / 火 fɔ˧˥ and 妈 ˥˨
+    yue_zs: ["咬", "ŋau˨˩˧"],  // MCPDict 中山 (中山石岐話; 《珠江三角洲方言调查报告》) "中山 咬 ŋau (213)"; IPA: Locale matches the row's 水 sɵy˨˩˧ / 火 fɔ˨˩˧ / 黃 wɔŋ˥˩; the row uses traditional characters
   }
 };

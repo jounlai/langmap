@@ -677,6 +677,7 @@ WORDS.potato = {
     atj: "papa",
     koy: "papa",
     frp: "truffle",
+    zh_tj: "earth",
   },
   routes: {
     papa: {"color":"#ca8a04","emoji":"🏔️","en":"Quechua papa · Taíno batata","ja":"ケチュア語 papa・タイノ語 batata","ko":"케추아어 papa · 타이노어 batata","zh":"克丘亚语 papa · 泰诺语 batata","yue":"克丘亞語 papa · 泰諾語 batata","vi":"Quechua papa · Taíno batata","th":"เกชัว papa · ไตโน batata","id":"Quechua papa · Taíno batata","hi":"क्वेचुआ papa · ताइनो batata","de":"Quechua papa · Taíno batata","fr":"quechua papa · taïno batata","it":"quechua papa · taíno batata","es":"quechua papa · taíno batata","pt":"quéchua papa · taíno batata","ru":"кечуа papa · таино batata","uk":"кечуа papa · таїно batata","ar":"كيتشوا papa · تاينو batata","he":"קצ'ואה papa · טאינו batata","sw":"Kikechua papa · Kitaino batata"},
@@ -1338,5 +1339,6 @@ WORDS.potato = {
     atj: ["patak", "patak"],  // fr.wiktionary 'patak' (Atikamekw) "patak (nom): patate. Emprunt du français patate." https://fr.wiktionary.org/wiki/patak; IPA: Regular Atikamekw orthography as used in the row (atikw /atikʷ, aski /aski)
     koy: ["bedeedes", "pətiːtəs"],  // fr.wiktionary 'bedeedes' (Koyukon) "bedeedes {{pron|pətiːtəs|koy}} — Pomme de terre. De l'anglais potatoes." https://fr.wiktionary.org/wiki/bedeedes; IPA: IPA stated in the entry
     frp: ["trofolla", "troˈfɔlla"],  // fr.wiktionary 'trofolla' (Francoprovençal, valdôtain de Brusson/Montjovet) "trofolla {{pron|tɾo.ˈfɔl.la}} — Pomme de terre. (Valdôtain)" https://fr.wiktionary.org/wiki/trofolla; IPA: IPA stated in the entry; written without stress and with r, as the row does [verifier: Confirmed: {{pron|tɾo.ˈfɔl.la}} = Pomme de terre (Valdôtain). The fix keeps the stated stress, as the row does on polysyllables; ɾ is written r.]
+    zh_tj: ["土豆", "tʰu˩˧ tou˥˧"],  // MCPDict 天津 data (from 《天津话音档》), note under 刮 "刮 kʰuɑ1: 刮土豆皮儿" https://mcpdict.sourceforge.io/; IPA: MCPDict 天津: 土 tʰu3, 豆 tou5. Tone values from its tone table (3 = 13, 5 = 53), the same as the row (水 suei˩˧, 树 ʂu˥˧).
   },
 };

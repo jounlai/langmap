@@ -598,6 +598,45 @@ WORDS.laugh = {
     shi: "plain",
     slr: "kul",
     blc: "plain",
+    sga: "plain",
+    alt: "kul",
+    rup: "ridere",
+    nrf: "ridere",
+    fra_jer: "ridere",
+    cpx: "xiao",
+    lus: "plain",
+    rif: "dhk",
+    bar: "hlahjan",
+    aa: "plain",
+    frr: "plain",
+    mh: "plain",
+    tzm: "plain",
+    arc: "dhk",
+    chk: "plain",
+    wym: "hlahjan",
+    qwc: "plain",
+    pal: "xand",
+    egy: "plain",
+    ko_kp: "plain",
+    ko_jl: "plain",
+    ko_bus: "plain",
+    th_n: "plain",
+    th_s: "plain",
+    th_isan: "plain",
+    zh_tj: "xiao",
+    zh_jiao: "xiao",
+    zh_cq: "xiao",
+    zh_zz: "xiao",
+    zh_lz: "xiao",
+    zh_kf: "xiao",
+    cjy_xz: "xiao",
+    cjy_lv: "xiao",
+    gan_fz: "xiao",
+    wuu_jx: "xiao",
+    nan_hai: "xiao",
+    nan_pn: "xiao",
+    yue_nn: "xiao",
+    yue_gz: "xiao",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1159,5 +1198,44 @@ WORDS.laugh = {
     shi: ["ⴹⵚⵚⴰ", "dˤsˤːa"],  // en.wiktionary 'ḍṣṣa' (Tashelhit), citing DBTF I p.738a "ḍṣṣa ... to laugh; ur ssinɣ max ar ḍṣṣat 'I don't know why you're laughing.'" https://en.wiktionary.org/wiki/%E1%B8%8D%E1%B9%A3%E1%B9%A3a; IPA: Wiktionary pronunciation /dˤsˤːa/
     slr: ["küliğüsi", "kʰyliɣysi"],  // en.wiktionary 'küliğüsi' (Salar), citing Lin Lianyun 1992, Yakup p.137, Ma Wei p.283 "küliğüsi ... to laugh; /kʰyli(ɣysi)/ Xunhua" https://en.wiktionary.org/wiki/k%C3%BCli%C4%9F%C3%BCsi; IPA: Wiktionary IPA with the -ɣysi citation suffix written out, as in the row's eat yiğüsi /jiɣysi
     blc: ["qʷʼł", "qʷʼɬ"],  // en.wiktionary Nuxalk qw’lh "qw’lh ... to laugh; /qʷʼɬ/"; IPA: Wiktionary IPA; surface in the row's ʷ/ʼ/ł spelling (pqʼʷ, smłk)
+    sga: ["tibid", "ˈtʲiβʲəðʲ"],  // en.wiktionary 'tibid' (Old Irish; eDIL headword tibid) "tibid (conj. ·tib): to touch; to laugh, to smile; present 3s abs. tibid" https://en.wiktionary.org/wiki/tibid; IPA: row convention for 3sg B-II verbs (ibid /ˈiβʲəðʲ, ithid /ˈiθʲəðʲ); sga-IPA
+    alt: ["кӱлер", "kyˈler"],  // en.wiktionary 'кӱлер' Etym. 2 (Southern Altai; refs Baskakov) "кӱлер (verb, < Proto-Turkic *kül-): to smile, laugh" IPA: regular Altai Cyrillic, final stress as in row јадар /dʲaˈdar
+    rup: ["arãd", "aˈrəd"],  // en.wiktionary 'arãd' (Aromanian; alt. arãdu) "arãd (verb, pp. arãsã) to laugh; < Latin rīdeō" https://en.wiktionary.org/wiki/arãd; IPA: Aromanian orthography ã=/ə/, row 1sg verb citation (shed /ʃed)
+    nrf: ["rithe", "rið"],  // en.wiktionary 'rithe' (Norman, Jersey) "rithe (ger. rithie): (Jersey) to laugh" https://en.wiktionary.org/wiki/rithe; IPA: Jèrriais th=/ð/ as in row méthe /mɛð
+    fra_jer: ["rithe", "rið"],  // en.wiktionary 'rithe' (Norman, Jersey) "rithe: (Jersey) to laugh" https://en.wiktionary.org/wiki/rithe; IPA: Jèrriais th=/ð/ as in row méthe /mɛð, assiéthe /aˈsjeð
+    cpx: ["笑", "tsʰieu˦˨"],  // en.wiktionary '笑' zh-pron Puxian Min (Putian) "Puxian Min (Putian, Nanri, Xianyou) cieo4, Sinological IPA /t͡sʰieu⁴²/; to laugh" https://en.wiktionary.org/wiki/笑; IPA: Wiktionary Putian IPA, bare affricate (row 睏 /kʰɔŋ˦˨ same tone)
+    lus: ["nui", "nui"],  // en.wiktionary 'nui' (Mizo; ref. Lorrain's dictionary) "nui (verb, stem II nuih): to smile; to laugh" https://en.wiktionary.org/wiki/nui; IPA: regular Mizo orthography, row style without tones (mu /mu)
+    rif: ["ⴹⵃⴻⵛ", "ðˤħəʃ"],  // WOLD Tarifiyt Berber + en.wiktionary Tarifit 'ḍḥec' "WOLD 16-25 'to laugh': đ'ħəš (ðˤ ħ ə ʃ), borrowed; Wiktionary ḍḥec 'to laugh' [ðˤħɐʃˤ]" https://wold.clld.org/vocabulary/6; IPA: WOLD segments; Tifinagh per row mapping (ðˤ→ⴹ as in ⴰⴹⵓ, ħ→ⵃ as in ⵔⴻⴱⵃⴰⵔ)
+    bar: ["låcha", "ˈlɒːxɐ"],  // en.wiktionary (Kaikki) Bavarian 'låcha' "låcha (Central, West Bavarian) 'to laugh' /ˈlɒːxɐ/" https://en.wiktionary.org/wiki/låcha; IPA: Wiktionary IPA; -a infinitive matches row (dringa, schlofa)
+    aa: ["usuulé", "usuːle"],  // en.wiktionary (Kaikki) Afar 'usuule' "usuulé verb (intransitive) 'laugh; mock' /usuːˈle/" https://en.wiktionary.org/wiki/usuule; IPA: Wiktionary IPA; row writes Afar IPA without stress (akmé akme)
+    frr: ["lååke", "ˈlɔːkʰə"],  // en.wiktionary (Kaikki) North Frisian 'lååke' "lååke (Mooring) verb 'to laugh' [ˈlɔːkʰə]" https://en.wiktionary.org/wiki/lååke; IPA: Wiktionary IPA, Mooring
+    mh: ["lelejkakkak", "lʲelʲetʲkækkæk"],  // en.wiktionary (Kaikki) Marshallese 'lelejkakkak' "lelejkakkak verb 'to laugh' /lʲelʲetʲkækkæk/ (phonemic)" https://en.wiktionary.org/wiki/lelejkakkak; IPA: Wiktionary phonemic IPA, same Bender-style system as row (jinō tʲinə)
+    tzm: ["ⵟⵙ", "tˤəs"],  // en.wiktionary (Kaikki) Central Atlas Tamazight 'ⵟⵙ' "ⵟⵙ (ṭs) verb 'to laugh' /tˤs/ [t̪ˤəsˤ]" https://en.wiktionary.org/wiki/ⵟⵙ; IPA: Wiktionary IPA with epenthetic ə as row writes (sleep ⴳⵏ ɡən)
+    arc: ["גְּחַךְ", "ɡəħaχ"],  // en.wiktionary (Kaikki) Aramaic 'גחך' "גְּחַךְ (gəḥaḵ) verb 'to laugh'" https://en.wiktionary.org/wiki/גחך; IPA: Romanization gəḥaḵ in row notation (ħ, final ḵ = χ as in דְּמֵךְ dmeːχ)
+    chk: ["takir", "takir"],  // en.wiktionary (Kaikki) Chuukese 'takir' "takir verb 'to laugh'" https://en.wiktionary.org/wiki/takir; IPA: Regular Chuukese orthography as used in row (konak konak, seniŋ)
+    wym: ["łaocha", "ˈwaɔxa"],  // en.wiktionary (Kaikki) Vilamovian 'łaocha' "łaocha verb 'to laugh' (past łaocht, pp. gyłaocht); from OHG lahhen" https://en.wiktionary.org/wiki/łaocha; IPA: Regular Wymysorys orthography as in row (ł = w as in śłöfa ˈʃwøfa, ao = aɔ as in aosa ˈaɔsa)
+    qwc: ["asiy", "asij"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz; Arte y vocabulario 1603 "Acini, acicuni. Reyrse. ... Acinayani. Tener gana de reyrse (1603: 'Acini... reyrse')" https://archive.org/details/vocabulariodelal01gonz; IPA: Root aci- (c=s) in the row's -y infinitive citation form like mikhuy/mikʰuj, takiy/takij
+    pal: ["𐭧𐭭𐭣𐭩𐭣𐭭", "xandiːdan"],  // English Wiktionary, Persian خندیدن, etymology "Inherited from Middle Persian 𐭧𐭭𐭣𐭩𐭣𐭭 (hndytn' /xandīdan/, “to laugh”)" https://en.wiktionary.org/wiki/خندیدن; IPA: Phonemic /xandīdan/ stated; infinitive like row xwardan, xuftan
+    egy: ["𓊃𓃀𓍿𓂉", "zebetʃ"],  // English Wiktionary, Egyptian zbṯ (verb), headword z-b-T:D19; cites Shipwrecked Sailor 149–150 "zbṯ, intransitive 3-lit verb, 'to laugh'; modern Egyptological /zɛbɛt͡ʃ/, 'zebetj'; 'Then he laughed at me' (Shipwrecked Sailor)" https://en.wiktionary.org/wiki/zbṯ; IPA: Source's Egyptological pronunciation in row style (ṯ→tʃ as in remetʃ, z as in zenef)
+    ko_kp: ["웃다", "ut̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "61_laughv NorthernPyongan wus- ; SouthernPyongan wus- 'laugh (v.)'" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul 웃다 read with the row's rules (먹다 mʌk̚t͈a, 걷다 kʌt̚t͈a)
+    ko_jl: ["웃다", "ut̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Jeolla "61_laughv NorthernJeolla wus- ; SouthernJeolla wus- 'laugh (v.)'" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading with the row's rules (묵다 muk̚t͈a)
+    ko_bus: ["웃다", "ut̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Southern + Northern Gyeongsang "61_laughv SouthernGyeongsang wus- ; NorthernGyeongsang wus- 'laugh (v.)'" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading with the row's rules (묵다 muk̚t͈a)
+    th_n: ["ไค่หัว", "kʰaj˦˩ hua˩˧"],  // th.wiktionary ไค่หัว (ภาษาคำเมือง); IDS Khamuang (Chiang Mai variety) "th.wikt: {{IPA|nod|/xaj˦˨.hua˨˦/|a=เชียงใหม่}} คำกริยา (อกรรม) alt. of ᨣᩕᩱ᩵ᩉ᩠ᩅᩫ; IDS 404: laugh | khai.4 hua.1" https://th.wiktionary.org/wiki/ไค่หัว; IPA: Initial kʰ as in IDS and the row (คน kʰon); tones written as the row's หัว hua˩˧ and IDS tone 4 = ˥˧ (เลือด, ฮาก) [verifier: Word confirmed: th.wikt /xaj˦˨.hua˨˦/ เชียงใหม่ (alt. of ᨣᩕᩱ᩵ᩉ᩠ᩅᩫ), and IDS 404: laugh khai.4 hua.1. Fixed the tone of ไค่: it is an open syllable with IDS tone]
+    th_s: ["หัวร่อ", "hua˩˧ rɔ˥˩"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 laugh | hua.1 lɔ.4" https://github.com/lexibank/ids; IPA: IDS tone 1 = row ˩˧ (row หัว hua˩˧), tone 4 = row ˥˩ (falling, as แม่ mɛː˥˩); l and short vowel as IDS gives them [verifier: IDS 402: laugh hua.1 lɔ.4. Tones map correctly. Changed l to r: the row writes ร as r even where IDS has l (ร้อย rɔːj˧˥ = IDS lɔ:j.7; รัก rak; เรา raw).]
+    th_isan: ["หัว", "hua˨˦"],  // th.wiktionary หัว (ภาษาอีสาน section) "== ภาษาอีสาน == คำกริยา {{tts-verb}} # [[หัวเราะ]]" https://th.wiktionary.org/wiki/หัว; IPA: Same spelling and syllable as the row's หัว 'head' hua˨˦ (row orthography rule); Isan หัว is the verb 'to laugh'
+    zh_tj: ["笑", "ɕiɑu˥˧"],  // MCPDict 天津话音档 "iɑu section: ɕ [1]消宵…[3]小晓[5]孝效校{学~}笑" https://github.com/osfans/MCPDict; IPA: Tone [5] written ˥˧ as the row's 四 sɿ˥˧; ɑu as the row's 毛 mɑu
+    zh_jiao: ["笑", "siɔ˦˨"],  // MCPDict 青岛城阳 table "iɔ section: θ[1]消宵霄硝销萧箫笑[2]笑{又}[3]小" https://github.com/osfans/MCPDict; IPA: Tone [1] = the row's 四 ˦˨; the source's θ written s, as the row's 小 siɔ
+    zh_cq: ["笑", "ɕiɑu˨˩˧"],  // MCPDict 重慶 (《重庆方言志》) "笑 ɕiɑu5" https://github.com/osfans/MCPDict; IPA: Tone 5 written ˨˩˧ as the row's 四 sɿ˨˩˧; rime iau as the row's 巧 tɕʰiau [verifier: MCPDict 重慶 笑 ɕiɑu5. 去 = 213, as the row's 四 sɿ˨˩˧. Wrote the rime as the source gives it, which also matches the row's 小 ɕiɑu, instead of iau.]
+    zh_zz: ["笑", "siau˧˩˨"],  // MCPDict 郑州方言志-同音字汇 "s iau 5 笑" https://github.com/osfans/MCPDict; IPA: Tone 5 written ˧˩˨ as the row's 四 sɿ˧˩˨; s- as the row's 小 siau
+    zh_lz: ["笑", "ɕiɔ˩˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "ɕ iɔ 去聲 笑 孝 效 校{學~}" https://github.com/osfans/MCPDict; IPA: Qusheng written ˩˧ as the row's 四 sz̩˩˧; rime as the row's 小 ɕiɔ
+    zh_kf: ["笑", "ɕiaɔ˧˩˨"],  // MCPDict 开封 table "iaɔ section: ɕ[24]嚣消…[44]晓[312]孝校{学~}效鞘笑酵" https://github.com/osfans/MCPDict; IPA: Tone 312 written ˧˩˨ as the row's 四 sɿ˧˩˨; rime as the row's 鸟 ȵiaɔ
+    cjy_xz: ["笑", "ɕiɔ˥˨"],  // MCPDict 忻州秀容 table "iɔ section: ɕ[1]消宵…[5]孝效校笑" https://github.com/osfans/MCPDict; IPA: Tone [5] written ˥˨ as the row's 四 sɿ˥˨
+    cjy_lv: ["笑", "ɕiou˥˨"],  // MCPDict 离石话同音字表 (李小平 2004) "#iou section: ɕ ［1］消宵…［3］小晓［5］酵孝效校{学～}笑" https://github.com/osfans/MCPDict; IPA: Tone 5 written ˥˨ as the row's 四 sɿ˥˨
+    gan_fz: ["笑", "ɕiæu˦˨"],  // MCPDict 临川音系 (罗常培 1958) "ɕiæu 1 消宵… ; 3 小晓 ; 5 笑啸" https://github.com/osfans/MCPDict; IPA: Tone 5 written ˦˨ as the row's 四 sɿ˦˨ (临川 四 also tone 5)
+    wuu_jx: ["笑", "ɕiɔ˧˥"],  // MCPDict 嘉興 table "笑 笑 ɕiɔ ⑤" https://github.com/osfans/MCPDict; IPA: Tone ⑤ written ˧˥ as the row's 四 sɿ˧˥ (嘉興 四 sɿ ⑤)
+    nan_hai: ["笑", "sio˧˥"],  // MCPDict 海口 table "笑 sio5 白 (literary siau5 文)" https://github.com/osfans/MCPDict; IPA: Colloquial reading; tone 5 written ˧˥ as the row's 四 ti˧˥ (海口 四 ti5)
+    nan_pn: ["笑", "tsʰio˨˩"],  // MCPDict 馬來西亞檳城閩南話字表 "*io section: tsh [1]□…[5]笑-唱" https://github.com/osfans/MCPDict; IPA: Tone [5] written ˨˩ as the row's 四 si˨˩ (Penang 四 [5])
+    yue_nn: ["笑", "ɬiu˧˧"],  // MCPDict 南寧白話單字讀音表 "11010 笑 笑 ɬiu33 sliu3" https://github.com/osfans/MCPDict; IPA: Source IPA; 33 written ˧˧ as the row's 四 ɬi˧˧
+    yue_gz: ["笑", "ɬiw˧˧"],  // MCPDict 化州上江話 (《粤西湛茂地区粤语语音研究》) "笑 粤西片 化州新安 ɬ iɛu 33 去声" https://github.com/osfans/MCPDict; IPA: Source IPA; 33 written ˧˧ as the row's 四 ɬɛj˧˧ [verifier: The row follows MCPDict 化州上江話: 四 ɬɛj3 = row ɬɛj˧˧, 人 ȵɐn, 爱 u̯ɔj. That table has 嘯峭笑 ɬiw3 (陰去 33), so this is ɬiw˧˧, not ɬiɛu from a different 化州新安 table.]
   }
 };

@@ -618,6 +618,22 @@ WORDS.see = {
     shi: "plain",
     uby: "plain",
     slr: "kor",
+    gan: "plain",
+    hsn: "plain",
+    mnp: "plain",
+    cnp: "plain",
+    acw: "shaf",
+    pnb: "plain",
+    min: "lihat",
+    crk: "plain",
+    cr: "plain",
+    mic: "plain",
+    pqm: "plain",
+    akk: "plain",
+    rif: "plain",
+    jup: "plain",
+    bar: "sekw",
+    pal: "daih",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1215,5 +1231,21 @@ WORDS.see = {
     shi: ["ⵥⵔ", "zˤr"],  // English Wiktionary, Tashelhit entry ẓr "ẓr verb: to see, to look at (forms ẓrra, iẓri). /zˤrˤ/, /zˤr/" https://en.wiktionary.org/wiki/%E1%BA%93r; IPA: Wiktionary IPA; written in Neo-Tifinagh (ẓ=ⵥ, ṛ=ⵕ), bare stem as in the row (ⵛⵛ /ʃː/) [verifier: Confirmed: ẓr 'to see, to look at'. The headword is spelled ẓr, which is ⵥⵔ in Neo-Tifinagh, not ⵥⵕ. The pronunciation line lists both ẓṛ and ẓr. The plain /zˤr]
     uby: ["bja", "bja"],  // English Wiktionary, Ubykh entry биа "биа (bja) verb: to see. [bja]" https://en.wiktionary.org/wiki/%D0%B1%D0%B8%D0%B0; IPA: Wiktionary IPA; the row uses Latin transcription
     slr: ["görğüsi", "kørɣysi"],  // English Wiktionary, Salar entry görğüsi "görğüsi verb: to see (görer, görci). /korʁusɨ/, /kørɣysi/" https://en.wiktionary.org/wiki/g%C3%B6r%C4%9F%C3%BCsi; IPA: Wiktionary IPA; the front-vowel variant fits the row's -güsi verbs (yiğüsi /jiɣysi/)
+    gan: ["看", "kʰɵn˨˩˧"],  // en.wiktionary Module:dialect_synonyms/zh/看 (Nanchang) + en.wiktionary 看 zh-pron (看見 sense) "["Nanchang"] = { "看", "相", "望" }; 看 (看見) Gan Nanchang /kʰɵn²¹³/" https://en.wiktionary.org/wiki/看; IPA: Wiktionary Nanchang IPA for the 看見 reading
+    hsn: ["看", "kʰan˦˥"],  // en.wiktionary Module:dialect_synonyms/zh/看 (Changsha) + en.wiktionary 看 zh-pron (看見 sense) "["Changsha"] = { "看" }; 看 (看見) Xiang (Changsha) Wiktionary: kan4, Sinological IPA /kʰan⁴⁵/" https://en.wiktionary.org/wiki/看; IPA: Wiktionary Changsha IPA
+    mnp: ["觑", "tsʰu˥˥"],  // en.wiktionary Module:dialect_synonyms/zh/看 (Jian'ou) + en.wiktionary 覷 zh-pron "["Jian'ou"] = { "覷" }; 覷 Northern Min (Jian'ou) KCR chū, Sinological IPA /t͡sʰu⁵⁵/" https://en.wiktionary.org/wiki/覷; IPA: Wiktionary Jian'ou IPA; simplified 觑 to match the row's simplified script
+    cnp: ["看", "han˥˥"],  // en.wiktionary Module:dialect_synonyms/zh/看 (Nanning-P) + MCPDict 南寧亭子平話單字讀音表 "["Nanning-P"] = { "看" }; MCPDict 亭子: 看 han55 haan3 '看見，看法' (han53 is 看守); Wiktionary Southern Pinghua (Tingzi) haan3 /han⁵⁵/" https://github.com/osfans/MCPDict; IPA: MCPDict Tingzi table + Wiktionary, tone 55 (看見 reading)
+    acw: ["يشوف", "jiʃuːf"],  // en.wiktionary شاف (Hijazi Arabic), via kaikki.org Hijazi Arabic dump "شاف /ʃaːf/ verb 'to see (to perceive with the eyes)'; non-past يِشُوف yišūf (acw-conj/I-hollow-u)" https://en.wiktionary.org/wiki/شاف; IPA: Wiktionary romanization yišūf; non-past 3sg to match the row's ياكل jaːkil / يشرب jiʃrab
+    pnb: ["ویکھنا", "ʋeːkʰəɳaː"],  // en.wiktionary ویکھنا (Punjabi, Shahmukhi), via kaikki.org "ویکھنا verb /ʋeː.kʰə̆.ɳäː/ 'to look; to see, to observe, to look at'" https://en.wiktionary.org/wiki/ویکھنا; IPA: Wiktionary IPA (row style: no dentals, -ɳaː infinitive as in کھانا kʰaːɳaː)
+    min: ["maliek", "malieʔ"],  // ABVD Minangkabau (172) 'to see' + min.wiktionary maliek "ABVD to see: malieʔ; min.wiktionary maliek (v): mancaliak — 'hati den ibo mancaliek mande'" https://min.wiktionary.org/wiki/maliek; IPA: ABVD malieʔ; active ma- form like the row's minun
+    crk: ["ᐚᐸᐦᑕᒼ", "waːpahtam"],  // itwêwina Plains Cree dictionary (CW, AECD) "wâpahtam VTI-1 ... s/he sees s.t., s/he witnesses s.t. ... He sees it. AECD" https://itwewina.altlab.app/search?q=wapahtam; IPA: SRO â=aː. VTI 3sg like the row's know ᑭᐢᑫᔨᐦᑕᒼ
+    cr: ["ᐚᐸᐦᑕᒼ", "waːpahtam"],  // itwêwina Plains Cree dictionary "wâpahtam ... s/he sees s.t." https://itwewina.altlab.app/search?q=wapahtam; IPA: SRO â=aː; same as the crk row convention
+    mic: ["nemitoq", "nemidox"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "nemitoq Translation: He/she sees it ... Pronunciation Guide: ne·mi·dohk" https://mikmaqonline.org/entries/n/nemitoq/nemitoq.html; IPA: Pronunciation guide ne·mi·dohk, with final q = /x/
+    pqm: ["nomihtun", "nomihtun"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (UNB) "nomihtun Part of speech verb ti ... Definition s/he sees it" https://pmportal.org/dictionary/n/nomihtun; IPA: Regular orthography as the row uses it (lossomu /lossomu/, mehcine /mehtʃine/)
+    akk: ["𒀀𒈠𒊒", "amaːru"],  // English Wiktionary, Akkadian amārum (cites CAD amāru) "amārum ... to see, behold, look at ... phon4=𒀀𒈠𒊒<tr:a-ma-ru>; References: CAD amāru" https://en.wiktionary.org/wiki/amārum; IPA: Normalised amāru in the attested syllabic spelling a-ma-ru. Infinitive without mimation, like the row's drink 𒊮𒌅 /ʃatuː/
+    rif: ["ⵥⴰ", "zˤaː"],  // WOLD Tarifiyt Berber vocabulary "'to see': z’ā [zˤ aː] — no evidence for borrowing (wařa is the borrowed imperfective alternative)" https://wold.clld.org/; IPA: WOLD segments; Tifinagh ⵥ = zˤ
+    jup: ["key", "kej"],  // WOLD Hup vocabulary "'to see': key- [k e j]" https://wold.clld.org/; IPA: WOLD segments; bare stem
+    bar: ["segn", "ˈsɛːŋ"],  // English Wiktionary, Bavarian entry segn "IPA /ˈsɛːŋ/ [ˈse̞ːŋ] ... to see" https://en.wiktionary.org/wiki/segn; IPA: Source phonemic IPA
+    pal: ["𐭣𐭩𐭲𐭭", "diːdan"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971) ""dīdan, wēn- [HZYTWN-tn' < A √hzy; dytn', wyn- | M dydn, wyn-, N —, bīn-] see."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription dīdan; phonetic spelling dytn' written in the row's Inscriptional Pahlavi letters (as xwardan 𐭧𐭥𐭫𐭲𐭭)
   }
 };

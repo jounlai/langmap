@@ -559,6 +559,20 @@ WORDS.back = {
     atj: "plain",
     cjs: "plain",
     kim: "arka",
+    nci: "plain",
+    xct: "plain",
+    ivv: "plain",
+    eve: "plain",
+    tly: "prsth",
+    cmg: "plain",
+    bar: "plain",
+    acf: "dorsum",
+    gcf: "dorsum",
+    qwc: "plain",
+    pal: "prsth",
+    egy: "plain",
+    emy: "plain",
+    zh_yuan: "bei",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1088,5 +1102,19 @@ WORDS.back = {
     atj: ["ospiskon", "ospiskonʷ"],  // fr.wiktionary 'ospiskon' (Atikamekw) "ospiskon {{pron|ospiskonʷ|atj}} — (anatomie) Dos." https://fr.wiktionary.org/wiki/ospiskon; IPA: source pron (row uses ʷ, e.g. mitcitcin /mitʃitʃinʷ)
     cjs: ["сырт", "sɯrt"],  // ru.wiktionary 'спина' translation table "Шорский (cjs): [[сырт]]" IPA: row rule ы→ɯ
     kim: ["оорһа", "oːrha"],  // fr.wiktionary 'оорһа' (Tofa); ru.wiktionary спина (kim: оорһа) "оорһа — (anatomie) Dos." IPA: row rule: doubled vowel ː, (нюмурһа /ɲumurha)
+    nci: ["cuitlapantli", "kʷitɬaˈpantɬi"],  // Online Nahuatl Dictionary (Wired Humanities): Molina 1571, Karttunen 1992 "the back; the upper part of the back ... Molina: espaldas; Karttunen: back, shoulders / espaldas" https://nahuatl.wired-humanities.org/content/cuitlapantli; IPA: dictionary IPA kwitɬɑpɑntɬi (no long vowels), penultimate stress as in row
+    xct: ["སྒལ་པ", "zɡalpa"],  // English Wiktionary, Tibetan སྒལ་པ (sgal pa) "sgal pa, noun: back (the rear of the body); Old Tibetan */zɡal.pa/; from Proto-Sino-Tibetan *s-gal (STEDT)" https://en.wiktionary.org/wiki/སྒལ་པ; IPA: Old Tibetan reconstruction */zɡal.pa/, matching row style (སྨུག་པ zmukpa)
+    ivv: ["dichud", "ditʃud"],  // English Wiktionary 'dichud' (Ivatan) "Noun: dichúd — (anatomy) back" https://en.wiktionary.org/wiki/dichud; IPA: Ivatan spelling: ch = /tʃ/; written without accent, as the row writes other words (danom /danom)
+    eve: ["аркан / дарам", "arkan / daram"],  // English Wiktionary 'аркан' and 'дарам' (Even) "аркан: From Proto-Tungusic *arke. Noun — the back. дарам: From Proto-Tungusic *dare. Noun — the back" IPA: Even Cyrillic read letter for letter, as the row does (тог /toɡ)
+    tly: ["peşt", "peʃt"],  // English Wiktionary 'peşt' (Talysh) "Noun: peşt — back. Cognate with Persian پشت" https://en.wiktionary.org/wiki/peşt; IPA: Talysh Latin spelling ş = /ʃ/, same as the row (otəş /otəʃ)
+    cmg: ["ᠨᠢᠷᠤᠭᠤ", "niruɣu"],  // English Wiktionary 'нуруу' (Mongolian), giving the Mongolian-script spelling ᠨᠢᠷᠤᠭᠤ "нуруу (nuruu) (Mongolian spelling ᠨᠢᠷᠤᠭᠤ) — spine, back" IPA: Transliteration niruɣu written the row's way (ᠤᠭᠤ- /uɣu-)
+    bar: ["Buckl", "bukːl̩"],  // English Wiktionary 'Buckl' (Bavarian) "Noun: Buckl m — (anatomy) back; Synonym: Ruckn; IPA /ˈb̥ukːl̩/" https://en.wiktionary.org/wiki/Buckl; IPA: Wiktionary IPA, with the devoicing ring and stress mark dropped to match the row (Bam /baːm, essn /ɛsn̩)
+    acf: ["do", "do"],  // English Wiktionary 'do' (Antillean Creole), citing Frank (ed.) 2020 Kwéyòl Dictionary (SIL) "Noun: do — (anatomy) back (the rear part of the body). From French dos" https://en.wiktionary.org/wiki/do; IPA: Phonemic creole spelling, same convention as the row
+    gcf: ["do", "do"],  // fr.wiktionary 'do' (Créole guadeloupéen); en.wiktionary 'do' citing Tourneux & Barbotin 1990 Dictionnaire pratique du créole de Guadeloupe p.109 "Créole guadeloupéen — Nom commun: do \do\ — Dos." https://fr.wiktionary.org/wiki/do; IPA: fr.wiktionary pronunciation \do\
+    qwc: ["wasa", "wasa"],  // Arte y vocabulario en la lengua general del Peru (Antonio Ricardo, Lima 1586/1603), Quechua–Spanish part, archive.org arteyvocabulario00barc; Torres Rubio 1619 (archive.org arteyvocabulario00torr_0) "huaſſa. eſpalda, ... huaſſatullu. eſpinazo. huaſſama. a las eſpaldas. (Torres Rubio: Huaſſa. eſpaldas)" https://archive.org/details/arteyvocabulario00barc; IPA: Colonial huaſſa written in the row's normalized orthography (cf. row unu, takiy); hu=w, ſſ=s; regular reading
+    pal: ["𐭯𐭥𐭱𐭲", "puʃt"],  // English Wiktionary, Reconstruction:Proto-Iranian/pr̥štáh, descendants (citing Edel'man 2020) "Middle Persian: pwšt' (/pušt/) — from *pr̥štáh 'back, spine'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Iranian/pr̥štáh; IPA: Phonemic /pušt/ stated; Book Pahlavi pwšt' letter-by-letter in the row's Pahlavi letters (p w š t, as in row 𐭰𐭱𐭬 tʃaʃm)
+    egy: ["𓊪𓋴𓆓𓄦", "pesedʒ"],  // English Wiktionary, Egyptian psḏ (refs Wb 1, 556.1–9; Faulkner p. 95) "psḏ m: spine, backbone; (of humans or animals) back — since the Pyramid Texts; modern Egyptological /pɛsɛd͡ʒ/, 'pesedj'" https://en.wiktionary.org/wiki/psḏ; IPA: Source's Egyptological pronunciation, written in row style (ḏ→dʒ as in sedʒer, hedʒ)
+    emy: ["pat", "pat"],  // Boot, The Updated Preliminary Classic Maya–English Vocabulary (Mesoweb 2009) "pat (1) n. back » PAT > pat 'back' PAL T.XIX Bench-S: F3, E4" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Epigraphic transcription read regularly
+    zh_yuan: ["背", "pui"],  // MCPDict 中原音韻擬音 (韻典網 / 小學堂) "中原音韻 背 puei4/pui4/pwɨj4/pwɨj4/puj4"; IPA: Second column, as the row's 水 ʂui
   }
 };

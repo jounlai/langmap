@@ -439,6 +439,8 @@ WORDS.freedom = {
     zh_wenyan_edu: "self",
     mhr: "will",
     wa: "people",
+    rif: "plain",
+    ja_oki: "self",
   },
   routes: {
     people: {"color":"#dc2626","emoji":"👥","en":"belonging to the people (libertad, liberté, ελευθερία)","ja":"「民」の一員（libertad、liberté、ελευθερία）","ko":"'백성'의 일원 (libertad, liberté, ελευθερία)","zh":"属于“民众”的一员（libertad、liberté、ελευθερία）","yue":"屬於「民眾」嘅一員（libertad、liberté、ελευθερία）","vi":"thuộc về 'dân' (libertad, liberté, ελευθερία)","th":"เป็นคนของ 'ผู้คน' (libertad, liberté, ελευθερία)","id":"bagian dari 'rakyat' (libertad, liberté, ελευθερία)","hi":"'लोगों' में से एक (libertad, liberté, ελευθερία)","de":"zum „Volk“ gehörig (libertad, liberté, ελευθερία)","fr":"appartenir au « peuple » (libertad, liberté, ελευθερία)","it":"appartenere al «popolo» (libertad, liberté, ελευθερία)","es":"pertenecer al «pueblo» (libertad, liberté, ελευθερία)","pt":"pertencer ao «povo» (libertad, liberté, ελευθερία)","ru":"принадлежащий к «народу» (libertad, liberté, ελευθερία)","uk":"належний до «народу» (libertad, liberté, ελευθερία)","ar":"الانتماء إلى «الناس» (libertad، liberté، ελευθερία)","he":"שייך ל„עם” (libertad, liberté, ελευθερία)","sw":"kuwa mmoja wa 'watu' (libertad, liberté, ελευθερία)"},
@@ -457,6 +459,8 @@ WORDS.freedom = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        ja_oki: "shift",
+        rif: "loan",
         wa: "loan",
         mhr: "loan",
         zh_wenyan_edu: "shift",
@@ -840,6 +844,8 @@ WORDS.freedom = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        ja_oki: "ziyou",
+        rif: "plain",
         wa: "liber",
         mhr: "erk",
         zh_wenyan_edu: "ziyou",
@@ -1601,5 +1607,7 @@ WORDS.freedom = {
     zh_wenyan_edu: ["自由", "tsiː˨ jɐu˨˩"],  // en.wiktionary 自由 (Chinese) "Attestable from at least the Han dynasty, initially as a verb phrase meaning "to follow oneself" then an adjective meaning "to be free." ... 去止不敢自由 (Zheng Xuan, 2nd c.); 進退自由 (Zhao Qi, 2nd c.); zh-pron |c=zi6 jau4" https://en.wiktionary.org/wiki/自由; IPA: Cantonese zi6 jau4 from Wiktionary zh-pron; tone 6 = ˨, tone 4 = ˨˩ (as the row's 魚 jyː˨˩)
     mhr: ["эрык", "erək"],  // ru.wiktionary эрык (Mari) "= {{-chm-}} = ... Значение: # свобода" IPA: Regular Meadow Mari Cyrillic: ы = ə as in the row's шыл ʃəl; no stress mark (as row вӱд, кочкаш)
     wa: ["lîbèrté", "liːbɛʁte"],  // en.wiktionary 'freedom' translation table (Walloon) "state of not being imprisoned or enslaved: Walloon: {{tt|wa|lîbèrté|f}}" https://en.wiktionary.org/wiki/freedom; IPA: Walloon Feller orthography as the row: î = iː (row rire ʁiːʁ), è = ɛ, é = e, r = ʁ
+    rif: ["ⵜⵉⵔⴻⵍⵍⵉ", "θɪɾəlːɪ"],  // en.wiktionary Tarifit tiřelli "tiřelli [θɪ.ɾəl.lɪ] 'freedom'"; IPA: Wiktionary IPA, gemination as ː per row
+    ja_oki: ["自由", "dʑijuː"],  // en.wiktionary Okinawan 自由 "自由 /d͡ʑijuː/ 'freedom, liberty'; borrowed from Japanese"; IPA: Wiktionary IPA
   }
 };

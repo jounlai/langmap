@@ -1198,5 +1198,23 @@
     "proto": "pmng",
     "ruling": "inherited",
     "note": "Middle Mongol (Secret History / Muqaddimat al-Adab) attests the verb stem directly; it is identical to the reconstructed Proto-Mongolic form because Middle Mongol is close to it. Attested, not reconstructed (gap survey 2026-12-17)."
+  },
+  "obr|bear": {
+    "form": "wam",
+    "proto": "p_sit",
+    "ruling": "inherited",
+    "note": "Old Burmese inscriptions attest ဝံ wam; identical in shape to the reconstructed Sino-Tibetan root because Old Burmese kept it. Attested, not reconstructed (gap survey 2026-12-17)."
+  },
+  "otk|sky": {
+    "form": "teŋri",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Orkhon inscriptions attest teŋri (Clauson); Proto-Turkic *teŋri has the same shape. Attested (gap survey 2026-12-17)."
+  },
+  "zh_yuan|dry": {
+    "form": "kan",
+    "proto": "p_sit",
+    "ruling": "inherited",
+    "note": "Yuan-era Mandarin 乾 kan from the Zhongyuan Yinyun reading system; it only coincides with the reconstructed shape. Attested (gap survey 2026-12-17)."
   }
 }

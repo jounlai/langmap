@@ -797,6 +797,23 @@ WORDS.paper = {
     wuu_jh: "chinese",
     lep: "plain",
     woe: "papyrus",
+    crk: "other",
+    qwc: "plain",
+    zh_kf: "chinese",
+    zh_jiao: "chinese",
+    zh_cq: "chinese",
+    zh_km: "chinese",
+    zh_nj: "chinese",
+    zh_tj: "chinese",
+    yue_dg: "chinese",
+    yue_nn: "chinese",
+    yue_gz: "chinese",
+    yue_zs: "chinese",
+    nan_hai: "chinese",
+    cjy_xz: "chinese",
+    cjy_lv: "chinese",
+    gan_yc: "chinese",
+    gan_ja: "chinese",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1575,5 +1592,22 @@ WORDS.paper = {
     wuu_jh: ["纸", "tsɿ˥˧˥"],  // en.wiktionary 紙 zh-pron (Wu, Jinhua) "(Jinhua) Sinological IPA (Jinhua) /t͡sɹ̩⁵³⁵/" https://en.wiktionary.org/wiki/紙; IPA: Wiktionary Jinhua IPA; matches row 报纸 … tsɿ˥˧˥
     lep: ["ᰇᰨᰀᰨ", "cʰoko"],  // fr.wiktionary 'ᰇᰨᰀᰨ' (ref. Plaisier 2007) "ᰇᰨᰀᰨ {{pron|cʰo.ko|lep}} — (papeterie) Papier." https://fr.wiktionary.org/wiki/ᰇᰨᰀᰨ; IPA: source pron, syllable dot removed
     woe: ["baabiyor", "baːbijoɻ"],  // fr.wiktionary 'bābiyor' (Sohn): Livre, papier, lettre; the row's book cell is the same word, baabiyor /baːbijoɻ "bābiyor {{pron|ɸʷaː.βʷi.jo.ɻo̥|woe}} — (papeterie) Livre, papier, lettre." https://fr.wiktionary.org/wiki/bābiyor; IPA: source pron [verifier: Confirmed: one word for book/paper/letter. Match the row's existing book cell (same word, doubled-vowel spelling, row IPA) rather than fr.wiktionary's macron sp]
+    crk: ["ᒪᓯᓇᐦᐃᑲᓀᑭᐣ", "masinahikaneːkin"],  // itwêwina Plains Cree dictionary, entry masinahikanêkin, citing Wolvengrey 2001 Cree: Words and the Alberta Elders' Cree Dictionary "masinahikanêkin NI-3 — paper (CW); WordNet paper#1" https://itwewina.altlab.app/search?q=masinahikanêkin; IPA: Standard Roman Orthography is phonemic; syllabics follow the standard mapping
+    qwc: ["qillqa", "qiʎqa"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz (OCR text); second witness: Domingo de Santo Tomás, Lexicon o Vocabulario de la lengua general del Peru (1560), archive.org lexiconovocabula00domi "Quellca. Papel carta, o escriptura (OCR 'Qucllcca. Papel carta, o eferiptura'); Spanish part: 'Papel escriptura pintura libro proceso carta. Vee. quellca'; Santo Tomás: 'Quillca, libro, o papel generalmente'" https://archive.org/details/vocabulariodelal01gonz; IPA: Period spelling quellca/quillca normalized as the row already writes the same word in book.js (qillqa /qiʎqa/), and money qullqi /quʎqi/. Period word: Quechua turned its word for drawing/writing to the new European paper. Same lexeme as the row's book cell (polysemy paper/letter/book).
+    zh_kf: ["纸", "tʂʅ˦˦"],  // 漢字音典 MCPDict, point 開封 (Kaifeng), via server.mcpdict.vear.vip; word identity: Wiktionary dial-syn 紙 'paper' (紙 in every listed Mandarin point) "開封 | 紙 tʂʅ3 (tone 3 = 44)" https://mcpdict.vear.vip/; IPA: MCPDict Kaifeng reading; the row's own 水 ʂuei˦˦ is the same point and tone value
+    zh_jiao: ["纸", "tʂʅ˥˥"],  // MCPDict point 青島 (Qingdao); Wiktionary dial-syn 紙 (Jiaoliao: 紙) "青島 | 紙 tʂʅ3 (3 = 55)" https://mcpdict.vear.vip/; IPA: MCPDict Qingdao; row 水 ʂue˥˥ matches the same point
+    zh_cq: ["纸", "tsɿ˦˨"],  // MCPDict point 重慶 (Chongqing); Wiktionary dial-syn 紙 (Southwestern Mandarin all 紙) "重慶 | 紙 tsɿ3 (3 = 42)" https://mcpdict.vear.vip/; IPA: MCPDict Chongqing; row 水 suei˦˨ matches
+    zh_km: ["纸", "tʂʅ˥˧"],  // MCPDict point 昆明 (Kunming) "昆明 | 紙 tʂʅ3 (3 = 53)" https://mcpdict.vear.vip/; IPA: MCPDict Kunming; row 水 ʂuəe˥˧ matches
+    zh_nj: ["纸", "tʂʅ˨˩˨"],  // MCPDict point 南京 (Nanjing); Wiktionary 紙 dial-syn lists Nanjing-area Jianghuai 紙 and Nanjing pron tʂɻ̩ "南京 | 紙 tʂʅ3 (3 = 212)" https://mcpdict.vear.vip/; IPA: MCPDict Nanjing; row 水 ʂuəi˨˩˨ uses the same shang value (note: the row's nail cell writes 指 with ˩˩ from another source)
+    zh_tj: ["纸", "tsɿ˩˧"],  // MCPDict point 天津 (Tianjin) "天津 | 紙 tsɿ3 (3 = 13)" https://mcpdict.vear.vip/; IPA: MCPDict Tianjin; row 水 suei˩˧ matches
+    yue_dg: ["纸", "tʃi˧˥"],  // MCPDict point 東莞 (Dongguan); Wiktionary dial-syn 紙: Dongguan 紙 "東莞 | 紙 tʃi3 (3 = 35)" https://mcpdict.vear.vip/; IPA: MCPDict Dongguan; row 水 ʃɵ˧˥ matches
+    yue_nn: ["纸", "tʃi˧˥"],  // MCPDict point 南寧 (Nanning Baihua) "南寧 | 紙 tʃi2 (2 = 35)" https://mcpdict.vear.vip/; IPA: MCPDict Nanning; row 水 ʃui˧˥ matches
+    yue_gz: ["纸", "tsi˧˥"],  // MCPDict point 化州 (Huazhou) "化州 | 紙 tsi2 (2 = 35)" https://mcpdict.vear.vip/; IPA: MCPDict Huazhou; row 水 sʋ̩j˧˥ matches
+    yue_zs: ["紙", "tsi˨˩˧"],  // MCPDict point 中山 (Zhongshan); Wiktionary dial-syn 紙 (Cantonese all 紙) "中山 | 紙 tsi2 (2 = 213)" https://mcpdict.vear.vip/; IPA: MCPDict Zhongshan; row 水 sɵy˨˩˧ matches; row writes traditional characters
+    nan_hai: ["纸", "tua˨˩˧"],  // MCPDict point 海口 (Haikou) "海口 | 紙 tua3 (3 = 213)" https://mcpdict.vear.vip/; IPA: MCPDict Haikou; row 水 tui˨˩˧ matches
+    cjy_xz: ["纸", "tsɿ˧˩˧"],  // MCPDict point 忻州 (Xinzhou) "忻州 | 紙 tsɿ1 (1 陰平上 = 313)" https://mcpdict.vear.vip/; IPA: MCPDict Xinzhou; row 水 suei˧˩˧ is the same tone
+    cjy_lv: ["纸", "tsɿ˧˩˨"],  // MCPDict point 離石 (Lishi, Lüliang) "離石 | 紙 tsɿ3 (3 = 312)" https://mcpdict.vear.vip/; IPA: MCPDict Lishi; row 水 su˧˩˨ matches
+    gan_yc: ["纸", "tʃɿ˨˩"],  // MCPDict point 宜春 (Yichun) "宜春 | 紙 tʃɿ3 (3 = 21)" https://mcpdict.vear.vip/; IPA: MCPDict Yichun; row 水 ʃy˨˩ matches
+    gan_ja: ["纸", "tsɿ˥˧"],  // MCPDict point 吉安 (Ji'an) "吉安 | 紙 tsɿ3 (3 = 53)" https://mcpdict.vear.vip/; IPA: MCPDict Ji'an; row 水 suei˥˧ matches
   },
 };

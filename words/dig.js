@@ -509,6 +509,31 @@ WORDS.dig = {
     bru: "plain",
     saq: "plain",
     ses: "plain",
+    gn: "plain",
+    vro: "kajwa",
+    lbe: "plain",
+    tkr: "plain",
+    stq: "grabana",
+    kok: "kanhati",
+    lad: "cavare",
+    rif: "plain",
+    egl: "cavare",
+    jup: "plain",
+    car: "plain",
+    pdt: "grabana",
+    pal: "kanhati",
+    zh_cd: "wa",
+    zh_cq: "wa",
+    zh_km: "wa",
+    zh_tj: "wa",
+    zh_kf: "wa",
+    hsn_hy: "wa",
+    hsn_yz: "wa",
+    wuu_jx: "plain",
+    yue_nn: "plain",
+    yue_ts: "plain",
+    yue_gz: "plain",
+    yue_zs: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -986,5 +1011,30 @@ WORDS.dig = {
     bru: ["píq", "piʔ"],  // SIL Webonary, Bru (Eastern Bru) dictionary "píq ປິ piʔ v dig đào ຂຸດ Gen 26:18." https://www.webonary.work/bru/?s=dig; IPA: the dictionary's own phonemic transcription (q=ʔ as in the row: dỡq /dɤʔ)
     saq: ["atur", "atur"],  // SIL Webonary, Samburu dictionary "a-tur a-túɾ v. tr. 1 to dig, deep, with an implement 2 to cultivate" https://www.webonary.work/samburu/?s=dig; IPA: the dictionary's transcription a-túɾ, with the row's verb format and r style
     ses: ["zooru", "zoːru"],  // fr.wiktionary, zooru (Songhaï koyraboro senni) "zooru, verbe : Donner un coup de boutoir. Creuser." https://fr.wiktionary.org/wiki/zooru; IPA: regular orthography; double vowel = long, as in the row (nuune /nuːne). fansi 'creuser' is also listed
+    gn: ["joʼo", "dʒoˈʔo"],  // IDS Guaraní 8-220 'dig' "8-220 | Guaraní | ǰoʔo (Phonemic)" https://ids.clld.org/parameters/8-220; IPA: IDS phonemic; Guaraní orthography j=/dʒ/, ʼ=/ʔ/, final stress as in row
+    vro: ["kaibma", "kaibmɑ"],  // IDS Võro 8-220 'dig' "8-220 | Võro | kaibma (StandardOrth)" https://ids.clld.org/parameters/8-220; IPA: regular Võro orthography; ma-infinitive as row (juuma /juːmɑ)
+    lbe: ["дихлан", "diχlan"],  // IDS Lak 8-220 'dig' "8-220 | Lak | дихлан (also бихлан)" https://ids.clld.org/parameters/8-220; IPA: Lak Cyrillic: х=/χ/ (row лах /laχ); -ан infinitive like канан
+    tkr: ["гьикварас", "hikʷaras"],  // IDS Tsakhur 8-220 'dig' "8-220 | Tsakhur | гьикварас" https://ids.clld.org/parameters/8-220; IPA: Tsakhur Cyrillic: -ас infinitive like охьанас
+    stq: ["greeuwe", "ˈɣreːu̯ə"],  // Wiktionary Saterland Frisian 'greeuwe' (kaikki) "greeuwe — verb: to dig /ˈɣreːu̯ə/" https://en.wiktionary.org/wiki/greeuwe; IPA: Wiktionary IPA
+    kok: ["खणप", "kʰəɳəp"],  // Wiktionary Konkani 'खणप' (kaikki Konkani) "खणप — verb: to dig [kʰəɳəp]" https://en.wiktionary.org/wiki/%E0%A4%96%E0%A4%A3%E0%A4%AA; IPA: Wiktionary IPA; -प verbal noun as row (खावप /kʰaːʋəp)
+    lad: ["kavakar", "kavakaɾ"],  // Wiktionary Ladino 'kavakar' (kaikki Ladino) "kavakar — verb: to dig; to dig up; to drill; to excavate; to shovel" https://en.wiktionary.org/wiki/kavakar; IPA: regular Ladino Latin orthography, row style without stress (komer /komeɾ)
+    rif: ["ⵖⴻⵣ", "ɣəz"],  // WOLD Tarifiyt Berber 'to dig' "ɣəz, segments ɣ ə z, '5. no evidence for borrowing' (Central Atlas Tamazight cognate ⵖⵣ 'to dig' in Wiktionary)"; IPA: WOLD segments
+    egl: ["scavèr", "skaˈvɛːr"],  // en.wiktionary Emilian scavèr "scavèr /skaˈvɛːr/ 'to dig'; from Latin excavare"; IPA: Wiktionary IPA
+    jup: ["hat", "hat"],  // WOLD Hup 'to dig' "hat- (verb stem), no evidence for borrowing"; IPA: WOLD segments; bare stem as row verbs (wæd 'eat')
+    car: ["amika", "amika"],  // WOLD Kali'na 'to dig' "amika, segments a m i k a, no evidence for borrowing"; IPA: WOLD segments
+    pdt: ["growen", "ˈɡɾɔːvən"],  // en.wiktionary Plautdietsch growen; fr.wiktionary creuser translations "growen 'to dig' (past groft/groof, ptcp jegroft); From Middle Low German grāven"; IPA: row orthography: o in open syllable = ɔː, w = v (schlopen ˈʃlɔːpm̩, Wota ˈvɔta)
+    pal: ["𐭪𐭭𐭣𐭭", "kandan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. kandan "kandan, kan- [HPLWN-tn' < A √hpr; kn-dn', -tn' | M knd, N ~] dig; raze, destroy. (index: 'dig kandan')"; IPA: MacKenzie transcription kandan; surface = phonetic spelling kndn' (row uses phonetic, not heterogram, spellings)
+    zh_cd: ["挖", "ua˥˥"],  // MCPDict 成都 (漢語方音字彙) "MCPDict 成都: 挖 ua (陰平, 調值45)" https://mcpdict.sourceforge.io/; IPA: row writes MCPDict 陰平 45 as ˥˥ (冰 pin˥˥ vs MCPDict pin˦˥)
+    zh_cq: ["挖", "ua˥"],  // MCPDict 重慶 "MCPDict 重慶: 挖 ua (陰平, 調值45)" https://mcpdict.sourceforge.io/; IPA: row writes MCPDict 陰平 45 as ˥ (冰 pin˥ vs MCPDict pin˦˥)
+    zh_km: ["挖", "uᴀ˦˦"],  // MCPDict 昆明 "MCPDict 昆明: 挖 uᴀ˦˦ (城; 乡 uᴀ˦˨)" https://mcpdict.sourceforge.io/; IPA: MCPDict city reading, tone mapped via 聲調 table
+    zh_tj: ["挖", "vɑ˨˩"],  // MCPDict 天津 "MCPDict 天津: 挖 vɑ˨˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_kf: ["挖", "ua˨˦"],  // MCPDict 開封 "MCPDict 開封: 挖 ua˨˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    hsn_hy: ["挖", "ua˦˦˥"],  // MCPDict 衡陽 "MCPDict 衡陽: 挖 ua˦˦˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent hsn uses 挖
+    hsn_yz: ["挖", "ua˧˧"],  // MCPDict 冷水灘 "MCPDict 冷水灘: 挖 ua˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    wuu_jx: ["掘", "dʑyeʔ˩˨"],  // MCPDict 嘉興 "MCPDict 嘉興: 掘 dʑyeʔ˩˨-˨˩˨ — 註釋: 猪鼻头掘烂泥" https://mcpdict.sourceforge.io/; IPA: citation tone kept, sandhi part dropped as in the row
+    yue_nn: ["掘", "kʷɐt˨"],  // MCPDict 南寧 "MCPDict 南寧: 掘 kʷɐt˨ — 註釋: 挖掘, 掘地" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    yue_ts: ["掘", "kut˧˨"],  // MCPDict 台山 "MCPDict 台山: 掘 kut˧˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent yue uses 掘
+    yue_gz: ["掘", "kʋɐt̚˨˨"],  // MCPDict 化州 "MCPDict 化州: 掘 kʋɐt̚˨˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    yue_zs: ["掘", "kʷɐt˧"],  // MCPDict 中山 "MCPDict 中山: 掘 kʷɐt˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
   }
 };

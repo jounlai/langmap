@@ -546,6 +546,18 @@ WORDS.fruit = {
     nxq: "plain",
     com: "plain",
     maw: "plain",
+    alt: "yemis",
+    quz: "plain",
+    pis: "fructus",
+    bi: "fructus",
+    akk: "plain",
+    ve: "plain",
+    tly: "mewag",
+    otk: "yemis",
+    h_tagalog: "buna",
+    qwc: "plain",
+    it_dan: "fructus",
+    ko_em: "yeol",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1059,5 +1071,17 @@ WORDS.fruit = {
     nxq: ["zzerqliu", "dzɚ˨˩ly˧"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "zzerqliu dzɚ²¹ly³³ COM 名 n liu 1 水果 fruit of a tree" https://www.webonary.work/naxi/?s=fruit&search=Search; IPA: dictionary IPA dzɚ²¹ly³³
     com: ["pokopi", "pokopi"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "pokopi̠ / pokopʉ̠ berry, fruit, candy" https://www.webonary.work/comanche/?s=fruit&search=Search; IPA: regular orthography
     maw: ["walli", "walli"],  // Mampruli Dictionary (SIL Ghana, Webonary) "walli cf -wanni bunni tiwalli wali n a fruit" https://www.webonary.work/mampruli/?s=fruit&search=Search; IPA: row keeps ll as written (cf. jalli /dʒalli, sabilli /sabilli)
+    alt: ["јемиш", "dʲeˈmiʃ"],  // en.wiktionary јемиш (Southern Altai) "Noun — # fodder # fruit" IPA: regular orthography in the row's style (ј = dʲ, final stress)
+    quz: ["ruru", "ˈruru"],  // en.wiktionary ruru (Quechua) "Noun — # fruit, seed, pit # product, produce # egg" https://en.wiktionary.org/wiki/ruru; IPA: regular orthography with penultimate stress, in the row's style
+    pis: ["frut", "frut"],  // Jourdan 2002, Pijin trilingual cultural dictionary (PL 526) "frut Variant: furut, furutu. n. fruit; fruit. Olketa frut distaem olketa suit tumas." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: row convention IPA = spelling
+    bi: ["frut", "frut"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "fruit | frut | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row convention IPA = spelling
+    akk: ["𒄧", "inbu"],  // English Wiktionary, Akkadian 'inbum' and logogram 𒄧 (GURUN = inbum) "inbum ... # fruit, flower; 𒄧 (GURUN) sumerogram of inbum 'fruit'" https://en.wiktionary.org/wiki/inbum; IPA: normalised Akkadian inbu(m); row drops mimation in most cells (ʃattu, damqu); written with Sumerogram like 𒈬 for year
+    ve: ["mutshelo", "mutʃʰelo"],  // English Wiktionary, Venda 'mutshelo' "mutshelo noun, plural mitshelo # fruit" https://en.wiktionary.org/wiki/mutshelo; IPA: regular Venda orthography (tsh = tʃʰ) as in row
+    tly: ["mivə", "mivə"],  // English Wiktionary, Talysh 'mivə' "mivə noun # fruit (cognate with Persian میوه mive)" https://en.wiktionary.org/wiki/mivə; IPA: Talysh Latin orthography is phonemic; row writes IPA = spelling for such words (livə/livə)
+    otk: ["𐰘𐰢𐰃𐱁", "jæmiʃ"],  // Clauson, EDPT (1972), s.v. yemiş "D yemiş (d-) 'fruit' ... Uyğ. viii ff. Bud. yemiş (so spelt) 'fruit' TT VIII K.4 ... (seven kinds of) tüş yemiş 'fruit (Hend.)' ... Xak. xı yemiş al-fawākih 'fruit', a generic term but normally used of tree fruit" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's e = ä, which the row writes æ (tilɡæn); front-series y² m i š with medial ä unwritten, as in 𐱅𐰃𐰠𐰏𐰤
+    h_tagalog: ["ᜊᜓᜅ", "ˈbuŋa"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754) "Bonga. pp. Fruto de qualquier árbol, ó planta. Nag, y mejor namomonga, dar fruto." https://archive.org/details/vocabulariodelal00noce; IPA: Noceda writes o for u; 'pp.' marks penultimate stress; matches modern Tagalog bunga /ˈbuŋa/
+    qwc: ["ruru", "ɾuɾu"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608) "Ruru. Riñones, fruto de árbol, pepita o hueso de fruta. ... Rurun, rurunccun. Dar fruto el árbol. / Fruta de árbol. Mallquip rurun." https://archive.org/details/vocabulariodelal01gonz; IPA: row-regular: r = ɾ as row rinri /ɾinɾi/, yawar /jawaɾ/
+    it_dan: ["frutto", "ˈfrutto"],  // Enciclopedia Dantesca (Treccani), s.v. frutto "frutto: 'quanto la terra coltivata produce per alimento degli uomini e degli animali'; Conv. IV xxiv 10 the vine has leaves 'per difensione del frutto' (sense: product of the fertilised flower)" https://www.treccani.it/enciclopedia/frutto_(Enciclopedia-Dantesca)/; IPA: Regular Italian orthography, geminate written tt as in this row (freddo /ˈfreddo/)
+    ko_em: ["열매", "jəlmɛ"],  // 우리말어휘역사사전 (NIKL), 열매 "열매는 18세기부터 열매와 열ᄆᆡ로 나타난다; '[實] 열매 실' ≪1752 주해천자문 22ㄴ≫; '곳과 열매ㅣ 다 번셩ᄒᆞᄂᆞ니' ≪1760 보현행원품≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=12755; IPA: Row conventions: ㅕ = jə, ㅐ = ɛ (모래 /moɾɛ/)
   }
 };

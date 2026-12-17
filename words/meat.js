@@ -688,6 +688,25 @@ WORDS.meat = {
     esu: "plain",
     uga: "plain",
     txb: "mems",
+    pi: "mems",
+    min: "plain",
+    kbd: "plain",
+    kok: "mems",
+    egl: "caro",
+    ltg: "plain",
+    kgp: "plain",
+    gcr: "vivenda",
+    crk: "plain",
+    cr: "plain",
+    h_tagalog: "plain",
+    pal: "gawsta",
+    cjy_xz: "rou",
+    cjy_lv: "rou",
+    hsn_hy: "rou",
+    gan_ja: "rou",
+    gan_yc: "rou",
+    gan_fz: "rou",
+    nan_pn: "rou",
   },
   family2: {
     tl: "caro",
@@ -1356,5 +1375,24 @@ WORDS.meat = {
     esu: ["kemek", "kəmək"],  // en.wiktionary 'meat' translation table "* Yup'ik: {{tt|esu|kemek}}" https://en.wiktionary.org/wiki/meat; IPA: Row's Yugtun convention e = ə (meq /məq, keneq /kənəq)
     uga: ["𐎌𐎛𐎗", "ʃiʔru"],  // en.wiktionary '𐎌𐎛𐎗' (Ugaritic) "{{head|uga|noun|ts=šiʾru}} # flesh, meat. From Proto-Semitic *šiʔr-" https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%9B%F0%90%8E%97; IPA: Transcription šiʾru given; row style with case vowel (kalbu, damu)
     txb: ["𑀫𑀺𑀲", "misa"],  // en.wiktionary 'misa' (Tocharian B) + 'meat' translation table "Alternative forms: mīsa. Noun: # meat. From PIE *mḗms" https://en.wiktionary.org/wiki/misa; IPA: Transliteration misa; Brahmi per row convention
+    pi: ["मंस", "maŋsa"],  // PTS Pali-English Dictionary (DSAL), 'Maŋsa' "Maŋsa (nt.) ... flesh, meat" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=maŋsa&searchhws=yes; IPA: regular Pali reading; anusvara ŋ as in row लोमहंस lomahaŋsa; same as pi_edu maṃsa /maŋsa/
+    min: ["dagiang", "daɡiaŋ"],  // English Wiktionary, Minangkabau dagiang "dagiang (noun): 1. meat" https://en.wiktionary.org/wiki/dagiang; IPA: regular orthography (ng = ŋ) as in row gadang ɡadaŋ
+    kbd: ["лы", "ɮə"],  // English Wiktionary, East Circassian (Kabardian) лы "лы (lə), IPA [ɮə], [lə]; noun: 1. meat 2. flesh" IPA: Wiktionary IPA [ɮə]; row writes л as ɮ (мыл məɮ)
+    kok: ["मास", "maːs"],  // English Wiktionary, Konkani मास "Konkani मास (mās), noun: flesh, meat" https://en.wiktionary.org/wiki/मास; IPA: regular Devanagari reading (ā = aː, final schwa dropped) as in row आवय aːʋəj
+    egl: ["chèren", "ˈkɛːreŋ"],  // English Wiktionary, Emilian 'chèren' "chèren (noun, f.) — meat; flesh. IPA /ˈkɛːreŋ/. From Latin carnem" https://en.wiktionary.org/wiki/chèren; IPA: Wiktionary IPA; final -ŋ matches row (can /kaŋ/)
+    ltg: ["gaļa", "ˈɡalʲa"],  // English Wiktionary, Latgalian 'gaļa' "gaļa (noun, f.) — meat. IPA [ˈɡalʲa]. Cognates Latvian gaļa" https://en.wiktionary.org/wiki/gaļa; IPA: Wiktionary IPA
+    kgp: ["nĩ", "nĩ"],  // English Wiktionary, Kaingang 'nĩ', citing Dicionário Kaingang-Português p.65 "nĩ (noun) — meat. IPA /nĩ/" https://en.wiktionary.org/wiki/nĩ; IPA: Wiktionary IPA
+    gcr: ["vyann", "vjãn"],  // English Wiktionary 'vyann' Guianese Creole section (Barthelemi 1995 p.203) "Guianese Creole vyann (noun) — meat. From French viande" https://en.wiktionary.org/wiki/vyann; IPA: GEREC-type orthography as in the row: 'an' = /ã/ (manman /mãmã/), 'ann' = /an/ [verifier: Confirmed: Guianese Creole noun 'meat', from French viande. The source gives no IPA. The drafter's rule 'ann = /an/' is not shown by any row sample. In the row,]
+    crk: ["ᐏᔮᐢ", "wijaːs"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001; Alberta Elders' Cree Dictionary; Maskwacîs Dictionary) "wiyâs ᐏᔮᐢ NI-1 — meat (CW, AECD, MD); flesh, human flesh" https://itwewina.altlab.app/search?q=wiyâs; IPA: regular SRO reading as in the row (y=/j/, â=/aː/)
+    cr: ["ᐏᔮᐢ", "wijaːs"],  // itwêwina Plains Cree dictionary (CW, AECD, MD); the cr row's samples are the same Plains Cree forms as crk "wiyâs ᐏᔮᐢ — meat" https://itwewina.altlab.app/search?q=wiyâs; IPA: regular SRO reading; the cr row copies the crk samples exactly (nipij, iskoteːw, nikaːwij)
+    h_tagalog: ["ᜎᜋᜈ᜔", "laˈman"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754; also 1860 ed. LAMAN. pc.) "Laman, pc. Carne, Pulpa, Medula, Substancia" https://archive.org/details/vocabulariodelal00noce; IPA: Noceda pc. (final stress); en.wiktionary tl-pr 'lamán'
+    pal: ["𐭢𐭥𐭱𐭲", "ɡoːʃt"],  // MacKenzie, A Concise Pahlavi Dictionary (1971); English index 'flesh gōšt, pid' "gōšt [BSLYA < A bsr'; gwšt | N ~] meat, flesh." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription gōšt; phonetic spelling gwšt (heterogram BSLYA not used, per row convention)
+    cjy_xz: ["肉", "ʐəu˥˨"],  // MCPDict 汉字音典, 忻州秀容 table (Xinzhou city) "əu … ʐ[2]柔揉[5]肉" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/忻州秀容.tsv; IPA: ʐəu, tone [5] 去, written ˥˨ as in the row's 树 su˥˨.
+    cjy_lv: ["肉", "zʌu˥˨"],  // MCPDict 汉字音典, 离石话同音字表 (Lishi/Lüliang) "#ʌu … z ［2］柔揉［3］扭-［5］肉 (literary 肉= under #uəʔ ［8］)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/离石话同音字表20220511.tsv; IPA: Unmarked (everyday) reading zʌu, tone ［5］ 52, written ˥˨ as in the row.
+    hsn_hy: ["肉", "ɕiu˩˩˨"],  // MCPDict 汉字音典, 衡陽（修訂） table (Hengyang) "ɕiu 2 肉-熟-揉- (vs su 2 …熟=肉=)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/衡陽（修訂）.tsv; IPA: Colloquial reading (marked '-') ɕiu, tone 2, the same as 雷 lui 2, which the row writes lui˩˩˨.
+    gan_ja: ["肉", "ȵiu˧˧˦"],  // MCPDict 汉字音典, 吉安市区 table (Ji'an city) "肉 ȵiu1 ; 山 san1 ; 雪 ɕyɛ1" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/吉安市区.tsv; IPA: ȵiu, tone 1, the same as 山 and 雪. The row writes 山 san˧˧˦ and 雪 ɕyɛ˧˧˦.
+    gan_yc: ["肉", "ȵiuʔ˦"],  // MCPDict 汉字音典, 宜春话字表 (Yichun) "韵母 iuʔ: tsʰ 袖, ȵ 肉, 零 浴 ; 【5】4" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/宜春话字表.tsv; IPA: Initial ȵ plus final iuʔ, a checked syllable, so tone 【5】 = 4. The row writes entering-tone syllables with ˦ (日 ȵiʔ˦).
+    gan_fz: ["肉", "ȵiuʔ˥"],  // MCPDict 汉字音典, 临川音系 (罗常培 1958, Linchuan/Fuzhou) "ȵiuʔ 7 玉狱 8 肉- (凡白话音字，后标记“-”)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/临川音系.tsv; IPA: Colloquial ȵiuʔ, tone 8 阳入. The row writes 阳入 as ˥ (日 ȵit˥, 石 saʔ˥, 白 pʰaʔ˥).
+    nan_pn: ["肉", "baʔ˧"],  // MCPDict 汉字音典, 馬來西亞檳城閩南話字表 (Penang Hokkien) "*aʔ … p [7]百 … b [7]肉*{肉}" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/馬來西亞檳城閩南話字表.tsv; IPA: baʔ, tone [7] 阴入 (肉 is a semantic reading, marked *). The row writes 阴入 as ˧ (雪 seʔ˧, 海䖳 tʰeʔ˧).
   }
 };

@@ -617,6 +617,21 @@ WORDS.ash = {
     bbl: "plain",
     cic: "plain",
     ik: "plain",
+    gn: "plain",
+    inh: "plain",
+    udi: "plain",
+    mic: "plain",
+    chy: "plain",
+    jup: "plain",
+    bar: "asko",
+    pal: "plain",
+    qwc: "plain",
+    hsn_hy: "hui",
+    zh_km: "hui",
+    cjy_xz: "hui",
+    cjy_lv: "hui",
+    hsn_yz: "hui",
+    zh_kf: "hui",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1209,5 +1224,20 @@ WORDS.ash = {
     bbl: ["ჲოპყ", "jopʼqʼ"],  // en.wiktionary Bats ჲოპყ "ჲოპყ ... ash, ashes; /ˈjopʼqʼ/"; IPA: Wiktionary IPA, stress mark dropped as in the row's other cells
     cic: ["hottok", "hotːok"],  // en.wiktionary 'hottok' (Chickasaw) "hottok ... ash (specifically unsifted ashes); /hot.tok/" https://en.wiktionary.org/wiki/hottok; IPA: Wiktionary /hot.tok/, geminate written ː as in the row's ittiʼ /itːiʔ
     ik: ["aġra", "aʁʐa"],  // en.wiktionary 'aġra' (Inupiaq) "aġra ... ash; 'Aġra ikniġmiñ piraqtuq sut ikipmagich.' Ashes are left after something burns." https://en.wiktionary.org/wiki/a%C4%A1ra; IPA: Regular orthography as the row uses it (ġ = ʁ, r = ʐ: niġiruq /niʁiʐuq)
+    gn: ["tanimbu", "taniˈmbu"],  // IDS Guaraní 1-840 'ashes' "1-840 | Guaraní | taniᵐbu (Phonemic)" https://ids.clld.org/parameters/1-840; IPA: IDS phonemic + default final stress as in row (karu /kaˈɾu)
+    inh: ["йокъ", "joqʼ"],  // IDS Ingush 1-840 'ashes' "1-840 | Ingush | йокъ" https://ids.clld.org/parameters/1-840; IPA: regular Ingush Cyrillic
+    udi: ["жекъ", "ʒeqʼ"],  // IDS Udi 1-840 'ashes' "1-840 | Udi | жекъ" https://ids.clld.org/parameters/1-840; IPA: Udi Cyrillic (ж=/ʒ/,
+    mic: ["wisgipg", "wiskipk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "wisgipg Translation: Stove ashes ... Meanings: stove ashes fire ash ... Pronunciation Guide: wis·kipk" https://mikmaqonline.org/entries/w/wisgipg/wisgipg.html; IPA: Pronunciation guide wis·kipk
+    chy: ["páaʼe", "páːʔe"],  // Cheyenne Dictionary (Chief Dull Knife College) "páa'e ni. ashes, powder. ... Etym: *penkwi" https://www.cheyennelanguage.org/dictionary/index-english.php; IPA: Row convention: a long-vowel sequence becomes ː (cf. véeʼėse /véːʔese/), ʼ=ʔ
+    jup: ["teg hɔ́w", "teɡ hɔ́w"],  // WOLD Hup vocabulary "'the ash': teg hɔ́w [t e g + h ɔ́ w]" https://wold.clld.org/; IPA: WOLD segments, two-word form like the row's fire teg hɔ̃́
+    bar: ["Åschn", "ˈɒʃn̩"],  // English Wiktionary, Bavarian entry Åschn "IPA /ˈɒʃn̩/ ... Åschn m, pl. Åschn: ash; ashes" https://en.wiktionary.org/wiki/Åschn; IPA: Source phonemic IPA
+    pal: ["𐭠𐭲𐭥𐭫𐭩𐭮𐭲𐭫", "aːdurestar"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. ādurestar "ādurestar [ʾtwrystl] ashes. ~ēn [-ykn'] ashen. (English index: 'ashes ādurestar')"; IPA: MacKenzie transcription ādurestar; row's MacKenzie-based IPA (ā→aː); surface = MacKenzie spelling ʾtwrystl in Inscriptional Pahlavi letters as row does (r/l→𐭫, cf. star 𐭮𐭲𐭠𐭫𐭪)
+    qwc: ["uchpa", "utʃpa"],  // González Holguín, Vocabulario de la lengua general de todo el Perú llamada lengua Qquichua (1608) "Vchpa. Ceniza. / Vchpacapa. Encenizado. / Vchpayani. Yrse haziendo, o hazerse ceniza. (Spanish part: 'Ceniciento. Vchpacapa')"; IPA: Holguín Vchpa normalized as row does (ch → tʃ, cf. row qucha qutʃa)
+    hsn_hy: ["灰", "fei˦˦˥"],  // MCPDict 衡陽 "MCPDict 衡陽: 灰 fei˦˦˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading; row 陰平 ˦˦˥ matches (冰 pin˦˦˥)
+    zh_km: ["灰", "xuəe˦˦"],  // MCPDict 昆明 "MCPDict 昆明: 灰 xuəe˦˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    cjy_xz: ["灰", "xuei˧˩˧"],  // MCPDict 忻州 "MCPDict 忻州: 灰 xuei˧˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    cjy_lv: ["灰", "xuɐɪ˨˦"],  // MCPDict 離石 "MCPDict 離石: 灰 xuɐɪ˨˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    hsn_yz: ["灰", "xueɪ˧˧"],  // MCPDict 冷水灘 "MCPDict 冷水灘: 灰 xueɪ˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_kf: ["灰", "xuei˨˦"],  // MCPDict 開封 "MCPDict 開封: 灰 xuei˨˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
   }
 };

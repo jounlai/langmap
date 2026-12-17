@@ -380,6 +380,12 @@ WORDS.fart = {
     ja_chu: "pi",
     maw: "plain",
     saq: "plain",
+    mak: "qetut",
+    stq: "plain",
+    crk: "plain",
+    h_tagalog: "qetut",
+    ko_bus: "plain",
+    ko_jl: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -708,5 +714,11 @@ WORDS.fart = {
     ja_chu: ["屁", "ɸe"],  // 精選版 日本国語大辞典 (kotobank), s.v. 屁; 字通 古辞書の訓 "〘名詞〙腸内の…ガス。おなら。[初出の実例]「屁 出気也 戸」(新撰字鏡 898‐901頃); 〔名義抄〕屁 ヘヒル・ヘ" https://kotobank.jp/word/%E5%B1%81-607561; IPA: row style h- = ɸ (火 /ɸi/, 母 /ɸaɸa/)
     maw: ["binfaasim", "binfaːsim"],  // Mampruli Dictionary (GILLBT/SIL, Webonary) "binfaasim n an emission of anal wind, fart" https://www.webonary.work/mampruli/?s=fart&search=Search; IPA: regular orthography; a double vowel is long, as in the row (baaga /baːɡa/)
     saq: ["nchikati", "ntʃikati"],  // Samburu Dictionary (SIL, Webonary) "nchikati n-cɪkáti ... n. f. flatulence, fart" https://www.webonary.work/samburu/?s=fart&search=Search; IPA: dictionary IPA n-cɪkáti in the row's plain style (ch=tʃ as in nchan /ntʃan/; no ATR or tone)
+    mak: ["attuʼ", "ˈatːuʔ"],  // English Wiktionary (via kaikki.org Makasar dump), entry attuʼ "attuʼ noun /ˈatːuʔ/ — fart; flatulence" https://kaikki.org/dictionary/Makasar/; IPA: Wiktionary pronunciation /ˈatːuʔ/
+    stq: ["Wíend", "viːnd"],  // English Wiktionary (via kaikki.org Saterland Frisian dump), entry Wíend "Wíend noun /viːnd/ — fart" https://kaikki.org/dictionary/Saterland%20Frisian/; IPA: Wiktionary pronunciation /viːnd/
+    crk: ["ᐻᑭᑐᐏᐣ", "pweːkitowin"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words) "pwêkitowin ᐻᑭᑐᐏᐣ NI-1 — fart, farting, flatulence, intestinal gas" https://itwewina.altlab.app/search?q=pwêkitowin; IPA: regular SRO reading
+    h_tagalog: ["ᜂᜆᜓᜆ᜔", "uˈtot"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Otot "Otot. pc. Pedo, Peer, Vm. 1, Omotot peerse." https://archive.org/details/vocabulariodelal00noce; IPA: Noceda pc. (final stress); en.wiktionary tl-pr 'utót'; row writes /u/ and no initial glottal (ulan, apuj)
+    ko_bus: ["방구", "paŋɡu"],  // 우리말샘 (opendict.korean.go.kr) 방구 「002」 "‘방귀’의 방언(강원, 경기, 경남, 전남, 충청, 평안)." https://opendict.korean.go.kr/search/searchResult?query=방구; IPA: Regular Hangul reading in the row's style (intervocalic ㄱ→ɡ as in 해바라기 hɛbaɾaɡi); Busan is in 경남
+    ko_jl: ["방구", "paŋɡu"],  // 우리말샘 방구 「002」 "‘방귀’의 방언(강원, 경기, 경남, 전남, 충청, 평안)." https://opendict.korean.go.kr/search/searchResult?query=방구; IPA: Regular Hangul reading in the row's style (냉갈 nɛŋɡal); 전남 is Jeolla
   },
 };

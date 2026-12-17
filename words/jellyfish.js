@@ -341,6 +341,9 @@ WORDS.jellyfish = {
     es_gt: "medusa",
     ur: "jelly",
     kaw: "plain",
+    ko_hg: "unknown",
+    ko_em: "unknown",
+    ar_tn: "other",
   },
   routes: {
     medusa: {"color":"#7c3aed","emoji":"🐍","en":"named after Medusa","ja":"メドゥーサにちなむ","ko":"메두사에서","zh":"源自美杜莎","yue":"源自美杜莎","vi":"theo tên Medusa","th":"ตั้งตามเมดูซา","id":"dari nama Medusa","hi":"मेडूसा के नाम पर","de":"nach Medusa","fr":"d'après Méduse","it":"da Medusa","es":"por Medusa","pt":"por Medusa","ru":"по имени Медузы","uk":"за ім'ям Медузи","ar":"على اسم ميدوسا","he":"על שם מדוזה","sw":"kwa jina la Medusa"},
@@ -635,5 +638,8 @@ WORDS.jellyfish = {
     es_gt: ["medusa", "meˈðusa"],  // en.Wiktionary medusa 'jellyfish' /meˈdusa/ [meˈð̞u.sa], from Medusa, no regional label; the 'jellyfish' translation table tags aguamala, aguaviva and malagua for other countries but not this one, and the Diccionario de americanismos records no jellyfish word for it
     ur: ["جیلیفش", "dʒeːliːfɪʃ"],  // Wiktionary jellyfish trans جیلِیفِش, borrowed from English jellyfish (as Bengali জেলিফিশ). IPA from spelling
     kaw: ["ꦈꦮꦸꦂꦈꦮꦸꦂ", "uwuruwur"],  // English Wiktionary, Old Javanese uwur-uwur (via kaikki.org Old Javanese extract) "uwur-uwur noun :: jellyfish" https://en.wiktionary.org/wiki/uwur-uwur; IPA: No IPA in the source. Read from the transparent Old Javanese romanization, as the row does (ibu /ibu with independent vowel ꦆ). Independent ꦈ for the first u, layar ꦂ for final r. Compare Modern Javanese/Indonesian ubur-ubur
+    ko_hg: ["해피", "hɛpʰi"],  // 우리말샘, 뜻풀이 search '해파리의 방언' "해피 「001」 ‘해파리’의 방언 (경남, 함남)." https://opendict.korean.go.kr/search/searchResult?query=%ED%95%B4%ED%8C%8C%EB%A6%AC%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading: ㅐ = ɛ (row: 해 hɛ), ㅍ = pʰ (row: 피 pʰi). The only form tagged for Hamgyong
+    ko_em: ["ᄒᆡ파리", "hɛpʰaɾi"],  // 우리말어휘역사사전, entry 해파리 "해파리는 19세기부터 ᄒᆡ파리로 나타난다 … ᄒᆡ파리 [海蠅]. ≪1880 한불자전 85≫; ≪1897 한영자전 PART1: 129≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=16856&searchWord=%ed%95%b4%ed%8c%8c%eb%a6%ac; IPA: Row style: ㆎ = ɛ (ᄇᆡ암 pɛam), ㅍ = pʰ; flap ɾ as in the Korean rows. Attested only from 1880, at the end of the Early Modern period
+    ar_tn: ["حريقة", "ħʊrˈriːqa"],  // en.wiktionary حريقة (Tunisian Arabic, via kaikki.org Tunisian Arabic dump) "حُرِّيقَة (ḥorrīqa) f, [ħʊr.ˈriː.qɐ], pl. حُرِّيقَات — nettle (Urtica dioica) | any stinger jellyfish" https://en.wiktionary.org/wiki/حريقة; IPA: Wiktionary phonetic IPA [ħʊr.ˈriː.qɐ], syllable dot removed, final ɐ written a as in the row's حوتة ˈħuːta; row marks stress
   },
 };

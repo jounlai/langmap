@@ -733,6 +733,13 @@ WORDS.maize = {
     wuu_hz: "other",
     myp: "plain",
     shy: "plain",
+    yue_nn: "grain",
+    yue_dg: "grain",
+    zh_jiao: "grain",
+    zh_hf: "grain",
+    cjy_xz: "grain",
+    nan_qz: "grain",
+    nan_ph: "grain",
   },
   routes: {
     mahiz: {"color":"#eab308","emoji":"🌽","en":"from Taíno mahiz (maíz, Mais, maïs)","ja":"タイノ語 mahiz から（maíz, Mais, maïs）","ko":"타이노어 mahiz에서 (maíz, Mais, maïs)","zh":"源自泰诺语 mahiz（maíz, Mais, maïs）","yue":"源自泰諾語 mahiz（maíz, Mais, maïs）","vi":"từ tiếng Taíno mahiz (maíz, Mais, maïs)","th":"จากภาษาไตโน mahiz (maíz, Mais, maïs)","id":"dari bahasa Taíno mahiz (maíz, Mais, maïs)","hi":"ताइनो mahiz से (maíz, Mais, maïs)","de":"aus Taíno mahiz (maíz, Mais, maïs)","fr":"du taïno mahiz (maíz, Mais, maïs)","it":"dal taíno mahiz (maíz, Mais, maïs)","es":"del taíno mahiz (maíz, Mais, maïs)","pt":"do taíno mahiz (maíz, Mais, maïs)","ru":"из таино mahiz (maíz, Mais, maïs)","uk":"з таїно mahiz (maíz, Mais, maïs)","ar":"من mahiz في لغة التاينو (maíz, Mais, maïs)","he":"מ-mahiz בטאינו (maíz, Mais, maïs)","sw":"kutoka Kitaino mahiz (maíz, Mais, maïs)"},
@@ -1441,5 +1448,12 @@ WORDS.maize = {
     wuu_hz: ["六谷", "loʔ˨ koʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Hangzhou) + 穀 zh-pron (Hangzhou) "["Hangzhou"] = { "六穀", "玉粟", "玉米" }; 穀 Sinological IPA (Hangzhou) /koʔ⁵⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: 六 loʔ˨ is the row's own (礼拜六); 穀 from Hangzhou /koʔ⁵⁵/, written koʔ˥ as the row writes 国 koʔ˥
     myp: ["tihoahai", "tihoahai"],  // Everett 1983, vocabulary appendix (PLANTAS); also fr.wiktionary tihoahai "milho tihoahai (fr.wikt: tihoahai — Maïs.)"; IPA: row orthography rule (surface=ipa when no x/g)
     shy: ["lmesṭura", "lməstˤura"],  // French Wiktionary (kaikki fr dump), entry lmesṭura (chaoui) "lmesṭura (nom) — Maïs." https://fr.wiktionary.org/wiki/lmesṭura; IPA: row orthography rule e=ə, ṭ=tˤ (tiṭ→titˤ)
+    yue_nn: ["玉米", "jy˨˨ mɐi˨˦"],  // Wiktionary dial-syn 玉米 (Nanning: 玉米, 包粟); MCPDict 南寧 glosses "Nanning | 玉米 , 包粟; MCPDict 南寧 玉 jy6(22) (語)玉米; 米 mɐi5(24) 大米" https://en.wiktionary.org/wiki/玉米; IPA: MCPDict Nanning gives the colloquial reading of 玉 for this exact word; row 老 lu˨˦ uses the same yangshang value
+    yue_dg: ["包粟", "pau˨˧ ʃok˥"],  // Wiktionary dial-syn 玉米 (Dongguan: 包粟, 粟米); readings MCPDict 東莞 "Dongguan | 包粟 , 粟米; MCPDict 東莞 包 pau1(23), 粟 ʃok7(5)" https://en.wiktionary.org/wiki/玉米; IPA: MCPDict Dongguan; yinping ˨˧ as in the row's 烟 jin˨˧
+    zh_jiao: ["玉米", "y˦˨ mi˥˥"],  // Wiktionary dial-syn 玉米 (Qingdao: 玉米, 包米兒, 包米); readings MCPDict 青島 "Qingdao | 玉米 , 包米兒 , 包米; MCPDict 青島 玉 y2(42), 米 mi3(55)" https://en.wiktionary.org/wiki/玉米; IPA: MCPDict Qingdao readings
+    zh_hf: ["玉米", "jy˥˩ mɿ˨˦"],  // Wiktionary dial-syn 玉米 (Hefei: 玉米, 六穀); readings MCPDict 合肥 "Hefei | 玉米 , 六穀; MCPDict 合肥 玉 jy5(51) 舒化丨主城; 米 mɿ3(24)" https://en.wiktionary.org/wiki/玉米; IPA: MCPDict Hefei main-city reading of 玉; row 水 ʂuɪ˨˦ same shang value
+    cjy_xz: ["玉茭子", "y˥˨ tɕiɔ˧˩˧ tsɿ˧˩˧"],  // Wiktionary dial-syn 玉米 (Xinzhou: 玉茭子); readings MCPDict 忻州 "Xinzhou | 玉茭子; MCPDict 忻州 玉 y5(52), 茭 tɕiɔ1(313), 子 tsɿ1(313)" https://en.wiktionary.org/wiki/玉米; IPA: MCPDict Xinzhou; 子 written tsɿ˧˩˧ as in the row's 鼻子/辣角子
+    nan_qz: ["番大麦", "huan˧˧ tua˦˩ beʔ˨˦"],  // Wiktionary 番大麥 (Quanzhou Hokkien 'corn; maize') "Sinological IPA (Quanzhou, Jinjiang): /huan³³ tua⁴¹⁻²² beʔ²⁴/ — (Quanzhou Hokkien) corn; maize" https://en.wiktionary.org/wiki/番大麥; IPA: Wiktionary Quanzhou IPA, citation tones (41 not sandhi 22) as in the row's 地动 tue˦˩
+    nan_ph: ["番大麥", "huan˧˧ tua˦˩ beʔ˨˦"],  // Wiktionary dial-syn 玉米 (Manila (Hokkien): 玉米, 番大麥); pronunciation Wiktionary 番大麥 "Manila (Hokkien) | 玉米 , 番大麥; IPA (Quanzhou, Jinjiang) /huan³³ tua⁴¹⁻²² beʔ²⁴/" https://en.wiktionary.org/wiki/番大麥; IPA: Wiktionary gives the IPA under Quanzhou/Jinjiang only. The row follows the Quanzhou/Jinjiang/Philippines tone set (水 tsui˥˥˦ = Wiktionary Philippines 554), so this needs a verifier's call
   },
 };

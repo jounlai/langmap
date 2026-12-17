@@ -634,6 +634,17 @@ WORDS.grass = {
     bbl: "plain",
     blc: "plain",
     shi: "plain",
+    nci: "plain",
+    krl: "plain",
+    rup: "herba",
+    pot: "plain",
+    akk: "plain",
+    sux: "plain",
+    rom: "plain",
+    rif: "plain",
+    egl: "herba",
+    tly: "plain",
+    ar_tn: "plain",
   },
   family2: {
     pt: "plain",
@@ -1238,5 +1249,16 @@ WORDS.grass = {
     bbl: ["ბუც", "buts"],  // English Wiktionary, Bats entry ბუც "ბუც (buc), class j, noun: grass. /ˈbut͡s/" https://en.wiktionary.org/wiki/%E1%83%91%E1%83%A3%E1%83%AA; IPA: Wiktionary IPA /ˈbut͡s/ (the row marks no stress)
     blc: ["slaws", "slaws"],  // English Wiktionary, Nuxalk entry slaws "slaws (Nuxalk) noun: grass. /slaws/" https://en.wiktionary.org/wiki/slaws; IPA: Wiktionary IPA
     shi: ["ⵜⵓⴳⴰ", "tuɡa"],  // English Wiktionary, Tashelhit entry tuga "tuga noun: grass (Arabic script توڭا). /tuɡa/" https://en.wiktionary.org/wiki/tuga; IPA: Wiktionary IPA; written in Neo-Tifinagh
+    nci: ["xihuitl", "ˈʃiwitɬ"],  // en.Wiktionary 'xihuitl' (Classical Nahuatl), citing Molina 1555 and Karttunen 1983 p.324 "Etymology 2: Noun — # grass # turquoise; Pronunciation (etymologies 1 and 2): /ʃiwitɬ/" https://en.wiktionary.org/wiki/xihuitl; IPA: Wiktionary IPA /ʃiwitɬ/ (short i, distinct from xīhuitl 'comet'); penultimate stress added in row style (cf. nāntli /ˈnaːntɬi/)
+    krl: ["heinä", "ˈheinʲæ"],  // en.Wiktionary 'heinä' (Karelian section) "Karelian: IPA /ˈhei̯nʲæ/ — # hay # grass" https://en.wiktionary.org/wiki/heinä; IPA: Wiktionary Karelian IPA (diphthong mark dropped, row style /ˈvesʲi/)
+    rup: ["earbã", "ˈe̯arbə"],  // en.Wiktionary 'earbã' (Aromanian), alt. iarbã "Aromanian noun earbã f, plural erghi, definite earba — # grass" https://en.wiktionary.org/wiki/earbã; IPA: Aromanian spelling ea = /ja/, ã = /ə/ (row style apã /ˈapə/) [verifier: The word is confirmed (feminine, plural erghi, 'grass'). The row writes the spelling ea as /e̯a/ (beari ˈbe̯ari), not /ja/, so the IPA is aligned to that.]
+    pot: ["mishkos", "miʃkos"],  // English Wiktionary Potawatomi entry mishkos (kaikki.org extract) "mishkos (noun, inanimate): grass; IPA /miʃ.kos/; cognate to Ojibwe mashkosiw" https://en.wiktionary.org/wiki/mishkos; IPA: Phonemic IPA from the source, with syllable dots dropped to match the row (shkodé /ʃkode/)
+    akk: ["𒌑", "ʃammu"],  // English Wiktionary Akkadian šammum (kaikki.org), plus the Sumerian entry 𒌑 u₂ 'plant, grass' "šammum (noun, m): plant, grass; IPA /ˈʃam.mum/" https://en.wiktionary.org/wiki/%C5%A1ammum; IPA: Source IPA with mimation dropped, matching the row. Written with the logogram Ú (𒌑, Unicode U2), as the row writes 'bread' with the logogram NINDA. The Akkadian entry itself has no cuneiform spelling.
+    sux: ["𒌑", "u"],  // English Wiktionary Sumerian entry 𒌑 (kaikki.org Sumerian extract) "𒌑 (noun): plant, grass — u₂" https://en.wiktionary.org/wiki/%F0%92%8C%91; IPA: Reading u₂ with the index number dropped
+    rom: ["ćar", "tʃar"],  // English Wiktionary Romani entry ćar (kaikki.org Romani extract) "ćar (noun, f): grass; inherited from Sanskrit *चारि (*cāri)" https://en.wiktionary.org/wiki/%C4%87ar; IPA: Row orthography: ć is /tʃ/ (row ćući /tʃutʃi/)
+    rif: ["ⴰⵔⵔⴱⵉⵄ", "arβɪʕ"],  // English Wiktionary Tarifit entry arrbiɛ (kaikki.org Tarifit extract) "arrbiɛ (noun, m, no plural): grass; vegetation, flora; spring (season); [ar.βɪʕ]; borrowed from Moroccan Arabic ربيع" https://en.wiktionary.org/wiki/arrbi%C9%9B; IPA: Source phonetic IPA without dots. Tifinagh written letter for letter (ɛ is ⵄ).
+    egl: ["êrba", "ˈeːrba"],  // English Wiktionary Emilian entry êrba (kaikki.org Emilian extract) "êrba f (plural êrb), Bologna: grass; herb; /ˈeːrba/" https://en.wiktionary.org/wiki/%C3%AArba; IPA: Source IPA. The row is Bolognese (âcua /ˈaːkwa/), and the source tags this form Bologna.
+    tly: ["aləf", "aləf"],  // English Wiktionary Talysh entry aləf (kaikki.org Talysh extract) "aləf (noun): grass" https://en.wiktionary.org/wiki/al%C9%99f; IPA: Row Latin-script reading: ə is /ə/, read letter for letter (row pərəndə /pəɾəndə/)
+    ar_tn: ["حشيش", "ħʃiːʃ"],  // Derja Ninja (Tunisian Arabic dictionary), search 'grass' "grass — حْشِيشْ 7chiych: 'I'm going to feed some grass to the sheep'; 'The garden is full of grass' الجنينة ولات معبية بالحشيش" https://derja.ninja/search?search=grass&script=english; IPA: Vowelled spelling حْشِيشْ (sukun on the first consonant) and transliteration 7chiych: 7 = ħ, ch = ʃ, iy = iː
   }
 };

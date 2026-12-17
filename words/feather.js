@@ -583,6 +583,17 @@ WORDS.feather = {
     esu: "plain",
     myp: "plain",
     iu: "plain",
+    hbo: "plain",
+    gez: "plain",
+    jup: "plain",
+    mic: "plain",
+    ho: "plain",
+    ofs: "peth",
+    pdt: "peth",
+    qwc: "plain",
+    pal: "pornom",
+    txg: "mul",
+    emy: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1138,5 +1149,16 @@ WORDS.feather = {
     esu: ["melquq", "məlquq"],  // French Wiktionary (via kaikki fr dump), entry melquq (yupik central) "melquq [ˈməɬ.qʊq] — Plume." https://fr.wiktionary.org/wiki/melquq; IPA: source IPA [ˈməɬ.qʊq], normalised to row's phonemic style (row keeps single l as l: teggalquq→təxalquq)
     myp: ["xisitaí", "ʔisitaí"],  // Everett 1983, vocabulary appendix (PARTES DO CORPO); also fr.wiktionary xisitaí "pena xisitaí (fr.wikt: xisitaí — Plume.)"; IPA: row orthography rule x=ʔ
     iu: ["ᓱᓗᒃ", "suluk"],  // French Wiktionary, entry suluk (inuktitut) and translation table of plume "suluk \suluk\ — Plume. (plume: {{trad-|iu|ᓱᓗᒃ|R=suluk}})" https://fr.wiktionary.org/wiki/suluk; IPA: source IPA
+    hbo: ["נוצה", "noːˈsˤɔː"],  // Brown-Driver-Briggs / Strong's H5133 via BibleHub "נוֺצה noun feminine plumage — of eagle Ezekiel 17:3 ... of ostrich נֹצָה Job 39:13; KJV: feather(-s)" https://biblehub.com/hebrew/5133.htm; IPA: Tiberian reading in the row's style (cf. egg בֵּיצָה beːˈsˤɔː)
+    gez: ["ጸጕር", "sˤaɡʷr"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. ṣagʷr; English index 'feathers ṣagʷr' "ṣagʷr ... 'hair, fur, feathers, fleece, fiber (of palm)'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: same word as row's hair ጸጕር /sˤaɡʷr/ (brief: one word for hair/feather counts)
+    jup: ["hũtǽ̃h pã́t", "hũtǽ̃h pã́t"],  // WOLD, Hup (Epps), meaning 4-393 'the feather' "hũtæ̃´h pã´t — segments h ũ t æ̃´ h + p ã´ t — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; tone accent placed on vowel as in row (pã́ç, hɔ̃́)
+    mic: ["piʼgun", "biːɡun"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry pi'gun "pi'gun — noun animate — pronunciation guide bii·gun — 'feather'" https://mikmaqonline.org/entries/p/pi'gun/pi'gun.html; IPA: dictionary pronunciation guide bii·gun; apostrophe = length as in row (gijuʼ /ɡidʒuː/)
+    ho: ["manu huina", "manu huina"],  // A Dictionary of Police Motu (1961) "feather, manu huina" https://archive.org/details/police-motu; IPA: phonemic orthography; the dictionary's own entry for feather (lit. bird hair)
+    ofs: ["fethere", "ˈfeðere"],  // Köbler, Altfriesisches Wörterbuch (online), s.v. fethere "fethere 1 und häufiger, afries., F.: nhd. Feder; ne. feather (N.); G.: lat. penna ... as. fethera*, ahd. fedara" https://koeblergerhard.de/afries/afries_f.html; IPA: Old Frisian orthography; medial th voiced [ð] (row likewise writes allophonic ɣ in fugel /ˈfuɣel/), initial stress
+    pdt: ["Fada", "ˈfada"],  // en.wiktionary Fada (Plautdietsch), Etymology 2 "Fada f (pl. Fadren) — 1. feather 2. spring (metal coil); from Middle Low German vēdere" https://en.wiktionary.org/wiki/Fada; IPA: regular Plautdietsch orthography as in row (Wota /ˈvɔta/, Mutta /ˈmʊta/)
+    qwc: ["phuru", "pʰuɾu"],  // González Holguín 1608 ""Pluma de aue la menuda, Ppuru"; "Ppuru. Plumas del aue menudas"" https://archive.org/details/vocabulariodelal01gonz; IPA: Modern normalised phuru (the modern qu row has phuru ˈpʰuɾu); ph = pʰ, r = ɾ per row (cf. phuyu pʰuju)
+    pal: ["𐭯𐭫", "parr"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) ""parr [pl | M pr, N ~] feather, wing."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription (geminate as in row purr 𐭯𐭥𐭫); spelling pl
+    txg: ["𗁲", "mej˧˥"],  // Wiktionary Tangut entry 𗁲 (via kaikki.org dump) "𗁲 character: "hair; feather"; derived terms read *mej² (e.g. 𗁲𗜭 *mej² dạ¹); from Proto-Sino-Tibetan *r-murl" https://kaikki.org/dictionary/Tangut/; IPA: Reconstruction *mej², with tone 2 written ˧˥ as in the row (water 𗋽 zjɨr˧˥, good new˧˥). Polysemy with hair (the hair cell is empty)
+    emy: ["pach", "patʃ"],  // Boot 2009, Classic Maya–English Vocabulary ""pach n. skin, hide; feathers » pa-chi > pach 'skin, hide; feathers'"" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transcription, ch = tʃ as in row (chum tʃum). Polysemy with skin
   }
 };

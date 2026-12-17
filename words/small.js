@@ -622,6 +622,20 @@ WORDS.small = {
     uby: "plain",
     fax: "plain",
     syl: "plain",
+    lij: "plain",
+    udi: "plain",
+    pis: "smal",
+    bi: "smal",
+    bar: "klaini",
+    frr: "lutil",
+    akk: "plain",
+    rif: "plain",
+    egy: "plain",
+    h_tagalog: "plain",
+    ko_bus: "cyak",
+    ko_jl: "cyak",
+    it_dan: "plain",
+    ja_kanbun: "tipisasi",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1216,5 +1230,19 @@ WORDS.small = {
     uby: ["tsatsa", "tsʰatsʰa"],  // English Wiktionary, Ubykh lemma цаца (caca) "цаца (caca) adj — small, little; [tsʰatsʰa]" https://en.wiktionary.org/wiki/%D1%86%D0%B0%D1%86%D0%B0; IPA: Wiktionary IPA; row surfaces omit aspiration and write ts (fish psa /pʰsa, name pʼtsʼa)
     fax: ["pequenu", "peˈkenu"],  // English Wiktionary, Fala lemma pequenu "pequenu adj — small; little; /peˈkenu/" https://en.wiktionary.org/wiki/pequenu; IPA: Wiktionary IPA
     syl: ["হুরু", "huɾu"],  // English Wiktionary, Sylheti lemma ꠢꠥꠞꠥ (huru) "ꠢꠥꠞꠥ (huru) adj — small; little; /ɦuɾu/" https://en.wiktionary.org/wiki/%EA%A0%A2%EA%A0%A5%EA%A0%9E%EA%A0%A5; IPA: Wiktionary IPA; row writes ɦ as h (হাফ /haf)
+    lij: ["picìn", "piˈtʃiŋ"],  // en.wiktionary picìn (Ligurian): IPA /piˈt͡ʃiŋ/, 'small; little' "picìn: small; little — picìnn-a: feminine singular of picìn" https://kaikki.org/dictionary/Ligurian/pos-adj/pic%C3%ACn--p%C3%ACnn-e.html; IPA: Row's Genoese spelling rules: c before i → tʃ, final n → ŋ, grave accent marks stress (Cìnn-a /ˈtʃiŋa/, pìn /piŋ/) [verifier: The kaikki page gives no IPA, but the Wiktionary entry states /piˈt͡ʃiŋ/, so the source is changed to that entry. The surface and IPA stay as drafted.]
+    udi: ["пӏатӏар", "pʼatʼar"],  // en.wiktionary Udi entry пӏатӏар citing Gukasjan & Vorošil 1974 Udi–Azerbaijani–Russian Dictionary p.192; small translation table "пӏатӏар (ṗaṭar) — Adjective: little, small. Borrowed from Armenian պատառ" IPA: Transliteration ṗaṭar with Caucasian Cyrillic ӏ = ejective, as in the row's neighbours (цӏа /tsʼa/)
+    pis: ["smol", "smol"],  // Jourdan 2002, Pijin trilingual cultural dictionary (PL 526) "smol Variant: simol. stat. From: Eng. small. 1) small, little; petit." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: row convention IPA = spelling
+    bi: ["smol", "smol"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "small | smol | adjective" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row convention IPA = spelling
+    bar: ["kloa", "ɡlɔɐ"],  // English Wiktionary, Bavarian 'kloa' (IPA /ˈɡ̥lɔɐ̯/, West Central) "IPA /ˈɡ̥lɔɐ̯/ ... small, little, tiny, wee" https://en.wiktionary.org/wiki/kloa; IPA: Wiktionary IPA; devoicing ring and non-syllabic mark dropped to match row style (Feia /fɔɪɐ, dringa /ˈdriŋɐ) [verifier: Word and IPA confirmed (small, little, tiny). The row leaves stress unmarked on monosyllables (guad /ɡuɐd, zwoa /tsvoɐ), so the stress mark is dropped; the devo]
+    frr: ["latj", "latʲ"],  // English Wiktionary, North Frisian 'latj' (Mooring) "IPA [latʲ] (Mooring) ... (Mooring) small, little" https://en.wiktionary.org/wiki/latj; IPA: Wiktionary Mooring IPA; row is Mooring (wååder, stiinj)
+    akk: ["𒌉", "sˤeχru"],  // English Wiktionary, Akkadian 'ṣeḫrum' and logogram 𒌉 (TUR) "ṣeḫrum: verbal adjective of ṣeḫērum: small, little; young ... 𒌉 TUR sumerogram of ṣeḫrum 'small, young' (Hammurabi: TUR u₃ GAL, ṣeḫer u rabi)" https://en.wiktionary.org/wiki/ṣeḫrum; IPA: row already writes ṣ = sˤ, ḫ = χ (child 𒌉 /sˤeχru)
+    rif: ["ⴰⵎⴻⵥⵥⵢⴰⵏ", "aməzˤːjan"],  // English Wiktionary, Tarifit 'ameẓẓyan' "ameẓẓyan adjective, f tameẓẓyant, pl imeẓẓyanen # small, little # young" https://en.wiktionary.org/wiki/ameẓẓyan; IPA: Tarifit Latin orthography (ẓ = zˤ, e = ə) transliterated to Tifinagh per row convention
+    egy: ["𓈖𓆓𓋴𓅪", "nedʒes"],  // en.wiktionary nḏs (Egyptian), citing Erman & Grapow Wb 2, 384.8–385.13; Faulkner 1962 p.145 "nḏs — verb: to be small/little; adjective: small, feeble. Egyptological pronunciation 'nedjes' /nɛd͡ʒɛs/" https://en.wiktionary.org/wiki/nḏs; IPA: Egyptological convention nedjes, in the row's style (sedʒet)
+    h_tagalog: ["ᜋᜓᜈ᜔ᜆᜒ", "munˈtiʔ"],  // Noceda & Sanlúcar 1754, Vocabulario de la lengua tagala, Spanish–Tagalog part (archive.org vocabulariodelal00noce) "Chico. Munti pc." https://archive.org/details/vocabulariodelal00noce; IPA: 'pc.' = final stress. Final glottal stop from modern muntî /munˈtiʔ/ (Wiktionary), in the row style (ɡadˈjaʔ)
+    ko_bus: ["짝다", "t͈ɕak̚t͈a"],  // 우리말샘, 뜻풀이 search '작다의 방언' "짝다 「003」 ‘작다’의 방언 (강원, 경상, 전라, 충청, 중국 길림성)." https://opendict.korean.go.kr/search/searchResult?query=%EC%9E%91%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Same form and IPA as the sibling ko_yb cell 짝다 t͈ɕak̚t͈a
+    ko_jl: ["짝다", "t͈ɕak̚t͈a"],  // 우리말샘, 뜻풀이 search '작다의 방언' "짝다 「003」 ‘작다’의 방언 (강원, 경상, 전라, 충청, 중국 길림성). [also 쩍다 (강원, 경북, 전라, 충청); 쯕다 (전라, 충남)]" https://opendict.korean.go.kr/search/searchResult?query=%EC%9E%91%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Same form and IPA as the ko_yb sibling 짝다 t͈ɕak̚t͈a. 쩍다 and 쯕다 are sound variants also tagged 전라
+    it_dan: ["picciolo", "ˈpittʃolo"],  // Dante, Divina Commedia (Gutenberg #1000: picciol, picciola) + en.wiktionary picciolo (adj., archaic/literary 'small', pìcciolo) "Inf. XIV: "fuor de la selva un picciol fiumicello,"; Inf. XXVI: "picciola da la qual non fui diserto."" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian spelling: cci = ttʃ (row: uccello utˈtʃɛllo); full form picciolo from the attested picciol/picciola [verifier: In the Commedia only picciol and picciola occur (lines 2694, 5055 and others); the full form picciolo does not. That form is confirmed by en.wiktionary picciolo]
+    ja_kanbun: ["小さし", "tɕiːsaɕi"],  // 普及版 字通 (kotobank) 「小」 古辞書の訓: 〔名義抄〕小 スクナシ・マレナリ・スコシキ・ヲサナシ・チヒサシ "小 [字訓] ちいさい・すこし; デジタル大辞泉: ［訓］ちいさい こ お さ" https://kotobank.jp/word/小; IPA: The kun ちいさい in the row's classical -し adjective form (良し joɕi, 重し omoɕi; ja_heian sibling 小さし), modern pronunciation tɕ/ɕ (乳 tɕitɕi). Verifier: the -し form is derived from the row's convention, not quoted [verifier: The -し form is directly attested, not just derived: 字通 小 [古辞書の訓] 名義抄 小 … チヒサシ; 字鏡集 … チヒサシ. Surface and IPA are unchanged; I replaced the source with the direct ]
   }
 };

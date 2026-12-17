@@ -764,6 +764,23 @@ WORDS.woman = {
     uby: "plain",
     ik: "arnar",
     syl: "plain",
+    acw: "plain",
+    sco: "wifmann",
+    alt: "xatun",
+    lzz: "plain",
+    gez: "plain",
+    gcr: "femina",
+    rif: "plain",
+    car: "plain",
+    jup: "plain",
+    pdt: "frawjon",
+    kjh: "plain",
+    kaa: "ayal",
+    qwc: "plain",
+    pal: "gwen",
+    ko_bus: "nu",
+    ja_kg: "plain",
+    ja_aom: "plain",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1500,5 +1517,22 @@ WORDS.woman = {
     uby: ["bzəlfəğa", "bzəlfəʁa"],  // English Wiktionary (kaikki.org Ubykh dump), 'бзылфыӷа' "бзылфыӷа (bzəlfəğa) [bzəlfəʁa] — woman; from West Circassian бзылъфыгъэ" IPA: Wiktionary IPA
     ik: ["aġnaq", "aʁnaq"],  // English Wiktionary (kaikki.org Inupiaq dump), 'aġnaq' "aġnaq (dual aġnak, plural aġnat) — woman; from Proto-Inuit *aʀnaq" https://en.wiktionary.org/wiki/aġnaq; IPA: regular Iñupiaq orthography as in row (ġ=ʁ: niġiruq /niʁiʐuq)
     syl: ["বেটি", "beʈi"],  // English Wiktionary, Sylheti 'ꠛꠦꠐꠤ' (beṭi) "ꠛꠦꠐꠤ (beṭi) /beʈi/ — woman; cognate with Hindi बेटी" https://en.wiktionary.org/wiki/ꠛꠦꠐꠤ; IPA: Wiktionary IPA; Syloti Nagri ꠛꠦꠐꠤ transliterated to the row's Bengali script
+    acw: ["حرمة", "ħurma"],  // en.wiktionary حرمة (Hijazi Arabic) "IPA /ˈħur.ma/ — # woman" https://en.wiktionary.org/wiki/حرمة; IPA: Wiktionary IPA (stress mark dropped; the row writes no stress)
+    sco: ["wumman", "ˈwʌmən"],  // Dictionaries of the Scots Language, SND s.v. WOMAN "wuman, -in, -on, wumman ... [sing. ′wʌmən, Fife + ′umən ...] Sing. Scots forms of English woman" https://dsl.ac.uk/entry/snd/woman; IPA: SND's own pronunciation [′wʌmən]
+    alt: ["кадын", "qaˈdɯn"],  // en.wiktionary кадын (Southern Altai) "Noun — # women, wife" IPA: regular orthography in the row's style (back-vowel к = q as in кыс /qɯs/, Кытай /qɯˈtaj/)
+    lzz: ["ოხორჯა", "oxordʒa"],  // English Wiktionary, Laz entry ოხორჯა (cites Chikobava for the etymology) "ოხორჯა (Latin spelling oxorca) (Vitse-Arkabi, Khopa-Batumi) 1. woman 2. wife" https://en.wiktionary.org/wiki/ოხორჯა; IPA: Georgian-script Laz spelling is phonemic (ხ=x, ჯ=dʒ), the same mapping the row uses
+    gez: ["ብእሲት", "bəʔəsiːt"],  // Dillmann, Lexicon Linguae Aethiopicae s.v. ብእሲት (Beta maṣāḥǝft) "ብእሲት f. ... 1) woman (adult female, married or unmarried) ... 2) wife (Gen. 2,22); plural አንስት" https://betamasaheft.eu/Dillmann/L0ed5f408cf4c4653b49476392f8967d9.pdf; IPA: Fidel read with the row's conventions (ə for 6th order, ʔ for እ); Leslau's transcription is bəʾəsit [verifier: The Dillmann page is behind a bot-verification wall. A web search excerpt of the same Dillmann lemma gives ብእሲት as a feminine noun used in the singular, with pl]
+    gcr: ["fanm", "fãm"],  // Wiktionnaire (fr), entry fanm, French Guianese Creole (gcr) section "== créole guyanais == fanm — Femme." https://fr.wiktionary.org/wiki/fanm; IPA: Regular creole orthography (an = ã), as in the row's manman /mãmã/; Haitian section of the same page gives fãm
+    rif: ["ⵜⴰⵎⵖⴰⵜ", "θamɣaˤːθ"],  // WOLD (World Loanword Database), Tarifiyt Berber vocabulary (Kossmann); Tifinagh spelling ⵜⴰⵎⵖⴰⵜ also in Wiktionnaire 'femme' translations (rif) "Tarifiyt Berber 'the woman': ŧamɣā’ŧ [θ a m ɣ aˤː θ] — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; Tifinagh spelling as in the row's phonetic-style spellings (ⵜⵎⵙⵙⵉ /θmesːi/)
+    car: ["wolyi", "wolɨi"],  // WOLD Kali'na vocabulary (Renault-Lescure) "'the woman': wolɨi [w o l ɨ i] — *wôrɨti (Gildea & Payne 2006)" https://wold.clld.org/; IPA: WOLD segments (spelled as WOLD writes it) [verifier: WOLD Kali'na: wolɨi 'the woman', segments w o l ɨ i. The car row always spells ɨ as y in the surface (pomyi /pomɨi/, wypy /wɨpɨ/, yryi), so the surface becomes ]
+    jup: ["tãʔáy", "tãʔáj"],  // WOLD Hup vocabulary "'the woman': tãʔáy [t ã ʔ á j]" https://wold.clld.org/; IPA: WOLD segments; y=j
+    pdt: ["Fru", "fruː"],  // English Wiktionary, Plautdietsch entry Fru "IPA /fruː/ (originally Molotschna), /fryː/ (Chortitza), /frʉ/ (modern) ... (Molotschna) woman" https://en.wiktionary.org/wiki/Fru; IPA: Source IPA (Molotschna)
+    kjh: ["ипчі", "ipˈtʃi"],  // Russian Wiktionary, Khakas entry ипчі; also Wiktionnaire 'femme' translations (kjh: "{{-kjh-}} Значение: женщина; жена" IPA: Regular Khakas orthography with final stress, as in the row's іӌе /iˈdʒe/
+    kaa: ["hayal", "haˈjal"],  // Russian Wiktionary, Karakalpak (kaa) entry hayal "{{-kaa-}} Значение: женщина" https://ru.wiktionary.org/wiki/hayal; IPA: Phonemic Karakalpak Latin with final stress, as in the row's ishiw /iˈʃiw/ and ana /aˈna/
+    qwc: ["warmi", "waɾmi"],  // González Holguín 1608 (archive.org OCR) "Huarmi. Muger chica, o grande, o manceba. ... Muger o hembra. Huarmi." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: same as row wife=warmi /waɾmi (one word for woman and wife)
+    pal: ["𐭦𐭭", "zan"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR); IE-CoR Middle Persian 'woman' "zan [NYŠE ...; zn' | = M, N ~] (pl. -ān, -īn) woman, wife. IE-CoR: zan /zan/ zn, ZP zn'" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription zan; IE-CoR phonemic /zan/; row uses the phonetic (non-heterogram) spelling
+    ko_bus: ["에자", "edʑa"],  // 우리말샘, 지역어(방언) entry 에자 "에자 「001」 「명사」 「방언」 ‘여자’의 방언(경남)." https://opendict.korean.go.kr/search/searchResult?query=에자; IPA: Regular hangul reading; standard ko 여자 /jʌdʑa/ → 에자 /edʑa/ (intervocalic ㅈ=dʑ)
+    ja_kg: ["おなご", "onaɡo"],  // JLect: Japonic Languages and Dialects Database, entry おなご【女子】 (Kagoshima) "Region(s): Kyushu (Kagoshima, Miyazaki: Morokata) おなご【女子】 onago Pronunciation: [onaɡo] Definition Noun Woman; girl. Used throughout Kagoshima (including Tanegashima, Kuroshima, Nakanojima, Takarajima)..." https://www.jlect.com/entry/1197/onago/; IPA: Source IPA [onaɡo]
+    ja_aom: ["おなご", "onaŋo"],  // JLect, entry おなご【女子】 (Aomori: Tsugaru) "Region(s): North (Aomori: Tsugaru) おなご【女子】 onago Pronunciation: [onaŋo] Definition Noun Woman; girl" https://www.jlect.com/entry/1820/onago/; IPA: Source IPA [onaŋo]
   }
 };

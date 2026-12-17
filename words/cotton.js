@@ -651,6 +651,9 @@ WORDS.cotton = {
     fon: "plain",
     bci: "plain",
     myp: "plain",
+    ho: "qutn",
+    zh_zz: "mian",
+    wuu_hz: "mian",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1290,5 +1293,8 @@ WORDS.cotton = {
     fon: ["avɔkanfún", "avɔkãfṹ"],  // fr.wiktionary avɔkanfun (Fon), ref. R:fon (Segurola & Rassinoux) "avɔkanfún — Coton en touffe, ouate. (plant: avɔkanfuntin 'cotonnier')" https://fr.wiktionary.org/wiki/avɔkanfun; IPA: row Fon nasal-vowel rule (an/un before consonant or finally = ã/ũ), tones kept
     bci: ["jese", "dʒese"],  // fr.wiktionary jese (Baoulé) "jese — Épaule. Porter sur l'épaule. Coton." https://fr.wiktionary.org/wiki/jese; IPA: row: j = dʒ (je /dʒe 'tooth')
     myp: ["piisi", "piisi"],  // fr.wiktionary piisi (Pirahã); fr 'coton' translations "piisi — (Plantes) Coton, cotonnier." https://fr.wiktionary.org/wiki/piisi; IPA: row convention (surface = IPA)
+    ho: ["kotini", "kotini"],  // A Dictionary of Police Motu (1961) "cotton: beberoho (Cent.), kotini / kotini: cotton" https://archive.org/details/police-motu; IPA: phonemic orthography (beberoho marked Central dialect, so kotini chosen)
+    zh_zz: ["棉花", "mian˦˨ xua˨˦"],  // MCPDict 鄭州 data (from 《郑州方言志》), note under 軋 "軋 ia5: 被車軋, 軋棉花" https://mcpdict.sourceforge.io/; IPA: MCPDict 鄭州: 棉 mian2 (陽平 42), 花 xua1 (陰平 24). Written in the row's tone letters (陽平 ˦˨ as 头 tʰou˦˨, 陰平 ˨˦ as 风 fəŋ˨˦).
+    wuu_hz: ["棉花", "miᴇ̃˨˩˧ huɑ˧˧"],  // MCPDict 杭州 data (from 《杭州话音档》, CUHK 汉语多功能字库), note under □ pʰæ̃1 "□ pʰæ̃1: ~棉花:彈棉花" https://mcpdict.sourceforge.io/; IPA: MCPDict 杭州: 棉 miᴇ̃2 (陽平 213), 花 huɑ1 (陰平 33). Matches the row (花 huɑ˧˧, 云 ɦyŋ˨˩˧).
   },
 };

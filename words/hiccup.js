@@ -546,6 +546,10 @@ WORDS.hiccup = {
     pt_ao: "singultus",
     swg: "imitative",
     bar: "plain",
+    ko_mid: "plain",
+    paus: "sedu",
+    itb: "sedu",
+    trn: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1042,5 +1046,9 @@ WORDS.hiccup = {
     pt_ao: ["soluço", "suˈlusu"],  // Dicionário Priberam 'soluço' + English Wiktionary 'soluço' (Portugal /suˈlu.su/) "Priberam: "Contracção espasmódica do diafragma acompanhada de um ruído particular..."" https://dicionario.priberam.org/soluço; IPA: Wiktionary European IPA; row uses European-norm pretonic u (coração kuɾɐˈsɐ̃w̃, chocolate ʃukuˈlatɨ)
     swg: ["Hecker", "ˈhɛkɐ"],  // German Wiktionary 'Schluckauf' / 'Schnackerl', Dialektausdrücke section "Schwäbisch: "Hecker, Hägger, Glutzger"" https://de.wiktionary.org/wiki/Schluckauf; IPA: Row orthography rule: unstressed -er = ɐ (Vadder ˈfadɐ, Dochder ˈdɔxdɐ); e = ɛ as in Mensch mɛnʃ; initial stress as in the row
     bar: ["Schnackla", "ˈʃnaklɐ"],  // German Wiktionary 'Schluckauf' Dialektausdrücke (Bairisch: Schnackla/Schlucksn); 'Schnackerl' entry marked bairisch, IPA [ˈʃnakɐl], citing Duden Österreichisches Deutsch "Bairisch: "Schnackla/Schlucksn"; Schnackerl [ˈʃnakɐl] (bairisch, umgangssprachlich) = Schluckauf" https://de.wiktionary.org/wiki/Schnackerl; IPA: Row orthography: final unstressed -a = ɐ (Wåssa vɔsɐ, Fledamaus ˈfleːdɐmaʊs); stem ʃnak- as in de.wiktionary [ˈʃnakɐl]
+    ko_mid: ["피기", "pʰiki"],  // 우리말어휘역사사전, entry 딸꾹질 (부가 정보) "16세기 문헌 ≪훈몽자회≫에는 ‘피기’로 나오는데 서울·평북 방언으로 ‘피끼(피께대기)’이다." https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2826&searchWord=%eb%94%b8%ea%be%b9%ec%a7%88; IPA: Row style: no voicing between vowels (믌고·기 mɨlskoki), ㅍ = pʰ. Tone dots left out because the source does not give them (the row has undotted cells such as 덥다)
+    paus: ["*sedu", "sedu"],  // Lexibank ACD (Blust & Trussel, Austronesian Comparative Dictionary), forms.csv "Proto-Austronesian | hiccough | *sedu (also PMP, PWMP, PCEMP, POc *sedu)" https://raw.githubusercontent.com/lexibank/acd/master/cldf/forms.csv; IPA: Blust reconstruction notation, copied as the row does (*daNum /daNum)
+    itb: ["kasdo", "kasdo"],  // Lexibank ACD, underlying source Yamada 1976 (Itbayaten–English dictionary) "Itbayaten | a hiccup | ka-sdo | yamada1976; ma-sdo 'hiccup, to have hiccups, to hiccup'" https://raw.githubusercontent.com/lexibank/acd/master/cldf/forms.csv; IPA: regular Itbayaten orthography already used by the row (ranom /ranom); the noun with ka-, hyphen dropped
+    trn: ["tuʼkuʼo", "tuʔkuʔo"],  // Lexibank IDS (Intercontinental Dictionary Series), Trinitario, underlying source Gill 1983 "Trinitario | 4-521 hiccough | -tuʔkuʔo | gill1983" https://raw.githubusercontent.com/lexibank/ids/master/cldf/forms.csv; IPA: IDS phonemic form; row writes ʔ as ʼ (oʼe /oʔe). Bound-stem hyphen dropped, as the row's nose cell siri (IDS -siri) does
   },
 };

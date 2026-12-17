@@ -603,6 +603,11 @@ WORDS.chili = {
     shy: "pepper",
     fon: "plain",
     bci: "plain",
+    ks: "pepper",
+    fj: "plain",
+    emy: "iihk",
+    ar_ps: "pepper",
+    wuu_jx: "hot",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1146,5 +1151,10 @@ WORDS.chili = {
     shy: ["ifelfel", "ifəlfəl"],  // fr.wiktionary 'ifelfel' (Chaoui), with Lingua Libre audio (Batna) "ifelfel (nom): Piment. [Catégorie: Légumes en chaoui]" https://fr.wiktionary.org/wiki/ifelfel; IPA: Row rule e = /ə/ (yemma /jəmːa, ixef /ixəf)
     fon: ["atakín", "atakĩ́"],  // fr.wiktionary 'atakin' (Fon), headword atakín; synonym takin "atakin (nom): Piment. — takin (nom): Piment." https://fr.wiktionary.org/wiki/atakin; IPA: Row rule word-final Vn = nasal vowel (atin /atĩ) [verifier: The word and meaning (Piment) are confirmed. The fix restores the tone: the headword is atakín, and the row writes tone on nasal vowels (linfín /lĩfĩ́).]
     bci: ["mankun", "mãkũ"],  // fr.wiktionary 'mankun' (Baoulé) "mankun (nom): Piment. 'Insan le Mankun fie konan.'" https://fr.wiktionary.org/wiki/mankun; IPA: Row rule Vn = nasal vowel (anunman /anũmã, taaman /taːmã)
+    ks: ["مَرژٕوانٛگُن", "martsɨʋaːŋɡun"],  // IndoWordNet (CFILT), Kashmiri synsets 21736 and 9800 (Hindi मिर्च 'very hot and finely tapering pepper') "synonyms: ['مَرژٕوانٛگُن'] — gloss: اَکہِ قٕسمُک ٹیوٚٹھ مَسالہٕ ... (synset 9800: 'مرژٕوانٛگن')" https://www.cfilt.iitb.ac.in/indowordnet/fetch_synset?synset_id=21736&langno=7&pos=noun; IPA: vowelled Kashmiri spelling read by the row's rules: ٕ = /ɨ/ (مَرٕد /marɨd/), ژ = /ts/, نٛگ = /ŋɡ/ (شۄنٛگُن /ʃɔŋɡun/), و = /ʋ/ (وہیل /ʋeːl/)
+    fj: ["boro rokete", "mboro rokete"],  // English Wiktionary 'boro' (Fijian), derived terms: boro gaga, boro rokete 'hot chili pepper (Capsicum frutescens)' (ref. Gatty 2009); Hazlewood (1850), s.v. Boro "Boro, a shrub: leaves eatable ... The capsicum annuum is also called a boro. (Wiktionary: boro gaga, boro rokete 'hot chili pepper (Capsicum frutescens)')" https://archive.org/download/fijianenglishand00hazl/fijianenglishand00hazl_djvu.txt; IPA: Fijian spelling rule the row uses: b = /mb/ (buka /mbuka/) [verifier: Hazlewood does say 'The capsicum annuum is also called a boro', but Wiktionary defines bare boro as any Solanum (nightshade) or greens, so bare boro means night]
+    emy: ["ich", "itʃ"],  // David Stuart, 'Chili Vessels', Maya Decipherment (2016) "a new reading for a glyph as 'chili (powder or sauce)' ... yi-chi-li ja-ya, y-ich-il jay ... Throughout Ch'olan-Tzeltalan Mayan languages the word ich means 'chili (chile)'" https://mayadecipherment.com/tag/chile/; IPA: Standard Maya epigraphic transcription, ch=tʃ (row: utz /uts/, kʼahkʼ)
+    ar_ps: ["فلفل", "ˈfɪlfɪl"],  // English Wiktionary, فلفل, South Levantine Arabic section (audio recorded in Bethlehem) "{{ajp-IPA|filfil<p:fɪl.fɪl>}} ... a=Bethlehem ... # [[pepper]] (including sweet peppers, chilis as well as black pepper)" https://en.wiktionary.org/wiki/فلفل; IPA: Wiktionary IPA fɪl.fɪl, written with a stress mark as the row does (ˈmatˤar)
+    wuu_jx: ["辣茄", "lɑʔ˥ ɡɑ˧˩"],  // MCPDict 嘉興 data (from 《嘉兴方言同音字汇》), note under 茄 "茄 ɡɑ2: 辣茄:辣椒" https://mcpdict.sourceforge.io/; IPA: MCPDict 嘉興: 辣 lɑʔ7, 茄 ɡɑ2. The row writes tone 7 as ˥ (雪 ɕieʔ˥) and 陽平 as ˧˩ (云 ɦyiŋ˧˩).
   },
 };

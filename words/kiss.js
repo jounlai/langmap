@@ -644,6 +644,10 @@ WORDS.kiss = {
     zh_hf: "mouth",
     wuu_sz: "smell",
     lep: "plain",
+    aa: "plain",
+    ket: "plain",
+    car: "plain",
+    crk: "plain",
   },
 
   routes: {
@@ -664,6 +668,10 @@ WORDS.kiss = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        crk: "plain",
+        car: "plain",
+        ket: "plain",
+        aa: "plain",
         lep: "plain",
         wuu_sz: "plain",
         zh_hf: "plain",
@@ -1803,5 +1811,9 @@ WORDS.kiss = {
     zh_hf: ["疼嘴", "tʰən˦˥ tse˨˦"],  // en.wiktionary 接吻 dial-syn (Hefei 疼嘴) + MCPDict 合肥 #ən tʰ ②疼 + 嘴 Dialectal data Hefei /t͡se²⁴/ "Hefei | 疼嘴; MCPDict 合肥 #ən tʰ ②屯臀豚騰疼; 調值 ②55; 嘴 Hefei /t͡se²⁴/" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict 疼 tone ②=55; dialectal data 嘴 /tse²⁴/ (row 嘴 tse˨˦) [verifier: Word and segments confirmed, but the tone letter is wrong for this row. The row writes 陽平 (tone ②) as ˦˥ every time (黄 xuɑ̃˦˥, 猴 xɤɯ˦˥, 牙 jia˦˥, 王 uɑ̃˦˥), so ˥˥]
     wuu_sz: ["香面孔", "ɕiã˦˦ mi˨˧˩ kʰoŋ˥˩"],  // en.wiktionary 接吻 dial-syn (Suzhou 香鼻頭, 香面孔) + MCPDict 蘇州 "Suzhou | 香鼻頭, 香面孔; MCPDict 蘇州: 香 ɕ iã 1; 面 m i 6; 孔 kʰ oŋ 3" https://en.wiktionary.org/wiki/接吻; IPA: MCPDict segments; tones by row mapping 1=˦˦ (金), 6=˨˧˩ (冷/大), 3=˥˩ (子)
     lep: ["ᰆᰫᰭ", "cuk"],  // fr.wiktionary 'ᰆᰫᰭ' (ref. Plaisier 2007) "ᰆᰫᰭ {{pron|cuk|lep}} — Baiser, bisou." https://fr.wiktionary.org/wiki/ᰆᰫᰭ; IPA: source pron
+    aa: ["fuguté", "fuɡuˈte"],  // English Wiktionary 'fugute' (aa-IPA fuguté; ref Parker 1985) "fugute (verb, transitive) — kiss; IPA /fuɡuˈte/; cognate with Saho fugute" https://en.wiktionary.org/wiki/fugute; IPA: Wiktionary phonemic IPA [verifier: Confirmed: transitive verb 'kiss', IPA /fuɡuˈte/. The surface needs the accent, fuguté, to match the row's accented verbs (akmé, ublé).]
+    ket: ["усьбереӈ", "usʲbɛɾʲɛŋ"],  // English Wiktionary 'усьбереӈ' (Werner 2002 vol.2 p.363; Kotorova 2015 p.415) "усьбереӈ ~ усьн (action nominal) — kissing, the act of kissing. IPA /⁵usbedeŋ/" IPA: Wiktionary phonemic IPA with tone number dropped (row has no tones) [verifier: Confirmed: action nominal 'kissing'; the row uses the same form for verbs (усень 'sleep'). The phonemic /usbedeŋ/ does not fit the row's phonetic style (е is wr]
+    car: ["posima", "posima"],  // WOLD, Kali'na vocabulary, meaning 'to kiss' "to kiss: posima (borrowed)" https://wold.clld.org/vocabulary/37; IPA: WOLD segments p o s i m a
+    crk: ["ᐅᒉᒣᐤ", "otʃeːmeːw"],  // itwêwina Plains Cree dictionary (CW, AECD, MD) "ocêmêw ᐅᒉᒣᐤ VTA-1 — s/he kisses s.o.; MD: He kisses another" https://itwewina.altlab.app/search?q=ocêmêw; IPA: regular SRO reading (c=/tʃ/, ê=/eː/)
   },
 };

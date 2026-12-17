@@ -603,6 +603,38 @@ WORDS.come = {
     cic: "plain",
     iu: "plain",
     lep: "plain",
+    mak: "plain",
+    st: "plain",
+    nd: "jija",
+    vot: "tule",
+    hmn: "plain",
+    mch: "plain",
+    njo: "plain",
+    tkl: "plain",
+    chk: "plain",
+    jup: "plain",
+    gcr: "gwem",
+    pal: "plain",
+    ko_kp: "o",
+    th_s: "hmaa",
+    th_isan: "hmaa",
+    ja_kg: "ku",
+    zh_wh: "lay",
+    zh_jn: "lay",
+    zh_jiao: "lay",
+    zh_db: "lay",
+    zh_tj: "lay",
+    zh_hf: "lay",
+    zh_zz: "lay",
+    zh_cq: "lay",
+    zh_lz: "lay",
+    zh_kf: "lay",
+    cjy_xz: "lay",
+    cjy_lv: "lay",
+    gan_fz: "lay",
+    gan_ja: "lay",
+    hsn_yz: "lay",
+    wuu_wz: "lay",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1180,5 +1212,37 @@ WORDS.come = {
     cic: ["minti", "minti"],  // en.wiktionary 'minti' (Chickasaw), via kaikki extract "minti verb: To come. Inherited from Proto-Muskogean *ominti." https://en.wiktionary.org/wiki/minti; IPA: Regular orthography, all letters phonemic as in row
     iu: ["ᖃᐃ-", "qai"],  // fr.wiktionary 'venir' translations "* {{T|iu}} : {{trad-|iu|ᖃᐃ-|R=[[qai-]]}}" https://fr.wiktionary.org/wiki/venir; IPA: Romanisation qai- given; row writes verb stems with hyphen (ᓂᕆ- /niʁi)
     lep: ["ᰌᰧ", "di"],  // fr.wiktionary 'venir' translations "* {{T|lep}} : {{trad|lep|ᰌᰧ}}, {{trad|lep|ᰌᰧᰳᰶ}}" https://fr.wiktionary.org/wiki/venir; IPA: ᰌ = d (ᰌᰶ /də), ᰧ = i (ᰕᰧ /mi)
+    mak: ["battu", "ˈbatːu"],  // English Wiktionary (via kaikki.org Makasar dump), entry battu "battu verb /ˈbattu/ [ˈɓat̪.t̪ʰu] — to come" https://kaikki.org/dictionary/Makasar/; IPA: Wiktionary /ˈbattu/; geminate written tː as in the row (ammaʼ /ˈamːaʔ/)
+    st: ["ho tla", "ho tɬʼa"],  // English Wiktionary (via kaikki.org Sotho dump), entry tla "tla verb — to come" https://kaikki.org/dictionary/Sotho/; IPA: Infinitive with ho, as in the row (ho ja /ho dʒa/). Sesotho orthography tl = ejective lateral affricate tɬʼ
+    nd: ["ukuza", "ukuza"],  // English Wiktionary (via kaikki.org Northern Ndebele dump), entry za "za verb — to come" https://kaikki.org/dictionary/Northern%20Ndebele/; IPA: Infinitive in uku-, as in the row (ukudla, ukubona). Regular spelling, letters read as IPA
+    vot: ["tullõ", "ˈtulːɑ"],  // English Wiktionary (via kaikki.org Votic dump), entry tullõ "tullõ verb /ˈtulːɑ/ [ˈtuɫːə̠] — to come; to arrive" https://kaikki.org/dictionary/Votic/; IPA: Wiktionary pronunciation /ˈtulːɑ/ (note: the row spells final -a, e.g. juvva; the reviewer may want tulla)
+    hmn: ["los", "lɔ˨˩"],  // English Wiktionary, come: Translations (White Hmong: los) "White Hmong: los" https://en.wiktionary.org/wiki/come; IPA: RPA spelling: -s = low-falling tone ˨˩, o = ɔ, as in the row (taws /taɨ˨˩/, noj /nɔ˥˨/)
+    mch: ["ejö", "ehə"],  // Wiktionary (Ye'kwana entry 'ejö', via kaikki.org) "ejö — verb: to come; [ehə]"; IPA: Wiktionary pronunciation [ehə]
+    njo: ["aru", "aɾu"],  // Wiktionary (Chungli Ao entry 'aru', via kaikki.org) "aru — verb: to come; /a˥.ɾu˩/"; IPA: Wiktionary /a˥.ɾu˩/ without tones (the row writes no tones: atʃi)
+    tkl: ["hau", "hau"],  // Wiktionary (Tokelauan entry 'hau', via kaikki.org) "hau — verb (intransitive): to come; to come from; [ˈhʲa.u]"; IPA: Wiktionary [ˈhʲa.u], written in the row's plain phonemic style (kai, inu)
+    chk: ["feito", "feito"],  // Wiktionary (Chuukese entry 'feito', via kaikki.org) "feito — verb: to come (here)"; IPA: Chuukese spelling read the way the row reads it, letter for letter
+    jup: ["næn", "næn"],  // WOLD Hup, 'to come' "Hup | to come | næn- | n æ n"; IPA: WOLD verb stem; the row gives bare stems for verbs (eat wæd, drink ʔǝg)
+    gcr: ["vini", "vini"],  // Wiktionary Guianese Creole entry 'vini'; 'come' translation table (gcr: vini) "vini — verb (imperative vin): to come"; IPA: Creole spelling read letter for letter
+    pal: ["𐭩𐭠𐭲𐭥𐭭𐭲𐭭", "aːmadan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "āmadan, āy- [YATWN-tn' < A ʾty | M ʾmdn, ʾy-, N ~] come. ... (index) come āmadan, madan" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription āmadan; heterographic spelling YATWN-tn (row eat/drink also cited as -dan infinitives)
+    ko_kp: ["오다", "oda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "11_comev NorthernPyongan o- ; SouthernPyongan o- 'come (v.)'" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading as in the row's 보다 poda
+    th_s: ["มา", "maː˥"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 come | ma:.3" https://github.com/lexibank/ids; IPA: IDS tone 3 = row ˥ (row's นอน nɔːn˥ = IDS nɔ:n.3)
+    th_isan: ["มา", "maː˧˥˨"],  // th.wiktionary มา (ภาษาอีสาน section) "== ภาษาอีสาน == {{IPA|tts|/maː˧˦˩/|a=ขอนแก่น}} คำกริยา: มา" https://th.wiktionary.org/wiki/มา; IPA: Khon Kaen IPA; the row writes this contour ˧˥˨ (นอน nɔːn˧˥˨, ซาว saːw˧˥˨ for th.wikt ˧˦˩)
+    ja_kg: ["来っ", "kɯʔ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Kagoshima; Wikipedia 'Kagoshima verb conjugations' (Hirayama-based tables) "robbeetsaltaic 11_comev Kagoshima kuʔ; Wikipedia: 来る kuru (come) | 来っ kuʔ" https://en.wikipedia.org/wiki/Kagoshima_verb_conjugations; IPA: Source transcription kuʔ; ɯ and final ʔ as the row writes them (火っ çiʔ)
+    zh_wh: ["来", "nai˨˩˧"],  // MCPDict 武汉 table "3654 來 n ai 213 陽平" https://github.com/osfans/MCPDict; IPA: MCPDict reading; yangping written ˨˩˧ as the row's 人 nən˨˩˧
+    zh_jn: ["来", "lɛ˦˨"],  // MCPDict 济南 table "479 lɛ 陽平42 來" https://github.com/osfans/MCPDict; IPA: Yangping 42 written ˦˨ as the row's 人 ʐẽ˦˨
+    zh_jiao: ["来", "lɛ˦˨"],  // MCPDict 青岛城阳 table "ɛ section: l[2]来赖癞" https://github.com/osfans/MCPDict; IPA: Same syllable the row already writes in its 'yesterday' cell (来 lɛ˦˨)
+    zh_db: ["来", "lai˨˦"],  // MCPDict 哈尔滨 table "ai section: l[1]赖{不~呆}…[2]来莱" https://github.com/osfans/MCPDict; IPA: Tone [2] yangping written ˨˦ as the row's 人 ʐən˨˦
+    zh_tj: ["来", "lai˦˥"],  // MCPDict 天津话音档 "ai section: l [1]□…[2]来[3]濑" https://github.com/osfans/MCPDict; IPA: Tone [2] written ˦˥ as the row's 人 in˦˥
+    zh_hf: ["来", "lᴇ˦˥"],  // MCPDict 合肥 table "#ᴇ section: l ②來萊崍③乃" https://github.com/osfans/MCPDict; IPA: Tone ② yangping written ˦˥ as the row's 人 ʐən˦˥; rime ᴇ as the row's 爱 ʐᴇ
+    zh_zz: ["来", "lai˦˨"],  // MCPDict 郑州方言志-同音字汇 "l ai 2 來" https://github.com/osfans/MCPDict; IPA: Tone 2 yangping written ˦˨ as the row's 人 ʐən˦˨
+    zh_cq: ["来", "lai˨˩"],  // MCPDict 重庆方言字表 "來 lai2" https://github.com/osfans/MCPDict; IPA: Tone 2 yangping written ˨˩ as the row's 人 zən˨˩
+    zh_lz: ["来", "nɛ˥˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "n ɛ 陽平 來" https://github.com/osfans/MCPDict; IPA: Yangping written ˥˧ as the row's 人 ʐən˥˧
+    zh_kf: ["来", "lai˥˧"],  // MCPDict 开封 table "ai section: l[53]来[44]攋" https://github.com/osfans/MCPDict; IPA: Tone 53 written ˥˧ as the row's 人 ʐən˥˧
+    cjy_xz: ["来", "læ˧˩"],  // MCPDict 忻州秀容 table "æ section: l[2]来[5]赖癞" https://github.com/osfans/MCPDict; IPA: Same syllable the row already writes in its 'yesterday' cell (来 læ˧˩)
+    cjy_lv: ["来", "lɐɪ˦˦"],  // MCPDict 离石话同音字表 (李小平 2004《山西离石方言音系》) "#ɐɪ section: l ［2］来［5］赖=癞=" https://github.com/osfans/MCPDict; IPA: Tone 2 written ˦˦ as the row's 人 zʌŋ˦˦; rime ɐɪ as the row's 爱 ŋɐɪ
+    gan_fz: ["来", "lai˨˦"],  // MCPDict 临川音系 (罗常培《临川音系》1958) "lai 2 来" https://github.com/osfans/MCPDict; IPA: Tone 2 yangping written ˨˦ as the row's 人 ȵin˨˦ (Linchuan is Fuzhou city's central district)
+    gan_ja: ["来", "lɔi˩˩"],  // MCPDict 吉安市区 table "来 lɔi2" https://github.com/osfans/MCPDict; IPA: Tone 2 written ˩˩ as the row's 茶 tsʰa˩˩ (四 sɿ2 = row sɿ˩˩)
+    hsn_yz: ["来", "læ˩˩˨"],  // MCPDict 永州冷水灘官話 (《湖南永州话研究》) "來 来 lai2" https://github.com/osfans/MCPDict; IPA: Tone 2 yangping written ˩˩˨ as the row's 人 ʑĩ˩˩˨ [verifier: The drafted lai comes from the 零陵 table, where 陽平 is 33. The row actually follows the 冷水灘 table: 人 ʑĩ2 = 陽平 112 (row ʑĩ˩˩˨), 四 sɿ5 = 24 (row sɿ˨˦), 爱 ŋæ. That t]
+    wuu_wz: ["来", "lei˧˩"],  // MCPDict 温州方言同音字表2.0 "1165 來 来 lei l ei 阳平 走～：回來" https://github.com/osfans/MCPDict; IPA: Yangping written ˧˩ as the row's 头 dɤu˧˩
   }
 };

@@ -678,6 +678,37 @@ WORDS.big = {
     blc: "plain",
     sva: "plain",
     mag: "plain",
+    ki: "plain",
+    sn: "kudu",
+    evn: "plain",
+    jiu: "plain",
+    nuf: "plain",
+    jya: "plain",
+    tkl: "lasi",
+    tvl: "lasi",
+    fud: "lasi",
+    mrq: "plain",
+    rif: "plain",
+    jup: "plain",
+    nyn: "plain",
+    cgg: "plain",
+    nyo: "plain",
+    tll: "plain",
+    kg: "plain",
+    kmb: "plain",
+    lua: "plain",
+    umb: "plain",
+    bem: "plain",
+    ng: "plain",
+    myx: "plain",
+    sbp: "plain",
+    ve: "plain",
+    kam: "plain",
+    kgp: "plain",
+    egy: "plain",
+    ko_jl: "huku",
+    it_dan: "grandis",
+    ja_kanbun: "epe",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1330,5 +1361,36 @@ WORDS.big = {
     blc: ["łkʼʷ", "ɬkʷʼ"],  // English Wiktionary, Nuxalk lemma lhkwʼ (Nater 2022 p.95; UCLA Phonetics Lab Archive) "lhkw’ adj — big; /ɬkʷʼ/" https://en.wiktionary.org/wiki/lhkw%E2%80%99; IPA: Wiktionary IPA; surface in row's Americanist spelling (snow pqʼʷ, ł) [verifier: Confirmed adj 'big', IPA /ɬkʷʼ/. The draft URL (U+2019 apostrophe) returns 404; the real page is lhkwʼ with U+02BC. Only the source is corrected.]
     sva: ["ძღჷდ", "dzɣəd"],  // English Wiktionary, Svan lemma ძღჷდ "ძღჷდ (ʒɣəd) adj — big, large" https://en.wiktionary.org/wiki/%E1%83%AB%E1%83%A6%E1%83%B7%E1%83%93; IPA: regular Georgian-script Svan values as row (ძ=dz, ჷ=ə; ძუღუ̂ა /dzuɣwa)
     mag: ["बड़गो", "bəɽɡoː"],  // English Wiktionary, Magahi lemma 𑂥𑂚𑂏𑂷 (baṛgo) "𑂥𑂚𑂏𑂷 (baṛgo) adj — big, large" https://en.wiktionary.org/wiki/%F0%91%82%A5%F0%91%82%9A%F0%91%82%8F%F0%91%82%B7; IPA: romanization baṛgo; Devanagari values as row (पहाड़ /pəɦaːɽ)
+    ki: ["nene", "nɛnɛ"],  // Wiktionary Kikuyu -nene (kaikki extract), citing Hinde 1904 "-nene adj 'big, large' /nɛ̀nɛ́ꜜ/; Hinde (1904) records -nene as an equivalent of English great (and also large)" https://en.wiktionary.org/wiki/-nene; IPA: Wiktionary IPA with tones dropped as the row does
+    sn: ["kuru", "kuru"],  // Wiktionary Shona kuru (-kúrú) (kaikki extract) "kuru adj 'big, large; great; adult', canonical -kúrú, from Proto-Bantu *-kʊ́dʊ́" https://en.wiktionary.org/wiki/kuru; IPA: Shona orthography is phonemic; tones dropped as in the row (chena tʃena)
+    evn: ["хэгды", "xəɡdi"],  // Wiktionary Evenki хэгды (kaikki extract) "хэгды (həgdi) adj 'big', from Proto-Tungusic *pegdi" IPA: Romanization həgdi with the row's х = x, э = ə, ы = i (хомоты xomoti, кукты kukti)
+    jiu: ["la33xɯ33", "la˧˧xɯ˧˧"],  // Sun 1991 via Lexibank suntb (Jinuo) "Jinuo | big | la³³xɯ³³" https://github.com/lexibank/suntb; IPA: source transcription, row tone-letter style
+    nuf: ["ʐi55ɑ31", "ʐi˥˥ɑ˧˩"],  // Sun 1991 via Lexibank suntb (Nusu, Bijiang) "BijiangNusu | big | ʐi⁵⁵ɑ³¹" https://github.com/lexibank/suntb; IPA: source transcription, row tone-letter style (heavy li55ɑ31)
+    jya: ["kə-ktᴇ", "kəktᴇ"],  // Sun 1991 via Lexibank suntb (rGyalrong, Maerkang) "MaerkangrGyalrong | big | kə ktᴇ" https://github.com/lexibank/suntb; IPA: source transcription; row adjective style kə-li /kəli
+    tkl: ["lahi", "lahi"],  // POLLEX-Online, Tokelauan reflex (Simona) "PN.LASI | Lahi | Large; many, much; loud (voice) | (Sma)" https://pollex.org.nz/language/tokelau/; IPA: regular orthography
+    tvl: ["lahi", "lahi"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.LASI | Lahi | Big | (Rby)" https://pollex.org.nz/language/tuvalu/; IPA: regular orthography
+    fud: ["lasi", "lasi"],  // POLLEX-Online, East Futunan reflex (Biggs) "PN.LASI | Lasi | Big, great | (Bgs)" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography
+    mrq: ["nui", "nui"],  // POLLEX-Online, Marquesan reflexes (Dordillon; Le Cléac'h for MQN) "NP.NUI.1 | Nui | Beaucoup, plusieurs, gros, grand (Dln); nu/nui (MQN) Très grand, énorme (Lch)" https://pollex.org.nz/language/marquesas/; IPA: regular orthography
+    rif: ["ⴰⵎⴻⵇⵇⵔⴰⵏ", "aməqːɾˤan"],  // WOLD (Tarifiyt Berber) via Lexibank wold "TarifiytBerber | big | aməqqr'an | segments a m ə qː ɾˤ a n" https://wold.clld.org/; IPA: WOLD segments; Tifinagh as row convention
+    jup: ["póg", "póɡ"],  // WOLD (Epps, Hup) via Lexibank wold "Hup | big | póg | segments p ó g" https://wold.clld.org/; IPA: WOLD segments, row tone-accent style
+    nyn: ["-hango", "haŋɡo"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE13 Runyankore) "je13runyankore | big | -hango" https://github.com/lexibank/grollemundbantu; IPA: same form and convention as row hay big '-hango' /haŋɡo
+    cgg: ["-hango", "haŋɡo"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE14 Rukiga) "je14rukiga | big | -hango" https://github.com/lexibank/grollemundbantu; IPA: as hay row
+    nyo: ["kikoto", "kikoto"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE11 Runyoro) "je11runyoro | big | kikoto" https://github.com/lexibank/grollemundbantu; IPA: source transcription
+    tll: ["ɔnɛnɛ", "ɔnɛnɛ"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (C71 Tetela) "c71tetela | big | ɔnɛ́nɛ" https://github.com/lexibank/grollemundbantu; IPA: source IPA, tones left out as row (lɔlɔ)
+    kg: ["nene", "nene"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (H16 Kikongo) "h16kikongo | big | nene" https://github.com/lexibank/grollemundbantu; IPA: source transcription
+    kmb: ["-nene", "nene"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (H21a Kimbundu) "h21akimbundu | big | -nene" https://github.com/lexibank/grollemundbantu; IPA: source transcription
+    lua: ["-nene", "nene"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (L31a Luba-Kasai) "l31alubakasai | big | -nené" https://github.com/lexibank/grollemundbantu; IPA: source transcription, tone left out
+    umb: ["-nene", "nene"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (R11 Umbundu) "r11umbundu | big | -ne̍nè" https://github.com/lexibank/grollemundbantu; IPA: source transcription, tones left out
+    bem: ["-kalamba", "kalamba"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (M42 Bemba) "m42bemba | big | -kalàmbà" https://github.com/lexibank/grollemundbantu; IPA: source transcription, tones left out
+    ng: ["omunene", "omunene"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (R22 Ndonga) "r22ndonga | big | omunene" https://github.com/lexibank/grollemundbantu; IPA: source transcription
+    myx: ["siboofu", "siboːfu"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE31 Lumasaaba) "je31lumasaaba | big | siboofu" https://github.com/lexibank/grollemundbantu; IPA: double vowel = long, as row sileeyi /sileːji
+    sbp: ["-khome", "kʰome"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (G61 Sangu) "g61sangu | big | -khome" https://github.com/lexibank/grollemundbantu; IPA: kh = aspirated k (source transcription)
+    ve: ["-hulwane", "hulwane"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (S21 Venda) "s21venda | big | -hulwane" https://github.com/lexibank/grollemundbantu; IPA: regular Venda orthography
+    kam: ["-nene", "nɛnɛ"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (E55 Kamba) "e55kamba | big | -nɛ́nɛ̏" https://github.com/lexibank/grollemundbantu; IPA: source IPA vowels, tones left out; row also uses ɛ (mũseo /mosɛɔ)
+    kgp: ["mág", "məŋ"],  // English Wiktionary mág (Kaingang) "mág /mʌŋ/ — big" https://en.wiktionary.org/wiki/mág; IPA: row already gives mág as /məŋ/ in its king cell (pã'i mág /pãʔi məŋ)
+    egy: ["𓉻𓂝𓄿𓏛", "aːʔa"],  // English Wiktionary ꜥꜣ (Erman–Grapow; Faulkner 1962; Allen 2010) "ꜥꜣ adjective (head aA:a-A-Y1), perfective active participle of ꜥꜣj: big, great, important; synonym wr; /ɑːʔɑ/ 'aa'" https://en.wiktionary.org/wiki/ꜥꜣ; IPA: Wiktionary modern Egyptological /ɑːʔɑ/ with ɑ→a as the row writes (horn ꜥb aːb)
+    ko_jl: ["커다", "kʰəda"],  // 우리말샘, 뜻풀이 search '크다의 방언' "커다 「002」 ‘크다’의 방언 (경북, 전북)." https://opendict.korean.go.kr/search/searchResult?query=%ED%81%AC%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading in the row's style (ㅓ = ə as in 별 pjəl, ㅋ = kʰ as in 코 kʰo). Tagged 전북 (North Jeolla), which is part of the row's area
+    it_dan: ["grande", "ˈɡrande"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. I: "vagliami ’l lungo studio e ’l grande amore"; Inf. IV: "di grande autorità ne’ lor sembianti"" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian spelling (row: grave ˈɡrave)
+    ja_kanbun: ["大きなり", "oːkinaɾi"],  // 普及版 字通 (kotobank) 「大」, 古辞書の訓 "大 [字訓] おおきい・さかん・すぐれる [古辞書の訓] 〔名義抄〕大 オホキナリ・オホイサ・フトシ…" https://kotobank.jp/word/大; IPA: Classical ナリ form from the 名義抄 reading オホキナリ, in modern pronunciation like the row's 新たなり aɾatanaɾi (ɾ)
   }
 };

@@ -808,6 +808,9 @@ WORDS.monkey = {
     yue_dg: "plain",
     myp: "plain",
     shy: "plain",
+    pam: "plain",
+    wuu_wz: "hou",
+    ja_kg: "plain",
   },
   routes: {
     maymun: {"color":"#059669","emoji":"🌙","en":"from Arabic maymūn (maymun, majom, mono)","ja":"アラビア語 maymūn から (maymun, majom, mono)","ko":"아랍어 maymūn에서 (maymun, majom, mono)","zh":"来自阿拉伯语 maymūn (maymun, majom, mono)","yue":"嚟自阿拉伯語 maymūn (maymun, majom, mono)","vi":"từ tiếng Ả Rập maymūn (maymun, majom, mono)","th":"จากภาษาอาหรับ maymūn (maymun, majom, mono)","id":"dari maymūn Arab (maymun, majom, mono)","hi":"अरबी maymūn से (maymun, majom, mono)","de":"aus arabisch maymūn (maymun, majom, mono)","fr":"de l'arabe maymūn (maymun, majom, mono)","it":"dall'arabo maymūn (maymun, majom, mono)","es":"del árabe maymūn (maymun, majom, mono)","pt":"do árabe maymūn (maymun, majom, mono)","ru":"от арабского maymūn (maymun, majom, mono)","uk":"від арабського maymūn (maymun, majom, mono)","ar":"من العربية مَيْمُون (maymun, majom, mono)","he":"מהערבית maymūn (maymun, majom, mono)","sw":"kutoka Kiarabu maymūn (maymun, majom, mono)"},
@@ -1571,5 +1574,8 @@ WORDS.monkey = {
     yue_dg: ["马骝", "ma˧˦ ŋau˥˥"],  // English Wiktionary 馬騮: Dongguan maa5 ngaau4-0 /ma¹³ ŋau²¹⁻⁵⁵/; 猴子 dialect table Dongguan 馬騮 "(Dongguan, Guancheng) Jyutping++: maa5 ngaau4-0 Sinological IPA /ma¹³ ŋau²¹⁻⁵⁵/; Dialectal synonyms of 猴子 ... Dongguan 馬騮" https://en.wiktionary.org/wiki/%E9%A6%AC%E9%A8%AE; IPA: Wiktionary Dongguan IPA /ma¹³ ŋau²¹⁻⁵⁵/, giving the surface (changed) tone ˥˥ on the second syllable [verifier: The word is confirmed. The yue_dg row writes tone 5 as ˧˦, not ˩˧ (马 horse ma˧˦, 雨 jy˧˦, 耳 ŋɐi˧˦, 眼 ŋɛŋ˧˦), so 马 is ma˧˦. The changed tone ˥˥ on 骝 is kept.]
     myp: ["kóxoí", "kóʔoí"],  // Everett 1983, A língua pirahã e a teoria da sintaxe, Apêndice I p.353 (ANIMAIS); fr.wiktionary kóxoí "ANIMAIS ... macaco — kóxoí" https://daneverettbooks.com//wp-content/uploads/2014/04/everett_90_A-Lingua-Pirah.pdf; IPA: Row orthography rule x→ʔ, tone accents kept (baíxi /baíʔi)
     shy: ["cadi", "ʃadi"],  // fr.wiktionary cadi (chaoui; forms شادي / ⵛⴰⴷⵉ), Lingua Libre recording "cadi — nom — Singe. (ber-formes: شادي, cadi, ⵛⴰⴷⵉ)" https://fr.wiktionary.org/wiki/cadi; IPA: Row rule c→ʃ (cek /ʃək)
+    pam: ["bakulo", "bəˈkulo"],  // English Wiktionary, entry bakulo (Kapampangan) "bakulo /bəˈkulo/ [bəˈxuː.loː] — small monkey or ape" https://kaikki.org/dictionary/Kapampangan/; IPA: Wiktionary pronunciation /bəˈkulo/. Surface must be bakulo, as the source spells it. Reviewer: correct surface to 'bakulo' [verifier: The entry glosses it 'small monkey or ape' and gives /bəˈkulo/ [bəˈxuː.loː]. The draft spelled the surface bakulu, but the source spells it bakulo.]
+    wuu_wz: ["猴头", "ɦau˧˩ dɤu˧˩"],  // lexibank beidasinitic Wenzhou 68_monkey "Wenzhou,68_monkey,ɦau³¹diu³¹,猴 頭" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Yangping 31 is written ˧˩ in the row. 头 is the row's own dɤu˧˩ (Liu also gives Wenzhou 头 dɤu³⁴¹). 猴 is ɦau as in beida
+    ja_kg: ["よも", "jomo"],  // JLect, entry よも, Kyushu (Kagoshima) "Region(s): Kyushu (Kagoshima) よも : yomo Pronunciation: /jomo/ [jomo] Definition Noun Monkey Notes Variants: よも yomo よもさる yomosaru よもざる yomozaru よもさい yomosai ... 意味： さる【猿】" https://www.jlect.com/entry/6109/yomo/; IPA: JLect IPA [jomo]
   },
 };

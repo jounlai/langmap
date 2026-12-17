@@ -570,6 +570,31 @@ WORDS.knee = {
     shi: "plain",
     otk: "tir",
     xkz: "plain",
+    dv: "plain",
+    mak: "plain",
+    stq: "knewa",
+    sco: "knewa",
+    li: "knewa",
+    lij: "genu",
+    sc: "genu",
+    mdf: "plain",
+    lad: "genu",
+    arn: "plain",
+    lzz: "plain",
+    rif: "plain",
+    njo: "plain",
+    yrl: "plain",
+    rom: "plain",
+    chk: "plain",
+    wal: "plain",
+    dak: "plain",
+    sux: "plain",
+    jup: "plain",
+    gcf: "genu",
+    gcr: "genu",
+    ff: "plain",
+    qwc: "plain",
+    pal: "janu",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1105,5 +1130,30 @@ WORDS.knee = {
     shi: ["ⴰⴼⵓⴷ", "afud"],  // English Wiktionary, Tashelhit entry afud "afud noun: knee; knee height (plural ifaddn). /afud/" https://en.wiktionary.org/wiki/afud; IPA: Wiktionary IPA; Latin spelling written letter for letter in the row's Neo-Tifinagh
     otk: ["𐱅𐰃𐰔", "tiz"],  // English Wiktionary, Old Turkic entry 𐱅𐰃𐰔 "𐱅𐰃𐰔 (tiz) noun: knee" https://en.wiktionary.org/wiki/%F0%90%B1%85%F0%90%B0%83%F0%90%B0%94; IPA: transliteration tiz read like the row's other runic forms (𐰚𐰕 /køz/)
     xkz: ["puskum", "puskum"],  // English Wiktionary, Kurtöp entry པུས་ཀུམ "པུས་ཀུམ (puskum) noun: knee. [pús.kum]" https://en.wiktionary.org/wiki/%E0%BD%94%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%80%E0%BD%B4%E0%BD%98; IPA: Wiktionary IPA [pús.kum], without tone as in the row's romanised Latin style (khwe /kʰwe/)
+    dv: ["ކަކޫ", "kakuː"],  // English Wiktionary (via kaikki.org Dhivehi dump), entry ކަކޫ "ކަކޫ noun /ka.kuː/ — knee" https://kaikki.org/dictionary/Dhivehi/; IPA: Wiktionary pronunciation /ka.kuː/ (syllable dots removed)
+    mak: ["kulantuʼ", "kuˈlantuʔ"],  // English Wiktionary (via kaikki.org Makasar dump; entries based on Cense's Makassaars-Nederlands woordenboek), entry kulantuʼ "kulantuʼ noun [kuˈlantuʔ] — knee" https://kaikki.org/dictionary/Makasar/; IPA: Wiktionary pronunciation [kuˈlantuʔ]
+    stq: ["Kniebel", "ˈknibəl"],  // English Wiktionary (via kaikki.org Saterland Frisian dump; Fort's Saterfriesisches Wörterbuch), entry Kniebel "Kniebel noun /ˈknibəl/ — knee" https://kaikki.org/dictionary/Saterland%20Frisian/; IPA: Wiktionary pronunciation /ˈknibəl/
+    sco: ["knee", "niː"],  // Dictionaries of the Scots Language, Scottish National Dictionary, KNEE n., v. "KNEE, noun; verb. Also kne(i), kjnee; tnee (Angus, Perthshire). Scots forms and usages. [(k)ni:, Roxburghshire nəi, ...]" https://dsl.ac.uk/entry/snd/knee; IPA: DSL pronunciation [(k)ni:], general form without k
+    li: ["Kné", "kneː"],  // English Wiktionary (via kaikki.org Limburgish dump), entry Kné "Kné noun /kneː/ — knee" https://kaikki.org/dictionary/Limburgish/; IPA: Wiktionary pronunciation /kneː/
+    lij: ["zenóggio", "zeˈnudʒu"],  // English Wiktionary (via kaikki.org Ligurian dump), entry zenóggio "zenóggio noun /zeˈnud͡ʒu/ — knee" https://kaikki.org/dictionary/Ligurian/; IPA: Wiktionary /zeˈnud͡ʒu/; tie bar dropped to match the row (maŋˈdʒaː)
+    sc: ["ghenucru", "ɡeˈnukru"],  // English Wiktionary (via kaikki.org Sardinian dump), entry ghenucru "ghenucru noun /ɡeˈnukru/ — knee" https://kaikki.org/dictionary/Sardinian/; IPA: Wiktionary pronunciation /ɡeˈnukru/
+    mdf: ["плманжа", "pəlˈmanʲdʒʲa"],  // English Wiktionary (via kaikki.org Moksha dump), entry плманжа "плманжа noun /pəlˈmanʲ.d͡ʒʲa/ — knee" https://kaikki.org/dictionary/Moksha/; IPA: Wiktionary /pəlˈmanʲ.d͡ʒʲa/ (dot and tie bar removed)
+    lad: ["djinoyo", "dʒinojo"],  // English Wiktionary (via kaikki.org Ladino dump), entry djinoyo "djinoyo noun — knee" https://kaikki.org/dictionary/Ladino/; IPA: Phonemic Ladino (Aki Yerushalayim) spelling dj=dʒ, y=j, the same broad style as the row (komer /komeɾ/, madre /madɾe/)
+    arn: ["luku", "luku"],  // English Wiktionary (via kaikki.org Mapudungun dump), entry luku "luku noun — knee" https://kaikki.org/dictionary/Mapudungun/; IPA: Regular Mapudungun spelling (Alfabeto Unificado), letters read as IPA as in the row (ko /ko/, ñuke /ɲuke/)
+    lzz: ["ბურგული", "burɡuli"],  // Wiktionary (Laz entry 'ბურგული', via kaikki.org; also the 'knee' translation table: Laz burguli) "ბურგული — noun: knee; knee part of trousers"; IPA: Georgian-script letters read one-to-one in the row's convention (ბ b, რ r, გ ɡ, ლ l)
+    rif: ["ⴼⵓⴷ", "fuð"],  // WOLD Tarifiyt Berber (lexibank/wold CLDF) 'the knee' fuđ /fuθ/ + Wiktionary Tarifit 'fud' [fʊð] "WOLD: the knee | fuđ; Wiktionary: fud — noun: knee [fʊð]"; IPA: Wiktionary [fʊð]; Latin spelling put into Tifinagh letter for letter, as the row writes (ⵜⵉⵟ, ⵉⵔⴻⵙ)
+    njo: ["temokok", "təmukuk"],  // Wiktionary (Chungli Ao entry 'temokok', via kaikki.org) "temokok — noun: knee; /tɯ˧.mu˥.kuk˩/ [tə˧.mu˥.kuk˩]"; IPA: Wiktionary phonetic [tə.mu.kuk] without tones
+    yrl: ["wakurawá", "wakuɾaˈwa"],  // Wiktionary (Nheengatu entry 'wakurawá', via kaikki.org) "wakurawá — noun: nightjar; elbow; knee; /wakuɾaˈwa/"; IPA: Wiktionary pronunciation /wakuɾaˈwa/
+    rom: ["čang", "tʃaŋɡ"],  // Wiktionary (Romani entry 'chang', alt. form 'čang', via kaikki.org) "chang — noun: leg; knee; forms: changa, čang; IPA /t͡ʃaŋɡ/"; IPA: Wiktionary /t͡ʃaŋɡ/; the row's č spelling (čhib) uses the listed alt form čang
+    chk: ["pwasuk", "pʷasuk"],  // Wiktionary (Chuukese entry 'pwasuk', via kaikki.org) "pwasuk — noun: knee"; IPA: Chuukese spelling read the way the row reads it (mw → mʷ in mwéngé /mʷeŋːe/, so pw → pʷ)
+    wal: ["gulbbataa", "ɡulbːataː"],  // Wiktionary (Wolaytta entry 'gulbbataa', via kaikki.org) "gulbbataa — noun: knee (in humans, the joint … in the middle part of the leg)"; IPA: Wolaytta spelling read the way the row reads it (double consonant = ː, double vowel = ː: achcha /atʃːa/, kushiyaa /kuʃijaː/)
+    dak: ["čhaŋkpé", "tʃʰãkpé"],  // Wiktionary (Dakota entry 'chąkpé'), respelled in the row's čh/aŋ orthography "chąkpé — noun: knee"; IPA: Dakota spelling read in its own system (ch = aspirated tʃʰ, ą = ã, accent = stress/pitch as the row marks it: napé /napé/) [verifier: Wiktionary dak 'chąkpé': knee, confirmed. But the dak row spells nasals with ŋ and aspirated č as čh (čháŋ, hutkháŋ, čhaŋté), never ą; respelled in the row orth]
+    sux: ["𒄭", "dub"],  // Wiktionary (Sumerian entry '𒄭', via kaikki.org) "𒄭 • (dub₃, du₁₀ /dub/) — noun: knee; lap"; IPA: Wiktionary transcription /dub/
+    jup: ["wɔ̃ʔdǽ", "wɔ̃ʔdǽ"],  // WOLD Hup (lexibank/wold CLDF), 'the knee' "Hup | the knee | wɔ̃ʔdǽ | w ɔ̃ ʔ d ǽ/æ"; IPA: WOLD phonemic form; the row writes surface = IPA
+    gcf: ["jounou", "ʒunu"],  // Wiktionary Antillean Creole entry 'jounou' (cites Tourneux & Barbotin 1990 p.171, Barbotin p.113: Guadeloupean dictionaries); also the 'knee' translation table "jounou — noun: knee. From French genou."; IPA: GEREC spelling read the way the row reads it (j = ʒ, ou = u: manjé /mãʒe/)
+    gcr: ["jounou", "ʒunu"],  // Wiktionary Guianese Creole entry 'jounou'; 'knee' translation table (gcr: jounou) "jounou — noun: knee"; IPA: Creole spelling read the way the row reads it (j = ʒ, ou = u)
+    ff: ["howru", "howɾu"],  // Wiktionary (Fula entry 'howru', Pular; Bah 2014) "howru — noun (Pular): knee"; IPA: Fula spelling read letter for letter [verifier: Wiktionary ff 'howru' (Pular/Maasina; Bah 2014): knee, confirmed. The ff row writes r as ɾ every time (daɾaːde, jiteɾe, jaɾude, ɾawaːndu), so the IPA becomes ho]
+    qwc: ["qunqur", "quŋquɾ"],  // González Holguín 1608 (archive.org OCR) "Cconcor. Rodilla. ... Cconccorini cconccoricuni. Arrodillarse." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín cc = uvular q; row rules (nq → ŋq as sinqa siŋqa, r = ɾ)
+    pal: ["𐭦𐭠𐭭𐭥𐭪", "zaːnuːɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR); IE-CoR notes ZP 'zʾnwk' beside šnwk "zānūg [zʾnwk' | P zʾnwg, N zānū] knee. English index: knee (u)šnūg, zānūg." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription zānūg
   }
 };

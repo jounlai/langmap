@@ -522,6 +522,30 @@ WORDS.walk = {
     th_isan: "plain",
     nxq: "plain",
     com: "plain",
+    acw: "masha",
+    h_vedic: "plain",
+    alt: "yori",
+    quz: "plain",
+    rmy: "plain",
+    bar: "plain",
+    frr: "plain",
+    ve: "plain",
+    kjh: "yori",
+    egy: "plain",
+    otk: "yori",
+    qwc: "plain",
+    zh_jiao: "zou",
+    zh_cq: "zou",
+    zh_km: "zou",
+    zh_tj: "zou",
+    cjy_xz: "zou",
+    cjy_lv: "zou",
+    hsn_yz: "zou",
+    zh_kf: "zou",
+    wuu_jx: "zou",
+    gan_yc: "zou",
+    gan_fz: "zou",
+    yue_zs: "xing",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1014,5 +1038,29 @@ WORDS.walk = {
     th_isan: ["ย่าง", "ɲaːŋ˦"],  // English Wiktionary, ย่าง, Isan section "Isan — from Proto-Southwestern Tai *ɲaːŋᴮ² 'to step'; verb: to walk" https://en.wiktionary.org/wiki/ย่าง; IPA: Regular Isan rule the row already uses: a low-class syllable with mai ek gets ˦ (แม่ mɛː˦, พ่อ pʰɔː˦), and Isan ย is ɲ (row: ย่า ɲaː˦)
     nxq: ["jji", "dʑi˧"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "jji 1 dʑi³³ ... 动 vi 1 走 to walk, to travel" https://www.webonary.work/naxi/?s=walk&search=Search; IPA: dictionary IPA dʑi³³ (COM standard)
     com: ["miarʉ", "miaɾɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "miarʉ / miarʉ̠ go, walk" https://www.webonary.work/comanche/?s=walk&search=Search; IPA: row rule: r=ɾ, ʉ=ɨ; same -rʉ verb form as eat tʉhkarʉ
+    acw: ["يمشي", "jimʃi"],  // en.wiktionary مشي (Hijazi Arabic) "IPA /mi.ʃi/ ... tr=miši, np=يِمشِي nptr=yimši — # to walk" https://en.wiktionary.org/wiki/مشي; IPA: Wiktionary IPA plus the imperfect transliteration yimši; the row gives verbs in the imperfect 3sg (ياكل jaːkil, يشرب jiʃrab)
+    h_vedic: ["चरति", "tɕɐ́rɐti"],  // en.wiktionary चरति (Sanskrit), after Monier-Williams "tr=cárati — # to move oneself, go, walk, move, stir, roam about, wander" https://en.wiktionary.org/wiki/चरति; IPA: accented transliteration cárati, written in the row's IPA style (च = tɕ as in चत्वारः tɕɐtʋáːrɐɦ; a = ɐ)
+    alt: ["јӱрер", "dʲyˈrer"],  // en.wiktionary јӱрер (Southern Altai) "# to go, to walk" IPA: regular orthography in the row's style (heart јӱрек /dʲyˈrek/; aorist -ер as in ичер /iˈtʃer/)
+    quz: ["puriy", "ˈpurij"],  // en.wiktionary puriy (Quechua) "Verb — # (intransitive) to go # (intransitive) to walk" https://en.wiktionary.org/wiki/puriy; IPA: regular orthography, infinitive -y as in mikhuy /ˈmikʰuj/
+    rmy: ["phirel", "pʰirel"],  // en.wiktionary phirel (Romani) "rom-verb el — # to walk" https://en.wiktionary.org/wiki/phirel; IPA: regular Romani orthography (ph = pʰ), 3sg present like the row's xal, pel
+    bar: ["geh", "ɡeː"],  // English Wiktionary, Bavarian 'geh' "IPA /ˈɡ̊eː/ ... (intransitive) to walk, to go" https://en.wiktionary.org/wiki/geh; IPA: Wiktionary IPA, devoicing diacritic dropped
+    frr: ["luupe", "ˈluːpə"],  // English Wiktionary, North Frisian 'luupe' (Mooring) "IPA [ˈluːpʰə] (Mooring) ... to walk, jog, run (move on foot at any speed)" https://en.wiktionary.org/wiki/luupe; IPA: Wiktionary Mooring IPA, aspiration dropped per row style (steer /steːr)
+    ve: ["u tshimbila", "u tʃʰimbila"],  // English Wiktionary, Venda 'tshimbila' "tshimbila (verb) # to walk" https://en.wiktionary.org/wiki/tshimbila; IPA: regular Venda orthography as row uses it (tsh = tʃʰ: tshiṱangadzime /tʃʰit̪aŋɡadzime); infinitive u- as in eat 'u ḽa'
+    kjh: ["чӧрерге", "tʃørerˈɡe"],  // Russian Wiktionary, Khakas 'чӧрерге' "{{гл kjh}} Значение: # ходить, ездить (аттаң чӧрерге 'ездить на лошади')" IPA: row writes verbs in -рге infinitive with final stress (кӧрерге /kørerˈɡe)
+    egy: ["𓈝𓅓𓂻", "ʃemi"],  // Wiktionary 'šmj' (Egyptian), citing Allen 2010 pp.156, 217 and Junge, Late Egyptian Grammar 2005; example from the Shipwrecked Sailor l.157 "šmj 𓈝𓅓𓂻 — intransitive verb 'to go, to walk'; Egyptological pronunciation /ʃɛmi/ 'shemi'" https://en.wiktionary.org/wiki/šmj; IPA: Egyptological conventional pronunciation stated by source, ɛ→e per row style
+    otk: ["𐰖𐰆𐰺𐰃-", "jorɯ"],  // Wiktionary / kaikki.org Old Turkic 𐰖𐰆𐰺𐰃, citing Tekin, A Grammar of Orkhon Turkic 1968 and Clauson 1972 "𐰖𐰆𐰺𐰃 y¹wr¹i /yorï-/ — intransitive verb 'to walk, to move'; < Proto-Turkic *yorï- 'to walk'" https://en.wiktionary.org/wiki/𐰖𐰆𐰺𐰃; IPA: Source phonemic /yorï-/; row writes y as j (𐰘𐰃- je) and ï as ɯ (adɯɣ), verbs with trailing hyphen in surface only
+    qwc: ["puriy", "puɾij"],  // Diego González Holguín, Vocabulario de la lengua Qquichua (1608), Spanish–Quechua part, archive.org vocabulariodelal01gonz "Andar. Purini. … Caminar. … purini." https://archive.org/download/vocabulariodelal01gonz/vocabulariodelal01gonz_djvu.txt; IPA: Colonial 1sg purini → infinitive puriy as the row cites verbs (mikhuy, upyay, rikuy); r→ɾ, y→j per row
+    zh_jiao: ["走", "tsou˥˥"],  // MCPDict 青島 "MCPDict 青島: 走 tsou˥˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_cq: ["走", "tsəu˦˨"],  // MCPDict 重慶 "MCPDict 重慶: 走 tsəu˦˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_km: ["走", "tsəu˥˧"],  // MCPDict 昆明 "MCPDict 昆明: 走 tsəu˥˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_tj: ["走", "tsou˩˧"],  // MCPDict 天津 "MCPDict 天津: 走 tsou˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    cjy_xz: ["走", "tsəu˧˩˧"],  // MCPDict 忻州 "MCPDict 忻州: 走 tsəu˧˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    cjy_lv: ["走", "tsʌu˧˩˨"],  // MCPDict 離石 "MCPDict 離石: 走 tsʌu˧˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    hsn_yz: ["走", "tsəɯ˥˥"],  // MCPDict 冷水灘 "MCPDict 冷水灘: 走 tsəɯ˥˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_kf: ["走", "tsou˦˦"],  // MCPDict 開封 "MCPDict 開封: 走 tsou˦˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    wuu_jx: ["走", "tse˦˦"],  // MCPDict 嘉興 "MCPDict 嘉興: 走 tse˦˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; Wu siblings use 走
+    gan_yc: ["走", "tseu˧˧"],  // MCPDict 宜春 "MCPDict 宜春: 走 tseu˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 走
+    gan_fz: ["走", "tsɛu˧˥"],  // MCPDict 臨川上頓渡 "MCPDict 臨川上頓渡: 走 tsɛu˧˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 走
+    yue_zs: ["行", "haŋ˥˩"],  // MCPDict 中山 "MCPDict 中山: 行 haŋ˥˩ — 註釋: 行路" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading for the 'walk' sense (行路), tone mapped via 聲調 table
   }
 };

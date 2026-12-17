@@ -626,6 +626,23 @@ WORDS.root = {
     shi: "plain",
     uby: "plain",
     slr: "plain",
+    egl: "wrehds",
+    rue: "kory",
+    lzz: "plain",
+    xmf: "plain",
+    rif: "plain",
+    tzm: "plain",
+    eve: "plain",
+    lkt: "plain",
+    ckv: "plain",
+    ptrk: "tamir",
+    sas: "wakar",
+    ff: "plain",
+    otk: "plain",
+    h_tagalog: "urat",
+    emy: "plain",
+    th_n: "raak",
+    th_s: "raak",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1222,5 +1239,22 @@ WORDS.root = {
     shi: ["ⴰⵥⵓⵔ", "azˤur"],  // English Wiktionary, Tashelhit entry aẓur "aẓur noun: root (plural iẓuran; Arabic script آژور). /azˤur/" https://en.wiktionary.org/wiki/a%E1%BA%93ur; IPA: Wiktionary IPA; written in Neo-Tifinagh (ẓ=ⵥ)
     uby: ["łamsa", "ɬamsa"],  // English Wiktionary, Ubykh entry ԯамса "ԯамса (lˢamsa) noun: root, origin. [ɬamsa]" https://en.wiktionary.org/wiki/%D4%AF%D0%B0%D0%BC%D1%81%D0%B0; IPA: Wiktionary IPA; ɬ written ł as in the row (ła:pʼa /ɬaːpʼa/)
     slr: ["özek", "ozex"],  // English Wiktionary, Salar entry özek "özek noun: root (özeği, özekler). /ozex/" https://en.wiktionary.org/wiki/%C3%B6zek; IPA: Wiktionary IPA
+    egl: ["radîṡ", "raˈdiːz"],  // Wiktionary (Emilian entry 'radîṡ', Bologna, via kaikki.org) "radîṡ — noun (Bologna, feminine): root; IPA /raˈdiːz/"; IPA: Wiktionary pronunciation /raˈdiːz/
+    rue: ["корїнь", "ˈkorʲinʲ"],  // English Wiktionary 'root' translation table (rue: ко́рїнь) + Carpathian Rusyn entry 'корїнь' "корїнь — noun (botany, anatomy…): root; translation table: Rusyn: ко́рїнь"; IPA: stress taken from the accented ко́рїнь in the translation table; ї after a consonant read as /ʲi/, as the row does (відїти /ˈvidʲitɪ/)
+    lzz: ["ფესო", "pʰeso"],  // Wiktionary (Laz entry 'ფესო', via kaikki.org) "ფესო — noun: root (of plants); the first vein-like extensions of the roots"; IPA: Georgian-script letters read one-to-one; aspirate ფ written pʰ, as the row writes თ as tʰ (თოლი /tʰoli/)
+    xmf: ["ჯინჯი", "dʒindʒi"],  // Wiktionary (Mingrelian entry 'ჯინჯი', via kaikki.org) "ჯინჯი — noun: root, bottom"; IPA: Georgian-script letters read one-to-one (ჯ = dʒ), as the row does
+    rif: ["ⴰⵥⵡⴰⵔ", "azˤwaː"],  // WOLD Tarifiyt Berber 'the root' az'wā + Wiktionary Tarifit 'aẓwar' [ɑzˤ.wˤɑ] "WOLD: the root | az’wā | a zˤ w aː; Wiktionary: aẓwar — root (of a plant)"; IPA: WOLD segments a zˤ w aː (Rif loses r with a long vowel); spelled aẓwar in Tifinagh
+    tzm: ["ⴰⵥⵓⵔ", "azˤur"],  // Wiktionary (Central Atlas Tamazight entry 'ⴰⵥⵓⵔ', via kaikki.org) "ⴰⵥⵓⵔ — noun: root; IPA /azˤur/"; IPA: Wiktionary /azˤur/
+    eve: ["ӈиӈтэ", "ŋiŋtə"],  // Wiktionary (Even entry 'ӈиӈтэ', via kaikki.org) "ӈиӈтэ — noun: root"; IPA: Even Cyrillic read the way the row reads it (ӈ = ŋ, word-final э = ə: енӈэ /jenŋə/)
+    lkt: ["čhaŋhútkȟaŋ", "tʃʰãhútkˣã"],  // Wiktionary (Lakota entry 'čhaŋhútkȟaŋ', via kaikki.org) "čhaŋhútkȟaŋ — noun: root"; IPA: Lakota spelling read the way the row reads it (kȟ = kˣ as in tȟáŋka /tˣã́ka/; aŋ = ã; čh = tʃʰ)
+    ckv: ["Rabas", "ʁaˈbas"],  // Wiktionary (Kavalan entry 'Rabas', via kaikki.org) "Rabas — noun: root (of a plant)"; IPA: Kavalan spelling read the way the row reads it (R = ʁ, final stress: Ramaz /ʁaˈmaz/)
+    ptrk: ["*tamïr", "tamɯr"],  // Wiktionary Proto-Turkic reconstruction '*tamïr' (via kaikki.org) "tamïr — noun: root of a plant"; IPA: reconstruction notation read the usual way (ï = ɯ)
+    sas: ["akah", "akah"],  // Wiktionary Sasak entry 'akah' (ref. ACD *wakaR); 'root' translation table "akah — noun: root (of plant); alt. akar; from Proto-Austronesian *wakaʀ"; IPA: Sasak spelling read letter for letter, as the row does (aiq /aiʔ/)
+    ff: ["ɗaɗol", "ɗaɗol"],  // Wiktionary (Fula entry 'ɗaɗol', via kaikki.org) "ɗaɗol — noun: root; tendon, nerve; vein, artery"; IPA: Fula spelling read letter for letter (ɗ = implosive)
+    otk: ["𐰖𐰃𐰞𐱃𐰃𐰕", "jɯltɯz"],  // Clauson, EDPT (1972), s.v. yıltız "yıltız 'root' ... Türkü viii ff. Man. iki yıltız 'the two roots' (heaven and hell) Chuas. 158 ... Bud. yıltız 'root' U III 41, 7 ... Xak. xı yıldız 'irqu'l-şacar 'the root of a tree'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription yıltız; row writes ı as ɯ (qɯz 𐰶𐰃𐰕); back-series y¹ l¹ t¹ z with ı written 𐰃
+    h_tagalog: ["ᜂᜄᜆ᜔", "uˈɡat"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), Spanish-Tagalog part "Raiz ingenere. Ogat. pc." https://archive.org/details/vocabulariodelal00noce; IPA: o = u; 'pc.' (penultima correpta) = final stress; matches modern Tagalog ugát /uˈɡat/
+    emy: ["wiʼ", "wiʔ"],  // Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "wi' n. root » wi > wi['] "root"; English–Classic Maya part: root wi'" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transliteration wi' with ' = glottal stop, as the row writes haʼ /haʔ/
+    th_n: ["ฮาก", "haːk˥˧"],  // th.wiktionary ฮาก / ราก (ภาษาคำเมือง section); IDS Khamuang (Chiang Mai variety) 'root' "th.wikt: == ภาษาคำเมือง == {{IPA|nod|/haːk˦˨/|a=เชียงใหม่}} คำนาม: alternative form of ᩁᩣ᩠ᨠ; IDS 404: root | ha:k.4" https://th.wiktionary.org/wiki/ฮาก; IPA: Chiang Mai IPA from th.wiktionary; contour written ˥˧ as the row's เลือด lɯat˥˧ (same class, IDS tone 4)
+    th_s: ["ราก", "raːk˥˩"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 root | la:k.4" https://github.com/lexibank/ids; IPA: IDS tone 4 = row ˥˩; l as IDS gives it [verifier: IDS 402: root la:k.4. Tone 4 = ˥˩ (เลือด lɯat˥˩). ร is written r, as in the row's ร้อย rɔːj (IDS lɔ:j) and รัก rak.]
   }
 };

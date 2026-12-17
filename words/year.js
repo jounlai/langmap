@@ -649,6 +649,40 @@ WORDS.year = {
     xkz: "sning",
     syl: "vatsara",
     mag: "vatsara",
+    li: "jera",
+    mnp: "nian",
+    cpx: "nian",
+    cnp: "nian",
+    pnb: "carhda",
+    kok: "varsa",
+    mak: "taqun",
+    akl: "plain",
+    koi: "ede",
+    ab: "plain",
+    ln: "plain",
+    tum: "jaka",
+    bho: "varsa",
+    pis: "jera",
+    bi: "jera",
+    bar: "jera",
+    rif: "plain",
+    mdh: "plain",
+    tly: "carhda",
+    rom: "varsa",
+    kaa: "yil",
+    kjh: "yil",
+    ckt: "plain",
+    pal: "carhda",
+    egy: "plain",
+    h_tagalog: "taqun",
+    zh_kf: "nian",
+    zh_cq: "nian",
+    yue_gz: "nian",
+    yue_zs: "nian",
+    cjy_xz: "nian",
+    cjy_lv: "nian",
+    gan_yc: "nian",
+    gan_ja: "nian",
   },
   routes: {
     jera: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *jērą (year, Jahr, år)","ja":"ゲルマン祖語 *jērą (year, Jahr, år)","ko":"게르만 조어 *jērą (year, Jahr, år)","zh":"原始日耳曼语 *jērą (year, Jahr, år)","yue":"原始日耳曼語 *jērą (year, Jahr, år)","vi":"tiếng German nguyên thủy *jērą (year, Jahr, år)","th":"ภาษาเจอร์แมนิกดั้งเดิม *jērą (year, Jahr, år)","id":"Proto-Jermanik *jērą (year, Jahr, år)","hi":"आदि-जर्मनिक *jērą (year, Jahr, år)","de":"urgermanisch *jērą (year, Jahr, år)","fr":"le proto-germanique *jērą (year, Jahr, år)","it":"il protogermanico *jērą (year, Jahr, år)","es":"el protogermánico *jērą (year, Jahr, år)","pt":"o protogermânico *jērą (year, Jahr, år)","ru":"прагерманское *jērą (year, Jahr, år)","uk":"прагерманське *jērą (year, Jahr, år)","ar":"الجرمانية الأم *jērą (year، Jahr، år)","he":"הפרוטו-גרמאנית *jērą (year, Jahr, år)","sw":"Kijerumani asilia *jērą (year, Jahr, år)"},
@@ -1272,5 +1306,39 @@ WORDS.year = {
     xkz: ["’neng", "néŋ"],  // English Wiktionary, Kurtöp lemma ནེ́ང ('neng) (Hyslop's Kurtöp dictionary) "ནེ́ང ('neng) noun — year; [néŋ]" https://en.wiktionary.org/wiki/%E0%BD%93%E0%BD%BA%CC%81%E0%BD%84; IPA: Wiktionary IPA; row marks high tone with ’ (’langpoche /láŋpotɕʰe)
     syl: ["বছর", "bɔsɔɾ"],  // English Wiktionary, Sylheti lemma ꠛꠍꠞ (bosór) "ꠛꠍꠞ (bosór) noun — year; /bɔsɔɾ˥/" https://en.wiktionary.org/wiki/%EA%A0%9B%EA%A0%8D%EA%A0%9E; IPA: Wiktionary IPA without tone (row has no tones); Syloti Nagri ꠛꠍꠞ rendered letter-for-letter in Bengali script as row does
     mag: ["बच्छर", "bətʃːʰər"],  // English Wiktionary, Magahi lemma 𑂥𑂒𑂹𑂓𑂩 (bacchar) "𑂥𑂒𑂹𑂓𑂩 (bacchar) noun — year (unit of time)" https://en.wiktionary.org/wiki/%F0%91%82%A5%F0%91%82%92%F0%91%82%B9%F0%91%82%93%F0%91%82%A9; IPA: Kaithi → Devanagari letter-for-letter; regular Devanagari reading with ə as row (पत्थल /pətːʰəl)
+    li: ["jaor", "jɒːr"],  // li.wiktionary 'jaor' (Algemein Gesjreve Limburgs; Mofers) "jaor ó (Nederlands: jaar) ... Mofers: jaor /jɒ̀:r/ — ±365¼ daag" https://li.wiktionary.org/wiki/jaor; IPA: li.wiktionary IPA /jɒ̀ːr/ with tone accent dropped (row marks no tones)
+    mnp: ["年", "niŋ˧˧"],  // en.wiktionary 年, Northern Min (Jian'ou) KCR nîng "Northern Min (Jian'ou) Kienning Colloquial Romanized: nîng; Sinological IPA /niŋ³³/" https://en.wiktionary.org/wiki/年; IPA: Sinological IPA /niŋ³³/ rendered in tone letters as row (妈 /ma˥˥/)
+    cpx: ["年", "niŋ˩˧"],  // en.wiktionary 年, Puxian Min (Putian) Pouseng Ping'ing ning2 (vernacular) "Puxian Min (Putian) ning2, Báⁿ-uā-ci̍ níng, Sinological IPA /niŋ¹³/ ... ning2 - vernacular" https://en.wiktionary.org/wiki/年; IPA: Sinological IPA /niŋ¹³/ in tone letters, as row (娘 /nieu˩˧/)
+    cnp: ["年", "nin˨˩"],  // en.wiktionary 年, Southern Pinghua (Nanning Pinghua, Tingzi) "Southern Pinghua (Nanning Pinghua, Tingzi) Jyutping++: nin4, Sinological IPA /nin²¹/" https://en.wiktionary.org/wiki/年; IPA: Sinological IPA /nin²¹/ in tone letters
+    pnb: ["سال", "saːl"],  // en.wiktionary 'سال'/'ਸਾਲ' (Punjabi), citing Iqbal 2002 vaḍḍī panjābī lughat (Lahore) "ਸਾਲ (Shahmukhi سال): year; IPA /säːl/" https://en.wiktionary.org/wiki/ਸਾਲ; IPA: Wiktionary /säːl/ written /saːl/ as row (پانی /paːɳiː/)
+    kok: ["वर्स", "ʋəɾs"],  // en.wiktionary 'वर्स' (Konkani) "Konkani वर्स: a year. IPA /ʋəɾ.s/" https://en.wiktionary.org/wiki/वर्स; IPA: Wiktionary /ʋəɾ.s/, r written as row style (आवय /aːʋəj/) [verifier: en.wiktionary Konkani वर्स: a year, IPA /ʋəɾ.s/. The kok row writes the flap as ɾ (चार /tʃaːɾ/, रगत /ɾəɡət/), so keep ɾ rather than r.]
+    mak: ["taung", "ˈtauŋ"],  // en.wiktionary 'taung' (Makasar) "Makasar taung: (time) year. IPA /ˈtauŋ/" https://en.wiktionary.org/wiki/taung; IPA: Wiktionary pronunciation /ˈtauŋ/
+    akl: ["dag-on", "ˈdaɡʔon"],  // en.wiktionary 'dag-on' (Aklanon) "Aklanon dág-on: year. IPA /ˈdaɡʔon/" https://en.wiktionary.org/wiki/dag-on; IPA: Wiktionary pronunciation /ˈdaɡʔon/
+    koi: ["во", "vo"],  // en.wiktionary 'во' (Komi-Permyak) "Komi-Permyak во: year. IPA /ˈʋo/" IPA: Wiktionary /ˈʋo/; written v and no monosyllable stress as row (ва /va/)
+    ab: ["ашықәс", "aʂəkʰʷs"],  // en.wiktionary 'ашықәс' (Abkhaz) "Abkhaz ашықәс: year. IPA [aʂəkʰʷs] (Bzyb аҫықәҫ)" IPA: Wiktionary IPA [aʂəkʰʷs]
+    ln: ["mobú", "mobú"],  // en.wiktionary 'mobú' (Lingala) "Lingala mobú (class 3): period, duration; year, age" https://en.wiktionary.org/wiki/mobú; IPA: Lingala orthography with tone accent, as row (máí /máí/)
+    tum: ["chaka", "tʃaka"],  // en.wiktionary 'chaka'/'caka' (Tumbuka) "Tumbuka caka (alt. chaka), class 7: year" https://en.wiktionary.org/wiki/caka; IPA: transparent Tumbuka orthography (ch = tʃ), as row (maji /madʒi/)
+    bho: ["बरिस", "bərɪs"],  // en.wiktionary 'बरिस' (Bhojpuri) "Bhojpuri बरिस: year" https://en.wiktionary.org/wiki/बरिस; IPA: regular Devanagari reading as row (आगि /aːɡɪ/: ि = ɪ; inherent a = ə)
+    pis: ["iia", "iia"],  // Jourdan 2002, Pijin trilingual cultural dictionary (PL 526) "iia n. year; an, annee. From: Eng. year." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: row convention IPA = spelling
+    bi: ["yia", "jia"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "year | yia | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row convention IPA = spelling (row writes y as-is? row has no y sample; Bislama y = /j/, so IPA could be /jia/ — kept as spelling per row convention) [verifier: 'year | yia | noun' confirmed. But the Bislama row writes y as j in IPA (yu/ju, yelo/jelo, yestedei/jestedei, yumi/jumi), so the IPA should be jia, not yia]
+    bar: ["Jåhr", "jɔː"],  // English Wiktionary, Bavarian 'Jåhr' (IPA /ˈjɔː/ West Central) "IPA /ˈjɔɐ̯/ (East Central, Northern) ... (most dialects) year" https://en.wiktionary.org/wiki/Jåhr; IPA: Wiktionary East Central IPA (row is Central Bavarian: Wåssa /vɔsɐ), non-syllabic mark dropped [verifier: Word confirmed (year). Wiktionary gives /jɔː/ for West Central and /jɔɐ̯/ for East Central and Northern. The kloa cell in this batch is West Central, and the ro]
+    rif: ["ⴰⵙⴻⴳⴳⵯⴰⵙ", "asəɡːʷas"],  // English Wiktionary, Tarifit 'aseggʷas' "aseggʷas noun m, pl iseggʷasen, iseggʷusa # year" https://en.wiktionary.org/wiki/aseggʷas; IPA: Tarifit Latin orthography (e = ə, doubled = geminate) transliterated to Tifinagh as row does (ⴰⵚⴻⴱⵃⴰⵏ /asˤəbħan)
+    mdh: ["ragun", "raɡun"],  // English Wiktionary, Maguindanao 'ragun' (also in 'year' translation table) "ragun # year" https://en.wiktionary.org/wiki/ragun; IPA: regular Maguindanao orthography as row uses it; stress left unmarked as in several row cells (lupa, kuda)
+    tly: ["sor", "soɾ"],  // Russian Wiktionary, Talysh 'sor' (also en Wiktionary 'year' translation table) "{{сущ tly}} Значение: # год" https://ru.wiktionary.org/wiki/sor; IPA: row writes r = ɾ (dor /doɾ, mor /moɾ)
+    rom: ["berš", "berʃ"],  // English Wiktionary, Romani 'berś' / Pan-Vlax 'berš' (ref. Matras 2002, Romani: A Linguistic Introduction p.39) "Alternative forms: berš (Pan-Vlax) ... # (International Standard) year; from Sanskrit varṣá" https://en.wiktionary.org/wiki/berś; IPA: Pan-Vlax spelling matching row (manuš /maˈnuʃ); š = ʃ
+    kaa: ["jıl", "ʒɯl"],  // Korean Wiktionary (ko.wiktionary), Karakalpak 'jıl' "카라칼파크어 명사 {{IPA|ʒɯl}} # (시간단위) 년. 키릴 표기: жыл" https://ko.wiktionary.org/wiki/jıl; IPA: IPA stated in source; matches row (jew /ʒew)
+    kjh: ["чыл", "tʃɯl"],  // Russian Wiktionary, Khakas 'чыл' "= {{-kjh-}} = {{сущ kjh}} Значение: # год" IPA: regular Khakas Cyrillic as row uses it (чылтыс /tʃɯlˈtɯs)
+    ckt: ["гивин", "ɣiwin"],  // Russian Wiktionary, Chukchi 'гивин' (also en Wiktionary 'year' translation гивин givin) "{{сущ ckt}} Значение: # год" IPA: row reads г = ɣ, в = w (выквын /wəkwən, ӈэгны /ŋeɣnə)
+    pal: ["𐭱𐭭𐭲", "saːl"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "sāl [ŠNT < A šnt | (M sr), N ~] year. ... (index) year sāl" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription sāl; written with the heterogram ŠNT, as the row writes king with heterogram MLKʾ read šāh
+    egy: ["𓆳𓏏𓏤", "renpet"],  // Wiktionary Egyptian rnpt (refs Allen p.107, Faulkner, Loprieno p.59) "rnpt (head=rnp-t:Z1) year; Coptic ⲣⲟⲙⲡⲉ" https://en.wiktionary.org/wiki/rnpt; IPA: Egyptological reading rnpt -> renpet, row convention (sḏt = sedʒet)
+    h_tagalog: ["ᜆᜂᜈ᜔", "taˈʔon"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754) "Taon. pc. Año. Sangtaon, un año. Taontaon ... (Spanish index: Año. Taon. pc.)" https://archive.org/details/vocabulariodelal00noce; IPA: Noceda 'pc' = final stress (taón); vowel hiatus with glottal stop as row bituʔin
+    zh_kf: ["年", "ȵian˥˧"],  // MCPDict point 開封 (Kaifeng) "開封 | 年 ȵian2 (2 = 53)" https://mcpdict.vear.vip/; IPA: MCPDict Kaifeng; row yangping cells (鱼 y˥˧, 人 ʐən˥˧) use ˥˧
+    zh_cq: ["年", "liɛn˨˩"],  // MCPDict point 重慶 (Chongqing) "重慶 | 年 liɛn2 (2 = 21)" https://mcpdict.vear.vip/; IPA: MCPDict Chongqing; row 鱼 y˨˩, 人 zən˨˩ same tone
+    yue_gz: ["年", "nin˨˩˦"],  // MCPDict point 化州 (Huazhou) "化州 | 年 nin4 (4 = 214)" https://mcpdict.vear.vip/; IPA: MCPDict Huazhou; row 鱼 ȵi˨˩˦, 婆 pʰɔ˨˩˦ same tone
+    yue_zs: ["年", "nin˥˩"],  // MCPDict point 中山 (Zhongshan) "中山 | 年 nin4 (4 = 51)" https://mcpdict.vear.vip/; IPA: MCPDict Zhongshan; row 魚 ŋy˥˩, 人 jɐn˥˩ same tone
+    cjy_xz: ["年", "niɛ̃˧˩"],  // MCPDict point 忻州 (Xinzhou) "忻州 | 年 niɛ̃2 (2 = 31)" https://mcpdict.vear.vip/; IPA: MCPDict Xinzhou; row 人 ʐəŋ˧˩ same tone
+    cjy_lv: ["年", "niɪ˦˦"],  // MCPDict point 離石 (Lishi) "離石 | 年 niɪ2 (2 = 44)" https://mcpdict.vear.vip/; IPA: MCPDict Lishi; row 人 zʌŋ˦˦ same tone
+    gan_yc: ["年", "ȵien˧˧"],  // MCPDict point 宜春 (Yichun) "宜春 | 年 ȵien2 (2 = 33)" https://mcpdict.vear.vip/; IPA: MCPDict Yichun; row 人 ȵin˧˧ same tone
+    gan_ja: ["年", "ȵiɛn˩˩"],  // MCPDict point 吉安 (Ji'an) "吉安 | 年 ȵiɛn2 (2 = 11)" https://mcpdict.vear.vip/; IPA: MCPDict Ji'an; row 鱼 ŋiɛ˩˩ same tone
   }
 };

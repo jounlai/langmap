@@ -845,6 +845,11 @@ WORDS.window = {
     shy: "plain",
     ses: "plain",
     kim: "plain",
+    qwc: "other",
+    egy: "plain",
+    zh_jn: "chuang",
+    zh_hf: "chuang",
+    zh_xa: "chuang",
   },
   routes: {
     wind: {"color":"#0891b2","emoji":"🌬️","en":"built on the wind (window, vindue, ventana)","ja":"風からできた語（window, vindue, ventana）","ko":"바람에서 나온 말 (window, vindue, ventana)","zh":"由“风”构成（window, vindue, ventana）","yue":"由「風」構成（window, vindue, ventana）","vi":"tạo từ chữ gió (window, vindue, ventana)","th":"สร้างจากคำว่าลม (window, vindue, ventana)","id":"dibentuk dari kata angin (window, vindue, ventana)","hi":"हवा के शब्द से बना (window, vindue, ventana)","de":"vom Wind gebildet (window, vindue, ventana)","fr":"construit sur le vent (window, vindue, ventana)","it":"costruito sul vento (window, vindue, ventana)","es":"formado sobre el viento (window, vindue, ventana)","pt":"formado sobre o vento (window, vindue, ventana)","ru":"построено на слове для ветра (window, vindue, ventana)","uk":"побудоване на слові для вітру (window, vindue, ventana)","ar":"مبني على الريح (window, vindue, ventana)","he":"בנוי על הרוח (window, vindue, ventana)","sw":"limejengwa juu ya upepo (window, vindue, ventana)"},
@@ -1640,5 +1645,10 @@ WORDS.window = {
     shy: ["tanuzeṛt", "tanuzərˤt"],  // fr.wiktionary tanuzeṛt (chaoui), Lingua Libre recording (Batna) "tanuzeṛt — nom — Fenêtre." https://fr.wiktionary.org/wiki/tanuzeṛt; IPA: Row rules e→ə, emphatic dot→ˤ
     ses: ["tokora", "tokora"],  // fr.wiktionary tokora (songhaï koyraboro senni) "tokora — nom — (architecture) Fenêtre." https://fr.wiktionary.org/wiki/tokora; IPA: Regular row orthography
     kim: ["солооӄай", "soloːqaj"],  // fr.wiktionary солооӄай (tofalar) "солооӄай — nom — Fenêtre." IPA: Row convention doubled vowel→ː (һортооӄа /hortoːqa)
+    qwc: ["tʼuqu", "tʼuqu"],  // González Holguín 1608, Vocabulario (archive.org vocabulariodelal01gonz), both halves "Ttoco. Alhazena, ventana. / Ventana: Cahuarcuna ttoco." https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial 'tt' = ejective tʼ; o = /u/ before q; row marks ejectives with ʼ (huntʼa)
+    egy: ["𓋴𓄞𓂧𓍼𓉐", "seʃed"],  // en.wiktionary sšd (Egyptian), Etymology 3, citing TLA, Erman & Grapow, Faulkner "sšd (Late Egyptian) noun: window in general, especially the royal palace window of appearance; /sɛʃɛd/ 'seshed'; Coptic ϣⲟⲩϣⲧ" https://en.wiktionary.org/wiki/sšd; IPA: Egyptological convention seshed, in the row's style
+    zh_jn: ["窗子", "tʂʰuɑŋ˨˩˧ tsɿ"],  // lexibank beidasinitic Jinan 252_window "Jinan,252_window,tʂʰuaŋ²¹³tsɿ⁰,窗 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beida tʂʰuaŋ²¹³ is yinping, which the row writes ˨˩˧ (星 ɕiŋ˨˩˧). The row writes this rhyme as ɑŋ (太阳 iɑŋ). Neutral 子 is untoned as in the row
+    zh_hf: ["窗子", "tʂʰuɑ̃˨˩˨ tə"],  // lexibank beidasinitic Hefei 252_window "Hefei,252_window,tʂʰuɑ̃²¹²tsə⁰,窗 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beida tʂʰuɑ̃²¹² is yinping, which the row writes ˨˩˨ (山 ʂɐ̃˨˩˨). Neutral 子 is tə as elsewhere in the row
+    zh_xa: ["窗户", "pfʰaŋ˨˩ xu"],  // lexibank beidasinitic Xi'an 252_window "XiAn,252_window,pfʰɑŋ²¹xu⁰,窗 戶" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Yinping ˨˩ as the row writes it (山 sã˨˩). The row writes this rhyme as aŋ (房子 faŋ˨˦). Neutral 户 is untoned
   },
 };

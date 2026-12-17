@@ -540,6 +540,29 @@ WORDS.stand = {
     cic: "plain",
     zdj: "plain",
     lep: "plain",
+    acw: "plain",
+    pnb: "plain",
+    mrw: "plain",
+    bar: "steh",
+    rif: "plain",
+    tzm: "plain",
+    njo: "plain",
+    tkl: "plain",
+    yur: "plain",
+    chk: "plain",
+    dak: "plain",
+    jup: "plain",
+    mdr: "plain",
+    egy: "plain",
+    qwc: "plain",
+    ko_kp: "plain",
+    ko_jl: "plain",
+    ko_hg: "plain",
+    th_n: "plain",
+    ja_kg: "plain",
+    ja_hak: "plain",
+    ar_iq: "plain",
+    ar_gulf: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1037,5 +1060,28 @@ WORDS.stand = {
     cic: ["híkkiʼya", "híkːiʔja"],  // en.wiktionary 'híkkiꞌya' (Chickasaw), via kaikki extract "híkkiꞌya verb: to stand; to stand in. X-grade of hika. IPA /hík.kiʔ.ja/" https://en.wiktionary.org/wiki/h%C3%ADkki%EA%9E%8Cya; IPA: Wiktionary IPA /hík.kiʔ.ja/, geminate written ː as in row (ittiʼ /itːiʔ)
     zdj: ["uhima", "uhima"],  // fr.wiktionary 'être debout' translations "* {{T|zdj}} : {{trad|zdj|uhima}}" https://fr.wiktionary.org/wiki/%C3%AAtre_debout; IPA: Regular orthography; infinitive u-/hu- like row verbs (ulala, hula)
     lep: ["ᰌᰧᰵᰶ", "diŋ"],  // fr.wiktionary 'être debout' translations "* {{T|lep}} : {{trad|lep|ᰌᰧᰵᰶ}}" https://fr.wiktionary.org/wiki/%C3%AAtre_debout; IPA: ᰌ d, ᰧ i, ᰵ final ŋ (ᰣᰫᰵ /ʔuŋ), ran not transcribed as in row
+    acw: ["يوقف", "jiwɡaf"],  // en.wiktionary وقف (Hijazi Arabic) "IPA /wa.ɡaf/ /wi.ɡif/; np=يِوْقَف nptr=yiwgaf — # to stop # to stand" https://en.wiktionary.org/wiki/وقف; IPA: Wiktionary IPA plus the imperfect transliteration yiwgaf, in the row's imperfect 3sg
+    pnb: ["کھلونا", "kʰəloːɳaː"],  // en.wiktionary ਖਲੋਣਾ (Punjabi), Shahmukhi alt "pa-verb sha=کھلونا — # to stand # to stop, halt, wait" https://en.wiktionary.org/wiki/ਖਲੋਣਾ; IPA: regular reading of khaloṇā in the row's style (eat کھانا /kʰaːɳaː/)
+    mrw: ["tindeg", "tindəɡ"],  // en.wiktionary tindeg (Maranao) "mrw-verb tindëg — # to stand" https://en.wiktionary.org/wiki/tindeg; IPA: the headword tindëg marks e = ə; regular orthography otherwise, in the row's style (minom)
+    bar: ["steh", "ʃdeː"],  // Wiktionary (Bavarian entry 'steh', via kaikki.org wiktextract) "steh — verb: to stand (to be upright, support oneself on the feet in an erect position); IPA /ˈʃd̥eː/"; IPA: Wiktionary /ˈʃd̥eː/, written in the row's plain style (no devoicing diacritic, no stress mark on one syllable)
+    rif: ["ⴱⴻⴷⴷ", "bədː"],  // WOLD Tarifiyt Berber 'to stand' ƀədd + Wiktionary Tarifit 'bedd' [βədː] "WOLD: to stand | ƀədd | β ə dː; Wiktionary: bedd — to stand, to stand up"; IPA: WOLD/Wiktionary [βədː], written phonemic as /bədː/ like the row's other cells; ⴻ for schwa, as the row writes (ⵜⵉⵖⵎⴻⵙⵜ)
+    tzm: ["ⴱⴷⴷ", "bədː"],  // Wiktionary (Central Atlas Tamazight entry 'ⴱⴷⴷ', via kaikki.org) "ⴱⴷⴷ — to stand; to stop; IPA /bdd/ [βəd̪(ː)]"; IPA: Wiktionary /bdd/ [βəd̪(ː)], written phonemic as /bədː/
+    njo: ["noktak", "nuktak"],  // Wiktionary (Chungli Ao entry 'noktak', via kaikki.org) "noktak — verb: to stand; /nuk˩.tak˧/"; IPA: Wiktionary /nuk˩.tak˧/ without tones
+    tkl: ["tū", "tuː"],  // Wiktionary (Tokelauan entry 'tū', via kaikki.org) "tū — verb (intransitive): to stand; to stop; [ˈtuː]"; IPA: Wiktionary [ˈtuː]
+    yur: ["ʼooloʼopekʼ", "ʔɔːlɔʔɔpekʼ"],  // Wiktionary (Yurok entry "'oolo'opek'", via kaikki.org; also 'stand' translation table) "'oolo'opek' — verb: stand; /ʔɔːlɔʔɔpekʼ/"; IPA: Wiktionary /ʔɔːlɔʔɔpekʼ/; the same -pekʼ verb form as the row's eat (nepekʼ) and drink (ʼahspekʼ)
+    chk: ["uta", "uta"],  // Wiktionary (Chuukese entry 'uta', via kaikki.org) "uta — verb: to stand up"; IPA: Chuukese spelling read the way the row reads it, letter for letter
+    dak: ["nážiŋ", "náʒĩ"],  // Wiktionary (Dakota entry 'nážį'), respelled in the row's iŋ orthography "nážį — verb: stand, be standing"; IPA: Dakota spelling read in its own system (ž = ʒ, į = ĩ) [verifier: Wiktionary dak 'nážį': stand, be standing, confirmed. Row writes nasal i as iŋ (íŋyaŋ, siŋté), not į; respelled]
+    jup: ["gʼet", "ɡʼet"],  // WOLD Hup, 'to stand' "Hup | to stand | g’et- | g’ e t"; IPA: WOLD verb stem; glottalised stop written with ʼ, as the row does (dʼapṹh)
+    mdr: ["mekkeqdeq", "mɛkːɛʔdɛʔ"],  // Wiktionary Mandar entry 'mekkeqdeq'; 'stand' translation table "mekkeqdeq — verb: to stand; IPA /mɛkːɛʔdɛʔ/"; IPA: Wiktionary pronunciation /mɛkːɛʔdɛʔ/
+    egy: ["𓊢𓂝𓂻", "aːhaː"],  // en.wiktionary ꜥḥꜥ (refs Egyptian lexicon; Coptic ⲱϩⲉ descendant); hieroglyph codes from the Wiktionary head aHa-a:D54 via the WikiHiero table (aHa=P6, a=D36) "ꜥḥꜥ ... Verb: (intransitive) to stand up (+ r: to rise up against)" https://en.wiktionary.org/wiki/ꜥḥꜥ; IPA: Row's Egyptological reading: ꜥ→aː (row rꜥ raː, wꜥ waː, ꜥb aːb), ḥ→h (nḥt nehet); ꜥḥꜥ→aːhaː
+    qwc: ["sayay", "sajaj"],  // Arte y vocabulario en la lengua general del Peru (Antonio Ricardo, Lima 1603), Quechua–Spanish part "Sayani. estar en pie, o al[çarse]" https://archive.org/details/arteyvocabulario00barc; IPA: Citation form sayani (1sg) → infinitive -y like row mikhuy/tiyay; y→j as in row tijaj
+    ko_kp: ["서다", "sʌda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan; 우리말샘 서다「001」 "45_standv NorthernPyongan se- ; SouthernPyongan se-; 우리말샘: 서다 [서다] 사람이나 동물이 발을 땅에 대고 다리를 쭉 뻗으며 몸을 곧게 하다" https://opendict.korean.go.kr/search/searchResult?query=서다; IPA: 우리말샘 pronunciation [서다]; ʌ as in the row's 먹다 mʌk̚t͈a
+    ko_jl: ["서다", "səda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern Jeolla; 우리말샘 서다 "45_standv NorthernJeolla se- 'stand (v.)' (Southern Jeolla innata = 인나다, '일어나다'의 방언 per 우리말샘, i.e. 'get up')" https://opendict.korean.go.kr/search/searchResult?query=서다; IPA: 우리말샘 [서다]; the row writes ㅓ as ə (버터 pətʰə)
+    ko_hg: ["서다", "sʌda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Hamgyong; 우리말샘 서다 "45_standv NorthernHamgyong se- ; SouthernHamgyong se- 'stand (v.)'" https://github.com/lexibank/robbeetsaltaic; IPA: 우리말샘 [서다]; ʌ as in the row's 먹다 mʌk̚t͈a
+    th_n: ["ยืน", "jɯːn˧"],  // IDS (lexibank/ids, Peiros) Khamuang (Chiang Mai variety) "404 stand | jɨ:n.2" https://github.com/lexibank/ids; IPA: IDS tone 2 = row mid ˧ (นอน nɔ:n.2 = row nɔːn˧); ɯ as the row writes it (เลือด lɯat)
+    ja_kg: ["立っ", "taʔ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Kagoshima; Wikipedia 'Kagoshima verb conjugations' "robbeetsaltaic 45_standv Kagoshima taʔ; Wikipedia: 立つ tatsu (stand) → 立っ taʔ" https://en.wikipedia.org/wiki/Kagoshima_verb_conjugations; IPA: Source transcription taʔ; final ʔ as the row writes it (右 miʔ, 火っ çiʔ)
+    ja_hak: ["立つ", "tatsɯ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Fukuoka "45_standv Fukuoka tatsu 'stand (v.)'" https://github.com/lexibank/robbeetsaltaic; IPA: Row style: ɯ and ts as in ドイツ doitsɯ
+    ar_iq: ["يوگف", "joːɡaf"],  // en.wiktionary وگف (Iraqi Arabic) "Iraqi Arabic: {{IPA|acm|/wi.ɡaf/}} Verb wigaf, np يوگف nptr yōgaf: to stop; to stand" https://en.wiktionary.org/wiki/وگف; IPA: Non-past transliteration yōgaf, given in the row's non-past citation form (ياكل jaːkul)
+    ar_gulf: ["يقوم", "jiɡuːm"],  // en.wiktionary قام (Gulf Arabic) "Gulf Arabic: alter گام gām; {{IPA|afb|/ɡɑːm/|a=Kuwait}}; Verb tr=gām np=يقوم: to stand (up); syn وقف wigaf" https://en.wiktionary.org/wiki/قام; IPA: Gulf q = ɡ per the entry's IPA and alternative spelling گام; non-past yi- prefix as in the row's يمشي jimʃi
   }
 };

@@ -836,6 +836,10 @@ WORDS.island = {
     nan_qz: "dao",
     nan_te: "dao",
     wuu_nb: "dao",
+    hsn: "dao",
+    cpx: "dao",
+    tn: "plain",
+    zh_han: "sima",
   },
   routes: {
     insula: {"color":"#2563eb","emoji":"🏛️","en":"from Latin īnsula (isla, île, Insel)","ja":"ラテン語 īnsula から (isla, île, Insel)","ko":"라틴어 īnsula에서 (isla, île, Insel)","zh":"来自拉丁语 īnsula (isla, île, Insel)","yue":"嚟自拉丁語 īnsula (isla, île, Insel)","vi":"từ tiếng Latinh īnsula (isla, île, Insel)","th":"จากภาษาละติน īnsula (isla, île, Insel)","id":"dari īnsula Latin (isla, île, Insel)","hi":"लैटिन īnsula से (isla, île, Insel)","de":"aus lateinisch īnsula (isla, île, Insel)","fr":"du latin īnsula (isla, île, Insel)","it":"dal latino īnsula (isla, île, Insel)","es":"del latín īnsula (isla, île, Insel)","pt":"do latim īnsula (isla, île, Insel)","ru":"от латинского īnsula (isla, île, Insel)","uk":"від латинського īnsula (isla, île, Insel)","ar":"من اللاتينية īnsula (isla, île, Insel)","he":"מהלטינית īnsula (isla, île, Insel)","sw":"kutoka Kilatini īnsula (isla, île, Insel)"},
@@ -1627,5 +1631,9 @@ WORDS.island = {
     nan_qz: ["岛", "tɔ˥˥˦"],  // en.wiktionary 島 zh-pron (Hokkien: Quanzhou, Jinjiang…) "Sinological IPA (Quanzhou, Jinjiang): /tɔ⁵⁵⁴/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Quanzhou reading; row 上 ˥˥˦
     nan_te: ["岛", "tau˥˨"],  // en.wiktionary 島 zh-pron (Teochew) "( Teochew ) Peng'im: dao2 … Sinological IPA /tau⁵²/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Teochew; row 上 ˥˨ (水 tsui˥˨)
     wuu_nb: ["岛", "tɔ˧˨˥"],  // en.wiktionary 島 zh-pron (Wu, Northern) "Sinological IPA (Ningbo): /tɔ³²⁵/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Ningbo 325 = row 上 (水 sɿ˧˨˥)
+    hsn: ["岛", "tɒu˦˩"],  // en.Wiktionary 島, Changsha dau3, Sinological IPA /tɒu̯⁴¹/ "Changsha (Xiang): dau3; IPA /tɒu̯⁴¹/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Changsha IPA, tone letters as row (水 ɕyei˦˩) [verifier: The IPA is confirmed on the rendered page. The hsn row is written in simplified characters (颈根, 鸟, 云), so the surface becomes 岛, as in the gan and wuu_hz island]
+    cpx: ["岛", "tɒ˦˥˧"],  // en.Wiktionary 島, Putian dor3 (Báⁿ-uā-ci̍ dô̤), /tɒ⁴⁵³/ "Putian: dor3 (Pouseng Ping'ing); dô̤ (Báⁿ-uā-ci̍); IPA /tɒ⁴⁵³/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Putian IPA, tone letters as row (水 tsui˦˥˧) [verifier: The IPA is confirmed on the rendered page. The cpx row uses simplified characters, so the surface becomes 岛.]
+    tn: ["setlhaketlhake", "setɬʰakɛtɬʰakɛ"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "island n., setlhakatlhake; setlhake. / setlhakê N.CL.7 ... same as setlhakêtlhakê, an island" https://archive.org/details/setswana-en; IPA: Matumo marks ê; tlh = /tɬʰ/ as in row (setlhare /setɬʰare/), ê = ɛ as in row (mmê /mːɛ/)
+    zh_han: ["島", "tǝ̄́w"],  // StarLing database bigchina, character 島 "Character: 島 ... Western Han Chinese: tǝ̄́w; Eastern Han Chinese: tǝ̄́w ... English meaning: island" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading, same field as the row
   },
 };

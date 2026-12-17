@@ -179,6 +179,8 @@ WORDS.durian = {
     kaw: "duri",
     et: "duri",
     gl: "english",
+    min: "duri",
+    bjn: "duri",
   },
   family2: {
     su: "duri",
@@ -304,5 +306,7 @@ WORDS.durian = {
     kaw: ["ꦢꦸꦂꦪꦤ꧀", "durjan"],  // Zoetmulder 1982, Old Javanese-English Dictionary, as cited in the English Wiktionary Old Javanese entry 'duryan' "Old Javanese duryan: Noun — durian (tree and fruit). Borrowed from Malay durian. References: Zoetmulder 1982. Descendant: Javanese durèn ꦢꦸꦫꦺꦤ꧀" https://en.wiktionary.org/wiki/duryan; IPA: Romanised Old Javanese as the row writes it: y = /j/, same as the row's surya → ꦱꦸꦂꦪ /surja/. Written in Javanese script with layar for r, the way the row writes surya.
     et: ["durian", "ˈdurian"],  // EKI Sõnaveeb (EKI ühendsõnastik 2026) "durian 1 nimisõna — Kagu-Aasias levinud durianipuu suur ogaline, maitsev, aga haisev vili. Durian meenutab hiiglaslikku kastanimuna." https://sonaveeb.ee/search/unif/dlall/dsall/durian/1/est; IPA: regular Estonian orthography, initial stress (row: vesi /ˈʋesi/)
     gl: ["durián", "duˈɾjaŋ"],  // en.wiktionary durián (Galician) "Galician — From English durian, from Malay durian … Noun: durián m (plural duriáns) — durian" https://en.wiktionary.org/wiki/durián; IPA: regular Galician orthography: stressed á, word-final n = ŋ as row writes (avión /aˈβjoŋ/, can /kaŋ/)
+    min: ["durian", "durian"],  // min.wiktionary durian (Indonesian entry glossed with Minangkabau durian) "durian: {{bahasa|id}} {{-n-|id}} # {{l|min|durian}}" https://min.wiktionary.org/wiki/durian; IPA: Regular Minangkabau spelling
+    bjn: ["durian", "durian"],  // bjn.wiktionary durian (Banjar) "=={{bahasa|bjn}}== durian {{-n-|bjn}} # Durian # buah nang baduri kulitnya" https://bjn.wiktionary.org/wiki/durian; IPA: Regular Banjar spelling (row: banyu /baɲu, api /api)
   },
 };

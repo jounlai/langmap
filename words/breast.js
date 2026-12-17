@@ -581,6 +581,21 @@ WORDS.breast = {
     szy: "susu",
     uga: "plain",
     slr: "emcek",
+    kok: "plain",
+    ks: "plain",
+    lzz: "plain",
+    rif: "plain",
+    mch: "plain",
+    jup: "plain",
+    h_tagalog: "susu",
+    qwc: "plain",
+    pal: "psten",
+    zh_km: "nai",
+    cjy_xz: "nai",
+    es_hn: "plain",
+    es_sv: "plain",
+    es_ni: "plain",
+    es_bo: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1136,5 +1151,20 @@ WORDS.breast = {
     szy: ["cucu", "tsutsu"],  // English Wiktionary, Sakizaya entry cucu "cucu noun: breast; milk. Inherited from Proto-Austronesian *susu. /t͡su.ˈt͡su/" https://en.wiktionary.org/wiki/cucu; IPA: Wiktionary IPA, with c=ts as in the row (cacay /tsatsaj/)
     uga: ["𐎇𐎄", "zaduː"],  // English Wiktionary, Ugaritic entry 𐎇𐎄 "𐎇𐎄 (zd, zadû) noun: breast" https://en.wiktionary.org/wiki/%F0%90%8E%87%F0%90%8E%84; IPA: Wiktionary vocalisation zadû in the row's reconstruction style (𐎉𐎁 /tˤaːbu/)
     slr: ["emcek", "emʝex"],  // English Wiktionary, Salar entry emcek "emcek noun: breast (emciği, emcekler). /emʝex/, /ent͡ɕix/" https://en.wiktionary.org/wiki/emcek; IPA: Wiktionary IPA (first variant)
+    kok: ["थान", "tʰaːn"],  // IndoWordNet (CFILT), Konkani synset 1962 (Hindi स्तन 'either of two soft fleshy milk-secreting glandular organs on the chest of a woman') "synonyms: ['थान', 'स्तन', 'मोमे']" https://www.cfilt.iitb.ac.in/indowordnet/fetch_synset?synset_id=1962&langno=8&pos=noun; IPA: Devanagari read by the row's rule (थ = /tʰ/, ा = /aː/; cf. खावप /kʰaːʋəp/)
+    ks: ["بَب", "bab"],  // IndoWordNet (CFILT), Kashmiri synset 1962 (woman's milk-giving breast) "synonyms: ['بَب ، مۄم'] — gloss: زنانہِ ہِنٛدِ چھاتہِ پٮ۪ٹھ ... ییٚمہِ سۭتۍ سۄ پَننِس بَچَس ..." https://www.cfilt.iitb.ac.in/indowordnet/fetch_synset?synset_id=1962&langno=7&pos=noun; IPA: vowelled Kashmiri spelling (zabar = /a/), read the same way as the row's نَب /nab/
+    lzz: ["ბუძი", "budzi"],  // Wiktionary (Laz entry 'ბუძი', via kaikki.org) "ბუძი — noun: breast; teat"; IPA: Georgian-script letters read one-to-one (ძ = dz)
+    rif: ["ⵉⴱⴱⴻⵛ", "ibːəʃ"],  // WOLD Tarifiyt Berber 'the breast' ibbəš "WOLD: the breast | ibbəš | i bː ə ʃ"; IPA: WOLD segments i bː ə ʃ; written in Tifinagh
+    mch: ["dojü", "dohʷɨ"],  // Wiktionary (Ye'kwana entry 'dojü', via kaikki.org) "dojü — noun: breast (of a woman); [dohʷɨ]"; IPA: Wiktionary [dohʷɨ]; the row writes j as hʷ before ü the same way (jümü /hʷɨmɨ/)
+    jup: ["pǔd", "pǔd"],  // WOLD Hup, 'the breast' "Hup | the breast | pǔd | p ǔ/u d"; IPA: WOLD phonemic form; the row writes surface = IPA
+    h_tagalog: ["ᜐᜓᜐᜓ", "ˈsuso"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754 and 1860 eds.), s.v. Soso "Soso pp. Pecho, Teta, Ubre. Vm, Mamar." https://archive.org/details/vocabulariodelal00noce; IPA: Noceda pp. (penultimate stress); en.wiktionary suso 'breast' (anatomy) plain tl-pr
+    qwc: ["ñuñu", "ɲuɲu"],  // González Holguín, Vocabulario de la lengua general de todo el Peru llamada lengua Qquichua (1608; archive.org vocabulariodelal01gonz) "Ñuñu. La leche o teta, o ubre de muger, o de toda animal. ... Teta de toda hembra ñuñu." https://archive.org/details/vocabulariodelal01gonz; IPA: regular orthography ñ = /ɲ/ as in row (waɲuj)
+    pal: ["𐭯𐭩𐭮𐭲𐭠𐭭", "pestaːn"],  // MacKenzie, A Concise Pahlavi Dictionary (1971; archive.org a-concise-pahlavi-dictionary) "pestān [pyst'n' | N ~] breast." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription pestān; script = his Pahlavi spelling pyst'n mapped letter-for-letter as row does (eat xwardan 𐭧𐭥𐭫𐭲𐭭)
+    zh_km: ["奶", "næ˥˧"],  // reading næ3(53) chosen to match the row (奶奶 næ˥˧); Wiktionary dial-syn 乳房 (Kunming: 奶); reading MCPDict 昆明 "Kunming | 奶; MCPDict 昆明 奶 næ1(44); næ3(53) 牛奶" https://en.wiktionary.org/wiki/乳房; IPA: MCPDict Kunming default reading (the 53 reading is given only for 牛奶 'milk'); row 千 ˦˦ same tone
+    cjy_xz: ["奶", "næ˧˩˧"],  // Wiktionary dial-syn 乳房 (Xinzhou: 奶, 奶奶, 奶牛 …); reading MCPDict 忻州 "Xinzhou | 奶 , 奶奶 , 奶牛 , 奶牛牛; MCPDict 忻州 奶 næ1(313)" https://en.wiktionary.org/wiki/乳房; IPA: MCPDict Xinzhou, only reading
+    es_hn: ["chiche", "ˈtʃitʃe"],  // Diccionario de americanismos (ASALE), chiche "chiche. (Del nahua chichi, mama, teta). I. 1. f. Gu, Ho, ES, Ni; m. Bo, Ar:NO, pop … Pecho, mama de la mujer." https://www.asale.org/damer/chiche; IPA: Regular Spanish orthography (ch = tʃ), stress on the penult as in the row's samples
+    es_sv: ["chiche", "ˈtʃitʃe"],  // Diccionario de americanismos (ASALE), chiche "I. 1. f. Gu, Ho, ES, Ni … Pecho, mama de la mujer." https://www.asale.org/damer/chiche; IPA: Regular Spanish orthography
+    es_ni: ["chiche", "ˈtʃitʃe"],  // Diccionario de americanismos (ASALE), chiche "I. 1. f. Gu, Ho, ES, Ni … Pecho, mama de la mujer." https://www.asale.org/damer/chiche; IPA: Regular Spanish orthography
+    es_bo: ["chiche", "ˈtʃitʃe"],  // Diccionario de americanismos (ASALE), chiche "I. 1. … m. Bo, Ar:NO, pop … Pecho, mama de la mujer. … 3. m. Bo, Ar:NO. Pezón femenino. pop." https://www.asale.org/damer/chiche; IPA: Regular Spanish orthography. Note: popular register; the es parent and es_gt use seno
   }
 };

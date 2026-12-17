@@ -1199,6 +1199,7 @@ WORDS.horse = {
     mkz: "ghotaka",
     nmn: "plain",
     ayl: "hisan",
+    p_hmx: "plain",
   },
   routes: {
     ekwos: {"color":"#2563eb","emoji":"🏇","en":"Proto-Indo-European *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ja":"印欧祖語 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ko":"인도유럽 조어 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","zh":"原始印欧语 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","yue":"原始印歐語 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","vi":"tiếng Ấn-Âu nguyên thủy *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","id":"Proto-Indo-Eropa *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","hi":"आदि-भारोपीय *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","de":"urindogermanisch *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","fr":"le proto-indo-européen *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","it":"il protoindoeuropeo *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","es":"el protoindoeuropeo *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","pt":"o proto-indo-europeu *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ru":"праиндоевропейское *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","uk":"праіндоєвропейське *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ar":"الهندو-أوروبية الأم *h₁éḱwos (equus، ἵππος، अश्वः، اسب)","he":"הפרוטו-הודו-אירופית *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","sw":"Kihindi-Kiulaya asilia *h₁éḱwos (equus, ἵππος, अश्वः, اسب)"},
@@ -2378,5 +2379,6 @@ WORDS.horse = {
     mkz: ["kuda", "kuda"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     nmn: ["píi sí", "pii si"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
     ayl: ["حصان", "ħsˤaːn"],  // Dickinson, Eerik (2004) Spoken Libyan Arabic (Dunwoody Press), archive.org full text, conversation texts (the row's own cited source) "zayy maa dguul ... jjmall wallaa lahsaan. — translation: '... as they say, a ... camel or horse.'" https://archive.org/details/SpokenLibyanArabic; IPA: Dickinson's transcription l-ḥṣaan, with the dots lost in the OCR ('lahsaan'), shows the short Libyan form ḥṣaan (initial vowel dropped, like the row's camel جمل /ʒmal). ħ and sˤ come from the standard spelling حصان. Long aa is written /aː/ as in the row (naːr).
+    p_hmx: ["*mjænˣ", "mjæn"],  // Ratliff, Martha 2010, Hmong-Mien Language History, pp. 45, 277 (as cited in English Wiktionary 'nees', White Hmong) "From {{inh|mww|hmn-pro|*mjænᴮ|t=horse}}, borrowed from Sino-Tibetan *k-m-raŋ ~ s-raŋ via Tibeto-Burman *mraŋ ... {{R:hmx-pro:Ratliff 2010|pages=45; 277}}" https://en.wiktionary.org/wiki/nees; IPA: Ratliff reconstruction notation. Ratliff tone B is written ˣ in the row (row fire *douˣ, fish *mbrəuˣ, dog *qluwˣ = Ratliff B tones), and the tone mark is dropped in the IPA as in the row.
   }
 };

@@ -681,6 +681,7 @@ WORDS.soap = {
     hak_hl: "other",
     zh_cd: "feizao",
     nan_pn: "sabun",
+    crk: "wash",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1368,5 +1369,6 @@ WORDS.soap = {
     hak_hl: ["茶箍", "tsʰa˥˥ ku˥˧"],  // 教育部臺灣客家語常用詞辭典 via moedict.tw/h/茶箍 "茶箍 四⃞ca¹¹gu²⁴ 海⃞ca⁵⁵gu⁵³ … 一種清潔用品。" https://www.moedict.tw/h/%E8%8C%B6%E7%AE%8D.json; IPA: MOE Hailu ca55 gu53 → tsʰa˥˥ ku˥˧
     zh_cd: ["肥皂", "fei˨˩ tsau˨˩˧"],  // en.wiktionary 肥皂 (Chengdu pron + Dialectal synonyms of 肥皂) "(Chengdu) Sichuanese Pinyin fei2 zao4 — Sinological IPA /fei²¹ t͡sau²¹³/; dial-syn: 'Chengdu 洋鹼, 肥皂'" https://en.wiktionary.org/wiki/肥皂; IPA: Wiktionary Chengdu IPA; the row writes yangping as ˨˩ (熊 ɕioŋ˨˩) and uses bare affricates
     nan_pn: ["雪文", "sa˦˦˥ bun˨˧"],  // en.wiktionary 雪文 (Hokkien Penang pron) + Dialectal synonyms of 肥皂 "(Hokkien: Penang, Singapore) ... Sinological IPA (Penang): /sa⁴⁴⁵⁻⁴⁴ bun²³/; dial-syn: 'Penang (Hokkien) 雪文'" https://en.wiktionary.org/wiki/雪文; IPA: Wiktionary Penang IPA in citation tones, as the row writes them (火 hue˦˦˥, 雲 hun˨˧)
+    crk: ["ᑭᓰᐯᑭᓂᑲᐣ", "kisiːpeːkinikan"],  // itwêwina Plains Cree dictionary, entry kisîpêkinikan, citing Wolvengrey 2001 Cree: Words "kisîpêkinikan NI-1 — soap; cleansing agent (CW)" https://itwewina.altlab.app/search?q=soap; IPA: Standard Roman Orthography is phonemic; syllabics follow the standard mapping
   },
 };

@@ -497,6 +497,23 @@ WORDS.grease = {
     shi: "plain",
     ses: "plain",
     myp: "plain",
+    mak: "plain",
+    agx: "plain",
+    rut: "plain",
+    tkr: "plain",
+    udi: "plain",
+    yrk: "plain",
+    dak: "plain",
+    ptrk: "yag",
+    akk: "plain",
+    sux: "plain",
+    rif: "plain",
+    mh: "plain",
+    tzm: "plain",
+    ofs: "faitaz",
+    tkl: "plain",
+    pal: "plain",
+    qwc: "plain",
   },
   routes: {
     faitaz: {"color":"#2563eb","emoji":"🧈","en":"Proto-Germanic *faitaz (fat, Fett, vet)","ja":"ゲルマン祖語 *faitaz (fat, Fett, vet)","ko":"게르만 조어 *faitaz (fat, Fett, vet)","zh":"原始日耳曼语 *faitaz (fat, Fett, vet)","yue":"原始日耳曼語 *faitaz (fat, Fett, vet)","vi":"tiếng German nguyên thủy *faitaz (fat, Fett, vet)","th":"ภาษาเจอร์แมนิกดั้งเดิม *faitaz (fat, Fett, vet)","id":"Proto-Jermanik *faitaz (fat, Fett, vet)","hi":"आदि-जर्मनिक *faitaz (fat, Fett, vet)","de":"urgermanisch *faitaz (fat, Fett, vet)","fr":"le proto-germanique *faitaz (fat, Fett, vet)","it":"il protogermanico *faitaz (fat, Fett, vet)","es":"el protogermánico *faitaz (fat, Fett, vet)","pt":"o protogermânico *faitaz (fat, Fett, vet)","ru":"прагерманское *faitaz (fat, Fett, vet)","uk":"прагерманське *faitaz (fat, Fett, vet)","ar":"الجرمانية الأم *faitaz (fat، Fett، vet)","he":"הפרוטו-גרמאנית *faitaz (fat, Fett, vet)","sw":"Kijerumani asilia *faitaz (fat, Fett, vet)"},
@@ -965,5 +982,22 @@ WORDS.grease = {
     shi: ["ⵜⴰⴷⵓⵏⵜ", "tadunt"],  // en.wiktionary tadunt (Tashelhit) "tadunt — grease; fat; tallow. IPA /tadunt/" https://en.wiktionary.org/wiki/tadunt; IPA: en.wiktionary IPA; Tifinagh by the row's regular letter mapping
     ses: ["maani", "maːni"],  // fr.wiktionary maani (Songhaï koyraboro senni); fr 'graisse' translations "maani — Graisse." https://fr.wiktionary.org/wiki/maani; IPA: row: doubled vowel = long (nuune /nuːne)
     myp: ["xahíai", "ʔahíai"],  // fr.wiktionary xahíai (Pirahã) "xahíai — Graisse." https://fr.wiktionary.org/wiki/xahíai; IPA: row: x = ʔ
+    mak: ["janna", "ˈdʒanːa"],  // Wiktionary Makasar 'janna' (kaikki Makasar) "janna — noun: fat, grease /ˈɟanːa/" https://en.wiktionary.org/wiki/janna; IPA: Wiktionary IPA, j rendered dʒ as in row (jeʼneʼ /ˈdʒeʔneʔ)
+    agx: ["мав", "maw"],  // IDS Aghul 5-791 'grease, fat' "5-791 | Aghul | мав" https://ids.clld.org/parameters/5-791; IPA: regular Aghul Cyrillic word-finally as in Lezgic)
+    rut: ["йых", "jɨχ"],  // IDS Rutul 5-791 'grease, fat' "5-791 | Rutul | йых" https://ids.clld.org/parameters/5-791; IPA: Rutul Cyrillic: х=/χ/ vs (row хьед /xed), ы=/ɨ/
+    tkr: ["маъа", "maʔa"],  // IDS Tsakhur 5-791 'grease, fat' "5-791 | Tsakhur | маъа" https://ids.clld.org/parameters/5-791; IPA: Tsakhur Cyrillic: ъ between vowels = /ʔ/
+    udi: ["зейт", "zejt"],  // IDS Udi 5-791 'grease, fat' "5-791 | Udi | зейт" https://ids.clld.org/parameters/5-791; IPA: regular Udi Cyrillic
+    yrk: ["юрˮ", "jurʔ"],  // NorthEuraLex (Dellert 2020) Tundra Nenets, concept 355 'fat': юрˮ [jurʔ] "5-791 | Nenets | tuʔʔ (Phonemic)" https://ids.clld.org/parameters/5-791; IPA: IDS phonemic; Nenets Cyrillic ˮ = /ʔ/ as in row (иˮ /iʔ) [verifier: IDS gives only a phonemic tuʔʔ with no Cyrillic, so the drafted туˮ spelling is inferred. It is also identical to the plural of row ту 'fire'. The Nenets row fo]
+    dak: ["wíhdi", "wíhdi"],  // English Wiktionary Dakota entry wíhdi (via kaikki.org Dakota extract) "wíhdi (noun): grease" https://en.wiktionary.org/wiki/w%C3%ADhdi; IPA: Row orthography rule: Dakota spelling is read letter for letter with the acute kept, as in the row's thezí /tʰezí/ and wíyaka /wíjaka/. The source gives no IPA. Dakota also has ihdí 'grease; oil; animal fat'.
+    ptrk: ["*yāg", "jaːɡ"],  // English Wiktionary Reconstruction:Proto-Turkic/yāg (kaikki.org extract) "*yāg (noun): fat, butter, lard, thick" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/y%C4%81g; IPA: Row convention: *y becomes j (row *yar-kānat /jarkaːnat/) and ā becomes aː
+    akk: ["𒉌", "ʃamnu"],  // English Wiktionary Akkadian šamnum (kaikki.org), plus the Sumerian entry 𒉌 i₃ 'fat, tallow' "šamnum (noun, m): oil, fat, cream; IPA /ˈʃam.num/" https://en.wiktionary.org/wiki/%C5%A1amnum; IPA: Source IPA with mimation dropped. Written with the logogram Ì (𒉌, Unicode NI). The gloss includes 'fat', so it fits this meaning.
+    sux: ["𒉌", "i"],  // English Wiktionary Sumerian entry 𒉌 (kaikki.org Sumerian extract) "𒉌 (noun): fat, tallow — i₃, ia₃" https://en.wiktionary.org/wiki/%F0%92%89%8C; IPA: Reading i₃ with the index number dropped, as the row writes 𒃲 /ɡal/
+    rif: ["ⵜⴰⴷⵓⵏⵜ", "θɛðʊnt"],  // English Wiktionary Tarifit entry tadunt (kaikki.org Tarifit extract) "tadunt (noun, f, no plural): fat, grease; [θɛ.ðʊnt]" https://en.wiktionary.org/wiki/tadunt; IPA: Phonetic IPA from the source without syllable dots, as the row does for ⴰⵖⵔⵓⵎ /ɑʁɾˤʊmˤ/. Tifinagh written letter for letter (t-a-d-u-n-t). Central Atlas Tamazight has the same word, ⵜⴰⴷⵓⵏⵜ.
+    mh: ["kūriij", "kirˠijitʲ"],  // English Wiktionary Marshallese entry kūriij (kaikki.org Marshallese extract) "kūriij (noun): grease; fat (of meat); blubber; [kɯrˠiːtʲ], /kirˠijitʲ/; borrowed from English grease" https://en.wiktionary.org/wiki/k%C5%ABriij; IPA: The source's phonemic (Bender-style) IPA, the style the row uses (e.g. bao /pˠæɰwɛw/)
+    tzm: ["ⵜⴰⴷⵓⵏⵜ", "tadunt"],  // English Wiktionary Central Atlas Tamazight entry ⵜⴰⴷⵓⵏⵜ (kaikki.org extract) "ⵜⴰⴷⵓⵏⵜ (tadunt) noun, feminine: fat; /tadunt/, [θæðu̞n̪θ]" https://en.wiktionary.org/wiki/%E2%B5%9C%E2%B4%B0%E2%B4%B7%E2%B5%93%E2%B5%8F%E2%B5%9C; IPA: The source's phonemic IPA, the style the row uses (ⵜⴰⴷⴰⵡⵜ /tadawt/)
+    ofs: ["fat", "fat"],  // English Wiktionary Old Frisian entry fat (kaikki.org Old Frisian extract) "fat (noun, masculine): fat; /ˈfat/; from Proto-West Germanic *fait" https://en.wiktionary.org/wiki/fat; IPA: Source IPA with the stress mark dropped on a monosyllable (row swart /swart/)
+    tkl: ["gako", "ŋako"],  // English Wiktionary Tokelauan entry gako (kaikki.org Tokelauan extract) "gako (noun): fat, lard; wax; grease; [ˈŋa.ko]; from Proto-Polynesian *ŋako" https://en.wiktionary.org/wiki/gako; IPA: Source IPA without stress or dots, matching the row's plain style (manava /manava/)
+    pal: ["𐭯𐭩𐭧", "piːh"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "pīh [TLBA = A trb; pyh | N ~] fat, tallow. (English index: fat (n.) čarbišn, pīh; tallow pīh)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription pīh, phonetic spelling pyh; final h written 𐭧 as in row 𐭬𐭠𐭧 maːh, 𐭢𐭩𐭠𐭧 ɡijaːh
+    qwc: ["wira", "wiɾa"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Spanish–Quechua part; Arte y vocabulario en la lengua general del Peru (Antonio Ricardo, 1586/1603) "Seuo, y toda gordura. Vira. / (1603) Vira. manteca, o cosa gorda. / Grossura. vira." https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial v=w; row normalised spelling and IPA (r→ɾ as in paɾa, waɾmi)
   }
 };

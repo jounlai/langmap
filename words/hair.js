@@ -651,6 +651,23 @@ WORDS.hair = {
     shi: "plain",
     zdj: "plain",
     atj: "plain",
+    acw: "sar",
+    quz: "plain",
+    nrf: "capillus",
+    gan: "fa",
+    tlh: "plain",
+    rif: "plain",
+    jup: "plain",
+    egl: "capillus",
+    ltg: "plain",
+    sux: "sar",
+    pal: "mauda",
+    qwc: "plain",
+    ko_bus: "plain",
+    ko_hg: "plain",
+    ko_jl: "plain",
+    ja_aom: "plain",
+    ar_tn: "sar",
   },
   routes: {
     hera: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hērą (hair, Haar, hår)","ja":"ゲルマン祖語 *hērą (hair, Haar, hår)","ko":"게르만 조어 *hērą (hair, Haar, hår)","zh":"原始日耳曼语 *hērą (hair, Haar, hår)","yue":"原始日耳曼語 *hērą (hair, Haar, hår)","vi":"tiếng German nguyên thủy *hērą (hair, Haar, hår)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hērą (hair, Haar, hår)","id":"Proto-Jermanik *hērą (hair, Haar, hår)","hi":"आदि-जर्मेनिक *hērą (hair, Haar, hår)","de":"urgermanisch *hērą (hair, Haar, hår)","fr":"le proto-germanique *hērą (hair, Haar, hår)","it":"il protogermanico *hērą (hair, Haar, hår)","es":"el protogermánico *hērą (hair, Haar, hår)","pt":"o protogermânico *hērą (hair, Haar, hår)","ru":"прагерманское *hērą (hair, Haar, hår)","uk":"прагерманське *hērą (hair, Haar, hår)","ar":"الجرمانية الأم *hērą (hair، Haar، hår)","he":"הפרוטו-גרמאנית *hērą (hair, Haar, hår)","sw":"Kijerumani asilia *hērą (hair, Haar, hår)"},
@@ -1282,5 +1299,22 @@ WORDS.hair = {
     shi: ["ⴰⵣⵣⴰⵔ", "azːar"],  // fr.wiktionary 'ⴰⵣⵣⴰⵔ' (Tachelhit) "ⴰⵣⵣⴰⵔ — Cheveux." https://fr.wiktionary.org/wiki/ⴰⵣⵣⴰⵔ; IPA: regular Tifinagh reading
     zdj: ["nyile", "ɲile"],  // fr.wiktionary 'nyile' (Shingazidja) "nyile {{pron|ɲile|zdj}} cl. 9/10 — Cheveu." https://fr.wiktionary.org/wiki/nyile; IPA: source pron
     atj: ["wirsis", "wiɾsisʷ"],  // fr.wiktionary 'wirsis' (Atikamekw) "wirsis {{pron|wirsisʷ|atj}} — (anatomie) Cheveu." https://fr.wiktionary.org/wiki/wirsis; IPA: source pron; r→ɾ per row convention (rotin /ɾotin)
+    acw: ["شعر", "ʃaʕar"],  // en.wiktionary 'شعر' Hijazi Arabic section "Hijazi Arabic شعر šaʕar /ʃa.ʕar/: hair, bristles, fur" https://en.wiktionary.org/wiki/شعر; IPA: Wiktionary Hijazi IPA
+    quz: ["chukcha", "ˈtʃuktʃa"],  // en.wiktionary 'chukcha' (Quechua) "chukcha (noun): hair" https://en.wiktionary.org/wiki/chukcha; IPA: regular orthography, penultimate stress (row style)
+    nrf: ["g'veu", "ʒvø"],  // en.wiktionary 'g'veu' (Norman, Jersey) "g'veu m., pl. g'veux: (Jersey, anatomy) hair; for the mass noun use des g'veux" https://en.wiktionary.org/wiki/g'veu; IPA: Jèrriais orthography, as fra_jer row g'veu /ʒvø
+    gan: ["头发", "tʰɛu˨˦ fat˨"],  // en.wiktionary '頭髮' zh-pron Gan (Nanchang) "Gan (Nanchang) teu2 fat, Sinological IPA /tʰɛu²⁴ fat̚²/" https://en.wiktionary.org/wiki/頭髮; IPA: Wiktionary Nanchang IPA in tone letters
+    tlh: ["jIb", "dʒɪb"],  // boQwI' Klingon dictionary data (mem-06-j) "jIb | n:body | hair (on head)" https://github.com/De7vID/klingon-assistant-data; IPA: standard Klingon orthography j=/dʒ/, I=/ɪ/
+    rif: ["ⴰⵛⴻⵡⵡⴰⴼ", "aʃəwːaf"],  // WOLD Tarifiyt Berber + en.wiktionary Tarifit 'acewwaf' "WOLD 4-14 'the hair': ašəwwaf (a ʃ ə wː a f); Wiktionary acewwaf noun 'hair' [ɛ.ʃə̹w.wɛf]" https://wold.clld.org/vocabulary/6; IPA: WOLD segments; Tifinagh per row mapping
+    jup: ["pã́t", "pã́t"],  // WOLD Hup vocabulary (Epps) "4-14 'the hair': pã´t (p ã´ t)" https://wold.clld.org/vocabulary/39; IPA: WOLD form; row surface=IPA convention with tone accents
+    egl: ["cavail", "kaˈvajl"],  // en.wiktionary (Kaikki) Emilian 'cavail' "cavail m 'a single hair; hair (plurally)' /kaˈvajl/ (plural cavî), from Latin capillus" https://en.wiktionary.org/wiki/cavail; IPA: Wiktionary IPA
+    ltg: ["mots", "mɔts"],  // en.wiktionary (Kaikki) Latgalian 'mots' "mots m 'hair' [ˈmɔt͡s]; cognate Latvian mats" https://en.wiktionary.org/wiki/mots; IPA: Wiktionary IPA; row writes ts without tie bar and no stress on monosyllables
+    sux: ["𒋠", "siki"],  // en.wiktionary (Kaikki) Sumerian '𒋠' "𒋠 (sig₂, siki /siki/) noun 'wool, fleece; hair'" https://en.wiktionary.org/wiki/𒋠; IPA: Wiktionary reading /siki/
+    pal: ["𐭬𐭥𐭣", "moːj"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org a-concise-pahlavi-dictionary (djvu text) "mōy [mwd | N ~] hair. … English index: hair mōy, wars" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription mōy; Pahlavi spelling mwd rendered in the row's Inscriptional Pahlavi letters (as row foot 𐭯𐭠𐭣𐭩 pʾdy = paːj, left 𐭧𐭥𐭩 = hoːj)
+    qwc: ["chukcha", "tʃuktʃa"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz "Chuccha. Cabellos. / Tampa chuccha. Greña o cabellos sin peinar. … (Spanish part) del hombre cabello. Chuccha" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín cc = k before consonant, ch = tʃ; row normalized orthography (row qʼusñi, kʼusillu)
+    ko_bus: ["머리까락", "mʌɾik͈aɾak̚"],  // 우리말샘, 지역어(방언) entry 머리-까락 "머리-까락 「001」 「명사」 「방언」 ‘머리카락’의 방언(경기, 경상, 제주)." https://opendict.korean.go.kr/search/searchResult?query=머리까락; IPA: Regular hangul reading; row ko_bus 머리 /mʌɾi/, standard ko 머리카락 /mʌɾikʰaɾak̚/ with ㄲ=k͈
+    ko_hg: ["머리끼", "məɾik͈i"],  // 우리말샘, 지역어(방언) entry 머리-끼 "머리-끼 「001」 「명사」 「방언」 ‘머리카락’의 방언(평안, 함경)." https://opendict.korean.go.kr/search/searchResult?query=머리끼; IPA: Regular hangul reading; row ko_hg writes 머리 as /məɾi/; ㄲ=k͈
+    ko_jl: ["머리크락", "məɾikʰɯɾak̚"],  // 우리말샘, 지역어(방언) entry 머리-크락 "머리-크락 「001」 「명사」 「방언」 ‘머리카락’의 방언(전라)." https://opendict.korean.go.kr/search/searchResult?query=머리크락; IPA: Regular hangul reading; row ko_jl ㅓ=ə (머리 /məɾi/), ㅡ=ɯ, final ㄱ=k̚
+    ja_aom: ["じゃんぼ", "dʑambo"],  // JLect, entry じゃんぼ (Aomori: Tsugaru) "Region(s): North (Aomori: Tsugaru) じゃんぼ : janbo Definition Noun Hair (on the head) 意味： かみのけ【髪の毛】" https://www.jlect.com/entry/2392/janbo/; IPA: Regular kana reading (じゃ=dʑa, ん before b = m); source gives romanization janbo only
+    ar_tn: ["شعر", "ʃʕar"],  // Derja Ninja Tunisian Arabic dictionary, entry hair "hair — شْعَرْ ch3ar. When he became bald, his hair fell out. كيف ولّى أصلع طاحلو شعرو" https://derja.ninja/search?search=hair&script=english; IPA: Fully vocalised source spelling شْعَرْ (ch3ar); same shape as Moroccan sibling ar_ma شعر /ʃʕar/
   }
 };

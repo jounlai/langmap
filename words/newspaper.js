@@ -417,6 +417,7 @@ WORDS.newspaper = {
     fr_class: "coin",
     es_sgl: "coin",
     mag: "news",
+    acw: "palm",
   },
   family2: {
     ar: "leaf",
@@ -449,6 +450,7 @@ WORDS.newspaper = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        acw: "shift",
         mag: "loan",
         es_sgl: "loan",
         fr_class: "loan",
@@ -817,6 +819,7 @@ WORDS.newspaper = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        acw: "jarida",
         mag: "khabar",
         es_sgl: "gazeta",
         fr_class: "gazeta",
@@ -1547,5 +1550,6 @@ WORDS.newspaper = {
     fr_class: ["gazette", "ɡazɛt"],  // Dictionnaire de l'Académie française 1694, t.1 (ARTFL Dictionnaires d'autrefois); CNRTL étymologie: news-periodical sense 1611 (Cotgrave) "GAZETTE. sub. f. Cahier, feüille volante qu'on donne au public toutes les semaines, & qui contient des nouvelles de divers pays. Gazette de France, de Hollande." https://artflsrv04.uchicago.edu/philologic5/publicdicos/; IPA: row-regular Classical French: final -tte = /t/ (no schwa, cf. semaine /səmɛn/), -e- /ɛ/
     es_sgl: ["gazeta", "ɡaˈdzeta"],  // Gazeta nueva de los sucesos políticos y militares de la mayor parte de la Europa (Madrid, 1661-1662), first title in BOE's historical Gazeta collection "BOE Gazeta collection: earliest title "Gazeta nueva de los sucesos políticos y militares de la mayor parte de la Europa" (01/01/1661 - 01/12/1662)" https://www.boe.es/buscar/gazeta.php; IPA: row-regular Golden Age Spanish: z = /dz/ as nariz /naˈɾidz/, azul /aˈdzul/
     mag: ["अखबार", "əkʰbaːr"],  // en.wiktionary 𑂃𑂎𑂥𑂰𑂩 akhbār (Magahi, Kaithi script) "𑂃𑂎𑂥𑂰𑂩 akhbār — newspaper" https://en.wiktionary.org/wiki/𑂃𑂎𑂥𑂰𑂩; IPA: Kaithi→Devanagari transliteration; row style (बरफ /bərəf)
+    acw: ["جريدة", "dʒaˈriːda"],  // en.wiktionary newspaper, translations "Hijazi Arabic: {{t|acw|جَرِيدَة|f|tr=jarīda}}" https://en.wiktionary.org/wiki/newspaper; IPA: from the transliteration jarīda; ج = dʒ as in the row (يجي jidʒi)
   }
 };

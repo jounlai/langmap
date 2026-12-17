@@ -655,6 +655,27 @@ WORDS.what = {
     iu: "plain",
     zdj: "plain",
     bci: "plain",
+    wo: "plain",
+    bm: "plain",
+    li: "kwid",
+    rup: "kwid",
+    krl: "mi",
+    zza: "kwid",
+    kea: "plain",
+    mfe: "kwid",
+    ain: "plain",
+    cbk: "plain",
+    lad: "kwid",
+    cop: "plain",
+    tzh: "plain",
+    rif: "plain",
+    kri: "kwid",
+    pal: "kwid",
+    otk: "ne",
+    ko_jl: "plain",
+    ko_em: "plain",
+    vi_mid: "ci",
+    el_kath: "kwid",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1275,5 +1296,26 @@ WORDS.what = {
     iu: ["ᓱᓇ", "suna"],  // fr.wiktionary 'suna' (Inuktitut), pronoun "suna /suna/ pron. — Quoi, quelle chose (singulier). 'ᒫᓐᓇᐅᑎᓪᓗᒍ ᑐᑭᓯᒍᓐᓇᖏᑦᑐᒍᑦ ᓱᓇ ...'" https://fr.wiktionary.org/wiki/suna; IPA: IPA stated in the entry; syllabic spelling ᓱᓇ in the entry's example
     zdj: ["hindri", "hinɖi"],  // fr.wiktionary 'hindri' (Shingazidja) "hindri /hinɖi/ pron. — Quoi." https://fr.wiktionary.org/wiki/hindri; IPA: IPA stated in the entry
     bci: ["nzɛ", "nzɛ"],  // fr.wiktionary 'nzɛ' (Baoulé), pronoun "nzɛ (pron.): Quoi. 'be wan nzɛ.'" https://fr.wiktionary.org/wiki/nzɛ; IPA: Regular orthography (row nzue /nzue)
+    wo: ["lan", "lan"],  // fr.wiktionary 'lan' (Wolof); en.wiktionary/kaikki Wolof "lan — pronom interrogatif: Quoi. « Lan la ? » : C'est quoi ?" https://fr.wiktionary.org/wiki/lan; IPA: regular Wolof orthography as in row (naan /naːn)
+    bm: ["mun", "mũ"],  // fr.wiktionary 'mun' (Bambara) "mun — Quoi. Qu'est-ce que, que." https://fr.wiktionary.org/wiki/mun; IPA: row convention: final n marks vowel nasalisation (dun /dũ, pan /pã)
+    li: ["wat", "ʋat"],  // fr.wiktionary 'wat' (limbourgeois), en.wiktionary translations of 'what' "wat — pronom interrogatif: Que, quoi." https://fr.wiktionary.org/wiki/wat; IPA: row orthography (water /ʋatər: w=ʋ, a=a, t=t)
+    rup: ["tsi", "tsi"],  // en.wiktionary 'tsi' (Aromanian), from Latin quid "tsi — Pronoun, interrogative: what. From Latin quid. Compare Romanian ce." https://en.wiktionary.org/wiki/tsi; IPA: regular Aromanian (DIARO) orthography: ts=/ts/
+    krl: ["mi", "mi"],  // Wiktionary Karelian entry 'mi' (kaikki Karelian) "mi — pronoun: what? /ˈmi/" https://en.wiktionary.org/wiki/mi; IPA: Wiktionary IPA /ˈmi/ (stress dropped on monosyllable)
+    zza: ["se", "sɛ"],  // en.wiktionary 'se' (Zazaki), Etymology 2 "Pronunciation [sɛ]; From Proto-Iranian *číš 'what' ... Adverb: what; how" https://en.wiktionary.org/wiki/se; IPA: Wiktionary IPA [sɛ]
+    kea: ["kusé", "kuˈsɛ"],  // Wiktionary Kabuverdianu 'kusé' (refs Veiga 2012 / Gonçalves 2015) "kusé — what" https://en.wiktionary.org/wiki/kus%C3%A9; IPA: ALUPEC orthography: é=/ɛ/, accent marks stress; row style ˈkume
+    mfe: ["ki", "ki"],  // APiCS Online, Mauritian Creole (Baker & Kriegel), example 55-24: 'ki u fer egsaktemaṅ?' glossed what/2sg/do/exactly (Kriegel 1996) "ki — pronoun: what" https://en.wiktionary.org/wiki/ki; IPA: regular Mauritian Creole (Grafi Larmoni) orthography [verifier: en.wiktionary/kaikki only lists ki as a RELATIVE 'who/what', so the drafted citation does not support the interrogative sense. APiCS 55-24 does attest interroga]
+    ain: ["ヘマンタ", "hemanta"],  // Wiktionary Ainu 'hemanta' (kaikki Ainu) "hemanta — pronoun: what /he.mán.ta/" https://en.wiktionary.org/wiki/hemanta; IPA: Wiktionary IPA, pitch accent dropped per row style (ハポ /hapo)
+    cbk: ["cosa", "koˈsa"],  // Wiktionary Chavacano 'cosa' (kaikki Chavacano) "cosa — pronoun: what /koˈsa/, [ko.ˈsa]" https://en.wiktionary.org/wiki/cosa; IPA: Wiktionary IPA
+    lad: ["ke", "ke"],  // Wiktionary Ladino 'ke' (Hebrew-script קי) (kaikki Ladino) "ke — pronoun: what" https://en.wiktionary.org/wiki/ke; IPA: regular Ladino (Aki Yerushalayim) Latin orthography
+    cop: ["ⲟⲩ", "u"],  // Wiktionary Coptic 'ⲟⲩ' (cf. Crum, Coptic Dictionary) "ⲟⲩ — what (interrogative)" https://en.wiktionary.org/wiki/%E2%B2%9F%E2%B2%A9; IPA: row Coptic transcription: ⲟⲩ = /u/ (ⲙⲟⲟⲩ /moːu)
+    tzh: ["bin", "ɓin"],  // Dictionaria: Tseltal-Spanish multidialectal dictionary (Polian 2020) "bin1 | prof. | qué, cuál / lo que / algo | Center, North | what" https://dictionaria.clld.org/contributions/tseltal; IPA: Tseltal b is implosive, as in the row's milkyway be sik /ɓe sik and rainbow xojob /ʃohoɓ
+    rif: ["ⵎⵉⵏ", "min"],  // WOLD, Tarifiyt Berber vocabulary (Kossmann) "what? | min | m i n | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/6; IPA: WOLD segments
+    kri: ["wetin", "ˈwetin"],  // Fyle & Jones, A Krio-English Dictionary (1980) p. 389, via en.wiktionary wetin "Krio … Pronoun {{head|kri|pronoun|head=wétîn}} # (interrogative) what … R:kri:Fyle|389" https://en.wiktionary.org/wiki/wetin; IPA: Fyle–Jones spelling wétîn (e, not ɛ) with the high tone on the first syllable, so initial stress as in the row's water wata /ˈwata
+    pal: ["𐭰𐭩", "tʃeː"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. čē "čē [MH < A mh | M cy, N či] what, which. ~ rāy: for what, why."; IPA: MacKenzie transcription čē (č→tʃ as row eye 𐭰𐭱𐭬 tʃaʃm, ē→eː as row who 𐭪𐭩 keː); surface = phonetic spelling cy like row's who ky
+    otk: ["𐰤𐰀", "ne"],  // Clauson (1972) s.v. ne:; en.wiktionary 𐰤𐰀 (Old Turkic) "Clauson: 'ne: originally an Interrog. Pron. "what?" used in speaking of inanimate objects in the same way that kim is used of animate beings... Türkü vııı ne: xağanka: isig küçüg bérü:rmen "to which xağan shall I offer m"; IPA: Clauson/Wiktionary transcription ne; runic form attested (Tonyukuk 32)
+    ko_jl: ["멋", "mət̚"],  // 우리말샘, 뜻풀이 search '무엇의 방언' "멋 「005」 ‘무엇’의 방언 (전라)." https://opendict.korean.go.kr/search/searchResult?query=%EB%AC%B4%EC%97%87%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading: ㅓ = ə (row style), final ㅅ = unreleased t̚ (row: 흙 hɯk̚)
+    ko_em: ["므섯", "mɯsət"],  // 우리말어휘역사사전, entry 무엇 "그 釣ᄒᆞᄂᆞᆫ 거시 므섯고. ≪1613 시경언해 1:22ㄱ≫; 夫人이 이 사ᄅᆞᆷ이 아니오 이 므섯고. ≪1721 오륜전비언해 4:20ㄱ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=6069&searchWord=%eb%ac%b4%ec%97%87; IPA: Row style: ㅡ = ɯ (믈 mɯl), ㅓ = ə (별 pjəl), final consonant without release mark (짗 tɕit)
+    vi_mid: ["gì", "ʝi˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "GÌ, ĐỒ GÌ, SỰ GÌ ĐỀU GÌ : Cái gì ? Ăn một miếng đồ gì : Anh hãy ăn một cái gì." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: gi = ʝ (gió ʝɔ˧˥), huyền tone ˨˩
+    el_kath: ["τί", "ti"],  // en.wiktionary τί (Ancient Greek) / τι (Greek) "Ancient Greek τί: inflection of τῐ́ς (n nom/acc s); Greek: {{el-poly of|τι|alt=τι;|t=what?}}" https://en.wiktionary.org/wiki/τί; IPA: Modern reading of the spelling (τ = t, ι = i), the row's rule
   }
 };

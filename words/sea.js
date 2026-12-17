@@ -1155,6 +1155,8 @@ WORDS.sea = {
     cng: "plain",
     lhm: "gyatso",
     zh_jiao: "omi",
+    yle: "plain",
+    kho: "plain",
   },
   routes: {
     mori: {"color":"#2563eb","emoji":"🌊","en":"Proto-Indo-European *móri (Meer, mare, море)","ja":"印欧祖語 *móri (Meer, mare, море)","ko":"인도유럽 조어 *móri (Meer, mare, море)","zh":"原始印欧语 *móri (Meer, mare, море)","yue":"原始印歐語 *móri (Meer, mare, море)","vi":"tiếng Ấn-Âu nguyên thủy *móri (Meer, mare, море)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *móri (Meer, mare, море)","id":"Proto-Indo-Eropa *móri (Meer, mare, море)","hi":"आदि-भारोपीय *móri (Meer, mare, море)","de":"urindogermanisch *móri (Meer, mare, море)","fr":"le proto-indo-européen *móri (Meer, mare, море)","it":"il protoindoeuropeo *móri (Meer, mare, море)","es":"el protoindoeuropeo *móri (Meer, mare, море)","pt":"o proto-indo-europeu *móri (Meer, mare, море)","ru":"праиндоевропейское *móri (Meer, mare, море)","uk":"праіндоєвропейське *móri (Meer, mare, море)","ar":"الهندو-أوروبية الأم *móri (Meer، mare، море)","he":"הפרוטו-הודו-אירופית *móri (Meer, mare, море)","sw":"Kihindi-Kiulaya asilia *móri (Meer, mare, море)"},
@@ -2281,5 +2283,7 @@ WORDS.sea = {
     cng: ["ɕi", "ɕi"],  // STEDT lexicon: Qiang (Mawo), Sun Hongkai et al. 1991 ZMYY "Qiang (Mawo) | ɕi | sea | Sun H 91 ZMYY (same source: water tsə, fire mə, mother a ma, matching the row). Note: Huang & Dai 1992 TBL gives Mawo 'ʂu bɹɛ' sea; Taoping ɕye³³ and Longxi ɕó 'ocean' are cognate with ɕi" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=sea; IPA: Source phonetic transcription (Sun 1991); row has no tone marks
     lhm: ["རྒྱ་མཚོ་", "dzjʌmdzo˩"],  // Lhomi–Nepali–English Dictionary (SIL International Nepal / NELHOS 2022), Webonary "ज्यम्जो dzjʌmdzo n. ocean (Nepali सागर); छ्‍यु ज्यम्जो tsʰju dzjʌmdzo n. sea; ocean (Nepali समुद्र)" https://www.webonary.work/lhomi/?s=sea&search=Search&key=en; IPA: Dictionary phonemic romanization; low tone from voiced initial (no high-tone mark). Surface is the Tibetan-script spelling of the cognate (WT rgya mtsho)
     zh_jiao: ["海", "xɛ˥˥"],  // en.wiktionary 海 Dialectal data (Qingdao) "海 ... Qingdao /xɛ⁵⁵/" https://en.wiktionary.org/wiki/海; IPA: Dialectal data Qingdao /xɛ⁵⁵/
+    yle: ["ntii", "n̪d̪iː"],  // Lexibank johanssonsoundsymbolic, underlying source Henderson 1987 "Yele | SEA | n̪t̪ii | n̪ t̪ iː | henderson1987a" https://raw.githubusercontent.com/lexibank/johanssonsoundsymbolic/master/cldf/forms.csv; IPA: dataset gives n̪t̪iː. The row's existing salt cell spells the same word ntii /n̪d̪iː, so the row's IPA is used. Polysemy lock: sea = salt
+    kho: ["𑀯𑀸𑀫𑀼", "waːmu"],  // Lexibank IE-CoR, Khotanese "Khotanese | sea | vāmu | segments w ɑː m ʊ | comment: Acc. sg., stem vāma-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR segments. Brahmi spelling made from the transliteration, as the row does. Note: the attested form is accusative singular (stem vāma-)
   }
 };

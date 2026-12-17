@@ -488,6 +488,29 @@ WORDS.worm = {
     atj: "plain",
     agu: "plain",
     cjs: "kurt",
+    cpx: "plain",
+    acw: "dud",
+    pnb: "plain",
+    min: "plain",
+    crk: "plain",
+    cr: "plain",
+    ptrk: "kurt",
+    gez: "plain",
+    sid: "plain",
+    zap: "plain",
+    rif: "plain",
+    car: "plain",
+    jup: "plain",
+    pal: "kwrmis",
+    otk: "kurt",
+    it_dan: "wrmis",
+    el_kath: "plain",
+    ko_mid: "plain",
+    ko_em: "plain",
+    ko_hg: "plain",
+    ko_yb: "plain",
+    ko_jl: "plain",
+    ko_bus: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -946,5 +969,28 @@ WORDS.worm = {
     atj: ["okwew", "okwew"],  // fr.wiktionary 'okwew' (Atikamekw) "okwew — (zoologie) Ver." https://fr.wiktionary.org/wiki/okwew; IPA: row orthography = IPA for these letters (wow /wow)
     agu: ["amluuʼ", "amluːʔ"],  // fr.wiktionary 'amluuʼ' (Awakatek) "amluuʼ — Ver." https://fr.wiktionary.org/wiki/amluuʼ; IPA: row orthography uu→uː, ʼ→ʔ (ntxuuʼ /nʈʂuːʔ)
     cjs: ["қурт", "qurt"],  // fr.wiktionary 'қурт' (Shor) "қурт — Ver." IPA: row rule (қар /qar)
+    cpx: ["猴蚓", "kau˩˧ ɔŋ˦˥˧"],  // en.wiktionary Module:dialect_synonyms/zh/蚯蚓 (Putian) + en.wiktionary 猴蚓 zh-pron "["Putian"] = { "猴蚓", "墿龍" }; 猴蚓 Puxian Min (Putian) gao2 ong3, Sinological IPA /kau¹³⁻¹¹ ɔŋ⁴⁵³/" https://en.wiktionary.org/wiki/猴蚓; IPA: Wiktionary Putian IPA, citation tones (sandhi dropped, as in the row's 腹肚 cell)
+    acw: ["دودة", "ˈduːda"],  // en.wiktionary دود (Hijazi Arabic), via kaikki.org Hijazi Arabic dump "دود /duːd/ noun 'worms'; feminine singulative دودة dūda, plural دودات dūdāt" https://en.wiktionary.org/wiki/دود; IPA: Wiktionary IPA /duːd/ + romanization dūda for the singulative; stress mark as in the row's موية /ˈmoːja
+    pnb: ["گنڈوا", "ɡəɳɖoːaː"],  // en.wiktionary ਗੰਡੋਆ (Punjabi), Shahmukhi form گنڈوا, via kaikki.org "ਗੰਡੋਆ gaṇḍoā, Shahmukhi گنڈوا, /ɡəɳ.ɖoː.äː/ 'an earthworm (suborder Lumbricina)'" https://en.wiktionary.org/wiki/ਗੰਡੋਆ; IPA: Wiktionary IPA
+    min: ["caciang", "tʃatʃiaŋ"],  // min.wiktionary caciang + id.wiktionary caciang + ABVD Minangkabau (172) 'worm (earthworm)' "caciang, binatang ketek, malato, indak bakaki, tubuahnyo bulek atau pipiah panjang (caciang tanah); id.wiktionary caciang (min) = cacing; ABVD caciaŋ" https://min.wiktionary.org/wiki/caciang; IPA: ABVD caciaŋ; c = tʃ as in the row's rancak /rantʃaʔ
+    crk: ["ᒧᐦᑌᐤ", "mohteːw"],  // itwêwina Plains Cree Dictionary (CW 2001) "mohtêw — Naming word … NA-2 … mohtêw- worm CW; caterpillar CW; maggot CW" https://itwewina.altlab.app/search?q=mohtew; IPA: SRO rule
+    cr: ["ᒧᐦᑌᐤ", "mohteːw"],  // itwêwina Plains Cree Dictionary (CW 2001) "mohtêw … worm CW" https://itwewina.altlab.app/search?q=mohtew; IPA: SRO rule
+    ptrk: ["*kūrt", "kuːrt"],  // EDAL Turkic etymology (StarlingDB) "Proto-Turkic: *Kūrt … Meaning: worm … Old Turkic: qurt (OUygh.) … Turkish: kurt" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&first=1&text_meaning=worm&method_meaning=substring; IPA: EDAL capital K written k as in the row's lake *kȫl (EDAL *Kȫl); ū=uː
+    gez: ["ዕፄ", "ʕəsˤeː"],  // Dillmann, Lexicon linguae aethiopicae col. 1026–1027; Leslau, Comparative Dictionary of Geʿez p. 57b (via en.wiktionary ዕፄ) "ዕፄ … noun … singulative and collective … # moth; worm" https://en.wiktionary.org/wiki/%E1%8B%95%E1%8D%84; IPA: read from the fidel by the row's rules: ዕ=ʕə (tree ዕፅ /ʕəsˤ), ፄ=sˤeː (ē as eː, as island ደሴት /daseːt)
+    sid: ["danille", "danilːe"],  // Dictionaria: Sidaama dictionary (Yri & Pepper 2019) "danille | Noun | worm | K (MASC) | danille" https://dictionaria.clld.org/contributions/sidaama; IPA: the dictionary's phonemic form; geminate ll=lː as in the row (eye ille /ilːe)
+    zap: ["bicutíʼ", "bikutiʔ"],  // Dictionaria: Didxazá–Spanish–English Dictionary (2026) "bicutí' | s | Worm. | Gusano. | insects" https://dictionaria.clld.org/contributions/didxazageneral; IPA: orthography rule; the accent is kept in the surface only, as in the row's star béleguí /beleɡi
+    rif: ["ⴰⴷⴰⵏ ⵏ ⵜⵎⵓⴰⵜ", "aðan n tmuaθ"],  // WOLD, Tarifiyt Berber vocabulary (Kossmann), via lexibank/wold CLDF: ađan n tmuaŧ, segments a ð a n + n + t m u a θ "the worm | ađan n tmuaŧ | a ð a n + n + t m u a θ" https://wold.clld.org/vocabulary/6; IPA: WOLD form and segments (the spirant t of tmuaŧ is θ under Riffian spirantisation, as in the row's star ⵉⵜⵔⵉ /iθri); ð written ⴷ as in milkyway ⴰⴱⵔⵉⴷ /abrið [verifier: The form is confirmed: 'the worm' ađan n tmuaŧ, gloss 'intestines of land'. But Kossmann writes the third word's first consonant as plain t (tmuaŧ, not ŧmuaŧ), ]
+    car: ["mynsokoloi", "mɨnsokoloi"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "the worm | mɨnsokoloi | m ɨ n s o k o l o i" https://wold.clld.org/vocabulary/38; IPA: WOLD segments; ɨ→y
+    jup: ["mʼɨ́ʔ", "mʼɨ́ʔ"],  // WOLD, Hup vocabulary (Epps) "the worm | m’ɨ́ʔ | m’ ɨ́ ʔ | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD form; the row writes surface=IPA with tone accents (snake mʼæ̌h)
+    pal: ["𐭪𐭫𐭬", "kirm"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "kirm [klm | M krm, N —] worm, serpent. (English index: worm kirm)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription kirm; Pahlavi klm with L for r, as the row writes mādar 𐭬𐭠𐭲𐭫
+    otk: ["𐰸𐰆𐰺𐱃", "qurt"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 1 kurt "1 kurt (kurd) 'worm'. S.i.a.m.l.g. Türkü viii Toy. 28 ... Uyğ. viii ff. Bud. ... Civ. tişni kurt yéser 'if a worm consumes a tooth' ... Xak. xı kurt 'worm' (al-dūd) among all the Turks" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription kurt (k before back vowel = q, as row qulqaq 𐰸𐰆𐰞𐰴𐰴); back-series runic oq/uq, u, r¹, t¹; attested in the Tonyukuk inscription
+    it_dan: ["vermo", "ˈvɛrmo"],  // Enciclopedia Dantesca (Treccani), s.v. vermo "vermo: 'ogni animaluzzo molle, di forma per lo più lunga e sottile'; If XXXIV 108 'il vermo reo che 'l mondo fóra'; Pg X 124 'vermi / nati a formar l'angelica farfalla'" https://www.treccani.it/enciclopedia/vermo_(Enciclopedia-Dantesca)/; IPA: Regular Tuscan orthography as in this row (pieno /ˈpjɛno/); stressed e open as in Italian verme /ˈvɛrme/ < Latin vĕrmis
+    el_kath: ["σκώληξ", "ˈskoliks"],  // Βικιλεξικό (el.wiktionary), s.v. σκώληξ (Modern Greek section; Anastasiadi-Symeonidi 2003) "σκώληξ: λόγιο διαχρονικό δάνειο; ΔΦΑ /ˈsko.liks/; (λόγιο, παρωχημένο) το σκουλήκι; cf. γαιοσκώληξ" https://el.wiktionary.org/wiki/σκώληξ; IPA: IPA stated in the source /ˈskoliks/
+    ko_mid: ["벌·에", "pəlɦəj"],  // 우리말어휘역사사전 (NIKL), 벌레; Wiktionary 벌레 (MK 벌에〮 pèlGéy) "15세기 벌에: '기름 ᄧᆞ면 벌에ᄅᆞᆯ 만히 주기고' ≪1447 석보상절 21:31ㄱ≫; 'ㄹ' 뒤에서 'ㄱ'이 약화되어 유성 후두 마찰음 'ㅇ'[ɦ]으로 실현된 형태" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2366; IPA: Source states the medial ㅇ = [ɦ]; row convention ·울에 /ulɦəj/, ㅓ = ə; tone dot on 2nd syllable per Yale pèlGéy (L-H)
+    ko_em: ["벌레", "pəlle"],  // 우리말어휘역사사전 (NIKL), 벌레 "18세기 버레, 벌레: '蟲損了 벌레 먹다' ≪1775 역보:42ㄱ≫; 17세기에 버레, 버ᄅᆡ, 벌레 등이 나타난다 ... 이 가운데 벌레가 정착" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2366; IPA: Regular hangul values in this row (먹다 /mək̚t͈a/: ㅓ = ə); ㄹㄹ = ll
+    ko_hg: ["지레", "tɕiɾe"],  // 우리말샘 (NIKL), 지렁이 — 지역어(방언) section "지레(함경); also 지레지(함남), 지렝(함남), 디레(함북)" https://opendict.korean.go.kr/dictionary/view?sense_no=278954; IPA: Regular Korean hangul reading as in this row (어마이 /ʌmai/); intervocalic ㄹ = ɾ
+    ko_yb: ["지렝이", "tɕiɾeŋi"],  // 우리말샘 (NIKL), 지렁이 — 지역어(방언) section "지렝이(경기, 경상, 충청, 중국 길림성)" https://opendict.korean.go.kr/dictionary/view?sense_no=278954; IPA: Regular Korean hangul reading as in this row (오마니 /omani/)
+    ko_jl: ["거시", "kəɕi"],  // 우리말샘 (NIKL), 지렁이 — 지역어(방언) section "거시(전라); also 거시랑(전라, 충남, 중국 길림성), 꺼시랑이(전남)" https://opendict.korean.go.kr/dictionary/view?sense_no=278954; IPA: Regular Korean hangul reading; this row writes ㅓ as ə (어매 /əmɛ/); ㅅ before i = ɕ
+    ko_bus: ["거생이", "kʌsɛŋi"],  // 우리말샘 (NIKL), 지렁이 — 지역어(방언) section "거생이(경상); also 거세이(경상), 꺼갱이(경상, 전북)" https://opendict.korean.go.kr/dictionary/view?sense_no=278954; IPA: Regular Korean hangul reading as in this row (엄마 /ʌmma/: ㅓ = ʌ); ㅐ = ɛ
   }
 };

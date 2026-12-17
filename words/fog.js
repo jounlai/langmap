@@ -511,6 +511,25 @@ WORDS.fog = {
     iu: "plain",
     mag: "kuha",
     cjs: "tuman",
+    fj: "kabut",
+    h_vedic: "plain",
+    pi_edu: "plain",
+    bho: "kuha",
+    hsn: "plain",
+    mnp: "plain",
+    cpx: "wu",
+    akl: "plain",
+    khb: "mok",
+    cmg: "plain",
+    lzz: "plain",
+    rif: "plain",
+    egl: "nebhos",
+    pal: "h3meygh",
+    emy: "plain",
+    ko_kp: "plain",
+    ko_jl: "plain",
+    ko_bus: "plain",
+    th_s: "mok",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -987,5 +1006,24 @@ WORDS.fog = {
     iu: ["ᑕᒃᑐᒃ", "taktuk"],  // en.wiktionary ᑕᒃᑐᒃ + fr.wiktionary taktuk (Inuktitut) "ᑕᒃᑐᒃ — fog / taktuk — Brouillard." https://en.wiktionary.org/wiki/ᑕᒃᑐᒃ; IPA: regular syllabics/Latin orthography (surface transliteration = IPA)
     mag: ["कुहासा", "kuɦaːsaː"],  // en.wiktionary 𑂍𑂳𑂯𑂰𑂮𑂰 kuhāsā (Magahi, Kaithi script) "𑂍𑂳𑂯𑂰𑂮𑂰 kuhāsā — mist" https://en.wiktionary.org/wiki/𑂍𑂳𑂯𑂰𑂮𑂰; IPA: Kaithi→Devanagari; row style h = ɦ (हवा /ɦəʋaː)
     cjs: ["тубан", "tuban"],  // fr.wiktionary тубан (Shor); fr 'brouillard' translations "тубан — (Nuages) Brouillard." IPA: regular Cyrillic reading as in row (таш /taʃ)
+    fj: ["kabu", "kambu"],  // en.wiktionary 'kabu' (Fijian), < PMP *kabut 'fog, mist' "kabu: mist, fog (cloud that forms at a low altitude and obscures vision); Sa uvu na kabu ena mataka" https://en.wiktionary.org/wiki/kabu; IPA: regular Fijian orthography b=/mb/, as in row buka /mbuka
+    h_vedic: ["नीहारः", "niːɦaːrɐ́ɦ"],  // en.wiktionary 'नीहार' (MW 565; EWAia nīhārá-), RV 10.82.7 "nīhārá m.n. fog, mist, heavy dew — RV 10.82.7 नीहारेण प्रावृता 'covered in mist'" https://en.wiktionary.org/wiki/नीहार; IPA: accent nīhārá from source; row style h=/ɦ/, nom. -ḥ
+    pi_edu: ["mahikā", "mahikaː"],  // PTS Pali-English Dictionary (DSAL) "Mahikā (f.) fog, frost, cold … VvA 134 (fog)" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=mahikā; IPA: regular Pali romanization; same as pi row महिका /mahikaː
+    bho: ["कोहरा", "koɦraː"],  // en.wiktionary 'कोहरा' Bhojpuri section "Bhojpuri कोहरा (kōhᵊrā) m, IPA /koɦᵊɾaː/: fog" https://en.wiktionary.org/wiki/कोहरा; IPA: Wiktionary IPA with weak schwa dropped and /r/ as in row मेहरारू /meɦraːruː
+    hsn: ["罩子", "tsɒu˦˥ tsɿ"],  // en.wiktionary '罩子' zh-pron Xiang (Changsha); listed for fog "Xiang (Changsha) zau4 zr, Sinological IPA /t͡sɒu̯⁴⁵ t͡sɹ̩³/" https://en.wiktionary.org/wiki/罩子; IPA: Wiktionary Changsha IPA, bare affricates and neutral 子 /tsɿ as in row 星子 /sin˧˧ tsɿ
+    mnp: ["露", "su˥˥"],  // en.wiktionary '露' (definition '(Northern Min) fog; mist'; dialect map Jian'ou 露 for fog) "Northern Min (Jian'ou) KCR sū, Sinological IPA /su⁵⁵/; 露 … (Northern Min) fog; mist" https://en.wiktionary.org/wiki/露; IPA: Wiktionary Jian'ou IPA
+    cpx: ["雾", "pu˩˩"],  // en.wiktionary '霧' zh-pron Puxian Min (Putian); dialect map Putian 霧 "Puxian Min (Putian) bu5, Sinological IPA /pu¹¹/; 霧 fog; mist" https://en.wiktionary.org/wiki/霧; IPA: Wiktionary Putian IPA
+    akl: ["ambon", "ˈʔambon"],  // en.wiktionary 'ambon' (Aklanon), < PMP *ambun "ámbon /ˈʔambon/: fog; mist; haze" https://en.wiktionary.org/wiki/ambon; IPA: Wiktionary IPA
+    khb: ["ᦖᦸᧅᧈ", "mɔːk˧˥"],  // en.wiktionary 'ᦖᦸᧅᧈ' (Lü; Hanna 2019 Dai Lue–English Dictionary, SIL) "ᦖᦸᧅᧈ (ṁoak¹) /mɔːk̚˧˥/: mist; fog" https://en.wiktionary.org/wiki/ᦖᦸᧅᧈ; IPA: Wiktionary IPA, unreleased mark dropped (row style)
+    cmg: ["ᠮᠠᠨᠠᠨ", "manan"],  // Wiktionary манан (Mongolian spelling ᠮᠠᠨᠠᠨ / ᠮᠠᠨᠠᠩ, < Proto-Mongolic *manaŋ, *manan) "манан: fog, mist; cloud (of dust, smoke). Mongolian spelling ᠮᠠᠨᠠᠨ" IPA: Script transliteration manan, row style (usun, eke)
+    lzz: ["პულა", "pʼula"],  // Wiktionary Laz პულა (p̌ula) "პულა (p̌ula): cloud; fog. Akin to Mingrelian პულა 'steam, vapor'" https://en.wiktionary.org/wiki/პულა; IPA: Same word and IPA as row's cloud პულა /pʼula/ (genuine polysemy)
+    rif: ["ⵜⴰⵢⵢⵓⵜ", "θɛjjʊθ"],  // Wiktionary tayyut (Tarifit), Nador [θɛj.jʊθ] "tayyut [θɛj.jʊθ]: mist, fog (feminine, no plural)" https://en.wiktionary.org/wiki/tayyut; IPA: IPA from source in row's phonemic style (t→θ as in ⵜⵎⵙⵙⵉ θmesːi) [verifier: Wiktionary Tarifit tayyut 'mist, fog' confirmed. The source gives Nador [θɛj.jʊθ], and the draft changed the vowels. The row keeps source vowels (husband ajɛz, ]
+    egl: ["nabbia", "ˈnabja"],  // Wiktionary Emilian nabbia (Bolognese), citing Lepri & Vitali, Dizionario Bolognese-Italiano (2002) "nabbia /ˈnabja/ f (Bologna): fog, mist; pl. nabbi; alt. nèbia; from Latin nebula" https://en.wiktionary.org/wiki/nabbia; IPA: IPA stated in source; row is Bolognese (nóvvla, maré)
+    pal: ["𐭬𐭩𐭢", "meːɡ"],  // en.wiktionary Persian میغ, etymology "Persian میغ (archaic) cloud; fog or mist. From Middle Persian myγ (mēγ) 'cloud, mist', from PIr *Hmaygáh < PIE *h₃meygʰ- 'cloud, mist, fog'" https://en.wiktionary.org/wiki/میغ; IPA: Transcription mēg/mēγ; row writes intervocalic/final g as ɡ (staːraɡ). Note: polysemous cloud/mist. The pal row has no cloud cell yet
+    emy: ["mayuy", "majuj"],  // Boot 2009 Classic Maya vocabulary (Mesoweb) "mayuy n. mist » ma-yu-yu > mayuy NAR Stela 18: E10" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Row orthography (y = j)
+    ko_kp: ["안개", "anɡɛ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "209_fogn NorthernPyongan ankay ; SouthernPyongan ankay 'fog (n.)'" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading; same transcription as the ko_hg cell 안개 anɡɛ
+    ko_jl: ["안개 / 우네", "anɡɛ / une"],  // 우리말샘 우네「001」; Robbeets et al. 2021 (lexibank robbeetsaltaic) Jeolla "우네「001」「명사」「방언」 ‘안개’의 방언(강원, 경상, 전남); robbeetsaltaic 209_fogn SouthernJeolla uney, NorthernJeolla ankay" https://opendict.korean.go.kr/search/searchResult?query=우네; IPA: Hangul reading (both forms); 안개 as the ko_hg cell anɡɛ
+    ko_bus: ["우네", "une"],  // 우리말샘 우네「001」 "우네「001」「명사」「방언」 ‘안개’의 방언(강원, 경상, 전남)" https://opendict.korean.go.kr/search/searchResult?query=우네; IPA: Hangul reading, regular
+    th_s: ["หมอก", "mɔːk˨˩"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 fog | mɔ:k.8" https://github.com/lexibank/ids; IPA: IDS tone 8 = row ˨˩ (row แมงสาบ saːp˨˩ = IDS sa:p.8)
   }
 };

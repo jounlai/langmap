@@ -683,6 +683,16 @@ WORDS.cloud = {
     dlg: "bulit",
     kim: "bulit",
     cjs: "bulit",
+    vro: "pilwe",
+    acw: "plain",
+    wo: "plain",
+    frr: "wulkna",
+    rif: "plain",
+    bew: "hawan",
+    pal: "abhras",
+    otk: "bulit",
+    emy: "plain",
+    zh_han: "yun",
   },
   routes: {
     bulit: {"color":"#2563eb","emoji":"🐎","en":"Proto-Turkic *bulït (bulut, бұлт, былыт)","ja":"テュルク祖語 *bulït (bulut, бұлт, былыт)","ko":"튀르크 조어 *bulït (bulut, бұлт, былыт)","zh":"原始突厥语 *bulït (bulut, бұлт, былыт)","yue":"原始突厥語 *bulït (bulut, бұлт, былыт)","vi":"tiếng Turk nguyên thủy *bulït (bulut, бұлт, былыт)","th":"ภาษาเตอร์กิกดั้งเดิม *bulït (bulut, бұлт, былыт)","id":"Proto-Turkik *bulït (bulut, бұлт, былыт)","hi":"आदि-तुर्की *bulït (bulut, бұлт, былыт)","de":"urtürkisch *bulït (bulut, бұлт, былыт)","fr":"le proto-turc *bulït (bulut, бұлт, былыт)","it":"il prototurco *bulït (bulut, бұлт, былыт)","es":"el prototúrquico *bulït (bulut, бұлт, былыт)","pt":"o proto-túrquico *bulït (bulut, бұлт, былыт)","ru":"пратюркское *bulït (bulut, бұлт, былыт)","uk":"пратюркське *bulït (bulut, бұлт, былыт)","ar":"التركية الأم *bulït (bulut، бұлт، былыт)","he":"הפרוטו-טורקית *bulït (bulut, бұлт, былыт)","sw":"Kituruki asilia *bulït (bulut, бұлт, былыт)"},
@@ -1345,5 +1355,15 @@ WORDS.cloud = {
     dlg: ["былыт", "bɯlɯt"],  // French Wiktionary, entry былыт (dolgane), ref. Barbolina 2003 Картинный словарь долганского языка "былыт — (météorologie) Nuage. Réf.: A. A. Barbolina, 2003, Картинный словарь долганского языка" IPA: row Cyrillic transliteration rule (ы=ɯ, as
     kim: ["булут", "bulut"],  // French Wiktionary, entry булут (tofalar) "== tofalar == булут — Nuage." IPA: row Cyrillic transliteration rule
     cjs: ["пулут", "pulut"],  // French Wiktionary entry пулут (shor); Russian Wiktionary (kaikki ru dump) пулут "пулут — (météorologie) Nuage. / ru: пулут — облако" IPA: row Cyrillic transliteration rule
+    vro: ["pilv́", "pilvʲ"],  // en.wiktionary 'pilv́' (Võro); cloud translation table "Võro pilv́ (gen. pilve): cloud" https://en.wiktionary.org/wiki/pilv́; IPA: Võro orthography (acute = palatalisation)
+    acw: ["سحاب", "saˈħaːb"],  // en.wiktionary 'سحاب' (Hijazi Arabic) "Hijazi Arabic سحاب saḥāb (collective; sing. سحابة): clouds. IPA /sa.ħaːb/" https://en.wiktionary.org/wiki/سحاب; IPA: Wiktionary Hijazi IPA /sa.ħaːb/, stress marked per row
+    wo: ["xiin", "xiːn"],  // en.wiktionary 'xiin' (Wolof), citing Omar Ka (2018) Nanu Dégg Wolof "Wolof xiin: cloud" https://en.wiktionary.org/wiki/xiin; IPA: Wolof orthography (x = x, ii = iː) as row (ndox /ndɔx/, yaay /jaːj/)
+    frr: ["woolken", "ˈvoːlkən"],  // English Wiktionary North Frisian entry woolken (kaikki.org extract) "woolken (noun, Mooring, neuter): cloud. From Old Frisian wolken" https://en.wiktionary.org/wiki/woolken; IPA: IPA read from the Mooring spelling, following the row's own readings: w is /v/ as in wååder /ˈvɔːdɐ/, oo is /oː/ as in doochter /ˈdoːxtər/, and unstressed e is /ə/
+    rif: ["ⴰⵙⴻⵢⵏⵓ", "ɛsə̝jnʊ"],  // English Wiktionary Tarifit entry aseynu (kaikki.org Tarifit extract) "aseynu (noun, m): cloud; [ɛ.sə̝j.nʊ]; inherited from Proto-Berber" https://en.wiktionary.org/wiki/aseynu; IPA: Source phonetic IPA without dots. Tifinagh written letter for letter.
+    bew: ["awan", "awan"],  // English Wiktionary Betawi entry awan (kaikki.org Betawi extract; audio from a Bangrapip speaker) "awan (noun): cloud (a visible mass of water droplets suspended in the air); /awan/; inherited from Malay awan" https://en.wiktionary.org/wiki/awan; IPA: Source IPA
+    pal: ["𐭠𐭯𐭫", "abr"],  // English Wiktionary, Persian ابر, etymology (Middle Persian form) "from Middle Persian 𐭠𐭯𐭫 (ʾp̄l /abr/, “cloud”)" https://en.wiktionary.org/wiki/ابر; IPA: Phonemic /abr/ stated by source
+    otk: ["𐰉𐰆𐰞𐰃𐱃", "bulɯt"],  // English Wiktionary, Reconstruction:Proto-Turkic/bulït, descendants ({{desc|otk|𐰉𐰆𐰞𐰃𐱃|ts=bulït}}, ref Clauson EDPT p. 333 'bulıt'); also Turkish bulut etymology "Old Turkic 𐰉𐰆𐰞𐰃𐱃 (b¹wl¹it¹ /bulït/); Proto-Turkic *bulït 'cloud'" https://en.wiktionary.org/wiki/bulut; IPA: /bulït/ stated; ï written ɯ as in row (ɯɣatʃ, balɯq). Only lead is Wiktionary; verifier should confirm runic attestation (Clauson EDPT) [verifier: Surface and IPA unchanged; only the source changes. The Proto-Turkic page lists the Old Turkic runic form 𐰉𐰆𐰞𐰃𐱃 /bulït/ under Old Turkic and cites Clauson's EDP]
+    emy: ["muyal", "mujal"],  // Boot, The Updated Preliminary Classic Maya–English Vocabulary (Mesoweb 2009) "muyal n. cloud » MUYAL-ya-la > muyal 'cloud' NAR Stela 2: D18, K2085; MUYAL-ya NAR Stela 13: G9" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Epigraphic transcription read regularly (y=j)
+    zh_han: ["雲", "whǝn"],  // StarLing database bigchina (S. Starostin), character 雲 "Character: 雲 ... Eastern Han Chinese: whǝn ... English meaning: cloud" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing's Eastern Han reading, the same field the row uses (水 Eastern Han ćwǝ́j).
   }
 };

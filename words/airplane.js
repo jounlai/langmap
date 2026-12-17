@@ -450,6 +450,11 @@ WORDS.airplane = {
     ar_sy: "flyer",
     ar_sa: "flyer",
     apw: "flyer",
+    pis: "flat",
+    bi: "flat",
+  },
+  family2: {
+    hi: "chariot",
   },
   routes: {
     bird: {"color":"#dc2626","emoji":"🐦","en":"bird (avion, ndege, tepoztototl)","ja":"鳥（avion、ndege、tepoztototl）","ko":"새 (avion, ndege, tepoztototl)","zh":"鸟（avion、ndege、tepoztototl）","yue":"雀鳥（avion、ndege、tepoztototl）","vi":"con chim (avion, ndege, tepoztototl)","th":"นก (avion, ndege, tepoztototl)","id":"burung (avion, ndege, tepoztototl)","hi":"पक्षी (avion, ndege, tepoztototl)","de":"Vogel (avion, ndege, tepoztototl)","fr":"oiseau (avion, ndege, tepoztototl)","it":"uccello (avion, ndege, tepoztototl)","es":"pájaro (avion, ndege, tepoztototl)","pt":"pássaro (avion, ndege, tepoztototl)","ru":"птица (avion, ndege, tepoztototl)","uk":"птах (avion, ndege, tepoztototl)","ar":"طائر (avion، ndege، tepoztototl)","he":"ציפור (avion, ndege, tepoztototl)","sw":"ndege wa angani (avion, ndege, tepoztototl)"},
@@ -469,6 +474,8 @@ WORDS.airplane = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        bi: "loan",
+        pis: "loan",
         apw: "own",
         ar_sa: "loan",
         ar_sy: "loan",
@@ -864,6 +871,8 @@ WORDS.airplane = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        bi: "aeroplan",
+        pis: "aeroplan",
         apw: "plain",
         ar_sa: "tayyare",
         ar_sy: "tayyare",
@@ -1650,5 +1659,7 @@ WORDS.airplane = {
     ar_sy: ["تيارة", "tijˈjaːra"],  // en.wiktionary North Levantine Arabic تيارة (via kaikki.org) "تيارة (tiyāra) /tij.jaː.ra/ [tɪˈjɑːɾɑ] — aeroplane, airplane, plane" https://en.wiktionary.org/wiki/تيارة; IPA: Wiktionary apc (North Levantine = Syria/Lebanon) IPA, stress from the phonetic form
     ar_sa: ["طيارة", "tˤajjaːra"],  // en.wiktionary Hijazi Arabic طيارة (via kaikki.org) "طيارة (ṭayyāra) /tˤaj.jaːra/ — airplane, aircraft" https://en.wiktionary.org/wiki/طيارة; IPA: Wiktionary Hijazi IPA (ar_sa already cites Hijazi entries, e.g. 'big', 'burn')
     apw: ["naʼiniihí", "naʔiniːhí"],  // English Wiktionary (kaikki.org Western Apache dump), 'naʼiniihí' "naʼiniihí [na˨inĩ˨hi˦] — airplane; literally 'something that flies'" https://en.wiktionary.org/wiki/naʼiniihí; IPA: regular Western Apache orthography as in row (ʼ=ʔ, ii=iː, acute=high: yoʼįį /joʔĩː); Wiktionary phonetic given as check
+    pis: ["eaplen", "eaplen"],  // Jourdan 2002, Pijin trilingual cultural dictionary (PL 526) "eaplen Variant: eroplan ; eroplen. n. plane; avion. From: Eng. airplane." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: row convention IPA = spelling
+    bi: ["plen", "plen"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org; spellings per Crowley, A New Bislama Dictionary 2nd ed.) "aeroplane | plen | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Bislama row writes IPA identical to spelling (faea/faea, klaod/klaod)
   }
 };

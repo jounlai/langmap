@@ -411,6 +411,28 @@ WORDS.electricity = {
     vi_han: "lightning",
     ik: "plain",
     zdj: "plain",
+    ks: "lightning",
+    mh: "lightning",
+    rif: "amber",
+    zh_wh: "lightning",
+    zh_jn: "lightning",
+    yue_nn: "lightning",
+    zh_jiao: "lightning",
+    hsn_hy: "lightning",
+    wuu_wz: "lightning",
+    zh_cq: "lightning",
+    zh_hf: "lightning",
+    zh_km: "lightning",
+    zh_tj: "lightning",
+    yue_gz: "lightning",
+    yue_zs: "lightning",
+    nan_hai: "lightning",
+    cjy_xz: "lightning",
+    cjy_lv: "lightning",
+    hsn_yz: "lightning",
+    gan_ja: "lightning",
+    gan_fz: "lightning",
+    zh_kf: "lightning",
   },
   family2: {
     am: "flow",
@@ -449,6 +471,28 @@ WORDS.electricity = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        zh_kf: "shift",
+        gan_fz: "shift",
+        gan_ja: "shift",
+        hsn_yz: "shift",
+        cjy_lv: "shift",
+        cjy_xz: "shift",
+        nan_hai: "shift",
+        yue_zs: "shift",
+        yue_gz: "shift",
+        zh_tj: "shift",
+        zh_km: "shift",
+        zh_hf: "shift",
+        zh_cq: "shift",
+        wuu_wz: "shift",
+        hsn_hy: "shift",
+        zh_jiao: "shift",
+        yue_nn: "shift",
+        zh_jn: "shift",
+        zh_wh: "shift",
+        rif: "loan",
+        mh: "shift",
+        ks: "loan",
         zdj: "plain",
         ik: "plain",
         vi_han: "shift",
@@ -826,6 +870,28 @@ WORDS.electricity = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        zh_kf: "den",
+        gan_fz: "den",
+        gan_ja: "den",
+        hsn_yz: "den",
+        cjy_lv: "den",
+        cjy_xz: "den",
+        nan_hai: "den",
+        yue_zs: "den",
+        yue_gz: "den",
+        zh_tj: "den",
+        zh_km: "den",
+        zh_hf: "den",
+        zh_cq: "den",
+        wuu_wz: "den",
+        hsn_hy: "den",
+        zh_jiao: "den",
+        yue_nn: "den",
+        zh_jn: "den",
+        zh_wh: "den",
+        rif: "elektr",
+        mh: "plain",
+        ks: "vidyut",
         zdj: "plain",
         ik: "plain",
         vi_han: "den",
@@ -1550,5 +1616,27 @@ WORDS.electricity = {
     vi_han: ["電", "ɗiən˨˩˨"],  // Thiều Chửu, Hán Việt tự điển (via hvdic.thivien.net), entry 電 "Âm Hán Việt: điện … 2. (Danh) Điện. § Ghi chú: Là cái sức cảm ứng muôn vật đều có … Chớp và sét là những thứ “điện” thiên nhiên. ◎Như: “âm điện” 陰電 điện âm, “dương điện” 陽電 điện dương" https://hvdic.thivien.net/whv/%E9%9B%BB; IPA: Sino-Vietnamese reading điện from the dictionary. IPA in this row's convention: an unchecked nặng syllable is ˨˩˨ (大 ɗaːj˨˩˨, 地 ɗiə˨˩˨), and iê is written iən (蝙 ɓiən). This is the late-period, 'new thing' sense of 電, recorded in Thiều Chửu's Hán-Việt dictionary. Reviewers should weigh whether it suits the pre-1919 Hán văn period.
     ik: ["quaqsaaġautit", "quaqsaːʁautit"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "quaqsaaġautit n. electricity; batteries. / English index: electricity n. quaqsaaġautit." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule ġ→ʁ, aa→aː
     zdj: ["mwendje", "mwɛndʒe"],  // French Wiktionary, entry mwendje (shingazidja) "mwendje \mwɛnd͡ʒe\ — Électricité." https://fr.wiktionary.org/wiki/mwendje; IPA: source IPA
+    ks: ["بِجلی", "bidʒliː"],  // IndoWordNet (CFILT), Kashmiri synset 7276 (Hindi बिजली/विद्युत 'energy made available by the flow of electric charge') "synonyms: ['بِجلی_', '_پاوَر'] — gloss: سُہ طاقَت یُس ..." https://www.cfilt.iitb.ac.in/indowordnet/fetch_synset?synset_id=7276&langno=7&pos=noun; IPA: vowelled spelling: zer = /i/, ج = /dʒ/, final ی = /iː/ (Perso-Arabic rule the row uses)
+    mh: ["jarom", "tʲærʷɛmʲ"],  // Wiktionary Marshallese jarom "jarom [tʲɒrʷɔmʲ] /tʲærʷɛmʲ/: electricity; lightning; electric shock" https://en.wiktionary.org/wiki/jarom; IPA: Phonemic IPA stated in source
+    rif: ["ⵜⵜⵔⵉⵙⵉⵏⵜⵉ", "tːɾɪsɪntɪ"],  // Wiktionary ttrisinti (Tarifit), Nador [tːɾɪ.sɪn.tɪ] "ttrisinti [tːɾɪ.sɪn.tɪ]: electricity; electric current" https://en.wiktionary.org/wiki/ttrisinti; IPA: IPA from source, phonemic normalisation [verifier: Wiktionary Tarifit ttrisinti 'electricity; electric current' confirmed. The source gives Nador [tːɾɪ.sɪn.tɪ]. Keep the source vowels and tap, as the row does (l]
+    zh_wh: ["电", "tiɛn˧˥"],  // MCPDict 武漢 (漢語方言發音字典) "MCPDict 武漢: 電 tiɛn˧˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone number mapped through the point's 聲調 table; same point reproduces the row's 水/火; lexeme as parent row
+    zh_jn: ["电", "tiɛ̃˨˩"],  // MCPDict 濟南 (漢語方音字彙) "MCPDict 濟南: 電 tiɛ̃˨˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    yue_nn: ["电", "tin˨˨"],  // MCPDict 南寧 "MCPDict 南寧: 電 tin˨˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    zh_jiao: ["电", "tiã˦˨"],  // MCPDict 青島 "MCPDict 青島: 電 tiã˦˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    hsn_hy: ["电", "tien˨˩˧"],  // MCPDict 衡陽 "MCPDict 衡陽: 電 tien˨˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    wuu_wz: ["电", "di˨˨"],  // MCPDict 溫州 "MCPDict 溫州: 電 di˨˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    zh_cq: ["电", "tiɛn˨˩˧"],  // MCPDict 重慶 "MCPDict 重慶: 電 tiɛn˨˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    zh_hf: ["电", "tĩ˥˩"],  // MCPDict 合肥 "MCPDict 合肥: 電 tĩ˥˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    zh_km: ["电", "tiɛ̃˨˩˨"],  // MCPDict 昆明 "MCPDict 昆明: 電 tiɛ̃˨˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; row's 去 ˨˩˨ matches (树 su˨˩˨)
+    zh_tj: ["电", "tian˥˧"],  // MCPDict 天津 "MCPDict 天津: 電 tian˥˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    yue_gz: ["电", "ɗin˨˩"],  // MCPDict 化州 "MCPDict 化州: 電 ɗin˨˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火 (row writes ɗ, cf. 东 ɗuŋʷ)
+    yue_zs: ["電", "tin˧˧"],  // MCPDict 中山 "MCPDict 中山: 電 tin˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火; row is traditional script
+    nan_hai: ["电", "ɗin˧˥"],  // MCPDict 海口 "MCPDict 海口: 電 ɗin˧˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    cjy_xz: ["电", "tiɛ̃˥˨"],  // MCPDict 忻州 "MCPDict 忻州: 電 tiɛ̃˥˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    cjy_lv: ["电", "tiɪ˥˨"],  // MCPDict 離石 "MCPDict 離石: 電 tiɪ˥˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    hsn_yz: ["电", "diẽ˨˦"],  // MCPDict 冷水灘 (Yongzhou) "MCPDict 冷水灘: 電 diẽ˨˦ (also liẽ˨˦)" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    gan_ja: ["电", "tʰiɛn˨˩˦"],  // MCPDict 吉安 "MCPDict 吉安: 電 tʰiɛn˨˩˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    gan_fz: ["电", "tʰiɛn˧˧"],  // MCPDict 臨川上頓渡 (Fuzhou/Linchuan) "MCPDict 臨川上頓渡: 電 tʰiɛn˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    zh_kf: ["电", "tian˧˩˨"],  // MCPDict 開封 "MCPDict 開封: 電 tian˧˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
   }
 };

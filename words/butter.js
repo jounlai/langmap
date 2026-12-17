@@ -675,6 +675,8 @@ WORDS.butter = {
     ses: "plain",
     pcd: "butyrum",
     shy: "plain",
+    crk: "fat",
+    pal: "plain",
   },
   routes: {
     butyrum: {"color":"#d97706","emoji":"🐄","en":"Greek βούτυρον 'cow cheese' (butter, beurre, バター)","ja":"ギリシャ語 βούτυρον「牛のチーズ」（butter, beurre, バター）","ko":"그리스어 βούτυρον '소의 치즈' (butter, beurre, バター)","zh":"希腊语 βούτυρον“牛的奶酪”（butter、beurre、バター）","yue":"希臘文 βούτυρον「牛嘅芝士」（butter、beurre、バター）","vi":"tiếng Hy Lạp βούτυρον 'pho mát bò' (butter, beurre, バター)","th":"กรีก βούτυρον 'ชีสวัว' (butter, beurre, バター)","id":"Yunani βούτυρον 'keju sapi' (butter, beurre, バター)","hi":"यूनानी βούτυρον 'गाय का पनीर' (butter, beurre, バター)","de":"griechisch βούτυρον „Kuhkäse“ (butter, beurre, バター)","fr":"le grec βούτυρον « fromage de vache » (butter, beurre, バター)","it":"il greco βούτυρον «formaggio di vacca» (butter, beurre, バター)","es":"el griego βούτυρον «queso de vaca» (butter, beurre, バター)","pt":"o grego βούτυρον «queijo de vaca» (butter, beurre, バター)","ru":"греческое βούτυρον «коровий сыр» (butter, beurre, バター)","uk":"грецьке βούτυρον «коров'ячий сир» (butter, beurre, バター)","ar":"اليونانية βούτυρον «جبن البقر» (butter, beurre, バター)","he":"היוונית βούτυρον „גבינת פרה” (butter, beurre, バター)","sw":"Kigiriki βούτυρον 'jibini la ng'ombe' (butter, beurre, バター)"},
@@ -1291,5 +1293,7 @@ WORDS.butter = {
     ses: ["jii", "dʒiː"],  // French Wiktionary (kaikki fr dump), entry jii (songhaï koyraboro senni) "jii (nom) — Beurre." https://fr.wiktionary.org/wiki/jii; IPA: row orthography rule j=dʒ (jiŋjiŋ→dʒiŋdʒiŋ), ii=iː
     pcd: ["burre", "byʁ"],  // French Wiktionary, entry burre (picard) "burre \byʁ\ — Beurre." https://fr.wiktionary.org/wiki/burre; IPA: source IPA
     shy: ["tlussi", "tlusːi"],  // French Wiktionary (kaikki fr dump), entry tlussi (chaoui) "tlussi (nom) — Beurre." https://fr.wiktionary.org/wiki/tlussi; IPA: row orthography rule, geminate as ː (iɣess→iɣəsː)
+    crk: ["ᑐᐦᑑᓵᐴᐏᐱᒥᕀ", "tohtoːsaːpoːwipimij"],  // itwêwina Plains Cree dictionary, entry tohtôsâpôwipimiy, citing Wolvengrey 2001 Cree: Words and the Maskwacîs Dictionary 1998 "tohtôsâpôwipimiy NI-2 — butter (CW, MD)" https://itwewina.altlab.app/search?q=tohtôsâpôwipimiy; IPA: Standard Roman Orthography is phonemic; final y written ᕀ as in the row (ᓂᐱᕀ /nipij)
+    pal: ["𐭪𐭠𐭫", "kaːr"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR) "3kār [kʾl] butter. English index: butter kār, rōγn." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription kār; r written with l as in row xwlt'n/gltn
   },
 };

@@ -581,6 +581,31 @@ WORDS.say = {
     xag: "plain",
     ses: "plain",
     lep: "plain",
+    acw: "qala",
+    nrf: "dicere",
+    rup: "plain",
+    ak: "plain",
+    yrk: "plain",
+    nd: "plain",
+    st: "plain",
+    ssw: "plain",
+    cmg: "plain",
+    ptrk: "te",
+    bar: "sekw",
+    acf: "dicere",
+    gcr: "dicere",
+    qwc: "plain",
+    emy: "plain",
+    egy: "plain",
+    es_cr: "dicere",
+    es_hn: "dicere",
+    es_ni: "dicere",
+    es_sv: "dicere",
+    es_bo: "dicere",
+    es_py: "dicere",
+    es_pa: "dicere",
+    es_sgl: "dicere",
+    ja_kanbun: "ip",
   },
   routes: {
     sekw: {"color":"#2563eb","emoji":"🗣️","en":"Proto-Indo-European *sekʷ- (say, sagen, sakyti)","ja":"印欧祖語 *sekʷ- (say, sagen, sakyti)","ko":"인도유럽 조어 *sekʷ- (say, sagen, sakyti)","zh":"原始印欧语 *sekʷ- (say, sagen, sakyti)","yue":"原始印歐語 *sekʷ- (say, sagen, sakyti)","vi":"tiếng Ấn-Âu nguyên thủy *sekʷ- (say, sagen, sakyti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sekʷ- (say, sagen, sakyti)","id":"Proto-Indo-Eropa *sekʷ- (say, sagen, sakyti)","hi":"आदि-भारोपीय *sekʷ- (say, sagen, sakyti)","de":"urindogermanisch *sekʷ- (say, sagen, sakyti)","fr":"le proto-indo-européen *sekʷ- (say, sagen, sakyti)","it":"il protoindoeuropeo *sekʷ- (say, sagen, sakyti)","es":"el protoindoeuropeo *sekʷ- (say, sagen, sakyti)","pt":"o proto-indo-europeu *sekʷ- (say, sagen, sakyti)","ru":"праиндоевропейское *sekʷ- (say, sagen, sakyti)","uk":"праіндоєвропейське *sekʷ- (say, sagen, sakyti)","ar":"الهندو-أوروبية الأم *sekʷ- (say، sagen، sakyti)","he":"הפרוטו-הודו-אירופית *sekʷ- (say, sagen, sakyti)","sw":"Kihindi-Kiulaya asilia *sekʷ- (say, sagen, sakyti)"},
@@ -1136,5 +1161,30 @@ WORDS.say = {
     xag: ["up-", "up"],  // Gippert & Schulze (2022) 'The Language of the Caucasian Albanians', in Caucasian Albania: An International Handbook (TITUS jg2022f.pdf), §verbs and §lexicon ""(ow)p-esown ‘say’, present stem (ow)ḳa‑, imperative stem owpa-"; "(ow)pesown ‘say, tell’ with present stem (ow)ḳa and past pē ~ pesun"" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: The row gives verbs as the infinitive stem without -esown, with ow→u (owk-esown 'eat' → uk- /uk). So owp-esown → up- /up.
     ses: ["har", "har"],  // fr.wiktionary 'har' (Songhaï koyraboro senni), verbe "har (verbe): Dire." https://fr.wiktionary.org/wiki/har; IPA: Regular orthography, letters read as in the row (hari /hari)
     lep: ["ᰜᰧ", "li"],  // fr.wiktionary 'ᰜᰧ' (Lepcha) "ᰜᰧ /li/ verbe — Dire, parler. (homonym ᰜᰧ 'porter'); also ᰌᰪᰰ /dɯn/ 'Dire, raconter, narrer'" https://fr.wiktionary.org/wiki/ᰜᰧ; IPA: IPA stated in the entry
+    acw: ["يقول", "jiɡuːl"],  // en.wiktionary قال (Hijazi Arabic) "{{acw-verb|I|tr=gāl|np=يِقُول|nptr=yigūl}} # to say; IPA /ɡaːl/" https://en.wiktionary.org/wiki/قال; IPA: imperfect yigūl as the source gives it; the row uses imperfect 3ms (ياكل jaːkil, يشرب jiʃrab)
+    nrf: ["dithe", "dið"],  // en.wiktionary dithe (Norman) "{{nrf-verb|ger=dithie}} # (Jersey) to say, tell" https://en.wiktionary.org/wiki/dithe; IPA: regular orthography: the row has baithe /bɛð/, and the fra_jer row writes dithe /dið/
+    rup: ["spun / dzãc", "spun / dzək"],  // en.wiktionary spun and dzãc (Aromanian); say, translations "spun: {{rup-verb|pres3s=spuni}} # to say; dzãc: {{rup-verb|pres3s=dzãtsi}} # to say; translations: Aromanian: spun, dzãc" https://en.wiktionary.org/wiki/dzãc; IPA: regular Aromanian orthography as in the row (ã = ə, as in mãcari /məˈkari/); 1sg citation as in the row (ved, vin)
+    ak: ["ka / se", "kã / se"],  // en.wiktionary ka (Akan) Etymology 1, IPA /kã̙̀/ (Asante), and se (Akan) 'to say' "ka verb: to say; se verb: to say" https://en.wiktionary.org/wiki/ka; IPA: regular Akan orthography; bare verb stems as in the row (hu, ba, nom) [verifier: Both are confirmed as 'to say', but Wiktionary gives ka as nasal /kã̙̀/ (head kã), so the IPA needs the nasal]
+    yrk: ["манзь", "manzʲ"],  // en.wiktionary манзь (Tundra Nenets), via kaikki.org "манзь verb: to say; [mʌnzʲ(ə̥)]" IPA: Wiktionary transcription, written phonemically as in the row (ӈӑмзь ŋəmzʲ)
+    nd: ["ukuthi", "ukutʰi"],  // en.wiktionary thi (Northern Ndebele), via kaikki.org "thi verb: to say" https://en.wiktionary.org/wiki/thi; IPA: regular orthography (th = tʰ as in the row's ukunatha /ukunatʰa/) with the uku- infinitive
+    st: ["ho re", "ho re"],  // en.wiktionary re (Sotho), via kaikki.org "re verb: to say" https://en.wiktionary.org/wiki/re; IPA: regular Sesotho orthography with the ho infinitive the row uses (ho ja, ho bona)
+    ssw: ["kusho", "kuʃo"],  // en.wiktionary sho (Swazi), via kaikki.org "sho verb: to say" https://en.wiktionary.org/wiki/sho; IPA: regular siSwati orthography (sh = ʃ) with the ku- infinitive the row uses (kudla, kubona)
+    cmg: ["ᠬᠡᠯᠡ-", "kele-"],  // English Wiktionary 'хэлэх' (Mongolian) "Inherited from Classical Mongolian ᠬᠡᠯᠡᠬᠦ (kelekü) … to say, speak, tell" IPA: Transliterated stem kele-, given as a bare stem like the row's eat (ᠢᠳᠡ- /ide-)
+    ptrk: ["*tē-", "teː"],  // English Wiktionary Reconstruction:Proto-Turkic/tē- "*tē- — to say (> Turkish demek, Azerbaijani demək, Chuvash те)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/tē-; IPA: Reconstruction notation written in the row's style (*jē- /jeː)
+    bar: ["sogn", "sɔːŋ"],  // English Wiktionary 'sogn' (Bavarian) "Verb: sogn (past participle gsogt) — to say; IPA /sɔːŋ/, /soːŋ/" https://en.wiktionary.org/wiki/sogn; IPA: Wiktionary pronunciation (first variant)
+    acf: ["di", "di"],  // English Wiktionary 'di' (Antillean Creole), citing Frank (ed.) 2020 Kwéyòl Dictionary (SIL, Saint Lucia) "Verb: di — to say, to tell. References: Frank, David B. (2020) 'di', in Kwéyòl Dictionary" https://en.wiktionary.org/wiki/di; IPA: Phonemic creole spelling, same convention as the row (dlo /dlo, difé /dife)
+    gcr: ["di", "di"],  // English Wiktionary 'di' (Guianese Creole), citing Barthelemi 1995 Dictionnaire pratique créole guyanais–français p.75 "Guianese Creole — Verb: di — to say" https://en.wiktionary.org/wiki/di; IPA: Phonemic creole spelling, same convention as the row (dlo /dlo)
+    qwc: ["ñiy", "ɲij"],  // González Holguín 1608 (archive.org OCR) "Ñini. Dezir, y pedir, y mandar, y sentenciar. ... Dezir. Ñini." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: row rule: verbs cited as -y infinitive (mikhuy, upyay); ñ = ɲ
+    emy: ["al / cheʼ", "al / tʃeʔ"],  // Erik Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "..al- tv. to say (something) » YAL-ji-ya > yaljiy 'it was said' K8076; ..che'- iv to say, to tell » che-'e-na > che'en 'say I' CPN Stela 34; index: say (v) al-, che'-" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot transcription; row rules ch = tʃ, ʼ = ʔ (cheʼ tree tʃeʔ)
+    egy: ["𓆓𓂧", "dʒed"],  // en.wiktionary ḏd (Egyptian), with Middle Kingdom quotations (Stela of Amenemhat BM E567; Sinuhe B23) "ḏd (head D:d) — to say, to speak (words, names, praises, reports ...)" https://en.wiktionary.org/wiki/%E1%B8%8Fd; IPA: Egyptological pronunciation convention used by the row (ḏ = dʒ, e inserted: ḏrt dʒeret)
+    es_cr: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Spain) /deˈθiɾ/, (Latin America) /deˈsiɾ/ — Verb: to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American (seseo) pronunciation. Sibling Latin American rows already use decir /deˈsiɾ/ (es_mx, es_gt, es_pe).
+    es_hn: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Latin America) /deˈsiɾ/ — to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American seseo IPA, the same as sibling Latin American rows.
+    es_ni: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Latin America) /deˈsiɾ/ — to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American seseo IPA, the same as sibling Latin American rows.
+    es_sv: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Latin America) /deˈsiɾ/ — to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American seseo IPA, the same as sibling Latin American rows.
+    es_bo: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Latin America) /deˈsiɾ/ — to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American seseo IPA, the same as sibling Latin American rows.
+    es_py: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Latin America) /deˈsiɾ/ — to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American seseo IPA, the same as sibling Latin American rows.
+    es_pa: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Latin America) /deˈsiɾ/ — to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American seseo IPA, the same as sibling Latin American rows.
+    es_sgl: ["dezir", "deˈdziɾ"],  // English Wiktionary, dezir (Old Spanish; ancestor of decir); the spelling dezir is used in Don Quijote I.1 (1605 princeps) "dezir (Old Spanish) Pronunciation: /deˈd͡z̪iɾ/ — Verb: to say. [Quijote I.1: 'Quieren dezir que tenía el sobrenombre de Quixada o Quesada']" https://en.wiktionary.org/wiki/dezir; IPA: Wiktionary states /deˈd͡ziɾ/. The row writes ⟨z⟩ as /dz/ and ⟨c⟩ as /ts/ (ceniza tseˈnidza, cielo ˈtsjelo) and keeps period spellings (beuer).
+    ja_kanbun: ["言ふ", "iɯ"],  // 精選版 日本国語大辞典 (via kotobank), いう【言・謂】 "い・う いふ【言・謂】① 言葉として表現する。述べる。しゃべる。" https://kotobank.jp/word/%E8%A8%80%E3%81%86; IPA: Historical spelling いふ, read in modern kundoku pronunciation. The row reads ふ as ɯ (洗ふ aɾaɯ, 食らふ kɯɾaɯ), so: iɯ.
   }
 };

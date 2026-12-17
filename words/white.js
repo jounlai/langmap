@@ -1231,6 +1231,7 @@ WORDS.white = {
     mwk: "plain",
     dbl: "plain",
     zh_jiao: "bai",
+    elx: "plain",
   },
   routes: {
     hwitaz: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *hwītaz (white, weiß, hvítur)","ja":"ゲルマン祖語 *hwītaz (white, weiß, hvítur)","ko":"게르만 조어 *hwītaz (white, weiß, hvítur)","zh":"原始日耳曼语 *hwītaz (white, weiß, hvítur)","yue":"原始日耳曼語 *hwītaz (white, weiß, hvítur)","vi":"tiếng German nguyên thủy *hwītaz (white, weiß, hvítur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hwītaz (white, weiß, hvítur)","id":"Proto-Jermanik *hwītaz (white, weiß, hvítur)","hi":"आदि-जर्मनिक *hwītaz (white, weiß, hvítur)","de":"urgermanisch *hwītaz (white, weiß, hvítur)","fr":"le proto-germanique *hwītaz (white, weiß, hvítur)","it":"il protogermanico *hwītaz (white, weiß, hvítur)","es":"el protogermánico *hwītaz (white, weiß, hvítur)","pt":"o protogermânico *hwītaz (white, weiß, hvítur)","ru":"прагерманское *hwītaz (white, weiß, hvítur)","uk":"прагерманське *hwītaz (white, weiß, hvítur)","ar":"الجرمانية الأم *hwītaz (white، weiß، hvítur)","he":"הפרוטו-גרמאנית *hwītaz (white, weiß, hvítur)","sw":"Kijerumani asilia *hwītaz (white, weiß, hvítur)"},
@@ -2459,5 +2460,6 @@ WORDS.white = {
     mwk: ["ge", "ɡe"],  // Creissels 2009, Le malinké de Kita (via EvoLex Mande comparative dictionary, V. Vydrin).
     dbl: ["burgala", "ˈbuɻɡala"],  // Dixon, R. M. W. (2025) The Anatomy of Avoidance, Data base 2: Complete lexicon of Dyirbal Jalnguy (De Gruyter), col. 6 =.
     zh_jiao: ["白", "pe˦˨"],  // English Wiktionary, 白, Dialectal data (character readings by location) "Dialectal data ... 白 ... Qingdao /pe⁴²/" https://en.wiktionary.org/wiki/白; IPA: Wiktionary Qingdao reading; tone 42 matches the row's 茶 tʂʰa˦˨
+    elx: ["𒅆𒈪𒌓", "ʃimut"],  // Lexibank IDS (Intercontinental Dictionary Series), Elamite list by Václav Blažek, item 15.640 'white'. Underlying sources: Hinz & Koch 1987, Elamisches Wörterbuch (EW 1166), and Grillot 1987 "Elamite | white | AchE ši-mi-ut | Source: EW 1166 (hinz1987;grillot1987)"; IPA: Taken from the syllabic reading ši-mi-ut, with š written ʃ as the row already does (ʃiutmana, hiʃ). The signs are ŠI 𒅆, MI 𒈪, UT 𒌓. Achaemenid Elamite form. Verifier: please make sure this is not the god's name Simut.
   },
 };

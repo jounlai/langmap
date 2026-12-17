@@ -504,6 +504,36 @@ WORDS.ice = {
     sgs: "ledus",
     cjs: "bur",
     kim: "plain",
+    hsn: "plain",
+    mnp: "bing",
+    pnb: "barf",
+    kok: "gelu",
+    ks: "plain",
+    sc: "glacies",
+    lmo: "glacies",
+    mfe: "glacies",
+    bm: "plain",
+    shn: "plain",
+    tsg: "plain",
+    gez: "plain",
+    akk: "plain",
+    rif: "plain",
+    jup: "plain",
+    mic: "plain",
+    ho: "isa",
+    luo: "plain",
+    rcf: "glacies",
+    qwc: "plain",
+    zh_km: "bing",
+    yue_zs: "bing",
+    cjy_xz: "bing",
+    gan_yc: "bing",
+    gan_ja: "bing",
+    gan_fz: "bing",
+    zh_kf: "bing",
+  },
+  family2: {
+    hak_cn: "bing",
   },
   routes: {
     isa: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *īsą (ice, Eis, is)","ja":"ゲルマン祖語 *īsą (ice, Eis, is)","ko":"게르만 조어 *īsą (ice, Eis, is)","zh":"原始日耳曼语 *īsą (ice, Eis, is)","yue":"原始日耳曼語 *īsą (ice, Eis, is)","vi":"tiếng German nguyên thủy *īsą (ice, Eis, is)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsą (ice, Eis, is)","id":"Proto-Jermanik *īsą (ice, Eis, is)","hi":"आदि-जर्मनिक *īsą (ice, Eis, is)","de":"urgermanisch *īsą (ice, Eis, is)","fr":"le proto-germanique *īsą (ice, Eis, is)","it":"il protogermanico *īsą (ice, Eis, is)","es":"el protogermánico *īsą (ice, Eis, is)","pt":"o proto-germânico *īsą (ice, Eis, is)","ru":"прагерманское *īsą (ice, Eis, is)","uk":"прагерманське *īsą (ice, Eis, is)","ar":"الجرمانية الأم *īsą (ice، Eis، is)","he":"הפרוטו-גרמאנית *īsą (ice, Eis, is)","sw":"Kijerumani asilia *īsą (ice, Eis, is)"},
@@ -970,5 +1000,32 @@ WORDS.ice = {
     sgs: ["leds", "lʲɛds"],  // en.wiktionary 'leds' (Samogitian); ru.wiktionary лёд (sgs: leds) "leds — From Proto-Balto-Slavic *ledús 'ice'. Noun: ice." https://en.wiktionary.org/wiki/leds; IPA: row orthography rule (medis /mʲɛdʲɪs, snėigs /snʲeːiɡs)
     cjs: ["мус", "mus"],  // fr.wiktionary 'мус' (Shor); ru.wiktionary лёд (cjs: мус) "мус — (météorologie) Glace." IPA: regular Shor Cyrillic as row
     kim: ["тоъш", "toʔʃ"],  // fr.wiktionary 'тоъш' (Tofa) "тоъш — Glace, eau à l'état solide." IPA: row rule ъ→ʔ (баъш /baʔʃ)
+    hsn: ["凌", "lin˩˧"],  // en.wiktionary 冰 (dialectal synonyms table) + 凌 (Changsha reading) "冰 'ice' dial-syn: Changsha (Xiang) 凌, 凌冰 (in nature); 凌 Changsha lin2 /lin¹³/" https://en.wiktionary.org/wiki/凌; IPA: Wiktionary Sinological IPA for Changsha, converted to the row's tone letters
+    mnp: ["冰", "paiŋ˥˦"],  // en.wiktionary 冰 (dial-syn table + Jian'ou reading) "Jian'ou (Northern Min): 冰, 霜冰; Kienning Colloquial Romanized báing / béng, /paiŋ⁵⁴/, /peiŋ⁵⁴/" https://en.wiktionary.org/wiki/冰; IPA: Wiktionary Jian'ou Sinological IPA (first variant), tone 54 written ˥˦ as in the row (飞机 xi˥˦ ki˥˦)
+    pnb: ["برف", "bəɾəf"],  // Wiktionary Punjabi برف (kaikki extract); same form the row uses for snow "برف noun: snow; ice — /bə.ɾəf/, borrowed from Classical Persian بَرْف" https://en.wiktionary.org/wiki/برف; IPA: Wiktionary phonemic IPA /bə.ɾəf/
+    kok: ["झेल", "dʒʱel"],  // Wiktionary Konkani झेल (kaikki extract) "झेल noun: snow; ice — [d͡ʒʱel], romanization jhel, borrowed from Portuguese gelo" https://en.wiktionary.org/wiki/झेल; IPA: Wiktionary IPA [d͡ʒʱel]
+    ks: ["شوہ", "ʃuh"],  // IE-CoR, Kashmiri, meaning ICE "Kashmiri ice | šuh | ʃuh | شوہ" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    sc: ["giazza", "ˈdʒattsa"],  // IE-CoR, Sardinian: Logudoro, meaning ICE "Sardinian: Logudoro ice | giázza | ˈdʒattsa (also biddía)" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    lmo: ["giàs", "dʒas"],  // IE-CoR, Milanese, meaning ICE; Wiktionary Lombard giass 'ice' "Milanese ice | giàs | dʒas" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    mfe: ["glason", "ɡlasɔ̃"],  // Wiktionary Mauritian Creole glason (kaikki extract) "glason noun 'ice', from French glaçon" https://en.wiktionary.org/wiki/glason; IPA: Regular Lortograf Kreol Morisien reading (on = ɔ̃), as the row writes avyon avjɔ̃
+    bm: ["jikuru", "dʒikuru"],  // Wiktionary Bambara jikuru (kaikki extract) "jikuru noun 'wave; ice'" https://en.wiktionary.org/wiki/jikuru; IPA: Bambara orthography is phonemic (the row writes ji /dʒi, joli /dʒoli)
+    shn: ["ၼမ်ႉၶႅင်", "nam˦˨ˀkʰɛŋ˨˦"],  // Wiktionary Shan ၼမ်ႉၶႅင် (kaikki extract) "ၼမ်ႉၶႅင် noun 'ice' /nam˦˨ˀ.kʰɛŋ˨˦/ — ၼမ်ႉ (nâ̰m) + ၶႅင် (khěng); compare Thai น้ำแข็ง" https://en.wiktionary.org/wiki/ၼမ်ႉၶႅင်; IPA: Wiktionary IPA in the row's tone-letter style
+    tsg: ["tubig batu", "tuˈbiɡ baˈtu"],  // Wiktionary Tausug tubig batu (kaikki extract) "tubig batu noun 'ice (water in frozen form)' /tubiɡ batu/ [t̪ʊˌβiɡ̚ baˈt̪u]; calque of Malay air batu" https://en.wiktionary.org/wiki/tubig_batu; IPA: Wiktionary IPA with the row's stress marks (tubig tuˈbiɡ)
+    gez: ["ቆረር", "kʼoːrar"],  // Leslau, Comparative Dictionary of Geʿez (1987), p.443, root qʷrr: 'qorar (Lt) ‘ice’' "qorar (Lt) 'ice'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration; ቀ-series = kʼ as in row (ቀተለ /kʼatala/), ā = aː, o = oː [verifier: The page image shows 'qorar' with no macron. Leslau writes the fourth order as ā (e.g. qarenāwi, qʷarrār on the same page), so the second syllable is first orde]
+    akk: ["𒋗𒊑𒁍", "ʃuriːpu"],  // Black, George & Postgate, A Concise Dictionary of Akkadian (CDA), s.v. šurīpu(m) "šurīpu(m) m. & f.; OB pl. f. šurīpetum "ice, frost" O/jB, Mari, Bogh., NA collected and transported; ... bīt š. "icehouse" Mari" https://archive.org/details/concisedictionaryofakkadian_202002; IPA: CDA normalised form šurīpu; syllabic šu-ri-pu (BU sign = pu) per row convention. Note: NU/ŠA/KU/ŠU/RI/BU signs may need cuneiform font subset check
+    rif: ["ⴰⵊⵔⵉⵙ", "aʒris"],  // WOLD (World Loanword Database), Tarifiyt Berber, meaning 1-77 'the ice'; also en.wiktionary ajris (refs Serhoual 2002, Abarrou 2024) "WOLD: ažris — segments a ʒ r i s — '5. no evidence for borrowing'; Wiktionary: ajris 'ice; frost'" https://wold.clld.org/; IPA: WOLD segments a ʒ r i s; Tifinagh transliteration of ajris
+    jup: ["děh mʼǽ", "děh mʼǽ"],  // WOLD, Hup (Epps), meaning 1-77 'the ice' "děh m'ǽ — segments d ě h + m' ǽ — no evidence for borrowing (cédu listed as clearly borrowed)" https://wold.clld.org/; IPA: WOLD segments; row's water děh /děh
+    mic: ["mgumi", "əmkumi"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry mgumi "mgumi — noun inanimate — pronunciation guide êm·ku·mi — 'ice', 'icecube'" https://mikmaqonline.org/entries/m/mgumi/mgumi.html; IPA: dictionary pronunciation guide êm·ku·mi (epenthetic ə as in row's mtesgm /əmteskəm/)
+    ho: ["aisi", "aisi"],  // A Dictionary of Police Motu (1961) "ais, aisi: ice" https://archive.org/details/police-motu; IPA: phonemic orthography
+    luo: ["pee", "peː"],  // Odaga, English-Dholuo Dictionary (1997) "ice (n) pee." https://archive.org/details/eng-dho; IPA: Dholuo orthography; doubled vowel read as long (row has no other doubled-vowel samples, so verifier should check the length mark)
+    rcf: ["glas", "ɡlas"],  // en.wiktionary glas (Réunion Creole French), citing Armand, Dictionnaire kréol rénioné p.122 "From French glace. Noun: 1. ice 2. ice cream 3. glass 4. mirror" https://en.wiktionary.org/wiki/glas; IPA: phonemic Réunion Creole orthography as in row (dlo /dlo/, manz /mãz/)
+    qwc: ["chhullunkuy", "tʃʰuʎuŋkuj"],  // González Holguín 1608, Quechua part (Chhull- block) and Spanish part 'Carámbano. Chulluncuy' "[Chh]ullunckuy. Carámbano yelo. / [Chh]ulluncuyan. Hazerse el agua carámbano." https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín chh = aspirated tʃʰ (row phuyu pʰuju), ll = ʎ (row killa), nk = ŋk (row apasanka apasaŋka); headword initial partly damaged in OCR, form as the modern Cuzco chhullunku 'ice' [verifier: The word is confirmed ('...hullunckuy. Carámbano yelo'). It sits inside the Chhulli/Chhullpi/Chhulluchini block, so the initial is chh. Holguín writes it with f]
+    zh_km: ["冰", "pĩ˦˦"],  // MCPDict 昆明 "MCPDict 昆明: 冰 pĩ˦˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading; row 陰平 ˦˦ matches (心 ɕĩ˦˦)
+    yue_zs: ["冰", "pɪŋ˥˥"],  // MCPDict 中山 "MCPDict 中山: 冰 pɪŋ˥˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent yue uses 冰
+    cjy_xz: ["冰", "piəŋ˧˩˧"],  // MCPDict 忻州 "MCPDict 忻州: 冰 piəŋ˧˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent cjy uses 冰
+    gan_yc: ["冰", "pin˧˧"],  // MCPDict 宜春 "MCPDict 宜春: 冰 pin˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 冰
+    gan_ja: ["冰", "pin˧˧˦"],  // MCPDict 吉安 "MCPDict 吉安: 冰 pin˧˧˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 冰
+    gan_fz: ["冰", "pɛn˩˩"],  // MCPDict 臨川上頓渡 "MCPDict 臨川上頓渡: 冰 pɛn˩˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 冰
+    zh_kf: ["冰", "piəŋ˨˦"],  // MCPDict 開封 "MCPDict 開封: 冰 piəŋ˨˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
   }
 };

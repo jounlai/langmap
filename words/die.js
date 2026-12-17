@@ -611,6 +611,27 @@ WORDS.die = {
     p_ryu: "sin",
     mzn: "mer",
     xkz: "sij",
+    quz: "plain",
+    quy: "plain",
+    ln: "kwwu",
+    rif: "mawut",
+    jup: "plain",
+    ket: "plain",
+    egl: "mer",
+    bar: "sterban",
+    ltg: "mer",
+    njo: "sij",
+    arc: "mawut",
+    ja_oki: "plain",
+    akk: "plain",
+    ksw: "sij",
+    h_tagalog: "acay",
+    osx: "sterban",
+    emy: "plain",
+    pal: "mer",
+    ar_ps: "mawut",
+    ar_jo: "mawut",
+    xct_litpr: "sij",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1194,5 +1215,26 @@ WORDS.die = {
     p_ryu: ["*sini", "sini"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/sini "*sini — to die; from Proto-Japonic *sinu" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/sini; IPA: reconstruction notation, as row see *mi- /mi
     mzn: ["بمردن", "bæmeɾden"],  // English Wiktionary (kaikki.org Mazanderani dump), 'بمردن' "بمردن (bamerden) — to die; present stem میر, past stem مرد" https://en.wiktionary.org/wiki/بمردن; IPA: romanization bamerden rendered in row style of eat بخردن /bæxeɾden
     xkz: ["se", "se"],  // English Wiktionary (kaikki.org Kurtöp dump), 'སེ' "སེ (se) [sé] — to die; from Proto-Bodish *si" https://en.wiktionary.org/wiki/སེ; IPA: Wiktionary [sé]; tone omitted and Latin romanization used as the row does (zu /zu, khwe /kʰwe)
+    quz: ["wañuy", "ˈwaɲuj"],  // en.wiktionary Appendix:Quechuan Swadesh list (Southern Quechua) no. 109 'wañuy'; en.wiktionary entry wañuy 'to die, perish' "Wañuy — Morir. Muerte." https://www.culturacusco.gob.pe/wp-content/uploads/2025/07/Material_linguistico_QUECHUA_GLOSARIO_BASICO.pdf; IPA: Regular Quechua orthography in the row's style (mikhuy /ˈmikʰuj/: penultimate stress, ñ → ɲ, y → j) [verifier: The word is confirmed on Wiktionary. The Cusco glossary PDF could not be read (the text is font-encoded and no PDF tools are installed here), so the source is c]
+    quy: ["wañuy", "waɲuj"],  // en.wiktionary Quechuan Swadesh list (Southern Quechua) no. 109 and entry wañuy (conjugation notes for the Ayacucho-Chanca variety) "wañuy — Verb: to die, perish (conjugation -niku 'only for the Ayacucho-Chanca variety'); Swadesh: 109 | to die | wañuy" https://en.wiktionary.org/wiki/wañuy; IPA: Regular orthography in the row's unstressed style (mikuy /mikuj/, upyay /upjaj/)
+    ln: ["kokúfa", "kokúfa"],  // en.wiktionary Lingala entries kúfa / kokúfa; die translation table (Lingala: kufa, kúfa, wa) "Verb (-kúfa, infinitive kokúfa): to die. Synonym: -wâ. Borrowed from Swahili kufa" https://en.wiktionary.org/wiki/kúfa; IPA: Row writes IPA identical to the toned spelling with ko- infinitive (kolía /kolía/, komɛ́la /komɛ́la/)
+    rif: ["ⵎⵎⴻⵜ", "mːəθ"],  // WOLD (Tarifiyt Berber vocabulary, Kossmann) + en.wiktionary Tarifit 'mmet' "WOLD 4-75 'to die': mməŧ, segments m: ə θ; Wiktionary mmet verb 'to die' [mːəθ]" https://wold.clld.org/vocabulary/6; IPA: WOLD segments and Wiktionary IPA agree; Tifinagh spelling follows the row's letter mapping (θ→ⵜ, ə→ⴻ, gemination doubled as in ⵜⵎⵙⵙⵉ)
+    jup: ["naʔ", "naʔ"],  // WOLD Hup vocabulary (Epps) "4-75 'to die': naʔ- (n a ʔ)" https://wold.clld.org/vocabulary/39; IPA: WOLD segments; row writes Hup verbs as bare roots (eat wæd)
+    ket: ["ӄо", "qɔː"],  // en.wiktionary (Kaikki) Ket 'ӄо' + WOLD Ket (qoreŋ 'to die') "ӄо verb 'subject dies' /³qoː/ [qɔː˩˥˧]; inherited from Proto-Yeniseian *qaɢʌ 'die'" IPA: Wiktionary phonetic [qɔː]; row writes о as ɔ
+    egl: ["murîr", "muˈriːr"],  // en.wiktionary (Kaikki) Emilian 'murîr' "murîr (Bologna) 'to die' /muˈriːr/" https://en.wiktionary.org/wiki/murîr; IPA: Wiktionary IPA; Bolognese like row (magnèr)
+    bar: ["sterbn", "ˈʃd̥ɛɐ̯m"],  // en.wiktionary (Kaikki) Bavarian 'sterbn' "sterbn (intransitive) 'to die' /ˈʃd̥ɛɐ̯m/" https://en.wiktionary.org/wiki/sterbn; IPA: Wiktionary IPA
+    ltg: ["miert", "mʲiɛ̯rtʲ"],  // en.wiktionary Latgalian miert "miert verb (intransitive) 'to die' [ˈmʲìɛ̯rtʲ]" https://en.wiktionary.org/wiki/miert; IPA: Wiktionary IPA, tone accent dropped per row style [verifier: Wiktionary miert 'to die' [ˈmʲìɛ̯rtʲ]. It is one syllable, and the row writes monosyllables without stress (ēst æːst, dzert dzʲærtʲ, gods ɡɔts), so the stress m]
+    njo: ["asü", "asə"],  // en.wiktionary Chungli Ao asü "asü verb 'to die' /a˧.sɯ˧/; from Proto-Central Naga *səj" https://en.wiktionary.org/wiki/asü; IPA: Wiktionary IPA, tone letters dropped as the row writes no tones [verifier: Wiktionary asü 'to die' /a˧.sɯ˧/ confirms the word. The row writes ü as ə (water tzü tsə, laugh menü menə, year küm kəm), so asɯ breaks row style. Changed to as]
+    arc: ["מִית", "miːθ"],  // en.wiktionary (Kaikki) Aramaic 'מית' "מִית (mīṯ) verb 'to die'; from Proto-Semitic *mawut-" https://en.wiktionary.org/wiki/מית; IPA: Romanization mīṯ with row's spirant notation (אֲתָא ʔaθaː); verb in perfect 3ms like row (אֲכַל)
+    ja_oki: ["まーすん", "maːsuɴ"],  // en.wiktionary (Kaikki) Okinawan 'まーすん' "まーすん (māsun) intransitive verb 'to die' /maːsuŋ̍/; from Proto-Ryukyuan *mawa(ri)(si)" https://en.wiktionary.org/wiki/まーすん; IPA: Wiktionary IPA; final moraic nasal written ɴ as row does (かぬん kanuɴ)
+    akk: ["𒁁", "maːtum"],  // en.wiktionary (Kaikki) Akkadian '𒁁' and 'mâtum' "𒁁 (UŠ₂) 'Sumerogram of mâtum (to die)'; mâtum verb 'to die' /ˈmaː.tum/" https://en.wiktionary.org/wiki/mâtum; IPA: Wiktionary IPA; logogram surface like row (water 𒀀, fire 𒉈); mimation kept as row's alaːkum
+    ksw: ["သံ", "θi"],  // en.wiktionary (Kaikki) S'gaw Karen 'သံ' "သံ verb 'to die.' /θi³³/ (Kayin State); from Proto-Karen *sejᴬ" https://en.wiktionary.org/wiki/သံ; IPA: Wiktionary IPA; mid tone unmarked as in row (water ထံ tʰi)
+    h_tagalog: ["ᜉᜆᜌ᜔", "paˈtaj"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Patay "Patay, pc. De este verbo patay, ó su infinitivo matay, se usa por morir" https://archive.org/details/vocabulariodelal00noce; IPA: Noceda pc. (final stress); en.wiktionary tl-pr 'patáy'; root form like row's eat=kain
+    osx: ["sterƀan", "ˈsterβan"],  // Köbler, Altsächsisches Wörterbuch (koeblergerhard.de/as/as_s.html), s.v. stervan/sterƀan "stervan 4, sterƀan*, as., st. V. (3b): nhd. sterben; ne. die (V.); ÜG.: lat. mori H ... H Inf. sterben 4055 M, 3. Pers. Pl. Präs. sterƀad 3631 M" https://www.koeblergerhard.de/as/as_s.html; IPA: row convention ƀ = /β/ (neƀal /ˈneβal/, geƀan /ˈɡeβan/), infinitive like etan
+    emy: ["cham", "tʃam"],  // Boot, The Updated Preliminary Classic Maya–English Vocabulary of Hieroglyphic Readings (Mesoweb, 2009.01) "cham -iv. to die » cha?-CHAM-mi > cham dies EML Panel 1:A5 » CHAM-mi > cham dies K4692" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's phonemic orthography ch = /tʃ/; row's Latin translit style (weʼ /weʔ/)
+    pal: ["𐭬𐭥𐭫𐭲𐭭", "murdan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "murdan, mīr- (YMYTWN-tn' < A ymwtwn ...; mwltn' | M murd, myr-, N ~] die." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription murdan; phonetic spelling mwltn' (row uses phonetic spellings, infinitive like xwardan)
+    ar_ps: ["يموت", "jmuːt"],  // English Wiktionary, مات — South Levantine Arabic "{{ajp-IPA|māt<p:mæːt>}} {{ajp-verb|I|tr=māt|pres=بموت|prestr=bimūt}} # to die" https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AA#South_Levantine_Arabic; IPA: The source gives the present bimūt. Converted to the row's bare y-imperfect: jimuːt, with stress on the long syllable. [verifier: The source confirms māt [mæːt], present bimūt, 'to die'. The row writes hollow verbs with no vowel after y- (يشوف jʃuːf, يطير jtˤiːr), so the IPA should be jmuː]
+    ar_jo: ["مات", "maːt"],  // English Wiktionary, مات — South Levantine Arabic section (Jordanian belongs to South Levantine) "{{ajp-IPA|māt<p:mæːt>}} ... # to die" https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AA#South_Levantine_Arabic; IPA: The source gives the transliteration māt [mæːt]. The row cites verbs in the perfect, written phonemically (أكل ˈʔakal, غسل ˈɣasal), so: maːt.
+    xct_litpr: ["འཆི", "tɕʰi"],  // English Wiktionary, འཆི (Tibetan): to die; conjugation འཆི/འཆི/ཤི/ཤི "འཆི — Verb: (intransitive) to die ... {{bo-conj|འཆི|འཆི|ཤི|ཤི}}" https://en.wiktionary.org/wiki/%E0%BD%A0%E0%BD%86%E0%BD%B2; IPA: Prefix འ is silent and ཆ = tɕʰ, as in the row's ཆུ tɕʰu. Bare verb stem without -བ, as the row writes its verbs (བཟའ sa, འཐུང tʰuŋ).
   }
 };

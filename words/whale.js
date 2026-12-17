@@ -588,6 +588,11 @@ WORDS.whale = {
     nan_qz: "fish",
     nan_te: "fish",
     esu: "plain",
+    yue_nn: "fish",
+    yue_dg: "fish",
+    yue_gz: "fish",
+    yue_zs: "fish",
+    wuu_jh: "fish",
   },
   routes: {
     fish: {"color":"#2563eb","emoji":"🐟","en":"called a fish","ja":"「魚」と呼ぶ","ko":"\"물고기\"라 부름","zh":"称作\"鱼\"","yue":"叫做「魚」","vi":"gọi là cá","th":"เรียกว่าปลา","id":"disebut ikan","hi":"मछली कहा जाता है","de":"als Fisch bezeichnet","fr":"appelée poisson","it":"chiamata pesce","es":"llamada pez","pt":"chamada peixe","ru":"называют рыбой","uk":"називають рибою","ar":"تُسمّى سمكة","he":"נקרא דג","sw":"huitwa samaki"},
@@ -1133,5 +1138,10 @@ WORDS.whale = {
     nan_qz: ["鲸鱼", "kiɪŋ˧˧ hɯ˨˦"],  // en.wiktionary 鯨魚 Hokkien zh-pron (Quanzhou) "Hokkien: Quanzhou, Singapore — Sinological IPA (Quanzhou) /kiɪŋ³³ hɯ²⁴/" https://en.wiktionary.org/wiki/鯨魚; IPA: Wiktionary Quanzhou IPA (first listed Quanzhou form; row 经济 kiɪŋ˧˧)
     nan_te: ["鲸鱼", "kʰeŋ˥˥ hɯ˥˥"],  // en.wiktionary 鯨魚 zh-pron (Teochew) "(Teochew) Sinological IPA /kʰeŋ⁵⁵⁻¹¹ hɯ⁵⁵/" https://en.wiktionary.org/wiki/鯨魚; IPA: Wiktionary Teochew IPA, citation tones
     esu: ["arveq", "aʁvəq"],  // fr.wiktionary arveq (Yupik central) "arveq [aʁ.vəq] — Baleine boréale." https://fr.wiktionary.org/wiki/arveq; IPA: fr.wiktionary IPA
+    yue_nn: ["鲸鱼", "kʰeŋ˨˩ jy˨˩"],  // MCPDict 南寧 (南寧白話 單字音表) "南寧 鯨 kʰeŋ21; 魚 jy21"; IPA: Per-character readings, written the way the row's other cells string syllables together
+    yue_dg: ["鲸鱼", "kʰəŋ˧˩ jy˧˩"],  // MCPDict 東莞 (《东莞方言调查报告》) "東莞 鯨 kʰəŋ (陽平 31); 魚 jy (陽平 31)"; IPA: Per-character readings; 陽平 31 matches the row's 黄 wɔŋ˧˩
+    yue_gz: ["鲸鱼", "kiŋ˥˨ ȵi˨˩˦"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 鯨 kiŋ (52); 魚 ȵi (214)"; IPA: Per-character readings
+    yue_zs: ["鯨魚", "kʰɪŋ˥˩ ŋy˥˩"],  // MCPDict 中山 (《珠江三角洲方言调查报告》) "中山 鯨 kʰɪŋ (51); 魚 ŋy (51)"; IPA: Per-character readings; 陽平 51 matches the row's 黃 wɔŋ˥˩
+    wuu_jh: ["鲸鱼", "dʑiŋ˧˩˧ ȵy˧˩˧"],  // MCPDict 金華 (《吴语婺州方言研究》) "金華 鯨 dʑiŋ (313); 魚 ȵy (313)"; IPA: Per-character readings; 陽平 313 matches the row's 黄 uɑŋ˧˩˧
   },
 };

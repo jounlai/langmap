@@ -549,6 +549,44 @@ WORDS.dry = {
     szy: "plain",
     tyz: "plain",
     blc: "plain",
+    pnb: "suskas",
+    bho: "suskas",
+    pi: "suskas",
+    lus: "plain",
+    nap: "siccus",
+    pms: "plain",
+    iba: "plain",
+    gld: "plain",
+    zza: "suskas",
+    pis: "drugiz",
+    bi: "drugiz",
+    bar: "drugiz",
+    frr: "drugiz",
+    mdh: "plain",
+    rom: "suskas",
+    kjh: "kuru",
+    pal: "suskas",
+    otk: "kuru",
+    egy: "plain",
+    h_tagalog: "plain",
+    txg: "plain",
+    zh_tj: "gan",
+    zh_cq: "gan",
+    zh_kf: "gan",
+    zh_jiao: "gan",
+    zh_zz: "gan",
+    zh_lz: "gan",
+    zh_jh: "gan",
+    cjy_xz: "gan",
+    cjy_lv: "gan",
+    hsn_hy: "gan",
+    gan_fz: "gan",
+    wuu_jx: "gan",
+    wuu_hz: "gan",
+    wuu_nb: "gan",
+    wuu_jh: "gan",
+    yue_nn: "gan",
+    zh_yuan: "gan",
   },
   family2: {
     it: "plain",
@@ -1066,5 +1104,43 @@ WORDS.dry = {
     szy: ["acak", "atsak"],  // English Wiktionary, Sakizaya lemma acak "acak adj — dry; /a.ˈt͡sak/" https://en.wiktionary.org/wiki/acak; IPA: Wiktionary IPA, row style (c=ts, no stress)
     tyz: ["bốc", "ɓəwk͡p̚˧˥"],  // English Wiktionary, Tày lemma bốc "bốc adj — no longer containing any liquid; dry; [ɓəwk͡p̚˧˥] (Thạch An – Tràng Định)" https://en.wiktionary.org/wiki/b%E1%BB%91c; IPA: Wiktionary IPA, Thạch An
     blc: ["ƛ̓ł", "tɬʼɬ"],  // English Wiktionary, Nuxalk lemma tlʼlh (Nater 2022 p.227; UCLA Phonetics Lab Archive) "tl’lh adj — dry; /t͡ɬʼɬ/" https://en.wiktionary.org/wiki/tl%E2%80%99lh; IPA: Wiktionary IPA; row spells tl' as ƛ̓ with IPA tɬʼ (east ʔaƛ̓s) [verifier: Confirmed adj 'dry', IPA /t͡ɬʼɬ/. The draft URL (U+2019) returns 404; the real page is tlʼlh with U+02BC. Only the source is corrected.]
+    pnb: ["سکا", "sʊkːaː"],  // Wiktionary Punjabi ਸੁੱਕਾ (Shahmukhi سُکّا); IE-CoR Punjabi DRY sukkā ਸੁੱਕਾ "ਸੁੱਕਾ adj 'dry', Shahmukhi سُکّا, romanization sukkā; IE-CoR Punjabi dry: sukkā" https://en.wiktionary.org/wiki/ਸੁੱਕਾ; IPA: Regular Punjabi reading of sukkā (u = ʊ, doubled k = kː, ā = aː), matching the row's masculine -aː adjectives (چٹا tʃɪtːaː)
+    bho: ["सुखल", "sʊkʰəl"],  // IE-CoR, Bhojpuri, meaning DRY "Bhojpuri dry | sukhal | phonemic sʊkʰəl | सुखल" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    pi: ["सुक्ख", "sukːʰa"],  // PTS Pali-English Dictionary (DSAL) s.v. Sukkha; IE-CoR Pali DRY sukkha "Sukkha (adj.) [Vedic śuṣka, fr. śuṣ] dry, dried up D ii. 347; J i. 228 …" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=sukkha; IPA: IE-CoR phonemic sukkʰa, geminate written kːʰ as the row does (अच्छ atʃːʰa)
+    lus: ["ro", "ro"],  // Wiktionary Mizo ro (kaikki extract) "ro adj 'dry; badly off', from Proto-Kuki-Chin *raw" https://en.wiktionary.org/wiki/ro; IPA: Mizo orthography is regular (the row writes tui /tui, mei /mei without tones)
+    nap: ["sicco", "ˈsikkə"],  // Wiktionary Neapolitan sicco (kaikki extract) "sicco adj 'dry' [ˈsikkə], [ˈsekkə]; fem. secca; from Latin siccus" https://en.wiktionary.org/wiki/sicco; IPA: Wiktionary IPA (first variant)
+    pms: ["sùit", "syjt"],  // Wiktionary Piedmontese sùit (kaikki extract) "sùit adj 'dry' /syjt/" https://en.wiktionary.org/wiki/sùit; IPA: Wiktionary phonemic IPA
+    iba: ["rangkai", "raŋkai"],  // Wiktionary Iban rangkai (kaikki extract) "rangkai adj 'dry' [raŋkai]" https://en.wiktionary.org/wiki/rangkai; IPA: Wiktionary IPA
+    gld: ["холгокто", "xolɡokto"],  // Wiktionary Nanai холгокто (kaikki extract) "холгокто (holgokto) adj 'dry', from Proto-Tungusic *xolga; compare Evenki олгокин, Manchu olhon" IPA: Regular Nanai Cyrillic reading with the row's х = x (хоракта xorakta)
+    zza: ["wışk", "wɨʃk"],  // Wiktionary Zazaki wışk (kaikki extract) "wışk adj 'dry'; comparative dehana wışk" https://en.wiktionary.org/wiki/wışk; IPA: Regular Zazaki Latin orthography (ı = ɨ, ş = ʃ), as the row writes pışt pɨʃt
+    pis: ["drae", "drae"],  // Jourdan, C. 2002. Pijin: A trilingual cultural dictionary (Pacific Linguistics 526), ANU open repository PL-526.pdf "drae Variant: darae. stat. From: Eng. dry. 1) dry; sec." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: Pijin row writes IPA identical to the spelling (faea/faea, graon/ɡraon)
+    bi: ["drae", "drae"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "dry | drae | adjective" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row convention IPA = spelling
+    bar: ["trucka", "ˈdrukːɐ"],  // English Wiktionary, Bavarian 'trucka' "IPA /ˈd̥rukːɐ/ # dry" https://en.wiktionary.org/wiki/trucka; IPA: Wiktionary IPA, devoicing diacritic dropped per row style
+    frr: ["dröög", "drøːç"],  // English Wiktionary, North Frisian 'dröög' (Mooring) "IPA [drøːç] (Mooring) ... (Mooring) dry" https://en.wiktionary.org/wiki/dröög; IPA: Wiktionary Mooring IPA
+    mdh: ["nagangu", "naɡaŋu"],  // English Wiktionary, Maguindanao 'nagangu' (and 'gangu' to let dry) "nagangu # dry" https://en.wiktionary.org/wiki/nagangu; IPA: regular orthography (ng = ŋ as in row anging-type spellings, bedung /bəˈduŋ)
+    rom: ["šuko", "ʃuˈko"],  // English Wiktionary, Romani 'śuko' / 'šuko' (refs Boretzky–Igla p.273 šuk-ó; Courthiade 2009 p.343b) "śuko (International Standard): dry [Boretzky-Igla šuk-ó]; thin, slim; ant. kingo — šuko: Pan-Vlax alt sp. of śuko 'dry'" https://en.wiktionary.org/wiki/śuko; IPA: Pan-Vlax spelling as row; stress from Boretzky-Igla šuk-ó
+    kjh: ["хуруғ", "xuˈruɣ"],  // Russian Wiktionary, Khakas 'хуруғ' "{{прил kjh}} Значение: # сухой" IPA: regular orthography with final stress as row (улуғ /uˈluɣ, хар /xar)
+    pal: ["𐭧𐭥𐭱𐭪", "huʃk"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "hušk [hwšk | = M, N xušk] dry. … English index: dry hušk" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription hušk; spelling hwšk
+    otk: ["𐰴𐰆𐰺𐰍", "quruɣ"],  // Clauson 1972, s.v. kuruğ "1 kuruğ (kurı:ğ) N./A.S. fr. kurı:-; 'dry' … Türkü viii ff. Man. kuruğ öl yer 'dry and moist ground' … Bud. kuruğ physically 'dry' is common, e.g. kuruğ yériğ suvayu 'watering the dry ground'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription kuruğ; row writes back q and ɣ (𐰴𐰣 qan, 𐱃𐰍 taɣ), back runic letters q u r¹ ɣ¹ as 𐰉𐰆𐰺𐰣 burun
+    egy: ["𓆄𓅱𓇳", "ʃuːi"],  // English Wiktionary šwj (TLA lemma 152720; Wb 4, 431.14–16; Faulkner 1962 p. 263) "šwj (verb 3ae inf., head Sw-w-ra): to become dry, to dry up (attested since the Medical Papyri); /ʃuːi/ 'shui'" https://en.wiktionary.org/wiki/šwj; IPA: Wiktionary modern Egyptological /ʃuːi/ (row feather šwt = ʃuːt); Egyptian adjectives are stative-verb forms as row good
+    h_tagalog: ["ᜆᜓᜌᜓ", "tuˈjoʔ"],  // Noceda & Sanlucar 1754; stress from Wiktionary tuyô "Tuyo, pc. Seco, secarse. Si mucho, Mag … poner se á secar, ó poner á secar algo" https://archive.org/details/vocabulariodelal00noce; IPA: Wiktionary tl-pr tuyô = /tuˈjoʔ/ (adj. dry)
+    txg: ["𗄰", "pʰə˧˥"],  // English Wiktionary 𗄰 (Gong Hwang-cherng *phə², Li Fanwen 2008 *phə²; Tongyin 04A56) "𗄰 (Gong Hwang-cherng): *phə² (Li Fanwen 2008): *phə² — Definitions: dry; compound 𗄰𗯅 *phə² swu¹" https://en.wiktionary.org/wiki/𗄰; IPA: Gong/Li reconstruction, tone 2 written ˧˥ as the row does (𗋽 zjɨr² → zjɨr˧˥); aspirate kept as written in row style [verifier: The word is confirmed: Wiktionary defines 𗄰 as 'dry', compound 𗄰𗯅. The Tangut row writes aspiration with ʰ (snake 𗀋 pʰio˧˥, white pʰiow˧, dog kʰjwɨ˧), so the pl]
+    zh_tj: ["干", "kan˨˩"],  // MCPDict 汉字音典, 天津话音档 table (Tianjin) "an … k [1]甘柑泔肝竿干{~燥}尴{~尬}[3]感杆赶… (same tone [1] as s [1]三山衫)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/天津话音档.tsv; IPA: Syllable kan under final 'an', tone category [1] 阴平. The row writes 山 san˨˩, so 干 gets the same tone, ˨˩. I took the word 干 from the sibling Mandarin rows (zh, zh_cd, zh_xa); the source gives the character reading only.
+    zh_cq: ["干", "kan˥"],  // MCPDict 汉字音典, 重庆方言字表 (Chongqing) "干 kan1 … 山 san1" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/重庆方言字表.tsv; IPA: kan, tone 1, the same as 山 san1, which the row writes san˥. Same word as sibling zh_cd 干 kan˥˥.
+    zh_kf: ["干", "kan˨˦"],  // MCPDict 汉字音典, 开封 table (Kaifeng) "an … k[24]甘柑肝竿干{~旱}[44]赶擀敢感橄秆[312]干{~活}" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/开封.tsv; IPA: Final an, tone [24]. The row writes 山 ʂan˨˦ in the same tone, so 干 is kan˨˦.
+    zh_jiao: ["干", "kã˨˩˧"],  // MCPDict 汉字音典, 青岛城阳 table (Chengyang district, Qingdao) "an … ʂ[1]杉衫珊山删 … k[1]甘柑尴{尴尬}干肝竿{竹竿}幹{幹湿}" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/青岛城阳.tsv; IPA: Same final and tone [1] as 山. The row writes 山 ʂã˨˩˧ (nasalised ã for the 'an' final), so 干 is kã˨˩˧.
+    zh_zz: ["干", "kan˨˦"],  // MCPDict 汉字音典, 郑州方言志-同音字汇 (Zhengzhou) "k an 1 甘柑泔{~水}橄{~欖}尷{~尬}幹肝竿{竹~} ; ʂ an 1 衫珊山刪…" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/郑州方言志-同音字汇.tsv; IPA: kan, tone 1, the same as 山. The row writes 山 ʂan˨˦. 幹 in this table is the traditional form standing for 干/乾 'dry'; 幹 'trunk, cadre' is listed separately with tone 5.
+    zh_lz: ["干", "kɛ̃˧˩"],  // MCPDict 汉字音典, 蘭州 table (Lanzhou) "k ɛ̃ 陰平 乾{~濕} 甘 柑 泔{~水} 肝 竿{竹~}" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/蘭州.tsv; IPA: kɛ̃, 阴平. The row writes 阴平 ˧˩ (风 fəŋ˧˩, 官 kuɛ̃˧˩) and spells this final ɛ̃ (烟 iɛ̃).
+    zh_jh: ["干", "kan˧˩"],  // MCPDict 汉字音典, 南京總合 table (Nanjing, the reference point of the Jianghuai row) "k ①甘干乾肝竿間（房~）柑剛綱鋼缸…" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/南京總合.tsv; IPA: Tone ① 阴平. The row uses Nanjing tones, with 阴平 ˧˩ (山 san˧˩, 星 ɕiŋ˧˩) and the 'an' spelling, so 干 is kan˧˩. zh_nj has 干 kã˧˩.
+    cjy_xz: ["干", "kɑ̃˧˩˧"],  // MCPDict 汉字音典, 忻州秀容 table (Xinzhou city) "ɑ̃ … k[1]感甘柑泔敢橄肝干{天~，~湿}竿杆秆擀赶… ; s[1]三杉衫珊伞散{松~}山…" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/忻州秀容.tsv; IPA: Final ɑ̃, tone [1] (level and rising tones merged), the same as 山. The row writes 山 sɑ̃˧˩˧.
+    cjy_lv: ["干", "kiɪ˨˦"],  // MCPDict 汉字音典, 离石话同音字表 (Lishi, the Lüliang city seat; from 李小平 2004《山西离石方言音系》) "#调值 ［1］24 … #iɪ … k ［1］柑-泔干肝竿-［3］杆-{旗～}秆{麦～}擀赶 (literary 干= {～部} under æ)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/离石话同音字表20220511.tsv; IPA: Colloquial 干 kiɪ, tone ［1］ = 24. The row writes 24 as ˨˦ and uses iɪ (天 tʰiɪ˨˦).
+    hsn_hy: ["干", "kan˦˦˥"],  // MCPDict 汉字音典, 衡陽（修訂） table (Hengyang) "kan 1 甘柑泔干奸竿肝… ; san 1 三山衫" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/衡陽（修訂）.tsv; IPA: kan, tone 1, the same as 山. The row writes 山 san˦˦˥.
+    gan_fz: ["干", "kɔn˩˩"],  // MCPDict 汉字音典, 临川音系 (罗常培 1958, Linchuan = Fuzhou city, Jiangxi) "kon 1 干竿 ; san 1 珊删山 ; fo 3 火伙" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/临川音系.tsv; IPA: kon, tone 1 阴平, the same as 山. The row writes 山 san˩˩. This table writes o where the row writes ɔ (火 fo vs row fɔ˧˥), so 干 is kɔn˩˩.
+    wuu_jx: ["干", "kɤə˥˩"],  // MCPDict 汉字音典, 嘉興 table (Jiaxing) "乾 干 kɤə ① ～濕 ; 肝 肝 kɤə ①" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/嘉興.tsv; IPA: Homophone of 肝, which the row writes kɤə˥˩.
+    wuu_hz: ["干", "kᴇ̃˧˧"],  // MCPDict 汉字音典, 杭州 table (Hangzhou) "s [1] 山杉衫刪珊三 … k [1] 甘柑乾肝尷竿泔干 [3] 感敢橄…" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/杭州.tsv; IPA: Same final block and tone [1] as 山. The row writes 山 sᴇ̃˧˧.
+    wuu_nb: ["干", "ke˥˨"],  // MCPDict 汉字音典, 宁波江北 table (Ningbo, Jiangbei) "#e … k [53]干{~静}肝竿杆甘柑泔[424]该改感敢赶" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/宁波江北.tsv; IPA: Final e, 阴平 [53]. The row writes 阴平 ˥˨ (山 sɛ˥˨, 风 foŋ˥˨) and uses the e final (海 he˧˨˥).
+    wuu_jh: ["干", "kɤ˧˧˦"],  // MCPDict 汉字音典, 金华 table (Jinhua, 2026-9-27) "k ɤ [1] 乾 1～淨 ; s ɑ [1] 山 1" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/金华2026-9-27.tsv; IPA: Colloquial layer 1 kɤ, tone [1], the same layer and tone as 山 sɑ, which the row writes sɑ˧˧˦.
+    yue_nn: ["干", "kɔn˥˥"],  // MCPDict 汉字音典, 南寧白話單字讀音表 (Nanning Baihua) "3892 乾 干 kɔn55 gon1 乾燥，乾淨" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/南寧白話單字讀音表(總表).tsv; IPA: Table IPA kɔn55. The row writes 55 as ˥˥ and matches this table elsewhere (路 lu22 = row lu˨˨; 山 ʃan55 = row ʃan˥˥).
+    zh_yuan: ["乾", "kan"],  // MCPDict 汉字音典, 中原音韻 table (Zhou Deqing 1324; column 2 is the reconstruction this row uses) "乾 kan1/kan1/kan1/kan1/kan1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2 of the reconstruction, the one the row uses (水 ʂui3 → row ʂui; 火 xuɔ3 → row xuɔ). The row drops the tone number.
   }
 };

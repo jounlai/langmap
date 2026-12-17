@@ -484,6 +484,28 @@ WORDS.burn = {
     hit: "plain",
     p_jpn: "plain",
     mzn: "plain",
+    nrf: "brusler",
+    ttj: "plain",
+    mnc: "plain",
+    szl: "plain",
+    ny: "plain",
+    evn: "plain",
+    grt: "plain",
+    nd: "plain",
+    st: "plain",
+    ssw: "plain",
+    tum: "plain",
+    nog: "yan",
+    mic: "plain",
+    ptrk: "plain",
+    jup: "plain",
+    bar: "brinnan",
+    qwc: "plain",
+    pal: "plain",
+    egy: "plain",
+    emy: "plain",
+    h_tagalog: "plain",
+    ja_kanbun: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -934,5 +956,27 @@ WORDS.burn = {
     hit: ["𒉿𒊏𒀀𒉌", "waraːni"],  // English Wiktionary (kaikki.org Hittite dump), '𒉿𒊏𒀀𒉌' "𒉿𒊏𒀀𒉌 (wa-ra-a-ni) — to burn; inf. waranna, part. warant-; from PIE *wer-" https://en.wiktionary.org/wiki/𒉿𒊏𒀀𒉌; IPA: transliteration wa-ra-a-ni with plene a = long vowel; 3sg present cited as in row eat 𒂊𒄑𒍝𒊍𒍣 /eːtsːatsːi
     p_jpn: ["*yak-", "jak"],  // English Wiktionary, Reconstruction:Proto-Japonic/yak- "*yak- — to burn; to cook, to grill" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yak-; IPA: reconstruction notation (y=j), as row see *mi- /mi
     mzn: ["بسوتن", "bæsuten"],  // English Wiktionary (kaikki.org Mazanderani dump), 'بسوتن' "بسوتن (basuten) — to burn, to be burnt; present stem سوج, past stem سوت" https://en.wiktionary.org/wiki/بسوتن; IPA: romanization basuten in row style (ba- → bæ-)
+    nrf: ["brûler", "bryle"],  // en.wiktionary brûler (Norman) "# (Jersey) to burn" https://en.wiktionary.org/wiki/brûler; IPA: regular orthography as in the row's chanter /ʃɑ̃te/ (-er = e, û = y)
+    ttj: ["kwokya", "kwoːkja"],  // en.wiktionary okya (Tooro) "IPA /óːkja/ [óːca]; # (transitive) to burn; # (transitive) to roast" https://en.wiktionary.org/wiki/okya; IPA: Wiktionary IPA /óːkja/ with the ku- infinitive the row uses (kulya, kunywa); tones dropped as in the row
+    mnc: ["ᡩᡝᡳᠵᡳᠮᠪᡳ", "dəidʒimbi"],  // en.wiktionary ᡩᡝᡳᠵᡳᠮᠪᡳ (Manchu); burn, translations "{{head|mnc|verb}} # to make it burn; translations: Manchu: ᡩᡝᡳᠵᡳᠮᠪᡳ" https://en.wiktionary.org/wiki/ᡩᡝᡳᠵᡳᠮᠪᡳ; IPA: Möllendorff romanisation deijimbi, written the way the row writes it (ᠵᡝᠮᠪᡳ dʒəmbi, ᡩᡝᡵᡤᡳ dərɡi)
+    szl: ["pŏlić", "ˈpɔlitɕ"],  // en.wiktionary pŏlić (Silesian), via kaikki.org "pŏlić verb: to burn; IPA /ˈpɔ.lit͡ɕ/" https://en.wiktionary.org/wiki/pŏlić; IPA: Wiktionary IPA, written as in the row (pić pitɕ)
+    ny: ["kuotcha", "kuotʃʰa"],  // en.wiktionary -otcha / kuotchera (Chichewa), via kaikki.org "otcha verb: to burn; to destroy by fire, IPA /ˈo.t͡ʃʰa/; kuotchera: infinitive of -otchera" https://en.wiktionary.org/wiki/-otcha; IPA: Wiktionary IPA of the stem plus the ku- infinitive the row uses (kudya, kuona)
+    evn: ["дегдэми", "dʒəɡdəmiː"],  // en.wiktionary дегдэми (Evenki), via kaikki.org; burn, translations "дегдэми verb: to burn; IPA /d͡ʒəɡdəmiː/" IPA: Wiktionary IPA
+    grt: ["so·a", "soʔa"],  // en.wiktionary so·a (Garo), via kaikki.org "so·a verb: to burn" https://en.wiktionary.org/wiki/so·a; IPA: Garo orthography as in the row (raised dot = ʔ: cha·a tʃaʔa)
+    nd: ["ukutshisa", "ukutʃisa"],  // en.wiktionary tshisa (Northern Ndebele), via kaikki.org "tshisa verb: to burn, to be hot" https://en.wiktionary.org/wiki/tshisa; IPA: regular orthography (tsh as in the row's ilitshe /iliˈtʃe/) with the uku- infinitive the row uses (ukudla)
+    st: ["ho tjha", "ho tʃʰa"],  // en.wiktionary tjha (Sotho), via kaikki.org "tjha verb: to burn" https://en.wiktionary.org/wiki/tjha; IPA: regular Sesotho orthography (tjh = tʃʰ) with the ho infinitive
+    ssw: ["kusha", "kuʃa"],  // en.wiktionary sha (Swazi), via kaikki.org "sha verb: to burn" https://en.wiktionary.org/wiki/sha; IPA: regular siSwati orthography with the ku- infinitive
+    tum: ["kupya", "kupja"],  // en.wiktionary pya (Tumbuka), via kaikki.org "pya verb: to burn" https://en.wiktionary.org/wiki/pya; IPA: regular orthography with the ku- infinitive the row uses (kurya kuɾja, kumwa)
+    nog: ["янув", "jaˈnuw"],  // en.wiktionary янув (Nogai), via kaikki.org "янув verb: to burn" IPA: regular Nogai orthography; -ув verbal noun with final stress as in the row (ашав aˈʃaw)
+    mic: ["nuʼgwaʼq", "nuːɡʷaːx"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary (Pacifique: 'brûler, nogoag') "nu'gwa'q Translation: It burns ... Meanings: burn on fire ablaze ... Pronunciation Guide: nuu·gwaahk" https://mikmaqonline.org/entries/n/nu'gwa'q/nu'gwa'q.html; IPA: Pronunciation guide nuu·gwaahk. The apostrophe marks vowel length, and final q = /x/
+    ptrk: ["*köń-", "køɲ"],  // EDAL Turkic etymology database (starlingdb.org) "Proto-Turkic: *köń- Meaning: 1 to burn (itr.) 2 to burn (tr.) 3 to kindle 4 to get burnt" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%5Cdata%5Calt%5Cturcet&text_meaning=burn; IPA: EDAL reconstruction: ń = palatal nasal, by analogy with the row's ĺ→ʎ (*tīĺ /tiːʎ/). One verb covers both 'be on fire' and 'set on fire'
+    jup: ["hɔ̃", "hɔ̃"],  // WOLD Hup vocabulary "'to burn (intransitive)': hɔ̃- [h ɔ̃] (transitive: tujd’ak-)" https://wold.clld.org/; IPA: WOLD segments; same root as the row's fire teg hɔ̃́ ('wood burning')
+    bar: ["brenna", "ˈb̥renɐ"],  // English Wiktionary, Bavarian entry brenna "IPA /ˈb̥renɐ/ ... (intransitive) to burn; to be on fire ... (transitive, reflexive) to burn oneself" https://en.wiktionary.org/wiki/brenna; IPA: Source phonemic IPA. Infinitive in -a like the row's dringa
+    qwc: ["rupay", "ɾupaj"],  // González Holguín 1608 ""Fuego quemar. Rupan."; "Quemarse en fuego. Ruparicuni ... o rupay tucuni"; "Ardor de fuego. Rupay rauray"" https://archive.org/details/vocabulariodelal01gonz; IPA: Row spelling rules (r = ɾ, y = j; infinitive in -y like mikhuy)
+    pal: ["𐭮𐭥𐭧𐭲𐭭", "soːxtan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) ""sōxtan, sūz- [swhtn', swc- | M swxt, swc-, N ~] burn."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription (ō = oː as in hoːj); spelling swhtn' in row letters
+    egy: ["𓅱𓃀𓂧𓊮", "webed"],  // Wiktionary Egyptian entry wbd (via kaikki.org dump), ref Wb 1, 297 "wbd verb: "to burn, to roast" (transitive); "to burn" (intransitive); hieroglyphs w-b-d-Q7; pronunciation /wɛbɛd/" https://kaikki.org/dictionary/Egyptian/; IPA: Egyptological pronunciation from the source, ɛ→e as in the row (wenem, peter)
+    emy: ["el", "el"],  // Erik Boot, Updated Preliminary Classic Maya–English Vocabulary of Hieroglyphic Readings (Mesoweb, 2009) ""el- iv. to burn » 'EL-le- > el- 'to burn' ... » 'EL-le > el 'burns'"" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transcription; row verb roots written bare without initial glottal stop (il, chum)
+    h_tagalog: ["ᜐᜓᜈᜓᜄ᜔", "ˈsunoɡ"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), plus Wiktionary Tagalog sunog for the pronunciation ""Sonog. pp. Quemar ... ser quemado"; "Haver fuego. Nombre, Sonog"" https://archive.org/details/vocabulariodelal00noce; IPA: Noceda marks 'pp.' (penúltima producta = stress on the penult), which agrees with Wiktionary's unaccented noun sunog. Baybayin as in the row's tulog ᜆᜓᜎᜓᜄ᜔ ˈtuloɡ. Note: the source is 18th-century colonial
+    ja_kanbun: ["燒く", "jakɯ"],  // 普及版 字通 + デジタル大辞泉 漢字項目 (kotobank) 「焼(燒)」 "焼 (旧字)燒 [字音] ショウ（セウ） [字訓] やく・たく … [訓義] 1. やく、やける、土器をやきあげる; デジタル大辞泉: ［訓］やく やける" https://kotobank.jp/word/焼; IPA: Kun reading やく in the row's modern-reading style (ɯ: 飲む nomɯ). Old-form character as the row writes (飲, 與, 齒)
   }
 };

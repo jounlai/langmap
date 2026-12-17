@@ -498,6 +498,38 @@ WORDS.full = {
     myp: "plain",
     iu: "plain",
     mzn: "plain",
+    kok: "plain",
+    bho: "plain",
+    ks: "plain",
+    lmo: "plhnos",
+    ki: "plain",
+    szl: "plhnos",
+    fj: "plain",
+    acw: "mla",
+    crk: "plain",
+    ptrk: "tolu",
+    sid: "plain",
+    tzh: "plain",
+    zap: "plain",
+    rif: "plain",
+    zh_kf: "man",
+    zh_jh: "man",
+    zh_nj: "man",
+    zh_tj: "man",
+    zh_km: "man",
+    zh_cq: "man",
+    zh_jiao: "man",
+    yue_nn: "man",
+    yue_dg: "man",
+    yue_gz: "man",
+    yue_zs: "man",
+    cjy_xz: "man",
+    cjy_lv: "man",
+    gan_yc: "man",
+    gan_ja: "man",
+    gan_fz: "man",
+    hsn_yz: "man",
+    zh_yuan: "man",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -953,5 +985,37 @@ WORDS.full = {
     myp: ["kaábi", "kaábi"],  // Everett 1983, Apêndice I p.362 (QUANTIDADES); fr.wiktionary kaábi "QUANTIDADES ... cheio — kaábi" https://daneverettbooks.com//wp-content/uploads/2014/04/everett_90_A-Lingua-Pirah.pdf; IPA: Regular row orthography (surface = IPA)
     iu: ["ᑕᑕᑦᑐᖅ", "tatatːuq"],  // fr.wiktionary tatattuq (inuktitut), from tatat- 'be full' + -juq; Nunavut Hansard example "tatattuq \tatatːʊq\ — adjectif — Plein." https://fr.wiktionary.org/wiki/tatattuq; IPA: Source IPA, written with row vowel u (cf. ᐱᐅᔪᖅ piujuq)
     mzn: ["مشت", "mæʃt"],  // en.wiktionary مشت (Mazanderani adj), romanized mašt (kaikki extract) "مشت (mašt) adj — full" https://en.wiktionary.org/wiki/مشت; IPA: Romanization a→æ, š→ʃ as in row (سَگ /sæɡ)
+    kok: ["पुराय", "puɾaːj"],  // Wiktionary Konkani पुराय (kaikki extract) "पुराय adj 'full' — [puɾɑːj], purāy" https://en.wiktionary.org/wiki/पुराय; IPA: Wiktionary IPA, ɑː written aː as the row does (आवय aːʋəj)
+    bho: ["भरल", "bʱəɾəl"],  // IE-CoR, Bhojpuri, meaning FULL "Bhojpuri full | bharal | bʱəɾəl | भरल" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    ks: ["برتھ", "bɨrit̪ʰ"],  // IE-CoR, Kashmiri, meaning FULL "Kashmiri full | barith | bɨrit̪ʰ | برتھ" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    lmo: ["pién", "pjen"],  // IE-CoR, Milanese, meaning FULL "Milanese full | pién | pjen" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    ki: ["njiyũru", "ɲdʒijoɾu"],  // en.wiktionary -iyũru (Kikuyu) /ìjóɾù/ 'full (of)', inflection table class 9 njiyũru (Benson 1964) "-iyũru adj 'full (of)' /ìjóɾù(ꜜ)/, derived from kũiyũra 'to be full'" https://en.wiktionary.org/wiki/-iyũru; IPA: Wiktionary IPA with tones dropped [verifier: The bare stem iyũru is not a free word, and the row writes prefixed adjectives. Wiktionary's table gives the class 9 form njiyũru, the same class as nene. IPA f]
+    szl: ["połny", "ˈpɔwnɪ"],  // Wiktionary Silesian połny (kaikki extract) "połny adj 'full' /ˈpɔw.nɪ/" https://en.wiktionary.org/wiki/połny; IPA: Wiktionary phonemic IPA
+    fj: ["tawa", "tawa"],  // Wiktionary Fijian tawa (kaikki extract) "tawa adj 'filled, full; populated, inhabited' /ˈta.wa/" https://en.wiktionary.org/wiki/tawa; IPA: Wiktionary IPA, stress unmarked as the row does (levu leβu)
+    acw: ["مليان", "malˈjaːn"],  // Wiktionary Hijazi Arabic مليان (kaikki extract) "مليان adj 'full' /malˈjaːn/ (malyān), fem. مليانة; inherited from Arabic مَلْآن" https://en.wiktionary.org/wiki/مليان; IPA: Wiktionary phonemic IPA
+    crk: ["ᓵᑲᐢᑭᓀᐤ", "saːkaskineːw"],  // itwêwina Plains Cree Dictionary (CW 2001), RapidWords category Full (8.1.8) "sâkaskinêw … sâkaskinê- s/he is full CW; it is in to the full CW; [pl:] they fill a place" https://itwewina.altlab.app/search?q=sakaskinew; IPA: SRO rule; verb form, as the row gives good ᒥᔼᓯᐣ and white ᐚᐱᐢᑳᐤ as verbs
+    ptrk: ["*dōlï", "doːlɯ"],  // Starostin–Dybo–Mudrak, EDAL Turkic etymology (StarlingDB): *dōl- 'full'; comment 'PT *dōl-ɨ is derived from *dōl- to get filled' "Proto-Turkic: *dōl- … Meaning: full … Old Turkic: tolu (OUygh.) … Turkish: dolu" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&first=1&text_meaning=full&method_meaning=substring; IPA: reconstruction notation; stem written with a hyphen like the row's *kör- /kør. Note: EDAL gives the root, not an adjective in -u [verifier: EDAL gives the meaning 'full' for the set, but its comment says 'PT *dōl-ɨ is derived from *dōl- to get filled', and the reflexes (tolu, dolu, toluɨ) are the ad]
+    sid: ["woʼma", "woʔma"],  // Dictionaria: Sidaama dictionary (Yri & Pepper 2019), woʔma adj. 'all; every / full' "woʔma | adjective | all; every / full | wo’ma" https://dictionaria.clld.org/contributions/sidaama; IPA: the dictionary's phonemic form woʔma [verifier: Confirmed: woʔma | adjective | all; every / full | wo’ma. The apostrophe changes to the row's ʼ (U+02BC), as in suʼma.]
+    tzh: ["nojel", "nohel"],  // Dictionaria: Tseltal-Spanish multidialectal dictionary (Gilles Polian 2020) "nojel | adj. | lleno | full" https://dictionaria.clld.org/contributions/tseltal; IPA: Tseltal j=/h/, as in the row's water jaʼ /haʔ
+    zap: ["dxàʼ", "dʒaʔ"],  // Dictionaria: Didxazá–Spanish–English Dictionary (2026) "dxà' | a | Full. By extension, pregnant. | Lleno. Por extensión, embarazada. | states" https://dictionaria.clld.org/contributions/didxazageneral; IPA: orthography dx=dʒ (row sun gubidxa /ɡubidʒa), '=ʔ
+    rif: ["ⵛⵛⵓⴰ", "ʃːua"],  // WOLD, Tarifiyt Berber vocabulary (Kossmann) "full | ššua | ʃː u a | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/6; IPA: WOLD segments; ⵛ=ʃ as in the row's east ⵛⵛⴰⵔⵇ /ʃːaq
+    zh_kf: ["满", "man˦˦"],  // MCPDict 開封 (《河南开封方言语音研究》) "開封 滿 man (上 = 44)"; IPA: 上=44, as in the row's 水 ʂuei˦˦
+    zh_jh: ["满", "man˨˩˨"],  // MCPDict 新南京 (《南京市志》《南京方言语音研究》) "新南京 滿 man 上 = 212"; IPA: Same locale/tone table as the row's 水 suei˨˩˨
+    zh_nj: ["满", "mã˨˩˨"],  // MCPDict 南京 (《江苏省志·方言志》《南京方言志》) "南京 滿 mã 上 = 212"; IPA: 上=212, as in the row's 水 ʂuəi˨˩˨; the row's existing spit 吐 tʰu˨˩˨ is the same 吐痰 reading in this source
+    zh_tj: ["满", "man˩˧"],  // MCPDict 天津 (《天津话音档》) "天津 滿 man 上 = 13"; IPA: 上=13, as in the row's 水 suei˩˧; 黃 xuɑŋ˦˥ also matches the row
+    zh_km: ["满", "mᴀ̃˥˧"],  // MCPDict 昆明 (《昆明话音档》) "昆明 滿 mᴀ̃ 上 = 53"; IPA: Row already writes ᴀ (妈 mᴀ˦˦); 上=53
+    zh_cq: ["满", "man˦˨"],  // MCPDict 重慶 (《重庆方言志》《重庆市志》) "重慶 滿 man3 (上 = 42)"; IPA: 上=42 as in the row's 水 suei˦˨
+    zh_jiao: ["满", "mã˥˥"],  // MCPDict 青島 (《青岛话音档》) "青島 滿 mã 上 = 55"; IPA: 上=55 as in the row's 水 ʂue˥˥; 黃 xuaŋ˦˨ matches the row
+    yue_nn: ["满", "mun˨˦"],  // MCPDict 南寧 (南寧白話 單字音表) "南寧 滿 mun 陽上 = 24"; IPA: Same tone as the row's existing 咬 ŋɛu˨˦. 水 ʃui˧˥ / 黃 wɔŋ˨˩ match the row
+    yue_dg: ["满", "mun˧˦"],  // MCPDict 東莞 (《东莞方言调查报告》) "東莞 滿 mun (陽上 = 34)"; IPA: Tone stated by the source's tone table
+    yue_gz: ["满", "mun˨˩˦"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 滿 mun (214)"; IPA: Source tone table
+    yue_zs: ["滿", "mun˨˩˧"],  // MCPDict 中山 (《珠江三角洲方言调查报告》) "中山 滿 mun (213)"; IPA: Source tone table
+    cjy_xz: ["满", "mɑ̃˧˩˧"],  // MCPDict 忻州 (《忻州市忻府区秀容街道方言语音研究》) "忻州 滿 mɑ̃ (上 = 313)"; IPA: 上=313 as in the row's 水 suei˧˩˧; 黃 xuɑ̃˧˩ matches the row
+    cjy_lv: ["满", "mou˧˩˨"],  // MCPDict 離石 (《离石方言音系》) "離石 滿 mou312 {白} ; mæ312 {文}"; IPA: Colloquial (白) reading for the everyday word. 上=312 as in the row's 水 su˧˩˨; 黃 xuo˦˦ matches the row
+    gan_yc: ["满", "mon˨˩"],  // MCPDict 宜春 (《宜春话字表》) "宜春 滿 mon (21)"; IPA: Tone 21 as in the row's 水 ʃy˨˩; 黃 foŋ˧˧ matches the row
+    gan_ja: ["满", "mon˥˧"],  // MCPDict 吉安 (《客赣方言比较研究》) "吉安 滿 mon (53)"; IPA: Tone 53 as in the row's 水 suei˥˧; 黃 uɔŋ˩˩ matches the row
+    gan_fz: ["满", "mɔn˧˥"],  // MCPDict 臨川上頓渡 (《抚州方言研究》) "臨川上頓渡 滿 mɔn (35)"; IPA: Tone 35 as in the row's 水 suøi˧˥ / 火 fɔ˧˥
+    hsn_yz: ["满", "mã˥˥"],  // MCPDict 冷水灘 (永州冷水灘話; 《湖南永州话研究》) "冷水灘 滿 mã (55)"; IPA: The row's 水 sueɪ˥˥ / 火 xo˥˥ match only this locale. Note that MCPDict labels it 官話
+    zh_yuan: ["滿", "muɔn"],  // MCPDict 中原音韻擬音 (韻典網 / 小學堂 / nk2028 zhongyuan-data), second reconstruction column "中原音韻 滿 mon3/muɔn3/mwon3/mwʌn3/mɔn3"; IPA: The row follows the second column (its 水 ʂui and 火 xuɔ are that column's ʂui3/xuɔ3); tones dropped as in the row
   }
 };

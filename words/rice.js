@@ -960,6 +960,8 @@ WORDS.rice = {
     men: "plain",
     lhm: "bras",
     bru: "rkoo",
+    bxd: "plain",
+    blk: "plain",
   },
   routes: {
     oryza: {"color":"#2563eb","emoji":"🏛️","en":"Ancient Greek ὄρυζα (rice, riz, Reis)","ja":"古代ギリシア語 ὄρυζα (rice, riz, Reis)","ko":"고대 그리스어 ὄρυζα (rice, riz, Reis)","zh":"古希腊语 ὄρυζα (rice, riz, Reis)","yue":"古希臘語 ὄρυζα (rice, riz, Reis)","vi":"tiếng Hy Lạp cổ ὄρυζα (rice, riz, Reis)","th":"ภาษากรีกโบราณ ὄρυζα (rice, riz, Reis)","id":"Yunani Kuno ὄρυζα (rice, riz, Reis)","hi":"प्राचीन यूनानी ὄρυζα (rice, riz, Reis)","de":"altgriechisch ὄρυζα (rice, riz, Reis)","fr":"le grec ancien ὄρυζα (rice, riz, Reis)","it":"il greco antico ὄρυζα (rice, riz, Reis)","es":"el griego antiguo ὄρυζα (rice, riz, Reis)","pt":"o grego antigo ὄρυζα (rice, riz, Reis)","ru":"древнегреческое ὄρυζα (rice, riz, Reis)","uk":"давньогрецьке ὄρυζα (rice, riz, Reis)","ar":"اليونانية القديمة ὄρυζα (rice، riz، Reis)","he":"היוונית העתיקה ὄρυζα (rice, riz, Reis)","sw":"Kigiriki cha Kale ὄρυζα (rice, riz, Reis)"},
@@ -1892,5 +1894,7 @@ WORDS.rice = {
     men: ["mba", "mba"],  // Vocabulary (Mende–English), 19th-c. mission vocabulary, archive.org (VocabularyMendeEnglish) "Mba, n. Rice. / Mba-bele, n. Rice dropped while eating." https://archive.org/details/VocabularyMendeEnglish; IPA: Plain Mende spelling read the way the row reads it: indefinite form, no tones (nja /ndʒa, nje /ndʒe); mb = prenasalized /mb/.
     lhm: ["འབྲས་", "ɖe˩"],  // Lhomi–Nepali–English Dictionary (SIL International Nepal / NELHOS 2022), Webonary "डे ɖe n. rice (Nepali चामल)" https://www.webonary.work/lhomi/?s=rice&search=Search&key=en; IPA: Dictionary phonemic romanization ɖe; low tone from voiced initial (dictionary marks high tone with ॱ/acute only, cf. ॱलुङ् lúŋ; row has fire མེ་ mi˩). Surface is the Tibetan-script spelling of the cognate (WT bras)
     bru: ["racáu", "rakaw"],  // Bru Dictionary (Bru Tri / Bru Vân Kiều), SIL International 2017, Webonary "racáu dĩp ຣາເກົາ ດີ້ບ ra.kaw diːp NP uncooked sticky rice (gạo nếp); cf. saro dĩp sa.rɔː diːp 'unhusked glutinous rice', saro 'unhusked rice (lúa; thóc)'" https://www.webonary.work/bru/?s=uncooked&search=Search&key=en; IPA: Dictionary phonemic transcription ra.kaw (syllable dot dropped as in the row's style); racáu = husked uncooked rice (Vietnamese gạo), the component shared by 'uncooked sticky rice' with dĩp 'glutinous'
+    bxd: ["tʃʰɔn55", "tʃʰɔn˥˥"],  // STEDT lexicon, Bola (Luxi), source TBL = Huang Bufan et al. 1992 藏缅语族语言词汇, item 0439 (米); the same item lists kauʔ³¹ʃɿ³⁵ 'rice (unhusked)' and ta⁵⁵ 'rice (cooked)' separately "Bola (Luxi) | tʃhɔn⁵⁵ | rice | TBL 0439.32" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=rice; IPA: Huang 1992 transcription; aspiration h written ʰ as in the row (kʰauŋ55); tone 55 → ˥˥.
+    blk: ["ဟူ", "hṳ˧˩"],  // STEDT lexicon, Pa-O, source DBS-PaO (Solnit); corroborated by GHL-PPB Northern Pa-O hu⁶ 'husked rice'. Same source separates dɛ̀n 'rice, cooked' and bɨ̀ khû 'rice, unhusked' "Pa-O | hù | rice, husked | DBS-PaO; Pa-O (Northern) | hu⁶ | husked rice | GHL-PPB E.19" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=rice; IPA: DBS grave (low) tone = row's unmarked low breathy ˧˩ (DBS thì = row ထီ tʰi̤˧˩, sè 'horse' = row သေ se̤˧˩, là 'moon' = row လာ la̤˧˩).
   }
 };

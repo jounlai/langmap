@@ -604,6 +604,19 @@ WORDS.know = {
     vls: "weyd",
     lep: "plain",
     gun: "plain",
+    mak: "plain",
+    stq: "weyd",
+    iba: "plain",
+    mfe: "gneh",
+    ja_oki: "sir",
+    nbl: "plain",
+    rif: "plain",
+    rom: "gneh",
+    tkl: "qiloa",
+    bew: "taqu",
+    tn: "plain",
+    egy: "plain",
+    ja_kg: "sir",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1185,5 +1198,18 @@ WORDS.know = {
     vls: ["weetn", "ˈweːtn̩"],  // fr.wiktionary weetn (Flamand occidental, Ostende), quotation from Hergé, D'aveteurn van Kuiftsje (2015) "weetn — (Ostende) Savoir. « Me weetn der gin dém van. » Nous n'en savons rien." https://fr.wiktionary.org/wiki/weetn; IPA: row orthography: parallels eetn /ˈeːtn̩, w = w (woater /ˈwɔːtər)
     lep: ["ᰚᰶ", "jə"],  // fr.wiktionary ᰚᰶ (Lepcha); fr 'savoir' translations "ᰚᰶ \jʌ\ — Savoir, savoir faire quelque chose." https://fr.wiktionary.org/wiki/ᰚᰶ; IPA: fr.wiktionary IPA, vowel normalised to row's ᰶ = ə (lake ᰌᰶ /də)
     gun: ["kuaa", "kʷaˈa"],  // en.wiktionary kuaa (Mbyá Guaraní) "kuaa — to know, to be aware of; to know how to do; to be familiar with" https://en.wiktionary.org/wiki/kuaa; IPA: Guarani orthography rule as in row (karugua /kaɾuˈɡʷa: u+a = ʷa, final stress); same IPA /kʷaˈa/ given in the Paraguayan Guarani section
+    mak: ["anngasseng", "aŋˈŋasːeŋ"],  // English Wiktionary, entries asseng ('to know; to recognize; to understand', /ˈasːeŋ/; semi-transitive form anngasseng) and anngasseng ('semi-transitive of asseng') "asseng verb /ˈasːeŋ/ — to know; to recognize; to understand" https://kaikki.org/dictionary/Makasar/; IPA: Wiktionary pronunciation /ˈasːeŋ/ [verifier: The word is confirmed. The row's eat and drink use the aN- semi-transitive form (angnganre /aŋˈŋanre/, angnginung /aŋˈŋinuŋ/), so know should be anngasseng, not]
+    stq: ["wíete", "ˈviːtə"],  // English Wiktionary (via kaikki.org Saterland Frisian dump), entry wíete "wíete verb /ˈviːtə/ — to know" https://kaikki.org/dictionary/Saterland%20Frisian/; IPA: Wiktionary pronunciation /ˈviːtə/
+    iba: ["nemu", "nəmu"],  // English Wiktionary (via kaikki.org Iban dump), entry nemu "nemu verb /nəmu/ — to know" https://kaikki.org/dictionary/Iban/; IPA: Wiktionary pronunciation /nəmu/
+    mfe: ["kone", "kone"],  // English Wiktionary (via kaikki.org Mauritian Creole dump), entry kone "kone verb /ko.ne/ — to know (be acquainted with)" https://kaikki.org/dictionary/Mauritian%20Creole/; IPA: Wiktionary pronunciation /ko.ne/ (dot removed)
+    ja_oki: ["知ゆん", "ɕijuɴ"],  // Japanese Wiktionary 沖縄語 しゆん (via kaikki.org jawiktionary); etymology 琉球祖語 *siru "しゆん 動詞 【知ゆん】知る。 (語義1) 琉球祖語 *siru < 日本祖語 *siru" https://kaikki.org/jawiktionary/%E6%B2%96%E7%B8%84%E8%AA%9E/meaning/%E3%81%97/%E3%81%97%E3%82%86/%E3%81%97%E3%82%86%E3%82%93.html; IPA: Row kana-to-IPA rule: し=ɕi (しば ɕiba), ゆ=ju (いゆ ʔiju), final ん=ɴ (かぬん kanuɴ)
+    nbl: ["ukwazi", "ukwazi"],  // Wiktionary Southern Ndebele -azi (-âzi) "azi (-âzi): to know. From Proto-Bantu *-jíjɪba" https://en.wiktionary.org/wiki/azi; IPA: Row infinitive uku- + vowel-initial stem → ukw- (regular Nguni rule); regular orthography
+    rif: ["ⵙⵙⵏ", "sːən"],  // Wiktionary Tarifit ssen (< Proto-Berber *isin) "ssen [sːən]: to know; to understand" https://en.wiktionary.org/wiki/ssen; IPA: IPA from source; Tifinagh per row convention (schwa unwritten as in ⵟⵟⵙ tˤtˤəs)
+    rom: ["džanel", "dʒanel"],  // Wiktionary Romani ʒanel (alt. forms džanel, zhanel, janel) "ʒanel /d͡ʒanel/: to know. Alternative forms: džanel. Inherited from Sauraseni Prakrit jāṇadi" https://en.wiktionary.org/wiki/ʒanel; IPA: IPA stated; row spells /dʒ/ as dž (džuvli)
+    tkl: ["iloa", "iloa"],  // Wiktionary Tokelauan iloa (< Proto-Polynesian *qilo-a) "iloa [i.ˈlo.a]: (transitive) to know" https://en.wiktionary.org/wiki/iloa; IPA: IPA in source; row style without stress
+    bew: ["tau", "tau"],  // Wiktionary Betawi tau (verb) "tau (verb): to know" https://en.wiktionary.org/wiki/tau; IPA: Regular orthography as row (minum /ˈminum/ etc.)
+    tn: ["go itse", "χo itse"],  // Botswana-UPenn Partnership, Basic Setswana (2008) "I don't know. — Ga ke itse; I only speak a little Setswana — Ke itse Setswana go le go nnye" https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf; IPA: Regular orthography; row go = χo
+    egy: ["𓂋𓐍𓏛", "rex"],  // Wiktionary 'rḫ' (Egyptian), citing Allen, Middle Egyptian 2nd ed. 2010 and Hoch, Middle Egyptian Grammar 1997 "rḫ 𓂋𓐍𓏛 — verb (stative/perfect): to know something, to be acquainted with; Egyptological pronunciation /rɛx/ 'rekh'" https://en.wiktionary.org/wiki/rḫ; IPA: Egyptological conventional pronunciation stated by source; row writes ɛ as e (sedʒem, nefer, peter) and ḫ as x (xemetuː)
+    ja_kg: ["知っ", "ɕiʔ"],  // JLect, entry しっ【知っ】, Kyushu (Kagoshima) "Kyushu (Kagoshima) しっ【知っ】 shiq · shi' Pronunciation: /siQ/ [ɕiʔ] — Verb: To know. Cognate with standard Japanese しる【知る】" https://www.jlect.com/entry/5661/shiq-shi'/; IPA: JLect IPA [ɕiʔ]. The citation form ends in a glottal stop, like the row's 火っ /çiʔ/
   }
 };

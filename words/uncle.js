@@ -646,6 +646,12 @@ WORDS.uncle = {
     yug: "unknown",
     saq: "split",
     com: "split",
+    ssw: "split",
+    gez: "unknown",
+    pis: "unknown",
+    ho: "unknown",
+    luo: "split",
+    ar_tn: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1234,5 +1240,11 @@ WORDS.uncle = {
     yug: ["хой", "xoj"],  // StarLing Yenisseian etymological database, entry PY *χɔj 'uncle, aunt', citing Werner 2, 127 and SSE 304 "Proto-Yenisseian: *χɔj ... Meaning: uncle, aunt Ket: qōj ... Yug: xoj, pl. xoje:ŋ 3 Kottish: hai, pl. hajan "uncle"" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cyenisey%5Cyenet&first=1&text_meaning=uncle&method_meaning=substring; IPA: Phonemic transcription in the source (xoj); Cyrillic х = x as in the row (хем /xem). Note: the source glosses the word 'uncle, aunt', and Kottish cognate hai = 'uncle'
     saq: ["lmenye", "lmeɲe"],  // Samburu Dictionary (SIL, Webonary) "lmenye l-mɛ́ɲɛ́ nom. sg. l-mɛɲɛ́ n. m. uncle syn lalache menyei (brother of my father)" https://www.webonary.work/samburu/?s=uncle&search=Search; IPA: dictionary IPA l-mɛ́ɲɛ́ in the row's plain e/o style
     com: ["ahra", "ahɾa"],  // Comanche Dictionary (Webonary) "ahra uncle, mother's brother ... taa ara our uncle" https://www.webonary.work/comanche/?s=uncle&search=Search; IPA: regular orthography r=ɾ (row ʉmaarʉ /ɨmaːɾɨ/)
+    ssw: ["malume", "malume"],  // English Wiktionary (via kaikki.org Swazi dump), entry malume "malume noun — maternal uncle" https://kaikki.org/dictionary/Swazi/; IPA: Regular siSwati spelling, letters read as IPA as in the row (make /make/); the nd row's umalume is the same word
+    gez: ["ዱድ", "duːd"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. dud; English index 'uncle dud' "dud ... (T) 'uncle'; [cf.] Aram. doda, Syr. dada" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration; row writes u as uː (ሞተ /moːta/ pattern)
+    pis: ["ankol", "aŋkol"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) "ankol Variant: anggol, angolo. n. From: Eng. uncle. 1) uncle; oncle. Ankol blong mi hem riol brata blong mami blong mi." https://archive.org/details/pijindictionary; IPA: phonemic orthography; nk = ŋk as in row (drinkim /driŋkim/)
+    ho: ["vavana", "vavana"],  // A Dictionary of Police Motu (1961) "uncle: vavana" https://archive.org/details/police-motu; IPA: phonemic orthography
+    luo: ["neru", "neru"],  // Odaga, English-Dholuo Dictionary (1997) "uncle (n) owadgi wuonu, neru, wuoro matin." https://archive.org/details/eng-dho; IPA: regular Dholuo orthography; neru = mother's brother (the single-word option; father's brother is phrasal owadgi wuonu)
+    ar_tn: ["عم", "ʕamm"],  // Derja Ninja Tunisian Arabic dictionary, entry uncle "paternal uncle — عَمّْ 3amm. My uncle works in Kuwait. عمّي يخدم في الكويت; uncle (mother's brother) — خَالْ 5al" https://derja.ninja/search?search=uncle&script=english; IPA: Fully vocalised source spelling عَمّْ (3amm); paternal side as in sibling ar_lev عم /ʕamm/
   },
 };

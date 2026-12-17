@@ -756,6 +756,18 @@ WORDS.louse = {
     cic: "plain",
     ik: "plain",
     ngu: "ati",
+    dv: "utkuna",
+    stq: "lus",
+    pdc: "lus",
+    cpx: "srik",
+    rif: "plain",
+    tzm: "plain",
+    ko_jeju: "plain",
+    rom: "yuka",
+    dak: "plain",
+    mh: "plain",
+    moh: "plain",
+    h_tagalog: "kutu",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1474,5 +1486,17 @@ WORDS.louse = {
     cic: ["issap", "isːap"],  // en.wiktionary issap (Chickasaw) "issap — louse. IPA /is.sap/" https://en.wiktionary.org/wiki/issap; IPA: en.wiktionary IPA, geminate written ː per row (ittiʼ /itːiʔ)
     ik: ["kumak", "kumak"],  // en.wiktionary kumak (Inupiaq) "kumak (dual kumaak, pl. kumaich) — louse" https://en.wiktionary.org/wiki/kumak; IPA: regular Inupiaq orthography (surface = IPA, as imiq /imiq)
     ngu: ["atintli", "atintɬi"],  // fr.wiktionary atintli (Nahuatl du Guerrero); fr 'pou' translations "atintli — Pou." https://fr.wiktionary.org/wiki/atintli; IPA: row: tl = tɬ (metztli /metstɬi)
+    dv: ["އުކުނު", "ukunu"],  // English Wiktionary (via kaikki.org Dhivehi dump), entry އުކުނު "އުކުނު noun /u.ku.n̪u/ — louse, flea, mite" https://kaikki.org/dictionary/Dhivehi/; IPA: Wiktionary pronunciation /u.ku.n̪u/, simplified to the row's broad style
+    stq: ["Lúus", "luːs"],  // English Wiktionary (via kaikki.org Saterland Frisian dump), entry Lúus "Lúus noun /luːs/ — louse" https://kaikki.org/dictionary/Saterland%20Frisian/; IPA: Wiktionary pronunciation /luːs/
+    pdc: ["Laus", "laʊs"],  // English Wiktionary (via kaikki.org Pennsylvania German dump), entry Laus "Laus noun — louse" https://kaikki.org/dictionary/Pennsylvania%20German/; IPA: Regular PA German spelling au=aʊ, as in the row's ei=aɪ (Feier /faɪər/)
+    cpx: ["虱母", "ɬɛʔ˨˩ po˦˥˧"],  // English Wiktionary, 蝨母 (Puxian Min, Putian), with dialectal synonyms table of 蝨子 listing Putian 蝨母 "Puxian Min, Putian (Jiangkou): seh6 bo3; Sinological IPA /ɬɛʔ²¹⁻⁴⁵ po⁴⁵³/. Dialectal synonyms: Puxian Min | Putian | 蝨母" https://en.wiktionary.org/wiki/蝨母; IPA: Wiktionary Sinological IPA, given in citation tones with tone letters as in the row (水 /tsui˦˥˧/). Simplified 虱 as in the row's 看见
+    rif: ["ⵜⵉⵛⵛⴻⵛⵜ", "θiʃːəʃt"],  // Wiktionary (Tarifit entry 'ticcect', via kaikki.org) "ticcect — noun: head louse [θɪʃ.ʃəʃt]"; IPA: Wiktionary [θɪʃ.ʃəʃt], written phonemic; the row writes feminine t- as θ (θiɣməst)
+    tzm: ["ⵜⴰⵅⵅⵓⵢⵜ", "taxːujt"],  // Wiktionary (Central Atlas Tamazight entry 'ⵜⴰⵅⵅⵓⵢⵜ', via kaikki.org) "ⵜⴰⵅⵅⵓⵢⵜ — noun: louse; IPA /taxxujt/"; IPA: Wiktionary /taxxujt/ with gemination written ː, as the row writes it (ⵇⵇⵉⵎ /qːim/)
+    ko_jeju: ["늬", "ni"],  // Wiktionary (Jeju entry '늬', via kaikki.org) "늬 (nui) — noun: lice; teeth; alt. 니; pronunciation (Jeju City) [ni]; cognate with Korean 이"; IPA: Wiktionary Jeju City pronunciation [ni]
+    rom: ["džuv", "dʒuv"],  // Wiktionary (Romani entry 'ʒuv', alt. forms 'džuv', 'zhuv', via kaikki.org; 'louse' translation table) "ʒuv — noun: louse; forms: ʒuva, zhuv, džuv, juv"; IPA: Romani spelling read the way the row reads it (dž = dʒ, as ž = ʒ in žukel /ʒukel/)
+    dak: ["héya", "héja"],  // Wiktionary (Dakota entry 'héya', via kaikki.org) "héya — noun: louse, lice"; IPA: Dakota spelling read in its own system (y = j), as the row does (yúta /júta/)
+    mh: ["kij", "kitʲ"],  // Wiktionary (Marshallese entry 'kij', via kaikki.org) "kij — noun: louse; flea; bug; IPA [kitʲ], /kitʲ/"; IPA: Wiktionary /kitʲ/; the row writes j as tʲ the same way (jijet /tʲitʲɛtʲ/)
+    moh: ["otsì:non", "odzìːnũ"],  // Wiktionary (Mohawk entry 'otsì꞉non', via kaikki.org) "otsì꞉non — noun: louse"; IPA: Mohawk spelling read the way the row reads it: ts between vowels = dz (otsénhaʼ /odzʌ̃́haʔ/), : = long vowel, final on = ũ (onón:tsi /onṹːtsi/)
+    h_tagalog: ["ᜃᜓᜆᜓ", "ˈkuto"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1860 ed.; 1754 ed. '& Coto ... Piojo, que se cria en la caveza') "COTO. pp. Piojo que se cria en la cabeza." https://archive.org/details/vocabulariodela00sanlgoog; IPA: Noceda pp. (penultimate stress); en.wiktionary kuto 'louse' with plain tl-pr (malumay)
   },
 };

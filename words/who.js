@@ -681,6 +681,10 @@ WORDS.who = {
     szy: "ima",
     ik: "plain",
     iu: "plain",
+    pis: "kwis",
+    bi: "kwis",
+    h_tagalog: "sinu",
+    zh_yuan: "ta",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1328,5 +1332,9 @@ WORDS.who = {
     szy: ["cima", "tsima"],  // English Wiktionary (kaikki.org Sakizaya dump), 'cima' "cima /t͡si.ˈma/ [t͡ɕi.ˈma] — pron. who" https://en.wiktionary.org/wiki/cima; IPA: Wiktionary phonemic IPA, dots/stress removed and bare affricate as in row
     ik: ["kiña", "kiɲa"],  // English Wiktionary (kaikki.org Inupiaq dump), 'kiña' "kiña (dual kisuk, plural kisut) — who" https://en.wiktionary.org/wiki/kiña; IPA: regular Iñupiaq orthography (ñ=ɲ)
     iu: ["ᑭᓇ", "kina"],  // English Wiktionary (kaikki.org Inuktitut dump), 'ᑭᓇ' "ᑭᓇ (Latin kina) — who (in a question)" https://en.wiktionary.org/wiki/ᑭᓇ; IPA: regular syllabics/Latin orthography
+    pis: ["hu", "hu"],  // Jourdan 2002, Pijin trilingual cultural dictionary (PL 526) "hu interr pron. 1) who; qui. Hu nao bae go? Who is going away?" https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: row convention IPA = spelling
+    bi: ["hu", "hu"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "who | hu | interjection; who | huia | interjection" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row convention IPA = spelling
+    h_tagalog: ["ᜐᜒᜈᜓ", "ˈsino"],  // Noceda & Sanlúcar, Vocabulario de la lengua Tagala (1754), archive.org vocabulariodelal00noce "Sino. pp. Pronombre interrogativo. Quien. Sinosino, quienes." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda accent mark pp. (penúltima producta) = penultimate stress, as the row marks it (ˈtuloɡ, ˈluhaʔ)
+    zh_yuan: ["誰", "ʂui"],  // MCPDict 汉字音典, 中原音韻 table "誰 ʃuei2/ʂui2/ʂwɨj2/ʂwɨj2/ʂuj2" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2, ʂui2. Same spelling convention as the row's 水 ʂui and 睡 ʂui.
   }
 };

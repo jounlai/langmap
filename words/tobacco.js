@@ -685,6 +685,14 @@ WORDS.tobacco = {
     ses: "tabaco",
     lep: "other",
     iu: "tabaco",
+    hsn: "smoke",
+    mnp: "smoke",
+    yue_nn: "smoke",
+    zh_wh: "smoke",
+    zh_jn: "smoke",
+    zh_nj: "smoke",
+    yue_dg: "smoke",
+    nan_hai: "smoke",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1345,5 +1353,13 @@ WORDS.tobacco = {
     ses: ["taba", "taba"],  // French Wiktionary (kaikki fr dump), entry taba (nom) "taba (nom) — Tabac." https://fr.wiktionary.org/wiki/taba; IPA: row orthography rule
     lep: ["ᰋᰴᰀᰫ", "tʰəŋku"],  // French Wiktionary, entry ᰋᰴᰀᰫ (lepcha) "ᰋᰴᰀᰫ \tʰəŋ.ku\ — Tabac." https://fr.wiktionary.org/wiki/ᰋᰴᰀᰫ; IPA: source IPA
     iu: ["ᑕᕝᕚᑭ", "tavːaːki"],  // French Wiktionary, entry tavvaaki (inuktitut) "tavvaaki — Tabac." https://fr.wiktionary.org/wiki/tavvaaki; IPA: regular Inuktitut romanisation→syllabics; row style geminate ː, long vowel ː (qimːiq, napaːqtuq)
+    hsn: ["烟叶子", "iẽ˧˧ ie˨˦ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/煙葉 ('tobacco leaf'): Changsha 煙葉子; 煙 x=ienn1, 葉 x=ie6 "Changsha (Xiang) 煙葉子; 煙 Changsha /i̯ẽ³³/; 葉 Changsha /i̯e̞²⁴/" https://en.wiktionary.org/wiki/煙草; IPA: Wiktionary Changsha IPA per syllable; suffix 子 left toneless as the row does (肚子 təu˦˩ tsɿ) [verifier: Confirmed in the dial-syn module. The row writes simplified characters (妈妈, 叶子 ie˨˦ tsɿ, 烟 iẽ˧˧), so the surface becomes 烟叶子. The IPA matches the row's own cell]
+    mnp: ["烟箬", "iŋ˥˦ niɔ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/煙葉: Jian'ou 煙箬; 煙 mb=íng, 箬 mb=niò̤ ('leaf', Min) "Jian'ou (Northern Min) 煙箬; 煙 Jian'ou /iŋ⁵⁴/; 箬 Jian'ou niò̤ /niɔ⁴²/ ('leaf' in Min)" https://en.wiktionary.org/wiki/煙草; IPA: Wiktionary Jian'ou IPA per syllable, row tone letters (42 → ˦˨ as in 蝴蝶 tiɛ˦˨) [verifier: Confirmed in the module. The row writes simplified 烟 (smoke 烟 iŋ˥˦), so the surface becomes 烟箬. The IPA is the same as the row's existing 烟 and 箬 (leaf niɔ˦˨).]
+    yue_nn: ["烟", "jin˥˥"],  // MCPDict point 南寧 (Nanning), gloss on 菸 "南寧 | 菸 jin1 (55) | 香菸,菸草;燒/食菸,抽菸" https://mcpdict.vear.vip/; IPA: MCPDict Nanning, which glosses the word as tobacco; row 猫 mɛu˥˥ same tone
+    zh_wh: ["烟叶子", "iɛn˥˥ ie˨˩˧ tsɿ"],  // Wiktionary dial-syn 煙葉 'tobacco leaf' (Wuhan: 煙葉子); readings MCPDict 武漢 "Wuhan | 煙葉子; MCPDict 武漢 煙 iɛn1(55), 葉 ie2(213)" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Wuhan readings; suffix 子 toneless as in the row's 叶子 ie˨˩˧ tsɿ
+    zh_jn: ["烟叶子", "iɛ̃˨˩˧ iə˨˩ tsɿ"],  // Wiktionary dial-syn 煙葉 (Jinan: 煙葉兒, 煙葉子); readings MCPDict 濟南 "Jilu Mandarin | Jinan | 煙葉兒 , 煙葉子; MCPDict 濟南 煙 iɛ̃1(213), 葉 iə5(21)" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Jinan; 子 toneless as in the row's 叶子 iə˨˩ tsɿ
+    zh_nj: ["烟叶", "iẽ˧˩ ieʔ˥"],  // Wiktionary dial-syn 煙葉 (Nanjing: 煙葉); readings MCPDict 南京 "Jianghuai Mandarin | Nanjing | 煙葉; MCPDict 南京 煙 iẽ1(31), 葉 ieʔ5(5)" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Nanjing; row 千 tsʰiẽ˧˩ and 甲 tɕiaʔ˥ use the same values
+    yue_dg: ["烟叶", "jin˨˧ jit˧"],  // Wiktionary dial-syn 煙葉 (Dongguan: 煙葉); readings MCPDict 東莞 "Cantonese | Dongguan | 煙葉; MCPDict 東莞 煙 jin1(23), 葉 jit8(3) 树葉" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Dongguan; row smoke 烟 jin˨˧ is identical
+    nan_hai: ["烟箬", "in˨˧ hio˧˧"],  // Wiktionary dial-syn 煙葉 (Haikou: 煙箬); readings MCPDict 海口 "Haikou | 煙箬; MCPDict 海口 箬 hio6(33) 樹箬:樹葉; 煙 in1(23)" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Haikou; row smoke 烟 in˨˧ is identical
   },
 };

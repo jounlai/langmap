@@ -626,6 +626,27 @@ WORDS.belly = {
     zdj: "plain",
     lep: "dpuk",
     atj: "plain",
+    sco: "plain",
+    co: "plain",
+    kbd: "plain",
+    ssw: "plain",
+    acw: "batn",
+    pnb: "plain",
+    evn: "plain",
+    rap: "manawa",
+    alt: "karin",
+    bho: "petta",
+    mdr: "plain",
+    dng: "du",
+    ko_jeju: "pae",
+    azb: "karin",
+    cmg: "gedes",
+    acf: "venter",
+    gcf: "venter",
+    qwc: "plain",
+    pal: "askamb",
+    emy: "plain",
+    yue_gz: "du",
   },
   family2: {
     es: "plain",
@@ -1239,5 +1260,26 @@ WORDS.belly = {
     zdj: ["mɓa", "mɓa"],  // fr.wiktionary mɓa (shingazidja), variant mba "mɓa \mɓa\ cl.9/10 — Ventre (abdomen). Ventre (estomac)." https://fr.wiktionary.org/wiki/mɓa; IPA: Source IPA (row writes ɓ, cf. mɓwa /mɓwa)
     lep: ["ᰊᰓᰩᰭ", "təbɔk"],  // fr.wiktionary ᰊᰓᰩᰭ tabók (lepcha), citing Plaisier 2007 (A Grammar of Lepcha) "ᰊᰓᰩᰭ tabók \tə.bɔk\ — Abdomen, estomac, ventre, utérus." https://fr.wiktionary.org/wiki/ᰊᰓᰩᰭ; IPA: Source IPA (syllable dot dropped as in row)
     atj: ["omisitai", "omisitaiʷ"],  // fr.wiktionary omisitai (atikamekw); kaikki fr extract "omisitai \omisitaiʷ\ — nom — Ventre." https://fr.wiktionary.org/wiki/omisitai; IPA: Source IPA (row marks final ʷ, cf. mitcitcin /mitʃitʃinʷ)
+    sco: ["wame", "weːm"],  // Dictionary of the Scots Language (SND), s.v. WAME; en.wiktionary 'wame' (Scots) "WAME, noun ... [we:m; ...] 2. In various senses of English belly ... General Scots." https://dsl.ac.uk/entry/snd/wame; IPA: DSL pronunciation [we:m] (general form); monosyllable, no stress mark per row
+    co: ["corpu", "ˈkorpu"],  // en.wiktionary 'corpu' (Corsican) "corpu: belly, stomach; body (physical structure). IPA /ˈkor.pu/, /ˈkɔr.pu/" https://en.wiktionary.org/wiki/corpu; IPA: Wiktionary pronunciation section /ˈkor.pu/
+    kbd: ["ныбэ", "nəba"],  // en.wiktionary 'ныбэ' (East Circassian/Kabardian) "ныбэ: stomach; belly. IPA [nəba]" IPA: Wiktionary pronunciation [nəba]
+    ssw: ["sisu", "sisu"],  // en.wiktionary 'sisu' (Swazi) "Swazi noun sísu (class 7/8, pl. tísu): stomach; pregnancy" https://en.wiktionary.org/wiki/sisu; IPA: transparent Swati orthography; row writes no tones (make /make/)
+    acw: ["بطن", "ˈbatˤin"],  // en.wiktionary 'بطن' (Hijazi Arabic) "Hijazi Arabic بَطْن baṭin: stomach, abdomen. IPA /ba.tˤin/" https://en.wiktionary.org/wiki/بطن; IPA: Wiktionary Hijazi IPA /ba.tˤin/, stress mark added per row style (/ˈmoːja/)
+    pnb: ["ڈھڈ", "ʈɪ̀ɖː"],  // en.wiktionary 'ڈھڈ' (Punjabi, Shahmukhi), citing Iqbal vaḍḍī panjābī lughat "ڈھڈ (anatomy) belly, stomach; IPA /ʈɪ˨ɖ.ɖə̆/" https://en.wiktionary.org/wiki/ڈھڈ; IPA: Wiktionary IPA /ʈɪ˨ɖ.ɖə̆/ normalised to row style (no tone, geminate as ː like اگ /əɡː/) [verifier: en.wiktionary ڈِھڈّ: belly, stomach; IPA /ʈɪ˨ɖ.ɖə̆/ (Iqbal cited). The draft dropped the tone, but existing pnb row cells mark tone with accents (دھی /tìː/, گھن]
+    evn: ["ур", "ur"],  // en.wiktionary 'ур' (Evenki) "Evenki ур: belly. IPA /ˈur/" IPA: Wiktionary /ˈur/; monosyllable stress dropped per row (мӯ /muː/)
+    rap: ["manava", "manava"],  // en.wiktionary 'manava' (Rapa Nui) "Rapa Nui manava: belly" https://en.wiktionary.org/wiki/manava; IPA: transparent Rapa Nui orthography, as row (vai /vai/, ahi /ahi/)
+    alt: ["карын", "qaˈrɯn"],  // en.wiktionary 'карын' (Southern Altai) "Southern Altai карын: belly, stomach" IPA: regular Altai orthography (к before back vowel = q, ы = ɯ), final stress as row (эне /eˈne/)
+    bho: ["पेट", "peːʈ"],  // en.wiktionary 'belly' translations (Bhojpuri पेट) "Bhojpuri: पेट (peṭ)" https://en.wiktionary.org/wiki/belly; IPA: regular Devanagari reading (ए = eː, ट = ʈ, final schwa deleted) as row (पानी /paːniː/)
+    mdr: ["areq", "arɛʔ"],  // English Wiktionary 'areq' (Mandar), citing Sagitta (Mandar dictionary) p.10 "Pronunciation /arɛʔ/; Noun: belly" https://en.wiktionary.org/wiki/areq; IPA: Wiktionary IPA /arɛʔ/; q = ʔ as in the row (indoq /indoʔ)
+    dng: ["дўзы", "tu˦tsɹ̩˨˦"],  // English Wiktionary 'дўзы' (Dungan) "Cognate to Mandarin 肚子. IPA /tu⁴⁴ t͡sɹ̩²⁴/, /tu⁵¹ t͡sɹ̩²⁴/. Noun — stomach; belly" IPA: Wiktionary IPA (first variant), written with the row's tone letters (щён ɕiɑŋ˦, сызы sɹ̩˨˦tsɹ̩˨˦)
+    ko_jeju: ["베", "pe"],  // English Wiktionary '베' (Jeju) "Jeju — (Jeju City) IPA [pe]; From Middle Korean ᄇᆡ〮 (póy). Cognate to Korean 배. Noun — stomach" https://en.wiktionary.org/wiki/베; IPA: Wiktionary Jeju City IPA [pe], matching the row's style (불 /pul)
+    azb: ["قارین", "ɡɑˈrɯn"],  // English Wiktionary 'qarın' (Azerbaijani), Arabic-script spelling قارین, with a Tabriz audio recording "Arabic قارین; IPA [ɡɑˈrɯn]; Audio (Tabriz); Noun — stomach, belly" https://en.wiktionary.org/wiki/qarın; IPA: Wiktionary IPA [ɡɑˈrɯn]
+    cmg: ["ᠭᠡᠳᠡᠰᠦ", "ɡedesy"],  // English Wiktionary 'гэдэс' (Mongolian), giving the Mongolian-script spelling ᠭᠡᠳᠡᠰᠦ "гэдэс (gedes) (Mongolian spelling ᠭᠡᠳᠡᠰᠦ) — abdomen, stomach, intestine" IPA: Transliteration gedesü written the row's way (ü→y, as in ᠡᠯᠡᠰᠦ /elesy)
+    acf: ["vant", "vãt"],  // English Wiktionary 'vant' (Antillean Creole), citing Frank (ed.) 2020 Kwéyòl Dictionary and Tourneux & Barbotin 1990 p.413 "Noun: vant — belly; stomach. Synonym: bouden. From French ventre" https://en.wiktionary.org/wiki/vant; IPA: Creole spelling an = /ã/ with final t sounded, as in the row (manman /mãmã); fr.wiktionary gives vant \vãt\ for the same word in Haitian Creole
+    gcf: ["vant", "vãt"],  // English Wiktionary 'vant' (Antillean Creole), citing Tourneux & Barbotin 1990 Dictionnaire pratique du créole de Guadeloupe p.413 "Noun: vant — belly; stomach … Tourneux, Henry; Barbotin, Maurice (1990), Dictionnaire pratique du créole de Guadeloupe, page 413" https://en.wiktionary.org/wiki/vant; IPA: Creole spelling an = /ã/ with final t sounded (row: manman /mãmã)
+    qwc: ["wiksa", "wiksa"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz (OCR text) "Viçça. Vientre barriga estomago (OCR 'Vic^a Vientre barriga cliomago'); 'Viccacapa, o viçça huiui. Barrigudo'" https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial ç = sibilant; normalized like the row (yawar /jawaɾ/, phuyu /pʰuju/); one word for belly and stomach, as the meaning note allows.
+    pal: ["𐭠𐭱𐭪𐭬𐭡", "aʃkamb"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text "aškamb [KLSE < A krsʾ; ʾškmb | M *škmb, N šikam] belly, womb. (English index: belly aškamb(ag), aškom(b))" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; phonetic spelling ʾškmb in the row's letters (Book Pahlavi also uses the logogram KLSE, as the row's nān note handles LḤMʾ).
+    emy: ["tan", "tan"],  // Erik Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "chest, belly, stomage » TAN-na > tan 'chest; belly, stomage'; English index: 'belly tan'" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transliteration; plain Latin-letter row. Note: the word also means 'chest/in the middle of'. A verifier may prefer to leave it out.
+    yue_gz: ["肚", "tʰu̯ɔw˨˩˦"],  // MCPDict 化州 "MCPDict 化州: 肚 tʰu̯ɔw˨˩˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; single 肚 as in yue/yue_zs
   }
 };

@@ -584,6 +584,46 @@ WORDS.kill = {
     com: "plain",
     maw: "plain",
     saq: "plain",
+    acw: "qatal",
+    sco: "kill",
+    pnb: "marayati",
+    quz: "plain",
+    quy: "plain",
+    ami: "patay",
+    nuf: "plain",
+    jya: "plain",
+    tvl: "plain",
+    fud: "plain",
+    mrq: "plain",
+    rif: "plain",
+    jup: "plain",
+    tn: "buda",
+    ve: "plain",
+    kde: "plain",
+    tll: "plain",
+    lua: "plain",
+    sbp: "plain",
+    xog: "plain",
+    sux: "plain",
+    mdr: "patay",
+    ie: "plain",
+    pal: "kaws",
+    otk: "oltur",
+    egy: "plain",
+    h_tagalog: "patay",
+    osx: "plain",
+    ko_jl: "plain",
+    ko_hg: "plain",
+    ko_yb: "plain",
+    ko_em: "plain",
+    vi_mid: "plain",
+    vi_nom: "plain",
+    el_kath: "plain",
+    it_dan: "occido",
+    ja_heian: "plain",
+  },
+  family2: {
+    enm: "kill",
   },
   routes: {
     daudijan: {"color":"#2563eb","emoji":"⚰️","en":"Proto-Germanic *daudijaną (töten, doden, döda)","ja":"ゲルマン祖語 *daudijaną (töten, doden, döda)","ko":"게르만 조어 *daudijaną (töten, doden, döda)","zh":"原始日耳曼语 *daudijaną (töten, doden, döda)","yue":"原始日耳曼語 *daudijaną (töten, doden, döda)","vi":"tiếng German nguyên thủy *daudijaną (töten, doden, döda)","th":"ภาษาเจอร์แมนิกดั้งเดิม *daudijaną (töten, doden, döda)","id":"Proto-Jermanik *daudijaną (töten, doden, döda)","hi":"आदि-जर्मनिक *daudijaną (töten, doden, döda)","de":"urgermanisch *daudijaną (töten, doden, döda)","fr":"le proto-germanique *daudijaną (töten, doden, döda)","it":"il protogermanico *daudijaną (töten, doden, döda)","es":"el protogermánico *daudijaną (töten, doden, döda)","pt":"o protogermânico *daudijaną (töten, doden, döda)","ru":"прагерманское *daudijaną (töten, doden, döda)","uk":"прагерманське *daudijaną (töten, doden, döda)","ar":"الجرمانية الأم *daudijaną (töten، doden، döda)","he":"הפרוטו-גרמאנית *daudijaną (töten, doden, döda)","sw":"Kijerumani asilia *daudijaną (töten, doden, döda)"},
@@ -1144,5 +1184,42 @@ WORDS.kill = {
     com: ["pehkarʉ", "pehkaɾɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "peeka / pehkarʉ̠ kill" https://www.webonary.work/comanche/?s=kill&search=Search; IPA: Comanche orthography as used by the row: ʉ=ɨ, r=ɾ, final voiceless-vowel underline dropped (cf. eat tʉhkarʉ /tɨhkaɾɨ)
     maw: ["ku", "ku"],  // Mampruli Dictionary (SIL Ghana, Webonary) "ku 2 ... v to kill, damage" https://www.webonary.work/mampruli/?s=kill&search=Search; IPA: regular orthography
     saq: ["aar", "aːr"],  // Samburu Dictionary (SIL Kenya, Webonary) "a-ar a̩-á̩ɾ v. tr. 1 to beat severely 2 to kill Kechomo ninye lowua aar lowuoru. He went to the mountain to kill the predator." https://www.webonary.work/samburu/?s=kill&search=Search; IPA: row verb style a- + root (eat anya); aa = long; r as the row writes it
+    acw: ["يقتل", "jiɡtul"],  // en.wiktionary قتل (Hijazi Arabic) "IPA /ɡa.tal/; tr=gatal np=يِقْتُل nptr=yigtul — # to kill, to murder" https://en.wiktionary.org/wiki/قتل; IPA: Wiktionary IPA plus the imperfect transliteration yigtul, in the row's imperfect 3sg
+    sco: ["kill", "kɪl"],  // Dictionaries of the Scots Language, SND s.v. KILL v. "KILL, verb ... Pa.t. kilt ... I. v. 1. As in English, to put to death, to slaughter." https://dsl.ac.uk/entry/snd/kill_v_n2; IPA: regular reading in the row's own style (drink /drɪŋk/); SND says 'as in English'
+    pnb: ["مارنا", "maːɾnaː"],  // en.wiktionary ਮਾਰਨਾ (Punjabi), Shahmukhi alt "pa-verb sha=مارݨا — # to kill, execute, murder" https://en.wiktionary.org/wiki/ਮਾਰਨਾ; IPA: regular reading parallel to the row's die مرنا /məɾnaː/
+    quz: ["wañuchiy", "waˈɲutʃij"],  // en.wiktionary wañuchiy (Quechua) "Verb — # (transitive) to kill, murder" https://en.wiktionary.org/wiki/wañuchiy; IPA: regular Southern Quechua orthography, penultimate stress, in the row's style (mikhuy /ˈmikʰuj/)
+    quy: ["wañuchiy", "waɲutʃij"],  // en.wiktionary wañuchiy (Quechua, Southern Quechua standard spelling) "Verb — # (transitive) to kill, murder" https://en.wiktionary.org/wiki/wañuchiy; IPA: regular orthography; the row writes no stress (mikuy /mikuj/)
+    ami: ["mipatay", "mipataj"],  // en.wiktionary mipatay (Amis) "Verb — # to kill" https://en.wiktionary.org/wiki/mipatay; IPA: regular Amis orthography (y = j), mi- verb form like the row's minanom
+    nuf: ["shɑʴ53", "sʰɑ˞˥˧"],  // Sun 1991 via Lexibank suntb (Nusu, Bijiang) "BijiangNusu | kill | shɑʴ⁵³" https://github.com/lexibank/suntb; IPA: source transcription; sh → sʰ as in the row's own ʔlɑ53shə̃ʴ55 /ʔlɑ˥˧sʰə̃ʴ˥˥ (Lexibank segments it as ɕ)
+    jya: ["ka-ntʃha", "kantʃʰa"],  // Sun 1991 via Lexibank suntb (rGyalrong, Maerkang) "MaerkangrGyalrong | kill | ka ntʃha" https://github.com/lexibank/suntb; IPA: source transcription; row verb style ka-za /kaza
+    tvl: ["tamate", "tamate"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.TAA-MATE-A | Tamate | To kill, murder, execute | (Rby)" https://pollex.org.nz/language/tuvalu/; IPA: regular orthography
+    fud: ["tamate", "tamate"],  // POLLEX-Online, East Futunan reflex (Moyse-Faurie) "PN.TAA-MATE-A | Tamate | Tuer, frapper pour blesser; meurtre | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography
+    mrq: ["haʻamate", "haʔamate"],  // POLLEX-Online, Marquesan reflex (Dordillon) "EC.FAKA-MATE | Haʔamate | Tuer | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: glottal stop written ʻ as in row (ʻoa /ʔoa)
+    rif: ["ⵏⴻⵖ", "nəɣ"],  // WOLD (Tarifiyt Berber) via Lexibank wold "TarifiytBerber | to kill | nəɣ | segments n ə ɣ" https://wold.clld.org/; IPA: WOLD segments; schwa written ⴻ as in row (ⴰⵚⴻⴱⵃⴰⵏ /asˤəbħan)
+    jup: ["mʼæh", "mʼæh"],  // WOLD (Epps, Hup) via Lexibank wold "Hup | to kill | m’æh- | segments m’ æ h" https://wold.clld.org/; IPA: WOLD segments
+    tn: ["go bolaya", "χo bʊlaja"],  // Bantu Basic Vocabulary Database (Bastin et al.) via Lexibank bantubvd; Grollemund et al. 2015 via Lexibank grollemundbantu (S31 Tswana) "Tswana S.30 | kill | bʊ́lájá" https://github.com/lexibank/bantubvd; IPA: both sources' transcription, tones left out; go- infinitive as row (go ja /χo dʒa)
+    ve: ["u vhulaya", "u vʱulaja"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (S21 Venda) "s21venda | kill | -vhulaya" https://github.com/lexibank/grollemundbantu; IPA: Venda orthography as row uses it (vh → vʱ in zwavhuḓi); u infinitive as in row 'u ḽa'
+    kde: ["kumwalala", "kumwalala"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (P23 Simakonde) "p23simakonde | kill | ku-mwalala" https://github.com/lexibank/grollemundbantu; IPA: source transcription; ku- infinitive like row kulya
+    tll: ["ndjaka", "ndʒaka"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (C71 Tetela) "c71tetela | kill | njàká" https://github.com/lexibank/grollemundbantu; IPA: source transcription, tones left out as row (ndɛ); j = dʒ as in row dja /dʒa [verifier: The source has c71tetela | kill | njàká. In this source j stands for dʒ: it gives fire já and sleep jɔ́ where the row has dja /dʒa and djɔ /dʒɔ. So the row spel]
+    lua: ["kushipa", "kuʃipa"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (L31a Luba-Kasai) "l31alubakasai | kill | kú-ʃípá" https://github.com/lexibank/grollemundbantu; IPA: source IPA, tones left out; Luba spelling sh = ʃ; row kudia
+    sbp: ["kiwulaga", "kiwulaɡa"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (G61 Sangu) "g61sangu | kill | kiwulaga" https://github.com/lexibank/grollemundbantu; IPA: source transcription; ki- infinitive like row kiilya
+    xog: ["kwita", "kwita"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE16 Lusoga) "je16lusoga | kill | okwi-ta" https://github.com/lexibank/grollemundbantu; IPA: source transcription [verifier: The source has je16lusoga | kill | okwi-ta. The row's verbs leave out the initial o- (eat kulya, drink kunhwa), so the surface becomes kwita, as in the related ]
+    sux: ["𒄤", "ɡaz"],  // English Wiktionary 𒄤 (Sumerian), citing ePSD2 o0027994 "gaz: to kill, slaughter, execute; to break, grind" https://en.wiktionary.org/wiki/𒄤; IPA: conventional transliteration as row (eat 𒅥 /ɡu)
+    mdr: ["patei", "patei"],  // English Wiktionary patei (Mandar), citing Sagitta's Kamus Mandar p.21 "patei /patei/ — to kill" https://en.wiktionary.org/wiki/patei; IPA: Wiktionary IPA
+    ie: ["mortar", "morˈtar"],  // Kemp & Pope Interlingue word list, as given in Wiktionary Appendix: Interlingue Swadesh list "to kill — mortar" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: regular Interlingue orthography and stress, same as row trincar /trinˈkar
+    pal: ["𐭪𐭥𐭱𐭲𐭭", "kuʃtan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "kuštan, kuš- [NKSWN-tn' < A √nks; kwš-tn' | M kwšt, kwš-, N ~] kill. … English index: kill kuštan, ōzadan" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription kuštan; phonetic spelling kwštn as the row writes infinitives (𐭢𐭥𐭯𐭲𐭭 guftan, 𐭧𐭥𐭯𐭲𐭭 xuftan)
+    otk: ["𐰇𐰠𐰼-", "ølyr"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. ölür- "ölür- the earlier Caus. f. of öl- 'to kill' … Türkü viii ff. … Yen. tokkuz altmış er ölürmiş 'I killed 59 men' … O. Kır. ix ff. yeti böri ölürdim 'I killed seven wolves'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription ölür-; row writes ö/ü as ø/y (𐰇𐰠- øl, 𐰚𐰇𐰤 kyn) and drops medial vowels like 𐰆𐰞𐰺- olur; attested in runic (Yenisei) inscriptions
+    egy: ["𓋴𓌳𓄿𓌪", "sema"],  // English Wiktionary smꜣ (Allen 2010 Middle Egyptian; Hoch 1997) "smꜣ (verb, 3-lit, head s-mA-A-T30): to slaughter, to kill, to slay; modern Egyptological /sɛmɑ/, 'sema'" https://en.wiktionary.org/wiki/smꜣ; IPA: Wiktionary modern Egyptological pronunciation /sɛmɑ/, written as the row does (sedʒet, iner: ɛ→e, ɑ→a)
+    h_tagalog: ["ᜉᜆᜌ᜔", "paˈtaj"],  // Noceda & Sanlucar 1754 (Spanish–Tagalog part); stress from Wiktionary patáy "Matar. Patay. pc." https://archive.org/details/vocabulariodelal00noce; IPA: Wiktionary tl-pr patáy = /paˈtaj/ (sense: act of killing); row writes verbs as bare roots (kain, inom)
+    osx: ["slahan", "ˈslahan"],  // Gerhard Köbler, Altsächsisches Wörterbuch (online), s.v. slahan "slahan, as., st. V. (6): nhd. schlagen, töten; ne. slay (V.), kill (V.); ÜG.: lat. … occidere (V.) (1) H … B.: H Inf. slahan 5329 C" https://www.koeblergerhard.de/as/as_s.html; IPA: row-regular Old Saxon orthography (row fahs /fahs/, fruht /fruht/), initial stress as row ˈwatar
+    ko_jl: ["쥑이다", "tɕɥiɡida"],  // 우리말샘 (opendict.korean.go.kr), 뜻풀이 search '죽이다의 방언' "쥑-이다 「001」 ‘죽이다’의 방언 (강원, 경상, 전라, 충청, 함경, 중국 길림성)." https://opendict.korean.go.kr/search/searchResult?query=%EC%A3%BD%EC%9D%B4%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading in the row's style: ㅟ = ɥi as in the row's 귀 kɥi, intervocalic ㄱ voiced (ɡ), -다 = da. 직이다 is not tagged 전라, so 쥑이다 is the 전라 form
+    ko_hg: ["직이다", "tɕiɡida"],  // 우리말샘, 뜻풀이 search '죽이다의 방언' "직-이다 「001」 ‘죽이다’의 방언 (경기, 경상, 평안, 함경, 중국 길림성, 중국 요령성, 중국 흑룡강성). [also: 쥑-이다 … 함경; 살치다 「003」 ‘죽이다’의 방언 (함경)]" https://opendict.korean.go.kr/search/searchResult?query=%EC%A3%BD%EC%9D%B4%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Same form and IPA as the sibling ko_bus cell 직이다 tɕiɡida; regular Hangul reading. Note for the verifier: 쥑이다 and 살치다 are also tagged 함경
+    ko_yb: ["직이다", "tɕiɡida"],  // 우리말샘, 뜻풀이 search '죽이다의 방언' "직-이다 「001」 ‘죽이다’의 방언 (경기, 경상, 평안, 함경, 중국 길림성, 중국 요령성, 중국 흑룡강성)." https://opendict.korean.go.kr/search/searchResult?query=%EC%A3%BD%EC%9D%B4%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading, same as the ko_bus sibling 직이다 tɕiɡida. 중국 길림성 = the Yanbian area. 쥑이다 also lists 중국 길림성
+    ko_em: ["주기다", "tɕuɡida"],  // 우리말어휘역사사전 (국립국어원), entry 죽이다 "‘죽이다’의 옛말인 ‘주기다’는 15세기부터 나타난다 … 16세기부터 ‘주기다’가 분철 표기된 ‘죽이다’가 나타난다 … [timeline: 주기다 15–19세기 용례 있음]" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=9189&searchWord=%ec%a3%bd%ec%9d%b4%eb%8b%a4; IPA: Row style: intervocalic voicing and tɕ (죽다 tɕuk̚t͈a, 주다 tɕuda), so 주기다 = tɕuɡida
+    vi_mid: ["giết", "ʝiət˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 Vietnamese translation) "GIẾT : Giết. Chớ giết người : Anh chớ giết." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: gi = ʝ (gió ʝɔ˧˥, giứa ʝɨə˧˥), iê = iə, sắc tone ˧˥
+    vi_nom: ["折", "ziət˧˥"],  // en.wiktionary giết (Vietnamese) "{{vi-verb|[[折]], [[𨦬]], [[𪲽]], … [[𣩂]]}} # to kill" https://en.wiktionary.org/wiki/giết; IPA: Mirrors the vi row's kill cell giết ziət˧˥. Nôm form listed first (𣩂 is already the row's 'die' cell)
+    el_kath: ["φονεύω", "foˈnevo"],  // en.wiktionary φονεύω (Ancient Greek + Greek sections) "Ancient Greek: # to murder, kill, slay; Greek: {{IPA|el|/foˈne.vo/}} # (formal) to murder, kill" https://en.wiktionary.org/wiki/φονεύω; IPA: Wiktionary Greek IPA /foˈne.vo/. 1sg like the row's verbs (ἐσθίω esˈθio)
+    it_dan: ["uccidere / ancidere", "utˈtʃidere / anˈtʃidere"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. I: "ma tanto lo ’mpedisce che l’uccide;"; Purg. XV: "con pietre un giovinetto ancider, forte" (also Purg. XIV "poscia li ancide come antica belva")" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian spelling as the row uses it (mangiare manˈdʒare; geminates doubled as uccello utˈtʃɛllo)
+    ja_heian: ["殺す", "koɾosu"],  // 精選版 日本国語大辞典 (kotobank) ころ・す【殺】 "① 他人や動物などの生命を絶つ。命を取る。殺害する。[初出の実例]「大き戸より窺ひて許呂佐(コロサ)むと…」(日本書紀（720）); 「家にては不殺(ころさ)じと思て」(今昔物語集（1120頃か）三一)" https://kotobank.jp/word/殺す; IPA: Row style: u not ɯ, ɾ (死ぬ sinu, 鳥 toɾi)
   }
 };

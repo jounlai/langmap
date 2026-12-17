@@ -861,6 +861,11 @@ WORDS.grandmother = {
     swb: "one",
     arc: "unknown",
     brh: "unknown",
+    dbl: "unknown",
+    kky: "unknown",
+    ave: "unknown",
+    khq: "unknown",
+    vai: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1666,5 +1671,10 @@ WORDS.grandmother = {
     swb: ["koko", "koko"],  // fr.wiktionary koko (shimaoré), imported from Ylangue "== {{langue|swb}} == ... '''koko''' (pl : mahoko) # Grand-mère, veuve, vieille." https://fr.wiktionary.org/wiki/koko; IPA: Transparent Latin orthography as the row uses it (mama /mama/)
     arc: ["סָבְתָא", "saːvtaː"],  // Comprehensive Aramaic Lexicon (CAL), entry sbh, sbtˀ (sāḇtā) n.f. "sbh, sbtˀ (sāḇā, sāḇtā) n.f. old woman ... 1 old woman JLAtg, Gal, Syr, JBA ... grandmother Gal, JBAmb, JBA ▶ PTSan 27b: אתא על סבתא 'he had sex with the grandmother'" https://cal.huc.edu/oneentry.php?lemma=sbh%20N&cits=all; IPA: CAL vocalization sāḇtā; spirantized ḇ written as v, following the row's θ for ṯ (אֶשָּׁתָא /ʔeʃʃaːθaː/). Attested in Galilean and Babylonian Aramaic only
     brh: ["امّا", "amːa"],  // en.wiktionary اما (Brahui), citing Bray, Brahui Language II, ammā p.53, and DED 183 "Brahui ... head=اَمّا # mother, grandmother # (occasionally) sister, daughter # respectful term of address to any woman. References: Bray, ammā, page 53" https://en.wiktionary.org/wiki/اما; IPA: Bray's romanization ammā; geminate written ː as in the row's لمّہ /lumːa/. Polysemous: the source glosses mother and grandmother, and the row's 'mother' is لمّہ
+    dbl: ["babi / gumbu", "ˈbabi / ˈɡumbu"],  // Lexibank bowernpny (Bowern 2012 Pama-Nyungan lexical database; Dyirbal from Dixon's Dyirbal materials), concepts PATERNAL GRANDMOTHER / MATERNAL GRANDMOTHER "Dyirbal father's mother babi(ɲdya) [b a b i]; mother's mother gumbu [g u m b u]" https://github.com/lexibank/bowernpny; IPA: dataset segments b a b i / g u m b u; row style adds initial stress (bana /ˈbana)
+    kky: ["babi / gami", "babi / ɡami"],  // Lexibank bowernpny (Bowern 2012) for both; en.wiktionary 'gami' (Guugu Yimidhirr, < Proto-Pama-Nyungan *kami 'mother's mother') as second source for the MM term "GuuguYimidhirr father's mother babi [b a b i]; mother's mother gammi; Wiktionary gami /ˈɡami/ 'mother's mother'" https://en.wiktionary.org/wiki/gami; IPA: bowernpny segments b a b i; Wiktionary IPA /ˈɡami/ (row writes no stress: buurraay /buːraːj); Haviland spelling gami used instead of old 'gammi'
+    ave: ["𐬥𐬌𐬌𐬁𐬐𐬁", "njaːkaː"],  // IDS (Intercontinental Dictionary Series), Avestan list, from Buck 1949 (A Dictionary of Selected Synonyms); cf. Bartholomae nyākā- f. 'Großmutter' "Avestan GRANDMOTHER: nyākā- (buck1949)" https://ids.clld.org/; IPA: transliteration nyākā- (Hoffmann niiākā) rendered in Avestan script n-ii-ā-k-ā; IPA from the transliteration, matching row stem style (𐬨𐬁𐬙𐬀𐬭 /maːtar)
+    khq: ["kaaga-woi", "kaːɡawoi"],  // Lexibank polyglottaafricana (Koelle 1854 Polyglotta Africana), 'Tumbúktu' = Timbuktu Songhay (Koyra Chiini) "Tumbúktu GRANDMOTHER: kā́ga-woi [k aː g a + w o i]" https://github.com/lexibank/polyglottaafricana; IPA: dataset segments k aː g a + w o i; length written as double vowel per row orthography (nuune /nuːne)
+    vai: ["ꕮꕮ", "mama"],  // Lexibank polyglottaafricana (Koelle 1854 Polyglotta Africana), 'Vei' list "Vei GRANDMOTHER: máma [m á/a m a]" https://github.com/lexibank/polyglottaafricana; IPA: dataset segments m a m a; written in Vai syllabary ma+ma (ꕮ) as the row is native-script (ꕒ /ɓa)
   },
 };

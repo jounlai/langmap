@@ -586,6 +586,21 @@ WORDS.skin = {
     nxq: "plain",
     com: "plain",
     maw: "plain",
+    pnb: "carma",
+    pi_edu: "tvac",
+    acw: "gild",
+    rif: "plain",
+    jup: "plain",
+    egl: "pel",
+    ltg: "plain",
+    rgn: "pel",
+    mnw: "plain",
+    njo: "plain",
+    arc: "gild",
+    akk: "plain",
+    wym: "pel",
+    pal: "pawastam",
+    egy: "plain",
   },
   routes: {
     pel: {"color":"#2563eb","emoji":"🧥","en":"Proto-Indo-European *pel- (piel, pelle, vel)","ja":"インド・ヨーロッパ祖語 *pel- (piel, pelle, vel)","ko":"인도유럽 조어 *pel- (piel, pelle, vel)","zh":"原始印欧语 *pel- (piel, pelle, vel)","yue":"原始印歐語 *pel- (piel, pelle, vel)","vi":"tiếng Ấn-Âu nguyên thủy *pel- (piel, pelle, vel)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pel- (piel, pelle, vel)","id":"Proto-Indo-Eropa *pel- (piel, pelle, vel)","hi":"आदि-भारोपीय *pel- (piel, pelle, vel)","de":"urindogermanisch *pel- (piel, pelle, vel)","fr":"le proto-indo-européen *pel- (piel, pelle, vel)","it":"il protoindoeuropeo *pel- (piel, pelle, vel)","es":"el protoindoeuropeo *pel- (piel, pelle, vel)","pt":"o proto-indo-europeu *pel- (piel, pelle, vel)","ru":"праиндоевропейское *pel- (piel, pelle, vel)","uk":"праіндоєвропейське *pel- (piel, pelle, vel)","ar":"الهندية الأوروبية الأم *pel- (piel، pelle، vel)","he":"הפרוטו-הודו-אירופית *pel- (piel, pelle, vel)","sw":"Kihindi-Ulaya asilia *pel- (piel, pelle, vel)"},
@@ -1137,5 +1152,20 @@ WORDS.skin = {
     nxq: ["eepiq", "ɰɯ˧pʰi˨˩"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "eepiq ɰɯ³³pʰi²¹ COM ➡ ee 3 名 n peil 1 皮，皮肤 skin, hide, leather" https://www.webonary.work/naxi/?s=%E7%9A%AE%E8%82%A4&search=Search; IPA: dictionary IPA ɰɯ³³pʰi²¹
     com: ["tuʔku", "tuʔku"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "tuʔku / hʉnʉpoʔa / mapóʔa human skin; skin of something" https://www.webonary.work/comanche/?s=skin&search=Search; IPA: regular orthography, ʔ = glottal stop
     maw: ["gbaŋŋu", "ɡbaŋːu"],  // Mampruli Dictionary (SIL Ghana, Webonary) "gbaŋŋu ... n 1 skin (of a living body) ... 2 a hide or skin from an animal, leather" https://www.webonary.work/mampruli/?s=skin&search=Search; IPA: row rule ŋŋ = ŋː (cf. wuntaŋŋa /wuntaŋːa)
+    pnb: ["چمڑی", "tʃəmɽiː"],  // English Wiktionary, Punjabi ਚਮੜੀ (Shahmukhi چَمْڑِی) "ਚਮੜੀ (camṛī) noun f., Shahmukhi چَمْڑِی: skin; leather" https://en.wiktionary.org/wiki/ਚਮੜੀ; IPA: regular reading of romanization camṛī, as in the row's چمگادڑ tʃəmɡaːdəɽ
+    pi_edu: ["taca", "tatʃa"],  // PTS Pali-English Dictionary (DSAL), 'Taca' "2. skin, hide (similar to camma, denoting the thick, outer skin, as contrasted with chavi, thin skin" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=taca&searchhws=yes; IPA: regular Pali reading; matches pi row तच tatʃa
+    acw: ["جلد", "dʒild"],  // English Wiktionary, Hijazi Arabic جلد (Etymology 2) "Hijazi Arabic جلد (jild), IPA /d͡ʒild/, [d͡ʒɪld], [ʒɪld]; noun: skin; hide; leather" https://en.wiktionary.org/wiki/جلد; IPA: Wiktionary Hijazi IPA; dʒ without tie bar as in row جبل dʒabal
+    rif: ["ⵜⵉⵔⵎⴻⵛⵜ", "θirməʃθ"],  // WOLD Tarifiyt Berber (Kossmann) "WOLD 4-12 'the skin or hide': ŧiřməšŧ (θ i r m ə ʃ θ); cf. Wiktionary iřem 'skin'" https://wold.clld.org/vocabulary/6; IPA: WOLD segments; Tifinagh per row mapping (θ→ⵜ, ʃ→ⵛ, r→ⵔ)
+    jup: ["bʼɔ́k", "bʼɔ́k"],  // WOLD Hup vocabulary (Epps) "4-12 'the skin or hide': b'ɔ́k (1)" https://wold.clld.org/vocabulary/39; IPA: WOLD form; row spelling convention bʼ (bark = bʼɔk)
+    egl: ["pèl", "pɛːl"],  // en.wiktionary (Kaikki) Emilian 'pèl' "pèl f 'skin' /ˈpɛːl/, from Latin pellis" https://en.wiktionary.org/wiki/pèl; IPA: Wiktionary IPA; monosyllable without stress per row
+    ltg: ["uoda", "ˈuɔ̯da"],  // en.wiktionary (Kaikki) Latgalian 'uoda' "uoda f 'skin; leather' [ˈûɔ̯da]; cognate Latvian āda" https://en.wiktionary.org/wiki/uoda; IPA: Wiktionary IPA, tone accent dropped per row style (muote ˈmuɔ̯tʲæ)
+    rgn: ["pël", "pɛːl"],  // en.wiktionary (Kaikki) Romagnol 'pël' "pël f 'skin' [ˈpɛːl] (Central Romagnol), from Latin pellis" https://en.wiktionary.org/wiki/pël; IPA: Wiktionary IPA
+    mnw: ["သၞာံ", "hnam"],  // en.wiktionary (Kaikki) Mon 'သၞာံ' "သၞာံ noun 'skin; leather.' /hnam/ (homograph of 'year')" https://en.wiktionary.org/wiki/သၞာံ; IPA: Wiktionary IPA; same system as row (year သၞာံ hnam, water ဍာ် ɗaik)
+    njo: ["teküp", "tekəp"],  // en.wiktionary Chungli Ao teküp "teküp noun 'skin' /tɯ˥.kɯp˥/ [tə˥.kɯp˥]; from Proto-Central Naga *kəp" https://en.wiktionary.org/wiki/teküp; IPA: Wiktionary phonetic IPA, tones dropped per row [verifier: Wiktionary teküp 'skin' /tɯ˥.kɯp˥/ [tə˥.kɯp˥] confirms the word. Row style writes ü = ə and prefix te- = te (bark tekap tekap), so the IPA becomes tekəp.]
+    arc: ["גֶּלְדָּא", "ɡeldaː"],  // en.wiktionary (Kaikki) Aramaic 'גלדא' "גֶּלְדָּא (geldā) m 'skin, hide; leather; scab' /ɡɛldɑː/; inherited from Proto-Semitic *gild-" https://en.wiktionary.org/wiki/גלדא; IPA: Wiktionary IPA in the row's notation (segol e, qamats aː)
+    akk: ["𒋢", "maʃkum"],  // en.wiktionary (Kaikki) Akkadian '𒋢' "𒋢 (KUŠ) 'Sumerogram of maškum (skin, hide, leather)'" https://en.wiktionary.org/wiki/𒋢; IPA: Regular transliteration maškum (š = ʃ) with mimation as in row
+    wym: ["fał", "faw"],  // en.wiktionary (Kaikki) Vilamovian 'fał' "fał n 'skin' (plural fałn); inherited from MHG vël" https://en.wiktionary.org/wiki/fał; IPA: Regular Wymysorys orthography as in row (ł = w)
+    pal: ["𐭯𐭥𐭮𐭲", "poːst"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org a-concise-pahlavi-dictionary "pōst [pwst | = M, N ~] skin, hide; bark, shell." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription pōst; ō→oː as in row ɡoːʃ/xoːn; Book Pahlavi pwst written letter for letter in Inscriptional Pahlavi as the row does (𐭯 p, 𐭥 w, 𐭮 s, 𐭲 t)
+    egy: ["𓇋𓆛𓈖𓌰𓅓𓁸", "inem"],  // en.wiktionary jnm (refs TLA lemma 27420; Wb 1, 96.14–96.20; Faulkner 23); head i-in:n-nm-m-D3 (WikiHiero: in=K1, nm=T34) "jnm ... Noun: skin of a human or animal; hide, pelt; leather" https://en.wiktionary.org/wiki/jnm; IPA: Row's Egyptological reading: j→i, e inserted (jnr→iner in the row), so jnm→inem
   }
 };

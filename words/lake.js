@@ -570,6 +570,33 @@ WORDS.lake = {
     ses: "plain",
     myp: "plain",
     atj: "plain",
+    li: "mari",
+    inh: "plain",
+    shn: "plain",
+    bho: "plain",
+    pnb: "plain",
+    mnp: "hu",
+    cnp: "hu",
+    wuu_hz: "hu",
+    mrw: "danaw",
+    ace: "plain",
+    rap: "danaw",
+    vro: "jawra",
+    cr: "plain",
+    sid: "plain",
+    tzh: "plain",
+    rif: "plain",
+    car: "plain",
+    osx: "saiwiz",
+    yue_nn: "hu",
+    zh_jiao: "hu",
+    hsn_hy: "hu",
+    zh_tj: "hu",
+    yue_zs: "hu",
+    cjy_xz: "hu",
+    cjy_lv: "hu",
+    zh_kf: "hu",
+    ko_em: "hu",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1106,5 +1133,32 @@ WORDS.lake = {
     ses: ["bangu", "baŋɡu"],  // fr.wiktionary, bangu (Songhaï koyraboro senni) "bangu, nom : Mare. Lac." https://fr.wiktionary.org/wiki/bangu; IPA: regular orthography (n before g = ŋ)
     myp: ["xaabói", "ʔaabói"],  // fr.wiktionary, xaabói (Pirahã), word recorded by Daniel L. Everett "xaabói : Bras étroit et peu profond de rivière ... (igarapé). Lac." https://fr.wiktionary.org/wiki/xaab%C3%B3i; IPA: Pirahã orthography x=/ʔ/ with the tone accents kept, as in the row (baíxi /baíʔi)
     atj: ["sakihikan", "sakihikan"],  // fr.wiktionary, sakihikan (Atikamekw) "sakihikan, nom commun : Lac." https://fr.wiktionary.org/wiki/sakihikan; IPA: regular Atikamekw orthography
+    li: ["maer", "mɛːr"],  // li.wiktionary 'meer' / 'maer' (AGL meer = Mofers maer); en.wiktionary lake translation Limburgish maer "meer ó (Nederlands: meer, binnenwater) — Mofers: maer /mɛ̀:r/ e stilstäöndj water det aan alskantje door landj ómslaote wuuert" https://li.wiktionary.org/wiki/maer; IPA: li.wiktionary IPA /mɛ̀ːr/ with tone accent dropped (row marks no tones)
+    inh: ["ӏам", "ʕaːm"],  // en.wiktionary 'ӏам' (Ingush) "Ingush ӏа̄м: pool, pond, lake; puddle. IPA /ʕaːm/" IPA: Wiktionary pronunciation /ʕaːm/
+    shn: ["ၼွင်", "nɔŋ˨˦"],  // en.wiktionary 'ၼွင်' (Shan) "Shan ၼွင်: pond; lake. IPA /nɔŋ˨˦/" https://en.wiktionary.org/wiki/ၼွင်; IPA: Wiktionary pronunciation /nɔŋ˨˦/
+    bho: ["झील", "dʒʱiːl"],  // en.wiktionary 'झील' (Bhojpuri) "Bhojpuri झील (Kaithi 𑂕𑂲𑂪), noun f.: (geography) lake; lagoon. IPA /d͡ʒʱiːl/" https://en.wiktionary.org/wiki/झील; IPA: Wiktionary bho-IPA /d͡ʒʱiːl/
+    pnb: ["جھیل", "tʃìːl"],  // en.wiktionary 'جھیل' (Punjabi, Shahmukhi) "جھیل (geography) lake; Synonym: دریاچہ. IPA /t͡ʃìːl/" https://en.wiktionary.org/wiki/جھیل; IPA: Wiktionary /t͡ʃìːl/ with tone dropped per row style [verifier: en.wiktionary جھِیل: lake (Iqbal, Bashir cited); phonetic cī̀l. The pnb row keeps tone accents (دھی /tìː/), so the tone must not be dropped.]
+    mnp: ["湖", "u˨˩"],  // en.wiktionary 湖, Northern Min (Jian'ou) KCR ǔ "Northern Min (Jian'ou) Kienning Colloquial Romanized: ǔ; Sinological IPA /u²¹/" https://en.wiktionary.org/wiki/湖; IPA: Sinological IPA /u²¹/ in tone letters, as row (水 /sy˨˩/)
+    cnp: ["湖", "hu˨˩"],  // en.wiktionary 湖, Southern Pinghua (Nanning Pinghua, Tingzi) "Southern Pinghua (Nanning Pinghua, Tingzi) Jyutping++: hu4; Sinological IPA /hu²¹/" https://en.wiktionary.org/wiki/湖; IPA: Sinological IPA /hu²¹/ in tone letters
+    wuu_hz: ["湖", "ɦu˨˧"],  // en.wiktionary 湖, Wu (Hangzhou) Sinological IPA; lake translation table lists Wu 湖 "Sinological IPA (Hangzhou): /ɦu²³/" https://en.wiktionary.org/wiki/湖; IPA: Hangzhou Sinological IPA /ɦu²³/ in tone letters
+    mrw: ["ranaw", "ranaw"],  // en.wiktionary 'ranaw' (Maranao); lake translation table (Maranao lanaw/ranaw) "Maranao ranaw: lake" https://en.wiktionary.org/wiki/ranaw; IPA: transparent Maranao orthography, row style without stress (apoy /apoj/)
+    ace: ["tasék", "taseʔ"],  // en.wiktionary 'tasék' (Acehnese) "Acehnese tasék: lake" https://en.wiktionary.org/wiki/tasék; IPA: Acehnese orthography (é = e, final k = ʔ) as row (mak /maʔ/)
+    rap: ["rano", "rano"],  // en.wiktionary 'rano' (Rapa Nui) "Rapa Nui rano: lake (body of water)" https://en.wiktionary.org/wiki/rano; IPA: transparent Rapa Nui orthography as row (vai /vai/)
+    vro: ["järv́", "jærvʲ"],  // en.wiktionary 'järv́' (Võro); lake translation table "Võro järv́ (gen. järve): lake" https://en.wiktionary.org/wiki/järv́; IPA: Võro orthography (ä = æ, acute = palatalisation) as row (imä /imæ/)
+    cr: ["ᓵᑲᐦᐃᑲᐣ", "saːkahikan"],  // itwêwina Plains Cree Dictionary (CW; AECD; MD) "sâkahikan — Naming word … sâkahikan- lake [CW] AECD … MD" https://itwewina.altlab.app/search?q=sâkahikan; IPA: same as the existing crk lake cell ᓵᑲᐦᐃᑲᐣ /saːkahikan; SRO rule
+    sid: ["halaʼlado wa", "halaʔlado wa"],  // Dictionaria: Sidaama dictionary (Yri & Pepper 2019), halaʔlado wa 'lake' "halaʔlado wa | Noun | lake | hala'lado wa" https://dictionaria.clld.org/contributions/sidaama; IPA: the dictionary's phonemic form, which gives ' as ʔ (row fish qulxuʼme /kʼultʼuʔme) [verifier: Confirmed: halaʔlado wa | Noun | lake | hala’lado wa. Only the apostrophe changes: the sid row writes the glottal stop as ʼ (U+02BC) in fish qulxuʼme, name suʼm]
+    tzh: ["najbil", "nahɓil"],  // Dictionaria: Tseltal-Spanish multidialectal dictionary (Polian 2020) "nahbil | n. | laguna, lago / poza, parte muy profunda en un río | lagoon" https://dictionaria.clld.org/contributions/tseltal; IPA: Polian's h is written j in the row's practical spelling (water jaʼ, Polian ha'); b=ɓ
+    rif: ["ⴰⵔⵉⵎⴰⵎ / ⵜⴰⵏⴷⴰ", "arimam / θanda"],  // WOLD, Tarifiyt Berber vocabulary (Kossmann) "the lake | ařimam | a r i m a m; the lake | ŧanda | θ a n d a" https://wold.clld.org/vocabulary/6; IPA: WOLD segments; θ written ⵜ as in fire ⵜⵎⵙⵙⵉ /θmesːi. WOLD gives both words for 'the lake'
+    car: ["itupaly", "itupalɨ"],  // WOLD, Kali'na vocabulary (Odile Renault-Lescure) "the lake | itupalɨ | i t u p a l ɨ | 5. no evidence for borrowing | ancient word" https://wold.clld.org/vocabulary/38; IPA: WOLD segments; ɨ written y as in the row's mountain wypy /wɨpɨ
+    osx: ["seo", "ˈseːo"],  // Köbler, Altsächsisches Wörterbuch (online), s.v. sêo (2) "sêo (2) 19, sêu (2), as., st. M. (wa): nhd. See (M.), Meer; ne. sea ... H Nom. Sg. seo 4315 ... Gen. Sg. sees 1157 (Heliand, of the Sea of Galilee)" https://www.koeblergerhard.de/as/as_s.html; IPA: Same word and IPA as the row's sea cell (seo /ˈseːo/); polysemy sea/lake (German See M. = lake), Heliand uses it for Lake Gennesaret
+    yue_nn: ["湖", "wu˨˩"],  // MCPDict 漢語方言發音字典, point 南寧 (char table from 南寧話單字音表) "南寧: 湖 wu4"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_jiao: ["湖", "xu˦˨"],  // MCPDict 漢語方言發音字典, point 青島 (char table from 《青岛话音档》) "青島: 湖 xu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    hsn_hy: ["湖", "fu˩˩˨"],  // MCPDict 漢語方言發音字典, point 衡陽 (char table from 《湖南省志·第二十五卷·方言志·上册》《衡阳方言》) "衡陽: 湖 fu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_tj: ["湖", "xu˦˥"],  // MCPDict 漢語方言發音字典, point 天津 (char table from 《天津话音档》) "天津: 湖 xu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    yue_zs: ["湖", "hu˥˩"],  // MCPDict 漢語方言發音字典, point 中山 (char table from 自製、《珠江三角洲方言调查报告》、《澳门粤语音系的历史变迁及其成因》) "中山: 湖 hu4"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_xz: ["湖", "xu˧˩"],  // MCPDict 漢語方言發音字典, point 忻州 (char table from 《忻州市忻府区秀容街道方言语音研究》) "忻州: 湖 xu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_lv: ["湖", "xu˦˦"],  // MCPDict 漢語方言發音字典, point 離石 (char table from 《离石方言音系》) "離石: 湖 xu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_kf: ["湖", "xu˥˧"],  // MCPDict 漢語方言發音字典, point 開封 (char table from 《河南开封方言语音研究》) "開封: 湖 xu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    ko_em: ["호슈", "hosju"],  // 우리말어휘역사사전 (NIKL), 호수 "호수는 18세기부터 한글로 표기된 호슈로 나타나고; '집 뒤ᄒᆡ 큰 호슈가 경치가 긔졀ᄒᆞ다' ≪1764년이후 일동장유가 4:6ㄱ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=16538; IPA: Regular hangul values; source dates the ㅅ+ㅠ→ㅜ monophthongisation later (호수 from 20th c.), so /sju/ (row keeps j: 졎 /tɕjət/)
   }
 };

@@ -786,6 +786,20 @@ WORDS.elephant = {
     sg: "plain",
     fon: "plain",
     kjg: "xiang",
+    hsn: "xiang",
+    lad: "elephas",
+    zh_jn: "xiang",
+    zh_jiao: "xiang",
+    wuu_wz: "xiang",
+    zh_cq: "xiang",
+    zh_hf: "xiang",
+    zh_km: "xiang",
+    yue_gz: "xiang",
+    cjy_xz: "xiang",
+    cjy_lv: "xiang",
+    gan_ja: "xiang",
+    gan_fz: "xiang",
+    zh_kf: "xiang",
   },
   routes: {
     elephas: {"color":"#2563eb","emoji":"🏛️","en":"from Greek ἐλέφας, Latin elephantus (elephant, Elefant)","ja":"ギリシャ語 ἐλέφας、ラテン語 elephantus から (elephant, Elefant)","ko":"그리스어 ἐλέφας, 라틴어 elephantus에서 (elephant, Elefant)","zh":"来自希腊语 ἐλέφας、拉丁语 elephantus (elephant, Elefant)","yue":"嚟自希臘語 ἐλέφας、拉丁語 elephantus (elephant, Elefant)","vi":"từ tiếng Hy Lạp ἐλέφας, Latinh elephantus (elephant, Elefant)","th":"จากภาษากรีก ἐλέφας ละติน elephantus (elephant, Elefant)","id":"dari ἐλέφας Yunani, elephantus Latin (elephant, Elefant)","hi":"यूनानी ἐλέφας, लैटिन elephantus से (elephant, Elefant)","de":"aus griechisch ἐλέφας, lateinisch elephantus (elephant, Elefant)","fr":"du grec ἐλέφας, latin elephantus (elephant, Elefant)","it":"dal greco ἐλέφας, latino elephantus (elephant, Elefant)","es":"del griego ἐλέφας, latín elephantus (elephant, Elefant)","pt":"do grego ἐλέφας, latim elephantus (elephant, Elefant)","ru":"от греческого ἐλέφας, латинского elephantus (elephant, Elefant)","uk":"від грецького ἐλέφας, латинського elephantus (elephant, Elefant)","ar":"من اليونانية ἐλέφας واللاتينية elephantus (elephant, Elefant)","he":"מהיוונית ἐλέφας, מהלטינית elephantus (elephant, Elefant)","sw":"kutoka Kigiriki ἐλέφας, Kilatini elephantus (elephant, Elefant)"},
@@ -1516,5 +1530,19 @@ WORDS.elephant = {
     sg: ["doli", "doli"],  // fr.wiktionary 'doli' (Sango), via kaikki frwiktionary Sango extract "doli — Éléphant ; mammifère herbivore de très grande taille, de l'ordre des proboscidiens" https://fr.wiktionary.org/wiki/doli; IPA: Regular Sango orthography; the row drops tone in IPA (ngu /ŋɡu, ndeke /ndeke)
     fon: ["ajinakú", "adʒinakú"],  // fr.wiktionary 'ajinaku' (Fon), headword ajinakú; synonym geli "ajinaku (nom): Éléphant. 'Ajinaku ɔ klo. : L'éléphant est gros.'" https://fr.wiktionary.org/wiki/ajinaku; IPA: Row rule j = /dʒ/ (jɔhɔn /dʒɔhɔ̃, majatlɛ́ /madʒatlɛ́); no tone marks in source [verifier: The word and meaning are confirmed. The fix restores the tone: the entry's headword is ajinakú with a high tone, and the Fon row keeps written tones where the s]
     kjg: ["scaːŋ", "stʃaːŋ"],  // fr.wiktionary 'ສຈາງ' (Khmu), ref. Vovin 2021, Names of Large Exotic Animals and the Urheimat of Japonic, p. 107 "scaːŋ {{pron|st͡ʃaːŋ|kjg}} — Éléphant." https://fr.wiktionary.org/wiki/ສຈາງ; IPA: IPA stated in the entry; the row writes phonemic Latin (pʰrɨə), bare affricate without a tie bar
+    hsn: ["象", "ɕiæn˦˥"],  // en.wiktionary 象, Chinese pronunciation section (Xiang, Changsha) and elephant translation table (Xiang: 象 sian4) "Xiang (Changsha): sian4; Sinological IPA (new-style): /ɕi̯æn⁴⁵/; sense 1: elephant" https://en.wiktionary.org/wiki/象; IPA: Wiktionary new-style Sinological IPA converted to the row's tone letters (水 /ɕyei˦˩)
+    lad: ["elefante", "elefante"],  // en.wiktionary elephant translation table (Ladino) "Ladino: איליפ׳אנטי (elefante)" https://en.wiktionary.org/wiki/elephant; IPA: Regular Ladino Latin orthography, row style without stress marks (bueno /bweno/, komer /komeɾ/)
+    zh_jn: ["象", "ɕiɑŋ˨˩"],  // MCPDict 濟南 "MCPDict 濟南: 象 ɕiɑŋ˨˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; single 象 as in zh_sc/zh_wh rows
+    zh_jiao: ["象", "siaŋ˦˨"],  // MCPDict 青島 "MCPDict 青島: 象 siaŋ˦˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    wuu_wz: ["象", "ɦi˧˥"],  // MCPDict 溫州 "MCPDict 溫州: 象 ɦi˧˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_cq: ["象", "ɕiaŋ˨˩˧"],  // MCPDict 重慶 "MCPDict 重慶: 象 ɕiɑŋ˨˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict reading; row writes MCPDict ɑ as a (虹 kaŋ˨˩˧ vs MCPDict kɑŋ˨˩˧)
+    zh_hf: ["象", "ɕiɑ̃˥˩"],  // MCPDict 合肥 "MCPDict 合肥: 象 ɕiɑ̃˥˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_km: ["象", "ɕiᴀ̃˨˩˨"],  // MCPDict 昆明 "MCPDict 昆明: 象 ɕiᴀ̃˨˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    yue_gz: ["象", "te̯ɛŋ˨˩"],  // MCPDict 化州 "MCPDict 化州: 象 te̯ɛŋ˨˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; single 象 as in yue_ts
+    cjy_xz: ["象", "ɕiɑ̃˥˨"],  // MCPDict 忻州 "MCPDict 忻州: 象 ɕiɑ̃˥˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent cjy uses 象
+    cjy_lv: ["象", "ɕiɔ˥˨"],  // MCPDict 離石 "MCPDict 離石: 象 ɕiɔ˥˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    gan_ja: ["象", "ɕiɔŋ˨˩˦"],  // MCPDict 吉安 "MCPDict 吉安: 象 ɕiɔŋ˨˩˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 象
+    gan_fz: ["象", "ɕiɔŋ˧˧"],  // MCPDict 臨川上頓渡 "MCPDict 臨川上頓渡: 象 ɕiɔŋ˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_kf: ["象", "ɕiaŋ˧˩˨"],  // MCPDict 開封 "MCPDict 開封: 象 ɕiaŋ˧˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
   },
 };

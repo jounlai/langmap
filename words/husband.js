@@ -1018,6 +1018,8 @@ WORDS.husband = {
     oar: "lord",
     zh_jh: "zhangfu",
     ale: "other",
+    crk: "man",
+    pal: "fsautar",
   },
   routes: {
     man: {"color":"#2563eb","emoji":"👨","en":"the same word as man","ja":"「男」と同じ語","ko":"'남자'와 같은 낱말","zh":"与“男人”同一个词","yue":"同「男人」同一個詞","vi":"cùng một từ với 'đàn ông'","th":"คำเดียวกับ 'ผู้ชาย'","id":"kata yang sama dengan 'laki-laki'","hi":"'आदमी' वाला ही शब्द","de":"dasselbe Wort wie Mann","fr":"le même mot qu'homme","it":"la stessa parola di uomo","es":"la misma palabra que hombre","pt":"a mesma palavra que homem","ru":"то же слово, что «мужчина»","uk":"те саме слово, що «чоловік (мужчина)»","ar":"الكلمة نفسها لـ«رجل»","he":"אותה מילה כמו „גבר”","sw":"neno lile lile la 'mwanamume'"},
@@ -1998,5 +2000,7 @@ WORDS.husband = {
     oar: ["בעל", "beʕel"],  // Comprehensive Aramaic Lexicon (CAL), lemma bˁl N "bˁl, bˁlˀ (bˁel, baˁlā) n.m. husband; lord; master. 1 husband, Common Aramaic. TAD B3.8 R.24 והן יהוישמע תשנא לבעלה ענניה: should PN1 hate her husband PN2" https://cal.huc.edu/oneentry.php?lemma=b(l%20N&cits=all; IPA: CAL vocalisation bˁel, written the way the row writes segolates (רגל /reɡel/, אבן /ʔaben/)
     zh_jh: ["丈夫", "tʂã˦˦ fu"],  // English Wiktionary 丈夫: Nanjing pronunciation + Dialectal synonyms of 丈夫 'husband' (Nanjing: 丈夫, 當家的, 男的...) "(Nanjing) Nanjing Pinyin: zhānfu ... (numbered) zhan4 fu0 Sinological IPA /ʈ͡ʂã⁴⁴ fu/" https://en.wiktionary.org/wiki/%E4%B8%88%E5%A4%AB; IPA: Wiktionary Nanjing IPA /ʈ͡ʂã⁴⁴ fu/. zh_jh is pinned at Nanjing and uses ˦˦ for qusheng (镜子 tɕiŋ˦˦)
     ale: ["ugix̂", "uɣiχ"],  // fr.wiktionary 'ugix̂' (Aleut), example from Bergsland & Dirks, Aleut tales and narratives (Jochelson 1910) "ugix̂ — Mari, époux. 'Aman ugii ayagaan alugax̂ ...' — Le mari dit à sa femme ... (Exemple en dialecte oriental.)" https://fr.wiktionary.org/wiki/ugix̂; IPA: Row rules g = /ɣ/ (qignax̂ /qiɣnaχ), x̂ = /χ/
+    crk: ["ᓂᓈᐯᒼ", "ninaːpeːm"],  // itwêwina Plains Cree dictionary (ALTLab), entry ninâpêm, citing Wolvengrey 2001 Cree: Words and the Alberta Elders' Cree Dictionary "ninâpêm NDA-1 — my husband, my male lover (CW); my husband (AECD)" https://itwewina.altlab.app/search?q=husband; IPA: Standard Roman Orthography is phonemic (â/ê = long vowels); possessed form like the row's mother (ᓂᑳᐏᕀ /nikaːwij); syllabics follow the standard SRO-to-syllabics mapping
+    pal: ["𐭱𐭥𐭣", "ʃoːj"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR) "šōy [šwd | N ~] husband. English index: husband gādār, mērag, šōy." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription šōy; row style hōy hoːj
   },
 };

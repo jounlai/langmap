@@ -509,6 +509,46 @@ WORDS.sing = {
     myp: "plain",
     lep: "plain",
     pcd: "keh2n",
+    pnb: "gayati",
+    fra_jer: "keh2n",
+    h_vedic: "gayati",
+    dv: "plain",
+    gv: "plain",
+    cop: "plain",
+    ak: "plain",
+    alt: "yir",
+    evn: "plain",
+    grt: "plain",
+    kok: "gayati",
+    mrw: "plain",
+    rif: "plain",
+    eve: "plain",
+    tkl: "plain",
+    rhg: "gayati",
+    mwl: "keh2n",
+    pal: "plain",
+    egy: "plain",
+    emy: "plain",
+    yue_dg: "chang",
+    nan_qz: "chang",
+    zh_jiao: "chang",
+    hsn_hy: "chang",
+    zh_cq: "chang",
+    zh_hf: "chang",
+    zh_km: "chang",
+    zh_tj: "chang",
+    zh_kf: "chang",
+    yue_zs: "chang",
+    nan_hai: "chang",
+    cjy_lv: "chang",
+    gan_yc: "chang",
+    gan_ja: "chang",
+    it_dan: "keh2n",
+    el_kath: "plain",
+    ko_mid: "plain",
+    ko_em: "plain",
+    ja_chu: "plain",
+    zh_yuan: "chang",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -979,5 +1019,45 @@ WORDS.sing = {
     myp: ["xisaí", "ʔisaí"],  // Everett 1983, vocabulary appendix (VERBOS) and §verbs; also fr.wiktionary xisaí "cantar ... xi saí; text: xísa- "cantar" [+V] (fr.wikt: xisaí — Chanter.)"; IPA: row orthography rule x=ʔ; verb cited like row's eat xohoái
     lep: ["ᰋᰬᰵ", "tʰeŋ"],  // French Wiktionary, entry ᰋᰬᰵ (lepcha) "ᰋᰬᰵ \tʰeŋ\ (verbe) — Chanter." https://fr.wiktionary.org/wiki/ᰋᰬᰵ; IPA: source IPA
     pcd: ["canter", "kɑ̃te"],  // French Wiktionary, entry canter (picard) "canter (verbe) — Chanter." https://fr.wiktionary.org/wiki/canter; IPA: Picard orthography as used in row: an=ɑ̃ (langue→lɑ̃ɡ), infinitive -er=e (pié→pje)
+    pnb: ["گاݨا", "ɡaːɳaː"],  // en.wiktionary گانا (Punjabi), Etymology 2 verb "{{pa-verb|i|gur=ਗਾਣਾ|head=گاݨا}} # to sing; IPA /ɡäː.ɳäː/" https://en.wiktionary.org/wiki/گانا; IPA: Wiktionary IPA /ɡäː.ɳäː/, written as in the row (ɳ, aː)
+    fra_jer: ["chanter", "ʃɑ̃ˈte"],  // en.wiktionary chanter (Norman), via kaikki.org "chanter: (Jersey) to sing" https://en.wiktionary.org/wiki/chanter; IPA: regular orthography; the row writes mangi /mɑ̃ˈʒi/ with final stress
+    h_vedic: ["गायति", "ɡáːjɐti"],  // en.wiktionary गायति (Sanskrit); fr.wiktionary chanter, translations "{{sa-verb|tr=gā́yati|गै|1|P|present}} # to sing, recite, chant" https://en.wiktionary.org/wiki/गायति; IPA: accented transliteration gā́yati, written in the row style (पिबति píbɐti)
+    dv: ["ލަވަކިޔުން", "lavakijun"],  // en.wiktionary ލަވަކިޔުން (Dhivehi) "{{dv-verb}} # to sing; IPA /lavakijun/" https://en.wiktionary.org/wiki/ލަވަކިޔުން; IPA: Wiktionary IPA; verbal noun in -un as in the row (ކެއުން keun)
+    gv: ["kiaull", "kʲoːl"],  // en.wiktionary kiaull (Manx); sing, translations "kiaull verb: sing; IPA /kʲoːl/; translations: Manx: kiaull" https://en.wiktionary.org/wiki/kiaull; IPA: Wiktionary IPA
+    cop: ["ϩⲱⲥ", "hoːs"],  // en.wiktionary ϩⲱⲥ (Coptic), via kaikki.org "ϩⲱⲥ verb: to sing" https://en.wiktionary.org/wiki/ϩⲱⲥ; IPA: regular Coptic letter values as in the row (ϫⲱ tʃoː, ⲟⲩⲱⲙ uoːm: ⲱ = oː, ϩ = h)
+    ak: ["to dwom", "to dʑʷom"],  // en.wiktionary to dwom (Akan), via kaikki.org "to dwom verb: to sing" https://en.wiktionary.org/wiki/to_dwom; IPA: regular Akan orthography (dw = dʑʷ; the row writes ogya as odʑa)
+    alt: ["ырдаар", "ɯrˈdaːr"],  // en.wiktionary ырдаар (Southern Altai), via kaikki.org "ырдаар verb: to sing a song" IPA: regular Altai orthography; aorist citation with final stress as in the row (ичер iˈtʃer, келер keˈler)
+    evn: ["икэми", "ikəːmiː"],  // en.wiktionary икэми (Evenki), via kaikki.org "икэми verb: to sing; IPA /ikəːmiː/" IPA: Wiktionary IPA
+    grt: ["ring·a", "riŋʔa"],  // en.wiktionary ring·a (Garo), via kaikki.org "ring·a verb: to sing" https://en.wiktionary.org/wiki/ring·a; IPA: Garo orthography as in the row (raised dot = ʔ; the row has ringa riŋa 'drink' as a separate word)
+    kok: ["गावप", "ɡaːʋəp"],  // en.wiktionary गावप (Konkani), via kaikki.org "गावप verb: to sing; [ɡɑːʋəp]" https://en.wiktionary.org/wiki/गावप; IPA: Wiktionary transcription; same -प infinitive as the row's खावप kʰaːʋəp
+    mrw: ["sengal", "səŋal"],  // en.wiktionary sengal (Maranao); sing, translations "Maranao: {{t|mrw|sengal}}; sengal verb: to sing" https://en.wiktionary.org/wiki/sengal; IPA: regular Maranao orthography (e = ə, ng = ŋ); bare root as in the row (kan, minom)
+    rif: ["ⵖⴻⵏⵏⴻⵊ", "ɣənːəʒ"],  // WOLD (Kossmann, Tarifiyt Berber) 'to sing'; en.wiktionary Tarifit ɣennej "WOLD: ɣənnəž, segments ɣ ə nː ə ʒ, 'no evidence for borrowing'; Wiktionary: ɣennej [ʁɐn.nəʒ] 'to sing'" https://wold.clld.org/language/7; IPA: WOLD phonemic segments; Tifinagh per row (ⵖ ɣ, ⴻ ə, ⵊ ʒ)
+    eve: ["икэдэй", "ikəːdəj"],  // en.wiktionary Even икэдэй (икэ̄дэй) "икэ̄дэй, ikə̄dəj /i.kəː.dəj/ 'to sing'; cognate Evenki икэ̄мӣ"; IPA: Wiktionary IPA; row verb form -дэй as эмдэй
+    tkl: ["pehe / lagi", "pehe / laŋi"],  // en.wiktionary Tokelauan pehe and lagi "pehe /ˈpe.he/ 'to sing' (from PPn *pese); lagi [ˈla.ŋi] 'to sing'"; IPA: Wiktionary IPA, stress dropped per row (mātua maːtua)
+    rhg: ["gaá", "ɡaː"],  // en.wiktionary Rohingya gaá "gaá (verb) 'sing' (Hanifi 𐴒𐴝𐴦𐴀)"; IPA: row orthography aá = aː (saá saː)
+    mwl: ["cantar", "kɐ̃ˈtaɾ"],  // en.wiktionary sing translations: Mirandese cantar "Mirandese: {{t|mwl|cantar}}"; IPA: row orthography: pretonic nasal a = ɐ̃ (eilefante ɐjlɨˈfɐ̃tɨ), final r = ɾ (comer kuˈmeɾ)
+    pal: ["𐭮𐭫𐭥𐭲𐭭", "sruːdan"],  // English Wiktionary, Persian سرودن, etymology "From Middle Persian slwtn' (srūdan, “to sing, recite, play”)" https://en.wiktionary.org/wiki/سرودن; IPA: Transcription srūdan given by source; Book Pahlavi slwtn' rendered letter-by-letter (s l w t n, -tn = -dan as in row 𐭧𐭥𐭫𐭲𐭭 xwardan)
+    egy: ["𓎛𓎿𓋴𓏭𓀁", "hesi"],  // English Wiktionary, Egyptian ḥsj (verb), headword H-Hz-s-y-A2 "ḥsj, 3ae-inf. verb, 'to sing' (intransitive/transitive); modern Egyptological /hɛsi/, 'hesi'" https://en.wiktionary.org/wiki/ḥsj; IPA: Source's Egyptological pronunciation in row style (ḥ→h, j→i)
+    emy: ["kʼay", "kʼaj"],  // Boot, The Updated Preliminary Classic Maya–English Vocabulary (Mesoweb 2009) "k'ay- iv. to sing » K'AY > k'ay- ; k'ayam ag. singer » k'a-ya-ma (CHN T1L Lintel 1)" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Bare root like row weʼ/way; y=j, ʼ for glottal as in row kʼahkʼ
+    yue_dg: ["唱", "tʃʰœŋ˦˦˧"],  // MCPDict 漢語方言發音字典, point 東莞 (char table from 《东莞方言调查报告》) "東莞: 唱 tʃʰœŋ5"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    nan_qz: ["唱", "tsʰiũ˦˩"],  // MCPDict 漢語方言發音字典, point 泉州 (char table from 《泉州方言与文化》) "泉州: 唱 tsʰiũ5 ((白)*唱*歌)"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_jiao: ["唱", "tʃʰaŋ˦˨"],  // MCPDict 漢語方言發音字典, point 青島 (char table from 《青岛话音档》) "青島: 唱 tʃʰaŋ2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    hsn_hy: ["唱", "tɕʰian˧˨˦"],  // MCPDict 漢語方言發音字典, point 衡陽 (char table from 《湖南省志·第二十五卷·方言志·上册》《衡阳方言》) "衡陽: 唱 tɕʰian5"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_cq: ["唱", "tsʰɑŋ˨˩˧"],  // MCPDict 漢語方言發音字典, point 重慶 (char table from 《重庆方言志》《重庆市志》) "重慶: 唱 tsʰɑŋ5"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_hf: ["唱", "tʂʰɑ̃˥˩"],  // MCPDict 漢語方言發音字典, point 合肥 (char table from 母語者製表) "合肥: 唱 tʂʰɑ̃5"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_km: ["唱", "tʂʰᴀ̃˨˩˨"],  // MCPDict 漢語方言發音字典, point 昆明 (char table from 《现代汉语方言音库·昆明话音档》、复旦中华文明数据中心、语保工程) "昆明: 唱 tʂʰᴀ̃4"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_tj: ["唱", "tʂʰɑŋ˥˧"],  // MCPDict 漢語方言發音字典, point 天津 (char table from 《天津话音档》) "天津: 唱 tʂʰɑŋ5 (1)"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_kf: ["唱", "tʂʰaŋ˧˩˨"],  // MCPDict 漢語方言發音字典, point 開封 (char table from 《河南开封方言语音研究》) "開封: 唱 tʂʰaŋ5"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    yue_zs: ["唱", "tsʰœŋ˧˧"],  // MCPDict 漢語方言發音字典, point 中山 (char table from 自製、《珠江三角洲方言调查报告》、《澳门粤语音系的历史变迁及其成因》) "中山: 唱 tsʰœŋ3"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    nan_hai: ["唱", "sio˧˥"],  // MCPDict 漢語方言發音字典, point 海口 (char table from 《海口话音档》) "海口: 唱 sio5 (白)"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_lv: ["唱", "tsʰɔ˥˨"],  // MCPDict 漢語方言發音字典, point 離石 (char table from 《离石方言音系》) "離石: 唱 tsʰɔ5"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    gan_yc: ["唱", "tʃʰoŋ˧˧"],  // MCPDict 漢語方言發音字典, point 宜春 (char table from 《宜春话字表》) "宜春: 唱 tʃʰoŋ2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    gan_ja: ["唱", "tsʰɔŋ˩˩"],  // MCPDict 漢語方言發音字典, point 吉安 (char table from 《客赣方言比较研究》) "吉安: 唱 tsʰɔŋ2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    it_dan: ["cantare", "kanˈtare"],  // Enciclopedia Dantesca (Treccani), s.v. cantare "cantare (intr.): 'modulare armonicamente la voce secondo un motivo o un tema musicale'; Pg II 47 'cantavan tutti insieme ad una voce'" https://www.treccani.it/enciclopedia/cantare_(Enciclopedia-Dantesca)/; IPA: Regular Italian orthography, infinitive as in this row (volare /voˈlare/, mangiare /manˈdʒare/)
+    el_kath: ["ᾄδω", "ˈaðo"],  // Βικιλεξικό (el.wiktionary), s.v. άδω (Babiniotis 2002) "άδω: μονοτονικό του ᾄδω (αρχαία και καθαρεύουσα), συνηρημένος αττικός τύπος του ἀείδω; μεταφράσεις → τραγουδώ" https://el.wiktionary.org/wiki/άδω; IPA: Modern Greek reading of the polytonic spelling as used by this row (ἀκούω /aˈkuo/): ᾄ = /a/, δ = /ð/
+    ko_mid: ["놀애ᄒᆞ다", "nolɦajhʌta"],  // 우리말어휘역사사전 (NIKL), 노래하다 "'노래하다'는 15세기부터 '놀애ᄒᆞ다'와 '눌애ᄒᆞ다'로 나타난다; '오ᄂᆞᆳ나래 도로 슬픈 놀애ᄒᆞ노라' ≪1481 두시언해 23:17ㄴ≫ (今日復悲歌)" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2514; IPA: Row conventions: ㅇ after ㄹ = ɦ (·울에 /ulɦəj/), ㆍ = ʌ, ᄒᆞ다 = hʌta (ᄀᆞᄃᆞᆨᄒᆞ다 /kʌtʌkʰʌta/); source gives no tone marks, left undotted like other undotted row cells
+    ko_em: ["노래ᄒᆞ다", "noɾɛhʌda"],  // 우리말어휘역사사전 (NIKL), 노래하다 "18세기 노래ᄒᆞ-: '내 널로 ᄒᆞ야금 노래ᄒᆞ라 ᄒᆞ되' ≪1736 여사서언해 4:37ㄱ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2514; IPA: Row conventions: 모래 /moɾɛ/ (ㅐ = ɛ, intervocalic ㄹ = ɾ), ᄒᆞ = hʌ, voiced -da (ᄎᆞ다 /tɕʰʌda/)
+    ja_chu: ["歌ふ", "utaɸu"],  // 普及版 字通 (kotobank), 歌 — 古辞書の訓 (類聚名義抄) "〔名義抄〕歌 ウタ・ウタフ・ウタウタフ／倭歌 ヤマトウタ" https://kotobank.jp/word/歌; IPA: Kana ウタフ with the Middle Japanese ハ-row value ɸ as in this row (食ふ /kuɸu/)
+    zh_yuan: ["唱", "tʂʰiaŋ"],  // MCPDict, 中原音韻 column (韻典網 / 小學堂 / nk2028 zhongyuan-data) "中原音韻 唱: tʃʰiaŋ4 / tʂʰiaŋ4 / tʂʰjaŋ4 … (去聲)" https://github.com/osfans/MCPDict; IPA: Second reconstruction column, the one this row uses throughout (水 ʂui, 火 xuɔ, 母 mu); row writes no tones
   }
 };

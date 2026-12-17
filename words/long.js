@@ -596,6 +596,21 @@ WORDS.long = {
     slr: "urin",
     tyz: "plain",
     blc: "plain",
+    min: "plain",
+    frr: "dlongh",
+    ptrk: "urin",
+    sux: "arak",
+    rif: "plain",
+    arc: "arak",
+    chk: "plain",
+    qwc: "plain",
+    pal: "dlhgh",
+    ko_hg: "kil",
+    ko_em: "kil",
+    ko_mid: "kil",
+    vi_mid: "plain",
+    vi_nom: "plain",
+    el_kath: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1166,5 +1181,20 @@ WORDS.long = {
     slr: ["uzın", "uzɨn"],  // English Wiktionary (kaikki.org Salar dump), 'uzın' "uzın /uzɨn/ (Hualong, Xunhua) — long (physical); from Proto-Turkic *uŕïn" https://en.wiktionary.org/wiki/uzın; IPA: Wiktionary IPA
     tyz: ["cẳng", "kaŋ˨˩˧"],  // English Wiktionary (kaikki.org Tày dump), 'cẳng' "cẳng [kaŋ˨˩˧] (Thạch An – Tràng Định) — adj. long" https://en.wiktionary.org/wiki/cẳng; IPA: Wiktionary IPA
     blc: ["tsakw", "tsakʷ"],  // English Wiktionary (kaikki.org Nuxalk dump), 'tsakw' "tsakw /t͡sakʷ/ — adj. long" https://en.wiktionary.org/wiki/tsakw; IPA: Wiktionary IPA (bare affricate per row convention)
+    min: ["panjang", "pandʒaŋ"],  // ABVD Minangkabau (172) 'long' + min.wiktionary panjang (Betawi entry glossed as Minangkabau panjang, with a Minangkabau audio file) "ABVD long: panjaŋ; min.wiktionary panjang: {{-adj-|bew}} # {{l|min|panjang}} {{-lafal-|min}}" https://min.wiktionary.org/wiki/panjang; IPA: ABVD panjaŋ; j = dʒ by regular spelling
+    frr: ["lung", "lʊŋ"],  // English Wiktionary North Frisian entry lung (kaikki.org extract) "lung (adj), tagged Föhr-Amrum, Mooring: long. From Old Frisian long" https://en.wiktionary.org/wiki/lung; IPA: IPA read from the Mooring spelling, following the row's own readings: u is /ʊ/ as in sukerwate /ˈsʊkərvatə/ and kultuur, and ng is /ŋ/. No stress mark on a monosyllable.
+    ptrk: ["*uŕïn", "uŕɯn"],  // English Wiktionary Azerbaijani uzun, etymology: from Proto-Turkic *uŕïn 'long' (ref. Starostin–Dybo–Mudrak *uŕɨ-n); also mentioned as *urᶻïn 'long' in Reconstruction:Proto-Turkic/urᶻak "From Proto-Turkic *urᶻa- ("to be taller; to be longer") + *-k. Akin to Proto-Turkic *urᶻïn ("long"), Proto-Mongolic *ur-tu ("long")" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/ur%E1%B6%BBak; IPA: Row convention: rᶻ becomes ŕ (row *kï̄rᶻ /kɯːŕ/) and ï becomes ɯ [verifier: *urᶻïn has no page of its own and only appears as a 'perhaps cognate' mention. The Azerbaijani uzun etymology cites *uŕïn 'long' with a published reference. The]
+    sux: ["𒁍", "ɡid"],  // English Wiktionary Sumerian entry 𒁍 (kaikki.org Sumerian extract) "𒁍 (verb): to be long — gid₂" https://en.wiktionary.org/wiki/%F0%92%81%8D; IPA: Reading gid₂ with the index dropped. Sumerian adjectives are stative verbs, as in the row's good = 𒄭 /duɡ/.
+    rif: ["ⴰⵣⴻⵢⵔⴰⵔ", "ɛzə̝jɾa"],  // English Wiktionary Tarifit entry azeyrar (kaikki.org Tarifit extract) "azeyrar (adj): long; tall; [ɛ.zə̝j.ɾa]; inherited from Proto-Berber" https://en.wiktionary.org/wiki/azeyrar; IPA: Source phonetic IPA without dots (the final r is vocalised, as the source shows). Tifinagh written letter for letter.
+    arc: ["אֲרִיכָא", "ʔariːxaː"],  // English Wiktionary Aramaic entry אריכא (kaikki.org Aramaic extract) "אֲרִיכָא • (ʾărīḵā) m (feminine אֲרִיכְתָּא): long; [ʔă.riː.xɑː]" https://en.wiktionary.org/wiki/%D7%90%D7%A8%D7%99%D7%9B%D7%90; IPA: Source phonetic IPA in the row's style: vowel length marked, spirant k written x, aː as in row rabbaː. The hataf vowel ă is shown as plain a. Pointed headword taken from the source.
+    chk: ["taman", "taman"],  // English Wiktionary Chuukese entry taman (kaikki.org Chuukese extract) "taman (adj): long; (noun) length" https://en.wiktionary.org/wiki/taman; IPA: Regular orthography with no special letters, read letter for letter (row pasiken /pasiken/)
+    qwc: ["suni", "suni"],  // González Holguín 1608 ""Larga cosa. Suni"; "Grande de largo, y angosto. Suni"; "Dia largo. Suni punchau, o hatun"" https://archive.org/details/vocabulariodelal01gonz; IPA: Regular row orthography (no stress mark, as in allin)
+    pal: ["𐭣𐭢𐭫", "daɡr"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) ""dagr [ALYK < A √ryk; dgl | M dgr > dur, N dēr] long." (also "drāz [dlc | N dirāz] long.")" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; phonetic spelling dgl in row letters (L for r as in 𐭬𐭠𐭲𐭫)
+    ko_hg: ["질다", "tɕilda"],  // 우리말샘, 뜻풀이 search '길다의 방언' "질다 「005」 ‘길다’의 방언 (강원, 경기, 경상, 전라, 제주, 충청, 함경, 중국 길림성, 중국 흑룡강성)." https://opendict.korean.go.kr/search/searchResult?query=%EA%B8%B8%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Same form as the ko_bus/ko_jl/ko_yb sibling cells 질다 tɕilda
+    ko_em: ["길다", "kilda"],  // 우리말어휘역사사전, entry 길다 (etymNo 3959) "하ᄂᆞᆯ히 길고 바다히 너ᄅᆞ니 … ≪1617 동국신속삼강행실도 신속열녀도 1:92ㄴ≫ 天長海闊; 아름다온 볘 길고 크리로다. ≪1756 어제훈서언해 4ㄴ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=3959&searchWord=%ea%b8%b8%eb%8b%a4; IPA: Row style for -다 verbs after l (오다 oda; cf. ko 길다 kilda): kilda
+    ko_mid: [":길·다", "kilta"],  // en.wiktionary 길다 (etymology) + 우리말어휘역사사전 길다 "Wiktionary: {{ko-etym-native|ss|길〯다〮|kǐl-tá}}; 우리말어휘역사사전: 제 모미 夜叉ㅣ ᄃᆞ외야 모미 길오 … ≪1447 석보상절 6:32ㄴ-33ㄱ≫; 눈서비 놉고 길며 ≪1447 석보상절 19:7ㄴ≫" https://en.wiktionary.org/wiki/길다; IPA: Yale kǐl-tá (rising = ':', high = '·', as in the row's :됴·타) in the row's notation, with unvoiced t (먹·다 məkta)
+    vi_mid: ["dài", "ðaːj˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "DÀI : Dài. Áo dài ; Áo dài," https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: de Rhodes d = ð (dĕơi ðəːj˧), ai = aːj (tai taːj˧), huyền tone ˨˩
+    vi_nom: ["曳", "zaːj˨˩"],  // en.wiktionary dài (Vietnamese) "{{vi-adj|[[曳]], [[曵]], [[𨱽]], [[𨱾]]}} # long (having much distance in space from one end to the other)" https://en.wiktionary.org/wiki/dài; IPA: Mirrors the vi row's long cell dài zaːj˨˩. Nôm form listed first (BMP, no font issue). 𨱾 is the alternative
+    el_kath: ["μακρός", "maˈkros"],  // en.wiktionary μακρός (Ancient Greek, grc-IPA incl. modern reading) "{{grc-IPA|μᾰκρός}} # long # tall; deep # far; distant" https://en.wiktionary.org/wiki/μακρός; IPA: Modern reading of the spelling, the rule the row uses (μικρός miˈkros, ψυχρός psiˈxros). Masculine lemma like the row's adjectives
   }
 };

@@ -317,6 +317,7 @@ WORDS.economy = {
     wuu_sz: "order_people",
     nxq: "order_people",
     kbp: "plain",
+    ar_tn: "moderation",
   },
   family2: {
     cs: "master",
@@ -338,6 +339,7 @@ WORDS.economy = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        ar_tn: "loan",
         kbp: "plain",
         nxq: "loan",
         wuu_sz: "loan",
@@ -604,6 +606,7 @@ WORDS.economy = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        ar_tn: "qtisad",
         kbp: "plain",
         nxq: "keizai",
         wuu_sz: "keizai",
@@ -1119,5 +1122,6 @@ WORDS.economy = {
     wuu_sz: ["经济", "tɕin˦˦ tsi"],  // English Wiktionary, 經濟, Pronunciation: Wu (Northern: Suzhou) "( Northern : Suzhou ) Wugniu : 1 cin-tsi 5 MiniDict : cin 平 tsi 去 Sinological IPA ( Suzhou ) : /t͡ɕin⁴⁴ t͡si/" https://en.wiktionary.org/wiki/經濟; IPA: Wiktionary Suzhou Sinological IPA, tie bars dropped to match the row; the second syllable has no tone in the source (sandhi), so it is left toneless
     nxq: ["jizil", "ci˧tɕi˥"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "jizil ci³³tɕi⁵⁵ COM 名 n 经济 economics" https://www.webonary.work/naxi/?s=%E7%BB%8F%E6%B5%8E&search=Search; IPA: dictionary IPA ci³³tɕi⁵⁵ (loan from Chinese 经济)
     kbp: ["tɔsʋʋ", "tɔsʊː"],  // Dictionnaire kabiye (SIL Togo, Webonary) "tɔsʋʋ₁ tɔsɩŋ 1 • produit conservé pour la semence ... 2 • économie n.f. ; épargne n.f. ... Ɖɔ-tɔsʋʋ huwaa. Notre économie s'est développée." https://www.webonary.work/kabiye/?s=%C3%A9conomie&search=Search; IPA: row rule ʋ = ʊ, double vowel = long
+    ar_tn: ["إقتصاد", "ʔiqtisˤaːd"],  // Derja Ninja (Tunisian Arabic dictionary), search 'economy' "economy — إقْتِصَادْ 2i9tisad: 'The country's economy is in its worst period' إقتصاد البلاد في أخياب فتراتو" https://derja.ninja/search?search=economy&script=english; IPA: Vowelled spelling plus transliteration 2i9tisad: 2 = ʔ, 9 = q (the row keeps q, as in qahwa), ص = sˤ
   }
 };

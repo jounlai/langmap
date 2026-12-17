@@ -856,6 +856,10 @@ WORDS.east = {
     xlu: "plain",
     bzg: "plain",
     pi: "front",
+    gsw: "dawn",
+    crk: "dawn",
+    pal: "rising",
+    ko_mid: "dong",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1652,5 +1656,9 @@ WORDS.east = {
     xlu: ["kistami-", "ˈkistami"],  // eDiAna lemma 2410 HLuw. /kistam(i)-/ (ORIENS)ki-sà-ta-mi- "Hieroglyphic Luwian /kistam(i)-/, (ORIENS)ki-sà-ta-mi- 'east' ... elucidated by way of the bilingual inscription KARATEPE 1, where it translates Phoenician b-mṣʾ šmš 'in the rising of the sun'" https://www.ediana.gwi.uni-muenchen.de/dictionary.php?lemma=2410; IPA: eDiAna's phonemic form /kistam(i)-/ with initial stress, as elsewhere in the row. eDiAna says the sibilant may have been [ʃ]. The row writes every sibilant as s.
     bzg: ["bajan", "bajan"],  // Happart, Favorlang Vocabulary (1650), in Campbell 1896 (archive.org cu31924026424675) "bajan, the east. ... bayan, the east. ... bar-bayan, the east wind" https://archive.org/details/cu31924026424675; IPA: Row convention: Dutch j = /j/ (ijo /ijo/). The variant spelling bayan gives the same /bajan/.
     pi: ["पुरत्थिम", "puratːʰima"],  // PTS Pali-English Dictionary (DSAL), s.v. Puratthima "Puratthima (adj.) [fr. *pura ...] eastern D i.153; S i.144; J i.71 (˚âbhimukha: Gotama facing E. under the Bo tree)" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=puratthima; IPA: Regular Pali transliteration; geminate aspirate written tːʰ as in the row (अट्ठि aʈːʰi)
+    gsw: ["Oschte", "ˈɔʃtə"],  // en.wiktionary translations of 'east' (Alemannic German: Oschte m, Oschta); kaikki Alemannic 'Oschta' "Alemannic German: Oschte m, Oschta — east" https://en.wiktionary.org/wiki/east; IPA: Swiss German orthography: o=/ɔ/, sch=/ʃ/, final e=/ə/ (row Mueter /ˈmuə̯tər)
+    crk: ["ᐚᐸᓄᕽ", "waːpanohk"],  // itwêwina Plains Cree Dictionary (CW 2001) "wâpanohk — Connecting word … east, in the east, to the east [CW]" https://itwewina.altlab.app/search?q=wapanohk; IPA: SRO rule; identical to the existing cr east cell ᐚᐸᓄᕽ /waːpanohk
+    pal: ["𐭧𐭥𐭫𐭠𐭮𐭠𐭭", "xwaraːsaːn"],  // en.wiktionary خراسان (Ottoman Turkish/Persian etymology) "ultimately from Middle Persian hwlʾsʾn' (xwarāsān, literally 'sunrise; east')" https://en.wiktionary.org/wiki/خراسان; IPA: Transcription xwarāsān; spelled h-w-l-ʾ-s-ʾ-n in Inscriptional Pahlavi following the transliteration, as the row writes sun 𐭧𐭥𐭫𐭱𐭩𐭲 xwarʃeːd
+    ko_mid: ["도ᇰ녁", "toŋnjək"],  // 우리말어휘역사사전 (NIKL), 동녘 "15세기 東녁, 도ᇰ녁: '도ᇰ녀그로 흐르ᄂᆞᆫ 므레 ᄀᆞ라' ≪1497 신선태을자금단 14ㄱ≫ (東流水); 도ᇰ녁은 한자어 '東'을 한글로 표기한 '도ᇰ'과 '녘'의 결합" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=5404; IPA: Regular hangul values used by this row: ㆁ = ŋ, ㅕ = jə; matches Early Modern Korean row 동녁 /toŋnjək/
   },
 };

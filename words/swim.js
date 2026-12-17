@@ -477,6 +477,28 @@ WORDS.swim = {
     slr: "plain",
     uby: "plain",
     iu: "plain",
+    hsn: "plain",
+    gan: "plain",
+    cnp: "you",
+    pnb: "tarati",
+    h_vedic: "plain",
+    szl: "plavati",
+    wls: "kau",
+    fud: "kau",
+    jup: "plain",
+    mdr: "plain",
+    ltg: "plain",
+    ext: "sneh",
+    chk: "plain",
+    pal: "sneh",
+    qwc: "plain",
+    h_tagalog: "naguy",
+    ko_hg: "plain",
+    ko_jl: "plain",
+    ar_gulf: "plain",
+  },
+  family2: {
+    hsn: "you",
   },
   routes: {
     swimman: {"color":"#2563eb","emoji":"🛶","en":"Proto-Germanic *swimmaną (swim, schwimmen, simma)","ja":"ゲルマン祖語 *swimmaną (swim, schwimmen, simma)","ko":"게르만 조어 *swimmaną (swim, schwimmen, simma)","zh":"原始日耳曼语 *swimmaną (swim, schwimmen, simma)","yue":"原始日耳曼語 *swimmaną (swim, schwimmen, simma)","vi":"tiếng German nguyên thủy *swimmaną (swim, schwimmen, simma)","th":"ภาษาเจอร์แมนิกดั้งเดิม *swimmaną (swim, schwimmen, simma)","id":"Proto-Jermanik *swimmaną (swim, schwimmen, simma)","hi":"आदि-जर्मनिक *swimmaną (swim, schwimmen, simma)","de":"urgermanisch *swimmaną (swim, schwimmen, simma)","fr":"le proto-germanique *swimmaną (swim, schwimmen, simma)","it":"il protogermanico *swimmaną (swim, schwimmen, simma)","es":"el protogermánico *swimmaną (swim, schwimmen, simma)","pt":"o protogermânico *swimmaną (swim, schwimmen, simma)","ru":"прагерманское *swimmaną (swim, schwimmen, simma)","uk":"прагерманське *swimmaną (swim, schwimmen, simma)","ar":"الجرمانية الأم *swimmaną (swim، schwimmen، simma)","he":"הפרוטו-גרמאנית *swimmaną (swim, schwimmen, simma)","sw":"Kijerumani asilia *swimmaną (swim, schwimmen, simma)"},
@@ -915,5 +937,24 @@ WORDS.swim = {
     slr: ["çömgüsi", "tɕømɣysi"],  // English Wiktionary, Salar lemma çömgüsi "çömgüsi verb — to swim; /t͡ɕøm(ɣysi)/, /t͡ɕom(ɣysi)/" https://en.wiktionary.org/wiki/%C3%A7%C3%B6mg%C3%BCsi; IPA: Wiktionary IPA; -güsi verbal form as row eat yiğüsi /jiɣysi
     uby: ["dźaśa", "dʑaɕa"],  // English Wiktionary, Ubykh lemma ӡьаҫа (dźaśa) "ӡьаҫа (dźaśa) verb — to swim; [dʑaɕa]" https://en.wiktionary.org/wiki/%D3%A1%D1%8C%D0%B0%D2%AB%D0%B0; IPA: Wiktionary IPA; surface in row's Latin transliteration (snow źʷadzə)
     iu: ["ᐳᐃᔾᔪᕋᖅ-", "puijːuʁaq"],  // English Wiktionary, Inuktitut lemma ᐳᐃᔾᔪᕋᖅᑐᖅ (puijjuraqtuq) "ᐳᐃᔾᔪᕋᖅᑐᖅ (Latin puijjuraqtuq) verb — to swim" https://en.wiktionary.org/wiki/%E1%90%B3%E1%90%83%E1%94%BE%E1%94%AA%E1%95%8B%E1%96%85%E1%91%90%E1%96%85; IPA: regular syllabics/Latin orthography; stem with hyphen and r=ʁ as row (eat ᓂᕆ- /niʁi, drink ᐃᒥᖅ- /imiq)
+    hsn: ["玩水 / 游泳", "uan˩˧ ɕyei˦˩ / iəu˩˧ yn˦˥"],  // en.wiktionary Module:dialect_synonyms/zh/游泳 (Changsha) + en.wiktionary 玩水 and 游泳 zh-pron "["Changsha"] = { "玩水", "洗冷水澡", "游泳" }; 玩水 Xiang (Changsha) uan2 xyei3 /u̯an¹³ ɕy̯e̞i̯⁴¹/; 游泳 Changsha iou2 yn4 /i̯əu̯¹³ yn⁴⁵/" https://en.wiktionary.org/wiki/玩水; IPA: Wiktionary Changsha IPA for both words; 水 ɕyei˦˩ matches the row's water cell
+    gan: ["玩水", "uan˧˥ sui˨˩˧"],  // en.wiktionary Module:dialect_synonyms/zh/游泳 (Nanchang) + en.wiktionary 玩水 zh-pron "["Nanchang"] = { "玩水", "泅水" }; 玩水 Gan (Nanchang) Wiktionary: uan4 sui3, Sinological IPA /uan³⁵ sui²¹³/" https://en.wiktionary.org/wiki/玩水; IPA: Wiktionary Nanchang IPA; 水 sui˨˩˧ matches the row
+    cnp: ["游水", "jɐu˨˩ ʃui˧˧"],  // en.wiktionary Module:dialect_synonyms/zh/游泳 (Nanning-P) + MCPDict 南寧亭子平話單字讀音表 "["Nanning-P"] = { "游水" }; MCPDict 亭子: 游 jɐu21 jau4 '游泳，上游'; 水 ʃui33 sui2" https://github.com/osfans/MCPDict; IPA: MCPDict Tingzi Pinghua readings; 水 ʃui˧˧ matches the row's water cell
+    pnb: ["ترنا", "təɾnaː"],  // en.wiktionary ਤਰਨਾ (Punjabi), Shahmukhi form ترنا, via kaikki.org "ਤਰਨਾ tarnā, Shahmukhi ترنا, verb 'to swim, float; to swim (across)'" https://en.wiktionary.org/wiki/ਤਰਨਾ; IPA: Regular Gurmukhi spelling ਤ-ਰ-ਨਾ (t̪, ɾ, n, aː with inherent ə), in the row's style (پنیر pəniːɾ)
+    h_vedic: ["प्लवते", "plɐ́ʋɐteː"],  // Monier-Williams (Cologne) s.v. plu "plu cl. 1. Ā. plavate (rarely P. -ti ...), to float, swim, RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=plu; IPA: MW form plavate (RV). The root accent plávate is taken from the class-1 pattern (Whitney Roots), because MW prints no accent. Row style: ʋ, eː (म्रियते mrijɐ́teː)
+    szl: ["płynōńć", "ˈpwɪnoɲtɕ"],  // en.wiktionary płynōńć (Silesian), via kaikki.org Silesian dump "płynōńć verb /ˈpwɪ.noɲt͡ɕ/ 'to swim; to sail; to flow'" https://en.wiktionary.org/wiki/płynōńć; IPA: Wiktionary IPA, with the tie bar dropped as in the row's pić /pitɕ
+    wls: ["kakau", "kakau"],  // POLLEX-Online, East Uvean reflex (Rensch) "PN.KA-KAU.1 | Kakau | Swim / Nager | (Rch)" https://pollex.org.nz/language/east-uvea/; IPA: regular orthography
+    fud: ["kakau", "kakau"],  // POLLEX-Online, East Futunan reflex (Moyse-Faurie) "PN.KA-KAU.1 | Kakau | Swim | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography
+    jup: ["jʼɔmham", "ɟʼɔmham"],  // WOLD (Epps, Hup) via Lexibank wold "Hup | to swim | j’ɔmham- | segments ɟ’ ɔ m + h a m" https://wold.clld.org/; IPA: WOLD segments; verb stem without hyphen as row eat wæd
+    mdr: ["ummorong", "umːoroŋ"],  // English Wiktionary ummorong (Mandar), citing Sagitta's Kamus Mandar p.25 "ummorong /umːoroŋ/ — to swim" https://en.wiktionary.org/wiki/ummorong; IPA: Wiktionary IPA; matches row ummande /umːande
+    ltg: ["maut", "mautʲ"],  // English Wiktionary maut (Latgalian), citing Bukšs 1973 p.374 and Andronov 2008 p.164 "{{ltg-IPA|maût'}} — (intransitive) to swim" https://en.wiktionary.org/wiki/maut; IPA: ltg-IPA template gives a soft final t'; same as row dzert /dzʲærtʲ
+    ext: ["nadal", "naˈdal"],  // English Wiktionary nadal (Extremaduran) "nadal /naˈdal/ — to swim (from Latin natāre)" https://en.wiktionary.org/wiki/nadal; IPA: Wiktionary IPA; row infinitive style comel /koˈmel
+    chk: ["tukken", "tukːen"],  // ABVD Chuukese wordlist (Goodenough and Sugita 1980, 1990; Bender et al. 2003), 'to swim' "tuken — to swim" https://en.wiktionary.org/wiki/tuken; IPA: regular Chuukese orthography, plain letters only [verifier: The Wiktionary page tuken has no reference and no pronunciation. The ABVD Chuukese wordlist (Goodenough & Sugita) gives 'to swim' = tukken with a double k. The ]
+    pal: ["𐭱𐭭𐭠𐭰𐭩𐭲𐭭", "ʃnaːziːdan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "šnāzīdan, šnāz- [šnʾc-ytn' | M šnʾz-, (N šināw-)] swim. … English index: swim šnāzīdan" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription šnāzīdan; spelling šnʾcytn (c = z) as row drink 𐭧𐭥𐭠𐭫𐭩𐭲𐭭 xwaːriːdan writes -ytn
+    qwc: ["waytʼay", "wajtʼaj"],  // González Holguín 1608, archive.org vocabulariodelal01gonz "Huayttani. Nadar … Huayttaycamayok. El diestro nadador … (Spanish part) Nadar. Huayttani" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín hu = w, tt = ejective tʼ (row watʼa /watʼa/), infinitive -y = j as row mikhuy /mikʰuj/
+    h_tagalog: ["ᜎᜅᜓᜌ᜔", "laˈŋoj"],  // Noceda & Sanlucar 1754; stress from Wiktionary langóy "Langoy. pc. Nadar, Vm. Por donde An. … (Spanish part) Nadar in genere Langoy. pc." https://archive.org/details/vocabulariodelal00noce; IPA: Wiktionary tl-pr langóy = /laˈŋoj/; bare root as row kain
+    ko_hg: ["셈치다", "semtɕʰida"],  // 우리말샘 (opendict.korean.go.kr), 지역어(방언) entry 셈-치다 "셈-치다 「001」 「동사」 「방언」 ‘헤엄치다’의 방언(함남)." https://opendict.korean.go.kr/search/searchResult?query=셈치다; IPA: Regular hangul reading in row style (ㅔ=e as in row 세 /se/; ㅊ=tɕʰ; -다 /da/ after vowel as row 마시다 /maɕida/)
+    ko_jl: ["시엄치다", "ɕiəmtɕʰida"],  // 우리말샘, 지역어(방언) entry 시엄-치다 "시엄-치다 「001」 ‘헤엄치다’의 방언 (전남)." https://opendict.korean.go.kr/search/searchResult?query=헤엄치다의 방언&dicType=3; IPA: Regular hangul reading; row ko_jl writes ㅓ as ə (별 /pjəl/, 섬 /səːm/); 시 /ɕi/
+    ar_gulf: ["تسبح", "təsəbbəħ"],  // English Wiktionary, Gulf Arabic تسبّح (kaikki.org Gulf Arabic dump) "تسبح verb (تسبّح, form V, tasabbaḥ, non-past يتسبّح) /tə.səbːəħ/ — to swim, to bathe, to take a shower." https://en.wiktionary.org/wiki/تسبح; IPA: Source IPA /tə.səbːəħ/ (geminate written double as row أم /ʔumm/); past-stem citation as row نام /naːm/. Note polysemy swim/bathe
   }
 };

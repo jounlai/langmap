@@ -415,6 +415,8 @@ WORDS.octopus = {
     kaw: "kurita",
     en_em: "many",
     ik: "plain",
+    ko_hg: "unknown",
+    ko_yb: "unknown",
   },
   routes: {
     eight: {"color":"#2563eb","emoji":"8️⃣","en":"eight feet","ja":"8本の足","ko":"여덟 발","zh":"八条腿","yue":"八隻腳","vi":"tám chân","th":"แปดเท้า","id":"delapan kaki","hi":"आठ पैर","de":"acht Füße","fr":"huit pieds","it":"otto piedi","es":"ocho pies","pt":"oito pés","ru":"восемь ног","uk":"вісім ніг","ar":"ثماني أقدام","he":"שמונה רגליים","sw":"miguu minane"},
@@ -781,5 +783,7 @@ WORDS.octopus = {
     kaw: ["ꦒꦸꦫꦶꦠ", "ɡurita"],  // Zoetmulder, Old Javanese–English Dictionary (1982), p. 560:9, via SEAlang OJED "gurita 560:9 a kind of polyp" http://sealang.net/ojed/; IPA: Regular Old Javanese romanization as the row uses it (warih, agni); 'polyp' is the older English word for an octopus, and the word is gurita 'octopus' in modern Javanese and Malay
     en_em: ["polypus", "ˈpɔlɪpəs"],  // Wiktionary 'polypus' (English): obsolete sense 'tentacled cephalopod, such as an octopus', defdate 16th–19th c. "(obsolete) A tentacled cephalopod, such as an octopus, squid, or cuttlefish. [defdate 16th–19th c.]" https://en.wiktionary.org/wiki/polypus; IPA: row-regular Early Modern English vowels (dogge /dɔɡ/, sunne /sʊn/); matches Classical French row polype [verifier: Sense and date confirmed. Unstressed -us is reduced to ə, following the row's reduction pattern (cotton ˈkɔtən, freedome ˈfriːdəm, hundred ˈhʊndrəd), so ʊs beco]
     ik: ["nipitchaq", "nipitːʃaq"],  // North Slope Borough Dept. of Wildlife Management, 'Marine invertebrates' list with Iñupiaq names "Octopus — Iñupiaq Name: Nipitchaq" https://www.north-slope.org/departments/wildlife-management/other-topics-of-interest/common-invertebrates-on-the-north-slope/marine-invertebrates/; IPA: Regular orthography as the row uses it (tch = tːʃ as in nigatchiaq /niɣatːʃiaq)
+    ko_hg: ["문에", "mune"],  // 우리말샘, 문어「001」 지역어(방언) list "문어 지역어(방언): 문애 (강원, 경남), 무니 (경남), 문에 (경상, 전남, 평안, 함경, 중국 길림성, 중국 요령성) … 문뇌 (함남)" https://opendict.korean.go.kr/dictionary/view?sense_no=157306; IPA: Hangul read regularly. 문에 is marked 함경. The source also gives 함남 문뇌
+    ko_yb: ["문에", "mune"],  // 우리말샘, 문어「001」 지역어(방언) list "문에 (경상, 전남, 평안, 함경, 중국 길림성, 중국 요령성)" https://opendict.korean.go.kr/dictionary/view?sense_no=157306; IPA: Hangul read regularly. Marked 중국 길림성 (Jilin, where Yanbian is)
   },
 };

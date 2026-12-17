@@ -576,6 +576,24 @@ WORDS.wing = {
     zdj: "plain",
     mzn: "bal",
     esu: "plain",
+    gan: "yi",
+    hsn: "yi",
+    mnp: "yi",
+    cpx: "yi",
+    min: "sayap",
+    hbo: "kanap",
+    mrq: "plain",
+    rif: "plain",
+    sux: "kanap",
+    rhg: "paksa",
+    h_tagalog: "pakpak",
+    pal: "plain",
+    ko_bus: "plain",
+    ko_jl: "plain",
+    ko_hg: "plain",
+    ko_em: "plain",
+    vi_mid: "kenh",
+    ja_kanbun: "yi",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1122,5 +1140,23 @@ WORDS.wing = {
     zdj: ["piho", "piho"],  // fr.wiktionary piho (shingazidja), pl. mapviho, from Proto-Bantu *-piko "piho (pl. mapviho) — Aile. Du proto-bantou *-piko 'aile'." https://fr.wiktionary.org/wiki/piho; IPA: Regular row orthography (surface = IPA)
     mzn: ["بال", "bɒːl"],  // en.wiktionary بال (Mazanderani), romanized bâl, from Middle Persian bālag 'wing' (kaikki extract) "بال (bâl) noun — hand; wing. From Middle Persian b’lk’ (bālag, “wing”)." https://en.wiktionary.org/wiki/بال; IPA: Romanization â→ɒː as in row (دار /dɒːɾ)
     esu: ["yaquq", "jaquq"],  // fr.wiktionary yaquq (yupik central), base yaqur-, derived yaqulek 'bird' "yaquq (base : yaqur-) — Aile (d’animal). Prononciation (bas Kuskokwim) ja.qʊq" https://fr.wiktionary.org/wiki/yaquq; IPA: Source phonetic form, written with row vowel u (nasquq /nasquq)
+    gan: ["翼膀", "iɛt˨ paŋ"],  // en.wiktionary Module:dialect_synonyms/zh/翅膀 (Nanchang) + en.wiktionary 翼膀 zh-pron "["Nanchang"] = { "翼膀", "翅膀" }; 翼膀 Gan (Nanchang) Wiktionary: iet7 bang, Sinological IPA /iɛt̚² paŋ¹/" https://en.wiktionary.org/wiki/翼膀; IPA: Wiktionary Nanchang IPA; second syllable is neutral (¹), left unmarked as in the row's 背脊 pei˦˥ tɕiaʔ
+    hsn: ["翼胛", "ie˦˥ ka"],  // en.wiktionary Module:dialect_synonyms/zh/翅膀 (Changsha) + en.wiktionary 翼胛 zh-pron "["Changsha"] = { "翼胛", "翅膀" }; 翼胛 Xiang (Changsha) Wiktionary: ie4 ga, Sinological IPA /i̯e̞⁴⁵ ka̠³/" https://en.wiktionary.org/wiki/翼胛; IPA: Wiktionary Changsha IPA; second syllable neutral tone (³, not a Changsha citation tone), left unmarked
+    mnp: ["翼", "siɛ˥˥"],  // en.wiktionary Module:dialect_synonyms/zh/翅膀 (Jian'ou) + en.wiktionary 翼 zh-pron "["Jian'ou"] = { "翼" }; 翼 Northern Min (Jian'ou) KCR siē / ī, IPA /siɛ⁵⁵/, /i⁵⁵/ — siē vernacular; ī literary" https://en.wiktionary.org/wiki/翼; IPA: Wiktionary Jian'ou vernacular reading
+    cpx: ["翼", "ɬiʔ˦"],  // en.wiktionary Module:dialect_synonyms/zh/翅膀 (Putian) + en.wiktionary 翼 zh-pron "["Putian"] = { "翼" }; 翼 Puxian Min (Putian) Pouseng Ping'ing sih7, Sinological IPA /ɬiʔ⁴/" https://en.wiktionary.org/wiki/翼; IPA: Wiktionary Putian IPA
+    min: ["sayok", "sajoʔ"],  // min.wiktionary sayok + ABVD Minangkabau (172) 'wing' "sayok: sayap: bagian tubuah babarapo binatang (buruang ...) nan digunokan untuak tabang; ABVD: sayoʔ" https://min.wiktionary.org/wiki/sayok; IPA: ABVD phonemic form sayoʔ; orthographic final -k = ʔ as in the row's amak /amaʔ
+    hbo: ["כנף", "kɔːˈnɔːf"],  // Brown-Driver-Briggs / Strong's H3671 via BibleHub "Original Word: כָּנָף Part of Speech: Noun Feminine Transliteration: kanaph ... Definition: wing, extremity" https://biblehub.com/hebrew/3671.htm; IPA: Tiberian vocalization כָּנָף with qamats = ɔː and final spirant f, in the row's style (גמל ɡɔːˈmɔːl)
+    mrq: ["peheu", "peheu"],  // POLLEX-Online, Marquesan reflex (Dordillon) "CE.PEEHAU | Peheu | Aile | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: regular orthography
+    rif: ["ⴰⴼⵔⵉⵡ", "afriw"],  // WOLD (Kossmann, Tarifiyt Berber vocabulary) via Lexibank wold "TarifiytBerber | the wing | afriw | segments a f r i w | no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; Tifinagh spelled letter by letter the way the row does
+    sux: ["𒉺", "pa"],  // English Wiktionary 𒉺 (Sumerian), citing ePSD2 o0036597 "pa: branch, stick; wing, feathers; top" https://en.wiktionary.org/wiki/𒉺; IPA: conventional Sumerian transliteration as row (𒀀 /a)
+    rhg: ["fak", "fak"],  // English Wiktionary fak (Rohingya) "fak — wing; from Sanskrit पक्ष 'wing, feather'" https://en.wiktionary.org/wiki/fak; IPA: Rohingya Latin orthography as row (faní /fani)
+    h_tagalog: ["ᜉᜃ᜔ᜉᜃ᜔", "pakˈpak"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1860 ed., Spanish–Tagalog index; archive.org vocabulariodela00sanlgoog); 1754 ed. 'Pamacpac ... Vide Pacpac' "Ala de la ave. Pacpac. pc." https://archive.org/details/vocabulariodela00sanlgoog; IPA: Noceda accent mark pc. (final stress); en.wiktionary tl-pr 'pakpák'
+    pal: ["𐭯𐭫𐭪", "parraɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "parrag [plk', plg | P prg, N ~a] wing." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription parrag; Pahlavi spelling plk' (l for r, as row's lion 𐭱𐭢𐭫 šgl)
+    ko_bus: ["날구지", "nalɡudʑi"],  // 우리말샘, 뜻풀이 search '날개의 방언' "날구지 「001」 ‘날개’의 방언 (경남)." https://opendict.korean.go.kr/search/searchResult?query=%EB%82%A0%EA%B0%9C%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading: intervocalic ㄱ = ɡ, ㅈ = dʑ (row: 지진 tɕidʑin). The only form tagged 경남
+    ko_jl: ["널개", "nəlɡɛ"],  // 우리말샘, 뜻풀이 search '날개의 방언' "널-개 「001」 ‘날개’의 방언 (전북)." https://opendict.korean.go.kr/search/searchResult?query=%EB%82%A0%EA%B0%9C%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading in the row's style: ㅓ = ə, ㅐ = ɛ, ㄹ+ㄱ = lɡ
+    ko_hg: ["부출", "putɕʰul"],  // 우리말샘, 뜻풀이 search '날개의 방언' "부출 「003」 ‘날개’의 방언 (함경). [also 부추리 「001」 ‘날개’의 방언 (함남); 날개-부추리 (함남)]" https://opendict.korean.go.kr/search/searchResult?query=%EB%82%A0%EA%B0%9C%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading: initial ㅂ = p (row: 불 pul), ㅊ = tɕʰ. 부출 is the form tagged for all of 함경
+    ko_em: ["ᄂᆞᆯ개", "nʌlɡɛ"],  // 우리말어휘역사사전, entry 날개 "鷄翅膀 ᄃᆞᆰ의 ᄂᆞᆯ개. ≪1690 역어유해 하:25ㄱ≫; 展翅 ᄂᆞᆯ개 펴다 搧翅 ᄂᆞᆯ개 붓다. ≪1748 동문유해 하:35ㄴ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=382&searchWord=%eb%82%a0%ea%b0%9c; IPA: Row style: ㆍ = ʌ (ᄀᆞ득ᄒᆞ다 kʌdɯkʰʌda), ㅐ = ɛ (새 sɛ), voiced ɡ after l
+    vi_mid: ["cánh", "kaɲ˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "CÁNH : Cánh chim. / CÁNH TAY : Cánh tay." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: anh = aɲ (anh aɲ˧), sắc tone ˧˥
+    ja_kanbun: ["翼", "tsɯbasa"],  // 普及版 字通 + デジタル大辞泉 漢字項目 (kotobank) 「翼」 "翼 [字音] ヨク [字訓] つばさ・たすける … [訓義] 1. つばさ; デジタル大辞泉: ［訓］つばさ たすける １ 鳥のつばさ。" https://kotobank.jp/word/翼; IPA: Kun つばさ in the row's style (月 tsɯki)
   }
 };

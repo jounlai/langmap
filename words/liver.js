@@ -660,6 +660,21 @@ WORDS.liver = {
     com: "plain",
     maw: "plain",
     kbp: "plain",
+    cbk: "ficatum",
+    inh: "plain",
+    dv: "plain",
+    rmy: "plain",
+    bdk: "plain",
+    xmf: "plain",
+    dak: "plain",
+    ckv: "plain",
+    jup: "plain",
+    gcf: "ficatum",
+    acf: "ficatum",
+    pal: "jigar",
+    zh_jn: "gan",
+    zh_db: "gan",
+    wuu_wz: "gan",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1294,5 +1309,20 @@ WORDS.liver = {
     com: ["nʉʉmʉ", "nɨːmɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "nʉʉmʉ / nʉʉmʉ̠ liver" https://www.webonary.work/comanche/?s=liver&search=Search; IPA: row rule: ʉ=ɨ, double vowel = long (cf. huupi /huːpi)
     maw: ["sɔbri", "sɔbri"],  // Mampruli Dictionary (SIL Ghana, Webonary) "sɔbri 1 syn sikyiri 2 n liver" https://www.webonary.work/mampruli/?s=liver&search=Search; IPA: regular orthography
     kbp: ["hɔyɛ", "hɔjɛ"],  // Dictionnaire kabiye (SIL Togo, Webonary) "hɔyɛ hɔ [ hɔ́yɛ, hɔ́ ] n.ɖI, a • foie n.m. syn : wɔyɛ" https://www.webonary.work/kabiye/?s=foie&search=Search; IPA: row rule y = j (cf. pɩyɛ /pɪjɛ)
+    cbk: ["higado", "ˈhiɡado"],  // Wiktionary Chavacano 'higado' (kaikki Chavacano) "higado — noun: liver /ˈhiɡado/, [ˈhi.ɡa.do]" https://en.wiktionary.org/wiki/higado; IPA: Wiktionary IPA
+    inh: ["дийхк", "diːxk"],  // en.wiktionary 'дийхк' (Ingush), IPA /ˈdiːxk/, ref Nichols p.66a; IDS 4-450 has the variant дихк "4-450 liver | Ingush | дихк" https://ids.clld.org/parameters/4-450; IPA: regular Ingush Cyrillic orthography [verifier: IDS does list дихк, but the en.wiktionary page дихк is tagged rfd ('possibly an error from дийхк; nothing similar in the dictionaries'). The main entry дийхк 'l]
+    dv: ["ފުރަމޭ", "fuɾameː"],  // en.wiktionary translations of 'liver' (Dhivehi ފުރަމޭ); kaikki Dhivehi "Dhivehi: ފުރަމޭ — noun: liver" https://en.wiktionary.org/wiki/liver; IPA: regular Thaana reading fu-ra-mē; row style ɾ for ރ (ފޫރުއްބަ /fuːɾuʔba)
+    rmy: ["buko", "buko"],  // IDS Romani (Kenrick, Vlax) 4-450; Wiktionary Romani 'buko' "4-450 liver | Romani | buko kalo (Phonemic); Wiktionary: buko — liver" https://ids.clld.org/parameters/4-450; IPA: IDS phonemic transcription
+    bdk: ["лаьк", "læk"],  // IDS Budukh 4-450 'liver' "4-450 liver | Budukh | лаьк" https://ids.clld.org/parameters/4-450; IPA: Caucasian Cyrillic orthography: (as in Lezgic rows)
+    xmf: ["ჩხონჩხი", "tʃxontʃxi"],  // en.wiktionary Mingrelian ჩხონჩხი "ჩხონჩხი (čxončxi) 'liver'"; IPA: regular orthography; row დაჩხირი /datʃxiri
+    dak: ["thaphí", "tʰapʰí"],  // en.wiktionary Dakota thaphí "thaphí (noun) 'liver'"; IPA: row orthography: th/ph = aspirates (phéta pʰéta), acute kept
+    ckv: ["pazengitan", "pazəŋitan"],  // en.wiktionary Kavalan pazengitan "pazengitan (noun) 'liver'"; IPA: row orthography e=ə, ng=ŋ (zengzeng zəŋˈzəŋ)
+    jup: ["hɔ́", "hɔ́"],  // WOLD Hup 'the liver' "hɔ́, segments h ɔ́, no evidence for borrowing"; IPA: WOLD segments
+    gcf: ["fwa", "fwa"],  // en.wiktionary Antillean Creole fwa (Etymology 2) citing Tourneux & Barbotin 1990 p.144 "fwa — # liver (organ); From French foie"; IPA: regular orthography
+    acf: ["fwa", "fwa"],  // Frank, Kwéyòl Dictionary (Saint Lucia) as cited in en.wiktionary fwa Etymology 2 "fwa — liver (organ) (ref: Frank Kwéyòl Dictionary id gdfc40f63…)"; IPA: regular orthography
+    pal: ["𐭩𐭪𐭫", "dʒaɡar"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text "jagar [ykl | N jigar] liver. (English index: liver jagar)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription jagar. The bracketed Pahlavi spelling is OCR-garbled ('yal'); written as y-k-l (y for j, k for g, l for r is MacKenzie's usual pattern). VERIFIER: please check the page image for the spelling.
+    zh_jn: ["肝", "kã˨˩˧"],  // lexibank liusinitic (Liu et al. 2007) Jinan 38_liver; beidasinitic Jinan 202_porkliver 猪肝 "Jinan,38_liver,kæ̃²¹³; beida Jinan,202_porkliver,tʂu²¹³kæ̃²¹³,豬 肝" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Liu writes 山 as ʂæ̃²¹³ and the row writes it ʂã˨˩˧, so 肝 kæ̃²¹³ becomes kã˨˩˧ in row notation (yinping ˨˩˧)
+    zh_db: ["肝", "kan˦"],  // lexibank liusinitic Harbin 38_liver "Haerbin,38_liver,kan⁴⁴" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Yinping 44 is written ˦ in the row (山 ʂan˦; Liu has Harbin 山 ʂan⁴⁴)
+    wuu_wz: ["肝", "ky˧˧"],  // lexibank liusinitic Wenzhou 38_liver; beidasinitic Wenzhou 202_porkliver 猪肝 "Wenzhou,38_liver,ky⁴⁴; beida Wenzhou,202_porkliver,tsei⁴⁴ky⁴⁴,豬 肝" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Liu writes yinping 44 (山 sa⁴⁴) and the row writes it ˧˧ (山 sa˧˧)
   }
 };

@@ -555,6 +555,33 @@ WORDS.river = {
     esu: "plain",
     fon: "plain",
     bci: "plain",
+    hsn: "plain",
+    gan: "plain",
+    wuu_sz: "plain",
+    wuu_wz: "plain",
+    wuu_hz: "plain",
+    co: "flumen",
+    sc: "flumen",
+    ki: "plain",
+    ee: "plain",
+    cop: "plain",
+    rup: "rivus",
+    lad: "rivus",
+    kea: "riparia",
+    rmy: "plain",
+    cr: "sipowi",
+    mic: "sipowi",
+    pqm: "sipowi",
+    chy: "plain",
+    rif: "plain",
+    car: "plain",
+    jup: "plain",
+    qwc: "plain",
+    osx: "plain",
+    otk: "ogur",
+    pal: "rod",
+    egy: "plain",
+    xct_litpr: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1079,5 +1106,32 @@ WORDS.river = {
     esu: ["kuik", "kuik"],  // fr.wiktionary 'kuik' (Yupik central) "kuik [kuik] (nom): Rivière." https://fr.wiktionary.org/wiki/kuik; IPA: IPA stated in the entry
     fon: ["tɔ̀", "tɔ̀"],  // fr.wiktionary 'tɔ' (Fon), nom num=2 headword tɔ̀ "tɔ (nom): Fleuve, lac, lagune, marigot, rivière, source. 'Tɔ ɖò flíflɛ́ wɛ̀ : le fleuve coule abondamment'" https://fr.wiktionary.org/wiki/tɔ; IPA: Regular orthography [verifier: Confirmed: nom 2 tɔ̀ = Fleuve, lac, lagune, marigot, rivière, source. The fix adds the low tone to tell it apart from tɔ́ 'father'; the row writes tones (sea xù]
     bci: ["aboliɛ", "aboliɛ"],  // fr.wiktionary 'aboliɛ' (Baoulé); also alusu, nzueba listed "aboliɛ (nom): Rivière. 'Aya wun aboliɛ.'" https://fr.wiktionary.org/wiki/aboliɛ; IPA: Regular orthography
+    hsn: ["河", "xo˩˧"],  // Liu et al. 2007 (lexibank/liusinitic) Changsha + en.Wiktionary 河 (Changsha ho2 /xo¹³/) "Changsha 49_river xo¹³ 河 river/河" https://github.com/lexibank/liusinitic; IPA: Liu 2007 and Wiktionary agree on xo13; tone letters as row (人 ʐən˩˧)
+    gan: ["河", "ho˨˦"],  // Liu et al. 2007 (lexibank/liusinitic) Nanchang + en.Wiktionary 河 (Nanchang ho2 /ho²⁴/) "Nanchang 49_river ho²⁴ 河 river/河" https://github.com/lexibank/liusinitic; IPA: Liu 2007 and Wiktionary agree on ho24; tone letters
+    wuu_sz: ["河", "ɦəu˩˧"],  // Liu et al. 2007 (lexibank/liusinitic) Suzhou + en.Wiktionary 河 dialectal data (Suzhou /ɦəu¹³/) "Suzhou 49_river ɦəu¹³ 河 river/河" https://github.com/lexibank/liusinitic; IPA: Liu 2007 ɦəu13, same 13 notation as the row's year cell 年 ȵiɪ˩˧
+    wuu_wz: ["河", "vu˧˩"],  // Liu et al. 2007 (lexibank/liusinitic) Wenzhou (vu341) + en.Wiktionary 河 dialectal data table (Wenzhou /vu³¹/) "Wenzhou 49_river vu³⁴¹ 河 river/河; Wiktionary dialectal data Wenzhou /vu³¹/" https://en.wiktionary.org/wiki/河; IPA: Wiktionary table value 31, matching the row's yang-ping convention (侬 naŋ˧˩, 年 ȵi˧˩)
+    wuu_hz: ["河", "ɦoᵘ˨˩˧"],  // en.Wiktionary 河 Hangzhou dialectal data /ɦo²¹³/ (pronunciation section /ɦo²³/); row 天河 ɦoᵘ˨˩˧ "Hangzhou (Wu): 2gho (Wugniu); IPA /ɦo²³/ in pronunciation section, /ɦo²¹³/ in dialectal data table" https://en.wiktionary.org/wiki/河; IPA: Dialectal data table value 213, matching the row's yang-ping tone (人 zəŋ˨˩˧) [verifier: The word and tone 213 are confirmed. The row already writes this same character 河 as ɦoᵘ˨˩˧ in milkyway (and 火 as hoᵘ), so the vowel notation is aligned to avoi]
+    co: ["fiume", "ˈfjume"],  // en.Wiktionary 'fiume' (Corsican section) "Corsican: (Cismontane) /ˈfju.me/ [ˈfjumɛ]; (Ultramontane) /ˈfju.mi/ — # river, stream" https://en.wiktionary.org/wiki/fiume; IPA: Wiktionary Cismontane phonemic IPA
+    sc: ["frùmene", "ˈfrumene"],  // en.Wiktionary 'frùmene' (Sardinian) "Sardinian: IPA /ˈfrumene/ — # river" https://en.wiktionary.org/wiki/frùmene; IPA: Wiktionary IPA
+    ki: ["rũũĩ", "ɾoːe"],  // en.Wiktionary 'rũũĩ' (Kikuyu) "Kikuyu: IPA /ɾòːéꜜ/ — # river" https://en.wiktionary.org/wiki/rũũĩ; IPA: Wiktionary IPA with tones removed, as the row writes it (maaĩ /maːe/)
+    ee: ["tɔsisi", "tɔsisi"],  // en.Wiktionary 'tɔsisi' (Ewe) "Ewe: {{ee-IPA|tɔ̀sísí}}; noun tɔ̀sísí, plural tɔsisiwo — # river" https://en.wiktionary.org/wiki/tɔsisi; IPA: Wiktionary Ewe pronunciation; tones dropped as in the row (tsi /tsi/, dzo /dzo/)
+    cop: ["ⲉⲓⲉⲣⲟ", "jero"],  // en.Wiktionary 'ⲉⲓⲉⲣⲟ' (Coptic, Sahidic 'river'; /jəˈɾoʔ/), ref. Crum p.82 "ⲉⲓⲉⲣⲟ /jəˈɾoʔ/, plural ⲉⲓⲉⲣⲱⲟⲩ — # (Sahidic) river # the Nile river" https://en.wiktionary.org/wiki/ⲉⲓⲉⲣⲟ; IPA: Row's Sahidic transliteration convention (ⲉⲓⲟⲙ → ejom, ⲙⲟⲟⲩ → moːu); Wiktionary gives /jəˈɾoʔ/ [verifier: The word is confirmed. The row reads the cluster ⲉⲓⲉ as je (ⲉⲓⲉⲃⲧ jebt), and Wiktionary also gives an initial /j/ with no vowel before it, so 'ejero' becomes 'j]
+    rup: ["arãu", "aˈrəu"],  // en.Wiktionary 'arãu' (Aromanian) "Aromanian noun arãu, n, plural arãuri — # river" https://en.wiktionary.org/wiki/arãu; IPA: Aromanian spelling rule ã = /ə/, stress on the stem vowel (row style apã /ˈapə/)
+    lad: ["río", "rio"],  // en.Wiktionary 'rio' (Ladino), ref. Folkmasa "lad-noun g=m head=río, Hebrew spelling ריאו — # lake # river" https://en.wiktionary.org/wiki/rio; IPA: Ladino phonemic spelling, no stress mark as in row (agua /aɣwa/)
+    kea: ["ribera", "riˈbeɾa"],  // en.Wiktionary 'ribera' (Kabuverdianu) "Kabuverdianu noun ribera — # river # stream" https://en.wiktionary.org/wiki/ribera; IPA: ALUPEC spelling in row style (arvi /ˈaɾvi/, kaminhu /kaˈmiɲu/)
+    rmy: ["len", "len"],  // en.Wiktionary 'len' (Romani) "Romani noun len, m — # river" https://en.wiktionary.org/wiki/len; IPA: Phonemic Romani spelling, row style (pani /pani/, drom /drom/)
+    cr: ["ᓰᐱᕀ", "siːpij"],  // itwêwina Plains Cree dictionary (CW, AECD, MD) "sîpiy ... NI-2 ... sîpiy- river" https://itwewina.altlab.app/search?q=sipiy; IPA: SRO î=iː, final y written ᕀ as in the row's water ᓂᐱᕀ /nipij/
+    mic: ["sipu", "sibu"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary (also the Pacifique manuscript 'sipo, rivière') "sipu ... Translation: River ... Pronunciation Guide: si·bu" https://mikmaqonline.org/entries/s/sipu/sipu.html; IPA: Pronunciation guide si·bu
+    pqm: ["sip", "sip"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (UNB) "sip Part of speech noun inanimate Definition river ... Plural: sipul" https://pmportal.org/dictionary/s/sip; IPA: Regular orthography; the row writes words like samaqan /samakʷan/ the same way
+    chy: ["óʼheʼe", "óʔheʔe"],  // Cheyenne Dictionary (Chief Dull Knife College), cheyennelanguage.org "ó'he'e ni. river. ... Naa móstȧháahpe'eotséhanéhe ó'he'e. And the river was really wide." https://www.cheyennelanguage.org/dictionary/index-english.php; IPA: Cheyenne orthography as the row uses it (ʼ=ʔ, acute = high tone, e.g. náhkoʼéehe /náhkoʔéːhe/)
+    rif: ["ⵉⵖⵣⴰ", "iɣzaː"],  // WOLD Tarifiyt Berber vocabulary "'the river or stream': iɣzā [i ɣ z aː]" https://wold.clld.org/; IPA: WOLD segments; Tifinagh transliteration
+    car: ["iloʼne", "iloʔne"],  // WOLD Kali'na vocabulary (Renault-Lescure) "Kali'na 'the river or stream': ilo’ne [i l o ʔ n e] — no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; glottal stop written ʼ as in the row's upuʼpo
+    jup: ["dehmí", "dehmí"],  // WOLD Hup vocabulary (Epps) "Hup 'the river or stream': dehmí [d e h m í] — no evidence for borrowing (má is listed as clearly borrowed)" https://wold.clld.org/; IPA: WOLD segments with tone accent, like the row's děh /děh/
+    qwc: ["mayu", "maju"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz (OCR text) "Rio. Mayu. Madre de rio. Mayup ...; 'Mayu mana ppitiſpam purin. El rio corre sin parar'" https://archive.org/details/vocabulariodelal01gonz; IPA: Row writes y as /j/ (yana /jana/, phuyu /pʰuju/).
+    osx: ["strōm", "stroːm"],  // Gerhard Köbler, Altsächsisches Wörterbuch (online, letter s) "strōm 14, as., st. M. (a): nhd. Strom, Flut; ne. stream (N.), flood (N.); ÜG.: lat. fluctus H, flumen H, (Iordan) H; Q.: H (830)" https://koeblergerhard.de/as/as_s.html; IPA: Köbler macron spelling, read like the row (ōga /ˈoːɡa/; monosyllable no stress mark as wīf /wiːf/). Heliand uses it for the Jordan and glosses lat. flumen. Note: aha 'Wasser, Fluss' also exists but the row has watar for water.
+    otk: ["𐰇𐰏𐰕", "øɡyz"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), entry ögüz, archive.org full text "VU ögüz 'river' ... Türkü viii ögüz, less often ögü:z, standard word for 'river' in I, II T ..." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Runic ö-g-z (front g 𐰏, z 𐰕, as in the Kül Tegin Yenčü ögüz); IPA in row style (køŋyl, køz).
+    pal: ["𐭫𐭥𐭲", "roːd"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text "rōd [lwtʾ | M rwd, N ~] river. (English index: river rōd; ~ bank rōdbār)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelling lwt as the row writes droːd 𐭣𐭫𐭥𐭲 (L for r, T for final d).
+    egy: ["𓇋𓏏𓂋𓅱𓈗", "iteruː"],  // Wiktionary Egyptian jtrw (cites Faulkner 1962, Concise Dictionary of Middle Egyptian; Allen 2010 p.105) "jtrw: river; the Nile River ... Egyptological pronunciation /itɛruː/ ('iteru')" https://en.wiktionary.org/wiki/jtrw; IPA: Egyptological pronunciation, in the row's style (muː, hemet: e not ɛ).
+    xct_litpr: ["ཆུ་བོ", "tɕʰuwo"],  // English Wiktionary, ཆུ་བོ (Tibetan): river; Jäschke, Tibetan-English Dictionary, s.v. chu-bo "ཆུ་བོ — Noun: river" https://en.wiktionary.org/wiki/%E0%BD%86%E0%BD%B4%E0%BC%8B%E0%BD%96%E0%BD%BC; IPA: Regular reading used by the row: ཆུ tɕʰu (the row's own 'water' cell), and intervocalic -b- read as w as in ཁ་བ kʰawa, རྩ་བ tsawa.
   }
 };

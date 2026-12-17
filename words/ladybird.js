@@ -306,6 +306,7 @@ WORDS.ladybird = {
     es_cu: "holy",
     ht: "coccinella",
     saq: "holy",
+    ko_kp: "other",
   },
   routes: {
     holy: {"color":"#7c3aed","emoji":"😇","en":"Mary · God · a saint","ja":"聖母・神・聖人","ko":"성모 · 하느님 · 성인","zh":"圣母 · 上帝 · 圣人","yue":"聖母 · 上帝 · 聖人","vi":"Đức Mẹ · Chúa · thánh","th":"พระแม่ · พระเจ้า · นักบุญ","id":"Bunda Maria · Tuhan · santo","hi":"मरियम · ईश्वर · संत","de":"Maria · Gott · Heilige","fr":"Marie · Dieu · un saint","it":"Maria · Dio · un santo","es":"María · Dios · un santo","pt":"Maria · Deus · um santo","ru":"Богородица · Бог · святой","uk":"Богородиця · Бог · святий","ar":"مريم · الله · قديس","he":"מרים · האל · קדוש","sw":"Maria · Mungu · mtakatifu"},
@@ -556,5 +557,6 @@ WORDS.ladybird = {
     es_cu: ["mariquita", "maɾiˈkita"],  // en.Wiktionary mariquita 'ladybird, ladybug' /maɾiˈkita/, 'Little Mary', no regional label; the 'ladybird' translation table tags its other names only for Mexico (catarinita), Chile (chinita), Argentina, Uruguay, Canaries and Spain, none for this country
     ht: ["koksinèl", "koksinɛl"],  // My First English-Haitian Creole Illustrated Dictionary (Educa Vision, 2017; archive.org 1st-diksyone) 'ladybug: koksinel' (that dictionary prints no grave accents, cf. its kod for kòd 'rope'); from French coccinelle; IPA from the phonemic spelling
     saq: ["nker e Nkai", "ŋker e ŋkai"],  // Samburu Dictionary (SIL Kenya, Webonary) "nker e Nkai compd. ladybird (insect)" https://www.webonary.work/samburu/?s=ladybird&search=Search; IPA: row rule nk = ŋk (cf. nkare /ŋkare); literally 'God's sheep'
+    ko_kp: ["점벌레", "tɕʌmbʌlle"],  // 우리말샘, entry 점벌레 (marked 북한어) "점벌레 「001」 ‘무당벌레’의 북한어." https://opendict.korean.go.kr/search/searchResult?query=무당벌레; IPA: Regular Hangul reading. Copied the pattern of the ko row's 무당벌레 mudaŋbʌlle (벌레 = bʌlle).
   },
 };

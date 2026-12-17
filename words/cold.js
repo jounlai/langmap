@@ -531,6 +531,28 @@ WORDS.cold = {
     mzn: "plain",
     lep: "plain",
     cic: "plain",
+    pi: "plain",
+    mnc: "plain",
+    nci: "plain",
+    rif: "plain",
+    jup: "plain",
+    ket: "plain",
+    egl: "frigidus",
+    frr: "kaldaz",
+    rom: "plain",
+    bew: "plain",
+    arc: "plain",
+    ko_jeju: "plain",
+    sux: "plain",
+    pal: "plain",
+    zh_cq: "leng",
+    zh_kf: "leng",
+    hsn_hy: "leng",
+    cjy_xz: "leng",
+    gan_yc: "leng",
+    gan_ja: "leng",
+    wuu_jx: "leng",
+    ja_kanbun: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1022,5 +1044,27 @@ WORDS.cold = {
     mzn: ["بچا", "betʃɒː"],  // en.wiktionary بچا (Mazanderani adj), romanized bečâ (kaikki extract) "بچا (bečâ) adj — cold" https://en.wiktionary.org/wiki/بچا; IPA: Romanization č→tʃ, â→ɒː as in row
     lep: ["ᰣᰦᰝᰤᰵᰶ", "ʔahjəŋ"],  // fr.wiktionary ᰣᰦᰝᰤᰵᰶ ʔáhyâng (lepcha, adjectif), citing Plaisier 2007 "ᰣᰦᰝᰤᰵᰶ ʔáhyâng \ʔa.hjəŋ\ — adjectif — Froid." https://fr.wiktionary.org/wiki/ᰣᰦᰝᰤᰵᰶ; IPA: Source IPA
     cic: ["kapassa", "kapasːa"],  // en.wiktionary kapassa (Chickasaw adj), cognate Choctaw kápassa (kaikki extract) "kapassa adj — cold. Cognate with Choctaw kápassa (“cold”)" https://en.wiktionary.org/wiki/kapassa; IPA: Row orthography rule doubled consonant→ː (issoba /isːoba)
+    pi: ["सीत", "siːta"],  // PTS Pali-English Dictionary (DSAL), 'Sīta' "Sīta (adj.) [Vedic śīta] cold, cool." https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=sīta&searchhws=yes; IPA: regular Pali reading; same as pi_edu sīta /siːta/
+    mnc: ["ᡧᠠᡥᡡᡵᡠᠨ", "ʃaxurun"],  // English Wiktionary, Manchu ᡧᠠᡥᡡᡵᡠᠨ (šahūrun) "šahūrun, IPA [ʃä.χʊ.run]; adjective: cold; synonym beikuwen" https://en.wiktionary.org/wiki/ᡧᠠᡥᡡᡵᡠᠨ; IPA: Wiktionary IPA in row style (row hot ᡥᠠᠯᡥᡡᠨ xalxun: ū as u, h as x)
+    nci: ["ītztic", "ˈiːtstik"],  // Online Nahuatl Dictionary (Wired Humanities): Karttunen 1992 "Karttunen: ĪTZTIC something cold / frío, fría" https://nahuatl.wired-humanities.org/content/itztic; IPA: Karttunen vowel length; regular orthography and penultimate stress (row yancuic ˈjankʷik)
+    rif: ["ⴰⵙⴻⵎⵎⴰⴹ", "asəmːaðˤ"],  // WOLD Tarifiyt (Kossmann) 15.86 asəmmađ' "WOLD 15-86 'cold': asəmmađ' (a s ə mː a ðˤ)" https://wold.clld.org/vocabulary/6; IPA: WOLD segments; adjective in a-…-form like row's good ⴰⵚⴻⴱⵃⴰⵏ; Tifinagh per row mapping [verifier: Confirmed: WOLD 15.86 'cold' asəmmađ’. Source narrowed to WOLD only. The Wiktionary page asemmiḍ is the noun 'cold/wind' with a different vowel, so it does not ]
+    jup: ["tút / mʼǽ", "tút / mʼǽ"],  // WOLD Hup vocabulary (Epps) "15-86 'cold': tút; m'ǽ (two counterparts listed)" https://wold.clld.org/vocabulary/39; IPA: WOLD segments (t ú t; m' ǽ); both listed for the meaning
+    ket: ["таʼй", "taʔj"],  // en.wiktionary (Kaikki) Ket 'таʼй' "таʼй adj 'cold' /²taj/ [taʔa̯ç˥˩]; from Proto-Yeniseian *tʰaj 'cold'" IPA: Wiktionary IPA; glottal ʼ rendered ʔ as in row (кеʼй kʲɛʔj)
+    egl: ["fradd", "frad"],  // en.wiktionary (Kaikki) Emilian 'fradd' "fradd adj 'cold' /ˈfrad/ (fem. fradda), from Latin frigidus" https://en.wiktionary.org/wiki/fradd; IPA: Wiktionary IPA; stress mark dropped on monosyllable per row (kɛld)
+    frr: ["kölj", "kʰœlʲ"],  // en.wiktionary (Kaikki) North Frisian 'kölj' "kölj (Mooring) adj 'cold' [kʰœlʲ]" https://en.wiktionary.org/wiki/kölj; IPA: Wiktionary IPA, Mooring like row (wååder, iilj)
+    rom: ["šilalo", "ʃilalo"],  // WOLD Selice Romani (Elšík) + en.wiktionary Romani 'śilalo' "WOLD 15-86 'cold': šilálo (ʃ i l á l o); Wiktionary śilalo adj 'cold'" https://wold.clld.org/vocabulary/9; IPA: WOLD segments; row's š/č spelling
+    bew: ["adem", "adəm"],  // en.wiktionary (Kaikki) Betawi 'adem' "adem adj 'cold (having a low temperature)' /adəm/; borrowed from Javanese adhem" https://en.wiktionary.org/wiki/adem; IPA: Wiktionary IPA
+    arc: ["קְרִירָא", "qəriːraː"],  // en.wiktionary (Kaikki) Aramaic 'קרירא' "קְרִירָא (qərīrā) adj 'cold' /qəriːrɑː/" https://en.wiktionary.org/wiki/קרירא; IPA: Wiktionary IPA, qamats rendered aː as row does (מַיָּא majjaː)
+    ko_jeju: ["얼다", "ʌlda"],  // en.wiktionary (Kaikki) Jeju '얼다' "얼다 adj 'to be cold' [əɭda̠] (Jeju City); cognate with Korean 얼다" https://en.wiktionary.org/wiki/얼다; IPA: Wiktionary IPA in row notation (어 = ʌ as in 어멍 ʌmʌŋ); -다 citation form
+    sux: ["𒈻", "sed"],  // en.wiktionary (Kaikki) Sumerian '𒈻' "𒈻 (sed /sed/) verb 'to be cold'" https://en.wiktionary.org/wiki/𒈻; IPA: Wiktionary reading /sed/; Sumerian property words are verbs (cf. row big 𒃲 gal)
+    pal: ["𐭮𐭫𐭲", "sard"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text "sard [sltʾ | M srd, N ~] cold. (English index: cold sard; ~ region sardsēr)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelling slt in row letters (L for r, T for d, as 𐭬𐭠𐭲𐭫 maːdar).
+    zh_cq: ["冷", "lən˦˨"],  // MCPDict 漢語方言發音字典, point 重慶 (char table from 《重庆方言志》《重庆市志》) "重慶: 冷 lən3"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_kf: ["冷", "ləŋ˦˦"],  // MCPDict 漢語方言發音字典, point 開封 (char table from 《河南开封方言语音研究》) "開封: 冷 ləŋ3"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    hsn_hy: ["冷", "len˧˧"],  // MCPDict 漢語方言發音字典, point 衡陽 (char table from 《湖南省志·第二十五卷·方言志·上册》《衡阳方言》) "衡陽: 冷 len3"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_xz: ["冷", "ləŋ˧˩˧"],  // MCPDict 漢語方言發音字典, point 忻州 (char table from 《忻州市忻府区秀容街道方言语音研究》) "忻州: 冷 ləŋ1"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    gan_yc: ["冷", "laŋ˨˩"],  // MCPDict 漢語方言發音字典, point 宜春 (char table from 《宜春话字表》) "宜春: 冷 laŋ3"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    gan_ja: ["冷", "laŋ˥˧"],  // MCPDict 漢語方言發音字典, point 吉安 (char table from 《客赣方言比较研究》) "吉安: 冷 laŋ3"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    wuu_jx: ["冷", "lã˨˩˨"],  // MCPDict 漢語方言發音字典, point 嘉興 (char table from 《嘉兴方言同音字汇》) "嘉興: 冷 lã4"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    ja_kanbun: ["寒し", "samɯɕi"],  // 普及版 字通 (kotobank), 寒 — 古辞書の訓 "〔名義抄〕 サムシ・ヒヤカニ・ススシ…; 〔字鏡集〕 …サムシ; [字訓] さむい" https://kotobank.jp/word/寒; IPA: Kana reading サムシ; row's IPA style (熱し /atsɯɕi/, 良し /joɕi/)
   }
 };

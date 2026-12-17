@@ -855,6 +855,7 @@ WORDS.mirror = {
     hak_hl: "shadow",
     shy: "plain",
     zdj: "plain",
+    tlh: "plain",
   },
   routes: {
     speculum: {"color":"#2563eb","emoji":"🏛️","en":"from Latin speculum (espejo, Spiegel)","ja":"ラテン語 speculum から (espejo, Spiegel)","ko":"라틴어 speculum에서 (espejo, Spiegel)","zh":"来自拉丁语 speculum (espejo, Spiegel)","yue":"嚟自拉丁語 speculum (espejo, Spiegel)","vi":"từ tiếng Latinh speculum (espejo, Spiegel)","th":"จากภาษาละติน speculum (espejo, Spiegel)","id":"dari speculum Latin (espejo, Spiegel)","hi":"लैटिन speculum से (espejo, Spiegel)","de":"aus lateinisch speculum (espejo, Spiegel)","fr":"du latin speculum (espejo, Spiegel)","it":"dal latino speculum (espejo, Spiegel)","es":"del latín speculum (espejo, Spiegel)","pt":"do latim speculum (espejo, Spiegel)","ru":"от латинского speculum (espejo, Spiegel)","uk":"від латинського speculum (espejo, Spiegel)","ar":"من اللاتينية speculum (espejo, Spiegel)","he":"מהלטינית speculum (espejo, Spiegel)","sw":"kutoka Kilatini speculum (espejo, Spiegel)"},
@@ -1655,5 +1656,6 @@ WORDS.mirror = {
     hak_hl: ["鏡", "kiaŋ˩˩"],  // English Wiktionary '鏡' (zh-pron Hakka: hrs=h:giangˇ, Hailu); zdic 方言讀音 [海陆腔] giang5 "鏡 (now, in compounds, or dialectal) mirror; reflecting glass — Hakka (Hailu) giangˇ" https://en.wiktionary.org/wiki/鏡; IPA: Hailu tone mark ˇ = 陰去 11, checked against the row's 細 seˇ = se˩˩
     shy: ["tisit", "tisit"],  // fr.wiktionary tisit (Chaoui); listed under fr 'miroir' translations "tisit — Miroir." https://fr.wiktionary.org/wiki/tisit; IPA: regular row orthography (surface = IPA)
     zdj: ["uɗoo", "wuɗoʷo"],  // fr.wiktionary uɗoo (Shingazidja) "uɗoo \wuɗoʷo\ cl. 11/10a — Glace, miroir." https://fr.wiktionary.org/wiki/uɗoo; IPA: fr.wiktionary IPA
+    tlh: ["SIla' / neSlo'", "ʂɪlɑʔ / nɛʂloʔ"],  // KLI New Klingon Words list (S and n pages), citing HolQeD v10n4p5 "SIla' — large mirror [larger than neSlo'] (HolQeD v10n4p5); neSlo' n — small mirror [smaller than SIla'] (HolQeD v10n4p5)" https://www.kli.org/about-klingon/new-klingon-words/n; IPA: Row mapping S → ʂ, I → ɪ, a → ɑ, e → ɛ, ' → ʔ (vIghro' /vɪɣroʔ/, bo'Degh /boʔɖɛɣ/). Two words split by mirror size, so both given
   },
 };

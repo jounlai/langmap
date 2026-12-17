@@ -751,6 +751,7 @@ WORDS.tuesday = {
     cmg: "mars",
     com: "count",
     kbp: "plain",
+    gez: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1441,5 +1442,6 @@ WORDS.tuesday = {
     cmg: ["ᠮᠢᠬᠮᠠᠷ", "miqmar"],  // English Wiktionary, Mongolian мягмар: Mongolian-script form and etymology (borrowed from Tibetan མིག་དམར mig dmar 'Mars') "мягмар (mjagmar), Mongolian script ᠮᠢᠬᠮᠠᠷ (miqmar): Tuesday; Borrowed from Tibetan མིག་དམར (mig dmar)" IPA: The row's transliteration-like IPA (meat ᠮᠢᠬ᠎ᠠ /miqa/, friday ᠪᠠᠰᠠᠩ /basaŋ/). Tibetan planetary day name like the row's existing Saturday ᠪᠢᠮᠪᠠ
     com: ["Waha Habiitʉ", "waha habiːtɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "Tapuharaabetuwahahabi / Puha Tabeeni Waha Habi / Waha Habiitʉ̠ Tuesday" https://www.webonary.work/comanche/?s=Tuesday&search=Search; IPA: row rule: ʉ=ɨ, double vowel = long; the shortest of the three listed forms
     kbp: ["piya", "pija"],  // Dictionnaire kabiye (SIL Togo, Webonary) "piya₁ -naa [ píyá, -náa ] • mardi n.m." https://www.webonary.work/kabiye/?s=mardi&search=Search; IPA: row rule y = j
+    gez: ["ሠሉስ", "saluːs"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. śalus; English index 'Tuesday śalus' "śalus 'after tomorrow, three (days), the third day of the week or month, Tuesday'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration; ś merged with s; u long per row style
   },
 };

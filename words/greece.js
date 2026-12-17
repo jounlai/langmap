@@ -704,6 +704,7 @@ WORDS.greece = {
     ar_eg: "ionia",
     sga: "graecia",
     ar_sa: "ionia",
+    hsn_yz: "hellas",
   },
   routes: {
     graecia: {"color":"#2563eb","emoji":"🏛️","en":"from Latin Graecia (Greece, Grèce, Греция)","ja":"ラテン語 Graecia から（Greece, Grèce, Греция）","ko":"라틴어 Graecia에서 (Greece, Grèce, Греция)","zh":"源自拉丁语 Graecia（Greece、Grèce、Греция）","yue":"源自拉丁文 Graecia（Greece、Grèce、Греция）","vi":"từ tiếng Latin Graecia (Greece, Grèce, Греция)","th":"จากละติน Graecia (Greece, Grèce, Греция)","id":"dari Latin Graecia (Greece, Grèce, Греция)","hi":"लैटिन Graecia से (Greece, Grèce, Греция)","de":"aus lateinisch Graecia (Greece, Grèce, Греция)","fr":"du latin Graecia (Greece, Grèce, Греция)","it":"dal latino Graecia (Greece, Grèce, Греция)","es":"del latín Graecia (Greece, Grèce, Греция)","pt":"do latim Graecia (Greece, Grèce, Греция)","ru":"от латинского Graecia (Greece, Grèce, Греция)","uk":"від латинського Graecia (Greece, Grèce, Греция)","ar":"من اللاتينية Graecia (Greece, Grèce, Греция)","he":"מהלטינית Graecia (Greece, Grèce, Греция)","sw":"kutoka Kilatini Graecia (Greece, Grèce, Греция)"},
@@ -1348,5 +1349,6 @@ WORDS.greece = {
     ar_eg: ["اليونان", "iljuːˈnaːn"],  // Lisaan Masry Egyptian Arabic Dictionary, 'Greece' (society: countries) "Greece n ... ilyoonaen / iil-ywnaen ا ِليونا َن" https://eu.lisaanmasry.org/online/search.php?language=EN&key=Greece&action=s; IPA: Lisaan Masry pronounced transliteration ilyoonaen [verifier: The entry gives ilyoonaen ا ِليونا َن (tagged MS). The draft's IPA shortens the 'oo' that the source writes long, so uː is restored]
     sga: ["Gréc", "ɡʲrʲeːɡ"],  // eDIL s.v. gréc (sense III, place name) "gréc n ā.f. … III n. l. Greece: assin Greíc uathmair, MacCarthy 146.16. ni do Tir Tairrngire [doriacht] son, acht isin nGreg, Laws i 20.29. asin Greic Moir, PH 570." https://dil.ie/26552; IPA: regular Old Irish spelling: the initial cluster is palatal before é (like cleite /ˈkʲlʲetʲe/), post-vocalic c = /ɡ/, and the ā-stem nominative ends in a non-palatal consonant
     ar_sa: ["اليونان", "aljuːnaːn"],  // en.wiktionary Hijazi Arabic اليونان (via kaikki.org) "اليونان (al-yūnān) /al.juː.naːn/, /al.joː.naːn/ — Greece (a country in Southeastern Europe)" https://en.wiktionary.org/wiki/اليونان; IPA: Wiktionary Hijazi IPA (first variant)
+    hsn_yz: ["希腊", "ʃʒ̍˧˧ la˩˩˨"],  // MCPDict 冷水灘 (《湖南永州话研究》) "冷水灘 希 ʃʒ̍33; 臘 la112"; IPA: Per-character readings
   },
 };

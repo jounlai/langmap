@@ -486,6 +486,17 @@ WORDS.wash = {
     iu: "plain",
     zdj: "joga",
     myp: "plain",
+    tlh: "plain",
+    sco: "waskan",
+    evn: "plain",
+    ks: "plain",
+    sid: "plain",
+    zap: "plain",
+    rif: "plain",
+    ig: "plain",
+    egy: "plain",
+    ar_ps: "ghasala",
+    ja_chu: "arapa",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -940,5 +951,16 @@ WORDS.wash = {
     iu: ["ᐅᐊᓴᖅ-", "uasaq"],  // fr.wiktionary 'laver' translations "* {{T|iu}} : {{trad-|iu|ᐅᐊᓴᖅ-|tr=[[uasaq-]]}}" https://fr.wiktionary.org/wiki/laver; IPA: Transliteration uasaq- given; verb stem with hyphen as in row
     zdj: ["uhosa", "uhosa"],  // fr.wiktionary 'laver' translations "* {{T|zdj}} : {{trad|zdj|-hosa|dif=uhosa}}, {{trad|zdj|-fua|dif=ufua}} (nguo)" https://fr.wiktionary.org/wiki/laver; IPA: Regular orthography; infinitive as in row
     myp: ["xopíi", "ʔopíi"],  // fr.wiktionary 'laver' translations "* {{T|myp}} : {{trad|myp|xopíi}}" https://fr.wiktionary.org/wiki/laver; IPA: Row convention x = ʔ, acute kept (pií /pií)
+    tlh: ["Say'moH", "ʂɑjʔmox"],  // Okrand, The Klingon Dictionary via en.wiktionary Appendix:Klingon Swadesh list "wash: Say'moH" https://en.wiktionary.org/wiki/Appendix:Klingon_Swadesh_list; IPA: Row mapping S → ʂ (SuD /ʂuɖ/), a → ɑ, ' → ʔ (mIl'oD /mɪlʔoɖ/), H → x (Hom /xom/)
+    sco: ["wash", "wɑʃ"],  // Dictionaries of the Scots Language (SND), entry WASH v. "WASH, verb; noun. ... [wɑʃ, South Mid Scots wɛʃ; Shetland wɪʃ]" https://dsl.ac.uk/entry/snd/wash; IPA: SND's stated pronunciation (general form [wɑʃ]); row uses bare stem like eat /iːt/
+    evn: ["авми", "aβmiː"],  // en.wiktionary Evenki entry авмӣ (also listed in the wash translation table) "авмӣ (awmī) /aβmiː/ — to wash (transitive); to bathe (intransitive)" IPA: Wiktionary IPA; matches row style девми /dʒɛβmiː/ (surface written without macron as in the row)
+    ks: ["چھَلُن", "tʃʰalun"],  // en.wiktionary Kashmiri entry چھَلُن (also in wash translation table) "chalun (छलुन) /t͡ʃʰalun/ — to wash or clean (clothes, a car, etc.)" https://en.wiktionary.org/wiki/چھَلُن; IPA: Wiktionary IPA; row writes چھ as tʃʰ (وُچھُن /vʊtʃʰʊn/) and uses the -un infinitive (eat کھیٛۆن)
+    sid: ["hayishshi", "hajiʃːi"],  // Dictionaria: Sidaama dictionary (Kjell Magne Yri & Steve Pepper 2019) "haiʃʃi | Verb | wash | hayishshi" https://dictionaria.clld.org/contributions/sidaama; IPA: the dictionary's phonemic form haiʃʃi; double consonant written ː and y=j as in the row (grass hayisso /hajisːo)
+    zap: ["riguiibiʼ", "ɾiɡiːbiʔ"],  // Dictionaria: Didxazá–Spanish–English Dictionary (2026) "riguiibi' | v | To wash. By extension, to clean someone out. | Lavarlo." https://dictionaria.clld.org/contributions/didxazageneral; IPA: orthography: r=ɾ (row eat ro /ɾo), ii=iː, '=ʔ
+    rif: ["ⵙⵙⵉⴰⴷ", "sːiað"],  // WOLD, Tarifiyt Berber vocabulary (Kossmann) "to wash | ssiađ | s ː i a θ | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/6; IPA: Kossmann's đ = ð. The CLDF segment column gives θ, which looks like a conversion slip, so the IPA follows the cited form ssiađ
+    ig: ["ịsa", "ɪ́sā"],  // en.wiktionary sá (Igbo verb, with inherent tone) "Igbo … (inherent tone) /sá/ … # to wash, to scrub. Ana m asa efere. 'I am washing plates.'" https://en.wiktionary.org/wiki/sa; IPA: root /sá/ (high) put in the row's infinitive pattern i/ị- + high root → high–mid, as in eat iri /íɾī and drink ịṅụ /ɪ́ŋʊ̄ (ị by vowel harmony with a)
+    egy: ["𓇋𓂝", "iaːi"],  // Wiktionary 'jꜥj' (Egyptian), refs TLA 21550, Wb I 39.2–17, Faulkner CDME p.10, Allen 2010 p.190 "jꜥj 𓇋𓂝 — transitive verb 'wash' (the body, limbs, clothes; to wash one's hand before a meal); Egyptological pronunciation 'iai'" https://en.wiktionary.org/wiki/jꜥj; IPA: Egyptological conventional pronunciation 'iai' stated by source (row style has no length on this convention) [verifier: The meaning 'to wash (the body, limbs, clothes…)' is confirmed, and the page shows the head form as 𓇋𓂝. The page gives the Egyptological pronunciation as /iɑːi/]
+    ar_ps: ["يغسل", "ˈjiɣsil"],  // English Wiktionary, غسل — South Levantine Arabic section "{{ajp-IPA|ḡasal<p:ˈɣa.sal>}} {{ajp-verb|I|tr=ḡasal|pres=بغسل|prestr=biḡsil}} # to wash (things)" https://en.wiktionary.org/wiki/%D8%BA%D8%B3%D9%84#South_Levantine_Arabic; IPA: The source gives the present biḡsil. The row cites verbs in the bare y-imperfect with initial stress (ياكل ˈjaːkol, يشرب ˈjiʃrab), so b- becomes y-: jiɣsil.
+    ja_chu: ["洗ふ", "aɾaɸu"],  // 精選版 日本国語大辞典 (via kotobank), あらう【洗】 "あら・う あらふ【洗】〘他動詞 ワ行五（ハ四）〙水などでよごれを落とす。… 太平記(14C後)一三「憂世の耳を可レ洗(アラフべき)便りに成ぬと」" https://kotobank.jp/word/%E6%B4%97%E3%81%86; IPA: Historical kana あらふ, attested in the 14th-century 太平記. Written the same way as the row's other ハ四 verbs (言ふ iɸu, 食ふ kuɸu).
   }
 };

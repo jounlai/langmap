@@ -569,6 +569,17 @@ WORDS.horn = {
     pcd: "kerh",
     kim: "bunur",
     cjs: "bunur",
+    nrf: "kerh",
+    kea: "plain",
+    cbk: "kerh",
+    kok: "kerh",
+    gn: "plain",
+    jup: "plain",
+    lzz: "plain",
+    qwc: "plain",
+    h_tagalog: "sungay",
+    ko_hg: "spul",
+    ar_tn: "qarn",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1115,5 +1126,16 @@ WORDS.horn = {
     pcd: ["corne", "kɔʁn"],  // French Wiktionary, entry corne (picard) "corne (nom, picard) — Corne." https://fr.wiktionary.org/wiki/corne; IPA: row orthography rule (ors→ɔʁs, final e mute)
     kim: ["миис", "miːs"],  // French Wiktionary, entry миис (tofalar) "миис — Corne." IPA: row rule: doubled vowel = ː
     cjs: ["мӱӱс", "myːs"],  // French Wiktionary, entry мӱӱс (shor) "мӱӱс — Corne, excroissance chez les animaux." IPA: row rule doubled vowel ː
+    nrf: ["cône", "kon"],  // en.wiktionary cône (Norman), via kaikki.org "cône noun (feminine): horn; IPA /kon/" https://en.wiktionary.org/wiki/cône; IPA: Wiktionary IPA /kon/
+    kea: ["tchifri", "ˈtʃifɾi"],  // en.wiktionary tchifri (Kabuverdianu), via kaikki.org "tchifri noun: horn" https://en.wiktionary.org/wiki/tchifri; IPA: ALUPEC orthography (tch = tʃ, r = ɾ) with penultimate stress as in the row (ˈpɛdɾɐ, ˈkume)
+    cbk: ["cuerno", "ˈkweɾno"],  // en.wiktionary cuerno (Chavacano), via kaikki.org "cuerno noun: horn (of an animal)" https://en.wiktionary.org/wiki/cuerno; IPA: Spanish-based orthography as in the row (fuego /ˈfweɡo/, piedra /ˈpjedɾa/)
+    kok: ["शींग", "ʃiːŋɡ"],  // en.wiktionary शींग (Konkani), via kaikki.org "शींग noun: horn (of an animal) (Plural: शिङा (śiṅā))" https://en.wiktionary.org/wiki/शींग; IPA: regular Devanagari reading with final schwa deleted, as in the row (रूख ɾuːkʰ)
+    gn: ["tatĩ", "tatĩ"],  // en.wiktionary tatĩ (Paraguayan Guarani), via kaikki.org "tatĩ noun: horn; antler" https://en.wiktionary.org/wiki/tatĩ; IPA: regular Guaraní orthography (ĩ nasal), as in the row (tata /tata/)
+    jup: ["cǎnʼ", "cǎnʼ"],  // WOLD Hup vocabulary (Epps) "4-17 'the horn': cǎn' (c ǎ n')" https://wold.clld.org/vocabulary/39; IPA: WOLD form; glottalisation apostrophe written ʼ as in row (bʼɔk)
+    lzz: ["ნქრა", "nkʰra"],  // en.wiktionary (Kaikki) Laz 'ნქრა' "ნქრა (nkra) noun 'horn'; akin to Georgian რქა" https://en.wiktionary.org/wiki/ნქრა; IPA: Regular Laz Georgian-script values as used in row (ქ = kʰ, cf. ოფშა opʰʃa)
+    qwc: ["waqra", "waqɾa"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru llamada lengua Qquichua (1608), archive.org vocabulariodelal01gonz "Huaccra. Cuerno. … Huaccrayoc. Cosa que tiene cuernos." https://archive.org/download/vocabulariodelal01gonz/vocabulariodelal01gonz_djvu.txt; IPA: Colonial spelling huaccra = waqra (hua=w, cc=q) in the row's normalized orthography; row writes r as ɾ (ɾumi, uɾqu)
+    h_tagalog: ["ᜐᜓᜅᜌ᜔", "ˈsuŋaj"],  // Noceda & Sanlúcar, Vocabulario de la lengua Tagala (1754), archive.org vocabulariodelal00noce "Sungay. pp. Cuerno. También … á modo de cuernos." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda marks pp. = penultimate stress (modern Tagalog has sungáy with final stress; the 1754 value is kept as the source states it, so a verifier should check it). Baybayin with virama as in the row
+    ko_hg: ["뿌다구", "p͈udaɡu"],  // 우리말샘, 지역어(방언) entry 뿌다구 "뿌다구 「001」 「명사」 「방언」 ‘뿔’의 방언(평북, 함남)." https://opendict.korean.go.kr/search/searchResult?query=뿌다구; IPA: Regular hangul reading in row style (ㅃ=p͈ as in row 뿌레기 /p͈uɾeɡi/; intervocalic lenis voiced)
+    ar_tn: ["قرن", "ɡarn"],  // Derja Ninja Tunisian Arabic dictionary (derja.ninja), entry horn "horn — ڨَرْنْ garn. The sheep's horn is large. الڨَرْنْ مْتَعْ الكَبْشْ كْبِيرْ lgarn mta3 lkabch kbiyr" https://derja.ninja/search?search=horn&script=english; IPA: Fully vocalised source spelling ڨَرْنْ (g-a-r-n); row writes /ɡ/ with ق (برتقان /bortɡeːn/)
   }
 };

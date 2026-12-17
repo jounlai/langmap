@@ -627,6 +627,7 @@ WORDS.tomato = {
     alq: "other",
     xal: "apple",
     iu: "unknown",
+    zh_hf: "foreign",
   },
   routes: {
     nahuatl: {"color":"#dc2626","emoji":"🌽","en":"from Nahuatl tomatl","ja":"ナワトル語 tomatl から","ko":"나우아틀어 tomatl에서","zh":"源自纳瓦特尔语 tomatl","yue":"源自納瓦特爾語 tomatl","vi":"từ tiếng Nahuatl tomatl","th":"จากภาษานาวาตล์ tomatl","id":"dari bahasa Nahuatl tomatl","hi":"नाहुआत्ल tomatl से","de":"aus Nahuatl tomatl","fr":"du nahuatl tomatl","it":"dal nahuatl tomatl","es":"del náhuatl tomatl","pt":"do náuatle tomatl","ru":"из науатль tomatl","uk":"з науатль tomatl","ar":"من الناواتلية tomatl","he":"מנאוואטל tomatl","sw":"kutoka Kinahuatl tomatl"},
@@ -1239,5 +1240,6 @@ WORDS.tomato = {
     alq: ["oshinimin", "oʃinimin"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     xal: ["помидор", "pomidor"],  // Russian Wiktionary помидор (Kalmyk section) "= Калмыцкий = помидор, сущ.; Значение: (ботан.) помидор, томат (растение, Solanum lycopersicum); Этимология: от русск. помидор" IPA: Regular Kalmyk Cyrillic spelling, with no stress mark as in the row (һал ɣal, усн usn̩)
     iu: ["ᒥᓗᑦᓱᑳᒐᖅ", "milutsukaːɡaq"],  // en.wiktionary Inuktitut ᒥᓗᑦᓱᑳᒐᖅ (Latinized milutsukaagaq); also in ru.wiktionary помидор translations (milutsukaagaq) "ᒥᓗᑦᓱᑳᒐᖅ (Latinized as milutsukaagaq, plural milutsukaagait) ... tomato"; IPA: Regular syllabics as the row uses them (ᒍ = ɡ as in ᐊᔭᒍᑕᖅ /ajaɡutaq; ᑳ long)
+    zh_hf: ["洋柿子", "jiɑ̃˦˥ sɿ˥˩ tə"],  // Wiktionary dial-syn 番茄 (Hefei: 洋柿子, 番茄, 西紅柿); readings MCPDict 合肥 "Hefei | 洋柿子 , 番茄 , 西紅柿; MCPDict 合肥 洋 jiɑ̃2(45), 柿 sɿ5(51)" https://en.wiktionary.org/wiki/番茄; IPA: MCPDict Hefei; suffix 子 written tə as in the row's 鼻子 piəʔ˦ tə
   },
 };

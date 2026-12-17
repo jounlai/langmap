@@ -666,6 +666,20 @@ WORDS.smoke = {
     saq: "plain",
     swb: "mujiki",
     zdj: "mujiki",
+    tlh: "plain",
+    vot: "sauvu",
+    crk: "plain",
+    cr: "plain",
+    ptrk: "tutun",
+    ojp: "yan",
+    sid: "plain",
+    rif: "plain",
+    car: "plain",
+    jup: "plain",
+    pal: "dhuhmos",
+    otk: "tutun",
+    h_tagalog: "qasu",
+    emy: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1299,5 +1313,19 @@ WORDS.smoke = {
     saq: ["mpuro", "mpuro"],  // SIL Webonary, Samburu dictionary "mpuro m-púɾó a-puru pl. mpurochi m-púɾóci ... n. f. smoke" https://www.webonary.work/samburu/?s=smoke; IPA: the dictionary's transcription m-púɾó, in the row's r style
     swb: ["mwesi", "mwesi"],  // fr.wiktionary, mwesi (Shimaoré) "mwesi, nom : Fumée." https://fr.wiktionary.org/wiki/mwesi; IPA: regular orthography
     zdj: ["djosi", "dʒosi"],  // fr.wiktionary, djosi (Shingazidja) "djosi \d͡ʒosi\ : Fumée." https://fr.wiktionary.org/wiki/djosi; IPA: the entry's IPA, with dʒ written without the tie bar as in the row (madji /madʒi)
+    tlh: ["tlhIch", "tɬɪtʃ"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-17-tlh) "tlhIch | n | smoke" https://github.com/De7vID/klingon-assistant-data; IPA: standard Klingon orthography (TKD guide) as in row tlhutlh /tɬutɬ, mach /mɑtʃ
+    vot: ["savu", "ˈsavu"],  // en.wiktionary 'savu' (Votic; ref. VKS s.v. savvu) "savu (alt. savvu) /ˈsɑvu/: smoke" https://en.wiktionary.org/wiki/savu; IPA: Wiktionary IPA, /a/ as in row juvva /ˈjuvːa
+    crk: ["ᑲᐢᑳᐸᐦᑌᐤ", "kaskaːpahteːw"],  // itwêwina Plains Cree Dictionary (CW 2001; AECD) "kaskâpahtêw — Naming word … NI-2 … kaskâpahtêw- smoke CW; (ni) smoke AECD" https://itwewina.altlab.app/search?q=kaskapahtew; IPA: SRO rule (â=aː, ê=eː); noun reading (NI-2) of the entry, not the verb 'it is smoky'
+    cr: ["ᑲᐢᑳᐸᐦᑌᐤ", "kaskaːpahteːw"],  // itwêwina Plains Cree Dictionary (CW 2001; AECD) "kaskâpahtêw … NI-2 … smoke CW" https://itwewina.altlab.app/search?q=kaskapahtew; IPA: SRO rule; same Plains Cree conventions as the cr row
+    ptrk: ["*tütün", "tytyn"],  // Starostin–Dybo–Mudrak, Etymological Dictionary of the Altaic Languages, Turkic etymology database (StarlingDB) "Proto-Turkic: *tüt-ün, *tüt-süg … Meaning: 1 to smoke 2 smoke … Old Turkic: tütün … Turkish: tütün 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&first=1&text_meaning=smoke&method_meaning=substring; IPA: reconstruction notation; the row's IPA is the form without the asterisk (ü=y, as sun *kün /kyn)
+    ojp: ["煙", "keburi"],  // 精選版 日本国語大辞典 via kotobank (けぶり【煙・烟】); en.wiktionary 煙 Etymology 3 "けぶり【煙・烟】〘名詞〙(後世は「けむり」)… [初出の実例]「志賀の海人の塩焼く煙風をいたみ立ちは上らず山にたなびく」(万葉集 七・一二四六)" https://kotobank.jp/word/%E7%85%99-59978; IPA: Wiktionary gives /keburi/ (→ later /kemuri/). The sources do not say whether ke is kō-rui or otsu-rui, so it is written as plain e
+    sid: ["wiliile", "wiliːle"],  // Dictionaria: Sidaama dictionary (Yri & Pepper 2019) "wiliile | Noun | smoke | T (FEM) | wiliile" https://dictionaria.clld.org/contributions/sidaama; IPA: the dictionary's phonemic form; ii=iː
+    rif: ["ⴷⴷⴻⵅⵅⴰⵏ", "dːəxːan"],  // WOLD, Tarifiyt Berber vocabulary (Kossmann) "the smoke | ddəxxan | dː ə xː a n | 1. clearly borrowed" https://wold.clld.org/vocabulary/6; IPA: WOLD segments (an Arabic loan, but it is the everyday word WOLD lists)
+    car: ["ekyine", "ekɨine"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "the smoke | ekɨine | e k ɨ i n e" https://wold.clld.org/vocabulary/38; IPA: WOLD segments; ɨ→y by the row's spelling
+    jup: ["jʼɨ̌k", "jʼɨ̌k"],  // WOLD, Hup vocabulary (Patience Epps) "the smoke | j’ɨ̌k | ɟ’ ɨ̌ k | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD form, spelled like the row's fog cell jʼɨ̌k (the same word: smoke/fog polysemy). The row uses surface=IPA
+    pal: ["𐭣𐭥𐭲", "duːd"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "dūd [dwt' | M dwd, N ~] smoke. (English index: smoke dūd)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription dūd; Pahlavi spelling dwt rendered in the row's Inscriptional Pahlavi letters as in 𐭣𐭫𐭧𐭲 draxt
+    otk: ["𐱅𐰇𐱅𐰇𐰤", "tytyn"],  // Clauson, EDPT (1972), s.v. tütün "D tütün Dev. N. fr. tüte:-, 'smoke'. ... Uyğ. viii ff. Man. tamğakında kara tütün taşıkar 'black smoke comes out of her throat' M II 11, 20: Bud. tütsügnüŋ tütüni 'the smoke of incense'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription tütün; row writes ü as y (syt 𐰾𐰇𐱅) with front-series t² and n²
+    h_tagalog: ["ᜀᜐᜓ", "aˈso"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754) "Asó. pc. Humo. ... (Spanish-Tagalog part: Humo ingenere. Asó. pc.)" https://archive.org/details/vocabulariodelal00noce; IPA: accent on ó and 'pc.' = final stress; modern Tagalog asó /ʔaˈso/ 'smoke'; row omits initial ʔ (apuj, ina)
+    emy: ["butzʼ", "butsʼ"],  // Boot, Classic Maya–English Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "butz' n. smoke » BUTZ'?-tz'i > butz' "smoke" ... » K'AK'-k'a-BUTZ'?-tz'i > k'ak' butz' "fire (&) smoke" K5645" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Mayanist orthography tz' = ejective tsʼ (row kʼahkʼ /kʼahkʼ/); logogram reading marked tentative by Boot but the -tz'i complement fixes the final consonant
   }
 };

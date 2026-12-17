@@ -643,6 +643,31 @@ WORDS.sky = {
     dlg: "plain",
     ale: "plain",
     cjs: "tangri",
+    kok: "plain",
+    ak: "plain",
+    crk: "plain",
+    cr: "plain",
+    ptrk: "tangri",
+    tzh: "plain",
+    zap: "plain",
+    rif: "plain",
+    pal: "hacma",
+    qwc: "plain",
+    emy: "plain",
+    h_tagalog: "langic",
+    zh_kf: "tian",
+    zh_jh: "tian",
+    zh_km: "tian",
+    zh_hf: "tian",
+    zh_wh: "tian",
+    zh_jiao: "tian",
+    zh_zz: "tian",
+    yue_nn: "tian",
+    yue_gz: "tian",
+    wuu_hz: "tian",
+  },
+  family2: {
+    hi: "akasa",
   },
   routes: {
     caelum: {"color":"#d97706","emoji":"☁️","en":"Latin caelum (cielo, ciel, céu)","ja":"ラテン語 caelum (cielo, ciel, céu)","ko":"라틴어 caelum (cielo, ciel, céu)","zh":"拉丁语 caelum (cielo, ciel, céu)","yue":"拉丁語 caelum (cielo, ciel, céu)","vi":"tiếng Latinh caelum (cielo, ciel, céu)","th":"ภาษาละติน caelum (cielo, ciel, céu)","id":"bahasa Latin caelum (cielo, ciel, céu)","hi":"लातिन caelum (cielo, ciel, céu)","de":"lateinisch caelum (cielo, ciel, céu)","fr":"le latin caelum (cielo, ciel, céu)","it":"il latino caelum (cielo, ciel, céu)","es":"el latín caelum (cielo, ciel, céu)","pt":"o latim caelum (cielo, ciel, céu)","ru":"латинское caelum (cielo, ciel, céu)","uk":"латинське caelum (cielo, ciel, céu)","ar":"اللاتينية caelum (cielo، ciel، céu)","he":"הלטינית caelum (cielo, ciel, céu)","sw":"Kilatini caelum (cielo, ciel, céu)"},
@@ -1256,5 +1281,27 @@ WORDS.sky = {
     dlg: ["каллаан", "kalːaːn"],  // fr.wiktionary 'каллаан' (Dolgan) "каллаан — Ciel." IPA: row Cyrillic rule, doubled letters → ː (каар /kaːr)
     ale: ["inkax̂", "inkaχ"],  // fr.wiktionary 'inkax̂' (Aleut; ref R:aleut) "inkax̂ — Ciel." https://fr.wiktionary.org/wiki/inkax̂; IPA: row orthography x̂→χ (kinkax̂ /kinkaχ)
     cjs: ["тегри", "teɡri"],  // fr.wiktionary 'тегри' (Shor); ru.wiktionary небо (cjs: тегри) "тегри — Ciel." IPA: regular Shor Cyrillic
+    kok: ["मळब", "məɭəb"],  // IndoWordNet (CFILT, IIT Bombay), Konkani synset 2176 (linked to Hindi आकाश 'the atmosphere and outer space as viewed from the earth') "synonyms: ["मळब", "आकाश", "अंबर"]; example "मळबांत काळीं कुपा आयल्यांत"" https://www.cfilt.iitb.ac.in/indowordnet/fetch_synset?synset_id=2176&langno=8&pos=noun; IPA: Devanagari read by the row's rule: inherent vowel /ə/, final schwa dropped, ळ = /ɭ/ (cf. बसप /bəsəp/)
+    ak: ["wim", "wim"],  // Christaller, A Dictionary of the Asante and Fante Language called Tshi (Twi) (1881), s.v. e-wim' and soro; English Wiktionary sky translations (Akan: wim) "e-wim', ... 1. the air, atmosphere, firmament, heaven ...; [soro] gs. atew, the sky has cleared up, cf. wim atew" https://archive.org/download/dictionaryofasan00chriuoft/dictionaryofasan00chriuoft_djvu.txt; IPA: regular Akan orthography read the same way as the row (no tone marks, cf. owia /owia/)
+    crk: ["ᑮᓯᐠ", "kiːsik"],  // itwêwina Plains Cree Dictionary (ALTLab), citing Wolvengrey, Cree: Words (CW, 2001) and Maskwacîs Dictionary (MD, 1998) "kîsik — Naming word … kîsikw- sky [CW] The sky. MD" https://itwewina.altlab.app/search?q=kîsik; IPA: SRO kîsik read by the regular SRO→IPA rule the row already uses (î=iː); syllabics ᑮᓯᐠ spelled as in the row's eye ᒥᐢᑮᓯᐠ
+    cr: ["ᑮᓯᐠ", "kiːsik"],  // itwêwina Plains Cree Dictionary (CW 2001; MD 1998) "kîsik … sky [CW] The sky. MD" https://itwewina.altlab.app/search?q=kîsik; IPA: same as the crk cell; the cr row uses the same Plains Cree SRO/syllabics as crk (water ᓂᐱᕀ, fire ᐃᐢᑯᑌᐤ)
+    ptrk: ["*teŋri", "teŋri"],  // EDAL Turkic etymology (StarlingDB) "*teŋri / *taŋrɨ … Meaning: 1 god 2 sky, heaven … Old Turkic: teŋri 2 (Orkh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&first=1&text_meaning=sky&method_meaning=substring; IPA: reconstruction notation; Orkhon sense 2 'sky'
+    tzh: ["chʼulchan", "tʃʼultʃan"],  // Dictionaria: Tseltal-Spanish multidialectal dictionary (Polian 2020) "ch'ulchan | n. | cielo | heaven sky" https://dictionaria.clld.org/contributions/tseltal; IPA: practical orthography ch=tʃ, chʼ=tʃʼ, as in the row's smoke chʼahil /tʃʼahil
+    zap: ["guibaʼ", "ɡibaʔ"],  // Dictionaria: Didxazá–Spanish–English Dictionary (Pérez Báez, Kaufman & Brendel 2026) "guiba' | s | Sky, firmament. | Cielo, firmamento. | sky" https://dictionaria.clld.org/contributions/didxazageneral; IPA: Isthmus Zapotec spelling gu(i)=ɡ, '=ʔ, as in the row's fire gui /ɡi and smoke guʼxhuʼ /ɡuʔʃuʔ
+    rif: ["ⴰⵊⴻⵏⵏⴰ", "aʒənːa"],  // WOLD, Tarifiyt Berber vocabulary (Maarten Kossmann), via lexibank/wold CLDF "the sky | ažənna | a ʒ ə nː a | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/6; IPA: WOLD segments; Tifinagh spelled by the row's conventions (ⵊ=ʒ as in thunder ⴰⵊⵊⴰⵊ, ⴻ=ə as in snow ⴰⴷⴼⴻⵔ, geminate written double)
+    pal: ["𐭠𐭮𐭬𐭠𐭭", "aːsmaːn"],  // en.wiktionary Persian آسمان, etymology: inherited from Middle Persian 𐭠𐭮𐭬𐭠𐭭 (ts=āsmān), from Old Persian asmānam, PIr *Hácmā "Middle Persian asmān — Inscriptional Pahlavi 𐭠𐭮𐭬𐭠𐭭 (ʾsmʾn); Pahlavi ʾsmʾn' [MacKenzie 1971]; PIr *Hácmā 'sky, heaven'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Iranian/H%C3%A1cm%C4%81; IPA: MacKenzie transcription asmān, rendered in the row's style (long vowels as ː) [verifier: The Proto-Iranian page cited does not list a Middle Persian descendant of 'sky' (only the derived word asmāngōn 'sky blue'), so the quoted text is not on that p]
+    qwc: ["hanaq pacha", "hanaq patʃa"],  // González Holguín 1608, Vocabulario (archive.org vocabulariodelal01gonz) "Hanacpacha, o hanan pacha. El cielo." https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial Hanac pacha normalized to the row's orthography (q uvular, ch = tʃ)
+    emy: ["chan", "tʃan"],  // Erik Boot 2009, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb) "chan (3) n. sky » CHAN-na > chan 'sky'" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Mayanist orthography used by the row (ch = tʃ)
+    h_tagalog: ["ᜎᜅᜒᜆ᜔", "ˈlaŋit"],  // Noceda & Sanlúcar 1754, Vocabulario de la lengua tagala (archive.org vocabulariodelal00noce) "Langit. pp. El Cielo." https://archive.org/details/vocabulariodelal00noce; IPA: 'pp.' (penultima producta) = penultimate stress; Baybayin spelled per the row's conventions
+    zh_kf: ["天", "tʰian˨˦"],  // MCPDict 開封 (《河南开封方言语音研究》) "開封 天 tʰian 陰平 = 24"; IPA: 陰平=24, same as the row's 妈 ma˨˦
+    zh_jh: ["天", "tʰian˧˩"],  // MCPDict 新南京 (《南京市志》《南京方言语音研究》) "新南京 天 tʰian 陰平 = 31"; IPA: 陰平=31, same as the row's 妈 ma˧˩
+    zh_km: ["天", "tʰiɛ˦˦"],  // nasalisation left unwritten as in the row's other 天 cells; MCPDict 昆明 (《昆明话音档》) "昆明 天 tʰiɛ̃ 陰平 = 44"; IPA: 陰平=44, same as the row's 妈 mᴀ˦˦
+    zh_hf: ["天", "tʰĩ˨˩˨"],  // MCPDict 合肥 (native-speaker table) "合肥 天 tʰĩ 陰平 = 212"; IPA: 陰平=212, same as the row's 妈 ma˨˩˨; 水 ʂuɪ˨˦ / 黃 xuɑ̃˦˥ match the row
+    zh_wh: ["天", "tʰiɛn˥˥"],  // MCPDict 武漢 (《武汉方言研究》) "武漢 天 tʰiɛn 陰平 = 55"; IPA: 陰平=55, same as the row's 妈 ma˥˥
+    zh_jiao: ["天", "tʰiã˨˩˧"],  // MCPDict 青島 (《青岛话音档》) "青島 天 tʰiã 陰平 = 213"; IPA: 陰平=213, same as the row's 妈 ma˨˩˧
+    zh_zz: ["天", "tʰian˨˦"],  // MCPDict 鄭州 (《郑州方言志》) "鄭州 天 tʰian 陰平 = 24"; IPA: 陰平=24, same as the row's 妈 ma˨˦; 黃 xuaŋ˦˨ matches the row
+    yue_nn: ["天", "tʰin˥˥"],  // MCPDict 南寧 (南寧白話 單字音表) "南寧 天 tʰin 陰平 = 55"; IPA: Tone stated; Yue siblings use 天 for sky
+    yue_gz: ["天", "tʰin˥˨"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 天 tʰin 陰平 = 52"; IPA: 陰平=52, same as the row's 妈 maː˥˨
+    wuu_hz: ["天", "tʰiᴇ̃˧˧"],  // MCPDict 杭州 (《杭州话音档》) "杭州 天 tʰiᴇ̃ (陰平 33)"; IPA: 陰平=33, same as the row's 妈 mɑ˧˧; 水/火/黃 match the row
   }
 };

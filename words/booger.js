@@ -185,6 +185,9 @@ WORDS.booger = {
     mqy: "nosedung",
     bah: "goblin",
     ja_edo: "nosedung",
+    nci: "nosedung",
+    ko_bus: "crust",
+    ko_yb: "crust",
   },
   routes: {
     nosedung: {"color":"#92400e","emoji":"💩","en":"the nose's dung (鼻屎, crotte de nez, tahi hidung)","ja":"鼻のふん (鼻屎, crotte de nez, tahi hidung)","ko":"코의 똥 (鼻屎, crotte de nez, tahi hidung)","zh":"鼻子的屎 (鼻屎, crotte de nez, tahi hidung)","yue":"鼻嘅屎 (鼻屎, crotte de nez, tahi hidung)","vi":"phân của mũi (鼻屎, crotte de nez, tahi hidung)","th":"ขี้ของจมูก (鼻屎, crotte de nez, tahi hidung)","id":"tahi hidung (鼻屎, crotte de nez, tahi hidung)","hi":"नाक की टट्टी (鼻屎, crotte de nez, tahi hidung)","de":"der Kot der Nase (鼻屎, crotte de nez, tahi hidung)","fr":"la crotte du nez (鼻屎, crotte de nez, tahi hidung)","it":"la cacca del naso (鼻屎, crotte de nez, tahi hidung)","es":"la caca de la nariz (鼻屎, crotte de nez, tahi hidung)","pt":"o cocó do nariz (鼻屎, crotte de nez, tahi hidung)","ru":"носовой помёт (鼻屎, crotte de nez, tahi hidung)","uk":"носовий послід (鼻屎, crotte de nez, tahi hidung)","ar":"براز الأنف (鼻屎، crotte de nez، tahi hidung)","he":"צואת האף (鼻屎, crotte de nez, tahi hidung)","sw":"mavi ya pua (鼻屎, crotte de nez, tahi hidung)"},
@@ -318,5 +321,8 @@ WORDS.booger = {
     mqy: ["ta'i isung", "taʔi isuŋ"],  // Lon et al. 2018 Kamus.
     bah: ["boogie", "buɡi"],  // Holm & Shilling (1982) Dictionary of Bahamian English (archive.org dictionaryofbaha00holm, full-text search).
     ja_edo: ["鼻糞", "hanakɯso"],  // Nihon Kokugo Daijiten 'はな‐くそ【鼻糞・鼻屎】' via kotobank "① 鼻孔の中で、鼻汁とほこりがまじって固まったもの。〔羅葡日辞書（1595）〕 ② …「いろいろに・わびていなして鼻くそめ」(雑俳・三また竹（1730‐36頃）)" https://kotobank.jp/word/鼻糞-603609; IPA: Kana reading はなくそ from the headword; ɯ as in this row's midzɯ
+    nci: ["yacacuitlatl", "jakaˈkʷitɬatɬ"],  // Molina 1571 Vocabulario, cited in en.wiktionary 'yacacuitlatl' (Classical Nahuatl) "M Ocos de narizes. yacacuitlatl … 'nasal mucus'; IPA [ja.kaˈkʷi.t͡ɬat͡ɬ]" https://en.wiktionary.org/wiki/yacacuitlatl; IPA: Wiktionary pronunciation, tie bars dropped to match row (tlētl /tɬeːtɬ)
+    ko_bus: ["코따까리", "kʰot͈ak͈aɾi"],  // 우리말샘 (opendict.korean.go.kr), entry 코-따까리 "코-따까리 「001」 ‘코딱지’의 방언(경상, 중국 흑룡강성)." https://opendict.korean.go.kr/search/searchResult?query=코딱지; IPA: Regular Hangul reading in the row's narrow style (tense ͈, aspirated ʰ, intervocalic ɾ), as in ko_bus 코끼리 kʰok͈iɾi
+    ko_yb: ["코딱쟁이", "kʰot͈ak̚tɕ͈ɛŋi"],  // 우리말샘, entry 코-딱쟁이 "코-딱쟁이 「001」 ‘코딱지’의 방언(경기, 경북, 중국 길림성)." https://opendict.korean.go.kr/search/searchResult?query=코딱지; IPA: Regular Hangul reading. Copied the pattern of sibling ko_jl 케딱쟁이 kʰet͈ak̚tɕ͈ɛŋi. Yanbian is in Jilin province (중국 길림성).
   },
 };

@@ -347,6 +347,11 @@ WORDS.revolution = {
     zh_tang: "mandate",
     zh_wenyan_edu: "mandate",
     ja_kanbun: "mandate",
+    zh_han: "mandate",
+    zh_yuan: "mandate",
+    ja_heian: "mandate",
+    ja_chu: "mandate",
+    vi_nom: "mandate",
   },
   family2: {
     lez: "overturn",
@@ -368,6 +373,11 @@ WORDS.revolution = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        vi_nom: "shift",
+        ja_chu: "shift",
+        ja_heian: "shift",
+        zh_yuan: "shift",
+        zh_han: "shift",
         ja_kanbun: "shift",
         zh_wenyan_edu: "shift",
         zh_tang: "shift",
@@ -659,6 +669,11 @@ WORDS.revolution = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        vi_nom: "geming",
+        ja_chu: "geming",
+        ja_heian: "geming",
+        zh_yuan: "geming",
+        zh_han: "geming",
         ja_kanbun: "geming",
         zh_wenyan_edu: "geming",
         zh_tang: "geming",
@@ -1232,5 +1247,10 @@ WORDS.revolution = {
     zh_tang: ["革命", "kəɨjk miajŋ"],  // en.wiktionary 革命 (Classic of Changes 革卦 湯武革命) with Middle Chinese Pulleyblank readings from en.wiktionary 革 and 命 "革命: 'to revolt' ... Attested earliest in the Classic of Changes, Book of Documents ... 湯武革命; 革 Pulleyblank /kəɨjk̚/; 命 Pulleyblank /miajŋH/" https://en.wiktionary.org/wiki/革命; IPA: Pulleyblank EMC as the row uses (名 miajŋ, 百 paɨjk); tone mark dropped per row
     zh_wenyan_edu: ["革命", "kaːk˧ mɪŋ˨"],  // en.wiktionary 革命 (Classic of Changes 湯武革命; Cantonese Jyutping) "Attested earliest in the Classic of Changes ... 湯武革命 ... Jyutping: gaak3 ming6" https://en.wiktionary.org/wiki/革命; IPA: Jyutping gaak3 ming6 converted in row style (星 sɪŋ˥, 石 sɛːk˨)
     ja_kanbun: ["革命", "kakɯmeː"],  // デジタル大辞泉 via kotobank, かく‐めい【革命】 "《「易経」革卦の「湯武命を革あらため、天に順したがいて人に応ず」から》 被支配階級が時の支配階級を倒して政治権力を握り…" https://kotobank.jp/word/革命; IPA: kana かくめい stated by the dictionary; row writes ei as /eː/ (流星 ɾʲɯːseː)
+    zh_han: ["革命", "krǝ̄k mriŋh"],  // Word: 易經 革卦 ' 湯武革命' (cited in 日本国語大辞典 via kotobank, and in the zh_tang cell's source). Readings: StarLing bigchina 革 and 命 "革: Eastern Han Chinese: krǝ̄k; 命: Eastern Han Chinese: mriŋh, 'to order, command ... mandate'. 日国: 「〔易経‐革卦〕... 王朝が改まること」" https://kotobank.jp/word/革命; IPA: StarLing Eastern Han readings for each character. The zh_tang row has 革命 on the same I Ching basis.
+    zh_yuan: ["革命", "kiai miəŋ"],  // Word: I Ching 革命 (classical term, still current; see the zh_tang cell). Readings: MCPDict 中原音韻 data "中原音韻: 格隔革骼 ki̯ai3/kiai3/...; 命暝 miəŋ4/miəŋ4/..." https://mcpdict.sourceforge.io/; IPA: MCPDict 中原音韻, second notation, the one the row uses (水 ʂui, 雲 iuən, 島 tɑu agree with it). Tone numbers dropped as in the row.
+    ja_heian: ["革命", "kakumei"],  // 精選版 日本国語大辞典 (kotobank), 革命 sense ① "王朝が改まること。... [初出の実例]「天道革命之運、君臣尅賊之期」(出典：本朝文粋（1060頃）七・奉菅右相府書〈三善清行〉)" https://kotobank.jp/word/革命; IPA: Kan-on readings kaku + mei in the row's broad Heian style (midu, ɸaɸa). The Heian diphthong ei is kept.
+    ja_chu: ["革命", "kakumei"],  // 精選版 日本国語大辞典 (kotobank), 革命 sense ①/⑤ "「前代を改を革命と云ぞ。嘉吉元年辛酉は革命之年ぞ」(出典：史記抄（1477）三)" https://kotobank.jp/word/革命; IPA: Kan-on reading kakumei in the row's broad Middle Japanese style (midzu, ɸi)
+    vi_nom: ["革命", "kac˧˥ maːŋ˧˨ʔ"],  // English Wiktionary, cách mạng (Vietnamese) "{{vi-etym-sino|革命}}, from Japanese 革命 'revolution' ... # revolution" https://en.wiktionary.org/wiki/cách_mạng; IPA: Copied from the vi row's cách mạng kac˧˥ maːŋ˧˨ʔ. vi_nom uses the same phonology (島 ɗaːw˧˩˧ is identical in both rows).
   }
 };

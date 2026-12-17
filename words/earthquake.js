@@ -734,6 +734,7 @@ WORDS.earthquake = {
     zh_cq: "earth",
     zh_wh: "earth",
     zh_hf: "earth",
+    pal: "earth",
   },
   routes: {
     earth: {"color":"#b45309","emoji":"🌍","en":"earth + shaking (Erdbeben, terremoto, भूकंप, 地震)","ja":"大地＋揺れ (Erdbeben, terremoto, भूकंप, 地震)","ko":"땅 + 흔들림 (Erdbeben, terremoto, भूकंप, 地震)","zh":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","yue":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","vi":"đất + rung (Erdbeben, terremoto, भूकंप, 地震)","th":"ดิน + สั่น (Erdbeben, terremoto, भूकंप, 地震)","id":"bumi + guncang (Erdbeben, terremoto, भूकंप, 地震)","hi":"धरती + कंपन (Erdbeben, terremoto, भूकंप, 地震)","de":"Erde + Beben (Erdbeben, terremoto, भूकंप, 地震)","fr":"terre + tremblement (Erdbeben, terremoto, भूकंप, 地震)","it":"terra + tremore (Erdbeben, terremoto, भूकंप, 地震)","es":"tierra + temblor (Erdbeben, terremoto, भूकंप, 地震)","pt":"terra + tremor (Erdbeben, terremoto, भूकंप, 地震)","ru":"земля + тряска (Erdbeben, terremoto, भूकंप, 地震)","uk":"земля + трус (Erdbeben, terremoto, भूकंप, 地震)","ar":"أرض + اهتزاز (Erdbeben, terremoto, भूकंप, 地震)","he":"אדמה + רעד (Erdbeben, terremoto, भूकंप, 地震)","sw":"ardhi + tikisa (Erdbeben, terremoto, भूकंप, 地震)"},
@@ -1413,5 +1414,6 @@ WORDS.earthquake = {
     zh_cq: ["地震", "ti˨˩˧ tsən˦˨"],  // en.wiktionary 地震 dial-syn (Chongqing 地震, 鰲魚翻身); MCPDict 重庆方言字表 "Chongqing | 地震 , 鰲魚翻身 ; 重庆: 地|ti5 ; 震|ʦən3" https://en.wiktionary.org/wiki/地震; IPA: Tone 5 = row ˨˩˧, tone 3 = row ˦˨ (震 is rising here, as in Chengdu 53)
     zh_wh: ["地震", "ti˧˥ tsən˧˥"],  // en.wiktionary 地震 dial-syn (Wuhan 地震, 鰲魚翻身); MCPDict 武漢 "Wuhan | 地震 , 鰲魚翻身 ; 武漢: 地 t i 35 去 ; 震 ts ən 35 去 正" https://en.wiktionary.org/wiki/地震; IPA: MCPDict 35 = row 去 ˧˥
     zh_hf: ["地震", "tsɿ˥˩ tʂən˥˩"],  // en.wiktionary 地震 dial-syn (Hefei 地震); MCPDict 合肥11.18 (安徽省方言志) "Hefei | 地震 ; 合肥 #ɿ ts|①雞低…⑤…地… ; tʂ|…⑤鎮陣朕震振" https://en.wiktionary.org/wiki/地震; IPA: MCPDict Hefei (old-style): 地 is tsɿ (t- before i became ts-), ⑤ = 51 = row 去 ˥˩
+    pal: ["𐭡𐭥𐭬𐭰𐭭𐭣𐭪", "buːmtʃandaɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) ""būm [bwm | N ~] land, earth, country. ~-čandag [-cndk'] earthquake." English index: "earthquake būm-čandag."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; č = tʃ and -ag = k as in the row (𐭰𐭱𐭬 tʃaʃm, 𐭮𐭲𐭠𐭫𐭪 staːraɡ); earth 𐭡𐭥𐭬 buːm already in the row
   },
 };

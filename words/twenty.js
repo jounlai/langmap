@@ -971,6 +971,9 @@ WORDS.twenty = {
     pt_cv: "fused",
     pt_ao: "fused",
     lep: "plain",
+    crk: "fused",
+    th_n: "plain",
+    th_s: "tens",
   },
   routes: {
     tens: {"color":"#2563eb","emoji":"🔟","en":"two and the free word for ten","ja":"二と「十」の語","ko":"둘과 ‘열’이라는 낱말","zh":"二加“十”这个词","yue":"二加「十」呢個詞","vi":"hai và từ “mười”","th":"สองกับคำว่าสิบ","id":"dua dan kata untuk sepuluh","hi":"दो और दस का शब्द","de":"zwei und das Wort für zehn","fr":"deux et le mot pour dix","it":"due e la parola per dieci","es":"dos y la palabra para diez","pt":"dois e a palavra para dez","ru":"два и слово «десять»","uk":"два і слово «десять»","ar":"اثنان وكلمة عشرة","he":"שתיים והמילה עשר","sw":"mbili na neno la kumi"},
@@ -1881,5 +1884,8 @@ WORDS.twenty = {
     pt_cv: ["vinte", "ˈvĩtɨ"],  // pt.wiktionary vinte (Portugal pronunciation) "Pronúncia — Portugal: AFI /ˈvĩ.tɨ/" https://pt.wiktionary.org/wiki/vinte; IPA: dictionary IPA, European norm as the row uses for its other cells
     pt_ao: ["vinte", "ˈvĩtɨ"],  // pt.wiktionary vinte (Portugal pronunciation) "Pronúncia — Portugal: AFI /ˈvĩ.tɨ/" https://pt.wiktionary.org/wiki/vinte; IPA: dictionary IPA, European norm as the row uses for its other cells
     lep: ["ᰂᰦ", "kʰa"],  // fr.wiktionary ᰂᰦ khá (lepcha, adjectif numéral), citing Plaisier 2007 "ᰂᰦ khá \kʰa\ — Vingt." https://fr.wiktionary.org/wiki/ᰂᰦ; IPA: Source IPA
+    crk: ["ᓃᐢᑕᓇᐤ", "niːstanaw"],  // itwêwina Plains Cree dictionary (CW, AECD, MD) "nîstanaw ᓃᐢᑕᓇᐤ IPC — twenty, 20" https://itwewina.altlab.app/search?q=nîstanaw; IPA: regular SRO reading
+    th_n: ["ซาว", "saːw˧"],  // IDS Khamuang (Chiang Mai variety); th.wiktionary ซาว (ภาษาคำเมือง) "IDS 404: twenty | sa:u.2; th.wikt คำเมือง: ซาว เลข, alternative form of ᨪᩣ᩠ᩅ" https://th.wiktionary.org/wiki/ซาว; IPA: IDS tone 2 = row mid ˧ (นอน nɔːn˧)
+    th_s: ["ยี่สิบ", "jiː˥˩ sip˨˩"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 twenty | ji:.4 sip.8" https://github.com/lexibank/ids; IPA: IDS tone 4 = row ˥˩, tone 8 = row ˨˩ (สาบ saːp˨˩)
   },
 };

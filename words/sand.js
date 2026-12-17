@@ -642,6 +642,16 @@ WORDS.sand = {
     dlg: "kum",
     kim: "kum",
     cjs: "kum",
+    lmo: "sabulum",
+    acw: "raml",
+    pis: "samdaz",
+    mdh: "plain",
+    ig: "plain",
+    pal: "plain",
+    egy: "plain",
+    ko_hg: "plain",
+    ja_kg: "suna",
+    ar_tn: "raml",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1257,5 +1267,15 @@ WORDS.sand = {
     dlg: ["кумак", "kumak"],  // French Wiktionary, entry кумак (dolgane), ref. Barbolina 2003 "кумак — Sable. Apparenté au turc kum (sable)." IPA: row Cyrillic transliteration rule as
     kim: ["һум", "hum"],  // French Wiktionary, entry һум (tofalar) "һум — Sable." IPA: row rule
     cjs: ["қум", "qum"],  // Russian Wiktionary (kaikki ru dump), Shor entry қум "қум — песок (also қумақ — песок)" IPA: row rule
+    lmo: ["sàbia", "ˈsabja"],  // IE-CoR, Milanese, meaning SAND "Milanese sand | sàbia | ˈsabja" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    acw: ["رمل", "ramil"],  // en.wiktionary رمل, Hijazi Arabic /ramil/ 'sand' "رمل noun 'sand' /ramil/ (ramil), pl. رِمَال; inherited from Arabic رَمْل" https://en.wiktionary.org/wiki/رمل; IPA: Wiktionary phonemic IPA with the row's stress mark [verifier: The word is confirmed. The source has no stress mark, and the row's similar word ظهر dˤahar has none either, so the added ˈ is removed.]
+    pis: ["sanbis", "sanbis"],  // Jourdan 2002, Pijin trilingual cultural dictionary (PL 526) "sanbis n. From: Eng. sand beach. 1) beach; plage. ... 2) sand; sable. 3) shore; rivage." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: row convention IPA = spelling (note: sanbis also = beach, sense 2 is sand)
+    mdh: ["petad", "pəˈtad"],  // English Wiktionary, Maguindanao 'petad' (pronunciation template pëtád) "petad # sand" https://en.wiktionary.org/wiki/petad; IPA: row writes e = ə (senang /səˈnaŋ, leman /ləˈman); stress unmarked [verifier: Sense 'sand' confirmed. The Wiktionary pronunciation template gives pëtád, so the stress falls on the last syllable; the row marks stress where it is known (lem]
+    ig: ["aja", "ádʒá"],  // English Wiktionary, Igbo 'aja' "IPA /ád͡ʒá/ # earth, sand, mud (vs /àd͡ʒà/ sacrifice)" https://en.wiktionary.org/wiki/aja; IPA: Wiktionary tonal IPA; tie bar dropped to match row (ojii /odʒiː)
+    pal: ["𐭫𐭩𐭪", "reːɡ"],  // English Wiktionary, Persian ریگ, etymology "Middle Persian lyk' (/rēg/, “sand”) [Book Pahlavi needed]" https://en.wiktionary.org/wiki/ریگ; IPA: Phonemic /rēg/ stated; spelling lyk' letter-by-letter (l=r, y=ē, k=final g as in row 𐭫𐭩𐭱𐭪 reːʃaɡ)
+    egy: ["𓈙𓂝𓈓", "ʃaːiː"],  // English Wiktionary, Egyptian šꜥy (noun 'sand'); refs Wb 4, 419.23–420.9 "šꜥy, masculine noun, 'sand'; modern Egyptological /ʃɑːiː/, 'shay'; alt. form 𓈙𓂝𓈓" https://en.wiktionary.org/wiki/šꜥy; IPA: Egyptological convention as in row: ꜥ→aː (ꜥb aːb, ꜥnḫ aːnx), y→i (ḥtj heti) [verifier: Confirmed: šꜥy m. 'sand'. The rendered page gives modern Egyptological /ʃɑːiː/. 𓈙𓂝𓈓 (S:a:N33A) is listed among its alternative hieroglyphic writings. IPA correc]
+    ko_hg: ["몰개", "molɡɛ"],  // 우리말샘, 지역어(방언) entry 몰개 「002」 "몰개 「002」 「명사」 「방언」 ‘모래’의 방언(강원, 경기, 경상, 충북, 평북, 함경, 황해)." https://opendict.korean.go.kr/search/searchResult?query=몰개; IPA: Regular hangul reading in row style (ㅐ=ɛ as row 재 /tɕɛ/; ㄱ after ㄹ voiced ɡ as row 흘기 /hɯlɡi/)
+    ja_kg: ["ずな", "zɯna"],  // JLect, entry ずな【砂】 (Kagoshima) "Region(s): Kyushu (Kagoshima) ずな【砂】 zuna Pronunciation: /zuna/ [zuna] Definition Noun Sand. Cognate with standard Japanese すな【砂】" https://www.jlect.com/entry/6202/zuna/; IPA: Source IPA /zuna/, u written ɯ per row convention (水 /midzɯ̥/)
+    ar_tn: ["رمل", "rmal"],  // Derja Ninja Tunisian Arabic dictionary, entry sand "Sand — رْمَلْ rmal. The boy is playing in the sand. الطفل يلعب بالرمل" https://derja.ninja/search?search=sand&script=english; IPA: Fully vocalised source spelling رْمَلْ (sukun on r, fatha on m)
   }
 };

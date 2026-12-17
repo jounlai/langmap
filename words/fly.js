@@ -573,6 +573,27 @@ WORDS.fly = {
     xpr: "plain",
     lep: "plain",
     myp: "plain",
+    st: "plain",
+    nso: "plain",
+    sco: "fleugana",
+    szl: "leteti",
+    mak: "plain",
+    sux: "plain",
+    arc: "plain",
+    bar: "fleugana",
+    mh: "plain",
+    nbl: "plain",
+    rif: "plain",
+    tkl: "lele",
+    dak: "plain",
+    tn: "plain",
+    pal: "plain",
+    egy: "plain",
+    h_tagalog: "plain",
+    hsn_hy: "fei",
+    cjy_xz: "fei",
+    cjy_lv: "fei",
+    ko_em: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1114,5 +1135,26 @@ WORDS.fly = {
     xpr: ["waz-", "waz"],  // English Wiktionary, Reconstruction:Proto-Indo-Iranian/waȷ́ʰ- (Proto-Iranian *waj- descendants; page cites Cheung 2007, Etymological Dictionary of the Iranian Verb, p. 430) "Manichaean Parthian: wz- (waz-, "to move swiftly, fly; to travel; to blow (of wind)")" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-Iranian/waȷ́ʰ-; IPA: Transliteration waz- in the row's verb-stem style (āxwar- → aːxwar). Short a, no length marks
     lep: ["ᰜᰮᰶ", "ləm"],  // fr.wiktionary 'ᰜᰮᰶ' (Lepcha) "ᰜᰮᰶ /ləm/ verbe — Voler (dans les airs)." https://fr.wiktionary.org/wiki/ᰜᰮᰶ; IPA: IPA stated in the entry
     myp: ["kobabáabopí", "kobabáabopí"],  // fr.wiktionary 'kobabáabopí' (Pirahã), word given by Daniel L. Everett "kobabáabopí (verbe): Voler (dans l'air)." https://fr.wiktionary.org/wiki/kobabáabopí; IPA: Row convention surface = IPA except x = ʔ and g = ɡ (none here)
+    st: ["ho fofa", "ho fofa"],  // Wiktionary Sotho 'fofa'; DBE Natural Sciences and Technology English–Sesotho glossary (SADiLaR) "fofa — verb: to fly" https://lwimilinks.sadilar.org/media/documents/Natural_Sciences_and_Technology_English_and_Sesotho_DBE.pdf; IPA: regular Sesotho orthography; row verb form 'ho ja /ho dʒa'
+    nso: ["go fofa", "ɣo fofa"],  // en.wiktionary 'fofa' (Northern Sotho); DBE English–Sesotho sa Leboa glossary (SADiLaR) "Northern Sotho — Verb: fofa — to fly" https://en.wiktionary.org/wiki/fofa; IPA: regular orthography; row verb form 'go ja /ɣo dʒa'
+    sco: ["flee", "fliː"],  // Scottish National Dictionary (DSL), Flee v.1, n.1 "Sc. forms and usages of Eng. fly. Pres.t.: flee (Gen.Sc.), flei (s.Sc. [flɛi:])" https://dsl.ac.uk/entry/snd00070069; IPA: Scots ee = /iː/ (row: see /siː)
+    szl: ["lŏtać", "ˈlɔtatɕ"],  // Wiktionary Silesian 'lŏtać' (kaikki Silesian) "lŏtać — verb: to fly (to travel through the air) /ˈlɔ.tat͡ɕ/" https://en.wiktionary.org/wiki/l%C5%8Fta%C4%87; IPA: Wiktionary IPA, row style without tie bars (pić /pitɕ)
+    mak: ["anriʼbaʼ", "anˈriʔbaʔ"],  // Wiktionary Makasar 'anriʼbaʼ' (after Cense, Makassaars-Nederlands woordenboek) "anriʼbaʼ — verb: to fly" https://en.wiktionary.org/wiki/anri%CA%BCba%CA%BC; IPA: regular Makassarese orthography (ʼ=ʔ), penultimate stress as in row (angnganre /aŋˈŋanre)
+    sux: ["𒊑", "dal"],  // Wiktionary 𒊑, Sumerian Etymology 4 (verb) "𒊑 (dal): to fly; to cause to fly, chase away (birds)" https://en.wiktionary.org/wiki/𒊑; IPA: Sumerological transliteration dal (reconstruction notation used by row)
+    arc: ["פְּרַח", "praħ"],  // Comprehensive Aramaic Lexicon (CAL) prḥ vb.; Wiktionary פרח Aramaic section "CAL: prḥ (a/a), vb., G: to fly (metaph. to move along very quickly); Wiktionary: פְּרַח (pəraḥ) to fly" https://cal.huc.edu/oneentry.php?lemma=prx+V&cits=all; IPA: Tiberian vocalisation; row drops vocal shewa (שְׁתִי ʃtiː) and uses ħ for ח
+    bar: ["fliagn", "ˈfliɐ̯ŋ"],  // Wiktionary Bavarian fliagn (Central/Southern Bavarian) "fliagn /ˈfliɐ̯ŋ/: (Central, Southern Bavarian, intransitive) to fly; to travel by air" https://en.wiktionary.org/wiki/fliagn; IPA: IPA stated in source
+    mh: ["pik", "pʲik"],  // Wiktionary Marshallese pik (verb), from pikpik "pik [pʲik] /pʲik/: (verb) to fly" https://en.wiktionary.org/wiki/pik; IPA: Phonemic IPA stated in source, matches row style (rʲænʲ)
+    nbl: ["ukuphapha", "ukupʰapʰa"],  // Wiktionary Southern Ndebele -phapha (< Proto-Bantu *-pàpa) "phapha (-phapha): to fly" https://en.wiktionary.org/wiki/phapha; IPA: Row infinitive uku- + stem (ukulala, ukubona); ph = pʰ (row intuthu /intutʰu/)
+    rif: ["ⴹⵓ", "ðˤu"],  // Wiktionary Tarifit ḍu (verb) "ḍu [ðˤʊ]: (intransitive) to fly, to take flight" https://en.wiktionary.org/wiki/ḍu; IPA: IPA from source, normalised to row's phonemic style (wind ⴰⴹⵓ /aðˤu/)
+    tkl: ["lele", "lele"],  // Wiktionary Tokelauan lele (< Proto-Polynesian *lele) "lele [ˈle.le]: (intransitive) to fly" https://en.wiktionary.org/wiki/lele; IPA: IPA in source; row writes without stress/syllable marks
+    dak: ["kiŋyáŋ", "kĩjã́"],  // Wiktionary Dakota kįyą́ (verb) "kįyą́ (verb): fly" https://en.wiktionary.org/wiki/kįyą́; IPA: Source spelling ą/į rewritten in row's ŋ-orthography (wíŋyaŋ /wĩ́jã/); nasal vowels per rule
+    tn: ["go fofa", "χo fofa"],  // Wiktionary Tswana fofa; Goethe-Institut Setswana children's book 'Fofa, Ndili, fofa' (Fly, Ndili, fly) "Tswana fofa: to fly; book title 'Fofa, Ndili, fofa' = 'Fly, Ndili, fly'" https://en.wiktionary.org/wiki/fofa; IPA: Row infinitive go = χo (go bona /χo bona/); regular orthography
+    pal: ["𐭯𐭫𐭣𐭭𐭠", "parriːdan"],  // en.wiktionary Persian پریدن, etymology: Middle Persian 𐭯𐭫𐭣𐭭𐭠 (pldn', ts=parrīdan, 'fly') "From Middle Persian 𐭯𐭫𐭣𐭭𐭠 (pldn' /parrīdan/, 'fly')" https://en.wiktionary.org/wiki/پریدن; IPA: Transcription parrīdan from the source. The row spells -īdan infinitives as -ytn (drink 𐭧𐭥𐭠𐭫𐭩𐭲𐭭 xwaːriːdan), so it is spelled the same way here; the source's own glyphs are 𐭯𐭫𐭣𐭭𐭠 if the verifier prefers them [verifier: Word, meaning and transcription parrīdan are confirmed. The draft's spelling 𐭯𐭫𐭩𐭲𐭭 was made up by analogy with another word and no source gives it. Changed to t]
+    egy: ["𓊪𓅮𓄿𓆃", "pai"],  // en.wiktionary pꜣj (Egyptian verb) "pꜣj, 3ae inf., intransitive: 'fly'; Egyptological pronunciation /pɑi/ 'pai'" https://en.wiktionary.org/wiki/pꜣj; IPA: Egyptological convention 'pai' given in the source
+    h_tagalog: ["ᜎᜒᜉᜇ᜔", "liˈpaɾ"],  // Noceda & Sanlúcar 1754, Vocabulario de la lengua tagala (archive.org vocabulariodelal00noce) "Lipar, pc. Bolar el Ave. ... Enseñar á bolar" https://archive.org/details/vocabulariodelal00noce; IPA: Source spelling Lipar, with 'pc.' (penultima correpta) = final stress. Baybayin ᜇ covers d/r. Modern lipád
+    hsn_hy: ["飞", "fei˦˦˥"],  // MCPDict 漢語方言發音字典, point 衡陽 (char table from 《湖南省志·第二十五卷·方言志·上册》《衡阳方言》) "衡陽: 飛 fei1"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_xz: ["飞", "fei˧˩˧"],  // MCPDict 漢語方言發音字典, point 忻州 (char table from 《忻州市忻府区秀容街道方言语音研究》) "忻州: 飛 fei1"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_lv: ["飞", "xuɐɪ˨˦"],  // MCPDict 漢語方言發音字典, point 離石 (char table from 《离石方言音系》) "離石: 飛 xuɐɪ1"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    ko_em: ["ᄂᆞᆯ다", "nʌlda"],  // 우리말어휘역사사전 (NIKL), 날다 "17세기 ᄂᆞᆯ-: '봉이 ᄂᆞᆯ고 ᄂᆞ리디 아니ᄒᆞ니' ≪1617 동국신속삼강행실도≫ (鳳飛不下); 18세기 이후 제1음절의 'ㆍ'가 'ㅏ'로 변화 → 19세기부터 '날다'" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=403; IPA: Row conventions: ㆍ = ʌ (ᄐᆞ다 /tʰʌda/), voiced -da
   }
 };

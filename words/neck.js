@@ -626,6 +626,24 @@ WORDS.neck = {
     dlg: "boyin",
     zdj: "kingo",
     swb: "kingo",
+    mnp: "plain",
+    cpx: "plain",
+    cbk: "plain",
+    mak: "plain",
+    egl: "collum",
+    lzz: "plain",
+    xmf: "plain",
+    rif: "plain",
+    tzm: "plain",
+    njo: "plain",
+    jup: "plain",
+    zh_jn: "plain",
+    zh_km: "plain",
+    zh_db: "plain",
+    zh_nj: "plain",
+    ko_bus: "mok",
+    ja_kg: "kunpi",
+    it_dan: "collum",
   },
   routes: {
     halsaz: {"color":"#2563eb","emoji":"🧣","en":"Proto-Germanic *halsaz (Hals, hals, háls)","ja":"ゲルマン祖語 *halsaz (Hals, hals, háls)","ko":"게르만 조어 *halsaz (Hals, hals, háls)","zh":"原始日耳曼语 *halsaz (Hals, hals, háls)","yue":"原始日耳曼語 *halsaz (Hals, hals, háls)","vi":"tiếng German nguyên thủy *halsaz (Hals, hals, háls)","th":"ภาษาเจอร์แมนิกดั้งเดิม *halsaz (Hals, hals, háls)","id":"Proto-Jermanik *halsaz (Hals, hals, háls)","hi":"आदि-जर्मनिक *halsaz (Hals, hals, háls)","de":"urgermanisch *halsaz (Hals, hals, háls)","fr":"le proto-germanique *halsaz (Hals, hals, háls)","it":"il protogermanico *halsaz (Hals, hals, háls)","es":"el protogermánico *halsaz (Hals, hals, háls)","pt":"o protogermânico *halsaz (Hals, hals, háls)","ru":"прагерманское *halsaz (Hals, hals, háls)","uk":"прагерманське *halsaz (Hals, hals, háls)","ar":"الجرمانية الأم *halsaz (Hals، hals، háls)","he":"הפרוטו-גרמאנית *halsaz (Hals, hals, háls)","sw":"Kijerumani asilia *halsaz (Hals, hals, háls)"},
@@ -1228,5 +1246,23 @@ WORDS.neck = {
     dlg: ["муой", "muoj"],  // ru.wiktionary 'муой' (Dolgan), listed in the шея translation table "муой ... (анат.) шея. Происходит от *bōjn"; IPA: Regular Cyrillic, diphthong уо as in the row's уот /uot
     zdj: ["ntsingo", "ⁿtsiŋɡo"],  // fr.wiktionary 'ntsingo' (shingazidja) "ntsingo {{pron|nt͡siŋɡo|zdj}} cl. 9/10 ... Cou, nuque." https://fr.wiktionary.org/wiki/ntsingo; IPA: fr.wiktionary IPA; affricate written without a tie bar, as the row writes madji /madʒi [verifier: Confirmed 'Cou, nuque' (neck, nape), {{pron|nt͡siŋɡo}}. The row writes initial prenasalized nts as ⁿts (ntsi /ⁿtsi, ntsanu /ⁿtsanu), so the IPA becomes ⁿtsiŋɡo ]
     swb: ["tsingo", "tsiŋɡo"],  // fr.wiktionary 'tsingo' (shimaore), imported from the Ylangue dictionary "tsingo ... Cou." https://fr.wiktionary.org/wiki/tsingo; IPA: Regular Maore orthography (ts, ng = ŋɡ)
+    mnp: ["脰", "te˨˦"],  // en.Wiktionary dialectal synonyms of 脖子 'neck' (Jian'ou: 脰, 仲仲) + en.Wiktionary 脰 Northern Min pronunciation "Jian'ou (Northern Min): 脰; 脰 Jian'ou KCR dĕ, Sinological IPA /te²⁴/; sense: (literary or dialectal) neck" https://en.wiktionary.org/wiki/脰; IPA: Wiktionary Jian'ou IPA te24, converted to tone letters as in row (水 sy˨˩)
+    cpx: ["脰颅", "tau˩˩ ly˥˧˧"],  // en.Wiktionary 脰顱 (Putian dao5 ly1, /tau¹¹ ly⁵³³/; 'neck (anatomy)'); 脖子 dialectal synonyms: Putian 脰顱 "脰顱 Puxian Min (Putian) Pouseng Ping'ing dao5 ly1, Báⁿ-uā-ci̍ dāu-lṳ, IPA /tau¹¹ ly⁵³³/ — neck (anatomy)" https://en.wiktionary.org/wiki/脰顱; IPA: Wiktionary Putian citation-tone IPA converted to tone letters (row style 水 tsui˦˥˧) [verifier: Word and IPA confirmed. The cpx row is written in simplified characters (云, 涂沙, 雷公), so the surface becomes simplified 脰颅.]
+    cbk: ["pescuezo", "pesˈkweso"],  // en.Wiktionary 'pescuezo' (Chavacano) "Chavacano {{cbk-IPA}} noun — # neck" https://en.wiktionary.org/wiki/pescuezo; IPA: Chavacano spelling with seseo z = /s/, stress as in row (año /aˈɲo/)
+    mak: ["kallong", "ˈkalːoŋ"],  // en.Wiktionary 'kallong' (Makasar) "Makasar: IPA [kaˈlːoŋ] — noun # (anatomy) neck; verb # to choke on a solid object" https://en.wiktionary.org/wiki/kallong; IPA: Wiktionary phonetic form with geminate lː; stress written as the row does for doubled consonants (ammaʼ /ˈamːaʔ/)
+    egl: ["còl", "kɔːl"],  // Wiktionary (Emilian entry 'còl', via kaikki.org) "còl — noun (masculine): neck; IPA /ˈkɔːl/"; IPA: Wiktionary /ˈkɔːl/; stress mark dropped on one syllable, as the row does (foɡ, maŋ)
+    lzz: ["ალი", "ali"],  // Wiktionary (Laz entry 'ალი', via kaikki.org) "ალი — noun: neck; IPA /ˈɑli/"; IPA: Wiktionary /ˈɑli/, written in the row's plain style
+    xmf: ["ჸვინგი", "ʔvinɡi"],  // Wiktionary (Mingrelian entry 'ჸვინგი', via kaikki.org) "ჸვინგი — noun: temple; occiput; neck; IPA /ˈʔvinɡi/"; IPA: Wiktionary /ˈʔvinɡi/, written in the row's plain style
+    rif: ["ⵉⵔⵉ", "iri"],  // WOLD Tarifiyt Berber 'the neck' iri + Wiktionary Tarifit 'iri' [ɪ.ɾɪ] (also the 'neck' translation table) "WOLD: the neck | iri | i r i; Wiktionary: iri — noun: neck"; IPA: WOLD segments i r i; written in Tifinagh
+    tzm: ["ⴰⵎⴳⵔⴹ", "amɡərdˤ"],  // Wiktionary (Central Atlas Tamazight entry 'ⴰⵎⴳⵔⴹ', via kaikki.org) "ⴰⵎⴳⵔⴹ — noun: neck (as opposed to nape), throat; IPA /amɡərdˤ/"; IPA: Wiktionary /amɡərdˤ/
+    njo: ["tekong", "təkuŋ"],  // Wiktionary (Chungli Ao entry 'tekong', via kaikki.org) "tekong — noun: neck; /tɯ˧.kuŋ˧/ [tə˧.kuŋ˧]"; IPA: Wiktionary phonetic [tə.kuŋ] without tones
+    jup: ["kaʔtɨ́t", "kaʔtɨ́t"],  // WOLD Hup, 'the neck' "Hup | the neck | kaʔtɨ́t | k a ʔ t ɨ́/ɨ t"; IPA: WOLD phonemic form
+    zh_jn: ["脖子", "pə˦˨ tsɿ"],  // lexibank beidasinitic (北京大学 汉语方言词汇) Jinan 389_neck; lexibank liusinitic Jinan 5_neck "Jinan,389_neck,pə⁴²tsɿ⁰,脖 子 (also 脖梗 pər⁴²kəŋ⁵⁵); liusinitic Jinan,5_neck,pɤ⁵³⁻⁴⁵ tsɿ⁰" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beida segments pə tsɿ. The row uses ə for this rhyme (河 xə˦˨), writes yangping as ˦˨ and leaves neutral 子 untoned (叶子 iə˨˩ tsɿ)
+    zh_km: ["脖子", "po˧˩ tsɿ"],  // lexibank beidasinitic Kunming 389_neck "Kunming,389_neck,po³¹tsɿ⁵³,脖 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: po³¹ is yangping, which the row writes ˧˩. The row has beida's 鼻子 pi³¹tsɿ⁵³ as 鼻子 pi˧˩ tsɿ (untoned 子), so the same pattern is used here
+    zh_db: ["脖子", "pɤ˨˦ tsɨ"],  // lexibank liusinitic Harbin (Haerbin) 5_neck "Haerbin,5_neck,pɤ²⁴ tsɿ⁰" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Harbin stands for Northeastern Mandarin. 24 is yangping, which the row writes ˨˦ (白 pai˨˦). The row writes neutral 子 as tsɨ (房子 fɑŋ˨˦ tsɨ)
+    zh_nj: ["脖子", "poʔ˥ tsɿ"],  // lexibank liusinitic Nanjing 5_neck "Nanjing,5_neck,poʔ⁵ tsɿ⁰" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Entering tone ʔ˥ as the row writes it (脚 tɕioʔ˥, 鼻子 piʔ˥ tsɿ). Neutral 子 is untoned
+    ko_bus: ["모간지", "moɡandʑi"],  // 국립국어원 우리말샘 (opendict.korean.go.kr), 지역어 entry 모간지 "모간지 「001」 「명사」 「방언」 ‘목’의 방언(경상)." https://opendict.korean.go.kr/search/searchResult?query=모간지; IPA: Regular Korean spelling-to-sound reading in the style of the dialect rows (ko_jl 모가지 moɡadʑi; ko_bus voices medial stops, as in 파다 pʰada and 달걀 talɡjal)
+    ja_kg: ["首っ", "kɯʔ"],  // JLect: Japonic Languages and Dialects Database (Z. Read), entry くっ【首】, Kyushu (Kagoshima) "Region(s): Kyushu (Kagoshima) くっ【首】 : kuq · ku' Pronunciation: /kuQ/ [kuʔ] Definition Noun Neck Etymology Cognate to standard Japanese くび【首】" https://www.jlect.com/entry/5416/kuq-ku'/; IPA: JLect gives [kuʔ]. The row writes u as ɯ (月 tsɯki). Surface 首っ is written like the row's 火っ çiʔ
+    it_dan: ["collo", "ˈkɔllo"],  // Dante, Divina Commedia (Project Gutenberg #1012), Inferno VIII 43 and others "Lo collo poi con le braccia mi cinse; ... né mosse collo, né piegò sua costa; ... là dove ’l collo a le spalle s’annoda." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Tuscan/Italian collo has open ɔ and a geminate ll ([ˈkɔllo] in standard Italian dictionaries). Stress is marked as in the row (foco ˈfɔko, cavallo kaˈvallo)
   }
 };

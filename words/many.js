@@ -485,8 +485,38 @@ WORDS.many = {
     pcc: "hlaj",
     ybe: "kop",
     mag: "plain",
+    sga: "plain",
+    pnb: "bahu",
+    ln: "jingi",
+    bar: "polhus",
+    lld: "plain",
+    ltg: "plain",
+    rif: "plain",
+    tzm: "plain",
+    mch: "plain",
+    ket: "plain",
+    mnw: "plain",
+    chk: "plain",
+    wal: "plain",
+    eve: "plain",
+    ptrk: "kop",
+    kg: "jingi",
+    mdr: "plain",
+    pal: "plain",
+    otk: "plain",
+    osx: "managaz",
+    egy: "plain",
+    ar_tn: "plain",
+    ar_gulf: "plain",
+    ko_jl: "plain",
+    ko_hg: "plain",
+    ja_kg: "opo",
+    ja_kyo: "plain",
+    ja_hir: "plain",
+    zh_yuan: "duo",
   },
   family2: {
+    sk: "managaz",
     yi: "polhus",
   },
   routes: {
@@ -942,5 +972,34 @@ WORDS.many = {
     pcc: ["laail", "laːi˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "laail 2 q Many. ant neec 2" https://www.webonary.work/bouyei/?s=many&search=Search; IPA: orthography read with the row's own values: aai=aːi (haaic /xaːi˥˧/), final -l = ˨˦
     ybe: ["köp", "køp"],  // Western Yugur Dictionary (SIL, Webonary) "göp 'køʰp̚ adjective many; much 多；很多" https://www.webonary.work/westernyugur/?s=many&search=Search; IPA: dictionary IPA køʰp̚, written in the row's Turkological transcription (kün /kyn/); the dictionary's practical spelling is göp
     mag: ["ढेर", "ɖʱeːr"],  // English Wiktionary, Magahi entry 𑂛𑂵𑂩 (Devanagari ढेर) "𑂛𑂵𑂩 (ḍher, ढेर) adj: many; much" https://en.wiktionary.org/wiki/%F0%91%82%9B%F0%91%82%B5%F0%91%82%A9; IPA: regular Devanagari reading of ढेर (romanised ḍher)
+    sga: ["il", "il"],  // en.wiktionary il (Old Irish), cites eDIL 1 il "# much, many (usually as the first member of a compound, usually governs a plural noun) — R:DIL 27239" https://en.wiktionary.org/wiki/il; IPA: sga-IPA i0l (short i, non-palatal lenited l), in the row's style
+    pnb: ["بہت", "bɔ́ːt"],  // en.wiktionary ਬਹੁਤ (Punjabi), Shahmukhi alt "IPA /bɔː˩˥.t/; pa-adj sha=بہت — # many, much, a lot" https://en.wiktionary.org/wiki/ਬਹੁਤ; IPA: Wiktionary IPA; the rising tone is written with an acute accent, as the row does (ash سواہ /sʊáː/)
+    ln: ["míngi", "mínɡi"],  // en.wiktionary many, translations (Lingala), and the entry mingi "Lingala: mingi, ebelé, míngi; mingi — Adverb # many" https://en.wiktionary.org/wiki/mingi; IPA: the tone-marked spelling míngi; the row writes surface and IPA the same, with tone accents (máí /máí/)
+    bar: ["vui", "fui̯"],  // Wiktionary (Bavarian entry 'vui', via kaikki.org) "vui — adj: many, much; IPA /fui̯/"; IPA: Wiktionary pronunciation /fui̯/
+    lld: ["truep", "trwep"],  // Wiktionary (Ladin entry 'truep', via kaikki.org) "truep — adj: much; many"; IPA: Ladin spelling read the way the row reads it: ue = /we/ (uedl /wedl/, fuech /fwek/)
+    ltg: ["daudz", "dauts"],  // Wiktionary (Latgalian entry 'daudz', via kaikki.org) "daudz — adv: much, a lot; IPA [ˈdàut͡s]"; IPA: Wiktionary [ˈdàut͡s] with the tone mark dropped, in the row's style for one-syllable words (æːst)
+    rif: ["ⴰⵟⵟⴰⵙ", "atˤːas"],  // WOLD Tarifiyt Berber 'many' at't'as "WOLD: many | at’t’as | a tˤ tˤ a s"; IPA: WOLD segments a tˤ tˤ a s; written in Tifinagh
+    tzm: ["ⴱⵣⵣⴰⴼ", "bəzːaf"],  // Wiktionary (Central Atlas Tamazight entry 'ⴱⵣⵣⴰⴼ', via kaikki.org) "ⴱⵣⵣⴰⴼ — adv: many, much; IPA /bzzaf/ [βəzːæ̝f]"; IPA: Wiktionary /bzzaf/ [βəzːæ̝f], written with the schwa that the row also writes (ⵙⵡ /səw/)
+    mch: ["inchomo", "intʃomo"],  // Wiktionary (Ye'kwana entry 'inchomo', via kaikki.org) "inchomo — adv: many, much, a lot; [int͡ʃomo]"; IPA: Wiktionary pronunciation [int͡ʃomo]
+    ket: ["онь", "ɔɲ"],  // Wiktionary (Ket entry 'онь', via kaikki.org) + WOLD Ket 'many' oˀn "онь — adj: many, too much; IPA /⁴on/ [ɔn̥ʲ˥˩]; WOLD: many | oˀn"; IPA: Wiktionary [ɔn̥ʲ˥˩] without the tone, written ɲ for нь as the row writes it (инь /jiɲ/)
+    mnw: ["ဂၠိုၚ်", "kla̤ŋ"],  // Wiktionary (Mon entry 'ဂၠိုၚ်', via kaikki.org) "ဂၠိုၚ် — adj: many, numerous; much; IPA /kla̤ŋ/"; IPA: Wiktionary /kla̤ŋ/; breathy-voice diacritic as the row uses (hno̤k)
+    chk: ["chommong", "tʃomːoŋ"],  // Wiktionary (Chuukese entry 'chommong', via kaikki.org) "chommong — adj: many, a lot"; IPA: Chuukese spelling read the way the row reads it (ch = tʃ, double consonant = long: chénnaaw /tʃenːaːw/)
+    wal: ["daro", "daro"],  // Wiktionary (Wolaytta entry 'daro', via kaikki.org) "daro — det: many; a large, indefinite number of"; IPA: Wolaytta Latin spelling read the way the row reads it, letter for letter
+    eve: ["хо̄я̄", "hoːjaː"],  // Wiktionary (Even entry 'хоя', head хо̄я̄; Tsintsius 1952) "хоя — adj: many"; IPA: Even Cyrillic read the way the row reads it (х = h: хэнӈэн /hənŋən/; я = ja: ясал /jasal/) [verifier: Wiktionary eve 'хоя' (Tsintsius 1952): many — the headword is хо̄я̄ with two long vowels; the row writes macrons as ː (ока̄т /okaːt/, ме̄вун /meːvun/), so the I]
+    ptrk: ["*köp", "køp"],  // Wiktionary Proto-Turkic reconstruction '*köp' (via kaikki.org) "köp — det: much, very, many, a lot; of a large amount"; IPA: reconstruction notation read the way the row reads it (*kör- → kør)
+    kg: ["mingi", "miŋɡi"],  // Wiktionary Kongo entry 'mingi'; 'many' translation table (kg: mingi) "mingi — adv: many. Inherited from Proto-Bantu *jíngɪ́"; IPA: Kikongo spelling read the usual way (ng = ŋɡ)
+    mdr: ["maiqdi", "maiʔdi"],  // Wiktionary Mandar entry 'maiqdi'; 'many' translation table "maiqdi — adverb: many; IPA /maiʔdi/"; IPA: Wiktionary pronunciation /maiʔdi/
+    pal: ["𐭥𐭮", "was"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. was "was [KBD < A kbyr; ws | = M, N bas] much, many, enough. (index: 'many was, wasyār')"; IPA: MacKenzie transcription was; surface = phonetic spelling ws
+    otk: ["𐰜𐰇𐱁", "ykyʃ"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. üküş; runic spelling from en.wiktionary 𐰲𐰃𐰍𐰪 (Kül Tegin quotation) "Clauson: 'D üküş N./A.S. fr. ük-... Very common in the early period... Türkü vııı üküş Türkü bodun öltiğ "many of you Turkish people died" I S 6, II N 5'. Wiktionary quote: 𐰲𐰃𐰍𐰪𐰍:𐰉𐰖:𐰶𐰡𐰃:𐰔𐰃𐰍:𐰜𐰇𐱁:𐰶𐰡𐰃 ts= čïɣań:bay:qïltï:az"; IPA: Clauson transcription üküş; row IPA style ü→y (sun kyn, heart køŋyl); runic spelling attested in Orkhon inscription (𐰜 used as in row's bone 𐰾𐰇𐰭𐰜)
+    osx: ["manag", "ˈmanaɣ"],  // Köbler, Altsächsisches Wörterbuch (koeblergerhard.de/as/as_m.html), s.v. manag "manag 152, as., Adj., Pron.: nhd. manch, viel; ne. some (Adj. bzw. Pron.), much (Adj.), many (Adj.); ÜG.: lat. copiosus Gl, H, multus Gl, H, SPs"; IPA: row orthography rule: initial stress, final g → ɣ as in row's sunnundag ˈsunːundaɣ, berg berɣ
+    egy: ["𓆈𓏥", "aʃa"],  // en.wiktionary ꜥšꜣ (Egyptian), citing Loprieno; Wb. "head=aSA:Z2 ... # (intransitive) to be(come) many or much, to be(come) numerous or abundant"; IPA: conventional Egyptological pronunciation of ꜥšꜣ (ꜥ/ꜣ → a), the row's style (sedʒet, weneb); hieroglyphs I1 + Z2 from the Wiktionary head
+    ar_tn: ["برشا", "barʃa"],  // en.wiktionary برشا, Tunisian Arabic section "Tunisian Arabic برشا (barša) [bɐr.ʃə], determiner: a lot of; much; many" https://en.wiktionary.org/wiki/برشا; IPA: Wiktionary romanization barša and phonetic [bɐr.ʃə], written phonemically like the row's other cells (qahwa, xubz)
+    ar_gulf: ["وايد", "waːjɪd"],  // en.wiktionary وايد, Gulf Arabic section "Gulf Arabic وايد (wāyid) /waː.jɪd/ adv.: very; a lot of, much, many; too much" https://en.wiktionary.org/wiki/وايد; IPA: Wiktionary IPA /waː.jɪd/
+    ko_jl: ["만허다", "manɦəda"],  // 우리말샘 많다「001」 지역어(방언) "많다 지역어(방언): 검푸다 (경남), 만-허다 (전남), 하다 (제주), 맪다 (충남), 맹기다 (함남)" https://opendict.korean.go.kr/dictionary/view?sense_no=567483; IPA: Hangul read regularly. ㅓ = ə, as in the row's 어매 /əmɛ/. The row stands at Gwangju, South Jeolla [verifier: Confirmed: 만-허다 (전남). The row writes ㅎ after a voiced sound as ɦ (말하다 maɾɦada), so the IPA should be manɦəda, not manhəda.]
+    ko_hg: ["맹기다", "mɛŋɡida"],  // 우리말샘, 많다「001」 지역어(방언) list "맹기다 (함남)" https://opendict.korean.go.kr/dictionary/view?sense_no=567483; IPA: Hangul read regularly (intervocalic ㄱ voiced). The form is marked 함남, where the row stands (Hamhŭng)
+    ja_kg: ["多か", "ɯka"],  // JLect (Japonic Languages and Dialects Database), entry うか【多か】, Kyushu (Kagoshima) "Region(s): Kyushu (Kagoshima) うか【多か】 uka — Ka-Adjective: Many; a lot of; abundance (of). Cognate to standard Japanese おおい【多い】" https://www.jlect.com/entry/4763/uka/; IPA: Kana うか read regularly. Ka-adjective form like the row's 黒か kɯɾoka and 青か aoka
+    ja_kyo: ["ようけ", "joːke"],  // JLect, entry ようけ, Kansai, Chugoku (Hiroshima, Tottori, Yamaguchi) "Region(s): Kansai, Chugoku (Hiroshima, Tottori, Yamaguchi) ようけ youke — Adverb, adjective: A lot; many; a great number of. Tags: Kansai dialect" https://www.jlect.com/entry/408/youke/; IPA: Kana ようけ read regularly (よう = joː). Also en.wiktionary ようけ: '(dialectal, mainly Kansai) much, abundantly'
+    ja_hir: ["ようけ", "joːke"],  // JLect, entry ようけ, region explicitly includes Chugoku (Hiroshima) "Region(s): Kansai, Chugoku (Hiroshima, Tottori, Yamaguchi) ようけ youke — A lot; many; a great number of" https://www.jlect.com/entry/408/youke/; IPA: Kana ようけ read regularly
+    zh_yuan: ["多", "tuɔ"],  // MCPDict 中原音韻 table (Zhongyuan Yinyun 1324), 寧繼福 reconstruction column "多 多 端 歌戈合 陰 tuo tuɔ two twʌ tɔ" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/中原音韻.tsv; IPA: 寧繼福 value tuɔ, the same column the row uses (火 xuɔ, 水 ʂui, 熊 xiuŋ). The row writes no tones
   }
 };

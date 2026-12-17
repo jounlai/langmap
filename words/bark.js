@@ -460,6 +460,31 @@ WORDS.bark = {
     ik: "plain",
     shi: "plain",
     uby: "plain",
+    pi: "plain",
+    pi_edu: "plain",
+    ttj: "plain",
+    dv: "plain",
+    ki: "plain",
+    ain: "plain",
+    hmn: "plain",
+    yua: "plain",
+    ti: "plain",
+    alt: "kapik",
+    kea: "casca",
+    fj: "plain",
+    lij: "scortea",
+    sat: "plain",
+    vot: "koori",
+    vro: "koori",
+    sjd: "plain",
+    ykg: "plain",
+    cmg: "plain",
+    ptrk: "kapik",
+    ket: "plain",
+    rue: "kora",
+    qwc: "plain",
+    pal: "plain",
+    emy: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -879,5 +904,30 @@ WORDS.bark = {
     ik: ["amiġaq", "amiʁaq"],  // English Wiktionary, Inupiaq entry amiġaq "amiġaq noun: bark (plural amiqqat)" https://en.wiktionary.org/wiki/ami%C4%A1aq; IPA: regular Inupiaq orthography ġ=ʁ, as in the row (uyaġak /ujaʁak/)
     shi: ["ⵜⵉⴼⵔⴽⴽⵉⵜ", "tifrkːit"],  // English Wiktionary, Tashelhit entry tifrkkit "tifrkkit noun: bark (of a tree), cork (plural tifrkkay). /tifrkːit/" https://en.wiktionary.org/wiki/tifrkkit; IPA: Wiktionary IPA; written in Neo-Tifinagh
     uby: ["tɕʰʷaʒʷa", "tɕʰʷaʒʷa"],  // English Wiktionary, Ubykh entry цәажәа "цәажәа (cʷaẑʷa) noun: bark (of a tree). [tɕʰʷaʒʷa]" https://en.wiktionary.org/wiki/%D1%86%D3%99%D0%B0%D0%B6%D3%99%D0%B0; IPA: Wiktionary IPA; IPA-style surface like the row's tɕʰʷa 'sleep'
+    pi: ["तच", "tatʃa"],  // en.wiktionary taca (Pali), via kaikki.org "taca noun: bark" https://en.wiktionary.org/wiki/taca; IPA: regular Pali transliteration; c = tʃ as in the row (पञ्च paɲtʃa)
+    pi_edu: ["taca", "tatʃa"],  // en.wiktionary taca (Pali), via kaikki.org "taca noun: bark" https://en.wiktionary.org/wiki/taca; IPA: regular Pali transliteration; c = tʃ as in the row (pañca paɲtʃa)
+    ttj: ["ekisusu", "ekisusu"],  // en.wiktionary ekisusu (Tooro) "IPA /ekisúsu/; {{ttj-noun|7|8}} # skin, peel; # bark, treebark" https://en.wiktionary.org/wiki/ekisusu; IPA: Wiktionary IPA, tones dropped as in the row
+    dv: ["ތޮށި", "toʂi"],  // en.wiktionary ތޮށި (Dhivehi), via kaikki.org "ތޮށި noun: bark, skin, peel, rind (of fruits); IPA /t̪o.ʂi/" https://en.wiktionary.org/wiki/ތޮށި; IPA: Wiktionary IPA
+    ki: ["igoko", "iɣɔkɔ"],  // en.wiktionary igoko (Kikuyu) "IPA /ìɣɔ̀kɔ́(ꜜ)/; {{ki-noun|5}} # bark of tree" https://en.wiktionary.org/wiki/igoko; IPA: Wiktionary IPA, tones dropped as in the row (ndogo ndɔːɣɔ)
+    ain: ["カㇷ゚", "kap"],  // en.wiktionary カㇷ゚ (Ainu) "{{ain-IPA|káp}}; # (Hokkaido, Sakhalin, Kuril) skin; # outer covering; # (Hokkaido) bark" https://en.wiktionary.org/wiki/カㇷ゚; IPA: Wiktionary pronunciation káp, accent dropped as in the row
+    hmn: ["tawv", "taɨ˨˦"],  // en.wiktionary tawv (White Hmong); bark, translations "Noun # skin, leather, bark; translations (bark): White Hmong: tawv" https://en.wiktionary.org/wiki/tawv; IPA: RPA orthography exactly as the row writes it (skin tawv taɨ˨˦, paper ntawv ⁿdaɨ˨˦)
+    yua: ["sool", "soːl"],  // fr.wiktionary sool (maya yucatèque); fr.wiktionary écorce, translations "sool: Coque, écorce." https://fr.wiktionary.org/wiki/sool; IPA: regular Yucatec orthography (double vowel = long), like the row's baak /ɓaːk/ and paal /paːl/
+    ti: ["ልሕጺ", "lɨħtsʼi"],  // en.wiktionary ልሕጺ (Tigrinya), via kaikki.org "ልሕጺ noun: bark" https://en.wiktionary.org/wiki/ልሕጺ; IPA: regular Ge'ez fidel values as in the row (ሓዊ ħawi; 6th order = ɨ; ጽ = tsʼ)
+    alt: ["кабык", "kaˈbɯk"],  // en.wiktionary кабык (Southern Altai), via kaikki.org "кабык noun: bark" IPA: regular Altai orthography with the final stress the row uses (агаш aˈɡaʃ); ы = ɯ
+    kea: ["káska", "ˈkaskɐ"],  // en.wiktionary káska (Kabuverdianu), via kaikki.org "káska noun: bark of a tree" https://en.wiktionary.org/wiki/káska; IPA: ALUPEC orthography with the stress the accent marks; final a as ɐ, as in the row's pedra /ˈpɛdɾɐ/
+    fj: ["kuli", "kuli"],  // en.wiktionary kuli (Fijian), via kaikki.org "kuli noun: bark (exterior covering of a tree)" https://en.wiktionary.org/wiki/kuli; IPA: regular Fijian orthography
+    lij: ["scòrsa", "ˈskɔrsa"],  // en.wiktionary scòrsa (Ligurian), via kaikki.org "scòrsa noun: bark (of a tree); IPA /ˈskɔrsa/" https://en.wiktionary.org/wiki/scòrsa; IPA: Wiktionary IPA
+    sat: ["ᱦᱟᱨᱛᱟ", "harta"],  // en.wiktionary ᱦᱟᱨᱛᱟ (Santali), via kaikki.org "ᱦᱟᱨᱛᱟ noun: bark; [harta]" https://en.wiktionary.org/wiki/ᱦᱟᱨᱛᱟ; IPA: Wiktionary transcription
+    vot: ["koori", "ˈkoːri"],  // en.wiktionary koori (Votic), via kaikki.org "koori noun: bark; IPA /ˈkoːri/" https://en.wiktionary.org/wiki/koori; IPA: Wiktionary IPA
+    vro: ["kuuŕ", "kuːrʲ"],  // en.wiktionary kuuŕ (Võro), via kaikki.org "kuuŕ noun: bark" https://en.wiktionary.org/wiki/kuuŕ; IPA: regular Võro orthography (uu = uː, ŕ = rʲ), as in the row (puu puː)
+    sjd: ["кэ̄рр", "kɛːrː"],  // en.wiktionary кэ̄рр (Kildin Sami), via kaikki.org "кэ̄рр noun: bark (of trees); IPA /ˈkɛːrː/" IPA: Wiktionary IPA; the row marks no stress
+    ykg: ["халдавэ", "xaldawe"],  // en.wiktionary халдавэ (Northern Yukaghir), via kaikki.org "халдавэ noun: tree bark" IPA: regular Cyrillic orthography as in the row (хайль xajlʲ, лавйэ lawje)
+    cmg: ["ᠬᠣᠯᠲᠤᠰᠤ", "qoltusu"],  // English Wiktionary 'холтос' (Mongolian), Mongolian script ᠬᠣᠯᠲᠤᠰᠤ qoltusu "Mongolian ᠬᠣᠯᠲᠤᠰᠤ qoltusu / Cyrillic холтос; From Proto-Mongolic *koltusun; bark (of a tree)" IPA: Transliteration qoltusu; the row writes back-vowel ᠬ as q the same way (ᠮᠢᠬ᠎ᠠ /miqa)
+    ptrk: ["*kāpïk", "kaːpɯk"],  // English Wiktionary Reconstruction:Proto-Turkic/kāpïk "*kāpïk — (zootomy, anatomy) shell, scab; bark of a tree" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/kāpuk; IPA: Reconstruction notation written in the row's style (ï→ɯ as in *ïgač /ɯɣatʃ, ā→aː as in *kān /kaːn) [verifier: The page kāpuk redirects to kāpïk, whose sense 2 is 'bark of a tree'. Only the source page title needs correcting]
+    ket: ["ыын", "ɯːn˩˥˧"],  // English Wiktionary 'ыын' (Ket), citing Vajda & Werner 2022 Comparative-Historical Yeniseian Dictionary p.1063 "Inherited from Proto-Ketic *ɯgʌn ('tree bark'). IPA [ɯːn˩˥˧]. Noun: ыын — soft, malleable tree bark" IPA: Wiktionary IPA with tone, written like other toned cells in the row (элым ɛ˩˧lɯm˧˩)
+    rue: ["кора", "ˈkora"],  // English Wiktionary 'кора' (Carpathian Rusyn) "Carpathian Rusyn — From Proto-Slavic *kora. Noun: кора (kora) f — bark (of trees)" IPA: Rusyn Cyrillic read letter for letter, with penultimate stress as in the row (вода /ˈvoda, огень /ˈohenʲ)
+    qwc: ["qara", "qaɾa"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Perú (1608), Spanish–Quechua book ""Corteza de arbol. Cara." / "Hachhap ccaran. Cascara o corteza" / "Piel. Ccara."" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín cc/c = /q/ (ccara 'skin, bark'); normalised to the row's modern spelling as in qucha, urqu; r = ɾ per row
+    pal: ["𐭲𐭥𐭰", "toːz"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) ""tōz [twc | N ~] bark, skin." English index: "bark pōst, tōz."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelling twc with SADHE for c (as in 𐭰𐭱𐭬)
+    emy: ["huun", "huːn"],  // Boot 2009, Classic Maya–English Vocabulary ""hun (1) n. paper, bark » HUN > hun 'paper, bark'"; note: hun 'knot; bark; paper; book'" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Spelled huun / huːn to match the row's existing paper and book cells (same lexeme; Boot writes hun). Polysemy with paper and book
   }
 };

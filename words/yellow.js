@@ -963,6 +963,8 @@ WORDS.yellow = {
     zh_zz: "huang",
     com: "plain",
     saq: "plain",
+    dak: "plain",
+    yue_gz: "huang",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1880,5 +1882,7 @@ WORDS.yellow = {
     zh_zz: ["黄", "xuaŋ˦˨"],  // en.wiktionary 黃 Dialectal data (Zhengzhou) + MCPDict 鄭州方言志 "黃 ... Zhengzhou /xuaŋ⁴²/; MCPDict 鄭州 x uaŋ 2 黃簧皇蝗" https://en.wiktionary.org/wiki/黃; IPA: Dialectal data Zhengzhou /xuaŋ⁴²/
     com: ["ohapitʉ", "ohapitɨ"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "ohapi̠tʉ yellow (color)" https://www.webonary.work/comanche/?s=yellow&search=Search; IPA: row rule as in red ekabitʉ /ekabitɨ (underlines for voiceless vowels dropped)
     saq: ["derlei", "derlei"],  // Samburu Dictionary (SIL Kenya, Webonary) "derlei dɛ́rlɛ́ɪ́ pl. derleyio ... adj. yellow" https://www.webonary.work/samburu/?s=yellow&search=Search; IPA: dictionary dɛ́rlɛ́ɪ́ simplified to the row's style (no tone/ATR marks). The row's other colours carry a na- prefix (narok); the dictionary's adjective headword is used here, without adding a prefix
+    dak: ["zí", "zí"],  // en.wiktionary Dakota zí "zí (verb) 'to be yellow, to be pale' (Siouan colour stative; Lakota zí 'yellow')"; IPA: regular orthography
+    yue_gz: ["黄", "ʋu̯ɔŋʷ˨˩˦"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 黃 ʋu̯ɔŋʷ (214)"; IPA: Source's narrow transcription, the same style as the row's 水 sʋ̩j
   },
 };

@@ -652,6 +652,8 @@ WORDS.dragon = {
     haw: "draco",
     dsb: "plain",
     shi: "serpent",
+    pal: "plain",
+    qwc: "serpent",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1245,5 +1247,7 @@ WORDS.dragon = {
     haw: ["kalekona", "kalekona"],  // Pukui & Elbert, Hawaiian Dictionary (1986), via Wehewehe Wikiwiki; also Māmaka Kaiao "kalekona — Pukui-Elbert (1986): n., Dragon. Probably Greek: drakon." https://wehe.colo.hawaii.edu/?q=kalekona; IPA: Regular Hawaiian spelling; the row marks no stress (makuahine /makuahine/)
     dsb: ["plon", "plɔn"],  // Starosta, Hannusch & Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), dolnoserbski.de "Drache Fabelwesen plon m 17, paliwaka f 3 lit — Der Ritter kämpfte gegen den Drachen. Ryśaŕ jo wójował pśeśiwo plonoju / paliwace." https://www.dolnoserbski.de/dnw/woerterbuch/drache; IPA: Regular Lower Sorbian spelling: o = /ɔ/ as in the row (wogeń /ˈɔɡʲɛɲ/). One syllable, so no stress mark
     shi: ["ⴰⵡⵚⴰⴹ", "awsˤadˤ"],  // en.wiktionary 'awṣaḍ' (Tashelhit), citing DBTF I "awṣaḍ ... (obsolete, mythology) great serpent breathing fire; dragon" https://en.wiktionary.org/wiki/aw%E1%B9%A3a%E1%B8%8D; IPA: Wiktionary IPA /awsˤadˤ/. Flag: the entry marks the word obsolete
+    pal: ["𐭠𐭰", "az"],  // MacKenzie, A Concise Pahlavi Dictionary (1971); en.wiktionary 'dragon' translations list pal 𐭠𐭰 "az [ʾc] dragon. (English index: dragon az, Azdahāg; (astr.) Gōzihr)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription az; Book Pahlavi ʾc written 𐭠𐭰 as in the Wiktionary translation table (row uses 𐭰 for the c/č letter, 𐭰𐭱𐭬 tʃaʃm). Azdahāg not used because MacKenzie glosses it as the legendary dragon-king
+    qwc: ["amaru", "amaɾu"],  // González Holguín, Vocabulario (1608), both parts; Arte y vocabulario (1586) "Amaru. Dragón, serpiente. / Culebra muy grande, dragón: Hatun amaru. / (1586) Culebra, machachuay, amaru." https://archive.org/details/vocabulariodelal01gonz; IPA: Plain letters, no ejective or aspirate in any spelling; r→ɾ per row
   },
 };

@@ -603,6 +603,27 @@ WORDS.tail = {
     myp: "plain",
     atj: "plain",
     swb: "plain",
+    acw: "dhayl",
+    h_vedic: "puccha",
+    pi: "puccha",
+    hbo: "danab",
+    quz: "plain",
+    nrf: "cauda",
+    gan: "wei",
+    tlh: "plain",
+    rif: "plain",
+    mh: "plain",
+    bew: "buntut",
+    aa: "plain",
+    egl: "cauda",
+    eve: "xurgu",
+    pal: "dumah",
+    qwc: "plain",
+    emy: "plain",
+    ar_tn: "dhayl",
+    ko_bus: "plain",
+    ko_hg: "plain",
+    ja_kg: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1185,5 +1206,26 @@ WORDS.tail = {
     myp: ["xígai", "ʔíɡai"],  // fr.wiktionary, xígai (Pirahã), word given by Daniel L. Everett "xígai : Queue. — Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/x%C3%ADgai; IPA: orthography x=/ʔ/, tones kept as in the row
     atj: ["oso", "oso"],  // fr.wiktionary, oso (Atikamekw), with a Manawan audio recording "oso : Coccyx. Queue. — Canada (Manawan)" https://fr.wiktionary.org/wiki/oso; IPA: regular Atikamekw orthography, as in the row (nipi /nipi)
     swb: ["mushia", "muʃia"],  // fr.wiktionary, mushia (Shimaoré) "mushia, nom : Queue." https://fr.wiktionary.org/wiki/mushia; IPA: orthography sh=/ʃ/; the row writes j as /ʒ/ (maji /maʒi)
+    acw: ["ذيل", "deːl"],  // en.wiktionary 'ذيل' Hijazi Arabic section "Hijazi Arabic ذيل dēl, IPA /deːl/, /ðeːl/: tail" https://en.wiktionary.org/wiki/ذيل; IPA: Wiktionary Hijazi IPA (first variant)
+    h_vedic: ["पुच्छः", "púttɕʰɐɦ"],  // en.wiktionary 'पुच्छ' (Sanskrit; MW p.631), AV 7.56.8 "púccha m.n. tail — AV 7.56.8 य उभाभ्यां प्रहरसि पुच्छेन चास्येन च 'with your tail'" https://en.wiktionary.org/wiki/पुच्छ; IPA: accent from MW/Wiktionary tr=púccha; row style c=/tɕ/, nom. -ḥ /ɐɦ/ (केशः /kéɕɐɦ)
+    pi: ["पुच्छ", "putʃːʰa"],  // PTS Pali-English Dictionary p.463 (DSAL) "Puccha (nt.) [cp. Vedic puccha] a tail DhsA 365 (dog's tail)" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=puccha; IPA: row convention for cch (अच्छ /atʃːʰa, मच्छ /matʃːʰa)
+    hbo: ["זנב", "zɔːˈnɔːv"],  // en.wiktionary 'זנב' (Strong's H2180), vocalized זָנָב "זָנָב zanáv m., pl. זְנָבוֹת: tail; < Proto-Semitic *ḏanab-" https://en.wiktionary.org/wiki/זנב; IPA: Tiberian vocalization זָנָב in row style (qamets /ɔː/, כבד /kɔːˈveːð, כוכב /koːˈχɔːv)
+    quz: ["chupa", "ˈtʃupa"],  // en.wiktionary 'chupa' (Quechua) "chupa (noun): tail" https://en.wiktionary.org/wiki/chupa; IPA: regular Southern Quechua orthography, penultimate stress as in row (mikhuy /ˈmikʰuj)
+    nrf: ["coue", "ku"],  // en.wiktionary 'coue' (Norman, Jersey) "coue f. (Jersey, anatomy) tail — Ch'est la coue qui est la pière à écorchier" https://en.wiktionary.org/wiki/coue; IPA: Jèrriais orthography ou=/u/; same word as sister row fra_jer coue /ku (row is Jersey-based: méthe)
+    gan: ["尾巴", "ui˨˩˧ pa"],  // en.wiktionary '尾巴' zh-pron Gan (Nanchang) "Gan (Nanchang) ui3 ba, Sinological IPA /ui²¹³⁻²¹ pa¹/" https://en.wiktionary.org/wiki/尾巴; IPA: Nanchang citation tone, neutral second syllable as row 姆妈 /m̩˦˨ ma
+    tlh: ["tlhuQ", "tɬuqχ"],  // boQwI' Klingon dictionary data (mem-17-tlh) "tlhuQ | n:body | tail" https://github.com/De7vID/klingon-assistant-data; IPA: standard Klingon orthography, Q=/qχ/ as in row bIQ /bɪqχ
+    rif: ["ⴰⴱⴻⵃⵔⵓⵔ", "ɛbɐħɾɔa"],  // English Wiktionary Tarifit entry abeḥrur (kaikki.org Tarifit extract) "abeḥrur (noun, m): hem; tail; [ɛ.bɐħ.ɾɔa]" https://en.wiktionary.org/wiki/abe%E1%B8%A5rur; IPA: Source phonetic IPA without dots. Tifinagh written letter for letter (ḥ is ⵃ).
+    mh: ["lo̧kwa", "lˠɛkʷæ"],  // English Wiktionary Marshallese entry lo̧kwa (kaikki.org Marshallese extract) "lo̧kwa (noun): tail; bottom; /lˠɛkʷæ/" https://en.wiktionary.org/wiki/lo%CC%A7kwa; IPA: The source's phonemic IPA
+    bew: ["buntut", "buntut"],  // English Wiktionary Betawi entry buntut (kaikki.org Betawi extract) "buntut (noun): tail (of an animal); /buntut/; from Proto-Malayic *buntut" https://en.wiktionary.org/wiki/buntut; IPA: Source IPA
+    aa: ["géera", "ˈɡeːra"],  // English Wiktionary Afar entry geera (kaikki.org Afar extract) "géera m (noun): tail; remainder; mountain range; /ˈɡeːra/, [ˈɡeːɾʌ]" https://en.wiktionary.org/wiki/geera; IPA: Source phonemic IPA. The headword is spelled with the accent, as in the row's bágu.
+    egl: ["cô", "koː"],  // English Wiktionary Emilian entry cô (kaikki.org Emilian extract) "cô f (plural cô): tail; /ˈkoː/ (the masculine cô means 'head')" https://en.wiktionary.org/wiki/c%C3%B4; IPA: Source IPA with the stress mark dropped on a monosyllable (row convention). The entry has no dialect tag.
+    eve: ["ирге", "irɡe"],  // English Wiktionary Even entry ирге (kaikki.org Even extract) "ирге (irge) noun: tail" https://en.wiktionary.org/wiki/%D0%B8%D1%80%D0%B3%D0%B5; IPA: The source's romanisation irge, read by the row's Cyrillic-to-IPA reading (row эгден /əɡdʒen/, деги /deɡi/)
+    pal: ["𐭣𐭥𐭬𐭡", "dumb"],  // en.wiktionary Persian دنب, etymology "From Middle Persian dwm(b') /dum(b)/, from Proto-Iranian *dumáh, PIE *dewmbʰ- 'tail, rod'" https://en.wiktionary.org/wiki/دنب; IPA: Transcription dum(b) given in the source; spelling d-w-m-b written letter for letter in Inscriptional Pahlavi, as the row does
+    qwc: ["chupa", "tʃupa"],  // González Holguín 1608, Vocabulario de la lengua general de todo el Perú (archive.org vocabulariodelal01gonz) "Chupa. Cola o rabadilla." https://archive.org/details/vocabulariodelal01gonz; IPA: Regular modern normalized orthography used by the row (ch = tʃ)
+    emy: ["neh", "neh"],  // Boot 2009 Classic Maya vocabulary (Mesoweb) "neh n. tail » 'IX 'u-ne BALAM > ix une[h] balam NAR Stela 13: G4-G5" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Row orthography (h = h)
+    ar_tn: ["ذيل / بعبوص", "ðiːl / baʕbuːsˤ"],  // Derja Ninja (Tunisian Arabic dictionary), search 'tail' "tail — ذِيلْ thiyl: 'Horses' tails are long' ذيل الحصان طويل; tail — بَعْبُوصْ ba3bouws: 'Dogs and cats have tails' الكلب و القطّوس عندهم بَعْبُوصْ" https://derja.ninja/search?search=tail&script=english; IPA: From the vowelled Arabic and the Derja Ninja transliteration (th = ð, 3 = ʕ, ou = uː, ṣ = sˤ). Tunisian keeps ð, as in the row's ثلاثة θlæːθə
+    ko_bus: ["꼬래이", "k͈oɾɛi"],  // 우리말샘 (opendict.korean.go.kr), 꼬리「001」 지역어(방언) list, and its own entry 꼬래이 "꼬리 지역어(방언): … 꼬랑대기 (경남, 함경), 꼬랑대이 (경남, 전남, 평안, 함남), 꼬래이 (경남) …; 꼬래이 「명사」「방언」 ‘꼬리’의 방언(경남)" https://opendict.korean.go.kr/dictionary/view?sense_no=331682; IPA: Hangul read regularly, in the row's style (ㄲ = k͈, intervocalic ㄹ = ɾ, ㅐ = ɛ)
+    ko_hg: ["꼬랑대이", "k͈oɾaŋdɛi"],  // 우리말샘, 꼬리「001」 지역어(방언) list "꼬랑대이 (경남, 전남, 평안, 함남) … 꼬래기 (함경), 꽁대기 (함경)" https://opendict.korean.go.kr/dictionary/view?sense_no=331682; IPA: Hangul read regularly in the row's style. Chose the form marked 함남 because the row stands at Hamhŭng, South Hamgyŏng
+    ja_kg: ["尻尾", "ɕiːbo"],  // JLect, entry しいぼ【尻尾】, Kyushu (Kagoshima) "Kyushu (Kagoshima) しいぼ【尻尾】 shiibo Pronunciation: /siibo/ [ɕiːbo] — Noun (Animal) Tail" https://www.jlect.com/entry/5662/shiibo/; IPA: JLect IPA [ɕiːbo]
   }
 };

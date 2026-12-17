@@ -689,6 +689,30 @@ WORDS.road = {
     com: "plain",
     maw: "plain",
     kbp: "plain",
+    tlh: "plain",
+    mic: "plain",
+    chy: "plain",
+    jup: "plain",
+    kjh: "yol",
+    kaa: "yol",
+    frr: "wegaz",
+    pal: "hratha",
+    h_tagalog: "zalan",
+    zh_kf: "lu",
+    cjy_xz: "lu",
+    cjy_lv: "lu",
+    hsn_hy: "lu",
+    gan_ja: "lu",
+    gan_yc: "lu",
+    gan_fz: "lu",
+    wuu_jx: "lu",
+    yue_dg: "lu",
+    nan_pn: "lu",
+    zh_yuan: "lu",
+  },
+  family2: {
+    it_dan: "camminus",
+    ie: "via",
   },
   routes: {
     zalan: {"color":"#2563eb","emoji":"🌴","en":"Austronesian *zalan (jalan, dalan, ala)","ja":"オーストロネシア祖語 *zalan (jalan, dalan, ala)","ko":"오스트로네시아 조어 *zalan (jalan, dalan, ala)","zh":"原始南岛语 *zalan (jalan, dalan, ala)","yue":"原始南島語 *zalan (jalan, dalan, ala)","vi":"tiếng Nam Đảo nguyên thủy *zalan (jalan, dalan, ala)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *zalan (jalan, dalan, ala)","id":"Proto-Austronesia *zalan (jalan, dalan, ala)","hi":"आदि-ऑस्ट्रोनेशियाई *zalan (jalan, dalan, ala)","de":"uraustronesisch *zalan (jalan, dalan, ala)","fr":"le proto-austronésien *zalan (jalan, dalan, ala)","it":"il protoaustronesiano *zalan (jalan, dalan, ala)","es":"el protoaustronesio *zalan (jalan, dalan, ala)","pt":"o proto-austronésio *zalan (jalan, dalan, ala)","ru":"праавстронезийское *zalan (jalan, dalan, ala)","uk":"праавстронезійське *zalan (jalan, dalan, ala)","ar":"الأسترونيزية الأم *zalan (jalan، dalan، ala)","he":"הפרוטו-אוסטרונזית *zalan (jalan, dalan, ala)","sw":"Kiaustronesia asilia *zalan (jalan, dalan, ala)"},
@@ -1361,5 +1385,25 @@ WORDS.road = {
     com: ["puʔe", "puʔe"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "puʔe 2 road, path, way" https://www.webonary.work/comanche/?s=road&search=Search; IPA: regular orthography
     maw: ["soori", "soːri"],  // Mampruli Dictionary (SIL Ghana, Webonary) "soori ... n 1 a road, path, way" https://www.webonary.work/mampruli/?s=path&search=Search; IPA: row rule: double vowel = long (cf. zoori /zoːri)
     kbp: ["nʋmɔʋ", "nʊmɔʊ"],  // Dictionnaire kabiye (SIL Togo, Webonary) "nʋmɔʋ nʋmɔŋ [ nʋ́mɔ́ʋ, nʋ́mɔ́ŋ ] A • chemin n.m." https://www.webonary.work/kabiye/?s=chemin&search=Search; IPA: row rule ʋ = ʊ (cf. tɛʋ /tɛʊ)
+    tlh: ["taw", "tʰɑw"],  // Okrand, The Klingon Dictionary via en.wiktionary Appendix:Klingon Swadesh list "road: taw" https://en.wiktionary.org/wiki/Appendix:Klingon_Swadesh_list; IPA: Row mapping t → tʰ (tIn /tʰɪn/), a → ɑ (paq /pʰɑqʰ/), w → w ('Iw /ʔɪw/)
+    mic: ["awti", "awti"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "awti ... Translation: Road ... Meanings: road trail ... Pronunciation Guide: aw·ti" https://mikmaqonline.org/entries/a/awti/awti.html; IPA: Pronunciation guide aw·ti
+    chy: ["méóʼo", "méóʔo"],  // Cheyenne Dictionary (Chief Dull Knife College) "méó'o ni. path, road, way, trail. ... Méó'o éhesó'xo. The road is slippery." https://www.cheyennelanguage.org/dictionary/index-english.php; IPA: Row orthography convention: ʼ=ʔ, high tone kept
+    jup: ["tíw", "tíw"],  // WOLD Hup vocabulary "'the path': tíw [t í w]; 'the road': tiw pǒg" https://wold.clld.org/; IPA: WOLD segments. The basic path/road word, since the meaning runs from forest path to road
+    kjh: ["чол", "tʃol"],  // Russian Wiktionary, Khakas section of чол; Wiktionnaire 'chemin' translations (kjh: чол) "{{-kjh-}} Значение: дорога" IPA: Regular orthography, monosyllable without a stress mark, like the row's суғ /suɣ/
+    kaa: ["jol", "dʒol"],  // English Wiktionary, Karakalpak entry jol "Karakalpak: jol — way, road" https://en.wiktionary.org/wiki/jol; IPA: Karakalpak Latin j = /dʒ/; monosyllable
+    frr: ["wäi", "vɛɪ̯"],  // English Wiktionary, North Frisian entry wäi (Mooring) "IPA [vɛɪ̯] (Mooring) ... (Mooring) way" https://en.wiktionary.org/wiki/wäi; IPA: Source IPA. The row is Mooring (hönj, iilj, släipe /ˈslɛɪ̯pʰə/)
+    pal: ["𐭫𐭠𐭧", "raːh"],  // MacKenzie, A Concise Pahlavi Dictionary (1971); Encyclopaedia Iranica (rāh written lʾh) "rāh [lʾs | M rh, N ~] road, way." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription rāh; spelling lʾh in Inscriptional Pahlavi letters with 𐭫 for r as row rain 𐭥𐭠𐭫𐭠𐭭 and 𐭧 for final h as row moon 𐭬𐭠𐭧 maːh
+    h_tagalog: ["ᜇᜀᜈ᜔", "daˈʔan"],  // Noceda & Sanlucar, Vocabulario de la lengua tagala (1754), archive.org vocabulariodelal00noce; stress from Wiktionary daán "Daan. pp. Camino. Vm. pasar. An. por donde. Ytong daan aming dinanan … Bolos na daan, Camino real" https://archive.org/details/vocabulariodelal00noce; IPA: Wiktionary tl-pr da7án = /daˈʔan/; Baybayin is a transliteration as in the row's other Noceda cells
+    zh_kf: ["路", "lu˧˩˨"],  // MCPDict 汉字音典, 开封 table (Kaifeng) "u … l[24]陆录鹿禄[53]炉庐芦卢[44]鲁卤橹滷[312]路赂露鹭" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/开封.tsv; IPA: lu, tone [312]. The row writes 树 ʂu˧˩˨ in the same tone.
+    cjy_xz: ["路", "ləu˥˨"],  // MCPDict 汉字音典, 忻州秀容 table (Xinzhou city) "əu … l[1]鲁卤橹搂{~抱}篓[2]庐炉芦…[5]路赂露鹭漏陋" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/忻州秀容.tsv; IPA: Final əu, tone [5] 去. The row writes 去 ˥˨ (树 su˥˨, 地 ti˥˨).
+    cjy_lv: ["路", "lʌu˥˨"],  // MCPDict 汉字音典, 离石话同音字表 (Lishi/Lüliang) "#ʌu … l ［2］卢炉芦鸬虏庐楼…［5］路赂露鹭漏陋 ; #调值 ［5］52" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/离石话同音字表20220511.tsv; IPA: lʌu, tone ［5］ = 52. The row writes ˥˨ (树 su˥˨).
+    hsn_hy: ["路", "lu˨˩˧"],  // MCPDict 汉字音典, 衡陽（修訂） table (Hengyang) "lu 6 路赂露鹭 ; ɕy 6 树竖" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/衡陽（修訂）.tsv; IPA: lu, tone 6, the same as 树. The row writes 树 ɕy˨˩˧.
+    gan_ja: ["路", "lu˨˩˦"],  // MCPDict 汉字音典, 吉安市区 table (Ji'an city) "路 lu5 ; 树 ɕy5" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/吉安市区.tsv; IPA: lu, tone 5, the same as 树. The row writes 树 ɕy˨˩˦.
+    gan_yc: ["路", "lu˨˩˧"],  // MCPDict 汉字音典, 宜春话字表 (Yichun) "#聲調【1】35【2】33【3】21【4】213【5】4 … u: l 撸【1】奴如【2】怒努弩驽鲁【3】路【4】" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/宜春话字表.tsv; IPA: lu, tone 【4】 = 213. The row writes ˨˩˧ (象 sioŋ˨˩˧, 二 ø˨˩˧).
+    gan_fz: ["路", "lu˧˧"],  // MCPDict 汉字音典, 临川音系 (罗常培 1958, Linchuan/Fuzhou) "lu 2 奴庐炉 3 努鲁橹卤虏 6 怒路赂露 ; 6 署墅树竖" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/临川音系.tsv; IPA: lu, tone 6 阳去, the same as 树. The row writes 树 su˧˧ and 父 fu˧˧.
+    wuu_jx: ["路", "ləuᵝ˩˩˦"],  // MCPDict 汉字音典, 嘉興 table (Jiaxing) "路 路 ləuᵝ ⑥ ; 蛋 蛋 dɛ ⑥" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/嘉興.tsv; IPA: ləuᵝ, tone ⑥, the same as 蛋. The row writes 蛋 dɛ˩˩˦ and uses the same əuᵝ spelling (土 tʰəuᵝ).
+    yue_dg: ["路", "lɐu˦˦˧"],  // MCPDict 汉字音典, 东莞 table (2025-1-13), 莞城 column "路 lɐu⁴⁴³ (莞城) ; 鼻 pɐi⁴⁴³" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/东莞2025-1-13.tsv; IPA: Taken straight from the table's 莞城 (Dongguan city) column. The row writes 鼻 pɐi˦˦˧ and 树 ʃy˦˦˧.
+    nan_pn: ["路", "lɔ˨˩"],  // MCPDict 汉字音典, 馬來西亞檳城閩南話字表 (Penang Hokkien) "*ɔ … l [2]爐[3]鹵老{～君厝：醫院}[6]路露嘮 ; tsh [1]秋鬚[2]仇[3]手帚[6]樹" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/馬來西亞檳城閩南話字表.tsv; IPA: lɔ, tone [6], the same as 樹. The row writes 樹 tsʰiu˨˩ and 雨 hɔ˨˩ in that tone.
+    zh_yuan: ["路", "lu"],  // MCPDict 汉字音典, 中原音韻 table "路 lu4/lu4/lwɨ4/lu4/lu4" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2, lu4, written without the tone number as elsewhere in the row.
   }
 };

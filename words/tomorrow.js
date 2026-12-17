@@ -1079,6 +1079,9 @@ WORDS.tomorrow = {
     yuc: "plain",
     com: "morning",
     wym: "morning",
+    ko_jl: "other",
+    ko_hg: "other",
+    rbb: "plain",
   },
   routes: {
     morning: {"color":"#ea580c","emoji":"🌄","en":"the morning · dawn","ja":"朝・夜明け","ko":"아침 · 새벽","zh":"早晨 · 黎明","yue":"朝早 · 天光","vi":"buổi sáng · bình minh","th":"ยามเช้า · รุ่งอรุณ","id":"pagi · fajar","hi":"सुबह · भोर","de":"der Morgen · die Frühe","fr":"le matin · l'aube","it":"il mattino · l'alba","es":"la mañana · el alba","pt":"a manhã · a alvorada","ru":"утро · рассвет","uk":"ранок · світанок","ar":"الصباح · الفجر","he":"הבוקר · השחר","sw":"asubuhi · alfajiri"},
@@ -2112,5 +2115,8 @@ WORDS.tomorrow = {
     yuc: ["ʼagahe", "ʔaɡahe"],  // Linn (2001) A Grammar of Euchee (Yuchi); Crawford (1973) 'Yuchi Phonology' IJAL 39 (Wiktionary Appendix:Yuchi word list).
     com: ["pʉetsʉku", "pɨetsɨku"],  // Comanche Language and Cultural Preservation Committee, Comanche dictionary on SIL Webonary (webonary.work/comanche), English search 'tomorrow'; the same form appears in Omniglot's Comanche phrases ('noo nʉ pʉetsʉ̱ku ʉ punine' = see you tomorrow) "pʉetsʉ̠ku — tomorrow, in the morning" https://www.webonary.work/comanche/?s=tomorrow&search=Search&key=&tax=-1; IPA: Row orthography rule ʉ = /ɨ/ (nʉmʉ /ˈnɨmɨ). The row drops the voiceless-vowel underline (tekwapʉ̱ is written tekwapʉ /tekʷapɨ), so the underline is dropped here too
     wym: ["mün", "myn"],  // pl.wiktionary 'mün' / 'muyn' (Wymysorys adverb; muyn cites Latosiński 1909, Monografia miasteczka Wilamowic, p. 290) "mün (język wilamowski) — przysłówek: (1.1) jutro; zapisy w ortografiach alternatywnych: muyn, miün" https://pl.wiktionary.org/wiki/mün; IPA: Wiktionary gives no IPA. Taken from the regular Wymysorys spelling already used in this row (ü = /y/, as in mütter /ˈmytɐ/); monosyllable, so no stress mark
+    ko_jl: ["니얼", "niəl"],  // 우리말샘, 내일「001」 지역어(방언) list "내일 지역어(방언): 내리 (강원, 경북, 함북), 내얼 (경남), 니얼 (경남, 전라, 충남) …" https://opendict.korean.go.kr/dictionary/view?sense_no=2907; IPA: Hangul read regularly. ㅓ = ə as in the row's 어매 /əmɛ/
+    ko_hg: ["내리", "nɛɾi"],  // 우리말샘, 내일「001」 지역어(방언) list "내리 (강원, 경북, 함북)" https://opendict.korean.go.kr/dictionary/view?sense_no=2907; IPA: Hangul read regularly. Note: the source marks it 함북 (North Hamgyŏng), not 함남. No 함남 form is listed
+    rbb: ["n̥ie", "n̥ie"],  // IDS via Lexibank ids, Rumai (Austroasiatic Palaungic set) "Rumai | tomorrow | nhie.412 (cf. blood nham.412, morning khə.55 ńie.412)" https://ids.clld.org/; IPA: IDS 'nh' is a voiceless nasal: IDS blood nham = the row's blood n̥aːm, and IDS leaf lha = the row's l̥aː. Tone number dropped as the row writes no tones
   },
 };

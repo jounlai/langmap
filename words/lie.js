@@ -484,6 +484,20 @@ WORDS.lie = {
     bru: "plain",
     saq: "plain",
     bci: "plain",
+    pi_edu: "key",
+    hmn: "plain",
+    bho: "plain",
+    sux: "plain",
+    arc: "plain",
+    cmg: "kebte",
+    bar: "legh",
+    lkt: "plain",
+    tn: "plain",
+    qwc: "plain",
+    pal: "plain",
+    egy: "plain",
+    th_n: "nwuun",
+    th_s: "nwuun",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -937,5 +951,19 @@ WORDS.lie = {
     bru: ["padếh", "padeh"],  // SIL Webonary, Bru (Eastern Bru) dictionary "padếh ປາເດັຮ pa.deh v 1 lie down nằm; ນອນລົງ 1Sa 19:24. 2 sprout" https://www.webonary.work/bru/?s=lie%20down; IPA: the dictionary transcription pa.deh with the syllable dot removed (the row's sleep cell bếq already holds the sleep/lie word)
     saq: ["aper", "aper"],  // SIL Webonary, Samburu dictionary "a-per a-péɾ v. intr. 1 to lie down Tepero tene. Lie down here. 2 to sleep" https://www.webonary.work/samburu/?s=lie%20down; IPA: the dictionary's transcription a-péɾ; the row writes verbs without the hyphen and its IPA uses r for the tap (eat anya /aɲa, nkare /ŋkare)
     bci: ["la", "la"],  // fr.wiktionary, la (Baoulé) "la, verbe : se coucher — Côte d'Ivoire" https://fr.wiktionary.org/wiki/la; IPA: regular Baoulé orthography, as in the row (nzue /nzue)
+    pi_edu: ["seti", "seːti"],  // PTS Pali-English Dictionary s.v. 'Seti & sayati' (DSAL) "Sayati 1 [śī] to lie down: see seti" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=sayati; IPA: regular Pali romanization, row verb form -ati (supati /supati) [verifier: PTS 'Sayati 1' only says 'to lie down: see seti'. The main headword is 'Seti & sayati ... to lie down, to sleep', and the sister pi row uses सेति /seːti. Change]
+    hmn: ["pw", "pɨ˧"],  // en.wiktionary 'pw' (White Hmong; Ratliff 2010 p.281) "pw: to sleep; to recline, to lie down (< Proto-Hmong *pu̯eiH 'to sleep, to lie down')" https://en.wiktionary.org/wiki/pw; IPA: RPA orthography, same transcription as row sleep=pw /pɨ˧
+    bho: ["लेटल", "leːʈəl"],  // en.wiktionary 'लेटल' (Bhojpuri) "लेटल (lēṭal) /leːʈəl/: to lie down" https://en.wiktionary.org/wiki/लेटल; IPA: Wiktionary IPA; row verb form -ल (सुतल /sutəl)
+    sux: ["𒈿", "nud"],  // Wiktionary 𒈿 (Sumerian verb; cites ePSD2 reading nu₂/nud); sumerian.org Sumerian lexicon "𒈿 (nu₂, nud /nud/): to lie down; to be ill; to sleep with" https://en.wiktionary.org/wiki/𒈿; IPA: Sumerological transliteration /nud/ as stated in source; row uses citation-form readings (eat ɡu, drink naŋ)
+    arc: ["שְׁכֵיב", "ʃχeːv"],  // CAL škb vb. G 'to lie down'; TgO Gen 19:33 "škb (e/a/o,o) vb. G 1: to lie down; TgO Gen19:33 וֻשכֵיבַת עִים אֲבוּהָא 'lay with her father'" https://cal.huc.edu/oneentry.php?lemma=$kb+V&cits=all; IPA: Onqelos e-class perfect (škeḇ, cf. 3fs škeḇat); row spirantisation conventions χ for כ, v for ב, shewa dropped [verifier: CAL škb (e/a/o) vb. 'to lie down'; TgO Gen 19:33 וֻשכֵיבַת confirmed. The tsere plus yod is long in this row (sleep דְּמֵךְ dmeːχ), so the IPA needs eː.]
+    cmg: ["ᠬᠡᠪᠲᠡ-", "kebte-"],  // Wiktionary хэвтэх (Mongolian spelling ᠬᠡᠪᠲᠡᠬᠦ, < Proto-Mongolic *kebte-) "хэвтэх: to lie (to be in a horizontal position); lie down. Mongolian spelling ᠬᠡᠪᠲᠡᠬᠦ; from Proto-Mongolic *kebte-" IPA: Classical script transliteration kebte-; row cites verb stems with hyphen (ide-, unta-)
+    bar: ["liegn", "ˈliːŋ"],  // Wiktionary Bavarian liegn (kaikki extract) "liegn /ˈliːŋ/: to lie (to be in a horizontal position); to lie ill in bed" https://en.wiktionary.org/wiki/liegn; IPA: IPA stated in source
+    lkt: ["yuŋká", "jũká"],  // Wiktionary Lakota yuŋká "yuŋká (verb): to lie; to recline" https://en.wiktionary.org/wiki/yuŋká; IPA: Row orthography rule: Vŋ = nasal vowel (wíŋyaŋ /wĩ́jã/), y=j, accent kept
+    tn: ["go rapama", "χo rapama"],  // Botswana-UPenn Partnership, Basic Setswana (2008), Verbs list "Lie down — Robala/rapama" https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf; IPA: Regular orthography; row go = χo. robala already used for sleep in row, so rapama given
+    qwc: ["siriy", "siɾij"],  // González Holguín 1608 ""Acostarse, estar acostado. Sirini" (OCR 'Cirini'); "Echarse. ... o sirini"" https://archive.org/details/vocabulariodelal01gonz; IPA: Row spelling rules; infinitive -y for Holguín's 1st person -ni (modern qu row: siriy ˈsiɾij)
+    pal: ["𐭭𐭯𐭮𐭲𐭭", "nibastan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) ""nibastan, nibay- [... npstn', npd- | M nbst] lie down, sleep." English index: "lie down nibastan."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; phonetic spelling npstn' in row letters
+    egy: ["𓋴𓇥𓂋𓁀", "sedʒer"],  // Wiktionary Egyptian entry sḏr (via kaikki.org dump), refs Wb/Faulkner "sḏr verb: "to lie down"; "to go to bed for the night, to go to sleep"; hieroglyphs s-Dr:r-A55; pronunciation /sɛd͡ʒɛr/" https://kaikki.org/dictionary/Egyptian/; IPA: Egyptological pronunciation given by the source, written in the row's style (ɛ→e, as ptr /pɛtɛr/ → peter, sḏt → sedʒet)
+    th_n: ["นอน", "nɔːn˧"],  // IDS Khamuang (Chiang Mai variety) 'lie down'; th.wiktionary นอน (ภาษาคำเมือง); en.wiktionary นอน (Northern Thai) 'to lie down' "IDS 404: lie down | nɔ:n.2; th.wikt คำเมือง {{IPA|nod|/nɔːn˧˧/|a=เชียงใหม่}}; en.wikt Northern Thai: altspell of ᨶᩬᩁ t=to lie down" https://en.wiktionary.org/wiki/นอน; IPA: Same syllable and tone as the row's นอน 'sleep' nɔːn˧
+    th_s: ["นอน", "nɔːn˥"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 lie down | nɔ:n.3" https://github.com/lexibank/ids; IPA: Same syllable and tone as the row's นอน 'sleep' nɔːn˥
   }
 };

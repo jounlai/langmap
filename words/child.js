@@ -640,6 +640,47 @@ WORDS.child = {
     tpy: "plain",
     alq: "plain",
     dlg: "plain",
+    acw: "plain",
+    pi: "plain",
+    ain: "plain",
+    krc: "plain",
+    cbk: "plain",
+    kok: "plain",
+    tsg: "plain",
+    zza: "plain",
+    rif: "plain",
+    tzm: "plain",
+    eve: "plain",
+    lzz: "plain",
+    ltg: "plain",
+    ja_oki: "plain",
+    ko_jeju: "plain",
+    quc: "plain",
+    tly: "plain",
+    ckv: "plain",
+    car: "plain",
+    gcf: "plain",
+    gcr: "plain",
+    tok: "plain",
+    kjh: "bala",
+    pal: "bacce",
+    h_tagalog: "plain",
+    qwc: "plain",
+    zh_km: "plain",
+    zh_hf: "plain",
+    zh_db: "hai",
+    zh_nj: "hai",
+    wuu_wz: "er",
+    ko_bus: "plain",
+    ko_hg: "plain",
+    ko_jl: "plain",
+    ja_kg: "plain",
+    ja_aom: "plain",
+  },
+  family2: {
+    krc: "bala",
+    fit: "lapci",
+    fkv: "lapci",
   },
   routes: {
     kelthaz: {"color":"#2563eb","emoji":"🌾","en":"Proto-Germanic *kelþaz (child, ċild)","ja":"ゲルマン祖語 *kelþaz (child, ċild)","ko":"게르만 조어 *kelþaz (child, ċild)","zh":"原始日耳曼语 *kelþaz (child, ċild)","yue":"原始日耳曼語 *kelþaz (child, ċild)","vi":"tiếng German nguyên thủy *kelþaz (child, ċild)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kelþaz (child, ċild)","id":"Proto-Jermanik *kelþaz (child, ċild)","hi":"आदि-जर्मनिक *kelþaz (child, ċild)","de":"urgermanisch *kelþaz (child, ċild)","fr":"le proto-germanique *kelþaz (child, ċild)","it":"il protogermanico *kelþaz (child, ċild)","es":"el protogermánico *kelþaz (child, ċild)","pt":"o proto-germânico *kelþaz (child, ċild)","ru":"прагерманское *kelþaz (child, ċild)","uk":"прагерманське *kelþaz (child, ċild)","ar":"الجرمانية الأم *kelþaz (child، ċild)","he":"הפרוטו-גרמאנית *kelþaz (child, ċild)","sw":"Kijerumani asilia *kelþaz (child, ċild)"},
@@ -1254,5 +1295,41 @@ WORDS.child = {
     tpy: ["axos", "axos"],  // fr.wiktionary axos (Trumai); fr 'enfant' translations "axos — (Famille) Enfant." https://fr.wiktionary.org/wiki/axos; IPA: row convention: surface = IPA (soxden /soxden)
     alq: ["abinòdjìnjish", "abinɔːdʒiːnʒiʃ"],  // fr.wiktionary abinòdjìnjish (Algonquin); fr 'enfant' translations "abinòdjìnjish — (Famille, puériculture) Enfant. (also: Hérisson)" https://fr.wiktionary.org/wiki/abinòdjìnjish; IPA: row Algonquin orthography: ò = ɔː, ì = iː (kòn /kɔːn, kìzis /kiːzɪs); dj = dʒ, j = ʒ, sh = ʃ
     dlg: ["ого", "oɡo"],  // fr.wiktionary ого (Dolgane); fr 'enfant' translations "ого — Enfant." IPA: regular Cyrillic reading as in row (таас /taːs)
+    acw: ["بزر", "bazir"],  // en.wiktionary بزر (Hijazi Arabic), Pronunciation 2 noun بَزِر bazir 'kid' "بزر noun: kid; IPA /bi.zir/, /ba.zir/, /ba.zur/" https://en.wiktionary.org/wiki/بزر; IPA: Wiktionary IPA, first variant [verifier: /bi.zir/ is the 'seed' entry (Pronunciation 1); the 'kid' sense is under Pronunciation 2 /ba.zir/, /ba.zur/]
+    pi: ["दारक", "daːraka"],  // en.wiktionary dāraka (Pali) "{{pi-noun|m|f=dārikā}} # a young boy, child, youngster" https://en.wiktionary.org/wiki/dāraka; IPA: Pali transliteration dāraka, stem form as in the row (सिङ्ग siŋɡa)
+    ain: ["ヘカチ", "hekatʃi"],  // en.wiktionary hekaci / ヘカチ (Ainu), via kaikki.org "hekaci noun: child, IPA /he.ká.t͡ʃi/; ヘカチ noun: child" https://en.wiktionary.org/wiki/hekaci; IPA: Wiktionary IPA, accent dropped as in the row (ハポ hapo)
+    krc: ["сабий / бала", "saˈbij / baˈla"],  // fr.wiktionary сабий and бала (karatchaï-balkar); fr.wiktionary enfant, translations "сабий: Enfant. / бала {{pron|bala|krc}}: (famille) Enfant." IPA: regular Karachay-Balkar orthography with the final stress the row uses (ашаргъа aʃarˈʁa, мюйюз myˈjyz)
+    cbk: ["bata", "ˈbataʔ"],  // en.wiktionary bata (Chavacano), via kaikki.org "bata noun: child; IPA /ˈbatàʔ/" https://en.wiktionary.org/wiki/bata; IPA: Wiktionary IPA, tone mark dropped
+    kok: ["भुरगें", "bʱuɾɡɛ̃"],  // en.wiktionary भुरगें (Konkani), IPA [bʱuɾɡɛ̃] "भुरगें noun: child; [bʱuɾɡɛ̃]" https://en.wiktionary.org/wiki/भुरगें; IPA: Wiktionary phonetic transcription [bʱuɾɡɛ̃] [verifier: Word confirmed, but the source vowel is ɛ̃, not ẽ]
+    tsg: ["bataꞌ", "baˈtaʔ"],  // en.wiktionary bata' (Tausug), via kaikki.org; child, translations "bata' noun: child; IPA /bataʔ/ [baˈt̪aʔ]" https://en.wiktionary.org/wiki/bata'; IPA: Wiktionary IPA; the glottal stop written with ꞌ as in the row (inaꞌ)
+    zza: ["tut", "tut"],  // en.wiktionary tut (Zazaki), via kaikki.org "tut noun: child; IPA /tut/" https://en.wiktionary.org/wiki/tut; IPA: Wiktionary IPA
+    rif: ["ⴰⵃⴻⵏⵊⵉⵔ", "aħɐnʒɛʌ"],  // en.wiktionary Tarifit aḥenjir; WOLD Tarifiyt 'the child(1)' aħənžia "aḥenjir [a.ħɐn.ʒɛʌ] 'child, boy'"; IPA: Wiktionary IPA (row already uses ɛʌ for final -ir, e.g. island θɛjzɛʌθ)
+    tzm: ["ⴰⵔⴱⴰ", "arba"],  // en.wiktionary Central Atlas Tamazight ⴰⵔⴱⴰ "ⴰⵔⴱⴰ /arba/ [æ̝rβɑ] 'child'"; IPA: Wiktionary phonemic
+    eve: ["куӈакан", "kuŋaːkaːn"],  // en.wiktionary Even куӈакан "куӈа̄ка̄н, kuŋākān 'child'; akin to Evenki куңакан"; IPA: Wiktionary romanisation with macron length; row maps ā→aː
+    lzz: ["ბერე", "bere"],  // en.wiktionary Laz ბერე "ბერე (bere) /ˈbɛɾɛ/ 'kid, child; underage person'"; IPA: Wiktionary IPA, row style without stress (ნანა /nana)
+    ltg: ["bārns", "baːrnts"],  // en.wiktionary Latgalian bārns "bārns [ˈbàːrnt͡s] 'child'; from Proto-Baltic *bernas"; IPA: Wiktionary IPA, tone and stress dropped as row monosyllables (kolns kɔlnts)
+    ja_oki: ["っくゎ", "kkʷa"],  // en.wiktionary Okinawan っくゎ "っくゎ (kkwa) [ˀkʷa~kkʷa] '子, 小: child, children'"; IPA: Wiktionary IPA, geminate written double as row (ʔammaː)
+    ko_jeju: ["아의", "aɰi"],  // en.wiktionary Jeju 아의 "아의 [a̠ɰi] 'child'; cognate with Korean 아이"; IPA: Wiktionary IPA
+    quc: ["akʼal", "akʼal"],  // en.wiktionary Kʼicheʼ akʼal "akʼal /aːˈkʼaːl/ 'boy, child'"; IPA: Wiktionary IPA, row style without length/stress (jaʼ xaʔ)
+    tly: ["balə", "balə"],  // en.wiktionary Talysh balə "balə (noun) 'child'"; IPA: regular Latin orthography as row (ə=ə)
+    ckv: ["sunis", "suˈnis"],  // en.wiktionary Kavalan sunis "sunis (noun) 'kid; child'"; IPA: regular orthography, final stress as row (zanum zaˈnum)
+    car: ["pitani", "pitani"],  // WOLD Kali'na (Renault-Lescure) 'the child(1)' = young human "pitani, segments p i t a n i, no evidence for borrowing"; IPA: WOLD segments
+    gcf: ["timoun", "timun"],  // fr.wiktionary timoun (créole guadeloupéen) "timoun {{pron|ti.mun|gcf}} — Enfant. Ex.: 'Mwen sé timoun enkyèt a on lilèt inkyèt' (Bébel-Gisler 1985)"; IPA: fr.wiktionary pronunciation
+    gcr: ["timoun", "timun"],  // fr.wiktionary timoun (créole guyanais) "timoun {{pron|ti.mun|gcr}} — Enfant; composé de ti 'petit' + moun 'personne' (audio Guyane)"; IPA: fr.wiktionary pronunciation
+    tok: ["jan lili", "jan lili"],  // fr.wiktionary enfant, translations: toki pona "{{trad|tok|jan lili}}"; IPA: regular orthography; phrases unstressed as row (mama meli)
+    kjh: ["пала", "paˈla"],  // fr.wiktionary enfant, translations: khakasse IPA: regular Cyrillic, final stress as row
+    pal: ["𐭥𐭰𐭪", "wattʃaɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "waččag [wck', (bck') | N bacca] child, baby, cub. (English index: child aburnāy(ag), frazand, waččag, zādag, zahag)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription waččag (čč = geminate tʃ); Pahlavi wck rendered in Inscriptional Pahlavi w-c-k
+    h_tagalog: ["ᜊᜆ", "ˈbataʔ"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754) "Bata. pp. Muchacho, ó muchacha. Si muy niño, Batang soso. Si mayor ... Batang ..." https://archive.org/details/vocabulariodelal00noce; IPA: 'pp.' = penultimate stress; the final glottal stop (not marked by Noceda) follows modern Tagalog batà /ˈbataʔ/ (Wiktionary); row marks glottals (paˈʔa)
+    qwc: ["warma", "waɾma"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Spanish-Quechua part "Muchacha o muchacho. Huarma. de tres hasta siete años." https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín hu = w (Huañuni → wañuy, as in the row); r = ɾ as row yawar /jawaɾ/
+    zh_km: ["小娃娃", "ɕiɔ˥˧ uᴀ˧˩ uᴀ˧˩"],  // lexibank beidasinitic Kunming 406_child "Kunming,406_child,ɕiau⁵³ua³¹ua³¹₄₄,小 娃 娃" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Citation tones as the row writes them (shang ˥˧, yangping ˧˩). The row's own spellings are used: 小 ɕiɔ˥˧ (row small), and a as ᴀ (大 tᴀ, 牙 iᴀ). The sandhi on the last syllable is not shown
+    zh_hf: ["小伢子", "ɕiɔ˨˦ jia˦˥ tə"],  // lexibank beidasinitic Hefei 406_child "Hefei,406_child,ɕiɔ²⁴ia⁵⁵tsə⁰,小 伢 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: 小 ɕiɔ˨˦ is the row's own form. 伢 ia⁵⁵ is yangping, which the row writes jia˦˥ (牙 jia˦˥). Neutral 子 is tə, as in the row (鼻子 piəʔ˦ tə, 叶子 jiɐʔ˦ tə), even though beida writes tsə⁰
+    zh_db: ["小孩儿", "ɕjau˨˩˧ xaɻ˨˦"],  // lexibank liusinitic Harbin 44_child; beidasinitic Shenyang 406_child "Haerbin,44_child,ɕiau²¹³⁻²¹ xar²⁴ (also 小嘎儿 ɕiau kar⁴⁴); beida Shenyang,406_child,ɕiau²¹³₂₁xair³⁵,小 孩" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Citation tones as in the row (shang ˨˩˧, yangping ˨˦). 小 is the row's own ɕjau˨˩˧. The erhua rhyme xar follows Liu
+    zh_nj: ["孩子 / 娃儿", "xɛ˨˦ tsɿ / ua˨˦ ɚ"],  // lexibank liusinitic Nanjing 44_child "Nanjing,44_child,uɑ¹³ ər⁰; Nanjing,44_child,xɛ¹³⁻²¹ tsɿ⁰" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Liu writes Nanjing yangping 13 (红 xoŋ¹³), which the row writes ˨˦ (红 xoŋ˨˦). The row spells a and ɚ as in 牙 ia˨˦ and 耳朵 ɚ. Neutral syllables are untoned
+    wuu_wz: ["细儿", "sei˦˨ ŋ̍˧˩"],  // lexibank beidasinitic Wenzhou 406_child; liusinitic Wenzhou 44_child "Wenzhou,406_child,sei⁴²ῃ³¹,細 兒; liusinitic Wenzhou,44_child,sei⁵¹⁻⁴² ŋ̍⁰ (also mai⁴⁴ mai⁴⁴)" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Beida yinqu 42 is written ˦˨ in the row (个 kai˦˨). Yangping 31 is ˧˩ (头 dɤu˧˩). Syllabic ŋ̍ follows Liu (beida's ῃ is a mis-encoding)
+    ko_bus: ["얼라", "ʌlla"],  // 국립국어원 우리말샘, 지역어 entry 얼라 "얼라 「001」 「명사」 「방언」 ‘어린아이’의 방언(강원, 경상, 함경). (also 알라 「002」 ‘어린아이’의 방언(경상))" https://opendict.korean.go.kr/search/searchResult?query=얼라; IPA: Regular reading. ko_bus writes ㅓ as ʌ (엄마 ʌmma), and ㄹㄹ is ll
+    ko_hg: ["얼라", "ʌlla"],  // 국립국어원 우리말샘, 지역어 entry 얼라 (‘어린아이’의 방언(강원, 경상, 함경)) "얼라 「001」 「명사」 「방언」 ‘어린아이’의 방언(강원, 경상, 함경)." https://opendict.korean.go.kr/search/searchResult?query=얼라; IPA: Regular reading. ko_hg writes ㅓ as ə (머리 məɾi) [verifier: 우리말샘 has 얼라 ‘어린아이’의 방언 and lists 함경, so the word is confirmed. But the row writes word-initial ㅓ as ʌ (어마이 ʌmai, 어제 ʌdʑe, 언어 ʌnʌ) and mostly ʌ elsewhere (거미 kʌm]
+    ko_jl: ["아그", "aɡɯ"],  // 국립국어원 우리말샘, 지역어 entry 아그 "아그 「001」 「명사」 「방언」 ‘아이’의 방언(전남)." https://opendict.korean.go.kr/search/searchResult?query=아그; IPA: Regular reading with intervocalic voicing, as in the row (모가지 moɡadʑi; ㅡ as ɯ, 흙 hɯk̚)
+    ja_kg: ["こどん", "kodoɴ"],  // JLect, entry こどん【子ども・子供・小供】, Kyushu (Kagoshima, Nagasaki: Saikai) "Region(s): Kyushu (Kagoshima, Nagasaki: Saikai) こどん【子ども・子供・小供】 : kodon Pronunciation: /kodoN/ Definition Noun Child; (plural) children" https://www.jlect.com/entry/3849/kodon/; IPA: JLect gives /kodoN/. Moraic N is written ɴ as in the row (お日さん ohisaɴ)
+    ja_aom: ["わらし", "waɾaɕi"],  // JLect, entry わらし【童・童衆】, North (Aomori, Hokkaido) "Region(s): North (Aomori, Hokkaido) わらし【童・童衆】 : warashi Definition Noun Child; children Notes Plural form: わらしゃんど warashando or わらはんど warahando "children"" https://www.jlect.com/entry/1347/warashi/; IPA: Regular kana reading in row notation (ɾ, ɕ as in らいさま ɾaisama and 石 iɕi). There is no consonant here that Aomori would voice
   }
 };

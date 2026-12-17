@@ -445,6 +445,35 @@ WORDS.hot = {
     lep: "plain",
     myp: "plain",
     pcd: "calidus",
+    pnb: "garmah",
+    min: "plain",
+    nci: "plain",
+    jiu: "plain",
+    nuf: "plain",
+    cng: "plain",
+    jya: "plain",
+    tkl: "plain",
+    tvl: "plain",
+    wls: "plain",
+    fud: "plain",
+    car: "plain",
+    jup: "plain",
+    mdr: "plain",
+    kgp: "plain",
+    pal: "garmah",
+    egy: "plain",
+    h_tagalog: "plain",
+    zh_cq: "re",
+    cjy_xz: "re",
+    cjy_lv: "re",
+    hsn_yz: "re",
+    gan_yc: "re",
+    gan_ja: "re",
+    gan_fz: "re",
+    zh_kf: "re",
+    wuu_jx: "re",
+    yue_gz: "re",
+    yue_zs: "re",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -857,5 +886,34 @@ WORDS.hot = {
     lep: ["ᰝᰥᰫᰰ", "r̥un"],  // fr.wiktionary 'ᰝᰥᰫᰰ' (ref. Plaisier 2007) "ᰝᰥᰫᰰ {{pron|r̥un|lep}} — Chaud, épicé." https://fr.wiktionary.org/wiki/ᰝᰥᰫᰰ; IPA: source pron (row uses voiceless marking, cf. mountain l̥o)
     myp: ["hoaí", "hoaí"],  // fr.wiktionary 'hoaí' citing Everett 1983, A língua pirahã e a teoria da sintaxe "hoaí — 1. Feu. 2. Chaud. 3. Donner. Mot recueilli par Daniel L. Everett." https://fr.wiktionary.org/wiki/hoaí; IPA: row convention: IPA = orthography (fire=hoaí /hoaí)
     pcd: ["caud", "ko"],  // fr.wiktionary 'caud' (Picard; refs Héron p.39, Moisy p.116, Lo Congrès) "caud {{pron|ˈko|pcd}} — Chaud." https://fr.wiktionary.org/wiki/caud; IPA: source pron (stress mark dropped as row monosyllables)
+    pnb: ["گرم", "ɡəɾəm"],  // English Wiktionary, Punjabi ਗਰਮ (Shahmukhi گرم) "Shahmukhi گرم; IPA /ɡəɾᵊmə̆/; warm, hot (synonym ਤੱਤਾ)" https://en.wiktionary.org/wiki/ਗਰਮ; IPA: Wiktionary IPA; epenthetic ə written as in the row's برف bəɾəf
+    min: ["angek", "aŋɛʔ"],  // English Wiktionary, Minangkabau angek "IPA /a.ŋɛʔ/; adjective: hot (antonym dingin)" https://en.wiktionary.org/wiki/angek; IPA: Wiktionary IPA
+    nci: ["totōnqui", "toˈtoːnki"],  // Online Nahuatl Dictionary (Wired Humanities): Molina 1571 and Karttunen 1992 "Molina: totonqui. fiebre, o cosa caliente. Karttunen: TOTŌNQUI something hot, fever" https://nahuatl.wired-humanities.org/content/totonqui; IPA: Karttunen vowel length; penultimate stress and n before k as in row yancuic ˈjankʷik
+    jiu: ["ɬo31", "ɬo˧˩"],  // Sun Hongkai et al. 1991 Tibeto-Burman lexicon via Lexibank suntb (Jinuo) "Jinuo | hot (热水) | ɬo³¹" https://github.com/lexibank/suntb; IPA: source phonetic transcription; tone digits to tone letters as in row (ji31tʃho55 /ji˧˩tʃʰo˥˥)
+    nuf: ["tshɯ35", "tsʰɯ˧˥"],  // Sun 1991 via Lexibank suntb (Nusu, Bijiang) "BijiangNusu | hot | tshɯ³⁵" https://github.com/lexibank/suntb; IPA: source transcription; aspiration as row does (ɕhu̱55 → ɕʰu˥˥)
+    cng: ["dʐɤːdʐe", "dʐɤːdʐe"],  // Sun 1991 via Lexibank suntb (Qiang, Mawo) "MawoQiang | hot | dʐɤːdʐe (segments ɖʐ ɤː ɖʐ e)" https://github.com/lexibank/suntb; IPA: Lexibank segments; row also renders tʂ as ʈʂ (χtʂɑ /χʈʂɑ) [verifier: suntb has MawoQiang | hot | dʐɤːdʐe. Most of the row keeps dʐ as dʐ in the IPA (star ʁdʐə, grass dʐu, laugh dʐɑ), so the draft's ɖʐ does not match the row. Only]
+    jya: ["kə-stsᴇ", "kəstsᴇ"],  // Sun 1991 via Lexibank suntb (rGyalrong, Maerkang) "MaerkangrGyalrong | hot | kə stsᴇ" https://github.com/lexibank/suntb; IPA: source transcription; row style hyphen in the surface, IPA joined, ᴇ kept (sa-zdᴇm /sazdᴇm)
+    tkl: ["vevela", "vevela"],  // POLLEX-Online, Tokelauan reflex (Simona) "OC.WE-WELA | Vevela | Hot; have a high temperature | (Sma)" https://pollex.org.nz/language/tokelau/; IPA: regular orthography
+    tvl: ["vela", "vela"],  // POLLEX-Online, Tuvaluan reflex (Rby); Jackson gives geminate Vvela "OC.WELA.B | Vela | Hot, heat | (Rby)" https://pollex.org.nz/language/tuvalu/; IPA: regular orthography
+    wls: ["vevela", "vevela"],  // POLLEX-Online, East Uvean reflexes (Rensch; Bataillon) "OC.WE-WELA | Vevela | Très chaud, brûlant | (Btn); OC.WELA.B | (Ve(la))vela | chaud, brulant | (Rch)" https://pollex.org.nz/language/east-uvea/; IPA: regular orthography
+    fud: ["vevela", "vevela"],  // POLLEX-Online, East Futunan reflex (Moyse-Faurie) "OC.WE-WELA | Vevela | Être chaud, faire chaud; chaleur | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography
+    car: ["asinpe", "asinpe"],  // WOLD (Kali'na vocabulary) via Lexibank wold "Kalina | hot | asinpe | segments a s i n p e" https://wold.clld.org/; IPA: WOLD segments; matches row's -pe adjective pattern (masìpe)
+    jup: ["gʼɨ́", "ɡʼɨ́"],  // WOLD (Epps, Hup vocabulary) via Lexibank wold "Hup | hot | g’ɨ́ | perhaps borrowed" https://wold.clld.org/; IPA: WOLD segments g’ ɨ́; the apostrophe written ʼ as in row (dʼǝw /dʼəw)
+    mdr: ["loppaq", "lɔpːaʔ"],  // English Wiktionary loppaq (Mandar), citing Sagitta's Kamus Mandar p.16 "loppaq /lɔpːaʔ/ — hot, warm" https://en.wiktionary.org/wiki/loppaq; IPA: Wiktionary IPA
+    kgp: ["rỹ", "ɾʌ̃"],  // English Wiktionary rỹ (Kaingang), citing Dicionário Kaingang-Português p.81 "rỹ /ɾʌ̃/ — hot" https://en.wiktionary.org/wiki/rỹ; IPA: Wiktionary IPA; row writes ỹ as ʌ̃ elsewhere (pỹn /pʌ̃n)
+    pal: ["𐭢𐭫𐭬", "ɡarm"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org djvu text "garm [glm | M grm, N ~] warm, hot. ... (English index) hot garm" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription garm; Book Pahlavi spelling glm written with the row's Inscriptional Pahlavi letters (as row mountain 𐭢𐭫 gar)
+    egy: ["𓈙𓅓𓅓𓊮", "ʃemem"],  // Wiktionary Egyptian šmm (refs Wb 4, 468.1–17; Loprieno p.34) "šmm (head=S-m-m-Q7) 1. to be(come) hot 2. to be(come) feverish; Coptic ϩⲙⲟⲙ" https://en.wiktionary.org/wiki/%C5%A1mm; IPA: Egyptological reading šmm -> shemem as the row does (qbb 'cold' = kebeb, šwt = ʃuːt); stative verb like row cold
+    h_tagalog: ["ᜋᜁᜈᜒᜆ᜔", "maˈʔinit"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (Manila 1754), archive.org vocabulariodelal00noce "Init. pp. Caliente, Calor. Mainit ang Arao. El sol caliente. (Spanish index: Caliente. Init. pp.)" https://archive.org/details/vocabulariodelal00noce; IPA: Noceda 'pp' = penult stressed (íinit); ma- adjective as row mabuti; glottal onset written ʔ as row bituʔin
+    zh_cq: ["热", "ze˨˩"],  // MCPDict 重慶 "MCPDict 重慶: 熱 ze˨˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; same as zh_cd 热 ze˨˩
+    cjy_xz: ["热", "ʐɔʔ˦˧"],  // MCPDict 忻州 "MCPDict 忻州: 熱 ʐɔʔ˦˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent cjy uses 热
+    cjy_lv: ["热", "zəʔ˨˧"],  // MCPDict 離石 "MCPDict 離石: 熱 zəʔ˨˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    hsn_yz: ["热", "ʑie˩˩˨"],  // MCPDict 冷水灘 "MCPDict 冷水灘: 熱 ʑie˩˩˨ (白; 文讀 ie˩˩˨)" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading (colloquial), tone mapped via 聲調 table
+    gan_yc: ["热", "ȵieʔ˦"],  // MCPDict 宜春 "MCPDict 宜春: 熱 ȵieʔ˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 热
+    gan_ja: ["热", "lɛ˧˧˦"],  // MCPDict 吉安 "MCPDict 吉安: 熱 lɛ˧˧˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    gan_fz: ["热", "ȵiɛt˥"],  // MCPDict 臨川上頓渡 "MCPDict 臨川上頓渡: 熱 ȵiɛt˥ (文讀 lɛʔ˨)" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    zh_kf: ["热", "ʐɛ˨˦"],  // MCPDict 開封 "MCPDict 開封: 熱 ʐɛ˨˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    wuu_jx: ["热", "ȵieʔ˥"],  // MCPDict 嘉興 "MCPDict 嘉興: 熱 ȵieʔ˥-˥˩˨" https://mcpdict.sourceforge.io/; IPA: citation tone kept, sandhi part dropped as in the row (雪 ɕieʔ˥ from MCPDict ɕieʔ˥-˥˩˨)
+    yue_gz: ["热", "ȵɪt̚˨˨"],  // MCPDict 化州 "MCPDict 化州: 熱 ȵɪt̚˨˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table (row writes t̚, cf. 食 sɪk̚˨˨)
+    yue_zs: ["熱", "ŋit˧"],  // MCPDict 中山 "MCPDict 中山: 熱 ŋit˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading; matches row's own 熱頭 ŋit˧ tʰɐu˥˩
   }
 };

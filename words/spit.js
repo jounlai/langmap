@@ -426,6 +426,29 @@ WORDS.spit = {
     maw: "plain",
     kbp: "plain",
     saq: "plain",
+    pi_edu: "plain",
+    ptrk: "tupkur",
+    rom: "plain",
+    bar: "plain",
+    egl: "spuo",
+    otk: "plain",
+    egy: "plain",
+    h_tagalog: "ludaq",
+    zh_kf: "tu",
+    zh_jh: "tu",
+    zh_tj: "tu",
+    zh_km: "tu",
+    zh_cq: "tu",
+    zh_wh: "tu",
+    zh_jiao: "tu",
+    yue_nn: "tu",
+    yue_dg: "tu",
+    yue_gz: "tu",
+    yue_zs: "tu",
+    cjy_xz: "tu",
+    cjy_lv: "tu",
+    gan_fz: "tu",
+    zh_yuan: "tu",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -812,5 +835,28 @@ WORDS.spit = {
     maw: ["tusi", "tusi"],  // Mampruli Dictionary (SIL Ghana, Webonary) "tusi ... v to spit, spatter ... n-tusi nantoori to spit (spittle)" https://www.webonary.work/mampruli/?s=spit&search=Search; IPA: regular orthography
     kbp: ["huzuu", "huzuː"],  // Dictionnaire kabiye (SIL Togo, Webonary) "huzuu [ huzúu ] v.3 • cracher v. Ɖalʋ huzi haɣ ɛza taa. Le cobra a craché dans les yeux du chien." https://www.webonary.work/kabiye/?s=cracher&search=Search; IPA: row rule: double vowel = long, tones not written (cf. tɔɔ /tɔː)
     saq: ["anataa", "anataː"],  // Samburu Dictionary (SIL Kenya, Webonary) "a-nataa a-nata̩á̩ v. and. to spit, with the lips" https://www.webonary.work/samburu/?s=spit&search=Search; IPA: row writes verbs with a- and no hyphen (eat anya); double vowel = long (cf. nkueenyi /ŋkueːɲi); tone and ATR not written by the row
+    pi_edu: ["niṭṭhubhati", "niʈːʰubʱati"],  // PTS Pali-English Dictionary (DSAL), 'Niṭṭhubhati' "to spit out, to expectorate" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=niṭṭhubhati&searchhws=yes; IPA: regular Pali reading; matches pi row निट्ठुभति niʈːʰubʱati
+    ptrk: ["*tüpkür-", "typkyr"],  // English Wiktionary Reconstruction:Proto-Turkic/tüpkür- (kaikki.org extract) "*tüpkür- (verb): to spit. From *tüp- + *-kür" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/t%C3%BCpk%C3%BCr-; IPA: Row convention: ü becomes y (row *süŋük /syŋyk/), and the verb hyphen is dropped
+    rom: ["ćhungàrdel", "tʃʰunˈɡardel"],  // English Wiktionary Romani entry ćhungàrdel (kaikki.org Romani extract) "ćhungàrdel (verb): to spit" https://en.wiktionary.org/wiki/%C4%87hung%C3%A0rdel; IPA: Row orthography: ćh is /tʃʰ/, and the grave accent marks stress (row ćokolàta /tʃokoˈlata/)
+    bar: ["schlatzn", "ˈʃlɑd̥sn̩"],  // English Wiktionary Bavarian entry schlatzn (kaikki.org Bavarian extract) "schlatzn (verb, past participle gschlatzt): to spit; /ˈʃlɑd̥sn̩/" https://en.wiktionary.org/wiki/schlatzn; IPA: Source IPA, unchanged
+    egl: ["spudèr", "spuˈdɛːr"],  // English Wiktionary Emilian entry spudèr (kaikki.org Emilian extract) "spudèr (auxiliary avair), Bologna: to spit; /spuˈdɛːr/" https://en.wiktionary.org/wiki/spud%C3%A8r; IPA: Source IPA, tagged Bologna
+    otk: ["𐰽𐰆𐰑-", "sod"],  // Clauson 1972, s.v. so:d- "so:d- 'to spit'; … now displaced everywhere by tükür- … Uyğ. viii ff. Man. sodmış yarça 'like spittle which has been ejected' TT III 112 … Xak. xi ol kişi: yü:zi:ŋe: sotti: 'he spat in the man's face'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription so:d- (row does not mark vowel length); back letters s¹ o d¹
+    egy: ["𓊪𓋴𓎼𓂐", "peseg"],  // English Wiktionary psg (Erman–Grapow Wb 1, 555.4–14; Faulkner 1962 p. 95) "psg (verb, head p-s-g-D26): to spit on … attested since the Pyramid Texts; to spit out; modern Egyptological /pɛsɛɡ/ 'peseg'" https://en.wiktionary.org/wiki/psg; IPA: Wiktionary modern Egyptological /pɛsɛɡ/ in row style
+    h_tagalog: ["ᜎᜓᜇ", "luˈɾaʔ"],  // Noceda & Sanlucar 1754; stress from Wiktionary lurâ "Lora. pc. Escupir, Mofar, Vm. Lo que I. A quien An. … Menos preciar escupiendo" https://archive.org/details/vocabulariodelal00noce; IPA: Wiktionary tl-pr lurâ = /luˈɾaʔ/ (o/u not distinguished in 1754 spelling); ᜇ for ɾ as row ᜀᜇᜏ᜔ aɾaw
+    zh_kf: ["吐", "tʰu˦˦"],  // MCPDict 開封 (《河南开封方言语音研究》) "開封 吐 tʰu 上声 {吞吐}"; IPA: 上声 reading (spit), tone 44 as in the row's 水
+    zh_jh: ["吐", "tʰu˨˩˨"],  // MCPDict 新南京 (《南京市志》《南京方言语音研究》) "新南京 吐 tʰu212 {*吐*痰}; tʰu44 {嘔*吐*}"; IPA: Takes the 吐痰 (spit) reading, not the vomit one
+    zh_tj: ["吐", "tʰu˩˧"],  // MCPDict 天津 (《天津话音档》) "天津 吐 tʰu13 {*吐*痰}; tʰu53 {呕*吐*}"; IPA: Takes the 吐痰 reading
+    zh_km: ["吐", "tʰu˥˧"],  // MCPDict 昆明 (《昆明话音档》) "昆明 吐 tʰu53 {*吐*痰}; tʰu212 {呕*吐*}"; IPA: Takes the 吐痰 reading
+    zh_cq: ["吐", "tʰu˦˨"],  // MCPDict 重慶 (《重庆方言志》《重庆市志》) "重慶 吐 tʰu213 ; tʰu42"; IPA: Takes the 上声 (42) reading, which means spit (去声 213 means vomit). Same pattern as sibling zh_sc 吐 tʰu˥˧ (上)
+    zh_wh: ["吐", "tʰou˦˨"],  // MCPDict 武漢 (《武汉方言研究》) "武漢 吐 tʰou42 {吐痰}; tʰou35 {嘔吐}"; IPA: Takes the 吐痰 reading; tone 42 as in the row's 水 suei˦˨
+    zh_jiao: ["吐", "tʰu˥˥"],  // MCPDict 青島 (《青岛话音档》) "青島 吐 tʰu 上 = 55"; IPA: The only reading given (上)
+    yue_nn: ["吐", "tʰu˧˧"],  // MCPDict 南寧 (南寧白話 單字音表) "南寧 吐 tʰu33 {吐痰;嘔吐}"; IPA: Single reading, glossed 吐痰
+    yue_dg: ["吐", "tʰɐu˦˦˧"],  // MCPDict 東莞 (《东莞方言调查报告》) "東莞 吐 tʰɐu {*吐*痰} ; tʰɐu {呕*吐*} (陰去 = 443)"; IPA: The 吐痰 reading
+    yue_gz: ["吐", "tʰu̯ɔw˧˧"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 吐 tʰu̯ɔw (33)"; IPA: Single reading given
+    yue_zs: ["吐", "tʰu˧˧"],  // MCPDict 中山 (《珠江三角洲方言调查报告》) "中山 吐 tʰu (33)"; IPA: Single reading given
+    cjy_xz: ["吐", "tʰu˧˩˧"],  // MCPDict 忻州 (忻府区秀容街道方言语音研究) "忻州 吐 tʰu (313)"; IPA: Single 上声 reading
+    cjy_lv: ["吐", "tʰu˧˩˨"],  // MCPDict 離石 (《离石方言音系》) "離石 吐 tʰu (312)"; IPA: Single reading given
+    gan_fz: ["吐", "tʰu˧˥"],  // MCPDict 臨川上頓渡 (《抚州方言研究》) "臨川上頓渡 吐 tʰu35 {〜痰}; tʰu42 {呕*吐*}"; IPA: The 吐痰 reading
+    zh_yuan: ["吐", "tʰu"],  // MCPDict 中原音韻擬音 (韻典網 / 小學堂) "中原音韻 吐 tʰu3/tʰu3/tʰwɨ3/tʰu3/tʰu3 (上); also 去 tʰu4"; IPA: Second column; segmentally the same in 上 and 去, with tone dropped as in the row
   }
 };

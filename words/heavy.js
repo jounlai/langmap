@@ -575,6 +575,26 @@ WORDS.heavy = {
     lep: "plain",
     iu: "plain",
     shy: "plain",
+    min: "bereqat",
+    syc: "plain",
+    pnb: "bhara",
+    cpx: "zhong",
+    vot: "plain",
+    tkl: "mapat",
+    tvl: "mapat",
+    car: "plain",
+    pal: "gwrehus",
+    egy: "plain",
+    qwc: "plain",
+    h_tagalog: "bereqat",
+    ar_tn: "plain",
+    ko_jl: "plain",
+    ja_kg: "onpo",
+    nan_ph: "zhong",
+    zh_yuan: "zhong",
+  },
+  family2: {
+    fr_class: "lurdus",
   },
   routes: {
     zhong: {"color":"#b91c1c","emoji":"🏮","en":"Chinese 重 zhòng (重)","ja":"中国語 重 zhòng (重)","ko":"중국어 重 zhòng (重)","zh":"汉语 重 zhòng (重)","yue":"漢語 重 zhòng (重)","vi":"tiếng Hán 重 zhòng (重)","th":"ภาษาจีน 重 zhòng (重)","id":"Tionghoa 重 zhòng (重)","hi":"चीनी 重 zhòng (重)","de":"chinesisch 重 zhòng (重)","fr":"le chinois 重 zhòng (重)","it":"il cinese 重 zhòng (重)","es":"el chino 重 zhòng (重)","pt":"o chinês 重 zhòng (重)","ru":"китайское 重 zhòng (重)","uk":"китайське 重 zhòng (重)","ar":"الصينية 重 zhòng (重)","he":"הסינית 重 zhòng (重)","sw":"Kichina 重 zhòng (重)"},
@@ -1121,5 +1141,22 @@ WORDS.heavy = {
     lep: ["ᰣᰦᰜᰧᰮᰶ", "ʔalim"],  // fr.wiktionary 'ᰣᰦᰜᰧᰮᰶ' (Lepcha) "ᰣᰦᰜᰧᰮᰶ /ʔa.lim/ adj. — Lourd, pesant. Composé de ᰣᰦ (préfixe d'adjectivation) et de ᰜᰧ (« porter »)." https://fr.wiktionary.org/wiki/ᰣᰦᰜᰧᰮᰶ; IPA: IPA stated in the entry
     iu: ["ᐅᖁᒪᐃᑦᑐᖅ", "uqumaitːuq"],  // fr.wiktionary 'uqumaittuq' (Inuktitut) "uqumaittuq /uqumaitːuq/ adj. — Lourd, pesant. De ᐅᖁᒪᐃᑦ-, uqumait- (« être lourd ») et -ᔪᖅ" https://fr.wiktionary.org/wiki/uqumaittuq; IPA: IPA stated in the entry; syllabics built from the stated ᐅᖁᒪᐃᑦ- + -tuq
     shy: ["yiẓay", "jizˤaj"],  // fr.wiktionary 'yiẓay' (Chaoui) "yiẓay (adj.): Lourd. Lent." https://fr.wiktionary.org/wiki/yiẓay; IPA: Row rules y = /j/, ẓ = /zˤ/ (ameẓẓuɣ /amɛzˤːuɣ); 3sg stative form as the row's good = yeḥla
+    min: ["barek", "bareʔ"],  // en.wiktionary 'barek' (Minangkabau), < Proto-Malayic *bərat "barek (adjective): heavy" https://en.wiktionary.org/wiki/barek; IPA: row orthography rule final k = /ʔ/ (lalok /laloʔ, ketek /keteʔ)
+    syc: ["ܝܩܝܪܐ", "jaqiːraː"],  // SEDRA (Beth Mardutho) lexeme 1418 "ܝܰܩܺܝܪܳܐ adjective, emphatic sg m.: 'heavy', 'heavy, ponderous', 'weighty, honorable'" https://sedra.bethmardutho.org/api/word/ܝܩܝܪܐ.json; IPA: SEDRA vocalized form ܝܰܩܺܝܪܳܐ, row style /aː/ emphatic ending (ܪܒܐ /rabbaː)
+    pnb: ["بھارا", "pàːɾaː"],  // en.wiktionary 'بھارا' (Punjabi; refs Iqbal, Bashir, CDIAL 9459) "بھارا pā̀rā /päː˩˥.ɾäː/: heavy" https://en.wiktionary.org/wiki/بھارا; IPA: Wiktionary IPA with low tone written as grave, as in row دھواں /tũ̀ːwãː
+    cpx: ["重", "taŋ˩˩"],  // en.wiktionary '重' zh-pron Puxian Min (Putian) "Puxian Min (Putian, Jiangkou, Nanri) dang5, Sinological IPA /taŋ¹¹/; 重 heavy" https://en.wiktionary.org/wiki/重; IPA: Wiktionary Putian IPA
+    vot: ["raskõz", "ˈraskaz"],  // en.wiktionary 'raskõz' (Votic; ref. VKS s.v. raskaz) "raskõz /ˈrɑskɑz/: heavy; pregnant" https://en.wiktionary.org/wiki/raskõz; IPA: Wiktionary phonemic IPA, /a/ as in row
+    tkl: ["mamafa", "mamafa"],  // POLLEX-Online, Tokelauan reflex (Simona, Tokelau Dictionary) "MP.MA-MAFA | Mamafa | Heavy; serious, weighty | (Sma)" https://pollex.org.nz/language/tokelau/; IPA: regular Tokelauan orthography, surface = IPA as in row
+    tvl: ["mamafa", "mamafa"],  // POLLEX-Online, Tuvaluan reflex (Rby) "MP.MA-MAFA | Mamafa | Heavy | (Rby)" https://pollex.org.nz/language/tuvalu/; IPA: regular orthography
+    car: ["awosinpe", "awosinpe"],  // WOLD (Kali'na) via Lexibank wold "Kalina | heavy | awosinpe | segments a w o s i n p e" https://wold.clld.org/; IPA: WOLD segments
+    pal: ["𐭢𐭫𐭠𐭭", "ɡaraːn"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "garān [glʾn | M gr'n, N girān] heavy, serious, difficult. ... (index) heavy garān" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription garān; spelling glʾn
+    egy: ["𓂧𓈖𓋴𓍖𓊌", "denes"],  // Wiktionary Egyptian dns (refs Wb 5, 468.3–469.8; Faulkner p.314) "dns (head=d:n-s-U32-O39) to be(come) physically heavy" https://en.wiktionary.org/wiki/dns; IPA: Egyptological reading dns -> denes, row convention (qbb = kebeb)
+    qwc: ["llasaq", "ʎasaq"],  // Arte y vocabulario en la lengua general del Peru llamada Quichua (Lima 1614 ed. of the 1586 Third Council vocabulary), archive.org arteyvocabulario02barc; Wiktionary llasaq "Pesado, llasac ... Pesa de la carga. llasan (1586 ed.: 'Llasan. pesar mucho alguna cosa'); Wiktionary llasaq: heavy" https://archive.org/details/arteyvocabulario02barc; IPA: colonial llasac = normalized llasaq; regular row orthography (ll=ʎ, q=q) as in row killa /kiʎa
+    h_tagalog: ["ᜋᜊᜒᜄᜆ᜔", "mabiˈɡat"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754) "Bigat. pc. Peso, pesar ... Mabigat, cosa pesada." https://archive.org/details/vocabulariodelal00noce; IPA: Noceda 'pc' = final stress (bigát); ma- adjective as row mabuti
+    ar_tn: ["رزين", "rziːn"],  // en.wiktionary رزين, Tunisian Arabic section "Tunisian Arabic رزين (rzīn) [rziːn] adj.: heavy, hefty" https://en.wiktionary.org/wiki/رزين; IPA: Wiktionary IPA [rziːn]
+    ko_jl: ["무굽다", "muɡup̚t͈a"],  // 우리말샘, 무겁다「001」 지역어(방언) list and entry 무굽다 "무겁다 지역어(방언): 무굽다 (강원, 전라), 무급다 (강원, 충북) …; 무굽다 「형용사」「방언」 ‘무겁다’의 방언(강원, 전라)" https://opendict.korean.go.kr/dictionary/view?sense_no=6214; IPA: Hangul read regularly in -다 citation form, written like the rows' 죽다 tɕuk̚t͈a (unreleased coda, tensed ㄷ)
+    ja_kg: ["重っか", "okːa"],  // JLect, entry おっか【重っか】, Kyushu (Kagoshima) "Kyushu (Kagoshima) おっか【重っか】 okka Pronunciation: [okka] — Ka-Adjective (Weight) Heavy … Variants: おび obi" https://www.jlect.com/entry/5258/okka/; IPA: JLect IPA [okka], with gemination written ː as in the row's other cells (kakːoː, atːomaːkɯ)
+    nan_ph: ["重", "taŋ˧˧"],  // en.wiktionary 重, Pronunciation 1 (heavy), Hokkien "(Hokkien: Quanzhou, Lukang, Jinjiang, Philippines) Pe̍h-ōe-jī: tǎng … Sinological IPA (Lukang, Jinjiang, Philippines): /taŋ³³/" https://en.wiktionary.org/wiki/重; IPA: Wiktionary Sinological IPA for the Philippines /taŋ³³/, in tone letters. The same page gives Philippine 水 /tsui⁵⁵⁴/, which matches the row's 水 /tsui˥˥˦/
+    zh_yuan: ["重", "tʂuŋ"],  // MCPDict 中原音韻 table, 衆小韻 (departing tone = 'heavy' reading) "衆 重 照 東鍾合 去 tʃuŋ tʂuŋ crwoŋ tʂuŋ tʂuŋ" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/中原音韻.tsv; IPA: 寧繼福 value tʂuŋ for the departing-tone reading (zhòng 'heavy'). The level-tone 重 tʂʰuŋ 'repeat' is a separate reading
   }
 };

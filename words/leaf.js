@@ -657,6 +657,20 @@ WORDS.leaf = {
     txb: "plain",
     gun: "plain",
     luy: "plain",
+    acw: "waraq",
+    sco: "laubaz",
+    pnb: "patra",
+    quz: "plain",
+    pi_edu: "parnam",
+    mdr: "dahun",
+    pot: "plain",
+    ho: "dahun",
+    acf: "folium",
+    azb: "yapurgak",
+    pal: "walkas",
+    ar_tn: "waraq",
+    ko_hg: "nip",
+    zh_yuan: "pa",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1286,5 +1300,19 @@ WORDS.leaf = {
     txb: ["𑀧𑀺𑀮𑁆𑀢", "pilta"],  // en.wiktionary 'pilta' (Tocharian B) "Noun (n): # leaf # blade. Compare Tocharian A pält." https://en.wiktionary.org/wiki/pilta; IPA: Transliteration pilta; Brahmi spelled per row (𑀰𑀼𑀯 /ɕuwa final inherent a)
     gun: ["ogue", "oɡʷe"],  // en.wiktionary 'leaf' translation table "*: Mbya Guarani: {{t|gun|ogue}}" https://en.wiktionary.org/wiki/leaf; IPA: Row convention gu = ɡʷ (kãgue /kãŋɡʷe, guyra /ɡʷɨˈɾa)
     luy: ["lisafu", "lisafu"],  // en.wiktionary 'leaf' translation table "* Luhya: {{tt|luy|lisafu}}" https://en.wiktionary.org/wiki/leaf; IPA: Regular orthography as in row (lichina /litʃina li- class prefix)
+    acw: ["ورقة", "waraɡa"],  // en.wiktionary ورقة (Hijazi Arabic) "IPA /wa.ra.ɡa/ — # leaf # sheet of paper" https://en.wiktionary.org/wiki/ورقة; IPA: Wiktionary IPA
+    sco: ["leaf", "lif"],  // Dictionaries of the Scots Language, SND s.v. LEAF "LEAF, noun. Also laif; laef (Insular Scots). Pl. leafs ... [Scots lif, Insular Scots, East Mid Scots (a) lef]" https://dsl.ac.uk/entry/snd/leaf; IPA: SND's own pronunciation [lif]
+    pnb: ["پتا", "pətːaː"],  // en.wiktionary ਪੱਤਾ (Punjabi), Shahmukhi alt "pa-noun m sha=پتا — # leaf # playing card" https://en.wiktionary.org/wiki/ਪੱਤਾ; IPA: regular reading of pattā; the row writes geminates with ː (big وڈا /ʋəɖːaː/, dog کتا /kʊtːaː/)
+    quz: ["raphi", "ˈrapʰi"],  // en.wiktionary raphi (Quechua) "Noun — # page, paper, leaf # branch" https://en.wiktionary.org/wiki/raphi; IPA: regular Cusco orthography (ph = pʰ, as in mikhuy /ˈmikʰuj/)
+    pi_edu: ["paṇṇa", "paɳːa"],  // en.wiktionary paṇṇa (Pali), after PTS Pali-English Dictionary "pi-noun n — # leaf # feather, quill # letter, book" https://en.wiktionary.org/wiki/paṇṇa; IPA: regular romanised Pali reading; the row writes geminates with ː (aggi /aɡːi/)
+    mdr: ["daun", "daun"],  // English Wiktionary 'daun' (Mandar), citing Sagitta p.13 "Inherited from Proto-Austronesian *dahun. Pronunciation /daun/. Noun — leaf" https://en.wiktionary.org/wiki/daun; IPA: Wiktionary IPA /daun/
+    pot: ["bëk", "pʌk"],  // English Wiktionary 'bëk' (Potawatomi) "Inherited from Proto-Algonquian *pakwa. IPA /pʌk/. Noun: bëk inan (plural bëgon) — leaf" https://en.wiktionary.org/wiki/bëk; IPA: Wiktionary IPA /pʌk/
+    ho: ["raurau", "raurau"],  // English Wiktionary 'raurau' (Hiri Motu) "From Proto-Oceanic *rau. Noun: raurau — leaf (part of a plant)" https://en.wiktionary.org/wiki/raurau; IPA: Spelled as pronounced, the same way as the row (rara /rara)
+    acf: ["fèy", "fɛj"],  // English Wiktionary 'fèy' (Antillean Creole), citing Frank (ed.) 2020 Kwéyòl Dictionary (SIL) and Tourneux & Barbotin 1990 "Noun: fèy — leaf … sheet (a piece of paper). From French feuille" https://en.wiktionary.org/wiki/fèy; IPA: Creole spelling è = /ɛ/, y = /j/ (phonemic orthography the row uses)
+    azb: ["یارپاق", "jɑɾˈpɑx"],  // English Wiktionary 'yarpaq' (Azerbaijani), Arabic-script spelling یارپاق "Other scripts: Arabic یارپاق; IPA [jɑɾˈpɑx], [-ɑɣ]; leaf" https://en.wiktionary.org/wiki/yarpaq; IPA: Wiktionary IPA [jɑɾˈpɑx]
+    pal: ["𐭥𐭫𐭢", "warɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "warg [wlg | N barg] leaf. (English index: leaf walg/warg)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription warg; spelling wlg written with 𐭥𐭫𐭢 following row letters (𐭫 for l/r as in 𐭮𐭲𐭠𐭫𐭪 staːraɡ)
+    ar_tn: ["ورقة", "warqa"],  // Derja Ninja (Tunisian Arabic dictionary), search 'leaf' "paper or leaf — وَرْقَة war9a" https://derja.ninja/search?search=leaf&script=english; IPA: Vowelled spelling plus transliteration war9a: 9 = q, as in the row's qahwa
+    ko_hg: ["이파기", "ipʰaɡi"],  // 우리말샘, 이파리「001」 지역어(방언) list "이파리 지역어(방언): 이퍼리 (강원, 경상) … 니파리 (평안), 이파기 (함남)" https://opendict.korean.go.kr/dictionary/view?sense_no=579181; IPA: Hangul read regularly. The form is marked 함남, the row's location
+    zh_yuan: ["葉", "iɛ"],  // MCPDict 中原音韻 table, 拽小韻 "拽 葉 影 車遮齊 入作去 iɛ iɛ ye jɛ jɛ" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/中原音韻.tsv; IPA: 寧繼福 value iɛ (the row's column)
   }
 };

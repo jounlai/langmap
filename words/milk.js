@@ -1150,6 +1150,7 @@ WORDS.milk = {
     dta: "sun",
     kjg: "plain",
     rbb: "plain",
+    shx: "plain",
   },
   routes: {
     meluks: {"color":"#2563eb","emoji":"🥛","en":"Proto-Germanic *meluks (milk, Milch, mjölk)","ja":"ゲルマン祖語 *meluks (milk, Milch, mjölk)","ko":"게르만 조어 *meluks (milk, Milch, mjölk)","zh":"原始日耳曼语 *meluks (milk, Milch, mjölk)","yue":"原始日耳曼語 *meluks (milk, Milch, mjölk)","vi":"tiếng German nguyên thủy *meluks (milk, Milch, mjölk)","th":"ภาษาเจอร์แมนิกดั้งเดิม *meluks (milk, Milch, mjölk)","id":"Proto-Jermanik *meluks (milk, Milch, mjölk)","hi":"आदि-जर्मेनिक *meluks (milk, Milch, mjölk)","de":"urgermanisch *meluks (milk, Milch, mjölk)","fr":"le proto-germanique *meluks (milk, Milch, mjölk)","it":"il protogermanico *meluks (milk, Milch, mjölk)","es":"el protogermánico *meluks (milk, Milch, mjölk)","pt":"o protogermânico *meluks (milk, Milch, mjölk)","ru":"прагерманское *meluks (milk, Milch, mjölk)","uk":"прагерманське *meluks (milk, Milch, mjölk)","ar":"الجرمانية الأم *meluks (milk، Milch، mjölk)","he":"הפרוטו-גרמאנית *meluks (milk, Milch, mjölk)","sw":"Kijerumani asilia *meluks (milk, Milch, mjölk)"},
@@ -2351,5 +2352,6 @@ WORDS.milk = {
     dta: ["su:", "suː"],  // StarLing Mongolic etymology (Starostin/Dybo/Mudrak), entry *ü-sü-n 'milk', citing Todaeva, Dagurskij jazyk 164 and MD 213 "Proto-Mongolian: *ü-sü-n Meaning: milk ... Dagur: sū (Тод. Даг. 164, MD 213)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=milk&method_meaning=substring; IPA: source gives sū with a long vowel; the row writes length with a colon (ewe: /eweː)
     kjg: ["buʔ", "buʔ"],  // StarLing Khmu etymology (kmuet), Proto-Khmu *buʔ, citing SP-72 "Proto-Khmu: *buʔ Meaning: milk; to suck breast ... Laos Khmu: buʔ Laos Khmu meaning: breast, milk China Khmu: buʔ China Khmu meaning: milk" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Faas%2Fkmuet&first=1&text_meaning=milk&method_meaning=substring; IPA: phonemic transcription in the source; row style ʔom, maʔ
     rbb: ["bu", "bu"],  // StarLing Palaung-Wa / Proto-De'ang etymology (prdeet), entry *bu: 'milk' "Proto-De'ang: *bu: Meaning: milk ... De'ang: bu: De'ang-1: pǝu De'ang-2: bu.2 Rumai: bu.412" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Faas%2Fplwaic%2Fprdeet&first=1&text_meaning=milk&method_meaning=substring; IPA: phonemic transcription in source (the .412 is the database's register/index code, not a segment); row has no tone marks (ʔɛm, ŋaiʔ)
+    shx: ["juŋ55", "juŋ˥˥"],  // Lexibank chenhmongmien (Chen Qiguang 2012, Miao and Yao Language), She of Xiashui village, Zengcheng (autonym hɔ33 ne31 = Ho Ne) "She MILK: juŋ⁵⁵ [j u ŋ ⁵⁵]" https://github.com/lexibank/chenhmongmien; IPA: dataset segments j u ŋ ⁵⁵ converted to tone letters as in row (ɔŋ31 /ɔŋ˧˩)
   },
 };

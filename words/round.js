@@ -433,6 +433,31 @@ WORDS.round = {
     kbp: "plain",
     iu: "plain",
     ses: "plain",
+    gan: "yuan",
+    hsn: "plain",
+    pnb: "gola",
+    min: "plain",
+    ptrk: "plain",
+    rom: "plain",
+    tzm: "plain",
+    kjh: "plain",
+    tly: "gird",
+    qwc: "plain",
+    osx: "plain",
+    emy: "plain",
+    h_tagalog: "plain",
+    yue_dg: "yuan",
+    yue_nn: "yuan",
+    zh_jiao: "yuan",
+    zh_cq: "yuan",
+    zh_tj: "yuan",
+    yue_zs: "yuan",
+    cjy_xz: "yuan",
+    cjy_lv: "yuan",
+    zh_kf: "yuan",
+    hy_grab: "plain",
+    ko_em: "plain",
+    zh_yuan: "yuan",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -825,5 +850,30 @@ WORDS.round = {
     kbp: ["kulukulu", "kulukulu"],  // SIL Webonary, Dictionnaire kabiye–français "kulukulu₂ [ kulukulu ou kúlúkúlú ] n.E • rond(e) adj. ; circulaire adj. Pɩyɛ nɖɩ ɖɩwɛ kulukulu. Ce caillou est rond." https://www.webonary.work/kabiye/?s=rond(e); IPA: regular orthography; tones left out
     iu: ["ᐊᒻᒪᓗᖅᑐᖅ", "amːaluqtuq"],  // fr.wiktionary, ammaluqtuq (Inuktitut) "ammaluqtuq ᐊᒻᒪᓗᖅᑐᖅ \amːaluqtuq\ ... Adjectif: Rond, circulaire, ovale." https://fr.wiktionary.org/wiki/ammaluqtuq; IPA: the entry's IPA
     ses: ["gunguli", "ɡuŋɡuli"],  // fr.wiktionary, gunguli (Songhaï koyraboro senni) "gunguli, adjectif : Rond. ; verbe : Être rond." https://fr.wiktionary.org/wiki/gunguli; IPA: regular orthography
+    gan: ["圆", "yɵn˧˥"],  // en.wiktionary Module:dialect_synonyms/zh/圓 (Nanchang) + en.wiktionary 圓 zh-pron "["Nanchang"] = { "圓" }; 圓 Gan (Nanchang) Wiktionary: yon4, Sinological IPA /yɵn³⁵/" https://en.wiktionary.org/wiki/圓; IPA: Wiktionary Nanchang IPA
+    hsn: ["圞", "lõ˩˧"],  // en.wiktionary Module:dialect_synonyms/zh/圓 (Changsha) + en.wiktionary 圞 zh-pron "["Changsha"] = { "圞" }; 圞 Xiang (Changsha) Wiktionary: lonn2, Sinological IPA /lõ¹³/" https://en.wiktionary.org/wiki/圞; IPA: Wiktionary Changsha IPA. Traditional 圞 kept because its simplified form 𪢮 (U+2AAAE, Ext-B) may be missing from the font
+    pnb: ["گول", "ɡoːl"],  // en.wiktionary ਗੋਲ (Punjabi), via kaikki.org "ਗੋਲ gol adj 'round'" https://en.wiktionary.org/wiki/ਗੋਲ; IPA: Regular Gurmukhi ਗ+ੋ+ਲ = ɡoːl. Shahmukhi spelling written from it (ੋ → و), the same as Urdu گول. The entry gives no Shahmukhi form, so the orchestrator may want to confirm the spelling
+    min: ["bulek", "buleʔ"],  // min.wiktionary bulek "bulek (adj): bulat — 'bola tu bulek'; bola itu bulat" https://min.wiktionary.org/wiki/bulek; IPA: Regular Minangkabau spelling: final -k = ʔ (row: amak /amaʔ, rancak /rantʃaʔ)
+    ptrk: ["*yum", "jum"],  // English Wiktionary Reconstruction:Proto-Turkic/yum (kaikki.org extract) "*yum (adj): round; (noun) ball of wool; thread" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yum; IPA: Row convention: *y becomes j. The entry also lists *tögäräk (noun) 'round'.
+    rom: ["oblo", "oblo"],  // English Wiktionary Romani entry oblo (kaikki.org Romani extract) "oblo (adj): round; from a Slavic language" https://en.wiktionary.org/wiki/oblo; IPA: Regular Latin spelling, read letter for letter as in the row's riči and dumo
+    tzm: ["ⴰⵎⴹⵓⵡⵔ", "amdˤuwr"],  // English Wiktionary Central Atlas Tamazight entry ⴰⵎⴹⵓⵡⵔ (kaikki.org extract) "ⴰⵎⴹⵓⵡⵔ (amḍuwr) adj: round; /amdˤuwr/" https://en.wiktionary.org/wiki/%E2%B4%B0%E2%B5%8E%E2%B4%B9%E2%B5%93%E2%B5%A1%E2%B5%94; IPA: The source's phonemic IPA, in the row's style (ⴰⴳⴹⵉⴹ /aɡdˤidˤ/)
+    kjh: ["теглек", "teɡˈlek"],  // English Wiktionary Khakas entry теглек (kaikki.org Khakas extract) "теглек • (teglek) adj/noun: round" https://en.wiktionary.org/wiki/%D1%82%D0%B5%D0%B3%D0%BB%D0%B5%D0%BA; IPA: The source's romanisation teglek, with final stress as the row marks it (харын /xaˈrɯn/, улуғ /uˈluɣ/)
+    tly: ["qırd", "ɡɨɾd"],  // English Wiktionary Talysh entry qırd (cognate Persian گرد) "qırd (adj): round, circular" https://en.wiktionary.org/wiki/q%C4%B1rd; IPA: Row Latin-script reading: ı is /ɨ/ (row ğıç /ʁɨtʃ/) and r is /ɾ/ (row xərs /xəɾs/) [verifier: Confirmed 'round, circular'. In this row's Latin script q is mostly /ɡ/ (qürrə /ɡyrrə/, qəv /ɡəv/, qü /ɡy/), and the Persian cognate gerd agrees, so the IPA sho]
+    qwc: ["muyu", "muju"],  // González Holguín 1608, Vocabulario (archive.org vocabulariodelal01gonz) "Muyu. Cosa redonda ... / Muyu. Circulo, o redondez." https://archive.org/details/vocabulariodelal01gonz; IPA: Row orthography (y = j)
+    osx: ["sinuwel", "ˈsinuwel"],  // Köbler, Altsächsisches Wörterbuch (4. A.), koeblergerhard.de/as/4A/as_s.html "sinuwel, sinuwell, sin-wel* ... as., Adj.: nhd. ganz rund; ne. round (Adj.) as the moon; ÜG.: lat. lunatus GlVO ... B.: GlVO Dat. Pl. sinuuuellun lunatis" https://www.koeblergerhard.de/as/4A/as_s.html; IPA: Regular Old Saxon orthography as used by the row (initial stress, w = w)
+    emy: ["pet", "pet"],  // Boot 2009 Classic Maya vocabulary (Mesoweb) "pet adj. round » PET > pet 'round'; petaj- inch. to become round (OXK Ballcourt Ring)" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Row orthography
+    h_tagalog: ["ᜋᜊᜒᜎᜓᜄ᜔", "maˈbiloɡ"],  // Noceda & Sanlúcar 1754, Vocabulario de la lengua tagala (archive.org vocabulariodelal00noce) "Bilog. pp. Redondear ... Mabilog. Redondo." https://archive.org/details/vocabulariodelal00noce; IPA: Root bilog 'pp.' = penultimate stress, kept under ma- (adjective form as the row's good = mabuti)
+    yue_dg: ["圆", "jɵn˧˩"],  // MCPDict 漢語方言發音字典, point 東莞 (char table from 《东莞方言调查报告》) "東莞: 圓 jɵn2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    yue_nn: ["圆", "jyn˨˩"],  // MCPDict 漢語方言發音字典, point 南寧 (char table from 南寧話單字音表) "南寧: 圓 jyn4"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_jiao: ["圆", "yã˦˨"],  // MCPDict 漢語方言發音字典, point 青島 (char table from 《青岛话音档》) "青島: 圓 yã2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_cq: ["圆", "yɛn˨˩"],  // MCPDict 漢語方言發音字典, point 重慶 (char table from 《重庆方言志》《重庆市志》) "重慶: 圓 yɛn2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_tj: ["圆", "yan˦˥"],  // MCPDict 漢語方言發音字典, point 天津 (char table from 《天津话音档》) "天津: 圓 yan2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    yue_zs: ["圓", "yn˥˩"],  // MCPDict 漢語方言發音字典, point 中山 (char table from 自製、《珠江三角洲方言调查报告》、《澳门粤语音系的历史变迁及其成因》) "中山: 圓 yn4"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_xz: ["圆", "yɑ̃˧˩"],  // MCPDict 漢語方言發音字典, point 忻州 (char table from 《忻州市忻府区秀容街道方言语音研究》) "忻州: 圓 yɑ̃2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    cjy_lv: ["圆", "yɪ˦˦"],  // MCPDict 漢語方言發音字典, point 離石 (char table from 《离石方言音系》) "離石: 圓 yɪ2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    zh_kf: ["圆", "yan˥˧"],  // MCPDict 漢語方言發音字典, point 開封 (char table from 《河南开封方言语音研究》) "開封: 圓 yan2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
+    hy_grab: ["բոլոր", "boloɾ"],  // English Wiktionary, Old Armenian բոլոր (refs NHB, Martirosyan p.178, HAB I 461) "Old Armenian բոլոր adj.: 1. whole, entire 2. round, spherical — բոլոր գիր 'Armenian round script'" https://en.wiktionary.org/wiki/բոլոր; IPA: Regular Classical Armenian letter values as in this row (ջուր /dʒuɾ/, մայր /majɾ/): ր = /ɾ/
+    ko_em: ["둥글다", "tuŋɡɯlda"],  // 우리말어휘역사사전 (NIKL), 둥글다 "'둥글다'는 18세기부터 '둥그다'와 '둥글다'로 나타난다; '둥글고 소복ᄒᆞ야 모양이 긔졀ᄒᆞ다' ≪18세기 후반 일동장유가 2:38ㄱ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2686; IPA: Row conventions: ㅡ = ɯ, intervocalic voicing (ᄀᆞ득ᄒᆞ다 /kʌdɯkʰʌda/), -da
+    zh_yuan: ["圓", "iuɛn"],  // MCPDict, 中原音韻 column (韻典網 / 小學堂 / nk2028 zhongyuan-data) "中原音韻 圓: iuɛn2 / iuɛn2 / jwen2 / jwɛn2 / ɥɛn2 (陽平)" https://github.com/osfans/MCPDict; IPA: Second reconstruction column, the one this row uses (水 ʂui, 雲 iuən, 犬 kʰiuɛn); no tones
   }
 };

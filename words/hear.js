@@ -542,6 +542,23 @@ WORDS.hear = {
     ar_eg: "samaa",
     shi: "plain",
     cic: "plain",
+    tlh: "plain",
+    quz: "plain",
+    ptrk: "esit",
+    akk: "plain",
+    rom: "klew",
+    rif: "plain",
+    mh: "deger",
+    bar: "hauz",
+    chk: "deger",
+    egl: "sentire",
+    otk: "esit",
+    yue_dg: "ting",
+    yue_nn: "ting",
+    zh_tj: "ting",
+    zh_kf: "ting",
+    zh_jiao: "ting",
+    ja_kanbun: "kik",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1054,5 +1071,22 @@ WORDS.hear = {
     ar_eg: ["يسمع", "jismaʕ"],  // English Wiktionary, Egyptian Arabic سمع: 'to hear'; conjugation non-past يسمع (yismaʕ) "سمع (samaʕ) verb: to hear (to perceive with the ear); to listen. IPA /simiʕ/, /samaʕ/" https://en.wiktionary.org/wiki/%D8%B3%D9%85%D8%B9#Egyptian_Arabic; IPA: Wiktionary Egyptian Arabic IPA /simiʕ/ (colloquial form) [verifier: The word is confirmed (Egyptian سمع 'to hear', /simiʕ/). But the ar_eg row cites verbs in the yi- non-past form (ياكل jaːkol, يشرب jiʃɾab, يشوف jiʃuːf, يعرف jiʕ]
     shi: ["ⵙⵍⵍⴰ", "slːa"],  // en.wiktionary 'slla' (Tashelhit), citing DBTF III p.1997b "slla ... (intransitive) to hear, to listen; is tsllat i wuccn 'Did you hear the wolf?'" https://en.wiktionary.org/wiki/slla; IPA: geminate ll → lː, as the row writes ⵉⵍⵍ /ilː
     cic: ["haklo", "haklo"],  // en.wiktionary 'haklo' (Chickasaw), from Proto-Muskogean *xaklo "haklo ... (active, transitive) to listen to, to hear" https://en.wiktionary.org/wiki/haklo; IPA: Wiktionary /hak.lo/
+    tlh: ["Qoy", "qχoj"],  // Okrand, The Klingon Dictionary via en.wiktionary Appendix:Klingon Swadesh list "hear: Qoy" https://en.wiktionary.org/wiki/Appendix:Klingon_Swadesh_list; IPA: Regular Klingon romanization in the row's mapping (Q → qχ as in QaQ /qχɑqχ/, meQ /mɛqχ/)
+    quz: ["uyariy", "uˈjaɾij"],  // en.wiktionary uyariy (Quechua; IPA /uˈja.ɾij/, 'to hear, to listen'); Appendix:Quechuan Swadesh list no. 102 "Uyariy — Escuchar. Aplicar el oído para oír. / Swadesh: 102 | to hear | uyariy" https://www.culturacusco.gob.pe/wp-content/uploads/2025/07/Material_linguistico_QUECHUA_GLOSARIO_BASICO.pdf; IPA: Regular orthography, row style (penultimate stress, r → ɾ, y → j as in ˈmikʰuj) [verifier: Confirmed on Wiktionary, where the entry itself gives the IPA /uˈja.ɾij/. The Cusco PDF could not be read, so the source is changed to Wiktionary.]
+    ptrk: ["*ẹĺit-", "eʎit"],  // English Wiktionary Reconstruction:Proto-Turkic/ẹĺit- (kaikki.org extract) "*ẹĺit- (verb): to hear" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/%E1%BA%B9%C4%BAit-; IPA: Reconstruction notation converted the way the row already does it: ẹ becomes e (row *jẹr /jer/), ĺ becomes ʎ (row *kuĺ /kuʎ/), and the verb hyphen is dropped (row *kel- /kel/)
+    akk: ["𒄑𒌇", "ʃemuː"],  // English Wiktionary Akkadian šemûm and the character entry 𒄑𒌇 (kaikki.org Akkadian extract) "šemûm (verb, class e): to hear; IPA /ʃeˈmuːm/. 𒄑𒌇: Sumerogram of šemûm ("to hear") [GIŠ.TUK]" https://en.wiktionary.org/wiki/%C5%A1em%C3%BBm; IPA: Source IPA with mimation dropped, as in the row's kaluː and tumru. Signs checked against their Unicode names: GISH, TUK.
+    rom: ["śunel", "ʃunel"],  // English Wiktionary Romani entry śunel (kaikki.org Romani extract) "śunel (verb): to hear; alternative forms ashunel, shunel, aśunel" https://en.wiktionary.org/wiki/%C5%9Bunel; IPA: Romani standard orthography: ś is /ʃ/ (alternative spelling shunel). The row reads its other letters the same way (ćući /tʃutʃi/).
+    rif: ["ⵙⴻⵍ", "səɾ"],  // English Wiktionary Tarifit entry seř (kaikki.org Tarifit extract) "seř (verb, intransitive): to hear; [səɾ]; inherited from Proto-Berber *ăsləʔ" https://en.wiktionary.org/wiki/se%C5%99; IPA: Source IPA. Riffian ř is written ⵍ, as in the row's ⵍⵡⴻⴹⵡⴰⴹ /rwəðˤwaðˤ/.
+    mh: ["ron̄", "rˠɛŋʷ"],  // English Wiktionary Marshallese entry ron̄ (kaikki.org Marshallese extract) "ron̄ (verb): to hear; [rˠɔŋʷ], /rˠɛŋʷ/; from Proto-Micronesian *roŋo" https://en.wiktionary.org/wiki/ron%CC%84; IPA: The source's phonemic IPA, the style the row uses
+    bar: ["hearn", "heɐn"],  // English Wiktionary Bavarian entry hearn (IPA /ˈhe̞ɐ̯n/) "hearn (verb): to hear (to perceive sounds through the ear); /ˈhe̞ɐ̯n/" https://en.wiktionary.org/wiki/hearn; IPA: Source IPA with the lowering diacritic simplified, to match the row's plain style (Bär /bɛɐ/) [verifier: Confirmed 'to hear'. The draft's /ˈheɐ̯n/ still had a stress mark on a monosyllable. Simplified to the row's plain monosyllable style (Stern /ʃtɛɐn/, Bär /bɛɐ/)]
+    chk: ["rong", "roŋ"],  // English Wiktionary Chuukese entry rong (kaikki.org Chuukese extract) "rong (verb): to hear" https://en.wiktionary.org/wiki/rong; IPA: Row orthography rule: ng is /ŋ/ (row fanang /fanaŋ/, machang /matʃaŋ/). Cognate with Marshallese ron̄ and Proto-Oceanic *roŋoR.
+    egl: ["sénter", "ˈseŋter"],  // English Wiktionary Emilian entry sénter (kaikki.org Emilian extract) "sénter (auxiliary avair), Bologna: to feel; to hear; /ˈseŋter/" https://en.wiktionary.org/wiki/s%C3%A9nter; IPA: Source IPA, tagged Bologna. Emilian, like Italian sentire, uses its 'feel' verb for 'hear'.
+    otk: ["𐰾𐰃𐰓-", "eʃid"],  // kaikki.org (wiktextract of en.wiktionary) Old Turkic 𐰾𐰃𐰓; Irk Bitig attestation noted in Wiktionary "𐰾𐰃𐰓 s²id², éšid-, éšit- — transitive verb 'to listen, hear'; inherited from Proto-Turkic *ẹĺit-" https://kaikki.org/dictionary/Old Turkic/meaning/𐰾/𐰾𐰃/𐰾𐰃𐰓.html; IPA: Source romanization éšid-; row writes e plain (eki /eki), š as ʃ (taʃ)
+    yue_dg: ["听见", "tʰœŋ˨˧ kin˦˦˧"],  // MCPDict 漢語方言發音字典, point 東莞 (char table from 《东莞方言调查报告》) "東莞: 聽 tʰœŋ1 (*聽*见); 見 kin5"; IPA: Point readings; tone numbers converted via that point's tone table (agrees with row samples 水/火)
+    yue_nn: ["听见", "tʰɛŋ˥˥ kin˧˧"],  // MCPDict 漢語方言發音字典, point 南寧 (char table from 南寧話單字音表) "南寧: 聽 tʰɛŋ1 ((白)聽見,聽從,聽裝); 見 kin3 (看見)"; IPA: Point readings; tone numbers converted via that point's tone table (agrees with row samples 水/火)
+    zh_tj: ["听见", "tʰiŋ˨˩ tɕian˥˧"],  // MCPDict 漢語方言發音字典, point 天津 (char table from 《天津话音档》) "天津: 聽 tʰiŋ1; 見 tɕian5"; IPA: Point readings; tone numbers converted via that point's tone table (agrees with row samples 水/火)
+    zh_kf: ["听见", "tʰiəŋ˨˦ tɕian˧˩˨"],  // MCPDict 漢語方言發音字典, point 開封 (char table from 《河南开封方言语音研究》) "開封: 聽 tʰiəŋ1; 見 tɕian5"; IPA: Point readings; tone numbers converted via that point's tone table (agrees with row samples 水/火)
+    zh_jiao: ["听见", "tʰiəŋ˨˩˧ tɕiã˦˨"],  // MCPDict 漢語方言發音字典, point 青島 (char table from 《青岛话音档》) "青島: 聽 tʰiəŋ1; 見 tɕiã2"; IPA: Point readings; tone numbers converted via that point's tone table (agrees with row samples 水/火)
+    ja_kanbun: ["聞く", "kikɯ"],  // 普及版 字通 (kotobank), 聞 — 古辞書の訓 "〔名義抄〕聞 キク・キコユ・ホガラカナリ・カグ・キコシメス; デジタル大辞泉 ［訓］ きく きこえる" https://kotobank.jp/word/聞; IPA: Kana reading キク; row's IPA style (飲む /nomɯ/)
   }
 };

@@ -676,6 +676,22 @@ WORDS.man = {
     atj: "plain",
     bci: "plain",
     zdj: "dume",
+    kbd: "plain",
+    cmg: "plain",
+    frr: "mann",
+    kjh: "aer",
+    rif: "plain",
+    tkl: "taqane",
+    ltg: "wiros",
+    chk: "plain",
+    pal: "mard",
+    emy: "plain",
+    egy: "plain",
+    ko_hg: "plain",
+    ko_bus: "plain",
+    ko_jl: "plain",
+    ar_jo: "plain",
+    ja_kanbun: "wotoko",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1327,5 +1343,21 @@ WORDS.man = {
     atj: ["iriniw", "iɾiniw"],  // fr.wiktionary iriniw (Atikamekw) "iriniw \i.ri.nju\ : Homme. Du proto-algonquien *elenyiwa." https://fr.wiktionary.org/wiki/iriniw; IPA: the entry gives \i.ri.nju\; written phonemically from the regular orthography as the row does (okawi /okawi) [verifier: Reopened: 'iriniw \i.ri.nju\ Homme.' The row writes r as ɾ, and an existing atj cell already holds iriniw /iɾiniw, so the IPA becomes iɾiniw.]
     bci: ["yasua", "jasua"],  // fr.wiktionary, yasua (Baoulé) "yasua, nom : Homme. Garçon. Mâle." https://fr.wiktionary.org/wiki/yasua; IPA: orthography y=/j/
     zdj: ["mndru-mme", "mndʳu mːe"],  // fr.wiktionary mndru-mme (Shingazidja) "mndru-mme \mɖumme\ (pl. \wanɖwaʷume\) : Homme." https://fr.wiktionary.org/wiki/mndru-mme; IPA: the entry's IPA, with the double m written as length [verifier: Reopened: 'mndru-mme \mɖumme\ cl.1/2: Homme.' The word is confirmed, but the IPA needs the row's style: the row writes dr as dʳ and turns the hyphen into a spac]
+    kbd: ["лӏы", "ɬʼə"],  // English Wiktionary, лӏы (East Circassian/Kabardian), pronunciation and senses "East Circassian ... IPA [ɬʼə] ... # husband # man" IPA: Wiktionary IPA; same palochka spelling as the row (тӏысын, мафӏэ)
+    cmg: ["ᠡᠷᠡᠭᠲᠡᠢ", "ereɡtei"],  // Wiktionary эрэгтэй (traditional script ᠡᠷᠡᠭᠲᠡᠢ eregtei) "эрэгтэй: man (male person). Mongolian script ᠡᠷᠡᠭᠲᠡᠢ (eregtei); similar in form to эмэгтэй 'woman'" IPA: Script transliteration; parallels row's woman ᠡᠮᠡᠭᠲᠡᠢ /emeɡtei/
+    frr: ["moon", "mʊn"],  // Wiktionary moon (North Frisian, Mooring): man, husband; IPA [mʊn] (Mooring) "man: (Föhr-Amrum, Heligoland, Mooring) man (adult male human); husband" https://en.wiktionary.org/wiki/man; IPA: Same word as row's husband man /man/ (Mooring row) [verifier: The draft's tags are wrong. The Föhr-Amrum/Mooring tags on Wiktionary 'man' belong to the determiner 'my'. The noun 'man' is tagged Heligoland only, and its Moo]
+    kjh: ["ир", "ir"],  // Wiktionary Khakas ир (< Proto-Turkic *ēr) "ир (ir): man; husband; tribesman" IPA: Identical to row's husband ир /ir/; regular Cyrillic
+    rif: ["ⴰⵔⵢⴰⵣ", "ajɛz"],  // Wiktionary Tarifit aryaz (< Proto-Berber *a-răgaz) "aryaz [a.jɛz]: man; husband" https://en.wiktionary.org/wiki/aryaz; IPA: Same word, surface and IPA as row's husband ⴰⵔⵢⴰⵣ /ajɛz/
+    tkl: ["tāne", "taːne"],  // Wiktionary Tokelauan tāne (< Proto-Polynesian *taqane) "tāne [ˈtaː.ne]: man, male; husband" https://en.wiktionary.org/wiki/tāne; IPA: Same as row's husband tāne /taːne/
+    ltg: ["veirīts", "ˈvʲæi̯riːtsʲ"],  // Wiktionary Latgalian veirīts "veirīts [ˈvʲæ̀i̯rìːt͡sʲ]: man, male. From veirs ('husband') + -īts; akin to Latvian vīrietis" https://en.wiktionary.org/wiki/veirīts; IPA: IPA from source with tone marks dropped as in row (veirs /ˈvʲæi̯rsʲ/)
+    chk: ["mwan", "mʷan"],  // Wiktionary Chuukese mwan (noun) "mwan (noun): man" https://en.wiktionary.org/wiki/mwan; IPA: Row orthography rule mw = mʷ (mwéngé /mʷeŋːe/)
+    pal: ["𐭬𐭫𐭲", "mard"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text "mard [GBRA < A gbr; mltʾ | M m(y)rd, N ~] man. (English index: man mard, wīr)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; phonetic spelling mlt that MacKenzie gives beside the logogram GBRA (same treatment as the row's nān/dahān notes).
+    emy: ["winik", "winik"],  // Erik Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "person, man » wi-WINIK-ki > winik 'person, man'" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transliteration, read as the row does (kʼin /kʼin/); same word as the row's person cell, and the meaning note says a word for both man and person counts.
+    egy: ["𓊃𓀀", "ze"],  // Wiktionary Egyptian z (man), attested since the Old Kingdom "z: man (male person), attested since the Old Kingdom; also 'someone, anyone' ... Egyptological pronunciation /zɛ/ or /zɑ/ ('ze', 'za')" https://en.wiktionary.org/wiki/z#Egyptian; IPA: Egyptological 'ze' in the row style (hemet, sedʒet). Spelling z + A1 determinative, as the page's alternative writings give.
+    ko_hg: ["스나", "sɯna"],  // 우리말샘, entry 스나 「002」 "스나 「002」 ‘사내’의 방언(함경)." https://opendict.korean.go.kr/search/searchResult?query=사내; IPA: Regular Hangul reading (ㅡ = ɯ as in ko_hg 흘기 hɯlɡi)
+    ko_bus: ["사나", "sana"],  // 우리말샘, entry 사나 "사나 「001」 ‘사나이’의 방언(강원, 경상, 제주)." https://opendict.korean.go.kr/search/searchResult?query=사나이; IPA: Regular Hangul reading
+    ko_jl: ["사나그", "sanaɡɯ"],  // 우리말샘, entry 사나그 "사나그 「001」 ‘사나이’의 방언(전남)." https://opendict.korean.go.kr/search/searchResult?query=사나이; IPA: Regular Hangul reading, intervocalic ㄱ voiced as in the row's samples
+    ar_jo: ["زلمة", "ˈzalame"],  // English Wiktionary, زلمة, South Levantine Arabic section "{{ajp-IPA|zalame<p:ˈza.la.me>}} ... # [[man]], [[guy]], [[dude]]; syn رجّال" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary South Levantine IPA ˈza.la.me. The sibling ar_ps row already has زلمة zalame.
+    ja_kanbun: ["男", "otoko"],  // 普及版 字通 (kotobank), 男 "[字訓] おとこ・きみ ... [訓義] 1. おとこ、おとこのこ、むすこ、わかもの。" https://kotobank.jp/word/男; IPA: Standard kun reading おとこ, as the row's kun-read cells (母 haha, 頭 kaɕiɾa)
   }
 };

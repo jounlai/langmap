@@ -543,6 +543,7 @@ WORDS.pineapple = {
     fa_clas: "nanas",
     fon: "other",
     bci: "other",
+    rn: "nanas",
   },
   family2: {
     tpi: "nanas",
@@ -1069,5 +1070,6 @@ WORDS.pineapple = {
     fa_clas: ["انناس", "annanaːs"],  // Steingass, Comprehensive Persian-English Dictionary (1892), via DSAL "انناس annanās, A pine-apple." https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=pine%20apple; IPA: Steingass transliteration annanās mapped to row style (ā = aː)
     fon: ["agɔ̀ndé", "aɡɔ̃̀dé"],  // fr.wiktionary agɔnde (Fon), ref. R:fon (Segurola & Rassinoux, Dictionnaire fon-français) "agɔ̀ndé — Fruit de l’ananas." https://fr.wiktionary.org/wiki/agɔnde; IPA: row Fon convention: Vn before consonant = nasal vowel (jɔhɔn /dʒɔhɔ̃, kinnikínní /kĩnikĩ́ní), tones kept
     bci: ["ablɛlɛ", "ablɛlɛ"],  // fr.wiktionary ablɛlɛ (Baoulé); fr 'ananas' translations "ablɛlɛ — (Fruits) Ananas." https://fr.wiktionary.org/wiki/ablɛlɛ; IPA: regular row orthography (surface = IPA)
+    rn: ["inanasi", "inanasi"],  // matana.de Kirundi–English dictionary "pineapple ▶ inanasi" https://www.matana.de/index1.php?deep&q=pineapple; IPA: Regular orthography, no length marked
   },
 };

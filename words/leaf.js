@@ -671,6 +671,8 @@ WORDS.leaf = {
     ar_tn: "waraq",
     ko_hg: "nip",
     zh_yuan: "pa",
+    mag: "parnam",
+    syl: "patra",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1314,5 +1316,7 @@ WORDS.leaf = {
     ar_tn: ["ورقة", "warqa"],  // Derja Ninja (Tunisian Arabic dictionary), search 'leaf' "paper or leaf — وَرْقَة war9a" https://derja.ninja/search?search=leaf&script=english; IPA: Vowelled spelling plus transliteration war9a: 9 = q, as in the row's qahwa
     ko_hg: ["이파기", "ipʰaɡi"],  // 우리말샘, 이파리「001」 지역어(방언) list "이파리 지역어(방언): 이퍼리 (강원, 경상) … 니파리 (평안), 이파기 (함남)" https://opendict.korean.go.kr/dictionary/view?sense_no=579181; IPA: Hangul read regularly. The form is marked 함남, the row's location
     zh_yuan: ["葉", "iɛ"],  // MCPDict 中原音韻 table, 拽小韻 "拽 葉 影 車遮齊 入作去 iɛ iɛ ye jɛ jɛ" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/中原音韻.tsv; IPA: 寧繼福 value iɛ (the row's column)
+    mag: ["पान", "paːn"],  // English Wiktionary, Magahi entry पान (kaikki Magahi dump) "पान (pān) (Kaithi 𑂣𑂰𑂢) /paːn/ — leaf. From Sanskrit पर्ण (parṇa)." https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A8; IPA: Wiktionary IPA /paːn/; same Devanagari style as row (पानी /paːni/)
+    syl: ["পাতা", "fata"],  // English Wiktionary, Sylheti entry ꠙꠣꠔꠣ (kaikki Sylheti dump), rewritten in the row's Bengali script "ꠙꠣꠔꠣ (fata) /fat̪a/ — leaf; page. Inherited from Sanskrit पत्त्र; cognate Bengali পাতা" https://en.wiktionary.org/wiki/%EA%A0%99%EA%A0%A3%EA%A0%94%EA%A0%A3; IPA: Wiktionary IPA /fat̪a/, dental diacritic dropped as row (telsuɾa); Bengali-script respelling as the row's নউখ (from ꠘꠃꠈ)
   }
 };

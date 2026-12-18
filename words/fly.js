@@ -594,6 +594,9 @@ WORDS.fly = {
     cjy_xz: "fei",
     cjy_lv: "fei",
     ko_em: "plain",
+    yo: "plain",
+    wo: "plain",
+    pnb: "uddiyate",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1156,5 +1159,8 @@ WORDS.fly = {
     cjy_xz: ["飞", "fei˧˩˧"],  // MCPDict 漢語方言發音字典, point 忻州 (char table from 《忻州市忻府区秀容街道方言语音研究》) "忻州: 飛 fei1"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
     cjy_lv: ["飞", "xuɐɪ˨˦"],  // MCPDict 漢語方言發音字典, point 離石 (char table from 《离石方言音系》) "離石: 飛 xuɐɪ1"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
     ko_em: ["ᄂᆞᆯ다", "nʌlda"],  // 우리말어휘역사사전 (NIKL), 날다 "17세기 ᄂᆞᆯ-: '봉이 ᄂᆞᆯ고 ᄂᆞ리디 아니ᄒᆞ니' ≪1617 동국신속삼강행실도≫ (鳳飛不下); 18세기 이후 제1음절의 'ㆍ'가 'ㅏ'로 변화 → 19세기부터 '날다'" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=403; IPA: Row conventions: ㆍ = ʌ (ᄐᆞ다 /tʰʌda/), voiced -da
+    yo: ["fò", "fò"],  // en.wiktionary fo (Yoruba), via kaikki.org "fò /fò/ — to fly" https://en.wiktionary.org/wiki/fo; IPA: Wiktionary IPA
+    wo: ["naaw", "naːw"],  // fr.wiktionary naaw (wolof) "# Voler (dans l'air)." https://fr.wiktionary.org/wiki/naaw; IPA: Regular Wolof spelling (aa = aː), as in the row's naan /naːn
+    pnb: ["اڈنا", "ʊɖːɳaː"],  // en.wiktionary ਉੱਡਣਾ (Punjabi), Shahmukhi اڈنا "IPA /ʊɖː(ə)ɳaː/; {{pa-verb|sha=اڈنا}} # to fly" https://en.wiktionary.org/wiki/ਉੱਡਣਾ; IPA: Wiktionary IPA without the optional (ə), in the row's infinitive style (کھانا /kʰaːɳaː, ہسنا /həsːɳaː)
   }
 };

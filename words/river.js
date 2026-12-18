@@ -582,6 +582,9 @@ WORDS.river = {
     pal: "rod",
     egy: "plain",
     xct_litpr: "plain",
+    yo: "plain",
+    ff: "plain",
+    syl: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1133,5 +1136,8 @@ WORDS.river = {
     pal: ["𐭫𐭥𐭲", "roːd"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text "rōd [lwtʾ | M rwd, N ~] river. (English index: river rōd; ~ bank rōdbār)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; spelling lwt as the row writes droːd 𐭣𐭫𐭥𐭲 (L for r, T for final d).
     egy: ["𓇋𓏏𓂋𓅱𓈗", "iteruː"],  // Wiktionary Egyptian jtrw (cites Faulkner 1962, Concise Dictionary of Middle Egyptian; Allen 2010 p.105) "jtrw: river; the Nile River ... Egyptological pronunciation /itɛruː/ ('iteru')" https://en.wiktionary.org/wiki/jtrw; IPA: Egyptological pronunciation, in the row's style (muː, hemet: e not ɛ).
     xct_litpr: ["ཆུ་བོ", "tɕʰuwo"],  // English Wiktionary, ཆུ་བོ (Tibetan): river; Jäschke, Tibetan-English Dictionary, s.v. chu-bo "ཆུ་བོ — Noun: river" https://en.wiktionary.org/wiki/%E0%BD%86%E0%BD%B4%E0%BC%8B%E0%BD%96%E0%BD%BC; IPA: Regular reading used by the row: ཆུ tɕʰu (the row's own 'water' cell), and intervocalic -b- read as w as in ཁ་བ kʰawa, རྩ་བ tsawa.
+    yo: ["odò", "odò"],  // en.wiktionary 'odo' (Yoruba) + Appendix:Niger-Congo Swadesh lists (odò) "Yoruba odò: Pronunciation {{yo-IPA|odò}} ... Noun: river; IPA /ō.dò/" https://en.wiktionary.org/wiki/odo; IPA: Wiktionary IPA /ō.dò/; row leaves mid tone unmarked (omi /omi/)
+    ff: ["maayo", "maːjo"],  // en.wiktionary 'maayo' (Fula), via kaikki.org Fula extract "Fula maayo, noun: river (Pulaar, Pular); maayo ngo, pl. maaje ɗe; Niger Fulfulde maayooji" https://en.wiktionary.org/wiki/maayo; IPA: Fula doubled vowel = long, y = j, as row (ndiyam /ndijam/, ñaamde /ɲaːmde/)
+    syl: ["গাং", "ɡaŋ"],  // en.wiktionary Sylheti ꠉꠣꠋ, via kaikki.org Sylheti extract "Sylheti ꠉꠣꠋ, noun: river; IPA /ɡaŋ/, /ɡaŋɡ/" https://en.wiktionary.org/wiki/ꠉꠣꠋ; IPA: Wiktionary IPA (first form); ꠉꠣꠋ = Bengali-script গাং letter for letter
   }
 };

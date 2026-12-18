@@ -588,6 +588,13 @@ WORDS.give = {
     pal: "deh",
     egy: "plain",
     yue_zs: "bi",
+    zh_lz: "plain",
+    zh_zz: "plain",
+    zh_db: "plain",
+    ar_jo: "ata2",
+    ln: "plain",
+    bar: "geb",
+    mag: "deh",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1149,5 +1156,12 @@ WORDS.give = {
     pal: ["𐭣𐭠𐭲𐭭", "daːdan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "dādan, dah- [YHBWN-tn < A √yhb; dʾtn, dh- | M dʾdn, (dy-), P dh-, N ~, dih-] 1. give; 2. create. (English index: give dādan)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription dādan; uses the phonetic spelling dʾtn MacKenzie lists (not the heterogram), infinitive in -tn like row eat 𐭧𐭥𐭫𐭲𐭭 xwardan
     egy: ["𓂋𓏙", "redʒi"],  // en.wiktionary rḏj; head r-di (WikiHiero: r=D21, di=X8) "rḏj ... Verb: (transitive) to give, to provide with" https://en.wiktionary.org/wiki/rḏj; IPA: Row's Egyptological reading: ḏ→dʒ (ḏrt dʒeret, sḏm sedʒem), final j→i (mrj meri, wnmj wenmi), e inserted between consonants
     yue_zs: ["畀", "pi˨˩˧"],  // MCPDict 中山 "MCPDict 中山: 畀 pi˨˩˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent yue uses 畀
+    zh_lz: ["给", "kɯ˦˦˨"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "蘭州 給 kɯ3 {~你}; tɕi5 {供~}"; IPA: Takes the 給你 (give) reading; 上声 ˦˦˨ as row 水
+    zh_zz: ["给", "kei˨˦"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) "鄭州 給 kei1 (陰平 24)"; IPA: 阴平 ˨˦ as row 灰 xuei˨˦
+    zh_db: ["给", "kei˨˩˧"],  // lexibank liusinitic Harbin 39_give + MCPDict 哈爾濱 "Haerbin,39_give,kei²¹³,給; MCPDict 哈爾濱 給 kei3" https://github.com/lexibank/liusinitic; IPA: 上 213 = ˨˩˧ as row 水
+    ar_jo: ["أعطى", "ˈʔaʕtˤa"],  // en.wiktionary أعطى (South Levantine Arabic) "South Levantine Arabic أعطى (ʔaʕṭa) /ʔaʕ.tˤa/ [ˈʔaʕ.tˤɑ] — to give" https://en.wiktionary.org/wiki/أعطى; IPA: Wiktionary phonemic IPA; row gives verbs in perfect with stress (أكل ˈʔakal)
+    ln: ["kopésa", "kopésa"],  // en.wiktionary pésa / pesa (Lingala) "pésa — to give" https://en.wiktionary.org/wiki/pésa; IPA: ko- infinitive as row; surface equals IPA as in row (kolía)
+    bar: ["gebn", "ɡeːm"],  // en.wiktionary gebn (Bavarian) "gebn /ˈɡ̥eːm/ — to give, to hand, to pass" https://en.wiktionary.org/wiki/gebn; IPA: Wiktionary IPA; row writes plain ɡ (guad ɡuɐd)
+    mag: ["देना", "deːnaː"],  // IE-CoR Magahi GIVE "Magahi | give | denā | देना" https://iecor.clld.org/; IPA: Row verbs in -ना; ए = eː
   }
 };

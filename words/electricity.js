@@ -433,6 +433,9 @@ WORDS.electricity = {
     gan_ja: "lightning",
     gan_fz: "lightning",
     zh_kf: "lightning",
+    zh_lz: "lightning",
+    zh_zz: "lightning",
+    rn: "plain",
   },
   family2: {
     am: "flow",
@@ -471,6 +474,9 @@ WORDS.electricity = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        rn: "plain",
+        zh_zz: "shift",
+        zh_lz: "shift",
         zh_kf: "shift",
         gan_fz: "shift",
         gan_ja: "shift",
@@ -870,6 +876,9 @@ WORDS.electricity = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        rn: "plain",
+        zh_zz: "den",
+        zh_lz: "den",
         zh_kf: "den",
         gan_fz: "den",
         gan_ja: "den",
@@ -1638,5 +1647,8 @@ WORDS.electricity = {
     gan_ja: ["电", "tʰiɛn˨˩˦"],  // MCPDict 吉安 "MCPDict 吉安: 電 tʰiɛn˨˩˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
     gan_fz: ["电", "tʰiɛn˧˧"],  // MCPDict 臨川上頓渡 (Fuzhou/Linchuan) "MCPDict 臨川上頓渡: 電 tʰiɛn˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
     zh_kf: ["电", "tian˧˩˨"],  // MCPDict 開封 "MCPDict 開封: 電 tian˧˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; point reproduces row 水/火
+    zh_lz: ["电", "tiɛn˩˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) + row's own 电脑 "蘭州 t iɛ̃ 去聲: 店 電 殿 佃"; IPA: Row spells 电 tiɛn˩˧ in its computer cell 电脑 tiɛn˩˧ nau˦˦˨; same 去声
+    zh_zz: ["电", "tian˧˩˨"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) + row's own 电脑 "鄭州 t ian 5: 店簟電殿奠佃墊"; IPA: Row writes 电脑 tian˧˩˨ nau˥˧; 去声 ˧˩˨
+    rn: ["umuyagankuba", "umujaɡaŋkuba"],  // matana.de Kirundi–English dictionary "electricity ▶ umuyagankuba, umuyaga nkuba" https://www.matana.de/index1.php?deep&q=electricity; IPA: Row orthography rules: y = j, g = ɡ, velar nasal before k (umugongo umuɡoŋɡo)
   }
 };

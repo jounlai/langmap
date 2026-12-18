@@ -595,6 +595,8 @@ WORDS.knee = {
     ff: "plain",
     qwc: "plain",
     pal: "janu",
+    azb: "tir",
+    syl: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1155,5 +1157,7 @@ WORDS.knee = {
     ff: ["howru", "howɾu"],  // Wiktionary (Fula entry 'howru', Pular; Bah 2014) "howru — noun (Pular): knee"; IPA: Fula spelling read letter for letter [verifier: Wiktionary ff 'howru' (Pular/Maasina; Bah 2014): knee, confirmed. The ff row writes r as ɾ every time (daɾaːde, jiteɾe, jaɾude, ɾawaːndu), so the IPA becomes ho]
     qwc: ["qunqur", "quŋquɾ"],  // González Holguín 1608 (archive.org OCR) "Cconcor. Rodilla. ... Cconccorini cconccoricuni. Arrodillarse." https://archive.org/details/vocabvlario-qqichua-de-holguin-1607; IPA: Holguín cc = uvular q; row rules (nq → ŋq as sinqa siŋqa, r = ɾ)
     pal: ["𐭦𐭠𐭭𐭥𐭪", "zaːnuːɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR); IE-CoR notes ZP 'zʾnwk' beside šnwk "zānūg [zʾnwk' | P zʾnwg, N zānū] knee. English index: knee (u)šnūg, zānūg." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription zānūg
+    azb: ["دیز", "diz"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "diz — knee; IPA [diz]; audio Tabriz" https://en.wiktionary.org/wiki/diz; IPA: Wiktionary IPA
+    syl: ["আটু", "aʈu"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠀꠑꠥ aṭú /aʈú/ — knee" https://en.wiktionary.org/wiki/ꠀꠑꠥ; IPA: Wiktionary IPA, tone accent dropped
   }
 };

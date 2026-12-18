@@ -929,6 +929,7 @@ WORDS.thousand = {
     cic: "other",
     kim: "strong",
     crk: "other",
+    azb: "bing",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1810,5 +1811,6 @@ WORDS.thousand = {
     cic: ["talhipa sipokniʼ", "taɬipa sipokniʔ"],  // en.wiktionary 'thousand' translation table "* Chickasaw: {{t|cic|talhipa sipokni'}}" https://en.wiktionary.org/wiki/thousand; IPA: Regular orthography: lh = ɬ, ʼ = ʔ (row uses same conventions)
     kim: ["тыысиччи", "tɯːsitʃːi"],  // fr.wiktionary 'mille' + ru.wiktionary 'тысяча' translations "* {{T|kim}} : ; https://ru.wiktionary.org/wiki/%D1%82%D1%8B%D1%81%D1%8F%D1%87%D0%B0; IPA: Row convention: double vowel long, ы = ɯ, ч = tʃ (чиир /tʃiːr), geminate ː (эъккі /eʔkːi)
     crk: ["ᑭᐦᒋ ᒥᑖᑕᐦᑐᒥᑕᓇᐤ", "kihtʃi mitaːtahtomitanaw"],  // itwêwina Plains Cree dictionary (CW; Maskwacîs Dictionary) "kihci-mitâtahtomitanaw ᑭᐦᒋ ᒥᑖᑕᐦᑐᒥᑕᓇᐤ IPC — thousand, one thousand, 1,000; MD: One thousand" https://itwewina.altlab.app/search?q=kihci-mitâtahtomitanaw; IPA: regular SRO reading
+    azb: ["مین", "min"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "min — thousand; IPA [min]" https://en.wiktionary.org/wiki/min; IPA: Wiktionary IPA
   },
 };

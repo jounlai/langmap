@@ -511,6 +511,11 @@ WORDS.all = {
     h_tagalog: "plain",
     it_dan: "totus",
     sa_edu: "sarwas",
+    hsn: "plain",
+    gan: "plain",
+    pnb: "plain",
+    mag: "plain",
+    za: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -982,5 +987,10 @@ WORDS.all = {
     h_tagalog: ["ᜎᜑᜆ᜔", "laˈhat"],  // Noceda & Sanlúcar, Vocabulario de la lengua Tagala (Manila 1754), archive.org vocabulariodelal00noce "Lahat. pc. Todo, ó todos. Mag. hazer todos juntos alguna cosa" https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda accent mark pc. (penúltima correpta) = final stress, calibrated against the row's existing Bato pc. → baˈto; Baybayin with virama as in row (ᜀᜉᜓᜌ᜔)
     it_dan: ["tutto", "ˈtutto"],  // Dante, Divina Commedia, Inferno III.123 (it.wikisource text) "tutti convegnon qui d'ogne paese (Inf. III.123); also Inf. I.57 'che 'n tutti suoi pensier piange e s'attrista'" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_III; IPA: Regular Tuscan orthography, written like the row's geminates (acqua ˈakkwa, gatto ˈɡatto). Cited in the masculine singular, as the row cites adjectives (molto).
     sa_edu: ["सर्व", "sɐɾʋɐ"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), sarva "sarva, mf(ā)n. whole, entire, all, every" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: Regular Devanagari reading in the row's style (र ɾ, व ʋ, schwa ɐ). The row cites adjectives as bare stems (बहु bɐɦu), and the sa row has सर्व sɐɾʋɐ.
+    hsn: ["全部", "tɕʰyẽ˩˧ pu˩˩"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Changsha) "Changsha 97_all 全部 tɕʰyẽ¹³ pu¹¹"; IPA: source tone digits to Chao letters
+    gan: ["全部", "tɕʰyon˨˦ pu"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanchang) "Nanchang 97_all 全部 tɕʰyon²⁴ pu⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked
+    pnb: ["سارا", "saːɾaː"],  // en.wiktionary ਸਾਰਾ (Punjabi), Shahmukhi سارا "ਸਾਰਾ / سارا — all; IPA /sɑː.ɾɑː/" https://en.wiktionary.org/wiki/ਸਾਰਾ; IPA: Wiktionary IPA in row vowel style
+    mag: ["सगर", "səɡər"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari "𑂮𑂏𑂩 sagar — all; every one (from Sanskrit sakala)" https://en.wiktionary.org/wiki/𑂮𑂏𑂩; IPA: romanization sagar; row keeps medial ə
+    za: ["sojmiz", "θo˥ mi˧˩"],  // en.wiktionary sojmiz (Zhuang) "sojmiz /θo˥.mi˧˩/ pron — all (partial calque of Chinese 所有)" https://en.wiktionary.org/wiki/sojmiz; IPA: Wiktionary IPA, syllable dot written as a space per row
   }
 };

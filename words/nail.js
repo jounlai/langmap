@@ -561,6 +561,8 @@ WORDS.nail = {
     zh_hf: "krap",
     yue_zs: "krap",
     ko_jl: "plain",
+    ln: "plain",
+    bar: "naglaz",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1091,5 +1093,7 @@ WORDS.nail = {
     zh_hf: ["指甲", "tʂʅ˨˦ tɕiɐʔ˦"],  // Wiktionary dial-syn 指甲 (Hefei: 指甲); readings MCPDict 合肥 "Hefei | 指甲; MCPDict 合肥 指 tʂʅ3(24), 甲 tɕiɐʔ7(4)" https://en.wiktionary.org/wiki/指甲; IPA: MCPDict Hefei; entering ˦ as in the row's 叶子 jiɐʔ˦
     yue_zs: ["指甲", "tsi˨˩˧ kap˧"],  // Wiktionary dial-syn 指甲 (Zhongshan (Shiqi): 指甲); readings MCPDict 中山 "Zhongshan (Shiqi) | 指甲; MCPDict 中山 指 tsi2(213), 甲 kap6(3)" https://en.wiktionary.org/wiki/指甲; IPA: MCPDict Zhongshan; row 血 hyt˧ same entering value
     ko_jl: ["손툽", "sontʰup̚"],  // 우리말샘 손툽 「001」 "‘손톱’의 방언(강원, 경상, 전라, 충청, 평남, 중국 흑룡강성)." https://opendict.korean.go.kr/search/searchResult?query=손툽; IPA: Regular Hangul reading; final unreleased stop written ̚ as in the row's 흙 hɯk̚
+    ln: ["longongo", "loŋɡoŋɡo"],  // en.wiktionary longongo (Lingala), via kaikki.org "longongo — nail (on fingers/toes)" https://en.wiktionary.org/wiki/longongo; IPA: Regular Lingala spelling; ng = ŋɡ as in the row (libanga /libaŋɡa)
+    bar: ["Någl", "ˈnɔːɡ̥l̩"],  // en.wiktionary Någl (Bavarian), via kaikki.org "Någl /ˈnɔːɡ̥l̩/ — nail, the horny plate on fingers and toes of humans and certain animals" https://en.wiktionary.org/wiki/Någl; IPA: Wiktionary IPA
   }
 };

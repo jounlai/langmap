@@ -611,6 +611,9 @@ WORDS.long = {
     vi_mid: "plain",
     vi_nom: "plain",
     el_kath: "plain",
+    syl: "lamba",
+    mag: "lamba",
+    sn: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1196,5 +1199,8 @@ WORDS.long = {
     vi_mid: ["dài", "ðaːj˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "DÀI : Dài. Áo dài ; Áo dài," https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: de Rhodes d = ð (dĕơi ðəːj˧), ai = aːj (tai taːj˧), huyền tone ˨˩
     vi_nom: ["曳", "zaːj˨˩"],  // en.wiktionary dài (Vietnamese) "{{vi-adj|[[曳]], [[曵]], [[𨱽]], [[𨱾]]}} # long (having much distance in space from one end to the other)" https://en.wiktionary.org/wiki/dài; IPA: Mirrors the vi row's long cell dài zaːj˨˩. Nôm form listed first (BMP, no font issue). 𨱾 is the alternative
     el_kath: ["μακρός", "maˈkros"],  // en.wiktionary μακρός (Ancient Greek, grc-IPA incl. modern reading) "{{grc-IPA|μᾰκρός}} # long # tall; deep # far; distant" https://en.wiktionary.org/wiki/μακρός; IPA: Modern reading of the spelling, the rule the row uses (μικρός miˈkros, ψυχρός psiˈxros). Masculine lemma like the row's adjectives
+    syl: ["লাম্বা", "lamba"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠟꠣꠝ꠆ꠛꠣ lamba — tall; long" https://en.wiktionary.org/wiki/ꠟꠣꠝ꠆ꠛꠣ; IPA: romanization lamba
+    mag: ["लमहर", "ləmɦər"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari "𑂪𑂧𑂯𑂩 lamhar — long (of objects, duration, etc); alt 𑂢𑂧𑂯𑂩 namhar" https://en.wiktionary.org/wiki/𑂪𑂧𑂯𑂩; IPA: romanization lamhar; row h = ɦ
+    sn: ["refu", "refu"],  // en.wiktionary refu (Shona), kaikki extract "refu adj — long, tall" https://en.wiktionary.org/wiki/refu; IPA: regular Shona orthography; adjective stem as the row's kuru
   }
 };

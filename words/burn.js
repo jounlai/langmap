@@ -506,6 +506,15 @@ WORDS.burn = {
     emy: "plain",
     h_tagalog: "plain",
     ja_kanbun: "plain",
+    zh_db: "plain",
+    zh_xa: "plain",
+    zh_jh: "plain",
+    hsn: "plain",
+    gan: "plain",
+    afb: "harq",
+    acw: "harq",
+    yo: "plain",
+    ff: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -978,5 +987,14 @@ WORDS.burn = {
     emy: ["el", "el"],  // Erik Boot, Updated Preliminary Classic Maya–English Vocabulary of Hieroglyphic Readings (Mesoweb, 2009) ""el- iv. to burn » 'EL-le- > el- 'to burn' ... » 'EL-le > el 'burns'"" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transcription; row verb roots written bare without initial glottal stop (il, chum)
     h_tagalog: ["ᜐᜓᜈᜓᜄ᜔", "ˈsunoɡ"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), plus Wiktionary Tagalog sunog for the pronunciation ""Sonog. pp. Quemar ... ser quemado"; "Haver fuego. Nombre, Sonog"" https://archive.org/details/vocabulariodelal00noce; IPA: Noceda marks 'pp.' (penúltima producta = stress on the penult), which agrees with Wiktionary's unaccented noun sunog. Baybayin as in the row's tulog ᜆᜓᜎᜓᜄ᜔ ˈtuloɡ. Note: the source is 18th-century colonial
     ja_kanbun: ["燒く", "jakɯ"],  // 普及版 字通 + デジタル大辞泉 漢字項目 (kotobank) 「焼(燒)」 "焼 (旧字)燒 [字音] ショウ（セウ） [字訓] やく・たく … [訓義] 1. やく、やける、土器をやきあげる; デジタル大辞泉: ［訓］やく やける" https://kotobank.jp/word/焼; IPA: Kun reading やく in the row's modern-reading style (ɯ: 飲む nomɯ). Old-form character as the row writes (飲, 與, 齒)
+    zh_db: ["烧", "ʂau˦"],  // lexibank liusinitic (Liu et al. 2007, 汉语方言词汇), liusinitic_forms.csv "Haerbin 109_burn 烧 ʂau⁴⁴"; IPA: source tone digits converted to Chao tone letters; neutral tone 0 left unmarked (row practice, cf. 全部 cells)
+    zh_xa: ["烧", "ʂau˨˩"],  // lexibank liusinitic XiAn-109_burn-1 ʂɑu²¹ "XiAn 109_burn 烧 ʂɑu²¹"; IPA: source tone digits to Chao letters [verifier: Confirmed. The row writes this rhyme with a, not ɑ (猫 mau˨˦, 草 tsʰau˥˧, 鸟 niau˥˧).]
+    zh_jh: ["烧", "sɔ˧˩"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanjing point, already used by this row) "Nanjing 109_burn 烧 sɔ³¹"; IPA: source tone digits to Chao letters
+    hsn: ["烧", "sau˧˧"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Changsha) "Changsha 109_burn 烧 sau³³"; IPA: source tone digits to Chao letters
+    gan: ["烧", "sɛu˦˨"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanchang) "Nanchang 109_burn 烧 sɛu⁴²"; IPA: source tone digits to Chao letters
+    afb: ["حرق", "ħɪrəɡ"],  // en.wiktionary حرق, Gulf Arabic verb "حِرَق ḥirag /ˈħɪrəɡ/ — to burn, to set on fire (imperfect يحرق); row cites perfect forms (شرب, حفر)" https://en.wiktionary.org/wiki/حرق; IPA: Wiktionary IPA
+    acw: ["يحرق", "jiħriɡ"],  // en.wiktionary حرق, Hijazi Arabic verb; burn translations 'Hijazi Arabic: حرق ḥarag' "حَرَق ḥarag /ħa.raɡ/ 'to burn; to set fire to', non-past يِحْرِق" https://en.wiktionary.org/wiki/حرق; IPA: non-past (row cites ياكل/يضحك) read from vocalised يِحْرِق with Hijazi q = ɡ as in the entry IPA
+    yo: ["jó", "dʒó"],  // en.wiktionary jo (Yoruba), etymology 2 verb "jó /d͡ʒó/ — to burn (ergative); to sting, to irritate" https://en.wiktionary.org/wiki/jo; IPA: Wiktionary IPA
+    ff: ["sumde", "sumde"],  // en.wiktionary sumugol (Fula), alternative form sumde "sumugol (alt. sumde) — to burn, catch fire, be consumed (by fire)" https://en.wiktionary.org/wiki/sumugol; IPA: regular Fula orthography; -de infinitive as the row's ñaamde
   }
 };

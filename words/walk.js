@@ -546,6 +546,8 @@ WORDS.walk = {
     gan_yc: "zou",
     gan_fz: "zou",
     yue_zs: "xing",
+    tn: "plain",
+    ar_tn: "masha",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1062,5 +1064,7 @@ WORDS.walk = {
     gan_yc: ["走", "tseu˧˧"],  // MCPDict 宜春 "MCPDict 宜春: 走 tseu˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 走
     gan_fz: ["走", "tsɛu˧˥"],  // MCPDict 臨川上頓渡 "MCPDict 臨川上頓渡: 走 tsɛu˧˥" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 走
     yue_zs: ["行", "haŋ˥˩"],  // MCPDict 中山 "MCPDict 中山: 行 haŋ˥˩ — 註釋: 行路" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading for the 'walk' sense (行路), tone mapped via 聲調 table
+    tn: ["go tsamaya", "χo tsamaja"],  // en.wiktionary tsamaya (Tswana) "==Tswana== Verb # to walk" https://en.wiktionary.org/wiki/tsamaya; IPA: Row's infinitive go + stem; y = j as in the row's go bolaya /χo bʊlaja
+    ar_tn: ["يمشي", "jemʃi"],  // en.wiktionary مشى (Tunisian Arabic), conjugation table, via kaikki.org "مشى [mʃe̞] — to go; to walk … non-past 3sg يِمشِي (yemši)" https://en.wiktionary.org/wiki/مشى; IPA: From the page's romanization yemši (y = j, š = ʃ), in the row's imperfective form (ياكل /jeːkəl, يجي /jʒi)
   }
 };

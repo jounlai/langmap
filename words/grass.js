@@ -645,6 +645,8 @@ WORDS.grass = {
     egl: "herba",
     tly: "plain",
     ar_tn: "plain",
+    rn: "plain",
+    acw: "plain",
   },
   family2: {
     pt: "plain",
@@ -1260,5 +1262,7 @@ WORDS.grass = {
     egl: ["êrba", "ˈeːrba"],  // English Wiktionary Emilian entry êrba (kaikki.org Emilian extract) "êrba f (plural êrb), Bologna: grass; herb; /ˈeːrba/" https://en.wiktionary.org/wiki/%C3%AArba; IPA: Source IPA. The row is Bolognese (âcua /ˈaːkwa/), and the source tags this form Bologna.
     tly: ["aləf", "aləf"],  // English Wiktionary Talysh entry aləf (kaikki.org Talysh extract) "aləf (noun): grass" https://en.wiktionary.org/wiki/al%C9%99f; IPA: Row Latin-script reading: ə is /ə/, read letter for letter (row pərəndə /pəɾəndə/)
     ar_tn: ["حشيش", "ħʃiːʃ"],  // Derja Ninja (Tunisian Arabic dictionary), search 'grass' "grass — حْشِيشْ 7chiych: 'I'm going to feed some grass to the sheep'; 'The garden is full of grass' الجنينة ولات معبية بالحشيش" https://derja.ninja/search?search=grass&script=english; IPA: Vowelled spelling حْشِيشْ (sukun on the first consonant) and transliteration 7chiych: 7 = ħ, ch = ʃ, iy = iː
+    rn: ["ivyatsi", "ivjaːtsi"],  // matana.de Kirundi–English dictionary + en.wiktionary grass translations (Kirundi ivyātsi) "grass ▶ ivyātsi, ubwātsi; ivy ātsi 4 ▶ grass of any kind (sing. rarely used)" https://www.matana.de/index1.php?deep&q=grass; IPA: Dictionary macron ā = long vowel; vy = vj
+    acw: ["حشيش", "ħaʃiːʃ"],  // en.wiktionary 'حشيش' (Hijazi Arabic) "Hijazi Arabic حشيش /ħa.ʃiːʃ/: grass; hashish" https://en.wiktionary.org/wiki/حشيش; IPA: Wiktionary IPA, syllable dot dropped as in the row (حجر /ħadʒar/)
   }
 };

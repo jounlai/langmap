@@ -544,6 +544,8 @@ WORDS.rope = {
     osx: "saila",
     ko_jl: "plain",
     de_lut: "saila",
+    st: "plain",
+    ar_tn: "chorda",
   },
   family2: {
     tl: "calis",
@@ -1060,5 +1062,7 @@ WORDS.rope = {
     osx: ["sēl", "seːl"],  // Gerhard Köbler, Altsächsisches Wörterbuch (online) ""sêl * 2, as., st. N. (a): nhd. Seil, Strick (M.) (1), Zügel (M.); ne. rope (N.), bridle (N.); ÜG.: lat. lorum GlPP; Q.: GlPP, H (830) ... B.: H Dat. Pl. selun 2313"" https://www.koeblergerhard.de/as/as_s.html; IPA: Regular row orthography (long vowel macron → ː, as gōd ɡoːd); Heliand attestation
     ko_jl: ["바줄", "padʑul"],  // 국립국어원 우리말샘, 지역어 entry 바-줄 "바-줄 「001」 「명사」 「방언」 ‘밧줄’의 방언(전남)." https://opendict.korean.go.kr/search/searchResult?query=바줄; IPA: Regular reading. Intervocalic ㅈ is dʑ as in the row (모가지 moɡadʑi)
     de_lut: ["Seil", "zaɪ̯l"],  // Luther Bible 1545 (letzte Hand), Josua 2:18 and 2:21, via bibel-online.net "Wenn wir komen ins Land / vnd du nicht dis rote Seil in das fenster knüpffest ... Vnd sie knüpfft das rote Seil ins fenster." https://www.bibel-online.net/buch/luther_1545_letzte_hand/josua/2/; IPA: Row conventions: initial s before a vowel is voiced (Sonne ˈzɔnə, Sand zant) and ei is aɪ̯ (Eys aɪ̯s). Monosyllables carry no stress mark
+    st: ["mohala", "mohala"],  // English Wiktionary, Sotho entry 'mohala' (kaikki Sotho dump) "mohala class 3/4 (plural mehala) — rope" https://en.wiktionary.org/wiki/mohala; IPA: Regular Sesotho orthography (h = /h/), as row's mohodi /mohodi/
+    ar_tn: ["كوردة", "kuːrdə"],  // English Wiktionary, Tunisian Arabic entry كوردة (kaikki Tunisian dump) "كوردة (kūrdə) f (plural كوردات kūrdēt) [ˈkuːr.də] — rope. Borrowed from French corde." https://en.wiktionary.org/wiki/%D9%83%D9%88%D8%B1%D8%AF%D8%A9; IPA: Wiktionary IPA [ˈkuːr.də], dots/stress dropped as in row's ياكل /jeːkəl/
   }
 };

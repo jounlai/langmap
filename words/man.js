@@ -692,6 +692,8 @@ WORDS.man = {
     ko_jl: "plain",
     ar_jo: "plain",
     ja_kanbun: "wotoko",
+    acw: "rajul",
+    syl: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1359,5 +1361,7 @@ WORDS.man = {
     ko_jl: ["사나그", "sanaɡɯ"],  // 우리말샘, entry 사나그 "사나그 「001」 ‘사나이’의 방언(전남)." https://opendict.korean.go.kr/search/searchResult?query=사나이; IPA: Regular Hangul reading, intervocalic ㄱ voiced as in the row's samples
     ar_jo: ["زلمة", "ˈzalame"],  // English Wiktionary, زلمة, South Levantine Arabic section "{{ajp-IPA|zalame<p:ˈza.la.me>}} ... # [[man]], [[guy]], [[dude]]; syn رجّال" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary South Levantine IPA ˈza.la.me. The sibling ar_ps row already has زلمة zalame.
     ja_kanbun: ["男", "otoko"],  // 普及版 字通 (kotobank), 男 "[字訓] おとこ・きみ ... [訓義] 1. おとこ、おとこのこ、むすこ、わかもの。" https://kotobank.jp/word/男; IPA: Standard kun reading おとこ, as the row's kun-read cells (母 haha, 頭 kaɕiɾa)
+    acw: ["رجال", "ridʒdʒaːl"],  // English Wiktionary, Hijazi Arabic entry رجال (kaikki Hijazi Arabic dump) "رِجَّال (rijjāl) m (plural رِجَال (rijāl)) /rid͡ʒ.d͡ʒaːl/ — man" https://en.wiktionary.org/wiki/%D8%B1%D8%AC%D8%A7%D9%84; IPA: Wiktionary IPA without tie bars/syllable dots, as row's يجي /jidʒi/
+    syl: ["বেটা", "beʈa"],  // English Wiktionary, Sylheti entry ꠛꠦꠐꠣ (kaikki Sylheti dump), rewritten in Bengali script "ꠛꠦꠐꠣ (beṭa) /beʈa/ — man. Inherited from Prakrit 𑀩𑀺𑀝𑁆𑀝" https://en.wiktionary.org/wiki/%EA%A0%9B%EA%A0%A6%EA%A0%90%EA%A0%A3; IPA: Wiktionary IPA /beʈa/
   }
 };

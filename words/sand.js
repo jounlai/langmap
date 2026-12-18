@@ -652,6 +652,11 @@ WORDS.sand = {
     ko_hg: "plain",
     ja_kg: "suna",
     ar_tn: "raml",
+    zh_db: "sha",
+    yo: "plain",
+    bar: "samdaz",
+    mag: "valuka",
+    mai: "valuka",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1277,5 +1282,10 @@ WORDS.sand = {
     ko_hg: ["몰개", "molɡɛ"],  // 우리말샘, 지역어(방언) entry 몰개 「002」 "몰개 「002」 「명사」 「방언」 ‘모래’의 방언(강원, 경기, 경상, 충북, 평북, 함경, 황해)." https://opendict.korean.go.kr/search/searchResult?query=몰개; IPA: Regular hangul reading in row style (ㅐ=ɛ as row 재 /tɕɛ/; ㄱ after ㄹ voiced ɡ as row 흘기 /hɯlɡi/)
     ja_kg: ["ずな", "zɯna"],  // JLect, entry ずな【砂】 (Kagoshima) "Region(s): Kyushu (Kagoshima) ずな【砂】 zuna Pronunciation: /zuna/ [zuna] Definition Noun Sand. Cognate with standard Japanese すな【砂】" https://www.jlect.com/entry/6202/zuna/; IPA: Source IPA /zuna/, u written ɯ per row convention (水 /midzɯ̥/)
     ar_tn: ["رمل", "rmal"],  // Derja Ninja Tunisian Arabic dictionary, entry sand "Sand — رْمَلْ rmal. The boy is playing in the sand. الطفل يلعب بالرمل" https://derja.ninja/search?search=sand&script=english; IPA: Fully vocalised source spelling رْمَلْ (sukun on r, fatha on m)
+    zh_db: ["沙子", "ʂa˦ tsɨ"],  // lexibank liusinitic Harbin 107_sand "Haerbin,107_sand,ʂa⁴⁴ tsɿ⁰,沙 子" https://github.com/lexibank/liusinitic; IPA: 44→˦; neutral 子 tsɨ as row 狮子
+    yo: ["iyanrìn", "ijãɾĩ̀"],  // en.wiktionary iyanrin (Yoruba) "iyanrìn /ī.jã̄.ɾĩ̀/ — sand" https://en.wiktionary.org/wiki/iyanrin; IPA: Wiktionary IPA, mid-tone marks dropped as the row does (irun iɾũ)
+    bar: ["Sånd", "sɔnd"],  // en.wiktionary Sånd (Bavarian) "Sånd /ˈsɔnd̥/ — sand" https://en.wiktionary.org/wiki/Sånd; IPA: Wiktionary IPA, devoicing diacritic dropped as row Hand hɔnd
+    mag: ["बालू", "baːluː"],  // IE-CoR Magahi SAND; en.wiktionary Magahi 𑂥𑂰𑂪𑂴 (bālū) "Magahi | sand | bālū | बालू" https://iecor.clld.org/; IPA: Regular Devanagari reading
+    mai: ["बालू", "baːluː"],  // IE-CoR Maithili SAND "Maithili | sand | bālū | बालू" https://iecor.clld.org/; IPA: Regular Devanagari reading
   }
 };

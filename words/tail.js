@@ -624,6 +624,10 @@ WORDS.tail = {
     ko_bus: "plain",
     ko_hg: "plain",
     ja_kg: "plain",
+    zh_db: "wei",
+    zh_jh: "wei",
+    afb: "dhayl",
+    azb: "kudruk",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1227,5 +1231,9 @@ WORDS.tail = {
     ko_bus: ["꼬래이", "k͈oɾɛi"],  // 우리말샘 (opendict.korean.go.kr), 꼬리「001」 지역어(방언) list, and its own entry 꼬래이 "꼬리 지역어(방언): … 꼬랑대기 (경남, 함경), 꼬랑대이 (경남, 전남, 평안, 함남), 꼬래이 (경남) …; 꼬래이 「명사」「방언」 ‘꼬리’의 방언(경남)" https://opendict.korean.go.kr/dictionary/view?sense_no=331682; IPA: Hangul read regularly, in the row's style (ㄲ = k͈, intervocalic ㄹ = ɾ, ㅐ = ɛ)
     ko_hg: ["꼬랑대이", "k͈oɾaŋdɛi"],  // 우리말샘, 꼬리「001」 지역어(방언) list "꼬랑대이 (경남, 전남, 평안, 함남) … 꼬래기 (함경), 꽁대기 (함경)" https://opendict.korean.go.kr/dictionary/view?sense_no=331682; IPA: Hangul read regularly in the row's style. Chose the form marked 함남 because the row stands at Hamhŭng, South Hamgyŏng
     ja_kg: ["尻尾", "ɕiːbo"],  // JLect, entry しいぼ【尻尾】, Kyushu (Kagoshima) "Kyushu (Kagoshima) しいぼ【尻尾】 shiibo Pronunciation: /siibo/ [ɕiːbo] — Noun (Animal) Tail" https://www.jlect.com/entry/5662/shiibo/; IPA: JLect IPA [ɕiːbo]
+    zh_db: ["尾巴", "uei˨˩˧ pa"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv "Haerbin 147_tail 尾巴 uei²¹³⁻²¹ pa⁰"; IPA: source tone digits to Chao letters; citation tone 213; neutral tone unmarked
+    zh_jh: ["尾巴", "uei˨˩˨ pa"],  // lexibank liusinitic Nanjing-147_tail-1 uei¹¹⁻²² pɑ⁰ "Nanjing 147_tail 尾巴 uei¹¹⁻²² pɑ⁰"; IPA: citation tone to Chao letters; neutral tone unmarked [verifier: Confirmed. The row writes Nanjing shang as ˨˩˨ even where sources give 11 (死 si˨˩˨, 水 suei˨˩˨, 鸟 niaɔ˨˩˨), and it writes a, not ɑ (沙 ʂa).]
+    afb: ["ذيل", "ðeːl"],  // en.wiktionary tail translation table "Gulf Arabic: {{t|afb|ذيل|m|tr=ḏēl}}" https://en.wiktionary.org/wiki/tail; IPA: romanization ḏēl → ðeːl (same as ar_gulf cell)
+    azb: ["قویروق", "ɡujˈruɣ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "quyruq — tail; IPA [ɡujˈruɣ]" https://en.wiktionary.org/wiki/quyruq; IPA: Wiktionary IPA
   }
 };

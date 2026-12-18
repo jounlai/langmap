@@ -665,6 +665,10 @@ WORDS.sky = {
     yue_nn: "tian",
     yue_gz: "tian",
     wuu_hz: "tian",
+    bar: "himil",
+    wo: "plain",
+    tn: "plain",
+    rw: "gudu",
   },
   family2: {
     hi: "akasa",
@@ -1303,5 +1307,9 @@ WORDS.sky = {
     yue_nn: ["天", "tʰin˥˥"],  // MCPDict 南寧 (南寧白話 單字音表) "南寧 天 tʰin 陰平 = 55"; IPA: Tone stated; Yue siblings use 天 for sky
     yue_gz: ["天", "tʰin˥˨"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 天 tʰin 陰平 = 52"; IPA: 陰平=52, same as the row's 妈 maː˥˨
     wuu_hz: ["天", "tʰiᴇ̃˧˧"],  // MCPDict 杭州 (《杭州话音档》) "杭州 天 tʰiᴇ̃ (陰平 33)"; IPA: 陰平=33, same as the row's 妈 mɑ˧˧; 水/火/黃 match the row
+    bar: ["Himme", "ˈhime"],  // en.wiktionary Himme (Bavarian), via kaikki.org "Himme /ˈhime/ — sky" https://en.wiktionary.org/wiki/Himme; IPA: Wiktionary IPA
+    wo: ["asamaan", "asamaːn"],  // fr.wiktionary asamaan (wolof) "'''asamaan''' # Le ciel." https://fr.wiktionary.org/wiki/asamaan; IPA: Regular Wolof spelling: a doubled vowel is long, as in the row (naan /naːn)
+    tn: ["legodimo", "leχodimo"],  // en.wiktionary legodimo (Tswana) "{{tn-noun|5}} # sky, heaven" https://en.wiktionary.org/wiki/legodimo; IPA: Regular Tswana spelling: g = χ, as in the row (go /χo, bosigo /bosiχo)
+    rw: ["ijuru", "iʒuɾu"],  // en.wiktionary ijuru (Rwanda-Rundi), via kaikki.org "ijuru — heavens, sky; heaven" https://en.wiktionary.org/wiki/ijuru; IPA: Regular Kinyarwanda spelling: j = ʒ, r = ɾ, as in the row (ijoro /iʒoɾo)
   }
 };

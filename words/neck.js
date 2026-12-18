@@ -644,6 +644,14 @@ WORDS.neck = {
     ko_bus: "mok",
     ja_kg: "kunpi",
     it_dan: "collum",
+    zh_wh: "keng",
+    zh_cq: "keng",
+    zh_tj: "plain",
+    bar: "halsaz",
+    pnb: "gardan",
+    mag: "plain",
+    mai: "gardan",
+    ts: "plain",
   },
   family2: {
     fax: "collum",
@@ -1267,5 +1275,13 @@ WORDS.neck = {
     ko_bus: ["모간지", "moɡandʑi"],  // 국립국어원 우리말샘 (opendict.korean.go.kr), 지역어 entry 모간지 "모간지 「001」 「명사」 「방언」 ‘목’의 방언(경상)." https://opendict.korean.go.kr/search/searchResult?query=모간지; IPA: Regular Korean spelling-to-sound reading in the style of the dialect rows (ko_jl 모가지 moɡadʑi; ko_bus voices medial stops, as in 파다 pʰada and 달걀 talɡjal)
     ja_kg: ["首っ", "kɯʔ"],  // JLect: Japonic Languages and Dialects Database (Z. Read), entry くっ【首】, Kyushu (Kagoshima) "Region(s): Kyushu (Kagoshima) くっ【首】 : kuq · ku' Pronunciation: /kuQ/ [kuʔ] Definition Noun Neck Etymology Cognate to standard Japanese くび【首】" https://www.jlect.com/entry/5416/kuq-ku'/; IPA: JLect gives [kuʔ]. The row writes u as ɯ (月 tsɯki). Surface 首っ is written like the row's 火っ çiʔ
     it_dan: ["collo", "ˈkɔllo"],  // Dante, Divina Commedia (Project Gutenberg #1012), Inferno VIII 43 and others "Lo collo poi con le braccia mi cinse; ... né mosse collo, né piegò sua costa; ... là dove ’l collo a le spalle s’annoda." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Tuscan/Italian collo has open ɔ and a geminate ll ([ˈkɔllo] in standard Italian dictionaries). Stress is marked as in the row (foco ˈfɔko, cavallo kaˈvallo)
+    zh_wh: ["颈子", "tɕin˦˨ tsɿ"],  // en.wiktionary dial-syn 脖子 + MCPDict 武漢 "dial-syn 脖子: Wuhan | 頸子, 頸框; MCPDict 武漢 頸 tɕin3 (上 = 42)" https://en.wiktionary.org/wiki/脖子; IPA: 上=42 as in row 水; neutral 子 untoned tsɿ as in row 金子 tɕin˥˥ tsɿ
+    zh_cq: ["颈子", "tɕin˦˨ tsɿ˦˨"],  // en.wiktionary dial-syn 脖子 + MCPDict 重慶 "dial-syn 脖子: Chongqing | 頸子, 頸項; MCPDict 重慶 頸 tɕin3" https://en.wiktionary.org/wiki/脖子; IPA: 上=42; the row tones 子 as ˦˨ (金子 tɕin˥ tsɿ˦˨, 房子 faŋ˨˩ tsɿ˦˨)
+    zh_tj: ["脖子", "po˦˥ tsɿ"],  // en.wiktionary dial-syn 脖子 + MCPDict 天津 "dial-syn 脖子: Tianjin | 脖子; MCPDict 天津 脖 po2 (陽平 45)" https://en.wiktionary.org/wiki/脖子; IPA: 阳平 ˦˥ as row 蓝 lan˦˥; neutral 子 untoned as row 房子 fɑŋ˦˥ tsɿ
+    bar: ["Hois", "hɔes"],  // en.wiktionary Hois (Bavarian) "Hois /ˈhɔes/ — neck" https://en.wiktionary.org/wiki/Hois; IPA: Wiktionary IPA; row writes oe diphthong (voi foe)
+    pnb: ["گردن", "ɡəɾdən"],  // en.wiktionary ਗਰਦਨ (Punjabi, sha=گَرْدَن) 'neck' "ਗਰਦਨ (Shahmukhi گَرْدَن) /ɡəɾ.d̪ən/ — neck" https://en.wiktionary.org/wiki/گردن; IPA: Wiktionary IPA, syllable dots and dental mark dropped as row [verifier: Word confirmed; the row writes ر as ɾ (گرم ɡəɾəm, مارنا maːɾnaː), and the quoted Wiktionary IPA is ɡəɾ.d̪ən]
+    mag: ["घेची", "ɡʱẽːtʃiː"],  // IE-CoR Magahi NECK ghechī घेची, phon_form ɡʰẽci "Magahi | neck | ghechī | घेची" https://iecor.clld.org/; IPA: Regular Devanagari reading (row घोड़ा ɡʱoːɽaː, चार tʃaːr) [verifier: Word confirmed, but IE-CoR's phonetic form has a nasalised vowel (ɡʰẽci) that the drafted IPA left out]
+    mai: ["गर्दन", "ɡərdən"],  // IE-CoR Maithili NECK "Maithili | neck | gardan | गर्दन" https://iecor.clld.org/; IPA: Regular Devanagari reading
+    ts: ["nkolo", "ŋkolo"],  // en.wiktionary nkolo (Tsonga) "nkolo (class 9/10, pl. tinkolo) — neck" https://en.wiktionary.org/wiki/nkolo; IPA: Velar nasal before k as row xinkwa ʃiŋkwa
   }
 };

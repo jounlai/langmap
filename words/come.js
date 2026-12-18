@@ -635,6 +635,9 @@ WORDS.come = {
     gan_ja: "lay",
     hsn_yz: "lay",
     wuu_wz: "lay",
+    ln: "plain",
+    tn: "plain",
+    ts: "jija",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1244,5 +1247,8 @@ WORDS.come = {
     gan_ja: ["来", "lɔi˩˩"],  // MCPDict 吉安市区 table "来 lɔi2" https://github.com/osfans/MCPDict; IPA: Tone 2 written ˩˩ as the row's 茶 tsʰa˩˩ (四 sɿ2 = row sɿ˩˩)
     hsn_yz: ["来", "læ˩˩˨"],  // MCPDict 永州冷水灘官話 (《湖南永州话研究》) "來 来 lai2" https://github.com/osfans/MCPDict; IPA: Tone 2 yangping written ˩˩˨ as the row's 人 ʑĩ˩˩˨ [verifier: The drafted lai comes from the 零陵 table, where 陽平 is 33. The row actually follows the 冷水灘 table: 人 ʑĩ2 = 陽平 112 (row ʑĩ˩˩˨), 四 sɿ5 = 24 (row sɿ˨˦), 爱 ŋæ. That t]
     wuu_wz: ["来", "lei˧˩"],  // MCPDict 温州方言同音字表2.0 "1165 來 来 lei l ei 阳平 走～：回來" https://github.com/osfans/MCPDict; IPA: Yangping written ˧˩ as the row's 头 dɤu˧˩
+    ln: ["koya", "koja"],  // en.wiktionary ya (Lingala), via kaikki.org: '-ya (infinitive koya) to come', borrowed from Kongo ya "-ya (verb) — to come" https://en.wiktionary.org/wiki/-ya; IPA: Infinitive ko- + stem, as in the row's verbs (kolía, kolala); y = j as in the row (esanga ya → ja) [verifier: The en.wiktionary page -ya has no Lingala section. The entry is on the page 'ya' (ln-verb, infinitive koya, 'to come'). Surface and IPA are fine, so only the so]
+    tn: ["go tla", "χo tɬa"],  // en.wiktionary tla (Tswana) "==Tswana== Verb # to come" https://en.wiktionary.org/wiki/tla; IPA: Row's infinitive go + stem (go ja /χo dʒa); tl = tɬ as in the row's go utlwa /χo utɬwa
+    ts: ["ku ta", "ku ta"],  // en.wiktionary ta (Tsonga) "From Proto-Bantu *-jìja. Verb # to come" https://en.wiktionary.org/wiki/ta; IPA: Row's infinitive ku + stem (ku fa /ku fa); regular spelling
   }
 };

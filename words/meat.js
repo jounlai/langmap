@@ -707,6 +707,7 @@ WORDS.meat = {
     gan_yc: "rou",
     gan_fz: "rou",
     nan_pn: "rou",
+    mag: "mems",
   },
   family2: {
     tl: "caro",
@@ -1394,5 +1395,6 @@ WORDS.meat = {
     gan_yc: ["肉", "ȵiuʔ˦"],  // MCPDict 汉字音典, 宜春话字表 (Yichun) "韵母 iuʔ: tsʰ 袖, ȵ 肉, 零 浴 ; 【5】4" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/宜春话字表.tsv; IPA: Initial ȵ plus final iuʔ, a checked syllable, so tone 【5】 = 4. The row writes entering-tone syllables with ˦ (日 ȵiʔ˦).
     gan_fz: ["肉", "ȵiuʔ˥"],  // MCPDict 汉字音典, 临川音系 (罗常培 1958, Linchuan/Fuzhou) "ȵiuʔ 7 玉狱 8 肉- (凡白话音字，后标记“-”)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/临川音系.tsv; IPA: Colloquial ȵiuʔ, tone 8 阳入. The row writes 阳入 as ˥ (日 ȵit˥, 石 saʔ˥, 白 pʰaʔ˥).
     nan_pn: ["肉", "baʔ˧"],  // MCPDict 汉字音典, 馬來西亞檳城閩南話字表 (Penang Hokkien) "*aʔ … p [7]百 … b [7]肉*{肉}" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/馬來西亞檳城閩南話字表.tsv; IPA: baʔ, tone [7] 阴入 (肉 is a semantic reading, marked *). The row writes 阴入 as ˧ (雪 seʔ˧, 海䖳 tʰeʔ˧).
+    mag: ["मांस", "mãːs"],  // en.wiktionary Magahi 𑂧𑂰𑂁𑂮 (Devanagari मांस) "𑂧𑂰𑂁𑂮 (māns), Devanagari मांस: meat, flesh. From Sanskrit मांस (māṃsa)" https://en.wiktionary.org/wiki/𑂧𑂰𑂁𑂮; IPA: Wiktionary romanization māns; ā = aː as row (पानी /paːni/) [verifier: Entry confirmed (meat, flesh; Devanagari मांस), but the page gives no IPA and no manual romanization. The anusvara before s marks a nasal vowel, as in the row's]
   }
 };

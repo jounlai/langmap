@@ -474,6 +474,9 @@ WORDS.hot = {
     wuu_jx: "re",
     yue_gz: "re",
     yue_zs: "re",
+    rn: "plain",
+    bar: "haitaz",
+    syl: "garmah",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -915,5 +918,8 @@ WORDS.hot = {
     wuu_jx: ["热", "ȵieʔ˥"],  // MCPDict 嘉興 "MCPDict 嘉興: 熱 ȵieʔ˥-˥˩˨" https://mcpdict.sourceforge.io/; IPA: citation tone kept, sandhi part dropped as in the row (雪 ɕieʔ˥ from MCPDict ɕieʔ˥-˥˩˨)
     yue_gz: ["热", "ȵɪt̚˨˨"],  // MCPDict 化州 "MCPDict 化州: 熱 ȵɪt̚˨˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table (row writes t̚, cf. 食 sɪk̚˨˨)
     yue_zs: ["熱", "ŋit˧"],  // MCPDict 中山 "MCPDict 中山: 熱 ŋit˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading; matches row's own 熱頭 ŋit˧ tʰɐu˥˩
+    rn: ["gushuha", "ɡuʃuːha"],  // matana.de Kirundi–English dictionary "hot ▶ (to be) gushūha ...; gu shūha (-shūshe) v ▶ to be hot" https://www.matana.de/index1.php?deep&q=hot; IPA: Dictionary macron ū = long vowel; sh = ʃ; infinitive gu-
+    bar: ["hoaß", "hoɐs"],  // en.wiktionary 'hoaß' (Bavarian), via kaikki.org Bavarian extract "Bavarian hoaß, adj: hot (having a high temperature); IPA /ˈhoɐ̯s/ (Central/East variant /ˈhaːs/)" https://en.wiktionary.org/wiki/hoaß; IPA: Wiktionary IPA; row drops stress and non-syllabic marks (kloa /ɡlɔɐ/, Muada /muɐdɐ/)
+    syl: ["গরম", "ɡɔɾɔm"],  // en.wiktionary Sylheti ꠉꠞꠝ + hot translations, via kaikki.org Sylheti extract "Sylheti ꠉꠞꠝ, adj: hot; IPA /ɡɔɾɔm/" https://en.wiktionary.org/wiki/ꠉꠞꠝ; IPA: Wiktionary IPA; ꠉꠞꠝ = Bengali-script গরম letter for letter
   }
 };

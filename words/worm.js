@@ -511,6 +511,9 @@ WORDS.worm = {
     ko_yb: "plain",
     ko_jl: "plain",
     ko_bus: "plain",
+    zh_xa: "plain",
+    rn: "plain",
+    ar_jo: "dud",
   },
   family2: {
     pt_br: "wrmis",
@@ -992,5 +995,8 @@ WORDS.worm = {
     ko_yb: ["지렝이", "tɕiɾeŋi"],  // 우리말샘 (NIKL), 지렁이 — 지역어(방언) section "지렝이(경기, 경상, 충청, 중국 길림성)" https://opendict.korean.go.kr/dictionary/view?sense_no=278954; IPA: Regular Korean hangul reading as in this row (오마니 /omani/)
     ko_jl: ["거시", "kəɕi"],  // 우리말샘 (NIKL), 지렁이 — 지역어(방언) section "거시(전라); also 거시랑(전라, 충남, 중국 길림성), 꺼시랑이(전남)" https://opendict.korean.go.kr/dictionary/view?sense_no=278954; IPA: Regular Korean hangul reading; this row writes ㅓ as ə (어매 /əmɛ/); ㅅ before i = ɕ
     ko_bus: ["거생이", "kʌsɛŋi"],  // 우리말샘 (NIKL), 지렁이 — 지역어(방언) section "거생이(경상); also 거세이(경상), 꺼갱이(경상, 전북)" https://opendict.korean.go.kr/dictionary/view?sense_no=278954; IPA: Regular Korean hangul reading as in this row (엄마 /ʌmma/: ㅓ = ʌ); ㅐ = ɛ
+    zh_xa: ["虫", "pfʰəŋ˨˦"],  // lexibank liusinitic (Liu et al. 2007), Xi'an, concept 'worm' "XiAn | worm | pfʰəŋ²⁴ | 蟲 (Liu2007)" https://github.com/lexibank/liusinitic; IPA: Source IPA, tone 24 written as tone letters
+    rn: ["umusiba", "umusiba"],  // matana.de Kirundi–English dictionary "earthworm ▶ umusiba; umu siba (imi-) class 2 ▶ earthworm" https://www.matana.de/index1.php?deep&q=earthworm; IPA: Dictionary gives no long vowel; plain Kirundi letters read as written
+    ar_jo: ["دود", "duːd"],  // en.wiktionary 'دود' (South Levantine Arabic), via kaikki.org extract "South Levantine Arabic دود /duːd/: worms" https://en.wiktionary.org/wiki/دود; IPA: Wiktionary IPA
   }
 };

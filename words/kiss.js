@@ -648,6 +648,7 @@ WORDS.kiss = {
     ket: "plain",
     car: "plain",
     crk: "plain",
+    zh_xa: "mouth",
   },
 
   routes: {
@@ -668,6 +669,7 @@ WORDS.kiss = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        zh_xa: "plain",
         crk: "plain",
         car: "plain",
         ket: "plain",
@@ -1815,5 +1817,6 @@ WORDS.kiss = {
     ket: ["усьбереӈ", "usʲbɛɾʲɛŋ"],  // English Wiktionary 'усьбереӈ' (Werner 2002 vol.2 p.363; Kotorova 2015 p.415) "усьбереӈ ~ усьн (action nominal) — kissing, the act of kissing. IPA /⁵usbedeŋ/" IPA: Wiktionary phonemic IPA with tone number dropped (row has no tones) [verifier: Confirmed: action nominal 'kissing'; the row uses the same form for verbs (усень 'sleep'). The phonemic /usbedeŋ/ does not fit the row's phonetic style (е is wr]
     car: ["posima", "posima"],  // WOLD, Kali'na vocabulary, meaning 'to kiss' "to kiss: posima (borrowed)" https://wold.clld.org/vocabulary/37; IPA: WOLD segments p o s i m a
     crk: ["ᐅᒉᒣᐤ", "otʃeːmeːw"],  // itwêwina Plains Cree dictionary (CW, AECD, MD) "ocêmêw ᐅᒉᒣᐤ VTA-1 — s/he kisses s.o.; MD: He kisses another" https://itwewina.altlab.app/search?q=ocêmêw; IPA: regular SRO reading (c=/tʃ/, ê=/eː/)
+    zh_xa: ["亲嘴", "tɕʰiẽ˨˩ tsuei˥˧"],  // lexibank beidasinitic XiAn 687_kiss + en.wiktionary dial-syn 親嘴 "XiAn,687_kiss,tɕʰiẽ²¹tsuei⁵³,親 咀; dial-syn Xi'an | 親嘴兒" https://github.com/lexibank/beidasinitic; IPA: Beida tones 21 → ˨˩, 53 → ˥˧; row 嘴 tsuei˥˧, 心 ɕiẽ˨˩
   },
 };

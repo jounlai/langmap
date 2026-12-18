@@ -668,6 +668,10 @@ WORDS.hair = {
     ko_jl: "plain",
     ja_aom: "plain",
     ar_tn: "sar",
+    afb: "sar",
+    azb: "sac",
+    syl: "plain",
+    mag: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1320,5 +1324,9 @@ WORDS.hair = {
     ko_jl: ["머리크락", "məɾikʰɯɾak̚"],  // 우리말샘, 지역어(방언) entry 머리-크락 "머리-크락 「001」 「명사」 「방언」 ‘머리카락’의 방언(전라)." https://opendict.korean.go.kr/search/searchResult?query=머리크락; IPA: Regular hangul reading; row ko_jl ㅓ=ə (머리 /məɾi/), ㅡ=ɯ, final ㄱ=k̚
     ja_aom: ["じゃんぼ", "dʑambo"],  // JLect, entry じゃんぼ (Aomori: Tsugaru) "Region(s): North (Aomori: Tsugaru) じゃんぼ : janbo Definition Noun Hair (on the head) 意味： かみのけ【髪の毛】" https://www.jlect.com/entry/2392/janbo/; IPA: Regular kana reading (じゃ=dʑa, ん before b = m); source gives romanization janbo only
     ar_tn: ["شعر", "ʃʕar"],  // Derja Ninja Tunisian Arabic dictionary, entry hair "hair — شْعَرْ ch3ar. When he became bald, his hair fell out. كيف ولّى أصلع طاحلو شعرو" https://derja.ninja/search?search=hair&script=english; IPA: Fully vocalised source spelling شْعَرْ (ch3ar); same shape as Moroccan sibling ar_ma شعر /ʃʕar/
+    afb: ["شعر", "ʃaʕar"],  // en.wiktionary hair translation table "Gulf Arabic: شعر m tr=šaʕar (collective), شعرة šaʕra (singulative)" https://en.wiktionary.org/wiki/hair; IPA: romanization šaʕar, read as the ar_gulf row's شعر /ʃaʕar/
+    azb: ["ساچ", "sɑtʃ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "saç — hair; IPA [sɑt͡ʃ]" https://en.wiktionary.org/wiki/saç; IPA: Wiktionary IPA
+    syl: ["চুল", "sul"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠌꠥꠟ sul — hair (from Sanskrit cūḍā)" https://en.wiktionary.org/wiki/ꠌꠥꠟ; IPA: romanization sul; row reads চ as s (চউখ sɔuk)
+    mag: ["चुल", "tʃul"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari; hair translations 'Magahi: 𑂒𑂳𑂪 cul, 𑂍𑂵𑂬 kes' "𑂒𑂳𑂪 cul — hair" https://en.wiktionary.org/wiki/𑂒𑂳𑂪; IPA: romanization cul; c = tʃ as row मछरी mətʃʰəriː
   }
 };

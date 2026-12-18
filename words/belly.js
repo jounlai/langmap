@@ -647,6 +647,8 @@ WORDS.belly = {
     pal: "askamb",
     emy: "plain",
     yue_gz: "du",
+    zh_jh: "du",
+    bal: "plain",
   },
   family2: {
     es: "plain",
@@ -1281,5 +1283,7 @@ WORDS.belly = {
     pal: ["𐭠𐭱𐭪𐭬𐭡", "aʃkamb"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org full text "aškamb [KLSE < A krsʾ; ʾškmb | M *škmb, N šikam] belly, womb. (English index: belly aškamb(ag), aškom(b))" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription; phonetic spelling ʾškmb in the row's letters (Book Pahlavi also uses the logogram KLSE, as the row's nān note handles LḤMʾ).
     emy: ["tan", "tan"],  // Erik Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "chest, belly, stomage » TAN-na > tan 'chest; belly, stomage'; English index: 'belly tan'" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transliteration; plain Latin-letter row. Note: the word also means 'chest/in the middle of'. A verifier may prefer to leave it out.
     yue_gz: ["肚", "tʰu̯ɔw˨˩˦"],  // MCPDict 化州 "MCPDict 化州: 肚 tʰu̯ɔw˨˩˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; single 肚 as in yue/yue_zs
+    zh_jh: ["肚子", "tu˦˦ tsɿ"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanjing) "Nanjing 26_belly 肚子 tu⁴⁴ tsɿ⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked
+    bal: ["لاپ", "laːp"],  // en.wiktionary لاپ (Baluchi); belly translations 'Baluchi: لاپ tr=láp' "لاپ láp — belly; abdomen; tummy; stomach" https://en.wiktionary.org/wiki/لاپ; IPA: romanization láp (á = long a)
   }
 };

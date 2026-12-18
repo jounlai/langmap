@@ -811,6 +811,7 @@ WORDS.monkey = {
     pam: "plain",
     wuu_wz: "hou",
     ja_kg: "plain",
+    azb: "maymun",
   },
   family2: {
     ln: "nkima",
@@ -1580,5 +1581,6 @@ WORDS.monkey = {
     pam: ["bakulo", "bəˈkulo"],  // English Wiktionary, entry bakulo (Kapampangan) "bakulo /bəˈkulo/ [bəˈxuː.loː] — small monkey or ape" https://kaikki.org/dictionary/Kapampangan/; IPA: Wiktionary pronunciation /bəˈkulo/. Surface must be bakulo, as the source spells it. Reviewer: correct surface to 'bakulo' [verifier: The entry glosses it 'small monkey or ape' and gives /bəˈkulo/ [bəˈxuː.loː]. The draft spelled the surface bakulu, but the source spells it bakulo.]
     wuu_wz: ["猴头", "ɦau˧˩ dɤu˧˩"],  // lexibank beidasinitic Wenzhou 68_monkey "Wenzhou,68_monkey,ɦau³¹diu³¹,猴 頭" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Yangping 31 is written ˧˩ in the row. 头 is the row's own dɤu˧˩ (Liu also gives Wenzhou 头 dɤu³⁴¹). 猴 is ɦau as in beida
     ja_kg: ["よも", "jomo"],  // JLect, entry よも, Kyushu (Kagoshima) "Region(s): Kyushu (Kagoshima) よも : yomo Pronunciation: /jomo/ [jomo] Definition Noun Monkey Notes Variants: よも yomo よもさる yomosaru よもざる yomozaru よもさい yomosai ... 意味： さる【猿】" https://www.jlect.com/entry/6109/yomo/; IPA: JLect IPA [jomo]
+    azb: ["مئیمۇن", "mejˈmun"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "meymun — monkey" https://en.wiktionary.org/wiki/meymun; IPA: regular Azerbaijani reading with final stress (row: یاراسا jɑrɑˈsɑ)
   },
 };

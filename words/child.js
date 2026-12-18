@@ -676,6 +676,10 @@ WORDS.child = {
     ko_jl: "plain",
     ja_kg: "plain",
     ja_aom: "plain",
+    zh_jh: "hai",
+    ar_jo: "plain",
+    skr: "plain",
+    syl: "plain",
   },
   family2: {
     krc: "bala",
@@ -1331,5 +1335,9 @@ WORDS.child = {
     ko_jl: ["아그", "aɡɯ"],  // 국립국어원 우리말샘, 지역어 entry 아그 "아그 「001」 「명사」 「방언」 ‘아이’의 방언(전남)." https://opendict.korean.go.kr/search/searchResult?query=아그; IPA: Regular reading with intervocalic voicing, as in the row (모가지 moɡadʑi; ㅡ as ɯ, 흙 hɯk̚)
     ja_kg: ["こどん", "kodoɴ"],  // JLect, entry こどん【子ども・子供・小供】, Kyushu (Kagoshima, Nagasaki: Saikai) "Region(s): Kyushu (Kagoshima, Nagasaki: Saikai) こどん【子ども・子供・小供】 : kodon Pronunciation: /kodoN/ Definition Noun Child; (plural) children" https://www.jlect.com/entry/3849/kodon/; IPA: JLect gives /kodoN/. Moraic N is written ɴ as in the row (お日さん ohisaɴ)
     ja_aom: ["わらし", "waɾaɕi"],  // JLect, entry わらし【童・童衆】, North (Aomori, Hokkaido) "Region(s): North (Aomori, Hokkaido) わらし【童・童衆】 : warashi Definition Noun Child; children Notes Plural form: わらしゃんど warashando or わらはんど warahando "children"" https://www.jlect.com/entry/1347/warashi/; IPA: Regular kana reading in row notation (ɾ, ɕ as in らいさま ɾaisama and 石 iɕi). There is no consonant here that Aomori would voice
+    zh_jh: ["孩子", "xɛ˩˧ tsɿ"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanjing) "Nanjing 44_child 孩子 xɛ¹³⁻²¹ tsɿ⁰ (娃儿 flagged !i)"; IPA: citation tone to Chao letters
+    ar_jo: ["ولد", "walad"],  // en.wiktionary ولد, South Levantine Arabic "ولد walad /wa.lad/ — boy, kid, child; plural ولاد ulād" https://en.wiktionary.org/wiki/ولد; IPA: Wiktionary IPA
+    skr: ["ٻال", "ɓaːl"],  // en.wiktionary child translations "Saraiki: {{tt+|skr|ٻال}}" https://en.wiktionary.org/wiki/child; IPA: regular Saraiki orthography: ٻ = implosive ɓ (row writes ݙ as ɗ)
+    syl: ["হরুতা", "hɔɾuta"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script; child translations 'Sylheti: ꠛꠣꠁꠌ꠆ꠌꠣ, ꠢꠥꠞꠥꠔꠣ' "ꠢꠞꠥꠔꠣ horuta /ɦɔɾut̪a/ — baby, infant; child" https://en.wiktionary.org/wiki/ꠢꠞꠥꠔꠣ; IPA: Wiktionary IPA in row style (h; plain t as মাতা mata)
   }
 };

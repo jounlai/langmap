@@ -587,6 +587,10 @@ WORDS.dry = {
     wuu_jh: "gan",
     yue_nn: "gan",
     zh_yuan: "gan",
+    so: "plain",
+    za: "plain",
+    mag: "suskas",
+    mai: "suskas",
   },
   family2: {
     it: "plain",
@@ -1142,5 +1146,9 @@ WORDS.dry = {
     wuu_jh: ["干", "kɤ˧˧˦"],  // MCPDict 汉字音典, 金华 table (Jinhua, 2026-9-27) "k ɤ [1] 乾 1～淨 ; s ɑ [1] 山 1" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/金华2026-9-27.tsv; IPA: Colloquial layer 1 kɤ, tone [1], the same layer and tone as 山 sɑ, which the row writes sɑ˧˧˦.
     yue_nn: ["干", "kɔn˥˥"],  // MCPDict 汉字音典, 南寧白話單字讀音表 (Nanning Baihua) "3892 乾 干 kɔn55 gon1 乾燥，乾淨" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/南寧白話單字讀音表(總表).tsv; IPA: Table IPA kɔn55. The row writes 55 as ˥˥ and matches this table elsewhere (路 lu22 = row lu˨˨; 山 ʃan55 = row ʃan˥˥).
     zh_yuan: ["乾", "kan"],  // MCPDict 汉字音典, 中原音韻 table (Zhou Deqing 1324; column 2 is the reconstruction this row uses) "乾 kan1/kan1/kan1/kan1/kan1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2 of the reconstruction, the one the row uses (水 ʂui3 → row ʂui; 火 xuɔ3 → row xuɔ). The row drops the tone number.
+    so: ["qalalan", "qalalan"],  // en.wiktionary qalalan (Somali) "qalalan (adjective) — dry" https://en.wiktionary.org/wiki/qalalan; IPA: Regular Somali orthography as row (qabow /qabow/)
+    za: ["hawq", "haɯ˧˥"],  // en.wiktionary hawq (Zhuang) "hawq /haɯ˧˥/ (adjective) — dry" https://en.wiktionary.org/wiki/hawq; IPA: Wiktionary IPA; row keeps Sawcuengh Latin in some cells (full rim ɣim˨˦)
+    mag: ["सुखल", "sukʰəl"],  // IE-CoR Magahi DRY "Magahi | dry | sukhal | सुखल" https://iecor.clld.org/; IPA: Regular Devanagari reading (row कुहासा kuɦaːsaː)
+    mai: ["सुखल", "sukʰəl"],  // IE-CoR Maithili DRY "Maithili | dry | sukhal | सुखल" https://iecor.clld.org/; IPA: Regular Devanagari reading (row सुतब sutəb)
   }
 };

@@ -596,6 +596,12 @@ WORDS.breast = {
     es_sv: "plain",
     es_ni: "plain",
     es_bo: "plain",
+    afb: "plain",
+    acw: "plain",
+    azb: "plain",
+    pnb: "plain",
+    bal: "plain",
+    so: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1166,5 +1172,11 @@ WORDS.breast = {
     es_sv: ["chiche", "ˈtʃitʃe"],  // Diccionario de americanismos (ASALE), chiche "I. 1. f. Gu, Ho, ES, Ni … Pecho, mama de la mujer." https://www.asale.org/damer/chiche; IPA: Regular Spanish orthography
     es_ni: ["chiche", "ˈtʃitʃe"],  // Diccionario de americanismos (ASALE), chiche "I. 1. f. Gu, Ho, ES, Ni … Pecho, mama de la mujer." https://www.asale.org/damer/chiche; IPA: Regular Spanish orthography
     es_bo: ["chiche", "ˈtʃitʃe"],  // Diccionario de americanismos (ASALE), chiche "I. 1. … m. Bo, Ar:NO, pop … Pecho, mama de la mujer. … 3. m. Bo, Ar:NO. Pezón femenino. pop." https://www.asale.org/damer/chiche; IPA: Regular Spanish orthography. Note: popular register; the es parent and es_gt use seno
+    afb: ["ديد", "deːd"],  // en.wiktionary ديد (Gulf Arabic, afb); breast translation table 'Gulf Arabic: ديد m tr=dēd' "ديد dēd /deːd/ noun: breast (from Hindi/Urdu dūdh)" https://en.wiktionary.org/wiki/ديد; IPA: Wiktionary IPA /deːd/
+    acw: ["ديس", "deːs"],  // en.wiktionary ديس (Hijazi Arabic); breast (milk-producing organ) translations 'Hijazi Arabic: صَدِر ṣadir, ديس dēs' "ديس dēs /deːs/ noun: breast, boob" https://en.wiktionary.org/wiki/ديس; IPA: Wiktionary IPA /deːs/
+    azb: ["ممه", "mæˈmæ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "məmə IPA [mæˈmæ] — breast (milk-producing organ); nipple" https://en.wiktionary.org/wiki/məmə; IPA: Wiktionary IPA
+    pnb: ["ممّا", "məmːaː"],  // en.wiktionary ਮੰਮਾ (Punjabi), Shahmukhi ممّا "ਮੰਮਾ / ممّا — breast; IPA /məmːaː/" https://en.wiktionary.org/wiki/ਮੰਮਾ; IPA: Wiktionary IPA
+    bal: ["گور", "ɡwər"],  // en.wiktionary گور (Baluchi), etymology 2 "گور gwar /ɡwəɾ/ — breast (from Proto-Indo-Iranian *HúrHas)" https://en.wiktionary.org/wiki/گور; IPA: Wiktionary IPA, ɾ as r per row
+    so: ["naas", "naːs"],  // en.wiktionary breast translations, 'milk-producing organ' table "Somali: laab, naas" https://en.wiktionary.org/wiki/breast; IPA: regular Somali orthography (aa = aː)
   }
 };

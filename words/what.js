@@ -676,6 +676,11 @@ WORDS.what = {
     ko_em: "plain",
     vi_mid: "ci",
     el_kath: "kwid",
+    zh_tj: "plain",
+    gan: "shenme",
+    zh_xa: "sha",
+    pnb: "kwid",
+    syl: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1317,5 +1322,10 @@ WORDS.what = {
     ko_em: ["므섯", "mɯsət"],  // 우리말어휘역사사전, entry 무엇 "그 釣ᄒᆞᄂᆞᆫ 거시 므섯고. ≪1613 시경언해 1:22ㄱ≫; 夫人이 이 사ᄅᆞᆷ이 아니오 이 므섯고. ≪1721 오륜전비언해 4:20ㄱ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=6069&searchWord=%eb%ac%b4%ec%97%87; IPA: Row style: ㅡ = ɯ (믈 mɯl), ㅓ = ə (별 pjəl), final consonant without release mark (짗 tɕit)
     vi_mid: ["gì", "ʝi˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "GÌ, ĐỒ GÌ, SỰ GÌ ĐỀU GÌ : Cái gì ? Ăn một miếng đồ gì : Anh hãy ăn một cái gì." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: gi = ʝ (gió ʝɔ˧˥), huyền tone ˨˩
     el_kath: ["τί", "ti"],  // en.wiktionary τί (Ancient Greek) / τι (Greek) "Ancient Greek τί: inflection of τῐ́ς (n nom/acc s); Greek: {{el-poly of|τι|alt=τι;|t=what?}}" https://en.wiktionary.org/wiki/τί; IPA: Modern reading of the spelling (τ = t, ι = i), the row's rule
+    zh_tj: ["嘛", "mɑ˥˧"],  // en.wiktionary dial-syn 什麼 + MCPDict 天津 (《天津话音档》) "dial-syn 什麼: Jilu Mandarin | Tianjin | 嗎; MCPDict 天津 嘛 mɑ5 {疑问词}" https://en.wiktionary.org/wiki/什麼; IPA: 去声=53, written ˥˧ in the row (大 tɑ˥˧); MCPDict ɑ kept as in row 大 tɑ
+    gan: ["什哩", "ɕit˥ li˨˩"],  // lexibank liusinitic Nanchang 116_what + en.wiktionary dial-syn 什麼 "Nanchang,116_what,ɕit⁵ li²¹,什 哩; dial-syn: Gan | Nanchang | 什哩" https://en.wiktionary.org/wiki/什麼; IPA: Liu tones 5 → ˥, 21 → ˨˩ (row 大 tʰai˨˩)
+    zh_xa: ["啥", "sa˥˥"],  // lexibank liusinitic XiAn 116_what; beidasinitic XiAn 831_what; MCPDict 西安 "XiAn,116_what,sɑ⁴⁴,啥; MCPDict 西安 啥 sa5" https://github.com/lexibank/liusinitic; IPA: 去声 44 written ˥˥ in row (大 ta˥˥); row writes a (沙子 sa˨˩)
+    pnb: ["کیہہ", "kíː"],  // en.wiktionary کیہہ (Punjabi): kī́ /kiː˥/ 'what' "کیہہ /kiː˥/ — what" https://en.wiktionary.org/wiki/کیہہ; IPA: Wiktionary IPA; the row writes no tone marks (کَون kɔːɳ) [verifier: Word confirmed, but the row does mark Punjabi high tone with an acute (مینہہ mĩ́ː, چڑھدا tʃə́ɽdaː), so /kiː˥/ is kíː, not plain kiː]
+    syl: ["কিতা", "kita"],  // en.wiktionary ꠇꠤꠔꠣ (Sylheti) "ꠇꠤꠔꠣ (kita) /kit̪a/ — what?" https://en.wiktionary.org/wiki/ꠇꠤꠔꠣ; IPA: Wiktionary IPA; written in Bengali script as the row (পানি), dental mark dropped as row
   }
 };

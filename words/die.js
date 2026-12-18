@@ -632,6 +632,7 @@ WORDS.die = {
     ar_ps: "mawut",
     ar_jo: "mawut",
     xct_litpr: "sij",
+    wo: "dawjan",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1236,5 +1237,6 @@ WORDS.die = {
     ar_ps: ["يموت", "jmuːt"],  // English Wiktionary, مات — South Levantine Arabic "{{ajp-IPA|māt<p:mæːt>}} {{ajp-verb|I|tr=māt|pres=بموت|prestr=bimūt}} # to die" https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AA#South_Levantine_Arabic; IPA: The source gives the present bimūt. Converted to the row's bare y-imperfect: jimuːt, with stress on the long syllable. [verifier: The source confirms māt [mæːt], present bimūt, 'to die'. The row writes hollow verbs with no vowel after y- (يشوف jʃuːf, يطير jtˤiːr), so the IPA should be jmuː]
     ar_jo: ["مات", "maːt"],  // English Wiktionary, مات — South Levantine Arabic section (Jordanian belongs to South Levantine) "{{ajp-IPA|māt<p:mæːt>}} ... # to die" https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AA#South_Levantine_Arabic; IPA: The source gives the transliteration māt [mæːt]. The row cites verbs in the perfect, written phonemically (أكل ˈʔakal, غسل ˈɣasal), so: maːt.
     xct_litpr: ["འཆི", "tɕʰi"],  // English Wiktionary, འཆི (Tibetan): to die; conjugation འཆི/འཆི/ཤི/ཤི "འཆི — Verb: (intransitive) to die ... {{bo-conj|འཆི|འཆི|ཤི|ཤི}}" https://en.wiktionary.org/wiki/%E0%BD%A0%E0%BD%86%E0%BD%B2; IPA: Prefix འ is silent and ཆ = tɕʰ, as in the row's ཆུ tɕʰu. Bare verb stem without -བ, as the row writes its verbs (བཟའ sa, འཐུང tʰuŋ).
+    wo: ["dee", "deː"],  // fr.wiktionary dee (wolof) "'''dee''' {{pron||wo}} # Mourir." https://fr.wiktionary.org/wiki/dee; IPA: Regular Wolof spelling (ee = eː), as in earlier rows from the same source (reen /reːn)
   }
 };

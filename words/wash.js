@@ -497,6 +497,13 @@ WORDS.wash = {
     egy: "plain",
     ar_ps: "ghasala",
     ja_chu: "arapa",
+    zh_wh: "xi",
+    zh_cq: "xi",
+    zh_tj: "xi",
+    zh_lz: "xi",
+    zh_zz: "xi",
+    rn: "joga",
+    mag: "dhauvati",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -962,5 +969,12 @@ WORDS.wash = {
     egy: ["𓇋𓂝", "iaːi"],  // Wiktionary 'jꜥj' (Egyptian), refs TLA 21550, Wb I 39.2–17, Faulkner CDME p.10, Allen 2010 p.190 "jꜥj 𓇋𓂝 — transitive verb 'wash' (the body, limbs, clothes; to wash one's hand before a meal); Egyptological pronunciation 'iai'" https://en.wiktionary.org/wiki/jꜥj; IPA: Egyptological conventional pronunciation 'iai' stated by source (row style has no length on this convention) [verifier: The meaning 'to wash (the body, limbs, clothes…)' is confirmed, and the page shows the head form as 𓇋𓂝. The page gives the Egyptological pronunciation as /iɑːi/]
     ar_ps: ["يغسل", "ˈjiɣsil"],  // English Wiktionary, غسل — South Levantine Arabic section "{{ajp-IPA|ḡasal<p:ˈɣa.sal>}} {{ajp-verb|I|tr=ḡasal|pres=بغسل|prestr=biḡsil}} # to wash (things)" https://en.wiktionary.org/wiki/%D8%BA%D8%B3%D9%84#South_Levantine_Arabic; IPA: The source gives the present biḡsil. The row cites verbs in the bare y-imperfect with initial stress (ياكل ˈjaːkol, يشرب ˈjiʃrab), so b- becomes y-: jiɣsil.
     ja_chu: ["洗ふ", "aɾaɸu"],  // 精選版 日本国語大辞典 (via kotobank), あらう【洗】 "あら・う あらふ【洗】〘他動詞 ワ行五（ハ四）〙水などでよごれを落とす。… 太平記(14C後)一三「憂世の耳を可レ洗(アラフべき)便りに成ぬと」" https://kotobank.jp/word/%E6%B4%97%E3%81%86; IPA: Historical kana あらふ, attested in the 14th-century 太平記. Written the same way as the row's other ハ四 verbs (言ふ iɸu, 食ふ kuɸu).
+    zh_wh: ["洗", "ɕi˦˨"],  // MCPDict 武漢 (《武汉方言研究》) + en.wiktionary dial-syn 洗 "武漢 洗 ɕi3 {洗刷} (上 = 42); dial-syn 洗: Wuhan | 洗" https://en.wiktionary.org/wiki/洗; IPA: MCPDict tone 上=42, same as the row's 水 suei˦˨
+    zh_cq: ["洗", "ɕi˦˨"],  // MCPDict 重慶 (《重庆方言志》) "重慶 洗 ɕi3 (上 = 42)"; IPA: 上=42 as in row 水 suei˦˨
+    zh_tj: ["洗", "ɕi˩˧"],  // MCPDict 天津 (《天津话音档》) "天津 洗 ɕi3 (上 = 13)"; IPA: 上=13 as row 水 suei˩˧
+    zh_lz: ["洗", "ɕi˦˦˨"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "蘭州 洗 ɕi3 {~澡}"; IPA: 上声 written ˦˦˨ in the row (水 fei˦˦˨)
+    zh_zz: ["洗", "si˥˧"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) "鄭州 洗 si3 (上 53)"; IPA: 上 ˥˧ as row 水果 ʂuei˥˧; Zhengzhou keeps s- (row 笑 siau)
+    rn: ["kwoza", "kwoːza"],  // matana.de Kirundi–English dictionary "wash ▶ kwōza ... (clothes) kumesa ... (hands) gukaraba" https://www.matana.de/index1.php?deep&q=wash; IPA: Dictionary macron ō = long vowel; row writes length with ː (kuryana kuɾjaːna)
+    mag: ["धोना", "dʱoːnaː"],  // IE-CoR Magahi WASH "Magahi | wash | dhonā | धोना" https://iecor.clld.org/; IPA: Regular Devanagari reading as the row (पीना piːnaː, घोड़ा ɡʱoːɽaː)
   }
 };

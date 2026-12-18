@@ -693,6 +693,8 @@ WORDS.cloud = {
     otk: "bulit",
     emy: "plain",
     zh_han: "yun",
+    yo: "plain",
+    mag: "vardala",
   },
   family2: {
     ar: "ghaym",
@@ -1368,5 +1370,7 @@ WORDS.cloud = {
     otk: ["𐰉𐰆𐰞𐰃𐱃", "bulɯt"],  // English Wiktionary, Reconstruction:Proto-Turkic/bulït, descendants ({{desc|otk|𐰉𐰆𐰞𐰃𐱃|ts=bulït}}, ref Clauson EDPT p. 333 'bulıt'); also Turkish bulut etymology "Old Turkic 𐰉𐰆𐰞𐰃𐱃 (b¹wl¹it¹ /bulït/); Proto-Turkic *bulït 'cloud'" https://en.wiktionary.org/wiki/bulut; IPA: /bulït/ stated; ï written ɯ as in row (ɯɣatʃ, balɯq). Only lead is Wiktionary; verifier should confirm runic attestation (Clauson EDPT) [verifier: Surface and IPA unchanged; only the source changes. The Proto-Turkic page lists the Old Turkic runic form 𐰉𐰆𐰞𐰃𐱃 /bulït/ under Old Turkic and cites Clauson's EDP]
     emy: ["muyal", "mujal"],  // Boot, The Updated Preliminary Classic Maya–English Vocabulary (Mesoweb 2009) "muyal n. cloud » MUYAL-ya-la > muyal 'cloud' NAR Stela 2: D18, K2085; MUYAL-ya NAR Stela 13: G9" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Epigraphic transcription read regularly (y=j)
     zh_han: ["雲", "whǝn"],  // StarLing database bigchina (S. Starostin), character 雲 "Character: 雲 ... Eastern Han Chinese: whǝn ... English meaning: cloud" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing's Eastern Han reading, the same field the row uses (水 Eastern Han ćwǝ́j).
+    yo: ["àwọsánmà", "àwɔsã́mà"],  // en.wiktionary 'awọsanma' (Yoruba), via kaikki.org Yoruba extract "Yoruba awọsanma, noun: cloud; IPA /à.wɔ̄.sã́.mà/" https://en.wiktionary.org/wiki/awọsanma; IPA: Wiktionary IPA; mid tone left unmarked and syllable dots dropped as in the row
+    mag: ["बादर", "baːdər"],  // en.wiktionary Magahi 𑂥𑂰𑂠𑂩 (Kaithi), via kaikki.org Magahi extract "𑂥𑂰𑂠𑂩 (bādar): cloud. From Sanskrit वार्दल (vārdala)" https://en.wiktionary.org/wiki/𑂥𑂰𑂠𑂩; IPA: Wiktionary romanization bādar; ā = aː, medial a = ə, final schwa dropped
   }
 };

@@ -558,6 +558,10 @@ WORDS.fruit = {
     qwc: "plain",
     it_dan: "fructus",
     ko_em: "yeol",
+    sn: "plain",
+    rw: "plain",
+    ln: "plain",
+    syl: "phala",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1083,5 +1087,9 @@ WORDS.fruit = {
     qwc: ["ruru", "ɾuɾu"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608) "Ruru. Riñones, fruto de árbol, pepita o hueso de fruta. ... Rurun, rurunccun. Dar fruto el árbol. / Fruta de árbol. Mallquip rurun." https://archive.org/details/vocabulariodelal01gonz; IPA: row-regular: r = ɾ as row rinri /ɾinɾi/, yawar /jawaɾ/
     it_dan: ["frutto", "ˈfrutto"],  // Enciclopedia Dantesca (Treccani), s.v. frutto "frutto: 'quanto la terra coltivata produce per alimento degli uomini e degli animali'; Conv. IV xxiv 10 the vine has leaves 'per difensione del frutto' (sense: product of the fertilised flower)" https://www.treccani.it/enciclopedia/frutto_(Enciclopedia-Dantesca)/; IPA: Regular Italian orthography, geminate written tt as in this row (freddo /ˈfreddo/)
     ko_em: ["열매", "jəlmɛ"],  // 우리말어휘역사사전 (NIKL), 열매 "열매는 18세기부터 열매와 열ᄆᆡ로 나타난다; '[實] 열매 실' ≪1752 주해천자문 22ㄴ≫; '곳과 열매ㅣ 다 번셩ᄒᆞᄂᆞ니' ≪1760 보현행원품≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=12755; IPA: Row conventions: ㅕ = jə, ㅐ = ɛ (모래 /moɾɛ/)
+    sn: ["muchero", "mutʃero"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona) "fruit | Shona | muchero" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Phonemic Shona spelling, ch = tʃ as row (chitaka /tʃitaka/)
+    rw: ["imbuto", "imbuːto"],  // en.wiktionary Appendix:Bantu Swadesh lists (Rwanda) "fruit | Rwanda | imbuto [imbûto]" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Source tonal transcription [imbûto] marks the long vowel; row marks length (amazi /amaːzi/)
+    ln: ["mbuma", "mbuma"],  // en.wiktionary 'mbuma' (Lingala) + Appendix:Bantu Swadesh lists + fruit translations "Lingala mbuma, noun: grain; fruit (borrowed from Kongo mbuma); Swadesh: fruit | Lingala | mbuma" https://en.wiktionary.org/wiki/mbuma; IPA: Row writes Lingala IPA = spelling
+    syl: ["ফল", "fɔl"],  // en.wiktionary Sylheti ꠚꠟ (Syloti Nagri) + fruit translations, via kaikki.org Sylheti extract "Sylheti ꠚꠟ, noun: fruit; IPA /fɔ́l/" https://en.wiktionary.org/wiki/ꠚꠟ; IPA: Wiktionary IPA; row writes no tone (পানি /pani/); Syloti Nagri ꠚꠟ = Bengali-script ফল letter for letter
   }
 };

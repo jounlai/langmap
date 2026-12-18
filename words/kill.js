@@ -621,6 +621,8 @@ WORDS.kill = {
     el_kath: "plain",
     it_dan: "occido",
     ja_heian: "plain",
+    zh_db: "sha",
+    ts: "plain",
   },
   family2: {
     enm: "kill",
@@ -1221,5 +1223,7 @@ WORDS.kill = {
     el_kath: ["φονεύω", "foˈnevo"],  // en.wiktionary φονεύω (Ancient Greek + Greek sections) "Ancient Greek: # to murder, kill, slay; Greek: {{IPA|el|/foˈne.vo/}} # (formal) to murder, kill" https://en.wiktionary.org/wiki/φονεύω; IPA: Wiktionary Greek IPA /foˈne.vo/. 1sg like the row's verbs (ἐσθίω esˈθio)
     it_dan: ["uccidere / ancidere", "utˈtʃidere / anˈtʃidere"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. I: "ma tanto lo ’mpedisce che l’uccide;"; Purg. XV: "con pietre un giovinetto ancider, forte" (also Purg. XIV "poscia li ancide come antica belva")" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian spelling as the row uses it (mangiare manˈdʒare; geminates doubled as uccello utˈtʃɛllo)
     ja_heian: ["殺す", "koɾosu"],  // 精選版 日本国語大辞典 (kotobank) ころ・す【殺】 "① 他人や動物などの生命を絶つ。命を取る。殺害する。[初出の実例]「大き戸より窺ひて許呂佐(コロサ)むと…」(日本書紀（720）); 「家にては不殺(ころさ)じと思て」(今昔物語集（1120頃か）三一)" https://kotobank.jp/word/殺す; IPA: Row style: u not ɯ, ɾ (死ぬ sinu, 鳥 toɾi)
+    zh_db: ["杀", "ʂa˦"],  // lexibank liusinitic (Liu et al. 2007), Harbin (Haerbin), concept 'kill' "Haerbin | kill | ʂa⁴⁴ | 杀 (Liu2007)" https://github.com/lexibank/liusinitic; IPA: Source IPA; Harbin yinping 44 written ˦ as in the row (吃 ʈʂʰɨ˦, 妈 ma˦)
+    ts: ["ku dlaya", "ku ɮaja"],  // lexibank grollemundbantu S53 Tsonga "s53tsonga kill -dláyá" https://github.com/lexibank/grollemundbantu; IPA: Infinitive ku as row (ku dya /ku dʲa/); Tsonga dl = ɮ, y = j
   }
 };

@@ -458,6 +458,8 @@ WORDS.round = {
     hy_grab: "plain",
     ko_em: "plain",
     zh_yuan: "yuan",
+    zh_lz: "yuan",
+    zh_zz: "yuan",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -875,5 +877,7 @@ WORDS.round = {
     hy_grab: ["բոլոր", "boloɾ"],  // English Wiktionary, Old Armenian բոլոր (refs NHB, Martirosyan p.178, HAB I 461) "Old Armenian բոլոր adj.: 1. whole, entire 2. round, spherical — բոլոր գիր 'Armenian round script'" https://en.wiktionary.org/wiki/բոլոր; IPA: Regular Classical Armenian letter values as in this row (ջուր /dʒuɾ/, մայր /majɾ/): ր = /ɾ/
     ko_em: ["둥글다", "tuŋɡɯlda"],  // 우리말어휘역사사전 (NIKL), 둥글다 "'둥글다'는 18세기부터 '둥그다'와 '둥글다'로 나타난다; '둥글고 소복ᄒᆞ야 모양이 긔졀ᄒᆞ다' ≪18세기 후반 일동장유가 2:38ㄱ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2686; IPA: Row conventions: ㅡ = ɯ, intervocalic voicing (ᄀᆞ득ᄒᆞ다 /kʌdɯkʰʌda/), -da
     zh_yuan: ["圓", "iuɛn"],  // MCPDict, 中原音韻 column (韻典網 / 小學堂 / nk2028 zhongyuan-data) "中原音韻 圓: iuɛn2 / iuɛn2 / jwen2 / jwɛn2 / ɥɛn2 (陽平)" https://github.com/osfans/MCPDict; IPA: Second reconstruction column, the one this row uses (水 ʂui, 雲 iuən, 犬 kʰiuɛn); no tones
+    zh_lz: ["圆", "yɛ̃˥˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "蘭州 圓 yɛ̃2 (陽平 53)"; IPA: 阳平=53 as row 熊 ɕyŋ˥˧
+    zh_zz: ["圆", "yan˦˨"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) "鄭州 圓 yan2 (陽平 42)"; IPA: 阳平 ˦˨ as row 蓝 lan˦˨
   }
 };

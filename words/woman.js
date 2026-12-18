@@ -781,6 +781,8 @@ WORDS.woman = {
     ko_bus: "nu",
     ja_kg: "plain",
     ja_aom: "plain",
+    hsn: "nu",
+    bho: "plain",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1534,5 +1536,7 @@ WORDS.woman = {
     ko_bus: ["에자", "edʑa"],  // 우리말샘, 지역어(방언) entry 에자 "에자 「001」 「명사」 「방언」 ‘여자’의 방언(경남)." https://opendict.korean.go.kr/search/searchResult?query=에자; IPA: Regular hangul reading; standard ko 여자 /jʌdʑa/ → 에자 /edʑa/ (intervocalic ㅈ=dʑ)
     ja_kg: ["おなご", "onaɡo"],  // JLect: Japonic Languages and Dialects Database, entry おなご【女子】 (Kagoshima) "Region(s): Kyushu (Kagoshima, Miyazaki: Morokata) おなご【女子】 onago Pronunciation: [onaɡo] Definition Noun Woman; girl. Used throughout Kagoshima (including Tanegashima, Kuroshima, Nakanojima, Takarajima)..." https://www.jlect.com/entry/1197/onago/; IPA: Source IPA [onaɡo]
     ja_aom: ["おなご", "onaŋo"],  // JLect, entry おなご【女子】 (Aomori: Tsugaru) "Region(s): North (Aomori: Tsugaru) おなご【女子】 onago Pronunciation: [onaŋo] Definition Noun Woman; girl" https://www.jlect.com/entry/1820/onago/; IPA: Source IPA [onaŋo]
+    hsn: ["女人", "ȵy˦˩ ɻən˩˧"],  // 人 written ɻən˩˧ as the row's 男人 (beidasinitic citation tone 13); lexibank liusinitic Changsha 90_woman; beidasinitic Changsha 402_woman "Changsha,90_woman,ȵy⁴¹ ʐən⁰,女 人; beida ȵy⁴¹zən¹³ 女人" https://github.com/lexibank/liusinitic; IPA: 女 ȵy˦˩ as row daughter; 人 neutral per Liu, ʐ as row person ʐən
+    bho: ["मेहरारू", "meɦraːruː"],  // IE-CoR Bhojpuri WOMAN "Bhojpuri | woman | meharārū | मेहरारू" https://iecor.clld.org/; IPA: Same spelling and IPA as the row's own wife cell (मेहरारू meɦraːruː); one word for woman and wife
   }
 };

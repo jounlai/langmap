@@ -907,6 +907,7 @@ WORDS.spider = {
     jbo: "plain",
     prs: "ankabut",
     pi: "markata",
+    zh_jh: "konpo",
   },
   routes: {
     spin: {"color":"#059669","emoji":"🧶","en":"a spinner (Spinne, spider, örümcek)","ja":"「紡ぐもの」 (Spinne, spider, örümcek)","ko":"'잣는 것' (Spinne, spider, örümcek)","zh":"“纺丝者” (Spinne, spider, örümcek)","yue":"「紡絲嘅」 (Spinne, spider, örümcek)","vi":"\"kẻ kéo tơ\" (Spinne, spider, örümcek)","th":"\"ผู้ปั่นด้าย\" (Spinne, spider, örümcek)","id":"\"pemintal\" (Spinne, spider, örümcek)","hi":"\"कातने वाला\" (Spinne, spider, örümcek)","de":"„Spinner“ (Spinne, spider, örümcek)","fr":"« fileur » (Spinne, spider, örümcek)","it":"«filatore» (Spinne, spider, örümcek)","es":"«hilandero» (Spinne, spider, örümcek)","pt":"«fiandeiro» (Spinne, spider, örümcek)","ru":"«прядильщик» (Spinne, spider, örümcek)","uk":"«прядильник» (Spinne, spider, örümcek)","ar":"«الغازل» (Spinne, spider, örümcek)","he":"\"הטווה\" (Spinne, spider, örümcek)","sw":"\"msokotaji\" (Spinne, spider, örümcek)"},
@@ -1768,5 +1769,6 @@ WORDS.spider = {
     jbo: ["jukni", "ˈʒukni"],  // jbovlaste, gismu jukni "x1 is a spider/arachnid/crustacean/crab/lobster/non-insect arthropod of species/breed x2" https://jbovlaste.lojban.org/dict/jukni; IPA: regular orthography j=/ʒ/, penultimate stress (row: citka /ˈʃitka/)
     prs: ["عنکبوت", "aŋkabuːt"],  // English Wiktionary 'عنکبوت' (Persian, with Dari pronunciation lines, fa-IPA) "عنکبوت 'spider' — Dari, formal [ʔäŋ.kʰä.búːt̪]; Dari reading ankabūt" https://en.wiktionary.org/wiki/عنکبوت; IPA: Wiktionary Dari formal transcription, broadened to the row's style (no glottal onset, no stress), as in row's آب /ɑːb
     pi: ["मक्कटक", "makːaʈaka"],  // PTS Pali-English Dictionary (DSAL), 'Makkaṭaka' "Makkaṭaka [cp. Sk. markaṭaka; der. fr. markaṭa=makkaṭa] a spider" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=makkaṭaka&searchhws=yes; IPA: regular Pali reading; gemination ː as in row पब्बत pabːata; same as pi_edu /makːaʈaka/
+    zh_jh: ["蜘蛛", "tsɿ˧˩ tsu˧˩"],  // lexibank beidasinitic, beidasinitic_forms.csv (Yangzhou) "Yangzhou 121_spider 蜘蛛 tsɿ³¹tsu³¹ (also 蟢蟢蛛子)"; IPA: source tone digits to Chao letters
   },
 };

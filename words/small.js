@@ -636,6 +636,8 @@ WORDS.small = {
     ko_jl: "cyak",
     it_dan: "plain",
     ja_kanbun: "tipisasi",
+    sn: "plain",
+    acw: "saghir",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1244,5 +1246,7 @@ WORDS.small = {
     ko_jl: ["짝다", "t͈ɕak̚t͈a"],  // 우리말샘, 뜻풀이 search '작다의 방언' "짝다 「003」 ‘작다’의 방언 (강원, 경상, 전라, 충청, 중국 길림성). [also 쩍다 (강원, 경북, 전라, 충청); 쯕다 (전라, 충남)]" https://opendict.korean.go.kr/search/searchResult?query=%EC%9E%91%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Same form and IPA as the ko_yb sibling 짝다 t͈ɕak̚t͈a. 쩍다 and 쯕다 are sound variants also tagged 전라
     it_dan: ["picciolo", "ˈpittʃolo"],  // Dante, Divina Commedia (Gutenberg #1000: picciol, picciola) + en.wiktionary picciolo (adj., archaic/literary 'small', pìcciolo) "Inf. XIV: "fuor de la selva un picciol fiumicello,"; Inf. XXVI: "picciola da la qual non fui diserto."" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian spelling: cci = ttʃ (row: uccello utˈtʃɛllo); full form picciolo from the attested picciol/picciola [verifier: In the Commedia only picciol and picciola occur (lines 2694, 5055 and others); the full form picciolo does not. That form is confirmed by en.wiktionary picciolo]
     ja_kanbun: ["小さし", "tɕiːsaɕi"],  // 普及版 字通 (kotobank) 「小」 古辞書の訓: 〔名義抄〕小 スクナシ・マレナリ・スコシキ・ヲサナシ・チヒサシ "小 [字訓] ちいさい・すこし; デジタル大辞泉: ［訓］ちいさい こ お さ" https://kotobank.jp/word/小; IPA: The kun ちいさい in the row's classical -し adjective form (良し joɕi, 重し omoɕi; ja_heian sibling 小さし), modern pronunciation tɕ/ɕ (乳 tɕitɕi). Verifier: the -し form is derived from the row's convention, not quoted [verifier: The -し form is directly attested, not just derived: 字通 小 [古辞書の訓] 名義抄 小 … チヒサシ; 字鏡集 … チヒサシ. Surface and IPA are unchanged; I replaced the source with the direct ]
+    sn: ["diki", "diki"],  // en.wiktionary 'diki' (Shona) + Appendix:Bantu Swadesh lists (Shona -diki) "Shona, Adjective -díki: small, little; young" https://en.wiktionary.org/wiki/diki; IPA: Shona spelling is phonemic; row writes IPA = spelling for plain letters (moto /moto/); tone not marked in row
+    acw: ["صغير", "sˤaɣiːr"],  // en.wiktionary 'صغير' (Hijazi Arabic) "Hijazi Arabic صغير /sˤa.ɣiːr/ (ṣaḡīr): small; young (for a person)" https://en.wiktionary.org/wiki/صغير; IPA: Wiktionary IPA, syllable dot dropped
   }
 };

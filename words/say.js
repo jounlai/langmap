@@ -606,6 +606,7 @@ WORDS.say = {
     es_pa: "dicere",
     es_sgl: "dicere",
     ja_kanbun: "ip",
+    ln: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1190,5 +1191,6 @@ WORDS.say = {
     es_pa: ["decir", "deˈsiɾ"],  // English Wiktionary, decir — Spanish pronunciation (es-pr), Latin America "decir: IPA (Latin America) /deˈsiɾ/ — to say, to tell" https://en.wiktionary.org/wiki/decir; IPA: Wiktionary's Latin American seseo IPA, the same as sibling Latin American rows.
     es_sgl: ["dezir", "deˈdziɾ"],  // English Wiktionary, dezir (Old Spanish; ancestor of decir); the spelling dezir is used in Don Quijote I.1 (1605 princeps) "dezir (Old Spanish) Pronunciation: /deˈd͡z̪iɾ/ — Verb: to say. [Quijote I.1: 'Quieren dezir que tenía el sobrenombre de Quixada o Quesada']" https://en.wiktionary.org/wiki/dezir; IPA: Wiktionary states /deˈd͡ziɾ/. The row writes ⟨z⟩ as /dz/ and ⟨c⟩ as /ts/ (ceniza tseˈnidza, cielo ˈtsjelo) and keeps period spellings (beuer).
     ja_kanbun: ["言ふ", "iɯ"],  // 精選版 日本国語大辞典 (via kotobank), いう【言・謂】 "い・う いふ【言・謂】① 言葉として表現する。述べる。しゃべる。" https://kotobank.jp/word/%E8%A8%80%E3%81%86; IPA: Historical spelling いふ, read in modern kundoku pronunciation. The row reads ふ as ɯ (洗ふ aɾaɯ, 食らふ kɯɾaɯ), so: iɯ.
+    ln: ["koloba", "koloba"],  // English Wiktionary, Lingala entry 'loba' (kaikki Lingala dump) + 'say' translation table (Lingala: loba) "-loba (infinitive koloba) — to speak; to say" https://en.wiktionary.org/wiki/loba; IPA: Row writes infinitives with ko- and IPA = spelling (kolala /kolala/); no tone marked in source, as in kolala
   }
 };

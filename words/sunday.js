@@ -818,6 +818,7 @@ WORDS.sunday = {
     vi_han: "lord",
     com: "holy",
     kbp: "plain",
+    ff: "plain",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1576,5 +1577,6 @@ WORDS.sunday = {
     vi_han: ["主日", "tɕu˧˩˧ ɲət˨˩"],  // hvdic.thivien.net, Từ điển Hán Nôm, entry 主日 (Từ điển trích dẫn; Từ điển Nguyễn Quốc Hùng) "主日 chủ nhật … 2. Theo Cơ đốc giáo … gọi là “chúa nhật” 主日 ngày của Chúa. — Từ điển Nguyễn Quốc Hùng: Ngày của Chúa, ngày cuối cùng của tuần lễ." https://hvdic.thivien.net/whv/%E4%B8%BB%E6%97%A5; IPA: Sino-Vietnamese reading chủ nhật as given in the dictionary. IPA follows this row's own convention: 主 is hỏi ˧˩˧ (same as 土 tʰo˧˩˧) and 日 is ɲət˨˩, as in the row's 日 / 明日 / 日本 cells. Route: lord, the same word as the vi_nom row's 主日.
     com: ["Puha Tabeeni", "puha tabeːni"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "Puha Tabeeni Sunday" https://www.webonary.work/comanche/?s=Sunday&search=Search; IPA: row rule: double vowel = long
     kbp: ["kujuka", "kudʒuka"],  // Dictionnaire kabiye (SIL Togo, Webonary) "kujuka –sɩ [ kujuká, -sɩ ] n.kA, sI • dimanche n.m. ; Kujuka wiye paa anɩ ewoki Ɛsɔ sɛʋ cooci ɖaŋ ta" https://www.webonary.work/kabiye/?s=dimanche&search=Search; IPA: Kabiye orthography j = /dʒ/ (note: the row's spider cell ajaɣ keeps j unchanged in its IPA, so the reviewer may want to make these consistent)
+    ff: ["dewo", "dewo"],  // Unicode CLDR common/main/ff.xml (Pular), wide day names; en.wiktionary 'Sunday' translations (Fula, Latin: Dewo, Alet) "<day type="sun">dewo</day> <day type="mon">aaɓnde</day>" https://github.com/unicode-org/cldr/blob/main/common/main/ff.xml; IPA: Regular Fula Latin orthography; same CLDR list as the row's Monday aaɓnde /aːɓnde/
   },
 };

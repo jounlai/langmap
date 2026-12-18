@@ -530,6 +530,11 @@ WORDS.seed = {
     ar_lev: "plain",
     ar_jo: "plain",
     ar_ps: "plain",
+    yo: "plain",
+    za: "plain",
+    mwr: "bija",
+    bho: "bija",
+    pnb: "bija",
   },
   family2: {
     fr_class: "sehmn",
@@ -1027,5 +1032,10 @@ WORDS.seed = {
     ar_lev: ["بذر", "bizr"],  // English Wiktionary بذر, South Levantine Arabic section (via kaikki.org South Levantine Arabic dump) "بذر noun (bizr) /bizr/ [ˈbi.z(ɪ)r] — seeds; sing. بذرة; Semi-learned borrowing from Arabic بَذْر (baḏr)." https://en.wiktionary.org/wiki/بذر; IPA: Source IPA /bizr/
     ar_jo: ["بذر", "bizr"],  // English Wiktionary بذر, South Levantine Arabic section (South Levantine = Jordan/Palestine) "بذر noun (bizr) /bizr/ [ˈbi.z(ɪ)r] — seeds; sing. بذرة" https://en.wiktionary.org/wiki/بذر; IPA: Source IPA /bizr/
     ar_ps: ["بذر", "bizr"],  // English Wiktionary بذر, South Levantine Arabic section "بذر noun (bizr) /bizr/ [ˈbi.z(ɪ)r] — seeds; sing. بذرة" https://en.wiktionary.org/wiki/بذر; IPA: Source IPA /bizr/
+    yo: ["irú", "iɾú"],  // en.wiktionary iru (Yoruba), via kaikki.org "irú /ī.ɾú/ — seed. Cognate with Igala úlú, probably derived from Proto-Yoruboid *ú-lú" https://en.wiktionary.org/wiki/iru; IPA: Wiktionary IPA, mid tone unmarked as in the row
+    za: ["faen", "fan˨˦"],  // en.wiktionary faen (Zhuang), via kaikki.org "faen /fan˨˦/ — seed (Sawndip 𥸹, 魂, 粉, 𮂹, 斈); compare Bouyei wanl, Shan ၽၼ်း" https://en.wiktionary.org/wiki/faen; IPA: Wiktionary IPA; tone 1 = ˨˦ as in the row (mbwn ɓɯn˨˦). Latin Sawcuengh surface like the row's wing fwed and sky mbwn
+    mwr: ["बीज", "biːdʒ"],  // en.wiktionary बीज (Marwari) "{{lbor|mwr|sa|बीज}}. {{mwr-noun|tr=bīj}} # seed" https://en.wiktionary.org/wiki/बीज; IPA: Read from the transliteration bīj (ī = iː, j = dʒ), final schwa dropped as in the row (रूख /ɾuːkʰ)
+    bho: ["बीया", "biːjaː"],  // en.wiktionary बीया (Bhojpuri) "Inherited from Sanskrit बीज. {{bho-noun}} # seed" https://en.wiktionary.org/wiki/बीया; IPA: Row rule for Devanagari: बी = biː, या = jaː (as in मइया /məjjaː)
+    pnb: ["بیج", "biːdʒ"],  // en.wiktionary ਬੀਜ (Punjabi), Shahmukhi بِیج "IPA /biːd͡ʒə̆/; {{pa-noun|m|tr=bījă|sha=بِیج}} # (botany) seed" https://en.wiktionary.org/wiki/ਬੀਜ; IPA: Wiktionary IPA, reduced ə̆ left out as in earlier pnb cells (اسمان)
   }
 };

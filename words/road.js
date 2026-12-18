@@ -709,6 +709,8 @@ WORDS.road = {
     yue_dg: "lu",
     nan_pn: "lu",
     zh_yuan: "lu",
+    acw: "tariq",
+    ar_jo: "tariq",
   },
   family2: {
     it_dan: "camminus",
@@ -1405,5 +1407,7 @@ WORDS.road = {
     yue_dg: ["路", "lɐu˦˦˧"],  // MCPDict 汉字音典, 东莞 table (2025-1-13), 莞城 column "路 lɐu⁴⁴³ (莞城) ; 鼻 pɐi⁴⁴³" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/东莞2025-1-13.tsv; IPA: Taken straight from the table's 莞城 (Dongguan city) column. The row writes 鼻 pɐi˦˦˧ and 树 ʃy˦˦˧.
     nan_pn: ["路", "lɔ˨˩"],  // MCPDict 汉字音典, 馬來西亞檳城閩南話字表 (Penang Hokkien) "*ɔ … l [2]爐[3]鹵老{～君厝：醫院}[6]路露嘮 ; tsh [1]秋鬚[2]仇[3]手帚[6]樹" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/馬來西亞檳城閩南話字表.tsv; IPA: lɔ, tone [6], the same as 樹. The row writes 樹 tsʰiu˨˩ and 雨 hɔ˨˩ in that tone.
     zh_yuan: ["路", "lu"],  // MCPDict 汉字音典, 中原音韻 table "路 lu4/lu4/lwɨ4/lu4/lu4" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2, lu4, written without the tone number as elsewhere in the row.
+    acw: ["طريق", "tˤariːɡ"],  // en.wiktionary 'طريق' (Hijazi Arabic) "Hijazi Arabic طريق /tˤa.riːɡ/ (ṭarīg): road; way, path, track" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary IPA, syllable dot dropped
+    ar_jo: ["طريق", "tˤaˈriːʔ"],  // en.wiktionary 'طريق' (South Levantine Arabic, the variety this row already cites for Jordan) "South Levantine Arabic طريق ṭarīʔ [tˤɑˈriːʔ]: way, road, track, route" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary ajp-IPA; row uses a for ɑ and marks stress (ˈħaʒar)
   }
 };

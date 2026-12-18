@@ -654,6 +654,10 @@ WORDS.cotton = {
     ho: "qutn",
     zh_zz: "mian",
     wuu_hz: "mian",
+    zh_wh: "mian",
+    zh_lz: "mian",
+    zh_db: "mian",
+    rn: "pambak",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1296,5 +1300,9 @@ WORDS.cotton = {
     ho: ["kotini", "kotini"],  // A Dictionary of Police Motu (1961) "cotton: beberoho (Cent.), kotini / kotini: cotton" https://archive.org/details/police-motu; IPA: phonemic orthography (beberoho marked Central dialect, so kotini chosen)
     zh_zz: ["棉花", "mian˦˨ xua˨˦"],  // MCPDict 鄭州 data (from 《郑州方言志》), note under 軋 "軋 ia5: 被車軋, 軋棉花" https://mcpdict.sourceforge.io/; IPA: MCPDict 鄭州: 棉 mian2 (陽平 42), 花 xua1 (陰平 24). Written in the row's tone letters (陽平 ˦˨ as 头 tʰou˦˨, 陰平 ˨˦ as 风 fəŋ˨˦).
     wuu_hz: ["棉花", "miᴇ̃˨˩˧ huɑ˧˧"],  // MCPDict 杭州 data (from 《杭州话音档》, CUHK 汉语多功能字库), note under □ pʰæ̃1 "□ pʰæ̃1: ~棉花:彈棉花" https://mcpdict.sourceforge.io/; IPA: MCPDict 杭州: 棉 miᴇ̃2 (陽平 213), 花 huɑ1 (陰平 33). Matches the row (花 huɑ˧˧, 云 ɦyŋ˨˩˧).
+    zh_wh: ["棉花", "miɛn˨˩˧ xua˥˥"],  // en.wiktionary dial-syn 棉花 + MCPDict 武漢 "dial-syn 棉花: Wuhan | 棉花; MCPDict 武漢 棉 miɛn2 (213), 花 xua1 (55)" https://en.wiktionary.org/wiki/棉花; IPA: MCPDict readings; row writes 花 xua˥˥ (flower) and 阳平 ˨˩˧
+    zh_lz: ["棉花", "miɛ̃˥˧ xua˧˩"],  // en.wiktionary dial-syn 棉花 + MCPDict 蘭州 "dial-syn 棉花: Lanzhou | 棉花; MCPDict 蘭州 棉 miɛ̃2, 花 xua1" https://en.wiktionary.org/wiki/棉花; IPA: 阳平 ˥˧, 阴平 ˧˩ as in the row (飞机 fei˧˩ tɕi˧˩)
+    zh_db: ["棉花", "mjɛn˨˦ xwa"],  // lexibank beidasinitic Shenyang 136_cottonraw + en.wiktionary dial-syn 棉花 + MCPDict 哈爾濱 "Shenyang,136_cottonraw,mian³⁵xua⁰,棉 花; dial-syn: Harbin | 棉花; MCPDict 哈爾濱 花 xua0 {棉~}" https://github.com/lexibank/beidasinitic; IPA: 阳平 ˨˦, neutral 花 untoned; row spells 面包 mjɛn, 花大姐 xwa
+    rn: ["ipampa", "ipaːmpa"],  // matana.de Kirundi–English dictionary "cotton ▶ ipāmpa" https://www.matana.de/index1.php?deep&q=cotton; IPA: Macron ā = long vowel written ː
   },
 };

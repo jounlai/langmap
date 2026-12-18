@@ -682,6 +682,9 @@ WORDS.soap = {
     zh_cd: "feizao",
     nan_pn: "sabun",
     crk: "wash",
+    zh_db: "other",
+    zh_xa: "plain",
+    zh_jh: "feizao",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1370,5 +1373,8 @@ WORDS.soap = {
     zh_cd: ["肥皂", "fei˨˩ tsau˨˩˧"],  // en.wiktionary 肥皂 (Chengdu pron + Dialectal synonyms of 肥皂) "(Chengdu) Sichuanese Pinyin fei2 zao4 — Sinological IPA /fei²¹ t͡sau²¹³/; dial-syn: 'Chengdu 洋鹼, 肥皂'" https://en.wiktionary.org/wiki/肥皂; IPA: Wiktionary Chengdu IPA; the row writes yangping as ˨˩ (熊 ɕioŋ˨˩) and uses bare affricates
     nan_pn: ["雪文", "sa˦˦˥ bun˨˧"],  // en.wiktionary 雪文 (Hokkien Penang pron) + Dialectal synonyms of 肥皂 "(Hokkien: Penang, Singapore) ... Sinological IPA (Penang): /sa⁴⁴⁵⁻⁴⁴ bun²³/; dial-syn: 'Penang (Hokkien) 雪文'" https://en.wiktionary.org/wiki/雪文; IPA: Wiktionary Penang IPA in citation tones, as the row writes them (火 hue˦˦˥, 雲 hun˨˧)
     crk: ["ᑭᓰᐯᑭᓂᑲᐣ", "kisiːpeːkinikan"],  // itwêwina Plains Cree dictionary, entry kisîpêkinikan, citing Wolvengrey 2001 Cree: Words "kisîpêkinikan NI-1 — soap; cleansing agent (CW)" https://itwewina.altlab.app/search?q=soap; IPA: Standard Roman Orthography is phonemic; syllabics follow the standard mapping
+    zh_db: ["胰子", "i˨˦ tsɿ"],  // lexibank beidasinitic Shenyang-305_soap-1 i³⁵tsɿ⁰ 胰子 "Shenyang 305_soap 胰子 i³⁵tsɿ⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked [verifier: Word confirmed for Shenyang (NE Mandarin). The row's tone values come from Harbin, where yangping is ˨˦ (云 yn˨˦, 河 xɤ˨˦), and the earlier 小孩儿 cell re-read beida]
+    zh_xa: ["洋碱", "iaŋ˨˦ tɕiæ̃˥˧"],  // lexibank beidasinitic XiAn-305_soap-1 iɑŋ²⁴tɕiæ̃⁵³ 洋堿 "XiAn 305_soap 洋堿 iɑŋ²⁴tɕiæ̃⁵³"; IPA: source tone digits to Chao letters [verifier: Confirmed. ɑ→a to match row 洋芋 iaŋ˨˦.]
+    zh_jh: ["肥皂", "fəi˩˧ tsaɔ˦˦"],  // lexibank beidasinitic Yangzhou-305_soap-2 fəi³⁴tsɔ⁵⁵ 肥皂 (also 洋胰子) "Yangzhou 305_soap 肥皂 fəi³⁴tsɔ⁵⁵ (also 洋胰子)"; IPA: source tone digits to Chao letters [verifier: Word confirmed at Yangzhou. The row's reading point is Nanjing, and Yangzhou words are re-read in Nanjing tone values (row 面包 comment). So yangping is ˩˧, qushe]
   },
 };

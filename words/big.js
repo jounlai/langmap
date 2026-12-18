@@ -709,6 +709,9 @@ WORDS.big = {
     ko_jl: "huku",
     it_dan: "grandis",
     ja_kanbun: "epe",
+    ff: "plain",
+    acw: "kabir",
+    bar: "grautaz",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1392,5 +1395,8 @@ WORDS.big = {
     ko_jl: ["커다", "kʰəda"],  // 우리말샘, 뜻풀이 search '크다의 방언' "커다 「002」 ‘크다’의 방언 (경북, 전북)." https://opendict.korean.go.kr/search/searchResult?query=%ED%81%AC%EB%8B%A4%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading in the row's style (ㅓ = ə as in 별 pjəl, ㅋ = kʰ as in 코 kʰo). Tagged 전북 (North Jeolla), which is part of the row's area
     it_dan: ["grande", "ˈɡrande"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. I: "vagliami ’l lungo studio e ’l grande amore"; Inf. IV: "di grande autorità ne’ lor sembianti"" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian spelling (row: grave ˈɡrave)
     ja_kanbun: ["大きなり", "oːkinaɾi"],  // 普及版 字通 (kotobank) 「大」, 古辞書の訓 "大 [字訓] おおきい・さかん・すぐれる [古辞書の訓] 〔名義抄〕大 オホキナリ・オホイサ・フトシ…" https://kotobank.jp/word/大; IPA: Classical ナリ form from the 名義抄 reading オホキナリ, in modern pronunciation like the row's 新たなり aɾatanaɾi (ɾ)
+    ff: ["mawɗo", "mawɗo"],  // English Wiktionary, Fula entry 'mawɗo' adj (kaikki Fula dump), tagged Pular "mawɗo adj — big, large, great, important (Pular). From maw- 'largeness, importance'" https://en.wiktionary.org/wiki/maw%C9%97o; IPA: Regular Fula orthography (ɗ = implosive /ɗ/), as row's aaɓnde /aːɓnde/
+    acw: ["كبير", "kabiːr"],  // English Wiktionary 'big' translation table "Hijazi Arabic: {{tt|acw|كبير|tr=kabīr}}" https://en.wiktionary.org/wiki/big; IPA: Source romanization kabīr read phonemically (ī = iː), as earlier acw cells from source romanization (yiji → jidʒi); row adjective جديد /dʒadiːd/
+    bar: ["groß", "ɡrous"],  // English Wiktionary, Bavarian entry 'groß' (kaikki Bavarian dump); alt. spelling grouß "groß (stem gross-, comparative gressa) /ˈɡ̊rɔu̯s/ (Northern), /ˈɡ̊rou̯s/ (Central), /ˈɡ̊roːs/ — big, large" https://en.wiktionary.org/wiki/gro%C3%9F; IPA: Central Bavarian IPA (row is Central: Wåssa, Feia), devoicing ring dropped as in row's kloa /ɡlɔɐ/
   }
 };

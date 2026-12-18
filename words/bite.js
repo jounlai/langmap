@@ -543,6 +543,9 @@ WORDS.bite = {
     yue_dg: "plain",
     yue_gz: "plain",
     yue_zs: "plain",
+    bar: "bitan",
+    wo: "plain",
+    bho: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1043,5 +1046,8 @@ WORDS.bite = {
     yue_dg: ["咬", "ŋau˧˦"],  // MCPDict 東莞 (東莞莞城話; 《东莞方言调查报告》) "東莞 咬 ŋau (陽上 = 34)"; IPA: Locale matches the row's 水 ʃɵ˧˥ / 火 fɔ˧˥ / 黃 wɔŋ˧˩
     yue_gz: ["咬", "ŋaːw˨˩˦"],  // MCPDict 化州 (化州上江話; 《粤西湛茂地区粤语语音研究》) "化州 咬 ŋaːw (214)"; IPA: Locale matches the row's narrow 水 sʋ̩j˧˥ / 火 fɔ˧˥ and 妈 ˥˨
     yue_zs: ["咬", "ŋau˨˩˧"],  // MCPDict 中山 (中山石岐話; 《珠江三角洲方言调查报告》) "中山 咬 ŋau (213)"; IPA: Locale matches the row's 水 sɵy˨˩˧ / 火 fɔ˨˩˧ / 黃 wɔŋ˥˩; the row uses traditional characters
+    bar: ["beissn", "ˈb̥ai̯sːn̩"],  // en.wiktionary beissn (Bavarian), via kaikki.org "beissn /ˈb̥ai̯sːn̩/ — to bite" https://en.wiktionary.org/wiki/beissn; IPA: Wiktionary IPA; infinitive like the row's essn
+    wo: ["matt", "matː"],  // fr.wiktionary matt (wolof) "'''matt''' # Mordre." https://fr.wiktionary.org/wiki/matt; IPA: Regular Wolof spelling: a doubled consonant is long, as in the row (lekk /lɛkː, dégg /deɡː)
+    bho: ["काटल", "kaːʈəl"],  // en.wiktionary काटल (Bhojpuri) "{{bho-verb}} # to slice, chop # to bite; IPA /kaːʈəl/" https://en.wiktionary.org/wiki/काटल; IPA: Wiktionary IPA (bho-IPA); -ल infinitive like the row's मरल /mərəl
   }
 };

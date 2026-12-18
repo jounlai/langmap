@@ -680,6 +680,7 @@ WORDS.smoke = {
     otk: "tutun",
     h_tagalog: "qasu",
     emy: "plain",
+    syl: "dhuhmos",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1327,5 +1328,6 @@ WORDS.smoke = {
     otk: ["𐱅𐰇𐱅𐰇𐰤", "tytyn"],  // Clauson, EDPT (1972), s.v. tütün "D tütün Dev. N. fr. tüte:-, 'smoke'. ... Uyğ. viii ff. Man. tamğakında kara tütün taşıkar 'black smoke comes out of her throat' M II 11, 20: Bud. tütsügnüŋ tütüni 'the smoke of incense'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription tütün; row writes ü as y (syt 𐰾𐰇𐱅) with front-series t² and n²
     h_tagalog: ["ᜀᜐᜓ", "aˈso"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754) "Asó. pc. Humo. ... (Spanish-Tagalog part: Humo ingenere. Asó. pc.)" https://archive.org/details/vocabulariodelal00noce; IPA: accent on ó and 'pc.' = final stress; modern Tagalog asó /ʔaˈso/ 'smoke'; row omits initial ʔ (apuj, ina)
     emy: ["butzʼ", "butsʼ"],  // Boot, Classic Maya–English Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "butz' n. smoke » BUTZ'?-tz'i > butz' "smoke" ... » K'AK'-k'a-BUTZ'?-tz'i > k'ak' butz' "fire (&) smoke" K5645" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Mayanist orthography tz' = ejective tsʼ (row kʼahkʼ /kʼahkʼ/); logogram reading marked tentative by Boot but the -tz'i complement fixes the final consonant
+    syl: ["ধুমা", "duma"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠗꠥꠝꠣ dúma — smoke, steam (from Sanskrit dhūma)" https://en.wiktionary.org/wiki/ꠗꠥꠝꠣ; IPA: romanization dúma; aspirate loss as row ভালা bala
   }
 };

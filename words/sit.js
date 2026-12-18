@@ -599,6 +599,14 @@ WORDS.sit = {
     pal: "sed",
     egy: "plain",
     ko_jl: "plain",
+    st: "plain",
+    so: "plain",
+    acw: "plain",
+    ar_jo: "qaad",
+    ny: "plain",
+  },
+  family2: {
+    acw: "qaad",
   },
   routes: {
     sed: {"color":"#2563eb","emoji":"🪑","en":"Proto-Indo-European *sed- (sit, sitzen, сидеть)","ja":"印欧祖語 *sed- (sit, sitzen, сидеть)","ko":"인도유럽 조어 *sed- (sit, sitzen, сидеть)","zh":"原始印欧语 *sed- (sit, sitzen, сидеть)","yue":"原始印歐語 *sed- (sit, sitzen, сидеть)","vi":"tiếng Ấn-Âu nguyên thủy *sed- (sit, sitzen, сидеть)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *sed- (sit, sitzen, сидеть)","id":"Proto-Indo-Eropa *sed- (sit, sitzen, сидеть)","hi":"आदि-हिंद-यूरोपीय *sed- (sit, sitzen, сидеть)","de":"urindogermanisch *sed- (sit, sitzen, сидеть)","fr":"le proto-indo-européen *sed- (sit, sitzen, сидеть)","it":"il protoindoeuropeo *sed- (sit, sitzen, сидеть)","es":"el protoindoeuropeo *sed- (sit, sitzen, сидеть)","pt":"o proto-indo-europeu *sed- (sit, sitzen, сидеть)","ru":"праиндоевропейское *sed- (sit, sitzen, сидеть)","uk":"праіндоєвропейське *sed- (sit, sitzen, сидеть)","ar":"الهندية الأوروبية الأم *sed- (sit، sitzen، сидеть)","he":"הפרוטו-הודו-אירופית *sed- (sit, sitzen, сидеть)","sw":"Kihindi-Kiulaya asilia *sed- (sit, sitzen, сидеть)"},
@@ -1166,5 +1174,10 @@ WORDS.sit = {
     pal: ["𐭩𐭲𐭩𐭡𐭥𐭭𐭮𐭲𐭭", "niʃastan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971): 'nišastan, nišīn- [YTYBWN-stn' ...| M nšst ... N ~] sit.' ""nišastan, nišīn- [YTYBWN-stn' ...| M nšst, ...N ~] sit." English index: "sit (abar) nišastan."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription. Spelled phonetically n-š-s-t-n after Manichaean nšst, because the Book Pahlavi form is the heterogram YTYBWN-stn' (the scan's OCR of the phonetic spelling is unreadable). The verifier should check the spelling [verifier: The word and reading are confirmed (index: 'sit (abar) nišastan'). The drafted phonetic spelling n-š-s-t-n is not given for this verb in the source: the OCR of ]
     egy: ["𓈟𓋴𓀂", "hemesi"],  // Wiktionary Egyptian entry ḥmsj (via kaikki.org dump) "ḥmsj verb: "to sit down, to sit (+ ḥr: on, at ...)"; hieroglyphs N42-s-A3" https://kaikki.org/dictionary/Egyptian/; IPA: The source gives only reconstructions, so this uses the row's regular Egyptological rule: e between consonants, ḥ→h, final j→i (msḏr → mesedʒer, šnj → ʃeni). The verifier may drop it if 'hemsi' is preferred
     ko_jl: ["앙그다", "aŋɡɯda"],  // 우리말샘, entry 앙그다 "앙그다 「001」 ‘앉다’의 방언(전라)." https://opendict.korean.go.kr/search/searchResult?query=앉다; IPA: Regular Hangul reading, intervocalic voicing as in the row's samples. Citation -다 form, like ko_jl 묵다 for eat.
+    st: ["ho dula", "ho dula"],  // English Wiktionary, Sotho entry 'dula' (via kaikki.org Sotho dump) "dula verb — to sit" https://en.wiktionary.org/wiki/dula; IPA: Sesotho orthography is regular; infinitive with ho as in the row's ho ja /ho dʒa/, ho fa /ho fa/
+    so: ["fadhiiso", "faɖiːso"],  // English Wiktionary, Somali entry 'fadhiiso' (kaikki Somali dump) "fadhiiso verb — to sit" https://en.wiktionary.org/wiki/fadhiiso; IPA: Row writes verbs in imperative (cun, soco, dhimo /ɖimo/); dh = /ɖ/, ii = /iː/
+    acw: ["يجلس / يقعد", "jidʒlis / jiɡʕud"],  // English Wiktionary, Hijazi Arabic entries جلس and قعد (kaikki Hijazi dump) + 'sit' translation table (Hijazi Arabic: جلس jalas, قعد gaʕad) "جَلَس (jalas) I (non-past يِجْلِس yijlis) /d͡ʒa.las/ — to sit, to stay; قَعَد (ɡaʕad) I (non-past يِقْعُد yiɡʕud) /ɡa.ʕad/ — to sit, to stay" https://en.wiktionary.org/wiki/%D8%AC%D9%84%D8%B3; IPA: Row cites verbs in non-past (يجي jidʒi, يوقف jiwɡaf); non-past forms and romanizations given in Wiktionary headword lines
+    ar_jo: ["قعد", "ˈʔaʕad"],  // English Wiktionary, South Levantine Arabic entry قعد (kaikki dump) + 'sit' translation table (South Levantine: قعد ʔaʕad) "قعد (ʔaʕad) I (present بقعد boʔʕod) /ʔa.ʕad/ [ˈʔa.ʕad], /ɡa.ʕad/ — to sit down, to sit" https://en.wiktionary.org/wiki/%D9%82%D8%B9%D8%AF; IPA: Wiktionary IPA; row uses perfect with stress mark (عرف /ˈʕirif/); Jordanian is South Levantine as in row's earlier cells
+    ny: ["kukhala", "kukʰala"],  // English Wiktionary, Chichewa entry '-khala' (kaikki Chichewa dump) "-khala (infinitive kukhála) /ˈkʰa.ɽa/ — to be; … to sit" https://en.wiktionary.org/wiki/khala; IPA: Row writes infinitives with ku- and plain phonemic IPA (kugona, kuyenda /kujenda/); kh = /kʰ/
   }
 };

@@ -352,6 +352,7 @@ WORDS.revolution = {
     ja_heian: "mandate",
     ja_chu: "mandate",
     vi_nom: "mandate",
+    acw: "overturn",
   },
   family2: {
     lez: "overturn",
@@ -373,6 +374,7 @@ WORDS.revolution = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        acw: "loan",
         vi_nom: "shift",
         ja_chu: "shift",
         ja_heian: "shift",
@@ -669,6 +671,7 @@ WORDS.revolution = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        acw: "inqilab",
         vi_nom: "geming",
         ja_chu: "geming",
         ja_heian: "geming",
@@ -1252,5 +1255,6 @@ WORDS.revolution = {
     ja_heian: ["革命", "kakumei"],  // 精選版 日本国語大辞典 (kotobank), 革命 sense ① "王朝が改まること。... [初出の実例]「天道革命之運、君臣尅賊之期」(出典：本朝文粋（1060頃）七・奉菅右相府書〈三善清行〉)" https://kotobank.jp/word/革命; IPA: Kan-on readings kaku + mei in the row's broad Heian style (midu, ɸaɸa). The Heian diphthong ei is kept.
     ja_chu: ["革命", "kakumei"],  // 精選版 日本国語大辞典 (kotobank), 革命 sense ①/⑤ "「前代を改を革命と云ぞ。嘉吉元年辛酉は革命之年ぞ」(出典：史記抄（1477）三)" https://kotobank.jp/word/革命; IPA: Kan-on reading kakumei in the row's broad Middle Japanese style (midzu, ɸi)
     vi_nom: ["革命", "kac˧˥ maːŋ˧˨ʔ"],  // English Wiktionary, cách mạng (Vietnamese) "{{vi-etym-sino|革命}}, from Japanese 革命 'revolution' ... # revolution" https://en.wiktionary.org/wiki/cách_mạng; IPA: Copied from the vi row's cách mạng kac˧˥ maːŋ˧˨ʔ. vi_nom uses the same phonology (島 ɗaːw˧˩˧ is identical in both rows).
+    acw: ["انقلاب", "inɡiˈlaːb"],  // en.wiktionary انقلاب (Hijazi Arabic) "Hijazi Arabic انقلاب (ingilāb) /in.ɡi.laːb/ [ɪŋ.ɡɪ.ˈlaːb] — revolution" https://en.wiktionary.org/wiki/انقلاب; IPA: Wiktionary phonemic IPA with stress, as row kiˈtaːb
   }
 };

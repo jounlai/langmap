@@ -685,6 +685,10 @@ WORDS.who = {
     bi: "kwis",
     h_tagalog: "sinu",
     zh_yuan: "ta",
+    gan: "na",
+    om: "plain",
+    wo: "plain",
+    syl: "kwis",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1336,5 +1340,9 @@ WORDS.who = {
     bi: ["hu", "hu"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "who | hu | interjection; who | huia | interjection" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row convention IPA = spelling
     h_tagalog: ["ᜐᜒᜈᜓ", "ˈsino"],  // Noceda & Sanlúcar, Vocabulario de la lengua Tagala (1754), archive.org vocabulariodelal00noce "Sino. pp. Pronombre interrogativo. Quien. Sinosino, quienes." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda accent mark pp. (penúltima producta) = penultimate stress, as the row marks it (ˈtuloɡ, ˈluhaʔ)
     zh_yuan: ["誰", "ʂui"],  // MCPDict 汉字音典, 中原音韻 table "誰 ʃuei2/ʂui2/ʂwɨj2/ʂwɨj2/ʂuj2" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2, ʂui2. Same spelling convention as the row's 水 ʂui and 睡 ʂui.
+    gan: ["哪个", "lai˨˩˧ ko"],  // lexibank beidasinitic (Beijing University 1964 Hanyu Fangyan Cihui), Nanchang, concept 830 who "Nanchang-830_who-1, lai²¹³kɔ⁰, 哪 個" https://github.com/lexibank/beidasinitic; IPA: Source transcription; tone 213 in row letters, neutral tone left unmarked and kɔ written ko as the row writes 个 (我个俚 ŋo˨˩ ko˩ li˨)
+    om: ["eenyuu", "eːɲuː"],  // en.wiktionary eenyuu (Oromo), via kaikki.org "eenyuu /eːɲúː/ — who" https://en.wiktionary.org/wiki/eenyuu; IPA: Wiktionary IPA without the tone mark, since the row writes no tones (nyaachuu /ɲaːtʃuː)
+    wo: ["kan", "kan"],  // fr.wiktionary kan (wolof) "'''kan''' # Qui ? — Kii kan la ? : Qui est-ce ?" https://fr.wiktionary.org/wiki/kan; IPA: Regular Wolof spelling
+    syl: ["কে", "xe"],  // en.wiktionary ꠇꠦ (Sylheti), via kaikki.org "ꠇꠦ (xe) — who; genitive ꠇꠣꠞ (xar) whose" https://en.wiktionary.org/wiki/ꠇꠦ; IPA: Romanization xe; ꠇ = ক read /x/ as in the row (কান /xan, নাক /nax). Written in Bengali script like the rest of the row
   }
 };

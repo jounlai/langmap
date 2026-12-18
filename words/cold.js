@@ -553,6 +553,9 @@ WORDS.cold = {
     gan_ja: "leng",
     wuu_jx: "leng",
     ja_kanbun: "plain",
+    om: "plain",
+    mag: "thandha",
+    mai: "thandha",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1066,5 +1069,8 @@ WORDS.cold = {
     gan_ja: ["冷", "laŋ˥˧"],  // MCPDict 漢語方言發音字典, point 吉安 (char table from 《客赣方言比较研究》) "吉安: 冷 laŋ3"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
     wuu_jx: ["冷", "lã˨˩˨"],  // MCPDict 漢語方言發音字典, point 嘉興 (char table from 《嘉兴方言同音字汇》) "嘉興: 冷 lã4"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
     ja_kanbun: ["寒し", "samɯɕi"],  // 普及版 字通 (kotobank), 寒 — 古辞書の訓 "〔名義抄〕 サムシ・ヒヤカニ・ススシ…; 〔字鏡集〕 …サムシ; [字訓] さむい" https://kotobank.jp/word/寒; IPA: Kana reading サムシ; row's IPA style (熱し /atsɯɕi/, 良し /joɕi/)
+    om: ["qabbanaayaa", "kʼabːanaːjaː"],  // en.wiktionary qabbanaayaa (Oromo) "qabbanaayaa (adjective) — cold" https://en.wiktionary.org/wiki/qabbanaayaa; IPA: Row rule: q = kʼ (qola kʼola), doubled letters = length (guddaa ɡudːaː), y = j
+    mag: ["ठंढा", "ʈʰəɳɖʱaː"],  // IE-CoR Magahi COLD "Magahi | cold | ṭhaṅḍā | ठंढा" https://iecor.clld.org/; IPA: Homorganic nasal before ढ as row अंडा əɳɖaː
+    mai: ["ठंढा", "ʈʰəɳɖʱaː"],  // IE-CoR Maithili COLD "Maithili | cold | ṭhaṅḍā | ठंढा" https://iecor.clld.org/; IPA: Regular Devanagari reading (row ढील ɖʱiːl, ठनका ʈʰənkaː)
   }
 };

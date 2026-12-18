@@ -643,6 +643,11 @@ WORDS.root = {
     emy: "plain",
     th_n: "raak",
     th_s: "raak",
+    tn: "mudi",
+    ln: "plain",
+    om: "plain",
+    yo: "plain",
+    mag: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1256,5 +1261,10 @@ WORDS.root = {
     emy: ["wiʼ", "wiʔ"],  // Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "wi' n. root » wi > wi['] "root"; English–Classic Maya part: root wi'" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transliteration wi' with ' = glottal stop, as the row writes haʼ /haʔ/
     th_n: ["ฮาก", "haːk˥˧"],  // th.wiktionary ฮาก / ราก (ภาษาคำเมือง section); IDS Khamuang (Chiang Mai variety) 'root' "th.wikt: == ภาษาคำเมือง == {{IPA|nod|/haːk˦˨/|a=เชียงใหม่}} คำนาม: alternative form of ᩁᩣ᩠ᨠ; IDS 404: root | ha:k.4" https://th.wiktionary.org/wiki/ฮาก; IPA: Chiang Mai IPA from th.wiktionary; contour written ˥˧ as the row's เลือด lɯat˥˧ (same class, IDS tone 4)
     th_s: ["ราก", "raːk˥˩"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 root | la:k.4" https://github.com/lexibank/ids; IPA: IDS tone 4 = row ˥˩; l as IDS gives it [verifier: IDS 402: root la:k.4. Tone 4 = ˥˩ (เลือด lɯat˥˩). ร is written r, as in the row's ร้อย rɔːj (IDS lɔ:j) and รัก rak.]
+    tn: ["modi", "modi"],  // en.wiktionary Appendix:Bantu Swadesh lists (Tswana) + lexibank grollemundbantu S31 Tswana "root | Tswana | modi; grollemundbantu s31tswana root dì" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Plain Tswana letters read as written, as in the row (metsi /metsi/)
+    ln: ["ntína", "ntína"],  // en.wiktionary 'ntina' (Lingala) + Appendix:Bantu Swadesh lists (Lingala ntína) "Lingala ntina, noun: root; cause (borrowed from Bangi ntina); Swadesh: root | Lingala | ntína" https://en.wiktionary.org/wiki/ntina; IPA: Row writes Lingala IPA = spelling with tone accents (mokɛ́ /mokɛ́/)
+    om: ["hundee", "hundeː"],  // en.wiktionary 'hundee' (Oromo), via kaikki.org Oromo extract "Oromo hundee, noun: root; base, foundation" https://en.wiktionary.org/wiki/hundee; IPA: Oromo Qubee doubled vowel = long, as row (bishaan /biʃaːn/)
+    yo: ["gbòǹgbò", "ɡbòŋ̀ɡbò"],  // en.wiktionary 'gbongbo' (Yoruba) + Appendix:Niger-Congo Swadesh lists (gbòngbò) "Yoruba gbòǹgbò, Noun: plant root (yo-IPA gbòǹgbò)" https://en.wiktionary.org/wiki/gbongbo; IPA: Wiktionary yo-IPA from the tone-marked headword; row style gb = ɡb, tones kept (gbóná /ɡbóná/)
+    mag: ["जड़ी", "dʒəɽiː"],  // en.wiktionary Magahi 𑂔𑂚𑂲 (Kaithi), via kaikki.org Magahi extract "𑂔𑂚𑂲 (jaṛī): root. From Sanskrit जटा (jaṭā)" https://en.wiktionary.org/wiki/𑂔𑂚𑂲; IPA: Wiktionary romanization jaṛī; j = dʒ, ṛ = ɽ, short a = ə, ī = iː as row (बड़गो /bəɽɡoː/, नकटी /nəkʈiː/)
   }
 };

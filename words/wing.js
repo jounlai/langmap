@@ -594,6 +594,10 @@ WORDS.wing = {
     ko_em: "plain",
     vi_mid: "kenh",
     ja_kanbun: "yi",
+    zh_xa: "chi",
+    yo: "plain",
+    ln: "plain",
+    bar: "flugilaz",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1158,5 +1162,9 @@ WORDS.wing = {
     ko_em: ["ᄂᆞᆯ개", "nʌlɡɛ"],  // 우리말어휘역사사전, entry 날개 "鷄翅膀 ᄃᆞᆰ의 ᄂᆞᆯ개. ≪1690 역어유해 하:25ㄱ≫; 展翅 ᄂᆞᆯ개 펴다 搧翅 ᄂᆞᆯ개 붓다. ≪1748 동문유해 하:35ㄴ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=382&searchWord=%eb%82%a0%ea%b0%9c; IPA: Row style: ㆍ = ʌ (ᄀᆞ득ᄒᆞ다 kʌdɯkʰʌda), ㅐ = ɛ (새 sɛ), voiced ɡ after l
     vi_mid: ["cánh", "kaɲ˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "CÁNH : Cánh chim. / CÁNH TAY : Cánh tay." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: anh = aɲ (anh aɲ˧), sắc tone ˧˥
     ja_kanbun: ["翼", "tsɯbasa"],  // 普及版 字通 + デジタル大辞泉 漢字項目 (kotobank) 「翼」 "翼 [字音] ヨク [字訓] つばさ・たすける … [訓義] 1. つばさ; デジタル大辞泉: ［訓］つばさ たすける １ 鳥のつばさ。" https://kotobank.jp/word/翼; IPA: Kun つばさ in the row's style (月 tsɯki)
+    zh_xa: ["翅膀", "tsʰɿ˥˥ paŋ"],  // lexibank beidasinitic, Xi'an, concept 125 wing "XiAn-125_wing-1, tsʰɿ⁴⁵pɑŋ⁰, 翅 膀" https://github.com/lexibank/beidasinitic; IPA: Source transcription in the row's convention: the source's tone 45 is ˥˥ in this row (beida 雞蛋 tɕi²¹tæ̃⁴⁵ = row 鸡蛋 tɕi˨˩ tã˥˥), ɑ written a (beida liɑŋ⁰ = row 月亮 liaŋ), neutral tone unmarked
+    yo: ["apá", "akpá"],  // en.wiktionary apa (Yoruba), via kaikki.org "apá /ā.k͡pá/ — arm; wing; part, volume; direction, side" https://en.wiktionary.org/wiki/apa; IPA: Wiktionary IPA /ā.k͡pá/ in the row's style: mid tone unmarked, k͡p written kp (pa /kpa)
+    ln: ["lipapu", "lipapu"],  // en.wiktionary lipapu (Lingala) "Etymology: borrowed from Bobangi lipapu. Noun: # wing" https://en.wiktionary.org/wiki/lipapu; IPA: Lingala spelling is phonemic, and the row writes IPA the same as the spelling (likoló /likoló)
+    bar: ["Fligl", "ˈfliːɡ̊l̩"],  // en.wiktionary Fligl (Bavarian), via kaikki.org "Fligl /ˈfliːɡ̊l̩/, /ˈfliɐ̯ɡ̊l̩/ — wing" https://en.wiktionary.org/wiki/Fligl; IPA: Wiktionary IPA (first variant)
   }
 };

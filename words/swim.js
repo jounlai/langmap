@@ -496,6 +496,10 @@ WORDS.swim = {
     ko_hg: "plain",
     ko_jl: "plain",
     ar_gulf: "plain",
+    zh_xa: "you",
+    sn: "plain",
+    st: "plain",
+    yo: "plain",
   },
   family2: {
     hsn: "you",
@@ -956,5 +960,9 @@ WORDS.swim = {
     ko_hg: ["셈치다", "semtɕʰida"],  // 우리말샘 (opendict.korean.go.kr), 지역어(방언) entry 셈-치다 "셈-치다 「001」 「동사」 「방언」 ‘헤엄치다’의 방언(함남)." https://opendict.korean.go.kr/search/searchResult?query=셈치다; IPA: Regular hangul reading in row style (ㅔ=e as in row 세 /se/; ㅊ=tɕʰ; -다 /da/ after vowel as row 마시다 /maɕida/)
     ko_jl: ["시엄치다", "ɕiəmtɕʰida"],  // 우리말샘, 지역어(방언) entry 시엄-치다 "시엄-치다 「001」 ‘헤엄치다’의 방언 (전남)." https://opendict.korean.go.kr/search/searchResult?query=헤엄치다의 방언&dicType=3; IPA: Regular hangul reading; row ko_jl writes ㅓ as ə (별 /pjəl/, 섬 /səːm/); 시 /ɕi/
     ar_gulf: ["تسبح", "təsəbbəħ"],  // English Wiktionary, Gulf Arabic تسبّح (kaikki.org Gulf Arabic dump) "تسبح verb (تسبّح, form V, tasabbaḥ, non-past يتسبّح) /tə.səbːəħ/ — to swim, to bathe, to take a shower." https://en.wiktionary.org/wiki/تسبح; IPA: Source IPA /tə.səbːəħ/ (geminate written double as row أم /ʔumm/); past-stem citation as row نام /naːm/. Note polysemy swim/bathe
+    zh_xa: ["游水", "iou˨˦ fei˥˧"],  // lexibank liusinitic (Liu et al. 2007), Xi'an, concept 'swim' "XiAn | swim | iou²⁴ fei⁵³ | 游 水 (Liu2007); also fu²⁴ fei⁵³ 浮水" https://github.com/lexibank/liusinitic; IPA: Source IPA; tones 24/53 written as tone letters as in the row (水 fei˥˧)
+    sn: ["kushambira", "kuʃambira"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona) "swim | Shona | -shambira" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Infinitive ku- as row (kudya /kudja/); sh = ʃ as row (shiri /ʃiri/)
+    st: ["ho sesa", "ho sesa"],  // en.wiktionary 'sesa' (Sotho), via kaikki.org Sotho extract "Sotho sesa, verb: to swim" https://en.wiktionary.org/wiki/sesa; IPA: Infinitive ho as row (ho ja /ho dʒa/); plain letters read as written
+    yo: ["wẹ̀", "wɛ̀"],  // en.wiktionary 'wẹ' (Yoruba), via kaikki.org Yoruba extract + Appendix:Niger-Congo Swadesh lists (lúwẹ̀, wẹ̀) "Yoruba wẹ, verb: to swim; IPA /wɛ̀/" https://en.wiktionary.org/wiki/wẹ; IPA: Wiktionary IPA /wɛ̀/
   }
 };

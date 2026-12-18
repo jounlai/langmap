@@ -597,6 +597,15 @@ WORDS.lake = {
     cjy_lv: "hu",
     zh_kf: "hu",
     ko_em: "hu",
+    zh_wh: "hu",
+    zh_lz: "hu",
+    zh_zz: "hu",
+    sn: "njanja",
+    rn: "plain",
+    bar: "saiwiz",
+    mag: "plain",
+    mai: "plain",
+    ts: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1160,5 +1169,14 @@ WORDS.lake = {
     cjy_lv: ["湖", "xu˦˦"],  // MCPDict 漢語方言發音字典, point 離石 (char table from 《离石方言音系》) "離石: 湖 xu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
     zh_kf: ["湖", "xu˥˧"],  // MCPDict 漢語方言發音字典, point 開封 (char table from 《河南开封方言语音研究》) "開封: 湖 xu2"; IPA: Point reading; tone number converted via that point's tone table (agrees with row samples 水/火)
     ko_em: ["호슈", "hosju"],  // 우리말어휘역사사전 (NIKL), 호수 "호수는 18세기부터 한글로 표기된 호슈로 나타나고; '집 뒤ᄒᆡ 큰 호슈가 경치가 긔졀ᄒᆞ다' ≪1764년이후 일동장유가 4:6ㄱ≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=16538; IPA: Regular hangul values; source dates the ㅅ+ㅠ→ㅜ monophthongisation later (호수 from 20th c.), so /sju/ (row keeps j: 졎 /tɕjət/)
+    zh_wh: ["湖", "xu˨˩˧"],  // MCPDict 武漢 (《武汉方言研究》) "武漢 湖 xu2 (陽平 = 213)"; IPA: 陽平=213 as in the row's 蓝 nan˨˩˧
+    zh_lz: ["湖", "xu˥˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "蘭州 湖 xu2 (陽平 53)"; IPA: 阳平 ˥˧ as row 鱼 y˥˧
+    zh_zz: ["湖", "xu˦˨"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) "鄭州 湖 xu2 (陽平 42)"; IPA: 阳平 ˦˨ as row 鱼 y˦˨
+    sn: ["nyanza", "ɲanza"],  // en.wiktionary nyanza (Shona) "nyanza (noun) — lake" https://en.wiktionary.org/wiki/nyanza; IPA: Regular orthography: ny = ɲ (row inyoni-type spellings; kudya kudja)
+    rn: ["ikiyaga", "ikijaɡa"],  // matana.de Kirundi–English dictionary "ikiyaga (ibi-) class 4 — lake, ocean; lake ▶ ikiyaga, itanganyika" https://www.matana.de/index1.php?deep&q=lake; IPA: Row orthography rule (y = j, g = ɡ); no long vowel marked
+    bar: ["See", "sɛː"],  // en.wiktionary See (Bavarian) "See /ˈsɛi̯/, /ˈsɛː/, /ˈsɛɐ̯/ — lake" https://en.wiktionary.org/wiki/See; IPA: Wiktionary IPA (second variant); no stress mark on monosyllables as row (Mo moː)
+    mag: ["झील", "dʒʱiːl"],  // IE-CoR Magahi LAKE "Magahi | lake | jhīl | झील" https://iecor.clld.org/; IPA: Regular Devanagari reading
+    mai: ["झील", "dʒʱiːl"],  // IE-CoR Maithili LAKE "Maithili | lake | jhīl | झील" https://iecor.clld.org/; IPA: Regular Devanagari reading
+    ts: ["tiva", "tiβa"],  // en.wiktionary tiva (Tsonga) "tiva (class 5/6, pl. mativa) — lake" https://en.wiktionary.org/wiki/tiva; IPA: Row writes v as β (misava misaβa)
   }
 };

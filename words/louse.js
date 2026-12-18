@@ -768,6 +768,12 @@ WORDS.louse = {
     mh: "plain",
     moh: "plain",
     h_tagalog: "kutu",
+    zh_db: "srik",
+    hsn: "srik",
+    gan: "plain",
+    zh_xa: "plain",
+    st: "nda",
+    mag: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1498,5 +1504,11 @@ WORDS.louse = {
     mh: ["kij", "kitʲ"],  // Wiktionary (Marshallese entry 'kij', via kaikki.org) "kij — noun: louse; flea; bug; IPA [kitʲ], /kitʲ/"; IPA: Wiktionary /kitʲ/; the row writes j as tʲ the same way (jijet /tʲitʲɛtʲ/)
     moh: ["otsì:non", "odzìːnũ"],  // Wiktionary (Mohawk entry 'otsì꞉non', via kaikki.org) "otsì꞉non — noun: louse"; IPA: Mohawk spelling read the way the row reads it: ts between vowels = dz (otsénhaʼ /odzʌ̃́haʔ/), : = long vowel, final on = ũ (onón:tsi /onṹːtsi/)
     h_tagalog: ["ᜃᜓᜆᜓ", "ˈkuto"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1860 ed.; 1754 ed. '& Coto ... Piojo, que se cria en la caveza') "COTO. pp. Piojo que se cria en la cabeza." https://archive.org/details/vocabulariodela00sanlgoog; IPA: Noceda pp. (penultimate stress); en.wiktionary kuto 'louse' with plain tl-pr (malumay)
+    zh_db: ["虱子", "ʂʅ˦ tsɨ"],  // lexibank liusinitic (Liu et al. 2007) Harbin 114_louse "Haerbin,114_louse,ʂʅ⁴⁴ tsɿ⁰,虱 子" https://github.com/lexibank/liusinitic; IPA: Yinping 44 written ˦ in the row; row writes 狮子 ʂʅ˦ tsɨ
+    hsn: ["虱婆子", "sɿ˨˦ po˩˧ tsɿ"],  // lexibank liusinitic Changsha 114_louse "Changsha,114_louse,sɿ²⁴ po¹³ tsɿ⁰,虱 婆 子" https://github.com/lexibank/liusinitic; IPA: 入声 24 → ˨˦, 阳平 13 → ˩˧ as row (婆 po˩˧ in 沙婆); neutral 子 untoned
+    gan: ["虱", "sət˥"],  // lexibank liusinitic Nanchang 114_louse "Nanchang,114_louse,sət⁵,虱" https://github.com/lexibank/liusinitic; IPA: Liu phonemic form; entering tone ˥ with -t as row 一 it˥
+    zh_xa: ["虱", "sei˨˩"],  // lexibank liusinitic XiAn 114_louse + MCPDict 西安 "XiAn,114_louse,sei²¹,虱; MCPDict 西安 虱 sei1" https://github.com/lexibank/liusinitic; IPA: 阴平 21 = ˨˩ as row 黑 xei˨˩
+    st: ["nta", "nta"],  // en.wiktionary nta (Sotho) "nta (noun) — louse" https://en.wiktionary.org/wiki/nta; IPA: Regular orthography, surface equals IPA
+    mag: ["पिल्लू", "pilːuː"],  // IE-CoR Magahi LOUSE "Magahi | louse | pillū | पिल्लू" https://iecor.clld.org/; IPA: Geminate written with ː as row हड्डी həɖːiː
   },
 };

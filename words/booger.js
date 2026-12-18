@@ -188,6 +188,8 @@ WORDS.booger = {
     nci: "nosedung",
     ko_bus: "crust",
     ko_yb: "crust",
+    yo: "crust",
+    acw: "plain",
   },
   routes: {
     nosedung: {"color":"#92400e","emoji":"💩","en":"the nose's dung (鼻屎, crotte de nez, tahi hidung)","ja":"鼻のふん (鼻屎, crotte de nez, tahi hidung)","ko":"코의 똥 (鼻屎, crotte de nez, tahi hidung)","zh":"鼻子的屎 (鼻屎, crotte de nez, tahi hidung)","yue":"鼻嘅屎 (鼻屎, crotte de nez, tahi hidung)","vi":"phân của mũi (鼻屎, crotte de nez, tahi hidung)","th":"ขี้ของจมูก (鼻屎, crotte de nez, tahi hidung)","id":"tahi hidung (鼻屎, crotte de nez, tahi hidung)","hi":"नाक की टट्टी (鼻屎, crotte de nez, tahi hidung)","de":"der Kot der Nase (鼻屎, crotte de nez, tahi hidung)","fr":"la crotte du nez (鼻屎, crotte de nez, tahi hidung)","it":"la cacca del naso (鼻屎, crotte de nez, tahi hidung)","es":"la caca de la nariz (鼻屎, crotte de nez, tahi hidung)","pt":"o cocó do nariz (鼻屎, crotte de nez, tahi hidung)","ru":"носовой помёт (鼻屎, crotte de nez, tahi hidung)","uk":"носовий послід (鼻屎, crotte de nez, tahi hidung)","ar":"براز الأنف (鼻屎، crotte de nez، tahi hidung)","he":"צואת האף (鼻屎, crotte de nez, tahi hidung)","sw":"mavi ya pua (鼻屎, crotte de nez, tahi hidung)"},
@@ -324,5 +326,7 @@ WORDS.booger = {
     nci: ["yacacuitlatl", "jakaˈkʷitɬatɬ"],  // Molina 1571 Vocabulario, cited in en.wiktionary 'yacacuitlatl' (Classical Nahuatl) "M Ocos de narizes. yacacuitlatl … 'nasal mucus'; IPA [ja.kaˈkʷi.t͡ɬat͡ɬ]" https://en.wiktionary.org/wiki/yacacuitlatl; IPA: Wiktionary pronunciation, tie bars dropped to match row (tlētl /tɬeːtɬ)
     ko_bus: ["코따까리", "kʰot͈ak͈aɾi"],  // 우리말샘 (opendict.korean.go.kr), entry 코-따까리 "코-따까리 「001」 ‘코딱지’의 방언(경상, 중국 흑룡강성)." https://opendict.korean.go.kr/search/searchResult?query=코딱지; IPA: Regular Hangul reading in the row's narrow style (tense ͈, aspirated ʰ, intervocalic ɾ), as in ko_bus 코끼리 kʰok͈iɾi
     ko_yb: ["코딱쟁이", "kʰot͈ak̚tɕ͈ɛŋi"],  // 우리말샘, entry 코-딱쟁이 "코-딱쟁이 「001」 ‘코딱지’의 방언(경기, 경북, 중국 길림성)." https://opendict.korean.go.kr/search/searchResult?query=코딱지; IPA: Regular Hangul reading. Copied the pattern of sibling ko_jl 케딱쟁이 kʰet͈ak̚tɕ͈ɛŋi. Yanbian is in Jilin province (중국 길림성).
+    yo: ["èépá", "èékpá"],  // English Wiktionary, Yoruba entry 'eepa' / èépá (kaikki Yoruba dump) "èépá /èé.k͡pá/ — scab, scar; crumb, crust; dried nasal mucus. Contraction of èpípá." https://en.wiktionary.org/wiki/eepa; IPA: Wiktionary IPA /èé.k͡pá/, written without dots/tie as the row does (gbóná /ɡbóná/)
+    acw: ["مخطان", "muxˈtˤaːn"],  // English Wiktionary, Hijazi Arabic entry مخطان (kaikki Hijazi Arabic dump) "مُخْطَان (muḵṭān) m, pl. مَخَاطِين /mux.ˈtˤaːn/ — booger; mucus. Inherited from Arabic مُخَاط" https://en.wiktionary.org/wiki/%D9%85%D8%AE%D8%B7%D8%A7%D9%86; IPA: Wiktionary IPA, stress mark kept as row's موية /ˈmoːja/
   },
 };

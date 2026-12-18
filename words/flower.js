@@ -663,6 +663,12 @@ WORDS.flower = {
     ko_hg: "plain",
     ko_bus: "plain",
     ko_jl: "plain",
+    zh_db: "hua",
+    afb: "plain",
+    syl: "phulla",
+    mag: "phulla",
+    bal: "plain",
+    wo: "plain",
   },
   family2: {
     ku: "gul",
@@ -1296,5 +1302,11 @@ WORDS.flower = {
     ko_hg: ["꼳", "k͈ot̚"],  // 우리말샘, 지역어(방언) entry 꼳 "꼳 「001」 「명사」 「방언」 ‘꽃’의 방언(강원, 경상, 함경)." https://opendict.korean.go.kr/search/searchResult?query=꼳; IPA: Regular hangul reading; same as standard ko 꽃 /k͈ot̚/ (final ㄷ unreleased)
     ko_bus: ["꼳", "k͈ot̚"],  // 우리말샘, 지역어(방언) entry 꼳 "꼳 「001」 「명사」 「방언」 ‘꽃’의 방언(강원, 경상, 함경)." https://opendict.korean.go.kr/search/searchResult?query=꼳; IPA: Regular hangul reading; standard ko 꽃 /k͈ot̚/
     ko_jl: ["꽅", "k͈ot̚"],  // 우리말샘, 지역어(방언) entry 꽅 「002」 "꽅 「002」 「명사」 「방언」 ‘꽃’의 방언(강원, 경기, 경상, 전남, 충청)." https://opendict.korean.go.kr/search/searchResult?query=꽅; IPA: Regular hangul reading; final ㅌ neutralised to t̚ as in standard 꽃 /k͈ot̚/
+    zh_db: ["花儿", "xuaɻ˦"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv "Haerbin 56_flower 花 xuar⁴⁴ (erhua)"; IPA: source tone to Chao letter; erhua written ɻ as row 小孩儿
+    afb: ["زهرة", "zəhrə"],  // en.wiktionary زهرة, Gulf Arabic section "زهرة zahra /ˈzəhrə/ — flower; cauliflower; dice" https://en.wiktionary.org/wiki/زهرة; IPA: Wiktionary IPA, stress mark dropped (as ar_gulf flower zəhrə)
+    syl: ["ফুল", "ful"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠚꠥꠟ fúl /fúl/ — flower (from Sanskrit phulla)" https://en.wiktionary.org/wiki/ꠚꠥꠟ; IPA: Wiktionary IPA; tone accent dropped as in the row
+    mag: ["फूल", "pʰuːl"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to the row's Devanagari "𑂤𑂴𑂪 phūl — flower" https://en.wiktionary.org/wiki/𑂤𑂴𑂪; IPA: romanization phūl; row Devanagari values
+    bal: ["پل", "pull"],  // en.wiktionary پل (Baluchi); flower translations 'Baluchi: پل tr=pull' "پل pull — flower" https://en.wiktionary.org/wiki/پل; IPA: romanization pull; row writes geminates doubled (مم mamm)
+    wo: ["ntortor", "ntɔrtɔr"],  // en.wiktionary flower translations (reproductive structure in angiosperms) "Wolof: {{t|wo|ntortor}}" https://en.wiktionary.org/wiki/flower; IPA: regular Wolof orthography: o = ɔ (row loxo lɔxɔ)
   }
 };

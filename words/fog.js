@@ -530,6 +530,9 @@ WORDS.fog = {
     ko_jl: "plain",
     ko_bus: "plain",
     th_s: "mok",
+    so: "plain",
+    yo: "plain",
+    za: "mok",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1025,5 +1028,8 @@ WORDS.fog = {
     ko_jl: ["안개 / 우네", "anɡɛ / une"],  // 우리말샘 우네「001」; Robbeets et al. 2021 (lexibank robbeetsaltaic) Jeolla "우네「001」「명사」「방언」 ‘안개’의 방언(강원, 경상, 전남); robbeetsaltaic 209_fogn SouthernJeolla uney, NorthernJeolla ankay" https://opendict.korean.go.kr/search/searchResult?query=우네; IPA: Hangul reading (both forms); 안개 as the ko_hg cell anɡɛ
     ko_bus: ["우네", "une"],  // 우리말샘 우네「001」 "우네「001」「명사」「방언」 ‘안개’의 방언(강원, 경상, 전남)" https://opendict.korean.go.kr/search/searchResult?query=우네; IPA: Hangul reading, regular
     th_s: ["หมอก", "mɔːk˨˩"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 fog | mɔ:k.8" https://github.com/lexibank/ids; IPA: IDS tone 8 = row ˨˩ (row แมงสาบ saːp˨˩ = IDS sa:p.8)
+    so: ["caad", "ʕaːd"],  // English Wiktionary, Somali entry 'caad' (kaikki Somali dump) "caad m — fog" https://en.wiktionary.org/wiki/caad; IPA: Somali orthography rule used by row: c = /ʕ/ (cun /ʕun/), aa = /aː/
+    yo: ["kùrukùru", "kùɾūkùɾū"],  // English Wiktionary, Yoruba entry 'kurukuru' (kaikki Yoruba dump) "kùrukùru /kù.ɾū.kù.ɾū/ — fog, mist" https://en.wiktionary.org/wiki/kurukuru; IPA: Wiktionary IPA; row marks mid tone with macron in IPA (kékeré /kékēɾé/)
+    za: ["mok", "moːk˧˥"],  // English Wiktionary, Zhuang entry 'mok' (kaikki Zhuang dump); 'fog' translation table (Zhuang: mok) "mok (Sawndip 瞙 or 漠 …) /moːk˧˥/ — fog. From Proto-Tai *ʰmoːkᴰ, from Old Chinese 霧" https://en.wiktionary.org/wiki/mok; IPA: Wiktionary Standard Zhuang IPA with tone letters, as row
   }
 };

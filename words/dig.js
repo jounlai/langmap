@@ -534,6 +534,12 @@ WORDS.dig = {
     yue_ts: "plain",
     yue_gz: "plain",
     yue_zs: "plain",
+    gan: "wa",
+    sn: "plain",
+    tn: "cimba",
+    ts: "plain",
+    rw: "plain",
+    so: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1036,5 +1042,11 @@ WORDS.dig = {
     yue_ts: ["掘", "kut˧˨"],  // MCPDict 台山 "MCPDict 台山: 掘 kut˧˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent yue uses 掘
     yue_gz: ["掘", "kʋɐt̚˨˨"],  // MCPDict 化州 "MCPDict 化州: 掘 kʋɐt̚˨˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
     yue_zs: ["掘", "kʷɐt˧"],  // MCPDict 中山 "MCPDict 中山: 掘 kʷɐt˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    gan: ["挖", "ua˦˨"],  // lexibank liusinitic (Liu et al. 2007), Nanchang, concept 'dig' "Nanchang | dig | ua⁴² | 挖 (Liu2007)" https://github.com/lexibank/liusinitic; IPA: Source IPA; Nanchang tone 42 as in the row (妈 m̩˦˨)
+    sn: ["kuchera", "kutʃera"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona) "dig | Shona | -chera, -tukumbam" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Infinitive ku- as row (kudya); ch = tʃ as row (chitaka /tʃitaka/)
+    tn: ["go epa", "χo ɛpa"],  // en.wiktionary Appendix:Bantu Swadesh lists (Tswana) 'êpa' "dig | Tswana | êpa" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Infinitive go /χo/ as row (go ja /χo dʒa/); vowels read as written [verifier: Swadesh confirms Tswana dig êpa, but the source's ê marks /ɛ/, as the row writes mmê /mːɛ/ and rrê /rːɛ/; IPA corrected from χo epa to χo ɛpa]
+    ts: ["ku cela", "ku tʃela"],  // en.wiktionary Appendix:Bantu Swadesh lists (Tsonga) "dig | Tsonga | cela" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Infinitive ku as row; Tsonga c = tʃ
+    rw: ["gucukura", "ɡutʃukuɾa"],  // en.wiktionary Appendix:Bantu Swadesh lists (Rwanda) "dig | Rwanda | gucukura" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Kinyarwanda c = tʃ (row agacurama /aɡatʃuɾama/), r = ɾ (kurya /kuɾja/)
+    so: ["qod", "qod"],  // en.wiktionary 'qodid' (Somali), via kaikki.org Somali extract "Somali qodid, verb: to dig" https://en.wiktionary.org/wiki/qodid; IPA: Row cites Somali verbs by imperative stem (cun, cab, dabaal, dil); qod is the stem of infinitive qodid; phonemic spelling
   }
 };

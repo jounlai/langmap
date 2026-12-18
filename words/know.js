@@ -617,6 +617,12 @@ WORDS.know = {
     tn: "plain",
     egy: "plain",
     ja_kg: "sir",
+    zh_db: "tre",
+    hsn: "plain",
+    gan: "plain",
+    ln: "plain",
+    pnb: "gneh",
+    mag: "gneh",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1211,5 +1217,11 @@ WORDS.know = {
     tn: ["go itse", "χo itse"],  // Botswana-UPenn Partnership, Basic Setswana (2008) "I don't know. — Ga ke itse; I only speak a little Setswana — Ke itse Setswana go le go nnye" https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf; IPA: Regular orthography; row go = χo
     egy: ["𓂋𓐍𓏛", "rex"],  // Wiktionary 'rḫ' (Egyptian), citing Allen, Middle Egyptian 2nd ed. 2010 and Hoch, Middle Egyptian Grammar 1997 "rḫ 𓂋𓐍𓏛 — verb (stative/perfect): to know something, to be acquainted with; Egyptological pronunciation /rɛx/ 'rekh'" https://en.wiktionary.org/wiki/rḫ; IPA: Egyptological conventional pronunciation stated by source; row writes ɛ as e (sedʒem, nefer, peter) and ḫ as x (xemetuː)
     ja_kg: ["知っ", "ɕiʔ"],  // JLect, entry しっ【知っ】, Kyushu (Kagoshima) "Kyushu (Kagoshima) しっ【知っ】 shiq · shi' Pronunciation: /siQ/ [ɕiʔ] — Verb: To know. Cognate with standard Japanese しる【知る】" https://www.jlect.com/entry/5661/shiq-shi'/; IPA: JLect IPA [ɕiʔ]. The citation form ends in a glottal stop, like the row's 火っ /çiʔ/
+    zh_db: ["知道", "tʂʅ˦ tau˥˧"],  // lexibank liusinitic Harbin 189_know; beidasinitic Shenyang 672_know "Haerbin,189_know,tʂʅ⁴⁴ tau⁵³,知 道; Shenyang 知道" https://github.com/lexibank/liusinitic; IPA: Liu tones: 44→˦, 53→˥˧ as row (大 ta˥˧)
+    hsn: ["晓得", "ɕiau˦˩ tɤ"],  // lexibank liusinitic Changsha 189_know; beidasinitic Changsha 672_know "Changsha,189_know,ɕiau⁴¹ tə⁰,晓 得; beida ɕiau⁴¹tə²⁴ 曉得" https://github.com/lexibank/liusinitic; IPA: Row writes Liu's ə as ɤ (黑 xə → xɤ˨˦); neutral 得 untoned
+    gan: ["晓得", "ɕiɛu˨˩˧ tɛt"],  // lexibank liusinitic Nanchang 189_know; beidasinitic Nanchang 672_know "Nanchang,189_know,ɕiɛu²¹³ tɛt⁰,晓 得; beida ɕiɛu²¹³tɛt⁵" https://github.com/lexibank/liusinitic; IPA: 上 ˨˩˧; neutral 得 untoned; row 德 tɛt
+    ln: ["koyéba", "kojéba"],  // en.wiktionary yéba (Lingala) "yéba /je˥.ba˩/ — to know" https://en.wiktionary.org/wiki/yéba; IPA: Row verbs are ko- infinitives with surface tone marks (kolía, komɛ́la); y = j
+    pnb: ["جاننا", "dʒaːɳnaː"],  // en.wiktionary ਜਾਣਨਾ / جاننا (Punjabi, Shahmukhi جاݨنا) "ਜਾਣਨਾ (Shahmukhi جاننا) /d͡ʒäːɳ.näː/ — to know, to understand" https://en.wiktionary.org/wiki/جاننا; IPA: Wiktionary IPA; row writes ä as aː (کھانا kʰaːɳaː), tie bar dropped
+    mag: ["जानना", "dʒaːnnaː"],  // IE-CoR Magahi KNOW "Magahi | know | jānanā | जानना" https://iecor.clld.org/; IPA: Row verbs in -ना (पीना piːnaː); ज = dʒ as row जापान
   }
 };

@@ -634,6 +634,13 @@ WORDS.see = {
     jup: "plain",
     bar: "sekw",
     pal: "daih",
+    zh_cq: "plain",
+    zh_tj: "plain",
+    zh_lz: "plain",
+    zh_zz: "plain",
+    zh_db: "plain",
+    ln: "bona",
+    bal: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1247,5 +1254,12 @@ WORDS.see = {
     jup: ["key", "kej"],  // WOLD Hup vocabulary "'to see': key- [k e j]" https://wold.clld.org/; IPA: WOLD segments; bare stem
     bar: ["segn", "ˈsɛːŋ"],  // English Wiktionary, Bavarian entry segn "IPA /ˈsɛːŋ/ [ˈse̞ːŋ] ... to see" https://en.wiktionary.org/wiki/segn; IPA: Source phonemic IPA
     pal: ["𐭣𐭩𐭲𐭭", "diːdan"],  // D. N. MacKenzie, A Concise Pahlavi Dictionary (1971) ""dīdan, wēn- [HZYTWN-tn' < A √hzy; dytn', wyn- | M dydn, wyn-, N —, bīn-] see."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription dīdan; phonetic spelling dytn' written in the row's Inscriptional Pahlavi letters (as xwardan 𐭧𐭥𐭫𐭲𐭭)
+    zh_cq: ["看", "kʰan˨˩˧"],  // MCPDict 重慶 (《重庆方言志》) "重慶 看 kʰan5 (去); kʰan1 (陰平, 看守)"; IPA: 去声 reading; row writes 去 as ˨˩˧ (大 ta˨˩˧)
+    zh_tj: ["看", "kʰan˥˧"],  // MCPDict 天津 (《天津话音档》) "天津 看 kʰan5 {~见}; kʰan1 {~门}"; IPA: 去=53 as row 大 tɑ˥˧
+    zh_lz: ["看", "kʰɛ̃˩˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "蘭州 看 kʰɛ̃5 {~見}; kʰɛ̃1 {~守}"; IPA: 去声=13, written ˩˧ in the row (大 ta˩˧); ɛ̃ as row 干 kɛ̃˧˩
+    zh_zz: ["看", "kʰan˧˩˨"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) "鄭州 看 kʰan5 {~見}; kʰan1 {~守}"; IPA: 去声 written ˧˩˨ in the row (大 ta˧˩˨)
+    zh_db: ["看", "kʰan˥˧"],  // lexibank beidasinitic Shenyang 500_looksee; liusinitic Harbin 69_see "Shenyang,500_looksee,kʰan⁴¹,看; Haerbin,69_see,kʰan⁵³ tɕian⁰,看見" https://github.com/lexibank/beidasinitic; IPA: 去声 written ˥˧ in the row (大 ta˥˧)
+    ln: ["komɔ́nɔ", "komɔ́nɔ"],  // en.wiktionary mɔ́nɔ (Lingala) "mɔ́nɔ — to see; to perceive" https://en.wiktionary.org/wiki/mɔ́nɔ; IPA: ko- infinitive as row (komɛ́la); surface equals IPA
+    bal: ["گندگ", "ɡindaɡ"],  // en.wiktionary گندگ (Baluchi); IE-CoR Balochi SEE gendīt "گندگ (gindag) /ɡɪnd̪.əɡ/ — to see" https://en.wiktionary.org/wiki/گندگ; IPA: Wiktionary IPA in the row's infinitive spelling (نندگ nindaɡ)
   }
 };

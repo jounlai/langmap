@@ -559,6 +559,15 @@ WORDS.hear = {
     zh_kf: "ting",
     zh_jiao: "ting",
     ja_kanbun: "kik",
+    zh_db: "ting",
+    zh_xa: "ting",
+    zh_jh: "ting",
+    hsn: "ting",
+    gan: "ting",
+    azb: "esit",
+    pnb: "klew",
+    syl: "klew",
+    ff: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1088,5 +1097,14 @@ WORDS.hear = {
     zh_kf: ["听见", "tʰiəŋ˨˦ tɕian˧˩˨"],  // MCPDict 漢語方言發音字典, point 開封 (char table from 《河南开封方言语音研究》) "開封: 聽 tʰiəŋ1; 見 tɕian5"; IPA: Point readings; tone numbers converted via that point's tone table (agrees with row samples 水/火)
     zh_jiao: ["听见", "tʰiəŋ˨˩˧ tɕiã˦˨"],  // MCPDict 漢語方言發音字典, point 青島 (char table from 《青岛话音档》) "青島: 聽 tʰiəŋ1; 見 tɕiã2"; IPA: Point readings; tone numbers converted via that point's tone table (agrees with row samples 水/火)
     ja_kanbun: ["聞く", "kikɯ"],  // 普及版 字通 (kotobank), 聞 — 古辞書の訓 "〔名義抄〕聞 キク・キコユ・ホガラカナリ・カグ・キコシメス; デジタル大辞泉 ［訓］ きく きこえる" https://kotobank.jp/word/聞; IPA: Kana reading キク; row's IPA style (飲む /nomɯ/)
+    zh_db: ["听见", "tʰiŋ˦ tɕian˥˧"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv "Haerbin 137_hear 聽見 tʰiŋ⁴⁴ tɕian⁵³"; IPA: source tone digits converted to Chao tone letters
+    zh_xa: ["听见", "tʰiŋ˨˩ tɕiæ̃"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv "XiAn 137_hear 聽見 tʰiŋ²¹ tɕiæ̃⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked
+    zh_jh: ["听见", "tʰin˦˦ tɕien˦˦"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanjing) "Nanjing 137_hear 聽見 tʰin⁴⁴⁻⁴² tɕien⁴⁴⁻²²"; IPA: citation tones before sandhi, converted to Chao letters
+    hsn: ["听见", "tʰin˧˧ tɕiẽ˥˥"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Changsha) "Changsha 137_hear 聽見 tʰin³³ tɕiẽ⁵⁵"; IPA: source tone digits to Chao letters
+    gan: ["听见", "tʰiaŋ˦˨ tɕiɛn˦˥"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanchang) "Nanchang 137_hear 聽見 tʰiaŋ⁴² tɕiɛn⁴⁵"; IPA: source tone digits to Chao letters
+    azb: ["ائشیتمک", "eʃitˈmæk"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "eşitmək IPA [eʃitˈmæk] — to hear" https://en.wiktionary.org/wiki/eşitmək; IPA: Wiktionary IPA
+    pnb: ["سݨنا", "sʊɳnaː"],  // en.wiktionary ਸੁਣਨਾ (Punjabi), Shahmukhi سُݨنا "ਸੁਣਨਾ / سُݨنا suṇnā — to hear, to listen" https://en.wiktionary.org/wiki/ਸੁਣਨਾ; IPA: regular reading of suṇnā in the row's infinitive style (کھانا kʰaːɳaː)
+    syl: ["হুনা", "huna"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠢꠥꠘꠣ huna /ɦuna/ — to hear; to listen (infinitive)" https://en.wiktionary.org/wiki/ꠢꠥꠘꠣ; IPA: Wiktionary IPA, ɦ written h as in the row (হুংগা huŋɡa)
+    ff: ["nande", "nande"],  // en.wiktionary nanugol (Fula), alternative form nande "nanugol (alt. nande) — to hear, understand" https://en.wiktionary.org/wiki/nanugol; IPA: regular Fula orthography; -de infinitive as the row
   }
 };

@@ -400,6 +400,7 @@ WORDS.bicycle = {
     to: "two",
     bru: "pedal",
     saq: "two",
+    wo: "swift",
   },
   family2: {
     ln: "swift",
@@ -421,6 +422,7 @@ WORDS.bicycle = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        wo: "loan",
         saq: "loan",
         bru: "loan",
         to: "loan",
@@ -763,6 +765,7 @@ WORDS.bicycle = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        wo: "velociped",
         saq: "bicycle",
         bru: "plain",
         to: "bicycle",
@@ -1443,5 +1446,6 @@ WORDS.bicycle = {
     to: ["pasikala", "pasikala"],  // fr.wiktionary bicyclette, translation table (tongien) "* {{T|to}} : {{trad-|to|pasikala}}" https://fr.wiktionary.org/wiki/bicyclette; IPA: regular Tongan spelling, no stress marked like the row (vakapuna vakapuna)
     bru: ["sễ dap", "seː daːp"],  // SIL Webonary, Bru (Eastern Bru) dictionary "sễ dap ເຊ້ ດາບ seː daːp NP bicycle xe đạp ລົດຖີບ" https://www.webonary.work/bru/?s=bicycle; IPA: the dictionary's own phonemic transcription (loan from Vietnamese xe đạp)
     saq: ["mpasikili", "mpasikili"],  // SIL Webonary, Samburu dictionary "mpasikili m-pasikíli Eng. pl. mpasikilini m-pasikiliní n. f. bicycle" https://www.webonary.work/samburu/?s=bicycle; IPA: the dictionary's transcription m-pasikíli without the tone mark or hyphen (row style: nkare /ŋkare)
+    wo: ["welo", "wɛlɔ"],  // fr.wiktionary welo (wolof) "'''welo''' # Le vélo." https://fr.wiktionary.org/wiki/welo; IPA: Regular Wolof spelling: e = ɛ, o = ɔ, as in the row (nen /nɛn, ndox /ndɔx)
   }
 };

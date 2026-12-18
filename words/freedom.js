@@ -441,6 +441,7 @@ WORDS.freedom = {
     wa: "people",
     rif: "plain",
     ja_oki: "self",
+    rn: "plain",
   },
   family2: {
     hi: "noble",
@@ -462,6 +463,7 @@ WORDS.freedom = {
     method: {
       label: {"en":"Coinage","ja":"作り方","ko":"조어 방식","zh":"造词法","yue":"造詞法","vi":"Cách tạo từ","th":"วิธีสร้างคำ","id":"Pembentukan","hi":"रचना","de":"Wortbildung","fr":"Formation","it":"Formazione","es":"Formación","pt":"Formação","ru":"Образование","uk":"Творення","ar":"طريقة الصياغة","he":"דרך היצירה","sw":"Uundaji"},
       family: {
+        rn: "plain",
         ja_oki: "shift",
         rif: "loan",
         wa: "loan",
@@ -847,6 +849,7 @@ WORDS.freedom = {
     lineage: {
       label: {"en":"Lineage","ja":"系統","ko":"계통","zh":"源流","yue":"源流","vi":"Nguồn gốc","th":"ที่มา","id":"Asal-usul","hi":"वंश","de":"Herkunft","fr":"Lignée","it":"Origine","es":"Linaje","pt":"Linhagem","ru":"Происхождение","uk":"Походження","ar":"الأصل","he":"מוצא","sw":"Asili"},
       family: {
+        rn: "plain",
         ja_oki: "ziyou",
         rif: "plain",
         wa: "liber",
@@ -1612,5 +1615,6 @@ WORDS.freedom = {
     wa: ["lîbèrté", "liːbɛʁte"],  // en.wiktionary 'freedom' translation table (Walloon) "state of not being imprisoned or enslaved: Walloon: {{tt|wa|lîbèrté|f}}" https://en.wiktionary.org/wiki/freedom; IPA: Walloon Feller orthography as the row: î = iː (row rire ʁiːʁ), è = ɛ, é = e, r = ʁ
     rif: ["ⵜⵉⵔⴻⵍⵍⵉ", "θɪɾəlːɪ"],  // en.wiktionary Tarifit tiřelli "tiřelli [θɪ.ɾəl.lɪ] 'freedom'"; IPA: Wiktionary IPA, gemination as ː per row
     ja_oki: ["自由", "dʑijuː"],  // en.wiktionary Okinawan 自由 "自由 /d͡ʑijuː/ 'freedom, liberty'; borrowed from Japanese"; IPA: Wiktionary IPA
+    rn: ["umwidegemvyo", "umwiːdeɡeːmvjo"],  // matana.de Kirundi–English dictionary "freedom ▶ umwīdegēmvyo, ubwigēnge; umw īdegēmvyo class 2 ▶ liberty, freedom" https://www.matana.de/index1.php?deep&q=freedom; IPA: Dictionary macrons ī, ē = long vowels; vy = vj
   }
 };

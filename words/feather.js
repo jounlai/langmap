@@ -594,6 +594,9 @@ WORDS.feather = {
     pal: "pornom",
     txg: "mul",
     emy: "plain",
+    gan: "plain",
+    sn: "plain",
+    rn: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1160,5 +1163,8 @@ WORDS.feather = {
     pal: ["𐭯𐭫", "parr"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) ""parr [pl | M pr, N ~] feather, wing."" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription (geminate as in row purr 𐭯𐭥𐭫); spelling pl
     txg: ["𗁲", "mej˧˥"],  // Wiktionary Tangut entry 𗁲 (via kaikki.org dump) "𗁲 character: "hair; feather"; derived terms read *mej² (e.g. 𗁲𗜭 *mej² dạ¹); from Proto-Sino-Tibetan *r-murl" https://kaikki.org/dictionary/Tangut/; IPA: Reconstruction *mej², with tone 2 written ˧˥ as in the row (water 𗋽 zjɨr˧˥, good new˧˥). Polysemy with hair (the hair cell is empty)
     emy: ["pach", "patʃ"],  // Boot 2009, Classic Maya–English Vocabulary ""pach n. skin, hide; feathers » pa-chi > pach 'skin, hide; feathers'"" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transcription, ch = tʃ as in row (chum tʃum). Polysemy with skin
+    gan: ["羽毛", "y˨˩˧ mau˦˥"],  // lexibank liusinitic (Liu et al. 2007), Nanchang, concept 'feather' "Nanchang | feather | y²¹³ mau⁴⁵ | 羽 毛 (Liu2007)" https://github.com/lexibank/liusinitic; IPA: Source IPA with tone values as tone letters (row 水 sui˨˩˧ = 213)
+    sn: ["nhenga", "n̤eŋɡa"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona) + lexibank grollemundbantu S11 Shona "feather | Shona | nhenga; grollemundbantu s11shona feather mu-nhèngá" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Row rule: Shona ⟨nh⟩ breathy nasal written n̤ (nharembozha /n̤aremboʒa/, pepanhau), ng = ŋɡ (chingwa /tʃiŋɡwa/)
+    rn: ["iryoya", "iɾjoːja"],  // matana.de Kirundi–English dictionary + en.wiktionary Appendix:Bantu Swadesh lists (Rundi i-ryōya) "feather ▶ iryōya; iry ōya (am-) class 5 ▶ feather" https://www.matana.de/index1.php?deep&q=feather; IPA: Dictionary macron ō = long vowel; r = ɾ as row (kurya /kuɾja/)
   }
 };

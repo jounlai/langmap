@@ -740,6 +740,7 @@ WORDS.maize = {
     cjy_xz: "grain",
     nan_qz: "grain",
     nan_ph: "grain",
+    azb: "qargidali",
   },
   family2: {
     it: "mahiz",
@@ -1458,5 +1459,6 @@ WORDS.maize = {
     cjy_xz: ["玉茭子", "y˥˨ tɕiɔ˧˩˧ tsɿ˧˩˧"],  // Wiktionary dial-syn 玉米 (Xinzhou: 玉茭子); readings MCPDict 忻州 "Xinzhou | 玉茭子; MCPDict 忻州 玉 y5(52), 茭 tɕiɔ1(313), 子 tsɿ1(313)" https://en.wiktionary.org/wiki/玉米; IPA: MCPDict Xinzhou; 子 written tsɿ˧˩˧ as in the row's 鼻子/辣角子
     nan_qz: ["番大麦", "huan˧˧ tua˦˩ beʔ˨˦"],  // Wiktionary 番大麥 (Quanzhou Hokkien 'corn; maize') "Sinological IPA (Quanzhou, Jinjiang): /huan³³ tua⁴¹⁻²² beʔ²⁴/ — (Quanzhou Hokkien) corn; maize" https://en.wiktionary.org/wiki/番大麥; IPA: Wiktionary Quanzhou IPA, citation tones (41 not sandhi 22) as in the row's 地动 tue˦˩
     nan_ph: ["番大麥", "huan˧˧ tua˦˩ beʔ˨˦"],  // Wiktionary dial-syn 玉米 (Manila (Hokkien): 玉米, 番大麥); pronunciation Wiktionary 番大麥 "Manila (Hokkien) | 玉米 , 番大麥; IPA (Quanzhou, Jinjiang) /huan³³ tua⁴¹⁻²² beʔ²⁴/" https://en.wiktionary.org/wiki/番大麥; IPA: Wiktionary gives the IPA under Quanzhou/Jinjiang only. The row follows the Quanzhou/Jinjiang/Philippines tone set (水 tsui˥˥˦ = Wiktionary Philippines 554), so this needs a verifier's call
+    azb: ["قارغی‌دالی", "ɡɑrɣɯdɑˈlɯ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "qarğıdalı — maize, corn; IPA [ɡɑɾɣɯdɑˈɫɯ]" https://en.wiktionary.org/wiki/qarğıdalı; IPA: Wiktionary IPA in row style (ɑ, r, l)
   },
 };

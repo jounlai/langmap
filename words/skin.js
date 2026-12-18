@@ -601,6 +601,14 @@ WORDS.skin = {
     wym: "pel",
     pal: "pawastam",
     egy: "plain",
+    zh_db: "plain",
+    zh_xa: "plain",
+    zh_jh: "fu",
+    hsn: "fu",
+    gan: "fu",
+    ar_jo: "gild",
+    azb: "teri",
+    mag: "carma",
   },
   family2: {
     tr: "teri",
@@ -1170,5 +1178,13 @@ WORDS.skin = {
     wym: ["fał", "faw"],  // en.wiktionary (Kaikki) Vilamovian 'fał' "fał n 'skin' (plural fałn); inherited from MHG vël" https://en.wiktionary.org/wiki/fał; IPA: Regular Wymysorys orthography as in row (ł = w)
     pal: ["𐭯𐭥𐭮𐭲", "poːst"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), archive.org a-concise-pahlavi-dictionary "pōst [pwst | = M, N ~] skin, hide; bark, shell." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription pōst; ō→oː as in row ɡoːʃ/xoːn; Book Pahlavi pwst written letter for letter in Inscriptional Pahlavi as the row does (𐭯 p, 𐭥 w, 𐭮 s, 𐭲 t)
     egy: ["𓇋𓆛𓈖𓌰𓅓𓁸", "inem"],  // en.wiktionary jnm (refs TLA lemma 27420; Wb 1, 96.14–96.20; Faulkner 23); head i-in:n-nm-m-D3 (WikiHiero: in=K1, nm=T34) "jnm ... Noun: skin of a human or animal; hide, pelt; leather" https://en.wiktionary.org/wiki/jnm; IPA: Row's Egyptological reading: j→i, e inserted (jnr→iner in the row), so jnm→inem
+    zh_db: ["肉皮儿", "ʐou˥˧ pʰiəɻ˨˦"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv "Haerbin 93_skin 肉皮 ʐou⁵³ pʰiər²⁴ (erhua)"; IPA: source tones to Chao letters; erhua r written ɻ as in the row's 小孩儿 xaɻ
+    zh_xa: ["皮", "pʰi˨˦"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv "XiAn 93_skin 皮 pʰi²⁴"; IPA: source tone digits to Chao letters
+    zh_jh: ["皮肤", "pʰi˩˧ fu˧˩"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanjing) "Nanjing 93_skin 皮膚 pʰi¹³ fu³¹"; IPA: source tone digits to Chao letters
+    hsn: ["皮肤", "pi˩˧ fu˧˧"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Changsha) "Changsha 93_skin 皮膚 pi¹³ fu³³"; IPA: source tone digits to Chao letters
+    gan: ["皮肤", "pʰi˨˦ fu"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanchang) "Nanchang 93_skin 皮膚 pʰi²⁴ fu⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked
+    ar_jo: ["جلد", "ʒild"],  // en.wiktionary جلد, South Levantine Arabic "جلد jild /ʒild/ [ʒɪld] — skin" https://en.wiktionary.org/wiki/جلد; IPA: Wiktionary IPA
+    azb: ["دری", "dæˈri"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "dəri — skin; leather; IPA [dæˈɾi]; audio Tabriz" https://en.wiktionary.org/wiki/dəri; IPA: Wiktionary IPA, ɾ written r as in the row (قارین ɡɑˈrɯn)
+    mag: ["चाम", "tʃaːm"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari "𑂒𑂰𑂧 cām — leather; skin (from Sanskrit carman)" https://en.wiktionary.org/wiki/𑂒𑂰𑂧; IPA: romanization cām
   }
 };

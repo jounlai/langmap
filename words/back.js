@@ -573,6 +573,9 @@ WORDS.back = {
     egy: "plain",
     emy: "plain",
     zh_yuan: "bei",
+    hsn: "bei",
+    mag: "prsth",
+    mai: "prsth",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1116,5 +1119,8 @@ WORDS.back = {
     egy: ["𓊪𓋴𓆓𓄦", "pesedʒ"],  // English Wiktionary, Egyptian psḏ (refs Wb 1, 556.1–9; Faulkner p. 95) "psḏ m: spine, backbone; (of humans or animals) back — since the Pyramid Texts; modern Egyptological /pɛsɛd͡ʒ/, 'pesedj'" https://en.wiktionary.org/wiki/psḏ; IPA: Source's Egyptological pronunciation, written in row style (ḏ→dʒ as in sedʒer, hedʒ)
     emy: ["pat", "pat"],  // Boot, The Updated Preliminary Classic Maya–English Vocabulary (Mesoweb 2009) "pat (1) n. back » PAT > pat 'back' PAL T.XIX Bench-S: F3, E4" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Epigraphic transcription read regularly
     zh_yuan: ["背", "pui"],  // MCPDict 中原音韻擬音 (韻典網 / 小學堂) "中原音韻 背 puei4/pui4/pwɨj4/pwɨj4/puj4"; IPA: Second column, as the row's 水 ʂui
+    hsn: ["背", "pei˦˥"],  // lexibank liusinitic Changsha 2_back "Changsha,2_back,pei⁵⁵,背" https://github.com/lexibank/liusinitic; IPA: 阴去 55, written ˦˥ in the row (四 sɿ˦˥)
+    mag: ["पीठ", "piːʈʰ"],  // IE-CoR Magahi BACK "Magahi | back | pīṭh | पीठ" https://iecor.clld.org/; IPA: Regular Devanagari reading, final schwa deleted as row हाथ haːtʰ
+    mai: ["पीठ", "piːʈʰ"],  // IE-CoR Maithili BACK "Maithili | back | pīṭh | पीठ (‘upper back’)" https://iecor.clld.org/; IPA: Regular Devanagari reading as row (हाथ ɦaːtʰ)
   }
 };

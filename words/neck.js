@@ -557,7 +557,7 @@ WORDS.neck = {
     xct_litpr: "ske",
     xh: "plain",
     xog: "plain",
-    xpr: "plain",
+    xpr: "griva",
     xul: "plain",
     yai: "plain",
     yan: "plain",

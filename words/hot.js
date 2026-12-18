@@ -327,7 +327,7 @@ WORDS.hot = {
     xal: "plain",
     xct: "plain",
     xct_litpr: "plain",
-    xpr: "plain",
+    xpr: "garmah",
     xul: "plain",
     ygr: "plain",
     yi: "haitaz",

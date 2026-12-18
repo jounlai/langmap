@@ -1011,7 +1011,7 @@ WORDS.horse = {
     tpn: "caballus",
     p_sit: "mrang",
     he_mis: "sus",
-    xsa: "plain",
+    xsa: "faras",
     gan_yc: "ma",
     gan_ja: "ma",
     gan_fz: "ma",

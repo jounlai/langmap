@@ -145,7 +145,7 @@ WORDS.rain = {
     pmh: "hwers",
     pi_edu: "hwers",
     ta: "mazay",
-    te: "plain",
+    te: "hwers",
     kn: "mazay",
     ml: "mazay",
     tcy: "plain",

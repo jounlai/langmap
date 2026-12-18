@@ -508,7 +508,7 @@ WORDS.heavy = {
     wuu_wz: "zhong",
     xal: "kundu",
     xh: "plain",
-    xpr: "plain",
+    xpr: "gwrehus",
     yan: "plain",
     yi: "swer",
     yiz: "slij",

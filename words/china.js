@@ -237,6 +237,7 @@ WORDS.china = {
     br: "cina",
     ab: "khitan",
     nv: "other",
+    oj: "other",
     dng: "zhongguo",
     gag: "khitan",
     lbe: "khitan",
@@ -800,6 +801,7 @@ WORDS.china = {
     tyv: ["Кыдат", "qɯˈdat"],  // Borrowed from Oirat Kitad, ultimately from the Khitan name (Wiktionary).
     br: ["Sina", "ˈsiːna"],  // The People's Republic is Republik Pobl Sina (Breton Wikipedia). Route by resemblance to the neighbouring forms (ln(Sína) tpi(Saina)); no etymology of its own.
     ab: ["Китаи", "kʼitʼai"],  // The Abkhaz Wikipedia also gives Ҷынҭ (Wiktionary Чынҭ); officially Китаитәи Жәлартә Республика. The Russian name Китай, after the Khitan.
+    oj: ["Aniibiishaabookewininiwaki", "aniːbiːʃaːboːkewininiwaki"],  // A reader, Charles J. Lippert (comment, 2026-12-18): Anishinaabemowin ᐊᓃᐲᐦᔖᐴᐦᑫᐎᓂᓂᐗᐦᑭ Aniibiishaabookewininiwaki "land of tea-making men". Ojibwe People's Dictionary aniibiishaabookewinini na "an East Asian person … Chinese, Japanese", word parts aniibiishaabooke- (make tea) + -wininiw (man, person) https://ojibwe.lib.umn.edu/main-entry/aniibiishaabookewinini-na ; + -aki land. IPA by the row's double-vowel spelling rule (ii iː, aa aː, oo oː, b), like aniibiish aniːbiːʃ.
     nv: ["Tsiiʼyishbizhí Dineʼé Bikéyah", "tsʰìːʔjìʃpìʒí tìnèʔé pìkʰéjɑ̀h"],  // Literally "land of the braided-hair people", after the queue hairstyle of the Qing dynasty (Wiktionary).
     dng: ["Җунгуә", "tʂuŋ˨˦ kuə˥˩"],  // The Dungan reading of 中國 "Middle Kingdom"; the Shaanxi-based form is Җунгуй (Wiktionary).
     gag: ["Kitay", "kiˈtaj"],  // Officially Kitay Halk Respublikası (Gagauz Wikipedia). Route by resemblance to the neighbouring forms (ru(Китай) uk(Китай)); no etymology of its own.

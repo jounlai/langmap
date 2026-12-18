@@ -1322,7 +1322,7 @@ WORDS.electricity = {
     cs: ["elektřina", "ˈɛlɛktr̝̊ɪna"],  // en.wiktionary entry
     cv: ["электро", "elektro"],  // cv.wikipedia title + nl.wiktionary table
     cy: ["trydan", "ˈtrədan"],  // en.wiktionary: try- + tân fire
-    da: ["elektricitet / el", "elɛktʁisiˈteːˀt / ɛl"],  // en.wiktionary: elektricitet; el clipped in the 1940s after Swedish el
+    da: ["elektricitet / el", "elɛktʁisiˈteːˀt / ɛl"],  // en.wiktionary: elektricitet; el: en.wiktionary Danish el 'electricity', "Clipping of elektricitet, introduced in the 1940's after the model of Swedish el" https://en.wiktionary.org/wiki/el#Danish
     de: ["Elektrizität / Strom", "elɛktʁitsiˈtɛːt / ʃtʁoːm"],  // en.wiktionary: Elektrizität (amber); Strom (river, current) both 'electricity'
     de_at: ["Elektrizität / Strom", "elɛktritsiˈtɛːt / ʃtroːm"],  // standard German words (en.wiktionary), Austrian r as in the row
     de_ch: ["Elektrizität / Strom", "elɛktritsiˈtɛːt / ʃtroːm"],  // standard German words (en.wiktionary), Swiss r as in the row

@@ -1790,7 +1790,7 @@ WORDS.ear = {
     xpr: ["gōš", "ɡoːʃ"],
     sog: ["γwš", "ɣoːʃ"],
     elx: ["𒋛𒊑", "siri"],
-    xhu: ["𒉡𒄿 / 𒉡𒄭", "nuːi / nuɣi"],
+    xhu: ["𒉡𒄿 / 𒉡𒄭", "nuːi / nuɣi"],  // StarLing annotated Swadesh list (Hurrian, 2011): "EAR nui ~ nuɣi {nui ~ nuhi}", citing Laroche GLH 240; Wegner & Bomhard 2020 glossary: nui 'ear' https://starlingdb.org/new100/hur.pdf — two spellings of one word
     otk: ["𐰸𐰆𐰞𐰴𐰴", "qulqaq"],
     hy_grab: ["ականջ", "akandʒ"],
     qwc: ["rinri", "ɾinɾi"],

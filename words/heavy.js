@@ -336,7 +336,7 @@ WORDS.heavy = {
     mic: "plain",
     mk: "tezk",
     mkz: "plain",
-    ml: "plain",
+    ml: "bhara",
     mlm: "plain",
     mmd: "plain",
     mn: "kundu",

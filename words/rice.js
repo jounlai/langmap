@@ -157,7 +157,7 @@ WORDS.rice = {
     yo: "oryza",
     zu: "oryza",
     so: "birinj",
-    mg: "plain",
+    mg: "beras",
     rw: "mchele",
     eo: "oryza",
     sa: "tandula",

@@ -630,7 +630,7 @@ WORDS.cloud = {
     zap: "plain",
     zh: "yun",
     zh_cd: "yun",
-    zh_cq: "plain",
+    zh_cq: "yun",
     zh_db: "yun",
     zh_hf: "yun",
     zh_jh: "yun",

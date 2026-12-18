@@ -560,7 +560,7 @@ WORDS.fire = {
     cay: "plain",
     tus: "plain",
     as: "plain",
-    or: "plain",
+    or: "agni",
     bho: "agni",
     en_south: "pehwr",
     en_app: "pehwr",

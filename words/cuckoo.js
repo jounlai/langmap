@@ -199,7 +199,7 @@ WORDS.cuckoo = {
     dv: "kokila",
     te: "plain",
     kn: "kokila",
-    ml: "plain",
+    ml: "kokila",
     tg: "call",
     ku: "plain",
     ckb: "plain",

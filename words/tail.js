@@ -360,7 +360,7 @@ WORDS.tail = {
     mt: "danab",
     mtq: "toj",
     mus: "plain",
-    mwr: "plain",
+    mwr: "puccha",
     my: "plain",
     myv: "plain",
     myx: "plain",

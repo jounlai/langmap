@@ -197,7 +197,7 @@ WORDS.father = {
     hak_cn: "fu",
     vi: "vbo",
     vi_c: "vbo",
-    vi_s: "plain",
+    vi_s: "fu",
     th: "boo",
     id: "plain",
     ms: "plain",

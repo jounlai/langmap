@@ -321,7 +321,7 @@ WORDS.liver = {
     ksb: "plain",
     ksh: "libro",
     ksw: "plain",
-    ku: "plain",
+    ku: "kabid",
     kum: "bagir",
     kw: "awv",
     ky: "bagir",

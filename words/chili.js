@@ -565,7 +565,7 @@ WORDS.chili = {
     bor: "plain",
     chy: "hot",
     br: "spice",
-    ku: "plain",
+    ku: "hot",
     tdd: "hot",
     guz: "pepper",
     akl: "plain",

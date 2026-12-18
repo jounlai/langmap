@@ -343,7 +343,7 @@ WORDS.sun = {
     sm: "laqa",
     to: "laqa",
     pau: "plain",
-    sd: "plain",
+    sd: "surya",
     pa: "surya",
     pnb: "surya",
     ne: "surya",

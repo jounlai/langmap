@@ -565,7 +565,7 @@ WORDS.sky = {
     yi: "himil",
     yiz: "plain",
     ykg: "plain",
-    yo: "plain",
+    yo: "samay",
     yrk: "plain",
     yua: "plain",
     yue_dg: "tian",

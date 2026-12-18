@@ -294,7 +294,7 @@ WORDS.say = {
     ks: "plain",
     ksb: "plain",
     ksh: "sekw",
-    ku: "plain",
+    ku: "gawbati",
     kum: "ayit",
     kw: "plain",
     ky: "ayit",

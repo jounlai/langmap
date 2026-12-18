@@ -516,7 +516,7 @@ WORDS.lake = {
     zh_xa: "hu",
     zu: "plain",
     no: "saiwiz",
-    ku: "plain",
+    ku: "kol",
     ht: "lacus",
     te: "plain",
     mr: "plain",

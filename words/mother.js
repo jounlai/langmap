@@ -196,7 +196,7 @@ WORDS.mother = {
     hak_cn: "mu",
     vi: "me",
     vi_c: "plain",
-    vi_s: "plain",
+    vi_s: "mu",
     th: "mae",
     id: "ibu",
     ms: "ibu",

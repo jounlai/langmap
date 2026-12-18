@@ -460,7 +460,7 @@ WORDS.walk = {
     mn: "plain",
     ug: "plain",
     ky: "yori",
-    ku: "plain",
+    ku: "masha",
     tt: "yori",
     gu: "plain",
     ur: "plain",

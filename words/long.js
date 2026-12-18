@@ -277,7 +277,7 @@ WORDS.long = {
     ks: "plain",
     ksb: "plain",
     ksw: "plain",
-    ku: "plain",
+    ku: "dlhgh",
     kum: "urin",
     kw: "plain",
     ky: "urin",

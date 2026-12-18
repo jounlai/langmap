@@ -261,7 +261,7 @@ WORDS.airplane = {
     kok: "chariot",
     ks: "ship",
     ksh: "machine",
-    ku: "plain",
+    ku: "flyer",
     kw: "plain",
     ky: "self",
     lad: "bird",

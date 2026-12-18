@@ -441,7 +441,7 @@ WORDS.knee = {
     ssf: "plain",
     ssw: "plain",
     st: "plain",
-    su: "plain",
+    su: "tudus",
     suk: "plain",
     sv: "knewa",
     sva: "plain",

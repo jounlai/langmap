@@ -299,7 +299,7 @@ WORDS.kiss = {
     br: "peace",
     tt: "sound",
     oc: "plain",
-    ku: "plain",
+    ku: "sound",
     ckb: "plain",
     am: "plain",
     jv: "plain",

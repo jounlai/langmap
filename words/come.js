@@ -305,7 +305,7 @@ WORDS.come = {
     ksb: "jija",
     ksh: "gwem",
     ksw: "plain",
-    ku: "plain",
+    ku: "gwem",
     kum: "kel",
     kw: "plain",
     ky: "kel",

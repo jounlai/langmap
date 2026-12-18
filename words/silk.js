@@ -193,7 +193,7 @@ WORDS.silk = {
     ilo: "seta",
     io: "seluk",
     jbo: "plain",
-    ku: "plain",
+    ku: "abresom",
     kum: "yipak",
     lad: "seta",
     lb: "sida",

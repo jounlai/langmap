@@ -646,6 +646,14 @@ WORDS.small = {
     shy: "plain",
     egl: "plain",
     grt: "plain",
+    kha: "plain",
+    pag: "plain",
+    sas: "plain",
+    bbc: "plain",
+    dag: "plain",
+    kmb: "plain",
+    unr: "plain",
+    ach: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1264,5 +1272,13 @@ WORDS.small = {
     shy: ["ameẓyan", "aməzˤjan"],  // fr.wiktionary, Chaoui entry (kaikki.org frwiktionary Chaoui dump) "ameẓyan (Chaoui) adj: Petit." https://fr.wiktionary.org/wiki/ameẓyan; IPA: row spelling rule: ẓ = zˤ (anẓar /anzˤar), y = j, e = ə
     egl: ["cén", "tʃeŋ"],  // Wiktionary (Emilian entry, via kaikki.org) "cén adj: small, little, tiny — IPA /ˈt͡ʃeŋ/" https://en.wiktionary.org/wiki/cén; IPA: source IPA; monosyllable without stress mark as in row bón /boŋ
     grt: ["chona", "tʃona"],  // Wiktionary (Garo entry, via kaikki.org) "chona verb: to be small" https://en.wiktionary.org/wiki/chona; IPA: row spelling rule ch = tʃ; stative -a form like row nama 'good', gapa 'full'
+    kha: ["rit", "rit"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Rit, a. small. Rit-jingmut, a. narrowminded." https://archive.org/details/khasienglishdict00singrich; IPA: Plain orthography
+    pag: ["melag", "məˈlaɡ"],  // Rosetta Project, Pangasinan Swadesh List "small: kelág; small: melág" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent; e = ə per row
+    sas: ["kodéq", "kodeʔ"],  // Rosetta Project, Sasak Swadesh List: 'small: kode(ʔ)' "small: kode(ʔ)" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription (source writes schwa as ə elsewhere, e.g. apə, so e here is [e]) [verifier: Confirmed. Under the row's spelling (plain e = ə, é = [e]) the surface 'kodeq' would read /kodəʔ/, so it is respelled kodéq.]
+    bbc: ["metmet", "metmet"],  // Rosetta Project, Toba Batak Swadesh List "small: mεťmεt" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription; row writes e plain (row dekke /ˈdekːe/)
+    dag: ["bila", "bila"],  // Dagbani-English Dictionary (Blair, Tamakloe, Lehmann, Olawsky, Naden; ed. R. Blench, 2004 draft), archive.org dagbanidictionarycd "bila | bihi | a. | little, small." https://archive.org/details/dagbanidictionarycd; IPA: Plain orthography (no ɛ/ɔ involved)
+    kmb: ["-ofele", "ofele"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Pequeno, a, adj., -ofele, (prec. dos pref. conc.)." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography; stem form like row big -nene /nene/
+    unr: ["huring", "huɽiŋ"],  // M. B. Bhaduri, A Mundari-English Dictionary (1931), p.73: 'Huṛing—a little; small; a few (B.)' "Huring — a little; small; a few (B.). Huring-huring — small." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography; final ng = ŋ [verifier: The page image shows Huṛing with a dotted (retroflex) ṛ, which the OCR dropped. The row writes this flap as ɽ (ore /oɽe/, kora /koɽa/, kuri /kuɽi/), so the IPA ]
+    ach: ["tidi", "tidi"],  // Blackings, Acholi-English Dictionary (2009) "tidi [tidi] adjective — small, tiny" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket
   }
 };

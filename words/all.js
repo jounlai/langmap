@@ -529,6 +529,9 @@ WORDS.all = {
     aa: "plain",
     mak: "plain",
     iba: "samuha",
+    mas: "plain",
+    kha: "plain",
+    bbc: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1018,5 +1021,8 @@ WORDS.all = {
     aa: ["ummaan", "umˈmaːn"],  // en.wiktionary ummaan (Afar), via kaikki.org Afar dump "ummaan det /umˈmaːn/ [ʔʊmˈmaːn] — all, every" https://en.wiktionary.org/wiki/ummaan; IPA: Wiktionary phonemic IPA /umˈmaːn/
     mak: ["ngaseng", "ˈŋaseŋ"],  // en.wiktionary ngaseng (Makasar), via kaikki.org Makasar dump "ngaseng adv /ˈŋaseŋ/ [ˈŋã.sẽŋ] — all; altogether; everyone. Inherited from Proto-South Sulawesi *asaŋ ('all'). (variant aseng /ˈaseŋ/)" https://en.wiktionary.org/wiki/ngaseng; IPA: Wiktionary phonemic IPA /ˈŋaseŋ/
     iba: ["semua", "səmua"],  // en.wiktionary semua (Iban), via kaikki.org Iban dump "semua det /səmua/ — all. Borrowed from Malay semua." https://en.wiktionary.org/wiki/semua; IPA: Wiktionary IPA /səmua/
+    mas: ["pɔɔkɨ", "pɔːkɪ"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry pɔɔkɨ́(n) "pɔɔkɨ́(n) ... quant. 1 • All, every, the complete amount or quantity of, the whole of." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/21.htm; IPA: Dictionary orthography; ɨ → ɪ as the row maps it (grass ɛnkʉjɨta /ɛŋkʊʄɪta); tones dropped
+    kha: ["baroh", "baroʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Baroh, a. all, every ;—pliar, every one, entirely." https://archive.org/details/khasienglishdict00singrich; IPA: Final h = ʔ, as in the row (shispah /ʃispaʔ, khlieh /kʰlieʔ)
+    bbc: ["sude", "sude"],  // Indonesian Wiktionary (id.wiktionary), sude (bahasa Batak Toba) "=={{bahasa|bbc}}== {{-num-|bbc}} # semua #: sasudena hugo ari ndada i — semuanya yang kusebutkan itu" https://id.wiktionary.org/wiki/sude; IPA: Letter-for-sound Toba Batak spelling, matching the row's plain IPA (aek /aek)
   }
 };

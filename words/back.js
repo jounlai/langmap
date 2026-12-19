@@ -590,6 +590,8 @@ WORDS.back = {
     aa: "plain",
     mak: "plain",
     kea: "costa",
+    shy: "plain",
+    rhg: "prsth",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1150,5 +1152,7 @@ WORDS.back = {
     aa: ["axca", "ˈaɖħa"],  // en.wiktionary axca (Afar), via kaikki.org Afar dump "axca noun /ˈaɖħa/ [ˈʔʌɖħʌ] — back, spine" https://en.wiktionary.org/wiki/axca; IPA: Wiktionary phonemic IPA /ˈaɖħa/ (x = ɖ as in the row kaxxá /kaɖɖa)
     mak: ["dongkoʼ", "ˈdoŋkoʔ"],  // en.wiktionary dongkoʼ (Makasar), via kaikki.org Makasar dump "dongkoʼ noun /ˈdoŋkoʔ/ [ˈdõŋ.kʰoʔ] — back; dorsum" https://en.wiktionary.org/wiki/dongkoʼ; IPA: Wiktionary phonemic IPA /ˈdoŋkoʔ/
     kea: ["kósta", "ˈkɔstɐ"],  // en.wiktionary kósta (Kabuverdianu), via kaikki.org Kabuverdianu dump "kósta noun — back (the backside of the body). Derived from Portuguese costas." https://en.wiktionary.org/wiki/kósta; IPA: ALUPEC spelling: ó = stressed ɔ, final a as ɐ, as in the row (káska /ˈkaskɐ)
+    shy: ["tiɣerḍin", "tiɣərdˤin"],  // French Wiktionary (fr.wiktionary), tiɣerḍin (chaoui), recorded by a Batna speaker (Lingua Libre); fr.wiktionary dos translation shy=tiɣerḍin "== {{langue|shy}} == === {{S|nom|shy}} === '''tiɣerḍin''' # Dos. === Prononciation === * écouter Algérie (Batna)" https://fr.wiktionary.org/wiki/ti%C9%A3er%E1%B8%8Din; IPA: Row's own rules: e = ə, ḍ = dˤ (wind aḍu /adˤu, ixef /ixəf)
+    rhg: ["fith", "fitʰ"],  // English Wiktionary, fith (Rohingya), Hanifi spelling 𐴉𐴞𐴄𐴢; en.wiktionary back translation rhg: fith "==Rohingya== ===Alternative forms=== * 𐴉𐴞𐴄𐴢 (Hanifi Rohingya script) ===Noun=== # back" https://en.wiktionary.org/wiki/fith; IPA: Rohingya Latin spelling as the row reads it: th = tʰ (mohábboth /mohabːotʰ, uñth /ũtʰ)
   }
 };

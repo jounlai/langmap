@@ -527,6 +527,12 @@ WORDS.many = {
     li: "polhus",
     mak: "plain",
     tsg: "plain",
+    kha: "plain",
+    kbd: "plain",
+    pag: "plain",
+    sas: "plain",
+    bbc: "plain",
+    unr: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1027,5 +1033,11 @@ WORDS.many = {
     li: ["vöël", "vœə̯l"],  // Wiktionary Limburgish entry 'vöël' (Kaikki Limburgish dump) "vöël (det) /vœə̯l/ :: much, many" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA as given
     mak: ["jai", "ˈdʒai"],  // Wiktionary Makasar entry 'jai' (Kaikki Makasar dump) "jai (adv) /ˈɟai/, [ˈɟʝa.i] :: many, much, a lot" https://kaikki.org/dictionary/Makasar/; IPA: dictionary IPA; ɟ written dʒ as the row does for j (jeʼneʼ ˈdʒeʔneʔ)
     tsg: ["mataud", "mataʔud"],  // Wiktionary Tausug entry 'mataud' (Kaikki Tausug dump) "mataud /mataʔud/, [ma.t̪aˈʔud̪̚] :: many" https://kaikki.org/dictionary/Tausug/; IPA: dictionary phonemic IPA as given
+    kha: ["bun", "bun"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Bün [OCR 'Biin'], a. many, much. Bunshah, ad. many times as much. (row thanks = khublei shibun)" https://archive.org/details/khasienglishdict00singrich; IPA: Plain orthography; row already writes shibun /ʃibun/
+    kbd: ["куэд", "kʷad"],  // Rosetta Project, Kabardian Swadesh List "many: kwad" https://archive.org/details/rosettaproject_kbd_swadesh-1; IPA: Source transcription kwad; row rule куэ = kʷa (row гуэл /ɡʷaɮ/)
+    pag: ["dakel", "daˈkəl"],  // Rosetta Project, Pangasinan Swadesh List "many: dakél" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent; e = ə per row
+    sas: ["loéq", "loeʔ"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1): 'many: loeʔ' "many: loeʔ" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source phonemic transcription; row writes ʔ as q (row aiq /aiʔ/) [verifier: The word is confirmed, but in the Sasak row a plain e means ə (mate /matə/, lime /limə/, kedit /kədit/) and é means [e] (sekéq /səkeʔ/, kélép). The source has []
+    bbc: ["godang", "ɡodaŋ"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "many: go'daŋ" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription; row style plain
+    unr: ["isu", "isu"],  // Bhaduri, A Mundari-English Dictionary (1931) "Isu — many; much; great." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
   }
 };

@@ -693,6 +693,8 @@ WORDS.who = {
     zh_km: "na",
     sid: "plain",
     yue_zs: "plain",
+    kha: "plain",
+    ssw: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1352,5 +1354,7 @@ WORDS.who = {
     zh_km: ["哪个", "nᴀ˥˧ kə˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/誰 (Kunming) + lexibank beidasinitic Kunming 830_who "["Kunming"] = { "哪個" }; Kunming 830_who na⁵³kə¹³ 哪 個" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/誰; IPA: shang ˥˧, qusheng ˨˩˨ (row's 大 tᴀ˨˩˨); vowel ᴀ as in row
     sid: ["aye", "aje"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX001708 "ʔae (official orthography aye), Pronoun — who" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria orthography/headword; initial glottal stop left out as in the row's ani /ani, ama /ama [verifier: Confirmed: ʔae 'who', official orthography aye (accusative citation form, examples 'Who is he?'). Glottal stop dropped and y→j as the row does. Source author co]
     yue_zs: ["邊個", "pin˥˥ kɔ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/誰 (Zhongshan) + MCPDict 中山.tsv "["Zhongshan"] = { "邊個" }; MCPDict 中山: 邊 pin1; 個 kɔ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/誰; IPA: MCPDict readings; tone 1 = row ˥˥, tone 3 = row ˧˧ (row and MCPDict 中山 segmentals agree 248/248)
+    kha: ["uei", "uei"],  // U Nissor Singh, Khasi-English Dictionary; English-Khasi 'Who pronoun interrogative or relative. Uba; uei.' "U-ei ? p. who ? / U-ei-re-u-ei, p. somebody, someone." https://archive.org/details/khasienglishdict00singrich; IPA: Letter-for-letter phonemic spelling (row mei /mei/); written as one word as in the English-Khasi volume
+    ssw: ["bani", "ɓani"],  // An Introduction to the Swazi (siSwati) Language, vocabulary "-bani? who / ngubani? by whom?" https://archive.org/details/micro_IA41155108_0716; IPA: siSwati b is implosive [ɓ], as the row writes it (umhlabatsi /umɬaɓatsi/)
   }
 };

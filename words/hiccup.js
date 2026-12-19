@@ -552,6 +552,8 @@ WORDS.hiccup = {
     trn: "plain",
     ts: "plain",
     nap: "singultus",
+    iba: "sedu",
+    kmb: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1054,5 +1056,7 @@ WORDS.hiccup = {
     trn: ["tuʼkuʼo", "tuʔkuʔo"],  // Lexibank IDS (Intercontinental Dictionary Series), Trinitario, underlying source Gill 1983 "Trinitario | 4-521 hiccough | -tuʔkuʔo | gill1983" https://raw.githubusercontent.com/lexibank/ids/master/cldf/forms.csv; IPA: IDS phonemic form; row writes ʔ as ʼ (oʼe /oʔe). Bound-stem hyphen dropped, as the row's nose cell siri (IDS -siri) does
     ts: ["ntsikwana", "ntsikwana"],  // Cuenod 1962 via ICULD-0022 "ntsikwana | 5 | HLL | 3 | hiccup" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: plain letters; nasal+ts cluster as in the row's ntsʰwa
     nap: ["selluzzo", "səlˈluttsə"],  // R. Andreoli, Vocabolario napoletano-italiano (1887) "Selluzzo, Singhiozzo, poet. Singulto." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: row rules: pretonic e→ə (muzzecà /muttsəˈka/), final vowel→ə, zz→tts (panza /ˈpantsə/)
+    iba: ["sedu", "səduʔ"],  // Anthony Richards, An Iban-English Dictionary "sedu'. (M.) Hiccup, sob: ia s., he has hiccups" https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Richards marks the final glottal stop with an apostrophe (sedu'). Modern spelling drops it, as the row does (ai /aiʔ/, chabi /tʃabiʔ/); e=ə
+    kmb: ["kixukuxuku", "kiʃukuʃuku"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Soluço, s. m. KIMB.: Kixukuxuku ... KIK.: Kukuma, kindinga-uli-" https://archive.org/details/portugues-kimbundu-kikongo; IPA: Kimbundu x=ʃ (row kixixi /kiʃiʃi/). Note: Portuguese soluço can also mean 'sob'; the echo-word form points to the hiccup
   },
 };

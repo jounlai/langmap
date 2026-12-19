@@ -605,6 +605,7 @@ WORDS.feather = {
     gn: "plain",
     sid: "plain",
     nan_ph: "mao",
+    aa: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1182,5 +1183,6 @@ WORDS.feather = {
     gn: ["tague", "taˈɰʷe"],  // English Wiktionary, Paraguayan Guarani 'tague' "tague: 1. fur, pelt 2. plumage — IPA /ta.ˈɰʷe/" https://en.wiktionary.org/wiki/tague; IPA: Wiktionary IPA; one word for fur and plumage (counts per word definition)
     sid: ["baallichcho", "baːlːitʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000002 "baalliʧʧo (official orthography baallichcho), Noun — feather" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword baalliʧʧo, written in the row's style (double → ː, ʧ→tʃ) [verifier: Confirmed on the Dictionaria entry page: baalliʧʧo 'feather', official orthography baallichcho. The source wrongly named Kawachi as author; the dictionary is by]
     nan_ph: ["毛", "mŋ̍˨˦"],  // Wiktionary 毛, Hokkien pronunciation section "Sinological IPA (Xiamen, Quanzhou, Jinjiang, Philippines, Taipei, Tainan, Lukang, Kinmen): /mŋ̍²⁴/" https://en.wiktionary.org/wiki/毛; IPA: Philippines IPA from source, tone digits as tone letters like row 頭毛 tʰau˨˦ mŋ̍˨˦; Hokkien 毛 covers hair/fur/feather
+    aa: ["gali", "ɡali"],  // fr.wiktionary 'gali' (afar) "'''gali''' # Page. # Plume."; IPA: Regular Afar Qafar-af spelling; no accent given, so no stress is marked, as in many row cells (gira /ɡira/)
   }
 };

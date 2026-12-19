@@ -497,6 +497,8 @@ WORDS.bark = {
     kab: "plain",
     sid: "plain",
     egl: "scortea",
+    fon: "plain",
+    toi: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -953,5 +955,7 @@ WORDS.bark = {
     kab: ["iclem", "iʃləm"],  // Dallet, Dictionnaire français-kabyle, archive.org dallet-partie-1 "Écorce : iclem CLM 90." https://archive.org/details/dallet-partie-1; IPA: row orthography rule (c→ʃ, e→ə)
     sid: ["omolcho", "omoltʃo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX002050 "ʔomolʧo (omolcho), Noun — bark; thin sheet of fried ensete pulp" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: ʔomolʧo 'bark; thin sheet of fried ensete pulp' (omolcho). Source author corrected.]
     egl: ["scôrza", "ˈskoːrθa"],  // en.wiktionary scôrza (Emilian, Bologna), via kaikki.org dump "scôrza (noun) /ˈskoːrθa/ — bark [Bologna, feminine]; peel, husk, skin (of fruits)" https://en.wiktionary.org/wiki/scôrza; IPA: Wiktionary IPA; Bologna, as the row's amazèr cell
+    fon: ["atínfló", "atĩ́fló"],  // fr.wiktionary 'atinflo' (Fon; ref R:fon, Lingua Libre audio) "'''atínfló''' # Écorce."; IPA: Regular Fon spelling as the row uses it: a vowel before n is nasalized (row atin → atĩ); tone marks kept
+    toi: ["makwa", "makwa"],  // en.wiktionary 'makwa' (Tonga (Zambia)), ref R:toi:Harris pp. 66-67 "{{head|toi|noun|g=c6}} # bark (of a tree)"; IPA: Phonemic Tonga spelling, written as in the row (mulilo /mulilo/)
   }
 };

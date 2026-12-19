@@ -584,6 +584,8 @@ WORDS.hear = {
     mak: "plain",
     iba: "deger",
     mni: "plain",
+    kha: "plain",
+    ssw: "jigu",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1138,5 +1140,7 @@ WORDS.hear = {
     mak: ["allanngereʼ", "aˈlːaŋːereʔ"],  // Wiktionary Makasar 'allanngereʼ' (Kaikki) "allanngereʼ (verb) [aˈlːaŋːereʔ] :: semi-transitive of lanngereʼ (“to hear”)" https://kaikki.org/dictionary/Makasar/; IPA: dictionary IPA; semi-transitive a- form like the row's angnganre/attinro, geminate written as in row (atˈtinro) [verifier: Kaikki entry: allanngereʼ, semi-transitive of lanngereʼ 'to hear' [aˈlːaŋːereʔ]. The IPA now follows the source; the row writes geminates with ː (ballaʼ ˈbalːaʔ]
     iba: ["dinga", "diŋa"],  // Wiktionary Iban entry 'dinga' (Kaikki Iban dump) "dinga (verb) /diŋa/ :: to hear (to perceive with the ear)" https://kaikki.org/dictionary/Iban/; IPA: dictionary IPA as given
     mni: ["ꯇꯥꯕ", "tábə"],  // Wiktionary Manipuri entry 'ꯇꯥ' (Kaikki Manipuri dump) "ꯇꯥ (verb) [tá] :: to listen, hear" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA with tone from dictionary + suffix -bə, exactly parallel to row eat ꯆꯥꯕ tʃábə
+    kha: ["iohsngew", "iohsŋew"],  // U Nissor Singh, English-Khasi Dictionary (Mittal reprint), archive.org "Hear (her) v.t. Iohsngew. / Hearing n. Ka jingiohsngew. (Khasi-English example: 'nga ioh sngew kyndiang')" https://archive.org/details/in.ernet.dli.2015.464872; IPA: From the row's spelling rules (ng=ŋ; row mihngi /mihŋi/)
+    ssw: ["kuva", "kuva"],  // An Introduction to the Swazi (siSwati) Language (Peace Corps, ERIC), archive.org, vocabulary list and reading text "vocabulary: kuva — 'to hear, perceive, feel, understand' (OCR prints it 'kuve'); text: 'Kuyahlekisa kuva tingoma tesiHangariyeni kaNgwane.'" https://archive.org/details/micro_IA41155108_0716; IPA: Phonemic siSwati spelling; ku- infinitive as in the row (kuluma, kudla)
   }
 };

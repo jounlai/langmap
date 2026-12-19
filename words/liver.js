@@ -680,6 +680,10 @@ WORDS.liver = {
     kab: "plain",
     ar_sy: "kabid",
     li: "libro",
+    shy: "plain",
+    kbd: "plain",
+    dag: "plain",
+    ach: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1334,5 +1338,9 @@ WORDS.liver = {
     kab: ["tasa", "tasa"],  // J.-M. Dallet, Dictionnaire kabyle-français (SELAF 1982), root S "tasa (la) ... taswin (ta) || Foie. | Amour maternel" https://archive.org/details/dictionnaire-kabyle-francais; IPA: Kabyle orthography as row (plain a/s/t)
     ar_sy: ["كبد", "ˈkɪbɪd"],  // Crow, Arabic Manual (Syrian dialect) 1901 "liver, n. kibid." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription in row notation
     li: ["Léëver", "ˈleə̯vəʁ"],  // Wiktionary Limburgish entry 'Léëver' (Kaikki Limburgish dump) "Léëver (noun) /ˈleə̯.vəʁ/ :: liver" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA, syllable dot removed
+    shy: ["tsa", "tsa"],  // fr.wiktionary, entry 'tsa' (chaoui) "tsa, au pluriel tisattiwin — (anatomie) Foie." https://fr.wiktionary.org/wiki/tsa; IPA: Plain orthography
+    kbd: ["тхьэмщӏыгъу", "tħamɕʼəʁʷ"],  // Rosetta Project, Kabardian Swadesh List "liver: tħamṣˊǝʁw" https://archive.org/details/rosettaproject_kbd_swadesh-1; IPA: Source transcription; row rules тхь = tħ, щӏ = ɕʼ, гъу = ʁʷ (row тхьэмпэ /tħampa/, щӏы /ɕʼə/)
+    dag: ["binsabli", "binsabli"],  // Dagbani-English Dictionary (ed. Blench 2004) "binsabli | binsaba | n. | liver" https://archive.org/details/dagbanidictionarycd; IPA: Plain orthography (row sabinli /sabinli/)
+    ach: ["acwiny", "atʃwiːɲ"],  // M. J. Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009), archive.org "acwiny [acwiiny] noun — liver. ALSO acuuny" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket (long ii); row rules c = tʃ, ny = ɲ
   }
 };

@@ -516,6 +516,10 @@ WORDS.wash = {
     ee: "plain",
     luo: "plain",
     tsg: "suras",
+    li: "waskan",
+    war: "suras",
+    rhg: "dhauvati",
+    mdh: "suras",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1000,5 +1004,9 @@ WORDS.wash = {
     ee: ["klɔ", "klɔ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'wash v. to ~ cloth nya avɔ; to ~ one's hands klɔ asi'; Basic Course 'Ɖevi la meklɔ ŋkume ... The child did not wash his face'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA. Washing clothes is nya, a separate word
     luo: ["luoko", "luoko"],  // Odaga, English-Dholuo Dictionary (1997) "'wash (vi & t). luoko, lawo.'" https://archive.org/details/eng-dho; IPA: -o infinitive like row chiemo, nindo; orthography = IPA
     tsg: ["hugas", "huɡas"],  // Wiktionary Tausug entry 'hugas' (Kaikki Tausug dump) "hugas (verb) /huɡas/, [hʊˈɣɑs] :: to wash" https://kaikki.org/dictionary/Tausug/; IPA: dictionary phonemic IPA; bare verb form like row eat kaun
+    li: ["wesje", "ˈʋɛʃə"],  // Limburgish Wiktionary (li.wiktionary), wesje (Algemein Gesjreve Limburgs); en.wiktionary wash translations li: wesje, wasje "'''(zich) wesje''' (Nederlands: wassen, zich wassen) * Mofers: (zich) wasse ... Verveuging: wusj, weesj/wesjde, gewesje" https://li.wiktionary.org/wiki/wesje; IPA: From the spelling, using the row's own rules: w = ʋ (water /ʋatər), sj = ʃ (vèsj /vɛʃ), short e = ɛ, final e = ə
+    war: ["hugas", "ˈhuɡas"],  // A. Rajki, Waray-Waray Dictionary (archive.org Waray-warayDictionary, Waray.doc) "hugas (maghugas) [Ceb hugas, Hil hugas, Ilo ugas, Pan oras, Tag hugas, from PMP *SuRes] : to wash" https://archive.org/details/Waray-warayDictionary; IPA: The dictionary marks stress only when it is not on the second-last syllable, and this entry has no mark; plain root, as the row writes drink=inom
+    rhg: ["dúo", "duo"],  // English Wiktionary, dúo (Rohingya), cognate with Bengali ধোয়া; en.wiktionary wash translation rhg: dúo "==Rohingya== ===Etymology=== Cognate with Bengali ধোয়া, Assamese ধোৱা. ===Verb=== # to wash" https://en.wiktionary.org/wiki/d%C3%BAo; IPA: The row drops the accent marks in its IPA (faní /fani, níla /nila)
+    mdh: ["ugas", "ʔuɡas"],  // English Wiktionary, ugas (Maguindanao), from Proto-Austronesian/PMP *huʀas; en.wiktionary wash translation mdh: ugas "==Maguindanao== ===Etymology=== From Proto-Philippine *huʀas, compare Cebuano hugas. ===Verb=== # to wash, to clean" https://en.wiktionary.org/wiki/ugas; IPA: The row writes a glottal stop before a word-initial vowel (ina /ˈʔina, inum /ʔiˈnum). Stress is left unmarked because no source gives it, as in several of the row's cells (kakaba /kakaba)
   }
 };

@@ -613,6 +613,8 @@ WORDS.sit = {
     egl: "sed",
     mni: "plain",
     mnw: "plain",
+    dag: "plain",
+    kha: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1197,5 +1199,7 @@ WORDS.sit = {
     egl: ["sêder", "ˈseːder"],  // Wiktionary Emilian entry 'sêder' (Kaikki Emilian dump) "sêder (verb) /ˈseːder/ :: to sit" https://kaikki.org/dictionary/Emilian/; IPA: dictionary IPA as given; infinitive like row's magnèr/bevvre
     mni: ["ꯐꯝꯕ", "pʰɐmbə"],  // Wiktionary Manipuri entry 'ꯐꯝ' (Kaikki Manipuri dump) "ꯐꯝ (verb) [pʰɐm] :: to sit" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA from dictionary + citation suffix -ꯕ -bə as in row eat ꯆꯥꯕ tʃábə (root ꯆꯥ)
     mnw: ["ဂဇုန်", "həcùn"],  // Wiktionary Mon entry 'ဂဇုန်' (Kaikki Mon dump) "ဂဇုန် (verb) /həcùn/ :: to sit" https://kaikki.org/dictionary/Mon/; IPA: dictionary IPA as given
+    dag: ["ʒini", "ʒini"],  // Dagbani Dictionary (Naden), SIL Webonary "ʒini :: to sit down | to reside (in a place)" https://www.webonary.org/dagbani/; IPA: row orthography rule (ʒ as ʒim /ʒim)
+    kha: ["shong", "ʃoŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Shong, v. to sit, to settle. [Imit. shong-sah.]" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule
   }
 };

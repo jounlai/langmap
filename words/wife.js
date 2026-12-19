@@ -1024,6 +1024,7 @@ WORDS.wife = {
     zh_zz: "other",
     zh_jn: "laopo",
     zh_nj: "laopo",
+    fan: "other",
   },
   family2: {
     ht: "own",
@@ -2013,5 +2014,6 @@ WORDS.wife = {
     zh_zz: ["媳妇", "si˦˨ fu˨˦"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Zhengzhou) + en.wiktionary 媳婦 + MCPDict 郑州方言志-同音字汇.tsv "["Zhengzhou"] = { "媳婦" }; 媳婦 (Mandarin, dialectal) wife; MCPDict 郑州: s i 2 習媳席; f u 1 夫膚…婦…" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: MCPDict Zhengzhou: 媳 s- (keeps the 尖音), tone 2 = row ˦˨; 婦 tone 1 = row ˨˦. Citation tones.
     zh_jn: ["老婆", "lɔ˥˥ pʰə"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Jinan, first) + lexibank beidasinitic Jinan 445_wife + MCPDict 济南 "["Jinan"] = { "老婆", "媳婦", ... }; Jinan 445_wife lau⁵⁵pʰə⁰ 老 婆; MCPDict 济南 老 lɔ 上聲55" https://github.com/lexibank/beidasinitic; IPA: 老 上聲55 = ˥˥ with row's ɔ (鸟 niɔ˥˥); 婆 neutral as in beidasinitic pʰə⁰
     zh_nj: ["老婆", "lɔo˨˩˨ pʰo˨˦"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Nanjing) + lexibank liusinitic Nanjing 96_wife + MCPDict 南京總合 + en.wiktionary 婆 dialectal data "["Nanjing"] = { "女的", "女人", "老婆", "媽媽" }; Nanjing 96_wife lɔ¹¹ pʰo¹³ 老 婆; MCPDict 南京 l+ɔo ③老; 婆 Nanjing /pʰo²⁴/" https://github.com/lexibank/liusinitic; IPA: ③212 = ˨˩˨ with row's ɔo (咬 iɔo˨˩˨); yangping ˨˦
+    fan: ["miniŋá", "miniŋá"],  // fr.wiktionary 'miniŋá' (fang), refs Bibang Oyee & Riquelme Pomares 1990 'Curso de lengua fang', R:Bibang Oyee p.144 "'''miniŋá''' # Femme, femelle humaine adulte. # Épouse."; IPA: Phonemic Fang spelling with tone mark kept, as in the row (ótéteŋ)
   },
 };

@@ -644,6 +644,9 @@ WORDS.laugh = {
     luo: "plain",
     sc: "ridere",
     nan_ph: "xiao",
+    kha: "plain",
+    grt: "plain",
+    mrw: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1251,5 +1254,8 @@ WORDS.laugh = {
     luo: ["nyiero", "ɲiero"],  // Odaga, English-Dholuo Dictionary (1997) "'laugh (vt & i) nyiero.'" https://archive.org/details/eng-dho; IPA: ny → ɲ (row nyar /ɲar); -o infinitive form
     sc: ["rìere", "ˈriere"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry rídere (variant ríere) "rídere ... rídere a gúrpinu = ríere cun malíssia ... cussu zogante faghet a ríere sas predas ... Etymon ltn. ridere" https://ditzionariu.nor-web.eu/en/faeddu/r%C3%ADdere; IPA: Orthography with stress on the accented i, exactly parallel to the row's bìere /ˈbiere/
     nan_ph: ["笑", "tsʰio˦˩"],  // en.wiktionary dial-syn 笑 'to laugh; to smile' (Manila (Hokkien) 笑) + en.wiktionary 笑 Hokkien POJ chhiò "Dialectal synonyms of 笑 (“to laugh; to smile”): Guangzhou 笑; Manila (Hokkien) 笑; Hangzhou 笑 ... Southern Min (Hokkien, POJ): chhiò / chhiàu / siàu" https://en.wiktionary.org/wiki/笑; IPA: POJ chhiò = yin-qu; Wiktionary gives Philippines (Jinjiang values) qu tone /41/ (予 Philippines /hɔ⁴¹/), row writes it ˦˩ (大 tua˦˩)
+    kha: ["rkhie", "rkʰie"],  // U Nissor Singh, Khasi-English and English-Khasi Dictionaries "Rykhie, v. to laugh (same as rkhie). / (English-Khasi) Laugh v. Rkhie ... n. Ka jingrkhie." https://archive.org/details/khasienglishdict00singrich; IPA: From the row's spelling rules (kh=kʰ)
+    grt: ["ka·dinga", "kaʔdiŋa"],  // The School Dictionary Garo to English (7th ed.), archive.org "Ka-dinga, v. To laugh; to gaggle. / Ka-dingsteka, v. To laugh at" https://archive.org/details/in.ernet.dli.2015.463953; IPA: The dictionary writes the glottal stop as a hyphen (its preface: A-ma). The row writes it as a raised dot = ʔ (re·baa /reʔbaa/); ng=ŋ; verb ending -a as in the row (cha·a)
+    mrw: ["kelaʼ", "kəlaʔ"],  // McKaughan & Macaraya, A Maranao Dictionary (1967): headword KELAQ 'laugh, laughter'; example 'INIKELAQ IRAN SO KASABLAOAN IAN — they laughed at his joke'; English index 'LAUGH: KALAQ' "(3) With initial r, l, m, n and stems with e as the first vowel, such as terog 'speak', kelag 'laugh': ..." https://archive.org/details/micro_IA41153609_0048; IPA: Maranao spelling rule: e=ə (row kekeb /kəkəb/) [verifier: The word is confirmed, but the drafted 'kelag' is an OCR misreading of 'kelaq' in the grammar section. The dictionary writes the glottal stop as Q: the headword]
   }
 };

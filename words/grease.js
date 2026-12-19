@@ -536,6 +536,8 @@ WORDS.grease = {
     yue_zs: "plain",
     mni: "plain",
     kea: "plain",
+    dag: "plain",
+    kha: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1046,5 +1048,7 @@ WORDS.grease = {
     yue_zs: ["豬油", "tsy˥˥ jɐu˥˩"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Zhongshan) + MCPDict 中山.tsv "["Zhongshan"] = { "豬油" }; MCPDict 中山: 豬 tsy1; 油 jɐu4" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: MCPDict readings; tone 1 = row ˥˥, tone 4 (陽平) = row ˥˩
     mni: ["ꯃꯔꯦꯛ", "mɐɾek"],  // en.wiktionary (Kaikki dump, Manipuri) ꯃꯔꯦꯛ "ꯃꯔꯦꯛ (noun) 'fat'; IPA [mɐɾek]" https://en.wiktionary.org/wiki/ꯃꯔꯦꯛ; IPA: Wiktionary IPA; noun 'fat' as a substance
     kea: ["bánha", "ˈbaɲɐ"],  // fr.wiktionary (Kaikki frwiktionary dump, Créole du Cap-Vert) bánha "bánha (nom) 'Graisse.'; IPA \ˈbaɲɐ\" https://fr.wiktionary.org/wiki/bánha; IPA: fr.wiktionary IPA
+    dag: ["kpam", "kpam"],  // Dagbani Dictionary (Naden), SIL Webonary "kpam4 [n] :: oil, grease, fat, lard" https://www.webonary.org/dagbani/; IPA: row orthography rule
+    kha: ["khlein", "kʰlein"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Khlein, ka, n. lard, fat; — a. fatty, rich, oily." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (kh = kʰ, as khlur /kʰlur)
   }
 };

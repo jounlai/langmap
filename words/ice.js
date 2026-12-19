@@ -538,6 +538,10 @@ WORDS.ice = {
     kab: "plain",
     egl: "glacies",
     mnw: "plain",
+    li: "isa",
+    ay: "plain",
+    quz: "plain",
+    kmb: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1044,5 +1048,9 @@ WORDS.ice = {
     kab: ["agris", "aɡris"],  // Dallet, Dictionnaire français-kabyle (SELAF 1985), archive.org dallet-partie-1 "Glace (eau solide) : agris GRS 276." https://archive.org/details/dallet-partie-1; IPA: Kabyle Latin orthography, row rule (g→ɡ)
     egl: ["giâz", "dʒaːθ"],  // en.wiktionary giâz (Emilian), via kaikki.org Emilian dump "giâz noun /ˈd͡ʒaːθ/ — ice (masculine). From Latin glacies." https://en.wiktionary.org/wiki/giâz; IPA: Wiktionary IPA /ˈd͡ʒaːθ/; tie bar dropped and Bolognese z = θ as in the row (Zéṅna /ˈθeŋna, ucc /utʃ)
     mnw: ["ဍာ်ကၠောံ", "ɗaik kəlɒʔ"],  // en.wiktionary ဍာ်ကၠောံ (Mon), via kaikki.org Mon dump "ဍာ်ကၠောံ noun /daik.kə.lɒʔ/ (Myanmar) — ice. ဍာ် ('water') + ကၠောံ ('to be hard')." https://en.wiktionary.org/wiki/ဍာ်ကၠောံ; IPA: Wiktionary Myanmar-Mon IPA /daik.kə.lɒʔ/; first element written ɗaik as the row's water ဍာ် /ɗaik
+    li: ["ies", "iːs"],  // Limburgish Wiktionary 'ies' "ies ó (Nederlands: ijs); Mofers 'ies ó /í:s/ — de bevraore, vaste vorm van water'" https://li.wiktionary.org/wiki/ies; IPA: Source IPA /í:s/ with the tone accent removed
+    ay: ["chhullunkhaya", "tʃʰuʎuŋˈkʰaja"],  // Spanish Wiktionary 'chhullunkhaya' (Aymara); English Wiktionary agrees "== aimara == Sustantivo: 1: hielo" https://es.wiktionary.org/wiki/chhullunkhaya; IPA: Aymara spelling is phonemic (chh=tʃʰ, ll=ʎ, kh=kʰ, y=j); stress on the second-to-last syllable, as in the row (jukumari /xukuˈmaɾi/)
+    quz: ["chhullunku", "tʃʰuˈʎuŋku"],  // Diccionario Quechua–Español–Quechua, Academia Mayor de la Lengua Quechua (Cusco), archive.org "chhullunku s. Hielo, carámbano, agua solidificada por el frío. SINÓN: chullunku. / hielo. s. Chullunku." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: Phonemic Cusco spelling; stress on the second-to-last syllable, as in the row (pillpintu /piʎˈpintu/)
+    kmb: ["dimume", "dimume"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Gelo, s. m. KIMB.: Dimume, kinototo, kikokoto, kitalalu ..." https://archive.org/details/portugues-kimbundu-kikongo; IPA: Phonemic spelling, letter for letter
   }
 };

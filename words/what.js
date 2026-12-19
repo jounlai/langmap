@@ -685,6 +685,9 @@ WORDS.what = {
     wuu_sz: "sha",
     cnp: "plain",
     aa: "plain",
+    pag: "plain",
+    sus: "plain",
+    unr: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1335,5 +1338,8 @@ WORDS.what = {
     wuu_sz: ["啥", "sɑ˥˩˧"],  // en.wiktionary 什麼 dialectal synonyms (Suzhou: 啥, 啥個, 啥物事) + MCPDict 蘇州 "Suzhou: 啥 , 啥個 , 啥物事 ; 蘇州: 啥 sɑ5 (陰去)" https://en.wiktionary.org/wiki/什麼; IPA: 陰去 written ˥˩˧ as the row writes it (睏 kʰuən˥˩˧)
     cnp: ["哪门", "na˧˧ mun˨˩"],  // en.wiktionary 什麼 dialectal synonyms (Nanning (Tingzi): 門, 哪門) + MCPDict 南寧亭子平話 "Nanning (Tingzi): 門 , 哪門 ; 亭子: 哪 na2 '疑問代詞, 哪[na33]門, 什麼'; 門 mun4 '疑問代詞, 哪[na33]門, 什麼'" https://en.wiktionary.org/wiki/什麼; IPA: MCPDict marks this compound itself; 陰上 33 = row ˧˧ (水 ʃui˧˧), 陽平 21 = row ˨˩ (头 tɐu˨˩)
     aa: ["maca", "maˈħa"],  // Wiktionary Afar entry 'maca' (Kaikki Afar dump) "maca (pron) /maˈħa/ :: what? (inanimate)" https://kaikki.org/dictionary/Afar/; IPA: dictionary IPA as given
+    pag: ["anto", "ʔanˈto"],  // Rosetta Project, Pangasinan Swadesh List "what: antó" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent; row writes initial glottal stop (row ina /ʔiˈna/)
+    sus: ["mun", "mun"],  // Raimbault, Dictionnaire français-soso (1923) "Quoi, mun. I wama mun…" https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
+    unr: ["china", "tʃina"],  // M. B. Bhaduri, A Mundari-English Dictionary (Calcutta Univ., 1931), archive.org dli.calcutta.10338 "Chinà — what." https://archive.org/details/dli.calcutta.10338; IPA: Row rule ch = tʃ (row chandu /tʃandu/, mocha /motʃa/)
   }
 };

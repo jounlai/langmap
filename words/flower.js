@@ -676,6 +676,7 @@ WORDS.flower = {
     ee: "plain",
     sc: "flos",
     grt: "plain",
+    kmb: "plain",
   },
   family2: {
     ku: "gul",
@@ -1322,5 +1323,6 @@ WORDS.flower = {
     ee: ["seƒoƒo", "seɸoɸo"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'flower n. seƒoƒo' (OCR 'séfdfo')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row ƒ → ɸ (ƒukpo /ɸukpo)
     sc: ["frore", "ˈfrore"],  // Wiktionary Sardinian entry 'frore' (Kaikki Sardinian dump) "frore (noun) /ˈfrore/ :: flower" https://kaikki.org/dictionary/Sardinian/; IPA: dictionary IPA as given
     grt: ["bibal", "bibal"],  // Wiktionary Garo entry 'bibal' (Kaikki Garo dump) "bibal (noun) :: flower" https://kaikki.org/dictionary/Garo/; IPA: regular Garo romanization, letters read as in row (sagal saɡal, bila bila)
+    kmb: ["kitulu", "kitulu"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Flor, s. f. KIMB.: Kitulu, dibemba ... KIK.: Keni, luvuma, nvuma." https://archive.org/details/portugues-kimbundu-kikongo; IPA: Phonemic spelling, letter for letter
   }
 };

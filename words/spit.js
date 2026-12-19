@@ -461,6 +461,8 @@ WORDS.spit = {
     ks: "thukk",
     kok: "thukk",
     tsg: "ludaq",
+    dag: "plain",
+    kha: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -882,5 +884,7 @@ WORDS.spit = {
     ks: ["تھۄکُن", "tʰɔkun"],  // en.wiktionary (Kashmiri) تھۄکُن "تھۄکُن [tʰɔkun] (verb): to spit (noun تھۄکھ /tʰɔkʰ/ spit, saliva)" https://en.wiktionary.org/wiki/تھۄکُن; IPA: Wiktionary IPA; infinitive in -un like row bite ژاپُن tsaːpun
     kok: ["थुकप", "tʰukəp"],  // Wiktionary (Konkani entry, via kaikki.org Konkani dump) "थुकप verb: to spit — IPA [tʰukəp]" https://en.wiktionary.org/wiki/थुकप; IPA: source IPA; -प infinitive like row खावप /kʰaːʋəp
     tsg: ["magluraꞌ", "maɡluraʔ"],  // Wiktionary (Tausug entry, via kaikki.org) "maglura' verb: to spit — IPA /maɡluɾaʔ/" https://en.wiktionary.org/wiki/maglura'; IPA: source IPA; mag- form like row maglanguy; glottal letter ꞌ and r as in the row (dakulaꞌ, marayaw /maraˈjaw)
+    dag: ["tuhi", "tuhi"],  // Dagbani Dictionary (Naden), SIL Webonary "tuhi2 [v] :: to spit" https://www.webonary.org/dagbani/; IPA: row orthography rule (Dagbani letters = IPA; tone unmarked as in row)
+    kha: ["biah", "biaʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Biah, v. to spit; to change; to return the excess money in a bar[gain]" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (final h = ʔ, as khlieh /kʰlieʔ)
   }
 };

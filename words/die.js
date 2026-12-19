@@ -638,6 +638,8 @@ WORDS.die = {
     zh_km: "sij",
     kok: "mer",
     kea: "mer",
+    dag: "plain",
+    tsg: "acay",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1248,5 +1250,7 @@ WORDS.die = {
     zh_km: ["死", "sɿ˥˧"],  // lexibank beidasinitic Kunming 636_die "Kunming 636_die sɿ⁵³ 死" https://github.com/lexibank/beidasinitic; IPA: shang 53 = row ˥˧ (水 ʂuəe˥˧)
     kok: ["मरप", "məɾəp"],  // Wiktionary (Konkani entry, via kaikki.org Konkani dump) "मरप verb: to die — IPA [məɾəp]" https://en.wiktionary.org/wiki/मरप; IPA: source IPA
     kea: ["móri", "ˈmɔɾi"],  // Wiktionary (Kabuverdianu entry, via kaikki.org); fr.wiktionary Créole du Cap-Vert 'móri: Mourir.' "móri verb: to die" https://en.wiktionary.org/wiki/móri; IPA: ALUPEC spelling: stressed ó = ɔ, intervocalic r = ɾ as in row (durmi /ˈduɾmi)
+    dag: ["kpi", "kpi"],  // Dagbani Dictionary (Naden), SIL Webonary "kpi :: to die | to come to an end | to go out, be extinguished (fire)" https://www.webonary.org/dagbani/; IPA: row orthography rule (kp as kpatinariga /kpatinariɡa)
+    tsg: ["matay", "mataj"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "patay ... vi To die. Matay kaw bang kaw diꞌ magpaubat. 'You'll die if you don't seek medical treatment.'" https://www.webonary.org/tausug/; IPA: row orthography rule (y = j, as atay /ʔataj)
   }
 };

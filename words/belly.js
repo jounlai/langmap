@@ -662,6 +662,11 @@ WORDS.belly = {
     mak: "plain",
     egl: "pantex",
     nd: "plain",
+    kha: "plain",
+    pag: "plain",
+    dag: "plain",
+    sus: "plain",
+    unr: "plain",
   },
   family2: {
     es: "plain",
@@ -1311,5 +1316,10 @@ WORDS.belly = {
     mak: ["battang", "ˈbatːaŋ"],  // Wiktionary (Makasar entry, via kaikki.org) "battang noun: belly (abdomen) — IPA /ˈbatːaŋ/" https://en.wiktionary.org/wiki/battang; IPA: source IPA
     egl: ["panza", "ˈpaŋθa"],  // Wiktionary (Emilian entry, via kaikki.org) "panza noun: belly — IPA /ˈpaŋθa/" https://en.wiktionary.org/wiki/panza; IPA: source IPA
     nd: ["isisu", "isisu"],  // Wiktionary (Northern Ndebele entry, via kaikki.org) "isisu noun: stomach" https://en.wiktionary.org/wiki/isisu; IPA: regular Ndebele spelling; one word for belly and stomach
+    kha: ["kpoh", "kpoʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Kpoh, ka, n. the abdomen, the stomach, family, house." https://archive.org/details/khasienglishdict00singrich; IPA: Row rule final -h = ʔ (row doh /doʔ/)
+    pag: ["eges", "ʔəˈɡəs"],  // Rosetta Project, Pangasinan Swadesh List "belly: egés" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent; e = ə, initial ʔ per row (row eleng /ʔəˈləŋ/)
+    dag: ["puli", "puli"],  // Dagbani-English Dictionary (ed. Blench 2004) "puli | puya | n. ; note: 'puli ‘belly, inside’' [TN]" https://archive.org/details/dagbanidictionarycd; IPA: Plain orthography
+    sus: ["furi", "furi"],  // Raimbault, Dictionnaire français-soso (1923) "Ventre, furi. A furi a raniè-rèma, son ventre le fait…" https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
+    unr: ["lai", "lai"],  // Bhaduri, A Mundari-English Dictionary (1931) "Lai — belly; stomach; abdomen (Sant. Lac')." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
   }
 };

@@ -718,6 +718,10 @@ WORDS.big = {
     zh_kf: "da",
     lg: "plain",
     kr: "plain",
+    mas: "plain",
+    ay: "plain",
+    kha: "plain",
+    gor: "plain",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1410,5 +1414,9 @@ WORDS.big = {
     zh_kf: ["大", "ta˧˩˨"],  // MCPDict 開封 "大 ta5 '*大*小' (tai5 = 大夫)" https://mcpdict.sourceforge.io/; IPA: MCPDict 去声 5 = row ˧˩˨. Reading plus 大小 sense only
     lg: ["kinene", "tʃinene"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762) "'-nene: kinene a big thing, munene a big person, banene big people'; '1. big -nene'" https://archive.org/details/ERIC_ED402762; IPA: class-7 form like row good kirungi /tʃiruŋɡi (ki → tʃi)
     kr: ["kura", "kura"],  // Introductory Kanuri / Introduction au Kanouri (ERIC ED051717, archive.org) "'gros, grand kúra' (OCR 'kdra'), in the adjective list beside 'big, large'" https://archive.org/details/ERIC_ED051717; IPA: row writes kr mostly without tones (heavy kurwowu /kurwowu); the row's lion ngâm kúrà 'big cat' has the same word
+    mas: ["sapʉk", "sapʊk"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry sápʉk "sápʉk Nom sg: sapʉ́k. ... adj. Of large size or amount: big, great, large, huge, fat. Ɛ́rá apá sápʉk. He was big." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/24.htm; IPA: Dictionary orthography; ʉ → ʊ as the row maps it (ɛntapʉkai /ɛntapʊkai); adjective root like good=sidai; tones dropped
+    ay: ["jachʼa", "ˈxatʃʼa"],  // Spanish Wiktionary (es.wiktionary), jach'a (Aimara); also ru.wiktionary большой translation ay=jach’a "== {{lengua|ay}} == ... === {{adjetivo|ay}} === ;1: grande. * jach'a marka: ciudad." https://es.wiktionary.org/wiki/jach%27a; IPA: Regular Aymara orthography as in the row: j = x, ch' = tʃʼ, stress on the second-last syllable (chʼiyara /tʃʼiˈjaɾa/)
+    kha: ["khraw", "kʰraw"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org khasienglishdict00singrich "Khraw, a. great, big, large ; — adv. proudly, arrogantly" https://archive.org/details/khasienglishdict00singrich; IPA: Khasi orthography as the row uses it: kh = kʰ, w = w (khublei /kʰublei)
+    gor: ["damango", "damaŋo"],  // Indonesian Wiktionary (id.wiktionary), damango (bahasa Gorontalo); id.wiktionary besar lists gor: damango, banggoha, hulinta "=={{bahasa|gor}}== {{-adj-|gor}} # besar {{-antonim-|gor}} # kiki'o, kikino, kikingo ... *{{en}}: big" https://id.wiktionary.org/wiki/damango; IPA: Letter-for-sound spelling, ng = ŋ
   }
 };

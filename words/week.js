@@ -841,6 +841,7 @@ WORDS.week = {
     ale: "sunday",
     tn: "turn",
     st: "turn",
+    ay: "seven",
   },
   family2: {
     yue: "libai",
@@ -1632,5 +1633,6 @@ WORDS.week = {
     ale: ["nidilix̂", "nidiliχ"],  // fr.wiktionary 'nidilix̂' (Aleut), ref. R:aleut (Bergsland, Aleut Dictionary) "nidilix̂ — Semaine. Du russe неделя. Dialecte atkan d'Alaska." https://fr.wiktionary.org/wiki/nidilix̂; IPA: Row rule x̂ = /χ/; other letters as written. Note: Atkan dialect label
     tn: ["beke", "beke"],  // Setswana.co.za online dictionary "Meaning of: WEEK Beke be-ke Week" https://setswana.co.za/dictionary/index.php; IPA: row rule: plain orthography as in Labobedi /labobedi
     st: ["beke", "beke"],  // Freelang English-Sesotho online dictionary "week (4 results) Week Beke; week dibeke ..." https://www.freelang.net/online/sesotho.php; IPA: row rule: plain orthography (Labobedi /labobedi)
+    ay: ["simana", "siˈmana"],  // es.wiktionary 'simana' (aimara) "simana — ;1: semana."; IPA: Regular spelling with penultimate stress (the quz row has the same simana /siˈmana/)
   },
 };

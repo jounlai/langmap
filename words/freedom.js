@@ -450,6 +450,9 @@ WORDS.freedom = {
     sid: "plain",
     kok: "self",
     tsg: "plain",
+    shy: "plain",
+    quz: "plain",
+    iba: "other",
   },
   family2: {
     hi: "noble",
@@ -852,6 +855,9 @@ WORDS.freedom = {
         sid: "plain",
         kok: "loan",
         tsg: "plain",
+        shy: "plain",
+        quz: "plain",
+        iba: "own",
       },
       routes: {
         own: {"color":"#16a34a","emoji":"🔨","en":"built from the language's own words","ja":"その言語自身の言葉で組み立てた","ko":"그 언어 자신의 말로 만듦","zh":"用本语言自己的词构成","yue":"用自己語言嘅詞砌成","vi":"tạo từ các từ của chính ngôn ngữ đó","th":"สร้างจากคำในภาษานั้นเอง","id":"dibentuk dari kata bahasa itu sendiri","hi":"भाषा के अपने शब्दों से बना","de":"aus eigenen Wörtern der Sprache gebildet","fr":"formé avec les mots de la langue elle-même","it":"formato con parole della lingua stessa","es":"formado con palabras de la propia lengua","pt":"formado com palavras da própria língua","ru":"образовано из слов самого языка","uk":"утворено зі слів самої мови","ar":"مركبة من كلمات اللغة نفسها","he":"בנויה ממילים של השפה עצמה","sw":"limeundwa kwa maneno ya lugha yenyewe"},
@@ -1246,6 +1252,9 @@ WORDS.freedom = {
         sid: "plain",
         kok: "svatantra",
         tsg: "plain",
+        shy: "plain",
+        quz: "plain",
+        iba: "plain",
       },
       routes: {
         liber: {"color":"#dc2626","emoji":"🏛️","en":"Latin līber ‘free’ (libertad, liberté, libertà)","ja":"ラテン語 līber「自由な」（libertad、liberté、libertà）","ko":"라틴어 līber '자유로운' (libertad, liberté, libertà)","zh":"拉丁语 līber“自由的”（libertad、liberté、libertà）","yue":"拉丁文 līber「自由嘅」（libertad、liberté、libertà）","vi":"tiếng Latin līber 'tự do' (libertad, liberté, libertà)","th":"ละติน līber 'เป็นอิสระ' (libertad, liberté, libertà)","id":"Latin līber 'bebas' (libertad, liberté, libertà)","hi":"लैटिन līber 'स्वतंत्र' (libertad, liberté, libertà)","de":"lateinisch līber „frei“ (libertad, liberté, libertà)","fr":"latin līber « libre » (libertad, liberté, libertà)","it":"latino līber «libero» (libertad, liberté, libertà)","es":"latín līber «libre» (libertad, liberté, libertà)","pt":"latim līber «livre» (libertad, liberté, libertà)","ru":"латинское līber «свободный» (libertad, liberté, libertà)","uk":"латинське līber «вільний» (libertad, liberté, libertà)","ar":"اللاتينية līber «حرّ» (libertad، liberté، libertà)","he":"הלטינית līber „חופשי” (libertad, liberté, libertà)","sw":"Kilatini līber 'huru' (libertad, liberté, libertà)"},
@@ -1648,5 +1657,8 @@ WORDS.freedom = {
     sid: ["wolambina", "wolambina"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry wolambina "wolambina, Noun — freedom" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: wolambina 'freedom' (be.free-DER-ABSTR). Source author corrected.]
     kok: ["स्वतंत्रताय", "sʋətəntɾətaːj"],  // en.wiktionary स्वतंत्रताय (Konkani), via kaikki.org Konkani dump "स्वतंत्रताय noun [sʋətəntɾətɑːj] — freedom. Derived from Hindi स्वतंत्रता, replacing the final vowel with the suffix -आय." https://en.wiktionary.org/wiki/स्वतंत्रताय; IPA: Wiktionary IPA [sʋətəntɾətɑːj], long a written aː as in the row
     tsg: ["kamahardikaan", "kamahaɾdikaʔan"],  // en.wiktionary kamahardikaan (Tausug), via kaikki.org Tausug dump "kamahardikaan noun /kamahaɾdikaʔan/ — freedom; independence. From mahardika' ('independent') + ka- -an." https://en.wiktionary.org/wiki/kamahardikaan; IPA: Wiktionary phonemic IPA /kamahaɾdikaʔan/
+    shy: ["tilelli", "tiləlːi"],  // French Wiktionary 'tilelli' (Chaoui section, with audio from Batna) "== chaoui == Nom: tilelli — Liberté." https://fr.wiktionary.org/wiki/tilelli; IPA: From the row's Latin spelling rules: e→ə, double consonant→ː (row ečč /ətʃː/, yiǧǧ /jidʒː/)
+    quz: ["qispikay", "qisˈpikaj"],  // Diccionario Quechua–Español–Quechua, AMLQ (Spanish–Quechua part); fr.wiktionary liberté gives 'qispi kay' "libertad. s. Qespikay, qespisqa kay. / liberar. v. Qespichiy." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: The academy's 5-vowel 'qespikay' is written in the row's 3-vowel spelling (row quri, sunqu); /e/ is the lowered form of /i/ next to q. Stress on the second-to-last syllable
+    iba: ["meredeka", "mərədeka"],  // Anthony Richards, An Iban-English Dictionary "meredeka. (Skr., maharddhika; M.) Free, freedom, liberty, (of state or community) political independence" https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban spelling rule: unstressed e=ə; the e in -deka is [e], as in the Malay source
   }
 };

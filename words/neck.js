@@ -669,6 +669,8 @@ WORDS.neck = {
     li: "halsaz",
     sco: "halsaz",
     fon: "plain",
+    quc: "plain",
+    snk: "plain",
   },
   family2: {
     fax: "collum",
@@ -1317,5 +1319,7 @@ WORDS.neck = {
     li: ["hals", "hals"],  // en.wiktionary (Kaikki dump, Limburgish) Hals "Hals (noun) 'neck'; 'throat; front side of the neck'; IPA /hals/, [hɑl(t)s]" https://en.wiktionary.org/wiki/Hals#Limburgish; IPA: Wiktionary phonemic IPA; lowercase surface as the row writes nouns
     sco: ["hause", "hɑːs"],  // en.wiktionary (Kaikki dump, Scots) hause "hause (noun) 'neck, throat, gullet'; IPA [hɑːs], [hɔːs], [haːs] (Insular/Northern)" https://en.wiktionary.org/wiki/hause; IPA: Wiktionary IPA, first (general) variant
     fon: ["kɔ", "kɔ"],  // fr.wiktionary (Kaikki frwiktionary dump, Fon) kɔ "kɔ (nom) 'Cou.'" https://fr.wiktionary.org/wiki/kɔ; IPA: Fon orthography is phonemic; surface = IPA as in the row's zo /zo/, nɔ /nɔ/
+    quc: ["qulaj", "qulax"],  // es.wiktionary 'qulaj' (quiché) "=== sustantivo (quc) === ;1 (anatomía): cuello."; IPA: Regular K'iche' spelling: j = /x/, as in the row's jaʼ /xaʔ/
+    snk: ["xanne", "xanːe"],  // fr.wiktionary 'xanne' (soninké) "'''xanne''' # Cou. # Voix. # Langue, idiome, langage."; IPA: Regular Soninke spelling as in the row: x = /x/ (xaso /xaso/), doubled consonant → ː (wulle /wulːe/)
   }
 };

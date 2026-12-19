@@ -687,6 +687,8 @@ WORDS.smoke = {
     ban: "plain",
     kok: "dhuhmos",
     kea: "dhuhmos",
+    dag: "plain",
+    kha: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1341,5 +1343,7 @@ WORDS.smoke = {
     ban: ["andus", "andus"],  // ABVD, Balinese "Balinese smoke: andus" https://abvd.eva.mpg.de/; IPA: ABVD form, read as spelled.
     kok: ["धुंवर", "dʱũʋəɾ"],  // en.wiktionary धुंवर (Konkani), via kaikki.org Konkani dump "धुंवर noun [dʱũʋəɾ] — smoke. Inherited from Sanskrit धूम; cognate with Marathi धूर." https://en.wiktionary.org/wiki/धुंवर; IPA: Wiktionary IPA [dʱũʋəɾ]
     kea: ["fumu", "ˈfumu"],  // en.wiktionary fumu (Kabuverdianu), via kaikki.org Kabuverdianu dump "fumu noun — smoke. From Latin fūmus via Portuguese." https://en.wiktionary.org/wiki/fumu; IPA: ALUPEC spelling with default penultimate stress, as in the row
+    dag: ["nyɔhi", "ɲɔhi"],  // Dagbani Dictionary (Naden), SIL Webonary "nyɔhi2 [n.pl] :: smoke" https://www.webonary.org/dagbani/; IPA: row orthography rule
+    kha: ["tdem", "t̪dem"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Tdem, ka, n. smoke." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (td as tail=tdong /t̪dɔŋ)
   }
 };

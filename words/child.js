@@ -684,6 +684,10 @@ WORDS.child = {
     sid: "plain",
     mos: "plain",
     pcc: "plain",
+    wuu_hz: "plain",
+    fon: "plain",
+    fan: "plain",
+    aa: "plain",
   },
   family2: {
     krc: "bala",
@@ -1347,5 +1351,9 @@ WORDS.child = {
     sid: ["ooso", "oːso"],  // Dictionaria, Sidaama dictionary "ʔooso | ooso | Noun | child; children" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria headword (the row writes no initial glottal stop, as in ama, ani)
     mos: ["biiga", "biːɡa"],  // SIL Webonary Mooré dictionary "biiga1 n :: enfant, fils, un jeune | child, son" https://cloud-api.webonary.org/v1/search/entry/moore?text=child; IPA: Row orthography rule
     pcc: ["legneec", "lɯk˧neː˥˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "legneec np :: Child." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=child; IPA: Row rules: e = ɯ (wenz wɯn), final g = k with tone ˧ (rog ðok˧), ee = eː, tone c = ˥˧
+    wuu_hz: ["小伢儿", "ɕiɔ˥˧ ɦiɑ˨˩˧ əl˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/小孩 (Hangzhou) + MCPDict 杭州 "["Hangzhou"] = { "小伢兒", "小鬼頭兒" }; MCPDict 杭州 伢 ɦiɑ2 '小*伢*兒:小孩兒', 小 ɕiɔ3, 兒 əl2"; IPA: MCPDict Hangzhou citation readings (3=53, 2=213); MCPDict itself glosses 小伢兒 as 小孩兒
+    fon: ["aɖìví", "aɖìví"],  // fr.wiktionary 'aɖivi' (Fon; ref R:fon) "'''aɖìví''' # Rejeton d'un arbre, d'une plante. # Enfant"; IPA: Regular Fon spelling; tones kept as in the row (e.g. hweví)
+    fan: ["mɔ́ŋ", "mɔ́ŋ"],  // fr.wiktionary 'mɔ́ŋ' (fang), ref R:Bibang Oyee p.147 "'''mɔ́ŋ''' # Enfant, Jeune, adolescent."; IPA: Phonemic Fang spelling with tone kept
+    aa: ["urri", "urːi"],  // fr.wiktionary 'urri' (afar; Lexique en afar de la famille) "'''urri''' # L'enfant (contraire d'adulte)."; IPA: Regular Afar spelling; double consonant → ː as in the row's warru /warːu/
   }
 };

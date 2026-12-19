@@ -659,6 +659,9 @@ WORDS.grass = {
     tsg: "plain",
     kea: "herba",
     mfe: "herba",
+    pag: "plain",
+    kmb: "plain",
+    unr: "plain",
   },
   family2: {
     pt: "plain",
@@ -1288,5 +1291,8 @@ WORDS.grass = {
     tsg: ["parang", "paɾaŋ"],  // en.wiktionary parang (Tausug), via kaikki.org Tausug dump "parang noun /paɾaŋ/ [paˈɾaŋ] — grass. From Proto-Philippine *padaŋ." https://en.wiktionary.org/wiki/parang; IPA: Wiktionary phonemic IPA /paɾaŋ/
     kea: ["erba", "ˈeɾbɐ"],  // en.wiktionary erba (Kabuverdianu), via kaikki.org Kabuverdianu dump "erba noun — grass. Derived from Portuguese erva." https://en.wiktionary.org/wiki/erba; IPA: ALUPEC spelling with default penultimate stress, final a as ɐ, as in the row
     mfe: ["lerb", "lɛʁb"],  // en.wiktionary lerb (Mauritian Creole), via kaikki.org Mauritian Creole dump "lerb noun — grass. From French l'herbe. (gazon 'grass, turf')" https://en.wiktionary.org/wiki/lerb; IPA: phonemic Kreol Morisien spelling, r = ʁ and e before final consonant = ɛ as in the row (lours /luʁs, bisiklet /bisiklɛt)
+    pag: ["dika", "diˈka"],  // Rosetta Project, Pangasinan Swadesh List "grass: diká" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent
+    kmb: ["iangu", "jaŋɡu"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Capim, s., iangu, IX; kiangu, III." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Row rule ia = ja, ng = ŋɡ (row kiobe /kjobe/, kimbungu /kimbuŋɡu/)
+    unr: ["dumbu", "dumbu"],  // Bhaduri, A Mundari-English Dictionary (1931) "Dumbu — grass." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
   }
 };

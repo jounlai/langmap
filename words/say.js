@@ -619,6 +619,10 @@ WORDS.say = {
     bew: "plain",
     mak: "plain",
     nbl: "plain",
+    dag: "plain",
+    mrw: "plain",
+    tsg: "plain",
+    kha: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1216,5 +1220,9 @@ WORDS.say = {
     bew: ["ngomong", "ˈŋɔmɔŋ"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) say: ŋomoŋ" https://abvd.eva.mpg.de/; IPA: Row writes o before ng as ɔ (kalong /kalɔŋ/). Penultimate stress as in the row.
     mak: ["angkana", "aŋˈkana"],  // en.wiktionary kana (Makasar): verb 'to say, to speak' (mak-verb st=angkana); angkana: semi-transitive of kana "kana verb: to say — [ˈkana]" https://en.wiktionary.org/wiki/kana; IPA: source transcription [verifier: The word is confirmed. As with 'see', the row cites the active aN- form, so I used angkana. The IPA follows the row's aN- pattern (angnganre aŋˈŋanre) with penu]
     nbl: ["ukuthi", "ukutʰi"],  // en.wiktionary thi (Southern Ndebele): 'to say' (https://en.wiktionary.org/wiki/thi) "thi verb: to say" https://en.wiktionary.org/wiki/-thi; IPA: uku- infinitive as in the row (ukudla /ukuɮa); th = tʰ (row ukunatha /ukunatʰa in nd) [verifier: The surface and IPA are correct, but the source page was wrong: -thi has no Southern Ndebele section, while the page 'thi' does. The uku- infinitive follows the]
+    dag: ["yɛli", "jɛli"],  // Dagbani Dictionary (Naden), SIL Webonary "yɛli2 :: to speak | to say" https://www.webonary.org/dagbani/; IPA: row orthography rule (y = j, as yuli /juli)
+    mrw: ["tig", "tiɡ"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "tig root form kawasatig pagtig 1 n discussion; statement 2 v say" https://www.webonary.org/maranao/; IPA: row orthography rule (g = ɡ)
+    tsg: ["sambat", "sambat"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "sambat n Something said. Unu in sambat niya? 'What did he say?' v ... To say." https://www.webonary.org/tausug/; IPA: row orthography rule
+    kha: ["ong", "oŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Ong, v. to say, to tell" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (ong as jrong /dʒroŋ, ïong /joŋ)
   }
 };

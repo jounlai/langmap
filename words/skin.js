@@ -621,6 +621,13 @@ WORDS.skin = {
     sid: "plain",
     mni: "plain",
     kea: "pel",
+    kha: "plain",
+    shy: "plain",
+    pag: "plain",
+    mfe: "plain",
+    kmb: "plain",
+    unr: "plain",
+    ach: "plain",
   },
   family2: {
     tr: "teri",
@@ -1210,5 +1217,12 @@ WORDS.skin = {
     sid: ["googa", "ɡoːɡa"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry googa "googa, Noun — skin; hide" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: googa 'skin; hide'. Source author corrected.]
     mni: ["ꯎꯟ", "ún"],  // en.wiktionary ꯎꯟ (Manipuri), via kaikki.org Manipuri dump "ꯎꯟ noun [ún] — skin (homograph ꯎꯟ [un] 'snow; ice')" https://en.wiktionary.org/wiki/ꯎꯟ; IPA: Wiktionary IPA [ún] with tone mark, as the row marks tone (ꯏ /í)
     kea: ["peli", "ˈpeli"],  // en.wiktionary peli (Kabuverdianu), via kaikki.org Kabuverdianu dump "peli noun — skin. From Portuguese pele, Latin pellem." https://en.wiktionary.org/wiki/peli; IPA: ALUPEC spelling with default penultimate stress, as in the row
+    kha: ["snieh", "snieʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Snieh, ka, n. a skin, a hide, a leather. (Snep = bark, rind)" https://archive.org/details/khasienglishdict00singrich; IPA: Row rule: final -h = ʔ (row khlieh /kʰlieʔ/, shrieh /ʃrieʔ/)
+    shy: ["aylim", "ajlim"],  // fr.wiktionary, entry 'aylim' (chaoui) "aylim (pluriel iylimen) — Peau." https://fr.wiktionary.org/wiki/aylim; IPA: Row rule y = j
+    pag: ["baog", "ˈbaoɡ"],  // Rosetta Project, Pangasinan Swadesh List "skin: báog" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent
+    mfe: ["lapo", "lapo"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1); en.wiktionary (kaikki) lapo 'leather' "skin: lapo" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Phonemic Morisien orthography (Grafi Larmoni), row style
+    kmb: ["kikonda", "kikonda"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Pelle, s., kiba, III. — pequena, kakiba ou kaba, X. — humana, kikonda, III." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography; human skin per the definition
+    unr: ["ur", "ur"],  // Bhaduri, A Mundari-English Dictionary (1931) "Ur — to dig with a spade; to hoe; leather; hide; skin." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
+    ach: ["deel", "deːl"],  // M. J. Blackings, Acholi-English Dictionary (2009): 'deel [deel] noun skin, hide; deel raa hippopotamus hide' "del [deel] noun — skin, hide. deel raa hippopotamus hide" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket [verifier: The headword in the source is 'deel', not 'del' (there is no entry 'del'). The row writes long vowels doubled (pii /piː/).]
   }
 };

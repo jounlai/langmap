@@ -699,6 +699,10 @@ WORDS.man = {
     bew: "laki",
     bjn: "laki",
     kea: "homo",
+    mas: "plain",
+    kha: "plain",
+    sco: "mann",
+    li: "mann",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1373,5 +1377,9 @@ WORDS.man = {
     bew: ["laki", "ˈlaki"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) man: laki" https://abvd.eva.mpg.de/; IPA: ABVD form. Penultimate stress as in the row (makan /ˈmakan/).
     bjn: ["lalakian", "lalakian"],  // ABVD, Banjarese Malay "Banjarese Malay man: lalakian" https://abvd.eva.mpg.de/; IPA: ABVD form, read as spelled (row style: samuaan /samuaan/).
     kea: ["ómi", "ˈɔmi"],  // en.wiktionary ómi (Kabuverdianu), via kaikki.org Kabuverdianu dump "ómi noun — man (adult male). Derived from Portuguese homem." https://en.wiktionary.org/wiki/ómi; IPA: ALUPEC spelling: ó = stressed ɔ, as in the row (ósu /ˈɔsu)
+    mas: ["ɔlɛɛ", "ɔlɛː"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry ɔ-lɛ́ɛ "ɔ-lɛ́ɛ Nom sg: ɔl-lɛ́ɛ̂. ... n. 1 • Man, male human being. This term encompasses men of any age." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/14.htm; IPA: Dictionary orthography marks ATR (ɛ, ɔ); doubled vowel = long, as in the row (ip/iːp); tones dropped
+    kha: ["rangbah", "raŋbaʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906); English-Khasi Dictionary 'Man (man) n. U briew ; u rangbah ; u tnga' "rangbah, u, n. a man, an elder ; — a. grown up." https://archive.org/details/khasienglishdict00singrich; IPA: ng = ŋ, final h = ʔ, as in the row
+    sco: ["man", "man"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'man' "man [man, unstressed mɔn & MN. mɪn] n. A man, a husband. pl. men [mɛn]" https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (stressed form)
+    li: ["man", "man"],  // Limburgish Wiktionary (li.wiktionary), man (Algemein Gesjreve Limburgs) "'''man''' m (Nederlands: man, echtgenoot, mannetjesvogel) ... In de meiste Limburgse dijelekte weurt dit waord noets gebroek in de beteikenis "echgenoet"." https://li.wiktionary.org/wiki/man; IPA: Letter-for-sound spelling, as the row writes mam /mam, kat /kat
   }
 };

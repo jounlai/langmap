@@ -473,6 +473,8 @@ WORDS.round = {
     pcc: "plain",
     ks: "gola",
     lmo: "rotundus",
+    li: "rotundus",
+    kea: "rotundus",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -905,5 +907,7 @@ WORDS.round = {
     pcc: ["baux", "pɐu˧˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "baux adj :: Round." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=round; IPA: Row orthography rule: b→p, au→ɐu (haux xɐu˧˩), tone letter x = ˧˩. The dictionary also has nduanl 'Round.'
     ks: ["گول", "ɡɔːl"],  // IE-CoR, Kashmiri, meaning ROUND "Kashmiri round | gɔɔl | ɡɔːl | گول" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
     lmo: ["rutùnt", "ruˈtunt"],  // IE-CoR, Milanese, meaning ROUND "Milanese round | rutùnt | ruˈtunt" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    li: ["róndj", "rʊɲɟ"],  // Limburgish Wiktionary (li.wiktionary), róndj (Algemein Gesjreve Limburgs + Mofers) "'''róndj''' (Nederlands: rond) ... == Mofers == Bieveugelik naamwaord: '''róndj''' /rʊ́ɲɟ/ # inne vorm van 'ne bol of 'ne krink" https://li.wiktionary.org/wiki/r%C3%B3ndj; IPA: Source IPA with the tone accent dropped; ndj = ɲɟ as in the row (hóndj /hɔɲɟ)
+    kea: ["rodondu", "roˈdõdu"],  // English Wiktionary, rodondu (Kabuverdianu), from Portuguese redondo "==Kabuverdianu== ===Etymology=== From Portuguese redondo ===Adjective=== # round" https://en.wiktionary.org/wiki/rodondu; IPA: ALUPEC spelling: n before a consonant nasalises the vowel, as in the row (konputador /kõputaˈdoɾ), stress on the second-last syllable
   }
 };

@@ -602,6 +602,7 @@ WORDS.dry = {
     kbd: "plain",
     mak: "plain",
     kea: "siccus",
+    shy: "plain",
   },
   family2: {
     it: "plain",
@@ -1172,5 +1173,6 @@ WORDS.dry = {
     kbd: ["гъущэ", "ʁʷəɕa"],  // en.wiktionary гъущэ (East Circassian/Kabardian), via kaikki.org "гъущэ adj [ʁʷəɕa] — dry. Compare West Circassian гъушъы." IPA: Wiktionary IPA [ʁʷəɕa]
     mak: ["kalotoroʼ", "kaˈlotoroʔ"],  // en.wiktionary kalotoroʼ (Makasar), via kaikki.org Makasar dump "kalotoroʼ adj /kaˈlotoroʔ/ — dry, dried" https://en.wiktionary.org/wiki/kalotoroʼ; IPA: Wiktionary phonemic IPA /kaˈlotoroʔ/
     kea: ["seku", "ˈseku"],  // en.wiktionary seku (Kabuverdianu), via kaikki.org Kabuverdianu dump "seku adj — dry. Derived from Portuguese seco." https://en.wiktionary.org/wiki/seku; IPA: ALUPEC spelling with default penultimate stress, as in the row (pretu /ˈpɾetu)
+    shy: ["yeqqur", "jəqːur"],  // fr.wiktionary 'yeqqur' (chaoui, Batna; audio) "'''yeqqur''' # Dur. # Sec."; IPA: Row conventions: y → j, e → ə, doubled consonant → ː. The row gives adjectives in 3sg stative form (yeḥla /jəħla/)
   }
 };

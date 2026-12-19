@@ -967,6 +967,8 @@ WORDS.yellow = {
     yue_gz: "huang",
     tn: "plain",
     vls: "plain",
+    shy: "plain",
+    aa: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1888,5 +1890,7 @@ WORDS.yellow = {
     yue_gz: ["黄", "ʋu̯ɔŋʷ˨˩˦"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 黃 ʋu̯ɔŋʷ (214)"; IPA: Source's narrow transcription, the same style as the row's 水 sʋ̩j
     tn: ["tshetlha", "tsʰetɬʰa"],  // Setswana.co.za online dictionary "Meaning of: YELLOW ... Tshetlha ts-he-tlha Yellow, yellowish" https://setswana.co.za/dictionary/index.php; IPA: row rule: tsh = tsʰ (go tshega /χo tsʰeχa), tlh = tɬʰ (tlhapi /tɬʰapi)
     vls: ["gilf", "hɛjf"],  // fr.wiktionary (Kaikki frwiktionary dump, Flamand occidental) gilf "gilf (adj) 'Jaune.'; IPA \ˈhɛˑf\, \ˈhɛjf\" https://fr.wiktionary.org/wiki/gilf; IPA: fr.wiktionary IPA (second variant); g = /h/ as in the row's goed /hut/
+    shy: ["awraɣ", "awraɣ"],  // fr.wiktionary 'awraɣ' (chaoui, Batna; Catégorie:Couleurs en chaoui; audio) "'''awraɣ''' # Jaune."; IPA: Regular spelling as the row uses it
+    aa: ["hurdi", "hurdi"],  // fr.wiktionary 'hurdi' (afar; Catégorie:Couleurs en afar) "[[hurdi]] # Jaune."; IPA: Regular Afar spelling (h, r, d, i read as written); no accent given
   },
 };

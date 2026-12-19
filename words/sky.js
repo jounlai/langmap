@@ -683,6 +683,11 @@ WORDS.sky = {
     li: "himil",
     mak: "langic",
     egl: "caelum",
+    kha: "plain",
+    pag: "plain",
+    sas: "langic",
+    bbc: "langic",
+    unr: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1339,5 +1344,10 @@ WORDS.sky = {
     li: ["hiemel", "ˈhiə̯məl"],  // en.wiktionary (Kaikki dump, Limburgish) Hiemel "Hiemel (noun) 'sky'; 'heaven'; IPA /ˈhiə̯.məl/, /ˈhiː.məl/" https://en.wiktionary.org/wiki/Hiemel; IPA: Wiktionary IPA (first variant), syllable dot dropped
     mak: ["langiʼ", "ˈlaŋiʔ"],  // en.wiktionary (Kaikki dump, Makasar) langiʼ "langiʼ (noun) 'sky; firmament'; IPA /ˈlaŋiʔ/" https://en.wiktionary.org/wiki/langiʼ; IPA: Wiktionary phonemic IPA
     egl: ["zîl", "θiːl"],  // en.wiktionary (Kaikki dump, Emilian) zîl "zîl (noun) 'sky'; IPA /ˈθiːl/" https://en.wiktionary.org/wiki/zîl; IPA: Wiktionary IPA; monosyllable without stress as the row's fôg /foɡ/
+    kha: ["bneng", "bneŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Byneng, ka, n. the heaven, the sky, (same as bneng)." https://archive.org/details/khasienglishdict00singrich; IPA: Row already writes bneng /bneŋ/ in milkyway 'ka lynti bneng'
+    pag: ["tawen", "ˈtawən"],  // Rosetta Project, Pangasinan Swadesh List "sky: táwen" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent; e = ə per row
+    sas: ["langit", "laŋit"],  // Rosetta Project, Sasak Swadesh List "sky: laŋit" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription
+    bbc: ["langit", "laŋit"],  // Rosetta Project, Toba Batak Swadesh List "sky: laŋit" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription
+    unr: ["sirma", "sirma"],  // Bhaduri, A Mundari-English Dictionary (1931) "Sirmá — sky; year; heaven." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
   }
 };

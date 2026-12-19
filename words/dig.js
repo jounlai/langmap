@@ -552,6 +552,10 @@ WORDS.dig = {
     kbd: "plain",
     grt: "plain",
     kea: "cavare",
+    mrw: "plain",
+    tsg: "plain",
+    ay: "plain",
+    kha: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1072,5 +1076,9 @@ WORDS.dig = {
     kbd: ["тӏын", "tʼən"],  // en.wiktionary тӏын (East Circassian), via kaikki.org dump "тӏын (verb) [tʼən] — to dig" IPA: Wiktionary pronunciation [tʼən]; -н infinitive as row шхэн /ʃxan/
     grt: ["cho·a", "tʃoʔa"],  // en.wiktionary cho·a (Garo), via kaikki.org dump "cho·a (verb) — to dig" https://en.wiktionary.org/wiki/cho·a; IPA: Row orthography rule: ch = tʃ, raised dot = ʔ, -a citation form, exactly as row cha·a /tʃaʔa/ 'eat'
     kea: ["koba", "ˈkoba"],  // en.wiktionary koba (Kabuverdianu), via kaikki.org dump "koba (verb) — to dig" https://en.wiktionary.org/wiki/koba; IPA: Phonemic ALUPEC spelling, penultimate stress, bare verb like row kume /ˈkume/
+    mrw: ["kalot", "kalot"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "kalot 1 n pit; hole in ground 2 v dig" https://www.webonary.org/maranao/; IPA: row orthography rule
+    tsg: ["kalut", "kalut"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "kalut n A hole or excavation in the ground. v ... To dig (a hole in the ground), dig for (something in the ground)" https://www.webonary.org/tausug/; IPA: row orthography rule
+    ay: ["allsuña", "aʎˈsuɲa"],  // Wikcionario (es.wiktionary) allsuña, citing Teodoro Marka Aymara dictionary "allsuña — Aimara, verbo: ;1 excavar (ref. Teodoro Marka)" https://es.wiktionary.org/wiki/allsu%C3%B1a; IPA: row orthography rule (ll = ʎ as allin; ñ = ɲ; penultimate stress as manqʼaña /manˈqʼaɲa)
+    kha: ["tih", "tiʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Tih, v. to dig; to discuss." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (final h = ʔ as khlieh /kʰlieʔ; note row's dih is written /dih)
   }
 };

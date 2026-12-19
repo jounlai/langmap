@@ -719,6 +719,9 @@ WORDS.road = {
     kok: "rasta",
     mak: "plain",
     sco: "raido",
+    sas: "plain",
+    sus: "plain",
+    ach: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1425,5 +1428,8 @@ WORDS.road = {
     kok: ["रस्तो", "ɾəsto"],  // Wiktionary (Konkani entry, via kaikki.org Konkani dump) "रस्तो noun: road — IPA [ɾəstɔ]" https://en.wiktionary.org/wiki/रस्तो; IPA: source IPA, final ɔ written o as in the row (दर्यो /dəɾjo, वारो /ʋaːɾo)
     mak: ["agàng", "aˈɡaŋ"],  // en.wiktionary agàng (Makasar): 'a road; a path; a way', IPA /aˈɡaŋ/ (Cense 1979) "agadang noun: way; path; road — IPA /aˈɡadaŋ/" https://en.wiktionary.org/wiki/agadang; IPA: source IPA [verifier: Wiktionary labels agadang as dialectal (Bontonompo, Takalar) and names agàng as the standard Makasar form. I replaced it with the standard form and its stated I]
     sco: ["road", "rod"],  // Scottish National Dictionary (DSL), entry ROAD n., v. "ROAD, noun; verb ... [rod; the pronunciation rɔd common in the 18th c. is still sometimes heard] I. n. 1. As in English, a public highway" https://dsl.ac.uk/entry/snd/road; IPA: source pronunciation
+    sas: ["langan", "laŋan"],  // Rosetta Project, Sasak Swadesh List "road: laŋan" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription
+    sus: ["kira", "kira"],  // Raimbault, Dictionnaire français-soso (1923) "Chemin, voie, route, kira. / Route, kira. Thia kira na…" https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
+    ach: ["gudo", "ɡudːo"],  // Blackings, Acholi-English Dictionary (2009) "gudo [gùddò] noun — road, path, street. ALSO gud" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket (geminate dd)
   }
 };

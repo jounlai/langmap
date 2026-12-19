@@ -666,6 +666,10 @@ WORDS.sand = {
     li: "samdaz",
     mak: "plain",
     egl: "sabulum",
+    mas: "plain",
+    ay: "plain",
+    kha: "plain",
+    sco: "samdaz",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1305,5 +1309,9 @@ WORDS.sand = {
     li: ["zandj", "zaɲɟ"],  // fr.wiktionary (Kaikki frwiktionary dump, Limbourgeois) zandj "zandj (nom) 'Sable.'" https://fr.wiktionary.org/wiki/zandj; IPA: Orthography rule the row uses: -ndj = /ɲɟ/ as in the row's handj /haɲɟ/
     mak: ["kassiʼ / bone", "ˈkasːiʔ / ˈbone"],  // en.wiktionary (Kaikki dump, Makasar) kassiʼ, bone "kassiʼ (noun) 'sand' IPA /ˈkasːiʔ/; bone (noun) 'sand' IPA /ˈbone/" https://en.wiktionary.org/wiki/kassiʼ; IPA: Wiktionary phonemic IPA for both; geminate written ː as the row's ammaʼ /ˈamːaʔ/
     egl: ["sâbia", "ˈsaːbja"],  // en.wiktionary (Kaikki dump, Emilian) sâbia "sâbia (noun) 'sand'; IPA /ˈsaːbja/" https://en.wiktionary.org/wiki/sâbia; IPA: Wiktionary IPA
+    mas: ["ɔsɨnyai", "ɔsɪɲai"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry ɔ-sɨ́nyáí "ɔ-sɨ́nyáí n. Sand. (o-súnyáí [West] n. Sand.)" https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/main.htm; IPA: Dictionary orthography; ny = ɲ, ɨ = ɪ as the row maps them; tones dropped
+    ay: ["chʼalla", "ˈtʃʼaʎa"],  // Spanish Wiktionary (es.wiktionary), ch'alla (Aimara); also ru.wiktionary песок translation ay=ch’alla "== {{lengua|ay}} == ... === {{sustantivo|ay}} === ;1: arena" https://es.wiktionary.org/wiki/ch%27alla; IPA: Regular orthography: chʼ = tʃʼ, ll = ʎ, stress on the second-last syllable, as in the row
+    kha: ["shyiap", "ʃiap"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Sh'iap, u, n. sand. Same as shyiap. / 'iap, (abbrev. of shyiap), u, n. sand" https://archive.org/details/khasienglishdict00singrich; IPA: Spelled like the row's bone=shyieng /ʃieŋ: shy before a vowel = ʃ
+    sco: ["saund", "sɑːnd"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'sand' "saund [sɑːn(d), sɔːn(d), N. I. saːn(d)] n. Sand." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (first variant, d kept)
   }
 };

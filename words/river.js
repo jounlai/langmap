@@ -593,6 +593,9 @@ WORDS.river = {
     luo: "plain",
     rgn: "flumen",
     aa: "plain",
+    sco: "riparia",
+    gor: "plain",
+    kbd: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1155,5 +1158,8 @@ WORDS.river = {
     luo: ["aora", "aora"],  // Odaga, English-Dholuo Dictionary (1997) "river (n) aora." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling.
     rgn: ["fiũ", "fjũ"],  // Wiktionary Romagnol entry 'fiũ' (Kaikki Romagnol dump) "fiũ (noun) [ˈfjũ] :: river" https://kaikki.org/dictionary/Romagnol/; IPA: dictionary IPA; monosyllable stress mark dropped as in row fugh fuɡ
     aa: ["weeqaytu", "weːˈʕajtu"],  // Wiktionary Afar entry 'weeqaytu' (Kaikki Afar dump) "weeqaytu (noun) /weːˈʕajtu/ :: river" https://kaikki.org/dictionary/Afar/; IPA: dictionary IPA as given
+    sco: ["river", "ˈrɪvər"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'river' "river [ˈrɪvər] n. A river." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA
+    gor: ["dutula", "dutula"],  // Indonesian Wiktionary (id.wiktionary), dutula (bahasa Gorontalo) "=={{bahasa|gor}}== {{-n-|gor}} # sungai {{-ejaan-|gor}} * du.tu.la" https://id.wiktionary.org/wiki/dutula; IPA: Letter-for-sound spelling; no stress marked, like many of the row's cells (wahu /wahu)
+    kbd: ["псы", "psə"],  // Russian Wiktionary (ru.wiktionary), псы (кабардино-черкесский); ru.wiktionary река translation "= {{-kbd-}} = Произношение: Значение: # вода # река" https://ru.wiktionary.org/wiki/%D0%BF%D1%81%D1%8B; IPA: Source transcription psə. Same word as the row's so it needs a homonym lock with water (the source gives both senses)
   }
 };

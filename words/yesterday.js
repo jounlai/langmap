@@ -1065,6 +1065,7 @@ WORDS.yesterday = {
     swb: "distinct",
     juc: "unknown",
     mixtec: "distinct",
+    shy: "distinct",
   },
   routes: {
     same: {"color":"#db2777","emoji":"🔁","en":"one word for yesterday and tomorrow","ja":"昨日と明日が同じ語","ko":"어제와 내일이 한 낱말","zh":"昨天和明天同一个词","yue":"尋日同聽日同一個詞","vi":"một từ cho hôm qua và ngày mai","th":"คำเดียวทั้งเมื่อวานและพรุ่งนี้","id":"satu kata untuk kemarin dan besok","hi":"बीते और आने वाले कल का एक शब्द","de":"ein Wort für gestern und morgen","fr":"un mot pour hier et demain","it":"una parola per ieri e domani","es":"una palabra para ayer y mañana","pt":"uma palavra para ontem e amanhã","ru":"одно слово для вчера и завтра","uk":"одне слово для учора й завтра","ar":"كلمة واحدة لأمس وغد","he":"מילה אחת לאתמול ולמחר","sw":"neno moja kwa jana na kesho"},
@@ -2075,5 +2076,6 @@ WORDS.yesterday = {
     swb: ["jana", "ʒana"],  // Freelang Shimaore–English dictionary (based on A. D. Cornice's Shimaore–French dictionary; Renato B. Figueiredo), English→Shimaore search "Searching for: yesterday (2 results) | yesterday | jana | the day before yesterday | zuzi" https://www.freelang.net/online/shimaore.php?lg=gb; IPA: The row already spells /ʒ/ as j (maji /maʒi); other letters are read as written.
     juc: ["šisenenggi", "ʃisənəŋɡi"],  // Lexibank oskolskayatungusic (CLDF forms.csv, Jurchen, concept 41_yesterday), underlying sources Kane 1989 (The Sino-Jurchen Vocabulary of the Bureau of Interpreters) and Oskolskaya 2021 "Jurchen,41_yesterday,ʃi[k]sənəŋgi, Form ʃisənəŋgi, segments 'ʃ i s ə n ə ŋ g i', Source Kane1989;Oskolskaya2021" https://github.com/lexibank/oskolskayatungusic/blob/master/cldf/forms.csv; IPA: IPA taken from the dataset segments; Kane's optional [k] is left out, as the dataset Form does. Surface uses the row's romanization (ə→e, ʃ→š, ŋɡ→ngg, as in the row's ušiha/uʃixa, inenggi/ineŋɡi, edu/ədu). The row's sleep dedu/dədu comes from the same Kane-based data.
     mixtec: ["kuni", "kuni"],  // Lexibank mixtecansubgrouping (CLDF forms.csv, concept 118_yesterday), underlying sources Ramírez 2020 Vocabulario (La Batea Mixtec), Salazar 2021 Vocabulario (Yucunani Mixtec), Galindo Sánchez 2009 Vocabulario (Abasolo del Valle Mixtec), Josserand 1983 (San Juan Mixtepec ta-kuni) "LaBateaMixtec 118_yesterday kuni (k u³ n i³, ramirez2020vocabulario); YucunaniMixtec kúní (salazar2021vocabulario); AbasoloValleMixtec kúni (galindo-sanchez2009vocabulario)" https://github.com/lexibank/mixtecansubgrouping/blob/master/cldf/forms.csv; IPA: Segments in all the varieties are k u n i. The generic Mixtec row writes no tones (ndute /ndute, kixi /kiʃi), so tones are dropped.
+    shy: ["assennaṭ", "asːənːatˤ"],  // fr.wiktionary, entry 'assennaṭ' (chaoui) "assennaṭ — adverbe: Hier." https://fr.wiktionary.org/wiki/assennaṭ; IPA: Row rule: doubled = ː, e = ə, ṭ = tˤ (row taseṭṭa /tasətˤːa/)
   },
 };

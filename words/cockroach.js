@@ -512,6 +512,8 @@ WORDS.cockroach = {
     ee: "plain",
     kab: "plain",
     war: "plain",
+    sco: "plain",
+    kea: "barata",
   },
   family2: {
     fr: "latin",
@@ -980,5 +982,7 @@ WORDS.cockroach = {
     ee: ["kakalika", "kakalika"],  // Gbesela Yeye English-Ewe Dictionary; Westermann, Wörterbuch der Ewe-Sprache "cockroach n. kakalika, gbagblavui (Gbesela Yeye); Kakerlake f. gbagblatbui, kakalika; Schabe f. gbagblatbui, kakalika (Westermann)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as in the row.
     kab: ["acṛaṛaq", "aʃrˤarˤaq"],  // Dallet, Dictionnaire kabyle-français, French–Kabyle index; fr.wiktionary 'cafard' Kabyle translation "Cafard : acraraq CRQ 111. axadec, taxadect (Dallet index, OCR); {{trad|kab|acṛaṛaq}} (fr.wiktionary)" https://fr.wiktionary.org/wiki/cafard; IPA: Row rules c = ʃ (amcic /amʃiʃ/) and emphatic ṛ = rˤ (rebɛa /rˤəbʕa/).
     war: ["bangka", "baŋˈkaʔ"],  // en.wiktionary (Kaikki dump, Waray-Waray) bangka "bangka (noun) 'cockroach'; IPA /baŋˈkaʔ/, [baŋˈkaʔ]" https://en.wiktionary.org/wiki/bangka#Waray-Waray; IPA: Wiktionary phonemic IPA; surface without glottal mark as the row writes (dako /ˈdakoʔ/)
+    sco: ["black-gollach", "blak ˈɡɔləx"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'cockroach' (gollach entry) "gollach [ˈgɔləx, ˈgol-, ˈgʌl-] n. An insect such as a beetle or earwig. Compounds and phrases etc.: black-gollach : The cockroach Blatta orientalis." https://www.scots-online.org/dictionary/english_scots.php; IPA: gollach from the dictionary IPA; black as the row already writes it (black=black /blak)
+    kea: ["baráta", "baˈɾatɐ"],  // Portuguese Wiktionary (pt.wiktionary), baráta (Cabo-verdiano); ru.wiktionary таракан gives kea=baráta "={{-kea-}}= ==Substantivo== '''baráta''' # (inseto) barata. Etimologia: do português barata" https://pt.wiktionary.org/wiki/bar%C3%A1ta; IPA: ALUPEC spelling: the accent marks stress, single r = ɾ, final a = ɐ as in the row's nouns (kósta /ˈkɔstɐ)
   },
 };

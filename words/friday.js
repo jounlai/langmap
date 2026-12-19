@@ -779,6 +779,7 @@ WORDS.friday = {
     pcd: "venus",
     ln: "count",
     dje: "assembly",
+    fon: "plain",
   },
   routes: {
     goddess: {"color":"#db2777","emoji":"👸","en":"the day of Frigg (Friday, Freitag, fredag)","ja":"女神フリッグの日（Friday, Freitag, fredag）","ko":"여신 프리그의 날 (Friday, Freitag, fredag)","zh":"女神弗丽嘉之日（Friday、Freitag、fredag）","yue":"女神弗麗嘉嘅日（Friday、Freitag、fredag）","vi":"ngày của nữ thần Frigg (Friday, Freitag, fredag)","th":"วันของเทพีฟริกก์ (Friday, Freitag, fredag)","id":"hari Dewi Frigg (Friday, Freitag, fredag)","hi":"देवी फ़्रिग का दिन (Friday, Freitag, fredag)","de":"Tag der Frigg (Friday, Freitag, fredag)","fr":"jour de Frigg (Friday, Freitag, fredag)","it":"giorno di Frigg (Friday, Freitag, fredag)","es":"día de Frigg (Friday, Freitag, fredag)","pt":"dia de Frigg (Friday, Freitag, fredag)","ru":"день Фригг (Friday, Freitag, fredag)","uk":"день Фріґґ (Friday, Freitag, fredag)","ar":"يوم فريغ (Friday, Freitag, fredag)","he":"יומה של פריג (Friday, Freitag, fredag)","sw":"siku ya Frigg (Friday, Freitag, fredag)"},
@@ -1497,5 +1498,6 @@ WORDS.friday = {
     pcd: ["vérdi", "veʁdi"],  // fr.wiktionary, vérdi (Picard), also given in the Picard translation of fr.wiktionary vendredi "vérdi, nom : Vendredi." https://fr.wiktionary.org/wiki/v%C3%A9rdi; IPA: no IPA in the entry; read from regular Picard orthography (é=/e/, r=/ʁ/), as the row does (mère /mɛʁ)
     ln: ["mokɔlɔ mwa mítáno", "mokɔlɔ mwa mítáno"],  // fr.wiktionary (kaikki frwiktionary Lingala) "mokɔlɔ mwa mítáno | noun | Vendredi." https://fr.wiktionary.org/wiki/mok%C9%94l%C9%94_mwa_m%C3%ADt%C3%A1no; IPA: row rule: same pattern as the row's wednesday mokɔlɔ mwa mísáto /mokɔlɔ mwa mísáto (IPA = tone-marked spelling)
     dje: ["alzuma", "alzuma"],  // fr.wiktionary (zarma) alzuma "alzuma (nom) : Vendredi." https://fr.wiktionary.org/wiki/alzuma; IPA: row rule: Zarma spelling read as written
+    fon: ["Axɔ́súzángbé", "axɔ́súzã́ɡbé"],  // fr.wiktionary 'Axɔ́súzángbé' (Fon; Lingua Libre audio; Catégorie:Jours de la semaine en fon) "'''Axɔ́súzángbé''' # Vendredi."; IPA: Regular Fon spelling; an+consonant is nasalized as in the row's week aklúnɔzángbla → aklúnɔzã́ɡbla
   },
 };

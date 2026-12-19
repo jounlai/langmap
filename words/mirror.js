@@ -856,6 +856,8 @@ WORDS.mirror = {
     shy: "plain",
     zdj: "plain",
     tlh: "plain",
+    dag: "glass",
+    mrw: "plain",
   },
   family2: {
     my: "glass",
@@ -1660,5 +1662,7 @@ WORDS.mirror = {
     shy: ["tisit", "tisit"],  // fr.wiktionary tisit (Chaoui); listed under fr 'miroir' translations "tisit — Miroir." https://fr.wiktionary.org/wiki/tisit; IPA: regular row orthography (surface = IPA)
     zdj: ["uɗoo", "wuɗoʷo"],  // fr.wiktionary uɗoo (Shingazidja) "uɗoo \wuɗoʷo\ cl. 11/10a — Glace, miroir." https://fr.wiktionary.org/wiki/uɗoo; IPA: fr.wiktionary IPA
     tlh: ["SIla' / neSlo'", "ʂɪlɑʔ / nɛʂloʔ"],  // KLI New Klingon Words list (S and n pages), citing HolQeD v10n4p5 "SIla' — large mirror [larger than neSlo'] (HolQeD v10n4p5); neSlo' n — small mirror [smaller than SIla'] (HolQeD v10n4p5)" https://www.kli.org/about-klingon/new-klingon-words/n; IPA: Row mapping S → ʂ, I → ɪ, a → ɑ, e → ɛ, ' → ʔ (vIghro' /vɪɣroʔ/, bo'Degh /boʔɖɛɣ/). Two words split by mirror size, so both given
+    dag: ["diɣi", "diɣi"],  // Dagbani Dictionary (Naden), SIL Webonary "diɣi1 :: mirror | glass" https://www.webonary.org/dagbani/; IPA: row orthography rule
+    mrw: ["pagalongan", "paɡaloŋan"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "pagalongan 1 root form along ... n mirror; looking glass; glass" https://www.webonary.org/maranao/; IPA: row orthography rule
   },
 };

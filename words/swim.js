@@ -514,8 +514,12 @@ WORDS.swim = {
     nan_hai: "you",
     mak: "plain",
     mnw: "plain",
+    wuu_jh: "plain",
+    yue_zs: "you",
+    ay: "plain",
   },
   family2: {
+    wuu_jh: "you",
     hsn: "you",
   },
   routes: {
@@ -992,5 +996,8 @@ WORDS.swim = {
     nan_hai: ["游水", "ziu˧˩ tui˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Haikou: 游水); MCPDict 海口 "["Haikou"] = { "游水" }; MCPDict 海口 游 ziu2(31), 水 tui3(213)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: MCPDict readings; 水 matches row water /tui˨˩˧/
     mak: ["aʼlange", "aʔˈlaŋe"],  // Wiktionary (Makasar entry, via kaikki.org) "aʼlange verb: to swim" https://en.wiktionary.org/wiki/aʼlange; IPA: row spelling rule: ʼ = ʔ, ng = ŋ, penultimate stress (attinro /atˈtinro)
     mnw: ["ၜိၚ်", "bəɲ"],  // Wiktionary (Mon entry, via kaikki.org) "ၜိၚ် verb: to swim — IPA /bəɲ/" https://en.wiktionary.org/wiki/ၜိၚ်; IPA: source IPA
+    wuu_jh: ["划水 / 游泳", "uɑ˧˩˧ ɕy˥˧˥ / iu˧˩˧ yəŋ˥˧˥"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Jinhua) + MCPDict 金華 "["Jinhua"] = { "划水", "划水鴨兒", "游泳" }; MCPDict 金華: 劃 uɑ2 '*劃*船', 水 ɕy3, 遊 iu2, 泳 yəŋ3"; IPA: MCPDict Jinhua citation tones (2=313, 3=535), matching the row's 水 ɕy˥˧˥
+    yue_zs: ["游水", "jɐu˥˩ sɵy˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Zhongshan) + MCPDict 中山 (石岐) "["Zhongshan"] = { "游水" }; MCPDict 中山: 游 jɐu4, 水 sɵy2"; IPA: MCPDict Shiqi tones (4=51, 2=213), same as the row's 頭 tʰɐu˥˩ and 水 sɵy˨˩˧
+    ay: ["tuyuña", "tuˈjuɲa"],  // es.wiktionary 'tuyuña' (aimara); also fr.wiktionary 'nager' translation table "=== verbo (ay) === ;1: nadar"; IPA: Regular Aymara spelling with penultimate stress, matching the row's umaña /uˈmaɲa/
   }
 };

@@ -681,6 +681,7 @@ WORDS.hair = {
     czh: "fa",
     mak: "plain",
     nd: "plain",
+    dag: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1346,5 +1347,6 @@ WORDS.hair = {
     czh: ["头发", "tʰiu˦˦ fuːə˥"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Tunxi: 頭髮); MCPDict 屯溪 (《屯溪话音档》) "["Tunxi"] = { "頭髮" }; MCPDict 屯溪 頭 tʰiu2(44), 髮 fuːə7(5)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict readings; 头 matches row head /tʰiu˦˦/
     mak: ["uʼ", "uʔ"],  // Wiktionary (Makasar entry, via kaikki.org) "uʼ noun: hair (filament which grows on the human head) — IPA /ˈuʔ/" https://en.wiktionary.org/wiki/uʼ; IPA: source IPA
     nd: ["inwele", "inwele"],  // Wiktionary (Northern Ndebele entry, via kaikki.org) "inwele noun: hair" https://en.wiktionary.org/wiki/inwele; IPA: regular Ndebele spelling
+    dag: ["zabigu", "zabiɡu"],  // Dagbani Dictionary (Naden), SIL Webonary "zabigu [n] :: hair of the (human) head" https://www.webonary.org/dagbani/; IPA: row orthography rule (g = ɡ)
   }
 };

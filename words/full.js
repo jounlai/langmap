@@ -535,6 +535,10 @@ WORDS.full = {
     ee: "plain",
     luo: "plain",
     kbd: "plain",
+    mas: "plain",
+    kha: "plain",
+    war: "penuq",
+    bbc: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1027,5 +1031,9 @@ WORDS.full = {
     ee: ["yɔyɔ", "jɔjɔ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'full a. yɔyɔ, blibo; the bucket is ~ of water tsi yɔ tokpo' (OCR 'ydyo')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row y → j; adjective, like row big gã
     luo: ["mopongʼ", "mopoŋ"],  // Odaga, English-Dholuo Dictionary (1997) "'full (adj) mopong'.'" https://archive.org/details/eng-dho; IPA: ngʼ → ŋ; o → o (row tongʼ /toŋ)
     kbd: ["изы", "jəzə"],  // en.wiktionary изы (East Circassian), via kaikki.org dump "изы (adj) [jəzə] — full" IPA: Wiktionary pronunciation [jəzə]
+    mas: ["abore", "abore"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry a-boré "a-boré ... v.s. To be full; abundant with. Ebórē. It is full." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/03.htm; IPA: Dictionary form with tones dropped, as the row does (stative verb, like heavy=airoshi)
+    kha: ["dap", "dap"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Dap, a. full, sufficient, enough." https://archive.org/details/khasienglishdict00singrich; IPA: Letter-for-sound orthography
+    war: ["puno", "puˈnoʔ"],  // A. Rajki, Waray-Waray Dictionary (archive.org Waray-warayDictionary) "puno (punô) [Ceb puno, Ilo puno, Tag puno, from PPh *puno from PMP *penuq] : full" https://archive.org/details/Waray-warayDictionary; IPA: The circumflex in punô marks final stress plus a glottal stop; plain surface, as the row writes big=dako /ˈdakoʔ
+    bbc: ["gok", "ɡok"],  // Indonesian Wiktionary (id.wiktionary), gok (bahasa Batak Toba) "=={{bahasa|bbc}}== {{kepala|bbc}} {{-nom-|bbc}} # penuh" https://id.wiktionary.org/wiki/gok; IPA: Letter-for-sound spelling
   }
 };

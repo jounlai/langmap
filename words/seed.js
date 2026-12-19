@@ -551,6 +551,12 @@ WORDS.seed = {
     kok: "bija",
     li: "sehmn",
     mni: "plain",
+    kha: "plain",
+    shy: "plain",
+    kbd: "plain",
+    pag: "plain",
+    kmb: "plain",
+    unr: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1069,5 +1075,11 @@ WORDS.seed = {
     kok: ["बी", "biː"],  // Wiktionary Konkani entry 'बी' (Kaikki Konkani dump) "बी (noun) :: seed, pea" https://kaikki.org/dictionary/Konkani/; IPA: regular Devanagari reading (ब b + ी iː), as the row's फूल fuːl
     li: ["Soom", "zɔːm"],  // Wiktionary Limburgish entry 'Soom' (Kaikki Limburgish dump) "Soom (noun) /ˈzɔː˨m/ :: seed, grain | semen, sperm" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA; tone mark dropped because the row writes no tones (e.g. zón zɔn)
     mni: ["ꯃꯔꯨ", "mɐɾu"],  // Wiktionary Manipuri entry 'ꯃꯔꯨ' (Kaikki Manipuri dump) "ꯃꯔꯨ (noun) [mɐɾu] :: seed | bone (of fish, chicken, etc.)" https://kaikki.org/dictionary/Manipuri/; IPA: dictionary IPA as given
+    kha: ["symbai", "səmbai"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org khasienglishdict00singrich "Symbai, u, n. a seed." https://archive.org/details/khasienglishdict00singrich; IPA: Row orthography rule: y = ə (cf. row syntiew /sɨntiew/, lynti /lɨnti/, kyrteng)
+    shy: ["ayafes", "ajafəs"],  // fr.wiktionary, entry 'ayafes' (chaoui), with Lingua Libre recording (Batna) "ayafes — nom (shy): Graine." https://fr.wiktionary.org/wiki/ayafes; IPA: Row orthography rule: y = j, e = ə (row asegna /asəɡna/)
+    kbd: ["жылэ", "ʒəɮa"],  // Rosetta Project, Kabardian Swadesh List (archive.org rosettaproject_kbd_swadesh-1) "seed: žǝla" https://archive.org/details/rosettaproject_kbd_swadesh-1; IPA: Source transcription žǝla; row rule л = ɮ, э = a (row мыл /məɮ/, блэ /bɮa/)
+    pag: ["bokel", "boˈkəl"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "seed: bokél" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent; row rule e = ə (row dagem /daˈɡəm/)
+    kmb: ["mbutu", "mbutu"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Semente, s., mbutu, IX; mbundu, IX." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography
+    unr: ["hita", "hita"],  // Bhaduri, A Mundari-English Dictionary (1931) "Hità — seed (B., H. Bihin)." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
   }
 };

@@ -614,6 +614,7 @@ WORDS.lake = {
     pcc: "plain",
     kok: "plain",
     aa: "plain",
+    dag: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1194,5 +1195,6 @@ WORDS.lake = {
     pcc: ["nyiel", "ɲiə˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "nyiel1 n :: Lake or pool." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=lake; IPA: Row rule: ny = ɲ, ie = iə (riez ðiə˩˩), tone l = ˨˦
     kok: ["तळी", "təɭiː"],  // Wiktionary Konkani entry 'तळी' (Kaikki Konkani dump) "तळी (noun) [təɭiː] :: lake" https://kaikki.org/dictionary/Konkani/; IPA: dictionary IPA as given
     aa: ["bad", "bad"],  // Wiktionary Afar entry 'bad' (Kaikki Afar dump) "bad (noun) /ˈbad/ :: lake, sea, ocean" https://kaikki.org/dictionary/Afar/; IPA: dictionary IPA; same word as the row's sea cell (bad /bad/)
+    dag: ["biɛŋ", "biɛŋ"],  // Dagbani Dictionary (Naden), SIL Webonary "biɛŋ [n] :: pool, lake" https://www.webonary.org/dagbani/; IPA: row orthography rule
   }
 };

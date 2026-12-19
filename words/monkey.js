@@ -816,6 +816,7 @@ WORDS.monkey = {
     dje: "plain",
     bci: "plain",
     sid: "plain",
+    fon: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1590,5 +1591,6 @@ WORDS.monkey = {
     dje: ["foono", "foːno"],  // French Wiktionary, Zarma 'foono' "foono — Singe." https://fr.wiktionary.org/wiki/foono; IPA: row orthography rule: double vowel = long (baaba /baːba)
     bci: ["alilɛ", "alilɛ"],  // fr.wiktionary 'alilɛ' (Baoulé), via kaikki.org "Nom commun: Singe. « Koffi kun alilɛ. » Koffi tue le singe." https://fr.wiktionary.org/wiki/alilɛ; IPA: row orthography rule (plain letters)
     sid: ["galashsho", "ɡalaʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000379 "galaʃʃo (galashsho), Noun — monkey (also kʼalanʧo / qalancho — monkey, LX000783)" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: galaʃʃo 'monkey' (galashsho); qalancho 'monkey' (LX000783) also exists. Source author corrected.]
+    fon: ["zĭn", "zĩ̌"],  // fr.wiktionary 'zĭn' (Fon; ref R:fon, Lingua Libre audio) "'''zĭn''' # Singe. # Ténèbres, obscurité."; IPA: Vowel + n is nasalized, as in the row's avǔn → avũ̌
   },
 };

@@ -482,6 +482,11 @@ WORDS.hot = {
     luo: "plain",
     mak: "plain",
     iba: "plain",
+    dag: "plain",
+    mrw: "plain",
+    tsg: "plain",
+    quz: "plain",
+    kha: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -931,5 +936,10 @@ WORDS.hot = {
     luo: ["maliet", "maliet"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "hot (adj) maliet, mager, mohore haa." https://archive.org/details/eng-dho; IPA: row orthography rule (ie as in manyien /maɲien)
     mak: ["bambang", "ˈbambaŋ"],  // en.wiktionary (Kaikki dump, Makasar) bambang "bambang (adj) 'hot; warm'; IPA /ˈbambaŋ/" https://en.wiktionary.org/wiki/bambang; IPA: Wiktionary phonemic IPA
     iba: ["angat / panas", "aŋat / panas"],  // en.wiktionary (Kaikki dump, Iban) angat, panas "angat (adj) 'hot' IPA /aŋat/; panas (adj) 'hot' IPA /pa.nas/" https://en.wiktionary.org/wiki/angat#Iban; IPA: Wiktionary IPA for both, syllable dot dropped
+    dag: ["tulli", "tulli"],  // Dagbani Dictionary (Naden), SIL Webonary "'tulli [adj] :: warm, hot" https://www.webonary.org/dagbani/; IPA: row orthography rule
+    mrw: ["malipoʼot", "malipoʔot"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "malipo'ot root form lipo'ot adj hot; warm" https://www.webonary.org/maranao/; IPA: row orthography rule (' = ʔ written ʼ; ma- adjective like cold=matenggaw)
+    tsg: ["mapasuꞌ", "mapasuʔ"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "pasuꞌ ... adj Hot, warm. Mapasuꞌ bang panuga. 'It's so warm during the summer.' Mapasuꞌ in pais niya. 'Her skin is hot.'" https://www.webonary.org/tausug/; IPA: row orthography rule (ꞌ = ʔ; ma- adjective like cold=mahagpay /mahaɡpaj)
+    quz: ["qʼuñi", "ˈqʼuɲi"],  // Academia Mayor de la Lengua Quechua, Diccionario Quechua–Español–Quechua (archive.org text) "q'oñi. adj. Cálido, caliente, caluroso, abrigado. ANTÓN: chiri." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: row orthography rule: AMLQ 5-vowel spelling q'oñi normalised to the row's 3-vowel spelling (as row musuq, chiri); ñ = ɲ, penultimate stress
+    kha: ["shit", "ʃit"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Shit, a. hot, warm, close. [Imit. ka shit-ka syang.]" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (sh = ʃ, as shkor /ʃkɔr)
   }
 };

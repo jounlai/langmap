@@ -703,6 +703,9 @@ WORDS.cloud = {
     luo: "plain",
     din: "plain",
     kab: "plain",
+    mas: "plain",
+    li: "wulkna",
+    gor: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1388,5 +1391,8 @@ WORDS.cloud = {
     luo: ["boche polo", "botʃe polo"],  // Odaga, English-Dholuo Dictionary (1997) "cloud (n) boche polo." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling (ch = tʃ).
     din: ["luet", "luet"],  // SIL English–Dinka dictionary, English index (cloud / cloudy sky) "luet n. cloud. Wen ci yen jam key a, ke jot nhial, ku ee deei kek, ku kum luet ... and a cloud ..." https://archive.org/details/englishdinkadictionary; IPA: Read from the spelling, as in the row. Variants in the same entry: luat 'cloudy sky, clouds' (SWr) and pial (NE).
     kab: ["asigna", "asiɡna"],  // fr.wiktionary 'nuage' Kabyle translation; Dallet French–Kabyle index "{{trad|kab|asigna|m}} (fr.wiktionary nuage); Ciel : igenni ... | - nuageux : asigna SGN 763 (Dallet)" https://fr.wiktionary.org/wiki/nuage; IPA: Regular Kabyle spelling.
+    mas: ["ɛnkatampoi", "ɛŋkatampoi"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry ɛnk-atampôî "ɛnk-atampôî n. Cloud. (variant ɛn-katampói [Purko] n. Cloud.)" https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/main.htm; IPA: Dictionary orthography; nk = ŋk as in the row (ɛnkima /ɛŋkima); tones dropped
+    li: ["wolk", "wɒlk"],  // Limburgish Wiktionary (li.wiktionary), wolk (Mofers); ru.wiktionary облако gives li=wólk "'''wolk''' v /wɒ́l̥k/ # e samenhangendj stök lóch worin klein dröppelkes water biejein zweve" https://li.wiktionary.org/wiki/wolk; IPA: Source IPA with the tone accent and devoicing mark dropped
+    gor: ["heengo", "heːŋo"],  // Indonesian Wiktionary (id.wiktionary), heengo (bahasa Gorontalo) "=={{bahasa|gor}}== {{-n-|gor}} # awan {{-ejaan-|gor}} * hee.ngo" https://id.wiktionary.org/wiki/heengo; IPA: Syllabified spelling hee.ngo: doubled vowel = long (as the row writes taa /taː), ng = ŋ
   }
 };

@@ -605,6 +605,8 @@ WORDS.give = {
     nan_pn: "plain",
     egl: "deh",
     tsg: "plain",
+    dag: "plain",
+    kha: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1183,5 +1185,7 @@ WORDS.give = {
     nan_pn: ["予", "hɔ˨˩"],  // en.wiktionary dial-syn 給 'to give' (Penang (Hokkien) 予) + en.wiktionary 予 (Hokkien) POJ hō͘ "Dialectal synonyms of 給 (“to give”): ... Penang (Hokkien) 予, Manila (Hokkien) 予; 予 Southern Min (Xiamen, Zhangzhou ... Singapore) POJ: hō͘ ... 予 (Hokkien) to give" https://en.wiktionary.org/wiki/予; IPA: POJ hō͘ = yang-qu tone; row writes Penang yang-qu as ˨˩ (大 tua˨˩). MCPDict 檳城 has no 予 entry.
     egl: ["dèr", "ˈdɛːr"],  // en.wiktionary dèr (Emilian, Bologna), via kaikki.org dump "dèr (verb) /ˈdɛːr/ [Bologna] — to give" https://en.wiktionary.org/wiki/dèr; IPA: Wiktionary IPA (tagged Bologna)
     tsg: ["dihil", "diˈhil"],  // en.wiktionary dihil (Tausug), via kaikki.org dump "dihil (verb) /dihil/ [d̪ɪˈɦil] — to give" https://en.wiktionary.org/wiki/dihil; IPA: Wiktionary phonemic /dihil/ with stress from the phonetic [d̪ɪˈɦil], as row marks stress (tubig /tuˈbiɡ/)
+    dag: ["ti", "ti"],  // Dagbani Dictionary (Naden), SIL Webonary "ti6 :: to give | to do sth. for, on behalf of sb." https://www.webonary.org/dagbani/; IPA: row orthography rule
+    kha: ["ai", "ai"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Ai, v. to give, to bestow." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule
   }
 };

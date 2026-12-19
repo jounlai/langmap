@@ -551,6 +551,11 @@ WORDS.bite = {
     wuu_wz: "plain",
     lg: "plain",
     egl: "morsicare",
+    kha: "plain",
+    bbc: "karac",
+    mfe: "mordere",
+    dag: "plain",
+    kmb: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1059,5 +1064,10 @@ WORDS.bite = {
     wuu_wz: ["咬", "ŋuɔ˧˦"],  // lexibank liusinitic Wenzhou 168_bite + beidasinitic Wenzhou 508_bite "liu Wenzhou 168_bite ŋuɔ²⁴² 咬; beida Wenzhou 508_bite ŋuɔ²⁴ 咬" https://github.com/lexibank/liusinitic; IPA: liu 242 written ˧˦ in the row (liu 滿 mø²⁴² = row 满 mø˧˦); uɔ rhyme as row 讲 kuɔ
     lg: ["okuluma", "okuluma"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762) "'2. to bite okuluma'; 'bite etc - nnuma, aluma, oluma'" https://archive.org/details/ERIC_ED402762; IPA: okuku- infinitive as row okulya; orthography = IPA
     egl: ["muṡghèr", "muzˈɡɛːr"],  // en.wiktionary muṡghèr (Emilian, Bologna), via kaikki.org dump "muṡghèr (verb) /muzˈɡɛːr/ — to bite [Bologna]" https://en.wiktionary.org/wiki/muṡghèr; IPA: Wiktionary IPA; infinitive -èr like row magnèr /maˈɲɛːr/
+    kha: ["dait", "dait"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Dait, v. to bite, itch, worry; Iadait, v. to bite each other." https://archive.org/details/khasienglishdict00singrich; IPA: Plain orthography (row sait /sait/)
+    bbc: ["harat", "harat"],  // Rosetta Project, Toba Batak Swadesh List "bite: harat" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription
+    mfe: ["morde", "mɔʁde"],  // Rosetta Project, Mauritian Creole Swadesh List "bite: mord∼morde" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Phonemic orthography; long verb form as row eat manze; row writes r as ʁ
+    dag: ["dim", "dim"],  // Dagbani-English Dictionary (ed. Blench 2004) "dim -da | v. | 1. to bite | dim nyina 'gnash the teeth'" https://archive.org/details/dagbanidictionarycd; IPA: Plain orthography
+    kmb: ["kulumata", "kulumata"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Morder, v. a., -lumata; -kamata; -ta maju (litt. pôr os dentes)" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography; ku- infinitive as row (kudya, kunwa)
   }
 };

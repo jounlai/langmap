@@ -667,6 +667,10 @@ WORDS.root = {
     kea: "wrehds",
     pag: "ramec",
     iba: "wakar",
+    li: "wrehds",
+    shy: "plain",
+    kha: "plain",
+    kmb: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1304,5 +1308,9 @@ WORDS.root = {
     kea: ["raìs", "ɾaˈis"],  // en.wiktionary raìs (Kabuverdianu), via kaikki.org Kabuverdianu dump "raìs noun — 1. root 2. base. Derived from Portuguese raiz." https://en.wiktionary.org/wiki/raìs; IPA: ALUPEC spelling: accent marks the stressed i; initial r written ɾ as elsewhere in the row
     pag: ["lamot", "laˈmot"],  // en.wiktionary lamot (Pangasinan) "{{pag-noun|lamót}} # root (of a plant). Inherited from Proto-Philippine *ʀamut." https://en.wiktionary.org/wiki/lamot; IPA: stress from the headword accent lamót, as the row writes stress (danum /daˈnum)
     iba: ["akar", "akar"],  // en.wiktionary akar (Iban), via kaikki.org Iban dump "akar noun — root (of plant). From Proto-Malayic *akar." https://en.wiktionary.org/wiki/akar; IPA: regular Iban spelling read letter for letter, as in the row (darah /darah)
+    li: ["wortel", "ˈwɒrtəl"],  // Limburgish Wiktionary 'wortel' "wortel v /wɒ́r̥təl/ — 't óngergrónjs deil van 'n plantj of 'ne boum" https://li.wiktionary.org/wiki/wortel; IPA: Source IPA /wɒ́r̥təl/; the tone accent is moved to a stress mark and the devoicing diacritic dropped, as in the row (ˈvriːhɛit)
+    shy: ["afeggag", "afəɡːaɡ"],  // French Wiktionary 'afeggag' (Chaoui) "== chaoui == Nom: afeggag — 1. Racine. 2. (grammaire) Radical. Synonyme: azuar" https://fr.wiktionary.org/wiki/afeggag; IPA: From the row's Latin spelling rules: e→ə, gg→ɡː
+    kha: ["thied", "tʰied"],  // U Nissor Singh, Khasi-English Dictionary; English-Khasi 'Root ... n. Thied; tynrai' "Thied, u, n. fibre, root, artery." https://archive.org/details/khasienglishdict00singrich; IPA: From the row's spelling rules (th=tʰ; final d kept, as in row dud /dud/)
+    kmb: ["dizoma", "dizoma"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Raiz, s. f. KIMB.: Dizoma, muji, nguel, kinguri ..." https://archive.org/details/portugues-kimbundu-kikongo; IPA: Phonemic spelling, letter for letter; the first-listed Kimbundu word is used
   }
 };

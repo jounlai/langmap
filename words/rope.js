@@ -561,6 +561,9 @@ WORDS.rope = {
     yue_zs: "sheng",
     nan_pn: "suo",
     kea: "chorda",
+    li: "tawwa",
+    shy: "plain",
+    kha: "plain",
   },
   family2: {
     tl: "calis",
@@ -1094,5 +1097,8 @@ WORDS.rope = {
     yue_zs: ["繩", "sɪŋ˥˩"],  // en.wiktionary dial-syn 繩子 (Zhongshan (Shiqi) 繩) + MCPDict 中山（石岐） "Dialectal synonyms of 繩子 (“string; rope; cord”): ... Zhongshan (Shiqi) 繩; MCPDict 中山: 繩 sɪŋ4" https://en.wiktionary.org/wiki/繩子; IPA: MCPDict 中山 tone 4 (陽平) = 51 = ˥˩, as row 熊 hʊŋ˥˩
     nan_pn: ["索", "soʔ˧"],  // en.wiktionary dial-syn 繩子 (Penang (Hokkien) 索, 索仔) + MCPDict 馬來西亞檳城閩南話 "Dialectal synonyms of 繩子: ... Penang (Hokkien) 索, 索仔; MCPDict 檳城閩南話: 索 soʔ7" https://en.wiktionary.org/wiki/繩子; IPA: MCPDict tone 7; row writes [7] as ˧ (腹肚 pak˧, 國 kɔk˧)
     kea: ["kórda", "ˈkɔɾda"],  // en.wiktionary kórda (Kabuverdianu), via kaikki.org dump "kórda (noun) — rope" https://en.wiktionary.org/wiki/kórda; IPA: Phonemic ALUPEC spelling, ó = stressed open ɔ (row ósu /ˈɔsu/), r = ɾ as row téra
+    li: ["touw", "tɒu̯"],  // Limburgish Wiktionary 'touw' "touw v of ó (Nederlands: touw, koord); Mofers 'touw /tɒ̀u̯/ — e get diekker kaord van kemp of vlas'" https://li.wiktionary.org/wiki/touw; IPA: Source IPA /tɒ̀u̯/ with the tone accent removed
+    shy: ["asɣun", "asɣun"],  // French Wiktionary 'asɣun' (Chaoui) "== chaoui == Nom: asɣun (أَسْغُونْ, ⴰⵙⵖⵓⵏ) — Corde." https://fr.wiktionary.org/wiki/as%C9%A3un; IPA: The spelling is phonemic and maps letter for letter
+    kha: ["tyllai", "təlːai"],  // U Nissor Singh, Khasi-English Dictionary; English-Khasi 'Rope n. U tyllai' "Tyllai, u, n. a rope. / Tyllai-snwali, u, n. a rope in a plough" https://archive.org/details/khasienglishdict00singrich; IPA: From the row's spelling rules: y=ə, double consonant ː (row pylleng /pəlːeŋ/)
   }
 };

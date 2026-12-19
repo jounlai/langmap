@@ -574,6 +574,9 @@ WORDS.fruit = {
     bug: "buaq",
     wuu_hz: "guo",
     wuu_jh: "guo",
+    dag: "plain",
+    ay: "plain",
+    kha: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1115,5 +1118,8 @@ WORDS.fruit = {
     bug: ["bua", "bua"],  // ABVD, Buginese (Soppeng dialect) "Buginese (Soppeng) fruit: bua" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form.
     wuu_hz: ["水果", "sʮei˥˧ ku˥˧"],  // en.wiktionary dial-syn 水果 'fruit' (Hangzhou 水果) + MCPDict 杭州 "Dialectal synonyms of 水果 (“fruit”): ... Hangzhou 水果; MCPDict 杭州: 水 sʮei3, 果 ku3" https://en.wiktionary.org/wiki/水果; IPA: MCPDict tone 3 = 53 = ˥˧, matching row 水 sʮei˥˧
     wuu_jh: ["水果", "ɕy˥˧˥ kuɤ˥˧˥"],  // en.wiktionary dial-syn 水果 'fruit' (Jinhua 水果) + MCPDict 金華 "Dialectal synonyms of 水果 (“fruit”): ... Jinhua 水果; MCPDict 金華: 水 ɕy3, 果 kuɤ3" https://en.wiktionary.org/wiki/水果; IPA: MCPDict tone 3 = 535 = ˥˧˥, matching row 水 ɕy˥˧˥
+    dag: ["binwalli", "binwalli"],  // Dagbani Dictionary (Naden), SIL Webonary "binwalli [n] :: fruit (in general), fruits" https://www.webonary.org/dagbani/; IPA: row orthography rule
+    ay: ["achu", "ˈatʃu"],  // Wikcionario (es.wiktionary) achu "achu — Aimara, sustantivo: 1 (frutos) fruto. 2 (anatomía) mentón." https://es.wiktionary.org/wiki/achu; IPA: row orthography rule (ch = tʃ; penultimate stress as suma /ˈsuma)
+    kha: ["soh", "sɔʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Soh, v. to cling, to adhere, to bear fruit; — u, n. a fruit." https://archive.org/details/khasienglishdict00singrich; IPA: row: tomato=sohsaw /sɔʔsaw (soh = /sɔʔ/)
   }
 };

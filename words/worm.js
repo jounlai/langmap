@@ -531,6 +531,11 @@ WORDS.worm = {
     kok: "kita",
     tsg: "qulej",
     mrw: "qulej",
+    kha: "plain",
+    shy: "plain",
+    bbc: "plain",
+    kmb: "plain",
+    sus: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1032,5 +1037,10 @@ WORDS.worm = {
     kok: ["किडो", "kiɖo"],  // Wiktionary Konkani entry 'किडो' (Kaikki Konkani dump) "किडो (noun) :: insect | worm" https://kaikki.org/dictionary/Konkani/; IPA: regular Devanagari reading (कि ki + डो ɖo), final -o as in row दर्यो dəɾjo; one word for worm and insect counts
     tsg: ["ūd", "ʔuːd"],  // Wiktionary Tausug entry 'ūd' (Kaikki Tausug dump) "ūd (noun) /ʔuːd/, [ˈʔuːd̪̚] :: worm" https://kaikki.org/dictionary/Tausug/; IPA: dictionary phonemic IPA as given
     mrw: ["oled", "oləd"],  // Wiktionary Maranao entry 'oled' (Kaikki Maranao dump) "oled (noun) :: worm" https://kaikki.org/dictionary/Maranao/; IPA: Maranao orthography e = ə, as in row makineg makinəɡ, begas bəɡas
+    kha: ["khniang", "kʰniaŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Khniang, n. worm, insect; eruptions; parasite." https://archive.org/details/khasienglishdict00singrich; IPA: Row rule: kh = kʰ, ng = ŋ (row khlur /kʰlur/, dieng /dieŋ/)
+    shy: ["tikečči", "tikətʃːi"],  // fr.wiktionary, entry 'tikečči' (chaoui) "tikečči (تِكَتْشِ, ⵜⴽⵜⵛⵉ) — nom: Ver." https://fr.wiktionary.org/wiki/tikečči; IPA: Row rule: č = tʃ, doubled = ː, e = ə (row nečč /nətʃː/)
+    bbc: ["gea", "ɡea"],  // Rosetta Project, Toba Batak Swadesh List "worm: gεa" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription
+    kmb: ["kimbamba", "kimbamba"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Verme, s., kimbamba, III. — annelidio, katatu, X." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography
+    sus: ["kuli", "kuli"],  // Raimbault, Dictionnaire français-soso (1923) "Ver, kuli; ver solitaire, sundi." https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
   }
 };

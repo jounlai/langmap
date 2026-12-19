@@ -818,6 +818,7 @@ WORDS.paper = {
     bci: "plain",
     sid: "leaf",
     sco: "papyrus",
+    kmb: "papyrus",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1617,5 +1618,6 @@ WORDS.paper = {
     bci: ["fluwa", "fluwa"],  // fr.wiktionary 'fluwa' (Baoulé), via kaikki.org "Nom commun: papier" https://fr.wiktionary.org/wiki/fluwa; IPA: same as the row's own book cell fluwa /fluwa (book = paper homonym: needs a homonym lock)
     sid: ["woraqata", "worakʼata"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX001622 "worakʼata (woraqata), Noun — paper" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: worakʼata 'paper' (woraqata). Source author corrected.]
     sco: ["paper", "ˈpɛpər"],  // Dictionaries of the Scots Language, SND 'Paper n., v.' "PAPER, noun; verb. Also peyper ... Scots forms and usages. [′pɛpər, ′pɪpər] Scots form of English paper" https://dsl.ac.uk/entry/snd/paper; IPA: DSL bracketed pronunciation ′pɛpər (first form), stress mark as in row (ˈwɑtər)
+    kmb: ["papeia", "papeja"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Papel, s., papeia, IX (aport.)." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography; ia = ja per row
   },
 };

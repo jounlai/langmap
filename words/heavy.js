@@ -608,6 +608,10 @@ WORDS.heavy = {
     ee: "plain",
     luo: "plain",
     egl: "plain",
+    kha: "plain",
+    grt: "plain",
+    mrw: "plain",
+    ssw: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1191,5 +1195,9 @@ WORDS.heavy = {
     ee: ["kpekpe", "kpekpe"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'heavy a. kpekpe'; Basic Course 'kpé to be heavy'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA, tones not marked (row kpe /kpe 'stone')
     luo: ["mapek", "mapek"],  // Odaga, English-Dholuo Dictionary (1997) "'heavy (adj) mapek, matek.'" https://archive.org/details/eng-dho; IPA: ma- adjective, like row good maber /maber
     egl: ["paiṡ", "pajz"],  // Wiktionary Emilian 'paiṡ' (Kaikki) "paiṡ (adj) /ˈpajz/ :: heavy" https://kaikki.org/dictionary/Emilian/; IPA: dictionary IPA as given [verifier: Entry confirmed: paiṡ (adj) heavy /ˈpajz/. The stress mark is dropped because the row writes monosyllables without one (fôg foɡ, pan paŋ, côr koːr)]
+    kha: ["khia", "kʰia"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org; also his English-Khasi Dictionary "Khia, a. heavy. / (English-Khasi) Heavy a. Ba khia; ba sngewsih; ba sngewkhia." https://archive.org/details/khasienglishdict00singrich; IPA: From the row's spelling rules (kh=kʰ; row khmat /kʰmat/)
+    grt: ["jrima", "dʒrima"],  // English-Garo Dictionary (American Baptist Mission), archive.org; The School Dictionary Garo to English "Heavy a. Jrima. / (School Dictionary) Jrima, adj. Heavy.— v. To sink to the bottom; not to float; to be of weight" https://archive.org/details/englishgarodicti00amerrich; IPA: Garo spelling rule j=dʒ (row jal·ik /dʒalʔik/); neither dictionary marks a glottal stop
+    mrw: ["mapened", "mapənəd"],  // McKaughan & Macaraya, A Maranao Dictionary (1967), example sentence "3. SO AOID AKEN NA MAPENED. MY LOAD IS HEAVY." https://archive.org/details/micro_IA41153609_0048; IPA: Maranao spelling rule: e=ə; the dictionary writes the glottal stop as Q and marks none here
+    ssw: ["matima", "matima"],  // An Introduction to the Swazi (siSwati) Language; Understanding and Speaking siSwati (Peace Corps), archive.org "-matima heavy, difficult / (Understanding and Speaking siSwati) -matima 1. heavy 2. difficult" https://archive.org/details/micro_IA41155108_0716; IPA: Phonemic spelling; adjective stem given without a prefix, as in the row (mnyama)
   }
 };

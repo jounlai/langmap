@@ -617,6 +617,11 @@ WORDS.long = {
     wo: "plain",
     aln: "dlhgh",
     luo: "plain",
+    quz: "plain",
+    bbc: "plain",
+    mfe: "dlongh",
+    sus: "plain",
+    unr: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1208,5 +1213,10 @@ WORDS.long = {
     wo: ["gudd", "ɡudː"],  // Freelang English-Wolof online dictionary; fr.wiktionary (via kaikki frwiktionary Wolof) "long (6 results) ... long guda; long gudd; long gudda ... | fr.wiktionary gudd: "Long."" https://www.freelang.net/online/wolof.php; IPA: row rule: double consonant = long (dégg /deɡː, lekk /lɛkː)
     aln: ["gjatë", "ɟat"],  // English Wiktionary 'gjatë' (Albanian), Gheg pronunciation "gjatë adj 'tall, long'; Tosk [ɟatə]; Gheg [ɟat], [ɡat], [ɡɒt], [ɡɑt]" https://en.wiktionary.org/wiki/gjatë; IPA: Wiktionary Gheg [ɟat] (final ë silent, as the row: mirë /miːɾ/)
     luo: ["mabor", "mabor"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "long (adj) mabor, mokowore, mobudho." https://archive.org/details/eng-dho; IPA: row orthography rule; ma- adjective like the row's maber 'good'
+    quz: ["suni", "ˈsuni"],  // Academia Mayor de la Lengua Quechua, Diccionario Quechua–Español–Quechua (Simi Taqe), archive.org "suni. adj. Largo, alargado. EJEM: suni chukcha, cabellera larga; suni wasqha, soga larga." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: Regular Quechua orthography, penultimate stress as in row (ˈunu, ˈnina)
+    bbc: ["ganjang", "ɡadʒːaŋ"],  // Rosetta Project, Toba Batak Swadesh List "long: gad\ǰaŋ" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source shows nasal assimilated to geminate; row uses same rule (row ombun /obːun/)
+    mfe: ["long", "lɔ̃ɡ"],  // Rosetta Project, Mauritian Creole Swadesh List "long: lõng" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Source shows nasal vowel + g; row spells this 'ong/ang' + g (row lang /lãɡ/, lalang /lalãɡ/)
+    sus: ["kuya", "kuja"],  // Raimbault, Dictionnaire français-soso (1923) "Long, kuya. Yi iuri-kunki kuya, ce vapeur est long." https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography; y = j per row
+    unr: ["jiling", "dʒiliŋ"],  // Bhaduri, A Mundari-English Dictionary (1931) "Jiling — long; length; far; to stretch out (Sant. Jelen; B.)." https://archive.org/details/dli.calcutta.10338; IPA: Row rule j = dʒ, final ng = ŋ (row jang /dʒaŋ/); dictionary pronunciation note on ng
   }
 };

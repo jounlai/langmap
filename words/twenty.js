@@ -975,6 +975,7 @@ WORDS.twenty = {
     th_n: "plain",
     th_s: "tens",
     nap: "fused",
+    ssw: "tens",
   },
   routes: {
     tens: {"color":"#2563eb","emoji":"🔟","en":"two and the free word for ten","ja":"二と「十」の語","ko":"둘과 ‘열’이라는 낱말","zh":"二加“十”这个词","yue":"二加「十」呢個詞","vi":"hai và từ “mười”","th":"สองกับคำว่าสิบ","id":"dua dan kata untuk sepuluh","hi":"दो और दस का शब्द","de":"zwei und das Wort für zehn","fr":"deux et le mot pour dix","it":"due e la parola per dieci","es":"dos y la palabra para diez","pt":"dois e a palavra para dez","ru":"два и слово «десять»","uk":"два і слово «десять»","ar":"اثنان وكلمة عشرة","he":"שתיים והמילה עשר","sw":"mbili na neno la kumi"},
@@ -1889,5 +1890,6 @@ WORDS.twenty = {
     th_n: ["ซาว", "saːw˧"],  // IDS Khamuang (Chiang Mai variety); th.wiktionary ซาว (ภาษาคำเมือง) "IDS 404: twenty | sa:u.2; th.wikt คำเมือง: ซาว เลข, alternative form of ᨪᩣ᩠ᩅ" https://th.wiktionary.org/wiki/ซาว; IPA: IDS tone 2 = row mid ˧ (นอน nɔːn˧)
     th_s: ["ยี่สิบ", "jiː˥˩ sip˨˩"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 twenty | ji:.4 sip.8" https://github.com/lexibank/ids; IPA: IDS tone 4 = row ˥˩, tone 8 = row ˨˩ (สาบ saːp˨˩)
     nap: ["vinte", "ˈvintə"],  // Andreoli, Vocabolario napoletano-italiano 1887 "Vinte, Venti." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: row rule final vowel→ə
+    ssw: ["emashumi lamabili", "emaʃumi lamaɓili"],  // An Introduction to the Swazi (siSwati) Language, number lesson "Thus the number for twenty, emashumi lamabili is best translated as 'tens which are two', thirty, emashumi lamatsatfu means 'tens which are three'" https://archive.org/details/micro_IA41155108_0716; IPA: Phonemic spelling: sh=ʃ, b=ɓ (row style)
   },
 };

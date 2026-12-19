@@ -631,6 +631,8 @@ WORDS.kill = {
     yue_nn: "sha",
     ee: "plain",
     sc: "occido",
+    mas: "plain",
+    li: "plain",
   },
   family2: {
     enm: "kill",
@@ -1241,5 +1243,7 @@ WORDS.kill = {
     yue_nn: ["杀", "ʃat˧"],  // MCPDict 南寧 "殺 ʃat7b '殺敵,謀殺'" https://mcpdict.sourceforge.io/; IPA: 7b = row ˧ (MCPDict 血 hyt7b = row 血 hyt˧)
     ee: ["wu", "wu"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'kill v. wu (ame)'; Basic Course 'wu ... to kill' (OCR 'wit')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA in this row
     sc: ["bochire", "boˈkire"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda (ditzionariu.nor-web.eu), entry bochí/bochire "bochí, vrb: bochire, bociri, vochire Definition leare sa vida a unu, a un'animale ... Translations French tuer English to kill Spanish matar Italian uccìdere, ammazzare" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/uccidere; IPA: Sardinian spelling read as the row does (mandigare /mandiˈɡare/): ch = /k/, stress on í as marked in Puddu's bochíre; also en.wiktionary occhidere (variants bocchidere) /okˈkidere/
+    mas: ["aar", "aːr"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry a-ár "a-ár ... v.prog. 1 • To kill. Kɛ́ār doí iyíóók ɛlɛ̂ tʉ́ŋání. This person is indeed going to kill us." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/02.htm; IPA: Dictionary form a-ár with tones dropped and prefix joined, as the row writes verbs (drink=aok, eat=anya) [verifier: Checked on lexicon page 02: 'a-ár ... v.prog. 1 • To kill. Kɛ́ār doí iyíóók ɛlɛ̂ tʉ́ŋání.' The row writes a doubled vowel as long in IPA (kokoo /kokoː, aisikaa ]
+    li: ["doeadmake", "duä̯dmaːkə"],  // Limburgish Wiktionary (li.wiktionary), doeadmake (Mofers); the page doeaje notes "'t Nederlandjs wirkwaord 'doden' ... is 'doeadmake'" "'''doeadmake''' /dùä̯dmá:kə/ # {{Trans}} 'n inj maken aan 't laeve van e waeze (meis gezag van bieëster of luuj)" https://li.wiktionary.org/wiki/doeadmake; IPA: Source IPA with tone accents dropped; infinitive, as the row writes eat=aete
   }
 };

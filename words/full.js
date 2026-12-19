@@ -530,6 +530,8 @@ WORDS.full = {
     gan_fz: "man",
     hsn_yz: "man",
     zh_yuan: "man",
+    ar_ma: "plain",
+    ar_tn: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1017,5 +1019,7 @@ WORDS.full = {
     gan_fz: ["满", "mɔn˧˥"],  // MCPDict 臨川上頓渡 (《抚州方言研究》) "臨川上頓渡 滿 mɔn (35)"; IPA: Tone 35 as in the row's 水 suøi˧˥ / 火 fɔ˧˥
     hsn_yz: ["满", "mã˥˥"],  // MCPDict 冷水灘 (永州冷水灘話; 《湖南永州话研究》) "冷水灘 滿 mã (55)"; IPA: The row's 水 sueɪ˥˥ / 火 xo˥˥ match only this locale. Note that MCPDict labels it 官話
     zh_yuan: ["滿", "muɔn"],  // MCPDict 中原音韻擬音 (韻典網 / 小學堂 / nk2028 zhongyuan-data), second reconstruction column "中原音韻 滿 mon3/muɔn3/mwon3/mwʌn3/mɔn3"; IPA: The row follows the second column (its 水 ʂui and 火 xuɔ are that column's ʂui3/xuɔ3); tones dropped as in the row
+    ar_ma: ["عامر", "ʕaːmər"],  // Harrell (ed.), A Dictionary of Moroccan Arabic, English-Moroccan part (archive.org djvu text) "full - 1. ʕamer. The glasses are full of oil. l-kisan ʕamrin be-z-zit." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription ʕamer; full vowel a written aː and e as ə, the row's style (mzjaːn, kəlb)
+    ar_tn: ["معبّي", "mʕabbi"],  // Derja Ninja Tunisian Arabic dictionary, search 'full' "full — مْعَبِّي m3abbiy. The cup is full. الكاس مْعَبِّي" https://derja.ninja/search?search=full&script=english; IPA: Fully vocalised مْعَبِّي, read regularly (3=ʕ)
   }
 };

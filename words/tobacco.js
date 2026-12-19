@@ -693,6 +693,9 @@ WORDS.tobacco = {
     zh_nj: "smoke",
     yue_dg: "smoke",
     nan_hai: "smoke",
+    zh_xa: "smoke",
+    zh_jh: "smoke",
+    gan: "smoke",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1361,5 +1364,8 @@ WORDS.tobacco = {
     zh_nj: ["烟叶", "iẽ˧˩ ieʔ˥"],  // Wiktionary dial-syn 煙葉 (Nanjing: 煙葉); readings MCPDict 南京 "Jianghuai Mandarin | Nanjing | 煙葉; MCPDict 南京 煙 iẽ1(31), 葉 ieʔ5(5)" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Nanjing; row 千 tsʰiẽ˧˩ and 甲 tɕiaʔ˥ use the same values
     yue_dg: ["烟叶", "jin˨˧ jit˧"],  // Wiktionary dial-syn 煙葉 (Dongguan: 煙葉); readings MCPDict 東莞 "Cantonese | Dongguan | 煙葉; MCPDict 東莞 煙 jin1(23), 葉 jit8(3) 树葉" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Dongguan; row smoke 烟 jin˨˧ is identical
     nan_hai: ["烟箬", "in˨˧ hio˧˧"],  // Wiktionary dial-syn 煙葉 (Haikou: 煙箬); readings MCPDict 海口 "Haikou | 煙箬; MCPDict 海口 箬 hio6(33) 樹箬:樹葉; 煙 in1(23)" https://en.wiktionary.org/wiki/煙葉; IPA: MCPDict Haikou; row smoke 烟 in˨˧ is identical
+    zh_xa: ["烟叶子", "iã˨˩ iɛ˨˩ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/煙葉 'tobacco leaf' (Xi'an) "export.meaning = "tobacco leaf" … ["Xi'an"] = { "煙葉子" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%85%99%E8%91%89; IPA: Row rule: the row's own cells smoke 烟 iã˨˩ and leaf 叶子 iɛ˨˩ tsɿ (same morphemes)
+    zh_jh: ["烟叶", "iẽ˧˩ ieʔ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/煙葉 'tobacco leaf' (Nanjing) + MCPDict 南京總合.tsv "["Nanjing"] = { "煙葉" }; MCPDict 南京: [iẽ] ①煙醃淹; 0 ⑤頁葉業" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%85%99%E8%91%89; IPA: Row rule: smoke 烟 iẽ˧˩ is the row's own cell; entering tone ⑤ written ˥˥ with -ʔ as in the row's 蝴蝶 tieʔ˥˥
+    gan: ["烟叶子", "iɛn˦˨ iɛt˥ tsɿ˨"],  // en.wiktionary Module:dialect synonyms/zh/煙葉 'tobacco leaf' (Nanchang) + MCPDict 南昌同音字表.tsv "["Nanchang"] = { "煙葉子" }; MCPDict 南昌: [iɛn] 0[1]淹醃焉鄢煙胭; [iɛt] 0[7]頁葉" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%85%99%E8%91%89; IPA: Row rule: the row's own cells smoke 烟 iɛn˦˨ and leaf 叶子 iɛt˥ tsɿ˨; MCPDict confirms the same segments
   },
 };

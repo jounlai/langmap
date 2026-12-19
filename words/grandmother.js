@@ -866,6 +866,7 @@ WORDS.grandmother = {
     ave: "unknown",
     khq: "unknown",
     vai: "unknown",
+    ar_iq: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1676,5 +1677,6 @@ WORDS.grandmother = {
     ave: ["𐬥𐬌𐬌𐬁𐬐𐬁", "njaːkaː"],  // IDS (Intercontinental Dictionary Series), Avestan list, from Buck 1949 (A Dictionary of Selected Synonyms); cf. Bartholomae nyākā- f. 'Großmutter' "Avestan GRANDMOTHER: nyākā- (buck1949)" https://ids.clld.org/; IPA: transliteration nyākā- (Hoffmann niiākā) rendered in Avestan script n-ii-ā-k-ā; IPA from the transliteration, matching row stem style (𐬨𐬁𐬙𐬀𐬭 /maːtar)
     khq: ["kaaga-woi", "kaːɡawoi"],  // Lexibank polyglottaafricana (Koelle 1854 Polyglotta Africana), 'Tumbúktu' = Timbuktu Songhay (Koyra Chiini) "Tumbúktu GRANDMOTHER: kā́ga-woi [k aː g a + w o i]" https://github.com/lexibank/polyglottaafricana; IPA: dataset segments k aː g a + w o i; length written as double vowel per row orthography (nuune /nuːne)
     vai: ["ꕮꕮ", "mama"],  // Lexibank polyglottaafricana (Koelle 1854 Polyglotta Africana), 'Vei' list "Vei GRANDMOTHER: máma [m á/a m a]" https://github.com/lexibank/polyglottaafricana; IPA: dataset segments m a m a; written in Vai syllabary ma+ma (ꕮ) as the row is native-script (ꕒ /ɓa)
+    ar_iq: ["جدة", "dʒidda"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Additional Kin Names ""jidd / jidda (M/F) grandfather/grandmother"" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription jidda; j = dʒ
   },
 };

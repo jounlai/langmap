@@ -401,6 +401,8 @@ WORDS.bicycle = {
     bru: "pedal",
     saq: "two",
     wo: "swift",
+    ar_tn: "two",
+    zh_lz: "self",
   },
   family2: {
     ln: "swift",
@@ -752,6 +754,8 @@ WORDS.bicycle = {
         zh_xa: "own",
         zh_zz: "own",
         zu: "loan",
+        ar_tn: "loan",
+        zh_lz: "own",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1095,6 +1099,8 @@ WORDS.bicycle = {
         zh_xa: "zixing",
         zh_zz: "zixing",
         zu: "bicycle",
+        ar_tn: "bicyclette",
+        zh_lz: "zixing",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1447,5 +1453,7 @@ WORDS.bicycle = {
     bru: ["sễ dap", "seː daːp"],  // SIL Webonary, Bru (Eastern Bru) dictionary "sễ dap ເຊ້ ດາບ seː daːp NP bicycle xe đạp ລົດຖີບ" https://www.webonary.work/bru/?s=bicycle; IPA: the dictionary's own phonemic transcription (loan from Vietnamese xe đạp)
     saq: ["mpasikili", "mpasikili"],  // SIL Webonary, Samburu dictionary "mpasikili m-pasikíli Eng. pl. mpasikilini m-pasikiliní n. f. bicycle" https://www.webonary.work/samburu/?s=bicycle; IPA: the dictionary's transcription m-pasikíli without the tone mark or hyphen (row style: nkare /ŋkare)
     wo: ["welo", "wɛlɔ"],  // fr.wiktionary welo (wolof) "'''welo''' # Le vélo." https://fr.wiktionary.org/wiki/welo; IPA: Regular Wolof spelling: e = ɛ, o = ɔ, as in the row (nen /nɛn, ndox /ndɔx)
+    ar_tn: ["بسكلات", "bisklaːt"],  // Derja Ninja, search 'bicycle' "bicycle — بِسْكْلَاتْ bisklat. I bought a bike. شريت بسكلات" https://derja.ninja/search?search=bicycle&script=english; IPA: Vocalised بِسْكْلَاتْ (French bicyclette loan)
+    zh_lz: ["自行车子", "tsɿ˩˧ ɕiə̃˥˧ tʂʰɤ˧˩ tsɨ"],  // en.wiktionary 自行車 dialectal synonyms (Lanzhou: 自行車子, 自行車, 車子) + MCPDict 蘭州.tsv "Lanzhou 自行車子 , 自行車 , 車子 ; 蘭州: ts ɿ 去聲 字 自; ɕ iə̃ 陽平 行{~為} 形; tʂʰ ɤ 陰平 車" https://en.wiktionary.org/wiki/自行車; IPA: Tone categories mapped to the row's letters. The suffix 子 is neutral and written tsɨ, as in the row's 肚子 tu˩˧ tsɨ
   }
 };

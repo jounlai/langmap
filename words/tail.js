@@ -628,6 +628,8 @@ WORDS.tail = {
     zh_jh: "wei",
     afb: "dhayl",
     azb: "kudruk",
+    sn: "plain",
+    wo: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1235,5 +1237,7 @@ WORDS.tail = {
     zh_jh: ["尾巴", "uei˨˩˨ pa"],  // lexibank liusinitic Nanjing-147_tail-1 uei¹¹⁻²² pɑ⁰ "Nanjing 147_tail 尾巴 uei¹¹⁻²² pɑ⁰"; IPA: citation tone to Chao letters; neutral tone unmarked [verifier: Confirmed. The row writes Nanjing shang as ˨˩˨ even where sources give 11 (死 si˨˩˨, 水 suei˨˩˨, 鸟 niaɔ˨˩˨), and it writes a, not ɑ (沙 ʂa).]
     afb: ["ذيل", "ðeːl"],  // en.wiktionary tail translation table "Gulf Arabic: {{t|afb|ذيل|m|tr=ḏēl}}" https://en.wiktionary.org/wiki/tail; IPA: romanization ḏēl → ðeːl (same as ar_gulf cell)
     azb: ["قویروق", "ɡujˈruɣ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "quyruq — tail; IPA [ɡujˈruɣ]" https://en.wiktionary.org/wiki/quyruq; IPA: Wiktionary IPA
+    sn: ["muswe", "muswe"],  // Shona Language Course: Book II (UW-Madison Digital Collections), p. 91; Duramahwi (sn.wikipedia) lists muswe under BESU 'tail' "(muswé, tail)" https://asset.library.wisc.edu/1711.dl/GR2MXVY7LJLLP8R/E/file-fd846.pdf; IPA: row rule: plain orthography
+    wo: ["geen", "ɡɛːn"],  // Freelang English-Wolof online dictionary "tail (1 results) tail geen" https://www.freelang.net/online/wolof.php; IPA: row rule: e = ɛ, double vowel long (bees /bɛːs, ngelaw /ŋɡɛlaw)
   }
 };

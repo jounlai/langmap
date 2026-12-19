@@ -387,6 +387,7 @@ WORDS.fart = {
     ko_bus: "plain",
     ko_jl: "plain",
     za: "plain",
+    th_isan: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -722,5 +723,6 @@ WORDS.fart = {
     ko_bus: ["방구", "paŋɡu"],  // 우리말샘 (opendict.korean.go.kr) 방구 「002」 "‘방귀’의 방언(강원, 경기, 경남, 전남, 충청, 평안)." https://opendict.korean.go.kr/search/searchResult?query=방구; IPA: Regular Hangul reading in the row's style (intervocalic ㄱ→ɡ as in 해바라기 hɛbaɾaɡi); Busan is in 경남
     ko_jl: ["방구", "paŋɡu"],  // 우리말샘 방구 「002」 "‘방귀’의 방언(강원, 경기, 경남, 전남, 충청, 평안)." https://opendict.korean.go.kr/search/searchResult?query=방구; IPA: Regular Hangul reading in the row's style (냉갈 nɛŋɡal); 전남 is Jeolla
     za: ["roet", "ɣot˥"],  // English Wiktionary, Zhuang entry 'roet' (kaikki Zhuang dump); 'fart' noun translation table (Zhuang: roet) "roet (Sawndip 𰍲 or 𠱀) /ɣot˥/ (Standard Zhuang) — fart; flatus; intestinal gas. From Proto-Tai *k.tɤtᴰ" https://en.wiktionary.org/wiki/roet; IPA: Wiktionary Standard Zhuang IPA, same tone-letter style as row (淰 /ɣam˦˨)
+    th_isan: ["ตด", "tot̚˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง; คำพูน บุญทวี) + Typhoon Isan phonetic dictionary "ตด แปลว่า ลมที่ออกจากทวารหนัก เรียก ตด … ภาษาอังกฤษ : fart, pass gas; Typhoon: ตด t o t̚ ˨˦" https://esan108.com/dict/view/ตด; IPA: Typhoon dictionary IPA (mid class dead short = ˨˦).
   },
 };

@@ -638,6 +638,7 @@ WORDS.small = {
     ja_kanbun: "tipisasi",
     sn: "plain",
     acw: "saghir",
+    zh_jh: "xiao",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1248,5 +1249,6 @@ WORDS.small = {
     ja_kanbun: ["小さし", "tɕiːsaɕi"],  // 普及版 字通 (kotobank) 「小」 古辞書の訓: 〔名義抄〕小 スクナシ・マレナリ・スコシキ・ヲサナシ・チヒサシ "小 [字訓] ちいさい・すこし; デジタル大辞泉: ［訓］ちいさい こ お さ" https://kotobank.jp/word/小; IPA: The kun ちいさい in the row's classical -し adjective form (良し joɕi, 重し omoɕi; ja_heian sibling 小さし), modern pronunciation tɕ/ɕ (乳 tɕitɕi). Verifier: the -し form is derived from the row's convention, not quoted [verifier: The -し form is directly attested, not just derived: 字通 小 [古辞書の訓] 名義抄 小 … チヒサシ; 字鏡集 … チヒサシ. Surface and IPA are unchanged; I replaced the source with the direct ]
     sn: ["diki", "diki"],  // en.wiktionary 'diki' (Shona) + Appendix:Bantu Swadesh lists (Shona -diki) "Shona, Adjective -díki: small, little; young" https://en.wiktionary.org/wiki/diki; IPA: Shona spelling is phonemic; row writes IPA = spelling for plain letters (moto /moto/); tone not marked in row
     acw: ["صغير", "sˤaɣiːr"],  // en.wiktionary 'صغير' (Hijazi Arabic) "Hijazi Arabic صغير /sˤa.ɣiːr/ (ṣaḡīr): small; young (for a person)" https://en.wiktionary.org/wiki/صغير; IPA: Wiktionary IPA, syllable dot dropped
+    zh_jh: ["小", "ɕiaɔ˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/小 (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "小" }; ["Yangzhou"] = { "小" }; MCPDict 南京: s ①消霄硝…③小筱④笑嘯" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E5%B0%8F; IPA: Tone ③ written ˨˩˨ as in the row's 鸟 niaɔ˨˩˨ (same rhyme). The row writes sharp-initial syllables with ɕ (星 ɕiŋ, 雪 ɕyeʔ), so MCPDict s- → ɕ
   }
 };

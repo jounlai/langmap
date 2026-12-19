@@ -418,6 +418,12 @@ WORDS.newspaper = {
     es_sgl: "coin",
     mag: "news",
     acw: "palm",
+    ar_ma: "palm",
+    ar_tn: "palm",
+    ar_gulf: "palm",
+    afb: "palm",
+    ar_iq: "palm",
+    so: "plain",
   },
   family2: {
     ar: "leaf",
@@ -799,6 +805,12 @@ WORDS.newspaper = {
         zh_xa: "learned",
         zu: "own",
         zza: "loan",
+        ar_ma: "shift",
+        ar_tn: "shift",
+        ar_gulf: "shift",
+        afb: "shift",
+        ar_iq: "shift",
+        so: "plain",
       },
       family2: {
         gu: "loan",
@@ -1168,6 +1180,12 @@ WORDS.newspaper = {
         zh_xa: "bao",
         zu: "plain",
         zza: "gazeta",
+        ar_ma: "jarida",
+        ar_tn: "jarida",
+        ar_gulf: "jarida",
+        afb: "jarida",
+        ar_iq: "jarida",
+        so: "plain",
       },
       family2: {
         ar: "plain",
@@ -1551,5 +1569,11 @@ WORDS.newspaper = {
     es_sgl: ["gazeta", "ɡaˈdzeta"],  // Gazeta nueva de los sucesos políticos y militares de la mayor parte de la Europa (Madrid, 1661-1662), first title in BOE's historical Gazeta collection "BOE Gazeta collection: earliest title "Gazeta nueva de los sucesos políticos y militares de la mayor parte de la Europa" (01/01/1661 - 01/12/1662)" https://www.boe.es/buscar/gazeta.php; IPA: row-regular Golden Age Spanish: z = /dz/ as nariz /naˈɾidz/, azul /aˈdzul/
     mag: ["अखबार", "əkʰbaːr"],  // en.wiktionary 𑂃𑂎𑂥𑂰𑂩 akhbār (Magahi, Kaithi script) "𑂃𑂎𑂥𑂰𑂩 akhbār — newspaper" https://en.wiktionary.org/wiki/𑂃𑂎𑂥𑂰𑂩; IPA: Kaithi→Devanagari transliteration; row style (बरफ /bərəf)
     acw: ["جريدة", "dʒaˈriːda"],  // en.wiktionary newspaper, translations "Hijazi Arabic: {{t|acw|جَرِيدَة|f|tr=jarīda}}" https://en.wiktionary.org/wiki/newspaper; IPA: from the transliteration jarīda; ج = dʒ as in the row (يجي jidʒi)
+    ar_ma: ["جريدة", "ʒariːda"],  // Harrell et al., A Dictionary of Moroccan Arabic ""newspaper - žarida pl. -t, žara?id."" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell žarida; ž = ʒ; full i long per row style
+    ar_tn: ["جريدة", "ʒariːda"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""NEWSPAPER (3) n.f. (jariida) pl. (jaraayid)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription jariida (ii = long i); Tunisian ج = ʒ as in row (ʒbal) [verifier: Confirmed: 'NEWSPAPER (3) n.f. (jariida) pl. (jaraayid)'. The draft URL pointed to the Moroccan Harrell dictionary, so the source is corrected to the ERIC Peace]
+    ar_gulf: ["جريدة", "dʒariːda"],  // Feghali, Gulf Arabic (2008), lexicon ""jariidah جريده f.n. (pl. jaraayid) newspaper"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jariidah; j = dʒ as in row (dʒidiːd)
+    afb: ["جريدة", "dʒariːda"],  // Feghali, Gulf Arabic (2008), lexicon (covers Qatar) ""jariidah جريده f.n. (pl. jaraayid) newspaper"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jariidah; j = dʒ as in row (dʒidiːd)
+    ar_iq: ["جريدة", "dʒariːda"],  // Alkalesi, Modern Iraqi Arabic: A Textbook ""The newspaper (F) is new; ij-jariida jidiida"" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription jariida; j = dʒ as in row (dʒidiːd)
+    so: ["jariido", "dʒariːdo"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""jariido (/da) n6-f newspaper"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: j = dʒ (row farmaajo /farmaːdʒo), ii = iː
   }
 };

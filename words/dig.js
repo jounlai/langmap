@@ -540,6 +540,8 @@ WORDS.dig = {
     ts: "plain",
     rw: "plain",
     so: "plain",
+    ar_ma: "hapar",
+    hne: "khodd",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1048,5 +1050,7 @@ WORDS.dig = {
     ts: ["ku cela", "ku tʃela"],  // en.wiktionary Appendix:Bantu Swadesh lists (Tsonga) "dig | Tsonga | cela" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Infinitive ku as row; Tsonga c = tʃ
     rw: ["gucukura", "ɡutʃukuɾa"],  // en.wiktionary Appendix:Bantu Swadesh lists (Rwanda) "dig | Rwanda | gucukura" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Kinyarwanda c = tʃ (row agacurama /aɡatʃuɾama/), r = ɾ (kurya /kuɾja/)
     so: ["qod", "qod"],  // en.wiktionary 'qodid' (Somali), via kaikki.org Somali extract "Somali qodid, verb: to dig" https://en.wiktionary.org/wiki/qodid; IPA: Row cites Somali verbs by imperative stem (cun, cab, dabaal, dil); qod is the stem of infinitive qodid; phonemic spelling
+    ar_ma: ["يحفر", "jiħfər"],  // Harrell et al., A Dictionary of Moroccan Arabic ""to dig - ḥfer. Dig a hole here, please. ḥfer ši-teqba hnaya ʕafak." Introduction: "The imperfect form is written immediately after the perfect form for those verbs which are irregular or which have an unpredictable impe" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Row uses 3sg imperfective (يشرب jiʃrəb); regular imperfect of ḥfer by Harrell's stated rule, e = ə
+    hne: ["खोदना", "kʰoːdnaː"],  // Hiralal Kavyopadhyaya, A Grammar of the Chhattisgarhi Dialect of Eastern Hindi (tr. Grierson), list of verb roots ""khod, dig" (in the list: "pahir, dress; khod, dig; mag, ask for; chat, lick")" https://archive.org/details/in.ernet.dli.2015.279313; IPA: Row cites verbs as -ना infinitive (खाना /kʰaːnaː/); Devanagari reading rule
   }
 };

@@ -568,6 +568,7 @@ WORDS.hear = {
     pnb: "klew",
     syl: "klew",
     ff: "plain",
+    ln: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1106,5 +1107,6 @@ WORDS.hear = {
     pnb: ["سݨنا", "sʊɳnaː"],  // en.wiktionary ਸੁਣਨਾ (Punjabi), Shahmukhi سُݨنا "ਸੁਣਨਾ / سُݨنا suṇnā — to hear, to listen" https://en.wiktionary.org/wiki/ਸੁਣਨਾ; IPA: regular reading of suṇnā in the row's infinitive style (کھانا kʰaːɳaː)
     syl: ["হুনা", "huna"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠢꠥꠘꠣ huna /ɦuna/ — to hear; to listen (infinitive)" https://en.wiktionary.org/wiki/ꠢꠥꠘꠣ; IPA: Wiktionary IPA, ɦ written h as in the row (হুংগা huŋɡa)
     ff: ["nande", "nande"],  // en.wiktionary nanugol (Fula), alternative form nande "nanugol (alt. nande) — to hear, understand" https://en.wiktionary.org/wiki/nanugol; IPA: regular Fula orthography; -de infinitive as the row
+    ln: ["koyóka", "kojóka"],  // fr.wiktionary -yóka / koyóka (lingala) "'''-yóka''', '''koyóka''' # Entendre. # Sentir.; koyóka {{pron|ko˩.ˈjo˥.ka˩|ln}}" https://fr.wiktionary.org/wiki/-yóka; IPA: Row writes IPA = surface with tone accents (kolía, komɛ́la); high tone on yo per fr.wiktionary pron. [verifier: fr.wiktionary has -yóka, koyóka (cl15) 'Entendre. Sentir.', so the word is confirmed. The row writes y as j in IPA (koya → koja, nyáu → ɲáu), so the IPA should ]
   }
 };

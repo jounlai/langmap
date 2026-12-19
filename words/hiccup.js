@@ -550,6 +550,7 @@ WORDS.hiccup = {
     paus: "sedu",
     itb: "sedu",
     trn: "plain",
+    ts: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1050,5 +1051,6 @@ WORDS.hiccup = {
     paus: ["*sedu", "sedu"],  // Lexibank ACD (Blust & Trussel, Austronesian Comparative Dictionary), forms.csv "Proto-Austronesian | hiccough | *sedu (also PMP, PWMP, PCEMP, POc *sedu)" https://raw.githubusercontent.com/lexibank/acd/master/cldf/forms.csv; IPA: Blust reconstruction notation, copied as the row does (*daNum /daNum)
     itb: ["kasdo", "kasdo"],  // Lexibank ACD, underlying source Yamada 1976 (Itbayaten–English dictionary) "Itbayaten | a hiccup | ka-sdo | yamada1976; ma-sdo 'hiccup, to have hiccups, to hiccup'" https://raw.githubusercontent.com/lexibank/acd/master/cldf/forms.csv; IPA: regular Itbayaten orthography already used by the row (ranom /ranom); the noun with ka-, hyphen dropped
     trn: ["tuʼkuʼo", "tuʔkuʔo"],  // Lexibank IDS (Intercontinental Dictionary Series), Trinitario, underlying source Gill 1983 "Trinitario | 4-521 hiccough | -tuʔkuʔo | gill1983" https://raw.githubusercontent.com/lexibank/ids/master/cldf/forms.csv; IPA: IDS phonemic form; row writes ʔ as ʼ (oʼe /oʔe). Bound-stem hyphen dropped, as the row's nose cell siri (IDS -siri) does
+    ts: ["ntsikwana", "ntsikwana"],  // Cuenod 1962 via ICULD-0022 "ntsikwana | 5 | HLL | 3 | hiccup" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: plain letters; nasal+ts cluster as in the row's ntsʰwa
   },
 };

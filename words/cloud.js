@@ -695,6 +695,10 @@ WORDS.cloud = {
     zh_han: "yun",
     yo: "plain",
     mag: "vardala",
+    ar_tn: "plain",
+    zh_tj: "yun",
+    zh_lz: "yun",
+    zh_zz: "yun",
   },
   family2: {
     ar: "ghaym",
@@ -1372,5 +1376,9 @@ WORDS.cloud = {
     zh_han: ["雲", "whǝn"],  // StarLing database bigchina (S. Starostin), character 雲 "Character: 雲 ... Eastern Han Chinese: whǝn ... English meaning: cloud" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing's Eastern Han reading, the same field the row uses (水 Eastern Han ćwǝ́j).
     yo: ["àwọsánmà", "àwɔsã́mà"],  // en.wiktionary 'awọsanma' (Yoruba), via kaikki.org Yoruba extract "Yoruba awọsanma, noun: cloud; IPA /à.wɔ̄.sã́.mà/" https://en.wiktionary.org/wiki/awọsanma; IPA: Wiktionary IPA; mid tone left unmarked and syllable dots dropped as in the row
     mag: ["बादर", "baːdər"],  // en.wiktionary Magahi 𑂥𑂰𑂠𑂩 (Kaithi), via kaikki.org Magahi extract "𑂥𑂰𑂠𑂩 (bādar): cloud. From Sanskrit वार्दल (vārdala)" https://en.wiktionary.org/wiki/𑂥𑂰𑂠𑂩; IPA: Wiktionary romanization bādar; ā = aː, medial a = ə, final schwa dropped
+    ar_tn: ["سحابة", "sħaːba"],  // Derja Ninja, search 'cloud' "cloud — سْحَابَة s7aba. God willing it's a rain cloud." https://derja.ninja/search?search=cloud&script=english; IPA: Vocalised سْحَابَة / s7aba
+    zh_tj: ["云彩", "yn˦˥ tsʰai˩˧"],  // en.wiktionary 雲 dialectal synonyms (Tianjin) + MCPDict 天津话音档.tsv "Tianjin: 雲彩 ; 天津话音档: y n [2]云匀; tsʰ ai [3]采採彩睬踩" https://en.wiktionary.org/wiki/雲; IPA: Tone [2]=˦˥ and [3]=˩˧, as the row writes them (人/来 ˦˥, 水 ˩˧). Both syllables at citation tone, as in the row's 水果
+    zh_lz: ["云彩", "yə̃˥˧ tsʰɛ˦˦˨"],  // en.wiktionary 雲 dialectal synonyms (Lanzhou) + MCPDict 蘭州.tsv (高葆泰《蘭州方言音系》) "Lanzhou: 雲彩 ; 蘭州: Ø yə̃ 陽平 雲 勻 榮; tsʰ ɛ 上聲 猜 彩 采 睬" https://en.wiktionary.org/wiki/雲; IPA: 陽平 = row ˥˧ (人, 鱼); 上聲 = row ˦˦˨ (水, 好)
+    zh_zz: ["云彩", "yn˦˨ tsʰai˥˧"],  // en.wiktionary 雲 dialectal synonyms (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "Zhengzhou: 雲彩 ; 郑州: y n 2 勻雲; tsʰ ai 3 彩采睬" https://en.wiktionary.org/wiki/雲; IPA: Tone 2 = row ˦˨ (来, 鱼); tone 3 = row ˥˧ (水, 好)
   }
 };

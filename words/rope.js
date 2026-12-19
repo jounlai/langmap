@@ -546,6 +546,7 @@ WORDS.rope = {
     de_lut: "saila",
     st: "plain",
     ar_tn: "chorda",
+    ln: "plain",
   },
   family2: {
     tl: "calis",
@@ -1064,5 +1065,6 @@ WORDS.rope = {
     de_lut: ["Seil", "zaɪ̯l"],  // Luther Bible 1545 (letzte Hand), Josua 2:18 and 2:21, via bibel-online.net "Wenn wir komen ins Land / vnd du nicht dis rote Seil in das fenster knüpffest ... Vnd sie knüpfft das rote Seil ins fenster." https://www.bibel-online.net/buch/luther_1545_letzte_hand/josua/2/; IPA: Row conventions: initial s before a vowel is voiced (Sonne ˈzɔnə, Sand zant) and ei is aɪ̯ (Eys aɪ̯s). Monosyllables carry no stress mark
     st: ["mohala", "mohala"],  // English Wiktionary, Sotho entry 'mohala' (kaikki Sotho dump) "mohala class 3/4 (plural mehala) — rope" https://en.wiktionary.org/wiki/mohala; IPA: Regular Sesotho orthography (h = /h/), as row's mohodi /mohodi/
     ar_tn: ["كوردة", "kuːrdə"],  // English Wiktionary, Tunisian Arabic entry كوردة (kaikki Tunisian dump) "كوردة (kūrdə) f (plural كوردات kūrdēt) [ˈkuːr.də] — rope. Borrowed from French corde." https://en.wiktionary.org/wiki/%D9%83%D9%88%D8%B1%D8%AF%D8%A9; IPA: Wiktionary IPA [ˈkuːr.də], dots/stress dropped as in row's ياكل /jeːkəl/
+    ln: ["nsinga", "nsiŋɡa"],  // fr.wiktionary nsinga (kaikki frwiktionary Lingala); Freelang Lingala "nsinga: corde, fil, câble \ˈⁿsi˩.ⁿɡa˩\ | Freelang: rope nsi nga" https://fr.wiktionary.org/wiki/nsinga; IPA: source IPA: both syllables low (no accent in row spelling); ng = ŋɡ as in row (molinga /moliŋɡa)
   }
 };

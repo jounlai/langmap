@@ -319,6 +319,9 @@ WORDS.economy = {
     kbp: "plain",
     ar_tn: "moderation",
     sn: "plain",
+    tn: "plain",
+    ny: "plain",
+    ln: "plain",
   },
   family2: {
     cs: "master",
@@ -590,6 +593,9 @@ WORDS.economy = {
         zu: "plain",
         en_ph: "loan",
         or: "learned",
+        tn: "plain",
+        ny: "plain",
+        ln: "plain",
       },
       family2: {
         cs: "own",
@@ -858,6 +864,9 @@ WORDS.economy = {
         zu: "plain",
         en_ph: "econ",
         or: "artha",
+        tn: "plain",
+        ny: "plain",
+        ln: "plain",
       },
       family2: {
         cs: "gospod",
@@ -1127,5 +1136,8 @@ WORDS.economy = {
     kbp: ["tɔsʋʋ", "tɔsʊː"],  // Dictionnaire kabiye (SIL Togo, Webonary) "tɔsʋʋ₁ tɔsɩŋ 1 • produit conservé pour la semence ... 2 • économie n.f. ; épargne n.f. ... Ɖɔ-tɔsʋʋ huwaa. Notre économie s'est développée." https://www.webonary.work/kabiye/?s=%C3%A9conomie&search=Search; IPA: row rule ʋ = ʊ, double vowel = long
     ar_tn: ["إقتصاد", "ʔiqtisˤaːd"],  // Derja Ninja (Tunisian Arabic dictionary), search 'economy' "economy — إقْتِصَادْ 2i9tisad: 'The country's economy is in its worst period' إقتصاد البلاد في أخياب فتراتو" https://derja.ninja/search?search=economy&script=english; IPA: Vowelled spelling plus transliteration 2i9tisad: 2 = ʔ, 9 = q (the row keeps q, as in qahwa), ص = sˤ
     sn: ["hupfumi", "hupfumi"],  // en.wiktionary hupfumi (Shona), kaikki extract "hupfumi noun — economy" https://en.wiktionary.org/wiki/hupfumi; IPA: regular Shona orthography (row writes letters as read)
+    tn: ["moruo", "moruo"],  // Setswana.co.za online dictionary "Meaning of: ECONOMY Moruo mo-ru-o Economy; MORUO noun Economy" https://setswana.co.za/dictionary/index.php; IPA: row rule: plain orthography (laboraro /laboraro)
+    ny: ["chuma", "tʃuma"],  // Chichewa-English / English-Chichewa Dictionary (Paas), online edition "economy: chuma; our economy is poor = chuma chathu sichikuyenda bwino" https://translate.chichewadictionary.org/; IPA: row rule: ch = tʃ (chabwino /tʃabwino)
+    ln: ["mombɔ́ngɔ", "mombɔ́ŋɡɔ"],  // fr.wiktionary (kaikki frwiktionary Lingala) "mombɔ́ngɔ | noun | Économie. \mo˩.ˈᵐɔ˥.ᵑɡɔ˩\" https://fr.wiktionary.org/wiki/momb%C9%94%CC%81ng%C9%94; IPA: source tones (L H L) match the spelling; row writes IPA as the tone-marked spelling with ng = ŋɡ
   }
 };

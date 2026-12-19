@@ -641,6 +641,7 @@ WORDS.see = {
     zh_db: "plain",
     ln: "bona",
     bal: "plain",
+    zh_jh: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1261,5 +1262,6 @@ WORDS.see = {
     zh_db: ["看", "kʰan˥˧"],  // lexibank beidasinitic Shenyang 500_looksee; liusinitic Harbin 69_see "Shenyang,500_looksee,kʰan⁴¹,看; Haerbin,69_see,kʰan⁵³ tɕian⁰,看見" https://github.com/lexibank/beidasinitic; IPA: 去声 written ˥˧ in the row (大 ta˥˧)
     ln: ["komɔ́nɔ", "komɔ́nɔ"],  // en.wiktionary mɔ́nɔ (Lingala) "mɔ́nɔ — to see; to perceive" https://en.wiktionary.org/wiki/mɔ́nɔ; IPA: ko- infinitive as row (komɛ́la); surface equals IPA
     bal: ["گندگ", "ɡindaɡ"],  // en.wiktionary گندگ (Baluchi); IE-CoR Balochi SEE gendīt "گندگ (gindag) /ɡɪnd̪.əɡ/ — to see" https://en.wiktionary.org/wiki/گندگ; IPA: Wiktionary IPA in the row's infinitive spelling (نندگ nindaɡ)
+    zh_jh: ["看", "kʰã˦˦"],  // en.wiktionary Module:dialect synonyms/zh/看 (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "看", "瞧" }; MCPDict 南京: [ã] kʰ ①康糠看…④看瞰闞" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%9C%8B; IPA: Departing tone ④ written ˦˦ as in the row (树 su˦˦); same word and segments as the existing zh_nj see cell 看 kʰã˦
   }
 };

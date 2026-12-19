@@ -531,6 +531,8 @@ WORDS.ice = {
     gan_ja: "bing",
     gan_fz: "bing",
     zh_kf: "bing",
+    ar_ma: "plain",
+    ar_tn: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1030,5 +1032,7 @@ WORDS.ice = {
     gan_ja: ["冰", "pin˧˧˦"],  // MCPDict 吉安 "MCPDict 吉安: 冰 pin˧˧˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 冰
     gan_fz: ["冰", "pɛn˩˩"],  // MCPDict 臨川上頓渡 "MCPDict 臨川上頓渡: 冰 pɛn˩˩" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 冰
     zh_kf: ["冰", "piəŋ˨˦"],  // MCPDict 開封 "MCPDict 開封: 冰 piəŋ˨˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    ar_ma: ["تلج", "təlʒ"],  // Harrell, A Dictionary of Moroccan Arabic (both parts) "ice - telž. / telž 1. ice 2. snow" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell telž. Same form as the row's snow تلج /təlʒ/; the source gives ice as sense 1, so this is real polysemy and needs a homonym lock
+    ar_tn: ["ثلج", "θəlʒ"],  // Derja Ninja, search 'ice' (usage example) and Arabic search ثلج "He put ice on the wound. حط الثلج عالجرح ; ثلج thilj (snow)" https://derja.ninja/search?search=ice&script=english; IPA: Same form and IPA as the row's snow ثلج /θəlʒ/. The source uses it for ice in its example; this needs a homonym lock
   }
 };

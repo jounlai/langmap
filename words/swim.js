@@ -500,6 +500,8 @@ WORDS.swim = {
     sn: "plain",
     st: "plain",
     yo: "plain",
+    zh_jh: "you",
+    ts: "plain",
   },
   family2: {
     hsn: "you",
@@ -964,5 +966,7 @@ WORDS.swim = {
     sn: ["kushambira", "kuʃambira"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona) "swim | Shona | -shambira" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Infinitive ku- as row (kudya /kudja/); sh = ʃ as row (shiri /ʃiri/)
     st: ["ho sesa", "ho sesa"],  // en.wiktionary 'sesa' (Sotho), via kaikki.org Sotho extract "Sotho sesa, verb: to swim" https://en.wiktionary.org/wiki/sesa; IPA: Infinitive ho as row (ho ja /ho dʒa/); plain letters read as written
     yo: ["wẹ̀", "wɛ̀"],  // en.wiktionary 'wẹ' (Yoruba), via kaikki.org Yoruba extract + Appendix:Niger-Congo Swadesh lists (lúwẹ̀, wẹ̀) "Yoruba wẹ, verb: to swim; IPA /wɛ̀/" https://en.wiktionary.org/wiki/wẹ; IPA: Wiktionary IPA /wɛ̀/
+    zh_jh: ["游泳", "iəu˩˧ ioŋ˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "游泳", "游水" }; MCPDict 南京: ①幽憂…②由郵油…遊蝣游; 0 ①雍擁…③甬湧蛹…永泳詠" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%B8%B8%E6%B3%B3; IPA: Tone ② written ˩˧ as in the row's 流 liəu˩˧; ③ written ˨˩˨; ioŋ as in the row's 熊 ɕioŋ. MCPDict also lists 泳 as iŋ④ (市誌); the ioŋ③ reading was used
+    ts: ["ku hlambela", "ku ɬambela"],  // Cuenod 1962 via ICULD-0022 "hlambela | Verb | L | 3 | to swim (also khida | Verb | L | 2 | to swim)" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: hl = ɬ as in the row's xihlala ʃiɬala, tihlo tiɬo
   }
 };

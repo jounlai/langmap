@@ -783,6 +783,10 @@ WORDS.woman = {
     ja_aom: "plain",
     hsn: "nu",
     bho: "plain",
+    ar_tn: "imraa",
+    afb: "plain",
+    zh_wh: "nu",
+    zh_zz: "nu",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1538,5 +1542,9 @@ WORDS.woman = {
     ja_aom: ["おなご", "onaŋo"],  // JLect, entry おなご【女子】 (Aomori: Tsugaru) "Region(s): North (Aomori: Tsugaru) おなご【女子】 onago Pronunciation: [onaŋo] Definition Noun Woman; girl" https://www.jlect.com/entry/1820/onago/; IPA: Source IPA [onaŋo]
     hsn: ["女人", "ȵy˦˩ ɻən˩˧"],  // 人 written ɻən˩˧ as the row's 男人 (beidasinitic citation tone 13); lexibank liusinitic Changsha 90_woman; beidasinitic Changsha 402_woman "Changsha,90_woman,ȵy⁴¹ ʐən⁰,女 人; beida ȵy⁴¹zən¹³ 女人" https://github.com/lexibank/liusinitic; IPA: 女 ȵy˦˩ as row daughter; 人 neutral per Liu, ʐ as row person ʐən
     bho: ["मेहरारू", "meɦraːruː"],  // IE-CoR Bhojpuri WOMAN "Bhojpuri | woman | meharārū | मेहरारू" https://iecor.clld.org/; IPA: Same spelling and IPA as the row's own wife cell (मेहरारू meɦraːruː); one word for woman and wife
+    ar_tn: ["مرا", "mra"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""WOMAN (1) n.f.sg. (mra) pl. (nsa:)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription mra [verifier: Confirmed: 'WOMAN (1) n.f.sg. (mra) pl. (nsa:)'. URL corrected.]
+    afb: ["حرمة", "ħurma"],  // Feghali, Gulf Arabic (2008), lexicon and grammar ""marʔah n. (pl. niswaan) MSA woman (var. marah, hurmah)"; grammar example "//haadi -lhurmah tuwiilah// This woman is tall"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source transcription ḥurmah; final -ah written -a
+    zh_wh: ["女人", "y˦˨ nən˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/女人 (Wuhan: 女的, 女人 ...); readings Module:zh/data/dial-pron and MCPDict 武漢話 (《武汉方言研究》) "dial-syn ["Wuhan"] = { "女的", "女人", "女將", ... }; dial-pron Wuhan 女 y42, 人 nən213 (MCPDict 女 y 白 / ny 文)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/女人; IPA: Wuhan tones 上42, 陽平213 as in row (牛奶 niou˨˩˧ nai˦˨)
+    zh_zz: ["女的", "ny˥˧ ti"],  // Wiktionary Module:dialect synonyms/zh/女人 (Zhengzhou: 娘兒們, 女的); reading Module:zh/data/dial-pron "dial-syn ["Zhengzhou"] = { "娘兒們", "女的" }; dial-pron Zhengzhou 女 ny53" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/女人; IPA: Row writes Zhengzhou 上 as ˥˧ (奶 nai˥˧) and neutral suffix untoned (闺女 kuei˨˦ ny); same pattern as zh_tj 女的 ny˩˧ ti
   }
 };

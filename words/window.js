@@ -851,6 +851,11 @@ WORDS.window = {
     zh_hf: "chuang",
     zh_xa: "chuang",
     zh_jh: "chuang",
+    zh_db: "chuang",
+    zh_tj: "chuang",
+    zh_zz: "chuang",
+    zh_cq: "chuang",
+    zh_lz: "chuang",
   },
   routes: {
     wind: {"color":"#0891b2","emoji":"🌬️","en":"built on the wind (window, vindue, ventana)","ja":"風からできた語（window, vindue, ventana）","ko":"바람에서 나온 말 (window, vindue, ventana)","zh":"由“风”构成（window, vindue, ventana）","yue":"由「風」構成（window, vindue, ventana）","vi":"tạo từ chữ gió (window, vindue, ventana)","th":"สร้างจากคำว่าลม (window, vindue, ventana)","id":"dibentuk dari kata angin (window, vindue, ventana)","hi":"हवा के शब्द से बना (window, vindue, ventana)","de":"vom Wind gebildet (window, vindue, ventana)","fr":"construit sur le vent (window, vindue, ventana)","it":"costruito sul vento (window, vindue, ventana)","es":"formado sobre el viento (window, vindue, ventana)","pt":"formado sobre o vento (window, vindue, ventana)","ru":"построено на слове для ветра (window, vindue, ventana)","uk":"побудоване на слові для вітру (window, vindue, ventana)","ar":"مبني على الريح (window, vindue, ventana)","he":"בנוי על הרוח (window, vindue, ventana)","sw":"limejengwa juu ya upepo (window, vindue, ventana)"},
@@ -1652,5 +1657,10 @@ WORDS.window = {
     zh_hf: ["窗子", "tʂʰuɑ̃˨˩˨ tə"],  // lexibank beidasinitic Hefei 252_window "Hefei,252_window,tʂʰuɑ̃²¹²tsə⁰,窗 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beida tʂʰuɑ̃²¹² is yinping, which the row writes ˨˩˨ (山 ʂɐ̃˨˩˨). Neutral 子 is tə as elsewhere in the row
     zh_xa: ["窗户", "pfʰaŋ˨˩ xu"],  // lexibank beidasinitic Xi'an 252_window "XiAn,252_window,pfʰɑŋ²¹xu⁰,窗 戶" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Yinping ˨˩ as the row writes it (山 sã˨˩). The row writes this rhyme as aŋ (房子 faŋ˨˦). Neutral 户 is untoned
     zh_jh: ["窗子", "tsʰuaŋ˧˩ tsɿ"],  // lexibank beidasinitic Yangzhou-252_window-1 tsʰuɑŋ³¹tsɛ⁰ 窗子 "Yangzhou 252_window 窗子 tsʰuɑŋ³¹tsɛ⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked [verifier: Word confirmed at Yangzhou. The row writes the suffix 子 as tsɿ everywhere (房子, 镜子, 金子) and writes -aŋ, not -ɑŋ (房 faŋ, 洋 iaŋ). Yangzhou tsɛ would be the only su]
+    zh_db: ["窗户", "tʂʰuaŋ˦ xu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Harbin) + MCPDict 哈尔滨.tsv; lexibank beidasinitic Shenyang 252_window "["Harbin"] = { "窗戶" }; MCPDict 哈尔滨: uaŋ tʂʰ[1]窗疮 … x[5]户护沪; beidasinitic Shenyang 252_window tsʰuaŋ³³su⁰ 窗 戶" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Harbin readings: 窗 tʂʰuaŋ yinping (row ˦, as 飞 feɪ̯˦), 户 xu qusheng (row ˥˧, as 大象 ta˥˧). Citation tones kept for 户 (no Harbin source for a neutral tone).
+    zh_tj: ["窗户", "tsʰuɑŋ˨˩ xu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Tianjin) + MCPDict 天津话音档.tsv "["Tianjin"] = { "窗戶" }; MCPDict 天津: uɑŋ tsʰ [1]疮窗; u x [5]互户护沪" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Tianjin: 窗 tsʰuɑŋ yinping = row ˨˩ (金 tɕin˨˩); 户 xu qusheng = row ˥˧ (大 tɑ˥˧). Citation tones.
+    zh_zz: ["窗户", "tʂʰuaŋ˨˦ xu˧˩˨"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "["Zhengzhou"] = { "窗戶", "窗" }; MCPDict 郑州: tʂʰ uaŋ 1 瘡窗; x u 5 戽戶滬互護" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Zhengzhou: 窗 tone 1 = row ˨˦ (狮 ʂʅ˨˦); 戶 tone 5 = row ˧˩˨ (大 ta˧˩˨). Citation tones.
+    zh_cq: ["窗子", "tsʰaŋ˥ tsɿ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Chongqing) + MCPDict 重庆方言字表.tsv "["Chongqing"] = { "窗子" }; MCPDict 重庆: 窗 ʦʰɑŋ1; 子 ʦɿ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: Tone 1 = row ˥ (妈 ma˥), tone 3 = row ˦˨ (金子 tsɿ˦˨, full tone on 子 as the row writes it). Row writes this final aŋ (房子 faŋ).
+    zh_lz: ["窗子", "pfʰɑ̃˧˩ tsɨ"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Lanzhou) + MCPDict 蘭州.tsv (高葆泰《蘭州方言音系》) "["Lanzhou"] = { "窗子" }; MCPDict 蘭州: pfʰ ɑ̃ 陰平 瘡 窗" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: 陰平 = row ˧˩ (狮 ʂʅ˧˩); suffix 子 written tsɨ toneless as in the row's 狮子/金子/肚子.
   },
 };

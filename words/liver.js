@@ -676,6 +676,7 @@ WORDS.liver = {
     zh_db: "gan",
     wuu_wz: "gan",
     mag: "plain",
+    ko_kp: "gan",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1326,5 +1327,6 @@ WORDS.liver = {
     zh_db: ["肝", "kan˦"],  // lexibank liusinitic Harbin 38_liver "Haerbin,38_liver,kan⁴⁴" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Yinping 44 is written ˦ in the row (山 ʂan˦; Liu has Harbin 山 ʂan⁴⁴)
     wuu_wz: ["肝", "ky˧˧"],  // lexibank liusinitic Wenzhou 38_liver; beidasinitic Wenzhou 202_porkliver 猪肝 "Wenzhou,38_liver,ky⁴⁴; beida Wenzhou,202_porkliver,tsei⁴⁴ky⁴⁴,豬 肝" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Liu writes yinping 44 (山 sa⁴⁴) and the row writes it ˧˧ (山 sa˧˧)
     mag: ["करेजा", "kəreːdʒaː"],  // en.wiktionary Magahi 𑂍𑂩𑂵𑂔𑂰 (Kaithi), via kaikki.org Magahi extract "𑂍𑂩𑂵𑂔𑂰 (karejā): liver, heart. From Sanskrit कालेय (kāleya)" https://en.wiktionary.org/wiki/𑂍𑂩𑂵𑂔𑂰; IPA: Wiktionary romanization karejā; e = eː, j = dʒ, ā = aː as row
+    ko_kp: ["간", "kan"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | liver (n.) | kan ; SouthernPyongan | liver (n.) | kan" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: Hangul reading
   }
 };

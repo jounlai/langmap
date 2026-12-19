@@ -711,6 +711,7 @@ WORDS.road = {
     zh_yuan: "lu",
     acw: "tariq",
     ar_jo: "tariq",
+    ar_tn: "tariq",
   },
   family2: {
     it_dan: "camminus",
@@ -1409,5 +1410,6 @@ WORDS.road = {
     zh_yuan: ["路", "lu"],  // MCPDict 汉字音典, 中原音韻 table "路 lu4/lu4/lwɨ4/lu4/lu4" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2, lu4, written without the tone number as elsewhere in the row.
     acw: ["طريق", "tˤariːɡ"],  // en.wiktionary 'طريق' (Hijazi Arabic) "Hijazi Arabic طريق /tˤa.riːɡ/ (ṭarīg): road; way, path, track" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary IPA, syllable dot dropped
     ar_jo: ["طريق", "tˤaˈriːʔ"],  // en.wiktionary 'طريق' (South Levantine Arabic, the variety this row already cites for Jordan) "South Levantine Arabic طريق ṭarīʔ [tˤɑˈriːʔ]: way, road, track, route" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary ajp-IPA; row uses a for ɑ and marks stress (ˈħaʒar)
+    ar_tn: ["طريق", "tˤriːq"],  // Derja Ninja, search 'road' "road — طْريقْ triy9. The road to success is very long." https://derja.ninja/search?search=road&script=english; IPA: Vocalised طْريقْ / triy9 (9=q)
   }
 };

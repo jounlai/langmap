@@ -597,6 +597,11 @@ WORDS.knee = {
     pal: "janu",
     azb: "tir",
     syl: "plain",
+    ar_tn: "birk",
+    ar_gulf: "birk",
+    afb: "birk",
+    ar_iq: "birk",
+    zh_jh: "xi",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1159,5 +1164,10 @@ WORDS.knee = {
     pal: ["𐭦𐭠𐭭𐭥𐭪", "zaːnuːɡ"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR); IE-CoR notes ZP 'zʾnwk' beside šnwk "zānūg [zʾnwk' | P zʾnwg, N zānū] knee. English index: knee (u)šnūg, zānūg." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription zānūg
     azb: ["دیز", "diz"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "diz — knee; IPA [diz]; audio Tabriz" https://en.wiktionary.org/wiki/diz; IPA: Wiktionary IPA
     syl: ["আটু", "aʈu"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠀꠑꠥ aṭú /aʈú/ — knee" https://en.wiktionary.org/wiki/ꠀꠑꠥ; IPA: Wiktionary IPA, tone accent dropped
+    ar_tn: ["ركبة", "rukba"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""KNEE (2) n.f. (rukba) pl. (rkaayib) ex: My knee is hurting. (rukbti: tuujaʕ fiyya:)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription rukba [verifier: Confirmed: 'KNEE (2) n.f. (rukba) pl. (rkaayib) ex: My knee is hurting (rukbti: tu:ja3 fiyya:)'. URL corrected (the draft pointed to Harrell's Moroccan dictiona]
+    ar_gulf: ["ركبة", "rukba"],  // Feghali, Gulf Arabic (2008), lexicon ""rukbah knee"; lexicon: "rukbeh f.n. (pl. rukab) knee"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription rukbah/rukbeh; final -ah written -a as in row (ˈbeːdˤa)
+    afb: ["ركبة", "rukba"],  // Feghali, Gulf Arabic (2008), lexicon (covers Qatar) ""rukbeh f.n. (pl. rukab) knee"; "rukbah knee"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription rukbah
+    ar_iq: ["ركبة", "rukba"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown), body-parts vocabulary ""knee rukba" (list: hand iid, knee rukba, leg rijil, lip shiffa)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription rukba
+    zh_jh: ["磕膝头", "kʰɔʔ˥˥ tsʰiʔ˥˥ tʰəu˩˧"],  // Wiktionary Module:dialect synonyms/zh/膝蓋 (Nanjing: 磕膝頭); readings MCPDict 南京話 "dial-syn 'knee' ["Nanjing"] = { "磕膝頭", "磕膝頭兒", "胳蓋兒" }; MCPDict 南京: 磕 kʰɔʔ5, 膝 tsʰiʔ5, 頭 tʰəu13" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/膝蓋; IPA: Row writes Nanjing entering tone as ʔ˥˥ (骨头 kuʔ˥˥ tʰəu˩˧)
   }
 };

@@ -514,6 +514,11 @@ WORDS.worm = {
     zh_xa: "plain",
     rn: "plain",
     ar_jo: "dud",
+    ar_ma: "dud",
+    so: "plain",
+    ln: "plain",
+    zh_tj: "plain",
+    zh_jh: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -998,5 +1003,10 @@ WORDS.worm = {
     zh_xa: ["虫", "pfʰəŋ˨˦"],  // lexibank liusinitic (Liu et al. 2007), Xi'an, concept 'worm' "XiAn | worm | pfʰəŋ²⁴ | 蟲 (Liu2007)" https://github.com/lexibank/liusinitic; IPA: Source IPA, tone 24 written as tone letters
     rn: ["umusiba", "umusiba"],  // matana.de Kirundi–English dictionary "earthworm ▶ umusiba; umu siba (imi-) class 2 ▶ earthworm" https://www.matana.de/index1.php?deep&q=earthworm; IPA: Dictionary gives no long vowel; plain Kirundi letters read as written
     ar_jo: ["دود", "duːd"],  // en.wiktionary 'دود' (South Levantine Arabic), via kaikki.org extract "South Levantine Arabic دود /duːd/: worms" https://en.wiktionary.org/wiki/دود; IPA: Wiktionary IPA
+    ar_ma: ["دودة", "duːda"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (Georgetown), archive.org full text "English–Moroccan: "worm - duda pl. -t coll. dud"; Moroccan–English: "duda 1. n.u. of dud"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell transcription duda; full vowel u written long as in the row (biːdˤa)
+    so: ["dixiri", "diħiri"],  // Zorc & Osman, Somali-English Dictionary, second revised and expanded edition (Dunwoody) ""dixiri (-ga) n2a-m worm Alt: diri"" https://archive.org/details/somali-english-dictionary-revised; IPA: Somali orthography rule as in row: x = ħ
+    ln: ["motsiopi", "motsiopi"],  // Lingala Dictionary & Phrasebook: Lingala-English/English-Lingala (Hippocrene) "Lingala–English: "motsiopi worm"; English–Lingala: "worm motsiopi"" https://archive.org/details/lingen; IPA: Row writes untoned forms with IPA = surface (mputulu, mokuwa); source gives no tone marks
+    zh_tj: ["地蚕", "ti˥˧ tsʰan˦˥"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (word); readings from Module:zh/data/dial-pron (Phonetic Database of Modern Chinese Dialects) and MCPDict 天津話 (《天津话音档》) "dial-syn 'earthworm': ["Tianjin"] = { "地蠶" }; dial-pron Tianjin 地 ti53, 蠶 tsʰan45" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: Per-syllable Tianjin readings in the row's tone-letter style (面包 mian˥˧ pɑu˨˩)
+    zh_jh: ["曲蟮", "tɕʰi˨˩˨ tʂã˧˩"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (Nanjing: 曲蟮); readings MCPDict 南京話 (《江苏省志·方言志》《南京方言志》) "dial-syn ["Nanjing"] = { "曲蟮" }; MCPDict 南京: 曲 tɕʰi (上 212) note "曲蟺"; 蟮 tʂã (陰平 31) note "曲蟮"" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: Readings the source gives specifically for this compound; Nanjing tones 上212, 陰平31 as in row (奶 lɛ˨˩˨, 蟑螂 tʂã˧˩)
   }
 };

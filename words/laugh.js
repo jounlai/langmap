@@ -639,6 +639,7 @@ WORDS.laugh = {
     yue_gz: "xiao",
     azb: "kul",
     za: "plain",
+    rn: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1241,5 +1242,6 @@ WORDS.laugh = {
     yue_gz: ["笑", "ɬiw˧˧"],  // MCPDict 化州上江話 (《粤西湛茂地区粤语语音研究》) "笑 粤西片 化州新安 ɬ iɛu 33 去声" https://github.com/osfans/MCPDict; IPA: Source IPA; 33 written ˧˧ as the row's 四 ɬɛj˧˧ [verifier: The row follows MCPDict 化州上江話: 四 ɬɛj3 = row ɬɛj˧˧, 人 ȵɐn, 爱 u̯ɔj. That table has 嘯峭笑 ɬiw3 (陰去 33), so this is ɬiw˧˧, not ɬiɛu from a different 化州新安 table.]
     azb: ["گولمک", "ɡylˈmæk"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "gülmək — to laugh; IPA [ɟylˈmæç]" https://en.wiktionary.org/wiki/gülmək; IPA: Wiktionary IPA adjusted to row style (گؤز ɡøz, یئمک jeˈmæk)
     za: ["riu", "ɣiu˨˦"],  // en.wiktionary riu (Zhuang); laugh translations 'Zhuang: hu, riu' "riu /ɣiu˨˦/ — to smile; to laugh (cognate with Thai หัว)" https://en.wiktionary.org/wiki/riu; IPA: Wiktionary IPA
+    rn: ["gutwenga", "ɡutweŋɡa"],  // TLS (Nurse & Philippson, Tanzanian Language Survey; lexibank tls) Rundi "Rundi-94_laugh gutwenga (Nurse1975;Nurse1979;Nurse1980;TLS1999)" https://github.com/lexibank/tls; IPA: Spelling read in the row's style (g = ɡ, ng = ŋɡ, as the row's gucira cell notes).
   }
 };

@@ -597,6 +597,10 @@ WORDS.fly = {
     yo: "plain",
     wo: "plain",
     pnb: "uddiyate",
+    ny: "plain",
+    sn: "plain",
+    ts: "plain",
+    gan: "fei",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1162,5 +1166,9 @@ WORDS.fly = {
     yo: ["fò", "fò"],  // en.wiktionary fo (Yoruba), via kaikki.org "fò /fò/ — to fly" https://en.wiktionary.org/wiki/fo; IPA: Wiktionary IPA
     wo: ["naaw", "naːw"],  // fr.wiktionary naaw (wolof) "# Voler (dans l'air)." https://fr.wiktionary.org/wiki/naaw; IPA: Regular Wolof spelling (aa = aː), as in the row's naan /naːn
     pnb: ["اڈنا", "ʊɖːɳaː"],  // en.wiktionary ਉੱਡਣਾ (Punjabi), Shahmukhi اڈنا "IPA /ʊɖː(ə)ɳaː/; {{pa-verb|sha=اڈنا}} # to fly" https://en.wiktionary.org/wiki/ਉੱਡਣਾ; IPA: Wiktionary IPA without the optional (ə), in the row's infinitive style (کھانا /kʰaːɳaː, ہسنا /həsːɳaː)
+    ny: ["kuuluka", "kuuluka"],  // Chichewa-English / English-Chichewa Dictionary (Paas), online edition "-fly/ flew/ flown: 1.-uluka; the aeroplane flew over our house = ndege inauluka pamwamba pa nyumba yathu" https://translate.chichewadictionary.org/; IPA: row rule: infinitive ku- + stem written as said (kudya /kudja, kumwa /kumwa)
+    sn: ["kubhururuka", "kubʱururuka"],  // Shona Language Course: Book II (UW-Madison Digital Collections), p. 102 "Shiri dzinobhururuka, néndegewo dzinobhururuka. Birds fly, and aeroplanes also fly." https://asset.library.wisc.edu/1711.dl/GR2MXVY7LJLLP8R/E/file-fd846.pdf; IPA: row rule: ku- infinitive (kudya, kuona); bh = bʱ (bhiza /bʱiza)
+    ts: ["ku haha", "ku haha"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022), ICU Working Papers in Linguistics 13 "TSOV-0988 haha Verb L 2 to fly" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: verbs as 'ku X' (ku dya /ku dʲa), plain orthography
+    gan: ["飞", "fɨi˦˨"],  // zh.wiktionary 飛 (贛語 南昌話 pronunciation) "贛語 南昌話 維基詞典: fi1 ; 國際音標: /fɨi⁴²/" https://zh.wiktionary.org/wiki/飛; IPA: source IPA, same as the row's own reading of 飞 in airplane (fɨi˦˨)
   }
 };

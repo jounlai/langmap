@@ -609,6 +609,10 @@ WORDS.skin = {
     ar_jo: "gild",
     azb: "teri",
     mag: "carma",
+    ar_tn: "gild",
+    ar_gulf: "gild",
+    afb: "gild",
+    so: "plain",
   },
   family2: {
     tr: "teri",
@@ -1186,5 +1190,9 @@ WORDS.skin = {
     ar_jo: ["جلد", "ʒild"],  // en.wiktionary جلد, South Levantine Arabic "جلد jild /ʒild/ [ʒɪld] — skin" https://en.wiktionary.org/wiki/جلد; IPA: Wiktionary IPA
     azb: ["دری", "dæˈri"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "dəri — skin; leather; IPA [dæˈɾi]; audio Tabriz" https://en.wiktionary.org/wiki/dəri; IPA: Wiktionary IPA, ɾ written r as in the row (قارین ɡɑˈrɯn)
     mag: ["चाम", "tʃaːm"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari "𑂒𑂰𑂧 cām — leather; skin (from Sanskrit carman)" https://en.wiktionary.org/wiki/𑂒𑂰𑂧; IPA: romanization cām
+    ar_tn: ["جلدة", "ʒilda"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""SKIN (4) ... 2 n.f.sg. (jilda)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription jilda; Tunisian ج = ʒ as in row [verifier: Confirmed: 'SKIN (4) 1 n.m.sg. (jild) (of animals) 2 n.f.sg. (jilda) (of persons)'. jilda is the human-skin sense. URL corrected.]
+    ar_gulf: ["جلد", "dʒild"],  // Feghali, Gulf Arabic (2008), lexicon ""jild جلد n. (pl. j(u)luud) skin; leather (var. yild)"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jild; j = dʒ as in row
+    afb: ["جلد", "dʒild"],  // Feghali, Gulf Arabic (2008), lexicon ""jild جلد n. (pl. j(u)luud) skin; leather (var. yild)"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jild; j = dʒ as in row
+    so: ["harag", "haraɡ"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""harag (-ga Pl: hargo) n3-m skin, hide Ex: kabo harag ah 'leather shoes'; Syn: jaan, maqaar, saan, sar"" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography
   }
 };

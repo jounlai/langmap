@@ -546,6 +546,8 @@ WORDS.bite = {
     bar: "bitan",
     wo: "plain",
     bho: "plain",
+    ts: "plain",
+    ko_kp: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1049,5 +1051,7 @@ WORDS.bite = {
     bar: ["beissn", "ˈb̥ai̯sːn̩"],  // en.wiktionary beissn (Bavarian), via kaikki.org "beissn /ˈb̥ai̯sːn̩/ — to bite" https://en.wiktionary.org/wiki/beissn; IPA: Wiktionary IPA; infinitive like the row's essn
     wo: ["matt", "matː"],  // fr.wiktionary matt (wolof) "'''matt''' # Mordre." https://fr.wiktionary.org/wiki/matt; IPA: Regular Wolof spelling: a doubled consonant is long, as in the row (lekk /lɛkː, dégg /deɡː)
     bho: ["काटल", "kaːʈəl"],  // en.wiktionary काटल (Bhojpuri) "{{bho-verb}} # to slice, chop # to bite; IPA /kaːʈəl/" https://en.wiktionary.org/wiki/काटल; IPA: Wiktionary IPA (bho-IPA); -ल infinitive like the row's मरल /mərəl
+    ts: ["ku luma", "ku luma"],  // Cuenod 1962 via ICULD-0022 "luma | Verb | H | 2 | to bite, taste of first fruits" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: 'ku X' verb form; plain letters
+    ko_kp: ["깨물다", "k͈ɛmulda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | bite (v.) | kkaymwulta ; SouthernPyongan | bite (v.) | kkaymwulta" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: -다 form read from Hangul (voiced d after l, as in the row's 크다 kʰɯda pattern)
   }
 };

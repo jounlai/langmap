@@ -607,6 +607,8 @@ WORDS.say = {
     es_sgl: "dicere",
     ja_kanbun: "ip",
     ln: "plain",
+    ny: "plain",
+    ts: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1192,5 +1194,7 @@ WORDS.say = {
     es_sgl: ["dezir", "deˈdziɾ"],  // English Wiktionary, dezir (Old Spanish; ancestor of decir); the spelling dezir is used in Don Quijote I.1 (1605 princeps) "dezir (Old Spanish) Pronunciation: /deˈd͡z̪iɾ/ — Verb: to say. [Quijote I.1: 'Quieren dezir que tenía el sobrenombre de Quixada o Quesada']" https://en.wiktionary.org/wiki/dezir; IPA: Wiktionary states /deˈd͡ziɾ/. The row writes ⟨z⟩ as /dz/ and ⟨c⟩ as /ts/ (ceniza tseˈnidza, cielo ˈtsjelo) and keeps period spellings (beuer).
     ja_kanbun: ["言ふ", "iɯ"],  // 精選版 日本国語大辞典 (via kotobank), いう【言・謂】 "い・う いふ【言・謂】① 言葉として表現する。述べる。しゃべる。" https://kotobank.jp/word/%E8%A8%80%E3%81%86; IPA: Historical spelling いふ, read in modern kundoku pronunciation. The row reads ふ as ɯ (洗ふ aɾaɯ, 食らふ kɯɾaɯ), so: iɯ.
     ln: ["koloba", "koloba"],  // English Wiktionary, Lingala entry 'loba' (kaikki Lingala dump) + 'say' translation table (Lingala: loba) "-loba (infinitive koloba) — to speak; to say" https://en.wiktionary.org/wiki/loba; IPA: Row writes infinitives with ko- and IPA = spelling (kolala /kolala/); no tone marked in source, as in kolala
+    ny: ["kunena", "kunena"],  // Chichewa-English / English-Chichewa Dictionary (Paas), online edition; Freelang Chichewa "-say/ said/ said: 1.-nena; also: -speak; that is to say = kunena kuti (Freelang: say -nena)" https://translate.chichewadictionary.org/; IPA: row rule: ku- infinitive, plain orthography
+    ts: ["ku vula", "ku βula"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022) "TSOV-0488 vula Verb H 2 to say, declare" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: v = β (ku vona /ku βona)
   }
 };

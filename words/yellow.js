@@ -965,6 +965,7 @@ WORDS.yellow = {
     saq: "plain",
     dak: "plain",
     yue_gz: "huang",
+    tn: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1884,5 +1885,6 @@ WORDS.yellow = {
     saq: ["derlei", "derlei"],  // Samburu Dictionary (SIL Kenya, Webonary) "derlei dɛ́rlɛ́ɪ́ pl. derleyio ... adj. yellow" https://www.webonary.work/samburu/?s=yellow&search=Search; IPA: dictionary dɛ́rlɛ́ɪ́ simplified to the row's style (no tone/ATR marks). The row's other colours carry a na- prefix (narok); the dictionary's adjective headword is used here, without adding a prefix
     dak: ["zí", "zí"],  // en.wiktionary Dakota zí "zí (verb) 'to be yellow, to be pale' (Siouan colour stative; Lakota zí 'yellow')"; IPA: regular orthography
     yue_gz: ["黄", "ʋu̯ɔŋʷ˨˩˦"],  // MCPDict 化州 (《粤西湛茂地区粤语语音研究》) "化州 黃 ʋu̯ɔŋʷ (214)"; IPA: Source's narrow transcription, the same style as the row's 水 sʋ̩j
+    tn: ["tshetlha", "tsʰetɬʰa"],  // Setswana.co.za online dictionary "Meaning of: YELLOW ... Tshetlha ts-he-tlha Yellow, yellowish" https://setswana.co.za/dictionary/index.php; IPA: row rule: tsh = tsʰ (go tshega /χo tsʰeχa), tlh = tɬʰ (tlhapi /tɬʰapi)
   },
 };

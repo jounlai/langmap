@@ -535,6 +535,8 @@ WORDS.seed = {
     mwr: "bija",
     bho: "bija",
     pnb: "bija",
+    th_isan: "plain",
+    ko_kp: "psi",
   },
   family2: {
     fr_class: "sehmn",
@@ -1037,5 +1039,7 @@ WORDS.seed = {
     mwr: ["बीज", "biːdʒ"],  // en.wiktionary बीज (Marwari) "{{lbor|mwr|sa|बीज}}. {{mwr-noun|tr=bīj}} # seed" https://en.wiktionary.org/wiki/बीज; IPA: Read from the transliteration bīj (ī = iː, j = dʒ), final schwa dropped as in the row (रूख /ɾuːkʰ)
     bho: ["बीया", "biːjaː"],  // en.wiktionary बीया (Bhojpuri) "Inherited from Sanskrit बीज. {{bho-noun}} # seed" https://en.wiktionary.org/wiki/बीया; IPA: Row rule for Devanagari: बी = biː, या = jaː (as in मइया /məjjaː)
     pnb: ["بیج", "biːdʒ"],  // en.wiktionary ਬੀਜ (Punjabi), Shahmukhi بِیج "IPA /biːd͡ʒə̆/; {{pa-noun|m|tr=bījă|sha=بِیج}} # (botany) seed" https://en.wiktionary.org/wiki/ਬੀਜ; IPA: Wiktionary IPA, reduced ə̆ left out as in earlier pnb cells (اسمان)
+    th_isan: ["เม็ด", "met̚˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "เม็ด แปลว่า เมล็ด เมล็ดของผลไม้ทุกชนิดเรียก เม็ด … ภาษาอังกฤษ : seed (of all kinds of fruit); Typhoon: เม็ด m e t̚ ˦" https://esan108.com/dict/view/เม็ด; IPA: Typhoon dictionary IPA.
+    ko_kp: ["씨앗", "ɕ͈iat̚"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-229_seedn ssias ; SouthernPyongan-229_seedn ssias" https://github.com/lexibank/robbeetsaltaic; IPA: Yale ssias = 씨앗; IPA as the ko row's 씨앗 ɕ͈iat̚.
   }
 };

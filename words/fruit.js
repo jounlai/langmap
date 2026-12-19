@@ -562,6 +562,7 @@ WORDS.fruit = {
     rw: "plain",
     ln: "plain",
     syl: "phala",
+    ar_gulf: "fakiha",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1091,5 +1092,6 @@ WORDS.fruit = {
     rw: ["imbuto", "imbuːto"],  // en.wiktionary Appendix:Bantu Swadesh lists (Rwanda) "fruit | Rwanda | imbuto [imbûto]" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Source tonal transcription [imbûto] marks the long vowel; row marks length (amazi /amaːzi/)
     ln: ["mbuma", "mbuma"],  // en.wiktionary 'mbuma' (Lingala) + Appendix:Bantu Swadesh lists + fruit translations "Lingala mbuma, noun: grain; fruit (borrowed from Kongo mbuma); Swadesh: fruit | Lingala | mbuma" https://en.wiktionary.org/wiki/mbuma; IPA: Row writes Lingala IPA = spelling
     syl: ["ফল", "fɔl"],  // en.wiktionary Sylheti ꠚꠟ (Syloti Nagri) + fruit translations, via kaikki.org Sylheti extract "Sylheti ꠚꠟ, noun: fruit; IPA /fɔ́l/" https://en.wiktionary.org/wiki/ꠚꠟ; IPA: Wiktionary IPA; row writes no tone (পানি /pani/); Syloti Nagri ꠚꠟ = Bengali-script ফল letter for letter
+    ar_gulf: ["فاكهة", "faːkha"],  // Feghali, Gulf Arabic (2008), glossary "faakhah (19) coll.n. fruits" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali faakhah (aa = aː; final -ah = ta marbuta, written -a)
   }
 };

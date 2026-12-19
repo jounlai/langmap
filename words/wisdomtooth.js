@@ -301,6 +301,7 @@ WORDS.wisdomtooth = {
     wuu_sz: "age",
     wuu_wz: "age",
     lep: "unknown",
+    ar_tn: "wisdom",
   },
   routes: {
     wisdom: {"color":"#7c3aed","emoji":"🦉","en":"wisdom · sense","ja":"知恵・分別","ko":"지혜 · 분별","zh":"智慧 · 理智","yue":"智慧 · 理智","vi":"trí khôn · sự hiểu biết","th":"ปัญญา · ความรู้คิด","id":"kebijaksanaan · akal","hi":"बुद्धि · अक़्ल","de":"Weisheit · Verstand","fr":"sagesse · raison","it":"saggezza · giudizio","es":"sabiduría · juicio","pt":"sabedoria · siso","ru":"мудрость · разум","uk":"мудрість · розум","ar":"الحكمة · العقل","he":"חוכמה · בינה","sw":"busara · akili"},
@@ -545,5 +546,6 @@ WORDS.wisdomtooth = {
     wuu_sz: ["尽根牙", "zin˨˧˩ kən˦˦ ŋɑ˨˨˧"],  // en.wiktionary 智齒 dial-syn (Wu, Suzhou 盡根牙); MCPDict 苏州 (正心整合修改版) "Suzhou | 盡根牙 ; 苏州: 盡 z in 6 ; 根 k ən 1 ; 牙 ŋ ɑ 2" https://en.wiktionary.org/wiki/智齒; IPA: Citation tones in the row's values: 6 ˨˧˩ (大 dəu˨˧˩), 1 ˦˦ (飞 fi˦˦), 2 ˨˨˧ (头 døʏ˨˨˧)
     wuu_wz: ["尽头儿牙", "zaŋ˧˦ dɤu˧˩ ŋ̍˧˩ ŋo˧˩"],  // en.wiktionary 智齒 dial-syn (Wu, Wenzhou 盡頭兒牙); MCPDict 温州方言同音字表2.0 "Wenzhou | 盡頭兒牙 ; 温州: 盡 zaŋ 阳上 ; 頭 dɤu 阳平 ; 兒 ŋ 阳平 ; 牙 ŋo 阳平" https://en.wiktionary.org/wiki/智齒; IPA: Row values: 阳上 ˧˦ (脑 nɜ˧˦), 阳平 ˧˩ (头 dɤu˧˩, 儿 ŋ̍˧˩)
     lep: ["ᰑᰨᰜᰫᰰ", "folun"],  // French Wiktionary, entry ᰑᰨᰜᰫᰰ (lepcha) "ᰑᰨᰜᰫᰰ \fo.lun\ — Dent de sagesse." https://fr.wiktionary.org/wiki/ᰑᰨᰜᰫᰰ; IPA: source IPA (syllable dot dropped per row style)
+    ar_tn: ["زرصة العقل", "zarsˤit lʕqal"],  // Derja Ninja, search 'wisdom tooth' "Wisdom tooth — زَرْصِة العْقَلْ zarsit l39al. I took my wisdom tooth out at the dentist's." https://derja.ninja/search?search=wisdom%20tooth&script=english; IPA: Vocalised زَرْصِة العْقَلْ (ص = sˤ, 3 = ʕ, 9 = q). Literally 'molar of reason'
   },
 };

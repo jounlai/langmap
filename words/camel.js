@@ -813,6 +813,7 @@ WORDS.camel = {
     ik: "plain",
     zdj: "gamal",
     shy: "alghem",
+    ar_ma: "gamal",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1570,5 +1571,6 @@ WORDS.camel = {
     ik: ["pikukturuaq", "pikuktuʐuaq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "pikukturuaq n. camel." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule r→ʐ
     zdj: ["ngamia", "ŋɡamia"],  // French Wiktionary, entry ngamia (shingazidja) "ngamia — Chameau, chamelle." https://fr.wiktionary.org/wiki/ngamia; IPA: orthography rule ng=ŋɡ as given by the same source for ɓingu \ɓiŋɡu\; dj=dʒ etc. as in row
     shy: ["alɣem", "alɣəm"],  // French Wiktionary (kaikki fr dump), entry alɣem (chaoui) "alɣem (nom) — Dromadaire." https://fr.wiktionary.org/wiki/alɣem; IPA: row orthography rule e=ə
+    ar_ma: ["جمل", "ʒməl"],  // Harrell, A Dictionary of Moroccan Arabic, English-Moroccan "camel - žmel pl. žmal (m.), naga pl. -t, nyag (f.)" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell žmel → ʒməl, the same as sibling arq جمل /ʒməl/
   },
 };

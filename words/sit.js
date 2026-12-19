@@ -604,6 +604,8 @@ WORDS.sit = {
     acw: "plain",
     ar_jo: "qaad",
     ny: "plain",
+    ts: "plain",
+    ko_kp: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1179,5 +1181,7 @@ WORDS.sit = {
     acw: ["يجلس / يقعد", "jidʒlis / jiɡʕud"],  // English Wiktionary, Hijazi Arabic entries جلس and قعد (kaikki Hijazi dump) + 'sit' translation table (Hijazi Arabic: جلس jalas, قعد gaʕad) "جَلَس (jalas) I (non-past يِجْلِس yijlis) /d͡ʒa.las/ — to sit, to stay; قَعَد (ɡaʕad) I (non-past يِقْعُد yiɡʕud) /ɡa.ʕad/ — to sit, to stay" https://en.wiktionary.org/wiki/%D8%AC%D9%84%D8%B3; IPA: Row cites verbs in non-past (يجي jidʒi, يوقف jiwɡaf); non-past forms and romanizations given in Wiktionary headword lines
     ar_jo: ["قعد", "ˈʔaʕad"],  // English Wiktionary, South Levantine Arabic entry قعد (kaikki dump) + 'sit' translation table (South Levantine: قعد ʔaʕad) "قعد (ʔaʕad) I (present بقعد boʔʕod) /ʔa.ʕad/ [ˈʔa.ʕad], /ɡa.ʕad/ — to sit down, to sit" https://en.wiktionary.org/wiki/%D9%82%D8%B9%D8%AF; IPA: Wiktionary IPA; row uses perfect with stress mark (عرف /ˈʕirif/); Jordanian is South Levantine as in row's earlier cells
     ny: ["kukhala", "kukʰala"],  // English Wiktionary, Chichewa entry '-khala' (kaikki Chichewa dump) "-khala (infinitive kukhála) /ˈkʰa.ɽa/ — to be; … to sit" https://en.wiktionary.org/wiki/khala; IPA: Row writes infinitives with ku- and plain phonemic IPA (kugona, kuyenda /kujenda/); kh = /kʰ/
+    ts: ["ku tshama", "ku tsʰama"],  // Cuenod 1962 via ICULD-0022 "tshama | Verb | H | 2 | to sit down, stay, dwell" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: tsh = tsʰ as in the row's ntshava ntsʰaβa, tshwuka tsʰwuka
+    ko_kp: ["앉다", "ant͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | sit (v.) | anc- ; SouthernPyongan | sit (v.) | anc-" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: -다 form, tensing after the stem cluster as in the row's 죽다 tɕuk̚t͈a
   }
 };

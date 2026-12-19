@@ -592,8 +592,15 @@ WORDS.heavy = {
     ja_kg: "onpo",
     nan_ph: "zhong",
     zh_yuan: "zhong",
+    zh_wh: "zhong",
+    zh_xa: "plain",
+    zh_jh: "zhong",
+    mnp: "zhong",
+    ts: "plain",
+    ko_kp: "plain",
   },
   family2: {
+    zh_xa: "zhong",
     fr_class: "lurdus",
   },
   routes: {
@@ -1158,5 +1165,11 @@ WORDS.heavy = {
     ja_kg: ["重っか", "okːa"],  // JLect, entry おっか【重っか】, Kyushu (Kagoshima) "Kyushu (Kagoshima) おっか【重っか】 okka Pronunciation: [okka] — Ka-Adjective (Weight) Heavy … Variants: おび obi" https://www.jlect.com/entry/5258/okka/; IPA: JLect IPA [okka], with gemination written ː as in the row's other cells (kakːoː, atːomaːkɯ)
     nan_ph: ["重", "taŋ˧˧"],  // en.wiktionary 重, Pronunciation 1 (heavy), Hokkien "(Hokkien: Quanzhou, Lukang, Jinjiang, Philippines) Pe̍h-ōe-jī: tǎng … Sinological IPA (Lukang, Jinjiang, Philippines): /taŋ³³/" https://en.wiktionary.org/wiki/重; IPA: Wiktionary Sinological IPA for the Philippines /taŋ³³/, in tone letters. The same page gives Philippine 水 /tsui⁵⁵⁴/, which matches the row's 水 /tsui˥˥˦/
     zh_yuan: ["重", "tʂuŋ"],  // MCPDict 中原音韻 table, 衆小韻 (departing tone = 'heavy' reading) "衆 重 照 東鍾合 去 tʃuŋ tʂuŋ crwoŋ tʂuŋ tʂuŋ" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/中原音韻.tsv; IPA: 寧繼福 value tʂuŋ for the departing-tone reading (zhòng 'heavy'). The level-tone 重 tʂʰuŋ 'repeat' is a separate reading
+    zh_wh: ["重", "tsoŋ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/重 (Wuhan) + MCPDict 武汉.tsv "["Wuhan"] = { "重" }; MCPDict 武汉: 9934 重 ts oŋ 35 去 重量 (vs. 重 tsʰoŋ 213 陽平 重複)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E9%87%8D; IPA: MCPDict Wuhan, the 重量 (weight) reading, 去 35 written ˧˥ as in the row's 看 kʰan˧˥
+    zh_xa: ["沉 / 重", "tʂʰẽ˨˦ / pfəŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/重 (Xi'an) + MCPDict 西安.tsv "["Xi'an"] = { "沉", "重" }; MCPDict 西安: 749 tʂʰẽ 陽平24 沉, 塵, 陳; 259 pfəɣ̃ 去聲44 終, 衷, 眾 … 重" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E9%87%8D; IPA: MCPDict Xi'an; 去聲44 written ˥˥ as in the row's 树 fu˥˥, and əɣ̃ written əŋ as in the row's 风 fəŋ, 种子 pfəŋ
+    zh_jh: ["重", "tʂoŋ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/重 (Yangzhou 重, Jianghuai) + MCPDict 南京總合.tsv "["Yangzhou"] = { "重" }; MCPDict 南京: [oŋ] tʂ①中忠終…④仲中種重眾" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E9%87%8D; IPA: MCPDict Nanjing (the row's location), tone ④ written ˦˦ as in the row's 树 su˦˦, 爱 ɛ˦˦
+    mnp: ["重", "tɔŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/重 (Jian'ou) + MCPDict 建瓯话同音字表2026-9-18.tsv "["Jian'ou"] = { "重" }; MCPDict 建瓯: #ɔŋ t … [6]蕩頓盾洞鍛噸緞重遁 (vs. #œyŋ t [3]重{～复})" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E9%87%8D; IPA: MCPDict Jian'ou tone [6] = ˥˥, fixed by the row's own cells in the same table class: 鼻 pʰi˥˥ ([6]), 象 siɔŋ˥˥ ([6])
+    ts: ["ku tika", "ku tika"],  // Cuenod 1962 Tsonga-English Dictionary, active-vocabulary list ICULD-0022 (ICU Working Papers in Linguistics) "tika | Verb | LL | 2 | to be heavy, difficult" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: the row cites verbs as 'ku X' (ku dya, ku vona); tika is regular Tsonga spelling
+    ko_kp: ["무겁다", "muɡʌp̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | heavy | mwukep- ; SouthernPyongan | heavy | mwukep-" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: the row reads the Hangul dictionary -다 form (죽다 tɕuk̚t͈a, 크다 kʰɯda)
   }
 };

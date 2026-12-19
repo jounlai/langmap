@@ -708,6 +708,8 @@ WORDS.meat = {
     gan_fz: "rou",
     nan_pn: "rou",
     mag: "mems",
+    ar_tn: "lahm",
+    ar_gulf: "lahm",
   },
   family2: {
     tl: "caro",
@@ -1396,5 +1398,7 @@ WORDS.meat = {
     gan_fz: ["肉", "ȵiuʔ˥"],  // MCPDict 汉字音典, 临川音系 (罗常培 1958, Linchuan/Fuzhou) "ȵiuʔ 7 玉狱 8 肉- (凡白话音字，后标记“-”)" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/临川音系.tsv; IPA: Colloquial ȵiuʔ, tone 8 阳入. The row writes 阳入 as ˥ (日 ȵit˥, 石 saʔ˥, 白 pʰaʔ˥).
     nan_pn: ["肉", "baʔ˧"],  // MCPDict 汉字音典, 馬來西亞檳城閩南話字表 (Penang Hokkien) "*aʔ … p [7]百 … b [7]肉*{肉}" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/馬來西亞檳城閩南話字表.tsv; IPA: baʔ, tone [7] 阴入 (肉 is a semantic reading, marked *). The row writes 阴入 as ˧ (雪 seʔ˧, 海䖳 tʰeʔ˧).
     mag: ["मांस", "mãːs"],  // en.wiktionary Magahi 𑂧𑂰𑂁𑂮 (Devanagari मांस) "𑂧𑂰𑂁𑂮 (māns), Devanagari मांस: meat, flesh. From Sanskrit मांस (māṃsa)" https://en.wiktionary.org/wiki/𑂧𑂰𑂁𑂮; IPA: Wiktionary romanization māns; ā = aː as row (पानी /paːni/) [verifier: Entry confirmed (meat, flesh; Devanagari मांस), but the page gives no IPA and no manual romanization. The anusvara before s marks a nasal vowel, as in the row's]
+    ar_tn: ["لحم", "lħam"],  // Derja Ninja, search 'meat' "meat — لْحَمْ l7am. Sheep meat is delicious. لْحَمْ العَلُّوشْ بْنِينْ" https://derja.ninja/search?search=meat&script=english; IPA: Vocalised لْحَمْ / l7am
+    ar_gulf: ["لحم", "laħim"],  // Feghali, Gulf Arabic (2008), glossary and dialogue notes "laḥim (19) n. meat" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali laḥim with an epenthetic vowel; ḥ = ħ (the OCR drops the dot)
   }
 };

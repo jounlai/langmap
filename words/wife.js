@@ -1021,6 +1021,7 @@ WORDS.wife = {
     zh_jiao: "laopo",
     wuu_hz: "laopo",
     zh_xa: "other",
+    zh_zz: "other",
   },
   family2: {
     ht: "own",
@@ -2007,5 +2008,6 @@ WORDS.wife = {
     zh_jiao: ["老婆子", "lɔ˥˥ pʰə˦˨ tsɿ˥˥"],  // Wiktionary dial-syn 妻子 (Qingdao: 老婆子); readings MCPDict 青島 "Qingdao | 老婆子; MCPDict 青島 老 lɔ3(55), 婆 pʰə2(42), 子 tsɿ3(55)" https://en.wiktionary.org/wiki/妻子; IPA: MCPDict Qingdao; 子 written tsɿ˥˥ as in the row's 鼻子/奶子
     wuu_hz: ["老婆", "lɔ˥˧ boᵘ˨˩˧"],  // Wiktionary dial-syn 妻子 (Hangzhou: 老婆, 老娘, 女人 …); readings MCPDict 杭州 "Hangzhou | 老婆 , 老娘 , 女人; MCPDict 杭州 老 lɔ3(53) 老頭兒, 婆 boᵘ2(213)" https://en.wiktionary.org/wiki/妻子; IPA: MCPDict Hangzhou (the 53 reading of 老 as in 老頭兒; there is also a 13 reading for 老酒); row 雷 lei˨˩˧, 火 hoᵘ
     zh_xa: ["婆娘", "pʰo˨˦ niaŋ"],  // lexibank liusinitic XiAn-96_wife-2 pʰo²⁴ niɑŋ⁰ 婆娘 (the only unflagged form) "XiAn 96_wife 婆娘 pʰo²⁴ niɑŋ⁰ (other forms 媳婦, 屋裡人 flagged !i)"; IPA: source tone digits to Chao letters; neutral tone unmarked [verifier: Confirmed. The row writes -aŋ, not -ɑŋ (洋芋 iaŋ, 蟑螂 tʂaŋ laŋ).]
+    zh_zz: ["媳妇", "si˦˨ fu˨˦"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Zhengzhou) + en.wiktionary 媳婦 + MCPDict 郑州方言志-同音字汇.tsv "["Zhengzhou"] = { "媳婦" }; 媳婦 (Mandarin, dialectal) wife; MCPDict 郑州: s i 2 習媳席; f u 1 夫膚…婦…" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: MCPDict Zhengzhou: 媳 s- (keeps the 尖音), tone 2 = row ˦˨; 婦 tone 1 = row ˨˦. Citation tones.
   },
 };

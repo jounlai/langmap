@@ -623,6 +623,9 @@ WORDS.know = {
     ln: "plain",
     pnb: "gneh",
     mag: "gneh",
+    zh_jh: "tre",
+    mnp: "tre",
+    ts: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1223,5 +1226,8 @@ WORDS.know = {
     ln: ["koyéba", "kojéba"],  // en.wiktionary yéba (Lingala) "yéba /je˥.ba˩/ — to know" https://en.wiktionary.org/wiki/yéba; IPA: Row verbs are ko- infinitives with surface tone marks (kolía, komɛ́la); y = j
     pnb: ["جاننا", "dʒaːɳnaː"],  // en.wiktionary ਜਾਣਨਾ / جاننا (Punjabi, Shahmukhi جاݨنا) "ਜਾਣਨਾ (Shahmukhi جاننا) /d͡ʒäːɳ.näː/ — to know, to understand" https://en.wiktionary.org/wiki/جاننا; IPA: Wiktionary IPA; row writes ä as aː (کھانا kʰaːɳaː), tie bar dropped
     mag: ["जानना", "dʒaːnnaː"],  // IE-CoR Magahi KNOW "Magahi | know | jānanā | जानना" https://iecor.clld.org/; IPA: Row verbs in -ना (पीना piːnaː); ज = dʒ as row जापान
+    zh_jh: ["知道", "tʂʅ˧˩ taɔ"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Nanjing) + MCPDict 南京總合.tsv "["Nanjing"] = { "知道", "曉得" }; MCPDict 南京: [ʅ] tʂ①知蜘之; [ɔo] t …④到倒道稻" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%9F%A5%E9%81%93; IPA: Tone ① written ˧˩ as in the row's 天 tʰian˧˩; neutral second syllable toneless as in the row's 尾巴 pa; ɔ written aɔ as in the row's 岛 taɔ
+    mnp: ["得知", "tɛ˨˦ ti˥˦"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Jian'ou) + MCPDict 建瓯话同音字表2026-9-18.tsv "["Jian'ou"] = { "得知", "曉得" }; MCPDict 建瓯: #ɛ t [7]德得; #i t [1]知弟-蜘" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%9F%A5%E9%81%93; IPA: Tone [7] = ˨˦ (the row's 血 xuai˨˦ is [7]), tone [1] = ˥˦ (the row's 风 xɔŋ˥˦ is [1]). 曉得 not added: 曉 has two readings (xiau[3], kʰiau[7]) and the table does not say which one 曉得 uses
+    ts: ["ku tiva", "ku tiβa"],  // Cuenod 1962 via ICULD-0022; also ICULD-0021 (Hlungwani et al. 2021) 'Ndza swi tiva — I know' "tiva | Verb | H | 2 | to know" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: v = β as in the row's ku vona ku βona
   }
 };

@@ -652,6 +652,8 @@ WORDS.uncle = {
     ho: "unknown",
     luo: "split",
     ar_tn: "split",
+    ar_ma: "split",
+    ar_gulf: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1246,5 +1248,7 @@ WORDS.uncle = {
     ho: ["vavana", "vavana"],  // A Dictionary of Police Motu (1961) "uncle: vavana" https://archive.org/details/police-motu; IPA: phonemic orthography
     luo: ["neru", "neru"],  // Odaga, English-Dholuo Dictionary (1997) "uncle (n) owadgi wuonu, neru, wuoro matin." https://archive.org/details/eng-dho; IPA: regular Dholuo orthography; neru = mother's brother (the single-word option; father's brother is phrasal owadgi wuonu)
     ar_tn: ["عم", "ʕamm"],  // Derja Ninja Tunisian Arabic dictionary, entry uncle "paternal uncle — عَمّْ 3amm. My uncle works in Kuwait. عمّي يخدم في الكويت; uncle (mother's brother) — خَالْ 5al" https://derja.ninja/search?search=uncle&script=english; IPA: Fully vocalised source spelling عَمّْ (3amm); paternal side as in sibling ar_lev عم /ʕamm/
+    ar_ma: ["عم", "ʕəmm"],  // Harrell, A Dictionary of Moroccan Arabic, English-Moroccan "uncle - 1. (paternal) ʕemm pl. ʕmam. 2. (maternal) xal pl. xwal." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell ʕemm; paternal side as in the other Arabic rows (ar عم)
+    ar_gulf: ["عم", "ʕamm"],  // Feghali, Gulf Arabic (2008), glossary "ʕamm عم n. (pl. ʔaʕmaam) paternal uncle; father-in-law; (maternal:) xaal ... maternal uncle" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali ʕamm; paternal side as in ar عم /ʕamm/
   },
 };

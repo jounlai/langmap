@@ -623,6 +623,8 @@ WORDS.kill = {
     ja_heian: "plain",
     zh_db: "sha",
     ts: "plain",
+    ko_kp: "plain",
+    ar_sd: "qatal",
   },
   family2: {
     enm: "kill",
@@ -1225,5 +1227,7 @@ WORDS.kill = {
     ja_heian: ["殺す", "koɾosu"],  // 精選版 日本国語大辞典 (kotobank) ころ・す【殺】 "① 他人や動物などの生命を絶つ。命を取る。殺害する。[初出の実例]「大き戸より窺ひて許呂佐(コロサ)むと…」(日本書紀（720）); 「家にては不殺(ころさ)じと思て」(今昔物語集（1120頃か）三一)" https://kotobank.jp/word/殺す; IPA: Row style: u not ɯ, ɾ (死ぬ sinu, 鳥 toɾi)
     zh_db: ["杀", "ʂa˦"],  // lexibank liusinitic (Liu et al. 2007), Harbin (Haerbin), concept 'kill' "Haerbin | kill | ʂa⁴⁴ | 杀 (Liu2007)" https://github.com/lexibank/liusinitic; IPA: Source IPA; Harbin yinping 44 written ˦ as in the row (吃 ʈʂʰɨ˦, 妈 ma˦)
     ts: ["ku dlaya", "ku ɮaja"],  // lexibank grollemundbantu S53 Tsonga "s53tsonga kill -dláyá" https://github.com/lexibank/grollemundbantu; IPA: Infinitive ku as row (ku dya /ku dʲa/); Tsonga dl = ɮ, y = j
+    ko_kp: ["죽이다", "tɕuɡida"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-154_killv cwuki- ; SouthernPyongan-154_killv cwuki-" https://github.com/lexibank/robbeetsaltaic; IPA: Yale cwuki- = 죽이-, -다 citation form; IPA as the ko row's 죽이다 tɕuɡida (row style 마시다 maɕida).
+    ar_sd: ["يكتل", "jiktul"],  // en.wiktionary كتل (Sudanese Arabic), citing Hillelson, Sudan Arabic English–Arabic Vocabulary p.161 and CLIK p.268 "{{apd-verb|I|tr=katal|np=يكتل|nptr=yiktul}} # (transitive) to kill; From قَتَلَ with an irregular change of q > k" https://en.wiktionary.org/wiki/كتل; IPA: Row cites the non-past (ياكل jaːkul, يشوف jaʃuːf); transliteration yiktul to IPA jiktul.
   }
 };

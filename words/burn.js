@@ -515,6 +515,7 @@ WORDS.burn = {
     acw: "harq",
     yo: "plain",
     ff: "plain",
+    om: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -996,5 +997,6 @@ WORDS.burn = {
     acw: ["يحرق", "jiħriɡ"],  // en.wiktionary حرق, Hijazi Arabic verb; burn translations 'Hijazi Arabic: حرق ḥarag' "حَرَق ḥarag /ħa.raɡ/ 'to burn; to set fire to', non-past يِحْرِق" https://en.wiktionary.org/wiki/حرق; IPA: non-past (row cites ياكل/يضحك) read from vocalised يِحْرِق with Hijazi q = ɡ as in the entry IPA
     yo: ["jó", "dʒó"],  // en.wiktionary jo (Yoruba), etymology 2 verb "jó /d͡ʒó/ — to burn (ergative); to sting, to irritate" https://en.wiktionary.org/wiki/jo; IPA: Wiktionary IPA
     ff: ["sumde", "sumde"],  // en.wiktionary sumugol (Fula), alternative form sumde "sumugol (alt. sumde) — to burn, catch fire, be consumed (by fire)" https://en.wiktionary.org/wiki/sumugol; IPA: regular Fula orthography; -de infinitive as the row's ñaamde
+    om: ["gubuu", "ɡubuː"],  // Comprehensive Oromo-English Dictionary (COED) ""gubuu tv 1 burn, fire, or incinerate, i.e., destroy by fire, set sth on fire ... abidatu harka na gube Fire burned my hand."" https://archive.org/details/oromoo-coed; IPA: Qubee orthography; infinitive -uu as row (dhuguu /ɗuɡuː/)
   }
 };

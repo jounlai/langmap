@@ -648,6 +648,11 @@ WORDS.root = {
     om: "plain",
     yo: "plain",
     mag: "plain",
+    ar_tn: "plain",
+    zh_zz: "gen",
+    zh_lz: "gen",
+    zh_wh: "gen",
+    zh_cq: "gen",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1266,5 +1271,10 @@ WORDS.root = {
     om: ["hundee", "hundeː"],  // en.wiktionary 'hundee' (Oromo), via kaikki.org Oromo extract "Oromo hundee, noun: root; base, foundation" https://en.wiktionary.org/wiki/hundee; IPA: Oromo Qubee doubled vowel = long, as row (bishaan /biʃaːn/)
     yo: ["gbòǹgbò", "ɡbòŋ̀ɡbò"],  // en.wiktionary 'gbongbo' (Yoruba) + Appendix:Niger-Congo Swadesh lists (gbòngbò) "Yoruba gbòǹgbò, Noun: plant root (yo-IPA gbòǹgbò)" https://en.wiktionary.org/wiki/gbongbo; IPA: Wiktionary yo-IPA from the tone-marked headword; row style gb = ɡb, tones kept (gbóná /ɡbóná/)
     mag: ["जड़ी", "dʒəɽiː"],  // en.wiktionary Magahi 𑂔𑂚𑂲 (Kaithi), via kaikki.org Magahi extract "𑂔𑂚𑂲 (jaṛī): root. From Sanskrit जटा (jaṭā)" https://en.wiktionary.org/wiki/𑂔𑂚𑂲; IPA: Wiktionary romanization jaṛī; j = dʒ, ṛ = ɽ, short a = ə, ī = iː as row (बड़गो /bəɽɡoː/, नकटी /nəkʈiː/)
+    ar_tn: ["جذر", "ʒiðr"],  // Derja Ninja, search 'root' "root — جِذْرْ jithr. He pulled it out of its roots. قَلّعْهَا مِالجُذُورْ مْتَاعْهَا" https://derja.ninja/search?search=root&script=english; IPA: Vocalised جِذْرْ; ج = ʒ and ذ = ð as in the row (ثلج θəlʒ, ذهب ðhab)
+    zh_zz: ["根", "kən˨˦"],  // en.wiktionary 根 dialectal synonyms (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "Zhengzhou: 根 ; 郑州: k ən 1 跟根" https://en.wiktionary.org/wiki/根; IPA: Tone 1 = row ˨˦ (山 ʂan˨˦, 天 tʰian˨˦)
+    zh_lz: ["根", "kə̃˧˩"],  // en.wiktionary 根 dialectal synonyms (Lanzhou) + MCPDict 蘭州.tsv "Lanzhou: 根 ; 蘭州: k ə̃ 陰平 根 跟 更 粳 羹 耕 庚" https://en.wiktionary.org/wiki/根; IPA: 陰平 = row ˧˩ (山, 灰). Final ə̃ as in the row's 地震 tʂə̃ and 东 tuə̃
+    zh_wh: ["根", "kən˥˥"],  // en.wiktionary 根 dialectal synonyms (Wuhan) + MCPDict 武汉.tsv "Wuhan: 根 ; 武汉: 根 k ən 55 陰平" https://en.wiktionary.org/wiki/根; IPA: Source tone value 55, as in the row's 金 tɕin˥˥
+    zh_cq: ["根", "kən˥"],  // en.wiktionary 根 dialectal synonyms (Chongqing) + MCPDict 重庆方言字表.tsv "Chongqing: 根 ; 重庆方言字表: 根 kən1" https://en.wiktionary.org/wiki/根; IPA: Tone 1 written ˥, as the row writes 金 tɕin˥ and 妈 ma˥
   }
 };

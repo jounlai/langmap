@@ -514,6 +514,10 @@ WORDS.many = {
     ja_kyo: "plain",
     ja_hir: "plain",
     zh_yuan: "duo",
+    tn: "plain",
+    ts: "jingi",
+    wo: "plain",
+    so: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1001,5 +1005,9 @@ WORDS.many = {
     ja_kyo: ["ようけ", "joːke"],  // JLect, entry ようけ, Kansai, Chugoku (Hiroshima, Tottori, Yamaguchi) "Region(s): Kansai, Chugoku (Hiroshima, Tottori, Yamaguchi) ようけ youke — Adverb, adjective: A lot; many; a great number of. Tags: Kansai dialect" https://www.jlect.com/entry/408/youke/; IPA: Kana ようけ read regularly (よう = joː). Also en.wiktionary ようけ: '(dialectal, mainly Kansai) much, abundantly'
     ja_hir: ["ようけ", "joːke"],  // JLect, entry ようけ, region explicitly includes Chugoku (Hiroshima) "Region(s): Kansai, Chugoku (Hiroshima, Tottori, Yamaguchi) ようけ youke — A lot; many; a great number of" https://www.jlect.com/entry/408/youke/; IPA: Kana ようけ read regularly
     zh_yuan: ["多", "tuɔ"],  // MCPDict 中原音韻 table (Zhongyuan Yinyun 1324), 寧繼福 reconstruction column "多 多 端 歌戈合 陰 tuo tuɔ two twʌ tɔ" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/中原音韻.tsv; IPA: 寧繼福 value tuɔ, the same column the row uses (火 xuɔ, 水 ʂui, 熊 xiuŋ). The row writes no tones
+    tn: ["ntsi", "ntsi"],  // Setswana.co.za online dictionary "NTSI verb Fly Many; Proverb: ... o mo ntsi ..." https://setswana.co.za/dictionary/index.php; IPA: row rule: plain orthography, adjective stem as in big=golo, new=ntshwa
+    ts: ["nyingi", "ɲiŋɡi"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022), adjective list "TSOW-0003 nyingi ADJ HH 2 many (same list: ntshwa ADJ new, young; the row's new = ntshwa)" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: ny = ɲ, ng = ŋɡ; bare adjective stem as in new=ntshwa
+    wo: ["bare", "barɛ"],  // fr.wiktionary (kaikki.org frwiktionary Wolof extract) "bare | verb | Être nombreux." https://kaikki.org/frwiktionary/Wolof/index.html; IPA: row rule: Wolof stative verb as adjective (big=mag, good=baax); final e = ɛ
+    so: ["badan", "badan"],  // Freelang English-Somali online dictionary "many (4 results) many badan; have many offspring farcan ..." https://www.freelang.net/online/somali.php; IPA: row rule: plain orthography (weyn /wejn, cusub /ʕusub)
   }
 };

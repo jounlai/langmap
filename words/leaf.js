@@ -673,6 +673,10 @@ WORDS.leaf = {
     zh_yuan: "pa",
     mag: "parnam",
     syl: "patra",
+    zh_cq: "ye",
+    zh_db: "ye",
+    zh_jh: "ye",
+    ko_kp: "nip",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1318,5 +1322,9 @@ WORDS.leaf = {
     zh_yuan: ["葉", "iɛ"],  // MCPDict 中原音韻 table, 拽小韻 "拽 葉 影 車遮齊 入作去 iɛ iɛ ye jɛ jɛ" https://github.com/osfans/MCPDict/blob/master/tools/tables/data/中原音韻.tsv; IPA: 寧繼福 value iɛ (the row's column)
     mag: ["पान", "paːn"],  // English Wiktionary, Magahi entry पान (kaikki Magahi dump) "पान (pān) (Kaithi 𑂣𑂰𑂢) /paːn/ — leaf. From Sanskrit पर्ण (parṇa)." https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A8; IPA: Wiktionary IPA /paːn/; same Devanagari style as row (पानी /paːni/)
     syl: ["পাতা", "fata"],  // English Wiktionary, Sylheti entry ꠙꠣꠔꠣ (kaikki Sylheti dump), rewritten in the row's Bengali script "ꠙꠣꠔꠣ (fata) /fat̪a/ — leaf; page. Inherited from Sanskrit पत्त्र; cognate Bengali পাতা" https://en.wiktionary.org/wiki/%EA%A0%99%EA%A0%A3%EA%A0%94%EA%A0%A3; IPA: Wiktionary IPA /fat̪a/, dental diacritic dropped as row (telsuɾa); Bengali-script respelling as the row's নউখ (from ꠘꠃꠈ)
+    zh_cq: ["树叶子", "su˨˩˧ ie˨˩ tsɿ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/樹葉 (Chongqing) + MCPDict 重庆方言字表.tsv "["Chongqing"] = { "樹葉子" }; MCPDict 重庆: 樹 su5; 葉 ie2; 子 ʦɿ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%A8%B9%E8%91%89; IPA: MCPDict Chongqing tone classes mapped by the row's own cells: tone 5 = ˨˩˧ (树子 su˨˩˧), tone 2 = ˨˩ (雪 ɕye˨˩), tone 3 = ˦˨ (树子 tsɿ˦˨)
+    zh_db: ["树叶子", "ʂu˥˧ iɛ˥˧ tsɨ"],  // en.wiktionary Module:dialect synonyms/zh/樹葉 (Harbin) + MCPDict 哈尔滨.tsv "["Harbin"] = { "樹葉兒", "樹葉子" }; MCPDict 哈尔滨: [u] ʂ … [5]术述秫淑树; [iɛ] Ǿ … [5]业叶页夜" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%A8%B9%E8%91%89; IPA: MCPDict Harbin tone 5 written ˥˧ as in the row's 树 ʂu˥˧; suffix 子 toneless tsɨ as in the row's 沙子 ʂa˦ tsɨ. Non-erhua 樹葉子 recorded
+    zh_jh: ["树叶子", "su˦˦ ieʔ˥˥ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/樹葉 (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "樹葉兒", "樹葉子" }; ["Yangzhou"] = { "樹葉子" }; MCPDict 南京: 0 ⑤頁葉業" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%A8%B9%E8%91%89; IPA: Row rule: 树 su˦˦ is the row's own tree cell; 叶 entering ˥˥ as in 蝴蝶 tieʔ˥˥; suffix 子 toneless as in the row's 沙子 tsɿ
+    ko_kp: ["잎사귀", "ip̚s͈aɡɥi"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | leaf (n.) | iphsakwi ; SouthernPyongan | leaf (n.) | iphsakwi" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: Hangul reading; ㅟ written ɥi as in the row's 박쥐 pakt͈ɕɥi; s tensed after p̚
   }
 };

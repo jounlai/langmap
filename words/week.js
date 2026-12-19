@@ -839,6 +839,8 @@ WORDS.week = {
     lep: "seven",
     iu: "plain",
     ale: "sunday",
+    tn: "turn",
+    st: "turn",
   },
   family2: {
     yue: "libai",
@@ -1628,5 +1630,7 @@ WORDS.week = {
     lep: ["ᰌᰪᰰᰀ᰷ᰥᰩᰭ", "dɯnʈɔk"],  // fr.wiktionary 'ᰌᰪᰰᰀ᰷ᰥᰩᰭ' (Lepcha), ref. Plaisier 2007 (A Grammar of Lepcha) "ᰌᰪᰰᰀ᰷ᰥᰩᰭ duntrók {{pron|dɯn.ʈɔk}} — Semaine." https://fr.wiktionary.org/wiki/ᰌᰪᰰᰀ᰷ᰥᰩᰭ; IPA: IPA stated in the entry (syllable dot removed, as in the row ʔamik)
     iu: ["ᐱᓇᓱᐊᕈᓯᖅ", "pinasuaʁusiq"],  // fr.wiktionary 'pinasuarusiq' / 'ᐱᓇᓱᐊᕈᓯᖅ' (Inuktitut) "pinasuarusiq /pinasuaʁusɪq/ — Semaine. 'Airrili 20-mi pinasuarusiit tisamakasait.'" https://fr.wiktionary.org/wiki/pinasuarusiq; IPA: IPA stated in the entry; row writes plain i for ɪ and ʁ for r (isaʁuq)
     ale: ["nidilix̂", "nidiliχ"],  // fr.wiktionary 'nidilix̂' (Aleut), ref. R:aleut (Bergsland, Aleut Dictionary) "nidilix̂ — Semaine. Du russe неделя. Dialecte atkan d'Alaska." https://fr.wiktionary.org/wiki/nidilix̂; IPA: Row rule x̂ = /χ/; other letters as written. Note: Atkan dialect label
+    tn: ["beke", "beke"],  // Setswana.co.za online dictionary "Meaning of: WEEK Beke be-ke Week" https://setswana.co.za/dictionary/index.php; IPA: row rule: plain orthography as in Labobedi /labobedi
+    st: ["beke", "beke"],  // Freelang English-Sesotho online dictionary "week (4 results) Week Beke; week dibeke ..." https://www.freelang.net/online/sesotho.php; IPA: row rule: plain orthography (Labobedi /labobedi)
   },
 };

@@ -449,6 +449,8 @@ WORDS.spit = {
     cjy_lv: "tu",
     gan_fz: "tu",
     zh_yuan: "tu",
+    hsn: "tu",
+    ko_kp: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -858,5 +860,7 @@ WORDS.spit = {
     cjy_lv: ["吐", "tʰu˧˩˨"],  // MCPDict 離石 (《离石方言音系》) "離石 吐 tʰu (312)"; IPA: Single reading given
     gan_fz: ["吐", "tʰu˧˥"],  // MCPDict 臨川上頓渡 (《抚州方言研究》) "臨川上頓渡 吐 tʰu35 {〜痰}; tʰu42 {呕*吐*}"; IPA: The 吐痰 reading
     zh_yuan: ["吐", "tʰu"],  // MCPDict 中原音韻擬音 (韻典網 / 小學堂) "中原音韻 吐 tʰu3/tʰu3/tʰwɨ3/tʰu3/tʰu3 (上); also 去 tʰu4"; IPA: Second column; segmentally the same in 上 and 去, with tone dropped as in the row
+    hsn: ["吐", "tʰəu˦˩"],  // en.wiktionary Module:dialect synonyms/zh/吐 'to spit' (Changsha) + en.wiktionary 吐 Pronunciation 1 (x=tou3) + MCPDict 長沙 "["Changsha"] = { "吐" }; 吐 Pron. 1 (spit) Xiang tou3; MCPDict 長沙 tʰɵʊ 3 土吐" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/吐; IPA: 上声 41 = row ˦˩ (水 ɕyei˦˩); row writes this final əu (偷 tʰəu˧˧).
+    ko_kp: ["뱉다", "pɛt̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-237_spitv payth- ; SouthernPyongan-237_spitv payth-" https://github.com/lexibank/robbeetsaltaic; IPA: Yale payth- = 뱉-, -다 citation form; IPA as the ko row's 뱉다 pɛt̚t͈a.
   }
 };

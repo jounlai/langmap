@@ -598,6 +598,8 @@ WORDS.wing = {
     yo: "plain",
     ln: "plain",
     bar: "flugilaz",
+    sn: "plain",
+    wo: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1166,5 +1168,7 @@ WORDS.wing = {
     yo: ["apá", "akpá"],  // en.wiktionary apa (Yoruba), via kaikki.org "apá /ā.k͡pá/ — arm; wing; part, volume; direction, side" https://en.wiktionary.org/wiki/apa; IPA: Wiktionary IPA /ā.k͡pá/ in the row's style: mid tone unmarked, k͡p written kp (pa /kpa)
     ln: ["lipapu", "lipapu"],  // en.wiktionary lipapu (Lingala) "Etymology: borrowed from Bobangi lipapu. Noun: # wing" https://en.wiktionary.org/wiki/lipapu; IPA: Lingala spelling is phonemic, and the row writes IPA the same as the spelling (likoló /likoló)
     bar: ["Fligl", "ˈfliːɡ̊l̩"],  // en.wiktionary Fligl (Bavarian), via kaikki.org "Fligl /ˈfliːɡ̊l̩/, /ˈfliɐ̯ɡ̊l̩/ — wing" https://en.wiktionary.org/wiki/Fligl; IPA: Wiktionary IPA (first variant)
+    sn: ["bapiro", "bapiro"],  // Duramahwi (Shona dictionary table, sn.wikipedia): 'BAPIRO | wing | Papiro' "BAPIRO | wing | Papiro" https://sn.wikipedia.org/wiki/Duramahwi; IPA: row rule: plain b is implosive ɓ (ibwe /iˈɓwe) [verifier: Word confirmed (Duramahwi: BAPIRO 'wing'). IPA ɓ is not the row's rule: only ibwe /iˈɓwe uses it, while word-initial and medial b elsewhere are plain (baba /bab]
+    wo: ["laaf", "laːf"],  // Freelang English-Wolof online dictionary "wing (2 results) wing laaf; wing ngelaw" https://www.freelang.net/online/wolof.php; IPA: row rule: double vowel = long (naan /naːn)
   }
 };

@@ -680,6 +680,7 @@ WORDS.child = {
     ar_jo: "plain",
     skr: "plain",
     syl: "plain",
+    ar_tn: "plain",
   },
   family2: {
     krc: "bala",
@@ -1339,5 +1340,6 @@ WORDS.child = {
     ar_jo: ["ولد", "walad"],  // en.wiktionary ولد, South Levantine Arabic "ولد walad /wa.lad/ — boy, kid, child; plural ولاد ulād" https://en.wiktionary.org/wiki/ولد; IPA: Wiktionary IPA
     skr: ["ٻال", "ɓaːl"],  // en.wiktionary child translations "Saraiki: {{tt+|skr|ٻال}}" https://en.wiktionary.org/wiki/child; IPA: regular Saraiki orthography: ٻ = implosive ɓ (row writes ݙ as ɗ)
     syl: ["হরুতা", "hɔɾuta"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script; child translations 'Sylheti: ꠛꠣꠁꠌ꠆ꠌꠣ, ꠢꠥꠞꠥꠔꠣ' "ꠢꠞꠥꠔꠣ horuta /ɦɔɾut̪a/ — baby, infant; child" https://en.wiktionary.org/wiki/ꠢꠞꠥꠔꠣ; IPA: Wiktionary IPA in row style (h; plain t as মাতা mata)
+    ar_tn: ["صغير", "sˤɣiːr"],  // Derja Ninja, search 'child' (headword phrase) and 'kid' "to carry a child on one's back — هِزْ الصْغِيرْ عَلَى ضَهْرُو hiz sghiyr 3alaa dhahrouw; she pushed the child — دَزِّتْ الصْغِيرْ" https://derja.ninja/search?search=child&script=english; IPA: Vocalised صْغِيرْ / sghiyr. This is also the adjective 'small', so if the row's small is filled later, a homonym lock is needed
   }
 };

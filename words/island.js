@@ -840,6 +840,7 @@ WORDS.island = {
     cpx: "dao",
     tn: "plain",
     zh_han: "sima",
+    ar_ma: "jazira",
   },
   family2: {
     hi: "tappu",
@@ -1638,5 +1639,6 @@ WORDS.island = {
     cpx: ["岛", "tɒ˦˥˧"],  // en.Wiktionary 島, Putian dor3 (Báⁿ-uā-ci̍ dô̤), /tɒ⁴⁵³/ "Putian: dor3 (Pouseng Ping'ing); dô̤ (Báⁿ-uā-ci̍); IPA /tɒ⁴⁵³/" https://en.wiktionary.org/wiki/島; IPA: Wiktionary Putian IPA, tone letters as row (水 tsui˦˥˧) [verifier: The IPA is confirmed on the rendered page. The cpx row uses simplified characters, so the surface becomes 岛.]
     tn: ["setlhaketlhake", "setɬʰakɛtɬʰakɛ"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "island n., setlhakatlhake; setlhake. / setlhakê N.CL.7 ... same as setlhakêtlhakê, an island" https://archive.org/details/setswana-en; IPA: Matumo marks ê; tlh = /tɬʰ/ as in row (setlhare /setɬʰare/), ê = ɛ as in row (mmê /mːɛ/)
     zh_han: ["島", "tǝ̄́w"],  // StarLing database bigchina, character 島 "Character: 島 ... Western Han Chinese: tǝ̄́w; Eastern Han Chinese: tǝ̄́w ... English meaning: island" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading, same field as the row
+    ar_ma: ["جزيرة", "ʒaziːra"],  // Harrell et al., A Dictionary of Moroccan Arabic ""island - žazira pl. -t (no assimilation of art.)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell žazira (ž = ʒ), full i long per row style
   },
 };

@@ -685,6 +685,10 @@ WORDS.soap = {
     zh_db: "other",
     zh_xa: "plain",
     zh_jh: "feizao",
+    ar_ma: "sabun",
+    zh_zz: "feizao",
+    zh_lz: "feizao",
+    zh_cq: "feizao",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1376,5 +1380,9 @@ WORDS.soap = {
     zh_db: ["胰子", "i˨˦ tsɿ"],  // lexibank beidasinitic Shenyang-305_soap-1 i³⁵tsɿ⁰ 胰子 "Shenyang 305_soap 胰子 i³⁵tsɿ⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked [verifier: Word confirmed for Shenyang (NE Mandarin). The row's tone values come from Harbin, where yangping is ˨˦ (云 yn˨˦, 河 xɤ˨˦), and the earlier 小孩儿 cell re-read beida]
     zh_xa: ["洋碱", "iaŋ˨˦ tɕiæ̃˥˧"],  // lexibank beidasinitic XiAn-305_soap-1 iɑŋ²⁴tɕiæ̃⁵³ 洋堿 "XiAn 305_soap 洋堿 iɑŋ²⁴tɕiæ̃⁵³"; IPA: source tone digits to Chao letters [verifier: Confirmed. ɑ→a to match row 洋芋 iaŋ˨˦.]
     zh_jh: ["肥皂", "fəi˩˧ tsaɔ˦˦"],  // lexibank beidasinitic Yangzhou-305_soap-2 fəi³⁴tsɔ⁵⁵ 肥皂 (also 洋胰子) "Yangzhou 305_soap 肥皂 fəi³⁴tsɔ⁵⁵ (also 洋胰子)"; IPA: source tone digits to Chao letters [verifier: Word confirmed at Yangzhou. The row's reading point is Nanjing, and Yangzhou words are re-read in Nanjing tone values (row 面包 comment). So yangping is ˩˧, qushe]
+    ar_ma: ["صابون", "sˤaːˈbuːn"],  // Harrell, A Dictionary of Moroccan Arabic (both parts) "soap - ṣabuna pl. -t coll. ṣabun. / ṣabun n.u. -a soap" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell ṣabun, collective form; emphatic ṣ = sˤ as in the row's صغير /sˤɣiːr/
+    zh_zz: ["肥皂", "fi˦˨ tsau˧˩˨"],  // en.wiktionary 肥皂 dialectal synonyms (Zhengzhou: 肥皂, 胰子, 洋鹼) + MCPDict 郑州方言志-同音字汇.tsv "Zhengzhou 肥皂 , 胰子 , 洋鹼 ; 郑州: f i 2 肥; ts au 5 蚤躁灶皂造" https://en.wiktionary.org/wiki/肥皂; IPA: Tone 2 = ˦˨; tone 5 = row ˧˩˨ (大 ta˧˩˨). Zhengzhou 肥 is fi in the source
+    zh_lz: ["肥皂", "fei˥˧ tsɔ˩˧"],  // en.wiktionary 肥皂 dialectal synonyms (Lanzhou: 肥皂, 胰子) + MCPDict 蘭州.tsv "Lanzhou 肥皂 , 胰子 ; 蘭州: f ei 陽平 誰 肥; ts ɔ 去聲 竈 皂 造" https://en.wiktionary.org/wiki/肥皂; IPA: 陽平 = ˥˧; 去聲 = row ˩˧ (大 ta˩˧)
+    zh_cq: ["肥皂", "fei˨˩ tsau˨˩˧"],  // en.wiktionary 肥皂 dialectal synonyms (Chongqing: 肥皂, 洋鹼) + MCPDict 重庆方言字表.tsv "Chongqing 肥皂 , 洋鹼 ; 重庆方言字表: 肥 fei2; 皂 ʦɑu5" https://en.wiktionary.org/wiki/肥皂; IPA: Tone 2 = row ˨˩ (房 faŋ˨˩); tone 5 = row ˨˩˧ (大 ta˨˩˧); ɑu written au as in the row's 老 lau
   },
 };

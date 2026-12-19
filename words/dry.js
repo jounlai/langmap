@@ -591,6 +591,8 @@ WORDS.dry = {
     za: "plain",
     mag: "suskas",
     mai: "suskas",
+    ar_ma: "plain",
+    ar_tn: "plain",
   },
   family2: {
     it: "plain",
@@ -1150,5 +1152,7 @@ WORDS.dry = {
     za: ["hawq", "haɯ˧˥"],  // en.wiktionary hawq (Zhuang) "hawq /haɯ˧˥/ (adjective) — dry" https://en.wiktionary.org/wiki/hawq; IPA: Wiktionary IPA; row keeps Sawcuengh Latin in some cells (full rim ɣim˨˦)
     mag: ["सुखल", "sukʰəl"],  // IE-CoR Magahi DRY "Magahi | dry | sukhal | सुखल" https://iecor.clld.org/; IPA: Regular Devanagari reading (row कुहासा kuɦaːsaː)
     mai: ["सुखल", "sukʰəl"],  // IE-CoR Maithili DRY "Maithili | dry | sukhal | सुखल" https://iecor.clld.org/; IPA: Regular Devanagari reading (row सुतब sutəb)
+    ar_ma: ["يابس", "jaːbəs"],  // Harrell, A Dictionary of Moroccan Arabic, English-Moroccan "dry - 1. yabes, našef. The wash isn't dry yet. ma-zal t-tesbin ma-ši yabes." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription yabes, in the row's style (aː, ə)
+    ar_tn: ["شايح", "ʃaːjiħ"],  // Derja Ninja, search 'dry' "dry — شَايِحْ chayi7. My shirt dried after I put it in the sun." https://derja.ninja/search?search=dry&script=english; IPA: Vocalised شَايِحْ / chayi7
   }
 };

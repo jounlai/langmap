@@ -500,6 +500,8 @@ WORDS.lie = {
     th_s: "nwuun",
     hsn: "tang",
     gan: "tang",
+    ln: "plain",
+    wo: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -969,5 +971,7 @@ WORDS.lie = {
     th_s: ["นอน", "nɔːn˥"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 lie down | nɔ:n.3" https://github.com/lexibank/ids; IPA: Same syllable and tone as the row's นอน 'sleep' nɔːn˥
     hsn: ["躺", "tʰan˦˩"],  // lexibank liusinitic Changsha 134_lie; beidasinitic Changsha 575_liedown "Changsha,134_lie,tʰan⁴¹,躺; beida Changsha 575 tʰan⁴¹ 躺" https://github.com/lexibank/liusinitic; IPA: 上声 41 = ˦˩ as row 水 ɕyei˦˩; row writes this rhyme -an (糖 tan˩˧)
     gan: ["躺", "tʰɔŋ˨˩˧"],  // lexibank liusinitic Nanchang 134_lie; beidasinitic Nanchang 575_liedown "Nanchang,134_lie,tʰɔŋ²¹³,躺" https://github.com/lexibank/liusinitic; IPA: 上声 213 = ˨˩˧ as row 水 sui˨˩˧; row rhyme ɔŋ (糖 tʰɔŋ)
+    ln: ["kolála", "kolála"],  // fr.wiktionary -lála / kolála (lingala) "'''-lála''', '''kolála''' # Dormir, se coucher # Être couché, être déposé, reposer; kolála {{pron|ko˩.ˈla˥.la˩|ln}}" https://fr.wiktionary.org/wiki/-lála; IPA: Row style IPA = surface with tone accents. Same verb as the row's sleep cell kolala (source gives both senses; may need a homonym lock).
+    wo: ["tëdd", "tədː"],  // fr.wiktionary tëdd (wolof) "=== verbe (wo) === '''tëdd''' # Se coucher." https://fr.wiktionary.org/wiki/tëdd; IPA: Regular Wolof orthography as the row writes it: ë = ə, doubled consonant = long (lekk lɛkː).
   }
 };

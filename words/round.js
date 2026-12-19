@@ -460,6 +460,13 @@ WORDS.round = {
     zh_yuan: "yuan",
     zh_lz: "yuan",
     zh_zz: "yuan",
+    ar_ma: "plain",
+    ar_tn: "plain",
+    ar_gulf: "plain",
+    afb: "plain",
+    so: "plain",
+    tn: "plain",
+    mnp: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -879,5 +886,12 @@ WORDS.round = {
     zh_yuan: ["圓", "iuɛn"],  // MCPDict, 中原音韻 column (韻典網 / 小學堂 / nk2028 zhongyuan-data) "中原音韻 圓: iuɛn2 / iuɛn2 / jwen2 / jwɛn2 / ɥɛn2 (陽平)" https://github.com/osfans/MCPDict; IPA: Second reconstruction column, the one this row uses (水 ʂui, 雲 iuən, 犬 kʰiuɛn); no tones
     zh_lz: ["圆", "yɛ̃˥˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) "蘭州 圓 yɛ̃2 (陽平 53)"; IPA: 阳平=53 as row 熊 ɕyŋ˥˧
     zh_zz: ["圆", "yan˦˨"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) "鄭州 圓 yan2 (陽平 42)"; IPA: 阳平 ˦˨ as row 蓝 lan˦˨
+    ar_ma: ["مدور", "mduwwər"],  // Harrell et al., A Dictionary of Moroccan Arabic ""round - ... 2. mduwwer. They have a round table in the dining room. fendhom tabla mduwwra f-bit l-makla."" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell mduwwer; Harrell e = schwa, written ə as in the row (kħəl, rʒəl)
+    ar_tn: ["مدور", "mdawwir"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""ROUND (4) adj. m. (mdawwir) f. (mdawwra)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription mdawwir [verifier: Confirmed: 'ROUND (4) adj.m. (mdawwir) f. (mdawwra) pl. (mdawwri:n)'. URL corrected.]
+    ar_gulf: ["مدور", "mdawwar"],  // Feghali, Gulf Arabic (2008), lexicon ""mdawwarah f.adj. round, circular (var. mdawwar (m.))"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription mdawwar (masculine citation)
+    afb: ["مدور", "mdawwar"],  // Feghali, Gulf Arabic (2008), lexicon ""mdawwarah f.adj. round, circular (var. mdawwar (m.))"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription mdawwar
+    so: ["wareegsan", "wareːɡsan"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""wareegsan (wareegsanaa) adj-der round, circular"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: ee = eː; row cites adjectives bare (weyn)
+    tn: ["sedikadiki", "sedikadiki"],  // Brown, Setswana–English–Setswana Dictionary, 4th ed. ""round adj. __, as a circle, sedikadiki"" https://archive.org/details/setswana-en; IPA: Regular Setswana orthography as in row
+    mnp: ["滚囵", "kɔŋ˨˩ lɔŋ˨˩"],  // Wiktionary Module:dialect synonyms/zh/圓 (Jian'ou: 滾圇); readings Module:zh/data/dial-pron (Jian'ou) and MCPDict 建甌事 (《建瓯话音档》) "dial-syn 'round; circular' ["Jian'ou"] = { "滾圇" }; dial-pron Jian'ou 滾 kɔŋ21; MCPDict 建甌 圇 lɔŋ (上 21)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/圓; IPA: Jian'ou 上 tone 21 written ˨˩ as in row (水 sy˨˩)
   }
 };

@@ -514,6 +514,14 @@ WORDS.grease = {
     tkl: "plain",
     pal: "plain",
     qwc: "plain",
+    zh_lz: "plain",
+    zh_zz: "plain",
+    zh_wh: "plain",
+    hsn: "plain",
+    gan: "plain",
+    zh_jh: "plain",
+    th_isan: "plain",
+    rn: "makuta",
   },
   family2: {
     lt: "taukas",
@@ -1002,5 +1010,13 @@ WORDS.grease = {
     tkl: ["gako", "ŋako"],  // English Wiktionary Tokelauan entry gako (kaikki.org Tokelauan extract) "gako (noun): fat, lard; wax; grease; [ˈŋa.ko]; from Proto-Polynesian *ŋako" https://en.wiktionary.org/wiki/gako; IPA: Source IPA without stress or dots, matching the row's plain style (manava /manava/)
     pal: ["𐭯𐭩𐭧", "piːh"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "pīh [TLBA = A trb; pyh | N ~] fat, tallow. (English index: fat (n.) čarbišn, pīh; tallow pīh)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription pīh, phonetic spelling pyh; final h written 𐭧 as in row 𐭬𐭠𐭧 maːh, 𐭢𐭩𐭠𐭧 ɡijaːh
     qwc: ["wira", "wiɾa"],  // González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Spanish–Quechua part; Arte y vocabulario en la lengua general del Peru (Antonio Ricardo, 1586/1603) "Seuo, y toda gordura. Vira. / (1603) Vira. manteca, o cosa gorda. / Grossura. vira." https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial v=w; row normalised spelling and IPA (r→ɾ as in paɾa, waɾmi)
+    zh_lz: ["大油", "ta˩˧ iəu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Lanzhou) + en.wiktionary 大油 + MCPDict 蘭州.tsv "["Lanzhou"] = { "大油", "豬油", "葷油" }; 大油 (colloquial) lard; MCPDict 蘭州: Ø iəu 陽平 油 由" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: 大 = row's own ta˩˧; 油 iəu 陽平 = row ˥˧ (熊 ɕyŋ˥˧).
+    zh_zz: ["大油", "ta˧˩˨ iou˦˨"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "["Zhengzhou"] = { "大油" }; MCPDict 郑州: t a 5 大; iou 2 尤郵由油遊猶" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: 大 = row's own ta˧˩˨; 油 tone 2 = row ˦˨ (谁 ʂei˦˨).
+    zh_wh: ["猪油", "tɕy˥˥ iou˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Wuhan) + MCPDict 武漢20250729.tsv "["Wuhan"] = { "豬油" }; MCPDict 武漢: 豬 tɕ y 55 陰平; 油 ∅ iou 213 陽平" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: Source tone values = row's (金 tɕin˥˥, 头 tʰou˨˩˧); the row already writes 油 iou˨˩˧ in 巴得油.
+    hsn: ["猪油", "tɕy˧˧ iəu˩˧"],  // lexibank beidasinitic (北京大学《汉语方言词汇》) Changsha 208_porkfat + en.wiktionary Module:dialect synonyms/zh/豬油 (Changsha) "Changsha 208_porkfat tɕy³³iəu¹³ 豬 油; dial-syn ["Changsha"] = { "豬油", "葷油" }" https://github.com/lexibank/beidasinitic; IPA: Source IPA, tone digits to Chao letters; matches row's 油 iəu˩˧ in 偷油婆.
+    gan: ["猪油", "tɕy˦˨ iu˥˥"],  // lexibank beidasinitic Nanchang 208_porkfat + en.wiktionary Module:dialect synonyms/zh/豬油 (Nanchang) "Nanchang 208_porkfat tɕy⁴²iu⁵⁵ 豬 油; dial-syn ["Nanchang"] = { "豬油" }" https://github.com/lexibank/beidasinitic; IPA: Source IPA as given, tone digits to Chao letters. 油 is 55 here, not the 陽平 citation tone; the source value is kept as for the row's other beidasinitic cells.
+    zh_jh: ["荤油", "xuəŋ˧˩ iəu˩˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Nanjing, first form) + MCPDict 南京新派字表.tsv; beidasinitic Yangzhou 208_porkfat 葷油 "["Nanjing"] = { "葷油", "大油<qq:Hui>" }; MCPDict 南京 (阴平31 阳平13): xuəŋ 昏婚荤 | iəu 尤犹由油; beida Yangzhou xuəŋ³¹iɤɯ³⁴ 葷 油" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: Nanjing (the row's point) readings: 荤 阴平 ˧˩, 油 阳平 ˩˧ (row 黄 xuaŋ˩˧).
+    th_isan: ["ไข", "kʰaj˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ไข [ไข] แปลว่า -มันข้นในร่างกายคนและสัตว์เรียก ไขมัน; example ต้มเนื้อมันกะแซบยุ…แต่มีไขหลายโพด 'but too much fat'; Typhoon: ไข kʰ a j ˨˦" https://esan108.com/dict/view/ไข; IPA: Typhoon dictionary IPA. Note: ไข is also an Isan 'who' variant on the same page; the fat sense is the first gloss.
+    rn: ["amavuta", "amavuta"],  // en.wiktionary Rwanda-Rundi amavúta (covers Kirundi); TLS Rundi 922_fatofanimals -nure (stem only, not used) "Rwanda-Rundi amavúta cl.6: oil, fat; butter /amavúta/" https://en.wiktionary.org/wiki/amavuta; IPA: Same entry as the rw row's amavuta cell; tones not written per row.
   }
 };

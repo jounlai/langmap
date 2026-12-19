@@ -606,6 +606,7 @@ WORDS.lake = {
     mag: "plain",
     mai: "plain",
     ts: "plain",
+    so: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1178,5 +1179,6 @@ WORDS.lake = {
     mag: ["झील", "dʒʱiːl"],  // IE-CoR Magahi LAKE "Magahi | lake | jhīl | झील" https://iecor.clld.org/; IPA: Regular Devanagari reading
     mai: ["झील", "dʒʱiːl"],  // IE-CoR Maithili LAKE "Maithili | lake | jhīl | झील" https://iecor.clld.org/; IPA: Regular Devanagari reading
     ts: ["tiva", "tiβa"],  // en.wiktionary tiva (Tsonga) "tiva (class 5/6, pl. mativa) — lake" https://en.wiktionary.org/wiki/tiva; IPA: Row writes v as β (misava misaβa)
+    so: ["haro", "haro"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""haro (/da) n6-f lake, pond"" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography as in row
   }
 };

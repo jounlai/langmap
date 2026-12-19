@@ -614,6 +614,7 @@ WORDS.long = {
     syl: "lamba",
     mag: "lamba",
     sn: "plain",
+    wo: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1202,5 +1203,6 @@ WORDS.long = {
     syl: ["লাম্বা", "lamba"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠟꠣꠝ꠆ꠛꠣ lamba — tall; long" https://en.wiktionary.org/wiki/ꠟꠣꠝ꠆ꠛꠣ; IPA: romanization lamba
     mag: ["लमहर", "ləmɦər"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari "𑂪𑂧𑂯𑂩 lamhar — long (of objects, duration, etc); alt 𑂢𑂧𑂯𑂩 namhar" https://en.wiktionary.org/wiki/𑂪𑂧𑂯𑂩; IPA: romanization lamhar; row h = ɦ
     sn: ["refu", "refu"],  // en.wiktionary refu (Shona), kaikki extract "refu adj — long, tall" https://en.wiktionary.org/wiki/refu; IPA: regular Shona orthography; adjective stem as the row's kuru
+    wo: ["gudd", "ɡudː"],  // Freelang English-Wolof online dictionary; fr.wiktionary (via kaikki frwiktionary Wolof) "long (6 results) ... long guda; long gudd; long gudda ... | fr.wiktionary gudd: "Long."" https://www.freelang.net/online/wolof.php; IPA: row rule: double consonant = long (dégg /deɡː, lekk /lɛkː)
   }
 };

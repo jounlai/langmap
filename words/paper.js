@@ -814,6 +814,7 @@ WORDS.paper = {
     cjy_lv: "chinese",
     gan_yc: "chinese",
     gan_ja: "chinese",
+    ts: "papyrus",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1609,5 +1610,6 @@ WORDS.paper = {
     cjy_lv: ["纸", "tsɿ˧˩˨"],  // MCPDict point 離石 (Lishi, Lüliang) "離石 | 紙 tsɿ3 (3 = 312)" https://mcpdict.vear.vip/; IPA: MCPDict Lishi; row 水 su˧˩˨ matches
     gan_yc: ["纸", "tʃɿ˨˩"],  // MCPDict point 宜春 (Yichun) "宜春 | 紙 tʃɿ3 (3 = 21)" https://mcpdict.vear.vip/; IPA: MCPDict Yichun; row 水 ʃy˨˩ matches
     gan_ja: ["纸", "tsɿ˥˧"],  // MCPDict point 吉安 (Ji'an) "吉安 | 紙 tsɿ3 (3 = 53)" https://mcpdict.vear.vip/; IPA: MCPDict Ji'an; row 水 suei˥˧ matches
+    ts: ["phepha", "pʰepʰa"],  // Cuenod 1962 via ICULD-0022 "phepha | 5 | LL | 2 | (Eng.) sheet of paper; papila | 5 | LLL | 3 | paper, letter, newspaper" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: ph = pʰ (aspiration h as in tsh = tsʰ)
   },
 };

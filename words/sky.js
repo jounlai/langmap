@@ -669,6 +669,8 @@ WORDS.sky = {
     wo: "plain",
     tn: "plain",
     rw: "gudu",
+    hsn: "tian",
+    gan: "tian",
   },
   family2: {
     hi: "akasa",
@@ -1311,5 +1313,7 @@ WORDS.sky = {
     wo: ["asamaan", "asamaːn"],  // fr.wiktionary asamaan (wolof) "'''asamaan''' # Le ciel." https://fr.wiktionary.org/wiki/asamaan; IPA: Regular Wolof spelling: a doubled vowel is long, as in the row (naan /naːn)
     tn: ["legodimo", "leχodimo"],  // en.wiktionary legodimo (Tswana) "{{tn-noun|5}} # sky, heaven" https://en.wiktionary.org/wiki/legodimo; IPA: Regular Tswana spelling: g = χ, as in the row (go /χo, bosigo /bosiχo)
     rw: ["ijuru", "iʒuɾu"],  // en.wiktionary ijuru (Rwanda-Rundi), via kaikki.org "ijuru — heavens, sky; heaven" https://en.wiktionary.org/wiki/ijuru; IPA: Regular Kinyarwanda spelling: j = ʒ, r = ɾ, as in the row (ijoro /iʒoɾo)
+    hsn: ["天", "tʰiẽ˧˧"],  // en.wiktionary 天空 dialectal synonyms (Changsha: 天); reading from MCPDict 長沙, as already used in the row's 星期天 and 天河 "Changsha: 天" https://en.wiktionary.org/wiki/天空; IPA: Taken from the row's own 天 syllable (天河 tʰiẽ˧˧ xo˩˧; 星期天 … tʰiẽ˧˧)
+    gan: ["天", "tʰiɛn˦˨"],  // en.wiktionary 天空 dialectal synonyms (Nanchang: 天) "Nanchang: 天" https://en.wiktionary.org/wiki/天空; IPA: Taken from the row's own 天 syllable (天河 tʰiɛn˦˨ ho˨˦)
   }
 };

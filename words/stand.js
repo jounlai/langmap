@@ -565,6 +565,7 @@ WORDS.stand = {
     ar_gulf: "plain",
     st: "plain",
     ar_jo: "plain",
+    afb: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1087,5 +1088,6 @@ WORDS.stand = {
     ar_gulf: ["يقوم", "jiɡuːm"],  // en.wiktionary قام (Gulf Arabic) "Gulf Arabic: alter گام gām; {{IPA|afb|/ɡɑːm/|a=Kuwait}}; Verb tr=gām np=يقوم: to stand (up); syn وقف wigaf" https://en.wiktionary.org/wiki/قام; IPA: Gulf q = ɡ per the entry's IPA and alternative spelling گام; non-past yi- prefix as in the row's يمشي jimʃi
     st: ["ho ema", "ho ema"],  // English Wiktionary, Sotho entry 'ema' (kaikki Sotho dump) + 'stand' translation table (Sotho: ema) "ema verb — to stand. From Proto-Bantu *-jɪ́ma." https://en.wiktionary.org/wiki/ema; IPA: Regular orthography with infinitive ho, as row's ho tseba /ho tseba/
     ar_jo: ["وقف", "ˈwiʔif"],  // English Wiktionary, South Levantine Arabic entry وقف (kaikki dump) "وقف (wiʔif) I (present بوقف būʔaf) /wi.ʔif/ [ˈwi.ʔɪf], /wi.ɡif/ — to stand, to be standing" https://en.wiktionary.org/wiki/%D9%88%D9%82%D9%81; IPA: Wiktionary IPA in the row's perfect + stress style (ˈʕirif)
+    afb: ["وقف", "wiɡaf"],  // Feghali, Gulf Arabic (2008), lexicon (covers Qatar) ""wigaf imperf. yoogaf v. to stand; to stop"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription wigaf (g = ɡ, written ق as in row حرق ħɪrəɡ); perfect 3sg per row
   }
 };

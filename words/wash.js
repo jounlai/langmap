@@ -504,6 +504,11 @@ WORDS.wash = {
     zh_zz: "xi",
     rn: "joga",
     mag: "dhauvati",
+    tn: "plain",
+    ny: "plain",
+    ts: "plain",
+    wo: "plain",
+    rw: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -976,5 +981,10 @@ WORDS.wash = {
     zh_zz: ["洗", "si˥˧"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) "鄭州 洗 si3 (上 53)"; IPA: 上 ˥˧ as row 水果 ʂuei˥˧; Zhengzhou keeps s- (row 笑 siau)
     rn: ["kwoza", "kwoːza"],  // matana.de Kirundi–English dictionary "wash ▶ kwōza ... (clothes) kumesa ... (hands) gukaraba" https://www.matana.de/index1.php?deep&q=wash; IPA: Dictionary macron ō = long vowel; row writes length with ː (kuryana kuɾjaːna)
     mag: ["धोना", "dʱoːnaː"],  // IE-CoR Magahi WASH "Magahi | wash | dhonā | धोना" https://iecor.clld.org/; IPA: Regular Devanagari reading as the row (पीना piːnaː, घोड़ा ɡʱoːɽaː)
+    tn: ["go tlhatswa", "χo tɬʰatswa"],  // Setswana.co.za online dictionary "Meaning of: WASH ... Tlhatswa tlha-tswa Wash; TLHATSWA verb Wash" https://setswana.co.za/dictionary/index.php; IPA: row rule: verbs as 'go X' /χo X/ (go ja /χo dʒa); tlh = tɬʰ as in the row's tlhapi /tɬʰapi, tlhogo /tɬʰoχo
+    ny: ["kusamba / kutsuka", "kusamba / kutsuka"],  // Chichewa-English / English-Chichewa Dictionary (Paas), online edition "-wash: 1.-samba (-wash oneself); ... people had to wash their hands ... = ... kusamba manja ...; 3.-chapa (clothes); 4.-tsuka (things)" https://translate.chichewadictionary.org/; IPA: row rule: ku- infinitive, plain orthography; ts as in chipatso /tʃipatso. A = washing hands/body, B = washing things (clothes verb chapa excluded)
+    ts: ["ku hlantswa", "ku ɬantswa"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022) "TSOV-1187 hlantswa Verb L 2 to wash something (not own body)" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: hl = ɬ (kahle /kaɬe)
+    wo: ["raxas", "raxas"],  // Freelang English-Wolof online dictionary; fr.wiktionary (kaikki frwiktionary Wolof) "to wash raxas; to wash oneself raxasu; to wash clothes fóot (sep.) | fr.wiktionary raxas: "Laver."" https://www.freelang.net/online/wolof.php; IPA: row rule: x = x (ndox /ndɔx); bare verb stem as in lekk, naan
+    rw: ["gukaraba", "ɡukaɾaba"],  // Freelang English-Kinyarwanda online dictionary "wash (1 results) wash, have a wash karaba v. [gu-]" https://www.freelang.net/online/kinyarwanda.php; IPA: row rule: gu- infinitive (guseka /ɡuseka), r = ɾ
   }
 };

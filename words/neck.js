@@ -652,6 +652,9 @@ WORDS.neck = {
     mag: "plain",
     mai: "gardan",
     ts: "plain",
+    zh_jh: "keng",
+    th_isan: "ghoo",
+    ko_kp: "mok",
   },
   family2: {
     fax: "collum",
@@ -1283,5 +1286,8 @@ WORDS.neck = {
     mag: ["घेची", "ɡʱẽːtʃiː"],  // IE-CoR Magahi NECK ghechī घेची, phon_form ɡʰẽci "Magahi | neck | ghechī | घेची" https://iecor.clld.org/; IPA: Regular Devanagari reading (row घोड़ा ɡʱoːɽaː, चार tʃaːr) [verifier: Word confirmed, but IE-CoR's phonetic form has a nasalised vowel (ɡʰẽci) that the drafted IPA left out]
     mai: ["गर्दन", "ɡərdən"],  // IE-CoR Maithili NECK "Maithili | neck | gardan | गर्दन" https://iecor.clld.org/; IPA: Regular Devanagari reading
     ts: ["nkolo", "ŋkolo"],  // en.wiktionary nkolo (Tsonga) "nkolo (class 9/10, pl. tinkolo) — neck" https://en.wiktionary.org/wiki/nkolo; IPA: Velar nasal before k as row xinkwa ʃiŋkwa
+    zh_jh: ["颈子", "tɕiŋ˨˩˨ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/脖子 (Nanjing, first form) + MCPDict 南京新派字表.tsv "["Nanjing"] = { "頸子", "脖子" }; MCPDict 南京 上声212: tɕiŋ … 景颈警" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/脖子; IPA: 颈 上声 = row ˨˩˨ (水 suei˨˩˨); suffix 子 toneless tsɿ as the row's 金子/房子/孩子.
+    th_isan: ["คอ", "kʰɔː˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "คอ แปลว่า ส่วนแห่งร่างกายที่ต่อลำตัวเข้ากับศรีษะ เรียก คอ … ภาษาอังกฤษ : neck; Typhoon: คอ kʰ ɔː ˧˥˨" https://esan108.com/dict/view/คอ; IPA: Typhoon dictionary IPA.
+    ko_kp: ["모가지", "moɡadʑi"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-23_neckn mokaci ; SouthernPyongan-23_neckn mokaci" https://github.com/lexibank/robbeetsaltaic; IPA: Yale mokaci = 모가지; Hangul reading in the row's style (intervocalic voicing as 잠자리 tɕamdʑaɾi, 고양이 kojaŋi). The source gives 모가지, not 목.
   }
 };

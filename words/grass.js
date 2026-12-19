@@ -647,6 +647,8 @@ WORDS.grass = {
     ar_tn: "plain",
     rn: "plain",
     acw: "plain",
+    tn: "plain",
+    sn: "plain",
   },
   family2: {
     pt: "plain",
@@ -1264,5 +1266,7 @@ WORDS.grass = {
     ar_tn: ["حشيش", "ħʃiːʃ"],  // Derja Ninja (Tunisian Arabic dictionary), search 'grass' "grass — حْشِيشْ 7chiych: 'I'm going to feed some grass to the sheep'; 'The garden is full of grass' الجنينة ولات معبية بالحشيش" https://derja.ninja/search?search=grass&script=english; IPA: Vowelled spelling حْشِيشْ (sukun on the first consonant) and transliteration 7chiych: 7 = ħ, ch = ʃ, iy = iː
     rn: ["ivyatsi", "ivjaːtsi"],  // matana.de Kirundi–English dictionary + en.wiktionary grass translations (Kirundi ivyātsi) "grass ▶ ivyātsi, ubwātsi; ivy ātsi 4 ▶ grass of any kind (sing. rarely used)" https://www.matana.de/index1.php?deep&q=grass; IPA: Dictionary macron ā = long vowel; vy = vj
     acw: ["حشيش", "ħaʃiːʃ"],  // en.wiktionary 'حشيش' (Hijazi Arabic) "Hijazi Arabic حشيش /ħa.ʃiːʃ/: grass; hashish" https://en.wiktionary.org/wiki/حشيش; IPA: Wiktionary IPA, syllable dot dropped as in the row (حجر /ħadʒar/)
+    tn: ["bojang", "bodʒaŋ"],  // Setswana.co.za online dictionary "Meaning of: GRASS Bojang bo-jang Grass; BOJANG noun Grass" https://setswana.co.za/dictionary/index.php; IPA: row rule: j = dʒ (go ja /χo dʒa), final ng = ŋ (lokwalodikgang /...χaŋ)
+    sn: ["uswa", "uswa"],  // Shona Language Course: Book II (UW-Madison Digital Collections), p. 89 and drill p. ~113 "Uswa (uswá, grass) ... Uhwu hinonzi uswá, ndizvo heré? This is called grass," https://asset.library.wisc.edu/1711.dl/GR2MXVY7LJLLP8R/E/file-fd846.pdf; IPA: row rule: plain orthography, tones not marked in row
   }
 };

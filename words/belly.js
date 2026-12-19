@@ -649,6 +649,8 @@ WORDS.belly = {
     yue_gz: "du",
     zh_jh: "du",
     bal: "plain",
+    ar_tn: "batn",
+    zh_wh: "du",
   },
   family2: {
     es: "plain",
@@ -1285,5 +1287,7 @@ WORDS.belly = {
     yue_gz: ["肚", "tʰu̯ɔw˨˩˦"],  // MCPDict 化州 "MCPDict 化州: 肚 tʰu̯ɔw˨˩˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; single 肚 as in yue/yue_zs
     zh_jh: ["肚子", "tu˦˦ tsɿ"],  // lexibank liusinitic (Liu et al. 2007), liusinitic_forms.csv (Nanjing) "Nanjing 26_belly 肚子 tu⁴⁴ tsɿ⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked
     bal: ["لاپ", "laːp"],  // en.wiktionary لاپ (Baluchi); belly translations 'Baluchi: لاپ tr=láp' "لاپ láp — belly; abdomen; tummy; stomach" https://en.wiktionary.org/wiki/لاپ; IPA: romanization láp (á = long a)
+    ar_tn: ["بطن", "batˤn"],  // Derja Ninja, search 'belly' "belly, gut — بَطْنْ batn. He pulled it from nowhere: from a fish's belly." https://derja.ninja/search?search=belly&script=english; IPA: Vocalised بَطْنْ (ط = tˤ)
+    zh_wh: ["肚子", "tou˧˥ tsɿ"],  // en.wiktionary 肚子 dialectal synonyms (Wuhan) + MCPDict 武汉.tsv "Wuhan: 肚子 ; 武汉: 肚 t ou 42 上 / 肚 t ou 35 去; 子 ts ɿ 42" https://en.wiktionary.org/wiki/肚子; IPA: Belly 肚 (徒古切, voiced 上聲) is the 去 reading 35; the 上 42 reading is 'tripe'. Neutral 子 is unmarked, as in the row's 镜子 tɕin˧˥ tsɿ
   }
 };

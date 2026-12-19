@@ -767,6 +767,7 @@ WORDS.saturday = {
     bla: "plain",
     gag: "after",
     moh: "plain",
+    ar_iq: "sabbath",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1476,5 +1477,6 @@ WORDS.saturday = {
     bla: ["toʼtohtáátoyiiksistsiko", "toʔtoxtáːtojiːksistsiko"],  // en.wiktionary 'Saturday' translation table "* Blackfoot: {{t|bla|to'tohtáátoyiiksistsiko}}" https://en.wiktionary.org/wiki/Saturday; IPA: Row's Blackfoot convention: ' = ʔ (yoʼkaa /joʔkaː), h = x (aohkíí /aoxkíː), double vowel long, y = j
     gag: ["cumertesi", "dʒumerteˈsi"],  // Omniglot, Names of the days of the week, Gagauz row "Gagauz: пазертеси (Pazertesi), сали (Sali), чаршамба (Çarşamba), (Perşembä), ӂумаа (Cumaa), ӂумертеси (Cumertesi), пазар (Pazar)" https://omniglot.com/language/time/days.htm; IPA: Gagauz Latin spelling (c = /dʒ/) with final stress, the same pattern as the row's monday pazertesi /pazerteˈsi/ and friday cumaa /dʒuˈmaː/
     moh: ["Entákta", "ʌ̃dákta"],  // English Wiktionary Mohawk entry Entákta (kaikki.org Mohawk extract) "Entákta (noun): Saturday. Etymology: entie + -akta" https://en.wiktionary.org/wiki/Ent%C3%A1kta; IPA: Read by the row's orthography rules: en is /ʌ̃/, and t before a vowel is voiced to /d/ (row otsénhaʼ /odzʌ̃́haʔ/, ohné:kanos /ohnéːɡanos/); k before t stays voiceless; the accent is kept. The source has no IPA.
+    ar_iq: ["السبت", "issabit"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Days of the Week ""yoom is-sabit Saturday"; "Except for Friday (ij-jum9a) and Saturday (is-sabit), the names of the weekdays are..."" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription is-sabit; article assimilated as in row (الاثنين liθneːn)
   },
 };

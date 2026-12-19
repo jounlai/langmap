@@ -681,6 +681,7 @@ WORDS.what = {
     zh_xa: "sha",
     pnb: "kwid",
     syl: "plain",
+    hne: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1327,5 +1328,6 @@ WORDS.what = {
     zh_xa: ["啥", "sa˥˥"],  // lexibank liusinitic XiAn 116_what; beidasinitic XiAn 831_what; MCPDict 西安 "XiAn,116_what,sɑ⁴⁴,啥; MCPDict 西安 啥 sa5" https://github.com/lexibank/liusinitic; IPA: 去声 44 written ˥˥ in row (大 ta˥˥); row writes a (沙子 sa˨˩)
     pnb: ["کیہہ", "kíː"],  // en.wiktionary کیہہ (Punjabi): kī́ /kiː˥/ 'what' "کیہہ /kiː˥/ — what" https://en.wiktionary.org/wiki/کیہہ; IPA: Wiktionary IPA; the row writes no tone marks (کَون kɔːɳ) [verifier: Word confirmed, but the row does mark Punjabi high tone with an acute (مینہہ mĩ́ː, چڑھدا tʃə́ɽdaː), so /kiː˥/ is kíː, not plain kiː]
     syl: ["কিতা", "kita"],  // en.wiktionary ꠇꠤꠔꠣ (Sylheti) "ꠇꠤꠔꠣ (kita) /kit̪a/ — what?" https://en.wiktionary.org/wiki/ꠇꠤꠔꠣ; IPA: Wiktionary IPA; written in Bengali script as the row (পানি), dental mark dropped as row
+    hne: ["का", "kaː"],  // Hiralal Kavyopadhyaya, A Grammar of the Chhattisgarhi Dialect of Eastern Hindi (tr. Grierson) ""ka khat has ga babu, what are you [saying], sir"; "ka khat has o, what are you eating"" https://archive.org/details/in.ernet.dli.2015.279313; IPA: Devanagari आ = aː as in row (पानी /paːniː/)
   }
 };

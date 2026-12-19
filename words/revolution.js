@@ -353,6 +353,8 @@ WORDS.revolution = {
     ja_chu: "mandate",
     vi_nom: "mandate",
     acw: "overturn",
+    ar_ma: "rise",
+    ar_tn: "rise",
   },
   family2: {
     lez: "overturn",
@@ -658,6 +660,8 @@ WORDS.revolution = {
         zh: "shift",
         zh_tw: "shift",
         zu: "own",
+        ar_ma: "own",
+        ar_tn: "own",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -955,6 +959,8 @@ WORDS.revolution = {
         zh: "geming",
         zh_tw: "geming",
         zu: "plain",
+        ar_ma: "plain",
+        ar_tn: "plain",
       },
       family2: {
         lez: "inqilab",
@@ -1256,5 +1262,7 @@ WORDS.revolution = {
     ja_chu: ["革命", "kakumei"],  // 精選版 日本国語大辞典 (kotobank), 革命 sense ①/⑤ "「前代を改を革命と云ぞ。嘉吉元年辛酉は革命之年ぞ」(出典：史記抄（1477）三)" https://kotobank.jp/word/革命; IPA: Kan-on reading kakumei in the row's broad Middle Japanese style (midzu, ɸi)
     vi_nom: ["革命", "kac˧˥ maːŋ˧˨ʔ"],  // English Wiktionary, cách mạng (Vietnamese) "{{vi-etym-sino|革命}}, from Japanese 革命 'revolution' ... # revolution" https://en.wiktionary.org/wiki/cách_mạng; IPA: Copied from the vi row's cách mạng kac˧˥ maːŋ˧˨ʔ. vi_nom uses the same phonology (島 ɗaːw˧˩˧ is identical in both rows).
     acw: ["انقلاب", "inɡiˈlaːb"],  // en.wiktionary انقلاب (Hijazi Arabic) "Hijazi Arabic انقلاب (ingilāb) /in.ɡi.laːb/ [ɪŋ.ɡɪ.ˈlaːb] — revolution" https://en.wiktionary.org/wiki/انقلاب; IPA: Wiktionary phonemic IPA with stress, as row kiˈtaːb
+    ar_ma: ["ثورة", "təwra"],  // Harrell, A Dictionary of Moroccan Arabic (both parts) "tewra pl. -t revolution, revolt, rebellion / revolution - 1. tewra pl. -t. There was almost a revolution." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell tewra (Moroccan t for ث), e = ə
+    ar_tn: ["ثورة", "θawra"],  // Derja Ninja, search 'revolution' "revolution — ثَوْرَة thawra. The revolution happened in 2011 in Tunisia." https://derja.ninja/search?search=revolution&script=english; IPA: Vocalised ثَوْرَة; Tunisian keeps θ, as in the row's ثلج /θəlʒ/
   }
 };

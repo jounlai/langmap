@@ -681,6 +681,11 @@ WORDS.leaf = {
     kab: "plain",
     luo: "plain",
     sid: "plain",
+    egl: "folium",
+    mni: "plain",
+    aa: "plain",
+    mak: "plain",
+    mnw: "sla",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1334,5 +1339,10 @@ WORDS.leaf = {
     kab: ["ifer", "ifər"],  // Dallet, Dictionnaire français-kabyle, archive.org dallet-partie-1 "Feuille : ifer, tiferret FR 218. (OCR 'ÿfer')" https://archive.org/details/dallet-partie-1; IPA: row orthography rule (e→ə)
     luo: ["pot yien", "pot jien"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "leaf, leaves (n) pot yien, ite achiel; kalatas achiel." https://archive.org/details/eng-dho; IPA: row orthography rule (y→j); 'leaf of tree', kalatas = sheet of paper
     sid: ["darichcho", "daritʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000204 "dariʧʧo (darichcho), Noun — leaf; also darʧo (darcho) — leaf" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: dariʧʧo 'leaf' (darichcho). Source author corrected.]
+    egl: ["fójja", "ˈfoja"],  // en.wiktionary fójja (Emilian), via kaikki.org Emilian dump "fójja noun /ˈfoja/ — leaf (Bologna, feminine). From Latin folia." https://en.wiktionary.org/wiki/fójja; IPA: Wiktionary IPA /ˈfoja/
+    mni: ["ꯃꯅꯥ", "məna"],  // en.wiktionary ꯃꯅꯥ (Manipuri), via kaikki.org Manipuri dump "ꯃꯅꯥ noun [mɐna] — leaf" https://en.wiktionary.org/wiki/ꯃꯅꯥ; IPA: Wiktionary IPA [mɐna]; ɐ written ə as in the row
+    aa: ["kabat", "ˈkabat"],  // en.wiktionary kabat (Afar), via kaikki.org Afar dump "kabat noun /ˈkabat/ [ˈkʌbʌʰt] — leaf (of a tree)" https://en.wiktionary.org/wiki/kabat; IPA: Wiktionary phonemic IPA /ˈkabat/
+    mak: ["lekoʼ", "ˈlekoʔ"],  // en.wiktionary lekoʼ (Makasar): /ˈlekoʔ/ 'leaf (in general); specifically betel leaf'; usage note: Makassar Standard dialect uses it for leaf in general "raung noun /ˈrauŋ/ [ˈrã.ũŋ] — leaf. Inherited from Proto-South Sulawesi *daun, from PMP *dahun. (lekoʼ /ˈlekoʔ/ 'leaf (in general); specifically betel leaf')" https://en.wiktionary.org/wiki/raung; IPA: Wiktionary phonemic IPA /ˈrauŋ/ [verifier: Wiktionary labels raung Jeneponto/Bantaeng/Konjo/poetry, and the lekoʼ entry names lekoʼ as the Standard Makasar word for 'leaf'. The row is standard Makassares]
+    mnw: ["သၠ", "hlaʔ"],  // en.wiktionary သၠ (Mon), via kaikki.org Mon dump "သၠ noun /hlaʔ/ — leaf; palm leaf. From Proto-Mon-Khmer *slaʔ; cognate with Bahnar hla, Vietnamese lá, Khasi sla." https://en.wiktionary.org/wiki/သၠ; IPA: Wiktionary IPA /hlaʔ/
   }
 };

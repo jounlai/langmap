@@ -679,6 +679,8 @@ WORDS.hair = {
     yue_nn: "fa",
     nan_hai: "mao",
     czh: "fa",
+    mak: "plain",
+    nd: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1342,5 +1344,7 @@ WORDS.hair = {
     yue_nn: ["头发", "tʰɐu˨˩ fat˧"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Nanning: 頭髮); MCPDict 南寧 (南寧話單字音表) "["Nanning"] = { "頭髮" }; MCPDict 南寧 頭 tʰɐu4(21), 髮 fat7b(3) [頭髮]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict readings with tone table (4 = 21, 7b = 3); 头 matches row head /tʰɐu˨˩/
     nan_hai: ["头毛", "hau˧˩ mo˧˩"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Haikou: 頭毛); MCPDict 海口 "["Haikou"] = { "頭毛" }; MCPDict 海口 頭 hau31, 毛 mo31 [白]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict colloquial reading (the other 白 reading mua35 is glossed 陰毛); 头 matches row /hau˧˩/
     czh: ["头发", "tʰiu˦˦ fuːə˥"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Tunxi: 頭髮); MCPDict 屯溪 (《屯溪话音档》) "["Tunxi"] = { "頭髮" }; MCPDict 屯溪 頭 tʰiu2(44), 髮 fuːə7(5)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict readings; 头 matches row head /tʰiu˦˦/
+    mak: ["uʼ", "uʔ"],  // Wiktionary (Makasar entry, via kaikki.org) "uʼ noun: hair (filament which grows on the human head) — IPA /ˈuʔ/" https://en.wiktionary.org/wiki/uʼ; IPA: source IPA
+    nd: ["inwele", "inwele"],  // Wiktionary (Northern Ndebele entry, via kaikki.org) "inwele noun: hair" https://en.wiktionary.org/wiki/inwele; IPA: regular Ndebele spelling
   }
 };

@@ -531,6 +531,11 @@ WORDS.grease = {
     sid: "plain",
     mos: "plain",
     pcc: "plain",
+    wuu_jh: "plain",
+    hsn_hy: "plain",
+    yue_zs: "plain",
+    mni: "plain",
+    kea: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1036,5 +1041,10 @@ WORDS.grease = {
     sid: ["cooma", "tʃʼoːma"],  // Dictionaria, Sidaama dictionary "ʧʼooma | cooma | Noun | fat" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword ʧʼooma; c = tʃʼ as in the row (ceʼa tʃʼeʔa)
     mos: ["kaam", "kaːm"],  // SIL Webonary Mooré dictionary "kaam1 n :: huile | oil | beurre | butter | graisse | grease, fat" https://cloud-api.webonary.org/v1/search/entry/moore?text=grease; IPA: Row orthography rule (the row's butter bĩis-kaam bĩːskaːm)
     pcc: ["laauz", "laːu˩˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "laauz1 n :: Lard." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=lard; IPA: Row rule: aau = aːu (haaul xaːu˨˦), tone z = ˩˩. Lard (pig fat) fits the 'fat as a substance' meaning
+    wuu_jh: ["猪油", "tɕy˧˧˦ iu˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Jinhua, first form) + MCPDict 金華.tsv "["Jinhua"] = { "豬油", "脂油", "葷油" }; MCPDict 金華: 豬 tɕy1; 油 iu2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: MCPDict readings, tone 1 ˧˧˦, tone 2 ˧˩˧; same lard precedent as zh_cd/zh_wh/wuu_wz 猪油
+    hsn_hy: ["猪油", "tɕy˦˦˥ iu˩˩˨"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Hengyang) + MCPDict 衡陽.tsv "["Hengyang"] = { "豬油" }; MCPDict 衡陽: 豬 tɕy1; 油 iu2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: MCPDict readings; the row already writes 油 iu˩˩˨ in 油炸婆; tone 1 = ˦˦˥
+    yue_zs: ["豬油", "tsy˥˥ jɐu˥˩"],  // en.wiktionary Module:dialect synonyms/zh/豬油 'lard' (Zhongshan) + MCPDict 中山.tsv "["Zhongshan"] = { "豬油" }; MCPDict 中山: 豬 tsy1; 油 jɐu4" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: MCPDict readings; tone 1 = row ˥˥, tone 4 (陽平) = row ˥˩
+    mni: ["ꯃꯔꯦꯛ", "mɐɾek"],  // en.wiktionary (Kaikki dump, Manipuri) ꯃꯔꯦꯛ "ꯃꯔꯦꯛ (noun) 'fat'; IPA [mɐɾek]" https://en.wiktionary.org/wiki/ꯃꯔꯦꯛ; IPA: Wiktionary IPA; noun 'fat' as a substance
+    kea: ["bánha", "ˈbaɲɐ"],  // fr.wiktionary (Kaikki frwiktionary dump, Créole du Cap-Vert) bánha "bánha (nom) 'Graisse.'; IPA \ˈbaɲɐ\" https://fr.wiktionary.org/wiki/bánha; IPA: fr.wiktionary IPA
   }
 };

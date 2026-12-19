@@ -480,6 +480,8 @@ WORDS.hot = {
     ks: "taptas",
     kab: "plain",
     luo: "plain",
+    mak: "plain",
+    iba: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -927,5 +929,7 @@ WORDS.hot = {
     ks: ["تۆت", "tot"],  // en.wiktionary Kashmiri تۆت (kaikki.org dump) "تۆت (tot) adj /tot/ — hot, warm; passionate; inherited from Sanskrit तप्त (tapta, 'heated')" https://en.wiktionary.org/wiki/تۆت; IPA: Wiktionary IPA
     kab: ["aḥmayan", "aħmajan"],  // Dallet, Dictionnaire français-kabyle, archive.org dallet-partie-1 "Chaud : aḥmayan HM 323. (OCR 'ahmayan'; root HM, cf. être chaud: eḥmu HM 322)" https://archive.org/details/dallet-partie-1; IPA: row orthography rule (ḥ→ħ, y→j); adjective-noun form like the row's ameqqran 'big' and aɣezzfan 'long'
     luo: ["maliet", "maliet"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "hot (adj) maliet, mager, mohore haa." https://archive.org/details/eng-dho; IPA: row orthography rule (ie as in manyien /maɲien)
+    mak: ["bambang", "ˈbambaŋ"],  // en.wiktionary (Kaikki dump, Makasar) bambang "bambang (adj) 'hot; warm'; IPA /ˈbambaŋ/" https://en.wiktionary.org/wiki/bambang; IPA: Wiktionary phonemic IPA
+    iba: ["angat / panas", "aŋat / panas"],  // en.wiktionary (Kaikki dump, Iban) angat, panas "angat (adj) 'hot' IPA /aŋat/; panas (adj) 'hot' IPA /pa.nas/" https://en.wiktionary.org/wiki/angat#Iban; IPA: Wiktionary IPA for both, syllable dot dropped
   }
 };

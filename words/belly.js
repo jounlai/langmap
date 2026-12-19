@@ -659,6 +659,9 @@ WORDS.belly = {
     mos: "plain",
     lmo: "pantex",
     gsw: "bukaz",
+    mak: "plain",
+    egl: "pantex",
+    nd: "plain",
   },
   family2: {
     es: "plain",
@@ -1305,5 +1308,8 @@ WORDS.belly = {
     mos: ["pʋʋre", "pʊːre"],  // SIL Webonary Mooré dictionary "pʋʋre n :: ventre | tummy, belly | estomac, panse des animaux | stomach" https://cloud-api.webonary.org/v1/search/entry/moore?text=belly; IPA: Row rule ʋ = ʊ, double vowel = ː (yʋʋre jʊːre)
     lmo: ["pànscia", "ˈpanʃa"],  // IE-CoR, Milanese, meaning BELLY "Milanese belly | pànscia | ˈpanʃa" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
     gsw: ["Buuch", "buːx"],  // IE-CoR, German: Bernese, meaning BELLY "German: Bernese belly | Buuch | b̥uːx" https://iecor.clld.org/; IPA: IE-CoR; lenis b̥ written plain b as the row does (Rügge ˈrʏɡːə from [rʏɡ̊ːə])
+    mak: ["battang", "ˈbatːaŋ"],  // Wiktionary (Makasar entry, via kaikki.org) "battang noun: belly (abdomen) — IPA /ˈbatːaŋ/" https://en.wiktionary.org/wiki/battang; IPA: source IPA
+    egl: ["panza", "ˈpaŋθa"],  // Wiktionary (Emilian entry, via kaikki.org) "panza noun: belly — IPA /ˈpaŋθa/" https://en.wiktionary.org/wiki/panza; IPA: source IPA
+    nd: ["isisu", "isisu"],  // Wiktionary (Northern Ndebele entry, via kaikki.org) "isisu noun: stomach" https://en.wiktionary.org/wiki/isisu; IPA: regular Ndebele spelling; one word for belly and stomach
   }
 };

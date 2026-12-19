@@ -437,6 +437,9 @@ WORDS.electricity = {
     zh_zz: "lightning",
     rn: "plain",
     ee: "amber",
+    tsg: "flow",
+    ssw: "gas",
+    nbl: "gas",
   },
   family2: {
     am: "flow",
@@ -844,6 +847,9 @@ WORDS.electricity = {
         zza: "loan",
         tk: "loan",
         ee: "loan",
+        tsg: "loan",
+        ssw: "loan",
+        nbl: "loan",
       },
       family2: {
         de: "shift",
@@ -1247,6 +1253,9 @@ WORDS.electricity = {
         zza: "elektr",
         tk: "elektr",
         ee: "elektr",
+        tsg: "korent",
+        ssw: "gas",
+        nbl: "gas",
       },
       family2: {
         am: "korent",
@@ -1654,5 +1663,8 @@ WORDS.electricity = {
     zh_zz: ["电", "tian˧˩˨"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) + row's own 电脑 "鄭州 t ian 5: 店簟電殿奠佃墊"; IPA: Row writes 电脑 tian˧˩˨ nau˥˧; 去声 ˧˩˨
     rn: ["umuyagankuba", "umujaɡaŋkuba"],  // matana.de Kirundi–English dictionary "electricity ▶ umuyagankuba, umuyaga nkuba" https://www.matana.de/index1.php?deep&q=electricity; IPA: Row orthography rules: y = j, g = ɡ, velar nasal before k (umugongo umuɡoŋɡo)
     ee: ["elektrisiti", "elektrisiti"],  // Gbesela Yeye English-Ewe Dictionary (also Westermann: elektrisita) "electricity n. elektrisiti (Gbesela Yeye); Elektrizität f. elektrisita (Westermann)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as in the row. A loan from English.
+    tsg: ["kurinti", "kuɾinti"],  // en.wiktionary kurinti (Tausug), via kaikki.org Tausug dump "kurinti noun /kuɾinti/ [k̠ʊ.ɾɪn̪ˈt̪i] — electricity; electric current (Philippines). Borrowed from Spanish corriente." https://en.wiktionary.org/wiki/kurinti; IPA: Wiktionary phonemic IPA /kuɾinti/
+    ssw: ["gezi", "ɡezi"],  // en.wiktionary gezi (Swazi), via kaikki.org Swazi dump "gezi noun class 1a — 1. coal gas 2. electricity. Borrowed from English gas." https://en.wiktionary.org/wiki/gezi; IPA: regular Swazi spelling, without tones like the row (emanti /emanti)
+    nbl: ["igezi", "iɡezi"],  // en.wiktionary igezi (Southern Ndebele), via kaikki.org Southern Ndebele dump "igezi noun class 1a — 1. coal gas 2. electricity. Borrowed from English gas." https://en.wiktionary.org/wiki/igezi; IPA: regular spelling, without tones like the row (amanzi /amanzi)
   }
 };

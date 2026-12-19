@@ -637,6 +637,11 @@ WORDS.tail = {
     mos: "plain",
     pcc: "trwang",
     nap: "plain",
+    kea: "rapum",
+    mak: "plain",
+    iba: "ikur",
+    nd: "mukida",
+    grt: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1253,5 +1258,10 @@ WORDS.tail = {
     mos: ["zʋʋre", "zʊːre"],  // SIL Webonary Mooré dictionary "zʋʋre n :: queue | a tail" https://cloud-api.webonary.org/v1/search/entry/moore?text=tail; IPA: Row orthography rule
     pcc: ["riangl", "ðiaŋ˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "riangl2 n :: Tail (of an animal)." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=tail; IPA: Row rule: r = ð, ia as diangz tiaŋ˩˩, tone l = ˨˦
     nap: ["cora", "ˈkorə"],  // IE-CoR, Neapolitan, meaning TAIL "Neapolitan tail | cora | ˈkoɾə | ˈkorə" https://iecor.clld.org/; IPA: IE-CoR phonemic /ˈkorə/ (the row writes r, as in niro ˈnirə)
+    kea: ["rábu", "ˈrabu"],  // Wiktionary (Kabuverdianu entry, via kaikki.org) "rábu noun: tail" https://en.wiktionary.org/wiki/rábu; IPA: ALUPEC spelling: stress on á, word-initial r = r as in row (ribera /riˈbeɾa)
+    mak: ["kidong", "ˈkidoŋ"],  // Wiktionary (Makasar entry, via kaikki.org) "kidong noun: tail — IPA /ˈkidoŋ/" https://en.wiktionary.org/wiki/kidong; IPA: source IPA
+    iba: ["iku", "ikʊʔ"],  // en.wiktionary iku (Iban): 'tail (appendage of an animal)', IPA /i.kʊʔ/ "iku noun: tail (appendage of an animal) — IPA /i.kʊʔ/" https://en.wiktionary.org/wiki/iku; IPA: source IPA, row style without syllable dots and with u (peda /pədaʔ) [verifier: The word is confirmed. The IPA should keep the source's ʊ, which the row also uses elsewhere (timur timʊr), so I removed only the syllable dot.]
+    nd: ["umsila", "umsila"],  // Wiktionary (Northern Ndebele entry, via kaikki.org) "umsila noun: tail (of an animal)" https://en.wiktionary.org/wiki/umsila; IPA: regular Ndebele spelling, as in the row (umama /umama)
+    grt: ["ki·me", "kiʔme"],  // Wiktionary (Garo entry, via kaikki.org) "ki·me noun: tail" https://en.wiktionary.org/wiki/ki·me; IPA: row spelling rule: raised dot = ʔ (chi· /tʃiʔ, cha·a /tʃaʔa)
   }
 };

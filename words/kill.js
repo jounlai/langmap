@@ -630,6 +630,7 @@ WORDS.kill = {
     zh_km: "sha",
     yue_nn: "sha",
     ee: "plain",
+    sc: "occido",
   },
   family2: {
     enm: "kill",
@@ -1239,5 +1240,6 @@ WORDS.kill = {
     zh_km: ["杀", "ʂᴀ˧˩"],  // lexibank beidasinitic Kunming 599_kill "Kunming 599_kill ʂa³¹ 殺" https://github.com/lexibank/beidasinitic; IPA: beida 31 = row ˧˩ (beida 黑 xə³¹ = row 黑 xə˧˩); row writes a as ᴀ (辣 lᴀ˧˩, 沙 ʂᴀ)
     yue_nn: ["杀", "ʃat˧"],  // MCPDict 南寧 "殺 ʃat7b '殺敵,謀殺'" https://mcpdict.sourceforge.io/; IPA: 7b = row ˧ (MCPDict 血 hyt7b = row 血 hyt˧)
     ee: ["wu", "wu"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'kill v. wu (ame)'; Basic Course 'wu ... to kill' (OCR 'wit')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA in this row
+    sc: ["bochire", "boˈkire"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda (ditzionariu.nor-web.eu), entry bochí/bochire "bochí, vrb: bochire, bociri, vochire Definition leare sa vida a unu, a un'animale ... Translations French tuer English to kill Spanish matar Italian uccìdere, ammazzare" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/uccidere; IPA: Sardinian spelling read as the row does (mandigare /mandiˈɡare/): ch = /k/, stress on í as marked in Puddu's bochíre; also en.wiktionary occhidere (variants bocchidere) /okˈkidere/
   }
 };

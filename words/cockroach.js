@@ -511,6 +511,7 @@ WORDS.cockroach = {
     luo: "plain",
     ee: "plain",
     kab: "plain",
+    war: "plain",
   },
   family2: {
     fr: "latin",
@@ -978,5 +979,6 @@ WORDS.cockroach = {
     luo: ["olwenda", "olwenda"],  // Odaga, English-Dholuo Dictionary (1997) "cockroach (n) olwenda." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling.
     ee: ["kakalika", "kakalika"],  // Gbesela Yeye English-Ewe Dictionary; Westermann, Wörterbuch der Ewe-Sprache "cockroach n. kakalika, gbagblavui (Gbesela Yeye); Kakerlake f. gbagblatbui, kakalika; Schabe f. gbagblatbui, kakalika (Westermann)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as in the row.
     kab: ["acṛaṛaq", "aʃrˤarˤaq"],  // Dallet, Dictionnaire kabyle-français, French–Kabyle index; fr.wiktionary 'cafard' Kabyle translation "Cafard : acraraq CRQ 111. axadec, taxadect (Dallet index, OCR); {{trad|kab|acṛaṛaq}} (fr.wiktionary)" https://fr.wiktionary.org/wiki/cafard; IPA: Row rules c = ʃ (amcic /amʃiʃ/) and emphatic ṛ = rˤ (rebɛa /rˤəbʕa/).
+    war: ["bangka", "baŋˈkaʔ"],  // en.wiktionary (Kaikki dump, Waray-Waray) bangka "bangka (noun) 'cockroach'; IPA /baŋˈkaʔ/, [baŋˈkaʔ]" https://en.wiktionary.org/wiki/bangka#Waray-Waray; IPA: Wiktionary phonemic IPA; surface without glottal mark as the row writes (dako /ˈdakoʔ/)
   },
 };

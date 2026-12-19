@@ -679,6 +679,10 @@ WORDS.sky = {
     bug: "langic",
     min: "langic",
     ace: "langic",
+    wuu_jh: "tian",
+    li: "himil",
+    mak: "langic",
+    egl: "caelum",
   },
   family2: {
     hi: "akasa",
@@ -1331,5 +1335,9 @@ WORDS.sky = {
     bug: ["langi", "laŋi"],  // ABVD, Buginese (Soppeng dialect) "Buginese (Soppeng) sky: laŋi" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form, spelled with ng.
     min: ["langik", "laŋiʔ"],  // ABVD, Minangkabau "Minangkabau sky: laŋiʔ" https://abvd.eva.mpg.de/; IPA: Row rules: final glottal stop written k; ng = ŋ.
     ace: ["langet", "laŋət"],  // ABVD, Acehnese "Acehnese sky: langet" https://abvd.eva.mpg.de/; IPA: Acehnese plain e = ə; ng = ŋ.
+    wuu_jh: ["天公 / 天", "tʰia˧˧˦ koŋ˧˧˦ / tʰia˧˧˦"],  // en.wiktionary Module:dialect synonyms/zh/天空 (Jinhua) + MCPDict 金華.tsv "["Jinhua"] = { "天公", "天" }; MCPDict 金華: 天 tʰia1 (1); 公 koŋ1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/天空; IPA: MCPDict readings; tone 1 = row ˧˧˦ (row's own 天 tʰia˧˧˦ in milkyway, 公 koŋ˧˧˦ in 老公)
+    li: ["hiemel", "ˈhiə̯məl"],  // en.wiktionary (Kaikki dump, Limburgish) Hiemel "Hiemel (noun) 'sky'; 'heaven'; IPA /ˈhiə̯.məl/, /ˈhiː.məl/" https://en.wiktionary.org/wiki/Hiemel; IPA: Wiktionary IPA (first variant), syllable dot dropped
+    mak: ["langiʼ", "ˈlaŋiʔ"],  // en.wiktionary (Kaikki dump, Makasar) langiʼ "langiʼ (noun) 'sky; firmament'; IPA /ˈlaŋiʔ/" https://en.wiktionary.org/wiki/langiʼ; IPA: Wiktionary phonemic IPA
+    egl: ["zîl", "θiːl"],  // en.wiktionary (Kaikki dump, Emilian) zîl "zîl (noun) 'sky'; IPA /ˈθiːl/" https://en.wiktionary.org/wiki/zîl; IPA: Wiktionary IPA; monosyllable without stress as the row's fôg /foɡ/
   }
 };

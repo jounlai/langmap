@@ -591,6 +591,8 @@ WORDS.river = {
     mzn: "plain",
     ak: "plain",
     luo: "plain",
+    rgn: "flumen",
+    aa: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1151,5 +1153,7 @@ WORDS.river = {
     mzn: ["روخنه", "roːxənɐ"],  // English Wiktionary, Mazanderani 'روخنه' "روخنه: river — IPA /roːxənɐ/ (Amol, Nur, Nowshahr)" https://en.wiktionary.org/wiki/روخنه; IPA: Wiktionary IPA
     ak: ["asubɔntene", "asubɔntene"],  // English Wiktionary, Akan 'asubɔntene' (Twi; ref. LearnAkan) "asubɔntene (Twi): river" https://en.wiktionary.org/wiki/asubɔntene; IPA: row orthography rule: Akan letters read one-to-one, as in the row's ɔboɔ /ɔboɔ, asase /asase
     luo: ["aora", "aora"],  // Odaga, English-Dholuo Dictionary (1997) "river (n) aora." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling.
+    rgn: ["fiũ", "fjũ"],  // Wiktionary Romagnol entry 'fiũ' (Kaikki Romagnol dump) "fiũ (noun) [ˈfjũ] :: river" https://kaikki.org/dictionary/Romagnol/; IPA: dictionary IPA; monosyllable stress mark dropped as in row fugh fuɡ
+    aa: ["weeqaytu", "weːˈʕajtu"],  // Wiktionary Afar entry 'weeqaytu' (Kaikki Afar dump) "weeqaytu (noun) /weːˈʕajtu/ :: river" https://kaikki.org/dictionary/Afar/; IPA: dictionary IPA as given
   }
 };

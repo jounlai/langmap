@@ -536,6 +536,8 @@ WORDS.ice = {
     shi: "plain",
     tzm: "plain",
     kab: "plain",
+    egl: "glacies",
+    mnw: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1040,5 +1042,7 @@ WORDS.ice = {
     shi: ["ⴰⵖⵔⵉⵙ", "aɣris"],  // en.wiktionary (Tashelhit) aɣris "aɣris /aɣris/: ice, frost; icy snow, black ice. Inherited from Medieval Tashelhit اغرِسْ (aɣris, 'ice')" https://en.wiktionary.org/wiki/aɣris; IPA: Wiktionary IPA
     tzm: ["ⴰⴳⵔⵉⵙ", "aɡris"],  // en.wiktionary (Central Atlas Tamazight) ⴰⴳⵔⵉⵙ "ⴰⴳⵔⵉⵙ (agris) /aɡris/ [æ̝ʝri̞s] (Ayt-Ndhir): ice" https://en.wiktionary.org/wiki/ⴰⴳⵔⵉⵙ; IPA: Wiktionary phonemic IPA
     kab: ["agris", "aɡris"],  // Dallet, Dictionnaire français-kabyle (SELAF 1985), archive.org dallet-partie-1 "Glace (eau solide) : agris GRS 276." https://archive.org/details/dallet-partie-1; IPA: Kabyle Latin orthography, row rule (g→ɡ)
+    egl: ["giâz", "dʒaːθ"],  // en.wiktionary giâz (Emilian), via kaikki.org Emilian dump "giâz noun /ˈd͡ʒaːθ/ — ice (masculine). From Latin glacies." https://en.wiktionary.org/wiki/giâz; IPA: Wiktionary IPA /ˈd͡ʒaːθ/; tie bar dropped and Bolognese z = θ as in the row (Zéṅna /ˈθeŋna, ucc /utʃ)
+    mnw: ["ဍာ်ကၠောံ", "ɗaik kəlɒʔ"],  // en.wiktionary ဍာ်ကၠောံ (Mon), via kaikki.org Mon dump "ဍာ်ကၠောံ noun /daik.kə.lɒʔ/ (Myanmar) — ice. ဍာ် ('water') + ကၠောံ ('to be hard')." https://en.wiktionary.org/wiki/ဍာ်ကၠောံ; IPA: Wiktionary Myanmar-Mon IPA /daik.kə.lɒʔ/; first element written ɗaik as the row's water ဍာ် /ɗaik
   }
 };

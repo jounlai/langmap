@@ -636,6 +636,8 @@ WORDS.die = {
     ar_gulf: "mawut",
     afb: "mawut",
     zh_km: "sij",
+    kok: "mer",
+    kea: "mer",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1244,5 +1246,7 @@ WORDS.die = {
     ar_gulf: ["يموت", "jmuːt"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman — Grammar, Dialogues, and Lexicon (Dunwoody 2008) ""maat مات imperf. ymuut v. to die"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription ymuut; row uses 3sg imperfective (يشرب jiʃrab)
     afb: ["مات", "maːt"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (2008), lexicon ""maat مات imperf. ymuut v. to die"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription maat; Qatari row cites verbs in perfect 3sg (شرب ʃɑrɑb)
     zh_km: ["死", "sɿ˥˧"],  // lexibank beidasinitic Kunming 636_die "Kunming 636_die sɿ⁵³ 死" https://github.com/lexibank/beidasinitic; IPA: shang 53 = row ˥˧ (水 ʂuəe˥˧)
+    kok: ["मरप", "məɾəp"],  // Wiktionary (Konkani entry, via kaikki.org Konkani dump) "मरप verb: to die — IPA [məɾəp]" https://en.wiktionary.org/wiki/मरप; IPA: source IPA
+    kea: ["móri", "ˈmɔɾi"],  // Wiktionary (Kabuverdianu entry, via kaikki.org); fr.wiktionary Créole du Cap-Vert 'móri: Mourir.' "móri verb: to die" https://en.wiktionary.org/wiki/móri; IPA: ALUPEC spelling: stressed ó = ɔ, intervocalic r = ɾ as in row (durmi /ˈduɾmi)
   }
 };

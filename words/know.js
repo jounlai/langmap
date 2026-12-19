@@ -631,6 +631,8 @@ WORDS.know = {
     wuu_wz: "plain",
     luo: "plain",
     sid: "plain",
+    li: "weyd",
+    mni: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1239,5 +1241,7 @@ WORDS.know = {
     wuu_wz: ["晓得", "ɕa˧˥ te˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Wenzhou) + lexibank liusinitic Wenzhou 189_know + MCPDict 温州方言同音字表2.0 "["Wenzhou"] = { "曉得" }; Wenzhou 189_know ɕia²⁴²⁻²⁴ te⁰ 晓 得; MCPDict 曉 ɕa 阴上, 得 te 阴入; 曉 Wenzhou /ɕa³⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/知道; IPA: 阴上 = row ˧˦ (鸟 ȵa˧˦), 阴入 = row ˧˩˧ (黑 he˧˩˧) [verifier: Word confirmed (Wiktionary Wenzhou = {曉得}; liusinitic ɕia te⁰; 曉 Wenzhou /ɕa³⁵/). But 曉 is 阴上, and the row writes 阴上 as ˧˥ (火 fu˧˥, 水 sɿ˧˥, 狗 kau˧˥, 好 hɜ˧˥, 巧 k]
     luo: ["ngʼeyo", "ŋejo"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "know, know, knowing, knew (vt & i), ng'eyo, yango." https://archive.org/details/eng-dho; IPA: row orthography rule (ngʼ→ŋ as in wangʼ /waŋ, y→j)
     sid: ["egenni", "eɡenːi"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX001907 "ʔegenni (egenni), Verb — know" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; citation form like hayishshi [verifier: Confirmed: ʔegenni 'know' (egenni). Source author corrected.]
+    li: ["wéïte", "ˈʋei̯tə"],  // Wiktionary Limburgish entry 'wéïte' (Kaikki Limburgish dump) "wéïte (verb) /ˈʋei̯.tə/ :: to know; to be aware of (a fact)" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA, syllable dot removed
+    mni: ["ꯈꯡꯕ", "kʰɐŋbə"],  // Wiktionary Manipuri entry 'ꯈꯡ' (Kaikki Manipuri dump) "ꯈꯡ (verb) [kʰɐŋ] :: to know, comprehend" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA from dictionary + citation suffix -ꯕ -bə as in row eat ꯆꯥꯕ
   }
 };

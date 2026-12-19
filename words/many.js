@@ -522,6 +522,11 @@ WORDS.many = {
     wuu_wz: "duo",
     bci: "plain",
     sat: "plain",
+    egl: "plain",
+    kok: "plain",
+    li: "polhus",
+    mak: "plain",
+    tsg: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1017,5 +1022,10 @@ WORDS.many = {
     wuu_wz: ["多", "tɤu˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'many' "Wenzhou many 多 tɤu⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧ (天 tʰi˧˧)
     bci: ["kpanngban", "kpãŋɡbã"],  // fr.wiktionary 'kpanngban' (Baoulé), via kaikki.org "Adjectif: Beaucoup. « Aka ta akɔ kpanngban » Aka élève beaucoup de poulets" https://fr.wiktionary.org/wiki/kpanngban; IPA: row orthography rule: Vnng → Ṽŋɡ, final Vn → Ṽ (row: kpanngɔ /kpãŋɡɔ, sran /srã)
     sat: ["ᱟᱭᱢᱟ", "ajma"],  // en.wiktionary ᱟᱭᱢᱟ (Santali), via kaikki.org "ᱟᱭᱢᱟ adj — many; pronunciation [ajma]" https://en.wiktionary.org/wiki/ᱟᱭᱢᱟ; IPA: source IPA [ajma]; en.wiktionary is the only source, other senses ᱟᱹᱰᱤ [əɖi] 'much, many, very'
+    egl: ["tant", "taŋt"],  // Wiktionary Emilian 'tant' (Kaikki) "tant (det) /ˈtaŋt/ :: so much; so many | much; many" https://kaikki.org/dictionary/Emilian/; IPA: dictionary IPA as given [verifier: Entry confirmed: tant (det) so much, so many; much, many /ˈtaŋt/. The monosyllable stress mark is dropped to match the row (bón boŋ, can kaŋ)]
+    kok: ["खूब", "kʰuːb"],  // Wiktionary Konkani entry 'खूब' (Kaikki Konkani dump) "खूब (adj) [kʰuːb] :: much, many, very, a lot" https://kaikki.org/dictionary/Konkani/; IPA: dictionary IPA as given
+    li: ["vöël", "vœə̯l"],  // Wiktionary Limburgish entry 'vöël' (Kaikki Limburgish dump) "vöël (det) /vœə̯l/ :: much, many" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA as given
+    mak: ["jai", "ˈdʒai"],  // Wiktionary Makasar entry 'jai' (Kaikki Makasar dump) "jai (adv) /ˈɟai/, [ˈɟʝa.i] :: many, much, a lot" https://kaikki.org/dictionary/Makasar/; IPA: dictionary IPA; ɟ written dʒ as the row does for j (jeʼneʼ ˈdʒeʔneʔ)
+    tsg: ["mataud", "mataʔud"],  // Wiktionary Tausug entry 'mataud' (Kaikki Tausug dump) "mataud /mataʔud/, [ma.t̪aˈʔud̪̚] :: many" https://kaikki.org/dictionary/Tausug/; IPA: dictionary phonemic IPA as given
   }
 };

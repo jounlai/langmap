@@ -580,6 +580,10 @@ WORDS.hear = {
     lg: "plain",
     nan_hai: "ting",
     cpx: "ting",
+    kok: "plain",
+    mak: "plain",
+    iba: "deger",
+    mni: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1130,5 +1134,9 @@ WORDS.hear = {
     lg: ["okuwulira", "okuwulira"],  // English–Luganda Dictionary (Caezaria Public Library), archive.org "hear okuwulira" https://archive.org/details/English-lugandaDictionary; IPA: row orthography (okuwa /okuwa/); infinitive as okulya/okunywa
     nan_hai: ["听", "hia˨˧"],  // Wiktionary Module:dialect synonyms/zh/聽 (Haikou: 聽); MCPDict 海口 (《海口话音档》) "["Haikou"] = { "聽" }; MCPDict 海口 聽 hia1(23) [白, 聽見]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/聽; IPA: MCPDict colloquial reading with tone table (1 = 23)
     cpx: ["听", "tʰia˥˧˧"],  // Wiktionary Module:dialect synonyms/zh/聽 (Putian: 聽); MCPDict 莆田 (《莆田县志·方言》) "["Putian"] = { "聽" }; MCPDict 莆田 聽 tʰia1(533) [白]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/聽; IPA: MCPDict colloquial reading with tone table (1 = 533), same notation as row tai˥˧˧
+    kok: ["आयकप", "aːjkəp"],  // Wiktionary Konkani entry 'आयकप' (Kaikki Konkani dump) "आयकप (verb) [ɑːjkəp] :: to hear, listen" https://kaikki.org/dictionary/Konkani/; IPA: dictionary IPA; ɑː written aː as in the row (खावप kʰaːʋəp); -प verb form matches row's eat/sit
+    mak: ["allanngereʼ", "aˈlːaŋːereʔ"],  // Wiktionary Makasar 'allanngereʼ' (Kaikki) "allanngereʼ (verb) [aˈlːaŋːereʔ] :: semi-transitive of lanngereʼ (“to hear”)" https://kaikki.org/dictionary/Makasar/; IPA: dictionary IPA; semi-transitive a- form like the row's angnganre/attinro, geminate written as in row (atˈtinro) [verifier: Kaikki entry: allanngereʼ, semi-transitive of lanngereʼ 'to hear' [aˈlːaŋːereʔ]. The IPA now follows the source; the row writes geminates with ː (ballaʼ ˈbalːaʔ]
+    iba: ["dinga", "diŋa"],  // Wiktionary Iban entry 'dinga' (Kaikki Iban dump) "dinga (verb) /diŋa/ :: to hear (to perceive with the ear)" https://kaikki.org/dictionary/Iban/; IPA: dictionary IPA as given
+    mni: ["ꯇꯥꯕ", "tábə"],  // Wiktionary Manipuri entry 'ꯇꯥ' (Kaikki Manipuri dump) "ꯇꯥ (verb) [tá] :: to listen, hear" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA with tone from dictionary + suffix -bə, exactly parallel to row eat ꯆꯥꯕ tʃábə
   }
 };

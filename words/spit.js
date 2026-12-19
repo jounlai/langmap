@@ -459,6 +459,8 @@ WORDS.spit = {
     shi: "plain",
     hmn: "plain",
     ks: "thukk",
+    kok: "thukk",
+    tsg: "ludaq",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -878,5 +880,7 @@ WORDS.spit = {
     shi: ["ⵙⵙⵓⴼⵙ", "sːufs"],  // en.wiktionary (Tashelhit) ssufs "ssufs (verb): to spit. Inherited from Proto-Berber, from Proto-Afroasiatic *pič- ('to spit')" https://en.wiktionary.org/wiki/ssufs; IPA: row rule: transliteration with geminate → ː (ⵙⵙⵓ sːu 'drink')
     hmn: ["nto", "ⁿdɔ˧"],  // en.wiktionary (White Hmong) nto "nto /ⁿdɒ˧/: to spit" https://en.wiktionary.org/wiki/nto; IPA: Wiktionary IPA, with o written ɔ as in the row (noj /nɒ˥˧/ → nɔ˥˨, ntawv ⁿdaɨ˨˦)
     ks: ["تھۄکُن", "tʰɔkun"],  // en.wiktionary (Kashmiri) تھۄکُن "تھۄکُن [tʰɔkun] (verb): to spit (noun تھۄکھ /tʰɔkʰ/ spit, saliva)" https://en.wiktionary.org/wiki/تھۄکُن; IPA: Wiktionary IPA; infinitive in -un like row bite ژاپُن tsaːpun
+    kok: ["थुकप", "tʰukəp"],  // Wiktionary (Konkani entry, via kaikki.org Konkani dump) "थुकप verb: to spit — IPA [tʰukəp]" https://en.wiktionary.org/wiki/थुकप; IPA: source IPA; -प infinitive like row खावप /kʰaːʋəp
+    tsg: ["magluraꞌ", "maɡluraʔ"],  // Wiktionary (Tausug entry, via kaikki.org) "maglura' verb: to spit — IPA /maɡluɾaʔ/" https://en.wiktionary.org/wiki/maglura'; IPA: source IPA; mag- form like row maglanguy; glottal letter ꞌ and r as in the row (dakulaꞌ, marayaw /maraˈjaw)
   }
 };

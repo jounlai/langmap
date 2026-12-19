@@ -697,6 +697,8 @@ WORDS.soap = {
     nan_hai: "fanjian",
     dje: "plain",
     mos: "plain",
+    wuu_jh: "feizao",
+    wuu_hz: "feizao",
   },
   family2: {
     zh_jn: "other",
@@ -1403,5 +1405,7 @@ WORDS.soap = {
     nan_hai: ["番鬼碱", "huaŋ˨˧ kui˨˩˧ kiam˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 海口 readings "["Haikou"] = { "番鬼鹼", "油糠", "番鬼油糠" }; MCPDict 海口 番 huaŋ23, 鬼 kui213, 鹼 kiam213" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Haikou readings; 番 huaŋ˨˧ as in row chili 番椒
     dje: ["saafun", "saːfun"],  // fr.wiktionary (zarma) saafun "saafun (nom) : Savon." https://fr.wiktionary.org/wiki/saafun; IPA: row rule: doubled vowel → long (boosu boːsu, laabu laːbu)
     mos: ["safãnde", "safãnde"],  // SIL Webonary Mooré dictionary "safãnde n :: savon | soap" https://cloud-api.webonary.org/v1/search/entry/moore?text=soap; IPA: Row orthography rule
+    wuu_jh: ["肥皂", "bi˧˩˧ sɑu˥˧˥"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Jinhua) + MCPDict 金華.tsv "["Jinhua"] = { "肥皂", "洋肥皂" }; MCPDict 金華: 肥 bi2 '1~皂'; 皂 sɑu3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict gives the reading bi specifically for 肥皂; tone 2 = row ˧˩˧, tone 3 = row ˥˧˥
+    wuu_hz: ["肥皂", "bi˨˩˧ dzɔ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Hangzhou, first form) + MCPDict 杭州.tsv "["Hangzhou"] = { "肥皂", "洋肥皂" }; MCPDict 杭州: 肥 bi2- '~皂'; 皂 dzɔ6" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict gives bi specifically for 肥皂; tone 2 = row ˨˩˧, tone 6 = row ˩˧ (11 row cells)
   },
 };

@@ -382,6 +382,8 @@ WORDS.culture = {
     ar_jo: "sharp",
     bal: "custom",
     rif: "sharp",
+    shy: "plain",
+    aa: "plain",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -714,6 +716,8 @@ WORDS.culture = {
         zza: "loan",
         or: "loan",
         rif: "loan",
+        shy: "plain",
+        aa: "plain",
       },
       family2: {
         tl: "own",
@@ -1043,6 +1047,8 @@ WORDS.culture = {
         zza: "kultur",
         or: "samskr",
         rif: "thaqafa",
+        shy: "plain",
+        aa: "plain",
       },
       family2: {
         tl: "plain",
@@ -1374,5 +1380,7 @@ WORDS.culture = {
     ar_jo: ["ثقافة", "saqaːfe"],  // en.wiktionary ثقافة, South Levantine Arabic "ثقافة saqāfe /sa.qaː.fe/ [saˈqɑː.fe] — culture (civilization)" https://en.wiktionary.org/wiki/ثقافة; IPA: Wiktionary IPA, syllable dots removed
     bal: ["دود", "doːd"],  // en.wiktionary دود (Baluchi) "دود dód — tradition; culture (compare Pashto dod)" https://en.wiktionary.org/wiki/دود; IPA: romanization dód (ó = long o)
     rif: ["ⵜⵜⴰⵇⴰⴼⴰ", "tːaqafɛ"],  // en.wiktionary (Tarifit) ttaqafa "ttaqafa [tːa.qa.fɛ]: culture (civilization); education. From Arabic ثَقَافَة" https://en.wiktionary.org/wiki/ttaqafa; IPA: Wiktionary IPA, syllable dots removed
+    shy: ["idles", "idləs"],  // fr.wiktionary, Chaoui entry (kaikki.org frwiktionary Chaoui dump) "idles (Chaoui) nom: Culture." https://fr.wiktionary.org/wiki/idles; IPA: row spelling rule: e = ə (iles /iləs)
+    aa: ["qaada", "ʕaːˈda"],  // Wiktionary (Afar entry, via kaikki.org Afar dump) "qaada noun: culture — IPA /ʕaːˈda/" https://en.wiktionary.org/wiki/qaada; IPA: source IPA
   }
 };

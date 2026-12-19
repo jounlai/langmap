@@ -819,6 +819,7 @@ WORDS.sunday = {
     com: "holy",
     kbp: "plain",
     ff: "plain",
+    vls: "sun",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1578,5 +1579,6 @@ WORDS.sunday = {
     com: ["Puha Tabeeni", "puha tabeːni"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "Puha Tabeeni Sunday" https://www.webonary.work/comanche/?s=Sunday&search=Search; IPA: row rule: double vowel = long
     kbp: ["kujuka", "kudʒuka"],  // Dictionnaire kabiye (SIL Togo, Webonary) "kujuka –sɩ [ kujuká, -sɩ ] n.kA, sI • dimanche n.m. ; Kujuka wiye paa anɩ ewoki Ɛsɔ sɛʋ cooci ɖaŋ ta" https://www.webonary.work/kabiye/?s=dimanche&search=Search; IPA: Kabiye orthography j = /dʒ/ (note: the row's spider cell ajaɣ keeps j unchanged in its IPA, so the reviewer may want to make these consistent)
     ff: ["dewo", "dewo"],  // Unicode CLDR common/main/ff.xml (Pular), wide day names; en.wiktionary 'Sunday' translations (Fula, Latin: Dewo, Alet) "<day type="sun">dewo</day> <day type="mon">aaɓnde</day>" https://github.com/unicode-org/cldr/blob/main/common/main/ff.xml; IPA: Regular Fula Latin orthography; same CLDR list as the row's Monday aaɓnde /aːɓnde/
+    vls: ["zundag", "ˈzœndɑx"],  // fr.wiktionary, Flamand occidental entry (kaikki.org frwiktionary dump) "zundag (flamand occidental) nom: Dimanche. — \ˈzœndɑx\" https://fr.wiktionary.org/wiki/zundag; IPA: source IPA; same pattern as row moandag /ˈmɔːndɑx
   },
 };

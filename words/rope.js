@@ -555,6 +555,12 @@ WORDS.rope = {
     lg: "plain",
     mos: "plain",
     pcc: "plain",
+    sc: "plain",
+    wuu_jh: "sheng",
+    yue_gz: "suo",
+    yue_zs: "sheng",
+    nan_pn: "suo",
+    kea: "chorda",
   },
   family2: {
     tl: "calis",
@@ -1082,5 +1088,11 @@ WORDS.rope = {
     lg: ["omuguwa", "omuɡuwa"],  // English-Luganda dictionary (Stranger-Johannessen & Caezaria Public Library, 2008, archive.org) "rope omuguwa" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule (g→ɡ, no tones, as eggi eɡːi)
     mos: ["wĩiri", "wĩːri"],  // SIL Webonary Mooré dictionary "wĩiri n :: corde | string, rope, cord, thread" https://cloud-api.webonary.org/v1/search/entry/moore?text=rope; IPA: Row orthography rule
     pcc: ["xah", "ɕa˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "xah1 n :: Rope." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=rope; IPA: Row rule: x = ɕ (xaz ɕa˩˩), tone h = ˧
+    sc: ["fune", "ˈfune"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry fune "fune ... zenias de fune: funi de spartu, de cannau ... Etymon ltn. fune(m) Translations French corde English rope Spanish cuerda, soga Italian fune, còrda German Seil." https://ditzionariu.nor-web.eu/en/faeddu/fune; IPA: Transparent Sardinian spelling, penultimate stress as in row (abba /ˈabba/, bonu /ˈbonu/)
+    wuu_jh: ["绳", "ʑiŋ˧˩˧"],  // en.wiktionary dial-syn 繩子 'string; rope; cord' (Jinhua 繩) + MCPDict 金華 "Dialectal synonyms of 繩子 (“string; rope; cord”): ... Jinhua 繩; MCPDict 金華: 繩 ʑiŋ2" https://en.wiktionary.org/wiki/繩子; IPA: MCPDict tone 2 = 313 = ˧˩˧, as row 熊 ioŋ˧˩˧; simplified script as row
+    yue_gz: ["索", "ɬu̯ɔk̚˧˧"],  // en.wiktionary dial-syn 繩子 (Huazhou (Xin'an) 索) + MCPDict 化州 "Dialectal synonyms of 繩子 (“string; rope; cord”): ... Huazhou (Xin'an) 索; MCPDict 化州: 索 ɬu̯ɔk̚8" https://en.wiktionary.org/wiki/繩子; IPA: MCPDict 化州 tone 8 (下陰入) = 33, written ˧˧ as row 血 fɪt̚˧˧
+    yue_zs: ["繩", "sɪŋ˥˩"],  // en.wiktionary dial-syn 繩子 (Zhongshan (Shiqi) 繩) + MCPDict 中山（石岐） "Dialectal synonyms of 繩子 (“string; rope; cord”): ... Zhongshan (Shiqi) 繩; MCPDict 中山: 繩 sɪŋ4" https://en.wiktionary.org/wiki/繩子; IPA: MCPDict 中山 tone 4 (陽平) = 51 = ˥˩, as row 熊 hʊŋ˥˩
+    nan_pn: ["索", "soʔ˧"],  // en.wiktionary dial-syn 繩子 (Penang (Hokkien) 索, 索仔) + MCPDict 馬來西亞檳城閩南話 "Dialectal synonyms of 繩子: ... Penang (Hokkien) 索, 索仔; MCPDict 檳城閩南話: 索 soʔ7" https://en.wiktionary.org/wiki/繩子; IPA: MCPDict tone 7; row writes [7] as ˧ (腹肚 pak˧, 國 kɔk˧)
+    kea: ["kórda", "ˈkɔɾda"],  // en.wiktionary kórda (Kabuverdianu), via kaikki.org dump "kórda (noun) — rope" https://en.wiktionary.org/wiki/kórda; IPA: Phonemic ALUPEC spelling, ó = stressed open ɔ (row ósu /ˈɔsu/), r = ɾ as row téra
   }
 };

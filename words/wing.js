@@ -613,6 +613,9 @@ WORDS.wing = {
     mad: "plain",
     ace: "sayap",
     bew: "sayap",
+    quc: "plain",
+    egl: "ala",
+    sco: "vaengr",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1196,5 +1199,8 @@ WORDS.wing = {
     mad: ["bangbang", "baŋbaŋ"],  // ABVD, Madurese "Madurese wing: baŋbaŋ" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form.
     ace: ["sayeup", "sajɯp"],  // ABVD, Acehnese "Acehnese wing: sayeup" https://abvd.eva.mpg.de/; IPA: Row rules: eu = ɯ (aneuk /anɯʔ/), y = j.
     bew: ["sayap", "ˈsajap"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) wing: sayap" https://abvd.eva.mpg.de/; IPA: ABVD form. y = j; penultimate stress as in the row.
+    quc: ["xikʼ", "ʃiːkʼ"],  // en.wiktionary xikʼ (Kʼicheʼ): 'hawk; wing', IPA [ʃiːkʼ] (Christenson 2003:145) "xikʼ noun: wing — [ʃiːkʼ]" https://en.wiktionary.org/wiki/xikʼ; IPA: source transcription; short i in phonemic row style (long vowels are written double, ukʼaaj /ukʼaːx) [verifier: The word is confirmed. The source states a long vowel, so the drafter's shortening to ʃikʼ contradicts it. I kept the source's ʃiːkʼ.]
+    egl: ["èglia", "ˈɛːʎa"],  // Wiktionary (Emilian entry, via kaikki.org) "èglia noun: wing — IPA /ˈɛːʎa/" https://en.wiktionary.org/wiki/èglia; IPA: source IPA
+    sco: ["wing", "wɪŋ"],  // Scottish National Dictionary (DSL), entry WING n. "WING, noun. Also weeng ... [wɪŋ; Northeastern Scots, Angus, Fife wiŋ]" https://dsl.ac.uk/entry/snd/wing; IPA: source pronunciation (general Scots form)
   }
 };

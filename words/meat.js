@@ -714,6 +714,9 @@ WORDS.meat = {
     bci: "plain",
     luo: "plain",
     sid: "plain",
+    iba: "plain",
+    kea: "caro",
+    tsg: "plain",
   },
   family2: {
     tl: "caro",
@@ -1408,5 +1411,8 @@ WORDS.meat = {
     bci: ["soko", "soko"],  // fr.wiktionary 'soko' (Baoulé), via kaikki.org "Nom commun: Viande. | Viande vendue en boucherie." https://fr.wiktionary.org/wiki/soko; IPA: row orthography rule (plain letters)
     luo: ["ringʼo", "riŋo"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "meat (n) ring'o." https://archive.org/details/eng-dho; IPA: row orthography rule (ngʼ→ŋ)
     sid: ["maala", "maːla"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry maala "maala, Noun — meat" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: maala 'meat'. Source author corrected.]
+    iba: ["dagin", "daɡin"],  // Wiktionary Iban entry 'dagin' (Kaikki Iban dump) "dagin (noun) /daɡin/ :: meat (animal flesh used as food)" https://kaikki.org/dictionary/Iban/; IPA: dictionary IPA as given
+    kea: ["kárni", "ˈkaɾni"],  // Wiktionary Kabuverdianu entry 'kárni' (Kaikki Kabuverdianu dump) "kárni (noun) :: meat" https://kaikki.org/dictionary/Kabuverdianu/; IPA: ALUPEC orthography: acute marks stress, r = ɾ as in row (marélu maˈɾɛlu)
+    tsg: ["unud", "ʔunud"],  // Wiktionary Tausug entry 'unud' (Kaikki Tausug dump) "unud (noun) /ʔunud/ :: meat; flesh" https://kaikki.org/dictionary/Tausug/; IPA: dictionary phonemic IPA (row writes initial ʔ in atay ʔataj)
   }
 };

@@ -617,6 +617,8 @@ WORDS.say = {
     mad: "plain",
     min: "plain",
     bew: "plain",
+    mak: "plain",
+    nbl: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1212,5 +1214,7 @@ WORDS.say = {
     mad: ["ngocaʼ", "ŋɔtʃaʔ"],  // ABVD, Madurese "Madurese say: ŋocaʔ" https://abvd.eva.mpg.de/; IPA: Row rules: c = tʃ, o = ɔ, final ʼ = ʔ (manoʼ /manɔʔ/). The ng- active form matches the row's ngakan 'eat'.
     min: ["mangecek", "maŋetʃeʔ"],  // ABVD, Minangkabau "Minangkabau say: maŋeceʔ" https://abvd.eva.mpg.de/; IPA: Row rules: c = tʃ (kuciang /kutʃiaŋ/), final glottal stop written k.
     bew: ["ngomong", "ˈŋɔmɔŋ"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) say: ŋomoŋ" https://abvd.eva.mpg.de/; IPA: Row writes o before ng as ɔ (kalong /kalɔŋ/). Penultimate stress as in the row.
+    mak: ["angkana", "aŋˈkana"],  // en.wiktionary kana (Makasar): verb 'to say, to speak' (mak-verb st=angkana); angkana: semi-transitive of kana "kana verb: to say — [ˈkana]" https://en.wiktionary.org/wiki/kana; IPA: source transcription [verifier: The word is confirmed. As with 'see', the row cites the active aN- form, so I used angkana. The IPA follows the row's aN- pattern (angnganre aŋˈŋanre) with penu]
+    nbl: ["ukuthi", "ukutʰi"],  // en.wiktionary thi (Southern Ndebele): 'to say' (https://en.wiktionary.org/wiki/thi) "thi verb: to say" https://en.wiktionary.org/wiki/-thi; IPA: uku- infinitive as in the row (ukudla /ukuɮa); th = tʰ (row ukunatha /ukunatʰa in nd) [verifier: The surface and IPA are correct, but the source page was wrong: -thi has no Southern Ndebele section, while the page 'thi' does. The uku- infinitive follows the]
   }
 };

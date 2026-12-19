@@ -642,6 +642,10 @@ WORDS.small = {
     ki: "plain",
     lg: "plain",
     pcc: "plain",
+    kea: "plain",
+    shy: "plain",
+    egl: "plain",
+    grt: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1256,5 +1260,9 @@ WORDS.small = {
     ki: ["nini", "nini"],  // en.wiktionary (Kikuyu) -nini "-nini /nini/ (adj): little, small (mũnini, anini…)" https://en.wiktionary.org/wiki/-nini; IPA: Wiktionary IPA; stem form as in row big nene
     lg: ["ekitono", "etʃitono"],  // English-Luganda dictionary (Caezaria Public Library), archive.org: 'small ekitono' "small ekitono" https://archive.org/details/English-lugandaDictionary; IPA: Class-7 adjective without the initial vowel, like the row's good kirungi; ki→tʃi as the row does (kirungi tʃiruŋɡi) [verifier: The source prints only 'small ekitono'. The drafted kitono, without the initial vowel, is not in the source, so I used the form as printed. ki→tʃi follows the r]
     pcc: ["neec", "neː˥˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "neec1 adj :: Small." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=small; IPA: Row rule: ee = eː, tone c = ˥˧
+    kea: ["pikinóti", "pikiˈnɔti"],  // Wiktionary (Kabuverdianu entry, via kaikki.org) "pikinóti adj: small" https://en.wiktionary.org/wiki/pikinóti; IPA: ALUPEC spelling: acute marks stressed open ó = ɔ, as in the row (kóbra /ˈkɔbɾɐ, ósu /ˈɔsu)
+    shy: ["ameẓyan", "aməzˤjan"],  // fr.wiktionary, Chaoui entry (kaikki.org frwiktionary Chaoui dump) "ameẓyan (Chaoui) adj: Petit." https://fr.wiktionary.org/wiki/ameẓyan; IPA: row spelling rule: ẓ = zˤ (anẓar /anzˤar), y = j, e = ə
+    egl: ["cén", "tʃeŋ"],  // Wiktionary (Emilian entry, via kaikki.org) "cén adj: small, little, tiny — IPA /ˈt͡ʃeŋ/" https://en.wiktionary.org/wiki/cén; IPA: source IPA; monosyllable without stress mark as in row bón /boŋ
+    grt: ["chona", "tʃona"],  // Wiktionary (Garo entry, via kaikki.org) "chona verb: to be small" https://en.wiktionary.org/wiki/chona; IPA: row spelling rule ch = tʃ; stative -a form like row nama 'good', gapa 'full'
   }
 };

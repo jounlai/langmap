@@ -550,6 +550,7 @@ WORDS.bite = {
     ko_kp: "plain",
     wuu_wz: "plain",
     lg: "plain",
+    egl: "morsicare",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1057,5 +1058,6 @@ WORDS.bite = {
     ko_kp: ["깨물다", "k͈ɛmulda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | bite (v.) | kkaymwulta ; SouthernPyongan | bite (v.) | kkaymwulta" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: -다 form read from Hangul (voiced d after l, as in the row's 크다 kʰɯda pattern)
     wuu_wz: ["咬", "ŋuɔ˧˦"],  // lexibank liusinitic Wenzhou 168_bite + beidasinitic Wenzhou 508_bite "liu Wenzhou 168_bite ŋuɔ²⁴² 咬; beida Wenzhou 508_bite ŋuɔ²⁴ 咬" https://github.com/lexibank/liusinitic; IPA: liu 242 written ˧˦ in the row (liu 滿 mø²⁴² = row 满 mø˧˦); uɔ rhyme as row 讲 kuɔ
     lg: ["okuluma", "okuluma"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762) "'2. to bite okuluma'; 'bite etc - nnuma, aluma, oluma'" https://archive.org/details/ERIC_ED402762; IPA: okuku- infinitive as row okulya; orthography = IPA
+    egl: ["muṡghèr", "muzˈɡɛːr"],  // en.wiktionary muṡghèr (Emilian, Bologna), via kaikki.org dump "muṡghèr (verb) /muzˈɡɛːr/ — to bite [Bologna]" https://en.wiktionary.org/wiki/muṡghèr; IPA: Wiktionary IPA; infinitive -èr like row magnèr /maˈɲɛːr/
   }
 };

@@ -597,6 +597,11 @@ WORDS.dry = {
     wuu_wz: "gan",
     kab: "plain",
     luo: "plain",
+    rgn: "siccus",
+    kok: "suskas",
+    kbd: "plain",
+    mak: "plain",
+    kea: "siccus",
   },
   family2: {
     it: "plain",
@@ -1162,5 +1167,10 @@ WORDS.dry = {
     wuu_wz: ["干", "ky˧˧"],  // lexibank beidasinitic Wenzhou 'dry' + liusinitic Wenzhou 'dry' "beida Wenzhou 725_dry 幹 ky⁴⁴; liu Wenzhou dry 干 ky⁴⁴ (also 操 sə⁵¹)" https://github.com/lexibank/beidasinitic; IPA: Homophone of the row's 肝 ky˧˧
     kab: ["aquran", "aquran"],  // Huyghe, Dictionnaire français-kabyle (1902), archive.org "sec. iqoreɣ (part.) aqoran; — terrain, uturar" https://archive.org/details/175555149huyghedictionnairefrancaiskabyle1902; IPA: Huyghe writes o for the u-vowel (modern Kabyle spelling aquran); row orthography rule; adjective-noun form like ameqqran. Verifier: check the modern spelling
     luo: ["motwo", "motwo"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "dry (adj) motwo, two." https://archive.org/details/eng-dho; IPA: row orthography rule
+    rgn: ["sèch", "sɛkː"],  // en.wiktionary sèch (Romagnol), via kaikki.org Romagnol dump "sèch adj [ˈsɛkː] — dry (masculine). Inherited from Latin siccus." https://en.wiktionary.org/wiki/sèch; IPA: Wiktionary IPA [ˈsɛkː]; stress mark dropped on the monosyllable as in the row (fugh /fuɡ)
+    kok: ["सुकें", "sukɛ̃"],  // en.wiktionary सुकें (Konkani), via kaikki.org Konkani dump "सुकें adj [sukɛ̃] — dry. From Sanskrit शुष्क via Prakrit सुक्ख." https://en.wiktionary.org/wiki/सुकें; IPA: Wiktionary IPA [sukɛ̃]
+    kbd: ["гъущэ", "ʁʷəɕa"],  // en.wiktionary гъущэ (East Circassian/Kabardian), via kaikki.org "гъущэ adj [ʁʷəɕa] — dry. Compare West Circassian гъушъы." IPA: Wiktionary IPA [ʁʷəɕa]
+    mak: ["kalotoroʼ", "kaˈlotoroʔ"],  // en.wiktionary kalotoroʼ (Makasar), via kaikki.org Makasar dump "kalotoroʼ adj /kaˈlotoroʔ/ — dry, dried" https://en.wiktionary.org/wiki/kalotoroʼ; IPA: Wiktionary phonemic IPA /kaˈlotoroʔ/
+    kea: ["seku", "ˈseku"],  // en.wiktionary seku (Kabuverdianu), via kaikki.org Kabuverdianu dump "seku adj — dry. Derived from Portuguese seco." https://en.wiktionary.org/wiki/seku; IPA: ALUPEC spelling with default penultimate stress, as in the row (pretu /ˈpɾetu)
   }
 };

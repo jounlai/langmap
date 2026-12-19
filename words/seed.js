@@ -548,6 +548,9 @@ WORDS.seed = {
     bjn: "plain",
     pcc: "plain",
     ks: "bija",
+    kok: "bija",
+    li: "sehmn",
+    mni: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1063,5 +1066,8 @@ WORDS.seed = {
     bjn: ["bigi", "biɡi"],  // SIL Webonary Banjar dictionary "bigi :: seed" https://cloud-api.webonary.org/v1/search/entry/banjar?text=seed; IPA: Row orthography rule (g→ɡ)
     pcc: ["honl", "xon˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "honl1 n :: Seed." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=seed; IPA: Row rule: h = x, tone l = ˨˦ (hinl xin˨˦)
     ks: ["بیول", "bʲoːl"],  // IE-CoR, Kashmiri, meaning SEED "Kashmiri seed | byool | bʲoːl | بیول" https://iecor.clld.org/; IPA: IE-CoR phonetic form bʲoːl; ʲ matches the row (kʰʲon, zʲuːʈʰ)
+    kok: ["बी", "biː"],  // Wiktionary Konkani entry 'बी' (Kaikki Konkani dump) "बी (noun) :: seed, pea" https://kaikki.org/dictionary/Konkani/; IPA: regular Devanagari reading (ब b + ी iː), as the row's फूल fuːl
+    li: ["Soom", "zɔːm"],  // Wiktionary Limburgish entry 'Soom' (Kaikki Limburgish dump) "Soom (noun) /ˈzɔː˨m/ :: seed, grain | semen, sperm" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA; tone mark dropped because the row writes no tones (e.g. zón zɔn)
+    mni: ["ꯃꯔꯨ", "mɐɾu"],  // Wiktionary Manipuri entry 'ꯃꯔꯨ' (Kaikki Manipuri dump) "ꯃꯔꯨ (noun) [mɐɾu] :: seed | bone (of fish, chicken, etc.)" https://kaikki.org/dictionary/Manipuri/; IPA: dictionary IPA as given
   }
 };

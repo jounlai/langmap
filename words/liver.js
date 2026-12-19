@@ -679,6 +679,7 @@ WORDS.liver = {
     ko_kp: "gan",
     kab: "plain",
     ar_sy: "kabid",
+    li: "libro",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1332,5 +1333,6 @@ WORDS.liver = {
     ko_kp: ["간", "kan"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | liver (n.) | kan ; SouthernPyongan | liver (n.) | kan" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: Hangul reading
     kab: ["tasa", "tasa"],  // J.-M. Dallet, Dictionnaire kabyle-français (SELAF 1982), root S "tasa (la) ... taswin (ta) || Foie. | Amour maternel" https://archive.org/details/dictionnaire-kabyle-francais; IPA: Kabyle orthography as row (plain a/s/t)
     ar_sy: ["كبد", "ˈkɪbɪd"],  // Crow, Arabic Manual (Syrian dialect) 1901 "liver, n. kibid." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription in row notation
+    li: ["Léëver", "ˈleə̯vəʁ"],  // Wiktionary Limburgish entry 'Léëver' (Kaikki Limburgish dump) "Léëver (noun) /ˈleə̯.vəʁ/ :: liver" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA, syllable dot removed
   }
 };

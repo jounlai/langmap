@@ -571,6 +571,7 @@ WORDS.stand = {
     sid: "plain",
     mos: "plain",
     pcc: "plain",
+    mak: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1099,5 +1100,6 @@ WORDS.stand = {
     sid: ["uurri", "uːrːi"],  // Dictionaria, Sidaama dictionary "ʔuurri | uurri | Verb | stand; stop (itr.); be arranged (market day)" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria headword. Given in the dictionary's -i citation form, as the row's wash hayishshi; the row's eat/drink use -a (ita, aga), so the verifier may want to align it
     mos: ["yalse", "jalse"],  // SIL Webonary Mooré dictionary "yalse v :: se tenir debout | stand upright | interrompre, suspendre, s'arrêter" https://cloud-api.webonary.org/v1/search/entry/moore?text=stand; IPA: Row orthography rule (y = j)
     pcc: ["ndunl", "ɗun˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "ndunl v :: To stand." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=stand; IPA: Row rule: nd = ɗ (ndil ɗi˨˦), tone l = ˨˦
+    mak: ["ammenteng", "amˈmenteŋ"],  // en.wiktionary (Kaikki dump, Makasar) ammenteng "ammenteng (verb) 'to stand; to stand upright'" https://en.wiktionary.org/wiki/ammenteng; IPA: Regular Makasar orthography (ng = ŋ, penultimate stress) as in the row's ammempo /amˈmempo/
   }
 };

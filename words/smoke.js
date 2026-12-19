@@ -685,6 +685,8 @@ WORDS.smoke = {
     mad: "plain",
     bew: "asep",
     ban: "plain",
+    kok: "dhuhmos",
+    kea: "dhuhmos",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1337,5 +1339,7 @@ WORDS.smoke = {
     mad: ["kokos", "kɔkɔs"],  // ABVD, Madurese "Madurese smoke: kokos" https://abvd.eva.mpg.de/; IPA: Row rule o = ɔ (tolang /tɔlaŋ/, onta /ɔnta/).
     bew: ["asep", "ˈasəp"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) smoke: ʔasəp" https://abvd.eva.mpg.de/; IPA: ABVD gives ə, written plain e as in the row (item /itəm/). The row does not write initial ʔ.
     ban: ["andus", "andus"],  // ABVD, Balinese "Balinese smoke: andus" https://abvd.eva.mpg.de/; IPA: ABVD form, read as spelled.
+    kok: ["धुंवर", "dʱũʋəɾ"],  // en.wiktionary धुंवर (Konkani), via kaikki.org Konkani dump "धुंवर noun [dʱũʋəɾ] — smoke. Inherited from Sanskrit धूम; cognate with Marathi धूर." https://en.wiktionary.org/wiki/धुंवर; IPA: Wiktionary IPA [dʱũʋəɾ]
+    kea: ["fumu", "ˈfumu"],  // en.wiktionary fumu (Kabuverdianu), via kaikki.org Kabuverdianu dump "fumu noun — smoke. From Latin fūmus via Portuguese." https://en.wiktionary.org/wiki/fumu; IPA: ALUPEC spelling with default penultimate stress, as in the row
   }
 };

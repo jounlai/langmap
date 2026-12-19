@@ -716,6 +716,9 @@ WORDS.road = {
     bci: "plain",
     luo: "plain",
     sid: "plain",
+    kok: "rasta",
+    mak: "plain",
+    sco: "raido",
   },
   family2: {
     it_dan: "camminus",
@@ -1419,5 +1422,8 @@ WORDS.road = {
     bci: ["atin", "atĩ"],  // fr.wiktionary 'atin' (Baoulé), via kaikki.org "Nom commun: Chemin. « Jeliwa atin'n. » Le chemin du chat." https://fr.wiktionary.org/wiki/atin; IPA: row rule final Vn → nasal vowel (row: sin /sĩ, min /mĩ)
     luo: ["yoo", "joː"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "road (n) yoo, ndara." https://archive.org/details/eng-dho; IPA: row orthography rule (y→j, double vowel → ː as in the row's pee /peː)
     sid: ["doogo", "doːɡo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry doogo "doogo, Noun — road; way" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed in CLDF senses: doogo 'road; way'. Source author corrected.]
+    kok: ["रस्तो", "ɾəsto"],  // Wiktionary (Konkani entry, via kaikki.org Konkani dump) "रस्तो noun: road — IPA [ɾəstɔ]" https://en.wiktionary.org/wiki/रस्तो; IPA: source IPA, final ɔ written o as in the row (दर्यो /dəɾjo, वारो /ʋaːɾo)
+    mak: ["agàng", "aˈɡaŋ"],  // en.wiktionary agàng (Makasar): 'a road; a path; a way', IPA /aˈɡaŋ/ (Cense 1979) "agadang noun: way; path; road — IPA /aˈɡadaŋ/" https://en.wiktionary.org/wiki/agadang; IPA: source IPA [verifier: Wiktionary labels agadang as dialectal (Bontonompo, Takalar) and names agàng as the standard Makasar form. I replaced it with the standard form and its stated I]
+    sco: ["road", "rod"],  // Scottish National Dictionary (DSL), entry ROAD n., v. "ROAD, noun; verb ... [rod; the pronunciation rɔd common in the 18th c. is still sometimes heard] I. n. 1. As in English, a public highway" https://dsl.ac.uk/entry/snd/road; IPA: source pronunciation
   }
 };

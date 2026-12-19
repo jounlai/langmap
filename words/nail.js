@@ -568,6 +568,8 @@ WORDS.nail = {
     kab: "plain",
     bci: "plain",
     sid: "plain",
+    shy: "plain",
+    egl: "unguis",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1105,5 +1107,7 @@ WORDS.nail = {
     kab: ["iccer", "iʃːər"],  // Huyghe, Dictionnaire français-kabyle (1902), archive.org 175555149huyghedictionnairefrancaiskabyle1902 "ongle du doigt, iccer, pl. accaren" https://archive.org/details/175555149huyghedictionnairefrancaiskabyle1902; IPA: row orthography rule (cc→ʃː, e→ə)
     bci: ["sabui", "sabui"],  // fr.wiktionary 'sabui' (Baoulé), via kaikki.org "Nom commun: Ongle" https://fr.wiktionary.org/wiki/sabui; IPA: row orthography rule (plain letters)
     sid: ["culunqichcho", "tʃʼulunkʼitʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX001421 "ʧʼulunkʼiʧʧo (culunqichcho), Noun — nail" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword (c = tʃʼ, q = kʼ as in the row's ceʼa /tʃʼeʔa, haqqe /hakʼːe) [verifier: Confirmed: ʧʼulunkʼiʧʧo 'nail' (culunqichcho), example 'This is a fingernail'. Source author corrected.]
+    shy: ["iccer", "itʃːər"],  // fr.wiktionary, Chaoui entry (kaikki.org frwiktionary Chaoui dump) "iccer (Chaoui) nom: Ongle" https://fr.wiktionary.org/wiki/iccer; IPA: row spelling rule: cc = tʃː (mucc /mutʃː), e = ə
+    egl: ["ónngia", "ˈondʒa"],  // Wiktionary (Emilian entry, via kaikki.org) "ónngia noun: fingernail, toenail — IPA /ˈond͡ʒa/" https://en.wiktionary.org/wiki/ónngia; IPA: source IPA
   }
 };

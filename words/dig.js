@@ -548,6 +548,10 @@ WORDS.dig = {
     kab: "plain",
     vec: "cavare",
     shn: "plain",
+    sco: "plain",
+    kbd: "plain",
+    grt: "plain",
+    kea: "cavare",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1064,5 +1068,9 @@ WORDS.dig = {
     kab: ["eɣz", "əɣz"],  // Dallet, Dictionnaire kabyle-français 1982, root ƔZ "+ eɣz ... yeqqaz ; ur iɣiz -laɣuzi ... || Creuser. Fouiller" https://archive.org/details/dictionnaire-kabyle-francais; IPA: row rules e→ə, ɣ kept (enɣ /ənɣ/)
     vec: ["scavàr", "skaˈvar"],  // G. Boerio, Dizionario del dialetto veneziano (2nd ed. 1867) "SCAVÀR, v. Scavare." https://archive.org/details/dizionariodeldi00boergoog; IPA: row style for -àr infinitives (magnàr /maˈɲar/, cantar /kanˈtar/)
     shn: ["မုၵ်း", "muk˥"],  // SEAlang Shan dictionary "မုၵ်း muk4 verb dig, delve, ၶုတ်း" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 4 = ˥
+    sco: ["howk", "hʌuk"],  // Dictionaries of the Scots Language, SND 'Howk v., n.1' (+ en.wiktionary howk 'to dig') "HOWK, verb ... [Scots hʌuk; Insular Scots hɔk; Galloway hok] I. v. 1. To dig, delve the soil ... General Scots." https://dsl.ac.uk/entry/snd/howk_v_n1; IPA: DSL bracketed pronunciation 'Scots hʌuk' (general Scots value)
+    kbd: ["тӏын", "tʼən"],  // en.wiktionary тӏын (East Circassian), via kaikki.org dump "тӏын (verb) [tʼən] — to dig" IPA: Wiktionary pronunciation [tʼən]; -н infinitive as row шхэн /ʃxan/
+    grt: ["cho·a", "tʃoʔa"],  // en.wiktionary cho·a (Garo), via kaikki.org dump "cho·a (verb) — to dig" https://en.wiktionary.org/wiki/cho·a; IPA: Row orthography rule: ch = tʃ, raised dot = ʔ, -a citation form, exactly as row cha·a /tʃaʔa/ 'eat'
+    kea: ["koba", "ˈkoba"],  // en.wiktionary koba (Kabuverdianu), via kaikki.org dump "koba (verb) — to dig" https://en.wiktionary.org/wiki/koba; IPA: Phonemic ALUPEC spelling, penultimate stress, bare verb like row kume /ˈkume/
   }
 };

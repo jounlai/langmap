@@ -645,6 +645,9 @@ WORDS.see = {
     lg: "plain",
     sid: "plain",
     mos: "plain",
+    mak: "plain",
+    egl: "weyd",
+    mnw: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1269,5 +1272,8 @@ WORDS.see = {
     lg: ["okulaba", "okulaba"],  // English-Luganda dictionary (Caezaria Public Library, 2008) "see okulaba" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule; infinitive oku- as the row's okulya
     sid: ["laʼi", "laʔi"],  // Dictionaria, Sidaama dictionary "laʔi | la’i | Verb | see; regard; test" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword laʔi; apostrophe written ʼ as in the row (suʼma)
     mos: ["yã", "jã"],  // SIL Webonary Mooré dictionary "yã1 v :: voir, constater | see, take note | trouver | find, consider" https://cloud-api.webonary.org/v1/search/entry/moore?text=see; IPA: Row orthography rule (the row's drink is yũ jũ)
+    mak: ["acciniʼ", "aˈtʃːiniʔ"],  // en.wiktionary acciniʼ (Makasar): semi-transitive of ciniʼ 'to see', IPA [aˈcːiniʔ]; ciniʼ /ˈciniʔ/ "ciniʼ verb: to see; to have vision or eyesight — IPA /ˈciniʔ/" https://en.wiktionary.org/wiki/ciniʼ; IPA: source IPA; c written tʃ as in the row (caʼdi /ˈtʃaʔdi) [verifier: The word is confirmed, but the row cites verbs in their prefixed active form (attinro, angnganre, angnginung). Wiktionary gives acciniʼ as the active form of ci]
+    egl: ["vàdder", "ˈvader"],  // Wiktionary (Emilian entry, via kaikki.org) "vàdder verb: to see — IPA /ˈvader/" https://en.wiktionary.org/wiki/vàdder; IPA: source IPA
+    mnw: ["ညာတ်", "ɲa̤t"],  // Wiktionary (Mon entry, via kaikki.org) "ညာတ် verb: to see — IPA /ɲa̤t/" https://en.wiktionary.org/wiki/ညာတ်; IPA: source IPA (breathy mark as in row ဂး /kɛ̤h)
   }
 };

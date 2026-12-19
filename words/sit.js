@@ -610,6 +610,9 @@ WORDS.sit = {
     mos: "plain",
     pcc: "nang",
     gsw: "sed",
+    egl: "sed",
+    mni: "plain",
+    mnw: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1191,5 +1194,8 @@ WORDS.sit = {
     mos: ["zĩndi", "zĩndi"],  // SIL Webonary Mooré dictionary "zĩndi1 v :: s'asseoir, s'installer, habiter | take a seat, sit down, get into a sitting position" https://cloud-api.webonary.org/v1/search/entry/moore?text=sit; IPA: Row orthography rule
     pcc: ["nangh", "nɐŋ˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "nangh v :: Sit." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=sit; IPA: Row rule: short a before ng = ɐ (ndangl ɗɐŋ˨˦), tone h = ˧
     gsw: ["sitze", "ˈsɪtsə"],  // IE-CoR, German: Bernese, meaning SIT "German: Bernese sit | sitze | sɪtsə" https://iecor.clld.org/; IPA: IE-CoR; initial stress mark as the row's verbs (ässe ˈæsə)
+    egl: ["sêder", "ˈseːder"],  // Wiktionary Emilian entry 'sêder' (Kaikki Emilian dump) "sêder (verb) /ˈseːder/ :: to sit" https://kaikki.org/dictionary/Emilian/; IPA: dictionary IPA as given; infinitive like row's magnèr/bevvre
+    mni: ["ꯐꯝꯕ", "pʰɐmbə"],  // Wiktionary Manipuri entry 'ꯐꯝ' (Kaikki Manipuri dump) "ꯐꯝ (verb) [pʰɐm] :: to sit" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA from dictionary + citation suffix -ꯕ -bə as in row eat ꯆꯥꯕ tʃábə (root ꯆꯥ)
+    mnw: ["ဂဇုန်", "həcùn"],  // Wiktionary Mon entry 'ဂဇုန်' (Kaikki Mon dump) "ဂဇုန် (verb) /həcùn/ :: to sit" https://kaikki.org/dictionary/Mon/; IPA: dictionary IPA as given
   }
 };

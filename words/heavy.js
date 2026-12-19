@@ -607,6 +607,7 @@ WORDS.heavy = {
     zh_kf: "zhong",
     ee: "plain",
     luo: "plain",
+    egl: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1189,5 +1190,6 @@ WORDS.heavy = {
     zh_kf: ["重", "tʂuəŋ˧˩˨"],  // MCPDict 開封 "重 tʂuəŋ5 '轻*重*' (tʂʰuəŋ2 = 重复)" https://mcpdict.sourceforge.io/; IPA: MCPDict 去声 5 = row 去声 ˧˩˨ (树 ʂu˧˩˨, 坐 tsuo˧˩˨); uəŋ as row 东 tuəŋ. The source has the reading and the 轻重 sense only; no Kaifeng word list was found
     ee: ["kpekpe", "kpekpe"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'heavy a. kpekpe'; Basic Course 'kpé to be heavy'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA, tones not marked (row kpe /kpe 'stone')
     luo: ["mapek", "mapek"],  // Odaga, English-Dholuo Dictionary (1997) "'heavy (adj) mapek, matek.'" https://archive.org/details/eng-dho; IPA: ma- adjective, like row good maber /maber
+    egl: ["paiṡ", "pajz"],  // Wiktionary Emilian 'paiṡ' (Kaikki) "paiṡ (adj) /ˈpajz/ :: heavy" https://kaikki.org/dictionary/Emilian/; IPA: dictionary IPA as given [verifier: Entry confirmed: paiṡ (adj) heavy /ˈpajz/. The stress mark is dropped because the row writes monosyllables without one (fôg foɡ, pan paŋ, côr koːr)]
   }
 };

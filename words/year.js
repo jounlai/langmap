@@ -693,6 +693,8 @@ WORDS.year = {
     bug: "taqun",
     bew: "taqun",
     pam: "plain",
+    mni: "kum",
+    shy: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1364,5 +1366,7 @@ WORDS.year = {
     bug: ["taung", "tauŋ"],  // ABVD (lexibank abvd), Buginese (Soppeng dialect) "Buginese (Soppeng) year: tauŋ" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form. Spelled with ng = ŋ, as in the row (lotong /lotoŋ/).
     bew: ["taon", "ˈtaon"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) year: taon" https://abvd.eva.mpg.de/; IPA: ABVD form. Penultimate stress as in the row.
     pam: ["banua", "bəˈnwa"],  // en.wiktionary banua (Kapampangan): senses sky, heaven, glory, year, age; ABVD Kapampangan #33 169_year 'bánwa' / 'banua' [=128 sky] "Kapampangan year: bánwa (second entry: banua)" https://abvd.eva.mpg.de/; IPA: ABVD's acute accent marks stress on the first syllable. The row marks stress with ˈ. [verifier: The word is confirmed, but the row's sky cell already has the same word as banua /bəˈnwa/, and ABVD marks year as the same word as sky. Write it the same way as]
+    mni: ["ꯀꯨꯃ", "kumɐ"],  // en.wiktionary (Kaikki dump, Manipuri) ꯀꯨꯃ "ꯀꯨꯃ (noun) 'year'; IPA [kumɐ]" https://en.wiktionary.org/wiki/ꯀꯨꯃ; IPA: Wiktionary IPA (the row also writes ɐ, cf. sand ꯂꯩꯉꯣꯏ /lɐjŋoi/)
+    shy: ["aseggwas", "asəɡʷːas"],  // fr.wiktionary (Kaikki frwiktionary dump, Chaoui) aseggwas "aseggwas (nom) 'Année.' (plurals isegwisa, isugwasen)" https://fr.wiktionary.org/wiki/aseggwas; IPA: Row's Berber Latin orthography rules: e = ə, doubled consonant = ː (asemmaḍ /asəmːadˤ/, asegna /asəɡna/) [verifier: fr.wiktionary Chaoui aseggwas 'Année' is confirmed. The row writes geminate ggw as ɡʷː (azeggwaɣ /azəɡʷːaɣ/), so the IPA should be asəɡʷːas, not asəɡːwas.]
   }
 };

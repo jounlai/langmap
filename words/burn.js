@@ -524,6 +524,9 @@ WORDS.burn = {
     wuu_wz: "plain",
     luo: "plain",
     sid: "plain",
+    sc: "plain",
+    egl: "plain",
+    quz: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1014,5 +1017,8 @@ WORDS.burn = {
     wuu_wz: ["烧", "ɕiɛ˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'burn' "Wenzhou burn 燒 ɕiɛ⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧
     luo: ["wangʼo", "waŋo"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "burn (n), wang. (vt & i) wang'o, rewo, chinye mach" https://archive.org/details/eng-dho; IPA: row orthography rule (ngʼ→ŋ); -o verb form like chiemo
     sid: ["giiri", "ɡiːri"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry giiri "giiri, Verb — burn (tr); torture" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; related to the row's giira 'fire' [verifier: Confirmed in CLDF senses: giiri 'burn (tr); torture'. Source author corrected.]
+    sc: ["brugiare", "bruˈdʒare"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry brugiàre (var. abbrugiai, brujare, brusare, brusiare, bruxare) "brugiàre, vrb: abbrugiai, brujare, brusare, brusiare, bruxare Definition passare o fàere a fogu, calare a chinisu sa cosa ... Translations ... German verbrennen, brennen" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/bruciare; IPA: gi = /dʒ/, stress on à as marked in Puddu; infinitive -are like row mandigare /mandiˈɡare/
+    egl: ["bruṡèr", "bruˈzɛːr"],  // en.wiktionary bruṡèr (Emilian, Bologna), via kaikki.org dump "bruṡèr (verb) /bruˈzɛːr/ — to burn [Bologna]" https://en.wiktionary.org/wiki/bruṡèr; IPA: Wiktionary IPA
+    quz: ["ruphay", "ˈɾupʰaj"],  // en.wiktionary ruphay (Quechua; alt. form rupay): verb, intransitive, 'to burn, sting, be hot' "ruphay (verb, intransitive) — to burn, sting, be hot; (noun) heat, burn; fever; sun" https://en.wiktionary.org/wiki/ruphay; IPA: Regular Southern Quechua orthography with penultimate stress, ph = pʰ as in row mikhuy /ˈmikʰuj/; the aspirate spelling is the Cusco–Collao form [verifier: The word is confirmed: Wiktionary ruphay (verb) 'to burn, sting, be hot'. The row writes r as ɾ (rinri ˈɾinɾi, runtu ˈɾuntu, yawar ˈjawaɾ; ruru is the only exce]
   }
 };

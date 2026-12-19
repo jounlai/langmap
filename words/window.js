@@ -860,6 +860,11 @@ WORDS.window = {
     yue_nn: "chuang",
     zh_km: "chuang",
     zh_nj: "chuang",
+    wuu_jh: "plain",
+    nan_pn: "chuang",
+  },
+  family2: {
+    wuu_jh: "chuang",
   },
   routes: {
     wind: {"color":"#0891b2","emoji":"🌬️","en":"built on the wind (window, vindue, ventana)","ja":"風からできた語（window, vindue, ventana）","ko":"바람에서 나온 말 (window, vindue, ventana)","zh":"由“风”构成（window, vindue, ventana）","yue":"由「風」構成（window, vindue, ventana）","vi":"tạo từ chữ gió (window, vindue, ventana)","th":"สร้างจากคำว่าลม (window, vindue, ventana)","id":"dibentuk dari kata angin (window, vindue, ventana)","hi":"हवा के शब्द से बना (window, vindue, ventana)","de":"vom Wind gebildet (window, vindue, ventana)","fr":"construit sur le vent (window, vindue, ventana)","it":"costruito sul vento (window, vindue, ventana)","es":"formado sobre el viento (window, vindue, ventana)","pt":"formado sobre o vento (window, vindue, ventana)","ru":"построено на слове для ветра (window, vindue, ventana)","uk":"побудоване на слові для вітру (window, vindue, ventana)","ar":"مبني على الريح (window, vindue, ventana)","he":"בנוי על הרוח (window, vindue, ventana)","sw":"limejengwa juu ya upepo (window, vindue, ventana)"},
@@ -1670,5 +1675,7 @@ WORDS.window = {
     yue_nn: ["窗口", "tʃʰœŋ˥˥ hɐu˧˥"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 + MCPDict 南寧 readings "["Nanning"] = { "窗口", "窗眼", "窗戶", "窗" }; MCPDict 南寧 窗 tʃʰœŋ55 [窗戶, 門窗], 口 hɐu35" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Nanning readings, 陰平 55 → ˥˥, 陰上 35 → ˧˥
     zh_km: ["窗户", "tʂʰuᴀ̃˦˦ xu˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 + MCPDict 昆明 readings "["Kunming"] = { "窗戶" }; MCPDict 昆明 窗 tʂʰuᴀ̃44, 戶 xu212" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Kunming readings, same notation as row (蓝 lᴀ̃, 书 ʂu˦˦, 大 tᴀ˨˩˨)
     zh_nj: ["窗户", "tʂʰuã˧˩ xu˦"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 + MCPDict 南京 readings "["Nanjing"] = { "窗戶", "窗子" }; MCPDict 南京 窗 tʂʰuã31, 户 xu44" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Nanjing readings; 去声 written ˦ to match the row's own 去声 notation (全部 pu˦, 树皮 ʂu˦)
+    wuu_jh: ["槛头 / 窗门", "kʰã˥˧˥ diu˧˩˧ / tɕʰyɑŋ˧˧˦ məŋ˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Jinhua) + MCPDict 金華.tsv "["Jinhua"] = { "檻頭", "檻頭門", "窗門" }; MCPDict 金華: 檻 kʰã3; 頭 diu2 (1); 窗 tɕʰyɑŋ1; 門 məŋ2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict readings mapped to row tones (1 ˧˧˦, 2 ˧˩˧, 3 ˥˧˥); 头 as diu˧˩˧, as the row writes it in 鼻头/石头/日头
+    nan_pn: ["窗仔", "tʰaŋ˧˧ a˦˦˥"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Malaysia-MN = Penang) + MCPDict 檳城閩南話.tsv; en.wiktionary 窗仔 (Hokkien thang-á 'window') "["Malaysia-MN"] = { "窗仔" }; MCPDict 檳城: 窗 tʰeŋ1 / tʰaŋ1; 窗仔 POJ thang-á" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: Colloquial tʰaŋ (thang-á); tone 1 = row ˧˧; the row already writes 仔 a˦˦˥ (囡仔)
   },
 };

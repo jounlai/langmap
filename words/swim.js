@@ -512,6 +512,8 @@ WORDS.swim = {
     bew: "plain",
     shn: "plain",
     nan_hai: "you",
+    mak: "plain",
+    mnw: "plain",
   },
   family2: {
     hsn: "you",
@@ -988,5 +990,7 @@ WORDS.swim = {
     bew: ["ngoyor", "ŋɔjɔr"],  // en.wiktionary Betawi ngoyor (kaikki.org dump) "ngoyor verb /ŋɔjɔr/ — to swim" https://en.wiktionary.org/wiki/ngoyor; IPA: Wiktionary IPA
     shn: ["လုၺ်းၼမ်ႉ", "luj˥ nam˦˨ˀ"],  // SEAlang Shan dictionary "လုၺ်းၼမ်ႉ luj4 nam5 verb swim" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 4 (း) = ˥, tone 5 (ႉ) = ˦˨ˀ, ၼမ်ႉ as row water /nam˦˨ˀ/
     nan_hai: ["游水", "ziu˧˩ tui˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Haikou: 游水); MCPDict 海口 "["Haikou"] = { "游水" }; MCPDict 海口 游 ziu2(31), 水 tui3(213)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: MCPDict readings; 水 matches row water /tui˨˩˧/
+    mak: ["aʼlange", "aʔˈlaŋe"],  // Wiktionary (Makasar entry, via kaikki.org) "aʼlange verb: to swim" https://en.wiktionary.org/wiki/aʼlange; IPA: row spelling rule: ʼ = ʔ, ng = ŋ, penultimate stress (attinro /atˈtinro)
+    mnw: ["ၜိၚ်", "bəɲ"],  // Wiktionary (Mon entry, via kaikki.org) "ၜိၚ် verb: to swim — IPA /bəɲ/" https://en.wiktionary.org/wiki/ၜိၚ်; IPA: source IPA
   }
 };

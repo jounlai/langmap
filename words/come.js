@@ -641,6 +641,7 @@ WORDS.come = {
     bci: "plain",
     luo: "plain",
     sid: "plain",
+    kok: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1256,5 +1257,6 @@ WORDS.come = {
     bci: ["bla", "bla"],  // fr.wiktionary 'bla' (Baoulé), via kaikki.org frwiktionary "Verbe: Venir. « Aya bla la » Aya vient dormir. Prononciation [bla]" https://fr.wiktionary.org/wiki/bla; IPA: source IPA [bla], tone dropped as the row does
     luo: ["biro", "biro"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "come, comes, coming, came (vi) biro." https://archive.org/details/eng-dho; IPA: row orthography rule
     sid: ["dayi", "daji"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000189 "daí (official orthography dayi), Verb — come" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria headword/orthography; citation form root+i as in the row's hayishshi 'wash' (also from Dictionaria) [verifier: Confirmed: daí 'come', official orthography dayi. The y→j IPA matches the row's hayishshi /hajiʃːi, whose Dictionaria headword is haiʃʃi. Source author correcte]
+    kok: ["येव्चे", "jeʋtʃɛ"],  // en.wiktionary (Kaikki dump, Konkani) येव्चे "येव्चे (verb) 'to come'; IPA /jeʋ.t͡ʃɛ/" https://en.wiktionary.org/wiki/येव्चे; IPA: Wiktionary IPA, dot and tie bar removed; same -व्चे infinitive as the row's drink पियेव्चे /pijeʋtʃe/
   }
 };

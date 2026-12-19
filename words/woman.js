@@ -788,6 +788,8 @@ WORDS.woman = {
     zh_wh: "nu",
     zh_zz: "nu",
     wuu_wz: "plain",
+    kbd: "plain",
+    kea: "mulier",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1548,5 +1550,7 @@ WORDS.woman = {
     zh_wh: ["女人", "y˦˨ nən˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/女人 (Wuhan: 女的, 女人 ...); readings Module:zh/data/dial-pron and MCPDict 武漢話 (《武汉方言研究》) "dial-syn ["Wuhan"] = { "女的", "女人", "女將", ... }; dial-pron Wuhan 女 y42, 人 nən213 (MCPDict 女 y 白 / ny 文)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/女人; IPA: Wuhan tones 上42, 陽平213 as in row (牛奶 niou˨˩˧ nai˦˨)
     zh_zz: ["女的", "ny˥˧ ti"],  // Wiktionary Module:dialect synonyms/zh/女人 (Zhengzhou: 娘兒們, 女的); reading Module:zh/data/dial-pron "dial-syn ["Zhengzhou"] = { "娘兒們", "女的" }; dial-pron Zhengzhou 女 ny53" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/女人; IPA: Row writes Zhengzhou 上 as ˥˧ (奶 nai˥˧) and neutral suffix untoned (闺女 kuei˨˦ ny); same pattern as zh_tj 女的 ny˩˧ ti
     wuu_wz: ["老娘客", "lɜ˧˦ ȵiaŋ˧˩ kʰa˧˩˧"],  // lexibank liusinitic Wenzhou 'woman' + beidasinitic Wenzhou 'woman' "liu Wenzhou woman 老娘客 lə²⁴⁻² ȵiaŋ³⁴¹⁻⁴⁴ kʰa⁴¹; beida Wenzhou 402_woman 老迎客 lɜ²⁴ȵiaŋ³¹kʰa²³" https://github.com/lexibank/liusinitic; IPA: Beida citation tones mapped to row: 24 = ˧˦ (老公 lɜ˧˦), 31 = ˧˩, ru 23 = ˧˩˧ (脚 tɕa˧˩˧)
+    kbd: ["бзылъхугъэ", "bzəɬxʷəʁa"],  // en.wiktionary бзылъхугъэ (East Circassian/Kabardian), via kaikki.org "бзылъхугъэ noun [bzəɬxʷəʁa] — woman. Compare West Circassian бзылъфыгъэ. (фыз and цӏыхубз are also glossed 'woman')" IPA: Wiktionary IPA [bzəɬxʷəʁa]
+    kea: ["mudjér", "muˈdʒɛɾ"],  // en.wiktionary mudjér (Kabuverdianu), via kaikki.org Kabuverdianu dump "mudjér noun — 1. woman 2. wife. Derived from Portuguese mulher." https://en.wiktionary.org/wiki/mudjér; IPA: ALUPEC spelling: dj = dʒ, é = stressed ɛ, r = ɾ as in the row (ursu /ˈuɾsu)
   }
 };

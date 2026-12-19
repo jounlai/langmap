@@ -663,6 +663,12 @@ WORDS.neck = {
     ee: "plain",
     luo: "plain",
     lg: "kingo",
+    wuu_jh: "keng",
+    hsn_hy: "keng",
+    wuu_hz: "plain",
+    li: "halsaz",
+    sco: "halsaz",
+    fon: "plain",
   },
   family2: {
     fax: "collum",
@@ -1305,5 +1311,11 @@ WORDS.neck = {
     ee: ["kɔ", "kɔ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'neck n kɔ, vume, kɔvu-' (OCR 'ko, vume, kovu-')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA
     luo: ["ngʼut", "ŋut"],  // Odaga, English-Dholuo Dictionary (Lake Publishers 1997, archive.org eng-dho) "'neck (n) ng'ut.'" https://archive.org/details/eng-dho; IPA: row ngʼ → ŋ (chiengʼ /tʃiɛŋ, wangʼ /waŋ)
     lg: ["ensingo", "ensiŋɡo"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762), body-part list items 19–20 + English–Luganda dictionary ('neck ensikya, ensingo'; 'throat obulago') "'4. Obulago - obulago - neck - necks'" https://archive.org/details/ERIC_ED402762; IPA: 1947 standard orthography: single vowels short (Tucker, intro to A Luganda-English Dictionary 1952); g → ɡ [verifier: One lesson in the manual glosses Obulago as 'neck', but its own body-part list pairs '19. throat' with 'obulago/ omumiro' and '20. neck' with 'ensingo'. The Eng]
+    wuu_jh: ["项颈", "ɑŋ˥˧˥ tɕiŋ˥˧˥"],  // en.wiktionary Module:dialect synonyms/zh/脖子 (Jinhua) + MCPDict 金華.tsv "["Jinhua"] = { "項頸" }; MCPDict 金華: 項 ɑŋ3; 頸 tɕiŋ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/脖子; IPA: MCPDict readings; tone 3 = row ˥˧˥ (36 row cells agree)
+    hsn_hy: ["颈筋", "tɕian˧˧ tɕin˦˦˥"],  // en.wiktionary Module:dialect synonyms/zh/脖子 (Hengyang) + MCPDict 衡陽.tsv "["Hengyang"] = { "頸筋" }; MCPDict 衡陽: 頸 tɕian3- (colloquial) / tɕin3= (literary); 筋 tɕin1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/脖子; IPA: Colloquial reading of 頸 for a colloquial word, as the row does (水 ɕy); tone 3 = row ˧˧, tone 1 = row ˦˦˥
+    wuu_hz: ["脖子", "bəʔ˨ tsɿ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/脖子 (Hangzhou) + MCPDict 杭州.tsv "["Hangzhou"] = { "脰頸", "脖子" }; MCPDict 杭州: 脖 bəʔ8; 子 tsɿ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/脖子; IPA: MCPDict readings; tone 8 = row ˨, row already writes 子 tsɿ˥˧. Only 脖子 recorded: 脰 has no Hangzhou reading in MCPDict
+    li: ["hals", "hals"],  // en.wiktionary (Kaikki dump, Limburgish) Hals "Hals (noun) 'neck'; 'throat; front side of the neck'; IPA /hals/, [hɑl(t)s]" https://en.wiktionary.org/wiki/Hals#Limburgish; IPA: Wiktionary phonemic IPA; lowercase surface as the row writes nouns
+    sco: ["hause", "hɑːs"],  // en.wiktionary (Kaikki dump, Scots) hause "hause (noun) 'neck, throat, gullet'; IPA [hɑːs], [hɔːs], [haːs] (Insular/Northern)" https://en.wiktionary.org/wiki/hause; IPA: Wiktionary IPA, first (general) variant
+    fon: ["kɔ", "kɔ"],  // fr.wiktionary (Kaikki frwiktionary dump, Fon) kɔ "kɔ (nom) 'Cou.'" https://fr.wiktionary.org/wiki/kɔ; IPA: Fon orthography is phonemic; surface = IPA as in the row's zo /zo/, nɔ /nɔ/
   }
 };

@@ -524,6 +524,11 @@ WORDS.all = {
     lg: "plain",
     mos: "plain",
     pcc: "plain",
+    egl: "totus",
+    kbd: "plain",
+    aa: "plain",
+    mak: "plain",
+    iba: "samuha",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1008,5 +1013,10 @@ WORDS.all = {
     lg: ["bonna", "bonːa"],  // English-Luganda dictionary (Caezaria Public Library, 2008) "all bonna, byonna, ffena" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: a doubled consonant is long (ennyumba eɲːumba). bonna is the class-2 (people) agreement, as in 'all the children'
     mos: ["fãa", "fãː"],  // SIL Webonary Mooré dictionary "fãa adj :: tout, tous, sans exception | all, every, absolutely all" https://cloud-api.webonary.org/v1/search/entry/moore?text=all; IPA: Row orthography rule (double vowel = ː)
     pcc: ["leeux", "leːu˧˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "leeux1 q :: All." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=all; IPA: Row rule: ee = eː, tone x = ˧˩
+    egl: ["tótt", "tot"],  // en.wiktionary tótt (Emilian), via kaikki.org Emilian dump "tótt det /ˈtot/ — all (Bologna, masculine). From Latin totus." https://en.wiktionary.org/wiki/tótt; IPA: Wiktionary IPA /ˈtot/; stress mark dropped on the monosyllable as in the row (òs /ɔːs, pan /paŋ)
+    kbd: ["псори", "psawri"],  // en.wiktionary псори (East Circassian/Kabardian), via kaikki.org "псори adv [psawri] — all. Compare West Circassian пстэури." IPA: Wiktionary IPA [psawri]
+    aa: ["ummaan", "umˈmaːn"],  // en.wiktionary ummaan (Afar), via kaikki.org Afar dump "ummaan det /umˈmaːn/ [ʔʊmˈmaːn] — all, every" https://en.wiktionary.org/wiki/ummaan; IPA: Wiktionary phonemic IPA /umˈmaːn/
+    mak: ["ngaseng", "ˈŋaseŋ"],  // en.wiktionary ngaseng (Makasar), via kaikki.org Makasar dump "ngaseng adv /ˈŋaseŋ/ [ˈŋã.sẽŋ] — all; altogether; everyone. Inherited from Proto-South Sulawesi *asaŋ ('all'). (variant aseng /ˈaseŋ/)" https://en.wiktionary.org/wiki/ngaseng; IPA: Wiktionary phonemic IPA /ˈŋaseŋ/
+    iba: ["semua", "səmua"],  // en.wiktionary semua (Iban), via kaikki.org Iban dump "semua det /səmua/ — all. Borrowed from Malay semua." https://en.wiktionary.org/wiki/semua; IPA: Wiktionary IPA /səmua/
   }
 };

@@ -559,6 +559,10 @@ WORDS.cold = {
     aln: "plain",
     luo: "plain",
     min: "plain",
+    mfe: "frigidus",
+    sc: "frigidus",
+    mak: "plain",
+    grt: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1078,5 +1082,9 @@ WORDS.cold = {
     aln: ["ftoftë", "ftɔːft"],  // English Wiktionary 'ftohtë' (Gheg /ˈftɔːft/) + 'ftoftë' (alternative form of ftohtë) "ftohtë adj 'cold': Tosk /ˈftɔhtə/; Gheg /ˈftɔːft/, /ˈftɔːfət/; ftoftë 'alternative form of ftohtë (cold)'" https://en.wiktionary.org/wiki/ftohtë; IPA: Wiktionary Gheg /ˈftɔːft/ [verifier: The word is confirmed. The row does not mark stress on monosyllables (qen /cen/, kuq /kuc/), so the stress mark is dropped.]
     luo: ["mangʼich", "maŋitʃ"],  // Odaga, English-Dholuo Dictionary (1997) "cold (n) ng'ich. (adj) mang'ich." https://archive.org/details/eng-dho; IPA: Row rules ngʼ = ŋ and ch = tʃ. The ma- adjective form matches the row's good, maber.
     min: ["dingin", "diŋin"],  // ABVD, Minangkabau "Minangkabau cold: diŋin" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form. The bare adjective matches the row's good, rancak.
+    mfe: ["fre", "fʁe"],  // Wiktionary (Mauritian Creole entry, via kaikki.org) "fre adj: chilly, chilled, cold, fresh — IPA /fɰe/" https://en.wiktionary.org/wiki/fre; IPA: source IPA; r written ʁ as in the row (frwi /fʁwi, bwar /bwaʁ)
+    sc: ["frittu", "ˈfrittu"],  // Wiktionary (Sardinian entry, via kaikki.org) "frittu adj: cold — IPA /ˈfrittu/" https://en.wiktionary.org/wiki/frittu; IPA: source IPA
+    mak: ["dinging", "ˈdiŋiŋ"],  // Wiktionary (Makasar entry, via kaikki.org) "dinging adj: cold — [ˈdiŋiŋ]" https://en.wiktionary.org/wiki/dinging; IPA: source transcription (phonetic = phonemic here)
+    grt: ["ka·sina", "kaʔsina"],  // Wiktionary (Garo entry, via kaikki.org) "ka·sina verb: to be cold, to colden" https://en.wiktionary.org/wiki/ka·sina; IPA: row spelling rule: raised dot = ʔ; stative -a form like the row's adjectives
   }
 };

@@ -611,6 +611,8 @@ WORDS.knee = {
     luo: "plain",
     ar_sy: "birk",
     shn: "plain",
+    kok: "plain",
+    mni: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1187,5 +1189,7 @@ WORDS.knee = {
     luo: ["chongʼ", "tʃoŋ"],  // Asenath Bole Odaga, English–Dholuo Dictionary (Lake Publishers, Kisumu 1997), archive.org eng-dho "knee (n) chong’." https://archive.org/details/eng-dho; IPA: row orthography rule (ch→tʃ, ngʼ→ŋ as in ratengʼ /ratɛŋ/, tongʼ /toŋ/)
     ar_sy: ["ركبة", "ˈrɪkbe"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English–Arabic vocabulary "knee, n. rikbi p. rikeb" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; feminine ending in the row's -e notation (ˈbisse, ˈʕadˤme) and ɪ in closed syllables as bɪnt/ʔɪʒr
     shn: ["ၶဝ်ႇ", "kʰaw˩"],  // SEAlang Shan dictionary (Cushing-based) "ၶဝ်ႇ kʰaw2 noun knee, ႁူဝ်ၶဝ်ႇ" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 2 (ႇ) = ˩ (ၶႆႇ /kʰaj˩/)
+    kok: ["धोंपर", "dʱompəɾ"],  // en.wiktionary धोंपर (Konkani), via kaikki.org Konkani dump "धोंपर noun [dʱompəɾ] — knee. Compare Marathi ढोपर (ḍhopar, 'knee')." https://en.wiktionary.org/wiki/धोंपर; IPA: Wiktionary IPA [dʱompəɾ]
+    mni: ["ꯈꯨ", "kʰu"],  // en.wiktionary ꯈꯨ (Manipuri), via kaikki.org Manipuri dump "ꯈꯨ noun [kʰu] — knee (distinct from verbs ꯈꯨ [kʰú] 'to be narrow', 'to cough')" https://en.wiktionary.org/wiki/ꯈꯨ; IPA: Wiktionary IPA [kʰu]
   }
 };

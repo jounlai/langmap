@@ -619,6 +619,8 @@ WORDS.skin = {
     bci: "plain",
     luo: "plain",
     sid: "plain",
+    mni: "plain",
+    kea: "pel",
   },
   family2: {
     tr: "teri",
@@ -1206,5 +1208,7 @@ WORDS.skin = {
     bci: ["wunnɛn", "wũnɛ̃"],  // fr.wiktionary 'wunnɛn' (Baoulé), via kaikki.org "Peau. « Konan le filie wunnɛn su » Konan a des rides sur la peau" https://fr.wiktionary.org/wiki/wunnɛn; IPA: row rule Vnn → Ṽn, final Vn → Ṽ (row: anunman /anũmã, nnɛn /nːɛ̃)
     luo: ["pien", "pien"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "skin (n) pien." https://archive.org/details/eng-dho; IPA: row orthography rule (ie as in manyien /maɲien)
     sid: ["googa", "ɡoːɡa"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry googa "googa, Noun — skin; hide" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: googa 'skin; hide'. Source author corrected.]
+    mni: ["ꯎꯟ", "ún"],  // en.wiktionary ꯎꯟ (Manipuri), via kaikki.org Manipuri dump "ꯎꯟ noun [ún] — skin (homograph ꯎꯟ [un] 'snow; ice')" https://en.wiktionary.org/wiki/ꯎꯟ; IPA: Wiktionary IPA [ún] with tone mark, as the row marks tone (ꯏ /í)
+    kea: ["peli", "ˈpeli"],  // en.wiktionary peli (Kabuverdianu), via kaikki.org Kabuverdianu dump "peli noun — skin. From Portuguese pele, Latin pellem." https://en.wiktionary.org/wiki/peli; IPA: ALUPEC spelling with default penultimate stress, as in the row
   }
 };

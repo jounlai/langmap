@@ -527,6 +527,10 @@ WORDS.worm = {
     shn: "plain",
     yue_nn: "plain",
     nan_hai: "yin",
+    egl: "plain",
+    kok: "kita",
+    tsg: "qulej",
+    mrw: "qulej",
   },
   family2: {
     pt_br: "wrmis",
@@ -1024,5 +1028,9 @@ WORDS.worm = {
     shn: ["မူင်ႈ", "moŋ˧˨"],  // SEAlang Shan dictionary "မူင်ႈ moŋ3 noun worm, any small animal without distinguishable bones, caterpillar" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 3 (ႈ) = ˧˨ (တဝ်ႈ /taw˧˨/)
     yue_nn: ["黄䘆", "wɔŋ˨˩ hyn˧˥"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (Nanning: 黃䘆); MCPDict 南寧 "["Nanning"] = { "黃䘆" }; MCPDict 南寧 黃 wɔŋ21, 䘆 hyn35 [(語)黃䘆, 蚯蚓]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: MCPDict readings, colloquial reading given specifically for 黃䘆
     nan_hai: ["涂蚓", "hɔu˧˩ hun˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (Haikou: 塗蚓, 餌龍); MCPDict 海口 "["Haikou"] = { "塗蚓", "餌龍" }; MCPDict 海口 塗 hɔu31 [白, 泥土], 蚓 hun213 [塗蚓: 蚯蚓]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: MCPDict colloquial readings, 蚓 glossed specifically as 塗蚓 'earthworm'
+    egl: ["lunbrîg", "luŋˈbriːɡ"],  // Wiktionary Emilian entry 'lunbrîg' (Kaikki Emilian dump) "lunbrîg (noun) /luŋˈbriːɡ/ :: earthworm" https://kaikki.org/dictionary/Emilian/; IPA: dictionary IPA as given
+    kok: ["किडो", "kiɖo"],  // Wiktionary Konkani entry 'किडो' (Kaikki Konkani dump) "किडो (noun) :: insect | worm" https://kaikki.org/dictionary/Konkani/; IPA: regular Devanagari reading (कि ki + डो ɖo), final -o as in row दर्यो dəɾjo; one word for worm and insect counts
+    tsg: ["ūd", "ʔuːd"],  // Wiktionary Tausug entry 'ūd' (Kaikki Tausug dump) "ūd (noun) /ʔuːd/, [ˈʔuːd̪̚] :: worm" https://kaikki.org/dictionary/Tausug/; IPA: dictionary phonemic IPA as given
+    mrw: ["oled", "oləd"],  // Wiktionary Maranao entry 'oled' (Kaikki Maranao dump) "oled (noun) :: worm" https://kaikki.org/dictionary/Maranao/; IPA: Maranao orthography e = ə, as in row makineg makinəɡ, begas bəɡas
   }
 };

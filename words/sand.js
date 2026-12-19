@@ -663,6 +663,9 @@ WORDS.sand = {
     wuu_sz: "sha",
     zh_jn: "sha",
     luo: "plain",
+    li: "samdaz",
+    mak: "plain",
+    egl: "sabulum",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1299,5 +1302,8 @@ WORDS.sand = {
     wuu_sz: ["沙", "so˦˦"],  // Lexibank liusinitic (Liu 2007), Suzhou, concept 107_sand "Suzhou 107_sand: so⁴⁴ 沙" https://github.com/lexibank/liusinitic; IPA: source IPA so⁴⁴ = row yinping ˦˦ (山 /sᴇ˦˦)
     zh_jn: ["沙子", "ʂa˨˩˧ tsɿ"],  // Lexibank liusinitic (Liu 2007), Jinan, concept 107_sand "Jinan 107_sand: ʂa²¹⁴⁻²¹ tsɿ⁰ 沙子" https://github.com/lexibank/liusinitic; IPA: source; yinping ˨˩˧ and toneless 子 as in the row's 肚子 /tu˥˥ tsɿ
     luo: ["kwoyo", "kwojo"],  // Odaga, English–Dholuo Dictionary 1997 "sand (n) kwoyo." https://archive.org/details/eng-dho; IPA: row rule y→j (miyo /mijo/, kayo /kajo/)
+    li: ["zandj", "zaɲɟ"],  // fr.wiktionary (Kaikki frwiktionary dump, Limbourgeois) zandj "zandj (nom) 'Sable.'" https://fr.wiktionary.org/wiki/zandj; IPA: Orthography rule the row uses: -ndj = /ɲɟ/ as in the row's handj /haɲɟ/
+    mak: ["kassiʼ / bone", "ˈkasːiʔ / ˈbone"],  // en.wiktionary (Kaikki dump, Makasar) kassiʼ, bone "kassiʼ (noun) 'sand' IPA /ˈkasːiʔ/; bone (noun) 'sand' IPA /ˈbone/" https://en.wiktionary.org/wiki/kassiʼ; IPA: Wiktionary phonemic IPA for both; geminate written ː as the row's ammaʼ /ˈamːaʔ/
+    egl: ["sâbia", "ˈsaːbja"],  // en.wiktionary (Kaikki dump, Emilian) sâbia "sâbia (noun) 'sand'; IPA /ˈsaːbja/" https://en.wiktionary.org/wiki/sâbia; IPA: Wiktionary IPA
   }
 };

@@ -604,6 +604,7 @@ WORDS.fly = {
     shi: "plain",
     dje: "plain",
     luo: "plain",
+    mni: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1176,5 +1177,6 @@ WORDS.fly = {
     shi: ["ⴰⵢⵍⵍ", "ajlː"],  // English Wiktionary 'ayll' (Tashelhit) + French Wiktionary 'ⴰⵢⵍⵍ' (Chleuh), via kaikki.org extracts "en: ayll verb 'to fly, to take flight' /ajlː/, from Proto-Berber *ayləl; fr: ⴰⵢⵍⵍ verbe 'Voler (oiseau).'" https://en.wiktionary.org/wiki/ayll; IPA: Wiktionary pronunciation /ajlː/; Tifinagh spelling from fr.wiktionary headword ⴰⵢⵍⵍ
     dje: ["deesi", "deːsi"],  // French Wiktionary 'deesi' (Zarma) "deesi verbe 'Voler (envoler).' (separate noun homonyms 'Silure', 'Hache')" https://fr.wiktionary.org/wiki/deesi; IPA: Row rule: doubled vowel = long (beeri /beːri/, taasi /taːsi/)
     luo: ["fuyo", "fujo"],  // Odaga, English–Dholuo Dictionary (Lake Publishers, Kisumu 1997), archive.org eng-dho "fly, flies, flying, flew, flown (vt & i) fuyo." https://archive.org/details/eng-dho; IPA: row orthography rule (y→j); -o verb form like the row's chiemo, madho
+    mni: ["ꯄꯥꯏꯕ", "paibə"],  // Wiktionary Manipuri entry 'ꯄꯥꯏ' (Kaikki Manipuri dump) "ꯄꯥꯏ (verb) [pai] :: to fly" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA from dictionary + citation suffix -ꯕ -bə as in row eat ꯆꯥꯕ
   }
 };

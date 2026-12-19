@@ -674,6 +674,8 @@ WORDS.flower = {
     zza: "gul",
     zh_km: "hua",
     ee: "plain",
+    sc: "flos",
+    grt: "plain",
   },
   family2: {
     ku: "gul",
@@ -1318,5 +1320,7 @@ WORDS.flower = {
     zza: ["vıl", "vɨl"],  // en.wiktionary Zazaki vıl (kaikki.org dump) "vıl noun [vɪˈl] — flower; from Proto-Iranian *wardah" https://en.wiktionary.org/wiki/vıl; IPA: row's rule ı = ɨ (gırd ɡɨɾd, pışt pɨʃt)
     zh_km: ["花", "xuᴀ˦˦"],  // Wiktionary dial-syn 花朵 (Kunming) + MCPDict 昆明 "Dialectal synonyms of 花朵: Kunming: 花; MCPDict 昆明 花 xuᴀ1" https://en.wiktionary.org/wiki/花; IPA: MCPDict 阴平 1 = row ˦˦ (天 tʰiɛ˦˦); MCPDict segmental form xuᴀ
     ee: ["seƒoƒo", "seɸoɸo"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'flower n. seƒoƒo' (OCR 'séfdfo')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row ƒ → ɸ (ƒukpo /ɸukpo)
+    sc: ["frore", "ˈfrore"],  // Wiktionary Sardinian entry 'frore' (Kaikki Sardinian dump) "frore (noun) /ˈfrore/ :: flower" https://kaikki.org/dictionary/Sardinian/; IPA: dictionary IPA as given
+    grt: ["bibal", "bibal"],  // Wiktionary Garo entry 'bibal' (Kaikki Garo dump) "bibal (noun) :: flower" https://kaikki.org/dictionary/Garo/; IPA: regular Garo romanization, letters read as in row (sagal saɡal, bila bila)
   }
 };

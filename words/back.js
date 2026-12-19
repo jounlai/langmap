@@ -583,6 +583,13 @@ WORDS.back = {
     nan_hai: "plain",
     luo: "plain",
     lg: "gongo",
+    egl: "plain",
+    rgn: "skina",
+    kok: "prsth",
+    mni: "plain",
+    aa: "plain",
+    mak: "plain",
+    kea: "costa",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1136,5 +1143,12 @@ WORDS.back = {
     nan_hai: ["胛脊", "ka˨˧ tsia˥˥"],  // MCPDict 海口 "胛 ka1 '*胛*脊:脊背'; 脊 tsia9 '胛*脊*:脊背'" https://mcpdict.sourceforge.io/; IPA: tone 1 = row ˨˧ (天 hi1 = row hi˨˧); tone 9 = row ˥˥ (百 ɓɛ9 = row ɓɛ˥˥, 血 hue9 = row hue˥˥)
     luo: ["ngʼech", "ŋetʃ"],  // Odaga, English-Dholuo Dictionary (1997) "'back (n) ng'ech, tok, onding''" https://archive.org/details/eng-dho; IPA: ngʼ → ŋ, ch → tʃ; e → e (row adek /adek; the row has some ɛ outliers)
     lg: ["omugongo", "omuɡoŋɡo"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762) "'15. Omugongo - emigongo - back - backs'" https://archive.org/details/ERIC_ED402762; IPA: row ng → ŋɡ (kirungi /tʃiruŋɡi), g → ɡ
+    egl: ["vétta", "ˈveta"],  // en.wiktionary vétta (Emilian), via kaikki.org Emilian dump "vétta noun /ˈveta/ — 1. life (Bologna) 2. back (body part) (Bologna), feminine" https://en.wiktionary.org/wiki/vétta; IPA: Wiktionary IPA /ˈveta/
+    rgn: ["schina", "ˈskiinɐ"],  // en.wiktionary schina (Romagnol); alt. form schéna "schina noun f, pl. schini — back. Pronunciation {{rgn-IPA}} [ˈskiinɐ]" https://en.wiktionary.org/wiki/schina; IPA: Wiktionary rgn-IPA [ˈskiinɐ] (the row already writes Rimini-style long vowels, e.g. pâ /pɤɤ̃)
+    kok: ["फाट", "faːʈ"],  // en.wiktionary फाट (Konkani), via kaikki.org Konkani dump "फाट noun f /fɑːʈ/ — back (rear of the body). From Sanskrit पृष्टि; cognate with Marathi पाठ, Hindi पीठ." https://en.wiktionary.org/wiki/फाट; IPA: Wiktionary IPA /fɑːʈ/, long a written aː as in the row (आवय /aːʋəj)
+    mni: ["ꯅꯝ", "nəm"],  // en.wiktionary ꯅꯝ (Manipuri), via kaikki.org Manipuri dump "ꯅꯝ noun [nɐm] — back" https://en.wiktionary.org/wiki/ꯅꯝ; IPA: Wiktionary IPA [nɐm]; ɐ written ə as in the row (ꯄꯨꯝꯅꯃꯛ [pumnɐmɐk] → pumnəmək)
+    aa: ["axca", "ˈaɖħa"],  // en.wiktionary axca (Afar), via kaikki.org Afar dump "axca noun /ˈaɖħa/ [ˈʔʌɖħʌ] — back, spine" https://en.wiktionary.org/wiki/axca; IPA: Wiktionary phonemic IPA /ˈaɖħa/ (x = ɖ as in the row kaxxá /kaɖɖa)
+    mak: ["dongkoʼ", "ˈdoŋkoʔ"],  // en.wiktionary dongkoʼ (Makasar), via kaikki.org Makasar dump "dongkoʼ noun /ˈdoŋkoʔ/ [ˈdõŋ.kʰoʔ] — back; dorsum" https://en.wiktionary.org/wiki/dongkoʼ; IPA: Wiktionary phonemic IPA /ˈdoŋkoʔ/
+    kea: ["kósta", "ˈkɔstɐ"],  // en.wiktionary kósta (Kabuverdianu), via kaikki.org Kabuverdianu dump "kósta noun — back (the backside of the body). Derived from Portuguese costas." https://en.wiktionary.org/wiki/kósta; IPA: ALUPEC spelling: ó = stressed ɔ, final a as ɐ, as in the row (káska /ˈkaskɐ)
   }
 };

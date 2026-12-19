@@ -656,6 +656,9 @@ WORDS.grass = {
     mad: "plain",
     min: "plain",
     bew: "plain",
+    tsg: "plain",
+    kea: "herba",
+    mfe: "herba",
   },
   family2: {
     pt: "plain",
@@ -1282,5 +1285,8 @@ WORDS.grass = {
     mad: ["rebba", "rəbba"],  // ABVD, Madurese "Madurese grass: rebba" https://abvd.eva.mpg.de/; IPA: Row rule plain e = ə (celleng /tʃəllɛŋ/).
     min: ["rumpuik", "rumpuiʔ"],  // ABVD, Minangkabau "Minangkabau grass: rumpuiʔ" https://abvd.eva.mpg.de/; IPA: Row rule: final glottal stop written k (amak /amaʔ/, rancak /rantʃaʔ/).
     bew: ["rumput", "ˈrumput"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) grass: rumput" https://abvd.eva.mpg.de/; IPA: ABVD form. Penultimate stress as in the row.
+    tsg: ["parang", "paɾaŋ"],  // en.wiktionary parang (Tausug), via kaikki.org Tausug dump "parang noun /paɾaŋ/ [paˈɾaŋ] — grass. From Proto-Philippine *padaŋ." https://en.wiktionary.org/wiki/parang; IPA: Wiktionary phonemic IPA /paɾaŋ/
+    kea: ["erba", "ˈeɾbɐ"],  // en.wiktionary erba (Kabuverdianu), via kaikki.org Kabuverdianu dump "erba noun — grass. Derived from Portuguese erva." https://en.wiktionary.org/wiki/erba; IPA: ALUPEC spelling with default penultimate stress, final a as ɐ, as in the row
+    mfe: ["lerb", "lɛʁb"],  // en.wiktionary lerb (Mauritian Creole), via kaikki.org Mauritian Creole dump "lerb noun — grass. From French l'herbe. (gazon 'grass, turf')" https://en.wiktionary.org/wiki/lerb; IPA: phonemic Kreol Morisien spelling, r = ʁ and e before final consonant = ɛ as in the row (lours /luʁs, bisiklet /bisiklɛt)
   }
 };

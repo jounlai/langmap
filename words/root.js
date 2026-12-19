@@ -660,6 +660,13 @@ WORDS.root = {
     sid: "plain",
     mos: "plain",
     ks: "mula",
+    sc: "wrehds",
+    kbd: "plain",
+    mni: "plain",
+    mak: "wakar",
+    kea: "wrehds",
+    pag: "ramec",
+    iba: "wakar",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1290,5 +1297,12 @@ WORDS.root = {
     sid: ["rumushsho", "rumuʃːo"],  // Dictionaria, Sidaama dictionary (Kawachi), CLDF entries/senses "rumuʃʃo | rumushsho | Noun | root" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword rumuʃʃo, with gemination as ː in the row's style (kolishsho koliʃːo)
     mos: ["yẽgende", "jẽɡende"],  // SIL Webonary Mooré dictionary "yẽgende n :: racine | root" https://cloud-api.webonary.org/v1/search/entry/moore?text=root; IPA: Row orthography rule
     ks: ["موٗل", "muːl"],  // IE-CoR (lexibank/iecor CLDF), Kashmiri ROOT: mool, phonemic muːl, native script مول "Kashmiri root | mool | muːl | مول" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription; script from IE-CoR native_script [verifier: Form and IPA are confirmed in IE-CoR. But the bare مول is already the row's father cell (مول moːl). The row writes uː as وٗ (ash سوٗر suːr), so I spelled the ro]
+    sc: ["radichina", "radiˈkina"],  // en.wiktionary radichina (Sardinian), via kaikki.org Sardinian dump "radichina noun f /radiˈkina/ — 1. root 2. source, origin, cause. From Late Latin rādīcīna." https://en.wiktionary.org/wiki/radichina; IPA: Wiktionary IPA /radiˈkina/
+    kbd: ["къуапсэ", "qʷaːpsa"],  // en.wiktionary къуапсэ (East Circassian/Kabardian), via kaikki.org "къуапсэ noun [qʷaːpsa] — root. Compare West Circassian лъапсэ." IPA: Wiktionary IPA [qʷaːpsa]
+    mni: ["ꯎꯔꯥ", "ura"],  // en.wiktionary ꯎꯔꯥ (Manipuri), via kaikki.org Manipuri dump "ꯎꯔꯥ noun [uɾa] — root (of a tree). ꯎ (ʼu) + ꯔꯥ (rā)." https://en.wiktionary.org/wiki/ꯎꯔꯥ; IPA: Wiktionary IPA [uɾa]; ɾ written r as in the row (ꯁꯔꯨ /sə́ru)
+    mak: ["akaʼ", "ˈakaʔ"],  // en.wiktionary akaʼ (Makasar), via kaikki.org Makasar dump "akaʼ noun /ˈakaʔ/ [ˈa.kʰaʔ] — root (of a plant, typically buried in the ground to absorb water and nutrients)" https://en.wiktionary.org/wiki/akaʼ; IPA: Wiktionary phonemic IPA /ˈakaʔ/
+    kea: ["raìs", "ɾaˈis"],  // en.wiktionary raìs (Kabuverdianu), via kaikki.org Kabuverdianu dump "raìs noun — 1. root 2. base. Derived from Portuguese raiz." https://en.wiktionary.org/wiki/raìs; IPA: ALUPEC spelling: accent marks the stressed i; initial r written ɾ as elsewhere in the row
+    pag: ["lamot", "laˈmot"],  // en.wiktionary lamot (Pangasinan) "{{pag-noun|lamót}} # root (of a plant). Inherited from Proto-Philippine *ʀamut." https://en.wiktionary.org/wiki/lamot; IPA: stress from the headword accent lamót, as the row writes stress (danum /daˈnum)
+    iba: ["akar", "akar"],  // en.wiktionary akar (Iban), via kaikki.org Iban dump "akar noun — root (of plant). From Proto-Malayic *akar." https://en.wiktionary.org/wiki/akar; IPA: regular Iban spelling read letter for letter, as in the row (darah /darah)
   }
 };

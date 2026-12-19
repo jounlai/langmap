@@ -688,6 +688,11 @@ WORDS.year = {
     gn: "plain",
     sat: "plain",
     dje: "plain",
+    luo: "plain",
+    din: "plain",
+    bug: "taqun",
+    bew: "taqun",
+    pam: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1354,5 +1359,10 @@ WORDS.year = {
     gn: ["ary", "aˈɾɨ"],  // English Wiktionary, Paraguayan Guarani 'ary' "ary: year — IPA /a.ˈɾɨ/" https://en.wiktionary.org/wiki/ary; IPA: Wiktionary IPA
     sat: ["ᱥᱮᱨᱢᱟ", "serma"],  // English Wiktionary, Santali 'ᱥᱮᱨᱢᱟ' (ref. Campbell, p. 574) "ᱥᱮᱨᱢᱟ [serma]: 1. year 2. sky" https://en.wiktionary.org/wiki/ᱥᱮᱨᱢᱟ; IPA: Wiktionary IPA [serma]
     dje: ["jiiri", "dʒiːri"],  // French Wiktionary, Zarma 'jiiri' "jiiri — Année; An, âge." https://fr.wiktionary.org/wiki/jiiri; IPA: row orthography rule: j = dʒ (jirbi /dʒirbi), double vowel = long
+    luo: ["higa", "hiɡa"],  // Odaga, English-Dholuo Dictionary (1997) "year (n) higa." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling (g = ɡ), as in the row.
+    din: ["ruon", "ruon"],  // SIL English–Dinka dictionary, English index "year — ruon SWr Pl: run. n. year, ruon war last year; run thook eben every year." https://archive.org/details/englishdinkadictionary; IPA: Read from the spelling, as in the row.
+    bug: ["taung", "tauŋ"],  // ABVD (lexibank abvd), Buginese (Soppeng dialect) "Buginese (Soppeng) year: tauŋ" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form. Spelled with ng = ŋ, as in the row (lotong /lotoŋ/).
+    bew: ["taon", "ˈtaon"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) year: taon" https://abvd.eva.mpg.de/; IPA: ABVD form. Penultimate stress as in the row.
+    pam: ["banua", "bəˈnwa"],  // en.wiktionary banua (Kapampangan): senses sky, heaven, glory, year, age; ABVD Kapampangan #33 169_year 'bánwa' / 'banua' [=128 sky] "Kapampangan year: bánwa (second entry: banua)" https://abvd.eva.mpg.de/; IPA: ABVD's acute accent marks stress on the first syllable. The row marks stress with ˈ. [verifier: The word is confirmed, but the row's sky cell already has the same word as banua /bəˈnwa/, and ABVD marks year as the same word as sky. Write it the same way as]
   }
 };

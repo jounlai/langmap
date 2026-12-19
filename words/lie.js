@@ -507,6 +507,8 @@ WORDS.lie = {
     tzm: "plain",
     ki: "plain",
     ak: "plain",
+    mos: "plain",
+    pcc: "nwuun",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -983,5 +985,7 @@ WORDS.lie = {
     tzm: ["ⴳⵏ", "ɡən"],  // en.wiktionary Central Atlas Tamazight ⴳⵏ (via kaikki.org) "ⴳⵏ verb 'to lie (as in a bed)' /ɡn/ [ʝn̪̩]" https://en.wiktionary.org/wiki/ⴳⵏ; IPA: Same verb as the row's sleep ⴳⵏ ɡən; row's schwa style
     ki: ["gũkoma", "ɣokɔma"],  // en.wiktionary Kikuyu koma (via kaikki.org) "koma verb 'to sleep, to lie down' /kɔma/" https://en.wiktionary.org/wiki/koma; IPA: Same infinitive as the row's sleep gũkoma ɣokɔma (one verb for sleep and lie down)
     ak: ["da", "da"],  // en.wiktionary Akan da (via kaikki.org) "da verb 'to lie down' /dá/, /dà/" https://en.wiktionary.org/wiki/da; IPA: Wiktionary IPA without tones, as the row (sleep da da)
+    mos: ["gãande", "ɡãːnde"],  // SIL Webonary Mooré dictionary "gãande v :: coucher se, passer la nuit | to lie down, lay down, go to bed, pass the night" https://cloud-api.webonary.org/v1/search/entry/moore?text=lie%20down; IPA: Row orthography rule
+    pcc: ["ninz", "nin˩˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "ninz v :: Lie down (perchance to sleep)." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=lie%20down; IPA: Row rule: tone z = ˩˩. Its tone differs from the row's sleep ninh nin˧
   }
 };

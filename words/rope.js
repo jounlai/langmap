@@ -552,6 +552,9 @@ WORDS.rope = {
     gn: "plain",
     zza: "plain",
     mzn: "plain",
+    lg: "plain",
+    mos: "plain",
+    pcc: "plain",
   },
   family2: {
     tl: "calis",
@@ -1076,5 +1079,8 @@ WORDS.rope = {
     gn: ["sã", "sã"],  // English Wiktionary, Paraguayan Guarani 'sã' "sã: 1. rope 2. string — IPA /sã/ [ˈsã]" https://en.wiktionary.org/wiki/sã; IPA: Wiktionary IPA
     zza: ["wesar", "wɛsaɾ"],  // English Wiktionary, Zazaki 'wesar' "wesar: 1. spring (season) 2. rope" https://en.wiktionary.org/wiki/wesar; IPA: row orthography rule: e = ɛ (hewr /hɛwɾ), r = ɾ
     mzn: ["رسن", "ræsən"],  // English Wiktionary, Mazanderani 'رسن' "رسن: rope — IPA /ræsən/" https://en.wiktionary.org/wiki/رسن; IPA: Wiktionary IPA
+    lg: ["omuguwa", "omuɡuwa"],  // English-Luganda dictionary (Stranger-Johannessen & Caezaria Public Library, 2008, archive.org) "rope omuguwa" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule (g→ɡ, no tones, as eggi eɡːi)
+    mos: ["wĩiri", "wĩːri"],  // SIL Webonary Mooré dictionary "wĩiri n :: corde | string, rope, cord, thread" https://cloud-api.webonary.org/v1/search/entry/moore?text=rope; IPA: Row orthography rule
+    pcc: ["xah", "ɕa˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "xah1 n :: Rope." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=rope; IPA: Row rule: x = ɕ (xaz ɕa˩˩), tone h = ˧
   }
 };

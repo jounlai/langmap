@@ -641,6 +641,7 @@ WORDS.laugh = {
     za: "plain",
     rn: "plain",
     aln: "plain",
+    luo: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1245,5 +1246,6 @@ WORDS.laugh = {
     za: ["riu", "ɣiu˨˦"],  // en.wiktionary riu (Zhuang); laugh translations 'Zhuang: hu, riu' "riu /ɣiu˨˦/ — to smile; to laugh (cognate with Thai หัว)" https://en.wiktionary.org/wiki/riu; IPA: Wiktionary IPA
     rn: ["gutwenga", "ɡutweŋɡa"],  // TLS (Nurse & Philippson, Tanzanian Language Survey; lexibank tls) Rundi "Rundi-94_laugh gutwenga (Nurse1975;Nurse1979;Nurse1980;TLS1999)" https://github.com/lexibank/tls; IPA: Spelling read in the row's style (g = ɡ, ng = ŋɡ, as the row's gucira cell notes).
     aln: ["qesh", "cɛʃ"],  // English Wiktionary 'qesh' (Albanian) "qesh verb 'to laugh' /cɛʃ/ (Tosk), /tɕɛʃ/ (Gheg)" https://en.wiktionary.org/wiki/qesh; IPA: Wiktionary; q written /c/ following the row's own rule (qen /cen/, qiell /ciɛɫ/, sheqer /ʃeˈceɾ/)
+    luo: ["nyiero", "ɲiero"],  // Odaga, English-Dholuo Dictionary (1997) "'laugh (vt & i) nyiero.'" https://archive.org/details/eng-dho; IPA: ny → ɲ (row nyar /ɲar); -o infinitive form
   }
 };

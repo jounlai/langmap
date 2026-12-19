@@ -436,6 +436,7 @@ WORDS.electricity = {
     zh_lz: "lightning",
     zh_zz: "lightning",
     rn: "plain",
+    ee: "amber",
   },
   family2: {
     am: "flow",
@@ -842,6 +843,7 @@ WORDS.electricity = {
         zu: "loan",
         zza: "loan",
         tk: "loan",
+        ee: "loan",
       },
       family2: {
         de: "shift",
@@ -1244,6 +1246,7 @@ WORDS.electricity = {
         zu: "gas",
         zza: "elektr",
         tk: "elektr",
+        ee: "elektr",
       },
       family2: {
         am: "korent",
@@ -1650,5 +1653,6 @@ WORDS.electricity = {
     zh_lz: ["电", "tiɛn˩˧"],  // MCPDict 蘭州 (高葆泰《蘭州方言音系》) + row's own 电脑 "蘭州 t iɛ̃ 去聲: 店 電 殿 佃"; IPA: Row spells 电 tiɛn˩˧ in its computer cell 电脑 tiɛn˩˧ nau˦˦˨; same 去声
     zh_zz: ["电", "tian˧˩˨"],  // MCPDict 鄭州 (《郑州方言志》同音字汇) + row's own 电脑 "鄭州 t ian 5: 店簟電殿奠佃墊"; IPA: Row writes 电脑 tian˧˩˨ nau˥˧; 去声 ˧˩˨
     rn: ["umuyagankuba", "umujaɡaŋkuba"],  // matana.de Kirundi–English dictionary "electricity ▶ umuyagankuba, umuyaga nkuba" https://www.matana.de/index1.php?deep&q=electricity; IPA: Row orthography rules: y = j, g = ɡ, velar nasal before k (umugongo umuɡoŋɡo)
+    ee: ["elektrisiti", "elektrisiti"],  // Gbesela Yeye English-Ewe Dictionary (also Westermann: elektrisita) "electricity n. elektrisiti (Gbesela Yeye); Elektrizität f. elektrisita (Westermann)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as in the row. A loan from English.
   }
 };

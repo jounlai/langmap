@@ -600,6 +600,13 @@ WORDS.heavy = {
     ko_kp: "plain",
     zh_hf: "zhong",
     tzm: "plain",
+    zh_km: "zhong",
+    wuu_jx: "zhong",
+    yue_nn: "zhong",
+    nan_hai: "zhong",
+    zh_kf: "zhong",
+    ee: "plain",
+    luo: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1175,5 +1182,12 @@ WORDS.heavy = {
     ko_kp: ["무겁다", "muɡʌp̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | heavy | mwukep- ; SouthernPyongan | heavy | mwukep-" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: the row reads the Hangul dictionary -다 form (죽다 tɕuk̚t͈a, 크다 kʰɯda)
     zh_hf: ["重", "tʂəŋ˥˩"],  // en.wiktionary Module:dialect synonyms/zh/重 (meaning 'heavy') + MCPDict 合肥 readings "["Hefei"] = { "重" }; MCPDict 合肥 重 tʂəŋ51 [重量]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/重; IPA: MCPDict Hefei reading annotated 重量 (weight sense), 去声 51 → ˥˩ as in row 大 ta˥˩
     tzm: ["ⵥⵥⴰⴳ", "zˤːaɡ"],  // en.wiktionary (Central Atlas Tamazight) ⵥⵥⴰⴳ "ⵥⵥⴰⴳ (ẓẓag) /zˤzˤaɡ/ [zˤːɑ̝ʝ] (Ayt-Ndhir): heavy" https://en.wiktionary.org/wiki/ⵥⵥⴰⴳ; IPA: Wiktionary phonemic /zˤzˤaɡ/ with geminate written ː as in row (ⵉⵖⵙⵙ iɣsː)
+    zh_km: ["重", "tʂoŋ˨˩˨"],  // lexibank beidasinitic (Hanyu Fangyan Cihui) Kunming 724_heavy + MCPDict 昆明 "Kunming 724_heavy tʂoŋ¹³ 重; MCPDict 昆明 重 tʂoŋ4 '轻*重*'" https://github.com/lexibank/beidasinitic; IPA: beida 去声 13 = row 去声 ˨˩˨ (beida 大 ta¹³ = row 大 tᴀ˨˩˨); oŋ rhyme as row 风 foŋ
+    wuu_jx: ["重", "zoŋ˨˩˨"],  // MCPDict 嘉興 "重 zoŋ4 '輕*重*' (zoŋ2 = 重複)" https://mcpdict.sourceforge.io/; IPA: tone 4 = row ˨˩˨ (MCPDict 五 ŋ̍4 = row 五 ŋ̍˨˩˨, 冷 lã4 = row lã˨˩˨)
+    yue_nn: ["重", "tʃʰʊŋ˨˦"],  // MCPDict 南寧 "重 tʃʰʊŋ5 '輕重,重要,重病,保留濁上'" https://mcpdict.sourceforge.io/; IPA: tone 5 = row ˨˦ (MCPDict 坐 tʃʰɔ5 = row 坐 tʃʰɔ˨˦); ʊŋ as row 风 fʊŋ
+    nan_hai: ["重", "ɗaŋ˧˧"],  // MCPDict 海口 "重 ɗaŋ6 '白,輕*重*'" https://mcpdict.sourceforge.io/; IPA: tone 6 = row ˧˧ (MCPDict 坐 tse6 = row tse˧˧; 五 ŋɔu6 白 = row ŋɔu˧˧)
+    zh_kf: ["重", "tʂuəŋ˧˩˨"],  // MCPDict 開封 "重 tʂuəŋ5 '轻*重*' (tʂʰuəŋ2 = 重复)" https://mcpdict.sourceforge.io/; IPA: MCPDict 去声 5 = row 去声 ˧˩˨ (树 ʂu˧˩˨, 坐 tsuo˧˩˨); uəŋ as row 东 tuəŋ. The source has the reading and the 轻重 sense only; no Kaifeng word list was found
+    ee: ["kpekpe", "kpekpe"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'heavy a. kpekpe'; Basic Course 'kpé to be heavy'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA, tones not marked (row kpe /kpe 'stone')
+    luo: ["mapek", "mapek"],  // Odaga, English-Dholuo Dictionary (1997) "'heavy (adj) mapek, matek.'" https://archive.org/details/eng-dho; IPA: ma- adjective, like row good maber /maber
   }
 };

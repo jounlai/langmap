@@ -678,6 +678,9 @@ WORDS.leaf = {
     zh_jh: "ye",
     ko_kp: "nip",
     shi: "plain",
+    kab: "plain",
+    luo: "plain",
+    sid: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1328,5 +1331,8 @@ WORDS.leaf = {
     zh_jh: ["树叶子", "su˦˦ ieʔ˥˥ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/樹葉 (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "樹葉兒", "樹葉子" }; ["Yangzhou"] = { "樹葉子" }; MCPDict 南京: 0 ⑤頁葉業" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%A8%B9%E8%91%89; IPA: Row rule: 树 su˦˦ is the row's own tree cell; 叶 entering ˥˥ as in 蝴蝶 tieʔ˥˥; suffix 子 toneless as in the row's 沙子 tsɿ
     ko_kp: ["잎사귀", "ip̚s͈aɡɥi"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | leaf (n.) | iphsakwi ; SouthernPyongan | leaf (n.) | iphsakwi" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: Hangul reading; ㅟ written ɥi as in the row's 박쥐 pakt͈ɕɥi; s tensed after p̚
     shi: ["ⵉⴼⵔ", "ifr"],  // en.wiktionary Tashelhit ifr (via kaikki.org) "ifr noun 'leaf; wing' /ifr/" https://en.wiktionary.org/wiki/ifr; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping (Central Atlas row has leaf ⵉⴼⵔ too)
+    kab: ["ifer", "ifər"],  // Dallet, Dictionnaire français-kabyle, archive.org dallet-partie-1 "Feuille : ifer, tiferret FR 218. (OCR 'ÿfer')" https://archive.org/details/dallet-partie-1; IPA: row orthography rule (e→ə)
+    luo: ["pot yien", "pot jien"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "leaf, leaves (n) pot yien, ite achiel; kalatas achiel." https://archive.org/details/eng-dho; IPA: row orthography rule (y→j); 'leaf of tree', kalatas = sheet of paper
+    sid: ["darichcho", "daritʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000204 "dariʧʧo (darichcho), Noun — leaf; also darʧo (darcho) — leaf" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: dariʧʧo 'leaf' (darichcho). Source author corrected.]
   }
 };

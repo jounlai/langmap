@@ -527,6 +527,10 @@ WORDS.grease = {
     zh_hf: "plain",
     wuu_wz: "plain",
     wuu_sz: "plain",
+    lg: "plain",
+    sid: "plain",
+    mos: "plain",
+    pcc: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1028,5 +1032,9 @@ WORDS.grease = {
     zh_hf: ["猪油", "tʂʉ˨˩˨ jiɤɯ˦˥"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Hefei, first) + lexibank beidasinitic Hefei 208_porkfat + MCPDict 合肥11.18.tsv "["Hefei"] = { "豬油", "葷油" }; Hefei 208_porkfat tʂu²¹²iɯ⁵⁵ 豬 油; MCPDict 合肥 #ʉ tʂ ①豬, #iɤɯ j ②油" https://github.com/osfans/MCPDict; IPA: ①212 = ˨˩˨ (书 ʂʉ˨˩˨), ② = row's ˦˥ (熊 ɕiəŋ˦˥); final ɤɯ as row's 头 tʰɤɯ
     wuu_wz: ["猪油", "tsei˧˧ ɦiau˧˩"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Wenzhou) + lexibank beidasinitic Wenzhou 208_porkfat + MCPDict 温州方言同音字表2.0 "["Wenzhou"] = { "豬油" }; Wenzhou 208_porkfat tsei⁴⁴ɦiau³¹ 豬 油; MCPDict 豬 tsei 阴平, 油 ɦiau 阳平" https://github.com/lexibank/beidasinitic; IPA: 阴平 ˧˧ (灰 fai˧˧), 阳平 ˧˩
     wuu_sz: ["猪油", "tsʮ˦˦ ɦʏ˨˨˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Suzhou, first) + lexibank beidasinitic Suzhou 208_porkfat + MCPDict 苏州 + en.wiktionary 油 (Suzhou /ɦʏ²²³/) "["Suzhou"] = { "豬油", "葷油" }; Suzhou 208_porkfat tsʮ⁴⁴iʏ²⁴₂₁ 豬 油; MCPDict 豬 ts ʮ 1" https://github.com/lexibank/beidasinitic; IPA: yinping ˦˦ (row 书 sʮ˦˦), yangping ˨˨˧ with ɦ onset as row [verifier: Word confirmed (Wiktionary Suzhou first 豬油; beidasinitic tsʮ⁴⁴iʏ²⁴). 油 is ɦʏ in MCPDict and Wiktionary (/ɦʏ²²³/), and the row writes 右 ɦʏ, so ɦiʏ is corrected]
+    lg: ["amasavu", "amasavu"],  // English-Luganda dictionary (Caezaria Public Library, 2008) "fat amasavu" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule
+    sid: ["cooma", "tʃʼoːma"],  // Dictionaria, Sidaama dictionary "ʧʼooma | cooma | Noun | fat" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword ʧʼooma; c = tʃʼ as in the row (ceʼa tʃʼeʔa)
+    mos: ["kaam", "kaːm"],  // SIL Webonary Mooré dictionary "kaam1 n :: huile | oil | beurre | butter | graisse | grease, fat" https://cloud-api.webonary.org/v1/search/entry/moore?text=grease; IPA: Row orthography rule (the row's butter bĩis-kaam bĩːskaːm)
+    pcc: ["laauz", "laːu˩˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "laauz1 n :: Lard." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=lard; IPA: Row rule: aau = aːu (haaul xaːu˨˦), tone z = ˩˩. Lard (pig fat) fits the 'fat as a substance' meaning
   }
 };

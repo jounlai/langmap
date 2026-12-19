@@ -513,6 +513,8 @@ WORDS.wash = {
     shi: "plain",
     ak: "plain",
     ace: "plain",
+    ee: "plain",
+    luo: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -994,5 +996,7 @@ WORDS.wash = {
     shi: ["ⵙⵙⵉⵔⴷ", "sːird"],  // en.wiktionary Tashelhit ssird (via kaikki.org) "ssird verb 'to wash, to rinse' /sːird/" https://en.wiktionary.org/wiki/ssird; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping (geminate written double, as row ⵙⵙⵓ sːu)
     ak: ["hohoro", "hohoro"],  // en.wiktionary Akan hohoro (via kaikki.org) "hohoro verb 'to rinse, wash'" https://en.wiktionary.org/wiki/hohoro; IPA: Row's orthography rule, letters = IPA (kosua kosua, kokrokoo kokrokoo)
     ace: ["rhah", "rʱah"],  // en.wiktionary Acehnese rhah (via kaikki.org) "rhah verb 'to wash' /ɾʱah/ [ʁah]" https://en.wiktionary.org/wiki/rhah; IPA: Wiktionary /ɾʱah/, r written r as the row does (krueng kruəŋ)
+    ee: ["klɔ", "klɔ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'wash v. to ~ cloth nya avɔ; to ~ one's hands klɔ asi'; Basic Course 'Ɖevi la meklɔ ŋkume ... The child did not wash his face'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA. Washing clothes is nya, a separate word
+    luo: ["luoko", "luoko"],  // Odaga, English-Dholuo Dictionary (1997) "'wash (vi & t). luoko, lawo.'" https://archive.org/details/eng-dho; IPA: -o infinitive like row chiemo, nindo; orthography = IPA
   }
 };

@@ -814,6 +814,8 @@ WORDS.monkey = {
     azb: "maymun",
     shi: "plain",
     dje: "plain",
+    bci: "plain",
+    sid: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1586,5 +1588,7 @@ WORDS.monkey = {
     azb: ["مئیمۇن", "mejˈmun"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "meymun — monkey" https://en.wiktionary.org/wiki/meymun; IPA: regular Azerbaijani reading with final stress (row: یاراسا jɑrɑˈsɑ)
     shi: ["ⴰⵥⵄⴹⵓⴹ", "azˤʕdˤudˤ"],  // French Wiktionary (Chleuh) 'ⴰⵥⵄⴹⵓⴹ / aẓɛḍuḍ' "ⴰⵥⵄⴹⵓⴹ (aẓɛḍuḍ) — Singe." https://fr.wiktionary.org/wiki/ⴰⵥⵄⴹⵓⴹ; IPA: row orthography rule (ẓ = zˤ, ɛ = ʕ, ḍ = dˤ) as in the row's ⴰⵥⵔⵓ /azˤru, ⴰⴳⴹⵉⴹ /aɡdˤidˤ
     dje: ["foono", "foːno"],  // French Wiktionary, Zarma 'foono' "foono — Singe." https://fr.wiktionary.org/wiki/foono; IPA: row orthography rule: double vowel = long (baaba /baːba)
+    bci: ["alilɛ", "alilɛ"],  // fr.wiktionary 'alilɛ' (Baoulé), via kaikki.org "Nom commun: Singe. « Koffi kun alilɛ. » Koffi tue le singe." https://fr.wiktionary.org/wiki/alilɛ; IPA: row orthography rule (plain letters)
+    sid: ["galashsho", "ɡalaʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000379 "galaʃʃo (galashsho), Noun — monkey (also kʼalanʧo / qalancho — monkey, LX000783)" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: galaʃʃo 'monkey' (galashsho); qalancho 'monkey' (LX000783) also exists. Source author corrected.]
   },
 };

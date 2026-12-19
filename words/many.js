@@ -520,6 +520,8 @@ WORDS.many = {
     so: "plain",
     shi: "plain",
     wuu_wz: "duo",
+    bci: "plain",
+    sat: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1013,5 +1015,7 @@ WORDS.many = {
     so: ["badan", "badan"],  // Freelang English-Somali online dictionary "many (4 results) many badan; have many offspring farcan ..." https://www.freelang.net/online/somali.php; IPA: row rule: plain orthography (weyn /wejn, cusub /ʕusub)
     shi: ["ⵎⵏⵏⴰⵡ", "mnːaw"],  // English Wiktionary 'mnnaw' (Tashelhit) "mnnaw adv 'several, many, a lot' /mnːaw/" https://en.wiktionary.org/wiki/mnnaw; IPA: Wiktionary pronunciation /mnːaw/; Tifinagh by regular letter mapping
     wuu_wz: ["多", "tɤu˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'many' "Wenzhou many 多 tɤu⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧ (天 tʰi˧˧)
+    bci: ["kpanngban", "kpãŋɡbã"],  // fr.wiktionary 'kpanngban' (Baoulé), via kaikki.org "Adjectif: Beaucoup. « Aka ta akɔ kpanngban » Aka élève beaucoup de poulets" https://fr.wiktionary.org/wiki/kpanngban; IPA: row orthography rule: Vnng → Ṽŋɡ, final Vn → Ṽ (row: kpanngɔ /kpãŋɡɔ, sran /srã)
+    sat: ["ᱟᱭᱢᱟ", "ajma"],  // en.wiktionary ᱟᱭᱢᱟ (Santali), via kaikki.org "ᱟᱭᱢᱟ adj — many; pronunciation [ajma]" https://en.wiktionary.org/wiki/ᱟᱭᱢᱟ; IPA: source IPA [ajma]; en.wiktionary is the only source, other senses ᱟᱹᱰᱤ [əɖi] 'much, many, very'
   }
 };

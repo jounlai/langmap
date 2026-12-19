@@ -608,6 +608,9 @@ WORDS.knee = {
     zh_jn: "plain",
     zh_nj: "xi",
     zh_km: "xi",
+    luo: "plain",
+    ar_sy: "birk",
+    shn: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1181,5 +1184,8 @@ WORDS.knee = {
     zh_jn: ["膊拉盖", "pə˦˨ lə kɛ"],  // lexibank beidasinitic, Jinan, concept 'knee' 膝蓋 "Jinan 400_knee 膊拉蓋 pə⁴²lə⁰kɛ⁰" https://github.com/lexibank/beidasinitic; IPA: Beida 42 = row yangping ˦˨ (头 tʰou˦˨ also from this source); neutral syllables toneless as in row
     zh_nj: ["膝盖骨", "ɕiʔ˥ kɛ˦ kuʔ˥"],  // lexibank liusinitic (Liu 2007), Nanjing, concept 'knee' 膝 "Nanjing knee 膝蓋骨 ɕiʔ⁵ kɛ⁴⁴⁻⁴² kuʔ⁵ (also 波羅蓋 po lo kər, 褲膝頭)" https://github.com/lexibank/liusinitic; IPA: Liu citation tones: ru 5 = row ˥ (骨头 kuʔ˥), qu 44 = row ˦ (爱 ɛ˦)
     zh_km: ["磕膝头", "kʰə˧˩ ɕi˧˩ tʰəu˧˩"],  // lexibank beidasinitic, Kunming, concept 'knee' "Kunming 400_knee 磕膝頭 kʰə³¹ɕi³¹₄₄tʰəu³¹" https://github.com/lexibank/beidasinitic; IPA: Beida 31 = row ˧˩ (头 tʰəu˧˩ in 头发, also from this source); citation tones
+    luo: ["chongʼ", "tʃoŋ"],  // Asenath Bole Odaga, English–Dholuo Dictionary (Lake Publishers, Kisumu 1997), archive.org eng-dho "knee (n) chong’." https://archive.org/details/eng-dho; IPA: row orthography rule (ch→tʃ, ngʼ→ŋ as in ratengʼ /ratɛŋ/, tongʼ /toŋ/)
+    ar_sy: ["ركبة", "ˈrɪkbe"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English–Arabic vocabulary "knee, n. rikbi p. rikeb" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; feminine ending in the row's -e notation (ˈbisse, ˈʕadˤme) and ɪ in closed syllables as bɪnt/ʔɪʒr
+    shn: ["ၶဝ်ႇ", "kʰaw˩"],  // SEAlang Shan dictionary (Cushing-based) "ၶဝ်ႇ kʰaw2 noun knee, ႁူဝ်ၶဝ်ႇ" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 2 (ႇ) = ˩ (ၶႆႇ /kʰaj˩/)
   }
 };

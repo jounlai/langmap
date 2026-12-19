@@ -582,6 +582,9 @@ WORDS.horn = {
     ar_tn: "qarn",
     zh_jn: "krew",
     aln: "plain",
+    luo: "plain",
+    ar_sy: "qarn",
+    shn: "qaw",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1141,5 +1144,8 @@ WORDS.horn = {
     ar_tn: ["قرن", "ɡarn"],  // Derja Ninja Tunisian Arabic dictionary (derja.ninja), entry horn "horn — ڨَرْنْ garn. The sheep's horn is large. الڨَرْنْ مْتَعْ الكَبْشْ كْبِيرْ lgarn mta3 lkabch kbiyr" https://derja.ninja/search?search=horn&script=english; IPA: Fully vocalised source spelling ڨَرْنْ (g-a-r-n); row writes /ɡ/ with ق (برتقان /bortɡeːn/)
     zh_jn: ["角", "tɕyə˥˥"],  // en.wiktionary 角 dialectal synonyms (Jinan) + MCPDict 濟南 "Jinan: 角 ; 濟南: 角 tɕyə3 (上 55)" https://en.wiktionary.org/wiki/角; IPA: MCPDict tone 3=55 = row ˥˥ (水 ʂuei˥˥)
     aln: ["bri", "bɾĩː"],  // en.wiktionary Albanian bri, Gheg pronunciation (via kaikki.org) "bri noun 'horn; antler; rib' — /bɾi/; Gheg /bɹĩː/, /bɹiː/" https://en.wiktionary.org/wiki/bri; IPA: Gheg-tagged IPA /bɹĩː/, single r written ɾ as the row does (dorë doːɾ, gur ɡuɾ)
+    luo: ["tungʼ", "tuŋ"],  // Odaga, English–Dholuo Dictionary 1997 "horn (n) tung’ kaka tung dhiang’." https://archive.org/details/eng-dho; IPA: row rule ngʼ→ŋ
+    ar_sy: ["قرن", "ʔarn"],  // Crow, Arabic Manual (Syrian dialect) 1901 "horn, n. 'arn p. 'urun." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's ' = glottal stop for qaf, as row ʔalb (قلب)
+    shn: ["ၶဝ်", "kʰaw˨˦"],  // SEAlang Shan dictionary "ၶဝ် kʰaw1 noun horn, antler; ၶဝ်ဝူဝ်း horn of an ox or cow" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 1 (unmarked) = ˨˦ (ၶဵဝ် /kʰew˨˦/)
   }
 };

@@ -694,6 +694,10 @@ WORDS.man = {
     ja_kanbun: "wotoko",
     acw: "rajul",
     syl: "plain",
+    luo: "plain",
+    zh_hf: "nan",
+    bew: "laki",
+    bjn: "laki",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1363,5 +1367,9 @@ WORDS.man = {
     ja_kanbun: ["男", "otoko"],  // 普及版 字通 (kotobank), 男 "[字訓] おとこ・きみ ... [訓義] 1. おとこ、おとこのこ、むすこ、わかもの。" https://kotobank.jp/word/男; IPA: Standard kun reading おとこ, as the row's kun-read cells (母 haha, 頭 kaɕiɾa)
     acw: ["رجال", "ridʒdʒaːl"],  // English Wiktionary, Hijazi Arabic entry رجال (kaikki Hijazi Arabic dump) "رِجَّال (rijjāl) m (plural رِجَال (rijāl)) /rid͡ʒ.d͡ʒaːl/ — man" https://en.wiktionary.org/wiki/%D8%B1%D8%AC%D8%A7%D9%84; IPA: Wiktionary IPA without tie bars/syllable dots, as row's يجي /jidʒi/
     syl: ["বেটা", "beʈa"],  // English Wiktionary, Sylheti entry ꠛꠦꠐꠣ (kaikki Sylheti dump), rewritten in Bengali script "ꠛꠦꠐꠣ (beṭa) /beʈa/ — man. Inherited from Prakrit 𑀩𑀺𑀝𑁆𑀝" https://en.wiktionary.org/wiki/%EA%A0%9B%EA%A0%A6%EA%A0%90%EA%A0%A3; IPA: Wiktionary IPA /beʈa/
+    luo: ["dichuo", "ditʃuo"],  // Odaga, English-Dholuo Dictionary (Lake Publishers, Kisumu 1997) "man, men (n) dhano; dichuo, chuo." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling as in the row (ch = tʃ, as in chiemo /tʃiemo/). dhano means 'person', so dichuo is the adult-male word.
+    zh_hf: ["男的", "næ̃˦˥ tə"],  // lexibank beidasinitic, Hefei 401_man "Hefei man næ̃⁵⁵tə⁰ 男 的" https://github.com/lexibank/beidasinitic; IPA: The row writes beida 55 as ˦˥ (猴 xɤɯ˦˥) and leaves the neutral-tone syllable unmarked (猴子 xɤɯ˦˥ tə).
+    bew: ["laki", "ˈlaki"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) man: laki" https://abvd.eva.mpg.de/; IPA: ABVD form. Penultimate stress as in the row (makan /ˈmakan/).
+    bjn: ["lalakian", "lalakian"],  // ABVD, Banjarese Malay "Banjarese Malay man: lalakian" https://abvd.eva.mpg.de/; IPA: ABVD form, read as spelled (row style: samuaan /samuaan/).
   }
 };

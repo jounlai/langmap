@@ -605,6 +605,8 @@ WORDS.breast = {
     ar_tn: "plain",
     om: "plain",
     jam: "plain",
+    luo: "plain",
+    lg: "ibeede",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1184,5 +1186,7 @@ WORDS.breast = {
     ar_tn: ["بزولة", "bazzuːla"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""BREAST (4) 1 n.f. (bazzu:la) pl. (bzaazil) 2 n.m. (Sdir) (upper part of the front body)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription bazzu:la; row writes geminates doubled (damm) [verifier: Confirmed: 'BREAST (4) 1 n.f. (bazzu:la) pl. (bzaazil)'. URL corrected.]
     om: ["harma", "harma"],  // Comprehensive Oromo-English Dictionary (COED) ""arma n 1 human/animal breast, i.e., two round pieces of flesh on women's chest that produces milk ... harma Same as arma"" https://archive.org/details/oromoo-coed; IPA: Regular Qubee orthography
     jam: ["bobi", "bobi"],  // English Wiktionary 'bobi' (Jamaican Creole) "bobi noun 'breast' /ˈbo.bi/; derived from English booby or bubby" https://en.wiktionary.org/wiki/bobi; IPA: Wiktionary /ˈbo.bi/, written without stress/syllable dots as the row does
+    luo: ["thuno", "θuno"],  // Odaga, English–Dholuo Dictionary 1997 "breast (n) thuno, kor." https://archive.org/details/eng-dho; IPA: row rule th→θ (ruoth /ruoθ/, nyoth /ɲoθ/)
+    lg: ["ebbeere", "ebːeːre"],  // English–Luganda Dictionary (E. Stranger-Johannessen & Caezaria Public Library, CC-BY), archive.org "breast ebbeere" https://archive.org/details/English-lugandaDictionary; IPA: row rules: doubled consonant/vowel → ː (eddubu /edːubu/, omusaayi /omusaːji/)
   }
 };

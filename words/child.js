@@ -681,6 +681,9 @@ WORDS.child = {
     skr: "plain",
     syl: "plain",
     ar_tn: "plain",
+    sid: "plain",
+    mos: "plain",
+    pcc: "plain",
   },
   family2: {
     krc: "bala",
@@ -1341,5 +1344,8 @@ WORDS.child = {
     skr: ["ٻال", "ɓaːl"],  // en.wiktionary child translations "Saraiki: {{tt+|skr|ٻال}}" https://en.wiktionary.org/wiki/child; IPA: regular Saraiki orthography: ٻ = implosive ɓ (row writes ݙ as ɗ)
     syl: ["হরুতা", "hɔɾuta"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script; child translations 'Sylheti: ꠛꠣꠁꠌ꠆ꠌꠣ, ꠢꠥꠞꠥꠔꠣ' "ꠢꠞꠥꠔꠣ horuta /ɦɔɾut̪a/ — baby, infant; child" https://en.wiktionary.org/wiki/ꠢꠞꠥꠔꠣ; IPA: Wiktionary IPA in row style (h; plain t as মাতা mata)
     ar_tn: ["صغير", "sˤɣiːr"],  // Derja Ninja, search 'child' (headword phrase) and 'kid' "to carry a child on one's back — هِزْ الصْغِيرْ عَلَى ضَهْرُو hiz sghiyr 3alaa dhahrouw; she pushed the child — دَزِّتْ الصْغِيرْ" https://derja.ninja/search?search=child&script=english; IPA: Vocalised صْغِيرْ / sghiyr. This is also the adjective 'small', so if the row's small is filled later, a homonym lock is needed
+    sid: ["ooso", "oːso"],  // Dictionaria, Sidaama dictionary "ʔooso | ooso | Noun | child; children" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria headword (the row writes no initial glottal stop, as in ama, ani)
+    mos: ["biiga", "biːɡa"],  // SIL Webonary Mooré dictionary "biiga1 n :: enfant, fils, un jeune | child, son" https://cloud-api.webonary.org/v1/search/entry/moore?text=child; IPA: Row orthography rule
+    pcc: ["legneec", "lɯk˧neː˥˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "legneec np :: Child." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=child; IPA: Row rules: e = ɯ (wenz wɯn), final g = k with tone ˧ (rog ðok˧), ee = eː, tone c = ˥˧
   }
 };

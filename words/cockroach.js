@@ -508,6 +508,9 @@ WORDS.cockroach = {
     zh_lz: "plain",
     zh_jh: "plain",
     zh_wh: "warm",
+    luo: "plain",
+    ee: "plain",
+    kab: "plain",
   },
   family2: {
     fr: "latin",
@@ -972,5 +975,8 @@ WORDS.cockroach = {
     zh_lz: ["蟑螂", "tʂaŋ˧˩ laŋ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/蟑螂 (Lanyin Mandarin, Lanzhou) "meaning = "cockroach"; ["Lanzhou"] = { "蟑螂" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蟑螂; IPA: Row-regular: 蟑 like the row's 丈 tʂaŋ (丈夫) in yinping ˧˩ (飞机 fei˧˩ tɕi˧˩); 螂 like 房 faŋ˥˧ in yangping ˥˧ (头 tʰəu˥˧)
     zh_jh: ["蟑螂", "tʂã˧˩ laŋ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/蟑螂 (Nanjing, the row's point) "["Nanjing"] = { "蟑螂", "灶馬雞" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蟑螂; IPA: Row-regular: yinping ˧˩ (三 san˧˩, 包 paɔ˧˩) and yangping ˩˧ (来 lɛ˩˧, 头 tʰəu˩˧); -aŋ as in row 亮 niaŋ; retroflex tʂ as in row 吃 tʂʰʅʔ [verifier: Nanjing lists 蟑螂, and the tones are right: yinping ˧˩ and yangping ˩˧. But the row writes the 阳-rhyme after retroflex initials as ã (长 tʂʰã˩˧, 站 tʂã˦˦), not aŋ.]
     zh_wh: ["灶马子", "tsau˧˥ ma˦˨ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/蟑螂 (Southwestern Mandarin, Wuhan) "["Wuhan"] = { "灶馬子" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蟑螂; IPA: 马 ma˦˨ and unstressed 子 tsɿ are the row's own (马, 金子); 灶 (精母 号韵 去) takes the row's -au (老 nau, 包 pau) and departing tone ˧˥ (四 sɿ˧˥)
+    luo: ["olwenda", "olwenda"],  // Odaga, English-Dholuo Dictionary (1997) "cockroach (n) olwenda." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling.
+    ee: ["kakalika", "kakalika"],  // Gbesela Yeye English-Ewe Dictionary; Westermann, Wörterbuch der Ewe-Sprache "cockroach n. kakalika, gbagblavui (Gbesela Yeye); Kakerlake f. gbagblatbui, kakalika; Schabe f. gbagblatbui, kakalika (Westermann)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as in the row.
+    kab: ["acṛaṛaq", "aʃrˤarˤaq"],  // Dallet, Dictionnaire kabyle-français, French–Kabyle index; fr.wiktionary 'cafard' Kabyle translation "Cafard : acraraq CRQ 111. axadec, taxadect (Dallet index, OCR); {{trad|kab|acṛaṛaq}} (fr.wiktionary)" https://fr.wiktionary.org/wiki/cafard; IPA: Row rules c = ʃ (amcic /amʃiʃ/) and emphatic ṛ = rˤ (rebɛa /rˤəbʕa/).
   },
 };

@@ -713,6 +713,9 @@ WORDS.road = {
     ar_jo: "tariq",
     ar_tn: "tariq",
     ace: "plain",
+    bci: "plain",
+    luo: "plain",
+    sid: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1413,5 +1416,8 @@ WORDS.road = {
     ar_jo: ["طريق", "tˤaˈriːʔ"],  // en.wiktionary 'طريق' (South Levantine Arabic, the variety this row already cites for Jordan) "South Levantine Arabic طريق ṭarīʔ [tˤɑˈriːʔ]: way, road, track, route" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary ajp-IPA; row uses a for ɑ and marks stress (ˈħaʒar)
     ar_tn: ["طريق", "tˤriːq"],  // Derja Ninja, search 'road' "road — طْريقْ triy9. The road to success is very long." https://derja.ninja/search?search=road&script=english; IPA: Vocalised طْريقْ / triy9 (9=q)
     ace: ["ret", "rʌt"],  // en.wiktionary Acehnese ret (via kaikki.org) "ret noun 'road' /rʌt/ [rɛt]" https://en.wiktionary.org/wiki/ret; IPA: Wiktionary phonemic IPA
+    bci: ["atin", "atĩ"],  // fr.wiktionary 'atin' (Baoulé), via kaikki.org "Nom commun: Chemin. « Jeliwa atin'n. » Le chemin du chat." https://fr.wiktionary.org/wiki/atin; IPA: row rule final Vn → nasal vowel (row: sin /sĩ, min /mĩ)
+    luo: ["yoo", "joː"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "road (n) yoo, ndara." https://archive.org/details/eng-dho; IPA: row orthography rule (y→j, double vowel → ː as in the row's pee /peː)
+    sid: ["doogo", "doːɡo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry doogo "doogo, Noun — road; way" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed in CLDF senses: doogo 'road; way'. Source author corrected.]
   }
 };

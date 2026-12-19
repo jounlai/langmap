@@ -574,6 +574,12 @@ WORDS.hear = {
     zh_hf: "ting",
     wuu_sz: "ting",
     wuu_wz: "ting",
+    luo: "plain",
+    kab: "plain",
+    ee: "plain",
+    lg: "plain",
+    nan_hai: "ting",
+    cpx: "ting",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1118,5 +1124,11 @@ WORDS.hear = {
     zh_hf: ["听", "tʰiən˨˩˨"],  // lexibank beidasinitic, Hefei, concept 'hear' "Hefei 503_hear 聽 tʰin²¹²" https://github.com/lexibank/beidasinitic; IPA: Beida 212 = row yinping ˨˩˧-type ˨˩˨; row writes this rhyme -iən (星 ɕiən˨˩˨, 心 ɕiən˨˩˨)
     wuu_sz: ["听", "tʰin˦˦"],  // lexibank beidasinitic, Suzhou, concept 'hear' (liusinitic: 聽見 tʰin⁴⁴ tɕiɪ) "Suzhou 503_hear 聽 tʰin⁴⁴" https://github.com/lexibank/beidasinitic; IPA: Beida tʰin 44 = row yinping ˦˦ (星 sin˦˦)
     wuu_wz: ["听", "tʰeŋ˧˧"],  // lexibank beidasinitic Wenzhou 'hear' 聽 + liusinitic Wenzhou 聽着 tʰeŋ "beida Wenzhou 503_hear 聽 tʰəŋ⁴⁴; liu Wenzhou hear 聽着 tʰeŋ dʑia" https://github.com/lexibank/beidasinitic; IPA: Yinping 44 = row ˧˧; rhyme eŋ as liu and as the row's same rhyme (星 seŋ˧˧)
+    luo: ["winjo", "wiɲdʒo"],  // Odaga, English–Dholuo Dictionary 1997 "hear (vt & i) winjo, chiko it." https://archive.org/details/eng-dho; IPA: row rules j→dʒ (Japan /dʒapan/), prenasalised cluster like ng→ŋɡ (ngamia /ŋɡamia/); -o verb form as chiemo
+    kab: ["sel", "səl"],  // Dallet, Dictionnaire kabyle-français 1982, root SL "+ sel ... isell ; yesla, sliy, ur yesli -timesliwt, tislin, tameslawt || Entendre." https://archive.org/details/dictionnaire-kabyle-francais; IPA: row rule e→ə (sew /səw/, reɣ /rəɣ/)
+    ee: ["se", "se"],  // Gbesela Yeye: English–Ewe Dictionary (1930), archive.org gbeselayeyeengli0000dwes "hear v. se, ɖo to, ɖe to" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography, row writes toneless IPA (no /no/, ɖu /ɖu/)
+    lg: ["okuwulira", "okuwulira"],  // English–Luganda Dictionary (Caezaria Public Library), archive.org "hear okuwulira" https://archive.org/details/English-lugandaDictionary; IPA: row orthography (okuwa /okuwa/); infinitive as okulya/okunywa
+    nan_hai: ["听", "hia˨˧"],  // Wiktionary Module:dialect synonyms/zh/聽 (Haikou: 聽); MCPDict 海口 (《海口话音档》) "["Haikou"] = { "聽" }; MCPDict 海口 聽 hia1(23) [白, 聽見]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/聽; IPA: MCPDict colloquial reading with tone table (1 = 23)
+    cpx: ["听", "tʰia˥˧˧"],  // Wiktionary Module:dialect synonyms/zh/聽 (Putian: 聽); MCPDict 莆田 (《莆田县志·方言》) "["Putian"] = { "聽" }; MCPDict 莆田 聽 tʰia1(533) [白]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/聽; IPA: MCPDict colloquial reading with tone table (1 = 533), same notation as row tai˥˧˧
   }
 };

@@ -538,6 +538,11 @@ WORDS.fog = {
     nan_hai: "wu",
     vec: "nebhos",
     pam: "plain",
+    luo: "plain",
+    ee: "plain",
+    kab: "plain",
+    bug: "plain",
+    min: "kabut",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1041,5 +1046,10 @@ WORDS.fog = {
     nan_hai: ["雾", "mɔu˧˥"],  // en.wiktionary Module:dialect synonyms/zh/霧 + MCPDict 海口 readings "["Haikou"] = { "霧" }; MCPDict 海口 霧 mu35 [文] / mɔu35 [白]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/霧; IPA: MCPDict Haikou colloquial (白) reading, tone 35 → ˧˥
     vec: ["nebia", "ˈnebja"],  // en.wiktionary (Venetan) nebia "nebia (noun): fog, mist. From Latin nebula (through Vulgar Latin *nebla)" https://en.wiktionary.org/wiki/nebia; IPA: row rule: unaccented word stressed on the penult, unstressed i before a vowel as glide j (pavegia paˈvedʒa, bocia ˈbotʃa)
     pam: ["ulap", "ˈuləp"],  // en.wiktionary (Kapampangan) ulap "ulap /ˈuləp/ [ˈuː.ləp]: fog; mist" https://en.wiktionary.org/wiki/ulap; IPA: Wiktionary phonemic IPA
+    luo: ["ongʼwengʼo", "oŋweŋo"],  // Odaga, English-Dholuo Dictionary (1997) "fog (n) ong'weng'o, (nyang'weng'we), rumbi, rondo." https://archive.org/details/eng-dho; IPA: Row rule ngʼ = ŋ (wangʼ /waŋ/). I took the first form listed.
+    ee: ["afu", "afu"],  // Gbesela Yeye English-Ewe Dictionary; Westermann, Wörterbuch der Ewe-Sprache (German–Ewe) "fog n. afu, debreki (Gbesela Yeye); Nebel m. afu, debreku (Westermann)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as in the row. The word has no special letters, so the OCR is safe.
+    kab: ["agu", "aɡu"],  // Dallet, Dictionnaire kabyle-français, French–Kabyle index "Brouillard : agu, tagut G 247. tiɣli YLY 612. aɣemɣum YM 613." https://archive.org/search?query=Dallet+dictionnaire+kabyle; IPA: Regular Kabyle spelling (g = ɡ).
+    bug: ["salewu", "salewu"],  // ABVD, Buginese (Soppeng dialect) "Buginese (Soppeng) fog: salewu; saliwu" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form (first variant).
+    min: ["kabuik", "kabuiʔ"],  // ABVD, Minangkabau "Minangkabau fog: kabuiʔ" https://abvd.eva.mpg.de/; IPA: Row rule: final glottal stop written k.
   }
 };

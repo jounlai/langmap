@@ -800,6 +800,7 @@ WORDS.elephant = {
     gan_ja: "xiang",
     gan_fz: "xiang",
     zh_kf: "xiang",
+    sid: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1547,5 +1548,6 @@ WORDS.elephant = {
     gan_ja: ["象", "ɕiɔŋ˨˩˦"],  // MCPDict 吉安 "MCPDict 吉安: 象 ɕiɔŋ˨˩˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table; parent gan uses 象
     gan_fz: ["象", "ɕiɔŋ˧˧"],  // MCPDict 臨川上頓渡 "MCPDict 臨川上頓渡: 象 ɕiɔŋ˧˧" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
     zh_kf: ["象", "ɕiaŋ˧˩˨"],  // MCPDict 開封 "MCPDict 開封: 象 ɕiaŋ˧˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
+    sid: ["daaniichcho", "daːniːtʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000168 "daaniiʧʧo (daaniichcho), Noun — elephant" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: daaniiʧʧo 'elephant' (daaniichcho). Source author corrected (Yri & Pepper, not Kawachi).]
   },
 };

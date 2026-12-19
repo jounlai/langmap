@@ -606,6 +606,10 @@ WORDS.sit = {
     ny: "plain",
     ts: "plain",
     ko_kp: "plain",
+    sid: "plain",
+    mos: "plain",
+    pcc: "nang",
+    gsw: "sed",
   },
   family2: {
     acw: "qaad",
@@ -1183,5 +1187,9 @@ WORDS.sit = {
     ny: ["kukhala", "kukʰala"],  // English Wiktionary, Chichewa entry '-khala' (kaikki Chichewa dump) "-khala (infinitive kukhála) /ˈkʰa.ɽa/ — to be; … to sit" https://en.wiktionary.org/wiki/khala; IPA: Row writes infinitives with ku- and plain phonemic IPA (kugona, kuyenda /kujenda/); kh = /kʰ/
     ts: ["ku tshama", "ku tsʰama"],  // Cuenod 1962 via ICULD-0022 "tshama | Verb | H | 2 | to sit down, stay, dwell" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: tsh = tsʰ as in the row's ntshava ntsʰaβa, tshwuka tsʰwuka
     ko_kp: ["앉다", "ant͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | sit (v.) | anc- ; SouthernPyongan | sit (v.) | anc-" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: -다 form, tensing after the stem cluster as in the row's 죽다 tɕuk̚t͈a
+    sid: ["ofolli", "ofolːi"],  // Dictionaria, Sidaama dictionary "ʔofolli | ofolli | Verb | sit down; stay" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria headword; gemination as ː; -i citation form as in wash hayishshi
+    mos: ["zĩndi", "zĩndi"],  // SIL Webonary Mooré dictionary "zĩndi1 v :: s'asseoir, s'installer, habiter | take a seat, sit down, get into a sitting position" https://cloud-api.webonary.org/v1/search/entry/moore?text=sit; IPA: Row orthography rule
+    pcc: ["nangh", "nɐŋ˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "nangh v :: Sit." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=sit; IPA: Row rule: short a before ng = ɐ (ndangl ɗɐŋ˨˦), tone h = ˧
+    gsw: ["sitze", "ˈsɪtsə"],  // IE-CoR, German: Bernese, meaning SIT "German: Bernese sit | sitze | sɪtsə" https://iecor.clld.org/; IPA: IE-CoR; initial stress mark as the row's verbs (ässe ˈæsə)
   }
 };

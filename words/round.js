@@ -468,6 +468,11 @@ WORDS.round = {
     tn: "plain",
     mnp: "plain",
     zza: "plain",
+    mos: "plain",
+    bjn: "plain",
+    pcc: "plain",
+    ks: "gola",
+    lmo: "rotundus",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -895,5 +900,10 @@ WORDS.round = {
     tn: ["sedikadiki", "sedikadiki"],  // Brown, Setswana–English–Setswana Dictionary, 4th ed. ""round adj. __, as a circle, sedikadiki"" https://archive.org/details/setswana-en; IPA: Regular Setswana orthography as in row
     mnp: ["滚囵", "kɔŋ˨˩ lɔŋ˨˩"],  // Wiktionary Module:dialect synonyms/zh/圓 (Jian'ou: 滾圇); readings Module:zh/data/dial-pron (Jian'ou) and MCPDict 建甌事 (《建瓯话音档》) "dial-syn 'round; circular' ["Jian'ou"] = { "滾圇" }; dial-pron Jian'ou 滾 kɔŋ21; MCPDict 建甌 圇 lɔŋ (上 21)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/圓; IPA: Jian'ou 上 tone 21 written ˨˩ as in row (水 sy˨˩)
     zza: ["qılorek", "qɨloɾɛk"],  // English Wiktionary, Zazaki 'qılorek' "qılorek (adj.): round (circular or cylindrical)" https://en.wiktionary.org/wiki/qılorek; IPA: row orthography rule: ı = ɨ, e = ɛ, r = ɾ (cf. qırm /qɨɾm, teyarek /tɛjaˈɾɛk)
+    mos: ["gilga", "ɡilɡa"],  // SIL Webonary Mooré dictionary "gilga adj :: rond | round" https://cloud-api.webonary.org/v1/search/entry/moore?text=round; IPA: Row orthography rule; -ga adjective form like the row's sablga, kẽega
+    bjn: ["bulat", "bulat"],  // SIL Webonary Banjar dictionary (cloud-api.webonary.org/v1/search/entry/banjar) "bulat :: circle; spherical; round; complete | round; circular" https://cloud-api.webonary.org/v1/search/entry/banjar?text=round; IPA: Row orthography rule (plain Latin, as the row's batu, hidung)
+    pcc: ["baux", "pɐu˧˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "baux adj :: Round." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=round; IPA: Row orthography rule: b→p, au→ɐu (haux xɐu˧˩), tone letter x = ˧˩. The dictionary also has nduanl 'Round.'
+    ks: ["گول", "ɡɔːl"],  // IE-CoR, Kashmiri, meaning ROUND "Kashmiri round | gɔɔl | ɡɔːl | گول" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
+    lmo: ["rutùnt", "ruˈtunt"],  // IE-CoR, Milanese, meaning ROUND "Milanese round | rutùnt | ruˈtunt" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
   }
 };

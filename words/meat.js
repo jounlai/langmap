@@ -711,6 +711,9 @@ WORDS.meat = {
     ar_tn: "lahm",
     ar_gulf: "lahm",
     rif: "plain",
+    bci: "plain",
+    luo: "plain",
+    sid: "plain",
   },
   family2: {
     tl: "caro",
@@ -1402,5 +1405,8 @@ WORDS.meat = {
     ar_tn: ["لحم", "lħam"],  // Derja Ninja, search 'meat' "meat — لْحَمْ l7am. Sheep meat is delicious. لْحَمْ العَلُّوشْ بْنِينْ" https://derja.ninja/search?search=meat&script=english; IPA: Vocalised لْحَمْ / l7am
     ar_gulf: ["لحم", "laħim"],  // Feghali, Gulf Arabic (2008), glossary and dialogue notes "laḥim (19) n. meat" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali laḥim with an epenthetic vowel; ḥ = ħ (the OCR drops the dot)
     rif: ["ⴰⵢⵙⵓⵎ", "ɛjsʊm"],  // en.wiktionary Tarifit aysum "aysum noun [ɛj.sʊm] — meat; flesh; plural iyesman; from Proto-Berber *a-ksum" https://en.wiktionary.org/wiki/aysum; IPA: Wiktionary [ɛj.sʊm] written phonemically (row style aman, jemːa) [verifier: Word confirmed ('meat; flesh', from Proto-Berber *a-ksum). Wiktionary states only [ɛj.sʊm]. The drafter's 'ajsum' is not in any source; the row follows Wiktiona]
+    bci: ["soko", "soko"],  // fr.wiktionary 'soko' (Baoulé), via kaikki.org "Nom commun: Viande. | Viande vendue en boucherie." https://fr.wiktionary.org/wiki/soko; IPA: row orthography rule (plain letters)
+    luo: ["ringʼo", "riŋo"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "meat (n) ring'o." https://archive.org/details/eng-dho; IPA: row orthography rule (ngʼ→ŋ)
+    sid: ["maala", "maːla"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry maala "maala, Noun — meat" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: maala 'meat'. Source author corrected.]
   }
 };

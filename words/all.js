@@ -521,6 +521,9 @@ WORDS.all = {
     ee: "plain",
     sat: "plain",
     aln: "plain",
+    lg: "plain",
+    mos: "plain",
+    pcc: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1002,5 +1005,8 @@ WORDS.all = {
     ee: ["blibo", "blibo"],  // en.wiktionary Ewe blibo (via kaikki.org) "blibo det. 'all' /blí.bò/ [bl̃í.bò]" https://en.wiktionary.org/wiki/blibo; IPA: Wiktionary IPA without tone marks, as the row (tsi, dzo)
     sat: ["ᱡᱚᱛᱚ", "dʒɔtɔ"],  // en.wiktionary Santali ᱡᱚᱛᱚ (via kaikki.org) "ᱡᱚᱛᱚ pron./adj. 'all, everything' [ɟɔtɔ]" https://en.wiktionary.org/wiki/ᱡᱚᱛᱚ; IPA: Wiktionary [ɟɔtɔ]; row writes ᱡ as dʒ (ᱡᱳᱢ dʒom)
     aln: ["gjithë", "dʑiːθ"],  // en.wiktionary Albanian gjithë, Gheg pronunciation (via kaikki.org) "gjithë adj./pron. 'all, everybody; all, everything' — Tosk /ˈɟʝiθə/, Gheg /ˈdʑiːθ/" https://en.wiktionary.org/wiki/gjithë; IPA: Gheg-tagged IPA; row keeps standard spelling with final ë and drops it in IPA (dorë doːɾ)
+    lg: ["bonna", "bonːa"],  // English-Luganda dictionary (Caezaria Public Library, 2008) "all bonna, byonna, ffena" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: a doubled consonant is long (ennyumba eɲːumba). bonna is the class-2 (people) agreement, as in 'all the children'
+    mos: ["fãa", "fãː"],  // SIL Webonary Mooré dictionary "fãa adj :: tout, tous, sans exception | all, every, absolutely all" https://cloud-api.webonary.org/v1/search/entry/moore?text=all; IPA: Row orthography rule (double vowel = ː)
+    pcc: ["leeux", "leːu˧˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "leeux1 q :: All." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=all; IPA: Row rule: ee = eː, tone x = ˧˩
   }
 };

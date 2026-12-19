@@ -595,6 +595,8 @@ WORDS.dry = {
     ar_tn: "plain",
     sg: "plain",
     wuu_wz: "gan",
+    kab: "plain",
+    luo: "plain",
   },
   family2: {
     it: "plain",
@@ -1158,5 +1160,7 @@ WORDS.dry = {
     ar_tn: ["شايح", "ʃaːjiħ"],  // Derja Ninja, search 'dry' "dry — شَايِحْ chayi7. My shirt dried after I put it in the sun." https://derja.ninja/search?search=dry&script=english; IPA: Vocalised شَايِحْ / chayi7
     sg: ["kürü", "kuru"],  // French Wiktionary 'kürü' (Sango) "kürü adjectif 'Sec, séché.'" https://fr.wiktionary.org/wiki/kürü; IPA: Row rule: tone diacritics dropped (nzöni /nzoni/); vowels u unambiguous
     wuu_wz: ["干", "ky˧˧"],  // lexibank beidasinitic Wenzhou 'dry' + liusinitic Wenzhou 'dry' "beida Wenzhou 725_dry 幹 ky⁴⁴; liu Wenzhou dry 干 ky⁴⁴ (also 操 sə⁵¹)" https://github.com/lexibank/beidasinitic; IPA: Homophone of the row's 肝 ky˧˧
+    kab: ["aquran", "aquran"],  // Huyghe, Dictionnaire français-kabyle (1902), archive.org "sec. iqoreɣ (part.) aqoran; — terrain, uturar" https://archive.org/details/175555149huyghedictionnairefrancaiskabyle1902; IPA: Huyghe writes o for the u-vowel (modern Kabyle spelling aquran); row orthography rule; adjective-noun form like ameqqran. Verifier: check the modern spelling
+    luo: ["motwo", "motwo"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "dry (adj) motwo, two." https://archive.org/details/eng-dho; IPA: row orthography rule
   }
 };

@@ -570,6 +570,8 @@ WORDS.fruit = {
     shi: "fakiha",
     nap: "fructus",
     ban: "buaq",
+    luo: "plain",
+    bug: "buaq",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1107,5 +1109,7 @@ WORDS.fruit = {
     shi: ["ⵍⴼⴰⴽⵉⵜ", "lfakit"],  // en.wiktionary (Tashelhit) lfakit "lfakit /lfakit/: fruit (fresh or dry). From Moroccan Arabic فاكية" https://en.wiktionary.org/wiki/lfakit; IPA: Wiktionary IPA /lfakit/
     nap: ["frùtto", "ˈfruttə"],  // en.wiktionary (Neapolitan) frùtto "frùtto (noun): fruit, in the broadest sense. From Latin fructus" https://en.wiktionary.org/wiki/frùtto; IPA: row rule: grave accent marks stress, final unstressed vowel → ə (tutto ˈtuttə, friddo ˈfriddə)
     ban: ["woh / buah", "woh / buah"],  // en.wiktionary (Balinese) woh; buah "woh /woh/: fruit (ᬯᭀᬄ), from Old Javanese wwah. buah /buah/: fruit (ᬩᬸᬯᬄ), doublet of woh" https://en.wiktionary.org/wiki/woh; IPA: Wiktionary IPA for both
+    luo: ["lemo", "lemo"],  // Odaga, English-Dholuo Dictionary (1997) "fruit(n)...lemo." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling.
+    bug: ["bua", "bua"],  // ABVD, Buginese (Soppeng dialect) "Buginese (Soppeng) fruit: bua" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form.
   }
 };

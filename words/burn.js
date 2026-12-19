@@ -522,6 +522,8 @@ WORDS.burn = {
     zh_nj: "plain",
     wuu_sz: "plain",
     wuu_wz: "plain",
+    luo: "plain",
+    sid: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1010,5 +1012,7 @@ WORDS.burn = {
     zh_nj: ["烧", "ʂɔ˧˩"],  // lexibank liusinitic (Liu 2007), Nanjing, concept 'burn' "Nanjing burn 燒 sɔ³¹" https://github.com/lexibank/liusinitic; IPA: Yinping 31 = row ˧˩; rhyme ɔ as row (草 tsʰɔ); initial written ʂ because the row writes the same Zhang-group initial as retroflex (水 ʂuəi, 手 ʂəu, 山 ʂan)
     wuu_sz: ["烧", "sɐ˦˦"],  // lexibank liusinitic (Liu 2007), Suzhou, concept 'burn' "Suzhou burn 燒 sæ⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˦˦; Xiao-rhyme vowel written ɐ as the row writes it (猫 mɐ, 草 tsʰɐ, 鸟 ȵiɐ)
     wuu_wz: ["烧", "ɕiɛ˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'burn' "Wenzhou burn 燒 ɕiɛ⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧
+    luo: ["wangʼo", "waŋo"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "burn (n), wang. (vt & i) wang'o, rewo, chinye mach" https://archive.org/details/eng-dho; IPA: row orthography rule (ngʼ→ŋ); -o verb form like chiemo
+    sid: ["giiri", "ɡiːri"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry giiri "giiri, Verb — burn (tr); torture" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; related to the row's giira 'fire' [verifier: Confirmed in CLDF senses: giiri 'burn (tr); torture'. Source author corrected.]
   }
 };

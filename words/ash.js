@@ -636,6 +636,10 @@ WORDS.ash = {
     ar_tn: "ramad",
     rif: "plain",
     tum: "plain",
+    sid: "plain",
+    mos: "plain",
+    pcc: "daw",
+    lmo: "cinis",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1247,5 +1251,9 @@ WORDS.ash = {
     ar_tn: ["رماد", "rmaːd"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""ASH (4) coll. (rmaad)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription rma:d (colon = length) [verifier: Confirmed: 'ASH (4) coll. (rma:d)'. URL corrected.]
     rif: ["ⵉⵖⵖⴻⴷ", "ɪʁːɐð"],  // en.wiktionary (Tarifit) iɣɣed "iɣɣed [ɪʁ.ʁɐð]: ash; misery" https://en.wiktionary.org/wiki/iɣɣed; IPA: Wiktionary phonetic IPA [ɪʁ.ʁɐð], syllable dot removed and geminate written ː as in the row (iʁəsː, dːub)
     tum: ["choto", "tʃoto"],  // en.wiktionary (Tumbuka) choto "choto (noun): ash. Inherited from Proto-Bantu *kɪ̀jótò ('fireplace')" https://en.wiktionary.org/wiki/choto; IPA: row rule: ch → tʃ (chiyuni tʃijuni)
+    sid: ["buluulo", "buluːlo"],  // Dictionaria, Sidaama dictionary "buluulo | buluulo | Noun | ashes" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria headword; long vowel as ː
+    mos: ["tompɛglem", "tompɛɡlem"],  // SIL Webonary Mooré dictionary "tompɛglem n :: cendre | ash, ashes" https://cloud-api.webonary.org/v1/search/entry/moore?text=ash; IPA: Row orthography rule
+    pcc: ["dauh", "tɐu˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "dauh n :: Ashes." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=ashes; IPA: Row rule: d = t, au = ɐu, tone h = ˧
+    lmo: ["scéndra", "ˈʃendra"],  // IE-CoR, Milanese, meaning ASH "Milanese ash | scéndra | ˈʃendra" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
   }
 };

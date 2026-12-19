@@ -610,6 +610,8 @@ WORDS.lake = {
     shi: "plain",
     tzm: "plain",
     zza: "kol",
+    mos: "plain",
+    pcc: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1186,5 +1188,7 @@ WORDS.lake = {
     shi: ["ⵜⴰⵎⴷⴰ", "tamda"],  // en.wiktionary Tashelhit tamda (kaikki.org dump) "tamda noun /tamda/ — lake; lagoon; hollow. Inherited from Medieval Tashelhit تَامْدَ (tamda, 'lake')" https://en.wiktionary.org/wiki/tamda; IPA: Wiktionary IPA
     tzm: ["ⴰⴳⵯⵍⵎⴰⵎ", "aɡʷlmam"],  // en.wiktionary Central Atlas Tamazight ⴰⴳⵯⵍⵎⴰⵎ (kaikki.org dump) "ⴰⴳⵯⵍⵎⴰⵎ (agʷlmam) noun /aɡʷlmam/ [æɣʷl̩mæ̝m] — lake; pond" https://en.wiktionary.org/wiki/ⴰⴳⵯⵍⵎⴰⵎ; IPA: Wiktionary phonemic IPA
     zza: ["gol", "ɡol"],  // en.wiktionary Zazaki gol (kaikki.org dump) "gol noun [ˈɡoɫ] — lake; borrowed from Turkish göl" https://en.wiktionary.org/wiki/gol; IPA: Wiktionary IPA, monosyllable without stress mark as in row's heş hɛʃ
+    mos: ["bãg-ma", "bãɡma"],  // SIL Webonary Mooré dictionary "bãg-ma n :: lac | lake" https://cloud-api.webonary.org/v1/search/entry/moore?text=lake; IPA: Row orthography rule, hyphen dropped
+    pcc: ["nyiel", "ɲiə˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "nyiel1 n :: Lake or pool." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=lake; IPA: Row rule: ny = ɲ, ie = iə (riez ðiə˩˩), tone l = ˨˦
   }
 };

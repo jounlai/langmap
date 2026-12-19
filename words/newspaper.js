@@ -424,6 +424,8 @@ WORDS.newspaper = {
     afb: "palm",
     ar_iq: "palm",
     so: "plain",
+    ee: "newssheet",
+    luo: "coin",
   },
   family2: {
     ar: "leaf",
@@ -811,6 +813,8 @@ WORDS.newspaper = {
         afb: "shift",
         ar_iq: "shift",
         so: "plain",
+        ee: "own",
+        luo: "loan",
       },
       family2: {
         gu: "loan",
@@ -1186,6 +1190,8 @@ WORDS.newspaper = {
         afb: "jarida",
         ar_iq: "jarida",
         so: "plain",
+        ee: "plain",
+        luo: "gazeta",
       },
       family2: {
         ar: "plain",
@@ -1575,5 +1581,7 @@ WORDS.newspaper = {
     afb: ["جريدة", "dʒariːda"],  // Feghali, Gulf Arabic (2008), lexicon (covers Qatar) ""jariidah جريده f.n. (pl. jaraayid) newspaper"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jariidah; j = dʒ as in row (dʒidiːd)
     ar_iq: ["جريدة", "dʒariːda"],  // Alkalesi, Modern Iraqi Arabic: A Textbook ""The newspaper (F) is new; ij-jariida jidiida"" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription jariida; j = dʒ as in row (dʒidiːd)
     so: ["jariido", "dʒariːdo"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""jariido (/da) n6-f newspaper"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: j = dʒ (row farmaajo /farmaːdʒo), ii = iː
+    ee: ["nyadzɔdzɔgbalẽ", "ɲadzɔdzɔɡbalẽ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'newspaper n. nyadzɔdzɔ-gbalẽ' (OCR 'nyadzodzo- gbalé')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row ny → ɲ, g → ɡ (agbalẽ /aɡbalẽ)
+    luo: ["gaset", "ɡaset"],  // Odaga, English-Dholuo Dictionary (1997) "'newspaper (n) gaset.'" https://archive.org/details/eng-dho; IPA: g → ɡ (row got /ɡɔt)
   }
 };

@@ -697,6 +697,8 @@ WORDS.tobacco = {
     zh_jh: "smoke",
     gan: "smoke",
     dje: "tabaco",
+    ar_sy: "smoke",
+    nap: "tabaco",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1369,5 +1371,7 @@ WORDS.tobacco = {
     zh_jh: ["烟叶", "iẽ˧˩ ieʔ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/煙葉 'tobacco leaf' (Nanjing) + MCPDict 南京總合.tsv "["Nanjing"] = { "煙葉" }; MCPDict 南京: [iẽ] ①煙醃淹; 0 ⑤頁葉業" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%85%99%E8%91%89; IPA: Row rule: smoke 烟 iẽ˧˩ is the row's own cell; entering tone ⑤ written ˥˥ with -ʔ as in the row's 蝴蝶 tieʔ˥˥
     gan: ["烟叶子", "iɛn˦˨ iɛt˥ tsɿ˨"],  // en.wiktionary Module:dialect synonyms/zh/煙葉 'tobacco leaf' (Nanchang) + MCPDict 南昌同音字表.tsv "["Nanchang"] = { "煙葉子" }; MCPDict 南昌: [iɛn] 0[1]淹醃焉鄢煙胭; [iɛt] 0[7]頁葉" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%85%99%E8%91%89; IPA: Row rule: the row's own cells smoke 烟 iɛn˦˨ and leaf 叶子 iɛt˥ tsɿ˨; MCPDict confirms the same segments
     dje: ["taba", "taba"],  // French Wiktionary, Zarma 'taba' "taba — Tabac." https://fr.wiktionary.org/wiki/taba; IPA: row orthography rule
+    ar_sy: ["دخان", "duxˈxaːn"],  // Crow, Arabic Manual (Syrian dialect) 1901 "tobacco, n. tutun ; dukhkhan" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (kh = x)
+    nap: ["tabbacco", "tabˈbakkə"],  // Andreoli, Vocabolario napoletano-italiano 1887 "Tabbacco, Tabacco." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: row rule final vowel→ə, geminates kept
   },
 };

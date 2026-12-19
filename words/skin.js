@@ -615,6 +615,10 @@ WORDS.skin = {
     so: "plain",
     shi: "plain",
     ki: "plain",
+    kab: "plain",
+    bci: "plain",
+    luo: "plain",
+    sid: "plain",
   },
   family2: {
     tr: "teri",
@@ -1198,5 +1202,9 @@ WORDS.skin = {
     so: ["harag", "haraɡ"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""harag (-ga Pl: hargo) n3-m skin, hide Ex: kabo harag ah 'leather shoes'; Syn: jaan, maqaar, saan, sar"" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography
     shi: ["ⵉⵍⵎ", "ilm"],  // en.wiktionary Tashelhit ilm (via kaikki.org) "ilm noun 'skin; leather' /ilm/" https://en.wiktionary.org/wiki/ilm; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping
     ki: ["ngothi", "ŋɡɔːði"],  // en.wiktionary Kikuyu ngothi (via kaikki.org) "ngothi noun 'skin' /ᵑɡɔ̀ːðì(ꜜ)/" https://en.wiktionary.org/wiki/ngothi; IPA: Wiktionary IPA without tone marks, as the row writes (ngui ŋɡui)
+    kab: ["aglim", "aɡlim"],  // Huyghe, Dictionnaire français-kabyle (1902), archive.org "peau, agulim ou aglim, pl. igelman" https://archive.org/details/175555149huyghedictionnairefrancaiskabyle1902; IPA: row orthography rule (g→ɡ)
+    bci: ["wunnɛn", "wũnɛ̃"],  // fr.wiktionary 'wunnɛn' (Baoulé), via kaikki.org "Peau. « Konan le filie wunnɛn su » Konan a des rides sur la peau" https://fr.wiktionary.org/wiki/wunnɛn; IPA: row rule Vnn → Ṽn, final Vn → Ṽ (row: anunman /anũmã, nnɛn /nːɛ̃)
+    luo: ["pien", "pien"],  // Odaga, English–Dholuo Dictionary (1997), archive.org eng-dho "skin (n) pien." https://archive.org/details/eng-dho; IPA: row orthography rule (ie as in manyien /maɲien)
+    sid: ["googa", "ɡoːɡa"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), entry googa "googa, Noun — skin; hide" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: googa 'skin; hide'. Source author corrected.]
   }
 };

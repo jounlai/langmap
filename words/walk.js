@@ -552,6 +552,9 @@ WORDS.walk = {
     rif: "plain",
     nds: "plain",
     ace: "plain",
+    sid: "plain",
+    mos: "plain",
+    pcc: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1074,5 +1077,8 @@ WORDS.walk = {
     rif: ["ⵓⵢⵓⵔ", "ʊjɔa"],  // en.wiktionary (Tarifit) uyur "uyur [ʊ.jɔa] (verb): to walk; to go; to leave. Inherited from Proto-Berber *əgur" https://en.wiktionary.org/wiki/uyur; IPA: Wiktionary phonetic IPA (final r vocalised, like row child aħɐnʒɛʌ)
     nds: ["gahn", "ɡaːn"],  // en.wiktionary (Low German) gahn "gahn /ɡaːn/: to go; to walk; to walk (some distance); to go (usually) by foot" https://en.wiktionary.org/wiki/gahn; IPA: Wiktionary IPA (first of /ɡaːn/, /ɡɒːn/)
     ace: ["jak", "ɟaʔ"],  // en.wiktionary (Acehnese) jak "jak /ɟaʔ/ (verb): to walk; to go" https://en.wiktionary.org/wiki/jak; IPA: Wiktionary IPA
+    sid: ["qaafi", "kʼaːfi"],  // Dictionaria, Sidaama dictionary "kʼaafi | qaafi | Verb | walk" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword kʼaafi (q = kʼ as in the row, worqe workʼe); -i citation form as the row's wash hayishshi
+    mos: ["kẽne", "kẽne"],  // SIL Webonary Mooré dictionary "kẽne v :: marcher, aller, aller bien | to walk, go" https://cloud-api.webonary.org/v1/search/entry/moore?text=walk; IPA: Row orthography rule
+    pcc: ["byaaic", "pjaːi˥˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "byaaic1 v :: Walk." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=walk; IPA: Row rule: by = pj (byal pja˨˦), aai = aːi, tone c = ˥˧
   }
 };

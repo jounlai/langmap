@@ -633,6 +633,10 @@ WORDS.tail = {
     zh_jn: "wei",
     zh_km: "wei",
     shi: "plain",
+    lg: "mukida",
+    mos: "plain",
+    pcc: "trwang",
+    nap: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1245,5 +1249,9 @@ WORDS.tail = {
     zh_jn: ["尾巴", "i˥˥ pa"],  // en.wiktionary Module:dialect synonyms/zh/尾巴 + MCPDict 濟南 readings "["Jinan"] = { "尾巴" }; MCPDict 濟南 尾 i55 / vei55, 巴 pa213" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/尾巴; IPA: MCPDict Jinan colloquial reading i55 for 尾; second syllable neutral and left toneless as in row 骨头 ku˨˩˧ tʰou, 耳朵 ɚ˥˥ tuə
     zh_km: ["尾巴", "uəe˥˧ pᴀ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/尾巴 + MCPDict 昆明 readings "["Kunming"] = { "尾巴" }; MCPDict 昆明 尾 uəe53 (i53 又), 巴 pᴀ44" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/尾巴; IPA: MCPDict Kunming readings, 上 53 → ˥˧ (row 鸟 niʌo˥˧), 陰平 44 → ˦˦; row writes full tones on second syllables (骨头 ku˧˩ tʰəu˧˩)
     shi: ["ⴰⴱⴰⴽⴽⵓ / ⵜⵉⵎⵖⵉⵍⵜ", "abakːu / timɣilt"],  // en.wiktionary (Tashelhit) abakku; timɣilt "abakku /abakːu/: tail; animal penis. timɣilt /timɣilt/: tail" https://en.wiktionary.org/wiki/abakku; IPA: Wiktionary phonemic IPA for both
+    lg: ["omukira", "omutʃira"],  // English-Luganda dictionary (Caezaria Public Library, 2008) "tail omukira" https://archive.org/details/English-lugandaDictionary; IPA: Row rule ki→tʃi (ekitabo etʃitabo)
+    mos: ["zʋʋre", "zʊːre"],  // SIL Webonary Mooré dictionary "zʋʋre n :: queue | a tail" https://cloud-api.webonary.org/v1/search/entry/moore?text=tail; IPA: Row orthography rule
+    pcc: ["riangl", "ðiaŋ˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "riangl2 n :: Tail (of an animal)." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=tail; IPA: Row rule: r = ð, ia as diangz tiaŋ˩˩, tone l = ˨˦
+    nap: ["cora", "ˈkorə"],  // IE-CoR, Neapolitan, meaning TAIL "Neapolitan tail | cora | ˈkoɾə | ˈkorə" https://iecor.clld.org/; IPA: IE-CoR phonemic /ˈkorə/ (the row writes r, as in niro ˈnirə)
   }
 };

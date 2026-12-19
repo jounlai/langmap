@@ -696,6 +696,7 @@ WORDS.soap = {
     wuu_wz: "plain",
     nan_hai: "fanjian",
     dje: "plain",
+    mos: "plain",
   },
   family2: {
     zh_jn: "other",
@@ -1401,5 +1402,6 @@ WORDS.soap = {
     wuu_wz: ["洋皂", "ɦi˧˩ zɜ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 溫州 readings "["Wenzhou"] = { "洋皂", "油皂", "番皂" }; MCPDict 溫州 洋 ɦi31, 皂 zɜ35" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Wenzhou readings (陽平 31 → ˧˩, 陽上 35 → ˧˥)
     nan_hai: ["番鬼碱", "huaŋ˨˧ kui˨˩˧ kiam˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 海口 readings "["Haikou"] = { "番鬼鹼", "油糠", "番鬼油糠" }; MCPDict 海口 番 huaŋ23, 鬼 kui213, 鹼 kiam213" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Haikou readings; 番 huaŋ˨˧ as in row chili 番椒
     dje: ["saafun", "saːfun"],  // fr.wiktionary (zarma) saafun "saafun (nom) : Savon." https://fr.wiktionary.org/wiki/saafun; IPA: row rule: doubled vowel → long (boosu boːsu, laabu laːbu)
+    mos: ["safãnde", "safãnde"],  // SIL Webonary Mooré dictionary "safãnde n :: savon | soap" https://cloud-api.webonary.org/v1/search/entry/moore?text=soap; IPA: Row orthography rule
   },
 };

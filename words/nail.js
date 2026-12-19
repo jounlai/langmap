@@ -565,6 +565,9 @@ WORDS.nail = {
     bar: "naglaz",
     zh_wh: "krap",
     ko_kp: "plain",
+    kab: "plain",
+    bci: "plain",
+    sid: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1099,5 +1102,8 @@ WORDS.nail = {
     bar: ["Någl", "ˈnɔːɡ̥l̩"],  // en.wiktionary Någl (Bavarian), via kaikki.org "Någl /ˈnɔːɡ̥l̩/ — nail, the horny plate on fingers and toes of humans and certain animals" https://en.wiktionary.org/wiki/Någl; IPA: Wiktionary IPA
     zh_wh: ["指甲篷", "tsɿ˦˨ ka˨˩˧ pʰoŋ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/指甲 (Wuhan) + MCPDict 武汉.tsv "["Wuhan"] = { "指甲殼", "指甲篷" }; MCPDict 武汉: 指 ts ɿ 42 上; 甲 k a 213 陽平 白; 篷 pʰ oŋ 213 陽平" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%8C%87%E7%94%B2; IPA: MCPDict Wuhan citation tones; colloquial 甲 ka as in the row's 大指甲 ta˧˥ tsɿ˦˨ ka˨˩˧ (thumb). First-listed 指甲殼 not recorded: 殼 has no reading in either MCPDict Wuhan table
     ko_kp: ["손톱", "sontʰop̚"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | (finger)nail (n.) | sonthop ; SouthernPyongan | (finger)nail (n.) | sonthop" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: Hangul reading with an unreleased final as in the row's 책 tɕʰɛk̚
+    kab: ["iccer", "iʃːər"],  // Huyghe, Dictionnaire français-kabyle (1902), archive.org 175555149huyghedictionnairefrancaiskabyle1902 "ongle du doigt, iccer, pl. accaren" https://archive.org/details/175555149huyghedictionnairefrancaiskabyle1902; IPA: row orthography rule (cc→ʃː, e→ə)
+    bci: ["sabui", "sabui"],  // fr.wiktionary 'sabui' (Baoulé), via kaikki.org "Nom commun: Ongle" https://fr.wiktionary.org/wiki/sabui; IPA: row orthography rule (plain letters)
+    sid: ["culunqichcho", "tʃʼulunkʼitʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX001421 "ʧʼulunkʼiʧʧo (culunqichcho), Noun — nail" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword (c = tʃʼ, q = kʼ as in the row's ceʼa /tʃʼeʔa, haqqe /hakʼːe) [verifier: Confirmed: ʧʼulunkʼiʧʧo 'nail' (culunqichcho), example 'This is a fingernail'. Source author corrected.]
   }
 };

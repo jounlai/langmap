@@ -651,6 +651,11 @@ WORDS.grass = {
     sn: "plain",
     bo: "tsu",
     dje: "plain",
+    luo: "plain",
+    ee: "plain",
+    mad: "plain",
+    min: "plain",
+    bew: "plain",
   },
   family2: {
     pt: "plain",
@@ -1272,5 +1277,10 @@ WORDS.grass = {
     sn: ["uswa", "uswa"],  // Shona Language Course: Book II (UW-Madison Digital Collections), p. 89 and drill p. ~113 "Uswa (uswá, grass) ... Uhwu hinonzi uswá, ndizvo heré? This is called grass," https://asset.library.wisc.edu/1711.dl/GR2MXVY7LJLLP8R/E/file-fd846.pdf; IPA: row rule: plain orthography, tones not marked in row
     bo: ["རྩྭ", "tsa˥"],  // English Wiktionary, Tibetan 'རྩྭ' "རྩྭ: grass; straw; herb — Lhasa /t͡sa˥˥/" https://en.wiktionary.org/wiki/རྩྭ; IPA: Wiktionary bo-IPA (Lhasa) /t͡sa˥˥/, written in the row's style (ཆུ /tɕʰu˥)
     dje: ["subu", "subu"],  // French Wiktionary, Zarma 'subu' "subu — Herbe." https://fr.wiktionary.org/wiki/subu; IPA: row orthography rule (letters read one-to-one)
+    luo: ["lum", "lum"],  // Odaga, English-Dholuo Dictionary (1997) "grass (n) lum." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling.
+    ee: ["gbe", "ɡbe"],  // Westermann, Wörterbuch der Ewe-Sprache (German–Ewe) "Gras n. (1) gbe; mit — bewachsen ...; Gras-besen m. gbenuha" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular Ewe spelling (g = ɡ, as in the row's ɡbemumu).
+    mad: ["rebba", "rəbba"],  // ABVD, Madurese "Madurese grass: rebba" https://abvd.eva.mpg.de/; IPA: Row rule plain e = ə (celleng /tʃəllɛŋ/).
+    min: ["rumpuik", "rumpuiʔ"],  // ABVD, Minangkabau "Minangkabau grass: rumpuiʔ" https://abvd.eva.mpg.de/; IPA: Row rule: final glottal stop written k (amak /amaʔ/, rancak /rantʃaʔ/).
+    bew: ["rumput", "ˈrumput"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) grass: rumput" https://abvd.eva.mpg.de/; IPA: ABVD form. Penultimate stress as in the row.
   }
 };

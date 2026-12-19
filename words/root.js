@@ -656,6 +656,10 @@ WORDS.root = {
     zh_jn: "gen",
     zh_nj: "gen",
     wuu_wz: "gen",
+    lg: "plain",
+    sid: "plain",
+    mos: "plain",
+    ks: "mula",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1282,5 +1286,9 @@ WORDS.root = {
     zh_jn: ["根", "kẽ˨˩˧"],  // lexibank liusinitic (Liu 2007), Jinan, concept 'root' "Jinan root 根 kẽ²¹⁴" https://github.com/lexibank/liusinitic; IPA: Liu reading kẽ, yinping 214 = row ˨˩˧ (row writes the same nasalised rhyme: 震 tʂẽ)
     zh_nj: ["根", "kən˧˩"],  // lexibank liusinitic (Liu 2007), Nanjing, 40_root 根 kən³¹ "Nanjing root 根 kən³¹" https://github.com/lexibank/liusinitic; IPA: Yinping 31 = row ˧˩; the row already writes 根 as kəŋ˧˩ in 尽根牙 (wisdomtooth) [verifier: The word is confirmed. The source says kən, and the row also writes -ən (冷 lən), so the source rhyme is used instead of copying the 尽根牙 kəŋ spelling.]
     wuu_wz: ["根", "ky˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'root' "Wenzhou root 根 ky⁴⁴ (also 𩪘 dʑyɔ³⁴¹)" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧; same syllable as row 肝 ky˧˧
+    lg: ["omulandira", "omulandira"],  // English-Luganda dictionary (Caezaria Public Library, 2008) "root omulandira, ekikolo" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule
+    sid: ["rumushsho", "rumuʃːo"],  // Dictionaria, Sidaama dictionary (Kawachi), CLDF entries/senses "rumuʃʃo | rumushsho | Noun | root" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword rumuʃʃo, with gemination as ː in the row's style (kolishsho koliʃːo)
+    mos: ["yẽgende", "jẽɡende"],  // SIL Webonary Mooré dictionary "yẽgende n :: racine | root" https://cloud-api.webonary.org/v1/search/entry/moore?text=root; IPA: Row orthography rule
+    ks: ["موٗل", "muːl"],  // IE-CoR (lexibank/iecor CLDF), Kashmiri ROOT: mool, phonemic muːl, native script مول "Kashmiri root | mool | muːl | مول" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription; script from IE-CoR native_script [verifier: Form and IPA are confirmed in IE-CoR. But the bare مول is already the row's father cell (مول moːl). The row writes uː as وٗ (ash سوٗر suːr), so I spelled the ro]
   }
 };

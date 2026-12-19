@@ -659,6 +659,10 @@ WORDS.neck = {
     zh_hf: "keng",
     wuu_sz: "keng",
     wuu_wz: "keng",
+    wuu_jx: "keng",
+    ee: "plain",
+    luo: "plain",
+    lg: "kingo",
   },
   family2: {
     fax: "collum",
@@ -1297,5 +1301,9 @@ WORDS.neck = {
     zh_hf: ["脑颈把子", "nɔ˨˦ tɕiən˨˦ pa˥˩ tə"],  // lexibank beidasinitic, Hefei, concept 'neck' "Hefei 389_neck 腦頸把子 nɔ²⁴tɕin²⁴pa⁵³tsə⁰" https://github.com/lexibank/beidasinitic; IPA: Beida 24 = row shang ˨˦, 53 = row qu ˥˩; rhyme -iən and suffix 子 = tə as the row writes them (心 ɕiən, 狮子 sɿ˨˩˨ tə)
     wuu_sz: ["头颈", "døʏ˨˨˧ tɕin˥˩"],  // lexibank beidasinitic Suzhou + lexibank liusinitic Suzhou "beida Suzhou 389_neck 頭頸 dʏ²⁴₂₂tɕin⁴¹₄₄; liu Suzhou neck 頭頸 dʏ¹³⁻²² tɕin⁵²⁻³¹" https://github.com/lexibank/beidasinitic; IPA: 头 written as the row writes it (头 døʏ˨˨˧); 颈 tɕin, yinshang = row ˥˩ (狗 køʏ˥˩)
     wuu_wz: ["头颈", "dɤu˧˩ tɕiaŋ˧˥"],  // lexibank liusinitic Wenzhou + lexibank beidasinitic Wenzhou "liu Wenzhou neck 頭頸 dɤu³⁴¹⁻⁴² tɕiaŋ; beida Wenzhou 389_neck 頭頸 diu³¹tɕiaŋ⁴⁵" https://github.com/lexibank/beidasinitic; IPA: 头 as the row writes it (dɤu˧˩); 颈 tɕiaŋ yinshang 45 = row ˧˥ (水 sɿ˧˥)
+    wuu_jx: ["颈头", "tɕiŋ˦˦ de˧˩"],  // MCPDict 嘉興 "頸 tɕiŋ3a '*頸*頭:脖子'; 頭 de2" https://mcpdict.sourceforge.io/; IPA: 3a = row ˦˦ (MCPDict 好 hɔ3a = row hɔ˦˦, 死 ɕi3a = row ɕi˦˦); row 头 de˧˩
+    ee: ["kɔ", "kɔ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'neck n kɔ, vume, kɔvu-' (OCR 'ko, vume, kovu-')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA
+    luo: ["ngʼut", "ŋut"],  // Odaga, English-Dholuo Dictionary (Lake Publishers 1997, archive.org eng-dho) "'neck (n) ng'ut.'" https://archive.org/details/eng-dho; IPA: row ngʼ → ŋ (chiengʼ /tʃiɛŋ, wangʼ /waŋ)
+    lg: ["ensingo", "ensiŋɡo"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762), body-part list items 19–20 + English–Luganda dictionary ('neck ensikya, ensingo'; 'throat obulago') "'4. Obulago - obulago - neck - necks'" https://archive.org/details/ERIC_ED402762; IPA: 1947 standard orthography: single vowels short (Tucker, intro to A Luganda-English Dictionary 1952); g → ɡ [verifier: One lesson in the manual glosses Obulago as 'neck', but its own body-part list pairs '19. throat' with 'obulago/ omumiro' and '20. neck' with 'ensingo'. The Eng]
   }
 };

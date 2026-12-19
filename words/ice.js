@@ -535,6 +535,7 @@ WORDS.ice = {
     ar_tn: "plain",
     shi: "plain",
     tzm: "plain",
+    kab: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1038,5 +1039,6 @@ WORDS.ice = {
     ar_tn: ["ثلج", "θəlʒ"],  // Derja Ninja, search 'ice' (usage example) and Arabic search ثلج "He put ice on the wound. حط الثلج عالجرح ; ثلج thilj (snow)" https://derja.ninja/search?search=ice&script=english; IPA: Same form and IPA as the row's snow ثلج /θəlʒ/. The source uses it for ice in its example; this needs a homonym lock
     shi: ["ⴰⵖⵔⵉⵙ", "aɣris"],  // en.wiktionary (Tashelhit) aɣris "aɣris /aɣris/: ice, frost; icy snow, black ice. Inherited from Medieval Tashelhit اغرِسْ (aɣris, 'ice')" https://en.wiktionary.org/wiki/aɣris; IPA: Wiktionary IPA
     tzm: ["ⴰⴳⵔⵉⵙ", "aɡris"],  // en.wiktionary (Central Atlas Tamazight) ⴰⴳⵔⵉⵙ "ⴰⴳⵔⵉⵙ (agris) /aɡris/ [æ̝ʝri̞s] (Ayt-Ndhir): ice" https://en.wiktionary.org/wiki/ⴰⴳⵔⵉⵙ; IPA: Wiktionary phonemic IPA
+    kab: ["agris", "aɡris"],  // Dallet, Dictionnaire français-kabyle (SELAF 1985), archive.org dallet-partie-1 "Glace (eau solide) : agris GRS 276." https://archive.org/details/dallet-partie-1; IPA: Kabyle Latin orthography, row rule (g→ɡ)
   }
 };

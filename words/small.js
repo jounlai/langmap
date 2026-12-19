@@ -640,6 +640,8 @@ WORDS.small = {
     acw: "saghir",
     zh_jh: "xiao",
     ki: "plain",
+    lg: "plain",
+    pcc: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1252,5 +1254,7 @@ WORDS.small = {
     acw: ["صغير", "sˤaɣiːr"],  // en.wiktionary 'صغير' (Hijazi Arabic) "Hijazi Arabic صغير /sˤa.ɣiːr/ (ṣaḡīr): small; young (for a person)" https://en.wiktionary.org/wiki/صغير; IPA: Wiktionary IPA, syllable dot dropped
     zh_jh: ["小", "ɕiaɔ˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/小 (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "小" }; ["Yangzhou"] = { "小" }; MCPDict 南京: s ①消霄硝…③小筱④笑嘯" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E5%B0%8F; IPA: Tone ③ written ˨˩˨ as in the row's 鸟 niaɔ˨˩˨ (same rhyme). The row writes sharp-initial syllables with ɕ (星 ɕiŋ, 雪 ɕyeʔ), so MCPDict s- → ɕ
     ki: ["nini", "nini"],  // en.wiktionary (Kikuyu) -nini "-nini /nini/ (adj): little, small (mũnini, anini…)" https://en.wiktionary.org/wiki/-nini; IPA: Wiktionary IPA; stem form as in row big nene
+    lg: ["ekitono", "etʃitono"],  // English-Luganda dictionary (Caezaria Public Library), archive.org: 'small ekitono' "small ekitono" https://archive.org/details/English-lugandaDictionary; IPA: Class-7 adjective without the initial vowel, like the row's good kirungi; ki→tʃi as the row does (kirungi tʃiruŋɡi) [verifier: The source prints only 'small ekitono'. The drafted kitono, without the initial vowel, is not in the source, so I used the form as printed. ki→tʃi follows the r]
+    pcc: ["neec", "neː˥˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "neec1 adj :: Small." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=small; IPA: Row rule: ee = eː, tone c = ˥˧
   }
 };

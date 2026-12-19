@@ -599,6 +599,9 @@ WORDS.give = {
     pam: "plain",
     ace: "plain",
     aln: "plain",
+    wuu_jx: "bi",
+    ee: "plain",
+    sg: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1171,5 +1174,8 @@ WORDS.give = {
     pam: ["bye", "bje"],  // en.wiktionary Kapampangan bye (via kaikki.org) "bye verb 'to give' /ˈbje/ [ˈbjɛ]" https://en.wiktionary.org/wiki/bye; IPA: Wiktionary phonemic IPA with stress, as the row
     ace: ["jok", "ɟɔʔ"],  // en.wiktionary Acehnese jok (via kaikki.org) "jok verb 'to give'" https://en.wiktionary.org/wiki/jok; IPA: Row's orthography rule: j=ɟ (jep ɟep), o=ɔ (dong dɔŋ, tanoh tanɔh), final k=ʔ (bak baʔ)
     aln: ["ap", "aːp"],  // en.wiktionary Albanian ap (Gheg) (via kaikki.org) "ap verb (Gheg) 'to give' /aːp/" https://en.wiktionary.org/wiki/ap; IPA: Wiktionary IPA; Gheg-labelled lemma (Tosk jap)
+    wuu_jx: ["畀", "pəŋ˦˦"],  // MCPDict 嘉興 "畀 pəŋ3a '*畀*伊給他:給他|*畀*伊打:讓他打'" https://mcpdict.sourceforge.io/; IPA: 3a = row ˦˦; əŋ rhyme as row 日本 pəŋ˦˦
+    ee: ["na", "na"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930, archive.org gbeselayeyeengli0000dwes) + Ewe Basic Course (1968, ERIC, archive.org micro_IA41153002_0516) "'give va. na, tsɔ-na'; Basic Course: 'na : give'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row IPA = orthography without tones (ɖu /ɖu)
+    sg: ["mû", "mu"],  // French Wiktionary (Sango) mû + Lessons in Sango (Samarin, ERIC ED018784) "fr.wiktionary mû verbe: 'Prendre; Donner quelque chose à quelqu'un'; Lessons: 'mû na "give (to)"' (OCR 'mina')" https://fr.wiktionary.org/wiki/mû; IPA: row keeps the tone mark in the surface and drops it in IPA (lâ /la, nyâü /ɲau)
   }
 };

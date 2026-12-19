@@ -674,6 +674,11 @@ WORDS.sky = {
     zh_jn: "tian",
     zza: "hacma",
     sat: "plain",
+    luo: "plain",
+    din: "plain",
+    bug: "langic",
+    min: "langic",
+    ace: "langic",
   },
   family2: {
     hi: "akasa",
@@ -1321,5 +1326,10 @@ WORDS.sky = {
     zh_jn: ["天空", "tʰiɛ̃˨˩˧ kʰuŋ˨˩"],  // Lexibank liusinitic (Liu 2007), Jinan, concept 136_sky "Jinan 136_sky: tʰiæ̃²¹⁴⁻²³ kʰuŋ³¹ 天空" https://github.com/lexibank/liusinitic; IPA: source tones mapped to the row's values (yinping ˨˩˧ as 山 /ʂã˨˩˧; 31 = row ˨˩ as 树 /ʂu˨˩); -ian rime written iɛ̃ as row 眼 /iɛ̃˥˥
     zza: ["asmên", "asmeːn"],  // English Wiktionary, Zazaki 'asmên' "asmên (m.): sky" https://en.wiktionary.org/wiki/asmên; IPA: row orthography rule: ê = eː (hêstır /heːstɨɾ), other letters one-to-one
     sat: ["ᱥᱮᱨᱢᱟ", "serma"],  // English Wiktionary, Santali 'ᱥᱮᱨᱢᱟ' (ref. Campbell, p. 574) "ᱥᱮᱨᱢᱟ [serma]: 1. year 2. sky" https://en.wiktionary.org/wiki/ᱥᱮᱨᱢᱟ; IPA: Wiktionary IPA [serma]; same form as year (source lists both senses — homonym lock)
+    luo: ["polo", "polo"],  // Odaga, English-Dholuo Dictionary (1997) "sky (n) polo." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling.
+    din: ["nhial", "n̪ial"],  // SIL English–Dinka dictionary, English index "sky — deg ... 2) sky. cf: nhial. nyal SWt SCa n. sky. SWr: nhial." https://archive.org/details/englishdinkadictionary; IPA: Row rule nh = n̪ (nhom /n̪om/). The row's shootingstar cell already glosses nhial as 'sky'.
+    bug: ["langi", "laŋi"],  // ABVD, Buginese (Soppeng dialect) "Buginese (Soppeng) sky: laŋi" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form, spelled with ng.
+    min: ["langik", "laŋiʔ"],  // ABVD, Minangkabau "Minangkabau sky: laŋiʔ" https://abvd.eva.mpg.de/; IPA: Row rules: final glottal stop written k; ng = ŋ.
+    ace: ["langet", "laŋət"],  // ABVD, Acehnese "Acehnese sky: langet" https://abvd.eva.mpg.de/; IPA: Acehnese plain e = ə; ng = ŋ.
   }
 };

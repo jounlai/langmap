@@ -627,6 +627,9 @@ WORDS.kill = {
     ar_sd: "qatal",
     shi: "plain",
     yao: "buda",
+    zh_km: "sha",
+    yue_nn: "sha",
+    ee: "plain",
   },
   family2: {
     enm: "kill",
@@ -1233,5 +1236,8 @@ WORDS.kill = {
     ar_sd: ["يكتل", "jiktul"],  // en.wiktionary كتل (Sudanese Arabic), citing Hillelson, Sudan Arabic English–Arabic Vocabulary p.161 and CLIK p.268 "{{apd-verb|I|tr=katal|np=يكتل|nptr=yiktul}} # (transitive) to kill; From قَتَلَ with an irregular change of q > k" https://en.wiktionary.org/wiki/كتل; IPA: Row cites the non-past (ياكل jaːkul, يشوف jaʃuːf); transliteration yiktul to IPA jiktul.
     shi: ["ⵏⵖ", "nɣ"],  // en.wiktionary Tashelhit nɣ (via kaikki.org) "nɣ verb 'to kill' /nɣ/" https://en.wiktionary.org/wiki/nɣ; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping (same verb as tzm row's kill ⵏⵖ)
     yao: ["kuwulaga", "kuwulaɡa"],  // en.wiktionary Yao kuwulaga / -wulaga (via kaikki.org) "kuwulaga verb 'infinitive of -wulaga ("to kill")'; wulaga 'to kill'" https://en.wiktionary.org/wiki/kuwulaga; IPA: Row's regular orthography = IPA (kulya kuʎa, kutama kutama); infinitive as the row's verbs
+    zh_km: ["杀", "ʂᴀ˧˩"],  // lexibank beidasinitic Kunming 599_kill "Kunming 599_kill ʂa³¹ 殺" https://github.com/lexibank/beidasinitic; IPA: beida 31 = row ˧˩ (beida 黑 xə³¹ = row 黑 xə˧˩); row writes a as ᴀ (辣 lᴀ˧˩, 沙 ʂᴀ)
+    yue_nn: ["杀", "ʃat˧"],  // MCPDict 南寧 "殺 ʃat7b '殺敵,謀殺'" https://mcpdict.sourceforge.io/; IPA: 7b = row ˧ (MCPDict 血 hyt7b = row 血 hyt˧)
+    ee: ["wu", "wu"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) + Ewe Basic Course (1968) "'kill v. wu (ame)'; Basic Course 'wu ... to kill' (OCR 'wit')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: orthography = IPA in this row
   }
 };

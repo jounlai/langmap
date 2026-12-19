@@ -612,6 +612,11 @@ WORDS.say = {
     shi: "plain",
     rif: "plain",
     dje: "plain",
+    luo: "plain",
+    ee: "plain",
+    mad: "plain",
+    min: "plain",
+    bew: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1202,5 +1207,10 @@ WORDS.say = {
     shi: ["ⵉⵏⵉ", "ini"],  // English Wiktionary 'ini' (Tashelhit) + French Wiktionary 'ⵉⵏⵉ' (Chleuh) "en: ini verb 'to say, to tell' /ini/ (Proto-Berber *ini); fr: ⵉⵏⵉ verbe 'Dire.'" https://en.wiktionary.org/wiki/ini; IPA: Wiktionary pronunciation /ini/
     rif: ["ⵉⵏⵉ", "ini"],  // English Wiktionary 'ini' (Tarifit) "ini verb 'to say, to tell; to call; to mean', Nador [ɪ.nɪ], inherited from Proto-Berber *ini" https://en.wiktionary.org/wiki/ini; IPA: Wiktionary Nador [ɪ.nɪ], written phonemically as the row does (/iri/, /irəs/)
     dje: ["har", "har"],  // French Wiktionary 'har' (Zarma) "har verbe 'Dire, dicter.'" https://fr.wiktionary.org/wiki/har; IPA: Row rule: plain orthography = IPA
+    luo: ["wacho", "watʃo"],  // Odaga, English-Dholuo Dictionary (1997) "Say, Says, saying, said (vt & i) wacho, ulo." https://archive.org/details/eng-dho; IPA: Row rule ch = tʃ. The -o verb form matches the row's eat, chiemo.
+    ee: ["gblɔ", "ɡblɔ"],  // Gbesela Yeye English-Ewe Dictionary; Westermann, Wörterbuch der Ewe-Sprache "say v. gblo. n. nyagbɔgblɔ; what did he ~ ... (Gbesela Yeye OCR); sagen v. tr. gblo, be, to ... (Westermann OCR)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling. Both scans read the open ɔ as o. Verifier: please check the printed vowel.
+    mad: ["ngocaʼ", "ŋɔtʃaʔ"],  // ABVD, Madurese "Madurese say: ŋocaʔ" https://abvd.eva.mpg.de/; IPA: Row rules: c = tʃ, o = ɔ, final ʼ = ʔ (manoʼ /manɔʔ/). The ng- active form matches the row's ngakan 'eat'.
+    min: ["mangecek", "maŋetʃeʔ"],  // ABVD, Minangkabau "Minangkabau say: maŋeceʔ" https://abvd.eva.mpg.de/; IPA: Row rules: c = tʃ (kuciang /kutʃiaŋ/), final glottal stop written k.
+    bew: ["ngomong", "ˈŋɔmɔŋ"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) say: ŋomoŋ" https://abvd.eva.mpg.de/; IPA: Row writes o before ng as ɔ (kalong /kalɔŋ/). Penultimate stress as in the row.
   }
 };

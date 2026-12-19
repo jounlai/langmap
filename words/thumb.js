@@ -799,6 +799,7 @@ WORDS.thumb = {
     trn: "plain",
     rbb: "plain",
     afb: "ibham",
+    bci: "plain",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1556,5 +1557,6 @@ WORDS.thumb = {
     trn: ["ʼchope wugi", "ʔtʃope wuɣi"],  // IDS (Intercontinental Dictionary Series) via Lexibank ids, Trinitario, underlying source Gill 1983 (Diccionario Trinitario) "Trinitario | thumb | ʔčope -wuɣi | gill1983 (cf. finger -wuɣi; large, big ʔčope-riʔi)" https://ids.clld.org/; IPA: IDS phonemic form; converted with the row's own Gill/IDS rules: ʔ→ʼ, č→ch /tʃ/, ɣ→g /ç/, as in the row's mountain ʼnugʼe mari /ʔnuçʔe maɾi (IDS ʔnuɣʔe mari); bound-stem hyphen kept as in the row's husband -ima
     rbb: ["kənuma", "kənuma"],  // IDS via Lexibank ids, Rumai (Austroasiatic Palaungic set) "Rumai | thumb | kə.55 nu.412 ma.412 (cf. finger kə.55 nu.412 tai.51)" https://ids.clld.org/; IPA: IDS phonemic transcription; tone numbers dropped and syllables joined because the row writes no tones and joins compounds (kaduŋmuh, poŋkanɔh). Note: the IDS Rumai transcription leaves out some final glottal stops that the row's source writes (fire ŋai vs the row's ŋaiɁ)
     afb: ["إبهام", "ʔibhaːm"],  // Feghali, Gulf Arabic (2008), lexicon ""ʔibhaam إبهام n. (pl. ʔabaahim) thumb"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription ʔibhaam
+    bci: ["kokotre", "kokotre"],  // fr.wiktionary 'kokotre' (Baoulé), via kaikki.org "Nom commun: Pouce, gros orteil." https://fr.wiktionary.org/wiki/kokotre; IPA: row orthography rule (plain letters)
   },
 };

@@ -510,6 +510,8 @@ WORDS.swim = {
     wuu_sz: "you",
     rif: "plain",
     bew: "plain",
+    shn: "plain",
+    nan_hai: "you",
   },
   family2: {
     hsn: "you",
@@ -984,5 +986,7 @@ WORDS.swim = {
     wuu_sz: ["游水", "ɦʏ˨˨˧ sʮ˥˩"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Suzhou, first) + lexibank beidasinitic Suzhou 645_swim + MCPDict 苏州 + en.wiktionary 油 (Suzhou /ɦʏ²²³/) "["Suzhou"] = { "游水", "游泳" }; Suzhou 645_swim iʏ²⁴₂₂sʮ⁴¹₄₄ 遊 水" https://github.com/lexibank/beidasinitic; IPA: 游 yangping = row ˨˨˧ with voiced onset ɦ as in row's 熊 ɦioŋ˨˨˧; 水 is the row's sʮ˥˩ [verifier: Word confirmed (Wiktionary Suzhou first 游水; beidasinitic iʏ²⁴sʮ⁴¹). The syllable is wrong: MCPDict Suzhou has 游/遊/油 ɦ+ʏ tone 2, Wiktionary 油 Suzhou is /ɦʏ²²³/, ]
     rif: ["ⵄⵓⵎⵎ", "ʕʊmː"],  // en.wiktionary Tarifit ɛumm "ɛumm verb [ʕʊmː] — to swim; borrowed from Moroccan Arabic عام" https://en.wiktionary.org/wiki/ɛumm; IPA: Wiktionary phonetic [ʕʊmː] written phonemically as the row does; Tifinagh ⵄ for ɛ [verifier: Word confirmed ('to swim', from Moroccan Arabic عام). Wiktionary gives only the phonetic [ʕʊmː]. The rif row copies Wiktionary's phonetic vowels (ɑʁɾˤʊmˤ, kɪsʊ,]
     bew: ["ngoyor", "ŋɔjɔr"],  // en.wiktionary Betawi ngoyor (kaikki.org dump) "ngoyor verb /ŋɔjɔr/ — to swim" https://en.wiktionary.org/wiki/ngoyor; IPA: Wiktionary IPA
+    shn: ["လုၺ်းၼမ်ႉ", "luj˥ nam˦˨ˀ"],  // SEAlang Shan dictionary "လုၺ်းၼမ်ႉ luj4 nam5 verb swim" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 4 (း) = ˥, tone 5 (ႉ) = ˦˨ˀ, ၼမ်ႉ as row water /nam˦˨ˀ/
+    nan_hai: ["游水", "ziu˧˩ tui˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Haikou: 游水); MCPDict 海口 "["Haikou"] = { "游水" }; MCPDict 海口 游 ziu2(31), 水 tui3(213)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: MCPDict readings; 水 matches row water /tui˨˩˧/
   }
 };

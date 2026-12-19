@@ -542,6 +542,12 @@ WORDS.seed = {
     wuu_sz: "zhong",
     shi: "plain",
     hil: "plain",
+    lg: "plain",
+    sid: "plain",
+    mos: "plain",
+    bjn: "plain",
+    pcc: "plain",
+    ks: "bija",
   },
   family2: {
     fr_class: "sehmn",
@@ -1051,5 +1057,11 @@ WORDS.seed = {
     wuu_sz: ["种", "tsoŋ˥˩"],  // lexibank liusinitic Suzhou 193_seed + MCPDict 苏州 (正心整合修改版) "Suzhou 193_seed tsoŋ⁵² 种; MCPDict 種 ts oŋ 3" https://github.com/lexibank/liusinitic; IPA: tone 3 (上) = row ˥˩ (水 sʮ˥˩)
     shi: ["ⴰⵎⵓⴷ", "amud"],  // en.wiktionary Tashelhit amud (kaikki.org dump) "amud noun /amud/ — seed; plural imaddn; cognate with Central Atlas Tamazight ⴰⵎⵓⴷ" https://en.wiktionary.org/wiki/amud; IPA: Wiktionary IPA; Tifinagh by the row's letter rule
     hil: ["liso", "ˈliso"],  // en.wiktionary Hiligaynon liso (kaikki.org dump) "liso (líso) noun /ˈliso/ [ˈli.so] — seed" https://en.wiktionary.org/wiki/liso; IPA: Wiktionary IPA with stress, as row's tubig ˈtubiɡ
+    lg: ["ensigo", "ensiɡo"],  // English-Luganda dictionary (Caezaria Public Library, 2008) "seed ensigo" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule
+    sid: ["wixa", "witʼa"],  // Dictionaria Sidaama dictionary: witʼa | wixa | Noun | seed "sirʧo | sircho | Noun | seed; descendants" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword sirʧo [verifier: sirʧo is glossed 'seed; descendants', and its morphology is 'descent-SGLT', so it points to offspring. The same dictionary has a plain plant-seed noun: witʼa, o]
+    mos: ["bõn-buudu", "bõnbuːdu"],  // SIL Webonary Mooré dictionary (cloud-api.webonary.org) "bõn-buudu n :: semence, graine destinée à être reprise ou mise en terre | seed" https://cloud-api.webonary.org/v1/search/entry/moore?text=seed; IPA: Row rule: hyphen dropped, double vowel = ː, tones dropped (tẽn-digimdgu tẽndiɡimdɡu)
+    bjn: ["bigi", "biɡi"],  // SIL Webonary Banjar dictionary "bigi :: seed" https://cloud-api.webonary.org/v1/search/entry/banjar?text=seed; IPA: Row orthography rule (g→ɡ)
+    pcc: ["honl", "xon˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "honl1 n :: Seed." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=seed; IPA: Row rule: h = x, tone l = ˨˦ (hinl xin˨˦)
+    ks: ["بیول", "bʲoːl"],  // IE-CoR, Kashmiri, meaning SEED "Kashmiri seed | byool | bʲoːl | بیول" https://iecor.clld.org/; IPA: IE-CoR phonetic form bʲoːl; ʲ matches the row (kʰʲon, zʲuːʈʰ)
   }
 };

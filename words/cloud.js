@@ -700,6 +700,9 @@ WORDS.cloud = {
     zh_lz: "yun",
     zh_zz: "yun",
     tum: "plain",
+    luo: "plain",
+    din: "plain",
+    kab: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1382,5 +1385,8 @@ WORDS.cloud = {
     zh_lz: ["云彩", "yə̃˥˧ tsʰɛ˦˦˨"],  // en.wiktionary 雲 dialectal synonyms (Lanzhou) + MCPDict 蘭州.tsv (高葆泰《蘭州方言音系》) "Lanzhou: 雲彩 ; 蘭州: Ø yə̃ 陽平 雲 勻 榮; tsʰ ɛ 上聲 猜 彩 采 睬" https://en.wiktionary.org/wiki/雲; IPA: 陽平 = row ˥˧ (人, 鱼); 上聲 = row ˦˦˨ (水, 好)
     zh_zz: ["云彩", "yn˦˨ tsʰai˥˧"],  // en.wiktionary 雲 dialectal synonyms (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "Zhengzhou: 雲彩 ; 郑州: y n 2 勻雲; tsʰ ai 3 彩采睬" https://en.wiktionary.org/wiki/雲; IPA: Tone 2 = row ˦˨ (来, 鱼); tone 3 = row ˥˧ (水, 好)
     tum: ["bingu", "biŋɡu"],  // English Wiktionary 'bingu' (Tumbuka) "bingu noun 'cloud', plural mabingu; inherited from Proto-Bantu *ìbɪ̀ngʊ̀ ('cloud')" https://en.wiktionary.org/wiki/bingu; IPA: Row rule: ng = ŋɡ (singo /siŋɡo/)
+    luo: ["boche polo", "botʃe polo"],  // Odaga, English-Dholuo Dictionary (1997) "cloud (n) boche polo." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling (ch = tʃ).
+    din: ["luet", "luet"],  // SIL English–Dinka dictionary, English index (cloud / cloudy sky) "luet n. cloud. Wen ci yen jam key a, ke jot nhial, ku ee deei kek, ku kum luet ... and a cloud ..." https://archive.org/details/englishdinkadictionary; IPA: Read from the spelling, as in the row. Variants in the same entry: luat 'cloudy sky, clouds' (SWr) and pial (NE).
+    kab: ["asigna", "asiɡna"],  // fr.wiktionary 'nuage' Kabyle translation; Dallet French–Kabyle index "{{trad|kab|asigna|m}} (fr.wiktionary nuage); Ciel : igenni ... | - nuageux : asigna SGN 763 (Dallet)" https://fr.wiktionary.org/wiki/nuage; IPA: Regular Kabyle spelling.
   }
 };

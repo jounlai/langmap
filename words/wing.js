@@ -605,6 +605,14 @@ WORDS.wing = {
     yue_dg: "yi",
     shi: "plain",
     tzm: "plain",
+    din: "plain",
+    ee: "plain",
+    kab: "plain",
+    zh_km: "chi",
+    wuu_sz: "chi",
+    mad: "plain",
+    ace: "sayap",
+    bew: "sayap",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1180,5 +1188,13 @@ WORDS.wing = {
     yue_dg: ["翼", "jək˧"],  // en.wiktionary 翅膀 dialectal synonyms (Dongguan) + MCPDict 東莞 "Dongguan: 翼 ; 東莞: 翼 jək8 (陽入 3)" https://en.wiktionary.org/wiki/翅膀; IPA: 陽入 3 = row ˧ (食 ʃək˧)
     shi: ["ⵉⴼⵔ", "ifr"],  // en.wiktionary Tashelhit ifr (via kaikki.org) "ifr noun 'leaf; wing' /ifr/, pl. ifrawn" https://en.wiktionary.org/wiki/ifr; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping. Source lists both senses (leaf/wing homonym)
     tzm: ["ⴰⴼⵔ", "afər"],  // en.wiktionary Central Atlas Tamazight ⴰⴼⵔ (via kaikki.org) "ⴰⴼⵔ noun 'wing' /afr/ [æfr̩]" https://en.wiktionary.org/wiki/ⴰⴼⵔ; IPA: Wiktionary /afr/ with the row's epenthetic schwa (leaf ⵉⴼⵔ ifər)
+    din: ["wuk", "wuk"],  // SIL English–Dinka dictionary (Rek/Agar/Bor), English index "wing — wuk NEd SWr SCa SEb Pl: wuok~wok. n. wing (of bird). Wug tuot ala tug. The wing of a spur-goose has a spur." https://archive.org/details/englishdinkadictionary; IPA: Read from the spelling, as in the row (dog jɔ̈ŋ /dʒɔŋ/). Breathy voice is not marked.
+    ee: ["aʋala", "aʋala"],  // Westermann, Wörterbuch der Ewe-Sprache (German–Ewe); Gbesela Yeye English-Ewe Dictionary "Flügel m. avala, ahala; Flügelfeder f. awalafu (Westermann OCR); wing n. avalä (Gbesela Yeye OCR)" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Ewe ʋ = /ʋ/, as in the row's ʋu /ʋu/. Both scans read the letter as plain v; the printed letter is ʋ. Verifier: please check the page image.
+    kab: ["ifer", "ifər"],  // Dallet, Dictionnaire kabyle-français p. 218 (FR): 'iferr (yi); iferrawen (i), afriwen (wa) || Aile (oiseau)'; French–Kabyle index 'Aile : ifer, tiferret FR 218'; fr.wiktionary aile {{trad|kab|Ifer|m}} "Aile : afer, tiferret FR 218. lejnaḥ JNḤ 373 (Dallet index; the OCR reads 'jfer'); {{trad|kab|Ifer|m}} {{trad|kab|Afriwen|mp}} (fr.wiktionary)" https://fr.wiktionary.org/wiki/aile; IPA: Row rule unstressed e = ə (aslem /asləm/). [verifier: The page image shows the singular headword as iferr / ifer, not afer. afriwen is a plural, and fr.wiktionary also gives Ifer. Unstressed e = ə as in the row. Th]
+    zh_km: ["翅膀", "tʂʰʅ˨˩˨ pᴀ̃˥˧"],  // lexibank beidasinitic, Kunming 125_wing "Kunming wing tʂʰʅ¹³pã⁵³ 翅 膀" https://github.com/lexibank/beidasinitic; IPA: The row writes beida tone 13 as ˨˩˨ (雾 u˨˩˨, beida u13) and writes ã as ᴀ̃ (房 fᴀ̃).
+    wuu_sz: ["翅膀", "tsʰʮ˦˦ pɑ̃˥˩"],  // lexibank beidasinitic, Suzhou 125_wing "Suzhou wing tsʰʮ⁴⁴pɒŋ⁴¹₂₁ 翅 膀" https://github.com/lexibank/beidasinitic; IPA: Citation tones in the row's notation: 44 → ˦˦ and the yinshang 41 → ˥˩ (狗 køʏ˥˩). The row writes beida ɒŋ as ɑ̃ (房 vɑ̃).
+    mad: ["bangbang", "baŋbaŋ"],  // ABVD, Madurese "Madurese wing: baŋbaŋ" https://abvd.eva.mpg.de/; IPA: ABVD phonemic form.
+    ace: ["sayeup", "sajɯp"],  // ABVD, Acehnese "Acehnese wing: sayeup" https://abvd.eva.mpg.de/; IPA: Row rules: eu = ɯ (aneuk /anɯʔ/), y = j.
+    bew: ["sayap", "ˈsajap"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) wing: sayap" https://abvd.eva.mpg.de/; IPA: ABVD form. y = j; penultimate stress as in the row.
   }
 };

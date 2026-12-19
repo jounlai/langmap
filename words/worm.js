@@ -523,6 +523,10 @@ WORDS.worm = {
     dje: "plain",
     zh_jn: "plain",
     wuu_wz: "plain",
+    ar_sy: "dud",
+    shn: "plain",
+    yue_nn: "plain",
+    nan_hai: "yin",
   },
   family2: {
     pt_br: "wrmis",
@@ -1016,5 +1020,9 @@ WORDS.worm = {
     dje: ["nooni", "noːni"],  // French Wiktionary 'nooni' (Zarma) "nooni nom 'Ver.'" https://fr.wiktionary.org/wiki/nooni; IPA: Row rule: doubled vowel = long (boori /boːri/)
     zh_jn: ["蛐蟮", "tɕʰy˨˩˧ ʂæ̃"],  // lexibank beidasinitic, Jinan, 109_earthworm 蛐蟮 tɕʰy²¹³ʂæ̃⁰ "Jinan 109_earthworm 蛐蟮 tɕʰy²¹³ʂæ̃⁰" https://github.com/lexibank/beidasinitic; IPA: Beida 213 = row yinping ˨˩˧; neutral second syllable toneless as in the row (石头 ʂʅ˦˨ tʰou); æ̃ written ã as the row writes the same rhyme (肝 kã, 山 ʂã) [verifier: The word is confirmed. The source rhyme is æ̃, and the row itself writes æ̃ for this rhyme (干 kæ̃˨˩˧), so it should not be changed to ã.]
     wuu_wz: ["康许", "kʰuɔ˧˧ ɕy˧˥"],  // lexibank beidasinitic, Wenzhou, concept 'earthworm' 蚯蚓 (liusinitic 'worm' gives only generic 蟲 dʑyoŋ) "Wenzhou 109_earthworm 康許 kʰuɔ⁴⁴ɕy⁴⁵" https://github.com/lexibank/beidasinitic; IPA: Beida 44 = row ˧˧, 45 = row shang ˧˥; the row's other city rows use the earthworm word for worm (Nanjing/Suzhou 曲蟮)
+    ar_sy: ["دودة", "ˈduːde"],  // Crow, Arabic Manual (Syrian dialect) 1901 "worm, n. dudi p. dud" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; feminine ending as row -e
+    shn: ["မူင်ႈ", "moŋ˧˨"],  // SEAlang Shan dictionary "မူင်ႈ moŋ3 noun worm, any small animal without distinguishable bones, caterpillar" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 3 (ႈ) = ˧˨ (တဝ်ႈ /taw˧˨/)
+    yue_nn: ["黄䘆", "wɔŋ˨˩ hyn˧˥"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (Nanning: 黃䘆); MCPDict 南寧 "["Nanning"] = { "黃䘆" }; MCPDict 南寧 黃 wɔŋ21, 䘆 hyn35 [(語)黃䘆, 蚯蚓]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: MCPDict readings, colloquial reading given specifically for 黃䘆
+    nan_hai: ["涂蚓", "hɔu˧˩ hun˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (Haikou: 塗蚓, 餌龍); MCPDict 海口 "["Haikou"] = { "塗蚓", "餌龍" }; MCPDict 海口 塗 hɔu31 [白, 泥土], 蚓 hun213 [塗蚓: 蚯蚓]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: MCPDict colloquial readings, 蚓 glossed specifically as 塗蚓 'earthworm'
   }
 };

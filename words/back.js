@@ -579,6 +579,10 @@ WORDS.back = {
     shi: "plain",
     rif: "plain",
     wuu_sz: "bei",
+    wuu_jx: "bei",
+    nan_hai: "plain",
+    luo: "plain",
+    lg: "gongo",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1128,5 +1132,9 @@ WORDS.back = {
     shi: ["ⵜⴰⴷⴰⵡⵜ", "tadawt"],  // English Wiktionary, Tashelhit 'tadawt' "tadawt (f., pl. tadawin): 1. back; 2. lower back. Syn. akrum" https://en.wiktionary.org/wiki/tadawt; IPA: Wiktionary shi-IPA (phonemic /tadawt/); Tifinagh by the row's Latin to Tifinagh letter mapping (same form as the tzm row's back ⵜⴰⴷⴰⵡⵜ /tadawt)
     rif: ["ⴰⵄⵔⵓⵔ", "aʕɾɔa"],  // English Wiktionary, Tarifit 'aɛrur' "aɛrur (m., pl. iɛurar): (anatomy) back; backside of an object" https://en.wiktionary.org/wiki/aɛrur; IPA: Wiktionary rif-pr [aʕ.ɾɔa] (r-vocalisation style as the row's tail /ɛbɐħɾɔa); Tifinagh by row letter mapping
     wuu_sz: ["背", "pᴇ˥˩˧"],  // Lexibank liusinitic (Liu 2007), Suzhou, concept 2_back "Suzhou 2_back: pᴇ⁴¹² 背" https://github.com/lexibank/liusinitic; IPA: source IPA; tone written with the row's yinqu contour ˥˩˧ (row 屁 pʰi˥˩˧, 四 sɿ˥˩˧)
+    wuu_jx: ["背脊", "pe˧˥ tɕieʔ˥"],  // MCPDict 嘉興 "背 pe5 '*背*脊'; 脊 tɕieʔ7 '背*脊*'" https://mcpdict.sourceforge.io/; IPA: 5 = row 阴去 ˧˥ (四 sɿ˧˥, 爱 ɛ˧˥); 7 = row ˥ (一 ieʔ˥)
+    nan_hai: ["胛脊", "ka˨˧ tsia˥˥"],  // MCPDict 海口 "胛 ka1 '*胛*脊:脊背'; 脊 tsia9 '胛*脊*:脊背'" https://mcpdict.sourceforge.io/; IPA: tone 1 = row ˨˧ (天 hi1 = row hi˨˧); tone 9 = row ˥˥ (百 ɓɛ9 = row ɓɛ˥˥, 血 hue9 = row hue˥˥)
+    luo: ["ngʼech", "ŋetʃ"],  // Odaga, English-Dholuo Dictionary (1997) "'back (n) ng'ech, tok, onding''" https://archive.org/details/eng-dho; IPA: ngʼ → ŋ, ch → tʃ; e → e (row adek /adek; the row has some ɛ outliers)
+    lg: ["omugongo", "omuɡoŋɡo"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762) "'15. Omugongo - emigongo - back - backs'" https://archive.org/details/ERIC_ED402762; IPA: row ng → ŋɡ (kirungi /tʃiruŋɡi), g → ɡ
   }
 };

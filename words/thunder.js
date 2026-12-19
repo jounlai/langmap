@@ -991,6 +991,7 @@ WORDS.thunder = {
     kwa: "plain",
     psem: "raad",
     p_dra: "plain",
+    ar_sy: "raad",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"⚡","en":"a thunder god","ja":"雷の神","ko":"천둥의 신","zh":"雷神","yue":"雷神","vi":"thần sấm","th":"เทพแห่งสายฟ้า","id":"dewa petir","hi":"वज्र-देवता","de":"ein Donnergott","fr":"un dieu du tonnerre","it":"un dio del tuono","es":"un dios del trueno","pt":"um deus do trovão","ru":"бог грома","uk":"бог грому","ar":"إله الرعد","he":"אל הרעם","sw":"mungu wa radi"},
@@ -1949,5 +1950,6 @@ WORDS.thunder = {
     kwa: ["pæ̃j", "pæ̃j"],  // Lexibank huntergatherer, Dâw 119-185_thunder (Epps field notes 2013; Martins 2004, 2005) "119 thunder | pẽy | segments p e y | eppspatiencefieldnotes2013;martins2004;martins2005" https://github.com/lexibank/huntergatherer; IPA: Taken from the source value pẽy, keeping the nasal vowel and writing y as /j/. No tone mark is given in the source. [verifier: The word is confirmed: 119-185_thunder pẽy, not a loan, though the same form is also listed for lightning. But the row takes both surface and IPA from the datas]
     psem: ["*raʕd-", "raʕd"],  // Militarev & Kogan / StarLing Semitic etymology database (semet) #1100 "Number: 1100 Proto-Semitic: *raʕd- Meaning: 'thunder' Akkadian: rādu Arabic: raʕd- Geʕez: raʕad" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=/data/semham/semet&text_meaning=thunder&method_meaning=substring; IPA: The reconstruction notation as stated; hyphen dropped in IPA as in the row (*māy- /maːj).
     p_dra: ["*uṟum-", "urum"],  // StarLing Dravidian etymology database (dravet, G. Starostin, based on DEDR) "Proto-Dravidian : *ur_um- Meaning : thunder Proto-South Dravidian: *ur_um- Proto-Telugu: *ur_um- Proto-Kolami-Gadba: *urum Proto-Gondi-Kui: *ur_m-" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=/data/drav/dravet&text_meaning=thunder&method_meaning=substring; IPA: StarLing writes ṟ as r_. The row writes ṟ as /r/ (*nūṟu /nuːru) and drops the stem hyphen (*maẓ- /maɻ).
+    ar_sy: ["رعد", "rʕad"],  // Crow, Arabic Manual (Syrian dialect) 1901 "thunder, n. r'ad; v. n. (3rd per. f.) bitira'id" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription [verifier: Crow: 'thunder, n. r'ad'. By Crow's rule (' is 'ain before a vowel) this is rʕad, not raʕd.]
   },
 };

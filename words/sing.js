@@ -551,6 +551,8 @@ WORDS.sing = {
     zh_yuan: "chang",
     zh_jh: "chang",
     ki: "plain",
+    kab: "plain",
+    umb: "jimba",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1063,5 +1065,7 @@ WORDS.sing = {
     zh_yuan: ["唱", "tʂʰiaŋ"],  // MCPDict, 中原音韻 column (韻典網 / 小學堂 / nk2028 zhongyuan-data) "中原音韻 唱: tʃʰiaŋ4 / tʂʰiaŋ4 / tʂʰjaŋ4 … (去聲)" https://github.com/osfans/MCPDict; IPA: Second reconstruction column, the one this row uses throughout (水 ʂui, 火 xuɔ, 母 mu); row writes no tones
     zh_jh: ["唱", "tʂʰã˦˦"],  // lexibank liusinitic Nanjing-12_sing-1 tsʰɑ̃⁴⁴ "Nanjing 12_sing 唱 tsʰɑ̃⁴⁴"; IPA: source tone digits to Chao letters [verifier: Confirmed. The row writes the 宕-rhyme after 章-initials as retroflex + ã (长 tʂʰã˩˧, 丈 tʂã˦˦, 站 tʂã˦˦; an earlier verifier note asked for the same). Otherwise 唱 w]
     ki: ["kũina", "koina"],  // en.wiktionary Kikuyu ina (via kaikki.org) "ina verb 'to sing' /ina/" https://en.wiktionary.org/wiki/ina; IPA: Wiktionary /ina/ + the row's infinitive prefix kũ- /ko/ (kũrĩa koɾea, kũnyua koɲua); no Dahl's-law voicing before n
+    kab: ["ecnu", "əʃnu"],  // Dallet, Dictionnaire kabyle-français 1982, root CN "+ ecnu ... icennu ; yecna, cniy, ur yecni -eccna | Chanter." https://archive.org/details/dictionnaire-kabyle-francais; IPA: row rules c→ʃ (amcic /amʃiʃ/), e→ə; Dallet citation form like the row's efk/enɣ/ečč
+    umb: ["okwimba", "okwimba"],  // W. H. Sanders & W. E. Fay, Vocabulary of the Umbundu Language (1885), archive.org vocabularyumbun00faygoog: 'Imba, v. a., throw; sing.' "Imba, v. a., throw ; sing." https://archive.org/details/vocabularyumbun00faygoog; IPA: infinitive oku- + imba → okw- as the row's okwiya 'come'; Umbundu orthography read as written (okulya /okulja/) [verifier: The archive.org item vocabularyumbun00faygoog is Sanders & Fay, Vocabulary of the Umbundu Language (1885), not Stover; it has 'Imba, v. a., throw; sing.' The in]
   }
 };

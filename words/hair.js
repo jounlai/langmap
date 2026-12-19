@@ -674,6 +674,11 @@ WORDS.hair = {
     mag: "plain",
     sg: "plain",
     dje: "plain",
+    ar_sy: "sar",
+    yue_dg: "mao",
+    yue_nn: "fa",
+    nan_hai: "mao",
+    czh: "fa",
   },
   family2: {
     fi: "hibus",
@@ -1332,5 +1337,10 @@ WORDS.hair = {
     mag: ["चुल", "tʃul"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari; hair translations 'Magahi: 𑂒𑂳𑂪 cul, 𑂍𑂵𑂬 kes' "𑂒𑂳𑂪 cul — hair" https://en.wiktionary.org/wiki/𑂒𑂳𑂪; IPA: romanization cul; c = tʃ as row मछरी mətʃʰəriː
     sg: ["kwali", "kwali"],  // French Wiktionary 'kwali' (Sango) "kwali nom 'Cheveu'" https://fr.wiktionary.org/wiki/kwali; IPA: Row rule: plain orthography = IPA (tambula /tambula/)
     dje: ["hamni", "hamni"],  // French Wiktionary 'hamni' (Zarma) "hamni nom 'Poile, plume.'; 'Cheveux.'" https://fr.wiktionary.org/wiki/hamni; IPA: Row rule: plain orthography = IPA
+    ar_sy: ["شعر", "ʃʕar"],  // Crow, Arabic Manual (Syrian dialect) 1901 "hair, n. sh'ara p. sh'ar" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (collective sh'ar) [verifier: Crow: 'hair, n. sh'ara p. sh'ar'. Crow's key says ' is 'ain written before a vowel, so sh'ar is ʃʕar, not ʃaʕr (compare his note 'sha'ir barley becomes sh'ir').]
+    yue_dg: ["头毛", "tʰau˧˩ mɐu˧˩"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Dongguan: 頭毛); readings MCPDict 東莞 (《东莞方言调查报告》) "["Dongguan"] = { "頭毛" }; MCPDict 東莞 頭 tʰau2(31), 毛 mɐu2(31)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict readings with its tone table (2 = 31); 头 matches row head /tʰau˧˩/
+    yue_nn: ["头发", "tʰɐu˨˩ fat˧"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Nanning: 頭髮); MCPDict 南寧 (南寧話單字音表) "["Nanning"] = { "頭髮" }; MCPDict 南寧 頭 tʰɐu4(21), 髮 fat7b(3) [頭髮]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict readings with tone table (4 = 21, 7b = 3); 头 matches row head /tʰɐu˨˩/
+    nan_hai: ["头毛", "hau˧˩ mo˧˩"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Haikou: 頭毛); MCPDict 海口 "["Haikou"] = { "頭毛" }; MCPDict 海口 頭 hau31, 毛 mo31 [白]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict colloquial reading (the other 白 reading mua35 is glossed 陰毛); 头 matches row /hau˧˩/
+    czh: ["头发", "tʰiu˦˦ fuːə˥"],  // Wiktionary Module:dialect synonyms/zh/頭髮 (Tunxi: 頭髮); MCPDict 屯溪 (《屯溪话音档》) "["Tunxi"] = { "頭髮" }; MCPDict 屯溪 頭 tʰiu2(44), 髮 fuːə7(5)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict readings; 头 matches row head /tʰiu˦˦/
   }
 };

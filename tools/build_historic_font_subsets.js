@@ -36,9 +36,7 @@ const SCRIPTS = [
   { key: 'Limbu',          repo: 'NotoSansLimbu',                range: 'U+1900-194F', blocks: [[0x1900,0x194F]] },
   { key: 'Mongolian',      repo: 'NotoSansMongolian',            range: 'U+1800-18AF', blocks: [[0x1800,0x18AF]] },
   { key: 'Coptic',         repo: 'NotoSansCoptic',               range: 'U+2C80-2CFF', blocks: [[0x2C80,0x2CFF]] },
-  // Noto Sans Yi draws its syllables ~0.73em tall and ~0.5em wide, so next to
-  // Han labels (~0.9em square) Yi looked a size smaller (owner 2026-12-19).
-  { key: 'Yi',             repo: 'NotoSansYi',                   range: 'U+A000-A4CF', blocks: [[0xA000,0xA4CF]], sizeAdjust: '120%' },
+  { key: 'Yi',             repo: 'NotoSansYi',                   range: 'U+A000-A4CF', blocks: [[0xA000,0xA4CF]] },
   { key: 'Vai',            repo: 'NotoSansVai',                  range: 'U+A500-A63F', blocks: [[0xA500,0xA63F]] },
   { key: 'LinearB',        repo: 'NotoSansLinearB',              range: 'U+10000-1013F', blocks: [[0x10000,0x1013F]] },
   { key: 'Gothic',         repo: 'NotoSansGothic',               range: 'U+10330-1034F', blocks: [[0x10330,0x1034F]] },
@@ -177,7 +175,6 @@ for (const s of SCRIPTS) {
     // ?v= = sha256 of the new cut: fonts/ is immutable for a year (font_url_version_check.js).
     `            src: url('fonts/${s.repo}-subset.woff2?v=${crypto.createHash('sha256').update(fs.readFileSync(out)).digest('hex').slice(0, 10)}') format('woff2');\n` +
     `            unicode-range: ${s.range};\n` +
-    (s.sizeAdjust ? `            size-adjust: ${s.sizeAdjust};\n` : '') +
     `        }`);
 }
 console.error('\nSkipped:', skipped.join(', ') || '(none)');

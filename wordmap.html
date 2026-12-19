@@ -1095,6 +1095,14 @@
             color: #5f6368; cursor: pointer; font-weight: 500; white-space: nowrap;
             transition: all 0.25s ease; position: relative;
             flex: 1; text-align: center;
+            /* A <button> does not inherit the page font: it falls back to the
+               browser default (Arial), and Japanese/Chinese/Korean labels are
+               then drawn from whatever CJK font the OS picks, whose tall
+               ascent/descent under line-height:normal made the pill taller
+               than the 18px "?" beside it (owner 2026-12-19). Inherit the page
+               font and pin the line box so the height no longer depends on
+               the fallback font's metrics. */
+            font-family: inherit; line-height: 12px;   /* 3+12+3 = the 18px "?" */
         }
         .radio-switch .radio-opt:not(:last-child)::after {
             content: ''; position: absolute; right: 0; top: 20%; height: 60%;
@@ -3662,7 +3670,7 @@
                      Compact help icon; tooltip says historical mode shows historical
                      languages only (owner 2026-07-19). -->
                 <span id="era-help" tabindex="0" role="button" aria-label=""
-                      style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-left:4px;border-radius:50%;background:#eee;color:#666;font-size:11px;cursor:help;user-select:none"
+                      style="display:inline-flex;align-items:center;justify-content:center;align-self:center;width:18px;height:18px;margin-left:4px;border-radius:50%;background:#eee;color:#666;font-size:11px;cursor:help;user-select:none"
                       title="">?</span>
             </div>
         </div>

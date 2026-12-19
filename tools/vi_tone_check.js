@@ -39,6 +39,7 @@ const ALLOW = {
   'big:vi_nom': '𡘯 spells lớn, the first word of vi lớn / to (second word added 2026-12-17)',
   'small:vi_nom': '𡮈 spells nhỏ, the first word of vi nhỏ / bé (second word added 2026-12-17)',
   'sushi:vi_nom': '𩻐 mắm, the fermented-fish counterpart chosen for the Nôm row; vi has the loan sushi',
+  'potato:vi_nom': '芌 khoai, the native tuber word chosen for the Nôm row (khoai tây has no Nôm spelling in Wiktionary); vi has khoai tây (2026-12-19)',
 };
 
 function toneClass(syl) {

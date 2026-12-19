@@ -640,6 +640,12 @@ WORDS.potato = {
     usp: "other",
     ja_heian: "other",
     ja_kanbun: "other",
+    och: "other",
+    zh_han: "other",
+    zh_tang: "other",
+    zh_wenyan_edu: "other",
+    vi_han: "other",
+    vi_nom: "other",
     kos: "papa",
     ojp: "other",
     bzj: "papa",
@@ -1307,6 +1313,12 @@ WORDS.potato = {
     usp: ["saq wach", "saq watʃ"],
     ja_heian: ["芋", "imo"],  // There were no potatoes; imo was the taro and the yam, the tubers Heian people ate.
     ja_kanbun: ["芋", "imo"],  // The classics knew no potatoes; 芋, read imo, is the taro they ate.
+    och: ["芋", "*[ɢ]ʷ(r)a-s"],  // There were no potatoes; 芋 was the taro. Baxter–Sagart (en.wiktionary Module:zh/data/och-pron-BS/芋: "*[ɢ]ʷ(r)a-s", "taro (Colocasia antiquorum?)")
+    zh_han: ["芋", "wah"],  // There were no potatoes; 芋 was the taro. StarLing Chinese characters 芋 "Eastern Han Chinese: wah", "taro, Colocasia"
+    zh_tang: ["芋", "ɦuə̆"],  // There were no potatoes; 芋 was the taro. 廣韻 王遇切 云虞三合 (en.wiktionary Module:zh/data/ltc-pron/芋), the same initial and final as 雨/羽 王矩切, which the row writes ɦuə̆ (Pulleyblank EMC, tone not written)
+    zh_wenyan_edu: ["芋", "wuː˨"],  // The classics knew no potatoes; 芋 is the taro. Cantonese reading wu6 (en.wiktionary 芋 zh-pron c=wu6); tone 6 written ˨ as in the row (大 taːi˨)
+    vi_han: ["芋", "vu˧˧"],  // The classics knew no potatoes; 芋 is the taro. Sino-Vietnamese reading vu (en.wiktionary 芋 vi-readings "dụ, vu"); ngang tone ˧˧ as in the row (山 səːn˧˧)
+    vi_nom: ["芌", "xwaːj˧"],  // khoai, the native tuber word (Wiktionary khoai: Nôm 芌, 𧃷, 䓙, 𬞲; "yam"; Hà Nội [xwaːj˧˧]); khoai tây 'potato' = khoai + tây 'western' has no Nôm spelling in Wiktionary. Ngang ˧ as in the row (枯 xo˧)
     kos: ["pihtuhtuh", "pɨtʌtʌ"],  // From English potato.
     ojp: ["宇毛", "umo"],  // There were no potatoes; umo was the taro, the tuber people grew and ate.
     bzj: ["potayto", "poteːto"],

@@ -1321,7 +1321,7 @@ WORDS.coffee = {
     ko: ["커피", "kʰʌpʰi"],
     zh: ["咖啡", "kʰä˥ feɪ̯˥"],
     yue: ["咖啡", "kaː˧ fɛː˥"],
-    nan: ["咖啡", "ka˦˦ pi˦˦"],
+    nan: ["咖啡", "ka˦˦ pi˦˦"],  // en.wiktionary 咖啡 Hokkien (Taiwan) ka-pi, citing MOE 臺灣閩南語常用詞辭典 entry 3743 (written 咖啡). 珈琲 (reader comment, 2026-12-17) is the Japanese kanji spelling; no Taiwanese dictionary found that writes it
     zh_tw: ["咖啡", "kʰä˥ feɪ̯˥"],
     wuu: ["咖啡", "kʰa˥˧ fi˥˧"],
     hak_cn: ["咖啡", "ka˦ fi˦"],
@@ -1349,7 +1349,7 @@ WORDS.coffee = {
     fa: ["قهوه", "ɢæhˈve"],
     sw: ["kahawa", "kaˈhawa"],
     tl: ["kape", "kaˈpe"],  // Diksiyonaryo.ph ka•pé sense 2b "ang inúming nagagawâ mula dito"; en.wiktionary kape (Tagalog) /kaˈpe/. "kapi" (reader comment, 2026-12-15) is a pronunciation, not a spelling: Schachter & Otanes 1972 ch.1 give kape pa as /kape pah/ ~ /kapi pah/
-    mn: ["кофе", "ˈkʰɔfe"],
+    mn: ["кофе", "ˈkʰɔfe"],  // Mongolian копи (reader comment, 2026-12-16, younger speakers) not found in any written source; dictionaries give кофе
     sjo: ["ᠺᠠᡶᡝᡳ", "kafɯj"],  // Mini Buleku: A Recorded Sibe Dictionary (UC Irvine, escholarship qt3kh1q0g4), entry 1428 "kafei (kafɯj) k'afei 咖啡 coffee", script ᠺᠠᡶᡝᡳ from the dictionary's own entry data; a loan via Mandarin 咖啡 kāfēi. Manchu (mnc) kofi/kafi are attested only in romanized lessons, so that row stays empty
     sah: ["кофе", "ˈkofe"],
     alt: ["кофе", "ˈkofe"],

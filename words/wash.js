@@ -509,6 +509,10 @@ WORDS.wash = {
     ts: "plain",
     wo: "plain",
     rw: "plain",
+    wuu_jx: "plain",
+    shi: "plain",
+    ak: "plain",
+    ace: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -986,5 +990,9 @@ WORDS.wash = {
     ts: ["ku hlantswa", "ku ɬantswa"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022) "TSOV-1187 hlantswa Verb L 2 to wash something (not own body)" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: hl = ɬ (kahle /kaɬe)
     wo: ["raxas", "raxas"],  // Freelang English-Wolof online dictionary; fr.wiktionary (kaikki frwiktionary Wolof) "to wash raxas; to wash oneself raxasu; to wash clothes fóot (sep.) | fr.wiktionary raxas: "Laver."" https://www.freelang.net/online/wolof.php; IPA: row rule: x = x (ndox /ndɔx); bare verb stem as in lekk, naan
     rw: ["gukaraba", "ɡukaɾaba"],  // Freelang English-Kinyarwanda online dictionary "wash (1 results) wash, have a wash karaba v. [gu-]" https://www.freelang.net/online/kinyarwanda.php; IPA: row rule: gu- infinitive (guseka /ɡuseka), r = ɾ
+    wuu_jx: ["汏", "dɑ˩˩˦"],  // en.wiktionary 洗 dialectal synonyms (Jiaxing) + MCPDict 嘉興 "Jiaxing: 汏 ; 嘉興: 汏 dɑ6 [汏衣裳] (陽去 114)" https://en.wiktionary.org/wiki/洗; IPA: 陽去 114 = row ˩˩˦ (树 zʮ˩˩˦, 二 ȵi˩˩˦)
+    shi: ["ⵙⵙⵉⵔⴷ", "sːird"],  // en.wiktionary Tashelhit ssird (via kaikki.org) "ssird verb 'to wash, to rinse' /sːird/" https://en.wiktionary.org/wiki/ssird; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping (geminate written double, as row ⵙⵙⵓ sːu)
+    ak: ["hohoro", "hohoro"],  // en.wiktionary Akan hohoro (via kaikki.org) "hohoro verb 'to rinse, wash'" https://en.wiktionary.org/wiki/hohoro; IPA: Row's orthography rule, letters = IPA (kosua kosua, kokrokoo kokrokoo)
+    ace: ["rhah", "rʱah"],  // en.wiktionary Acehnese rhah (via kaikki.org) "rhah verb 'to wash' /ɾʱah/ [ʁah]" https://en.wiktionary.org/wiki/rhah; IPA: Wiktionary /ɾʱah/, r written r as the row does (krueng kruəŋ)
   }
 };

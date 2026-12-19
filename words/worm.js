@@ -519,6 +519,10 @@ WORDS.worm = {
     ln: "plain",
     zh_tj: "plain",
     zh_jh: "plain",
+    shi: "plain",
+    dje: "plain",
+    zh_jn: "plain",
+    wuu_wz: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1008,5 +1012,9 @@ WORDS.worm = {
     ln: ["motsiopi", "motsiopi"],  // Lingala Dictionary & Phrasebook: Lingala-English/English-Lingala (Hippocrene) "Lingala–English: "motsiopi worm"; English–Lingala: "worm motsiopi"" https://archive.org/details/lingen; IPA: Row writes untoned forms with IPA = surface (mputulu, mokuwa); source gives no tone marks
     zh_tj: ["地蚕", "ti˥˧ tsʰan˦˥"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (word); readings from Module:zh/data/dial-pron (Phonetic Database of Modern Chinese Dialects) and MCPDict 天津話 (《天津话音档》) "dial-syn 'earthworm': ["Tianjin"] = { "地蠶" }; dial-pron Tianjin 地 ti53, 蠶 tsʰan45" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: Per-syllable Tianjin readings in the row's tone-letter style (面包 mian˥˧ pɑu˨˩)
     zh_jh: ["曲蟮", "tɕʰi˨˩˨ tʂã˧˩"],  // Wiktionary Module:dialect synonyms/zh/蚯蚓 (Nanjing: 曲蟮); readings MCPDict 南京話 (《江苏省志·方言志》《南京方言志》) "dial-syn ["Nanjing"] = { "曲蟮" }; MCPDict 南京: 曲 tɕʰi (上 212) note "曲蟺"; 蟮 tʂã (陰平 31) note "曲蟮"" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蚯蚓; IPA: Readings the source gives specifically for this compound; Nanjing tones 上212, 陰平31 as in row (奶 lɛ˨˩˨, 蟑螂 tʂã˧˩)
+    shi: ["ⵜⴰⵡⴽⴽⴰ", "tawkːa"],  // English Wiktionary 'tawkka' (Tashelhit) "tawkka noun 'worm, worms; caterpillar' /tawkːa/, inherited from Medieval Tashelhit تَوَكَّا (tawekka, 'worm')" https://en.wiktionary.org/wiki/tawkka; IPA: Wiktionary pronunciation /tawkːa/; Tifinagh by the regular one-to-one Latin to Tifinagh letter mapping the row uses (kk = ⴽⴽ as in ⵉⵎⵎⴰ /imːa/)
+    dje: ["nooni", "noːni"],  // French Wiktionary 'nooni' (Zarma) "nooni nom 'Ver.'" https://fr.wiktionary.org/wiki/nooni; IPA: Row rule: doubled vowel = long (boori /boːri/)
+    zh_jn: ["蛐蟮", "tɕʰy˨˩˧ ʂæ̃"],  // lexibank beidasinitic, Jinan, 109_earthworm 蛐蟮 tɕʰy²¹³ʂæ̃⁰ "Jinan 109_earthworm 蛐蟮 tɕʰy²¹³ʂæ̃⁰" https://github.com/lexibank/beidasinitic; IPA: Beida 213 = row yinping ˨˩˧; neutral second syllable toneless as in the row (石头 ʂʅ˦˨ tʰou); æ̃ written ã as the row writes the same rhyme (肝 kã, 山 ʂã) [verifier: The word is confirmed. The source rhyme is æ̃, and the row itself writes æ̃ for this rhyme (干 kæ̃˨˩˧), so it should not be changed to ã.]
+    wuu_wz: ["康许", "kʰuɔ˧˧ ɕy˧˥"],  // lexibank beidasinitic, Wenzhou, concept 'earthworm' 蚯蚓 (liusinitic 'worm' gives only generic 蟲 dʑyoŋ) "Wenzhou 109_earthworm 康許 kʰuɔ⁴⁴ɕy⁴⁵" https://github.com/lexibank/beidasinitic; IPA: Beida 44 = row ˧˧, 45 = row shang ˧˥; the row's other city rows use the earthworm word for worm (Nanjing/Suzhou 曲蟮)
   }
 };

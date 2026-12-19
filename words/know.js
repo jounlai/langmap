@@ -626,6 +626,9 @@ WORDS.know = {
     zh_jh: "tre",
     mnp: "tre",
     ts: "plain",
+    zh_jn: "tre",
+    zh_km: "plain",
+    wuu_wz: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1229,5 +1232,8 @@ WORDS.know = {
     zh_jh: ["知道", "tʂʅ˧˩ taɔ"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Nanjing) + MCPDict 南京總合.tsv "["Nanjing"] = { "知道", "曉得" }; MCPDict 南京: [ʅ] tʂ①知蜘之; [ɔo] t …④到倒道稻" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%9F%A5%E9%81%93; IPA: Tone ① written ˧˩ as in the row's 天 tʰian˧˩; neutral second syllable toneless as in the row's 尾巴 pa; ɔ written aɔ as in the row's 岛 taɔ
     mnp: ["得知", "tɛ˨˦ ti˥˦"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Jian'ou) + MCPDict 建瓯话同音字表2026-9-18.tsv "["Jian'ou"] = { "得知", "曉得" }; MCPDict 建瓯: #ɛ t [7]德得; #i t [1]知弟-蜘" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E7%9F%A5%E9%81%93; IPA: Tone [7] = ˨˦ (the row's 血 xuai˨˦ is [7]), tone [1] = ˥˦ (the row's 风 xɔŋ˥˦ is [1]). 曉得 not added: 曉 has two readings (xiau[3], kʰiau[7]) and the table does not say which one 曉得 uses
     ts: ["ku tiva", "ku tiβa"],  // Cuenod 1962 via ICULD-0022; also ICULD-0021 (Hlungwani et al. 2021) 'Ndza swi tiva — I know' "tiva | Verb | H | 2 | to know" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: v = β as in the row's ku vona ku βona
+    zh_jn: ["知道", "tʂʅ˨˩˧ tɔ˨˩"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Jinan) + lexibank liusinitic Jinan 189_know + en.wiktionary 知 dialectal data "["Jinan"] = { "知道" }; Jinan 189_know tʂʅ²¹⁴⁻²³ tɔ³¹ 知 道; 知 Jinan /ʈ͡ʂʐ̩²¹³/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/知道; IPA: 知 yinping ˨˩˧; 道 tɔ˨˩ is the row's own reading (道 in existing cells)
+    zh_km: ["晓得", "ɕiʌo˥˧ tə˧˩"],  // lexibank beidasinitic Kunming 672_know + en.wiktionary 曉 dialectal data "Kunming 672_know ɕiau⁵³tə³¹ 曉 得; 曉 Kunming /ɕiɔ⁵³/" https://github.com/lexibank/beidasinitic; IPA: row writes this final ʌo (鸟 niʌo˥˧) and 黑 xə˧˩ for the ə˧˩ syllable
+    wuu_wz: ["晓得", "ɕa˧˥ te˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/知道 (Wenzhou) + lexibank liusinitic Wenzhou 189_know + MCPDict 温州方言同音字表2.0 "["Wenzhou"] = { "曉得" }; Wenzhou 189_know ɕia²⁴²⁻²⁴ te⁰ 晓 得; MCPDict 曉 ɕa 阴上, 得 te 阴入; 曉 Wenzhou /ɕa³⁵/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/知道; IPA: 阴上 = row ˧˦ (鸟 ȵa˧˦), 阴入 = row ˧˩˧ (黑 he˧˩˧) [verifier: Word confirmed (Wiktionary Wenzhou = {曉得}; liusinitic ɕia te⁰; 曉 Wenzhou /ɕa³⁵/). But 曉 is 阴上, and the row writes 阴上 as ˧˥ (火 fu˧˥, 水 sɿ˧˥, 狗 kau˧˥, 好 hɜ˧˥, 巧 k]
   }
 };

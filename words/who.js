@@ -690,6 +690,7 @@ WORDS.who = {
     wo: "plain",
     syl: "kwis",
     th_isan: "plain",
+    zh_km: "na",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1346,5 +1347,6 @@ WORDS.who = {
     wo: ["kan", "kan"],  // fr.wiktionary kan (wolof) "'''kan''' # Qui ? — Kii kan la ? : Qui est-ce ?" https://fr.wiktionary.org/wiki/kan; IPA: Regular Wolof spelling
     syl: ["কে", "xe"],  // en.wiktionary ꠇꠦ (Sylheti), via kaikki.org "ꠇꠦ (xe) — who; genitive ꠇꠣꠞ (xar) whose" https://en.wiktionary.org/wiki/ꠇꠦ; IPA: Romanization xe; ꠇ = ক read /x/ as in the row (কান /xan, নাক /nax). Written in Bengali script like the rest of the row
     th_isan: ["ไผ", "pʰaj˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน + th.wiktionary ไผ (ภาษาอีสาน) + Typhoon Isan phonetic dictionary "esan108: ไผ [ไผ] แปลว่า ใคร ภาษาอังกฤษ : Who; th.wiktionary ภาษาอีสาน ไผ # ใคร; Typhoon: ไผ pʰ a j ˨˦" https://esan108.com/dict/view/ไผ; IPA: Typhoon (SCB 10X) Isan phonetic dictionary, the row's tone system.
+    zh_km: ["哪个", "nᴀ˥˧ kə˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/誰 (Kunming) + lexibank beidasinitic Kunming 830_who "["Kunming"] = { "哪個" }; Kunming 830_who na⁵³kə¹³ 哪 個" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/誰; IPA: shang ˥˧, qusheng ˨˩˨ (row's 大 tᴀ˨˩˨); vowel ᴀ as in row
   }
 };

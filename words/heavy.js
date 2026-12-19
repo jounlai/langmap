@@ -598,6 +598,8 @@ WORDS.heavy = {
     mnp: "zhong",
     ts: "plain",
     ko_kp: "plain",
+    zh_hf: "zhong",
+    tzm: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1171,5 +1173,7 @@ WORDS.heavy = {
     mnp: ["重", "tɔŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/重 (Jian'ou) + MCPDict 建瓯话同音字表2026-9-18.tsv "["Jian'ou"] = { "重" }; MCPDict 建瓯: #ɔŋ t … [6]蕩頓盾洞鍛噸緞重遁 (vs. #œyŋ t [3]重{～复})" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E9%87%8D; IPA: MCPDict Jian'ou tone [6] = ˥˥, fixed by the row's own cells in the same table class: 鼻 pʰi˥˥ ([6]), 象 siɔŋ˥˥ ([6])
     ts: ["ku tika", "ku tika"],  // Cuenod 1962 Tsonga-English Dictionary, active-vocabulary list ICULD-0022 (ICU Working Papers in Linguistics) "tika | Verb | LL | 2 | to be heavy, difficult" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: the row cites verbs as 'ku X' (ku dya, ku vona); tika is regular Tsonga spelling
     ko_kp: ["무겁다", "muɡʌp̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | heavy | mwukep- ; SouthernPyongan | heavy | mwukep-" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: the row reads the Hangul dictionary -다 form (죽다 tɕuk̚t͈a, 크다 kʰɯda)
+    zh_hf: ["重", "tʂəŋ˥˩"],  // en.wiktionary Module:dialect synonyms/zh/重 (meaning 'heavy') + MCPDict 合肥 readings "["Hefei"] = { "重" }; MCPDict 合肥 重 tʂəŋ51 [重量]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/重; IPA: MCPDict Hefei reading annotated 重量 (weight sense), 去声 51 → ˥˩ as in row 大 ta˥˩
+    tzm: ["ⵥⵥⴰⴳ", "zˤːaɡ"],  // en.wiktionary (Central Atlas Tamazight) ⵥⵥⴰⴳ "ⵥⵥⴰⴳ (ẓẓag) /zˤzˤaɡ/ [zˤːɑ̝ʝ] (Ayt-Ndhir): heavy" https://en.wiktionary.org/wiki/ⵥⵥⴰⴳ; IPA: Wiktionary phonemic /zˤzˤaɡ/ with geminate written ː as in row (ⵉⵖⵙⵙ iɣsː)
   }
 };

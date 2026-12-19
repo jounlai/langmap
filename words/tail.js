@@ -630,6 +630,9 @@ WORDS.tail = {
     azb: "kudruk",
     sn: "plain",
     wo: "plain",
+    zh_jn: "wei",
+    zh_km: "wei",
+    shi: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1239,5 +1242,8 @@ WORDS.tail = {
     azb: ["قویروق", "ɡujˈruɣ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "quyruq — tail; IPA [ɡujˈruɣ]" https://en.wiktionary.org/wiki/quyruq; IPA: Wiktionary IPA
     sn: ["muswe", "muswe"],  // Shona Language Course: Book II (UW-Madison Digital Collections), p. 91; Duramahwi (sn.wikipedia) lists muswe under BESU 'tail' "(muswé, tail)" https://asset.library.wisc.edu/1711.dl/GR2MXVY7LJLLP8R/E/file-fd846.pdf; IPA: row rule: plain orthography
     wo: ["geen", "ɡɛːn"],  // Freelang English-Wolof online dictionary "tail (1 results) tail geen" https://www.freelang.net/online/wolof.php; IPA: row rule: e = ɛ, double vowel long (bees /bɛːs, ngelaw /ŋɡɛlaw)
+    zh_jn: ["尾巴", "i˥˥ pa"],  // en.wiktionary Module:dialect synonyms/zh/尾巴 + MCPDict 濟南 readings "["Jinan"] = { "尾巴" }; MCPDict 濟南 尾 i55 / vei55, 巴 pa213" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/尾巴; IPA: MCPDict Jinan colloquial reading i55 for 尾; second syllable neutral and left toneless as in row 骨头 ku˨˩˧ tʰou, 耳朵 ɚ˥˥ tuə
+    zh_km: ["尾巴", "uəe˥˧ pᴀ˦˦"],  // en.wiktionary Module:dialect synonyms/zh/尾巴 + MCPDict 昆明 readings "["Kunming"] = { "尾巴" }; MCPDict 昆明 尾 uəe53 (i53 又), 巴 pᴀ44" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/尾巴; IPA: MCPDict Kunming readings, 上 53 → ˥˧ (row 鸟 niʌo˥˧), 陰平 44 → ˦˦; row writes full tones on second syllables (骨头 ku˧˩ tʰəu˧˩)
+    shi: ["ⴰⴱⴰⴽⴽⵓ / ⵜⵉⵎⵖⵉⵍⵜ", "abakːu / timɣilt"],  // en.wiktionary (Tashelhit) abakku; timɣilt "abakku /abakːu/: tail; animal penis. timɣilt /timɣilt/: tail" https://en.wiktionary.org/wiki/abakku; IPA: Wiktionary phonemic IPA for both
   }
 };

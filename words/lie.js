@@ -502,6 +502,11 @@ WORDS.lie = {
     gan: "tang",
     ln: "plain",
     wo: "plain",
+    wuu_sz: "plain",
+    shi: "plain",
+    tzm: "plain",
+    ki: "plain",
+    ak: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -973,5 +978,10 @@ WORDS.lie = {
     gan: ["躺", "tʰɔŋ˨˩˧"],  // lexibank liusinitic Nanchang 134_lie; beidasinitic Nanchang 575_liedown "Nanchang,134_lie,tʰɔŋ²¹³,躺" https://github.com/lexibank/liusinitic; IPA: 上声 213 = ˨˩˧ as row 水 sui˨˩˧; row rhyme ɔŋ (糖 tʰɔŋ)
     ln: ["kolála", "kolála"],  // fr.wiktionary -lála / kolála (lingala) "'''-lála''', '''kolála''' # Dormir, se coucher # Être couché, être déposé, reposer; kolála {{pron|ko˩.ˈla˥.la˩|ln}}" https://fr.wiktionary.org/wiki/-lála; IPA: Row style IPA = surface with tone accents. Same verb as the row's sleep cell kolala (source gives both senses; may need a homonym lock).
     wo: ["tëdd", "tədː"],  // fr.wiktionary tëdd (wolof) "=== verbe (wo) === '''tëdd''' # Se coucher." https://fr.wiktionary.org/wiki/tëdd; IPA: Regular Wolof orthography as the row writes it: ë = ə, doubled consonant = long (lekk lɛkː).
+    wuu_sz: ["睏", "kʰuən˥˩˧"],  // en.wiktionary 躺 dialectal synonyms (Suzhou) + MCPDict 蘇州 "Suzhou: 睏 ; 蘇州: 睏 kʰuən5 (陰去)" https://en.wiktionary.org/wiki/躺; IPA: Same syllable as the row's sleep 睏 kʰuən˥˩˧ (陰去 as the row writes it)
+    shi: ["ⴳⵏ", "ɡən"],  // en.wiktionary Tashelhit gʷn (alt. gn) (via kaikki.org) "gʷn verb 'to sleep; to lie down'; alternative forms gn, gʷin" https://en.wiktionary.org/wiki/gʷn; IPA: Same verb as the row's sleep ⴳⵏ ɡən (alt. form gn)
+    tzm: ["ⴳⵏ", "ɡən"],  // en.wiktionary Central Atlas Tamazight ⴳⵏ (via kaikki.org) "ⴳⵏ verb 'to lie (as in a bed)' /ɡn/ [ʝn̪̩]" https://en.wiktionary.org/wiki/ⴳⵏ; IPA: Same verb as the row's sleep ⴳⵏ ɡən; row's schwa style
+    ki: ["gũkoma", "ɣokɔma"],  // en.wiktionary Kikuyu koma (via kaikki.org) "koma verb 'to sleep, to lie down' /kɔma/" https://en.wiktionary.org/wiki/koma; IPA: Same infinitive as the row's sleep gũkoma ɣokɔma (one verb for sleep and lie down)
+    ak: ["da", "da"],  // en.wiktionary Akan da (via kaikki.org) "da verb 'to lie down' /dá/, /dà/" https://en.wiktionary.org/wiki/da; IPA: Wiktionary IPA without tones, as the row (sleep da da)
   }
 };

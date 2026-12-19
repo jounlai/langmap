@@ -774,6 +774,8 @@ WORDS.louse = {
     zh_xa: "plain",
     st: "nda",
     mag: "plain",
+    zh_jn: "srik",
+    wuu_wz: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1510,5 +1512,7 @@ WORDS.louse = {
     zh_xa: ["虱", "sei˨˩"],  // lexibank liusinitic XiAn 114_louse + MCPDict 西安 "XiAn,114_louse,sei²¹,虱; MCPDict 西安 虱 sei1" https://github.com/lexibank/liusinitic; IPA: 阴平 21 = ˨˩ as row 黑 xei˨˩
     st: ["nta", "nta"],  // en.wiktionary nta (Sotho) "nta (noun) — louse" https://en.wiktionary.org/wiki/nta; IPA: Regular orthography, surface equals IPA
     mag: ["पिल्लू", "pilːuː"],  // IE-CoR Magahi LOUSE "Magahi | louse | pillū | पिल्लू" https://iecor.clld.org/; IPA: Geminate written with ː as row हड्डी həɖːiː
+    zh_jn: ["虱子", "ʂʅ˨˩˧ tsɿ"],  // lexibank liusinitic (Liu et al. 2007) Jinan 114_louse + MCPDict 济南.tsv "Jinan 114_louse ʂʅ²¹⁴⁻²¹ tsɿ⁰ 虱 子; MCPDict 济南: 蝨 ʂʅ 陰平213" https://github.com/lexibank/liusinitic; IPA: MCPDict 陰平213 = row's ˨˩˧ (灰 xuei˨˩˧); neutral 子 written tsɿ as in the row's 肚子
+    wuu_wz: ["虱", "sai˧˩˧"],  // lexibank liusinitic Wenzhou 114_louse + MCPDict 温州方言同音字表2.0 "Wenzhou 114_louse sai⁴¹ 虱; MCPDict 虱 sai 阴入" https://github.com/lexibank/liusinitic; IPA: 阴入 = row ˧˩˧ (黑 he˧˩˧)
   },
 };

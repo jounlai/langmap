@@ -812,6 +812,8 @@ WORDS.monkey = {
     wuu_wz: "hou",
     ja_kg: "plain",
     azb: "maymun",
+    shi: "plain",
+    dje: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1582,5 +1584,7 @@ WORDS.monkey = {
     wuu_wz: ["猴头", "ɦau˧˩ dɤu˧˩"],  // lexibank beidasinitic Wenzhou 68_monkey "Wenzhou,68_monkey,ɦau³¹diu³¹,猴 頭" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Yangping 31 is written ˧˩ in the row. 头 is the row's own dɤu˧˩ (Liu also gives Wenzhou 头 dɤu³⁴¹). 猴 is ɦau as in beida
     ja_kg: ["よも", "jomo"],  // JLect, entry よも, Kyushu (Kagoshima) "Region(s): Kyushu (Kagoshima) よも : yomo Pronunciation: /jomo/ [jomo] Definition Noun Monkey Notes Variants: よも yomo よもさる yomosaru よもざる yomozaru よもさい yomosai ... 意味： さる【猿】" https://www.jlect.com/entry/6109/yomo/; IPA: JLect IPA [jomo]
     azb: ["مئیمۇن", "mejˈmun"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "meymun — monkey" https://en.wiktionary.org/wiki/meymun; IPA: regular Azerbaijani reading with final stress (row: یاراسا jɑrɑˈsɑ)
+    shi: ["ⴰⵥⵄⴹⵓⴹ", "azˤʕdˤudˤ"],  // French Wiktionary (Chleuh) 'ⴰⵥⵄⴹⵓⴹ / aẓɛḍuḍ' "ⴰⵥⵄⴹⵓⴹ (aẓɛḍuḍ) — Singe." https://fr.wiktionary.org/wiki/ⴰⵥⵄⴹⵓⴹ; IPA: row orthography rule (ẓ = zˤ, ɛ = ʕ, ḍ = dˤ) as in the row's ⴰⵥⵔⵓ /azˤru, ⴰⴳⴹⵉⴹ /aɡdˤidˤ
+    dje: ["foono", "foːno"],  // French Wiktionary, Zarma 'foono' "foono — Singe." https://fr.wiktionary.org/wiki/foono; IPA: row orthography rule: double vowel = long (baaba /baːba)
   },
 };

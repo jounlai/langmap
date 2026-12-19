@@ -658,6 +658,11 @@ WORDS.cotton = {
     zh_lz: "mian",
     zh_db: "mian",
     rn: "pambak",
+    zh_jn: "mian",
+    zh_hf: "mian",
+    wuu_sz: "mian",
+    wuu_wz: "mian",
+    nan_hai: "mian",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1304,5 +1309,10 @@ WORDS.cotton = {
     zh_lz: ["棉花", "miɛ̃˥˧ xua˧˩"],  // en.wiktionary dial-syn 棉花 + MCPDict 蘭州 "dial-syn 棉花: Lanzhou | 棉花; MCPDict 蘭州 棉 miɛ̃2, 花 xua1" https://en.wiktionary.org/wiki/棉花; IPA: 阳平 ˥˧, 阴平 ˧˩ as in the row (飞机 fei˧˩ tɕi˧˩)
     zh_db: ["棉花", "mjɛn˨˦ xwa"],  // lexibank beidasinitic Shenyang 136_cottonraw + en.wiktionary dial-syn 棉花 + MCPDict 哈爾濱 "Shenyang,136_cottonraw,mian³⁵xua⁰,棉 花; dial-syn: Harbin | 棉花; MCPDict 哈爾濱 花 xua0 {棉~}" https://github.com/lexibank/beidasinitic; IPA: 阳平 ˨˦, neutral 花 untoned; row spells 面包 mjɛn, 花大姐 xwa
     rn: ["ipampa", "ipaːmpa"],  // matana.de Kirundi–English dictionary "cotton ▶ ipāmpa" https://www.matana.de/index1.php?deep&q=cotton; IPA: Macron ā = long vowel written ː
+    zh_jn: ["棉花", "miɛ̃˦˨ xua˨˩˧"],  // en.wiktionary 棉花 dialectal synonyms (Jinan) + MCPDict 濟南 "Jinan: 棉花 ; 濟南: 棉 miɛ̃2 (陽平 42); 花 xua1 (陰平 213)" https://en.wiktionary.org/wiki/棉花; IPA: 陽平 42 = row ˦˨ (娘 niɑŋ˦˨); 陰平 213 = row ˨˩˧ (花 xua˨˩˧)
+    zh_hf: ["棉花", "mĩ˦˥ xua˨˩˨"],  // en.wiktionary 棉花 dialectal synonyms (Hefei) + MCPDict 合肥 (北大《漢語方音字彙》) "Hefei: 棉花 ; 合肥: 棉 mĩ2 (陽平 45); 花 xua1 (陰平 212)" https://en.wiktionary.org/wiki/棉花; IPA: 陽平 45 = row ˦˥ (头 tʰɤɯ˦˥); 陰平 212 = row ˨˩˨ (花 xua˨˩˨)
+    wuu_sz: ["棉花", "mi˨˨˧ hu˦˦"],  // en.wiktionary 棉花 dialectal synonyms (Suzhou) + MCPDict 蘇州 (北大《漢語方音字彙》) "Suzhou: 棉花 ; 蘇州: 棉 mi2 (陽平 223); 花 huɑ1 / hu1 (陰平 44)" https://en.wiktionary.org/wiki/棉花; IPA: 陽平 223 = row ˨˨˧ (头 døʏ˨˨˧); 花 white reading hu˦˦ as in the row's flower 花 hu˦˦
+    wuu_wz: ["棉花", "mi˧˩ ho˧˧"],  // en.wiktionary 棉花 dialectal synonyms (Wenzhou) + MCPDict 溫州 "Wenzhou: 棉花 ; 溫州: 棉 mi2 (陽平 31); 花 ho1 (陰平 33)" https://en.wiktionary.org/wiki/棉花; IPA: 陽平 31 = row ˧˩ (头 dɤu˧˩); 花 ho˧˧ as the row's flower
+    nan_hai: ["棉花", "mi˧˩ hue˨˧"],  // en.wiktionary 棉花 dialectal synonyms (Haikou) + MCPDict 海口 "Haikou: 棉花 ; 海口: 棉 mi2 白 (陽平 31); 花 hue1 白 (陰平 23)" https://en.wiktionary.org/wiki/棉花; IPA: Colloquial readings; 陽平 31 = row ˧˩ (头 hau˧˩); 花 hue˨˧ as the row's flower
   },
 };

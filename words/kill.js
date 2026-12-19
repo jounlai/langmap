@@ -625,6 +625,8 @@ WORDS.kill = {
     ts: "plain",
     ko_kp: "plain",
     ar_sd: "qatal",
+    shi: "plain",
+    yao: "buda",
   },
   family2: {
     enm: "kill",
@@ -1229,5 +1231,7 @@ WORDS.kill = {
     ts: ["ku dlaya", "ku ɮaja"],  // lexibank grollemundbantu S53 Tsonga "s53tsonga kill -dláyá" https://github.com/lexibank/grollemundbantu; IPA: Infinitive ku as row (ku dya /ku dʲa/); Tsonga dl = ɮ, y = j
     ko_kp: ["죽이다", "tɕuɡida"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-154_killv cwuki- ; SouthernPyongan-154_killv cwuki-" https://github.com/lexibank/robbeetsaltaic; IPA: Yale cwuki- = 죽이-, -다 citation form; IPA as the ko row's 죽이다 tɕuɡida (row style 마시다 maɕida).
     ar_sd: ["يكتل", "jiktul"],  // en.wiktionary كتل (Sudanese Arabic), citing Hillelson, Sudan Arabic English–Arabic Vocabulary p.161 and CLIK p.268 "{{apd-verb|I|tr=katal|np=يكتل|nptr=yiktul}} # (transitive) to kill; From قَتَلَ with an irregular change of q > k" https://en.wiktionary.org/wiki/كتل; IPA: Row cites the non-past (ياكل jaːkul, يشوف jaʃuːf); transliteration yiktul to IPA jiktul.
+    shi: ["ⵏⵖ", "nɣ"],  // en.wiktionary Tashelhit nɣ (via kaikki.org) "nɣ verb 'to kill' /nɣ/" https://en.wiktionary.org/wiki/nɣ; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping (same verb as tzm row's kill ⵏⵖ)
+    yao: ["kuwulaga", "kuwulaɡa"],  // en.wiktionary Yao kuwulaga / -wulaga (via kaikki.org) "kuwulaga verb 'infinitive of -wulaga ("to kill")'; wulaga 'to kill'" https://en.wiktionary.org/wiki/kuwulaga; IPA: Row's regular orthography = IPA (kulya kuʎa, kutama kutama); infinitive as the row's verbs
   }
 };

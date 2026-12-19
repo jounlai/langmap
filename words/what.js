@@ -682,6 +682,8 @@ WORDS.what = {
     pnb: "kwid",
     syl: "plain",
     hne: "plain",
+    wuu_sz: "sha",
+    cnp: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1329,5 +1331,7 @@ WORDS.what = {
     pnb: ["کیہہ", "kíː"],  // en.wiktionary کیہہ (Punjabi): kī́ /kiː˥/ 'what' "کیہہ /kiː˥/ — what" https://en.wiktionary.org/wiki/کیہہ; IPA: Wiktionary IPA; the row writes no tone marks (کَون kɔːɳ) [verifier: Word confirmed, but the row does mark Punjabi high tone with an acute (مینہہ mĩ́ː, چڑھدا tʃə́ɽdaː), so /kiː˥/ is kíː, not plain kiː]
     syl: ["কিতা", "kita"],  // en.wiktionary ꠇꠤꠔꠣ (Sylheti) "ꠇꠤꠔꠣ (kita) /kit̪a/ — what?" https://en.wiktionary.org/wiki/ꠇꠤꠔꠣ; IPA: Wiktionary IPA; written in Bengali script as the row (পানি), dental mark dropped as row
     hne: ["का", "kaː"],  // Hiralal Kavyopadhyaya, A Grammar of the Chhattisgarhi Dialect of Eastern Hindi (tr. Grierson) ""ka khat has ga babu, what are you [saying], sir"; "ka khat has o, what are you eating"" https://archive.org/details/in.ernet.dli.2015.279313; IPA: Devanagari आ = aː as in row (पानी /paːniː/)
+    wuu_sz: ["啥", "sɑ˥˩˧"],  // en.wiktionary 什麼 dialectal synonyms (Suzhou: 啥, 啥個, 啥物事) + MCPDict 蘇州 "Suzhou: 啥 , 啥個 , 啥物事 ; 蘇州: 啥 sɑ5 (陰去)" https://en.wiktionary.org/wiki/什麼; IPA: 陰去 written ˥˩˧ as the row writes it (睏 kʰuən˥˩˧)
+    cnp: ["哪门", "na˧˧ mun˨˩"],  // en.wiktionary 什麼 dialectal synonyms (Nanning (Tingzi): 門, 哪門) + MCPDict 南寧亭子平話 "Nanning (Tingzi): 門 , 哪門 ; 亭子: 哪 na2 '疑問代詞, 哪[na33]門, 什麼'; 門 mun4 '疑問代詞, 哪[na33]門, 什麼'" https://en.wiktionary.org/wiki/什麼; IPA: MCPDict marks this compound itself; 陰上 33 = row ˧˧ (水 ʃui˧˧), 陽平 21 = row ˨˩ (头 tɐu˨˩)
   }
 };

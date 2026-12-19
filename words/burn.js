@@ -516,6 +516,12 @@ WORDS.burn = {
     yo: "plain",
     ff: "plain",
     om: "plain",
+    tzm: "plain",
+    sg: "plain",
+    zh_jn: "plain",
+    zh_nj: "plain",
+    wuu_sz: "plain",
+    wuu_wz: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -998,5 +1004,11 @@ WORDS.burn = {
     yo: ["jó", "dʒó"],  // en.wiktionary jo (Yoruba), etymology 2 verb "jó /d͡ʒó/ — to burn (ergative); to sting, to irritate" https://en.wiktionary.org/wiki/jo; IPA: Wiktionary IPA
     ff: ["sumde", "sumde"],  // en.wiktionary sumugol (Fula), alternative form sumde "sumugol (alt. sumde) — to burn, catch fire, be consumed (by fire)" https://en.wiktionary.org/wiki/sumugol; IPA: regular Fula orthography; -de infinitive as the row's ñaamde
     om: ["gubuu", "ɡubuː"],  // Comprehensive Oromo-English Dictionary (COED) ""gubuu tv 1 burn, fire, or incinerate, i.e., destroy by fire, set sth on fire ... abidatu harka na gube Fire burned my hand."" https://archive.org/details/oromoo-coed; IPA: Qubee orthography; infinitive -uu as row (dhuguu /ɗuɡuː/)
+    tzm: ["ⵖⵓⵙ", "ɣus"],  // English Wiktionary 'ⵖⵓⵙ' (Central Atlas Tamazight) "ⵖⵓⵙ verb 'to burn' /ɣus/, Ayt-Ndhir [ʁʊ̙̞s]; inherited from Proto-Berber (ⵙⵙⵖⵓⵙ 'to cause to burn' is its causative)" https://en.wiktionary.org/wiki/ⵖⵓⵙ; IPA: Wiktionary phonemic /ɣus/
+    sg: ["gbï", "ɡbi"],  // French Wiktionary 'gbï' (Sango), via kaikki.org frwiktionary extract "gbï verbe 'Brûler.'" https://fr.wiktionary.org/wiki/gbï; IPA: Row rule: Sango tone diacritics dropped in IPA (lâ /la/, mîngi /miŋɡi/); vowel i unambiguous
+    zh_jn: ["烧", "ʂɔ˨˩˧"],  // lexibank liusinitic (Liu 2007) Jinan + lexibank beidasinitic (Hanyu Fangyan Cihui) Jinan "liusinitic Jinan burn 燒 ʂɔ²¹⁴; beidasinitic Jinan 'have a fever' 發燒 fa²¹³ʂɔ²¹³" https://github.com/lexibank/liusinitic; IPA: Source reading ʂɔ 213 = the row's yinping ˨˩˧ (星 ɕiŋ˨˩˧, 草 tsʰɔ)
+    zh_nj: ["烧", "ʂɔ˧˩"],  // lexibank liusinitic (Liu 2007), Nanjing, concept 'burn' "Nanjing burn 燒 sɔ³¹" https://github.com/lexibank/liusinitic; IPA: Yinping 31 = row ˧˩; rhyme ɔ as row (草 tsʰɔ); initial written ʂ because the row writes the same Zhang-group initial as retroflex (水 ʂuəi, 手 ʂəu, 山 ʂan)
+    wuu_sz: ["烧", "sɐ˦˦"],  // lexibank liusinitic (Liu 2007), Suzhou, concept 'burn' "Suzhou burn 燒 sæ⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˦˦; Xiao-rhyme vowel written ɐ as the row writes it (猫 mɐ, 草 tsʰɐ, 鸟 ȵiɐ)
+    wuu_wz: ["烧", "ɕiɛ˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'burn' "Wenzhou burn 燒 ɕiɛ⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧
   }
 };

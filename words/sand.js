@@ -657,6 +657,11 @@ WORDS.sand = {
     bar: "samdaz",
     mag: "valuka",
     mai: "valuka",
+    shi: "plain",
+    tzm: "plain",
+    rif: "plain",
+    wuu_sz: "sha",
+    zh_jn: "sha",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1287,5 +1292,10 @@ WORDS.sand = {
     bar: ["Sånd", "sɔnd"],  // en.wiktionary Sånd (Bavarian) "Sånd /ˈsɔnd̥/ — sand" https://en.wiktionary.org/wiki/Sånd; IPA: Wiktionary IPA, devoicing diacritic dropped as row Hand hɔnd
     mag: ["बालू", "baːluː"],  // IE-CoR Magahi SAND; en.wiktionary Magahi 𑂥𑂰𑂪𑂴 (bālū) "Magahi | sand | bālū | बालू" https://iecor.clld.org/; IPA: Regular Devanagari reading
     mai: ["बालू", "baːluː"],  // IE-CoR Maithili SAND "Maithili | sand | bālū | बालू" https://iecor.clld.org/; IPA: Regular Devanagari reading
+    shi: ["ⴰⵎⵍⴰⵍ", "amlal"],  // English Wiktionary, Tashelhit 'amlal' "amlal (m., pl. imlaln): sand. Syn. igidi. 'ḍfarɣ laṭr nns ɣ umlal' = I followed his tracks in the sand" https://en.wiktionary.org/wiki/amlal; IPA: Wiktionary shi-IPA /amlal/; Tifinagh by the row's letter mapping
+    tzm: ["ⴰⵍⵅⵉⵅ", "alxix"],  // English Wiktionary, Central Atlas Tamazight 'ⴰⵍⵅⵉⵅ' "ⴰⵍⵅⵉⵅ (m.): sand. Syn. ⵔⵔⵎⵍⴰ" https://en.wiktionary.org/wiki/ⴰⵍⵅⵉⵅ; IPA: Wiktionary tzm-IPA /alxix/
+    rif: ["ⵉⵊⴷⵉ", "ɪʒðɪ"],  // English Wiktionary, Tarifit 'ijdi' "ijdi (m., pl. -, ijdayen): sand" https://en.wiktionary.org/wiki/ijdi; IPA: Wiktionary rif-pr [ɪʒ.ðɪ]
+    wuu_sz: ["沙", "so˦˦"],  // Lexibank liusinitic (Liu 2007), Suzhou, concept 107_sand "Suzhou 107_sand: so⁴⁴ 沙" https://github.com/lexibank/liusinitic; IPA: source IPA so⁴⁴ = row yinping ˦˦ (山 /sᴇ˦˦)
+    zh_jn: ["沙子", "ʂa˨˩˧ tsɿ"],  // Lexibank liusinitic (Liu 2007), Jinan, concept 107_sand "Jinan 107_sand: ʂa²¹⁴⁻²¹ tsɿ⁰ 沙子" https://github.com/lexibank/liusinitic; IPA: source; yinping ˨˩˧ and toneless 子 as in the row's 肚子 /tu˥˥ tsɿ
   }
 };

@@ -613,6 +613,8 @@ WORDS.skin = {
     ar_gulf: "gild",
     afb: "gild",
     so: "plain",
+    shi: "plain",
+    ki: "plain",
   },
   family2: {
     tr: "teri",
@@ -1194,5 +1196,7 @@ WORDS.skin = {
     ar_gulf: ["جلد", "dʒild"],  // Feghali, Gulf Arabic (2008), lexicon ""jild جلد n. (pl. j(u)luud) skin; leather (var. yild)"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jild; j = dʒ as in row
     afb: ["جلد", "dʒild"],  // Feghali, Gulf Arabic (2008), lexicon ""jild جلد n. (pl. j(u)luud) skin; leather (var. yild)"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jild; j = dʒ as in row
     so: ["harag", "haraɡ"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""harag (-ga Pl: hargo) n3-m skin, hide Ex: kabo harag ah 'leather shoes'; Syn: jaan, maqaar, saan, sar"" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography
+    shi: ["ⵉⵍⵎ", "ilm"],  // en.wiktionary Tashelhit ilm (via kaikki.org) "ilm noun 'skin; leather' /ilm/" https://en.wiktionary.org/wiki/ilm; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping
+    ki: ["ngothi", "ŋɡɔːði"],  // en.wiktionary Kikuyu ngothi (via kaikki.org) "ngothi noun 'skin' /ᵑɡɔ̀ːðì(ꜜ)/" https://en.wiktionary.org/wiki/ngothi; IPA: Wiktionary IPA without tone marks, as the row writes (ngui ŋɡui)
   }
 };

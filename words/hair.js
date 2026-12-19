@@ -672,6 +672,8 @@ WORDS.hair = {
     azb: "sac",
     syl: "plain",
     mag: "plain",
+    sg: "plain",
+    dje: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1328,5 +1330,7 @@ WORDS.hair = {
     azb: ["ساچ", "sɑtʃ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "saç — hair; IPA [sɑt͡ʃ]" https://en.wiktionary.org/wiki/saç; IPA: Wiktionary IPA
     syl: ["চুল", "sul"],  // en.wiktionary Sylheti entry (Syloti Nagri), rewritten in the row's Bengali script "ꠌꠥꠟ sul — hair (from Sanskrit cūḍā)" https://en.wiktionary.org/wiki/ꠌꠥꠟ; IPA: romanization sul; row reads চ as s (চউখ sɔuk)
     mag: ["चुल", "tʃul"],  // en.wiktionary Magahi entry (Kaithi script), transliterated to Devanagari; hair translations 'Magahi: 𑂒𑂳𑂪 cul, 𑂍𑂵𑂬 kes' "𑂒𑂳𑂪 cul — hair" https://en.wiktionary.org/wiki/𑂒𑂳𑂪; IPA: romanization cul; c = tʃ as row मछरी mətʃʰəriː
+    sg: ["kwali", "kwali"],  // French Wiktionary 'kwali' (Sango) "kwali nom 'Cheveu'" https://fr.wiktionary.org/wiki/kwali; IPA: Row rule: plain orthography = IPA (tambula /tambula/)
+    dje: ["hamni", "hamni"],  // French Wiktionary 'hamni' (Zarma) "hamni nom 'Poile, plume.'; 'Cheveux.'" https://fr.wiktionary.org/wiki/hamni; IPA: Row rule: plain orthography = IPA
   }
 };

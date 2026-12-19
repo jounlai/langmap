@@ -518,6 +518,8 @@ WORDS.many = {
     ts: "jingi",
     wo: "plain",
     so: "plain",
+    shi: "plain",
+    wuu_wz: "duo",
   },
   family2: {
     sk: "managaz",
@@ -1009,5 +1011,7 @@ WORDS.many = {
     ts: ["nyingi", "ɲiŋɡi"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022), adjective list "TSOW-0003 nyingi ADJ HH 2 many (same list: ntshwa ADJ new, young; the row's new = ntshwa)" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: ny = ɲ, ng = ŋɡ; bare adjective stem as in new=ntshwa
     wo: ["bare", "barɛ"],  // fr.wiktionary (kaikki.org frwiktionary Wolof extract) "bare | verb | Être nombreux." https://kaikki.org/frwiktionary/Wolof/index.html; IPA: row rule: Wolof stative verb as adjective (big=mag, good=baax); final e = ɛ
     so: ["badan", "badan"],  // Freelang English-Somali online dictionary "many (4 results) many badan; have many offspring farcan ..." https://www.freelang.net/online/somali.php; IPA: row rule: plain orthography (weyn /wejn, cusub /ʕusub)
+    shi: ["ⵎⵏⵏⴰⵡ", "mnːaw"],  // English Wiktionary 'mnnaw' (Tashelhit) "mnnaw adv 'several, many, a lot' /mnːaw/" https://en.wiktionary.org/wiki/mnnaw; IPA: Wiktionary pronunciation /mnːaw/; Tifinagh by regular letter mapping
+    wuu_wz: ["多", "tɤu˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'many' "Wenzhou many 多 tɤu⁴⁴" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧ (天 tʰi˧˧)
   }
 };

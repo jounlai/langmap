@@ -537,6 +537,11 @@ WORDS.seed = {
     pnb: "bija",
     th_isan: "plain",
     ko_kp: "psi",
+    zh_jn: "zhong",
+    wuu_wz: "zhong",
+    wuu_sz: "zhong",
+    shi: "plain",
+    hil: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1041,5 +1046,10 @@ WORDS.seed = {
     pnb: ["بیج", "biːdʒ"],  // en.wiktionary ਬੀਜ (Punjabi), Shahmukhi بِیج "IPA /biːd͡ʒə̆/; {{pa-noun|m|tr=bījă|sha=بِیج}} # (botany) seed" https://en.wiktionary.org/wiki/ਬੀਜ; IPA: Wiktionary IPA, reduced ə̆ left out as in earlier pnb cells (اسمان)
     th_isan: ["เม็ด", "met̚˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "เม็ด แปลว่า เมล็ด เมล็ดของผลไม้ทุกชนิดเรียก เม็ด … ภาษาอังกฤษ : seed (of all kinds of fruit); Typhoon: เม็ด m e t̚ ˦" https://esan108.com/dict/view/เม็ด; IPA: Typhoon dictionary IPA.
     ko_kp: ["씨앗", "ɕ͈iat̚"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-229_seedn ssias ; SouthernPyongan-229_seedn ssias" https://github.com/lexibank/robbeetsaltaic; IPA: Yale ssias = 씨앗; IPA as the ko row's 씨앗 ɕ͈iat̚.
+    zh_jn: ["种子", "tʂuŋ˥˥ tsɿ"],  // lexibank liusinitic Jinan 193_seed + MCPDict 济南.tsv "Jinan 193_seed tʂuŋ⁴⁵⁻²¹⁴ tsɿ⁰ 种 子; MCPDict 济南: 種 tʂuŋ 上聲55" https://github.com/lexibank/liusinitic; IPA: 上聲55 = row's ˥˥ (水 ʂuei˥˥); neutral 子 as in row's 肚子
+    wuu_wz: ["种", "tɕyɔ˧˥"],  // lexibank liusinitic Wenzhou 193_seed + MCPDict 温州方言同音字表2.0 "Wenzhou 193_seed tɕyɔ²⁴ 种; MCPDict 種 tɕyɔ 阴上 「～子」" https://github.com/lexibank/liusinitic; IPA: 阴上 = row ˧˦ [verifier: Word confirmed (liusinitic tɕyɔ²⁴ 种; MCPDict 種 tɕyɔ 阴上 「～子」). The row writes 阴上 as ˧˥, not ˧˦ (火 fu˧˥, 死 sɿ˧˥)]
+    wuu_sz: ["种", "tsoŋ˥˩"],  // lexibank liusinitic Suzhou 193_seed + MCPDict 苏州 (正心整合修改版) "Suzhou 193_seed tsoŋ⁵² 种; MCPDict 種 ts oŋ 3" https://github.com/lexibank/liusinitic; IPA: tone 3 (上) = row ˥˩ (水 sʮ˥˩)
+    shi: ["ⴰⵎⵓⴷ", "amud"],  // en.wiktionary Tashelhit amud (kaikki.org dump) "amud noun /amud/ — seed; plural imaddn; cognate with Central Atlas Tamazight ⴰⵎⵓⴷ" https://en.wiktionary.org/wiki/amud; IPA: Wiktionary IPA; Tifinagh by the row's letter rule
+    hil: ["liso", "ˈliso"],  // en.wiktionary Hiligaynon liso (kaikki.org dump) "liso (líso) noun /ˈliso/ [ˈli.so] — seed" https://en.wiktionary.org/wiki/liso; IPA: Wiktionary IPA with stress, as row's tubig ˈtubiɡ
   }
 };

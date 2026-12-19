@@ -502,6 +502,14 @@ WORDS.swim = {
     yo: "plain",
     zh_jh: "you",
     ts: "plain",
+    zh_jn: "you",
+    zh_km: "plain",
+    zh_hf: "plain",
+    zh_nj: "you",
+    wuu_wz: "qiu",
+    wuu_sz: "you",
+    rif: "plain",
+    bew: "plain",
   },
   family2: {
     hsn: "you",
@@ -968,5 +976,13 @@ WORDS.swim = {
     yo: ["wẹ̀", "wɛ̀"],  // en.wiktionary 'wẹ' (Yoruba), via kaikki.org Yoruba extract + Appendix:Niger-Congo Swadesh lists (lúwẹ̀, wẹ̀) "Yoruba wẹ, verb: to swim; IPA /wɛ̀/" https://en.wiktionary.org/wiki/wẹ; IPA: Wiktionary IPA /wɛ̀/
     zh_jh: ["游泳", "iəu˩˧ ioŋ˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "游泳", "游水" }; MCPDict 南京: ①幽憂…②由郵油…遊蝣游; 0 ①雍擁…③甬湧蛹…永泳詠" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%B8%B8%E6%B3%B3; IPA: Tone ② written ˩˧ as in the row's 流 liəu˩˧; ③ written ˨˩˨; ioŋ as in the row's 熊 ɕioŋ. MCPDict also lists 泳 as iŋ④ (市誌); the ioŋ③ reading was used
     ts: ["ku hlambela", "ku ɬambela"],  // Cuenod 1962 via ICULD-0022 "hlambela | Verb | L | 3 | to swim (also khida | Verb | L | 2 | to swim)" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: hl = ɬ as in the row's xihlala ʃiɬala, tihlo tiɬo
+    zh_jn: ["游泳", "iou˦˨ iuŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Jinan, first) + lexibank liusinitic Jinan 172_swim + MCPDict 济南 "["Jinan"] = { "游泳", "浮水", "洑水", "洗澡" }; Jinan 172_swim iou⁵³ yŋ⁴⁵ 游 泳; MCPDict 济南 游 iou 陽平42, 泳 iuŋ 上聲55" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: 陽平42 = row's ˦˨ (熊 ɕiuŋ˦˨), 上聲55 = ˥˥; final iuŋ as MCPDict and row's 熊
+    zh_km: ["凫水", "fu˧˩ ʂuəe˥˧"],  // lexibank beidasinitic (汉语方言词汇) Kunming 645_swim "Kunming 645_swim fu³¹¹ʂue⁵³ 鳧 水 (also ɕi⁵³tsau⁵³ 洗澡)" https://github.com/lexibank/beidasinitic; IPA: 鳧 yangping 31 = row ˧˩ (熊 ɕioŋ˧˩); 水 is the row's own ʂuəe˥˧
+    zh_hf: ["划水", "xuɐʔ˦ ʂuɪ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Hefei) + lexibank beidasinitic Hefei 645_swim "["Hefei"] = { "洗澡", "划水" }; Hefei 645_swim xuɐʔ⁴ʂui²⁴ 劃 水" https://github.com/lexibank/beidasinitic; IPA: entering ⑦4 = row ʔ˦ (黑 xɐʔ˦); 水 is the row's ʂuɪ˨˦
+    zh_nj: ["游泳", "iəu˨˦ ioŋ˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Nanjing, first) + lexibank liusinitic Nanjing 172_swim + MCPDict 南京總合.tsv "["Nanjing"] = { "游泳", "游水" }; Nanjing 172_swim iəɯ¹³ ioŋ¹¹ 游 泳; MCPDict 南京 iəu ②游, ioŋ ③泳" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/游泳; IPA: 陽平13 = row ˨˦ (熊 ɕioŋ˨˦), 陰上212 = ˨˩˨
+    wuu_wz: ["泅河儿", "ɦiɤu˧˩ vu˧˩ ŋ̍˧˩"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Wenzhou) + lexibank liusinitic Wenzhou 172_swim + beidasinitic Wenzhou 645_swim + MCPDict 温州方言同音字表2.0 "["Wenzhou"] = { "泅水兒", "泅河兒" }; Wenzhou 172_swim jieu³⁴¹⁻²⁴ vu³⁴¹⁻⁴² ŋ̍⁰ 泅 河 儿; MCPDict 泅 ɦiɤu 阳平, 河 vu 阳平, 兒 ŋ 阳平" https://github.com/lexibank/liusinitic; IPA: 阳平 = row ˧˩; 河 vu˧˩ and 儿 ŋ̍˧˩ are the row's own readings
+    wuu_sz: ["游水", "ɦʏ˨˨˧ sʮ˥˩"],  // en.wiktionary Module:dialect synonyms/zh/游泳 (Suzhou, first) + lexibank beidasinitic Suzhou 645_swim + MCPDict 苏州 + en.wiktionary 油 (Suzhou /ɦʏ²²³/) "["Suzhou"] = { "游水", "游泳" }; Suzhou 645_swim iʏ²⁴₂₂sʮ⁴¹₄₄ 遊 水" https://github.com/lexibank/beidasinitic; IPA: 游 yangping = row ˨˨˧ with voiced onset ɦ as in row's 熊 ɦioŋ˨˨˧; 水 is the row's sʮ˥˩ [verifier: Word confirmed (Wiktionary Suzhou first 游水; beidasinitic iʏ²⁴sʮ⁴¹). The syllable is wrong: MCPDict Suzhou has 游/遊/油 ɦ+ʏ tone 2, Wiktionary 油 Suzhou is /ɦʏ²²³/, ]
+    rif: ["ⵄⵓⵎⵎ", "ʕʊmː"],  // en.wiktionary Tarifit ɛumm "ɛumm verb [ʕʊmː] — to swim; borrowed from Moroccan Arabic عام" https://en.wiktionary.org/wiki/ɛumm; IPA: Wiktionary phonetic [ʕʊmː] written phonemically as the row does; Tifinagh ⵄ for ɛ [verifier: Word confirmed ('to swim', from Moroccan Arabic عام). Wiktionary gives only the phonetic [ʕʊmː]. The rif row copies Wiktionary's phonetic vowels (ɑʁɾˤʊmˤ, kɪsʊ,]
+    bew: ["ngoyor", "ŋɔjɔr"],  // en.wiktionary Betawi ngoyor (kaikki.org dump) "ngoyor verb /ŋɔjɔr/ — to swim" https://en.wiktionary.org/wiki/ngoyor; IPA: Wiktionary IPA
   }
 };

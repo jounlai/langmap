@@ -712,6 +712,7 @@ WORDS.road = {
     acw: "tariq",
     ar_jo: "tariq",
     ar_tn: "tariq",
+    ace: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1411,5 +1412,6 @@ WORDS.road = {
     acw: ["طريق", "tˤariːɡ"],  // en.wiktionary 'طريق' (Hijazi Arabic) "Hijazi Arabic طريق /tˤa.riːɡ/ (ṭarīg): road; way, path, track" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary IPA, syllable dot dropped
     ar_jo: ["طريق", "tˤaˈriːʔ"],  // en.wiktionary 'طريق' (South Levantine Arabic, the variety this row already cites for Jordan) "South Levantine Arabic طريق ṭarīʔ [tˤɑˈriːʔ]: way, road, track, route" https://en.wiktionary.org/wiki/طريق; IPA: Wiktionary ajp-IPA; row uses a for ɑ and marks stress (ˈħaʒar)
     ar_tn: ["طريق", "tˤriːq"],  // Derja Ninja, search 'road' "road — طْريقْ triy9. The road to success is very long." https://derja.ninja/search?search=road&script=english; IPA: Vocalised طْريقْ / triy9 (9=q)
+    ace: ["ret", "rʌt"],  // en.wiktionary Acehnese ret (via kaikki.org) "ret noun 'road' /rʌt/ [rɛt]" https://en.wiktionary.org/wiki/ret; IPA: Wiktionary phonemic IPA
   }
 };

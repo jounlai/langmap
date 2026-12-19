@@ -600,6 +600,11 @@ WORDS.wing = {
     bar: "flugilaz",
     sn: "plain",
     wo: "plain",
+    zh_jn: "chi",
+    wuu_wz: "yi",
+    yue_dg: "yi",
+    shi: "plain",
+    tzm: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1170,5 +1175,10 @@ WORDS.wing = {
     bar: ["Fligl", "ˈfliːɡ̊l̩"],  // en.wiktionary Fligl (Bavarian), via kaikki.org "Fligl /ˈfliːɡ̊l̩/, /ˈfliɐ̯ɡ̊l̩/ — wing" https://en.wiktionary.org/wiki/Fligl; IPA: Wiktionary IPA (first variant)
     sn: ["bapiro", "bapiro"],  // Duramahwi (Shona dictionary table, sn.wikipedia): 'BAPIRO | wing | Papiro' "BAPIRO | wing | Papiro" https://sn.wikipedia.org/wiki/Duramahwi; IPA: row rule: plain b is implosive ɓ (ibwe /iˈɓwe) [verifier: Word confirmed (Duramahwi: BAPIRO 'wing'). IPA ɓ is not the row's rule: only ibwe /iˈɓwe uses it, while word-initial and medial b elsewhere are plain (baba /bab]
     wo: ["laaf", "laːf"],  // Freelang English-Wolof online dictionary "wing (2 results) wing laaf; wing ngelaw" https://www.freelang.net/online/wolof.php; IPA: row rule: double vowel = long (naan /naːn)
+    zh_jn: ["翅膀", "tʂʰʅ˨˩ pɑŋ˥˥"],  // en.wiktionary 翅膀 dialectal synonyms (Jinan) + MCPDict 濟南 (北大《漢語方音字彙》) "Jinan: 翅膀 ; 濟南: 翅 tʂʰʅ5 (去 21); 膀 pɑŋ3 (上 55)" https://en.wiktionary.org/wiki/翅膀; IPA: MCPDict tone 去=21, 上=55; row writes 上 as ˥˥ (水 ʂuei˥˥) and 去 as ˨˩ (树 ʂu˨˩); citation tones as in row's 水果
+    wuu_wz: ["翼", "ɦiai˨˩˧"],  // en.wiktionary 翅膀 dialectal synonyms (Wenzhou: 翼, 翼膀) + MCPDict 溫州 "Wenzhou: 翼 , 翼膀 ; 溫州: 翼 ɦiai8 (陽入 213)" https://en.wiktionary.org/wiki/翅膀; IPA: 陽入 213 = row ˨˩˧ (叶 ɦi˨˩˧, 石 zei˨˩˧)
+    yue_dg: ["翼", "jək˧"],  // en.wiktionary 翅膀 dialectal synonyms (Dongguan) + MCPDict 東莞 "Dongguan: 翼 ; 東莞: 翼 jək8 (陽入 3)" https://en.wiktionary.org/wiki/翅膀; IPA: 陽入 3 = row ˧ (食 ʃək˧)
+    shi: ["ⵉⴼⵔ", "ifr"],  // en.wiktionary Tashelhit ifr (via kaikki.org) "ifr noun 'leaf; wing' /ifr/, pl. ifrawn" https://en.wiktionary.org/wiki/ifr; IPA: Wiktionary IPA; Tifinagh by IRCAM mapping. Source lists both senses (leaf/wing homonym)
+    tzm: ["ⴰⴼⵔ", "afər"],  // en.wiktionary Central Atlas Tamazight ⴰⴼⵔ (via kaikki.org) "ⴰⴼⵔ noun 'wing' /afr/ [æfr̩]" https://en.wiktionary.org/wiki/ⴰⴼⵔ; IPA: Wiktionary /afr/ with the row's epenthetic schwa (leaf ⵉⴼⵔ ifər)
   }
 };

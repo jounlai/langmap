@@ -655,6 +655,10 @@ WORDS.neck = {
     zh_jh: "keng",
     th_isan: "ghoo",
     ko_kp: "mok",
+    dje: "plain",
+    zh_hf: "keng",
+    wuu_sz: "keng",
+    wuu_wz: "keng",
   },
   family2: {
     fax: "collum",
@@ -1289,5 +1293,9 @@ WORDS.neck = {
     zh_jh: ["颈子", "tɕiŋ˨˩˨ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/脖子 (Nanjing, first form) + MCPDict 南京新派字表.tsv "["Nanjing"] = { "頸子", "脖子" }; MCPDict 南京 上声212: tɕiŋ … 景颈警" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/脖子; IPA: 颈 上声 = row ˨˩˨ (水 suei˨˩˨); suffix 子 toneless tsɿ as the row's 金子/房子/孩子.
     th_isan: ["คอ", "kʰɔː˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "คอ แปลว่า ส่วนแห่งร่างกายที่ต่อลำตัวเข้ากับศรีษะ เรียก คอ … ภาษาอังกฤษ : neck; Typhoon: คอ kʰ ɔː ˧˥˨" https://esan108.com/dict/view/คอ; IPA: Typhoon dictionary IPA.
     ko_kp: ["모가지", "moɡadʑi"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-23_neckn mokaci ; SouthernPyongan-23_neckn mokaci" https://github.com/lexibank/robbeetsaltaic; IPA: Yale mokaci = 모가지; Hangul reading in the row's style (intervocalic voicing as 잠자리 tɕamdʑaɾi, 고양이 kojaŋi). The source gives 모가지, not 목.
+    dje: ["jinde", "dʒinde"],  // French Wiktionary 'jinde' (Zarma) "jinde nom 'Cou.'; 'La voix.'" https://fr.wiktionary.org/wiki/jinde; IPA: Row rule: j = dʒ (jirbi /dʒirbi/, danji /dandʒi/)
+    zh_hf: ["脑颈把子", "nɔ˨˦ tɕiən˨˦ pa˥˩ tə"],  // lexibank beidasinitic, Hefei, concept 'neck' "Hefei 389_neck 腦頸把子 nɔ²⁴tɕin²⁴pa⁵³tsə⁰" https://github.com/lexibank/beidasinitic; IPA: Beida 24 = row shang ˨˦, 53 = row qu ˥˩; rhyme -iən and suffix 子 = tə as the row writes them (心 ɕiən, 狮子 sɿ˨˩˨ tə)
+    wuu_sz: ["头颈", "døʏ˨˨˧ tɕin˥˩"],  // lexibank beidasinitic Suzhou + lexibank liusinitic Suzhou "beida Suzhou 389_neck 頭頸 dʏ²⁴₂₂tɕin⁴¹₄₄; liu Suzhou neck 頭頸 dʏ¹³⁻²² tɕin⁵²⁻³¹" https://github.com/lexibank/beidasinitic; IPA: 头 written as the row writes it (头 døʏ˨˨˧); 颈 tɕin, yinshang = row ˥˩ (狗 køʏ˥˩)
+    wuu_wz: ["头颈", "dɤu˧˩ tɕiaŋ˧˥"],  // lexibank liusinitic Wenzhou + lexibank beidasinitic Wenzhou "liu Wenzhou neck 頭頸 dɤu³⁴¹⁻⁴² tɕiaŋ; beida Wenzhou 389_neck 頭頸 diu³¹tɕiaŋ⁴⁵" https://github.com/lexibank/beidasinitic; IPA: 头 as the row writes it (dɤu˧˩); 颈 tɕiaŋ yinshang 45 = row ˧˥ (水 sɿ˧˥)
   }
 };

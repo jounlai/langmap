@@ -522,6 +522,11 @@ WORDS.grease = {
     zh_jh: "plain",
     th_isan: "plain",
     rn: "makuta",
+    zh_jn: "plain",
+    zh_km: "plain",
+    zh_hf: "plain",
+    wuu_wz: "plain",
+    wuu_sz: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1018,5 +1023,10 @@ WORDS.grease = {
     zh_jh: ["荤油", "xuəŋ˧˩ iəu˩˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Nanjing, first form) + MCPDict 南京新派字表.tsv; beidasinitic Yangzhou 208_porkfat 葷油 "["Nanjing"] = { "葷油", "大油<qq:Hui>" }; MCPDict 南京 (阴平31 阳平13): xuəŋ 昏婚荤 | iəu 尤犹由油; beida Yangzhou xuəŋ³¹iɤɯ³⁴ 葷 油" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/豬油; IPA: Nanjing (the row's point) readings: 荤 阴平 ˧˩, 油 阳平 ˩˧ (row 黄 xuaŋ˩˧).
     th_isan: ["ไข", "kʰaj˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ไข [ไข] แปลว่า -มันข้นในร่างกายคนและสัตว์เรียก ไขมัน; example ต้มเนื้อมันกะแซบยุ…แต่มีไขหลายโพด 'but too much fat'; Typhoon: ไข kʰ a j ˨˦" https://esan108.com/dict/view/ไข; IPA: Typhoon dictionary IPA. Note: ไข is also an Isan 'who' variant on the same page; the fat sense is the first gloss.
     rn: ["amavuta", "amavuta"],  // en.wiktionary Rwanda-Rundi amavúta (covers Kirundi); TLS Rundi 922_fatofanimals -nure (stem only, not used) "Rwanda-Rundi amavúta cl.6: oil, fat; butter /amavúta/" https://en.wiktionary.org/wiki/amavuta; IPA: Same entry as the rw row's amavuta cell; tones not written per row.
+    zh_jn: ["荤油", "xuẽ˨˩˧ iou˦˨"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Jinan) + lexibank beidasinitic Jinan 208_porkfat + MCPDict 济南 "["Jinan"] = { "大油", "葷油", "豬油", "豬大油" }; Jinan 208_porkfat xuẽ²¹³iou⁴² 葷 油; MCPDict 济南 葷 xuẽ 陰平213, 油 iou 陽平42" https://github.com/lexibank/beidasinitic; IPA: MCPDict readings mapped to row tones (陰平 ˨˩˧, 陽平 ˦˨); same lard precedent as zh_xa 荤油
+    zh_km: ["猪油", "tʂu˦˦ iəu˧˩"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Kunming) + lexibank beidasinitic Kunming 208_porkfat "["Kunming"] = { "豬油" }; Kunming 208_porkfat tʂu⁴⁴io³¹ 豬 油; 豬 Kunming /ʈ͡ʂu⁴⁴/" https://github.com/lexibank/beidasinitic; IPA: 油 iəu˧˩ is the row's own reading; 豬 yinping ˦˦
+    zh_hf: ["猪油", "tʂʉ˨˩˨ jiɤɯ˦˥"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Hefei, first) + lexibank beidasinitic Hefei 208_porkfat + MCPDict 合肥11.18.tsv "["Hefei"] = { "豬油", "葷油" }; Hefei 208_porkfat tʂu²¹²iɯ⁵⁵ 豬 油; MCPDict 合肥 #ʉ tʂ ①豬, #iɤɯ j ②油" https://github.com/osfans/MCPDict; IPA: ①212 = ˨˩˨ (书 ʂʉ˨˩˨), ② = row's ˦˥ (熊 ɕiəŋ˦˥); final ɤɯ as row's 头 tʰɤɯ
+    wuu_wz: ["猪油", "tsei˧˧ ɦiau˧˩"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Wenzhou) + lexibank beidasinitic Wenzhou 208_porkfat + MCPDict 温州方言同音字表2.0 "["Wenzhou"] = { "豬油" }; Wenzhou 208_porkfat tsei⁴⁴ɦiau³¹ 豬 油; MCPDict 豬 tsei 阴平, 油 ɦiau 阳平" https://github.com/lexibank/beidasinitic; IPA: 阴平 ˧˧ (灰 fai˧˧), 阳平 ˧˩
+    wuu_sz: ["猪油", "tsʮ˦˦ ɦʏ˨˨˧"],  // en.wiktionary Module:dialect synonyms/zh/豬油 (Suzhou, first) + lexibank beidasinitic Suzhou 208_porkfat + MCPDict 苏州 + en.wiktionary 油 (Suzhou /ɦʏ²²³/) "["Suzhou"] = { "豬油", "葷油" }; Suzhou 208_porkfat tsʮ⁴⁴iʏ²⁴₂₁ 豬 油; MCPDict 豬 ts ʮ 1" https://github.com/lexibank/beidasinitic; IPA: yinping ˦˦ (row 书 sʮ˦˦), yangping ˨˨˧ with ɦ onset as row [verifier: Word confirmed (Wiktionary Suzhou first 豬油; beidasinitic tsʮ⁴⁴iʏ²⁴). 油 is ɦʏ in MCPDict and Wiktionary (/ɦʏ²²³/), and the row writes 右 ɦʏ, so ɦiʏ is corrected]
   }
 };

@@ -585,6 +585,11 @@ WORDS.river = {
     yo: "plain",
     ff: "plain",
     syl: "plain",
+    shi: "plain",
+    tzm: "plain",
+    zza: "plain",
+    mzn: "plain",
+    ak: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1139,5 +1144,10 @@ WORDS.river = {
     yo: ["odò", "odò"],  // en.wiktionary 'odo' (Yoruba) + Appendix:Niger-Congo Swadesh lists (odò) "Yoruba odò: Pronunciation {{yo-IPA|odò}} ... Noun: river; IPA /ō.dò/" https://en.wiktionary.org/wiki/odo; IPA: Wiktionary IPA /ō.dò/; row leaves mid tone unmarked (omi /omi/)
     ff: ["maayo", "maːjo"],  // en.wiktionary 'maayo' (Fula), via kaikki.org Fula extract "Fula maayo, noun: river (Pulaar, Pular); maayo ngo, pl. maaje ɗe; Niger Fulfulde maayooji" https://en.wiktionary.org/wiki/maayo; IPA: Fula doubled vowel = long, y = j, as row (ndiyam /ndijam/, ñaamde /ɲaːmde/)
     syl: ["গাং", "ɡaŋ"],  // en.wiktionary Sylheti ꠉꠣꠋ, via kaikki.org Sylheti extract "Sylheti ꠉꠣꠋ, noun: river; IPA /ɡaŋ/, /ɡaŋɡ/" https://en.wiktionary.org/wiki/ꠉꠣꠋ; IPA: Wiktionary IPA (first form); ꠉꠣꠋ = Bengali-script গাং letter for letter
+    shi: ["ⴰⵙⵉⴼ", "asif"],  // English Wiktionary, Tashelhit 'asif'; French Wiktionary (Chleuh) 'ⴰⵙⵉⴼ' "asif (m., pl. isaffn): river, wadi / fr: ⴰⵙⵉⴼ — Rivière." https://en.wiktionary.org/wiki/asif; IPA: Wiktionary shi-IPA /asif/
+    tzm: ["ⴰⵙⵉⴼ", "asif"],  // English Wiktionary, Central Atlas Tamazight 'ⴰⵙⵉⴼ' "ⴰⵙⵉⴼ (m.): river" https://en.wiktionary.org/wiki/ⴰⵙⵉⴼ; IPA: Wiktionary tzm-IPA /asif/
+    zza: ["çem", "tʃɛm"],  // English Wiktionary, Zazaki 'çem' "çem: river — [ˈtsɛm] (Northern Zazaki), [ˈtʃɛm] (Southern Zazaki)" https://en.wiktionary.org/wiki/çem; IPA: Wiktionary IPA, Southern variant matching row's ç = tʃ (çım /tʃɨm)
+    mzn: ["روخنه", "roːxənɐ"],  // English Wiktionary, Mazanderani 'روخنه' "روخنه: river — IPA /roːxənɐ/ (Amol, Nur, Nowshahr)" https://en.wiktionary.org/wiki/روخنه; IPA: Wiktionary IPA
+    ak: ["asubɔntene", "asubɔntene"],  // English Wiktionary, Akan 'asubɔntene' (Twi; ref. LearnAkan) "asubɔntene (Twi): river" https://en.wiktionary.org/wiki/asubɔntene; IPA: row orthography rule: Akan letters read one-to-one, as in the row's ɔboɔ /ɔboɔ, asase /asase
   }
 };

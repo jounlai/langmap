@@ -601,6 +601,8 @@ WORDS.fly = {
     sn: "plain",
     ts: "plain",
     gan: "fei",
+    shi: "plain",
+    dje: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1170,5 +1172,7 @@ WORDS.fly = {
     sn: ["kubhururuka", "kubʱururuka"],  // Shona Language Course: Book II (UW-Madison Digital Collections), p. 102 "Shiri dzinobhururuka, néndegewo dzinobhururuka. Birds fly, and aeroplanes also fly." https://asset.library.wisc.edu/1711.dl/GR2MXVY7LJLLP8R/E/file-fd846.pdf; IPA: row rule: ku- infinitive (kudya, kuona); bh = bʱ (bhiza /bʱiza)
     ts: ["ku haha", "ku haha"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022), ICU Working Papers in Linguistics 13 "TSOV-0988 haha Verb L 2 to fly" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: verbs as 'ku X' (ku dya /ku dʲa), plain orthography
     gan: ["飞", "fɨi˦˨"],  // zh.wiktionary 飛 (贛語 南昌話 pronunciation) "贛語 南昌話 維基詞典: fi1 ; 國際音標: /fɨi⁴²/" https://zh.wiktionary.org/wiki/飛; IPA: source IPA, same as the row's own reading of 飞 in airplane (fɨi˦˨)
+    shi: ["ⴰⵢⵍⵍ", "ajlː"],  // English Wiktionary 'ayll' (Tashelhit) + French Wiktionary 'ⴰⵢⵍⵍ' (Chleuh), via kaikki.org extracts "en: ayll verb 'to fly, to take flight' /ajlː/, from Proto-Berber *ayləl; fr: ⴰⵢⵍⵍ verbe 'Voler (oiseau).'" https://en.wiktionary.org/wiki/ayll; IPA: Wiktionary pronunciation /ajlː/; Tifinagh spelling from fr.wiktionary headword ⴰⵢⵍⵍ
+    dje: ["deesi", "deːsi"],  // French Wiktionary 'deesi' (Zarma) "deesi verbe 'Voler (envoler).' (separate noun homonyms 'Silure', 'Hache')" https://fr.wiktionary.org/wiki/deesi; IPA: Row rule: doubled vowel = long (beeri /beːri/, taasi /taːsi/)
   }
 };

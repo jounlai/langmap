@@ -576,6 +576,9 @@ WORDS.back = {
     hsn: "bei",
     mag: "prsth",
     mai: "prsth",
+    shi: "plain",
+    rif: "plain",
+    wuu_sz: "bei",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1122,5 +1125,8 @@ WORDS.back = {
     hsn: ["背", "pei˦˥"],  // lexibank liusinitic Changsha 2_back "Changsha,2_back,pei⁵⁵,背" https://github.com/lexibank/liusinitic; IPA: 阴去 55, written ˦˥ in the row (四 sɿ˦˥)
     mag: ["पीठ", "piːʈʰ"],  // IE-CoR Magahi BACK "Magahi | back | pīṭh | पीठ" https://iecor.clld.org/; IPA: Regular Devanagari reading, final schwa deleted as row हाथ haːtʰ
     mai: ["पीठ", "piːʈʰ"],  // IE-CoR Maithili BACK "Maithili | back | pīṭh | पीठ (‘upper back’)" https://iecor.clld.org/; IPA: Regular Devanagari reading as row (हाथ ɦaːtʰ)
+    shi: ["ⵜⴰⴷⴰⵡⵜ", "tadawt"],  // English Wiktionary, Tashelhit 'tadawt' "tadawt (f., pl. tadawin): 1. back; 2. lower back. Syn. akrum" https://en.wiktionary.org/wiki/tadawt; IPA: Wiktionary shi-IPA (phonemic /tadawt/); Tifinagh by the row's Latin to Tifinagh letter mapping (same form as the tzm row's back ⵜⴰⴷⴰⵡⵜ /tadawt)
+    rif: ["ⴰⵄⵔⵓⵔ", "aʕɾɔa"],  // English Wiktionary, Tarifit 'aɛrur' "aɛrur (m., pl. iɛurar): (anatomy) back; backside of an object" https://en.wiktionary.org/wiki/aɛrur; IPA: Wiktionary rif-pr [aʕ.ɾɔa] (r-vocalisation style as the row's tail /ɛbɐħɾɔa); Tifinagh by row letter mapping
+    wuu_sz: ["背", "pᴇ˥˩˧"],  // Lexibank liusinitic (Liu 2007), Suzhou, concept 2_back "Suzhou 2_back: pᴇ⁴¹² 背" https://github.com/lexibank/liusinitic; IPA: source IPA; tone written with the row's yinqu contour ˥˩˧ (row 屁 pʰi˥˩˧, 四 sɿ˥˩˧)
   }
 };

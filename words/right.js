@@ -971,6 +971,7 @@ WORDS.right = {
     crk: "plain",
     pal: "dexter",
     tn: "plain",
+    nan_hai: "gya",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1892,5 +1893,6 @@ WORDS.right = {
     crk: ["ᑭᐦᒋᓂᐢᑫᕽ", "kihtʃiniskeːhk"],  // itwêwina Plains Cree Dictionary: kihciniskêhk IPC 'right, the right side; at the right, on the right hand, to the right' (Wolvengrey, Cree: Words 2001); 'on the right hand side' (AECD 2002) "kihciniskihk … in a right hand … The right hand side. MD Maskwacîs Dictionary" https://itwewina.altlab.app/search?q=kihciniskihk; IPA: SRO c=tʃ, regular rule; locative -ihk as in cr left ᓇᒪᐦᒌᕽ /namahtʃiːhk [verifier: kihciniskihk is only an automatically inflected locative of kihcinisk 'right hand' ('in a right hand', marked experimental). The same page has the dictionary pa]
     pal: ["𐭣𐭱𐭭", "daʃn"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "dašn [dšn | = M] right hand. (English index: hand dast ...; right ~ dašn; right-hand dašnag)" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription dašn; š→ʃ as in row ʃaːh; parallel to row left 𐭧𐭥𐭩 hoːj ('left(-hand) hōy(ag)')
     tn: ["moja", "modʒa"],  // Setswana.co.za online dictionary "Meaning of: RIGHT Moja mo-ja Right side; MOJA noun Right side" https://setswana.co.za/dictionary/index.php; IPA: row rule: j = dʒ (go ja /χo dʒa)
+    nan_hai: ["右排", "ziu˧˧ ɓai˧˩"],  // en.wiktionary 右邊 dialectal synonyms (Haikou: 右排, 精排, 右邊手 …) + MCPDict 海口 "Haikou: 右排 , 精排 , 右邊手 ; 海口: 右 ziu6 (陽上 33); 排 ɓai2 (陽平 31)" https://en.wiktionary.org/wiki/右邊; IPA: 33 = row ˧˧ (石 tsio˧˧); 31 = row ˧˩; row writes implosive ɓ (ɓue˨˧)
   },
 };

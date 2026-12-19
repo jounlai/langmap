@@ -854,6 +854,7 @@ WORDS.lion = {
     nxq: "shi",
     com: "plain",
     zh_cq: "shi",
+    zh_km: "shi",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1656,5 +1657,6 @@ WORDS.lion = {
     nxq: ["sheeq", "ʂʅ˨˩"],  // Naxi–Chinese–English Dictionary (SIL, Webonary) "sheeq 2 ʂʅ²¹ COM 名 n pul 1 1 狮子 lion" https://www.webonary.work/naxi/?s=lion&search=Search; IPA: dictionary IPA ʂʅ²¹, tone 21 written ˨˩ like the row (jjiq dʑi˨˩)
     com: ["pʉhʉ kukweya", "pɨhɨ kukʷeja"],  // Comanche Dictionary (Comanche Nation / SIL, Webonary) "pʉhʉ kukweya / pʉhʉkukweʔya lion" https://www.webonary.work/comanche/?s=lion&search=Search; IPA: row rule: ʉ=ɨ, kw=kʷ, y=j (cf. kwahi /kʷahi, noyo /nojo)
     zh_cq: ["狮子", "sɿ˥ tsɿ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/獅子 (Chongqing) + MCPDict 重庆方言字表.tsv "["Chongqing"] = { "獅子" }; MCPDict 重庆: 獅 sɿ1; 子 ʦɿ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/獅子; IPA: Tone 1 = row ˥, tone 3 = row ˦˨, full tone on 子 as the row's 金子/猴子.
+    zh_km: ["狮子", "sɿ˦˦ tsɿ˥˧"],  // lexibank beidasinitic Kunming 64_lion "Kunming 64_lion sɿ⁴⁴tsɿ⁵³ 獅 子" https://github.com/lexibank/beidasinitic; IPA: yinping ˦˦ (书 ʂu˦˦); 子 tsɿ˥˧ is the row's own reading
   },
 };

@@ -888,6 +888,7 @@ WORDS.tear = {
     iu: "plain",
     myp: "plain",
     otk: "yas",
+    shi: "plain",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1735,5 +1736,6 @@ WORDS.tear = {
     iu: ["ᖁᕝᕕᒃ", "quvːik"],  // fr.wiktionary 'larme' translations "* {{T|iu}} : {{trad-|iu|ᖁᕝᕕᒃ|R=[[quvvik]]}}" https://fr.wiktionary.org/wiki/larme; IPA: Romanisation quvvik given; geminate as ː like row (ᐊᓈᓇ /anaːna length style)
     myp: ["kosihóixi", "kosihóiʔi"],  // fr.wiktionary 'larme' translations "* {{T|myp}} : {{trad|myp|kosihóixi}}" https://fr.wiktionary.org/wiki/larme; IPA: Row convention x = ʔ (baíxi /baíʔi), acute kept; kosi = eye in row
     otk: ["𐰖𐱁", "jaʃ"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), entry yaş, archive.org full text "Türkü viii yaş 'tears' I N 11 — yaş 'year of one's life' is common ...; under köŋül: '(if tears come to your eyes and) ... köŋülte sığıt kelser' I N 11" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Runic y-š, 𐰖𐱁 (Wiktionary Old Turkic 𐰖𐱁 'age', same spelling); IPA in the row style (baʃ 𐱈). Polysemy: same word as 'age/year of life' in the Orkhon inscriptions (Kül Tegin N11 = tears).
+    shi: ["ⴰⵎⵟⵟⴰ", "amtˤːa"],  // French Wiktionary (Chleuh) 'ⴰⵎⵟⵟⴰ / amṭṭa' "ⴰⵎⵟⵟⴰ (amṭṭa) — Larme." https://fr.wiktionary.org/wiki/ⴰⵎⵟⵟⴰ; IPA: row Latin/Tifinagh rule (ṭ = tˤ, doubled = ː), identical to the zgh row's ⴰⵎⵟⵟⴰ /amtˤːa
   },
 };

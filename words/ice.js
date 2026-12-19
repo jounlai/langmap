@@ -533,6 +533,8 @@ WORDS.ice = {
     zh_kf: "bing",
     ar_ma: "plain",
     ar_tn: "plain",
+    shi: "plain",
+    tzm: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1034,5 +1036,7 @@ WORDS.ice = {
     zh_kf: ["冰", "piəŋ˨˦"],  // MCPDict 開封 "MCPDict 開封: 冰 piəŋ˨˦" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
     ar_ma: ["تلج", "təlʒ"],  // Harrell, A Dictionary of Moroccan Arabic (both parts) "ice - telž. / telž 1. ice 2. snow" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell telž. Same form as the row's snow تلج /təlʒ/; the source gives ice as sense 1, so this is real polysemy and needs a homonym lock
     ar_tn: ["ثلج", "θəlʒ"],  // Derja Ninja, search 'ice' (usage example) and Arabic search ثلج "He put ice on the wound. حط الثلج عالجرح ; ثلج thilj (snow)" https://derja.ninja/search?search=ice&script=english; IPA: Same form and IPA as the row's snow ثلج /θəlʒ/. The source uses it for ice in its example; this needs a homonym lock
+    shi: ["ⴰⵖⵔⵉⵙ", "aɣris"],  // en.wiktionary (Tashelhit) aɣris "aɣris /aɣris/: ice, frost; icy snow, black ice. Inherited from Medieval Tashelhit اغرِسْ (aɣris, 'ice')" https://en.wiktionary.org/wiki/aɣris; IPA: Wiktionary IPA
+    tzm: ["ⴰⴳⵔⵉⵙ", "aɡris"],  // en.wiktionary (Central Atlas Tamazight) ⴰⴳⵔⵉⵙ "ⴰⴳⵔⵉⵙ (agris) /aɡris/ [æ̝ʝri̞s] (Ayt-Ndhir): ice" https://en.wiktionary.org/wiki/ⴰⴳⵔⵉⵙ; IPA: Wiktionary phonemic IPA
   }
 };

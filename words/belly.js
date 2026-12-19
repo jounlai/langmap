@@ -651,6 +651,10 @@ WORDS.belly = {
     bal: "plain",
     ar_tn: "batn",
     zh_wh: "du",
+    shi: "plain",
+    tzm: "plain",
+    rif: "plain",
+    hmn: "plain",
   },
   family2: {
     es: "plain",
@@ -1289,5 +1293,9 @@ WORDS.belly = {
     bal: ["لاپ", "laːp"],  // en.wiktionary لاپ (Baluchi); belly translations 'Baluchi: لاپ tr=láp' "لاپ láp — belly; abdomen; tummy; stomach" https://en.wiktionary.org/wiki/لاپ; IPA: romanization láp (á = long a)
     ar_tn: ["بطن", "batˤn"],  // Derja Ninja, search 'belly' "belly, gut — بَطْنْ batn. He pulled it from nowhere: from a fish's belly." https://derja.ninja/search?search=belly&script=english; IPA: Vocalised بَطْنْ (ط = tˤ)
     zh_wh: ["肚子", "tou˧˥ tsɿ"],  // en.wiktionary 肚子 dialectal synonyms (Wuhan) + MCPDict 武汉.tsv "Wuhan: 肚子 ; 武汉: 肚 t ou 42 上 / 肚 t ou 35 去; 子 ts ɿ 42" https://en.wiktionary.org/wiki/肚子; IPA: Belly 肚 (徒古切, voiced 上聲) is the 去 reading 35; the 上 42 reading is 'tripe'. Neutral 子 is unmarked, as in the row's 镜子 tɕin˧˥ tsɿ
+    shi: ["ⴰⴷⵉⵙ", "adis"],  // English Wiktionary, Tashelhit 'adis'; French Wiktionary (Chleuh) 'ⴰⴷⵉⵙ / adis' "adis (m., pl. idasiwn): belly; stomach / fr: ⴰⴷⵉⵙ — Ventre." https://en.wiktionary.org/wiki/adis; IPA: Wiktionary shi-IPA /adis/; Tifinagh spelling attested on fr.wiktionary
+    tzm: ["ⴰⵄⴷⴷⵉⵙ", "aʕdːis"],  // English Wiktionary, Central Atlas Tamazight 'ⴰⵄⴷⴷⵉⵙ' (Penchoen 1973:102) "ⴰⴷⵉⵙ (m.): stomach, belly. Syn. ⴰⵄⴷⴷⵉⵙ" https://en.wiktionary.org/wiki/ⴰⴷⵉⵙ; IPA: Wiktionary tzm-IPA /adis/ [verifier: The usage note on the ⴰⴷⵉⵙ page says it is 'less frequent than ⴰⵄⴷⴷⵉⵙ'. The ⴰⵄⴷⴷⵉⵙ page gives 'belly, abdomen', notes it is 'more frequent than ⴰⴷⵉⵙ', and has /]
+    rif: ["ⴰⵄⴻⴷⴷⵉⵙ", "aʕɐdːɪs"],  // English Wiktionary, Tarifit 'aɛeddis' "aɛeddis (m., pl. iɛeddisen): belly; abdomen; (by extension) stomach" https://en.wiktionary.org/wiki/aɛeddis; IPA: Wiktionary rif-pr [a.ʕɐd.dɪs], geminate as ː; e written ⴻ as in row (ⴰⴱⴻⵃⵔⵓⵔ)
+    hmn: ["plab", "pla˥"],  // English Wiktionary, White Hmong 'plab' "plab (classifier lub): stomach; abdomen; gut, belly — /pˡa˥/" https://en.wiktionary.org/wiki/plab; IPA: Wiktionary IPA /pˡa˥/, written pl as in the row's plaub /plau˥
   }
 };

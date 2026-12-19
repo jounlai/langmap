@@ -547,6 +547,11 @@ WORDS.rope = {
     st: "plain",
     ar_tn: "chorda",
     ln: "plain",
+    tzm: "plain",
+    rif: "plain",
+    gn: "plain",
+    zza: "plain",
+    mzn: "plain",
   },
   family2: {
     tl: "calis",
@@ -1066,5 +1071,10 @@ WORDS.rope = {
     st: ["mohala", "mohala"],  // English Wiktionary, Sotho entry 'mohala' (kaikki Sotho dump) "mohala class 3/4 (plural mehala) — rope" https://en.wiktionary.org/wiki/mohala; IPA: Regular Sesotho orthography (h = /h/), as row's mohodi /mohodi/
     ar_tn: ["كوردة", "kuːrdə"],  // English Wiktionary, Tunisian Arabic entry كوردة (kaikki Tunisian dump) "كوردة (kūrdə) f (plural كوردات kūrdēt) [ˈkuːr.də] — rope. Borrowed from French corde." https://en.wiktionary.org/wiki/%D9%83%D9%88%D8%B1%D8%AF%D8%A9; IPA: Wiktionary IPA [ˈkuːr.də], dots/stress dropped as in row's ياكل /jeːkəl/
     ln: ["nsinga", "nsiŋɡa"],  // fr.wiktionary nsinga (kaikki frwiktionary Lingala); Freelang Lingala "nsinga: corde, fil, câble \ˈⁿsi˩.ⁿɡa˩\ | Freelang: rope nsi nga" https://fr.wiktionary.org/wiki/nsinga; IPA: source IPA: both syllables low (no accent in row spelling); ng = ŋɡ as in row (molinga /moliŋɡa)
+    tzm: ["ⴰⵙⵇⵇⵏ", "asqːn"],  // English Wiktionary, Central Atlas Tamazight 'ⴰⵙⵇⵇⵏ' "ⴰⵙⵇⵇⵏ (m.): rope. Syn. ⵉⵣⵉⴽⵔ, ⴰⴳⴰⵜⵓ" https://en.wiktionary.org/wiki/ⴰⵙⵇⵇⵏ; IPA: Wiktionary tzm-IPA /asqqn/ [æsəqːn̪̩]; geminate as ː per row style (/iɡnːa/)
+    rif: ["ⴰⵙⵖⵓⵏ", "ɛsʁʊn"],  // English Wiktionary, Tarifit 'asɣun' "asɣun (m., pl. iseɣwan): rope. Syn. tamrirt" https://en.wiktionary.org/wiki/asɣun; IPA: Wiktionary rif-pr [ɛs.ʁʊn]
+    gn: ["sã", "sã"],  // English Wiktionary, Paraguayan Guarani 'sã' "sã: 1. rope 2. string — IPA /sã/ [ˈsã]" https://en.wiktionary.org/wiki/sã; IPA: Wiktionary IPA
+    zza: ["wesar", "wɛsaɾ"],  // English Wiktionary, Zazaki 'wesar' "wesar: 1. spring (season) 2. rope" https://en.wiktionary.org/wiki/wesar; IPA: row orthography rule: e = ɛ (hewr /hɛwɾ), r = ɾ
+    mzn: ["رسن", "ræsən"],  // English Wiktionary, Mazanderani 'رسن' "رسن: rope — IPA /ræsən/" https://en.wiktionary.org/wiki/رسن; IPA: Wiktionary IPA
   }
 };

@@ -987,6 +987,8 @@ WORDS.left = {
     yue_ts: "zuo",
     th_n: "loan",
     th_s: "loan",
+    wuu_sz: "zuo",
+    wuu_wz: "plain",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1929,5 +1931,7 @@ WORDS.left = {
     yue_ts: ["左边", "tuɔ˥˥ pen˧˧"],  // en.wiktionary Module:dialect synonyms/zh/左邊 (Taishan) + 左, 邊 zh-pron (Taishanese, Taicheng) "["Taishan"] = { "左便", "左邊" }; 左 (Taicheng) /tᵘɔ⁵⁵/; 邊 (Taicheng) /pen³³/" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/左邊; IPA: Wiktionary Taicheng IPA; ᵘɔ written uɔ as in the row (火 fuɔ˥˥); simplified 边 because the row writes simplified characters
     th_n: ["ซ้าย", "saːj˦˥"],  // IDS (lexibank/ids, Peiros) Khamuang (Chiang Mai variety) "404 left (side) | sa:i.6" https://github.com/lexibank/ids; IPA: IDS tone 6 = row high ˦˥ (low-class mai tho, as ฮุ้ง huŋ˦˥)
     th_s: ["ซ้าย", "saːj˧˥"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 left (side) | sa:j.7" https://github.com/lexibank/ids; IPA: IDS tone 7 = row ˧˥ (low-class mai tho, as row ร้อย rɔːj˧˥)
+    wuu_sz: ["左手", "tsəu˥˩˧ søʏ˥˩"],  // lexibank beidasinitic, Suzhou, concept 'left hand, left side' "Suzhou 392_lefthandleftside 左手 tsəu⁵¹³₄₄sʏ⁴¹₂₁ (also 濟手 tsi⁵¹³ sʏ⁴¹)" https://github.com/lexibank/beidasinitic; IPA: Citation tones: 左 yinqu 513 = row ˥˩˧ (屁 pʰi˥˩˧); 手 as the row writes it (手 søʏ˥˩)
+    wuu_wz: ["侧手", "tsei˧˩˧ ɕɤu˧˥"],  // lexibank beidasinitic, Wenzhou, concept 'left hand, left side' "Wenzhou 392_lefthandleftside 側手 tsei²³ɕiu⁴⁵" https://github.com/lexibank/beidasinitic; IPA: Ru 23 = row ˧˩˧; 手 as the row writes it (ɕɤu˧˥)
   },
 };

@@ -467,6 +467,7 @@ WORDS.round = {
     so: "plain",
     tn: "plain",
     mnp: "plain",
+    zza: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -893,5 +894,6 @@ WORDS.round = {
     so: ["wareegsan", "wareːɡsan"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""wareegsan (wareegsanaa) adj-der round, circular"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: ee = eː; row cites adjectives bare (weyn)
     tn: ["sedikadiki", "sedikadiki"],  // Brown, Setswana–English–Setswana Dictionary, 4th ed. ""round adj. __, as a circle, sedikadiki"" https://archive.org/details/setswana-en; IPA: Regular Setswana orthography as in row
     mnp: ["滚囵", "kɔŋ˨˩ lɔŋ˨˩"],  // Wiktionary Module:dialect synonyms/zh/圓 (Jian'ou: 滾圇); readings Module:zh/data/dial-pron (Jian'ou) and MCPDict 建甌事 (《建瓯话音档》) "dial-syn 'round; circular' ["Jian'ou"] = { "滾圇" }; dial-pron Jian'ou 滾 kɔŋ21; MCPDict 建甌 圇 lɔŋ (上 21)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/圓; IPA: Jian'ou 上 tone 21 written ˨˩ as in row (水 sy˨˩)
+    zza: ["qılorek", "qɨloɾɛk"],  // English Wiktionary, Zazaki 'qılorek' "qılorek (adj.): round (circular or cylindrical)" https://en.wiktionary.org/wiki/qılorek; IPA: row orthography rule: ı = ɨ, e = ɛ, r = ɾ (cf. qırm /qɨɾm, teyarek /tɛjaˈɾɛk)
   }
 };

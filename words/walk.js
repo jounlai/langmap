@@ -548,6 +548,10 @@ WORDS.walk = {
     yue_zs: "xing",
     tn: "plain",
     ar_tn: "masha",
+    shi: "plain",
+    rif: "plain",
+    nds: "plain",
+    ace: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1066,5 +1070,9 @@ WORDS.walk = {
     yue_zs: ["行", "haŋ˥˩"],  // MCPDict 中山 "MCPDict 中山: 行 haŋ˥˩ — 註釋: 行路" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading for the 'walk' sense (行路), tone mapped via 聲調 table
     tn: ["go tsamaya", "χo tsamaja"],  // en.wiktionary tsamaya (Tswana) "==Tswana== Verb # to walk" https://en.wiktionary.org/wiki/tsamaya; IPA: Row's infinitive go + stem; y = j as in the row's go bolaya /χo bʊlaja
     ar_tn: ["يمشي", "jemʃi"],  // en.wiktionary مشى (Tunisian Arabic), conjugation table, via kaikki.org "مشى [mʃe̞] — to go; to walk … non-past 3sg يِمشِي (yemši)" https://en.wiktionary.org/wiki/مشى; IPA: From the page's romanization yemši (y = j, š = ʃ), in the row's imperfective form (ياكل /jeːkəl, يجي /jʒi)
+    shi: ["ⵣⵣⵉⴳⵣ", "zːiɡz"],  // en.wiktionary (Tashelhit) zzigz "zzigz (verb): to walk, to go by foot. Inherited from Proto-Berber *r-g-z ('to walk')." https://en.wiktionary.org/wiki/zzigz; IPA: row rule: Latin transliteration with geminate → ː (ⵙⵍⵍⴰ slːa, ⵛⵛ ʃː)
+    rif: ["ⵓⵢⵓⵔ", "ʊjɔa"],  // en.wiktionary (Tarifit) uyur "uyur [ʊ.jɔa] (verb): to walk; to go; to leave. Inherited from Proto-Berber *əgur" https://en.wiktionary.org/wiki/uyur; IPA: Wiktionary phonetic IPA (final r vocalised, like row child aħɐnʒɛʌ)
+    nds: ["gahn", "ɡaːn"],  // en.wiktionary (Low German) gahn "gahn /ɡaːn/: to go; to walk; to walk (some distance); to go (usually) by foot" https://en.wiktionary.org/wiki/gahn; IPA: Wiktionary IPA (first of /ɡaːn/, /ɡɒːn/)
+    ace: ["jak", "ɟaʔ"],  // en.wiktionary (Acehnese) jak "jak /ɟaʔ/ (verb): to walk; to go" https://en.wiktionary.org/wiki/jak; IPA: Wiktionary IPA
   }
 };

@@ -710,6 +710,7 @@ WORDS.meat = {
     mag: "mems",
     ar_tn: "lahm",
     ar_gulf: "lahm",
+    rif: "plain",
   },
   family2: {
     tl: "caro",
@@ -1400,5 +1401,6 @@ WORDS.meat = {
     mag: ["मांस", "mãːs"],  // en.wiktionary Magahi 𑂧𑂰𑂁𑂮 (Devanagari मांस) "𑂧𑂰𑂁𑂮 (māns), Devanagari मांस: meat, flesh. From Sanskrit मांस (māṃsa)" https://en.wiktionary.org/wiki/𑂧𑂰𑂁𑂮; IPA: Wiktionary romanization māns; ā = aː as row (पानी /paːni/) [verifier: Entry confirmed (meat, flesh; Devanagari मांस), but the page gives no IPA and no manual romanization. The anusvara before s marks a nasal vowel, as in the row's]
     ar_tn: ["لحم", "lħam"],  // Derja Ninja, search 'meat' "meat — لْحَمْ l7am. Sheep meat is delicious. لْحَمْ العَلُّوشْ بْنِينْ" https://derja.ninja/search?search=meat&script=english; IPA: Vocalised لْحَمْ / l7am
     ar_gulf: ["لحم", "laħim"],  // Feghali, Gulf Arabic (2008), glossary and dialogue notes "laḥim (19) n. meat" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali laḥim with an epenthetic vowel; ḥ = ħ (the OCR drops the dot)
+    rif: ["ⴰⵢⵙⵓⵎ", "ɛjsʊm"],  // en.wiktionary Tarifit aysum "aysum noun [ɛj.sʊm] — meat; flesh; plural iyesman; from Proto-Berber *a-ksum" https://en.wiktionary.org/wiki/aysum; IPA: Wiktionary [ɛj.sʊm] written phonemically (row style aman, jemːa) [verifier: Word confirmed ('meat; flesh', from Proto-Berber *a-ksum). Wiktionary states only [ɛj.sʊm]. The drafter's 'ajsum' is not in any source; the row follows Wiktiona]
   }
 };

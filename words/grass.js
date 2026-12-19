@@ -649,6 +649,8 @@ WORDS.grass = {
     acw: "plain",
     tn: "plain",
     sn: "plain",
+    bo: "tsu",
+    dje: "plain",
   },
   family2: {
     pt: "plain",
@@ -1268,5 +1270,7 @@ WORDS.grass = {
     acw: ["حشيش", "ħaʃiːʃ"],  // en.wiktionary 'حشيش' (Hijazi Arabic) "Hijazi Arabic حشيش /ħa.ʃiːʃ/: grass; hashish" https://en.wiktionary.org/wiki/حشيش; IPA: Wiktionary IPA, syllable dot dropped as in the row (حجر /ħadʒar/)
     tn: ["bojang", "bodʒaŋ"],  // Setswana.co.za online dictionary "Meaning of: GRASS Bojang bo-jang Grass; BOJANG noun Grass" https://setswana.co.za/dictionary/index.php; IPA: row rule: j = dʒ (go ja /χo dʒa), final ng = ŋ (lokwalodikgang /...χaŋ)
     sn: ["uswa", "uswa"],  // Shona Language Course: Book II (UW-Madison Digital Collections), p. 89 and drill p. ~113 "Uswa (uswá, grass) ... Uhwu hinonzi uswá, ndizvo heré? This is called grass," https://asset.library.wisc.edu/1711.dl/GR2MXVY7LJLLP8R/E/file-fd846.pdf; IPA: row rule: plain orthography, tones not marked in row
+    bo: ["རྩྭ", "tsa˥"],  // English Wiktionary, Tibetan 'རྩྭ' "རྩྭ: grass; straw; herb — Lhasa /t͡sa˥˥/" https://en.wiktionary.org/wiki/རྩྭ; IPA: Wiktionary bo-IPA (Lhasa) /t͡sa˥˥/, written in the row's style (ཆུ /tɕʰu˥)
+    dje: ["subu", "subu"],  // French Wiktionary, Zarma 'subu' "subu — Herbe." https://fr.wiktionary.org/wiki/subu; IPA: row orthography rule (letters read one-to-one)
   }
 };

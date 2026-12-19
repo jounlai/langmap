@@ -714,6 +714,7 @@ WORDS.big = {
     bar: "grautaz",
     th_isan: "plain",
     rn: "plain",
+    tum: "kudu",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1402,5 +1403,6 @@ WORDS.big = {
     bar: ["groß", "ɡrous"],  // English Wiktionary, Bavarian entry 'groß' (kaikki Bavarian dump); alt. spelling grouß "groß (stem gross-, comparative gressa) /ˈɡ̊rɔu̯s/ (Northern), /ˈɡ̊rou̯s/ (Central), /ˈɡ̊roːs/ — big, large" https://en.wiktionary.org/wiki/gro%C3%9F; IPA: Central Bavarian IPA (row is Central: Wåssa, Feia), devoicing ring dropped as in row's kloa /ɡlɔɐ/
     th_isan: ["ใหญ่", "ɲaj˦"],  // th.wiktionary ใหญ่ (ภาษาอีสาน, citing พิณทอง/esan108) + Typhoon Isan phonetic dictionary "ภาษาอีสาน ใหญ่ # ใหญ่, โต, กว้างขวาง; Typhoon: ใหญ่ ɲ a j ˦" https://th.wiktionary.org/wiki/ใหญ่; IPA: Typhoon dictionary IPA (row's tone box: ห-led sonorant + mai ek = ˦).
     rn: ["nini", "nini"],  // TLS (lexibank tls) Rundi 761_largegreat "Rundi-761_largegreat -nini" https://github.com/lexibank/tls; IPA: Adjective stem -nini in the class-9 form, as the row writes good (nziza = class 9 of -iza); surface = IPA.
+    tum: ["kuru", "kuɾu"],  // en.wiktionary (Tumbuka) kuru / -kuru "kuru (adj): big. Inherited from Proto-Bantu *-kʊ́dʊ́" https://en.wiktionary.org/wiki/kuru; IPA: row rule: Tumbuka spelling, r → ɾ (kuruma kuɾuma)
   }
 };

@@ -563,6 +563,13 @@ WORDS.fruit = {
     ln: "plain",
     syl: "phala",
     ar_gulf: "fakiha",
+    cnp: "guo",
+    cpx: "guo",
+    wuu_sz: "guo",
+    wuu_wz: "guo",
+    shi: "fakiha",
+    nap: "fructus",
+    ban: "buaq",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -998,9 +1005,9 @@ WORDS.fruit = {
     za: ["mak", "maːk˧˥"],  // English Wiktionary Zhuang "mak" n. fruit; nut (Sawndip 𭽝 / 𰙁), /maːk˧˥/ (via kaikki Zhuang dump); fruit tables mak; ABVD Zhuang (Wuming) ma:k9.
     zh: ["水果", "ʂweɪ̯˨˩˦ kwo˨˩˦"],  // WOLD shui3guo3 'the fruit' [ʂwəi214 kwɔ214]; lexibank liusinitic Beijing 水果; en.wiktionary Module:dialect synonyms/zh/水果 (Beijing 水果 (first)); en.wiktionary 水果 zh-pron (Standard /ʂu̯eɪ̯²¹⁴ ku̯ɔ²¹⁴/, c
     zh_cd: ["水果", "suei˥˧ ko˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Chengdu 水果, 果果 — 水果 first); lexibank beidasinitic Chengdu 水果 suei53 ko53; lexibank liusinitic Chengdu 水果; en.wiktionary 水果 zh-pron (Chengdu /suei⁵³ ko⁵³/)
-    zh_hf: ["水果", "ʂui˨˦ kʊ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Hefei 水果); lexibank beidasinitic Hefei 水果 ʂui24 kʊ24
+    zh_hf: ["水果", "ʂuɪ˨˦ kʊ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Hefei 水果); lexibank beidasinitic Hefei 水果 ʂui24 kʊ24
     zh_jn: ["水果", "ʂuei˥˥ kuə˥˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Jinan 水果, 鮮果 — 水果 first); lexibank beidasinitic Jinan 水果 ʂuei55 kuə55; lexibank liusinitic Jinan 水果
-    zh_km: ["水果", "ʂue˥˧ kuo˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Kunming 水果); lexibank beidasinitic Kunming 水果 ʂue53 kuo53
+    zh_km: ["水果", "ʂuəe˥˧ kuo˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Kunming 水果); lexibank beidasinitic Kunming 水果 ʂue53 kuo53
     zh_sc: ["水果", "suei˥˧ ko˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Chengdu 水果, 果果 — 水果 first); lexibank beidasinitic Chengdu 水果 suei53 ko53; lexibank liusinitic Chengdu 水果; en.wiktionary 水果 zh-pron (Chengdu /suei⁵³ ko⁵³/)
     zh_tang: ["果", "kwa"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Classical 果); en.wiktionary 果 zh-pron (Middle Chinese, Pulleyblank /kwaX/; first gloss 'fruit')
     zh_tw: ["水果", "ʂweɪ̯˨˩˦ kwo˨˩˦"],  // WOLD shui3guo3 'the fruit' [ʂwəi214 kwɔ214]; lexibank liusinitic Beijing 水果; en.wiktionary Module:dialect synonyms/zh/水果 (Taiwan 水果); en.wiktionary 水果 zh-pron (Standard /ʂu̯eɪ̯²¹⁴ ku̯ɔ²¹⁴/, citation t
@@ -1093,5 +1100,12 @@ WORDS.fruit = {
     ln: ["mbuma", "mbuma"],  // en.wiktionary 'mbuma' (Lingala) + Appendix:Bantu Swadesh lists + fruit translations "Lingala mbuma, noun: grain; fruit (borrowed from Kongo mbuma); Swadesh: fruit | Lingala | mbuma" https://en.wiktionary.org/wiki/mbuma; IPA: Row writes Lingala IPA = spelling
     syl: ["ফল", "fɔl"],  // en.wiktionary Sylheti ꠚꠟ (Syloti Nagri) + fruit translations, via kaikki.org Sylheti extract "Sylheti ꠚꠟ, noun: fruit; IPA /fɔ́l/" https://en.wiktionary.org/wiki/ꠚꠟ; IPA: Wiktionary IPA; row writes no tone (পানি /pani/); Syloti Nagri ꠚꠟ = Bengali-script ফল letter for letter
     ar_gulf: ["فاكهة", "faːkha"],  // Feghali, Gulf Arabic (2008), glossary "faakhah (19) coll.n. fruits" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali faakhah (aa = aː; final -ah = ta marbuta, written -a)
+    cnp: ["生果", "ʃiɐŋ˥˧ ko˧˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 + MCPDict 南寧亭子 (Nanning Tingzi Pinghua) readings "["Nanning-P"] = { "生果", "水果", "果子" }; MCPDict 南寧亭子 生 ʃiɐŋ53, 果 ko33" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/水果; IPA: MCPDict Tingzi Pinghua readings (same system as row 水 ʃui˧˧, 火 hu˧˧); 53 → ˥˧, 33 → ˧˧
+    cpx: ["果子", "kɒ˦˥˧ tsi˦˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 + MCPDict 莆田 readings "["Putian"] = { "果子", "青果<qq:fresh>" }; MCPDict 莆田 果 kɒ453, 子 tsi453 [(白)果子]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/水果; IPA: MCPDict Putian readings; 子 reading annotated for 果子 itself; 453 → ˦˥˧ as row 水 tsui˦˥˧
+    wuu_sz: ["水果", "sʮ˥˩ kəu˥˩"],  // en.wiktionary Module:dialect synonyms/zh/水果 + MCPDict 蘇州 readings "["Suzhou"] = { "水果" }; MCPDict 蘇州 水 sʮ51, 果 kəuᵝ51" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/水果; IPA: MCPDict Suzhou readings; ᵝ dropped as in row 火 həu˥˩; 水 matches row water sʮ˥˩
+    wuu_wz: ["水果", "sɿ˧˥ ku˧˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 + MCPDict 溫州 readings "["Wenzhou"] = { "水果" }; MCPDict 溫州 水 sɿ35, 果 ku35" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/水果; IPA: MCPDict Wenzhou readings; 水 identical to row water sɿ˧˥
+    shi: ["ⵍⴼⴰⴽⵉⵜ", "lfakit"],  // en.wiktionary (Tashelhit) lfakit "lfakit /lfakit/: fruit (fresh or dry). From Moroccan Arabic فاكية" https://en.wiktionary.org/wiki/lfakit; IPA: Wiktionary IPA /lfakit/
+    nap: ["frùtto", "ˈfruttə"],  // en.wiktionary (Neapolitan) frùtto "frùtto (noun): fruit, in the broadest sense. From Latin fructus" https://en.wiktionary.org/wiki/frùtto; IPA: row rule: grave accent marks stress, final unstressed vowel → ə (tutto ˈtuttə, friddo ˈfriddə)
+    ban: ["woh / buah", "woh / buah"],  // en.wiktionary (Balinese) woh; buah "woh /woh/: fruit (ᬯᭀᬄ), from Old Javanese wwah. buah /buah/: fruit (ᬩᬸᬯᬄ), doublet of woh" https://en.wiktionary.org/wiki/woh; IPA: Wiktionary IPA for both
   }
 };

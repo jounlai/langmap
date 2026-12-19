@@ -595,6 +595,10 @@ WORDS.give = {
     ln: "plain",
     bar: "geb",
     mag: "deh",
+    wuu_wz: "plain",
+    pam: "plain",
+    ace: "plain",
+    aln: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1163,5 +1167,9 @@ WORDS.give = {
     ln: ["kopésa", "kopésa"],  // en.wiktionary pésa / pesa (Lingala) "pésa — to give" https://en.wiktionary.org/wiki/pésa; IPA: ko- infinitive as row; surface equals IPA as in row (kolía)
     bar: ["gebn", "ɡeːm"],  // en.wiktionary gebn (Bavarian) "gebn /ˈɡ̥eːm/ — to give, to hand, to pass" https://en.wiktionary.org/wiki/gebn; IPA: Wiktionary IPA; row writes plain ɡ (guad ɡuɐd)
     mag: ["देना", "deːnaː"],  // IE-CoR Magahi GIVE "Magahi | give | denā | देना" https://iecor.clld.org/; IPA: Row verbs in -ना; ए = eː
+    wuu_wz: ["匄", "ha˦˨"],  // en.wiktionary 給 dial-syn (Wenzhou: 匄) + MCPDict 溫州 (listed under the variant 丐: ha5 '給', 陰去 52) "Wenzhou: 匄 ; 溫州: 匄 ha5 [給] (陰去)" https://en.wiktionary.org/wiki/給; IPA: MCPDict reading glossed 給; 陰去 written ˦˨ as the row writes it (睏 kʰy˦˨) [verifier: The word and IPA are confirmed. MCPDict files this reading under 丐 (ha5, glossed 給), not 匄 as the draft's quote says, so only the source line changes. Tone writ]
+    pam: ["bye", "bje"],  // en.wiktionary Kapampangan bye (via kaikki.org) "bye verb 'to give' /ˈbje/ [ˈbjɛ]" https://en.wiktionary.org/wiki/bye; IPA: Wiktionary phonemic IPA with stress, as the row
+    ace: ["jok", "ɟɔʔ"],  // en.wiktionary Acehnese jok (via kaikki.org) "jok verb 'to give'" https://en.wiktionary.org/wiki/jok; IPA: Row's orthography rule: j=ɟ (jep ɟep), o=ɔ (dong dɔŋ, tanoh tanɔh), final k=ʔ (bak baʔ)
+    aln: ["ap", "aːp"],  // en.wiktionary Albanian ap (Gheg) (via kaikki.org) "ap verb (Gheg) 'to give' /aːp/" https://en.wiktionary.org/wiki/ap; IPA: Wiktionary IPA; Gheg-labelled lemma (Tosk jap)
   }
 };

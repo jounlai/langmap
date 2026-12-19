@@ -600,6 +600,9 @@ WORDS.feather = {
     zh_lz: "mao",
     zh_db: "mao",
     zh_jh: "mao",
+    shi: "plain",
+    rif: "rish",
+    gn: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1172,5 +1175,8 @@ WORDS.feather = {
     zh_lz: ["毛", "mɔ˥˧"],  // en.wiktionary Module:dialect synonyms/zh/毛 'hair; fur; feather' (Lanzhou) + MCPDict 蘭州.tsv (高葆泰《蘭州方言音系》) "["Lanzhou"] = { "毛" }; MCPDict 蘭州: m ɔ 陽平 毛 茅 錨 矛; @TON 陽平 53" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%AF%9B; IPA: MCPDict Lanzhou, 陽平 53 → ˥˧ as in the row (鱼 y˥˧); ɔ as in the row's 草 tsʰɔ
     zh_db: ["毛", "mau˨˦"],  // en.wiktionary Module:dialect synonyms/zh/毛 (Harbin) + MCPDict 哈尔滨.tsv "["Harbin"] = { "毛" }; MCPDict 哈尔滨: [au] m[1]猫[2]毛牦髦矛茅" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%AF%9B; IPA: MCPDict Harbin tone 2 (yangping) written ˨˦ as in the row's 云 yn˨˦, 熊 ɕyŋ˨˦; au as in the row's 鸟 niau
     zh_jh: ["毛", "maɔ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/毛 'hair; fur; feather' (Nanjing, Yangzhou) + MCPDict 南京總合.tsv "["Nanjing"] = { "毛" }; MCPDict 南京: [ɔo] m ①眊 ②毛貓錨矛茅" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%AF%9B; IPA: Tone ② written ˩˧; ɔ written aɔ as in the row's 猫 maɔ˧˩
+    shi: ["ⴰⴱⵣⵣⵉⵔ", "abzːir"],  // English Wiktionary, Tashelhit 'abzzir' "abzzir (m., pl. ibzzirn): 1. feather 2. remex" https://en.wiktionary.org/wiki/abzzir; IPA: Wiktionary shi-IPA /abzːir/; geminate written ː like the row's /azːar/
+    rif: ["ⴰⵔⵔⵉⵛ", "aɾːɪʃ"],  // English Wiktionary, Tarifit 'arric' "arric (collective noun, sing. arricet): feather; hair; fur" https://en.wiktionary.org/wiki/arric; IPA: Wiktionary rif-pr [aɾ.ɾɪʃ]
+    gn: ["tague", "taˈɰʷe"],  // English Wiktionary, Paraguayan Guarani 'tague' "tague: 1. fur, pelt 2. plumage — IPA /ta.ˈɰʷe/" https://en.wiktionary.org/wiki/tague; IPA: Wiktionary IPA; one word for fur and plumage (counts per word definition)
   }
 };

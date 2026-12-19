@@ -653,6 +653,9 @@ WORDS.root = {
     zh_lz: "gen",
     zh_wh: "gen",
     zh_cq: "gen",
+    zh_jn: "gen",
+    zh_nj: "gen",
+    wuu_wz: "gen",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1276,5 +1279,8 @@ WORDS.root = {
     zh_lz: ["根", "kə̃˧˩"],  // en.wiktionary 根 dialectal synonyms (Lanzhou) + MCPDict 蘭州.tsv "Lanzhou: 根 ; 蘭州: k ə̃ 陰平 根 跟 更 粳 羹 耕 庚" https://en.wiktionary.org/wiki/根; IPA: 陰平 = row ˧˩ (山, 灰). Final ə̃ as in the row's 地震 tʂə̃ and 东 tuə̃
     zh_wh: ["根", "kən˥˥"],  // en.wiktionary 根 dialectal synonyms (Wuhan) + MCPDict 武汉.tsv "Wuhan: 根 ; 武汉: 根 k ən 55 陰平" https://en.wiktionary.org/wiki/根; IPA: Source tone value 55, as in the row's 金 tɕin˥˥
     zh_cq: ["根", "kən˥"],  // en.wiktionary 根 dialectal synonyms (Chongqing) + MCPDict 重庆方言字表.tsv "Chongqing: 根 ; 重庆方言字表: 根 kən1" https://en.wiktionary.org/wiki/根; IPA: Tone 1 written ˥, as the row writes 金 tɕin˥ and 妈 ma˥
+    zh_jn: ["根", "kẽ˨˩˧"],  // lexibank liusinitic (Liu 2007), Jinan, concept 'root' "Jinan root 根 kẽ²¹⁴" https://github.com/lexibank/liusinitic; IPA: Liu reading kẽ, yinping 214 = row ˨˩˧ (row writes the same nasalised rhyme: 震 tʂẽ)
+    zh_nj: ["根", "kən˧˩"],  // lexibank liusinitic (Liu 2007), Nanjing, 40_root 根 kən³¹ "Nanjing root 根 kən³¹" https://github.com/lexibank/liusinitic; IPA: Yinping 31 = row ˧˩; the row already writes 根 as kəŋ˧˩ in 尽根牙 (wisdomtooth) [verifier: The word is confirmed. The source says kən, and the row also writes -ən (冷 lən), so the source rhyme is used instead of copying the 尽根牙 kəŋ spelling.]
+    wuu_wz: ["根", "ky˧˧"],  // lexibank liusinitic (Liu 2007), Wenzhou, concept 'root' "Wenzhou root 根 ky⁴⁴ (also 𩪘 dʑyɔ³⁴¹)" https://github.com/lexibank/liusinitic; IPA: Yinping 44 = row ˧˧; same syllable as row 肝 ky˧˧
   }
 };

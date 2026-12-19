@@ -322,6 +322,7 @@ WORDS.economy = {
     tn: "plain",
     ny: "plain",
     ln: "plain",
+    tum: "plain",
   },
   family2: {
     cs: "master",
@@ -596,6 +597,7 @@ WORDS.economy = {
         tn: "plain",
         ny: "plain",
         ln: "plain",
+        tum: "plain",
       },
       family2: {
         cs: "own",
@@ -867,6 +869,7 @@ WORDS.economy = {
         tn: "plain",
         ny: "plain",
         ln: "plain",
+        tum: "plain",
       },
       family2: {
         cs: "gospod",
@@ -1139,5 +1142,6 @@ WORDS.economy = {
     tn: ["moruo", "moruo"],  // Setswana.co.za online dictionary "Meaning of: ECONOMY Moruo mo-ru-o Economy; MORUO noun Economy" https://setswana.co.za/dictionary/index.php; IPA: row rule: plain orthography (laboraro /laboraro)
     ny: ["chuma", "tʃuma"],  // Chichewa-English / English-Chichewa Dictionary (Paas), online edition "economy: chuma; our economy is poor = chuma chathu sichikuyenda bwino" https://translate.chichewadictionary.org/; IPA: row rule: ch = tʃ (chabwino /tʃabwino)
     ln: ["mombɔ́ngɔ", "mombɔ́ŋɡɔ"],  // fr.wiktionary (kaikki frwiktionary Lingala) "mombɔ́ngɔ | noun | Économie. \mo˩.ˈᵐɔ˥.ᵑɡɔ˩\" https://fr.wiktionary.org/wiki/momb%C9%94%CC%81ng%C9%94; IPA: source tones (L H L) match the spelling; row writes IPA as the tone-marked spelling with ng = ŋɡ
+    tum: ["vyachuma", "vjatʃuma"],  // en.wiktionary Tumbuka vyachuma (via kaikki.org) "vyachuma noun 'economy'" https://en.wiktionary.org/wiki/vyachuma; IPA: Row's orthography rule: ch=tʃ (chona tʃona), y=j (ya ja), other letters = IPA
   }
 };

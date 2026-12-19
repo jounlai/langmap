@@ -451,6 +451,14 @@ WORDS.spit = {
     zh_yuan: "tu",
     hsn: "tu",
     ko_kp: "plain",
+    zh_jn: "tu",
+    zh_hf: "tu",
+    wuu_sz: "tu",
+    wuu_wz: "tu",
+    nan_hai: "pei",
+    shi: "plain",
+    hmn: "plain",
+    ks: "thukk",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -862,5 +870,13 @@ WORDS.spit = {
     zh_yuan: ["吐", "tʰu"],  // MCPDict 中原音韻擬音 (韻典網 / 小學堂) "中原音韻 吐 tʰu3/tʰu3/tʰwɨ3/tʰu3/tʰu3 (上); also 去 tʰu4"; IPA: Second column; segmentally the same in 上 and 去, with tone dropped as in the row
     hsn: ["吐", "tʰəu˦˩"],  // en.wiktionary Module:dialect synonyms/zh/吐 'to spit' (Changsha) + en.wiktionary 吐 Pronunciation 1 (x=tou3) + MCPDict 長沙 "["Changsha"] = { "吐" }; 吐 Pron. 1 (spit) Xiang tou3; MCPDict 長沙 tʰɵʊ 3 土吐" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/吐; IPA: 上声 41 = row ˦˩ (水 ɕyei˦˩); row writes this final əu (偷 tʰəu˧˧).
     ko_kp: ["뱉다", "pɛt̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-237_spitv payth- ; SouthernPyongan-237_spitv payth-" https://github.com/lexibank/robbeetsaltaic; IPA: Yale payth- = 뱉-, -다 citation form; IPA as the ko row's 뱉다 pɛt̚t͈a.
+    zh_jn: ["吐", "tʰu˥˥"],  // en.wiktionary Module:dialect synonyms/zh/吐 (meaning 'to spit') + MCPDict 濟南 character readings "["Jinan"] = { "吐" }; MCPDict 濟南 吐 tʰu55 (上) / tʰu21 (去)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/吐; IPA: MCPDict Jinan reading, rising/上声 reading (spit, not the 去声 vomit reading), tone 55 → ˥˥ as in row 水 ʂuei˥˥
+    zh_hf: ["吐", "tʰʉ˨˦"],  // en.wiktionary Module:dialect synonyms/zh/吐 + MCPDict 合肥 readings "["Hefei"] = { "吐" }; MCPDict 合肥 吐 tʰʉ24 (上) / tʰʉ51 (去)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/吐; IPA: MCPDict Hefei 上声 reading 24 → ˨˦, same tone as row 水 ʂuɪ˨˦
+    wuu_sz: ["吐", "tʰəu˥˩"],  // en.wiktionary Module:dialect synonyms/zh/吐 + MCPDict 蘇州 readings "["Suzhou"] = { "吐" }; MCPDict 蘇州 吐 tʰəuᵝ51" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/吐; IPA: MCPDict Suzhou reading; row writes MCPDict həuᵝ as həu (火 həu˥˩), so ᵝ dropped the same way
+    wuu_wz: ["吐", "tʰøy˧˥"],  // en.wiktionary Module:dialect synonyms/zh/吐 + MCPDict 溫州 readings "["Wenzhou"] = { "吐" }; MCPDict 溫州 吐 tʰøy35 (陰上) / tʰøy52 (陰去)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/吐; IPA: MCPDict Wenzhou 陰上 reading 35 → ˧˥ (row 水 sɿ˧˥)
+    nan_hai: ["呸", "fui˧˥"],  // en.wiktionary Module:dialect synonyms/zh/吐 + MCPDict 海口 readings "["Haikou"] = { "呸" }; MCPDict 海口 呸 fui35 [呸痰: 吐痰]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/吐; IPA: MCPDict Haikou reading glossed 呸痰 'spit phlegm', tone 35 → ˧˥
+    shi: ["ⵙⵙⵓⴼⵙ", "sːufs"],  // en.wiktionary (Tashelhit) ssufs "ssufs (verb): to spit. Inherited from Proto-Berber, from Proto-Afroasiatic *pič- ('to spit')" https://en.wiktionary.org/wiki/ssufs; IPA: row rule: transliteration with geminate → ː (ⵙⵙⵓ sːu 'drink')
+    hmn: ["nto", "ⁿdɔ˧"],  // en.wiktionary (White Hmong) nto "nto /ⁿdɒ˧/: to spit" https://en.wiktionary.org/wiki/nto; IPA: Wiktionary IPA, with o written ɔ as in the row (noj /nɒ˥˧/ → nɔ˥˨, ntawv ⁿdaɨ˨˦)
+    ks: ["تھۄکُن", "tʰɔkun"],  // en.wiktionary (Kashmiri) تھۄکُن "تھۄکُن [tʰɔkun] (verb): to spit (noun تھۄکھ /tʰɔkʰ/ spit, saliva)" https://en.wiktionary.org/wiki/تھۄکُن; IPA: Wiktionary IPA; infinitive in -un like row bite ژاپُن tsaːpun
   }
 };

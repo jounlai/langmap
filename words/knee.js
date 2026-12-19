@@ -602,6 +602,12 @@ WORDS.knee = {
     afb: "birk",
     ar_iq: "birk",
     zh_jh: "xi",
+    ban: "plain",
+    lmo: "genu",
+    aln: "gonu",
+    zh_jn: "plain",
+    zh_nj: "xi",
+    zh_km: "xi",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1169,5 +1175,11 @@ WORDS.knee = {
     afb: ["ركبة", "rukba"],  // Feghali, Gulf Arabic (2008), lexicon (covers Qatar) ""rukbeh f.n. (pl. rukab) knee"; "rukbah knee"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription rukbah
     ar_iq: ["ركبة", "rukba"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown), body-parts vocabulary ""knee rukba" (list: hand iid, knee rukba, leg rijil, lip shiffa)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription rukba
     zh_jh: ["磕膝头", "kʰɔʔ˥˥ tsʰiʔ˥˥ tʰəu˩˧"],  // Wiktionary Module:dialect synonyms/zh/膝蓋 (Nanjing: 磕膝頭); readings MCPDict 南京話 "dial-syn 'knee' ["Nanjing"] = { "磕膝頭", "磕膝頭兒", "胳蓋兒" }; MCPDict 南京: 磕 kʰɔʔ5, 膝 tsʰiʔ5, 頭 tʰəu13" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/膝蓋; IPA: Row writes Nanjing entering tone as ʔ˥˥ (骨头 kuʔ˥˥ tʰəu˩˧)
+    ban: ["tur", "tur"],  // English Wiktionary 'tur' (Balinese) "tur noun 'knee' /tur/, borrowed from Old Javanese tūr, tur ('knee')" https://en.wiktionary.org/wiki/tur; IPA: Wiktionary /tur/
+    lmo: ["zeneugg", "dʒeˈnøtʃ"],  // English Wiktionary 'zeneugg' (Lombard) "zeneugg noun 'knee' /dʒeˈnøtʃ/, /dʒiˈnøtʃ/, /zeˈnøtʃ/; from Late Latin genuculum" https://en.wiktionary.org/wiki/zeneugg; IPA: Wiktionary first pronunciation /dʒeˈnøtʃ/ (row writes -gg as /tʃ/: fregg /frɛtʃ/)
+    aln: ["gju", "ɟũː"],  // English Wiktionary 'gju' (Albanian), Gheg pronunciation "gju noun 'knee (body part)' /ɟu/; Gheg, Northern [ɡjũː], def. sing. [ˈɡjũˑnɪ]" https://en.wiktionary.org/wiki/gju; IPA: Wiktionary Gheg [ɡjũː] (nasal long vowel), with gj written ɟ as the row does (gjuhë /ɟuːh/, gjak /ɟak/)
+    zh_jn: ["膊拉盖", "pə˦˨ lə kɛ"],  // lexibank beidasinitic, Jinan, concept 'knee' 膝蓋 "Jinan 400_knee 膊拉蓋 pə⁴²lə⁰kɛ⁰" https://github.com/lexibank/beidasinitic; IPA: Beida 42 = row yangping ˦˨ (头 tʰou˦˨ also from this source); neutral syllables toneless as in row
+    zh_nj: ["膝盖骨", "ɕiʔ˥ kɛ˦ kuʔ˥"],  // lexibank liusinitic (Liu 2007), Nanjing, concept 'knee' 膝 "Nanjing knee 膝蓋骨 ɕiʔ⁵ kɛ⁴⁴⁻⁴² kuʔ⁵ (also 波羅蓋 po lo kər, 褲膝頭)" https://github.com/lexibank/liusinitic; IPA: Liu citation tones: ru 5 = row ˥ (骨头 kuʔ˥), qu 44 = row ˦ (爱 ɛ˦)
+    zh_km: ["磕膝头", "kʰə˧˩ ɕi˧˩ tʰəu˧˩"],  // lexibank beidasinitic, Kunming, concept 'knee' "Kunming 400_knee 磕膝頭 kʰə³¹ɕi³¹₄₄tʰəu³¹" https://github.com/lexibank/beidasinitic; IPA: Beida 31 = row ˧˩ (头 tʰəu˧˩ in 头发, also from this source); citation tones
   }
 };

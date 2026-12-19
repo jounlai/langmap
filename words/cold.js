@@ -556,6 +556,7 @@ WORDS.cold = {
     om: "plain",
     mag: "thandha",
     mai: "thandha",
+    aln: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1072,5 +1073,6 @@ WORDS.cold = {
     om: ["qabbanaayaa", "kʼabːanaːjaː"],  // en.wiktionary qabbanaayaa (Oromo) "qabbanaayaa (adjective) — cold" https://en.wiktionary.org/wiki/qabbanaayaa; IPA: Row rule: q = kʼ (qola kʼola), doubled letters = length (guddaa ɡudːaː), y = j
     mag: ["ठंढा", "ʈʰəɳɖʱaː"],  // IE-CoR Magahi COLD "Magahi | cold | ṭhaṅḍā | ठंढा" https://iecor.clld.org/; IPA: Homorganic nasal before ढ as row अंडा əɳɖaː
     mai: ["ठंढा", "ʈʰəɳɖʱaː"],  // IE-CoR Maithili COLD "Maithili | cold | ṭhaṅḍā | ठंढा" https://iecor.clld.org/; IPA: Regular Devanagari reading (row ढील ɖʱiːl, ठनका ʈʰənkaː)
+    aln: ["ftoftë", "ftɔːft"],  // English Wiktionary 'ftohtë' (Gheg /ˈftɔːft/) + 'ftoftë' (alternative form of ftohtë) "ftohtë adj 'cold': Tosk /ˈftɔhtə/; Gheg /ˈftɔːft/, /ˈftɔːfət/; ftoftë 'alternative form of ftohtë (cold)'" https://en.wiktionary.org/wiki/ftohtë; IPA: Wiktionary Gheg /ˈftɔːft/ [verifier: The word is confirmed. The row does not mark stress on monosyllables (qen /cen/, kuq /kuc/), so the stress mark is dropped.]
   }
 };

@@ -534,6 +534,10 @@ WORDS.fog = {
     yo: "plain",
     za: "mok",
     ar_tn: "dabab",
+    zh_km: "wu",
+    nan_hai: "wu",
+    vec: "nebhos",
+    pam: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1033,5 +1037,9 @@ WORDS.fog = {
     yo: ["kùrukùru", "kùɾūkùɾū"],  // English Wiktionary, Yoruba entry 'kurukuru' (kaikki Yoruba dump) "kùrukùru /kù.ɾū.kù.ɾū/ — fog, mist" https://en.wiktionary.org/wiki/kurukuru; IPA: Wiktionary IPA; row marks mid tone with macron in IPA (kékeré /kékēɾé/)
     za: ["mok", "moːk˧˥"],  // English Wiktionary, Zhuang entry 'mok' (kaikki Zhuang dump); 'fog' translation table (Zhuang: mok) "mok (Sawndip 瞙 or 漠 …) /moːk˧˥/ — fog. From Proto-Tai *ʰmoːkᴰ, from Old Chinese 霧" https://en.wiktionary.org/wiki/mok; IPA: Wiktionary Standard Zhuang IPA with tone letters, as row
     ar_tn: ["ضباب", "dˤbaːb"],  // Derja Ninja, search 'fog' "fog — ضْبَابْ dhbab. It's foggy out. الدنيا ضباب" https://derja.ninja/search?search=fog&script=english; IPA: Vocalised ضْبَابْ (ض = dˤ)
+    zh_km: ["雾", "u˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/霧 + MCPDict 昆明 readings "["Kunming"] = { "霧", "罩子" }; MCPDict 昆明 霧 u212" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/霧; IPA: MCPDict Kunming 去声 212 → ˨˩˨ (row 大 tᴀ˨˩˨)
+    nan_hai: ["雾", "mɔu˧˥"],  // en.wiktionary Module:dialect synonyms/zh/霧 + MCPDict 海口 readings "["Haikou"] = { "霧" }; MCPDict 海口 霧 mu35 [文] / mɔu35 [白]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/霧; IPA: MCPDict Haikou colloquial (白) reading, tone 35 → ˧˥
+    vec: ["nebia", "ˈnebja"],  // en.wiktionary (Venetan) nebia "nebia (noun): fog, mist. From Latin nebula (through Vulgar Latin *nebla)" https://en.wiktionary.org/wiki/nebia; IPA: row rule: unaccented word stressed on the penult, unstressed i before a vowel as glide j (pavegia paˈvedʒa, bocia ˈbotʃa)
+    pam: ["ulap", "ˈuləp"],  // en.wiktionary (Kapampangan) ulap "ulap /ˈuləp/ [ˈuː.ləp]: fog; mist" https://en.wiktionary.org/wiki/ulap; IPA: Wiktionary phonemic IPA
   }
 };

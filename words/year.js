@@ -685,6 +685,9 @@ WORDS.year = {
     gan_ja: "nian",
     st: "jaka",
     ts: "plain",
+    gn: "plain",
+    sat: "plain",
+    dje: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1348,5 +1351,8 @@ WORDS.year = {
     gan_ja: ["年", "ȵiɛn˩˩"],  // MCPDict point 吉安 (Ji'an) "吉安 | 年 ȵiɛn2 (2 = 11)" https://mcpdict.vear.vip/; IPA: MCPDict Ji'an; row 鱼 ŋiɛ˩˩ same tone
     st: ["ngwaha", "ŋwaha"],  // English Wiktionary, Sotho entry 'ngwaha' (kaikki Sotho dump) "ngwaha class 3 — year. Inherited from Proto-Bantu *mʊ̀jákà" https://en.wiktionary.org/wiki/ngwaha; IPA: Regular orthography: ng = /ŋ/, w, a, h as written; row style plain phonemic (nyane /ɲane/)
     ts: ["lembe", "lembe"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022) "TSON-0582 lembe 5 HH 2 year" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: plain orthography, tones not marked in row
+    gn: ["ary", "aˈɾɨ"],  // English Wiktionary, Paraguayan Guarani 'ary' "ary: year — IPA /a.ˈɾɨ/" https://en.wiktionary.org/wiki/ary; IPA: Wiktionary IPA
+    sat: ["ᱥᱮᱨᱢᱟ", "serma"],  // English Wiktionary, Santali 'ᱥᱮᱨᱢᱟ' (ref. Campbell, p. 574) "ᱥᱮᱨᱢᱟ [serma]: 1. year 2. sky" https://en.wiktionary.org/wiki/ᱥᱮᱨᱢᱟ; IPA: Wiktionary IPA [serma]
+    dje: ["jiiri", "dʒiːri"],  // French Wiktionary, Zarma 'jiiri' "jiiri — Année; An, âge." https://fr.wiktionary.org/wiki/jiiri; IPA: row orthography rule: j = dʒ (jirbi /dʒirbi), double vowel = long
   }
 };

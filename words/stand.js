@@ -566,6 +566,8 @@ WORDS.stand = {
     st: "plain",
     ar_jo: "plain",
     afb: "plain",
+    zh_km: "zhan",
+    shi: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1089,5 +1091,7 @@ WORDS.stand = {
     st: ["ho ema", "ho ema"],  // English Wiktionary, Sotho entry 'ema' (kaikki Sotho dump) + 'stand' translation table (Sotho: ema) "ema verb — to stand. From Proto-Bantu *-jɪ́ma." https://en.wiktionary.org/wiki/ema; IPA: Regular orthography with infinitive ho, as row's ho tseba /ho tseba/
     ar_jo: ["وقف", "ˈwiʔif"],  // English Wiktionary, South Levantine Arabic entry وقف (kaikki dump) "وقف (wiʔif) I (present بوقف būʔaf) /wi.ʔif/ [ˈwi.ʔɪf], /wi.ɡif/ — to stand, to be standing" https://en.wiktionary.org/wiki/%D9%88%D9%82%D9%81; IPA: Wiktionary IPA in the row's perfect + stress style (ˈʕirif)
     afb: ["وقف", "wiɡaf"],  // Feghali, Gulf Arabic (2008), lexicon (covers Qatar) ""wigaf imperf. yoogaf v. to stand; to stop"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription wigaf (g = ɡ, written ق as in row حرق ħɪrəɡ); perfect 3sg per row
+    zh_km: ["站", "tʂᴀ̃˨˩˨"],  // lexibank beidasinitic Kunming 572_standstandup "Kunming 572_standstandup tʂã¹³ 站" https://github.com/lexibank/beidasinitic; IPA: qusheng = row's ˨˩˨ (大 tᴀ˨˩˨), vowel ᴀ̃ as in row's 蓝 lᴀ̃˧˩
+    shi: ["ⴱⴷⴷ", "bdː"],  // en.wiktionary Tashelhit bdd (kaikki.org dump) "bdd verb /bdː/ — to stand, to stand up, to get up; from Proto-Berber *ăβdəd" https://en.wiktionary.org/wiki/bdd; IPA: Wiktionary IPA; geminate written ː as in row (ⵛⵛ ʃː)
   }
 };

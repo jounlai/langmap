@@ -593,6 +593,8 @@ WORDS.dry = {
     mai: "suskas",
     ar_ma: "plain",
     ar_tn: "plain",
+    sg: "plain",
+    wuu_wz: "gan",
   },
   family2: {
     it: "plain",
@@ -1154,5 +1156,7 @@ WORDS.dry = {
     mai: ["सुखल", "sukʰəl"],  // IE-CoR Maithili DRY "Maithili | dry | sukhal | सुखल" https://iecor.clld.org/; IPA: Regular Devanagari reading (row सुतब sutəb)
     ar_ma: ["يابس", "jaːbəs"],  // Harrell, A Dictionary of Moroccan Arabic, English-Moroccan "dry - 1. yabes, našef. The wash isn't dry yet. ma-zal t-tesbin ma-ši yabes." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription yabes, in the row's style (aː, ə)
     ar_tn: ["شايح", "ʃaːjiħ"],  // Derja Ninja, search 'dry' "dry — شَايِحْ chayi7. My shirt dried after I put it in the sun." https://derja.ninja/search?search=dry&script=english; IPA: Vocalised شَايِحْ / chayi7
+    sg: ["kürü", "kuru"],  // French Wiktionary 'kürü' (Sango) "kürü adjectif 'Sec, séché.'" https://fr.wiktionary.org/wiki/kürü; IPA: Row rule: tone diacritics dropped (nzöni /nzoni/); vowels u unambiguous
+    wuu_wz: ["干", "ky˧˧"],  // lexibank beidasinitic Wenzhou 'dry' + liusinitic Wenzhou 'dry' "beida Wenzhou 725_dry 幹 ky⁴⁴; liu Wenzhou dry 干 ky⁴⁴ (also 操 sə⁵¹)" https://github.com/lexibank/beidasinitic; IPA: Homophone of the row's 肝 ky˧˧
   }
 };

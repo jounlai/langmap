@@ -671,6 +671,9 @@ WORDS.sky = {
     rw: "gudu",
     hsn: "tian",
     gan: "tian",
+    zh_jn: "tian",
+    zza: "hacma",
+    sat: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1315,5 +1318,8 @@ WORDS.sky = {
     rw: ["ijuru", "iʒuɾu"],  // en.wiktionary ijuru (Rwanda-Rundi), via kaikki.org "ijuru — heavens, sky; heaven" https://en.wiktionary.org/wiki/ijuru; IPA: Regular Kinyarwanda spelling: j = ʒ, r = ɾ, as in the row (ijoro /iʒoɾo)
     hsn: ["天", "tʰiẽ˧˧"],  // en.wiktionary 天空 dialectal synonyms (Changsha: 天); reading from MCPDict 長沙, as already used in the row's 星期天 and 天河 "Changsha: 天" https://en.wiktionary.org/wiki/天空; IPA: Taken from the row's own 天 syllable (天河 tʰiẽ˧˧ xo˩˧; 星期天 … tʰiẽ˧˧)
     gan: ["天", "tʰiɛn˦˨"],  // en.wiktionary 天空 dialectal synonyms (Nanchang: 天) "Nanchang: 天" https://en.wiktionary.org/wiki/天空; IPA: Taken from the row's own 天 syllable (天河 tʰiɛn˦˨ ho˨˦)
+    zh_jn: ["天空", "tʰiɛ̃˨˩˧ kʰuŋ˨˩"],  // Lexibank liusinitic (Liu 2007), Jinan, concept 136_sky "Jinan 136_sky: tʰiæ̃²¹⁴⁻²³ kʰuŋ³¹ 天空" https://github.com/lexibank/liusinitic; IPA: source tones mapped to the row's values (yinping ˨˩˧ as 山 /ʂã˨˩˧; 31 = row ˨˩ as 树 /ʂu˨˩); -ian rime written iɛ̃ as row 眼 /iɛ̃˥˥
+    zza: ["asmên", "asmeːn"],  // English Wiktionary, Zazaki 'asmên' "asmên (m.): sky" https://en.wiktionary.org/wiki/asmên; IPA: row orthography rule: ê = eː (hêstır /heːstɨɾ), other letters one-to-one
+    sat: ["ᱥᱮᱨᱢᱟ", "serma"],  // English Wiktionary, Santali 'ᱥᱮᱨᱢᱟ' (ref. Campbell, p. 574) "ᱥᱮᱨᱢᱟ [serma]: 1. year 2. sky" https://en.wiktionary.org/wiki/ᱥᱮᱨᱢᱟ; IPA: Wiktionary IPA [serma]; same form as year (source lists both senses — homonym lock)
   }
 };

@@ -689,6 +689,16 @@ WORDS.soap = {
     zh_zz: "feizao",
     zh_lz: "feizao",
     zh_cq: "feizao",
+    zh_jn: "feizao",
+    zh_hf: "feizao",
+    yue_dg: "fanjian",
+    yue_nn: "other",
+    wuu_wz: "plain",
+    nan_hai: "fanjian",
+    dje: "plain",
+  },
+  family2: {
+    zh_jn: "other",
   },
   routes: {
     sapo: {"color":"#2563eb","emoji":"🏛️","en":"Latin sapo","ja":"ラテン語 sapo","ko":"라틴어 sapo","zh":"拉丁语 sapo","yue":"拉丁語 sapo","vi":"tiếng Latinh sapo","th":"ละติน sapo","id":"Latin sapo","hi":"लैटिन sapo","de":"lateinisch sapo","fr":"le latin sapo","it":"il latino sapo","es":"el latín sapo","pt":"o latim sapo","ru":"латинское sapo","uk":"латинське sapo","ar":"اللاتينية sapo","he":"הלטינית sapo","sw":"Kilatini sapo"},
@@ -1384,5 +1394,12 @@ WORDS.soap = {
     zh_zz: ["肥皂", "fi˦˨ tsau˧˩˨"],  // en.wiktionary 肥皂 dialectal synonyms (Zhengzhou: 肥皂, 胰子, 洋鹼) + MCPDict 郑州方言志-同音字汇.tsv "Zhengzhou 肥皂 , 胰子 , 洋鹼 ; 郑州: f i 2 肥; ts au 5 蚤躁灶皂造" https://en.wiktionary.org/wiki/肥皂; IPA: Tone 2 = ˦˨; tone 5 = row ˧˩˨ (大 ta˧˩˨). Zhengzhou 肥 is fi in the source
     zh_lz: ["肥皂", "fei˥˧ tsɔ˩˧"],  // en.wiktionary 肥皂 dialectal synonyms (Lanzhou: 肥皂, 胰子) + MCPDict 蘭州.tsv "Lanzhou 肥皂 , 胰子 ; 蘭州: f ei 陽平 誰 肥; ts ɔ 去聲 竈 皂 造" https://en.wiktionary.org/wiki/肥皂; IPA: 陽平 = ˥˧; 去聲 = row ˩˧ (大 ta˩˧)
     zh_cq: ["肥皂", "fei˨˩ tsau˨˩˧"],  // en.wiktionary 肥皂 dialectal synonyms (Chongqing: 肥皂, 洋鹼) + MCPDict 重庆方言字表.tsv "Chongqing 肥皂 , 洋鹼 ; 重庆方言字表: 肥 fei2; 皂 ʦɑu5" https://en.wiktionary.org/wiki/肥皂; IPA: Tone 2 = row ˨˩ (房 faŋ˨˩); tone 5 = row ˨˩˧ (大 ta˨˩˧); ɑu written au as in the row's 老 lau
+    zh_jn: ["肥皂 / 胰子", "fei˦˨ tsɔ˨˩ / i˦˨ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 濟南 readings "["Jinan"] = { "肥皂", "胰子" }; MCPDict 濟南 肥 fei42, 皂 tsɔ21, 胰 i42, 子 tsɿ55" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Jinan readings (陽平 42 → ˦˨ as row 娘 ˦˨); suffix 子 neutral, toneless as row 肚子 tsɿ
+    zh_hf: ["肥皂", "fe˦˥ tsɔ˥˩"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 合肥 readings "["Hefei"] = { "肥皂", "洋胰子" }; MCPDict 合肥 肥 fe45, 皂 tsɔ51" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Hefei readings; 陽平 45 → ˦˥ (row 熊 ɕiəŋ˦˥), 去 51 → ˥˩
+    yue_dg: ["番碱", "fɛŋ˨˧ kɛŋ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 東莞 readings "["Dongguan"] = { "番鹼" }; MCPDict 東莞 番 fɛŋ23, 鹼 kɛŋ35" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Dongguan readings; 番 fɛŋ˨˧ identical to row tomato 番茄
+    yue_nn: ["碱", "kɛn˧˥"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 南寧 readings "["Nanning"] = { "鹼" }; MCPDict 南寧 鹼 kɛn35 [(白)鹼性…;肥皂, 俗字梘]" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Nanning colloquial reading explicitly glossed 肥皂; 35 → ˧˥
+    wuu_wz: ["洋皂", "ɦi˧˩ zɜ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 溫州 readings "["Wenzhou"] = { "洋皂", "油皂", "番皂" }; MCPDict 溫州 洋 ɦi31, 皂 zɜ35" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Wenzhou readings (陽平 31 → ˧˩, 陽上 35 → ˧˥)
+    nan_hai: ["番鬼碱", "huaŋ˨˧ kui˨˩˧ kiam˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 + MCPDict 海口 readings "["Haikou"] = { "番鬼鹼", "油糠", "番鬼油糠" }; MCPDict 海口 番 huaŋ23, 鬼 kui213, 鹼 kiam213" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict Haikou readings; 番 huaŋ˨˧ as in row chili 番椒
+    dje: ["saafun", "saːfun"],  // fr.wiktionary (zarma) saafun "saafun (nom) : Savon." https://fr.wiktionary.org/wiki/saafun; IPA: row rule: doubled vowel → long (boosu boːsu, laabu laːbu)
   },
 };

@@ -609,6 +609,9 @@ WORDS.say = {
     ln: "plain",
     ny: "plain",
     ts: "plain",
+    shi: "plain",
+    rif: "plain",
+    dje: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1196,5 +1199,8 @@ WORDS.say = {
     ln: ["koloba", "koloba"],  // English Wiktionary, Lingala entry 'loba' (kaikki Lingala dump) + 'say' translation table (Lingala: loba) "-loba (infinitive koloba) — to speak; to say" https://en.wiktionary.org/wiki/loba; IPA: Row writes infinitives with ko- and IPA = spelling (kolala /kolala/); no tone marked in source, as in kolala
     ny: ["kunena", "kunena"],  // Chichewa-English / English-Chichewa Dictionary (Paas), online edition; Freelang Chichewa "-say/ said/ said: 1.-nena; also: -speak; that is to say = kunena kuti (Freelang: say -nena)" https://translate.chichewadictionary.org/; IPA: row rule: ku- infinitive, plain orthography
     ts: ["ku vula", "ku βula"],  // Lee et al. 2021, Xitsonga: Words from Cuenod (ICULD-0022) "TSOV-0488 vula Verb H 2 to say, declare" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: row rule: v = β (ku vona /ku βona)
+    shi: ["ⵉⵏⵉ", "ini"],  // English Wiktionary 'ini' (Tashelhit) + French Wiktionary 'ⵉⵏⵉ' (Chleuh) "en: ini verb 'to say, to tell' /ini/ (Proto-Berber *ini); fr: ⵉⵏⵉ verbe 'Dire.'" https://en.wiktionary.org/wiki/ini; IPA: Wiktionary pronunciation /ini/
+    rif: ["ⵉⵏⵉ", "ini"],  // English Wiktionary 'ini' (Tarifit) "ini verb 'to say, to tell; to call; to mean', Nador [ɪ.nɪ], inherited from Proto-Berber *ini" https://en.wiktionary.org/wiki/ini; IPA: Wiktionary Nador [ɪ.nɪ], written phonemically as the row does (/iri/, /irəs/)
+    dje: ["har", "har"],  // French Wiktionary 'har' (Zarma) "har verbe 'Dire, dicter.'" https://fr.wiktionary.org/wiki/har; IPA: Row rule: plain orthography = IPA
   }
 };

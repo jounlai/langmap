@@ -671,6 +671,7 @@ WORDS.flower = {
     wo: "plain",
     zh_lz: "hua",
     ko_kp: "plain",
+    zza: "gul",
   },
   family2: {
     ku: "gul",
@@ -1312,5 +1313,6 @@ WORDS.flower = {
     wo: ["ntortor", "ntɔrtɔr"],  // en.wiktionary flower translations (reproductive structure in angiosperms) "Wolof: {{t|wo|ntortor}}" https://en.wiktionary.org/wiki/flower; IPA: regular Wolof orthography: o = ɔ (row loxo lɔxɔ)
     zh_lz: ["花", "xua˧˩"],  // en.wiktionary Module:dialect synonyms/zh/花朵 (Lanzhou) + MCPDict 蘭州.tsv "["Lanzhou"] = { "花兒", "花" }; MCPDict 蘭州: x ua 陰平 花 華{中~}; @TON 陰平 31" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E8%8A%B1%E6%9C%B5; IPA: MCPDict Lanzhou, 陰平 31 → ˧˩ as in the row's 沙 ʂa˧˩. The plain 花 recorded, not the erhua 花兒
     ko_kp: ["꽃", "k͈ot̚"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | flower (n.) | kkoch ; SouthernPyongan | flower (n.) | kkoch" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: Hangul reading in isolation (final ㅊ → t̚), with tense k͈ as in the row's 까맣다 k͈amatʰa
+    zza: ["vıl", "vɨl"],  // en.wiktionary Zazaki vıl (kaikki.org dump) "vıl noun [vɪˈl] — flower; from Proto-Iranian *wardah" https://en.wiktionary.org/wiki/vıl; IPA: row's rule ı = ɨ (gırd ɡɨɾd, pışt pɨʃt)
   }
 };

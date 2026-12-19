@@ -841,6 +841,7 @@ WORDS.island = {
     tn: "plain",
     zh_han: "sima",
     ar_ma: "jazira",
+    dje: "plain",
   },
   family2: {
     hi: "tappu",
@@ -1640,5 +1641,6 @@ WORDS.island = {
     tn: ["setlhaketlhake", "setɬʰakɛtɬʰakɛ"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "island n., setlhakatlhake; setlhake. / setlhakê N.CL.7 ... same as setlhakêtlhakê, an island" https://archive.org/details/setswana-en; IPA: Matumo marks ê; tlh = /tɬʰ/ as in row (setlhare /setɬʰare/), ê = ɛ as in row (mmê /mːɛ/)
     zh_han: ["島", "tǝ̄́w"],  // StarLing database bigchina, character 島 "Character: 島 ... Western Han Chinese: tǝ̄́w; Eastern Han Chinese: tǝ̄́w ... English meaning: island" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading, same field as the row
     ar_ma: ["جزيرة", "ʒaziːra"],  // Harrell et al., A Dictionary of Moroccan Arabic ""island - žazira pl. -t (no assimilation of art.)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell žazira (ž = ʒ), full i long per row style
+    dje: ["gungu", "ɡuŋɡu"],  // French Wiktionary 'gungu' (Zarma) "gungu nom 'Île.'" https://fr.wiktionary.org/wiki/gungu; IPA: Row rule: g = ɡ, nasal before g = ŋ (as the row's ŋ spellings)
   },
 };

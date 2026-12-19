@@ -580,6 +580,8 @@ WORDS.horn = {
     h_tagalog: "sungay",
     ko_hg: "spul",
     ar_tn: "qarn",
+    zh_jn: "krew",
+    aln: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1137,5 +1139,7 @@ WORDS.horn = {
     h_tagalog: ["ᜐᜓᜅᜌ᜔", "ˈsuŋaj"],  // Noceda & Sanlúcar, Vocabulario de la lengua Tagala (1754), archive.org vocabulariodelal00noce "Sungay. pp. Cuerno. También … á modo de cuernos." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda marks pp. = penultimate stress (modern Tagalog has sungáy with final stress; the 1754 value is kept as the source states it, so a verifier should check it). Baybayin with virama as in the row
     ko_hg: ["뿌다구", "p͈udaɡu"],  // 우리말샘, 지역어(방언) entry 뿌다구 "뿌다구 「001」 「명사」 「방언」 ‘뿔’의 방언(평북, 함남)." https://opendict.korean.go.kr/search/searchResult?query=뿌다구; IPA: Regular hangul reading in row style (ㅃ=p͈ as in row 뿌레기 /p͈uɾeɡi/; intervocalic lenis voiced)
     ar_tn: ["قرن", "ɡarn"],  // Derja Ninja Tunisian Arabic dictionary (derja.ninja), entry horn "horn — ڨَرْنْ garn. The sheep's horn is large. الڨَرْنْ مْتَعْ الكَبْشْ كْبِيرْ lgarn mta3 lkabch kbiyr" https://derja.ninja/search?search=horn&script=english; IPA: Fully vocalised source spelling ڨَرْنْ (g-a-r-n); row writes /ɡ/ with ق (برتقان /bortɡeːn/)
+    zh_jn: ["角", "tɕyə˥˥"],  // en.wiktionary 角 dialectal synonyms (Jinan) + MCPDict 濟南 "Jinan: 角 ; 濟南: 角 tɕyə3 (上 55)" https://en.wiktionary.org/wiki/角; IPA: MCPDict tone 3=55 = row ˥˥ (水 ʂuei˥˥)
+    aln: ["bri", "bɾĩː"],  // en.wiktionary Albanian bri, Gheg pronunciation (via kaikki.org) "bri noun 'horn; antler; rib' — /bɾi/; Gheg /bɹĩː/, /bɹiː/" https://en.wiktionary.org/wiki/bri; IPA: Gheg-tagged IPA /bɹĩː/, single r written ɾ as the row does (dorë doːɾ, gur ɡuɾ)
   }
 };

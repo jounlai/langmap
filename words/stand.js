@@ -584,6 +584,10 @@ WORDS.stand = {
     tvl: "plain",
     cr: "plain",
     crk: "plain",
+    fit: "saistak",
+    mrj: "plain",
+    bi: "steh",
+    crs: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1125,5 +1129,9 @@ WORDS.stand = {
     tvl: ["tuu", "tuː"],  // POLLEX-Online, Tuvaluan reflex of AN *TUQU.1 (Ranby 1980, A Nanumea Lexicon) "AN.TUQU.1 | Tuu | Stand (as opposed to sitting or walking); stop, of a movement | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: regular orthography; doubled vowel = long (row maatua → maːtua). Source is the Nanumea dialect lexicon; Jackson's fakatu 'make stand up' (same entry set) shows the same root
     cr: ["ᓃᐸᐏᐤ", "niːpawiw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "nîpawiw VAI-1 — s/he stands, s/he stands upright, s/he stands erect CW" https://itwewina.altlab.app/word/nîpawiw/; IPA: SRO nîpawiw, regular (î = iː); West-Cree syllabics as in row ᓂᑳᐏᕀ
     crk: ["ᓃᐸᐏᐤ", "niːpawiw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "nîpawiw VAI-1 — s/he stands, s/he stands upright, s/he stands erect CW" https://itwewina.altlab.app/word/nîpawiw/; IPA: SRO nîpawiw, regular (î = iː); West-Cree syllabics as in row
+    fit: ["seisoa", "ˈseisoɑ"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup stå "stå (V) … 3. (V) seisoa Je,Kie,To , (V) seisua Je … stå stilla seisoa rauhassa" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=stå; IPA: Row orthography (Finnic spelling, ɑ as in kala /ˈkɑlɑ/); the variant marked for all three dialect areas
+    mrj: ["шалгаш", "ʃalɣaʃ"],  // Akusanat (open Uralic dictionary), entry "= шалгаш (V) = … fin seisoa, seisoskella, viipyä, oleskella … stress ша•лгаш" IPA: Regular Cyrillic reading in row style (г after a consonant = ɣ as каргыж /karɣəʒ/; -аш infinitive unmarked as толаш /tolaʃ/)
+    bi: ["stanap", "stanap"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "stand stanap verb / stand up stanemap verb to stand up" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
+    crs: ["debout", "debut"],  // WOLD Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 'to stand' "SeychellesCreole to stand | debout | d e b u t" https://wold.clld.org/vocabulary/7; IPA: WOLD segments d e b u t
   }
 };

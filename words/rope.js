@@ -579,6 +579,12 @@ WORDS.rope = {
     tay: "plain",
     xal: "plain",
     mrj: "plain",
+    mh: "plain",
+    bi: "raipaz",
+    lad: "chorda",
+    olo: "plain",
+    krl: "plain",
+    crs: "chorda",
   },
   family2: {
     tl: "calis",
@@ -1130,5 +1136,11 @@ WORDS.rope = {
     tay: ["snyu / gasil", "snju / ɡasil"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "snyu = 繩子 ; gasil = 繩子" https://e-dictionary.ilrdf.org.tw/; IPA: row rules y→j, g→ɡ
     xal: ["деесн", "deːsn̩"],  // Russian Wiktionary (kaikki.org ru dump), Калмыцкий "деесн noun: верёвка" IPA: regular Cyrillic, final as row давсн dawsn̩, ясн jasn̩
     mrj: ["кӓндыра", "kændəra"],  // Russian Wiktionary (kaikki.org ru dump), Горномарийский "кӓндыра noun: верёвка (also вӹран: верёвка)" IPA: regular Cyrillic as row: ы→ə (мыны ˈmənə)
+    mh: ["to", "tˠɛw"],  // Marshallese-English Online Dictionary (MOD), entry to₆ "to₆ {tew}. n. al.; n. constr. toin. rope; string; tether." https://ling.lll.hawaii.edu/dicts/MOD/MED2T.htm; IPA: MED phonemic {tew}; t→tˠ, e→ɛ as in row piteto {piteytew}→pʲitˠɛjtˠɛw
+    bi: ["rop", "rop"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "rop — noun — rope" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface
+    lad: ["kuedra", "ˈkweðɾa"],  // Kantoniko Ladino dictionary data (words/kuedra.yaml) "ladino: kuedra — inglez: rope; kasteyano: cuerda; turko: ip" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: regular spelling; dr→ðɾ as in row piedra→ˈpjeðɾa
+    olo: ["nuoru", "ˈnuoru"],  // VepKar dictionary, lemma 49685 (nuoro) "фонетические варианты: nuoru (Новописьменный ливвиковский, Ведлозерский, Видлицкий, Сямозерский, Тулмозерский) значение: веревка; английский: rope; cord" http://dictorpus.krc.karelia.ru/ru/dict/lemma/49685; IPA: regular Livvi spelling; uo as in row sanuo→ˈsanuo
+    krl: ["nuora", "ˈnuorɑ"],  // VepKar dictionary, lemma 25054 "nuora, собственно карельское наречие, существительное: 1) веревка 2) продольник; английский: rope; cord" http://dictorpus.krc.karelia.ru/ru/dict/lemma/25054; IPA: regular spelling; a→ɑ as in row kala→ˈkɑlɑ
+    crs: ["lakord", "lakɔːd"],  // WOLD, Seychelles Creole vocabulary, meaning 9.19 the rope "the rope: lakord, segments l a k ɔː d, < French la corde (also basten, labaka)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments l a k ɔː d; same r-vocalisation style as row lekors→lekɔːs
   }
 };

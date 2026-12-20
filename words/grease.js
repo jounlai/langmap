@@ -549,6 +549,7 @@ WORDS.grease = {
     tsz: "plain",
     pwn: "plain",
     bnn: "plain",
+    ch: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1072,5 +1073,6 @@ WORDS.grease = {
     tsz: ["pʼukukua", "pʰukukʷa"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "p'ukukua gordura, grasa / grasa p'ukukua, tamari" https://archive.org/details/purepechadiccionario; IPA: apostrophe = aspiration as in the row (kʼeri /kʰeɾi/); kua = kʷa
     pwn: ["qalev", "qaɭəv"],  // 原住民族語言線上詞典, 北排灣語 "qalev = 肥肉；油脂" https://e-dictionary.ilrdf.org.tw/; IPA: row rules l→ɭ, e→ə
     bnn: ["simal", "simal"],  // 原住民族語言線上詞典, 郡群布農語 "simal = （動物）油脂；肥肉" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    ch: ["mantika", "mantika"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "grease — mantika; sebu / fat (grease) mantika; sebu" https://escholarship.org/uc/item/0098k2nh; IPA: regular orthography
   }
 };

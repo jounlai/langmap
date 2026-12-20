@@ -733,6 +733,9 @@ WORDS.big = {
     rar: "plain",
     lep: "plain",
     iu: "plain",
+    fit: "plain",
+    bi: "big",
+    crs: "plain",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1440,5 +1443,8 @@ WORDS.big = {
     rar: ["nui", "nui"],  // POLLEX-Online, Rarotongan reflex of NP *NUI.1 (Buse 1995) "NP.NUI.1 | Nui | Vast, large, important, plentiful, loud | (Bse)" https://pollex.eva.mpg.de/language/rarotongan/; IPA: regular orthography
     lep: ["ᰣᰦᰊᰧᰮᰶ", "ʔatim"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰣᰦᰊᰧᰮᰶ "ᰣᰦᰊᰧᰮᰶ \ʔa.tim\ (lepcha, adjectif) — Grand." https://fr.wiktionary.org/wiki/ᰣᰦᰊᰧᰮᰶ; IPA: pronunciation stated in the entry; ʔa- adjective form like row good ᰣᰦᰛᰤᰫᰮ /ʔarjum
     iu: ["ᐊᖏᔪᖅ", "aŋijuq"],  // fr.wiktionary (kaikki fr dump), Inuktitut angijuq "angijuq (ᐊᖏᔪᖅ) \aŋijuq\ — Grand, gros. Ex. ᐊᖏᔪᒥᒃ ᐱᔪᒪᔪᖓ." https://fr.wiktionary.org/wiki/angijuq; IPA: pronunciation stated in the entry; -juq form like row good ᐱᐅᔪᖅ /piujuq
+    fit: ["iso", "ˈiso"],  // Meänkieli–Swedish dictionary (Wande, Giellatekno Nettidigisanat), swe→fit 'stor' "stor (A) 1. (A) iso Je,Kie,To , (A) isu Je , (A) suuri" https://sanat.gtdict-02.uit.no/detail/swe/fit/stor.html; IPA: regular Meänkieli/Finnish orthography, row style (ˈ initial stress)
+    bi: ["bigfala", "biɡfala"],  // Bislama Spelling Dictionary EN-BI v1.1 (Govt of Vanuatu 2007, spellings per Crowley, A New Bislama Dictionary) "large bigfala adjective big, large, huge" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular Bislama orthography, row style (bigfala algita biɡfala)
+    crs: ["gro", "ɡro"],  // WOLD vocabulary 7, Seychelles Creole (Michaelis & Rosalie) "big | gro | g ɣ o | < French gros. (also gran)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments; r written r as in row (bwar, fri [fɣi])
   }
 };

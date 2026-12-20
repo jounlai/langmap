@@ -570,6 +570,9 @@ WORDS.fog = {
     pwn: "plain",
     dru: "plain",
     bnn: "plain",
+    vro: "plain",
+    lad: "plain",
+    esu: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1105,5 +1108,8 @@ WORDS.fog = {
     pwn: ["kerebaw", "kəɾəbaw"],  // 原住民族語言線上詞典, 北排灣語 "kerebaw = 霧氣" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə, r→ɾ (raqul→ɾaquɭ)
     dru: ["kulrulrungu", "kuɭuɭuŋu"],  // 原住民族語言線上詞典, 霧台魯凱語 "kulrulrungu = 霧；濃霧" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, ng→ŋ
     bnn: ["mutmut", "mutmut"],  // 原住民族語言線上詞典, 郡群布農語 "mutmut = 霧" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    vro: ["udsu", "udsu"],  // Võro-eesti-võro sõnaraamat (synaq.org), Estonian→Võro "udu → udsu udsu utsu; undsõq ...; heinamaa kohal heljub udu → udsu hõľos hainamaa kotsil" https://synaq.org/dict/index.php?vaade=raamat&syna=udu&suund=ev; IPA: row orthography, letters read as written (row vesi /vesi)
+    lad: ["bruma / duman", "ˈbɾuma / duˈman"],  // Diksionario de Ladinokomunita: Djudeo-Espanyol a Inglez (archive.org) "bruma, duman: mist, fog. ... mist, fog: bruma, duman." https://archive.org/details/diksionario-de-djudeo-espanyol-a-inglez-diksionario-de-inglez-a-djudeo-espanyol-pdfdrive-1; IPA: row orthography; Spanish-type stress rules (vowel-final penultimate, consonant-final final)
+    esu: ["taituk", "taituk"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "taituk fog; mist # taitugmun 'into the fog'; taituum akuliini 'amidst the fog'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography letters read as written
   }
 };

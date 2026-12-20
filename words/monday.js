@@ -821,6 +821,7 @@ WORDS.monday = {
     xkz: "other",
     crk: "count",
     urh: "other",
+    krl: "count",
   },
   routes: {
     moon: {"color":"#7c3aed","emoji":"🌙","en":"the moon's day","ja":"月の日","ko":"달의 날","zh":"月亮之日","yue":"月亮嘅日","vi":"ngày mặt trăng","th":"วันของดวงจันทร์","id":"hari bulan","hi":"चंद्रमा का दिन","de":"Tag des Mondes","fr":"jour de la lune","it":"giorno della luna","es":"día de la luna","pt":"dia da lua","ru":"день луны","uk":"день місяця","ar":"يوم القمر","he":"יום הירח","sw":"siku ya mwezi"},
@@ -1584,5 +1585,6 @@ WORDS.monday = {
     xkz: ["’mikmar", "míkmɐr"],  // en.wiktionary Kurtöp མི́ག་མར (romanization 'mikmar), after Hyslop's Kurtöp dictionary "མི́ག་མར ('mikmar) ... Monday; related to Dzongkha མིག་དམར 'Monday'" https://en.wiktionary.org/wiki/%E0%BD%98%E0%BD%B2%E0%BD%B4%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%A2; IPA: Wiktionary [mík.mɐr]; high tone written with ’, as in the row's ’na /ná
     crk: ["ᐯᔭᑯ ᑮᓯᑳᐤ", "peːjako kiːsikaːw"],  // itwêwina Plains Cree Dictionary (CW 2001) "pêyako-kîsikâ- it is Monday [literally: "(it is) the first day"] [CW]" https://itwewina.altlab.app/search?q=Monday; IPA: SRO rule; written with a space like the cr row's tuesday ᓃᓱ ᑮᓯᑳᐤ /niːso kiːsikaːw
     urh: ["ẹdiruorẹsosuọ", "ɛdiɾuoɾɛsosuɔ"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "ẹdiruorésósuó n. Monday" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; ẹ = ɛ, r = ɾ [verifier: The PDF text layer gives '{ẹ}diruoré{049a}sósuó{049d} n. Monday'. 049a and 049d are dot-below glyphs that follow é and ó in every use. So the word is ẹdiruorẹ́s]
+    krl: ["enšiarki", "ˈenʃiɑrki"],  // VepKar Open corpus of Vepsian and Karelian languages, Karelian Proper lemma 65539 "enšiarki language: Karelian Proper part of speech: Noun 1 meaning Russian: понедельник English: Monday" https://dictorpus.krc.karelia.ru/en/dict/lemma/65539; IPA: row orthography š→ʃ, a→ɑ, matching row toiniarki /ˈtoiniɑrki
   },
 };

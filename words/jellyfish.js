@@ -346,6 +346,8 @@ WORDS.jellyfish = {
     ar_tn: "other",
     pt_cv: "other",
     co: "plain",
+    tvl: "plain",
+    esu: "other",
   },
   family2: {
     pt: "medusa",
@@ -648,5 +650,7 @@ WORDS.jellyfish = {
     ar_tn: ["حريقة", "ħʊrˈriːqa"],  // en.wiktionary حريقة (Tunisian Arabic, via kaikki.org Tunisian Arabic dump) "حُرِّيقَة (ḥorrīqa) f, [ħʊr.ˈriː.qɐ], pl. حُرِّيقَات — nettle (Urtica dioica) | any stinger jellyfish" https://en.wiktionary.org/wiki/حريقة; IPA: Wiktionary phonetic IPA [ħʊr.ˈriː.qɐ], syllable dot removed, final ɐ written a as in the row's حوتة ˈħuːta; row marks stress
     pt_cv: ["alforreca / medusa", "alfuˈʁɛkɐ / mɨˈduzɐ"],  // Priberam alforreca + en.Wiktionary medusa "Priberam: "alforreca … Zoologia Designação comum a várias espécies de cnidários marinhos de corpo mole e transparente, providos de tentáculos"; Wiktionary medusa: "(Portugal) IPA: /mɨˈdu.zɐ/ … Synonyms: (Portugal) alforr" https://dicionario.priberam.org/alforreca; IPA: Wiktionary Portugal IPA; same pair and IPA as the pt row
     co: ["potta marina", "ˈpɔtta maˈrina"],  // INFCOR (ADECEC), entry potta marina "potta marina — méduse; ZOOLUGIA: Animale marinu di forma massiccia, gelatinosa, emisferica, orlatu di filamenti" https://adecec.net/infcor/; IPA: INFCOR pronunciation pò.tta mari.na (grave = open ɔ)
+    tvl: ["kapikapi", "kapikapi"],  // Besnier 1981, Tuvaluan Lexicon (archive.org) "KAPIKAPI N, jellyfish; CF: kalikali <NGA>." https://archive.org/details/micro_IA41155169_0253; IPA: row orthography letters read as written
+    esu: ["nuayaaq", "nuajaːq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "nuayaaq, nuassaaq jellyfish # literally: 'small saliva'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography y→j, double vowel long
   },
 };

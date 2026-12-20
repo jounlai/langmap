@@ -657,6 +657,8 @@ WORDS.die = {
     wls: "acay",
     nog: "ol",
     nrf: "mer",
+    pon: "plain",
+    olo: "kale",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1286,5 +1288,7 @@ WORDS.die = {
     wls: ["mate", "mate"],  // POLLEX-Online, East Uvea (Rensch) "AN.MATE.1A | Mate | Die, dead | (Rch); PN.MATE-GA | Matega | Mort (n); mourir" https://pollex.org.nz/language/east-uvea/; IPA: row orthography, letters read as written
     nog: ["оьлуьв", "øˈlyw"],  // en.wiktionary оьлуьв (Nogai) + ru.wiktionary оьлуьв (Ногайский) "оьлуьв — to die (en); глагол: умирать (ru)" IPA: row -в verb style and spelling rules (row оьлтируьв /øltiˈryw, келуьв /keˈlyw)
     nrf: ["mouothi", "mwɔði"],  // en.wiktionary mouothi (Norman, Jersey); en.wiktionary die translation table (Norman mouothi) "mouothi — (Jersey) to die; from Old French morir" https://en.wiktionary.org/wiki/mouothi; IPA: row Jèrriais spelling rules ouo→wɔ, th→ð (row caûque-souothis /koːk swɔði, méthe /mɛð)
+    pon: ["mehla", "meːla"],  // New Pohnpeian-English Dictionary (Rehg et al.) "mehla 1. vi. to die; to stop, of a mechanical object. 2. n. death, wake, funeral" https://www2.hawaii.edu/~rehg/pnp-m.htm; IPA: orthography eh→eː, matching row kemehla 'kill'→kemeːla
+    olo: ["kuolta", "ˈkuolta"],  // VepKar dictionary, lemma 16133 "kuolta, ливвиковское наречие, глагол, фонетические варианты: kuolla (Кондушский); kualta (Неккульский); фразеологизм kuolta omal surmal - умереть своей смертью" http://dictorpus.krc.karelia.ru/ru/dict/lemma/16133; IPA: regular Livvi spelling, initial stress
   }
 };

@@ -642,6 +642,9 @@ WORDS.kill = {
     acf: "plain",
     pdc: "daudijan",
     bnn: "plain",
+    olo: "tappa",
+    esu: "plain",
+    bi: "kill",
   },
   family2: {
     enm: "kill",
@@ -1263,5 +1266,8 @@ WORDS.kill = {
     acf: ["tjwé", "tʃwe"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "tjwé V 1) to kill. Yo tjwé yon bèf épi yon kabwit pou Nwèl.; English–Kwéyòl: kill V tjwé, fè défini, senyen."; IPA: regular orthography (tj=tʃ as in row tjè=tʃɛ)
     pdc: ["deede", "ˈdeːdə"],  // en.wiktionary 'deede' (Pennsylvania German) "deede verb: to kill. Pronunciation /ˈdeːdə/"; IPA: Wiktionary IPA
     bnn: ["mapataz", "mapatað"],  // 原住民族語言線上詞典, 郡群布農語 "mapataz = 殺 ; pataz = 殺" https://e-dictionary.ilrdf.org.tw/; IPA: row rule z→ð (sapuz→sapuð); ma- actor form like row maun 'eat'
+    olo: ["tappua", "ˈtapːua"],  // VepKar Open corpus of Vepsian and Karelian languages, Livvi lemma 18276 "tappua language: Livvi part of speech: Verb ... Russian: убивать, убить English: to kill" https://dictorpus.krc.karelia.ru/en/dict/lemma/18276; IPA: row orthography; geminate written Cː as in row jäiččy /ˈjæitʃːy; ua as in row mua /mua
+    esu: ["tuqutaa", "tuqutaː"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "tuqute- to kill; to choke on a bone (additional K meaning) # tuqutuq 'he choked on a bone' (K usage); tuqutaa 'he killed it or her'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography, double vowel long (row aana /aːna); transitive form because intransitive tuqutuq means 'choked'
+    bi: ["kilim", "kilim"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "hit, kill | kilim | ... | to kill, to hit" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
   }
 };

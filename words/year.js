@@ -713,6 +713,9 @@ WORDS.year = {
     tok: "plain",
     rar: "plain",
     lld: "annus",
+    fit: "ede",
+    ch: "plain",
+    mrj: "ika",
   },
   family2: {
     ar_qur: "am",
@@ -1404,5 +1407,8 @@ WORDS.year = {
     tok: ["sike", "ˈsike"],  // English Wiktionary Appendix:Toki Pona/sike; Lang 2014 pu via lipu Linku "sike: # A round or circular thing ... # A cycle, particularly a year. (pu: 'ADJECTIVE of one year')" https://en.wiktionary.org/wiki/Appendix:Toki_Pona/sike; IPA: Regular Toki Pona orthography, initial stress
     rar: ["mataʻiti", "mataʔiti"],  // POLLEX-Online, EP.MATAFITI, Rarotongan reflex (Buse) "Rarotongan | EP.MATAFITI | Mataʔiti | Year" https://pollex.org.nz/search/?field=entry&query=year; IPA: Row orthography: ʻ=ʔ (aʻi /aʔi/)
     lld: ["an", "aŋ"],  // English Wiktionary (kaikki) Ladin an "an m: year (also ann)" https://en.wiktionary.org/wiki/an; IPA: Row rule: word-final n = ŋ (man /maŋ/, bon /boŋ/)
+    fit: ["vuosi", "ˈʋuosi"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'år' "år (N) (N) vuosi förra året menny vuosi" https://sanat.gtdict-02.uit.no/detail/swe/fit/%C3%A5r.html; IPA: regular orthography, row style v→ʋ
+    ch: ["såkkan", "ˈsɑkkan"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter S "såkkan n. 1) year" https://natibunmarianas.org/s/; IPA: regular orthography, row style
+    mrj: ["и", "i"],  // Горномарийско-русский словарь (dict.fu-lab.ru); Русско-горномарийский словарь 'год' "и ... II и год кок и перви два года тому назад; Russian–Hill Mari: год и, идӓлык" https://dict.fu-lab.ru/pagesearch?word=%D0%B8&dict=174087; IPA: regular orthography
   }
 };

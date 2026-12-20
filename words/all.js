@@ -544,6 +544,11 @@ WORDS.all = {
     lzz: "plain",
     acf: "totus",
     nog: "plain",
+    fit: "plain",
+    olo: "plain",
+    krl: "plain",
+    mrj: "plain",
+    srm: "totus",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1048,5 +1053,10 @@ WORDS.all = {
     lzz: ["ირი", "iri"],  // English Wiktionary (kaikki dump), Laz ირი "ირი (iri) noun: everyone; all. adj: every, any. From Proto-Georgian-Zan *q̇owl- 'all, every'" https://en.wiktionary.org/wiki/ირი; IPA: regular orthography
     acf: ["tout", "tut"],  // Kwéyòl Dictionary (Crosbie, Frank, Leon, Samuel; ed. D. Frank), Ministry of Education, Castries / SIL 2001 (PDF via web.archive.org of dbfrank.net) "tout ADJ 1) all. Vini denmen èk mennen tout sé liv-la. Come tomorrow and bring all the books."; IPA: regular Kwéyòl orthography as used in row (ou=u)
     nog: ["барлык", "barˈlɯq"],  // ru.wiktionary (kaikki ru dump), Nogai барлык "барлык (ногайский, местоимение) — весь" IPA: regular Nogai orthography, row style: к with back vowels = q, final stress (сувык → suˈwɯq)
+    fit: ["kaikki", "ˈkɑikːi"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'alla' "alla (Pron) 1. (Pron) kaikki alla somrar kaiket kesät ... 2. (Pron) kaikin alla sjöng kaikin lauloit" https://sanat.gtdict-02.uit.no/detail/swe/fit/alla.html; IPA: regular orthography, row style geminate kː
+    olo: ["kaikin", "ˈkaikin"],  // VepKar lemma 7984; Russian–Livvi dictionary (Nettidigisanat) 'весь' "kaikin ... местоимение (только множественное число) ... русский: все; Nettidigisanat весь: 4. kaikin все ушли на работу kaikin mendih ruadoh" http://dictorpus.krc.karelia.ru/ru/dict/lemma/7984; IPA: regular orthography
+    krl: ["kaikki", "ˈkɑikːi"],  // VepKar Open corpus dictionary, Karelian Proper lemma 51425 "kai ... местоимение фонетические варианты: kaikk (Дёржанский); kaikki (Новописьменный севернокарельский, ... Вокнаволокский, Кестеньгский, ...) русский: весь" http://dictorpus.krc.karelia.ru/ru/dict/lemma/51425; IPA: regular North Karelian orthography, row style ɑ and kː
+    mrj: ["цилӓ", "tsiˈlæ"],  // Горномарийско-русский словарь and Русско-горномарийский словарь (dict.fu-lab.ru) "цилӓ цилӓ́ весь, все, всякий; Russian–Hill Mari: все (всех, всем, всеми) цилӓ, цилӓн, улыжы, пӹтӹн" https://dict.fu-lab.ru/pagesearch?word=%D1%86%D0%B8%D0%BB%D3%93&dict=174087; IPA: dictionary stress mark цилӓ́ + regular Hill Mari orthography
+    srm: ["túu", "túu"],  // WOLD vocabulary 36, Saramaccan (https://wold.clld.org/word/71312149274737779) "all | túu | t ú/u u | 1. clearly borrowed (also híi)" https://wold.clld.org/vocabulary/34; IPA: WOLD segments; row keeps tone accents in IPA (wáta /wáta) [verifier: Word confirmed: túu 'all', 1. clearly borrowed (also híi 'all'). But the Saramaccan vocabulary is WOLD vocabulary 36, not 34 (34 is Q'eqchi'). Source URL correc]
   }
 };

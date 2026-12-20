@@ -631,6 +631,8 @@ WORDS.sit = {
     ab: "plain",
     frr: "sed",
     nrf: "plain",
+    fit: "istu",
+    bi: "sed",
   },
   family2: {
     acw: "qaad",
@@ -1233,5 +1235,7 @@ WORDS.sit = {
     ab: ["атәара", "atʼʷara"],  // ru.wiktionary (Абхазский), via kaikki.org ru dump "атәара — сесть, садиться" IPA: Source IPA, written the row's way (row атәыҩа /atʼʷəɥa, -тәыла /tʼʷəla); masdar in -ра like the row's ажәра. Stress dropped as in the row.
     frr: ["sate", "ˈsatʰə"],  // en.wiktionary North Frisian 'sate' (Mooring) "sate – (Mooring) to sit [ˈsatʰə]" https://en.wiktionary.org/wiki/sate#North_Frisian; IPA: Wiktionary IPA; aspiration notation matches row släipe /ˈslɛɪ̯pʰə
     nrf: ["assiéthe", "asjɛð"],  // en.wiktionary Norman 'assiéthe' (Jersey) "assiéthe – (Jersey) to sit down, get seated; to sit down, be seated" https://en.wiktionary.org/wiki/assi%C3%A9the; IPA: Row's Jèrriais rules: th=/ð/ (méthe /mɛð, baithe /bɛð), ié=/jɛ/ (pièrre /pjɛr)
+    fit: ["istua", "ˈistuɑ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'sitta' "sitta (V) (V) istua , (V) istuskella ... sitta i fängelse istua fankilassa" https://sanat.gtdict-02.uit.no/detail/swe/fit/sitta.html; IPA: regular orthography
+    bi: ["sidaon", "sidaon"],  // Bislama Spelling Dictionary EN-BI v1.1 "sit down sidaon verb; sit down sitdaon verb" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
   }
 };

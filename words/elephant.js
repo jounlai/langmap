@@ -803,6 +803,8 @@ WORDS.elephant = {
     sid: "plain",
     mrw: "elephas",
     dzg: "plain",
+    olo: "slon",
+    mrj: "slon",
   },
   family2: {
     fi: "elephas",
@@ -1553,5 +1555,7 @@ WORDS.elephant = {
     sid: ["daaniichcho", "daːniːtʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000168 "daaniiʧʧo (daaniichcho), Noun — elephant" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: daaniiʧʧo 'elephant' (daaniichcho). Source author corrected (Yri & Pepper, not Kawachi).]
     mrw: ["alipanti", "alipanti"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "alipanti n elephant (variant alpanti n elephant)" https://www.webonary.org/maranao/; IPA: row orthography rule
     dzg: ["kûun", "kùûn"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kûun ['kùûn'] :: éléphant"; IPA: Dictionary pronunciation field
+    olo: ["slona", "ˈslona"],  // Russian–Livvi dictionary (Giellatekno, Nettidigisanat), lookup слон "слон (N) slona" IPA: Row orthography, initial stress as row
+    mrj: ["слон", "slon"],  // Akusanat (open Uralic dictionary), entry "= слон (N) = … Käännökset: fin norsu (N)" IPA: Regular Cyrillic reading; monosyllable without stress mark as row кек /kek/
   },
 };

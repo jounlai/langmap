@@ -659,6 +659,11 @@ WORDS.see = {
     tvl: "kita",
     lep: "plain",
     iu: "plain",
+    mh: "plain",
+    bi: "plain",
+    ch: "plain",
+    pon: "plain",
+    olo: "nake",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1297,5 +1302,10 @@ WORDS.see = {
     tvl: ["kite", "kite"],  // POLLEX-Online, Tuvaluan reflex of AN *KITE.A (Jackson 2001) "AN.KITE.A | Kite | To see (of eyes), to have sharp vision | (Jsn)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: regular orthography
     lep: ["ᰡᰧ", "ʃi"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰡᰧ "ᰡᰧ \ʃi\ (lepcha, verbe) — Voir." https://fr.wiktionary.org/wiki/ᰡᰧ; IPA: pronunciation stated in the entry; bare verb root as in row eat ᰙᰨ /zo
     iu: ["ᑕᑯ-", "taku"],  // fr.wiktionary (kaikki fr dump), Inuktitut taku- "taku- (ᑕᑯ-) \taku\ — Voir, regarder, observer. Ex. ᐃᓄᒃ ᕿᒻᒥᒥᒃ ᑕᑯᕗᖅ." https://fr.wiktionary.org/wiki/taku-; IPA: pronunciation stated in the entry; verb stem with hyphen like row eat ᓂᕆ- /niʁi
+    mh: ["lelo", "lʲɛlʲɛw"],  // Marshallese-English Online Dictionary (MOD) "lelo {lelew}. Dial. W: ello {yellew}, E: lelo {lelew}. v. intr., tr. lo(e) ... see; detect; discover; find; get; recover" https://ling.lll.hawaii.edu/dicts/MOD/MED2L.htm; IPA: MED phonemic {lelew}; l→lʲ, e→ɛ per row mapping. Intransitive (Eastern) form, like row m̧ōn̄ā/idaak
+    bi: ["lukim", "lukim"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "lukim — verb — look at / see look" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface (cf. laekem/laekem)
+    ch: ["liʼiʼ", "liʔiʔ"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "see — li’i’" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: ’→ʔ
+    pon: ["kilang", "kilaŋ"],  // New Pohnpeian-English Dictionary (Rehg et al.) "kilang vt. to see, discern, look at, observe, examine. – kileng-, vi." https://www2.hawaii.edu/~rehg/pnp-k.htm; IPA: orthography: ng→ŋ
+    olo: ["nähtä", "ˈnæhtæ"],  // VepKar dictionary, lemma 10425 "nähtä, ливвиковское наречие, глагол, произношение: nähtä ... понятие: видеть" http://dictorpus.krc.karelia.ru/ru/dict/lemma/10425; IPA: source pronunciation nähtä; ä→æ as in row pestä→ˈpestæ
   }
 };

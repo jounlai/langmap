@@ -568,6 +568,11 @@ WORDS.seed = {
     csb: "sehmn",
     acf: "plain",
     frr: "sediz",
+    fit: "sehmn",
+    bi: "plain",
+    crs: "sehmn",
+    wls: "plain",
+    tvl: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1103,5 +1108,10 @@ WORDS.seed = {
     csb: ["semiã", "ˈsɛmjã"],  // en.wiktionary semiã (Kashubian) via kaikki "semiã noun /ˈsɛ.mjã/: seed" https://kaikki.org/dictionary/Kashubian/; IPA: Wiktionary pronunciation
     acf: ["gwenn", "ɡwɛ̃n"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "gwenn N 1) seed. I achté gwenn mi pou planté. He bought corn seeds to plant. 2) testicle." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography; -enn = ɛ̃n as in row's balenn balɛ̃n, simenn simɛ̃n
     frr: ["sädj", "sɛdʲ"],  // en.wiktionary North Frisian 'sädj' (Mooring) "sädj – (Mooring) seed" https://en.wiktionary.org/wiki/s%C3%A4dj; IPA: Row's Mooring spelling rules: ä=/ɛ/ (bärj /bɛrj), dj=/dʲ/ (gödj /ɡœdʲ, blödj /blœdʲ)
+    fit: ["siemen", "ˈsiemen"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup frö "frö (N) (N) siemen sätta ut frön åt fåglarna panna linnuile siemeniä" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=frö; IPA: Row orthography
+    bi: ["sid", "sid"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "seed sid noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
+    crs: ["semans", "semãs"],  // WOLD Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 'the seed' "SeychellesCreole the seed | semans | s e m ã s (also perl 'grain')" https://wold.clld.org/vocabulary/7; IPA: WOLD segments s e m ã s; nasal ã as row manman /mãmã/
+    wls: ["tega", "teŋa"],  // POLLEX-Online, East Uvean reflex (Bataillon) "PN.TEGA.1C | Tega | Seed | (Btn)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Polynesian orthography g = ŋ (as sibling row tvl logo /loŋo/)
+    tvl: ["tega", "teŋa"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.TEGA.1C | Tega | Seed; core of breadfruit | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography, g = ŋ as row logo /loŋo/
   }
 };

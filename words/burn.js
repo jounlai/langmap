@@ -547,6 +547,8 @@ WORDS.burn = {
     tvl: "plain",
     wls: "plain",
     chk: "plain",
+    bi: "brinnan",
+    mh: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1060,5 +1062,7 @@ WORDS.burn = {
     tvl: ["paku", "paku"],  // POLLEX-Online, Tuvalu "MP.PAKU.B | Paku | Burn | (Rby)" https://pollex.org.nz/language/tuvalu/; IPA: row orthography, letters read as written
     wls: ["vela", "vela"],  // POLLEX-Online, East Uvea (Rensch) "OC.WELA.A | Vela, vela/vela, ve/vela | Bruler | (Rch)" https://pollex.org.nz/language/east-uvea/; IPA: row orthography, letters read as written
     chk: ["pwich", "pʷitʃ"],  // en.wiktionary pwich (Chuukese) "pwich — Verb: (intransitive) to burn; Adjective: hot, warm" https://en.wiktionary.org/wiki/pwich; IPA: row orthography pw→pʷ, ch→tʃ; source gives both senses (homonym with hot)
+    bi: ["bon", "bon"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "bon / verb / burn (also bonem verb 'to burn')" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography = IPA as in row
+    mh: ["bwil", "pˠilʲ"],  // Marshallese-English Dictionary (MED, Abo et al.) "bwil₁ {bil}. ... burn; hot; fever; temperature. 'Ebwil nuknuk ko.' The clothes are burning." http://www.trussel2.com/MOD/MED2B.htm; IPA: Bender phonemes {bil} via Wiktionary mh-ipa-rows phonemic /pˠilʲ/
   }
 };

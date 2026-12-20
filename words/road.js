@@ -736,6 +736,7 @@ WORDS.road = {
     ltg: "plain",
     dru: "plain",
     trv: "plain",
+    fit: "teje",
   },
   family2: {
     it_dan: "camminus",
@@ -1459,5 +1460,6 @@ WORDS.road = {
     ltg: ["ceļš", "tsʲɛlʲʃ"],  // en.wiktionary 'ceļš' (Latgalian), also road/translations "ceļš noun: road, way. Pronunciation [ˈt͡sʲɛ̀lʲʃ]"; IPA: Wiktionary IPA, tone mark and tie dropped to row style (monosyllables unstressed)
     dru: ["kadadalranane", "kadadaɭananə"],  // 原住民族語言線上詞典, 霧台魯凱語 "kadadalranane = 路" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, e→ə
     trv: ["elug", "əluɡ"],  // 原住民族語言線上詞典, 太魯閣語 (elug = 道路) "elug = 道路 ; eleelug = 路" https://e-dictionary.ilrdf.org.tw/; IPA: row rule g→ɡ; initial e kept as e (row meekan→meekan) [verifier: ILRDF confirms elug = 道路. The draft kept e as /e/, but in Truku spelling e is the schwa. Most of the row writes initial e as ə (embiyax→əmbijax, empusal→əmpusal]
+    fit: ["tie", "ˈtie"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'väg' "väg (N) ... 3. (N) tie ... Jag mötte en präst på vägen. Vasthaan tuli tien päälä pappi." https://sanat.gtdict-02.uit.no/detail/swe/fit/v%C3%A4g.html; IPA: regular orthography
   }
 };

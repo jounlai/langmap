@@ -621,6 +621,9 @@ WORDS.breast = {
     tyv: "plain",
     ssy: "plain",
     cr: "plain",
+    mh: "plain",
+    crs: "plain",
+    vro: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1216,5 +1219,8 @@ WORDS.breast = {
     tyv: ["эмиг", "eˈmiɣ"],  // Тенишев Э.Р. (ред.), Тувинско-русский словарь (1968) ""эмиг 1) грудь; 2) вымя; ◊ эмиг уруг грудной ребёнок."" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row conventions: э = e (эки /eˈki/), final г = ɣ (изиг /ɪˈzɪɣ/, уруг /uˈruɣ/), final stress
     ssy: ["angu", "anɡu"],  // Rosetta Project, Saho Swadesh List ""breast: angu"" https://archive.org/details/rosettaproject_ssy_swadesh-1; IPA: row writes ng as /nɡ/ (angud /anɡud/)
     cr: ["ᒥᑐᐦᑑᓯᒼ", "mitohtoːsim"],  // itwêwina (CW, MD, AECD); same form as existing crk cell "mitohtôsim (alt. mitôhtôsim, tohtôs) — female breast CW; The breast. MD; a breast AECD" https://itwewina.altlab.app/search?q=breast; IPA: SRO → IPA, identical to crk row cell
+    mh: ["ittūt", "jitˠtˠitˠ"],  // Marshallese-English Dictionary (MED, Abo et al.) "ittūt {yittit}. Dial. W, E: tūttūt ... breast; nipple; teat. 'Emṃan dānnin ittūt ñan niñniñ.' Breast milk is good for babies." http://www.trussel2.com/MOD/MED2I.htm; IPA: Bender phonemes {yittit} via Wiktionary mh-ipa-rows phonemic /jitˠtˠitˠ/
+    crs: ["tete", "tete"],  // WOLD, Seychelles Creole vocabulary "the breast | tete | t e t e (also totot; tete also 'the udder')" https://wold.clld.org/; IPA: WOLD segments t e t e
+    vro: ["nisa", "ˈnisɑ"],  // Võro–Estonian–Võro dictionary, synaq.org "rind → rõnd ...; nis|a -a -sa ... 'ema annab lapsele rinda' = imä nisatas last v and latsõlõ nissa" https://synaq.org/index.php?vaade=raamat&syna=rind&suund=ev; IPA: regular orthography as in row (kala /ˈkɑlɑ)
   }
 };

@@ -448,6 +448,12 @@ WORDS.electricity = {
     tyv: "plain",
     mdf: "amber",
     acf: "flow",
+    fit: "spark",
+    ch: "amber",
+    bi: "amber",
+    olo: "spark",
+    krl: "spark",
+    lad: "amber",
   },
   family2: {
     am: "flow",
@@ -866,6 +872,12 @@ WORDS.electricity = {
         tyv: "plain",
         mdf: "loan",
         acf: "loan",
+        fit: "own",
+        ch: "loan",
+        bi: "loan",
+        olo: "own",
+        krl: "own",
+        lad: "loan",
       },
       family2: {
         de: "shift",
@@ -1280,6 +1292,12 @@ WORDS.electricity = {
         tyv: "plain",
         mdf: "elektr",
         acf: "korent",
+        fit: "plain",
+        ch: "elektr",
+        bi: "elektr",
+        olo: "plain",
+        krl: "plain",
+        lad: "elektr",
       },
       family2: {
         am: "korent",
@@ -1698,5 +1716,11 @@ WORDS.electricity = {
     tyv: ["сайгылгаан", "sajɣɯlˈɣaːn"],  // Russian Wiktionary (kaikki ru dump), Tuvan сайгылгаан "сайгылгаан noun: физ. электричество" IPA: regular Tuvan orthography: ы=ɯ, intervocalic г=ɣ, final stress as row ужар uˈʒar
     mdf: ["электричества", "elʲəktʲrʲitʃəstva"],  // Akusanat, entry "электричества, phonet eľəkťŕičəstva; fin sähkö" IPA: source phonetic transcription
     acf: ["kouwan", "kuwã"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "kouwan N 1) current. 2) current, electricity. Nou pa ni kouwan. / English index: electricity N kouwan." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (ou = u, an = ã)
+    fit: ["sähkö", "ˈsæhkø"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'elektricitet' "elektricitet (N) 1. (N) sähku Je , (N) sähkö Je,Kie,To Strömmen har gått. Sähkö oon poijessa." https://sanat.gtdict-02.uit.no/detail/swe/fit/elektricitet.html; IPA: regular orthography
+    ch: ["ilektrisidå", "ilektɾisiˈdɑ"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter I "ilektrisidå n. electricity" https://natibunmarianas.org/i/; IPA: regular orthography; final stress of the Spanish source electricidad
+    bi: ["lektrik", "lektrik"],  // Bislama Spelling Dictionary EN-BI v1.1 "electric lektrik noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
+    olo: ["sähkö", "ˈsæhkø"],  // VepKar Open corpus dictionary, Livvi lemma 17714 "sähkö существительное электричество, электроэнергия (33 examples)" http://dictorpus.krc.karelia.ru/ru/dict/lemma/17714; IPA: regular orthography, ä→æ ö→ø as row
+    krl: ["šähkö", "ˈʃæhkø"],  // VepKar Open corpus dictionary, Karelian Proper lemma 75326 "šähkö язык: карельский: собственно карельское наречие ... русский: электричество Примеры (35)" http://dictorpus.krc.karelia.ru/ru/dict/lemma/75326; IPA: regular orthography, š→ʃ as row (mušta ˈmuʃtɑ)
+    lad: ["elektrisita", "elektɾisita"],  // Diksionario de Ladinokomunita (Orgun & Tinoco) "elektrisita: electricity." https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular orthography
   }
 };

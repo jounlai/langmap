@@ -680,6 +680,9 @@ WORDS.grass = {
     olo: "plain",
     alt: "ot",
     nog: "ot",
+    bi: "grasaz",
+    crs: "herba",
+    vro: "plain",
   },
   family2: {
     pt: "plain",
@@ -1330,5 +1333,8 @@ WORDS.grass = {
     olo: ["heiny", "ˈhei̯nʲy"],  // English Wiktionary (kaikki) Livvi heiny "heiny noun: 1. hay 2. grass; IPA /ˈhei̯nʲy/" https://en.wiktionary.org/wiki/heiny; IPA: Source IPA
     alt: ["от", "ot"],  // English Wiktionary (kaikki) Southern Altai от (Etymology 2) "от noun: grass. From Proto-Turkic *ot ('grass') — separate entry from от 'fire' < *ōt" IPA: Regular Cyrillic reading as row (кӧк /køk/)
     nog: ["от", "ot"],  // English Wiktionary (kaikki) Nogai от (Etymology 2) "от noun: grass, weed. From Proto-Turkic *ot. (separate from от 'fire' < *ōt)" IPA: Regular Cyrillic reading as row (ийт /ijt/)
+    bi: ["gras", "ɡras"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "gras / noun / grass" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography, g→ɡ as in row (ɡraon)
+    crs: ["lerb", "lɛːb"],  // WOLD, Seychelles Creole vocabulary "the grass | lerb | l ɛː b" https://wold.clld.org/; IPA: WOLD segments l ɛː b (same r-vocalisation style as row flɛː, lekɔːs)
+    vro: ["hain", "hɑin"],  // Võro–Estonian–Võro dictionary, synaq.org (comp. Jüvä Sullõv et al.) "rohi → hain haina .haina ... 'soe vihm paneb rohu haljendama' = lämmi vihm pand haina haľõtama" https://synaq.org/index.php?vaade=raamat&syna=rohi&suund=ev; IPA: regular Võro orthography as in row (a→ɑ, e.g. sau /sɑu, päiv /pæiv)
   }
 };

@@ -490,6 +490,9 @@ WORDS.round = {
     tsz: "plain",
     her: "plain",
     vro: "plain",
+    fit: "penara",
+    ch: "rotundus",
+    bi: "rotundus",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -939,5 +942,8 @@ WORDS.round = {
     tsz: ["uirhipiti", "wiɽipiti"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "uirhipiti [uilipiti] redondo / redondo uirhipiti" https://archive.org/details/purepechadiccionario; IPA: rh = ɽ and u before a vowel = w, as in the row (uarhini /waɽini/)
     her: ["putuputu", "putuputu"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "putuputu, Adj., rund, d. h. kugelförmig; ehi eputuputu die runde Erde" https://archive.org/details/grammatikdesotji00viehuoft; IPA: letters as written, as in the row (omboroto /omboroto/)
     vro: ["ümärik", "ˈymærik"],  // Võro–Estonian dictionary synaq.org "ümmargune → tsõõrik, tsõõrikanõ, ümärik, höörik; ümmargune nagu pall – ümärik niguq palľ" https://synaq.org/dict/index.php?vaade=raamat&syna=%C3%BCmmargune&suund=ev; IPA: Regular Võro orthography (ü=/y/, ä=/æ/), initial stress as in row
+    fit: ["pyöreä", "ˈpyøreæ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'rund' "rund (A) 1. (A) pyöreä , (A) ymmyrainen Je , (A) ymmyrkäinen" https://sanat.gtdict-02.uit.no/detail/swe/fit/rund.html; IPA: regular orthography
+    ch: ["ridondu", "ɾiˈdondu"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter R "ridondu n. circle; adj. round (variant aridondu adj. round, circular, spherical)" https://natibunmarianas.org/r/; IPA: regular orthography, row r→ɾ
+    bi: ["raon", "raon"],  // Bislama Spelling Dictionary EN-BI v1.1 "round raon adjective" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography (row graon ɡraon)
   }
 };

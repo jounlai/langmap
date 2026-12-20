@@ -623,6 +623,8 @@ WORDS.give = {
     rar: "plain",
     wls: "plain",
     nrf: "deh",
+    fit: "emta",
+    bi: "geb",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1219,5 +1221,7 @@ WORDS.give = {
     rar: ["ʻōronga", "ʔoːɾoŋa"],  // POLLEX-Online, TA.HOROGA, Rarotongan reflex "Rarotongan | TA.HOROGA | ʔOoronga | Give something (e.g. a present, permission, information); generous" https://pollex.org.nz/search/?field=entry&query=give; IPA: Row orthography: ʻ=ʔ, macron=long (māmā /maːmaː/), r=ɾ, ng=ŋ
     wls: ["foaki", "foaki"],  // POLLEX-Online, AN.FOAKI, East Uvea reflex "East Uvea | AN.FOAKI | Foaki | Give" https://pollex.org.nz/search/?field=entry&query=give; IPA: Transparent Wallisian orthography
     nrf: ["donner", "dɔne"],  // English Wiktionary (kaikki) Norman donner, tagged Jersey "donner (Jersey) to give (also bailli; Guernsey baillier, dounnaïr)" https://en.wiktionary.org/wiki/donner; IPA: Regular Jèrriais -er infinitive reading
+    fit: ["antaa", "ˈɑntɑː"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup ge "ge (V) 1. (V) antaa … ge med sig antaa perhiin" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=ge; IPA: Row orthography (aa = ɑː as in maa /mɑː/)
+    bi: ["givim", "ɡivim"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "give givim verb" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling (g = ɡ as gud /ɡud/)
   }
 };

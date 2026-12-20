@@ -429,6 +429,7 @@ WORDS.newspaper = {
     ksh: "news",
     bnn: "news",
     oj: "plain",
+    bi: "newssheet",
   },
   family2: {
     ar: "leaf",
@@ -821,6 +822,7 @@ WORDS.newspaper = {
         ksh: "shift",
         bnn: "loan",
         oj: "plain",
+        bi: "own",
       },
       family2: {
         gu: "loan",
@@ -1201,6 +1203,7 @@ WORDS.newspaper = {
         ksh: "zeitung",
         bnn: "shinbun",
         oj: "plain",
+        bi: "newspaper",
       },
       family2: {
         ar: "plain",
@@ -1595,5 +1598,6 @@ WORDS.newspaper = {
     ksh: ["Zeidung", "ˈtsaɪdʊŋ"],  // koelsch-woerterbuch.de 'Zeidung' ""Zeidung Kölsch – Zeitung Hochdeutsch"" https://www.koelsch-woerterbuch.de/; IPA: row orthography rules: Z = ts (Zucker /ˈtsʊkɐ/), ei = aɪ (Stein /ʃtaɪn/, Schnei /ʃnaɪ/), u before ng = ʊ, ng = ŋ
     bnn: ["sinbung", "sinbuŋ"],  // 原住民族語言線上詞典, 郡群布農語 "sinbung | 郡群布農語 | 新聞；報紙" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule ng→ŋ
     oj: ["babaamaajimoo-mazinaʼigan", "babaːmaːdʒimoː mazinaʔiɡan"],  // Ojibwe People's Dictionary "newspaper — babaamaajimoo-mazina'igan ni a newspaper" https://ojibwe.lib.umn.edu/search?q=newspaper&type=english; IPA: row orthography: doubled vowel → ː, j→dʒ, ʼ→ʔ (row mazinaʼigan /mazinaʔiɡan)
+    bi: ["niuspepa", "niuspepa"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "niuspepa / noun / newspaper" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular Bislama orthography; row writes IPA = spelling (wota /wota)
   }
 };

@@ -683,6 +683,9 @@ WORDS.neck = {
     tay: "plain",
     wls: "plain",
     kjh: "boyin",
+    fit: "kaklas",
+    ch: "plain",
+    bi: "hnakko",
   },
   family2: {
     fax: "collum",
@@ -1345,5 +1348,8 @@ WORDS.neck = {
     tay: ["qlwit", "qlwit"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "qlwit | 賽考利克泰雅語 | 頸子" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
     wls: ["uʻa", "uʔa"],  // POLLEX-Online, East Uvea (Rensch), OC.UQA.1A "OC.UQA.1A | Uʔa | Gosier, cou; gourmand | (Rch)" https://pollex.org.nz/language/east-uvea/; IPA: glottal stop written ʻ as in row faʻē /faʔeː; initial glottal as in PN *uqa reflex [verifier: POLLEX gives East Uvea Uʔa 'Gosier, cou' with no initial glottal; POLLEX does write initial ʔ for East Uvea where present (ʔAfua, ʔAka), so the added initial ʻ ]
     kjh: ["мойын", "moˈjɯn"],  // ru.wiktionary мойын (Хакасский), via kaikki.org "мойын — сущ.; анат. шея (шейный)" IPA: regular Cyrillic reading with final stress as row (row харын /xaˈrɯn)
+    fit: ["kaula", "ˈkɑulɑ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'hals' "hals (N) 1. (N) kurkku ... 2. (N) kaula Halsduk viras runt halsen. Kaulan ympäri käärithään kaulahuivi." https://sanat.gtdict-02.uit.no/detail/swe/fit/hals.html; IPA: regular orthography, row style a→ɑ
+    ch: ["agåʼgaʼ", "aˈɡɑʔɡaʔ"],  // Revised Chamorro-English Dictionary (IKNM/KAM, revision of Topping, Ogo & Dungca 1975), letter A "agå'ga' n. neck, throat" https://natibunmarianas.org/a-2/; IPA: regular Chamorro orthography as in row (å→ɑ, ʼ→ʔ, penultimate stress)
+    bi: ["nek", "nek"],  // Bislama Spelling Dictionary EN-BI v1.1 "neck nek noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
   }
 };

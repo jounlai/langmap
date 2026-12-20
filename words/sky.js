@@ -702,6 +702,9 @@ WORDS.sky = {
     mh: "langic",
     pon: "langic",
     tok: "plain",
+    esu: "plain",
+    trv: "plain",
+    bi: "sky",
   },
   family2: {
     hi: "akasa",
@@ -1377,5 +1380,8 @@ WORDS.sky = {
     mh: ["lan̄", "lʲæŋ"],  // English Wiktionary (kaikki dump) Marshallese lan̄, phonemic transcription (Bender system) "lan̄ noun: sky; IPA [lʲɑŋ], /lʲæŋ/" https://en.wiktionary.org/wiki/lan̄; IPA: Source phonemic IPA, matching row's Bender-style phonemic (aļ /ɰælˠ)
     pon: ["lahng", "laːŋ"],  // English Wiktionary, Pohnpeian lahng (from Proto-Micronesian *laŋi) "lahng (third-person singular langi): sky; heaven; bad weather. IPA /lɐːŋ/" https://en.wiktionary.org/wiki/lahng; IPA: Row orthography rule ah=aː (mwahu /mʷaːu/, ahi /aːi/), ng=ŋ; source gives /lɐːŋ/
     tok: ["sewi", "ˈsewi"],  // English Wiktionary Appendix:Toki Pona/sewi; lipu Linku (api.linku.la) core word sewi "sewi: # top, up, sky # overside, area above # peak, highest point; Linku: 'up, top, above, highest part'" https://en.wiktionary.org/wiki/Appendix:Toki_Pona/sewi; IPA: Regular Toki Pona orthography, initial stress as row (ˈseli)
+    esu: ["qilak", "qilak"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "qilak sky; heaven; ceiling" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography letters read as written
+    trv: ["karat", "kaɾat"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "Karat = 天空" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography r→ɾ
+    bi: ["skae", "skae"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "sky | skae | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography, ae as in row aelan /aelan
   }
 };

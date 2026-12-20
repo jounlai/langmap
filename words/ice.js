@@ -558,6 +558,7 @@ WORDS.ice = {
     lad: "bur",
     alt: "bur",
     yrk: "plain",
+    crs: "glacies",
   },
   family2: {
     vi_s: "bing",
@@ -1084,5 +1085,6 @@ WORDS.ice = {
     lad: ["buz", "buz"],  // en.wiktionary Ladino 'buz' (from Turkish buz) "buz (noun) – ice" https://en.wiktionary.org/wiki/buz#Ladino; IPA: Phonemic Aki Yerushalayim orthography (z=/z/), as row nariz /naˈɾiz
     alt: ["мус", "mus"],  // en.wiktionary Southern Altai 'мус' "мус (noun) – ice" IPA: Regular Altai Cyrillic reading, monosyllable
     yrk: ["салаба", "salaba"],  // en.wiktionary Tundra Nenets 'салаба' "салаба (noun) – ice [sʌɫʌbʌ]" IPA: Wiktionary phonetic [sʌɫʌbʌ] normalised to the row's phonemic style (яха /jaxa)
+    crs: ["glason", "ɡlasɔ̃"],  // WOLD (World Loanword Database), Seychelles Creole vocabulary (Bakker) "the ice | glason | g l a s ɔ̃ | 5. no evidence for borrowing (also ays, clearly borrowed)" https://wold.clld.org/; IPA: WOLD segments g l a s ɔ̃
   }
 };

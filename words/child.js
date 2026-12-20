@@ -696,6 +696,8 @@ WORDS.child = {
     crk: "plain",
     cr: "plain",
     frr: "barna",
+    mh: "plain",
+    crs: "infans",
   },
   family2: {
     krc: "bala",
@@ -1371,5 +1373,7 @@ WORDS.child = {
     crk: ["ᐊᐚᓯᐢ", "awaːsis"],  // itwêwina (CW, AECD, MD) "awâsis — Naming word ... child CW AECD MD; a tot AECD" https://itwewina.altlab.app/search?q=awâsis; IPA: SRO → IPA, â=aː
     cr: ["ᐊᐚᓯᐢ", "awaːsis"],  // itwêwina (CW, AECD, MD) "awâsis — child CW AECD MD" https://itwewina.altlab.app/search?q=awâsis; IPA: SRO → IPA, â=aː
     frr: ["bjarn", "bʝaɐ̯n"],  // English Wiktionary (kaikki) North Frisian bjarn, tagged Mooring "bjarn n (plural bjarne) (Mooring) child; IPA [bʝaɐ̯n]" https://en.wiktionary.org/wiki/bjarn; IPA: Source IPA (Mooring, the row's variety)
+    mh: ["ajri", "ɰætʲrˠij"],  // Marshallese-English Online Dictionary (MOD) "ajri {hajriy}. v. intr.; n. inal. ajriū ... child; kid; toddler." https://ling.lll.hawaii.edu/dicts/MOD/MED2A.htm; IPA: MED phonemic {hajriy}; h→ɰ, j→tʲ, r→rˠ per row mapping (cf. raij {rahyij}→rˠæɰjitʲ)
+    crs: ["zanfan", "zãfã"],  // WOLD, Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 2.27 the child "the child: zanfan, segments z ã f ã, < French les enfants (also piti, marmay, toto)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments z ã f ã; row writes nasal vowels as ã (manman→mãmã)
   }
 };

@@ -587,6 +587,10 @@ WORDS.nail = {
     bnn: "kuskus",
     tay: "plain",
     trv: "kuskus",
+    mh: "plain",
+    bi: "plain",
+    ch: "plain",
+    pon: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1143,5 +1147,9 @@ WORDS.nail = {
     bnn: ["kuskus", "kuskus"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "kuskus = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     tay: ["kamit", "kamit"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "kamit = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     trv: ["kukuh", "kukuh"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "kukuh = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    mh: ["akki", "ɰækkij"],  // Marshallese-English Online Dictionary (MOD) "akki {hakkiy}. Also akūk {hakik}. ... fingernail; toenail; claw; talon." https://ling.lll.hawaii.edu/dicts/MOD/MED2A.htm; IPA: MED phonemic {hakkiy}; initial h→ɰ as in row aļ→ɰælˠ, y→j as in row n̄i→ŋij
+    bi: ["fingganel", "fiŋɡanel"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "fingganel — noun — fingernail" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; ngg→ŋɡ as in row fingga→fiŋɡa
+    ch: ["påpakis", "pɑpakis"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "fingernail påpakis" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: å→ɑ as in row hånom→ˈhɑnom; stress left unmarked (row has unmarked cells, e.g. katu)
+    pon: ["kihk", "kiːk"],  // New Pohnpeian-English Dictionary (Sohl, Rehg, Andreas; www2.hawaii.edu/~rehg, via Wayback) "kihk n. (3sg. kiki) nail, as a finger or toenail; hoof, of a four legged animal." https://www2.hawaii.edu/~rehg/pnp-k.htm; IPA: Pohnpeian orthography: Vh = long vowel, as in row pihl→piːl
   }
 };

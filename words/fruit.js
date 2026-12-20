@@ -593,6 +593,11 @@ WORDS.fruit = {
     acf: "fructus",
     xal: "plain",
     rar: "buaq",
+    fit: "plain",
+    ch: "plain",
+    olo: "fructus",
+    mrj: "plain",
+    lad: "fructus",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1153,5 +1158,10 @@ WORDS.fruit = {
     acf: ["fwi", "fwi"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "fwi1 (var: fwitaj) N fruit. Yo ka vann tout sòt kalté fwi bò laplas. [< Fr. fruit]" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
     xal: ["ург", "urɡə"],  // ru.wiktionary (kaikki ru dump), Kalmyk ург "ург (калмыцкий, существительное) — 1. плод; 2. родственник" IPA: regular orthography, row style for final -нг/-рг cluster (уңг → uŋɡə)
     rar: ["ʻua", "ʔua"],  // POLLEX-Online, Rarotongan reflex of AN *FUA.3A, citing Buse 1995 Cook Islands Maori Dictionary "AN.FUA.3A | ʔUa | Fruit | (Bse)" https://pollex.eva.mpg.de/language/rarotongan/; IPA: regular orthography; ʻ = ʔ as in row aʻi → aʔi
+    fit: ["hetelmä", "ˈhetelmæ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'frukt' "frukt (N) (N) frykti , (N) hetelmä" https://sanat.gtdict-02.uit.no/detail/swe/fit/frukt.html; IPA: regular orthography
+    ch: ["tinekchaʼ", "tiˈnektʃaʔ"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter T "tinekcha' n. fruit (on a plant), puncture" https://natibunmarianas.org/t/; IPA: regular orthography, ch→tʃ
+    olo: ["fruktu / puunandin", "ˈfruktu / ˈpuːnandin"],  // Russian–Livvi dictionary (Giellatekno Nettidigisanat) 'фрукт'; VepKar lemma 11671 fruktu "фрукт (N) puunandin сушёные фрукты kuivatut puunandimet fruktu; VepKar: fruktu ... русский: фрукт ... Kylläl oli vai kaikenluadustu fruktua" https://sanat.gtdict-02.uit.no/detail/rus/olo/%D1%84%D1%80%D1%83%D0%BA%D1%82.html; IPA: regular orthography
+    mrj: ["кӹцкӹ", "ˈkɯtskɯ"],  // Горномарийско-русский словарь; Русско-горномарийский словарь 'плод' (dict.fu-lab.ru) "кӹцкӹ кӹ́цкӹ 1) ягоды черёмухи 2) собир. фрукты шукы йиш кӹцкӹ улы есть много фруктов; Russian–Hill Mari: плод 1) кӹцкӹ 2) плод" https://dict.fu-lab.ru/pagesearch?word=%D0%BA%D3%B9%D1%86%D0%BA%D3%B9&dict=174087; IPA: dictionary stress mark + orthography (ӹ→ɯ as row)
+    lad: ["fruta", "fɾuta"],  // Diksionario de Ladinokomunita, Djudeo-Espanyol a Inglez (Orgun & Tinoco) "fruta: fruit." https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular Aki Yerushalayim orthography, row style (madɾe)
   }
 };

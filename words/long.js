@@ -466,7 +466,7 @@ WORDS.long = {
     tly: "plain",
     to: "loa",
     toi: "plain",
-    tpi: "plain",
+    tpi: "dlongh",
     tpn: "plain",
     tr: "urin",
     tru: "arak",
@@ -639,6 +639,11 @@ WORDS.long = {
     oj: "plain",
     iu: "plain",
     tok: "plain",
+    fit: "pitka",
+    ch: "plain",
+    bi: "dlongh",
+    lad: "largus",
+    crs: "dlongh",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1252,5 +1257,10 @@ WORDS.long = {
     oj: ["ginwaa", "ɡinwaː"],  // Ojibwe People's Dictionary (Univ. of Minnesota), English search 'long' "● LONG — long — ginwaa vii — it is long, is tall" https://ojibwe.lib.umn.edu/search?q=long&type=english; IPA: double-vowel orthography, regular (aa = aː), row style as michaa → mitʃaː
     iu: ["ᑕᑭᔪᖅ", "takijuq"],  // fr.wiktionary (kaikki fr dump), Inuktitut takijuq "takijuq (ᑕᑭᔪᖅ) \takijʊq\ — Long, grand. Ex. ᕿᔪᒃ ᑕᑭᔪᖅ. Qijuk takijuq." https://fr.wiktionary.org/wiki/takijuq; IPA: pronunciation stated in the entry, ʊ written u as in row
     tok: ["suli", "ˈsuli"],  // Linku (lipu Linku) word data, pu definition and ku survey "suli — big, heavy, large, long, tall, wide; important, relevant (ku: long 69%)" https://linku.la/words/suli; IPA: regular Toki Pona orthography, first-syllable stress as in row; same word as the row's big (homonym lock: big/long)
+    fit: ["pitkä", "ˈpitkæ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'lång' "lång (A) 1. (A) pikta Je , (A) pitka Je , (A) pitkä Je,Kie,To" https://sanat.gtdict-02.uit.no/detail/swe/fit/l%C3%A5ng.html; IPA: regular orthography, row style ä→æ
+    ch: ["anåkkuʼ", "aˈnɑkkuʔ"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter A "anåkku' adj. long, extended in time or length, not short" https://natibunmarianas.org/a-2/; IPA: regular orthography; row writes geminates doubled (akkaʔ)
+    bi: ["longfala", "loŋfala"],  // Bislama Spelling Dictionary EN-BI v1.1 "long longfala adjective" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography (ng→ŋ as row dring driŋ)
+    lad: ["largo", "laɾɣo"],  // Diksionario de Ladinokomunita (Orgun & Tinoco) "largo/a: long." https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular orthography, g→ɣ after vowel/r as row (aɣwa, fweɣo)
+    crs: ["long", "lɔ̃ɡ"],  // WOLD vocabulary 7, Seychelles Creole "long | long | l ɔ̃ g | < French long" https://wold.clld.org/vocabulary/7; IPA: WOLD segments
   }
 };

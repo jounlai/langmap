@@ -651,6 +651,9 @@ WORDS.tail = {
     cr: "plain",
     xal: "plain",
     yrk: "plain",
+    bi: "tagla",
+    lad: "cauda",
+    tvl: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1281,5 +1284,8 @@ WORDS.tail = {
     cr: ["ᐅᓱᕀ", "osoj"],  // itwêwina (Wolvengrey, Cree: Words 2001) "osoy — -soy- tail" https://itwewina.altlab.app/search?q=osoy; IPA: SRO osoy; final y → ᕀ /j
     xal: ["сүл", "syl"],  // en.wiktionary Kalmyk 'сүл' "сүл (noun) – tail /sylʲ/" IPA: Wiktionary /sylʲ/, written without palatal mark per row style (күн /kyn)
     yrk: ["тэвӑ", "tæwə"],  // en.wiktionary Tundra Nenets тэвӑ (Pyrerka 1948 p. 299; Tereshchenko 1965/2005) "тэва (noun) – tail (of a land animal) [tæwə]" IPA: Wiktionary [tæwə] in row's phonemic style as якэ /jɑkæ) [verifier: The word is confirmed: 'tail (of a land animal)' [tæwə]. The lemma is spelled тэвӑ with reduced ӑ, and the row writes ӑ and renders it ə (намдӑсь /namdəsʲ), so ]
+    bi: ["tel", "tel"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "tel / noun / tail" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography = IPA as in row
+    lad: ["kola", "ˈkola"],  // Diksionario de Ladinokomunita (Orgun & Tinoco), https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf "kóla: tail, end, queue. Eg.: Lo ke le dishe, lo tomo por la kola."; IPA: regular orthography; stress from dictionary accent kóla [verifier: Confirmed: 'kóla: tail, end, queue.' The row leaves out stress accents on regular words (kavesa, montanya), so kola is right. Only the URL is added.]
+    tvl: ["velo", "velo"],  // POLLEX (Polynesian Lexicon Project), Tuvalu, set NP.WAELO (source Rby) "NP.WAELO | Velo | Tail (not of fish) | (Rby)" https://pollex.eva.mpg.de/; IPA: regular Tuvaluan orthography = IPA as in row (vai /vai)
   }
 };

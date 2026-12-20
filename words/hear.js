@@ -604,6 +604,10 @@ WORDS.hear = {
     kjh: "plain",
     iu: "plain",
     lep: "plain",
+    fit: "kuwle",
+    bi: "hauz",
+    olo: "kuwle",
+    crs: "intendere",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1178,5 +1182,9 @@ WORDS.hear = {
     kjh: ["истерге", "isterˈɡe"],  // ru.wiktionary Хакасский 'истерге' (kaikki ruwiktionary extract) "истерге (глагол) – слышать" IPA: Regular Cyrillic reading, infinitive -рге with final stress like row пілерге /pilerˈɡe
     iu: ["ᑐᓴᖅ-", "tusaq"],  // fr.wiktionary Inuktitut 'tusaq-' "tusaq- – Entendre. \tusaq\" https://fr.wiktionary.org/wiki/tusaq-; IPA: fr.wiktionary pronunciation; verb stem with hyphen like row ᐃᒥᖅ- /imiq
     lep: ["ᰋᰤᰨ", "tʰjo"],  // fr.wiktionary Lepcha 'ᰋᰤᰨ' "ᰋᰤᰨ – Entendre. \tʰjo\" https://fr.wiktionary.org/wiki/ᰋᰤᰨ; IPA: fr.wiktionary pronunciation; bare verb root like row eat ᰙᰨ /zo
+    fit: ["kuula", "ˈkuːlɑ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'höra' "höra (V) (V) kuula Hör! Kuule! ... Har du hört? Oleks sie kuulu?" https://sanat.gtdict-02.uit.no/detail/swe/fit/h%C3%B6ra.html; IPA: regular orthography (uu long), row style
+    bi: ["harem", "harem"],  // Bislama Spelling Dictionary EN-BI v1.1 "hear harem verb hear about" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
+    olo: ["kuulta", "ˈkuːlta"],  // VepKar Open corpus dictionary (dictorpus.krc.karelia.ru) lemma 41156; Russian–Livvi dictionary (Giellatekno Nettidigisanat) 'слышать' "kuwlta ... фонетические варианты: kuulta (Коткозерский, Новописьменный ливвиковский, ...) 1 значение русский: слышать; Nettidigisanat: слышать (V) kuulta я ничего не слышу minä en kuule nimidä" http://dictorpus.krc.karelia.ru/ru/dict/lemma/41156; IPA: regular Livvi orthography, row style
+    crs: ["tann", "tãn"],  // WOLD vocabulary 7, Seychelles Creole "to hear | tann | t ã n | < French entendre; long form tande (also antann)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments
   }
 };

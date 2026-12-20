@@ -615,6 +615,9 @@ WORDS.dry = {
     ksh: "drugiz",
     oj: "plain",
     rar: "plain",
+    vro: "kuiva",
+    esu: "plain",
+    trv: "plain",
   },
   family2: {
     it: "plain",
@@ -1198,5 +1201,8 @@ WORDS.dry = {
     ksh: ["drüch", "dʀyɕ"],  // en.wiktionary 'drüch' (Central Franconian, tagged Ripuarian) "drüch adj (Ripuarian) dry. /dʀyɕ/. From Middle High German drǖge"; IPA: Wiktionary IPA (row also uses ʀ and ɕ, e.g. sterve /ˈʃtɛʀvə/, ich /ɪɕ/)
     oj: ["bengwan", "beŋɡwan"],  // Ojibwe People's Dictionary, main entry bengwan vii "bengwan (vii) — it is dry, dries; Paired with: bengozi vai" https://ojibwe.lib.umn.edu/main-entry/bengwan-vii; IPA: Double-vowel orthography rule; vii form like row's ozhaawashkwaa; n before g = ŋ
     rar: ["marō", "maɾoː"],  // POLLEX-Online, PN.MAROO, Rarotongan Maroo 'Dry, withered' (Buse) "Rarotongan | Maroo | Dry, withered | (Bse)" https://pollex.org.nz/entry/maroo/; IPA: Row orthography: r=ɾ (rā /ɾaː/), glottal written ʻ=ʔ [verifier: POLLEX PN.MAROO gives Rarotongan 'Maroo | Dry, withered (Bse)' with no glottal stop. POLLEX writes Buse's glottals as ʔ (Mataʔiti, ʔOoronga) and long vowels dou]
+    vro: ["kuiv", "kuiv"],  // Võro-eesti-võro sõnaraamat (synaq.org, ed. Jüvä Sullõv et al.), Estonian→Võro "kuiv → kuiv .kuiva; kuiv maa ... meil om kõiḱ maisõmaa" https://synaq.org/dict/index.php?vaade=raamat&syna=kuiv&suund=ev; IPA: row orthography, monosyllable without stress mark (row külm /kylm)
+    esu: ["kinertuq", "kinəʁtuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "kiner- to dry # kinertuq (kinerluni) or kinraa 'it is drying', 'it has dried' / kinertuq (kinerrluni) or kinertaa 'it is dry'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography e→ə, r→ʁ; -tuq form as row
+    trv: ["dngu", "dŋu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "dngu = 乾 ; empsdngu = 使…乾" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography ng→ŋ
   }
 };

@@ -531,6 +531,10 @@ WORDS.swim = {
     cr: "plain",
     tvl: "kau",
     vro: "uje",
+    olo: "uje",
+    esu: "plain",
+    trv: "plain",
+    bi: "swimman",
   },
   family2: {
     wuu_jh: "you",
@@ -1027,5 +1031,9 @@ WORDS.swim = {
     cr: ["ᐸᑳᓯᒧᐤ", "pakaːsimow"],  // itwêwina (Wolvengrey, Cree: Words); same form as crk row per cr row convention "pakâsimow VAI — s/he bathes ... s/he swims (CW)" https://itwewina.altlab.app/search?q=swim; IPA: SRO → IPA as in row
     tvl: ["kakau", "kakau"],  // POLLEX-Online, PN.KA-KAU.1, Tuvalu reflex "Tuvalu | Kakau | Swim" https://pollex.org.nz/entry/ka-kau.1/; IPA: Transparent Tuvaluan orthography
     vro: ["ujoma", "ujomɑ"],  // English Wiktionary (kaikki) Võro ujoma "ujoma verb: to swim" https://en.wiktionary.org/wiki/ujoma; IPA: Row orthography/IPA rule: -ma infinitive, a=ɑ (juuma /juːmɑ/)
+    olo: ["uija", "ˈuija"],  // VepKar Open corpus of Vepsian and Karelian languages, Livvi lemma 42290 "uija language: Livvi part of speech: Verb ... Russian: плавать ... concept: to swim; to float" https://dictorpus.krc.karelia.ru/en/dict/lemma/42290; IPA: row orthography, initial stress
+    esu: ["kuimartuq", "kuimaʁtuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "kuimar- to swim # kuimartuq 'he is swimming'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography r→ʁ; 3sg -tuq form as row mertuq /məʁtuq
+    trv: ["tmapaq yayung", "tmapaq jajuŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "tmapaq yayung = 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y→j, ng→ŋ (row yayung /jajuŋ)
+    bi: ["swimswim", "swimswim"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "swim | swimswim | verb (the same list gives bathe → swim, swim → swimim 'to bathe')" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
   }
 };

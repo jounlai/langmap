@@ -733,6 +733,10 @@ WORDS.meat = {
     bnn: "plain",
     tay: "plain",
     trv: "plain",
+    fit: "liha",
+    bi: "matiz",
+    wls: "plain",
+    tvl: "plain",
   },
   family2: {
     tl: "caro",
@@ -1446,5 +1450,9 @@ WORDS.meat = {
     bnn: ["cici", "tsitsi"],  // 原住民族語言線上詞典, 郡群布農語 "cici = 肉 (also maicici, laas （動物的）肉)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule c→ts (cinahudas→tsinahudas)
     tay: ["hiʼ", "hiʔ"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "hiʼ = 肉" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ→ʔ
     trv: ["hiyi", "hiji"],  // 原住民族語言線上詞典, 太魯閣語 "hiyi = 肉" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j
+    fit: ["liha", "ˈlihɑ"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup kött "kött (N) (N) liha … kött- och brödgränsen lihan ja leivän raja" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=kött; IPA: Row orthography
+    bi: ["mit", "mit"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "meat mit noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
+    wls: ["kano", "kano"],  // POLLEX-Online, East Uvean reflex (Bataillon) "OC.KANO.1A | Kano | Chair, viande, matière constituante d'un corps | (Btn)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Row orthography, letters read as written
+    tvl: ["kkano", "kːano"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.KA-KANO.1 | Kkano | Meat, flesh | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography; doubled letter = geminate, length ː as row laakau /laːkau/
   }
 };

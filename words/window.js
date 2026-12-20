@@ -866,6 +866,7 @@ WORDS.window = {
     pwn: "plain",
     dru: "plain",
     bnn: "plain",
+    ch: "wind",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1685,5 +1686,6 @@ WORDS.window = {
     pwn: ["qezung", "qəzuŋ"],  // 原住民族語言線上詞典, 北排灣語 "qezung = 窗戶" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə, ng→ŋ
     dru: ["lribange", "ɭibaŋə"],  // 原住民族語言線上詞典, 霧台魯凱語 "lribange = 窗戶" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, ng→ŋ, e→ə
     bnn: ["tungkul", "tuŋkul"],  // 原住民族語言線上詞典, 郡群布農語 "tungkul = 窗戶 (also siul, vanaas)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng→ŋ
+    ch: ["bintåna", "binˈtɑna"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter B "bintåna n. window" https://natibunmarianas.org/b/; IPA: regular orthography, penultimate stress
   },
 };

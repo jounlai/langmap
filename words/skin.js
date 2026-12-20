@@ -638,6 +638,9 @@ WORDS.skin = {
     ho: "plain",
     tsz: "plain",
     bnn: "plain",
+    ch: "plain",
+    olo: "plain",
+    srm: "plain",
   },
   family2: {
     tr: "teri",
@@ -1244,5 +1247,8 @@ WORDS.skin = {
     ho: ["kopina", "kopina"],  // A Dictionary of Police Motu (1961) "skin: (1) to skin: kopaia (2) a skin: kopina / kopina: skin, surface the peel" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row
     tsz: ["sïkuiri", "sɨkʷiɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "piel sikuiri [sɨkuiri] / s'ikuiri [sɨkuiri] piel, cuero / cuero sikuiri" https://archive.org/details/purepechadiccionario; IPA: Lathrop's bracket shows the high central vowel (ï = ɨ, as in the row kutsïkua /kuˈtsɨkʷa/; same bracket as sikuapu 'araña'); kui = kʷi as in kuini /kʷini/
     bnn: ["kaung", "kauŋ"],  // 原住民族語言線上詞典, 郡群布農語 "kaung | 郡群布農語 | 皮膚；獸皮" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule ng→ŋ
+    ch: ["låssas", "lɑssas"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "skin — låssas" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: å→ɑ, geminate ss kept as in row kånnai→ˈkɑnnai
+    olo: ["nahku", "ˈnahku"],  // VepKar dictionary, lemma 9303 "nahku, ливвиковское наречие: 1) кожа, наружный покров тела 2) шкура 3) мех" http://dictorpus.krc.karelia.ru/ru/dict/lemma/9303; IPA: regular spelling; h as in row tuhku→ˈtuhku
+    srm: ["kákísa", "kákísa"],  // WOLD, Saramaccan vocabulary, meaning 4.12 the skin or hide (ref. Smith & Cardoso 2004) "the skin or hide: kákísa (k á k í s a); also búba" https://wold.clld.org/vocabulary/36; IPA: WOLD segments; same form as row 'bark' kákísa/kákísa (one word for skin and bark)
   }
 };

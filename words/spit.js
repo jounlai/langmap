@@ -475,6 +475,12 @@ WORDS.spit = {
     myv: "plain",
     acf: "craccare",
     kl: "plain",
+    mh: "plain",
+    bi: "spaetan",
+    ch: "plain",
+    lad: "spuo",
+    olo: "plain",
+    krl: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -910,5 +916,11 @@ WORDS.spit = {
     myv: ["сельгемс", "sʲelʲɡʲems"],  // Akusanat, entry "сельгемс: rus плюнуть, fra cracher, fin sylkeä; def. 'Ёртомс курго потсто сельге, аксоркс.'" IPA: regular Erzya Cyrillic reading; infinitive -мс like row's eat ярсамс / say меремс; сель- as in row's сельме sʲelʲmʲe
     acf: ["kwaché", "kwaʃe"],  // Kwéyòl Dictionary (Crosbie, Frank, Leon, Samuel; ed. D. Frank), Ministry of Education, Saint Lucia / SIL 2001 "kwaché V to spit. Madanm ansent ka toujou kwaché. Pregnant women are always spitting. / English index: spit V kwaché." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic Kwéyòl orthography as in row (ch = ʃ, é = e: manjé mãʒe)
     kl: ["qiserpoq", "qiseʁpoq"],  // Oqaasileriffik ordbog.gl database (Greenlandic-English Dictionary 2018; Word List 2018; Schultz-Lorentzen 1927) "qiserpoq — oqaluut susaatsoq — spits; Word List: spit, spat — qiserpoq — spytte" https://ordbog.gl/; IPA: regular orthography, row style for -rpoq verbs (imerpoq → imeʁpoq)
+    mh: ["kaplo", "kæpʲlʲɛw"],  // Marshallese-English Online Dictionary (MOD) "kaplo {kaplew}. v. intr., tr. kaplouk ... to spit; saliva; spittle; slobber; expectorate." https://ling.lll.hawaii.edu/dicts/MOD/MED2K.htm; IPA: MED phonemic {kaplew}; row mapping p→pʲ, l→lʲ, e→ɛ (cf. row kwōle {kʷẹlẹy}→kʷɛlʲɛj)
+    bi: ["spet", "spet"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "spet — verb — spit" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface
+    ch: ["toʼlaʼ", "toʔlaʔ"],  // Sandra Chung, English-Chamorro Finder List for the Revised Chamorro-English Dictionary (Dec 2024, eScholarship); also ABVD Chamorro (Topping 1975) to'la' "spit — to’la’" https://escholarship.org/uc/item/0098k2nh; IPA: Chamorro phonemic orthography: ’→ʔ, row writes ʼ in surface (cf. hulaʼ/hulaʔ)
+    lad: ["eskupir", "eskuˈpiɾ"],  // Kantoniko Ladino dictionary data (words/eskupir.yaml) "ladino: eskupir — inglez: spit; kasteyano: escupir; turko: tükürmek" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: regular spelling; final-stress infinitive as in row durmir→duɾˈmiɾ
+    olo: ["sylgie", "ˈsylɡie"],  // VepKar (Open corpus of Veps and Karelian, KarRC RAS) dictionary, lemma 40415 sylgiä "sylgiä, язык: ливвиковское наречие, глагол ... фонетические варианты: sylgie (Новописьменный ливвиковский, Ведлозерский, Сямозерский, Тулмозерский) значение: плевать" http://dictorpus.krc.karelia.ru/ru/dict/lemma/40415; IPA: Livvi literary spelling, regular; initial stress as in row sanuo→ˈsanuo
+    krl: ["šylkie", "ˈʃylkie"],  // VepKar dictionary, lemma 40412/64490 "sylgie, собственно карельское наречие ... šylkie (Новописьменный севернокарельский, Вокнаволокский, Кестеньгский, Княжегубский, Ухтинский) значение: плевать" http://dictorpus.krc.karelia.ru/ru/dict/lemma/40412; IPA: North Karelian literary spelling; š→ʃ as in row šilmä→ˈʃilmæ
   }
 };

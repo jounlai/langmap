@@ -554,6 +554,8 @@ WORDS.hiccup = {
     nap: "singultus",
     iba: "sedu",
     kmb: "plain",
+    ch: "plain",
+    olo: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1058,5 +1060,7 @@ WORDS.hiccup = {
     nap: ["selluzzo", "səlˈluttsə"],  // R. Andreoli, Vocabolario napoletano-italiano (1887) "Selluzzo, Singhiozzo, poet. Singulto." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: row rules: pretonic e→ə (muzzecà /muttsəˈka/), final vowel→ə, zz→tts (panza /ˈpantsə/)
     iba: ["sedu", "səduʔ"],  // Anthony Richards, An Iban-English Dictionary "sedu'. (M.) Hiccup, sob: ia s., he has hiccups" https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Richards marks the final glottal stop with an apostrophe (sedu'). Modern spelling drops it, as the row does (ai /aiʔ/, chabi /tʃabiʔ/); e=ə
     kmb: ["kixukuxuku", "kiʃukuʃuku"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Soluço, s. m. KIMB.: Kixukuxuku ... KIK.: Kukuma, kindinga-uli-" https://archive.org/details/portugues-kimbundu-kikongo; IPA: Kimbundu x=ʃ (row kixixi /kiʃiʃi/). Note: Portuguese soluço can also mean 'sob'; the echo-word form points to the hiccup
+    ch: ["fontun", "fontun"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "hiccup — fontun" https://escholarship.org/uc/item/0098k2nh; IPA: regular Chamorro orthography, letters map one-to-one
+    olo: ["kl'ukandu", "ˈklʲukandu"],  // VepKar dictionary, lemma 55853 "kl’ukandu, ливвиковское наречие, существительное, значение: икота; Новописьменный ливвиковский" http://dictorpus.krc.karelia.ru/ru/dict/lemma/55853; IPA: Livvi spelling; l' = lʲ as in row verbl'uudu→ˈverblʲuːdu
   },
 };

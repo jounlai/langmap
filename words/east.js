@@ -860,6 +860,8 @@ WORDS.east = {
     crk: "dawn",
     pal: "rising",
     ko_mid: "dong",
+    krl: "plain",
+    lad: "rising",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1660,5 +1662,7 @@ WORDS.east = {
     crk: ["ᐚᐸᓄᕽ", "waːpanohk"],  // itwêwina Plains Cree Dictionary (CW 2001) "wâpanohk — Connecting word … east, in the east, to the east [CW]" https://itwewina.altlab.app/search?q=wapanohk; IPA: SRO rule; identical to the existing cr east cell ᐚᐸᓄᕽ /waːpanohk
     pal: ["𐭧𐭥𐭫𐭠𐭮𐭠𐭭", "xwaraːsaːn"],  // en.wiktionary خراسان (Ottoman Turkish/Persian etymology) "ultimately from Middle Persian hwlʾsʾn' (xwarāsān, literally 'sunrise; east')" https://en.wiktionary.org/wiki/خراسان; IPA: Transcription xwarāsān; spelled h-w-l-ʾ-s-ʾ-n in Inscriptional Pahlavi following the transliteration, as the row writes sun 𐭧𐭥𐭫𐭱𐭩𐭲 xwarʃeːd
     ko_mid: ["도ᇰ녁", "toŋnjək"],  // 우리말어휘역사사전 (NIKL), 동녘 "15세기 東녁, 도ᇰ녁: '도ᇰ녀그로 흐르ᄂᆞᆫ 므레 ᄀᆞ라' ≪1497 신선태을자금단 14ㄱ≫ (東流水); 도ᇰ녁은 한자어 '東'을 한글로 표기한 '도ᇰ'과 '녘'의 결합" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=5404; IPA: Regular hangul values used by this row: ㆁ = ŋ, ㅕ = jə; matches Early Modern Korean row 동녁 /toŋnjək/
+    krl: ["koilini", "ˈkoilʲini"],  // VepKar Open corpus of Vepsian and Karelian languages, Karelian Proper lemma 51886 "koilini language: Karelian Proper part of speech: Noun pronunciation: koiĺini (Kestenga, Reboly, Rugozero, Uhta, Voknavolok) ... Russian: восток English: east" https://dictorpus.krc.karelia.ru/en/dict/lemma/51886; IPA: source pronunciation koiĺini (ĺ = palatalised l), row style lʲ
+    lad: ["oriente", "oˈɾjente"],  // Diksionario de Ladinokomunita: Djudeo-Espanyol a Inglez (archive.org) "oriénte, oryénte (m): east, orient. Eg.: Los sefardim de oriente avian djudeo-espanyol" https://archive.org/details/diksionario-de-djudeo-espanyol-a-inglez-diksionario-de-inglez-a-djudeo-espanyol-pdfdrive-1; IPA: source accent marks stress (oriénte); row orthography r→ɾ, ie→je (row semiente /seˈmjente)
   },
 };

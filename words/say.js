@@ -631,6 +631,9 @@ WORDS.say = {
     csb: "plain",
     fax: "dicere",
     frr: "sekw",
+    fit: "sanoidak",
+    wls: "plain",
+    tvl: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1240,5 +1243,8 @@ WORDS.say = {
     csb: ["pòwiedzec", "pwɛˈvjɛdzɛts"],  // en.wiktionary pòwiedzec (Kashubian), via kaikki.org "pòwiedzec /pwɛˈvjɛ.d͡zɛt͡s/ verb (perfective) — to speak, to talk, to tell"; IPA: Wiktionary IPA, tie bars dropped as in row wiedzec ˈvjɛdzɛts
     fax: ["idel", "iˈdel"],  // en.wiktionary Fala 'idel', with quotation from Domingo Frades Gaspar, Vamus a falal (2000) "idel – to say; to tell /iˈdel/ … 'i en ela han aprindiu a idel as primeiras palabras'" https://en.wiktionary.org/wiki/idel#Fala; IPA: Wiktionary IPA; -el infinitive like row cumel /kuˈmel
     frr: ["seede", "ˈseːdə"],  // en.wiktionary North Frisian 'seede' (Mooring) "seede – (Mooring) to say [ˈseːdə]" https://en.wiktionary.org/wiki/seede; IPA: Wiktionary IPA
+    fit: ["sanoa", "ˈsɑnoɑ"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup säga "säga (V) … 3. (V) sannoa Je … (V) sanoa Je,Kie,To … Jag sade ju det. Johan mie sen sanoin." https://sanat.gtdict-02.uit.no/swe/fit/?lookup=säga; IPA: Row orthography; variant marked for all three dialect areas
+    wls: ["ʻui", "ʔui"],  // POLLEX-Online, East Uvean reflex (Rensch): PN.QUHI.1 | ʔUi | Dire | (Rch) "PN.SEQA | Hea/ki | Dire, proférer, énoncer | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Row orthography, letters read as written [verifier: POLLEX gives 'Hea/ki'. The slash marks a morpheme boundary, so the attested word is heaki, not bare 'hea'. The same Rensch data also lists 'PN.QUHI.1 | ʔUi | Di]
+    tvl: ["fai", "fai"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.FAI.2C | Fai | Say. | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography, letters read as written
   }
 };

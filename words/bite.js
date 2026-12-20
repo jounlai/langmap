@@ -569,6 +569,9 @@ WORDS.bite = {
     tay: "plain",
     trv: "plain",
     kjh: "isir",
+    mh: "plain",
+    pon: "plain",
+    srm: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1095,5 +1098,8 @@ WORDS.bite = {
     tay: ["kmat", "kmat"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "kmat = 咬 (root kat)" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; -m- actor form like row maniq 'eat', mnbuw 'drink'
     trv: ["mqiyut", "mqijut"],  // 原住民族語言線上詞典, 太魯閣語 "mqiyut = 咬 ; qmiyut = 咬" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j (miyah→mijah); m- actor form like row meekan, mimah
     kjh: ["ызырарға", "ɯzɯrarˈɣa"],  // Russian Wiktionary (kaikki.org ru dump), Хакасский "ызырарға verb: кусать" IPA: regular Cyrillic, ы→ɯ, ғ→ɣ, final stress on the -арға infinitive like row чирге tʃirˈɡe, ізерге izerˈɡe
+    mh: ["kūkij", "kikitʲ"],  // Marshallese-English Online Dictionary (MOD) "kūkij {kikij}. Dial. W: ikkij {yikkij}, E: kūkij {kikij}. n. al.; v. intr., tr. kiji ... bite." https://ling.lll.hawaii.edu/dicts/MOD/MED2K.htm; IPA: MED phonemic {kikij}; j→tʲ as in row kij {kij}→kitʲ. Eastern (Ratak, Majuro) form
+    pon: ["keikei", "kejkej"],  // New Pohnpeian-English Dictionary (Rehg et al.) "keikei vi. to bite. – ke₂, vt." https://www2.hawaii.edu/~rehg/pnp-k.htm; IPA: orthography: ei→ej as in row meir→mejr, meing→mejŋ
+    srm: ["nján", "ɲán"],  // WOLD, Saramaccan vocabulary, meaning 4.58 to bite (ref. Smith 1987b) "to bite: nján (1), segments ɲ á n" https://wold.clld.org/vocabulary/36; IPA: WOLD segments; same as row 'eat' nján/ɲán (WOLD lists it for bite; homonym)
   }
 };

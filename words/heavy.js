@@ -621,6 +621,9 @@ WORDS.heavy = {
     tsz: "plain",
     acf: "lurdus",
     rar: "mapat",
+    mh: "plain",
+    bi: "habig",
+    lad: "pensare",
   },
   family2: {
     zh_xa: "zhong",
@@ -1217,5 +1220,8 @@ WORDS.heavy = {
     tsz: ["kʼuetsapiti", "kʰʷetsapiti"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "k'uetsapiti pesado" https://archive.org/details/purepechadiccionario; IPA: kʼu+vowel = kʰʷ as in the row's sleep kʼuíni ˈkʰʷini
     acf: ["lou", "lu"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "lou ADJ 1) heavy. Sak-la té lou pasé ki! The sack was very heavy! (opp: léjè)" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (ou = u)
     rar: ["taimaʻa", "taimaʔa"],  // POLLEX-Online, Rarotongan (Buse 1995) "EC.TAI-MAFA.* | Taimaʔa | Heavy | (Bse)" https://pollex.org.nz/language/rarotongan/; IPA: row orthography ʻ→ʔ
+    mh: ["dedo", "rʲɛrʲɛw"],  // Marshallese-English Online Dictionary (MOD) "{dedew}. Dial. W: eddo {yeddew}, E: dedo {dedew}. v. adj. ... heavy; burden; responsibility" https://ling.lll.hawaii.edu/dicts/MOD/MED2D.htm; IPA: MED phonemic {dedew}; d→rʲ as in row dān {dan}→rʲænʲ, kidu {kidiw}→kirʲiw
+    bi: ["hevi", "hevi"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "hevi — adjective — heavy" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface
+    lad: ["pezgado", "pezˈɣaðo"],  // Kantoniko Ladino dictionary data (words/pezgado.yaml, orijen: Ladinokomunita) "ladino: pezgado — inglez: heavy; kasteyano: pesado" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: regular spelling; intervocalic g→ɣ, d→ð as in row ligado→liˈɣaðo
   }
 };

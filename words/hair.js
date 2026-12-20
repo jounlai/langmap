@@ -696,6 +696,10 @@ WORDS.hair = {
     lbe: "plain",
     kl: "plain",
     oj: "plain",
+    mh: "plain",
+    bi: "hera",
+    pon: "plain",
+    lad: "capillus",
   },
   family2: {
     fi: "hibus",
@@ -1376,5 +1380,9 @@ WORDS.hair = {
     lbe: ["чӏара", "tʃʼara"],  // ru.wiktionary (Лакский), via kaikki.org ru dump "чӀара — волос, волосы" IPA: Regular Lak orthography as in the row (чӏ = tʃʼ, cf. row чӏелму /tʃʼelmu); palochka normalised to the row's ӏ
     kl: ["nujaq", "nujaq"],  // Oqaasileriffik dictionaries: Den Grønlandske Ordbog 1926; Ordbogi 1977 "nujaq – hår, hovedhår (1926); nujaq – hår, et enkelt hovedhår (1977)" https://ordbog.gl/; IPA: Regular orthography, as row (sialuk /sialuk, pujoq /pujoq)
     oj: ["niinizis", "niːnizis"],  // Ojibwe People's Dictionary "hair niinizis nid my (strand of) hair; wiinizis nid h/ (strand of) hair" https://ojibwe.lib.umn.edu/search?q=hair&type=english; IPA: Double-vowel orthography (ii→iː); possessed first-person form like row's nimisad, nizid
+    mh: ["kooļ", "kʷɛwɛlˠ"],  // Marshallese-English Online Dictionary (MOD), entry kooḷ₂ "kooḷ₂ {kʷeweḷ}. n. al.; n. inal. kooḷa, kooḷū ... hair; feather." https://ling.lll.hawaii.edu/dicts/MOD/MED2K.htm; IPA: MED phonemic {kʷeweḷ}; ḷ→lˠ as in row kameļ→kæmʲɛlˠ. Surface in row spelling with ļ
+    bi: ["hea", "hea"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "hea — noun — hair" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface (cf. bea/bea)
+    pon: ["pitenmoang", "pitenmɔŋ"],  // New Pohnpeian-English Dictionary (Rehg et al.) "pitenmoang n. (3sg. pitenmoange) hair, of the head. cf. [meing] ieuieuleng ..." https://www2.hawaii.edu/~rehg/pnp-p.htm; IPA: orthography oa→ɔ (short, no h), cf. row moahng→mɔːŋ
+    lad: ["kaveyo", "kaˈvejo"],  // Kantoniko Ladino dictionary data (words/kaveyo.yaml) "ladino: kaveyo, accented: kavéyo — inglez: hair; fransez: cheveux" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: source gives stress kavéyo; y→j as in row kavayo→kaˈvajo
   }
 };

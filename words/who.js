@@ -703,6 +703,7 @@ WORDS.who = {
     ho: "sai",
     tvl: "sai",
     lep: "plain",
+    vro: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1372,5 +1373,6 @@ WORDS.who = {
     ho: ["daika", "daika"],  // A Dictionary of Police Motu (1961) "Who?: Daika? / who (relative): ia" https://archive.org/details/police-motu; IPA: phonemic orthography; interrogative form, not the relative ia
     tvl: ["ai", "ai"],  // POLLEX-Online, Tuvaluan reflex of MP *HAI (Ranby 1980, A Nanumea Lexicon) "MP.HAI | Ai | Who? | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: regular orthography; same form as sister row wls ai
     lep: ["ᰊᰫ", "tu"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰊᰫ "ᰊᰫ \tu\ (lepcha, pronom) — Qui." https://fr.wiktionary.org/wiki/ᰊᰫ; IPA: pronunciation stated in the entry
+    vro: ["kua / kiä", "kuɑ / kiæ"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), Estonian kes "kes → kua(s) Rõugõ (m), kiä Rõugõ (m); keda (siis) kedäs" https://synaq.org/dict/index.php?vaade=raamat&syna=kes&suund=ev; IPA: Row orthography (ä = æ as süä /syæ/); both forms from the same entry
   }
 };

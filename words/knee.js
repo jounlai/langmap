@@ -634,6 +634,10 @@ WORDS.knee = {
     cr: "plain",
     iu: "plain",
     lep: "plain",
+    olo: "polwe",
+    tvl: "tudus",
+    trv: "plain",
+    bi: "knewa",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1233,5 +1237,9 @@ WORDS.knee = {
     cr: ["ᒥᐦᒋᑿᐣ", "mihtʃikwan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "mihcikwan — -hcikwan- knee" https://itwewina.altlab.app/search?q=knee; IPA: SRO mihcikwan; row cr uses the same Plains Cree syllabics/IPA as crk
     iu: ["ᓰᖅᑯᖅ", "siːqːuq"],  // fr.wiktionary Inuktitut 'siiqquq' "siiqquq – Genou. \sɪːqːʊq\" https://fr.wiktionary.org/wiki/siiqquq; IPA: fr.wiktionary pronunciation, phonemic as in row (ᐊᒡᒐᒃ /aɡːak); syllabics by standard transliteration
     lep: ["ᰊᰪᰭᰎᰦᰳ", "tɯkpat"],  // fr.wiktionary Lepcha 'ᰊᰪᰭᰎᰦᰳ' "ᰊᰪᰭᰎᰦᰳ – Genou. \tɯk.pat\" https://fr.wiktionary.org/wiki/ᰊᰪᰭᰎᰦᰳ; IPA: fr.wiktionary pronunciation, syllable dots dropped per row style
+    olo: ["polvi", "ˈpolvi"],  // VepKar Open corpus of Vepsian and Karelian languages (dictorpus.krc.karelia.ru), Livvi lemma 12413 "polvi language: Livvi part of speech: Noun ... Russian: колено English: knee concept: knee" https://dictorpus.krc.karelia.ru/en/dict/lemma/12413; IPA: row orthography, letters read as written, initial stress (row vezi /ˈvezi)
+    tvl: ["tuli vae", "tuli vae"],  // Besnier, Niko (comp.) 1981, Tuvaluan Lexicon, Peace Corps (ERIC ED294414, archive.org) "TULI1 N, PC: O, limb articulation; "tuli vae : knee" "tuli lima : elbow"" https://archive.org/details/micro_IA41155169_0253; IPA: row orthography letters read as written (row vae /vae)
+    trv: ["pungu / bqlit", "puŋu / bqlit"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "pungu = 膝蓋 ; bqlit = 膝蓋" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography ng→ŋ, other letters as written
+    bi: ["ni", "ni"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "knee | ni | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
   }
 };

@@ -615,6 +615,9 @@ WORDS.back = {
     alt: "arka",
     vro: "selka",
     nrf: "dorsum",
+    fit: "selka",
+    bi: "baka",
+    wls: "tuqa",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1200,5 +1203,8 @@ WORDS.back = {
     alt: ["арка", "arˈka"],  // en.wiktionary арка (Southern Altai), via kaikki.org "арка — noun: back" IPA: regular Cyrillic reading with final stress as row (row эне /eˈne)
     vro: ["sälg", "sælɡ"],  // en.wiktionary sälg (Võro), via kaikki.org "sälg — noun: back (of the body); back, rear" https://en.wiktionary.org/wiki/sälg; IPA: regular Võro orthography ä→æ, as row imä /imæ (no stress marks)
     nrf: ["dos", "do"],  // en.wiktionary dos (Norman); en.wiktionary back translation table (Norman dos m) "dos — noun m: (Jersey, anatomy) back (of a person); from Old French dos" https://en.wiktionary.org/wiki/dos; IPA: final s silent as in French dos; row French-like reading (row ieau /jo, feu /fø)
+    fit: ["selkä", "ˈselkæ"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup rygg "rygg (N) 1. (N) selka Je , (N) selkä Je,Kie,To , (N) sölkä To" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=rygg; IPA: Row orthography (ä = æ); variant marked for all three dialect areas
+    bi: ["bak", "bak"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "back bak noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
+    wls: ["tuʻa", "tuʔa"],  // POLLEX-Online, East Uvean reflex (Rensch) "EO.TUQA.1A | Tuʔa | Dos, reins, partie dorsale | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Row orthography (ʻ = ʔ as faʻē /faʔeː/)
   }
 };

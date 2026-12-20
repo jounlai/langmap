@@ -549,6 +549,12 @@ WORDS.many = {
     tay: "plain",
     bnn: "plain",
     krl: "plain",
+    fit: "plain",
+    olo: "plain",
+    bi: "plain",
+    crs: "beaucoup",
+    tvl: "plain",
+    vro: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1071,5 +1077,11 @@ WORDS.many = {
     tay: ["cingay", "tsiŋaj"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "cingay | 賽考利克泰雅語 | 很多；多" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules c→ts, ng→ŋ, y→j (row byacing /bjatsiŋ)
     bnn: ["supah", "supah"],  // 原住民族語言線上詞典, 郡群布農語 "supah | 郡群布農語 | 多的" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
     krl: ["äijä", "ˈæi̯jæ"],  // en.wiktionary äijä (Karelian), via kaikki.org "äijä — determiner: a lot of; IPA /ˈæi̯jæ/" https://en.wiktionary.org/wiki/äijä; IPA: Wiktionary pronunciation section
+    fit: ["moni", "ˈmoni"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup många "många (Pron) (Pron) moni , (Pron) monta … många dagar monta päivää" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=många; IPA: Row orthography; base form of the first-listed
+    olo: ["äijy", "ˈæijy"],  // Russian–Livvi dictionary (Giellatekno, Nettidigisanat), lookup много; Akusanat Olo:äijy (fin paljon) "много (N) äijy , äijän , moni много народу äijy rahvastu" IPA: Row orthography (y = y as in leiby /ˈleiby/)
+    bi: ["staka", "staka"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "many staka prenominal modifier" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
+    crs: ["bokou", "boku"],  // WOLD Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 'many' "SeychellesCreole many | bokou | b o k u (also plen, takon, trale, en ta)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments b o k u
+    tvl: ["uke", "uke"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.QUKE | Uke | Numerous, plentiful | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography, letters read as written
+    vro: ["palľo", "ˈpɑlʲo"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), Estonian palju "palju → palľond, hulga, meheste; palľo … palju aastaid tagasi – … palľo aastit tuust" https://synaq.org/dict/index.php?vaade=raamat&syna=palju&suund=ev; IPA: Row orthography (ľ geminate = lʲː as lilľ /lilʲː/, ɑ as kala /ˈkɑlɑ/) [verifier: synaq.org 'palju → … palľo' confirmed, e.g. 'viiq tälle palľo tervüisi!'. The IPA is wrong: ľ is written single between vowels, and the row renders that as lʲ w]
   }
 };

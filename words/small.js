@@ -664,6 +664,7 @@ WORDS.small = {
     wls: "plain",
     lep: "plain",
     iu: "plain",
+    srm: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1300,5 +1301,6 @@ WORDS.small = {
     wls: ["likiliki / liliki", "likiliki / liliki"],  // POLLEX-Online, East Uvean reflex of AN *RIKI (Rensch 1984) "AN.RIKI | Li(ki)liki | Petit, mince, exigu, de courte taille | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: regular orthography; the headword Li(ki)liki gives both forms
     lep: ["ᰣᰦᰆᰪᰮ", "ʔacɯm"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰣᰦᰆᰪᰮ "ᰣᰦᰆᰪᰮ \ʔa.cɯm\ (lepcha, adjectif) — Petit." https://fr.wiktionary.org/wiki/ᰣᰦᰆᰪᰮ; IPA: pronunciation stated in the entry
     iu: ["ᒥᑭᔪᖅ", "mikijuq"],  // fr.wiktionary (kaikki fr dump), Inuktitut mikijuq "mikijuq (ᒥᑭᔪᖅ) \mikijʊq\ — Petit, étroit. Ex. ᐃᒡᓗ ᒥᑭᔪᖅ. Iglu mikijuq." https://fr.wiktionary.org/wiki/mikijuq; IPA: pronunciation stated in the entry, ʊ written u as in row ᐱᐅᔪᖅ /piujuq
+    srm: ["pikí", "pikí"],  // WOLD, Saramaccan vocabulary (Good) "small | pikí | p i k í/i | 1. clearly borrowed (also sumáa)" https://wold.clld.org/; IPA: WOLD segments with tone accent, matching row style (wáta /wáta)
   }
 };

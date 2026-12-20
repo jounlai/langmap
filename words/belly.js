@@ -681,6 +681,8 @@ WORDS.belly = {
     mh: "plain",
     nog: "plain",
     nrf: "plain",
+    esu: "plain",
+    bi: "bhelgh",
   },
   family2: {
     es: "plain",
@@ -1349,5 +1351,7 @@ WORDS.belly = {
     mh: ["je", "tʲej"],  // en.wiktionary Marshallese 'je' (citing Abo et al., Marshallese-English Dictionary) "je: abdomen; stomach; innard — /tʲej/ [tʲe]" https://en.wiktionary.org/wiki/je#Marshallese; IPA: Wiktionary phonemic /tʲej/ in Bender-style phonemic notation like the row
     nog: ["курсак", "qurˈsaq"],  // ru.wiktionary Ногайский 'курсак' "курсак (сущ.) – живот" IPA: Regular Nogai Cyrillic: к before back vowels =/q/ (row уйклав /ujqˈlaw), final stress
     nrf: ["bielle", "bjɛl"],  // en.wiktionary Norman 'bielle' (Jersey) "bielle m – (Jersey) belly" https://en.wiktionary.org/wiki/bielle#Norman; IPA: Row's spelling rule ielle=/jɛl/ (fielle /fjɛl)
+    esu: ["aqsak", "aqsak"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "aqsak, aqsaq abdomen; belly # also dual for one abdomen" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography letters read as written
+    bi: ["bel", "bel"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "belly | bel | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
   }
 };

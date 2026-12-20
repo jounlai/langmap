@@ -687,6 +687,9 @@ WORDS.root = {
     rar: "wakar",
     tvl: "wakar",
     lep: "plain",
+    fit: "jowre",
+    bi: "plain",
+    vro: "jowre",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1344,5 +1347,8 @@ WORDS.root = {
     rar: ["aka", "aka"],  // POLLEX-Online, Rarotongan reflex of AN *AKA.A (Buse 1995) "AN.AKA.A | Aka | Root | (Bse)" https://pollex.eva.mpg.de/language/rarotongan/; IPA: regular orthography
     tvl: ["aka", "aka"],  // POLLEX-Online, Tuvaluan reflex of AN *AKA.A (Ranby 1980, A Nanumea Lexicon) "AN.AKA.A | Aka | Root | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: regular orthography
     lep: ["ᰋᰦᰮᰜᰧᰶ", "tʰamli"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰋᰦᰮᰜᰧᰶ "ᰋᰦᰮᰜᰧᰶ \tʰam.li\ (lepcha, nom) — Racine." https://fr.wiktionary.org/wiki/ᰋᰦᰮᰜᰧᰶ; IPA: pronunciation stated in the entry (syllable dot dropped to match row)
+    fit: ["juuri", "ˈjuːri"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup rot "rot (N) (N) juuri … dra upp med rötterna kiskoa juurinensa ylös" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=rot; IPA: Row orthography
+    bi: ["rus", "rus"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "root rus noun root of a plant" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
+    vro: ["juuŕ", "juːrʲ"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), Estonian juur "juur → juu|ŕ -rõ -rt … kuuse juure all oli rebaseurg – kuusõjuurõ all olľ rebäseuuś" https://synaq.org/dict/index.php?vaade=raamat&syna=juur&suund=ev; IPA: Row orthography (ŕ = rʲ as kuuŕ /kuːrʲ/)
   }
 };

@@ -553,6 +553,10 @@ WORDS.worm = {
     lzz: "plain",
     enq: "plain",
     kl: "plain",
+    fit: "mato",
+    bi: "wrmis",
+    olo: "plain",
+    crs: "wrmis",
   },
   family2: {
     pt_br: "wrmis",
@@ -1076,5 +1080,9 @@ WORDS.worm = {
     lzz: ["მუნტური", "muntʼuri"],  // en.wiktionary (Laz), via kaikki.org "მუნტური (munťuri) noun — worm, maggot (Sumla, Arkabi, Khopa–Batumi, Chkhala). Inherited from Proto-Kartvelian *maṭl-." https://en.wiktionary.org/wiki/მუნტური; IPA: Regular Laz Georgian-script reading (ტ = tʼ), as in the row's წკარი /tsʼkʼari
     enq: ["imu", "imu"],  // Lang, Adrianne. 1973. Enga Dictionary with English Index. Pacific Linguistics C-20 (ANU open repository) "imu S n worm, grub, earthworm; manga. (English index: worm — imamu, ímu, manga)" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Regular Enga orthography; the row writes Lang's/ABVD forms without the accent marks (row note on maita)
     kl: ["qullugiaq", "quɬːuɣiaq"],  // Oqaasileriffik Word List (2018); Greenlandic-English Dictionary 2018; Oqaatsit 1997 "worm — qullugiaq — orm; qullugiaq — larva, worm; qullugiaq — larve(n), orm(en)" https://ordbog.gl/; IPA: regular orthography: ll = ɬː, g = ɣ (row atuagaq → atuaɣaq)
+    fit: ["mato", "ˈmɑto"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'daggmask' / 'mask' "daggmask (N) (N) mato , (N) onkimamato , (N) kastemato To; mask 2. (N) mato Je,Kie,To" https://sanat.gtdict-02.uit.no/detail/swe/fit/daggmask.html; IPA: regular orthography
+    bi: ["wom", "wom"],  // Bislama Spelling Dictionary EN-BI v1.1 "worm wom noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
+    olo: ["čyöttö", "ˈtʃyøtːø"],  // VepKar lemma 39494; Russian–Livvi dictionary (Nettidigisanat) 'червь' "čyättö ... фонетические варианты: ... čyöttö (Новописьменный ливвиковский, ...) русский: червяк; Nettidigisanat: червь (N) 1. madoine 2. čyöttö удить на червя ongittua čyöttöh" http://dictorpus.krc.karelia.ru/ru/dict/lemma/39494; IPA: regular orthography, row style č→tʃ, ö→ø, geminate ː (vačču ˈvattʃu, liipukku ˈliːpukːu)
+    crs: ["lever", "levɛr"],  // WOLD vocabulary 7, Seychelles Creole "the worm | lever | l e v ɛː | < French le ver (also leverdter)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments, final r per row convention (later latɛr, diber dibɛr)
   }
 };

@@ -399,6 +399,8 @@ WORDS.fart = {
     rup: "plain",
     pwn: "plain",
     bnn: "plain",
+    mh: "plain",
+    vro: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -746,5 +748,7 @@ WORDS.fart = {
     rup: ["bishinã", "biˈʃinə"],  // T. Cunia, An English-Aromanian (Macedo-Romanian) Dictionary, entry FART (page image checked) ""FART s. bişínă; (as ono.) pârţ"" https://archive.org/details/an-english-aromanian-macedo-romanian-dictionary; IPA: stress from the dictionary accent (bişínă); ş written sh and ă written ã in the row's orthography (mãshcu /ˈməʃku/, lunã /ˈlunə/)
     pwn: ["qetjutj", "qətʲutʲ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "qetjutj = 屁" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules: e→ə, tj→tʲ (sepatj→səpatʲ)
     bnn: ["tunus", "tunus"],  // 原住民族語言線上詞典, 郡群布農語 "tunus = 屁" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    mh: ["rūb", "rˠipˠ"],  // Marshallese-English Dictionary (MED, Abo et al.) "rūb {rib}. n. al.; v. intr. ... explosive sound, voiceless bilabial affricate; fart; break wind." http://www.trussel2.com/MOD/MED2R.htm; IPA: Bender phonemes {rib} via Wiktionary mh-ipa-rows phonemic /rˠipˠ/
+    vro: ["piir", "piːr"],  // Võro–Estonian–Võro dictionary, synaq.org "peer → piir (peeru) ... 'laseb peeru' = lask piiru" https://synaq.org/index.php?vaade=raamat&syna=peer&suund=ev; IPA: regular orthography, double vowel = long as in row (tuul /tuːl)
   },
 };

@@ -662,6 +662,10 @@ WORDS.ash = {
     cab: "plain",
     rar: "rapu",
     mh: "plain",
+    lad: "cinis",
+    esu: "plain",
+    trv: "plain",
+    bi: "asko",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1299,5 +1303,9 @@ WORDS.ash = {
     cab: ["baligi", "baliɡi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "ash, n. baligi (ba-li-gi), n. ceniza, n." https://archive.org/details/garudia; IPA: phonemic orthography; g = ɡ as in the row
     rar: ["reʻu", "ɾeʔu"],  // POLLEX-Online, Rarotongan (Buse 1995) "MP.REFU.1 | Reʔu | Ashes | (Bse)" https://pollex.org.nz/language/rarotongan/; IPA: row orthography r→ɾ, ʻ→ʔ (row aroʻa /aɾoʔa)
     mh: ["wūpaaj", "wɯbʲɑːtʲ"],  // en.wiktionary wūpaaj (Marshallese), via kaikki.org "wūpaaj — noun: ashes; pronunciation [wɯbʲɑːtʲ]" https://en.wiktionary.org/wiki/wūpaaj; IPA: Wiktionary pronunciation section (phonetic, like row dān /rʲænʲ)
+    lad: ["siniza", "siˈniza"],  // Diksionario de Ladinokomunita: Djudeo-Espanyol a Inglez (archive.org) "siniza, seniza (f): ash. Eg.: Mi amor oy, es una braza i no siniza." https://archive.org/details/diksionario-de-djudeo-espanyol-a-inglez-diksionario-de-inglez-a-djudeo-espanyol-pdfdrive-1; IPA: row orthography, z=/z/ (row kaza /kaza), penultimate stress
+    esu: ["qamlleq", "qamɬəq"],  // Jacobson, Steven A. 2012, Yup'ik Eskimo Dictionary, 2nd ed., vol. 1 (archive.org) "araq ash; in many areas, specifically: ash made from birch-tree fungus ... # qamlleq is used for all other kinds of ash; ... qamlleq ash" https://archive.org/details/yupikeskimodictionaryvol1; IPA: Yup'ik orthography as in row: e→ə, ll→ɬ (row elpet /əɬpət)
+    trv: ["qbulit", "qbulit"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "qbulit = 火灰（灰燼）" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters as written
+    bi: ["asis", "asis"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org; spellings per Crowley, A New Bislama Dictionary 2003) "ash | asis | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written (row smok /smok)
   }
 };

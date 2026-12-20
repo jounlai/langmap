@@ -638,6 +638,9 @@ WORDS.wing = {
     bnn: "plain",
     tay: "plain",
     trv: "plain",
+    fit: "siipi",
+    oj: "plain",
+    vro: "siipi",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1246,5 +1249,8 @@ WORDS.wing = {
     bnn: ["pani", "pani"],  // 原住民族語言線上詞典, 郡群布農語 "pani = 翅膀" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     tay: ["paliʼ", "paliʔ"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "paliʼ = 翅膀 (also pali, kaleh = 翅膀)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ→ʔ
     trv: ["pahing", "pahiŋ"],  // 原住民族語言線上詞典, 太魯閣語 "pahing = 翅膀 (also palit = 翅膀)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng→ŋ
+    fit: ["siipi", "ˈsiːpi"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup vinge "vinge (N) (N) siipi" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=vinge; IPA: Row orthography (double vowel = length, as viini /ˈʋiːni/)
+    oj: ["oningwiigan", "oniŋɡwiːɡan"],  // Ojibwe People's Dictionary, English search 'wing' "oningwiigan nid 'its wing; h/ armpit'" https://ojibwe.lib.umn.edu/search?q=wing&type=english; IPA: Double-vowel orthography as row (bingwi /biŋɡwi/); possessed form as row back nipikwan
+    vro: ["siib", "siːb"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), Estonian tiib "tiib → siib siiva .siiba … lind lööb tiivad lahti – tsirk lüü siivaq lajalõ" https://synaq.org/dict/index.php?vaade=raamat&syna=tiib&suund=ev; IPA: Row orthography (double vowel = length as kuuŕ /kuːrʲ/, final b kept as jalg /jɑlɡ/)
   }
 };

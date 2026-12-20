@@ -545,6 +545,7 @@ WORDS.pineapple = {
     bci: "other",
     rn: "nanas",
     urh: "other",
+    lad: "nanas",
   },
   family2: {
     tpi: "nanas",
@@ -1073,5 +1074,6 @@ WORDS.pineapple = {
     bci: ["ablɛlɛ", "ablɛlɛ"],  // fr.wiktionary ablɛlɛ (Baoulé); fr 'ananas' translations "ablɛlɛ — (Fruits) Ananas." https://fr.wiktionary.org/wiki/ablɛlɛ; IPA: regular row orthography (surface = IPA)
     rn: ["inanasi", "inanasi"],  // matana.de Kirundi–English dictionary "pineapple ▶ inanasi" https://www.matana.de/index1.php?deep&q=pineapple; IPA: Regular orthography, no length marked
     urh: ["enanadja", "enanadʒa"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "enanadja :: pineapple"; IPA: Row rule dj=dʒ
+    lad: ["ananás", "anaˈnas"],  // Diksionario de Ladinokomunita: Diksionario de Djudeo-Espanyol a Inglez (Orgun & Tinoco), https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf "ananás (m): pineapple."; IPA: regular Ladinokomunita orthography; stress from the written accent [verifier: Confirmed in the Orgun & Tinoco PDF: 'ananás (m): pineapple.' Only the missing URL is added.]
   },
 };

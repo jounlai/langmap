@@ -869,6 +869,7 @@ WORDS.grandmother = {
     ar_iq: "one",
     shy: "one",
     co: "one",
+    mh: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1682,5 +1683,6 @@ WORDS.grandmother = {
     ar_iq: ["جدة", "dʒidda"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Additional Kin Names ""jidd / jidda (M/F) grandfather/grandmother"" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription jidda; j = dʒ
     shy: ["nanna", "nanːa"],  // French Wiktionary 'nanna' (Chaoui) "== chaoui == Nom: nanna — (famille) Grand-mère." https://fr.wiktionary.org/wiki/nanna; IPA: From the row's rules: double consonant→ː (row yemma /jəmːa/)
     co: ["minnanna", "minˈnanna"],  // INFCOR (ADECEC), entry minnanna "minnanna minanna — grand-mère; Mamma di u babbu, o di a mamma" https://adecec.net/infcor/; IPA: INFCOR pronunciation minna.nna; vowels i/a only
+    mh: ["obajan̄", "wɛpˠæɰtʲæŋ"],  // Marshallese-English Online Dictionary (MOD) "obajañ {webahjag}. From Japn. obāchan (おばあちゃん). grandmother; old woman." https://ling.lll.hawaii.edu/dicts/MOD/MED2O.htm; IPA: MED phonemic {webahjag}; g→ŋ as in row lan̄ {lag}→lʲæŋ. Loan from Japanese per the source
   },
 };

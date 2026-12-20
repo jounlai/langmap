@@ -660,6 +660,10 @@ WORDS.laugh = {
     tsz: "plain",
     cr: "plain",
     kjh: "plain",
+    fit: "nakra",
+    ch: "plain",
+    bi: "hlahjan",
+    lad: "ridere",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1283,5 +1287,9 @@ WORDS.laugh = {
     tsz: ["terekuarhini", "teɾekʷaɽini"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "terekuarhini [terekualini] reir / reir terekuarhini" https://archive.org/details/purepechadiccionario; IPA: -ni infinitive as in the row's die uarhini; kua = kʷa (jenchekua /xentʃekʷa/), rh = ɽ
     cr: ["ᐹᐦᐱᐤ", "paːhpiw"],  // itwêwina (CW, AECD, MD); same form as existing crk cell "pâhpiw — s/he laughs, s/he is laughing, s/he smiles CW; He laughs. AECD MD" https://itwewina.altlab.app/search?q=pâhpiw; IPA: SRO → IPA, identical to crk row cell
     kjh: ["хатхырарға", "xatxɯrarˈɣa"],  // ru.wiktionary хатхырарға (хакасский); смеяться translation table kjh "хатхырарға — глагол, значение: смеяться; 'смеяться' translations IPA: Row rule: -рға infinitive with final stress (чирге /tʃirˈɡe/), ғ=ɣ (суғ /suɣ/), ы=ɯ
+    fit: ["nauraa", "ˈnɑurɑː"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'skratta' "skratta (V) 1. (V) nauraa ... Han skrattar. Sitä naurattaa." https://sanat.gtdict-02.uit.no/detail/swe/fit/skratta.html; IPA: regular orthography, row style
+    ch: ["chålik", "ˈtʃɑlik"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter CH "chålik vi. 1) laugh" https://natibunmarianas.org/ch/; IPA: regular orthography, row ch→tʃ (chådaʼ tʃɑdaʔ)
+    bi: ["laf", "laf"],  // Bislama Spelling Dictionary EN-BI v1.1 "laugh laf verb" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
+    lad: ["reir", "reˈiɾ"],  // Diksionario de Ladinokomunita (Orgun & Tinoco) "reír, riír, riyír (v): laugh. Eg.:Me azes reir" https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular orthography; dictionary accent reír marks the stressed hiatus
   }
 };

@@ -620,6 +620,7 @@ WORDS.feather = {
     dru: "plain",
     bnn: "plain",
     kjh: "plain",
+    fit: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1212,5 +1213,6 @@ WORDS.feather = {
     dru: ["lrumu", "ɭumu"],  // 原住民族語言線上詞典, 霧台魯凱語 "lrumu = 羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: row rule lr→ɭ (lrima→ˈɭima)
     bnn: ["pulauh", "pulauh"],  // 原住民族語言線上詞典, 郡群布農語 "pulauh = 羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     kjh: ["чӱг", "tʃyɡ"],  // Russian Wiktionary (kaikki.org ru dump), Хакасский "чӱг noun: перо" IPA: regular Cyrillic, monosyllable unstressed like row кӱл kyl
+    fit: ["höyhen", "ˈhøyhen"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'fjäder' "fjäder (N) 1. (N) höyhen , (N) jousi , (N) sulka Je 2. (N) fieteri , (N) vieteri" https://sanat.gtdict-02.uit.no/detail/swe/fit/fj%C3%A4der.html; IPA: regular orthography
   }
 };

@@ -696,6 +696,10 @@ WORDS.flower = {
     cr: "plain",
     vro: "plain",
     lad: "plain",
+    bi: "flos",
+    ch: "flos",
+    pon: "plain",
+    olo: "kukka",
   },
   family2: {
     ku: "gul",
@@ -1362,5 +1366,9 @@ WORDS.flower = {
     cr: ["ᐚᐱᑿᓂᕀ", "waːpikwanij"],  // itwêwina (Wolvengrey, Cree: Words 2001) "wâpikwaniy — wâpikwaniy- flower" https://itwewina.altlab.app/search?q=flower; IPA: SRO wâpikwaniy (â→aː, final y→j)
     vro: ["lilľ", "lilʲː"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.) "lill → ninń; lilľ lilli; tüdruk korjab lilli – tütrik korjas lille" https://synaq.org/dict/index.php?vaade=raamat&syna=lill&suund=ev; IPA: Row's own compound päävälill' /ˈpæːvælilʲː (palatalised long l)
     lad: ["roza", "ˈroza"],  // en.wiktionary Ladino 'roza' / רוזה "roza (noun) – flower" https://en.wiktionary.org/wiki/roza#Ladino; IPA: Phonemic Aki Yerushalayim orthography, penultimate stress as row bezo /ˈbezo
+    bi: ["flaoa", "flaoa"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "flaoa — noun — flower (also a separate entry flaoa — flour)" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface (cf. klaod/klaod)
+    ch: ["floris", "floɾis"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "flower — floris; flower (type) floris åhus" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: r→ɾ as in row korason→koɾason
+    pon: ["rohs", "roːs"],  // New Pohnpeian-English Dictionary (Rehg et al.) "rohs, also wahn rohs. n. flower, any flowering plant; rose. [Eng.]" https://www2.hawaii.edu/~rehg/pnp-r.htm; IPA: orthography oh→oː as in row ohl→oːl
+    olo: ["kukkaine", "ˈkukːaine"],  // VepKar dictionary, lemma 15922 (kukku) "kukku, ливвиковское наречие, фонетические варианты: kukkaine (Новописьменный ливвиковский, Ведлозерский, Видлицкий) значение: цветок; английский: flower" http://dictorpus.krc.karelia.ru/ru/dict/lemma/15922; IPA: Livvi spelling; kk→kː as in row päiväzenkukku→…kukːu
   }
 };

@@ -411,6 +411,9 @@ WORDS.bicycle = {
     co: "two",
     ami: "plain",
     tyv: "plain",
+    fit: "pedal",
+    bi: "plain",
+    oj: "plain",
   },
   family2: {
     zh_km: "single",
@@ -773,6 +776,9 @@ WORDS.bicycle = {
         co: "loan",
         ami: "loan",
         tyv: "plain",
+        fit: "own",
+        bi: "plain",
+        oj: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1126,6 +1132,9 @@ WORDS.bicycle = {
         co: "bicycle",
         ami: "plain",
         tyv: "plain",
+        fit: "pyora",
+        bi: "plain",
+        oj: "plain",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1488,5 +1497,8 @@ WORDS.bicycle = {
     co: ["bicicletta", "bitʃiˈklɛtta"],  // INFCOR (ADECEC), entry bicicletta "bicicletta bissicletta — bicyclette, vélo; Veiculu legeru à duie rote infilarate è mossu da pedale" https://adecec.net/infcor/; IPA: INFCOR pronunciation biciclè.tta (grave = open ɛ, stressed); ci = /tʃi/ as in row celu /ˈtʃelu/
     ami: ["koliciw", "kolitsiw"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s); en.wiktionary Amis koliciw 'bicycle' "koliciw — 自行車，腳踏車。〔日語借詞〕 Micakay kako to koliciw no wawa. 我買小孩的單車。(synonyms citinsiya, fatikar)" https://amis.moedict.tw/s/koliciw.json; IPA: Row orthography rule: c=ts
     tyv: ["чадаг-терге", "tɕadaɣ terɡe"],  // Тенишев Э.Р. (ред.), Тувинско-русский словарь (1968) ""чадаг-терге велосипед // велосипедный; чадаг-терге чарыжы велосипедные гонки"" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row conventions: ч = tɕ (чиир /tɕiːr/), final г = ɣ, hyphenated compound written as two words without stress marks (улуг-хүн /uluɣ xyn/)
+    fit: ["polkupyörä", "ˈpolkupyøræ"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup cykel "cykel (N) (N) polkupyöra Je , (N) polkupyörä Je,Kie,To , (N) pyöra Je , (N) pyörä Je,Kie,To" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=cykel; IPA: Row orthography (row wheel pyörä /ˈpyøræ/); variant marked for all three dialect areas
+    bi: ["baskel", "baskel"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "bicycle baskel noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
+    oj: ["ditibiwebishkigan", "ditibiwebiʃkiɡan"],  // Ojibwe People's Dictionary, English search 'bicycle' "ditibiwebishkigan na 'a bicycle'; ditibaagiwebishkigan na '[BL] a bicycle'" https://ojibwe.lib.umn.edu/search?q=bicycle&type=english; IPA: Double-vowel orthography as row (sh = ʃ, g = ɡ)
   }
 };

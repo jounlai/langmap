@@ -564,6 +564,8 @@ WORDS.cold = {
     mak: "plain",
     grt: "plain",
     kha: "plain",
+    pis: "kaldaz",
+    lus: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1088,5 +1090,7 @@ WORDS.cold = {
     mak: ["dinging", "ˈdiŋiŋ"],  // Wiktionary (Makasar entry, via kaikki.org) "dinging adj: cold — [ˈdiŋiŋ]" https://en.wiktionary.org/wiki/dinging; IPA: source transcription (phonetic = phonemic here)
     grt: ["ka·sina", "kaʔsina"],  // Wiktionary (Garo entry, via kaikki.org) "ka·sina verb: to be cold, to colden" https://en.wiktionary.org/wiki/ka·sina; IPA: row spelling rule: raised dot = ʔ; stative -a form like the row's adjectives
     kha: ["khriat", "kʰriat"],  // U Nissor Singh, Khasi-English Dictionary "Khriat, a. cold. / (English-Khasi) Cold a. Ba khriat ... n. Ka jingkhriat" https://archive.org/details/khasienglishdict00singrich; IPA: From the row's spelling rules (kh=kʰ)
+    pis: ["kol", "kol"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "kol 2 stat. From: Eng. cold. 1) cool, cold; froid, frais. Wata long aes hem kol tumas." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
+    lus: ["vawt", "vɔt"],  // Pachuau, English-Mizo Dictionary 1997; Lorrain & Savidge 1898 "Pachuau: 'cold (kauld; adj) vawt [OCR vavvt]; eg. a _ wind'; Lorrain 1898: 'Cold, (a.) vot, khua shik, shik'" https://archive.org/details/dli.language.0175; IPA: row writes aw as /ɔ/ (sakawr /sakɔr/, savawm /savɔm/)
   }
 };

@@ -615,6 +615,9 @@ WORDS.sit = {
     mnw: "plain",
     dag: "plain",
     kha: "plain",
+    pt_cv: "sed",
+    szl: "sed",
+    ady: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1201,5 +1204,8 @@ WORDS.sit = {
     mnw: ["ဂဇုန်", "həcùn"],  // Wiktionary Mon entry 'ဂဇုန်' (Kaikki Mon dump) "ဂဇုန် (verb) /həcùn/ :: to sit" https://kaikki.org/dictionary/Mon/; IPA: dictionary IPA as given
     dag: ["ʒini", "ʒini"],  // Dagbani Dictionary (Naden), SIL Webonary "ʒini :: to sit down | to reside (in a place)" https://www.webonary.org/dagbani/; IPA: row orthography rule (ʒ as ʒim /ʒim)
     kha: ["shong", "ʃoŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Shong, v. to sit, to settle. [Imit. shong-sah.]" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule
+    pt_cv: ["sentar-se", "sẽˈtaɾsɨ"],  // Dicionário Priberam da Língua Portuguesa 'sentar' + en.Wiktionary sentar (Portugal IPA) "Priberam: "sentar … verbo transitivo, intransitivo e pronominal 1. Pôr ou pôr-se num assento; apoiar as nádegas num assento"; Wiktionary: "(Portugal) IPA: /sẽˈtaɾ/"" https://dicionario.priberam.org/sentar; IPA: Wiktionary Portugal IPA /sẽˈtaɾ/ + reflexive -se /sɨ/, same form as pt/pt_ao/pt_mz rows
+    szl: ["siedzieć", "ˈɕɛdʑɛtɕ"],  // en.Wiktionary siedzieć (Silesian section, kaikki Silesian extract) "Silesian siedzieć (verb, impf): "(intransitive) to sit"; IPA /ˈɕɛ.d͡ʑɛt͡ɕ/" https://en.wiktionary.org/wiki/siedzieć; IPA: Wiktionary Silesian IPA, written without syllable dots/tie bars as in row (ˈvidʑɛtɕ)
+    ady: ["тӏысын", "tʼəsən"],  // en.Wiktionary тӏысын (West Circassian; also East Circassian) ""тӏысын [tʼəsən] — to sit down"" IPA: Wiktionary IPA; same verb and IPA as kbd row sit cell (тӏысын /tʼəsən/); -н infinitive like row шхэн
   }
 };

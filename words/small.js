@@ -654,6 +654,7 @@ WORDS.small = {
     kmb: "plain",
     unr: "plain",
     ach: "plain",
+    pt_cv: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1280,5 +1281,6 @@ WORDS.small = {
     kmb: ["-ofele", "ofele"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Pequeno, a, adj., -ofele, (prec. dos pref. conc.)." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography; stem form like row big -nene /nene/
     unr: ["huring", "huɽiŋ"],  // M. B. Bhaduri, A Mundari-English Dictionary (1931), p.73: 'Huṛing—a little; small; a few (B.)' "Huring — a little; small; a few (B.). Huring-huring — small." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography; final ng = ŋ [verifier: The page image shows Huṛing with a dotted (retroflex) ṛ, which the OCR dropped. The row writes this flap as ɽ (ore /oɽe/, kora /koɽa/, kuri /kuɽi/), so the IPA ]
     ach: ["tidi", "tidi"],  // Blackings, Acholi-English Dictionary (2009) "tidi [tidi] adjective — small, tiny" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket
+    pt_cv: ["pequeno", "pɨˈkenu"],  // Priberam pequeno + en.Wiktionary pequeno "Priberam: "pequeno … adjectivo 1. Que tem pouca extensão ou pouco volume (ex.: pequeno rio)"; Wiktionary "(Portugal) IPA: /pɨˈke.nu/"" https://dicionario.priberam.org/pequeno; IPA: Wiktionary Portugal IPA
   }
 };

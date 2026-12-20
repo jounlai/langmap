@@ -538,6 +538,9 @@ WORDS.grease = {
     kea: "plain",
     dag: "plain",
     kha: "plain",
+    szl: "plain",
+    pdt: "faitaz",
+    kum: "ban",
   },
   family2: {
     lt: "taukas",
@@ -1050,5 +1053,8 @@ WORDS.grease = {
     kea: ["bánha", "ˈbaɲɐ"],  // fr.wiktionary (Kaikki frwiktionary dump, Créole du Cap-Vert) bánha "bánha (nom) 'Graisse.'; IPA \ˈbaɲɐ\" https://fr.wiktionary.org/wiki/bánha; IPA: fr.wiktionary IPA
     dag: ["kpam", "kpam"],  // Dagbani Dictionary (Naden), SIL Webonary "kpam4 [n] :: oil, grease, fat, lard" https://www.webonary.org/dagbani/; IPA: row orthography rule
     kha: ["khlein", "kʰlein"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Khlein, ka, n. lard, fat; — a. fatty, rich, oily." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (kh = kʰ, as khlur /kʰlur)
+    szl: ["tuste", "ˈtustɛ"],  // English Wiktionary (kaikki dump), Silesian entry 'tuste' "tuste /ˈtus.tɛ/ — lard (fat from the animal abdomen)" https://en.wiktionary.org/wiki/tuste; IPA: Wiktionary pronunciation, syllable dot removed
+    pdt: ["Fat", "fat"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Fat' "Fat (noun) — grease, fat; drippings, gravy" https://en.wiktionary.org/wiki/Fat; IPA: Orthography rule: F=/f/ (Fada /ˈfada), short a in closed syllable
+    kum: ["май", "maj"],  // Russian Wiktionary (kaikki ruwiktionary dump), Kumyk entry 'май'; also English Wiktionary Kumyk 'май' = fat "май — масло; сало; жир (масляный, сальный, жировой) | мазь, смазка" IPA: Regular Kumyk Cyrillic orthography, monosyllable (row: ай /aj)
   }
 };

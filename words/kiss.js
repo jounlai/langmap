@@ -651,6 +651,8 @@ WORDS.kiss = {
     zh_xa: "mouth",
     din: "plain",
     zh_km: "mouth",
+    ady: "plain",
+    szl: "greet",
   },
 
   routes: {
@@ -1234,6 +1236,8 @@ WORDS.kiss = {
         nha: "plain",
         din: "plain",
         zh_km: "plain",
+        ady: "plain",
+        szl: "celovati",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1824,5 +1828,7 @@ WORDS.kiss = {
     zh_xa: ["亲嘴", "tɕʰiẽ˨˩ tsuei˥˧"],  // lexibank beidasinitic XiAn 687_kiss + en.wiktionary dial-syn 親嘴 "XiAn,687_kiss,tɕʰiẽ²¹tsuei⁵³,親 咀; dial-syn Xi'an | 親嘴兒" https://github.com/lexibank/beidasinitic; IPA: Beida tones 21 → ˨˩, 53 → ˥˧; row 嘴 tsuei˥˧, 心 ɕiẽ˨˩
     din: ["ciim", "tʃiːm"],  // SIL English–Dinka dictionary, English index "kiss — ciim SWr n. kiss. Ciim ya cin wei." https://archive.org/details/englishdinkadictionary; IPA: Row rules c = tʃ and a doubled vowel is long (ciin /tʃiːn/).
     zh_km: ["亲嘴", "tɕʰĩ˦˦ tsuəe˥˧"],  // lexibank beidasinitic (Beijing University, Hanyu fangyan cihui), Kunming 687_kiss "Kunming kiss tɕʰĩ⁴⁴tsue⁵³ 親 咀" https://github.com/lexibank/beidasinitic; IPA: Beida readings in the row's own spelling: 嘴 is the row's mouth cell tsuəe˥˧, and 亲 tɕʰĩ⁴⁴ is written like the row's 金 tɕĩ˦˦.
+    ady: ["бэон", "bawan"],  // English Wiktionary, Adyghe entry бэон (kaikki.org West Circassian dump) "бэон (verb): to kiss [bawan]" IPA: Wiktionary pronunciation
+    szl: ["całować", "tsaˈwɔvatɕ"],  // English Wiktionary, Silesian entry całować (kaikki.org Silesian dump) "całować (verb): to kiss (to touch with the lips); /t͡saˈwɔ.vat͡ɕ/" https://en.wiktionary.org/wiki/całować; IPA: Wiktionary IPA
   },
 };

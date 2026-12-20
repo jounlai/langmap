@@ -499,6 +499,7 @@ WORDS.bark = {
     egl: "scortea",
     fon: "plain",
     toi: "plain",
+    pdt: "barkuz",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -957,5 +958,6 @@ WORDS.bark = {
     egl: ["scôrza", "ˈskoːrθa"],  // en.wiktionary scôrza (Emilian, Bologna), via kaikki.org dump "scôrza (noun) /ˈskoːrθa/ — bark [Bologna, feminine]; peel, husk, skin (of fruits)" https://en.wiktionary.org/wiki/scôrza; IPA: Wiktionary IPA; Bologna, as the row's amazèr cell
     fon: ["atínfló", "atĩ́fló"],  // fr.wiktionary 'atinflo' (Fon; ref R:fon, Lingua Libre audio) "'''atínfló''' # Écorce."; IPA: Regular Fon spelling as the row uses it: a vowel before n is nasalized (row atin → atĩ); tone marks kept
     toi: ["makwa", "makwa"],  // en.wiktionary 'makwa' (Tonga (Zambia)), ref R:toi:Harris pp. 66-67 "{{head|toi|noun|g=c6}} # bark (of a tree)"; IPA: Phonemic Tonga spelling, written as in the row (mulilo /mulilo/)
+    pdt: ["Boakj", "boac"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Boakj' "Boakj (noun) — bark (outer skin of a tree) [separate homograph entry: birch]" https://en.wiktionary.org/wiki/Boakj; IPA: Orthography rule from row: oa=/oa/ (Boajch /boajç), kj=/c/ (Kjint /cɪnt)
   }
 };

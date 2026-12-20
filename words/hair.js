@@ -682,6 +682,7 @@ WORDS.hair = {
     mak: "plain",
     nd: "plain",
     dag: "plain",
+    pdt: "hera",
   },
   family2: {
     fi: "hibus",
@@ -1348,5 +1349,6 @@ WORDS.hair = {
     mak: ["uʼ", "uʔ"],  // Wiktionary (Makasar entry, via kaikki.org) "uʼ noun: hair (filament which grows on the human head) — IPA /ˈuʔ/" https://en.wiktionary.org/wiki/uʼ; IPA: source IPA
     nd: ["inwele", "inwele"],  // Wiktionary (Northern Ndebele entry, via kaikki.org) "inwele noun: hair" https://en.wiktionary.org/wiki/inwele; IPA: regular Ndebele spelling
     dag: ["zabigu", "zabiɡu"],  // Dagbani Dictionary (Naden), SIL Webonary "zabigu [n] :: hair of the (human) head" https://www.webonary.org/dagbani/; IPA: row orthography rule (g = ɡ)
+    pdt: ["Hoa", "hoa"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Hoa' "Hoa (noun) — hair" https://en.wiktionary.org/wiki/Hoa; IPA: Orthography rule from row: oa=/oa/ (Hoat /hoat, Ua /ua)
   }
 };

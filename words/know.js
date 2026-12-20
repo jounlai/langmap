@@ -633,6 +633,8 @@ WORDS.know = {
     sid: "plain",
     li: "weyd",
     mni: "plain",
+    dv: "plain",
+    ttj: "mana",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1243,5 +1245,7 @@ WORDS.know = {
     sid: ["egenni", "eɡenːi"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX001907 "ʔegenni (egenni), Verb — know" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; citation form like hayishshi [verifier: Confirmed: ʔegenni 'know' (egenni). Source author corrected.]
     li: ["wéïte", "ˈʋei̯tə"],  // Wiktionary Limburgish entry 'wéïte' (Kaikki Limburgish dump) "wéïte (verb) /ˈʋei̯.tə/ :: to know; to be aware of (a fact)" https://kaikki.org/dictionary/Limburgish/; IPA: dictionary IPA, syllable dot removed
     mni: ["ꯈꯡꯕ", "kʰɐŋbə"],  // Wiktionary Manipuri entry 'ꯈꯡ' (Kaikki Manipuri dump) "ꯈꯡ (verb) [kʰɐŋ] :: to know, comprehend" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA from dictionary + citation suffix -ꯕ -bə as in row eat ꯆꯥꯕ
+    dv: ["އެނގުން", "eŋɡun"],  // English Wiktionary, Dhivehi entries އެނގުން / އެނގެނީ (kaikki.org Dhivehi dump) "އެނގުން: stem of އެނގެނީ /e.ᵑɡun̪/; އެނގެނީ: To know" https://en.wiktionary.org/wiki/އެނގުން; IPA: Wiktionary /e.ᵑɡun̪/
+    ttj: ["kumanya", "kumaɲa"],  // English Wiktionary, Tooro entry manya (kaikki.org Tooro dump) "manya (verb): to know; to understand /máɲa/" https://en.wiktionary.org/wiki/manya; IPA: Wiktionary /máɲa/ + row's ku- infinitive, tones dropped as in row
   }
 };

@@ -703,6 +703,7 @@ WORDS.man = {
     kha: "plain",
     sco: "mann",
     li: "mann",
+    inh: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1381,5 +1382,6 @@ WORDS.man = {
     kha: ["rangbah", "raŋbaʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906); English-Khasi Dictionary 'Man (man) n. U briew ; u rangbah ; u tnga' "rangbah, u, n. a man, an elder ; — a. grown up." https://archive.org/details/khasienglishdict00singrich; IPA: ng = ŋ, final h = ʔ, as in the row
     sco: ["man", "man"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'man' "man [man, unstressed mɔn & MN. mɪn] n. A man, a husband. pl. men [mɛn]" https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (stressed form)
     li: ["man", "man"],  // Limburgish Wiktionary (li.wiktionary), man (Algemein Gesjreve Limburgs) "'''man''' m (Nederlands: man, echtgenoot, mannetjesvogel) ... In de meiste Limburgse dijelekte weurt dit waord noets gebroek in de beteikenis "echgenoet"." https://li.wiktionary.org/wiki/man; IPA: Letter-for-sound spelling, as the row writes mam /mam, kat /kat
+    inh: ["саг", "saɡ"],  // English Wiktionary (kaikki dump), Ingush entry 'саг' "саг (noun) — man" IPA: Same word and IPA as the row's own person cell саг /saɡ (one word for man and person)
   }
 };

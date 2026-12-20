@@ -862,6 +862,7 @@ WORDS.window = {
     zh_nj: "chuang",
     wuu_jh: "plain",
     nan_pn: "chuang",
+    pt_cv: "door",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1677,5 +1678,6 @@ WORDS.window = {
     zh_nj: ["窗户", "tʂʰuã˧˩ xu˦"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 + MCPDict 南京 readings "["Nanjing"] = { "窗戶", "窗子" }; MCPDict 南京 窗 tʂʰuã31, 户 xu44" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Nanjing readings; 去声 written ˦ to match the row's own 去声 notation (全部 pu˦, 树皮 ʂu˦)
     wuu_jh: ["槛头 / 窗门", "kʰã˥˧˥ diu˧˩˧ / tɕʰyɑŋ˧˧˦ məŋ˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Jinhua) + MCPDict 金華.tsv "["Jinhua"] = { "檻頭", "檻頭門", "窗門" }; MCPDict 金華: 檻 kʰã3; 頭 diu2 (1); 窗 tɕʰyɑŋ1; 門 məŋ2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict readings mapped to row tones (1 ˧˧˦, 2 ˧˩˧, 3 ˥˧˥); 头 as diu˧˩˧, as the row writes it in 鼻头/石头/日头
     nan_pn: ["窗仔", "tʰaŋ˧˧ a˦˦˥"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Malaysia-MN = Penang) + MCPDict 檳城閩南話.tsv; en.wiktionary 窗仔 (Hokkien thang-á 'window') "["Malaysia-MN"] = { "窗仔" }; MCPDict 檳城: 窗 tʰeŋ1 / tʰaŋ1; 窗仔 POJ thang-á" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: Colloquial tʰaŋ (thang-á); tone 1 = row ˧˧; the row already writes 仔 a˦˦˥ (囡仔)
+    pt_cv: ["janela", "ʒɐˈnɛlɐ"],  // Priberam janela + en.Wiktionary janela "Wiktionary janela "(Portugal) IPA: /ʒɐˈnɛ.lɐ/"; Priberam entry janela (abertura na parede)" https://en.wiktionary.org/wiki/janela; IPA: Wiktionary Portugal IPA (pt row has ʒaˈnɛlɐ; Portugal line gives ʒɐ-)
   },
 };

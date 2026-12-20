@@ -517,6 +517,7 @@ WORDS.swim = {
     wuu_jh: "plain",
     yue_zs: "you",
     ay: "plain",
+    srn: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -999,5 +1000,6 @@ WORDS.swim = {
     wuu_jh: ["划水 / 游泳", "uɑ˧˩˧ ɕy˥˧˥ / iu˧˩˧ yəŋ˥˧˥"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Jinhua) + MCPDict 金華 "["Jinhua"] = { "划水", "划水鴨兒", "游泳" }; MCPDict 金華: 劃 uɑ2 '*劃*船', 水 ɕy3, 遊 iu2, 泳 yəŋ3"; IPA: MCPDict Jinhua citation tones (2=313, 3=535), matching the row's 水 ɕy˥˧˥
     yue_zs: ["游水", "jɐu˥˩ sɵy˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Zhongshan) + MCPDict 中山 (石岐) "["Zhongshan"] = { "游水" }; MCPDict 中山: 游 jɐu4, 水 sɵy2"; IPA: MCPDict Shiqi tones (4=51, 2=213), same as the row's 頭 tʰɐu˥˩ and 水 sɵy˨˩˧
     ay: ["tuyuña", "tuˈjuɲa"],  // es.wiktionary 'tuyuña' (aimara); also fr.wiktionary 'nager' translation table "=== verbo (ay) === ;1: nadar"; IPA: Regular Aymara spelling with penultimate stress, matching the row's umaña /uˈmaɲa/
+    srn: ["swen", "swen"],  // French Wiktionary (kaikki frwiktionary dump), Sranan entry 'swen' "swen (verbe) — Nager." https://fr.wiktionary.org/wiki/swen; IPA: Regular Sranan orthography, monosyllable; matches row (snew /snew, nen /nen)
   }
 };

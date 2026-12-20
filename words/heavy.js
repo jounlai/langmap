@@ -612,6 +612,7 @@ WORDS.heavy = {
     grt: "plain",
     mrw: "plain",
     ssw: "plain",
+    pis: "habig",
   },
   family2: {
     zh_xa: "zhong",
@@ -1199,5 +1200,6 @@ WORDS.heavy = {
     grt: ["jrima", "dʒrima"],  // English-Garo Dictionary (American Baptist Mission), archive.org; The School Dictionary Garo to English "Heavy a. Jrima. / (School Dictionary) Jrima, adj. Heavy.— v. To sink to the bottom; not to float; to be of weight" https://archive.org/details/englishgarodicti00amerrich; IPA: Garo spelling rule j=dʒ (row jal·ik /dʒalʔik/); neither dictionary marks a glottal stop
     mrw: ["mapened", "mapənəd"],  // McKaughan & Macaraya, A Maranao Dictionary (1967), example sentence "3. SO AOID AKEN NA MAPENED. MY LOAD IS HEAVY." https://archive.org/details/micro_IA41153609_0048; IPA: Maranao spelling rule: e=ə; the dictionary writes the glottal stop as Q and marks none here
     ssw: ["matima", "matima"],  // An Introduction to the Swazi (siSwati) Language; Understanding and Speaking siSwati (Peace Corps), archive.org "-matima heavy, difficult / (Understanding and Speaking siSwati) -matima 1. heavy 2. difficult" https://archive.org/details/micro_IA41155108_0716; IPA: Phonemic spelling; adjective stem given without a prefix, as in the row (mnyama)
+    pis: ["hevi", "hevi"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "hevi Variant: heve. stat. From: Eng. heavy. 1) heavy; lourd. Baeg ia hem hevi tumas" https://archive.org/details/pijindictionary; IPA: row orthography = IPA
   }
 };

@@ -530,6 +530,8 @@ WORDS.burn = {
     dag: "plain",
     mrw: "plain",
     kha: "plain",
+    khb: "plain",
+    kac: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1026,5 +1028,7 @@ WORDS.burn = {
     dag: ["nyo", "ɲo"],  // Dagbani Dictionary (Naden), SIL Webonary "nyo2 :: to burn with fire | to light a fire or lamp" https://www.webonary.org/dagbani/; IPA: row orthography rule (ny = ɲ, as nyu /ɲu)
     mrw: ["totong", "totoŋ"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "totong 1 v burn — Aya akal iyan na totongen yan so kaden o rido'ay ami. 'His plan is to burn the place of our enemy.'" https://www.webonary.org/maranao/; IPA: row orthography rule (ng = ŋ)
     kha: ["thang", "tʰaŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Thang, v. to burn, to cremate." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (th = tʰ, ng = ŋ, as thiah /tʰiaʔ)
+    khb: ["ᦕᧁ", "pʰaw˥"],  // Wiktionary (en), Lü entry ᦕᧁ (ṗhaw), via kaikki.org; also the translation table for English 'burn' "ᦕᧁ (ṗhaw) verb — to burn (transitive); to roast; to cremate; IPA /pʰaw˥/; from Proto-Southwestern Tai *pʰawᴬ¹" https://en.wiktionary.org/wiki/%E1%A6%95%E1%A7%81; IPA: Source IPA /pʰaw˥/. Same Wiktionary transcription as the row's own cells (ᦂᦲᧃ /kin˥, ᦓᧄᧉ /nam˩)
+    kac: ["nat", "nat˧˩"],  // Wiktionary (en), Jingpho entry nat (etymology 1), citing the Jinghpaw–Chinese dictionary (JHCD) p. 557 "nat — Pronunciation /nat˧˩/; Verb: to burn" https://en.wiktionary.org/wiki/nat; IPA: Source IPA /nat˧˩/, same tone-letter style as the row (wan /wan˧˩)
   }
 };

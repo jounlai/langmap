@@ -556,6 +556,9 @@ WORDS.bite = {
     mfe: "mordere",
     dag: "plain",
     kmb: "plain",
+    fj: "plain",
+    lus: "plain",
+    sm: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1069,5 +1072,8 @@ WORDS.bite = {
     mfe: ["morde", "mɔʁde"],  // Rosetta Project, Mauritian Creole Swadesh List "bite: mord∼morde" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Phonemic orthography; long verb form as row eat manze; row writes r as ʁ
     dag: ["dim", "dim"],  // Dagbani-English Dictionary (ed. Blench 2004) "dim -da | v. | 1. to bite | dim nyina 'gnash the teeth'" https://archive.org/details/dagbanidictionarycd; IPA: Plain orthography
     kmb: ["kulumata", "kulumata"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Morder, v. a., -lumata; -kamata; -ta maju (litt. pôr os dentes)" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography; ku- infinitive as row (kudya, kunwa)
+    fj: ["kati", "kati"],  // Hazlewood, Fijian and English dictionary; Capell 1973 via POLLEX (AN.KATI) "Hazlewood: 'Kati-a, v. to bite : used also of fire'; Capell: 'Kati | Bite, nip v'" https://pollex.org.nz/language/fijian/; IPA: Fijian orthography regular
+    lus: ["seh", "seʔ"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997, archive.org dli.language.0175); Lorrain & Savidge 1898 Lushai dictionary "Pachuau: 'bite (bait; vi, vt) seh; eg. Does your dog bites? mi a seh thin em?'; Lorrain 1898: 'Bite, keiht, sheh'" https://archive.org/details/dli.language.0175; IPA: row writes final h as glottal stop (ruah /ruaʔ/, hnah /n̥aʔ/)
+    sm: ["ʻati", "ʔati"],  // Pratt 1911, Grammar & Dictionary of the Samoan Language, via POLLEX source 46 "Samoan | ʔAti | Bite, nip v" https://pollex.org.nz/source/46/; IPA: row writes ʻ as /ʔ/ (ʻai /ʔai/)
   }
 };

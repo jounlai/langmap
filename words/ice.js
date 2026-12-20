@@ -542,6 +542,9 @@ WORDS.ice = {
     ay: "plain",
     quz: "plain",
     kmb: "plain",
+    cbk: "gelu",
+    tly: "plain",
+    lus: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1052,5 +1055,8 @@ WORDS.ice = {
     ay: ["chhullunkhaya", "tʃʰuʎuŋˈkʰaja"],  // Spanish Wiktionary 'chhullunkhaya' (Aymara); English Wiktionary agrees "== aimara == Sustantivo: 1: hielo" https://es.wiktionary.org/wiki/chhullunkhaya; IPA: Aymara spelling is phonemic (chh=tʃʰ, ll=ʎ, kh=kʰ, y=j); stress on the second-to-last syllable, as in the row (jukumari /xukuˈmaɾi/)
     quz: ["chhullunku", "tʃʰuˈʎuŋku"],  // Diccionario Quechua–Español–Quechua, Academia Mayor de la Lengua Quechua (Cusco), archive.org "chhullunku s. Hielo, carámbano, agua solidificada por el frío. SINÓN: chullunku. / hielo. s. Chullunku." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: Phonemic Cusco spelling; stress on the second-to-last syllable, as in the row (pillpintu /piʎˈpintu/)
     kmb: ["dimume", "dimume"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Gelo, s. m. KIMB.: Dimume, kinototo, kikokoto, kitalalu ..." https://archive.org/details/portugues-kimbundu-kikongo; IPA: Phonemic spelling, letter for letter
+    cbk: ["hielo", "ˈjelo"],  // en.Wiktionary hielo (Chavacano section, kaikki extract) "Chavacano hielo: "ice"; pronunciation {{cbk-IPA|yelo}} → /jelo/ [je.lo]" https://en.wiktionary.org/wiki/hielo; IPA: Wiktionary cbk-IPA; stress added on first syllable as in row style (ˈaɡwa)
+    tly: ["biyə", "bijə"],  // en.Wiktionary biyə (Talysh) + ru.Wiktionary бијә (Талышский, kaikki ru extract) "en: "biyə — ice; frost, rime"; ru: "бијә — лёд"" https://en.wiktionary.org/wiki/biyə; IPA: Row's Latin-script reading (y=/j/, ə=/ə/), as in dıyo /dɨjo/
+    lus: ["tui khal", "tui kʰal"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 524 (DSAL) ""tui khal, v. to freeze or be frozen (as water). n. ice, frozen water"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; kh = /kʰ/ as row th = /tʰ/ (thi /tʰi/)
   }
 };

@@ -554,6 +554,7 @@ WORDS.fog = {
     kmb: "plain",
     sus: "plain",
     ach: "plain",
+    krc: "tuman",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1073,5 +1074,6 @@ WORDS.fog = {
     kmb: ["muombe", "muombe"],  // J. Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903), archive.org DiccionarioPortuguezKimbundu "Nevoeiro, s., muombe, II." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography as row
     sus: ["kunda", "kunda"],  // J.-B. Raimbault, Dictionnaire français-soso et soso-français (1923), archive.org dictionnairefran00raim "Brouillard, kunda. Kunda gbo…" https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography (only a/i/u, no old è/kh spellings involved)
     ach: ["lwoc", "lwoːtʃ"],  // Blackings, Acholi-English Dictionary (2009) "lwoc [lwóóc] noun — fog, mist" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket; c = tʃ per row
+    krc: ["тубан", "tuˈban"],  // ru.wiktionary (Karachay-Balkar section) via kaikki ruwiktionary dump "тубан — noun — метеорол. туман" IPA: Cyrillic orthography regular; row puts final stress (уллу /ulˈlu/)
   }
 };

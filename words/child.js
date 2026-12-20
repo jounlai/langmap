@@ -688,6 +688,9 @@ WORDS.child = {
     fon: "plain",
     fan: "plain",
     aa: "plain",
+    pt_cv: "plain",
+    ady: "plain",
+    pis: "plain",
   },
   family2: {
     krc: "bala",
@@ -1355,5 +1358,8 @@ WORDS.child = {
     fon: ["aɖìví", "aɖìví"],  // fr.wiktionary 'aɖivi' (Fon; ref R:fon) "'''aɖìví''' # Rejeton d'un arbre, d'une plante. # Enfant"; IPA: Regular Fon spelling; tones kept as in the row (e.g. hweví)
     fan: ["mɔ́ŋ", "mɔ́ŋ"],  // fr.wiktionary 'mɔ́ŋ' (fang), ref R:Bibang Oyee p.147 "'''mɔ́ŋ''' # Enfant, Jeune, adolescent."; IPA: Phonemic Fang spelling with tone kept
     aa: ["urri", "urːi"],  // fr.wiktionary 'urri' (afar; Lexique en afar de la famille) "'''urri''' # L'enfant (contraire d'adulte)."; IPA: Regular Afar spelling; double consonant → ː as in the row's warru /warːu/
+    pt_cv: ["criança", "kɾiˈɐ̃sɐ"],  // Priberam criança + en.Wiktionary criança "Priberam: "criança … nome feminino 1. Menino ou menina no período da infância"; Wiktionary "(Portugal) IPA: /kɾiˈɐ̃.sɐ/"" https://dicionario.priberam.org/criança; IPA: Wiktionary Portugal IPA
+    ady: ["сабый", "saːbəj"],  // en.Wiktionary сабый (West Circassian) + ru.Wiktionary сабый (Адыгейский) "en: "сабый [saːbəj] — child"; ru: "сабый [saːbəj] — ребёнок"" IPA: Wiktionary IPA (both editions)
+    pis: ["pikinini", "pikinini"],  // en.Wiktionary pikinini (Pijin section) + English 'child' translation table "Pijin pikinini: "child, infant, minor (young person)"; translation table "Pijin: pikinini"" https://en.wiktionary.org/wiki/pikinini; IPA: Transparent Pijin orthography, letter-for-letter as row (mami /mami/)
   }
 };

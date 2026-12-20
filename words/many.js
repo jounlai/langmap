@@ -533,6 +533,11 @@ WORDS.many = {
     sas: "plain",
     bbc: "plain",
     unr: "plain",
+    szl: "plain",
+    ady: "plain",
+    aii: "plain",
+    tly: "plain",
+    krc: "kop",
   },
   family2: {
     sk: "managaz",
@@ -1039,5 +1044,10 @@ WORDS.many = {
     sas: ["loéq", "loeʔ"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1): 'many: loeʔ' "many: loeʔ" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source phonemic transcription; row writes ʔ as q (row aiq /aiʔ/) [verifier: The word is confirmed, but in the Sasak row a plain e means ə (mate /matə/, lime /limə/, kedit /kədit/) and é means [e] (sekéq /səkeʔ/, kélép). The source has []
     bbc: ["godang", "ɡodaŋ"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "many: go'daŋ" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription; row style plain
     unr: ["isu", "isu"],  // Bhaduri, A Mundari-English Dictionary (1931) "Isu — many; much; great." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
+    szl: ["wiele", "ˈvjɛlɛ"],  // Wiktionary (en), Silesian entry wiele, via kaikki.org Silesian dump "wiele num — many, much (comparative wiyncyj); IPA /ˈvjɛ.lɛ/" https://en.wiktionary.org/wiki/wiele; IPA: Source IPA /ˈvjɛ.lɛ/, syllable dot removed
+    ady: ["ӏаджэ", "ʔaːdʒa"],  // Wiktionary (en), West Circassian entry ӏаджэ, via kaikki.org; also the translation table for English 'many' "ӏаджэ adj — many; IPA [ʔaːd͡ʒa]" https://en.wiktionary.org/wiki/%D3%8F%D0%B0%D0%B4%D0%B6%D1%8D; IPA: Source IPA [ʔaːd͡ʒa], tie bar dropped to match the row (шхэн /ʃxan)
+    aii: ["ܣܓܝܐܐ", "saɡɡiːʔa"],  // Wiktionary (en), Assyrian Neo-Aramaic entry ܣܓܝܐܐ (sagīˀā), via kaikki.org "ܣܲܓܝܼܐܵܐ (sagīˀā) adj — much, many, multiple, numerous, several; Standard [saɡɡiːʔɑː]" https://en.wiktionary.org/wiki/%DC%A3%DC%93%DC%9D%DC%90%DC%90; IPA: Source IPA [saɡɡiːʔɑː]. Final ɑː written as a, as in the row
+    tly: ["ve", "ve"],  // Wiktionary (en), Talysh entries ve (adj 'many') and vey (adv 'many, much', Cyrillic веј), via kaikki.org "ve adj — many; related to Persian بسیار ('many, very'), Zazaki vêşêr ('more')" https://en.wiktionary.org/wiki/ve; IPA: Row's Latin Talysh spelling rule (sipi /sipi, ka /ka)
+    krc: ["кёб", "køb"],  // Wiktionary (en), Karachay-Balkar entry кёб, citing QMOS (Karachay-Balkar–Russian dictionary) pp. 334–335 "кёб adjective — many, much, a lot of; from Proto-Turkic *köp"; IPA: Row's Cyrillic spelling rule: ё after a consonant = ø, б = b (суу /suw, ана /aˈna). A monosyllable gets no stress mark
   }
 };

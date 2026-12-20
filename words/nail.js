@@ -573,6 +573,8 @@ WORDS.nail = {
     mas: "plain",
     ay: "plain",
     kha: "plain",
+    pt_cv: "unguis",
+    sm: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1115,5 +1117,7 @@ WORDS.nail = {
     mas: ["oloisotoo", "oloisotoː"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry ol-oisótoô "ol-oisótoô ... n. Hard material which grows at the ends of digits (fingers, toes), or for an animal on the end of the leg; claw, nail, hoof. Étúdúŋó ŋɔtɔnyɛ́ ɛnkɛráí iloisótok. The mother has trimmed the child's fingerna" https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/19.htm; IPA: Dictionary orthography, doubled vowel = long, tones dropped
     ay: ["sillu", "ˈsiʎu"],  // Spanish Wiktionary (es.wiktionary), sillu (Aimara); also ru.wiktionary ноготь translation ay=sillu "== {{lengua|ay}} == ... === {{sustantivo|ay}} === ;1 {{csem|anatomía}}: uña" https://es.wiktionary.org/wiki/sillu; IPA: Regular orthography: ll = ʎ as in the row (kamillu /kaˈmiʎu), stress on the second-last syllable
     kha: ["tyrsim", "tɨrsim"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Tyrsim, ka, n. the nail, the hoof, the claw." https://archive.org/details/khasienglishdict00singrich; IPA: y in a closed first syllable = ɨ, as the row writes kyrteng /kɨrteŋ, syntiew /sɨntiew
+    pt_cv: ["unha", "ˈuɲɐ"],  // en.Wiktionary unha (Portuguese) + Priberam unha ""unha: nail; fingernail; toenail"; "(Portugal) IPA: /ˈu.ɲɐ/"" https://en.wiktionary.org/wiki/unha; IPA: Wiktionary Portugal IPA; same as pt/pt_ao/pt_mz rows
+    sm: ["matiʻuʻu", "matiʔuʔu"],  // Pratt 1911 Samoan dictionary (via Pollex-Online, source 46) ""Samoan Matiʔuʔu — Fingernail or toenail"" https://pollex.org.nz/source/46/; IPA: ʻ = /ʔ/ as in row (maʻa /maʔa/)
   }
 };

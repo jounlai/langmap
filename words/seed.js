@@ -557,6 +557,8 @@ WORDS.seed = {
     pag: "plain",
     kmb: "plain",
     unr: "plain",
+    szl: "plain",
+    sm: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1081,5 +1083,7 @@ WORDS.seed = {
     pag: ["bokel", "boˈkəl"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "seed: bokél" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent; row rule e = ə (row dagem /daˈɡəm/)
     kmb: ["mbutu", "mbutu"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Semente, s., mbutu, IX; mbundu, IX." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography
     unr: ["hita", "hita"],  // Bhaduri, A Mundari-English Dictionary (1931) "Hità — seed (B., H. Bihin)." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
+    szl: ["nasiynie", "naˈɕɪɲɛ"],  // English Wiktionary (kaikki dump), Silesian entry 'nasiynie' "nasiynie /naˈɕɪ.ɲɛ/ — seed" https://en.wiktionary.org/wiki/nasiynie; IPA: Wiktionary pronunciation, syllable dot removed
+    sm: ["fatu", "fatu"],  // English Wiktionary (kaikki dump), Samoan entry 'fatu' "fatu (noun) — heart (organ); seed, grain; core, essence" https://en.wiktionary.org/wiki/fatu; IPA: Regular Samoan orthography; same form as row heart=fatu /fatu — source gives both senses (allow-list homograph)
   }
 };

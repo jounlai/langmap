@@ -662,6 +662,8 @@ WORDS.grass = {
     pag: "plain",
     kmb: "plain",
     unr: "plain",
+    krc: "plain",
+    lus: "plain",
   },
   family2: {
     pt: "plain",
@@ -1294,5 +1296,7 @@ WORDS.grass = {
     pag: ["dika", "diˈka"],  // Rosetta Project, Pangasinan Swadesh List "grass: diká" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from source accent
     kmb: ["iangu", "jaŋɡu"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Capim, s., iangu, IX; kiangu, III." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Row rule ia = ja, ng = ŋɡ (row kiobe /kjobe/, kimbungu /kimbuŋɡu/)
     unr: ["dumbu", "dumbu"],  // Bhaduri, A Mundari-English Dictionary (1931) "Dumbu — grass." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
+    krc: ["кырдык", "kɯrˈdɯk"],  // ru.Wiktionary кырдык (Карачаево-балкарский) + en.Wiktionary 'grass' translation table "ru: "кырдык — трава"; en: "Karachay-Balkar: кырдык"" IPA: Regular Karachay-Balkar Cyrillic къ would be /q/; ы=/ɯ/); final stress as in row (teˈrek)
+    lus: ["hlobet", "l̥obet"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 154 (DSAL) ""hlo-bet, n. 1. grass, short herbage. 2. a kind of grass the seeds of which adhere to the clothes"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; hl = voiceless /l̥/ as row hm = /m̥/ (hmu /m̥u/)
   }
 };

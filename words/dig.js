@@ -556,6 +556,9 @@ WORDS.dig = {
     tsg: "plain",
     ay: "plain",
     kha: "plain",
+    sm: "kalih",
+    tly: "kanhati",
+    lus: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1080,5 +1083,8 @@ WORDS.dig = {
     tsg: ["kalut", "kalut"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "kalut n A hole or excavation in the ground. v ... To dig (a hole in the ground), dig for (something in the ground)" https://www.webonary.org/tausug/; IPA: row orthography rule
     ay: ["allsuña", "aʎˈsuɲa"],  // Wikcionario (es.wiktionary) allsuña, citing Teodoro Marka Aymara dictionary "allsuña — Aimara, verbo: ;1 excavar (ref. Teodoro Marka)" https://es.wiktionary.org/wiki/allsu%C3%B1a; IPA: row orthography rule (ll = ʎ as allin; ñ = ɲ; penultimate stress as manqʼaña /manˈqʼaɲa)
     kha: ["tih", "tiʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Tih, v. to dig; to discuss." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (final h = ʔ as khlieh /kʰlieʔ; note row's dih is written /dih)
+    sm: ["ʻeli", "ʔeli"],  // Milner 1966, Samoan Dictionary (via Pollex-Online, source 42) ""Samoan ʔEli — Dig v; dig up, harvest; mine"" https://pollex.org.nz/source/42/; IPA: ʻ = /ʔ/ as in row (ʻai /ʔai/)
+    tly: ["kande", "kande"],  // ru.Wiktionary канде (Талышский, kaikki ru extract) ""канде — копать" (verb)" IPA: Cyrillic к-а-н-д-е = Latin kande, read letter-for-letter as row verbs (marde, vinde)
+    lus: ["lai", "lai"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 280 (DSAL) ""lai, laih, v. to dig, to delve, to hoe, to excavate, to mine"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; first verb stem, as row verbs ei/in
   }
 };

@@ -696,6 +696,8 @@ WORDS.year = {
     mni: "kum",
     shy: "plain",
     dag: "plain",
+    yua: "plain",
+    rue: "rok",
   },
   family2: {
     ar_qur: "am",
@@ -1370,5 +1372,7 @@ WORDS.year = {
     mni: ["ꯀꯨꯃ", "kumɐ"],  // en.wiktionary (Kaikki dump, Manipuri) ꯀꯨꯃ "ꯀꯨꯃ (noun) 'year'; IPA [kumɐ]" https://en.wiktionary.org/wiki/ꯀꯨꯃ; IPA: Wiktionary IPA (the row also writes ɐ, cf. sand ꯂꯩꯉꯣꯏ /lɐjŋoi/)
     shy: ["aseggwas", "asəɡʷːas"],  // fr.wiktionary (Kaikki frwiktionary dump, Chaoui) aseggwas "aseggwas (nom) 'Année.' (plurals isegwisa, isugwasen)" https://fr.wiktionary.org/wiki/aseggwas; IPA: Row's Berber Latin orthography rules: e = ə, doubled consonant = ː (asemmaḍ /asəmːadˤ/, asegna /asəɡna/) [verifier: fr.wiktionary Chaoui aseggwas 'Année' is confirmed. The row writes geminate ggw as ɡʷː (azeggwaɣ /azəɡʷːaɣ/), so the IPA should be asəɡʷːas, not asəɡːwas.]
     dag: ["yuuni", "juːni"],  // Dagbani Dictionary (Naden), SIL Webonary "yuuni [n] :: year (date or period)" https://www.webonary.org/dagbani/; IPA: row orthography rule (double vowel = ː, as saa /saː)
+    yua: ["jaʼab", "haʔaɓ"],  // Wiktionary (en), Yucatec Maya entry jaʼab "jaʼab noun (plural jaʼaboʼob) — year" https://en.wiktionary.org/wiki/ja%CA%BCab; IPA: Row orthography rule: j = h, ʼ = ʔ (jaʼ /haʔ, naʼ /naʔ) [verifier: Wiktionary Yucatec jaʼab 'year' confirmed. Row writes b as implosive ɓ (yeeb /jeːɓ, baak /ɓaːk), so IPA should be haʔaɓ]
+    rue: ["рук", "ruk"],  // Wiktionary (en), Carpathian Rusyn entry рук "Carpathian Rusyn — Pronunciation: IPA /ruk/; Noun рук m — year; inherited from Old East Slavic рокъ" https://en.wiktionary.org/wiki/%D1%80%D1%83%D0%BA; IPA: Source IPA /ruk/
   }
 };

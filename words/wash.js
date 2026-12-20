@@ -520,6 +520,8 @@ WORDS.wash = {
     war: "suras",
     rhg: "dhauvati",
     mdh: "suras",
+    tly: "xsawd",
+    lus: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1008,5 +1010,7 @@ WORDS.wash = {
     war: ["hugas", "ˈhuɡas"],  // A. Rajki, Waray-Waray Dictionary (archive.org Waray-warayDictionary, Waray.doc) "hugas (maghugas) [Ceb hugas, Hil hugas, Ilo ugas, Pan oras, Tag hugas, from PMP *SuRes] : to wash" https://archive.org/details/Waray-warayDictionary; IPA: The dictionary marks stress only when it is not on the second-last syllable, and this entry has no mark; plain root, as the row writes drink=inom
     rhg: ["dúo", "duo"],  // English Wiktionary, dúo (Rohingya), cognate with Bengali ধোয়া; en.wiktionary wash translation rhg: dúo "==Rohingya== ===Etymology=== Cognate with Bengali ধোয়া, Assamese ধোৱা. ===Verb=== # to wash" https://en.wiktionary.org/wiki/d%C3%BAo; IPA: The row drops the accent marks in its IPA (faní /fani, níla /nila)
     mdh: ["ugas", "ʔuɡas"],  // English Wiktionary, ugas (Maguindanao), from Proto-Austronesian/PMP *huʀas; en.wiktionary wash translation mdh: ugas "==Maguindanao== ===Etymology=== From Proto-Philippine *huʀas, compare Cebuano hugas. ===Verb=== # to wash, to clean" https://en.wiktionary.org/wiki/ugas; IPA: The row writes a glottal stop before a word-initial vowel (ina /ˈʔina, inum /ʔiˈnum). Stress is left unmarked because no source gives it, as in several of the row's cells (kakaba /kakaba)
+    tly: ["şışte", "ʃɨʃte"],  // en.Wiktionary şışte (Talysh) + ru.Wiktionary шыште "en: "şışte — to wash"; ru: "шыште — мыть"" https://en.wiktionary.org/wiki/şışte; IPA: Row Latin reading (ş=/ʃ/, ı=/ɨ/), cf. nışte /nɨʃte/
+    lus: ["sil", "sil"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 418 (DSAL) ""sil, v. to wash."" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography, letter-for-letter as row (lian /lian/)
   }
 };

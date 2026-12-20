@@ -609,6 +609,8 @@ WORDS.breast = {
     lg: "ibeede",
     li: "brusts",
     ay: "plain",
+    pt_cv: "sinus",
+    ady: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1192,5 +1194,7 @@ WORDS.breast = {
     lg: ["ebbeere", "ebːeːre"],  // English–Luganda Dictionary (E. Stranger-Johannessen & Caezaria Public Library, CC-BY), archive.org "breast ebbeere" https://archive.org/details/English-lugandaDictionary; IPA: row rules: doubled consonant/vowel → ː (eddubu /edːubu/, omusaayi /omusaːji/)
     li: ["bors", "bɒrs"],  // Limburgish Wiktionary 'bors' (AGL lemma 'brós' lists Mofers bors) "bors v /bɒr̥s/ ... 2. eine vanne twieë kleersele bie vrouwlje, wo de modermèlk oetkump" https://li.wiktionary.org/wiki/bors; IPA: Source IPA /bɒr̥s/; the devoicing diacritic is dropped, as in the row's broad IPA
     ay: ["ñuñu", "ˈɲuɲu"],  // Spanish Wiktionary 'ñuñu' (Aymara) "== aimara == Sustantivo: 1 (anatomía): mama, teta, seno, pecho. 2: ubre." https://es.wiktionary.org/wiki/%C3%B1u%C3%B1u; IPA: Phonemic spelling; stress on the second-to-last syllable
+    pt_cv: ["seio", "ˈsɐju"],  // Priberam seio + en.Wiktionary seio "Priberam: "seio … Parte do peito onde existem as mamas. = MAMA, PEITO"; Wiktionary: "breast, bosom", "(Portugal) IPA: /ˈsɐj.u/"" https://dicionario.priberam.org/seio; IPA: Wiktionary Portugal IPA; same as pt row
+    ady: ["быдзы", "bədzə"],  // en.Wiktionary быдзы (West Circassian) + ru.Wiktionary быдзы (Адыгейский) "en: "быдзы [bəd͡zə] — breast; teat; bosom"; ru: "быдзы — грудь"" IPA: Wiktionary IPA, tie bar dropped as in row (wətsəʂʷa)
   }
 };

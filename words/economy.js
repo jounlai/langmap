@@ -324,6 +324,7 @@ WORDS.economy = {
     ln: "plain",
     tum: "plain",
     aa: "plain",
+    aii: "household",
   },
   family2: {
     cs: "master",
@@ -600,6 +601,7 @@ WORDS.economy = {
         ln: "plain",
         tum: "plain",
         aa: "plain",
+        aii: "loan",
       },
       family2: {
         cs: "own",
@@ -873,6 +875,7 @@ WORDS.economy = {
         ln: "plain",
         tum: "plain",
         aa: "plain",
+        aii: "econ",
       },
       family2: {
         cs: "gospod",
@@ -1147,5 +1150,6 @@ WORDS.economy = {
     ln: ["mombɔ́ngɔ", "mombɔ́ŋɡɔ"],  // fr.wiktionary (kaikki frwiktionary Lingala) "mombɔ́ngɔ | noun | Économie. \mo˩.ˈᵐɔ˥.ᵑɡɔ˩\" https://fr.wiktionary.org/wiki/momb%C9%94%CC%81ng%C9%94; IPA: source tones (L H L) match the spelling; row writes IPA as the tone-marked spelling with ng = ŋɡ
     tum: ["vyachuma", "vjatʃuma"],  // en.wiktionary Tumbuka vyachuma (via kaikki.org) "vyachuma noun 'economy'" https://en.wiktionary.org/wiki/vyachuma; IPA: Row's orthography rule: ch=tʃ (chona tʃona), y=j (ya ja), other letters = IPA
     aa: ["maddur", "madˈdur"],  // en.wiktionary maddur (Afar), via kaikki.org Afar dump "maddur noun /madˈdur/ [mʌdˈdʊɾ] — economy" https://en.wiktionary.org/wiki/maddur; IPA: Wiktionary phonemic IPA /madˈdur/
+    aii: ["ܐܩܘܢܘܡܝܐ", "ʔɪqoːnoːmiːjɑː"],  // English Wiktionary, Assyrian Neo-Aramaic entry ܐܩܘܢܘܡܝܐ, Standard [ʔɪqoːnoːmiːjɑː] "ܐܩܘܢܘܡܝܐ (noun): economy (system of production and distribution) [ʔɪqoːnoːmiːjɑː]" https://en.wiktionary.org/wiki/ܐܩܘܢܘܡܝܐ; IPA: Wiktionary pronunciation, written in row style [verifier: Confirmed as 'economy (system of production and distribution)'. The draft added a stress mark the source does not give and dropped the ʔ, which the row keeps (ܐ]
   }
 };

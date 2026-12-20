@@ -390,6 +390,7 @@ WORDS.fart = {
     th_isan: "plain",
     li: "plain",
     iba: "qetut",
+    ady: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -728,5 +729,6 @@ WORDS.fart = {
     th_isan: ["ตด", "tot̚˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง; คำพูน บุญทวี) + Typhoon Isan phonetic dictionary "ตด แปลว่า ลมที่ออกจากทวารหนัก เรียก ตด … ภาษาอังกฤษ : fart, pass gas; Typhoon: ตด t o t̚ ˨˦" https://esan108.com/dict/view/ตด; IPA: Typhoon dictionary IPA (mid class dead short = ˨˦).
     li: ["sjeet", "ʃeːt"],  // Limburgish Wiktionary 'sjeet' "sjeet m (Nederlands: scheet); Mofers 'sjeet m /ʃé:t/ — gaas det vriekump oete derm, veural es dao klank biekump'" https://li.wiktionary.org/wiki/sjeet; IPA: Source IPA /ʃé:t/ with the tone accent removed
     iba: ["kentut", "kəntut"],  // Anthony Richards, An Iban-English Dictionary (1981), archive.org "kentut. (M.) Break wind, fart" https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban spelling rule: e=ə (row telu /təlu/)
+    ady: ["къушъу", "qʷəʃʷ"],  // Wiktionary (en), West Circassian entry къушъу, via kaikki.org "къушъу noun — fart; IPA [qʷəʃʷ] (verb къэкъушъун 'to fart')" https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D1%83%D1%88%D1%8A%D1%83; IPA: Source IPA [qʷəʃʷ]
   },
 };

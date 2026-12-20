@@ -648,6 +648,7 @@ WORDS.ash = {
     kha: "plain",
     grt: "plain",
     kmb: "plain",
+    pis: "asko",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1271,5 +1272,6 @@ WORDS.ash = {
     kha: ["dpei", "dpei"],  // U Nissor Singh, English-Khasi Dictionary; Khasi-English 'Dypei' "Ashes (ash'ez) n. pl. U dpei. / (Khasi-English) Dypei, ka, n. hearth, — u, n. ashes, same as dpei." https://archive.org/details/in.ernet.dli.2015.464872; IPA: Letter-for-letter phonemic spelling (row mei /mei/)
     grt: ["tapra", "tapra"],  // English-Garo Dictionary; School Dictionary Garo to English "Ashes (ash-ez), n. Tapra. / (School Dictionary) Tapra dia..., v. To reduce to ashes; to burn to ashes." https://archive.org/details/englishgarodicti00amerrich; IPA: Phonemic spelling, letter for letter
     kmb: ["ditókua", "ditokwa"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961), archive.org "Cinza, s. f. KIMB.: Ditókua, mbombe ... KIK.: Ntoto, mpolo" https://archive.org/details/portugues-kimbundu-kikongo; IPA: Portuguese-based Kimbundu spelling: ua=wa (row uana /wana/); the stress accent is dropped in the IPA, as the row does (kafé /kafe/)
+    pis: ["asis", "asis"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "asis n. ash; cendre. Win ia hem bloumaot evri asis finis." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
   }
 };

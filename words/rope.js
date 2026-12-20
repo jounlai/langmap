@@ -564,6 +564,9 @@ WORDS.rope = {
     li: "tawwa",
     shy: "plain",
     kha: "plain",
+    szl: "plain",
+    cbk: "mecatl",
+    dv: "plain",
   },
   family2: {
     tl: "calis",
@@ -1100,5 +1103,8 @@ WORDS.rope = {
     li: ["touw", "tɒu̯"],  // Limburgish Wiktionary 'touw' "touw v of ó (Nederlands: touw, koord); Mofers 'touw /tɒ̀u̯/ — e get diekker kaord van kemp of vlas'" https://li.wiktionary.org/wiki/touw; IPA: Source IPA /tɒ̀u̯/ with the tone accent removed
     shy: ["asɣun", "asɣun"],  // French Wiktionary 'asɣun' (Chaoui) "== chaoui == Nom: asɣun (أَسْغُونْ, ⴰⵙⵖⵓⵏ) — Corde." https://fr.wiktionary.org/wiki/as%C9%A3un; IPA: The spelling is phonemic and maps letter for letter
     kha: ["tyllai", "təlːai"],  // U Nissor Singh, Khasi-English Dictionary; English-Khasi 'Rope n. U tyllai' "Tyllai, u, n. a rope. / Tyllai-snwali, u, n. a rope in a plough" https://archive.org/details/khasienglishdict00singrich; IPA: From the row's spelling rules: y=ə, double consonant ː (row pylleng /pəlːeŋ/)
+    szl: ["sznōra", "ˈʂnora"],  // Wiktionary (en), Silesian entry sznōra, via kaikki.org Silesian dump "sznōra f — rope, cord; IPA /ˈʂno.ra/; borrowed from German Schnur" https://en.wiktionary.org/wiki/szn%C5%8Dra; IPA: Source IPA /ˈʂno.ra/, syllable dot removed
+    cbk: ["mecate", "meˈkate"],  // Wiktionary (en), Chavacano entry mecate, via kaikki.org "mecate noun — rope; inherited from Philippine Spanish mecate ('rope')" https://en.wiktionary.org/wiki/mecate; IPA: Row's Spanish-based spelling rule: penultimate stress for a vowel-final word
+    dv: ["ވާ", "ʋaː"],  // Wiktionary (en), Dhivehi entry ވާ, via kaikki.org "ވާ noun — rope; IPA /ʋaː/" https://en.wiktionary.org/wiki/%DE%88%DE%A7; IPA: Source IPA /ʋaː/, and the row also writes ވ as ʋ (ވިލާ /ʋilaː)
   }
 };

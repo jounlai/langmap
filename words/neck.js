@@ -671,6 +671,8 @@ WORDS.neck = {
     fon: "plain",
     quc: "plain",
     snk: "plain",
+    aii: "plain",
+    gcf: "collum",
   },
   family2: {
     fax: "collum",
@@ -1321,5 +1323,7 @@ WORDS.neck = {
     fon: ["kɔ", "kɔ"],  // fr.wiktionary (Kaikki frwiktionary dump, Fon) kɔ "kɔ (nom) 'Cou.'" https://fr.wiktionary.org/wiki/kɔ; IPA: Fon orthography is phonemic; surface = IPA as in the row's zo /zo/, nɔ /nɔ/
     quc: ["qulaj", "qulax"],  // es.wiktionary 'qulaj' (quiché) "=== sustantivo (quc) === ;1 (anatomía): cuello."; IPA: Regular K'iche' spelling: j = /x/, as in the row's jaʼ /xaʔ/
     snk: ["xanne", "xanːe"],  // fr.wiktionary 'xanne' (soninké) "'''xanne''' # Cou. # Voix. # Langue, idiome, langage."; IPA: Regular Soninke spelling as in the row: x = /x/ (xaso /xaso/), doubled consonant → ː (wulle /wulːe/)
+    aii: ["ܨܘܪܐ", "sˤawra"],  // Wiktionary (en), Assyrian Neo-Aramaic entry ܨܘܪܐ (ṣawrā), via kaikki.org "ܨܲܘܪܵܐ (ṣawrā) m — neck, throat (especially the front of neck); Standard [sˤaw.rɑː]" https://en.wiktionary.org/wiki/%DC%A8%DC%98%DC%AA%DC%90; IPA: Source IPA [sˤaw.rɑː]. Dot removed and final ɑː written as a, as in the row
+    gcf: ["kou", "ku"],  // Wiktionary (en), Antillean Creole entry kou (etymology 1), citing Tourneux & Barbotin 1990 p. 209, Pinalie 2009 p. 85, and Barbotin p. 132 (Guadeloupe / Marie-Galante dictionaries) "kou — From French cou. Noun: neck" https://en.wiktionary.org/wiki/kou; IPA: Row's GEREC spelling rule: ou = u (dlo /dlo, difé /dife)
   }
 };

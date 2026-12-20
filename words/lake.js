@@ -615,6 +615,9 @@ WORDS.lake = {
     kok: "plain",
     aa: "plain",
     dag: "plain",
+    tly: "kol",
+    ady: "plain",
+    lus: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1196,5 +1199,8 @@ WORDS.lake = {
     kok: ["तळी", "təɭiː"],  // Wiktionary Konkani entry 'तळी' (Kaikki Konkani dump) "तळी (noun) [təɭiː] :: lake" https://kaikki.org/dictionary/Konkani/; IPA: dictionary IPA as given
     aa: ["bad", "bad"],  // Wiktionary Afar entry 'bad' (Kaikki Afar dump) "bad (noun) /ˈbad/ :: lake, sea, ocean" https://kaikki.org/dictionary/Afar/; IPA: dictionary IPA; same word as the row's sea cell (bad /bad/)
     dag: ["biɛŋ", "biɛŋ"],  // Dagbani Dictionary (Naden), SIL Webonary "biɛŋ [n] :: pool, lake" https://www.webonary.org/dagbani/; IPA: row orthography rule
+    tly: ["qol", "ɡol"],  // en.Wiktionary qol (Talysh) + ru.Wiktionary гол (Талышский) "en: "qol — lake"; ru: "гол — озеро"" https://en.wiktionary.org/wiki/qol; IPA: Azerbaijani-type Latin q = /ɡ/, confirmed by Cyrillic г in ru.Wiktionary
+    ady: ["псыхъурай", "psəχʷəraːj"],  // en.Wiktionary псыхъурай (West Circassian) + ru.Wiktionary псыхъурай (Адыгейский) "en: "псыхъурай [psəχʷəraːj] — lake"; ru: "псыхъурай — геогр. озеро"" IPA: Wiktionary IPA
+    lus: ["dîl", "diːl"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 114 (DSAL) ""dîl, n. a lake, a pond, a tank, a pool, a pool of water"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; row IPA does not mark the circumflex tone/length [verifier: DSAL Lorrain p. 114 confirms 'dîl, n. a lake, a pond, a tank, a pool'. The IPA needs fixing: this row writes the circumflex as vowel length (bâk /baːk/, kâng /k]
   }
 };

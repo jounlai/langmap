@@ -554,6 +554,7 @@ WORDS.sing = {
     kab: "plain",
     umb: "jimba",
     nbl: "plain",
+    nhe: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1069,5 +1070,6 @@ WORDS.sing = {
     kab: ["ecnu", "əʃnu"],  // Dallet, Dictionnaire kabyle-français 1982, root CN "+ ecnu ... icennu ; yecna, cniy, ur yecni -eccna | Chanter." https://archive.org/details/dictionnaire-kabyle-francais; IPA: row rules c→ʃ (amcic /amʃiʃ/), e→ə; Dallet citation form like the row's efk/enɣ/ečč
     umb: ["okwimba", "okwimba"],  // W. H. Sanders & W. E. Fay, Vocabulary of the Umbundu Language (1885), archive.org vocabularyumbun00faygoog: 'Imba, v. a., throw; sing.' "Imba, v. a., throw ; sing." https://archive.org/details/vocabularyumbun00faygoog; IPA: infinitive oku- + imba → okw- as the row's okwiya 'come'; Umbundu orthography read as written (okulya /okulja/) [verifier: The archive.org item vocabularyumbun00faygoog is Sanders & Fay, Vocabulary of the Umbundu Language (1885), not Stover; it has 'Imba, v. a., throw; sing.' The in]
     nbl: ["ukuvuma", "ukuvuma"],  // en.wiktionary vuma (Southern Ndebele): 'to agree; to sing' (https://en.wiktionary.org/wiki/vuma) "vuma verb: to sing" https://en.wiktionary.org/wiki/-vuma; IPA: uku- infinitive as in the row; regular spelling [verifier: The surface and IPA are correct, but the source page was wrong: -vuma has no Southern Ndebele section, while 'vuma' lists 'to sing'. The uku- infinitive follows]
+    nhe: ["huica", "ˈwika"],  // Wiktionary (en), Eastern Huasteca Nahuatl entry huica, via kaikki.org "huica verb — to sing." https://en.wiktionary.org/wiki/huica; IPA: Row orthography rule: hu = w, c before a = k, penultimate stress (hueyi /ˈweji, tlacua /ˈtɬakʷa)
   }
 };

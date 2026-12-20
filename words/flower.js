@@ -677,6 +677,10 @@ WORDS.flower = {
     sc: "flos",
     grt: "plain",
     kmb: "plain",
+    lus: "plain",
+    aii: "plain",
+    krc: "gul",
+    kaa: "gul",
   },
   family2: {
     ku: "gul",
@@ -1324,5 +1328,9 @@ WORDS.flower = {
     sc: ["frore", "ˈfrore"],  // Wiktionary Sardinian entry 'frore' (Kaikki Sardinian dump) "frore (noun) /ˈfrore/ :: flower" https://kaikki.org/dictionary/Sardinian/; IPA: dictionary IPA as given
     grt: ["bibal", "bibal"],  // Wiktionary Garo entry 'bibal' (Kaikki Garo dump) "bibal (noun) :: flower" https://kaikki.org/dictionary/Garo/; IPA: regular Garo romanization, letters read as in row (sagal saɡal, bila bila)
     kmb: ["kitulu", "kitulu"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Flor, s. f. KIMB.: Kitulu, dibemba ... KIK.: Keni, luvuma, nvuma." https://archive.org/details/portugues-kimbundu-kikongo; IPA: Phonemic spelling, letter for letter
+    lus: ["pâr / pangpâr", "paːr / paŋpaːr"],  // English Wiktionary, Mizo entries pâr and pangpâr (kaikki.org Mizo dump) "pâr (noun): flower; pangpâr (noun): flower" https://en.wiktionary.org/wiki/pâr; IPA: Mizo orthography: circumflex = long vowel (row chhûm /tʃʰuːm/), ng = /ŋ/
+    aii: ["ܘܪܕܐ", "ˈwarda"],  // English Wiktionary, Assyrian Neo-Aramaic entry ܘܪܕܐ (kaikki.org dump) "ܘܪܕܐ (noun): flower [ˈwar.dɑː], [ˈvar.dɑː]" https://en.wiktionary.org/wiki/ܘܪܕܐ; IPA: Wiktionary pronunciation, row style (ܡܝܐ /ˈmijja)
+    krc: ["гюл", "ɡyl"],  // Russian Wiktionary, цветок, translations table IPA: regular Karachay-Balkar Cyrillic: ю after consonant = /y/ (row кюн /kyn)
+    kaa: ["gúl", "ɡyl"],  // Russian Wiktionary, цветок, translations table "|kaa=[[guʻl]] (1994 Latin spelling; gúl in the current alphabet the row uses)" IPA: regular Karakalpak Latin ú = /y/ (row kún /kyn)
   }
 };

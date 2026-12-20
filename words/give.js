@@ -607,6 +607,8 @@ WORDS.give = {
     tsg: "plain",
     dag: "plain",
     kha: "plain",
+    szl: "deh",
+    quy: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1187,5 +1189,7 @@ WORDS.give = {
     tsg: ["dihil", "diˈhil"],  // en.wiktionary dihil (Tausug), via kaikki.org dump "dihil (verb) /dihil/ [d̪ɪˈɦil] — to give" https://en.wiktionary.org/wiki/dihil; IPA: Wiktionary phonemic /dihil/ with stress from the phonetic [d̪ɪˈɦil], as row marks stress (tubig /tuˈbiɡ/)
     dag: ["ti", "ti"],  // Dagbani Dictionary (Naden), SIL Webonary "ti6 :: to give | to do sth. for, on behalf of sb." https://www.webonary.org/dagbani/; IPA: row orthography rule
     kha: ["ai", "ai"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Ai, v. to give, to bestow." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule
+    szl: ["dŏwać", "ˈdɔvatɕ"],  // English Wiktionary, Silesian entry dŏwać (kaikki.org Silesian dump) "dŏwać (verb, impf.): to give (to move, shift, provide something ... to someone); /ˈdɔ.vat͡ɕ/" https://en.wiktionary.org/wiki/dŏwać; IPA: Wiktionary IPA /ˈdɔ.vat͡ɕ/ (first variant), written in row style without syllable dots/tie bars; imperfective like row's jeś/pić
+    quy: ["quy", "quj"],  // English Wiktionary, Quechua entry quy (kaikki.org Quechua dump) "quy (verb): to give" https://en.wiktionary.org/wiki/quy; IPA: regular Southern Quechua orthography, -y infinitive like row's mikuy /mikuj
   }
 };

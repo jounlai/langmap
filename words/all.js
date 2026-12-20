@@ -532,6 +532,9 @@ WORDS.all = {
     mas: "plain",
     kha: "plain",
     bbc: "plain",
+    szl: "wisas",
+    lij: "totus",
+    lus: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1024,5 +1027,8 @@ WORDS.all = {
     mas: ["pɔɔkɨ", "pɔːkɪ"],  // Payne & Ole-Kotikash, Maa Online Dictionary, entry pɔɔkɨ́(n) "pɔɔkɨ́(n) ... quant. 1 • All, every, the complete amount or quantity of, the whole of." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/21.htm; IPA: Dictionary orthography; ɨ → ɪ as the row maps it (grass ɛnkʉjɨta /ɛŋkʊʄɪta); tones dropped
     kha: ["baroh", "baroʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Baroh, a. all, every ;—pliar, every one, entirely." https://archive.org/details/khasienglishdict00singrich; IPA: Final h = ʔ, as in the row (shispah /ʃispaʔ, khlieh /kʰlieʔ)
     bbc: ["sude", "sude"],  // Indonesian Wiktionary (id.wiktionary), sude (bahasa Batak Toba) "=={{bahasa|bbc}}== {{-num-|bbc}} # semua #: sasudena hugo ari ndada i — semuanya yang kusebutkan itu" https://id.wiktionary.org/wiki/sude; IPA: Letter-for-sound Toba Batak spelling, matching the row's plain IPA (aek /aek)
+    szl: ["wszystek", "ˈfʂɪstɛk"],  // Wiktionary (en), Silesian entry wszystek, via kaikki.org Silesian dump "wszystek pron — all, every; all, the whole of; IPA /ˈfʂɪs.tɛk/" https://en.wiktionary.org/wiki/wszystek; IPA: Source IPA /ˈfʂɪs.tɛk/, syllable dot removed
+    lij: ["tùtto", "ˈtyttu"],  // Wiktionary (en), Ligurian entry tùtto, via kaikki.org "tùtto adj (f. tùtta, m.pl. tùtti, f.pl. tùtte) — all; IPA /ˈtyttu/" https://en.wiktionary.org/wiki/t%C3%B9tto; IPA: Source IPA /ˈtyttu/
+    lus: ["zawng zawng", "zɔŋ zɔŋ"],  // Wiktionary (en), Mizo entry zawng zawng, via kaikki.org "zawng zawng det — all, every" https://en.wiktionary.org/wiki/zawng_zawng; IPA: Row's Mizo spelling rule: aw = ɔ, short when not written with a circumflex (zawhte /zɔʔte; thlâwk /tʰlɔːk)
   }
 };

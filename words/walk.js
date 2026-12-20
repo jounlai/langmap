@@ -556,6 +556,9 @@ WORDS.walk = {
     mos: "plain",
     pcc: "plain",
     iba: "plain",
+    fj: "plain",
+    lus: "plain",
+    inh: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1082,5 +1085,8 @@ WORDS.walk = {
     mos: ["kẽne", "kẽne"],  // SIL Webonary Mooré dictionary "kẽne v :: marcher, aller, aller bien | to walk, go" https://cloud-api.webonary.org/v1/search/entry/moore?text=walk; IPA: Row orthography rule
     pcc: ["byaaic", "pjaːi˥˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "byaaic1 v :: Walk." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=walk; IPA: Row rule: by = pj (byal pja˨˦), aai = aːi, tone c = ˥˧
     iba: ["bejalai", "bədʒalai"],  // en.wiktionary (Kaikki dump, Iban) bejalai "bejalai (verb) 'to walk'; IPA /bəd͡ʒalai/" https://en.wiktionary.org/wiki/bejalai; IPA: Wiktionary IPA, tie bar removed as the row does (celap /tʃəlap/)
+    fj: ["taubale", "taumbale"],  // Hazlewood, A Fijian and English dictionary (archive.org fijianenglishand00hazl) "Taubale, v. to go on foot" https://archive.org/details/fijianenglishand00hazl; IPA: Fijian b = prenasalised /mb/, as row buka /mbuka/
+    lus: ["kal", "kal"],  // Lorrain & Savidge, A Grammar and Dictionary of the Lushai Language (Dulien dialect) 1898 (archive.org grammardictionar00lorr) "Walk, (v.) kal, ke-in kal, léng, vak" https://archive.org/details/grammardictionar00lorr; IPA: row orthography = IPA
+    inh: ["лела", "lela"],  // ru.wiktionary (Ingush section) via kaikki ruwiktionary dump "лела — verb — ходить, летать" IPA: Ingush Cyrillic regular (row ле /le/, керда /kerda/)
   }
 };

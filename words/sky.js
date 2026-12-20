@@ -688,6 +688,8 @@ WORDS.sky = {
     sas: "langic",
     bbc: "langic",
     unr: "plain",
+    cbk: "caelum",
+    krc: "kok",
   },
   family2: {
     hi: "akasa",
@@ -1349,5 +1351,7 @@ WORDS.sky = {
     sas: ["langit", "laŋit"],  // Rosetta Project, Sasak Swadesh List "sky: laŋit" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription
     bbc: ["langit", "laŋit"],  // Rosetta Project, Toba Batak Swadesh List "sky: laŋit" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription
     unr: ["sirma", "sirma"],  // Bhaduri, A Mundari-English Dictionary (1931) "Sirmá — sky; year; heaven." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
+    cbk: ["cielo", "ˈsjelo"],  // en.Wiktionary cielo (Chavacano section) "Chavacano cielo: "# sky # heaven"; pronunciation {{cbk-IPA|syélo}}" https://en.wiktionary.org/wiki/cielo; IPA: Wiktionary cbk-IPA respelling syélo (stress on é)
+    krc: ["кёк", "køk"],  // ru.Wiktionary кёк (Карачаево-балкарский) ""кёк — небо"" IPA: Regular orthography: ё after consonant = /ø/; monosyllable, no stress mark (cf. таш /taʃ/)
   }
 };

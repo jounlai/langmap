@@ -586,6 +586,12 @@ WORDS.hear = {
     mni: "plain",
     kha: "plain",
     ssw: "jigu",
+    ady: "plain",
+    dv: "plain",
+    fj: "deger",
+    srn: "hauz",
+    ttj: "plain",
+    arn: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1142,5 +1148,11 @@ WORDS.hear = {
     mni: ["ꯇꯥꯕ", "tábə"],  // Wiktionary Manipuri entry 'ꯇꯥ' (Kaikki Manipuri dump) "ꯇꯥ (verb) [tá] :: to listen, hear" https://kaikki.org/dictionary/Manipuri/; IPA: root IPA with tone from dictionary + suffix -bə, exactly parallel to row eat ꯆꯥꯕ tʃábə
     kha: ["iohsngew", "iohsŋew"],  // U Nissor Singh, English-Khasi Dictionary (Mittal reprint), archive.org "Hear (her) v.t. Iohsngew. / Hearing n. Ka jingiohsngew. (Khasi-English example: 'nga ioh sngew kyndiang')" https://archive.org/details/in.ernet.dli.2015.464872; IPA: From the row's spelling rules (ng=ŋ; row mihngi /mihŋi/)
     ssw: ["kuva", "kuva"],  // An Introduction to the Swazi (siSwati) Language (Peace Corps, ERIC), archive.org, vocabulary list and reading text "vocabulary: kuva — 'to hear, perceive, feel, understand' (OCR prints it 'kuve'); text: 'Kuyahlekisa kuva tingoma tesiHangariyeni kaNgwane.'" https://archive.org/details/micro_IA41155108_0716; IPA: Phonemic siSwati spelling; ku- infinitive as in the row (kuluma, kudla)
+    ady: ["ӏун", "ʔʷən"],  // English Wiktionary, Adyghe entry ӏун (kaikki.org West Circassian dump) "ӏун (verb): to hear [ʔʷən]" IPA: Wiktionary pronunciation [ʔʷən]; masdar -н form like row's шхэн/ешъон
+    dv: ["އެހުން", "ehun"],  // English Wiktionary, Dhivehi entries އެހުން / އަހަނީ (kaikki.org Dhivehi dump) "އެހުން: stem of އަހަނީ (ahanī) /e.hun̪/; އަހަނީ: to hear, listen" https://en.wiktionary.org/wiki/އެހުން; IPA: Wiktionary /e.hun̪/; -un verbal noun like row's ކެއުން /keun
+    fj: ["rogo", "roŋo"],  // English Wiktionary, Fijian entry rogo (kaikki.org Fijian dump) "rogo (verb): to hear (to perceive with the ear); to listen" https://en.wiktionary.org/wiki/rogo; IPA: regular Fijian orthography g=/ŋ/, as row's gunu /ŋunu/
+    srn: ["yere", "ˈjere"],  // English Wiktionary, Sranan Tongo entry yere (kaikki.org Sranan Tongo dump) "yere (verb): To hear" https://en.wiktionary.org/wiki/yere; IPA: regular Sranan orthography y=/j/, penultimate stress as row's sribi /ˈsribi
+    ttj: ["kuhurra", "kuhura"],  // English Wiktionary, Tooro entry hurra (kaikki.org Tooro dump) "hurra (verb): to feel; to hear, to listen /húra/" https://en.wiktionary.org/wiki/hurra; IPA: Wiktionary /húra/ + row's ku- infinitive (rr = /r/ as row omurro /omuro)
+    arn: ["allkün", "aʎkɨn"],  // English Wiktionary, Mapudungun entry ajkvn (kaikki.org Mapudungun dump) "ajkvn (verb): to hear; to listen (Raguileo spelling; Unified allkün)" https://en.wiktionary.org/wiki/ajkvn; IPA: Raguileo j = ll /ʎ/, v = ü /ɨ/; row uses Unified alphabet (kütral /kɨʈʂal), -n infinitive like pütun
   }
 };

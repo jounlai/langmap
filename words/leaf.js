@@ -687,6 +687,7 @@ WORDS.leaf = {
     mak: "plain",
     mnw: "sla",
     dag: "plain",
+    pis: "laubaz",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1346,5 +1347,6 @@ WORDS.leaf = {
     mak: ["lekoʼ", "ˈlekoʔ"],  // en.wiktionary lekoʼ (Makasar): /ˈlekoʔ/ 'leaf (in general); specifically betel leaf'; usage note: Makassar Standard dialect uses it for leaf in general "raung noun /ˈrauŋ/ [ˈrã.ũŋ] — leaf. Inherited from Proto-South Sulawesi *daun, from PMP *dahun. (lekoʼ /ˈlekoʔ/ 'leaf (in general); specifically betel leaf')" https://en.wiktionary.org/wiki/raung; IPA: Wiktionary phonemic IPA /ˈrauŋ/ [verifier: Wiktionary labels raung Jeneponto/Bantaeng/Konjo/poetry, and the lekoʼ entry names lekoʼ as the Standard Makasar word for 'leaf'. The row is standard Makassares]
     mnw: ["သၠ", "hlaʔ"],  // en.wiktionary သၠ (Mon), via kaikki.org Mon dump "သၠ noun /hlaʔ/ — leaf; palm leaf. From Proto-Mon-Khmer *slaʔ; cognate with Bahnar hla, Vietnamese lá, Khasi sla." https://en.wiktionary.org/wiki/သၠ; IPA: Wiktionary IPA /hlaʔ/
     dag: ["vɔɣu", "vɔɣu"],  // Dagbani Dictionary (Naden), SIL Webonary "vɔɣu :: a leaf | cannabis, marijuana" https://www.webonary.org/dagbani/; IPA: row orthography rule
+    pis: ["lif", "lif"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "lif Variant: lifi. n. From: Eng. leaf. 1) leaf; feuille." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
   }
 };

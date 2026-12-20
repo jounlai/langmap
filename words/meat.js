@@ -721,6 +721,8 @@ WORDS.meat = {
     ay: "plain",
     sco: "flaiski",
     ksw: "plain",
+    pcd: "caro",
+    tly: "gawsta",
   },
   family2: {
     tl: "caro",
@@ -1422,5 +1424,7 @@ WORDS.meat = {
     ay: ["aycha", "ˈajtʃa"],  // Spanish Wiktionary (es.wiktionary), aycha (Aimara) "== {{lengua|ay}} == ... === {{sustantivo|ay}} === ;1 {{csem|alimentos}}: carne. * aycha manq'iri: carnívoro" https://es.wiktionary.org/wiki/aycha; IPA: Regular orthography: y = j, ch = tʃ, stress on the second-last syllable
     sco: ["flesh", "flɛʃ"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'meat' "flesh [flɛʃ] n. Flesh, meat. Butcher meat." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA
     ksw: ["ညၣ်", "ɲaʔ"],  // English Wiktionary, ညၣ် (S'gaw Karen), Etymology 1 from Proto-Karen *ˀɲ/hɲaᴮ 'flesh; meat'; ru.wiktionary мясо translation ksw=ညၣ် "==S'gaw Karen== ===Etymology 1=== From Proto-Karen *ˀɲ/hɲaᴮ (flesh; meat). ====Noun==== # flesh; meat ===Etymology 2=== ====Noun==== # fish" https://en.wiktionary.org/wiki/%E1%80%8A%E1%81%A3%E1%80%BA; IPA: Same written word as the row's fish=ညၣ် /ɲaʔ, so the IPA is copied from that cell. The source treats them as two separate words (Etymology 1 and 2), so it needs a homonym lock with fish
+    pcd: ["car", "kaʁ"],  // French Wiktionary (kaikki frwiktionary dump), Picard entry 'car' "car \kaʁ\ — Viande, chair." https://fr.wiktionary.org/wiki/car; IPA: fr.wiktionary pronunciation \kaʁ\
+    tly: ["qujd", "ɡuʒd"],  // English Wiktionary, Talysh 'qujd' "qujd (noun) — meat" https://en.wiktionary.org/wiki/qujd; IPA: Regular Talysh Latin orthography (q=/q/, j=/j/) [verifier: Word confirmed ('meat', from *gawštaH, cognate with Persian gosht). The draft IPA was wrong. In this row's Azerbaijani-based Latin spelling, j = /ʒ/ (jen /ʒen, ]
   }
 };

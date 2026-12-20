@@ -628,6 +628,7 @@ WORDS.skin = {
     kmb: "plain",
     unr: "plain",
     ach: "plain",
+    ttj: "plain",
   },
   family2: {
     tr: "teri",
@@ -1224,5 +1225,6 @@ WORDS.skin = {
     kmb: ["kikonda", "kikonda"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Pelle, s., kiba, III. — pequena, kakiba ou kaba, X. — humana, kikonda, III." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography; human skin per the definition
     unr: ["ur", "ur"],  // Bhaduri, A Mundari-English Dictionary (1931) "Ur — to dig with a spade; to hoe; leather; hide; skin." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
     ach: ["deel", "deːl"],  // M. J. Blackings, Acholi-English Dictionary (2009): 'deel [deel] noun skin, hide; deel raa hippopotamus hide' "del [deel] noun — skin, hide. deel raa hippopotamus hide" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket [verifier: The headword in the source is 'deel', not 'del' (there is no entry 'del'). The row writes long vowels doubled (pii /piː/).]
+    ttj: ["orususu", "orususu"],  // Wiktionary (en), Tooro entry orususu, via kaikki.org "orususu noun (class 11) — skin (of humans); IPA /oɾusúsu/" https://en.wiktionary.org/wiki/orususu; IPA: Source IPA /oɾusúsu/. Tone dropped and ɾ written as r, as the row does (kurungi /kuruŋɡi)
   }
 };

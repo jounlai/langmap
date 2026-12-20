@@ -989,6 +989,7 @@ WORDS.left = {
     th_s: "loan",
     wuu_sz: "zuo",
     wuu_wz: "plain",
+    tly: "bad",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1933,5 +1934,6 @@ WORDS.left = {
     th_s: ["ซ้าย", "saːj˧˥"],  // IDS (lexibank/ids, Peiros) Southern Tai (Songkhla variety) "402 left (side) | sa:j.7" https://github.com/lexibank/ids; IPA: IDS tone 7 = row ˧˥ (low-class mai tho, as row ร้อย rɔːj˧˥)
     wuu_sz: ["左手", "tsəu˥˩˧ søʏ˥˩"],  // lexibank beidasinitic, Suzhou, concept 'left hand, left side' "Suzhou 392_lefthandleftside 左手 tsəu⁵¹³₄₄sʏ⁴¹₂₁ (also 濟手 tsi⁵¹³ sʏ⁴¹)" https://github.com/lexibank/beidasinitic; IPA: Citation tones: 左 yinqu 513 = row ˥˩˧ (屁 pʰi˥˩˧); 手 as the row writes it (手 søʏ˥˩)
     wuu_wz: ["侧手", "tsei˧˩˧ ɕɤu˧˥"],  // lexibank beidasinitic, Wenzhou, concept 'left hand, left side' "Wenzhou 392_lefthandleftside 側手 tsei²³ɕiu⁴⁵" https://github.com/lexibank/beidasinitic; IPA: Ru 23 = row ˧˩˧; 手 as the row writes it (ɕɤu˧˥)
+    tly: ["çəp", "tʃəp"],  // ru.wiktionary (Talysh section) via kaikki ruwiktionary dump "чәп — adj — левый" IPA: Cyrillic→row Latin: /tʃ/, ә=ə
   },
 };

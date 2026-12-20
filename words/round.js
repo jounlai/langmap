@@ -475,6 +475,7 @@ WORDS.round = {
     lmo: "rotundus",
     li: "rotundus",
     kea: "rotundus",
+    aii: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -909,5 +910,6 @@ WORDS.round = {
     lmo: ["rutùnt", "ruˈtunt"],  // IE-CoR, Milanese, meaning ROUND "Milanese round | rutùnt | ruˈtunt" https://iecor.clld.org/; IPA: IE-CoR phonemic transcription
     li: ["róndj", "rʊɲɟ"],  // Limburgish Wiktionary (li.wiktionary), róndj (Algemein Gesjreve Limburgs + Mofers) "'''róndj''' (Nederlands: rond) ... == Mofers == Bieveugelik naamwaord: '''róndj''' /rʊ́ɲɟ/ # inne vorm van 'ne bol of 'ne krink" https://li.wiktionary.org/wiki/r%C3%B3ndj; IPA: Source IPA with the tone accent dropped; ndj = ɲɟ as in the row (hóndj /hɔɲɟ)
     kea: ["rodondu", "roˈdõdu"],  // English Wiktionary, rodondu (Kabuverdianu), from Portuguese redondo "==Kabuverdianu== ===Etymology=== From Portuguese redondo ===Adjective=== # round" https://en.wiktionary.org/wiki/rodondu; IPA: ALUPEC spelling: n before a consonant nasalises the vowel, as in the row (konputador /kõputaˈdoɾ), stress on the second-last syllable
+    aii: ["ܓܠܘܠܐ", "ɡəloːla"],  // Wiktionary (en), Assyrian Neo-Aramaic entry ܓܠܘܠܐ (glōlā), via kaikki.org "ܓܠܘܿܠܵܐ (glōlā) adj — round; Standard [ɡəloːlɑː]; derived from the verb ܓܵܝܹܠ 'to roll'" https://en.wiktionary.org/wiki/%DC%93%DC%A0%DC%98%DC%A0%DC%90; IPA: Source Standard IPA [ɡəloːlɑː]. Final ɑː written as a, as the row does (ܛܒܐ /tˤaːwa, ܡܠܝܐ /milja)
   }
 };

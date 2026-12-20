@@ -782,6 +782,8 @@ WORDS.louse = {
     ee: "plain",
     lg: "plain",
     kok: "yuka",
+    pis: "lus",
+    tly: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1526,5 +1528,7 @@ WORDS.louse = {
     ee: ["yɔ", "jɔ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'louse n. yɔ, dameyɔ' (OCR 'yd, dameyde')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row y → j (yeye /jeje)
     lg: ["ensekere", "ensekere"],  // Peace Corps Luganda Self-Instructing Learner's Manual (ERIC ED402762) "'32. louse (of body) ensekere'" https://archive.org/details/ERIC_ED402762; IPA: single letters short (1947 orthography); orthography = IPA
     kok: ["ऊय", "uːj"],  // Wiktionary Konkani entry 'ऊय' (Kaikki Konkani dump) "ऊय (noun) [uːj] :: louse" https://kaikki.org/dictionary/Konkani/; IPA: dictionary IPA as given
+    pis: ["laos", "laos"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "laos n. louse; pou. ... laos long hea blong mi." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
+    tly: ["sıbıj", "sɨbɨʒ"],  // ru.wiktionary (Talysh section) via kaikki ruwiktionary dump "сыбыж — noun — вошь" IPA: Cyrillic→row Latin: /ɨ/, /ʒ/ (jen /ʒen/, sıpə /sɨpə/)
   },
 };

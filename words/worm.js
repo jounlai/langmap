@@ -536,6 +536,8 @@ WORDS.worm = {
     bbc: "plain",
     kmb: "plain",
     sus: "plain",
+    cbk: "plain",
+    arn: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1042,5 +1044,7 @@ WORDS.worm = {
     bbc: ["gea", "ɡea"],  // Rosetta Project, Toba Batak Swadesh List "worm: gεa" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription
     kmb: ["kimbamba", "kimbamba"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Verme, s., kimbamba, III. — annelidio, katatu, X." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography
     sus: ["kuli", "kuli"],  // Raimbault, Dictionnaire français-soso (1923) "Ver, kuli; ver solitaire, sundi." https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
+    cbk: ["gusano", "ɡuˈsano"],  // Wiktionary (en), Chavacano entry gusano, via kaikki.org "gusano noun — worm; inherited from Spanish gusano" https://en.wiktionary.org/wiki/gusano; IPA: Row's Spanish-based spelling rule: penultimate stress for a vowel-final word (caliente /kaˈljente)
+    arn: ["piru", "piɾu"],  // Wiktionary (en), Mapudungun entry piru, citing Wixaleyiñ 2008 "piru noun — worm; an insect larva; maggot" https://en.wiktionary.org/wiki/piru; IPA: Row's Mapudungun spelling: r between vowels written ɾ (kuram /kuɾam, ruka /ɾuka)
   }
 };

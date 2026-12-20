@@ -722,6 +722,9 @@ WORDS.road = {
     sas: "plain",
     sus: "plain",
     ach: "plain",
+    szl: "dorga",
+    pcd: "camminus",
+    xmf: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1431,5 +1434,8 @@ WORDS.road = {
     sas: ["langan", "laŋan"],  // Rosetta Project, Sasak Swadesh List "road: laŋan" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription
     sus: ["kira", "kira"],  // Raimbault, Dictionnaire français-soso (1923) "Chemin, voie, route, kira. / Route, kira. Thia kira na…" https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
     ach: ["gudo", "ɡudːo"],  // Blackings, Acholi-English Dictionary (2009) "gudo [gùddò] noun — road, path, street. ALSO gud" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket (geminate dd)
+    szl: ["drōga", "ˈdroɡa"],  // English Wiktionary (kaikki dump), Silesian entry 'drōga' "drōga /ˈdro.ɡa/ — road, way; path (way used for travelling between places)" https://en.wiktionary.org/wiki/drōga; IPA: Wiktionary pronunciation; ō=/o/ as in row gōra /ˈɡora
+    pcd: ["quémin", "kemɛ̃"],  // French Wiktionary (kaikki frwiktionary dump), Picard entry 'quémin' "quémin \kemɛ̃\ — Chemin." https://fr.wiktionary.org/wiki/quémin; IPA: fr.wiktionary pronunciation \kemɛ̃\
+    xmf: ["ზა", "za"],  // English Wiktionary (kaikki dump), Mingrelian entry 'ზა' "ზა (noun) — road" https://en.wiktionary.org/wiki/ზა; IPA: Regular Georgian-script reading ზ=/z/, ა=/a/
   }
 };

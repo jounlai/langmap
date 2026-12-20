@@ -637,6 +637,7 @@ WORDS.littlefinger = {
     izz: "plain",
     pdc: "small",
     ses: "plain",
+    krc: "plain",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1225,5 +1226,6 @@ WORDS.littlefinger = {
     izz: ["mkpụshi-ẹka-nwọtsutso", "mkpʊʃiɛkanwɔtsutso"],  // Izii Bible on eBible.org (izz), 1 Kings 12:10 (2 Chronicles 10:10 spells it 'mkpụshi-ẹka ọtsutso') "mkpụshi-ẹka-nwọtsutso ngu bẹ ka upfu nna ngu igbi" https://ebible.org/izz/1KI12.htm; IPA: Igbo-type orthography as in the row's cells (ụ=ʊ, ẹ=ɛ, ọ=ɔ, sh=ʃ; compare ụtsu-nwankụta → ʊtsunwankʊta). A hyphenated compound is written as one IPA word, as in that row cell [verifier: Checked eBible izz 1KI 12:10: 'mkpụshi-ẹka-nwọtsutso ngu bẹ ka upfu nna ngu igbi'. The word is fine. Only the IPA changes: the row never marks syllabic nasals (]
     pdc: ["glenner Finger", "ˈɡlɛnər ˈfɪŋər"],  // Pennsylvania Dutch Bible on eBible.org (pdc), 1 Kings 12:10 "Mei glennah fingah is dikkah es mei faddah sei bauch voah." https://ebible.org/pdc/1KI12.htm; IPA: The Bible's phonetic spelling glennah fingah, respelled in the row's Buffington-Barba orthography (Mudder ˈmʊdər, Feier faɪər). glee 'little' in its strong masculine form, Finger /ˈfɪŋər/
     ses: ["kabe-ize koddaa", "kabeize kodːaː"],  // Koyraboro Senni Bible (Songhai de Gao) on eBible.org (ses), 1 Kings 12:10 "koy šelaŋ i se ka nee kaŋ ni kabe-ize koddaa bisa ni baabaa centoo wargayan" https://ebible.org/ses/1KI12.htm; IPA: Regular Songhay orthography: a doubled vowel is long (as in the row's nuune /nuːne/), a doubled consonant geminate. kabe-ize 'finger' (hand-child) + kodda 'last-born / smallest', given with the definite -a as in the source
+    krc: ["чикчина", "tʃiktʃiˈna"],  // ru.Wiktionary чикчина (Карачаево-балкарский) ""чикчина — анат. мизинец"" IPA: Regular Cyrillic reading final stress as row
   },
 };

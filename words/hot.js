@@ -487,6 +487,9 @@ WORDS.hot = {
     tsg: "plain",
     quz: "plain",
     kha: "plain",
+    pis: "haitaz",
+    fj: "plain",
+    lus: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -941,5 +944,8 @@ WORDS.hot = {
     tsg: ["mapasuꞌ", "mapasuʔ"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "pasuꞌ ... adj Hot, warm. Mapasuꞌ bang panuga. 'It's so warm during the summer.' Mapasuꞌ in pais niya. 'Her skin is hot.'" https://www.webonary.org/tausug/; IPA: row orthography rule (ꞌ = ʔ; ma- adjective like cold=mahagpay /mahaɡpaj)
     quz: ["qʼuñi", "ˈqʼuɲi"],  // Academia Mayor de la Lengua Quechua, Diccionario Quechua–Español–Quechua (archive.org text) "q'oñi. adj. Cálido, caliente, caluroso, abrigado. ANTÓN: chiri." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: row orthography rule: AMLQ 5-vowel spelling q'oñi normalised to the row's 3-vowel spelling (as row musuq, chiri); ñ = ɲ, penultimate stress
     kha: ["shit", "ʃit"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Shit, a. hot, warm, close. [Imit. ka shit-ka syang.]" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (sh = ʃ, as shkor /ʃkɔr)
+    pis: ["hot", "hot"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (Pacific Linguistics PL-526, 2002), archive.org pijindictionary "hot stat. hot; chaud. Pot ia hem hot tumas. This pot is very hot." https://archive.org/details/pijindictionary; IPA: Pijin row writes IPA = phonemic orthography (wata /wata/)
+    fj: ["katakata", "katakata"],  // Hazlewood, A Fijian and English dictionary (archive.org fijianenglishand00hazl); Capell 1973 via POLLEX (PN.KA-KAHA) "Hazlewood: 'Katakata, a. hot : n. a fever.'; Capell: 'Katakata | Hot, burning, pungent, feverish, painful'" https://pollex.org.nz/language/fijian/; IPA: Fijian orthography regular; k,t,a plain as in row (kalokalo /kalokalo/)
+    lus: ["lum", "lum"],  // Pachuau, English-Mizo Dictionary 1997; Lorrain & Savidge 1898 "Pachuau: 'hot (adj) lum/sa tak; eg. _ weather'; Lorrain 1898: 'Hot, (a.) lum, sha, shat'" https://archive.org/details/dli.language.0175; IPA: row orthography = IPA without tones (tui /tui/); chose lum because sa duplicates the row's meat cell
   }
 };

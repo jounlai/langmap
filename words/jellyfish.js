@@ -344,6 +344,7 @@ WORDS.jellyfish = {
     ko_hg: "unknown",
     ko_em: "unknown",
     ar_tn: "other",
+    pt_cv: "other",
   },
   family2: {
     pt: "medusa",
@@ -644,5 +645,6 @@ WORDS.jellyfish = {
     ko_hg: ["해피", "hɛpʰi"],  // 우리말샘, 뜻풀이 search '해파리의 방언' "해피 「001」 ‘해파리’의 방언 (경남, 함남)." https://opendict.korean.go.kr/search/searchResult?query=%ED%95%B4%ED%8C%8C%EB%A6%AC%EC%9D%98%20%EB%B0%A9%EC%96%B8&dicType=3; IPA: Regular Hangul reading: ㅐ = ɛ (row: 해 hɛ), ㅍ = pʰ (row: 피 pʰi). The only form tagged for Hamgyong
     ko_em: ["ᄒᆡ파리", "hɛpʰaɾi"],  // 우리말어휘역사사전, entry 해파리 "해파리는 19세기부터 ᄒᆡ파리로 나타난다 … ᄒᆡ파리 [海蠅]. ≪1880 한불자전 85≫; ≪1897 한영자전 PART1: 129≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=16856&searchWord=%ed%95%b4%ed%8c%8c%eb%a6%ac; IPA: Row style: ㆎ = ɛ (ᄇᆡ암 pɛam), ㅍ = pʰ; flap ɾ as in the Korean rows. Attested only from 1880, at the end of the Early Modern period
     ar_tn: ["حريقة", "ħʊrˈriːqa"],  // en.wiktionary حريقة (Tunisian Arabic, via kaikki.org Tunisian Arabic dump) "حُرِّيقَة (ḥorrīqa) f, [ħʊr.ˈriː.qɐ], pl. حُرِّيقَات — nettle (Urtica dioica) | any stinger jellyfish" https://en.wiktionary.org/wiki/حريقة; IPA: Wiktionary phonetic IPA [ħʊr.ˈriː.qɐ], syllable dot removed, final ɐ written a as in the row's حوتة ˈħuːta; row marks stress
+    pt_cv: ["alforreca / medusa", "alfuˈʁɛkɐ / mɨˈduzɐ"],  // Priberam alforreca + en.Wiktionary medusa "Priberam: "alforreca … Zoologia Designação comum a várias espécies de cnidários marinhos de corpo mole e transparente, providos de tentáculos"; Wiktionary medusa: "(Portugal) IPA: /mɨˈdu.zɐ/ … Synonyms: (Portugal) alforr" https://dicionario.priberam.org/alforreca; IPA: Wiktionary Portugal IPA; same pair and IPA as the pt row
   },
 };

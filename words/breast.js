@@ -629,6 +629,8 @@ WORDS.breast = {
     mrq: "susu",
     pmt: "susu",
     fud: "susu",
+    ie: "plain",
+    fkv: "rinta",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1232,5 +1234,7 @@ WORDS.breast = {
     mrq: ["u", "u"],  // POLLEX-Online Marquesas (Le Cléac'h, Dordillon); IDS Marquesan 'breast (of woman)' list includes u "U (MQN), kiʔi u (MQS). Kiʔi u (Atl). | Breast. Sein, mamelle. Gorge (Dln). | (Lch)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter
     pmt: ["ū", "uː"],  // POLLEX-Online Tuamotu (Stimson) "Uu | The breast, the female mammae... | (Stn)" https://pollex.org.nz/language/tuamotu/; IPA: POLLEX doubles long vowels; row writes them with macron (kakarū kakaruː)
     fud: ["ū", "uː"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Uu | Breast | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: POLLEX double vowel = long; row macron convention (pūsi puːsi)
+    ie: ["mamme", "ˈmame"],  // Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue b) "BREAST -- péctor (-al, -ite); (female breast) mamme; (bosom) sinu" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_b; IPA: Double consonant written single in IPA and stress before the last consonant, as in row osse ˈose, terre ˈtere
+    fkv: ["rinta", "ˈrintɑ"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "bryst (subst.) 1. (subst.) nänni 2. (subst.) poovi 3. (subst.) rinta" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=bryst; IPA: Row orthography: a = ɑ
   }
 };

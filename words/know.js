@@ -642,6 +642,11 @@ WORDS.know = {
     nrf: "sapere",
     pmt: "plain",
     fud: "qiloa",
+    ie: "sapere",
+    fkv: "teeta",
+    mwl: "sapere",
+    gcr: "sapere",
+    chy: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1261,5 +1266,10 @@ WORDS.know = {
     nrf: ["saver", "save"],  // en.wiktionary Norman 'saver' (Guernsey, Jersey) "saver – (Guernsey, Jersey) to know" https://en.wiktionary.org/wiki/saver#Norman; IPA: Row's -er infinitive rule: laver /lave, chanter /ʃɑ̃te
     pmt: ["kite", "kite"],  // POLLEX-Online, Tuamotu reflexes (Stimson & Marshall, Stn) "KITE.A [AN] See, know | Kite | Know (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular Tuamotuan orthography, one letter one phoneme, as in the row's other cells
     fud: ["ʻiloa", "ʔiloa"],  // POLLEX-Online, East Futuna reflexes (Biggs, Bgs) "QILO-A [MP] Know | ʔIloa | To know something (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: POLLEX ʔ = glottal stop; row writes it ʻ (ʻuli /ʔuli/)
+    ie: ["saver", "saˈver"],  // en.wiktionary Appendix:Interlingue Swadesh list "104 | to know (a fact) | saver" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue rule as used in the row: stress on the vowel before the last consonant, so infinitives are stressed on the last syllable (manjar manˈʒar, audir auˈdir)
+    fkv: ["tiettäät", "ˈtietːæːt"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "vite (verb) (verb) tiettäät" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=vite; IPA: Row orthography: geminates as ː, long vowels as ː, ä = æ (lenttäät ˈlentːæːt)
+    mwl: ["saber", "sɐˈβeɾ"],  // pt.wiktionary saber (Mirandês section) "{{-mwl-}} {{oxítona|sa|ber|língua=mwl}} {{conj.mwl.er|sab||sáb}}; Portuguese saber translations: mwl saber" https://pt.wiktionary.org/wiki/saber; IPA: Stress per the 'oxítona' label; row rules: unstressed a = ɐ, intervocalic b = β (abion ɐβiˈõŋ), r = ɾ (morder muɾˈdeɾ)
+    gcr: ["savé", "save"],  // en.wiktionary savé (Guianese Creole), citing Barthelemi 1995 p.178 "savé — From a form of French savoir. Verb: to know (something, a fact)" https://en.wiktionary.org/wiki/savé; IPA: Phonemic French-based spelling as the row uses it (difé /dife)
+    chy: ["héneʼená", "héneʔená"],  // Cheyenne Dictionary (Chief Dull Knife College) "-héne'ená vti. know something, understand something. É-héne'ēna. He knows it." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: stem as citation form (mésehe, mane), ʼ = ʔ
   }
 };

@@ -631,6 +631,10 @@ WORDS.give = {
     pmt: "plain",
     fud: "plain",
     tkl: "plain",
+    fkv: "emta",
+    gcr: "baiul",
+    chy: "plain",
+    vot: "emta",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1235,5 +1239,9 @@ WORDS.give = {
     pmt: ["tuku", "tuku"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "PN.TUKU.C | Tuku | To loose, let go; give, deliver up; allow | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
     fud: ["soli", "soli"],  // POLLEX, East Futuna (Rch) "EO.SOLI.1 | Soli | Give, present, award. | (Rch)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
     tkl: ["foaki", "foaki"],  // POLLEX, Tokelau, Simona 1986 Tokelau Dictionary (Sma) "AN.FOAKI | Foaki | Give | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
+    fkv: ["anttaat", "ˈɑntːɑːt"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "gi (verb) (verb) anttaat" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=gi; IPA: Row orthography: tt = tː, aa = ɑː (lenttäät ˈlentːæːt)
+    gcr: ["bay", "baj"],  // en.wiktionary bay (Guianese Creole), citing Barthelemi 1995 p.53 "bay — From French bailler. Verb: to give" https://en.wiktionary.org/wiki/bay; IPA: Phonemic spelling, y = j
+    chy: ["meaʼa", "meaʔa"],  // Cheyenne Dictionary (Chief Dull Knife College) "-mea'a vai. give. É-mea'a. He gave. Variant: -mea'e." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Stem as citation form; ʼ = ʔ
+    vot: ["anta", "ˈanta"],  // en.wiktionary anta (Votic), citing VKS "anta (norm. antaa) — From Proto-Finnic *antadak. Verb: to give" https://en.wiktionary.org/wiki/anta; IPA: Row orthography, phonemic spelling
   }
 };

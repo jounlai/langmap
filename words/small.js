@@ -668,6 +668,9 @@ WORDS.small = {
     mrq: "plain",
     pmt: "plain",
     fud: "plain",
+    fkv: "peeni",
+    chy: "plain",
+    ie: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1308,5 +1311,8 @@ WORDS.small = {
     mrq: ["kaiu", "kaiu"],  // POLLEX (Dordillon; Atlas/Académie Marquisienne), Marquesas, CE.KAI-UU "Kaiu — Petit, small (pour les personnes et les choses) [Northwest Marquesan Dialect] (Atl)" https://pollex.eva.mpg.de/language/marquesas/; IPA: orthography = phonemic
     pmt: ["iti / riki", "iti / riki"],  // POLLEX (Stimson), Tuamotu, AN.QITI and AN.RIKI "Iti — Small (Stn); Riki — Small (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
     fud: ["ʻikiʻiki", "ʔikiʔiki"],  // POLLEX (Biggs; Moyse-Faurie 1993), East Futuna "ʔIki/ʔiki — Small (b). Petit, bref; diminutif singulier (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: ʔ → ʻ per row
+    fkv: ["pieni", "ˈpieni"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup liten "liten (adj.) 1. (som ikke er stor) (adj.) pieni" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=liten; IPA: Row orthography, initial stress
+    chy: ["tšėškeʼó", "tʃeʃkeʔó"],  // Cheyenne Dictionary (Chief Dull Knife College) "-tšėške'ó vii. small, little. É-tšėšké'o. It is small. … vai: -tšėšketa; Antonym -tȧhpe'ó." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: š = ʃ (row méšenonetsénóne /méʃenonetsénóne/), ė written e, ʼ = ʔ; vii stem like row red maʼó
+    ie: ["micri", "ˈmikri"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'Andorra es un micri land' "small | micri" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue stress rule; c before r = k
   }
 };

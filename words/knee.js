@@ -641,6 +641,9 @@ WORDS.knee = {
     pmt: "tudus",
     fud: "tudus",
     tsu: "plain",
+    fkv: "polwe",
+    chy: "plain",
+    ie: "genu",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1247,5 +1250,8 @@ WORDS.knee = {
     pmt: ["turi", "turi"],  // POLLEX-Online, Tuamotu reflex of AN *TURI (Stimson 1964) "Turi | Knee | (Stn) | TURI [AN] Knee" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
     fud: ["tuli", "tuli"],  // POLLEX-Online, East Futuna reflex (Moyse-Faurie) "Tuli | Knee. Genou. | (Mfr) | TURI [AN] Knee" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography as row
     tsu: ["kali", "kali"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kali | 膝蓋" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    fkv: ["polvi", "ˈpolʋi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup kne "kne (subst.) (subst.) polvi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=kne; IPA: Row orthography: v = ʋ
+    chy: ["manėstāne", "manestane"],  // Cheyenne Dictionary (Chief Dull Knife College) "-nėstané1 na. Gram: poss knee. … ma-nėstāne a knee. Plural ma-nėstaneo'o. na-nėstāne my knee." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ma- possessed form; ė and macron vowels written plain in IPA (row hoʼēsta /hoʔesta/)
+    ie: ["genú", "ʒeˈnu"],  // Appendix:Interlingue Swadesh list (en.wiktionary) "knee | genú" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Accent mark shows stressed final vowel; g before e kept /ɡ/ per Occidental rule (row-level, cf. sangue /ˈsaŋɡue/) [verifier: Reopened: entry 82 'knee | genú'; the word is confirmed. The IPA is wrong. The row's own rule is g before e/i = [ʒ] (row frigid friˈʒid), so /ɡ/ does not fit. T]
   }
 };

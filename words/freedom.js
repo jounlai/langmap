@@ -457,6 +457,7 @@ WORDS.freedom = {
     acf: "people",
     olo: "plain",
     smn: "plain",
+    ie: "people",
   },
   family2: {
     hi: "noble",
@@ -866,6 +867,7 @@ WORDS.freedom = {
         acf: "loan",
         olo: "plain",
         smn: "plain",
+        ie: "loan",
       },
       routes: {
         own: {"color":"#16a34a","emoji":"🔨","en":"built from the language's own words","ja":"その言語自身の言葉で組み立てた","ko":"그 언어 자신의 말로 만듦","zh":"用本语言自己的词构成","yue":"用自己語言嘅詞砌成","vi":"tạo từ các từ của chính ngôn ngữ đó","th":"สร้างจากคำในภาษานั้นเอง","id":"dibentuk dari kata bahasa itu sendiri","hi":"भाषा के अपने शब्दों से बना","de":"aus eigenen Wörtern der Sprache gebildet","fr":"formé avec les mots de la langue elle-même","it":"formato con parole della lingua stessa","es":"formado con palabras de la propia lengua","pt":"formado com palavras da própria língua","ru":"образовано из слов самого языка","uk":"утворено зі слів самої мови","ar":"مركبة من كلمات اللغة نفسها","he":"בנויה ממילים של השפה עצמה","sw":"limeundwa kwa maneno ya lugha yenyewe"},
@@ -1267,6 +1269,7 @@ WORDS.freedom = {
         acf: "liber",
         olo: "plain",
         smn: "plain",
+        ie: "liber",
       },
       routes: {
         liber: {"color":"#dc2626","emoji":"🏛️","en":"Latin līber ‘free’ (libertad, liberté, libertà)","ja":"ラテン語 līber「自由な」（libertad、liberté、libertà）","ko":"라틴어 līber '자유로운' (libertad, liberté, libertà)","zh":"拉丁语 līber“自由的”（libertad、liberté、libertà）","yue":"拉丁文 līber「自由嘅」（libertad、liberté、libertà）","vi":"tiếng Latin līber 'tự do' (libertad, liberté, libertà)","th":"ละติน līber 'เป็นอิสระ' (libertad, liberté, libertà)","id":"Latin līber 'bebas' (libertad, liberté, libertà)","hi":"लैटिन līber 'स्वतंत्र' (libertad, liberté, libertà)","de":"lateinisch līber „frei“ (libertad, liberté, libertà)","fr":"latin līber « libre » (libertad, liberté, libertà)","it":"latino līber «libero» (libertad, liberté, libertà)","es":"latín līber «libre» (libertad, liberté, libertà)","pt":"latim līber «livre» (libertad, liberté, libertà)","ru":"латинское līber «свободный» (libertad, liberté, libertà)","uk":"латинське līber «вільний» (libertad, liberté, libertà)","ar":"اللاتينية līber «حرّ» (libertad، liberté، libertà)","he":"הלטינית līber „חופשי” (libertad, liberté, libertà)","sw":"Kilatini līber 'huru' (libertad, liberté, libertà)"},
@@ -1676,5 +1679,6 @@ WORDS.freedom = {
     acf: ["libèté / léchanlib", "libɛte / leʃãlib"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "libèté N liberty. Yo té vlé libèté yo. (see also: léchanlib); léchanlib (var: échanlib) N liberty, freedom, license.; English–Kwéyòl: freedom N léchanlib."; IPA: regular orthography (è=ɛ, é=e, an=ã, ch=ʃ)
     olo: ["välly", "ˈvælːy"],  // VepKar dictionary, lemma 20134 "välly, ливвиковское наречие, существительное: свобода, воля; Примеры (257)" http://dictorpus.krc.karelia.ru/ru/dict/lemma/20134; IPA: regular spelling; geminate ll→lː as in row nelli→ˈnelːi
     smn: ["rijjâvuotâ", "ˈrijːɐvuotɐ"],  // Sátni.org / Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) "vapaus → rijjâvuotâ, luovâsvuotâ (smn)" https://satni.org/; IPA: Inari orthography read as the row does (jj = jː, â = ɐ, initial stress)
+    ie: ["libertá", "liberˈta"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "FREEDOM#n.#libertá; (of city) borgesie#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: written accent marks stress (cf. venerdí /venerˈdi/)
   }
 };

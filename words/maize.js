@@ -744,6 +744,7 @@ WORDS.maize = {
     wuu_wz: "grain",
     urh: "plain",
     co: "plain",
+    mwl: "grain",
   },
   family2: {
     it: "mahiz",
@@ -1466,5 +1467,6 @@ WORDS.maize = {
     wuu_wz: ["包萝粟", "puɔ˧˧ lo˧˩ ɕo˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Wenzhou, first) + lexibank beidasinitic Wenzhou 148_maize + MCPDict 温州方言同音字表2.0 "["Wenzhou"] = { "包蘿粟", "糯米粟", ... }; Wenzhou 148_maize pɜ⁴⁴lo³¹ɕyo²³ 包 羅 粟; MCPDict 包 puɔ 阴平, 蘿 lo 阳平, 粟 ɕo 阴入" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: MCPDict syllables, row tones 阴平 ˧˧, 阳平 ˧˩, 阴入 ˧˩˧
     urh: ["ọka", "ɔka"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "óka1 n. corn, maize" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography [verifier: The PDF text layer gives 'ó{049d}ka1 n. corn, maize'. Glyph 049d is the dot below that follows ó in every one of its 51 uses, so the word is ọ́ka. A separate 'o]
     co: ["granone", "ɡraˈnɔne"],  // INFCOR (ADECEC), entry granone "granone granonu — maïs; BOTANICA. Pianta erbacea à fustu rubustu chì pruduce spighe cuperte di grossi grani gialli" https://adecec.net/infcor/; IPA: INFCOR pronunciation granò.ne (grave = open ɔ, stressed)
+    mwl: ["milho", "ˈmiʎu"],  // pt.wiktionary milho (Mirandês section) "{{-mwl-}} milho, paroxítona mi·lho, m. # (Planta) milho" https://pt.wiktionary.org/wiki/milho; IPA: Paroxytone per source; lh = ʎ, unstressed final o = u (row anho ˈaɲu)
   },
 };

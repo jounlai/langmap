@@ -708,6 +708,11 @@ WORDS.leaf = {
     mrq: "dahun",
     pmt: "plain",
     fud: "dahun",
+    ie: "folium",
+    fkv: "lehti",
+    vo: "bladaz",
+    chy: "plain",
+    ik: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1388,5 +1393,10 @@ WORDS.leaf = {
     mrq: ["ʻau", "ʔau"],  // POLLEX-Online Marquesas reflexes (Dordillon; Le Cléac'h); IDS Marquesan 'leaf' áu; óu "ʔAu, ʔou. ʔAu (Atl). | Leaf. Feuille d'arbre (Lch). | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Row writes glottal stop ʻ = ʔ (keʻekeʻe keʔekeʔe)
     pmt: ["fā", "faː"],  // IDS Tuamotuan 8-560 leaf "leaf | fā | Also 'feather'." https://ids.clld.org/; IPA: Macron = long vowel as in the row (hā haː)
     fud: ["lau", "lau"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Lau | Leaf | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
+    ie: ["folie", "ˈfolie"],  // en.wiktionary Appendix:Interlingue Swadesh list "57 | leaf | folie" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Stress on the vowel before the last consonant, like row cordie ˈkordie, avie ˈavie
+    fkv: ["lehti", "ˈlehti"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "blad ... 3. (plantedel) (subst.) lehti" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=blad; IPA: Row orthography, phonemic spelling
+    vo: ["bled", "bled"],  // vo.wiktionary entry bled (Wörterbuch der Weltsprache gloss); en.wiktionary leaf (part of a plant) translations "vöd=bled | pron=bled | WW=Blatt.; compounds bimabled 'tree leaf'; en.wikt leaf (part of a plant): Volapük: bled" https://vo.wiktionary.org/wiki/bled; IPA: Dictionary pronunciation field
+    chy: ["vehpȯtse", "vehpotse"],  // Cheyenne Dictionary (Chief Dull Knife College) "vehpȯtse ni. leaf, flower. primarily means 'leaf' but sometimes is extended to mean 'flower'. Plural véhpotȯtse" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ȯ written o (ameʼhahtȯtse ameʔhahtotse)
+    ik: ["akutuqpalik", "akutuqpalik"],  // en.wiktionary akutuqpalik (Inupiaq) "akutuqpalik noun (dual akutuqpallak, plural akutuqpalgich): leaf" https://en.wiktionary.org/wiki/akutuqpalik; IPA: Regular Inupiaq orthography as the row reads it; all letters have their IPA value
   }
 };

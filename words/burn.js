@@ -553,6 +553,8 @@ WORDS.burn = {
     pmt: "plain",
     niu: "plain",
     ckv: "plain",
+    chy: "plain",
+    lkt: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1072,5 +1074,7 @@ WORDS.burn = {
     pmt: ["kā", "kaː"],  // POLLEX (Stimson), Tuamotu "Kaa — Burn, burning (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: POLLEX doubled vowel = long; row writes length with macron (rā /raː)
     niu: ["huhunu", "huhunu"],  // POLLEX (Sperlich 1997), Niue "Hu/hunu — Burn, set alight (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: orthography = phonemic
     ckv: ["temaq", "təmaq"],  // 原住民族語言線上詞典 (噶瑪蘭語) "temaq = 燒" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e→ə, q=/q/
+    chy: ["ohasé", "ohasé"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "-ohasé vii. burn, burn, on fire. É-ohāse. It is on fire. Etym: *pansete·wi 'it is set on fire, it burns'" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule
+    lkt: ["ilé", "ilé"],  // English Wiktionary ilé (Lakota) "ilé — Pronunciation /iˈlɛː/. Verb: to blaze, burn" https://en.wiktionary.org/wiki/ilé; IPA: row writes Lakota IPA from orthography with accent kept (cf. wí /wí/); Wiktionary confirms stress on second syllable
   }
 };

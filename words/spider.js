@@ -912,6 +912,8 @@ WORDS.spider = {
     bci: "plain",
     wuu_jh: "konpo",
     dzg: "plain",
+    vo: "plain",
+    mwl: "aranea",
   },
   routes: {
     spin: {"color":"#059669","emoji":"🧶","en":"a spinner (Spinne, spider, örümcek)","ja":"「紡ぐもの」 (Spinne, spider, örümcek)","ko":"'잣는 것' (Spinne, spider, örümcek)","zh":"“纺丝者” (Spinne, spider, örümcek)","yue":"「紡絲嘅」 (Spinne, spider, örümcek)","vi":"\"kẻ kéo tơ\" (Spinne, spider, örümcek)","th":"\"ผู้ปั่นด้าย\" (Spinne, spider, örümcek)","id":"\"pemintal\" (Spinne, spider, örümcek)","hi":"\"कातने वाला\" (Spinne, spider, örümcek)","de":"„Spinner“ (Spinne, spider, örümcek)","fr":"« fileur » (Spinne, spider, örümcek)","it":"«filatore» (Spinne, spider, örümcek)","es":"«hilandero» (Spinne, spider, örümcek)","pt":"«fiandeiro» (Spinne, spider, örümcek)","ru":"«прядильщик» (Spinne, spider, örümcek)","uk":"«прядильник» (Spinne, spider, örümcek)","ar":"«الغازل» (Spinne, spider, örümcek)","he":"\"הטווה\" (Spinne, spider, örümcek)","sw":"\"msokotaji\" (Spinne, spider, örümcek)"},
@@ -1778,5 +1780,7 @@ WORDS.spider = {
     bci: ["akɛndɛwa", "akɛndɛwa"],  // fr.wiktionary 'akɛndɛwa' (Baoulé), via kaikki.org "Nom commun: Araignée. « Koffi kun akɛndɛwa. » Koffi tue l'araignée." https://fr.wiktionary.org/wiki/akɛndɛwa; IPA: row orthography rule (nd before vowel stays nd, no preceding nasal vowel written)
     wuu_jh: ["蜘蛛", "tsɿ˧˧˦ tɕy˧˧˦"],  // en.wiktionary dial-syn 蜘蛛 'spider' (Jinhua 蟢, 八腳蟢, 蜘蛛) + MCPDict 金華 "Dialectal synonyms of 蜘蛛 (“spider”): ... Jinhua 蟢, 八腳蟢, 蜘蛛; MCPDict 金華: 蜘 tsɿ1, 蛛 tɕy1" https://en.wiktionary.org/wiki/蜘蛛; IPA: MCPDict tone 1 = 334 = ˧˧˦ as row 飞机 fi˧˧˦ tɕi˧˧˦. (蟢 listed first but MCPDict 金華 has no reading for it, so only 蜘蛛 given.)
     dzg: ["ôlolou", "òlòlòú"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "ôlolou òlòlòú ûluluu n. araignée spider Ôlolouma êzi suma deleyi." https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    vo: ["raänid", "raɛˈnid"],  // vo.wiktionary entry raänid; en.wiktionary spider translations "vöd=raänid | pron=ɾaɛˈnid; translations de: Spinne, la: aranea, en: spider" https://vo.wiktionary.org/wiki/raänid; IPA: Dictionary pronunciation, with r written r as in the row (ber /ber)
+    mwl: ["aranhon", "ɐɾɐˈɲõŋ"],  // pt.wiktionary aranhon (Mirandês section); en.wiktionary spider translations "aranhon, oxítona a·ra·nhon, m. # aranha; en.wikt: Mirandese: aranhon m" https://pt.wiktionary.org/wiki/aranhon; IPA: Oxytone per source; final -on = õŋ (row abion ɐβiˈõŋ), nh = ɲ, unstressed a = ɐ
   },
 };

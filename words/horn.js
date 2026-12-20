@@ -601,6 +601,10 @@ WORDS.horn = {
     mrq: "plain",
     fud: "plain",
     ckv: "plain",
+    ie: "kerh",
+    fkv: "sarwe",
+    chy: "plain",
+    ik: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1179,5 +1183,9 @@ WORDS.horn = {
     mrq: ["keo", "keo"],  // POLLEX (Dordillon 1904), Marquesas, PN.KEHO.1 "Keo — Corne, pointe" https://pollex.eva.mpg.de/language/marquesas/; IPA: orthography = phonemic
     fud: ["tala", "tala"],  // POLLEX (Grézel 1878 Dictionnaire futunien-français), East Futuna, PN.TALA.1 "Tala — Ronce, épine, corne d'animal (Gzl)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
     ckv: ["waki", "waki"],  // 原住民族語言線上詞典 (噶瑪蘭語) "waki = 角" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic
+    ie: ["corn", "korn"],  // en.wiktionary Appendix:Interlingue Swadesh list; Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue h) "69 | horn | corn; Haas: "HORN -- corn; (horns of stag etc.) cornatura"" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: One syllable, phonemic spelling, c before o = k
+    fkv: ["sarvi", "ˈsɑrʋi"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "horn (subst.) 1. (subst.) sarvi 2. (subst.) torvi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=horn; IPA: Row orthography: a = ɑ, v = ʋ (vesi ˈʋesi)
+    chy: ["vévėstse", "vévestse"],  // Cheyenne Dictionary (Chief Dull Knife College) "vévėstse na. antler, horn. ... Plural véveto" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: voiceless ė written e (mȯxeʼėstooʼo moxeʔestoːʔo)
+    ik: ["nagruk", "naɣʐuk"],  // en.wiktionary nagruk (Inupiaq) "nagruk noun (dual nagruuk, plural nagruich): antler, horn. Nagruich atuġnaqtut kuvram saatqutaiñun." https://en.wiktionary.org/wiki/nagruk; IPA: Row orthography: g = ɣ (igniq iɣniq), r = ʐ (niġiruq niʁiʐuq)
   }
 };

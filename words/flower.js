@@ -704,6 +704,8 @@ WORDS.flower = {
     cro: "plain",
     pmt: "plain",
     fud: "plain",
+    chy: "plain",
+    dng: "hua",
   },
   family2: {
     ku: "gul",
@@ -1378,5 +1380,7 @@ WORDS.flower = {
     cro: ["baaapáalikshe", "baːapáːlikʃe"],  // Crow Dictionary (dictionary.crowlanguage.org) "baaapáalikshe — flower" https://dictionary.crowlanguage.org/; IPA: Row orthography aa→aː, áa→áː, sh→ʃ
     pmt: ["hua", "hua"],  // IDS Tuamotuan 8-570 flower "flower | hua; kotī" https://ids.clld.org/; IPA: Letter-by-letter
     fud: ["fiti", "fiti"],  // POLLEX-Online East Futuna (Biggs) "Fiti | Flower | (Bgs) (also See | Flower, blossom | (Bgs))" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
+    chy: ["tsépėhévėstséavóʼoʼe", "tsépehévestséavóʔoʔe"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "tsépėhévėstséavó'o'e ni. flower. Lit: that.which.is-pretty-headed-growth. It is quite likely that there was no historical word for 'flower'." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row rule: ė → e, ʼ → ʔ
+    dng: ["хуа", "xua˨˦"],  // English Wiktionary хуа (Dungan) 'flower'; 花 zh-pron Han Map 花 dng cell xua˨˦ "хуа — Cognate to Standard Mandarin 花. Noun: flower" IPA: tone 1 per Wiktionary 花 zh-pron → ˨˦, as in Han Map dng 花 /xua˨˦/
   }
 };

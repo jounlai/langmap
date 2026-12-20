@@ -561,6 +561,9 @@ WORDS.worm = {
     ckv: "plain",
     cro: "plain",
     mrq: "plain",
+    chy: "plain",
+    ie: "wrmis",
+    sma: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1092,5 +1095,8 @@ WORDS.worm = {
     ckv: ["kralut", "kralut"],  // en.wiktionary kralut (Kavalan) "kralut Noun: # laver # earthworm; roundworm; intestinal worm (qruqut also 'worm; ringworm; maggot')" https://en.wiktionary.org/wiki/kralut; IPA: Phonemic orthography read letter by letter
     cro: ["bisheeché", "biʃeːtʃé"],  // Crow Dictionary (dictionary.crowlanguage.org) "worm: bisheeché; bisheeché — worm, maggot" https://dictionary.crowlanguage.org/; IPA: Row orthography sh→ʃ, ee→eː, ch→tʃ
     mrq: ["noke", "noke"],  // POLLEX-Online Marquesas (Dordillon; Le Cléac'h; Atl) "Noke (MQN), noʔe (MQS). Noke(noke) (MQN) (Atl). | Achée. Ver de terre. ... | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter; north form as the row's upoko/hakaiki/heke
+    chy: ["hoʼéméhne", "hoʔéméhne"],  // Cheyenne Dictionary (Fisher et al.), entry e6262 "ho'éméhne na. earthworm. Usage: probably a loan trans. Category: bugs , animals" https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: ' → ʔ, acute kept
+    ie: ["verme", "ˈverme"],  // Kemp & Pope, English-Interlingue Dictionary (1958), digitised (ne-alinome/english-interlingue-dictionary) "WORM#n.#verme; (earthworm) lumbric#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Occidental stress rule (vowel before last consonant), as row matre /ˈmatre/
+    sma: ["maarhke", "ˈmɑːrhkɛ"],  // Giellatekno South Sámi–Norwegian dictionary (gtsmanob) via Sátni.org "maarhke (N) → meitemark" https://satni.org/; IPA: row rule: aa → ɑː, rh → rh, final e → ɛ
   }
 };

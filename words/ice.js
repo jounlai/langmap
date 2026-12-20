@@ -562,6 +562,7 @@ WORDS.ice = {
     ckv: "plain",
     szy: "plain",
     tsu: "plain",
+    chy: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1092,5 +1093,6 @@ WORDS.ice = {
     ckv: ["suRena", "suʁəna"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "suRena | 冰 ; suRena | 冰塊" https://e-dictionary.ilrdf.org.tw/; IPA: row rules R=ʁ, e=ə
     szy: ["kuli", "kuli"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "kuli | 冰" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
     tsu: ["kooli", "kooli"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kooli | 冰" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    chy: ["maʼome", "maʔome"],  // Cheyenne Dictionary (Fisher, Leman, Pine, Sanchez; cheyennelanguage.org raw MDF data cheydicy.db, updated Nov 2026) "\lx ma'ome \ps ni \ge ice"; IPA: Row's orthography rule (ʼ→ʔ, accents kept), as in moon taaʼéešeʼhe
   }
 };

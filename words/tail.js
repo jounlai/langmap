@@ -656,6 +656,8 @@ WORDS.tail = {
     tvl: "plain",
     pmt: "plain",
     fud: "siku",
+    chy: "plain",
+    ik: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1291,5 +1293,7 @@ WORDS.tail = {
     tvl: ["velo", "velo"],  // POLLEX (Polynesian Lexicon Project), Tuvalu, set NP.WAELO (source Rby) "NP.WAELO | Velo | Tail (not of fish) | (Rby)" https://pollex.eva.mpg.de/; IPA: regular Tuvaluan orthography = IPA as in row (vai /vai)
     pmt: ["vaero", "vaero"],  // POLLEX (Stimson), Tuamotu, NP.WAELO "Vaero — Tail and adjacent parts of four-footed animal (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
     fud: ["siku", "siku"],  // POLLEX (Biggs), East Futuna "Siku — Tail, end (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
+    chy: ["hehéváʼxe", "hehéváʔxe"],  // Cheyenne Dictionary (Fisher et al.), entry hehévá'xe (page 03, after e3583) "hehévá'xe ni. tail, tailbone, oxtail (piece of meat). Etym: cf *neso·wi 'my tail (of quadruped)'" https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: ' → ʔ, x = /x/ (cf. orange heóvemáʼxeme /heóvemáʔxeme/)
+    ik: ["pamiuq", "pamiuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "pamiuq n. tail (of animals, not birds or fish)." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography
   }
 };

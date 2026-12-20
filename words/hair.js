@@ -704,6 +704,8 @@ WORDS.hair = {
     pyu: "plain",
     mrq: "plain",
     tkl: "plain",
+    fkv: "hibus",
+    vot: "hibus",
   },
   family2: {
     fi: "hibus",
@@ -1392,5 +1394,7 @@ WORDS.hair = {
     pyu: ["arebu", "arəbu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "arebu [南王卑南語] = 頭髮" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə)
     mrq: ["ouoho", "ouoho"],  // POLLEX, Marquesas, Dordillon (Dln) "XE.RAU-QOHO | Ouoho | Cheveux. Tresses de cheveux pour ornement (Lch). | (Dln)" https://pollex.eva.mpg.de/language/marquesas/; IPA: regular orthography
     tkl: ["lauulu", "lauulu"],  // POLLEX, Tokelau, Simona 1986 (Sma) "PN.LAU-QULU | Lauulu | Hair of head | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
+    fkv: ["hykset / tukka", "ˈhykset / ˈtukːɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup hår "hår (subst.) 1. (subst.) hykset, (subst.) tukka Han har grått hår. Hänelä oon harmaajat hykset. Han har blondt hår. Hänelä oon vaalee tukka." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=hår; IPA: Row orthography: kk = kː, a = ɑ
+    vot: ["ivuz", "ˈivuz"],  // Vadja keele sõnaraamat (EKI), s.v. ivuᴢ "ivuᴢ Al. K-Ahl. P M Lu Ra J-Tsv. … hrl pl ivuhsõᴅ … juuksekarv, karv; juus, juuksed | vn волос; волосы" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=juuksed&F=V&C06=et; IPA: Row writes z for the dictionary's half-voiced ᴢ (row taivaz /ˈtaivaz/); Wiktionary ivuz /ˈivuz/
   }
 };

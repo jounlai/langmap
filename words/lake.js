@@ -629,6 +629,8 @@ WORDS.lake = {
     mnc: "plain",
     ckv: "plain",
     cro: "plain",
+    chy: "plain",
+    ie: "lacus",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1224,5 +1226,7 @@ WORDS.lake = {
     mnc: ["ᡨᡝᠩᡤᡳᠨ", "təŋɡin"],  // en.wiktionary ᡨᡝᠩᡤᡳᠨ (Manchu tenggin); NorthEuraLex Manchu 'lake' tenggin (with omo) "ᡨᡝᠩᡤᡳᠨ Noun: # lake" https://en.wiktionary.org/wiki/ᡨᡝᠩᡤᡳᠨ; IPA: Row transliteration style (e→ə, ng→ŋ, g→ɡ); NEL tʰ ɤ ŋ k i n
     ckv: ["bettuq", "bəttuq"],  // en.wiktionary bettuq (Kavalan) "bettuq Noun: # lake" https://en.wiktionary.org/wiki/bettuq; IPA: Row orthography e→ə (tengen təŋən), q→q
     cro: ["bilichké", "bilitʃké"],  // Crow Dictionary (dictionary.crowlanguage.org) "bilichké — lake, pond, reservoir; Bilichké Lake DeSmet, Yellowstone Lake" https://dictionary.crowlanguage.org/; IPA: Row orthography ch→tʃ, accent kept
+    chy: ["néʼháne", "néʔháne"],  // Cheyenne Dictionary (Fisher et al.), entry e12628 "né'háne ni. lake. ... Plural né'hánėstse ; Synonym tséssééha mahpe . ma'xené'háne big lake" https://www.cheyennelanguage.org/dictionary/lexicon/07.htm; IPA: row rule: ' → ʔ, acute kept
+    ie: ["lago", "ˈlaɡo"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "LAKE#n.#lago#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: stress before last consonant (cf. urso /ˈurso/)
   }
 };

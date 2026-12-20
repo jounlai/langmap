@@ -863,6 +863,7 @@ WORDS.mirror = {
     ckv: "plain",
     szy: "shadow",
     tsu: "shadow",
+    bla: "plain",
   },
   family2: {
     my: "glass",
@@ -1674,5 +1675,6 @@ WORDS.mirror = {
     ckv: ["paninguan", "paniŋuan"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "paninguan | root ningu | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng=ŋ
     szy: ["dadingu", "dadiŋu"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "dadingu | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ
     tsu: ["kangami", "kaŋami"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kangami | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ as in row (oengʉtʉ /oeŋɨtɨ)
+    bla: ["sáapiaʼtsis", "sáːpiaʔtsis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | sáapia’tsis | mirror"; IPA: Row rule: double vowel → long, ʼ → ʔ
   },
 };

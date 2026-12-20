@@ -712,6 +712,7 @@ WORDS.sky = {
     pmt: "langic",
     mrq: "langic",
     tkl: "langic",
+    dng: "tian",
   },
   family2: {
     hi: "akasa",
@@ -1397,5 +1398,6 @@ WORDS.sky = {
     pmt: ["rangi", "raŋi"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "AN.LAGI.2 | Raŋi | Sky, heavens, abode of the gods; the head | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: ŋ written ng as in the row (matangi /mataŋi)
     mrq: ["ʻaki", "ʔaki"],  // POLLEX, Marquesas, Lynch (Lch) "AN.LAGI.2 | ʔAki (MQN), ʔani (MQS) | Ciel, firmament, paradis; temps, température, climat | (Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: Northern (Nukuhiva) form, matching the row's MQN basis; ʻ = ʔ as in the row
     tkl: ["lagi", "laŋi"],  // POLLEX, Tokelau, Simona 1986 (Sma) "AN.LAGI.2 | Lagi | Sky; heaven | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: g = ŋ as in the row (matagi /mataŋi)
+    dng: ["тян", "tʰiæ̃˨˦"],  // English Wiktionary тян (Dungan); 天 zh-pron "тян — Cognate to Standard 天. Pronunciation /tʰiæ̃²⁴/. Noun: 1. sky 2. day" IPA: Wiktionary IPA /tʰiæ̃²⁴/ in row's tone-letter style (matches row's тянхә tʰiæ̃˨˦)
   }
 };

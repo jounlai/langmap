@@ -802,6 +802,11 @@ WORDS.woman = {
     lep: "plain",
     pmt: "bahi",
     fud: "bahi",
+    ie: "femina",
+    fkv: "plain",
+  },
+  family2: {
+    fkv: "nainen",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1576,5 +1581,7 @@ WORDS.woman = {
     lep: ["ᰊᰣᰚᰪ", "təʔəjɯ"],  // fr.wiktionary Lepcha 'ᰊᰣᰚᰪ' "ᰊᰣᰚᰪ – Femme. \tə.ʔə.jɯ\" https://fr.wiktionary.org/wiki/ᰊᰣᰚᰪ; IPA: fr.wiktionary pronunciation, dots dropped
     pmt: ["vahine", "vahine"],  // POLLEX-Online, Tuamotu (Stn) "WAHINE [CE] Woman, female | Vahiine | Woman (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography; spelled without length like the row's own mother cell 'metua vahine' /metua vahine/
     fud: ["fafine", "fafine"],  // POLLEX-Online, East Futuna (Mfr) "FAFINE [AN] Woman, female | Fafine | Woman (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    ie: ["fémina", "ˈfemina"],  // en.wiktionary Appendix:Interlingue Swadesh list; Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue w) "37 | woman | fémina; Haas: "WOMAN -- fémina (-in, -esc, -initá)"" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_w; IPA: Written accent marks the stressed vowel
+    fkv: ["vaimo / nainen", "ˈʋɑimo / ˈnɑinen"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "kvinne (subst.) (subst.) vaimo, (subst.) nainen" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=kvinne; IPA: Row orthography: v = ʋ, a = ɑ; both words listed by the dictionary
   }
 };

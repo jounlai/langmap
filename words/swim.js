@@ -540,6 +540,9 @@ WORDS.swim = {
     pyu: "plain",
     pmt: "kau",
     mnc: "plain",
+    chy: "plain",
+    gcr: "navigare",
+    vot: "uje",
   },
   family2: {
     wuu_jh: "you",
@@ -1045,5 +1048,8 @@ WORDS.swim = {
     pyu: ["melranguy", "məlaŋuj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "melranguy [南王卑南語] = 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's own mapping (e=ə, lr=l as in udalr /udal, ng=ŋ, y=j)
     pmt: ["kau", "kau"],  // POLLEX (pollex.eva.mpg.de), Tuamotu, Stimson & Marshall 1964 (Stn); also en.wiktionary kau (Tuamotuan) 'to swim' "EO.KAU.1 | Kau | Swim | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography, no long vowels
     mnc: ["ᡝᠯᠪᡳᡧᡝᠮᠪᡳ", "əlbiʃəmbi"],  // en.wiktionary ᡝᠯᠪᡳᡧᡝᠮᠪᡳ (Manchu); cf. Norman, A Comprehensive Manchu-English Dictionary, elbišembi "Verb: 1. to bathe 2. to swim; from Proto-Tungusic *elbesi-" https://en.wiktionary.org/wiki/ᡝᠯᠪᡳᡧᡝᠮᠪᡳ; IPA: Möllendorff elbišembi read as the row does (e=ə, š=ʃ; cf. jembi /dʒəmbi)
+    chy: ["tooʼhame", "toːʔhame"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "-too'hame vai. bathe, swim. This refers to both bathing or swimming ... Ná-too'hame. I'm bathing / swimming. Nétȧhé-too'hamema! Let's go swimming!" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row rule: oo → oː (cf. naóotse /naóːtse/), ʼ → ʔ
+    gcr: ["najé", "naʒe"],  // English Wiktionary najé (Guianese Creole), citing Barthelemi 1995 p. 145 "From French nager. Verb: to swim" https://en.wiktionary.org/wiki/najé; IPA: row orthography rule j → ʒ, é → e (cf. loraj /loʁaʒ/)
+    vot: ["ujjua", "ˈujua"],  // English Wiktionary ujjua (Votic; normalized ujua), ref. VKS ujua "From Proto-Finnic *ujudak. Verb: (intransitive) to swim; to float. /ˈujuɑ̯/" https://en.wiktionary.org/wiki/ujjua; IPA: Wiktionary IPA /ˈujuɑ̯/ in row style
   }
 };

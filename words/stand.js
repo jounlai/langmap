@@ -594,6 +594,9 @@ WORDS.stand = {
     mrq: "plain",
     pmt: "plain",
     fud: "plain",
+    fkv: "saistak",
+    vot: "saistak",
+    chy: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1145,5 +1148,8 @@ WORDS.stand = {
     mrq: ["tu", "tu"],  // POLLEX-Online Marquesas (Dordillon) "Tu. Tuu (Mtu). | Etre debout, se tenir debout, droit. Se tenir immobile ... | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter (Dordillon's spelling)
     pmt: ["tū", "tuː"],  // POLLEX-Online Tuamotu (Stimson) "Tuu | Stand, upright, to be | (Stn); Fakatuu, hakatuu | Set upright, cause to stand up" https://pollex.org.nz/language/tuamotu/; IPA: POLLEX double vowel = long; row macron convention
     fud: ["tuʻu", "tuʔu"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Tuʔu | Stand, upright, to be | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: ʻ = ʔ as in the row (ʻuli ʔuli)
+    fkv: ["seissoot", "ˈseisːoːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup stå "stå (verb) (verb) seissoot" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=stå; IPA: Row orthography: ss = sː, oo = oː
+    vot: ["sõisoa", "ˈsɤisoa"],  // Vadja keele sõnaraamat (EKI), s.v. sõisoa¹ "sõisoa ¹ L P M Kõ Po Lu Li … 1. (püsti) seista | vn стоять (стоймя) K noorõt sõisovaᴅ, vanad issuvaᴅ" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=sõisoa&F=M; IPA: Row orthography: õ = ɤ (row tširjõ /ˈtʃirjɤ/)
+    chy: ["amóeóóʼe", "amóeóːʔe"],  // Cheyenne Dictionary (Chief Dull Knife College) "-amóeóó'e vai. stand, stand (there). … É-amóeóó'e. He was (just) standing (there)." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: doubled vowel = ː (row náhkoʼéehe /náhkoʔéːhe/), ʼ = ʔ
   }
 };

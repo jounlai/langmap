@@ -691,6 +691,7 @@ WORDS.root = {
     bi: "plain",
     vro: "jowre",
     mnc: "plain",
+    chy: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1352,5 +1353,6 @@ WORDS.root = {
     bi: ["rus", "rus"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "root rus noun root of a plant" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
     vro: ["juuŕ", "juːrʲ"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), Estonian juur "juur → juu|ŕ -rõ -rt … kuuse juure all oli rebaseurg – kuusõjuurõ all olľ rebäseuuś" https://synaq.org/dict/index.php?vaade=raamat&syna=juur&suund=ev; IPA: Row orthography (ŕ = rʲ as kuuŕ /kuːrʲ/)
     mnc: ["ᡶᡠᠯᡝᡥᡝ", "fuləxə"],  // English Wiktionary, Manchu ᡶᡠᠯᡝᡥᡝ (fulehe), citing Vovin 2006 "ᡶᡠᠯᡝᡥᡝ — Noun: # root (of a plant) # origin; root" https://en.wiktionary.org/wiki/ᡶᡠᠯᡝᡥᡝ; IPA: row transliteration-to-IPA rule e=ə, h=x (ᡤᡝᡶᡝᡥᡝ ɡəfəxə)
+    chy: ["hesótseve", "hesótseve"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx hesótseve \ps ni \ge root \sd trees"; IPA: Row orthography rule (letters read as written, accents kept)
   }
 };

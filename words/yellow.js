@@ -972,6 +972,7 @@ WORDS.yellow = {
     tly: "ghel",
     dzg: "plain",
     ext: "bitter",
+    bla: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1898,5 +1899,6 @@ WORDS.yellow = {
     tly: ["zard", "zaɾd"],  // ru.Wiktionary зард (Талышский) ""зард — жёлтый" (adjective)" IPA: Row Latin reading; r = /ɾ/ as in sur /suɾ/
     dzg: ["êlli", "èllí"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "êlli 1 èllí adj. jaune yellow" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     ext: ["amarillu", "amaˈɾiʎu"],  // en.wiktionary yellow/translations (Extremaduran: amarillu); ext.wikipedia 'Oru' "* Extremaduran: {{t|ext|amarillu|m}}; ext.wikipedia: "un metal de transición brandu, brillanti, amarillu, pesau""; IPA: regular orthography; ll=ʎ as in row caballu /kaˈβaʎu/, lluvia /ˈʎuβja/
+    bla: ["otahko", "otaxko"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "adt | otahko | orange, yellow (cf. otahkoíítahtaa 'Yellowstone river, lit: yellow river')"; IPA: Row rule: h → x; colour stem as the row's red máóhk, green ótssko
   },
 };

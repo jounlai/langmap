@@ -692,6 +692,7 @@ WORDS.liver = {
     trv: "plain",
     bi: "libro",
     fud: "qacay",
+    bla: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1358,5 +1359,6 @@ WORDS.liver = {
     trv: ["rumul", "ɾumul"],  // 原住民族語言線上詞典, 太魯閣語 "rumul = 肝（內臟）" https://e-dictionary.ilrdf.org.tw/; IPA: row rule r→ɾ
     bi: ["leva", "leva"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "leva / noun / liver" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography = IPA as in row
     fud: ["ʻate", "ʔate"],  // POLLEX (Biggs), East Futuna "ʔAte — Liver (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: ʔ written ʻ as in row (ʻulu /ʔulu)
+    bla: ["kinakín", "kinakín"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | kinakín | liver"; IPA: Row orthography rule (read as written)
   }
 };

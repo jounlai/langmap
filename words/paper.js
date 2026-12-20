@@ -822,6 +822,7 @@ WORDS.paper = {
     pnt: "charta",
     her: "papyrus",
     lad: "papyrus",
+    sms: "plain",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1625,5 +1626,6 @@ WORDS.paper = {
     pnt: ["χαρτίν", "xarˈtin"],  // Kirykopoulos and Athanasiadis via linguapontica.gr (id 13523) "χαρτίν (το) ... χαρτί 1) βιβλίο μαγικό 2) χαρτί της τράπουλας 3) γενικά επιστολή" https://linguapontica.gr/word/?id=13523; IPA: orthography; χ before a is x
     her: ["ombapira", "ombapira"],  // Kolbe 1883, An English-Herero Dictionary "Paper, n. O-mbapira." https://archive.org/details/11646920bsb; IPA: Herero orthography read as in the row (omboroto omboroto)
     lad: ["papel", "paˈpel"],  // Diksionario de Ladinokomunita (Orgun & Tinoco), https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf "papel: paper."; IPA: regular orthography, final-stress rule for consonant-final words [verifier: Confirmed: 'papel: paper.' Only the URL is added.]
+    sms: ["põʹmmai", "ˈpəmʲːɒi"],  // Giellatekno Finnish–Skolt Sámi (gtfinsms) and Norwegian–Skolt Sámi (gtnobsms) dictionaries via Sátni.org "paperi (N) → põʹmmai; papir (N) → põʹmmai" https://satni.org/; IPA: row rule: õ → ə, ʹ palatalises the geminate, -ai → ɒi (cf. piânnai /ˈpiɐnːɒi/, râʹdd /ˈrɐdʲːɘ/)
   },
 };

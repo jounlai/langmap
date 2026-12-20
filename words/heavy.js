@@ -626,6 +626,7 @@ WORDS.heavy = {
     lad: "pensare",
     szy: "plain",
     tsu: "plain",
+    chy: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1227,5 +1228,6 @@ WORDS.heavy = {
     lad: ["pezgado", "pezˈɣaðo"],  // Kantoniko Ladino dictionary data (words/pezgado.yaml, orijen: Ladinokomunita) "ladino: pezgado — inglez: heavy; kasteyano: pesado" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: regular spelling; intervocalic g→ɣ, d→ð as in row ligado→liˈɣaðo
     szy: ["baʼket", "baʔkət"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "baʼket | 重（重量）" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ as in row (mabiʼ /mabiʔ), e=ə
     tsu: ["ecvʉhʉ", "etsvɨhɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "ecvʉhʉ | 重" https://e-dictionary.ilrdf.org.tw/; IPA: c=ts, ʉ=ɨ as in row
+    chy: ["háananó", "háːnanó"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx háananó \ps vii \ge heavy (vai counterpart háananeta 'heavy')"; IPA: Row rule: double vowel → long (as háaʼháeše → háːʔháeʃe)
   }
 };

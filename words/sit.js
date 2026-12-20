@@ -640,6 +640,10 @@ WORDS.sit = {
     pyu: "plain",
     pmt: "nofo",
     fud: "nofo",
+    chy: "plain",
+    dng: "zuo",
+    evn: "tege",
+    vot: "istu",
   },
   family2: {
     acw: "qaad",
@@ -1251,5 +1255,9 @@ WORDS.sit = {
     pyu: ["tengadraw", "təŋaɖaw"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "tengadraw [南王卑南語] = 坐" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə, ng=ŋ, dr=ɖ as in drenan /ɖənan)
     pmt: ["noho", "noho"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "OC.NOFO | Noho | Sit, dwell | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
     fud: ["nofo", "nofo"],  // POLLEX, East Futuna, Moyse-Faurie (Mfr) "OC.NOFO | Nofo | Sit, dwell | (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    chy: ["amónooʼe", "amónoːʔe"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "-amónoo'e vai. sit. -amónoo'e refers to sitting ... É-amónoo'e. He is sitting. Etym: *pema·nkwe·piwa (P)" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row rule: oo → oː, ʼ → ʔ
+    dng: ["зуә", "tsuə˦"],  // English Wiktionary зуә (Dungan), Etymology 2; 坐 zh-pron "Etymology 2: Cognate to Standard 坐. Pronunciation /t͡suə⁴⁴/. Verb: to sit" IPA: Wiktionary /t͡suə⁴⁴/ (tone 3) in row style (tone 3 = ˦, cf. row до tɔ˦)
+    evn: ["тэгэмӣ", "təɡəmiː"],  // English Wiktionary тэгэми (Evenki; headword тэгэмӣ), ref. Vasilevich Evenki–Russian dictionary тэгэ-мӣ "Pronunciation /təɡəmiː/ ... Verb тэгэмӣ: (intransitive) to sit down" IPA: Wiktionary IPA [verifier: Confirmed: the entry gives IPA /təɡəmiː/ and 'to sit down; to sit up'. The headword template writes it тэгэмӣ, and the row marks long ӣ in -мӣ verbs (ая̄вмӣ, а̄]
+    vot: ["issua", "ˈisːua"],  // English Wiktionary issua (Votic), ref. VKS issua "From Proto-Finnic *istudak. Verb: to be sitting, sit. /ˈisːuɑ̯/" https://en.wiktionary.org/wiki/issua; IPA: Wiktionary IPA /ˈisːuɑ̯/ simplified to row style
   }
 };

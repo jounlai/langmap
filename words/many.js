@@ -561,6 +561,7 @@ WORDS.many = {
     szy: "plain",
     tsu: "managaz",
     pyu: "plain",
+    chy: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1095,5 +1096,6 @@ WORDS.many = {
     szy: ["yadah", "jadah"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "yadah | 多" https://e-dictionary.ilrdf.org.tw/; IPA: y=j, regular orthography
     tsu: ["manʼi", "manʔi"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "manʼi | 多" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ
     pyu: ["sadru", "saɖu"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "sadru | 多" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma dr=ɖ (row tr=ʈ: tremekel /ʈəməkəɭ)
+    chy: ["háesto", "háesto"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "háesto p. many. Antonym tȯhkomo. Category: quantity." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule
   }
 };

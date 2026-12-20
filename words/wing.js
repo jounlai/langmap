@@ -644,6 +644,8 @@ WORDS.wing = {
     smn: "soaje",
     cro: "plain",
     tsi: "plain",
+    ie: "ala",
+    fkv: "siipi",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1258,5 +1260,7 @@ WORDS.wing = {
     smn: ["suájá", "ˈsuaja"],  // Giellatekno dict-smn-fin; NorthEuraLex Inari Sami 'wing' suáj̣á "suájá — hiha, johdinaita, siipi" https://github.com/giellalt/dict-smn-fin; IPA: Same form already in the row inside nähkisuájá ˈnæhkisuaja
     cro: ["iaxpé", "iaχpé"],  // Crow Dictionary (dictionary.crowlanguage.org) "iaxpé — wing; iaxpulé — wingbone" https://dictionary.crowlanguage.org/; IPA: Row orthography x→χ
     tsi: ["ḵʼaay", "qʼaːj"],  // UNBC Sm'algyax Dictionary (Dunn), web.unbc.ca/~smalgyax/Dict_E: ḵ'aay [ḵ'aay] 2. common noun. wing; plural g̱a̱ḵ'a̱y 'wings' "wing | gaʔay; kˀakˀay" https://ids.clld.org/; IPA: IDS phonemic form; row writes ʔ as ʼ (saʼaawx saʔaːwx), y→j [verifier: IDS gaʔay does not match the Dunn orthography the row uses. The UNBC Sm'algyax Dictionary has ḵ'aay, sense 2 'wing', with plural g̱a̱ḵ'a̱y 'wings' and dialect v]
+    ie: ["ale", "ˈale"],  // en.wiktionary Appendix:Interlingue Swadesh list; Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue w) "85 | wing | ale; Haas: "WING -- ale (-ar)"" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_w; IPA: Stress on the vowel before the last consonant, like row pane ˈpane
+    fkv: ["siipi", "ˈsiːpi"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "vinge (subst.) (subst.) siipi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=vinge; IPA: Row orthography: ii = iː
   }
 };

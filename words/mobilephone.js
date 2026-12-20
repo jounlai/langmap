@@ -530,6 +530,8 @@ WORDS.mobilephone = {
     bew: "hand",
     liv: "carry",
     guz: "unknown",
+    fkv: "hand",
+    mwl: "carry",
   },
   family2: {
     id: "hand",
@@ -1006,5 +1008,7 @@ WORDS.mobilephone = {
     bew: ["hèngpon", "hɛŋpon"],
     liv: ["mobīl", "ˈmobiːl"],
     guz: ["egetegesi", "ɛɣɛtɛɣeːsi"],
+    fkv: ["käsifuuni", "ˈkæsiˌfuːni"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "mobiltelefon (subst.) (subst.) käsifuuni, (subst.) käsifooni, (subst.) mobiili" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=mobiltelefon; IPA: Row orthography with secondary stress on the compound's second part (daattamasiini ˈdɑːtːɑmɑˌsiːni)
+    mwl: ["telemoble", "tɨlɨˈmoβlɨ"],  // pt.wiktionary telemoble (Mirandês section) "telemoble, paroxítona te·le·mo·ble, m. # telemóvel; forma alternativa telmoble" https://pt.wiktionary.org/wiki/telemoble; IPA: Paroxytone per source; unstressed e = ɨ and b between vowels/before l = β (row nuobe ˈnwoβɨ, eiquenomie ejkɨnuˈmie)
   },
 };

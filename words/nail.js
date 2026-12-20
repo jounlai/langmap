@@ -597,6 +597,8 @@ WORDS.nail = {
     pyu: "plain",
     pmt: "kuskus",
     mrq: "plain",
+    chy: "plain",
+    bla: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1163,5 +1165,7 @@ WORDS.nail = {
     pyu: ["seki", "səki"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "seki [南王卑南語] = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə)
     pmt: ["matikuku", "matikuku"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "NP.MATI-KUKU | Matikuku | Fingernail or toenail | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
     mrq: ["maikuku", "maikuku"],  // POLLEX, Marquesas, Lynch (Lch) "NP.MAQI-KUKU | Maikuku (MQN), maiʔuʔu (MQS) | Ongle, griffe, nail | (Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: the source's MQN form, regular orthography
+    chy: ["mȧhtóohevón", "mahtóːhevón"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx mȧhtóohevón \ps na \ge fingernail ; nail ; toenail \sd body"; IPA: Row rule: dotted voiceless vowel → plain vowel (as ear mȧhtovóoʼȯtse → mahtovóːʔotse), oo → oː
+    bla: ["awóʼtaanookitsis", "awóʔtaːnoːkitsis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nan | awó’taanookitsis | nail of the toe or finger"; IPA: Row rule: ʼ → ʔ, double vowel → long
   }
 };

@@ -661,6 +661,11 @@ WORDS.come = {
     mh: "plain",
     wls: "plain",
     ckv: "plain",
+    chy: "plain",
+    ie: "gwem",
+    vo: "gwem",
+    ik: "plain",
+    ale: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1296,5 +1301,10 @@ WORDS.come = {
     mh: ["itok", "jitˠɛkʷ"],  // Marshallese-English Dictionary (MED, Abo et al.) "itok₁ {yitekʷ}. Dial. W, E: wātok, atok ... come here (of humans). 'Itok im ṃōñā.' Come and eat." http://www.trussel2.com/MOD/MED2I.htm; IPA: Bender phonemes {yitekʷ} via Wiktionary mh-ipa-rows phonemic /jitˠɛkʷ/
     wls: ["haʻu", "haʔu"],  // POLLEX, East Uvea (Wallisian), set PN.SAQU.1 (source Rch) "PN.SAQU.1 | Haʔu | Come (sg.) | (Rch)" https://pollex.eva.mpg.de/; IPA: regular orthography, ʻ→ʔ as in row (faʻē /faʔeː)
     ckv: ["mawtu", "mawtu"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "mawtu | root qawtu | 來" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    chy: ["hoʼeohtsé", "hoʔeohtsé"],  // Cheyenne Dictionary (Fisher et al.), entry e6285 "-ho'eohtsé vai. arrive, come. É-ho'eōhtse. He arrived. Nȧhtsemóneévȧ-ho'eōhtse. I will come back soon." https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: stem without hyphen, ' → ʔ
+    ie: ["venir", "veˈnir"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "COME#v.#venir#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: row infinitive stress (cf. dormir /dorˈmir/, audir /auˈdir/)
+    vo: ["kömön", "køˈmøn"],  // Wood, Dictionary of Volapük (1889), archive.org dictionaryofvola00woodiala; also Hand-book of Volapük (Wikisource) "Kömön: to come; to arrive (OCR 'Kbmbn : to come ; to arrive')" https://archive.org/details/dictionaryofvola00woodiala; IPA: regular Volapük orthography, final-syllable stress (cf. fidön /fiˈdøn/)
+    ik: ["aggiqtuq", "aɣːiqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "aggiq- vi. to come. Syn: qaġaiñ-. ... come, to ~ vi. aggiq-" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row shows verbs in 3sg -tuq (sing atuqtuq); gg → ɣː as row itigguuraq /itiɣːuːʐaq/
+    ale: ["aqalix", "aqalix"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 94 "94 aqalix | haqal | come, approach" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row verb form -lix (eat inulix /inulix/); letters = IPA
   }
 };

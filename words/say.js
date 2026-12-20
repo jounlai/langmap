@@ -638,6 +638,7 @@ WORDS.say = {
     pmt: "plain",
     niu: "plain",
     ckv: "plain",
+    ie: "dicere",
   },
   family2: {
     rup: "dicere",
@@ -1254,5 +1255,6 @@ WORDS.say = {
     pmt: ["kī", "kiː"],  // POLLEX (Stimson), Tuamotu "Kii — To speak, say; voice, word (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: doubled vowel = long, macron per row
     niu: ["pehē", "peheː"],  // POLLEX (McEwen 1970; Sperlich 1997), Niue "Pehe — To say (McE); Pehee — to say (like this, direct speech) (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: Sperlich doubled vowel = long; row writes macron (fetū /fetuː)
     ckv: ["semanu", "səmanu"],  // 原住民族語言線上詞典 (噶瑪蘭語) "semanu = 說 (sanu 說)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e→ə; actor-focus form like quman/mimum
+    ie: ["dir", "dir"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SAY#v.#dir#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: regular orthography (cf. row give dar /dar/)
   }
 };

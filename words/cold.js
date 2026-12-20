@@ -585,6 +585,9 @@ WORDS.cold = {
     fud: "plain",
     mrq: "plain",
     ckv: "plain",
+    fkv: "kulma",
+    vot: "kulma",
+    chy: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1130,5 +1133,8 @@ WORDS.cold = {
     fud: ["makalili", "makalili"],  // POLLEX-Online, East Futuna reflex (Moyse-Faurie) "Makalili | Cold, chilly | (Mfr) | MAKA-LILI [MP] Cold" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography as row
     mrq: ["anu", "anu"],  // POLLEX-Online, Marquesas reflex of NP *QANU.1 (Dordillon) "Anu | Froid, coup de sang, avoir froid | (Dln) | QANU.1 [NP] Cold" https://pollex.org.nz/language/marquesas/; IPA: regular orthography as row
     ckv: ["sessen", "səssən"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "sessen | 冷 (also qenasessenan 冷（形容氣溫）)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə (tengen /təŋən)
+    fkv: ["kylmä", "ˈkylmæ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup kald "kald (adj.) 1. (adj.) kylmä Natten var kald. Yö oli kylmä." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=kald; IPA: Row orthography: y = y, ä = æ (row silmä /ˈsilmæ/)
+    vot: ["tšülmä", "ˈtʃylmæ"],  // Vadja keele sõnaraamat (Institute of the Estonian Language), s.v. tšülmä "tšülmä Kett. Len. K L P M Kõ Ja Lu Li J I … 1. külm (madal temperatuur) | vn холод, мороз … 2. adj külm | vn холодный, прохладный" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=tšülmä&F=M; IPA: Row orthography: tš = tʃ, ü = y, ä = æ (row tšäsi /ˈtʃæsi/)
+    chy: ["tonohtá", "tonohtá"],  // Cheyenne Dictionary (Chief Dull Knife College) "-tonohtá vii. cold. of an object. É-tonōhta. It is cold." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: vii stem like row good pėhévaʼe; orthography phonemic
   }
 };

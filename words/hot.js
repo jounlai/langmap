@@ -512,6 +512,11 @@ WORDS.hot = {
     ckv: "plain",
     tsu: "plain",
     pyu: "plain",
+    chy: "plain",
+    sma: "plain",
+    smn: "kuuma",
+    ik: "plain",
+    pms: "calidus",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -991,5 +996,10 @@ WORDS.hot = {
     ckv: ["mammaq", "mammaq"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "mammaq | 熱" https://e-dictionary.ilrdf.org.tw/; IPA: regular Kavalan orthography as row
     tsu: ["muʼei", "muʔei"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "muʼei | 熱" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ
     pyu: ["bias", "bias"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "bias | 熱" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    chy: ["háohoʼtá", "háohoʔtá"],  // Cheyenne Dictionary (Fisher et al.), entry e3199 "-háoho'tá vii. hot. for example, of the weather or a cooking pan. É-háohō'ta. It is hot." https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: stem without hyphen, ' → ʔ, acute kept
+    sma: ["baahke", "ˈpɑːhkɛ"],  // Giellatekno Norwegian–South Sámi dictionary (gtnobsma) via Sátni.org "het (A) → baahke" https://satni.org/; IPA: row rule: b → p, aa → ɑː, final e → ɛ (cf. gaahtoe /ˈkɑːhtuʌ/, aahka /ˈɑːhka/)
+    smn: ["kume / paahâs", "ˈkume / ˈpaːhɐs"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "kuuma (A) → kume, paahâs" https://satni.org/; IPA: row rule: aa → aː, â → ɐ (cf. koolmâs /ˈkoːlmɐs/)
+    ik: ["uunaqtuq", "uːnaqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "uunaq- vi. to be hot. ... hot, to be ~ vi. uunaq-." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: 3sg -tuq of a q-stem as row atuqtuq; uu → uː
+    pms: ["càud", "kawt"],  // Sant'Albino, Gran dizionario piemontese-italiano (1859), 'Caod. add. Caldo'; modern spelling càud as used on pms.wikipedia (e.g. 'Turin': 'mèis pì càud') "Caod. add. Caldo, che ha calore ; contr. di freddo." https://archive.org/details/grandizionariopi00sant; IPA: modern spelling càud of Sant'Albino's caod; row final devoicing (frèid /frɛjt/, verd /vɛrt/) [verifier: OCR line confirmed: 'Caod. add. Caldo, che ha calore; contr. di freddo.' The modern spelling càud appears in current pms.wikipedia text, so the source note now ]
   }
 };

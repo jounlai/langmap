@@ -577,6 +577,9 @@ WORDS.dig = {
     pmt: "kalih",
     mrq: "kalih",
     mnc: "plain",
+    fkv: "kajwa",
+    vot: "kajwa",
+    chy: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1122,5 +1125,8 @@ WORDS.dig = {
     pmt: ["keri", "keri"],  // POLLEX-Online, Tuamotu (Stn) "KELI [OC] Dig v | Keri | Dig v (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography; r = /r/ as in row's taringa /tariŋa/
     mrq: ["keʻi", "keʔi"],  // POLLEX-Online, Marquesan (Dln) "KELI [OC] Dig v | Ke(ʔ)i | Dig. Piocher, bêcher, creuser, travailler la terre (Dln)" https://pollex.eva.mpg.de/language/marquesas/; IPA: POLLEX restores the glottal stop Dordillon left unwritten (*l > ʔ, as in kiʔi < *kili); ʔ written ʻ
     mnc: ["ᡶᡝᡨᡝᠮᠪᡳ", "fətəmbi"],  // en.wiktionary Manchu entry ᡶᡝᡨᡝ᠋ᠮᠪᡳ (fetembi), via kaikki.org; en.wiktionary 'dig' translation table "ᡶᡝᡨᡝ᠋ᠮᠪᡳ (fetembi) verb: to dig; dig translations '* Manchu: ᡶᡝᡨᡝᠮᠪᡳ'" https://kaikki.org/dictionary/Manchu/; IPA: Manchu transliteration fetembi read by row's rules (e=/ə/, as in butʃəmbi)
+    fkv: ["kaivaat", "ˈkɑiʋɑːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup grave "grave (verb) 1. (verb) kaivaat 2. (verb) kuokkiit" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=grave; IPA: Row orthography: v = ʋ, aa = ɑː (row vesi /ˈʋesi/)
+    vot: ["kaivoa", "ˈkaivoa"],  // Vadja keele sõnaraamat (EKI), s.v. kaivoa "kaivoa Li Ra J (R-Len. Lu) … 1. kaevata | vn копать, выкопать, рыть, вырыть Li miä kaivon ümperi puuta" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=kaevama&F=V&C06=et; IPA: Row orthography, initial stress
+    chy: ["ménȯhené", "ménohené"],  // Cheyenne Dictionary (Chief Dull Knife College) "-ménȯhené vai. dig. … for example, to dig with a shovel … É-ménȯhéne. He dug." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ȯ written o in IPA (row moʼȯhtávo /moʔohtávo/)
   }
 };

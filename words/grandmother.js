@@ -871,6 +871,7 @@ WORDS.grandmother = {
     co: "one",
     mh: "one",
     mrq: "one",
+    fkv: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1686,5 +1687,6 @@ WORDS.grandmother = {
     co: ["minnanna", "minˈnanna"],  // INFCOR (ADECEC), entry minnanna "minnanna minanna — grand-mère; Mamma di u babbu, o di a mamma" https://adecec.net/infcor/; IPA: INFCOR pronunciation minna.nna; vowels i/a only
     mh: ["obajan̄", "wɛpˠæɰtʲæŋ"],  // Marshallese-English Online Dictionary (MOD) "obajañ {webahjag}. From Japn. obāchan (おばあちゃん). grandmother; old woman." https://ling.lll.hawaii.edu/dicts/MOD/MED2O.htm; IPA: MED phonemic {webahjag}; g→ŋ as in row lan̄ {lag}→lʲæŋ. Loan from Japanese per the source
     mrq: ["tupuna", "tupuna"],  // POLLEX-Online, Marquesan (Dln) "TUPUNA [OC] Grandparent, ancestor | Tupuna | Aïeul, aïeule, ancêtres, grand-père, grand-mère (Dln)" https://pollex.eva.mpg.de/language/marquesas/; IPA: regular orthography; note: the word covers grandfather and grandmother
+    fkv: ["isoäiti / muori", "ˈisoˌæiti / ˈmuori"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup bestemor "bestemor (subst.) 1. (subst.) isoäiti 2. (subst.) muori 3. (subst.) pästämuori 4. (subst.) ämmi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=bestemor; IPA: Row orthography; compound secondary stress like row päivälintu /ˈpæiʋæˌlintu/
   },
 };

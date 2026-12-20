@@ -667,6 +667,11 @@ WORDS.see = {
     mrq: "kita",
     niu: "kita",
     smn: "oajne",
+    ie: "weyd",
+    fkv: "nake",
+    gcr: "weyd",
+    chy: "plain",
+    vot: "nake",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1313,5 +1318,10 @@ WORDS.see = {
     mrq: ["kite", "kite"],  // POLLEX (Le Cléac'h 1997), Marquesas, AN.KITE.A "Kite (MQN), ʔite (MQS) — See. Voir, connaître, savoir, apercevoir" https://pollex.eva.mpg.de/language/marquesas/; IPA: orthography = phonemic; MQN (Nuku Hiva) form matches row location
     niu: ["kitia", "kitia"],  // POLLEX (Sperlich 1997), Niue "Kiti/a — To see, to look, to perceive (sensory information) (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: orthography = phonemic
     smn: ["uáiniđ", "ˈuainið"],  // English Wiktionary, uáiniđ (Inari Sami), citing Álgu 26823 "uáiniđ — Verb: to see; to realize. From Proto-Samic *oajnētēk" https://en.wiktionary.org/wiki/uáiniđ; IPA: row rules: uá → ua, đ → ð, initial stress (uáđđiđ /ˈuaðːið); single n = /n/
+    ie: ["vider", "viˈder"],  // en.wiktionary Appendix:Interlingue Swadesh list "102 | to see | vider" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Infinitive stressed before the final consonant, like row audir auˈdir
+    fkv: ["nähđä", "ˈnæhðæ"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "se (verb) 1. (verb) nähđä Hun ser den allerede. Hän näkkee sen jo." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=se; IPA: Row orthography: đ = ð, ä = æ (syöđä ˈsyøðæ)
+    gcr: ["wè", "wɛ"],  // en.wiktionary wè (Guianese Creole) "wè — Etymology 1: From French voir. Verb: to see" https://en.wiktionary.org/wiki/wè; IPA: Row spelling: è = ɛ (nwè /nwɛ)
+    chy: ["vóosané", "vóːsané"],  // Cheyenne Dictionary (Chief Dull Knife College) "-vóosané vai. see. É-vóósáne. He sees. vta: -vóom; vti: -vóóhtá" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: a long-vowel sequence becomes ː (páaʼe páːʔe)
+    vot: ["nähä", "ˈnæhæ"],  // en.wiktionary nähä (Votic), citing VKS s.v. nähä "nähä — From Proto-Finnic *näktäk. Verb: (transitive) to see. Miä näin sinu. 'I saw you.'" https://en.wiktionary.org/wiki/nähä; IPA: Row orthography: ä = æ (emä ˈemæ)
   }
 };

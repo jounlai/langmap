@@ -687,6 +687,7 @@ WORDS.grass = {
     pyu: "plain",
     pmt: "plain",
     niu: "plain",
+    chy: "plain",
   },
   family2: {
     pt: "plain",
@@ -1344,5 +1345,6 @@ WORDS.grass = {
     pyu: ["tralun", "ʈaɭun"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "tralun [南王卑南語] = 草" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (tr=ʈ, l=ɭ)
     pmt: ["taru", "taru"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "MP.TALU.1 | Taru | Weeds, herbage, grass | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
     niu: ["mōtie", "moːtie"],  // POLLEX, Niue, Sperlich (Sph) "PN.MUTIE | Mootie | Grass (generic term) | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: doubled vowel = long vowel, macron as in the row
+    chy: ["hoxoʼȯhtsévóʼėstse", "hoxoʔohtsévóʔestse"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx hoxo'ȯhtsévó'ėstse \ps ni \ge grass \cf mo'ē'ėstse \sd plants"; IPA: Row rule; same stem as the row's green hoxoʼȯhtsévo → hoxoʔohtsévo
   }
 };

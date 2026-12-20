@@ -588,6 +588,10 @@ WORDS.rope = {
     smn: "plain",
     ckv: "plain",
     cro: "plain",
+    chy: "plain",
+    sms: "plain",
+    vo: "plain",
+    pms: "chorda",
   },
   family2: {
     tl: "calis",
@@ -1148,5 +1152,9 @@ WORDS.rope = {
     smn: ["kievđâ", "ˈkievðɐ"],  // Giellatekno dict-smn-fin, N_smnfin.xml "kievđâ — köysi, nuora, liekanaru" https://github.com/giellalt/dict-smn-fin; IPA: Row orthography: ie→ie (kietâ ˈkietɐ), đ→ð, â→ɐ
     ckv: ["Rais", "ʁais"],  // en.wiktionary Rais (Kavalan) "Rais Noun: # rope; string" https://en.wiktionary.org/wiki/Rais; IPA: Row orthography R→ʁ (Ramaz ʁaˈmaz, Rinang ʁinaŋ)
     cro: ["bishiáxpe", "biʃiáχpe"],  // Crow Dictionary (dictionary.crowlanguage.org) "rope: bishiáxpe; bishiáxpe iilakaaeé 'lead rope'" https://dictionary.crowlanguage.org/; IPA: Row orthography sh→ʃ, x→χ
+    chy: ["heévaho", "heévaho"],  // Cheyenne Dictionary (Fisher et al.), entry heévaho (page 03, after e3554) "heévaho na. Gram: pl rope, lariat. made of fibers, for example, from hemp; such as soft rope." https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: plain letters as IPA, acute kept
+    sms: ["nueʹrr", "ˈnuɛrːʲɘ"],  // Giellatekno Norwegian–Skolt Sámi (gtnobsms) and Finnish–Skolt Sámi (gtfinsms) dictionaries via Sátni.org "tau (N) → nueʹrr; nuora (N) → vääđđ, nueʹrr" https://satni.org/; IPA: row rule: ueʹCC → uɛCːʲɘ (cf. kueʹll /ˈkuɛlːʲɘ/)
+    vo: ["jain", "ʃaˈin"],  // Wood, Dictionary of Volapük (1889), English–Volapük part "Rope: jaiin; glefad; jain; lejain. ... Rope-making: jainen." https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük j = /ʃ/ (row jamod /ʃaˈmod/); separate vowels with final stress (row rein /reˈin/)
+    pms: ["còrda", "ˈkɔrda"],  // Sant'Albino, Gran dizionario piemontese-italiano (1859) "Còrda. Corda, fune. Fila di lino, di seta e per lo più di ca[napa]" https://archive.org/details/grandizionariopi00sant; IPA: row rule: ò → ɔ (cf. pòrpo /ˈpɔrpu/)
   }
 };

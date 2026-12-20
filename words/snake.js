@@ -1122,6 +1122,7 @@ WORDS.snake = {
     zh_km: "she",
     frp: "crawl",
     dje: "plain",
+    bla: "plain",
   },
   routes: {
     crawl: {"color":"#059669","emoji":"🐾","en":"a \"crawler\" (serpent, सर्प, yılan, snake)","ja":"「這うもの」 (serpent, सर्प, yılan, snake)","ko":"'기는 것' (serpent, सर्प, yılan, snake)","zh":"“爬行者” (serpent, सर्प, yılan, snake)","yue":"「爬嘅嘢」 (serpent, सर्प, yılan, snake)","vi":"\"kẻ bò\" (serpent, सर्प, yılan, snake)","th":"\"ตัวที่เลื้อย\" (serpent, सर्प, yılan, snake)","id":"\"si perayap\" (serpent, सर्प, yılan, snake)","hi":"\"रेंगने वाला\" (serpent, सर्प, yılan, snake)","de":"„der Kriechende“ (serpent, सर्प, yılan, snake)","fr":"« celui qui rampe » (serpent, सर्प, yılan, snake)","it":"«quello che striscia» (serpent, सर्प, yılan, snake)","es":"«el que se arrastra» (serpent, सर्प, yılan, snake)","pt":"«o que rasteja» (serpent, सर्प, yılan, snake)","ru":"«ползущий» (serpent, सर्प, yılan, snake)","uk":"«повзучий» (serpent, सर्प, yılan, snake)","ar":"«الزاحف» (serpent, सर्प, yılan, snake)","he":"\"הזוחל\" (serpent, सर्प, yılan, snake)","sw":"\"mtambaaji\" (serpent, सर्प, yılan, snake)"},
@@ -2203,5 +2204,6 @@ WORDS.snake = {
     zh_km: ["蛇 / 长虫", "ʂə˧˩ / tʂʰᴀ̃˧˩ tʂʰoŋ˧˩"],  // en.wiktionary Module:dialect synonyms/zh/蛇/snake (Kunming row) + en.wiktionary 蛇 'Dialectal data' table (Phonetic Database of Modern Chinese Dialects) + lexibank beidasinitic (北京大学《汉语方言词汇》) Kunming 123_snake "dial-syn: ["Kunming"] = { "蛇", "長蟲" }; Dialectal data: Kunming /ʂə³¹/; beidasinitic: Kunming-123_snake-1 tʂʰã³¹tʂʰoŋ³¹ 長 蟲" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蛇/snake; IPA: Dictionary IPA for Kunming: 蛇 ʂə³¹ (Wiktionary dialectal data), 長蟲 tʂʰã³¹ tʂʰoŋ³¹ (beidasinitic). Written in the row's tone letters (31 = ˧˩, as in 黑 xə˧˩ and 熊 ɕioŋ˧˩); nasal ã written ᴀ̃ as in the row's 蓝 lᴀ̃˧˩
     frp: ["charpèn", "ʃarˈpɛ̃"],  // fr.wiktionary 'charpèn' (Francoprovençal, valaisan de Chermignon), Eole et patois glossaire 2012 "charpèn {{pron|ʃaɾ.ˈpɛ̃}} — Serpent. Du latin." https://fr.wiktionary.org/wiki/charpèn; IPA: IPA stated in the entry; written without stress and with r, as the row does (mâre /mar, mêson /meːzɔ̃) [verifier: Confirmed: {{pron|ʃaɾ.ˈpɛ̃}} = Serpent (Valais, Chermignon form). The fix keeps the stated stress, as the row does on polysyllables (ɛˈtela, ˈplodʒe); ɾ is writ]
     dje: ["gondi", "ɡondi"],  // French Wiktionary, Zarma 'gondi' "gondi — Serpent." https://fr.wiktionary.org/wiki/gondi; IPA: row orthography rule (g = ɡ as gunde /ɡunde)
+    bla: ["pitsííksiinaa", "pitsíːksiːnaː"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nan | pitsííksiinaa | snake (also piksííksiinaa, isttsííksiina 'snake')"; IPA: Row rule: double vowel → long
   },
 };

@@ -668,6 +668,9 @@ WORDS.laugh = {
     mrq: "kata",
     ckv: "cawa",
     szy: "cawa",
+    fkv: "nakra",
+    vot: "nakra",
+    chy: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1299,5 +1302,8 @@ WORDS.laugh = {
     mrq: ["kata", "kata"],  // POLLEX-Online, Marquesas reflex of PN *KATA.1 (Le Cléac'h), North Marquesan form "ʔAta (MQS), Kata (MQN) | Rire; ris; plaisanterie | (Lch) | KATA.1 [PN] Laugh" https://pollex.org.nz/language/marquesas/; IPA: regular orthography as row
     ckv: ["metawa", "mətawa"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "metawa | root tawa | 笑" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə
     szy: ["matawa", "matawa"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "matawa | root tawa- | 笑" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    fkv: ["nauraat", "ˈnɑurɑːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup le "le (verb) (verb) nauraat" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=le; IPA: Row orthography: a = ɑ, aa = ɑː
+    vot: ["nagraa", "ˈnaɡraː"],  // Vadja keele sõnaraamat (EKI), s.v. nagraa "nagraa Kett. K L P M Kõ S Lu Li Ra J Ku … 1. naerda | vn смеяться Lu ühs suu nagrõʙ, ühs suu idgõʙ" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=naerda&F=V&C06=et; IPA: Infinitive headword like row lentää /ˈlentæː/; aa = aː
+    chy: ["hohatse", "hohatse"],  // Cheyenne Dictionary (Chief Dull Knife College) "-hohatse vai. laugh. É-hohatse. He is laughing. Etym: cf *e·lyiwa (P)." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention, phonemic orthography
   }
 };

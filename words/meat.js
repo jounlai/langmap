@@ -744,6 +744,8 @@ WORDS.meat = {
     fud: "plain",
     tsi: "plain",
     tue: "plain",
+    chy: "plain",
+    bla: "plain",
   },
   family2: {
     tl: "caro",
@@ -1468,5 +1470,7 @@ WORDS.meat = {
     fud: ["kanofi", "kanofi"],  // POLLEX-Online East Futuna (Biggs; Moyse-Faurie) "Kanofi | Flesh (not vegetable, except coconut). Chair (Mfr). | (Bgs)" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
     tsi: ["sami", "sami"],  // IDS (Key) Tsimshian, 5-610 meat and 4-130 flesh "meat | sami ; flesh | sami" https://ids.clld.org/; IPA: IDS phonemic form
     tue: ["diiro", "diːˈɾo"],  // IDS (Barnes) Tuyuca, 5-610 meat and 4-130 flesh "meat | dii-'ro" https://ids.clld.org/; IPA: IDS stress mark; row writes r as ɾ and ii as iː (dii diː)
+    chy: ["hoʼévohkȯhtse", "hoʔévohkohtse"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx ho'évohkȯhtse \ps ni \ge meat; Nėstsevé'vé'še-e'ȯsēna ho'évohkȯhtse mótšėškéva. 'Don't turn meat over with a knife.'"; IPA: Row orthography rule (ʼ→ʔ, ȯ→o)
+    bla: ["iʼksisako", "iʔksisako"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | i’ksisako | meat"; IPA: Row rule: ʼ → ʔ
   }
 };

@@ -485,6 +485,9 @@ WORDS.spit = {
     smn: "plain",
     cro: "plain",
     tsi: "plain",
+    fkv: "plain",
+    vot: "plain",
+    chy: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -930,5 +933,8 @@ WORDS.spit = {
     smn: ["čulgâđ", "ˈtʃulɡɐð"],  // Giellatekno dict-smn-fin, V_smnfin.xml "čulgâđ — sylkeä" https://github.com/giellalt/dict-smn-fin; IPA: Row orthography rules: č→tʃ, â→ɐ, đ→ð, as čappâd ˈtʃapːɐd, kuullâđ ˈkuːlːɐð
     cro: ["shuá", "ʃuá"],  // Crow Dictionary (dictionary.crowlanguage.org) "spit: shuá, áasshua; shuá — to spit; áasshua — to spit on something or someone" https://dictionary.crowlanguage.org/; IPA: Row orthography sh→ʃ, accent kept
     tsi: ["pʼuksk", "pʼuksk"],  // UNBC Sm'algyax Dictionary (Dunn): p'uksk [p'uksk] 1. intransitive verb. spit "spit | puksk, ; yaaxł" https://ids.clld.org/; IPA: IDS phonemic form [verifier: IDS gives puksk. The UNBC Sm'algyax Dictionary headword is p'uksk [p'uksk] 'intransitive verb. spit', with a glottalized p'. poksk is listed as its dialect vari]
+    fkv: ["sylkkeet", "ˈsylkːeːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup spytte "spytte (verb) 1. (verb) sylkkeet 2. (verb) sylkäistä" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=spytte; IPA: Row orthography: geminate kk = kː, ee = eː, infinitive like row lenttäät /ˈlentːæːt/
+    vot: ["sülletä", "ˈsylːetæ"],  // Vadja keele sõnaraamat (EKI), s.v. sülletä "sülletä K M (P) süllätä Ra … sülitada, süljata | vn плевать, плюнуть M sültšee räkä vällää" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=sülletä&F=M; IPA: Row orthography: ü = y, ll = lː, ä = æ
+    chy: ["oeseʼhaná", "oeseʔhaná"],  // Cheyenne Dictionary (Chief Dull Knife College), cheyennelanguage.org "-oese'haná vai. spit. É-oese'hāna. He spit. Etym: cf *seʔsekwiwa" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: stem without person prefix (row mésehe), ʼ = ʔ, acute = high tone
   }
 };

@@ -716,6 +716,9 @@ WORDS.cloud = {
     olo: "pilwe",
     fud: "qao",
     smn: "pilwe",
+    fkv: "pilwe",
+    gcr: "nubes",
+    fra_jer: "nubes",
   },
   family2: {
     ar: "ghaym",
@@ -1414,5 +1417,8 @@ WORDS.cloud = {
     olo: ["pilvi", "ˈpilvi"],  // VepKar Open corpus of Vepsian and Karelian languages, Livvi lemma 11815 "pilvi language: Livvi part of speech: Noun ... Russian: облако, туча" https://dictorpus.krc.karelia.ru/en/dict/lemma/11815; IPA: row orthography, initial stress
     fud: ["ʻao", "ʔao"],  // POLLEX-Online, East Futuna (Mfr) "QAO.1 [OC] Cloud | ʔAo | Cloud (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography; ʔ written ʻ
     smn: ["polvâ", "ˈpolvɐ"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "pilvi → polvâ (smn, N)" https://satni.org/; IPA: row rules: â=/ɐ/, initial stress (cf. kulmâ /ˈkulmɐ/)
+    fkv: ["pilvi", "ˈpilʋi"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno), Kven→Norwegian direction "pilvi (subst.) (subst.) sky" https://sanat.gtdict-02.uit.no/fkv/nob/?lookup=pilvi; IPA: Row orthography: v = ʋ
+    gcr: ["niyaj", "nijaʒ"],  // en.wiktionary niyaj (Guianese Creole), citing Barthelemi 1995 p.146 "niyaj — From French nuage. Noun: cloud" https://en.wiktionary.org/wiki/niyaj; IPA: Phonemic spelling, y = j, j = ʒ
+    fra_jer: ["nouage", "nwaʒ"],  // en.wiktionary nouage (Norman, labelled Jersey); cloud translations "nouage — (Jersey) cloud; cloud translations: Norman: nouage m (Jersey), nuage f (Guernsey)" https://en.wiktionary.org/wiki/nouage; IPA: Row orthographic reading: ou+a = wa (ouaîsé wɛˈze), -age = aʒ (fronmage frɔ̃ˈmaʒ)
   }
 };

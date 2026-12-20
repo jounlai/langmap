@@ -740,6 +740,12 @@ WORDS.big = {
     ckv: "plain",
     szy: "plain",
     tsu: "plain",
+    fkv: "plain",
+    chy: "plain",
+    ie: "grandis",
+  },
+  family2: {
+    fkv: "suuri",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1454,5 +1460,8 @@ WORDS.big = {
     ckv: ["Raya", "ʁaja"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "Raya | 大" https://e-dictionary.ilrdf.org.tw/; IPA: row rules R=ʁ, y=j
     szy: ["tabaki", "tabaki"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "tabaki | 大" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
     tsu: ["meoisi", "meoisi"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "meoisi | 大" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    fkv: ["iso / suuri", "ˈiso / ˈsuːri"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup stor "stor (adj.) 1. (adj.) iso 2. (adj.) suuri" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=stor; IPA: Row orthography: uu = uː
+    chy: ["maʼhaoʼó", "maʔhaoʔó"],  // Cheyenne Dictionary (Chief Dull Knife College) "-ma'hao'ó vii. big, large. bigger than -tȧhpe'ó but smaller than -háahpe'ó. É-ma'haō'o. It is big." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ʼ = ʔ, vii stem
+    ie: ["grand", "ɡrand"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'li max grand cité de Hesse' "big | grand" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Monosyllable, regular orthography
   }
 };

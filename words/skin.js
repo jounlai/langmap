@@ -645,6 +645,8 @@ WORDS.skin = {
     fud: "kulit",
     ckv: "plain",
     szy: "plain",
+    chy: "plain",
+    vot: "plain",
   },
   family2: {
     tr: "teri",
@@ -1258,5 +1260,7 @@ WORDS.skin = {
     fud: ["kili", "kili"],  // POLLEX-Online, East Futuna reflex (Moyse-Faurie) "Kili | Skin | (Mfr) | KILI.1 [AN] Skin (n) (of animal, fruit); bark (of tree)" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography as row
     ckv: ["lubung", "lubuŋ"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "lubung | 皮膚" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng=ŋ
     szy: ["banges", "baŋəs"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "banges | 皮膚" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ, e=ə
+    chy: ["vóhtáne", "vóhtáne"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "vóhtáne ni. skin, flesh. Plural vóhtánėstse. na-vóhtáne my skin. Etym: cf *natehkwe·pyi (P)" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule
+    vot: ["nahkõ", "ˈnahkɑ"],  // English Wiktionary nahkõ (Votic), ref. VKS nahka "From Proto-Finnic *nahka. Noun: 1. skin 2. leather. /ˈnɑhkɑ/" https://en.wiktionary.org/wiki/nahkõ; IPA: Wiktionary IPA in row style (row writes a, final õ → ɑ, cf. sulkõ /ˈsulkɑ/)
   }
 };

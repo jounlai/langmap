@@ -705,6 +705,7 @@ WORDS.soap = {
     co: "sapo",
     pwn: "plain",
     mrj: "sabun",
+    bla: "plain",
   },
   family2: {
     zh_jn: "other",
@@ -1419,5 +1420,6 @@ WORDS.soap = {
     co: ["sapone", "saˈpone"],  // INFCOR (ADECEC) s.v. sapone "sapone savone savonu saponu | savon | n.m. | sapo.ne" https://infcor.adecec.net/; IPA: INFCOR pronunciation sapo.ne
     pwn: ["zaqu", "zaqu"],  // 原住民族語言線上詞典, 北排灣語 "zaqu = 肥皂" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row (z→z, q→q)
     mrj: ["шавынь", "ʃavəɲ"],  // Russian Wiktionary (kaikki.org ru dump), Горномарийский "шавынь noun [ʃaβɤ̘ɲ]: мыло" IPA: source IPA [ʃaβɤ̘ɲ] normalised to row style as вӹд vɯð, ы→ə as мыны ˈmənə)
+    bla: ["issísskioohsaʼtsis", "isːísːkioːxsaʔtsis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | issísskioohsa’tsis | bar soap"; IPA: Row rule: ss → sː, oo → oː, h → x, ʼ → ʔ
   },
 };

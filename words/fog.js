@@ -580,6 +580,11 @@ WORDS.fog = {
     pmt: "plain",
     mrq: "kabut",
     niu: "plain",
+    ie: "nebhos",
+    fkv: "plain",
+    vo: "fog",
+    chy: "plain",
+    fra_jer: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1125,5 +1130,10 @@ WORDS.fog = {
     pmt: ["pūrehu", "puːrehu"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "CC.PUU-LEFU | Puurehu | Mist, haze, spray | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: doubled vowel = long vowel, macron as in the row
     mrq: ["kohu", "kohu"],  // POLLEX, Marquesas, Dordillon 1931 (Dln) with Lynch "OC.KOFU.2 | Kohu. Tu/kohu (NKH)... | Cloud, fog. Brouillard (Lch). | (Dln)" https://pollex.eva.mpg.de/language/marquesas/; IPA: regular orthography; the same word as the row's cloud cell, and the source gives the fog sense directly (cloud/fog homonym)
     niu: ["pulefu", "pulefu"],  // POLLEX, Niue, Sperlich (Sph) / McEwen (McE) "CC.PUU-LEFU | Polefu. Pulefu (Sph). | Mist, fog; indistinct, misty; to see with difficulty. To blur (Sph). | (McE)" https://pollex.eva.mpg.de/language/niue/; IPA: Sperlich's spelling, regular orthography
+    ie: ["nebul", "ˈnebul"],  // en.wiktionary Appendix:Interlingue Swadesh list; Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue f) "162 | fog | nebul; Haas: "FOG -- (spess) nebul (-osi, -ositá)"" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_f; IPA: Suffix -ul does not take the stress, as in row ocul ˈokul
+    fkv: ["konto", "ˈkonto"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "tåke (subst.) konto, skonto, sumu, talma. Tåken gikk i bakken. Konto meni maahan." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=tåke; IPA: Row orthography, first-listed equivalent (as in row flyyi)
+    vo: ["fog", "foɡ"],  // vo.wiktionary entry fog (Wörterbuch der Weltsprache gloss); en.wiktionary fog translations "vöd=fog | pron=foɡ | WW=Nebel.; en.wikt fog: Volapük: fog" https://vo.wiktionary.org/wiki/fog; IPA: Dictionary pronunciation field
+    chy: ["maʼēno", "maʔeno"],  // Cheyenne Dictionary (Chief Dull Knife College) "ma'ēno énėhpoése vai. It is foggy. ... Some people just say ma'ēno for fog." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ʼ = ʔ, ē written e (hoʼēsta hoʔesta)
+    fra_jer: ["bliâse", "bʎɑːz"],  // en.wiktionary bliâse (Norman, labelled Jersey); fog translations "bliâse — (Jersey, weather) fog; fog translations: Norman: bliâse f (Jersey), breune f (Guernsey)" https://en.wiktionary.org/wiki/bliâse; IPA: Row orthographic reading: bli = bʎ (bliu bʎø), circumflex vowel long (caûque koːk), final -se = z
   }
 };

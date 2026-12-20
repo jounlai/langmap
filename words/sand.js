@@ -684,6 +684,9 @@ WORDS.sand = {
     oj: "plain",
     pmt: "qenay",
     fud: "qenay",
+    chy: "plain",
+    ie: "sabulum",
+    ale: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1341,5 +1344,8 @@ WORDS.sand = {
     oj: ["mitaawang", "mitaːwaŋ"],  // Ojibwe People's Dictionary, English search 'sand' "mitaawang ni 'sand' (bingwi ni 'ashes; sand')" https://ojibwe.lib.umn.edu/search?q=sand&type=english; IPA: Double-vowel orthography as row (nimaamaa /nimaːmaː/, ng = ŋ)
     pmt: ["one", "one"],  // POLLEX (Stimson), Tuamotu "One — Sand (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
     fud: ["ʻone", "ʔone"],  // POLLEX (Biggs), East Futuna "ʔOne — Sand (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: ʔ → ʻ per row
+    chy: ["heséóvóʼe", "heséóvóʔe"],  // Cheyenne Dictionary (Fisher et al.), entry e4660 "heséóvó'e ni. sand." https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: ' → ʔ, acute pitch marks kept
+    ie: ["sable", "ˈsable"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SAND#n.#sable, sand (-i, -osi, -banca, -riff)#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: stress before last consonant group (cf. nube /ˈnube/); initial s stays /s/
+    ale: ["chugux̂", "tʃuɣuχ"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 15 "15 chuɡux̂ — sand" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row rule: ch → tʃ, g → ɣ, x̂ → χ (cf. qiigax̂ /qiːɣaχ/)
   }
 };

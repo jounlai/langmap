@@ -720,6 +720,9 @@ WORDS.year = {
     pmt: "taqun",
     ckv: "plain",
     sms: "ika",
+    chy: "plain",
+    ie: "annus",
+    ik: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1418,5 +1421,8 @@ WORDS.year = {
     pmt: ["tau", "tau"],  // POLLEX (Stimson), Tuamotu, OC.TAQU.1 "Tau — Season, year (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
     ckv: ["tasaw", "tasaw"],  // 原住民族語言線上詞典 (噶瑪蘭語) "tasaw = 年; tasaw = 年齡、年" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic
     sms: ["eeʹǩǩ", "ˈeːccçʲɘ"],  // English Wiktionary, eeʹǩǩ (Skolt Sami), citing Álgu 34330 "eeʹǩǩ — Noun: year; From Proto-Samic *jëkē" https://en.wiktionary.org/wiki/eeʹǩǩ; IPA: row rules: ee → eː (eeunaž /ˈeːunɒʒ), ʹǩǩ → ccçʲɘ (teʹǩǩ /ˈtɛccçʲɘ)
+    chy: ["áaʼe", "áːʔe"],  // Fisher, Leman, Pine & Sanchez, Cheyenne Dictionary (Chief Dull Knife College), online ed., entry e24 "áa'e ni. year. Variant: āā'e ; Plural aenȯtse" https://www.cheyennelanguage.org/dictionary/lexicon/01.htm; IPA: row orthography rule: ' → ʔ, doubled vowel → ː, acute kept (cf. ash páaʼe /páːʔe/)
+    ie: ["annu", "ˈanu"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "YEAR#n.#annu (-al, -arium)#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: row rule: double consonant simplified, stress before last consonant (cf. manu /ˈmanu/, osse /ˈose/)
+    ik: ["ukiuq", "ukiuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "ukiuq n. winter; year. ... year n. ukiuq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography, letters = IPA (cf. row imiq /imiq/)
   }
 };

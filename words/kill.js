@@ -652,6 +652,8 @@ WORDS.kill = {
     niu: "plain",
     tkl: "plain",
     smn: "plain",
+    chy: "plain",
+    hai: "plain",
   },
   family2: {
     enm: "kill",
@@ -1283,5 +1285,7 @@ WORDS.kill = {
     niu: ["tāmate", "taːmate"],  // POLLEX, Niue, Sperlich 1997 (Sph) "PN.TAA-MATE-A | Taamate | To kill, murder, eliminate; delete, erase, put out | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: doubled vowel = long vowel, macron as in the row (lā, fetū)
     tkl: ["tāmate", "taːmate"],  // POLLEX, Tokelau, Simona 1986 (Sma) "PN.TAA-MATE-A | Taamate | Kill, slaughter; cross out, erase; eradicate... | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: doubled vowel = long vowel, macron as in the row (māhina)
     smn: ["koddeđ", "ˈkodːeð"],  // Sátni.org / Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn); confirmed by Northern Sámi–Inari Sámi (gtsmesmn) "tappaa → koddeđ (smn); goddit → koddeđ (smn)" https://satni.org/; IPA: Inari orthography read as the row does (dd = dː, đ = ð, initial stress; cf. čokkáđ /ˈtʃokːæð)
+    chy: ["naʼh", "naʔh"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx na'h \ps vta \ge kill ; make s.o. sick from eating too much \de kill s.o."; IPA: Row orthography rule (ʼ→ʔ); dictionary stem form as the row's eat mésehe / drink mane
+    hai: ["tiya", "tʰija"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng V_hdneng.xml): tiya v 'for S to kill, murder, catch O (sg)' "<l pos="V">tlaad</l> <lc>v</lc> for S to kill, murder X [either in battle or elsewhere]"; IPA: Row rule: tl → tɬ (earth tlag → tɬaɡ), unaccented aa → aː [verifier: In Lachler, tlaad means 'to help' in most senses; 'kill, murder' is only its 3rd homonym. The basic kill verb is tiya: 'for S to kill, murder, catch O (sg)'. IP]
   }
 };

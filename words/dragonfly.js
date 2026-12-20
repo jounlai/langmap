@@ -579,6 +579,7 @@ WORDS.dragonfly = {
     nog: "igne",
     mrj: "plain",
     smn: "plain",
+    ie: "libellula",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1113,5 +1114,6 @@ WORDS.dragonfly = {
     nog: ["ийнелик", "ijneˈlik"],  // fr.wiktionary (kaikki fr dump), Nogai ийнелик "ийнелик (nogaï, nom commun) — Libellule." IPA: regular orthography (ий = ij), final stress as in row (кишкей → kiʃˈkej)
     mrj: ["коговуйванды", "koɡovujvandə"],  // ru.wiktionary (kaikki ru dump), Hill Mari коговуйванды "коговуйванды [kogoβujβandɤ̘] (горномарийский, существительное) — стрекоза" IPA: source transcription [kogoβujβandɤ̘], adapted to row style (в = v as in вӹд → vɯð; final ы = ə as in кужы → kuʒə)
     smn: ["kyeškirčuáimâš", "ˈkyeʃkirtʃuaimɐʃ"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "sudenkorento → kyeškirčuáimâš, käškirčuáimâš, käškimčuáimâš, käskeečuáimâš (smn, N)" https://satni.org/; IPA: row rules: ye as in kyeli /ˈkyeli/, uái as in uái'vi /ˈuaivi/, č=/tʃ/, š=/ʃ/, â=/ɐ/
+    ie: ["libellul", "liˈbelul"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "DRAGON-FLY#n.#libellul#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: -ul does not take stress, double l simplified (cf. pedicul /peˈdikul/)
   },
 };

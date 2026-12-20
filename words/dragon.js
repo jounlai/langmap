@@ -656,6 +656,7 @@ WORDS.dragon = {
     qwc: "serpent",
     nxq: "plain",
     mdf: "serpent",
+    ie: "draco",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1253,5 +1254,6 @@ WORDS.dragon = {
     qwc: ["amaru", "amaɾu"],  // González Holguín, Vocabulario (1608), both parts; Arte y vocabulario (1586) "Amaru. Dragón, serpiente. / Culebra muy grande, dragón: Hatun amaru. / (1586) Culebra, machachuay, amaru." https://archive.org/details/vocabulariodelal01gonz; IPA: Plain letters, no ejective or aspirate in any spelling; r→ɾ per row
     nxq: ["lvq", "lv̩˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "lvq 3 lv̩²¹ COM 名 n 龙 dragon"; IPA: Dictionary IPA, tones converted
     mdf: ["инекуй", "inʲəkuj"],  // Akusanat, entry "инекуй, phonet ińəkuj; fin käärme, (kuv.) lohikäärme" IPA: source phonetic transcription 'ińəkuj'; Erzya cognate инегуй is the Erzya row's dragon
+    ie: ["dracon", "draˈkon"],  // Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue d) "DRAGON -- dracon" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_d; IPA: Stress on the vowel before the last consonant, like row avion aˈvjon, coton koˈton
   },
 };

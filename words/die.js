@@ -663,6 +663,8 @@ WORDS.die = {
     pmt: "acay",
     fud: "acay",
     ckv: "acay",
+    chy: "plain",
+    ik: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1298,5 +1300,7 @@ WORDS.die = {
     pmt: ["mate", "mate"],  // POLLEX (Stimson & Marshall 1964 Tuamotuan dictionary), Tuamotu "Mate — Die (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
     fud: ["mate", "mate"],  // POLLEX (Moyse-Faurie 1993 Dictionnaire futunien-français), East Futuna "Mate — Die (Mfr); Mamate — Die (plural of mate) (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
     ckv: ["mepatay", "məpataj"],  // 原住民族語言線上詞典 (噶瑪蘭語) "mepatay = 死亡 / 死了 / 去世" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules e→ə, y→j (as tumay /tuˈmaj, sezang /səˈzaŋ); stress left unmarked as in many row cells
+    chy: ["naaʼe", "naːʔe"],  // Cheyenne Dictionary (Fisher et al.), entry e11604 "-naa'e vai. die. É-naa'e He died. Ésáa-naéheo'o. They did not die." https://www.cheyennelanguage.org/dictionary/lexicon/07.htm; IPA: row rule: verb stem without hyphen (as drink mane), aa → aː, ' → ʔ
+    ik: ["tuquruq", "tuquʐuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "tuqu- vi. to die. Syn: piiq-." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: 3sg -ruq after a vowel stem (row 3sg forms); r → ʐ as in row
   }
 };

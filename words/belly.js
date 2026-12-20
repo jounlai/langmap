@@ -688,8 +688,13 @@ WORDS.belly = {
     tsu: "plain",
     pmt: "plain",
     mrq: "plain",
+    fkv: "plain",
+    vot: "plain",
+    chy: "plain",
+    ie: "venter",
   },
   family2: {
+    fkv: "mago",
     es: "plain",
   },
   routes: {
@@ -1363,5 +1368,9 @@ WORDS.belly = {
     tsu: ["bʉyo", "bɨjo"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "bʉyo = 肚子" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ʉ=ɨ, y=j)
     pmt: ["kōpū", "koːpuː"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "EC.KOOPUU.B | Koopuu | Belly, stomach | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: Stimson's doubled vowels = long vowels, written with macrons and ː as the row does (rā, pōfatu)
     mrq: ["kōpū", "koːpuː"],  // POLLEX, Marquesas, Lynch (Lch) with Mutu (Mtu) "EC.KOOPUU.B | Kopu (MQN), ʔopu (MQS). Koopuu (Mtu). | Belly, stomach. | (Lch); Crook: Kopú 'The belly'" https://pollex.eva.mpg.de/language/marquesas/; IPA: MQN k-form; vowel length from Mutu's Koopuu, with macrons as the row writes them (mōuka)
+    fkv: ["vatta / maha", "ˈʋɑtːɑ / ˈmɑhɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup mage "mage (subst.) 1. (subst.) vatta 2. (subst.) maha 3. (spes. på fisk) (subst.) maaka" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=mage; IPA: Row orthography: v = ʋ, tt = tː, a = ɑ
+    vot: ["vattsa", "ˈvatsːa"],  // Vadja keele sõnaraamat (EKI), s.v. vattsa; Wiktionary vattsõ /ˈvɑt͡sːɑ/ as second "vattsa Kett. K L P M S Lu Li Ra J I … kõht, kõnek. vats | vn живот, брюхо K ku vattsaa vaivattii" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=kõht&F=V&C06=et; IPA: Row orthography; tts = geminate affricate tsː as in Wiktionary pronunciation of vattsõ
+    chy: ["matonėše", "matoneʃe"],  // Cheyenne Dictionary (Chief Dull Knife College) "-tonėše1 ni. belly, stomach. Gram: poss. … ma-tonėše belly. na-tonėše my belly." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row cites possessed body nouns with the indefinite ma- form (row eye maʼexa, hand maʼahtse); ė → e, š = ʃ
+    ie: ["ventre", "ˈventre"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'Petres in li ventre' "belly | ventre" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue stress rule, final -e unstressed (row libre /ˈlibre/)
   }
 };

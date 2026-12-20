@@ -624,6 +624,8 @@ WORDS.dry = {
     pmt: "plain",
     fud: "plain",
     niu: "plain",
+    chy: "plain",
+    hai: "plain",
   },
   family2: {
     it: "plain",
@@ -1216,5 +1218,7 @@ WORDS.dry = {
     pmt: ["marō", "maroː"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "PN.MAROO | Maroo | Dry, hard, solid | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: doubled vowel = long vowel, macron as in the row
     fud: ["masa", "masa"],  // POLLEX, East Futuna, Moyse-Faurie (Mfr) "MP.MASA.1 | Masa | Dry | (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
     niu: ["mago", "maŋo"],  // POLLEX, Niue, Sperlich (Sph) "MP.MAGO | Mago | Dry, dried up (e.g. ground); overcooked | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: g = ŋ as in the row
+    chy: ["óʼó", "óʔó"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx ó'ó \ps vii \ge dry \de be dry"; IPA: Row orthography rule (ʼ→ʔ)
+    hai: ["kʼáagaa", "kʼɑ́ːɡaː"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng) "<l pos="V">k'áagaa</l> <lc>v</lc> for S to be dry, to be crispy"; IPA: Row rule: accented áa → ɑ́ː, unaccented aa → aː (as híilaang → híːlaːŋ, táan → tʰɑ́ːn)
   }
 };

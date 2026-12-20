@@ -700,6 +700,9 @@ WORDS.child = {
     crs: "infans",
     pmt: "plain",
     fud: "plain",
+    chy: "plain",
+    ie: "plain",
+    pms: "plain",
   },
   family2: {
     krc: "bala",
@@ -1379,5 +1382,8 @@ WORDS.child = {
     crs: ["zanfan", "zãfã"],  // WOLD, Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 2.27 the child "the child: zanfan, segments z ã f ã, < French les enfants (also piti, marmay, toto)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments z ã f ã; row writes nasal vowels as ã (manman→mãmã)
     pmt: ["tama", "tama"],  // POLLEX-Online, Tuamotu (Stn) "TAMA.1A [OC] Child | Tama | Child; an honorific form of address (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
     fud: ["tama", "tama"],  // POLLEX-Online, East Futuna (Bgs) "TAMA.1A [OC] Child | Tama | Child, boy (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    chy: ["kaʼėškóne", "kaʔeʃkóne"],  // Cheyenne Dictionary (Fisher et al.), entry ka'ėškóne (page 04) "ka'ėškóne na. child. ... Plural ka'ėškóneho" https://www.cheyennelanguage.org/dictionary/lexicon/04.htm; IPA: row rule: ė → e, š → ʃ, ' → ʔ (cf. elephant tsėheʼėseeséhe /tseheʔeseːséhe/)
+    ie: ["infante", "inˈfante"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "CHILD#n.#infante, filie, bebé#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: stress before last consonant (cf. oriente /oriˈente/)
+    pms: ["masnà", "masˈna"],  // Sant'Albino, Gran dizionario piemontese-italiano (1859) "Masnà. Fanciullo, fanciulla, ragazzo, ragazza, putto, putta; e plebeam. citto, citta" https://archive.org/details/grandizionariopi00sant; IPA: row rule: final à stressed; s before voiced consonant voiced (as row osel /uˈzel/ shows voicing of s) [verifier: OCR line confirmed: 'Masnà. Fanciullo, fanciulla, ragazzo, ragazza'. Also in current use on pms.wikipedia. Changed the IPA from mazˈna to masˈna. The row writes]
   }
 };

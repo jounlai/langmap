@@ -431,6 +431,7 @@ WORDS.newspaper = {
     oj: "plain",
     bi: "newssheet",
     ckv: "news",
+    chy: "report",
   },
   family2: {
     ar: "leaf",
@@ -825,6 +826,7 @@ WORDS.newspaper = {
         oj: "plain",
         bi: "own",
         ckv: "loan",
+        chy: "own",
       },
       family2: {
         gu: "loan",
@@ -1207,6 +1209,7 @@ WORDS.newspaper = {
         oj: "plain",
         bi: "newspaper",
         ckv: "shinbun",
+        chy: "plain",
       },
       family2: {
         ar: "plain",
@@ -1603,5 +1606,6 @@ WORDS.newspaper = {
     oj: ["babaamaajimoo-mazinaʼigan", "babaːmaːdʒimoː mazinaʔiɡan"],  // Ojibwe People's Dictionary "newspaper — babaamaajimoo-mazina'igan ni a newspaper" https://ojibwe.lib.umn.edu/search?q=newspaper&type=english; IPA: row orthography: doubled vowel → ː, j→dʒ, ʼ→ʔ (row mazinaʼigan /mazinaʔiɡan)
     bi: ["niuspepa", "niuspepa"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "niuspepa / noun / newspaper" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular Bislama orthography; row writes IPA = spelling (wota /wota)
     ckv: ["sinbun", "sinbun"],  // 原住民族語言線上詞典 (噶瑪蘭語) "sinbun = 報紙 （借日）; simbun = 報紙" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic; dictionary marks it as a Japanese loan (shinbun)
+    chy: ["hóoʼxevávȯxeʼėstooʼo", "hóːʔxevávoxeʔestoːʔo"],  // Cheyenne Dictionary (Chief Dull Knife College) "hóo'xevávȯxe'ėstoo'o ni. newspaper. Lit: announce-paper See: mȯxe'ėstoo'o." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention, as row mȯxeʼėstooʼo moxeʔestoːʔo: vowel sequences ː, ʼ = ʔ, ȯ ė written o e
   }
 };

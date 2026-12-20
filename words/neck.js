@@ -690,6 +690,10 @@ WORDS.neck = {
     fud: "plain",
     mrq: "plain",
     pyu: "plain",
+    chy: "plain",
+    ie: "collum",
+    sma: "sepa",
+    smn: "plain",
   },
   family2: {
     fax: "collum",
@@ -1359,5 +1363,9 @@ WORDS.neck = {
     fud: ["ʻua", "ʔua"],  // POLLEX-Online, East Futuna reflex (Biggs; Moyse-Faurie) "ʔUa | Neck. Cou (Mfr). | (Bgs) | UQA.1A [OC] Neck, nape of neck" https://pollex.org.nz/language/east-futuna/; IPA: glottal stop written ʻ = /ʔ/ as in row (ʻuli /ʔuli)
     mrq: ["kaki", "kaki"],  // POLLEX-Online, Marquesas reflex of NP *KAKII (Charpentier & François) "Kaki (MQN), (tumu) kaki (MQS) | Cou, gorge, neck, throat | (Chf) | KAKII.* [NP] Throat, neck" https://pollex.org.nz/language/marquesas/; IPA: regular orthography as row
     pyu: ["nien", "niən"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "nien | 脖子" https://e-dictionary.ilrdf.org.tw/; IPA: e=ə as in row (enay /ənaj)
+    chy: ["heʼȯtse", "heʔotse"],  // Cheyenne Dictionary (Fisher et al.), entry e4208 "he'ȯtse ni. neck. Plural he'ototȯtse ; Possessive -htse'ȯtse" https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: ȯ → o, ' → ʔ (cf. egg vovȯtse /vovotse/)
+    ie: ["col", "kol"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "NECK#n.#col#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: regular orthography (c before o = k; cf. cap /kap/)
+    sma: ["tjeapohke", "ˈtʃeæpuhkɛ"],  // Giellatekno Norwegian–South Sámi dictionary (gtnobsma) via Sátni.org "hals (N) → tjeapohke; tjeapohke (N) → hals (gtsmanob)" https://satni.org/; IPA: row rule: tj → tʃ, ea → eæ, o → u (cf. johke /ˈjuhkɛ/, geajnoe /ˈkeæjnuʌ/)
+    smn: ["čeve", "ˈtʃeve"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "kaula (N) → čeve" https://satni.org/; IPA: row rule: č → tʃ, initial stress (cf. čalme /ˈtʃalme/)
   }
 };

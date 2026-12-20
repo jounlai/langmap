@@ -740,6 +740,7 @@ WORDS.road = {
     pmt: "zalan",
     fud: "zalan",
     smn: "plain",
+    ale: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1467,5 +1468,6 @@ WORDS.road = {
     pmt: ["ara", "ara"],  // POLLEX-Online, Tuamotu (Stn) "HALA [AN] Road, path | Ara | Road (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
     fud: ["ala", "ala"],  // POLLEX-Online, East Futuna (Mfr) "HALA [AN] Road, path | Ala | Road (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
     smn: ["kiäinu", "ˈkiæinu"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "tie → kiäinu, luoddâ, rađe (smn, N)" https://satni.org/; IPA: row rules: iä=/iæ/ as in hiävuš /ˈhiævuʃ/, piäi'vá- /ˈpiæiv-/
+    ale: ["akalux̂", "akaluχ"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 93 "93 akalux̂ | way, path" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row rule: x̂ → χ
   }
 };

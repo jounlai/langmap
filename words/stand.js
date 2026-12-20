@@ -600,6 +600,11 @@ WORDS.stand = {
     el_kath: "steh",
     pura: "plain",
     p_toc: "plain",
+    paus: "plain",
+    sga: "steh",
+    hit: "plain",
+    txb: "plain",
+    xto: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1157,5 +1162,10 @@ WORDS.stand = {
     el_kath: ["ἵσταμαι", "ˈistame"],  // LSJ / Grieks-Nederlands via Logeion (s.v. ἵστημι) "ἵστημι ... med. ἵσταμαι (intr. stand)" https://anastrophe.uchicago.edu/logeion-api/detail?w=ἵστημι; IPA: row Modern Greek reading: αι→e, middle citation form like ἔρχομαι ˈerxome
     pura: ["*sańśa-", "saɲɕa"],  // en.Wiktionary Reconstruction:Proto-Uralic/sańśa- citing Aikio 2002, UEW, HPUL, Uralonet 873 "# to stand (syn. *salkɜ-)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/sańśa-; IPA: row rule ń→ɲ, ś→ɕ (*küńele kyɲele)
     p_toc: ["*stäm-", "stəm"],  // Adams 2013, Dictionary of Tocharian B pp.184–186 (via en.Wiktionary Reconstruction:Proto-Tocharian/stäm-) "# to stand — Toch. A ṣtäm-, Toch. B stäm-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tocharian/stäm-; IPA: row rule ä→ə (*näut- nəut)
+    paus: ["*diRi", "diRi"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 30364 "PAN *diRi "to stand"; note: Kavalan qiRi, miRi "to stand (up)"" https://acd.clld.org/cognatesets/30364; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
+    sga: ["sissidir", "ˈsʲisʲəðʲəɾʲ"],  // English Wiktionary, Old Irish sissidir (via kaikki.org Old Irish extract) "sissidir verb "to stand" /ˈsʲi.sʲə.ðʲəɾʲ/; verbal noun sessam "standing"" https://en.wiktionary.org/wiki/sissidir; IPA: source IPA, syllable dots removed as in the row (saidid ˈsaðʲəðʲ)
+    hit: ["𒅈𒋫𒊑", "artari"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒅈𒋫𒊑 "𒅈𒋫𒊑 (ar-ta-ri /artari/) verb "to stand by, be standing, be present"; from PIE *h₃r̥tó" https://en.wiktionary.org/wiki/𒅈𒋫𒊑; IPA: source /artari/; 3sg present as the row's verbs (e-ku-zi, wa-a-ki)
+    txb: ["𑀓𑀮𑁆𑀬𑁆", "kəʎ"],  // English Wiktionary Tocharian B käly- (Adams 2013 pp. 184-186) "käly- verb "to stand"; from Proto-Tocharian *käly- (whence also Tocharian A käly-) < PIE *kelH-" https://en.wiktionary.org/wiki/käly-; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama) [verifier: 'To stand' confirmed. IPA changed from kəlj to kəʎ: the row writes 𑀮𑁆𑀬 (ly) as ʎ (salt 𑀲𑀮𑁆𑀬𑀺𑀬𑁂 saʎije, right ɕwaːʎaj).]
+    xto: ["𑀓𑀮𑁆𑀬𑁆", "kəʎ"],  // English Wiktionary Tocharian A käly- "käly- verb "to stand"; from Proto-Tocharian *käly- (whence also Tocharian B käly-)" https://en.wiktionary.org/wiki/käly-; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama) [verifier: 'To stand' confirmed. IPA changed from kəlj to kəʎ: the row writes ly as ʎ (seed ɕəktaːʎi, right ɕaːʎi).]
   }
 };

@@ -559,6 +559,7 @@ WORDS.all = {
     p_sit: "plain",
     p_dra: "ellv",
     fro: "totus",
+    zh_tang: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1078,5 +1079,6 @@ WORDS.all = {
     p_sit: ["*m-kul", "m-kul"],  // en.Wiktionary Reconstruction:Proto-Sino-Tibetan/m-kul; PTB *m-kul (Matisoff STEDT; Mortensen 2012); *m-kul ⪤ *kun (Matisoff 2003; Benedict 1972) "# twenty # all ... Tibetan ཀུན་ 'each, all'; Burmese အကုန် 'all, everything'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/m-kul; IPA: row keeps prefix hyphen (*s-nak s-nak)
     p_dra: ["*ellV", "ellV"],  // en.Wiktionary Reconstruction:Proto-Dravidian/ellV citing Krishnamurti, The Dravidian Languages p.524 and DEDR 844 "# all — Kannada ಎಲ್ಲ, Tamil எல்லா, Telugu ఎల్ల" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/ellV; IPA: row keeps V unchanged (*perV- perV)
     fro: ["tot", "tot"],  // en.Wiktionary tot (Old French) "tot — # all" https://en.wiktionary.org/wiki/tot; IPA: row letter-for-letter reading of closed-syllable o (dos dos)
+    zh_tang: ["皆", "kəɨj"],  // English Wiktionary 皆 (Middle Chinese table; definition) "皆 (literary) all; every; everybody — 自古皆有死 ... Fanqie 古諧切 Baxter keaj ... Edwin Pulleyblank /kəɨj/" https://en.wiktionary.org/wiki/%E7%9A%86; IPA: Pulleyblank EMC as the row; same final as the row's 喈 kəɨj
   }
 };

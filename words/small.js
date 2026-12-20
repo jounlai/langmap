@@ -671,6 +671,10 @@ WORDS.small = {
     fkv: "peeni",
     chy: "plain",
     ie: "plain",
+    ofs: "plain",
+    gez: "plain",
+    paus: "plain",
+    xqa: "kicug",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1314,5 +1318,9 @@ WORDS.small = {
     fkv: ["pieni", "ˈpieni"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup liten "liten (adj.) 1. (som ikke er stor) (adj.) pieni" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=liten; IPA: Row orthography, initial stress
     chy: ["tšėškeʼó", "tʃeʃkeʔó"],  // Cheyenne Dictionary (Chief Dull Knife College) "-tšėške'ó vii. small, little. É-tšėšké'o. It is small. … vai: -tšėšketa; Antonym -tȧhpe'ó." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: š = ʃ (row méšenonetsénóne /méʃenonetsénóne/), ė written e, ʼ = ʔ; vii stem like row red maʼó
     ie: ["micri", "ˈmikri"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'Andorra es un micri land' "small | micri" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue stress rule; c before r = k
+    ofs: ["lītik", "ˈliːtik"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de) "lītik 40 und häufiger, littik, afries., Adj.: nhd. klein; ne. little" https://www.koeblergerhard.de/afries/afries_l.html; IPA: Regular Old Frisian spelling, macron = long vowel as in the row (sīde /ˈsiːde)
+    gez: ["ንኡስ", "nəʔuːs"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. nəʾsa (archive.org djvu text) "nəʾus 'small, little, lesser, younger, minor, low (voice)'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration nəʾus [verifier: Leslau confirms nəʾus 'small, little, lesser, younger, minor, low (voice)'. The long-u row convention (ንጉሥ /nəɡuːs) makes the IPA nəʔuːs.]
+    paus: ["*kedi", "kedi"],  // Austronesian Comparative Dictionary (ACD), PAN *kedi "PAN kedi small in size or amount ... Paiwan keḍi be small, little, few; Makassarese kedi small" https://acd.clld.org/cognatesets/26698; IPA: ACD reconstruction notation
+    xqa: ["kičig", "kitʃiɡ"],  // Clauson 1972, s.v. kiçiğ "Xak. xi kiçiğ 'small' (al-ṣaġīr) of anything Kaş. I 390; KB kiçig oğlanığ 'a small boy' 293" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row writes č (ič-, bečin) and front-vowel g; matches otk kitʃiɡ
   }
 };

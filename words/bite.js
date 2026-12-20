@@ -583,6 +583,13 @@ WORDS.bite = {
     ale: "plain",
     pura: "pure",
     pban: "plain",
+    arc: "plain",
+    ja_heian: "plain",
+    nci: "plain",
+    ptai: "plain",
+    p_hmx: "plain",
+    xto: "plain",
+    txb: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1123,5 +1130,12 @@ WORDS.bite = {
     ale: ["kixsix", "kixsix"],  // en.wiktionary kixsix (Aleut); en.wiktionary bite translations "kixsix — (Eastern) to bite; bite translations: Aleut: kixsix" https://en.wiktionary.org/wiki/kixsix; IPA: Eastern Aleut form in the row's -lix/-ix citation pattern (inulix /inulix); x = x as written
     pura: ["*pore-", "pore"],  // en.Wiktionary Reconstruction:Proto-Uralic/pore- citing UEW, HPUL, Uralonet 818 "# to bite" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/pore-; IPA: row copies reconstruction letters (*tole- tole)
     pban: ["*-dʊ́ma", "-dʊ́ma"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 1181 (via en.Wiktionary Reconstruction:Proto-Bantu/-dʊ́ma) "# to bite — Swahili -uma, Zulu -luma" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-dʊ́ma; IPA: row copies BLR form with tones
+    arc: ["נְכַת", "nəχaθ"],  // Comprehensive Aramaic Lexicon (CAL), lemma nkt V "nkt (a/u [e/a]) vb. to bite ... G pəˁal to bite ... Common (except: OA, BA, MidAr); TgJ Amos 5:19 wəyiktineyh ḥiwyāˀ" https://cal.huc.edu/oneentry.php?lemma=nkt%20V&cits=all; IPA: pəʕal 3ms perfect like the row's verbs; k after vocal shwa and final t spirantised (row jəðaʕ, miːθ)
+    ja_heian: ["噛む", "kamu"],  // 精選版 日本国語大辞典 (kotobank), か・む【噛・咬・嚼】 "① 上下の歯をあてて、ものをはさみ砕く ...「焼米 (やいごめ) は、おうなの歯はたへで、かみ残したる」(宇津保物語（970‐999頃）国譲中) ② ... 歯で傷をつける「若し虫噛 (カミ) 穿ちたらば」(小川本願経四分律平安初期点（810頃）)" https://kotobank.jp/word/%E5%99%9B%E3%82%80; IPA: Heian kana かむ read as the row reads its kana (食ふ kuɸu): k a m u, u unrounded-free as row 'kuɸu'
+    nci: ["cuahcuā", "ˈkʷahkʷaː"],  // Online Nahuatl Dictionary (Wired Humanities), cuacua / cuahcuā — Karttunen 1992 citing Molina "CUAHCUĀ vt; pret: CUAHCUAH to snap, nip at something ... / dar bocados o dentelladas a otro (M) ... IPAspelling: kwɑhkwɑː" https://nahuatl.wired-humanities.org/content/cuacua-0; IPA: source IPA kwɑhkwɑː; row writes kʷ and a (tlacua ˈtɬakʷa), penultimate stress
+    ptai: ["*kat / *qɤp", "kat / qɤp"],  // Pittayaporn 2009, The Phonology of Proto-Tai, via ABVD Proto-Tai (lexibank abvd language 698) "Proto-Tai | to bite | *kat D | to take a bite; Proto-Tai | to bite | *C̬.qɤp D | to bite" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone letter and presyllabic C̬. dropped as the row does (*C̬.nok → *nok, *C̥.duk → *duk)
+    p_hmx: ["*dəp", "dəp"],  // Ratliff 2010, Hmong-Mien Language History, via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | to bite | *dəp" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: reconstruction letters as IPA (row *hup hup)
+    xto: ["𑀢𑁆𑀲𑀸𑀓𑁆", "tsaːk"],  // IE-CoR, Tocharian A, 'bite' "tsāknaṣ* | tsak-n-a-ʂ | Root /ʦākā-/, hapax legomenon impf. 3sg. tsākñā (A295 a3)." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: root tsāk as the row gives verb roots; ā = aː
+    txb: ["𑀢𑁆𑀲𑀸𑀓𑁆", "tsaːk"],  // IE-CoR, Tocharian B, 'bite' "tsāknaṃ | tsak-n-ˈə-n | Root /ʦaka-/." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: root from the attested tsāk-naṃ; ā = aː as row
   }
 };

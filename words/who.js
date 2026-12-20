@@ -713,6 +713,10 @@ WORDS.who = {
     it_dan: "kwis",
     el_kath: "kwis",
     ko_em: "nugu",
+    pura: "ke",
+    zh_tang: "ta",
+    txb: "kwis",
+    xto: "kwis",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1392,5 +1396,9 @@ WORDS.who = {
     it_dan: ["chi", "ki"],  // Dante, Divina Commedia (Inferno I), Project Gutenberg #1012 "chi per lungo silenzio parea fioco." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: row rule ch=k
     el_kath: ["τίς", "tis"],  // LSJ via Wiktionary Ancient Greek 'τίς' "# (masculine, feminine) who?" https://en.wiktionary.org/wiki/τίς; IPA: row modern-reading rule (τί /ti)
     ko_em: ["누", "nu"],  // 우리말어휘역사사전 s.v. 누구 "한눈에 보는 어휘 역사: 누 15 16 17 18, 누구 16 17 18 19 20" https://kdict.korean.go.kr/history/main/searchResult?searchWord=누구; IPA: hangul letter values
+    pura: ["*ke", "ke"],  // Wiktionary Reconstruction:Proto-Uralic/ke (descendants Hungarian ki, Komi/Udmurt kin, Mari kö/kü, Mordvinic *ki) "*ke who ... Proto-Samoyedic: *ke-; Hungarian: ki; Proto-Permic: *kin; Proto-Mordvinic: *ki" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/ke; IPA: reconstruction letters are IPA values as row (*wete /wete)
+    zh_tang: ["誰", "dʑwi"],  // Wiktionary 誰, Middle Chinese table (Qieyun 視隹切; Pulleyblank /d͡ʑwi/) "Fanqie 視隹切 | Baxter dzywij | ... Edwin Pulleyblank /d͡ʑwi/" https://en.wiktionary.org/wiki/誰; IPA: Pulleyblank EMC without tone, tie bar dropped as row (坐 dzwa, 種 cuawŋ, 沙 ʂaɨ)
+    txb: ["𑀓𑀼𑀲𑁂", "kuse"],  // Wiktionary Tocharian B kᵤse (alt. kuse) "Pronoun kᵤse (interrogative) who. Kᵤse [pi] ksa wesäñ kekamor ... Who [has] come to us ...?" https://en.wiktionary.org/wiki/kᵤse; IPA: transliteration kuse read letter by letter; Brahmi u and e vowel signs
+    xto: ["𑀓𑀼𑀲𑁆", "kus"],  // Wiktionary Module:Swadesh/data/xto no. 11 'who' = kus; Wiktionary kᵤse 'Compare Tocharian A kus' "m[11] = {{term = "kus"}}; kᵤse: From Proto-Tocharian *kuse ... Compare Tocharian A kus" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: transliteration read letter by letter, final consonant with virama
   }
 };

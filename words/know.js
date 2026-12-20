@@ -651,6 +651,10 @@ WORDS.know = {
     hit: "plain",
     it_dan: "sapere",
     de_lut: "weyd",
+    paus: "bajaq",
+    xqa: "bil",
+    qwc: "plain",
+    ja_edo: "sir",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1279,5 +1283,9 @@ WORDS.know = {
     hit: ["𒊭𒀀𒀝𒆠", "saːkːi"],  // English Wiktionary Hittite 𒊭𒀀𒀝𒆠 (third-person present singular) "tr=ša-a-ak-ki, ts=sāki … to know; to be aware of" https://en.wiktionary.org/wiki/%F0%92%8A%AD%F0%92%80%80%F0%92%80%9D%F0%92%86%A0; IPA: 3sg present, like the row's eat ezzazzi /eːtsːatsːi/; š→s and written geminate -kk- → kː as in the row (sestsi, paxːur)
     it_dan: ["sapere", "saˈpere"],  // Dante, Divina Commedia, Inferno III.129 (Project Gutenberg #1000) "ben puoi sapere omai che 'l suo dir suona" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian orthography, infinitive as the row's verbs
     de_lut: ["wissen", "ˈvɪsən"],  // Luther Bible 1545 (letzte Hand), 1. Mose 3:5, bibel-online.net "vnd werdet sein wie Gott / vnd wissen was gut vnd böse ist" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: Row-regular as beissen /ˈbaɪ̯sən/ and the modern de row
+    paus: ["*bajaq", "bajaq"],  // Austronesian Comparative Dictionary (ACD), PAN *bajaq₁ "PAN bajaq₁ know, understand ... Pazeh baza- know, understand; Thao fazaq remember; know" https://acd.clld.org/cognatesets/29830; IPA: ACD reconstruction notation (index subscript dropped)
+    xqa: ["bil-", "bil"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. bil- "bil- 'to know'; c.i.a.p.a.l. [common in all periods and all languages]" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row verb style yi- /ji, ič- /itʃ
+    qwc: ["yachay", "jatʃaj"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608) "Hayaqquen allinta yachani. Saber muchissimo, de todas cosas bien." https://archive.org/details/vocabulariodelal01gonz; IPA: Row infinitive -y style (mikhuy /mikʰuj, hamuy /hamuj); y = j, ch = tʃ
+    ja_edo: ["知る", "ɕiɾɯ"],  // 精選版 日本国語大辞典 s.v. し・る【知・領】 (kotobank): ①(イ)–(ハ) 'わきまえる / 理解する' cited from 古事記 (712) through 古今集 and 徒然草 (1331), and ⑤ in 浮雲 (1887–89); the sense runs continuously through the Edo period "し・る【知・領】〘他動詞 ラ行五（四）〙 物事の発生、存在、状態、内容、趣きなどをわきまえる ... 「あたしゃア知らないからいい…」(浮雲 1887‐89)" https://kotobank.jp/word/知る-535939; IPA: Row Edo style (死ぬ /ɕinɯ, 来る /kɯɾɯ) [verifier: The word and IPA are fine (row 死ぬ /ɕinɯ). The draft quote named 浮雲 (1887–89) as its evidence, but that is Meiji, not Edo. The source text now cites the continuo]
   }
 };

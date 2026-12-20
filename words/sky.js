@@ -719,6 +719,8 @@ WORDS.sky = {
     enm: "sky",
     la_late: "caelum",
     ave: "hacma",
+    egy_dem: "plain",
+    xqa: "kok",
   },
   family2: {
     hi: "akasa",
@@ -1411,5 +1413,7 @@ WORDS.sky = {
     enm: ["sky", "skiː"],  // en.wiktionary sky (Middle English), ref. MED skī(e n. (MED40669) "sky, Pronunciation /skiː/. The atmosphere or sky; that which lies above the ground"; IPA: Source IPA /skiː/
     la_late: ["caelum", "ˈkʲɛlom"],  // en.wiktionary caelum (Latin); Lewis & Short s.v. caelum "caelum: heaven (where the stars and the Milky Way is)"; IPA: Row's Late Latin rules: c before front vowel →kʲ (caeruleus /kʲeˈroljos/), stressed ae→ɛ, final -um→-om (dorsum /ˈdɔrsom/)
     ave: ["𐬀𐬯𐬨𐬀𐬥", "asman"],  // en.wiktionary 'sky' translation table (Avestan 𐬀𐬯𐬨𐬀𐬥); cf. Bartholomae asman- "Avestan: {{tt|ae|𐬀𐬯𐬨𐬀𐬥}}, {{tt|ae|𐬥𐬀𐬠𐬀}}"; IPA: Row's transliteration-based IPA (𐬗𐬀𐬱𐬨𐬀𐬥 /tʃaʃman/)
+    egy_dem: ["p.t", "pe"],  // Coptic Dictionary Online etymology field (TLA Demotic lemma d1838) "ⲡⲉ N 'heaven, sky'; demo_lemma 'p.t' d1838, english 'heaven(s)'" https://coptic-dictionary.org/entry/C2790; IPA: Coptic reflex ⲡⲉ, written /pe/ in the cop row
+    xqa: ["kök", "køk"],  // Clauson 1972, s.v. kö:k "kö:k basically 'the sky', hence 'sky-blue' ... Xak. xı kö:k (with -k) al-samāʾ 'the sky'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row style (yel kögen /jel køɡen); length unmarked
   }
 };

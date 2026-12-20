@@ -650,6 +650,9 @@ WORDS.wing = {
     fro: "ala",
     pi_edu: "paksa",
     cop: "plain",
+    paus: "plain",
+    zh_tang: "yi",
+    hit: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1270,5 +1273,8 @@ WORDS.wing = {
     fro: ["ele", "ˈɛlə"],  // Wiktionary Old French 'ele' (Etymology 2) "From Latin ala. Noun ... # wing (anatomy). Descendants: French aile" https://en.wiktionary.org/wiki/ele#Old_French; IPA: row rule (penne /ˈpɛnə, final e=ə)
     pi_edu: ["pakkha", "pakːʰa"],  // PTS Pali-English Dictionary (DSAL) "Pakkha1 ... 1. side of the body, flank, wing, feathers" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=pakkha&searchhws=yes; IPA: same as pi row पक्ख /pakːʰa
     cop: ["ⲧⲛϩ", "tənh"],  // Coptic Dictionary Online C4378 (Crum CD 421a) "ⲧⲛϩ (S), N, 'wing'; Egyptian ḏnḥ 'Flügel'" https://coptic-dictionary.org/entry.cgi?tla=C4378; IPA: row rule for vowelless clusters (ϥⲛⲧ /fənt, ⲧⲃⲧ /təbt)
+    paus: ["*paNij", "paNij"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 27294 "PAN *paNij "wing" (doublet *paNid)" https://acd.clld.org/cognatesets/27294; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
+    zh_tang: ["翼", "jik"],  // English Wiktionary Middle Chinese section (Edwin Pulleyblank column), 翼 "翼 English "wing"; Middle Chinese yik; Edwin Pulleyblank /jik̚/" https://en.wiktionary.org/wiki/翼; IPA: Pulleyblank value as the row (黑 hək); unreleased mark dropped
+    hit: ["𒁁𒋻", "patːar"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒁁𒋻 "𒁁𒋻 (pát-tar /pattar/) noun # wing # feather; from PIE *péth₂r̥" https://en.wiktionary.org/wiki/𒁁𒋻; IPA: source /pattar/; geminate written ː as the row's 𒊭𒀀𒀝𒆠 saːkːi
   }
 };

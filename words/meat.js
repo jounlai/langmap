@@ -747,6 +747,10 @@ WORDS.meat = {
     chy: "plain",
     bla: "plain",
     arc: "basar",
+    paus: "plain",
+    pban: "nyama",
+    xto: "plain",
+    sog: "plain",
   },
   family2: {
     tl: "caro",
@@ -1474,5 +1478,9 @@ WORDS.meat = {
     chy: ["hoʼévohkȯhtse", "hoʔévohkohtse"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx ho'évohkȯhtse \ps ni \ge meat; Nėstsevé'vé'še-e'ȯsēna ho'évohkȯhtse mótšėškéva. 'Don't turn meat over with a knife.'"; IPA: Row orthography rule (ʼ→ʔ, ȯ→o)
     bla: ["iʼksisako", "iʔksisako"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | i’ksisako | meat"; IPA: Row rule: ʼ → ʔ
     arc: ["בֶּסְרָא", "besraː"],  // Comprehensive Aramaic Lexicon, bsr N "bsr, bsrˀ (bsar, besrā) n.m. flesh — Common Aramaic; Dan 7:5 אֲכֻלִי בְּשַׂר שַׂגִּיא 'eat much flesh'" https://cal.huc.edu/oneentry.php?lemma=bsr%20N&cits=all; IPA: CAL vocalization besrā (emphatic)
+    paus: ["*Sesi", "Sesi"],  // ACD online, set 28197 "PAN *Sesi flesh, meat — Kavalan esi 'meat, flesh', Paiwan seti 'meat'; PMP *hesi 'flesh, meat'" https://acd.clld.org/cognatesets/28197; IPA: e = ə as row (*Sepat səpat); S kept
+    pban: ["*-nyàmà", "-ɲàmà"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 3180 "MAIN 3180 *nyàmà LL N 9/10 animal; meat — zones A B C D E F G H J K L M N P R S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: ny = ɲ as the row (*-nyóa -ɲóa)
+    xto: ["𑀰𑁆𑀯𑀸𑀮𑁆", "ɕwaːl"],  // IE-CoR, Tocharian A, 'meat' "śwāl | ɕwal | Synchronically gerundive of /śwā-/ 'eat', hence 'meat' < *'that which can be eaten'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: ś = ɕ, ā = aː as row (𑀰𑀯𑁆 ɕəw)
+    sog: ["yʾty", "jaːteː"],  // IE-CoR, Sogdian, 'meat' "yātē | i̯aːteː | yʾty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, i̯ written j as the row (yxnw jaxn)
   }
 };

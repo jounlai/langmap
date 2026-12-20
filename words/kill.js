@@ -655,6 +655,11 @@ WORDS.kill = {
     chy: "plain",
     hai: "plain",
     pi_edu: "plain",
+    paus: "patay",
+    txb: "plain",
+    xto: "plain",
+    p_sit: "sat",
+    kaw: "plain",
   },
   family2: {
     enm: "kill",
@@ -1289,5 +1294,10 @@ WORDS.kill = {
     chy: ["naʼh", "naʔh"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx na'h \ps vta \ge kill ; make s.o. sick from eating too much \de kill s.o."; IPA: Row orthography rule (ʼ→ʔ); dictionary stem form as the row's eat mésehe / drink mane
     hai: ["tiya", "tʰija"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng V_hdneng.xml): tiya v 'for S to kill, murder, catch O (sg)' "<l pos="V">tlaad</l> <lc>v</lc> for S to kill, murder X [either in battle or elsewhere]"; IPA: Row rule: tl → tɬ (earth tlag → tɬaɡ), unaccented aa → aː [verifier: In Lachler, tlaad means 'to help' in most senses; 'kill, murder' is only its 3rd homonym. The basic kill verb is tiya: 'for S to kill, murder, catch O (sg)'. IP]
     pi_edu: ["hanati", "hanati"],  // PTS Pali-English Dictionary (DSAL), p. 729 "Hanati 1 (& hanti) … 2. to kill D i.123; A iv.97; Sn 125; Dh 405 … 3rd sg. hanati J i.432" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=hanati&searchhws=yes&matchtype=exact; IPA: Same as pi row हनति hanati; Roman script per pi_edu row
+    paus: ["*pa-aCay", "pa-aCay"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 24773 (*aCay) "PAN *aCay "death"; PAN *pa-aCay "kill"; PAN ka-aCay "kill"; ma-aCay "die; dead"" https://acd.clld.org/cognatesets/24773; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
+    txb: ["𑀓𑁅", "kau̯"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), kau- "kau- verb # to kill, strike down, destroy # chop up; from Proto-Tocharian *kāu- (whence Tocharian A ko-) < PIE *kewh₂-" https://en.wiktionary.org/wiki/kau-; IPA: au written with the AU sign and IPA au̯ as the row's 𑀓𑁆𑀮𑁅𑀢𑁆𑀲𑁄 klau̯tso
+    xto: ["𑀓𑁄", "ko"],  // English Wiktionary Tocharian A (via kaikki.org), ko- "ko- verb # to kill, strike down, destroy # chop up; from Proto-Tocharian *kāu- (whence also Tocharian B kau-)" https://en.wiktionary.org/wiki/ko-; IPA: verb root as the row's 𑀬𑁄𑀓𑁆 jok
+    p_sit: ["*sat", "sat"],  // English Wiktionary, Reconstruction:Proto-Sino-Tibetan/sat (via kaikki.org; 16 descendants listed) "*sat verb # to kill # to hit, to strike" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/sat; IPA: IPA: row copies the reconstruction letters (as *dzya → dzja minus y→j; here no y)
+    kaw: ["ꦄꦩꦠꦶ", "amati"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1321:3 pati "pati, pāti 1321:3 death; mati 1321:3.1 to die, dead; amati (amāti), pinati, kapatyan 1321:3.3 (pvs) to kill" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=pati; IPA: actor-voice a- form like the row's amaṅan (ꦄꦩꦔꦤ꧀); Old Javanese romanization read as the row does
   }
 };

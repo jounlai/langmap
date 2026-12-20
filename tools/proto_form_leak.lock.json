@@ -1216,5 +1216,53 @@
     "proto": "p_sit",
     "ruling": "inherited",
     "note": "Yuan-era Mandarin 乾 kan from the Zhongyuan Yinyun reading system; it only coincides with the reconstructed shape. Attested (gap survey 2026-12-17)."
+  },
+  "xng|year": {
+    "form": "hon",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Middle Mongol hon 'year' (hP'ags-pa ꡜꡡꡋ, Chinese transcription 桓) is attested and is a primary witness FOR Proto-Mongolic *hon. Ruled 2026-12-20 (gap round 36)."
+  },
+  "xqa|cloud": {
+    "form": "bulït",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Attested Karakhanid (Karakhanid Swadesh list (Wiktionary Module:Swadesh/data/xqa) بُلِتْ bulït); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
+  },
+  "xqa|come": {
+    "form": "kel-",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Attested Karakhanid (Clauson 1972 s.v. kel-, Kāšġarī: er evke: keldi 'the man came to the house' (Kaş. II 25)); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
+  },
+  "xqa|give": {
+    "form": "bēr-",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Attested Karakhanid (Karakhanid Swadesh list بِيرْماكْ bḗrmēk); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
+  },
+  "xqa|know": {
+    "form": "bil-",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Attested Karakhanid (Clauson 1972 s.v. bil- 'to know', common in all periods); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
+  },
+  "xqa|laugh": {
+    "form": "kül-",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Attested Karakhanid (Clauson 1972 s.v. kül-, Kāšġarī: er küldi 'the man laughed' (Kaş. II 26)); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
+  },
+  "xqa|many": {
+    "form": "köp",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Attested Karakhanid (Karakhanid Swadesh list كُبْ köp); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
+  },
+  "xqa|see": {
+    "form": "kör-",
+    "proto": "ptrk",
+    "ruling": "inherited",
+    "note": "Attested Karakhanid (Karakhanid Swadesh list كُرْماكْ körmēk); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
   }
 }

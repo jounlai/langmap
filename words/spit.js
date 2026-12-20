@@ -490,6 +490,10 @@ WORDS.spit = {
     chy: "plain",
     la_late: "spuo",
     orv: "plivati",
+    paus: "plain",
+    zh_tang: "plain",
+    gez: "plain",
+    cop: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -940,5 +944,9 @@ WORDS.spit = {
     chy: ["oeseʼhaná", "oeseʔhaná"],  // Cheyenne Dictionary (Chief Dull Knife College), cheyennelanguage.org "-oese'haná vai. spit. É-oese'hāna. He spit. Etym: cf *seʔsekwiwa" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: stem without person prefix (row mésehe), ʼ = ʔ, acute = high tone
     la_late: ["spuere", "ˈspuere"],  // Lewis & Short via Logeion (s.v. spuo) "spŭo, ui, ūtum, 3 ... to spit, to spit out, spew ... in faciem alicujus, Vulg. Num. 12, 14" https://anastrophe.uchicago.edu/logeion-api/detail?w=spuo; IPA: row keeps u before vowel (duo ˈduo, patruus ˈpatruos); matches Classical row spuere
     orv: ["пльвати", "plĭvati"],  // en.Wiktionary Proto-Slavic (Derksen EDSIL 402; Chernykh; Vasmer плюю) descendants: orv пльвати "** IPA: row rule (вьсь vĭsĭ)
+    paus: ["*lupaS", "lupaS"],  // Blust, Trussel, Smith & Forkel, Austronesian Comparative Dictionary (acd.clld.org), cognateset 27062 "PAN *lupaS 'spit, spit out' - Paiwan lupas 'something (solid) which is spat out', l-m-upas 'spit something out'; Gaddang ma-luppa 'to spit'" https://acd.clld.org/cognatesets/27062; IPA: Row convention: reconstruction without asterisk (row *kaen /kaen/, *Cumay /Cumay/)
+    zh_tang: ["唾", "tʰwa"],  // English Wiktionary 唾 (Middle Chinese reconstruction table, Pulleyblank); definitions 'to spit' "唾 ... to spit; to spit at ... Middle Chinese: Edwin Pulleyblank /tʰwaH/; Zhengzhang /tʰuɑH/" https://en.wiktionary.org/wiki/唾; IPA: Row uses Pulleyblank EMC without tone letters (row 火 /hwa/, 果 /kwa/)
+    gez: ["ወረቀ", "warakʼa"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. waraqa (archive.org djvu text) "waraqa (yawraq, yəraq) 'spit'; raqat 'spitting'; rəq 'spittle'; marəq 'spittle, sputum, saliva'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Row cites verbs in the perfect (በልዐ, ወቀረ /wakʼara/); ቀ = kʼ as row
+    cop: ["ⲛⲉϫⲧⲁϥ", "netʃtaf"],  // Coptic Dictionary Online, entry C4733 (Sahidic) "ⲛⲉϫⲧⲁϥ (S), V, 'spit' (lit. 'throw spittle'; cf. C4734 ϩⲓⲑⲁϥ 'spit', Crum 453a)" https://coptic-dictionary.org/entry.cgi?tla=C4733; IPA: Row conventions ϫ -> tʃ (ϫⲓⲥⲉ /tʃiːsə/), ϥ -> f (ⲥⲛⲟϥ /snof/)
   }
 };

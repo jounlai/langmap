@@ -630,6 +630,10 @@ WORDS.fly = {
     he_mis: "plain",
     pi: "plain",
     pi_edu: "plain",
+    paus: "plain",
+    pban: "plain",
+    xto: "plain",
+    sga: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1228,5 +1232,9 @@ WORDS.fly = {
     he_mis: ["עף", "ʕaf"],  // Jastrow (Sefaria lexicon) s.v. עוּף II "עוּף II to fly. Sabb. 26ᵃ מפני שהוא עָף because it is volatile"; IPA: Participle form as the row's אוכל /ʔoxel/, שותה /ʃote/; ע→ʕ
     pi: ["डेति", "ɖeːti"],  // PTS Pali-English Dictionary p. 291 s.v. ḍeti (DSAL) "ḍeti: to fly ... 'seyyathā pakkhī sakuṇo yena yen' eva ḍeti'"; IPA: Row rules: ḍ→ɖ (डसति /ɖasati/), e long as मेघ /meːɡʱa/; 3sg present like खादति
     pi_edu: ["ḍeti", "ɖeːti"],  // PTS Pali-English Dictionary p. 291 s.v. ḍeti (DSAL) "ḍeti: to fly"; IPA: Same rules as pi row (ḍahati /ɖahati/, megha /meːɡʱa/)
+    paus: ["*layap", "lajap"],  // ACD online, set 26913 "PAN *layap to fly — Saisiyat L<om>ayap 'to fly', Paiwan layap 'to fly', Manobo (Ilianen) layap 'to fly'" https://acd.clld.org/cognatesets/26913; IPA: y = j as the row (*Raya Raja, *bəRay bəRaj)
+    pban: ["*-gʊ̀dʊka", "-ɡʊ̀dʊka"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 1496 "MAIN 1496 *gʊ̀dʊk L V fly; run fast — zones A D E G J L M N P" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR radical gʊ̀dʊk with the verb final -a the row's verbs carry (*-dʊ́ma, *-cɪ̀mba); g → ɡ in IPA as row (-jíɡua)
+    xto: ["𑀧𑁆𑀮𑀼", "plu"],  // IE-CoR, Tocharian A, 'fly (verb)' "pluṣ* | plu-ʂ | Root /plu-/, attested only in ptcp. plumāṃ and pret. pl. plawar." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: root as row verbs
+    sga: ["fo·luathar", "ɸoˈluaθəɾ"],  // IE-CoR, Old Irish, 'fly (verb)' "fo·luathar | ɸoˈluaθər | ɸˠɔˈlˠuaθˠʊrˠ" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; stress after the preverb as row (doˈhiɡʲ), ɸ as row fér ɸʲeːɾ, r = ɾ
   }
 };

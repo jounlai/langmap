@@ -994,6 +994,7 @@ WORDS.thunder = {
     ar_sy: "raad",
     shy: "plain",
     zdj: "raad",
+    p_sit: "brug",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"⚡","en":"a thunder god","ja":"雷の神","ko":"천둥의 신","zh":"雷神","yue":"雷神","vi":"thần sấm","th":"เทพแห่งสายฟ้า","id":"dewa petir","hi":"वज्र-देवता","de":"ein Donnergott","fr":"un dieu du tonnerre","it":"un dio del tuono","es":"un dios del trueno","pt":"um deus do trovão","ru":"бог грома","uk":"бог грому","ar":"إله الرعد","he":"אל הרעם","sw":"mungu wa radi"},
@@ -1955,5 +1956,6 @@ WORDS.thunder = {
     ar_sy: ["رعد", "rʕad"],  // Crow, Arabic Manual (Syrian dialect) 1901 "thunder, n. r'ad; v. n. (3rd per. f.) bitira'id" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription [verifier: Crow: 'thunder, n. r'ad'. By Crow's rule (' is 'ain before a vowel) this is rʕad, not raʕd.]
     shy: ["aǧǧay", "adʒːaj"],  // fr.wiktionary (Kaikki frwiktionary dump, Chaoui) aǧǧay "aǧǧay (nom) 'Tonnerre.'" https://fr.wiktionary.org/wiki/aǧǧay; IPA: Orthography: ǧ = /dʒ/, doubled = ː, y = /j/ (row ajjig /aʒːiɡ/, aydi /ajdi/)
     zdj: ["raâɗu", "raãɗu"],  // fr.wiktionary (Shingazidja section) via kaikki.org frwiktionary Shingazidja dump, entry 'raâɗu' "raâɗu — Nom commun (shingazidja): « Coup de tonnerre. » Prononciation \raãɗu\" https://fr.wiktionary.org/wiki/raâɗu; IPA: IPA stated in source (\raãɗu\); note the gloss is 'thunderclap'
+    p_sit: ["*m-bruŋ ~ m-bruk", "m-bruŋ ~ m-bruk"],  // English Wiktionary, Reconstruction:Proto-Sino-Tibetan/m-bruŋ ~ m-bruk (via kaikki.org) "*m-bruŋ ~ m-bruk noun # thunder # dragon" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/m-bruŋ_~_m-bruk; IPA: IPA: row copies the reconstruction letters including alternation notation, as the row's *mə-tu(ŋ~k) → mə-tu(ŋ~k)
   },
 };

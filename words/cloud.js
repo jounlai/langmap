@@ -722,6 +722,8 @@ WORDS.cloud = {
     txb: "plain",
     xto: "plain",
     de_lut: "wulkna",
+    paus: "plain",
+    xqa: "bulit",
   },
   family2: {
     ar: "ghaym",
@@ -1426,5 +1428,7 @@ WORDS.cloud = {
     txb: ["𑀢𑀭𑁆𑀓𑀭𑁆", "tarkər"],  // English Wiktionary Tocharian B tarkär (also in the 'cloud' translation table) "tarkär (m.): cloud" https://en.wiktionary.org/wiki/tark%C3%A4r; IPA: Transliteration: ä=ə as in the row (arɕakərɕa)
     xto: ["𑀢𑀭𑁆𑀓𑀭𑁆", "tərkər"],  // English Wiktionary Tocharian A tärkär (also in the 'cloud' translation table) "tärkär: cloud" https://en.wiktionary.org/wiki/t%C3%A4rk%C3%A4r; IPA: Transliteration: ä=ə as in the row (kompərkənt, ɕəw)
     de_lut: ["Wolcke", "ˈvɔlkə"],  // Luther Bible 1545, 1. Könige 18:44, bibel-online.net "Sihe / Es gehet eine kleine Wolcke auff aus dem Meer / wie eins Mans hand" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_koenige/18/; IPA: Luther's ck spelling = k; final -e = ə as in Rücke /ˈrʏkə/
+    paus: ["*luNuŋ", "luNuŋ"],  // ACD, cognate set 33350 "*luNuŋ cloud ... Pazeh ruluŋ cloud, Proto-Atayalic ruluŋ cloud" https://acd.clld.org/cognatesets/33350; IPA: reconstruction notation copied as row
+    xqa: ["bulït", "bulɯt"],  // Wiktionary Module:Swadesh/data/xqa no. 160 'cloud' = بُلِتْ bulït "m[160] = {{term = "بُلِتْ", tr = "bulït"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ (as Old Turkic row 𐰉𐰆𐰞𐰃𐱃 /bulɯt)
   }
 };

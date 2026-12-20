@@ -745,6 +745,11 @@ WORDS.big = {
     ie: "grandis",
     pi: "megh2s",
     ptrk: "ulug",
+    ptai: "plain",
+    p_hmx: "plain",
+    pban: "plain",
+    txb: "plain",
+    sog: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1467,5 +1472,10 @@ WORDS.big = {
     ie: ["grand", "ɡrand"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'li max grand cité de Hesse' "big | grand" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Monosyllable, regular orthography
     pi: ["महन्त्", "mahant"],  // PTS Pali-English Dictionary (DSAL) "Mahant (adj.) [Vedic mahant ...] great, extensive" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=mahant&searchhws=yes; IPA: same stem as pi_edu big mahant /mahant
     ptrk: ["*ulug", "uluɣ"],  // Wiktionary Reconstruction:Proto-Turkic/ulug (Clauson 136 uluğ) "# big, great ... {{R:trk:Clauson|page=136|uluğ}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/ulug; IPA: row rule g after back vowel=ɣ (*tāg /taːɣ, *sag /saɣ)
+    ptai: ["*ʰluəŋ", "ʰluəŋ"],  // Pittayaporn 2009 via ABVD Proto-Tai (lexibank abvd 698) "Proto-Tai | big | *ʰluəŋ A (also *ɓɯ:k D 'rare')" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone letter dropped; ʰ kept as the row (*ʰlaŋ ʰlaŋ)
+    p_hmx: ["*hljo", "hljo"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | big | *hljo" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: reconstruction letters as IPA
+    pban: ["*-nénè", "-nénè"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 2255 "MAIN 2255 *nénè HL A big — zones A B C D E G H J K L M R" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR adjective stem, tone marks kept
+    txb: ["𑀑𑀭𑁄𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂", "orotstse"],  // IE-CoR, Tocharian B, 'big' "orotstse | oˈrotse | Perfect semantic match in Hittite and Hieroglyphic Luvian ura- 'great'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration rule; tstse spelled as in the row's 𑀫𑁄𑀢𑀭𑁆𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂 motartstse
+    sog: ["mzyx", "mazeːx"],  // IE-CoR, Sogdian, 'big' "mazēx | mazeːχ | mɐzeːχ | mzyx" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; row writes x for χ (xwr- xwar)
   }
 };

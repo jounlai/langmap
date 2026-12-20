@@ -696,6 +696,7 @@ WORDS.liver = {
     txb: "plain",
     arc: "kabid",
     zh_yuan: "gan",
+    xqa: "bagir",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1366,5 +1367,6 @@ WORDS.liver = {
     txb: ["𑀯𑀲𑁆𑀢𑀭𑁆𑀬𑁂", "wəstarje"],  // English Wiktionary Tocharian B wästarye, citing Adams, Dictionary of Tocharian B p. 651 "wästarye (m.): (anatomy) liver" https://en.wiktionary.org/wiki/w%C3%A4starye; IPA: Transliteration as the row does it: ä=ə (arɕakərɕa), y=j
     arc: ["כַּבְדָּא", "kaβdaː"],  // CAL Comprehensive Aramaic Lexicon, lemma kbd N; Targum Onqelos Lev 3:4 "kbd, kbdˀ (kḇeḏ, kaḇdā) n.m./f. liver … Common; TgO Lev3:4 וְיָת חַצרָא דְעַל כַבדָא" https://cal.huc.edu/oneentry.php?lemma=kbd%20N&cits=all; IPA: CAL vocalisation kaḇdā; row writes ḇ as β (ɡuβnaː), emphatic -ā as aː
     zh_yuan: ["肝", "kan"],  // 韻典網 ytenx 中原音韻 (1324): 肝 in 干小韻, 見母, 寒山開, 陰平 "肝 中原音韻干小韻 … 聲母 見 韻母 寒山開" https://ytenx.org/trngyan/dzih/%E8%82%9D/; IPA: Same 小韻 (干) as the row's 乾 /kan/
+    xqa: ["bağır", "baɣɯr"],  // Clauson 1972, s.v. bağır "Xak. bağır al-kabid 'the liver'; and a man who obeys nobody is called bedük bağırlığ ... Kaş. I 360" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ğ = ɣ, ı = ɯ as in the row (adhığ /aðɯɣ)
   }
 };

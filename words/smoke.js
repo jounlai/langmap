@@ -709,6 +709,10 @@ WORDS.smoke = {
     ik: "plain",
     ale: "plain",
     cop: "plain",
+    paus: "plain",
+    ofs: "raukiz",
+    ko_em: "plain",
+    gez: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1385,5 +1389,9 @@ WORDS.smoke = {
     ik: ["isiq", "isiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "isiq n. 1) smoke (of fire). 2) cold fog that comes into house when the door is opened" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography
     ale: ["waĝix̂", "waʁiχ"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 64 "64 waɡ̂ix̂ | hwaĝix̂ | smoke" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row rule: ĝ → ʁ, x̂ → χ (cf. chidĝilix /tʃiðʁilix/)
     cop: ["ⲕⲁⲡⲛⲟⲥ", "kapnos"],  // Coptic Dictionary Online, entry C9300 "ⲕⲁⲡⲛⲟⲥ N 'smoke' (S, A, F); the most frequent Coptic word for smoke (Greek loan, like the row's ⲕⲏⲧⲟⲥ whale)" https://coptic-dictionary.org/entry.cgi?tla=C9300; IPA: Letter-by-letter, Greek loan read as in row ⲕⲏⲧⲟⲥ keːtos
+    paus: ["*qebel", "qebel"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 27711 "PAN *qebel 'smoke' - Proto-Rukai əbəɭə 'smoke', Tboli kebel 'smoke, steam', Maranao bel 'smoke'" https://acd.clld.org/cognatesets/27711; IPA: Row convention: reconstruction without asterisk, e kept as in row *beRas /beRas/
+    ofs: ["rēk", "reːk"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_r.html), s.v. rêk "rêk 6, afries., st. M. (a?, i?): nhd. Rauch; ne. smoke (N.); Hw.: vgl. an. reykr, ae. rēc, as. rôk*, ahd. rouh" https://www.koeblergerhard.de/afries/afries_r.html; IPA: Row writes Köbler's circumflex long vowel with macron (wêden -> wēden /ˈweːden/), so rêk -> rēk /reːk/
+    ko_em: ["내", "nɛ"],  // 우리말어휘역사사전 (NIKL), 내 'smoke' (etymNo 1638) "내 의 옛말인 ᄂᆡ 는 15세기부터 나타난다 ... ᄂᆡ 는 이 변화를 좀 더 일찍 겪어서 16세기부터 내 로 나타나서 현재까지 이어진다 (뜻풀이: 물건이 탈 때에 일어나는 부옇고 매운 기운; 내 16·17세기 용례 있음)" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=1638; IPA: Row ㅐ = ɛ (새 /sɛ/, 개 /kɛ/)
+    gez: ["ጢስ", "tʼiːs"],  // Leslau, Comparative Dictionary of Geʿez (1987), root ṭys (archive.org djvu text) "ṭys, ṭesa (yəṭis) 'smoke' (intr.) ... ʾaṭesa 'emit smoke, produce smoke'; ṭis 'smoke' (n)" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel; ejective as row ቀ /kʼ/, ፀ /tsʼ/; i long as row ጸሊም /sˤalliːm/
   }
 };

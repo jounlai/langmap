@@ -647,6 +647,13 @@ WORDS.skin = {
     szy: "plain",
     chy: "plain",
     vot: "plain",
+    psem: "plain",
+    p_dra: "plain",
+    ko_mid: "plain",
+    ko_em: "plain",
+    ja_heian: "fu",
+    txb: "plain",
+    xto: "plain",
   },
   family2: {
     tr: "teri",
@@ -1262,5 +1269,12 @@ WORDS.skin = {
     szy: ["banges", "baŋəs"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "banges | 皮膚" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ, e=ə
     chy: ["vóhtáne", "vóhtáne"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "vóhtáne ni. skin, flesh. Plural vóhtánėstse. na-vóhtáne my skin. Etym: cf *natehkwe·pyi (P)" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule
     vot: ["nahkõ", "ˈnahkɑ"],  // English Wiktionary nahkõ (Votic), ref. VKS nahka "From Proto-Finnic *nahka. Noun: 1. skin 2. leather. /ˈnɑhkɑ/" https://en.wiktionary.org/wiki/nahkõ; IPA: Wiktionary IPA in row style (row writes a, final õ → ɑ, cf. sulkõ /ˈsulkɑ/)
+    psem: ["*mašk-", "maʃk"],  // Wiktionary Reconstruction:Proto-Semitic/mašk- "From Proto-Afroasiatic *masak-. Compare Egyptian mskꜣ (skin, hide, leather) ... *mašk- m skin" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/mašk-; IPA: row rule š→ʃ, hyphen dropped; cf. Akkadian row maškum
+    p_dra: ["*tōl", "toːl"],  // Krishnamurti 2003, The Dravidian Languages p. 528; Burrow & Emeneau DEDR s.v. tōl (via Wiktionary Reconstruction:Proto-Dravidian/tōl) "*tōl skin ... Tamil தோல் (tōl), Malayalam തോൽ (tōl), Telugu తోలు (tōlu)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/tōl; IPA: row rule macron→ː (*kēḷ- /keːɭ)
+    ko_mid: ["갗", "kats"],  // Wiktionary 갗: Hunminjeong'eum haerye 1446, Middle Korean 갗 (Yale kàch) "first attested in the Hunminjeong'eum haerye (訓民正音解例), 1446, as Middle Korean 갗 (Yale: kàch) ... skin, leather" https://en.wiktionary.org/wiki/갗; IPA: low tone = no dot; final ㅊ → ts as row ·졎 /tsjəts
+    ko_em: ["가죽", "kadʑuk"],  // Wiktionary 가죽: Eonhae taesan jibyo 1608, Early Modern Korean 가죽 (Yale kacwuk) "Also attested in the Eonhae taesan jibyo (諺解胎産集要), 1608, as Early Modern Korean 가죽 (Yale: kacwuk). Probably a doublet of Middle Korean 갗 (kach, skin, leather)" https://en.wiktionary.org/wiki/가죽; IPA: row voices intervocalic stops and ㅈ→dʑ (마시다 /maɕida, 녀ᄌᆞ /njədʑa)
+    ja_heian: ["膚", "ɸadaɸe"],  // 精選版 日本国語大辞典 (kotobank) はだ‐え〔‥へ〕【肌・膚】, 初出 観智院本三宝絵 984 "はだ‐え ‥へ 【肌・膚】〘名詞〙① 人や獣類のからだの表面をおおう皮。はだ。〔新訳華厳経音義私記（794）〕[初出の実例]「身きよくしてはたえうるはしきは」(観智院本三宝絵（984）下)" https://kotobank.jp/word/肌-471978; IPA: historical kana はだへ; row renders は/へ with ɸ (花 /ɸana, 屁 /ɸe)
+    txb: ["𑀏𑀯𑁂", "ewe"],  // Wiktionary Tocharian B ewe (Adams 2013 pp. 103-104) "Tocharian B ... Noun ewe (anatomy) skin, hide; leather ... Adams, A Dictionary of Tocharian B, pages 103-104" https://en.wiktionary.org/wiki/ewe; IPA: transliteration read letter by letter
+    xto: ["𑀬𑀢𑁆𑀲𑁆", "jats"],  // Wiktionary Module:Swadesh/data/xto no. 62 'skin' = yats "m[62] = {{term = "yats"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: y = j, ts cluster with viramas as row (𑀓𑁆𑀮𑁄𑀢𑁆𑀲𑁆 /klots)
   }
 };

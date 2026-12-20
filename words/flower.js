@@ -708,6 +708,9 @@ WORDS.flower = {
     dng: "hua",
     txb: "plain",
     he_mis: "plain",
+    paus: "buna",
+    gez: "plain",
+    el_kath: "plain",
   },
   family2: {
     ku: "gul",
@@ -1386,5 +1389,8 @@ WORDS.flower = {
     dng: ["хуа", "xua˨˦"],  // English Wiktionary хуа (Dungan) 'flower'; 花 zh-pron Han Map 花 dng cell xua˨˦ "хуа — Cognate to Standard Mandarin 花. Noun: flower" IPA: tone 1 per Wiktionary 花 zh-pron → ˨˦, as in Han Map dng 花 /xua˨˦/
     txb: ["𑀧𑁆𑀬𑀸𑀧𑁆𑀬𑁄", "pjaːpjo"],  // en.wiktionary pyāpyo (Tocharian B); also in English 'flower' translation table "pyāpyo (Tocharian B) Noun (f): flower"; IPA: Row Brahmi translit rule (y→j, ā→aː, o→o)
     he_mis: ["פרח", "ˈperaħ"],  // Jastrow (Sefaria lexicon) s.v. פֶּרַח "פֶּרַח ... blossom, flower, an ornament in the shape of a flower. Gen. R. s. 91 ... Kel. XI, 7"; IPA: Row convention segholate stress, ח→ħ (שחור /ʃaˈħor/)
+    paus: ["*buŋa", "buŋa"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 25826 "PAN *buŋa 'flower, blossom' - Kanakanabu buŋa-buŋa 'flower'; PMP buŋa 'flower, blossom; to flower, bear flowers'" https://acd.clld.org/cognatesets/25826; IPA: Row convention: reconstruction without asterisk
+    gez: ["ጽጌ", "sˤəɡeː"],  // Leslau, Comparative Dictionary of Geʿez (1987), root ṣgy (archive.org djvu text) "ṣəge (pl. ṣəgeyāt, ṣəgayat) 'flower, bloom'; (ṣəge rada 'rose'); (ṣəge dəngʷəllāt 'lily'); Amh. ṣəgge 'flower'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Row ṣ = sˤ (ጸሊም /sˤalliːm/, መጽሐፍ /masˤħaf/); e long as row ቤት /beːt/
+    el_kath: ["ἄνθος", "ˈanθos"],  // LSJ via Logeion (also el.wiktionary άνθος) "ἄνθος (A), ους, τό ... blossom, flower, πέτονται ἐπʼ ἄνθεσιν εἰαρινοῖσιν Il. 2.89" https://logeion.uchicago.edu/ἄνθος; IPA: Modern Greek reading of the learned spelling as the row (φλοιός /fliˈos/, νέφος /ˈnefos/); θ = θ
   }
 };

@@ -647,6 +647,8 @@ WORDS.knee = {
     it_dan: "genu",
     es_sgl: "rotella",
     pura: "polwe",
+    p_jpn: "pinsa",
+    kaw: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1259,5 +1261,7 @@ WORDS.knee = {
     it_dan: ["ginocchio", "dʒiˈnɔkkjo"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Purg. IV 'sedeva e abbracciava le ginocchia'; Inf. 'gridò: «Fa, fa che le ginocchia cali.»' (plural of ginocchio)" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Row style (geminates written double, open ɔ as in ˈbwɔno); singular lemma of attested plural ginocchia
     es_sgl: ["rodilla", "roˈðiʎa"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "'se hincó de rodillas ante él, diciéndole' (I, 3)" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row rules: initial r trill, intervocalic d = ð, Golden Age ll = ʎ
     pura: ["*polwe", "polwe"],  // Wiktionary Reconstruction:Proto-Uralic/polwe (via kaikki.org); UEW/Sammallahti form "*polwe noun 'knee' — descendants Proto-Finnic *polvi, Proto-Sami *puolvë, Proto-Mordvinic *pəl-, Proto-Samoyedic *puəj-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/polwe; IPA: Row style letters = IPA (cf. *wasa wasa, *joke joke)
+    p_jpn: ["*pinsa", "pinsa"],  // English Wiktionary, Reconstruction:Proto-Japonic/pinsa (via kaikki.org) "*pinsa noun # foot, leg # knee" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pinsa; IPA: IPA: row copies the reconstruction letters (as *pana → pana)
+    kaw: ["ꦢꦼꦏꦸꦁ", "dəkuŋ"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 384:6 "dĕkuṅ 384:6 knee (distinct from tūr?); aṅdĕkuṅ, dinĕkuṅ 1. to strike with the knee 2. to kneel?" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=dĕkuṅ; IPA: Old Javanese romanization read as the row does (ĕ = ə as ꦒꦼꦒꦼꦠ꧀ ɡəɡət, ṅ = ŋ as ꦄꦒꦼꦁ aɡəŋ)
   }
 };

@@ -699,6 +699,11 @@ WORDS.belly = {
     hy_grab: "plain",
     la_late: "venter",
     el_kath: "plain",
+    arc: "plain",
+    ptai: "dwung",
+    pban: "bumo",
+    ave: "uderos",
+    xto: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1386,5 +1391,10 @@ WORDS.belly = {
     hy_grab: ["փոր", "pʰoɾ"],  // Wiktionary Old Armenian 'փոր' (Ačaṙyan HAB IV 518–519; Job 21:24) "# belly, abdomen, paunch; womb, bowels ... Փոր նորա լի է ճարպով" https://en.wiktionary.org/wiki/փոր; IPA: row rule փ=pʰ, ր=ɾ (փետուր /pʰetuɾ)
     la_late: ["venter", "ˈβɛnter"],  // Lewis & Short via Wiktionary Latin 'venter' "# literal: the belly; a paunch, maw" https://en.wiktionary.org/wiki/venter#Latin; IPA: row rule v=β, short e=ɛ (ventus /ˈβɛntos)
     el_kath: ["κοιλία", "ciˈlia"],  // LSJ via Wiktionary Ancient Greek 'κοιλία' "# the large hollow or cavity of the body, belly, abdomen, stomach" https://en.wiktionary.org/wiki/κοιλία; IPA: row modern-reading rule (κ before i = c as κέρας /ˈceras; οι=i)
+    arc: ["כַּרְסָא", "karsaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma krs N "krs, krsˀ (kres, karsā) n.f. abdomen ... Gal, PTA, CPA, Syr, JBA, LJLA" https://cal.huc.edu/oneentry.php?lemma=krs%20N&cits=all; IPA: CAL vocalisation karsā; emphatic state -aː as the row (laħmaː)
+    ptai: ["*dwuːŋ", "dwuːŋ"],  // Pittayaporn 2009 via ABVD Proto-Tai (lexibank abvd 698) "Proto-Tai | belly | *dwu:ŋ C" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone letter dropped, : written ː as the row (*mwɯː)
+    pban: ["*-bùmò", "-bùmò"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 375 "MAIN 375 *bùmò LL N 5/6 belly, abdomen; pregnancy — zones A B H K L M R" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR form as stem; the alternative *tʊ̀mbò (3060, zones E G N P S) also exists
+    ave: ["𐬎𐬛𐬀𐬭𐬀", "udara"],  // IE-CoR, Avestan: Younger, 'belly' "udara- | udara | 𐬎𐬛𐬀𐬭𐬀 | Only in compound udarō.θrąsa-; but this may be accidental" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; stem as the row writes nouns (pad, zam)
+    xto: ["𑀓𑀸𑀢𑁆𑀲𑁆", "kaːts"],  // IE-CoR, Tocharian A, 'belly' "kāts | kats" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration rule ā = aː (𑀫𑀸𑀓𑁆 maːk); ts = 𑀢𑁆𑀲 as row 𑀢𑁆𑀲𑀭𑁆 tsar
   }
 };

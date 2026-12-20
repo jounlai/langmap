@@ -601,6 +601,10 @@ WORDS.nail = {
     bla: "plain",
     el_kath: "noghs",
     paus: "kuskus",
+    zh_tang: "plain",
+    arc: "tupr",
+    txb: "plain",
+    xqa: "tirngak",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1171,5 +1175,9 @@ WORDS.nail = {
     bla: ["awóʼtaanookitsis", "awóʔtaːnoːkitsis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nan | awó’taanookitsis | nail of the toe or finger"; IPA: Row rule: ʼ → ʔ, double vowel → long
     el_kath: ["ὄνυξ", "ˈoniks"],  // Bailly / LSJ via Logeion (s.v. ὄνυξ) "ὄνυξ, υχος (ὁ) I ongle, c. à d. 1 ongle chez l'homme" https://anastrophe.uchicago.edu/logeion-api/detail?w=ὄνυξ; IPA: row Modern Greek reading: υ→i, ξ→ks (κόκκυξ ˈkociks)
     paus: ["*kuSkuS", "kuSkuS"],  // Blust & Trussel ACD no. 30315 (cited on en.Wiktionary Reconstruction:Proto-Austronesian/kuSkuS) "# nail (on fingers and toes) — {{R:map:ACD|kuSkuS|30315}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austronesian/kuSkuS; IPA: row keeps S as written (*Sapuy Sapuy)
+    zh_tang: ["爪", "ʈʂaɨw"],  // Wiktionary 爪, Middle Chinese table (側絞切; Pulleyblank /ʈ͡ʂaɨw X/) "Fanqie 側絞切 | Baxter tsraewX | ... Edwin Pulleyblank /ʈ͡ʂaɨw X/" https://en.wiktionary.org/wiki/爪; IPA: Pulleyblank EMC, tone letter and tie bar dropped as row (沙 ʂaɨ, 頸 kiajŋ); 爪 is the Classical word for finger/toe nail
+    arc: ["טֶפְרָא", "tˤefraː"],  // CAL ṭpr, ṭprˀ (ṭp̄ar, ṭep̄rā) n.f. 'fingernail, toenail' "ṭpr, ṭprˀ (ṭp̄ar, ṭep̄rā) n.f. fingernail, toenail ... Common Aramaic ... Dan 4:30 וְטִפְרוֹהִי כְצִפְּרִין" https://cal.huc.edu/oneentry.php?lemma=%2Bpr%20N&cits=all; IPA: emphatic state ṭep̄rā; ṭ→tˤ, spirant p→f as row (קוֹפָא /qoːfaː); matches Syriac row ܛܦܪܐ /tˤefraː
+    txb: ["𑀫𑁂𑀓𑁆𑀯", "mekwa"],  // Wiktionary Tocharian B mekwa (Adams 2013) "From Proto-Tocharian *mekwā (compare Tocharian A maku) ... Noun mekwa f pl (anatomy) nails, fingernails" https://en.wiktionary.org/wiki/mekwa; IPA: final -a with inherent vowel as row (𑀫𑀸𑀓 /maːka)
+    xqa: ["tïrŋaq", "tɯrŋaq"],  // Wiktionary Module:Swadesh/data/xqa no. 79 'fingernail' = تِرْنْغَقْ tïrŋaq "m[79] = {{term = "تِرْنْغَقْ", tr = "tïrŋaq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ, ŋ and q kept
   }
 };

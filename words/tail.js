@@ -661,6 +661,11 @@ WORDS.tail = {
     orv: "xvost",
     cop: "plain",
     psem: "danab",
+    paus: "ikur",
+    zh_yuan: "wei",
+    ko_mid: "plain",
+    txb: "plain",
+    pura: "ponce",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1301,5 +1306,10 @@ WORDS.tail = {
     orv: ["хвостъ", "xvostŭ"],  // Wiktionary "** IPA: row rule (громъ /ɡromŭ),
     cop: ["ⲥⲁⲧ", "sat"],  // Coptic Dictionary Online C3760 (Crum CD 358b) "ⲥⲁⲧ (S, B), N, 'tail'; Egyptian sd 'Schwanz'" https://coptic-dictionary.org/entry.cgi?tla=C3760; IPA: row letter-value rule (ⲧⲁⲡ /tap)
     psem: ["*ḏanab-", "ðanab"],  // Wiktionary Reconstruction:Proto-Semitic/ḏanab- (SED I 60–61 No. 64) "# tail ... {{R:sem-pro:SED|volume=1|pages=60–61 Nr. 64}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/ḏanab-; IPA: row rule ḏ=ð (*ʔuḏn- /ʔuðn)
+    paus: ["*ikuR", "ikuR"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 26455 "PAN *ikuR "tail" (doublets *ikuŋ, *kikuR)" https://acd.clld.org/cognatesets/26455; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
+    zh_yuan: ["尾", "ʋui"],  // ytenx 韻典網, 中原音韻 (1324) 字 entry 尾 "尾 中原音韻尾小韻 序號1123 聲母 微 韻母 齊微合 聲調 上聲" https://ytenx.org/trngyan/dzih/尾; IPA: 微 initial as the row's 萬 ʋan; 齊微合 final ui as the row's 水 ʂui / 背 pui; no tones
+    ko_mid: ["ᄭᅩ·리", "skoɾi"],  // English Wiktionary, Korean 꼬리 etymology; Middle Korean ᄭᅩ리 (kaikki.org Middle Korean) "꼬리: {{ko-etym-native|ws|ᄭᅩ리〮|skwòlí}} (Worin seokbo 1459); Middle Korean ᄭᅩ리 "tail" /sko.li/ [(s)k͈ò.ɾí]" https://en.wiktionary.org/wiki/꼬리; IPA: skwòlí: low-high, dot before the high syllable as the row's 모·도 (mwòtwó); ㅅ-cluster written s as ·ᄲᅧ spjə; intervocalic ㄹ = ɾ as 프르다 pʰɨɾɨta
+    txb: ["𑀧𑀓𑁄", "pako"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), pako "pako noun # tail # chowrie; compare Armenian պոչ" https://en.wiktionary.org/wiki/pako; IPA: pa-ko; plain transliteration as the row (𑀓𑀸𑀢𑁆𑀲𑁄 kaːtso)
+    pura: ["*ponče", "pontʃe"],  // English Wiktionary, Reconstruction:Proto-Uralic/ponče (via kaikki.org; 5 descendants) "*ponče noun "tail"" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/ponče; IPA: č = tʃ as the row's *künče kyntʃe
   }
 };

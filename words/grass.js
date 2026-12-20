@@ -693,6 +693,7 @@ WORDS.grass = {
     p_toc: "plain",
     arc: "plain",
     he_mis: "plain",
+    paus: "plain",
   },
   family2: {
     pt: "plain",
@@ -1356,5 +1357,6 @@ WORDS.grass = {
     p_toc: ["*ātŭyā", "aːtujaː"],  // en.wiktionary Reconstruction:Proto-Tocharian/ātŭyā, citing Adams 2013 s.v. atiyo pp. 9-10 "*ātŭyā Noun (f): grass. Descendants: Tocharian A āti, Tocharian B atiyo"; IPA: Row rule: ā→aː, ŭ→u (as *pŭwār /puwaːr/), y→j
     arc: ["עִסְבָּא", "ʕisbaː"],  // Jastrow, Dictionary of the Targumim, Talmud Babli and Yerushalmi (via Sefaria lexicon) s.v. עִסְבָּא "עִסְבָּא = h. עֵשֶׂב, herb, plants. Targ. Gen. I, 29. Targ. Ps. XXXVII, 2. Ib. XC, 5"; IPA: Pointed form read like the row's מַיָּא /majjaː/, אִמָּא /ʔimmaː/ (emphatic -aː)
     he_mis: ["עשב", "ˈʕesev"],  // Jastrow (Sefaria lexicon) s.v. עֵשֶׂב "עֵשֶׂב (b. h.) herb, plant, grass. Gen. R. s. 10 ... Kil. V, 7"; IPA: Row convention: segholate stress and spirant b→v as ספר /ˈsefer/, כלב /kelev/; ע→ʕ as עוף /ʕof/
+    paus: ["*Cemel", "Cemel"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 29899 "PAN *Cemel "grass, herbs; medicine"" https://acd.clld.org/cognatesets/29899; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
   }
 };

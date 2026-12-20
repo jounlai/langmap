@@ -608,6 +608,11 @@ WORDS.horn = {
     orv: "ragas",
     pura: "sarwe",
     pban: "plain",
+    arc: "qarn",
+    paus: "plain",
+    ave: "kerh",
+    txb: "plain",
+    hit: "kerh",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1193,5 +1198,10 @@ WORDS.horn = {
     orv: ["рогъ", "roɡŭ"],  // en.Wiktionary Proto-Slavic (Derksen EDSIL 438; Vasmer) descendants: orv рогъ; OCS рогъ 'horn' (GORAZD) "** ... # horn" IPA: row rule (котъ kotŭ)
     pura: ["*śarwe", "ɕarwe"],  // en.Wiktionary Reconstruction:Proto-Uralic/śarwe citing UEW, Aikio 2016, HPUL, Uralonet 978 "# antler, horn ... May have replaced *aŋtɜ 'horn' in all European branches" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/śarwe; IPA: row rule ś→ɕ (*śilmä ɕilmæ, *śata ɕata)
     pban: ["*mʊ̀céngò", "mʊ̀cénɡò"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 555 (via en.Wiktionary Reconstruction:Proto-Bantu/mʊ̀céngò) "{{bnt-noun|3|4}} # horn" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/mʊ̀céngò; IPA: row writes g as ɡ (*ìbɪ̀ngʊ̀ ìbɪ̀nɡʊ̀)
+    arc: ["קַרְנָא", "qarnaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma qrn N "qrn, qrnˀ (qre/an, qarnā) n.f. horn; angle 1 horn Common Aramaic ... BT Yom 50a bqrnyh 'by its horns' [the ox]" https://cal.huc.edu/oneentry.php?lemma=qrn%20N&cits=all; IPA: CAL vocalisation qarnā; row emphatic state -aː
+    paus: ["*uReŋ", "uRəŋ"],  // ACD online, set 32528 "PAN *uReŋ horn of an animal — Seediq uruŋ 'horn', Pazeh uxuŋ 'horn of deer, cow or goat', Itbayaten oroŋ, Kenyah uəŋ" https://acd.clld.org/cognatesets/32528; IPA: e = ə as the row's *Sepat səpat; R kept. ACD also has Formosan-only *sequŋ 'horn'; the wider set is used
+    ave: ["𐬯𐬭𐬏", "sruː"],  // IE-CoR, Avestan: Younger, 'horn' "srū | sruː | 𐬯𐬭𐬏 | also means "nail"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
+    txb: ["𑀓𑁆𑀭𑁄𑀭𑀻𑀬", "kroriːja"],  // IE-CoR, Tocharian B, 'horn' "krorīya* | kroˈrəja | Attested in acc. krorīyai; ... Generally taken from the family of *k̂rh₂sn- 'horn'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration rule ī = iː, y = j
+    hit: ["𒅗𒊏𒀀𒉿𒅈", "karaːwar"],  // IE-CoR, Hittite, 'horn' (citing HW² K 139-144) "karāu̯ar / karaun- | native ka-ra-a-u̯a-ar | Cf. HW² K 139-144 s.v. karawar 'Gehörn, Horn'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: plene a-a written aː as row (𒉿𒀀𒆠 waːki)
   }
 };

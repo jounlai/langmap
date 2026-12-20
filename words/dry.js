@@ -630,6 +630,12 @@ WORDS.dry = {
     arc: "plain",
     cu: "sausos",
     ptai: "plain",
+    ko_mid: "plain",
+    nci: "plain",
+    paus: "plain",
+    p_hmx: "plain",
+    ave: "suskas",
+    hit: "plain",
   },
   family2: {
     it: "plain",
@@ -1228,5 +1234,11 @@ WORDS.dry = {
     arc: ["יַבִּישָׁא", "jabbiːʃaː"],  // Comprehensive Aramaic Lexicon, ybyš A "ybyš (yabbīš) adj. dry — Common (except OA, OfA, BA); TgJ Joel 2:5 קַשָא יַבִישָא 'dry straw'" https://cal.huc.edu/oneentry.php?lemma=yby%24%20A&cits=all; IPA: CAL vocalization yabbīš, emphatic -ā as attested in TgJ
     cu: ["соухъ", "suxŭ"],  // Wiktionary Old Church Slavonic соухъ (via kaikki.org wiktextract) "соухъ adj 'dry' — from Proto-Slavic from Proto-Balto-Slavic *saušás, from PIE *h₂sowsós" IPA: Row conventions: оу = u (оубити ubiti), ъ = ŭ (добръ dobrŭ)
     ptai: ["*ʰreːŋ", "ʰreːŋ"],  // Wiktionary Thai แห้ง, citing Pittayaporn 2009 p. 345 "แห้ง — From Proto-Tai *ʰreːŋꟲ 'dried up'. Ref: Pittayaporn (2009) The Phonology of Proto-Tai, p. 345" https://en.wiktionary.org/wiki/แห้ง; IPA: Row drops tone letters, keeps ʰ (cf. *ʰmaː ʰmaː)
+    ko_mid: ["ᄆᆞᄅᆞ다", "mʌɾʌta"],  // 우리말어휘역사사전 (NIKL), 마르다 1 "‘마르다’의 옛말 ‘ᄆᆞᄅᆞ다’는 15세기부터 나타난다 ... 「ᄉᆞᆫᄌᆡ ᄆᆞᄅᆞᆫ ᄒᆞᆯᄀᆞᆯ 보면」≪1459 월인석보 15:53ㄱ≫ (여전히 마른 흙을 보면)" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=5691&searchWord=%EB%A7%88%EB%A5%B4%EB%8B%A4; IPA: row rules: ㆍ = ʌ (ᄎᆞ다 tsʰʌta), intervocalic ㄹ = ɾ (머·리 məɾi), 다 = ta; source gives no tone marks so none added (as row 검다, 덥다); modern ko row uses 마르다 for this word
+    nci: ["huācqui", "ˈwaːkki"],  // Online Nahuatl Dictionary (Wired Humanities), huacqui — Molina 1571 and Karttunen 1992 "Alonso de Molina: uacqui. cosa seca, enxuta, o emmagrecida ... Frances Karttunen: HUĀCQUI something dry, desiccated ... IPAspelling: wɑːkki" https://nahuatl.wired-humanities.org/content/huacqui; IPA: source IPA wɑːkki; row writes a for ɑ and penultimate stress (totōnqui toˈtoːnki)
+    paus: ["*keRaŋ", "kəRaŋ"],  // ACD online, set 30983 (*keRaŋ₃) "PAN *keRaŋ₃ dry — Kankanaey kegáŋ 'dried up', Sangir kahaŋ 'dry', Toba Batak horaŋ 'dry, rainless', Leti kerna 'dry'; POC *koRaŋ 'dried up'" https://acd.clld.org/cognatesets/30983; IPA: ACD e = schwa, written ə in IPA as the row (*Sepat səpat); R kept as in the row
+    p_hmx: ["*Khæwˣ", "Kʰæw"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | dry | *KhæwX" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone X written ˣ and dropped from IPA, h → ʰ as the row (*ntshjamˣ ntsʰjam); cover symbol K kept as row *N-Kəjˣ
+    ave: ["𐬵𐬎𐬱𐬐𐬀", "huʃka"],  // IE-CoR, Avestan: Younger, 'dry' "huška | huʃka | 𐬵𐬎𐬱𐬐𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
+    hit: ["𒄩𒋫𒀭𒍝", "xaːtants"],  // IE-CoR, Hittite, 'dry' (citing HW² Ḫ 478-482) "ḫātant- | native ḫa-ta-an-za | Cf. HW² Ḫ 478-482 s.v. ḫat- 'aus/vertrocknen' with ptcp ḫatant- 'trocken, getrocknet'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: nom. sg. -anza = -ants as the row's 𒄷𒌋𒈠𒀭𒍝 xuːmants; ḫ = x; length from lemma ḫātant-
   }
 };

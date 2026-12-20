@@ -567,6 +567,13 @@ WORDS.many = {
     gez: "plain",
     cop: "plain",
     gmh: "polhus",
+    zh_tang: "duo",
+    ko_mid: "plain",
+    arc: "plain",
+    syc: "plain",
+    sux: "plain",
+    akk: "plain",
+    xqa: "kop",
   },
   family2: {
     sk: "managaz",
@@ -1107,5 +1114,12 @@ WORDS.many = {
     gez: ["ብዙኅ", "bəzuχ"],  // en.wiktionary ብዙኅ (Ge'ez), ref. Dillmann Lexicon s.v. ብዙኅ "ብዙኅ Adjective: much; (people) many"; IPA: Row convention ኅ→χ (ኅብስት /χəbəst/), 6th-order ብ→bə, ዙ→zu
     cop: ["ϩⲁϩ", "hah"],  // Coptic Dictionary Online (TLA) C7021 ϩⲁϩ "ϩⲁϩ N 'many, much'"; IPA: Row convention ϩ→h (ϩⲏ /heː/, ⲕⲁϩ /kah/)
     gmh: ["vil", "fil"],  // Lexer, Mittelhochdeutsches Handwörterbuch III 348 (woerterbuchnetz lemma V03679) "vil — adj. adv. (Lexer 3,348,52)"; IPA: Row convention v→f (vogel /ˈfoɡəl/), short i
+    zh_tang: ["多", "ta"],  // Wiktionary 多, Middle Chinese table (得何切; Pulleyblank /ta/) "Fanqie 得何切 | Baxter ta | ... Edwin Pulleyblank /ta/" https://en.wiktionary.org/wiki/多; IPA: Pulleyblank EMC as row
+    ko_mid: ["·하·다", "hata"],  // Wiktionary Middle Korean 하〮다〮 (hátá), quoting Hunminjeongeum eonhae 1459 "Middle Korean ... ⫽ha H! tá⫽ ... 하〮다〮 (hátá) (infinitive 하〮, sequential 하〮니〮) to be big; to be many ... 1459, Hunminjeongeum eonhae" https://en.wiktionary.org/wiki/하다; IPA: row writes tone dots before syllables and plain jamo values (·크·다 /kʰɨta)
+    arc: ["סַגִּי", "saɡɡiː"],  // CAL sgy, śgyˀ (śaggīˀ → saggī) adj./adv. 'many, much' "sgy, śgyˀ (śaggīˀ -> saggī) adj./adv. many, much ... Common (except: OA) ... Dan 2:6 וִיקָר שַׂגִּיא" https://cal.huc.edu/oneentry.php?lemma=sgy%20A&cits=all; IPA: CAL vocalisation saggī; gemination written as row (רַבָּא /rabbaː)
+    syc: ["ܣܓܝ", "saɡɡiː"],  // CAL sgy (śaggīˀ → saggī) adj./adv. 'many, much' (Common Aramaic, incl. Syriac) "sgy, śgyˀ (śaggīˀ -> saggī) adj./adv. many, much ... Common (except: OA)" https://cal.huc.edu/oneentry.php?lemma=sgy%20A&cits=all; IPA: CAL vocalisation saggī; gemination as row ܪܒܐ /rabbaː
+    sux: ["𒊹", "ʃar"],  // Wiktionary 𒊹 (Sumerian šar₂); Swadesh/data/sux no. 18 'many' = 𒊹 "Numeral 𒊹 • (šar₂ /šar/) three thousand six hundred (3,600); totality, world; many" https://en.wiktionary.org/wiki/𒊹; IPA: reading šar, š→ʃ as row
+    akk: ["𒈠𒁺𒌝", "maːdum"],  // Wiktionary Module:Swadesh/data/akk no. 18 'many' = mādum /ˈmaː.dum/; assyrianlanguages.org: 'mādu (adj.) many, numerous' "m[18] = {{term = "mādum<notes:masculine>", ipa = "/ˈmaː.dum/"}}; dictionary: "mādu [ḪI.A.(MEŠ)] (adj.; f. mattu) many, numerous"" https://en.wiktionary.org/wiki/Module:Swadesh/data/akk; IPA: IPA from the module (/ˈmaː.dum/, stress dropped as row); cuneiform built CV by CV (ma-du-um) like the row's a-ka-lu
+    xqa: ["köp", "køp"],  // Wiktionary Module:Swadesh/data/xqa no. 18 'many' = كُبْ köp, اُكُوشْ üküš "m[18] = {{term = "كُبْ", tr = "köp"}, {term = "اُكُوشْ", tr = "üküš"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ö = ø; first listed form taken
   }
 };

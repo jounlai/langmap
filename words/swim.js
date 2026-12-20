@@ -546,6 +546,8 @@ WORDS.swim = {
     cop: "plain",
     it_dan: "sneh",
     es_sgl: "sneh",
+    ja_heian: "plain",
+    xqa: "yuz",
   },
   family2: {
     wuu_jh: "you",
@@ -1057,5 +1059,7 @@ WORDS.swim = {
     cop: ["ⲛⲏⲏⲃⲉ", "neːbe"],  // Coptic Dictionary Online (Crum-based), entry C2429 "ⲛⲏⲏⲃⲉ V — 'swim, float'; forms ⲛⲏⲏⲃⲉ/ⲛⲏⲃⲉ (S), ⲛⲏⲃⲓ (B)" https://coptic-dictionary.org/entry.cgi?tla=C2429; IPA: Row's Sahidic letter values: doubled ⲏⲏ = eː (cf. ⲙⲟⲟⲩ moːu, ϩⲏⲧ heːt), final ⲉ = e
     it_dan: ["notare", "noˈtare"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. XXI 49 'qui si nuota altrimenti che nel Serchio!'; Inf. XVII 115 'Ella sen va notando lenta lenta'" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Row's Italian IPA style (ˈfreddo, manˈdʒare); unstressed o in infinitive
     es_sgl: ["nadar", "naˈðaɾ"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "'digo que ha de saber nadar como dicen que nadaba el peje Nicolás' (II, 18)" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row rules: intervocalic d = ð (madre ˈmaðɾe), final r = ɾ (comer koˈmeɾ)
+    ja_heian: ["泳ぐ", "ojoɡu"],  // 精選版 日本国語大辞典 (kotobank) およ・ぐ【泳・游】, 初出 源氏物語 手習 "およ・ぐ【泳・游】〘自動詞ガ五（四）〙(古くは「およく」ともいったか) ① 人や動物が手足やひれなどを動かして、水中・水面を進む。[初出の実例]「池にをよく魚…」(源氏物語（1001‐14頃）手習)" https://kotobank.jp/word/泳ぐ-455120; IPA: kana reading with row rules y→j (雪 /juki), g→ɡ; Nikkoku notes an older variant およく
+    xqa: ["yüz-", "jyz"],  // Wiktionary Module:Swadesh/data/xqa no. 119 'swim' = يُزْماكْ yüzmēk (Kāšγarī) "m[119] = {{term = "يُزْماكْ", tr = "yüzmēk"}, {term = "جَبْماقْ", tr = "čapmāq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem with hyphen as row (yi- /ji, ič- /itʃ); ü = y
   }
 };

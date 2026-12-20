@@ -582,6 +582,9 @@ WORDS.seed = {
     fro: "sehmn",
     it_dan: "sehmn",
     zh_yuan: "tanay",
+    paus: "binehiq",
+    p_dra: "plain",
+    ja_heian: "tanay",
   },
   family2: {
     fr_class: "sehmn",
@@ -1131,5 +1134,8 @@ WORDS.seed = {
     fro: ["semance", "səˈmãntsə"],  // English Wiktionary Old French semance (kaikki.org Old French extract) "semance (noun): seed" https://en.wiktionary.org/wiki/semance; IPA: Row rule: c before e = ts (cendre /ˈtsɛndrə/), nasal an = ãn (enfant /ẽnˈfãnt/), final -e = ə
     it_dan: ["seme", "ˈseme"],  // Dante, Divina Commedia, Purgatorio XVI.114 (Project Gutenberg #1000) "ch'ogn' erba si conosce per lo seme" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian orthography as used in the row (pane /ˈpane/, nero /ˈnero/)
     zh_yuan: ["種", "tʂuŋ"],  // 韻典網 ytenx 中原音韻: 種 in 腫小韻, 照母, 東鍾合, 上聲 "種 中原音韻腫小韻 … 聲母 照 韻母 東鍾合" https://ytenx.org/trngyan/dzih/%E7%A8%AE/; IPA: Same initial and final (照, 東鍾合) as the row's 中 /tʂuŋ/. The row does not write tones.
+    paus: ["*bineSiq", "bineSiq"],  // ACD, cognate set 25481 (PAN *bineSiq) "*bineSiq seed set aside for the next planting ... the *pajay when harvested became either *beRas (destined for cooking) or *bineSiq (destined for planting)" https://acd.clld.org/cognatesets/25481; IPA: reconstruction notation copied as row
+    p_dra: ["*wittV", "wittV"],  // Krishnamurti 2003; DEDR 5401 (via Wiktionary Reconstruction:Proto-Dravidian/wittV) "*wittV seed ... Malayalam വിത്ത് (vittŭ), Tamil வித்து (vittu), Kannada ಬಿತ್ತು (bittu), Telugu విత్తు (vittu)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/wittV; IPA: reconstruction copied, V kept as the row does (*okVr /okVr)
+    ja_heian: ["種", "tane"],  // 精選版 日本国語大辞典 (kotobank) たね【種】 "たね【種】〘名詞〙① 草木の発芽のもとになるもの。種子。[初出の実例]「…上に種(たね)蒔き…」(万葉集 一二・二九九九)… 「大和歌は人の心をたねとして」(古今和歌集 仮名序)" https://kotobank.jp/word/種-76661; IPA: kana たね read directly
   }
 };

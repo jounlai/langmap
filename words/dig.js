@@ -584,6 +584,12 @@ WORDS.dig = {
     orv: "kopati",
     pura: "kajwa",
     pban: "cimba",
+    arc: "hapar",
+    paus: "kalih",
+    ave: "kanhati",
+    xto: "plain",
+    txb: "plain",
+    hit: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1136,5 +1142,11 @@ WORDS.dig = {
     orv: ["копати", "kopati"],  // ru.Wiktionary копати (Древнерусский); en.Wiktionary Proto-Slavic *kopati (Derksen EDSIL 233 'dig') desc orv копати "копати — копать" IPA: row letter-for-letter reading (пити piti)
     pura: ["*kajwa-", "kajwa"],  // en.Wiktionary Reconstruction:Proto-Uralic/kajwa- citing Uralonet 335 "# to dig" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kajwa-; IPA: row copies reconstruction letters
     pban: ["*-cɪ̀mba", "-cɪ̀mba"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 577 (via en.Wiktionary Reconstruction:Proto-Bantu/-cɪ̀mba) "# to dig — Zulu -mba" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-cɪ̀mba; IPA: row copies BLR form with tones
+    arc: ["חֲפַר", "ħafar"],  // Comprehensive Aramaic Lexicon (CAL), lemma ḥpr V "ḥpr (a/a) vb. to dig ... G pəˁal to dig, excavate ... Common (except: OA)" https://cal.huc.edu/oneentry.php?lemma=xpr%20V&cits=all; IPA: G pəʕal 3ms perfect as the row cites verbs (אֲכַל ʔaχal); postvocalic p spirantised to f as in the row's ʕatˤalleːfaː
+    paus: ["*kalih", "kalih"],  // Blust, Trussel, Smith & Forkel, Austronesian Comparative Dictionary (ACD) online, set 30492 "PAN *kalih a hole in the ground; to dig up, excavate, as tubers — Thao kari 'dig up', Bunun ma-kaih 'to dig', Siraya kari 'dig', Paiwan kali" https://acd.clld.org/cognatesets/30492; IPA: reconstruction letters as IPA, as the row (*quluh quluh)
+    ave: ["𐬐𐬀𐬥", "kan"],  // IE-CoR, Avestan: Younger, 'dig' "kaṇti | kanti | 𐬐𐬀𐬧𐬙𐬌 | Stem kan-, later kana- (only with preverbs)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: verb given as its stem like the row (𐬞𐬁 paː, 𐬓𐬀𐬭 xʷar); n written 𐬥 as in the row's 𐬥𐬀𐬭
+    xto: ["𑀭𑁆𑀧𑀸", "rpaː"],  // IE-CoR, Tocharian A, 'dig' "rpāṣ* | rpa-ʂ | Root /rpā-/; attested pres. 3pl. rpeñc." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: verb as root like the row (𑀬𑁄𑀓𑁆 jok, 𑀰𑀯𑁆 ɕəw); ā = aː
+    txb: ["𑀭𑀧", "rapa"],  // IE-CoR, Tocharian B, 'dig' "rapanaṃ | rap-ˈən-a-n | Root /rapa-/; nasal pres. replacement for PToch. root pres. *rəpa-, cf. Toch. A" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: root as the row gives TB verbs (𑀰𑀼𑀯 ɕuwa, 𑀬𑁄𑀓𑁆 jok)
+    hit: ["𒁁𒁕𒀀𒄿", "padːai"],  // IE-CoR, Hittite, 'dig' (citing CHD P 235-237) "padda- / padd- | native pád-da-a-i | Cf. CHD P 235-237 s.v. padda- 'to dig (the ground)'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: 3sg. pád-da-a-i (pád = BAD sign); geminate dd written dː as the row (atːas)
   }
 };

@@ -697,6 +697,10 @@ WORDS.neck = {
     cop: "plain",
     arc: "plain",
     uga: "plain",
+    paus: "liqer",
+    psem: "plain",
+    xqa: "boyin",
+    pmng: "kujuxun",
   },
   family2: {
     fax: "collum",
@@ -1373,5 +1377,9 @@ WORDS.neck = {
     cop: ["ⲙⲁⲕϩ", "makh"],  // Coptic Dictionary Online, entry C1852 "ⲙⲁⲕϩ N 'neck' (S; var. ⲙⲁⲭ, ⲙⲟⲕϩ; A ⲙⲉⲕϩ)" https://coptic-dictionary.org/entry.cgi?tla=C1852; IPA: Letter-by-letter per row values (ϩ=h)
     arc: ["צַוְרָא", "sˤawraː"],  // Comprehensive Aramaic Lexicon, ṣwr N "ṣwr, ṣwrˀ (ṣwar, ṣawrā) n.m. neck — Common Aramaic; Dan 5:16 עַל־צַוְּארָךְ; TgO Gen 33:4 וּנפַל עַל צַורֵיה" https://cal.huc.edu/oneentry.php?lemma=cwr%20N&cits=all; IPA: CAL vocalization ṣawrā; ṣ = sˤ as row's ט = tˤ
     uga: ["𐎚𐎍𐎓", "talaʕu"],  // Wiktionary Ugaritic 𐎚𐎍𐎓 (via kaikki.org) "𐎚𐎍𐎓 (tlʿ /talaʿu/) noun 'neck'" https://en.wiktionary.org/wiki/𐎚𐎍𐎓; IPA: Source vocalization talaʿu; ʿ = ʕ as in row 𐎓𐎐 ʕajnu
+    paus: ["*liqeR", "liqeR"],  // ACD (Blust, Trussel, Smith & Forkel), cognate set 30357 "*liqeR neck ... PAN liqeR neck ... Sakizaya liʔəl neck, Amis liʔel neck, Paiwan liqu neck" https://acd.clld.org/cognatesets/30357; IPA: reconstruction notation copied as the row does (*daNum /daNum)
+    psem: ["*kišād-", "kiʃaːd"],  // Wiktionary Reconstruction:Proto-Semitic/kišād- (citing Militarev & Kogan, Semitic Etymological Dictionary) "Reconstructed in Militarev & Kogan's Semitic Etymological Dictionary as *ki(n)šād- ... *kišād- m neck, top of the shoulder" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/kišād-; IPA: row rule š→ʃ, long vowel ː, stem hyphen dropped (*šamaʕ- /ʃamaʕ)
+    xqa: ["boyïn", "bojɯn"],  // Wiktionary Module:Swadesh/data/xqa no. 87 'neck' = بُيِنْ boyïn "m[87] = {{term = "بُيِنْ", tr = "boyïn"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: y = j, ï = ɯ
+    pmng: ["*küǰüxün", "kydʒyxyn"],  // Wiktionary Reconstruction:Proto-Mongolic/küǰüxün (descendants Middle Mongol küjün, Khalkha хүзүү, Kalmyk күзүн) "Noun *küǰüxün neck ... Middle Mongol: كوجون (küjün) (Muqaddimat); 苦出文 (kuchuwun) (Beilu Yiyu); Khalkha хүзүү" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/küǰüxün; IPA: row rules ü = y, ǰ = dʒ (*üǰe- /ydʒe), x kept
   }
 };

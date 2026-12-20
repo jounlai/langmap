@@ -630,6 +630,12 @@ WORDS.feather = {
     orv: "pero",
     el_kath: "peth",
     xct: "plain",
+    ko_mid: "cich",
+    ja_heian: "pane",
+    pi: "plain",
+    ar_qur: "rish",
+    akk: "plain",
+    hit: "peth",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1232,5 +1238,11 @@ WORDS.feather = {
     orv: ["перо", "pero"],  // Wiktionary Reconstruction:Proto-Slavic/pero (descendants list) "# [[feather]] ... ** https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/pero; IPA: row orthography rule (e=e, no stress like огнь/вѣтръ)
     el_kath: ["πτερόν", "pteˈron"],  // LSJ via Wiktionary Ancient Greek 'πτερόν' "# feather # wing" https://en.wiktionary.org/wiki/πτερόν; IPA: row modern-reading rule (πτηνόν /ptiˈnon)
     xct: ["སྒྲོ", "zɡro"],  // Wiktionary Reconstruction:Proto-Sino-Tibetan/s-ɢʷraʔ (STEDT *s-grwa), descendant bo སྒྲོ 'feather'; also Wiktionary 羽 (cog bo སྒྲོ 'large feather') "# feather ... IPA: /ʈo˩/ (Lhasa); /*zɡro/ (reconstructed)" https://en.wiktionary.org/wiki/སྒྲོ; IPA: Wiktionary Old Tibetan reconstruction; matches row's s→z before voiced (སྨུག་པ /zmukpa) [verifier: The cited page 'སྒྲོ' has no Tibetan section, only Dzongkha (IPA /ʈo˩/) and Sikkimese, and the quoted '/*zɡro/ (reconstructed)' is not on the page. The word and]
+    ko_mid: ["·짗", "tsitsʰ"],  // English Wiktionary, Korean 깃 (Etymology 2, 'feather') "깃 Etymology 2: {{ko-etym-native|ss|짗〮|cích}} (Seokbo sangjeol 1447) ... "## wings (of a bird) ## feather; plume"; hypercorrected 깃 first attested 19th c." https://en.wiktionary.org/wiki/깃; IPA: cích high tone → leading dot as the row's ·ᄇᆡ; ㅈ = ts, final ㅊ = tsʰ as ᄎ tsʰ in the row
+    ja_heian: ["羽", "ɸa"],  // 精選版 日本国語大辞典 は【羽】 and 字通 羽 (kotobank) "は【羽】〘名詞〙① 鳥類の全身を覆う毛。羽毛。「鵜の羽(は)を葺草に為て」(古事記) ② 鳥類の飛行用の羽(はね)。〔十巻本和名抄（934頃）〕; 字通 古辞書の訓〔名義抄〕ハ・ハネ・ツバサ" https://kotobank.jp/word/羽; IPA: Heian h = ɸ as the row's 灰 ɸaɸi, 腹 ɸara
+    pi: ["पत्त", "patːa"],  // PTS Pali-English Dictionary (DSAL), s.v. Patta¹ p. 406 "Patta ... [Vedic patra ... Lat. penna feather ... E. feather] 1. the wing of a bird, a feather Vin iv.259; D i.71. kukkuṭa˚ a hen's quill" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=patta&searchhws=yes; IPA: row rule: geminate written ː (सब्ब sabːa, अग्गि aɡːi)
+    ar_qur: ["ريش", "riːʃ"],  // Lane, Arabic-English Lexicon, root ريش; English Wiktionary رِيش 'feathers, quills; plumage'; Quranic Arabic Corpus 7:26 "Lane: رِيشٌ [Feathers; plumage;] a certain appertenance of birds; Quran 7:26 warīshan "and (as) an adornment" (root r-y-sh)" https://lexicon.quranic-research.net/data/10_r/250_ryX.html; IPA: fully vocalised رِيش: r + long ī + š [verifier: The Lane site failed to load (TLS error), so Wiktionary was added as a second source. Wiktionary confirms rīš 'feathers, quills; plumage'. The IPA is from the v]
+    akk: ["𒉺", "kappu"],  // English Wiktionary, Akkadian kappum (noun 2) and 𒉺 (PA) 'Sumerogram of kappum (wing)' (kaikki.org Akkadian extract) "kappum m (construct state kappi, plural kappū): # wing # feather, quill # branch, frond" https://en.wiktionary.org/wiki/kappum; IPA: same logogram and normalised form as the row's wing cell 𒉺 kappu (homonym lock: the source gives wing and feather as senses of the same word)
+    hit: ["𒁁𒋻", "patːar"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒁁𒋻 "𒁁𒋻 (pát-tar /pattar/) noun # wing # feather" https://en.wiktionary.org/wiki/𒁁𒋻; IPA: same as wing (homonym lock: source gives both senses)
   }
 };

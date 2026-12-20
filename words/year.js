@@ -726,6 +726,10 @@ WORDS.year = {
     es_sgl: "annus",
     it_dan: "annus",
     pi_edu: "vatsara",
+    paus: "plain",
+    arc: "sanat",
+    otk: "yil",
+    pmng: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1430,5 +1434,9 @@ WORDS.year = {
     es_sgl: ["año", "ˈaɲo"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "pastor y seguir la vida del campo, en tanto que se pasaba el año de su" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row rule ñ=ɲ (araña /aˈɾaɲa)
     it_dan: ["anno", "ˈanno"],  // Dante, Divina Commedia (Inferno XVIII), Project Gutenberg #1012 "l’anno del giubileo, su per lo ponte" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: row rule (geminates written double, as cavallo /kaˈvallo)
     pi_edu: ["saṃvacchara", "saŋvatʃːʰara"],  // PTS Pali-English Dictionary (DSAL), s.v. Vacchara "Vacchara [cp. Class. Sk. vatsara] year Sdhp 239. See the usual saŋvacchara." https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vacchara&searchhws=yes&matchtype=substring; IPA: same as pi row संवच्छर /saŋvatʃːʰara
+    paus: ["*CawiN", "CawiN"],  // ACD, cognate set 29898 (after Tsuchida 1976) "*CawiN year ... Kanakanabu cain-án-a year, Saaroa cailhi year, Paiwan tsavilʸ year, Proto-Rukai cavili year" https://acd.clld.org/cognatesets/29898; IPA: reconstruction notation copied as row (*qeCeŋeN keeps C)
+    arc: ["שַׁתָּא", "ʃattaː"],  // CAL šnh, štˀ (šnā, šattā) n.f. 'year' "šnh, štˀ (šnā, šattā) n.f. year ... Common Aramaic ... Ezra 4:24 עַד שְׁנַת תַּרְתֵּין" https://cal.huc.edu/oneentry.php?lemma=%24nh%20N&cits=all; IPA: emphatic state šattā as the row writes nouns (מַיָּא /majjaː); same as Syriac row ܫܢܬܐ /ʃattaː
+    otk: ["𐰘𐰃𐰞", "jɯl"],  // Wiktionary Module:Swadesh/data/otk no. 179 'year' = 𐰘𐰃𐰞 (yïl) "m[179] = {{term = "𐰘𐰃𐰞"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/otk; IPA: back l¹ shows yïl; ï = ɯ as row (𐰉𐰆𐰞𐰃𐱃 /bulɯt); Proto-Turkic row *yïl /jɯl
+    pmng: ["*hon", "hon"],  // Wiktionary Reconstruction:Proto-Mongolic/hon (Middle Mongol Phags-pa ꡜꡡꡋ hon) "Noun *hon (the duration of a) year; Coordinate terms: *ǰil ([calendar] year), *nasun (year [of age]) ... Phags-pa script: ꡜꡡꡋ (hon)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/hon; IPA: reconstruction letters read as IPA
   }
 };

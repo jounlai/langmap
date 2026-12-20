@@ -804,6 +804,9 @@ WORDS.woman = {
     fud: "bahi",
     ie: "femina",
     fkv: "plain",
+    txb: "gwen",
+    xto: "gwen",
+    kaw: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1583,5 +1586,8 @@ WORDS.woman = {
     fud: ["fafine", "fafine"],  // POLLEX-Online, East Futuna (Mfr) "FAFINE [AN] Woman, female | Fafine | Woman (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
     ie: ["fémina", "ˈfemina"],  // en.wiktionary Appendix:Interlingue Swadesh list; Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue w) "37 | woman | fémina; Haas: "WOMAN -- fémina (-in, -esc, -initá)"" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_w; IPA: Written accent marks the stressed vowel
     fkv: ["vaimo / nainen", "ˈʋɑimo / ˈnɑinen"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "kvinne (subst.) (subst.) vaimo, (subst.) nainen" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=kvinne; IPA: Row orthography: v = ʋ, a = ɑ; both words listed by the dictionary
+    txb: ["𑀰𑀦", "ɕana"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), śana "śana noun # woman # wife; from Proto-Tocharian *ćänā < PIE *gʷéneh₂; compare Tocharian A śäṃ" https://en.wiktionary.org/wiki/śana; IPA: ś = ɕ as the row's 𑀰𑀼𑀯 ɕuwa
+    xto: ["𑀰𑀁", "ɕəm"],  // English Wiktionary Tocharian A (via kaikki.org), śäṃ "śäṃ noun # woman # wife; from Proto-Tocharian *ćänā < PIE *gʷḗn; compare Tocharian B śana" https://en.wiktionary.org/wiki/śäṃ; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər); ṃ = anusvara, IPA m as the row's 𑀢𑁆𑀲𑁂𑀁 tsem
+    kaw: ["ꦮꦢ꧀ꦮꦤ꧀", "wadwan"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2166:4 "wadwan, wadon 2166:4 woman, female; nṛpa wadon queen" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wadwan; IPA: Old Javanese romanization read letter for letter; Javanese script with pangkon/pasangan like the row's ꦄꦩꦔꦤ꧀
   }
 };

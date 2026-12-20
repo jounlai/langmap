@@ -596,6 +596,11 @@ WORDS.rope = {
     ptrk: "plain",
     non: "plain",
     p_ine: "plain",
+    cop: "plain",
+    egy_dem: "plain",
+    ofs: "saila",
+    gez: "habl",
+    xqa: "plain",
   },
   family2: {
     tl: "calis",
@@ -1164,5 +1169,10 @@ WORDS.rope = {
     ptrk: ["*jïp", "jɯp"],  // Clauson p.870 (yıp); ESTJa (Sevortyan) IV p.28; Räsänen p.204 — via en.Wiktionary Reconstruction:Proto-Turkic/yïp "# string, cord, rope, line ... Turkish ip, Kazakh жіп" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yïp; IPA: row writes y as j and ï as ɯ (*jāĺïl jaːʎɯl)
     non: ["taug", "tɑuɣ"],  // Zoëga, Concise Dictionary of Old Icelandic (cited on en.Wiktionary taug, Old Norse) "taug — # string, rope" https://en.wiktionary.org/wiki/taug; IPA: row rule au→ɑu, g after vowel→ɣ (auga ˈɑuɣɑ, frjádagr …ɑɣr)
     p_ine: ["*sh₂imṓ", "sh₂imóː"],  // en.Wiktionary Reconstruction:Proto-Indo-European/sh₂imṓ (paradigm per Yates 2022) "# something that binds # cord, rope" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/sh₂imṓ; IPA: row rule ṓ→óː (*pṓds póːds)
+    cop: ["ⲛⲟⲩϩ", "nuh"],  // Coptic Dictionary Online (KELLIA/TLA), entry C2644 "C2644 ⲛⲟⲩϩ N 'rope, cord' (forms ⲛⲟⲩϩ S, ⲛⲱϩ S, ⲛⲟϩ B); etym. Demotic nwḥ 'rope (gen.)'" https://coptic-dictionary.org/entry/C2644; IPA: Row rule: ⲟⲩ = u (ⲙⲟⲩ /mu), ϩ = h (ⲙⲏϩ /meːh)
+    egy_dem: ["nwḥ", "nuh"],  // Coptic Dictionary Online etymology field (from TLA Demotic lemma d3100) "demo_lemma 'nwḥ', demo_num d3100, english 'rope (gen.)' → Coptic ⲛⲟⲩϩ 'rope, cord'" https://coptic-dictionary.org/entry/C2644; IPA: Row convention gives Demotic lemmas the Coptic reflex as IPA (mw /moːu from ⲙⲟⲟⲩ); Coptic ⲛⲟⲩϩ = /nuh/ as in cop row
+    ofs: ["sēl", "seːl"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de) "sēl 1 und häufiger, sēle, afries., st. N. (a): nhd. Seil; ne. rope" https://www.koeblergerhard.de/afries/afries_s.html; IPA: Regular spelling, ē = /eː/ (row fērra /ˈfeːrːa)
+    gez: ["ሐብል", "ħabl"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. ḥabala "ḥabl (pl. ʾaḥbāl) 'string, cord, rope, snare ...' (ḥabla rəst 'rope serving to measure land')" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration ḥabl; ḥ → ħ as in ሐዲስ /ħaddiːs
+    xqa: ["uruq", "uruq"],  // Clauson 1972, s.v. 1 uruk: 'Xak. xı uruk al-šaṭan "rope" Kaş. I 66; six o.o. translated al-ḥabl "rope, cord"' "uruk 'rope' ... Xak. xı uruk al-šaṭan 'rope' Kaş. I 66; six o.o. translated al-ḥabl 'rope, cord'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular transliteration [verifier: The word is confirmed in Clauson. The row writes back-vowel k as q (qara, qız, balıq, osruq, qurut, qulqaq), so Clauson's uruk becomes uruq /uruq.]
   }
 };

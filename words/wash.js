@@ -545,6 +545,11 @@ WORDS.wash = {
     pi_edu: "dhauvati",
     cop: "plain",
     ko_em: "sista",
+    paus: "suras",
+    pura: "moske",
+    sux: "plain",
+    akk: "plain",
+    txb: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1058,5 +1063,10 @@ WORDS.wash = {
     pi_edu: ["dhovati", "dʱoːvati"],  // PTS Pali-English Dictionary (DSAL) "Dhovati [Sk. dhāvati] to rinse, wash, cleanse, purify Vin ii.208" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=dhovati&searchhws=yes; IPA: same as pi row धोवति /dʱoːvati
     cop: ["ⲉⲓⲱ", "ejoː"],  // Coptic Dictionary Online C871 (Crum CD 75ab) "ⲉⲓⲱ (S), V, 'wash'; Egyptian jꜥi̯ 'waschen'" https://coptic-dictionary.org/entry.cgi?tla=C871; IPA: row rule ⲉⲓ before vowel = ej (ⲉⲓⲟⲙ /ejom), ⲱ=oː
     ko_em: ["싯다", "sit̚t͈a"],  // 우리말어휘역사사전 s.v. 씻다; 우리말샘 옛말 "한눈에 보는 어휘 역사: 싯다 15 16 17 18 19, 씻다 17 18 19 20 / ‘씻다’의 옛말" https://kdict.korean.go.kr/history/main/searchResult?searchWord=씻다; IPA: row style (먹다 /mək̚t͈a)
+    paus: ["*SuRas", "SuRas"],  // ACD, cognate set 28328 "*SuRas wash body parts, cooking or eating utensils (but not clothes) ... Puyuma -uRas wash one's hands or feet" https://acd.clld.org/cognatesets/28328; IPA: reconstruction notation copied as row; meaning (hands, utensils, not clothes) matches the cell definition
+    pura: ["*mośke-", "moɕke"],  // Wiktionary Reconstruction:Proto-Uralic/mośke- (Aikio 2013 cited) "Verb *mośke- to wash ... Proto-Samoyedic: *måsə-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/mośke-; IPA: row rule ś→ɕ (*śilmä /ɕilmæ), hyphen dropped
+    sux: ["𒈛", "lux"],  // Wiktionary 𒈛 (Sumerian luḫ), referencing ePSD2; Swadesh/data/sux no. 132 'wash' lists 𒈛 "Etymology 2: Verb 𒈛 • (luḫ) to clean, wash, refine. References: “𒈛 [luḫ]”, in ePSD2" https://en.wiktionary.org/wiki/𒈛; IPA: ḫ→x as row (𒅖 /saxar)
+    akk: ["𒈨𒋢𒌑𒌝", "mesuːm"],  // Wiktionary Module:Swadesh/data/akk no. 132 'wash' = mesûm, raḥāṣum "m[132] = {{term = "mesûm"}, {term = "raḥāṣum"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/akk; IPA: infinitive with mimation as row; cuneiform built CV by CV (me-su-ú-um, plene for contracted û); not a cited tablet spelling
+    txb: ["𑀮𑀺𑀓𑁆", "lik"],  // Wiktionary Tocharian B lik-; Swadesh/data/txb no. 132 'wash' "Tocharian B, Verb lik- to wash oneself, bathe; (causative) to wash someone else, bathe another" https://en.wiktionary.org/wiki/lik-; IPA: verb root in Brahmi with virama as row (swim 𑀦𑀸𑀲𑁆𑀓𑁆 /naːsk)
   }
 };

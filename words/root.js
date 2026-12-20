@@ -693,6 +693,10 @@ WORDS.root = {
     mnc: "plain",
     chy: "plain",
     it_dan: "wrehds",
+    paus: "plain",
+    zh_tang: "gen",
+    zh_yuan: "gen",
+    txb: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1356,5 +1360,9 @@ WORDS.root = {
     mnc: ["ᡶᡠᠯᡝᡥᡝ", "fuləxə"],  // English Wiktionary, Manchu ᡶᡠᠯᡝᡥᡝ (fulehe), citing Vovin 2006 "ᡶᡠᠯᡝᡥᡝ — Noun: # root (of a plant) # origin; root" https://en.wiktionary.org/wiki/ᡶᡠᠯᡝᡥᡝ; IPA: row transliteration-to-IPA rule e=ə, h=x (ᡤᡝᡶᡝᡥᡝ ɡəfəxə)
     chy: ["hesótseve", "hesótseve"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx hesótseve \ps ni \ge root \sd trees"; IPA: Row orthography rule (letters read as written, accents kept)
     it_dan: ["radice", "raˈditʃe"],  // Dante, Divina Commedia (Inferno XIII; Purg. XXXII), Project Gutenberg #1012 "Per le nove radici d’esto legno ... nova sedere in su la sua radice." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: row rule c before e = tʃ (cenere /ˈtʃenere)
+    paus: ["*RamiS", "RamiS"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 29970 "PAN *RamiS "root" (doublet *RameC "root"); also Atayal gamil "root"" https://acd.clld.org/cognatesets/29970; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
+    zh_tang: ["根", "kən"],  // English Wiktionary Middle Chinese section (Edwin Pulleyblank column), 根 "根 English "root, trunk"; Middle Chinese kon; Edwin Pulleyblank /kən/" https://en.wiktionary.org/wiki/根; IPA: Pulleyblank value as the row
+    zh_yuan: ["根", "kən"],  // ytenx 韻典網, 中原音韻 (1324) 字 entry 根 "根 中原音韻根小韻 序號2516 聲母 見 韻母 真文開 韻部 真文 聲調 陰平" https://ytenx.org/trngyan/dzih/根; IPA: 見 = k; 真文開 final ən as the row's 本 pən (日本 ɽi pən); no tones
+    txb: ["𑀯𑀺𑀢𑁆𑀲𑀓𑁄", "witsako"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), witsako "witsako noun "root"; compare Tocharian A tsmār" https://en.wiktionary.org/wiki/witsako; IPA: wi-tsa-ko; ts cluster with virama as the row's 𑀓𑀸𑀢𑁆𑀲𑁄 kaːtso
   }
 };

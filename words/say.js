@@ -640,6 +640,9 @@ WORDS.say = {
     ckv: "plain",
     ie: "dicere",
     ko_em: "plain",
+    hit: "plain",
+    txb: "plain",
+    p_ryu: "ip",
   },
   family2: {
     rup: "dicere",
@@ -1258,5 +1261,8 @@ WORDS.say = {
     ckv: ["semanu", "səmanu"],  // 原住民族語言線上詞典 (噶瑪蘭語) "semanu = 說 (sanu 說)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e→ə; actor-focus form like quman/mimum
     ie: ["dir", "dir"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SAY#v.#dir#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: regular orthography (cf. row give dar /dar/)
     ko_em: ["니르다", "niɾɯda"],  // 우리말어휘역사사전 s.v. 이르다1 '무엇이라고 말하다' "이르다 1 「동사」 무엇이라고 말하다. 한눈에 보는 어휘 역사: 니르다 15–20, 니ᄅᆞ다 15–20, 이르다 17–20" https://kdict.korean.go.kr/history/main/searchResult?searchWord=이르다; IPA: row style (구름 /kuɾɯm, 주다 /tɕuda)
+    hit: ["𒋼𒂊𒄑𒍣", "teːtsːi"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒋼𒂊𒄑𒍣 "𒋼𒂊𒄑𒍣 (te-e-ez-zi /tēzzi/) verb "to speak, state"; from Proto-Anatolian *dǣ́di < PIE *dʰéh₁t" https://en.wiktionary.org/wiki/𒋼𒂊𒄑𒍣; IPA: source /tēzzi/; ē = eː, zz = tsː as the row's 𒂊𒄑𒍝𒊍𒍣 eːtsːatsːi
+    txb: ["𑀯𑁂", "we"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), we- "we- verb "to say, speak, tell"" https://en.wiktionary.org/wiki/we-; IPA: verb root as the row's drink 𑀬𑁄𑀓𑁆 jok
+    p_ryu: ["*ii", "ii"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/ii (via kaikki.org) "*ii verb # to say # to scold; from Proto-Japonic *ipu ("to say")" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ii; IPA: IPA: row copies the reconstruction letters (as *sini → sini)
   }
 };

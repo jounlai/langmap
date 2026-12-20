@@ -688,6 +688,11 @@ WORDS.sand = {
     ie: "sabulum",
     ale: "plain",
     sux: "plain",
+    paus: "qenay",
+    ko_mid: "plain",
+    txb: "plain",
+    xto: "plain",
+    xqa: "kum",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1349,5 +1354,10 @@ WORDS.sand = {
     ie: ["sable", "ˈsable"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SAND#n.#sable, sand (-i, -osi, -banca, -riff)#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: stress before last consonant group (cf. nube /ˈnube/); initial s stays /s/
     ale: ["chugux̂", "tʃuɣuχ"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 15 "15 chuɡux̂ — sand" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row rule: ch → tʃ, g → ɣ, x̂ → χ (cf. qiigax̂ /qiːɣaχ/)
     sux: ["𒅖", "saxar"],  // en.wiktionary 𒅖 (Sumerian) Etymology 5, ref. ePSD2 o0037539 saḫar; Foxvog "𒅖 (saḫar) Noun: soil, dirt, sand; dust, powder; ore"; IPA: Row convention ḫ→x (amsixarːan)
+    paus: ["*qenay", "qenaj"],  // ACD, cognate set 27733 "*qenay sand ... PAN qenay sand ... Proto-Rukai ənay sand, Itbayaten aʔnay sand, Chamorro unai sand" https://acd.clld.org/cognatesets/27733; IPA: reconstruction copied, y→j as row (*Raya /Raja, *bəRay /bəRaj)
+    ko_mid: ["몰·애", "molɦaj"],  // Wiktionary 모래 etymology: Seokbo sangjeol 1447 몰애〮 (Yale mwòlGáy) "First attested in the Seokbo sangjeol (釋譜詳節), 1447, as Middle Korean 몰애〮 (Yale: mwòlGáy), from pre-Middle Korean *mwòlkáy" https://en.wiktionary.org/wiki/모래; IPA: Yale G = ɦ as row 벌·에 /pəlɦəj; dot only on the high-tone second syllable
+    txb: ["𑀯𑀭𑀜𑁆𑀘𑁂", "waraɲtɕe"],  // Wiktionary Tocharian B warañce (compare TA wāryāñc); Swadesh/data/txb no. 157 "Compare Tocharian A wāryāñc. Noun warañce f sand" https://en.wiktionary.org/wiki/warañce; IPA: row rule c=tɕ in TB (𑀫𑀸𑀘𑁂𑀭𑁆 /maːtɕer), ñ=ɲ
+    xto: ["𑀯𑀸𑀭𑁆𑀬𑀸𑀜𑁆𑀘𑁆", "waːrjaːɲts"],  // Wiktionary Module:Swadesh/data/xto no. 157 'sand' = wāryāñc; Wiktionary warañce 'Compare Tocharian A wāryāñc' "m[157] = {{term = "wāryāñc"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: row rule c = ts in TA (𑀫𑀸𑀘𑀭𑁆 /maːtsar), ā = aː, y = j
+    xqa: ["qum", "qum"],  // Wiktionary Module:Swadesh/data/xqa no. 157 'sand' = قُمْ qum "m[157] = {{term = "قُمْ", tr = "qum"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Latin transliteration read as IPA as row (qara /qara)
   }
 };

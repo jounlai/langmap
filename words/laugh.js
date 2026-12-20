@@ -674,6 +674,10 @@ WORDS.laugh = {
     akk: "plain",
     it_dan: "ridere",
     zh_yuan: "xiao",
+    egy_dem: "plain",
+    el_kath: "plain",
+    xqa: "kul",
+    ja_edo: "warau",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1311,5 +1315,9 @@ WORDS.laugh = {
     akk: ["𒍝𒀀𒄷", "sˤaːχu"],  // English Wiktionary ṣiāḫum (Akkadian), citing CAD s.v. ṣâḫu and CDA s.v. ṣiāḫu(m) "ṣiāḫum: to laugh, smile … alter ṣâḫu … phon2=𒍝𒀀𒄷 ṣa-a-ḫu" https://en.wiktionary.org/wiki/%E1%B9%A3i%C4%81%E1%B8%ABum; IPA: Non-mimated contracted form ṣâḫu with the attested spelling ṣa-a-ḫu; row writes ṣ as sˤ (sˤalaːlu) and ḫ as χ (χuraːsˤu)
     it_dan: ["ridere", "ˈridere"],  // Dante, Divina Commedia, Purgatorio VI.48 (Project Gutenberg #1000) "di questo monte, ridere e felice" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian orthography, infinitive as the row's verbs (mordere /ˈmɔrdere/)
     zh_yuan: ["笑", "siau"],  // 韻典網 ytenx 中原音韻: 笑 in 笑小韻, 心母, 蕭豪齊一, 去聲 "笑 中原音韻笑小韻 … 聲母 心 韻母 蕭豪齊一" https://ytenx.org/trngyan/dzih/%E7%AC%91/; IPA: Same initial and final (心, 蕭豪齊一) as the row's 小 /siau/. The row does not write tones.
+    egy_dem: ["sbj", "soːβə"],  // Coptic Dictionary Online etymology field (TLA Demotic lemma d5193) "ⲥⲱⲃⲉ V 'laugh, play'; demo_lemma 'sbj' d5193, english 'to laugh'" https://coptic-dictionary.org/entry/C3344; IPA: Coptic reflex ⲥⲱⲃⲉ, written /soːβə/ in the cop row
+    el_kath: ["γελῶ", "ʝeˈlo"],  // Triantafyllidis Dictionary of Standard Modern Greek (greek-language.gr), γελώ; LSJ γελάω (contracted γελῶ) "γελώ [jeló] & -άω ... 1α. εκδηλώνω με ηχηρά γέλια ευχάριστη διάθεση" https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=γελώ; IPA: Dictionary pronunciation [jeló]; row writes γε as ʝe (γεώμηλον /ʝeˈomilon) and ῶ with stress (κοιμῶμαι /ciˈmome)
+    xqa: ["kül-", "kyl"],  // Clauson 1972, s.v. kül- "kül- properly 'to laugh; to laugh at (someone Dat.)' ... Xak. xı er küldi: 'the man laughed' (ḍaḥika) Kaş. II 26" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ü = y as in the row (ürüŋ /yryŋ)
+    ja_edo: ["笑う", "waɾaɯ"],  // 精選版 日本国語大辞典 s.v. わら・う【笑・咲・嗤】 (kotobank): ① '喜びやおかしさなどの心情を、声または顔の表情で表出する' cited from 新訳華厳経音義私記 (794), 竹取物語, 源平盛衰記 (14C); Edo-period use of the verb in ② 俳諧・綾錦 (1732) and ③ 俳諧新選 (1773) "わら・う わらふ【笑・咲・嗤】〘自動詞 ワ行五（ハ四）〙 ① 喜びやおかしさなどの心情を、声または顔の表情で表出する ... 「はら筋をよりてや笑ふ糸ざくら」(俳諧・綾錦 1732)" https://kotobank.jp/word/笑う-665615; IPA: Edo pronunciation without the old ɸ (row 食う /kɯː); ɯ and ɾ as in the row [verifier: The word and IPA are fine (row 洗う /aɾaɯ). The draft quoted the 綾錦 (1732) line 'はら筋をよりてや笑ふ糸ざくら' as sense ①, but NKD files it under ② 'つぼみが開く' (blossoming), not l]
   }
 };

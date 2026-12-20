@@ -1133,6 +1133,7 @@ WORDS.iron = {
     dta: "plain",
     pzh: "plain",
     p_dra: "irumpu",
+    pban: "plain",
   },
   routes: {
     isarna: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *īsarną (iron, Eisen, ijzer)","ja":"ゲルマン祖語 *īsarną (iron, Eisen, ijzer)","ko":"게르만 조어 *īsarną (iron, Eisen, ijzer)","zh":"原始日耳曼语 *īsarną (iron, Eisen, ijzer)","yue":"原始日耳曼語 *īsarną (iron, Eisen, ijzer)","vi":"tiếng German nguyên thủy *īsarną (iron, Eisen, ijzer)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsarną (iron, Eisen, ijzer)","id":"Proto-Jermanik *īsarną (iron, Eisen, ijzer)","hi":"आदि-जर्मेनिक *īsarną (iron, Eisen, ijzer)","de":"urgermanisch *īsarną (iron, Eisen, ijzer)","fr":"le proto-germanique *īsarną (iron, Eisen, ijzer)","it":"il protogermanico *īsarną (iron, Eisen, ijzer)","es":"el protogermánico *īsarną (iron, Eisen, ijzer)","pt":"o protogermânico *īsarną (iron, Eisen, ijzer)","ru":"прагерманское *īsarną (iron, Eisen, ijzer)","uk":"прагерманське *īsarną (iron, Eisen, ijzer)","ar":"الجرمانية الأم *īsarną (iron، Eisen، ijzer)","he":"הפרוטו-גרמאנית *īsarną (iron, Eisen, ijzer)","sw":"Kijerumani asilia *īsarną (iron, Eisen, ijzer)"},
@@ -2332,5 +2333,6 @@ WORDS.iron = {
     dta: ["kaso:", "kasoː"],  // Janhunen (ed.), The Mongolic Languages (Routledge 2003/2006), Dagur chapter pp. 151–152, as quoted in Wikipedia 'Dagur language' (Middle Mongol words section). The same article's case paradigm has касоо kasoo + yi → kasooyi 'of iron' and kasoo + yaar → kasooyaar 'using iron' "Other more or less idiosyncratic words include several basic items, such as: kasoo 'iron', saur 'spade', ogw 'brain' ..." https://en.wikipedia.org/wiki/Dagur_language; IPA: The source's doubled oo is a long vowel. It is written with this row's colon length convention (ewe: /eweː/, o: /oː/, bo:s /boːs/), so kasoo becomes kaso: /kasoː/.
     pzh: ["kaxa", "kaxa"],  // Zeitoun 2002, 'Book Review: Pazih Dictionary' (Language and Linguistics 3.2: 481-490), quoting Li & Tsuchida 2001, Pazih Dictionary, p. 145 "(e.g., kaxa 'iron, nail' (Ogawa kaxxa), p.145)"; IPA: Row orthography: x = /x/ (rizax /ɾizax/, abax /abax/, uxung /uxuŋ/) and a = /a/, so /kaxa/. The source also glosses it 'nail', so the row's nail cell could be checked against it.
     p_dra: ["*irmb-", "irmb"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian : *irmb- Meaning : iron Proto-South Dravidian: *irumb- Proto-Telugu: *inum-" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=/data/drav/dravet&text_meaning=iron&method_meaning=substring; IPA: The reconstruction as stated, with the hyphen dropped as the row does. Note: South Dravidian *irumb- (Ta. irumpu) is the better-known form.
+    pban: ["*-gèdà", "-ɡèdà"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 1349 "MAIN 1349 *gèdà LL N 7 iron; iron thing — zones A C D E F G J L M N P" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: g → ɡ in IPA as row
   },
 };

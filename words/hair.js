@@ -709,6 +709,8 @@ WORDS.hair = {
     el_kath: "plain",
     p_aav: "sukq",
     psem: "sar",
+    paus: "bukes",
+    pmng: "husun",
   },
   family2: {
     fi: "hibus",
@@ -1402,5 +1404,7 @@ WORDS.hair = {
     el_kath: ["κόμη", "ˈkomi"],  // LSJ via Wiktionary Ancient Greek 'κόμη' "# (collectively) hair of the head" https://en.wiktionary.org/wiki/κόμη; IPA: row modern-reading rule η=i (σελήνη /seˈlini)
     p_aav: ["*sukʔ", "sukʔ"],  // Wiktionary Reconstruction:Proto-Austroasiatic/sukʔ (Sidwell 2024 #AA032; Shorto 2006 #467) "Proto-Austroasiatic: *sukʔ ~ *sɔkʔ (Sidwell, 2024, #AA032); Proto-Mon-Khmer: *suk ~ *suuk ~ *suək ~ *sək (Shorto, 2006, #467) # hair" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/sukʔ; IPA: row style keeps reconstruction as IPA (*ɗaːkʔ /ɗaːkʔ)
     psem: ["*śaʕr-", "śaʕr"],  // Wiktionary Reconstruction:Proto-Semitic/śaʕr- (Leslau, Comparative Dictionary of Ge'ez 525a, 550b) "# hair ... {{R:gez:Leslau-Comp.|page 525a, 550b}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/śaʕr-; IPA: row keeps ś in IPA (*śimaʔl- /śimaʔl)
+    paus: ["*bukeS", "bukeS"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 25645 "PAN *bukeS 'head hair' - Kavalan bukes 'hair of the head', Saisiyat bokesh 'hair of the head', Thao fukish 'hair of the head'" https://acd.clld.org/cognatesets/25645; IPA: Row convention: reconstruction without asterisk (row *beRas /beRas/)
+    pmng: ["*hüsün", "hysyn"],  // English Wiktionary Reconstruction:Proto-Mongolic/hüsün, citing Nugteren 2011 p. 371 "*hüsün: hair. Descendants: Middle Mongol hüsün (Rasulid Hexaglot), Khalkha үс, Kalmyk үсн, Buryat үһэн, Dagur xus. Ref: Nugteren 2011, page 371" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/hüsün; IPA: Row convention ü -> y (row *nidün /nidyn/, *sün /syn/)
   }
 };

@@ -650,6 +650,7 @@ WORDS.long = {
     ckv: "plain",
     chy: "plain",
     hai: "plain",
+    ojp: "nanka",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1274,5 +1275,6 @@ WORDS.long = {
     ckv: ["maRung", "maʁuŋ"],  // en.wiktionary Kavalan entry maRung, via kaikki.org "maRung (adjective): long" https://kaikki.org/dictionary/Kavalan/; IPA: row rules: R=/ʁ/, ng=/ŋ/ (Rutung /ʁutuŋ/)
     chy: ["tóʼesó", "tóʔesó"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx tó'esó \ps vii \ge long; É-tó'éso. 'It's long.'"; IPA: Row orthography rule; vii stem as the row's colour words (heóvó, maʼó)
     hai: ["jáng", "dʒáŋ"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng); Wiktionary 'long' translations list Haida jáng "<l pos="V">jáng</l> <lc>v</lc> for S (sg) to extend far in one dimension relative to others (be long, tall, high)"; IPA: Row rule: j → dʒ (juuyáay → dʒuːjɑ́ːj), ng → ŋ
+    ojp: ["長し", "naɡasi"],  // 精選版 日本国語大辞典 (kotobank) なが・い【長・永】 (文語 なが・し) "① 空間的に連続している線状的なものについて、一方の端から他方の端までのへだたりが、相対的に大きいさま。[初出の実例]「人皆は今は長 (ながし) とたけと言へど…」(万葉集（8C後）二・一二四)" https://kotobank.jp/word/長い; IPA: Row writes adjectives in -し with kanji (黒し /kurosi/, 寒し /samusi/); g as ɡ as row (kapiɡo)
   }
 };

@@ -715,6 +715,11 @@ WORDS.man = {
     txb: "plain",
     xto: "plain",
     uga: "plain",
+    paus: "plain",
+    ptai: "chaay",
+    p_hmx: "plain",
+    ave: "aner",
+    sog: "mard",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1405,5 +1410,10 @@ WORDS.man = {
     txb: ["𑀏𑀗𑁆𑀓𑁆𑀯𑁂", "eŋkwe"],  // English Wiktionary Tocharian B eṅkwe, citing Adams 2013:82-83 "eṅkwe /eŋkwe/: man (male person)" https://en.wiktionary.org/wiki/e%E1%B9%85kwe; IPA: IPA given by the source /eŋkwe/
     xto: ["𑀑𑀗𑁆𑀓𑁆", "oŋk"],  // English Wiktionary Tocharian A oṅk, citing Adams 2013 "oṅk /oŋk/: a man" https://en.wiktionary.org/wiki/o%E1%B9%85k; IPA: IPA given by the source /oŋk/
     uga: ["𐎎𐎚", "mutu"],  // English Wiktionary Ugaritic 𐎎𐎚 (mt, mutu); also in the 'man' translation table "𐎎𐎚 mt, mutu: man" https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%9A; IPA: Vocalisation mutu given by the source; row writes vocalised forms (kalbu, damu)
+    paus: ["*RuqaNay", "RuqaNay"],  // ACD online, set 28052 "PAN *RuqaNay male — Paiwan uqalʸay 'male'; PMP *ma-Ruqanay male — Muna moghane 'man, husband, male', Roma mwana 'man'" https://acd.clld.org/cognatesets/28052; IPA: y = j as row; gloss 'male', the PMP derivative is the everyday 'man' in many daughters
+    ptai: ["*ʑaːj", "ʑaːj"],  // Pittayaporn 2009 via ABVD Proto-Tai (lexibank abvd 698) "Proto-Tai | man/male | *ʑa:j A" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone letter dropped, : = ː
+    p_hmx: ["*ɟi̯aŋᴴ", "ɟi̯aŋ"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | man/male | *ɟi̯aŋH" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone H written ᴴ and dropped from IPA as the row (*hməŋᴴ hməŋ)
+    ave: ["𐬥𐬀𐬭", "nar"],  // IE-CoR, Avestan: Younger, 'man' "nar | nar | 𐬥𐬀𐬭 | "man" in contrast to "woman" or "child"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
+    sog: ["mrty", "marteː"],  // IE-CoR, Sogdian, 'man' "martē | marteː | mrty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
   }
 };

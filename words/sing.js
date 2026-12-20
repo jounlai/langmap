@@ -581,6 +581,10 @@ WORDS.sing = {
     chy: "plain",
     arc: "plain",
     hbo: "plain",
+    ojp: "plain",
+    zh_tang: "plain",
+    sog: "plain",
+    hit: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1123,5 +1127,9 @@ WORDS.sing = {
     chy: ["némené", "némené"],  // Cheyenne Dictionary (Chief Dull Knife College) "-némené vai. sing, make music. É-néméne. He is singing." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Stem as citation form, letters read as written (row mésehe)
     arc: ["זְמַר", "zmar"],  // Comprehensive Aramaic Lexicon, zmr V "zmr (a/a) vb. to sing — G pəˁal 'to sing', Common (except OA, OfA, BA, MidAr); EchR כל דזמר זימרא" https://cal.huc.edu/oneentry.php?lemma=zmr%20V&cits=all; IPA: G perfect 3ms like row אֲכַל ʔaχal, שְׁתִי ʃtiː (no shewa vowel written in IPA)
     hbo: ["שר", "ʃɔːr"],  // Brown-Driver-Briggs, [שִׁיר] verb (via Bible Hub H7891) "[שִׁיר] verb sing … Qal Perfect 3masculine singular שָׁר Psalm 7:1; Imperfect 3ms יָשִׁיר Exodus 15:1" https://biblehub.com/hebrew/7891.htm; IPA: Qal perfect 3ms like the row's בא bɔː; Tiberian qameṣ = ɔː as in row
+    ojp: ["歌ふ", "utapu"],  // 精選版 日本国語大辞典 (kotobank), うた・う うたふ【歌・謡・唄・謳】 "① 声に節を付けて歌詞を唱える。[初出の実例]「この御酒を 醸みけむ人は その鼓 臼に立てて 宇多比 (ウタヒ) つつ 醸みけれかも」(古事記（712）中・歌謡)" https://kotobank.jp/word/%E6%AD%8C%E3%81%86-440093; IPA: phonographic 宇多比 u-ta-pi in the Kojiki song; conclusive utapu with p for later h as the row (pana, papi)
+    zh_tang: ["歌", "ka"],  // English Wiktionary 歌, Middle Chinese table (古俄切) "Fanqie 古俄切 Baxter ka ... Edwin Pulleyblank /ka/" https://en.wiktionary.org/wiki/%E6%AD%8C; IPA: Pulleyblank EMC as the row (火 hwa, 果 kwa), tone dropped
+    sog: ["srʾw-", "sraːw"],  // IE-CoR, Sogdian, 'sing' "srāw | sraːu̯ | srʾw | cf. MS pʾš- (Indian loanword via Parthian bʾš-)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; written as a stem with hyphen like the row's verbs (xwr-, xnt-)
+    hit: ["𒅖𒄩𒈠𒄿", "isxamai"],  // IE-CoR, Hittite, 'sing' (citing HW² I 121-128) "išḫamai- / išḫami- | native iš-ḫa-ma-i | Cf. HW² I 121-128 s.v. išḫamai- 'singen, besingen'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: 3sg. like the row's verbs (𒂊𒆪𒍣 ekutsi); ḫ = x as row (xarsar)
   }
 };

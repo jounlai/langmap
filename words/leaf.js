@@ -714,6 +714,12 @@ WORDS.leaf = {
     chy: "plain",
     ik: "plain",
     p_sit: "lap",
+    arc: "plain",
+    paus: "plain",
+    pban: "plain",
+    ave: "walkas",
+    xto: "plain",
+    hit: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1400,5 +1406,11 @@ WORDS.leaf = {
     chy: ["vehpȯtse", "vehpotse"],  // Cheyenne Dictionary (Chief Dull Knife College) "vehpȯtse ni. leaf, flower. primarily means 'leaf' but sometimes is extended to mean 'flower'. Plural véhpotȯtse" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ȯ written o (ameʼhahtȯtse ameʔhahtotse)
     ik: ["akutuqpalik", "akutuqpalik"],  // en.wiktionary akutuqpalik (Inupiaq) "akutuqpalik noun (dual akutuqpallak, plural akutuqpalgich): leaf" https://en.wiktionary.org/wiki/akutuqpalik; IPA: Regular Inupiaq orthography as the row reads it; all letters have their IPA value
     p_sit: ["*lap", "lap"],  // en.Wiktionary Reconstruction:Proto-Sino-Tibetan/lap; Proto-Tibeto-Burman *s-lap (Matisoff, STEDT); OC 葉 *l[a]p (Baxter–Sagart) "Proto-Tibeto-Burman: *s-lap (Matisoff, STEDT) ... # leaf # leaf-like thing" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/lap; IPA: row copies reconstruction letters
+    arc: ["טַרְפָּא", "tˤarpaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ṭrp N "ṭrp, ṭrpˀ (ṭrap̄, ṭarpā) n.m. leaf; lobe ... 1 (bot.) leaf ... TgO Gen 8:11 ṭərap zeytāˀ 'an olive leaf'" https://cal.huc.edu/oneentry.php?lemma=%2Brp%20N&cits=all; IPA: CAL vocalisation ṭarpā; ṭ = tˤ as the row (tˤuːraː)
+    paus: ["*waSaw", "waSaw"],  // ACD online, set 30608 "PAN *waSaw leaf — Seediq wasau 'leaf', Paiwan asaw 'leaf'" https://acd.clld.org/cognatesets/30608; IPA: reconstruction letters as IPA, S kept as the row (*Sikan Sikan)
+    pban: ["*-jánì", "-jánì"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 1567 "MAIN 1567 *jánì HL N 5/6 leaf; grass — zones A B C D E G J K L M N S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR tone-marked stem
+    ave: ["𐬬𐬀𐬭𐬆𐬐𐬀", "varəka"],  // IE-CoR, Avestan: Younger, 'leaf' "varəka | u̯arka | 𐬬𐬀𐬭𐬆𐬐𐬀 | Gen. varəkahe (only attested in the Frahang ī ōīm F 395)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row reads 𐬆 as ə (𐬨𐬆𐬭𐬆𐬖𐬀 mərəɣa) and 𐬬 as v; attested only in the Frahang glossary
+    xto: ["𑀧𑀮𑁆𑀢𑁆", "pəlt"],  // IE-CoR, Tocharian A, 'leaf' "pält | plt | pɨlt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: ä = ə as row; cognate of TB pilta in the row
+    hit: ["𒁇𒀸𒁺𒍑", "parsdus"],  // IE-CoR, Hittite, 'leaf' (citing CHD P 190-191) "paršdu- | native pár-aš-du-uš | Cf. CHD P 190-191 s.v. (GIŠ)paršdu- 'leaf, foliage'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: signs BAR(pár)-aš-du-uš; š = s as row; nom. sg.
   }
 };

@@ -706,6 +706,8 @@ WORDS.child = {
     orv: "dete",
     cop: "plain",
     ptrk: "plain",
+    paus: "anak",
+    ofs: "kintha",
   },
   family2: {
     krc: "bala",
@@ -1391,5 +1393,7 @@ WORDS.child = {
     orv: ["дѣтѧ", "dʲetʲa"],  // Wiktionary Reconstruction:Proto-Slavic/dětę "** https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/dětę; IPA: row rule (мѣсѧць /mʲesʲatsʲĭ)
     cop: ["ϣⲏⲣⲉ ϣⲏⲙ", "ʃeːre ʃeːm"],  // Coptic Dictionary Online C6034 "ϣⲏⲣⲉ ϣⲏⲙ, N, 'small child, baby boy'" https://coptic-dictionary.org/entry.cgi?tla=C6034; IPA: row rule ϣ=ʃ, ⲏ=eː (ϣⲏⲛ /ʃeːn)
     ptrk: ["*ogul", "oɣul"],  // Wiktionary Reconstruction:Proto-Turkic/ogul (Clauson 83–84 oğul) "# child ... {{R:trk:Clauson|page=83-84|entry=oğul}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/ogul; IPA: row rule intervocalic g=ɣ (*jagmur /jaɣmur)
+    paus: ["*aNak", "aNak"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 24834 "PAN *aNak 'child, offspring; son, daughter; interest on a loan' - Saisiyat ?alak 'baby', Hoanya ada ~ ala 'child'" https://acd.clld.org/cognatesets/24834; IPA: Row convention: reconstruction without asterisk (row *quzaN /quzaN/)
+    ofs: ["kind", "kind"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_k.html), s.v. kind "kind 80 und häufiger, afries., st. N. (a): nhd. Kind; ne. child; ÜG.: lat. filius, infans, puer" https://www.koeblergerhard.de/afries/afries_k.html; IPA: Plain orthography as row (hund /hund/; osx kind /kind/)
   }
 };

@@ -565,6 +565,8 @@ WORDS.worm = {
     ie: "wrmis",
     sma: "plain",
     pura: "sokse",
+    paus: "plain",
+    ja_heian: "yin",
   },
   family2: {
     pt_br: "wrmis",
@@ -1100,5 +1102,7 @@ WORDS.worm = {
     ie: ["verme", "ˈverme"],  // Kemp & Pope, English-Interlingue Dictionary (1958), digitised (ne-alinome/english-interlingue-dictionary) "WORM#n.#verme; (earthworm) lumbric#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Occidental stress rule (vowel before last consonant), as row matre /ˈmatre/
     sma: ["maarhke", "ˈmɑːrhkɛ"],  // Giellatekno South Sámi–Norwegian dictionary (gtsmanob) via Sátni.org "maarhke (N) → meitemark" https://satni.org/; IPA: row rule: aa → ɑː, rh → rh, final e → ɛ
     pura: ["*sokse", "sokse"],  // en.Wiktionary Reconstruction:Proto-Uralic/sokse citing Aikio, Uralilaisen kantakielen vokaalistosta "# worm" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/sokse; IPA: row copies reconstruction letters
+    paus: ["*kulay", "kulay"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 29958 "PAN *kulay1 'worm, insect' - Kanakanabu kulai 'insect, worm', Saaroa kuli?i 'insect, worm', Tsou roi 'insect, worm', Siraya kourey 'worm'" https://acd.clld.org/cognatesets/29958; IPA: Row convention: reconstruction without asterisk; homonym subscript dropped; y kept as in row *Cumay /Cumay/
+    ja_heian: ["蚯蚓", "mimizu"],  // 精選版 日本国語大辞典 (kotobank) みみず【蚯蚓】: first citation 催馬楽 「骨なき美々須 (ミミズ)」; also 蚯蚓 as kanji spelling. https://kotobank.jp/word/蚯蚓 "① 小さな動物。…小動物の総称 ② …秋鳴く虫の総称 [初出の実例]「前栽の中に、むしの声なきければ」(阿波国文庫旧蔵本伊勢物語（10C前）)" https://kotobank.jp/word/虫; IPA: Kana むし, Heian citation (Ise monogatari); no ɸ/ɾ involved [verifier: Heian Japanese had a specific worm word, mimizu (美々須 in 催馬楽). The generic 虫 (insect) does not fit the definition. Kanji spelling 蚯蚓 as in ja_chu and ja_edo; no ]
   }
 };

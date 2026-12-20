@@ -632,6 +632,8 @@ WORDS.heavy = {
     ko_em: "plain",
     xct: "slij",
     xct_litpr: "slij",
+    xto: "plain",
+    otk: "agir",
   },
   family2: {
     zh_xa: "zhong",
@@ -1239,5 +1241,7 @@ WORDS.heavy = {
     ko_em: ["므겁다", "mɯɡəp̚t͈a"],  // 우리말어휘역사사전 (kdict.korean.go.kr) s.v. 무겁다 "한눈에 보는 어휘 역사: 므겁다 15 16 17 18, 무겁다 18 … / ‘무겁다’의 옛말" https://kdict.korean.go.kr/history/main/searchResult?searchWord=무겁다; IPA: row style for -다 verbs (먹다 /mək̚t͈a), ㅡ=ɯ as 믈 /mɯl [verifier: The history panel shows 므겁다 for the 15th–18th centuries, so the word is confirmed. The row writes final-stop + 다 with an unreleased mark (먹다 /mək̚t͈a, 죽다 /tɕuk̚]
     xct: ["ལྕི་བ", "ltɕiba"],  // Wiktionary Tibetan 'ལྕི་བ' "# heavy ... In Old Tibetan it was /lt͡ɕi-ba/" https://en.wiktionary.org/wiki/ལྕི་བ; IPA: Wiktionary Old Tibetan pronunciation; row transliteration style
     xct_litpr: ["ལྕི་བ", "tɕiwa"],  // Wiktionary Tibetan 'ལྕི་བ' "The Modern Lhasa pronunciation is /t͡ɕuo⁵⁵/, from older Lhasa /t͡ɕi⁵⁵-wa⁵³/ ... # heavy" https://en.wiktionary.org/wiki/ལྕི་བ; IPA: older Lhasa reading, tones dropped; row reads -བ as wa (ཟླ་བ /tawa)
+    xto: ["𑀓𑁆𑀭𑀸𑀫𑀭𑁆𑀢𑁆𑀲𑁆", "kraːmərts"],  // English Wiktionary Tocharian A (via kaikki.org), krāmärts "krāmärts adj "heavy, weighty, difficult"; from an unattested *krāmär + the adjective-forming suffix -ts" https://en.wiktionary.org/wiki/krāmärts; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama); ā = aː
+    otk: ["𐰍𐰺", "aɣɯr"],  // English Wiktionary, Old Turkic 𐰍𐰺 (via kaikki.org Old Turkic extract) "𐰍𐰺 (g¹r¹ /aɣïr/) adj # heavy # important, worthy, expensive; inherited from Proto-Turkic *agïr ("heavy")" https://en.wiktionary.org/wiki/𐰍𐰺; IPA: source /aɣïr/; ï = ɯ as the row's 𐰴𐰃𐰕𐰃𐰞 qɯzɯl
   }
 };

@@ -633,6 +633,12 @@ WORDS.lake = {
     ie: "lacus",
     ko_mid: "plain",
     pi: "plain",
+    paus: "danaw",
+    pban: "njanja",
+    ave: "plain",
+    xto: "leymo",
+    txb: "leymo",
+    hit: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1232,5 +1238,11 @@ WORDS.lake = {
     ie: ["lago", "ˈlaɡo"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "LAKE#n.#lago#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: stress before last consonant (cf. urso /ˈurso/)
     ko_mid: ["ᄀᆞ·ᄅᆞᆷ", "kʌɾʌm"],  // English Wiktionary Middle Korean ᄀᆞᄅᆞᆷ〮 (kòlóm) "ᄀᆞᄅᆞᆷ: large freshwater body — river; lake. IPA /kʌ̀.ɾʌ́m/" https://en.wiktionary.org/wiki/%E1%84%80%E1%86%9E%E1%84%85%E1%86%9E%E1%86%B7; IPA: Source IPA /kʌ̀.ɾʌ́m/ without tone marks, as the row writes 바·ᄅᆞᆯ /paɾʌl/. Low-high tone is shown with a side dot on the second syllable, in the row's style.
     pi: ["दह", "daha"],  // English Wiktionary Pali daha, ref PTS Pali-English Dictionary "daha (m.): lake" https://en.wiktionary.org/wiki/daha; IPA: Regular Pali romanisation-to-IPA as in the row (udaka /udaka/)
+    paus: ["*danaw", "danaw"],  // ACD online, set 30239 "PAN *danaw lake — Paiwan djanaw 'lake without outlets', Ilokano dánaw 'lake, pond', Maranao ranaw 'lake'" https://acd.clld.org/cognatesets/30239; IPA: reconstruction letters as IPA
+    pban: ["*-jànjá", "-jànjá"],  // Bastin, Coupez, Mumba & Schadeberg, Bantu Lexical Reconstructions 3 (RMCA Tervuren online), no. 3221 "MAIN 3221 *jànjá LH N 9/10 lake — zones D F G J M N P S (variants 3223 jànjà J H, 3224 jánjà A)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR tone-marked form written as a hyphenated stem like the row (*-bʊ́ndá)
+    ave: ["𐬬𐬀𐬌𐬭𐬌", "vairi"],  // IE-CoR, Avestan: Younger, 'lake' "vairi | u̯ari | 𐬬𐬀𐬌𐬭𐬌 | Stem vairi-/varaii-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row reads the script letter by letter with v (𐬰𐬀𐬌𐬭𐬌 zairi, 𐬬𐬍𐬯𐬞𐬀 viːspa); IE-CoR phonemic u̯ari
+    xto: ["𑀮𑁆𑀬𑀫𑁆", "ljəm"],  // IE-CoR, Tocharian A, 'lake' "lyäm | lʲm | lʲɨm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row rule ä = ə written with the bare akṣara (𑀢𑀭𑁆𑀓𑀭𑁆 tərkər), y = j
+    txb: ["𑀮𑁆𑀬𑀫𑁆", "ljam"],  // IE-CoR, Tocharian B, 'lake' "lyam | lʲəmə | lʲəm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration (y = j)
+    hit: ["𒇻𒇷𒅖", "luːlis"],  // IE-CoR, Hittite, 'lake' (citing CHD L-N 80-82) "lūli- | native lu-li-iš | Cf. CHD L-N 80-82 for attestations and discussion." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: signs lu-li-iš; nom. sg. -s and length from the lemma lūli-, row style (𒅖𒆠𒅖 iskis)
   }
 };

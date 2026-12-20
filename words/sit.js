@@ -646,6 +646,14 @@ WORDS.sit = {
     vot: "istu",
     orv: "sed",
     p_sit: "plain",
+    paus: "plain",
+    ja_heian: "plain",
+    arc: "plain",
+    sux: "plain",
+    akk: "plain",
+    txb: "plain",
+    xto: "plain",
+    xqa: "olur",
   },
   family2: {
     acw: "qaad",
@@ -1263,5 +1271,13 @@ WORDS.sit = {
     vot: ["issua", "ˈisːua"],  // English Wiktionary issua (Votic), ref. VKS issua "From Proto-Finnic *istudak. Verb: to be sitting, sit. /ˈisːuɑ̯/" https://en.wiktionary.org/wiki/issua; IPA: Wiktionary IPA /ˈisːuɑ̯/ simplified to row style
     orv: ["сѣдѣти", "sʲedʲeti"],  // ru.Wiktionary сѣдѣти (Древнерусский); en.Wiktionary Proto-Slavic *sěděti (Derksen EDSIL 445) desc orv сѣдѣти "сѣдѣти — сидеть; *sědě̀ti v. ‘sit’" IPA: row rule (медвѣдь medvʲedĭ, летѣти letʲeti)
     p_sit: ["*mə-tu(ŋ~k)", "mə-tu(ŋ~k)"],  // en.Wiktionary Reconstruction:Proto-Sino-Tibetan/mə-tu(ŋ~k); PTB *m-duŋ/k ⪤ *m-tuŋ/k (Matisoff, STEDT) "Proto-Tibeto-Burman: *m-duŋ/k ⪤ *m-tuŋ/k (Matisoff, STEDT) # to sit" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/mə-tu(ŋ~k); IPA: row keeps alternation brackets as written (*m-bru(ŋ/k) m-bru(ŋ/k))
+    paus: ["*ikud", "ikud"],  // ACD, cognate set 32369 "*ikud to sit ... Favorlang/Babuza m-ikod to sit; PMP iŋkud to sit" https://acd.clld.org/cognatesets/32369; IPA: reconstruction notation copied as row
+    ja_heian: ["居る", "wiru"],  // デジタル大辞泉 / 精選版 日本国語大辞典 (kotobank) いる〔ゐる〕【居る】 and 居るの語誌 "いる〔ゐる〕【居る】［ワ上一］…㋑すわる。しゃがむ。「立ちてゐて見れどもあやし」〈万・四〇〇三〉; 語誌: 本来、「ゐる」はある場所にすわること" https://kotobank.jp/word/居る-436525; IPA: historical kana ゐる with w kept (row 男 /wotoko, 尾 /wo); verb citation form as row 見る /miru
+    arc: ["יְתֵב", "jəθeːβ"],  // CAL ytb (i/i) vb. 'to sit'; Wiktionary Aramaic יתב: יְתֵב (yəṯēḇ) "ytb (i/i) vb. to sit; to dwell; to stay, remain ... G pəˁal to sit ... Common Aramaic; Wiktionary: יְתֵב • (yəṯēḇ) to sit, to dwell" https://cal.huc.edu/oneentry.php?lemma=ytb%20V&cits=all; IPA: spirantised t→θ, b→β as row (יְהַב /jəhaβ, אֲתָא /ʔaθaː), ē→eː
+    sux: ["𒆪", "tuʃ"],  // Wiktionary 𒆪 (Sumerian verb tuš); Wiktionary Module:Swadesh/data/sux no. 124 'sit' = 𒆪 "Verb 𒆪 • (tuš /tuš/) to sit, dwell, be inactive (perfective stem)" https://en.wiktionary.org/wiki/𒆪; IPA: reading tuš, š→ʃ as row (𒋧 /ʃum)
+    akk: ["𒉿𒊭𒁍𒌝", "waʃaːbum"],  // Wiktionary Module:Swadesh/data/akk no. 124 'sit' = wašābum; assyrianlanguages.org Akkadian dictionary (CDA-based): 'ušābu (wašābu) to sit, to dwell' "m[124] = {{term = "wašābum"}}; dictionary: "to sit, to dwell, to inhabit, to live, to reside in"" https://en.wiktionary.org/wiki/Module:Swadesh/data/akk; IPA: infinitive with mimation as row 𒀀𒆷𒆪𒌝 /alaːkum; cuneiform built CV by CV (wa-ša-bu-um) like the row's 𒀀𒅗𒇻 a-ka-lu; no source gives a specific tablet spelling
+    txb: ["𑀱𑀫𑁆", "ʂəm"],  // Wiktionary Tocharian B ṣäm-; Swadesh/data/txb no. 124 'sit' (ṣäm-, āsk-) "Tocharian B, Verb ṣäm- to sit; to remain, be present; (causative) to set" https://en.wiktionary.org/wiki/ṣäm-; IPA: row rule ä = inherent vowel/ə (tarkär 𑀢𑀭𑁆𑀓𑀭𑁆 /tarkər), ṣ=ʂ (𑀱𑀭𑁆 /ʂar)
+    xto: ["𑀱𑀫𑁆", "ʂəm"],  // Wiktionary Module:Swadesh/data/xto no. 124 'sit' = ṣäm-, läm- "m[124] = {{term = "ṣäm-"}, {term = "läm-"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: ä = ə, ṣ = ʂ as rows
+    xqa: ["oltur-", "oltur"],  // Wiktionary Module:Swadesh/data/xqa no. 124 'sit' = اُلْتُرْماقْ olturmāq "m[124] = {{term = "اُلْتُرْماقْ", tr = "olturmāq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem (infinitive -māq removed) with hyphen as row
   }
 };

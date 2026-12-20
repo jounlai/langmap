@@ -616,6 +616,12 @@ WORDS.hear = {
     vot: "kuwle",
     chy: "plain",
     pi: "klew",
+    paus: "deger",
+    arc: "samaa",
+    sga: "klew",
+    txb: "klew",
+    xto: "klew",
+    xqa: "esit",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1202,5 +1208,11 @@ WORDS.hear = {
     vot: ["kuulla", "ˈkuːlːa"],  // Vadja keele sõnaraamat (EKI), s.v. kuulla "kuulla K L P M Lu Li Ra J … 1. kuulda | vn слышать, услышать Lu se inemin ep kuulõ see inimene ei kuule" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=kuulla&F=M; IPA: Row orthography: uu = uː, ll = lː, initial stress (row kuiva /ˈkuiva/)
     chy: ["néstomóné", "néstomóné"],  // Cheyenne Dictionary (Chief Dull Knife College) "-néstomóné vai. hear. É-néstomóne. He heard. Ná-néstomóne. I heard (about it)." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: vai stem without prefix; acute = high tone
     pi: ["सुणाति", "suɳaːti"],  // PTS Pali-English Dictionary (DSAL) "Suṇāti (suṇoti) [śru, Vedic śṛṇoti ...] to hear. Pres. suṇāti D i.62" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=suṇāti&searchhws=yes; IPA: same form as pi_edu suṇāti /suɳaːti; row Devanagari convention
+    paus: ["*deŋeR", "deŋeR"],  // ACD, cognate set 30692 "*deŋeR to hear; sound ... Paiwan la-deŋa ~ la-ŋeda to hear; PMP deŋeR to hear, listen" https://acd.clld.org/cognatesets/30692; IPA: reconstruction notation copied as row
+    arc: ["שְׁמַע", "ʃmaʕ"],  // Comprehensive Aramaic Lexicon (CAL) šmˁ vb. a/a(u) "šmˁ (a/a[u]) vb. to hear ... G pəˁal to hear (w. d.o. or b_) something ... Common Aramaic ... Dan 3:5 בְּעִדָנָא דִּי־תִשְׁמְעוּן קָל קַרְנָא" https://cal.huc.edu/oneentry.php?lemma=%24m%28%20V&cits=all; IPA: G perfect 3ms with pataḥ, as row אֲכַל /ʔaχal, יְהַב /jəhaβ; Syriac row has ܫܡܥ /ʃmaʕ
+    sga: ["ro·cluinethar", "roˈklunʲəθəɾ"],  // Wiktionary Old Irish ro·cluinethar (IPA after McCone 1996) "IPA(key): /roˈklu.nʲə.θəɾ/ (McCone 1996) ... ro·cluinethar (prototonic ·cluinethar) ... to hear" https://en.wiktionary.org/wiki/rocluinethar; IPA: Wiktionary McCone IPA, syllable dots removed; raised dot and ɾ as row (do·beir /doˈbʲeɾʲ)
+    txb: ["𑀓𑁆𑀮𑁆𑀬𑁅𑀲𑁆", "kʎau̯s"],  // Wiktionary Tocharian B klyaus- (from Proto-Tocharian *klyeus-) "From Proto-Tocharian *klyeus- (whence also Tocharian A klyos-), from PIE *ḱlew-. Verb klyaus- to hear, listen" https://en.wiktionary.org/wiki/klyaus-; IPA: row rules ly=ʎ (śäktālyi /ɕəktaːʎi), au=au̯ with Brahmi AU sign (𑀓𑁆𑀮𑁅𑀢𑁆𑀲𑁄 /klau̯tso)
+    xto: ["𑀓𑁆𑀮𑁆𑀬𑁄𑀲𑁆", "kʎos"],  // Wiktionary Tocharian A klyos- "Tocharian A ... From Proto-Tocharian *klyeus- (whence also Tocharian B klyaus-) ... Verb klyos- to hear" https://en.wiktionary.org/wiki/klyos-; IPA: ly=ʎ as row (𑀰𑀓𑁆𑀢𑀸𑀮𑁆𑀬𑀺 /ɕəktaːʎi), root with virama
+    xqa: ["ešit-", "eʃit"],  // Wiktionary Module:Swadesh/data/xqa no. 102 'hear' = اَشِتْماكْ ešitmēk "m[102] = {{term = "اَشِتْماكْ", tr = "ešitmēk"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem (infinitive -mēk removed) with hyphen as row; š = ʃ
   }
 };

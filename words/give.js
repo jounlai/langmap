@@ -635,6 +635,12 @@ WORDS.give = {
     gcr: "baiul",
     chy: "plain",
     vot: "emta",
+    pura: "plain",
+    hit: "plain",
+    txb: "plain",
+    xto: "plain",
+    otk: "ber",
+    xqa: "ber",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1243,5 +1249,11 @@ WORDS.give = {
     gcr: ["bay", "baj"],  // en.wiktionary bay (Guianese Creole), citing Barthelemi 1995 p.53 "bay — From French bailler. Verb: to give" https://en.wiktionary.org/wiki/bay; IPA: Phonemic spelling, y = j
     chy: ["meaʼa", "meaʔa"],  // Cheyenne Dictionary (Chief Dull Knife College) "-mea'a vai. give. É-mea'a. He gave. Variant: -mea'e." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Stem as citation form; ʼ = ʔ
     vot: ["anta", "ˈanta"],  // en.wiktionary anta (Votic), citing VKS "anta (norm. antaa) — From Proto-Finnic *antadak. Verb: to give" https://en.wiktionary.org/wiki/anta; IPA: Row orthography, phonemic spelling
+    pura: ["*mixe-", "mixe"],  // Wiktionary Reconstruction:Proto-Uralic/mixe- (Uralonet entry #542) "Verb *mixe- to give ... Proto-Samoyedic: *mi-; Erzya/Moksha миемс; Kildin Sami мӣгкэ; Proto-Finnic *müüdäk" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/mixe-; IPA: reconstruction letters as IPA, x kept as row (*jëxe- /jɤxe)
+    hit: ["𒉺𒀀𒄿", "paːi"],  // Wiktionary 𒉺𒀀𒄿 (Hittite pāi, citing Kloekhorst); Swadesh/data/hit no. 128 'give' "Verb 𒉺𒀀𒄿 • (pāi) (third-person present singular) ... Kloekhorst ... argues for an i-present *h₁p-ói-ei" https://en.wiktionary.org/wiki/𒉺𒀀𒄿; IPA: 3sg present as the row cites verbs (eat 𒂊𒄑𒍝𒊍𒍣 /eːtsːatsːi); plene a-a = long aː
+    txb: ["𑀐", "ai̯"],  // Wiktionary Tocharian B ai- (cognate TA e-, Proto-Tocharian *āi-) "Cognate with Tocharian A e-, from Proto-Tocharian *āi-, from PIE *h₂ey- (to give). Verb ai- to give; to pay out (money)" https://en.wiktionary.org/wiki/ai-; IPA: independent vowel AI for the root; diphthong marked as row (au̯)
+    xto: ["𑀏", "e"],  // Wiktionary Tocharian A e- (compare TB ai-) "Tocharian A ... Compare Tocharian B ai-. Verb e- to give" https://en.wiktionary.org/wiki/e-; IPA: independent vowel E
+    otk: ["𐰋𐰼-", "ber"],  // Wiktionary Module:Swadesh/data/otk no. 128 'give' = 𐰋𐰼; Clauson EDPT s.v. ber- "m[128] = {{term = "𐰋𐰼"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/otk; IPA: runes b² + r² = ber, stem with hyphen as row (𐰚𐰠- /kel)
+    xqa: ["bēr-", "beːr"],  // Wiktionary Module:Swadesh/data/xqa no. 128 'give' = بِيرْماكْ bḗrmēk "m[128] = {{term = "بِيرْماكْ", tr = "bḗrmēk"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem with hyphen; long ē = eː (Proto-Turkic row *bēr- /beːr)
   }
 };

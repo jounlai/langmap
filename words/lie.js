@@ -536,6 +536,8 @@ WORDS.lie = {
     tkl: "takoto",
     chy: "plain",
     cop: "plain",
+    ofs: "legh",
+    el_kath: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1041,5 +1043,7 @@ WORDS.lie = {
     tkl: ["takoto", "takoto"],  // POLLEX-Online, Tokelauan (Simona, Sma) "TAKOTO [PN] Lie down | Takoto | Lie; be operated on (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
     chy: ["ovėšemeotse", "oveʃemeotse"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "-ovėšemeotse vai. lie down. É-ovėšemeotse. He lay down. ... I used to be able to lie down anywhere." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row rule: ė → e (cf. hoohtsėstse /hoːhtsestse/), š → ʃ
     cop: ["ⲛⲕⲟⲧⲕ", "ənkotək"],  // Coptic Dictionary Online (TLA) C2458 ⲛⲕⲟⲧⲕ "ⲛⲕⲟⲧⲕ V 'sleep; lie down'"; IPA: Same word and IPA as the row's sleep cell ⲛⲕⲟⲧⲕ /ənkotək/
+    ofs: ["lidza", "ˈlidza"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_l.html), s.v. lidza "lidza 70 und häufiger, afries., st. V. (5): nhd. liegen, belegen sein (V.), getötet sein (V.), sterben, ruhen; ne. lie (V.) (1); Hw.: vgl. ae. licgan, ahd. liggen" https://www.koeblergerhard.de/afries/afries_l.html; IPA: Row verb infinitive in -a (eta, drinka); dz read as affricate as row tz -> ts (tzīse /ˈtsiːze/)
+    el_kath: ["κατακλίνομαι", "kataˈklinome"],  // LSJ via Logeion κατακλίνω, Pass.: 'generally, lie down ... lie in bed'; el.wiktionary κατακλίνομαι 'πέφτω στο κρεβάτι για ύπνο' "κατακλίνομαι: ρήμα - πέφτω στο κρεβάτι για ύπνο" https://el.wiktionary.org/wiki/κατακλίνομαι; IPA: Modern Greek reading of the learned form, -αι = e as row κοιμῶμαι /ciˈmome/, ἔρχομαι /ˈerxome/ [verifier: The el.wiktionary stub alone glosses 'go to bed to sleep', which is closer to sleep. LSJ gives the passive meaning 'lie down' directly, so I added it as the mai]
   }
 };

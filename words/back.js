@@ -628,6 +628,8 @@ WORDS.back = {
     ie: "dorsum",
     he_mis: "plain",
     paus: "likud",
+    ave: "plain",
+    sog: "prsth",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1226,5 +1228,7 @@ WORDS.back = {
     ie: ["dorse", "ˈdorse"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'númere de dorse' (back number) "back | dorse" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue stress rule, final -e unstressed
     he_mis: ["גב", "ɡav"],  // Jastrow (Sefaria lexicon) s.v. גַּב; en.wiktionary גב /ɡav/ "גַּב ... the exterior or upper part of a thing, a) body, esp. back ... Gen. R. s. 8"; IPA: Wiktionary IPA /ɡav/; row's spirant b→v (כלב /kelev/)
     paus: ["*likud", "likud"],  // en.wiktionary Reconstruction:Proto-Austronesian/likud, ref. Blust ACD likud (30409) "*likud: back (the rear of body); IPA /likud/"; IPA: Source IPA /likud/; row writes reconstruction letters as IPA
+    ave: ["𐬞𐬀𐬭𐬱𐬙𐬌", "parʃti"],  // IE-CoR (iecor.clld.org, lexibank/iecor), Avestan: Younger, meaning 'back' "paršti | phonemic parʃti | native 𐬞𐬀𐬭𐬱𐬙𐬌 | Acc. sg., cf. dual paršti. The stem paršta- 'support' has to be distinguished." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form
+    sog: ["prc", "pərtʃ"],  // IE-CoR, Sogdian, 'back' "pǝrč | pə˞t͜ʃ | native prc | rhotacised vowel" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, rhotacised vowel written ər; c = tʃ as row (pnc pantʃ)
   }
 };

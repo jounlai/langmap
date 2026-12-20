@@ -993,6 +993,7 @@ WORDS.thunder = {
     p_dra: "plain",
     ar_sy: "raad",
     shy: "plain",
+    zdj: "raad",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"⚡","en":"a thunder god","ja":"雷の神","ko":"천둥의 신","zh":"雷神","yue":"雷神","vi":"thần sấm","th":"เทพแห่งสายฟ้า","id":"dewa petir","hi":"वज्र-देवता","de":"ein Donnergott","fr":"un dieu du tonnerre","it":"un dio del tuono","es":"un dios del trueno","pt":"um deus do trovão","ru":"бог грома","uk":"бог грому","ar":"إله الرعد","he":"אל הרעם","sw":"mungu wa radi"},
@@ -1953,5 +1954,6 @@ WORDS.thunder = {
     p_dra: ["*uṟum-", "urum"],  // StarLing Dravidian etymology database (dravet, G. Starostin, based on DEDR) "Proto-Dravidian : *ur_um- Meaning : thunder Proto-South Dravidian: *ur_um- Proto-Telugu: *ur_um- Proto-Kolami-Gadba: *urum Proto-Gondi-Kui: *ur_m-" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=/data/drav/dravet&text_meaning=thunder&method_meaning=substring; IPA: StarLing writes ṟ as r_. The row writes ṟ as /r/ (*nūṟu /nuːru) and drops the stem hyphen (*maẓ- /maɻ).
     ar_sy: ["رعد", "rʕad"],  // Crow, Arabic Manual (Syrian dialect) 1901 "thunder, n. r'ad; v. n. (3rd per. f.) bitira'id" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription [verifier: Crow: 'thunder, n. r'ad'. By Crow's rule (' is 'ain before a vowel) this is rʕad, not raʕd.]
     shy: ["aǧǧay", "adʒːaj"],  // fr.wiktionary (Kaikki frwiktionary dump, Chaoui) aǧǧay "aǧǧay (nom) 'Tonnerre.'" https://fr.wiktionary.org/wiki/aǧǧay; IPA: Orthography: ǧ = /dʒ/, doubled = ː, y = /j/ (row ajjig /aʒːiɡ/, aydi /ajdi/)
+    zdj: ["raâɗu", "raãɗu"],  // fr.wiktionary (Shingazidja section) via kaikki.org frwiktionary Shingazidja dump, entry 'raâɗu' "raâɗu — Nom commun (shingazidja): « Coup de tonnerre. » Prononciation \raãɗu\" https://fr.wiktionary.org/wiki/raâɗu; IPA: IPA stated in source (\raãɗu\); note the gloss is 'thunderclap'
   },
 };

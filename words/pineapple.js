@@ -544,6 +544,7 @@ WORDS.pineapple = {
     fon: "other",
     bci: "other",
     rn: "nanas",
+    urh: "other",
   },
   family2: {
     tpi: "nanas",
@@ -1071,5 +1072,6 @@ WORDS.pineapple = {
     fon: ["agɔ̀ndé", "aɡɔ̃̀dé"],  // fr.wiktionary agɔnde (Fon), ref. R:fon (Segurola & Rassinoux, Dictionnaire fon-français) "agɔ̀ndé — Fruit de l’ananas." https://fr.wiktionary.org/wiki/agɔnde; IPA: row Fon convention: Vn before consonant = nasal vowel (jɔhɔn /dʒɔhɔ̃, kinnikínní /kĩnikĩ́ní), tones kept
     bci: ["ablɛlɛ", "ablɛlɛ"],  // fr.wiktionary ablɛlɛ (Baoulé); fr 'ananas' translations "ablɛlɛ — (Fruits) Ananas." https://fr.wiktionary.org/wiki/ablɛlɛ; IPA: regular row orthography (surface = IPA)
     rn: ["inanasi", "inanasi"],  // matana.de Kirundi–English dictionary "pineapple ▶ inanasi" https://www.matana.de/index1.php?deep&q=pineapple; IPA: Regular orthography, no length marked
+    urh: ["enanadja", "enanadʒa"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "enanadja :: pineapple"; IPA: Row rule dj=dʒ
   },
 };

@@ -738,6 +738,8 @@ WORDS.earthquake = {
     ar_sy: "zalzala",
     nan_pn: "earth",
     kha: "plain",
+    dzg: "zalzala",
+    nxq: "plain",
   },
   routes: {
     earth: {"color":"#b45309","emoji":"🌍","en":"earth + shaking (Erdbeben, terremoto, भूकंप, 地震)","ja":"大地＋揺れ (Erdbeben, terremoto, भूकंप, 地震)","ko":"땅 + 흔들림 (Erdbeben, terremoto, भूकंप, 地震)","zh":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","yue":"地 + 震 (Erdbeben, terremoto, भूकंप, 地震)","vi":"đất + rung (Erdbeben, terremoto, भूकंप, 地震)","th":"ดิน + สั่น (Erdbeben, terremoto, भूकंप, 地震)","id":"bumi + guncang (Erdbeben, terremoto, भूकंप, 地震)","hi":"धरती + कंपन (Erdbeben, terremoto, भूकंप, 地震)","de":"Erde + Beben (Erdbeben, terremoto, भूकंप, 地震)","fr":"terre + tremblement (Erdbeben, terremoto, भूकंप, 地震)","it":"terra + tremore (Erdbeben, terremoto, भूकंप, 地震)","es":"tierra + temblor (Erdbeben, terremoto, भूकंप, 地震)","pt":"terra + tremor (Erdbeben, terremoto, भूकंप, 地震)","ru":"земля + тряска (Erdbeben, terremoto, भूकंप, 地震)","uk":"земля + трус (Erdbeben, terremoto, भूकंप, 地震)","ar":"أرض + اهتزاز (Erdbeben, terremoto, भूकंप, 地震)","he":"אדמה + רעד (Erdbeben, terremoto, भूकंप, 地震)","sw":"ardhi + tikisa (Erdbeben, terremoto, भूकंप, 地震)"},
@@ -1421,5 +1423,7 @@ WORDS.earthquake = {
     ar_sy: ["زلزلة", "ˈzelzele"],  // Crow, Arabic Manual (Syrian dialect) 1901 "earthquake, n. zelzeli p. zelezil" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; feminine ending as row -e
     nan_pn: ["地動", "te˨˩ taŋ˨˩"],  // en.wiktionary Module:dialect synonyms/zh/地震 (Malaysia-MN = Penang) + MCPDict 檳城閩南話.tsv "["Malaysia-MN"] = { "地動", "地顫" }; MCPDict 檳城: 地 te6; 動 taŋ6- (colloquial) / tɔŋ6=" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/地震; IPA: Colloquial reading of 動; tone 6 = row ˨˩ (citation tones as the row). 地顫 not recorded: 顫 has no Penang reading
     kha: ["jumai", "dʒumai"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Jumai, u, n. earthquake." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (j = dʒ, as jrong /dʒroŋ)
+    dzg: ["zilzil", "zɪ̀lzɪ̂l"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "zilzil ['zɪ̀lzɪ̂l'] :: tremblement de terre"; IPA: Dictionary pronunciation field
+    nxq: ["lee liulliu", "lɯ˧ ly˥ly˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "lee liulliu COM 短语 phr 地震 to have an earthquake"; IPA: Dictionary ɭɯ³³ / ly⁵⁵ly³³; l written as the row writes it (lv /lv˧)
   },
 };

@@ -574,6 +574,9 @@ WORDS.stand = {
     mak: "plain",
     aii: "plain",
     fj: "plain",
+    pnt: "steh",
+    urh: "plain",
+    tzh: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1105,5 +1108,8 @@ WORDS.stand = {
     mak: ["ammenteng", "amˈmenteŋ"],  // en.wiktionary (Kaikki dump, Makasar) ammenteng "ammenteng (verb) 'to stand; to stand upright'" https://en.wiktionary.org/wiki/ammenteng; IPA: Regular Makasar orthography (ng = ŋ, penultimate stress) as in the row's ammempo /amˈmempo/
     aii: ["ܩܐܡ", "qaːjim"],  // Wiktionary (en), Assyrian Neo-Aramaic entry ܩܐܡ (qāˀēm), via kaikki.org; also the translation table for English 'stand' (ܩܵܝܹܡ qayem) "ܩܵܐܹܡ (qāˀēm) verb — to rise, arise, get up; stand, stand up; IPA [qɑːjemː], [qɑːjɪm]" https://en.wiktionary.org/wiki/%DC%A9%DC%90%DC%A1; IPA: Source variant [qɑːjɪm], in the row's verb style (die ܡܐܬ /maːjit): ɑː → aː, ɪ → i
     fj: ["tu", "tu"],  // Wiktionary (en), Fijian entry tu, via kaikki.org "tu verb — to stand (to be upright on feet); example 'Tu! Tu cake!'; IPA /tu/" https://en.wiktionary.org/wiki/tu; IPA: Source IPA /tu/
+    pnt: ["στέκω", "ˈsteko"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr (id 10270) "στέκω [Ρήμα] ... στέκομαι ... Προέλευση: το μεσαιωνικό στέκω ... ἵστημι" https://linguapontica.gr/word/?id=10270; IPA: orthography; 1sg citation
+    urh: ["mudia", "mudia"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "mudia v.t stand" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; bare verb like the row's eat=re, drink=da
+    tzh: ["tejkʼanel", "tehkʼanel"],  // Diccionario tzeltal de Bachajón (SIL) "parar vt, vi 1. tehc'anel (estar de pie)" https://archive.org/details/tzeltaldiccionario; IPA: old SIL h = j /h/, c' = kʼ; -el form like the row's verbs
   }
 };

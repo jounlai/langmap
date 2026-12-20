@@ -567,6 +567,9 @@ WORDS.rope = {
     szl: "plain",
     cbk: "mecatl",
     dv: "plain",
+    mam: "plain",
+    tzh: "plain",
+    zap: "plain",
   },
   family2: {
     tl: "calis",
@@ -1106,5 +1109,8 @@ WORDS.rope = {
     szl: ["sznōra", "ˈʂnora"],  // Wiktionary (en), Silesian entry sznōra, via kaikki.org Silesian dump "sznōra f — rope, cord; IPA /ˈʂno.ra/; borrowed from German Schnur" https://en.wiktionary.org/wiki/szn%C5%8Dra; IPA: Source IPA /ˈʂno.ra/, syllable dot removed
     cbk: ["mecate", "meˈkate"],  // Wiktionary (en), Chavacano entry mecate, via kaikki.org "mecate noun — rope; inherited from Philippine Spanish mecate ('rope')" https://en.wiktionary.org/wiki/mecate; IPA: Row's Spanish-based spelling rule: penultimate stress for a vowel-final word
     dv: ["ވާ", "ʋaː"],  // Wiktionary (en), Dhivehi entry ވާ, via kaikki.org "ވާ noun — rope; IPA /ʋaː/" https://en.wiktionary.org/wiki/%DE%88%DE%A7; IPA: Source IPA /ʋaː/, and the row also writes ވ as ʋ (ވިލާ /ʋilaː)
+    mam: ["aqwil", "aqwil"],  // ALMG Diccionario bilingüe Mam (2010); ALMG Vocabulario Mam (2003) "2010: 'AQWIL || Lazo s. Lazo. Cuerda que se utiliza para amarrar diversas cosas'; 2003: 'Lazo. Aqul, aqwil, saqb'aq.'" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Regular row orthography (q = uvular stop, as in row qan)
+    tzh: ["chʼajan", "tʃʼahan"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "ch'ajan s lazo, cuerda, reata; mecate m chi, ch'ajan" https://archive.org/details/tzeltaldiccionario; IPA: chʼ→tʃʼ as in the row's chʼichʼ. ILV h→j /h/.
+    zap: ["doo", "doː"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "mecate, el doo; cuerda, la doo; suelta la cuerda rudii doo" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel long
   }
 };

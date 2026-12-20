@@ -723,6 +723,9 @@ WORDS.meat = {
     ksw: "plain",
     pcd: "caro",
     tly: "gawsta",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
   },
   family2: {
     tl: "caro",
@@ -1426,5 +1429,8 @@ WORDS.meat = {
     ksw: ["ညၣ်", "ɲaʔ"],  // English Wiktionary, ညၣ် (S'gaw Karen), Etymology 1 from Proto-Karen *ˀɲ/hɲaᴮ 'flesh; meat'; ru.wiktionary мясо translation ksw=ညၣ် "==S'gaw Karen== ===Etymology 1=== From Proto-Karen *ˀɲ/hɲaᴮ (flesh; meat). ====Noun==== # flesh; meat ===Etymology 2=== ====Noun==== # fish" https://en.wiktionary.org/wiki/%E1%80%8A%E1%81%A3%E1%80%BA; IPA: Same written word as the row's fish=ညၣ် /ɲaʔ, so the IPA is copied from that cell. The source treats them as two separate words (Etymology 1 and 2), so it needs a homonym lock with fish
     pcd: ["car", "kaʁ"],  // French Wiktionary (kaikki frwiktionary dump), Picard entry 'car' "car \kaʁ\ — Viande, chair." https://fr.wiktionary.org/wiki/car; IPA: fr.wiktionary pronunciation \kaʁ\
     tly: ["qujd", "ɡuʒd"],  // English Wiktionary, Talysh 'qujd' "qujd (noun) — meat" https://en.wiktionary.org/wiki/qujd; IPA: Regular Talysh Latin orthography (q=/q/, j=/j/) [verifier: Word confirmed ('meat', from *gawštaH, cognate with Persian gosht). The draft IPA was wrong. In this row's Azerbaijani-based Latin spelling, j = /ʒ/ (jen /ʒen, ]
+    mam: ["chibʼaj", "tʃiɓaχ"],  // ALMG Vocabulario Mam (2003); ALMG Diccionario bilingüe Mam (2010) "2003: 'Carne. Chib'aj. La carne que compré es grasosa.'; 2010: 'CHI'B'AJ || s. Carne. Nombre general para todas las clases de carnes'" https://archive.org/details/vocabulario-mam; IPA: Row orthography: ch→tʃ, bʼ→ɓ, j→χ. The 2010 dictionary spells it chiʼbʼaj.
+    tzh: ["bakʼet", "ɓakʼet"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "baq'uet s carne, pulpa; carne f 1. baq'uet (pulpa)" https://archive.org/details/tzeltaldiccionario; IPA: ILV q'u→kʼ. b→ɓ as in the row's bak /ɓak.
+    guc: ["asalaa", "asalaː"],  // Captain & Captain 2005, p. 63 "carne n.f. e'iruku, asalaa. (cuerpo n.m. e'iruku)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Double vowel long. asalaa is used because the dictionary also glosses eʼiruku as 'body', so asalaa is the food-meat word.
   }
 };

@@ -725,6 +725,7 @@ WORDS.road = {
     szl: "dorga",
     pcd: "camminus",
     xmf: "plain",
+    dzg: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1437,5 +1438,6 @@ WORDS.road = {
     szl: ["drōga", "ˈdroɡa"],  // English Wiktionary (kaikki dump), Silesian entry 'drōga' "drōga /ˈdro.ɡa/ — road, way; path (way used for travelling between places)" https://en.wiktionary.org/wiki/drōga; IPA: Wiktionary pronunciation; ō=/o/ as in row gōra /ˈɡora
     pcd: ["quémin", "kemɛ̃"],  // French Wiktionary (kaikki frwiktionary dump), Picard entry 'quémin' "quémin \kemɛ̃\ — Chemin." https://fr.wiktionary.org/wiki/quémin; IPA: fr.wiktionary pronunciation \kemɛ̃\
     xmf: ["ზა", "za"],  // English Wiktionary (kaikki dump), Mingrelian entry 'ზა' "ზა (noun) — road" https://en.wiktionary.org/wiki/ზა; IPA: Regular Georgian-script reading ზ=/z/, ა=/a/
+    dzg: ["torowo", "tɔ̀rɔ̀wɔ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "torowo tɔ̀rɔ̀wɔ́ torowe n. 1 chemin, route road, route, way" https://www.webonary.org/dazaga/; IPA: dictionary transcription
   }
 };

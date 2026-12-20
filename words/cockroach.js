@@ -514,6 +514,7 @@ WORDS.cockroach = {
     war: "plain",
     sco: "plain",
     kea: "barata",
+    tzh: "plain",
   },
   family2: {
     fr: "latin",
@@ -984,5 +985,6 @@ WORDS.cockroach = {
     war: ["bangka", "baŋˈkaʔ"],  // en.wiktionary (Kaikki dump, Waray-Waray) bangka "bangka (noun) 'cockroach'; IPA /baŋˈkaʔ/, [baŋˈkaʔ]" https://en.wiktionary.org/wiki/bangka#Waray-Waray; IPA: Wiktionary phonemic IPA; surface without glottal mark as the row writes (dako /ˈdakoʔ/)
     sco: ["black-gollach", "blak ˈɡɔləx"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'cockroach' (gollach entry) "gollach [ˈgɔləx, ˈgol-, ˈgʌl-] n. An insect such as a beetle or earwig. Compounds and phrases etc.: black-gollach : The cockroach Blatta orientalis." https://www.scots-online.org/dictionary/english_scots.php; IPA: gollach from the dictionary IPA; black as the row already writes it (black=black /blak)
     kea: ["baráta", "baˈɾatɐ"],  // Portuguese Wiktionary (pt.wiktionary), baráta (Cabo-verdiano); ru.wiktionary таракан gives kea=baráta "={{-kea-}}= ==Substantivo== '''baráta''' # (inseto) barata. Etimologia: do português barata" https://pt.wiktionary.org/wiki/bar%C3%A1ta; IPA: ALUPEC spelling: the accent marks stress, single r = ɾ, final a = ɐ as in the row's nouns (kósta /ˈkɔstɐ)
+    tzh: ["pewal", "pewal"],  // Diccionario tzeltal de Bachajón (SIL) "cucaracha f pewal (insecto)" https://archive.org/details/tzeltaldiccionario; IPA: regular orthography
   },
 };

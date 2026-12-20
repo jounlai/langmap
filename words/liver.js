@@ -686,6 +686,8 @@ WORDS.liver = {
     ach: "plain",
     pis: "plain",
     tly: "plain",
+    dzg: "plain",
+    urh: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1346,5 +1348,7 @@ WORDS.liver = {
     ach: ["acwiny", "atʃwiːɲ"],  // M. J. Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009), archive.org "acwiny [acwiiny] noun — liver. ALSO acuuny" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket (long ii); row rules c = tʃ, ny = ɲ
     pis: ["liva", "liva"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "liva n. liver; foie. Malaria barava spoelem liva blong iumi" https://archive.org/details/pijindictionary; IPA: row orthography = IPA
     tly: ["çigə", "tʃiɡə"],  // ru.wiktionary (Talysh section) via kaikki ruwiktionary dump "чигә — noun — печень" IPA: Cyrillic→row Latin: /tʃ/, ә=ə
+    dzg: ["masun", "màsʊ́n"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "masun màsʊ́n mahan n. foie liver Bôtu suma masun dagu." https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    urh: ["irhue", "iɾue"],  // Webonary Urhobo–English dictionary "irhue n liver" https://www.webonary.org/urhobo/; IPA: row orthography (rh→ɾ as in urhe /uɾe)
   }
 };

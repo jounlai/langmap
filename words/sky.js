@@ -690,6 +690,7 @@ WORDS.sky = {
     unr: "plain",
     cbk: "caelum",
     krc: "kok",
+    dzg: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1353,5 +1354,6 @@ WORDS.sky = {
     unr: ["sirma", "sirma"],  // Bhaduri, A Mundari-English Dictionary (1931) "Sirmá — sky; year; heaven." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
     cbk: ["cielo", "ˈsjelo"],  // en.Wiktionary cielo (Chavacano section) "Chavacano cielo: "# sky # heaven"; pronunciation {{cbk-IPA|syélo}}" https://en.wiktionary.org/wiki/cielo; IPA: Wiktionary cbk-IPA respelling syélo (stress on é)
     krc: ["кёк", "køk"],  // ru.Wiktionary кёк (Карачаево-балкарский) ""кёк — небо"" IPA: Regular orthography: ё after consonant = /ø/; monosyllable, no stress mark (cf. таш /taʃ/)
+    dzg: ["saa", "sáà"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "saa 4 sáà sai n. ciel sky, heaven Alla-i saama ye busauma ye hêlliki." https://www.webonary.org/dazaga/; IPA: dictionary transcription (distinct from row's eye saa /sá̰á̰/)
   }
 };

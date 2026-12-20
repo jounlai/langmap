@@ -545,6 +545,7 @@ WORDS.ice = {
     cbk: "gelu",
     tly: "plain",
     lus: "plain",
+    nxq: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1058,5 +1059,6 @@ WORDS.ice = {
     cbk: ["hielo", "ˈjelo"],  // en.Wiktionary hielo (Chavacano section, kaikki extract) "Chavacano hielo: "ice"; pronunciation {{cbk-IPA|yelo}} → /jelo/ [je.lo]" https://en.wiktionary.org/wiki/hielo; IPA: Wiktionary cbk-IPA; stress added on first syllable as in row style (ˈaɡwa)
     tly: ["biyə", "bijə"],  // en.Wiktionary biyə (Talysh) + ru.Wiktionary бијә (Талышский, kaikki ru extract) "en: "biyə — ice; frost, rime"; ru: "бијә — лёд"" https://en.wiktionary.org/wiki/biyə; IPA: Row's Latin-script reading (y=/j/, ə=/ə/), as in dıyo /dɨjo/
     lus: ["tui khal", "tui kʰal"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 524 (DSAL) ""tui khal, v. to freeze or be frozen (as water). n. ice, frozen water"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; kh = /kʰ/ as row th = /tʰ/ (thi /tʰi/)
+    nxq: ["zzeeq", "dzɿ˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "zzeeq 5 dzɿ²¹ COM 名 n 冰 ice"; IPA: Dictionary IPA, tones converted
   }
 };

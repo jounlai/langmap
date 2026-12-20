@@ -681,6 +681,8 @@ WORDS.flower = {
     aii: "plain",
     krc: "gul",
     kaa: "gul",
+    tzo: "plain",
+    kek: "plain",
   },
   family2: {
     ku: "gul",
@@ -1332,5 +1334,7 @@ WORDS.flower = {
     aii: ["ܘܪܕܐ", "ˈwarda"],  // English Wiktionary, Assyrian Neo-Aramaic entry ܘܪܕܐ (kaikki.org dump) "ܘܪܕܐ (noun): flower [ˈwar.dɑː], [ˈvar.dɑː]" https://en.wiktionary.org/wiki/ܘܪܕܐ; IPA: Wiktionary pronunciation, row style (ܡܝܐ /ˈmijja)
     krc: ["гюл", "ɡyl"],  // Russian Wiktionary, цветок, translations table IPA: regular Karachay-Balkar Cyrillic: ю after consonant = /y/ (row кюн /kyn)
     kaa: ["gúl", "ɡyl"],  // Russian Wiktionary, цветок, translations table "|kaa=[[guʻl]] (1994 Latin spelling; gúl in the current alphabet the row uses)" IPA: regular Karakalpak Latin ú = /y/ (row kún /kyn)
+    tzo: ["nich", "nitʃ"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'the flower' "ZinacantanTzotzil | the flower | nich | n i tʃʰ" https://wold.clld.org/vocabulary/33; IPA: WOLD segments; aspiration not marked in row. (Tzeltal row has nichim)
+    kek: ["atzʼum", "atsʼum"],  // WOLD, Qʼeqchiʼ vocabulary, meaning 'the flower' "Qeqchi | the flower | atz'um | a tsʼ u m (also uutz'u'uj)" https://wold.clld.org/vocabulary/34; IPA: WOLD segments a tsʼ u m; row tzʼ = /tsʼ/ (tzʼik /tsʼik/)
   }
 };

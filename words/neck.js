@@ -673,6 +673,9 @@ WORDS.neck = {
     snk: "plain",
     aii: "plain",
     gcf: "collum",
+    mam: "plain",
+    guc: "plain",
+    zap: "plain",
   },
   family2: {
     fax: "collum",
@@ -1325,5 +1328,8 @@ WORDS.neck = {
     snk: ["xanne", "xanːe"],  // fr.wiktionary 'xanne' (soninké) "'''xanne''' # Cou. # Voix. # Langue, idiome, langage."; IPA: Regular Soninke spelling as in the row: x = /x/ (xaso /xaso/), doubled consonant → ː (wulle /wulːe/)
     aii: ["ܨܘܪܐ", "sˤawra"],  // Wiktionary (en), Assyrian Neo-Aramaic entry ܨܘܪܐ (ṣawrā), via kaikki.org "ܨܲܘܪܵܐ (ṣawrā) m — neck, throat (especially the front of neck); Standard [sˤaw.rɑː]" https://en.wiktionary.org/wiki/%DC%A8%DC%98%DC%AA%DC%90; IPA: Source IPA [sˤaw.rɑː]. Dot removed and final ɑː written as a, as in the row
     gcf: ["kou", "ku"],  // Wiktionary (en), Antillean Creole entry kou (etymology 1), citing Tourneux & Barbotin 1990 p. 209, Pinalie 2009 p. 85, and Barbotin p. 132 (Guadeloupe / Marie-Galante dictionaries) "kou — From French cou. Noun: neck" https://en.wiktionary.org/wiki/kou; IPA: Row's GEREC spelling rule: ou = u (dlo /dlo, difé /dife)
+    mam: ["qulbʼaj", "qulɓaχ"],  // ALMG Vocabulario Mam (2003); ALMG Diccionario bilingüe Mam (2010) "2010: 'QULB'AJ || s. Cuello.'; 2003: 'Cuello. Qulb'aj, qul.'" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Row orthography: bʼ→ɓ, j→χ (row labʼaj /laɓaχ)
+    guc: ["anulu", "anulu"],  // Captain & Captain 2005, pp. 66, 79 "cuello n.m. anulu.; nuca n.f. anulu." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Regular orthography, printed without ü (checked against the page image)
+    zap: ["yanni", "janːi"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "cuello, el (parte del cuerpo) yanni" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: y→j. Doubled nn is the fortis (long) consonant of Isthmus orthography → nː.
   }
 };

@@ -655,6 +655,8 @@ WORDS.small = {
     unr: "plain",
     ach: "plain",
     pt_cv: "plain",
+    dzg: "plain",
+    nxq: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1282,5 +1284,7 @@ WORDS.small = {
     unr: ["huring", "huɽiŋ"],  // M. B. Bhaduri, A Mundari-English Dictionary (1931), p.73: 'Huṛing—a little; small; a few (B.)' "Huring — a little; small; a few (B.). Huring-huring — small." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography; final ng = ŋ [verifier: The page image shows Huṛing with a dotted (retroflex) ṛ, which the OCR dropped. The row writes this flap as ɽ (ore /oɽe/, kora /koɽa/, kuri /kuɽi/), so the IPA ]
     ach: ["tidi", "tidi"],  // Blackings, Acholi-English Dictionary (2009) "tidi [tidi] adjective — small, tiny" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket
     pt_cv: ["pequeno", "pɨˈkenu"],  // Priberam pequeno + en.Wiktionary pequeno "Priberam: "pequeno … adjectivo 1. Que tem pouca extensão ou pouco volume (ex.: pequeno rio)"; Wiktionary "(Portugal) IPA: /pɨˈke.nu/"" https://dicionario.priberam.org/pequeno; IPA: Wiktionary Portugal IPA
+    dzg: ["addi", "àddɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "addi ['àddɪ́'] :: petit | jeune | peu"; IPA: Dictionary pronunciation field
+    nxq: ["jil", "tɕi˥"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "jil 1 ci⁵⁵ COM tɕi⁵⁵ DYZ 形 adj 1 小 little, small ant ddeeq 1"; IPA: Dictionary gives ci⁵⁵ (COM) / tɕi⁵⁵ (DYZ); tɕ matches the row's j (wailjiuq /wa˥tɕy˨˩)
   }
 };

@@ -625,6 +625,7 @@ WORDS.wing = {
     lij: "ala",
     yua: "plain",
     krc: "kanat",
+    tzo: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1220,5 +1221,6 @@ WORDS.wing = {
     lij: ["âa", "ˈaːa"],  // en.Wiktionary âa (Ligurian) ""âa … wing (appendage of an animal’s body that enables it to fly)"; IPA /ˈaːa/" https://en.wiktionary.org/wiki/âa; IPA: Wiktionary IPA
     yua: ["xiikʼ", "ʃìːkʼ"],  // en.Wiktionary xiikʼ (Yucatec Maya) + English 'wing' translation table ""xiikʼ … (anatomy) armpit; wing"; IPA /ʃìːkʼ/" https://en.wiktionary.org/wiki/xiikʼ; IPA: Wiktionary IPA (row uses tone grave elsewhere, e.g. tàːl)
     krc: ["къанат", "qaˈnat"],  // ru.Wiktionary къанат (Карачаево-балкарский) ""къанат — крыло (в разн. знач.)"" IPA: къ = /q/, final stress; matches row's къанатлы /qanatˈlɯ/ 'bird'
+    tzo: ["xikʼ", "ʃikʼ"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'the wing' "ZinacantanTzotzil | the wing | shik’ | ʃ i kʼ" https://wold.clld.org/vocabulary/33; IPA: WOLD segments ʃ i kʼ; row writes /ʃ/ as x (yox /joʃ/)
   }
 };

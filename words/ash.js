@@ -649,6 +649,10 @@ WORDS.ash = {
     grt: "plain",
     kmb: "plain",
     pis: "asko",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
+    zap: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1273,5 +1277,9 @@ WORDS.ash = {
     grt: ["tapra", "tapra"],  // English-Garo Dictionary; School Dictionary Garo to English "Ashes (ash-ez), n. Tapra. / (School Dictionary) Tapra dia..., v. To reduce to ashes; to burn to ashes." https://archive.org/details/englishgarodicti00amerrich; IPA: Phonemic spelling, letter for letter
     kmb: ["ditókua", "ditokwa"],  // A. da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961), archive.org "Cinza, s. f. KIMB.: Ditókua, mbombe ... KIK.: Ntoto, mpolo" https://archive.org/details/portugues-kimbundu-kikongo; IPA: Portuguese-based Kimbundu spelling: ua=wa (row uana /wana/); the stress accent is dropped in the IPA, as the row does (kafé /kafe/)
     pis: ["asis", "asis"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "asis n. ash; cendre. Win ia hem bloumaot evri asis finis." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
+    mam: ["tzaʼj", "tsaʔχ"],  // ALMG Vocabulario Mam (2003); ALMG Diccionario bilingüe Mam (2010) "2003: 'Ceniza. Tza'j.'; 2010: 'TZA'J || s. Ceniza.'" https://archive.org/details/vocabulario-mam; IPA: Row orthography: tz→ts, ʼ→ʔ, j→χ (row jaa /χaː)
+    tzh: ["tan", "tan"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "ceniza f tan, ti'c'ahc'al tan; tan s 1. cal 2. ceniza" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography
+    guc: ["paliʼi", "paliʔi"],  // Captain & Captain 2005, p. 63 "ceniza n.f. pali'i." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: ʼ→ʔ as in the row
+    zap: ["dé", "de"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "ceniza, la dé" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography; accent kept as printed
   }
 };

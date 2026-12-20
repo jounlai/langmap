@@ -802,6 +802,7 @@ WORDS.elephant = {
     zh_kf: "xiang",
     sid: "plain",
     mrw: "elephas",
+    dzg: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1551,5 +1552,6 @@ WORDS.elephant = {
     zh_kf: ["象", "ɕiaŋ˧˩˨"],  // MCPDict 開封 "MCPDict 開封: 象 ɕiaŋ˧˩˨" https://mcpdict.sourceforge.io/; IPA: MCPDict point reading, tone mapped via 聲調 table
     sid: ["daaniichcho", "daːniːtʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000168 "daaniiʧʧo (daaniichcho), Noun — elephant" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: daaniiʧʧo 'elephant' (daaniichcho). Source author corrected (Yri & Pepper, not Kawachi).]
     mrw: ["alipanti", "alipanti"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "alipanti n elephant (variant alpanti n elephant)" https://www.webonary.org/maranao/; IPA: row orthography rule
+    dzg: ["kûun", "kùûn"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kûun ['kùûn'] :: éléphant"; IPA: Dictionary pronunciation field
   },
 };

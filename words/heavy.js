@@ -613,6 +613,8 @@ WORDS.heavy = {
     mrw: "plain",
     ssw: "plain",
     pis: "habig",
+    dzg: "plain",
+    maw: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1201,5 +1203,7 @@ WORDS.heavy = {
     mrw: ["mapened", "mapənəd"],  // McKaughan & Macaraya, A Maranao Dictionary (1967), example sentence "3. SO AOID AKEN NA MAPENED. MY LOAD IS HEAVY." https://archive.org/details/micro_IA41153609_0048; IPA: Maranao spelling rule: e=ə; the dictionary writes the glottal stop as Q and marks none here
     ssw: ["matima", "matima"],  // An Introduction to the Swazi (siSwati) Language; Understanding and Speaking siSwati (Peace Corps), archive.org "-matima heavy, difficult / (Understanding and Speaking siSwati) -matima 1. heavy 2. difficult" https://archive.org/details/micro_IA41155108_0716; IPA: Phonemic spelling; adjective stem given without a prefix, as in the row (mnyama)
     pis: ["hevi", "hevi"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "hevi Variant: heve. stat. From: Eng. heavy. 1) heavy; lourd. Baeg ia hem hevi tumas" https://archive.org/details/pijindictionary; IPA: row orthography = IPA
+    dzg: ["tikire", "tɪ́kɪ́rɛ̀"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "tikire tɪ́kɪ́rɛ̀ tikide adj. 1 lourd heavy 2 lent slow" https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    maw: ["tibsa", "tibsa"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "tibsa ... v to be heavy, valuable, important Kugri la tibsa ni. The stone is heavy." https://www.webonary.org/mampruli/; IPA: row orthography; stative-verb citation like row good=vɛla
   }
 };

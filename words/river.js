@@ -597,6 +597,11 @@ WORDS.river = {
     gor: "plain",
     kbd: "plain",
     sm: "plain",
+    pnt: "plain",
+    urh: "plain",
+    tzo: "plain",
+    tzh: "plain",
+    arn: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1163,5 +1168,10 @@ WORDS.river = {
     gor: ["dutula", "dutula"],  // Indonesian Wiktionary (id.wiktionary), dutula (bahasa Gorontalo) "=={{bahasa|gor}}== {{-n-|gor}} # sungai {{-ejaan-|gor}} * du.tu.la" https://id.wiktionary.org/wiki/dutula; IPA: Letter-for-sound spelling; no stress marked, like many of the row's cells (wahu /wahu)
     kbd: ["псы", "psə"],  // Russian Wiktionary (ru.wiktionary), псы (кабардино-черкесский); ru.wiktionary река translation "= {{-kbd-}} = Произношение: Значение: # вода # река" https://ru.wiktionary.org/wiki/%D0%BF%D1%81%D1%8B; IPA: Source transcription psə. Same word as the row's so it needs a homonym lock with water (the source gives both senses)
     sm: ["vaitafe", "vaitafe"],  // Pratt 1911, Grammar & Dictionary of the Samoan Language (via Pollex-Online, source 46) ""Samoan Vaitafe — River, stream"" https://pollex.org.nz/source/46/; IPA: Regular Samoan orthography as in row (vai /vai/); no glottal or long vowels
+    pnt: ["ποτάμ", "poˈtam"],  // Athanasiadis (Gerostathis), Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr (id 18925); also Kirykopoulos "ποτάμ (το) [Ουσιαστικό] Γραφή στην Ποντιακή: ποτάμ’ Προφορά: ποτάμ — ποτάμι" https://linguapontica.gr/word/?id=18925; IPA: Greek orthography read with the row's broad Pontic IPA; stress on -ά-, apocopated final -ι
+    urh: ["urhie", "uɾie"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "urhié n. river" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; rh = ɾ
+    tzo: ["ukʼum", "ʔukʼum"],  // Laughlin, The Great Tzotzil Dictionary (1975) "ʔuk’um, n1e. small river, stream. ʔuk’umaltik, n5. stretch of river." https://archive.org/details/micro_IA41153030_0583; IPA: phonemic transcription with the initial glottal stop. Laughlin's gloss says 'small river'; there is no other river word in the dictionary (big rivers are muk'ta uk'um), so the cell is kept, but the verifier should weigh this
+    tzh: ["mukʼul jaʼ", "mukʼul haʔ"],  // Diccionario tzeltal de Bachajón (SIL) "río m muc'ul ha'" https://archive.org/details/tzeltaldiccionario; IPA: old SIL c = k, h = j /h/; matches the row's water jaʼ /haʔ/
+    arn: ["lewfü", "lewfɨ"],  // Augusta, Diccionario araucano-español y español-araucano (1916), both volumes, archive.org diccionarioarauc01fluoft / 02fluoft "leufü, s., el río; ... (vol. 2) río, m., leufü. Confluir dos —s trafn epu leufü." https://archive.org/details/diccionarioarauc01fluoft; IPA: Augusta's leufü respelled with the row's w (kawellu); ü = ɨ
   }
 };

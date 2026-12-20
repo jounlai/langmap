@@ -541,6 +541,8 @@ WORDS.grease = {
     szl: "plain",
     pdt: "faitaz",
     kum: "ban",
+    dzg: "plain",
+    maw: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1056,5 +1058,7 @@ WORDS.grease = {
     szl: ["tuste", "ˈtustɛ"],  // English Wiktionary (kaikki dump), Silesian entry 'tuste' "tuste /ˈtus.tɛ/ — lard (fat from the animal abdomen)" https://en.wiktionary.org/wiki/tuste; IPA: Wiktionary pronunciation, syllable dot removed
     pdt: ["Fat", "fat"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Fat' "Fat (noun) — grease, fat; drippings, gravy" https://en.wiktionary.org/wiki/Fat; IPA: Orthography rule: F=/f/ (Fada /ˈfada), short a in closed syllable
     kum: ["май", "maj"],  // Russian Wiktionary (kaikki ruwiktionary dump), Kumyk entry 'май'; also English Wiktionary Kumyk 'май' = fat "май — масло; сало; жир (масляный, сальный, жировой) | мазь, смазка" IPA: Regular Kumyk Cyrillic orthography, monosyllable (row: ай /aj)
+    dzg: ["kuranu", "kə̀rànʊ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "kuranu kə̀rànʊ́ n. graisse (de viande) fat (from meat)" https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    maw: ["kpaam", "kpaːm"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "kpaam 1 similar ingyinwal pɛtruu n oil, grease, fat, ointment, petrol" https://www.webonary.org/mampruli/; IPA: row orthography
   }
 };

@@ -742,6 +742,7 @@ WORDS.maize = {
     nan_ph: "grain",
     azb: "qargidali",
     wuu_wz: "grain",
+    urh: "plain",
   },
   family2: {
     it: "mahiz",
@@ -1462,5 +1463,6 @@ WORDS.maize = {
     nan_ph: ["番大麥", "huan˧˧ tua˦˩ beʔ˨˦"],  // Wiktionary dial-syn 玉米 (Manila (Hokkien): 玉米, 番大麥); pronunciation Wiktionary 番大麥 "Manila (Hokkien) | 玉米 , 番大麥; IPA (Quanzhou, Jinjiang) /huan³³ tua⁴¹⁻²² beʔ²⁴/" https://en.wiktionary.org/wiki/番大麥; IPA: Wiktionary gives the IPA under Quanzhou/Jinjiang only. The row follows the Quanzhou/Jinjiang/Philippines tone set (水 tsui˥˥˦ = Wiktionary Philippines 554), so this needs a verifier's call
     azb: ["قارغی‌دالی", "ɡɑrɣɯdɑˈlɯ"],  // en.wiktionary Azerbaijani entry, {{az-variant}} Arabic-script spelling "qarğıdalı — maize, corn; IPA [ɡɑɾɣɯdɑˈɫɯ]" https://en.wiktionary.org/wiki/qarğıdalı; IPA: Wiktionary IPA in row style (ɑ, r, l)
     wuu_wz: ["包萝粟", "puɔ˧˧ lo˧˩ ɕo˧˩˧"],  // en.wiktionary Module:dialect synonyms/zh/玉米 (Wenzhou, first) + lexibank beidasinitic Wenzhou 148_maize + MCPDict 温州方言同音字表2.0 "["Wenzhou"] = { "包蘿粟", "糯米粟", ... }; Wenzhou 148_maize pɜ⁴⁴lo³¹ɕyo²³ 包 羅 粟; MCPDict 包 puɔ 阴平, 蘿 lo 阳平, 粟 ɕo 阴入" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/玉米; IPA: MCPDict syllables, row tones 阴平 ˧˧, 阳平 ˧˩, 阴入 ˧˩˧
+    urh: ["ọka", "ɔka"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "óka1 n. corn, maize" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography [verifier: The PDF text layer gives 'ó{049d}ka1 n. corn, maize'. Glyph 049d is the dot below that follows ó in every one of its 51 uses, so the word is ọ́ka. A separate 'o]
   },
 };

@@ -623,6 +623,10 @@ WORDS.long = {
     sus: "plain",
     unr: "plain",
     lus: "plain",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
+    zap: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1220,5 +1224,9 @@ WORDS.long = {
     sus: ["kuya", "kuja"],  // Raimbault, Dictionnaire français-soso (1923) "Long, kuya. Yi iuri-kunki kuya, ce vapeur est long." https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography; y = j per row
     unr: ["jiling", "dʒiliŋ"],  // Bhaduri, A Mundari-English Dictionary (1931) "Jiling — long; length; far; to stretch out (Sant. Jelen; B.)." https://archive.org/details/dli.calcutta.10338; IPA: Row rule j = dʒ, final ng = ŋ (row jang /dʒaŋ/); dictionary pronunciation note on ng
     lus: ["sei", "sei"],  // Pachuau, English-Mizo Dictionary 1997; Lorrain & Savidge 1898 "Pachuau: 'long (lawng; adj) sei, thui; rei'; Lorrain 1898: 'Long, (a.) shei, fual, (time) rei'" https://archive.org/details/dli.language.0175; IPA: row orthography = IPA (mei /mei/)
+    mam: ["chʼaʼl", "tʃʼaʔl"],  // ALMG Diccionario bilingüe Mam (2010) "CH'A'L || adj. Largo. Ch'a'l te tze' lu' … Este palo es largo" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Row orthography: chʼ→tʃʼ (row chʼit /tʃʼit), ʼ→ʔ
+    tzh: ["najt", "naht"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "largo adj naht; naht adj, adv alto, lejos, largo" https://archive.org/details/tzeltaldiccionario; IPA: ILV h is respelled j, as the row writes it (kʼajkʼ /kʼahkʼ)
+    guc: ["miyoʼu", "mijoʔu"],  // Captain & Captain 2005, p. 75 (also p. 71) "largo, -ga adj. miyo'u. (grande adj. miyo'u.)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Row already writes miyoʼu /mijoʔu (in wüi miyoʼu). The same word means 'big' (the source gives both), so it needs a homonym lock if the big cell uses it.
+    zap: ["ziuulaʼ", "ziuːlaʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "largo ziuula', nayu'la' [b.al.b], naziuula'" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel long, ʼ→ʔ (row guiibaʼ /ɡiːbaʔ)
   }
 };

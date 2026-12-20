@@ -664,6 +664,10 @@ WORDS.grass = {
     unr: "plain",
     krc: "plain",
     lus: "plain",
+    pnt: "plain",
+    urh: "plain",
+    tzo: "plain",
+    tzh: "plain",
   },
   family2: {
     pt: "plain",
@@ -1298,5 +1302,9 @@ WORDS.grass = {
     unr: ["dumbu", "dumbu"],  // Bhaduri, A Mundari-English Dictionary (1931) "Dumbu — grass." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
     krc: ["кырдык", "kɯrˈdɯk"],  // ru.Wiktionary кырдык (Карачаево-балкарский) + en.Wiktionary 'grass' translation table "ru: "кырдык — трава"; en: "Karachay-Balkar: кырдык"" IPA: Regular Karachay-Balkar Cyrillic къ would be /q/; ы=/ɯ/); final stress as in row (teˈrek)
     lus: ["hlobet", "l̥obet"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 154 (DSAL) ""hlo-bet, n. 1. grass, short herbage. 2. a kind of grass the seeds of which adhere to the clothes"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; hl = voiceless /l̥/ as row hm = /m̥/ (hmu /m̥u/)
+    pnt: ["τσαΐρ", "tʃaˈir"],  // Athanasiadis and Kirykopoulos via linguapontica.gr (id 6724) "τσαΐρ (το) Γραφή στην Ποντιακή: τσ̌αΐρ’ ... γρασίδι, χλόη, λειβάδι ... Προέλευση: τουρκική" https://linguapontica.gr/word/?id=6724; IPA: τσ̌ = tʃ (the dictionary's own diacritic); the diaeresis gives a-i hiatus with stress on ΐ
+    urh: ["odi", "odi"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "odi2 n. grass" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography
+    tzo: ["jobel", "hoɓel"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (1975), archive.org micro_IA41153030_0583 "hobel, n1d. grass, thatch. If a farmer carelessly leaves his hoe in the field ..." https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin's phonemic h = modern j /h/; b = ɓ as in the row (bak ɓak)
+    tzh: ["ak", "ak"],  // Diccionario tzeltal de Bachajón (SIL) "zacate m ac; ac s paja, zacate; pasto m ac, swe'el chambahlam" https://archive.org/details/tzeltaldiccionario; IPA: old SIL c = k; the row leaves initial glottal stops out of IPA (ok /ok/)
   }
 };

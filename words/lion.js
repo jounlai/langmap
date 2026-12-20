@@ -857,6 +857,7 @@ WORDS.lion = {
     zh_km: "shi",
     nap: "leo",
     yue_dg: "shi",
+    dzg: "plain",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1662,5 +1663,6 @@ WORDS.lion = {
     zh_km: ["狮子", "sɿ˦˦ tsɿ˥˧"],  // lexibank beidasinitic Kunming 64_lion "Kunming 64_lion sɿ⁴⁴tsɿ⁵³ 獅 子" https://github.com/lexibank/beidasinitic; IPA: yinping ˦˦ (书 ʂu˦˦); 子 tsɿ˥˧ is the row's own reading
     nap: ["lione", "ˈljonə"],  // Andreoli, Vocabolario napoletano-italiano 1887 "Lione, Leone e Lione. — Lione de mare, specie di foca" https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: row rules io→jo (auciello /awˈtʃjellə/), final vowel→ə; unaccented o read close as in row niro/buono
     yue_dg: ["狮子", "ʃɐi˨˧ tʃɐi˧˥"],  // Wiktionary Module:dialect synonyms/zh/獅子 (Dongguan: 獅子); MCPDict 東莞 "["Dongguan"] = { "獅子" }; MCPDict 東莞 獅 ʃɐi1(23), 子 tʃɐi3(35)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/獅子; IPA: MCPDict readings with tone table (1 = 23, 3 = 35)
+    dzg: ["dûguli", "dùɡùlí"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "dûguli ['dùɡùlí'] :: lion"; IPA: Dictionary pronunciation field
   },
 };

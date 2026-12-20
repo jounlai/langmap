@@ -653,6 +653,9 @@ WORDS.kiss = {
     zh_km: "mouth",
     ady: "plain",
     szl: "greet",
+    pcd: "plain",
+    lez: "plain",
+    krc: "plain",
   },
 
   routes: {
@@ -1238,6 +1241,9 @@ WORDS.kiss = {
         zh_km: "plain",
         ady: "plain",
         szl: "celovati",
+        pcd: "plain",
+        lez: "plain",
+        krc: "plain",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1830,5 +1836,8 @@ WORDS.kiss = {
     zh_km: ["亲嘴", "tɕʰĩ˦˦ tsuəe˥˧"],  // lexibank beidasinitic (Beijing University, Hanyu fangyan cihui), Kunming 687_kiss "Kunming kiss tɕʰĩ⁴⁴tsue⁵³ 親 咀" https://github.com/lexibank/beidasinitic; IPA: Beida readings in the row's own spelling: 嘴 is the row's mouth cell tsuəe˥˧, and 亲 tɕʰĩ⁴⁴ is written like the row's 金 tɕĩ˦˦.
     ady: ["бэон", "bawan"],  // English Wiktionary, Adyghe entry бэон (kaikki.org West Circassian dump) "бэон (verb): to kiss [bawan]" IPA: Wiktionary pronunciation
     szl: ["całować", "tsaˈwɔvatɕ"],  // English Wiktionary, Silesian entry całować (kaikki.org Silesian dump) "całować (verb): to kiss (to touch with the lips); /t͡saˈwɔ.vat͡ɕ/" https://en.wiktionary.org/wiki/całować; IPA: Wiktionary IPA
+    pcd: ["bé", "be"],  // fr.wiktionary (Picard section) via kaikki.org frwiktionary Picard dump, entry 'bé' "bé — Nom commun (picard): « Baiser, bec. » Prononciation \be\" https://fr.wiktionary.org/wiki/bé; IPA: IPA stated in source (\be\)
+    lez: ["пӏагь", "pʼah"],  // ru.wiktionary (Лезгинский) via kaikki.org ruwiktionary dump, entry 'пӏагь' "пӏагь — существительное: поцелуй" IPA: Row orthography rule: пӏ = /pʼ/ (кукупӏ /kukupʼ/), гь = /h/ (аждагьан /aʒdahan/)
+    krc: ["уппа", "upˈpa"],  // ru.wiktionary (Карачаево-балкарский) via kaikki.org ruwiktionary dump, entry 'уппа' "уппа — существительное: поцелуй" IPA: Row orthography rule with final stress as in row (уллу /ulˈlu/, къара /qaˈra/)
   },
 };

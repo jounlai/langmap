@@ -609,6 +609,11 @@ WORDS.give = {
     kha: "plain",
     szl: "deh",
     quy: "plain",
+    urh: "plain",
+    dzg: "plain",
+    nxq: "plain",
+    maw: "plain",
+    ets: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1191,5 +1196,10 @@ WORDS.give = {
     kha: ["ai", "ai"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Ai, v. to give, to bestow." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule
     szl: ["dŏwać", "ˈdɔvatɕ"],  // English Wiktionary, Silesian entry dŏwać (kaikki.org Silesian dump) "dŏwać (verb, impf.): to give (to move, shift, provide something ... to someone); /ˈdɔ.vat͡ɕ/" https://en.wiktionary.org/wiki/dŏwać; IPA: Wiktionary IPA /ˈdɔ.vat͡ɕ/ (first variant), written in row style without syllable dots/tie bars; imperfective like row's jeś/pić
     quy: ["quy", "quj"],  // English Wiktionary, Quechua entry quy (kaikki.org Quechua dump) "quy (verb): to give" https://en.wiktionary.org/wiki/quy; IPA: regular Southern Quechua orthography, -y infinitive like row's mikuy /mikuj
+    urh: ["ke", "ke"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "ke 1 adv give"; IPA: Transparent row orthography
+    dzg: ["teni", "tɛ̀nɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "teni ['tɛ̀nɪ́'] :: donner"; IPA: Dictionary pronunciation field
+    nxq: ["guq", "ku˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "guq 1 ku²¹ COM 动 vt 1 交（给），拿（给），递（给） to give, to hand over"; IPA: Dictionary IPA, tones converted
+    maw: ["ti", "ti"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "ti 3 [ti:] ... v 1 to give"; IPA: Transparent row orthography. NOTE: same written form as the row's tea=ti (a separate entry, ti 6 'tea, coffee' < English), so this is a true homonym and needs a lock
+    ets: ["the", "ðe"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "The 1 /ðe/ v Give"; IPA: Dictionary IPA; spelled as the dictionary headword (the row spells /θ/ with θ, so the reviewer may prefer a different spelling)
   }
 };

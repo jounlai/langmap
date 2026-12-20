@@ -566,6 +566,11 @@ WORDS.cold = {
     kha: "plain",
     pis: "kaldaz",
     lus: "plain",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
+    zap: "plain",
+    dv: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1092,5 +1097,10 @@ WORDS.cold = {
     kha: ["khriat", "kʰriat"],  // U Nissor Singh, Khasi-English Dictionary "Khriat, a. cold. / (English-Khasi) Cold a. Ba khriat ... n. Ka jingkhriat" https://archive.org/details/khasienglishdict00singrich; IPA: From the row's spelling rules (kh=kʰ)
     pis: ["kol", "kol"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "kol 2 stat. From: Eng. cold. 1) cool, cold; froid, frais. Wata long aes hem kol tumas." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
     lus: ["vawt", "vɔt"],  // Pachuau, English-Mizo Dictionary 1997; Lorrain & Savidge 1898 "Pachuau: 'cold (kauld; adj) vawt [OCR vavvt]; eg. a _ wind'; Lorrain 1898: 'Cold, (a.) vot, khua shik, shik'" https://archive.org/details/dli.language.0175; IPA: row writes aw as /ɔ/ (sakawr /sakɔr/, savawm /savɔm/)
+    mam: ["cheʼw", "tʃeʔw"],  // ALMG, Diccionario bilingüe Mam (2010); ALMG Vocabulario Mam (2003) "2010: 'Estrella. … adj. Frío. Che'w'; 2003: 'Frío. Che'w. Tengo mucho frío. Nim che'w'" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Row orthography (ch→tʃ, ʼ→ʔ). It has the same form as the row's star cell cheʼw: the 2010 entry gives both star and cold, so it needs a homonym lock.
+    tzh: ["sikil", "sikil"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "frio adj sic, siquil; siquil adj frio; siquil ha' agua fria" https://archive.org/details/tzeltaldiccionario; IPA: ILV qu→k
+    guc: ["saamataa", "saːmataː"],  // Captain & Captain 2005, p. 71 "frío, fría adj. saamataa. (frío n.m. jemiai)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Double vowel → long, as in the row
+    zap: ["nananda", "nananda"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "frío nananda; (comida, cuando no es la …)" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography
+    dv: ["ފިނި", "fini"],  // English – Maldives Dhivehi Dictionary (maldivesculture.com; checked with the Maldivian National Council for Linguistic and Historical Research) "cold, adj, fini" https://archive.org/details/maldives_dictionary; IPA: The dictionary gives Malé Latin fini. Thaana ފިނި and the IPA follow from the regular one-to-one correspondence (row ފެން /fen).
   }
 };

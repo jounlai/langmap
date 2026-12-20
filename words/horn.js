@@ -586,6 +586,9 @@ WORDS.horn = {
     ar_sy: "qarn",
     shn: "qaw",
     srr: "plain",
+    pnt: "kerh",
+    urh: "plain",
+    tzo: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1149,5 +1152,8 @@ WORDS.horn = {
     ar_sy: ["قرن", "ʔarn"],  // Crow, Arabic Manual (Syrian dialect) 1901 "horn, n. 'arn p. 'urun." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's ' = glottal stop for qaf, as row ʔalb (قلب)
     shn: ["ၶဝ်", "kʰaw˨˦"],  // SEAlang Shan dictionary "ၶဝ် kʰaw1 noun horn, antler; ၶဝ်ဝူဝ်း horn of an ox or cow" http://sealang.net/shan/; IPA: SEAlang phonemic form; row tone 1 (unmarked) = ˨˦ (ၶဵဝ် /kʰew˨˦/)
     srr: ["jan", "dʒan"],  // fr.wiktionary 'jan' (sérère), ref Gouvernement du Sénégal, Décret n° 2005-990 du 21 octobre 2005 "'''jan''' # Corne."; IPA: Senegalese official spelling; j = /dʒ/ as in the row's njogoy /ndʒoɡoj/
+    pnt: ["κέρατον", "ˈceraton"],  // Kirykopoulos and Athanasiadis Pontic dictionaries via linguapontica.gr (id 12117) "κέρατον (το) [Ουσιαστικό] Προφορά: κέρατον — κέρατο" https://linguapontica.gr/word/?id=12117; IPA: orthography; κ before e is c, as in the row's κεφάλιν ceˈfalin
+    urh: ["idjo", "idʒo"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "idjo (ighóró) n. horn" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography, dj = dʒ (the dictionary's own table)
+    tzo: ["xulub", "ʃuluɓ"],  // Laughlin, The Great Tzotzil Dictionary (1975) "šulub, n5. horn /cow, sheep, goat/, antler. (OCR 'gulub'); šulub čih 'deer antler'" https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin's š = modern x /ʃ/; b = ɓ as in the row
   }
 };

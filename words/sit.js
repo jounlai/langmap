@@ -618,6 +618,9 @@ WORDS.sit = {
     pt_cv: "sed",
     szl: "sed",
     ady: "plain",
+    dzg: "plain",
+    maw: "plain",
+    urh: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1207,5 +1210,8 @@ WORDS.sit = {
     pt_cv: ["sentar-se", "sẽˈtaɾsɨ"],  // Dicionário Priberam da Língua Portuguesa 'sentar' + en.Wiktionary sentar (Portugal IPA) "Priberam: "sentar … verbo transitivo, intransitivo e pronominal 1. Pôr ou pôr-se num assento; apoiar as nádegas num assento"; Wiktionary: "(Portugal) IPA: /sẽˈtaɾ/"" https://dicionario.priberam.org/sentar; IPA: Wiktionary Portugal IPA /sẽˈtaɾ/ + reflexive -se /sɨ/, same form as pt/pt_ao/pt_mz rows
     szl: ["siedzieć", "ˈɕɛdʑɛtɕ"],  // en.Wiktionary siedzieć (Silesian section, kaikki Silesian extract) "Silesian siedzieć (verb, impf): "(intransitive) to sit"; IPA /ˈɕɛ.d͡ʑɛt͡ɕ/" https://en.wiktionary.org/wiki/siedzieć; IPA: Wiktionary Silesian IPA, written without syllable dots/tie bars as in row (ˈvidʑɛtɕ)
     ady: ["тӏысын", "tʼəsən"],  // en.Wiktionary тӏысын (West Circassian; also East Circassian) ""тӏысын [tʼəsən] — to sit down"" IPA: Wiktionary IPA; same verb and IPA as kbd row sit cell (тӏысын /tʼəsən/); -н infinitive like row шхэн
+    dzg: ["muši", "mʊ̀ʃɪ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "muši mʊ̀ʃɪ́ miši 1 v.1 rester, s'asseoir sit, stay" https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    maw: ["zi", "zi"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "zi 1 ... v 1 to sit Ti na zi la surimm. We are still sitting quietly." https://www.webonary.org/mampruli/; IPA: row orthography (phonemic; row eat=di /di)
+    urh: ["kidia", "kidia"],  // Webonary Urhobo–English dictionary "kidia (tidia) (chidia) :: sit" https://www.webonary.org/urhobo/; IPA: row orthography
   }
 };

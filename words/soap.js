@@ -699,6 +699,9 @@ WORDS.soap = {
     mos: "plain",
     wuu_jh: "feizao",
     wuu_hz: "feizao",
+    urh: "plain",
+    dzg: "sabun",
+    nxq: "plain",
   },
   family2: {
     zh_jn: "other",
@@ -1407,5 +1410,8 @@ WORDS.soap = {
     mos: ["safãnde", "safãnde"],  // SIL Webonary Mooré dictionary "safãnde n :: savon | soap" https://cloud-api.webonary.org/v1/search/entry/moore?text=soap; IPA: Row orthography rule
     wuu_jh: ["肥皂", "bi˧˩˧ sɑu˥˧˥"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Jinhua) + MCPDict 金華.tsv "["Jinhua"] = { "肥皂", "洋肥皂" }; MCPDict 金華: 肥 bi2 '1~皂'; 皂 sɑu3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict gives the reading bi specifically for 肥皂; tone 2 = row ˧˩˧, tone 3 = row ˥˧˥
     wuu_hz: ["肥皂", "bi˨˩˧ dzɔ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/肥皂 (Hangzhou, first form) + MCPDict 杭州.tsv "["Hangzhou"] = { "肥皂", "洋肥皂" }; MCPDict 杭州: 肥 bi2- '~皂'; 皂 dzɔ6" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: MCPDict gives bi specifically for 肥皂; tone 2 = row ˨˩˧, tone 6 = row ˩˧ (11 row cells)
+    urh: ["odja", "odʒa"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "odja 1 n soap"; IPA: Row rule dj=dʒ (adjan /adʒã)
+    dzg: ["sabun", "sàbʊ́n"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "sabun ['sàbʊ́n'] :: savon"; IPA: Dictionary pronunciation field
+    nxq: ["yilzer / cobia", "ʑi˥tsɚ˧ / tsʰø˧pjɑ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "yilzer ji⁵⁵tsɚ³³ COM 名 n 香皂 bath soap; cobia tsʰø³³pjɑ³³ COM 名 n 肥皂 brown bar of soap used for hand laundry"; IPA: Dictionary IPA, tones converted; y=ʑ per the row
   },
 };

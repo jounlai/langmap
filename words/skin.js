@@ -629,6 +629,10 @@ WORDS.skin = {
     unr: "plain",
     ach: "plain",
     ttj: "plain",
+    pcd: "pel",
+    zdj: "plain",
+    arn: "plain",
+    tzo: "plain",
   },
   family2: {
     tr: "teri",
@@ -1226,5 +1230,9 @@ WORDS.skin = {
     unr: ["ur", "ur"],  // Bhaduri, A Mundari-English Dictionary (1931) "Ur — to dig with a spade; to hoe; leather; hide; skin." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
     ach: ["deel", "deːl"],  // M. J. Blackings, Acholi-English Dictionary (2009): 'deel [deel] noun skin, hide; deel raa hippopotamus hide' "del [deel] noun — skin, hide. deel raa hippopotamus hide" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket [verifier: The headword in the source is 'deel', not 'del' (there is no entry 'del'). The row writes long vowels doubled (pii /piː/).]
     ttj: ["orususu", "orususu"],  // Wiktionary (en), Tooro entry orususu, via kaikki.org "orususu noun (class 11) — skin (of humans); IPA /oɾusúsu/" https://en.wiktionary.org/wiki/orususu; IPA: Source IPA /oɾusúsu/. Tone dropped and ɾ written as r, as the row does (kurungi /kuruŋɡi)
+    pcd: ["piau", "pjo"],  // fr.wiktionary (Picard section) via kaikki.org frwiktionary Picard dump, entry 'piau' "piau — Nom commun (picard): « Peau. » Étymologie: Du latin pellis." https://fr.wiktionary.org/wiki/piau; IPA: Row orthography rule: row writes iau = /jo/ (water iau /jo/), so piau = /pjo/
+    zdj: ["ngozi", "ŋɡozi"],  // fr.wiktionary (Shingazidja section) via kaikki.org frwiktionary Shingazidja dump, entry 'ngozi' "ngozi — Nom commun (shingazidja): « Peau. »" https://fr.wiktionary.org/wiki/ngozi; IPA: Row orthography rule: ng = /ŋɡ/ (ngamia /ŋɡamia/, ntsingo /ⁿtsiŋɡo/), other letters phonemic
+    arn: ["trawa", "ʈʂawa"],  // WOLD Mapudungun vocabulary, meaning 'the skin or hide'; Mapudungun Talking Dictionary (Swarthmore, 2013) "WOLD: 'the skin or hide | trawa | ʈʂ a w a | 5. no evidence for borrowing'; Talking Dictionary: 'trawa — skin (Spanish) piel'" https://wold.clld.org/vocabulary/41; IPA: WOLD segments ʈʂ a w a; matches row tr = /ʈʂ/ (kütral /kɨʈʂal/)
+    tzo: ["nukul", "nukul"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'the skin or hide' "ZinacantanTzotzil | the skin or hide | nukul | n u k u l (possessed nukulal)" https://wold.clld.org/vocabulary/33; IPA: WOLD segments n u k u l
   }
 };

@@ -683,6 +683,8 @@ WORDS.hair = {
     nd: "plain",
     dag: "plain",
     pdt: "hera",
+    dzg: "plain",
+    maw: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1350,5 +1352,7 @@ WORDS.hair = {
     nd: ["inwele", "inwele"],  // Wiktionary (Northern Ndebele entry, via kaikki.org) "inwele noun: hair" https://en.wiktionary.org/wiki/inwele; IPA: regular Ndebele spelling
     dag: ["zabigu", "zabiɡu"],  // Dagbani Dictionary (Naden), SIL Webonary "zabigu [n] :: hair of the (human) head" https://www.webonary.org/dagbani/; IPA: row orthography rule (g = ɡ)
     pdt: ["Hoa", "hoa"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Hoa' "Hoa (noun) — hair" https://en.wiktionary.org/wiki/Hoa; IPA: Orthography rule from row: oa=/oa/ (Hoat /hoat, Ua /ua)
+    dzg: ["dîfini", "dìfìní"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "dîfini dìfìní dîhini dîšini n. cheveux, poil, duvet hair, fur down (of a bird) Dahu daa dîfini danni." https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    maw: ["zɔbgu", "zɔbɡu"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "zɔbgu ... n hair (of the head) i ku toaai n-kyɛ ka ka zɔbgu yinni ti pɛligi" https://www.webonary.org/mampruli/; IPA: row orthography (cf. wɔbgu /wɔbɡu)
   }
 };

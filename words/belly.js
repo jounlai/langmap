@@ -667,6 +667,10 @@ WORDS.belly = {
     dag: "plain",
     sus: "plain",
     unr: "plain",
+    urh: "plain",
+    dzg: "plain",
+    nxq: "plain",
+    maw: "plain",
   },
   family2: {
     es: "plain",
@@ -1321,5 +1325,9 @@ WORDS.belly = {
     dag: ["puli", "puli"],  // Dagbani-English Dictionary (ed. Blench 2004) "puli | puya | n. ; note: 'puli ‘belly, inside’' [TN]" https://archive.org/details/dagbanidictionarycd; IPA: Plain orthography
     sus: ["furi", "furi"],  // Raimbault, Dictionnaire français-soso (1923) "Ventre, furi. A furi a raniè-rèma, son ventre le fait…" https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
     unr: ["lai", "lai"],  // Bhaduri, A Mundari-English Dictionary (1931) "Lai — belly; stomach; abdomen (Sant. Lac')." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
+    urh: ["evun", "evũ"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "evun(úgáva) 1 n stomach, belly"; IPA: Row rule: word-final vowel+n written as nasal vowel (uwen /uwẽ, ason /asõ)
+    dzg: ["kiši", "kɪ́ʃɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kiši1 ['kɪ́ʃɪ́'] :: ventre, abdomen | salle, pièce"; IPA: Dictionary pronunciation field
+    nxq: ["ddvqmei", "dv̩˨˩me˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "ddvqmei dv̩²¹me³³ COM 名 n 肚子，腹部 abdomen, belly, gut"; IPA: Dictionary IPA, tones converted
+    maw: ["puuri", "puːri"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "puuri 1 n 1 belly, stomach (internal)"; IPA: Row rule: double vowel=ː
   }
 };

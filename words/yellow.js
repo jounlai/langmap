@@ -970,6 +970,7 @@ WORDS.yellow = {
     shy: "plain",
     aa: "plain",
     tly: "ghel",
+    dzg: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1894,5 +1895,6 @@ WORDS.yellow = {
     shy: ["awraɣ", "awraɣ"],  // fr.wiktionary 'awraɣ' (chaoui, Batna; Catégorie:Couleurs en chaoui; audio) "'''awraɣ''' # Jaune."; IPA: Regular spelling as the row uses it
     aa: ["hurdi", "hurdi"],  // fr.wiktionary 'hurdi' (afar; Catégorie:Couleurs en afar) "[[hurdi]] # Jaune."; IPA: Regular Afar spelling (h, r, d, i read as written); no accent given
     tly: ["zard", "zaɾd"],  // ru.Wiktionary зард (Талышский) ""зард — жёлтый" (adjective)" IPA: Row Latin reading; r = /ɾ/ as in sur /suɾ/
+    dzg: ["êlli", "èllí"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "êlli 1 èllí adj. jaune yellow" https://www.webonary.org/dazaga/; IPA: dictionary transcription
   },
 };

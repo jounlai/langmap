@@ -641,6 +641,10 @@ WORDS.die = {
     dag: "plain",
     tsg: "acay",
     ttj: "kwwu",
+    dzg: "plain",
+    nxq: "plain",
+    maw: "plain",
+    ets: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1254,5 +1258,9 @@ WORDS.die = {
     dag: ["kpi", "kpi"],  // Dagbani Dictionary (Naden), SIL Webonary "kpi :: to die | to come to an end | to go out, be extinguished (fire)" https://www.webonary.org/dagbani/; IPA: row orthography rule (kp as kpatinariga /kpatinariɡa)
     tsg: ["matay", "mataj"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "patay ... vi To die. Matay kaw bang kaw diꞌ magpaubat. 'You'll die if you don't seek medical treatment.'" https://www.webonary.org/tausug/; IPA: row orthography rule (y = j, as atay /ʔataj)
     ttj: ["kufa", "kufa"],  // English Wiktionary, Tooro entry fa (kaikki.org Tooro dump) "fa (verb): to die /fa/" https://en.wiktionary.org/wiki/fa; IPA: Wiktionary /fa/ with the row's ku- infinitive (kulya, kunywa); tones dropped as in row
+    dzg: ["ndunasi", "ndɨ̀nàsɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "ndunasi ['ndɨ̀nàsɪ́'] :: mourir"; IPA: Dictionary pronunciation field
+    nxq: ["shee", "ʂʅ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "shee 1 ʂʅ³³ COM 1 动 vi 死 to die (general term)"; IPA: Dictionary IPA, tones converted
+    maw: ["kpi", "kpi"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "kpi ... v to die"; IPA: Transparent row orthography
+    ets: ["bieya / ghu", "bieja / ɣu"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Bieya / Ghu /bieja/, /ɣu/ v Die"; IPA: Dictionary IPA for both forms
   }
 };

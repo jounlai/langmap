@@ -691,6 +691,7 @@ WORDS.child = {
     pt_cv: "plain",
     ady: "plain",
     pis: "plain",
+    nhe: "plain",
   },
   family2: {
     krc: "bala",
@@ -1361,5 +1362,6 @@ WORDS.child = {
     pt_cv: ["criança", "kɾiˈɐ̃sɐ"],  // Priberam criança + en.Wiktionary criança "Priberam: "criança … nome feminino 1. Menino ou menina no período da infância"; Wiktionary "(Portugal) IPA: /kɾiˈɐ̃.sɐ/"" https://dicionario.priberam.org/criança; IPA: Wiktionary Portugal IPA
     ady: ["сабый", "saːbəj"],  // en.Wiktionary сабый (West Circassian) + ru.Wiktionary сабый (Адыгейский) "en: "сабый [saːbəj] — child"; ru: "сабый [saːbəj] — ребёнок"" IPA: Wiktionary IPA (both editions)
     pis: ["pikinini", "pikinini"],  // en.Wiktionary pikinini (Pijin section) + English 'child' translation table "Pijin pikinini: "child, infant, minor (young person)"; translation table "Pijin: pikinini"" https://en.wiktionary.org/wiki/pikinini; IPA: Transparent Pijin orthography, letter-for-letter as row (mami /mami/)
+    nhe: ["pilconetzi", "pilkoˈnetsi"],  // en.wiktionary (Eastern Huasteca Nahuatl) via kaikki.org dump, entry 'pilconetzi' "pilconetzi — noun: child" https://en.wiktionary.org/wiki/pilconetzi; IPA: Row orthography + penultimate stress as in row (maˈkʷili, tɬatʃiaˈkajotɬ); c before o = /k/, tz = /ts/
   }
 };

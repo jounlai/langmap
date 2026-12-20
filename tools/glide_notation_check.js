@@ -59,7 +59,10 @@ const VOWEL_Y = new Set(['smn']);
 // Rows whose orthography writes a palatal CONSONANT as consonant + y, so the y
 // is part of a digraph and not a glide at all: Hungarian gy /ɟ/, ny /ɲ/,
 // ty /c/ (gyümölcs /ˈɟymøltʃ/ was flagged against folyó, batch 12).
-const DIGRAPH_Y = { hu: /[gnt]y/gi };
+// Naxi pinyin writes the voiced alveolo-palatal fricative /ʑ/ as y (yil /ʑi˥/
+// sleep), never a glide, so its y is ignored; the j in yilzer / cobia
+// /ʑi˥tsɚ˧ / tsʰø˧pjɑ˧/ comes from bi-, not from a y (gap round 28, 2026-12-20).
+const DIGRAPH_Y = { hu: /[gnt]y/gi, nxq: /y/gi };
 for (const [code, cells] of rows) {
     if (VOWEL_Y.has(code)) continue;
     const strip = (t) => DIGRAPH_Y[code] ? t.replace(DIGRAPH_Y[code], '') : t;

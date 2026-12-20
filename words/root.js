@@ -674,6 +674,10 @@ WORDS.root = {
     aii: "surs",
     ttj: "mudi",
     lij: "wrehds",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
+    dv: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1318,5 +1322,9 @@ WORDS.root = {
     aii: ["ܫܪܫܐ", "ʃirʃa"],  // Wiktionary (en), Assyrian Neo-Aramaic entry ܫܪܫܐ (širšā), via kaikki.org "ܫܸܪܫܵܐ (širšā) m — root; Standard [ʃɪrʃɑː]; inherited from Aramaic šuršā" https://en.wiktionary.org/wiki/%DC%AB%DC%AA%DC%AB%DC%90; IPA: Source IPA [ʃɪrʃɑː]. ɪ written as i and final ɑː as a, as in the row (ܡܠܝܐ /milja)
     ttj: ["omuzi", "omuzi"],  // Wiktionary (en), Tooro entry omuzi, via kaikki.org; also the translation table for English 'root' (Tooro omuzi c3) "omuzi noun (class 3, pl. emizi) — root; IPA /omúzi/; inherited from Proto-Bantu *mʊ̀dì" https://en.wiktionary.org/wiki/omuzi; IPA: Source IPA /omúzi/. Tone accent dropped, as the row writes no tone (amaizi /amaizi)
     lij: ["reixa", "ˈræɪʒa"],  // Wiktionary (en), Ligurian entry reixa, via kaikki.org; also the translation table for English 'root' (Ligurian reixe f, radiccia f) "reixa noun — root; IPA /ˈræɪʒa/; ultimately from Latin radix, compare Venetan raixa" https://en.wiktionary.org/wiki/reixa; IPA: Source IPA /ˈræɪʒa/
+    mam: ["lokʼ", "lokʼ"],  // ALMG Diccionario bilingüe Mam (2010) "LOK' || s. Raíz. Tlok' (Spanish index: 'Raíz. LOK'')" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Regular row orthography (kʼ ejective as in row chikʼ)
+    tzh: ["lojpʼ", "lohpʼ"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "lohp' s raiz; raiz f lohp'" https://archive.org/details/tzeltaldiccionario; IPA: ILV h→j /h/. pʼ is the ejective.
+    guc: ["ourala", "ourala"],  // Captain & Captain 2005, p. 85 "raíz n.f. ourala." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Regular orthography
+    dv: ["މޫ", "muː"],  // English – Maldives Dhivehi Dictionary "root, n, moo" https://archive.org/details/maldives_dictionary; IPA: Malé Latin oo = ޫ /uː/ (row ނޫ /nuː)
   }
 };

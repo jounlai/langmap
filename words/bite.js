@@ -559,6 +559,8 @@ WORDS.bite = {
     fj: "plain",
     lus: "plain",
     sm: "plain",
+    tzo: "plain",
+    szl: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1075,5 +1077,7 @@ WORDS.bite = {
     fj: ["kati", "kati"],  // Hazlewood, Fijian and English dictionary; Capell 1973 via POLLEX (AN.KATI) "Hazlewood: 'Kati-a, v. to bite : used also of fire'; Capell: 'Kati | Bite, nip v'" https://pollex.org.nz/language/fijian/; IPA: Fijian orthography regular
     lus: ["seh", "seʔ"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997, archive.org dli.language.0175); Lorrain & Savidge 1898 Lushai dictionary "Pachuau: 'bite (bait; vi, vt) seh; eg. Does your dog bites? mi a seh thin em?'; Lorrain 1898: 'Bite, keiht, sheh'" https://archive.org/details/dli.language.0175; IPA: row writes final h as glottal stop (ruah /ruaʔ/, hnah /n̥aʔ/)
     sm: ["ʻati", "ʔati"],  // Pratt 1911, Grammar & Dictionary of the Samoan Language, via POLLEX source 46 "Samoan | ʔAti | Bite, nip v" https://pollex.org.nz/source/46/; IPA: row writes ʻ as /ʔ/ (ʻai /ʔai/)
+    tzo: ["tiʼ", "tiʔ"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'to bite' "ZinacantanTzotzil | to bite | ti7 | t i ʔ (also tzak 'grab with teeth')" https://wold.clld.org/vocabulary/33; IPA: WOLD segments t i ʔ; written ʼ for glottal stop as in row (voʼ /voʔ/). Source is Zinacantán dialect
+    szl: ["gryzać", "ˈɡrɪzatɕ"],  // en.wiktionary (Silesian) via kaikki.org dump, entry 'gryzać' "gryzać — verb: to bite. IPA /ˈɡrɪ.zat͡ɕ/. Inherited from Proto-Slavic *gryzati." https://en.wiktionary.org/wiki/gryzać; IPA: IPA stated in source, written in row style (tɕ without tie, no syllable dot)
   }
 };

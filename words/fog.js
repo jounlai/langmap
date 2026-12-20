@@ -555,6 +555,12 @@ WORDS.fog = {
     sus: "plain",
     ach: "plain",
     krc: "tuman",
+    mam: "plain",
+    tzh: "plain",
+    kek: "plain",
+    guc: "plain",
+    zap: "plain",
+    dv: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1075,5 +1081,11 @@ WORDS.fog = {
     sus: ["kunda", "kunda"],  // J.-B. Raimbault, Dictionnaire français-soso et soso-français (1923), archive.org dictionnairefran00raim "Brouillard, kunda. Kunda gbo…" https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography (only a/i/u, no old è/kh spellings involved)
     ach: ["lwoc", "lwoːtʃ"],  // Blackings, Acholi-English Dictionary (2009) "lwoc [lwóóc] noun — fog, mist" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Dictionary pronunciation bracket; c = tʃ per row
     krc: ["тубан", "tuˈban"],  // ru.wiktionary (Karachay-Balkar section) via kaikki ruwiktionary dump "тубан — noun — метеорол. туман" IPA: Cyrillic orthography regular; row puts final stress (уллу /ulˈlu/)
+    mam: ["saq muj", "saq muχ"],  // ALMG Vocabulario Mam (2003) "Neblina. Saq muj, ta'lmuj. Vean bien el camino dentro de la neblina. B'a'nx chigina b'e tuj saqmuj." https://archive.org/details/vocabulario-mam; IPA: Row orthography: j→χ (the row's cloud is muuj /muːχ)
+    tzh: ["sjajb lum", "shahɓ lum"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999), p. 108: 'shahb s vapor'; 'neblina f shahb lum' "neblina f shahb lum; shahb s vapor" https://archive.org/details/tzeltaldiccionario; IPA: ILV sh→x /ʃ/, h→j /h/, b→ɓ as in the row [verifier: The word is confirmed, but the respelling is wrong. In this dictionary 'sh' is not /ʃ/: it is the possessive prefix s- plus the root h-, filed under s next to s]
+    kek: ["sujew", "suxew"],  // ALMG, Vocabulario del idioma maya Qʼeqchiʼ (2004), example under bʼaqxoʼk 'mojarse' "Xb'aqxo' li isb' xb'aan li sujew. La chamarra se mojó por la neblina." https://archive.org/details/vocabulario-del-idioma-maya-qeqchi; IPA: j→x as in the row's nujenaq /nuxenaq. The word is attested only in a glossed example sentence, not as a headword.
+    guc: ["mannuuya", "manːuːja"],  // Captain & Captain 2005, p. 79 "neblina n.f. mannuuya." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Double consonant long (row mma /mːa), double vowel long, y→j
+    zap: ["gupa", "ɡupa"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "neblina, la gupa" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography
+    dv: ["ދުންފިނި", "dunfini"],  // English – Maldives Dhivehi Dictionary "fog, n, boadhunfini, dhunfini" https://archive.org/details/maldives_dictionary; IPA: Malé Latin dh = ދ /d/. Regular respelling into Thaana.
   }
 };

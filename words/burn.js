@@ -532,6 +532,10 @@ WORDS.burn = {
     kha: "plain",
     khb: "plain",
     kac: "plain",
+    pnt: "plain",
+    urh: "plain",
+    tzo: "plain",
+    tzh: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1030,5 +1034,9 @@ WORDS.burn = {
     kha: ["thang", "tʰaŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Thang, v. to burn, to cremate." https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (th = tʰ, ng = ŋ, as thiah /tʰiaʔ)
     khb: ["ᦕᧁ", "pʰaw˥"],  // Wiktionary (en), Lü entry ᦕᧁ (ṗhaw), via kaikki.org; also the translation table for English 'burn' "ᦕᧁ (ṗhaw) verb — to burn (transitive); to roast; to cremate; IPA /pʰaw˥/; from Proto-Southwestern Tai *pʰawᴬ¹" https://en.wiktionary.org/wiki/%E1%A6%95%E1%A7%81; IPA: Source IPA /pʰaw˥/. Same Wiktionary transcription as the row's own cells (ᦂᦲᧃ /kin˥, ᦓᧄᧉ /nam˩)
     kac: ["nat", "nat˧˩"],  // Wiktionary (en), Jingpho entry nat (etymology 1), citing the Jinghpaw–Chinese dictionary (JHCD) p. 557 "nat — Pronunciation /nat˧˩/; Verb: to burn" https://en.wiktionary.org/wiki/nat; IPA: Source IPA /nat˧˩/, same tone-letter style as the row (wan /wan˧˩)
+    pnt: ["καίγω", "ˈceɣo"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr (id 11109) "καίγω [Ρήμα] Προφορά: καίγω — καίω; Παθητική φωνή: καίγουμαι / καίουμαι" https://linguapontica.gr/word/?id=11109; IPA: orthography; καί- = ce as in the row's κεφάλιν ce-
+    urh: ["torhẹ", "toɾɛ"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "torhẹ v.t burn" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; rh = ɾ as in the row's erhanre eɾanɾe
+    tzo: ["kʼakʼ", "kʼakʼ"],  // Laughlin, The Great Tzotzil Dictionary (1975) "k’ak’, iv. burn." https://archive.org/details/micro_IA41153030_0583; IPA: phonemic transcription; bare root like the row's drink=uchʼ, come=tal
+    tzh: ["chikʼel", "tʃikʼel"],  // Diccionario tzeltal de Bachajón (SIL) "quemar vt chiq'uel lo quemó la schic' quemado chic'bil" https://archive.org/details/tzeltaldiccionario; IPA: old SIL spelling chiq'uel = modern chikʼel; ch = tʃ
   }
 };

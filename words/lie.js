@@ -516,6 +516,9 @@ WORDS.lie = {
     sco: "legh",
     kea: "deiectare",
     pis: "plain",
+    dzg: "plain",
+    nxq: "plain",
+    maw: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1001,5 +1004,8 @@ WORDS.lie = {
     sco: ["lie", "lae"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'lie' "lie [lae] n. The act of lying, especially in bed, rest ... v. To be in a recumbent position. To be confined to bed with illness. ... pt. lay [leː]" https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA
     kea: ["deta", "ˈdeta"],  // Portuguese Wiktionary (pt.wiktionary), deta (Cabo-verdiano); en.wiktionary deta (Kabuverdianu) 'to lie down' "={{-kea-}}= ==Verbo== '''deta''' # deitar # deitar-se" https://pt.wiktionary.org/wiki/deta; IPA: ALUPEC spelling: unmarked e = e, stress on the second-last syllable, final a kept as in the row's verbs (kema /ˈkema, koba /ˈkoba)
     pis: ["ledaon", "ledaon"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "ledaon act. vi. lie down; allonger (s'). Bae mi ledaon lodaon wea hem kol naes." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
+    dzg: ["tîsi", "tíʃí"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "tîsi ['tíʃí'] :: se coucher"; IPA: Dictionary pronunciation field
+    nxq: ["yil", "ʑi˥"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "yil 1 ji⁵⁵ COM 动 vi 1 睡，躺 to go to bed, to lie down, to recline"; IPA: Same word as the row's sleep=yil /ʑi˥; the source gives both senses (homonym lock sleep/lie). Kept the row's /ʑi˥/ (row rule y=ʑ); the dictionary has ji⁵⁵
+    maw: ["dooni", "doːni"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "dooni similar dɔ zaani zɛ 1 zinni 1 v to lie down"; IPA: Row rule: double vowel=ː
   }
 };

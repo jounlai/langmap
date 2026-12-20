@@ -695,6 +695,10 @@ WORDS.who = {
     yue_zs: "plain",
     kha: "plain",
     ssw: "plain",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
+    zap: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1356,5 +1360,9 @@ WORDS.who = {
     yue_zs: ["邊個", "pin˥˥ kɔ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/誰 (Zhongshan) + MCPDict 中山.tsv "["Zhongshan"] = { "邊個" }; MCPDict 中山: 邊 pin1; 個 kɔ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/誰; IPA: MCPDict readings; tone 1 = row ˥˥, tone 3 = row ˧˧ (row and MCPDict 中山 segmentals agree 248/248)
     kha: ["uei", "uei"],  // U Nissor Singh, Khasi-English Dictionary; English-Khasi 'Who pronoun interrogative or relative. Uba; uei.' "U-ei ? p. who ? / U-ei-re-u-ei, p. somebody, someone." https://archive.org/details/khasienglishdict00singrich; IPA: Letter-for-letter phonemic spelling (row mei /mei/); written as one word as in the English-Khasi volume
     ssw: ["bani", "ɓani"],  // An Introduction to the Swazi (siSwati) Language, vocabulary "-bani? who / ngubani? by whom?" https://archive.org/details/micro_IA41155108_0716; IPA: siSwati b is implosive [ɓ], as the row writes it (umhlabatsi /umɬaɓatsi/)
+    mam: ["aʼl", "aʔl"],  // ALMG Diccionario bilingüe Mam (2010) "A'L || part. Quién. Partícula interrogativa que significa ¿quién?. … ¿Quién vino a dejar esta leña?" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Row orthography: ʼ→ʔ
+    tzh: ["machʼa", "matʃʼa"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "quien pron interr ¿mach'a?; mach'a 1. pron rel quien, alguien" https://archive.org/details/tzeltaldiccionario; IPA: chʼ→tʃʼ as in the row
+    guc: ["jarai", "harai"],  // Captain & Captain 2005, p. 84 "quién pron. jarai, jaralü." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: j→h as in the row. It differs from five jaʼrai, which has a glottal stop.
+    zap: ["tu", "tu"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "quién ¿tu? [a]" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography
   }
 };

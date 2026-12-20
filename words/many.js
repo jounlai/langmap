@@ -538,6 +538,7 @@ WORDS.many = {
     aii: "plain",
     tly: "plain",
     krc: "kop",
+    urh: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1049,5 +1050,6 @@ WORDS.many = {
     aii: ["ܣܓܝܐܐ", "saɡɡiːʔa"],  // Wiktionary (en), Assyrian Neo-Aramaic entry ܣܓܝܐܐ (sagīˀā), via kaikki.org "ܣܲܓܝܼܐܵܐ (sagīˀā) adj — much, many, multiple, numerous, several; Standard [saɡɡiːʔɑː]" https://en.wiktionary.org/wiki/%DC%A3%DC%93%DC%9D%DC%90%DC%90; IPA: Source IPA [saɡɡiːʔɑː]. Final ɑː written as a, as in the row
     tly: ["ve", "ve"],  // Wiktionary (en), Talysh entries ve (adj 'many') and vey (adv 'many, much', Cyrillic веј), via kaikki.org "ve adj — many; related to Persian بسیار ('many, very'), Zazaki vêşêr ('more')" https://en.wiktionary.org/wiki/ve; IPA: Row's Latin Talysh spelling rule (sipi /sipi, ka /ka)
     krc: ["кёб", "køb"],  // Wiktionary (en), Karachay-Balkar entry кёб, citing QMOS (Karachay-Balkar–Russian dictionary) pp. 334–335 "кёб adjective — many, much, a lot of; from Proto-Turkic *köp"; IPA: Row's Cyrillic spelling rule: ё after a consonant = ø, б = b (суу /suw, ана /aˈna). A monosyllable gets no stress mark
+    urh: ["buebu", "buebu"],  // Webonary Urhobo–English dictionary "buebu :: many" https://www.webonary.org/urhobo/; IPA: row orthography
   }
 };

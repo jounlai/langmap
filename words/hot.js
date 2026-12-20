@@ -490,6 +490,10 @@ WORDS.hot = {
     pis: "haitaz",
     fj: "plain",
     lus: "plain",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
+    zap: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -947,5 +951,9 @@ WORDS.hot = {
     pis: ["hot", "hot"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (Pacific Linguistics PL-526, 2002), archive.org pijindictionary "hot stat. hot; chaud. Pot ia hem hot tumas. This pot is very hot." https://archive.org/details/pijindictionary; IPA: Pijin row writes IPA = phonemic orthography (wata /wata/)
     fj: ["katakata", "katakata"],  // Hazlewood, A Fijian and English dictionary (archive.org fijianenglishand00hazl); Capell 1973 via POLLEX (PN.KA-KAHA) "Hazlewood: 'Katakata, a. hot : n. a fever.'; Capell: 'Katakata | Hot, burning, pungent, feverish, painful'" https://pollex.org.nz/language/fijian/; IPA: Fijian orthography regular; k,t,a plain as in row (kalokalo /kalokalo/)
     lus: ["lum", "lum"],  // Pachuau, English-Mizo Dictionary 1997; Lorrain & Savidge 1898 "Pachuau: 'hot (adj) lum/sa tak; eg. _ weather'; Lorrain 1898: 'Hot, (a.) lum, sha, shat'" https://archive.org/details/dli.language.0175; IPA: row orthography = IPA without tones (tui /tui/); chose lum because sa duplicates the row's meat cell
+    mam: ["kyeq", "kʲeq"],  // ALMG, Diccionario bilingüe idioma maya Mam – idioma español (2010) "KYEQ || adj. Caliente." https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: ALMG orthography as the row uses it: ky→kʲ (row kyiẍ /kʲiʃ). The 2003 ALMG Vocabulario has Kyaq; the 2010 kyeq is used here because the row's kyaq is already 'red'.
+    tzh: ["kʼixin", "kʼiʃin"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "caliente adj q'uixin; q'uixin q'uinal tierra caliente" https://archive.org/details/tzeltaldiccionario; IPA: ILV q'u→kʼ, x→ʃ, as in the row's kʼajkʼ and yax /jaʃ
+    guc: ["jaʼiwaa", "haʔiwaː"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki–Español / Español–Wayuunaiki (2005), p. 62 "caliente adj. ja'iwaa." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Row orthography: j→h, ʼ→ʔ, double vowel long (row jeesü /heːsɨ, acheʼe /atʃeʔe)
+    zap: ["nandáʼ", "nandaʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo, 5th electronic ed. (ILV 2007) "caliente nandá' [b.al]" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Row conventions: ʼ→ʔ, accent kept in the surface as Pickett spells it (row guielú /ɡielu)
   }
 };

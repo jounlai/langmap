@@ -606,6 +606,10 @@ WORDS.feather = {
     sid: "plain",
     nan_ph: "mao",
     aa: "plain",
+    tzh: "plain",
+    kek: "plain",
+    guc: "plain",
+    zap: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1184,5 +1188,9 @@ WORDS.feather = {
     sid: ["baallichcho", "baːlːitʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000002 "baalliʧʧo (official orthography baallichcho), Noun — feather" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword baalliʧʧo, written in the row's style (double → ː, ʧ→tʃ) [verifier: Confirmed on the Dictionaria entry page: baalliʧʧo 'feather', official orthography baallichcho. The source wrongly named Kawachi as author; the dictionary is by]
     nan_ph: ["毛", "mŋ̍˨˦"],  // Wiktionary 毛, Hokkien pronunciation section "Sinological IPA (Xiamen, Quanzhou, Jinjiang, Philippines, Taipei, Tainan, Lukang, Kinmen): /mŋ̍²⁴/" https://en.wiktionary.org/wiki/毛; IPA: Philippines IPA from source, tone digits as tone letters like row 頭毛 tʰau˨˦ mŋ̍˨˦; Hokkien 毛 covers hair/fur/feather
     aa: ["gali", "ɡali"],  // fr.wiktionary 'gali' (afar) "'''gali''' # Page. # Plume."; IPA: Regular Afar Qafar-af spelling; no accent given, so no stress is marked, as in many row cells (gira /ɡira/)
+    tzh: ["kʼukʼum", "kʼukʼum"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "c'uc'um, sc'uc'mal s pluma; pluma f c'uc'um; plumas de ave sc'uc'umal mut" https://archive.org/details/tzeltaldiccionario; IPA: ILV c'→kʼ
+    kek: ["kʼukʼum", "kʼukʼum"],  // ALMG, Vocabulario del idioma maya Qʼeqchiʼ (2004) "K'uk'um, k'uuk'um, rismal xul (sin.). Pluma. Xqamich' xk'uk'um li ak'ach. Arrancamos las plumas de chompipe." https://archive.org/details/vocabulario-del-idioma-maya-qeqchi; IPA: Regular ALMG orthography (kʼ ejective)
+    guc: ["atüna", "atɨna"],  // Captain & Captain 2005, p. 83 "pluma n.f. atüna, amülira." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: ü→ɨ as in the row's wüin /wɨin
+    zap: ["duubiʼ", "duːbiʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "pluma, la (del pájaro) duubi'" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel long, ʼ→ʔ
   }
 };

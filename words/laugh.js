@@ -648,6 +648,8 @@ WORDS.laugh = {
     grt: "plain",
     mrw: "plain",
     szl: "smey",
+    tzo: "plain",
+    krc: "kul",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1259,5 +1261,7 @@ WORDS.laugh = {
     grt: ["ka·dinga", "kaʔdiŋa"],  // The School Dictionary Garo to English (7th ed.), archive.org "Ka-dinga, v. To laugh; to gaggle. / Ka-dingsteka, v. To laugh at" https://archive.org/details/in.ernet.dli.2015.463953; IPA: The dictionary writes the glottal stop as a hyphen (its preface: A-ma). The row writes it as a raised dot = ʔ (re·baa /reʔbaa/); ng=ŋ; verb ending -a as in the row (cha·a)
     mrw: ["kelaʼ", "kəlaʔ"],  // McKaughan & Macaraya, A Maranao Dictionary (1967): headword KELAQ 'laugh, laughter'; example 'INIKELAQ IRAN SO KASABLAOAN IAN — they laughed at his joke'; English index 'LAUGH: KALAQ' "(3) With initial r, l, m, n and stems with e as the first vowel, such as terog 'speak', kelag 'laugh': ..." https://archive.org/details/micro_IA41153609_0048; IPA: Maranao spelling rule: e=ə (row kekeb /kəkəb/) [verifier: The word is confirmed, but the drafted 'kelag' is an OCR misreading of 'kelaq' in the grammar section. The dictionary writes the glottal stop as Q: the headword]
     szl: ["śmiŏć", "ɕmjɔtɕ"],  // English Wiktionary (kaikki dump), Silesian entry 'śmiŏć' "śmiŏć /ɕmjɔt͡ɕ/ — to laugh (to show mirth, satisfaction, or derision...)" https://en.wiktionary.org/wiki/śmiŏć; IPA: Wiktionary pronunciation; tie bar dropped as in row (pić /pitɕ)
+    tzo: ["tzeʼin", "tseʔin"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'to laugh' "ZinacantanTzotzil | to laugh | tze7in | tsʰ e ʔ i n" https://wold.clld.org/vocabulary/33; IPA: WOLD segments; row writes tz = /ts/ (sotzʼ /sotsʼ/), aspiration not marked in row
+    krc: ["кюлюрге", "kylyrˈɡe"],  // ru.wiktionary (Карачаево-балкарский) via kaikki.org ruwiktionary dump, entry 'кюлюрге' "кюлюрге — глагол: смеяться" IPA: Row orthography rule: кю = /ky/, ю = /y/ after consonant, final-syllable stress on -рге as in row ёлюрге /ølyrˈɡe/, келирге /kelirˈɡe/
   }
 };

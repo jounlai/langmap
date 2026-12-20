@@ -692,6 +692,7 @@ WORDS.smoke = {
     szl: "plain",
     ady: "plain",
     tly: "dhuhmos",
+    guc: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1351,5 +1352,6 @@ WORDS.smoke = {
     szl: ["smōnd", "smont"],  // Wiktionary (en), Silesian entry smōnd, via kaikki.org Silesian dump "smōnd m inan — smoke; IPA /ˈsmont/; inherited from Old Polish smąd" https://en.wiktionary.org/wiki/sm%C5%8Dnd; IPA: Source IPA /ˈsmont/. Stress mark dropped because the row writes monosyllables without it (krew /krɛf)
     ady: ["ӏугъо", "ʔʷəʁʷa"],  // Wiktionary (en), West Circassian (Adyghe) entry ӏугъо, via kaikki.org; also the translation table for English 'smoke' (ӏугъу) "ӏугъо noun — smoke; IPA [ʔʷəʁʷa]; from Proto-Circassian *ʔʷəʁʷa" https://en.wiktionary.org/wiki/%D3%8F%D1%83%D0%B3%D1%8A%D0%BE; IPA: Source IPA [ʔʷəʁʷa]
     tly: ["dü", "dy"],  // Wiktionary (en), Talysh entry dü (etymology 2), via kaikki.org "dü noun — smoke; inherited from Proto-Iranian *duHmáh" https://en.wiktionary.org/wiki/d%C3%BC; IPA: Row's Latin Talysh spelling rule, Azerbaijani-type alphabet: ü = y (pişik /piʃik, dıroz /dɨɾoz)
+    guc: ["amüsain", "amɨsain"],  // Captain & Captain 2005, p. 73 "humo n.m. amüsain." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: ü→ɨ as in the row
   }
 };

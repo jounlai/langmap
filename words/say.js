@@ -623,6 +623,8 @@ WORDS.say = {
     mrw: "plain",
     tsg: "plain",
     kha: "plain",
+    urh: "plain",
+    tzo: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1224,5 +1226,7 @@ WORDS.say = {
     mrw: ["tig", "tiɡ"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "tig root form kawasatig pagtig 1 n discussion; statement 2 v say" https://www.webonary.org/maranao/; IPA: row orthography rule (g = ɡ)
     tsg: ["sambat", "sambat"],  // Tausug–English Dictionary (Hassan, Ashley & Ashley), SIL Webonary "sambat n Something said. Unu in sambat niya? 'What did he say?' v ... To say." https://www.webonary.org/tausug/; IPA: row orthography rule
     kha: ["ong", "oŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Ong, v. to say, to tell" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (ong as jrong /dʒroŋ, ïong /joŋ)
+    urh: ["ta", "ta"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "ta1 v.t talk/say" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography
+    tzo: ["al", "ʔal"],  // Laughlin, The Great Tzotzil Dictionary (1975) "ʔal, tv. say, mean, request, tell, announce, notify, declare ..." https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin writes the initial glottal stop; the row writes it in IPA (ʔokol, ʔutʃʼ)
   }
 };

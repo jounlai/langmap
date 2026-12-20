@@ -686,6 +686,7 @@ WORDS.potato = {
     zh_tj: "earth",
     zh_wh: "earth",
     lus: "alu",
+    pnt: "truffle",
   },
   family2: {
     zh_tw: "yangyu",
@@ -1360,5 +1361,6 @@ WORDS.potato = {
     zh_tj: ["土豆", "tʰu˩˧ tou˥˧"],  // MCPDict 天津 data (from 《天津话音档》), note under 刮 "刮 kʰuɑ1: 刮土豆皮儿" https://mcpdict.sourceforge.io/; IPA: MCPDict 天津: 土 tʰu3, 豆 tou5. Tone values from its tone table (3 = 13, 5 = 53), the same as the row (水 suei˩˧, 树 ʂu˥˧).
     zh_wh: ["土豆", "tʰou˦˨ tou˧˥"],  // en.wiktionary Module:dialect synonyms/zh/馬鈴薯 (Wuhan) + MCPDict 武汉.tsv "["Wuhan"] = { "洋苕", "洋芋", "土豆" }; MCPDict 武汉: 土 tʰ ou 42 上; 豆 t ou 35 去" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E9%A6%AC%E9%88%B4%E8%96%AF; IPA: MCPDict Wuhan citation tones (42 → ˦˨, 35 → ˧˥ as in the row). 洋苕 and 洋芋 not recorded: 苕 and 芋 have no reading in MCPDict Wuhan
     lus: ["alu", "alu"],  // Pachuau, English-Mizo Dictionary 1997 "potato (pateitau; n) alu; sweet _ kawlbahra." https://archive.org/details/dli.language.0175; IPA: row orthography = IPA
+    pnt: ["καρτόφ", "karˈtof"],  // el.wiktionary καρτόφ (Pontic section) "καρτόφ ... {{ΔΦΑ|pnt|kaɾˈtɔf}} ... λαχανικό: η πατάτα; < Russian картоф" https://el.wiktionary.org/wiki/καρτόφ; IPA: Wiktionary IPA kaɾˈtɔf, normalised to the row's broad style (r, o)
   },
 };

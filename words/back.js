@@ -594,6 +594,11 @@ WORDS.back = {
     rhg: "prsth",
     szl: "plain",
     pdt: "hrugjaz",
+    urh: "plain",
+    dzg: "plain",
+    nxq: "plain",
+    maw: "plain",
+    ets: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1158,5 +1163,10 @@ WORDS.back = {
     rhg: ["fith", "fitʰ"],  // English Wiktionary, fith (Rohingya), Hanifi spelling 𐴉𐴞𐴄𐴢; en.wiktionary back translation rhg: fith "==Rohingya== ===Alternative forms=== * 𐴉𐴞𐴄𐴢 (Hanifi Rohingya script) ===Noun=== # back" https://en.wiktionary.org/wiki/fith; IPA: Rohingya Latin spelling as the row reads it: th = tʰ (mohábboth /mohabːotʰ, uñth /ũtʰ)
     szl: ["pleca", "ˈplɛtsa"],  // English Wiktionary (kaikki dump), Silesian entry 'pleca' "pleca /ˈplɛ.t͡sa/ — back (the rear of body)" https://en.wiktionary.org/wiki/pleca; IPA: Wiktionary pronunciation; syllable dot and tie bar dropped to match row style (serce /ˈsɛrtsɛ)
     pdt: ["Rigjen", "ˈrɪɡʲən"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Rigjen' "Rigjen (noun) — back of the body; backbone; ridge, row" https://en.wiktionary.org/wiki/Rigjen; IPA: Orthography rule from row: gj=/ɡʲ/, -en=/ən/ (Migjenfräta /ˈmɪɡʲənfɾeta)
+    urh: ["ugbuko", "uɡbuko"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "ugbuko (uko) 1 n back"; IPA: Row orthography rule (gb=ɡb, plain vowels); tone accents dropped as the row does
+    dzg: ["kûsur", "kúsúr"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kûsur ['kúsúr'] :: dos"; IPA: Dictionary pronunciation field
+    nxq: ["ggeesee", "ɡɯ˧sɿ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "ggeesee ɡɯ³³sɿ³³ COM 名 n 脊背 back (i.e. of the body)"; IPA: Dictionary IPA, tone numbers converted to tone letters
+    maw: ["nyaaŋŋa", "ɲaːŋːa"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "nyaaŋŋa n 1 back (anatomical), back part of person or thing"; IPA: Row rules ny=ɲ, double vowel=ː, ŋŋ=ŋː (wuntaŋŋa /wuntaŋːa)
+    ets: ["itsike", "itsike"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Itsike /itsike/ n Back"; IPA: Dictionary IPA
   }
 };

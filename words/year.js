@@ -698,6 +698,10 @@ WORDS.year = {
     dag: "plain",
     yua: "plain",
     rue: "rok",
+    urh: "plain",
+    dzg: "plain",
+    nxq: "plain",
+    maw: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1374,5 +1378,9 @@ WORDS.year = {
     dag: ["yuuni", "juːni"],  // Dagbani Dictionary (Naden), SIL Webonary "yuuni [n] :: year (date or period)" https://www.webonary.org/dagbani/; IPA: row orthography rule (double vowel = ː, as saa /saː)
     yua: ["jaʼab", "haʔaɓ"],  // Wiktionary (en), Yucatec Maya entry jaʼab "jaʼab noun (plural jaʼaboʼob) — year" https://en.wiktionary.org/wiki/ja%CA%BCab; IPA: Row orthography rule: j = h, ʼ = ʔ (jaʼ /haʔ, naʼ /naʔ) [verifier: Wiktionary Yucatec jaʼab 'year' confirmed. Row writes b as implosive ɓ (yeeb /jeːɓ, baak /ɓaːk), so IPA should be haʔaɓ]
     rue: ["рук", "ruk"],  // Wiktionary (en), Carpathian Rusyn entry рук "Carpathian Rusyn — Pronunciation: IPA /ruk/; Noun рук m — year; inherited from Old East Slavic рокъ" https://en.wiktionary.org/wiki/%D1%80%D1%83%D0%BA; IPA: Source IPA /ruk/
+    urh: ["ukpe", "ukpe"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "ukpe 1 n year"; IPA: Transparent row orthography (kp as in okpohrokpo)
+    dzg: ["sagasun", "sàɡàsə́n"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "sagasun ['sàɡàsə́n'] :: an, année"; IPA: Dictionary pronunciation field
+    nxq: ["kvl", "kʰv̩˥"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "kvl 1 kʰv̩⁵⁵ COM 1 量 mw 岁，年 year of (age), year (used for length of time measured in years)"; IPA: Dictionary IPA, tones converted; the noun-like bbei 6 'year' is restricted to this/last/next year
+    maw: ["yuumni", "juːmni"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "yuumni 1 n year"; IPA: Row rules y=j, uu=uː (yuuri /juːri)
   }
 };

@@ -522,6 +522,8 @@ WORDS.wash = {
     mdh: "suras",
     tly: "xsawd",
     lus: "plain",
+    tzo: "plain",
+    kek: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1012,5 +1014,7 @@ WORDS.wash = {
     mdh: ["ugas", "ʔuɡas"],  // English Wiktionary, ugas (Maguindanao), from Proto-Austronesian/PMP *huʀas; en.wiktionary wash translation mdh: ugas "==Maguindanao== ===Etymology=== From Proto-Philippine *huʀas, compare Cebuano hugas. ===Verb=== # to wash, to clean" https://en.wiktionary.org/wiki/ugas; IPA: The row writes a glottal stop before a word-initial vowel (ina /ˈʔina, inum /ʔiˈnum). Stress is left unmarked because no source gives it, as in several of the row's cells (kakaba /kakaba)
     tly: ["şışte", "ʃɨʃte"],  // en.Wiktionary şışte (Talysh) + ru.Wiktionary шыште "en: "şışte — to wash"; ru: "шыште — мыть"" https://en.wiktionary.org/wiki/şışte; IPA: Row Latin reading (ş=/ʃ/, ı=/ɨ/), cf. nışte /nɨʃte/
     lus: ["sil", "sil"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 418 (DSAL) ""sil, v. to wash."" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography, letter-for-letter as row (lian /lian/)
+    tzo: ["pok", "pok"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'to wash' "ZinacantanTzotzil | to wash | pok | pʰ o k (second form chuk’)" https://wold.clld.org/vocabulary/33; IPA: WOLD segments; row does not mark aspiration
+    kek: ["chʼajok", "tʃʼaxok"],  // WOLD, Qʼeqchiʼ vocabulary, meaning 'to wash' "Qeqchi | to wash | ch'ajok | tʃʼ a x o kʰ (also puch'uk)" https://wold.clld.org/vocabulary/34; IPA: WOLD segments; row verbs use the -Vk infinitive (waʼak, ukʼak, kʼehok), j = /x/ (nujenaq /nuxenaq/)
   }
 };

@@ -619,6 +619,7 @@ WORDS.knee = {
     ay: "plain",
     pis: "knewa",
     sm: "tudus",
+    zap: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1203,5 +1204,6 @@ WORDS.knee = {
     ay: ["qunquri", "qunˈquɾi"],  // es.wiktionary 'qunquri' (aimara) "qunquri — ;1: rodilla"; IPA: Regular spelling with penultimate stress; n before q kept as n, as in the row's panqara /panˈqaɾa/
     pis: ["ni", "ni"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "ni n. knee; genou. Ni blong mi save soa olowe, had fo mi wokabaot." https://archive.org/details/pijindictionary; IPA: row orthography = IPA
     sm: ["tuli", "tuli"],  // Pratt 1911, Grammar & Dictionary of the Samoan Language, via POLLEX source 46 "Samoan | Tuli | Knee (also: Toʔotuli | Kneel)" https://pollex.org.nz/source/46/; IPA: Samoan orthography regular (row lau /lau/)
+    zap: ["xibi", "ʒibi"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "rodilla, la xibi" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: x→ʒ as in the row
   }
 };

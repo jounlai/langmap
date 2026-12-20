@@ -440,6 +440,8 @@ WORDS.electricity = {
     tsg: "flow",
     ssw: "gas",
     nbl: "gas",
+    dzg: "fire",
+    maw: "light",
   },
   family2: {
     am: "flow",
@@ -850,6 +852,8 @@ WORDS.electricity = {
         tsg: "loan",
         ssw: "loan",
         nbl: "loan",
+        dzg: "shift",
+        maw: "loan",
       },
       family2: {
         de: "shift",
@@ -1256,6 +1260,8 @@ WORDS.electricity = {
         tsg: "korent",
         ssw: "gas",
         nbl: "gas",
+        dzg: "plain",
+        maw: "plain",
       },
       family2: {
         am: "korent",
@@ -1666,5 +1672,7 @@ WORDS.electricity = {
     tsg: ["kurinti", "kuɾinti"],  // en.wiktionary kurinti (Tausug), via kaikki.org Tausug dump "kurinti noun /kuɾinti/ [k̠ʊ.ɾɪn̪ˈt̪i] — electricity; electric current (Philippines). Borrowed from Spanish corriente." https://en.wiktionary.org/wiki/kurinti; IPA: Wiktionary phonemic IPA /kuɾinti/
     ssw: ["gezi", "ɡezi"],  // en.wiktionary gezi (Swazi), via kaikki.org Swazi dump "gezi noun class 1a — 1. coal gas 2. electricity. Borrowed from English gas." https://en.wiktionary.org/wiki/gezi; IPA: regular Swazi spelling, without tones like the row (emanti /emanti)
     nbl: ["igezi", "iɡezi"],  // en.wiktionary igezi (Southern Ndebele), via kaikki.org Southern Ndebele dump "igezi noun class 1a — 1. coal gas 2. electricity. Borrowed from English gas." https://en.wiktionary.org/wiki/igezi; IPA: regular spelling, without tones like the row (amanzi /amanzi)
+    dzg: ["wûni", "wúní"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "wûni wúní wîni n. 1 feu fire ... 2 électricité, courant electricity, power" https://www.webonary.org/dazaga/; IPA: dictionary transcription; same word as row's fire — source gives both senses (homonym lock)
+    maw: ["laatiri", "laːtiri"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "laatiri English "light" and "electric" n 1 an electric torch, 'flashlight' ... 2 electricity, electric light" https://www.webonary.org/mampruli/; IPA: row orthography
   }
 };

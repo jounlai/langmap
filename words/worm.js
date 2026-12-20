@@ -538,6 +538,9 @@ WORDS.worm = {
     sus: "plain",
     cbk: "plain",
     arn: "plain",
+    urh: "plain",
+    dzg: "plain",
+    nxq: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1046,5 +1049,8 @@ WORDS.worm = {
     sus: ["kuli", "kuli"],  // Raimbault, Dictionnaire français-soso (1923) "Ver, kuli; ver solitaire, sundi." https://archive.org/details/dictionnairefran00raim; IPA: Plain orthography
     cbk: ["gusano", "ɡuˈsano"],  // Wiktionary (en), Chavacano entry gusano, via kaikki.org "gusano noun — worm; inherited from Spanish gusano" https://en.wiktionary.org/wiki/gusano; IPA: Row's Spanish-based spelling rule: penultimate stress for a vowel-final word (caliente /kaˈljente)
     arn: ["piru", "piɾu"],  // Wiktionary (en), Mapudungun entry piru, citing Wixaleyiñ 2008 "piru noun — worm; an insect larva; maggot" https://en.wiktionary.org/wiki/piru; IPA: Row's Mapudungun spelling: r between vowels written ɾ (kuram /kuɾam, ruka /ɾuka)
+    urh: ["udidẹ", "udidɛ"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "údídẹ :: earthworm"; IPA: Row rule ẹ=ɛ; tone accents dropped as the row does
+    dzg: ["kuli", "kʊ́lɪ̀"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kuli2 ['kʊ́lɪ̀'] :: ver (m), chenille (f) | insecte"; IPA: Dictionary pronunciation field; same stem as the row's butterfly kuli-mallimi
+    nxq: ["aiqbbeereefliq", "a˨˩bɯ˧ʐʅ˩˧li˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "aiqbbeereefliq ʔa²¹bɯ³³ʐʅ¹³li²¹ LQ 名 n 蚯蚓 earthworm, angleworm"; IPA: Dictionary IPA (the LQ variety form), tones converted; initial glottal stop left out as the row does (aigaiqssee /a˧ka˨˩zɯ˧)
   }
 };

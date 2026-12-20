@@ -604,6 +604,9 @@ WORDS.dry = {
     kea: "siccus",
     shy: "plain",
     pdt: "drugiz",
+    pnt: "plain",
+    urh: "plain",
+    tzh: "plain",
   },
   family2: {
     it: "plain",
@@ -1176,5 +1179,8 @@ WORDS.dry = {
     kea: ["seku", "ˈseku"],  // en.wiktionary seku (Kabuverdianu), via kaikki.org Kabuverdianu dump "seku adj — dry. Derived from Portuguese seco." https://en.wiktionary.org/wiki/seku; IPA: ALUPEC spelling with default penultimate stress, as in the row (pretu /ˈpɾetu)
     shy: ["yeqqur", "jəqːur"],  // fr.wiktionary 'yeqqur' (chaoui, Batna; audio) "'''yeqqur''' # Dur. # Sec."; IPA: Row conventions: y → j, e → ə, doubled consonant → ː. The row gives adjectives in 3sg stative form (yeḥla /jəħla/)
     pdt: ["drieech", "dɾiːç"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'drieech' "drieech (adj) — dry, arid, sere" https://en.wiktionary.org/wiki/drieech; IPA: Orthography rule from row: iee=/iː/ (Pieet /piːt, Ieed /iːt), ch after front vowel=/ç/ (rajcht /raːçt), dr=/dɾ/ (Drach /dɾax)
+    pnt: ["ξερόν", "kʃeˈron"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 4330 "ξερός (ο) [Επίθετο] ... ξηρός ... Σα ξερά τα ξύλα ανάμεσα, καίουνταν και τα ζωγρά." https://linguapontica.gr/word/?id=4330; IPA: orthography; ξ before a front vowel written kʃ as in the row's δεξιός ðeˈkʃøs [verifier: Confirmed ξερός = ξηρός, and the entry lists the neuter singular ξερόν. The row cites adjectives in the neuter (μαύρον, πράσινον, καλό), so the cell is changed ]
+    urh: ["yaya", "jaja"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "yáyá a. dry (also kpọ2 v.i dry)" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; tone marks dropped as in the row
+    tzh: ["takin", "takin"],  // Diccionario tzeltal de Bachajón (SIL) "seco adj taquin lugar seco taquinal; taquin adj seco" https://archive.org/details/tzeltaldiccionario; IPA: old SIL qu = k
   }
 };

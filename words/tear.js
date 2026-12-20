@@ -893,6 +893,7 @@ WORDS.tear = {
     nap: "lacrima",
     shy: "plain",
     sco: "tahra",
+    pnt: "dakru",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1745,5 +1746,6 @@ WORDS.tear = {
     nap: ["làcrema", "ˈlakrəmə"],  // Andreoli, Vocabolario napoletano-italiano 1887 "Làcrema, Lacrima e Lagrima. — fig. per gocciola di checchessia" https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: row rule unstressed e and final vowel→ə (cènnera /ˈtʃɛnnərə/)
     shy: ["imeṭṭi", "imətˤːi"],  // fr.wiktionary, Chaoui entry (kaikki.org frwiktionary Chaoui dump) "imeṭṭi (Chaoui) nom: Larme." https://fr.wiktionary.org/wiki/imeṭṭi; IPA: row spelling rule: ṭṭ = tˤː (taseṭṭa /tasətˤːa), e = ə
     sco: ["tear", "tiːr"],  // Scottish National Dictionary (DSL), entry TEAR n.1 "TEAR, noun 1 ... [ti:r; Shetland, Orkney, East Mid Scots (a) te:r] I. n. Scots forms and usages of English tear, in weeping." https://dsl.ac.uk/entry/snd/tear_n1_v1; IPA: source pronunciation (general form)
+    pnt: ["δάκρεν", "ˈðækren"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr (id 193) "δάκρεν (το) Γραφή στην Ποντιακή: δά̤κρεν Προφορά: δεάκρεν — δάκρυ" https://linguapontica.gr/word/?id=193; IPA: the dictionary gives the pronunciation δεάκρεν (Pontic ä = æ); the row already writes Pontic front vowels (ø)
   },
 };

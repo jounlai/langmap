@@ -559,6 +559,8 @@ WORDS.seed = {
     unr: "plain",
     szl: "plain",
     sm: "plain",
+    dzg: "plain",
+    maw: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1085,5 +1087,7 @@ WORDS.seed = {
     unr: ["hita", "hita"],  // Bhaduri, A Mundari-English Dictionary (1931) "Hità — seed (B., H. Bihin)." https://archive.org/details/dli.calcutta.10338; IPA: Plain orthography
     szl: ["nasiynie", "naˈɕɪɲɛ"],  // English Wiktionary (kaikki dump), Silesian entry 'nasiynie' "nasiynie /naˈɕɪ.ɲɛ/ — seed" https://en.wiktionary.org/wiki/nasiynie; IPA: Wiktionary pronunciation, syllable dot removed
     sm: ["fatu", "fatu"],  // English Wiktionary (kaikki dump), Samoan entry 'fatu' "fatu (noun) — heart (organ); seed, grain; core, essence" https://en.wiktionary.org/wiki/fatu; IPA: Regular Samoan orthography; same form as row heart=fatu /fatu — source gives both senses (allow-list homograph)
+    dzg: ["mîšin", "mìʃǐn"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "mîšin 2 mìʃǐn n. 1 graine seed 2 descendant descendant" https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    maw: ["burli", "burli"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "burli 2 n a seed (usu. pl.'seeds') Tunsuŋŋu nin zaali bura." https://www.webonary.org/mampruli/; IPA: row orthography
   }
 };

@@ -518,6 +518,11 @@ WORDS.swim = {
     yue_zs: "you",
     ay: "plain",
     srn: "plain",
+    mam: "plain",
+    tzh: "plain",
+    guc: "plain",
+    zap: "plain",
+    dv: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1001,5 +1006,10 @@ WORDS.swim = {
     yue_zs: ["游水", "jɐu˥˩ sɵy˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/游泳 (Zhongshan) + MCPDict 中山 (石岐) "["Zhongshan"] = { "游水" }; MCPDict 中山: 游 jɐu4, 水 sɵy2"; IPA: MCPDict Shiqi tones (4=51, 2=213), same as the row's 頭 tʰɐu˥˩ and 水 sɵy˨˩˧
     ay: ["tuyuña", "tuˈjuɲa"],  // es.wiktionary 'tuyuña' (aimara); also fr.wiktionary 'nager' translation table "=== verbo (ay) === ;1: nadar"; IPA: Regular Aymara spelling with penultimate stress, matching the row's umaña /uˈmaɲa/
     srn: ["swen", "swen"],  // French Wiktionary (kaikki frwiktionary dump), Sranan entry 'swen' "swen (verbe) — Nager." https://fr.wiktionary.org/wiki/swen; IPA: Regular Sranan orthography, monosyllable; matches row (snew /snew, nen /nen)
+    mam: ["xnuʼxil", "ʂnuʔʂil"],  // ALMG Diccionario bilingüe Mam (2010); ALMG Vocabulario Mam (2003) "2010: 'XNU'XIL || v.i. Nadar.'; 2003: 'Nadar. Xnu'xil, ichil.'" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Row orthography: x→ʂ (row xjaal /ʂχaːl), ʼ→ʔ. The -il verbal noun matches the row's bʼetil.
+    tzh: ["nuxel", "nuʃel"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "nadar vi 1. nuxel, nuxinel; nuxel vn natacion" https://archive.org/details/tzeltaldiccionario; IPA: x→ʃ as in the row's yax /jaʃ. The -el verbal noun matches the row's uchʼel.
+    guc: ["ashuunajaa", "aʃuːnahaː"],  // Captain & Captain 2005, p. 79 "nadar v.intr. ashuunajaa, katünaa." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: sh→ʃ, j→h, double vowel long (row conventions)
+    zap: ["rixuubaʼ", "ɾiʒuːbaʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "nadar rixuuba'" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: r→ɾ, x→ʒ (row xubaʼ /ʒubaʔ), double vowel long, ʼ→ʔ
+    dv: ["ފެތުން", "fetun"],  // English – Maldives Dhivehi Dictionary "swim, v, fethun" https://archive.org/details/maldives_dictionary; IPA: Malé Latin th = ތ /t/. The -un gerund matches the row's ދިނުން /dinun.
   }
 };

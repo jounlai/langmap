@@ -611,6 +611,9 @@ WORDS.breast = {
     ay: "plain",
     pt_cv: "sinus",
     ady: "plain",
+    urh: "plain",
+    tzo: "plain",
+    tzh: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1196,5 +1199,8 @@ WORDS.breast = {
     ay: ["ñuñu", "ˈɲuɲu"],  // Spanish Wiktionary 'ñuñu' (Aymara) "== aimara == Sustantivo: 1 (anatomía): mama, teta, seno, pecho. 2: ubre." https://es.wiktionary.org/wiki/%C3%B1u%C3%B1u; IPA: Phonemic spelling; stress on the second-to-last syllable
     pt_cv: ["seio", "ˈsɐju"],  // Priberam seio + en.Wiktionary seio "Priberam: "seio … Parte do peito onde existem as mamas. = MAMA, PEITO"; Wiktionary: "breast, bosom", "(Portugal) IPA: /ˈsɐj.u/"" https://dicionario.priberam.org/seio; IPA: Wiktionary Portugal IPA; same as pt row
     ady: ["быдзы", "bədzə"],  // en.Wiktionary быдзы (West Circassian) + ru.Wiktionary быдзы (Адыгейский) "en: "быдзы [bəd͡zə] — breast; teat; bosom"; ru: "быдзы — грудь"" IPA: Wiktionary IPA, tie bar dropped as in row (wətsəʂʷa)
+    urh: ["evie", "evie"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "evie n. breast" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography (cf. the row's milk = ameivie)
+    tzo: ["chuʼil", "tʃuʔil"],  // Laughlin, The Great Tzotzil Dictionary (1975) "čuʔil, n3a. breast, udder. Čabal sčuʔilal. She has no milk." https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin's phonemic č = ch /tʃ/, ʔ = ʼ; absolute -il form like the row's chikinil
+    tzh: ["chuʼ", "tʃuʔ"],  // Diccionario tzeltal de Bachajón (SIL) "seno m = chu' su seno schu'" https://archive.org/details/tzeltaldiccionario; IPA: regular orthography; ' = ʔ
   }
 };

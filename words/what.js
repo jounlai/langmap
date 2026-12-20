@@ -690,6 +690,8 @@ WORDS.what = {
     unr: "plain",
     pis: "plain",
     tly: "kwid",
+    mam: "plain",
+    zap: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1345,5 +1347,7 @@ WORDS.what = {
     unr: ["china", "tʃina"],  // M. B. Bhaduri, A Mundari-English Dictionary (Calcutta Univ., 1931), archive.org dli.calcutta.10338 "Chinà — what." https://archive.org/details/dli.calcutta.10338; IPA: Row rule ch = tʃ (row chandu /tʃandu/, mocha /motʃa/)
     pis: ["wanem", "wanem"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary (English index) "what? int. wanem?" https://archive.org/details/pijindictionary; IPA: row orthography = IPA
     tly: ["çiç", "tʃitʃ"],  // ru.wiktionary (Talysh section) via kaikki ruwiktionary dump "чич / çiç — pron — что" https://ru.wiktionary.org/wiki/çiç; IPA: row Latin ç=/tʃ/ (çəş /tʃəʃ/)
+    mam: ["tiʼ", "tiʔ"],  // ALMG Vocabulario Mam (2003); ALMG Diccionario bilingüe Mam (2010) interrogative list "2003: 'Qué?. Ti'?.'; 2010 interrogatives: 'qué titi'/ ti?'" https://archive.org/details/vocabulario-mam; IPA: Row orthography: ʼ→ʔ
+    zap: ["xi", "ʒi"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "qué ¿xi? [a]; qué cosa ¿xi laa?" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: x→ʒ as in the row's xu /ʒu
   }
 };

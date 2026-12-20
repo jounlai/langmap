@@ -559,6 +559,11 @@ WORDS.dig = {
     sm: "kalih",
     tly: "kanhati",
     lus: "plain",
+    urh: "plain",
+    dzg: "plain",
+    nxq: "plain",
+    maw: "plain",
+    ets: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1086,5 +1091,10 @@ WORDS.dig = {
     sm: ["ʻeli", "ʔeli"],  // Milner 1966, Samoan Dictionary (via Pollex-Online, source 42) ""Samoan ʔEli — Dig v; dig up, harvest; mine"" https://pollex.org.nz/source/42/; IPA: ʻ = /ʔ/ as in row (ʻai /ʔai/)
     tly: ["kande", "kande"],  // ru.Wiktionary канде (Талышский, kaikki ru extract) ""канде — копать" (verb)" IPA: Cyrillic к-а-н-д-е = Latin kande, read letter-for-letter as row verbs (marde, vinde)
     lus: ["lai", "lai"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 280 (DSAL) ""lai, laih, v. to dig, to delve, to hoe, to excavate, to mine"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; first verb stem, as row verbs ei/in
+    urh: ["tọ", "tɔ"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "tọ 1 Transitive verb dig"; IPA: Row rule ọ=ɔ; bare verb root like row eat=re, drink=da
+    dzg: ["ndiledi", "ndɪ̀lɛ̀dɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "ndiledi2 ['ndɪ̀lɛ̀dɪ́'] :: creuser"; IPA: Dictionary pronunciation field (homonym number dropped)
+    nxq: ["ddv", "dv̩˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "ddv 1 dv̩³³ COM 动 vt 1 挖 to dig"; IPA: Dictionary IPA, tones converted
+    maw: ["gbi", "ɡbi"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "gbi v to dig"; IPA: Row rule gb=ɡb (gbisi /ɡbisi)
+    ets: ["vo / se", "vo / se"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Vo, Se /vo/, /se/ v Dig"; IPA: Dictionary IPA for both forms
   }
 };

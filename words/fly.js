@@ -627,6 +627,9 @@ WORDS.fly = {
     ckv: "plain",
     pyu: "plain",
     chy: "plain",
+    he_mis: "plain",
+    pi: "plain",
+    pi_edu: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1222,5 +1225,8 @@ WORDS.fly = {
     ckv: ["temambaseR", "təmambasəʁ"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "temambaseR | root tambaseR | 飛" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e=ə, R=ʁ (Ramaz /ʁaˈmaz); actor-focus infixed form like row eat quman
     pyu: ["mubii", "mubii"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "mubii | root bii | 飛" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; m- actor-focus form
     chy: ["ameʼhá", "ameʔhá"],  // Cheyenne Dictionary (Fisher, Leman, Pine, Sanchez; Chief Dull Knife College), cheyennelanguage.org/dictionary lexicon "-ame'há vai. fly. É-amē'ha. He is flying along. Etym: *pemiʔle·wa" https://cheyennelanguage.org/dictionary/lexicon.php?letter=1; IPA: Cheyenne orthography as in row (ʼ=ʔ, accents kept; row cites verb stems without é- prefix, e.g. mésehe)
+    he_mis: ["עף", "ʕaf"],  // Jastrow (Sefaria lexicon) s.v. עוּף II "עוּף II to fly. Sabb. 26ᵃ מפני שהוא עָף because it is volatile"; IPA: Participle form as the row's אוכל /ʔoxel/, שותה /ʃote/; ע→ʕ
+    pi: ["डेति", "ɖeːti"],  // PTS Pali-English Dictionary p. 291 s.v. ḍeti (DSAL) "ḍeti: to fly ... 'seyyathā pakkhī sakuṇo yena yen' eva ḍeti'"; IPA: Row rules: ḍ→ɖ (डसति /ɖasati/), e long as मेघ /meːɡʱa/; 3sg present like खादति
+    pi_edu: ["ḍeti", "ɖeːti"],  // PTS Pali-English Dictionary p. 291 s.v. ḍeti (DSAL) "ḍeti: to fly"; IPA: Same rules as pi row (ḍahati /ɖahati/, megha /meːɡʱa/)
   }
 };

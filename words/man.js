@@ -712,6 +712,9 @@ WORDS.man = {
     pmt: "taqane",
     fud: "plain",
     ckv: "plain",
+    txb: "plain",
+    xto: "plain",
+    uga: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1399,5 +1402,8 @@ WORDS.man = {
     pmt: ["tāne", "taːne"],  // POLLEX-Online, Tuamotu reflexes (Stimson & Marshall, Stn): AN.TAQANE 'Taane — Male human being, husband' "TAGATA [MP] Person, human being | Taŋata | Man, mankind (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: Stimson ŋ; row spells it ng (taringa /tariŋa/, person tangata /taŋata/) [verifier: Stimson's Taŋata is glossed 'Man, mankind', which is the human-being sense; the row already has person=tangata. POLLEX Tuamotu also lists AN.TAQANE 'Taane — Mal]
     fud: ["tagata", "taŋata"],  // POLLEX-Online, East Futuna (Bgs) "TAGATA [MP] Person, human being | Tagata | Man, person (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: g = /ŋ/ as in row's moga /moŋa/, taliga /taliŋa/
     ckv: ["Runanay", "ʁunanaj"],  // en.wiktionary Kavalan entry Runanay, via kaikki.org "Runanay (noun): male; boy; man" https://kaikki.org/dictionary/Kavalan/; IPA: row rules: R=/ʁ/, ay=/aj/ (wanay /wanaj/)
+    txb: ["𑀏𑀗𑁆𑀓𑁆𑀯𑁂", "eŋkwe"],  // English Wiktionary Tocharian B eṅkwe, citing Adams 2013:82-83 "eṅkwe /eŋkwe/: man (male person)" https://en.wiktionary.org/wiki/e%E1%B9%85kwe; IPA: IPA given by the source /eŋkwe/
+    xto: ["𑀑𑀗𑁆𑀓𑁆", "oŋk"],  // English Wiktionary Tocharian A oṅk, citing Adams 2013 "oṅk /oŋk/: a man" https://en.wiktionary.org/wiki/o%E1%B9%85k; IPA: IPA given by the source /oŋk/
+    uga: ["𐎎𐎚", "mutu"],  // English Wiktionary Ugaritic 𐎎𐎚 (mt, mutu); also in the 'man' translation table "𐎎𐎚 mt, mutu: man" https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%9A; IPA: Vocalisation mutu given by the source; row writes vocalised forms (kalbu, damu)
   }
 };

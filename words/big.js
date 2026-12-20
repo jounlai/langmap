@@ -743,6 +743,8 @@ WORDS.big = {
     fkv: "plain",
     chy: "plain",
     ie: "grandis",
+    pi: "megh2s",
+    ptrk: "ulug",
   },
   family2: {
     fkv: "suuri",
@@ -1463,5 +1465,7 @@ WORDS.big = {
     fkv: ["iso / suuri", "ˈiso / ˈsuːri"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup stor "stor (adj.) 1. (adj.) iso 2. (adj.) suuri" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=stor; IPA: Row orthography: uu = uː
     chy: ["maʼhaoʼó", "maʔhaoʔó"],  // Cheyenne Dictionary (Chief Dull Knife College) "-ma'hao'ó vii. big, large. bigger than -tȧhpe'ó but smaller than -háahpe'ó. É-ma'haō'o. It is big." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ʼ = ʔ, vii stem
     ie: ["grand", "ɡrand"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'li max grand cité de Hesse' "big | grand" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Monosyllable, regular orthography
+    pi: ["महन्त्", "mahant"],  // PTS Pali-English Dictionary (DSAL) "Mahant (adj.) [Vedic mahant ...] great, extensive" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=mahant&searchhws=yes; IPA: same stem as pi_edu big mahant /mahant
+    ptrk: ["*ulug", "uluɣ"],  // Wiktionary Reconstruction:Proto-Turkic/ulug (Clauson 136 uluğ) "# big, great ... {{R:trk:Clauson|page=136|uluğ}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/ulug; IPA: row rule g after back vowel=ɣ (*tāg /taːɣ, *sag /saɣ)
   }
 };

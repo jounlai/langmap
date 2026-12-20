@@ -515,6 +515,8 @@ WORDS.bark = {
     ckv: "plain",
     chy: "plain",
     bla: "plain",
+    pura: "plain",
+    sa_edu: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -989,5 +991,7 @@ WORDS.bark = {
     ckv: ["rubung", "rubuŋ"],  // en.wiktionary Kavalan entry rubung, via kaikki.org "rubung (noun): 1. (anatomy) skin 2. bark" https://kaikki.org/dictionary/Kavalan/; IPA: row rules: r=/r/ (rilam /rilam/), ng=/ŋ/; homonym skin/bark, source gives bark sense directly
     chy: ["hetoneʼke", "hetoneʔke"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx hetone'ke \ps ni \ge bark ; Bark \de bark (of tree)"; IPA: Row orthography rule (ʼ→ʔ)
     bla: ["otokssksi", "otoksːksi"],  // Frantz & Russell Blackfoot Dictionary data (Don Frantz, U. Lethbridge), as shipped in blkft-dictionary.db of the open-source Blackfoot Dictionary app (github nicolaslangley/blackfoot-dictionary-ios) "nan | otokssksi | bark (of a tree)"; IPA: Row rule: doubled consonant → long (as pakóyittsi → pakójitːsi)
+    pura: ["*pere", "pere"],  // en.wiktionary Reconstruction:Proto-Uralic/pere, ref. Uralonet 751 "*pere Noun: 1. skin 2. bark. Descendants: Proto-Samoyedic *pir, Hungarian bőr"; IPA: Row convention: reconstruction letters read as IPA
+    sa_edu: ["वल्कलम्", "ʋɐlkɐlɐm"],  // en.wiktionary वल्कल (Sanskrit) 'bark' (ref. CDIAL); Monier-Williams valkala n. "वल्कल: bark"; IPA: Same form and IPA as the sa row's bark cell वल्कलम् /ʋɐlkɐlɐm/
   }
 };

@@ -543,6 +543,9 @@ WORDS.swim = {
     chy: "plain",
     gcr: "navigare",
     vot: "uje",
+    cop: "plain",
+    it_dan: "sneh",
+    es_sgl: "sneh",
   },
   family2: {
     wuu_jh: "you",
@@ -1051,5 +1054,8 @@ WORDS.swim = {
     chy: ["tooʼhame", "toːʔhame"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "-too'hame vai. bathe, swim. This refers to both bathing or swimming ... Ná-too'hame. I'm bathing / swimming. Nétȧhé-too'hamema! Let's go swimming!" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row rule: oo → oː (cf. naóotse /naóːtse/), ʼ → ʔ
     gcr: ["najé", "naʒe"],  // English Wiktionary najé (Guianese Creole), citing Barthelemi 1995 p. 145 "From French nager. Verb: to swim" https://en.wiktionary.org/wiki/najé; IPA: row orthography rule j → ʒ, é → e (cf. loraj /loʁaʒ/)
     vot: ["ujjua", "ˈujua"],  // English Wiktionary ujjua (Votic; normalized ujua), ref. VKS ujua "From Proto-Finnic *ujudak. Verb: (intransitive) to swim; to float. /ˈujuɑ̯/" https://en.wiktionary.org/wiki/ujjua; IPA: Wiktionary IPA /ˈujuɑ̯/ in row style
+    cop: ["ⲛⲏⲏⲃⲉ", "neːbe"],  // Coptic Dictionary Online (Crum-based), entry C2429 "ⲛⲏⲏⲃⲉ V — 'swim, float'; forms ⲛⲏⲏⲃⲉ/ⲛⲏⲃⲉ (S), ⲛⲏⲃⲓ (B)" https://coptic-dictionary.org/entry.cgi?tla=C2429; IPA: Row's Sahidic letter values: doubled ⲏⲏ = eː (cf. ⲙⲟⲟⲩ moːu, ϩⲏⲧ heːt), final ⲉ = e
+    it_dan: ["notare", "noˈtare"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. XXI 49 'qui si nuota altrimenti che nel Serchio!'; Inf. XVII 115 'Ella sen va notando lenta lenta'" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Row's Italian IPA style (ˈfreddo, manˈdʒare); unstressed o in infinitive
+    es_sgl: ["nadar", "naˈðaɾ"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "'digo que ha de saber nadar como dicen que nadaba el peje Nicolás' (II, 18)" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row rules: intervocalic d = ð (madre ˈmaðɾe), final r = ɾ (comer koˈmeɾ)
   }
 };

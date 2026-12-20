@@ -703,6 +703,9 @@ WORDS.child = {
     chy: "plain",
     ie: "plain",
     pms: "plain",
+    orv: "dete",
+    cop: "plain",
+    ptrk: "plain",
   },
   family2: {
     krc: "bala",
@@ -1385,5 +1388,8 @@ WORDS.child = {
     chy: ["kaʼėškóne", "kaʔeʃkóne"],  // Cheyenne Dictionary (Fisher et al.), entry ka'ėškóne (page 04) "ka'ėškóne na. child. ... Plural ka'ėškóneho" https://www.cheyennelanguage.org/dictionary/lexicon/04.htm; IPA: row rule: ė → e, š → ʃ, ' → ʔ (cf. elephant tsėheʼėseeséhe /tseheʔeseːséhe/)
     ie: ["infante", "inˈfante"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "CHILD#n.#infante, filie, bebé#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: stress before last consonant (cf. oriente /oriˈente/)
     pms: ["masnà", "masˈna"],  // Sant'Albino, Gran dizionario piemontese-italiano (1859) "Masnà. Fanciullo, fanciulla, ragazzo, ragazza, putto, putta; e plebeam. citto, citta" https://archive.org/details/grandizionariopi00sant; IPA: row rule: final à stressed; s before voiced consonant voiced (as row osel /uˈzel/ shows voicing of s) [verifier: OCR line confirmed: 'Masnà. Fanciullo, fanciulla, ragazzo, ragazza'. Also in current use on pms.wikipedia. Changed the IPA from mazˈna to masˈna. The row writes]
+    orv: ["дѣтѧ", "dʲetʲa"],  // Wiktionary Reconstruction:Proto-Slavic/dětę "** https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/dětę; IPA: row rule (мѣсѧць /mʲesʲatsʲĭ)
+    cop: ["ϣⲏⲣⲉ ϣⲏⲙ", "ʃeːre ʃeːm"],  // Coptic Dictionary Online C6034 "ϣⲏⲣⲉ ϣⲏⲙ, N, 'small child, baby boy'" https://coptic-dictionary.org/entry.cgi?tla=C6034; IPA: row rule ϣ=ʃ, ⲏ=eː (ϣⲏⲛ /ʃeːn)
+    ptrk: ["*ogul", "oɣul"],  // Wiktionary Reconstruction:Proto-Turkic/ogul (Clauson 83–84 oğul) "# child ... {{R:trk:Clauson|page=83-84|entry=oğul}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/ogul; IPA: row rule intervocalic g=ɣ (*jagmur /jaɣmur)
   }
 };

@@ -654,6 +654,7 @@ WORDS.kill = {
     smn: "plain",
     chy: "plain",
     hai: "plain",
+    pi_edu: "plain",
   },
   family2: {
     enm: "kill",
@@ -1287,5 +1288,6 @@ WORDS.kill = {
     smn: ["koddeđ", "ˈkodːeð"],  // Sátni.org / Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn); confirmed by Northern Sámi–Inari Sámi (gtsmesmn) "tappaa → koddeđ (smn); goddit → koddeđ (smn)" https://satni.org/; IPA: Inari orthography read as the row does (dd = dː, đ = ð, initial stress; cf. čokkáđ /ˈtʃokːæð)
     chy: ["naʼh", "naʔh"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx na'h \ps vta \ge kill ; make s.o. sick from eating too much \de kill s.o."; IPA: Row orthography rule (ʼ→ʔ); dictionary stem form as the row's eat mésehe / drink mane
     hai: ["tiya", "tʰija"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng V_hdneng.xml): tiya v 'for S to kill, murder, catch O (sg)' "<l pos="V">tlaad</l> <lc>v</lc> for S to kill, murder X [either in battle or elsewhere]"; IPA: Row rule: tl → tɬ (earth tlag → tɬaɡ), unaccented aa → aː [verifier: In Lachler, tlaad means 'to help' in most senses; 'kill, murder' is only its 3rd homonym. The basic kill verb is tiya: 'for S to kill, murder, catch O (sg)'. IP]
+    pi_edu: ["hanati", "hanati"],  // PTS Pali-English Dictionary (DSAL), p. 729 "Hanati 1 (& hanti) … 2. to kill D i.123; A iv.97; Sn 125; Dh 405 … 3rd sg. hanati J i.432" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=hanati&searchhws=yes&matchtype=exact; IPA: Same as pi row हनति hanati; Roman script per pi_edu row
   }
 };

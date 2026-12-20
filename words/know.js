@@ -647,6 +647,10 @@ WORDS.know = {
     mwl: "sapere",
     gcr: "sapere",
     chy: "plain",
+    akk: "wadaa",
+    hit: "plain",
+    it_dan: "sapere",
+    de_lut: "weyd",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1271,5 +1275,9 @@ WORDS.know = {
     mwl: ["saber", "sɐˈβeɾ"],  // pt.wiktionary saber (Mirandês section) "{{-mwl-}} {{oxítona|sa|ber|língua=mwl}} {{conj.mwl.er|sab||sáb}}; Portuguese saber translations: mwl saber" https://pt.wiktionary.org/wiki/saber; IPA: Stress per the 'oxítona' label; row rules: unstressed a = ɐ, intervocalic b = β (abion ɐβiˈõŋ), r = ɾ (morder muɾˈdeɾ)
     gcr: ["savé", "save"],  // en.wiktionary savé (Guianese Creole), citing Barthelemi 1995 p.178 "savé — From a form of French savoir. Verb: to know (something, a fact)" https://en.wiktionary.org/wiki/savé; IPA: Phonemic French-based spelling as the row uses it (difé /dife)
     chy: ["héneʼená", "héneʔená"],  // Cheyenne Dictionary (Chief Dull Knife College) "-héne'ená vti. know something, understand something. É-héne'ēna. He knows it." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: stem as citation form (mésehe, mane), ʼ = ʔ
+    akk: ["𒄿𒁺𒌑", "iduː"],  // English Wiktionary edûm (Akkadian), citing CAD s.v. idû and CDA s.v. edû II "edûm: to know … alter idûm/idû … phon2=𒄿𒁺𒌑 i-du-u₂" https://en.wiktionary.org/wiki/ed%C3%BBm; IPA: Non-mimated idû with the attested spelling i-du-u₂; row drops mimation (akaːlu, naʃaːku)
+    hit: ["𒊭𒀀𒀝𒆠", "saːkːi"],  // English Wiktionary Hittite 𒊭𒀀𒀝𒆠 (third-person present singular) "tr=ša-a-ak-ki, ts=sāki … to know; to be aware of" https://en.wiktionary.org/wiki/%F0%92%8A%AD%F0%92%80%80%F0%92%80%9D%F0%92%86%A0; IPA: 3sg present, like the row's eat ezzazzi /eːtsːatsːi/; š→s and written geminate -kk- → kː as in the row (sestsi, paxːur)
+    it_dan: ["sapere", "saˈpere"],  // Dante, Divina Commedia, Inferno III.129 (Project Gutenberg #1000) "ben puoi sapere omai che 'l suo dir suona" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian orthography, infinitive as the row's verbs
+    de_lut: ["wissen", "ˈvɪsən"],  // Luther Bible 1545 (letzte Hand), 1. Mose 3:5, bibel-online.net "vnd werdet sein wie Gott / vnd wissen was gut vnd böse ist" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_mose/3/; IPA: Row-regular as beissen /ˈbaɪ̯sən/ and the modern de row
   }
 };

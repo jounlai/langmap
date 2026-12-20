@@ -564,6 +564,7 @@ WORDS.worm = {
     chy: "plain",
     ie: "wrmis",
     sma: "plain",
+    pura: "sokse",
   },
   family2: {
     pt_br: "wrmis",
@@ -1098,5 +1099,6 @@ WORDS.worm = {
     chy: ["hoʼéméhne", "hoʔéméhne"],  // Cheyenne Dictionary (Fisher et al.), entry e6262 "ho'éméhne na. earthworm. Usage: probably a loan trans. Category: bugs , animals" https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: ' → ʔ, acute kept
     ie: ["verme", "ˈverme"],  // Kemp & Pope, English-Interlingue Dictionary (1958), digitised (ne-alinome/english-interlingue-dictionary) "WORM#n.#verme; (earthworm) lumbric#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Occidental stress rule (vowel before last consonant), as row matre /ˈmatre/
     sma: ["maarhke", "ˈmɑːrhkɛ"],  // Giellatekno South Sámi–Norwegian dictionary (gtsmanob) via Sátni.org "maarhke (N) → meitemark" https://satni.org/; IPA: row rule: aa → ɑː, rh → rh, final e → ɛ
+    pura: ["*sokse", "sokse"],  // en.Wiktionary Reconstruction:Proto-Uralic/sokse citing Aikio, Uralilaisen kantakielen vokaalistosta "# worm" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/sokse; IPA: row copies reconstruction letters
   }
 };

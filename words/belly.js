@@ -692,6 +692,13 @@ WORDS.belly = {
     vot: "plain",
     chy: "plain",
     ie: "venter",
+    orv: "plain",
+    es_sgl: "venter",
+    it_dan: "venter",
+    osp: "venter",
+    hy_grab: "plain",
+    la_late: "venter",
+    el_kath: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1372,5 +1379,12 @@ WORDS.belly = {
     vot: ["vattsa", "ˈvatsːa"],  // Vadja keele sõnaraamat (EKI), s.v. vattsa; Wiktionary vattsõ /ˈvɑt͡sːɑ/ as second "vattsa Kett. K L P M S Lu Li Ra J I … kõht, kõnek. vats | vn живот, брюхо K ku vattsaa vaivattii" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=kõht&F=V&C06=et; IPA: Row orthography; tts = geminate affricate tsː as in Wiktionary pronunciation of vattsõ
     chy: ["matonėše", "matoneʃe"],  // Cheyenne Dictionary (Chief Dull Knife College) "-tonėše1 ni. belly, stomach. Gram: poss. … ma-tonėše belly. na-tonėše my belly." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row cites possessed body nouns with the indefinite ma- form (row eye maʼexa, hand maʼahtse); ė → e, š = ʃ
     ie: ["ventre", "ˈventre"],  // Appendix:Interlingue Swadesh list; ie.wikipedia 'Petres in li ventre' "belly | ventre" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue stress rule, final -e unstressed (row libre /ˈlibre/)
+    orv: ["черево", "tʃerevo"],  // Wiktionary Reconstruction:Proto-Slavic/červo "** (Church Slavonic чрѣво borrowed as orv чрево)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/červo; IPA: row rule (чьрнъ /tʃĭrnŭ)
+    es_sgl: ["vientre", "ˈbjentɾe"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "aunque se escondiese en el vientre de la ballena." https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row rule (viento /ˈbjento, piedra /ˈpjeðɾa)
+    it_dan: ["ventre", "ˈvɛntre"],  // Dante, Divina Commedia (Inferno VI), Project Gutenberg #1012 "e ’l ventre largo, e unghiate le mani;" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: row rule (vento /ˈvɛnto)
+    osp: ["vientre", "ˈβjentɾe"],  // Wiktionary Old Spanish 'vientre' (quoting Fazienda de Ultramar) "# abdomen; belly ... & combatian se en el vientre." https://en.wiktionary.org/wiki/vientre#Old_Spanish; IPA: row rule (viento /ˈβjento, piedra /ˈpjeðɾa)
+    hy_grab: ["փոր", "pʰoɾ"],  // Wiktionary Old Armenian 'փոր' (Ačaṙyan HAB IV 518–519; Job 21:24) "# belly, abdomen, paunch; womb, bowels ... Փոր նորա լի է ճարպով" https://en.wiktionary.org/wiki/փոր; IPA: row rule փ=pʰ, ր=ɾ (փետուր /pʰetuɾ)
+    la_late: ["venter", "ˈβɛnter"],  // Lewis & Short via Wiktionary Latin 'venter' "# literal: the belly; a paunch, maw" https://en.wiktionary.org/wiki/venter#Latin; IPA: row rule v=β, short e=ɛ (ventus /ˈβɛntos)
+    el_kath: ["κοιλία", "ciˈlia"],  // LSJ via Wiktionary Ancient Greek 'κοιλία' "# the large hollow or cavity of the body, belly, abdomen, stomach" https://en.wiktionary.org/wiki/κοιλία; IPA: row modern-reading rule (κ before i = c as κέρας /ˈceras; οι=i)
   }
 };

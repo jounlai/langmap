@@ -615,6 +615,7 @@ WORDS.hear = {
     fkv: "kuwle",
     vot: "kuwle",
     chy: "plain",
+    pi: "klew",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1200,5 +1201,6 @@ WORDS.hear = {
     fkv: ["kuula", "ˈkuːlɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup høre "høre (verb) 1. (verb) kuula Hun hører den allerede. Hän kuulee sen jo. 2. (høre på) (verb) kuunela" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=høre; IPA: Row orthography: uu = uː, a = ɑ
     vot: ["kuulla", "ˈkuːlːa"],  // Vadja keele sõnaraamat (EKI), s.v. kuulla "kuulla K L P M Lu Li Ra J … 1. kuulda | vn слышать, услышать Lu se inemin ep kuulõ see inimene ei kuule" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=kuulla&F=M; IPA: Row orthography: uu = uː, ll = lː, initial stress (row kuiva /ˈkuiva/)
     chy: ["néstomóné", "néstomóné"],  // Cheyenne Dictionary (Chief Dull Knife College) "-néstomóné vai. hear. É-néstomóne. He heard. Ná-néstomóne. I heard (about it)." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: vai stem without prefix; acute = high tone
+    pi: ["सुणाति", "suɳaːti"],  // PTS Pali-English Dictionary (DSAL) "Suṇāti (suṇoti) [śru, Vedic śṛṇoti ...] to hear. Pres. suṇāti D i.62" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=suṇāti&searchhws=yes; IPA: same form as pi_edu suṇāti /suɳaːti; row Devanagari convention
   }
 };

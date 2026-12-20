@@ -644,6 +644,8 @@ WORDS.sit = {
     dng: "zuo",
     evn: "tege",
     vot: "istu",
+    orv: "sed",
+    p_sit: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1259,5 +1261,7 @@ WORDS.sit = {
     dng: ["зуә", "tsuə˦"],  // English Wiktionary зуә (Dungan), Etymology 2; 坐 zh-pron "Etymology 2: Cognate to Standard 坐. Pronunciation /t͡suə⁴⁴/. Verb: to sit" IPA: Wiktionary /t͡suə⁴⁴/ (tone 3) in row style (tone 3 = ˦, cf. row до tɔ˦)
     evn: ["тэгэмӣ", "təɡəmiː"],  // English Wiktionary тэгэми (Evenki; headword тэгэмӣ), ref. Vasilevich Evenki–Russian dictionary тэгэ-мӣ "Pronunciation /təɡəmiː/ ... Verb тэгэмӣ: (intransitive) to sit down" IPA: Wiktionary IPA [verifier: Confirmed: the entry gives IPA /təɡəmiː/ and 'to sit down; to sit up'. The headword template writes it тэгэмӣ, and the row marks long ӣ in -мӣ verbs (ая̄вмӣ, а̄]
     vot: ["issua", "ˈisːua"],  // English Wiktionary issua (Votic), ref. VKS issua "From Proto-Finnic *istudak. Verb: to be sitting, sit. /ˈisːuɑ̯/" https://en.wiktionary.org/wiki/issua; IPA: Wiktionary IPA /ˈisːuɑ̯/ simplified to row style
+    orv: ["сѣдѣти", "sʲedʲeti"],  // ru.Wiktionary сѣдѣти (Древнерусский); en.Wiktionary Proto-Slavic *sěděti (Derksen EDSIL 445) desc orv сѣдѣти "сѣдѣти — сидеть; *sědě̀ti v. ‘sit’" IPA: row rule (медвѣдь medvʲedĭ, летѣти letʲeti)
+    p_sit: ["*mə-tu(ŋ~k)", "mə-tu(ŋ~k)"],  // en.Wiktionary Reconstruction:Proto-Sino-Tibetan/mə-tu(ŋ~k); PTB *m-duŋ/k ⪤ *m-tuŋ/k (Matisoff, STEDT) "Proto-Tibeto-Burman: *m-duŋ/k ⪤ *m-tuŋ/k (Matisoff, STEDT) # to sit" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/mə-tu(ŋ~k); IPA: row keeps alternation brackets as written (*m-bru(ŋ/k) m-bru(ŋ/k))
   }
 };

@@ -592,6 +592,10 @@ WORDS.rope = {
     sms: "plain",
     vo: "plain",
     pms: "chorda",
+    pura: "plain",
+    ptrk: "plain",
+    non: "plain",
+    p_ine: "plain",
   },
   family2: {
     tl: "calis",
@@ -1156,5 +1160,9 @@ WORDS.rope = {
     sms: ["nueʹrr", "ˈnuɛrːʲɘ"],  // Giellatekno Norwegian–Skolt Sámi (gtnobsms) and Finnish–Skolt Sámi (gtfinsms) dictionaries via Sátni.org "tau (N) → nueʹrr; nuora (N) → vääđđ, nueʹrr" https://satni.org/; IPA: row rule: ueʹCC → uɛCːʲɘ (cf. kueʹll /ˈkuɛlːʲɘ/)
     vo: ["jain", "ʃaˈin"],  // Wood, Dictionary of Volapük (1889), English–Volapük part "Rope: jaiin; glefad; jain; lejain. ... Rope-making: jainen." https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük j = /ʃ/ (row jamod /ʃaˈmod/); separate vowels with final stress (row rein /reˈin/)
     pms: ["còrda", "ˈkɔrda"],  // Sant'Albino, Gran dizionario piemontese-italiano (1859) "Còrda. Corda, fune. Fila di lino, di seta e per lo più di ca[napa]" https://archive.org/details/grandizionariopi00sant; IPA: row rule: ò → ɔ (cf. pòrpo /ˈpɔrpu/)
+    pura: ["*käwde", "kæwde"],  // en.Wiktionary Reconstruction:Proto-Uralic/käwde citing Aikio, New and Old Samoyed Etymologies (Part 2), FUF 56 (2006) "# rope, strap" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/käwde; IPA: row rule ä→æ (*täwde tæwde)
+    ptrk: ["*jïp", "jɯp"],  // Clauson p.870 (yıp); ESTJa (Sevortyan) IV p.28; Räsänen p.204 — via en.Wiktionary Reconstruction:Proto-Turkic/yïp "# string, cord, rope, line ... Turkish ip, Kazakh жіп" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yïp; IPA: row writes y as j and ï as ɯ (*jāĺïl jaːʎɯl)
+    non: ["taug", "tɑuɣ"],  // Zoëga, Concise Dictionary of Old Icelandic (cited on en.Wiktionary taug, Old Norse) "taug — # string, rope" https://en.wiktionary.org/wiki/taug; IPA: row rule au→ɑu, g after vowel→ɣ (auga ˈɑuɣɑ, frjádagr …ɑɣr)
+    p_ine: ["*sh₂imṓ", "sh₂imóː"],  // en.Wiktionary Reconstruction:Proto-Indo-European/sh₂imṓ (paradigm per Yates 2022) "# something that binds # cord, rope" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/sh₂imṓ; IPA: row rule ṓ→óː (*pṓds póːds)
   }
 };

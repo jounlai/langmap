@@ -670,6 +670,8 @@ WORDS.ash = {
     pmt: "rapu",
     mnc: "plain",
     bla: "plain",
+    paus: "qabu",
+    osx: "asko",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1315,5 +1317,7 @@ WORDS.ash = {
     pmt: ["rehu", "rehu"],  // POLLEX (Stimson), Tuamotu "Rehu — Ashes (Stn); Rehurehu — Gray, grayish, as ashes" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
     mnc: ["ᡶᡠᠯᡝᠩᡤᡳ", "fuləŋɡi"],  // English Wiktionary, ᡶ᠋ᡠᠯᡝᠩᡤᡳ (Manchu, fulenggi); also listed under ash translations "Manchu: Noun — ash. From Proto-Tungusic *pulńe, compare Evenki хултэн" https://en.wiktionary.org/wiki/ᡶ᠋ᡠᠯᡝᠩᡤᡳ; IPA: row transliteration rules e→ə, ngg→ŋɡ (fuŋɡaxa, siŋɡəri)
     bla: ["maksskitsi", "maksːkitsi"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | maksskitsi | ash"; IPA: Row rule: ss → sː
+    paus: ["*qabu", "qabu"],  // Blust & Trussel ACD no. 27554 (cited on en.Wiktionary Reconstruction:Proto-Austronesian/qabu) "# ash (solid remains of a fire) — Amis ʡavuʔ, Paiwan qavu" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austronesian/qabu; IPA: row copies reconstruction letters
+    osx: ["aska", "ˈaska"],  // en.Wiktionary aska (Old Saxon; asca listed as alternative spelling) "aska — # ash (combustion residue)" https://en.wiktionary.org/wiki/aska; IPA: row letter-for-letter reading (waskan ˈwaskan)
   }
 };

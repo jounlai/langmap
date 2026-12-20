@@ -488,6 +488,8 @@ WORDS.spit = {
     fkv: "plain",
     vot: "plain",
     chy: "plain",
+    la_late: "spuo",
+    orv: "plivati",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -936,5 +938,7 @@ WORDS.spit = {
     fkv: ["sylkkeet", "ˈsylkːeːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup spytte "spytte (verb) 1. (verb) sylkkeet 2. (verb) sylkäistä" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=spytte; IPA: Row orthography: geminate kk = kː, ee = eː, infinitive like row lenttäät /ˈlentːæːt/
     vot: ["sülletä", "ˈsylːetæ"],  // Vadja keele sõnaraamat (EKI), s.v. sülletä "sülletä K M (P) süllätä Ra … sülitada, süljata | vn плевать, плюнуть M sültšee räkä vällää" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=sülletä&F=M; IPA: Row orthography: ü = y, ll = lː, ä = æ
     chy: ["oeseʼhaná", "oeseʔhaná"],  // Cheyenne Dictionary (Chief Dull Knife College), cheyennelanguage.org "-oese'haná vai. spit. É-oese'hāna. He spit. Etym: cf *seʔsekwiwa" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: stem without person prefix (row mésehe), ʼ = ʔ, acute = high tone
+    la_late: ["spuere", "ˈspuere"],  // Lewis & Short via Logeion (s.v. spuo) "spŭo, ui, ūtum, 3 ... to spit, to spit out, spew ... in faciem alicujus, Vulg. Num. 12, 14" https://anastrophe.uchicago.edu/logeion-api/detail?w=spuo; IPA: row keeps u before vowel (duo ˈduo, patruus ˈpatruos); matches Classical row spuere
+    orv: ["пльвати", "plĭvati"],  // en.Wiktionary Proto-Slavic (Derksen EDSIL 402; Chernykh; Vasmer плюю) descendants: orv пльвати "** IPA: row rule (вьсь vĭsĭ)
   }
 };

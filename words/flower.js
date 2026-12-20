@@ -706,6 +706,8 @@ WORDS.flower = {
     fud: "plain",
     chy: "plain",
     dng: "hua",
+    txb: "plain",
+    he_mis: "plain",
   },
   family2: {
     ku: "gul",
@@ -1382,5 +1384,7 @@ WORDS.flower = {
     fud: ["fiti", "fiti"],  // POLLEX-Online East Futuna (Biggs) "Fiti | Flower | (Bgs) (also See | Flower, blossom | (Bgs))" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
     chy: ["tsépėhévėstséavóʼoʼe", "tsépehévestséavóʔoʔe"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "tsépėhévėstséavó'o'e ni. flower. Lit: that.which.is-pretty-headed-growth. It is quite likely that there was no historical word for 'flower'." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row rule: ė → e, ʼ → ʔ
     dng: ["хуа", "xua˨˦"],  // English Wiktionary хуа (Dungan) 'flower'; 花 zh-pron Han Map 花 dng cell xua˨˦ "хуа — Cognate to Standard Mandarin 花. Noun: flower" IPA: tone 1 per Wiktionary 花 zh-pron → ˨˦, as in Han Map dng 花 /xua˨˦/
+    txb: ["𑀧𑁆𑀬𑀸𑀧𑁆𑀬𑁄", "pjaːpjo"],  // en.wiktionary pyāpyo (Tocharian B); also in English 'flower' translation table "pyāpyo (Tocharian B) Noun (f): flower"; IPA: Row Brahmi translit rule (y→j, ā→aː, o→o)
+    he_mis: ["פרח", "ˈperaħ"],  // Jastrow (Sefaria lexicon) s.v. פֶּרַח "פֶּרַח ... blossom, flower, an ornament in the shape of a flower. Gen. R. s. 91 ... Kel. XI, 7"; IPA: Row convention segholate stress, ח→ħ (שחור /ʃaˈħor/)
   }
 };

@@ -706,6 +706,9 @@ WORDS.hair = {
     tkl: "plain",
     fkv: "hibus",
     vot: "hibus",
+    el_kath: "plain",
+    p_aav: "sukq",
+    psem: "sar",
   },
   family2: {
     fi: "hibus",
@@ -1396,5 +1399,8 @@ WORDS.hair = {
     tkl: ["lauulu", "lauulu"],  // POLLEX, Tokelau, Simona 1986 (Sma) "PN.LAU-QULU | Lauulu | Hair of head | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
     fkv: ["hykset / tukka", "ˈhykset / ˈtukːɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup hår "hår (subst.) 1. (subst.) hykset, (subst.) tukka Han har grått hår. Hänelä oon harmaajat hykset. Han har blondt hår. Hänelä oon vaalee tukka." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=hår; IPA: Row orthography: kk = kː, a = ɑ
     vot: ["ivuz", "ˈivuz"],  // Vadja keele sõnaraamat (EKI), s.v. ivuᴢ "ivuᴢ Al. K-Ahl. P M Lu Ra J-Tsv. … hrl pl ivuhsõᴅ … juuksekarv, karv; juus, juuksed | vn волос; волосы" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=juuksed&F=V&C06=et; IPA: Row writes z for the dictionary's half-voiced ᴢ (row taivaz /ˈtaivaz/); Wiktionary ivuz /ˈivuz/
+    el_kath: ["κόμη", "ˈkomi"],  // LSJ via Wiktionary Ancient Greek 'κόμη' "# (collectively) hair of the head" https://en.wiktionary.org/wiki/κόμη; IPA: row modern-reading rule η=i (σελήνη /seˈlini)
+    p_aav: ["*sukʔ", "sukʔ"],  // Wiktionary Reconstruction:Proto-Austroasiatic/sukʔ (Sidwell 2024 #AA032; Shorto 2006 #467) "Proto-Austroasiatic: *sukʔ ~ *sɔkʔ (Sidwell, 2024, #AA032); Proto-Mon-Khmer: *suk ~ *suuk ~ *suək ~ *sək (Shorto, 2006, #467) # hair" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/sukʔ; IPA: row style keeps reconstruction as IPA (*ɗaːkʔ /ɗaːkʔ)
+    psem: ["*śaʕr-", "śaʕr"],  // Wiktionary Reconstruction:Proto-Semitic/śaʕr- (Leslau, Comparative Dictionary of Ge'ez 525a, 550b) "# hair ... {{R:gez:Leslau-Comp.|page 525a, 550b}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/śaʕr-; IPA: row keeps ś in IPA (*śimaʔl- /śimaʔl)
   }
 };

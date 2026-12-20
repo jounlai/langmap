@@ -713,6 +713,12 @@ WORDS.sky = {
     mrq: "langic",
     tkl: "langic",
     dng: "tian",
+    xto: "plain",
+    txb: "plain",
+    pura: "elme",
+    enm: "sky",
+    la_late: "caelum",
+    ave: "hacma",
   },
   family2: {
     hi: "akasa",
@@ -1399,5 +1405,11 @@ WORDS.sky = {
     mrq: ["ʻaki", "ʔaki"],  // POLLEX, Marquesas, Lynch (Lch) "AN.LAGI.2 | ʔAki (MQN), ʔani (MQS) | Ciel, firmament, paradis; temps, température, climat | (Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: Northern (Nukuhiva) form, matching the row's MQN basis; ʻ = ʔ as in the row
     tkl: ["lagi", "laŋi"],  // POLLEX, Tokelau, Simona 1986 (Sma) "AN.LAGI.2 | Lagi | Sky; heaven | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: g = ŋ as in the row (matagi /mataŋi)
     dng: ["тян", "tʰiæ̃˨˦"],  // English Wiktionary тян (Dungan); 天 zh-pron "тян — Cognate to Standard 天. Pronunciation /tʰiæ̃²⁴/. Noun: 1. sky 2. day" IPA: Wiktionary IPA /tʰiæ̃²⁴/ in row's tone-letter style (matches row's тянхә tʰiæ̃˨˦)
+    xto: ["𑀏𑀧𑁆𑀭𑁂𑀭𑁆", "eprer"],  // en.wiktionary eprer (Tocharian A), ref. Adams 2013 s.v. iprer p. 70 "eprer (Tocharian A) Noun: 1. sky, firmament 2. atmosphere. Borrowed from Tocharian B iprer"; IPA: Row translit rule e→e (as 𑀫𑀸𑀘𑁂𑀭𑁆 /maːtɕer/)
+    txb: ["𑀇𑀧𑁆𑀭𑁂𑀭𑁆", "iprer"],  // en.wiktionary iprer (Tocharian B), Adams 2013 s.v. iprer p. 70 "iprer (Tocharian B) Noun (m): sky, air"; IPA: Row translit rule
+    pura: ["*ilma", "ilma"],  // en.wiktionary Reconstruction:Proto-Uralic/ilma, refs UEW, HPUL, Uralonet 146 "*ilma Noun: sky, heaven; ? weather; ? god"; IPA: Row convention: reconstruction letters read as IPA (*tule /tule/)
+    enm: ["sky", "skiː"],  // en.wiktionary sky (Middle English), ref. MED skī(e n. (MED40669) "sky, Pronunciation /skiː/. The atmosphere or sky; that which lies above the ground"; IPA: Source IPA /skiː/
+    la_late: ["caelum", "ˈkʲɛlom"],  // en.wiktionary caelum (Latin); Lewis & Short s.v. caelum "caelum: heaven (where the stars and the Milky Way is)"; IPA: Row's Late Latin rules: c before front vowel →kʲ (caeruleus /kʲeˈroljos/), stressed ae→ɛ, final -um→-om (dorsum /ˈdɔrsom/)
+    ave: ["𐬀𐬯𐬨𐬀𐬥", "asman"],  // en.wiktionary 'sky' translation table (Avestan 𐬀𐬯𐬨𐬀𐬥); cf. Bartholomae asman- "Avestan: {{tt|ae|𐬀𐬯𐬨𐬀𐬥}}, {{tt|ae|𐬥𐬀𐬠𐬀}}"; IPA: Row's transliteration-based IPA (𐬗𐬀𐬱𐬨𐬀𐬥 /tʃaʃman/)
   }
 };

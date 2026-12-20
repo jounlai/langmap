@@ -671,6 +671,9 @@ WORDS.laugh = {
     fkv: "nakra",
     vot: "nakra",
     chy: "plain",
+    akk: "plain",
+    it_dan: "ridere",
+    zh_yuan: "xiao",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1305,5 +1308,8 @@ WORDS.laugh = {
     fkv: ["nauraat", "ˈnɑurɑːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup le "le (verb) (verb) nauraat" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=le; IPA: Row orthography: a = ɑ, aa = ɑː
     vot: ["nagraa", "ˈnaɡraː"],  // Vadja keele sõnaraamat (EKI), s.v. nagraa "nagraa Kett. K L P M Kõ S Lu Li Ra J Ku … 1. naerda | vn смеяться Lu ühs suu nagrõʙ, ühs suu idgõʙ" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=naerda&F=V&C06=et; IPA: Infinitive headword like row lentää /ˈlentæː/; aa = aː
     chy: ["hohatse", "hohatse"],  // Cheyenne Dictionary (Chief Dull Knife College) "-hohatse vai. laugh. É-hohatse. He is laughing. Etym: cf *e·lyiwa (P)." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention, phonemic orthography
+    akk: ["𒍝𒀀𒄷", "sˤaːχu"],  // English Wiktionary ṣiāḫum (Akkadian), citing CAD s.v. ṣâḫu and CDA s.v. ṣiāḫu(m) "ṣiāḫum: to laugh, smile … alter ṣâḫu … phon2=𒍝𒀀𒄷 ṣa-a-ḫu" https://en.wiktionary.org/wiki/%E1%B9%A3i%C4%81%E1%B8%ABum; IPA: Non-mimated contracted form ṣâḫu with the attested spelling ṣa-a-ḫu; row writes ṣ as sˤ (sˤalaːlu) and ḫ as χ (χuraːsˤu)
+    it_dan: ["ridere", "ˈridere"],  // Dante, Divina Commedia, Purgatorio VI.48 (Project Gutenberg #1000) "di questo monte, ridere e felice" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian orthography, infinitive as the row's verbs (mordere /ˈmɔrdere/)
+    zh_yuan: ["笑", "siau"],  // 韻典網 ytenx 中原音韻: 笑 in 笑小韻, 心母, 蕭豪齊一, 去聲 "笑 中原音韻笑小韻 … 聲母 心 韻母 蕭豪齊一" https://ytenx.org/trngyan/dzih/%E7%AC%91/; IPA: Same initial and final (心, 蕭豪齊一) as the row's 小 /siau/. The row does not write tones.
   }
 };

@@ -563,6 +563,10 @@ WORDS.ice = {
     szy: "plain",
     tsu: "plain",
     chy: "plain",
+    it_dan: "glacies",
+    pi: "plain",
+    pi_edu: "plain",
+    hit: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1094,5 +1098,9 @@ WORDS.ice = {
     szy: ["kuli", "kuli"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "kuli | 冰" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
     tsu: ["kooli", "kooli"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kooli | 冰" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
     chy: ["maʼome", "maʔome"],  // Cheyenne Dictionary (Fisher, Leman, Pine, Sanchez; cheyennelanguage.org raw MDF data cheydicy.db, updated Nov 2026) "\lx ma'ome \ps ni \ge ice"; IPA: Row's orthography rule (ʼ→ʔ, accents kept), as in moon taaʼéešeʼhe
+    it_dan: ["ghiaccia", "ˈɡjattʃa"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. XXXII 35 'eran l'ombre dolenti ne la ghiaccia'; Inf. XXXIV 'da mezzo 'l petto uscia fuor de la ghiaccia'" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Standard Tuscan reading of ghi-/-ccia, row style
+    pi: ["हिम", "hima"],  // PTS Pali-English Dictionary (DSAL), p. 731 "Hima adj-n … cold, frosty DhsA 317 — nt. ice, snow J iii.55" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=hima&searchhws=yes&matchtype=exact; IPA: Same form/IPA as row's snow हिम hima
+    pi_edu: ["hima", "hima"],  // PTS Pali-English Dictionary (DSAL), p. 731 "Hima … nt. ice, snow J iii.55" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=hima&searchhws=yes&matchtype=exact; IPA: Same as row's snow hima
+    hit: ["𒂊𒃷", "ekan"],  // Wiktionary Hittite 𒂊𒃷 (e-kán), ref. Kloekhorst EDHIL 224-225 "𒂊𒃷 (e-kán) n. 'ice' — From PIE *h₁eyg-; compare Old Irish aig, Old Norse jaki" https://en.wiktionary.org/wiki/𒂊𒃷; IPA: Row normalizes word-initial e- as eː (𒂊𒄑𒍝𒊍𒍣 eːtsːatsːi); Kloekhorst lemma ēka- [verifier: The word is confirmed: 𒂊𒃷 is a neuter noun meaning 'ice', and the declension gives the stem IPA ɛk. The row writes eː only for plene spellings: 𒂊𒌍𒄯 eːsxar (e-eš]
   }
 };

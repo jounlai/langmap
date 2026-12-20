@@ -618,6 +618,9 @@ WORDS.river = {
     niu: "plain",
     ie: "riparia",
     pms: "flumen",
+    arc: "nahar",
+    es_sgl: "rivus",
+    ko_mid: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1205,5 +1208,8 @@ WORDS.river = {
     niu: ["vai tafe", "vai tafe"],  // POLLEX (Sperlich 1997), Niue "Vai tafe — Waterfall, river (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: orthography = phonemic
     ie: ["rivere / fluvie", "riˈvere / ˈfluvie"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "RIVER#n.#rivere, fluvie#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: stress before last consonant; -ie as row pluvie /ˈpluvie/
     pms: ["fium", "fjym"],  // Vittorio di Sant'Albino, Gran dizionario piemontese-italiano (1859), archive.org grandizionariopi00sant "Fium. Fiume. Adunanza di acqua dolce corrente e perenne, che dalla sorgente va a sboccare nel mare" https://archive.org/details/grandizionariopi00sant; IPA: row rule: u → y, i before vowel → j (cf. piuma /ˈpjyma/)
+    arc: ["נַהְרָא", "nahraː"],  // Comprehensive Aramaic Lexicon, nhr N "nhr, nhrˀ (nhar, nahrā) n.m. river — Common Aramaic; TgO Ex 2:5 עַל נַהרָא; GenApoc 16.15 מי טינה נהרא" https://cal.huc.edu/oneentry.php?lemma=nhr%20N&cits=all; IPA: CAL vocalization nahrā (emphatic)
+    es_sgl: ["río", "ˈrio"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "'vuestra historia se nombre el río Tajo' (Prólogo); 'llegó con su ganado a pasar el río' (I, 20)" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row style like frío ˈfɾio, tío ˈtio; initial r trill
+    ko_mid: ["ᄀᆞ·ᄅᆞᆷ", "kʌɾʌm"],  // Wiktionary Middle Korean ᄀᆞᄅᆞᆷ (via kaikki.org) "ᄀᆞᄅᆞᆷ〮 (kòlóm) noun 'large freshwater body; river; lake' (locative ᄀᆞᄅᆞ〮매〮)" https://en.wiktionary.org/wiki/ᄀᆞᄅᆞᆷ; IPA: Low-High tone → dot before 2nd syllable as in row 어·름 əɾɨm; ᆞ = ʌ as in row ᄎᆞ다 tsʰʌta
   }
 };

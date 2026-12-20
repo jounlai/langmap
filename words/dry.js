@@ -626,6 +626,10 @@ WORDS.dry = {
     niu: "plain",
     chy: "plain",
     hai: "plain",
+    cop: "plain",
+    arc: "plain",
+    cu: "sausos",
+    ptai: "plain",
   },
   family2: {
     it: "plain",
@@ -1220,5 +1224,9 @@ WORDS.dry = {
     niu: ["mago", "maŋo"],  // POLLEX, Niue, Sperlich (Sph) "MP.MAGO | Mago | Dry, dried up (e.g. ground); overcooked | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: g = ŋ as in the row
     chy: ["óʼó", "óʔó"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx ó'ó \ps vii \ge dry \de be dry"; IPA: Row orthography rule (ʼ→ʔ)
     hai: ["kʼáagaa", "kʼɑ́ːɡaː"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng) "<l pos="V">k'áagaa</l> <lc>v</lc> for S to be dry, to be crispy"; IPA: Row rule: accented áa → ɑ́ː, unaccented aa → aː (as híilaang → híːlaːŋ, táan → tʰɑ́ːn)
+    cop: ["ϣⲟⲩⲱⲟⲩ", "ʃuoːu"],  // Coptic Dictionary Online, entry C6149 ϣⲟⲟⲩⲉ "ϣⲟⲟⲩⲉ V 'be dry, wither'; stative ϣⲟⲩⲱⲟⲩ† (S, B, A, L)" https://coptic-dictionary.org/entry.cgi?tla=C6149; IPA: Stative = 'is dry'; ϣ=ʃ (row ϣⲏⲛ ʃeːn), ⲟⲩ=u, ⲱ=oː
+    arc: ["יַבִּישָׁא", "jabbiːʃaː"],  // Comprehensive Aramaic Lexicon, ybyš A "ybyš (yabbīš) adj. dry — Common (except OA, OfA, BA); TgJ Joel 2:5 קַשָא יַבִישָא 'dry straw'" https://cal.huc.edu/oneentry.php?lemma=yby%24%20A&cits=all; IPA: CAL vocalization yabbīš, emphatic -ā as attested in TgJ
+    cu: ["соухъ", "suxŭ"],  // Wiktionary Old Church Slavonic соухъ (via kaikki.org wiktextract) "соухъ adj 'dry' — from Proto-Slavic from Proto-Balto-Slavic *saušás, from PIE *h₂sowsós" IPA: Row conventions: оу = u (оубити ubiti), ъ = ŭ (добръ dobrŭ)
+    ptai: ["*ʰreːŋ", "ʰreːŋ"],  // Wiktionary Thai แห้ง, citing Pittayaporn 2009 p. 345 "แห้ง — From Proto-Tai *ʰreːŋꟲ 'dried up'. Ref: Pittayaporn (2009) The Phonology of Proto-Tai, p. 345" https://en.wiktionary.org/wiki/แห้ง; IPA: Row drops tone letters, keeps ʰ (cf. *ʰmaː ʰmaː)
   }
 };

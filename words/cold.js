@@ -588,6 +588,8 @@ WORDS.cold = {
     fkv: "kulma",
     vot: "kulma",
     chy: "plain",
+    p_dra: "plain",
+    cop: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1136,5 +1138,7 @@ WORDS.cold = {
     fkv: ["kylmä", "ˈkylmæ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup kald "kald (adj.) 1. (adj.) kylmä Natten var kald. Yö oli kylmä." https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=kald; IPA: Row orthography: y = y, ä = æ (row silmä /ˈsilmæ/)
     vot: ["tšülmä", "ˈtʃylmæ"],  // Vadja keele sõnaraamat (Institute of the Estonian Language), s.v. tšülmä "tšülmä Kett. Len. K L P M Kõ Ja Lu Li J I … 1. külm (madal temperatuur) | vn холод, мороз … 2. adj külm | vn холодный, прохладный" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=tšülmä&F=M; IPA: Row orthography: tš = tʃ, ü = y, ä = æ (row tšäsi /ˈtʃæsi/)
     chy: ["tonohtá", "tonohtá"],  // Cheyenne Dictionary (Chief Dull Knife College) "-tonohtá vii. cold. of an object. É-tonōhta. It is cold." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: vii stem like row good pėhévaʼe; orthography phonemic
+    p_dra: ["*taṇ", "taɳ"],  // en.wiktionary Reconstruction:Proto-Dravidian/taṇ, ref. DL p. 527 (Krishnamurti) "*taṇ Noun: cool, cold. Derived *taṇ-nīr > Tamil தண்ணீர்"; IPA: Row convention ṇ→ɳ (*uṇ /uɳ/)
+    cop: ["ⲱⲣϣ", "oːrʃ"],  // Coptic Dictionary Online C5557 ⲱⲣϣ (S): en 'be cold', de 'kalt, kühl sein' "ⲱⲣϣ V 'be cold'"; IPA: Row convention: verbal adjective like long ϣⲓⲏ /ʃieː/; epenthetic ə in final cluster as ⲡⲱϩⲥ /poːhəs/, ϩⲱⲧⲃ /hoːtəb/ [verifier: Word confirmed, but the IPA needs a fix. The row's exact parallel, red ⲧⲱⲣϣ /toːrʃ/ (and white ⲟⲩⲱⲃϣ /uoːbʃ/), writes the final r+ʃ cluster without an epentheti]
   }
 };

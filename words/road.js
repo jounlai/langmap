@@ -741,6 +741,11 @@ WORDS.road = {
     fud: "zalan",
     smn: "plain",
     ale: "plain",
+    hit: "plain",
+    sux: "plain",
+    txb: "plain",
+    xto: "plain",
+    orv: "pontoh",
   },
   family2: {
     it_dan: "camminus",
@@ -1469,5 +1474,10 @@ WORDS.road = {
     fud: ["ala", "ala"],  // POLLEX-Online, East Futuna (Mfr) "HALA [AN] Road, path | Ala | Road (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
     smn: ["kiäinu", "ˈkiæinu"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "tie → kiäinu, luoddâ, rađe (smn, N)" https://satni.org/; IPA: row rules: iä=/iæ/ as in hiävuš /ˈhiævuʃ/, piäi'vá- /ˈpiæiv-/
     ale: ["akalux̂", "akaluχ"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 93 "93 akalux̂ | way, path" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row rule: x̂ → χ
+    hit: ["𒆜𒀸", "palsas"],  // English Wiktionary Hittite 𒆜𒀸 (KASKAL-aš), citing Kloekhorst 2008:719 "road, path, trail, route … The syllabic value of nominal stem was pal(š)-; IPA=pálʃ" https://en.wiktionary.org/wiki/%F0%92%86%9C%F0%92%80%B8; IPA: Reading palšaš of the Sumerogram (Kloekhorst stem palš-), nom. sg. -aš; row writes š as s (antaras, iskis)
+    sux: ["𒆜", "kaskal"],  // English Wiktionary Sumerian 𒆜 (kaskal) "𒆜 kaskal: way, road; journey, caravan; military campaign" https://en.wiktionary.org/wiki/%F0%92%86%9C; IPA: Standard reading kaskal; the row writes plain readings (ɡal, dub, ninda)
+    txb: ["𑀬𑁆𑀢𑀸𑀭𑁆𑀬𑁂", "jtaːrje"],  // English Wiktionary Tocharian B ytārye, citing Adams, Dictionary of Tocharian B p. 559 "ytārye (f.): road, way" https://en.wiktionary.org/wiki/yt%C4%81rye; IPA: Transliteration as the row does it: y=j, ā=aː (kaːtso). Brahmi spelling uses virama clusters, as in the row (𑀅𑀭𑁆𑀰𑀓𑀭𑁆𑀰).
+    xto: ["𑀬𑁆𑀢𑀸𑀭𑁆", "jtaːr"],  // English Wiktionary Tocharian A ytār (cross-ref Adams s.v. ytārye p. 559) "ytār: road, way" https://en.wiktionary.org/wiki/yt%C4%81r; IPA: Transliteration: y=j, ā=aː as the row (maːk, jsaːr)
+    orv: ["путь", "putĭ"],  // English Wiktionary Old East Slavic путь, citing Sreznevsky II:1735 "путь (m.): way, path" https://en.wiktionary.org/wiki/%D0%BF%D1%83%D1%82%D1%8C; IPA: Row transliteration style: (кость /kostĭ/, вьсь /vĭsĭ/)
   }
 };

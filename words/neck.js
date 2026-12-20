@@ -694,6 +694,9 @@ WORDS.neck = {
     ie: "collum",
     sma: "sepa",
     smn: "plain",
+    cop: "plain",
+    arc: "plain",
+    uga: "plain",
   },
   family2: {
     fax: "collum",
@@ -1367,5 +1370,8 @@ WORDS.neck = {
     ie: ["col", "kol"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "NECK#n.#col#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: regular orthography (c before o = k; cf. cap /kap/)
     sma: ["tjeapohke", "ˈtʃeæpuhkɛ"],  // Giellatekno Norwegian–South Sámi dictionary (gtnobsma) via Sátni.org "hals (N) → tjeapohke; tjeapohke (N) → hals (gtsmanob)" https://satni.org/; IPA: row rule: tj → tʃ, ea → eæ, o → u (cf. johke /ˈjuhkɛ/, geajnoe /ˈkeæjnuʌ/)
     smn: ["čeve", "ˈtʃeve"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "kaula (N) → čeve" https://satni.org/; IPA: row rule: č → tʃ, initial stress (cf. čalme /ˈtʃalme/)
+    cop: ["ⲙⲁⲕϩ", "makh"],  // Coptic Dictionary Online, entry C1852 "ⲙⲁⲕϩ N 'neck' (S; var. ⲙⲁⲭ, ⲙⲟⲕϩ; A ⲙⲉⲕϩ)" https://coptic-dictionary.org/entry.cgi?tla=C1852; IPA: Letter-by-letter per row values (ϩ=h)
+    arc: ["צַוְרָא", "sˤawraː"],  // Comprehensive Aramaic Lexicon, ṣwr N "ṣwr, ṣwrˀ (ṣwar, ṣawrā) n.m. neck — Common Aramaic; Dan 5:16 עַל־צַוְּארָךְ; TgO Gen 33:4 וּנפַל עַל צַורֵיה" https://cal.huc.edu/oneentry.php?lemma=cwr%20N&cits=all; IPA: CAL vocalization ṣawrā; ṣ = sˤ as row's ט = tˤ
+    uga: ["𐎚𐎍𐎓", "talaʕu"],  // Wiktionary Ugaritic 𐎚𐎍𐎓 (via kaikki.org) "𐎚𐎍𐎓 (tlʿ /talaʿu/) noun 'neck'" https://en.wiktionary.org/wiki/𐎚𐎍𐎓; IPA: Source vocalization talaʿu; ʿ = ʕ as in row 𐎓𐎐 ʕajnu
   }
 };

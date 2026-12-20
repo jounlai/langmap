@@ -579,6 +579,8 @@ WORDS.sing = {
     ie: "keh2n",
     fkv: "laula",
     chy: "plain",
+    arc: "plain",
+    hbo: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1119,5 +1121,7 @@ WORDS.sing = {
     ie: ["cantar", "kanˈtar"],  // en.wiktionary Appendix:Interlingue Swadesh list "142 | to sing | cantar" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: c before a = k; infinitive stressed before the final consonant (trincar trinˈkar)
     fkv: ["laulaat", "ˈlɑulɑːt"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "synge (verb) 1. (verb) laulaat 2. (verb) veisata" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=synge; IPA: Row orthography: a = ɑ, aa = ɑː
     chy: ["némené", "némené"],  // Cheyenne Dictionary (Chief Dull Knife College) "-némené vai. sing, make music. É-néméne. He is singing." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Stem as citation form, letters read as written (row mésehe)
+    arc: ["זְמַר", "zmar"],  // Comprehensive Aramaic Lexicon, zmr V "zmr (a/a) vb. to sing — G pəˁal 'to sing', Common (except OA, OfA, BA, MidAr); EchR כל דזמר זימרא" https://cal.huc.edu/oneentry.php?lemma=zmr%20V&cits=all; IPA: G perfect 3ms like row אֲכַל ʔaχal, שְׁתִי ʃtiː (no shewa vowel written in IPA)
+    hbo: ["שר", "ʃɔːr"],  // Brown-Driver-Briggs, [שִׁיר] verb (via Bible Hub H7891) "[שִׁיר] verb sing … Qal Perfect 3masculine singular שָׁר Psalm 7:1; Imperfect 3ms יָשִׁיר Exodus 15:1" https://biblehub.com/hebrew/7891.htm; IPA: Qal perfect 3ms like the row's בא bɔː; Tiberian qameṣ = ɔː as in row
   }
 };

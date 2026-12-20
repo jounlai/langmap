@@ -581,6 +581,8 @@ WORDS.bite = {
     chy: "plain",
     vot: "pure",
     ale: "plain",
+    pura: "pure",
+    pban: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1119,5 +1121,7 @@ WORDS.bite = {
     chy: ["ahanóʼsané", "ahanóʔsané"],  // Cheyenne Dictionary (Chief Dull Knife College) "-ahanó'sané vai. bite. Any creatures can do this, including snakes. É-ahanó'sáne. He bit." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Stem as citation form like row mésehe; ʼ = ʔ
     vot: ["purrõ", "ˈpurːɑ"],  // en.wiktionary purrõ (Votic), VKS s.v. purra "purrõ — From Proto-Finnic *purdak. Verb: to bite. References: VKS purra" https://en.wiktionary.org/wiki/purrõ; IPA: Row orthography: rr = rː, õ = ɤ (magatõ ˈmaɡatɤ, juvva ˈjuvːa) [verifier: Word confirmed: 'to bite', from Proto-Finnic *purdak. The rendered Wiktionary IPA is /ˈpurːɑ/, not ˈpurːɤ, and the row writes the same ending the same way (tull]
     ale: ["kixsix", "kixsix"],  // en.wiktionary kixsix (Aleut); en.wiktionary bite translations "kixsix — (Eastern) to bite; bite translations: Aleut: kixsix" https://en.wiktionary.org/wiki/kixsix; IPA: Eastern Aleut form in the row's -lix/-ix citation pattern (inulix /inulix); x = x as written
+    pura: ["*pore-", "pore"],  // en.Wiktionary Reconstruction:Proto-Uralic/pore- citing UEW, HPUL, Uralonet 818 "# to bite" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/pore-; IPA: row copies reconstruction letters (*tole- tole)
+    pban: ["*-dʊ́ma", "-dʊ́ma"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 1181 (via en.Wiktionary Reconstruction:Proto-Bantu/-dʊ́ma) "# to bite — Swahili -uma, Zulu -luma" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-dʊ́ma; IPA: row copies BLR form with tones
   }
 };

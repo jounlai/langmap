@@ -627,6 +627,11 @@ WORDS.heavy = {
     szy: "plain",
     tsu: "plain",
     chy: "plain",
+    fro: "pensare",
+    cop: "plain",
+    ko_em: "plain",
+    xct: "slij",
+    xct_litpr: "slij",
   },
   family2: {
     zh_xa: "zhong",
@@ -1229,5 +1234,10 @@ WORDS.heavy = {
     szy: ["baʼket", "baʔkət"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "baʼket | 重（重量）" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ as in row (mabiʼ /mabiʔ), e=ə
     tsu: ["ecvʉhʉ", "etsvɨhɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "ecvʉhʉ | 重" https://e-dictionary.ilrdf.org.tw/; IPA: c=ts, ʉ=ɨ as in row
     chy: ["háananó", "háːnanó"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx háananó \ps vii \ge heavy (vai counterpart háananeta 'heavy')"; IPA: Row rule: double vowel → long (as háaʼháeše → háːʔháeʃe)
+    fro: ["pesant", "pəˈzant"],  // Wiktionary Old French 'pesant' (quoting Chrétien de Troyes, Perceval, c.1180) "# heavy — c'est mes haubers, s'est ausi pesanz come fers." https://en.wiktionary.org/wiki/pesant#Old_French; IPA: row rule (pretonic e=ə as cheval /tʃəˈval; -ant as olifant /oliˈfant; intervocalic s=z as oisel /ojˈzɛl)
+    cop: ["ϩⲣⲟϣ", "hroʃ"],  // Coptic Dictionary Online C6828 (Crum CD 706a–707a) "ϩⲣⲟϣ (S), V, 'be heavy, slow, difficult'" https://coptic-dictionary.org/entry.cgi?tla=C6828; IPA: row rule ϩ=h, ϣ=ʃ (ϩⲣⲟⲩⲃⲃⲁⲓ /hrubbai, ϣⲱ /ʃoː)
+    ko_em: ["므겁다", "mɯɡəp̚t͈a"],  // 우리말어휘역사사전 (kdict.korean.go.kr) s.v. 무겁다 "한눈에 보는 어휘 역사: 므겁다 15 16 17 18, 무겁다 18 … / ‘무겁다’의 옛말" https://kdict.korean.go.kr/history/main/searchResult?searchWord=무겁다; IPA: row style for -다 verbs (먹다 /mək̚t͈a), ㅡ=ɯ as 믈 /mɯl [verifier: The history panel shows 므겁다 for the 15th–18th centuries, so the word is confirmed. The row writes final-stop + 다 with an unreleased mark (먹다 /mək̚t͈a, 죽다 /tɕuk̚]
+    xct: ["ལྕི་བ", "ltɕiba"],  // Wiktionary Tibetan 'ལྕི་བ' "# heavy ... In Old Tibetan it was /lt͡ɕi-ba/" https://en.wiktionary.org/wiki/ལྕི་བ; IPA: Wiktionary Old Tibetan pronunciation; row transliteration style
+    xct_litpr: ["ལྕི་བ", "tɕiwa"],  // Wiktionary Tibetan 'ལྕི་བ' "The Modern Lhasa pronunciation is /t͡ɕuo⁵⁵/, from older Lhasa /t͡ɕi⁵⁵-wa⁵³/ ... # heavy" https://en.wiktionary.org/wiki/ལྕི་བ; IPA: older Lhasa reading, tones dropped; row reads -བ as wa (ཟླ་བ /tawa)
   }
 };

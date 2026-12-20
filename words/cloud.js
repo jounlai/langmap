@@ -719,6 +719,9 @@ WORDS.cloud = {
     fkv: "pilwe",
     gcr: "nubes",
     fra_jer: "nubes",
+    txb: "plain",
+    xto: "plain",
+    de_lut: "wulkna",
   },
   family2: {
     ar: "ghaym",
@@ -1420,5 +1423,8 @@ WORDS.cloud = {
     fkv: ["pilvi", "ˈpilʋi"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno), Kven→Norwegian direction "pilvi (subst.) (subst.) sky" https://sanat.gtdict-02.uit.no/fkv/nob/?lookup=pilvi; IPA: Row orthography: v = ʋ
     gcr: ["niyaj", "nijaʒ"],  // en.wiktionary niyaj (Guianese Creole), citing Barthelemi 1995 p.146 "niyaj — From French nuage. Noun: cloud" https://en.wiktionary.org/wiki/niyaj; IPA: Phonemic spelling, y = j, j = ʒ
     fra_jer: ["nouage", "nwaʒ"],  // en.wiktionary nouage (Norman, labelled Jersey); cloud translations "nouage — (Jersey) cloud; cloud translations: Norman: nouage m (Jersey), nuage f (Guernsey)" https://en.wiktionary.org/wiki/nouage; IPA: Row orthographic reading: ou+a = wa (ouaîsé wɛˈze), -age = aʒ (fronmage frɔ̃ˈmaʒ)
+    txb: ["𑀢𑀭𑁆𑀓𑀭𑁆", "tarkər"],  // English Wiktionary Tocharian B tarkär (also in the 'cloud' translation table) "tarkär (m.): cloud" https://en.wiktionary.org/wiki/tark%C3%A4r; IPA: Transliteration: ä=ə as in the row (arɕakərɕa)
+    xto: ["𑀢𑀭𑁆𑀓𑀭𑁆", "tərkər"],  // English Wiktionary Tocharian A tärkär (also in the 'cloud' translation table) "tärkär: cloud" https://en.wiktionary.org/wiki/t%C3%A4rk%C3%A4r; IPA: Transliteration: ä=ə as in the row (kompərkənt, ɕəw)
+    de_lut: ["Wolcke", "ˈvɔlkə"],  // Luther Bible 1545, 1. Könige 18:44, bibel-online.net "Sihe / Es gehet eine kleine Wolcke auff aus dem Meer / wie eins Mans hand" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_koenige/18/; IPA: Luther's ck spelling = k; final -e = ə as in Rücke /ˈrʏkə/
   }
 };

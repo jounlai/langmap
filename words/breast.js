@@ -631,6 +631,10 @@ WORDS.breast = {
     fud: "susu",
     ie: "plain",
     fkv: "rinta",
+    fro: "plain",
+    de_lut: "brusts",
+    cu: "pirsi",
+    arc: "tdy",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1236,5 +1240,9 @@ WORDS.breast = {
     fud: ["ū", "uː"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Uu | Breast | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: POLLEX double vowel = long; row macron convention (pūsi puːsi)
     ie: ["mamme", "ˈmame"],  // Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue b) "BREAST -- péctor (-al, -ite); (female breast) mamme; (bosom) sinu" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_b; IPA: Double consonant written single in IPA and stress before the last consonant, as in row osse ˈose, terre ˈtere
     fkv: ["rinta", "ˈrintɑ"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "bryst (subst.) 1. (subst.) nänni 2. (subst.) poovi 3. (subst.) rinta" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=bryst; IPA: Row orthography: a = ɑ
+    fro: ["mamele", "maˈmɛlə"],  // English Wiktionary Old French mamele (kaikki.org Old French extract) "mamele (noun): breast" https://en.wiktionary.org/wiki/mamele; IPA: Row rule as in chamel /tʃaˈmɛl/, final -e = ə
+    de_lut: ["Brust", "brʊst"],  // Luther Bible 1545, Hohelied 4:5 and Lukas 11:27, bibel-online.net "Deine zwo Brüste sind wie zwey junge Rehe zwillinge; Selig ist der Leib … vnd die Brüste die du gesogen hast" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hohelied/4/; IPA: Singular of attested Brüste; row-regular IPA as the modern de row
+    cu: ["прьси", "prĭsi"],  // English Wiktionary Old Church Slavonic прьси (f. plurale tantum), quoting Vita Constantini "прьси: breast; (figurative) heart … ѡть пръсꙇи" https://en.wiktionary.org/wiki/%D0%BF%D1%80%D1%8C%D1%81%D0%B8; IPA: Row transliteration style: (кость /kostĭ/, чрьнъ /tʃrĭnŭ/)
+    arc: ["תְּדָא", "tðaː"],  // CAL Comprehensive Aramaic Lexicon, lemma td N "td, tdˀ (taḏ, tḏā) n.m. breast … Common Aramaic; 'blessed were the breasts that gave suck'" https://cal.huc.edu/oneentry.php?lemma=td%20N&cits=all; IPA: CAL vocalisation tḏā; initial vocal shwa not written, as in the row's דְּמָא /dmaː/
   }
 };

@@ -723,6 +723,9 @@ WORDS.year = {
     chy: "plain",
     ie: "annus",
     ik: "plain",
+    es_sgl: "annus",
+    it_dan: "annus",
+    pi_edu: "vatsara",
   },
   family2: {
     ar_qur: "am",
@@ -1424,5 +1427,8 @@ WORDS.year = {
     chy: ["áaʼe", "áːʔe"],  // Fisher, Leman, Pine & Sanchez, Cheyenne Dictionary (Chief Dull Knife College), online ed., entry e24 "áa'e ni. year. Variant: āā'e ; Plural aenȯtse" https://www.cheyennelanguage.org/dictionary/lexicon/01.htm; IPA: row orthography rule: ' → ʔ, doubled vowel → ː, acute kept (cf. ash páaʼe /páːʔe/)
     ie: ["annu", "ˈanu"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "YEAR#n.#annu (-al, -arium)#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: row rule: double consonant simplified, stress before last consonant (cf. manu /ˈmanu/, osse /ˈose/)
     ik: ["ukiuq", "ukiuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "ukiuq n. winter; year. ... year n. ukiuq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography, letters = IPA (cf. row imiq /imiq/)
+    es_sgl: ["año", "ˈaɲo"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "pastor y seguir la vida del campo, en tanto que se pasaba el año de su" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row rule ñ=ɲ (araña /aˈɾaɲa)
+    it_dan: ["anno", "ˈanno"],  // Dante, Divina Commedia (Inferno XVIII), Project Gutenberg #1012 "l’anno del giubileo, su per lo ponte" https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: row rule (geminates written double, as cavallo /kaˈvallo)
+    pi_edu: ["saṃvacchara", "saŋvatʃːʰara"],  // PTS Pali-English Dictionary (DSAL), s.v. Vacchara "Vacchara [cp. Class. Sk. vatsara] year Sdhp 239. See the usual saŋvacchara." https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vacchara&searchhws=yes&matchtype=substring; IPA: same as pi row संवच्छर /saŋvatʃːʰara
   }
 };

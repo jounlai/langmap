@@ -580,6 +580,10 @@ WORDS.dig = {
     fkv: "kajwa",
     vot: "kajwa",
     chy: "plain",
+    el_kath: "plain",
+    orv: "kopati",
+    pura: "kajwa",
+    pban: "cimba",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1128,5 +1132,9 @@ WORDS.dig = {
     fkv: ["kaivaat", "ˈkɑiʋɑːt"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup grave "grave (verb) 1. (verb) kaivaat 2. (verb) kuokkiit" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=grave; IPA: Row orthography: v = ʋ, aa = ɑː (row vesi /ˈʋesi/)
     vot: ["kaivoa", "ˈkaivoa"],  // Vadja keele sõnaraamat (EKI), s.v. kaivoa "kaivoa Li Ra J (R-Len. Lu) … 1. kaevata | vn копать, выкопать, рыть, вырыть Li miä kaivon ümperi puuta" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=kaevama&F=V&C06=et; IPA: Row orthography, initial stress
     chy: ["ménȯhené", "ménohené"],  // Cheyenne Dictionary (Chief Dull Knife College) "-ménȯhené vai. dig. … for example, to dig with a shovel … É-ménȯhéne. He dug." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ȯ written o in IPA (row moʼȯhtávo /moʔohtávo/)
+    el_kath: ["σκάπτω", "ˈskapto"],  // LSJ / Bailly via Logeion (s.v. σκάπτω) "σκάπτω ... creuser (Bailly); graven, spitten" https://anastrophe.uchicago.edu/logeion-api/detail?w=σκάπτω; IPA: row reads ancient spelling with Modern Greek values (δάκνω ˈðakno)
+    orv: ["копати", "kopati"],  // ru.Wiktionary копати (Древнерусский); en.Wiktionary Proto-Slavic *kopati (Derksen EDSIL 233 'dig') desc orv копати "копати — копать" IPA: row letter-for-letter reading (пити piti)
+    pura: ["*kajwa-", "kajwa"],  // en.Wiktionary Reconstruction:Proto-Uralic/kajwa- citing Uralonet 335 "# to dig" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kajwa-; IPA: row copies reconstruction letters
+    pban: ["*-cɪ̀mba", "-cɪ̀mba"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 577 (via en.Wiktionary Reconstruction:Proto-Bantu/-cɪ̀mba) "# to dig — Zulu -mba" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-cɪ̀mba; IPA: row copies BLR form with tones
   }
 };

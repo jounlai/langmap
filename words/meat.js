@@ -746,6 +746,7 @@ WORDS.meat = {
     tue: "plain",
     chy: "plain",
     bla: "plain",
+    arc: "basar",
   },
   family2: {
     tl: "caro",
@@ -1472,5 +1473,6 @@ WORDS.meat = {
     tue: ["diiro", "diːˈɾo"],  // IDS (Barnes) Tuyuca, 5-610 meat and 4-130 flesh "meat | dii-'ro" https://ids.clld.org/; IPA: IDS stress mark; row writes r as ɾ and ii as iː (dii diː)
     chy: ["hoʼévohkȯhtse", "hoʔévohkohtse"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx ho'évohkȯhtse \ps ni \ge meat; Nėstsevé'vé'še-e'ȯsēna ho'évohkȯhtse mótšėškéva. 'Don't turn meat over with a knife.'"; IPA: Row orthography rule (ʼ→ʔ, ȯ→o)
     bla: ["iʼksisako", "iʔksisako"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | i’ksisako | meat"; IPA: Row rule: ʼ → ʔ
+    arc: ["בֶּסְרָא", "besraː"],  // Comprehensive Aramaic Lexicon, bsr N "bsr, bsrˀ (bsar, besrā) n.m. flesh — Common Aramaic; Dan 7:5 אֲכֻלִי בְּשַׂר שַׂגִּיא 'eat much flesh'" https://cal.huc.edu/oneentry.php?lemma=bsr%20N&cits=all; IPA: CAL vocalization besrā (emphatic)
   }
 };

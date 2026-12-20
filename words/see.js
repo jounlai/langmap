@@ -672,6 +672,9 @@ WORDS.see = {
     gcr: "weyd",
     chy: "plain",
     vot: "nake",
+    la_late: "weyd",
+    orv: "weyd",
+    pura: "nake",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1323,5 +1326,8 @@ WORDS.see = {
     gcr: ["wè", "wɛ"],  // en.wiktionary wè (Guianese Creole) "wè — Etymology 1: From French voir. Verb: to see" https://en.wiktionary.org/wiki/wè; IPA: Row spelling: è = ɛ (nwè /nwɛ)
     chy: ["vóosané", "vóːsané"],  // Cheyenne Dictionary (Chief Dull Knife College) "-vóosané vai. see. É-vóósáne. He sees. vta: -vóom; vti: -vóóhtá" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: a long-vowel sequence becomes ː (páaʼe páːʔe)
     vot: ["nähä", "ˈnæhæ"],  // en.wiktionary nähä (Votic), citing VKS s.v. nähä "nähä — From Proto-Finnic *näktäk. Verb: (transitive) to see. Miä näin sinu. 'I saw you.'" https://en.wiktionary.org/wiki/nähä; IPA: Row orthography: ä = æ (emä ˈemæ)
+    la_late: ["videre", "βeˈdere"],  // Lewis & Short via Logeion (s.v. video) "vĭdĕo, vīdi, vīsum, 2 ... v. a. and n." https://anastrophe.uchicago.edu/logeion-api/detail?w=video; IPA: row rule: v→β, short ĭ→e (cf. bibere ˈbeβere, venire βeˈnire)
+    orv: ["видѣти", "vidʲeti"],  // ru.Wiktionary видѣти (Древнерусский); en.Wiktionary Proto-Slavic *viděti (Derksen EDSIL 521) desc orv видѣти "видѣти — видеть; Proto-Slavic *viděti ‘see’ → orv видѣти" IPA: row rule (летѣти letʲeti)
+    pura: ["*näke-", "næke"],  // en.Wiktionary Reconstruction:Proto-Uralic/näke- citing Aikio (Studies in Uralic Etymology V), Uralonet 590, Álgu "# to see" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/näke-; IPA: row rule ä→æ (*penä penæ)
   }
 };

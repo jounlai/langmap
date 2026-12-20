@@ -555,6 +555,10 @@ WORDS.all = {
     fkv: "plain",
     vot: "plain",
     ie: "plain",
+    la_late: "plain",
+    p_sit: "plain",
+    p_dra: "ellv",
+    fro: "totus",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1070,5 +1074,9 @@ WORDS.all = {
     fkv: ["kaikki", "ˈkɑikːi"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup alle "alle (pron.) (pron.) kaikki, (pron.) kaikin" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=alle; IPA: Row orthography: a = ɑ, kk = kː (row kissa /ˈkisːɑ/)
     vot: ["kõikki", "ˈkɤikːi"],  // Vadja keele sõnaraamat (EKI), s.v. kõikki "kõikki Kett. K R U L P M Po Lu Li J kõikk … 1. kõik | vn всё; все … P kõik nuorõd i vanat pajattivad vad́d́assi" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=kõik&F=V&C06=et; IPA: Row orthography: õ = ɤ, kk = kː
     ie: ["omni", "ˈomni"],  // Appendix:Interlingue Swadesh list (en.wiktionary); ie.wikipedia usage 'de omni landes de Germania' "all | omni" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue stress rule (stress on the vowel before the last consonant), row style aqua /ˈakwa/
+    la_late: ["omnis", "ˈɔmnes"],  // Lewis & Short via Logeion (s.v. omnis) "omnĭs, e ... adj. ... all, every" https://anastrophe.uchicago.edu/logeion-api/detail?w=omnis; IPA: row rule: short o→ɔ (dorsum ˈdɔrsom), short ĭ→e (canis ˈkanes)
+    p_sit: ["*m-kul", "m-kul"],  // en.Wiktionary Reconstruction:Proto-Sino-Tibetan/m-kul; PTB *m-kul (Matisoff STEDT; Mortensen 2012); *m-kul ⪤ *kun (Matisoff 2003; Benedict 1972) "# twenty # all ... Tibetan ཀུན་ 'each, all'; Burmese အကုန် 'all, everything'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/m-kul; IPA: row keeps prefix hyphen (*s-nak s-nak)
+    p_dra: ["*ellV", "ellV"],  // en.Wiktionary Reconstruction:Proto-Dravidian/ellV citing Krishnamurti, The Dravidian Languages p.524 and DEDR 844 "# all — Kannada ಎಲ್ಲ, Tamil எல்லா, Telugu ఎల్ల" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/ellV; IPA: row keeps V unchanged (*perV- perV)
+    fro: ["tot", "tot"],  // en.Wiktionary tot (Old French) "tot — # all" https://en.wiktionary.org/wiki/tot; IPA: row letter-for-letter reading of closed-syllable o (dos dos)
   }
 };

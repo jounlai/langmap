@@ -914,6 +914,7 @@ WORDS.spider = {
     dzg: "plain",
     vo: "plain",
     mwl: "aranea",
+    cop: "plain",
   },
   routes: {
     spin: {"color":"#059669","emoji":"🧶","en":"a spinner (Spinne, spider, örümcek)","ja":"「紡ぐもの」 (Spinne, spider, örümcek)","ko":"'잣는 것' (Spinne, spider, örümcek)","zh":"“纺丝者” (Spinne, spider, örümcek)","yue":"「紡絲嘅」 (Spinne, spider, örümcek)","vi":"\"kẻ kéo tơ\" (Spinne, spider, örümcek)","th":"\"ผู้ปั่นด้าย\" (Spinne, spider, örümcek)","id":"\"pemintal\" (Spinne, spider, örümcek)","hi":"\"कातने वाला\" (Spinne, spider, örümcek)","de":"„Spinner“ (Spinne, spider, örümcek)","fr":"« fileur » (Spinne, spider, örümcek)","it":"«filatore» (Spinne, spider, örümcek)","es":"«hilandero» (Spinne, spider, örümcek)","pt":"«fiandeiro» (Spinne, spider, örümcek)","ru":"«прядильщик» (Spinne, spider, örümcek)","uk":"«прядильник» (Spinne, spider, örümcek)","ar":"«الغازل» (Spinne, spider, örümcek)","he":"\"הטווה\" (Spinne, spider, örümcek)","sw":"\"msokotaji\" (Spinne, spider, örümcek)"},
@@ -1782,5 +1783,6 @@ WORDS.spider = {
     dzg: ["ôlolou", "òlòlòú"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "ôlolou òlòlòú ûluluu n. araignée spider Ôlolouma êzi suma deleyi." https://www.webonary.org/dazaga/; IPA: dictionary transcription
     vo: ["raänid", "raɛˈnid"],  // vo.wiktionary entry raänid; en.wiktionary spider translations "vöd=raänid | pron=ɾaɛˈnid; translations de: Spinne, la: aranea, en: spider" https://vo.wiktionary.org/wiki/raänid; IPA: Dictionary pronunciation, with r written r as in the row (ber /ber)
     mwl: ["aranhon", "ɐɾɐˈɲõŋ"],  // pt.wiktionary aranhon (Mirandês section); en.wiktionary spider translations "aranhon, oxítona a·ra·nhon, m. # aranha; en.wikt: Mirandese: aranhon m" https://pt.wiktionary.org/wiki/aranhon; IPA: Oxytone per source; final -on = õŋ (row abion ɐβiˈõŋ), nh = ɲ, unstressed a = ɐ
+    cop: ["ⲥⲧⲁϫⲟⲩⲗ", "statʃul"],  // Coptic Dictionary Online, entry C3848 "ⲥⲧⲁϫⲟⲩⲗ N 'spider' (Bohairic only)" https://coptic-dictionary.org/entry.cgi?tla=C3848; IPA: ϫ=tʃ as in row ϭⲓϫ kʲitʃ; ⲟⲩ=u. Note: Bohairic form, no Sahidic attested
   },
 };

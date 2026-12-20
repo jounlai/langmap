@@ -864,6 +864,7 @@ WORDS.mirror = {
     szy: "shadow",
     tsu: "shadow",
     bla: "plain",
+    sux: "plain",
   },
   family2: {
     my: "glass",
@@ -1676,5 +1677,6 @@ WORDS.mirror = {
     szy: ["dadingu", "dadiŋu"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "dadingu | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ
     tsu: ["kangami", "kaŋami"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kangami | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ as in row (oengʉtʉ /oeŋɨtɨ)
     bla: ["sáapiaʼtsis", "sáːpiaʔtsis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | sáapia’tsis | mirror"; IPA: Row rule: double vowel → long, ʼ → ʔ
+    sux: ["𒌓𒅗𒁇𒋗", "zabarʃu"],  // English Wiktionary Sumerian 𒌓𒅗𒁇 (zabar), ref ePSD2 o0042309 "zabar: bronze; … mirror … Related: 𒌓𒅗𒁇𒋗 zabar-šu 'hand-mirror'" https://en.wiktionary.org/wiki/%F0%92%8C%93%F0%92%85%97%F0%92%81%87; IPA: Reading zabar-šu as given; row writes š as ʃ (muʃen, uʃ)
   },
 };

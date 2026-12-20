@@ -708,6 +708,7 @@ WORDS.smoke = {
     chy: "plain",
     ik: "plain",
     ale: "plain",
+    cop: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1383,5 +1384,6 @@ WORDS.smoke = {
     chy: ["vénoʼtáeše", "vénoʔtáeʃe"],  // Cheyenne Dictionary (Fisher et al.), véno'táeše ni. smoke (lexicon/13.htm) "véno'táeše ni. smoke. for example, in a tent or room." https://www.cheyennelanguage.org/dictionary/lexicon/13.htm; IPA: row rule: ' → ʔ, š → ʃ (surface apostrophe should be written ʼ as in the row: vénoʼtáeše) [verifier: Entry confirmed: 'véno'táeše ni. smoke. for example, in a tent or room.' The draft surface used an ASCII apostrophe (U+0027). Changed it to ʼ (U+02BC), which th]
     ik: ["isiq", "isiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "isiq n. 1) smoke (of fire). 2) cold fog that comes into house when the door is opened" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography
     ale: ["waĝix̂", "waʁiχ"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 64 "64 waɡ̂ix̂ | hwaĝix̂ | smoke" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row rule: ĝ → ʁ, x̂ → χ (cf. chidĝilix /tʃiðʁilix/)
+    cop: ["ⲕⲁⲡⲛⲟⲥ", "kapnos"],  // Coptic Dictionary Online, entry C9300 "ⲕⲁⲡⲛⲟⲥ N 'smoke' (S, A, F); the most frequent Coptic word for smoke (Greek loan, like the row's ⲕⲏⲧⲟⲥ whale)" https://coptic-dictionary.org/entry.cgi?tla=C9300; IPA: Letter-by-letter, Greek loan read as in row ⲕⲏⲧⲟⲥ keːtos
   }
 };

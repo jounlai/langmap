@@ -500,6 +500,12 @@ WORDS.round = {
     vot: "plain",
     chy: "plain",
     ie: "rotundus",
+    es_sgl: "rotundus",
+    goh: "plain",
+    gmh: "plain",
+    el_kath: "plain",
+    pi: "plain",
+    pi_edu: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -959,5 +965,11 @@ WORDS.round = {
     vot: ["ümmärkõin", "ˈymːærkɤin"],  // Vadja keele sõnaraamat (EKI), s.v. ümmärkõin "ümmärkõin Kett. K P M Kõ Lu Li J … ümmargune | vn круглый M leipä om mokom ümmärkõ·in" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=ümmärkõin&F=M; IPA: Row orthography: ü = y, mm = mː, ä = æ, õ = ɤ; Wiktionary ümmerkäin /ˈymːærkæi̯n/ agrees on structure
     chy: ["aʼkó", "aʔkó"],  // Cheyenne Dictionary (Chief Dull Knife College) "-a'kó vii. globular, round. Variant: -a'ó2. É-á'ko. It is round." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ʼ = ʔ, vii stem
     ie: ["rond", "rond"],  // Appendix:Interlingue Swadesh list "round | rond" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Monosyllable, regular orthography
+    es_sgl: ["redondo", "reˈðondo"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "echado, redondo como una bola." https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row rule (initial r trill as /r/ like perro /ˈpero; intervocalic d=ð as piedra)
+    goh: ["sinwel", "ˈsinwel"],  // Köbler, Althochdeutsches Wörterbuch (koeblergerhard.de) "sinwel* 18, sinawel*, sinuwel*, ahd., Adj.: nhd. rund ... ne. round (Adj.); ÜG.: lat. ... rotundus Gl, teres Gl" https://www.koeblergerhard.de/ahd/ahd_s.html; IPA: row orthography (initial stress, w=w, as wurzala /ˈwurtsala)
+    gmh: ["sinwel", "ˈsinwəl"],  // Köbler, Althochdeutsches Wörterbuch, s.v. sinwel (W.: continuation) "W.: mhd. sinwel, sinewel, Adj., rund" https://www.koeblergerhard.de/ahd/ahd_s.html; IPA: row rule unstressed e=ə (himel /ˈhiməl)
+    el_kath: ["στρογγύλος", "stroŋˈɡilos"],  // LSJ via Wiktionary Ancient Greek 'στρογγύλος' "# spherical, round ... Descendants: el στρογγυλός" https://en.wiktionary.org/wiki/στρογγύλος; IPA: row modern-reading rule (γγ=ŋɡ, υ=i, accent kept)
+    pi: ["वट्ट", "vaʈːa"],  // PTS Pali-English Dictionary (DSAL) "Vaṭṭa1 (adj.-nt.) ... 1. round, circular; (nt.) circle PvA 185" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vaṭṭa&searchhws=yes; IPA: row rule ṭṭ=ʈː (वुट्ठि /vuʈːʰi)
+    pi_edu: ["vaṭṭa", "vaʈːa"],  // PTS Pali-English Dictionary (DSAL) "Vaṭṭa1 (adj.-nt.) ... 1. round, circular" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vaṭṭa&searchhws=yes; IPA: row rule ṭṭ=ʈː (vuṭṭhi /vuʈːʰi)
   }
 };

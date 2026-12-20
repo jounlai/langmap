@@ -666,6 +666,8 @@ WORDS.come = {
     vo: "gwem",
     ik: "plain",
     ale: "plain",
+    cop: "plain",
+    it_dan: "gwem",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1306,5 +1308,7 @@ WORDS.come = {
     vo: ["kömön", "køˈmøn"],  // Wood, Dictionary of Volapük (1889), archive.org dictionaryofvola00woodiala; also Hand-book of Volapük (Wikisource) "Kömön: to come; to arrive (OCR 'Kbmbn : to come ; to arrive')" https://archive.org/details/dictionaryofvola00woodiala; IPA: regular Volapük orthography, final-syllable stress (cf. fidön /fiˈdøn/)
     ik: ["aggiqtuq", "aɣːiqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "aggiq- vi. to come. Syn: qaġaiñ-. ... come, to ~ vi. aggiq-" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row shows verbs in 3sg -tuq (sing atuqtuq); gg → ɣː as row itigguuraq /itiɣːuːʐaq/
     ale: ["aqalix", "aqalix"],  // UCLA Phonetics Lab Archive, Aleut (Eastern) word list 1996, entry 94 "94 aqalix | haqal | come, approach" http://archive.phonetics.ucla.edu/Language/ALE_EASTERN/ale_eastern_word-list_1996_01.html; IPA: row verb form -lix (eat inulix /inulix/); letters = IPA
+    cop: ["ⲉⲓ", "i"],  // Coptic Dictionary Online, entry C825 "ⲉⲓ V 'come, go' (S ⲉⲓ, B ⲓ); TLA etym 'to come; to return'" https://coptic-dictionary.org/entry.cgi?tla=C825; IPA: Sahidic digraph ⲉⲓ = /i/ (Bohairic spells the same word ⲓ)
+    it_dan: ["venire", "veˈnire"],  // Dante, Divina Commedia (Project Gutenberg #1000) "Inf. XVI 'venir notando una figura in suso'" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Row infinitive style (manˈdʒare)
   }
 };

@@ -910,6 +910,7 @@ WORDS.bread = {
     maw: "plain",
     dru: "panis",
     bnn: "panis",
+    pi_edu: "other",
   },
   family2: {
     maw: "braud",
@@ -1770,5 +1771,6 @@ WORDS.bread = {
     maw: ["paanu / bɔrɔbɔrɔ", "paːnu / bɔrɔbɔrɔ"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "paanu Twi paanoo syn bɔrɔbɔrɔ n bread; bɔrɔbɔrɔ English Hausa burodi syn paanu n bread"; IPA: Row rules (double vowel=ː). Two synonyms with different origins: paanu < Twi paanoo (Portuguese pão), bɔrɔbɔrɔ < Hausa burodi (English bread)
     dru: ["pange", "paŋə"],  // 原住民族語言線上詞典, 霧台魯凱語 "pange | 霧台魯凱語 | 麵包；餅" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules ng→ŋ, e→ə
     bnn: ["paang", "paaŋ"],  // 原住民族語言線上詞典, 郡群布農語 "paang | 郡群布農語 | 麵包-借詞" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule ng→ŋ; long vowels written double as in row ngaan /ŋaan
+    pi_edu: ["pūva", "puːva"],  // PTS Pali-English Dictionary s.v. pūva; same word as pi row पूव "pūva: a cake, baked or fried"; IPA: Same IPA as pi row's bread cell पूव /puːva/
   },
 };

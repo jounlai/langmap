@@ -688,6 +688,11 @@ WORDS.grass = {
     pmt: "plain",
     niu: "plain",
     chy: "plain",
+    txb: "plain",
+    xto: "plain",
+    p_toc: "plain",
+    arc: "plain",
+    he_mis: "plain",
   },
   family2: {
     pt: "plain",
@@ -1346,5 +1351,10 @@ WORDS.grass = {
     pmt: ["taru", "taru"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "MP.TALU.1 | Taru | Weeds, herbage, grass | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
     niu: ["mōtie", "moːtie"],  // POLLEX, Niue, Sperlich (Sph) "PN.MUTIE | Mootie | Grass (generic term) | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: doubled vowel = long vowel, macron as in the row
     chy: ["hoxoʼȯhtsévóʼėstse", "hoxoʔohtsévóʔestse"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx hoxo'ȯhtsévó'ėstse \ps ni \ge grass \cf mo'ē'ėstse \sd plants"; IPA: Row rule; same stem as the row's green hoxoʼȯhtsévo → hoxoʔohtsévo
+    txb: ["𑀅𑀢𑀺𑀬𑁄", "atijo"],  // en.wiktionary atiyo (Tocharian B), Adams 2013 s.v. atiyo pp. 9-10 "atiyo (Tocharian B) Noun (f): grass"; IPA: Row's Brahmi translit rule (y→j, o→o as 𑀬𑁄𑀓𑁆 /jok/)
+    xto: ["𑀆𑀢𑀺", "aːti"],  // en.wiktionary āti (Tocharian A); Adams 2013 s.v. atiyo pp. 9-10 "āti (Tocharian A) Noun (f): grass. From Proto-Tocharian *ātŭyā"; IPA: Row translit rule ā→aː
+    p_toc: ["*ātŭyā", "aːtujaː"],  // en.wiktionary Reconstruction:Proto-Tocharian/ātŭyā, citing Adams 2013 s.v. atiyo pp. 9-10 "*ātŭyā Noun (f): grass. Descendants: Tocharian A āti, Tocharian B atiyo"; IPA: Row rule: ā→aː, ŭ→u (as *pŭwār /puwaːr/), y→j
+    arc: ["עִסְבָּא", "ʕisbaː"],  // Jastrow, Dictionary of the Targumim, Talmud Babli and Yerushalmi (via Sefaria lexicon) s.v. עִסְבָּא "עִסְבָּא = h. עֵשֶׂב, herb, plants. Targ. Gen. I, 29. Targ. Ps. XXXVII, 2. Ib. XC, 5"; IPA: Pointed form read like the row's מַיָּא /majjaː/, אִמָּא /ʔimmaː/ (emphatic -aː)
+    he_mis: ["עשב", "ˈʕesev"],  // Jastrow (Sefaria lexicon) s.v. עֵשֶׂב "עֵשֶׂב (b. h.) herb, plant, grass. Gen. R. s. 10 ... Kil. V, 7"; IPA: Row convention: segholate stress and spirant b→v as ספר /ˈsefer/, כלב /kelev/; ע→ʕ as עוף /ʕof/
   }
 };

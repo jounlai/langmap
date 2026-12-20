@@ -713,6 +713,7 @@ WORDS.leaf = {
     vo: "bladaz",
     chy: "plain",
     ik: "plain",
+    p_sit: "lap",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1398,5 +1399,6 @@ WORDS.leaf = {
     vo: ["bled", "bled"],  // vo.wiktionary entry bled (Wörterbuch der Weltsprache gloss); en.wiktionary leaf (part of a plant) translations "vöd=bled | pron=bled | WW=Blatt.; compounds bimabled 'tree leaf'; en.wikt leaf (part of a plant): Volapük: bled" https://vo.wiktionary.org/wiki/bled; IPA: Dictionary pronunciation field
     chy: ["vehpȯtse", "vehpotse"],  // Cheyenne Dictionary (Chief Dull Knife College) "vehpȯtse ni. leaf, flower. primarily means 'leaf' but sometimes is extended to mean 'flower'. Plural véhpotȯtse" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ȯ written o (ameʼhahtȯtse ameʔhahtotse)
     ik: ["akutuqpalik", "akutuqpalik"],  // en.wiktionary akutuqpalik (Inupiaq) "akutuqpalik noun (dual akutuqpallak, plural akutuqpalgich): leaf" https://en.wiktionary.org/wiki/akutuqpalik; IPA: Regular Inupiaq orthography as the row reads it; all letters have their IPA value
+    p_sit: ["*lap", "lap"],  // en.Wiktionary Reconstruction:Proto-Sino-Tibetan/lap; Proto-Tibeto-Burman *s-lap (Matisoff, STEDT); OC 葉 *l[a]p (Baxter–Sagart) "Proto-Tibeto-Burman: *s-lap (Matisoff, STEDT) ... # leaf # leaf-like thing" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/lap; IPA: row copies reconstruction letters
   }
 };

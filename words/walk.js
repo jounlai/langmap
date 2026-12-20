@@ -579,6 +579,9 @@ WORDS.walk = {
     smn: "plain",
     cro: "plain",
     mrq: "plain",
+    akk: "halak",
+    sux: "plain",
+    fro: "markon",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1128,5 +1131,8 @@ WORDS.walk = {
     smn: ["väzziđ", "ˈvædzːið"],  // Giellatekno dict-smn-fin / dict-fin-smn (Sátni), V_smnfin.xml "väzziđ — kävellä (fin-smn: kävellä → väzziđ, vazâččiđ)" https://github.com/giellalt/dict-smn-fin; IPA: Row orthography rules: ä→æ, zz→dzː (NEL puzzâ p u dzː ɐ), đ→ð, initial stress
     cro: ["díile", "díːle"],  // Crow Dictionary (dictionary.crowlanguage.org) quick search "walk: díile, awanníile, basée ...; díile — to walk" https://dictionary.crowlanguage.org/; IPA: Row's Crow orthography rules: doubled vowel → ː, accent kept (duushé duːʃé)
     mrq: ["heʻe", "heʔe"],  // IDS Marquesan 'walk' heé (first form); POLLEX-Online Marquesas (Dordillon) "Heʔe. Heke (Ua Pou) (Lch). | Go (I). Aller, s'en aller, marcher, fuir, s'éloigner, partir (Lch). | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: ʻ = ʔ as in the row
+    akk: ["𒀀𒆷𒆪𒌝", "alaːkum"],  // English Wiktionary alākum (Akkadian), refs CAD/CDA via entry; cuneiform spelling a-la-ku-um from the entry "alākum: to go, move, proceed; to come; to move about, walk about … phon=𒀀𒆷𒆪𒌝 a-la-ku-um" https://en.wiktionary.org/wiki/al%C4%81kum; IPA: Normalised alākum; spelled and transcribed exactly as the row's existing 'go' cell (𒀀𒆷𒆪𒌝 /alaːkum/). The basic Akkadian verb of going on foot; same word as 'go'.
+    sux: ["𒁺", "du"],  // English Wiktionary Sumerian 𒁺 (du / g̃en) "𒁺 du (imperfective singular), g̃en (perfective): to come, go, move about" https://en.wiktionary.org/wiki/%F0%92%81%BA; IPA: Imperfective reading du, the same as the row's existing 'go' cell (𒁺 /du/); Sumerian has no separate walk verb in the source
+    fro: ["marchier", "marˈtʃjer"],  // English Wiktionary Old French marchier (kaikki.org Old French extract) "marchier: to walk; to travel by foot" https://en.wiktionary.org/wiki/marchier; IPA: Row's Old French spelling rule: ch=tʃ (chat /tʃat/), -ier=ˈjer (mangier /manˈdʒjer/)
   }
 };

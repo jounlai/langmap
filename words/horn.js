@@ -605,6 +605,9 @@ WORDS.horn = {
     fkv: "sarwe",
     chy: "plain",
     ik: "plain",
+    orv: "ragas",
+    pura: "sarwe",
+    pban: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1187,5 +1190,8 @@ WORDS.horn = {
     fkv: ["sarvi", "ˈsɑrʋi"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "horn (subst.) 1. (subst.) sarvi 2. (subst.) torvi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=horn; IPA: Row orthography: a = ɑ, v = ʋ (vesi ˈʋesi)
     chy: ["vévėstse", "vévestse"],  // Cheyenne Dictionary (Chief Dull Knife College) "vévėstse na. antler, horn. ... Plural véveto" https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: voiceless ė written e (mȯxeʼėstooʼo moxeʔestoːʔo)
     ik: ["nagruk", "naɣʐuk"],  // en.wiktionary nagruk (Inupiaq) "nagruk noun (dual nagruuk, plural nagruich): antler, horn. Nagruich atuġnaqtut kuvram saatqutaiñun." https://en.wiktionary.org/wiki/nagruk; IPA: Row orthography: g = ɣ (igniq iɣniq), r = ʐ (niġiruq niʁiʐuq)
+    orv: ["рогъ", "roɡŭ"],  // en.Wiktionary Proto-Slavic (Derksen EDSIL 438; Vasmer) descendants: orv рогъ; OCS рогъ 'horn' (GORAZD) "** ... # horn" IPA: row rule (котъ kotŭ)
+    pura: ["*śarwe", "ɕarwe"],  // en.Wiktionary Reconstruction:Proto-Uralic/śarwe citing UEW, Aikio 2016, HPUL, Uralonet 978 "# antler, horn ... May have replaced *aŋtɜ 'horn' in all European branches" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/śarwe; IPA: row rule ś→ɕ (*śilmä ɕilmæ, *śata ɕata)
+    pban: ["*mʊ̀céngò", "mʊ̀cénɡò"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 555 (via en.Wiktionary Reconstruction:Proto-Bantu/mʊ̀céngò) "{{bnt-noun|3|4}} # horn" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/mʊ̀céngò; IPA: row writes g as ɡ (*ìbɪ̀ngʊ̀ ìbɪ̀nɡʊ̀)
   }
 };

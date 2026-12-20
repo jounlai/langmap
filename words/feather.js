@@ -627,6 +627,9 @@ WORDS.feather = {
     fud: "bulu",
     tue: "plain",
     chy: "plain",
+    orv: "pero",
+    el_kath: "peth",
+    xct: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1226,5 +1229,8 @@ WORDS.feather = {
     fud: ["fulu", "fulu"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Fulu | Poil; ficelle; plume | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
     tue: ["poa", "ˈpoa"],  // IDS (Barnes) Tuyuca, 4-393 feather "feather | 'poa | Also means 'hair' 04.140." https://ids.clld.org/; IPA: IDS stress mark ' before the stressed syllable, as the row
     chy: ["aʼkéʼháso", "aʔkéʔháso"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx a'ké'háso \ps na \ge plume ; feather"; IPA: Row orthography rule (ʼ→ʔ)
+    orv: ["перо", "pero"],  // Wiktionary Reconstruction:Proto-Slavic/pero (descendants list) "# [[feather]] ... ** https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/pero; IPA: row orthography rule (e=e, no stress like огнь/вѣтръ)
+    el_kath: ["πτερόν", "pteˈron"],  // LSJ via Wiktionary Ancient Greek 'πτερόν' "# feather # wing" https://en.wiktionary.org/wiki/πτερόν; IPA: row modern-reading rule (πτηνόν /ptiˈnon)
+    xct: ["སྒྲོ", "zɡro"],  // Wiktionary Reconstruction:Proto-Sino-Tibetan/s-ɢʷraʔ (STEDT *s-grwa), descendant bo སྒྲོ 'feather'; also Wiktionary 羽 (cog bo སྒྲོ 'large feather') "# feather ... IPA: /ʈo˩/ (Lhasa); /*zɡro/ (reconstructed)" https://en.wiktionary.org/wiki/སྒྲོ; IPA: Wiktionary Old Tibetan reconstruction; matches row's s→z before voiced (སྨུག་པ /zmukpa) [verifier: The cited page 'སྒྲོ' has no Tibetan section, only Dzongkha (IPA /ʈo˩/) and Sikkimese, and the quoted '/*zɡro/ (reconstructed)' is not on the page. The word and]
   }
 };

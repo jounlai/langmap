@@ -658,6 +658,9 @@ WORDS.tail = {
     fud: "siku",
     chy: "plain",
     ik: "plain",
+    orv: "xvost",
+    cop: "plain",
+    psem: "danab",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1295,5 +1298,8 @@ WORDS.tail = {
     fud: ["siku", "siku"],  // POLLEX (Biggs), East Futuna "Siku — Tail, end (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
     chy: ["hehéváʼxe", "hehéváʔxe"],  // Cheyenne Dictionary (Fisher et al.), entry hehévá'xe (page 03, after e3583) "hehévá'xe ni. tail, tailbone, oxtail (piece of meat). Etym: cf *neso·wi 'my tail (of quadruped)'" https://www.cheyennelanguage.org/dictionary/lexicon/03.htm; IPA: row rule: ' → ʔ, x = /x/ (cf. orange heóvemáʼxeme /heóvemáʔxeme/)
     ik: ["pamiuq", "pamiuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "pamiuq n. tail (of animals, not birds or fish)." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography
+    orv: ["хвостъ", "xvostŭ"],  // Wiktionary "** IPA: row rule (громъ /ɡromŭ),
+    cop: ["ⲥⲁⲧ", "sat"],  // Coptic Dictionary Online C3760 (Crum CD 358b) "ⲥⲁⲧ (S, B), N, 'tail'; Egyptian sd 'Schwanz'" https://coptic-dictionary.org/entry.cgi?tla=C3760; IPA: row letter-value rule (ⲧⲁⲡ /tap)
+    psem: ["*ḏanab-", "ðanab"],  // Wiktionary Reconstruction:Proto-Semitic/ḏanab- (SED I 60–61 No. 64) "# tail ... {{R:sem-pro:SED|volume=1|pages=60–61 Nr. 64}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/ḏanab-; IPA: row rule ḏ=ð (*ʔuḏn- /ʔuðn)
   }
 };

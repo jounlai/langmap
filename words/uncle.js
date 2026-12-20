@@ -667,6 +667,7 @@ WORDS.uncle = {
     cr: "split",
     lld: "unknown",
     lad: "one",
+    pi: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1276,5 +1277,6 @@ WORDS.uncle = {
     cr: ["ᓅᐦᒑᐑᐢ", "noːhtʃaːwiːs"],  // itwêwina (CW, MD, AECD): nôhcâwîs 'my paternal uncle'; nisis maternal uncle "nôhcâwîs — my father's brother, my paternal uncle CW; nisis — my mother's brother, my maternal uncle CW" https://itwewina.altlab.app/search?q=ohcâwîs; IPA: SRO → IPA; split: father's brother shown, nisis in note [verifier: Same syllabics fix as crk: wî must be ᐑ, not ᐄ.]
     lld: ["berba", "ˈberba"],  // English Wiktionary (kaikki) Ladin berba, tagged Gherdëina "berba m (Gherdëina) uncle" https://en.wiktionary.org/wiki/berba; IPA: Regular Ladin orthography, penultimate stress as row (ˈpere, ˈbever)
     lad: ["tío", "ˈtio"],  // Diksionario de Ladinokomunita (Orgun & Tinoco), https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf "tío, tíyo (m): uncle. Eg.: Uno ke vino a darmos konsolasion era 'Tio Solomon'."; IPA: regular orthography; stress from written accent [verifier: Confirmed: 'tío, tíyo (m): uncle.' The reverse index also has 'uncle: tío, tíyo'. Only the URL is added.]
+    pi: ["मातुल", "maːtula"],  // PTS Pali-English Dictionary (DSAL), p. 528 "Mātula [cp. Epic Sk. mātula & semantically Lat. matruus] a mother's brother, an uncle J i.225; DhA i.15; PvA 58, 60" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=m%C4%81tula&searchhws=yes&matchtype=exact; IPA: Same as pi_edu mātula maːtula; Devanagari per row
   },
 };

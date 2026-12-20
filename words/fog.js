@@ -585,6 +585,8 @@ WORDS.fog = {
     vo: "fog",
     chy: "plain",
     fra_jer: "plain",
+    it_dan: "nebhos",
+    ko_em: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1135,5 +1137,7 @@ WORDS.fog = {
     vo: ["fog", "foɡ"],  // vo.wiktionary entry fog (Wörterbuch der Weltsprache gloss); en.wiktionary fog translations "vöd=fog | pron=foɡ | WW=Nebel.; en.wikt fog: Volapük: fog" https://vo.wiktionary.org/wiki/fog; IPA: Dictionary pronunciation field
     chy: ["maʼēno", "maʔeno"],  // Cheyenne Dictionary (Chief Dull Knife College) "ma'ēno énėhpoése vai. It is foggy. ... Some people just say ma'ēno for fog." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention: ʼ = ʔ, ē written e (hoʼēsta hoʔesta)
     fra_jer: ["bliâse", "bʎɑːz"],  // en.wiktionary bliâse (Norman, labelled Jersey); fog translations "bliâse — (Jersey, weather) fog; fog translations: Norman: bliâse f (Jersey), breune f (Guernsey)" https://en.wiktionary.org/wiki/bliâse; IPA: Row orthographic reading: bli = bʎ (bliu bʎø), circumflex vowel long (caûque koːk), final -se = z
+    it_dan: ["nebbia", "ˈnebbja"],  // Dante, Divina Commedia (Inferno), Project Gutenberg #1012 "per l’aere nero e per la nebbia folta." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: row rule (geminates doubled, i before vowel = j, as piova /ˈpjɔva)
+    ko_em: ["안개", "anɡɛ"],  // 우리말어휘역사사전 s.v. 안개 "한눈에 보는 어휘 역사: 안개 15 16 17 18 19 20" https://kdict.korean.go.kr/history/main/searchResult?searchWord=안개; IPA: row rule ㅐ=ɛ, medial ㄱ=ɡ (무지게 /mudʑiɡe, 모래 /moɾɛ)
   }
 };

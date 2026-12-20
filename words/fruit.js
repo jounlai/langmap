@@ -600,6 +600,10 @@ WORDS.fruit = {
     lad: "fructus",
     smn: "plain",
     gcr: "fructus",
+    la_late: "fructus",
+    el_kath: "plain",
+    orv: "plain",
+    ptrk: "yemis",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1167,5 +1171,9 @@ WORDS.fruit = {
     lad: ["fruta", "fɾuta"],  // Diksionario de Ladinokomunita, Djudeo-Espanyol a Inglez (Orgun & Tinoco) "fruta: fruit." https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular Aki Yerushalayim orthography, row style (madɾe)
     smn: ["heeđâlm", "ˈheːðɐlm"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "hedelmä → heeđâlm (smn, N)" https://satni.org/; IPA: row rules: ee=/eː/, đ=/ð/, â=/ɐ/, initial stress (cf. čeelhišm /ˈtʃeːlhiʃm/, uuđâs /ˈuːðɐs/)
     gcr: ["fri", "fʁi"],  // English Wiktionary fri (Guianese Creole), citing Barthelemi 1995 Dictionnaire créole guyanais–français p. 88 "From French fruit. Noun: fruit" https://en.wiktionary.org/wiki/fri; IPA: row orthography rule r → ʁ (cf. arkansyèl /aʁkãsjɛl/)
+    la_late: ["fructus", "ˈfruktos"],  // Georges / Lewis & Short via Logeion; en.Wiktionary fructus (sense 'produce, fruit', Vulgate PRO 31:16 quote) "frūctus, ūs, m. ... [[produce]], [[product]], [[fruit]] — Vulgate: 'de fructu manuum suarum'" https://en.wiktionary.org/wiki/fructus; IPA: row rule: long ū→u, final -us→-os (ursus ˈorsos)
+    el_kath: ["καρπός", "karˈpos"],  // LSJ via Logeion (s.v. καρπός) "καρπός (A), ὁ, fruit" https://anastrophe.uchicago.edu/logeion-api/detail?w=καρπός; IPA: row Modern Greek reading; stress on accented syllable
+    orv: ["плодъ", "plodŭ"],  // en.Wiktionary Proto-Slavic (Vasmer плод) descendants: orv плодъ "** IPA: row rule
+    ptrk: ["*jēmiĺč", "jeːmiʎtʃ"],  // Clauson p.938 (yémiş); Räsänen p.197; WOT I 417–418 — via en.Wiktionary Reconstruction:Proto-Turkic/yēmilᶴč "# fruits — Uzbek yemish, Kazakh жеміс" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yēmilᶴč; IPA: row writes lᶴ as ĺ/ʎ and y as j (*baĺč baʎtʃ)
   }
 };

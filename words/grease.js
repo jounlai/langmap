@@ -555,6 +555,9 @@ WORDS.grease = {
     mrq: "plain",
     pmt: "plain",
     tue: "plain",
+    txb: "plain",
+    p_dra: "plain",
+    cop: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1084,5 +1087,8 @@ WORDS.grease = {
     mrq: ["kao", "kao"],  // IDS Marquesan 'grease, fat' kao; POLLEX-Online Marquesas (Dordillon) "Kao | Huile, graisse, sauce, jus | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter, as the row
     pmt: ["hinu", "hinu"],  // POLLEX-Online Tuamotu (Stimson); IDS Tuamotuan 'grease, fat' ŋako; ŋao; havene; hinu "Hinu | Oil, grease, fat | (Stn)" https://pollex.org.nz/language/tuamotu/; IPA: Letter-by-letter
     tue: ["ʉse", "ɨˈse"],  // IDS (Barnes) Tuyuca, 5-791 grease, fat "grease, fat | ɨ'se" https://ids.clld.org/; IPA: IDS stress mark; row writes ɨ as ʉ in the surface (sʉ̃bẽ sɨ̃ˈbẽ)
+    txb: ["𑀱𑁆𑀫𑀭𑁂", "ʂmare"],  // en.wiktionary ṣmare (Tocharian B), ref. V. Mair, 'Tocharian words for oil', Language Log 2022 "ṣmare Noun: oil, grease (Adjective: smooth)"; IPA: Row rule ṣ→ʂ (xto 𑀱𑁆𑀢𑀸𑀫𑁆 /ʂtaːm/)
+    p_dra: ["*ney", "nej"],  // en.wiktionary Reconstruction:Proto-Dravidian/ney, refs DL p. 529, DED (DEDR) ney p. 334, Southworth "*ney: (Krishnamurti) oil, ghee; (Southworth) animal fat"; IPA: Row convention y→j (*nāy /naːj/)
+    cop: ["ⲱⲧ", "oːt"],  // Coptic Dictionary Online (TLA) C5571 ⲱⲧ "ⲱⲧ N 'fat'"; IPA: Row convention ⲱ→oː
   }
 };

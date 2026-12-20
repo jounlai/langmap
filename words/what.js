@@ -704,6 +704,8 @@ WORDS.what = {
     fud: "haa",
     tkl: "haa",
     chy: "plain",
+    hit: "kwid",
+    arc: "ma",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1373,5 +1375,7 @@ WORDS.what = {
     fud: ["ā", "aː"],  // POLLEX-Online, East Futuna (Mfr) "HAA.1 [EO] Interrogative, "what?", "why?" | Aa | What?. EUV Aa: What?, why? (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: POLLEX doubled vowel = long vowel; row writes length with macron (pūsi /puːsi/)
     tkl: ["ā", "aː"],  // POLLEX-Online, Tokelauan (Sma) "HAA.1 [EO] Interrogative, "what?", "why?" | Aa | What? (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: doubled vowel = long; row writes length with macron (vakālele /vakaːlele/)
     chy: ["hénaaʼe", "hénaːʔe"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "hénaa'e pro. inan sg interrog What? ... Hénáá'e há'tóhe? What is that?" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row rule: aa → aː, ʼ → ʔ
+    hit: ["𒆪𒀉", "kʷit"],  // en.wiktionary 𒆪𒀉 and 𒆪𒅖 (Hittite) declension; Appendix:Hittite Swadesh list wrd012 kuit "𒆪𒀉 (ku-it): nominative/accusative neuter of 𒆪𒅖 'who, which (interrogative)'; broad transcription kʷít"; IPA: Source broad transcription kʷít, accent dropped as row writes /waːtar/
+    arc: ["מָה", "maː"],  // Jastrow (Sefaria lexicon) s.v. מָה ² "מָה ² ch. same (v. מָא) [= what? which?]. Targ. II Sam. XVIII, 23. Targ. Ex. XXXIII, 21"; IPA: Pointed qamets read aː as in the row's מַיָּא /majjaː/
   }
 };

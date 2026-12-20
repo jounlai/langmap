@@ -562,6 +562,11 @@ WORDS.many = {
     tsu: "managaz",
     pyu: "plain",
     chy: "plain",
+    xto: "plain",
+    txb: "plain",
+    gez: "plain",
+    cop: "plain",
+    gmh: "polhus",
   },
   family2: {
     sk: "managaz",
@@ -1097,5 +1102,10 @@ WORDS.many = {
     tsu: ["manʼi", "manʔi"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "manʼi | 多" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ
     pyu: ["sadru", "saɖu"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "sadru | 多" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma dr=ɖ (row tr=ʈ: tremekel /ʈəməkəɭ)
     chy: ["háesto", "háesto"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "háesto p. many. Antonym tȯhkomo. Category: quantity." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule
+    xto: ["𑀫𑀸𑀓𑁆", "maːk"],  // en.wiktionary māk (Tocharian A); Adams 2013 s.v. māka pp. 479-480 (via Reconstruction:Proto-Tocharian/mākā) "māk (Tocharian A) Adjective: 1. many, much 2. large" https://en.wiktionary.org/wiki/m%C4%81k; IPA: Row's Brahmi/translit rule: ā→aː (same word as the row's big cell 𑀫𑀸𑀓𑁆 /maːk)
+    txb: ["𑀫𑀸𑀓", "maːka"],  // en.wiktionary māka (Tocharian B); Adams 2013 pp. 479-480 "māka (Tocharian B) Adjective: many, much; large. Adverb: very much, a lot" https://en.wiktionary.org/wiki/m%C4%81ka; IPA: Row's translit rule ā→aː, final -a written with inherent vowel as in 𑀬𑀲𑀭 /jasar
+    gez: ["ብዙኅ", "bəzuχ"],  // en.wiktionary ብዙኅ (Ge'ez), ref. Dillmann Lexicon s.v. ብዙኅ "ብዙኅ Adjective: much; (people) many"; IPA: Row convention ኅ→χ (ኅብስት /χəbəst/), 6th-order ብ→bə, ዙ→zu
+    cop: ["ϩⲁϩ", "hah"],  // Coptic Dictionary Online (TLA) C7021 ϩⲁϩ "ϩⲁϩ N 'many, much'"; IPA: Row convention ϩ→h (ϩⲏ /heː/, ⲕⲁϩ /kah/)
+    gmh: ["vil", "fil"],  // Lexer, Mittelhochdeutsches Handwörterbuch III 348 (woerterbuchnetz lemma V03679) "vil — adj. adv. (Lexer 3,348,52)"; IPA: Row convention v→f (vogel /ˈfoɡəl/), short i
   }
 };

@@ -517,6 +517,14 @@ WORDS.hot = {
     smn: "kuuma",
     ik: "plain",
     pms: "calidus",
+    cop: "plain",
+    arc: "plain",
+    syc: "plain",
+    it_dan: "calidus",
+    el_kath: "plain",
+    la_late: "calidus",
+    ptrk: "isig",
+    ptai: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1001,5 +1009,13 @@ WORDS.hot = {
     smn: ["kume / paahâs", "ˈkume / ˈpaːhɐs"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "kuuma (A) → kume, paahâs" https://satni.org/; IPA: row rule: aa → aː, â → ɐ (cf. koolmâs /ˈkoːlmɐs/)
     ik: ["uunaqtuq", "uːnaqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "uunaq- vi. to be hot. ... hot, to be ~ vi. uunaq-." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: 3sg -tuq of a q-stem as row atuqtuq; uu → uː
     pms: ["càud", "kawt"],  // Sant'Albino, Gran dizionario piemontese-italiano (1859), 'Caod. add. Caldo'; modern spelling càud as used on pms.wikipedia (e.g. 'Turin': 'mèis pì càud') "Caod. add. Caldo, che ha calore ; contr. di freddo." https://archive.org/details/grandizionariopi00sant; IPA: modern spelling càud of Sant'Albino's caod; row final devoicing (frèid /frɛjt/, verd /vɛrt/) [verifier: OCR line confirmed: 'Caod. add. Caldo, che ha calore; contr. di freddo.' The modern spelling càud appears in current pms.wikipedia text, so the source note now ]
+    cop: ["ϩⲏⲙ", "heːm"],  // Coptic Dictionary Online, entry C6630 ϩⲙⲟⲙ "ϩⲙⲟⲙ V 'be hot, have fever'; stative ϩⲏⲙ† (S, F, L)" https://coptic-dictionary.org/entry.cgi?tla=C6630; IPA: Stative (qualitative) = 'is hot', used as the adjective; ϩ=h, ⲏ=eː as in row ϩⲏⲧ heːt
+    arc: ["חַמִּימָא", "ħammiːmaː"],  // Comprehensive Aramaic Lexicon, ḥmym A "ḥmym (ḥammīm) adj. hot — JLAtg, Gal, Sam, Syr, JBA…; TgJ Jos 9:12 לַחמַנָא כִיד חַמִים 'this bread … while it was hot'" https://cal.huc.edu/oneentry.php?lemma=xmym%20A&cits=all; IPA: Emphatic state like the row's קְרִירָא qəriːraː; CAL vocalization ḥammīm + -ā
+    syc: ["ܚܡܝܡܐ", "ħammiːmaː"],  // Comprehensive Aramaic Lexicon, ḥmym A (Syr) "ḥmym (ḥammīm) adj. hot — dialects incl. Syr; Peshitta Jos 9:12 ܗܢܐ ܠܚܡܢ ܟܕ ܚܡܝܡ" https://cal.huc.edu/oneentry.php?lemma=xmym%20A&cits=all; IPA: Emphatic -ā like row ܩܪܝܪܐ qarriːraː
+    it_dan: ["caldo", "ˈkaldo"],  // Dante, Divina Commedia (Project Gutenberg #1000) "'quando a' vapori, e quando al caldo suolo'; Inf. I 'in caldo e 'n gelo'" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Row style like freddo ˈfreddo
+    el_kath: ["θερμός", "θerˈmos"],  // LSJ (Perseus), θερμός "θερμός, ή, όν … hot, 'θ. λοετρά' Il.14.6" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=qermo/s1; IPA: Row's modern reading (ψυχρός psiˈxros, ξηρός ksiˈros)
+    la_late: ["calidus", "ˈkaledos"],  // Lewis & Short (Perseus), calidus "călĭdus (syncop. caldus) … [caleo, like fervidus, frigidus] warm, hot" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=calidus; IPA: Row's Late Latin rule as in frigidus ˈfriɡʲedos (short i → e, -us → -os); c before a unpalatalized
+    ptrk: ["*isig", "isiɡ"],  // Wiktionary Reconstruction:Proto-Turkic/isig, citing Clauson 1972 p. 246 "*isig adj 'hot' — From *isi- 'to become hot' + *-g. Further reading: Clauson (1972), 'isig', An Etymological Dictionary of pre-thirteenth-century Turkish, p. 246" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/isig; IPA: Row style: letters as IPA, g = ɡ (cf. *edgü edɡy)
+    ptai: ["*rwuːl", "rwuːl"],  // Wiktionary Thai ร้อน, citing Pittayaporn 2009 p. 429 "ร้อน — from Proto-Southwestern Tai *rɔːnꟲ⁴ 'hot', from Proto-Tai *rwuːlꟲ 'hot'. Ref: Pittayaporn (2009) The Phonology of Proto-Tai, p. 429" https://en.wiktionary.org/wiki/ร้อน; IPA: Row drops tone-category letters (cf. *ʰmaː, *praː)
   }
 };

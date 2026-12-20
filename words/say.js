@@ -639,6 +639,7 @@ WORDS.say = {
     niu: "plain",
     ckv: "plain",
     ie: "dicere",
+    ko_em: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1256,5 +1257,6 @@ WORDS.say = {
     niu: ["pehē", "peheː"],  // POLLEX (McEwen 1970; Sperlich 1997), Niue "Pehe — To say (McE); Pehee — to say (like this, direct speech) (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: Sperlich doubled vowel = long; row writes macron (fetū /fetuː)
     ckv: ["semanu", "səmanu"],  // 原住民族語言線上詞典 (噶瑪蘭語) "semanu = 說 (sanu 說)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e→ə; actor-focus form like quman/mimum
     ie: ["dir", "dir"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SAY#v.#dir#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: regular orthography (cf. row give dar /dar/)
+    ko_em: ["니르다", "niɾɯda"],  // 우리말어휘역사사전 s.v. 이르다1 '무엇이라고 말하다' "이르다 1 「동사」 무엇이라고 말하다. 한눈에 보는 어휘 역사: 니르다 15–20, 니ᄅᆞ다 15–20, 이르다 17–20" https://kdict.korean.go.kr/history/main/searchResult?searchWord=이르다; IPA: row style (구름 /kuɾɯm, 주다 /tɕuda)
   }
 };

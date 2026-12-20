@@ -578,6 +578,10 @@ WORDS.seed = {
     niu: "plain",
     ckv: "plain",
     bla: "plain",
+    xto: "plain",
+    fro: "sehmn",
+    it_dan: "sehmn",
+    zh_yuan: "tanay",
   },
   family2: {
     fr_class: "sehmn",
@@ -1123,5 +1127,9 @@ WORDS.seed = {
     niu: ["tega", "teŋa"],  // POLLEX (Sperlich 1997), Niue "Tega — Seed (of plants) (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: g = /ŋ/ as in row (lagi /laŋi)
     ckv: ["tissan", "tissan"],  // 原住民族語言線上詞典 (噶瑪蘭語) "tissan = 種子" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic (geminate as in issa /ˈissa)
     bla: ["kiníínoko", "kiníːnoko"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | kiníínoko | seed"; IPA: Row rule: double vowel → long, accent kept
+    xto: ["𑀰𑀓𑁆𑀢𑀸𑀮𑁆𑀬𑀺", "ɕəktaːʎi"],  // English Wiktionary Tocharian A śäktālyi (cf. TB śäktālye) "śäktālyi: seed" https://en.wiktionary.org/wiki/%C5%9B%C3%A4kt%C4%81lyi; IPA: Transliteration as the row does it: ś=ɕ (ɕəw), ä=ə, ā=aː, y=j [verifier: Confirmed: 'seed'. But this row writes ly as ʎ: right 𑀰𑀸𑀮𑁆𑀬𑀺 /ɕaːʎi/ (and TB ɕwaːʎaj). So the IPA becomes ɕəktaːʎi, not ɕəktaːlji.]
+    fro: ["semance", "səˈmãntsə"],  // English Wiktionary Old French semance (kaikki.org Old French extract) "semance (noun): seed" https://en.wiktionary.org/wiki/semance; IPA: Row rule: c before e = ts (cendre /ˈtsɛndrə/), nasal an = ãn (enfant /ẽnˈfãnt/), final -e = ə
+    it_dan: ["seme", "ˈseme"],  // Dante, Divina Commedia, Purgatorio XVI.114 (Project Gutenberg #1000) "ch'ogn' erba si conosce per lo seme" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Italian orthography as used in the row (pane /ˈpane/, nero /ˈnero/)
+    zh_yuan: ["種", "tʂuŋ"],  // 韻典網 ytenx 中原音韻: 種 in 腫小韻, 照母, 東鍾合, 上聲 "種 中原音韻腫小韻 … 聲母 照 韻母 東鍾合" https://ytenx.org/trngyan/dzih/%E7%A8%AE/; IPA: Same initial and final (照, 東鍾合) as the row's 中 /tʂuŋ/. The row does not write tones.
   }
 };

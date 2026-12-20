@@ -541,6 +541,10 @@ WORDS.wash = {
     ckv: "plain",
     chy: "plain",
     hai: "plain",
+    orv: "myti",
+    pi_edu: "dhauvati",
+    cop: "plain",
+    ko_em: "sista",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1050,5 +1054,9 @@ WORDS.wash = {
     ckv: ["melinaw", "məlinaw"],  // 原住民族語言線上詞典 (噶瑪蘭語) "melinaw = 洗; linawan = 洗（碗）的工作或任務" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e→ə
     chy: ["nėšeʼhan", "neʃeʔhan"],  // Cheyenne Dictionary (cheyennelanguage.org cheydicy.db) "\lx nėše'han \ps vti \ge wash \de wash s.t. ; wash s.o."; IPA: Row rule: ė → e, š → ʃ, ʼ → ʔ (as snake šéʼšenovȯtse → ʃéʔʃenovotse)
     hai: ["dlán", "dlán"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng) "<l pos="V">dlán</l> <lc>v</lc> for S to wash O, rinse O"; IPA: Row orthography rule (d unaspirated, as dál → dál)
+    orv: ["мꙑти", "mɨti"],  // Wiktionary Reconstruction:Proto-Slavic/myti "# to [[wash]] ... ** https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/myti; IPA: row rule ꙑ=ɨ (мꙑ /mɨ)
+    pi_edu: ["dhovati", "dʱoːvati"],  // PTS Pali-English Dictionary (DSAL) "Dhovati [Sk. dhāvati] to rinse, wash, cleanse, purify Vin ii.208" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=dhovati&searchhws=yes; IPA: same as pi row धोवति /dʱoːvati
+    cop: ["ⲉⲓⲱ", "ejoː"],  // Coptic Dictionary Online C871 (Crum CD 75ab) "ⲉⲓⲱ (S), V, 'wash'; Egyptian jꜥi̯ 'waschen'" https://coptic-dictionary.org/entry.cgi?tla=C871; IPA: row rule ⲉⲓ before vowel = ej (ⲉⲓⲟⲙ /ejom), ⲱ=oː
+    ko_em: ["싯다", "sit̚t͈a"],  // 우리말어휘역사사전 s.v. 씻다; 우리말샘 옛말 "한눈에 보는 어휘 역사: 싯다 15 16 17 18 19, 씻다 17 18 19 20 / ‘씻다’의 옛말" https://kdict.korean.go.kr/history/main/searchResult?searchWord=씻다; IPA: row style (먹다 /mək̚t͈a)
   }
 };

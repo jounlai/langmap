@@ -707,6 +707,9 @@ WORDS.what = {
     hit: "kwid",
     arc: "ma",
     th_isan: "plain",
+    lg: "kwid",
+    kg: "plain",
+    umb: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1379,5 +1382,8 @@ WORDS.what = {
     hit: ["𒆪𒀉", "kʷit"],  // en.wiktionary 𒆪𒀉 and 𒆪𒅖 (Hittite) declension; Appendix:Hittite Swadesh list wrd012 kuit "𒆪𒀉 (ku-it): nominative/accusative neuter of 𒆪𒅖 'who, which (interrogative)'; broad transcription kʷít"; IPA: Source broad transcription kʷít, accent dropped as row writes /waːtar/
     arc: ["מָה", "maː"],  // Jastrow (Sefaria lexicon) s.v. מָה ² "מָה ² ch. same (v. מָא) [= what? which?]. Targ. II Sam. XVIII, 23. Targ. Ex. XXXIII, 21"; IPA: Pointed qamets read aː as in the row's מַיָּא /majjaː/
     th_isan: ["หยัง", "ɲaŋ˨˦"],  // esan108.com (ดร.ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary 'หยัง ɲ a ŋ ˨˦' "หยัง [หยัง] แปลว่า อะไร หยัง ภาษาอังกฤษ : what?, why?" https://esan108.com/dict/view/หยัง; IPA: Typhoon IPA
+    lg: ["ki", "tʃi"],  // English-Luganda dictionary (2008) "what ki" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule [verifier: Found 'what ki'. The row writes k before i as tʃ (ekizinga → etʃizinɡa, ekibala → etʃibala, omukira → omutʃira), so the IPA becomes tʃi.]
+    kg: ["nki", "nki"],  // Bentley, Dictionary and Grammar of the Kongo Language (1887), English–Kongo part "What, pron., nki, nkia (before a noun). … nki kifwa? what is it worth?" https://archive.org/details/dictionarygramma00bent; IPA: Row orthography rule
+    umb: ["nyi", "ɲi"],  // Stover, Observations upon the Grammatical Structure and Use of the Umbundu (1885); Pereira 1894 'nhi, ndati ou ndeti, que?' "The adverbials are nyi, what or why; and ndati or ndeti, what or how. … Walinga nyi, you are doing what?" https://archive.org/details/observationsupo00stovgoog; IPA: Row rule ny = ɲ (nyoka → ɲoka)
   }
 };

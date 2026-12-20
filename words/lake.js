@@ -640,6 +640,8 @@ WORDS.lake = {
     txb: "leymo",
     hit: "plain",
     zh_jh: "hu",
+    ar_lb: "buhayra",
+    sg: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1246,5 +1248,7 @@ WORDS.lake = {
     txb: ["𑀮𑁆𑀬𑀫𑁆", "ljam"],  // IE-CoR, Tocharian B, 'lake' "lyam | lʲəmə | lʲəm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration (y = j)
     hit: ["𒇻𒇷𒅖", "luːlis"],  // IE-CoR, Hittite, 'lake' (citing CHD L-N 80-82) "lūli- | native lu-li-iš | Cf. CHD L-N 80-82 for attestations and discussion." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: signs lu-li-iš; nom. sg. -s and length from the lemma lūli-, row style (𒅖𒆠𒅖 iskis)
     zh_jh: ["湖", "xu˩˧"],  // lexibank liusinitic (Liu et al. 2007), Nanjing "Nanjing,55_lake,xu¹³,湖" https://github.com/lexibank/liusinitic; IPA: 陽平 13 → ˩˧ (row 蝴蝶 xu˩˧ tieʔ˥˥)
+    ar_lb: ["بحيرة", "bħajra"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "lake, n. bhaira (bheyra) p. bhairat" https://archive.org/details/cu31924026888903; IPA: Crow's first form bhaira (h = ḥ, as in the Arabic spelling).
+    sg: ["ngû", "ŋɡu"],  // SIL Webonary Sango dictionary; Taber & Samarin, A Dictionary of Sango (1965) "ngû 1: eau, ruisseau, lac; Taber: 'lake N: ngu N - means also water, river, rain, year'" https://cloud-api.webonary.org/v1/search/entry/sango?text=lac; IPA: Same word as the row's water ngu /ŋɡu/. Tone dropped.
   }
 };

@@ -573,6 +573,10 @@ WORDS.worm = {
     mag: "kita",
     mai: "kita",
     ff: "plain",
+    ar_lb: "dud",
+    ki: "plain",
+    sg: "plain",
+    mos: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1116,5 +1120,9 @@ WORDS.worm = {
     mag: ["कीड़ा", "kiːɽaː"],  // IE-CoR, Magahi WORM "Magahi | worm | kīḍā | कीडा | phon kiɽɑ" https://iecor.clld.org/; IPA: IE-CoR phon kiɽɑ (flap ɽ, i.e. ड़; spelled with nukta here); ई = iː, -ā = aː as the row
     mai: ["कीट", "kiːʈ"],  // IE-CoR, Maithili WORM "Maithili | worm | kīṭ | कीट | phon kiʈ" https://iecor.clld.org/; IPA: IE-CoR phon, ई = iː as the row
     ff: ["ngilngu", "ŋɡilŋɡu"],  // English Wiktionary Fula 'ngilngu' (kaikki Fula extract) "ngilngu noun — (Adamawa) worm; caterpillar" https://en.wiktionary.org/wiki/ngilngu; IPA: Regular orthography: ng = ŋɡ as row ngelooba ŋɡeloːba
+    ar_lb: ["دودة", "ˈduːde"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "worm, n. dudi p. dud; susi p. sus" https://archive.org/details/cu31924026888903; IPA: Crow's dudi, with final ta marbuta written -e as in the row (قهوة ˈʔahwe). Long ū follows the Arabic spelling.
+    ki: ["kĩgunyũ", "keɣuɲo"],  // T. G. Benson, Kikuyu–English Dictionary (1964), archive.org "kigunyü, i-, n. (II), maggot; worm, grub." https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Row conventions: ĩ = e, ũ = o (maitũ maito), g = ɣ, ny = ɲ. OCR ü = ũ; class-7 prefix kĩ-.
+    sg: ["sënë", "sɛnɛ"],  // SIL Webonary Sango dictionary "sënë [sɛ.nɛ] ver" https://cloud-api.webonary.org/v1/search/entry/sango?text=ver; IPA: Webonary's pronunciation sɛ.nɛ. Tone dropped.
+    mos: ["zãnzũuri", "zãnzũːri"],  // SIL Webonary Mooré dictionary "zãnzũuri: ver, chenille | worm, maggot, caterpillar" https://cloud-api.webonary.org/v1/search/entry/moore?text=worm; IPA: Row orthography rule: nasal vowels kept, ũu = ũː.
   }
 };

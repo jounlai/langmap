@@ -942,6 +942,7 @@ WORDS.olderbrother = {
     shi: "plain",
     mpt: "plain",
     xul: "plain",
+    zgh: "age",
   },
   routes: {
     age: {"color":"#db2777","emoji":"👆","en":"a word just for an older brother","ja":"兄だけを指す語","ko":"형만 가리키는 낱말","zh":"专指哥哥的词","yue":"專指哥哥嘅詞","vi":"từ riêng cho anh","th":"คำเฉพาะสำหรับพี่ชาย","id":"kata khusus untuk kakak","hi":"बड़े भाई का अलग शब्द","de":"eigenes Wort für den älteren Bruder","fr":"un mot propre au frère aîné","it":"una parola solo per il fratello maggiore","es":"una palabra solo para el hermano mayor","pt":"uma palavra só para o irmão mais velho","ru":"отдельное слово для старшего брата","uk":"окреме слово для старшого брата","ar":"كلمة خاصة بالأخ الأكبر","he":"מילה מיוחדת לאח הגדול","sw":"neno maalum kwa kaka mkubwa"},
@@ -1825,5 +1826,6 @@ WORDS.olderbrother = {
     shi: ["ⴳⵯⵎⴰⵙ", "ɡʷmas"],  // French Wiktionary entry ⴳⵯⵎⴰⵙ (tachelhit), also listed in the shi translations on fr.wiktionary 'frère' "'''ⴳⵯⵎⴰⵙ''', ''gʷmas'' — # Frère." https://fr.wiktionary.org/wiki/ⴳⵯⵎⴰⵙ; IPA: Read from the source's romanization gʷmas, which maps regularly onto the row's Tifinagh-to-IPA style (ⵉⵎⵎⴰ /imːa). Note: gʷma-s is literally the 3sg-possessed kinship form; Berber kinship nouns are normally possessed. This is the general word for brother.
     mpt: ["hek", "hek"],  // Lexibank transnewguineaorg, Mian; underlying McElhanon & Voorhoeve 1970, The Trans-New Guinea Phylum "mian older brother | hek | segments h e k | mcelhanon_and_voorhoeve1970" https://github.com/lexibank/transnewguineaorg; IPA: Dataset segments. No tone is marked in the source; the row's IPA also leaves out tone (awǒk /awok).
     xul: ["gooung", "ɡoːuŋ"],  // Lexibank bowernpny (Bowern 2012 Pama-Nyungan database), Ngunawal "Ngunawal older brother | gooung | segments g oː u ŋ | Bowern2012 (younger brother kuukany given separately)" https://github.com/lexibank/bowernpny; IPA: Dataset segments. The row writes oo as /oː/ (goorookma /ɡoːɹoːkma), and its other cells (ijong /icoŋ, ija /ica) come from the same dataset.
+    zgh: ["ⴷⴰⴷⴷⴰ", "dadːa"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 6068 "6068. [dadda] n. — grand-père | grand frère" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
   },
 };

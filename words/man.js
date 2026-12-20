@@ -720,6 +720,11 @@ WORDS.man = {
     p_hmx: "plain",
     ave: "aner",
     sog: "mard",
+    ar_lb: "rajul",
+    bem: "plain",
+    suk: "plain",
+    nyn: "plain",
+    aln: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1415,5 +1420,10 @@ WORDS.man = {
     p_hmx: ["*ɟi̯aŋᴴ", "ɟi̯aŋ"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | man/male | *ɟi̯aŋH" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone H written ᴴ and dropped from IPA as the row (*hməŋᴴ hməŋ)
     ave: ["𐬥𐬀𐬭", "nar"],  // IE-CoR, Avestan: Younger, 'man' "nar | nar | 𐬥𐬀𐬭 | "man" in contrast to "woman" or "child"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     sog: ["mrty", "marteː"],  // IE-CoR, Sogdian, 'man' "martē | marteː | mrty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
+    ar_lb: ["رجّال", "reʒˈʒeːl"],  // Alexander Hourani, Grammar of the Beirutian Language, 2005 (archive.org) "rejjēl ġanē aktar menno 'a man richer than him'; hayda el-rejjēl 'this man'" https://archive.org/details/grammar-of-the-beirutian-language-alexander-hourani_202303; IPA: Hourani rejjēl (Beirut imāla ē); the Beirut row writes the short vowel i (إجر ʔiʒr) and ج as ʒ [verifier: The word is confirmed: Hourani has 'rejjēl ġanē aktar menno a man richer than him' and 'hayda el-rejjel this man'. Hourani's vowel is e, and the Lebanese row ke]
+    bem: ["umwaume", "umwaːume"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (M42 Bemba) "m42bemba | man | umwà:ume" https://github.com/lexibank/grollemundbantu; IPA: Source transcription umwà:ume, colon = long vowel
+    suk: ["ngoshi", "ŋɡoʃi"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (F21 Sukuma) "f21sukuma | man | ngoʃi (segments ⁿg o ʃ i)" https://github.com/lexibank/grollemundbantu; IPA: Source IPA segments ŋɡ o ʃ i; spelled sh
+    nyn: ["omushaija", "omuʃaija"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE13 Runyankore); UNESCO Runyankore-Rukiga English Dictionary (2009, Scribd copy) "je13runyankore | man | -ʃaija ; dictionary example: 'Omushaija yaashitama kabogye. The man is seated with his legs tucked in.'" https://github.com/lexibank/grollemundbantu; IPA: Stem -ʃaija from Grollemund IPA; full form with class-1 omu- as in the row's omukazi, omuntu
+    aln: ["burrë", "buːr"],  // English Wiktionary, Albanian burrë (kaikki.org dump), Gheg pronunciation "burrë noun: man (male person); husband — Tosk /ˈburə/, Gheg /ˈbuːr/" https://en.wiktionary.org/wiki/burrë; IPA: Wiktionary Gheg IPA
   }
 };

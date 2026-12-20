@@ -597,6 +597,10 @@ WORDS.cold = {
     ar_tn: "barid",
     ar_gulf: "barid",
     zh_jh: "leng",
+    ar_lb: "barid",
+    ar_sy: "barid",
+    mos: "plain",
+    sg: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1154,5 +1158,9 @@ WORDS.cold = {
     ar_tn: ["بارد", "baːrd"],  // Derja Ninja (Tunisian Arabic dictionary), search 'cold'; Peace Corps English–Tunisian Arabic Dictionary 1977 (ERIC ED183017) COLD adj. "cold — بَارْد bard. It's cold out. — الدنيا باردا" https://derja.ninja/search?search=cold&script=english; IPA: Vocalised Arabic بَارْد (long ā from alif, sukūn on r) read as baːrd, same style as the row's rmaːd / batˤn
     ar_gulf: ["بارد", "baːrid"],  // Qafisheh, Basic Gulf Arabic (Abu Dhabi), 1970, ERIC ED070357 "baarid cool; 'it-taqs baarid fi š-šita' (the weather is cold in winter); glossary 'cold (m.)'" https://archive.org/details/micro_IA41153126_0326; IPA: Source transcription baarid
     zh_jh: ["冷", "lən˨˩˨"],  // lexibank liusinitic (Liu et al. 2007, 汉语方言词汇), Nanjing "Nanjing,75_cold,lən¹¹,冷" https://github.com/lexibank/liusinitic; IPA: Nanjing 上聲 11 written ˨˩˨ in the row (死 si˨˩˨, 狗 kəu˨˩˨)
+    ar_lb: ["بارد", "beːɾid"],  // Feghali, Spoken Lebanese (1999), weather dialogue vocabulary "miS'i9: cold, also beerid." https://archive.org/details/SpokenLebanese; IPA: Feghali transcription beerid (doubled vowel = long, Lebanese imala ā > ē); r written ɾ as in the row's naːɾ
+    ar_sy: ["بارد", "beːrid"],  // Crow, Arabic Manual (Syrian dialect) 1901, English-Arabic vocabulary: 'cold, n. berd; a. berid f. berdi' "cold, n. berd; a. berid f. berdi; (of persons) a. berden" https://archive.org/details/arabicmanualcoll00crow; IPA: Crow gives berid without length marks; long aː from the alif of بارد (regular), as ar_jo/ar_ps baːrid [verifier: The word is confirmed. But Crow writes berid, with imala e, and the draft's baːrid was taken from other rows, not from this source. The IPA now follows the sour]
+    mos: ["maasga", "maːsɡa"],  // SIL Webonary Mooré dictionary "maasga :: frais, froid | fresh, cool; ko-maasga :: eau fraîche, eau froide | cold water" https://cloud-api.webonary.org/v1/search/entry/moore?text=froid; IPA: Row rule: double vowel = ː
+    sg: ["dê", "de"],  // SIL Webonary Sango dictionary; Taber & Samarin, A Dictionary of Sango (1965) "dê [de] :: froid, fraîcheur; Taber: 'de N : cold ... {sô ngu ti de : that's cold water}'" https://cloud-api.webonary.org/v1/search/entry/sango?text=froid; IPA: Webonary pronunciation [de]; tone dropped per row
   }
 };

@@ -558,6 +558,9 @@ WORDS.hiccup = {
     olo: "plain",
     chy: "plain",
     ff: "plain",
+    yao: "imitative",
+    din: "plain",
+    ar_sy: "other",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1066,5 +1069,8 @@ WORDS.hiccup = {
     olo: ["kl'ukandu", "ˈklʲukandu"],  // VepKar dictionary, lemma 55853 "kl’ukandu, ливвиковское наречие, существительное, значение: икота; Новописьменный ливвиковский" http://dictorpus.krc.karelia.ru/ru/dict/lemma/55853; IPA: Livvi spelling; l' = lʲ as in row verbl'uudu→ˈverblʲuːdu
     chy: ["hesóvá", "hesóvá"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "-hesóvá vai. hiccup. É-hesóva. He hiccuped. Etym: *weθwa·we·wa (P)" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule; stem form like row's other verbs
     ff: ["liƴƴere", "liʄːeɾe"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "liƴƴere n. hiccup. Class: nden. Pl: liƴƴe; liƴƴugol va. hiccup, hiccough" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography as in the row: ƴ = ʄ (ƴiiƴam ʄiːʄam), double consonant = ː, r = ɾ
+    yao: ["ngwikwi", "ŋɡwikwi"],  // Hetherwick, A Handbook of the Yao Language (1902), English–Yao and Yao–English vocabularies "Hiccough, ngwikwi. (Yao–English side: 'Ngwikwi, hiccough.')" https://archive.org/details/ahandbookyaolan00hethgoog; IPA: Row rule ng = ŋɡ (liganga → liɡaŋɡa); ng' = ŋ is written differently
+    din: ["tiktik", "tiktik"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "hiccough — tiktik SWr n. hiccough. Yen anek tiktik. I have hiccough." https://archive.org/details/englishdinkadictionary; IPA: Row orthography rule
+    ar_sy: ["حزّوقة", "ħazzuːʔa"],  // Crow, Arabic Manual … Syrian dialect (1901) "hiccup, n. hazzu"a (hazza")." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration, " = ʔ for qaf
   },
 };

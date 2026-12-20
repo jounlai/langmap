@@ -639,6 +639,9 @@ WORDS.feather = {
     wic: "plain",
     th_isan: "khon",
     ar_tn: "rish",
+    ee: "plain",
+    ar_sy: "rish",
+    lua: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1250,5 +1253,8 @@ WORDS.feather = {
     wic: ["niːsʔa", "niːsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 32 "ni:sʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules (nothing to convert)
     th_isan: ["ขน", "kʰon˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน + Typhoon Isan phonetic dictionary "ขน [ขน] แปลว่า สิ่งที่เป็นเส้นขึ้นตามผิวหนังคนและสัตว์ เช่น ขนแขน ขนขา ขนตา ขนนก …; Typhoon: ขน kʰ o n ˨˦" https://esan108.com/dict/view/ขน; IPA: Typhoon Isan dictionary IPA (Lao row also has ຂົນ for feather)
     ar_tn: ["ريشة", "riːʃa"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "FEATHER (4) n.m.coll. (ri:sh) f.sg. (ri:sha) pl. (ri:sha:t)" https://archive.org/details/ERIC_ED183017; IPA: Dictionary's phonemic transliteration
+    ee: ["fu", "fu"],  // Westermann, Wörterbuch der Ewe-Sprache II (Deutsch-Ewe, 1906); Gbesela Yeye English-Ewe Dictionary "Westermann: "Feder f. (11) 1. fu, hefu [= xefu 'bird feather']"; Gbesela Yeye: "feather n. fu, xefu" (OCR 'fi, xefa')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular Ewe spelling, toneless as the row (tsi, dzo)
+    ar_sy: ["ريشة", "ˈriːʃe"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""feather, n. rīshi p. rīsh"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; his final -i is the feminine ending the row writes -e (zelzeli → ˈzelzele)
+    lua: ["disala", "disala"],  // English Wiktionary, disala (Luba-Kasai); feather translation table ""disala — noun: feather"" https://en.wiktionary.org/wiki/disala; IPA: Regular Cilubà spelling, tones not written as the row (difu, dibele)
   }
 };

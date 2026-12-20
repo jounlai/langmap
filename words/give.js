@@ -645,6 +645,11 @@ WORDS.give = {
     adx: "plain",
     ar_tn: "ata2",
     ff: "plain",
+    ar_sy: "ata2",
+    ar_lb: "ata2",
+    yao: "paa",
+    xog: "paa",
+    umb: "paa",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1263,5 +1268,10 @@ WORDS.give = {
     adx: ["སྟེར", "hter"],  // fr.wiktionary 'hter' (amdo, parler de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992) "hter — Du tibétain ster. # Donner. Forme du parler de Xiahe. (Arik: rter)" https://fr.wiktionary.org/wiki/hter; IPA: Xiahe transcription hter. The h- preaspiration of an s-prefix matches the row's སྟོང htoŋ 'thousand'. The spelling is the etymon ster that the entry gives.
     ar_tn: ["يعطي", "jaʕtˤi"],  // derja.ninja (Tunisian Arabic), يعطي "حب يعطي إقتراح 7ab ya3tiy 2i9tira7 'he wanted to give a suggestion'; عْطَى صَدْقَةْ 3taa sad9a 'to give to charity'" https://derja.ninja/search?search=%D9%8A%D8%B9%D8%B7%D9%8A&script=arabic; IPA: source transliteration ya3tiy; imperfect 3sg as row
     ff: ["rokkude", "ɾokːude"],  // Rosetta Project, Pulaar Swadesh List (archive.org rosettaproject_fuc_swadesh-1) "give: rokkude" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: regular Fula orthography as in row (r = ɾ, double = ː; same list has row's ñaamde, nande, daraade)
+    ar_sy: ["يعطي", "jaʕtˤi"],  // Cowell, A Reference Grammar of Syrian Arabic, 1964 (archive.org) "The verb ʕaṭa 'to give' (Impf. (b)-yaʕṭi) has an imperative form ... (OCR 'gapa ‘to give’ (Impf. (p)-depi)')" https://archive.org/details/AReferenceGrammarOfSyrianArabic_201704; IPA: Cowell's imperfect yaʕṭi; the row cites verbs in the 3sg imperfect (ياكل jaːkol, يشرب jɪʃrab)
+    ar_lb: ["يعطي", "jiʕtˤi"],  // Alexander Hourani, Grammar of the Beirutian Language, 2005 (archive.org): ʕaṭa 'to give'; imperfect ne'ti-, a'ti-; 3m imperfect pattern yektob "ʕaṭa / ʕeṭé [7]: to give. ʕaṭāné ellé ʕendo, he gave me what he has; eza ptaʕmela, baʕṭīk maṣāré 'if you do it, I give you money'" https://archive.org/details/grammar-of-the-beirutian-language-alexander-hourani_202303; IPA: Hourani's perfect ʕaṭa and imperfect b-aʕṭi-; 3sg imperfect form like the row's ياكل/يشرب [verifier: The verb is confirmed: Hourani has 'ʕaṭa / ʕeṭé [7]: to give', a'tik, ne'tikon. But Hourani never gives a 3sg form with a-, and his prefix vowel is e (yektob, n]
+    yao: ["kupa", "kupa"],  // Alexander Hetherwick, A Handbook of the Yao Language, 1902 (archive.org) "Pa, KU (-PELE), to give to. ; English index: 'Give, pa, peleka'" https://archive.org/details/ahandbookyaolan00hethgoog; IPA: Hetherwick lists the verb as 'Pa, ku' = infinitive kupa; row cites ku- infinitives (kulya, kung'wa); plain reading
+    xog: ["kuwa", "kuwa"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE16 Lusoga) "je16lusoga | give | oku-wa" https://github.com/lexibank/grollemundbantu; IPA: Source oku-wa; the row cites verbs without the augment o- (kulya, kunhwa)
+    umb: ["okuiha", "okuiha"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (R11 Umbundu, Schadeberg 1990) "r11umbundu | give | ókuɩhà" https://github.com/lexibank/grollemundbantu; IPA: Source transcription with tones dropped as in the row (okulya, okunywa)
   }
 };

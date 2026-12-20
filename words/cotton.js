@@ -670,6 +670,7 @@ WORDS.cotton = {
     gag: "pambak",
     lad: "qutn",
     tvl: "plain",
+    ar_lb: "qutn",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1328,5 +1329,6 @@ WORDS.cotton = {
     gag: ["pamuk", "paˈmuk"],  // Russian Wiktionary (kaikki ru dump), Gagauz pamuk "pamuk noun: ботан. хлопок, хлопчатник" https://ru.wiktionary.org/wiki/pamuk; IPA: regular Gagauz Latin orthography, final stress
     lad: ["algodon", "alɣoˈðon"],  // Diksionario de Ladinokomunita: Djudeo-Espanyol a Inglez (archive.org) "algodon (m): cotton. Eg.: Mi madre aprontava kada tadre las mechas de algodon." https://archive.org/details/diksionario-de-djudeo-espanyol-a-inglez-diksionario-de-inglez-a-djudeo-espanyol-pdfdrive-1; IPA: row orthography with row spirant rule (ligado /liˈɣaðo), final stress on consonant-final word
     tvl: ["vavae", "vavae"],  // Besnier 1981, Tuvaluan Lexicon (archive.org) "VAVAE2 N, cotton, wool; CF: vvae." https://archive.org/details/micro_IA41155169_0253; IPA: row orthography letters read as written
+    ar_lb: ["قطن", "ʔutˤun"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "cotton, n. "utun." https://archive.org/details/cu31924026888903; IPA: Crow's "utun, where " = glottal stop for qāf. The epenthetic u is as Crow writes it; ṭ (ط) = tˤ.
   },
 };

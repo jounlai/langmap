@@ -546,6 +546,7 @@ WORDS.lie = {
     ny: "plain",
     skr: "plain",
     st: "plain",
+    ar_lb: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1061,5 +1062,6 @@ WORDS.lie = {
     ny: ["kugona", "kuˈɡona"],  // Scott & Hetherwick, Dictionary of the Nyanja Language (1929) "Gona, ku-, to lie down, to sleep; ... gona fufumimba, to lie or sleep face down" https://archive.org/details/dictionaryofnyan0000scot; IPA: same verb and IPA as the row's sleep kugona /kuˈɡona/
     skr: ["لیٹݨ", "leːʈəɳ"],  // English Wiktionary, Saraiki لیٹݨ "Saraiki لیٹَݨ, from Sanskrit लेट्यति; IPA /ˈleː.ʈəɳ/ # to lie down" https://en.wiktionary.org/wiki/لیٹݨ; IPA: Wiktionary IPA
     st: ["ho robala", "ho rʊˈbala"],  // Casalis, English-Sotho Vocabulary (1905) "Lie, v. (to rest lengthwise) ho lula, robala, rapalla; ... to lie down, ho robala, phekama" https://archive.org/details/englishsothovoca00casauoft; IPA: same verb and IPA as the row's sleep ho robala /ho rʊˈbala/
+    ar_lb: ["يتلقّح", "jitlaʔʔaħ"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "lie down, v. n. bnem (bnam), nimt, nem (nam); lying down, pres. part. neyim f. neyimi; v. n. bitla""ah, tla""aht, tla""ah" https://archive.org/details/cu31924026888903; IPA: Crow's bitla""ah (present, b- prefix) changed to the row's 3sg form without b- (ياكل jaːkol); "" = geminate glottal stop (qāf). I chose the lie-down verb over bnem/نام, which is already the row's 'sleep'.
   }
 };

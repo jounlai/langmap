@@ -669,6 +669,10 @@ WORDS.tail = {
     zh_jiao: "wei",
     ff: "plain",
     pcm: "tagla",
+    sg: "plain",
+    ee: "plain",
+    ar_sy: "danab",
+    luo: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1317,5 +1321,9 @@ WORDS.tail = {
     zh_jiao: ["尾巴", "ve˥˥ pa˨˩˧"],  // Wiktionary dialectal synonyms table of 尾巴 (Qingdao row); MCPDict 青島 "尾巴 (“tail”): Qingdao=尾巴; MCPDict 青島: 尾 ve3, 巴 pa1 (又 pa2)" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict 青島 readings; 巴 has variant tones 1/2, first listed (pa1 = 213) used
     ff: ["laacol", "laːtʃol"],  // Peace Corps Niger, Dictionnaire de Fulfulde (1991) "tail laacol -s (laaci -p) | queue laacol -s (laaci -p)" https://archive.org/details/micro_IA41153418_0827; IPA: Row rule c = tʃ (citta tʃitːa), doubled vowel long
     pcm: ["tail", "tel"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "tell am, "Make yu hold am for en tail." So e hold am for en tail and di snake kon turn stik" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English /eɪ/ = Naija e (rainbow renbo, bread bred)
+    sg: ["dambâ", "damba"],  // SIL Webonary Sango dictionary "dambâ n queue" https://cloud-api.webonary.org/v1/search/entry/sango?text=queue; IPA: Regular orthography; circumflex is tone, dropped in IPA as in the row (a has no quality ambiguity)
+    ee: ["asike", "asike"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930); Wörterbuch der Ewe-Sprache "'tail n. asike, ble' / German: 'Schwanz m. asike, ble, asiketi'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular orthography, tones unwritten as in the row
+    ar_sy: ["دنب", "danab"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "tail, n. danab p. adneb; deyl p. dyal" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription read letter for letter
+    luo: ["ip", "ip"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "tail (n) ip." https://archive.org/details/eng-dho; IPA: Row orthography rule (plain letters)
   }
 };

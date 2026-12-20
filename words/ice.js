@@ -571,6 +571,11 @@ WORDS.ice = {
     cop: "plain",
     zh_wh: "plain",
     zh_lz: "bing",
+    ar_lb: "plain",
+    lg: "plain",
+    ki: "plain",
+    mos: "plain",
+    bjn: "isa",
   },
   family2: {
     zh_wh: "bing",
@@ -1111,5 +1116,10 @@ WORDS.ice = {
     cop: ["ⲕⲣⲩⲥⲧⲁⲗⲗⲟⲥ", "krustallos"],  // Coptic Dictionary Online, entry C9552 "ⲕⲣⲩⲥⲧⲁⲗⲗⲟⲥ, N, 'ice' (Sahidic, Akhmimic, Mesokemic; also ⲕⲣⲩⲥⲧⲁⲗⲟⲥ S)" https://coptic-dictionary.org/entry.cgi?tla=C9552; IPA: Greek loan read as row's Greek loans; ⲩ = u as row ⲕⲩⲣⲓⲁⲕⲏ /kuriakeː/
     zh_wh: ["凌 / 冰", "nin˨˩˧ / pin˥˥"],  // en.wiktionary Module:dialect synonyms/zh/冰 + MCPDict 武漢 "冰 'ice' — Wuhan: 凌, 凌冰, 冰, 凍; MCPDict 武漢 凌 nin2, 冰 pin1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/冰; IPA: MCPDict 武漢 tone table [1]55 [2]213; l→n as in the row's 冷 nən
     zh_lz: ["冰", "piə̃˧˩"],  // en.wiktionary Module:dialect synonyms/zh/冰 + MCPDict 蘭州 "冰 'ice' — Lanzhou: 冰, 凍; MCPDict 蘭州 冰 piə̃1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/冰; IPA: 陰平 = 31 (row 书 fu˧˩); rhyme iə̃ as in the row's 行 ɕiə̃
+    ar_lb: ["جليد", "ʒliːd"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "ice, n. jlid; snow ice, telj" https://archive.org/details/cu31924026888903; IPA: Crow's jlid. j = ʒ as in the row (يجي jiʒi). Long ī follows the Arabic spelling.
+    lg: ["omuzira", "omuzira"],  // English–Luganda Dictionary version 2.0, archive.org "ice omuzira" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: plain orthography = IPA (olubuto olubuto).
+    ki: ["igangara", "iɣaŋɡaɾa"],  // T. G. Benson, Kikuyu–English Dictionary (1964), archive.org "igangara, ma-, n. (IV), ice, piece of ice; cf. mbarabu." https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Row conventions: g = ɣ (igoko iɣɔkɔ), ng = ŋɡ, r = ɾ. A class-5 i-/ma- noun has a plain i.
+    mos: ["ko-gĩsdim", "koɡĩsdim"],  // SIL Webonary Mooré dictionary "ko-gĩsdim: glace | ice (variants ko-gũsdum, ko-kugri)" https://cloud-api.webonary.org/v1/search/entry/moore?text=ice; IPA: Row orthography rule: nasal vowel kept, g = ɡ, hyphen joined (bĩis-kaam bĩːskaːm).
+    bjn: ["is", "is"],  // SIL Webonary Banjar dictionary "is: es | ice; confection or drink with ice (also listed: es: es | ice)" https://cloud-api.webonary.org/v1/search/entry/banjar?text=es; IPA: Plain orthography. I chose the Banjar form is (Banjar has the three vowels a/i/u) over the Indonesian-shaped es.
   }
 };

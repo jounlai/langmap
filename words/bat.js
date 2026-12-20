@@ -857,6 +857,8 @@ WORDS.bat = {
     maw: "plain",
     ar_tn: "khuffash",
     th_isan: "plain",
+    min: "plain",
+    rom: "liliak",
   },
   routes: {
     mouse: {"color":"#ea580c","emoji":"🐭","en":"a mouse or rat","ja":"ネズミ","ko":"쥐","zh":"老鼠","yue":"老鼠","vi":"con chuột","th":"หนู","id":"tikus","hi":"चूहा","de":"Maus · Ratte","fr":"souris · rat","it":"topo · ratto","es":"ratón · rata","pt":"rato","ru":"мышь · крыса","uk":"миша · щур","ar":"فأر · جرذ","he":"עכבר · חולדה","sw":"panya"},
@@ -1677,5 +1679,7 @@ WORDS.bat = {
     maw: ["zunzɔŋŋu", "zunzɔŋːu"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "zunzɔŋŋu n a fruit bat, flying-fox"; IPA: Row rule ŋŋ=ŋː; the only bat word in the dictionary
     ar_tn: ["خفاش", "xuffaːʃ"],  // Derja Ninja, search 'bat' (example under 'nocturnal') "Bats are nocturnal. — الخُفَّاشْ كَائِنَاتْ لَيْلِيَّةْ l5ouffach ka2inat layliyya; The cave has bats. — الكهف فيه الخفافيش" https://derja.ninja/search?search=bat&script=english; IPA: Vocalised الخُفَّاشْ with translit l5ouffach (5 = x)
     th_isan: ["เจีย", "tɕia˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน "เจีย แปลว่า ค้างคาว ค้างคาวมีหลายชนิด ชนิดใหญ่เรียก เจียกา ... เจีย ภาษาอังกฤษ : bat (mammal)" https://esan108.com/dict/view/เจีย; IPA: Row rule: mid-class live syllable, no tone mark = ˨˩ (row ดี diː˨˩, ใจ tɕaj˨˩, ตา taː˨˩)
+    min: ["kalalawa", "kalalawa"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "kalalawa een kleine vledermuis; ... djangè' kalalawa zoo als de huid van een vleermuis" https://archive.org/details/minangkabauschm00toorgoog; IPA: Regular Minangkabau orthography (surface = IPA)
+    rom: ["lilijako", "lilijako"],  // ROMLEX lexical database (Univ. Graz), Lovara Romani (rmyl) "lilijako n m -ura/-os- bat (Kalderaš liliako / liľako 'bat')" http://romani.uni-graz.at/romlex/; IPA: ROMLEX phonemic spelling, letter for letter (j = /j/)
   },
 };

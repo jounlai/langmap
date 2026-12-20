@@ -943,6 +943,12 @@ WORDS.thousand = {
     zh_jh: "qian",
     zh_db: "qian",
     ff: "plain",
+    ar_lb: "alf",
+    ar_sy: "alf",
+    nap: "mille",
+    anp: "hazar",
+    pcc: "qian",
+    sg: "plain",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1838,5 +1844,11 @@ WORDS.thousand = {
     zh_jh: ["千", "tɕʰian˧˩"],  // MCPDict 南京新派字表 "tɕʰian 阴平(31): 谦铅牵…签千歼迁" https://mcpdict.sourceforge.io/; IPA: New-Nanjing reading, 陰平 31, same source and tone as the row's 天 tʰian˧˩
     zh_db: ["千", "tɕʰjɛn˦"],  // MCPDict 哈爾濱 "千 tɕʰian1" https://mcpdict.sourceforge.io/; IPA: Harbin 陰平 written ˦ as in the row's 星 ɕiŋ˦; -ian written jɛn as in the row's 面 mjɛn, 电 tjɛn
     ff: ["ujunere", "udʒuneɾe"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "ujunere n. thousands. ujune ujune jinna 'thousands of demons' Class: nden. Pl: ujune" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography: j = dʒ, r = ɾ (row: teemedere teːmedeɾe 'hundred')
+    ar_lb: ["ألف", "ʔalf"],  // Feghali, Spoken Lebanese (1999), numbers "three hundred tleet miyyi / thousand alf" https://archive.org/details/SpokenLebanese; IPA: Feghali transcription alf; initial hamza written ʔ as in the row's ʔemm
+    ar_sy: ["ألف", "ʔalf"],  // Crow, Arabic Manual (Syrian dialect) 1901, numerals "1000. alf. / 1100. alf u miyi." https://archive.org/details/arabicmanualcoll00crow; IPA: Crow transcription alf; initial hamza as ʔ like every Arabic row
+    nap: ["mille", "ˈmillə"],  // Andreoli, Vocabolario napoletano-italiano (1887), s.v. miseria: 'Perdette na miseria de mille lire, Perde la povertà di mille lire' "Mille grazie, Tante grazie ... mille anni, Mi sa mille anni." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: Row rule: geminate ll, final vowel ə (ˈmammə) [verifier: The word is confirmed. The draft's quote 'Mi sa mille anni' is from the Italian equivalent side of the entry. I replaced it with a Neapolitan example sentence t]
+    anp: ["हजार", "ɦədʒaːr"],  // SIL Angika dictionary (Webonary), example sentence under अनदाज लागाना "घर बना वँ मँ लगभग पचास हजार रुपया खर्चा छै" https://cloud-api.webonary.org/v1/search/entry/angika?text=हजार; IPA: Row rule: ह = ɦ (हम ɦəm), ज = dʒ (सूरज suːrədʒ); same as mai/mag हजार
+    pcc: ["xianl", "ɕiən˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "xianl (2) :: Thousand." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=thousand; IPA: Row rules: initial x = ɕ (xah ɕa˧), ian = iən (dianq tiən), tone l = ˨˦
+    sg: ["sâki", "saki"],  // SIL Webonary Sango dictionary "sâki (1) :: mille (1000); sâki ûse :: deux mille (2000)" https://cloud-api.webonary.org/v1/search/entry/sango?text=mille; IPA: Row rule: tone diacritics dropped
   },
 };

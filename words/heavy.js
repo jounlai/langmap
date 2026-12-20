@@ -636,6 +636,8 @@ WORDS.heavy = {
     otk: "agir",
     ain: "plain",
     mai: "bhara",
+    yao: "plain",
+    ks: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1247,5 +1249,7 @@ WORDS.heavy = {
     otk: ["𐰍𐰺", "aɣɯr"],  // English Wiktionary, Old Turkic 𐰍𐰺 (via kaikki.org Old Turkic extract) "𐰍𐰺 (g¹r¹ /aɣïr/) adj # heavy # important, worthy, expensive; inherited from Proto-Turkic *agïr ("heavy")" https://en.wiktionary.org/wiki/𐰍𐰺; IPA: source /aɣïr/; ï = ɯ as the row's 𐰴𐰃𐰕𐰃𐰞 qɯzɯl
     ain: ["パセ", "pase"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "páse パセ【自動】①重い。e=pase humi! エパセ フミ! (子どもをだき上げて)(あなた)重いねえ。{E: ①to be heavy} / 萱野: pase パセ 重い，重大な" https://ainugo.nam.go.jp/dic; IPA: romanization pase, letter-for-letter
     mai: ["भारी", "bʱaːriː"],  // Rosetta Project, Maithili Swadesh List "heavy: bhaari" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading
+    yao: ["-sito", "sito"],  // Alexander Hetherwick, A Handbook of the Yao Language, 1902 (archive.org) "Heavy, -sito; be heavy, sitopa (-sitwepe)." https://archive.org/details/ahandbookyaolan00hethgoog; IPA: Adjective stem, plain orthographic reading (cf. lua -nene)
+    ks: ["گۆب", "ɡob"],  // English Wiktionary, Kashmiri गॊब / گۆب (kaikki.org dump) "गॊब (gob) m (Perso-Arabic گۆب) adj: heavy; antonym लॊत 'light'" https://en.wiktionary.org/wiki/गॊब; IPA: Romanization gob; ۆ = o as in the row's hot تۆت /tot/
   }
 };

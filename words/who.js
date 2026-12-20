@@ -725,6 +725,8 @@ WORDS.who = {
     hne: "kwis",
     mai: "kwis",
     mag: "kwis",
+    lg: "plain",
+    ee: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1416,5 +1418,7 @@ WORDS.who = {
     hne: ["कोन", "koːn"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Chhattīsgaṛhī "CHHATTISGARHI 111_who: kōn (segments k oː n̪)" https://github.com/lexibank/lsi; IPA: Source segments (dental n written n as in the row's पानी paːniː)
     mai: ["के", "keː"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Bihārī Maithilī "BIHARI_MAITHILI 111_who: kē (segments k eː)" https://github.com/lexibank/lsi; IPA: Source segments
     mag: ["कौन / के", "kaun / keː"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Magahī "MAGAHI 111_who: kaun; kē (segments k au n̪ / k eː)" https://github.com/lexibank/lsi; IPA: Source segments; both forms listed
+    lg: ["ani", "ani"],  // English-Luganda Dictionary (Caezaria Public Library), archive.org "who ani" https://archive.org/details/English-lugandaDictionary; IPA: Regular Luganda orthography (surface = IPA)
+    ee: ["ameka", "ameka"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930) "who pron. ka, si, ameka, amesi; ~ is there ameka le afima?" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography, letter for letter, toneless like the row
   }
 };

@@ -564,6 +564,8 @@ WORDS.burn = {
     ko_kp: "plain",
     tn: "plain",
     ts: "plain",
+    lg: "plain",
+    din: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1094,5 +1096,7 @@ WORDS.burn = {
     ko_kp: ["태우다", "tʰɛuda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan 55_burnintrv thaywu- ; SouthernPyongan 55_burnintrv thaywu-" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: -다 form read from Hangul (as 크다 kʰɯda)
     tn: ["go ša", "χo ʃa"],  // en.wiktionary Tswana ša (< Proto-Bantu *-pɪ́a) "ša: # (intransitive) to burn" https://en.wiktionary.org/wiki/ša; IPA: Row rule: infinitive go = χo; š = ʃ as the row's ntša ntʃa
     ts: ["ku tshwa", "ku tsʰwa"],  // en.wiktionary Tsonga tshwa (< Proto-Bantu *-pɪ́a) "tshwa: # to burn, to catch fire" https://en.wiktionary.org/wiki/tshwa; IPA: Row rule: infinitive ku; tsh = tsʰ as the row's ntshwa ntsʰwa
+    lg: ["okwokya", "okwotʃa"],  // English-Luganda Dictionary (Caezaria Public Library), archive.org "burn okwokya, okujja" https://archive.org/details/English-lugandaDictionary; IPA: Row rule ky/ki = /tʃ/ (kirungi /tʃiruŋɡi, ekitono /etʃitono); infinitive oku- like okulya
+    din: ["cuäny", "tʃuaɲ"],  // Brisco 2006, English to Dinka glossary (SIL draft Dinka-English dictionary), born-digital PDF at archive.org englishdinkadictionary: 'cuäny v. to burn something. Morph: cuɔny.' "burn — cuany v. to burn something. Morph: cuony. prs: cueny. cueny v. to burn (no object)" https://archive.org/details/englishdinkadictionary; IPA: Row rules c = /tʃ/, ny = /ɲ/ [verifier: The word is confirmed, but the PDF text spells it cuäny. The djvu OCR had dropped the diaeresis. The row keeps breathy-vowel marks in the surface and drops them]
   }
 };

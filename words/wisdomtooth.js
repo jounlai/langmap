@@ -303,6 +303,8 @@ WORDS.wisdomtooth = {
     lep: "unknown",
     ar_tn: "wisdom",
     zh_jh: "age",
+    lg: "other",
+    mos: "other",
   },
   routes: {
     wisdom: {"color":"#7c3aed","emoji":"🦉","en":"wisdom · sense","ja":"知恵・分別","ko":"지혜 · 분별","zh":"智慧 · 理智","yue":"智慧 · 理智","vi":"trí khôn · sự hiểu biết","th":"ปัญญา · ความรู้คิด","id":"kebijaksanaan · akal","hi":"बुद्धि · अक़्ल","de":"Weisheit · Verstand","fr":"sagesse · raison","it":"saggezza · giudizio","es":"sabiduría · juicio","pt":"sabedoria · siso","ru":"мудрость · разум","uk":"мудрість · розум","ar":"الحكمة · العقل","he":"חוכמה · בינה","sw":"busara · akili"},
@@ -549,5 +551,7 @@ WORDS.wisdomtooth = {
     lep: ["ᰑᰨᰜᰫᰰ", "folun"],  // French Wiktionary, entry ᰑᰨᰜᰫᰰ (lepcha) "ᰑᰨᰜᰫᰰ \fo.lun\ — Dent de sagesse." https://fr.wiktionary.org/wiki/ᰑᰨᰜᰫᰰ; IPA: source IPA (syllable dot dropped per row style)
     ar_tn: ["زرصة العقل", "zarsˤit lʕqal"],  // Derja Ninja, search 'wisdom tooth' "Wisdom tooth — زَرْصِة العْقَلْ zarsit l39al. I took my wisdom tooth out at the dentist's." https://derja.ninja/search?search=wisdom%20tooth&script=english; IPA: Vocalised زَرْصِة العْقَلْ (ص = sˤ, 3 = ʕ, 9 = q). Literally 'molar of reason'
     zh_jh: ["尽根牙", "tɕiŋ˦˦ kəŋ˧˩ ia˩˧"],  // en.wiktionary Module:dialect synonyms/zh/智齒 (Nanjing) + MCPDict 南京新派字表.tsv "["Nanjing"] = { "盡根牙" }; 南京新派: 尽 tɕiŋ 去声44, 根 kəŋ 阴平31, 牙 ia 阳平13" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/智齒; IPA: MCPDict 南京新派 tone values 44/31/13 written as the row writes them (牙 ia˩˧ as the row's tooth)
+    lg: ["eggego", "eɡːeɡo"],  // English–Luganda Dictionary version 2.0 (Caezaria Public Library / E. Stranger-Johannessen), archive.org "wisdom tooth eggego, erinnyo eggego" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: a doubled consonant is long (eddubu edːubu, eggi eɡːi); g = ɡ.
+    mos: ["yaab-yẽnde", "jaːbjẽnde"],  // SIL Webonary Mooré dictionary "yaab-yẽnde: dent de sagesse | wisdom tooth (also yaang yẽnde)" https://cloud-api.webonary.org/v1/search/entry/moore?text=wisdom%20tooth; IPA: Row orthography rule: doubled vowel = ː, y = j, hyphen joined (bĩis-kaam bĩːskaːm). Literally 'grandparent's tooth'.
   },
 };

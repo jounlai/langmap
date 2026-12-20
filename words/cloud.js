@@ -725,6 +725,11 @@ WORDS.cloud = {
     paus: "plain",
     xqa: "bulit",
     wic: "plain",
+    ar_lb: "ghaym",
+    anp: "megha",
+    mos: "plain",
+    sg: "plain",
+    lg: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1432,5 +1437,10 @@ WORDS.cloud = {
     paus: ["*luNuŋ", "luNuŋ"],  // ACD, cognate set 33350 "*luNuŋ cloud ... Pazeh ruluŋ cloud, Proto-Atayalic ruluŋ cloud" https://acd.clld.org/cognatesets/33350; IPA: reconstruction notation copied as row
     xqa: ["bulït", "bulɯt"],  // Wiktionary Module:Swadesh/data/xqa no. 160 'cloud' = بُلِتْ bulït "m[160] = {{term = "بُلِتْ", tr = "bulït"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ (as Old Turkic row 𐰉𐰆𐰞𐰃𐱃 /bulɯt)
     wic: ["keʔeːrʔa", "keʔeːɾʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 73 "keʔe:rʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule r → ɾ
+    ar_lb: ["غيم", "ɣajm"],  // Feghali, Spoken Lebanese (Parkway, 1999), weather vocabulary "Weather ... cloud Gaym" https://archive.org/details/SpokenLebanese; IPA: Feghali's modified-IPA transcription (G = gayn /ɣ/, ay diphthong kept in Lebanese)
+    anp: ["मेघ", "meːɡʱ"],  // SIL Angika dictionary (Webonary) "मेघ :: आकाश मॅ धुवाँ रंग के कारो या ऊजरो देखाई दै वाला मेघ या बादल" https://cloud-api.webonary.org/v1/search/entry/angika?text=मेघ; IPA: Row rule: Devanagari, final schwa dropped, voiced aspirate ʱ (घर ɡʱər), ए = eː
+    mos: ["sawadgo", "sawadɡo"],  // SIL Webonary Mooré dictionary "sawadgo n :: nuage | cloud (variant sawaodgo, pl. sawato)" https://cloud-api.webonary.org/v1/search/entry/moore?text=cloud; IPA: Row orthography rule, letter for letter
+    sg: ["mbîndä", "mbinda"],  // SIL Webonary Sango dictionary; Taber & Samarin 1965 "mbîndä n :: 1 nuage; 2 brouillard; Taber: 'cloud N : mbinda N - also means fog'" https://cloud-api.webonary.org/v1/search/entry/sango?text=nuage; IPA: Row rule: tone diacritics dropped
+    lg: ["ekire", "etʃire"],  // Stranger-Johannessen & Caezaria Public Library, English-Luganda dictionary v2.0 "cloud ekire" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: k before i = tʃ (ekitabo etʃitabo, kinene tʃinene)
   }
 };

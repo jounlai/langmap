@@ -746,6 +746,7 @@ WORDS.maize = {
     co: "plain",
     mwl: "grain",
     arq: "grain",
+    dje: "plain",
   },
   family2: {
     it: "mahiz",
@@ -1470,5 +1471,6 @@ WORDS.maize = {
     co: ["granone", "ɡraˈnɔne"],  // INFCOR (ADECEC), entry granone "granone granonu — maïs; BOTANICA. Pianta erbacea à fustu rubustu chì pruduce spighe cuperte di grossi grani gialli" https://adecec.net/infcor/; IPA: INFCOR pronunciation granò.ne (grave = open ɔ, stressed)
     mwl: ["milho", "ˈmiʎu"],  // pt.wiktionary milho (Mirandês section) "{{-mwl-}} milho, paroxítona mi·lho, m. # (Planta) milho" https://pt.wiktionary.org/wiki/milho; IPA: Paroxytone per source; lh = ʎ, unstressed final o = u (row anho ˈaɲu)
     arq: ["درة", "dra"],  // Paulmier, Dictionnaire français-arabe (idiome parlé en Algérie), 1872, p.528 "Maïs, blé de Turquie, ذرة dra, s. f." https://archive.org/details/AAlexandrina-144580; IPA: source transcription dra [verifier: Page scan shows 'MAÏS, blé de Turquie, درة, dra, s. f.' The source spells it with dal (درة), not dhal (ذرة), so the surface is corrected.]
+    dje: ["kolkoti", "kolkoti"],  // FSI Djerma Basic Course (1966) "kolkoti maize (indef. sg.) ... Hayni nda damsi nda kolkoti no ay ga duma — I sow millet, peanuts, and maize." https://archive.org/details/micro_IA41153361_0401; IPA: One-to-one orthography stated in the course
   },
 };

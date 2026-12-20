@@ -661,6 +661,10 @@ WORDS.kill = {
     p_sit: "sat",
     kaw: "plain",
     ain: "plain",
+    mos: "plain",
+    ar_sy: "qatal",
+    zgh: "plain",
+    luo: "plain",
   },
   family2: {
     enm: "kill",
@@ -1301,5 +1305,9 @@ WORDS.kill = {
     p_sit: ["*sat", "sat"],  // English Wiktionary, Reconstruction:Proto-Sino-Tibetan/sat (via kaikki.org; 16 descendants listed) "*sat verb # to kill # to hit, to strike" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/sat; IPA: IPA: row copies the reconstruction letters (as *dzya → dzja minus y→j; here no y)
     kaw: ["ꦄꦩꦠꦶ", "amati"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1321:3 pati "pati, pāti 1321:3 death; mati 1321:3.1 to die, dead; amati (amāti), pinati, kapatyan 1321:3.3 (pvs) to kill" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=pati; IPA: actor-voice a- form like the row's amaṅan (ꦄꦩꦔꦤ꧀); Old Javanese romanization read as the row does
     ain: ["ライケ", "rajke"],  // 萱野茂のアイヌ語辞典 (Saru); 田村 沙流方言辞典 rayke pa entry, via アイヌ語アーカイブ "rayke ライケ 【ray-ke】 殺す．（出典：萱野、方言：沙流）; 田村: rayke pa (単は rayke ライケ) …を殺す" https://ainugo.nam.go.jp/; IPA: Romanized headword; the row writes y as j (toj, kamuj, atuj)
+    mos: ["kʋ", "kʊ"],  // SIL Webonary Mooré dictionary "kʋ ʋ́ v 1 Frn tuer, abattre Eng kill, slaughter A kʋʋ rũngã. Il a tué le moustique." https://cloud-api.webonary.org/v1/search/entry/moore?text=kill; IPA: Row orthography rule (ʋ = ʊ)
+    ar_sy: ["يقتل", "jiʔtul"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary "kill, v. a. bi"tul, "atalt, u"tul (u"til) p.p. ma"tul" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (" = glottal stop for qāf); 3sg imperfect without the b- prefix, as the row gives eat ياكل jaːkol
+    zgh: ["ⵏⵖ", "nəʁ"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 8327 "8327. [nɣ] v. — tuer (OCR renders ɣ as y: '[ny] v. ... tuer'); expressions inɣa yi fad 'j'ai soif'" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; row writes ⵖ as ʁ and inserts schwa in clusters (ⵉⵖⵙ iʁəs)
+    luo: ["nego", "neɡo"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "kill (n) gik monegi e dwar. (vt & i) nego." https://archive.org/details/eng-dho; IPA: Row orthography rule; verbal noun form like the row's chiemo/madho
   }
 };

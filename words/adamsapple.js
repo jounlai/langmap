@@ -359,6 +359,9 @@ WORDS.adamsapple = {
     mdf: "plain",
     tyv: "plain",
     ain: "plain",
+    ki: "plain",
+    sg: "plain",
+    mos: "plain",
   },
   routes: {
     adam: {"color":"#dc2626","emoji":"🍏","en":"Adam's apple","ja":"アダムのりんご","ko":"아담의 사과","zh":"亚当的苹果","yue":"亞當嘅蘋果","vi":"táo của Adam","th":"แอปเปิลของอาดัม","id":"apel Adam","hi":"आदम का सेब","de":"Adams Apfel","fr":"pomme d'Adam","it":"pomo d'Adamo","es":"fruto de Adán","pt":"maçã de Adão","ru":"яблоко Адама","uk":"яблуко Адама","ar":"تفاحة آدم","he":"תפוח אדם","sw":"tufaha la Adamu"},
@@ -665,5 +668,8 @@ WORDS.adamsapple = {
     mdf: ["кълдома", "kəldoma"],  // Russian Wiktionary (kaikki ru dump), Moksha кълдома "кълдома noun: 1. анат. горло, глотка, пищевод 2. анат. кадык" IPA: regular Moksha orthography, ъ=ə as in row ърьвя ərʲvʲa
     tyv: ["борбак-боостаа", "borˈbaq boːsˈtaː"],  // tyvan.ru Russian–Tuvan dictionary "кадык м анат. борбак-боостаа, боостаа борбаа" https://tyvan.ru/dictionary; IPA: regular Tuvan Cyrillic reading (к after back vowel = q as in row's балык baˈlɯq; аа = aː), final stress per element
     ain: ["セウリサパ", "sewrisapa"],  // 知里真志保『分類アイヌ語辞典 人間編』§573 via 国立アイヌ民族博物館 アイヌ語アーカイブ (form marked ｟サル｠) "§573．のどぼとけ（喉仏）；喉頭結節(5)sewri-sapa〔séŭ-ri-sa-pa せウリサパ〕[sewri(気管)+sapa(頭)]｟サル｠" https://ainugo.nam.go.jp/dic; IPA: Chiri's transcription séŭ-ri-sa-pa, row style without accent (cf. ノチウ /notɕiw)
+    ki: ["ngumba", "ŋɡumba"],  // T. G. Benson, Kikuyu–English Dictionary (1964), archive.org: 'ngumba, ~, n. (Iv), 1. glottis, Adam's apple. 2. pendulous swelling in the neck, goitre ... [see kumbata]' "ngumba, ~, n. (IV), 1. glottis, Adam's apple. 2. pendulous swelling in the neck, goitre ... ; kibürügütü, i-, n. (v), Adam's apple; cf. ngümba" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Row conventions: ũ = o (maitũ maito), ng = ŋɡ (ngamĩra ŋɡameɾa). The cross-reference 'ngümba' (OCR ü = ũ) gives the tilde. [verifier: Benson headword is printed 'ngumba, ~, n. (Iv), 1. glottis, Adam's apple' with plain u, and its root reference is [see kumbata], also plain u. Only the cross-re]
+    sg: ["gbegô", "ɡbɛɡɔ"],  // SIL Webonary Sango dictionary "gbegô [gbɛ.gɔ] larynx, pomme d'Adam; voix" https://cloud-api.webonary.org/v1/search/entry/sango?text=pomme%20d%27Adam; IPA: Webonary's pronunciation gbɛ.gɔ, with g written ɡ.
+    mos: ["koko-yodre", "kokojodre"],  // SIL Webonary Mooré dictionary "koko-yodre: pomme d'Adam | Adam's apple" https://cloud-api.webonary.org/v1/search/entry/moore?text=Adam%27s%20apple; IPA: Row orthography rule: y = j, hyphen joined, tones dropped.
   },
 };

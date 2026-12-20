@@ -661,6 +661,7 @@ WORDS.kiss = {
     yrk: "plain",
     mh: "plain",
     ckv: "plain",
+    ar_sy: "sound",
   },
 
   routes: {
@@ -1254,6 +1255,7 @@ WORDS.kiss = {
         yrk: "plain",
         mh: "plain",
         ckv: "plain",
+        ar_sy: "bosa",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1854,5 +1856,6 @@ WORDS.kiss = {
     yrk: ["нюцява", "ɲutsʲawa"],  // ru.wiktionary (kaikki ru dump), Nenets нюцява "нюцява (ненецкий, существительное) — поцелуй" IPA: regular Tundra Nenets orthography in row style: ню = ɲu (нюдя → ɲudʲa), ц = tsʲ (тецьда → tʲetsʲda), в = w (сава → səwa)
     mh: ["um̧m̧a", "wimˠmˠæɰ"],  // Marshallese-English Online Dictionary (MOD) "uṃṃa {wiṃṃah}. Also uṃa {wiṃah}. n. al.; v. intr., tr. uṃṃaik ... kiss." https://ling.lll.hawaii.edu/dicts/MOD/MED2U.htm; IPA: MED phonemic {wiṃṃah}; ṃ→mˠ doubled for the geminate (cf. row kom̧m̧ool→kʷɛmˠmˠɛwɛlʲ), final h→ɰ
     ckv: ["mekisu", "məkisu"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "mekisu | root kisu | 親吻" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə
+    ar_sy: ["بوسة", "boːse"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect, 1901 (archive.org) "kiss, n. bowsi (bosi) p. bowset; v. a. bbus, bist, bus." https://archive.org/details/cu31924026888903; IPA: Crow's (bosi) = monophthong o: with final -i/e feminine; row uses -e for ة (ˈʒɪbne, ˈʔahwe). Crow already cited in this row (horn)
   },
 };

@@ -1017,6 +1017,7 @@ WORDS.bear = {
     psi: "inherited",
     lep: "inherited",
     obr: "inherited",
+    hno: "inherited",
   },
   routes: {
     inherited: { color: "#0d9f6e", emoji: "🐻", en: "the old word, kept", ja: "古い語のまま", ko: "옛말 그대로", zh: "沿用固有词", yue: "沿用固有詞", vi: "giữ từ cũ", th: "ยังใช้คำเดิม", id: "kata lama, tetap", hi: "पुराना शब्द, बरकरार", de: "das alte Wort, behalten", fr: "le mot ancien, gardé", it: "la parola antica, mantenuta", es: "la palabra antigua, conservada", pt: "a palavra antiga, mantida", ru: "старое слово, сохранено", uk: "давнє слово, збережене", ar: "الكلمة القديمة، محفوظة", he: "המילה הישנה, נשמרה", sw: "neno la zamani, limebaki" },
@@ -2068,5 +2069,6 @@ WORDS.bear = {
     psi: ["اینچ", "intʃ"],  // CDIAL 2431 ṛ́kṣa: Pashai iċ. Yun, Ju-Hong (2005) Pashai simple word list and texts with English and Pashto (SIL Language and Culture Archives; cited .
     lep: ["ᰠᰍᰦ", "səna"],  // fr.wiktionary 'ᰠᰍᰦ' (Lepcha), citing Heleen Plaisier, A Grammar of Lepcha (Brill 2007) "'''ᰠᰍᰦ''' ''saná'' {{pron|sə.na|lep}} # {{mammifères|lep}} Ours. … Références: R:Plaisier 2007" https://fr.wiktionary.org/wiki/ᰠᰍᰦ; IPA: Pronunciation stated in the entry (sə.na); fits the row's own reading of ᰠ with the inherent vowel as /sə/ (cf. row sun ᰠᰗᰪᰭ /sətsɯk, star ᰠᰝᰩᰲ /səhɔr)
     obr: ["ဝံ", "wam"],  // Lexibank hillburmish, Old Burmese list (underlying source Huang Bufan 1992, 藏缅语族语言词汇). Second source: Lexibank mannburmish (written Burmese, Mann 1998), 'wam' "OldBurmese | bear BEAR | wam | segments w a m | Huang1992; ProtoBurmish bear *wam"; IPA: Transliteration wam from the dataset. The spelling with anusvara ံ for final -m follows this row's own cells (သံ sam 'iron', နှလုံး n̥alumh).
+    hno: ["ریچھ", "ritʃːʰ"],  // Bashir & Conners (2019), A Descriptive Grammar of Hindko, Panjabi, and Saraiki (archive.org) "OIA ṛkṣa 'bear' (m) has developed into Hindko, Panjabi, and Saraiki ریچھ /ricch/ 'bear' (m)" https://archive.org/details/a-descriptive-grammar-of-hindko-panjabi-and-saraiki; IPA: Grammar's /ricch/ with geminate aspirate; row writes geminate aspirates as Cːʰ (ہتھ hatːʰ, اکھ əkːʰ)
   },
 };

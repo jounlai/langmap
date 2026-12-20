@@ -590,6 +590,10 @@ WORDS.seed = {
     ff: "plain",
     pcm: "sediz",
     ln: "plain",
+    ar_sy: "plain",
+    ee: "plain",
+    kg: "plain",
+    umb: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1147,5 +1151,9 @@ WORDS.seed = {
     ff: ["aawdi", "aːwdi"],  // en.wiktionary aawdi (refs Bah 2014, Mukoshy 2014, Niang 1997, Osborn et al 1993, Taylor 1932) "aawdi (ndi class, pl. aawɗi) # seed (that which is sown or planted); from the root aaw- 'sowing'" https://en.wiktionary.org/wiki/aawdi; IPA: Fula spelling letter for letter, doubled vowel long
     pcm: ["seed", "sid"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "Make una nor plant two difren seed for one whole" https://ebible.org/find/details.php?id=pcm; IPA: Naija phonemics, no vowel length
     ln: ["mbóto", "mbóto"],  // Freelang Lingala-English online dictionary "seed | bopó; seed | mbóto; seed | nyä" https://www.freelang.net/online/lingala.php; IPA: Spelling with tone mark kept, as row (lopóso lopóso)
+    ar_sy: ["بزر", "bɪzr"],  // Crow, Arabic Manual (Syrian dialect) 1901, English-Arabic vocabulary "seed, n. bezr p. bzurat." https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's transcription bezr; short front vowel written ɪ as the Damascus row does (ʔɪʒr)
+    ee: ["nuku", "nuku"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (Berlin 1930) "seed n. nuku, ku" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Row rule: Ewe orthography read letter for letter, tones unmarked (tsi /tsi)
+    kg: ["mbongo", "mboŋɡo"],  // Bentley, Dictionary and Grammar of the Kongo Language (San Salvador), 1887/1895, English-Kongo "Seed, n., mbongo, 2 (sing. only)." https://archive.org/details/dictionarygramma00bentuoft; IPA: Row rule: ng = ŋɡ (ntangu ntaŋɡu), otherwise letter for letter
+    umb: ["ombuto", "ombuto"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885), English-Umbundu "Seed, ombuto." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: Umbundu orthography letter for letter
   }
 };

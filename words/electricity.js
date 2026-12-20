@@ -456,6 +456,7 @@ WORDS.electricity = {
     lad: "amber",
     chy: "plain",
     ff: "flow",
+    ar_sy: "amber",
   },
   family2: {
     am: "flow",
@@ -882,6 +883,7 @@ WORDS.electricity = {
         lad: "loan",
         chy: "plain",
         ff: "loan",
+        ar_sy: "loan",
       },
       family2: {
         de: "shift",
@@ -1304,6 +1306,7 @@ WORDS.electricity = {
         lad: "elektr",
         chy: "plain",
         ff: "korent",
+        ar_sy: "elektr",
       },
       family2: {
         am: "korent",
@@ -1730,5 +1733,6 @@ WORDS.electricity = {
     lad: ["elektrisita", "elektɾisita"],  // Diksionario de Ladinokomunita (Orgun & Tinoco) "elektrisita: electricity." https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular orthography
     chy: ["nonomaʼéhoʼota", "nonomaʔéhoʔota"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org; also English Wiktionary 'electricity' translation table "nonoma'ého'ota ni. electricity. See: ho'ota 2 ; nonóma'e. Category: new." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule (ʼ → ʔ)
     ff: ["kuuran", "kuːɾan"],  // English Wiktionary Fula 'kuuran' (kaikki Fula extract) "kuuran noun — electrical current, power. From French courant." https://en.wiktionary.org/wiki/kuuran; IPA: Regular orthography: doubled vowel = length, r = ɾ
+    ar_sy: ["كهرباء", "kahraba"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (archive.org) "ما كان في كهرباء maa kaan fii kahraba 'there was no electricity'; 'nqataʕet él-kahraba mbaareh? انقطعت الكهرباء مبارح؟'" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Course transliteration kahraba (final hamza not pronounced)
   }
 };

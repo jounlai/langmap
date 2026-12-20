@@ -897,6 +897,7 @@ WORDS.tear = {
     dtp_kzj: "plain",
     mh: "water",
     ch: "plain",
+    umb: "plain",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1753,5 +1754,6 @@ WORDS.tear = {
     dtp_kzj: ["lomou", "lomou"],  // Kadazan dictionary (SIL Webonary 'kadazan') "lomou tears air mata minomulomou (shed) tears" https://www.webonary.org/kadazan/; IPA: regular orthography
     mh: ["dānnin kōmjaaļaļ", "rʲænʲnʲinʲ kɛmʲtʲæɰlˠæɰlˠ"],  // Marshallese-English Online Dictionary (MOD) "dānnin kōmjaaḷaḷ {dannin kemjahaḷhaḷ}. tears." https://ling.lll.hawaii.edu/dicts/MOD/MED2D.htm; IPA: MED phonemic {dannin kemjahaḷhaḷ} with the row's Bender→IPA mapping (dān {dan}→rʲænʲ)
     ch: ["låguʼ", "lɑɡuʔ"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "tear (drop of liquid) lågu’" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: å→ɑ, ’→ʔ
+    umb: ["esuenena", "esuenena"],  // Pereira do Nascimento, Grammatica do Umbundu (1894), glossaries both ways "lagrima, s. esuenena. / esuenena. s. lagrima." https://archive.org/details/grammaticadoumbu00pereuoft; IPA: Row orthography rule
   },
 };

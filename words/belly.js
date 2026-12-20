@@ -709,6 +709,10 @@ WORDS.belly = {
     ar_gulf: "plain",
     mai: "petta",
     ff: "plain",
+    ee: "plain",
+    ar_sy: "batn",
+    bci: "plain",
+    zza: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1406,5 +1410,9 @@ WORDS.belly = {
     ar_gulf: ["كرش", "karʃ"],  // Rosetta Project, Gulf Spoken Swadesh List "belly: karʃ" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: source transcription
     mai: ["पेट", "peːʈ"],  // Rosetta Project, Maithili Swadesh List (archive.org rosettaproject_mai_swadesh-1) "belly: pet" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading (ए = eː, ट = ʈ) as in row
     ff: ["reedu", "ɾeːdu"],  // Rosetta Project, Pulaar Swadesh List; Wiktionary Fula reedu 'stomach' "belly: reedu" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: regular orthography (ee = eː, r = ɾ)
+    ee: ["dɔme", "dɔme"],  // Gbesela Yeye English-Ewe Dictionary; Westermann, Wörterbuch der Ewe-Sprache II (1906) "Gbesela Yeye: "belly n. dɔme, ƒo, ƒodo" (OCR 'dome, fo, fodo'); Westermann: "Bauch m. (4) ƒo, dɔme, ...; Bauchhöhle f. dɔme"" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as the row
+    ar_sy: ["بطن", "batˤn"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""belly, n. baṭn."" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; ط = tˤ as in the row
+    bci: ["ku", "ku"],  // French Wiktionary, ku (Baoulé), via kaikki.org frwiktionary ""ku (nom): Ventre. « Koffi ku yili akualasue » Koffi est rassasié"" https://fr.wiktionary.org/wiki/ku; IPA: Row rule: plain Baoulé spelling
+    zza: ["mesk", "mɛsk"],  // English Wiktionary, belly translations (abdomen) ""Zazaki: mesk f"" https://en.wiktionary.org/wiki/belly; IPA: Row rule e = ɛ (kesk kɛsk, dest dɛst)
   }
 };

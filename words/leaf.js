@@ -725,6 +725,10 @@ WORDS.leaf = {
     mai: "parnam",
     mwr: "parnam",
     skr: "patra",
+    ar_lb: "waraq",
+    lg: "plain",
+    sg: "plain",
+    mos: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1422,5 +1426,9 @@ WORDS.leaf = {
     mai: ["पान", "paːn"],  // English Wiktionary, Maithili पान "Maithili पान, from Sanskrit पर्ण; IPA /paːn/; Noun # leaf" https://en.wiktionary.org/wiki/पान; IPA: Wiktionary IPA
     mwr: ["पान", "paːn"],  // English Wiktionary, Marwari पान "Marwari पान # leaf; IPA /pan/" https://en.wiktionary.org/wiki/पान; IPA: Wiktionary gives /pan/; written with the row's aː for आ (पाणी /paːɳiː/)
     skr: ["پترا", "pətɾaː"],  // English Wiktionary, Saraiki پترا "Saraiki پَترا, from Sanskrit पत्त्र; IPA /pət̪.ɾaː/ Noun # leaf" https://en.wiktionary.org/wiki/پترا; IPA: Wiktionary IPA in row style
+    ar_lb: ["ورقة", "ˈwaraʔa"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "leaf, n. wara"a p. wara" (owra")" https://archive.org/details/cu31924026888903; IPA: Crow's wara"a, where " = glottal stop for qāf. The final -a stays after r, as in the row's بيضة-type cells.
+    lg: ["ekikoola", "etʃikoːla"],  // English–Luganda Dictionary version 2.0, archive.org "leaf ekikoola" https://archive.org/details/English-lugandaDictionary; IPA: Row rules: ki → tʃi (ekitabo etʃitabo); a doubled vowel is long (omusaayi omusaːji).
+    sg: ["kugbë", "kuɡbe"],  // SIL Webonary Sango dictionary (dictionnaire sango–français); also Taber & Samarin, A Dictionary of Sango (1965, ERIC) "kugbë [ku.gbe] n. feuille; Taber: 'leaf (of plant, or of paper) kugbe N'" https://cloud-api.webonary.org/v1/search/entry/sango?text=feuille; IPA: Webonary's pronunciation ku.gbe. Tone dropped as the row does.
+    mos: ["vãoogo", "vãoːɡo"],  // SIL Webonary Mooré dictionary "vãoogo: feuille | leaf (pl. vãado, vãto)" https://cloud-api.webonary.org/v1/search/entry/moore?text=leaf; IPA: Row orthography rule: doubled vowel = ː, g = ɡ.
   }
 };

@@ -679,6 +679,9 @@ WORDS.small = {
     mag: "chotta",
     mai: "chotta",
     ff: "plain",
+    sg: "plain",
+    luo: "plain",
+    ar_sy: "saghir",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1330,5 +1333,8 @@ WORDS.small = {
     mag: ["छोट", "tʃʰoːʈ"],  // IE-CoR, Magahi SMALL "Magahi | small | choṭ | छोट | phon cʰot(ɑ) — 'One is phonological variant of the other'" https://iecor.clld.org/; IPA: Regular reading: छ = tʃʰ (row मछरी mətʃʰəriː), ओ = oː (row सोन soːn), ट = ʈ
     mai: ["छोट", "tʃʰoːʈ"],  // IE-CoR, Maithili SMALL "Maithili | small | choṭ | छोट | phon tʃʰoʈ (also ‘short’)" https://iecor.clld.org/; IPA: IE-CoR phon, ओ written oː as in the row's रोटी roːʈiː
     ff: ["pamaro", "pamaɾo"],  // English Wiktionary Fula 'pamaro' (kaikki Fula extract) "pamaro adj — (Pular, Maasina) small" https://en.wiktionary.org/wiki/pamaro; IPA: Regular Fula orthography, r = ɾ as row buuru buːɾu
+    sg: ["kêtê", "kete"],  // Taber, A Dictionary of Sango (Hartford Seminary Foundation, 1965); spelling kêtê as in fr.wiktionary Sango example "kete An: 1. small, little, narrow, thin {kete molenge: a small child}; English side: small Adj: kete" https://archive.org/details/DictionaryOfSango; IPA: Taber writes ɛ with a separate letter (OCR £), and kete has plain e, so /e/; tones omitted as in the row (ngu /ŋɡu)
+    luo: ["matin", "matin"],  // Odaga, English-Dholuo Dictionary (Lake Publishers 1997), archive.org eng-dho "little (adj & adv) matin maok; tiny (adj) matin ahinya" https://archive.org/details/eng-dho; IPA: Regular Dholuo orthography (surface = IPA, like maber)
+    ar_sy: ["زغير", "zɣiːr"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901) "small, a. zghir p. zghar c. azghar sup. al-azghar" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription zghir (gh = /ɣ/); long ī of the fuʕīl adjective pattern, as in the row's long-vowel marking
   }
 };

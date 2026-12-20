@@ -708,6 +708,9 @@ WORDS.child = {
     ptrk: "plain",
     paus: "anak",
     ofs: "kintha",
+    ar_sy: "plain",
+    dje: "plain",
+    luo: "plain",
   },
   family2: {
     krc: "bala",
@@ -1395,5 +1398,8 @@ WORDS.child = {
     ptrk: ["*ogul", "oɣul"],  // Wiktionary Reconstruction:Proto-Turkic/ogul (Clauson 83–84 oğul) "# child ... {{R:trk:Clauson|page=83-84|entry=oğul}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/ogul; IPA: row rule intervocalic g=ɣ (*jagmur /jaɣmur)
     paus: ["*aNak", "aNak"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 24834 "PAN *aNak 'child, offspring; son, daughter; interest on a loan' - Saisiyat ?alak 'baby', Hoanya ada ~ ala 'child'" https://acd.clld.org/cognatesets/24834; IPA: Row convention: reconstruction without asterisk (row *quzaN /quzaN/)
     ofs: ["kind", "kind"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_k.html), s.v. kind "kind 80 und häufiger, afries., st. N. (a): nhd. Kind; ne. child; ÜG.: lat. filius, infans, puer" https://www.koeblergerhard.de/afries/afries_k.html; IPA: Plain orthography as row (hund /hund/; osx kind /kind/)
+    ar_sy: ["ولد", "walad"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "child, n. walad p. uled (owlad)" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription read letter for letter
+    dje: ["zanka", "zanka"],  // FSI Djerma Basic Course (1966) "Ay si'da zanka. — I don't have a child. / Abdu si'da zanka. — Abdu doesn't have a child." https://archive.org/details/micro_IA41153361_0401; IPA: Course notes one-to-one sound/symbol orthography; stress mark not used in the row
+    luo: ["nyathi", "ɲaθi"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "child, children (n) nyathi, pl nyithindo." https://archive.org/details/eng-dho; IPA: Row rules ny = ɲ, th = θ (thuno θuno)
   }
 };

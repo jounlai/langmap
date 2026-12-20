@@ -593,6 +593,10 @@ WORDS.bite = {
     ain: "plain",
     wic: "plain",
     ff: "plain",
+    ar_sy: "plain",
+    sid: "plain",
+    bci: "plain",
+    ban: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1143,5 +1147,9 @@ WORDS.bite = {
     ain: ["クパ", "kupa"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "kupa クパ【他動】…を噛む､ …をかみつぶす。☆参考 基本的には一回かむことを言う。{E: to bite, chew…} / 萱野: kupa クパ 噛む，かじる．" https://ainugo.nam.go.jp/dic; IPA: romanization kupa, letter-for-letter
     wic: ["taʔa", "taʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 49 "-taʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: bound verb stem written without hyphen, as the row does for drink (-kikʔa → kikʔa) and sleep (-hiʔinck → hiʔinck)
     ff: ["ŋatude", "ŋatude"],  // Peace Corps Niger, Dictionnaire de Fulfulde (1991); en.wiktionary ŋatugol (Bah 2014; Pulaar ŋatde) "bite ŋatude .vb. (OCR 'natude') | Wiktionary ŋatugol: (transitive, Pular) to bite; from Proto-Fula-Serer *ŋat" https://en.wiktionary.org/wiki/ŋatugol; IPA: Row infinitive -de (ñaamde, yarude); spelling letter for letter
+    ar_sy: ["يعضّ", "jʕadˤdˤ"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""bite, v. a. bi'aḍḍ, 'aḍḍait, 'aḍḍ."" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's imperfect bi'aḍḍ without the b- prefix, matching the row's imperfect verbs (ياكل jaːkol, يشرب jɪʃrab)
+    sid: ["gaʼmi", "ɡaʔmi"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019), LX000425 ""gaʔmi (official orthography ga’mi), Verb — bite; eat"; Rosetta Sidamo Swadesh list 'bite: gɛʔme'" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; ʼ for the glottal stop as the row (woʼma, qulxuʼme); verb headword in -i as the row's giiri, dayi
+    bci: ["ka", "ka"],  // French Wiktionary, ka (Baoulé), via kaikki.org frwiktionary ""ka (verbe): Mordre. « Alua'n ɔ' a ka min. » Le chien m'a mordu."" https://fr.wiktionary.org/wiki/ka; IPA: Row rule: plain Baoulé spelling, tones not written (di, bla)
+    ban: ["gutgut", "ɡutɡut"],  // English Wiktionary, gutgut (Balinese), ref. Kamus Bali–Indonesia (KBB); bite translation table ""gutgut (Balinese script ᬕᬸᬢ᭄ᬕᬸᬢ᭄) verb — to bite. From Proto-Austronesian *gutgut"" https://en.wiktionary.org/wiki/gutgut; IPA: Regular Balinese Latin spelling as the row (tulang tulaŋ, cicing tʃitʃiŋ)
   }
 };

@@ -593,6 +593,13 @@ WORDS.fog = {
     zh_jiao: "wu",
     ar_sd: "dabab",
     rw: "plain",
+    ar_lb: "plain",
+    ar_sy: "plain",
+    pcc: "plain",
+    mos: "plain",
+    sg: "plain",
+    umb: "plain",
+    lg: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1151,5 +1158,12 @@ WORDS.fog = {
     zh_jiao: ["雾", "vu˦˨"],  // English Wiktionary 'Dialectal synonyms of 霧' (Jiaoliao Mandarin: Qingdao 霧, 霧露); reading from MCPDict 青島 table "Qingdao: 霧, 霧露 / 青島.tsv: 霧 vu2" https://en.wiktionary.org/wiki/霧; IPA: MCPDict 青島 tone 2 = ˦˨; v- initial as in the row's 五 vu˥˥
     ar_sd: ["ضباب", "dˤabaːb"],  // Amery, English-Arabic Vocabulary ... Anglo-Egyptian Sudan (1905) "Fog. ضباب Dabab" https://archive.org/details/englisharabicvoc00ameriala; IPA: source transliteration Dabab; ḍād = dˤ
     rw: ["igihu", "iɡihu"],  // Iriza Kinyarwanda-English Dictionary (2006) "igihu n. fog; thick mist; haze; ... [English index] fog igihu; amashuka." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: regular orthography
+    ar_lb: ["غطيطة", "ɣtˤajtˤa"],  // Feghali, Spoken Lebanese (1999), glossary "fog GTayTa; (vocab) fog, mist." https://archive.org/details/SpokenLebanese; IPA: Feghali transcription: G = /ɣ/, T = emphatic /tˤ/, ay diphthong
+    ar_sy: ["غطيطة", "ɣtˤajtˤa"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary "fog, n. ghtaita. / mist, n. ghtaita." https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's transcription gh = /ɣ/, ai = /aj/; emphatic t confirmed by Feghali's Syro-Lebanese GTayTa
+    pcc: ["lacmoos", "la˥˧moː˧˥"],  // Luodian Bouyei Dictionary (SIL, Webonary) "lacmoos :: Fog or mist." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=fog; IPA: Row rules: tone c = ˥˧ (gac ka˥˧), tone s = ˧˥ (mos mo˧˥), oo = oː
+    mos: ["wulgu", "wulɡu"],  // SIL Webonary Mooré dictionary "wulgu :: brume, brouillard | haze, mist, fog, smog" https://cloud-api.webonary.org/v1/search/entry/moore?text=fog; IPA: Row orthography rule, letter for letter
+    sg: ["mbîndä", "mbinda"],  // SIL Webonary Sango dictionary; Taber & Samarin 1965 "mbîndä n :: 1 nuage; 2 brouillard; Taber: 'fog N : mbinda N - also means cloud'" https://cloud-api.webonary.org/v1/search/entry/sango?text=nuage; IPA: Row rule: tone diacritics dropped
+    umb: ["ombundu", "ombundu"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Fog, ombundu." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: letter for letter
+    lg: ["olufu", "olufu"],  // Stranger-Johannessen & Caezaria Public Library, English-Luganda dictionary v2.0 "mist olufu" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: letter for letter
   }
 };

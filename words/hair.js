@@ -715,6 +715,8 @@ WORDS.hair = {
     arq: "sar",
     mai: "kesa",
     ff: "plain",
+    ar_lb: "sar",
+    mos: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1414,5 +1416,7 @@ WORDS.hair = {
     arq: ["شعر", "ʃʕər"],  // Rosetta Project, Algerian Spoken Swadesh List "hair: ʃʕərˁ" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; rˁ written plain r as in row
     mai: ["केश", "keːʃ"],  // Rosetta Project, Maithili Swadesh List "hair: kesh" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading
     ff: ["sukundu", "sukundu"],  // Rosetta Project, Pulaar Swadesh List "hair: sukundu" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: regular orthography
+    ar_lb: ["شعر", "ʃʕar"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "hair, n. sh'ara p. sh'ar" https://archive.org/details/cu31924026888903; IPA: Crow's collective sh'ar, where ' = ʕ.
+    mos: ["zoobdo", "zoːbdo"],  // SIL Webonary Mooré dictionary "zoobdo: cheveux | hair (pl.)" https://cloud-api.webonary.org/v1/search/entry/moore?text=hair; IPA: Row orthography rule: doubled vowel = ː. The citation form in the source is plural.
   }
 };

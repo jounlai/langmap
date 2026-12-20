@@ -911,6 +911,8 @@ WORDS.bread = {
     dru: "panis",
     bnn: "panis",
     pi_edu: "other",
+    din: "plain",
+    sg: "panis",
   },
   family2: {
     maw: "braud",
@@ -1772,5 +1774,7 @@ WORDS.bread = {
     dru: ["pange", "paŋə"],  // 原住民族語言線上詞典, 霧台魯凱語 "pange | 霧台魯凱語 | 麵包；餅" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules ng→ŋ, e→ə
     bnn: ["paang", "paaŋ"],  // 原住民族語言線上詞典, 郡群布農語 "paang | 郡群布農語 | 麵包-借詞" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule ng→ŋ; long vowels written double as in row ngaan /ŋaan
     pi_edu: ["pūva", "puːva"],  // PTS Pali-English Dictionary s.v. pūva; same word as pi row पूव "pūva: a cake, baked or fried"; IPA: Same IPA as pi row's bread cell पूव /puːva/
+    din: ["ayup", "ajup"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "bread — ayudp Sg: ayup. n. bread; food … ayup / ayudp SWr n. toasted or baked flour or bran, bread; dough" https://archive.org/details/englishdinkadictionary; IPA: Row rule y = j
+    sg: ["mapa", "mapa"],  // Taber/Samarin, A Dictionary of Sango (1965) "mapa [mapa, mampa] N: bread - used also of some local approximations of bread made from manioc / English index: bread N: mapa N" https://archive.org/details/DictionaryOfSango; IPA: Bracketed pronunciation in source; row orthography rule
   },
 };

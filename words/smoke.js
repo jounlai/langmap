@@ -715,6 +715,8 @@ WORDS.smoke = {
     gez: "plain",
     th_isan: "ghwan",
     ar_tn: "plain",
+    ar_sy: "plain",
+    sg: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1397,5 +1399,7 @@ WORDS.smoke = {
     gez: ["ጢስ", "tʼiːs"],  // Leslau, Comparative Dictionary of Geʿez (1987), root ṭys (archive.org djvu text) "ṭys, ṭesa (yəṭis) 'smoke' (intr.) ... ʾaṭesa 'emit smoke, produce smoke'; ṭis 'smoke' (n)" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel; ejective as row ቀ /kʼ/, ፀ /tsʼ/; i long as row ጸሊም /sˤalliːm/
     th_isan: ["ควัน", "kʰua̯n˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ควัน แปลว่า สิ่งที่มีสีดำหรือสีขาวเหมือนหมอกลอยจากของที่ไหม้ไฟ เรียก ควัน … ภาษาอังกฤษ : smoke; Typhoon: ควัน kʰ u a̯ n ˧˥˨" https://esan108.com/dict/view/ควัน; IPA: Typhoon Isan dictionary IPA
     ar_tn: ["دخان", "duxxaːn"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "(duxxa:n) smoke, tobacco" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transliteration; source gives both senses (homonym with tobacco)
+    ar_sy: ["دخّان", "duxxaːn"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""smoke, n. dukhkhān"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription: kh = x, doubled consonant written double as the row writes majj
+    sg: ["gürü", "ɡuru"],  // English Wiktionary, smoke translations (visible particles and vapour given off by burning material) ""Sango: gürü"" https://en.wiktionary.org/wiki/smoke; IPA: Row rule: diacritics dropped, ü → u (kürü kuru, püpülenge pupulenɡe)
   }
 };

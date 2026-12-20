@@ -973,6 +973,8 @@ WORDS.yellow = {
     dzg: "plain",
     ext: "bitter",
     bla: "plain",
+    sg: "plain",
+    mos: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1900,5 +1902,7 @@ WORDS.yellow = {
     dzg: ["êlli", "èllí"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "êlli 1 èllí adj. jaune yellow" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     ext: ["amarillu", "amaˈɾiʎu"],  // en.wiktionary yellow/translations (Extremaduran: amarillu); ext.wikipedia 'Oru' "* Extremaduran: {{t|ext|amarillu|m}}; ext.wikipedia: "un metal de transición brandu, brillanti, amarillu, pesau""; IPA: regular orthography; ll=ʎ as in row caballu /kaˈβaʎu/, lluvia /ˈʎuβja/
     bla: ["otahko", "otaxko"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "adt | otahko | orange, yellow (cf. otahkoíítahtaa 'Yellowstone river, lit: yellow river')"; IPA: Row rule: h → x; colour stem as the row's red máóhk, green ótssko
+    sg: ["kambîri", "kambiri"],  // SIL Webonary Sango dictionary "kambîri: huile de palme chauffée; jaune (être); orange (être)" https://cloud-api.webonary.org/v1/search/entry/sango?text=jaune; IPA: Row rule: plain orthography with tone dropped; r = r (para, kuru). The word is named after heated palm oil.
+    mos: ["kõodre", "kõːdre"],  // SIL Webonary Mooré dictionary "kõodre 3: jaune | yellow (kõodre 2: fièvre jaune | yellow fever)" https://cloud-api.webonary.org/v1/search/entry/moore?text=yellow; IPA: Row orthography rule: the nasal vowel is kept and õo = õː.
   },
 };

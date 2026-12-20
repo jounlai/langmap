@@ -747,6 +747,11 @@ WORDS.road = {
     xto: "plain",
     orv: "pontoh",
     bar: "strata",
+    lg: "plain",
+    umb: "njida",
+    din: "plain",
+    lua: "njida",
+    ar_sy: "tariq",
   },
   family2: {
     it_dan: "camminus",
@@ -1481,5 +1486,10 @@ WORDS.road = {
     xto: ["𑀬𑁆𑀢𑀸𑀭𑁆", "jtaːr"],  // English Wiktionary Tocharian A ytār (cross-ref Adams s.v. ytārye p. 559) "ytār: road, way" https://en.wiktionary.org/wiki/yt%C4%81r; IPA: Transliteration: y=j, ā=aː as the row (maːk, jsaːr)
     orv: ["путь", "putĭ"],  // English Wiktionary Old East Slavic путь, citing Sreznevsky II:1735 "путь (m.): way, path" https://en.wiktionary.org/wiki/%D0%BF%D1%83%D1%82%D1%8C; IPA: Row transliteration style: (кость /kostĭ/, вьсь /vĭsĭ/)
     bar: ["Stråßn", "ˈʃd̥rɔːsn̩"],  // English Wiktionary Bavarian 'Stråßn' (kaikki Bavarian extract) "Stråßn noun /ˈʃd̥rɔːsn̩/ — street; road (a way wide enough to be passable for vehicles, generally paved, in or outside a settlement)" https://en.wiktionary.org/wiki/Stråßn; IPA: Wiktionary IPA, same style as row sterbn ˈʃd̥ɛɐ̯m
+    lg: ["oluguudo", "oluɡuːdo"],  // English-Luganda dictionary (Stranger-Johannessen & Caezaria Public Library, 2008) "road oluguudo" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: doubled vowel = ː, g = ɡ (eggaali → eɡːaːli)
+    umb: ["onjila", "ondʒila"],  // Pereira do Nascimento, Grammatica do Umbundu (1894), Portuguese–Umbundu glossary and texts "caminho, s. onjila … 'Onde a perdeste? No caminho para a capital.' = 'M'onjila ia k'ombala'" https://archive.org/details/grammaticadoumbu00pereuoft; IPA: Row rule nj = ndʒ (onjamba → ondʒamba); homonym of the row's bird onjila
+    din: ["dhol", "d̪ol"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "dhol / dhol SWr n. path, road, way; route." https://archive.org/details/englishdinkadictionary; IPA: Row rule dh = d̪ (like th = t̪, nh = n̪)
+    lua: ["nshila", "nʃila"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Road, n., nxila, 3. / Path, n., nxila (njila), 3. Alphabet §11: 'X is used arbitrarily to represent the single sound of sh.'" https://archive.org/details/grammardictionar00morr; IPA: Source says x = sh; surface in the row's sh spelling (mushipa → muʃipa)
+    ar_sy: ["طريق", "tˤariːʔ"],  // Crow, Arabic Manual … Syrian dialect (1901) "road, n. derb p. drub; tari" p. turu"; sikki p. sikek." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration, " = glottal stop for qaf (as in the row's qamar → ʔamar); long ī from the spelling
   }
 };

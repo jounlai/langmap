@@ -643,6 +643,9 @@ WORDS.dry = {
     acw: "plain",
     yo: "plain",
     wo: "plain",
+    ar_lb: "nashif",
+    lg: "plain",
+    mos: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1255,5 +1258,8 @@ WORDS.dry = {
     acw: ["جاف / ناشف", "dʒaːf / naːʃif"],  // en.wiktionary 'dry' translation table (lacking any kind of liquid or moisture), Hijazi Arabic "Hijazi Arabic: جَاف (jāf), نَاشِف (nāšif); verb 'to become dry': جَفّ (jaff), نِشِف (nišif)" https://en.wiktionary.org/wiki/dry; IPA: Source romanisation; j = dʒ as the row's يجي jidʒi
     yo: ["gbẹ", "ɡbɛ"],  // en.wiktionary gbẹ (Yoruba), Etymology 2 "Etymology 2, from Proto-Yoruboid *gbɛ: Verb gbẹ # (intransitive) to become dry; to become dehydrated # to dry up" https://en.wiktionary.org/wiki/gbẹ; IPA: Row style: mid tone unmarked, gb = ɡb (gbẹ́ ɡbɛ́)
     wo: ["wow", "wɔw"],  // Freelang Wolof-English online dictionary "be dry | wow" https://www.freelang.net/online/wolof.php; IPA: Row rule o = ɔ (welo wɛlɔ); stative verb like the row's good baax
+    ar_lb: ["ناشف", "ˈneːʃif"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "dry, a. neshif c. anshaf; yebis" https://archive.org/details/cu31924026888903; IPA: Crow's neshif. The source says Beirut elif is pronounced like 'a' in 'fate' (imāla), so ā → eː, as in the row (تيتا teːta).
+    lg: ["kikalu", "tʃikalu"],  // English–Luganda Dictionary version 2.0, archive.org "dry ekikalu, okukaza" https://archive.org/details/English-lugandaDictionary; IPA: The stem -kalu is given in the class-7 form without the augment, like the row's good kirungi and big kinene. ki → tʃi as the row does.
+    mos: ["koɛɛnga", "koɛːŋɡa"],  // SIL Webonary Mooré dictionary "koɛɛnga 1: sec | dry; énergique, vigoureux" https://cloud-api.webonary.org/v1/search/entry/moore?text=dry; IPA: Row rule: doubled vowel = ː, ng = ŋɡ (zãnga zãŋɡa).
   }
 };

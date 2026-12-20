@@ -818,6 +818,8 @@ WORDS.camel = {
     yue_nn: "luotuo",
     mdf: "ulban",
     bnn: "plain",
+    ar_sy: "gamal",
+    ar_lb: "gamal",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1580,5 +1582,7 @@ WORDS.camel = {
     yue_nn: ["骆驼", "lɔk˧ tʰɔ˨˩"],  // MCPDict 南寧 "駱 lɔk7b '駱駝;姓'; 駝 tʰɔ4 '駝背,駱駝'" https://mcpdict.sourceforge.io/; IPA: 7b = row ˧ (血 hyt˧); tone 4 (阳平) = row ˨˩ (人 jɐn˨˩)
     mdf: ["верблюд", "vʲerblʲut"],  // Akusanat, entry "верблюд (N), phonet verbľut; fin kameli" IPA: source phonetic transcription 'verbľut'; palatalised в before е as in row's ведь vʲedʲ
     bnn: ["tasasikiskunul", "tasasikiskunul"],  // 原住民族語言線上詞典, 郡群布農語 "tasasikiskunul = 駱駝" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    ar_sy: ["جمل", "ʒamal"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (archive.org) "b-hayaati maa lakl-t lahm jamal, camel بحياتي ما ... لحم جمل ; drill list 'jamal جمل' (OCR)" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Course transliteration jamal; the row writes ج as ʒ (جبنة ˈʒɪbne, الجمعة ilˈʒumʕa). Second witness: Crow 1901 'camel, n. jemel'
+    ar_lb: ["جمل", "ʒamal"],  // Alexander Hourani, Grammar of the Beirutian Language, 2005 (archive.org) "jamal ‘camel’ (m.) S jamal D jamalen" https://archive.org/details/grammar-of-the-beirutian-language-alexander-hourani_202303; IPA: Hourani transcription jamal; the Lebanese row writes ج as ʒ (جبنة ˈʒibne)
   },
 };

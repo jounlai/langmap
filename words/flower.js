@@ -713,6 +713,8 @@ WORDS.flower = {
     el_kath: "plain",
     th_isan: "plain",
     ar_tn: "plain",
+    pcc: "hua",
+    umb: "plain",
   },
   family2: {
     ku: "gul",
@@ -1396,5 +1398,7 @@ WORDS.flower = {
     el_kath: ["ἄνθος", "ˈanθos"],  // LSJ via Logeion (also el.wiktionary άνθος) "ἄνθος (A), ους, τό ... blossom, flower, πέτονται ἐπʼ ἄνθεσιν εἰαρινοῖσιν Il. 2.89" https://logeion.uchicago.edu/ἄνθος; IPA: Modern Greek reading of the learned spelling as the row (φλοιός /fliˈos/, νέφος /ˈnefos/); θ = θ
     th_isan: ["ดอก", "dɔːk̚˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ดอก แปลว่า สิ่งที่ผลิออกจากต้นหรือกิ่งเรียก ดอก เช่น ดอกมี้ ดอกม่วง ดอกจำปา … ภาษาอังกฤษ : flower; Typhoon: ดอก d ɔː k̚ ˨" https://esan108.com/dict/view/ดอก; IPA: Typhoon Isan dictionary IPA
     ar_tn: ["نوّارة", "nawwaːra"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "FLOWER (2) n.m.coll. (nawwa:r) n.f.sg. (nawwa:ra) pl. (nawwa:ra:t)" https://archive.org/details/ERIC_ED183017; IPA: Dictionary's phonemic transliteration (singular, like the row's ورقة warqa)
+    pcc: ["wal", "wa˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "wal :: Flower." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=flower; IPA: Row rules: open-syllable a = a (mal ma˨˦), tone l = ˨˦
+    umb: ["oneneho", "oneneho"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Flower, oneneho." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: letter for letter
   }
 };

@@ -583,6 +583,7 @@ WORDS.germany = {
     zh_zz: "deutsch",
     hsn_yz: "deutsch",
     ar_tn: "alemanni",
+    sg: "other",
   },
   routes: {
     deutsch: {"color":"#0891b2","emoji":"🗣️","en":"the Germans' own word","ja":"ドイツ人の自称","ko":"독일인의 자칭","zh":"德国人的自称","yue":"德國人嘅自稱","vi":"tên tự gọi của người Đức","th":"ชื่อที่ชาวเยอรมันเรียกตัวเอง","id":"sebutan orang Jerman sendiri","hi":"जर्मनों का अपना शब्द","de":"die Selbstbezeichnung","fr":"le nom que se donnent les Allemands","it":"il nome che si danno i tedeschi","es":"el nombre que se dan los alemanes","pt":"o nome que os alemães se dão","ru":"самоназвание немцев","uk":"самоназва німців","ar":"اسم الألمان لأنفسهم","he":"השם שהגרמנים קוראים לעצמם","sw":"jina la Wajerumani wenyewe"},
@@ -1106,5 +1107,6 @@ WORDS.germany = {
     zh_zz: ["德国", "tɛ˨˦ kuo˨˦"],  // MCPDict 鄭州 (《郑州方言志》) "鄭州 德 tɛ24; 國 kuo24 {文}"; IPA: Readings stated per character; literary 國 for the country name
     hsn_yz: ["德国", "te˧˧ kue˧˧"],  // MCPDict 冷水灘 (《湖南永州话研究》) "冷水灘 德 te33; 國 kue33"; IPA: Per-character readings
     ar_tn: ["ألمانيا", "almaːnjaː"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""GERMANY (alma:nya:)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription alma:nya: (colon = length, y = j) [verifier: Confirmed: 'GERMANY (alma:nya:)'. URL corrected.]
+    sg: ["Zâmani", "zamani"],  // SIL Webonary Sango dictionary "Zâmani: Allemagne" https://cloud-api.webonary.org/v1/search/entry/sango?text=Allemagne; IPA: Row rule: plain orthography; the circumflex is tone and is dropped in IPA (lâ la, nyâü ɲau).
   },
 };

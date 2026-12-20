@@ -433,6 +433,9 @@ WORDS.newspaper = {
     ckv: "news",
     chy: "report",
     ain: "news",
+    ar_lb: "palm",
+    sg: "plain",
+    mos: "plain",
   },
   family2: {
     ar: "leaf",
@@ -829,6 +832,9 @@ WORDS.newspaper = {
         ckv: "loan",
         chy: "own",
         ain: "loan",
+        ar_lb: "shift",
+        sg: "plain",
+        mos: "plain",
       },
       family2: {
         gu: "loan",
@@ -1213,6 +1219,9 @@ WORDS.newspaper = {
         ckv: "shinbun",
         chy: "plain",
         ain: "shinbun",
+        ar_lb: "jarida",
+        sg: "plain",
+        mos: "plain",
       },
       family2: {
         ar: "plain",
@@ -1611,5 +1620,8 @@ WORDS.newspaper = {
     ckv: ["sinbun", "sinbun"],  // 原住民族語言線上詞典 (噶瑪蘭語) "sinbun = 報紙 （借日）; simbun = 報紙" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic; dictionary marks it as a Japanese loan (shinbun)
     chy: ["hóoʼxevávȯxeʼėstooʼo", "hóːʔxevávoxeʔestoːʔo"],  // Cheyenne Dictionary (Chief Dull Knife College) "hóo'xevávȯxe'ėstoo'o ni. newspaper. Lit: announce-paper See: mȯxe'ėstoo'o." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention, as row mȯxeʼėstooʼo moxeʔestoːʔo: vowel sequences ː, ʼ = ʔ, ȯ ė written o e
     ain: ["シンプン", "ɕinpun"],  // 田村すゞ子『アイヌ語沙流方言辞典』 example under eymek, via アイヌ語アーカイブ (Saru) "eymek エイメㇰ 【他動】[e-imek …で・分配する] …を分配する､ …を配る。sinpun eymek kor omanan シンプン エイメㇰ コㇿ オマナン 新聞を配って歩く(回る)｡" https://ainugo.nam.go.jp/search/word; IPA: Tamura's romanization sinpun (a loan from Japanese 新聞). シ is written ɕ as in the row's シネ ɕine and シサㇺ ɕisam. Attested only in this example sentence.
+    ar_lb: ["جريدة", "ʒeˈriːde"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "newspaper, n. jurnel p. jurnelat; gazetta; jeridi" https://archive.org/details/cu31924026888903; IPA: Crow's jeridi, with j = ʒ and final ta marbuta written -e as in the row. Long ī follows the Arabic spelling.
+    sg: ["mbëtïsango", "mbɛtisaŋɡo"],  // SIL Webonary Sango dictionary "mbëtïsango [mbɛ.ti.sa.ŋgo] journal, revue" https://cloud-api.webonary.org/v1/search/entry/sango?text=journal; IPA: Webonary's pronunciation, with ŋg written ŋɡ as in the row (ngu ŋɡu). Literally 'news paper' (mbëtï 'paper/book' + sango 'news').
+    mos: ["kibay sebre", "kibaj sebre"],  // SIL Webonary Mooré dictionary "kibay sebre: journal | journal, newspaper, magazine" https://cloud-api.webonary.org/v1/search/entry/moore?text=newspaper; IPA: Row orthography rule, y = j. sebre 'book' is already in the row as sebre /sebre/.
   }
 };

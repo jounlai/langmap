@@ -732,6 +732,8 @@ WORDS.year = {
     pmng: "plain",
     ar_tn: "am",
     azb: "yil",
+    sg: "plain",
+    mos: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1442,5 +1444,7 @@ WORDS.year = {
     pmng: ["*hon", "hon"],  // Wiktionary Reconstruction:Proto-Mongolic/hon (Middle Mongol Phags-pa ꡜꡡꡋ hon) "Noun *hon (the duration of a) year; Coordinate terms: *ǰil ([calendar] year), *nasun (year [of age]) ... Phags-pa script: ꡜꡡꡋ (hon)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/hon; IPA: reconstruction letters read as IPA
     ar_tn: ["عام", "ʕaːm"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977); en.wiktionary سنة (Tunisian Arabic) dual عامين "YEAR (1) n.m.sg. (3a:m) pl. (3wa:m) or pl. (sni:n) ex: How many years did you spend in France (qadda:sh min 3a:m 3addi:t fi fra:nsa) | Wiktionary: d=عَامِين dtr=ʕāmìn" https://archive.org/details/micro_IA41153333_0625; IPA: Source transcription 3a:m; Wiktionary ā (no imala) in ʕāmìn
     azb: ["ایل", "il"],  // en.wiktionary il (Azerbaijani), az-variant Arabic script # year" https://en.wiktionary.org/wiki/il; IPA: Regular reading
+    sg: ["ngû", "ŋɡu"],  // SIL Webonary Sango dictionary; Taber & Samarin, A Dictionary of Sango (1965) "ngû 2: an, année; âge; Taber: 'year N: ngu N - also means water, river, rain, rainy season'" https://cloud-api.webonary.org/v1/search/entry/sango?text=ann%C3%A9e; IPA: Row rule ng = ŋɡ (water ngu /ŋɡu/). Tone dropped.
+    mos: ["yʋʋmde", "jʊːmde"],  // SIL Webonary Mooré dictionary "yʋʋmde: an, année | year" https://cloud-api.webonary.org/v1/search/entry/moore?text=year; IPA: Row rule: ʋ = ʊ, y = j, doubled vowel = ː.
   }
 };

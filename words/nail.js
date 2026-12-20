@@ -607,6 +607,11 @@ WORDS.nail = {
     xqa: "tirngak",
     wic: "plain",
     ar_gulf: "tupr",
+    mos: "plain",
+    pcc: "plain",
+    ee: "plain",
+    ar_sy: "tupr",
+    zgh: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1183,5 +1188,10 @@ WORDS.nail = {
     xqa: ["tïrŋaq", "tɯrŋaq"],  // Wiktionary Module:Swadesh/data/xqa no. 79 'fingernail' = تِرْنْغَقْ tïrŋaq "m[79] = {{term = "تِرْنْغَقْ", tr = "tïrŋaq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ, ŋ and q kept
     wic: ["iskwicʔa", "iskʷitsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 40 "iskʷicʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules kw → kʷ, c → ts (iskwiːc /iskʷiːts)
     ar_gulf: ["ظفر", "ðˤifir"],  // en.wiktionary fingernail translations (Gulf Arabic) "Gulf Arabic: ظِفِر" https://en.wiktionary.org/wiki/fingernail; IPA: Vocalised ظِفِر read directly; Gulf keeps the interdental (row ذيل ðeːl)
+    mos: ["yẽega", "jẽːɡa"],  // SIL Webonary Mooré dictionary "yẽega é yẽese n 1 Frn ongle Eng nail, fingernail. Nu-yẽega. Fingernail. 2 Frn griffe Eng claw" https://cloud-api.webonary.org/v1/search/entry/moore?text=ongle; IPA: Row orthography rule (y = j, double vowel = ː, nasal tilde kept as in fãa fãː)
+    pcc: ["rib", "ðip˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "rib n Claw; (finger/toe) nail. / ribfeangz np Fingernail." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=nail; IPA: Row rules: r = ð, final b = p, unmarked checked syllable = ˧ (rog ðok˧, liad liət˧)
+    ee: ["fe", "fe"],  // Westermann, Wörterbuch der Ewe-Sprache (1905); Gbesela Yeye English-Ewe Dictionary "'Fingernagel m. fe.' / 'Kralle f. fe.' / English: 'nail n. gatagbadzé; fe, fetsi'" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular orthography (f = f; the row writes ƒ as ɸ)
+    ar_sy: ["ضفر", "dˤifr"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "nail, n. mismar p. mesemir; (of the finger) difr (zifr)" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; emphatic ḍ (dot lost in OCR) written dˤ as the row writes ʕasˤfuːr
+    zgh: ["ⴰⵛⵛⴰⵔ", "aʃːar"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 5065 "5065. [accar] var. [iskr] n. — ongle" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription (c = ⵛ /ʃ/, doubled = ː)
   }
 };

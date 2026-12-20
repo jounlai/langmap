@@ -501,6 +501,11 @@ WORDS.spit = {
     mwr: "thukk",
     ny: "plain",
     wo: "plain",
+    lg: "plain",
+    umb: "plain",
+    din: "plain",
+    kab: "plain",
+    ar_sy: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -962,5 +967,10 @@ WORDS.spit = {
     mwr: ["थूकणौ", "tʰuːkɳɔ"],  // en.wiktionary थूकणौ (Marwari), ref. Rajasthani-Hindi-English dictionary p.161 "Marwari verb थूकणौ (thūkṇau) # to spit; from Prakrit थुक्कइ" https://en.wiktionary.org/wiki/थूकणौ; IPA: Source romanisation thūkṇau; note row's other infinitives are spelled -णो (खाणो), the source writes -णौ
     ny: ["kulavula", "kulavula"],  // Freelang Chichewa-English online dictionary; Scott & Hetherwick, Dictionary of the Nyanja Language (1929) "spit | -lavula | Scott 1929: Labvula, ku, to spit, to spit out; ku labvula mate, to spit out one's spittle" https://www.freelang.net/online/chichewa.php; IPA: Row infinitive ku- (kudya kudja); letter for letter
     wo: ["tufli", "tufli"],  // Freelang Wolof-English online dictionary "to spit | tufli" https://www.freelang.net/online/wolof.php; IPA: Regular Wolof spelling letter for letter
+    lg: ["okuwanda", "okuwanda"],  // English-Luganda dictionary (Stranger-Johannessen & Caezaria Public Library, 2008) "spit okuwanda" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule; verbs in oku- infinitive like okulya, okuseka
+    umb: ["okukolomona", "okukolomona"],  // Pereira do Nascimento, Grammatica do Umbundu (1894), Portuguese–Umbundu glossary "cuspir. v. n. oku-kolomona." https://archive.org/details/grammaticadoumbu00pereuoft; IPA: Row orthography rule; oku- infinitive like okulya, okumola
+    din: ["guut", "ɡuːt"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "guut SWr v. spit. Morph: guot. prs: gut." https://archive.org/details/englishdinkadictionary; IPA: Row rule: doubled vowel = ː
+    kab: ["susef", "susəf"],  // Huyghe, Dictionnaire kabyle-français, 2nd ed. "susef, verbe, cracher; hab. susuf … Ex.: susefen fell-as, ils crachèrent sur lui. / asusef, pl. isusefan, un crachat, action de cracher." https://archive.org/details/kabyledictionnaire; IPA: Row rule: schwa inserted in final consonant cluster as in sew → səw, ẓer → zˤər
+    ar_sy: ["يبزق", "jibzuʔ"],  // Crow, Arabic Manual … Syrian dialect (1901) "spit … v. n. bibzu", baza"t, bzu". / spittle, n. bze'"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration of the b-imperfect bibzuʔ, given without b- like the row's other verbs (jaːkol, jismaʕ)
   }
 };

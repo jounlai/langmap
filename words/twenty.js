@@ -977,6 +977,8 @@ WORDS.twenty = {
     nap: "fused",
     ssw: "tens",
     ar_tn: "plural",
+    sg: "tens",
+    zgh: "plain",
   },
   routes: {
     tens: {"color":"#2563eb","emoji":"🔟","en":"two and the free word for ten","ja":"二と「十」の語","ko":"둘과 ‘열’이라는 낱말","zh":"二加“十”这个词","yue":"二加「十」呢個詞","vi":"hai và từ “mười”","th":"สองกับคำว่าสิบ","id":"dua dan kata untuk sepuluh","hi":"दो और दस का शब्द","de":"zwei und das Wort für zehn","fr":"deux et le mot pour dix","it":"due e la parola per dieci","es":"dos y la palabra para diez","pt":"dois e a palavra para dez","ru":"два и слово «десять»","uk":"два і слово «десять»","ar":"اثنان وكلمة عشرة","he":"שתיים והמילה עשר","sw":"mbili na neno la kumi"},
@@ -1893,5 +1895,7 @@ WORDS.twenty = {
     nap: ["vinte", "ˈvintə"],  // Andreoli, Vocabolario napoletano-italiano 1887 "Vinte, Venti." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: row rule final vowel→ə
     ssw: ["emashumi lamabili", "emaʃumi lamaɓili"],  // An Introduction to the Swazi (siSwati) Language, number lesson "Thus the number for twenty, emashumi lamabili is best translated as 'tens which are two', thirty, emashumi lamatsatfu means 'tens which are three'" https://archive.org/details/micro_IA41155108_0716; IPA: Phonemic spelling: sh=ʃ, b=ɓ (row style)
     ar_tn: ["عشرين", "ʕiʃriːn"],  // derja.ninja (Tunisian Arabic), twenty "twenty عِشْرِينْ 3ichriyn" https://derja.ninja/search?search=twenty&script=english; IPA: vocalized entry عِشْرِينْ / transliteration 3ichriyn
+    sg: ["balëûse", "baleuse"],  // SIL Webonary Sango dictionary "balë- ba.le prefix: marqueur des unités de dix (balëôko 'dix'); ûse u.se num deux (2); balëûse na okü num vingt-cinq (25)" https://cloud-api.webonary.org/v1/search/entry/sango?text=bal%C3%AB%C3%BBse; IPA: Dictionary's phonetic forms of the two parts: ba.le + u.se
+    zgh: ["ⴰⴳⵏⴰⵔ", "aɡnar"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 513 "513. [agnar] num. — vingt; agnar d mraw — trente; kkuz (n) wagnarn — quatre-vingt" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription as OCR'd; the compounds (wagnarn) confirm the stem
   },
 };

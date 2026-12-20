@@ -628,6 +628,10 @@ WORDS.hear = {
     ar_gulf: "samaa",
     mai: "klew",
     rw: "jigu",
+    kg: "plain",
+    pcc: "plain",
+    mos: "plain",
+    sg: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1226,5 +1230,9 @@ WORDS.hear = {
     ar_gulf: ["يسمع", "jismaʕ"],  // Rosetta Project, Gulf Spoken Swadesh List "hear: -smaʕ (cf. drink: -ʃrab, eat: -aakil)" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: imperfect stem with y(i)- prefix exactly as row's يشرب /jiʃrab (list -ʃrab) and ياكل /jaːkil (list -aakil)
     mai: ["सुनब", "sunəb"],  // Rosetta Project, Maithili Swadesh List "hear: sun (cf. say: kah → row कहब)" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: root sun + verbal-noun -ब, the row's citation form (कहब /kəɦəb, पीयब /piːjəb)
     rw: ["kumva", "kuːmva"],  // Wiktionary (via kaikki) Rwanda-Rundi umva "umva verb: feel; hear — kûmva (Rwanda, infinitive), kwûmva (Rundi, infinitive)" https://en.wiktionary.org/wiki/umva; IPA: circumflex û marks the long (coalesced ku+u) vowel; row marks length (kwicara /kwiːtʃaɾa)
+    kg: ["kuwa", "kuwa"],  // Bentley, Dictionary and Grammar of the Kongo Language (1895), grammar (reduplicated verbs) "Wa, to hear ; wa-wa-wa, to listen for a few moments" https://archive.org/details/dictionarygramma00bentuoft; IPA: Row rule: ku- infinitive + stem wa, letter for letter
+    pcc: ["rooxnyiel", "ðoː˧˩ɲiə˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "rooxnyiel :: Hear." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=hear; IPA: Row rules: r = ð, oo = oː, tone x = ˧˩, ny = ɲ, ie = iə (nyiel ɲiə˨˦ already in row), tone l = ˨˦
+    mos: ["wʋme", "wʊme"],  // SIL Webonary Mooré dictionary "wʋme (1) :: entendre | hear; comprendre | understand" https://cloud-api.webonary.org/v1/search/entry/moore?text=hear; IPA: Row rule ʋ = ʊ (pʋʋre pʊːre)
+    sg: ["mä", "ma"],  // SIL Webonary Sango dictionary "mä :: entendre; écouter; croire; percevoir; sentir" https://cloud-api.webonary.org/v1/search/entry/sango?text=entendre; IPA: Row rule: tone diacritics dropped
   }
 };

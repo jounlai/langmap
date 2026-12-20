@@ -535,6 +535,11 @@ WORDS.hot = {
     mag: "garmah",
     mai: "garmah",
     th_isan: "plain",
+    ar_sy: "plain",
+    lg: "plain",
+    mzn: "plain",
+    aln: "plain",
+    ee: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1037,5 +1042,10 @@ WORDS.hot = {
     mag: ["गरम", "ɡərəm"],  // IE-CoR, Magahi HOT "Magahi | hot | garam | गरम | phon ɡərəm" https://iecor.clld.org/; IPA: IE-CoR phonetic form
     mai: ["गरम", "ɡərm"],  // IE-CoR, Maithili HOT "Maithili | hot | garam | गरम | phon ɡərm (‘hot’)" https://iecor.clld.org/; IPA: IE-CoR phonetic form as stated
     th_isan: ["ฮ้อน", "hɔːn˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ดร.ปรีชา พิณทอง); th.wiktionary ฮ้อน (ภาษาอีสาน: คำคุณศัพท์ = ร้อน) "ฮ้อน [ฮ้อน] แปลว่า ร้อน ... ฮ้อน ภาษาอังกฤษ : hot, heated, passionate" https://esan108.com/dict/view/ฮ้อน; IPA: Row rule: low consonant + mai tho = ˧˩ (row น้ำ nam˧˩, ซ้าง saːŋ˧˩; Typhoon gives ฮ้อง hɔːŋ˧˩). Note: the Typhoon lexicon line [ฮ้อน]<ร้อน> shows ˧˥˨, which conflicts with this rule — verifier please check
+    ar_sy: ["سخن", "sɪxn"],  // rlf-arabiye, Adjectival Forms: the adjective in Syrian Arabic (archive.org) "Some adjectives of this form tend to drop the second vowel: séx@n 'hot, feverish'" https://archive.org/details/adjectival-forms-the-adjective-in-syrian-arabic-rlf-arabiye; IPA: Source séx(@)n with dropped second vowel; the Damascus row writes this short vowel ɪ (ʔɪʒr, ˈʒɪbne)
+    lg: ["ekyookya", "etʃoːtʃa"],  // English-Luganda dictionary (Caezaria Public Library), archive.org "hot ekyookya" https://archive.org/details/English-lugandaDictionary; IPA: Class-7 form like the row's small ekitono /etʃitono/; ky = tʃ, oo = long o
+    mzn: ["پتوش", "pætuʃ"],  // English Wiktionary, Mazanderani پتوش (kaikki.org dump) "پتوش (patuš) adj: hot" https://en.wiktionary.org/wiki/پتوش; IPA: Romanization patuš; the row renders Wiktionary romanized a as æ (وچه vaĉe → vætʃe, بسوتن basuten → bæsuten)
+    aln: ["nxehtë", "ndzɛːht"],  // English Wiktionary, Albanian nxehtë (kaikki.org dump), Gheg pronunciation "nxehtë adj: hot, warm — Tosk /ˈnd͡zɛhtə/, Gheg /ˈnd͡zɛːht/" https://en.wiktionary.org/wiki/nxehtë; IPA: Wiktionary Gheg IPA, stress mark dropped like the row's ftoftë /ftɔːft/
+    ee: ["xɔdzo", "xɔdzo"],  // D. Westermann, Gbesela Yeye or English-Ewe Dictionary, 1930 (archive.org) "hot a. xɔdzo; the iron is ~ ga la xɔ dzo" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Adjective, plain orthographic reading (x = x, dz = dz) like the row's full yɔyɔ from the same dictionary
   }
 };

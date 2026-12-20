@@ -588,6 +588,8 @@ WORDS.sing = {
     wic: "plain",
     rw: "plain",
     tn: "plain",
+    ar_lb: "plain",
+    mos: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1137,5 +1139,7 @@ WORDS.sing = {
     wic: ["kiraːh", "kiɾaːh"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 98 "kira:h" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule r → ɾ
     rw: ["kuririmba", "kuɾiɾimba"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006) "kuririmba v. 1 • sing; utter musical sounds; intone; chant" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: orthography r=ɾ (row style)
     tn: ["go opela", "χo opela"],  // Brown, Secwana Dictionary (English-Secwana part) "Sing, v.i., and t., Opéla; ... dance tune, bina" https://archive.org/details/secwanadictionar00brow; IPA: go = χo as in the row's infinitives; opela by regular orthography
+    ar_lb: ["يغنّي", "jɣanni"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "sing, v. a. bghanni, ghannait, ghanni" https://archive.org/details/cu31924026888903; IPA: Crow's bghanni (present 1sg) changed to the row's 3sg form without b- (ياكل jaːkol). gh = ɣ, nn = geminate.
+    mos: ["yɩɩle", "jɪːle"],  // SIL Webonary Mooré dictionary "yɩɩle: chanter | sing" https://cloud-api.webonary.org/v1/search/entry/moore?text=sing; IPA: Row rule: ɩ = ɪ (zɩɩm zɪːm), y = j, doubled vowel = ː.
   }
 };

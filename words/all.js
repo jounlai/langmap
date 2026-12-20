@@ -565,6 +565,7 @@ WORDS.all = {
     om: "plain",
     rw: "plain",
     st: "plain",
+    ar_sy: "kull",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1090,5 +1091,6 @@ WORDS.all = {
     om: ["hunda", "hunda"],  // Comprehensive Oromo-English Dictionary (2004); Oromo-English/English-Oromo Dictionary & Phrasebook (2017) "hunda pron (used as an object in a sentence) all ani kana hunda hin barbaadu I don't want all this. / phrasebook: all hunda" https://archive.org/details/oromoo-coed; IPA: Qubee orthography
     rw: ["bose", "bose"],  // Iriza Kinyarwanda-English Dictionary (2006) "all abyose; bose." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: regular orthography; class-2 'all (people)' form given first-hand in the source
     st: ["kaofela", "kaofela"],  // Casalis, English-Sotho Vocabulary (1905) "All, adj. eohle, tsohle, bohle, etc.; adv. kaofela" https://archive.org/details/englishsothovoca00casauoft; IPA: regular Sesotho orthography (invariant form, no class agreement)
+    ar_sy: ["كلّ", "kill"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901) "all, n. and a. kill (kull)." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration (Crow states the pronunciation is fully indicated)
   }
 };

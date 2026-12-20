@@ -724,6 +724,11 @@ WORDS.sky = {
     ain: "plain",
     mag: "akasa",
     mwr: "plain",
+    ar_lb: "samay",
+    lua: "gudu",
+    sg: "plain",
+    ki: "plain",
+    vmw: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1421,5 +1426,10 @@ WORDS.sky = {
     ain: ["カント", "kanto"],  // 萱野茂のアイヌ語辞典 (Saru), via アイヌ語アーカイブ "kanto カント 【kanto】 天，天空，大空，宇宙．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword
     mag: ["अकास", "əkaːs"],  // en.wiktionary Magahi 𑂃𑂍𑂰𑂮 (Kaithi), tr. akās "{{head|mag|noun|tr=akās}} # sky" https://en.wiktionary.org/wiki/𑂃𑂍𑂰𑂮; IPA: Kaithi→Devanagari letter for letter; IPA from transliteration akās by the row's rule (a = ə, ā = aː)
     mwr: ["आभौ", "aːbʱɔ"],  // en.wiktionary Marwari आभौ, ref. RAJ-HI-EN p. 25 "{{mwr-noun|g=m|tr=ābhau}} # sky; syn. असमाण" https://en.wiktionary.org/wiki/आभौ; IPA: Transliteration ābhau; final औ = ɔ as the row's करहलौ kəɾhəlɔ
+    ar_lb: ["سما", "sama"],  // Alexander Hourani, Grammar of the Beirutian Language, 2005 (archive.org) "ṭār [6]: to fly. el-ʕaṣāfīr ʕambeṭṭīr bel-sama, birds are flying in the sky." https://archive.org/details/grammar-of-the-beirutian-language-alexander-hourani_202303; IPA: Hourani transcription sama (Beirut)
+    lua: ["diulu", "diulu"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language, 1906 (archive.org) "Sky, n., diulu, 5." https://archive.org/details/grammardictionar00morr; IPA: Plain orthographic reading; Grollemund et al. 2015 (lexibank grollemundbantu L31a) also 'dyulu' sky
+    sg: ["nduzu", "nduzu"],  // Charles R. Taber, A Dictionary of Sango, Hartford Seminary Foundation 1965 (archive.org) "sky N : nduzu N, le nduzu N ; nduzu N : 1. the sky, the air" https://archive.org/details/DictionaryOfSango; IPA: Plain orthographic reading (tone not shown, as in the row's IPA nzoni, la)
+    ki: ["igũrũ", "iɣoɾo"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (E51 Kikuyu) "e51kikuyu | sky | ìɣòrò" https://github.com/lexibank/grollemundbantu; IPA: Source transcription ìɣòrò; row writes ũ as o and r as ɾ (riũa ɾioa)
+    vmw: ["irimu", "iɾimu"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (P31 Emakhua) "p31emakhua | sky | i-rímu" https://github.com/lexibank/grollemundbantu; IPA: Source transcription; row writes r as ɾ (moro moɾo, mweeri mweːɾi)
   }
 };

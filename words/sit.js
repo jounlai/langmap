@@ -655,6 +655,9 @@ WORDS.sit = {
     xto: "plain",
     xqa: "olur",
     ar_gulf: "qaad",
+    sg: "plain",
+    ee: "plain",
+    zgh: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1281,5 +1284,8 @@ WORDS.sit = {
     xto: ["𑀱𑀫𑁆", "ʂəm"],  // Wiktionary Module:Swadesh/data/xto no. 124 'sit' = ṣäm-, läm- "m[124] = {{term = "ṣäm-"}, {term = "läm-"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: ä = ə, ṣ = ʂ as rows
     xqa: ["oltur-", "oltur"],  // Wiktionary Module:Swadesh/data/xqa no. 124 'sit' = اُلْتُرْماقْ olturmāq "m[124] = {{term = "اُلْتُرْماقْ", tr = "olturmāq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem (infinitive -māq removed) with hyphen as row
     ar_gulf: ["يقعد", "jiɡʕid"],  // Rosetta Project, Gulf Spoken Swadesh List "sit: -gʕid" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: stem gʕid + yi- as row's يشرب /jiʃrab (list -ʃrab); ق for g as in row's يقوم
+    sg: ["dutï", "duti"],  // SIL Webonary Sango dictionary "dutï 1 v 1 s'asseoir ... Âla dutï nzönî" https://cloud-api.webonary.org/v1/search/entry/sango?text=asseoir; IPA: Regular orthography; u and i unambiguous, tone diacritic dropped as in the row
+    ee: ["bɔbɔ nɔ anyi", "bɔbɔ nɔ aɲi"],  // Westermann, Wörterbuch der Ewe-Sprache (1905); Gbesela Yeye English-Ewe Dictionary "'sitzen v. intr. 1. bɔbɔ nɔ anyi; auf dem Stuhl — bɔbɔ nɔ ablegɔ dzi' / English: 'sit vn. bɔbɔ nɔ anyi' (OCR 'bobo no anyi')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular orthography (ny = ɲ as nyo ɲo), tones unwritten as in the row
+    zgh: ["ⵇⵇⵉⵎ / ⴳⴰⵡⵔ", "qːim / ɡawr"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entries 6809 and 5967 "6809. [qqim] v. — s'asseoir | rester, demeurer; 5967. [gawr] var. [ggawr, ggiwr] v. — s'asseoir | demeurer, rester" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
   }
 };

@@ -676,6 +676,10 @@ WORDS.come = {
     ig: "plain",
     azb: "kel",
     so: "plain",
+    ee: "plain",
+    kg: "jija",
+    mos: "plain",
+    sg: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1326,5 +1330,9 @@ WORDS.come = {
     ig: ["ịbịa", "ɪ́bjā"],  // en.wiktionary bịa (Igbo) "Igbo verb bịá, IPA /bjá/ # to come" https://en.wiktionary.org/wiki/bịa; IPA: Row infinitive ị- + stem with stem tone lowered, as ịsa ɪ́sā from /sá/ and iri íɾī
     azb: ["گلمک", "ɡælˈmæk"],  // en.wiktionary gəlmək (Azerbaijani), az-variant Arabic script IPA [ɟ͡ʝælmɑx] / [d͡ʒælmɑx] (Tabriz) # to come" https://en.wiktionary.org/wiki/gəlmək; IPA: Row's infinitive style -ˈmæk (یئمک jeˈmæk, ایچمک itʃˈmæk) [verifier: Wiktionary gəlmək checked: az-variant گلمک, 'to come'. The row writes گ before front vowels as ɡ (گؤز ɡøz, گۆنش ɡyˈnæʃ), so ɡælˈmæk rather than ɟ.]
     so: ["imow", "imow"],  // en.wiktionary iman (Somali) "{{head|so|verb|imperative|imow}} # (infinitive) to come" https://en.wiktionary.org/wiki/iman; IPA: Row cites the imperative (cun, cab, soco); regular Somali orthography
+    ee: ["va", "va"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930) "come vn. va; he is long ..." https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Row rule: bare verb, orthography = IPA (ɖu, kpɔ)
+    kg: ["kwiza", "kwiza"],  // Bentley, Dictionary and Grammar of the Kongo Language (1895), grammar index and examples "Kwiza, to come, and kwenda, to go ... Kwiza nkwiza : I am coming." https://archive.org/details/dictionarygramma00bentuoft; IPA: Row rule: ku- infinitive (kudia, kunua), letter for letter
+    mos: ["wa", "wa"],  // SIL Webonary Mooré dictionary "wa (1) :: venir | to come" https://cloud-api.webonary.org/v1/search/entry/moore?text=come; IPA: Row orthography rule; bare verb as row dɩ, yã
+    sg: ["gä", "ɡa"],  // SIL Webonary Sango dictionary "gä :: venir; devenir" https://cloud-api.webonary.org/v1/search/entry/sango?text=venir; IPA: Row rule: tone diacritics dropped
   }
 };

@@ -708,6 +708,7 @@ WORDS.soap = {
     bla: "plain",
     zh_jiao: "feizao",
     ff: "sabun",
+    lua: "sabao",
   },
   family2: {
     zh_jn: "other",
@@ -1425,5 +1426,6 @@ WORDS.soap = {
     bla: ["issísskioohsaʼtsis", "isːísːkioːxsaʔtsis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | issísskioohsa’tsis | bar soap"; IPA: Row rule: ss → sː, oo → oː, h → x, ʼ → ʔ
     zh_jiao: ["肥皂 / 胰子", "fe˦˨ tsɔ˦˨ / i˦˨ tsɿ˥˥"],  // Wiktionary dialectal synonyms table of 肥皂 (Qingdao row); MCPDict 青島 "肥皂 (“soap”): Qingdao=肥皂, 胰子; MCPDict 青島: 肥 fe2, 皂 tsɔ2, 胰 i2, 子 tsɿ3" https://en.wiktionary.org/wiki/肥皂; IPA: MCPDict 青島 readings with tone values 2=42, 3=55
     ff: ["saabunde", "saːbunde"],  // Bettison, Pular-English Dictionary (2nd ed., Labé 2005) "saabunde n. soap. From: French. Class: nden. Pl: caabune" https://archive.org/details/pular-english-dictionary; IPA: Fula orthography, aa=aː (row style)
+    lua: ["nsabanga", "nsabaŋɡa"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language, 1906 (archive.org) "Soap, n., nsabanga, 3. From Portuguese." https://archive.org/details/grammardictionar00morr; IPA: Orthographic ng = ŋɡ (row ngondo ŋɡondo)
   },
 };

@@ -842,6 +842,9 @@ WORDS.week = {
     tn: "turn",
     st: "turn",
     ay: "seven",
+    sg: "plain",
+    zgh: "plain",
+    tzm: "seven",
   },
   family2: {
     yue: "libai",
@@ -1634,5 +1637,8 @@ WORDS.week = {
     tn: ["beke", "beke"],  // Setswana.co.za online dictionary "Meaning of: WEEK Beke be-ke Week" https://setswana.co.za/dictionary/index.php; IPA: row rule: plain orthography as in Labobedi /labobedi
     st: ["beke", "beke"],  // Freelang English-Sesotho online dictionary "week (4 results) Week Beke; week dibeke ..." https://www.freelang.net/online/sesotho.php; IPA: row rule: plain orthography (Labobedi /labobedi)
     ay: ["simana", "siˈmana"],  // es.wiktionary 'simana' (aimara) "simana — ;1: semana."; IPA: Regular spelling with penultimate stress (the quz row has the same simana /siˈmana/)
+    sg: ["yenga", "jeŋɡa"],  // SIL Webonary Sango dictionary "yenga ye.ŋga n semaine" https://cloud-api.webonary.org/v1/search/entry/sango?text=semaine; IPA: Dictionary's phonetic form ye.ŋga (y = j)
+    zgh: ["ⵉⵎⴰⵍⴰⵙⵙ", "imalasː"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 7183 "7183. [imalass] n. — semaine" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
+    tzm: ["ⵙⵙⵉⵎⴰⵏⴰ", "sːimana"],  // Taifi, Dictionnaire tamazight-français (parlers du Maroc central), 1991, root SMN "ssimana/ssimani ... ssimanat — Semaine." https://archive.org/details/taifi-dict; IPA: Taifi Latin transcription; doubled = ː; Tifinagh by the row's letter mapping
   },
 };

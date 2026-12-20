@@ -701,6 +701,9 @@ WORDS.liver = {
     azb: "bagir",
     mwr: "jigar",
     bho: "plain",
+    lg: "plain",
+    kg: "plain",
+    din: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1376,5 +1379,8 @@ WORDS.liver = {
     azb: ["باغیر", "bɑˈɣɯr"],  // en.wiktionary liver translations (South Azerbaijani) + Wiktionary bağır (Azerbaijani; audio recorded in Tabriz) "South Azerbaijani: باغیر (bağır); bağır: # liver ... audio a=Tabriz" https://en.wiktionary.org/wiki/bağır; IPA: Regular Azerbaijani reading of bağır in the row's style (ɑ, ğ = ɣ as آغاج ɑˈɣɑdʒ, final stress)
     mwr: ["जिगर", "dʒiɡər"],  // en.wiktionary Marwari जिगर, ref. RAJ-HI-EN p. 121 "{{mwr-noun|tr=jigar}} # liver # (poetic) courage" https://en.wiktionary.org/wiki/जिगर; IPA: Transliteration jigar by the row's rule (as डूंगर ɖuːŋɡər)
     bho: ["करेजा", "kəreːdʒaː"],  // en.wiktionary Bhojpuri 𑂍𑂩𑂵𑂔𑂰 (Devanagari करेजा) "{{head|bho|noun|Devanagari|करेजा}} # (organ) liver # (metaphorically) heart" https://en.wiktionary.org/wiki/𑂍𑂩𑂵𑂔𑂰; IPA: Regular Devanagari reading in the row's style
+    lg: ["ekibumba", "etʃibumba"],  // English-Luganda dictionary (2008) "[l]iver ekibumba (OCR drops the initial l; the entry sits between 'live okubeera' and 'living room eddiro')" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule [verifier: Found 'iver ekibumba' (the OCR drops the l), between 'live' and 'living room'. The row's eki- prefix is etʃi-, so the IPA is corrected.]
+    kg: ["kimoyo", "kimojo"],  // Bentley, Dictionary and Grammar of the Kongo Language (1887), English–Kongo part "Liver, n., kimoyo, 5." https://archive.org/details/dictionarygramma00bent; IPA: Row rule y = j (tiya → tija)
+    din: ["cuany", "tʃuaɲ"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "liver — cuany Pl: cuaany. n. 1) liver. SEb: cueny." https://archive.org/details/englishdinkadictionary; IPA: Row rules c = tʃ, ny = ɲ
   }
 };

@@ -617,6 +617,7 @@ WORDS.chili = {
     bnn: "plain",
     tay: "plain",
     ar_tn: "pepper",
+    zgh: "pepper",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1174,5 +1175,6 @@ WORDS.chili = {
     bnn: ["mahav", "mahav"],  // 原住民族語言線上詞典, 郡群布農語 "mahav = 辣椒" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     tay: ["qurip", "qurip"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "qurip = 辣椒（通稱）" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     ar_tn: ["فلفل بار لعبيد", "filfil baːr laʕbiːd"],  // derja.ninja (Tunisian Arabic), chili "chili pepper, hot pepper فِلْفِلْ بَارْ لَعْبِيدْ filfil bar la3biyd — زِيدْ شْوَيَّا فِلْفِلْ بَارْ لَعْبِيدْ" https://derja.ninja/search?search=chili&script=english; IPA: fully vocalized entry + transliteration
+    zgh: ["ⵉⴼⵉⴼⵍ", "ififəl"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 7026 "7026. [ififl] n. — piment, poivron; ififl ihrran — piment (fort)" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; final-cluster schwa as in the row (asləm)
   },
 };

@@ -710,6 +710,10 @@ WORDS.tobacco = {
     tao: "tabaco",
     ar_tn: "smoke",
     ff: "tabaco",
+    kg: "smoke",
+    umb: "plain",
+    din: "plain",
+    sg: "plain",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1395,5 +1399,9 @@ WORDS.tobacco = {
     tao: ["tabako", "tabako"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "tabako = 菸草" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
     ar_tn: ["دخان", "duxxaːn"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "TOBACCO (3) n.m. (duxxa:n); Arabic–English part: (duxxa:n) smoke, tobacco" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transliteration
     ff: ["taaba", "taːba"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "sankoto n. tobacco. Syn: taaba; taaba, yamba" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography: aa = aː
+    kg: ["mfomo", "mfomo"],  // Bentley, Dictionary and Grammar of the Kongo Language (1887), both sides "Tobacco, n., mfomo, 2 (P. fumo); nsunga, 2. / Mfomo, 2, n. (P. fumo), tobacco" https://archive.org/details/dictionarygramma00bent; IPA: Row orthography rule; Bentley marks it as from Portuguese fumo
+    umb: ["ekãia", "ekãia"],  // Pereira do Nascimento 1894, Umbundu–Portuguese glossary: 'ekãia, s. tabaco (folha de)' "tabaco (em folha), s. ekaia / ekãia, s. tabaco (folha de)" https://archive.org/details/grammaticadoumbu00pereuoft; IPA: Row orthography rule, letter for letter [verifier: The word is confirmed. The Umbundu-side headword has the tilde, and the row keeps nasal tildes in both surface and IPA (inã, osãi, omẽla), so the cell is writte]
+    din: ["tap", "tap"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "tap SWr SC n. tobacco; math tap smoke … cuak tap chew tobacco" https://archive.org/details/englishdinkadictionary; IPA: Row orthography rule
+    sg: ["manga", "maŋɡa"],  // Taber/Samarin, A Dictionary of Sango (1965) "manga N: 1. tobacco, cigarette - tobacco is grown locally in small family [plots] … {lo yê manga: he smoked tobacco}" https://archive.org/details/DictionaryOfSango; IPA: Row rule ng = ŋɡ (ngu → ŋɡu); only a vowels, so no e/ɛ or o/ɔ choice; tone not marked, as in most of the row
   },
 };

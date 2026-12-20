@@ -294,6 +294,7 @@ WORDS.goosebumps = {
     li: "bird",
     co: "bird",
     ksh: "bird",
+    pcc: "plain",
   },
   family2: {
     ko: "bird",
@@ -537,5 +538,6 @@ WORDS.goosebumps = {
     li: ["hoondervel", "ˈhoːndərvæl"],  // Limburgish Wiktionary (li.wiktionary.org) 'hoondervel' "Algemein Gesjreve Limburgs: 'hoondervel (Nederlands: kippenvel, voor kippevel bij mens, door koude of huivering veroorzaakt)'; Mofers lemma 'hoondervel ó /hò:ndərvǽl/'" https://li.wiktionary.org/wiki/hoondervel; IPA: Source IPA (Montfort) /hò:ndərvǽl/ with the tone accents removed, because the row writes no tones (e.g. kaut /kau̯t/)
     co: ["carne ghjallinina", "ˈkarne ɟalliˈnina"],  // INFCOR (ADECEC) "carne ghjallinina | ca.rne ghjallini.na | n.f. | chair de poule | goose bumps" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation; ghj=ɟ as in row ghjattu ˈɟattu
     ksh: ["Jänsehuck", "ˈjɛnzəhʊk"],  // koelsch-woerterbuch.de 'Jänsehuck' ""Jänsehuck Kölsch – Gänsehaut Hochdeutsch"" https://www.koelsch-woerterbuch.de/; IPA: row orthography rules: J = j (jevve /ˈjɛvə/, jruß /jʁuːs/), ä short = ɛ, s after n before vowel = z, e = ə, short u = ʊ (Hungk /hʊŋk/)
+    pcc: ["noohbinl", "noː˧pin˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "noohbinl :: Goosebumps." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=goosebumps; IPA: Row rules: oo = oː, tone h = ˧, b = p (bil pi˨˦), tone l = ˨˦
   },
 };

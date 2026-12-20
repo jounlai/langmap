@@ -753,6 +753,9 @@ WORDS.meat = {
     sog: "plain",
     ar_sd: "lahm",
     skr: "gawsta",
+    ar_sy: "lahm",
+    aln: "mems",
+    ee: "plain",
   },
   family2: {
     tl: "caro",
@@ -1486,5 +1489,8 @@ WORDS.meat = {
     sog: ["yʾty", "jaːteː"],  // IE-CoR, Sogdian, 'meat' "yātē | i̯aːteː | yʾty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, i̯ written j as the row (yxnw jaxn)
     ar_sd: ["لحم", "laħm"],  // Amery, English-Arabic Vocabulary ... Anglo-Egyptian Sudan (1905) "Meat. Lahm — , Boiled Saliga" https://archive.org/details/englisharabicvoc00ameriala; IPA: source transliteration Lahm
     skr: ["گوشت", "ɡoːʃt"],  // English Wiktionary, Saraiki گوشت "Saraiki گوشت, borrowed from Classical Persian; IPA /ɡoːʃt̪/ Noun # meat" https://en.wiktionary.org/wiki/گوشت; IPA: Wiktionary IPA in row style
+    ar_sy: ["لحم", "laħm"],  // Cowell, A Reference Grammar of Syrian Arabic, 1964 (archive.org) "ʔakl 'eating' + l- 'the' + laḥm 'meat' → ʔakl əl-laḥəm (OCR '+ lahm ‘meat’')" https://archive.org/details/AReferenceGrammarOfSyrianArabic_201704; IPA: Cowell transcription laḥm; ḥ = ħ. Crow 1901 also 'meat, n. lahm'
+    aln: ["mish", "miʃ"],  // English Wiktionary, Albanian mish (kaikki.org dump) "mish noun: flesh; meat — (Gheg, Tosk) /miʃ/" https://en.wiktionary.org/wiki/mish; IPA: Wiktionary IPA tagged Gheg and Tosk
+    ee: ["lã", "lã"],  // D. Westermann, Gbesela Yeye or English-Ewe Dictionary, 1930 (archive.org) "meat n. lã, nududu (OCR '1a, nududu')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography ã = nasal a; plain reading
   }
 };

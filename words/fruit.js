@@ -610,6 +610,8 @@ WORDS.fruit = {
     zh_db: "guo",
     ko_kp: "yeol",
     mwr: "phala",
+    sid: "plain",
+    zza: "mewag",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1187,5 +1189,7 @@ WORDS.fruit = {
     zh_db: ["水果", "ʂweɪ̯˨˩˧ kwo˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Harbin 水果, 水果兒) + MCPDict 哈尔滨.tsv (水 ʂ-uei [3], 果 k-uo [3]) "["Harbin"] = { "水果", "水果兒" }; 哈爾濱: 水 ʂuei T3, 果 kuo T3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/水果; IPA: MCPDict 哈爾濱 T3 written ˨˩˧ as the row's 水/火 [verifier: Word and tones confirmed. The IPA is rewritten to the row's own spelling of these finals: 水 ʂweɪ̯˨˩˧ and 火 xwo˨˩˧ (also 中国 kwo˨˩˧). The draft had ʂuei/kuo.]
     ko_kp: ["열매", "jʌlmɛ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan 211_fruitn yelmay ; SouthernPyongan 211_fruitn yelmay" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading in the row's style (ʌ, ɛ)
     mwr: ["फळ", "pʰəɭ"],  // en.wiktionary Marwari फळ, ref. RAJ-HI-EN p. 217 "{{mwr-noun|tr=phaḷ}} # fruit" https://en.wiktionary.org/wiki/फळ; IPA: Transliteration phaḷ by the row's rule (ळ = ɭ as बादळ baːdəɭ)
+    sid: ["laalo", "laːlo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019) ""laalo, Noun — fruit" (singulative laalcho LX000941 'fruit')" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword
+    zza: ["mêwe", "meːwɛ"],  // English Wiktionary, fruit translations (part of plant) ""Zazaki: mêwe"" https://en.wiktionary.org/wiki/fruit; IPA: Row rule: ê = eː, e = ɛ (mêrde meːɾdɛ, sêşeme seːʃɛme)
   }
 };

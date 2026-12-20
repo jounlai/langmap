@@ -549,6 +549,8 @@ WORDS.swim = {
     ja_heian: "plain",
     xqa: "yuz",
     tn: "plain",
+    ee: "plain",
+    sid: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1063,5 +1065,7 @@ WORDS.swim = {
     ja_heian: ["泳ぐ", "ojoɡu"],  // 精選版 日本国語大辞典 (kotobank) およ・ぐ【泳・游】, 初出 源氏物語 手習 "およ・ぐ【泳・游】〘自動詞ガ五（四）〙(古くは「およく」ともいったか) ① 人や動物が手足やひれなどを動かして、水中・水面を進む。[初出の実例]「池にをよく魚…」(源氏物語（1001‐14頃）手習)" https://kotobank.jp/word/泳ぐ-455120; IPA: kana reading with row rules y→j (雪 /juki), g→ɡ; Nikkoku notes an older variant およく
     xqa: ["yüz-", "jyz"],  // Wiktionary Module:Swadesh/data/xqa no. 119 'swim' = يُزْماكْ yüzmēk (Kāšγarī) "m[119] = {{term = "يُزْماكْ", tr = "yüzmēk"}, {term = "جَبْماقْ", tr = "čapmāq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem with hyphen as row (yi- /ji, ič- /itʃ); ü = y
     tn: ["go šapa", "χo ʃapa"],  // en.wiktionary Tswana šapa "šapa: # to swim; syn. thuma" https://en.wiktionary.org/wiki/šapa; IPA: Row rule: go = χo; š = ʃ
+    ee: ["ƒu tsi", "ɸu tsi"],  // Westermann, Wörterbuch der Ewe-Sprache II (Deutsch-Ewe, 1906); Gbesela Yeye English-Ewe Dictionary "Westermann: "schwimmen v. intr. irr. ƒu tsi" (OCR 'du tei'/'rhu tn'; 'durchschwimmen v. tr. ƒu tsi tso'); Gbesela Yeye: "swim v. ƒu tsi" (OCR 'fa tsi')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular Ewe spelling, toneless as the row; ƒ = ɸ as in the row's ƒu /ɸu 'bone'. The initial letter is damaged in all three OCR copies, so the verifier should check the page image.
+    sid: ["daahi", "daːhi"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019), CLDF entries/senses ""daahi | Verb | swim" (also "grind; swim"); variant daaki 'swim'; Rosetta Sidamo Swadesh list 'swim: dahi'" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; long vowel ː as the row
   }
 };

@@ -826,6 +826,11 @@ WORDS.paper = {
     ojp: "chinese",
     st: "papyrus",
     pcm: "papyrus",
+    ar_sy: "leaf",
+    nap: "charta",
+    anp: "kaghaz",
+    pcc: "plain",
+    sg: "plain",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1633,5 +1638,10 @@ WORDS.paper = {
     ojp: ["紙", "kami"],  // Wiktionary Old Japanese 紙 (via kaikki.org), Shōsōin document example "紙 (*KAMI₁) noun 'paper' — Shōsōin document: 〈加遲乃紙〉 (kadi-no₂ KAMI₁)" https://en.wiktionary.org/wiki/紙; IPA: Row's Old Japanese transcription (kō-rui mi₁ = mi, like midu)
     st: ["pampiri", "pampiri"],  // Freelang English-Sesotho online dictionary "paper | dipampiri; paper | pampiri; toilet paper | pampiri ya ntlwana" https://www.freelang.net/online/sesotho.php; IPA: Regular Sesotho spelling letter for letter
     pcm: ["paper", "pepa"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "I nor won take paper and biro rite dem; e fit rite divorce paper give di woman" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English /eɪ/ = e, final -er = a (broda brɔda)
+    ar_sy: ["ورق", "waraʔ"],  // Crow, Arabic Manual (Syrian dialect) 1901, English-Arabic vocabulary "paper, n. wara"a p. wara" (owra"); writing paper, wara" ..." https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's ' (OCR ") = glottal stop for qaf, as the row's ʔarn; collective form waraʔ
+    nap: ["carta", "ˈkartə"],  // Andreoli, Vocabolario napoletano-italiano (1887) "Carta, Carta. — qualunque foglio o bianco o scritto, Carta." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: Row rule: final unstressed vowel = ə (ˈakkwə), stress on the only closed first syllable
+    anp: ["कागज", "kaːɡədʒ"],  // SIL Angika dictionary (Webonary), anp-tagged example under बेकार: 'कागज का टुकरा फेक दो यह बेकार है' "किरानि :: कागज के साथ काम करै वाला" https://cloud-api.webonary.org/v1/search/entry/angika?text=कागज; IPA: Row rule: ज = dʒ, final schwa dropped; same as the bho row कागज kaːɡədʒ [verifier: The draft's quote is from the किरानि definition, which is tagged lang 'hi' (a Hindi gloss). The only anp-tagged hit is the example under बेकार, so the source no]
+    pcc: ["sal", "sa˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "sal :: Paper." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=paper; IPA: Row rules: open a = a, tone l = ˨˦ (dal ta˨˦)
+    sg: ["mbëtï", "mbɛti"],  // SIL Webonary Sango dictionary "mbëtï [mbɛ.ti] :: papier; lettre" https://cloud-api.webonary.org/v1/search/entry/sango?text=papier; IPA: Webonary pronunciation [mbɛ.ti], tones dropped
   },
 };

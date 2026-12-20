@@ -754,6 +754,11 @@ WORDS.big = {
     ar_tn: "kabir",
     arq: "kabir",
     mai: "plain",
+    sg: "plain",
+    mos: "plain",
+    pcc: "plain",
+    ar_sy: "kabir",
+    zgh: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1485,5 +1490,10 @@ WORDS.big = {
     ar_tn: ["كبير", "kbiːr"],  // derja.ninja (Tunisian Arabic), كبير "كبير 'big, large, old' — الدار هاذي كبيرة; راجل كبير rajil kbiyr" https://derja.ninja/search?search=%D9%83%D8%A8%D9%8A%D8%B1&script=arabic; IPA: source transliteration kbiyr (iy = iː)
     arq: ["كبير", "kbiːr"],  // Rosetta Project, Algerian Spoken Swadesh List "big: kbir" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; yāʾ = long iː per row style (طريق /tˤriːq)
     mai: ["बड़का", "bəɽkaː"],  // Rosetta Project, Maithili Swadesh List "big: badka" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading (ड़ = ɽ, inherent a = ə)
+    sg: ["kötä", "kota"],  // SIL Webonary Sango dictionary "kötä ko.ta adj 1 grand, gros (être) Bangui ayeke kötä ködörö bîanî! Bangui is indeed a big town!" https://cloud-api.webonary.org/v1/search/entry/sango?text=grand; IPA: Dictionary's phonetic form ko.ta
+    mos: ["kãsenga", "kãseŋɡa"],  // SIL Webonary Mooré dictionary "kãsenga á kãsemse adj Frn grand Eng big, large Ko-kãsenga. Océan, mer (grande eau)" https://cloud-api.webonary.org/v1/search/entry/moore?text=grand; IPA: Row orthography rule (ng = ŋɡ as in zãnga zãŋɡa, tẽnga tẽŋɡa)
+    pcc: ["laaux", "laːu˧˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "laaux 1 adj Big." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=big; IPA: Row rules: aau = aːu (laauz laːu˩˩), tone x = ˧˩
+    ar_sy: ["كبير", "kbiːr"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "big, a. kbir c. akbar p. kbar; 'azim" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription kbir; long ī (unmarked by Crow) as in the row's mniːħ
+    zgh: ["ⴰⵅⴰⵜⴰⵔ", "axatar"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 1604 "1604. [axatar] n. et adj. — grand" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription (x = ⵅ /x/); same form as the tzm row ⴰⵅⴰⵜⴰⵔ axatar
   }
 };

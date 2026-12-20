@@ -705,6 +705,7 @@ WORDS.neck = {
     pcm: "hnakko",
     bho: "gardan",
     azb: "boyin",
+    din: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1390,5 +1391,6 @@ WORDS.neck = {
     pcm: ["neck", "nɛk"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "kon break en neck, but e nor go komot di neck from di bodi" https://ebible.org/find/details.php?id=pcm; IPA: Row rule for English-spelled words: Naija 7-vowel phonemics (leg lɛɡ)
     bho: ["गर्दन", "ɡəɾdən"],  // en.wiktionary 'neck' translation table (part of body connecting the head and the trunk), Bhojpuri "Bhojpuri: {{t|bho|गर्दन}}" https://en.wiktionary.org/wiki/neck; IPA: Regular Devanagari reading with inherent schwa, r = ɾ as row (जर्मनी dʒəɾməniː)
     azb: ["بوْیون", "boˈjun"],  // en.wiktionary boyun (Azerbaijani), az-variant Arabic script # (anatomy) neck # collar" https://en.wiktionary.org/wiki/boyun; IPA: Regular Azerbaijani reading, final stress as row
+    din: ["yeth", "jet̪"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "yeth NEd SWr SC SEb yenh SW Pl: yeth. n. neck (of person or animal), cf: juak." https://archive.org/details/englishdinkadictionary; IPA: Row rules y = j, th = t̪
   }
 };

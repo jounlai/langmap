@@ -604,6 +604,12 @@ WORDS.rope = {
     ain: "plain",
     zh_jh: "sheng",
     ff: "plain",
+    yao: "plain",
+    kg: "plain",
+    din: "plain",
+    kab: "plain",
+    lua: "plain",
+    ar_sy: "habl",
   },
   family2: {
     tl: "calis",
@@ -1180,5 +1186,11 @@ WORDS.rope = {
     ain: ["トゥㇱ", "tus"],  // 田村『アイヌ語沙流方言辞典』 via アイヌ語アーカイブ (Saru); 萱野 has tus-etupsi 縄端 "tus 1 トゥㇱ 【名】綱､ ロープ(｢ロップ｣)。tus tuy トゥㇱ トゥイ 綱が切れた｡; tus 'etupsi トゥㇱエトゥㇷ゚シ【tus-etupsi】縄端（萱野）" https://ainugo.nam.go.jp/search/word; IPA: Romanization tus; small ㇱ is a final s, as in the row's ニㇱ nis.
     zh_jh: ["绳子", "sən˩˧ tsɿ"],  // lexibank liusinitic (Liu et al. 2007), Nanjing "Nanjing,113_rope,sən¹³⁻¹¹ tsɿ⁰,繩 子" https://github.com/lexibank/liusinitic; IPA: Citation tone 陽平 13 → ˩˧ and neutral 子 tsɿ, as the row's 孩子 xɛ˩˧ tsɿ from the same source
     ff: ["ɓoggol", "ɓoɡːol"],  // English Wiktionary Fula 'ɓoggol' (kaikki Fula extract) "ɓoggol noun — cord, string; cable, telephone line" https://en.wiktionary.org/wiki/ɓoggol; IPA: Regular orthography: double consonant = length as row nebbam nebːam
+    yao: ["lukonji", "lukondʒi"],  // Hetherwick, A Handbook of the Yao Language (1902), English–Yao vocabulary "Rope, lukonji (pl. ngonji); of palm leaves, lukwambala." https://archive.org/details/ahandbookyaolan00hethgoog; IPA: Row rule j = dʒ (ukunje → ukundʒe, mbeju → mbedʒu)
+    kg: ["nsinga", "nsiŋɡa"],  // Bentley 1887 (San Salvador spelling nxinga) + en.Wiktionary Kongo ǹsìnga "Bentley: 'Rope, n., nxinga, 4; ngonji, 2; nkwasa, 2; mpangula, 2.' Wiktionary Kongo nsinga: 'twine, twisted cord, string; rope' (< Proto-Bantu *cìngà)" https://en.wiktionary.org/wiki/nsinga; IPA: Row rule ng = ŋɡ (menga → meŋɡa, nsingu → nsiŋɡu)
+    din: ["yuen", "juen"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "yuen yuen SC Pl: yu'ii'n n. rope. (others: kuiel SWr 'rope of hide', dau 'grass cord')" https://archive.org/details/englishdinkadictionary; IPA: Row rule y = j; the only entry glossed plain 'rope'
+    kab: ["amrar", "amrar"],  // Huyghe, Dictionnaire kabyle-français (Qamus qbaili-rumi), 2nd ed. "amrar, pl. im-ren, subs., forte corde, câble." https://archive.org/details/kabyledictionnaire; IPA: Row orthography rule (Latin Kabyle spelling read letter for letter)
+    lua: ["muoshi", "muoʃi"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Rope, n., muoxi, 2; muxinga, 2; mukudi, 2. (x = sh)" https://archive.org/details/grammardictionar00morr; IPA: Source says x = sh; row sh = ʃ
+    ar_sy: ["حبل", "ħabl"],  // Crow, Arabic Manual … Syrian dialect (1901) "rope, n. habl p. hibal (hibel)." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration; ح = ħ
   }
 };

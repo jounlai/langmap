@@ -619,6 +619,8 @@ WORDS.china = {
     kaw: "cina",
     zh_zz: "zhongguo",
     hsn_yz: "zhongguo",
+    luy: "cina",
+    ak: "cina",
   },
   family2: {
     bo: "zhongguo",
@@ -1184,5 +1186,7 @@ WORDS.china = {
     kaw: ["ꦕꦶꦤ", "tʃina"],  // en.wiktionary 'Cina' (Old Javanese), citing Zoetmulder & Robson, Old Javanese-English Dictionary (1982), s.v. Cina "Old Javanese Cina: Borrowed from Sanskrit चीन (Cīna), itself likely deriving from Old Chinese 秦 (*zin) ... IPA /t͡ʃi.na/ ... Proper noun: China (a cultural region and civilization in East Asia ...) Synonym: Tatar. Furthe" https://en.wiktionary.org/wiki/Cina; IPA: Wiktionary gives /t͡ʃi.na/. Written in the row's Javanese script (ca + i, na), with c = /tʃ/ as in the row's ꦕꦤ꧀ꦢꦿ /tʃandra/. Route: the Sanskrit Cīna road. Caveat: the English Wiktionary entry is the only source I opened. I could not reach SEAlang's OJED page to read the Zoetmulder entry directly.
     zh_zz: ["中国", "tʂuŋ˨˦ kuo˨˦"],  // MCPDict 鄭州 (《郑州方言志》) "鄭州 中 tʂuŋ24 {當中}; 國 kuo24 {文} / kuɛ24 {白}"; IPA: Takes 中 陰平 and the literary 國 reading kuo, used in the country name
     hsn_yz: ["中国", "tsoŋ˧˧ kue˧˧"],  // MCPDict 冷水灘 (《湖南永州话研究》) "冷水灘 中 tsoŋ33 {当*中*}; 國 kue33"; IPA: Per-character readings (中 陰平)
+    luy: ["Chaina", "tʃaina"],  // English Wiktionary, China translations (country in East Asia) ""Luhya: Chaina" (the same table gives Chaina for Kalenjin, Kamba, Kikuyu and Luo)" https://en.wiktionary.org/wiki/China; IPA: Row rule ch = tʃ; English loan like the row's Jamani
+    ak: ["Kyaina", "tɕaina"],  // English Wiktionary, China translations (country in East Asia) ""Akan: Kyaina"" https://en.wiktionary.org/wiki/China; IPA: Row rule ky = tɕ (kyiisi tɕiːsi, kyokolate tɕokolate)
   },
 };

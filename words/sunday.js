@@ -822,6 +822,7 @@ WORDS.sunday = {
     vls: "sun",
     shy: "plain",
     dzg: "count",
+    din: "plain",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1584,5 +1585,6 @@ WORDS.sunday = {
     vls: ["zundag", "ˈzœndɑx"],  // fr.wiktionary, Flamand occidental entry (kaikki.org frwiktionary dump) "zundag (flamand occidental) nom: Dimanche. — \ˈzœndɑx\" https://fr.wiktionary.org/wiki/zundag; IPA: source IPA; same pattern as row moandag /ˈmɔːndɑx
     shy: ["acer", "aʃər"],  // French Wiktionary 'acer' (Chaoui; category Jours de la semaine en chaoui) "== chaoui == Nom: acer — Dimanche." https://fr.wiktionary.org/wiki/acer; IPA: Berber Latin convention used by the row (č = tʃ, so c = ʃ); e→ə
     dzg: ["ladu", "ládʊ̀"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "ladu 1 ládʊ̀ ar. n. dimanche Sunday Yum ladu cûro bêi." https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    din: ["aköl nhialic", "akol n̪ialitʃ"],  // Brisco 2006, English to Dinka glossary (entry from Idris 2004, HFI), born-digital PDF at archive.org englishdinkadictionary: 'aköl nhialic : Sunday (HFI)' "Sunday — akol nhialic : Sunday (HFI)" https://archive.org/details/englishdinkadictionary; IPA: Row rules nh = /n̪/ (nhom /n̪om), c = /tʃ/ [verifier: The PDF text spells it aköl. The OCR had dropped the diaeresis. The IPA follows the row rules (nh = /n̪/ like nhial /n̪ial, c = /tʃ/, breathy mark dropped as in]
   },
 };

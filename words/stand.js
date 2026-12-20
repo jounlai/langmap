@@ -608,6 +608,8 @@ WORDS.stand = {
     gan_ja: "zhan",
     ar_tn: "plain",
     arq: "plain",
+    min: "plain",
+    sg: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1173,5 +1175,7 @@ WORDS.stand = {
     gan_ja: ["站", "tsan˩˩"],  // MCPDict 漢字音典, 吉安 table "站 tsan2 立 (a second line reads 站 tsan2 车~)" https://github.com/osfans/MCPDict; IPA: Tone 2 is written ˩˩, as in the row's 茶 tsʰa˩˩ (茶 tsʰa2) and 来 lɔi˩˩. The table glosses this 站 as 立 'stand', which tells it apart from the 车站 'station' sense.
     ar_tn: ["يقوم", "jquːm"],  // Wiktionary Tunisian Arabic قام; derja.ninja قام "Wiktionary: قام [qɐːm] qām 'to stand up' (conj. class ou); derja.ninja: قام 9am 'to get up, stand up', imperfect يقوم y9wm" https://en.wiktionary.org/wiki/%D9%82%D8%A7%D9%85; IPA: hollow-u verb, imperfect jquːm exactly parallel to the row's يقول /jquːl
     arq: ["وقف", "wqəf"],  // Rosetta Project, Algerian Spoken Swadesh List "stand: -wqəf" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source verb stem wqəf = past 3sg (same pattern as row's شرب /ʃrəb ↔ list -ʃrˁəb)
+    min: ["tagak", "taɡaʔ"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "taga' overeind, opgericht, stand, staan; managa'kan overeind doen staan" https://archive.org/details/minangkabauschm00toorgoog; IPA: Row rule: final k = /ʔ/ (amak /amaʔ, rancak /rantʃaʔ); g = /ɡ/
+    sg: ["luti", "luti"],  // Taber, A Dictionary of Sango (1965) "luti V: to stand, to stand up - opp. duti; English side: stand V: luti V" https://archive.org/details/DictionaryOfSango; IPA: Taber's phonemic spelling, letter for letter; row style without tones
   }
 };

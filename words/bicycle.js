@@ -415,6 +415,7 @@ WORDS.bicycle = {
     bi: "plain",
     oj: "plain",
     zh_jh: "self",
+    ki: "two",
   },
   family2: {
     zh_km: "single",
@@ -781,6 +782,7 @@ WORDS.bicycle = {
         bi: "plain",
         oj: "plain",
         zh_jh: "own",
+        ki: "loan",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1138,6 +1140,7 @@ WORDS.bicycle = {
         bi: "plain",
         oj: "plain",
         zh_jh: "zixing",
+        ki: "bicycle",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1504,5 +1507,6 @@ WORDS.bicycle = {
     bi: ["baskel", "baskel"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "bicycle baskel noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
     oj: ["ditibiwebishkigan", "ditibiwebiʃkiɡan"],  // Ojibwe People's Dictionary, English search 'bicycle' "ditibiwebishkigan na 'a bicycle'; ditibaagiwebishkigan na '[BL] a bicycle'" https://ojibwe.lib.umn.edu/search?q=bicycle&type=english; IPA: Double-vowel orthography as row (sh = ʃ, g = ɡ)
     zh_jh: ["自行车", "tsɿ˦˦ ɕiŋ˩˧ tʂʰə˧˩"],  // en.wiktionary Module:dialect synonyms/zh/自行車 (Nanjing) + MCPDict 新派南京 "自行車 'bicycle' — Nanjing: 自行車兒, 自行車, 腳踏車; MCPDict 南京 自 tsɿ4, 行 ɕiŋ2 (~為), 車 tʂʰe1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/自行車; IPA: Row's Nanjing tones: 陰平 ˧˩, 陽平 ˩˧ (熊 ɕioŋ˩˧), 去 ˦˦ (树 su˦˦); non-erhua form chosen [verifier: Wiktionary Nanjing lists 自行車 (confirmed). The row follows MCPDict 新派南京 (树 su, 天 tʰian). In that source 車 is tʂʰə1 (車子), not old-Nanjing tʂʰe. 自 tsɿ5 (44) and 行 ]
+    ki: ["baithikiri", "βaiðikiɾi"],  // Benson, Kikuyu-English Dictionary (1964) "baithikiri, n. (1v), bicycle; cf. mũthikiri. [Sw. BAISIKELI]" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Row rules b = β (baba → βaːβa), th = ð, r = ɾ
   }
 };

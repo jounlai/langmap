@@ -641,6 +641,10 @@ WORDS.back = {
     mnp: "bei",
     ko_kp: "tung",
     azb: "arka",
+    sg: "plain",
+    mos: "plain",
+    ar_sy: "zahr",
+    zgh: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1252,5 +1256,9 @@ WORDS.back = {
     mnp: ["背脊", "po˧˧ tsia˨˦"],  // en.wiktionary Module:dialect synonyms/zh/背 (Jian'ou 背脊); MCPDict 建甌 "["Jian'ou"] = { "背脊", "背脊𩩍" } | MCPDict 建甌: 背 po5 *背*脊; 脊 tsia7 (colloquial; tsi7 literary *脊*梁)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/背; IPA: MCPDict tones mapped as the row: 陰去 5 = ˧˧ (四 si˧˧), 陰入 7 = ˨˦ (腹 pu˨˦, 只 tsia˨˦)
     ko_kp: ["등", "tɯŋ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern and Southern Pyongan "NorthernPyongan-47_backn-1 tung ; SouthernPyongan-47_backn-1 tung" https://github.com/lexibank/robbeetsaltaic; IPA: Yale tung = 등, IPA as ko 등 tɯŋ
     azb: ["آرخا", "ɑrˈxɑ"],  // en.wiktionary arxa (Azerbaijani), az-variant Arabic script # (anatomy) back # back, rear" https://en.wiktionary.org/wiki/arxa; IPA: Row rule a = ɑ (آنا ɑˈnɑ), final stress
+    sg: ["pekô", "pɛkɔ"],  // SIL Webonary Sango dictionary "pekô pɛ.kɔ / pe.ko / pe.kɔ / po.ko / pɔ.kɔ var. dial. pokô 1 n dos" https://cloud-api.webonary.org/v1/search/entry/sango?text=dos; IPA: Dictionary's own phonetic form pɛ.kɔ (first variant); tone diacritic dropped as in the row
+    mos: ["kudga", "kudɡa"],  // SIL Webonary Mooré dictionary "kudga ú-à kudsi n 1 Frn dos Eng back ... Synonyme poore 1 zãn-kudga" https://cloud-api.webonary.org/v1/search/entry/moore?text=dos; IPA: Row orthography rule
+    ar_sy: ["ضهر", "dˤahr"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "back, n. dahr; "afa; behind my back, wara dahr-i" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; emphatic ḍ (dot lost in OCR) as dˤ
+    zgh: ["ⵜⴰⴷⴰⵡⵜ", "tadawt"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 10598 "10598. [tadawt] n. — dos | colline; izdi n tadawt — épine dorsale" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; same form as the tzm/shi rows' back ⵜⴰⴷⴰⵡⵜ /tadawt
   }
 };

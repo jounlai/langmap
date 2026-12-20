@@ -579,6 +579,9 @@ WORDS.many = {
     mai: "bahu",
     ar_iq: "plain",
     sn: "jingi",
+    mos: "plain",
+    bjn: "plain",
+    ee: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1131,5 +1134,8 @@ WORDS.many = {
     mai: ["बहुत", "bəɦut"],  // Rosetta Project, Maithili Swadesh List "many: bahut" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading
     ar_iq: ["هواية", "hwaːja"],  // Wiktionary, Iraqi Arabic هواية "Determiner هواية (tr. hwāya, huwāya): much; many; a lot — ناس هواية nās hwāya 'a lot of people'" https://en.wiktionary.org/wiki/%D9%87%D9%88%D8%A7%D9%8A%D8%A9; IPA: source transliteration hwāya
     sn: ["zhinji", "ʒindʒi"],  // Wiktionary (via kaikki) Shona zhinji "zhinji adj: much, many (large in quantity); -zhínjí, From Proto-Bantu *-jíngɪ́" https://en.wiktionary.org/wiki/zhinji; IPA: regular Shona orthography (zh = ʒ, j = dʒ); bare adjective stem like row's big kuru, small diki
+    mos: ["wʋsgo", "wʊsɡo"],  // SIL Webonary Mooré dictionary "wʋsgo adv Frn beaucoup, nombreux, trop, très, abondant Eng much, a lot, plenty, abundant, many. Synonyme bogo yagre" https://cloud-api.webonary.org/v1/search/entry/moore?text=w%CA%8Asgo; IPA: Row orthography rule (ʋ = ʊ, g = ɡ)
+    bjn: ["banyak", "baɲak"],  // SIL Webonary Banjar dictionary "banyak 1 banyak many; excessively 2 lots of" https://cloud-api.webonary.org/v1/search/entry/banjar?text=many; IPA: Row orthography rule (ny = ɲ, as banyu baɲu)
+    ee: ["geɖe", "ɡeɖe"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930); Westermann, Wörterbuch der Ewe-Sprache (1905) "'many a. geɖewo' (OCR 'gedewd'); German–Ewe 'viel a. u. adv. geɖe, sɔgbɔ, kpi' (OCR 'gede, sogbo')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular Ewe orthography, tones unwritten as in the row; OCR renders ɖ as d
   }
 };

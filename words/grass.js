@@ -696,6 +696,8 @@ WORDS.grass = {
     paus: "plain",
     ain: "plain",
     ko_kp: "phul",
+    ar_sy: "plain",
+    sg: "plain",
   },
   family2: {
     pt: "plain",
@@ -1362,5 +1364,7 @@ WORDS.grass = {
     paus: ["*Cemel", "Cemel"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 29899 "PAN *Cemel "grass, herbs; medicine"" https://acd.clld.org/cognatesets/29899; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
     ain: ["キナ / ムン", "kina / mun"],  // 田村『アイヌ語沙流方言辞典』 + 萱野『アイヌ語辞典』 via アイヌ語アーカイブ (Saru) "kina キナ 【名】[植物]草。(田村); kina キナ【kina】草，雑草，山菜．（萱野）; mun ムン 【名】[植物] ①草､ 雑草。(一般的に､ 物体としての草。cikuni チクニ《木》に対する｡)（田村）" https://ainugo.nam.go.jp/search/word; IPA: Romanizations kina and mun. Both are everyday words for grass and both are in Tamura, so the cell gives two words, A / B.
     ko_kp: ["풀", "pʰul"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan 145_grassn phwul ; SouthernPyongan 145_grassn phwul" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading as the row's 물 mul / 불 pul
+    ar_sy: ["حشيش", "ħaʃiːʃ"],  // Crow, Arabic Manual (Syrian dialect), 1901 (archive.org) "grass, n. hashish." https://archive.org/details/cu31924026888903; IPA: Crow's h for ح and sh for ش; long ī of the faʕīl pattern; same reading as the row's earlier Crow cell
+    sg: ["pere", "pere"],  // Charles R. Taber, A Dictionary of Sango, 1965 (archive.org) "grass N : 1. generic term : pere N ; pere N : a generic term for grass" https://archive.org/details/DictionaryOfSango; IPA: Plain orthographic reading; Samarin, Lessons in Sango (ERIC ED018784) also 'péré grass'
   }
 };

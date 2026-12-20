@@ -235,6 +235,7 @@ WORDS.blessyou = {
     izh: "health",
     fr_class: "god",
     el_grc: "god",
+    nap: "health",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"🙏","en":"God · blessing · mercy","ja":"神・祝福・慈悲","ko":"신 · 축복 · 자비","zh":"神 · 祝福 · 怜悯","yue":"神 · 祝福 · 憐憫","vi":"Chúa · phúc lành · lòng thương xót","th":"พระเจ้า · พร · ความเมตตา","id":"Tuhan · berkat · rahmat","hi":"ईश्वर · आशीर्वाद · रहम","de":"Gott · Segen · Erbarmen","fr":"Dieu · bénédiction · miséricorde","it":"Dio · benedizione · misericordia","es":"Dios · bendición · misericordia","pt":"Deus · bênção · misericórdia","ru":"Бог · благословение · милость","uk":"Бог · благословення · милість","ar":"الله · البركة · الرحمة","he":"האל · ברכה · רחמים","sw":"Mungu · baraka · rehema"},
@@ -414,5 +415,6 @@ WORDS.blessyou = {
     izh: ["oo terve", "ˈoː ˈterʋe"],
     fr_class: ["Dieu vous bénisse", "djø vu benis"],  // Dictionnaire de l'Académie française, 1re édition (1694), s.v. BENIR (and s.v. DIEU) "Dieu vous benisse, Façon de parler ordinaire pour souhaiter du bien à quelqu'un, [most often] quand il esternuë" https://dictionnaire-academie.fr/article/A1B0124; IPA: row-regular Classical French (row: mère /mɛːr/, nouveau /nuvo/)
     el_grc: ["Ζεῦ σῶσον", "zdêu̯ sɔ̂ːson"],  // W. K. Pritchett, The Greek State at War III (1979), citing A. S. Pease, Classical Philology 6 (1911) 436; Greek Anthology 11.268 (Proclus does not say 'Zeus save' when he sneezes) "It was customary to salute a sneezer with such words as Ζεῦ σῶσον: Pease, CP 6 (1911) 436." https://laudatortemporisacti.blogspot.com/2011/05/bless-you.html; IPA: row-regular Attic reconstruction (row: ζ = zd as in ῥίζα /r̥ízda/, circumflex as in αὖ /âu̯/, ω = ɔː)
+    nap: ["salute", "saˈluːtə"],  // Andreoli, Vocabolario napoletano-italiano (Paravia 1887) "Salute, Salute. — Salute ! complimento a chi starnuta, Salute, Felicità, Viva." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: Row rule: Neapolitan final unstressed vowel = ə, stressed open-syllable vowel long (aˈjeːrə); stress as Italian saˈluːte
   },
 };

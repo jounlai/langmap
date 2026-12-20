@@ -670,6 +670,9 @@ WORDS.die = {
     xqa: "ol",
     mag: "mer",
     th_isan: "ptaj",
+    min: "acay",
+    sg: "plain",
+    lg: "kwwu",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1312,5 +1315,8 @@ WORDS.die = {
     xqa: ["öl-", "øl"],  // Clauson 1972, s.v. öl- "öl- 'to die' ... Xak. xı öl- translated māta 'to die'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ö = ø as in the row (kögen /køɡen)
     mag: ["मरना", "mərnaː"],  // IE-CoR (Indo-European Cognate Relationships), Magahi DIE "Magahi | die | maranā | मरना | phon mərnɑ" https://iecor.clld.org/; IPA: IE-CoR phonetic form; row verbs in -ना with naː (पीना piːnaː, देना deːnaː)
     th_isan: ["ตาย", "taːj˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน + Typhoon Isan phonetic dictionary 'ตาย t aː j ˨˩' "ตาย แปลว่า สิ้นใจ สิ้นลมหายใจ เรียก ตาย" https://esan108.com/dict/view/ตาย; IPA: Typhoon IPA
+    min: ["mati", "mati"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "mati dood, gestorven, levenloos; ... lah mati K.N. is reeds [gestorven]" https://archive.org/details/minangkabauschm00toorgoog; IPA: Regular Minangkabau orthography (surface = IPA)
+    sg: ["kui", "kwi"],  // Taber, A Dictionary of Sango (1965) "kui [kwi] V: to die {baba na mama akui awe: father and mother have both [died]}; die V: kui V" https://archive.org/details/DictionaryOfSango; IPA: Pronunciation stated by Taber in brackets: [kwi]
+    lg: ["okufa", "okufa"],  // English-Luganda Dictionary (Caezaria Public Library), archive.org "die okufa" https://archive.org/details/English-lugandaDictionary; IPA: Regular Luganda orthography; infinitive oku- like the row's okulya
   }
 };

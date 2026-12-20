@@ -566,6 +566,11 @@ WORDS.grease = {
     ja_chu: "plain",
     ain: "plain",
     wic: "plain",
+    min: "plain",
+    rom: "plain",
+    sg: "makuta",
+    ee: "plain",
+    ar_sy: "sahm",
   },
   family2: {
     lt: "taukas",
@@ -1106,5 +1111,10 @@ WORDS.grease = {
     ja_chu: ["脂", "abuɾa"],  // Ruiju Myōgishō gloss, as cited in 字通 (Heibonsha) s.v. 脂 "〔名義抄〕脂 アブラサス・アブラ・マツヤニ" https://kotobank.jp/word/脂-515254; IPA: Kana アブラ; no ハ-row sound, so no period ambiguity; row r = ɾ
     ain: ["キㇼプ", "kiɾpu"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "kirpu キㇼプ【名】[kir-pu 骨髄・(?)][動物]脂身(あぶらみ)(｢しろみ｣)。{E: fat.} / 萱野: kirpu キㇼプ 脂身，脂．" https://ainugo.nam.go.jp/dic; IPA: romanization kirpu, letter-for-letter (r → ɾ as in row ハㇻキ /haɾki)
     wic: ["kiraːsʔa", "kiɾaːsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 28 "kira:sʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule r → ɾ
+    min: ["minyak", "miɲaʔ"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "minja' I olie, vet; minjak tanah petroleum; minja' ikan traan" https://archive.org/details/minangkabauschm00toorgoog; IPA: Old spelling nj = modern ny /ɲ/ (anjiang /aɲdʒiaŋ); final k = /ʔ/
+    rom: ["čiken", "tʃiken"],  // ROMLEX lexical database (Univ. Graz), Lovara Romani (rmyl) "čiken n m -a/-es- fat; lard; grease (Kalderaš čikên 'fat; lard')" http://romani.uni-graz.at/romlex/; IPA: ROMLEX phonemic spelling; č = /tʃ/ as in the row's lačho /latʃʰo
+    sg: ["mafuta", "mafuta"],  // Taber, A Dictionary of Sango (1965) "mafuta [mafuta, mafota, mafata] N: oil, fat, grease; English side: fat N: mafuta - means oil, grease" https://archive.org/details/DictionaryOfSango; IPA: Taber's phonemic spelling, letter for letter
+    ee: ["ami", "ami"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930) "grease n. ami. va. si, ami na" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography, letter for letter
+    ar_sy: ["شحم", "ʃaħm"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901) "grease, n. shahm; dihni (duhn); v. a. bidhan, dahant" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription shahm; sh = /ʃ/, h of شحم = /ħ/
   }
 };

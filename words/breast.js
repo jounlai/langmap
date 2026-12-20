@@ -639,6 +639,10 @@ WORDS.breast = {
     wic: "plain",
     th_isan: "nom",
     ff: "plain",
+    sid: "plain",
+    luy: "plain",
+    kg: "ibeede",
+    bej: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1252,5 +1256,9 @@ WORDS.breast = {
     wic: ["eːcʔa", "eːtsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 45 "e:cʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule c → ts (kicʔa /kitsʔa)
     th_isan: ["นม", "nom˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "นม แปลว่า อวัยวะส่วนที่อยู่หน้าอก 2 เต้า เรียก นม … ภาษาอังกฤษ : breast, chest; Typhoon: นม n o m ˧˥˨" https://esan108.com/dict/view/นม; IPA: Typhoon Isan dictionary IPA
     ff: ["endu", "endu"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "endu breast. Variant: enndu. Class: ndun. Pl: enɗi" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography (surface = IPA)
+    sid: ["unuuna", "unuːna"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019), LX002101 ""ʔunuuna (official orthography unuuna), Noun — breast of woman"; Rosetta Sidamo Swadesh list 'breast: unuːna'" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword without the initial glottal stop, as the row does
+    luy: ["kamaturu", "kamaturu"],  // English Wiktionary, breast translations (milk-producing organ) ""Luhya: kamaturu"" https://en.wiktionary.org/wiki/breast; IPA: Regular Luhya spelling read as written, as the row
+    kg: ["mabele", "mabele"],  // English Wiktionary, breast translations (milk-producing organ) ""Kongo: mabele"" https://en.wiktionary.org/wiki/breast; IPA: Regular Kikongo spelling read as written (row: vumu, nsala). mabele is the class-6 form; singular dibele as Luba-Kasai
+    bej: ["diga", "diɡa"],  // English Wiktionary, breast translations (milk-producing organ) ""Beja: díga f"" https://en.wiktionary.org/wiki/breast; IPA: Regular Beja Latin spelling; the accent mark dropped because the row writes none (kilay, mitat)
   }
 };

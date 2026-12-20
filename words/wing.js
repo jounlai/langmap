@@ -656,6 +656,9 @@ WORDS.wing = {
     ain: "plain",
     adx: "plain",
     ar_tn: "janah",
+    sid: "plain",
+    dje: "plain",
+    zza: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1282,5 +1285,8 @@ WORDS.wing = {
     ain: ["テックㇷ゚", "tekkup"],  // 田村すゞ子『アイヌ語沙流方言辞典』1996 + 萱野茂『萱野茂のアイヌ語辞典』1996, both via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru dialect) "tekkup テックㇷ゚ 【名】[概][tek-kup 手・(?)][動物](鳥の)翼。☆参考 羽は rap ラㇷ゚､ 尾羽は ois オイㇱ。{E: a wing.}（出典：田村、方言：沙流）; tekkup テックㇷ゚【tek-kup】翼，羽．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/search/word; IPA: Tamura's romanization tekkup, written letter for letter in the row's style (row ラㇷ゚ rap). Tamura separates rap 'feather' from tekkup 'wing', so this does not clash with the feather cell.
     adx: ["གཤོག་པ", "ɕoχkwa"],  // fr.wiktionary 'ɕoχ kwa' (amdo, parler de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992) "ɕoχ kwa — Du tibétain gɕog pa. # Aile. Forme du parler de Xiahe. (Arik: ɣɕok kwa)" https://fr.wiktionary.org/wiki/ɕoχ_kwa; IPA: Huang Bufan's Xiahe transcription, written without the space. -χkwa matches the row's ལག་པ laχkwa and ཐག་པ tʰaχkwa. The spelling is the etymon gɕog pa that the entry gives.
     ar_tn: ["جناح", "ʒnaːħ"],  // derja.ninja (Tunisian Arabic), wing "wing جْنَاحْ jna7 — 'a pigeon ... with a broken wing' عندها جناح مكسّر" https://derja.ninja/search?search=wing&script=english; IPA: vocalized جْنَاحْ (Tunisian ج = ʒ, 7 = ħ)
+    sid: ["qoola", "kʼoːla"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019), LX000890 ""kʼoola (official orthography qoola), Noun — wing(s); page of book; leaves covering the ear of corn"" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; q = kʼ as the row (miqicho mikʼitʃo)
+    dje: ["fata", "fata"],  // French Wiktionary, fata (Zarma), via kaikki.org frwiktionary ""fata (nom): 1. Aisselle. 2. Aile. (zoologie)"" https://fr.wiktionary.org/wiki/fata; IPA: Row rule: Zarma spelling read as written
+    zza: ["perzane", "pɛɾzanɛ"],  // English Wiktionary, wing translations (part of an animal) ""Zazaki: perzane m, parzonî, bask"" https://en.wiktionary.org/wiki/wing; IPA: Row rule: e = ɛ, r = ɾ (perperık pɛrpɛˈɾɨk, deve dɛvɛ)
   }
 };

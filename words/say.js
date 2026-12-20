@@ -646,6 +646,8 @@ WORDS.say = {
     wic: "plain",
     ar_gulf: "qala",
     ff: "plain",
+    sg: "plain",
+    din: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1270,5 +1272,7 @@ WORDS.say = {
     wic: ["wakʔa", "wakʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 64 "wakʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules (nothing to convert)
     ar_gulf: ["يقول", "jiɡuːl"],  // Rosetta Project, Gulf Spoken Swadesh List "say: -guul" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: imperfect stem guul + yi- exactly parallel to row's stand يقوم /jiɡuːm (ق written for g as in row)
     ff: ["wiyde", "wijde"],  // Rosetta Project, Pulaar Swadesh List "say: wiyde" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: regular orthography (y = j), -de infinitive as row
+    sg: ["tene", "tene"],  // Taber, A Dictionary of Sango (1965) + fr.wiktionary tene (Sango) "say V: tene V - means also utter, tell; fr.wiktionary tene: S'adresser à quelqu'un; S'exprimer" https://archive.org/details/DictionaryOfSango; IPA: Taber spells it with plain e (not ɛ); row style without tones
+    din: ["luel", "luel"],  // Brisco 2006, English to Dinka glossary (SIL draft Dinka-English dictionary) "say — luel See: luel. v. say. luelke you say; luel ula say so." https://archive.org/details/englishdinkadictionary; IPA: Dinka orthography, letter for letter (like luet /luet)
   }
 };

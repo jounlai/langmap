@@ -588,6 +588,7 @@ WORDS.walk = {
     ptrk: "yori",
     p_ryu: "plain",
     kaw: "plain",
+    ar_lb: "masha",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1146,5 +1147,6 @@ WORDS.walk = {
     ptrk: ["*yorï-", "jorɯ"],  // English Wiktionary, Reconstruction:Proto-Turkic/yorï- (via kaikki.org; 6 descendants) "*yorï- verb "(intransitive) to walk"; "The form *yorï- is probably more archaic."" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yorï-; IPA: y = j, ï = ɯ as the row's *yāg jaːɡ, *karïn karɯn
     p_ryu: ["*ariki", "ariki"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/ariki (via kaikki.org) "*ariki verb "to walk"; from Proto-Japonic *ariku ("to walk")" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ariki; IPA: IPA: row copies the reconstruction letters (as *sini → sini)
     kaw: ["ꦭꦸꦩꦏꦸ", "lumaku"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 960:4 laku "laku 960:4 going, course, walk, gait ... lumaku 960:4.5 to walk, move forward, take one's course" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=laku; IPA: actor-voice infix form like the row's mibĕr (ꦩꦶꦧꦼꦂ); Old Javanese romanization read as the row does (ĕ = ə, ṅ = ŋ); Javanese script spelled like the row's ꦄꦩꦔꦤ꧀
+    ar_lb: ["يمشي", "jimʃi"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "walk, n. shimm al-hawa; mishwar; v. n. bimshi, mshit, msh[i]" https://archive.org/details/cu31924026888903; IPA: Crow's bimshi changed to the row's 3sg form without b- (ياكل jaːkol).
   }
 };

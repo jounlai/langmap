@@ -525,6 +525,10 @@ WORDS.bark = {
     zh_lz: "shupi",
     zh_tj: "shupi",
     zh_zz: "shupi",
+    ar_lb: "plain",
+    sg: "plain",
+    mos: "plain",
+    bjn: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1009,5 +1013,9 @@ WORDS.bark = {
     zh_lz: ["树皮", "fu˩˧ pʰi˥˧"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 蘭州 (高葆泰《蘭州方言音系》) "樹皮 'bark of a tree' — Lanzhou: 樹皮; MCPDict 蘭州 皮 pʰi 陽平" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's own 树 fu˩˧ (tree); 皮 陽平 = 53, as in the row's 熊 ɕyŋ˥˧
     zh_tj: ["树皮", "ʂu˥˧ pʰi˦˥"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 天津 (《天津话音档》) "樹皮 'bark of a tree' — Tianjin: 樹皮; MCPDict 天津 樹 ʂu5, 皮 pʰi2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's 树 ʂu˥˧ (tree); 陽平 ˦˥ as in the row's 熊 ɕyŋ˦˥
     zh_zz: ["树皮", "ʂu˧˩˨ pʰi˦˨"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 郑州方言志-同音字汇 "樹皮 'bark of a tree' — Zhengzhou: 樹皮; 郑州方言志: 'pʰ i 2 皮疲脾', 'ʂ u 5 … 豎樹'" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's 树 ʂu˧˩˨ (tree); tone 2 (陽平) ˦˨ as in the row's 熊 ɕyuŋ˦˨
+    ar_lb: ["قشرة", "ˈʔiʃre"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English–Arabic vocabulary; the introduction says the grammar and vocabulary follow the pronunciation of Beirut "bark, n. (of a tree) "ishri ("ishr); (of a dog) 'awi" https://archive.org/details/cu31924026888903; IPA: Crow's transliteration, where " is the glottal stop for qāf (Beirut). Final ta marbuta is written -e, as in the row (قهوة ˈʔahwe, سمكة ˈsamake).
+    sg: ["pörö", "pɔrɔ"],  // SIL Webonary Sango dictionary "pörö 1 [pɔ.ɾɔ] peau; peau; écorce" https://cloud-api.webonary.org/v1/search/entry/sango?text=%C3%A9corce; IPA: Webonary's pronunciation pɔ.ɾɔ, with r written r as in the row (para, kuru). The same word means skin.
+    mos: ["fʋko", "fʊko"],  // SIL Webonary Mooré dictionary "fʋko: écorce | bark" https://cloud-api.webonary.org/v1/search/entry/moore?text=bark; IPA: Row rule: ʋ = ʊ (pʋʋre pʊːre).
+    bjn: ["kalipak", "kalipak"],  // SIL Webonary Banjar dictionary (Banjar–Indonesian–English) "kalipak: kulit (pohon) | tree bark" https://cloud-api.webonary.org/v1/search/entry/banjar?text=kulit; IPA: Row rule: plain orthography = IPA (ganal ɡanal, parut parut).
   }
 };

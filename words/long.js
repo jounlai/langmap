@@ -657,6 +657,9 @@ WORDS.long = {
     rw: "plain",
     arq: "tawil",
     bho: "lamba",
+    ar_sy: "tawil",
+    lua: "plain",
+    ak: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1288,5 +1291,8 @@ WORDS.long = {
     rw: ["kirekire", "kiɾekiɾe"],  // Iriza Kinyarwanda-English Dictionary (2006) "kirekire adj. long; lengthy;" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: orthography r=ɾ
     arq: ["طويل", "tˤwil"],  // Paulmier, Dictionnaire français-arabe (idiome parlé en Algérie), 1872 "Long (adjectif), qui a de la longueur ou de la durée, طويل touil, f. طويلة touila pl. com. طوال toual." https://archive.org/details/AAlexandrina-144580; IPA: source transcription touil; row writes no length marks (mliħ)
     bho: ["लमहर / लाम", "ləmɦəɾ / laːm"],  // English Wiktionary, Bhojpuri 𑂪𑂧𑂯𑂩 (Devanagari लमहर) and 𑂪𑂰𑂧 (Devanagari लाम) "{{head|bho|adjective|Devanagari|लमहर}} # long (of objects, duration, etc); 𑂪𑂰𑂧 {{head|bho|adjective|Devanagari|लाम}} # long (from Sanskrit लम्ब; CDIAL 10951)" https://en.wiktionary.org/wiki/𑂪𑂧𑂯𑂩; IPA: regular Devanagari reading as in the row (भरल /bʱəɾəl/)
+    ar_sy: ["طويل", "tˤawiːl"],  // rlf-arabiye, Adjectival Forms: the adjective in Syrian Arabic (archive.org) "some remain sound as 3awiiS 'difficult, complex', Tawiil 'long', etc.; 2aTwal longest, longer > Tawiil long, tall" https://archive.org/details/adjectival-forms-the-adjective-in-syrian-arabic-rlf-arabiye; IPA: Source transliteration Tawiil (capital T = emphatic ṭ, ii = long i)
+    lua: ["-le", "le"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language, 1906 (archive.org) "Long, adj., le." https://archive.org/details/grammardictionar00morr; IPA: Adjective stem as the row's big -nene /nene/
+    ak: ["tenten", "tenten"],  // Evans, English-Tshi (Asante): a dictionary, 1909 (archive.org) "long, a. tenten, bantenn, bansonn;" https://archive.org/details/englishtshiasant00evaniala; IPA: Plain orthographic reading
   }
 };

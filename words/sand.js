@@ -696,6 +696,13 @@ WORDS.sand = {
     adx: "plain",
     th_isan: "zwuej",
     ff: "plain",
+    ee: "plain",
+    ar_sy: "raml",
+    ar_lb: "raml",
+    sid: "plain",
+    aln: "harena",
+    mzn: "plain",
+    zza: "kum",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1365,5 +1372,12 @@ WORDS.sand = {
     adx: ["བྱེ་མ", "ɕema"],  // fr.wiktionary 'ɕe ma' (amdo, parler de Xiahe; Huang Bufan 1992) + en.wiktionary བྱེ་མ (Tibetan) pronunciation table "fr: ɕe ma — # Sable. Forme du parler de Xiahe. en.wiktionary བྱེ་མ: {{bo-IPA|... arik=wɕe mæ |labrang=ɕe ma |zeku=wɕe ma}} # sand" https://en.wiktionary.org/wiki/བྱེ་མ; IPA: The Labrang/Xiahe pronunciation ɕe ma, written without the space. by- → ɕ matches the row's བྱ ɕa 'bird'. The spelling comes from the en.wiktionary headword.
     th_isan: ["ทราย", "saːj˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ทราย แปลว่า ผงที่เกิดจากหินซึ่งบดทับกันเป็นเม็ดเล็กๆ เรียก ทราย … ภาษาอังกฤษ : sand; Typhoon: ทราย s aː j ˧˥˨" https://esan108.com/dict/view/ทราย; IPA: Typhoon Isan dictionary IPA
     ff: ["njaareendi", "ndʒaːɾeːndi"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "njaareendi n. sand. Class: ndin. Pl: njaareele" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography as in the row: nj = ndʒ (njuumri ndʒuːmɾi), double vowel = long, r = ɾ
+    ee: ["ke", "ke"],  // Gbesela Yeye English-Ewe Dictionary; Westermann, Wörterbuch der Ewe-Sprache II (1906) "Gbesela Yeye: "sand n. ke, nusike, dzehe"; Westermann: "Sand m. ke, dzehe, nusike."" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular Ewe spelling, toneless as the row
+    ar_sy: ["رمل", "raml"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary ""sand, n. raml; sand-storm, zowba'a"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (stated to show the pronunciation in full); the same source the row already uses for earthquake
+    ar_lb: ["رمل", "ɾaml"],  // M. Feghali, Le parler de Kfar ʿAbîda (Liban-Syrie), 1919 ""cl. ràmlu > râml « sable » (et non rmǝl comme au Maghreb)"" https://archive.org/details/leparlerdekfra00fegh; IPA: Feghali's phonetic transcription of the Lebanese village dialect [verifier: Feghali confirms 'cl. ràmlu > râml « sable »'. The Lebanese row writes r as ɾ (naːɾ, jiʃɾab), so the IPA becomes ɾaml.]
+    sid: ["shaafa", "ʃaːfa"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019), LX001207 ""ʃaafa (official orthography shaafa), Noun — sand"; Rosetta Sidamo Swadesh list 'sand: šaːfa'" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword
+    aln: ["rânë", "ɽɑ̃ːn"],  // English Wiktionary, rânë (Albanian, Gheg); sand translation table 'Gheg Albanian: ran' ""rânë — Gheg form of rërë ('sand')" IPA /ɽɑ̃ːn/" https://en.wiktionary.org/wiki/rânë; IPA: Wiktionary IPA; same â → ɑ̃ː pattern as the row's nânë /nɑ̃ːn/
+    mzn: ["وازیک", "vɒːzik"],  // English Wiktionary, sand translations (finely ground rock) ""Mazanderani: وازیک (vâzik)"" https://en.wiktionary.org/wiki/sand; IPA: Wiktionary romanisation vâzik; row â = ɒː (واش vɒːʃ)
+    zza: ["qum", "qum"],  // English Wiktionary, sand translations (finely ground rock) ""Zazaki: qum, sên"" https://en.wiktionary.org/wiki/sand; IPA: Regular Zazaki Latin spelling; q = q as the row's qahwe
   }
 };

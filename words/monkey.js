@@ -824,6 +824,8 @@ WORDS.monkey = {
     tn: "plain",
     ar_tn: "qird",
     st: "plain",
+    ar_sy: "plain",
+    luy: "nkima",
   },
   family2: {
     ln: "nkima",
@@ -1606,5 +1608,7 @@ WORDS.monkey = {
     tn: ["kgabo", "kχʰabo"],  // Matumo, Setswana-English-Setswana Dictionary (1993); Setswana.co.za online dictionary "kgabo N.CL.9N-, SING. OF dikgabo, monkey; flame (of fire) | setswana.co.za: MONKEY Kgabo kga-bo Monkey" https://setswana.co.za/dictionary/index.php; IPA: Row rule kg = kχʰ (kgololesego)
     ar_tn: ["قرد", "qird"],  // Peace Corps English-Tunisian Arabic Dictionary (1977) "MONKEY (4) n.m. (qird) n.pl. (qru:da)" https://archive.org/details/micro_IA41153333_0625; IPA: Source phonemic transcription (qird)
     st: ["kgabo", "kxabo"],  // Freelang English-Sesotho online dictionary "ape, vervet monkey | kgabo; vervet monkey | dikgabo" https://www.freelang.net/online/sesotho.php; IPA: Row rule kg = kx (lekgapetla lekxapetɬa)
+    ar_sy: ["سعدان", "sʕaˈdaːn"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""monkey, n. s'adān p. sa'ādīn."" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (' = ʕ) [verifier: The word is confirmed: 'monkey, n. s'adān p. sa'ādīn'. But Crow writes s'adān with the ʕ right after s and the vowel after it, so the IPA should follow his tran]
+    luy: ["ekhima", "exima"],  // English Wiktionary, monkey translations (primate) ""Luhya: ekhima"" https://en.wiktionary.org/wiki/monkey; IPA: Row rule kh = x (omukhono omuxono, khulia xulia)
   },
 };

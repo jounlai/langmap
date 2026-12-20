@@ -680,6 +680,8 @@ WORDS.laugh = {
     ja_edo: "warau",
     ain: "plain",
     wic: "plain",
+    pcc: "plain",
+    umb: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1323,5 +1325,7 @@ WORDS.laugh = {
     ja_edo: ["笑う", "waɾaɯ"],  // 精選版 日本国語大辞典 s.v. わら・う【笑・咲・嗤】 (kotobank): ① '喜びやおかしさなどの心情を、声または顔の表情で表出する' cited from 新訳華厳経音義私記 (794), 竹取物語, 源平盛衰記 (14C); Edo-period use of the verb in ② 俳諧・綾錦 (1732) and ③ 俳諧新選 (1773) "わら・う わらふ【笑・咲・嗤】〘自動詞 ワ行五（ハ四）〙 ① 喜びやおかしさなどの心情を、声または顔の表情で表出する ... 「はら筋をよりてや笑ふ糸ざくら」(俳諧・綾錦 1732)" https://kotobank.jp/word/笑う-665615; IPA: Edo pronunciation without the old ɸ (row 食う /kɯː); ɯ and ɾ as in the row [verifier: The word and IPA are fine (row 洗う /aɾaɯ). The draft quoted the 綾錦 (1732) line 'はら筋をよりてや笑ふ糸ざくら' as sense ①, but NKD files it under ② 'つぼみが開く' (blossoming), not l]
     ain: ["ミナ", "mina"],  // 田村『アイヌ語沙流方言辞典』1996 and 萱野茂『萱野茂のアイヌ語辞典』1996 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "mína ミナ【自動】笑う(声を出して笑うことも､ 声を出さずにほほえむことも言う)。{E: to laugh; smile.} / 萱野: mina ミナ 笑う，ほほえむ" https://ainugo.nam.go.jp/dic; IPA: romanization mina, letter-for-letter
     wic: ["wakharikikw", "wakʰaɾikikʷ"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 58 "-wakharikikʷ" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: hyphen dropped as in the row's drink/sleep; kh → kʰ, r → ɾ, kw → kʷ
+    pcc: ["reeul", "ðeːu˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "reeul :: To laugh or smile." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=laugh; IPA: Row rules: r = ð (ramx ðɐm˧˩), ee = eː (leeux leːu), tone l = ˨˦
+    umb: ["okuyola", "okujola"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Laugh, v. a., yola. / Laughter, ocinjola." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: oku- infinitive (okulya, okwimba) + stem yola; y = j
   }
 };

@@ -1083,6 +1083,7 @@ WORDS.tomorrow = {
     ko_hg: "other",
     rbb: "plain",
     tzm: "plain",
+    zgh: "plain",
   },
   routes: {
     morning: {"color":"#ea580c","emoji":"🌄","en":"the morning · dawn","ja":"朝・夜明け","ko":"아침 · 새벽","zh":"早晨 · 黎明","yue":"朝早 · 天光","vi":"buổi sáng · bình minh","th":"ยามเช้า · รุ่งอรุณ","id":"pagi · fajar","hi":"सुबह · भोर","de":"der Morgen · die Frühe","fr":"le matin · l'aube","it":"il mattino · l'alba","es":"la mañana · el alba","pt":"a manhã · a alvorada","ru":"утро · рассвет","uk":"ранок · світанок","ar":"الصباح · الفجر","he":"הבוקר · השחר","sw":"asubuhi · alfajiri"},
@@ -2120,5 +2121,6 @@ WORDS.tomorrow = {
     ko_hg: ["내리", "nɛɾi"],  // 우리말샘, 내일「001」 지역어(방언) list "내리 (강원, 경북, 함북)" https://opendict.korean.go.kr/dictionary/view?sense_no=2907; IPA: Hangul read regularly. Note: the source marks it 함북 (North Hamgyŏng), not 함남. No 함남 form is listed
     rbb: ["n̥ie", "n̥ie"],  // IDS via Lexibank ids, Rumai (Austroasiatic Palaungic set) "Rumai | tomorrow | nhie.412 (cf. blood nham.412, morning khə.55 ńie.412)" https://ids.clld.org/; IPA: IDS 'nh' is a voiceless nasal: IDS blood nham = the row's blood n̥aːm, and IDS leaf lha = the row's l̥aː. Tone number dropped as the row writes no tones
     tzm: ["ⴰⵙⴽⴽⴰ", "askːa"],  // Peace Corps Morocco, Tamazight: A Competency-Based Curriculum (ERIC ED401732) "'ur inni ad issafer askka. — He won't travel tomorrow.'; 'L'rni ad ddiɣ askka — I have to go tomorrow'" https://archive.org/details/ERIC_ED401732; IPA: IRCAM Latin→Tifinagh one-to-one mapping as the row uses; geminate kk = ː (row ⵉⴳⵏⵏⴰ /iɡnːa)
+    zgh: ["ⴰⵙⴽⴽⴰ", "askːa"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 4253 "4253. [askka] var. [azkka] n. et adv. — demain; naf uskka — après-demain" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
   },
 };

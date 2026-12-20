@@ -976,6 +976,7 @@ WORDS.right = {
     ksh: "straight",
     cab: "plain",
     zh_zz: "plain",
+    sg: "plain",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1902,5 +1903,6 @@ WORDS.right = {
     ksh: ["rääch", "ʁɛːɕ"],  // English Wiktionary, Central Franconian 'rääch' (via kaikki.org) "rääch adj — (central and eastern Ripuarian) right (not left) /ʀɛːɕ/" https://en.wiktionary.org/wiki/rääch; IPA: Wiktionary pronunciation; Cologne is central Ripuarian; r written ʁ as in the row
     cab: ["ouweren", "ouweɾen"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "ouweren (ou-we-ren), n. right, n. derecha, n." https://archive.org/details/garudia; IPA: phonemic orthography; r = ɾ
     zh_zz: ["右", "iou˧˩˨"],  // en.wiktionary Module:dialect synonyms/zh/右 (Zhengzhou 右); MCPDict 鄭州 "["Zhengzhou"] = { "右" } | MCPDict 鄭州: 又 右 幼 … iou5" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/右; IPA: MCPDict 去聲 5 = 312, as the row's 夜儿 iɛɻ˧˩˨
+    sg: ["kötï", "kɔti"],  // SIL Webonary Sango dictionary; Taber 1965 'right hand N: koti N' "kötï [kɔ.ti] droit, bras droit" https://cloud-api.webonary.org/v1/search/entry/sango?text=droite; IPA: Webonary's pronunciation kɔ.ti.
   },
 };

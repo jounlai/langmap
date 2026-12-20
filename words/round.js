@@ -510,6 +510,7 @@ WORDS.round = {
     wic: "plain",
     arq: "plain",
     mai: "gola",
+    ar_sy: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -979,5 +980,6 @@ WORDS.round = {
     wic: ["tariwiːk", "taɾiwiːk"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 90 "táriwi:k" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules r → ɾ; row drops pitch accents (wáːh → waːh)
     arq: ["مدور", "mdəwwər"],  // Rosetta Project, Arabic, Algerian Spoken Swadesh List (archive.org rosettaproject_arq_swadesh-1) "round: mdəwwərˁ" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; emphatic rˁ written plain r as in the row (راس /raːs, حمر /ħmər)
     mai: ["गोल", "ɡoːl"],  // Rosetta Project, Maithili Swadesh List "round: gol" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading
+    ar_sy: ["مدوّر", "mdawwar"],  // rlf-arabiye, Adjectival Forms: the adjective in Syrian Arabic (archive.org); Crow 1901 "mdawwar / mdawwara / mdawwariin (adjective paradigm); Crow: 'round, a. mdowwer'" https://archive.org/details/adjectival-forms-the-adjective-in-syrian-arabic-rlf-arabiye; IPA: Source transliteration mdawwar (Syrian), read letter for letter
   }
 };

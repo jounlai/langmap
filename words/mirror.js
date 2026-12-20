@@ -867,6 +867,7 @@ WORDS.mirror = {
     sux: "plain",
     zh_db: "jing",
     th_isan: "glass",
+    ar_lb: "look",
   },
   family2: {
     my: "glass",
@@ -1682,5 +1683,6 @@ WORDS.mirror = {
     sux: ["𒌓𒅗𒁇𒋗", "zabarʃu"],  // English Wiktionary Sumerian 𒌓𒅗𒁇 (zabar), ref ePSD2 o0042309 "zabar: bronze; … mirror … Related: 𒌓𒅗𒁇𒋗 zabar-šu 'hand-mirror'" https://en.wiktionary.org/wiki/%F0%92%8C%93%F0%92%85%97%F0%92%81%87; IPA: Reading zabar-šu as given; row writes š as ʃ (muʃen, uʃ)
     zh_db: ["镜子", "tɕiŋ˥˧ tsɨ"],  // en.wiktionary Module:dialect synonyms/zh/鏡子 (Harbin) + MCPDict 哈爾濱 "鏡子 'mirror' — Harbin: 鏡子; MCPDict 哈爾濱 鏡 tɕiŋ5" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/鏡子; IPA: Row's 去聲 ˥˧ (树 ʂu˥˧) and neutral 子 tsɨ (肚子 tu˥˧ tsɨ)
     th_isan: ["กระจก", "kaʔ˨˦tɕok̚˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน "กระจก [กระ - จก] แปลว่า กระจกเงา กระจกสำหรับส่องดูเงาหน้า เรียก กระจก แว่นแยงเงา ก็ว่า. ภาษาอังกฤษ : Mirror" https://esan108.com/dict/view/กระจก; IPA: Row rule: mid-class dead short syllable = ˨˦ (ตด tot̚˨˦); กระ read ka as Typhoon [กะ] k a ʔ ˨˦
+    ar_lb: ["مراية", "ˈmɾaːje"],  // M. Feghali, Le parler de Kfar ʿAbîda (Liban-Syrie), 1919 ""dans mrâyê « miroir », cf. cl. mirʾâ"" https://archive.org/details/leparlerdekfra00fegh; IPA: Feghali's transcription mrâyê; final -ê written -e as the row's feminine ending (ˈʔahwe) [verifier: Feghali confirms 'dans mrâyê « miroir », cf. cl. mirʾâ'. The row writes r as ɾ, so the IPA becomes ˈmɾaːje.]
   },
 };

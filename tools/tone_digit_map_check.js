@@ -43,6 +43,7 @@ const DEBT = new Map([
     // writes both as digit 3. Rebuilt 2026-10-02.
     ['wuu_jx|土', 'Jiaxing 3b ˧˨˧ (3a is ˦˦); Wugniu writes both 3'],
     ['wuu_jx|犬', 'Jiaxing 3b ˧˨˧ (3a is ˦˦); Wugniu writes both 3'],
+    ['wuu_jx|草', 'Jiaxing 3b ˧˨˧ (3a is ˦˦); Wugniu writes both 3 (aspirated 次清上, added 2026-12-20 review 98)'],
     ['wuu_jx|口', 'Jiaxing 3b ˧˨˧ (3a is ˦˦); Wugniu writes both 3'],
     // RESOLVED 2026-09-09: 行 is 陽平 in every Hokkien reading (kiâⁿ / hâng /
     // hîng), and Hokkien 陽平 sandhi is uniformly low; ˥˥ is the TEOCHEW 陽平

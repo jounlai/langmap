@@ -8,8 +8,8 @@
     "hash": "91eb9dc844ff162d"
   },
   "hanmap_data.js": {
-    "version": 238,
-    "hash": "c878d30894af4b6e"
+    "version": 240,
+    "hash": "b9b974be16b80f00"
   },
   "hanmap_trivia_rt/base.js": {
     "version": 80,
@@ -20,8 +20,8 @@
     "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 33,
-    "hash": "47825124103363f3"
+    "version": 34,
+    "hash": "21b6c57518e63560"
   },
   "ipa_synth/engine.js": {
     "version": 56,

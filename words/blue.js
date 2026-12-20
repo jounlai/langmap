@@ -1021,6 +1021,7 @@ WORDS.blue = {
     vmf: "distinct",
     aiw: "distinct",
     vls: "distinct",
+    wic: "grue",
   },
   routes: {
     "distinct": {"color": "#2563eb", "emoji": "🔵", "en": "blue has its own word", "ja": "青に専用の語", "ko": "파랑에 고유한 낱말", "zh": "蓝有专词", "yue": "藍有專詞", "vi": "lam có từ riêng", "th": "น้ำเงินมีคำเฉพาะ", "id": "biru punya katanya sendiri", "hi": "नीले का अपना शब्द", "de": "eigenes Wort für Blau", "fr": "le bleu a son mot", "it": "il blu ha una parola propria", "es": "el azul tiene palabra propia", "pt": "o azul tem palavra própria", "ru": "у синего своё слово", "uk": "синій має власне слово", "ar": "للأزرق كلمته الخاصة", "he": "לכחול מילה משלו", "sw": "buluu lina neno lake"},
@@ -2000,5 +2001,6 @@ WORDS.blue = {
     vmf: ["blau", "blaʊ"],  // Fränkisches Wörterbuch (WBF, BAdW) via Bayerns Dialekte Online.
     aiw: ["chʼila", "tʃʼila"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     vls: ["blaeuw", "blaw"],  // fr.wiktionary (Kaikki frwiktionary dump, Flamand occidental) blaeuw "blaeuw (adj) 'Bleu.'; IPA \ˈblaˑu\, \ˈblaw\" https://fr.wiktionary.org/wiki/blaeuw; IPA: fr.wiktionary IPA (second variant, no half-length); monosyllable without stress as the row's vier /viːr/
+    wic: ["kawʔac", "kawʔats"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 81 "kawʔac" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: same form as the row's green kawʔac /kawʔats (one grue term)
   },
 };

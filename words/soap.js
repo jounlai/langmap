@@ -706,6 +706,7 @@ WORDS.soap = {
     pwn: "plain",
     mrj: "sabun",
     bla: "plain",
+    zh_jiao: "feizao",
   },
   family2: {
     zh_jn: "other",
@@ -1421,5 +1422,6 @@ WORDS.soap = {
     pwn: ["zaqu", "zaqu"],  // 原住民族語言線上詞典, 北排灣語 "zaqu = 肥皂" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row (z→z, q→q)
     mrj: ["шавынь", "ʃavəɲ"],  // Russian Wiktionary (kaikki.org ru dump), Горномарийский "шавынь noun [ʃaβɤ̘ɲ]: мыло" IPA: source IPA [ʃaβɤ̘ɲ] normalised to row style as вӹд vɯð, ы→ə as мыны ˈmənə)
     bla: ["issísskioohsaʼtsis", "isːísːkioːxsaʔtsis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | issísskioohsa’tsis | bar soap"; IPA: Row rule: ss → sː, oo → oː, h → x, ʼ → ʔ
+    zh_jiao: ["肥皂 / 胰子", "fe˦˨ tsɔ˦˨ / i˦˨ tsɿ˥˥"],  // Wiktionary dialectal synonyms table of 肥皂 (Qingdao row); MCPDict 青島 "肥皂 (“soap”): Qingdao=肥皂, 胰子; MCPDict 青島: 肥 fe2, 皂 tsɔ2, 胰 i2, 子 tsɿ3" https://en.wiktionary.org/wiki/肥皂; IPA: MCPDict 青島 readings with tone values 2=42, 3=55
   },
 };

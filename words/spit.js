@@ -494,6 +494,7 @@ WORDS.spit = {
     zh_tang: "plain",
     gez: "plain",
     cop: "plain",
+    ain: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -948,5 +949,6 @@ WORDS.spit = {
     zh_tang: ["唾", "tʰwa"],  // English Wiktionary 唾 (Middle Chinese reconstruction table, Pulleyblank); definitions 'to spit' "唾 ... to spit; to spit at ... Middle Chinese: Edwin Pulleyblank /tʰwaH/; Zhengzhang /tʰuɑH/" https://en.wiktionary.org/wiki/唾; IPA: Row uses Pulleyblank EMC without tone letters (row 火 /hwa/, 果 /kwa/)
     gez: ["ወረቀ", "warakʼa"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. waraqa (archive.org djvu text) "waraqa (yawraq, yəraq) 'spit'; raqat 'spitting'; rəq 'spittle'; marəq 'spittle, sputum, saliva'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Row cites verbs in the perfect (በልዐ, ወቀረ /wakʼara/); ቀ = kʼ as row
     cop: ["ⲛⲉϫⲧⲁϥ", "netʃtaf"],  // Coptic Dictionary Online, entry C4733 (Sahidic) "ⲛⲉϫⲧⲁϥ (S), V, 'spit' (lit. 'throw spittle'; cf. C4734 ϩⲓⲑⲁϥ 'spit', Crum 453a)" https://coptic-dictionary.org/entry.cgi?tla=C4733; IPA: Row conventions ϫ -> tʃ (ϫⲓⲥⲉ /tʃiːsə/), ϥ -> f (ⲥⲛⲟϥ /snof/)
+    ain: ["トㇷ゚セ", "topse"],  // 萱野茂のアイヌ語辞典 (Saru), via アイヌ語アーカイブ "topse トㇷ゚セ 【top-se】 唾する，唾を吐く．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword
   }
 };

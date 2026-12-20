@@ -585,6 +585,8 @@ WORDS.seed = {
     paus: "binehiq",
     p_dra: "plain",
     ja_heian: "tanay",
+    ain: "plain",
+    wic: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1137,5 +1139,7 @@ WORDS.seed = {
     paus: ["*bineSiq", "bineSiq"],  // ACD, cognate set 25481 (PAN *bineSiq) "*bineSiq seed set aside for the next planting ... the *pajay when harvested became either *beRas (destined for cooking) or *bineSiq (destined for planting)" https://acd.clld.org/cognatesets/25481; IPA: reconstruction notation copied as row
     p_dra: ["*wittV", "wittV"],  // Krishnamurti 2003; DEDR 5401 (via Wiktionary Reconstruction:Proto-Dravidian/wittV) "*wittV seed ... Malayalam വിത്ത് (vittŭ), Tamil வித்து (vittu), Kannada ಬಿತ್ತು (bittu), Telugu విత్తు (vittu)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/wittV; IPA: reconstruction copied, V kept as the row does (*okVr /okVr)
     ja_heian: ["種", "tane"],  // 精選版 日本国語大辞典 (kotobank) たね【種】 "たね【種】〘名詞〙① 草木の発芽のもとになるもの。種子。[初出の実例]「…上に種(たね)蒔き…」(万葉集 一二・二九九九)… 「大和歌は人の心をたねとして」(古今和歌集 仮名序)" https://kotobank.jp/word/種-76661; IPA: kana たね read directly
+    ain: ["ピ", "pi"],  // 田村『アイヌ語沙流方言辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "pi ピ【名】[概](所は piye(he)) 小石､ (果物など)の種。☆参考 …畑にまく種は tane タネ。{E: a pebble; a small stone; a seed.}" https://ainugo.nam.go.jp/dic; IPA: romanization pi, letter-for-letter
+    wic: ["nikiːsʔa", "nikiːsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 20 "niki:sʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules (ː, ʔ kept; nothing to convert)
   }
 };

@@ -660,6 +660,7 @@ WORDS.kill = {
     xto: "plain",
     p_sit: "sat",
     kaw: "plain",
+    ain: "plain",
   },
   family2: {
     enm: "kill",
@@ -1299,5 +1300,6 @@ WORDS.kill = {
     xto: ["𑀓𑁄", "ko"],  // English Wiktionary Tocharian A (via kaikki.org), ko- "ko- verb # to kill, strike down, destroy # chop up; from Proto-Tocharian *kāu- (whence also Tocharian B kau-)" https://en.wiktionary.org/wiki/ko-; IPA: verb root as the row's 𑀬𑁄𑀓𑁆 jok
     p_sit: ["*sat", "sat"],  // English Wiktionary, Reconstruction:Proto-Sino-Tibetan/sat (via kaikki.org; 16 descendants listed) "*sat verb # to kill # to hit, to strike" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/sat; IPA: IPA: row copies the reconstruction letters (as *dzya → dzja minus y→j; here no y)
     kaw: ["ꦄꦩꦠꦶ", "amati"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1321:3 pati "pati, pāti 1321:3 death; mati 1321:3.1 to die, dead; amati (amāti), pinati, kapatyan 1321:3.3 (pvs) to kill" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=pati; IPA: actor-voice a- form like the row's amaṅan (ꦄꦩꦔꦤ꧀); Old Javanese romanization read as the row does
+    ain: ["ライケ", "rajke"],  // 萱野茂のアイヌ語辞典 (Saru); 田村 沙流方言辞典 rayke pa entry, via アイヌ語アーカイブ "rayke ライケ 【ray-ke】 殺す．（出典：萱野、方言：沙流）; 田村: rayke pa (単は rayke ライケ) …を殺す" https://ainugo.nam.go.jp/; IPA: Romanized headword; the row writes y as j (toj, kamuj, atuj)
   }
 };

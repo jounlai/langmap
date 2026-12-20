@@ -564,6 +564,8 @@ WORDS.grease = {
     xqa: "yag",
     ja_heian: "plain",
     ja_chu: "plain",
+    ain: "plain",
+    wic: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1102,5 +1104,7 @@ WORDS.grease = {
     xqa: ["yağ", "jaɣ"],  // Clauson 1972, s.v. ya:ğ "ya:ğ a generic term for 'grease, fat, oil' ... Xak. xı ya:ğ al-duhn 'fat'; sa:ğ ya:ğ al-samn 'butter' Kaş. III 159" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row style (tağ /taɣ); length unmarked
     ja_heian: ["脂", "abuɾa"],  // Wamyō Ruijushō (c. 934) gloss, as cited in 字通 (Heibonsha) s.v. 脂 "〔古辞書の訓〕〔和名抄〕脂 阿布良（あぶら） 〔名義抄〕脂 アブラサス・アブラ" https://kotobank.jp/word/脂-515254; IPA: Man'yōgana 阿布良 = abura; row writes r as ɾ (知る /siɾu)
     ja_chu: ["脂", "abuɾa"],  // Ruiju Myōgishō gloss, as cited in 字通 (Heibonsha) s.v. 脂 "〔名義抄〕脂 アブラサス・アブラ・マツヤニ" https://kotobank.jp/word/脂-515254; IPA: Kana アブラ; no ハ-row sound, so no period ambiguity; row r = ɾ
+    ain: ["キㇼプ", "kiɾpu"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "kirpu キㇼプ【名】[kir-pu 骨髄・(?)][動物]脂身(あぶらみ)(｢しろみ｣)。{E: fat.} / 萱野: kirpu キㇼプ 脂身，脂．" https://ainugo.nam.go.jp/dic; IPA: romanization kirpu, letter-for-letter (r → ɾ as in row ハㇻキ /haɾki)
+    wic: ["kiraːsʔa", "kiɾaːsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 28 "kira:sʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule r → ɾ
   }
 };

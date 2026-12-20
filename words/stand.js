@@ -605,6 +605,7 @@ WORDS.stand = {
     hit: "plain",
     txb: "plain",
     xto: "plain",
+    gan_ja: "zhan",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1167,5 +1168,6 @@ WORDS.stand = {
     hit: ["𒅈𒋫𒊑", "artari"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒅈𒋫𒊑 "𒅈𒋫𒊑 (ar-ta-ri /artari/) verb "to stand by, be standing, be present"; from PIE *h₃r̥tó" https://en.wiktionary.org/wiki/𒅈𒋫𒊑; IPA: source /artari/; 3sg present as the row's verbs (e-ku-zi, wa-a-ki)
     txb: ["𑀓𑀮𑁆𑀬𑁆", "kəʎ"],  // English Wiktionary Tocharian B käly- (Adams 2013 pp. 184-186) "käly- verb "to stand"; from Proto-Tocharian *käly- (whence also Tocharian A käly-) < PIE *kelH-" https://en.wiktionary.org/wiki/käly-; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama) [verifier: 'To stand' confirmed. IPA changed from kəlj to kəʎ: the row writes 𑀮𑁆𑀬 (ly) as ʎ (salt 𑀲𑀮𑁆𑀬𑀺𑀬𑁂 saʎije, right ɕwaːʎaj).]
     xto: ["𑀓𑀮𑁆𑀬𑁆", "kəʎ"],  // English Wiktionary Tocharian A käly- "käly- verb "to stand"; from Proto-Tocharian *käly- (whence also Tocharian B käly-)" https://en.wiktionary.org/wiki/käly-; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama) [verifier: 'To stand' confirmed. IPA changed from kəlj to kəʎ: the row writes ly as ʎ (seed ɕəktaːʎi, right ɕaːʎi).]
+    gan_ja: ["站", "tsan˩˩"],  // MCPDict 漢字音典, 吉安 table "站 tsan2 立 (a second line reads 站 tsan2 车~)" https://github.com/osfans/MCPDict; IPA: Tone 2 is written ˩˩, as in the row's 茶 tsʰa˩˩ (茶 tsʰa2) and 来 lɔi˩˩. The table glosses this 站 as 立 'stand', which tells it apart from the 车站 'station' sense.
   }
 };

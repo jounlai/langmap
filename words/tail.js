@@ -666,6 +666,7 @@ WORDS.tail = {
     ko_mid: "plain",
     txb: "plain",
     pura: "ponce",
+    zh_jiao: "wei",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1311,5 +1312,6 @@ WORDS.tail = {
     ko_mid: ["ᄭᅩ·리", "skoɾi"],  // English Wiktionary, Korean 꼬리 etymology; Middle Korean ᄭᅩ리 (kaikki.org Middle Korean) "꼬리: {{ko-etym-native|ws|ᄭᅩ리〮|skwòlí}} (Worin seokbo 1459); Middle Korean ᄭᅩ리 "tail" /sko.li/ [(s)k͈ò.ɾí]" https://en.wiktionary.org/wiki/꼬리; IPA: skwòlí: low-high, dot before the high syllable as the row's 모·도 (mwòtwó); ㅅ-cluster written s as ·ᄲᅧ spjə; intervocalic ㄹ = ɾ as 프르다 pʰɨɾɨta
     txb: ["𑀧𑀓𑁄", "pako"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), pako "pako noun # tail # chowrie; compare Armenian պոչ" https://en.wiktionary.org/wiki/pako; IPA: pa-ko; plain transliteration as the row (𑀓𑀸𑀢𑁆𑀲𑁄 kaːtso)
     pura: ["*ponče", "pontʃe"],  // English Wiktionary, Reconstruction:Proto-Uralic/ponče (via kaikki.org; 5 descendants) "*ponče noun "tail"" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/ponče; IPA: č = tʃ as the row's *künče kyntʃe
+    zh_jiao: ["尾巴", "ve˥˥ pa˨˩˧"],  // Wiktionary dialectal synonyms table of 尾巴 (Qingdao row); MCPDict 青島 "尾巴 (“tail”): Qingdao=尾巴; MCPDict 青島: 尾 ve3, 巴 pa1 (又 pa2)" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict 青島 readings; 巴 has variant tones 1/2, first listed (pa1 = 213) used
   }
 };

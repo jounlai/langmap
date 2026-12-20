@@ -654,6 +654,7 @@ WORDS.skin = {
     ja_heian: "fu",
     txb: "plain",
     xto: "plain",
+    wic: "plain",
   },
   family2: {
     tr: "teri",
@@ -1276,5 +1277,6 @@ WORDS.skin = {
     ja_heian: ["膚", "ɸadaɸe"],  // 精選版 日本国語大辞典 (kotobank) はだ‐え〔‥へ〕【肌・膚】, 初出 観智院本三宝絵 984 "はだ‐え ‥へ 【肌・膚】〘名詞〙① 人や獣類のからだの表面をおおう皮。はだ。〔新訳華厳経音義私記（794）〕[初出の実例]「身きよくしてはたえうるはしきは」(観智院本三宝絵（984）下)" https://kotobank.jp/word/肌-471978; IPA: historical kana はだへ; row renders は/へ with ɸ (花 /ɸana, 屁 /ɸe)
     txb: ["𑀏𑀯𑁂", "ewe"],  // Wiktionary Tocharian B ewe (Adams 2013 pp. 103-104) "Tocharian B ... Noun ewe (anatomy) skin, hide; leather ... Adams, A Dictionary of Tocharian B, pages 103-104" https://en.wiktionary.org/wiki/ewe; IPA: transliteration read letter by letter
     xto: ["𑀬𑀢𑁆𑀲𑁆", "jats"],  // Wiktionary Module:Swadesh/data/xto no. 62 'skin' = yats "m[62] = {{term = "yats"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: y = j, ts cluster with viramas as row (𑀓𑁆𑀮𑁄𑀢𑁆𑀲𑁆 /klots)
+    wic: ["kithaːrʔa", "kitʰaːɾʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 24 "kitha:rʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules: h after stop = aspiration (saːkhirʔa /saːkʰiɾʔa), r → ɾ
   }
 };

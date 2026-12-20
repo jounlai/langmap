@@ -585,6 +585,7 @@ WORDS.sing = {
     zh_tang: "plain",
     sog: "plain",
     hit: "plain",
+    wic: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1131,5 +1132,6 @@ WORDS.sing = {
     zh_tang: ["歌", "ka"],  // English Wiktionary 歌, Middle Chinese table (古俄切) "Fanqie 古俄切 Baxter ka ... Edwin Pulleyblank /ka/" https://en.wiktionary.org/wiki/%E6%AD%8C; IPA: Pulleyblank EMC as the row (火 hwa, 果 kwa), tone dropped
     sog: ["srʾw-", "sraːw"],  // IE-CoR, Sogdian, 'sing' "srāw | sraːu̯ | srʾw | cf. MS pʾš- (Indian loanword via Parthian bʾš-)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; written as a stem with hyphen like the row's verbs (xwr-, xnt-)
     hit: ["𒅖𒄩𒈠𒄿", "isxamai"],  // IE-CoR, Hittite, 'sing' (citing HW² I 121-128) "išḫamai- / išḫami- | native iš-ḫa-ma-i | Cf. HW² I 121-128 s.v. išḫamai- 'singen, besingen'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: 3sg. like the row's verbs (𒂊𒆪𒍣 ekutsi); ḫ = x as row (xarsar)
+    wic: ["kiraːh", "kiɾaːh"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 98 "kira:h" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule r → ɾ
   }
 };

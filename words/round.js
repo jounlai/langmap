@@ -506,6 +506,8 @@ WORDS.round = {
     el_kath: "plain",
     pi: "plain",
     pi_edu: "plain",
+    ain: "plain",
+    wic: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -971,5 +973,7 @@ WORDS.round = {
     el_kath: ["στρογγύλος", "stroŋˈɡilos"],  // LSJ via Wiktionary Ancient Greek 'στρογγύλος' "# spherical, round ... Descendants: el στρογγυλός" https://en.wiktionary.org/wiki/στρογγύλος; IPA: row modern-reading rule (γγ=ŋɡ, υ=i, accent kept)
     pi: ["वट्ट", "vaʈːa"],  // PTS Pali-English Dictionary (DSAL) "Vaṭṭa1 (adj.-nt.) ... 1. round, circular; (nt.) circle PvA 185" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vaṭṭa&searchhws=yes; IPA: row rule ṭṭ=ʈː (वुट्ठि /vuʈːʰi)
     pi_edu: ["vaṭṭa", "vaʈːa"],  // PTS Pali-English Dictionary (DSAL) "Vaṭṭa1 (adj.-nt.) ... 1. round, circular" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vaṭṭa&searchhws=yes; IPA: row rule ṭṭ=ʈː (vuṭṭhi /vuʈːʰi)
+    ain: ["シカリ", "ɕikari"],  // 萱野茂『萱野茂のアイヌ語辞典』 and 田村『アイヌ語沙流方言辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "萱野: sikari シカリ【si-kari】まるい（円，球），まるくなる．…タン チュㇷ゚ シカリ ラポㇰ＝この月がまるくなる頃 / 田村: sikari シカリ【自動】[si-kari 自分・を回る]丸い。" https://ainugo.nam.go.jp/dic; IPA: romanization sikari; row writes シ as ɕi (シㇰ /ɕik, シネ /ɕine)
+    wic: ["tariwiːk", "taɾiwiːk"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 90 "táriwi:k" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules r → ɾ; row drops pitch accents (wáːh → waːh)
   }
 };

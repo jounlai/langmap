@@ -590,6 +590,8 @@ WORDS.dig = {
     xto: "plain",
     txb: "plain",
     hit: "plain",
+    ain: "plain",
+    zh_jiao: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1148,5 +1150,7 @@ WORDS.dig = {
     xto: ["𑀭𑁆𑀧𑀸", "rpaː"],  // IE-CoR, Tocharian A, 'dig' "rpāṣ* | rpa-ʂ | Root /rpā-/; attested pres. 3pl. rpeñc." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: verb as root like the row (𑀬𑁄𑀓𑁆 jok, 𑀰𑀯𑁆 ɕəw); ā = aː
     txb: ["𑀭𑀧", "rapa"],  // IE-CoR, Tocharian B, 'dig' "rapanaṃ | rap-ˈən-a-n | Root /rapa-/; nasal pres. replacement for PToch. root pres. *rəpa-, cf. Toch. A" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: root as the row gives TB verbs (𑀰𑀼𑀯 ɕuwa, 𑀬𑁄𑀓𑁆 jok)
     hit: ["𒁁𒁕𒀀𒄿", "padːai"],  // IE-CoR, Hittite, 'dig' (citing CHD P 235-237) "padda- / padd- | native pád-da-a-i | Cf. CHD P 235-237 s.v. padda- 'to dig (the ground)'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: 3sg. pád-da-a-i (pád = BAD sign); geminate dd written dː as the row (atːas)
+    ain: ["オウリ", "ouri"],  // 田村『アイヌ語沙流方言辞典』 + 萱野『アイヌ語辞典』 via アイヌ語アーカイブ (Saru) "ouri オウリ 【他動】[単](複は ourpa オウㇽパ) …を掘る。toy ouri トイ オウリ/トヨウリ 土を掘る。; ouri オウリ【ouri】掘る．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/search/word; IPA: Romanization ouri. This is the singular-object stem; the plural is ourpa.
+    zh_jiao: ["刨", "pʰɔ˦˨"],  // MCPDict 漢字音典, 青島 table "刨 pʰɔ2 挖掘 (the separate reading 刨 pɔ2 is ~子 'plane')" https://github.com/osfans/MCPDict; IPA: Tone 2 is written ˦˨, as in the row's 来 lɛ˦˨ (來 lɛ2) and 头 tʰou˦˨. The table glosses this reading as 挖掘 'dig'. 挖 va1/va3 also exists, but the table marks it only 又 (variant reading).
   }
 };

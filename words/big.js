@@ -750,6 +750,7 @@ WORDS.big = {
     pban: "plain",
     txb: "plain",
     sog: "plain",
+    adx: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1477,5 +1478,6 @@ WORDS.big = {
     pban: ["*-nénè", "-nénè"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 2255 "MAIN 2255 *nénè HL A big — zones A B C D E G H J K L M R" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR adjective stem, tone marks kept
     txb: ["𑀑𑀭𑁄𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂", "orotstse"],  // IE-CoR, Tocharian B, 'big' "orotstse | oˈrotse | Perfect semantic match in Hittite and Hieroglyphic Luvian ura- 'great'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration rule; tstse spelled as in the row's 𑀫𑁄𑀢𑀭𑁆𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂 motartstse
     sog: ["mzyx", "mazeːx"],  // IE-CoR, Sogdian, 'big' "mazēx | mazeːχ | mɐzeːχ | mzyx" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; row writes x for χ (xwr- xwar)
+    adx: ["ཆེན་པོ", "tɕʰewo"],  // en.wiktionary ཆེན་པོ (Tibetan), pronunciation table with the Labrang (Amdo) reading "ཆེན་པོ — labrang=t͡ɕʰe.wo ... # big, large, great" https://en.wiktionary.org/wiki/ཆེན་པོ; IPA: Labrang IPA t͡ɕʰe.wo, with the tie bar and syllable dot dropped as the row does (ཐུགས་རྗེ་ཆེ tʰoktɕe tɕʰe). -po → -wo matches the row's ཡག་པོ joχwa.
   }
 };

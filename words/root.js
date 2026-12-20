@@ -697,6 +697,7 @@ WORDS.root = {
     zh_tang: "gen",
     zh_yuan: "gen",
     txb: "plain",
+    ain: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1364,5 +1365,6 @@ WORDS.root = {
     zh_tang: ["根", "kən"],  // English Wiktionary Middle Chinese section (Edwin Pulleyblank column), 根 "根 English "root, trunk"; Middle Chinese kon; Edwin Pulleyblank /kən/" https://en.wiktionary.org/wiki/根; IPA: Pulleyblank value as the row
     zh_yuan: ["根", "kən"],  // ytenx 韻典網, 中原音韻 (1324) 字 entry 根 "根 中原音韻根小韻 序號2516 聲母 見 韻母 真文開 韻部 真文 聲調 陰平" https://ytenx.org/trngyan/dzih/根; IPA: 見 = k; 真文開 final ən as the row's 本 pən (日本 ɽi pən); no tones
     txb: ["𑀯𑀺𑀢𑁆𑀲𑀓𑁄", "witsako"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), witsako "witsako noun "root"; compare Tocharian A tsmār" https://en.wiktionary.org/wiki/witsako; IPA: wi-tsa-ko; ts cluster with virama as the row's 𑀓𑀸𑀢𑁆𑀲𑁄 kaːtso
+    ain: ["シンリッ", "ɕinrit"],  // 田村すゞ子 アイヌ語沙流方言辞典, via アイヌ語アーカイブ "sinrici(hi) 1 シンリチ(ヒ) 【名】[所](概は sinrit シンリッ)[植物](…の)根(木や草の根)。{E: the roots of trees, grass etc.}（出典：田村、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized citation (概) form sinrit; s before i written ɕ as in the row (moɕiɾ, ɕik)
   }
 };

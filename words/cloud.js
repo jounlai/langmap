@@ -724,6 +724,7 @@ WORDS.cloud = {
     de_lut: "wulkna",
     paus: "plain",
     xqa: "bulit",
+    wic: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1430,5 +1431,6 @@ WORDS.cloud = {
     de_lut: ["Wolcke", "ˈvɔlkə"],  // Luther Bible 1545, 1. Könige 18:44, bibel-online.net "Sihe / Es gehet eine kleine Wolcke auff aus dem Meer / wie eins Mans hand" https://www.bibel-online.net/buch/luther_1545_letzte_hand/1_koenige/18/; IPA: Luther's ck spelling = k; final -e = ə as in Rücke /ˈrʏkə/
     paus: ["*luNuŋ", "luNuŋ"],  // ACD, cognate set 33350 "*luNuŋ cloud ... Pazeh ruluŋ cloud, Proto-Atayalic ruluŋ cloud" https://acd.clld.org/cognatesets/33350; IPA: reconstruction notation copied as row
     xqa: ["bulït", "bulɯt"],  // Wiktionary Module:Swadesh/data/xqa no. 160 'cloud' = بُلِتْ bulït "m[160] = {{term = "بُلِتْ", tr = "bulït"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ (as Old Turkic row 𐰉𐰆𐰞𐰃𐱃 /bulɯt)
+    wic: ["keʔeːrʔa", "keʔeːɾʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 73 "keʔe:rʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule r → ɾ
   }
 };

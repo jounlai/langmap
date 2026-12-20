@@ -550,6 +550,7 @@ WORDS.wash = {
     sux: "plain",
     akk: "plain",
     txb: "plain",
+    ain: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1068,5 +1069,6 @@ WORDS.wash = {
     sux: ["𒈛", "lux"],  // Wiktionary 𒈛 (Sumerian luḫ), referencing ePSD2; Swadesh/data/sux no. 132 'wash' lists 𒈛 "Etymology 2: Verb 𒈛 • (luḫ) to clean, wash, refine. References: “𒈛 [luḫ]”, in ePSD2" https://en.wiktionary.org/wiki/𒈛; IPA: ḫ→x as row (𒅖 /saxar)
     akk: ["𒈨𒋢𒌑𒌝", "mesuːm"],  // Wiktionary Module:Swadesh/data/akk no. 132 'wash' = mesûm, raḥāṣum "m[132] = {{term = "mesûm"}, {term = "raḥāṣum"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/akk; IPA: infinitive with mimation as row; cuneiform built CV by CV (me-su-ú-um, plene for contracted û); not a cited tablet spelling
     txb: ["𑀮𑀺𑀓𑁆", "lik"],  // Wiktionary Tocharian B lik-; Swadesh/data/txb no. 132 'wash' "Tocharian B, Verb lik- to wash oneself, bathe; (causative) to wash someone else, bathe another" https://en.wiktionary.org/wiki/lik-; IPA: verb root in Brahmi with virama as row (swim 𑀦𑀸𑀲𑁆𑀓𑁆 /naːsk)
+    ain: ["フライェ", "huraje"],  // 田村すゞ子 アイヌ語沙流方言辞典; 萱野茂のアイヌ語辞典 (Saru), via アイヌ語アーカイブ "huraye フライェ 【他動】[単](複は huraypa フライパ)…を洗う｡(足を､ 着物を､ 鍋などを｡){E: to wash…}（出典：田村、方言：沙流）; 萱野: huraye 洗う，洗濯する．" https://ainugo.nam.go.jp/; IPA: Romanized headword; y→j as in the row
   }
 };

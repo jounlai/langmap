@@ -592,6 +592,8 @@ WORDS.cold = {
     cop: "plain",
     zh_yuan: "leng",
     hit: "plain",
+    ain: "plain",
+    wic: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1144,5 +1146,7 @@ WORDS.cold = {
     cop: ["ⲱⲣϣ", "oːrʃ"],  // Coptic Dictionary Online C5557 ⲱⲣϣ (S): en 'be cold', de 'kalt, kühl sein' "ⲱⲣϣ V 'be cold'"; IPA: Row convention: verbal adjective like long ϣⲓⲏ /ʃieː/; epenthetic ə in final cluster as ⲡⲱϩⲥ /poːhəs/, ϩⲱⲧⲃ /hoːtəb/ [verifier: Word confirmed, but the IPA needs a fix. The row's exact parallel, red ⲧⲱⲣϣ /toːrʃ/ (and white ⲟⲩⲱⲃϣ /uoːbʃ/), writes the final r+ʃ cluster without an epentheti]
     zh_yuan: ["冷", "ləŋ"],  // ytenx 韻典網, 中原音韻 (1324) 字 entry 冷 "冷 中原音韻冷小韻 序號5021 聲母 來 韻母 庚青開 韻部 庚青 聲調 上聲" https://ytenx.org/trngyan/dzih/冷; IPA: 來 = l; 庚青開 final əŋ as the row's 等 təŋ; no tones
     hit: ["𒂊𒆪𒈾𒀸", "ekunas"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒂊𒆪𒈾𒀸 "𒂊𒆪𒈾𒀸 (e-ku-na-aš) adj "cold"; from 𒂊𒃷 (e-kán)" https://en.wiktionary.org/wiki/𒂊𒆪𒈾𒀸; IPA: transliteration e-ku-na-aš read ekunas; š = s as the row's 𒀭𒈾𒀸 anːas
+    ain: ["メアン", "mean"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "méan メアン【完動】[me-an 寒さ・ある] 寒い。(天候に関して用いる…気温が低いことを言う｡) {E: cold.} / 萱野: mean メアン 寒い．メアン フミー＝寒いなあ．" https://ainugo.nam.go.jp/dic; IPA: romanization mean, letter-for-letter
+    wic: ["hkwic", "hkʷits"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 87 "-hkwic" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: hyphen dropped as in the row's drink/sleep; kw → kʷ, c → ts
   }
 };

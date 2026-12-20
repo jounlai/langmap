@@ -635,6 +635,8 @@ WORDS.breast = {
     de_lut: "brusts",
     cu: "pirsi",
     arc: "tdy",
+    ain: "plain",
+    wic: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1244,5 +1246,7 @@ WORDS.breast = {
     de_lut: ["Brust", "brʊst"],  // Luther Bible 1545, Hohelied 4:5 and Lukas 11:27, bibel-online.net "Deine zwo Brüste sind wie zwey junge Rehe zwillinge; Selig ist der Leib … vnd die Brüste die du gesogen hast" https://www.bibel-online.net/buch/luther_1545_letzte_hand/hohelied/4/; IPA: Singular of attested Brüste; row-regular IPA as the modern de row
     cu: ["прьси", "prĭsi"],  // English Wiktionary Old Church Slavonic прьси (f. plurale tantum), quoting Vita Constantini "прьси: breast; (figurative) heart … ѡть пръсꙇи" https://en.wiktionary.org/wiki/%D0%BF%D1%80%D1%8C%D1%81%D0%B8; IPA: Row transliteration style: (кость /kostĭ/, чрьнъ /tʃrĭnŭ/)
     arc: ["תְּדָא", "tðaː"],  // CAL Comprehensive Aramaic Lexicon, lemma td N "td, tdˀ (taḏ, tḏā) n.m. breast … Common Aramaic; 'blessed were the breasts that gave suck'" https://cal.huc.edu/oneentry.php?lemma=td%20N&cits=all; IPA: CAL vocalisation tḏā; initial vocal shwa not written, as in the row's דְּמָא /dmaː/
+    ain: ["ト", "to"],  // 知里真志保『分類アイヌ語辞典 人間編』§494 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru listed); English Wiktionary Ainu to 'breast' /tó/ "§494．ちち（乳）；乳房 (11)立っている乳房 as-to〔áš-to〕[as(立っている)+to(乳房)]｟ホべツ、サル｠ / Wiktionary: to (ト) noun 'breast' /tó/" https://ainugo.nam.go.jp/dic; IPA: Wiktionary pronunciation /tó/ (row does not mark accent)
+    wic: ["eːcʔa", "eːtsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 45 "e:cʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rule c → ts (kicʔa /kitsʔa)
   }
 };

@@ -601,6 +601,7 @@ WORDS.rope = {
     ofs: "saila",
     gez: "habl",
     xqa: "plain",
+    ain: "plain",
   },
   family2: {
     tl: "calis",
@@ -1174,5 +1175,6 @@ WORDS.rope = {
     ofs: ["sēl", "seːl"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de) "sēl 1 und häufiger, sēle, afries., st. N. (a): nhd. Seil; ne. rope" https://www.koeblergerhard.de/afries/afries_s.html; IPA: Regular spelling, ē = /eː/ (row fērra /ˈfeːrːa)
     gez: ["ሐብል", "ħabl"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. ḥabala "ḥabl (pl. ʾaḥbāl) 'string, cord, rope, snare ...' (ḥabla rəst 'rope serving to measure land')" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration ḥabl; ḥ → ħ as in ሐዲስ /ħaddiːs
     xqa: ["uruq", "uruq"],  // Clauson 1972, s.v. 1 uruk: 'Xak. xı uruk al-šaṭan "rope" Kaş. I 66; six o.o. translated al-ḥabl "rope, cord"' "uruk 'rope' ... Xak. xı uruk al-šaṭan 'rope' Kaş. I 66; six o.o. translated al-ḥabl 'rope, cord'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular transliteration [verifier: The word is confirmed in Clauson. The row writes back-vowel k as q (qara, qız, balıq, osruq, qurut, qulqaq), so Clauson's uruk becomes uruq /uruq.]
+    ain: ["トゥㇱ", "tus"],  // 田村『アイヌ語沙流方言辞典』 via アイヌ語アーカイブ (Saru); 萱野 has tus-etupsi 縄端 "tus 1 トゥㇱ 【名】綱､ ロープ(｢ロップ｣)。tus tuy トゥㇱ トゥイ 綱が切れた｡; tus 'etupsi トゥㇱエトゥㇷ゚シ【tus-etupsi】縄端（萱野）" https://ainugo.nam.go.jp/search/word; IPA: Romanization tus; small ㇱ is a final s, as in the row's ニㇱ nis.
   }
 };

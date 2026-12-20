@@ -630,6 +630,9 @@ WORDS.back = {
     paus: "likud",
     ave: "plain",
     sog: "prsth",
+    ain: "plain",
+    zh_jiao: "bei",
+    gan_ja: "bei",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1230,5 +1233,8 @@ WORDS.back = {
     paus: ["*likud", "likud"],  // en.wiktionary Reconstruction:Proto-Austronesian/likud, ref. Blust ACD likud (30409) "*likud: back (the rear of body); IPA /likud/"; IPA: Source IPA /likud/; row writes reconstruction letters as IPA
     ave: ["𐬞𐬀𐬭𐬱𐬙𐬌", "parʃti"],  // IE-CoR (iecor.clld.org, lexibank/iecor), Avestan: Younger, meaning 'back' "paršti | phonemic parʃti | native 𐬞𐬀𐬭𐬱𐬙𐬌 | Acc. sg., cf. dual paršti. The stem paršta- 'support' has to be distinguished." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form
     sog: ["prc", "pərtʃ"],  // IE-CoR, Sogdian, 'back' "pǝrč | pə˞t͜ʃ | native prc | rhotacised vowel" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, rhotacised vowel written ər; c = tʃ as row (pnc pantʃ)
+    ain: ["セトゥㇽ", "setuɾ"],  // 田村すず子『アイヌ語沙流方言辞典』1996 via 国立アイヌ民族博物館 アイヌ語アーカイブ 辞書検索 (Saru dialect) "setur セトゥㇽ【名】[概](所は seturu(hu)) ①背中(胴の後ろ側全部､ 上から下まで)。{E: ① the back.}" https://ainugo.nam.go.jp/dic; IPA: Ainu romanization setur read letter-for-letter as the row does (r → ɾ, cf. キサㇻ /kisaɾ)
+    zh_jiao: ["脊背", "tsi˥˥ pe˦˨"],  // MCPDict 漢字音典 青島 table (tools/tables/output/青島.tsv), which glosses 背 with the word 脊背 "背 pe1 ~負 / 背 pe2 脊~ ; 脊 tsi3" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/青島.tsv; IPA: MCPDict 青島 tone 3 = ˥˥, tone 2 = ˦˨ (mapped from the row's own cells, e.g. 水 ʂue˥˥, 头 tʰou˦˨)
+    gan_ja: ["背脊", "pei˩˩ tɕi˧˧˦"],  // MCPDict 漢字音典 吉安 table (tools/tables/output/吉安.tsv), which glosses 背 with the word 背脊 "背 pei2 ~脊 / 背 pʰei5 ~书 ; 脊 tɕi1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/吉安.tsv; IPA: MCPDict 吉安 tone 2 = ˩˩, tone 1 = ˧˧˦ (mapped from 34 of the row's own cells, e.g. 来 lɔi˩˩, 心 ɕin˧˧˦)
   }
 };

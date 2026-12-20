@@ -807,6 +807,7 @@ WORDS.woman = {
     txb: "gwen",
     xto: "gwen",
     kaw: "plain",
+    wic: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1589,5 +1590,6 @@ WORDS.woman = {
     txb: ["𑀰𑀦", "ɕana"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), śana "śana noun # woman # wife; from Proto-Tocharian *ćänā < PIE *gʷéneh₂; compare Tocharian A śäṃ" https://en.wiktionary.org/wiki/śana; IPA: ś = ɕ as the row's 𑀰𑀼𑀯 ɕuwa
     xto: ["𑀰𑀁", "ɕəm"],  // English Wiktionary Tocharian A (via kaikki.org), śäṃ "śäṃ noun # woman # wife; from Proto-Tocharian *ćänā < PIE *gʷḗn; compare Tocharian B śana" https://en.wiktionary.org/wiki/śäṃ; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər); ṃ = anusvara, IPA m as the row's 𑀢𑁆𑀲𑁂𑀁 tsem
     kaw: ["ꦮꦢ꧀ꦮꦤ꧀", "wadwan"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2166:4 "wadwan, wadon 2166:4 woman, female; nṛpa wadon queen" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wadwan; IPA: Old Javanese romanization read letter for letter; Javanese script with pangkon/pasangan like the row's ꦄꦩꦔꦤ꧀
+    wic: ["kaːhiːkʔa", "kaːhiːkʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 13 "ka:hi:kʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: Wichita practical transcription read by the row's rules (ː length, ʔ); no c/r/y to convert
   }
 };

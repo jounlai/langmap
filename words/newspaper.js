@@ -432,6 +432,7 @@ WORDS.newspaper = {
     bi: "newssheet",
     ckv: "news",
     chy: "report",
+    ain: "news",
   },
   family2: {
     ar: "leaf",
@@ -827,6 +828,7 @@ WORDS.newspaper = {
         bi: "own",
         ckv: "loan",
         chy: "own",
+        ain: "loan",
       },
       family2: {
         gu: "loan",
@@ -1210,6 +1212,7 @@ WORDS.newspaper = {
         bi: "newspaper",
         ckv: "shinbun",
         chy: "plain",
+        ain: "shinbun",
       },
       family2: {
         ar: "plain",
@@ -1607,5 +1610,6 @@ WORDS.newspaper = {
     bi: ["niuspepa", "niuspepa"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "niuspepa / noun / newspaper" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular Bislama orthography; row writes IPA = spelling (wota /wota)
     ckv: ["sinbun", "sinbun"],  // 原住民族語言線上詞典 (噶瑪蘭語) "sinbun = 報紙 （借日）; simbun = 報紙" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic; dictionary marks it as a Japanese loan (shinbun)
     chy: ["hóoʼxevávȯxeʼėstooʼo", "hóːʔxevávoxeʔestoːʔo"],  // Cheyenne Dictionary (Chief Dull Knife College) "hóo'xevávȯxe'ėstoo'o ni. newspaper. Lit: announce-paper See: mȯxe'ėstoo'o." https://www.cheyennelanguage.org/dictionary/lexicon.php; IPA: Row convention, as row mȯxeʼėstooʼo moxeʔestoːʔo: vowel sequences ː, ʼ = ʔ, ȯ ė written o e
+    ain: ["シンプン", "ɕinpun"],  // 田村すゞ子『アイヌ語沙流方言辞典』 example under eymek, via アイヌ語アーカイブ (Saru) "eymek エイメㇰ 【他動】[e-imek …で・分配する] …を分配する､ …を配る。sinpun eymek kor omanan シンプン エイメㇰ コㇿ オマナン 新聞を配って歩く(回る)｡" https://ainugo.nam.go.jp/search/word; IPA: Tamura's romanization sinpun (a loan from Japanese 新聞). シ is written ɕ as in the row's シネ ɕine and シサㇺ ɕisam. Attested only in this example sentence.
   }
 };

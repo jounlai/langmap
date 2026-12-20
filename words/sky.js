@@ -721,6 +721,7 @@ WORDS.sky = {
     ave: "hacma",
     egy_dem: "plain",
     xqa: "kok",
+    ain: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1415,5 +1416,6 @@ WORDS.sky = {
     ave: ["𐬀𐬯𐬨𐬀𐬥", "asman"],  // en.wiktionary 'sky' translation table (Avestan 𐬀𐬯𐬨𐬀𐬥); cf. Bartholomae asman- "Avestan: {{tt|ae|𐬀𐬯𐬨𐬀𐬥}}, {{tt|ae|𐬥𐬀𐬠𐬀}}"; IPA: Row's transliteration-based IPA (𐬗𐬀𐬱𐬨𐬀𐬥 /tʃaʃman/)
     egy_dem: ["p.t", "pe"],  // Coptic Dictionary Online etymology field (TLA Demotic lemma d1838) "ⲡⲉ N 'heaven, sky'; demo_lemma 'p.t' d1838, english 'heaven(s)'" https://coptic-dictionary.org/entry/C2790; IPA: Coptic reflex ⲡⲉ, written /pe/ in the cop row
     xqa: ["kök", "køk"],  // Clauson 1972, s.v. kö:k "kö:k basically 'the sky', hence 'sky-blue' ... Xak. xı kö:k (with -k) al-samāʾ 'the sky'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row style (yel kögen /jel køɡen); length unmarked
+    ain: ["カント", "kanto"],  // 萱野茂のアイヌ語辞典 (Saru), via アイヌ語アーカイブ "kanto カント 【kanto】 天，天空，大空，宇宙．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword
   }
 };

@@ -711,6 +711,7 @@ WORDS.hair = {
     psem: "sar",
     paus: "bukes",
     pmng: "husun",
+    ain: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1406,5 +1407,6 @@ WORDS.hair = {
     psem: ["*śaʕr-", "śaʕr"],  // Wiktionary Reconstruction:Proto-Semitic/śaʕr- (Leslau, Comparative Dictionary of Ge'ez 525a, 550b) "# hair ... {{R:gez:Leslau-Comp.|page 525a, 550b}}" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/śaʕr-; IPA: row keeps ś in IPA (*śimaʔl- /śimaʔl)
     paus: ["*bukeS", "bukeS"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 25645 "PAN *bukeS 'head hair' - Kavalan bukes 'hair of the head', Saisiyat bokesh 'hair of the head', Thao fukish 'hair of the head'" https://acd.clld.org/cognatesets/25645; IPA: Row convention: reconstruction without asterisk (row *beRas /beRas/)
     pmng: ["*hüsün", "hysyn"],  // English Wiktionary Reconstruction:Proto-Mongolic/hüsün, citing Nugteren 2011 p. 371 "*hüsün: hair. Descendants: Middle Mongol hüsün (Rasulid Hexaglot), Khalkha үс, Kalmyk үсн, Buryat үһэн, Dagur xus. Ref: Nugteren 2011, page 371" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/hüsün; IPA: Row convention ü -> y (row *nidün /nidyn/, *sün /syn/)
+    ain: ["オトㇷ゚", "otop"],  // 萱野茂のアイヌ語辞典 (Saru dialect), via 国立アイヌ民族博物館 アイヌ語アーカイブ dictionary search "otop / otop i(hi) オトㇷ゚／オトピ（ヒ）【otop/otopi(hi)】 髪，毛髪．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword in the dictionary entry; the row writes Latin p/t/o as-is
   }
 };

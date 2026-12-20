@@ -590,6 +590,7 @@ WORDS.fog = {
     ave: "plain",
     sog: "h3meygh",
     hit: "plain",
+    zh_jiao: "wu",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1145,5 +1146,6 @@ WORDS.fog = {
     ave: ["𐬛𐬎𐬥𐬨𐬀𐬥", "dunman"],  // IE-CoR, Avestan: Younger, 'fog' "dunman | dunman | 𐬛𐬎𐬥𐬨𐬀𐬥 | fog, cloud" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     sog: ["myγ", "meːɣ"],  // IE-CoR, Sogdian, 'fog' "mēγ | meːɣ | myγ" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     hit: ["𒉿𒅈𒊭𒀸", "warsas"],  // IE-CoR, Hittite, 'fog' (citing Kloekhorst EDHIL 971-972) "u̯arša- | native u̯a-ar-ša-aš | Cf. EDHIL 971-972 s.v. u̯arša- 'fog, mist'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: signs wa-ar-ša-aš; š written s as the row (iskis), nom. sg.
+    zh_jiao: ["雾", "vu˦˨"],  // English Wiktionary 'Dialectal synonyms of 霧' (Jiaoliao Mandarin: Qingdao 霧, 霧露); reading from MCPDict 青島 table "Qingdao: 霧, 霧露 / 青島.tsv: 霧 vu2" https://en.wiktionary.org/wiki/霧; IPA: MCPDict 青島 tone 2 = ˦˨; v- initial as in the row's 五 vu˥˥
   }
 };

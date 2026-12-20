@@ -701,8 +701,10 @@ WORDS.neck = {
     psem: "plain",
     xqa: "boyin",
     pmng: "kujuxun",
+    zh_jiao: "plain",
   },
   family2: {
+    zh_jiao: "keng",
     fax: "collum",
   },
   routes: {
@@ -1381,5 +1383,6 @@ WORDS.neck = {
     psem: ["*kišād-", "kiʃaːd"],  // Wiktionary Reconstruction:Proto-Semitic/kišād- (citing Militarev & Kogan, Semitic Etymological Dictionary) "Reconstructed in Militarev & Kogan's Semitic Etymological Dictionary as *ki(n)šād- ... *kišād- m neck, top of the shoulder" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/kišād-; IPA: row rule š→ʃ, long vowel ː, stem hyphen dropped (*šamaʕ- /ʃamaʕ)
     xqa: ["boyïn", "bojɯn"],  // Wiktionary Module:Swadesh/data/xqa no. 87 'neck' = بُيِنْ boyïn "m[87] = {{term = "بُيِنْ", tr = "boyïn"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: y = j, ï = ɯ
     pmng: ["*küǰüxün", "kydʒyxyn"],  // Wiktionary Reconstruction:Proto-Mongolic/küǰüxün (descendants Middle Mongol küjün, Khalkha хүзүү, Kalmyk күзүн) "Noun *küǰüxün neck ... Middle Mongol: كوجون (küjün) (Muqaddimat); 苦出文 (kuchuwun) (Beilu Yiyu); Khalkha хүзүү" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/küǰüxün; IPA: row rules ü = y, ǰ = dʒ (*üǰe- /ydʒe), x kept
+    zh_jiao: ["脖子 / 脖颈子", "pə˦˨ tsɿ˥˥ / pə˦˨ tɕiəŋ˦˨ tsɿ˥˥"],  // Wiktionary dialectal synonyms table of 脖子 (Qingdao row); readings from MCPDict 漢字音典 青島 (《青岛话音档》/《青岛方言志》) "脖子 (“neck”): Qingdao=脖子, 脖頸子; MCPDict 青島: 脖 pə2, 頸 tɕiəŋ2, 子 tsɿ3 (tones 1=213, 2=42, 3=55)" https://en.wiktionary.org/wiki/脖子; IPA: MCPDict 青島 citation readings with the place's tone values, citation tones per syllable as the row does (石头 ʃɿ˦˨ tʰou˦˨)
   }
 };

@@ -717,6 +717,7 @@ WORDS.who = {
     zh_tang: "ta",
     txb: "kwis",
     xto: "kwis",
+    zh_jiao: "shui",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1400,5 +1401,6 @@ WORDS.who = {
     zh_tang: ["誰", "dʑwi"],  // Wiktionary 誰, Middle Chinese table (Qieyun 視隹切; Pulleyblank /d͡ʑwi/) "Fanqie 視隹切 | Baxter dzywij | ... Edwin Pulleyblank /d͡ʑwi/" https://en.wiktionary.org/wiki/誰; IPA: Pulleyblank EMC without tone, tie bar dropped as row (坐 dzwa, 種 cuawŋ, 沙 ʂaɨ)
     txb: ["𑀓𑀼𑀲𑁂", "kuse"],  // Wiktionary Tocharian B kᵤse (alt. kuse) "Pronoun kᵤse (interrogative) who. Kᵤse [pi] ksa wesäñ kekamor ... Who [has] come to us ...?" https://en.wiktionary.org/wiki/kᵤse; IPA: transliteration kuse read letter by letter; Brahmi u and e vowel signs
     xto: ["𑀓𑀼𑀲𑁆", "kus"],  // Wiktionary Module:Swadesh/data/xto no. 11 'who' = kus; Wiktionary kᵤse 'Compare Tocharian A kus' "m[11] = {{term = "kus"}}; kᵤse: From Proto-Tocharian *kuse ... Compare Tocharian A kus" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: transliteration read letter by letter, final consonant with virama
+    zh_jiao: ["谁", "ʂe˦˨"],  // English Wiktionary 'Dialectal synonyms of 誰' (Jiaoliao Mandarin: Qingdao 誰); reading from MCPDict 漢字音典 青島 table (tools/tables/output/青島.tsv) "Qingdao: 誰 / 青島.tsv: 誰 ʂe2" https://en.wiktionary.org/wiki/誰; IPA: MCPDict 青島 tone 2 = ˦˨ (checked against the row's existing cells: 58 matches, e.g. 牙 ia˦˨, 人 iə̃˦˨)
   }
 };

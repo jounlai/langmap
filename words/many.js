@@ -574,6 +574,7 @@ WORDS.many = {
     sux: "plain",
     akk: "plain",
     xqa: "kop",
+    zh_jiao: "duo",
   },
   family2: {
     sk: "managaz",
@@ -1121,5 +1122,6 @@ WORDS.many = {
     sux: ["𒊹", "ʃar"],  // Wiktionary 𒊹 (Sumerian šar₂); Swadesh/data/sux no. 18 'many' = 𒊹 "Numeral 𒊹 • (šar₂ /šar/) three thousand six hundred (3,600); totality, world; many" https://en.wiktionary.org/wiki/𒊹; IPA: reading šar, š→ʃ as row
     akk: ["𒈠𒁺𒌝", "maːdum"],  // Wiktionary Module:Swadesh/data/akk no. 18 'many' = mādum /ˈmaː.dum/; assyrianlanguages.org: 'mādu (adj.) many, numerous' "m[18] = {{term = "mādum<notes:masculine>", ipa = "/ˈmaː.dum/"}}; dictionary: "mādu [ḪI.A.(MEŠ)] (adj.; f. mattu) many, numerous"" https://en.wiktionary.org/wiki/Module:Swadesh/data/akk; IPA: IPA from the module (/ˈmaː.dum/, stress dropped as row); cuneiform built CV by CV (ma-du-um) like the row's a-ka-lu
     xqa: ["köp", "køp"],  // Wiktionary Module:Swadesh/data/xqa no. 18 'many' = كُبْ köp, اُكُوشْ üküš "m[18] = {{term = "كُبْ", tr = "köp"}, {term = "اُكُوشْ", tr = "üküš"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ö = ø; first listed form taken
+    zh_jiao: ["多", "tuə˨˩˧"],  // Wiktionary dialectal synonyms table of 多 'many; much' (Qingdao row); MCPDict 青島 "多 (“many; much”): Qingdao=多; MCPDict 青島: 多 tuə1 (1=213)" https://en.wiktionary.org/wiki/多; IPA: MCPDict 青島 reading, tone 1 = 213
   }
 };

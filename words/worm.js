@@ -567,6 +567,8 @@ WORDS.worm = {
     pura: "sokse",
     paus: "plain",
     ja_heian: "yin",
+    adx: "plain",
+    hsn_yz: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1104,5 +1106,7 @@ WORDS.worm = {
     pura: ["*sokse", "sokse"],  // en.Wiktionary Reconstruction:Proto-Uralic/sokse citing Aikio, Uralilaisen kantakielen vokaalistosta "# worm" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/sokse; IPA: row copies reconstruction letters
     paus: ["*kulay", "kulay"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 29958 "PAN *kulay1 'worm, insect' - Kanakanabu kulai 'insect, worm', Saaroa kuli?i 'insect, worm', Tsou roi 'insect, worm', Siraya kourey 'worm'" https://acd.clld.org/cognatesets/29958; IPA: Row convention: reconstruction without asterisk; homonym subscript dropped; y kept as in row *Cumay /Cumay/
     ja_heian: ["蚯蚓", "mimizu"],  // 精選版 日本国語大辞典 (kotobank) みみず【蚯蚓】: first citation 催馬楽 「骨なき美々須 (ミミズ)」; also 蚯蚓 as kanji spelling. https://kotobank.jp/word/蚯蚓 "① 小さな動物。…小動物の総称 ② …秋鳴く虫の総称 [初出の実例]「前栽の中に、むしの声なきければ」(阿波国文庫旧蔵本伊勢物語（10C前）)" https://kotobank.jp/word/虫; IPA: Kana むし, Heian citation (Ise monogatari); no ɸ/ɾ involved [verifier: Heian Japanese had a specific worm word, mimizu (美々須 in 催馬楽). The generic 虫 (insect) does not fit the definition. Kanji spelling 蚯蚓 as in ja_chu and ja_edo; no ]
+    adx: ["འབུ", "mbə"],  // fr.wiktionary 'mbə' (amdo, parlers arik et de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992) "mbə — Du tibétain ɦbu. # Insecte. # Ver. Forme des parlers arik et de Xiahe." https://fr.wiktionary.org/wiki/mbə; IPA: Transcription mbə. The prenasalised ɦ- prefix (written འ) matches the row's འབྲས ndʐe, and u→ə matches the row's ཆུ tɕʰə. The spelling is the etymon ɦbu. The source gives both 'insect' and 'worm' for this one word.
+    hsn_yz: ["虫䘆", "zoŋ˩˩˨ ɕiẽ˨˩"],  // MCPDict 漢字音典, 冷水灘 table (data from 《湖南永州话研究》), the point this row uses "䘆 ɕiẽ5 虫~(变调为21):蚯蚓; 蟲 zoŋ2 向脸~:向日葵" https://github.com/osfans/MCPDict; IPA: 虫 tone 2 is written ˩˩˨, as in the row's 向脸虫 zoŋ˩˩˨. For 䘆 the table gives the sandhi tone 21 in this word, written ˨˩. The table's own gloss gives the word: 虫䘆 = 蚯蚓.
   }
 };

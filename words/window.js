@@ -867,6 +867,7 @@ WORDS.window = {
     dru: "plain",
     bnn: "plain",
     ch: "wind",
+    zh_jiao: "chuang",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1687,5 +1688,6 @@ WORDS.window = {
     dru: ["lribange", "ɭibaŋə"],  // 原住民族語言線上詞典, 霧台魯凱語 "lribange = 窗戶" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, ng→ŋ, e→ə
     bnn: ["tungkul", "tuŋkul"],  // 原住民族語言線上詞典, 郡群布農語 "tungkul = 窗戶 (also siul, vanaas)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng→ŋ
     ch: ["bintåna", "binˈtɑna"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter B "bintåna n. window" https://natibunmarianas.org/b/; IPA: regular orthography, penultimate stress
+    zh_jiao: ["窗", "tʂʰuaŋ˨˩˧"],  // en.wiktionary dialectal synonyms of 窗戶 (Qingdao row) + MCPDict 青島 reading "Dialectal synonyms of 窗戶 'window': Qingdao: 窗; MCPDict 青島: 窗 tʂʰuaŋ1" https://en.wiktionary.org/wiki/窗戶; IPA: Tone 1 is written ˨˩˧, as in the row's 天 tʰiã˨˩˧ (天 tʰiã1).
   },
 };

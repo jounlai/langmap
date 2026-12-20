@@ -643,6 +643,7 @@ WORDS.say = {
     hit: "plain",
     txb: "plain",
     p_ryu: "ip",
+    wic: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1264,5 +1265,6 @@ WORDS.say = {
     hit: ["𒋼𒂊𒄑𒍣", "teːtsːi"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒋼𒂊𒄑𒍣 "𒋼𒂊𒄑𒍣 (te-e-ez-zi /tēzzi/) verb "to speak, state"; from Proto-Anatolian *dǣ́di < PIE *dʰéh₁t" https://en.wiktionary.org/wiki/𒋼𒂊𒄑𒍣; IPA: source /tēzzi/; ē = eː, zz = tsː as the row's 𒂊𒄑𒍝𒊍𒍣 eːtsːatsːi
     txb: ["𑀯𑁂", "we"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), we- "we- verb "to say, speak, tell"" https://en.wiktionary.org/wiki/we-; IPA: verb root as the row's drink 𑀬𑁄𑀓𑁆 jok
     p_ryu: ["*ii", "ii"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/ii (via kaikki.org) "*ii verb # to say # to scold; from Proto-Japonic *ipu ("to say")" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ii; IPA: IPA: row copies the reconstruction letters (as *sini → sini)
+    wic: ["wakʔa", "wakʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 64 "wakʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules (nothing to convert)
   }
 };

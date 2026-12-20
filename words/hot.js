@@ -528,6 +528,7 @@ WORDS.hot = {
     mga: "tepents",
     ko_em: "plain",
     gez: "plain",
+    wic: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1023,5 +1024,6 @@ WORDS.hot = {
     mga: ["té", "tʲeː"],  // eDIL (Electronic Dictionary of the Irish Language), entry 40249 '1 té, te' "adj ... Final vowel originally long: tē ... warm, hot. (a) cen tech t., SR 1555 ... is roúar is roth. (of Hell), LU 2453" https://dil.ie/40249; IPA: Row convention: slender t before e is tʲ (row bec /bʲeɡ/, tene /ˈtʲenʲe/); acute = long vowel (mór /moːr/); eDIL states final vowel long
     ko_em: ["덥다", "təp̚t͈a"],  // 우리말어휘역사사전 (NIKL), 덥다 (etymNo 2949) "‘덥다’는 15세기부터 나타나 현재까지 이어진다 ... 17세기 덥-, 더우-, 더오- 머리ᄂᆞᆫ 덥고 발ᄋᆞᆫ ᄎᆞᄂᆞ니라 ≪1608 언해두창집요 상:50ㄴ≫ (頭溫足冷); 15c 더ᄫᅳᆫ 鐵輪 'hot iron wheel'" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2949; IPA: Regular hangul values as row 검다 /kəmta/ [verifier: Word confirmed: 덥다 'hot', attested from the 15th century to today, including 1517/1563 examples. IPA follows the row's tensing after obstruents: 눕다 /nup̚t͈a/, 므]
     gez: ["ውዑይ", "wəʕuj"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. wəʿya (archive.org djvu text) "wəʿya ... 'burn (intr), burn up, be burnt ...'; wəʿuy (fem. wəʿit) 'hot, burning, burnt, fervent'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of fidel; adjective final -iy/-uy as row ዐቢይ /ʕabij/; ዐ/ዑ = ʕ
+    wic: ["wariːckhaːrʔa", "waɾiːtskʰaːɾʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 86 "wari:ckha:rʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules c → ts, kh → kʰ, r → ɾ (cf. night ckhaːrʔa /tskʰaːɾʔa)
   }
 };

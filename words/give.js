@@ -641,6 +641,8 @@ WORDS.give = {
     xto: "plain",
     otk: "ber",
     xqa: "ber",
+    ain: "plain",
+    adx: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1255,5 +1257,7 @@ WORDS.give = {
     xto: ["𑀏", "e"],  // Wiktionary Tocharian A e- (compare TB ai-) "Tocharian A ... Compare Tocharian B ai-. Verb e- to give" https://en.wiktionary.org/wiki/e-; IPA: independent vowel E
     otk: ["𐰋𐰼-", "ber"],  // Wiktionary Module:Swadesh/data/otk no. 128 'give' = 𐰋𐰼; Clauson EDPT s.v. ber- "m[128] = {{term = "𐰋𐰼"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/otk; IPA: runes b² + r² = ber, stem with hyphen as row (𐰚𐰠- /kel)
     xqa: ["bēr-", "beːr"],  // Wiktionary Module:Swadesh/data/xqa no. 128 'give' = بِيرْماكْ bḗrmēk "m[128] = {{term = "بِيرْماكْ", tr = "bḗrmēk"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem with hyphen; long ē = eː (Proto-Turkic row *bēr- /beːr)
+    ain: ["コレ", "kore"],  // 田村『アイヌ語沙流方言辞典』 + 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "kore コレ 【複他動】①…に…を与える。en=kore! エンコレ! …を私に与えよ/くれ/ください。; kore コレ【kore】与える，やる，くれる．ワッカ エン・コレ＝水をちょうだい．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/search/word; IPA: Romanization kore as in the dictionaries. The bare verb stem matches the row's eat イペ ipe and drink ク ku.
+    adx: ["སྟེར", "hter"],  // fr.wiktionary 'hter' (amdo, parler de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992) "hter — Du tibétain ster. # Donner. Forme du parler de Xiahe. (Arik: rter)" https://fr.wiktionary.org/wiki/hter; IPA: Xiahe transcription hter. The h- preaspiration of an s-prefix matches the row's སྟོང htoŋ 'thousand'. The spelling is the etymon ster that the entry gives.
   }
 };

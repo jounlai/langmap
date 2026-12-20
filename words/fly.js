@@ -634,6 +634,7 @@ WORDS.fly = {
     pban: "plain",
     xto: "plain",
     sga: "plain",
+    adx: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1236,5 +1237,6 @@ WORDS.fly = {
     pban: ["*-gʊ̀dʊka", "-ɡʊ̀dʊka"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 1496 "MAIN 1496 *gʊ̀dʊk L V fly; run fast — zones A D E G J L M N P" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR radical gʊ̀dʊk with the verb final -a the row's verbs carry (*-dʊ́ma, *-cɪ̀mba); g → ɡ in IPA as row (-jíɡua)
     xto: ["𑀧𑁆𑀮𑀼", "plu"],  // IE-CoR, Tocharian A, 'fly (verb)' "pluṣ* | plu-ʂ | Root /plu-/, attested only in ptcp. plumāṃ and pret. pl. plawar." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: root as row verbs
     sga: ["fo·luathar", "ɸoˈluaθəɾ"],  // IE-CoR, Old Irish, 'fly (verb)' "fo·luathar | ɸoˈluaθər | ɸˠɔˈlˠuaθˠʊrˠ" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; stress after the preverb as row (doˈhiɡʲ), ɸ as row fér ɸʲeːɾ, r = ɾ
+    adx: ["འཕུར", "mpʰər"],  // fr.wiktionary 'phər' (amdo, parler de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992); pron template gives mphər "phər — Du tibétain ɦphur. # Voler, dans les airs. Forme du parler de Xiahe. (Arik: mpər)" https://fr.wiktionary.org/wiki/phər; IPA: Xiahe 'phər' with the aspiration written pʰ, as in the row's ཕ་ pʰɑ. The spelling is the etymon ɦphur. This is the verb stem, the form the row uses for its other verbs (ཟ་ sa). [verifier: The word is confirmed: phər is from Tibetan ɦphur, 'Voler, dans les airs', Xiahe form. But the entry's own pronunciation template is {{pron|mphər|adx}}, with th]
   }
 };

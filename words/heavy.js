@@ -635,6 +635,7 @@ WORDS.heavy = {
     xto: "plain",
     otk: "agir",
     ain: "plain",
+    mai: "bhara",
   },
   family2: {
     zh_xa: "zhong",
@@ -1245,5 +1246,6 @@ WORDS.heavy = {
     xto: ["𑀓𑁆𑀭𑀸𑀫𑀭𑁆𑀢𑁆𑀲𑁆", "kraːmərts"],  // English Wiktionary Tocharian A (via kaikki.org), krāmärts "krāmärts adj "heavy, weighty, difficult"; from an unattested *krāmär + the adjective-forming suffix -ts" https://en.wiktionary.org/wiki/krāmärts; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama); ā = aː
     otk: ["𐰍𐰺", "aɣɯr"],  // English Wiktionary, Old Turkic 𐰍𐰺 (via kaikki.org Old Turkic extract) "𐰍𐰺 (g¹r¹ /aɣïr/) adj # heavy # important, worthy, expensive; inherited from Proto-Turkic *agïr ("heavy")" https://en.wiktionary.org/wiki/𐰍𐰺; IPA: source /aɣïr/; ï = ɯ as the row's 𐰴𐰃𐰕𐰃𐰞 qɯzɯl
     ain: ["パセ", "pase"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "páse パセ【自動】①重い。e=pase humi! エパセ フミ! (子どもをだき上げて)(あなた)重いねえ。{E: ①to be heavy} / 萱野: pase パセ 重い，重大な" https://ainugo.nam.go.jp/dic; IPA: romanization pase, letter-for-letter
+    mai: ["भारी", "bʱaːriː"],  // Rosetta Project, Maithili Swadesh List "heavy: bhaari" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading
   }
 };

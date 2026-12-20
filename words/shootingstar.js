@@ -401,6 +401,7 @@ WORDS.shootingstar = {
     cab: "plain",
     kl: "other",
     ie: "moving",
+    ar_tn: "falling",
   },
   routes: {
     falling: {"color":"#2563eb","emoji":"⬇️","en":"a falling star","ja":"落ちる星","ko":"떨어지는 별","zh":"落下的星","yue":"跌落嘅星","vi":"sao rơi","th":"ดาวที่ตก","id":"bintang jatuh","hi":"गिरता तारा","de":"fallender Stern","fr":"étoile qui tombe","it":"stella che cade","es":"estrella que cae","pt":"estrela que cai","ru":"падающая звезда","uk":"зірка, що падає","ar":"نجم يسقط","he":"כוכב שנופל","sw":"nyota inayoanguka"},
@@ -747,5 +748,6 @@ WORDS.shootingstar = {
     cab: ["gali", "ɡali"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "shooting star, n. gali (ga-li), n. estrella fugaz, n." https://archive.org/details/garudia; IPA: phonemic orthography; g = ɡ
     kl: ["ullorissap anaa", "uɬːoʁisːap anaː"],  // Oqaasileriffik dictionaries (ordbog.gl): Den Grønlandske Ordbog 1926; Schultz-Lorentzen, Dictionary of the West Greenland Eskimo Language 1927 "stjerneskud sb … ullorissap anaa; meteor … ullorissap anaa" https://ordbog.gl/; IPA: Row's star ulloriaq /uɬːoʁiaq extended by regular rules (ss→sː, aa→aː) [verifier: Word confirmed: 1926 'ullorissap anaa – stjerneskud', 1927 'star shoot'. Source changed to these entries, which I reopened (later dictionaries gloss it as meteo]
     ie: ["stelle volant", "ˈstele voˈlant"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SHOOTING STAR#n.#stelle volant, meteor#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: row rules (double l simplified; -ant final stress as mus-volant /musvoˈlant/)
+    ar_tn: ["نجمة طايحة", "niʒma tˤaːjħa"],  // Derja Ninja, search 'shooting star' (نِجْمَةْ طَايْحَةْ nijma tay7a) "shooting star — نِجْمَةْ طَايْحَةْ nijma tay7a. A shooting star passed by. — فَمَّا نِجْمَةْ طَايْحَةْ تْعَدَّاتْ" https://derja.ninja/search?search=shooting%20star&script=english; IPA: Vocalised Arabic; j = ʒ as in the row's جمل ʒmal, 7 = ħ [verifier: The word is confirmed on Derja Ninja. The ط is emphatic, and the row writes it as tˤ (قطّوس qatˤtˤuːs, شكلاطة ʃuklaːtˤa), so taːjħa is corrected to tˤaːjħa.]
   },
 };

@@ -667,6 +667,8 @@ WORDS.tail = {
     txb: "plain",
     pura: "ponce",
     zh_jiao: "wei",
+    ff: "plain",
+    pcm: "tagla",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1313,5 +1315,7 @@ WORDS.tail = {
     txb: ["𑀧𑀓𑁄", "pako"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), pako "pako noun # tail # chowrie; compare Armenian պոչ" https://en.wiktionary.org/wiki/pako; IPA: pa-ko; plain transliteration as the row (𑀓𑀸𑀢𑁆𑀲𑁄 kaːtso)
     pura: ["*ponče", "pontʃe"],  // English Wiktionary, Reconstruction:Proto-Uralic/ponče (via kaikki.org; 5 descendants) "*ponče noun "tail"" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/ponče; IPA: č = tʃ as the row's *künče kyntʃe
     zh_jiao: ["尾巴", "ve˥˥ pa˨˩˧"],  // Wiktionary dialectal synonyms table of 尾巴 (Qingdao row); MCPDict 青島 "尾巴 (“tail”): Qingdao=尾巴; MCPDict 青島: 尾 ve3, 巴 pa1 (又 pa2)" https://en.wiktionary.org/wiki/尾巴; IPA: MCPDict 青島 readings; 巴 has variant tones 1/2, first listed (pa1 = 213) used
+    ff: ["laacol", "laːtʃol"],  // Peace Corps Niger, Dictionnaire de Fulfulde (1991) "tail laacol -s (laaci -p) | queue laacol -s (laaci -p)" https://archive.org/details/micro_IA41153418_0827; IPA: Row rule c = tʃ (citta tʃitːa), doubled vowel long
+    pcm: ["tail", "tel"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "tell am, "Make yu hold am for en tail." So e hold am for en tail and di snake kon turn stik" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English /eɪ/ = Naija e (rainbow renbo, bread bred)
   }
 };

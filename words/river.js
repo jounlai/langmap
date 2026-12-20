@@ -623,6 +623,10 @@ WORDS.river = {
     ko_mid: "plain",
     goh: "ahwo",
     ko_em: "jiang",
+    ko_kp: "jiang",
+    mag: "nadi",
+    mai: "plain",
+    th_isan: "maenam",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1215,5 +1219,9 @@ WORDS.river = {
     ko_mid: ["ᄀᆞ·ᄅᆞᆷ", "kʌɾʌm"],  // Wiktionary Middle Korean ᄀᆞᄅᆞᆷ (via kaikki.org) "ᄀᆞᄅᆞᆷ〮 (kòlóm) noun 'large freshwater body; river; lake' (locative ᄀᆞᄅᆞ〮매〮)" https://en.wiktionary.org/wiki/ᄀᆞᄅᆞᆷ; IPA: Low-High tone → dot before 2nd syllable as in row 어·름 əɾɨm; ᆞ = ʌ as in row ᄎᆞ다 tsʰʌta
     goh: ["aha", "ˈaha"],  // Köbler, Althochdeutsches Wörterbuch (koeblergerhard.de/ahd/ahd_a.html), s.v. aha (3) "aha (3) 65, ahd., st. F. (ō): nhd. Ache, Fluss, Wasser, Flut, Wasserflut, Wasserlauf, Strom, Bach ...; ne. river, water (N.), flood (N.), stream" https://www.koeblergerhard.de/ahd/ahd_a.html; IPA: Row convention: intervocalic h kept as /h/ (row sehan /ˈsɛhan/, zahar /ˈtsahar/), initial stress
     ko_em: ["강", "kaŋ"],  // 우리말어휘역사사전 (NIKL), 강 (etymNo 17820) "강 은 15세기에 한자로 표기된 江 이 나타나고 16세기부터 한자로 표기된 가ᇰ 이 나타난다. 16세기부터 종성의 ‘ㆁ’이 ‘ㅇ’으로 표기되면서 강 이 나타나 현재까지 이어진다 (강: 16·17·18·19세기 용례 있음)" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=17820; IPA: Regular hangul values (row 동녁 /toŋnjək/)
+    ko_kp: ["강", "kaŋ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | river (n.) | kang bor ; SouthernPyongan | river (n.) | kang bor (lake likewise 'hoswu bor')" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading as the ko cell 강 kaŋ; the trailing 'bor' is a dataset annotation appearing on both river and lake
+    mag: ["नदी", "nədiː"],  // IE-CoR, Magahi RIVER "Magahi | river | nadī | नदी | phon nəd̪i" https://iecor.clld.org/; IPA: Regular Devanagari reading, ी = iː as row बेटी beʈiː
+    mai: ["धार", "dʱaːr"],  // IE-CoR, Maithili RIVER "Maithili | river | dhār | धार | phon d̪ʱɑɾ" https://iecor.clld.org/; IPA: IE-CoR phon; row style plain d/r, aː
+    th_isan: ["แม่น้ำ", "mɛː˦ nam˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน + Typhoon 'แม่ m ɛː ˦' "แม่น้ำ แปลว่า ลำน้ำใหญ่ที่รวมของลำธารทั้งปวง เรียก แม่น้ำ เช่น แม่น้ำมูล แม่น้ำชี แม่น้ำโขง" https://esan108.com/dict/view/แม่น้ำ; IPA: Typhoon แม่ mɛː˦; น้ำ written as the row's own water cell nam˧˩
   }
 };

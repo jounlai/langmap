@@ -705,6 +705,10 @@ WORDS.belly = {
     ave: "uderos",
     xto: "plain",
     gan_ja: "du",
+    arq: "plain",
+    ar_gulf: "plain",
+    mai: "petta",
+    ff: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1398,5 +1402,9 @@ WORDS.belly = {
     ave: ["𐬎𐬛𐬀𐬭𐬀", "udara"],  // IE-CoR, Avestan: Younger, 'belly' "udara- | udara | 𐬎𐬛𐬀𐬭𐬀 | Only in compound udarō.θrąsa-; but this may be accidental" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; stem as the row writes nouns (pad, zam)
     xto: ["𑀓𑀸𑀢𑁆𑀲𑁆", "kaːts"],  // IE-CoR, Tocharian A, 'belly' "kāts | kats" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration rule ā = aː (𑀫𑀸𑀓𑁆 maːk); ts = 𑀢𑁆𑀲 as row 𑀢𑁆𑀲𑀭𑁆 tsar
     gan_ja: ["肚", "tu˥˧"],  // MCPDict 漢字音典, 吉安 table "肚 tu3 腹 (a second line reads 肚 tu3 鱼~)" https://github.com/osfans/MCPDict; IPA: Tone 3 is written ˥˧, as in the row's 水 suei˥˧ (水 suei3). The table glosses the bare 肚 as 腹 'belly, abdomen'.
+    arq: ["كرش", "kərʃ"],  // Rosetta Project, Algerian Spoken Swadesh List "belly: kərʃ" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription as given
+    ar_gulf: ["كرش", "karʃ"],  // Rosetta Project, Gulf Spoken Swadesh List "belly: karʃ" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: source transcription
+    mai: ["पेट", "peːʈ"],  // Rosetta Project, Maithili Swadesh List (archive.org rosettaproject_mai_swadesh-1) "belly: pet" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading (ए = eː, ट = ʈ) as in row
+    ff: ["reedu", "ɾeːdu"],  // Rosetta Project, Pulaar Swadesh List; Wiktionary Fula reedu 'stomach' "belly: reedu" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: regular orthography (ee = eː, r = ɾ)
   }
 };

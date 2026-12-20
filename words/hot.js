@@ -529,6 +529,12 @@ WORDS.hot = {
     ko_em: "plain",
     gez: "plain",
     wic: "plain",
+    ar_tn: "plain",
+    ar_gulf: "plain",
+    ko_kp: "plain",
+    mag: "garmah",
+    mai: "garmah",
+    th_isan: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1025,5 +1031,11 @@ WORDS.hot = {
     ko_em: ["덥다", "təp̚t͈a"],  // 우리말어휘역사사전 (NIKL), 덥다 (etymNo 2949) "‘덥다’는 15세기부터 나타나 현재까지 이어진다 ... 17세기 덥-, 더우-, 더오- 머리ᄂᆞᆫ 덥고 발ᄋᆞᆫ ᄎᆞᄂᆞ니라 ≪1608 언해두창집요 상:50ㄴ≫ (頭溫足冷); 15c 더ᄫᅳᆫ 鐵輪 'hot iron wheel'" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=2949; IPA: Regular hangul values as row 검다 /kəmta/ [verifier: Word confirmed: 덥다 'hot', attested from the 15th century to today, including 1517/1563 examples. IPA follows the row's tensing after obstruents: 눕다 /nup̚t͈a/, 므]
     gez: ["ውዑይ", "wəʕuj"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. wəʿya (archive.org djvu text) "wəʿya ... 'burn (intr), burn up, be burnt ...'; wəʿuy (fem. wəʿit) 'hot, burning, burnt, fervent'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of fidel; adjective final -iy/-uy as row ዐቢይ /ʕabij/; ዐ/ዑ = ʕ
     wic: ["wariːckhaːrʔa", "waɾiːtskʰaːɾʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 86 "wari:ckha:rʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules c → ts, kh → kʰ, r → ɾ (cf. night ckhaːrʔa /tskʰaːɾʔa)
+    ar_tn: ["سخون", "sxuːn"],  // Derja Ninja, search 'hot'; Peace Corps English–Tunisian Arabic Dictionary 1977 'HOT (1) 1 adj.m. (sxu:n) f. (sxu:na)' "hot — سْخُونْ s5ouwn. The weather is really hot today. — الطقس سخون برشا اليوم" https://derja.ninja/search?search=hot&script=english; IPA: Peace Corps transcription sxu:n
+    ar_gulf: ["حار", "ħaːrr"],  // Qafisheh, Basic Gulf Arabic Based on Colloquial Abu Dhabi Arabic (1970), ERIC ED070357, vocabulary list "baarid cool / haarr hot; 'it-taqs haarr walaakin naaʃif' (the weather is hot but dry)" https://archive.org/details/micro_IA41153126_0326; IPA: Source transcription ḥaarr (OCR drops the dot on ḥ; the source writes ħ as dotted h)
+    ko_kp: ["뜨겁다", "t͈ɯɡʌp̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan | hot | ttukewun ; SouthernPyongan | hot | ttukewun" https://github.com/lexibank/robbeetsaltaic; IPA: Source gives attributive 뜨거운; row cites -다 dictionary form (as 크다, 깨물다); IPA as the ko cell 뜨겁다
+    mag: ["गरम", "ɡərəm"],  // IE-CoR, Magahi HOT "Magahi | hot | garam | गरम | phon ɡərəm" https://iecor.clld.org/; IPA: IE-CoR phonetic form
+    mai: ["गरम", "ɡərm"],  // IE-CoR, Maithili HOT "Maithili | hot | garam | गरम | phon ɡərm (‘hot’)" https://iecor.clld.org/; IPA: IE-CoR phonetic form as stated
+    th_isan: ["ฮ้อน", "hɔːn˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ดร.ปรีชา พิณทอง); th.wiktionary ฮ้อน (ภาษาอีสาน: คำคุณศัพท์ = ร้อน) "ฮ้อน [ฮ้อน] แปลว่า ร้อน ... ฮ้อน ภาษาอังกฤษ : hot, heated, passionate" https://esan108.com/dict/view/ฮ้อน; IPA: Row rule: low consonant + mai tho = ˧˩ (row น้ำ nam˧˩, ซ้าง saːŋ˧˩; Typhoon gives ฮ้อง hɔːŋ˧˩). Note: the Typhoon lexicon line [ฮ้อน]<ร้อน> shows ˧˥˨, which conflicts with this rule — verifier please check
   }
 };

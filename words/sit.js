@@ -654,6 +654,7 @@ WORDS.sit = {
     txb: "plain",
     xto: "plain",
     xqa: "olur",
+    ar_gulf: "qaad",
   },
   family2: {
     acw: "qaad",
@@ -1279,5 +1280,6 @@ WORDS.sit = {
     txb: ["𑀱𑀫𑁆", "ʂəm"],  // Wiktionary Tocharian B ṣäm-; Swadesh/data/txb no. 124 'sit' (ṣäm-, āsk-) "Tocharian B, Verb ṣäm- to sit; to remain, be present; (causative) to set" https://en.wiktionary.org/wiki/ṣäm-; IPA: row rule ä = inherent vowel/ə (tarkär 𑀢𑀭𑁆𑀓𑀭𑁆 /tarkər), ṣ=ʂ (𑀱𑀭𑁆 /ʂar)
     xto: ["𑀱𑀫𑁆", "ʂəm"],  // Wiktionary Module:Swadesh/data/xto no. 124 'sit' = ṣäm-, läm- "m[124] = {{term = "ṣäm-"}, {term = "läm-"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: ä = ə, ṣ = ʂ as rows
     xqa: ["oltur-", "oltur"],  // Wiktionary Module:Swadesh/data/xqa no. 124 'sit' = اُلْتُرْماقْ olturmāq "m[124] = {{term = "اُلْتُرْماقْ", tr = "olturmāq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem (infinitive -māq removed) with hyphen as row
+    ar_gulf: ["يقعد", "jiɡʕid"],  // Rosetta Project, Gulf Spoken Swadesh List "sit: -gʕid" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: stem gʕid + yi- as row's يشرب /jiʃrab (list -ʃrab); ق for g as in row's يقوم
   }
 };

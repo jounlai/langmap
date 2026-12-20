@@ -755,6 +755,7 @@ WORDS.wednesday = {
     pt_cv: "count",
     enq: "count",
     ext: "mercury",
+    th_isan: "mercury",
   },
   routes: {
     god: {"color":"#db2777","emoji":"🐦‍⬛","en":"Woden's day (Wednesday, woensdag, onsdag)","ja":"ウォーデンの日（Wednesday, woensdag, onsdag）","ko":"보탄의 날 (Wednesday, woensdag, onsdag)","zh":"沃登之日（Wednesday、woensdag、onsdag）","yue":"沃登嘅日（Wednesday、woensdag、onsdag）","vi":"ngày của thần Woden (Wednesday, woensdag, onsdag)","th":"วันของเทพโวเดน (Wednesday, woensdag, onsdag)","id":"hari Dewa Woden (Wednesday, woensdag, onsdag)","hi":"वोडेन का दिन (Wednesday, woensdag, onsdag)","de":"Wodans Tag (Wednesday, woensdag, onsdag)","fr":"jour de Wotan (Wednesday, woensdag, onsdag)","it":"giorno di Wotan (Wednesday, woensdag, onsdag)","es":"día de Wotan (Wednesday, woensdag, onsdag)","pt":"dia de Wotan (Wednesday, woensdag, onsdag)","ru":"день Вотана (Wednesday, woensdag, onsdag)","uk":"день Вотана (Wednesday, woensdag, onsdag)","ar":"يوم وودن (Wednesday, woensdag, onsdag)","he":"יומו של וודן (Wednesday, woensdag, onsdag)","sw":"siku ya Woden (Wednesday, woensdag, onsdag)"},
@@ -1448,5 +1449,6 @@ WORDS.wednesday = {
     pt_cv: ["quarta-feira", "kwaɾtɐˈfɐjɾɐ"],  // Priberam quarta-feira + en.Wiktionary quarta-feira "Priberam: "quarta-feira … Dia da semana que vem depois de terça-feira e antes de quinta-feira"; Wiktionary "(Portugal) IPA: /ˌkwaɾ.tɐˈfɐj.ɾɐ/"" https://dicionario.priberam.org/quarta-feira; IPA: Wiktionary Portugal IPA; same as pt/pt_ao/pt_mz rows
     enq: ["Trinde", "trinde"],  // Enga dictionary (SIL Webonary 'enga') "Trinde* n Wednesday" https://www.webonary.org/enga/; IPA: regular orthography
     ext: ["miércolis", "ˈmjeɾkolis"],  // es.wiktionary (via kaikki.org eswiktionary, Extremeño) "miércolis, sustantivo: Miércoles. /ˈmjeɾ.ko.lis/" https://kaikki.org/eswiktionary/Extreme%C3%B1o/index.html; IPA: Source IPA (cf. row lunis /ˈlunis, martis /ˈmaɾtis)
+    th_isan: ["วันพุธ", "wan˧˥˨pʰut̚˦"],  // Typhoon Isan phonetic dictionary + row's own Monday cell "Typhoon: พุธ pʰ u t̚ ˦; row monday วันจันทร์ wan˧˥˨tɕan˨˩"; IPA: วัน from the row's monday cell, พุธ from Typhoon Isan IPA (same construction as the row's Monday)
   },
 };

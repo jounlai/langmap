@@ -730,6 +730,8 @@ WORDS.year = {
     arc: "sanat",
     otk: "yil",
     pmng: "plain",
+    ar_tn: "am",
+    azb: "yil",
   },
   family2: {
     ar_qur: "am",
@@ -1438,5 +1440,7 @@ WORDS.year = {
     arc: ["שַׁתָּא", "ʃattaː"],  // CAL šnh, štˀ (šnā, šattā) n.f. 'year' "šnh, štˀ (šnā, šattā) n.f. year ... Common Aramaic ... Ezra 4:24 עַד שְׁנַת תַּרְתֵּין" https://cal.huc.edu/oneentry.php?lemma=%24nh%20N&cits=all; IPA: emphatic state šattā as the row writes nouns (מַיָּא /majjaː); same as Syriac row ܫܢܬܐ /ʃattaː
     otk: ["𐰘𐰃𐰞", "jɯl"],  // Wiktionary Module:Swadesh/data/otk no. 179 'year' = 𐰘𐰃𐰞 (yïl) "m[179] = {{term = "𐰘𐰃𐰞"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/otk; IPA: back l¹ shows yïl; ï = ɯ as row (𐰉𐰆𐰞𐰃𐱃 /bulɯt); Proto-Turkic row *yïl /jɯl
     pmng: ["*hon", "hon"],  // Wiktionary Reconstruction:Proto-Mongolic/hon (Middle Mongol Phags-pa ꡜꡡꡋ hon) "Noun *hon (the duration of a) year; Coordinate terms: *ǰil ([calendar] year), *nasun (year [of age]) ... Phags-pa script: ꡜꡡꡋ (hon)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/hon; IPA: reconstruction letters read as IPA
+    ar_tn: ["عام", "ʕaːm"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977); en.wiktionary سنة (Tunisian Arabic) dual عامين "YEAR (1) n.m.sg. (3a:m) pl. (3wa:m) or pl. (sni:n) ex: How many years did you spend in France (qadda:sh min 3a:m 3addi:t fi fra:nsa) | Wiktionary: d=عَامِين dtr=ʕāmìn" https://archive.org/details/micro_IA41153333_0625; IPA: Source transcription 3a:m; Wiktionary ā (no imala) in ʕāmìn
+    azb: ["ایل", "il"],  // en.wiktionary il (Azerbaijani), az-variant Arabic script # year" https://en.wiktionary.org/wiki/il; IPA: Regular reading
   }
 };

@@ -745,6 +745,7 @@ WORDS.maize = {
     urh: "plain",
     co: "plain",
     mwl: "grain",
+    arq: "grain",
   },
   family2: {
     it: "mahiz",
@@ -1468,5 +1469,6 @@ WORDS.maize = {
     urh: ["ọka", "ɔka"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "óka1 n. corn, maize" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography [verifier: The PDF text layer gives 'ó{049d}ka1 n. corn, maize'. Glyph 049d is the dot below that follows ó in every one of its 51 uses, so the word is ọ́ka. A separate 'o]
     co: ["granone", "ɡraˈnɔne"],  // INFCOR (ADECEC), entry granone "granone granonu — maïs; BOTANICA. Pianta erbacea à fustu rubustu chì pruduce spighe cuperte di grossi grani gialli" https://adecec.net/infcor/; IPA: INFCOR pronunciation granò.ne (grave = open ɔ, stressed)
     mwl: ["milho", "ˈmiʎu"],  // pt.wiktionary milho (Mirandês section) "{{-mwl-}} milho, paroxítona mi·lho, m. # (Planta) milho" https://pt.wiktionary.org/wiki/milho; IPA: Paroxytone per source; lh = ʎ, unstressed final o = u (row anho ˈaɲu)
+    arq: ["درة", "dra"],  // Paulmier, Dictionnaire français-arabe (idiome parlé en Algérie), 1872, p.528 "Maïs, blé de Turquie, ذرة dra, s. f." https://archive.org/details/AAlexandrina-144580; IPA: source transcription dra [verifier: Page scan shows 'MAÏS, blé de Turquie, درة, dra, s. f.' The source spells it with dal (درة), not dhal (ذرة), so the surface is corrected.]
   },
 };

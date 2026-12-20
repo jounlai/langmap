@@ -655,6 +655,10 @@ WORDS.skin = {
     txb: "plain",
     xto: "plain",
     wic: "plain",
+    ff: "plain",
+    ko_kp: "plain",
+    pcm: "skinn",
+    bho: "carma",
   },
   family2: {
     tr: "teri",
@@ -1278,5 +1282,9 @@ WORDS.skin = {
     txb: ["𑀏𑀯𑁂", "ewe"],  // Wiktionary Tocharian B ewe (Adams 2013 pp. 103-104) "Tocharian B ... Noun ewe (anatomy) skin, hide; leather ... Adams, A Dictionary of Tocharian B, pages 103-104" https://en.wiktionary.org/wiki/ewe; IPA: transliteration read letter by letter
     xto: ["𑀬𑀢𑁆𑀲𑁆", "jats"],  // Wiktionary Module:Swadesh/data/xto no. 62 'skin' = yats "m[62] = {{term = "yats"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: y = j, ts cluster with viramas as row (𑀓𑁆𑀮𑁄𑀢𑁆𑀲𑁆 /klots)
     wic: ["kithaːrʔa", "kitʰaːɾʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 24 "kitha:rʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules: h after stop = aspiration (saːkhirʔa /saːkʰiɾʔa), r → ɾ
+    ff: ["nguru", "ŋɡuɾu"],  // Peace Corps Niger, Dictionnaire de Fulfulde (1991) "peau kufol -s (kufi -p) nguru -s (guri -p)" https://archive.org/details/micro_IA41153418_0827; IPA: Row rule: prenasalised as written (ndiyam ndijam), r = ɾ [verifier: Peace Corps: 'peau kufol -s (kufi -p) nguru -s (guri -p)'. The row writes ng before g as ŋɡ (naange naːŋɡe, junngo dʒuŋːɡo), so the IPA should be ŋɡuɾu, not nɡu]
+    ko_kp: ["살갗", "salk͈at̚"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern and Southern Pyongan "NorthernPyongan-68_skinhiden-1 salkath ; SouthernPyongan-68_skinhiden-1 salkath" https://github.com/lexibank/robbeetsaltaic; IPA: Yale salkath = 살갗, IPA as ko row's 살갗 salk͈at̚
+    pcm: ["skin", "skin"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "if anybody get sore, boil or spot and e turn to diziz for en skin" https://ebible.org/find/details.php?id=pcm; IPA: Letter for letter
+    bho: ["चमड़ा", "tʃəmɽaː"],  // en.wiktionary 'skin' translation table (outer protective layer of the body of a person or animal), Bhojpuri "Bhojpuri: {{t|bho|चमड़ा}}" https://en.wiktionary.org/wiki/skin; IPA: Regular Devanagari reading; ड़ = ɽ
   }
 };

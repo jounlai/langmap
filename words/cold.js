@@ -594,6 +594,9 @@ WORDS.cold = {
     hit: "plain",
     ain: "plain",
     wic: "plain",
+    ar_tn: "barid",
+    ar_gulf: "barid",
+    zh_jh: "leng",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1148,5 +1151,8 @@ WORDS.cold = {
     hit: ["𒂊𒆪𒈾𒀸", "ekunas"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒂊𒆪𒈾𒀸 "𒂊𒆪𒈾𒀸 (e-ku-na-aš) adj "cold"; from 𒂊𒃷 (e-kán)" https://en.wiktionary.org/wiki/𒂊𒆪𒈾𒀸; IPA: transliteration e-ku-na-aš read ekunas; š = s as the row's 𒀭𒈾𒀸 anːas
     ain: ["メアン", "mean"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "méan メアン【完動】[me-an 寒さ・ある] 寒い。(天候に関して用いる…気温が低いことを言う｡) {E: cold.} / 萱野: mean メアン 寒い．メアン フミー＝寒いなあ．" https://ainugo.nam.go.jp/dic; IPA: romanization mean, letter-for-letter
     wic: ["hkwic", "hkʷits"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 87 "-hkwic" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: hyphen dropped as in the row's drink/sleep; kw → kʷ, c → ts
+    ar_tn: ["بارد", "baːrd"],  // Derja Ninja (Tunisian Arabic dictionary), search 'cold'; Peace Corps English–Tunisian Arabic Dictionary 1977 (ERIC ED183017) COLD adj. "cold — بَارْد bard. It's cold out. — الدنيا باردا" https://derja.ninja/search?search=cold&script=english; IPA: Vocalised Arabic بَارْد (long ā from alif, sukūn on r) read as baːrd, same style as the row's rmaːd / batˤn
+    ar_gulf: ["بارد", "baːrid"],  // Qafisheh, Basic Gulf Arabic (Abu Dhabi), 1970, ERIC ED070357 "baarid cool; 'it-taqs baarid fi š-šita' (the weather is cold in winter); glossary 'cold (m.)'" https://archive.org/details/micro_IA41153126_0326; IPA: Source transcription baarid
+    zh_jh: ["冷", "lən˨˩˨"],  // lexibank liusinitic (Liu et al. 2007, 汉语方言词汇), Nanjing "Nanjing,75_cold,lən¹¹,冷" https://github.com/lexibank/liusinitic; IPA: Nanjing 上聲 11 written ˨˩˨ in the row (死 si˨˩˨, 狗 kəu˨˩˨)
   }
 };

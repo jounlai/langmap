@@ -746,6 +746,7 @@ WORDS.road = {
     txb: "plain",
     xto: "plain",
     orv: "pontoh",
+    bar: "strata",
   },
   family2: {
     it_dan: "camminus",
@@ -1479,5 +1480,6 @@ WORDS.road = {
     txb: ["𑀬𑁆𑀢𑀸𑀭𑁆𑀬𑁂", "jtaːrje"],  // English Wiktionary Tocharian B ytārye, citing Adams, Dictionary of Tocharian B p. 559 "ytārye (f.): road, way" https://en.wiktionary.org/wiki/yt%C4%81rye; IPA: Transliteration as the row does it: y=j, ā=aː (kaːtso). Brahmi spelling uses virama clusters, as in the row (𑀅𑀭𑁆𑀰𑀓𑀭𑁆𑀰).
     xto: ["𑀬𑁆𑀢𑀸𑀭𑁆", "jtaːr"],  // English Wiktionary Tocharian A ytār (cross-ref Adams s.v. ytārye p. 559) "ytār: road, way" https://en.wiktionary.org/wiki/yt%C4%81r; IPA: Transliteration: y=j, ā=aː as the row (maːk, jsaːr)
     orv: ["путь", "putĭ"],  // English Wiktionary Old East Slavic путь, citing Sreznevsky II:1735 "путь (m.): way, path" https://en.wiktionary.org/wiki/%D0%BF%D1%83%D1%82%D1%8C; IPA: Row transliteration style: (кость /kostĭ/, вьсь /vĭsĭ/)
+    bar: ["Stråßn", "ˈʃd̥rɔːsn̩"],  // English Wiktionary Bavarian 'Stråßn' (kaikki Bavarian extract) "Stråßn noun /ˈʃd̥rɔːsn̩/ — street; road (a way wide enough to be passable for vehicles, generally paved, in or outside a settlement)" https://en.wiktionary.org/wiki/Stråßn; IPA: Wiktionary IPA, same style as row sterbn ˈʃd̥ɛɐ̯m
   }
 };

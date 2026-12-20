@@ -751,6 +751,9 @@ WORDS.big = {
     txb: "plain",
     sog: "plain",
     adx: "plain",
+    ar_tn: "kabir",
+    arq: "kabir",
+    mai: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1479,5 +1482,8 @@ WORDS.big = {
     txb: ["𑀑𑀭𑁄𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂", "orotstse"],  // IE-CoR, Tocharian B, 'big' "orotstse | oˈrotse | Perfect semantic match in Hittite and Hieroglyphic Luvian ura- 'great'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration rule; tstse spelled as in the row's 𑀫𑁄𑀢𑀭𑁆𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂 motartstse
     sog: ["mzyx", "mazeːx"],  // IE-CoR, Sogdian, 'big' "mazēx | mazeːχ | mɐzeːχ | mzyx" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; row writes x for χ (xwr- xwar)
     adx: ["ཆེན་པོ", "tɕʰewo"],  // en.wiktionary ཆེན་པོ (Tibetan), pronunciation table with the Labrang (Amdo) reading "ཆེན་པོ — labrang=t͡ɕʰe.wo ... # big, large, great" https://en.wiktionary.org/wiki/ཆེན་པོ; IPA: Labrang IPA t͡ɕʰe.wo, with the tie bar and syllable dot dropped as the row does (ཐུགས་རྗེ་ཆེ tʰoktɕe tɕʰe). -po → -wo matches the row's ཡག་པོ joχwa.
+    ar_tn: ["كبير", "kbiːr"],  // derja.ninja (Tunisian Arabic), كبير "كبير 'big, large, old' — الدار هاذي كبيرة; راجل كبير rajil kbiyr" https://derja.ninja/search?search=%D9%83%D8%A8%D9%8A%D8%B1&script=arabic; IPA: source transliteration kbiyr (iy = iː)
+    arq: ["كبير", "kbiːr"],  // Rosetta Project, Algerian Spoken Swadesh List "big: kbir" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; yāʾ = long iː per row style (طريق /tˤriːq)
+    mai: ["बड़का", "bəɽkaː"],  // Rosetta Project, Maithili Swadesh List "big: badka" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading (ड़ = ɽ, inherent a = ə)
   }
 };

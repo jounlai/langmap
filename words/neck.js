@@ -702,6 +702,9 @@ WORDS.neck = {
     xqa: "boyin",
     pmng: "kujuxun",
     zh_jiao: "plain",
+    pcm: "hnakko",
+    bho: "gardan",
+    azb: "boyin",
   },
   family2: {
     zh_jiao: "keng",
@@ -1384,5 +1387,8 @@ WORDS.neck = {
     xqa: ["boyïn", "bojɯn"],  // Wiktionary Module:Swadesh/data/xqa no. 87 'neck' = بُيِنْ boyïn "m[87] = {{term = "بُيِنْ", tr = "boyïn"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: y = j, ï = ɯ
     pmng: ["*küǰüxün", "kydʒyxyn"],  // Wiktionary Reconstruction:Proto-Mongolic/küǰüxün (descendants Middle Mongol küjün, Khalkha хүзүү, Kalmyk күзүн) "Noun *küǰüxün neck ... Middle Mongol: كوجون (küjün) (Muqaddimat); 苦出文 (kuchuwun) (Beilu Yiyu); Khalkha хүзүү" https://en.wiktionary.org/wiki/Reconstruction:Proto-Mongolic/küǰüxün; IPA: row rules ü = y, ǰ = dʒ (*üǰe- /ydʒe), x kept
     zh_jiao: ["脖子 / 脖颈子", "pə˦˨ tsɿ˥˥ / pə˦˨ tɕiəŋ˦˨ tsɿ˥˥"],  // Wiktionary dialectal synonyms table of 脖子 (Qingdao row); readings from MCPDict 漢字音典 青島 (《青岛话音档》/《青岛方言志》) "脖子 (“neck”): Qingdao=脖子, 脖頸子; MCPDict 青島: 脖 pə2, 頸 tɕiəŋ2, 子 tsɿ3 (tones 1=213, 2=42, 3=55)" https://en.wiktionary.org/wiki/脖子; IPA: MCPDict 青島 citation readings with the place's tone values, citation tones per syllable as the row does (石头 ʃɿ˦˨ tʰou˦˨)
+    pcm: ["neck", "nɛk"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "kon break en neck, but e nor go komot di neck from di bodi" https://ebible.org/find/details.php?id=pcm; IPA: Row rule for English-spelled words: Naija 7-vowel phonemics (leg lɛɡ)
+    bho: ["गर्दन", "ɡəɾdən"],  // en.wiktionary 'neck' translation table (part of body connecting the head and the trunk), Bhojpuri "Bhojpuri: {{t|bho|गर्दन}}" https://en.wiktionary.org/wiki/neck; IPA: Regular Devanagari reading with inherent schwa, r = ɾ as row (जर्मनी dʒəɾməniː)
+    azb: ["بوْیون", "boˈjun"],  // en.wiktionary boyun (Azerbaijani), az-variant Arabic script # (anatomy) neck # collar" https://en.wiktionary.org/wiki/boyun; IPA: Regular Azerbaijani reading, final stress as row
   }
 };

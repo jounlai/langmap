@@ -617,6 +617,7 @@ WORDS.cheese = {
     pcd: "formaticum",
     mdf: "syr",
     ch: "caseus",
+    arq: "jubn",
   },
   routes: {
     caseus: {"color":"#d97706","emoji":"🧀","en":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","ja":"ラテン語 cāseus（Käse, cheese, queso, keju, チーズ）","ko":"라틴어 cāseus (Käse, cheese, queso, keju, チーズ)","zh":"拉丁语 cāseus（Käse、cheese、queso、keju、チーズ）","yue":"拉丁文 cāseus（Käse、cheese、queso、keju、チーズ）","vi":"tiếng Latin cāseus (Käse, cheese, queso, keju, チーズ)","th":"ละติน cāseus (Käse, cheese, queso, keju, チーズ)","id":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","hi":"लैटिन cāseus (Käse, cheese, queso, keju, チーズ)","de":"lateinisch cāseus (Käse, cheese, queso, keju, チーズ)","fr":"le latin cāseus (Käse, cheese, queso, keju, チーズ)","it":"il latino cāseus (Käse, cheese, queso, keju, チーズ)","es":"el latín cāseus (Käse, cheese, queso, keju, チーズ)","pt":"o latim cāseus (Käse, cheese, queso, keju, チーズ)","ru":"латинское cāseus (Käse, cheese, queso, keju, チーズ)","uk":"латинське cāseus (Käse, cheese, queso, keju, チーズ)","ar":"اللاتينية cāseus (Käse, cheese, queso, keju, チーズ)","he":"הלטינית cāseus (Käse, cheese, queso, keju, チーズ)","sw":"Kilatini cāseus (Käse, cheese, queso, keju, チーズ)"},
@@ -1176,5 +1177,6 @@ WORDS.cheese = {
     pcd: ["froumage", "fʁumaʒ"],  // fr.wiktionary (Picard section) via kaikki.org frwiktionary Picard dump, entry 'froumage' "froumage — Nom commun (picard): « Fromage. »" https://fr.wiktionary.org/wiki/froumage; IPA: Row orthography rule: ou=/u/ (bouque /buk/), r=/ʁ/ (mère /mɛʁ/), ge=/ʒ/ (orinje /ɔʁɛ̃ʒ/), final e silent
     mdf: ["сыр", "sɨr"],  // Akusanat, entry "сыр (N), phonet sir; fin juusto" IPA: source phonetic transcription 'sir' (ы = ɨ)
     ch: ["kesu", "ˈkesu"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter K "kesu n. cheese" https://natibunmarianas.org/k/; IPA: regular orthography
+    arq: ["جبن", "ʒbən"],  // Paulmier, Dictionnaire français-arabe (idiome parlé en Algérie), 1872, p.377 "FROMAGE, جبن djeben, s. m. — Petit morceau de fromage, djbina, s. f." https://archive.org/details/AAlexandrina-144580; IPA: source transcription djeben (dj = dʒ), shown with the row's ə reduction [verifier: Page scan shows 'FROMAGE, جبن, djeben, s. m.'. The word is confirmed. The IPA uses ʒ because the row writes ج as ʒ (جديد /ʒdiːd/), so dʒbən becomes ʒbən.]
   },
 };

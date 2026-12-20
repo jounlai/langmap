@@ -991,6 +991,7 @@ WORDS.money = {
     com: "silver",
     pcd: "silver",
     tsu: "plain",
+    rn: "coin",
   },
   routes: {
     silver: {"color":"#64748b","emoji":"🥈","en":"a word for silver or gold (argent, כסף, เงิน)","ja":"銀や金を指す語（argent, כסף, เงิน）","ko":"은이나 금을 뜻하는 말 (argent, כסף, เงิน)","zh":"指银或金的词（argent, כסף, เงิน）","yue":"指銀或者金嘅詞（argent, כסף, เงิน）","vi":"từ chỉ bạc hoặc vàng (argent, כסף, เงิน)","th":"คำที่หมายถึงเงินหรือทอง (argent, כסף, เงิน)","id":"kata untuk perak atau emas (argent, כסף, เงิน)","hi":"चाँदी या सोने का शब्द (argent, כסף, เงิน)","de":"ein Wort für Silber oder Gold (argent, כסף, เงิน)","fr":"un mot pour l'argent métal ou l'or (argent, כסף, เงิน)","it":"una parola per l'argento o l'oro (argent, כסף, เงิน)","es":"una palabra para la plata o el oro (argent, כסף, เงิน)","pt":"uma palavra para a prata ou o ouro (argent, כסף, เงิน)","ru":"слово для серебра или золота (argent, כסף, เงิน)","uk":"слово для срібла чи золота (argent, כסף, เงิน)","ar":"كلمة للفضة أو الذهب (argent, כסף, เงิน)","he":"מילה לכסף המתכת או לזהב (argent, כסף, เงิน)","sw":"neno la fedha au dhahabu (argent, כסף, เงิน)"},
@@ -1923,5 +1924,6 @@ WORDS.money = {
     com: ["puhihwi", "puhihwi"],  // Comanche Dictionary (Webonary) "puhihwi money, gold, metal, dollar ... puhiwi kahni bank; money house" https://www.webonary.work/comanche/?s=money&search=Search; IPA: regular orthography
     pcd: ["argint", "aʁʒɛ̃"],  // fr.wiktionary (Picard section) via kaikki.org frwiktionary Picard dump, entry 'argint' "argint — Nom commun (picard): « Argent. »" https://fr.wiktionary.org/wiki/argint; IPA: Row orthography rule: -int = /ɛ̃/ (dint /dɛ̃/, chint /ʃɛ̃/), g before i = /ʒ/, r = /ʁ/
     tsu: ["yupasʉ", "jupasɨ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "yupasʉ = 錢，財富" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (y=j, ʉ=ɨ)
+    rn: ["amahera", "amaheɾa"],  // matana.de Kirundi Study & Dictionary "money ▶ (from German Heller) amahera (from French Franc) ifarānga, amafaranga" https://www.matana.de/index1.php?deep&q=money; IPA: Spelling read as the row (r = ɾ; no macron = short). Source notes a German Heller loan
   },
 };

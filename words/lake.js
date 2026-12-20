@@ -639,6 +639,7 @@ WORDS.lake = {
     xto: "leymo",
     txb: "leymo",
     hit: "plain",
+    zh_jh: "hu",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1244,5 +1245,6 @@ WORDS.lake = {
     xto: ["𑀮𑁆𑀬𑀫𑁆", "ljəm"],  // IE-CoR, Tocharian A, 'lake' "lyäm | lʲm | lʲɨm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row rule ä = ə written with the bare akṣara (𑀢𑀭𑁆𑀓𑀭𑁆 tərkər), y = j
     txb: ["𑀮𑁆𑀬𑀫𑁆", "ljam"],  // IE-CoR, Tocharian B, 'lake' "lyam | lʲəmə | lʲəm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row transliteration (y = j)
     hit: ["𒇻𒇷𒅖", "luːlis"],  // IE-CoR, Hittite, 'lake' (citing CHD L-N 80-82) "lūli- | native lu-li-iš | Cf. CHD L-N 80-82 for attestations and discussion." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: signs lu-li-iš; nom. sg. -s and length from the lemma lūli-, row style (𒅖𒆠𒅖 iskis)
+    zh_jh: ["湖", "xu˩˧"],  // lexibank liusinitic (Liu et al. 2007), Nanjing "Nanjing,55_lake,xu¹³,湖" https://github.com/lexibank/liusinitic; IPA: 陽平 13 → ˩˧ (row 蝴蝶 xu˩˧ tieʔ˥˥)
   }
 };

@@ -821,6 +821,9 @@ WORDS.monkey = {
     co: "simia",
     ksh: "ape",
     crk: "plain",
+    tn: "plain",
+    ar_tn: "qird",
+    st: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1600,5 +1603,8 @@ WORDS.monkey = {
     co: ["scimia", "ˈʃimja"],  // INFCOR (ADECEC), entry scimia "scimia scimiu — singe; ZOOLUGIA. Mammiferu superiore cù mani è pedi prensili" https://adecec.net/infcor/; IPA: INFCOR pronunciation sci.mia (initial stress); sci = /ʃ/, unstressed i before a = /j/
     ksh: ["Aap", "aːp"],  // en.wiktionary Central Franconian entry, labelled Ripuarian (the dialect group Kölsch belongs to) "Aap /aːp/ m — (Ripuarian) ape, monkey. One of several Ripuarian relict words with an unshifted post-vocalic plosive." https://en.wiktionary.org/wiki/Aap; IPA: Source IPA. Variety caveat: the label is Ripuarian, not Kölsch specifically.
     crk: ["ᐊᔨᓯᓈᑫᐢ", "ajisinaːkeːs"],  // itwêwina (Wolvengrey, Cree: Words 2001) "ayisinâkês — monkey" https://itwewina.altlab.app/search?q=monkey; IPA: SRO ayisinâkês (â→aː, ê→eː)
+    tn: ["kgabo", "kχʰabo"],  // Matumo, Setswana-English-Setswana Dictionary (1993); Setswana.co.za online dictionary "kgabo N.CL.9N-, SING. OF dikgabo, monkey; flame (of fire) | setswana.co.za: MONKEY Kgabo kga-bo Monkey" https://setswana.co.za/dictionary/index.php; IPA: Row rule kg = kχʰ (kgololesego)
+    ar_tn: ["قرد", "qird"],  // Peace Corps English-Tunisian Arabic Dictionary (1977) "MONKEY (4) n.m. (qird) n.pl. (qru:da)" https://archive.org/details/micro_IA41153333_0625; IPA: Source phonemic transcription (qird)
+    st: ["kgabo", "kxabo"],  // Freelang English-Sesotho online dictionary "ape, vervet monkey | kgabo; vervet monkey | dikgabo" https://www.freelang.net/online/sesotho.php; IPA: Row rule kg = kx (lekgapetla lekxapetɬa)
   },
 };

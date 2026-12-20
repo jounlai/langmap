@@ -694,6 +694,8 @@ WORDS.sand = {
     xto: "plain",
     xqa: "kum",
     adx: "plain",
+    th_isan: "zwuej",
+    ff: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1361,5 +1363,7 @@ WORDS.sand = {
     xto: ["𑀯𑀸𑀭𑁆𑀬𑀸𑀜𑁆𑀘𑁆", "waːrjaːɲts"],  // Wiktionary Module:Swadesh/data/xto no. 157 'sand' = wāryāñc; Wiktionary warañce 'Compare Tocharian A wāryāñc' "m[157] = {{term = "wāryāñc"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: row rule c = ts in TA (𑀫𑀸𑀘𑀭𑁆 /maːtsar), ā = aː, y = j
     xqa: ["qum", "qum"],  // Wiktionary Module:Swadesh/data/xqa no. 157 'sand' = قُمْ qum "m[157] = {{term = "قُمْ", tr = "qum"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Latin transliteration read as IPA as row (qara /qara)
     adx: ["བྱེ་མ", "ɕema"],  // fr.wiktionary 'ɕe ma' (amdo, parler de Xiahe; Huang Bufan 1992) + en.wiktionary བྱེ་མ (Tibetan) pronunciation table "fr: ɕe ma — # Sable. Forme du parler de Xiahe. en.wiktionary བྱེ་མ: {{bo-IPA|... arik=wɕe mæ |labrang=ɕe ma |zeku=wɕe ma}} # sand" https://en.wiktionary.org/wiki/བྱེ་མ; IPA: The Labrang/Xiahe pronunciation ɕe ma, written without the space. by- → ɕ matches the row's བྱ ɕa 'bird'. The spelling comes from the en.wiktionary headword.
+    th_isan: ["ทราย", "saːj˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ทราย แปลว่า ผงที่เกิดจากหินซึ่งบดทับกันเป็นเม็ดเล็กๆ เรียก ทราย … ภาษาอังกฤษ : sand; Typhoon: ทราย s aː j ˧˥˨" https://esan108.com/dict/view/ทราย; IPA: Typhoon Isan dictionary IPA
+    ff: ["njaareendi", "ndʒaːɾeːndi"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "njaareendi n. sand. Class: ndin. Pl: njaareele" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography as in the row: nj = ndʒ (njuumri ndʒuːmɾi), double vowel = long, r = ɾ
   }
 };

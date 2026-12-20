@@ -940,6 +940,9 @@ WORDS.thousand = {
     dru: "plain",
     tay: "plain",
     bla: "plain",
+    zh_jh: "qian",
+    zh_db: "qian",
+    ff: "plain",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1832,5 +1835,8 @@ WORDS.thousand = {
     dru: ["kudrulu", "kuɖulu"],  // 原住民族語言線上詞典, 霧台魯凱語 "kudrulu = 千；一千的" https://e-dictionary.ilrdf.org.tw/; IPA: row rule dr→ɖ (drapale→ɖapalə); bare numeral like row hundred iday
     tay: ["seng", "səŋ"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "seng = 千（數字） ; qutux seng = 一千" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə (hepux→həpux), ng→ŋ; bare numeral like row hundred kbhul
     bla: ["omahksíkiipippo", "omaxksíkiːpipːo"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | omahksíkiipippo | thousand"; IPA: Row rule: h → x, ii → iː, pp → pː (as hundred kiipíppo → kiːpípːo)
+    zh_jh: ["千", "tɕʰian˧˩"],  // MCPDict 南京新派字表 "tɕʰian 阴平(31): 谦铅牵…签千歼迁" https://mcpdict.sourceforge.io/; IPA: New-Nanjing reading, 陰平 31, same source and tone as the row's 天 tʰian˧˩
+    zh_db: ["千", "tɕʰjɛn˦"],  // MCPDict 哈爾濱 "千 tɕʰian1" https://mcpdict.sourceforge.io/; IPA: Harbin 陰平 written ˦ as in the row's 星 ɕiŋ˦; -ian written jɛn as in the row's 面 mjɛn, 电 tjɛn
+    ff: ["ujunere", "udʒuneɾe"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "ujunere n. thousands. ujune ujune jinna 'thousands of demons' Class: nden. Pl: ujune" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography: j = dʒ, r = ɾ (row: teemedere teːmedeɾe 'hundred')
   },
 };

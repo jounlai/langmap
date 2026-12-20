@@ -636,8 +636,16 @@ WORDS.dry = {
     p_hmx: "plain",
     ave: "suskas",
     hit: "plain",
+    tn: "plain",
+    om: "plain",
+    ko_kp: "plain",
+    pcm: "drugiz",
+    acw: "plain",
+    yo: "plain",
+    wo: "plain",
   },
   family2: {
+    acw: "nashif",
     it: "plain",
   },
   routes: {
@@ -1240,5 +1248,12 @@ WORDS.dry = {
     p_hmx: ["*Khæwˣ", "Kʰæw"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | dry | *KhæwX" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone X written ˣ and dropped from IPA, h → ʰ as the row (*ntshjamˣ ntsʰjam); cover symbol K kept as row *N-Kəjˣ
     ave: ["𐬵𐬎𐬱𐬐𐬀", "huʃka"],  // IE-CoR, Avestan: Younger, 'dry' "huška | huʃka | 𐬵𐬎𐬱𐬐𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     hit: ["𒄩𒋫𒀭𒍝", "xaːtants"],  // IE-CoR, Hittite, 'dry' (citing HW² Ḫ 478-482) "ḫātant- | native ḫa-ta-an-za | Cf. HW² Ḫ 478-482 s.v. ḫat- 'aus/vertrocknen' with ptcp ḫatant- 'trocken, getrocknet'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: nom. sg. -anza = -ants as the row's 𒄷𒌋𒈠𒀭𒍝 xuːmants; ḫ = x; length from lemma ḫātant-
+    tn: ["omile", "omile"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "omile v.s.prf. has become dry; has withered. | dry ... v.i, oma" https://archive.org/details/setswana-en; IPA: Regular Tswana spelling; stative perfect like the row's good = siame
+    om: ["gogaa", "ɡoɡaː"],  // Comprehensive Oromo-English Dictionary (2004); Oromo-English Dictionary & Phrasebook (2017); en.wiktionary dry table "gogaa adj dry arma gogaa breast without milk baala gogaa a dry leaf | phrasebook: dry (adj.) gogaa, qooraa" https://archive.org/details/oromoo-coed; IPA: Regular Oromo orthography; same form as the row's skin gogaa (homonym)
+    ko_kp: ["마르다", "maɾɯda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern and Southern Pyongan "NorthernPyongan-187_dry-1 malu- ; SouthernPyongan-187_dry-1 malu-" https://github.com/lexibank/robbeetsaltaic; IPA: Yale malu- = 마르다, IPA as row/ko (마르다 maɾɯda)
+    pcm: ["dry", "draɪ"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "make yu take small wota from River Nile kon pour am for dry groun" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English /aɪ/ = aj (fire faja) [verifier: Naija Bible checked: 'for dry groun' appears. The row writes English /aɪ/ as aɪ in fine faɪn, rite raɪt and eye aɪ; only fire faja differs. So the IPA should be]
+    acw: ["جاف / ناشف", "dʒaːf / naːʃif"],  // en.wiktionary 'dry' translation table (lacking any kind of liquid or moisture), Hijazi Arabic "Hijazi Arabic: جَاف (jāf), نَاشِف (nāšif); verb 'to become dry': جَفّ (jaff), نِشِف (nišif)" https://en.wiktionary.org/wiki/dry; IPA: Source romanisation; j = dʒ as the row's يجي jidʒi
+    yo: ["gbẹ", "ɡbɛ"],  // en.wiktionary gbẹ (Yoruba), Etymology 2 "Etymology 2, from Proto-Yoruboid *gbɛ: Verb gbẹ # (intransitive) to become dry; to become dehydrated # to dry up" https://en.wiktionary.org/wiki/gbẹ; IPA: Row style: mid tone unmarked, gb = ɡb (gbẹ́ ɡbɛ́)
+    wo: ["wow", "wɔw"],  // Freelang Wolof-English online dictionary "be dry | wow" https://www.freelang.net/online/wolof.php; IPA: Row rule o = ɔ (welo wɛlɔ); stative verb like the row's good baax
   }
 };

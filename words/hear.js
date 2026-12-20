@@ -623,6 +623,11 @@ WORDS.hear = {
     xto: "klew",
     xqa: "esit",
     ain: "plain",
+    ar_tn: "samaa",
+    arq: "samaa",
+    ar_gulf: "samaa",
+    mai: "klew",
+    rw: "jigu",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1216,5 +1221,10 @@ WORDS.hear = {
     xto: ["𑀓𑁆𑀮𑁆𑀬𑁄𑀲𑁆", "kʎos"],  // Wiktionary Tocharian A klyos- "Tocharian A ... From Proto-Tocharian *klyeus- (whence also Tocharian B klyaus-) ... Verb klyos- to hear" https://en.wiktionary.org/wiki/klyos-; IPA: ly=ʎ as row (𑀰𑀓𑁆𑀢𑀸𑀮𑁆𑀬𑀺 /ɕəktaːʎi), root with virama
     xqa: ["ešit-", "eʃit"],  // Wiktionary Module:Swadesh/data/xqa no. 102 'hear' = اَشِتْماكْ ešitmēk "m[102] = {{term = "اَشِتْماكْ", tr = "ešitmēk"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem (infinitive -mēk removed) with hyphen as row; š = ʃ
     ain: ["ヌ", "nu"],  // 萱野茂のアイヌ語辞典 (Saru), via アイヌ語アーカイブ "nu ヌ 【nu】 聞く． ア・ヌ アー？＝聞きましたか？（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword
+    ar_tn: ["يسمع", "jasmaʕ"],  // derja.ninja (Tunisian Arabic–English dictionary), entries سمع / يسمع "سمع sma3 'to listen' (ex. 'How did he hear of it?' كيفاش سمع بيه); ما يحبش يسمع لكلام ma y7ibbich yasma3 liklam" https://derja.ninja/search?search=%D9%8A%D8%B3%D9%85%D8%B9&script=arabic; IPA: source transliteration yasma3 (3=ʕ); imperfect 3sg like the row's يقعد/يقول
+    arq: ["سمع", "sməʕ"],  // Rosetta Project, Algerian Spoken Swadesh List "hear: -sməʕ" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source verb stem sməʕ; for this sound CCəC verb the stem equals the past 3sg the row uses (شرب /ʃrəb, list drink: -ʃrˁəb)
+    ar_gulf: ["يسمع", "jismaʕ"],  // Rosetta Project, Gulf Spoken Swadesh List "hear: -smaʕ (cf. drink: -ʃrab, eat: -aakil)" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: imperfect stem with y(i)- prefix exactly as row's يشرب /jiʃrab (list -ʃrab) and ياكل /jaːkil (list -aakil)
+    mai: ["सुनब", "sunəb"],  // Rosetta Project, Maithili Swadesh List "hear: sun (cf. say: kah → row कहब)" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: root sun + verbal-noun -ब, the row's citation form (कहब /kəɦəb, पीयब /piːjəb)
+    rw: ["kumva", "kuːmva"],  // Wiktionary (via kaikki) Rwanda-Rundi umva "umva verb: feel; hear — kûmva (Rwanda, infinitive), kwûmva (Rundi, infinitive)" https://en.wiktionary.org/wiki/umva; IPA: circumflex û marks the long (coalesced ku+u) vowel; row marks length (kwicara /kwiːtʃaɾa)
   }
 };

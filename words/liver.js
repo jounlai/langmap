@@ -698,6 +698,9 @@ WORDS.liver = {
     zh_yuan: "gan",
     xqa: "bagir",
     ain: "plain",
+    azb: "bagir",
+    mwr: "jigar",
+    bho: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1370,5 +1373,8 @@ WORDS.liver = {
     zh_yuan: ["肝", "kan"],  // 韻典網 ytenx 中原音韻 (1324): 肝 in 干小韻, 見母, 寒山開, 陰平 "肝 中原音韻干小韻 … 聲母 見 韻母 寒山開" https://ytenx.org/trngyan/dzih/%E8%82%9D/; IPA: Same 小韻 (干) as the row's 乾 /kan/
     xqa: ["bağır", "baɣɯr"],  // Clauson 1972, s.v. bağır "Xak. bağır al-kabid 'the liver'; and a man who obeys nobody is called bedük bağırlığ ... Kaş. I 360" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ğ = ɣ, ı = ɯ as in the row (adhığ /aðɯɣ)
     ain: ["フイペ", "hujpe"],  // 萱野茂のアイヌ語辞典 (Saru), via アイヌ語アーカイブ "【huype/huype(he)】 肝臓．▷フ＝生 エ＝食べる ペ＝物（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword huype; y→j as in the row
+    azb: ["باغیر", "bɑˈɣɯr"],  // en.wiktionary liver translations (South Azerbaijani) + Wiktionary bağır (Azerbaijani; audio recorded in Tabriz) "South Azerbaijani: باغیر (bağır); bağır: # liver ... audio a=Tabriz" https://en.wiktionary.org/wiki/bağır; IPA: Regular Azerbaijani reading of bağır in the row's style (ɑ, ğ = ɣ as آغاج ɑˈɣɑdʒ, final stress)
+    mwr: ["जिगर", "dʒiɡər"],  // en.wiktionary Marwari जिगर, ref. RAJ-HI-EN p. 121 "{{mwr-noun|tr=jigar}} # liver # (poetic) courage" https://en.wiktionary.org/wiki/जिगर; IPA: Transliteration jigar by the row's rule (as डूंगर ɖuːŋɡər)
+    bho: ["करेजा", "kəreːdʒaː"],  // en.wiktionary Bhojpuri 𑂍𑂩𑂵𑂔𑂰 (Devanagari करेजा) "{{head|bho|noun|Devanagari|करेजा}} # (organ) liver # (metaphorically) heart" https://en.wiktionary.org/wiki/𑂍𑂩𑂵𑂔𑂰; IPA: Regular Devanagari reading in the row's style
   }
 };

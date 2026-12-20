@@ -519,6 +519,12 @@ WORDS.bark = {
     sa_edu: "plain",
     ko_em: "plain",
     zh_jiao: "shupi",
+    zh_wh: "shupi",
+    zh_cq: "shupi",
+    zh_jh: "shupi",
+    zh_lz: "shupi",
+    zh_tj: "shupi",
+    zh_zz: "shupi",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -997,5 +1003,11 @@ WORDS.bark = {
     sa_edu: ["वल्कलम्", "ʋɐlkɐlɐm"],  // en.wiktionary वल्कल (Sanskrit) 'bark' (ref. CDIAL); Monier-Williams valkala n. "वल्कल: bark"; IPA: Same form and IPA as the sa row's bark cell वल्कलम् /ʋɐlkɐlɐm/
     ko_em: ["겁질", "kəp̚t͈ɕil"],  // 우리말어휘역사사전 (NIKL), 껍질 (etymNo 476); 黃栢樹ㅅ 겁질 (黃栢樹皮), 겁질 examples 15th–19th centuries "껍질 의 옛말인 겁질 은 15세기부터 나타난다 ... 黃栢樹ㅅ 겁질 (黃栢樹皮); 겁질 15~20세기 용례 있음; 19세기에 ... ᄭᅥᆸ질 ... 껍질 이 나타나" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=476; IPA: Regular hangul values; ㅈ = tɕ as row (졎 /tɕjət/), unaspirated cluster written plain as row 검다 /kəmta/ [verifier: Word confirmed; the same form as ko_mid bark 겁질. IPA follows the row's tensing after obstruents: 눕다 /nup̚t͈a/, 박쥐 /pakt͈ɕwi/.]
     zh_jiao: ["树皮", "ʃu˦˨ pʰi˦˨"],  // Wiktionary dialectal synonyms table of 樹皮 (Qingdao row); MCPDict 青島 "樹皮 (“bark of a tree”): Qingdao=樹皮; MCPDict 青島: 樹 ʃu2, 皮 pʰi2" https://en.wiktionary.org/wiki/樹皮; IPA: MCPDict 青島 readings, tone 2 = 42 (row already writes 树 ʃu˦˨)
+    zh_wh: ["树皮", "ɕy˧˥ pʰi˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 武漢 "樹皮 'bark of a tree' — Wuhan: 樹皮; MCPDict 武漢 樹 ɕy5, 皮 pʰi2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's own 树 ɕy˧˥ (tree) and 皮 pʰi˨˩˧ (goosebumps 鸡皮); MCPDict tone 2 = 213
+    zh_cq: ["树皮", "su˨˩˧ pʰi˨˩"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 重慶 "樹皮 'bark of a tree' — Chongqing: 樹皮; MCPDict 重慶 樹 su5, 皮 pʰi2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's 树 su˨˩˧ (tree 树子); 陽平 ˨˩ as in the row's 熊 ɕioŋ˨˩
+    zh_jh: ["树皮", "su˦˦ pʰi˩˧"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 (Nanjing) + MCPDict 新派南京 "樹皮 'bark of a tree' — Nanjing: 樹皮; MCPDict 南京 樹 ʂu4, 皮 pʰi2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's own 树 su˦˦ (tree) and 皮 pʰi˩˧ (skin 皮肤) [verifier: Word and IPA confirmed. The quoted old-Nanjing reading ʂu4 does not match the row, which uses the new-Nanjing source. MCPDict 新派南京 gives 樹 su5 (去 44) and 皮 pʰi2]
+    zh_lz: ["树皮", "fu˩˧ pʰi˥˧"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 蘭州 (高葆泰《蘭州方言音系》) "樹皮 'bark of a tree' — Lanzhou: 樹皮; MCPDict 蘭州 皮 pʰi 陽平" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's own 树 fu˩˧ (tree); 皮 陽平 = 53, as in the row's 熊 ɕyŋ˥˧
+    zh_tj: ["树皮", "ʂu˥˧ pʰi˦˥"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 天津 (《天津话音档》) "樹皮 'bark of a tree' — Tianjin: 樹皮; MCPDict 天津 樹 ʂu5, 皮 pʰi2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's 树 ʂu˥˧ (tree); 陽平 ˦˥ as in the row's 熊 ɕyŋ˦˥
+    zh_zz: ["树皮", "ʂu˧˩˨ pʰi˦˨"],  // en.wiktionary Module:dialect synonyms/zh/樹皮 + MCPDict 郑州方言志-同音字汇 "樹皮 'bark of a tree' — Zhengzhou: 樹皮; 郑州方言志: 'pʰ i 2 皮疲脾', 'ʂ u 5 … 豎樹'" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/樹皮; IPA: Row's 树 ʂu˧˩˨ (tree); tone 2 (陽平) ˦˨ as in the row's 熊 ɕyuŋ˦˨
   }
 };

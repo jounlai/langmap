@@ -559,6 +559,7 @@ WORDS.full = {
     gez: "mla",
     xqa: "tolu",
     ain: "plain",
+    th_isan: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1075,5 +1076,6 @@ WORDS.full = {
     gez: ["ምሉእ", "məluːʔ"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. malʾa (archive.org djvu text) "malʾa (yəmlaʾ) 'fill, fill up ... be full, be filled' ... məluʾ 'full, filled, abundant, copious, replenished, complete'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration məluʾ; row maps ʾ → ʔ, ə → ə [verifier: Leslau confirms məluʾ 'full, filled, abundant, copious, replenished, complete' under malʾa 'fill, become full'. The gez row writes u and i as long (ንጉሥ /nəɡuːs,]
     xqa: ["tolu", "tolu"],  // Clauson 1972, s.v. tolu: "Xak. xı tolu: idiš 'a full (al-malʾān) vessel'; also used for anything full to overflowing Kaş. III 232" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular transliteration; row does not mark length (tağ)
     ain: ["シㇰ", "ɕik"],  // 田村すゞ子 アイヌ語沙流方言辞典, via アイヌ語アーカイブ "sik 1 シㇰ 【自動】満ちる､いっぱいになる､満ちている､いっぱいである。ku=honi sik クホニ シㇰ 私はおなかがいっぱい(満腹)だ。（出典：田村、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword; s before i written ɕ as in the row (eye シㇰ ɕik). Homonym of sik 2 'eye' (Tamura lists both)
+    th_isan: ["เต็ม", "tem˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "เต็ม แปลว่า ไม่พร่อง, เต็มที่ … ภาษาอังกฤษ : full, complete, not lacking; Typhoon: เต็ม t e m ˨˩" https://esan108.com/dict/view/เต็ม; IPA: Typhoon Isan dictionary IPA
   }
 };

@@ -569,8 +569,11 @@ WORDS.ice = {
     hit: "plain",
     zh_tang: "bing",
     cop: "plain",
+    zh_wh: "plain",
+    zh_lz: "bing",
   },
   family2: {
+    zh_wh: "bing",
     vi_s: "bing",
     vi_c: "bing",
     vi: "bing",
@@ -1106,5 +1109,7 @@ WORDS.ice = {
     hit: ["𒂊𒃷", "ekan"],  // Wiktionary Hittite 𒂊𒃷 (e-kán), ref. Kloekhorst EDHIL 224-225 "𒂊𒃷 (e-kán) n. 'ice' — From PIE *h₁eyg-; compare Old Irish aig, Old Norse jaki" https://en.wiktionary.org/wiki/𒂊𒃷; IPA: Row normalizes word-initial e- as eː (𒂊𒄑𒍝𒊍𒍣 eːtsːatsːi); Kloekhorst lemma ēka- [verifier: The word is confirmed: 𒂊𒃷 is a neuter noun meaning 'ice', and the declension gives the stem IPA ɛk. The row writes eː only for plene spellings: 𒂊𒌍𒄯 eːsxar (e-eš]
     zh_tang: ["冰", "piŋ"],  // English Wiktionary 冰 (Middle Chinese reconstruction table, Pulleyblank); first definition 'ice' "冰 ice ... Middle Chinese: Edwin Pulleyblank /piŋ/; Zhengzhang /pɨŋ/" https://en.wiktionary.org/wiki/冰; IPA: Row uses Pulleyblank EMC without tone letters
     cop: ["ⲕⲣⲩⲥⲧⲁⲗⲗⲟⲥ", "krustallos"],  // Coptic Dictionary Online, entry C9552 "ⲕⲣⲩⲥⲧⲁⲗⲗⲟⲥ, N, 'ice' (Sahidic, Akhmimic, Mesokemic; also ⲕⲣⲩⲥⲧⲁⲗⲟⲥ S)" https://coptic-dictionary.org/entry.cgi?tla=C9552; IPA: Greek loan read as row's Greek loans; ⲩ = u as row ⲕⲩⲣⲓⲁⲕⲏ /kuriakeː/
+    zh_wh: ["凌 / 冰", "nin˨˩˧ / pin˥˥"],  // en.wiktionary Module:dialect synonyms/zh/冰 + MCPDict 武漢 "冰 'ice' — Wuhan: 凌, 凌冰, 冰, 凍; MCPDict 武漢 凌 nin2, 冰 pin1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/冰; IPA: MCPDict 武漢 tone table [1]55 [2]213; l→n as in the row's 冷 nən
+    zh_lz: ["冰", "piə̃˧˩"],  // en.wiktionary Module:dialect synonyms/zh/冰 + MCPDict 蘭州 "冰 'ice' — Lanzhou: 冰, 凍; MCPDict 蘭州 冰 piə̃1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/冰; IPA: 陰平 = 31 (row 书 fu˧˩); rhyme iə̃ as in the row's 行 ɕiə̃
   }
 };

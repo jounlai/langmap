@@ -655,6 +655,7 @@ WORDS.wing = {
     hit: "plain",
     ain: "plain",
     adx: "plain",
+    ar_tn: "janah",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1280,5 +1281,6 @@ WORDS.wing = {
     hit: ["𒁁𒋻", "patːar"],  // English Wiktionary Hittite (via kaikki.org Hittite extract; Kloekhorst-based etymologies), 𒁁𒋻 "𒁁𒋻 (pát-tar /pattar/) noun # wing # feather; from PIE *péth₂r̥" https://en.wiktionary.org/wiki/𒁁𒋻; IPA: source /pattar/; geminate written ː as the row's 𒊭𒀀𒀝𒆠 saːkːi
     ain: ["テックㇷ゚", "tekkup"],  // 田村すゞ子『アイヌ語沙流方言辞典』1996 + 萱野茂『萱野茂のアイヌ語辞典』1996, both via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru dialect) "tekkup テックㇷ゚ 【名】[概][tek-kup 手・(?)][動物](鳥の)翼。☆参考 羽は rap ラㇷ゚､ 尾羽は ois オイㇱ。{E: a wing.}（出典：田村、方言：沙流）; tekkup テックㇷ゚【tek-kup】翼，羽．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/search/word; IPA: Tamura's romanization tekkup, written letter for letter in the row's style (row ラㇷ゚ rap). Tamura separates rap 'feather' from tekkup 'wing', so this does not clash with the feather cell.
     adx: ["གཤོག་པ", "ɕoχkwa"],  // fr.wiktionary 'ɕoχ kwa' (amdo, parler de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992) "ɕoχ kwa — Du tibétain gɕog pa. # Aile. Forme du parler de Xiahe. (Arik: ɣɕok kwa)" https://fr.wiktionary.org/wiki/ɕoχ_kwa; IPA: Huang Bufan's Xiahe transcription, written without the space. -χkwa matches the row's ལག་པ laχkwa and ཐག་པ tʰaχkwa. The spelling is the etymon gɕog pa that the entry gives.
+    ar_tn: ["جناح", "ʒnaːħ"],  // derja.ninja (Tunisian Arabic), wing "wing جْنَاحْ jna7 — 'a pigeon ... with a broken wing' عندها جناح مكسّر" https://derja.ninja/search?search=wing&script=english; IPA: vocalized جْنَاحْ (Tunisian ج = ʒ, 7 = ħ)
   }
 };

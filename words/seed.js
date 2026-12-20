@@ -587,6 +587,9 @@ WORDS.seed = {
     ja_heian: "tanay",
     ain: "plain",
     wic: "plain",
+    ff: "plain",
+    pcm: "sediz",
+    ln: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1141,5 +1144,8 @@ WORDS.seed = {
     ja_heian: ["種", "tane"],  // 精選版 日本国語大辞典 (kotobank) たね【種】 "たね【種】〘名詞〙① 草木の発芽のもとになるもの。種子。[初出の実例]「…上に種(たね)蒔き…」(万葉集 一二・二九九九)… 「大和歌は人の心をたねとして」(古今和歌集 仮名序)" https://kotobank.jp/word/種-76661; IPA: kana たね read directly
     ain: ["ピ", "pi"],  // 田村『アイヌ語沙流方言辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "pi ピ【名】[概](所は piye(he)) 小石､ (果物など)の種。☆参考 …畑にまく種は tane タネ。{E: a pebble; a small stone; a seed.}" https://ainugo.nam.go.jp/dic; IPA: romanization pi, letter-for-letter
     wic: ["nikiːsʔa", "nikiːsʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 20 "niki:sʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: row rules (ː, ʔ kept; nothing to convert)
+    ff: ["aawdi", "aːwdi"],  // en.wiktionary aawdi (refs Bah 2014, Mukoshy 2014, Niang 1997, Osborn et al 1993, Taylor 1932) "aawdi (ndi class, pl. aawɗi) # seed (that which is sown or planted); from the root aaw- 'sowing'" https://en.wiktionary.org/wiki/aawdi; IPA: Fula spelling letter for letter, doubled vowel long
+    pcm: ["seed", "sid"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "Make una nor plant two difren seed for one whole" https://ebible.org/find/details.php?id=pcm; IPA: Naija phonemics, no vowel length
+    ln: ["mbóto", "mbóto"],  // Freelang Lingala-English online dictionary "seed | bopó; seed | mbóto; seed | nyä" https://www.freelang.net/online/lingala.php; IPA: Spelling with tone mark kept, as row (lopóso lopóso)
   }
 };

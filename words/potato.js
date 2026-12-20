@@ -689,6 +689,7 @@ WORDS.potato = {
     pnt: "truffle",
     ho: "papa",
     ie: "papa",
+    ar_tn: "papa",
   },
   family2: {
     zh_tw: "yangyu",
@@ -1366,5 +1367,6 @@ WORDS.potato = {
     pnt: ["καρτόφ", "karˈtof"],  // el.wiktionary καρτόφ (Pontic section) "καρτόφ ... {{ΔΦΑ|pnt|kaɾˈtɔf}} ... λαχανικό: η πατάτα; < Russian картоф" https://el.wiktionary.org/wiki/καρτόφ; IPA: Wiktionary IPA kaɾˈtɔf, normalised to the row's broad style (r, o)
     ho: ["poteta / mose", "poteta / mose"],  // A Dictionary of Police Motu (1961) "poteta: potato / mose: potato (sweet potato is separately kaema)" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row; poteta from English potato
     ie: ["potate", "poˈtate"],  // Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue p) "POTATO -- potate, terr-pom" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_p; IPA: Stress on the vowel before the last consonant (chocolate ʃokoˈlate)
+    ar_tn: ["بطاطا", "batˤaːtˤa"],  // Peace Corps English-Tunisian Arabic Dictionary (1977) "POTATO (2) n.f.coll. (baTa:Ta)" https://archive.org/details/micro_IA41153333_0625; IPA: Source transcription; T = emphatic tˤ
   },
 };

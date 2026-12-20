@@ -521,6 +521,9 @@ WORDS.cockroach = {
     kl: "kakkerlak",
     rar: "plain",
     lep: "plain",
+    so: "plain",
+    om: "plain",
+    ff: "plain",
   },
   family2: {
     fr: "latin",
@@ -998,5 +1001,8 @@ WORDS.cockroach = {
     kl: ["kakerlakki", "kakeʁlakːi"],  // Oqaasileriffik Greenlandic-English Dictionary 2018; Oqaatsit 1997 "kakerlakki — taggit — cockroach; kakerlakki — kakerlak(ken)" https://ordbog.gl/; IPA: regular orthography, row style r before l = ʁl (qimerlut → qimeʁlut), kk = kː
     rar: ["kararū", "kaɾaɾuː"],  // POLLEX-Online, Rarotongan reflex of PN *KAKALA-LUU (Buse 1995) "PN.KAKALA-LUU | Kararuu | Cockroach | (Bse)" https://pollex.eva.mpg.de/language/rarotongan/; IPA: regular orthography; r = ɾ, long vowel with macron as in row
     lep: ["ᰊᰪᰵᰌᰬᰲ", "tɯŋder"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰊᰪᰵᰌᰬᰲ "ᰊᰪᰵᰌᰬᰲ \tɯŋ.der\ (lepcha, nom) — Blatte, cafard." https://fr.wiktionary.org/wiki/ᰊᰪᰵᰌᰬᰲ; IPA: pronunciation stated in the entry
+    so: ["baranbaro", "baranbaro"],  // Zorc & Osman, Somali-English Dictionary (revised ed.) "baranbaro (/da) n6-f cockroach" https://archive.org/details/somali-english-dictionary-revised; IPA: regular Somali orthography (row style)
+    om: ["bararii", "barariː"],  // Comprehensive Oromo-English Dictionary (2004) "bararii n cockroach" https://archive.org/details/oromoo-coed; IPA: Qubee orthography
+    ff: ["ñemetewal", "ɲemetewal"],  // Bettison, Pular-English Dictionary (2005) "ñemetewal n. cockroach. Proverb: Si cula naatii ñemete yaltay. ... Class: ngal. Pl: ñemeteeje" https://archive.org/details/pular-english-dictionary; IPA: Fula orthography ñ=ɲ
   },
 };

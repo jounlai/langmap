@@ -718,6 +718,13 @@ WORDS.who = {
     txb: "kwis",
     xto: "kwis",
     zh_jiao: "shui",
+    mwr: "kwis",
+    bhb: "kwis",
+    bgc: "kwis",
+    awa: "kwis",
+    hne: "kwis",
+    mai: "kwis",
+    mag: "kwis",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1402,5 +1409,12 @@ WORDS.who = {
     txb: ["𑀓𑀼𑀲𑁂", "kuse"],  // Wiktionary Tocharian B kᵤse (alt. kuse) "Pronoun kᵤse (interrogative) who. Kᵤse [pi] ksa wesäñ kekamor ... Who [has] come to us ...?" https://en.wiktionary.org/wiki/kᵤse; IPA: transliteration kuse read letter by letter; Brahmi u and e vowel signs
     xto: ["𑀓𑀼𑀲𑁆", "kus"],  // Wiktionary Module:Swadesh/data/xto no. 11 'who' = kus; Wiktionary kᵤse 'Compare Tocharian A kus' "m[11] = {{term = "kus"}}; kᵤse: From Proto-Tocharian *kuse ... Compare Tocharian A kus" https://en.wiktionary.org/wiki/Module:Swadesh/data/xto; IPA: transliteration read letter by letter, final consonant with virama
     zh_jiao: ["谁", "ʂe˦˨"],  // English Wiktionary 'Dialectal synonyms of 誰' (Jiaoliao Mandarin: Qingdao 誰); reading from MCPDict 漢字音典 青島 table (tools/tables/output/青島.tsv) "Qingdao: 誰 / 青島.tsv: 誰 ʂe2" https://en.wiktionary.org/wiki/誰; IPA: MCPDict 青島 tone 2 = ˦˨ (checked against the row's existing cells: 58 matches, e.g. 牙 ia˦˨, 人 iə̃˦˨)
+    mwr: ["कुण", "kuɳ"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Rājasthānī Mārwāṛī "RAJASTHANI_MARWARI 111_who: kuṇ (segments k u ɳ)" https://github.com/lexibank/lsi; IPA: Source segments; ṇ = ɳ as in the row's पाणी paːɳiː
+    bhb: ["कुण", "kuɳ"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Bhīlī "BHILI 111_who: kuṇ; kōṇ (segments k u ɳ)" https://github.com/lexibank/lsi; IPA: Source segments, first form
+    bgc: ["कौण", "kɔːɳ"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Bāngarū (Haryanvi) "BANGARU 111_who: kauṇ (segments k au ɳ)" https://github.com/lexibank/lsi; IPA: Source segments [verifier: lexibank/lsi gives BANGARU kauṇ (segments k au ɳ), so the word is confirmed. LSI 'au' transliterates the letter औ, and the row writes औ as ɔː (सौ sɔː). The IPA ]
+    awa: ["को", "koː"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Eastern Hindī Awadhī "EASTERN_HINDI_AWADHI 111_who: kō (segments k oː)" https://github.com/lexibank/lsi; IPA: Source segments
+    hne: ["कोन", "koːn"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Chhattīsgaṛhī "CHHATTISGARHI 111_who: kōn (segments k oː n̪)" https://github.com/lexibank/lsi; IPA: Source segments (dental n written n as in the row's पानी paːniː)
+    mai: ["के", "keː"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Bihārī Maithilī "BIHARI_MAITHILI 111_who: kē (segments k eː)" https://github.com/lexibank/lsi; IPA: Source segments
+    mag: ["कौन / के", "kaun / keː"],  // Grierson 1928, LSI Comparative Vocabulary (lexibank/lsi), Magahī "MAGAHI 111_who: kaun; kē (segments k au n̪ / k eː)" https://github.com/lexibank/lsi; IPA: Source segments; both forms listed
   }
 };

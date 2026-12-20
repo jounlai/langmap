@@ -602,6 +602,8 @@ WORDS.rope = {
     gez: "habl",
     xqa: "plain",
     ain: "plain",
+    zh_jh: "sheng",
+    ff: "plain",
   },
   family2: {
     tl: "calis",
@@ -1176,5 +1178,7 @@ WORDS.rope = {
     gez: ["ሐብል", "ħabl"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. ḥabala "ḥabl (pl. ʾaḥbāl) 'string, cord, rope, snare ...' (ḥabla rəst 'rope serving to measure land')" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration ḥabl; ḥ → ħ as in ሐዲስ /ħaddiːs
     xqa: ["uruq", "uruq"],  // Clauson 1972, s.v. 1 uruk: 'Xak. xı uruk al-šaṭan "rope" Kaş. I 66; six o.o. translated al-ḥabl "rope, cord"' "uruk 'rope' ... Xak. xı uruk al-šaṭan 'rope' Kaş. I 66; six o.o. translated al-ḥabl 'rope, cord'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular transliteration [verifier: The word is confirmed in Clauson. The row writes back-vowel k as q (qara, qız, balıq, osruq, qurut, qulqaq), so Clauson's uruk becomes uruq /uruq.]
     ain: ["トゥㇱ", "tus"],  // 田村『アイヌ語沙流方言辞典』 via アイヌ語アーカイブ (Saru); 萱野 has tus-etupsi 縄端 "tus 1 トゥㇱ 【名】綱､ ロープ(｢ロップ｣)。tus tuy トゥㇱ トゥイ 綱が切れた｡; tus 'etupsi トゥㇱエトゥㇷ゚シ【tus-etupsi】縄端（萱野）" https://ainugo.nam.go.jp/search/word; IPA: Romanization tus; small ㇱ is a final s, as in the row's ニㇱ nis.
+    zh_jh: ["绳子", "sən˩˧ tsɿ"],  // lexibank liusinitic (Liu et al. 2007), Nanjing "Nanjing,113_rope,sən¹³⁻¹¹ tsɿ⁰,繩 子" https://github.com/lexibank/liusinitic; IPA: Citation tone 陽平 13 → ˩˧ and neutral 子 tsɿ, as the row's 孩子 xɛ˩˧ tsɿ from the same source
+    ff: ["ɓoggol", "ɓoɡːol"],  // English Wiktionary Fula 'ɓoggol' (kaikki Fula extract) "ɓoggol noun — cord, string; cable, telephone line" https://en.wiktionary.org/wiki/ɓoggol; IPA: Regular orthography: double consonant = length as row nebbam nebːam
   }
 };

@@ -640,6 +640,7 @@ WORDS.littlefinger = {
     krc: "plain",
     dtp_kzj: "plain",
     myv: "plain",
+    th_isan: "small",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1231,5 +1232,6 @@ WORDS.littlefinger = {
     krc: ["чикчина", "tʃiktʃiˈna"],  // ru.Wiktionary чикчина (Карачаево-балкарский) ""чикчина — анат. мизинец"" IPA: Regular Cyrillic reading final stress as row
     dtp_kzj: ["nanangkis", "nanaŋkis"],  // Kadazan dictionary (SIL Webonary 'kadazan') "nanangkis (little) finger jari kelengkeng" https://www.webonary.org/kadazan/; IPA: row orthography ng=ŋ
     myv: ["вежаське", "vʲeʒasʲkʲe"],  // Russian Wiktionary (kaikki ru dump), Erzya вежаське "вежаське noun: анат. мизинец" IPA: regular Erzya orthography (row коське ˈkosʲkʲe, кумажа ˈkumaʒa)
+    th_isan: ["นิ้วก้อย", "niw˧˩kɔːj˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ก้อย แปลว่า … นิ้วมือนิ้วเท้าที่เล็ก เรียก นิ้วก้อยมือ นิ้วก้อยตีน … smallest (of little finger, toe …); Typhoon: นิ้ว n i w ˧˩, ก้อย k ɔː j ˧˩" https://esan108.com/dict/view/ก้อย; IPA: Typhoon Isan dictionary IPA for each syllable
   },
 };

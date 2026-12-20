@@ -855,6 +855,8 @@ WORDS.bat = {
     rbb: "plain",
     kwa: "plain",
     maw: "plain",
+    ar_tn: "khuffash",
+    th_isan: "plain",
   },
   routes: {
     mouse: {"color":"#ea580c","emoji":"🐭","en":"a mouse or rat","ja":"ネズミ","ko":"쥐","zh":"老鼠","yue":"老鼠","vi":"con chuột","th":"หนู","id":"tikus","hi":"चूहा","de":"Maus · Ratte","fr":"souris · rat","it":"topo · ratto","es":"ratón · rata","pt":"rato","ru":"мышь · крыса","uk":"миша · щур","ar":"فأر · جرذ","he":"עכבר · חולדה","sw":"panya"},
@@ -1673,5 +1675,7 @@ WORDS.bat = {
     rbb: ["kətɔ", "kətɔ"],  // Lexibank IDS, Rumai Palaung list by Ilya Peiros (glottocode ruma1248), item 3.591 'bat' "Rumai | bat | kə.55 tɔ.51"; IPA: Phonetic transcription from the dataset. The tones (55, 51) are dropped because this row writes no tones (Ɂɛm, ŋaiɁ, kɔːn).
     kwa: ["bɨx", "bɨx"],  // Lexibank huntergatherer (Dâw, daww1239). Underlying sources: Martins 2004 and 2005 (Dâw grammar and lexicon) and Epps field notes 2013 "Dâw | bat BAT | bʉx | segments b ʉ x | eppspatiencefieldnotes2013;martins2004;martins2005"; IPA: Segments from the dataset. The source's ʉ is written ɨ, the symbol this row already uses for the high central vowel (tɨm, cɨ̌m). The source gives no tone, like the row's toneless cells cax and doɟ.
     maw: ["zunzɔŋŋu", "zunzɔŋːu"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "zunzɔŋŋu n a fruit bat, flying-fox"; IPA: Row rule ŋŋ=ŋː; the only bat word in the dictionary
+    ar_tn: ["خفاش", "xuffaːʃ"],  // Derja Ninja, search 'bat' (example under 'nocturnal') "Bats are nocturnal. — الخُفَّاشْ كَائِنَاتْ لَيْلِيَّةْ l5ouffach ka2inat layliyya; The cave has bats. — الكهف فيه الخفافيش" https://derja.ninja/search?search=bat&script=english; IPA: Vocalised الخُفَّاشْ with translit l5ouffach (5 = x)
+    th_isan: ["เจีย", "tɕia˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน "เจีย แปลว่า ค้างคาว ค้างคาวมีหลายชนิด ชนิดใหญ่เรียก เจียกา ... เจีย ภาษาอังกฤษ : bat (mammal)" https://esan108.com/dict/view/เจีย; IPA: Row rule: mid-class live syllable, no tone mark = ˨˩ (row ดี diː˨˩, ใจ tɕaj˨˩, ตา taː˨˩)
   },
 };

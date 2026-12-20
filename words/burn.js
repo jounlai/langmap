@@ -560,6 +560,10 @@ WORDS.burn = {
     zh_yuan: "plain",
     txb: "plain",
     xto: "plain",
+    mnp: "plain",
+    ko_kp: "plain",
+    tn: "plain",
+    ts: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1086,5 +1090,9 @@ WORDS.burn = {
     zh_yuan: ["燒", "ʂiau"],  // ytenx 韻典網, 中原音韻 (1324) 字 entry 燒 "燒 中原音韻燒小韻 序號3603 聲母 審 韻母 蕭豪齊一 韻部 蕭豪 聲調 陰平" https://ytenx.org/trngyan/dzih/燒; IPA: 審 = ʂ as the row's 手 ʂiəu; 蕭豪齊一 final iau as the row's 小/笑 siau; no tones
     txb: ["𑀲𑀮𑁆𑀧𑁆", "səlp"],  // English Wiktionary Tocharian B (via kaikki.org; Adams, Dictionary of Tocharian B), sälp- "sälp- verb "to burn, be on fire, blaze"" https://en.wiktionary.org/wiki/sälp-; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama)
     xto: ["𑀲𑀮𑁆𑀧𑁆", "səlp"],  // English Wiktionary Tocharian A (via kaikki.org), sälp- "sälp- verb "to burn, be on fire, blaze"" https://en.wiktionary.org/wiki/sälp-; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər; final consonant with virama)
+    mnp: ["烧", "tsʰiau˥˦"],  // en.wiktionary 燒 (Northern Min, Jian'ou pronunciation) + MCPDict 建甌 "Northern Min (Jian'ou) Kienning Colloquial Romanized: chiáu, Sinological IPA /t͡sʰiau⁵⁴/; MCPDict 建甌 燒 tsʰiau1" https://en.wiktionary.org/wiki/燒; IPA: Stated IPA ⁵⁴ written ˥˦ as the row's 灰 xo˥˦ (T1)
+    ko_kp: ["태우다", "tʰɛuda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan 55_burnintrv thaywu- ; SouthernPyongan 55_burnintrv thaywu-" https://github.com/lexibank/robbeetsaltaic; IPA: Row rule: -다 form read from Hangul (as 크다 kʰɯda)
+    tn: ["go ša", "χo ʃa"],  // en.wiktionary Tswana ša (< Proto-Bantu *-pɪ́a) "ša: # (intransitive) to burn" https://en.wiktionary.org/wiki/ša; IPA: Row rule: infinitive go = χo; š = ʃ as the row's ntša ntʃa
+    ts: ["ku tshwa", "ku tsʰwa"],  // en.wiktionary Tsonga tshwa (< Proto-Bantu *-pɪ́a) "tshwa: # to burn, to catch fire" https://en.wiktionary.org/wiki/tshwa; IPA: Row rule: infinitive ku; tsh = tsʰ as the row's ntshwa ntsʰwa
   }
 };

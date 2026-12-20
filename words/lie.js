@@ -538,6 +538,14 @@ WORDS.lie = {
     cop: "plain",
     ofs: "legh",
     el_kath: "plain",
+    ar_tn: "plain",
+    so: "plain",
+    om: "plain",
+    acw: "plain",
+    ar_iq: "plain",
+    ny: "plain",
+    skr: "plain",
+    st: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1045,5 +1053,13 @@ WORDS.lie = {
     cop: ["ⲛⲕⲟⲧⲕ", "ənkotək"],  // Coptic Dictionary Online (TLA) C2458 ⲛⲕⲟⲧⲕ "ⲛⲕⲟⲧⲕ V 'sleep; lie down'"; IPA: Same word and IPA as the row's sleep cell ⲛⲕⲟⲧⲕ /ənkotək/
     ofs: ["lidza", "ˈlidza"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_l.html), s.v. lidza "lidza 70 und häufiger, afries., st. V. (5): nhd. liegen, belegen sein (V.), getötet sein (V.), sterben, ruhen; ne. lie (V.) (1); Hw.: vgl. ae. licgan, ahd. liggen" https://www.koeblergerhard.de/afries/afries_l.html; IPA: Row verb infinitive in -a (eta, drinka); dz read as affricate as row tz -> ts (tzīse /ˈtsiːze/)
     el_kath: ["κατακλίνομαι", "kataˈklinome"],  // LSJ via Logeion κατακλίνω, Pass.: 'generally, lie down ... lie in bed'; el.wiktionary κατακλίνομαι 'πέφτω στο κρεβάτι για ύπνο' "κατακλίνομαι: ρήμα - πέφτω στο κρεβάτι για ύπνο" https://el.wiktionary.org/wiki/κατακλίνομαι; IPA: Modern Greek reading of the learned form, -αι = e as row κοιμῶμαι /ciˈmome/, ἔρχομαι /ˈerxome/ [verifier: The el.wiktionary stub alone glosses 'go to bed to sleep', which is closer to sleep. LSJ gives the passive meaning 'lie down' directly, so I added it as the mai]
+    ar_tn: ["تمدّ", "tmad"],  // Peace Corps English-Tunisian Arabic Dictionary (1977), p.222 "Lie down (to) v. (itmadd) (tmadd) ex: I'm going to lie down on the bed. (bish nitmadd 3alfarsh)" https://archive.org/details/ERIC_ED183017; IPA: dictionary transcription tmadd (perfect 3sg, like the row's sleep رقد rqad); the OCR shows single d, gemination from root m-d-d, so a verifier should check the scan [verifier: Page scan shows 'Lie down (to)(3) v. (itmad) اِتْمَدّ (tmad) تْمَدّ; ex: bish nitmad 3alfarsh'. The Arabic spelling has a shadda, but the transcription gives a ]
+    so: ["jiifso", "dʒiːfso"],  // Zorc & Osman, Somali-English Dictionary "jiifso (jiifsaday) v3a= lie down, go to bed" https://archive.org/details/somali-english-dictionary-revised; IPA: orthography j=dʒ, ii=iː; imperative citation like the row's sit fadhiiso (also v3a)
+    om: ["ciisuu", "tʃʼiːsuː"],  // Comprehensive Oromo-English Dictionary (2004) "ciisuu iv (used of animals or persons) lie/recline dugdaan ciisee aara galfate He lay on his back and rested." https://archive.org/details/oromoo-coed; IPA: Qubee c = tʃʼ as in the row's cabbii /tʃʼabːiː/
+    acw: ["نام", "naːm"],  // English Wiktionary, Hijazi Arabic نام "Hijazi Arabic نام verb: to sleep; to lie down /naːm/" https://en.wiktionary.org/wiki/نام; IPA: Wiktionary IPA /naːm/ (same form as the row's sleep)
+    ar_iq: ["انجطل", "indʒitˤal"],  // English Wiktionary, Iraqi Arabic انجطل "acm-verb VII injiṭal / injaṭal (colloquial) # to lie down # by extension to take a nap; IPA /in.d͡ʒi.tˤal/" https://en.wiktionary.org/wiki/انجطل; IPA: Wiktionary IPA; perfect citation like the row's sleep نام
+    ny: ["kugona", "kuˈɡona"],  // Scott & Hetherwick, Dictionary of the Nyanja Language (1929) "Gona, ku-, to lie down, to sleep; ... gona fufumimba, to lie or sleep face down" https://archive.org/details/dictionaryofnyan0000scot; IPA: same verb and IPA as the row's sleep kugona /kuˈɡona/
+    skr: ["لیٹݨ", "leːʈəɳ"],  // English Wiktionary, Saraiki لیٹݨ "Saraiki لیٹَݨ, from Sanskrit लेट्यति; IPA /ˈleː.ʈəɳ/ # to lie down" https://en.wiktionary.org/wiki/لیٹݨ; IPA: Wiktionary IPA
+    st: ["ho robala", "ho rʊˈbala"],  // Casalis, English-Sotho Vocabulary (1905) "Lie, v. (to rest lengthwise) ho lula, robala, rapalla; ... to lie down, ho robala, phekama" https://archive.org/details/englishsothovoca00casauoft; IPA: same verb and IPA as the row's sleep ho robala /ho rʊˈbala/
   }
 };

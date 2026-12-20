@@ -675,6 +675,10 @@ WORDS.small = {
     gez: "plain",
     paus: "plain",
     xqa: "kicug",
+    ar_tn: "saghir",
+    mag: "chotta",
+    mai: "chotta",
+    ff: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1322,5 +1326,9 @@ WORDS.small = {
     gez: ["ንኡስ", "nəʔuːs"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. nəʾsa (archive.org djvu text) "nəʾus 'small, little, lesser, younger, minor, low (voice)'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration nəʾus [verifier: Leslau confirms nəʾus 'small, little, lesser, younger, minor, low (voice)'. The long-u row convention (ንጉሥ /nəɡuːs) makes the IPA nəʔuːs.]
     paus: ["*kedi", "kedi"],  // Austronesian Comparative Dictionary (ACD), PAN *kedi "PAN kedi small in size or amount ... Paiwan keḍi be small, little, few; Makassarese kedi small" https://acd.clld.org/cognatesets/26698; IPA: ACD reconstruction notation
     xqa: ["kičig", "kitʃiɡ"],  // Clauson 1972, s.v. kiçiğ "Xak. xi kiçiğ 'small' (al-ṣaġīr) of anything Kaş. I 390; KB kiçig oğlanığ 'a small boy' 293" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row writes č (ič-, bečin) and front-vowel g; matches otk kitʃiɡ
+    ar_tn: ["صغير", "sˤɣiːr"],  // Peace Corps English–Tunisian Arabic Dictionary (Ben Abdelkader et al. 1977), ERIC ED183017, entry SMALL "SMALL (1) 1 adj.m. (Sghiir) f. (Sghiira) [OCR: '(Sghltr)', '(Sjhitra)']" https://archive.org/details/ERIC_ED183017; IPA: Same form and IPA as the row's existing child cell صغير sˤɣiːr; the dictionary gives it directly for 'small' (homonym small/child, both senses sourced)
+    mag: ["छोट", "tʃʰoːʈ"],  // IE-CoR, Magahi SMALL "Magahi | small | choṭ | छोट | phon cʰot(ɑ) — 'One is phonological variant of the other'" https://iecor.clld.org/; IPA: Regular reading: छ = tʃʰ (row मछरी mətʃʰəriː), ओ = oː (row सोन soːn), ट = ʈ
+    mai: ["छोट", "tʃʰoːʈ"],  // IE-CoR, Maithili SMALL "Maithili | small | choṭ | छोट | phon tʃʰoʈ (also ‘short’)" https://iecor.clld.org/; IPA: IE-CoR phon, ओ written oː as in the row's रोटी roːʈiː
+    ff: ["pamaro", "pamaɾo"],  // English Wiktionary Fula 'pamaro' (kaikki Fula extract) "pamaro adj — (Pular, Maasina) small" https://en.wiktionary.org/wiki/pamaro; IPA: Regular Fula orthography, r = ɾ as row buuru buːɾu
   }
 };

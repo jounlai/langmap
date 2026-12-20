@@ -308,6 +308,7 @@ WORDS.ladybird = {
     saq: "holy",
     ko_kp: "other",
     ab: "other",
+    ar_tn: "coccinella",
   },
   routes: {
     holy: {"color":"#7c3aed","emoji":"😇","en":"Mary · God · a saint","ja":"聖母・神・聖人","ko":"성모 · 하느님 · 성인","zh":"圣母 · 上帝 · 圣人","yue":"聖母 · 上帝 · 聖人","vi":"Đức Mẹ · Chúa · thánh","th":"พระแม่ · พระเจ้า · นักบุญ","id":"Bunda Maria · Tuhan · santo","hi":"मरियम · ईश्वर · संत","de":"Maria · Gott · Heilige","fr":"Marie · Dieu · un saint","it":"Maria · Dio · un santo","es":"María · Dios · un santo","pt":"Maria · Deus · um santo","ru":"Богородица · Бог · святой","uk":"Богородиця · Бог · святий","ar":"مريم · الله · قديس","he":"מרים · האל · קדוש","sw":"Maria · Mungu · mtakatifu"},
@@ -560,5 +561,6 @@ WORDS.ladybird = {
     saq: ["nker e Nkai", "ŋker e ŋkai"],  // Samburu Dictionary (SIL Kenya, Webonary) "nker e Nkai compd. ladybird (insect)" https://www.webonary.work/samburu/?s=ladybird&search=Search; IPA: row rule nk = ŋk (cf. nkare /ŋkare); literally 'God's sheep'
     ko_kp: ["점벌레", "tɕʌmbʌlle"],  // 우리말샘, entry 점벌레 (marked 북한어) "점벌레 「001」 ‘무당벌레’의 북한어." https://opendict.korean.go.kr/search/searchResult?query=무당벌레; IPA: Regular Hangul reading. Copied the pattern of the ko row's 무당벌레 mudaŋbʌlle (벌레 = bʌlle).
     ab: ["аҵымӡ", "atsʼəmdz"],  // Multitran Russian–Abkhaz dictionary "божья коровка — zool. а-ҵымӡ ; а-нцәаижә (corabus caucasicus)" IPA: regular Abkhaz orthography in row style (ҵ = tsʼ as in аҵла atsʼla, ӡ = dz as in аӡы adzə, ы = ə)
+    ar_tn: ["كوكسينال", "kuːksiːnaːl"],  // derja.ninja (Tunisian Arabic), ladybug "ladybug كُوكْسِينَالْ kouwksiynal — الطليان يعتقدوا انو الكوكسينال تجلب الحظ" https://derja.ninja/search?search=ladybug&script=english; IPA: vocalized كُوكْسِينَالْ / transliteration kouwksiynal (ouw, iy, a+alif long); loan of French coccinelle
   },
 };

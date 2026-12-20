@@ -713,6 +713,8 @@ WORDS.smoke = {
     ofs: "raukiz",
     ko_em: "plain",
     gez: "plain",
+    th_isan: "ghwan",
+    ar_tn: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1393,5 +1395,7 @@ WORDS.smoke = {
     ofs: ["rēk", "reːk"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_r.html), s.v. rêk "rêk 6, afries., st. M. (a?, i?): nhd. Rauch; ne. smoke (N.); Hw.: vgl. an. reykr, ae. rēc, as. rôk*, ahd. rouh" https://www.koeblergerhard.de/afries/afries_r.html; IPA: Row writes Köbler's circumflex long vowel with macron (wêden -> wēden /ˈweːden/), so rêk -> rēk /reːk/
     ko_em: ["내", "nɛ"],  // 우리말어휘역사사전 (NIKL), 내 'smoke' (etymNo 1638) "내 의 옛말인 ᄂᆡ 는 15세기부터 나타난다 ... ᄂᆡ 는 이 변화를 좀 더 일찍 겪어서 16세기부터 내 로 나타나서 현재까지 이어진다 (뜻풀이: 물건이 탈 때에 일어나는 부옇고 매운 기운; 내 16·17세기 용례 있음)" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=1638; IPA: Row ㅐ = ɛ (새 /sɛ/, 개 /kɛ/)
     gez: ["ጢስ", "tʼiːs"],  // Leslau, Comparative Dictionary of Geʿez (1987), root ṭys (archive.org djvu text) "ṭys, ṭesa (yəṭis) 'smoke' (intr.) ... ʾaṭesa 'emit smoke, produce smoke'; ṭis 'smoke' (n)" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel; ejective as row ቀ /kʼ/, ፀ /tsʼ/; i long as row ጸሊም /sˤalliːm/
+    th_isan: ["ควัน", "kʰua̯n˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ควัน แปลว่า สิ่งที่มีสีดำหรือสีขาวเหมือนหมอกลอยจากของที่ไหม้ไฟ เรียก ควัน … ภาษาอังกฤษ : smoke; Typhoon: ควัน kʰ u a̯ n ˧˥˨" https://esan108.com/dict/view/ควัน; IPA: Typhoon Isan dictionary IPA
+    ar_tn: ["دخان", "duxxaːn"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "(duxxa:n) smoke, tobacco" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transliteration; source gives both senses (homonym with tobacco)
   }
 };

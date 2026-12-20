@@ -561,6 +561,10 @@ WORDS.all = {
     fro: "totus",
     zh_tang: "plain",
     ain: "plain",
+    so: "plain",
+    om: "plain",
+    rw: "plain",
+    st: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1082,5 +1086,9 @@ WORDS.all = {
     fro: ["tot", "tot"],  // en.Wiktionary tot (Old French) "tot — # all" https://en.wiktionary.org/wiki/tot; IPA: row letter-for-letter reading of closed-syllable o (dos dos)
     zh_tang: ["皆", "kəɨj"],  // English Wiktionary 皆 (Middle Chinese table; definition) "皆 (literary) all; every; everybody — 自古皆有死 ... Fanqie 古諧切 Baxter keaj ... Edwin Pulleyblank /kəɨj/" https://en.wiktionary.org/wiki/%E7%9A%86; IPA: Pulleyblank EMC as the row; same final as the row's 喈 kəɨj
     ain: ["オピッタ", "opitta"],  // 田村『アイヌ語沙流方言辞典』 + 萱野『アイヌ語辞典』 via アイヌ語アーカイブ (Saru) "opitta オピッタ 【副】(二つ以上/二人以上が)皆､ (二つでも､ たくさんでも､ 数も量も)全部。kamuy opitta カムイ オピッタ 全ての神､ 神全員。; opitta オピッタ【opitta】残らず，総体，皆，全部．（萱野）" https://ainugo.nam.go.jp/search/word; IPA: Romanization opitta. ッ is the geminate t, as in the row's ワッカ wakka.
+    so: ["dhammaan", "ɖamːaːn"],  // Zorc & Osman, Somali-English Dictionary "dhammaan (-ta) n0-f-mass entirety, the whole; [atr.] all, entire, complete" https://archive.org/details/somali-english-dictionary-revised; IPA: orthography dh=ɖ, mm=mː, aa=aː (row style)
+    om: ["hunda", "hunda"],  // Comprehensive Oromo-English Dictionary (2004); Oromo-English/English-Oromo Dictionary & Phrasebook (2017) "hunda pron (used as an object in a sentence) all ani kana hunda hin barbaadu I don't want all this. / phrasebook: all hunda" https://archive.org/details/oromoo-coed; IPA: Qubee orthography
+    rw: ["bose", "bose"],  // Iriza Kinyarwanda-English Dictionary (2006) "all abyose; bose." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: regular orthography; class-2 'all (people)' form given first-hand in the source
+    st: ["kaofela", "kaofela"],  // Casalis, English-Sotho Vocabulary (1905) "All, adj. eohle, tsohle, bohle, etc.; adv. kaofela" https://archive.org/details/englishsothovoca00casauoft; IPA: regular Sesotho orthography (invariant form, no class agreement)
   }
 };

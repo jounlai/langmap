@@ -663,6 +663,7 @@ WORDS.india = {
     vai: "greek",
     sv: "greek",
     he_mis: "persian",
+    ar_tn: "persian",
   },
   routes: {
     greek: {"color":"#2563eb","emoji":"🏛️","en":"through Greek Ἰνδία, Latin India (India, Inde, Индия)","ja":"ギリシャ語 Ἰνδία、ラテン語 India 経由（India, Inde, Индия）","ko":"그리스어 Ἰνδία, 라틴어 India를 거쳐 (India, Inde, Индия)","zh":"经希腊语 Ἰνδία、拉丁语 India（India、Inde、Индия）","yue":"經希臘文 Ἰνδία、拉丁文 India（India、Inde、Индия）","vi":"qua tiếng Hy Lạp Ἰνδία, Latin India (India, Inde, Индия)","th":"ผ่านกรีก Ἰνδία ละติน India (India, Inde, Индия)","id":"lewat Yunani Ἰνδία, Latin India (India, Inde, Индия)","hi":"यूनानी Ἰνδία, लैटिन India से होकर (India, Inde, Индия)","de":"über griechisch Ἰνδία, lateinisch India (India, Inde, Индия)","fr":"par le grec Ἰνδία, le latin India (India, Inde, Индия)","it":"attraverso il greco Ἰνδία, il latino India (India, Inde, Индия)","es":"por el griego Ἰνδία, el latín India (India, Inde, Индия)","pt":"pelo grego Ἰνδία, o latim India (India, Inde, Индия)","ru":"через греческое Ἰνδία, латинское India (India, Inde, Индия)","uk":"через грецьке Ἰνδία, латинське India (India, Inde, Индия)","ar":"عبر اليونانية Ἰνδία واللاتينية India (India, Inde, Индия)","he":"דרך היוונית Ἰνδία והלטינית India (India, Inde, Индия)","sw":"kupitia Kigiriki Ἰνδία, Kilatini India (India, Inde, Индия)"},
@@ -1267,5 +1268,6 @@ WORDS.india = {
     vai: ["ꔤꔺꕩ", "indija"],  // CLDR common/main/vai.xml (+ vai_Latn.xml) https://github.com/unicode-org/cldr/blob/main/common/main/vai.xml.
     sv: ["Indien", "ˈɪnːdiɛn"],  // en.Wiktionary Swedish entry Indien 'India (a country in South Asia)'; sv.Wiktionary Indien 'stat i södra Asien'; Lexin (Språkrådet/KTH) Indien, pronunciation [ịn:dien] (stress on the first syllable, long n); from Latin India, Greek Ἰνδία, as row de/da Indien
     he_mis: ["הודו", "hodu"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli, Yerushalmi and Midrashic Literature, entry הוֹדוּ I (via Sefaria lexicon API) "הוֹדוּ I (pr. n.) India. Targ. Zeph. III, 10 (h. text כּוּשׁ); v. הִנְדְּיָא.—Esth. R. to I, 1; Meg. 11ᵃ; a. e." https://www.sefaria.org/api/words/%D7%94%D7%95%D7%93%D7%95; IPA: Jastrow's vocalization הוֹדוּ gives /hodu/. Rabbinic plene spelling, unpointed like the row's other cells (מים /majim).
+    ar_tn: ["الهند", "lhind"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "INDIA (lhind) INDIAN n.m. (hindi) f. (hindiyya) pl. (hnu:d)" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transliteration (article l- as the row's ليونان ljuːnaːn)
   },
 };

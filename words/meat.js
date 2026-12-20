@@ -751,6 +751,8 @@ WORDS.meat = {
     pban: "nyama",
     xto: "plain",
     sog: "plain",
+    ar_sd: "lahm",
+    skr: "gawsta",
   },
   family2: {
     tl: "caro",
@@ -1482,5 +1484,7 @@ WORDS.meat = {
     pban: ["*-nyàmà", "-ɲàmà"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 3180 "MAIN 3180 *nyàmà LL N 9/10 animal; meat — zones A B C D E F G H J K L M N P R S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: ny = ɲ as the row (*-nyóa -ɲóa)
     xto: ["𑀰𑁆𑀯𑀸𑀮𑁆", "ɕwaːl"],  // IE-CoR, Tocharian A, 'meat' "śwāl | ɕwal | Synchronically gerundive of /śwā-/ 'eat', hence 'meat' < *'that which can be eaten'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: ś = ɕ, ā = aː as row (𑀰𑀯𑁆 ɕəw)
     sog: ["yʾty", "jaːteː"],  // IE-CoR, Sogdian, 'meat' "yātē | i̯aːteː | yʾty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, i̯ written j as the row (yxnw jaxn)
+    ar_sd: ["لحم", "laħm"],  // Amery, English-Arabic Vocabulary ... Anglo-Egyptian Sudan (1905) "Meat. Lahm — , Boiled Saliga" https://archive.org/details/englisharabicvoc00ameriala; IPA: source transliteration Lahm
+    skr: ["گوشت", "ɡoːʃt"],  // English Wiktionary, Saraiki گوشت "Saraiki گوشت, borrowed from Classical Persian; IPA /ɡoːʃt̪/ Noun # meat" https://en.wiktionary.org/wiki/گوشت; IPA: Wiktionary IPA in row style
   }
 };

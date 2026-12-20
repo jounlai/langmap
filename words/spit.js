@@ -495,6 +495,12 @@ WORDS.spit = {
     gez: "plain",
     cop: "plain",
     ain: "plain",
+    tn: "plain",
+    rw: "plain",
+    pcm: "spaetan",
+    mwr: "thukk",
+    ny: "plain",
+    wo: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -950,5 +956,11 @@ WORDS.spit = {
     gez: ["ወረቀ", "warakʼa"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. waraqa (archive.org djvu text) "waraqa (yawraq, yəraq) 'spit'; raqat 'spitting'; rəq 'spittle'; marəq 'spittle, sputum, saliva'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Row cites verbs in the perfect (በልዐ, ወቀረ /wakʼara/); ቀ = kʼ as row
     cop: ["ⲛⲉϫⲧⲁϥ", "netʃtaf"],  // Coptic Dictionary Online, entry C4733 (Sahidic) "ⲛⲉϫⲧⲁϥ (S), V, 'spit' (lit. 'throw spittle'; cf. C4734 ϩⲓⲑⲁϥ 'spit', Crum 453a)" https://coptic-dictionary.org/entry.cgi?tla=C4733; IPA: Row conventions ϫ -> tʃ (ϫⲓⲥⲉ /tʃiːsə/), ϥ -> f (ⲥⲛⲟϥ /snof/)
     ain: ["トㇷ゚セ", "topse"],  // 萱野茂のアイヌ語辞典 (Saru), via アイヌ語アーカイブ "topse トㇷ゚セ 【top-se】 唾する，唾を吐く．（出典：萱野、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword
+    tn: ["go kgwa mathe", "χo kχʰwa matʰe"],  // Matumo, Setswana-English-Setswana Dictionary (Botswana Book Centre 1993, 4th ed. of Brown) "spit v.i. AND v.t, kgwa mathe; ... | kgwa v.s.simp., expectorate; spit out. | spittle N. mathe" https://archive.org/details/setswana-en; IPA: Row rule: infinitive go = χo (go ja χo dʒa), kg = kχʰ (kgololesego kχʰololeseχo), th = tʰ
+    rw: ["gucira", "ɡutʃiɾa"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006) "gucira v. spit; expectorate; spew | spit igikororwa; gucira." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Same spelling rule as rn gucira ɡutʃiɾa (c = tʃ, r = ɾ)
+    pcm: ["spit", "spit"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "Jesus spit for di man eye kon tosh am" https://ebible.org/find/details.php?id=pcm; IPA: Letter for letter in Naija phonemics
+    mwr: ["थूकणौ", "tʰuːkɳɔ"],  // en.wiktionary थूकणौ (Marwari), ref. Rajasthani-Hindi-English dictionary p.161 "Marwari verb थूकणौ (thūkṇau) # to spit; from Prakrit थुक्कइ" https://en.wiktionary.org/wiki/थूकणौ; IPA: Source romanisation thūkṇau; note row's other infinitives are spelled -णो (खाणो), the source writes -णौ
+    ny: ["kulavula", "kulavula"],  // Freelang Chichewa-English online dictionary; Scott & Hetherwick, Dictionary of the Nyanja Language (1929) "spit | -lavula | Scott 1929: Labvula, ku, to spit, to spit out; ku labvula mate, to spit out one's spittle" https://www.freelang.net/online/chichewa.php; IPA: Row infinitive ku- (kudya kudja); letter for letter
+    wo: ["tufli", "tufli"],  // Freelang Wolof-English online dictionary "to spit | tufli" https://www.freelang.net/online/wolof.php; IPA: Regular Wolof spelling letter for letter
   }
 };

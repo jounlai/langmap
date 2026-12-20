@@ -720,6 +720,11 @@ WORDS.leaf = {
     ave: "walkas",
     xto: "plain",
     hit: "plain",
+    ar_sd: "waraq",
+    arq: "waraq",
+    mai: "parnam",
+    mwr: "parnam",
+    skr: "patra",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1412,5 +1417,10 @@ WORDS.leaf = {
     ave: ["𐬬𐬀𐬭𐬆𐬐𐬀", "varəka"],  // IE-CoR, Avestan: Younger, 'leaf' "varəka | u̯arka | 𐬬𐬀𐬭𐬆𐬐𐬀 | Gen. varəkahe (only attested in the Frahang ī ōīm F 395)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: row reads 𐬆 as ə (𐬨𐬆𐬭𐬆𐬖𐬀 mərəɣa) and 𐬬 as v; attested only in the Frahang glossary
     xto: ["𑀧𑀮𑁆𑀢𑁆", "pəlt"],  // IE-CoR, Tocharian A, 'leaf' "pält | plt | pɨlt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: ä = ə as row; cognate of TB pilta in the row
     hit: ["𒁇𒀸𒁺𒍑", "parsdus"],  // IE-CoR, Hittite, 'leaf' (citing CHD P 190-191) "paršdu- | native pár-aš-du-uš | Cf. CHD P 190-191 s.v. (GIŠ)paršdu- 'leaf, foliage'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: signs BAR(pár)-aš-du-uš; š = s as row; nom. sg.
+    ar_sd: ["ورقة", "waraɡa"],  // Amery, English-Arabic Vocabulary ... Anglo-Egyptian Sudan (1905) "Leaf. Waraga. Safaga." https://archive.org/details/englisharabicvoc00ameriala; IPA: source transliteration Waraga
+    arq: ["ورقة", "wərqa"],  // Paulmier, Dictionnaire français-arabe (idiome parlé en Algérie), 1872 "FEUILLE d'arbre, ورقة ouerk'a pl. ... coll. ouerk', s. f." https://archive.org/details/AAlexandrina-144580; IPA: source transcription ouerk'a (k' = qaf); short vowel as ə in the row's style
+    mai: ["पान", "paːn"],  // English Wiktionary, Maithili पान "Maithili पान, from Sanskrit पर्ण; IPA /paːn/; Noun # leaf" https://en.wiktionary.org/wiki/पान; IPA: Wiktionary IPA
+    mwr: ["पान", "paːn"],  // English Wiktionary, Marwari पान "Marwari पान # leaf; IPA /pan/" https://en.wiktionary.org/wiki/पान; IPA: Wiktionary gives /pan/; written with the row's aː for आ (पाणी /paːɳiː/)
+    skr: ["پترا", "pətɾaː"],  // English Wiktionary, Saraiki پترا "Saraiki پَترا, from Sanskrit पत्त्र; IPA /pət̪.ɾaː/ Noun # leaf" https://en.wiktionary.org/wiki/پترا; IPA: Wiktionary IPA in row style
   }
 };

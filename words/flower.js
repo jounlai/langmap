@@ -711,6 +711,8 @@ WORDS.flower = {
     paus: "buna",
     gez: "plain",
     el_kath: "plain",
+    th_isan: "plain",
+    ar_tn: "plain",
   },
   family2: {
     ku: "gul",
@@ -1392,5 +1394,7 @@ WORDS.flower = {
     paus: ["*buŋa", "buŋa"],  // Austronesian Comparative Dictionary (acd.clld.org), cognateset 25826 "PAN *buŋa 'flower, blossom' - Kanakanabu buŋa-buŋa 'flower'; PMP buŋa 'flower, blossom; to flower, bear flowers'" https://acd.clld.org/cognatesets/25826; IPA: Row convention: reconstruction without asterisk
     gez: ["ጽጌ", "sˤəɡeː"],  // Leslau, Comparative Dictionary of Geʿez (1987), root ṣgy (archive.org djvu text) "ṣəge (pl. ṣəgeyāt, ṣəgayat) 'flower, bloom'; (ṣəge rada 'rose'); (ṣəge dəngʷəllāt 'lily'); Amh. ṣəgge 'flower'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Row ṣ = sˤ (ጸሊም /sˤalliːm/, መጽሐፍ /masˤħaf/); e long as row ቤት /beːt/
     el_kath: ["ἄνθος", "ˈanθos"],  // LSJ via Logeion (also el.wiktionary άνθος) "ἄνθος (A), ους, τό ... blossom, flower, πέτονται ἐπʼ ἄνθεσιν εἰαρινοῖσιν Il. 2.89" https://logeion.uchicago.edu/ἄνθος; IPA: Modern Greek reading of the learned spelling as the row (φλοιός /fliˈos/, νέφος /ˈnefos/); θ = θ
+    th_isan: ["ดอก", "dɔːk̚˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ดอก แปลว่า สิ่งที่ผลิออกจากต้นหรือกิ่งเรียก ดอก เช่น ดอกมี้ ดอกม่วง ดอกจำปา … ภาษาอังกฤษ : flower; Typhoon: ดอก d ɔː k̚ ˨" https://esan108.com/dict/view/ดอก; IPA: Typhoon Isan dictionary IPA
+    ar_tn: ["نوّارة", "nawwaːra"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "FLOWER (2) n.m.coll. (nawwa:r) n.f.sg. (nawwa:ra) pl. (nawwa:ra:t)" https://archive.org/details/ERIC_ED183017; IPA: Dictionary's phonemic transliteration (singular, like the row's ورقة warqa)
   }
 };

@@ -868,6 +868,7 @@ WORDS.window = {
     bnn: "plain",
     ch: "wind",
     zh_jiao: "chuang",
+    th_isan: "plain",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1689,5 +1690,6 @@ WORDS.window = {
     bnn: ["tungkul", "tuŋkul"],  // 原住民族語言線上詞典, 郡群布農語 "tungkul = 窗戶 (also siul, vanaas)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng→ŋ
     ch: ["bintåna", "binˈtɑna"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter B "bintåna n. window" https://natibunmarianas.org/b/; IPA: regular orthography, penultimate stress
     zh_jiao: ["窗", "tʂʰuaŋ˨˩˧"],  // en.wiktionary dialectal synonyms of 窗戶 (Qingdao row) + MCPDict 青島 reading "Dialectal synonyms of 窗戶 'window': Qingdao: 窗; MCPDict 青島: 窗 tʂʰuaŋ1" https://en.wiktionary.org/wiki/窗戶; IPA: Tone 1 is written ˨˩˧, as in the row's 天 tʰiã˨˩˧ (天 tʰiã1).
+    th_isan: ["ป่องเอี้ยม", "pɔːŋ˦ʔia̯m˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (อีสานร้อยแปด) + Typhoon Isan phonetic dictionary "ป่องเอี้ยม [ป่อง-เอี้ยม] แปลว่า หน้าต่าง; Typhoon: ป่อง p ɔː ŋ ˦" https://esan108.com/dict/view/ป่องเอี้ยม; IPA: ป่อง from Typhoon; เอี้ยม by the row's rule mid-class + mai tho = ˧˩ (อ้าย ʔaːj˧˩), diphthong ia̯ as in Typhoon
   },
 };

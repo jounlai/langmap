@@ -808,6 +808,10 @@ WORDS.woman = {
     xto: "gwen",
     kaw: "plain",
     wic: "plain",
+    mag: "plain",
+    mwr: "plain",
+    skr: "plain",
+    bgc: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1591,5 +1595,9 @@ WORDS.woman = {
     xto: ["𑀰𑀁", "ɕəm"],  // English Wiktionary Tocharian A (via kaikki.org), śäṃ "śäṃ noun # woman # wife; from Proto-Tocharian *ćänā < PIE *gʷḗn; compare Tocharian B śana" https://en.wiktionary.org/wiki/śäṃ; IPA: Brahmi spelled from the transliteration as in the row (ä = inherent vowel, IPA ə as 𑀢𑀭𑁆𑀓𑀭𑁆 tərkər); ṃ = anusvara, IPA m as the row's 𑀢𑁆𑀲𑁂𑀁 tsem
     kaw: ["ꦮꦢ꧀ꦮꦤ꧀", "wadwan"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2166:4 "wadwan, wadon 2166:4 woman, female; nṛpa wadon queen" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wadwan; IPA: Old Javanese romanization read letter for letter; Javanese script with pangkon/pasangan like the row's ꦄꦩꦔꦤ꧀
     wic: ["kaːhiːkʔa", "kaːhiːkʔa"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 13 "ka:hi:kʔa" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: Wichita practical transcription read by the row's rules (ː length, ʔ); no c/r/y to convert
+    mag: ["मेहरारू", "meɦraːruː"],  // en.wiktionary Magahi 𑂧𑂵𑂯𑂩𑂰𑂩𑂴 (Devanagari मेहरारू), ref. CDIAL mahilārūpa 9936 "{{head|mag|noun|tr=mehrārū|Devanagari|मेहरारू}} # woman # wife" https://en.wiktionary.org/wiki/𑂧𑂵𑂯𑂩𑂰𑂩𑂴; IPA: Transliteration mehrārū by the row's rule (h = ɦ as पहाड़ pəɦaːɽ)
+    mwr: ["लुगाई", "luɡaːiː"],  // en.wiktionary Marwari लुगाई (further reading: Webonary Marwari, Charans, Lalas 2013) "लुगाई: # wife # woman" https://en.wiktionary.org/wiki/लुगाई; IPA: Regular Devanagari reading in the row's style (ई = iː as पाणी paːɳiː)
+    skr: ["تریمت", "tɾeːmɪt"],  // en.wiktionary Saraiki تریمت, ref. CDIAL *strīmātrī 13735a "{{head|skr|noun|g=f|head=تریمِت|tr=tremit|head2=ترِیمَت|tr2=trīmat}} # woman" https://en.wiktionary.org/wiki/تریمت; IPA: Transliteration tremit of the vocalised head تریمِت, in the row's style (ɾ, eː, ɪ)
+    bgc: ["बीर", "biːr"],  // en.wiktionary Haryanvi बीर "बीर (Etymology 1): # woman, lady # wife" https://en.wiktionary.org/wiki/बीर; IPA: Regular Devanagari reading (ी = iː)
   }
 };

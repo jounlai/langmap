@@ -695,6 +695,7 @@ WORDS.grass = {
     he_mis: "plain",
     paus: "plain",
     ain: "plain",
+    ko_kp: "phul",
   },
   family2: {
     pt: "plain",
@@ -1360,5 +1361,6 @@ WORDS.grass = {
     he_mis: ["עשב", "ˈʕesev"],  // Jastrow (Sefaria lexicon) s.v. עֵשֶׂב "עֵשֶׂב (b. h.) herb, plant, grass. Gen. R. s. 10 ... Kil. V, 7"; IPA: Row convention: segholate stress and spirant b→v as ספר /ˈsefer/, כלב /kelev/; ע→ʕ as עוף /ʕof/
     paus: ["*Cemel", "Cemel"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org; CLDF lexibank/acd), cognate set 29899 "PAN *Cemel "grass, herbs; medicine"" https://acd.clld.org/cognatesets/29899; IPA: IPA: row copies the reconstruction letters (as *qabu → qabu)
     ain: ["キナ / ムン", "kina / mun"],  // 田村『アイヌ語沙流方言辞典』 + 萱野『アイヌ語辞典』 via アイヌ語アーカイブ (Saru) "kina キナ 【名】[植物]草。(田村); kina キナ【kina】草，雑草，山菜．（萱野）; mun ムン 【名】[植物] ①草､ 雑草。(一般的に､ 物体としての草。cikuni チクニ《木》に対する｡)（田村）" https://ainugo.nam.go.jp/search/word; IPA: Romanizations kina and mun. Both are everyday words for grass and both are in Tamura, so the cell gives two words, A / B.
+    ko_kp: ["풀", "pʰul"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan 145_grassn phwul ; SouthernPyongan 145_grassn phwul" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading as the row's 물 mul / 불 pul
   }
 };

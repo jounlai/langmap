@@ -652,6 +652,11 @@ WORDS.long = {
     hai: "plain",
     ojp: "nanka",
     ain: "plain",
+    ar_sd: "tawil",
+    ar_tn: "tawil",
+    rw: "plain",
+    arq: "tawil",
+    bho: "lamba",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1278,5 +1283,10 @@ WORDS.long = {
     hai: ["jáng", "dʒáŋ"],  // Lachler, Dictionary of Alaskan Haida (Giellatekno dict-hdn-eng); Wiktionary 'long' translations list Haida jáng "<l pos="V">jáng</l> <lc>v</lc> for S (sg) to extend far in one dimension relative to others (be long, tall, high)"; IPA: Row rule: j → dʒ (juuyáay → dʒuːjɑ́ːj), ng → ŋ
     ojp: ["長し", "naɡasi"],  // 精選版 日本国語大辞典 (kotobank) なが・い【長・永】 (文語 なが・し) "① 空間的に連続している線状的なものについて、一方の端から他方の端までのへだたりが、相対的に大きいさま。[初出の実例]「人皆は今は長 (ながし) とたけと言へど…」(万葉集（8C後）二・一二四)" https://kotobank.jp/word/長い; IPA: Row writes adjectives in -し with kanji (黒し /kurosi/, 寒し /samusi/); g as ɡ as row (kapiɡo)
     ain: ["タンネ", "tanne"],  // 田村『アイヌ語沙流方言辞典』 and 萱野『アイヌ語辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru) "tanne タンネ【自動】長い。to tanne ト タンネ 日が長い。☆対語 takne タㇰネ。{E: to be long.} / 萱野: tanne タンネ 長い．" https://ainugo.nam.go.jp/dic; IPA: romanization tanne, letter-for-letter
+    ar_sd: ["طويل", "tˤawiːl"],  // Amery, English-Arabic Vocabulary ... Anglo-Egyptian Sudan (1905) "Long. طويل Tawil" https://archive.org/details/englisharabicvoc00ameriala; IPA: source transliteration Tawil, emphatic ṭ and long ī from the Arabic spelling
+    ar_tn: ["طويل", "tˤwiːl"],  // Ben Abdesselem, Ayed & Naouar, Peace Corps English-Tunisian Arabic Dictionary (1977) "LONG (1) adj.m. (Twi:l) f. (Twi:la) pl. (Twa:l) ex: She is wearing a long dress." https://archive.org/details/ERIC_ED183017; IPA: dictionary transcription Twi:l (T = emphatic, : = long)
+    rw: ["kirekire", "kiɾekiɾe"],  // Iriza Kinyarwanda-English Dictionary (2006) "kirekire adj. long; lengthy;" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: orthography r=ɾ
+    arq: ["طويل", "tˤwil"],  // Paulmier, Dictionnaire français-arabe (idiome parlé en Algérie), 1872 "Long (adjectif), qui a de la longueur ou de la durée, طويل touil, f. طويلة touila pl. com. طوال toual." https://archive.org/details/AAlexandrina-144580; IPA: source transcription touil; row writes no length marks (mliħ)
+    bho: ["लमहर / लाम", "ləmɦəɾ / laːm"],  // English Wiktionary, Bhojpuri 𑂪𑂧𑂯𑂩 (Devanagari लमहर) and 𑂪𑂰𑂧 (Devanagari लाम) "{{head|bho|adjective|Devanagari|लमहर}} # long (of objects, duration, etc); 𑂪𑂰𑂧 {{head|bho|adjective|Devanagari|लाम}} # long (from Sanskrit लम्ब; CDIAL 10951)" https://en.wiktionary.org/wiki/𑂪𑂧𑂯𑂩; IPA: regular Devanagari reading as in the row (भरल /bʱəɾəl/)
   }
 };

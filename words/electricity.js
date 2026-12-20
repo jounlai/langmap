@@ -455,6 +455,7 @@ WORDS.electricity = {
     krl: "spark",
     lad: "amber",
     chy: "plain",
+    ff: "flow",
   },
   family2: {
     am: "flow",
@@ -880,6 +881,7 @@ WORDS.electricity = {
         krl: "own",
         lad: "loan",
         chy: "plain",
+        ff: "loan",
       },
       family2: {
         de: "shift",
@@ -1301,6 +1303,7 @@ WORDS.electricity = {
         krl: "plain",
         lad: "elektr",
         chy: "plain",
+        ff: "korent",
       },
       family2: {
         am: "korent",
@@ -1726,5 +1729,6 @@ WORDS.electricity = {
     krl: ["šähkö", "ˈʃæhkø"],  // VepKar Open corpus dictionary, Karelian Proper lemma 75326 "šähkö язык: карельский: собственно карельское наречие ... русский: электричество Примеры (35)" http://dictorpus.krc.karelia.ru/ru/dict/lemma/75326; IPA: regular orthography, š→ʃ as row (mušta ˈmuʃtɑ)
     lad: ["elektrisita", "elektɾisita"],  // Diksionario de Ladinokomunita (Orgun & Tinoco) "elektrisita: electricity." https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular orthography
     chy: ["nonomaʼéhoʼota", "nonomaʔéhoʔota"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org; also English Wiktionary 'electricity' translation table "nonoma'ého'ota ni. electricity. See: ho'ota 2 ; nonóma'e. Category: new." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule (ʼ → ʔ)
+    ff: ["kuuran", "kuːɾan"],  // English Wiktionary Fula 'kuuran' (kaikki Fula extract) "kuuran noun — electrical current, power. From French courant." https://en.wiktionary.org/wiki/kuuran; IPA: Regular orthography: doubled vowel = length, r = ɾ
   }
 };

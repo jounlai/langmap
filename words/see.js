@@ -678,6 +678,8 @@ WORDS.see = {
     txb: "plain",
     xto: "plain",
     xqa: "kor",
+    om: "plain",
+    skr: "drksati",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1335,5 +1337,7 @@ WORDS.see = {
     txb: ["𑀮𑀓𑁆", "lək"],  // Wiktionary läk- (Tocharian B section); Swadesh/data/txb no. 101 'see' "Tocharian B ... From Proto-Tocharian, probably from PIE *leǵ- ... Verb läk- to see" https://en.wiktionary.org/wiki/läk-; IPA: ä = ə, written with the inherent vowel as row
     xto: ["𑀮𑀓𑁆", "lək"],  // Wiktionary läk- (Tocharian A section) "Tocharian A ... Cognate to Tocharian B läk-. Verb läk- to see; to look at; to catch sight of" https://en.wiktionary.org/wiki/läk-; IPA: ä = ə written with inherent vowel as row (tärkär 𑀢𑀭𑁆𑀓𑀭𑁆 /tərkər)
     xqa: ["kör-", "kør"],  // Wiktionary Module:Swadesh/data/xqa no. 101 'see' = كُرْماكْ körmēk "m[101] = {{term = "كُرْماكْ", tr = "körmēk"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: stem with hyphen; ö = ø (row köz /køz)
+    om: ["arguu", "arɡuː"],  // Comprehensive Oromo-English Dictionary (COED, Galmee Afaan Oromoo, 2004) "arguu iv, tv 1 see, i.e., use the power of sight ... hin argu He is blind; he cannot see." https://archive.org/details/oromoo-coed; IPA: Qubee orthography, uu=uː (row style -uu infinitive)
+    skr: ["ݙیکھݨ", "ɗeːkʰəɳ"],  // English Wiktionary, Saraiki ݙیکھݨ "Saraiki ݙیکَھݨ IPA /ɗeː.kʰəɳ/ # to see, look, watch" https://en.wiktionary.org/wiki/ݙیکھݨ; IPA: Wiktionary IPA; -ݨ infinitive like the row's eat کھاوݨ
   }
 };

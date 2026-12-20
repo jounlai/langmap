@@ -635,6 +635,8 @@ WORDS.fly = {
     xto: "plain",
     sga: "plain",
     adx: "plain",
+    th_isan: "bil",
+    ar_tn: "tara",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1238,5 +1240,7 @@ WORDS.fly = {
     xto: ["𑀧𑁆𑀮𑀼", "plu"],  // IE-CoR, Tocharian A, 'fly (verb)' "pluṣ* | plu-ʂ | Root /plu-/, attested only in ptcp. plumāṃ and pret. pl. plawar." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: root as row verbs
     sga: ["fo·luathar", "ɸoˈluaθəɾ"],  // IE-CoR, Old Irish, 'fly (verb)' "fo·luathar | ɸoˈluaθər | ɸˠɔˈlˠuaθˠʊrˠ" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; stress after the preverb as row (doˈhiɡʲ), ɸ as row fér ɸʲeːɾ, r = ɾ
     adx: ["འཕུར", "mpʰər"],  // fr.wiktionary 'phər' (amdo, parler de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992); pron template gives mphər "phər — Du tibétain ɦphur. # Voler, dans les airs. Forme du parler de Xiahe. (Arik: mpər)" https://fr.wiktionary.org/wiki/phər; IPA: Xiahe 'phər' with the aspiration written pʰ, as in the row's ཕ་ pʰɑ. The spelling is the etymon ɦphur. This is the verb stem, the form the row uses for its other verbs (ཟ་ sa). [verifier: The word is confirmed: phər is from Tibetan ɦphur, 'Voler, dans les airs', Xiahe form. But the entry's own pronunciation template is {{pron|mphər|adx}}, with th]
+    th_isan: ["บิน", "bin˨˩"],  // Typhoon Isan phonetic dictionary "บิน b i n ˨˩"; IPA: Typhoon Isan dictionary IPA
+    ar_tn: ["يطير", "jtˤiːr"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "FLY (to) (2) (Ta:r) / (yTi:r); ex. The new airplanes fly really fast. (iTTayya:ra:t ij jdud yTi:ru: bsur3a kbi:ra)" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transliteration (T = emphatic tˤ); 3sg imperfect as the row's يشرب joʃrəb, ياكل jeːkəl
   }
 };

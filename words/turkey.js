@@ -492,6 +492,7 @@ WORDS.turkey = {
     mez: "local",
     alq: "local",
     umu: "local",
+    ar_tn: "elsewhere",
   },
   routes: {
     india: {"color":"#ea580c","emoji":"🐘","en":"named for India · the Indies","ja":"インドの名で","ko":"인도의 이름으로","zh":"以印度为名","yue":"以印度為名","vi":"theo tên Ấn Độ","th":"ตั้งตามอินเดีย","id":"dinamai India","hi":"भारत के नाम पर","de":"nach Indien benannt","fr":"nommé d'après l'Inde","it":"dal nome dell'India","es":"por la India","pt":"pelo nome da Índia","ru":"по Индии","uk":"за Індією","ar":"باسم الهند","he":"על שם הודו","sw":"kwa jina la India"},
@@ -930,5 +931,6 @@ WORDS.turkey = {
     mez: ["mesēqnaew", "meseːʔnæw"],  // Menominee Language program, menomineelanguage.com Teacher Resources (Nomenclature posters / flashcards).
     alq: ["misise", "misise"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     umu: ["pŭléew", "pə̆leːw"],  // English Wiktionary, 'turkey' translations table (Munsee).
+    ar_tn: ["ديك رومي", "diːk ruːmi"],  // derja.ninja (Tunisian Arabic), turkey "turkey (animal) دِيكْ رُومِي diyk rouwmiy — لحم الديك الرومي غلا" https://derja.ninja/search?search=turkey&script=english; IPA: vocalized دِيكْ رُومِي / transliteration diyk rouwmiy
   },
 };

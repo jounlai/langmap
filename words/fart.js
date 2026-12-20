@@ -402,6 +402,7 @@ WORDS.fart = {
     mh: "plain",
     vro: "plain",
     ain: "plain",
+    ar_tn: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -752,5 +753,6 @@ WORDS.fart = {
     mh: ["rūb", "rˠipˠ"],  // Marshallese-English Dictionary (MED, Abo et al.) "rūb {rib}. n. al.; v. intr. ... explosive sound, voiceless bilabial affricate; fart; break wind." http://www.trussel2.com/MOD/MED2R.htm; IPA: Bender phonemes {rib} via Wiktionary mh-ipa-rows phonemic /rˠipˠ/
     vro: ["piir", "piːr"],  // Võro–Estonian–Võro dictionary, synaq.org "peer → piir (peeru) ... 'laseb peeru' = lask piiru" https://synaq.org/index.php?vaade=raamat&syna=peer&suund=ev; IPA: regular orthography, double vowel = long as in row (tuul /tuːl)
     ain: ["オㇷ゚ケ", "opke"],  // 田村すゞ子 アイヌ語沙流方言辞典, via アイヌ語アーカイブ "opke オㇷ゚ケ 【自動/名】①[自動]屁(おなら)をする。②[名]屁(おなら)。（出典：田村、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword
+    ar_tn: ["بصة", "basˤsˤa"],  // Derja Ninja, search 'fart' "a fart — بَصَّة bassa. There is a bad-smelling fart. — فمّة بَصَّة ريحتها ناتنة" https://derja.ninja/search?search=fart&script=english; IPA: Vocalised بَصَّة (geminate emphatic ṣ)
   },
 };

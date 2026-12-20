@@ -650,6 +650,8 @@ WORDS.knee = {
     p_jpn: "pinsa",
     kaw: "plain",
     zh_jiao: "plain",
+    rw: "plain",
+    pcm: "knewa",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1265,5 +1267,7 @@ WORDS.knee = {
     p_jpn: ["*pinsa", "pinsa"],  // English Wiktionary, Reconstruction:Proto-Japonic/pinsa (via kaikki.org) "*pinsa noun # foot, leg # knee" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pinsa; IPA: IPA: row copies the reconstruction letters (as *pana → pana)
     kaw: ["ꦢꦼꦏꦸꦁ", "dəkuŋ"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 384:6 "dĕkuṅ 384:6 knee (distinct from tūr?); aṅdĕkuṅ, dinĕkuṅ 1. to strike with the knee 2. to kneel?" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=dĕkuṅ; IPA: Old Javanese romanization read as the row does (ĕ = ə as ꦒꦼꦒꦼꦠ꧀ ɡəɡət, ṅ = ŋ as ꦄꦒꦼꦁ aɡəŋ)
     zh_jiao: ["波罗盖", "pə˨˩˧ luə˦˨ kɛ˦˨"],  // en.wiktionary dialectal synonyms of 膝蓋 (Qingdao row) + MCPDict 青島 readings "Dialectal synonyms of 膝蓋 'knee': Qingdao: 波羅蓋, 波羅蓋兒; MCPDict 青島: 波 pə1, 羅 luə2, 蓋 kɛ2" https://en.wiktionary.org/wiki/膝蓋; IPA: Citation tones for each character: 1 = ˨˩˧ and 2 = ˦˨, matching the row's 天 ˨˩˧ and 来 ˦˨. This is the same practice as the row's 石头 ʃɿ˦˨ tʰou˦˨. The form without -兒 is used because erhua has no regular IPA. Written in simplified characters as the row is.
+    rw: ["ivi", "ivi"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006) "knee ivi." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Letter for letter, as rn ivi
+    pcm: ["knee", "ni"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "David stand kom out from where e hide ... e knee down kon bow three times" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word read in Naija phonemics, no length
   }
 };

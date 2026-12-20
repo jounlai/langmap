@@ -673,6 +673,8 @@ WORDS.ash = {
     paus: "qabu",
     osx: "asko",
     ko_mid: "coy",
+    arq: "ramad",
+    ar_gulf: "ramad",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1321,5 +1323,7 @@ WORDS.ash = {
     paus: ["*qabu", "qabu"],  // Blust & Trussel ACD no. 27554 (cited on en.Wiktionary Reconstruction:Proto-Austronesian/qabu) "# ash (solid remains of a fire) — Amis ʡavuʔ, Paiwan qavu" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austronesian/qabu; IPA: row copies reconstruction letters
     osx: ["aska", "ˈaska"],  // en.Wiktionary aska (Old Saxon; asca listed as alternative spelling) "aska — # ash (combustion residue)" https://en.wiktionary.org/wiki/aska; IPA: row letter-for-letter reading (waskan ˈwaskan)
     ko_mid: ["ᄌᆡ", "tsʌj"],  // English Wiktionary, Korean 재 (Etymology 1) and Middle Korean ᄌᆡ (via kaikki.org Middle Korean) "재: {{ko-etym-native|7|ᄌᆡ|coy}} "# ash"; Middle Korean ᄌᆡ (coy) noun "ash"" https://en.wiktionary.org/wiki/재; IPA: Yale coy without tone mark = low (no dot); ㅈ = ts, ㆎ = ʌj as the row's ·ᄇᆡ pʌj / ᄎᆡᆨ tsʰʌjk
+    arq: ["رماد", "rmaːd"],  // Rosetta Project, Algerian Spoken Swadesh List "ashes: rˁmad" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; alif = long aː per row style (راس /raːs), rˁ plain as in row
+    ar_gulf: ["رماد", "rumaːd"],  // Rosetta Project, Arabic, Gulf Spoken Swadesh List (archive.org rosettaproject_afb_swadesh-1) "ashes: rumaad" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: source transcription (aa = aː)
   }
 };

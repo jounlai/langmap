@@ -557,6 +557,7 @@ WORDS.hiccup = {
     ch: "plain",
     olo: "plain",
     chy: "plain",
+    ff: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1064,5 +1065,6 @@ WORDS.hiccup = {
     ch: ["fontun", "fontun"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "hiccup — fontun" https://escholarship.org/uc/item/0098k2nh; IPA: regular Chamorro orthography, letters map one-to-one
     olo: ["kl'ukandu", "ˈklʲukandu"],  // VepKar dictionary, lemma 55853 "kl’ukandu, ливвиковское наречие, существительное, значение: икота; Новописьменный ливвиковский" http://dictorpus.krc.karelia.ru/ru/dict/lemma/55853; IPA: Livvi spelling; l' = lʲ as in row verbl'uudu→ˈverblʲuːdu
     chy: ["hesóvá", "hesóvá"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org "-hesóvá vai. hiccup. É-hesóva. He hiccuped. Etym: *weθwa·we·wa (P)" https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule; stem form like row's other verbs
+    ff: ["liƴƴere", "liʄːeɾe"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "liƴƴere n. hiccup. Class: nden. Pl: liƴƴe; liƴƴugol va. hiccup, hiccough" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography as in the row: ƴ = ʄ (ƴiiƴam ʄiːʄam), double consonant = ː, r = ɾ
   },
 };

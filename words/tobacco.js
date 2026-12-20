@@ -708,6 +708,8 @@ WORDS.tobacco = {
     ckv: "tabaco",
     szy: "tabaco",
     tao: "tabaco",
+    ar_tn: "smoke",
+    ff: "tabaco",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1391,5 +1393,7 @@ WORDS.tobacco = {
     ckv: ["tebaku", "təbaku"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "tebaku = 菸" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə)
     szy: ["tabaku", "tabaku"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "tabaku = 菸草" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
     tao: ["tabako", "tabako"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "tabako = 菸草" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    ar_tn: ["دخان", "duxxaːn"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "TOBACCO (3) n.m. (duxxa:n); Arabic–English part: (duxxa:n) smoke, tobacco" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transliteration
+    ff: ["taaba", "taːba"],  // Pular-English Dictionary (Peace Corps Guinea; archive.org) "sankoto n. tobacco. Syn: taaba; taaba, yamba" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography: aa = aː
   },
 };

@@ -634,6 +634,11 @@ WORDS.long = {
     enq: "plain",
     acf: "dlongh",
     nch: "plain",
+    cr: "plain",
+    crk: "plain",
+    oj: "plain",
+    iu: "plain",
+    tok: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1242,5 +1247,10 @@ WORDS.long = {
     enq: ["londe", "londe"],  // Enga dictionary (SIL Webonary 'enga') "londe lǒnde 1 adj long 2 adj tall 3 n length" https://www.webonary.org/enga/; IPA: regular orthography
     acf: ["lonng", "lɔ̃ŋ"],  // Kwéyòl Dictionary (Frank ed., 2001) "lonng ADJ long. Ling-lan té twò lonng. The line was too long.; English index: long1 ADJ lonng." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling notes: on = nasal vowel [õ], ng = [ŋ] (cf. sanng = s + an + ng) [verifier: 'lonng ADJ long' confirmed (English index 'long1 ADJ lonng'). IPA changed to the row's on=ɔ̃ (lyon /ljɔ̃, non /nɔ̃, pwéson /pwesɔ̃), with ng=ŋ as in lanng /lãŋ]
     nch: ["ueueyak", "weˈwejak"],  // es.wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "ueueyak, adjetivo: Largo. /weˈwe.jak/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: Source IPA, row style
+    cr: ["ᑭᓎᐤ", "kinwaːw"],  // itwêwina Plains Cree dictionary (CW 2001; AECD) "kinwâw VII-2v — it is long, it is tall CW; It is long. AECD" https://itwewina.altlab.app/word/kinwâw/; IPA: SRO kinwâw, regular (â = aː); West-Cree syllabics (nwâ ᓎ, final w ᐤ)
+    crk: ["ᑭᓎᐤ", "kinwaːw"],  // itwêwina Plains Cree dictionary (CW 2001; AECD) "kinwâw VII-2v — it is long, it is tall CW; It is long. AECD" https://itwewina.altlab.app/word/kinwâw/; IPA: SRO kinwâw, regular (â = aː); West-Cree syllabics as in row
+    oj: ["ginwaa", "ɡinwaː"],  // Ojibwe People's Dictionary (Univ. of Minnesota), English search 'long' "● LONG — long — ginwaa vii — it is long, is tall" https://ojibwe.lib.umn.edu/search?q=long&type=english; IPA: double-vowel orthography, regular (aa = aː), row style as michaa → mitʃaː
+    iu: ["ᑕᑭᔪᖅ", "takijuq"],  // fr.wiktionary (kaikki fr dump), Inuktitut takijuq "takijuq (ᑕᑭᔪᖅ) \takijʊq\ — Long, grand. Ex. ᕿᔪᒃ ᑕᑭᔪᖅ. Qijuk takijuq." https://fr.wiktionary.org/wiki/takijuq; IPA: pronunciation stated in the entry, ʊ written u as in row
+    tok: ["suli", "ˈsuli"],  // Linku (lipu Linku) word data, pu definition and ku survey "suli — big, heavy, large, long, tall, wide; important, relevant (ku: long 69%)" https://linku.la/words/suli; IPA: regular Toki Pona orthography, first-syllable stress as in row; same word as the row's big (homonym lock: big/long)
   }
 };

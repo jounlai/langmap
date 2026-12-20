@@ -707,6 +707,12 @@ WORDS.year = {
     acf: "annus",
     ext: "annus",
     ksh: "jera",
+    oj: "plain",
+    crk: "plain",
+    cr: "plain",
+    tok: "plain",
+    rar: "plain",
+    lld: "annus",
   },
   family2: {
     ar_qur: "am",
@@ -1392,5 +1398,11 @@ WORDS.year = {
     acf: ["lanné", "lãne"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "lanné (var: nanné) N year. Lanné sala kay ni an chay lapli.; English–Kwéyòl: year N lanné, an4."; IPA: regular orthography: 'ann' = nasal ã + n, as row lannèj /lãnɛʒ/, lannwit /lãnwit/
     ext: ["añu", "ˈaɲu"],  // en.wiktionary 'añu' (Extremaduran, < Latin annus); ext.wikipedia year articles "==Extremaduran== Noun (plural añus) # year; ext.wikipedia: "2007 hue un añu normal encetau en lunis""; IPA: regular orthography (ñ=ɲ, cf. montaña /monˈtaɲa/)
     ksh: ["Johr", "jɔə̯"],  // en.wiktionary 'Johr' (Central Franconian, Ripuarian) "Johr noun (Ripuarian, dialectal including, neuter) year. /jɔə̯/"; IPA: Wiktionary IPA
+    oj: ["biboon", "biboːn"],  // Ojibwe People's Dictionary, English search 'year' "year n — biboon qnt num a year, a cycle of the seasons; a winter" https://ojibwe.lib.umn.edu/search?utf8=%E2%9C%93&q=year&commit=Search&type=english; IPA: Double-vowel orthography rule (oo=oː), as row goon /ɡoːn/
+    crk: ["ᐊᐢᑭᕀ", "askij"],  // itwêwina (CW; Alberta Elders' Cree Dictionary) "askiy- year CW; askiy NI — a year AECD; earth AECD; world AECD" https://itwewina.altlab.app/search?q=year; IPA: SRO → IPA; final y=j
+    cr: ["ᐊᐢᑭᕀ", "askij"],  // itwêwina (CW; AECD) "askiy — a year AECD; askiy- year CW" https://itwewina.altlab.app/search?q=year; IPA: SRO → IPA; final y=j
+    tok: ["sike", "ˈsike"],  // English Wiktionary Appendix:Toki Pona/sike; Lang 2014 pu via lipu Linku "sike: # A round or circular thing ... # A cycle, particularly a year. (pu: 'ADJECTIVE of one year')" https://en.wiktionary.org/wiki/Appendix:Toki_Pona/sike; IPA: Regular Toki Pona orthography, initial stress
+    rar: ["mataʻiti", "mataʔiti"],  // POLLEX-Online, EP.MATAFITI, Rarotongan reflex (Buse) "Rarotongan | EP.MATAFITI | Mataʔiti | Year" https://pollex.org.nz/search/?field=entry&query=year; IPA: Row orthography: ʻ=ʔ (aʻi /aʔi/)
+    lld: ["an", "aŋ"],  // English Wiktionary (kaikki) Ladin an "an m: year (also ann)" https://en.wiktionary.org/wiki/an; IPA: Row rule: word-final n = ŋ (man /maŋ/, bon /boŋ/)
   }
 };

@@ -565,6 +565,10 @@ WORDS.bite = {
     co: "mordere",
     to: "plain",
     acf: "mordere",
+    pwn: "karac",
+    tay: "plain",
+    trv: "plain",
+    kjh: "isir",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1087,5 +1091,9 @@ WORDS.bite = {
     co: ["morde", "ˈmɔrde"],  // INFCOR (ADECEC) "morde morda | mò.rde | v.trans. | mordre | Intaccà cù i denti ... stu cane morde." https://www.adecec.net/infcor/; IPA: INFCOR pronunciation mò.rde (ò open, row focu ˈfɔku)
     to: ["uʻu", "uʔu"],  // Churchward, Tongan Dictionary (1959) via POLLEX (PN.UQU) "Uʔu (trans. ʔuu/si-a) | To bite | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: phonemic orthography, ʻ=ʔ (row faʻē faʔeː)
     acf: ["mòdé", "mɔde"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "mòdé V to bite. Chyen sa'a mòdé mwen! That dog bit me! [< Fr. mordre]" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (ò = ɔ, é = e)
+    pwn: ["kemac", "kəmats"],  // 原住民族語言線上詞典, 北排灣語 "kemac = 咬" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə, c→ts; -em- actor-focus form like the row's keman 'eat', temekel 'drink'
+    tay: ["kmat", "kmat"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "kmat = 咬 (root kat)" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; -m- actor form like row maniq 'eat', mnbuw 'drink'
+    trv: ["mqiyut", "mqijut"],  // 原住民族語言線上詞典, 太魯閣語 "mqiyut = 咬 ; qmiyut = 咬" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j (miyah→mijah); m- actor form like row meekan, mimah
+    kjh: ["ызырарға", "ɯzɯrarˈɣa"],  // Russian Wiktionary (kaikki.org ru dump), Хакасский "ызырарға verb: кусать" IPA: regular Cyrillic, ы→ɯ, ғ→ɣ, final stress on the -арға infinitive like row чирге tʃirˈɡe, ізерге izerˈɡe
   }
 };

@@ -677,6 +677,10 @@ WORDS.belly = {
     ksh: "bukaz",
     pdc: "bukaz",
     ssy: "plain",
+    vro: "plain",
+    mh: "plain",
+    nog: "plain",
+    nrf: "plain",
   },
   family2: {
     es: "plain",
@@ -1341,5 +1345,9 @@ WORDS.belly = {
     ksh: ["Buch", "bʊx"],  // de.wiktionary 'Bauch' translation table, Kölsch line (citing Kölsch Wörterbuch and Akademie för uns kölsche Sproch); koelsch-woerterbuch.de 'Buch' "de.wikt: "Kölsch: [1–6] Buch {{Lautschrift|bʊx}}"; Kölsch Wörterbuch: "Buch (u kurz gesprochen!) Kölsch – Bauch Hochdeutsch"" https://www.koelsch-woerterbuch.de/bauch-auf-koelsch-227.html; IPA: de.wiktionary Lautschrift bʊx for the Kölsch form
     pdc: ["Bauch", "baʊx"],  // Rosetta Project, German, Pennsylvania Swadesh List (archive.org rosettaproject_pdc_swadesh-1) ""belly: Bauch"" https://archive.org/details/rosettaproject_pdc_swadesh-1; IPA: row orthography: au = aʊ (Haus /haʊs/, Laus /laʊs/), ch after back vowel = x (Buch /bux/)
     ssy: ["garba", "ɡaɾba"],  // Rosetta Project, Saho Swadesh List (archive.org rosettaproject_ssy_swadesh-1) ""belly: garba"" https://archive.org/details/rosettaproject_ssy_swadesh-1; IPA: row orthography: g = ɡ, r = ɾ (gira /ɡiɾa/), unstressed
+    vro: ["kõtt", "kɤtː"],  // Võro–Estonian dictionary synaq.org "kõht → kõt|t -u -tu; kas kõht juba täis? – kas puńo jo täüs?" https://synaq.org/dict/index.php?vaade=raamat&syna=k%C3%B5ht&suund=ev; IPA: Regular Võro orthography (õ=/ɤ/, tt=/tː/), as row kass /kɑsː
+    mh: ["je", "tʲej"],  // en.wiktionary Marshallese 'je' (citing Abo et al., Marshallese-English Dictionary) "je: abdomen; stomach; innard — /tʲej/ [tʲe]" https://en.wiktionary.org/wiki/je#Marshallese; IPA: Wiktionary phonemic /tʲej/ in Bender-style phonemic notation like the row
+    nog: ["курсак", "qurˈsaq"],  // ru.wiktionary Ногайский 'курсак' "курсак (сущ.) – живот" IPA: Regular Nogai Cyrillic: к before back vowels =/q/ (row уйклав /ujqˈlaw), final stress
+    nrf: ["bielle", "bjɛl"],  // en.wiktionary Norman 'bielle' (Jersey) "bielle m – (Jersey) belly" https://en.wiktionary.org/wiki/bielle#Norman; IPA: Row's spelling rule ielle=/jɛl/ (fielle /fjɛl)
   }
 };

@@ -613,6 +613,8 @@ WORDS.dry = {
     acf: "siccus",
     lzz: "plain",
     ksh: "drugiz",
+    oj: "plain",
+    rar: "plain",
   },
   family2: {
     it: "plain",
@@ -1194,5 +1196,7 @@ WORDS.dry = {
     acf: ["sèk", "sɛk"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "sèk1 ADJ dry. I lavé wòb-la mé i p'òkò sèk."; IPA: regular orthography
     lzz: ["ხომულა", "xomula"],  // en.wiktionary 'ხომულა' (Laz) "ხომულა (xomula, var. ხომბულა) adj: dry. Inherited from Proto-Georgian-Zan *qm-el- ('dry; dry land')"; IPA: regular Georgian-script transliteration as used in row
     ksh: ["drüch", "dʀyɕ"],  // en.wiktionary 'drüch' (Central Franconian, tagged Ripuarian) "drüch adj (Ripuarian) dry. /dʀyɕ/. From Middle High German drǖge"; IPA: Wiktionary IPA (row also uses ʀ and ɕ, e.g. sterve /ˈʃtɛʀvə/, ich /ɪɕ/)
+    oj: ["bengwan", "beŋɡwan"],  // Ojibwe People's Dictionary, main entry bengwan vii "bengwan (vii) — it is dry, dries; Paired with: bengozi vai" https://ojibwe.lib.umn.edu/main-entry/bengwan-vii; IPA: Double-vowel orthography rule; vii form like row's ozhaawashkwaa; n before g = ŋ
+    rar: ["marō", "maɾoː"],  // POLLEX-Online, PN.MAROO, Rarotongan Maroo 'Dry, withered' (Buse) "Rarotongan | Maroo | Dry, withered | (Bse)" https://pollex.org.nz/entry/maroo/; IPA: Row orthography: r=ɾ (rā /ɾaː/), glottal written ʻ=ʔ [verifier: POLLEX PN.MAROO gives Rarotongan 'Maroo | Dry, withered (Bse)' with no glottal stop. POLLEX writes Buse's glottals as ʔ (Mataʔiti, ʔOoronga) and long vowels dou]
   }
 };

@@ -638,6 +638,8 @@ WORDS.know = {
     dzg: "plain",
     urh: "plain",
     acf: "sapere",
+    kl: "plain",
+    nrf: "sapere",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1253,5 +1255,7 @@ WORDS.know = {
     dzg: ["hanadi", "hànàdɪ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "hanadi hànàdɪ́ haradi 1 v.3 connaître, savoir know" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     urh: ["vughe", "vuɣe"],  // Webonary Urhobo–English dictionary "vughe Transitive verb know/recognise" https://www.webonary.org/urhobo/; IPA: row orthography (gh→ɣ as in oragha /oɾaɣa)
     acf: ["sav", "sav"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "sav V to know. Mwen pa sav sa i yé. I don't know what it is. (see also: konnèt); English–Kwéyòl: know V 1) sav. 2) konnèt."; IPA: regular orthography
+    kl: ["ilisimavaa", "ilisimavaː"],  // Oqaasileriffik dictionaries: Ordbogi 1977 / Oqaatsit 1997; Greenlandic-English Dictionary 2018 "ilisimavaa – ved det, kender det; 2018: knows it, understands it" https://ordbog.gl/; IPA: en.wiktionary /ilisimavaa/ in row style (aa→aː, transitive -paa like toquppaa)
+    nrf: ["saver", "save"],  // en.wiktionary Norman 'saver' (Guernsey, Jersey) "saver – (Guernsey, Jersey) to know" https://en.wiktionary.org/wiki/saver#Norman; IPA: Row's -er infinitive rule: laver /lave, chanter /ʃɑ̃te
   }
 };

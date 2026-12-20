@@ -630,6 +630,7 @@ WORDS.tomato = {
     zh_hf: "foreign",
     aln: "apple",
     myv: "apple",
+    nog: "other",
   },
   routes: {
     nahuatl: {"color":"#dc2626","emoji":"🌽","en":"from Nahuatl tomatl","ja":"ナワトル語 tomatl から","ko":"나우아틀어 tomatl에서","zh":"源自纳瓦特尔语 tomatl","yue":"源自納瓦特爾語 tomatl","vi":"từ tiếng Nahuatl tomatl","th":"จากภาษานาวาตล์ tomatl","id":"dari bahasa Nahuatl tomatl","hi":"नाहुआत्ल tomatl से","de":"aus Nahuatl tomatl","fr":"du nahuatl tomatl","it":"dal nahuatl tomatl","es":"del náhuatl tomatl","pt":"do náuatle tomatl","ru":"из науатль tomatl","uk":"з науатль tomatl","ar":"من الناواتلية tomatl","he":"מנאוואטל tomatl","sw":"kutoka Kinahuatl tomatl"},
@@ -1245,5 +1246,6 @@ WORDS.tomato = {
     zh_hf: ["洋柿子", "jiɑ̃˦˥ sɿ˥˩ tə"],  // Wiktionary dial-syn 番茄 (Hefei: 洋柿子, 番茄, 西紅柿); readings MCPDict 合肥 "Hefei | 洋柿子 , 番茄 , 西紅柿; MCPDict 合肥 洋 jiɑ̃2(45), 柿 sɿ5(51)" https://en.wiktionary.org/wiki/番茄; IPA: MCPDict Hefei; suffix 子 written tə as in the row's 鼻子 piəʔ˦ tə
     aln: ["mollatartë", "mɔɫɒˈtɒɾt"],  // English Wiktionary 'mollatartë' (Albanian, tagged Gheg) "mollatartë noun (Gheg) 'tomato' /mɔɫɒˈtɒɾt/" https://en.wiktionary.org/wiki/mollatartë; IPA: Wiktionary Gheg pronunciation
     myv: ["помидор", "pomʲidor"],  // Akusanat, entry "помидор (N): eng tomato; fin tomaatti" IPA: regular Erzya Cyrillic reading in row style (palatalised consonant before и)
+    nog: ["бадражан", "badraˈʒan"],  // Russian Wiktionary (kaikki.org ru dump), Ногайский "бадражан noun: помидор" IPA: regular Cyrillic, final stress as row (терек teˈrek)
   },
 };

@@ -694,6 +694,8 @@ WORDS.hair = {
     gag: "sac",
     co: "capillus",
     lbe: "plain",
+    kl: "plain",
+    oj: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1372,5 +1374,7 @@ WORDS.hair = {
     gag: ["saç", "satʃ"],  // fr.wiktionary (via kaikki.org frwiktionary, Gagaouze) "saç, nom: Cheveu." https://kaikki.org/frwiktionary/Gagaouze/index.html; IPA: Regular Gagauz Latin orthography as in the row (ç = tʃ; kuş /kuʃ)
     co: ["capellu", "kaˈpellu"],  // fr.wiktionary (via kaikki.org frwiktionary, Corse) "capellu, nom: Cheveu. \ka.ˈpe.l.lu\ (also southern capeddu \ka.ˈpe.d.du\)" https://kaikki.org/frwiktionary/Corse/index.html; IPA: Source IPA
     lbe: ["чӏара", "tʃʼara"],  // ru.wiktionary (Лакский), via kaikki.org ru dump "чӀара — волос, волосы" IPA: Regular Lak orthography as in the row (чӏ = tʃʼ, cf. row чӏелму /tʃʼelmu); palochka normalised to the row's ӏ
+    kl: ["nujaq", "nujaq"],  // Oqaasileriffik dictionaries: Den Grønlandske Ordbog 1926; Ordbogi 1977 "nujaq – hår, hovedhår (1926); nujaq – hår, et enkelt hovedhår (1977)" https://ordbog.gl/; IPA: Regular orthography, as row (sialuk /sialuk, pujoq /pujoq)
+    oj: ["niinizis", "niːnizis"],  // Ojibwe People's Dictionary "hair niinizis nid my (strand of) hair; wiinizis nid h/ (strand of) hair" https://ojibwe.lib.umn.edu/search?q=hair&type=english; IPA: Double-vowel orthography (ii→iː); possessed first-person form like row's nimisad, nizid
   }
 };

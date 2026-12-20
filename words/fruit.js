@@ -591,6 +591,8 @@ WORDS.fruit = {
     mdf: "plain",
     tyv: "yemis",
     acf: "fructus",
+    xal: "plain",
+    rar: "buaq",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1149,5 +1151,7 @@ WORDS.fruit = {
     mdf: ["имож", "ˈiməʃ"],  // Akusanat, entry "имож (N), phonet iməš; sense 1 fin marja / fra baie; sense 2 fin hedelmä / fra fruit" IPA: source phonetic transcription 'iməš'; initial stress as in the row's disyllables
     tyv: ["чимис", "tʃiˈmis"],  // tyvan.ru Russian–Tuvan dictionary "плод м 1. чимис; съедобные ~ы кижи чиир чимистер ... фрукты ... фрукт, чимис" https://tyvan.ru/dictionary; IPA: regular Tuvan Cyrillic reading, final stress, ч = tʃ as in row's чечек
     acf: ["fwi", "fwi"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "fwi1 (var: fwitaj) N fruit. Yo ka vann tout sòt kalté fwi bò laplas. [< Fr. fruit]" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
+    xal: ["ург", "urɡə"],  // ru.wiktionary (kaikki ru dump), Kalmyk ург "ург (калмыцкий, существительное) — 1. плод; 2. родственник" IPA: regular orthography, row style for final -нг/-рг cluster (уңг → uŋɡə)
+    rar: ["ʻua", "ʔua"],  // POLLEX-Online, Rarotongan reflex of AN *FUA.3A, citing Buse 1995 Cook Islands Maori Dictionary "AN.FUA.3A | ʔUa | Fruit | (Bse)" https://pollex.eva.mpg.de/language/rarotongan/; IPA: regular orthography; ʻ = ʔ as in row aʻi → aʔi
   }
 };

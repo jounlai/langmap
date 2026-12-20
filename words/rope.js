@@ -573,6 +573,12 @@ WORDS.rope = {
     gag: "plain",
     ab: "plain",
     acf: "plain",
+    pwn: "plain",
+    dru: "calis",
+    bnn: "plain",
+    tay: "plain",
+    xal: "plain",
+    mrj: "plain",
   },
   family2: {
     tl: "calis",
@@ -1118,5 +1124,11 @@ WORDS.rope = {
     gag: ["ip", "ip"],  // en.wiktionary ip (Gagauz), via kaikki.org "ip /ip/ noun — string, any fiber long, thin, and flexible, thread; rope, yarn, cord. From Proto-Turkic *yïp"; IPA: Wiktionary IPA /ip/
     ab: ["ашаха", "aʂaχa"],  // Multitran Russian–Abkhaz dictionary, верёвка: 'gen. а-шаха; obs. а-ша' "верёвка n — gen. а-шаха; obs. а-ша" IPA: regular Abkhaz orthography in row style (ш = ʃ as in ашьха; х = χ as in ахы aχə) [verifier: The word is confirmed. In this row plain ш is ʂ (ахәша aχʷaʂa, ашкәакәа aʂkʷʼakʷʼa); ʃ is reserved for шь/шә. So aʃaχa becomes aʂaχa.]
     acf: ["kab", "kab"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "kab N cable, rope. Machin kannòt-la koupé tout kab nas-la. / English index: rope N kab." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
+    pwn: ["qadjai", "qaɟai"],  // 原住民族語言線上詞典, 北排灣語 "qadjai = 繩子" https://e-dictionary.ilrdf.org.tw/; IPA: row rule dj→ɟ (djamuq→ɟamuq)
+    dru: ["calrisi", "tsaɭisi"],  // 原住民族語言線上詞典, 霧台魯凱語 "calrisi = 繩子" https://e-dictionary.ilrdf.org.tw/; IPA: row rules c→ts, lr→ɭ (calringa→tsaɭiŋa)
+    bnn: ["dun", "dun"],  // 原住民族語言線上詞典, 郡群布農語 "dun = 繩索 (also duun = 繩；線)" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    tay: ["snyu / gasil", "snju / ɡasil"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "snyu = 繩子 ; gasil = 繩子" https://e-dictionary.ilrdf.org.tw/; IPA: row rules y→j, g→ɡ
+    xal: ["деесн", "deːsn̩"],  // Russian Wiktionary (kaikki.org ru dump), Калмыцкий "деесн noun: верёвка" IPA: regular Cyrillic, final as row давсн dawsn̩, ясн jasn̩
+    mrj: ["кӓндыра", "kændəra"],  // Russian Wiktionary (kaikki.org ru dump), Горномарийский "кӓндыра noun: верёвка (also вӹран: верёвка)" IPA: regular Cyrillic as row: ы→ə (мыны ˈmənə)
   }
 };

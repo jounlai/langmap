@@ -598,6 +598,12 @@ WORDS.hear = {
     ami: "plain",
     co: "sentire",
     ksh: "hauz",
+    kl: "plain",
+    crk: "plain",
+    cr: "plain",
+    kjh: "plain",
+    iu: "plain",
+    lep: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1166,5 +1172,11 @@ WORDS.hear = {
     ami: ["matengil", "matəŋil"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "matengil | root tengil | 聽見 (mitengil 聆聽 = listen)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: e=ə, ng=ŋ
     co: ["sente", "ˈsɛnte"],  // INFCOR (ADECEC) "sente senta | sè.nte | v.trans. è v.intrans. | sentir, entendre | to feel, to smell, to hear" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation sè.nte (è open)
     ksh: ["hüre", "ˈhyːʀə"],  // koelsch-woerterbuch.de 'hüre'; en.wiktionary hüre (Central Franconian, Ripuarian) "Kölsch Wörterbuch: "hüre Kölsch – hören Hochdeutsch"; en.wikt: hüre /ˈhyːʀə/ 'to hear' (Ripuarian)" https://www.koelsch-woerterbuch.de/; IPA: en.wiktionary pronunciation /ˈhyːʀə/; the row already uses ʀ (sterve /ˈʃtɛʀvə/)
+    kl: ["tusarpaa", "tusaʁpaː"],  // Oqaasileriffik dictionaries (ordbog.gl): Oqaatsit 1997; Schultz-Lorentzen, Dictionary of the West Greenland Eskimo Language 1927 "tusarpaa – hører det, hører om det (Oqaatsit); tusarpâ – hears it or him (1927)" https://ordbog.gl/; IPA: Regular orthography in the row's style (r→ʁ, aa→aː, as imerpoq /imeʁpoq, asappaa /asapːaː); en.wiktionary phonemic /tusarpaa/
+    crk: ["ᐯᐦᑕᒼ", "peːhtam"],  // itwêwina (Wolvengrey, Cree: Words 2001; Maskwacîs Dictionary 1998) "pêhtam — Action word, VTI-1 — pêht- s/he hears s.t. (CW); He hears it. (MD); WordNet (v) hear#1" https://itwewina.altlab.app/search?q=p%C3%AAhtam; IPA: SRO pêhtam; VTI 3sg like row's know ᑭᐢᑫᔨᐦᑕᒼ /kiskeːjihtam
+    cr: ["ᐯᐦᑕᒼ", "peːhtam"],  // itwêwina (Wolvengrey, Cree: Words 2001) "pêhtam — pêht- s/he hears s.t." https://itwewina.altlab.app/search?q=p%C3%AAhtam; IPA: SRO pêhtam, same convention as row's kiskeːjihtam
+    kjh: ["истерге", "isterˈɡe"],  // ru.wiktionary Хакасский 'истерге' (kaikki ruwiktionary extract) "истерге (глагол) – слышать" IPA: Regular Cyrillic reading, infinitive -рге with final stress like row пілерге /pilerˈɡe
+    iu: ["ᑐᓴᖅ-", "tusaq"],  // fr.wiktionary Inuktitut 'tusaq-' "tusaq- – Entendre. \tusaq\" https://fr.wiktionary.org/wiki/tusaq-; IPA: fr.wiktionary pronunciation; verb stem with hyphen like row ᐃᒥᖅ- /imiq
+    lep: ["ᰋᰤᰨ", "tʰjo"],  // fr.wiktionary Lepcha 'ᰋᰤᰨ' "ᰋᰤᰨ – Entendre. \tʰjo\" https://fr.wiktionary.org/wiki/ᰋᰤᰨ; IPA: fr.wiktionary pronunciation; bare verb root like row eat ᰙᰨ /zo
   }
 };

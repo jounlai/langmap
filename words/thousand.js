@@ -937,6 +937,8 @@ WORDS.thousand = {
     tn: "plain",
     ho: "strong",
     ksh: "strong",
+    dru: "plain",
+    tay: "plain",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1826,5 +1828,7 @@ WORDS.thousand = {
     tn: ["lekgolokgolo", "leχoloχolo"],  // Brown, Setswana–English–Setswana Dictionary, 4th ed. (Botswana Book Centre) ""thousand n. lekgolokgolo; makgolo a le some"" https://archive.org/details/setswana-en; IPA: Row rule: kg in lekgolo 'hundred' is written χ (/leχolo/), so lekgolo-kgolo → leχoloχolo
     ho: ["tausan", "tausan"],  // A Dictionary of Police Motu (1961) "thousand: daha (Cent.), tausan / tausan: thousand" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row (hundred handred /handred). From English thousand; daha is Central dialect only
     ksh: ["dausend", "ˈdɔu̯zənt"],  // English Wiktionary, Central Franconian 'dausend' (via kaikki.org) "dausend num — (many dialects) a thousand /ˈdɔu̯zənt/" https://en.wiktionary.org/wiki/dausend; IPA: Wiktionary pronunciation (row blau /blɔu/ has the same diphthong)
+    dru: ["kudrulu", "kuɖulu"],  // 原住民族語言線上詞典, 霧台魯凱語 "kudrulu = 千；一千的" https://e-dictionary.ilrdf.org.tw/; IPA: row rule dr→ɖ (drapale→ɖapalə); bare numeral like row hundred iday
+    tay: ["seng", "səŋ"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "seng = 千（數字） ; qutux seng = 一千" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə (hepux→həpux), ng→ŋ; bare numeral like row hundred kbhul
   },
 };

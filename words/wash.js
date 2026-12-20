@@ -528,6 +528,11 @@ WORDS.wash = {
     ja_oki: "plain",
     lzz: "plain",
     ksh: "waskan",
+    oj: "plain",
+    wls: "plain",
+    frr: "plain",
+    vro: "moske",
+    krl: "pese",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1024,5 +1029,10 @@ WORDS.wash = {
     ja_oki: ["あらゆん", "ʔaɾajuɴ"],  // 国立国語研究所『沖縄語辞典』 data release, p.121 "?ara=juN ① 他 — 洗う。また,洗濯する。karazi～.髪を洗う。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization ?arajuN (? = glottal stop, N = moraic nasal), row style ʔ…ɴ as in ぬぬん nunuɴ
     lzz: ["ონახუ", "onaxu"],  // en.wiktionary ონახუ / ნახუმს (Laz), via kaikki.org "ონახუ — verbal noun of ნახუმს (naxums): washing, wash; ნახუმს /ˈnɑxums/ 'to wash'"; IPA: Regular orthography; o-…-u verbal noun like the row's ოშუ oʃu 'drink', x as in row დაჩხური datʃxuri
     ksh: ["wäsche", "ˈʋɛʃə"],  // koelsch-woerterbuch.de 'wäsche'; en.wiktionary wäsche (Central Franconian) "Kölsch Wörterbuch: "wäsche Kölsch – waschen Hochdeutsch"; en.wikt: wäsche /ˈʋɛʃə/ 'to wash' (umlaut found throughout western dialects)" https://www.koelsch-woerterbuch.de/; IPA: en.wiktionary pronunciation; row already uses ʋ (wesse /ˈʋesə/)
+    oj: ["giziibiiginan", "ɡiziːbiːɡinan"],  // Ojibwe People's Dictionary, English search 'wash' "giziibiiginan vti wash it (by hand); Paired with: giziibiigin vta (wash clothes is separately giziibiiga'ige)" https://ojibwe.lib.umn.edu/search?utf8=%E2%9C%93&q=wash&commit=Search&type=english; IPA: Double-vowel orthography rule (ii=iː)
+    wls: ["fufulu", "fufulu"],  // POLLEX-Online, MP.FULU.2, East Uvea reflex (Rensch) "East Uvea | (Fu(lu))fulu | Laver, nettoyer; se frotter | (Rch)" https://pollex.org.nz/entry/fulu.2/; IPA: Transparent Wallisian orthography
+    frr: ["tüünj", "tyːɲ"],  // English Wiktionary (kaikki) North Frisian tüünj, tagged Mooring "tüünj (Mooring) to wash; ouftüünj (Mooring) to wash off; to wash up, do the dishes" https://en.wiktionary.org/wiki/tüünj; IPA: Row orthography rule: doubled vowel long (buum /buːm/), nj=ɲ (hönj /hœɲ/), ü=y
+    vro: ["mõskma", "mɤskmɑ"],  // English Wiktionary (kaikki) Võro mõskma; ru.wiktionary мыть translation table vro=mõskma "mõskma verb: to wash; ru.wiktionary 'мыть' |vro=[[mõskma]]" https://en.wiktionary.org/wiki/mõskma; IPA: Row orthography rule: õ=ɤ, a=ɑ (juuma /juːmɑ/)
+    krl: ["pestä", "ˈpestæ"],  // English Wiktionary (kaikki) Karelian pestä; ru.wiktionary мыть translation table krl=pestä "pestä verb: wash; ru.wiktionary 'мыть' |krl=[[pestä]]" https://en.wiktionary.org/wiki/pestä; IPA: Regular Karelian orthography, initial stress as row (ˈhyvæ)
   }
 };

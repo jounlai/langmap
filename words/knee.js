@@ -630,6 +630,10 @@ WORDS.knee = {
     gag: "tir",
     ami: "plain",
     ksh: "knewa",
+    crk: "plain",
+    cr: "plain",
+    iu: "plain",
+    lep: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1225,5 +1229,9 @@ WORDS.knee = {
     gag: ["diz", "diz"],  // fr.wiktionary (Gagaouze) and ru.wiktionary (Гагаузский), via kaikki.org "fr: diz, nom: Genou.; ru: diz — анат. колено" https://kaikki.org/frwiktionary/Gagaouze/index.html; IPA: Regular Gagauz Latin orthography (monosyllable, no stress)
     ami: ["tosor", "tosor"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw) "tosor — 膝蓋。Ci adada to tosor. 膝蓋疼痛。" https://amis.moedict.tw/s/tosor.json; IPA: Regular Amis orthography as in the row
     ksh: ["Knee", "kneː"],  // en.wiktionary Central Franconian entry, labelled Ripuarian "Knee /kneː/ n — (Moselle-Franconian, Northern, Ripuarian) knee. From Old High German kneo." https://en.wiktionary.org/wiki/Knee; IPA: Source IPA. Variety caveat: the label is Ripuarian, not Kölsch specifically.
+    crk: ["ᒥᐦᒋᑿᐣ", "mihtʃikwan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001; Alberta Elders' Cree Dictionary) "mihcikwan — -hcikwan- knee (CW); WordNet (n) knee#1" https://itwewina.altlab.app/search?q=knee; IPA: Standard Roman Orthography mihcikwan, regular SRO→IPA as in row (c→tʃ, e.g. ᐊᒑᐦᑯᐢ /atʃaːhkos); syllabics transliterated
+    cr: ["ᒥᐦᒋᑿᐣ", "mihtʃikwan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "mihcikwan — -hcikwan- knee" https://itwewina.altlab.app/search?q=knee; IPA: SRO mihcikwan; row cr uses the same Plains Cree syllabics/IPA as crk
+    iu: ["ᓰᖅᑯᖅ", "siːqːuq"],  // fr.wiktionary Inuktitut 'siiqquq' "siiqquq – Genou. \sɪːqːʊq\" https://fr.wiktionary.org/wiki/siiqquq; IPA: fr.wiktionary pronunciation, phonemic as in row (ᐊᒡᒐᒃ /aɡːak); syllabics by standard transliteration
+    lep: ["ᰊᰪᰭᰎᰦᰳ", "tɯkpat"],  // fr.wiktionary Lepcha 'ᰊᰪᰭᰎᰦᰳ' "ᰊᰪᰭᰎᰦᰳ – Genou. \tɯk.pat\" https://fr.wiktionary.org/wiki/ᰊᰪᰭᰎᰦᰳ; IPA: fr.wiktionary pronunciation, syllable dots dropped per row style
   }
 };

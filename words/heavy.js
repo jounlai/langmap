@@ -620,6 +620,7 @@ WORDS.heavy = {
     ctu: "plain",
     tsz: "plain",
     acf: "lurdus",
+    rar: "mapat",
   },
   family2: {
     zh_xa: "zhong",
@@ -1215,5 +1216,6 @@ WORDS.heavy = {
     ctu: ["al", "al"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "al adj pesado Wen al jini cuchAl." https://archive.org/details/choldiccionarioed3; IPA: phonemic orthography
     tsz: ["kʼuetsapiti", "kʰʷetsapiti"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "k'uetsapiti pesado" https://archive.org/details/purepechadiccionario; IPA: kʼu+vowel = kʰʷ as in the row's sleep kʼuíni ˈkʰʷini
     acf: ["lou", "lu"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "lou ADJ 1) heavy. Sak-la té lou pasé ki! The sack was very heavy! (opp: léjè)" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (ou = u)
+    rar: ["taimaʻa", "taimaʔa"],  // POLLEX-Online, Rarotongan (Buse 1995) "EC.TAI-MAFA.* | Taimaʔa | Heavy | (Bse)" https://pollex.org.nz/language/rarotongan/; IPA: row orthography ʻ→ʔ
   }
 };

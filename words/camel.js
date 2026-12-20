@@ -817,6 +817,7 @@ WORDS.camel = {
     nan_hai: "luotuo",
     yue_nn: "luotuo",
     mdf: "ulban",
+    bnn: "plain",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1578,5 +1579,6 @@ WORDS.camel = {
     nan_hai: ["骆驼", "lɔk˥ ho˧˩"],  // en.wiktionary 駱駝 dialectal synonyms (Haikou) + MCPDict 海口 "Haikou: 駱駝 ; 海口: 駱 lɔk7 (陰入 5); 駝 ho2 (陽平 31)" https://en.wiktionary.org/wiki/駱駝; IPA: 陰入 5 = ˥; 陽平 31 = row ˧˩ (头颅 hau˧˩ lɛ˧˩)
     yue_nn: ["骆驼", "lɔk˧ tʰɔ˨˩"],  // MCPDict 南寧 "駱 lɔk7b '駱駝;姓'; 駝 tʰɔ4 '駝背,駱駝'" https://mcpdict.sourceforge.io/; IPA: 7b = row ˧ (血 hyt˧); tone 4 (阳平) = row ˨˩ (人 jɐn˨˩)
     mdf: ["верблюд", "vʲerblʲut"],  // Akusanat, entry "верблюд (N), phonet verbľut; fin kameli" IPA: source phonetic transcription 'verbľut'; palatalised в before е as in row's ведь vʲedʲ
+    bnn: ["tasasikiskunul", "tasasikiskunul"],  // 原住民族語言線上詞典, 郡群布農語 "tasasikiskunul = 駱駝" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
   },
 };

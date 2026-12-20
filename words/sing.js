@@ -566,6 +566,7 @@ WORDS.sing = {
     nch: "plain",
     ksh: "singwanan",
     gag: "plain",
+    pwn: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1093,5 +1094,6 @@ WORDS.sing = {
     nch: ["kuika", "ˈkʷika"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl kuika "kuika verb: to sing." https://en.wiktionary.org/wiki/kuika; IPA: regular orthography ku+V=kʷ (row kuakuaj kʷakʷah), penultimate stress
     ksh: ["singe", "ˈzɪŋə"],  // koelsch-woerterbuch.de 'singe' ""singe Kölsch – singen Hochdeutsch" (e.g. 'Loss mer singe', 'Wenn mir Kölsche singe')" https://www.koelsch-woerterbuch.de/; IPA: row orthography rules: initial s before a vowel = z (Sonn /zɔn/, Salz /zalts/, sage /ˈzaːɣə/), short i = ɪ and nk/ng = ŋ (drinke /ˈdʁɪŋkə/), final e = ə
     gag: ["çalmaa", "tʃalˈmaː"],  // Rosetta Project Gagauz Swadesh List; fr.wiktionary çalıcı (gagaouze) "Rosetta: "sing: çalmak"; fr.wikt: çalıcı, nom commun, "Chanteur." (agent noun of çal-)" https://archive.org/details/rosettaproject_gag_swadesh-1; IPA: row verb citation -maa = maː with final stress (uçmaa /utʃˈmaː/, kazmaa /kazˈmaː/); ç = tʃ
+    pwn: ["semenay", "səmənaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 北排灣語 "semenay | 詞根 semenay | 北排灣語 | 唱歌" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules (e→ə, y→j as in row qayaqayam /qajaqajam)
   }
 };

@@ -552,6 +552,7 @@ WORDS.worm = {
     lbe: "plain",
     lzz: "plain",
     enq: "plain",
+    kl: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1074,5 +1075,6 @@ WORDS.worm = {
     lbe: ["ятӏи", "jatʼi"],  // ru.wiktionary (Лакский), via kaikki.org ru dump "ятӀи — зоол. червь, червяк" IPA: Regular Lak orthography (я = ja, тӏ = tʼ; cf. row тӏиму /tʼimu). The row's шатта is snake, which ru.wiktionary also glosses 'червь, червяк, змея', so ятӏи is the worm-only word.
     lzz: ["მუნტური", "muntʼuri"],  // en.wiktionary (Laz), via kaikki.org "მუნტური (munťuri) noun — worm, maggot (Sumla, Arkabi, Khopa–Batumi, Chkhala). Inherited from Proto-Kartvelian *maṭl-." https://en.wiktionary.org/wiki/მუნტური; IPA: Regular Laz Georgian-script reading (ტ = tʼ), as in the row's წკარი /tsʼkʼari
     enq: ["imu", "imu"],  // Lang, Adrianne. 1973. Enga Dictionary with English Index. Pacific Linguistics C-20 (ANU open repository) "imu S n worm, grub, earthworm; manga. (English index: worm — imamu, ímu, manga)" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Regular Enga orthography; the row writes Lang's/ABVD forms without the accent marks (row note on maita)
+    kl: ["qullugiaq", "quɬːuɣiaq"],  // Oqaasileriffik Word List (2018); Greenlandic-English Dictionary 2018; Oqaatsit 1997 "worm — qullugiaq — orm; qullugiaq — larva, worm; qullugiaq — larve(n), orm(en)" https://ordbog.gl/; IPA: regular orthography: ll = ɬː, g = ɣ (row atuagaq → atuaɣaq)
   }
 };

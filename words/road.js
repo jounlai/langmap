@@ -734,6 +734,8 @@ WORDS.road = {
     cab: "plain",
     acf: "camminus",
     ltg: "plain",
+    dru: "plain",
+    trv: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1455,5 +1457,7 @@ WORDS.road = {
     cab: ["rodu", "ɾodu"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "rodu (ro-du), n. road, n. camino, n." https://archive.org/details/garudia; IPA: r=ɾ as in the row
     acf: ["chimen", "ʃimɛ̃"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "chimen N road, highway, way. Yo bawé chimen-an pou nou pa sa pasé.; English–Kwéyòl: road N chimen."; IPA: regular orthography (ch=ʃ, final en=ɛ̃ as row pen=pɛ̃)
     ltg: ["ceļš", "tsʲɛlʲʃ"],  // en.wiktionary 'ceļš' (Latgalian), also road/translations "ceļš noun: road, way. Pronunciation [ˈt͡sʲɛ̀lʲʃ]"; IPA: Wiktionary IPA, tone mark and tie dropped to row style (monosyllables unstressed)
+    dru: ["kadadalranane", "kadadaɭananə"],  // 原住民族語言線上詞典, 霧台魯凱語 "kadadalranane = 路" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, e→ə
+    trv: ["elug", "əluɡ"],  // 原住民族語言線上詞典, 太魯閣語 (elug = 道路) "elug = 道路 ; eleelug = 路" https://e-dictionary.ilrdf.org.tw/; IPA: row rule g→ɡ; initial e kept as e (row meekan→meekan) [verifier: ILRDF confirms elug = 道路. The draft kept e as /e/, but in Truku spelling e is the schwa. Most of the row writes initial e as ə (embiyax→əmbijax, empusal→əmpusal]
   }
 };

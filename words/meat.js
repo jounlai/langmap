@@ -729,6 +729,10 @@ WORDS.meat = {
     her: "nyama",
     nch: "plain",
     gag: "at",
+    dru: "plain",
+    bnn: "plain",
+    tay: "plain",
+    trv: "plain",
   },
   family2: {
     tl: "caro",
@@ -1438,5 +1442,9 @@ WORDS.meat = {
     her: ["onyama", "oɲama"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "onjama, S., Fleisch." https://archive.org/details/grammatikdesotji00viehuoft; IPA: Viehe nj = modern ny = /ɲ/ (row onyara oɲara)
     nch: ["nakatl", "ˈnakatɬ"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl nakatl "nakatl noun: meat" https://en.wiktionary.org/wiki/nakatl; IPA: regular orthography tl=tɬ, penultimate stress
     gag: ["et", "et"],  // fr.wiktionary 'et' (gagaouze), kaikki frwiktionary; Rosetta Project Gagauz Swadesh List "fr.wikt: et, nom commun, "Viande."; Rosetta: "meat: et"" https://fr.wiktionary.org/wiki/et; IPA: Gagauz Latin orthography is phonemic and the row writes it letter for letter (ateş /aˈteʃ/); monosyllable, no stress mark (ev /ev/)
+    dru: ["beate", "bəatə"],  // 原住民族語言線上詞典, 霧台魯凱語 "beat / beate = 肉" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e→ə
+    bnn: ["cici", "tsitsi"],  // 原住民族語言線上詞典, 郡群布農語 "cici = 肉 (also maicici, laas （動物的）肉)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule c→ts (cinahudas→tsinahudas)
+    tay: ["hiʼ", "hiʔ"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "hiʼ = 肉" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ→ʔ
+    trv: ["hiyi", "hiji"],  // 原住民族語言線上詞典, 太魯閣語 "hiyi = 肉" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j
   }
 };

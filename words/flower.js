@@ -693,6 +693,9 @@ WORDS.flower = {
     cab: "plain",
     her: "plain",
     gag: "cecek",
+    cr: "plain",
+    vro: "plain",
+    lad: "plain",
   },
   family2: {
     ku: "gul",
@@ -1356,5 +1359,8 @@ WORDS.flower = {
     cab: ["ilewei / fuluri", "ilewei / fuluɾi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "flower, n. fuluri (fu-lu-ri), n. flor, n. / flower, n. ilewei (i-le-wei), n. flor, n." https://archive.org/details/garudia; IPA: phonemic orthography; r = ɾ. fuluri is the European flor/flower loan, ilewei the native word
     her: ["ongara", "oŋɡara"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "ongara, S., Blume." https://archive.org/details/grammatikdesotji00viehuoft; IPA: ng = ŋɡ as in the row (ongu /oŋɡu/); other letters as written
     gag: ["çiçek", "tʃiˈtʃek"],  // Russian Wiktionary, Gagauz чичек (kaikki ru dump); Gagauz Wikipedia month name Çiçek ay 'April' "чичек noun (Гагаузский): цветок / gag.wikipedia: 'Çiçek ay, (aprel) 4. aydır.'" IPA: regular Gagauz Latin spelling (ç = tʃ) with final stress as in the row (kelebek /keleˈbek/)
+    cr: ["ᐚᐱᑿᓂᕀ", "waːpikwanij"],  // itwêwina (Wolvengrey, Cree: Words 2001) "wâpikwaniy — wâpikwaniy- flower" https://itwewina.altlab.app/search?q=flower; IPA: SRO wâpikwaniy (â→aː, final y→j)
+    vro: ["lilľ", "lilʲː"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.) "lill → ninń; lilľ lilli; tüdruk korjab lilli – tütrik korjas lille" https://synaq.org/dict/index.php?vaade=raamat&syna=lill&suund=ev; IPA: Row's own compound päävälill' /ˈpæːvælilʲː (palatalised long l)
+    lad: ["roza", "ˈroza"],  // en.wiktionary Ladino 'roza' / רוזה "roza (noun) – flower" https://en.wiktionary.org/wiki/roza#Ladino; IPA: Phonemic Aki Yerushalayim orthography, penultimate stress as row bezo /ˈbezo
   }
 };

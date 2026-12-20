@@ -629,6 +629,8 @@ WORDS.sit = {
     acf: "plain",
     ami: "plain",
     ab: "plain",
+    frr: "sed",
+    nrf: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1229,5 +1231,7 @@ WORDS.sit = {
     acf: ["asiz", "asiz"],  // Kwéyòl Dictionary (Frank ed., 2001) "asiz (var: asid) V to sit. Vyé madanm sala toujou ka asiz anba pyé mango-...; English index: sit V asiz." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: s = [s], z = [z]
     ami: ["maroʼ", "maroʔ"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw) "maro' — 坐，居住。Maro' kako itini. 我坐這裡。 (stem aro' 坐)" https://amis.moedict.tw/s/maro'.json; IPA: Row orthography rule ʼ = ʔ (row sleep mafotiʼ /mafotiʔ); ma- verb form like the row's mafotiʼ
     ab: ["атәара", "atʼʷara"],  // ru.wiktionary (Абхазский), via kaikki.org ru dump "атәара — сесть, садиться" IPA: Source IPA, written the row's way (row атәыҩа /atʼʷəɥa, -тәыла /tʼʷəla); masdar in -ра like the row's ажәра. Stress dropped as in the row.
+    frr: ["sate", "ˈsatʰə"],  // en.wiktionary North Frisian 'sate' (Mooring) "sate – (Mooring) to sit [ˈsatʰə]" https://en.wiktionary.org/wiki/sate#North_Frisian; IPA: Wiktionary IPA; aspiration notation matches row släipe /ˈslɛɪ̯pʰə
+    nrf: ["assiéthe", "asjɛð"],  // en.wiktionary Norman 'assiéthe' (Jersey) "assiéthe – (Jersey) to sit down, get seated; to sit down, be seated" https://en.wiktionary.org/wiki/assi%C3%A9the; IPA: Row's Jèrriais rules: th=/ð/ (méthe /mɛð, baithe /bɛð), ié=/jɛ/ (pièrre /pjɛr)
   }
 };

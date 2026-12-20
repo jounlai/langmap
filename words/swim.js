@@ -526,6 +526,11 @@ WORDS.swim = {
     co: "sneh",
     ami: "plain",
     acf: "navigare",
+    oj: "plain",
+    crk: "plain",
+    cr: "plain",
+    tvl: "kau",
+    vro: "uje",
   },
   family2: {
     wuu_jh: "you",
@@ -1017,5 +1022,10 @@ WORDS.swim = {
     co: ["nutà", "nuˈta"],  // INFCOR (ADECEC) s.v. nutà "nutà notà | nager | v.intrans. | nutà." https://infcor.adecec.net/; IPA: INFCOR pronunciation nutà. (final stress)
     ami: ["midangoy", "miðaŋoj"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "midangoy | 詞根 dangoy | 秀姑巒阿美語 | 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: row rules d → ð, ng → ŋ, y → j
     acf: ["najé", "naʒe"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "najé V 1) to swim. Yo té ka najé an lanmè-a.; English–Kwéyòl: swim V najé."; IPA: regular orthography (j=ʒ, é=e)
+    oj: ["bagizo", "baɡizo"],  // Ojibwe People's Dictionary, main entry bagizo vai "bagizo vai s/he bathes, goes swimming; (derived noun) bagizowin ni a bathtub, a swimming pool" https://ojibwe.lib.umn.edu/main-entry/bagizo-vai; IPA: Double-vowel orthography rule; vai 3sg like row's wiisini/minikwe
+    crk: ["ᐸᑳᓯᒧᐤ", "pakaːsimow"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words, CW) "pakâsimow VAI — s/he bathes, s/he takes a bath; s/he swims (CW)" https://itwewina.altlab.app/search?q=swim; IPA: SRO → IPA as in row (ᓂᐹᐤ nipaːw); â=aː, final w
+    cr: ["ᐸᑳᓯᒧᐤ", "pakaːsimow"],  // itwêwina (Wolvengrey, Cree: Words); same form as crk row per cr row convention "pakâsimow VAI — s/he bathes ... s/he swims (CW)" https://itwewina.altlab.app/search?q=swim; IPA: SRO → IPA as in row
+    tvl: ["kakau", "kakau"],  // POLLEX-Online, PN.KA-KAU.1, Tuvalu reflex "Tuvalu | Kakau | Swim" https://pollex.org.nz/entry/ka-kau.1/; IPA: Transparent Tuvaluan orthography
+    vro: ["ujoma", "ujomɑ"],  // English Wiktionary (kaikki) Võro ujoma "ujoma verb: to swim" https://en.wiktionary.org/wiki/ujoma; IPA: Row orthography/IPA rule: -ma infinitive, a=ɑ (juuma /juːmɑ/)
   }
 };

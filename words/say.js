@@ -629,6 +629,8 @@ WORDS.say = {
     ty: "plain",
     tyv: "plain",
     csb: "plain",
+    fax: "dicere",
+    frr: "sekw",
   },
   family2: {
     rup: "dicere",
@@ -1236,5 +1238,7 @@ WORDS.say = {
     ty: ["parau", "paɾau"],  // POLLEX-Online, PN *palau (Lemaître, Lmt) "Tahitian Parau — Parole, mot, le parler, langue (langage); parler, dire (Lmt)" https://pollex.org.nz/entry/palau/; IPA: Regular Tahitian orthography (r→ɾ)
     tyv: ["сөглээр", "søɡˈleːr"],  // en.wiktionary сөглээр (Tuvan), via kaikki.org "сөглээр /søɡ.leːr/ [sø̞ɣ̟.le̞ːɾ̥] — to say, speak (transitive); from сөс 'word' + -ле + -эр"; IPA: Wiktionary IPA /søɡ.leːr/, stress mark placed as in row ырлаар ɯrˈlaːr
     csb: ["pòwiedzec", "pwɛˈvjɛdzɛts"],  // en.wiktionary pòwiedzec (Kashubian), via kaikki.org "pòwiedzec /pwɛˈvjɛ.d͡zɛt͡s/ verb (perfective) — to speak, to talk, to tell"; IPA: Wiktionary IPA, tie bars dropped as in row wiedzec ˈvjɛdzɛts
+    fax: ["idel", "iˈdel"],  // en.wiktionary Fala 'idel', with quotation from Domingo Frades Gaspar, Vamus a falal (2000) "idel – to say; to tell /iˈdel/ … 'i en ela han aprindiu a idel as primeiras palabras'" https://en.wiktionary.org/wiki/idel#Fala; IPA: Wiktionary IPA; -el infinitive like row cumel /kuˈmel
+    frr: ["seede", "ˈseːdə"],  // en.wiktionary North Frisian 'seede' (Mooring) "seede – (Mooring) to say [ˈseːdə]" https://en.wiktionary.org/wiki/seede; IPA: Wiktionary IPA
   }
 };

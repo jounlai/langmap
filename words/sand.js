@@ -677,6 +677,8 @@ WORDS.sand = {
     to: "qenay",
     lzz: "plain",
     acf: "sabulum",
+    tay: "plain",
+    trv: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1327,5 +1329,7 @@ WORDS.sand = {
     to: ["ʻoneʻone", "ʔoneʔone"],  // en.wiktionary ʻoneʻone (Tongan) via kaikki; Churchward via POLLEX (AN.QONE) "ʻoneʻone noun /ʔo.ne.ʔo.ne/ sand; POLLEX: AN.QONE | ʔOne | Sand | (Cwd); One(-one) | Sand (Mar)" https://kaikki.org/dictionary/Tongan/; IPA: Wiktionary pronunciation /ʔo.ne.ʔo.ne/
     lzz: ["შირიმი", "ʃirimi"],  // en.wiktionary შირიმი (Laz) via kaikki "შირიმი noun (şirimi): sand (sea or river)" https://kaikki.org/dictionary/Laz/; IPA: Georgian-script letters mapped as the row does (შ → ʃ)
     acf: ["sab", "sab"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "sab1 N sand. Yo mété sab-la adan sak-la. They put the sand in the sack. [< Fr. sable]" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
+    tay: ["naqiy", "naqij"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "naqiy = 沙子" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j
+    trv: ["bnaqig", "bnaqiɡ"],  // 原住民族語言線上詞典, 太魯閣語 "bnaqig = 沙子 ; bbnaqig = 沙子" https://e-dictionary.ilrdf.org.tw/; IPA: row rule g→ɡ (runug→ɾunuɡ)
   }
 };

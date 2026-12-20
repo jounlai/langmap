@@ -567,6 +567,7 @@ WORDS.seed = {
     ty: "plain",
     csb: "sehmn",
     acf: "plain",
+    frr: "sediz",
   },
   family2: {
     fr_class: "sehmn",
@@ -1101,5 +1102,6 @@ WORDS.seed = {
     ty: ["huero", "hueɾo"],  // Lemaître via POLLEX-Online (CE.HUERO) "CE.HUERO | Huero | Graine, oeuf, comprimé, pastille, cachet, noyau, pépin | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: row rule r → ɾ; same word as row egg huero /hueɾo/ (source lists graine first, then oeuf)
     csb: ["semiã", "ˈsɛmjã"],  // en.wiktionary semiã (Kashubian) via kaikki "semiã noun /ˈsɛ.mjã/: seed" https://kaikki.org/dictionary/Kashubian/; IPA: Wiktionary pronunciation
     acf: ["gwenn", "ɡwɛ̃n"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "gwenn N 1) seed. I achté gwenn mi pou planté. He bought corn seeds to plant. 2) testicle." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography; -enn = ɛ̃n as in row's balenn balɛ̃n, simenn simɛ̃n
+    frr: ["sädj", "sɛdʲ"],  // en.wiktionary North Frisian 'sädj' (Mooring) "sädj – (Mooring) seed" https://en.wiktionary.org/wiki/s%C3%A4dj; IPA: Row's Mooring spelling rules: ä=/ɛ/ (bärj /bɛrj), dj=/dʲ/ (gödj /ɡœdʲ, blödj /blœdʲ)
   }
 };

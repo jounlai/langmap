@@ -618,6 +618,11 @@ WORDS.give = {
     ja_oki: "plain",
     acf: "baiul",
     ext: "deh",
+    pon: "plain",
+    chk: "plain",
+    rar: "plain",
+    wls: "plain",
+    nrf: "deh",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1209,5 +1214,10 @@ WORDS.give = {
     ja_oki: ["くぃゆん", "kʷijuɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry kwi=juN "kwi=juN 他 — くれる｡与える｡やる｡ ?ariNkai sjumuCi tiiCi kwirana.彼に本を一冊やろう｡" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: kw=kʷ (row っくゎ /kkʷa), N=ɴ
     acf: ["bay", "baj"],  // Kwéyòl Dictionary (Frank ed., 2001) "bay1 (var: ba, ban) V to give. Yo bay Pita lajan-an. They gave Peter the [money]; English index: give V bay1." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: y = [j]
     ext: ["dal", "dal"],  // es.wiktionary (via kaikki.org eswiktionary, Extremeño) "dal, verbo: Dar. /ˈdal/" https://kaikki.org/eswiktionary/Extreme%C3%B1o/index.html; IPA: Source IPA; monosyllable stress dropped to match the row (pan /pan). Infinitive in -l like the row's comel, bebel.
+    pon: ["kih", "kiː"],  // English Wiktionary Pohnpeian kih, citing New Pohnpeian-English Online Dictionary (NPEOD) "kih (transitive) to give. References: NPEOD pnp-k.htm#9090" https://en.wiktionary.org/wiki/kih; IPA: Row orthography rule ih=iː (pihl /piːl/)
+    chk: ["ngeni", "ŋeni"],  // English Wiktionary (kaikki) Chuukese ngeni "ngeni verb (transitive): to give; preposition: towards" https://en.wiktionary.org/wiki/ngeni; IPA: Row orthography rule ng=ŋ (mwéngé /mʷeŋːe/)
+    rar: ["ʻōronga", "ʔoːɾoŋa"],  // POLLEX-Online, TA.HOROGA, Rarotongan reflex "Rarotongan | TA.HOROGA | ʔOoronga | Give something (e.g. a present, permission, information); generous" https://pollex.org.nz/search/?field=entry&query=give; IPA: Row orthography: ʻ=ʔ, macron=long (māmā /maːmaː/), r=ɾ, ng=ŋ
+    wls: ["foaki", "foaki"],  // POLLEX-Online, AN.FOAKI, East Uvea reflex "East Uvea | AN.FOAKI | Foaki | Give" https://pollex.org.nz/search/?field=entry&query=give; IPA: Transparent Wallisian orthography
+    nrf: ["donner", "dɔne"],  // English Wiktionary (kaikki) Norman donner, tagged Jersey "donner (Jersey) to give (also bailli; Guernsey baillier, dounnaïr)" https://en.wiktionary.org/wiki/donner; IPA: Regular Jèrriais -er infinitive reading
   }
 };

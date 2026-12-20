@@ -673,6 +673,13 @@ WORDS.grass = {
     sce: "plain",
     bxr: "plain",
     acf: "herba",
+    crk: "plain",
+    cr: "plain",
+    rar: "plain",
+    wls: "plain",
+    olo: "plain",
+    alt: "ot",
+    nog: "ot",
   },
   family2: {
     pt: "plain",
@@ -1316,5 +1323,12 @@ WORDS.grass = {
     sce: ["osun", "oˈsuŋ"],  // en.wiktionary osun (Dongxiang): {{sce-IPA|osuŋ}}, Noun 'grass', from Proto-Mongolic *ebesün "osun — Pronunciation {{sce-IPA|osuŋ}}; Noun: grass. From Proto-Mongolic *ebesün, compare Mongolian өвс"; IPA: Phonemic form given in the Wiktionary pronunciation template (osuŋ); no stress mark given in the source [verifier: The word is confirmed, and the Wiktionary pronunciation template gives osuŋ. Every word of two or more syllables in this row marks final stress (usu uˈsu, mutun]
     bxr: ["ногоон", "noˈɡoːŋ"],  // Burlang Russian–Buryat electronic dictionary (burlang.ru) "трава → IPA: same word and IPA as the row's existing green cell ногоон /noˈɡoːŋ/ (homonym green/grass; source gives grass directly)
     acf: ["zèb", "zɛb"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "English index: grass N zèb1, wazyé. crosscut grass vèwtivè." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (è = ɛ)
+    crk: ["ᒪᐢᑯᓯᕀ", "maskosij"],  // itwêwina (CW, MD, AECD) "maskosiy — blade of grass CW MD; [plural:] grass, hay CW; one blade of grass or hay AECD" https://itwewina.altlab.app/search?q=maskosiy; IPA: SRO → IPA; final y=j as row ᓂᐱᕀ nipij
+    cr: ["ᒪᐢᑯᓯᕀ", "maskosij"],  // itwêwina (CW, MD, AECD) "maskosiy — blade of grass; [plural:] grass, hay CW" https://itwewina.altlab.app/search?q=maskosiy; IPA: SRO → IPA; final y=j
+    rar: ["mauku", "mauku"],  // POLLEX-Online, MP.MAHUKU, Rarotongan reflex "Rarotongan | Mauku | Grass, rushes, hay, straw. Any ruderal plant (usually grasses and sedges)..." https://pollex.org.nz/entry/mahuku/; IPA: Transparent Cook Islands Māori orthography
+    wls: ["mouku", "mouku"],  // POLLEX-Online, MP.MAHUKU, East Uvea reflex (Rensch) "East Uvea | Mouku | Herbe, paille | (Rch)" https://pollex.org.nz/entry/mahuku/; IPA: Transparent Wallisian orthography
+    olo: ["heiny", "ˈhei̯nʲy"],  // English Wiktionary (kaikki) Livvi heiny "heiny noun: 1. hay 2. grass; IPA /ˈhei̯nʲy/" https://en.wiktionary.org/wiki/heiny; IPA: Source IPA
+    alt: ["от", "ot"],  // English Wiktionary (kaikki) Southern Altai от (Etymology 2) "от noun: grass. From Proto-Turkic *ot ('grass') — separate entry from от 'fire' < *ōt" IPA: Regular Cyrillic reading as row (кӧк /køk/)
+    nog: ["от", "ot"],  // English Wiktionary (kaikki) Nogai от (Etymology 2) "от noun: grass, weed. From Proto-Turkic *ot. (separate from от 'fire' < *ōt)" IPA: Regular Cyrillic reading as row (ийт /ijt/)
   }
 };

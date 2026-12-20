@@ -698,6 +698,10 @@ WORDS.sky = {
     cab: "plain",
     acf: "caelum",
     enq: "plain",
+    oj: "plain",
+    mh: "langic",
+    pon: "langic",
+    tok: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1369,5 +1373,9 @@ WORDS.sky = {
     cab: ["seiri", "seiɾi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "seiri (sei-ri), n. sky, n. cielo, n. / heaven, n. seiri" https://archive.org/details/garudia; IPA: r=ɾ as in the row
     acf: ["syèl / lézè", "sjɛl / lezɛ"],  // Kwéyòl Dictionary (Frank ed., 2001) "syèl N 1) sky. Syèl-la té kouvè èk nwaj. The sky was covered with [clouds]; lézè N sky, air. Lè mwen gadé an lézè-a ...; English index: sky N lézè, syèl." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: y = [j], è = [ɛ], é = [e]
     enq: ["kaiti", "kaiti"],  // Lang 1973, Enga Dictionary (Pacific Linguistics C-20) "kaiti S n sky, heaven; kaiti-kisa, yake, yalya (M). (English index: sky — kaiti, kaiti-kisa, kati, lipina, yake, yalya (M))" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Regular Enga orthography; accents dropped as in the row. The scan's OCR is noisy, so the verifier should check the headword against the page image.
+    oj: ["giizhig", "ɡiːʒiɡ"],  // Ojibwe People's Dictionary (Univ. of Minnesota), English search 'sky' "sky n — giizhig na sky; heaven" https://ojibwe.lib.umn.edu/search?utf8=%E2%9C%93&q=sky&commit=Search&type=english; IPA: Double-vowel orthography rule as in row (giizis /ɡiːzis/): ii=iː, zh=ʒ
+    mh: ["lan̄", "lʲæŋ"],  // English Wiktionary (kaikki dump) Marshallese lan̄, phonemic transcription (Bender system) "lan̄ noun: sky; IPA [lʲɑŋ], /lʲæŋ/" https://en.wiktionary.org/wiki/lan̄; IPA: Source phonemic IPA, matching row's Bender-style phonemic (aļ /ɰælˠ)
+    pon: ["lahng", "laːŋ"],  // English Wiktionary, Pohnpeian lahng (from Proto-Micronesian *laŋi) "lahng (third-person singular langi): sky; heaven; bad weather. IPA /lɐːŋ/" https://en.wiktionary.org/wiki/lahng; IPA: Row orthography rule ah=aː (mwahu /mʷaːu/, ahi /aːi/), ng=ŋ; source gives /lɐːŋ/
+    tok: ["sewi", "ˈsewi"],  // English Wiktionary Appendix:Toki Pona/sewi; lipu Linku (api.linku.la) core word sewi "sewi: # top, up, sky # overside, area above # peak, highest point; Linku: 'up, top, above, highest part'" https://en.wiktionary.org/wiki/Appendix:Toki_Pona/sewi; IPA: Regular Toki Pona orthography, initial stress as row (ˈseli)
   }
 };

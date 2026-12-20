@@ -399,6 +399,7 @@ WORDS.shootingstar = {
     mk: "plain",
     so: "plain",
     cab: "plain",
+    kl: "other",
   },
   routes: {
     falling: {"color":"#2563eb","emoji":"⬇️","en":"a falling star","ja":"落ちる星","ko":"떨어지는 별","zh":"落下的星","yue":"跌落嘅星","vi":"sao rơi","th":"ดาวที่ตก","id":"bintang jatuh","hi":"गिरता तारा","de":"fallender Stern","fr":"étoile qui tombe","it":"stella che cade","es":"estrella que cae","pt":"estrela que cai","ru":"падающая звезда","uk":"зірка, що падає","ar":"نجم يسقط","he":"כוכב שנופל","sw":"nyota inayoanguka"},
@@ -743,5 +744,6 @@ WORDS.shootingstar = {
     mk: ["метеор", "mɛtɛˈɔr"],  // Дигитален речник на македонскиот јазик (drmj.eu) метеор; en.wiktionary метеор (Macedonian, mk-IPA метео́р) "метеор … 1. Мало небесно тело што при навлегувањето во повисоките слоеви на Земјината атмосфера гори и создава светлечка линија, ѕвезда што паѓа." IPA: Regular Macedonian spelling with fixed antepenultimate stress, as the row writes колено /ˈkɔlɛnɔ/ [verifier: drmj.eu sense 1 confirms 'ѕвезда што паѓа'. But this loanword breaks the antepenultimate rule: en.wiktionary marks the stress метео́р, on the last syllable. The]
     so: ["jibin", "dʒibin"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""jibin (-ta) n2-f falling star, meteor"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: j = dʒ
     cab: ["gali", "ɡali"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "shooting star, n. gali (ga-li), n. estrella fugaz, n." https://archive.org/details/garudia; IPA: phonemic orthography; g = ɡ
+    kl: ["ullorissap anaa", "uɬːoʁisːap anaː"],  // Oqaasileriffik dictionaries (ordbog.gl): Den Grønlandske Ordbog 1926; Schultz-Lorentzen, Dictionary of the West Greenland Eskimo Language 1927 "stjerneskud sb … ullorissap anaa; meteor … ullorissap anaa" https://ordbog.gl/; IPA: Row's star ulloriaq /uɬːoʁiaq extended by regular rules (ss→sː, aa→aː) [verifier: Word confirmed: 1926 'ullorissap anaa – stjerneskud', 1927 'star shoot'. Source changed to these entries, which I reopened (later dictionaries gloss it as meteo]
   },
 };

@@ -730,6 +730,9 @@ WORDS.big = {
     tsz: "plain",
     cab: "plain",
     lbe: "plain",
+    rar: "plain",
+    lep: "plain",
+    iu: "plain",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1434,5 +1437,8 @@ WORDS.big = {
     tsz: ["kʼeri", "kʰeɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "k'eri grande; k'eri janikua aguacero" https://archive.org/details/purepechadiccionario; IPA: kʼ=kʰ as in the row's sea kʼéri japunta ˈkʰeɾi
     cab: ["wéiriti", "ˈweiɾiti"],  // Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "big, adj. wéiriti (wéi-ri-ti), adj. grande, adj." https://archive.org/details/garudia; IPA: accent marks stress as in the row (búriri ˈbuɾiɾi); r=ɾ
     lbe: ["хъунмасса", "qʰunmasːa"],  // Russian Wiktionary, Lak хъунмасса (kaikki ru dump) "хъунмасса adj (Лакский): большой" IPA: regular Lak Cyrillic as in the row: хъ = qʰ (хъинсса /qʰinsːa/), сс = sː
+    rar: ["nui", "nui"],  // POLLEX-Online, Rarotongan reflex of NP *NUI.1 (Buse 1995) "NP.NUI.1 | Nui | Vast, large, important, plentiful, loud | (Bse)" https://pollex.eva.mpg.de/language/rarotongan/; IPA: regular orthography
+    lep: ["ᰣᰦᰊᰧᰮᰶ", "ʔatim"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰣᰦᰊᰧᰮᰶ "ᰣᰦᰊᰧᰮᰶ \ʔa.tim\ (lepcha, adjectif) — Grand." https://fr.wiktionary.org/wiki/ᰣᰦᰊᰧᰮᰶ; IPA: pronunciation stated in the entry; ʔa- adjective form like row good ᰣᰦᰛᰤᰫᰮ /ʔarjum
+    iu: ["ᐊᖏᔪᖅ", "aŋijuq"],  // fr.wiktionary (kaikki fr dump), Inuktitut angijuq "angijuq (ᐊᖏᔪᖅ) \aŋijuq\ — Grand, gros. Ex. ᐊᖏᔪᒥᒃ ᐱᔪᒪᔪᖓ." https://fr.wiktionary.org/wiki/angijuq; IPA: pronunciation stated in the entry; -juq form like row good ᐱᐅᔪᖅ /piujuq
   }
 };

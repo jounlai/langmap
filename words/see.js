@@ -656,6 +656,9 @@ WORDS.see = {
     ja_oki: "plain",
     to: "plain",
     acf: "weyd",
+    tvl: "kita",
+    lep: "plain",
+    iu: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1291,5 +1294,8 @@ WORDS.see = {
     ja_oki: ["んーじゅん", "ɴːdʑuɴ"],  // 国立国語研究所『沖縄語辞典』(1963, 2001改訂) データ集 okinawa_01/02.xlsx, p.437 'NNzuN; 索引 p.793 みる〔見る〕 "'NNzuN ⓪ 他･不規則 1.見る。sibai～芝居を見る。 / みる〔見る〕 nuuN，'NNzuN …" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary phonemic notation: ' = no glottal onset, NN = two-mora syllabic nasal, zuN → dʑuɴ exactly as row swim ?wiizuN → ʔwiːdʑuɴ, 'N → ɴː as row earth 'Nca → ɴːtɕa
     to: ["sio", "sio"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (MP.TIRO) "MP.TIRO | Sio | To look, look at, or see (ki) | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: regular Tongan orthography
     acf: ["wè", "wɛ"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "wè V to see. Nou maché anba-a la mé nou pa wè léfan-an.; English–Kwéyòl: see V 1) wè."; IPA: regular orthography
+    tvl: ["kite", "kite"],  // POLLEX-Online, Tuvaluan reflex of AN *KITE.A (Jackson 2001) "AN.KITE.A | Kite | To see (of eyes), to have sharp vision | (Jsn)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: regular orthography
+    lep: ["ᰡᰧ", "ʃi"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰡᰧ "ᰡᰧ \ʃi\ (lepcha, verbe) — Voir." https://fr.wiktionary.org/wiki/ᰡᰧ; IPA: pronunciation stated in the entry; bare verb root as in row eat ᰙᰨ /zo
+    iu: ["ᑕᑯ-", "taku"],  // fr.wiktionary (kaikki fr dump), Inuktitut taku- "taku- (ᑕᑯ-) \taku\ — Voir, regarder, observer. Ex. ᐃᓄᒃ ᕿᒻᒥᒥᒃ ᑕᑯᕗᖅ." https://fr.wiktionary.org/wiki/taku-; IPA: pronunciation stated in the entry; verb stem with hyphen like row eat ᓂᕆ- /niʁi
   }
 };

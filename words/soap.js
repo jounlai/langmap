@@ -703,6 +703,8 @@ WORDS.soap = {
     dzg: "sabun",
     nxq: "plain",
     co: "sapo",
+    pwn: "plain",
+    mrj: "sabun",
   },
   family2: {
     zh_jn: "other",
@@ -1415,5 +1417,7 @@ WORDS.soap = {
     dzg: ["sabun", "sàbʊ́n"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "sabun ['sàbʊ́n'] :: savon"; IPA: Dictionary pronunciation field
     nxq: ["yilzer / cobia", "ʑi˥tsɚ˧ / tsʰø˧pjɑ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "yilzer ji⁵⁵tsɚ³³ COM 名 n 香皂 bath soap; cobia tsʰø³³pjɑ³³ COM 名 n 肥皂 brown bar of soap used for hand laundry"; IPA: Dictionary IPA, tones converted; y=ʑ per the row
     co: ["sapone", "saˈpone"],  // INFCOR (ADECEC) s.v. sapone "sapone savone savonu saponu | savon | n.m. | sapo.ne" https://infcor.adecec.net/; IPA: INFCOR pronunciation sapo.ne
+    pwn: ["zaqu", "zaqu"],  // 原住民族語言線上詞典, 北排灣語 "zaqu = 肥皂" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row (z→z, q→q)
+    mrj: ["шавынь", "ʃavəɲ"],  // Russian Wiktionary (kaikki.org ru dump), Горномарийский "шавынь noun [ʃaβɤ̘ɲ]: мыло" IPA: source IPA [ʃaβɤ̘ɲ] normalised to row style as вӹд vɯð, ы→ə as мыны ˈmənə)
   },
 };

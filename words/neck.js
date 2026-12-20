@@ -679,6 +679,10 @@ WORDS.neck = {
     ty: "plain",
     mdf: "plain",
     acf: "collum",
+    dru: "plain",
+    tay: "plain",
+    wls: "plain",
+    kjh: "boyin",
   },
   family2: {
     fax: "collum",
@@ -1337,5 +1341,9 @@ WORDS.neck = {
     ty: ["ʻaʻī", "ʔaʔiː"],  // Lemaître via POLLEX-Online (NP.KAKII.*) "NP.KAKII.* | ʔAʔii | Cou (d'un etre humain) | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: POLLEX doubled ii = ī; ʻ → ʔ as row
     mdf: ["крга", "kərˈɡa"],  // en.wiktionary крга (Moksha) via kaikki "крга noun /kərˈɡa/: neck, throat" https://kaikki.org/dictionary/Moksha/; IPA: Wiktionary pronunciation
     acf: ["kou", "ku"],  // Kwéyòl Dictionary (Frank ed., 2001) "kou1 N neck. I pwèskè kasé kou'y! He almost broke his neck! [< Fr. cou]" https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: ou = [u]
+    dru: ["lre", "ɭə"],  // 原住民族語言線上詞典, 霧台魯凱語 "lre | 霧台魯凱語 | 頸；脖子" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules lr→ɭ, e→ə (row lrese /ɭəsə)
+    tay: ["qlwit", "qlwit"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "qlwit | 賽考利克泰雅語 | 頸子" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
+    wls: ["uʻa", "uʔa"],  // POLLEX-Online, East Uvea (Rensch), OC.UQA.1A "OC.UQA.1A | Uʔa | Gosier, cou; gourmand | (Rch)" https://pollex.org.nz/language/east-uvea/; IPA: glottal stop written ʻ as in row faʻē /faʔeː; initial glottal as in PN *uqa reflex [verifier: POLLEX gives East Uvea Uʔa 'Gosier, cou' with no initial glottal; POLLEX does write initial ʔ for East Uvea where present (ʔAfua, ʔAka), so the added initial ʻ ]
+    kjh: ["мойын", "moˈjɯn"],  // ru.wiktionary мойын (Хакасский), via kaikki.org "мойын — сущ.; анат. шея (шейный)" IPA: regular Cyrillic reading with final stress as row (row харын /xaˈrɯn)
   }
 };

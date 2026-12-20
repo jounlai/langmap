@@ -541,6 +541,12 @@ WORDS.burn = {
     to: "plain",
     acf: "brusler",
     nch: "plain",
+    pwn: "plain",
+    bnn: "plain",
+    rar: "plain",
+    tvl: "plain",
+    wls: "plain",
+    chk: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1048,5 +1054,11 @@ WORDS.burn = {
     to: ["vela", "vela"],  // Churchward, Tongan Dictionary (1959) via POLLEX (OC.WELA.A) "Vela | To be on fire, to catch fire; to burn, be burning; to be burnt; to be scorched or scalded | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: phonemic Tongan orthography
     acf: ["bwilé", "bwile"],  // Kwéyòl Dictionary (Frank ed., 2001) "bwilé V 1) to burn, to burn down. Sé ti manmay-la bwilé kay-la ...; English index: burn V bwilé." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: w = [w], é = [e]
     nch: ["lemeni", "leˈmeni"],  // es.wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "lemeni, verbo: Arder en llamas. /leˈme.ni/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: Source IPA, row style. The gloss is intransitive 'burn in flames'; the verifier should check it is the plain verb.
+    pwn: ["ljemama", "ʎəmama"],  // 原住民族語言線上詞典, 北排灣語 "ljemama | 詞根 ljama- | 北排灣語 | 燒…；放火燒" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules lj→ʎ, e→ə; actor-focus verb like row temekel
+    bnn: ["mistaba", "mistaba"],  // 原住民族語言線上詞典, 郡群布農語 "mistaba | 詞根 istaba | 郡群布農語 | 燃燒；起火" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
+    rar: ["kā", "kaː"],  // POLLEX-Online, Rarotongan (Buse 1995) "MP.KAHA.1 | Kaa | Burn, burning | (Bse)" https://pollex.org.nz/language/rarotongan/; IPA: long vowel written with macron like row māmā /maːmaː
+    tvl: ["paku", "paku"],  // POLLEX-Online, Tuvalu "MP.PAKU.B | Paku | Burn | (Rby)" https://pollex.org.nz/language/tuvalu/; IPA: row orthography, letters read as written
+    wls: ["vela", "vela"],  // POLLEX-Online, East Uvea (Rensch) "OC.WELA.A | Vela, vela/vela, ve/vela | Bruler | (Rch)" https://pollex.org.nz/language/east-uvea/; IPA: row orthography, letters read as written
+    chk: ["pwich", "pʷitʃ"],  // en.wiktionary pwich (Chuukese) "pwich — Verb: (intransitive) to burn; Adjective: hot, warm" https://en.wiktionary.org/wiki/pwich; IPA: row orthography pw→pʷ, ch→tʃ; source gives both senses (homonym with hot)
   }
 };

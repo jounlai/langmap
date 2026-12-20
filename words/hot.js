@@ -498,6 +498,14 @@ WORDS.hot = {
     her: "plain",
     ho: "plain",
     tsz: "plain",
+    pwn: "plain",
+    tay: "plain",
+    trv: "plain",
+    bnn: "plain",
+    rar: "plain",
+    chk: "plain",
+    koi: "plain",
+    kl: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -963,5 +971,13 @@ WORDS.hot = {
     her: ["pyu", "pju"],  // Kolbe 1883, An English-Herero Dictionary "Hot, a. -Pyu (remnant of an original piwra = to burn continually): hot water, omapyu" https://archive.org/details/11646920bsb; IPA: adjective stem cited bare as in the row; y=j (row burn okupya okupja)
     ho: ["siahu", "siahu"],  // A Dictionary of Police Motu (1961) "hot: siahu" https://archive.org/details/police-motu; IPA: phonemic orthography
     tsz: ["jorhepiti", "xoɽepiti"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "jorhepiti [jolepiti] caliente" https://archive.org/details/purepechadiccionario; IPA: rh=ɽ as in the row (jurhiata xuɽˈjata)
+    pwn: ["maculjuculju", "matsuʎutsuʎu"],  // 原住民族語言線上詞典, 北排灣語 "maculjuculju | 北排灣語 | 滾燙；熱" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules (c→ts, lj→ʎ as in row qaqaljic /qaqaʎits)
+    tay: ["kilux", "kilux"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "kilux | 詞根 kilux | 賽考利克泰雅語 | 熱；燒" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written (row mqalux /mqalux)
+    trv: ["mcilux", "mtsilux"],  // 原住民族語言線上詞典, 太魯閣語 "mcilux | 詞根 cilux | 太魯閣語 | 熱的" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule c→ts (row cimu /tsimu)
+    bnn: ["bahis", "bahis"],  // 原住民族語言線上詞典, 郡群布農語 "bahis | 郡群布農語 | 熱；高溫；發燒" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
+    rar: ["vera", "veɾa"],  // POLLEX-Online, Rarotongan (Buse 1995) "OC.WELA.B | Vera | Be hot; heat | (Bse)" https://pollex.org.nz/language/rarotongan/; IPA: row orthography r→ɾ
+    chk: ["pwich", "pʷitʃ"],  // en.wiktionary pwich (Chuukese) "pwich — Adjective: hot, warm; Verb (intransitive): to burn" https://en.wiktionary.org/wiki/pwich; IPA: row orthography pw→pʷ, ch→tʃ (row pwas /pʷas, machang /matʃaŋ)
+    koi: ["пӧсь", "pəɕ"],  // en.wiktionary пӧсь (Komi-Permyak) "Komi-Permyak пӧсь, From Proto-Permic *pɔ̈ś — Adjective: hot" IPA: row orthography ӧ→ə, сь→ɕ (row сьӧкыт /ɕəkɨt)
+    kl: ["uunarpoq", "uːnaʁpoq"],  // en.wiktionary uunarpoq (Greenlandic; refs Katersat, DAKA) "uunarpoq — (intransitive) be scalding hot; from Proto-Inuit *uuna-ʁ- 'be hot, heat'" https://en.wiktionary.org/wiki/uunarpoq; IPA: row style: doubled vowel → ː, r before consonant → ʁ, verb in -poq (row qimerlut /qimeʁlut, angivoq /aŋivoq)
   }
 };

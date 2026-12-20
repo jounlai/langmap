@@ -579,6 +579,11 @@ WORDS.stand = {
     tzh: "plain",
     ab: "plain",
     acf: "plain",
+    kjh: "tur",
+    rar: "plain",
+    tvl: "plain",
+    cr: "plain",
+    crk: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1115,5 +1120,10 @@ WORDS.stand = {
     tzh: ["tejkʼanel", "tehkʼanel"],  // Diccionario tzeltal de Bachajón (SIL) "parar vt, vi 1. tehc'anel (estar de pie)" https://archive.org/details/tzeltaldiccionario; IPA: old SIL h = j /h/, c' = kʼ; -el form like the row's verbs
     ab: ["агылара", "aɡəlara"],  // en.wiktionary агылара (Abkhaz), via kaikki.org "агылара verb — stand (cf. row амрагылара 'east', lit. sun-rising)"; IPA: Regular Abkhaz orthography (ы = ə), masdar in -ра like row ажәра aʒʷra
     acf: ["doubout", "dubut"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "doubout V 1) to stand. Nou tout té ni pou doubout lè Gouvènè-a wivé."; IPA: regular orthography (ou=u)
+    kjh: ["турарға", "turarˈɣa"],  // ru.wiktionary (kaikki ru dump), Khakas турарға "турарға (хакасский, глагол) — стоять" IPA: regular orthography, row infinitive style (узирға → uzirˈɣa)
+    rar: ["tū", "tuː"],  // POLLEX-Online, Rarotongan reflex of AN *TUQU.1 (Buse 1995) "AN.TUQU.1 | Tuu | Stand, upright, to be | (Bse)" https://pollex.eva.mpg.de/language/rarotongan/; IPA: regular orthography; long vowel with macron as in row māmā → maːmaː
+    tvl: ["tuu", "tuː"],  // POLLEX-Online, Tuvaluan reflex of AN *TUQU.1 (Ranby 1980, A Nanumea Lexicon) "AN.TUQU.1 | Tuu | Stand (as opposed to sitting or walking); stop, of a movement | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: regular orthography; doubled vowel = long (row maatua → maːtua). Source is the Nanumea dialect lexicon; Jackson's fakatu 'make stand up' (same entry set) shows the same root
+    cr: ["ᓃᐸᐏᐤ", "niːpawiw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "nîpawiw VAI-1 — s/he stands, s/he stands upright, s/he stands erect CW" https://itwewina.altlab.app/word/nîpawiw/; IPA: SRO nîpawiw, regular (î = iː); West-Cree syllabics as in row ᓂᑳᐏᕀ
+    crk: ["ᓃᐸᐏᐤ", "niːpawiw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "nîpawiw VAI-1 — s/he stands, s/he stands upright, s/he stands erect CW" https://itwewina.altlab.app/word/nîpawiw/; IPA: SRO nîpawiw, regular (î = iː); West-Cree syllabics as in row
   }
 };

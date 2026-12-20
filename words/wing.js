@@ -633,6 +633,11 @@ WORDS.wing = {
     lzz: "plain",
     acf: "ala",
     ltg: "plain",
+    pwn: "plain",
+    dru: "plain",
+    bnn: "plain",
+    tay: "plain",
+    trv: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1236,5 +1241,10 @@ WORDS.wing = {
     lzz: ["მსვა", "msva"],  // English Wiktionary (kaikki dump), Laz მსვა "მსვა (msva) noun: leaf of corn; wing (of birds and insects). Inherited from Proto-Georgian-Zan *swe- 'wing, feather'" https://en.wiktionary.org/wiki/მსვა; IPA: regular Georgian-script orthography
     acf: ["zèl", "zɛl"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "zèl N 1) wing. Zèl jibyé-a kasé. The bird's wing is broken. 2) fin; English–Kwéyòl: wing N zèl."; IPA: regular orthography
     ltg: ["spuorns", "spuɔ̯rnts"],  // en.wiktionary wing/translations (Latgalian: spuorns m); Latgalian Wikipedia bird articles "* Latgalian: {{t|ltg|spuorns|m}}; ltg.wikipedia: "a poši spuorni i aste spūdri raudona""; IPA: row orthography rules (uo=uɔ̯, -rns as bārns /baːrnts/; cf. row spuorņs dragonfly /spuɔ̯rnʲtsʲ/)
+    pwn: ["palalj", "paɭaʎ"],  // 原住民族語言線上詞典, 北排灣語 "palalj = 翅膀；羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: row rules l→ɭ, lj→ʎ (bone cuqelalj→tsuqəɭaʎ)
+    dru: ["sapakepake", "sapakəpakə"],  // 原住民族語言線上詞典, 霧台魯凱語 "sapakepake = 翅膀" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e→ə
+    bnn: ["pani", "pani"],  // 原住民族語言線上詞典, 郡群布農語 "pani = 翅膀" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    tay: ["paliʼ", "paliʔ"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "paliʼ = 翅膀 (also pali, kaleh = 翅膀)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ→ʔ
+    trv: ["pahing", "pahiŋ"],  // 原住民族語言線上詞典, 太魯閣語 "pahing = 翅膀 (also palit = 翅膀)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng→ŋ
   }
 };

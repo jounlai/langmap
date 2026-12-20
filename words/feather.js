@@ -616,6 +616,10 @@ WORDS.feather = {
     acf: "pluma",
     ltg: "plain",
     lzz: "plain",
+    pwn: "plain",
+    dru: "plain",
+    bnn: "plain",
+    kjh: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1204,5 +1208,9 @@ WORDS.feather = {
     acf: ["plim", "plim"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "plim N 1) feather. Plim-lan té blan. The feather was white. 2) pen."; IPA: regular orthography
     ltg: ["spolva", "ˈspɔlva"],  // en.wiktionary feather/translations (Latgalian: spolva f); usage in Latgalian Wikipedia bird articles (e.g. 'Sibira seiļs') "* Latgalian: {{t|ltg|spolva|f}}; ltg.wikipedia: "Spolvys bryunai palākys, spuornu pamats i placi kaštanbryuni""; IPA: Latgalian orthography as in row (o=ɔ, cf. golva /ˈɡɔlva/)
     lzz: ["თომა", "tʰoma"],  // en.wiktionary 'თომა' (Laz) "თომა (toma) noun: hair; hair, feather, bristle (used both for humans and animals). From Proto-Kartvelian *tom-."; IPA: Georgian-script transliteration as row hair=თომა /tʰoma/; homonym lock hair/feather (source gives both)
+    pwn: ["palalj", "paɭaʎ"],  // 原住民族語言線上詞典, 北排灣語 "palalj = 翅膀；羽毛 (source gives both senses: homonym wing/feather)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules l→ɭ, lj→ʎ
+    dru: ["lrumu", "ɭumu"],  // 原住民族語言線上詞典, 霧台魯凱語 "lrumu = 羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: row rule lr→ɭ (lrima→ˈɭima)
+    bnn: ["pulauh", "pulauh"],  // 原住民族語言線上詞典, 郡群布農語 "pulauh = 羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    kjh: ["чӱг", "tʃyɡ"],  // Russian Wiktionary (kaikki.org ru dump), Хакасский "чӱг noun: перо" IPA: regular Cyrillic, monosyllable unstressed like row кӱл kyl
   }
 };

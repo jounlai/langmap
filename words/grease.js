@@ -547,6 +547,8 @@ WORDS.grease = {
     ja_oki: "plain",
     ho: "plain",
     tsz: "plain",
+    pwn: "plain",
+    bnn: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1068,5 +1070,7 @@ WORDS.grease = {
     ja_oki: ["あんだ", "ʔanda"],  // 国立国語研究所『沖縄語辞典』 data, entry ?aNda; index 脂肪 → ?aNda "?aNda 名 — 油。脂。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: ?=ʔ, N before d = n
     ho: ["digara", "diɡara"],  // A Dictionary of Police Motu (1961) "fat on meat; richness of food: digara / lard: digara / digara: fat, rich, sweet (of food)" https://archive.org/details/police-motu; IPA: phonemic spelling; g = ɡ as in the row (gatoi /ɡatoi)
     tsz: ["pʼukukua", "pʰukukʷa"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "p'ukukua gordura, grasa / grasa p'ukukua, tamari" https://archive.org/details/purepechadiccionario; IPA: apostrophe = aspiration as in the row (kʼeri /kʰeɾi/); kua = kʷa
+    pwn: ["qalev", "qaɭəv"],  // 原住民族語言線上詞典, 北排灣語 "qalev = 肥肉；油脂" https://e-dictionary.ilrdf.org.tw/; IPA: row rules l→ɭ, e→ə
+    bnn: ["simal", "simal"],  // 原住民族語言線上詞典, 郡群布農語 "simal = （動物）油脂；肥肉" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
   }
 };

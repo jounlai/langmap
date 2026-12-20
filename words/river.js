@@ -609,6 +609,8 @@ WORDS.river = {
     acf: "riparia",
     ext: "rivus",
     lzz: "plain",
+    rar: "plain",
+    nrf: "riparia",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1187,5 +1189,7 @@ WORDS.river = {
     acf: ["lawivyè", "lawivjɛ"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "lawivyè (var: la'ivyè, lawouvyè, lòvyè) N river. La ni kwibich adan lawivyè-a."; IPA: regular orthography (y=j, è=ɛ)
     ext: ["ríu", "ˈriu"],  // en.wiktionary 'ríu' (Extremaduran); Extremaduran Wikipedia article 'Ríu' "==Extremaduran== Noun: # river; ext.wikipedia: "Un ríu es una corrienti natural d'água que trascurri de horma continua.""; IPA: regular Extremaduran orthography as in row (initial r trilled, cf. maríu /maˈɾiu/)
     lzz: ["აბჯა / ღალი", "abdʒa / ɣali"],  // en.wiktionary 'აბჯა' and 'ღალი' (Laz) "აბჯა (abca) noun: river, creek, stream; ღალი (ğali) noun: river, creek, stream. From Proto-Kartvelian *ɣel-"; IPA: regular transliteration (ჯ=dʒ as row ჯა /dʒa/, ღ=ɣ as row ზუღა /zuɣa/)
+    rar: ["kauvai", "kauvai"],  // POLLEX-Online, PN.KAU-WAI, Rarotongan reflex (Buse) "Rarotongan | Kauvai | Body of (usually fresh) water, river | (Bse)" https://pollex.org.nz/entry/kau-wai/; IPA: Transparent orthography (vai /vai/)
+    nrf: ["riviéthe", "rivjɛð"],  // English Wiktionary, Norman riviéthe (Jersey) "riviéthe f (Jersey) river" https://en.wiktionary.org/wiki/riviéthe; IPA: Row rule: Jèrriais th = ð (méthe /mɛð/, baithe /bɛð/), r = ʁ (rouoge /ʁwɔʒ/) [verifier: The word is confirmed: en.wiktionary riviéthe (Jersey) 'river'. The IPA should use r: the nrf row writes r as plain r in almost every cell (rithe /rið/, fréthe ]
   }
 };

@@ -647,6 +647,10 @@ WORDS.tail = {
     ty: "plain",
     lzz: "plain",
     acf: "cauda",
+    crk: "plain",
+    cr: "plain",
+    xal: "plain",
+    yrk: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1273,5 +1277,9 @@ WORDS.tail = {
     ty: ["ʻaero", "ʔaeɾo"],  // POLLEX-Online, reflex of NP *waelo (Tahitian, from Lemaître's Lexique du tahitien contemporain) "Tahitian ʔAero — Queue des quadrupedes, des oiseaux, des raies" https://pollex.org.nz/entry/waelo/; IPA: Regular Tahitian orthography as in the row (ʻ→ʔ, r→ɾ)
     lzz: ["კუდელი", "kʼudeli"],  // en.wiktionary კუდელი (Laz), via kaikki.org "კუდელი noun — tail (usually). Inherited from Proto-Kartvelian *ḳud-; cognate with Georgian კუდი, Mingrelian კუდელი"; IPA: Regular orthography; კ = kʼ as in row
     acf: ["latjé", "latʃe"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "latjé N tail. Silon van-an, latjé kòk-la ka panché.; English–Kwéyòl: tail N latjé."; IPA: regular orthography (tj=tʃ)
+    crk: ["ᐅᓱᕀ", "osoj"],  // itwêwina (Wolvengrey, Cree: Words 2001) "osoy — -soy- tail" https://itwewina.altlab.app/search?q=osoy; IPA: SRO osoy; final y written ᕀ /j as in row (ᓂᐱᕀ /nipij)
+    cr: ["ᐅᓱᕀ", "osoj"],  // itwêwina (Wolvengrey, Cree: Words 2001) "osoy — -soy- tail" https://itwewina.altlab.app/search?q=osoy; IPA: SRO osoy; final y → ᕀ /j
+    xal: ["сүл", "syl"],  // en.wiktionary Kalmyk 'сүл' "сүл (noun) – tail /sylʲ/" IPA: Wiktionary /sylʲ/, written without palatal mark per row style (күн /kyn)
+    yrk: ["тэвӑ", "tæwə"],  // en.wiktionary Tundra Nenets тэвӑ (Pyrerka 1948 p. 299; Tereshchenko 1965/2005) "тэва (noun) – tail (of a land animal) [tæwə]" IPA: Wiktionary [tæwə] in row's phonemic style as якэ /jɑkæ) [verifier: The word is confirmed: 'tail (of a land animal)' [tæwə]. The lemma is spelled тэвӑ with reduced ӑ, and the row writes ӑ and renders it ə (намдӑсь /namdəsʲ), so ]
   }
 };

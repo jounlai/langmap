@@ -523,6 +523,11 @@ WORDS.lie = {
     ho: "plain",
     tsz: "plain",
     acf: "collocare",
+    kl: "plain",
+    oj: "plain",
+    vro: "plain",
+    kjh: "yat",
+    nog: "yat",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1015,5 +1020,10 @@ WORDS.lie = {
     ho: ["hekure", "hekure"],  // A Dictionary of Police Motu (1961) "lie: (1) to lie: koikoi gwauraia, koia (2) a lie: koikoi (3) to lie down: hekure" https://archive.org/details/police-motu; IPA: phonemic orthography
     tsz: ["ichapini", "itʃapini"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "ichapini acostarse" https://archive.org/details/purepechadiccionario; IPA: ch=tʃ; -ni infinitive as in the row
     acf: ["kouché", "kuʃe"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "kouché V 1) to lie down, to go to bed. Yo kouché mé yo pa dòmi. They lay down but they didn't sleep. / lie2, lie down V kouché." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (ou = u, ch = ʃ, é = e)
+    kl: ["nallarpoq", "naɬːaʁpoq"],  // Oqaasileriffik dictionaries: Ordbogi 1977; Oqaasersiorfik 2008 "nallarpoq – lægger sig (1977); innarpoq = nallarpoq (2008)" https://ordbog.gl/; IPA: Row's orthography rules: ll→ɬː (illarpoq /iɬːaʁpoq), r→ʁ
+    oj: ["zhingishin", "ʒiŋɡiʃin"],  // Ojibwe People's Dictionary "lie down: zhingishin vai s/he lies down, goes to bed; gawishimo vai s/he lies down, goes to bed" https://ojibwe.lib.umn.edu/search?q=lie+down&type=english; IPA: Double-vowel orthography: zh→ʒ, sh→ʃ, ng before g →ŋɡ (row bingwi /biŋɡwi); vai 3sg form like wiisini
+    vro: ["lammõma", "ˈlɑmːɤmɑ"],  // Võro–Estonian dictionary synaq.org "pikali heitma – lammõma; heitis pikali – hiiť pikäle v … lammõś maaha" https://synaq.org/dict/index.php?vaade=raamat&syna=pikali&suund=ev; IPA: Regular Võro orthography (mm=/mː/, õ=/ɤ/), da-infinitive -ma like row magama /ˈmɑɡɑmɑ
+    kjh: ["чадарға", "tʃadarˈɣa"],  // ru.wiktionary Хакасский 'чадарға' "чадарға (глагол) – лежать" IPA: Regular Cyrillic reading ғ=/ɣ/) like row чирге /tʃirˈɡe, узирға /uzirˈɣa
+    nog: ["ятув", "jaˈtuw"],  // en.wiktionary Nogai 'ятув' "ятув (verb) – to lie, to lie down" IPA: Regular Nogai Cyrillic, -ув infinitive like row турув /tuˈruw
   }
 };

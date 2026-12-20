@@ -569,6 +569,8 @@ WORDS.dig = {
     ty: "plain",
     gil: "plain",
     myv: "plain",
+    chk: "plain",
+    wls: "kalih",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1106,5 +1108,7 @@ WORDS.dig = {
     ty: ["ʻō", "ʔoː"],  // Lemaître via POLLEX-Online (OC.KOHO); Davies 1851 "OC.KOHO | ʔOo | Pieu pour enlever la bourre des cocos; enlever la bourre des cocos; creuser la terre verticalement, faire des trous dans la terre, bêcher | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: POLLEX writes long vowels doubled (ʔOo = ʻō); ʻ → ʔ, macron → ː as row
     gil: ["kena", "kena"],  // Bingham, A Gilbertese-English Dictionary (1908) "Ke'na, v. t. to dig. / Ke'niken, v. i. to dig." https://archive.org/details/gilberteseenglis0000bing; IPA: regular orthography
     myv: ["карамс", "karams"],  // ru.wiktionary карамс (эрзянский) via kaikki "карамс verb: ковырять; копать, прокопать; долбить, продолбить" https://kaikki.org/ruwiktionary/; IPA: Cyrillic letters mapped one-to-one; row infinitives in -мс unstressed (морамс /morams/)
+    chk: ["tuu", "tuː"],  // English Wiktionary (kaikki) Chuukese tuu "tuu verb: to dig" https://en.wiktionary.org/wiki/tuu; IPA: Row orthography rule: doubled vowel = long (iin /iːn/)
+    wls: ["keli", "keli"],  // POLLEX-Online, OC.KELI, East Uvea reflex (Btn) "East Uvea | Keli | Dig" https://pollex.org.nz/entry/keli/; IPA: Transparent Wallisian orthography
   }
 };

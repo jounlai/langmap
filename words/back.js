@@ -607,6 +607,14 @@ WORDS.back = {
     ksh: "hrugjaz",
     tsz: "plain",
     her: "plain",
+    dru: "plain",
+    tay: "plain",
+    bnn: "plain",
+    tvl: "tuqa",
+    oj: "plain",
+    alt: "arka",
+    vro: "selka",
+    nrf: "dorsum",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1184,5 +1192,13 @@ WORDS.back = {
     ksh: ["Rögge", "ˈʁøɡə"],  // English Wiktionary, Central Franconian 'Rögge' (via kaikki.org) "Rögge noun (Ripuarian, masculine) — back (rear of the body) /ˈʀøɡə/" https://en.wiktionary.org/wiki/Rögge; IPA: Wiktionary pronunciation; uvular r written ʁ as in most of the row's cells (Brot /bʁoːt/). Kölsch is the central Ripuarian dialect
     tsz: ["pexu", "peʃu"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "espalda pexu [pesu] / pexu kua [pesu kua] espalda" https://archive.org/details/purepechadiccionario; IPA: x = ʃ as in the row (xurhata /ʃuɽata/)
     her: ["etambo", "etambo"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "etambo, Plur. omatambo, S., Rücken; etambo rondjuuo Rücken des Hauses, d. h. Dach." https://archive.org/details/grammatikdesotji00viehuoft; IPA: letters as written (mb as in the row embo)
+    dru: ["drelreke", "ɖəɭəkə"],  // 原住民族語言線上詞典, 霧台魯凱語 "drelreke | 霧台魯凱語 | 背部" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules dr→ɖ, lr→ɭ, e→ə (row dreredrere /ɖəɾəɖəɾə)
+    tay: ["turuʼ", "turuʔ"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "turuʼ | 賽考利克泰雅語 | 背部" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography ʼ→ʔ (row ramuʼ /ramuʔ)
+    bnn: ["iku", "iku"],  // 原住民族語言線上詞典, 郡群布農語 "iku | 郡群布農語 | 背部；背 (tan-iku 背後)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
+    tvl: ["tua", "tua"],  // POLLEX-Online, Tuvalu (Jackson 2001) "EO.TUQA.1A | Tua | Back (of a person, animal, object) | (Jsn)" https://pollex.org.nz/language/tuvalu/; IPA: row orthography, letters read as written
+    oj: ["nipikwan", "nipikwan"],  // Ojibwe People's Dictionary; en.wiktionary back translation table (Ojibwe, my back: nipikwan) "nipikwan nid my back" https://ojibwe.lib.umn.edu/search?q=nipikwan&type=ojibwe; IPA: row orthography, letters read as written; ni- possessed body-part form like row nimisad 'belly'
+    alt: ["арка", "arˈka"],  // en.wiktionary арка (Southern Altai), via kaikki.org "арка — noun: back" IPA: regular Cyrillic reading with final stress as row (row эне /eˈne)
+    vro: ["sälg", "sælɡ"],  // en.wiktionary sälg (Võro), via kaikki.org "sälg — noun: back (of the body); back, rear" https://en.wiktionary.org/wiki/sälg; IPA: regular Võro orthography ä→æ, as row imä /imæ (no stress marks)
+    nrf: ["dos", "do"],  // en.wiktionary dos (Norman); en.wiktionary back translation table (Norman dos m) "dos — noun m: (Jersey, anatomy) back (of a person); from Old French dos" https://en.wiktionary.org/wiki/dos; IPA: final s silent as in French dos; row French-like reading (row ieau /jo, feu /fø)
   }
 };

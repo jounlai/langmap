@@ -592,6 +592,9 @@ WORDS.horn = {
     ja_oki: "krew",
     ho: "plain",
     ctu: "plain",
+    crk: "plain",
+    cr: "plain",
+    fax: "kerh",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1161,5 +1164,8 @@ WORDS.horn = {
     ja_oki: ["角", "tɕinu"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_01.xlsx p.157 "157 Cinu ⓪ 名 つの（角）。 (index: つの〔角〕 Cinu/ ～で突き上げるkamijuN)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary Cinu; C=tɕ per the row's 月 tɕitɕi (Cici)
     ho: ["doa", "doa"],  // A Dictionary of Police Motu (1961) "horn, animal's: doa / horn (for blowing): kibi" https://archive.org/details/police-motu; IPA: phonemic orthography
     ctu: ["xulub", "ʃuluɓ"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "xulub s cuerno; (index) cuerno m xulub" https://archive.org/details/choldiccionarioed3; IPA: x=ʃ, b=ɓ as in the row (xajlel ʃahlel)
+    crk: ["ᐁᐢᑲᐣ", "eːskan"],  // itwêwina (Wolvengrey, Cree: Words 2001) "êskan — êskan- horn, antler" https://itwewina.altlab.app/search?q=horn; IPA: SRO êskan (ê→eː) as in row
+    cr: ["ᐁᐢᑲᐣ", "eːskan"],  // itwêwina (Wolvengrey, Cree: Words 2001) "êskan — êskan- horn, antler" https://itwewina.altlab.app/search?q=horn; IPA: SRO êskan (ê→eː)
+    fax: ["cornu", "ˈkoɾnu"],  // en.wiktionary Fala 'cornu' "cornu (noun) – horn /ˈkoɾnu/" https://en.wiktionary.org/wiki/cornu#Fala; IPA: Wiktionary IPA
   }
 };

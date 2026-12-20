@@ -612,6 +612,10 @@ WORDS.chili = {
     st: "plain",
     dje: "plain",
     dzg: "plain",
+    pwn: "chilli",
+    dru: "plain",
+    bnn: "plain",
+    tay: "plain",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1164,5 +1168,9 @@ WORDS.chili = {
     st: ["tjhilise", "tʃʰilise"],  // Freelang English-Sesotho online dictionary "chilli (2 results) chilli ditjhilise; chilli tjhilise" https://www.freelang.net/online/sesotho.php; IPA: row rule: tjh = tʃʰ (ntjha /ntʃʰa, tjhelete /tʃʰelete)
     dje: ["tonko", "tonko"],  // fr.wiktionary (zarma) tonko "tonko (nom) : Piment." https://fr.wiktionary.org/wiki/tonko; IPA: row rule: Zarma spelling read as written
     dzg: ["coto", "cɔ̀tɔ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "coto cɔ̀tɔ́ cita n. piment pepper Kôlu huma coto danni. Sa sauce n'a pas de piment." https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    pwn: ["silji", "siʎi"],  // 原住民族語言線上詞典, 北排灣語 "silji = 辣椒" https://e-dictionary.ilrdf.org.tw/; IPA: row rule lj→ʎ
+    dru: ["kamangulu", "kamaŋulu"],  // 原住民族語言線上詞典, 霧台魯凱語 "kamangulu = 辣椒" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng→ŋ
+    bnn: ["mahav", "mahav"],  // 原住民族語言線上詞典, 郡群布農語 "mahav = 辣椒" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    tay: ["qurip", "qurip"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "qurip = 辣椒（通稱）" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
   },
 };

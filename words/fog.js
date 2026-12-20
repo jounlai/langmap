@@ -567,6 +567,9 @@ WORDS.fog = {
     dtp_kzj: "plain",
     her: "plain",
     nch: "plain",
+    pwn: "plain",
+    dru: "plain",
+    bnn: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1099,5 +1102,8 @@ WORDS.fog = {
     dtp_kzj: ["gavun", "ɡavun"],  // Kadazan–Malay–English dictionary (SIL Webonary 'kadazan', Penampang Coastal Kadazan; matches row vaig 'water') "gavun mist, fog, (white) cloud awan, kabus ... I worry when I see the thick fog." https://www.webonary.org/kadazan/; IPA: regular orthography as in row (g=ɡ)
     her: ["ombundu", "ombundu"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "ombundu, S., Nebel." https://archive.org/details/grammatikdesotji00viehuoft; IPA: regular orthography
     nch: ["ayauitl", "aˈjawitɬ"],  // es.wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "ayauitl, sustantivo: Neblina. Pronunciación /aˈja.wit͡ɬ/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: Source IPA (syllable dots and tie bar dropped to row style tɬ)
+    pwn: ["kerebaw", "kəɾəbaw"],  // 原住民族語言線上詞典, 北排灣語 "kerebaw = 霧氣" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə, r→ɾ (raqul→ɾaquɭ)
+    dru: ["kulrulrungu", "kuɭuɭuŋu"],  // 原住民族語言線上詞典, 霧台魯凱語 "kulrulrungu = 霧；濃霧" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, ng→ŋ
+    bnn: ["mutmut", "mutmut"],  // 原住民族語言線上詞典, 郡群布農語 "mutmut = 霧" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
   }
 };

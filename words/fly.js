@@ -618,6 +618,9 @@ WORDS.fly = {
     csb: "leteti",
     pdc: "fleugana",
     kfa: "plain",
+    pwn: "plain",
+    dru: "plain",
+    koi: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1204,5 +1207,8 @@ WORDS.fly = {
     csb: ["latac", "ˈlatats"],  // English Wiktionary (kaikki dump), Kashubian latac "latac verb: to fly (to travel through the air) /ˈla.tat͡s/" https://en.wiktionary.org/wiki/latac; IPA: Wiktionary pronunciation (row writes ts without tie)
     pdc: ["fliege", "ˈfliːɡə"],  // Rosetta Project, German, Pennsylvania Swadesh List ""fly (v.): fliege"" https://archive.org/details/rosettaproject_pdc_swadesh-1; IPA: row orthography: ie = iː (grie /ɡriː/, vier /fiːɐ̯/), g = ɡ, final e = ə, verbs stressed on first syllable (singe /ˈsɪŋə/)
     kfa: ["ಪಾರ್", "paːrɨ"],  // Rosetta Project, Kodava Swadesh List ""fly (v.): pār-"" https://archive.org/details/rosettaproject_kfa_swadesh-1; IPA: source stem pār-; row writes consonant-final verb stems with ɨ (ತಿನ್ನ್ /tinnɨ/ for source tinn-)
+    pwn: ["miperper", "mipəɾpəɾ"],  // 原住民族語言線上詞典, 北排灣語 "miperper | 詞根 perper- | 北排灣語 | 飛翔 (perper- 具有飛之意)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules e→ə, r→ɾ (row varung /vaɾuŋ)
+    dru: ["ngiapapalay", "ŋiapapalaj"],  // 原住民族語言線上詞典, 霧台魯凱語 "ngiapapalay | 霧台魯凱語 | 飛翔 (ngipalapalay 在飛)" https://e-dictionary.ilrdf.org.tw/; IPA: same form and IPA as row airplane ngiapapalay /ŋiapapalaj
+    koi: ["лэбны", "lebnɨ"],  // en.wiktionary лэбны (Komi-Permyak); en.wiktionary fly translation table (Komi-Permyak лэбны) "Komi-Permyak лэбны, From Proto-Permic *lɛbni — Verb: to fly" IPA: row -ны infinitive style (row кувны /kuvnɨ); ы→ɨ
   }
 };

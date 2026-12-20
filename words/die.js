@@ -649,6 +649,14 @@ WORDS.die = {
     ctu: "plain",
     tsz: "plain",
     cab: "plain",
+    pwn: "acay",
+    dru: "plain",
+    tay: "plain",
+    trv: "plain",
+    bnn: "plain",
+    wls: "acay",
+    nog: "ol",
+    nrf: "mer",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1270,5 +1278,13 @@ WORDS.die = {
     ctu: ["chämel", "tʃɨmel"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "chAmel 1. vi morir An mi' chAmel ... ; (index) morir vi chAmel; sajtel (Tila)" https://archive.org/details/choldiccionarioed3; IPA: the dictionary's A is ä = ɨ; -el verbal noun like the row's sleep wäyel wɨjel
     tsz: ["uarhini", "waɽini"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "uarhini [ualini] morir" https://archive.org/details/purepechadiccionario; IPA: -ni infinitive like the row's eat tʼireni; u=w, rh=ɽ
     cab: ["ouwe", "ouwe"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "Ouwe (ou-we), v. die, v. morir, v. / Ouwe (ou-we), v. decease, v. morir, v." https://archive.org/details/garudia; IPA: phonemic orthography; bare verb stem like the row's drink ata
+    pwn: ["macai", "matsai"],  // 原住民族語言線上詞典, 北排灣語 "macai | 詞根 cai- | 北排灣語 | 死亡 (also macayanga 已經死了)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule c→ts (row cumai /tsumai)
+    dru: ["wapacay", "wapatsai"],  // 原住民族語言線上詞典, 霧台魯凱語 "wapacay | 霧台魯凱語 | 死亡；過世 (also pacay 死亡)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules c→ts, final ay→ai (row eray /əˈɾai); wa- verb like row wakaane eat
+    tay: ["mhuqil", "mhuqil"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "mhuqil | 詞根 huqil | 賽考利克泰雅語 | 死亡；死" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written (row maniq /maniq)
+    trv: ["mhuqil", "mhuqil"],  // 原住民族語言線上詞典, 太魯閣語 "mhuqil | 詞根 huqil | 太魯閣語 | 死；死亡" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
+    bnn: ["mataz", "matað"],  // 原住民族語言線上詞典, 郡群布農語 "mataz | 郡群布農語 | 死亡 (root ataz 死亡)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule z→ð (row sapuz /sapuð)
+    wls: ["mate", "mate"],  // POLLEX-Online, East Uvea (Rensch) "AN.MATE.1A | Mate | Die, dead | (Rch); PN.MATE-GA | Matega | Mort (n); mourir" https://pollex.org.nz/language/east-uvea/; IPA: row orthography, letters read as written
+    nog: ["оьлуьв", "øˈlyw"],  // en.wiktionary оьлуьв (Nogai) + ru.wiktionary оьлуьв (Ногайский) "оьлуьв — to die (en); глагол: умирать (ru)" IPA: row -в verb style and spelling rules (row оьлтируьв /øltiˈryw, келуьв /keˈlyw)
+    nrf: ["mouothi", "mwɔði"],  // en.wiktionary mouothi (Norman, Jersey); en.wiktionary die translation table (Norman mouothi) "mouothi — (Jersey) to die; from Old French morir" https://en.wiktionary.org/wiki/mouothi; IPA: row Jèrriais spelling rules ouo→wɔ, th→ð (row caûque-souothis /koːk swɔði, méthe /mɛð)
   }
 };

@@ -710,6 +710,9 @@ WORDS.cloud = {
     fj: "plain",
     her: "plain",
     acf: "nubes",
+    wls: "qao",
+    cr: "plain",
+    crk: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1402,5 +1405,8 @@ WORDS.cloud = {
     fj: ["o", "oː"],  // English Wiktionary, Fijian entry o (headword ō), citing Gatty 2009 p.185 "o (noun): cloud" https://en.wiktionary.org/wiki/o; IPA: regular Fijian orthography [verifier: Cloud is confirmed, but the headword is ō, a long vowel (from PCP *qao). Standard spelling writes o, so the IPA should be oː.]
     her: ["otjikamba", "otʃikamba"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Cloud, n. Otyi-kamba; cluster of light clouds, oru-suzu" https://archive.org/details/11646920bsb; IPA: Kolbe's otyi- is modern otji- (row: otjiuru otʃiuru)
     acf: ["nwaj", "nwaʒ"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "nwaj N cloud. Syèl-la kouvè épi nwaj jòdi-a. [< Fr. nuage]; English–Kwéyòl: cloud N nwaj."; IPA: regular orthography (j=ʒ)
+    wls: ["ʻao", "ʔao"],  // POLLEX-Online, East Uvean reflex of OC *QAO.1, citing Rensch 1984 Dictionnaire Wallisien-Français "OC.QAO.1 | ʔAo | Cloud | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: regular orthography; ʻ = ʔ as in row faʻē → faʔeː
+    cr: ["ᐘᐢᑯᐤ", "waskow"],  // itwêwina Plains Cree dictionary (CW 2001; AECD) "waskow NI-2 — cloud CW" https://itwewina.altlab.app/word/waskow/; IPA: SRO waskow, regular; syllabics with final ᐢ and ᐤ as in row ᐃᐢᑯᑌᐤ
+    crk: ["ᐘᐢᑯᐤ", "waskow"],  // itwêwina Plains Cree dictionary (CW 2001; AECD) "waskow NI-2 — cloud CW" https://itwewina.altlab.app/word/waskow/; IPA: SRO waskow, regular; syllabics as in row
   }
 };

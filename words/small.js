@@ -661,6 +661,9 @@ WORDS.small = {
     ja_oki: "plain",
     lzz: "plain",
     acf: "pittus",
+    wls: "plain",
+    lep: "plain",
+    iu: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1294,5 +1297,8 @@ WORDS.small = {
     ja_oki: ["くーさん", "kuːsaɴ"],  // 国立国語研究所『沖縄語辞典』 p.346 "kuusaN ① 形 — 小さい。また,幼い。kuusaru?ucini.幼時に。同義語gumasaNは小さい･細かい･小粒であるの意。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization kuusaN; -saɴ adjective like row まぎさん maɡisaɴ
     lzz: ["წულუ", "tsʼulu"],  // en.wiktionary წულუ (Laz), via kaikki.org "წულუ adj — small, little, petty; small (in volume); minor in age. Inherited from Proto-Georgian-Zan *c̣wl-il- 'little, small'"; IPA: Regular orthography; წ = tsʼ as in row წკარი tsʼkʼari
     acf: ["piti", "piti"],  // Kwéyòl Dictionary (Frank ed., 2001) "piti (var: ti) ADJ 1) little, small. Kay-la twò piti pou nou tout ...; English index: small ADJ piti." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key (phonemic orthography)
+    wls: ["likiliki / liliki", "likiliki / liliki"],  // POLLEX-Online, East Uvean reflex of AN *RIKI (Rensch 1984) "AN.RIKI | Li(ki)liki | Petit, mince, exigu, de courte taille | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: regular orthography; the headword Li(ki)liki gives both forms
+    lep: ["ᰣᰦᰆᰪᰮ", "ʔacɯm"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰣᰦᰆᰪᰮ "ᰣᰦᰆᰪᰮ \ʔa.cɯm\ (lepcha, adjectif) — Petit." https://fr.wiktionary.org/wiki/ᰣᰦᰆᰪᰮ; IPA: pronunciation stated in the entry
+    iu: ["ᒥᑭᔪᖅ", "mikijuq"],  // fr.wiktionary (kaikki fr dump), Inuktitut mikijuq "mikijuq (ᒥᑭᔪᖅ) \mikijʊq\ — Petit, étroit. Ex. ᐃᒡᓗ ᒥᑭᔪᖅ. Iglu mikijuq." https://fr.wiktionary.org/wiki/mikijuq; IPA: pronunciation stated in the entry, ʊ written u as in row ᐱᐅᔪᖅ /piujuq
   }
 };

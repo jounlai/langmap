@@ -654,6 +654,9 @@ WORDS.come = {
     gil: "plain",
     cab: "plain",
     tsz: "plain",
+    pwn: "plain",
+    bnn: "plain",
+    tay: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1282,5 +1285,8 @@ WORDS.come = {
     gil: ["roko", "ɾoko"],  // Bingham, A Gilbertese-English Dictionary (1908) "Ro'ko, v. i. to come; to arrive. / Ro'ko, n. an arrival." https://archive.org/details/gilberteseenglis0000bing; IPA: accent dropped as in the row; r = ɾ as in the row
     cab: ["iabinha", "iabinha"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "iabinha (ia-bin-ha), v. come, v. venir, v." https://archive.org/details/garudia; IPA: phonemic orthography, vowels kept as written as in the row (ouwe /ouwe/)
     tsz: ["jurhani", "xuɽani"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "jurhani [julani] venir / venir jurhani" https://archive.org/details/purepechadiccionario; IPA: j = x (row jenchekua /xentʃekʷa/), rh = ɽ, -ni infinitive
+    pwn: ["mangtjez", "maŋtʲəz"],  // 原住民族語言線上詞典, 北排灣語 "mangtjez = 來" https://e-dictionary.ilrdf.org.tw/; IPA: row rules ng→ŋ, tj→tʲ, e→ə
+    bnn: ["minsuma", "minsuma"],  // 原住民族語言線上詞典, 郡群布農語 "minsuma = 來" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    tay: ["muwah", "muwah"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "muwah = 來" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
   }
 };

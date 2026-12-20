@@ -908,6 +908,8 @@ WORDS.bread = {
     myp: "plain",
     pnb: "roti",
     maw: "plain",
+    dru: "panis",
+    bnn: "panis",
   },
   family2: {
     maw: "braud",
@@ -1766,5 +1768,7 @@ WORDS.bread = {
     myp: ["páohoi", "páohoi"],  // fr.wiktionary, páohoi (Pirahã), word given by Daniel L. Everett "páohoi : Pain. — Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/p%C3%A1ohoi; IPA: Pirahã orthography matches its phonemes here; tone kept as in the row (hoaí /hoaí)
     pnb: ["روٹی", "roːʈiː"],  // en.wiktionary translations of 'bread' (Western Punjabi روٹی f; Punjabi ਰੋਟੀ) "Western Punjabi: روٹی f" https://en.wiktionary.org/wiki/bread; IPA: regular Shahmukhi reading roṭī (و=oː, ٹ=ʈ, ی=iː) as in row (پانی /paːɳiː)
     maw: ["paanu / bɔrɔbɔrɔ", "paːnu / bɔrɔbɔrɔ"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "paanu Twi paanoo syn bɔrɔbɔrɔ n bread; bɔrɔbɔrɔ English Hausa burodi syn paanu n bread"; IPA: Row rules (double vowel=ː). Two synonyms with different origins: paanu < Twi paanoo (Portuguese pão), bɔrɔbɔrɔ < Hausa burodi (English bread)
+    dru: ["pange", "paŋə"],  // 原住民族語言線上詞典, 霧台魯凱語 "pange | 霧台魯凱語 | 麵包；餅" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules ng→ŋ, e→ə
+    bnn: ["paang", "paaŋ"],  // 原住民族語言線上詞典, 郡群布農語 "paang | 郡群布農語 | 麵包-借詞" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule ng→ŋ; long vowels written double as in row ngaan /ŋaan
   },
 };

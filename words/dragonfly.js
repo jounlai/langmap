@@ -576,6 +576,8 @@ WORDS.dragonfly = {
     ja_kg: "plain",
     mdf: "other",
     tyv: "igne",
+    nog: "igne",
+    mrj: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1107,5 +1109,7 @@ WORDS.dragonfly = {
     ja_kg: ["あけっ", "akeʔ"],  // JLect, entry あけ・あけっ (Kagoshima) "あけ・あけっ ake · akeq (romanization akeʔ) ... 意味： とんぼ・トンボ【蜻蛉】、あかとんぼ【赤蜻蛉】 Tags: Kagoshima dialect; etymology: cognate with Kagoshima あけず, あきつ, standard あきつ【秋津】 'dragonfly'" https://www.jlect.com/entry/2025/ake-akeq/; IPA: Source romanization akeʔ; final っ = ʔ as in row 火っ /çiʔ/
     mdf: ["салмоксонь салай", "salməksənʲ salaj"],  // Akusanat, entry салай "салмоксонь салай, phonet salməksəń salaj; fin sudenkorento (Odonata)" IPA: source phonetic transcription
     tyv: ["инелик", "ineˈlik"],  // tyvan.ru Russian–Tuvan dictionary (online dictionary search) "стрекоза ж 1. инелик 2. перен. (о ребёнке, непоседе) орлан-шоваа уруг" https://tyvan.ru/dictionary; IPA: regular Tuvan Cyrillic reading, final stress as in row (ыяш ɯˈjaʃ, чечек tʃɛˈtʃɛk)
+    nog: ["ийнелик", "ijneˈlik"],  // fr.wiktionary (kaikki fr dump), Nogai ийнелик "ийнелик (nogaï, nom commun) — Libellule." IPA: regular orthography (ий = ij), final stress as in row (кишкей → kiʃˈkej)
+    mrj: ["коговуйванды", "koɡovujvandə"],  // ru.wiktionary (kaikki ru dump), Hill Mari коговуйванды "коговуйванды [kogoβujβandɤ̘] (горномарийский, существительное) — стрекоза" IPA: source transcription [kogoβujβandɤ̘], adapted to row style (в = v as in вӹд → vɯð; final ы = ə as in кужы → kuʒə)
   },
 };

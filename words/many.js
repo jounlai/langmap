@@ -545,6 +545,10 @@ WORDS.many = {
     gil: "plain",
     bxr: "plain",
     acf: "plain",
+    dru: "plain",
+    tay: "plain",
+    bnn: "plain",
+    krl: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1063,5 +1067,9 @@ WORDS.many = {
     gil: ["mwaiti", "mʷaisi"],  // Bingham, A Gilbertese-English Dictionary (1908) "M'a'iti, a. many; much." https://archive.org/details/gilberteseenglis0000bing; IPA: Bingham's m' = modern mw; row rules mw/bw → mʷ/bʷ and ti → si (row tea ti /si/)
     bxr: ["олон", "oloŋ"],  // ru.wiktionary олон (бурятский) via kaikki "олон adv: много" https://kaikki.org/ruwiktionary/; IPA: row rule final н → ŋ (морин /moriŋ/)
     acf: ["an chay", "ã ʃaj"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "many ADJ an chay, an pil, anbadjo, pa dé. / an chay 1) much, many. Yo ni an chay lajan." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (an = ã as in van vã, ch = ʃ, y = j as in sòlèy sɔlɛj)
+    dru: ["makalra", "makaɭa"],  // 原住民族語言線上詞典, 霧台魯凱語 "makalra | 霧台魯凱語 | 很多；多 (root kalra 多)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule lr→ɭ
+    tay: ["cingay", "tsiŋaj"],  // 原住民族語言線上詞典, 賽考利克泰雅語 "cingay | 賽考利克泰雅語 | 很多；多" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules c→ts, ng→ŋ, y→j (row byacing /bjatsiŋ)
+    bnn: ["supah", "supah"],  // 原住民族語言線上詞典, 郡群布農語 "supah | 郡群布農語 | 多的" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
+    krl: ["äijä", "ˈæi̯jæ"],  // en.wiktionary äijä (Karelian), via kaikki.org "äijä — determiner: a lot of; IPA /ˈæi̯jæ/" https://en.wiktionary.org/wiki/äijä; IPA: Wiktionary pronunciation section
   }
 };

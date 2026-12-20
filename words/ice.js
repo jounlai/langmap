@@ -553,6 +553,11 @@ WORDS.ice = {
     rup: "glacies",
     to: "plain",
     acf: "glacies",
+    oj: "plain",
+    cr: "plain",
+    lad: "bur",
+    alt: "bur",
+    yrk: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1074,5 +1079,10 @@ WORDS.ice = {
     rup: ["gljets", "ɡʎets"],  // en.wiktionary gljets (Aromanian), via kaikki.org; en.wiktionary 'ice' translation table "gljets noun (neuter) — ice; frost. From Vulgar Latin *glacium; compare Romanian gheață"; IPA: Regular Aromanian orthography (lj = ʎ, ts = ts); monosyllable without stress mark like row vin
     to: ["ʻaisi", "ʔaisi"],  // NSW Department of Education, Bilingual Dictionary for ESL Beginners: English/Tongan (EAL/D) "n ice ‘aisi; n ice-cream ‘aisikilimi" https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/multicultural-education/eald/eald-bilingual-dictionary-tongan.pdf; IPA: regular Tongan orthography, fakauʻa = ʔ as in row's faʻē faʔeː
     acf: ["laglas", "laɡlas"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "laglas N ice. La pa ni pyès laglas an vè mwen. There's no ice in my glass. [< Fr. la glace]" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
+    oj: ["mikwam", "mikwam"],  // Ojibwe People's Dictionary (Univ. of Minnesota) "The basic noun for the substance "ice" is mikwam … ice mikwam na" https://ojibwe.lib.umn.edu/search?q=ice&type=english; IPA: Regular double-vowel orthography as used in the row (makwa /makwa)
+    cr: ["ᒥᐢᑿᒥᕀ", "miskwamij"],  // itwêwina (Wolvengrey, Cree: Words 2001) "miskwamiy — miskwamiy- ice" https://itwewina.altlab.app/search?q=ice; IPA: SRO miskwamiy; final y → ᕀ /j
+    lad: ["buz", "buz"],  // en.wiktionary Ladino 'buz' (from Turkish buz) "buz (noun) – ice" https://en.wiktionary.org/wiki/buz#Ladino; IPA: Phonemic Aki Yerushalayim orthography (z=/z/), as row nariz /naˈɾiz
+    alt: ["мус", "mus"],  // en.wiktionary Southern Altai 'мус' "мус (noun) – ice" IPA: Regular Altai Cyrillic reading, monosyllable
+    yrk: ["салаба", "salaba"],  // en.wiktionary Tundra Nenets 'салаба' "салаба (noun) – ice [sʌɫʌbʌ]" IPA: Wiktionary phonetic [sʌɫʌbʌ] normalised to the row's phonemic style (яха /jaxa)
   }
 };

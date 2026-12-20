@@ -489,6 +489,7 @@ WORDS.round = {
     ho: "plain",
     tsz: "plain",
     her: "plain",
+    vro: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -937,5 +938,6 @@ WORDS.round = {
     ho: ["kuboru", "kuboru"],  // A Dictionary of Police Motu (1961) "round; circular: kuboru / kuboru: (1) round, circular, oval" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row
     tsz: ["uirhipiti", "wiɽipiti"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "uirhipiti [uilipiti] redondo / redondo uirhipiti" https://archive.org/details/purepechadiccionario; IPA: rh = ɽ and u before a vowel = w, as in the row (uarhini /waɽini/)
     her: ["putuputu", "putuputu"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "putuputu, Adj., rund, d. h. kugelförmig; ehi eputuputu die runde Erde" https://archive.org/details/grammatikdesotji00viehuoft; IPA: letters as written, as in the row (omboroto /omboroto/)
+    vro: ["ümärik", "ˈymærik"],  // Võro–Estonian dictionary synaq.org "ümmargune → tsõõrik, tsõõrikanõ, ümärik, höörik; ümmargune nagu pall – ümärik niguq palľ" https://synaq.org/dict/index.php?vaade=raamat&syna=%C3%BCmmargune&suund=ev; IPA: Regular Võro orthography (ü=/y/, ä=/æ/), initial stress as in row
   }
 };

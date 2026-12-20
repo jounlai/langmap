@@ -427,6 +427,8 @@ WORDS.newspaper = {
     ee: "newssheet",
     luo: "coin",
     ksh: "news",
+    bnn: "news",
+    oj: "plain",
   },
   family2: {
     ar: "leaf",
@@ -817,6 +819,8 @@ WORDS.newspaper = {
         ee: "own",
         luo: "loan",
         ksh: "shift",
+        bnn: "loan",
+        oj: "plain",
       },
       family2: {
         gu: "loan",
@@ -1195,6 +1199,8 @@ WORDS.newspaper = {
         ee: "plain",
         luo: "gazeta",
         ksh: "zeitung",
+        bnn: "shinbun",
+        oj: "plain",
       },
       family2: {
         ar: "plain",
@@ -1587,5 +1593,7 @@ WORDS.newspaper = {
     ee: ["nyadzɔdzɔgbalẽ", "ɲadzɔdzɔɡbalẽ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'newspaper n. nyadzɔdzɔ-gbalẽ' (OCR 'nyadzodzo- gbalé')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row ny → ɲ, g → ɡ (agbalẽ /aɡbalẽ)
     luo: ["gaset", "ɡaset"],  // Odaga, English-Dholuo Dictionary (1997) "'newspaper (n) gaset.'" https://archive.org/details/eng-dho; IPA: g → ɡ (row got /ɡɔt)
     ksh: ["Zeidung", "ˈtsaɪdʊŋ"],  // koelsch-woerterbuch.de 'Zeidung' ""Zeidung Kölsch – Zeitung Hochdeutsch"" https://www.koelsch-woerterbuch.de/; IPA: row orthography rules: Z = ts (Zucker /ˈtsʊkɐ/), ei = aɪ (Stein /ʃtaɪn/, Schnei /ʃnaɪ/), u before ng = ʊ, ng = ŋ
+    bnn: ["sinbung", "sinbuŋ"],  // 原住民族語言線上詞典, 郡群布農語 "sinbung | 郡群布農語 | 新聞；報紙" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule ng→ŋ
+    oj: ["babaamaajimoo-mazinaʼigan", "babaːmaːdʒimoː mazinaʔiɡan"],  // Ojibwe People's Dictionary "newspaper — babaamaajimoo-mazina'igan ni a newspaper" https://ojibwe.lib.umn.edu/search?q=newspaper&type=english; IPA: row orthography: doubled vowel → ː, j→dʒ, ʼ→ʔ (row mazinaʼigan /mazinaʔiɡan)
   }
 };

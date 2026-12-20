@@ -698,6 +698,8 @@ WORDS.child = {
     frr: "barna",
     mh: "plain",
     crs: "infans",
+    pmt: "plain",
+    fud: "plain",
   },
   family2: {
     krc: "bala",
@@ -1375,5 +1377,7 @@ WORDS.child = {
     frr: ["bjarn", "bʝaɐ̯n"],  // English Wiktionary (kaikki) North Frisian bjarn, tagged Mooring "bjarn n (plural bjarne) (Mooring) child; IPA [bʝaɐ̯n]" https://en.wiktionary.org/wiki/bjarn; IPA: Source IPA (Mooring, the row's variety)
     mh: ["ajri", "ɰætʲrˠij"],  // Marshallese-English Online Dictionary (MOD) "ajri {hajriy}. v. intr.; n. inal. ajriū ... child; kid; toddler." https://ling.lll.hawaii.edu/dicts/MOD/MED2A.htm; IPA: MED phonemic {hajriy}; h→ɰ, j→tʲ, r→rˠ per row mapping (cf. raij {rahyij}→rˠæɰjitʲ)
     crs: ["zanfan", "zãfã"],  // WOLD, Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 2.27 the child "the child: zanfan, segments z ã f ã, < French les enfants (also piti, marmay, toto)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments z ã f ã; row writes nasal vowels as ã (manman→mãmã)
+    pmt: ["tama", "tama"],  // POLLEX-Online, Tuamotu (Stn) "TAMA.1A [OC] Child | Tama | Child; an honorific form of address (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    fud: ["tama", "tama"],  // POLLEX-Online, East Futuna (Bgs) "TAMA.1A [OC] Child | Tama | Child, boy (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
   }
 };

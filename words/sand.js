@@ -682,6 +682,8 @@ WORDS.sand = {
     fit: "plain",
     koi: "plain",
     oj: "plain",
+    pmt: "qenay",
+    fud: "qenay",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1337,5 +1339,7 @@ WORDS.sand = {
     fit: ["hiekka", "ˈhiekːɑ"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup sand "sand (N) (N) hiekka , (N) hieta , (N) santa Golvet tvättades med sand. Laattiat pesthiin hiekala." https://sanat.gtdict-02.uit.no/swe/fit/?lookup=sand; IPA: Row orthography (kk = kː as in kissa /ˈkisːɑ/); first-listed
     koi: ["лыа", "lɨa"],  // Akusanat (open Uralic dictionary), entry "= лыа (N) = … rus песок (N)" IPA: Regular Cyrillic reading as row (лы /lɨ/)
     oj: ["mitaawang", "mitaːwaŋ"],  // Ojibwe People's Dictionary, English search 'sand' "mitaawang ni 'sand' (bingwi ni 'ashes; sand')" https://ojibwe.lib.umn.edu/search?q=sand&type=english; IPA: Double-vowel orthography as row (nimaamaa /nimaːmaː/, ng = ŋ)
+    pmt: ["one", "one"],  // POLLEX (Stimson), Tuamotu "One — Sand (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
+    fud: ["ʻone", "ʔone"],  // POLLEX (Biggs), East Futuna "ʔOne — Sand (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: ʔ → ʻ per row
   }
 };

@@ -700,6 +700,10 @@ WORDS.hair = {
     bi: "hera",
     pon: "plain",
     lad: "capillus",
+    tsu: "plain",
+    pyu: "plain",
+    mrq: "plain",
+    tkl: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1384,5 +1388,9 @@ WORDS.hair = {
     bi: ["hea", "hea"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "hea — noun — hair" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface (cf. bea/bea)
     pon: ["pitenmoang", "pitenmɔŋ"],  // New Pohnpeian-English Dictionary (Rehg et al.) "pitenmoang n. (3sg. pitenmoange) hair, of the head. cf. [meing] ieuieuleng ..." https://www2.hawaii.edu/~rehg/pnp-p.htm; IPA: orthography oa→ɔ (short, no h), cf. row moahng→mɔːŋ
     lad: ["kaveyo", "kaˈvejo"],  // Kantoniko Ladino dictionary data (words/kaveyo.yaml) "ladino: kaveyo, accented: kavéyo — inglez: hair; fransez: cheveux" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: source gives stress kavéyo; y→j as in row kavayo→kaˈvajo
+    tsu: ["fʼʉsʉ", "fʔɨsɨ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "fʼʉsʉ = 頭髮" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ʼ=ʔ, ʉ=ɨ)
+    pyu: ["arebu", "arəbu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "arebu [南王卑南語] = 頭髮" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə)
+    mrq: ["ouoho", "ouoho"],  // POLLEX, Marquesas, Dordillon (Dln) "XE.RAU-QOHO | Ouoho | Cheveux. Tresses de cheveux pour ornement (Lch). | (Dln)" https://pollex.eva.mpg.de/language/marquesas/; IPA: regular orthography
+    tkl: ["lauulu", "lauulu"],  // POLLEX, Tokelau, Simona 1986 (Sma) "PN.LAU-QULU | Lauulu | Hair of head | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
   }
 };

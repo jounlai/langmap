@@ -578,6 +578,7 @@ WORDS.dragonfly = {
     tyv: "igne",
     nog: "igne",
     mrj: "plain",
+    smn: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1111,5 +1112,6 @@ WORDS.dragonfly = {
     tyv: ["инелик", "ineˈlik"],  // tyvan.ru Russian–Tuvan dictionary (online dictionary search) "стрекоза ж 1. инелик 2. перен. (о ребёнке, непоседе) орлан-шоваа уруг" https://tyvan.ru/dictionary; IPA: regular Tuvan Cyrillic reading, final stress as in row (ыяш ɯˈjaʃ, чечек tʃɛˈtʃɛk)
     nog: ["ийнелик", "ijneˈlik"],  // fr.wiktionary (kaikki fr dump), Nogai ийнелик "ийнелик (nogaï, nom commun) — Libellule." IPA: regular orthography (ий = ij), final stress as in row (кишкей → kiʃˈkej)
     mrj: ["коговуйванды", "koɡovujvandə"],  // ru.wiktionary (kaikki ru dump), Hill Mari коговуйванды "коговуйванды [kogoβujβandɤ̘] (горномарийский, существительное) — стрекоза" IPA: source transcription [kogoβujβandɤ̘], adapted to row style (в = v as in вӹд → vɯð; final ы = ə as in кужы → kuʒə)
+    smn: ["kyeškirčuáimâš", "ˈkyeʃkirtʃuaimɐʃ"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "sudenkorento → kyeškirčuáimâš, käškirčuáimâš, käškimčuáimâš, käskeečuáimâš (smn, N)" https://satni.org/; IPA: row rules: ye as in kyeli /ˈkyeli/, uái as in uái'vi /ˈuaivi/, č=/tʃ/, š=/ʃ/, â=/ɐ/
   },
 };

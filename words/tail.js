@@ -654,6 +654,8 @@ WORDS.tail = {
     bi: "tagla",
     lad: "cauda",
     tvl: "plain",
+    pmt: "plain",
+    fud: "siku",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1287,5 +1289,7 @@ WORDS.tail = {
     bi: ["tel", "tel"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "tel / noun / tail" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography = IPA as in row
     lad: ["kola", "ˈkola"],  // Diksionario de Ladinokomunita (Orgun & Tinoco), https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf "kóla: tail, end, queue. Eg.: Lo ke le dishe, lo tomo por la kola."; IPA: regular orthography; stress from dictionary accent kóla [verifier: Confirmed: 'kóla: tail, end, queue.' The row leaves out stress accents on regular words (kavesa, montanya), so kola is right. Only the URL is added.]
     tvl: ["velo", "velo"],  // POLLEX (Polynesian Lexicon Project), Tuvalu, set NP.WAELO (source Rby) "NP.WAELO | Velo | Tail (not of fish) | (Rby)" https://pollex.eva.mpg.de/; IPA: regular Tuvaluan orthography = IPA as in row (vai /vai)
+    pmt: ["vaero", "vaero"],  // POLLEX (Stimson), Tuamotu, NP.WAELO "Vaero — Tail and adjacent parts of four-footed animal (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
+    fud: ["siku", "siku"],  // POLLEX (Biggs), East Futuna "Siku — Tail, end (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
   }
 };

@@ -573,6 +573,13 @@ WORDS.fog = {
     vro: "plain",
     lad: "plain",
     esu: "plain",
+    ckv: "plain",
+    tsu: "plain",
+    tao: "plain",
+    pyu: "plain",
+    pmt: "plain",
+    mrq: "kabut",
+    niu: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1111,5 +1118,12 @@ WORDS.fog = {
     vro: ["udsu", "udsu"],  // Võro-eesti-võro sõnaraamat (synaq.org), Estonian→Võro "udu → udsu udsu utsu; undsõq ...; heinamaa kohal heljub udu → udsu hõľos hainamaa kotsil" https://synaq.org/dict/index.php?vaade=raamat&syna=udu&suund=ev; IPA: row orthography, letters read as written (row vesi /vesi)
     lad: ["bruma / duman", "ˈbɾuma / duˈman"],  // Diksionario de Ladinokomunita: Djudeo-Espanyol a Inglez (archive.org) "bruma, duman: mist, fog. ... mist, fog: bruma, duman." https://archive.org/details/diksionario-de-djudeo-espanyol-a-inglez-diksionario-de-inglez-a-djudeo-espanyol-pdfdrive-1; IPA: row orthography; Spanish-type stress rules (vowel-final penultimate, consonant-final final)
     esu: ["taituk", "taituk"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "taituk fog; mist # taitugmun 'into the fog'; taituum akuliini 'amidst the fog'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography letters read as written
+    ckv: ["senipung", "sənipuŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "senipung = 霧" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə, ng=ŋ)
+    tsu: ["mvʉecʉ", "mvɨetsɨ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "mvʉecʉ = 霧" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ʉ=ɨ, c=ts)
+    tao: ["taʼaʼaso", "taʔaʔaso"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "taʼaʼaso = 霧" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography (ʼ=ʔ)
+    pyu: ["kemutrikutr", "kəmuʈikuʈ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "kemutrikutr [南王卑南語] = 霧" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə, tr=ʈ as in triur /ʈiur)
+    pmt: ["pūrehu", "puːrehu"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "CC.PUU-LEFU | Puurehu | Mist, haze, spray | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: doubled vowel = long vowel, macron as in the row
+    mrq: ["kohu", "kohu"],  // POLLEX, Marquesas, Dordillon 1931 (Dln) with Lynch "OC.KOFU.2 | Kohu. Tu/kohu (NKH)... | Cloud, fog. Brouillard (Lch). | (Dln)" https://pollex.eva.mpg.de/language/marquesas/; IPA: regular orthography; the same word as the row's cloud cell, and the source gives the fog sense directly (cloud/fog homonym)
+    niu: ["pulefu", "pulefu"],  // POLLEX, Niue, Sperlich (Sph) / McEwen (McE) "CC.PUU-LEFU | Polefu. Pulefu (Sph). | Mist, fog; indistinct, misty; to see with difficulty. To blur (Sph). | (McE)" https://pollex.eva.mpg.de/language/niue/; IPA: Sperlich's spelling, regular orthography
   }
 };

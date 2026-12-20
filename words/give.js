@@ -625,6 +625,12 @@ WORDS.give = {
     nrf: "deh",
     fit: "emta",
     bi: "geb",
+    ckv: "plain",
+    szy: "beray",
+    tsu: "plain",
+    pmt: "plain",
+    fud: "plain",
+    tkl: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1223,5 +1229,11 @@ WORDS.give = {
     nrf: ["donner", "dɔne"],  // English Wiktionary (kaikki) Norman donner, tagged Jersey "donner (Jersey) to give (also bailli; Guernsey baillier, dounnaïr)" https://en.wiktionary.org/wiki/donner; IPA: Regular Jèrriais -er infinitive reading
     fit: ["antaa", "ˈɑntɑː"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup ge "ge (V) 1. (V) antaa … ge med sig antaa perhiin" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=ge; IPA: Row orthography (aa = ɑː as in maa /mɑː/)
     bi: ["givim", "ɡivim"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "give givim verb" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling (g = ɡ as gud /ɡud/)
+    ckv: ["bula", "bula"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "bula = 給" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules
+    szy: ["pabeli", "pabəli"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "pabeli = 給" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (e=ə as in bukes /bukəs)
+    tsu: ["mofi", "mofi"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "mofi = 給" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    pmt: ["tuku", "tuku"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "PN.TUKU.C | Tuku | To loose, let go; give, deliver up; allow | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    fud: ["soli", "soli"],  // POLLEX, East Futuna (Rch) "EO.SOLI.1 | Soli | Give, present, award. | (Rch)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    tkl: ["foaki", "foaki"],  // POLLEX, Tokelau, Simona 1986 Tokelau Dictionary (Sma) "AN.FOAKI | Foaki | Give | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
   }
 };

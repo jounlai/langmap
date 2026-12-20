@@ -633,6 +633,13 @@ WORDS.sit = {
     nrf: "plain",
     fit: "istu",
     bi: "sed",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "plain",
+    tao: "plain",
+    pyu: "plain",
+    pmt: "nofo",
+    fud: "nofo",
   },
   family2: {
     acw: "qaad",
@@ -1237,5 +1244,12 @@ WORDS.sit = {
     nrf: ["assiéthe", "asjɛð"],  // en.wiktionary Norman 'assiéthe' (Jersey) "assiéthe – (Jersey) to sit down, get seated; to sit down, be seated" https://en.wiktionary.org/wiki/assi%C3%A9the; IPA: Row's Jèrriais rules: th=/ð/ (méthe /mɛð, baithe /bɛð), ié=/jɛ/ (pièrre /pjɛr)
     fit: ["istua", "ˈistuɑ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'sitta' "sitta (V) (V) istua , (V) istuskella ... sitta i fängelse istua fankilassa" https://sanat.gtdict-02.uit.no/detail/swe/fit/sitta.html; IPA: regular orthography
     bi: ["sidaon", "sidaon"],  // Bislama Spelling Dictionary EN-BI v1.1 "sit down sidaon verb; sit down sitdaon verb" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
+    ckv: ["madded", "maddəd"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "madded = 坐" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə, geminate kept double)
+    szy: ["mueneng", "muənəŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "mueneng = 坐" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (e=ə, ng=ŋ)
+    tsu: ["yusungu", "jusuŋu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "yusungu = 坐 (variant yusuhngu)" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (y=j, ng=ŋ)
+    tao: ["omlisna", "omlisna"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "omlisna = 坐 (lisna = 坐)" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules; actor-focus om- like row omalam 'walk'
+    pyu: ["tengadraw", "təŋaɖaw"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "tengadraw [南王卑南語] = 坐" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə, ng=ŋ, dr=ɖ as in drenan /ɖənan)
+    pmt: ["noho", "noho"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "OC.NOFO | Noho | Sit, dwell | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    fud: ["nofo", "nofo"],  // POLLEX, East Futuna, Moyse-Faurie (Mfr) "OC.NOFO | Nofo | Sit, dwell | (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
   }
 };

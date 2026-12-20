@@ -709,6 +709,9 @@ WORDS.man = {
     nch: "plain",
     acf: "plain",
     mh: "plain",
+    pmt: "taqane",
+    fud: "plain",
+    ckv: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1393,5 +1396,8 @@ WORDS.man = {
     nch: ["tlakatl", "ˈtɬakatɬ"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl tlakatl "tlakatl noun: man [tɬaːkatɬ]. From Classical Nahuatl tlacatl." https://en.wiktionary.org/wiki/tlakatl; IPA: Wiktionary pronunciation (row omits length)
     acf: ["nonm", "nɔ̃m"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "nonm N man. Nonm-lan ka twavay wèd. The man works hard. (syn: misyé) / English index: man N 1) nonm, misyé. 2) lézòm." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography; nasal vowel before nm as in row's madanm madãm
     mh: ["m̧ōm̧aan", "mˠɛmˠæɰænʲ"],  // Marshallese-English Online Dictionary (MOD) "ṃōṃaan {ṃeṃahan}. Dial. W: eṃṃaan {yeṃṃahan}, E: ṃōṃaan {ṃeṃahan}. ... man; male; wife's brother." https://ling.lll.hawaii.edu/dicts/MOD/MED2M.htm; IPA: MED phonemic {ṃeṃahan}; ṃ→mˠ, h→ɰ, n→nʲ per row mapping (cf. m̧anm̧an→mˠænʲmˠænʲ)
+    pmt: ["tāne", "taːne"],  // POLLEX-Online, Tuamotu reflexes (Stimson & Marshall, Stn): AN.TAQANE 'Taane — Male human being, husband' "TAGATA [MP] Person, human being | Taŋata | Man, mankind (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: Stimson ŋ; row spells it ng (taringa /tariŋa/, person tangata /taŋata/) [verifier: Stimson's Taŋata is glossed 'Man, mankind', which is the human-being sense; the row already has person=tangata. POLLEX Tuamotu also lists AN.TAQANE 'Taane — Mal]
+    fud: ["tagata", "taŋata"],  // POLLEX-Online, East Futuna (Bgs) "TAGATA [MP] Person, human being | Tagata | Man, person (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: g = /ŋ/ as in row's moga /moŋa/, taliga /taliŋa/
+    ckv: ["Runanay", "ʁunanaj"],  // en.wiktionary Kavalan entry Runanay, via kaikki.org "Runanay (noun): male; boy; man" https://kaikki.org/dictionary/Kavalan/; IPA: row rules: R=/ʁ/, ay=/aj/ (wanay /wanaj/)
   }
 };

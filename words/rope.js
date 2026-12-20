@@ -585,6 +585,9 @@ WORDS.rope = {
     olo: "plain",
     krl: "plain",
     crs: "chorda",
+    smn: "plain",
+    ckv: "plain",
+    cro: "plain",
   },
   family2: {
     tl: "calis",
@@ -1142,5 +1145,8 @@ WORDS.rope = {
     olo: ["nuoru", "ˈnuoru"],  // VepKar dictionary, lemma 49685 (nuoro) "фонетические варианты: nuoru (Новописьменный ливвиковский, Ведлозерский, Видлицкий, Сямозерский, Тулмозерский) значение: веревка; английский: rope; cord" http://dictorpus.krc.karelia.ru/ru/dict/lemma/49685; IPA: regular Livvi spelling; uo as in row sanuo→ˈsanuo
     krl: ["nuora", "ˈnuorɑ"],  // VepKar dictionary, lemma 25054 "nuora, собственно карельское наречие, существительное: 1) веревка 2) продольник; английский: rope; cord" http://dictorpus.krc.karelia.ru/ru/dict/lemma/25054; IPA: regular spelling; a→ɑ as in row kala→ˈkɑlɑ
     crs: ["lakord", "lakɔːd"],  // WOLD, Seychelles Creole vocabulary, meaning 9.19 the rope "the rope: lakord, segments l a k ɔː d, < French la corde (also basten, labaka)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments l a k ɔː d; same r-vocalisation style as row lekors→lekɔːs
+    smn: ["kievđâ", "ˈkievðɐ"],  // Giellatekno dict-smn-fin, N_smnfin.xml "kievđâ — köysi, nuora, liekanaru" https://github.com/giellalt/dict-smn-fin; IPA: Row orthography: ie→ie (kietâ ˈkietɐ), đ→ð, â→ɐ
+    ckv: ["Rais", "ʁais"],  // en.wiktionary Rais (Kavalan) "Rais Noun: # rope; string" https://en.wiktionary.org/wiki/Rais; IPA: Row orthography R→ʁ (Ramaz ʁaˈmaz, Rinang ʁinaŋ)
+    cro: ["bishiáxpe", "biʃiáχpe"],  // Crow Dictionary (dictionary.crowlanguage.org) "rope: bishiáxpe; bishiáxpe iilakaaeé 'lead rope'" https://dictionary.crowlanguage.org/; IPA: Row orthography sh→ʃ, x→χ
   }
 };

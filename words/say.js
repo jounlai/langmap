@@ -634,6 +634,10 @@ WORDS.say = {
     fit: "sanoidak",
     wls: "plain",
     tvl: "plain",
+    mrq: "plain",
+    pmt: "plain",
+    niu: "plain",
+    ckv: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1246,5 +1250,9 @@ WORDS.say = {
     fit: ["sanoa", "ˈsɑnoɑ"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup säga "säga (V) … 3. (V) sannoa Je … (V) sanoa Je,Kie,To … Jag sade ju det. Johan mie sen sanoin." https://sanat.gtdict-02.uit.no/swe/fit/?lookup=säga; IPA: Row orthography; variant marked for all three dialect areas
     wls: ["ʻui", "ʔui"],  // POLLEX-Online, East Uvean reflex (Rensch): PN.QUHI.1 | ʔUi | Dire | (Rch) "PN.SEQA | Hea/ki | Dire, proférer, énoncer | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Row orthography, letters read as written [verifier: POLLEX gives 'Hea/ki'. The slash marks a morpheme boundary, so the attested word is heaki, not bare 'hea'. The same Rensch data also lists 'PN.QUHI.1 | ʔUi | Di]
     tvl: ["fai", "fai"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.FAI.2C | Fai | Say. | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography, letters read as written
+    mrq: ["peʻau", "peʔau"],  // POLLEX (Mutu 2002; Le Cléac'h 1997), Marquesas, PN.PALAU "Peʔau — Speak. Dire, parler, raconter (Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: ʔ → ʻ per row convention
+    pmt: ["kī", "kiː"],  // POLLEX (Stimson), Tuamotu "Kii — To speak, say; voice, word (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: doubled vowel = long, macron per row
+    niu: ["pehē", "peheː"],  // POLLEX (McEwen 1970; Sperlich 1997), Niue "Pehe — To say (McE); Pehee — to say (like this, direct speech) (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: Sperlich doubled vowel = long; row writes macron (fetū /fetuː)
+    ckv: ["semanu", "səmanu"],  // 原住民族語言線上詞典 (噶瑪蘭語) "semanu = 說 (sanu 說)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e→ə; actor-focus form like quman/mimum
   }
 };

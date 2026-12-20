@@ -737,6 +737,9 @@ WORDS.road = {
     dru: "plain",
     trv: "plain",
     fit: "teje",
+    pmt: "zalan",
+    fud: "zalan",
+    smn: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1461,5 +1464,8 @@ WORDS.road = {
     dru: ["kadadalranane", "kadadaɭananə"],  // 原住民族語言線上詞典, 霧台魯凱語 "kadadalranane = 路" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, e→ə
     trv: ["elug", "əluɡ"],  // 原住民族語言線上詞典, 太魯閣語 (elug = 道路) "elug = 道路 ; eleelug = 路" https://e-dictionary.ilrdf.org.tw/; IPA: row rule g→ɡ; initial e kept as e (row meekan→meekan) [verifier: ILRDF confirms elug = 道路. The draft kept e as /e/, but in Truku spelling e is the schwa. Most of the row writes initial e as ə (embiyax→əmbijax, empusal→əmpusal]
     fit: ["tie", "ˈtie"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'väg' "väg (N) ... 3. (N) tie ... Jag mötte en präst på vägen. Vasthaan tuli tien päälä pappi." https://sanat.gtdict-02.uit.no/detail/swe/fit/v%C3%A4g.html; IPA: regular orthography
+    pmt: ["ara", "ara"],  // POLLEX-Online, Tuamotu (Stn) "HALA [AN] Road, path | Ara | Road (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    fud: ["ala", "ala"],  // POLLEX-Online, East Futuna (Mfr) "HALA [AN] Road, path | Ala | Road (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    smn: ["kiäinu", "ˈkiæinu"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "tie → kiäinu, luoddâ, rađe (smn, N)" https://satni.org/; IPA: row rules: iä=/iæ/ as in hiävuš /ˈhiævuʃ/, piäi'vá- /ˈpiæiv-/
   }
 };

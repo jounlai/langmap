@@ -800,6 +800,8 @@ WORDS.woman = {
     xal: "plain",
     frr: "wib",
     lep: "plain",
+    pmt: "bahi",
+    fud: "bahi",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1572,5 +1574,7 @@ WORDS.woman = {
     xal: ["эм", "em"],  // ru.wiktionary Калмыцкий 'эм' "эм (сущ.) – женщина" IPA: Regular Kalmyk Cyrillic
     frr: ["wüf", "vʏf"],  // en.wiktionary North Frisian 'wüf' (Föhr-Amrum, Mooring) "wüf f – woman (adult female human); plural (Mooring) wüfe" https://en.wiktionary.org/wiki/w%C3%BCf; IPA: Same word as row's own wife cell wüf /vʏf
     lep: ["ᰊᰣᰚᰪ", "təʔəjɯ"],  // fr.wiktionary Lepcha 'ᰊᰣᰚᰪ' "ᰊᰣᰚᰪ – Femme. \tə.ʔə.jɯ\" https://fr.wiktionary.org/wiki/ᰊᰣᰚᰪ; IPA: fr.wiktionary pronunciation, dots dropped
+    pmt: ["vahine", "vahine"],  // POLLEX-Online, Tuamotu (Stn) "WAHINE [CE] Woman, female | Vahiine | Woman (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography; spelled without length like the row's own mother cell 'metua vahine' /metua vahine/
+    fud: ["fafine", "fafine"],  // POLLEX-Online, East Futuna (Mfr) "FAFINE [AN] Woman, female | Fafine | Woman (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
   }
 };

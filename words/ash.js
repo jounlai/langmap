@@ -666,6 +666,9 @@ WORDS.ash = {
     esu: "plain",
     trv: "plain",
     bi: "asko",
+    mrq: "rapu",
+    pmt: "rapu",
+    mnc: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1307,5 +1310,8 @@ WORDS.ash = {
     esu: ["qamlleq", "qamɬəq"],  // Jacobson, Steven A. 2012, Yup'ik Eskimo Dictionary, 2nd ed., vol. 1 (archive.org) "araq ash; in many areas, specifically: ash made from birch-tree fungus ... # qamlleq is used for all other kinds of ash; ... qamlleq ash" https://archive.org/details/yupikeskimodictionaryvol1; IPA: Yup'ik orthography as in row: e→ə, ll→ɬ (row elpet /əɬpət)
     trv: ["qbulit", "qbulit"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "qbulit = 火灰（灰燼）" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters as written
     bi: ["asis", "asis"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org; spellings per Crowley, A New Bislama Dictionary 2003) "ash | asis | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written (row smok /smok)
+    mrq: ["ʻehu ahi", "ʔehu ahi"],  // POLLEX (Le Cléac'h 1997), Marquesas, MP.REFU.1 "ʔEhu ahi (MQN), (ke)kehu ahi (MQS) — Cendres" https://pollex.eva.mpg.de/language/marquesas/; IPA: ʔ → ʻ per row convention; MQN form
+    pmt: ["rehu", "rehu"],  // POLLEX (Stimson), Tuamotu "Rehu — Ashes (Stn); Rehurehu — Gray, grayish, as ashes" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
+    mnc: ["ᡶᡠᠯᡝᠩᡤᡳ", "fuləŋɡi"],  // English Wiktionary, ᡶ᠋ᡠᠯᡝᠩᡤᡳ (Manchu, fulenggi); also listed under ash translations "Manchu: Noun — ash. From Proto-Tungusic *pulńe, compare Evenki хултэн" https://en.wiktionary.org/wiki/ᡶ᠋ᡠᠯᡝᠩᡤᡳ; IPA: row transliteration rules e→ə, ngg→ŋɡ (fuŋɡaxa, siŋɡəri)
   }
 };

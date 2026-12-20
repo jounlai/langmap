@@ -638,6 +638,9 @@ WORDS.knee = {
     tvl: "tudus",
     trv: "plain",
     bi: "knewa",
+    pmt: "tudus",
+    fud: "tudus",
+    tsu: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1241,5 +1244,8 @@ WORDS.knee = {
     tvl: ["tuli vae", "tuli vae"],  // Besnier, Niko (comp.) 1981, Tuvaluan Lexicon, Peace Corps (ERIC ED294414, archive.org) "TULI1 N, PC: O, limb articulation; "tuli vae : knee" "tuli lima : elbow"" https://archive.org/details/micro_IA41155169_0253; IPA: row orthography letters read as written (row vae /vae)
     trv: ["pungu / bqlit", "puŋu / bqlit"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "pungu = 膝蓋 ; bqlit = 膝蓋" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography ng→ŋ, other letters as written
     bi: ["ni", "ni"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "knee | ni | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
+    pmt: ["turi", "turi"],  // POLLEX-Online, Tuamotu reflex of AN *TURI (Stimson 1964) "Turi | Knee | (Stn) | TURI [AN] Knee" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    fud: ["tuli", "tuli"],  // POLLEX-Online, East Futuna reflex (Moyse-Faurie) "Tuli | Knee. Genou. | (Mfr) | TURI [AN] Knee" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography as row
+    tsu: ["kali", "kali"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kali | 膝蓋" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
   }
 };

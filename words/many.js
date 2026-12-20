@@ -555,6 +555,12 @@ WORDS.many = {
     crs: "beaucoup",
     tvl: "plain",
     vro: "plain",
+    pmt: "plain",
+    fud: "plain",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "managaz",
+    pyu: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1083,5 +1089,11 @@ WORDS.many = {
     crs: ["bokou", "boku"],  // WOLD Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 'many' "SeychellesCreole many | bokou | b o k u (also plen, takon, trale, en ta)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments b o k u
     tvl: ["uke", "uke"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.QUKE | Uke | Numerous, plentiful | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography, letters read as written
     vro: ["palľo", "ˈpɑlʲo"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), Estonian palju "palju → palľond, hulga, meheste; palľo … palju aastaid tagasi – … palľo aastit tuust" https://synaq.org/dict/index.php?vaade=raamat&syna=palju&suund=ev; IPA: Row orthography (ľ geminate = lʲː as lilľ /lilʲː/, ɑ as kala /ˈkɑlɑ/) [verifier: synaq.org 'palju → … palľo' confirmed, e.g. 'viiq tälle palľo tervüisi!'. The IPA is wrong: ľ is written single between vowels, and the row renders that as lʲ w]
+    pmt: ["rahi", "rahi"],  // POLLEX-Online, Tuamotu reflex of PN *LASI (Stimson 1964) "Rahi | Numerous | (Stn) | LASI [PN] Numerous, large, great" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    fud: ["maʻuke", "maʔuke"],  // POLLEX-Online, East Futuna reflex (Biggs) "Ma/ʔuke/ | Many | (Bgs) | QUKE [PN] Many, large" https://pollex.org.nz/language/east-futuna/; IPA: ʻ = /ʔ/ as in row
+    ckv: ["muwaza", "muwaza"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "muwaza | 多" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    szy: ["yadah", "jadah"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "yadah | 多" https://e-dictionary.ilrdf.org.tw/; IPA: y=j, regular orthography
+    tsu: ["manʼi", "manʔi"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "manʼi | 多" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ
+    pyu: ["sadru", "saɖu"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "sadru | 多" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma dr=ɖ (row tr=ʈ: tremekel /ʈəməkəɭ)
   }
 };

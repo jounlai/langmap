@@ -598,6 +598,9 @@ WORDS.horn = {
     bi: "plain",
     mh: "plain",
     tvl: "plain",
+    mrq: "plain",
+    fud: "plain",
+    ckv: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1173,5 +1176,8 @@ WORDS.horn = {
     bi: ["hon", "hon"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "hon / noun / horn (vehicle horn is separately klakson 'of vehicle')" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography = IPA as in row
     mh: ["doon", "rʲewenʲ"],  // Marshallese-English Dictionary (MED, Abo et al.) "doon₁ {dẹwẹn}. v. intr., tr. doone. sharp stick for husking coconuts; horn of an animal. 'Ej jañin dedek an doon.' It hasn't grown a horn yet." http://www.trussel2.com/MOD/MED2D.htm; IPA: Bender phonemes {dẹwẹn} via Wiktionary mh-ipa-rows phonemic /rʲewenʲ/
     tvl: ["suki", "suki"],  // POLLEX, Tuvalu, set MP.SUKI.A (source Jsn, Jackson) "MP.SUKI.A | Suki | Horn, incisor, canine tooth | (Jsn)" https://pollex.eva.mpg.de/; IPA: regular orthography = IPA as in row
+    mrq: ["keo", "keo"],  // POLLEX (Dordillon 1904), Marquesas, PN.KEHO.1 "Keo — Corne, pointe" https://pollex.eva.mpg.de/language/marquesas/; IPA: orthography = phonemic
+    fud: ["tala", "tala"],  // POLLEX (Grézel 1878 Dictionnaire futunien-français), East Futuna, PN.TALA.1 "Tala — Ronce, épine, corne d'animal (Gzl)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
+    ckv: ["waki", "waki"],  // 原住民族語言線上詞典 (噶瑪蘭語) "waki = 角" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic
   }
 };

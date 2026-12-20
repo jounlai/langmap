@@ -624,6 +624,11 @@ WORDS.breast = {
     mh: "plain",
     crs: "plain",
     vro: "plain",
+    sms: "plain",
+    cro: "plain",
+    mrq: "susu",
+    pmt: "susu",
+    fud: "susu",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1222,5 +1227,10 @@ WORDS.breast = {
     mh: ["ittūt", "jitˠtˠitˠ"],  // Marshallese-English Dictionary (MED, Abo et al.) "ittūt {yittit}. Dial. W, E: tūttūt ... breast; nipple; teat. 'Emṃan dānnin ittūt ñan niñniñ.' Breast milk is good for babies." http://www.trussel2.com/MOD/MED2I.htm; IPA: Bender phonemes {yittit} via Wiktionary mh-ipa-rows phonemic /jitˠtˠitˠ/
     crs: ["tete", "tete"],  // WOLD, Seychelles Creole vocabulary "the breast | tete | t e t e (also totot; tete also 'the udder')" https://wold.clld.org/; IPA: WOLD segments t e t e
     vro: ["nisa", "ˈnisɑ"],  // Võro–Estonian–Võro dictionary, synaq.org "rind → rõnd ...; nis|a -a -sa ... 'ema annab lapsele rinda' = imä nisatas last v and latsõlõ nissa" https://synaq.org/index.php?vaade=raamat&syna=rind&suund=ev; IPA: regular orthography as in row (kala /ˈkɑlɑ)
+    sms: ["râʹdd", "ˈrɐdʲːɘ"],  // en.wiktionary râʹdd (Skolt Sami); Giellatekno fin-sms rinta → râʹdd; NorthEuraLex 'breast' "râʹdd: # breast, chest (from Proto-Samic *rëntē); NEL râ´dd [r ɐ dʲː ɘ]" https://en.wiktionary.org/wiki/râʹdd; IPA: NorthEuraLex segments
+    cro: ["áache", "áːtʃe"],  // Crow Dictionary (dictionary.crowlanguage.org) "áache — breast, teat, udder; breastfeed áachhiia" https://dictionary.crowlanguage.org/; IPA: Row orthography áa→áː, ch→tʃ
+    mrq: ["u", "u"],  // POLLEX-Online Marquesas (Le Cléac'h, Dordillon); IDS Marquesan 'breast (of woman)' list includes u "U (MQN), kiʔi u (MQS). Kiʔi u (Atl). | Breast. Sein, mamelle. Gorge (Dln). | (Lch)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter
+    pmt: ["ū", "uː"],  // POLLEX-Online Tuamotu (Stimson) "Uu | The breast, the female mammae... | (Stn)" https://pollex.org.nz/language/tuamotu/; IPA: POLLEX doubles long vowels; row writes them with macron (kakarū kakaruː)
+    fud: ["ū", "uː"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Uu | Breast | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: POLLEX double vowel = long; row macron convention (pūsi puːsi)
   }
 };

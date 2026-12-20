@@ -481,6 +481,10 @@ WORDS.spit = {
     lad: "spuo",
     olo: "plain",
     krl: "plain",
+    mnc: "plain",
+    smn: "plain",
+    cro: "plain",
+    tsi: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -922,5 +926,9 @@ WORDS.spit = {
     lad: ["eskupir", "eskuˈpiɾ"],  // Kantoniko Ladino dictionary data (words/eskupir.yaml) "ladino: eskupir — inglez: spit; kasteyano: escupir; turko: tükürmek" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: regular spelling; final-stress infinitive as in row durmir→duɾˈmiɾ
     olo: ["sylgie", "ˈsylɡie"],  // VepKar (Open corpus of Veps and Karelian, KarRC RAS) dictionary, lemma 40415 sylgiä "sylgiä, язык: ливвиковское наречие, глагол ... фонетические варианты: sylgie (Новописьменный ливвиковский, Ведлозерский, Сямозерский, Тулмозерский) значение: плевать" http://dictorpus.krc.karelia.ru/ru/dict/lemma/40415; IPA: Livvi literary spelling, regular; initial stress as in row sanuo→ˈsanuo
     krl: ["šylkie", "ˈʃylkie"],  // VepKar dictionary, lemma 40412/64490 "sylgie, собственно карельское наречие ... šylkie (Новописьменный севернокарельский, Вокнаволокский, Кестеньгский, Княжегубский, Ухтинский) значение: плевать" http://dictorpus.krc.karelia.ru/ru/dict/lemma/40412; IPA: North Karelian literary spelling; š→ʃ as in row šilmä→ˈʃilmæ
+    mnc: ["ᠴᡳᡶᡝᠯᡝᠮᠪᡳ", "tʃifələmbi"],  // en.wiktionary 'spit' translation table (verb sense), Manchu "* Manchu: {{t|mnc|ᠴᡳᡶᡝᠯᡝᠮᠪᡳ}} (noun saliva ᠴᡳᡶᡝᠩᡤᡠ listed separately)" https://en.wiktionary.org/wiki/spit; IPA: Row transliteration style: c→tʃ as in ᠪᡠᠴᡝᠮᠪᡳ butʃəmbi, e→ə
+    smn: ["čulgâđ", "ˈtʃulɡɐð"],  // Giellatekno dict-smn-fin, V_smnfin.xml "čulgâđ — sylkeä" https://github.com/giellalt/dict-smn-fin; IPA: Row orthography rules: č→tʃ, â→ɐ, đ→ð, as čappâd ˈtʃapːɐd, kuullâđ ˈkuːlːɐð
+    cro: ["shuá", "ʃuá"],  // Crow Dictionary (dictionary.crowlanguage.org) "spit: shuá, áasshua; shuá — to spit; áasshua — to spit on something or someone" https://dictionary.crowlanguage.org/; IPA: Row orthography sh→ʃ, accent kept
+    tsi: ["pʼuksk", "pʼuksk"],  // UNBC Sm'algyax Dictionary (Dunn): p'uksk [p'uksk] 1. intransitive verb. spit "spit | puksk, ; yaaxł" https://ids.clld.org/; IPA: IDS phonemic form [verifier: IDS gives puksk. The UNBC Sm'algyax Dictionary headword is p'uksk [p'uksk] 'intransitive verb. spit', with a glottalized p'. poksk is listed as its dialect vari]
   }
 };

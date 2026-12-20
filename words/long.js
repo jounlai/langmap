@@ -644,6 +644,10 @@ WORDS.long = {
     bi: "dlongh",
     lad: "largus",
     crs: "dlongh",
+    pmt: "loa",
+    fud: "loa",
+    tkl: "loa",
+    ckv: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1262,5 +1266,9 @@ WORDS.long = {
     bi: ["longfala", "loŋfala"],  // Bislama Spelling Dictionary EN-BI v1.1 "long longfala adjective" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography (ng→ŋ as row dring driŋ)
     lad: ["largo", "laɾɣo"],  // Diksionario de Ladinokomunita (Orgun & Tinoco) "largo/a: long." https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular orthography, g→ɣ after vowel/r as row (aɣwa, fweɣo)
     crs: ["long", "lɔ̃ɡ"],  // WOLD vocabulary 7, Seychelles Creole "long | long | l ɔ̃ g | < French long" https://wold.clld.org/vocabulary/7; IPA: WOLD segments
+    pmt: ["roa", "roa"],  // POLLEX-Online, Tuamotu (Stn) "LOA.1 [OC] Long (in space or time); tall | Roa | Long, tall; wide, extended... (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    fud: ["loa", "loa"],  // POLLEX-Online, East Futuna (Mfr) "LOA.1 [OC] Long (in space or time); tall | Loa | Long (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    tkl: ["loa", "loa"],  // POLLEX-Online, Tokelauan (Sma) "LOA.1 [OC] Long | Loa | Long; length, span (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
+    ckv: ["maRung", "maʁuŋ"],  // en.wiktionary Kavalan entry maRung, via kaikki.org "maRung (adjective): long" https://kaikki.org/dictionary/Kavalan/; IPA: row rules: R=/ʁ/, ng=/ŋ/ (Rutung /ʁutuŋ/)
   }
 };

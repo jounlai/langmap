@@ -683,6 +683,11 @@ WORDS.belly = {
     nrf: "plain",
     esu: "plain",
     bi: "bhelgh",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "plain",
+    pmt: "plain",
+    mrq: "plain",
   },
   family2: {
     es: "plain",
@@ -1353,5 +1358,10 @@ WORDS.belly = {
     nrf: ["bielle", "bjɛl"],  // en.wiktionary Norman 'bielle' (Jersey) "bielle m – (Jersey) belly" https://en.wiktionary.org/wiki/bielle#Norman; IPA: Row's spelling rule ielle=/jɛl/ (fielle /fjɛl)
     esu: ["aqsak", "aqsak"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "aqsak, aqsaq abdomen; belly # also dual for one abdomen" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography letters read as written
     bi: ["bel", "bel"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "belly | bel | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
+    ckv: ["bedes", "bədəs"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "bedes = 肚子" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə)
+    szy: ["bili", "bili"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "bili = 肚子" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    tsu: ["bʉyo", "bɨjo"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "bʉyo = 肚子" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ʉ=ɨ, y=j)
+    pmt: ["kōpū", "koːpuː"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "EC.KOOPUU.B | Koopuu | Belly, stomach | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: Stimson's doubled vowels = long vowels, written with macrons and ː as the row does (rā, pōfatu)
+    mrq: ["kōpū", "koːpuː"],  // POLLEX, Marquesas, Lynch (Lch) with Mutu (Mtu) "EC.KOOPUU.B | Kopu (MQN), ʔopu (MQS). Koopuu (Mtu). | Belly, stomach. | (Lch); Crook: Kopú 'The belly'" https://pollex.eva.mpg.de/language/marquesas/; IPA: MQN k-form; vowel length from Mutu's Koopuu, with macrons as the row writes them (mōuka)
   }
 };

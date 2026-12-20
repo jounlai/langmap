@@ -618,6 +618,12 @@ WORDS.dry = {
     vro: "kuiva",
     esu: "plain",
     trv: "plain",
+    ckv: "plain",
+    tsu: "plain",
+    pyu: "plain",
+    pmt: "plain",
+    fud: "plain",
+    niu: "plain",
   },
   family2: {
     it: "plain",
@@ -1204,5 +1210,11 @@ WORDS.dry = {
     vro: ["kuiv", "kuiv"],  // Võro-eesti-võro sõnaraamat (synaq.org, ed. Jüvä Sullõv et al.), Estonian→Võro "kuiv → kuiv .kuiva; kuiv maa ... meil om kõiḱ maisõmaa" https://synaq.org/dict/index.php?vaade=raamat&syna=kuiv&suund=ev; IPA: row orthography, monosyllable without stress mark (row külm /kylm)
     esu: ["kinertuq", "kinəʁtuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "kiner- to dry # kinertuq (kinerluni) or kinraa 'it is drying', 'it has dried' / kinertuq (kinerrluni) or kinertaa 'it is dry'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography e→ə, r→ʁ; -tuq form as row
     trv: ["dngu", "dŋu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "dngu = 乾 ; empsdngu = 使…乾" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography ng→ŋ
+    ckv: ["mayseng", "majsəŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "mayseng = 乾" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (y=j, e=ə, ng=ŋ)
+    tsu: ["oemiʼmi", "oemiʔmi"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "oemiʼmi = 乾；乾燥" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ʼ=ʔ)
+    pyu: ["marum", "marum"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "marum [南王卑南語] = 乾" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping
+    pmt: ["marō", "maroː"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "PN.MAROO | Maroo | Dry, hard, solid | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: doubled vowel = long vowel, macron as in the row
+    fud: ["masa", "masa"],  // POLLEX, East Futuna, Moyse-Faurie (Mfr) "MP.MASA.1 | Masa | Dry | (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    niu: ["mago", "maŋo"],  // POLLEX, Niue, Sperlich (Sph) "MP.MAGO | Mago | Dry, dried up (e.g. ground); overcooked | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: g = ŋ as in the row
   }
 };

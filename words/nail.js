@@ -591,6 +591,12 @@ WORDS.nail = {
     bi: "plain",
     ch: "plain",
     pon: "plain",
+    ckv: "plain",
+    szy: "plain",
+    tao: "kuskus",
+    pyu: "plain",
+    pmt: "kuskus",
+    mrq: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1151,5 +1157,11 @@ WORDS.nail = {
     bi: ["fingganel", "fiŋɡanel"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "fingganel — noun — fingernail" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; ngg→ŋɡ as in row fingga→fiŋɡa
     ch: ["påpakis", "pɑpakis"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "fingernail påpakis" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: å→ɑ as in row hånom→ˈhɑnom; stress left unmarked (row has unmarked cells, e.g. katu)
     pon: ["kihk", "kiːk"],  // New Pohnpeian-English Dictionary (Sohl, Rehg, Andreas; www2.hawaii.edu/~rehg, via Wayback) "kihk n. (3sg. kiki) nail, as a finger or toenail; hoof, of a four legged animal." https://www2.hawaii.edu/~rehg/pnp-k.htm; IPA: Pohnpeian orthography: Vh = long vowel, as in row pihl→piːl
+    ckv: ["qenuqus", "qənuqus"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "qenuqus = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə)
+    szy: ["kanus", "kanus"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "kanus = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    tao: ["koko", "koko"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "koko = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    pyu: ["seki", "səki"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "seki [南王卑南語] = 指甲" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə)
+    pmt: ["matikuku", "matikuku"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "NP.MATI-KUKU | Matikuku | Fingernail or toenail | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    mrq: ["maikuku", "maikuku"],  // POLLEX, Marquesas, Lynch (Lch) "NP.MAQI-KUKU | Maikuku (MQN), maiʔuʔu (MQS) | Ongle, griffe, nail | (Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: the source's MQN form, regular orthography
   }
 };

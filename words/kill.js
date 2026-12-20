@@ -645,6 +645,13 @@ WORDS.kill = {
     olo: "tappa",
     esu: "plain",
     bi: "kill",
+    ckv: "plain",
+    tsu: "plain",
+    tao: "plain",
+    pmt: "plain",
+    niu: "plain",
+    tkl: "plain",
+    smn: "plain",
   },
   family2: {
     enm: "kill",
@@ -1269,5 +1276,12 @@ WORDS.kill = {
     olo: ["tappua", "ˈtapːua"],  // VepKar Open corpus of Vepsian and Karelian languages, Livvi lemma 18276 "tappua language: Livvi part of speech: Verb ... Russian: убивать, убить English: to kill" https://dictorpus.krc.karelia.ru/en/dict/lemma/18276; IPA: row orthography; geminate written Cː as in row jäiččy /ˈjæitʃːy; ua as in row mua /mua
     esu: ["tuqutaa", "tuqutaː"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "tuqute- to kill; to choke on a bone (additional K meaning) # tuqutuq 'he choked on a bone' (K usage); tuqutaa 'he killed it or her'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography, double vowel long (row aana /aːna); transitive form because intransitive tuqutuq means 'choked'
     bi: ["kilim", "kilim"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "hit, kill | kilim | ... | to kill, to hit" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
+    ckv: ["meʼtung", "məʔtuŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "meʼtung (derivativeRoot ʼtung) = 殺" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə, ʼ=ʔ, ng=ŋ)
+    tsu: ["opcoza", "optsoza"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "opcoza = 殺死" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (c=ts)
+    tao: ["makazakat", "makazakat"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "makazakat = 殺 (cf. zakat = 殺死，死掉)" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (z=z as in koza /koza)
+    pmt: ["hakamate", "hakamate"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "EC.FAKA-MATE | Hakamate | To put to death for a grave offense or misdeed; to slay, kill | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    niu: ["tāmate", "taːmate"],  // POLLEX, Niue, Sperlich 1997 (Sph) "PN.TAA-MATE-A | Taamate | To kill, murder, eliminate; delete, erase, put out | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: doubled vowel = long vowel, macron as in the row (lā, fetū)
+    tkl: ["tāmate", "taːmate"],  // POLLEX, Tokelau, Simona 1986 (Sma) "PN.TAA-MATE-A | Taamate | Kill, slaughter; cross out, erase; eradicate... | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: doubled vowel = long vowel, macron as in the row (māhina)
+    smn: ["koddeđ", "ˈkodːeð"],  // Sátni.org / Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn); confirmed by Northern Sámi–Inari Sámi (gtsmesmn) "tappaa → koddeđ (smn); goddit → koddeđ (smn)" https://satni.org/; IPA: Inari orthography read as the row does (dd = dː, đ = ð, initial stress; cf. čokkáđ /ˈtʃokːæð)
   }
 };

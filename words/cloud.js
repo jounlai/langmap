@@ -714,6 +714,8 @@ WORDS.cloud = {
     cr: "plain",
     crk: "plain",
     olo: "pilwe",
+    fud: "qao",
+    smn: "pilwe",
   },
   family2: {
     ar: "ghaym",
@@ -1410,5 +1412,7 @@ WORDS.cloud = {
     cr: ["ᐘᐢᑯᐤ", "waskow"],  // itwêwina Plains Cree dictionary (CW 2001; AECD) "waskow NI-2 — cloud CW" https://itwewina.altlab.app/word/waskow/; IPA: SRO waskow, regular; syllabics with final ᐢ and ᐤ as in row ᐃᐢᑯᑌᐤ
     crk: ["ᐘᐢᑯᐤ", "waskow"],  // itwêwina Plains Cree dictionary (CW 2001; AECD) "waskow NI-2 — cloud CW" https://itwewina.altlab.app/word/waskow/; IPA: SRO waskow, regular; syllabics as in row
     olo: ["pilvi", "ˈpilvi"],  // VepKar Open corpus of Vepsian and Karelian languages, Livvi lemma 11815 "pilvi language: Livvi part of speech: Noun ... Russian: облако, туча" https://dictorpus.krc.karelia.ru/en/dict/lemma/11815; IPA: row orthography, initial stress
+    fud: ["ʻao", "ʔao"],  // POLLEX-Online, East Futuna (Mfr) "QAO.1 [OC] Cloud | ʔAo | Cloud (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography; ʔ written ʻ
+    smn: ["polvâ", "ˈpolvɐ"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "pilvi → polvâ (smn, N)" https://satni.org/; IPA: row rules: â=/ɐ/, initial stress (cf. kulmâ /ˈkulmɐ/)
   }
 };

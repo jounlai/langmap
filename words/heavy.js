@@ -624,6 +624,8 @@ WORDS.heavy = {
     mh: "plain",
     bi: "habig",
     lad: "pensare",
+    szy: "plain",
+    tsu: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1223,5 +1225,7 @@ WORDS.heavy = {
     mh: ["dedo", "rʲɛrʲɛw"],  // Marshallese-English Online Dictionary (MOD) "{dedew}. Dial. W: eddo {yeddew}, E: dedo {dedew}. v. adj. ... heavy; burden; responsibility" https://ling.lll.hawaii.edu/dicts/MOD/MED2D.htm; IPA: MED phonemic {dedew}; d→rʲ as in row dān {dan}→rʲænʲ, kidu {kidiw}→kirʲiw
     bi: ["hevi", "hevi"],  // Bislama Spelling Dictionary v1.1 (bislama.org), BI-EN "hevi — adjective — heavy" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: phonemic spelling; row IPA = surface
     lad: ["pezgado", "pezˈɣaðo"],  // Kantoniko Ladino dictionary data (words/pezgado.yaml, orijen: Ladinokomunita) "ladino: pezgado — inglez: heavy; kasteyano: pesado" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: regular spelling; intervocalic g→ɣ, d→ð as in row ligado→liˈɣaðo
+    szy: ["baʼket", "baʔkət"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "baʼket | 重（重量）" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ as in row (mabiʼ /mabiʔ), e=ə
+    tsu: ["ecvʉhʉ", "etsvɨhɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "ecvʉhʉ | 重" https://e-dictionary.ilrdf.org.tw/; IPA: c=ts, ʉ=ɨ as in row
   }
 };

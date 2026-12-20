@@ -329,6 +329,7 @@ WORDS.economy = {
     myv: "household",
     tyv: "household",
     ab: "household",
+    smn: "household",
   },
   family2: {
     cs: "master",
@@ -610,6 +611,7 @@ WORDS.economy = {
         myv: "loan",
         tyv: "loan",
         ab: "loan",
+        smn: "loan",
       },
       family2: {
         cs: "own",
@@ -888,6 +890,7 @@ WORDS.economy = {
         myv: "econ",
         tyv: "econ",
         ab: "econ",
+        smn: "econ",
       },
       family2: {
         cs: "gospod",
@@ -1167,5 +1170,6 @@ WORDS.economy = {
     myv: ["экономика", "ekonomʲika"],  // Akusanat, entry "экономика: fin talous, talouselämä, taloudenhoito ..." IPA: regular Erzya Cyrillic reading in row style
     tyv: ["экономика", "ekonoˈmika"],  // tyvan.ru Russian–Tuvan dictionary "экономика ж экономика; социалистическая ~ социалистиг экономика; ~ сельского хозяйства көдээ ажыл-агыйның экономиказы" https://tyvan.ru/dictionary; IPA: Russian loan read regularly; stress as in Russian/row loan осьминог osʲmiˈnok
     ab: ["аекономика", "aekʼonomikʼa"],  // Multitran Russian–Abkhaz dictionary, экономика: 'gen. а-економика' "экономика n — gen. а-економика" IPA: Russian loan with Abkhaz article a-, read regularly (е = e) [verifier: The word is confirmed. In the Abkhaz row plain к is the ejective kʼ (акультура akʼulʲˈtʼura, Китаи kʼitʼai, акы akʼə, аџьыка adʒəkʼa). So aekonomika becomes aek]
+    smn: ["ekonomia", "ˈekonomia"],  // Giellatekno dict-smn-fin / dict-fin-smn "ekonomia — talous (fin-smn talous → ekonomia, ruttâtuálu)" https://github.com/giellalt/dict-smn-fin; IPA: Plain orthography, initial stress as in the row
   }
 };

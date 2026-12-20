@@ -700,6 +700,9 @@ WORDS.what = {
     fit: "mi",
     bi: "plain",
     crs: "kwid",
+    pmt: "apa",
+    fud: "haa",
+    tkl: "haa",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1365,5 +1368,8 @@ WORDS.what = {
     fit: ["mikä", "ˈmikæ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'vad' "vad (Pron) ... 3. (Pron) mika Je , (Pron) mikas Je , (Pron) mikä Je,Kie,To ... Vad är det här för något? Mikäs hoito tämä oon?" https://sanat.gtdict-02.uit.no/detail/swe/fit/vad.html; IPA: regular orthography
     bi: ["wanem", "wanem"],  // Bislama Spelling Dictionary EN-BI v1.1 "what wanem interjection" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
     crs: ["kwa", "kwa"],  // WOLD vocabulary 7, Seychelles Creole "what? | kwa | k w a | < French quoi. (also kisisa)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments
+    pmt: ["aha", "aha"],  // POLLEX-Online, Tuamotu (Stn) "HAFA.A [AN] What? | Aha | What (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography; Stimson marks no glottal stop here
+    fud: ["ā", "aː"],  // POLLEX-Online, East Futuna (Mfr) "HAA.1 [EO] Interrogative, "what?", "why?" | Aa | What?. EUV Aa: What?, why? (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: POLLEX doubled vowel = long vowel; row writes length with macron (pūsi /puːsi/)
+    tkl: ["ā", "aː"],  // POLLEX-Online, Tokelauan (Sma) "HAA.1 [EO] Interrogative, "what?", "why?" | Aa | What? (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: doubled vowel = long; row writes length with macron (vakālele /vakaːlele/)
   }
 };

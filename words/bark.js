@@ -509,6 +509,10 @@ WORDS.bark = {
     fit: "plain",
     olo: "plain",
     wls: "plain",
+    mrq: "plain",
+    niu: "plain",
+    tkl: "plain",
+    ckv: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -977,5 +981,9 @@ WORDS.bark = {
     fit: ["karpu", "ˈkɑrpu"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup bark "bark (N) (N) karpu , (N) parkki" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=bark; IPA: Row orthography; first-listed equivalent, no dialect restriction
     olo: ["koja", "ˈkoja"],  // Russian–Livvi dictionary (Giellatekno, Nettidigisanat), lookup кора "кора (N) 1. koja , kuori кора ели kuuzen koja ивовая кора paivun kuori" IPA: Row orthography (a = a as in kaži /ˈkaʒi/); first-listed, with tree-bark examples
     wls: ["kō", "koː"],  // POLLEX-Online, East Uvean reflex (Rensch) "PN.KOO.2A | Koo | Bark | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: POLLEX double vowel = long vowel, written with macron as row faʻē /faʔeː/
+    mrq: ["kiʻi", "kiʔi"],  // POLLEX-Online, Marquesan (Dordillon, Dln; Lch) "KILI.1 [AN] Skin; bark (of tree) | Kiʔi | Skin. Peau, écorce, extérieur (Dln/Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: ʔ written ʻ as in row (keʻekeʻe /keʔekeʔe/); same word as skin, source gives écorce directly
+    niu: ["kili", "kili"],  // POLLEX-Online, Niuean (Sph) "KILI.1 [AN] Skin; bark (of tree) | Kili | Skin; bark (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: regular orthography; same word as row's skin kili, source gives bark directly
+    tkl: ["paku", "paku"],  // POLLEX-Online, Tokelauan (Sma) "PAKU.E [FJ] Skin | Paku | Hide, skin, leather, bark (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
+    ckv: ["rubung", "rubuŋ"],  // en.wiktionary Kavalan entry rubung, via kaikki.org "rubung (noun): 1. (anatomy) skin 2. bark" https://kaikki.org/dictionary/Kavalan/; IPA: row rules: r=/r/ (rilam /rilam/), ng=/ŋ/; homonym skin/bark, source gives bark sense directly
   }
 };

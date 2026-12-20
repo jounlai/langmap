@@ -997,6 +997,7 @@ WORDS.language = {
     cab: "plain",
     cr: "speech",
     crk: "speech",
+    szy: "plain",
   },
   routes: {
     tongue: {"color":"#dc2626","emoji":"👅","en":"the tongue (langue, язык, dil)","ja":"舌（langue, язык, dil）","ko":"혀 (langue, язык, dil)","zh":"舌头（langue、язык、dil）","yue":"脷（langue、язык、dil）","vi":"cái lưỡi (langue, язык, dil)","th":"ลิ้น (langue, язык, dil)","id":"lidah (langue, язык, dil)","hi":"जीभ (langue, язык, dil)","de":"die Zunge (langue, язык, dil)","fr":"l'organe, la langue (langue, язык, dil)","it":"l'organo, la lingua (langue, язык, dil)","es":"el órgano, la lengua (langue, язык, dil)","pt":"o órgão, a língua (langue, язык, dil)","ru":"орган язык (langue, язык, dil)","uk":"орган язик (langue, язык, dil)","ar":"اللسان (langue, язык, dil)","he":"הלשון (langue, язык, dil)","sw":"ulimi (langue, язык, dil)"},
@@ -1933,5 +1934,6 @@ WORDS.language = {
     cab: ["iñeñei", "iɲeɲei"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "language, n. iñeñei (i-ñe-ñei), n. lenguaje, n." https://archive.org/details/garudia; IPA: phonemic orthography; ñ = ɲ
     cr: ["ᐲᑭᐢᑵᐏᐣ", "piːkiskweːwin"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "pîkiskwêwin NI-1 — word, expression, phrase; speech, talk ... language CW" https://itwewina.altlab.app/word/pîkiskwêwin/; IPA: SRO pîkiskwêwin, regular (î = iː, ê = eː); West-Cree syllabics (kwê ᑵ, final n ᐣ)
     crk: ["ᐲᑭᐢᑵᐏᐣ", "piːkiskweːwin"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "pîkiskwêwin NI-1 — word, expression, phrase; speech, talk ... language CW" https://itwewina.altlab.app/word/pîkiskwêwin/; IPA: SRO pîkiskwêwin, regular; West-Cree syllabics
+    szy: ["kamu", "kamu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "kamu = 語言; kamu = 話" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
   },
 };

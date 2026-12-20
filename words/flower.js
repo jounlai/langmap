@@ -700,6 +700,10 @@ WORDS.flower = {
     ch: "flos",
     pon: "plain",
     olo: "kukka",
+    sms: "plain",
+    cro: "plain",
+    pmt: "plain",
+    fud: "plain",
   },
   family2: {
     ku: "gul",
@@ -1370,5 +1374,9 @@ WORDS.flower = {
     ch: ["floris", "floɾis"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "flower — floris; flower (type) floris åhus" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: r→ɾ as in row korason→koɾason
     pon: ["rohs", "roːs"],  // New Pohnpeian-English Dictionary (Rehg et al.) "rohs, also wahn rohs. n. flower, any flowering plant; rose. [Eng.]" https://www2.hawaii.edu/~rehg/pnp-r.htm; IPA: orthography oh→oː as in row ohl→oːl
     olo: ["kukkaine", "ˈkukːaine"],  // VepKar dictionary, lemma 15922 (kukku) "kukku, ливвиковское наречие, фонетические варианты: kukkaine (Новописьменный ливвиковский, Ведлозерский, Видлицкий) значение: цветок; английский: flower" http://dictorpus.krc.karelia.ru/ru/dict/lemma/15922; IPA: Livvi spelling; kk→kː as in row päiväzenkukku→…kukːu
+    sms: ["heäʹrvvrääʹss", "ˈxɛarʲvʲːrʲaːsʲːɘ"],  // NorthEuraLex Skolt Sami 'flower'; Giellatekno fin-sms kukka "NEL heä´rvvrää´ss [x ɛa rʲ vʲː rʲ aː sʲː ɘ]; fin-sms kukka → mooččâs-sueiʹnn ; heäʹrvvrääʹss ; lieʹđđi" https://github.com/giellalt/dict-fin-sms; IPA: NorthEuraLex segments
+    cro: ["baaapáalikshe", "baːapáːlikʃe"],  // Crow Dictionary (dictionary.crowlanguage.org) "baaapáalikshe — flower" https://dictionary.crowlanguage.org/; IPA: Row orthography aa→aː, áa→áː, sh→ʃ
+    pmt: ["hua", "hua"],  // IDS Tuamotuan 8-570 flower "flower | hua; kotī" https://ids.clld.org/; IPA: Letter-by-letter
+    fud: ["fiti", "fiti"],  // POLLEX-Online East Futuna (Biggs) "Fiti | Flower | (Bgs) (also See | Flower, blossom | (Bgs))" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
   }
 };

@@ -536,6 +536,9 @@ WORDS.wash = {
     lad: "lewh",
     esu: "plain",
     bi: "waskan",
+    mrq: "plain",
+    fud: "plain",
+    ckv: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1040,5 +1043,8 @@ WORDS.wash = {
     lad: ["lavar", "laˈvaɾ"],  // Diksionario de Ladinokomunita: Djudeo-Espanyol a Inglez (archive.org) "lavar: wash. lavarse: wash." https://archive.org/details/diksionario-de-djudeo-espanyol-a-inglez-diksionario-de-inglez-a-djudeo-espanyol-pdfdrive-1; IPA: row infinitive style (kaminar /kamiˈnaɾ)
     esu: ["erurtuq", "əʁuʁtuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "erur- to wash # not clothes; erurtuq 'he is washing himself' by sponging; eruraa 'he is washing it' / eruriuq qantanek 'he is washing the dishes'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography e→ə, r→ʁ; -tuq form as row
     bi: ["wasem", "wasem"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "wash | wasem | verb | to wash (vs. wash | was | verb | to do the laundry)" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written; -em transitive like row laekem
+    mrq: ["hoʻoi", "hoʔoi"],  // POLLEX (Le Cléac'h 1997), Marquesas, PN.SOLO-QI.* "Hoʔoi — Laver, nettoyer, purifier, écurer, rincer" https://pollex.eva.mpg.de/language/marquesas/; IPA: ʔ → ʻ per row convention
+    fud: ["fufulu", "fufulu"],  // POLLEX (Biggs; Moyse-Faurie 1993), East Futuna, MP.FULU.2 "Fu/fulu — Wash, as dishes (not clothes) (Bgs); Nettoyer; récurer (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
+    ckv: ["melinaw", "məlinaw"],  // 原住民族語言線上詞典 (噶瑪蘭語) "melinaw = 洗; linawan = 洗（碗）的工作或任務" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e→ə
   }
 };

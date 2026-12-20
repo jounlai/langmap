@@ -559,6 +559,9 @@ WORDS.ice = {
     alt: "bur",
     yrk: "plain",
     crs: "glacies",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "plain",
   },
   family2: {
     vi_s: "bing",
@@ -1086,5 +1089,8 @@ WORDS.ice = {
     alt: ["мус", "mus"],  // en.wiktionary Southern Altai 'мус' "мус (noun) – ice" IPA: Regular Altai Cyrillic reading, monosyllable
     yrk: ["салаба", "salaba"],  // en.wiktionary Tundra Nenets 'салаба' "салаба (noun) – ice [sʌɫʌbʌ]" IPA: Wiktionary phonetic [sʌɫʌbʌ] normalised to the row's phonemic style (яха /jaxa)
     crs: ["glason", "ɡlasɔ̃"],  // WOLD (World Loanword Database), Seychelles Creole vocabulary (Bakker) "the ice | glason | g l a s ɔ̃ | 5. no evidence for borrowing (also ays, clearly borrowed)" https://wold.clld.org/; IPA: WOLD segments g l a s ɔ̃
+    ckv: ["suRena", "suʁəna"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "suRena | 冰 ; suRena | 冰塊" https://e-dictionary.ilrdf.org.tw/; IPA: row rules R=ʁ, e=ə
+    szy: ["kuli", "kuli"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "kuli | 冰" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    tsu: ["kooli", "kooli"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kooli | 冰" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
   }
 };

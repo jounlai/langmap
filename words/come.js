@@ -660,6 +660,7 @@ WORDS.come = {
     bi: "gwem",
     mh: "plain",
     wls: "plain",
+    ckv: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1294,5 +1295,6 @@ WORDS.come = {
     bi: ["kam", "kam"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "kam / verb / come" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography = IPA as in row
     mh: ["itok", "jitˠɛkʷ"],  // Marshallese-English Dictionary (MED, Abo et al.) "itok₁ {yitekʷ}. Dial. W, E: wātok, atok ... come here (of humans). 'Itok im ṃōñā.' Come and eat." http://www.trussel2.com/MOD/MED2I.htm; IPA: Bender phonemes {yitekʷ} via Wiktionary mh-ipa-rows phonemic /jitˠɛkʷ/
     wls: ["haʻu", "haʔu"],  // POLLEX, East Uvea (Wallisian), set PN.SAQU.1 (source Rch) "PN.SAQU.1 | Haʔu | Come (sg.) | (Rch)" https://pollex.eva.mpg.de/; IPA: regular orthography, ʻ→ʔ as in row (faʻē /faʔeː)
+    ckv: ["mawtu", "mawtu"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "mawtu | root qawtu | 來" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
   }
 };

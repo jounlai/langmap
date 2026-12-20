@@ -843,6 +843,7 @@ WORDS.island = {
     ar_ma: "jazira",
     dje: "plain",
     lep: "plain",
+    ckv: "plain",
   },
   family2: {
     hi: "tappu",
@@ -1644,5 +1645,6 @@ WORDS.island = {
     ar_ma: ["جزيرة", "ʒaziːra"],  // Harrell et al., A Dictionary of Moroccan Arabic ""island - žazira pl. -t (no assimilation of art.)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell žazira (ž = ʒ), full i long per row style
     dje: ["gungu", "ɡuŋɡu"],  // French Wiktionary 'gungu' (Zarma) "gungu nom 'Île.'" https://fr.wiktionary.org/wiki/gungu; IPA: Row rule: g = ɡ, nasal before g = ŋ (as the row's ŋ spellings)
     lep: ["ᰌᰶᰜᰤᰦᰵ", "dəljaŋ"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰌᰶᰜᰤᰦᰵ "ᰌᰶᰜᰤᰦᰵ \də.ljaŋ\ (lepcha, nom) — Île." https://fr.wiktionary.org/wiki/ᰌᰶᰜᰤᰦᰵ; IPA: pronunciation stated in the entry
+    ckv: ["lawlaw", "lawlaw"],  // 原住民族語言線上詞典 (噶瑪蘭語) "lawlaw = 島" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic
   },
 };

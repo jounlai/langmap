@@ -622,6 +622,10 @@ WORDS.fly = {
     dru: "plain",
     koi: "plain",
     crs: "plain",
+    pmt: "lele",
+    fud: "lele",
+    ckv: "plain",
+    pyu: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1212,5 +1216,9 @@ WORDS.fly = {
     dru: ["ngiapapalay", "ŋiapapalaj"],  // 原住民族語言線上詞典, 霧台魯凱語 "ngiapapalay | 霧台魯凱語 | 飛翔 (ngipalapalay 在飛)" https://e-dictionary.ilrdf.org.tw/; IPA: same form and IPA as row airplane ngiapapalay /ŋiapapalaj
     koi: ["лэбны", "lebnɨ"],  // en.wiktionary лэбны (Komi-Permyak); en.wiktionary fly translation table (Komi-Permyak лэбны) "Komi-Permyak лэбны, From Proto-Permic *lɛbni — Verb: to fly" IPA: row -ны infinitive style (row кувны /kuvnɨ); ы→ɨ
     crs: ["plannen", "plãnɛ̃"],  // WOLD, Seychelles Creole vocabulary "to fly | plannen | p l ã n ɛ̃ | 5. no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments p l ã n ɛ̃
+    pmt: ["rere", "rere"],  // POLLEX-Online, Tuamotu reflex of OC *LELE.A (Stimson 1964) "Rere | Fly, jump, run v | (Stn) | LELE.A [OC] Fly, run, leap" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    fud: ["lele", "lele"],  // POLLEX-Online, East Futuna reflex (Biggs) "Lele | Fly, run quickly | (Bgs) | LELE.A [OC] Fly, run, leap" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography as row
+    ckv: ["temambaseR", "təmambasəʁ"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "temambaseR | root tambaseR | 飛" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e=ə, R=ʁ (Ramaz /ʁaˈmaz); actor-focus infixed form like row eat quman
+    pyu: ["mubii", "mubii"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "mubii | root bii | 飛" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; m- actor-focus form
   }
 };

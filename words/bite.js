@@ -572,6 +572,10 @@ WORDS.bite = {
     mh: "plain",
     pon: "plain",
     srm: "plain",
+    pmt: "plain",
+    fud: "plain",
+    mrq: "plain",
+    niu: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1101,5 +1105,9 @@ WORDS.bite = {
     mh: ["kūkij", "kikitʲ"],  // Marshallese-English Online Dictionary (MOD) "kūkij {kikij}. Dial. W: ikkij {yikkij}, E: kūkij {kikij}. n. al.; v. intr., tr. kiji ... bite." https://ling.lll.hawaii.edu/dicts/MOD/MED2K.htm; IPA: MED phonemic {kikij}; j→tʲ as in row kij {kij}→kitʲ. Eastern (Ratak, Majuro) form
     pon: ["keikei", "kejkej"],  // New Pohnpeian-English Dictionary (Rehg et al.) "keikei vi. to bite. – ke₂, vt." https://www2.hawaii.edu/~rehg/pnp-k.htm; IPA: orthography: ei→ej as in row meir→mejr, meing→mejŋ
     srm: ["nján", "ɲán"],  // WOLD, Saramaccan vocabulary, meaning 4.58 to bite (ref. Smith 1987b) "to bite: nján (1), segments ɲ á n" https://wold.clld.org/vocabulary/36; IPA: WOLD segments; same as row 'eat' nján/ɲán (WOLD lists it for bite; homonym)
+    pmt: ["kati", "kati"],  // POLLEX-Online, Tuamotu (Stn) "KATI [AN] Bite, nip | Kati | Bite, nip v (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    fud: ["ʻuʻuti", "ʔuʔuti"],  // POLLEX-Online, East Futuna (Moyse-Faurie, Mfr) "QUTI.1 [PN] Bite | ʔU/ʔuti | Mordre (à pleins dents), croquer (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: POLLEX form ʔU/ʔuti = ʔuʔuti (slash marks reduplication prefix); ʔ written ʻ as in row
+    mrq: ["kahu", "kahu"],  // POLLEX-Online, Marquesan (Le Cléac'h, Lch), North Marquesan form "GASU.1 [CE] Bite | Kahu (MQN), nahu (MQS) | Mordre, déchirer avec les dents (Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: regular orthography; MQN form chosen as row is North Marquesan (ʻoa long)
+    niu: ["guti", "ŋuti"],  // POLLEX-Online, Niuean (Sperlich, Sph; McEwen, McE) "QUTI.1 [PN] Bite | G/uti | To crunch something between one's teeth. To bite (McE). (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: g = /ŋ/ as in row's aolagi /aolaŋi/
   }
 };

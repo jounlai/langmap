@@ -535,6 +535,11 @@ WORDS.swim = {
     esu: "plain",
     trv: "plain",
     bi: "swimman",
+    ckv: "naguy",
+    szy: "naguy",
+    pyu: "plain",
+    pmt: "kau",
+    mnc: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1035,5 +1040,10 @@ WORDS.swim = {
     esu: ["kuimartuq", "kuimaʁtuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "kuimar- to swim # kuimartuq 'he is swimming'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography r→ʁ; 3sg -tuq form as row mertuq /məʁtuq
     trv: ["tmapaq yayung", "tmapaq jajuŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "tmapaq yayung = 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y→j, ng→ŋ (row yayung /jajuŋ)
     bi: ["swimswim", "swimswim"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "swim | swimswim | verb (the same list gives bathe → swim, swim → swimim 'to bathe')" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
+    ckv: ["menanguy", "mənaŋuj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "menanguy = 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə, ng=ŋ, ʼ=ʔ, geminates kept double as in tiRRan/siqqay); no stress mark
+    szy: ["danguy", "daŋuj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "danguy = 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ng=ŋ, y=j)
+    pyu: ["melranguy", "məlaŋuj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "melranguy [南王卑南語] = 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's own mapping (e=ə, lr=l as in udalr /udal, ng=ŋ, y=j)
+    pmt: ["kau", "kau"],  // POLLEX (pollex.eva.mpg.de), Tuamotu, Stimson & Marshall 1964 (Stn); also en.wiktionary kau (Tuamotuan) 'to swim' "EO.KAU.1 | Kau | Swim | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography, no long vowels
+    mnc: ["ᡝᠯᠪᡳᡧᡝᠮᠪᡳ", "əlbiʃəmbi"],  // en.wiktionary ᡝᠯᠪᡳᡧᡝᠮᠪᡳ (Manchu); cf. Norman, A Comprehensive Manchu-English Dictionary, elbišembi "Verb: 1. to bathe 2. to swim; from Proto-Tungusic *elbesi-" https://en.wiktionary.org/wiki/ᡝᠯᠪᡳᡧᡝᠮᠪᡳ; IPA: Möllendorff elbišembi read as the row does (e=ə, š=ʃ; cf. jembi /dʒəmbi)
   }
 };

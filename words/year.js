@@ -716,6 +716,10 @@ WORDS.year = {
     fit: "ede",
     ch: "plain",
     mrj: "ika",
+    mrq: "plain",
+    pmt: "taqun",
+    ckv: "plain",
+    sms: "ika",
   },
   family2: {
     ar_qur: "am",
@@ -1410,5 +1414,9 @@ WORDS.year = {
     fit: ["vuosi", "ˈʋuosi"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'år' "år (N) (N) vuosi förra året menny vuosi" https://sanat.gtdict-02.uit.no/detail/swe/fit/%C3%A5r.html; IPA: regular orthography, row style v→ʋ
     ch: ["såkkan", "ˈsɑkkan"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter S "såkkan n. 1) year" https://natibunmarianas.org/s/; IPA: regular orthography, row style
     mrj: ["и", "i"],  // Горномарийско-русский словарь (dict.fu-lab.ru); Русско-горномарийский словарь 'год' "и ... II и год кок и перви два года тому назад; Russian–Hill Mari: год и, идӓлык" https://dict.fu-lab.ru/pagesearch?word=%D0%B8&dict=174087; IPA: regular orthography
+    mrq: ["ʻehua", "ʔehua"],  // POLLEX (Dordillon; Mutu & Teikitutoua 2002), Marquesas, Ehua "Ehua. ʔEhua (Mtu). — Année ... grand saison du fruit à pain. Year (Mtu)." https://pollex.eva.mpg.de/language/marquesas/; IPA: Mutu's ʔ written ʻ as in row (ʻima /ʔima)
+    pmt: ["tau", "tau"],  // POLLEX (Stimson), Tuamotu, OC.TAQU.1 "Tau — Season, year (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
+    ckv: ["tasaw", "tasaw"],  // 原住民族語言線上詞典 (噶瑪蘭語) "tasaw = 年; tasaw = 年齡、年" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic
+    sms: ["eeʹǩǩ", "ˈeːccçʲɘ"],  // English Wiktionary, eeʹǩǩ (Skolt Sami), citing Álgu 34330 "eeʹǩǩ — Noun: year; From Proto-Samic *jëkē" https://en.wiktionary.org/wiki/eeʹǩǩ; IPA: row rules: ee → eː (eeunaž /ˈeːunɒʒ), ʹǩǩ → ccçʲɘ (teʹǩǩ /ˈtɛccçʲɘ)
   }
 };

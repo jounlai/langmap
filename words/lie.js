@@ -532,6 +532,8 @@ WORDS.lie = {
     bi: "plain",
     lad: "plain",
     krl: "plain",
+    pmt: "takoto",
+    tkl: "takoto",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1033,5 +1035,7 @@ WORDS.lie = {
     bi: ["ledaon", "ledaon"],  // Bislama Spelling Dictionary v1.1 (bislama.org, spellings after Crowley, A New Bislama Dictionary, 2nd ed.), BI-EN "ledaon — verb — lie down" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: Bislama phonemic spelling; row writes IPA = surface (e.g. slip/slip)
     lad: ["echarse", "eˈtʃaɾse"],  // Kantoniko Ladino dictionary data (kantoniko/ladino-diksionaryo-data, words/echarse.yaml) "ladino: echarse — inglez: lie down; kasteyano: echarse; turko: yatmak" https://github.com/kantoniko/ladino-diksionaryo-data; IPA: Aki Yerushalayim spelling: ch→tʃ, r→ɾ, as in row derecha→deˈɾetʃa
     krl: ["vierrä", "ˈvierːæ"],  // VepKar dictionary, lemma 41679 "vierrä, собственно карельское наречие, глагол, фонетические варианты: viertä (Ругозерский, Мяндусельгский, Паданский, Ребольский) значение: ложиться" http://dictorpus.krc.karelia.ru/ru/dict/lemma/41679; IPA: regular spelling; geminate rr→rː as in row purra→ˈpurːɑ
+    pmt: ["takoto", "takoto"],  // POLLEX-Online, Tuamotu (Stn) "TAKOTO [PN] Lie down | Takoto | To recline, lie down, be in a reclining position (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    tkl: ["takoto", "takoto"],  // POLLEX-Online, Tokelauan (Simona, Sma) "TAKOTO [PN] Lie down | Takoto | Lie; be operated on (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography
   }
 };

@@ -859,6 +859,10 @@ WORDS.mirror = {
     dag: "glass",
     mrw: "plain",
     pwn: "plain",
+    mrq: "shadow",
+    ckv: "plain",
+    szy: "shadow",
+    tsu: "shadow",
   },
   family2: {
     my: "glass",
@@ -1666,5 +1670,9 @@ WORDS.mirror = {
     dag: ["diɣi", "diɣi"],  // Dagbani Dictionary (Naden), SIL Webonary "diɣi1 :: mirror | glass" https://www.webonary.org/dagbani/; IPA: row orthography rule
     mrw: ["pagalongan", "paɡaloŋan"],  // Maranao Dictionary (McKaughan & Macaraya), SIL Webonary "pagalongan 1 root form along ... n mirror; looking glass; glass" https://www.webonary.org/maranao/; IPA: row orthography rule
     pwn: ["qailjungan", "qaiʎuŋan"],  // 原住民族語言線上詞典, 北排灣語 "qailjungan | 北排灣語 | 鏡子；照鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules lj→ʎ, ng→ŋ
+    mrq: ["hakata", "hakata"],  // POLLEX-Online, Marquesas reflex of PN *FAKA-QATA.B (Le Cléac'h), North Marquesan form "Hakata (MQN), haʔata (MQS) | Miroir, glace; longue vue, jumelles | (Lch) | FAKA-QATA.B [PN] Reflection, mirror" https://pollex.org.nz/language/marquesas/; IPA: regular orthography as row
+    ckv: ["paninguan", "paniŋuan"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "paninguan | root ningu | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng=ŋ
+    szy: ["dadingu", "dadiŋu"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "dadingu | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ
+    tsu: ["kangami", "kaŋami"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "kangami | 鏡子" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ as in row (oengʉtʉ /oeŋɨtɨ)
   },
 };

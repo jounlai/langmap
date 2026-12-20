@@ -699,6 +699,12 @@ WORDS.smoke = {
     nch: "plain",
     ltg: "dhuhmos",
     fit: "sauvu",
+    pmt: "plain",
+    fud: "qasu",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "plain",
+    pyu: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1365,5 +1371,11 @@ WORDS.smoke = {
     nch: ["pojtli", "ˈpohtɬi"],  // es.wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "pojtli, sustantivo: Humo. /ˈpoh.t͡ɬi/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: Source IPA, row style
     ltg: ["dyumi", "ˈdɨu̯mʲi"],  // ru.wiktionary (Латгальский), via kaikki.org ru dump "dyumi — дым; транскрипция [dɘ͡ums] (ед.), [dɘ͡umʲi] (мн.)" https://ru.wiktionary.org/wiki/dyumi; IPA: Source IPA, written with the row's y = ɨ and u̯ diphthong convention (putnys /ˈputnɨs, kauls /kau̯ls). The plural is the usual 'smoke' form, as in Latvian dūmi.
     fit: ["savu", "ˈsɑʋu"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup rök "rök (N) (N) sau , (N) savu , (N) sauvu , (N) savvu röken steg sauvu nousi" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=rök; IPA: Row orthography (v = ʋ as in vesi /ˈʋesi/); four variants listed without area marks, savu chosen as the plain base form
+    pmt: ["au", "au"],  // POLLEX-Online, Tuamotu reflex of AN *QAHU.2 (Stimson 1964) "Au | Smoke | (Stn) | QAHU.2 [AN] Smoke" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    fud: ["ʻau", "ʔau"],  // POLLEX-Online, East Futuna reflex (Biggs) "ʔAu | Smoke | (Bgs) | QAHU.2 [AN] Smoke" https://pollex.org.nz/language/east-futuna/; IPA: ʻ = /ʔ/ as in row
+    ckv: ["qiReb", "qiʁəb"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "qiReb | 煙" https://e-dictionary.ilrdf.org.tw/; IPA: row rules R=ʁ, e=ə
+    szy: ["wacah", "watsah"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "wacah | 煙" https://e-dictionary.ilrdf.org.tw/; IPA: c=/ts/ (Formosan orthography)
+    tsu: ["feufeu", "feufeu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "feufeu | 煙" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    pyu: ["aseban", "asəban"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "aseban | root aseb | 煙" https://e-dictionary.ilrdf.org.tw/; IPA: e=ə
   }
 };

@@ -575,6 +575,10 @@ WORDS.walk = {
     tok: "plain",
     esu: "plain",
     trv: "plain",
+    mnc: "plain",
+    smn: "plain",
+    cro: "plain",
+    mrq: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1120,5 +1124,9 @@ WORDS.walk = {
     tok: ["tawa", "ˈtawa"],  // Linku (lipu Linku) word data, pu definition and ku survey "tawa — motion, e.g. walking, shaking, flight, travel (ku: walk 58%)" https://linku.la/words/tawa; IPA: regular Toki Pona orthography, first-syllable stress as in row
     esu: ["piyuaguq", "pijuaɣuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "piyua- to walk # piyuaguq 'he is walking'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography y→j, g→ɣ (row agyaq /aɣjaq)
     trv: ["mksa", "mksa"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "mksa = 走路 ; ksa = 走路" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters as written; m- actor form like row verbs
+    mnc: ["ᡶᡝᠯᡳᠶᡝᠮᠪᡳ", "fəlijəmbi"],  // en.wiktionary ᡶᡝᠯᡳᠶᡝᠮᠪᡳ (Manchu, feliyembi); also the Manchu row in the en.wiktionary 'walk' translation table "ᡶᡝᠯᡳᠶᡝᠮᠪᡳ Verb: # to walk # to frequent; to visit. From Proto-Tungusic *peli-" https://en.wiktionary.org/wiki/ᡶᡝᠯᡳᠶᡝᠮᠪᡳ; IPA: Row writes the Möllendorff transliteration as IPA (e→ə, y→j), as in ᠮᡠᡴᡝ mukə / ᡝᠨᡳᠶᡝ ənijə
+    smn: ["väzziđ", "ˈvædzːið"],  // Giellatekno dict-smn-fin / dict-fin-smn (Sátni), V_smnfin.xml "väzziđ — kävellä (fin-smn: kävellä → väzziđ, vazâččiđ)" https://github.com/giellalt/dict-smn-fin; IPA: Row orthography rules: ä→æ, zz→dzː (NEL puzzâ p u dzː ɐ), đ→ð, initial stress
+    cro: ["díile", "díːle"],  // Crow Dictionary (dictionary.crowlanguage.org) quick search "walk: díile, awanníile, basée ...; díile — to walk" https://dictionary.crowlanguage.org/; IPA: Row's Crow orthography rules: doubled vowel → ː, accent kept (duushé duːʃé)
+    mrq: ["heʻe", "heʔe"],  // IDS Marquesan 'walk' heé (first form); POLLEX-Online Marquesas (Dordillon) "Heʔe. Heke (Ua Pou) (Lch). | Go (I). Aller, s'en aller, marcher, fuir, s'éloigner, partir (Lch). | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: ʻ = ʔ as in the row
   }
 };

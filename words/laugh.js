@@ -664,6 +664,10 @@ WORDS.laugh = {
     ch: "plain",
     bi: "hlahjan",
     lad: "ridere",
+    pmt: "kata",
+    mrq: "kata",
+    ckv: "cawa",
+    szy: "cawa",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1291,5 +1295,9 @@ WORDS.laugh = {
     ch: ["chålik", "ˈtʃɑlik"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter CH "chålik vi. 1) laugh" https://natibunmarianas.org/ch/; IPA: regular orthography, row ch→tʃ (chådaʼ tʃɑdaʔ)
     bi: ["laf", "laf"],  // Bislama Spelling Dictionary EN-BI v1.1 "laugh laf verb" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
     lad: ["reir", "reˈiɾ"],  // Diksionario de Ladinokomunita (Orgun & Tinoco) "reír, riír, riyír (v): laugh. Eg.:Me azes reir" https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf; IPA: regular orthography; dictionary accent reír marks the stressed hiatus
+    pmt: ["kata", "kata"],  // POLLEX-Online, Tuamotu reflex of PN *KATA.1 (Stimson 1964) "Kata | Laugh | (Stn) | KATA.1 [PN] Laugh" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    mrq: ["kata", "kata"],  // POLLEX-Online, Marquesas reflex of PN *KATA.1 (Le Cléac'h), North Marquesan form "ʔAta (MQS), Kata (MQN) | Rire; ris; plaisanterie | (Lch) | KATA.1 [PN] Laugh" https://pollex.org.nz/language/marquesas/; IPA: regular orthography as row
+    ckv: ["metawa", "mətawa"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "metawa | root tawa | 笑" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə
+    szy: ["matawa", "matawa"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "matawa | root tawa- | 笑" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
   }
 };

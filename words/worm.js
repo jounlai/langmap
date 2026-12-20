@@ -557,6 +557,10 @@ WORDS.worm = {
     bi: "wrmis",
     olo: "plain",
     crs: "wrmis",
+    mnc: "plain",
+    ckv: "plain",
+    cro: "plain",
+    mrq: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1084,5 +1088,9 @@ WORDS.worm = {
     bi: ["wom", "wom"],  // Bislama Spelling Dictionary EN-BI v1.1 "worm wom noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
     olo: ["čyöttö", "ˈtʃyøtːø"],  // VepKar lemma 39494; Russian–Livvi dictionary (Nettidigisanat) 'червь' "čyättö ... фонетические варианты: ... čyöttö (Новописьменный ливвиковский, ...) русский: червяк; Nettidigisanat: червь (N) 1. madoine 2. čyöttö удить на червя ongittua čyöttöh" http://dictorpus.krc.karelia.ru/ru/dict/lemma/39494; IPA: regular orthography, row style č→tʃ, ö→ø, geminate ː (vačču ˈvattʃu, liipukku ˈliːpukːu)
     crs: ["lever", "levɛr"],  // WOLD vocabulary 7, Seychelles Creole "the worm | lever | l e v ɛː | < French le ver (also leverdter)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments, final r per row convention (later latɛr, diber dibɛr)
+    mnc: ["ᡠᠮᡳᠶᠠᡥᠠ", "umijaxa"],  // en.wiktionary ᡠᠮᡳᠶᠠᡥᠠ (Manchu umiyaha); NorthEuraLex Manchu 'worm' umiyaha [u m i j a x a] "ᡠᠮᡳᠶᠠᡥᠠ Noun: # insect and worm in general" https://en.wiktionary.org/wiki/ᡠᠮᡳᠶᠠᡥᠠ; IPA: NorthEuraLex segments u m i j a x a; matches row transliteration style (h→x)
+    ckv: ["kralut", "kralut"],  // en.wiktionary kralut (Kavalan) "kralut Noun: # laver # earthworm; roundworm; intestinal worm (qruqut also 'worm; ringworm; maggot')" https://en.wiktionary.org/wiki/kralut; IPA: Phonemic orthography read letter by letter
+    cro: ["bisheeché", "biʃeːtʃé"],  // Crow Dictionary (dictionary.crowlanguage.org) "worm: bisheeché; bisheeché — worm, maggot" https://dictionary.crowlanguage.org/; IPA: Row orthography sh→ʃ, ee→eː, ch→tʃ
+    mrq: ["noke", "noke"],  // POLLEX-Online Marquesas (Dordillon; Le Cléac'h; Atl) "Noke (MQN), noʔe (MQS). Noke(noke) (MQN) (Atl). | Achée. Ver de terre. ... | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter; north form as the row's upoko/hakaiki/heke
   }
 };

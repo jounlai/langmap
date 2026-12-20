@@ -550,6 +550,11 @@ WORDS.grease = {
     pwn: "plain",
     bnn: "plain",
     ch: "plain",
+    ckv: "plain",
+    cro: "plain",
+    mrq: "plain",
+    pmt: "plain",
+    tue: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1074,5 +1079,10 @@ WORDS.grease = {
     pwn: ["qalev", "qaɭəv"],  // 原住民族語言線上詞典, 北排灣語 "qalev = 肥肉；油脂" https://e-dictionary.ilrdf.org.tw/; IPA: row rules l→ɭ, e→ə
     bnn: ["simal", "simal"],  // 原住民族語言線上詞典, 郡群布農語 "simal = （動物）油脂；肥肉" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     ch: ["mantika", "mantika"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "grease — mantika; sebu / fat (grease) mantika; sebu" https://escholarship.org/uc/item/0098k2nh; IPA: regular orthography
+    ckv: ["simaR", "simaʁ"],  // en.wiktionary simaR (Kavalan) "simaR Noun: # fat; grease" https://en.wiktionary.org/wiki/simaR; IPA: Row orthography R→ʁ
+    cro: ["talée", "taléː"],  // Crow Dictionary (dictionary.crowlanguage.org) "talée — gasoline, grease, lubricating oil, animal or vegetable oil" https://dictionary.crowlanguage.org/; IPA: Row orthography ée → éː
+    mrq: ["kao", "kao"],  // IDS Marquesan 'grease, fat' kao; POLLEX-Online Marquesas (Dordillon) "Kao | Huile, graisse, sauce, jus | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter, as the row
+    pmt: ["hinu", "hinu"],  // POLLEX-Online Tuamotu (Stimson); IDS Tuamotuan 'grease, fat' ŋako; ŋao; havene; hinu "Hinu | Oil, grease, fat | (Stn)" https://pollex.org.nz/language/tuamotu/; IPA: Letter-by-letter
+    tue: ["ʉse", "ɨˈse"],  // IDS (Barnes) Tuyuca, 5-791 grease, fat "grease, fat | ɨ'se" https://ids.clld.org/; IPA: IDS stress mark; row writes ɨ as ʉ in the surface (sʉ̃bẽ sɨ̃ˈbẽ)
   }
 };

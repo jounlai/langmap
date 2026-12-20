@@ -704,6 +704,10 @@ WORDS.who = {
     tvl: "sai",
     lep: "plain",
     vro: "plain",
+    ckv: "plain",
+    cro: "plain",
+    mrq: "sai",
+    pmt: "sai",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1374,5 +1378,9 @@ WORDS.who = {
     tvl: ["ai", "ai"],  // POLLEX-Online, Tuvaluan reflex of MP *HAI (Ranby 1980, A Nanumea Lexicon) "MP.HAI | Ai | Who? | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: regular orthography; same form as sister row wls ai
     lep: ["ᰊᰫ", "tu"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰊᰫ "ᰊᰫ \tu\ (lepcha, pronom) — Qui." https://fr.wiktionary.org/wiki/ᰊᰫ; IPA: pronunciation stated in the entry
     vro: ["kua / kiä", "kuɑ / kiæ"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), Estonian kes "kes → kua(s) Rõugõ (m), kiä Rõugõ (m); keda (siis) kedäs" https://synaq.org/dict/index.php?vaade=raamat&syna=kes&suund=ev; IPA: Row orthography (ä = æ as süä /syæ/); both forms from the same entry
+    ckv: ["tiana", "tiana"],  // en.wiktionary tiana (Kavalan), ref. Li 1996 p. 87 "tiana Pronoun: # (interrogative) who — tiana-isu? 'who are you?'" https://en.wiktionary.org/wiki/tiana; IPA: Kavalan orthography is phonemic; letters read as in the row
+    cro: ["sapée", "sapéː"],  // Crow Dictionary (dictionary.crowlanguage.org) "sapée — who, whose; sapéen — who" https://dictionary.crowlanguage.org/; IPA: Row orthography ée→éː
+    mrq: ["ai", "ai"],  // POLLEX-Online Marquesas (Dordillon) "Ai | Who? | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter
+    pmt: ["ai", "ai"],  // POLLEX-Online Tuamotu (Stimson) "Ai | Who? | (Stn)" https://pollex.org.nz/language/tuamotu/; IPA: Letter-by-letter
   }
 };

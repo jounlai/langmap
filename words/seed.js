@@ -573,6 +573,10 @@ WORDS.seed = {
     crs: "sehmn",
     wls: "plain",
     tvl: "plain",
+    pmt: "plain",
+    fud: "plain",
+    niu: "plain",
+    ckv: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1113,5 +1117,9 @@ WORDS.seed = {
     crs: ["semans", "semãs"],  // WOLD Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 'the seed' "SeychellesCreole the seed | semans | s e m ã s (also perl 'grain')" https://wold.clld.org/vocabulary/7; IPA: WOLD segments s e m ã s; nasal ã as row manman /mãmã/
     wls: ["tega", "teŋa"],  // POLLEX-Online, East Uvean reflex (Bataillon) "PN.TEGA.1C | Tega | Seed | (Btn)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Polynesian orthography g = ŋ (as sibling row tvl logo /loŋo/)
     tvl: ["tega", "teŋa"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.TEGA.1C | Tega | Seed; core of breadfruit | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography, g = ŋ as row logo /loŋo/
+    pmt: ["huero", "huero"],  // POLLEX (Stimson), Tuamotu "Huero — Seed, pit of any fruit, the pits of which are inedible (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: orthography = phonemic
+    fud: ["fatu", "fatu"],  // POLLEX (Moyse-Faurie 1993), East Futuna, AN.FATU.2A "Fatu — Pierre; gésier; graine, noyau, pépin (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: orthography = phonemic
+    niu: ["tega", "teŋa"],  // POLLEX (Sperlich 1997), Niue "Tega — Seed (of plants) (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: g = /ŋ/ as in row (lagi /laŋi)
+    ckv: ["tissan", "tissan"],  // 原住民族語言線上詞典 (噶瑪蘭語) "tissan = 種子" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic (geminate as in issa /ˈissa)
   }
 };

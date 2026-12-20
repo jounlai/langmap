@@ -569,6 +569,13 @@ WORDS.sing = {
     pwn: "plain",
     bi: "singwanan",
     mh: "plain",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "plain",
+    tao: "plain",
+    pyu: "plain",
+    fud: "plain",
+    niu: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1099,5 +1106,12 @@ WORDS.sing = {
     pwn: ["semenay", "səmənaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 北排灣語 "semenay | 詞根 semenay | 北排灣語 | 唱歌" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules (e→ə, y→j as in row qayaqayam /qajaqajam)
     bi: ["singsing", "siŋsiŋ"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "singsing / verb / sing" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography, ng→ŋ as in row (tang /taŋ)
     mh: ["al", "ɰælʲ"],  // Abo, Bender, Capelle & DeBrum, Marshallese-English Dictionary (online MED, trussel2.com) "al₁ {hal}. n. al.; v. intr. ... song; music; sing; carol. 'Ej al ke rainiin?' Does she sing today?" http://www.trussel2.com/MOD/MED2A.htm; IPA: MED Bender phonemes {hal} converted with en.wiktionary Module:mh-pronunc (mh-ipa-rows) phonemic output /ɰælʲ/, same system as row (kuuj {kiwij} /kiwitʲ)
+    ckv: ["satezay", "satəzaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "satezay = 唱歌" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə, y=j)
+    szy: ["mudadiw", "mudadiw"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "mudadiw = 唱歌" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    tsu: ["pasunaenva", "pasunaenva"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "pasunaenva = 唱歌" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    tao: ["mianoanood", "mianoanood"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "mianoanood = 唱歌" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    pyu: ["semenay", "səmənaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "semenay [南王卑南語] = 唱歌 (senay 唱歌)" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (e=ə, y=j); -em- actor form like row mekan, tremekel
+    fud: ["sua", "sua"],  // POLLEX, East Futuna, Biggs (Bgs) "PN.SUA.1 | Sua | Sing | (Bgs)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: regular orthography
+    niu: ["lologo", "loloŋo"],  // POLLEX, Niue, Sperlich (Sph) "PN.LOLOGO | Lologo | Sing, song | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: g = ŋ as in the row (lagi /laŋi)
   }
 };

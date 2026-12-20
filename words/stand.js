@@ -588,6 +588,12 @@ WORDS.stand = {
     mrj: "plain",
     bi: "steh",
     crs: "plain",
+    smn: "plain",
+    sms: "plain",
+    cro: "plain",
+    mrq: "plain",
+    pmt: "plain",
+    fud: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1133,5 +1139,11 @@ WORDS.stand = {
     mrj: ["шалгаш", "ʃalɣaʃ"],  // Akusanat (open Uralic dictionary), entry "= шалгаш (V) = … fin seisoa, seisoskella, viipyä, oleskella … stress ша•лгаш" IPA: Regular Cyrillic reading in row style (г after a consonant = ɣ as каргыж /karɣəʒ/; -аш infinitive unmarked as толаш /tolaʃ/)
     bi: ["stanap", "stanap"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "stand stanap verb / stand up stanemap verb to stand up" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
     crs: ["debout", "debut"],  // WOLD Seychelles Creole vocabulary (Michaelis & Rosalie), meaning 'to stand' "SeychellesCreole to stand | debout | d e b u t" https://wold.clld.org/vocabulary/7; IPA: WOLD segments d e b u t
+    smn: ["čuážžuđ", "ˈtʃuadʒːuð"],  // Giellatekno dict-smn-fin; en.wiktionary čuážžuđ (Inari Sami) "čuážžuđ — seistä; Wiktionary: čuážˈžuđ # to stand (from Proto-Samic *čuońčōtēk)" https://en.wiktionary.org/wiki/čuážžuđ; IPA: Row orthography: uá→ua (puáttiđ ˈpuatːið), žž→dʒː, đ→ð
+    sms: ["čuâǯǯad", "ˈtʃuɐddʒɒd"],  // Giellatekno fin-sms V_finsms.xml; NorthEuraLex Skolt Sami 'stand' "seistä → čuâǯǯad ; čueǯǯad; NEL čuâǯ'ǯad [tʃ u ɐ d dʒ ɒ d]" https://github.com/giellalt/dict-fin-sms; IPA: NorthEuraLex segments
+    cro: ["iluú", "iluú"],  // Crow Dictionary (dictionary.crowlanguage.org): iluú — to stand up "stand: iluú, iluualaaché ...; iluú — to stand up" https://dictionary.crowlanguage.org/; IPA: Row maps aá → áː (baawaalaáche baːwaːláːtʃe); uú → úː [verifier: Crow Dictionary confirms iluú = 'to stand up'. The IPA should keep the vowel as written. Most row cells with a short vowel followed by an accented one do this: ]
+    mrq: ["tu", "tu"],  // POLLEX-Online Marquesas (Dordillon) "Tu. Tuu (Mtu). | Etre debout, se tenir debout, droit. Se tenir immobile ... | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Letter-by-letter (Dordillon's spelling)
+    pmt: ["tū", "tuː"],  // POLLEX-Online Tuamotu (Stimson) "Tuu | Stand, upright, to be | (Stn); Fakatuu, hakatuu | Set upright, cause to stand up" https://pollex.org.nz/language/tuamotu/; IPA: POLLEX double vowel = long; row macron convention
+    fud: ["tuʻu", "tuʔu"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Tuʔu | Stand, upright, to be | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: ʻ = ʔ as in the row (ʻuli ʔuli)
   }
 };

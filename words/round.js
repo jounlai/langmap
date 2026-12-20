@@ -493,6 +493,9 @@ WORDS.round = {
     fit: "penara",
     ch: "rotundus",
     bi: "rotundus",
+    mrq: "plain",
+    ckv: "plain",
+    tsu: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -945,5 +948,8 @@ WORDS.round = {
     fit: ["pyöreä", "ˈpyøreæ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'rund' "rund (A) 1. (A) pyöreä , (A) ymmyrainen Je , (A) ymmyrkäinen" https://sanat.gtdict-02.uit.no/detail/swe/fit/rund.html; IPA: regular orthography
     ch: ["ridondu", "ɾiˈdondu"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter R "ridondu n. circle; adj. round (variant aridondu adj. round, circular, spherical)" https://natibunmarianas.org/r/; IPA: regular orthography, row r→ɾ
     bi: ["raon", "raon"],  // Bislama Spelling Dictionary EN-BI v1.1 "round raon adjective" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography (row graon ɡraon)
+    mrq: ["kapoʻipoʻi", "kapoʔipoʔi"],  // POLLEX-Online, Marquesas reflex of NP *POLI.B (Le Cléac'h), North Marquesan form "ʔA/poʔi/poʔi (MQS), kapoʔipoʔi (MQN) ... | Rond, arrondi, sphérique | (Lch)" https://pollex.org.nz/language/marquesas/; IPA: ʻ = /ʔ/ as in row
+    ckv: ["mamitulun", "mamitulun"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "mamitulun | 圓的" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
+    tsu: ["taucunu", "tautsunu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "taucunu | 圓的" https://e-dictionary.ilrdf.org.tw/; IPA: c=/ts/ as in row (chumu /tsumu)
   }
 };

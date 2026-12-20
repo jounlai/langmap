@@ -613,6 +613,9 @@ WORDS.river = {
     nrf: "riparia",
     tvl: "plain",
     bi: "riparia",
+    mrq: "plain",
+    fud: "plain",
+    niu: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1195,5 +1198,8 @@ WORDS.river = {
     nrf: ["riviéthe", "rivjɛð"],  // English Wiktionary, Norman riviéthe (Jersey) "riviéthe f (Jersey) river" https://en.wiktionary.org/wiki/riviéthe; IPA: Row rule: Jèrriais th = ð (méthe /mɛð/, baithe /bɛð/), r = ʁ (rouoge /ʁwɔʒ/) [verifier: The word is confirmed: en.wiktionary riviéthe (Jersey) 'river'. The IPA should use r: the nrf row writes r as plain r in almost every cell (rithe /rið/, fréthe ]
     tvl: ["vai tafe", "vai tafe"],  // Besnier 1981, Tuvaluan Lexicon, English–Tuvaluan finder list (archive.org) "stream / vai tafe -- river, stream." https://archive.org/details/micro_IA41155169_0253; IPA: row orthography letters read as written (row vai /vai)
     bi: ["reva", "reva"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "river | reva | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
+    mrq: ["vaitahe", "vaitahe"],  // POLLEX (Dordillon; Le Cléac'h 1997; Atl), Marquesas, PN.WAI-TAFE "Vaitahe — Ruisseau, torrent, fleuve (Lch). Rivière, river (Atl)" https://pollex.eva.mpg.de/language/marquesas/; IPA: orthography = phonemic
+    fud: ["liʻua / vaitafe", "liʔua / vaitafe"],  // POLLEX (Biggs; Moyse-Faurie 1993), East Futuna "Liua. Liʔua (Mfr). — River. Rivière (Mfr). / Vaitafe — River, Stream (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: Mfr ʔ → ʻ per row; orthography phonemic
+    niu: ["vai tafe", "vai tafe"],  // POLLEX (Sperlich 1997), Niue "Vai tafe — Waterfall, river (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: orthography = phonemic
   }
 };

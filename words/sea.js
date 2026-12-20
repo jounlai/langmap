@@ -1158,6 +1158,7 @@ WORDS.sea = {
     yle: "plain",
     kho: "plain",
     lep: "plain",
+    tsi: "plain",
   },
   routes: {
     mori: {"color":"#2563eb","emoji":"🌊","en":"Proto-Indo-European *móri (Meer, mare, море)","ja":"印欧祖語 *móri (Meer, mare, море)","ko":"인도유럽 조어 *móri (Meer, mare, море)","zh":"原始印欧语 *móri (Meer, mare, море)","yue":"原始印歐語 *móri (Meer, mare, море)","vi":"tiếng Ấn-Âu nguyên thủy *móri (Meer, mare, море)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *móri (Meer, mare, море)","id":"Proto-Indo-Eropa *móri (Meer, mare, море)","hi":"आदि-भारोपीय *móri (Meer, mare, море)","de":"urindogermanisch *móri (Meer, mare, море)","fr":"le proto-indo-européen *móri (Meer, mare, море)","it":"il protoindoeuropeo *móri (Meer, mare, море)","es":"el protoindoeuropeo *móri (Meer, mare, море)","pt":"o proto-indo-europeu *móri (Meer, mare, море)","ru":"праиндоевропейское *móri (Meer, mare, море)","uk":"праіндоєвропейське *móri (Meer, mare, море)","ar":"الهندو-أوروبية الأم *móri (Meer، mare، море)","he":"הפרוטו-הודו-אירופית *móri (Meer, mare, море)","sw":"Kihindi-Kiulaya asilia *móri (Meer, mare, море)"},
@@ -2287,5 +2288,6 @@ WORDS.sea = {
     yle: ["ntii", "n̪d̪iː"],  // Lexibank johanssonsoundsymbolic, underlying source Henderson 1987 "Yele | SEA | n̪t̪ii | n̪ t̪ iː | henderson1987a" https://raw.githubusercontent.com/lexibank/johanssonsoundsymbolic/master/cldf/forms.csv; IPA: dataset gives n̪t̪iː. The row's existing salt cell spells the same word ntii /n̪d̪iː, so the row's IPA is used. Polysemy lock: sea = salt
     kho: ["𑀯𑀸𑀫𑀼", "waːmu"],  // Lexibank IE-CoR, Khotanese "Khotanese | sea | vāmu | segments w ɑː m ʊ | comment: Acc. sg., stem vāma-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR segments. Brahmi spelling made from the transliteration, as the row does. Note: the attested form is accusative singular (stem vāma-)
     lep: ["ᰊᰜᰤᰦᰌᰶ", "təljadə"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰊᰜᰤᰦᰌᰶ "ᰊᰜᰤᰦᰌᰶ \tə.lja.də\ (lepcha, nom) — Mer, océan." https://fr.wiktionary.org/wiki/ᰊᰜᰤᰦᰌᰶ; IPA: pronunciation stated in the entry
+    tsi: ["moon", "moːn"],  // IDS (Key) Tsimshian, 1-320 sea "sea | moon" https://ids.clld.org/; IPA: IDS form; row writes doubled vowel as long (noo noː)
   }
 };

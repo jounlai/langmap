@@ -389,6 +389,7 @@ WORDS.culture = {
     kl: "till",
     oj: "plain",
     fit: "till",
+    mnc: "plain",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -728,6 +729,7 @@ WORDS.culture = {
         kl: "loan",
         oj: "plain",
         fit: "loan",
+        mnc: "plain",
       },
       family2: {
         tl: "own",
@@ -1064,6 +1066,7 @@ WORDS.culture = {
         kl: "kultur",
         oj: "plain",
         fit: "kultur",
+        mnc: "plain",
       },
       family2: {
         tl: "plain",
@@ -1402,5 +1405,6 @@ WORDS.culture = {
     kl: ["kulturi", "kultuʁi"],  // Oqaasileriffik dictionaries: Ordbogi 1977; Oqaatsit 1997; Oqaasersiorfik 2008 "kulturi – kultur (1977, 1997); kulturi = inerisarsimassuseq (2008)" https://ordbog.gl/; IPA: Regular orthography in row style (r→ʁ, as anori /anoʁi)
     oj: ["izhitwaawin", "iʒitwaːwin"],  // Ojibwe People's Dictionary "certain culture: izhitwaawin ni a certain way of belief, a religion, a culture" https://ojibwe.lib.umn.edu/search?q=culture&type=english; IPA: Double-vowel orthography (zh→ʒ, aa→aː), as in row
     fit: ["kylttyyri", "ˈkyltːyːri"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup kultur "kultur (N) (N) kylttyyri , (N) kulttuuri , (N) kultturi Kie , (N) sivistys" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=kultur; IPA: Row orthography; first-listed equivalent with no dialect restriction (row's rule)
+    mnc: ["ᡧᡠ", "ʃu"],  // en.wiktionary Manchu entry ᡧᡠ (šu), via kaikki.org "ᡧᡠ (šu) noun: refinement; culture [ʃu]" https://kaikki.org/dictionary/Manchu/; IPA: Wiktionary pronunciation [ʃu]; row writes š as ʃ (ᡧᠠᠨ /ʃan/)
   }
 };

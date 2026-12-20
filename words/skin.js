@@ -641,6 +641,10 @@ WORDS.skin = {
     ch: "plain",
     olo: "plain",
     srm: "plain",
+    pmt: "kulit",
+    fud: "kulit",
+    ckv: "plain",
+    szy: "plain",
   },
   family2: {
     tr: "teri",
@@ -1250,5 +1254,9 @@ WORDS.skin = {
     ch: ["låssas", "lɑssas"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "skin — låssas" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: å→ɑ, geminate ss kept as in row kånnai→ˈkɑnnai
     olo: ["nahku", "ˈnahku"],  // VepKar dictionary, lemma 9303 "nahku, ливвиковское наречие: 1) кожа, наружный покров тела 2) шкура 3) мех" http://dictorpus.krc.karelia.ru/ru/dict/lemma/9303; IPA: regular spelling; h as in row tuhku→ˈtuhku
     srm: ["kákísa", "kákísa"],  // WOLD, Saramaccan vocabulary, meaning 4.12 the skin or hide (ref. Smith & Cardoso 2004) "the skin or hide: kákísa (k á k í s a); also búba" https://wold.clld.org/vocabulary/36; IPA: WOLD segments; same form as row 'bark' kákísa/kákísa (one word for skin and bark)
+    pmt: ["kiri", "kiri"],  // POLLEX-Online, Tuamotu reflex of AN *KILI.1 (Stimson 1964) "Kiri | Skin | (Stn) | KILI.1 [AN] Skin (n) (of animal, fruit); bark (of tree)" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    fud: ["kili", "kili"],  // POLLEX-Online, East Futuna reflex (Moyse-Faurie) "Kili | Skin | (Mfr) | KILI.1 [AN] Skin (n) (of animal, fruit); bark (of tree)" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography as row
+    ckv: ["lubung", "lubuŋ"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "lubung | 皮膚" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng=ŋ
+    szy: ["banges", "baŋəs"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "banges | 皮膚" https://e-dictionary.ilrdf.org.tw/; IPA: ng=ŋ, e=ə
   }
 };

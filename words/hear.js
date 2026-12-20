@@ -608,6 +608,10 @@ WORDS.hear = {
     bi: "hauz",
     olo: "kuwle",
     crs: "intendere",
+    pmt: "deger",
+    fud: "deger",
+    mrq: "deger",
+    szy: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1186,5 +1190,9 @@ WORDS.hear = {
     bi: ["harem", "harem"],  // Bislama Spelling Dictionary EN-BI v1.1 "hear harem verb hear about" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
     olo: ["kuulta", "ˈkuːlta"],  // VepKar Open corpus dictionary (dictorpus.krc.karelia.ru) lemma 41156; Russian–Livvi dictionary (Giellatekno Nettidigisanat) 'слышать' "kuwlta ... фонетические варианты: kuulta (Коткозерский, Новописьменный ливвиковский, ...) 1 значение русский: слышать; Nettidigisanat: слышать (V) kuulta я ничего не слышу minä en kuule nimidä" http://dictorpus.krc.karelia.ru/ru/dict/lemma/41156; IPA: regular Livvi orthography, row style
     crs: ["tann", "tãn"],  // WOLD vocabulary 7, Seychelles Creole "to hear | tann | t ã n | < French entendre; long form tande (also antann)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments
+    pmt: ["rongo", "roŋo"],  // POLLEX-Online, Tuamotu reflex of AN *ROGO.1A (Stimson 1964) "Roŋo | Hear | (Stn) | ROGO.1A [AN] Hear" https://pollex.org.nz/language/tuamotu/; IPA: Stimson ŋ written ng as in row (taringa /tariŋa)
+    fud: ["logo", "loŋo"],  // POLLEX-Online, East Futuna reflex (Moyse-Faurie) "Logo | Hear | (Mfr) | ROGO.1A [AN] Hear" https://pollex.org.nz/language/east-futuna/; IPA: row rule g = /ŋ/ (moga /moŋa, taliga /taliŋa)
+    mrq: ["ʻoko", "ʔoko"],  // POLLEX-Online, Marquesas reflex of AN *ROGO.1A (Dordillon; Le Cléac'h), North Marquesan form "ʔOko (MQN), ʔono (MQS) | To hear. Entendre, comprendre ... | (Dln) | ROGO.1A [AN] Hear" https://pollex.org.nz/language/marquesas/; IPA: ʻ = /ʔ/ as in row; MQN form for the Nuku Hiva-located row
+    szy: ["mitengil", "mitəŋil"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "mitengil | root tengil | 聽" https://e-dictionary.ilrdf.org.tw/; IPA: e=ə, ng=ŋ; mi- actor-focus form like row drink minanum
   }
 };

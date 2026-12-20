@@ -507,6 +507,11 @@ WORDS.hot = {
     koi: "plain",
     kl: "plain",
     vro: "kuuma",
+    pmt: "plain",
+    mrq: "plain",
+    ckv: "plain",
+    tsu: "plain",
+    pyu: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -981,5 +986,10 @@ WORDS.hot = {
     koi: ["пӧсь", "pəɕ"],  // en.wiktionary пӧсь (Komi-Permyak) "Komi-Permyak пӧсь, From Proto-Permic *pɔ̈ś — Adjective: hot" IPA: row orthography ӧ→ə, сь→ɕ (row сьӧкыт /ɕəkɨt)
     kl: ["uunarpoq", "uːnaʁpoq"],  // en.wiktionary uunarpoq (Greenlandic; refs Katersat, DAKA) "uunarpoq — (intransitive) be scalding hot; from Proto-Inuit *uuna-ʁ- 'be hot, heat'" https://en.wiktionary.org/wiki/uunarpoq; IPA: row style: doubled vowel → ː, r before consonant → ʁ, verb in -poq (row qimerlut /qimeʁlut, angivoq /aŋivoq)
     vro: ["kuum", "kuːm"],  // Võro-eesti-võro sõnaraamat (synaq.org), Estonian→Võro "kuum → kuum .kuuma; lämmi .lämmä" https://synaq.org/dict/index.php?vaade=raamat&syna=kuum&suund=ev; IPA: row orthography, double vowel long (row tuul /tuːl)
+    pmt: ["vera", "vera"],  // POLLEX-Online, Tuamotu reflex of OC *WELA.B (Stimson 1964) "Vera | Hot, heat | (Stn) | WELA.B [OC] Hot, heat" https://pollex.org.nz/language/tuamotu/; IPA: regular Tuamotuan orthography as in row (vai /vai)
+    mrq: ["veʻa", "veʔa"],  // POLLEX-Online, Marquesas reflex of OC *WELA.B (Dordillon) "Veʔa | Chaud, incandescent. Brûlant, hot (Atl). | (Dln) | WELA.B [OC] Hot, heat" https://pollex.org.nz/language/marquesas/; IPA: ʻ = /ʔ/ as in row (keʻekeʻe /keʔekeʔe)
+    ckv: ["mammaq", "mammaq"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "mammaq | 熱" https://e-dictionary.ilrdf.org.tw/; IPA: regular Kavalan orthography as row
+    tsu: ["muʼei", "muʔei"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "muʼei | 熱" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=ʔ
+    pyu: ["bias", "bias"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "bias | 熱" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
   }
 };

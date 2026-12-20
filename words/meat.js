@@ -737,6 +737,13 @@ WORDS.meat = {
     bi: "matiz",
     wls: "plain",
     tvl: "plain",
+    smn: "plain",
+    sms: "plain",
+    cro: "plain",
+    mrq: "kiko",
+    fud: "plain",
+    tsi: "plain",
+    tue: "plain",
   },
   family2: {
     tl: "caro",
@@ -1454,5 +1461,12 @@ WORDS.meat = {
     bi: ["mit", "mit"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "meat mit noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
     wls: ["kano", "kano"],  // POLLEX-Online, East Uvean reflex (Bataillon) "OC.KANO.1A | Kano | Chair, viande, matière constituante d'un corps | (Btn)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Row orthography, letters read as written
     tvl: ["kkano", "kːano"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.KA-KANO.1 | Kkano | Meat, flesh | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography; doubled letter = geminate, length ː as row laakau /laːkau/
+    smn: ["piärgu", "ˈpiærɡu"],  // Giellatekno dict-smn-fin, N_smnfin.xml "piärgu — liha (ruokana) [meat as food]; uážži — liha (elollinen)" https://github.com/giellalt/dict-smn-fin; IPA: Row orthography: iä→iæ as tiättur ˈtiætːur, g→ɡ
+    sms: ["vuäʹǯǯ", "ˈvuaddʒʲɘ"],  // Giellatekno dict-fin-sms N_finsms.xml; NorthEuraLex Skolt Sami 'meat' "liha → vueʹǯǯ ; vuäʹǯǯ; NEL vuä´ǯ'ǯ [v ua d dʒʲ ɘ]" https://github.com/giellalt/dict-fin-sms; IPA: NorthEuraLex segments; ´ written ʹ as in the row
+    cro: ["ilúke", "ilúke"],  // Crow Dictionary (dictionary.crowlanguage.org) "meat: ilúke, aluulé; ilúke — meat" https://dictionary.crowlanguage.org/; IPA: Phonemic orthography, accent kept
+    mrq: ["kiko", "kiko"],  // POLLEX-Online Marquesas (Dordillon); IDS Marquesan 'meat' and 'flesh' kiko "Kiko | Flesh. Chair, viande, muscle; contenu (Lch). | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Polynesian orthography read letter by letter, as the row
+    fud: ["kanofi", "kanofi"],  // POLLEX-Online East Futuna (Biggs; Moyse-Faurie) "Kanofi | Flesh (not vegetable, except coconut). Chair (Mfr). | (Bgs)" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
+    tsi: ["sami", "sami"],  // IDS (Key) Tsimshian, 5-610 meat and 4-130 flesh "meat | sami ; flesh | sami" https://ids.clld.org/; IPA: IDS phonemic form
+    tue: ["diiro", "diːˈɾo"],  // IDS (Barnes) Tuyuca, 5-610 meat and 4-130 flesh "meat | dii-'ro" https://ids.clld.org/; IPA: IDS stress mark; row writes r as ɾ and ii as iː (dii diː)
   }
 };

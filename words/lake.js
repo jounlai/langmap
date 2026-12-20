@@ -626,6 +626,9 @@ WORDS.lake = {
     oj: "plain",
     ch: "plain",
     srm: "plain",
+    mnc: "plain",
+    ckv: "plain",
+    cro: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1218,5 +1221,8 @@ WORDS.lake = {
     oj: ["zaagaʼigan", "zaːɡaʔiɡan"],  // Ojibwe People's Dictionary; en.wiktionary zaagaʼigan "lake n — zaaga'igan ni a lake" https://ojibwe.lib.umn.edu/search?q=lake&type=english; IPA: row orthography: doubled vowel → ː, ʼ→ʔ, g→ɡ (row mazinaʼigan /mazinaʔiɡan)
     ch: ["hagói", "haˈɡoi"],  // Sandra Chung, English-Chamorro Finder List for the Revised Chamorro-English Dictionary (Dec 2024, eScholarship) 'lake  hagói' "lake — hagói; sådduk; såtduk" https://escholarship.org/uc/item/0098k2nh; IPA: orthography; g→ɡ; final-stress accent of the finder list (hagói) dropped from the surface like the row's other cells [verifier: Finder List: 'lake  hagói' — the acute marks irregular final stress and is part of the spelling; the row keeps such accents in surface (kafé, dánkolo, pápet, má]
     srm: ["zé", "zé"],  // WOLD, Saramaccan vocabulary (Smith), meaning 1.33 the lake "the lake: zé (z é), clearly borrowed" https://wold.clld.org/vocabulary/36; IPA: WOLD segments; row writes tone accents in IPA (wáta/wáta). Same word as row 'sea' zé, given by WOLD for lake too
+    mnc: ["ᡨᡝᠩᡤᡳᠨ", "təŋɡin"],  // en.wiktionary ᡨᡝᠩᡤᡳᠨ (Manchu tenggin); NorthEuraLex Manchu 'lake' tenggin (with omo) "ᡨᡝᠩᡤᡳᠨ Noun: # lake" https://en.wiktionary.org/wiki/ᡨᡝᠩᡤᡳᠨ; IPA: Row transliteration style (e→ə, ng→ŋ, g→ɡ); NEL tʰ ɤ ŋ k i n
+    ckv: ["bettuq", "bəttuq"],  // en.wiktionary bettuq (Kavalan) "bettuq Noun: # lake" https://en.wiktionary.org/wiki/bettuq; IPA: Row orthography e→ə (tengen təŋən), q→q
+    cro: ["bilichké", "bilitʃké"],  // Crow Dictionary (dictionary.crowlanguage.org) "bilichké — lake, pond, reservoir; Bilichké Lake DeSmet, Yellowstone Lake" https://dictionary.crowlanguage.org/; IPA: Row orthography ch→tʃ, accent kept
   }
 };

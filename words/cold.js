@@ -581,6 +581,10 @@ WORDS.cold = {
     esu: "plain",
     trv: "plain",
     bi: "kaldaz",
+    pmt: "plain",
+    fud: "plain",
+    mrq: "plain",
+    ckv: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1122,5 +1126,9 @@ WORDS.cold = {
     esu: ["kumlatuq", "kumlatuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "kumlate- to be cold # applies to liquids and objects; kumlatuq 'it is cold' / una meq kumlatuq 'this water is cold'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography; -tuq form as row assirtuq 'good'
     trv: ["mskuy", "mskuj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "mnskuy = 冷 ; mskuy = 冷 ; skuy = 冷；涼" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y→j; m- form like row hot mcilux
     bi: ["kolkol", "kolkol"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "cold | kolkol | adjective" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
+    pmt: ["makariri", "makariri"],  // POLLEX-Online, Tuamotu reflex of MP *MAKA-LILI (Stimson 1964) "Makariri | Cold, chilly | (Stn) | MAKA-LILI [MP] Cold" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    fud: ["makalili", "makalili"],  // POLLEX-Online, East Futuna reflex (Moyse-Faurie) "Makalili | Cold, chilly | (Mfr) | MAKA-LILI [MP] Cold" https://pollex.org.nz/language/east-futuna/; IPA: regular orthography as row
+    mrq: ["anu", "anu"],  // POLLEX-Online, Marquesas reflex of NP *QANU.1 (Dordillon) "Anu | Froid, coup de sang, avoir froid | (Dln) | QANU.1 [NP] Cold" https://pollex.org.nz/language/marquesas/; IPA: regular orthography as row
+    ckv: ["sessen", "səssən"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "sessen | 冷 (also qenasessenan 冷（形容氣溫）)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə (tengen /təŋən)
   }
 };

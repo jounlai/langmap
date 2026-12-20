@@ -547,6 +547,9 @@ WORDS.full = {
     bi: "plhnos",
     wls: "penuq",
     tvl: "plain",
+    pmt: "plain",
+    niu: "plain",
+    ckv: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1051,5 +1054,8 @@ WORDS.full = {
     bi: ["fulap", "fulap"],  // Bislama Spelling Dictionary EN-BI v1.1 (bislama.org) "full fulap adjective full up" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: Row convention IPA = spelling
     wls: ["fonu", "fonu"],  // POLLEX-Online, East Uvean reflex (Rensch) "AN.FONU.1 | Fonu | Full | (Rch)" https://pollex.eva.mpg.de/language/east-uvea/; IPA: Row orthography, letters read as written
     tvl: ["tumu", "tumu"],  // POLLEX-Online, Tuvaluan reflex (Rby) "PN.TUMU.2 | Tumu | Full | (Rby)" https://pollex.eva.mpg.de/language/tuvalu/; IPA: Row orthography; fonu is marked (NTO) dialect, tumu unrestricted
+    pmt: ["kī", "kiː"],  // POLLEX (Stimson), Tuamotu "Kii — To be full (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: doubled vowel = long, macron per row; separate entry from kī 'say' (homonym)
+    niu: ["puke", "puke"],  // POLLEX (Sperlich 1997 Tohi vagahau Niue), Niue "Puke — Full (to overflowing, to the brim); liquid, juice (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: orthography = phonemic
+    ckv: ["puniR", "puniʁ"],  // 原住民族語言線上詞典 (噶瑪蘭語) "puniR = 滿; puniRan = 滿" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography R→ʁ (Ramaz /ʁaˈmaz)
   }
 };

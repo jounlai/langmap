@@ -704,6 +704,10 @@ WORDS.leaf = {
     esu: "plain",
     trv: "plain",
     bi: "laubaz",
+    cro: "plain",
+    mrq: "dahun",
+    pmt: "plain",
+    fud: "dahun",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1380,5 +1384,9 @@ WORDS.leaf = {
     esu: ["cuya", "tʃuja"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "cuya, cuyaq leaf; tobacco, especially leaf tobacco" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography c→tʃ, y→j (row ciun /tʃiun)
     trv: ["rnabaw", "ɾnabaw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "rnabaw = 葉子" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography r→ɾ
     bi: ["lif", "lif"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "leaf | lif | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography letters read as written
+    cro: ["áape", "áːpe"],  // Crow Dictionary (dictionary.crowlanguage.org) "leaf: áape, baláape, bimmaapée; áape — leaf (homonym áape 'neck')" https://dictionary.crowlanguage.org/; IPA: Row orthography áa→áː
+    mrq: ["ʻau", "ʔau"],  // POLLEX-Online Marquesas reflexes (Dordillon; Le Cléac'h); IDS Marquesan 'leaf' áu; óu "ʔAu, ʔou. ʔAu (Atl). | Leaf. Feuille d'arbre (Lch). | (Dln)" https://pollex.org.nz/language/marquesas/; IPA: Row writes glottal stop ʻ = ʔ (keʻekeʻe keʔekeʔe)
+    pmt: ["fā", "faː"],  // IDS Tuamotuan 8-560 leaf "leaf | fā | Also 'feather'." https://ids.clld.org/; IPA: Macron = long vowel as in the row (hā haː)
+    fud: ["lau", "lau"],  // POLLEX-Online East Futuna (Moyse-Faurie) "Lau | Leaf | (Mfr)" https://pollex.org.nz/language/east-futuna/; IPA: Letter-by-letter
   }
 };

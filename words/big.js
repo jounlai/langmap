@@ -736,6 +736,10 @@ WORDS.big = {
     fit: "plain",
     bi: "big",
     crs: "plain",
+    pmt: "plain",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "plain",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1446,5 +1450,9 @@ WORDS.big = {
     fit: ["iso", "ˈiso"],  // Meänkieli–Swedish dictionary (Wande, Giellatekno Nettidigisanat), swe→fit 'stor' "stor (A) 1. (A) iso Je,Kie,To , (A) isu Je , (A) suuri" https://sanat.gtdict-02.uit.no/detail/swe/fit/stor.html; IPA: regular Meänkieli/Finnish orthography, row style (ˈ initial stress)
     bi: ["bigfala", "biɡfala"],  // Bislama Spelling Dictionary EN-BI v1.1 (Govt of Vanuatu 2007, spellings per Crowley, A New Bislama Dictionary) "large bigfala adjective big, large, huge" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular Bislama orthography, row style (bigfala algita biɡfala)
     crs: ["gro", "ɡro"],  // WOLD vocabulary 7, Seychelles Creole (Michaelis & Rosalie) "big | gro | g ɣ o | < French gros. (also gran)" https://wold.clld.org/vocabulary/7; IPA: WOLD segments; r written r as in row (bwar, fri [fɣi])
+    pmt: ["nui", "nui"],  // POLLEX-Online, Tuamotu reflex of NP *NUI.1 (Stimson 1964) "Nui | Big | (Stn) | NUI.1 [NP] Big" https://pollex.org.nz/language/tuamotu/; IPA: regular orthography as row
+    ckv: ["Raya", "ʁaja"],  // 原住民族語言線上詞典 (ILRDF), 噶瑪蘭語 "Raya | 大" https://e-dictionary.ilrdf.org.tw/; IPA: row rules R=ʁ, y=j
+    szy: ["tabaki", "tabaki"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "tabaki | 大" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    tsu: ["meoisi", "meoisi"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "meoisi | 大" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
   }
 };

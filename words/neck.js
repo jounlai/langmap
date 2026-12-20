@@ -686,6 +686,10 @@ WORDS.neck = {
     fit: "kaklas",
     ch: "plain",
     bi: "hnakko",
+    pmt: "plain",
+    fud: "plain",
+    mrq: "plain",
+    pyu: "plain",
   },
   family2: {
     fax: "collum",
@@ -1351,5 +1355,9 @@ WORDS.neck = {
     fit: ["kaula", "ˈkɑulɑ"],  // Meänkieli–Swedish dictionary (Nettidigisanat), 'hals' "hals (N) 1. (N) kurkku ... 2. (N) kaula Halsduk viras runt halsen. Kaulan ympäri käärithään kaulahuivi." https://sanat.gtdict-02.uit.no/detail/swe/fit/hals.html; IPA: regular orthography, row style a→ɑ
     ch: ["agåʼgaʼ", "aˈɡɑʔɡaʔ"],  // Revised Chamorro-English Dictionary (IKNM/KAM, revision of Topping, Ogo & Dungca 1975), letter A "agå'ga' n. neck, throat" https://natibunmarianas.org/a-2/; IPA: regular Chamorro orthography as in row (å→ɑ, ʼ→ʔ, penultimate stress)
     bi: ["nek", "nek"],  // Bislama Spelling Dictionary EN-BI v1.1 "neck nek noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: regular orthography
+    pmt: ["kākī", "kaːkiː"],  // POLLEX-Online, Tuamotu reflex of NP *KAKII (Stimson 1964) "Kaakii | Neck, neck of phallus | (Stn) | KAKII.* [NP] Throat, neck" https://pollex.org.nz/language/tuamotu/; IPA: Stimson's doubled vowels = long vowels; row writes length with macrons (hānere /haːnere)
+    fud: ["ʻua", "ʔua"],  // POLLEX-Online, East Futuna reflex (Biggs; Moyse-Faurie) "ʔUa | Neck. Cou (Mfr). | (Bgs) | UQA.1A [OC] Neck, nape of neck" https://pollex.org.nz/language/east-futuna/; IPA: glottal stop written ʻ = /ʔ/ as in row (ʻuli /ʔuli)
+    mrq: ["kaki", "kaki"],  // POLLEX-Online, Marquesas reflex of NP *KAKII (Charpentier & François) "Kaki (MQN), (tumu) kaki (MQS) | Cou, gorge, neck, throat | (Chf) | KAKII.* [NP] Throat, neck" https://pollex.org.nz/language/marquesas/; IPA: regular orthography as row
+    pyu: ["nien", "niən"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 "nien | 脖子" https://e-dictionary.ilrdf.org.tw/; IPA: e=ə as in row (enay /ənaj)
   }
 };

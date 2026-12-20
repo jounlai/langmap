@@ -683,6 +683,10 @@ WORDS.grass = {
     bi: "grasaz",
     crs: "herba",
     vro: "plain",
+    tsu: "plain",
+    pyu: "plain",
+    pmt: "plain",
+    niu: "plain",
   },
   family2: {
     pt: "plain",
@@ -1336,5 +1340,9 @@ WORDS.grass = {
     bi: ["gras", "ɡras"],  // Bislama Spelling Dictionary BI-EN v1.1 (bislama.org) "gras / noun / grass" https://bislama.org/images/dictionary/BislamaSpellingDictionary-BI-EN-v1.1.pdf; IPA: regular orthography, g→ɡ as in row (ɡraon)
     crs: ["lerb", "lɛːb"],  // WOLD, Seychelles Creole vocabulary "the grass | lerb | l ɛː b" https://wold.clld.org/; IPA: WOLD segments l ɛː b (same r-vocalisation style as row flɛː, lekɔːs)
     vro: ["hain", "hɑin"],  // Võro–Estonian–Võro dictionary, synaq.org (comp. Jüvä Sullõv et al.) "rohi → hain haina .haina ... 'soe vihm paneb rohu haljendama' = lämmi vihm pand haina haľõtama" https://synaq.org/index.php?vaade=raamat&syna=rohi&suund=ev; IPA: regular Võro orthography as in row (a→ɑ, e.g. sau /sɑu, päiv /pæiv)
+    tsu: ["sʼosʼo", "sʔosʔo"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "sʼosʼo = 草" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ʼ=ʔ)
+    pyu: ["tralun", "ʈaɭun"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "tralun [南王卑南語] = 草" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (tr=ʈ, l=ɭ)
+    pmt: ["taru", "taru"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "MP.TALU.1 | Taru | Weeds, herbage, grass | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography
+    niu: ["mōtie", "moːtie"],  // POLLEX, Niue, Sperlich (Sph) "PN.MUTIE | Mootie | Grass (generic term) | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: doubled vowel = long vowel, macron as in the row
   }
 };

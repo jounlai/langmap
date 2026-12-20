@@ -705,6 +705,13 @@ WORDS.sky = {
     esu: "plain",
     trv: "plain",
     bi: "sky",
+    ckv: "plain",
+    szy: "plain",
+    tsu: "plain",
+    pyu: "langic",
+    pmt: "langic",
+    mrq: "langic",
+    tkl: "langic",
   },
   family2: {
     hi: "akasa",
@@ -1383,5 +1390,12 @@ WORDS.sky = {
     esu: ["qilak", "qilak"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "qilak sky; heaven; ceiling" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography letters read as written
     trv: ["karat", "kaɾat"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "Karat = 天空" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography r→ɾ
     bi: ["skae", "skae"],  // Bislama Spelling Dictionary v1.1, English–Bislama (bislama.org) "sky | skae | noun" https://bislama.org/images/dictionary/BislamaSpellingDictionary-EN-BI-v1.1.pdf; IPA: row orthography, ae as in row aelan /aelan
+    ckv: ["deddan", "dəddan"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 噶瑪蘭語 "deddan = 天、天空、日; deddan = 天空" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography read by the row's rules (e=ə, geminate kept double)
+    szy: ["tapuku", "tapuku"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "tapuku = 天空" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules
+    tsu: ["engʉca", "eŋɨtsa"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 鄒語 "engʉca = 天空" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's rules (ng=ŋ, ʉ=ɨ, c=ts; cf. row akʼengʉca /akʔeŋɨtsa)
+    pyu: ["langitr", "ɭaŋiʈ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "langitr [南王卑南語] = 天空" https://e-dictionary.ilrdf.org.tw/; IPA: CIP orthography by the row's mapping (l=ɭ as in lutung /ɭutuŋ, ng=ŋ, tr=ʈ)
+    pmt: ["rangi", "raŋi"],  // POLLEX, Tuamotu, Stimson & Marshall 1964 (Stn) "AN.LAGI.2 | Raŋi | Sky, heavens, abode of the gods; the head | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: ŋ written ng as in the row (matangi /mataŋi)
+    mrq: ["ʻaki", "ʔaki"],  // POLLEX, Marquesas, Lynch (Lch) "AN.LAGI.2 | ʔAki (MQN), ʔani (MQS) | Ciel, firmament, paradis; temps, température, climat | (Lch)" https://pollex.eva.mpg.de/language/marquesas/; IPA: Northern (Nukuhiva) form, matching the row's MQN basis; ʻ = ʔ as in the row
+    tkl: ["lagi", "laŋi"],  // POLLEX, Tokelau, Simona 1986 (Sma) "AN.LAGI.2 | Lagi | Sky; heaven | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: g = ŋ as in the row (matagi /mataŋi)
   }
 };

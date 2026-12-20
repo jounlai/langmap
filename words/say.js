@@ -625,6 +625,10 @@ WORDS.say = {
     kha: "plain",
     urh: "plain",
     tzo: "plain",
+    ami: "plain",
+    ty: "plain",
+    tyv: "plain",
+    csb: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1228,5 +1232,9 @@ WORDS.say = {
     kha: ["ong", "oŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Ong, v. to say, to tell" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule (ong as jrong /dʒroŋ, ïong /joŋ)
     urh: ["ta", "ta"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "ta1 v.t talk/say" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography
     tzo: ["al", "ʔal"],  // Laughlin, The Great Tzotzil Dictionary (1975) "ʔal, tv. say, mean, request, tell, announce, notify, declare ..." https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin writes the initial glottal stop; the row writes it in IPA (ʔokol, ʔutʃʼ)
+    ami: ["somowal", "somowal"],  // Amis Moedict: 蔡中涵大辭典; 吳明義阿美族語辭典; 原住民族語言線上辭典 "somowal (stem sowal) — 說話、講話 (Tsai); 說出來，陳述，講論 (Wu): Somowal ko singsi i nacila 'the teacher said yesterday'; ILRDF: 說話" https://new-amis.moedict.tw/terms/somowal; IPA: Regular Amis orthography
+    ty: ["parau", "paɾau"],  // POLLEX-Online, PN *palau (Lemaître, Lmt) "Tahitian Parau — Parole, mot, le parler, langue (langage); parler, dire (Lmt)" https://pollex.org.nz/entry/palau/; IPA: Regular Tahitian orthography (r→ɾ)
+    tyv: ["сөглээр", "søɡˈleːr"],  // en.wiktionary сөглээр (Tuvan), via kaikki.org "сөглээр /søɡ.leːr/ [sø̞ɣ̟.le̞ːɾ̥] — to say, speak (transitive); from сөс 'word' + -ле + -эр"; IPA: Wiktionary IPA /søɡ.leːr/, stress mark placed as in row ырлаар ɯrˈlaːr
+    csb: ["pòwiedzec", "pwɛˈvjɛdzɛts"],  // en.wiktionary pòwiedzec (Kashubian), via kaikki.org "pòwiedzec /pwɛˈvjɛ.d͡zɛt͡s/ verb (perfective) — to speak, to talk, to tell"; IPA: Wiktionary IPA, tie bars dropped as in row wiedzec ˈvjɛdzɛts
   }
 };

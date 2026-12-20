@@ -650,6 +650,9 @@ WORDS.laugh = {
     szl: "smey",
     tzo: "plain",
     krc: "kul",
+    enq: "plain",
+    her: "plain",
+    mdf: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1263,5 +1266,8 @@ WORDS.laugh = {
     szl: ["śmiŏć", "ɕmjɔtɕ"],  // English Wiktionary (kaikki dump), Silesian entry 'śmiŏć' "śmiŏć /ɕmjɔt͡ɕ/ — to laugh (to show mirth, satisfaction, or derision...)" https://en.wiktionary.org/wiki/śmiŏć; IPA: Wiktionary pronunciation; tie bar dropped as in row (pić /pitɕ)
     tzo: ["tzeʼin", "tseʔin"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'to laugh' "ZinacantanTzotzil | to laugh | tze7in | tsʰ e ʔ i n" https://wold.clld.org/vocabulary/33; IPA: WOLD segments; row writes tz = /ts/ (sotzʼ /sotsʼ/), aspiration not marked in row
     krc: ["кюлюрге", "kylyrˈɡe"],  // ru.wiktionary (Карачаево-балкарский) via kaikki.org ruwiktionary dump, entry 'кюлюрге' "кюлюрге — глагол: смеяться" IPA: Row orthography rule: кю = /ky/, ю = /y/ after consonant, final-syllable stress on -рге as in row ёлюрге /ølyrˈɡe/, келирге /kelirˈɡe/
+    enq: ["gii kaenge", "ɡiː kaeŋɡe"],  // Enga dictionary (SIL Webonary 'enga') "gii kaenge v 1 laugh 2 smile 3 feel amusement" https://www.webonary.org/enga/; IPA: row convention ii=iː, ng=ŋɡ (auu kaenge auː kaeŋɡe)
+    her: ["okuyora", "okujora"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "jora (orä), o, ere, V. intr., lachen; ondjorora Gelächter" https://archive.org/details/grammatikdesotji00viehuoft; IPA: Viehe j = modern y = /j/ (row eyuva ejuva); infinitive oku-
+    mdf: ["рахамс", "ˈraxams"],  // Russian Wiktionary + English Wiktionary, Moksha рахамс "ru: рахамс verb смеяться, хохотать; en: to laugh /ˈra.xams/" IPA: English Wiktionary pronunciation
   }
 };

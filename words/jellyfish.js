@@ -345,6 +345,7 @@ WORDS.jellyfish = {
     ko_em: "unknown",
     ar_tn: "other",
     pt_cv: "other",
+    co: "plain",
   },
   family2: {
     pt: "medusa",
@@ -646,5 +647,6 @@ WORDS.jellyfish = {
     ko_em: ["ᄒᆡ파리", "hɛpʰaɾi"],  // 우리말어휘역사사전, entry 해파리 "해파리는 19세기부터 ᄒᆡ파리로 나타난다 … ᄒᆡ파리 [海蠅]. ≪1880 한불자전 85≫; ≪1897 한영자전 PART1: 129≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=16856&searchWord=%ed%95%b4%ed%8c%8c%eb%a6%ac; IPA: Row style: ㆎ = ɛ (ᄇᆡ암 pɛam), ㅍ = pʰ; flap ɾ as in the Korean rows. Attested only from 1880, at the end of the Early Modern period
     ar_tn: ["حريقة", "ħʊrˈriːqa"],  // en.wiktionary حريقة (Tunisian Arabic, via kaikki.org Tunisian Arabic dump) "حُرِّيقَة (ḥorrīqa) f, [ħʊr.ˈriː.qɐ], pl. حُرِّيقَات — nettle (Urtica dioica) | any stinger jellyfish" https://en.wiktionary.org/wiki/حريقة; IPA: Wiktionary phonetic IPA [ħʊr.ˈriː.qɐ], syllable dot removed, final ɐ written a as in the row's حوتة ˈħuːta; row marks stress
     pt_cv: ["alforreca / medusa", "alfuˈʁɛkɐ / mɨˈduzɐ"],  // Priberam alforreca + en.Wiktionary medusa "Priberam: "alforreca … Zoologia Designação comum a várias espécies de cnidários marinhos de corpo mole e transparente, providos de tentáculos"; Wiktionary medusa: "(Portugal) IPA: /mɨˈdu.zɐ/ … Synonyms: (Portugal) alforr" https://dicionario.priberam.org/alforreca; IPA: Wiktionary Portugal IPA; same pair and IPA as the pt row
+    co: ["potta marina", "ˈpɔtta maˈrina"],  // INFCOR (ADECEC), entry potta marina "potta marina — méduse; ZOOLUGIA: Animale marinu di forma massiccia, gelatinosa, emisferica, orlatu di filamenti" https://adecec.net/infcor/; IPA: INFCOR pronunciation pò.tta mari.na (grave = open ɔ)
   },
 };

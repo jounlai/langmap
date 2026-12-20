@@ -561,6 +561,11 @@ WORDS.seed = {
     sm: "plain",
     dzg: "plain",
     maw: "plain",
+    co: "plain",
+    ami: "plain",
+    ja_oki: "plain",
+    ty: "plain",
+    csb: "sehmn",
   },
   family2: {
     fr_class: "sehmn",
@@ -1089,5 +1094,10 @@ WORDS.seed = {
     sm: ["fatu", "fatu"],  // English Wiktionary (kaikki dump), Samoan entry 'fatu' "fatu (noun) — heart (organ); seed, grain; core, essence" https://en.wiktionary.org/wiki/fatu; IPA: Regular Samoan orthography; same form as row heart=fatu /fatu — source gives both senses (allow-list homograph)
     dzg: ["mîšin", "mìʃǐn"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "mîšin 2 mìʃǐn n. 1 graine seed 2 descendant descendant" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     maw: ["burli", "burli"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "burli 2 n a seed (usu. pl.'seeds') Tunsuŋŋu nin zaali bura." https://www.webonary.org/mampruli/; IPA: row orthography
+    co: ["grana", "ˈɡrana"],  // INFCOR (ADECEC) s.v. grana "grana | graine, grain | seed | n.f. | gra.na" https://infcor.adecec.net/; IPA: INFCOR pronunciation gra.na
+    ami: ["sapaloma", "sapaloma"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "sapaloma | 詞根 loma | 秀姑巒阿美語 | 種子" https://e-dictionary.ilrdf.org.tw/; IPA: plain Amis orthography, all letters map one-to-one
+    ja_oki: ["さに", "sani"],  // 国立国語研究所『沖縄語辞典』データ集, p.457 sani; 索引 p.725 たね〔種〕 "sani ① 名 種。果実などの種子。核。さね。～?urusjuN.種をまく。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary phonemic notation sani, one-to-one
+    ty: ["huero", "hueɾo"],  // Lemaître via POLLEX-Online (CE.HUERO) "CE.HUERO | Huero | Graine, oeuf, comprimé, pastille, cachet, noyau, pépin | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: row rule r → ɾ; same word as row egg huero /hueɾo/ (source lists graine first, then oeuf)
+    csb: ["semiã", "ˈsɛmjã"],  // en.wiktionary semiã (Kashubian) via kaikki "semiã noun /ˈsɛ.mjã/: seed" https://kaikki.org/dictionary/Kashubian/; IPA: Wiktionary pronunciation
   }
 };

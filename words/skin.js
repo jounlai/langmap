@@ -633,6 +633,8 @@ WORDS.skin = {
     zdj: "plain",
     arn: "plain",
     tzo: "plain",
+    ami: "plain",
+    ja_oki: "plain",
   },
   family2: {
     tr: "teri",
@@ -1234,5 +1236,7 @@ WORDS.skin = {
     zdj: ["ngozi", "ŋɡozi"],  // fr.wiktionary (Shingazidja section) via kaikki.org frwiktionary Shingazidja dump, entry 'ngozi' "ngozi — Nom commun (shingazidja): « Peau. »" https://fr.wiktionary.org/wiki/ngozi; IPA: Row orthography rule: ng = /ŋɡ/ (ngamia /ŋɡamia/, ntsingo /ⁿtsiŋɡo/), other letters phonemic
     arn: ["trawa", "ʈʂawa"],  // WOLD Mapudungun vocabulary, meaning 'the skin or hide'; Mapudungun Talking Dictionary (Swarthmore, 2013) "WOLD: 'the skin or hide | trawa | ʈʂ a w a | 5. no evidence for borrowing'; Talking Dictionary: 'trawa — skin (Spanish) piel'" https://wold.clld.org/vocabulary/41; IPA: WOLD segments ʈʂ a w a; matches row tr = /ʈʂ/ (kütral /kɨʈʂal/)
     tzo: ["nukul", "nukul"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'the skin or hide' "ZinacantanTzotzil | the skin or hide | nukul | n u k u l (possessed nukulal)" https://wold.clld.org/vocabulary/33; IPA: WOLD segments n u k u l
+    ami: ["fanges", "faŋəs"],  // Amis Moedict: 蔡中涵大辭典; 吳明義阿美族語辭典 "fanges — 皮膚，肉皮 (Tsai); 皮膚；皮的 (Wu). Kohecalay ko fanges nona kaying 'this girl's skin is fair'" https://new-amis.moedict.tw/terms/fanges; IPA: Regular Amis orthography (ng→ŋ, e→ə)
+    ja_oki: ["かー", "kaː"],  // 国立国語研究所『沖縄語辞典』 p.297 and Japanese index ひふ〔皮膚〕 "kaa ⓪ 名 — 皮。皮膚･皮革･樹皮など,ものの表面に張ったもの。 / ひふ〔皮膚〕 kaa" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization kaa
   }
 };

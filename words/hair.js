@@ -685,6 +685,11 @@ WORDS.hair = {
     pdt: "hera",
     dzg: "plain",
     maw: "plain",
+    gil: "plain",
+    ho: "plain",
+    ctu: "plain",
+    tsz: "plain",
+    cab: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1354,5 +1359,10 @@ WORDS.hair = {
     pdt: ["Hoa", "hoa"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Hoa' "Hoa (noun) — hair" https://en.wiktionary.org/wiki/Hoa; IPA: Orthography rule from row: oa=/oa/ (Hoat /hoat, Ua /ua)
     dzg: ["dîfini", "dìfìní"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "dîfini dìfìní dîhini dîšini n. cheveux, poil, duvet hair, fur down (of a bird) Dahu daa dîfini danni." https://www.webonary.org/dazaga/; IPA: dictionary transcription
     maw: ["zɔbgu", "zɔbɡu"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "zɔbgu ... n hair (of the head) i ku toaai n-kyɛ ka ka zɔbgu yinni ti pɛligi" https://www.webonary.org/mampruli/; IPA: row orthography (cf. wɔbgu /wɔbɡu)
+    gil: ["iranatu", "iɾanatu"],  // Bingham 1908, A Gilbertese-English Dictionary "I'rana'tu, n. the hair of the head." https://archive.org/details/gilberteseenglis0000bing; IPA: r=ɾ as in the row (karau kaˈɾau); atu 'head' as in the row
+    ho: ["huina", "huina"],  // A Dictionary of Police Motu (1961) "hair: hui (na)" https://archive.org/details/police-motu; IPA: row cites body parts in the -na form (matana, uduna, isena; feather manu huina)
+    ctu: ["tsutsel", "tsutsel"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "*tsutsel s 1. pluma de pajaro 2. pelo 3. vello de hombre • *tsutsel la col cabellos" https://archive.org/details/choldiccionarioed3; IPA: phonemic orthography. HOMONYM LOCK with feather: the source gives both senses
+    tsz: ["jauiri", "xawiɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007 e-ed.), archive.org purepechadiccionario "jauiri pelo, cabello" https://archive.org/details/purepechadiccionario; IPA: j=x, u before vowel=w, r=ɾ as in the row (uata wata)
+    cab: ["idiburi", "idibuɾi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "hair, n. idiburi (i-di-bu-ri), n. cabello, n. / hair, n. iyu (i-yu), n. pelo, n." https://archive.org/details/garudia; IPA: r=ɾ; no written accent, so no stress mark, as in the row's igiri iɡiɾi
   }
 };

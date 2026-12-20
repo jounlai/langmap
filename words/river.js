@@ -602,6 +602,10 @@ WORDS.river = {
     tzo: "plain",
     tzh: "plain",
     arn: "plain",
+    to: "plain",
+    her: "plain",
+    ctu: "plain",
+    tsz: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1173,5 +1177,9 @@ WORDS.river = {
     tzo: ["ukʼum", "ʔukʼum"],  // Laughlin, The Great Tzotzil Dictionary (1975) "ʔuk’um, n1e. small river, stream. ʔuk’umaltik, n5. stretch of river." https://archive.org/details/micro_IA41153030_0583; IPA: phonemic transcription with the initial glottal stop. Laughlin's gloss says 'small river'; there is no other river word in the dictionary (big rivers are muk'ta uk'um), so the cell is kept, but the verifier should weigh this
     tzh: ["mukʼul jaʼ", "mukʼul haʔ"],  // Diccionario tzeltal de Bachajón (SIL) "río m muc'ul ha'" https://archive.org/details/tzeltaldiccionario; IPA: old SIL c = k, h = j /h/; matches the row's water jaʼ /haʔ/
     arn: ["lewfü", "lewfɨ"],  // Augusta, Diccionario araucano-español y español-araucano (1916), both volumes, archive.org diccionarioarauc01fluoft / 02fluoft "leufü, s., el río; ... (vol. 2) río, m., leufü. Confluir dos —s trafn epu leufü." https://archive.org/details/diccionarioarauc01fluoft; IPA: Augusta's leufü respelled with the row's w (kawellu); ü = ɨ
+    to: ["vaitafe", "vaitafe"],  // Churchward 1959 and Mariner, via POLLEX (PN *WAI-TAFE) "PN.WAI-TAFE | Vaitafe | River, stream | (Cwd); Vy tafe | A river, a brook | (Mar)" https://pollex.eva.mpg.de/language/tongan/; IPA: phonemic Tongan orthography, as in the row (vai vai)
+    her: ["ondondu", "ondondu"],  // Kolbe 1883, An English-Herero Dictionary "River, n. O-ndondu: the river runs towards the sea, ondondu mai ende kuta k'omeva kokuvare; —, torrent, omu-ramba." https://archive.org/details/11646920bsb; IPA: orthography as in the row
+    ctu: ["nojaʼ", "nohaʔ"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "(index) rio m 1. ja', noja'; sap'al adj bajo (agua) Sap'al jini noja'. El rio ya esta bajo." https://archive.org/details/choldiccionarioed3; IPA: j=h, '=ʔ as in the row (jaʼ haʔ); noja' chosen over ja' which is the row's water
+    tsz: ["iorhekua", "joɽekʷa"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "iorhekua [iolekua] rio, creciente; iorhekua sapichu arroyo" https://archive.org/details/purepechadiccionario; IPA: i before vowel = j, rh=ɽ, kua=kʷa as in the row (iurhiri juɽiɽi, janikua xanikʷa)
   }
 };

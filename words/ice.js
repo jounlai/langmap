@@ -546,6 +546,11 @@ WORDS.ice = {
     tly: "plain",
     lus: "plain",
     nxq: "plain",
+    ja_oki: "plain",
+    lzz: "bur",
+    tab: "plain",
+    co: "glacies",
+    rup: "glacies",
   },
   family2: {
     vi_s: "bing",
@@ -1060,5 +1065,10 @@ WORDS.ice = {
     tly: ["biyə", "bijə"],  // en.Wiktionary biyə (Talysh) + ru.Wiktionary бијә (Талышский, kaikki ru extract) "en: "biyə — ice; frost, rime"; ru: "бијә — лёд"" https://en.wiktionary.org/wiki/biyə; IPA: Row's Latin-script reading (y=/j/, ə=/ə/), as in dıyo /dɨjo/
     lus: ["tui khal", "tui kʰal"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 524 (DSAL) ""tui khal, v. to freeze or be frozen (as water). n. ice, frozen water"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; kh = /kʰ/ as row th = /tʰ/ (thi /tʰi/)
     nxq: ["zzeeq", "dzɿ˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "zzeeq 5 dzɿ²¹ COM 名 n 冰 ice"; IPA: Dictionary IPA, tones converted
+    ja_oki: ["くーり", "kuːɾi"],  // 国立国語研究所『沖縄語辞典』(1963, 2001 9th printing) data release, p.345 "kuuri ① 名 — 1.氷砂糖。 2.〔新〕氷。 (Japanese index: こおり〔氷〕 kuuri)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary phonemic romanization kuuri; row's ɾ and long-vowel style
+    lzz: ["ბუზი", "buzi"],  // en.wiktionary ბუზი (Laz), via kaikki.org Laz dump "ბუზი noun — ice. Borrowed from Ottoman Turkish بوز (buz)."; IPA: Regular Georgian-script Laz orthography (ბ b, უ u, ზ z, ი i)
+    tab: ["миркк", "mirkː"],  // en.wiktionary миркк (Tabasaran); en.wiktionary 'ice' translation table "миркк — Noun: ice. Akin to Budukh мук and Lezgi мурк."; IPA: Regular Tabasaran orthography; doubled consonant = long, as in the row's ппазипенди pːazipendi
+    co: ["ghjacciu", "ˈɟattʃu"],  // en.wiktionary ghjacciu (Corsican), citing INFCOR "ghjacciu /ˈɟat.t͡ʃu/ — # ice # ice cream. From Latin glacies, *glacium. Ref: R:co:INFCOR 'ghjacciu ghiacciu'"; IPA: Wiktionary IPA, tie bar and syllable dot dropped as in row manghjà manˈɟa
+    rup: ["gljets", "ɡʎets"],  // en.wiktionary gljets (Aromanian), via kaikki.org; en.wiktionary 'ice' translation table "gljets noun (neuter) — ice; frost. From Vulgar Latin *glacium; compare Romanian gheață"; IPA: Regular Aromanian orthography (lj = ʎ, ts = ts); monosyllable without stress mark like row vin
   }
 };

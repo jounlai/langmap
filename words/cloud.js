@@ -708,6 +708,7 @@ WORDS.cloud = {
     gor: "plain",
     szl: "xmara",
     fj: "plain",
+    her: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1398,5 +1399,6 @@ WORDS.cloud = {
     gor: ["heengo", "heːŋo"],  // Indonesian Wiktionary (id.wiktionary), heengo (bahasa Gorontalo) "=={{bahasa|gor}}== {{-n-|gor}} # awan {{-ejaan-|gor}} * hee.ngo" https://id.wiktionary.org/wiki/heengo; IPA: Syllabified spelling hee.ngo: doubled vowel = long (as the row writes taa /taː), ng = ŋ
     szl: ["chmōra", "ˈxmora"],  // English Wiktionary, Silesian entry chmōra (kaikki.org Silesian dump) "chmōra (noun): cloud; /ˈxmo.ra/" https://en.wiktionary.org/wiki/chmōra; IPA: Wiktionary IPA
     fj: ["o", "oː"],  // English Wiktionary, Fijian entry o (headword ō), citing Gatty 2009 p.185 "o (noun): cloud" https://en.wiktionary.org/wiki/o; IPA: regular Fijian orthography [verifier: Cloud is confirmed, but the headword is ō, a long vowel (from PCP *qao). Standard spelling writes o, so the IPA should be oː.]
+    her: ["otjikamba", "otʃikamba"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Cloud, n. Otyi-kamba; cluster of light clouds, oru-suzu" https://archive.org/details/11646920bsb; IPA: Kolbe's otyi- is modern otji- (row: otjiuru otʃiuru)
   }
 };

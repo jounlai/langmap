@@ -494,6 +494,10 @@ WORDS.hot = {
     tzh: "plain",
     guc: "plain",
     zap: "plain",
+    ty: "plain",
+    her: "plain",
+    ho: "plain",
+    tsz: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -955,5 +959,9 @@ WORDS.hot = {
     tzh: ["kʼixin", "kʼiʃin"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "caliente adj q'uixin; q'uixin q'uinal tierra caliente" https://archive.org/details/tzeltaldiccionario; IPA: ILV q'u→kʼ, x→ʃ, as in the row's kʼajkʼ and yax /jaʃ
     guc: ["jaʼiwaa", "haʔiwaː"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki–Español / Español–Wayuunaiki (2005), p. 62 "caliente adj. ja'iwaa." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Row orthography: j→h, ʼ→ʔ, double vowel long (row jeesü /heːsɨ, acheʼe /atʃeʔe)
     zap: ["nandáʼ", "nandaʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo, 5th electronic ed. (ILV 2007) "caliente nandá' [b.al]" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Row conventions: ʼ→ʔ, accent kept in the surface as Pickett spells it (row guielú /ɡielu)
+    ty: ["veʻaveʻa", "veʔaveʔa"],  // Académie tahitienne 1999 dictionary, via POLLEX (CE *WEKA.4) "CE.WEKA.4 | Veʔa/veʔa | Chaud. Heat, as the sun, or from a fire (Dvs). | (Aca)" https://pollex.eva.mpg.de/language/tahitian/; IPA: phonemic Tahitian orthography
+    her: ["pyu", "pju"],  // Kolbe 1883, An English-Herero Dictionary "Hot, a. -Pyu (remnant of an original piwra = to burn continually): hot water, omapyu" https://archive.org/details/11646920bsb; IPA: adjective stem cited bare as in the row; y=j (row burn okupya okupja)
+    ho: ["siahu", "siahu"],  // A Dictionary of Police Motu (1961) "hot: siahu" https://archive.org/details/police-motu; IPA: phonemic orthography
+    tsz: ["jorhepiti", "xoɽepiti"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "jorhepiti [jolepiti] caliente" https://archive.org/details/purepechadiccionario; IPA: rh=ɽ as in the row (jurhiata xuɽˈjata)
   }
 };

@@ -948,6 +948,7 @@ WORDS.king = {
     ar_ma: "malik",
     ar_gulf: "malik",
     tly: "shah",
+    dtp_kzj: "reg",
   },
   routes: {
     reg: {"color":"#7c3aed","emoji":"🏛️","en":"the old root of rēx and rājā (roi, rey, राजा, raja)","ja":"rēx・rājā の古い語根（roi, rey, राजा, raja）","ko":"rēx·rājā의 옛 어근 (roi, rey, राजा, raja)","zh":"rēx 与 rājā 的古老词根（roi、rey、राजा、raja）","yue":"rēx 同 rājā 嘅古老詞根（roi、rey、राजा、raja）","vi":"gốc cổ của rēx và rājā (roi, rey, राजा, raja)","th":"รากเก่าของ rēx และ rājā (roi, rey, राजा, raja)","id":"akar kuno rēx dan rājā (roi, rey, राजा, raja)","hi":"rēx और राजा का पुराना मूल (roi, rey, राजा, raja)","de":"die alte Wurzel von rēx und rājā (roi, rey, राजा, raja)","fr":"la vieille racine de rēx et rājā (roi, rey, राजा, raja)","it":"l’antica radice di rēx e rājā (roi, rey, राजा, raja)","es":"la vieja raíz de rēx y rājā (roi, rey, राजा, raja)","pt":"a velha raiz de rēx e rājā (roi, rey, राजा, raja)","ru":"древний корень rēx и rājā (roi, rey, राजा, raja)","uk":"давній корінь rēx і rājā (roi, rey, राजा, raja)","ar":"الجذر القديم لـ rēx وrājā (roi, rey, राजा, raja)","he":"השורש העתיק של rēx ו־rājā (roi, rey, राजा, raja)","sw":"mzizi wa kale wa rēx na rājā (roi, rey, राजा, raja)"},
@@ -1848,5 +1849,6 @@ WORDS.king = {
     ar_ma: ["ملك", "malik"],  // Harrell, A Dictionary of Moroccan Arabic (both parts) "king - malik pl. muluk. / malik pl. muluk king, monarch" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription malik
     ar_gulf: ["ملك", "malik"],  // Feghali, Gulf Arabic (2008), vocabulary list "malik king" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription malik
     tly: ["podşo", "podʃo"],  // ru.wiktionary (Талышский) via kaikki.org ruwiktionary dump, entry 'podşo' "podşo — существительное: царь" https://ru.wiktionary.org/wiki/podşo; IPA: Row Latin orthography rule: ş = /ʃ/ (peşt /peʃt/), other letters phonemic; row IPA has no stress marks
+    dtp_kzj: ["lajaʼ", "ladʒaʔ"],  // Kadazan dictionary (SIL Webonary 'kadazan') "laja' Malay king raja ... He is still the king in that country." https://www.webonary.org/kadazan/; IPA: orthography j=dʒ, ʼ=ʔ
   },
 };

@@ -656,6 +656,8 @@ WORDS.kiss = {
     pcd: "plain",
     lez: "plain",
     krc: "plain",
+    ty: "plain",
+    cab: "plain",
   },
 
   routes: {
@@ -1244,6 +1246,8 @@ WORDS.kiss = {
         pcd: "plain",
         lez: "plain",
         krc: "plain",
+        ty: "plain",
+        cab: "plain",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1839,5 +1843,7 @@ WORDS.kiss = {
     pcd: ["bé", "be"],  // fr.wiktionary (Picard section) via kaikki.org frwiktionary Picard dump, entry 'bé' "bé — Nom commun (picard): « Baiser, bec. » Prononciation \be\" https://fr.wiktionary.org/wiki/bé; IPA: IPA stated in source (\be\)
     lez: ["пӏагь", "pʼah"],  // ru.wiktionary (Лезгинский) via kaikki.org ruwiktionary dump, entry 'пӏагь' "пӏагь — существительное: поцелуй" IPA: Row orthography rule: пӏ = /pʼ/ (кукупӏ /kukupʼ/), гь = /h/ (аждагьан /aʒdahan/)
     krc: ["уппа", "upˈpa"],  // ru.wiktionary (Карачаево-балкарский) via kaikki.org ruwiktionary dump, entry 'уппа' "уппа — существительное: поцелуй" IPA: Row orthography rule with final stress as in row (уллу /ulˈlu/, къара /qaˈra/)
+    ty: ["ʻāpā", "ʔaːpaː"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (PN *KAPA.1) "PN.KAPA.1 | ʔAapa/a | Embrasser | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: doubled vowels = long ā; ʻ=ʔ. Verb 'embrasser' used for the kiss cell as for other Polynesian rows (Tongan ʻuma)
+    cab: ["piku", "piku"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "piku (pi-ku), n. kiss, n. beso, n." https://archive.org/details/garudia; IPA: phonemic orthography
   },
 };

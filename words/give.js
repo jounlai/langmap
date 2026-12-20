@@ -614,6 +614,8 @@ WORDS.give = {
     nxq: "plain",
     maw: "plain",
     ets: "plain",
+    ami: "beray",
+    ja_oki: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1201,5 +1203,7 @@ WORDS.give = {
     nxq: ["guq", "ku˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "guq 1 ku²¹ COM 动 vt 1 交（给），拿（给），递（给） to give, to hand over"; IPA: Dictionary IPA, tones converted
     maw: ["ti", "ti"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "ti 3 [ti:] ... v 1 to give"; IPA: Transparent row orthography. NOTE: same written form as the row's tea=ti (a separate entry, ti 6 'tea, coffee' < English), so this is a true homonym and needs a lock
     ets: ["the", "ðe"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "The 1 /ðe/ v Give"; IPA: Dictionary IPA; spelled as the dictionary headword (the row spells /θ/ with θ, so the reviewer may prefer a different spelling)
+    ami: ["pafeli", "pafəli"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s); also en.wiktionary Amis pafeli 'to give' "pafeli — 給，給予，贈送，贈予。Pafeli to sakaromakat a payso. 給車錢。" https://amis.moedict.tw/s/pafeli.json; IPA: Row orthography rule: e=ə (row teker /təkər)
+    ja_oki: ["くぃゆん", "kʷijuɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry kwi=juN "kwi=juN 他 — くれる｡与える｡やる｡ ?ariNkai sjumuCi tiiCi kwirana.彼に本を一冊やろう｡" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: kw=kʷ (row っくゎ /kkʷa), N=ɴ
   }
 };

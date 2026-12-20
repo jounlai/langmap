@@ -467,6 +467,11 @@ WORDS.spit = {
     tet: "plain",
     aii: "plain",
     tzo: "plain",
+    co: "spuo",
+    ami: "plain",
+    ja_oki: "plain",
+    mdf: "plain",
+    to: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -894,5 +899,10 @@ WORDS.spit = {
     tet: ["tafui", "tafui"],  // English Wiktionary, Tetum entry tafui (kaikki.org Tetum dump) "tafui (verb): to spit" https://en.wiktionary.org/wiki/tafui; IPA: regular Tetum orthography, row style (hemu /hemu)
     aii: ["ܪܐܩ", "raːʔeq"],  // English Wiktionary, Assyrian Neo-Aramaic entry ܪܐܩ (kaikki.org dump) "ܪܐܩ (verb): to spit [rɑːʔeqː]" https://en.wiktionary.org/wiki/ܪܐܩ; IPA: Wiktionary pronunciation, same present-base form and style as row's ܕܡܟ /daːmeːx
     tzo: ["tubaj", "tuɓah"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'to spit' "ZinacantanTzotzil | to spit | tubah | t u ɓ a h" https://wold.clld.org/vocabulary/33; IPA: WOLD segments t u ɓ a h; row spelling j = /h/ (kaxlanvaj /kaʃlanvah/), b = /ɓ/
+    co: ["sputà", "spuˈta"],  // INFCOR – Banca di dati di a lingua corsa (ADECEC), entry sputà "sputà — cracher; PRUNUNCIA sputà.; v.intrans. Ghjittà, zirlà per bocca: sputà in terra" https://adecec.net/infcor/; IPA: INFCOR stress mark (final à) + regular Corsican orthography; vowels u/a only
+    ami: ["misopaʼ", "misopaʔ"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s), entry misopa' "misopa' — 吐痰，吐口水。Aka pacefaen a misopa'! 不要隨地吐痰！" https://amis.moedict.tw/s/misopa'.json; IPA: Row orthography rule: '=ʔ; mi- actor-focus verb like row minanom
+    ja_oki: ["とぅふぇーみかしゅん", "tuɸeːmikaɕuɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry tuhweemika=sjuN; index つば〔唾〕～をはく→tuhweemikasjuN "tuhweemika=sjuN 自 — 唾をぺっとはく。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: hw=ɸ (row ふぃー /ɸiː), ee=eː, sj=ɕ, N=ɴ
+    mdf: ["сельгомс", "ˈsʲelʲɡoms"],  // ru.wiktionary (kaikki ruwiktionary Мокшанский dump), entry сельгомс "сельгомс (verb) — плюнуть, сплюнуть" IPA: Regular Moksha Cyrillic orthography, initial stress as in row сельме /ˈsʲelʲmʲe
+    to: ["ʻaʻanu", "ʔaʔanu"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (OC.QANU.3) "ʔA/ʔanu — To spit (Cwd); ʔAnu/hi — Spit on (Cwd)" https://pollex.org.nz/language/tongan/; IPA: Regular Tongan orthography: ʻ = ʔ (row faʻē /faʔeː)
   }
 };

@@ -575,6 +575,11 @@ WORDS.nail = {
     kha: "plain",
     pt_cv: "unguis",
     sm: "plain",
+    to: "plain",
+    ty: "plain",
+    ja_oki: "plain",
+    gil: "plain",
+    ho: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1119,5 +1124,10 @@ WORDS.nail = {
     kha: ["tyrsim", "tɨrsim"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Tyrsim, ka, n. the nail, the hoof, the claw." https://archive.org/details/khasienglishdict00singrich; IPA: y in a closed first syllable = ɨ, as the row writes kyrteng /kɨrteŋ, syntiew /sɨntiew
     pt_cv: ["unha", "ˈuɲɐ"],  // en.Wiktionary unha (Portuguese) + Priberam unha ""unha: nail; fingernail; toenail"; "(Portugal) IPA: /ˈu.ɲɐ/"" https://en.wiktionary.org/wiki/unha; IPA: Wiktionary Portugal IPA; same as pt/pt_ao/pt_mz rows
     sm: ["matiʻuʻu", "matiʔuʔu"],  // Pratt 1911 Samoan dictionary (via Pollex-Online, source 46) ""Samoan Matiʔuʔu — Fingernail or toenail"" https://pollex.org.nz/source/46/; IPA: ʻ = /ʔ/ as in row (maʻa /maʔa/)
+    to: ["ngeʻesi-nima", "ŋeʔesinima"],  // Churchward 1959, Tongan Dictionary, via POLLEX (PN *GAQATI) "PN.GAQATI | Ngeʔesi-nima | Fingernail; thimble | (Cwd)" https://pollex.eva.mpg.de/language/tongan/; IPA: Tongan orthography is phonemic: ng=ŋ, ʻ=ʔ (row: ngutu ŋutu, ʻulu ʔulu) [verifier: POLLEX entry GAQATI gives Tongan 'Ngeʔesi-nima: Fingernail; thimble (Cwd)'. The hyphen is in the source (POLLEX marks its own morpheme breaks with /, so the hyp]
+    ty: ["maiʻuʻu", "maiʔuʔu"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (NP *MAQI-KUKU) "NP.MAQI-KUKU | Maiʔuʔu | Ongle, griffe | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: phonemic Tahitian orthography, ʻ=ʔ as in the row (ʻōpū ʔoːpuː)
+    ja_oki: ["爪", "tɕimi"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_01.xlsx p.153 "153 Cimi ① 名 1.爪。 2.紡錘。 (index: つめ〔爪〕 Cimi)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary Cimi; the row writes the same dictionary C as tɕ (月 Cici = row tɕitɕi)
+    gil: ["uki", "uki"],  // Bingham 1908, A Gilbertese-English Dictionary "U'ki, n. a finger or toe nail; a claw." https://archive.org/details/gilberteseenglis0000bing; IPA: phonemic orthography; cf. the row's ukinaba thumb, ukire little finger
+    ho: ["ima kahauna", "ima kahauna"],  // A Dictionary of Police Motu (1961) "fingernail: ima kwakikwaki kahauna, ima kahauna" https://archive.org/details/police-motu; IPA: phonemic orthography; ima 'hand' as in the row
   }
 };

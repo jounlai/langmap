@@ -607,6 +607,9 @@ WORDS.dry = {
     pnt: "plain",
     urh: "plain",
     tzh: "plain",
+    co: "siccus",
+    ami: "plain",
+    ja_oki: "plain",
   },
   family2: {
     it: "plain",
@@ -1182,5 +1185,8 @@ WORDS.dry = {
     pnt: ["ξερόν", "kʃeˈron"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 4330 "ξερός (ο) [Επίθετο] ... ξηρός ... Σα ξερά τα ξύλα ανάμεσα, καίουνταν και τα ζωγρά." https://linguapontica.gr/word/?id=4330; IPA: orthography; ξ before a front vowel written kʃ as in the row's δεξιός ðeˈkʃøs [verifier: Confirmed ξερός = ξηρός, and the entry lists the neuter singular ξερόν. The row cites adjectives in the neuter (μαύρον, πράσινον, καλό), so the cell is changed ]
     urh: ["yaya", "jaja"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "yáyá a. dry (also kpọ2 v.i dry)" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; tone marks dropped as in the row
     tzh: ["takin", "takin"],  // Diccionario tzeltal de Bachajón (SIL) "seco adj taquin lugar seco taquinal; taquin adj seco" https://archive.org/details/tzeltaldiccionario; IPA: old SIL qu = k
+    co: ["seccu", "ˈsɛkku"],  // INFCOR (ADECEC), entry seccu "seccu siccu — sec; Privu d'umidità: un pannu seccu, terra secca" https://adecec.net/infcor/; IPA: INFCOR pronunciation sè.ccu (grave accent = open ɛ, stressed)
+    ami: ["malicang", "malitsaŋ"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s), index entry malicang "malicang — 乾，乾燥，乾涸的。" https://amis.moedict.tw/s/index.json; IPA: Row orthography rule: c=ts, ng=ŋ
+    ja_oki: ["かーらきさん", "kaːɾakisaɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry kaarakisaN "kaarakisaN 形 — （道などが）乾いている。kaarakisaru mici.乾いた道。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: aa=aː, r=ɾ, N=ɴ; -saN adjective like row ゆたしゃん/まぎさん
   }
 };

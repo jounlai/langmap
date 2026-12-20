@@ -571,6 +571,7 @@ WORDS.cold = {
     guc: "plain",
     zap: "plain",
     dv: "plain",
+    ami: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1102,5 +1103,6 @@ WORDS.cold = {
     guc: ["saamataa", "saːmataː"],  // Captain & Captain 2005, p. 71 "frío, fría adj. saamataa. (frío n.m. jemiai)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Double vowel → long, as in the row
     zap: ["nananda", "nananda"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "frío nananda; (comida, cuando no es la …)" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography
     dv: ["ފިނި", "fini"],  // English – Maldives Dhivehi Dictionary (maldivesculture.com; checked with the Maldivian National Council for Linguistic and Historical Research) "cold, adj, fini" https://archive.org/details/maldives_dictionary; IPA: The dictionary gives Malé Latin fini. Thaana ފިނި and the IPA follow from the regular one-to-one correspondence (row ފެން /fen).
+    ami: ["kiʼetec", "kiʔətəts"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s) "ki'etec — 冰涼，冷的。Ki'etec ko kamay iso. 你的手冰冷。" https://amis.moedict.tw/s/ki'etec.json; IPA: Row orthography rule: '=ʔ, e=ə, c=ts
   }
 };

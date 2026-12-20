@@ -676,6 +676,8 @@ WORDS.neck = {
     mam: "plain",
     guc: "plain",
     zap: "plain",
+    ty: "plain",
+    mdf: "plain",
   },
   family2: {
     fax: "collum",
@@ -1331,5 +1333,7 @@ WORDS.neck = {
     mam: ["qulbʼaj", "qulɓaχ"],  // ALMG Vocabulario Mam (2003); ALMG Diccionario bilingüe Mam (2010) "2010: 'QULB'AJ || s. Cuello.'; 2003: 'Cuello. Qulb'aj, qul.'" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Row orthography: bʼ→ɓ, j→χ (row labʼaj /laɓaχ)
     guc: ["anulu", "anulu"],  // Captain & Captain 2005, pp. 66, 79 "cuello n.m. anulu.; nuca n.f. anulu." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Regular orthography, printed without ü (checked against the page image)
     zap: ["yanni", "janːi"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "cuello, el (parte del cuerpo) yanni" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: y→j. Doubled nn is the fortis (long) consonant of Isthmus orthography → nː.
+    ty: ["ʻaʻī", "ʔaʔiː"],  // Lemaître via POLLEX-Online (NP.KAKII.*) "NP.KAKII.* | ʔAʔii | Cou (d'un etre humain) | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: POLLEX doubled ii = ī; ʻ → ʔ as row
+    mdf: ["крга", "kərˈɡa"],  // en.wiktionary крга (Moksha) via kaikki "крга noun /kərˈɡa/: neck, throat" https://kaikki.org/dictionary/Moksha/; IPA: Wiktionary pronunciation
   }
 };

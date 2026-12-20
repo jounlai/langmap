@@ -502,6 +502,9 @@ WORDS.bark = {
     pdt: "barkuz",
     tzh: "plain",
     guc: "plain",
+    co: "scortea",
+    ja_oki: "plain",
+    to: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -963,5 +966,8 @@ WORDS.bark = {
     pdt: ["Boakj", "boac"],  // English Wiktionary (kaikki dump), Plautdietsch entry 'Boakj' "Boakj (noun) — bark (outer skin of a tree) [separate homograph entry: birch]" https://en.wiktionary.org/wiki/Boakj; IPA: Orthography rule from row: oa=/oa/ (Boajch /boajç), kj=/c/ (Kjint /cɪnt)
     tzh: ["pat teʼ", "pat teʔ"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "pat te' s corteza (de arbol); corteza f 1. pat te' (de arbol)" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography, ʼ→ʔ
     guc: ["ata", "ata"],  // Captain & Captain 2005, Español–Wayuunaiki section "corteza n.f. ata. (also cáscara n.f. o'utala, ata; cuero n.m. ata, paa'ata)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Regular orthography
+    co: ["scorza", "ˈskɔrtsa"],  // INFCOR (ADECEC), entry scorza "scorza scurza — écorce; Curteccia di l'arburi: a scorza di u castagnu" https://adecec.net/infcor/; IPA: INFCOR pronunciation scò.rza (grave accent = open ɔ, stressed); z = /ts/ as in row zitellu /tsiˈtellu/
+    ja_oki: ["かー", "kaː"],  // 国立国語研究所『沖縄語辞典』 data, entry kaa (⓪) "kaa 名 — 皮。皮膚･皮革･樹皮など,ものの表面に張ったもの。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: aa=aː
+    to: ["kili", "kili"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (AN.KILI.1) "Kili — Skin; peel, rind; bark (Cwd)" https://pollex.org.nz/language/tongan/; IPA: Regular Tongan orthography; same form as row skin=kili (source gives both senses; homonym lock needed)
   }
 };

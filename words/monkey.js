@@ -818,6 +818,7 @@ WORDS.monkey = {
     sid: "plain",
     fon: "plain",
     dzg: "plain",
+    co: "simia",
   },
   family2: {
     ln: "nkima",
@@ -1594,5 +1595,6 @@ WORDS.monkey = {
     sid: ["galashsho", "ɡalaʃːo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria), LX000379 "galaʃʃo (galashsho), Noun — monkey (also kʼalanʧo / qalancho — monkey, LX000783)" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword [verifier: Confirmed: galaʃʃo 'monkey' (galashsho); qalancho 'monkey' (LX000783) also exists. Source author corrected.]
     fon: ["zĭn", "zĩ̌"],  // fr.wiktionary 'zĭn' (Fon; ref R:fon, Lingua Libre audio) "'''zĭn''' # Singe. # Ténèbres, obscurité."; IPA: Vowel + n is nasalized, as in the row's avǔn → avũ̌
     dzg: ["dêgil", "déɡɨ̀l"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "dêgil déɡɨ̀l n. singe monkey syn. duŋgu" https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    co: ["scimia", "ˈʃimja"],  // INFCOR (ADECEC), entry scimia "scimia scimiu — singe; ZOOLUGIA. Mammiferu superiore cù mani è pedi prensili" https://adecec.net/infcor/; IPA: INFCOR pronunciation sci.mia (initial stress); sci = /ʃ/, unstressed i before a = /j/
   },
 };

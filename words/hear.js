@@ -595,6 +595,8 @@ WORDS.hear = {
     dzg: "plain",
     maw: "plain",
     urh: "plain",
+    ami: "plain",
+    co: "sentire",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1160,5 +1162,7 @@ WORDS.hear = {
     dzg: ["maši", "màʃɪ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "maši 1 màʃɪ́ v.1 1 entendre hear Ini farumma daazu. J'ai entendu ce que tu as dit." https://www.webonary.org/dazaga/; IPA: dictionary transcription
     maw: ["wum", "wum"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "wum 1 ... v 1 to hear (physical reception of sound) U tuba bu wumna. He can't hear." https://www.webonary.org/mampruli/; IPA: row orthography
     urh: ["nyo", "ɲo"],  // Webonary Urhobo–English dictionary "nyo :: hear" https://www.webonary.org/urhobo/; IPA: row orthography (ny→ɲ)
+    ami: ["matengil", "matəŋil"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "matengil | root tengil | 聽見 (mitengil 聆聽 = listen)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: e=ə, ng=ŋ
+    co: ["sente", "ˈsɛnte"],  // INFCOR (ADECEC) "sente senta | sè.nte | v.trans. è v.intrans. | sentir, entendre | to feel, to smell, to hear" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation sè.nte (è open)
   }
 };

@@ -786,6 +786,7 @@ WORDS.louse = {
     tly: "plain",
     tzo: "plain",
     szl: "lus",
+    ja_oki: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1534,5 +1535,6 @@ WORDS.louse = {
     tly: ["sıbıj", "sɨbɨʒ"],  // ru.wiktionary (Talysh section) via kaikki ruwiktionary dump "сыбыж — noun — вошь" IPA: Cyrillic→row Latin: /ɨ/, /ʒ/ (jen /ʒen/, sıpə /sɨpə/)
     tzo: ["uchʼ", "ʔutʃʼ"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meanings 'the head louse' and 'the body louse' "ZinacantanTzotzil | the head louse | 7uch’ | ʔ u tʃʼ" https://wold.clld.org/vocabulary/33; IPA: WOLD segments ʔ u tʃʼ; row omits initial glottal stop in spelling but writes it in IPA (ich /ʔitʃ/)
     szl: ["lojza", "ˈlɔjza"],  // en.wiktionary (Silesian) via kaikki.org dump, entry 'lojza' "lojza — noun: louse. IPA /ˈlɔj.za/. Borrowed from German Läuse." https://en.wiktionary.org/wiki/lojza; IPA: IPA stated in source
+    ja_oki: ["しらん", "ɕiɾaɴ"],  // 国立国語研究所『沖縄語辞典』 p.482 "siraN ⓪ 名 — しらみ。 (Japanese index: しらみ〔虱〕 siraN)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization siraN
   },
 };

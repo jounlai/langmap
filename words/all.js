@@ -535,6 +535,13 @@ WORDS.all = {
     szl: "wisas",
     lij: "totus",
     lus: "plain",
+    ami: "plain",
+    ja_oki: "plain",
+    csb: "wisas",
+    mdf: "plain",
+    bxr: "plain",
+    gag: "plain",
+    lzz: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1030,5 +1037,12 @@ WORDS.all = {
     szl: ["wszystek", "ˈfʂɪstɛk"],  // Wiktionary (en), Silesian entry wszystek, via kaikki.org Silesian dump "wszystek pron — all, every; all, the whole of; IPA /ˈfʂɪs.tɛk/" https://en.wiktionary.org/wiki/wszystek; IPA: Source IPA /ˈfʂɪs.tɛk/, syllable dot removed
     lij: ["tùtto", "ˈtyttu"],  // Wiktionary (en), Ligurian entry tùtto, via kaikki.org "tùtto adj (f. tùtta, m.pl. tùtti, f.pl. tùtte) — all; IPA /ˈtyttu/" https://en.wiktionary.org/wiki/t%C3%B9tto; IPA: Source IPA /ˈtyttu/
     lus: ["zawng zawng", "zɔŋ zɔŋ"],  // Wiktionary (en), Mizo entry zawng zawng, via kaikki.org "zawng zawng det — all, every" https://en.wiktionary.org/wiki/zawng_zawng; IPA: Row's Mizo spelling rule: aw = ɔ, short when not written with a circumflex (zawhte /zɔʔte; thlâwk /tʰlɔːk)
+    ami: ["emin", "əmin"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "emin | 全部" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: e=ə
+    ja_oki: ["むる", "muɾu"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "muru ① 副 1.皆。全部。～miitooN.全部生えた。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization muru
+    csb: ["wszëstek", "ˈfʃɜstɛk"],  // English Wiktionary (kaikki dump), Kashubian wszëstek "wszëstek pron: all, every /ˈfʃɜs.tɛk/" https://en.wiktionary.org/wiki/wszëstek; IPA: Wiktionary pronunciation
+    mdf: ["сембе", "sʲemʲbʲæ"],  // Russian Wiktionary (kaikki ru dump) + English Wiktionary, Moksha сембе "ru: сембе pron. весь, вся, всё, все (сембе ломатть); en: сембе all /sʲemʲbʲæ/" IPA: English Wiktionary pronunciation
+    bxr: ["булта", "bulta"],  // Russian Wiktionary (kaikki ru dump), Buryat булта "булта pron: все, всё" IPA: regular Buryat Cyrillic orthography
+    gag: ["hepsi", "hepˈsi"],  // Russian Wiktionary (kaikki ru dump), Gagauz хепси "хепси pron: все — «Хепси Онуннан курулду, Онсуз бишей курулмады.»" IPA: Cyrillic хепси = Latin hepsi; regular orthography, final stress as row aˈteʃ
+    lzz: ["ირი", "iri"],  // English Wiktionary (kaikki dump), Laz ირი "ირი (iri) noun: everyone; all. adj: every, any. From Proto-Georgian-Zan *q̇owl- 'all, every'" https://en.wiktionary.org/wiki/ირი; IPA: regular orthography
   }
 };

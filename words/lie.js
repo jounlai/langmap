@@ -519,6 +519,9 @@ WORDS.lie = {
     dzg: "plain",
     nxq: "plain",
     maw: "plain",
+    ty: "takoto",
+    ho: "plain",
+    tsz: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1007,5 +1010,8 @@ WORDS.lie = {
     dzg: ["tîsi", "tíʃí"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "tîsi ['tíʃí'] :: se coucher"; IPA: Dictionary pronunciation field
     nxq: ["yil", "ʑi˥"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "yil 1 ji⁵⁵ COM 动 vi 1 睡，躺 to go to bed, to lie down, to recline"; IPA: Same word as the row's sleep=yil /ʑi˥; the source gives both senses (homonym lock sleep/lie). Kept the row's /ʑi˥/ (row rule y=ʑ); the dictionary has ji⁵⁵
     maw: ["dooni", "doːni"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "dooni similar dɔ zaani zɛ 1 zinni 1 v to lie down"; IPA: Row rule: double vowel=ː
+    ty: ["taʻoto", "taʔoto"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (PN *TAKOTO) "PN.TAKOTO | Taʔoto | Sommeil, dormir, etre couchee, se coucher | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: phonemic orthography. HOMONYM LOCK: the same word is the row's sleep cell; the source gives both 'dormir' and 'être couché, se coucher'
+    ho: ["hekure", "hekure"],  // A Dictionary of Police Motu (1961) "lie: (1) to lie: koikoi gwauraia, koia (2) a lie: koikoi (3) to lie down: hekure" https://archive.org/details/police-motu; IPA: phonemic orthography
+    tsz: ["ichapini", "itʃapini"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "ichapini acostarse" https://archive.org/details/purepechadiccionario; IPA: ch=tʃ; -ni infinitive as in the row
   }
 };

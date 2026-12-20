@@ -536,6 +536,9 @@ WORDS.burn = {
     urh: "plain",
     tzo: "plain",
     tzh: "plain",
+    ami: "plain",
+    ja_oki: "plain",
+    to: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1038,5 +1041,8 @@ WORDS.burn = {
     urh: ["torhẹ", "toɾɛ"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "torhẹ v.t burn" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; rh = ɾ as in the row's erhanre eɾanɾe
     tzo: ["kʼakʼ", "kʼakʼ"],  // Laughlin, The Great Tzotzil Dictionary (1975) "k’ak’, iv. burn." https://archive.org/details/micro_IA41153030_0583; IPA: phonemic transcription; bare root like the row's drink=uchʼ, come=tal
     tzh: ["chikʼel", "tʃikʼel"],  // Diccionario tzeltal de Bachajón (SIL) "quemar vt chiq'uel lo quemó la schic' quemado chic'bil" https://archive.org/details/tzeltaldiccionario; IPA: old SIL spelling chiq'uel = modern chikʼel; ch = tʃ
+    ami: ["macoraf", "matsoraf"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "macoraf | root coraf | 火燒 (coraf 燒；燃燒)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: c=ts; ma- verb form like row mafer, mapatay
+    ja_oki: ["めーゆん", "meːjuɴ"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "mee=juN ① 自 燃える。 (索引 もえる〔燃える〕 meejuN)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization meejuN, ee=eː
+    to: ["vela", "vela"],  // Churchward, Tongan Dictionary (1959) via POLLEX (OC.WELA.A) "Vela | To be on fire, to catch fire; to burn, be burning; to be burnt; to be scorched or scalded | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: phonemic Tongan orthography
   }
 };

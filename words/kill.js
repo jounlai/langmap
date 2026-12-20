@@ -636,6 +636,9 @@ WORDS.kill = {
     urh: "plain",
     dzg: "plain",
     ets: "plain",
+    co: "plain",
+    ja_oki: "plain",
+    myv: "plain",
   },
   family2: {
     enm: "kill",
@@ -1251,5 +1254,8 @@ WORDS.kill = {
     urh: ["hwe", "hwe"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "hwe 1 Transitive verb kill, break (of glass, bottles, etc)"; IPA: Row writes hw as /hw/ (ohwo /ohwo)
     dzg: ["tîidi", "tììdí"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "tîidi ['tììdí'] :: tuer (une personne/chose) | battre | éteindre"; IPA: Dictionary pronunciation field
     ets: ["gbe", "ɡbɜ"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Gbe 2 /ɡbɜ/ v Kill / Murder"; IPA: Dictionary IPA, as printed
+    co: ["tumbà", "tumˈba"],  // INFCOR (ADECEC), entry tumbà "tumbà tombà — tuer, exécuter; Fà more: tumbà un vitellu, un'omu, una pianta" https://adecec.net/infcor/; IPA: INFCOR pronunciation tumbà. (final stress); vowels u/a only
+    ja_oki: ["くるしゅん", "kuɾuɕuɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry kuru=sjuN "kuru=sjuN 他 — 1.殺す。主として動物を殺すのにいう。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: sj=ɕ, r=ɾ, N=ɴ
+    myv: ["чавомс", "tʃavoms"],  // ru.wiktionary (Эрзянский) чавомс; en.wiktionary Erzya чавомс "ru: чавомс — убивать; en: чавомс /t͡ʃavoms/ 'to beat … to kill'" IPA: en.wiktionary pronunciation /t͡ʃavoms/, written without tie as in row чи /tʃi
   }
 };

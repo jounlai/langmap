@@ -657,6 +657,9 @@ WORDS.small = {
     pt_cv: "plain",
     dzg: "plain",
     nxq: "plain",
+    ami: "plain",
+    ja_oki: "plain",
+    lzz: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1286,5 +1289,8 @@ WORDS.small = {
     pt_cv: ["pequeno", "pɨˈkenu"],  // Priberam pequeno + en.Wiktionary pequeno "Priberam: "pequeno … adjectivo 1. Que tem pouca extensão ou pouco volume (ex.: pequeno rio)"; Wiktionary "(Portugal) IPA: /pɨˈke.nu/"" https://dicionario.priberam.org/pequeno; IPA: Wiktionary Portugal IPA
     dzg: ["addi", "àddɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "addi ['àddɪ́'] :: petit | jeune | peu"; IPA: Dictionary pronunciation field
     nxq: ["jil", "tɕi˥"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "jil 1 ci⁵⁵ COM tɕi⁵⁵ DYZ 形 adj 1 小 little, small ant ddeeq 1"; IPA: Dictionary gives ci⁵⁵ (COM) / tɕi⁵⁵ (DYZ); tɕ matches the row's j (wailjiuq /wa˥tɕy˨˩)
+    ami: ["mamangay", "mamaŋaj"],  // Amis Moedict: 原住民族語言線上辭典; 吳明義阿美族語辭典; 蔡中涵大辭典 "mamangay — 小的 (ILRDF): Pafelien kako to mamangay a foting 'give me a smaller fish'; Wu: 小的（東西），年少的; mamang 'general Amis 小，少'" https://new-amis.moedict.tw/terms/mamangay; IPA: Regular Amis orthography (ng→ŋ, y→j), -ay adjective form like the row's fa^lohay 'new'
+    ja_oki: ["くーさん", "kuːsaɴ"],  // 国立国語研究所『沖縄語辞典』 p.346 "kuusaN ① 形 — 小さい。また,幼い。kuusaru?ucini.幼時に。同義語gumasaNは小さい･細かい･小粒であるの意。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization kuusaN; -saɴ adjective like row まぎさん maɡisaɴ
+    lzz: ["წულუ", "tsʼulu"],  // en.wiktionary წულუ (Laz), via kaikki.org "წულუ adj — small, little, petty; small (in volume); minor in age. Inherited from Proto-Georgian-Zan *c̣wl-il- 'little, small'"; IPA: Regular orthography; წ = tsʼ as in row წკარი tsʼkʼari
   }
 };

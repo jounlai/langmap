@@ -539,6 +539,11 @@ WORDS.many = {
     tly: "plain",
     krc: "kop",
     urh: "plain",
+    co: "plain",
+    ami: "plain",
+    ty: "plain",
+    gil: "plain",
+    bxr: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1051,5 +1056,10 @@ WORDS.many = {
     tly: ["ve", "ve"],  // Wiktionary (en), Talysh entries ve (adj 'many') and vey (adv 'many, much', Cyrillic веј), via kaikki.org "ve adj — many; related to Persian بسیار ('many, very'), Zazaki vêşêr ('more')" https://en.wiktionary.org/wiki/ve; IPA: Row's Latin Talysh spelling rule (sipi /sipi, ka /ka)
     krc: ["кёб", "køb"],  // Wiktionary (en), Karachay-Balkar entry кёб, citing QMOS (Karachay-Balkar–Russian dictionary) pp. 334–335 "кёб adjective — many, much, a lot of; from Proto-Turkic *köp"; IPA: Row's Cyrillic spelling rule: ё after a consonant = ø, б = b (суу /suw, ана /aˈna). A monosyllable gets no stress mark
     urh: ["buebu", "buebu"],  // Webonary Urhobo–English dictionary "buebu :: many" https://www.webonary.org/urhobo/; IPA: row orthography
+    co: ["parechju", "paˈrɛcu"],  // INFCOR (Banca di dati di a lingua corsa, ADECEC) s.v. parechju "parechju parecchiu | quelque, pas mal de, beaucoup de, plusieurs | PRUNUNCIA parè.chju | Moltu, assai.- Bon numeru: parechji pensanu di fà cusì." https://infcor.adecec.net/; IPA: INFCOR pronunciation field parè.chju (stress on è = open ɛ); chj → c as in row ghjinochju /ɟiˈnɔcu/
+    ami: ["adihay", "aðihaj"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "adihay | adihay | 秀姑巒阿美語 | 多" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule d → ð, y → j (row kawili, mapataj)
+    ty: ["rahi", "ɾahi"],  // Lemaître via POLLEX-Online (PN.LASI) "PN.LASI | Rahi | Grand, grandir; nombreux, grand nombre, grande quantité | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: row rule r → ɾ; same word as row big rahi /ɾahi/ (the source gives both senses)
+    gil: ["mwaiti", "mʷaisi"],  // Bingham, A Gilbertese-English Dictionary (1908) "M'a'iti, a. many; much." https://archive.org/details/gilberteseenglis0000bing; IPA: Bingham's m' = modern mw; row rules mw/bw → mʷ/bʷ and ti → si (row tea ti /si/)
+    bxr: ["олон", "oloŋ"],  // ru.wiktionary олон (бурятский) via kaikki "олон adv: много" https://kaikki.org/ruwiktionary/; IPA: row rule final н → ŋ (морин /moriŋ/)
   }
 };

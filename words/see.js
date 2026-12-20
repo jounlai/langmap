@@ -651,6 +651,10 @@ WORDS.see = {
     pis: "plain",
     fj: "plain",
     arn: "plain",
+    co: "weyd",
+    ami: "plain",
+    ja_oki: "plain",
+    to: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1281,5 +1285,9 @@ WORDS.see = {
     pis: ["luk", "luk"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "luk act. vi. From: Eng. look. 1) see; voir. / English index: see act. vi. luk(1)" https://archive.org/details/pijindictionary; IPA: row orthography = IPA
     fj: ["rai", "rai"],  // Hazlewood, Fijian and English dictionary; Capell 1973 via POLLEX (CP.TEA); en.wiktionary rai "Hazlewood: 'Rai, a. seeing ... Rai, and Rairai, v. n. intr. to look'; Capell: 'Rai seesee | See clearly'; Wiktionary: 'rai: to see, to look/look at, to view'" https://pollex.org.nz/language/fijian/; IPA: Fijian orthography regular
     arn: ["pen", "pen"],  // WOLD (Golluscio, Fraguas & Mellico, Mapudungun vocabulary, World Loanword Database), meaning 'to see'; also en.wiktionary 'pen' (Mapudungun) 'to see' "Mapudungun | to see | pen | segments p e n | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/41; IPA: WOLD segments p e n; row verbs are in -n citation form (in, pütun, ünatun)
+    co: ["vede", "ˈvɛde"],  // INFCOR (ADECEC) s.v. vede "vede vide veda | voir | to see | v.trans. | vè.de" https://infcor.adecec.net/; IPA: INFCOR pronunciation vè.de; row verb form like ride /ˈride/
+    ami: ["minengneng", "minəŋnəŋ"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "minengneng | 詞根 nengneng | 秀姑巒阿美語 | 看" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e → ə, ng → ŋ
+    ja_oki: ["んーじゅん", "ɴːdʑuɴ"],  // 国立国語研究所『沖縄語辞典』(1963, 2001改訂) データ集 okinawa_01/02.xlsx, p.437 'NNzuN; 索引 p.793 みる〔見る〕 "'NNzuN ⓪ 他･不規則 1.見る。sibai～芝居を見る。 / みる〔見る〕 nuuN，'NNzuN …" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary phonemic notation: ' = no glottal onset, NN = two-mora syllabic nasal, zuN → dʑuɴ exactly as row swim ?wiizuN → ʔwiːdʑuɴ, 'N → ɴː as row earth 'Nca → ɴːtɕa
+    to: ["sio", "sio"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (MP.TIRO) "MP.TIRO | Sio | To look, look at, or see (ki) | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: regular Tongan orthography
   }
 };

@@ -793,6 +793,8 @@ WORDS.woman = {
     dag: "plain",
     pis: "plain",
     krc: "plain",
+    ami: "bahi",
+    ltg: "plain",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1558,5 +1560,7 @@ WORDS.woman = {
     dag: ["paɣa", "paɣa"],  // Dagbani Dictionary (Naden), SIL Webonary "paɣa1 :: a woman | a wife or brother's wife" https://www.webonary.org/dagbani/; IPA: row orthography rule; same as row's wife=paɣa /paɣa (woman/wife one word)
     pis: ["mere", "mere"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "mere Variant: meri. n. From: Eng. Mary. 1) woman; femme. Olketa mere long vilij blong mi" https://archive.org/details/pijindictionary; IPA: row orthography = IPA
     krc: ["тиширыу", "tiʃiˈrɯw"],  // ru.wiktionary (Karachay-Balkar section) via kaikki ruwiktionary dump "тиширыу — noun — женщина" IPA: Cyrillic orthography: ы=/ɯ/ (къызыл /qɯˈzɯl/), у after vowel=/w/ (суу /suw/); final stress as row
+    ami: ["fafahiyan", "fafahijan"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "fafahiyan | 詞根 fafahiy | 秀姑巒阿美語 | 女生；女士；婦女；女孩" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y → j; same word as row daughter 'fafahiyan a wawa' /fafahijan a wawa/
+    ltg: ["sīva", "ˈsʲiːva"],  // en.wiktionary sīva (Latgalian) via kaikki "sīva noun [ˈsʲìːva]: wife, woman" https://kaikki.org/dictionary/Latgalian/; IPA: Wiktionary pronunciation (tone mark dropped as in row); same word as row wife sīva, and the source gives both senses
   }
 };

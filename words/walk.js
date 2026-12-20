@@ -562,6 +562,10 @@ WORDS.walk = {
     tzh: "plain",
     guc: "plain",
     zap: "plain",
+    co: "markon",
+    ja_oki: "plain",
+    bxr: "plain",
+    gag: "yori",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1094,5 +1098,9 @@ WORDS.walk = {
     tzh: ["bejel", "ɓehel"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "behel vi andar, caminar; caminar vi 1. behel" https://archive.org/details/tzeltaldiccionario; IPA: ILV h→j /h/. b→ɓ as in the row. The -el form matches the row's uchʼel.
     guc: ["waraittaa", "waraitːaː"],  // Captain & Captain 2005, pp. 57, 62 "caminar v.intr. waraittaa.; andar v.intr. waraittaa." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: A double consonant is long, as in the row's mma /mːa. A double vowel is long. The -aa verb form matches the row's ekaa and asaa.
     zap: ["rizá", "ɾiza"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "caminar rizá" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: r→ɾ as in the row's rini /ɾini. Habitual r- form, as the row's verbs use.
+    co: ["marchjà", "marˈca"],  // INFCOR (ADECEC), entry marchjà "marchjà merchjà marchià — marcher; Mette un pede davanti à l'altru per dispiazzassi" https://adecec.net/infcor/; IPA: INFCOR pronunciation marchjà. (final stress); chj = /c/ as in row ochju /ˈocu/
+    ja_oki: ["あっちゅん", "ʔattɕuɴ"],  // 国立国語研究所『沖縄語辞典』(首里方言, 1963/2001) data set, okinawa_01.xlsx entry ?aQ=cuN "?aQ=cuN 自 — 1.歩く。歩行する。mici～.道を歩く。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary phonemic notation: ?=ʔ, Q=gemination, c=tɕ, N=ɴ (row ちー /tɕiː = cii)
+    bxr: ["ябаха", "jabaxa"],  // ru.wiktionary (kaikki ruwiktionary Бурятский dump), entry ябаха "ябаха (verb) — ходить, ездить" IPA: Regular Buryat Cyrillic orthography -ха infinitive like row ерэхэ /jerexe
+    gag: ["örümää", "y̯øɾyˈmæː"],  // en.wiktionary Gagauz örümää (IPA /y̯øɾyˈmæː/; Mavrodi 2019, Baskakov 1973) "örümää (verb) /y̯øɾyˈmæː/ — (intransitive) to walk, to march" https://en.wiktionary.org/wiki/örümää; IPA: Wiktionary pronunciation, written in the row's style (r, final stress, like içmää /itʃˈmæː) [verifier: Word confirmed ('to walk, to march'), but the draft IPA dropped the prothetic y̯ and changed ɾ; the source states /y̯øɾyˈmæː/ (row also uses ɾ, e.g. görmää /ɟøɾ]
   }
 };

@@ -691,6 +691,11 @@ WORDS.sky = {
     cbk: "caelum",
     krc: "kok",
     dzg: "plain",
+    ja_oki: "tian",
+    her: "plain",
+    ho: "plain",
+    ctu: "plain",
+    cab: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1355,5 +1360,10 @@ WORDS.sky = {
     cbk: ["cielo", "ˈsjelo"],  // en.Wiktionary cielo (Chavacano section) "Chavacano cielo: "# sky # heaven"; pronunciation {{cbk-IPA|syélo}}" https://en.wiktionary.org/wiki/cielo; IPA: Wiktionary cbk-IPA respelling syélo (stress on é)
     krc: ["кёк", "køk"],  // ru.Wiktionary кёк (Карачаево-балкарский) ""кёк — небо"" IPA: Regular orthography: ё after consonant = /ø/; monosyllable, no stress mark (cf. таш /taʃ/)
     dzg: ["saa", "sáà"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "saa 4 sáà sai n. ciel sky, heaven Alla-i saama ye busauma ye hêlliki." https://www.webonary.org/dazaga/; IPA: dictionary transcription (distinct from row's eye saa /sá̰á̰/)
+    ja_oki: ["天", "tiɴ"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_01.xlsx p.521 "521 tiN ① 名 天。空。sura（空）は文語。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary tiN; N written ɴ as in the row (犬 ʔiɴ). The source marks sura as literary, so the everyday tiN is used
+    her: ["eyuru", "ejuru"],  // Kolbe 1883, An English-Herero Dictionary "Sky, n. E-yuru; cloudy —, prop. covered —, e-koi" https://archive.org/details/11646920bsb; IPA: y=j as in the row. HOMONYM: same form as the row's nose eyuru; the source gives the sky sense directly
+    ho: ["guba", "ɡuba"],  // A Dictionary of Police Motu (1961) "sky: guba" https://archive.org/details/police-motu; IPA: g=ɡ as in the row (thunder guba boiboi ɡuba boiboi)
+    ctu: ["panchan", "pantʃan"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "panchan s cielo; Tila: chan" https://archive.org/details/choldiccionarioed3; IPA: ch=tʃ as in the row
+    cab: ["seiri", "seiɾi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "seiri (sei-ri), n. sky, n. cielo, n. / heaven, n. seiri" https://archive.org/details/garudia; IPA: r=ɾ as in the row
   }
 };

@@ -442,6 +442,10 @@ WORDS.electricity = {
     nbl: "gas",
     dzg: "fire",
     maw: "light",
+    co: "amber",
+    csb: "amber",
+    ab: "plain",
+    tyv: "plain",
   },
   family2: {
     am: "flow",
@@ -854,6 +858,10 @@ WORDS.electricity = {
         nbl: "loan",
         dzg: "shift",
         maw: "loan",
+        co: "loan",
+        csb: "loan",
+        ab: "plain",
+        tyv: "plain",
       },
       family2: {
         de: "shift",
@@ -1262,6 +1270,10 @@ WORDS.electricity = {
         nbl: "gas",
         dzg: "plain",
         maw: "plain",
+        co: "elektr",
+        csb: "elektr",
+        ab: "plain",
+        tyv: "plain",
       },
       family2: {
         am: "korent",
@@ -1674,5 +1686,9 @@ WORDS.electricity = {
     nbl: ["igezi", "iɡezi"],  // en.wiktionary igezi (Southern Ndebele), via kaikki.org Southern Ndebele dump "igezi noun class 1a — 1. coal gas 2. electricity. Borrowed from English gas." https://en.wiktionary.org/wiki/igezi; IPA: regular spelling, without tones like the row (amanzi /amanzi)
     dzg: ["wûni", "wúní"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "wûni wúní wîni n. 1 feu fire ... 2 électricité, courant electricity, power" https://www.webonary.org/dazaga/; IPA: dictionary transcription; same word as row's fire — source gives both senses (homonym lock)
     maw: ["laatiri", "laːtiri"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "laatiri English "light" and "electric" n 1 an electric torch, 'flashlight' ... 2 electricity, electric light" https://www.webonary.org/mampruli/; IPA: row orthography
+    co: ["elettricità", "elɛttritʃiˈta"],  // INFCOR (ADECEC) "elettricità eletricità ettricità | élèttricità | n.f. | électricité" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation élèttricità; ci=tʃi
+    csb: ["elektrika", "ɛlɛkˈtrika"],  // English Wiktionary (kaikki dump), Kashubian elektrika "elektrika noun: electricity /ɛ.lɛkˈtri.ka/" https://en.wiktionary.org/wiki/elektrika; IPA: Wiktionary pronunciation
+    ab: ["афымца", "afəmtsʰa"],  // Russian Wiktionary (kaikki ru dump), Abkhaz афымца "афымца noun: электричество" IPA: regular Abkhaz orthography: ы=ə, as in row амца amtsʰa
+    tyv: ["сайгылгаан", "sajɣɯlˈɣaːn"],  // Russian Wiktionary (kaikki ru dump), Tuvan сайгылгаан "сайгылгаан noun: физ. электричество" IPA: regular Tuvan orthography: ы=ɯ, intervocalic г=ɣ, final stress as row ужар uˈʒar
   }
 };

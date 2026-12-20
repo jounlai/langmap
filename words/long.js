@@ -627,6 +627,11 @@ WORDS.long = {
     tzh: "plain",
     guc: "plain",
     zap: "plain",
+    ami: "plain",
+    ja_oki: "nanka",
+    co: "dlongh",
+    dtp_kzj: "plain",
+    enq: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1228,5 +1233,10 @@ WORDS.long = {
     tzh: ["najt", "naht"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "largo adj naht; naht adj, adv alto, lejos, largo" https://archive.org/details/tzeltaldiccionario; IPA: ILV h is respelled j, as the row writes it (kʼajkʼ /kʼahkʼ)
     guc: ["miyoʼu", "mijoʔu"],  // Captain & Captain 2005, p. 75 (also p. 71) "largo, -ga adj. miyo'u. (grande adj. miyo'u.)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Row already writes miyoʼu /mijoʔu (in wüi miyoʼu). The same word means 'big' (the source gives both), so it needs a homonym lock if the big cell uses it.
     zap: ["ziuulaʼ", "ziuːlaʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "largo ziuula', nayu'la' [b.al.b], naziuula'" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel long, ʼ→ʔ (row guiibaʼ /ɡiːbaʔ)
+    ami: ["kakayaʼay", "kakajaʔaj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "kakayaʼay | root kakayaʼ | 長的" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: y=j, ʼ=ʔ; -ay adjective form like row kahengangay, fohecalay
+    ja_oki: ["ながさん", "naɡasaɴ"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "nagasaN ⓪ 形 長い。時間についても距離についてもいう。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization nagasaN (row adjectives -saɴ: ʔakasaɴ)
+    co: ["longu", "ˈloŋɡu"],  // INFCOR (ADECEC) "longu | lo.ngu | aghjettivu | long | long" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation lo.ngu
+    dtp_kzj: ["anaau", "anaau"],  // Kadazan dictionary (SIL Webonary 'kadazan') "naau long panjang anaau long panjang" https://www.webonary.org/kadazan/; IPA: regular orthography (a- adjective like row avasi, opuak)
+    enq: ["londe", "londe"],  // Enga dictionary (SIL Webonary 'enga') "londe lǒnde 1 adj long 2 adj tall 3 n length" https://www.webonary.org/enga/; IPA: regular orthography
   }
 };

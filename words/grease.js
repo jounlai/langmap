@@ -543,6 +543,8 @@ WORDS.grease = {
     kum: "ban",
     dzg: "plain",
     maw: "plain",
+    co: "crassus",
+    ja_oki: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1060,5 +1062,7 @@ WORDS.grease = {
     kum: ["май", "maj"],  // Russian Wiktionary (kaikki ruwiktionary dump), Kumyk entry 'май'; also English Wiktionary Kumyk 'май' = fat "май — масло; сало; жир (масляный, сальный, жировой) | мазь, смазка" IPA: Regular Kumyk Cyrillic orthography, monosyllable (row: ай /aj)
     dzg: ["kuranu", "kə̀rànʊ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "kuranu kə̀rànʊ́ n. graisse (de viande) fat (from meat)" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     maw: ["kpaam", "kpaːm"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "kpaam 1 similar ingyinwal pɛtruu n oil, grease, fat, ointment, petrol" https://www.webonary.org/mampruli/; IPA: row orthography
+    co: ["grassa", "ˈɡrassa"],  // INFCOR (ADECEC), entry grassa "grassa grassu — graisse; saindoux; Tessutu animale adiposu: grassa di porcu, di boie" https://adecec.net/infcor/; IPA: INFCOR pronunciation gra.ssa (stress on first syllable); vowels a only
+    ja_oki: ["あんだ", "ʔanda"],  // 国立国語研究所『沖縄語辞典』 data, entry ?aNda; index 脂肪 → ?aNda "?aNda 名 — 油。脂。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: ?=ʔ, N before d = n
   }
 };

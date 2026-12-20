@@ -557,6 +557,13 @@ WORDS.sing = {
     nhe: "plain",
     maw: "plain",
     urh: "plain",
+    ami: "plain",
+    ja_oki: "plain",
+    dtp_kzj: "plain",
+    enq: "plain",
+    her: "plain",
+    ab: "plain",
+    nch: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1075,5 +1082,12 @@ WORDS.sing = {
     nhe: ["huica", "ˈwika"],  // Wiktionary (en), Eastern Huasteca Nahuatl entry huica, via kaikki.org "huica verb — to sing." https://en.wiktionary.org/wiki/huica; IPA: Row orthography rule: hu = w, c before a = k, penultimate stress (hueyi /ˈweji, tlacua /ˈtɬakʷa)
     maw: ["yuum", "juːm"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "yuum 2 ... v to sing I da kyeoosi ma, n da naa n-zaali i soori, ni sufupeelli, ni yuuma" https://www.webonary.org/mampruli/; IPA: row orthography (y→j, double vowel→ː as in yuuri /juːri)
     urh: ["so", "so"],  // Webonary Urhobo–English dictionary "so 2 Intransitive Verb sing" https://www.webonary.org/urhobo/; IPA: row orthography (plain vowels; verbs as bare stems like eat=re)
+    ami: ["romadiw", "romaðiw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "romadiw | 唱歌 (also radiw 歌；唱歌)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: d=ð (cidal→tsiðal)
+    ja_oki: ["うたゆん", "ʔutajuɴ"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "?uta=juN ① 1.（他）歌う。声に節をつけて歌う。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization ?utajuN, ?=ʔ, N=ɴ
+    dtp_kzj: ["humozou", "humozou"],  // Kadazan dictionary (SIL Webonary 'kadazan') "humozou hozou (to) sing menyanyi" https://www.webonary.org/kadazan/; IPA: regular orthography as in row (z=z: zou)
+    enq: ["wee lenge", "weː leŋɡe"],  // Enga dictionary (SIL Webonary 'enga') "wee lenge v sing" https://www.webonary.org/enga/; IPA: row convention ee=eː, ng=ŋɡ (lenge 'eye' leŋɡe)
+    her: ["okuimbura", "okuimbura"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897), archive.org grammatikdesotji00viehuoft "okuimbura kuovanatje ... das Singen der Kinder; eimburiro, Plur. omaimburiro, S., Lied, Gesang; v. imbura." https://archive.org/details/grammatikdesotji00viehuoft; IPA: regular orthography, row infinitive oku- (okuzuva)
+    ab: ["ашәаҳәара", "aʃʷaħʷara"],  // Russian Wiktionary (kaikki ru dump), Abkhaz ашәаҳәара "ашәаҳәара verb: петь" IPA: regular orthography: шә=ʃʷ (row анышә anəʃʷ), (row аҳәара aħʷara)
+    nch: ["kuika", "ˈkʷika"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl kuika "kuika verb: to sing." https://en.wiktionary.org/wiki/kuika; IPA: regular orthography ku+V=kʷ (row kuakuaj kʷakʷah), penultimate stress
   }
 };

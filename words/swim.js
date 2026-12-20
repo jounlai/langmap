@@ -523,6 +523,8 @@ WORDS.swim = {
     guc: "plain",
     zap: "plain",
     dv: "plain",
+    co: "sneh",
+    ami: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1011,5 +1013,7 @@ WORDS.swim = {
     guc: ["ashuunajaa", "aʃuːnahaː"],  // Captain & Captain 2005, p. 79 "nadar v.intr. ashuunajaa, katünaa." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: sh→ʃ, j→h, double vowel long (row conventions)
     zap: ["rixuubaʼ", "ɾiʒuːbaʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "nadar rixuuba'" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: r→ɾ, x→ʒ (row xubaʼ /ʒubaʔ), double vowel long, ʼ→ʔ
     dv: ["ފެތުން", "fetun"],  // English – Maldives Dhivehi Dictionary "swim, v, fethun" https://archive.org/details/maldives_dictionary; IPA: Malé Latin th = ތ /t/. The -un gerund matches the row's ދިނުން /dinun.
+    co: ["nutà", "nuˈta"],  // INFCOR (ADECEC) s.v. nutà "nutà notà | nager | v.intrans. | nutà." https://infcor.adecec.net/; IPA: INFCOR pronunciation nutà. (final stress)
+    ami: ["midangoy", "miðaŋoj"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "midangoy | 詞根 dangoy | 秀姑巒阿美語 | 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: row rules d → ð, ng → ŋ, y → j
   }
 };

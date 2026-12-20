@@ -678,6 +678,7 @@ WORDS.root = {
     tzh: "plain",
     guc: "plain",
     dv: "plain",
+    co: "wrehds",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1326,5 +1327,6 @@ WORDS.root = {
     tzh: ["lojpʼ", "lohpʼ"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "lohp' s raiz; raiz f lohp'" https://archive.org/details/tzeltaldiccionario; IPA: ILV h→j /h/. pʼ is the ejective.
     guc: ["ourala", "ourala"],  // Captain & Captain 2005, p. 85 "raíz n.f. ourala." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Regular orthography
     dv: ["މޫ", "muː"],  // English – Maldives Dhivehi Dictionary "root, n, moo" https://archive.org/details/maldives_dictionary; IPA: Malé Latin oo = ޫ /uː/ (row ނޫ /nuː)
+    co: ["radica", "ˈradika"],  // INFCOR (ADECEC), entry radica; also en.wiktionary Corsican radica 'root' "radica radice — racine; BOTANICA. Parte di a pianta chì hè in a terra" https://adecec.net/infcor/; IPA: INFCOR pronunciation ra.dica (initial stress); vowels a/i only
   }
 };

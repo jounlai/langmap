@@ -541,6 +541,10 @@ WORDS.worm = {
     urh: "plain",
     dzg: "plain",
     nxq: "plain",
+    ty: "plain",
+    ja_oki: "plain",
+    ctu: "plain",
+    tsz: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1052,5 +1056,9 @@ WORDS.worm = {
     urh: ["udidẹ", "udidɛ"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "údídẹ :: earthworm"; IPA: Row rule ẹ=ɛ; tone accents dropped as the row does
     dzg: ["kuli", "kʊ́lɪ̀"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kuli2 ['kʊ́lɪ̀'] :: ver (m), chenille (f) | insecte"; IPA: Dictionary pronunciation field; same stem as the row's butterfly kuli-mallimi
     nxq: ["aiqbbeereefliq", "a˨˩bɯ˧ʐʅ˩˧li˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "aiqbbeereefliq ʔa²¹bɯ³³ʐʅ¹³li²¹ LQ 名 n 蚯蚓 earthworm, angleworm"; IPA: Dictionary IPA (the LQ variety form), tones converted; initial glottal stop left out as the row does (aigaiqssee /a˧ka˨˩zɯ˧)
+    ty: ["toʻe", "toʔe"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (CE *TOKE.1B) "CE.TOKE.1B | Toʔe | Ver de terre, vers intestinaux | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: phonemic Tahitian orthography
+    ja_oki: ["みみじ", "mimidʑi"],  // 国立国語研究所『沖縄語辞典』(1963, rev. 2001) data release, okinawa_01.xlsx p.378 "378 mimizi ⓪ 名 みみず。 (index okinawa_02: みみず〔蚯蚓〕 mimizi，→?amizi)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanisation mimizi (Shuri); zi written dʑi as in the row's 水 midʑi
+    ctu: ["motsoʼ", "motsoʔ"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "motso' s gusano • i motso'lel sus gusanos" https://archive.org/details/choldiccionarioed3; IPA: ' = saltillo ʔ, written ʼ in the row
+    tsz: ["karhasï", "kaɽasɨ"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "karhasï [kalasï] gusano, tejocote; (index) gusano karhasï" https://archive.org/details/purepechadiccionario; IPA: rh=ɽ, ï=ɨ as in the row (itsï iˈtsɨ); final ï is OCR'd as i* in the scan, the bracketed old spelling shows the same vowel
   }
 };

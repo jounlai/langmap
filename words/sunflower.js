@@ -434,6 +434,7 @@ WORDS.sunflower = {
     ar_tn: "other",
     so: "plain",
     om: "plain",
+    myv: "plain",
   },
   routes: {
     turn: {"color":"#ea580c","emoji":"🔄","en":"turns to the sun","ja":"太陽に向く","ko":"해를 향함","zh":"朝向太阳","yue":"向住太陽","vi":"hướng về mặt trời","th":"หันตามดวงอาทิตย์","id":"menghadap matahari","hi":"सूरज की ओर मुड़ता","de":"dreht sich zur Sonne","fr":"se tourne vers le soleil","it":"si volta verso il sole","es":"se gira al sol","pt":"volta-se para o sol","ru":"поворачивается к солнцу","uk":"повертається до сонця","ar":"يتّجه نحو الشمس","he":"פונה אל השמש","sw":"hugeuka kuelekea jua"},
@@ -814,5 +815,6 @@ WORDS.sunflower = {
     ar_tn: ["عباد الشمس", "ʕabbaːd ʃʃams"],  // Derja Ninja (Tunisian Arabic dictionary), search 'sunflower' "sunflowers — عَبَّادْ الشَّمْسْ 3abbad chams: 'I was gathering the sunflower seeds' كنت نجمع في حبات عباد الشمس" https://derja.ninja/search?search=sunflower&script=english; IPA: Vowelled spelling plus transliteration 3abbad chams: 3 = ʕ, geminate bb, ch = ʃ, and the article assimilates (ʃʃ)
     so: ["gabbaldaye", "ɡabːaldaje"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""gabbaldaye (/ha) n7-m sunflower"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule; geminate written Cː as in row (kalːuːn), y = j
     om: ["suufii", "suːfiː"],  // Comprehensive Oromo-English Dictionary (COED) ""suufii n 1 sunflower, plant or seed 2 wool"" https://archive.org/details/oromoo-coed; IPA: Qubee orthography: doubled vowels long
+    myv: ["чиньжарамо", "tɕinʲʒaramo"],  // Russian Wiktionary (kaikki ru dump), Erzya чиньжарамо "чиньжарамо noun: ботан. подсолнечник; подсолнух" IPA: regular Erzya orthography: ж=ʒ
   },
 };

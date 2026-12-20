@@ -615,6 +615,10 @@ WORDS.heavy = {
     pis: "habig",
     dzg: "plain",
     maw: "plain",
+    her: "plain",
+    ho: "plain",
+    ctu: "plain",
+    tsz: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1205,5 +1209,9 @@ WORDS.heavy = {
     pis: ["hevi", "hevi"],  // Jourdan & Maebiru 2002, Pijin trilingual cultural dictionary "hevi Variant: heve. stat. From: Eng. heavy. 1) heavy; lourd. Baeg ia hem hevi tumas" https://archive.org/details/pijindictionary; IPA: row orthography = IPA
     dzg: ["tikire", "tɪ́kɪ́rɛ̀"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "tikire tɪ́kɪ́rɛ̀ tikide adj. 1 lourd heavy 2 lent slow" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     maw: ["tibsa", "tibsa"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "tibsa ... v to be heavy, valuable, important Kugri la tibsa ni. The stone is heavy." https://www.webonary.org/mampruli/; IPA: row orthography; stative-verb citation like row good=vɛla
+    her: ["zeu", "zeu"],  // Kolbe 1883, An English-Herero Dictionary "Heavy, a. -Zeu: a heavy sheep, ondu ondeu; a heavy object, otyina otyizeu." https://archive.org/details/11646920bsb; IPA: adjective stem cited bare like the row's big nene, new pe
+    ho: ["metau", "metau"],  // A Dictionary of Police Motu (1961) "heavy: metau (also: light; not heavy: haraga, metau lasi)" https://archive.org/details/police-motu; IPA: phonemic orthography
+    ctu: ["al", "al"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "al adj pesado Wen al jini cuchAl." https://archive.org/details/choldiccionarioed3; IPA: phonemic orthography
+    tsz: ["kʼuetsapiti", "kʰʷetsapiti"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "k'uetsapiti pesado" https://archive.org/details/purepechadiccionario; IPA: kʼu+vowel = kʰʷ as in the row's sleep kʼuíni ˈkʰʷini
   }
 };

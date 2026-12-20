@@ -610,6 +610,9 @@ WORDS.feather = {
     kek: "plain",
     guc: "plain",
     zap: "plain",
+    gil: "plain",
+    ctu: "plain",
+    tsz: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1192,5 +1195,8 @@ WORDS.feather = {
     kek: ["kʼukʼum", "kʼukʼum"],  // ALMG, Vocabulario del idioma maya Qʼeqchiʼ (2004) "K'uk'um, k'uuk'um, rismal xul (sin.). Pluma. Xqamich' xk'uk'um li ak'ach. Arrancamos las plumas de chompipe." https://archive.org/details/vocabulario-del-idioma-maya-qeqchi; IPA: Regular ALMG orthography (kʼ ejective)
     guc: ["atüna", "atɨna"],  // Captain & Captain 2005, p. 83 "pluma n.f. atüna, amülira." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: ü→ɨ as in the row's wüin /wɨin
     zap: ["duubiʼ", "duːbiʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "pluma, la (del pájaro) duubi'" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel long, ʼ→ʔ
+    gil: ["buraeniman", "buɾaeniman"],  // Bingham 1908, A Gilbertese-English Dictionary "Bura'eniman, n. a feather. (cf. Bura'e, n. a hair; fur; feather.)" https://archive.org/details/gilberteseenglis0000bing; IPA: r=ɾ as in the row
+    ctu: ["tsutsel", "tsutsel"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "*tsutsel s 1. pluma de pajaro 2. pelo; (index) pluma f tsutsel, tsutsel mut (de ave)" https://archive.org/details/choldiccionarioed3; IPA: phonemic orthography. HOMONYM LOCK with hair
+    tsz: ["pʼunguari", "pʰuŋɡʷaɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "p'unguari [p'u,guari] pluma de ave" https://archive.org/details/purepechadiccionario; IPA: pʼ=pʰ; ng (old ,g) = ŋɡ; gu+a = ɡʷa like the row's kuini kʷini
   }
 };

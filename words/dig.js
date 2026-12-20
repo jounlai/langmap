@@ -564,6 +564,11 @@ WORDS.dig = {
     nxq: "plain",
     maw: "plain",
     ets: "plain",
+    co: "cavare",
+    ami: "plain",
+    ty: "plain",
+    gil: "plain",
+    myv: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1096,5 +1101,10 @@ WORDS.dig = {
     nxq: ["ddv", "dv̩˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "ddv 1 dv̩³³ COM 动 vt 1 挖 to dig"; IPA: Dictionary IPA, tones converted
     maw: ["gbi", "ɡbi"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "gbi v to dig"; IPA: Row rule gb=ɡb (gbisi /ɡbisi)
     ets: ["vo / se", "vo / se"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Vo, Se /vo/, /se/ v Dig"; IPA: Dictionary IPA for both forms
+    co: ["scavà", "skaˈva"],  // INFCOR (ADECEC) s.v. scavà "scavà | creuser; fouiller; extraire | v.trans. | PRUNUNCIA scavà" https://infcor.adecec.net/; IPA: INFCOR pronunciation scavà (final stress); row infinitives cantà /kanˈta/
+    ami: ["mikarkar", "mikarkar"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "mikarkar | 詞根 karkar | 秀姑巒阿美語 | 挖" https://e-dictionary.ilrdf.org.tw/; IPA: plain orthography; row verbs in mi- form (mipatay, minanom)
+    ty: ["ʻō", "ʔoː"],  // Lemaître via POLLEX-Online (OC.KOHO); Davies 1851 "OC.KOHO | ʔOo | Pieu pour enlever la bourre des cocos; enlever la bourre des cocos; creuser la terre verticalement, faire des trous dans la terre, bêcher | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: POLLEX writes long vowels doubled (ʔOo = ʻō); ʻ → ʔ, macron → ː as row
+    gil: ["kena", "kena"],  // Bingham, A Gilbertese-English Dictionary (1908) "Ke'na, v. t. to dig. / Ke'niken, v. i. to dig." https://archive.org/details/gilberteseenglis0000bing; IPA: regular orthography
+    myv: ["карамс", "karams"],  // ru.wiktionary карамс (эрзянский) via kaikki "карамс verb: ковырять; копать, прокопать; долбить, продолбить" https://kaikki.org/ruwiktionary/; IPA: Cyrillic letters mapped one-to-one; row infinitives in -мс unstressed (морамс /morams/)
   }
 };

@@ -577,6 +577,7 @@ WORDS.stand = {
     pnt: "steh",
     urh: "plain",
     tzh: "plain",
+    ab: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1111,5 +1112,6 @@ WORDS.stand = {
     pnt: ["στέκω", "ˈsteko"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr (id 10270) "στέκω [Ρήμα] ... στέκομαι ... Προέλευση: το μεσαιωνικό στέκω ... ἵστημι" https://linguapontica.gr/word/?id=10270; IPA: orthography; 1sg citation
     urh: ["mudia", "mudia"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "mudia v.t stand" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; bare verb like the row's eat=re, drink=da
     tzh: ["tejkʼanel", "tehkʼanel"],  // Diccionario tzeltal de Bachajón (SIL) "parar vt, vi 1. tehc'anel (estar de pie)" https://archive.org/details/tzeltaldiccionario; IPA: old SIL h = j /h/, c' = kʼ; -el form like the row's verbs
+    ab: ["агылара", "aɡəlara"],  // en.wiktionary агылара (Abkhaz), via kaikki.org "агылара verb — stand (cf. row амрагылара 'east', lit. sun-rising)"; IPA: Regular Abkhaz orthography (ы = ə), masdar in -ра like row ажәра aʒʷra
   }
 };

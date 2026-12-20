@@ -561,6 +561,11 @@ WORDS.fog = {
     guc: "plain",
     zap: "plain",
     dv: "plain",
+    ami: "plain",
+    ja_oki: "kiri",
+    co: "nebhos",
+    dtp_kzj: "plain",
+    her: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1087,5 +1092,10 @@ WORDS.fog = {
     guc: ["mannuuya", "manːuːja"],  // Captain & Captain 2005, p. 79 "neblina n.f. mannuuya." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Double consonant long (row mma /mːa), double vowel long, y→j
     zap: ["gupa", "ɡupa"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "neblina, la gupa" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography
     dv: ["ދުންފިނި", "dunfini"],  // English – Maldives Dhivehi Dictionary "fog, n, boadhunfini, dhunfini" https://archive.org/details/maldives_dictionary; IPA: Malé Latin dh = ދ /d/. Regular respelling into Thaana.
+    ami: ["carofacof", "tsarofatsof"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 (秀姑巒阿美語) "carofacof | 霧；輕霧" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: c=ts, other letters as written (cidal→tsiðal pattern; no d here)
+    ja_oki: ["霧", "tɕiɾi"],  // 国立国語研究所『沖縄語辞典』(1963, 2001 rev.) data (Shuri), okinawa_01/02.xlsx "索引: きり〔霧〕 ciri / 本文: ciri ① 名 霧。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary phonemic romanization ciri → tɕiɾi, row notation (月 tɕitɕi)
+    co: ["nebbia", "ˈnebbja"],  // INFCOR (Banca di dati di a lingua corsa, ADECEC) "nebbia | n.f. | PRUNUNCIA né.bbia | brouillard, brume | fog, mist" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation field né.bbia
+    dtp_kzj: ["gavun", "ɡavun"],  // Kadazan–Malay–English dictionary (SIL Webonary 'kadazan', Penampang Coastal Kadazan; matches row vaig 'water') "gavun mist, fog, (white) cloud awan, kabus ... I worry when I see the thick fog." https://www.webonary.org/kadazan/; IPA: regular orthography as in row (g=ɡ)
+    her: ["ombundu", "ombundu"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "ombundu, S., Nebel." https://archive.org/details/grammatikdesotji00viehuoft; IPA: regular orthography
   }
 };

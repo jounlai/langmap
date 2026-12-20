@@ -325,6 +325,7 @@ WORDS.economy = {
     tum: "plain",
     aa: "plain",
     aii: "household",
+    co: "household",
   },
   family2: {
     cs: "master",
@@ -602,6 +603,7 @@ WORDS.economy = {
         tum: "plain",
         aa: "plain",
         aii: "loan",
+        co: "loan",
       },
       family2: {
         cs: "own",
@@ -876,6 +878,7 @@ WORDS.economy = {
         tum: "plain",
         aa: "plain",
         aii: "econ",
+        co: "econ",
       },
       family2: {
         cs: "gospod",
@@ -1151,5 +1154,6 @@ WORDS.economy = {
     tum: ["vyachuma", "vjatʃuma"],  // en.wiktionary Tumbuka vyachuma (via kaikki.org) "vyachuma noun 'economy'" https://en.wiktionary.org/wiki/vyachuma; IPA: Row's orthography rule: ch=tʃ (chona tʃona), y=j (ya ja), other letters = IPA
     aa: ["maddur", "madˈdur"],  // en.wiktionary maddur (Afar), via kaikki.org Afar dump "maddur noun /madˈdur/ [mʌdˈdʊɾ] — economy" https://en.wiktionary.org/wiki/maddur; IPA: Wiktionary phonemic IPA /madˈdur/
     aii: ["ܐܩܘܢܘܡܝܐ", "ʔɪqoːnoːmiːjɑː"],  // English Wiktionary, Assyrian Neo-Aramaic entry ܐܩܘܢܘܡܝܐ, Standard [ʔɪqoːnoːmiːjɑː] "ܐܩܘܢܘܡܝܐ (noun): economy (system of production and distribution) [ʔɪqoːnoːmiːjɑː]" https://en.wiktionary.org/wiki/ܐܩܘܢܘܡܝܐ; IPA: Wiktionary pronunciation, written in row style [verifier: Confirmed as 'economy (system of production and distribution)'. The draft added a stress mark the source does not give and dropped the ʔ, which the row keeps (ܐ]
+    co: ["ecunumia", "ekunuˈmia"],  // INFCOR (ADECEC) "ecunumia economia econumia | écunumi.a | n.f. | économie | economy" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation écunumi.a
   }
 };

@@ -668,6 +668,9 @@ WORDS.grass = {
     urh: "plain",
     tzo: "plain",
     tzh: "plain",
+    ami: "plain",
+    to: "plain",
+    sce: "plain",
   },
   family2: {
     pt: "plain",
@@ -1306,5 +1309,8 @@ WORDS.grass = {
     urh: ["odi", "odi"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "odi2 n. grass" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography
     tzo: ["jobel", "hoɓel"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (1975), archive.org micro_IA41153030_0583 "hobel, n1d. grass, thatch. If a farmer carelessly leaves his hoe in the field ..." https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin's phonemic h = modern j /h/; b = ɓ as in the row (bak ɓak)
     tzh: ["ak", "ak"],  // Diccionario tzeltal de Bachajón (SIL) "zacate m ac; ac s paja, zacate; pasto m ac, swe'el chambahlam" https://archive.org/details/tzeltaldiccionario; IPA: old SIL c = k; the row leaves initial glottal stops out of IPA (ok /ok/)
+    ami: ["rengos", "rəŋos"],  // Amis Moedict (new-amis.moedict.tw): 蔡中涵大辭典, 吳明義阿美族語辭典, 方敏英字典, 學習詞表－秀姑巒阿美語 "rengos — 草，草叢 (Tsai); 草的總稱 (Wu); Fey: 'grass * the generic for small grass that grows near the ground'; 學習詞表－秀姑巒阿美語: 草" https://new-amis.moedict.tw/terms/rengos; IPA: Regular Amis orthography as used in the row (e→ə, ng→ŋ)
+    to: ["mohuku", "mohuku"],  // POLLEX-Online, MP *mahuku (Churchward, Cwd); en.wiktionary mohuku (Tongan) "Tongan Mohuku — Generic term for grass (Cwd); Wiktionary: mohuku 'grass, weeds'" https://pollex.org.nz/entry/mahuku/; IPA: Regular Tongan orthography, row writes plain letters
+    sce: ["osun", "oˈsuŋ"],  // en.wiktionary osun (Dongxiang): {{sce-IPA|osuŋ}}, Noun 'grass', from Proto-Mongolic *ebesün "osun — Pronunciation {{sce-IPA|osuŋ}}; Noun: grass. From Proto-Mongolic *ebesün, compare Mongolian өвс"; IPA: Phonemic form given in the Wiktionary pronunciation template (osuŋ); no stress mark given in the source [verifier: The word is confirmed, and the Wiktionary pronunciation template gives osuŋ. Every word of two or more syllables in this row marks final stress (usu uˈsu, mutun]
   }
 };

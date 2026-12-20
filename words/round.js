@@ -479,6 +479,13 @@ WORDS.round = {
     mam: "plain",
     tzh: "plain",
     guc: "plain",
+    ami: "plain",
+    ty: "plain",
+    gil: "plain",
+    lzz: "plain",
+    bxr: "plain",
+    ab: "plain",
+    mdf: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -917,5 +924,12 @@ WORDS.round = {
     mam: ["sewin", "sewin"],  // ALMG Diccionario bilingüe Mam (2010) "SEWIN || adj. Redondo. … me trae mi canasta redonda" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Regular row orthography
     tzh: ["wolol", "wolol"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "redondo adj nolol, sepel, wolol; wolol ve ser redondo (p. ej.: bola)" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography
     guc: ["lakayawaa", "lakajawaː"],  // Captain & Captain 2005, p. 85 "redondo, -da adj. lakayawaa, ko'oyowaa." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: y→j, double vowel long
+    ami: ["malimood", "malimooð"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 秀姑巒阿美語 "malimood | 詞根 limood | 秀姑巒阿美語 | 圓" https://e-dictionary.ilrdf.org.tw/; IPA: Amis orthography as row uses it (d → ð, oo kept as in row telook /təlook/)
+    ty: ["menemene", "menemene"],  // Lemaître, Lexique du tahitien contemporain, via POLLEX-Online (PN.MENE) "PN.MENE | Mene/mene | Rond, sphérique | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: regular Tahitian orthography, as row
+    gil: ["tobibi", "tobibi"],  // Bingham, A Gilbertese-English Dictionary (1908), archive.org "To'bibi, a. round; circular." https://archive.org/details/gilberteseenglis0000bing; IPA: regular orthography (no ti sequence)
+    lzz: ["მუგვალა", "muɡvala"],  // en.wiktionary მუგვალა (Laz) via kaikki "მუგვალა adj (mugvala): round, cylindrical" https://kaikki.org/dictionary/Laz/; IPA: Georgian-script letters mapped as the row does
+    bxr: ["түхэреэн", "tyxereːŋ"],  // ru.wiktionary түхэреэн (бурятский) via kaikki "түхэреэн adj: круглый" https://kaikki.org/ruwiktionary/; IPA: row rules ү → y, х → x, ээ → eː, final н → ŋ (тэмээн /temeːŋ/)
+    ab: ["акәымпыл", "akʼʷəmpʼəl"],  // ru.wiktionary акәымпыл (абхазский) via kaikki "акәымпыл adj: круглый" https://kaikki.org/ruwiktionary/; IPA: row letter mapping: кә → kʼʷ (акәац /akʼʷatsʰ/), ы → ə, п → pʼ (иҭабуп /itʰabupʼ/)
+    mdf: ["покаряв", "pokarʲav"],  // ru.wiktionary покаряв (мокшанский) via kaikki "покаряв adj: круглый; перен. полный, толстый" https://kaikki.org/ruwiktionary/; IPA: Cyrillic letters mapped by the row's rules (ря → rʲa as тядя /ˈtʲadʲa/)
   }
 };

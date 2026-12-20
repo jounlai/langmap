@@ -704,6 +704,9 @@ WORDS.man = {
     sco: "mann",
     li: "mann",
     inh: "plain",
+    ami: "plain",
+    dtp_kzj: "plain",
+    nch: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1383,5 +1386,8 @@ WORDS.man = {
     sco: ["man", "man"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'man' "man [man, unstressed mɔn & MN. mɪn] n. A man, a husband. pl. men [mɛn]" https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (stressed form)
     li: ["man", "man"],  // Limburgish Wiktionary (li.wiktionary), man (Algemein Gesjreve Limburgs) "'''man''' m (Nederlands: man, echtgenoot, mannetjesvogel) ... In de meiste Limburgse dijelekte weurt dit waord noets gebroek in de beteikenis "echgenoet"." https://li.wiktionary.org/wiki/man; IPA: Letter-for-sound spelling, as the row writes mam /mam, kat /kat
     inh: ["саг", "saɡ"],  // English Wiktionary (kaikki dump), Ingush entry 'саг' "саг (noun) — man" IPA: Same word and IPA as the row's own person cell саг /saɡ (one word for man and person)
+    ami: ["faʼinayan", "faʔinajan"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "faʼinayan | 雄性（動物）；男人" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ʼ=ʔ, y=j
+    dtp_kzj: ["kusai", "kusai"],  // Kadazan dictionary (SIL Webonary 'kadazan') "kusai male, man lelaki" https://www.webonary.org/kadazan/; IPA: regular orthography
+    nch: ["tlakatl", "ˈtɬakatɬ"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl tlakatl "tlakatl noun: man [tɬaːkatɬ]. From Classical Nahuatl tlacatl." https://en.wiktionary.org/wiki/tlakatl; IPA: Wiktionary pronunciation (row omits length)
   }
 };

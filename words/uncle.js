@@ -656,6 +656,12 @@ WORDS.uncle = {
     ar_gulf: "split",
     shy: "split",
     kek: "unknown",
+    co: "one",
+    enq: "split",
+    mdf: "unknown",
+    tyv: "unknown",
+    gag: "split",
+    nch: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1254,5 +1260,11 @@ WORDS.uncle = {
     ar_gulf: ["عم", "ʕamm"],  // Feghali, Gulf Arabic (2008), glossary "ʕamm عم n. (pl. ʔaʕmaam) paternal uncle; father-in-law; (maternal:) xaal ... maternal uncle" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali ʕamm; paternal side as in ar عم /ʕamm/
     shy: ["ɛemmi", "ʕəmːi"],  // fr.wiktionary, entries 'ɛemmi' and 'xali' (chaoui) "ɛemmi — Oncle. / xali — Oncle du côté de la mère. (map shows father's brother ɛemmi; note: maternal xali)" https://fr.wiktionary.org/wiki/ɛemmi; IPA: Row rule ɛ = ʕ, e = ə, doubled = ː (row aɛeddis /aʕədːis/)
     kek: ["ikan", "ikan"],  // WOLD, Qʼeqchiʼ vocabulary, meaning 'the uncle' "Qeqchi | the uncle | ikan | i k a n | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/34; IPA: WOLD segments i k a n
+    co: ["ziu", "ˈtsiu"],  // INFCOR (ADECEC) "ziu | zi.u | n.m. | oncle | Fratellu di u babbu o di a mamma." https://www.adecec.net/infcor/; IPA: INFCOR pronunciation zi.u; z=ts as in row zitellu tsiˈtellu
+    enq: ["apange", "apaŋɡe"],  // Enga dictionary (SIL Webonary 'enga') "apange n 1 maternal uncle 2 the daughter of a man's sister (takange = 1 father 2 paternal uncle)" https://www.webonary.org/enga/; IPA: row convention ng=ŋɡ
+    mdf: ["щеня", "ʃtʃəˈnʲæ"],  // English Wiktionary (kaikki dump), Moksha щеня "щеня noun: maternal uncle /ʃt͡ʃəˈnʲæ/" IPA: Wiktionary pronunciation
+    tyv: ["даай", "daːj"],  // Russian Wiktionary (kaikki ru dump), Tuvan даай "даай noun: дядя" IPA: regular orthography: as in row дээр deːr
+    gag: ["amuca", "amuˈdʒa"],  // Russian Wiktionary (kaikki ru dump), Gagauz амуӂа "амуӂа noun: дядя (по линии отца)" IPA: Cyrillic ӂ = Latin c = dʒ (row koca koˈdʒa)
+    nch: ["tlatsi", "ˈtɬatsi"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl tlatsi "tlatsi noun: uncle." https://en.wiktionary.org/wiki/tlatsi; IPA: regular orthography, penultimate stress
   },
 };

@@ -800,6 +800,7 @@ WORDS.thumb = {
     rbb: "plain",
     afb: "ibham",
     bci: "plain",
+    dtp_kzj: "plain",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1558,5 +1559,6 @@ WORDS.thumb = {
     rbb: ["kənuma", "kənuma"],  // IDS via Lexibank ids, Rumai (Austroasiatic Palaungic set) "Rumai | thumb | kə.55 nu.412 ma.412 (cf. finger kə.55 nu.412 tai.51)" https://ids.clld.org/; IPA: IDS phonemic transcription; tone numbers dropped and syllables joined because the row writes no tones and joins compounds (kaduŋmuh, poŋkanɔh). Note: the IDS Rumai transcription leaves out some final glottal stops that the row's source writes (fire ŋai vs the row's ŋaiɁ)
     afb: ["إبهام", "ʔibhaːm"],  // Feghali, Gulf Arabic (2008), lexicon ""ʔibhaam إبهام n. (pl. ʔabaahim) thumb"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription ʔibhaam
     bci: ["kokotre", "kokotre"],  // fr.wiktionary 'kokotre' (Baoulé), via kaikki.org "Nom commun: Pouce, gros orteil." https://fr.wiktionary.org/wiki/kokotre; IPA: row orthography rule (plain letters)
+    dtp_kzj: ["mohoing do tuntuuʼ", "mohoiŋ do tuntuuʔ"],  // Kadazan dictionary (SIL Webonary 'kadazan') "mohoing do tuntuu' mohoing thumb ibu jari ... His thumb's nail is long." https://www.webonary.org/kadazan/; IPA: row orthography ng=ŋ, ʼ=ʔ
   },
 };

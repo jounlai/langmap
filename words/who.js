@@ -699,6 +699,8 @@ WORDS.who = {
     tzh: "plain",
     guc: "plain",
     zap: "plain",
+    gil: "plain",
+    ho: "sai",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1364,5 +1366,7 @@ WORDS.who = {
     tzh: ["machʼa", "matʃʼa"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "quien pron interr ¿mach'a?; mach'a 1. pron rel quien, alguien" https://archive.org/details/tzeltaldiccionario; IPA: chʼ→tʃʼ as in the row
     guc: ["jarai", "harai"],  // Captain & Captain 2005, p. 84 "quién pron. jarai, jaralü." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: j→h as in the row. It differs from five jaʼrai, which has a glottal stop.
     zap: ["tu", "tu"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "quién ¿tu? [a]" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography
+    gil: ["antai", "ansai"],  // Bingham 1908, A Gilbertese-English Dictionary (archive.org gilberteseenglis0000bing) "An'tai, pron. who?" https://archive.org/details/gilberteseenglis0000bing; IPA: Gilbertese ti = [si] as in the row (tina ˈsina, atibu aˈsibu)
+    ho: ["daika", "daika"],  // A Dictionary of Police Motu (1961) "Who?: Daika? / who (relative): ia" https://archive.org/details/police-motu; IPA: phonemic orthography; interrogative form, not the relative ia
   }
 };

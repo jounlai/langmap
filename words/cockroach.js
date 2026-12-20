@@ -515,6 +515,8 @@ WORDS.cockroach = {
     sco: "plain",
     kea: "barata",
     tzh: "plain",
+    co: "plain",
+    ty: "plain",
   },
   family2: {
     fr: "latin",
@@ -986,5 +988,7 @@ WORDS.cockroach = {
     sco: ["black-gollach", "blak ˈɡɔləx"],  // Scots Online Dictionary (A. Eagle), English–Scots search 'cockroach' (gollach entry) "gollach [ˈgɔləx, ˈgol-, ˈgʌl-] n. An insect such as a beetle or earwig. Compounds and phrases etc.: black-gollach : The cockroach Blatta orientalis." https://www.scots-online.org/dictionary/english_scots.php; IPA: gollach from the dictionary IPA; black as the row already writes it (black=black /blak)
     kea: ["baráta", "baˈɾatɐ"],  // Portuguese Wiktionary (pt.wiktionary), baráta (Cabo-verdiano); ru.wiktionary таракан gives kea=baráta "={{-kea-}}= ==Substantivo== '''baráta''' # (inseto) barata. Etimologia: do português barata" https://pt.wiktionary.org/wiki/bar%C3%A1ta; IPA: ALUPEC spelling: the accent marks stress, single r = ɾ, final a = ɐ as in the row's nouns (kósta /ˈkɔstɐ)
     tzh: ["pewal", "pewal"],  // Diccionario tzeltal de Bachajón (SIL) "cucaracha f pewal (insecto)" https://archive.org/details/tzeltaldiccionario; IPA: regular orthography
+    co: ["calvellu", "kalˈvellu"],  // INFCOR (ADECEC) s.v. calvellu "calvellu calvese | blatte, cafard | cockroach | n.m. | calvé.llu" https://infcor.adecec.net/; IPA: INFCOR pronunciation calvé.llu (stressed closed é)
+    ty: ["popoti", "popoti"],  // Lemaître via POLLEX-Online (EP.POTI.2); Davies "EP.POTI.2 | Po/poti | Cancrelat ou ravet (Periplaneta americana) … esp. Indian cockroach (Dvs)." https://pollex.org.nz/language/tahitian/; IPA: regular orthography
   },
 };

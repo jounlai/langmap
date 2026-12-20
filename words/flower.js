@@ -683,6 +683,10 @@ WORDS.flower = {
     kaa: "gul",
     tzo: "plain",
     kek: "plain",
+    ami: "plain",
+    ty: "plain",
+    to: "plain",
+    rup: "flos",
   },
   family2: {
     ku: "gul",
@@ -1336,5 +1340,9 @@ WORDS.flower = {
     kaa: ["gúl", "ɡyl"],  // Russian Wiktionary, цветок, translations table "|kaa=[[guʻl]] (1994 Latin spelling; gúl in the current alphabet the row uses)" IPA: regular Karakalpak Latin ú = /y/ (row kún /kyn)
     tzo: ["nich", "nitʃ"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'the flower' "ZinacantanTzotzil | the flower | nich | n i tʃʰ" https://wold.clld.org/vocabulary/33; IPA: WOLD segments; aspiration not marked in row. (Tzeltal row has nichim)
     kek: ["atzʼum", "atsʼum"],  // WOLD, Qʼeqchiʼ vocabulary, meaning 'the flower' "Qeqchi | the flower | atz'um | a tsʼ u m (also uutz'u'uj)" https://wold.clld.org/vocabulary/34; IPA: WOLD segments a tsʼ u m; row tzʼ = /tsʼ/ (tzʼik /tsʼik/)
+    ami: ["falo", "falo"],  // Amis Moedict: 吳明義阿美族語辭典 (秀姑巒阿美語); 原住民族語言線上辭典; 學習詞表－馬蘭阿美語 "falo — 秀姑巒阿美語: 花，花卉 (Wu); kahengangay a falo 紅花; ILRDF: 花 — Macelak to ko nipalomaan ni kaka a falo 'the flowers my sister planted have bloomed'. (Same form also means 'eight'; the sources give both senses.)" https://new-amis.moedict.tw/terms/falo; IPA: Regular Amis orthography
+    ty: ["tiare", "tiaɾe"],  // POLLEX-Online, PN *tiale (Lemaître, Lmt) "Tahitian Tiare — Fleurs; "tiaré": tiare tahiti ou tiare maa`ohi (Gardenia tahitensis) (Lmt)" https://pollex.org.nz/entry/tiale/; IPA: Regular Tahitian orthography (r→ɾ)
+    to: ["matala", "matala"],  // POLLEX-Online, PN *ma-tala.a (Churchward, Cwd) "Tongan Matala — Come off, come away, separated, to be; to flower, come out in full bloom, open; flower (Cwd)" https://pollex.org.nz/entry/ma-tala.a/; IPA: Regular Tongan orthography
+    rup: ["floari", "ˈflo̯ari"],  // en.wiktionary floari (Aromanian), via kaikki.org; 'flower' translation table "floari noun (feminine) — flower. Inherited from Latin flōrem; compare Romanian floare"; IPA: Regular Aromanian orthography; oa diphthong written like row beari ˈbe̯ari
   }
 };

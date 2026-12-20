@@ -570,6 +570,7 @@ WORDS.rope = {
     mam: "plain",
     tzh: "plain",
     zap: "plain",
+    gag: "plain",
   },
   family2: {
     tl: "calis",
@@ -1112,5 +1113,6 @@ WORDS.rope = {
     mam: ["aqwil", "aqwil"],  // ALMG Diccionario bilingüe Mam (2010); ALMG Vocabulario Mam (2003) "2010: 'AQWIL || Lazo s. Lazo. Cuerda que se utiliza para amarrar diversas cosas'; 2003: 'Lazo. Aqul, aqwil, saqb'aq.'" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Regular row orthography (q = uvular stop, as in row qan)
     tzh: ["chʼajan", "tʃʼahan"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "ch'ajan s lazo, cuerda, reata; mecate m chi, ch'ajan" https://archive.org/details/tzeltaldiccionario; IPA: chʼ→tʃʼ as in the row's chʼichʼ. ILV h→j /h/.
     zap: ["doo", "doː"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "mecate, el doo; cuerda, la doo; suelta la cuerda rudii doo" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel long
+    gag: ["ip", "ip"],  // en.wiktionary ip (Gagauz), via kaikki.org "ip /ip/ noun — string, any fiber long, thin, and flexible, thread; rope, yarn, cord. From Proto-Turkic *yïp"; IPA: Wiktionary IPA /ip/
   }
 };

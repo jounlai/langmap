@@ -561,6 +561,9 @@ WORDS.bite = {
     sm: "plain",
     tzo: "plain",
     szl: "plain",
+    ja_oki: "plain",
+    co: "mordere",
+    to: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1079,5 +1082,8 @@ WORDS.bite = {
     sm: ["ʻati", "ʔati"],  // Pratt 1911, Grammar & Dictionary of the Samoan Language, via POLLEX source 46 "Samoan | ʔAti | Bite, nip v" https://pollex.org.nz/source/46/; IPA: row writes ʻ as /ʔ/ (ʻai /ʔai/)
     tzo: ["tiʼ", "tiʔ"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'to bite' "ZinacantanTzotzil | to bite | ti7 | t i ʔ (also tzak 'grab with teeth')" https://wold.clld.org/vocabulary/33; IPA: WOLD segments t i ʔ; written ʼ for glottal stop as in row (voʼ /voʔ/). Source is Zinacantán dialect
     szl: ["gryzać", "ˈɡrɪzatɕ"],  // en.wiktionary (Silesian) via kaikki.org dump, entry 'gryzać' "gryzać — verb: to bite. IPA /ˈɡrɪ.zat͡ɕ/. Inherited from Proto-Slavic *gryzati." https://en.wiktionary.org/wiki/gryzać; IPA: IPA stated in source, written in row style (tɕ without tie, no syllable dot)
+    ja_oki: ["くーゆん", "kuːjuɴ"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "kuu=juN ⓪ 他 1.かみ付く。?iNnu Qcu～.犬が人にかみ付く。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization kuujuN
+    co: ["morde", "ˈmɔrde"],  // INFCOR (ADECEC) "morde morda | mò.rde | v.trans. | mordre | Intaccà cù i denti ... stu cane morde." https://www.adecec.net/infcor/; IPA: INFCOR pronunciation mò.rde (ò open, row focu ˈfɔku)
+    to: ["uʻu", "uʔu"],  // Churchward, Tongan Dictionary (1959) via POLLEX (PN.UQU) "Uʔu (trans. ʔuu/si-a) | To bite | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: phonemic orthography, ʻ=ʔ (row faʻē faʔeː)
   }
 };

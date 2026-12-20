@@ -645,6 +645,10 @@ WORDS.die = {
     nxq: "plain",
     maw: "plain",
     ets: "plain",
+    ho: "acay",
+    ctu: "plain",
+    tsz: "plain",
+    cab: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1262,5 +1266,9 @@ WORDS.die = {
     nxq: ["shee", "ʂʅ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "shee 1 ʂʅ³³ COM 1 动 vi 死 to die (general term)"; IPA: Dictionary IPA, tones converted
     maw: ["kpi", "kpi"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "kpi ... v to die"; IPA: Transparent row orthography
     ets: ["bieya / ghu", "bieja / ɣu"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Bieya / Ghu /bieja/, /ɣu/ v Die"; IPA: Dictionary IPA for both forms
+    ho: ["mase", "mase"],  // A Dictionary of Police Motu (1961) "die, to: mase" https://archive.org/details/police-motu; IPA: phonemic orthography
+    ctu: ["chämel", "tʃɨmel"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "chAmel 1. vi morir An mi' chAmel ... ; (index) morir vi chAmel; sajtel (Tila)" https://archive.org/details/choldiccionarioed3; IPA: the dictionary's A is ä = ɨ; -el verbal noun like the row's sleep wäyel wɨjel
+    tsz: ["uarhini", "waɽini"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "uarhini [ualini] morir" https://archive.org/details/purepechadiccionario; IPA: -ni infinitive like the row's eat tʼireni; u=w, rh=ɽ
+    cab: ["ouwe", "ouwe"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "Ouwe (ou-we), v. die, v. morir, v. / Ouwe (ou-we), v. decease, v. morir, v." https://archive.org/details/garudia; IPA: phonemic orthography; bare verb stem like the row's drink ata
   }
 };

@@ -621,6 +621,11 @@ WORDS.sit = {
     dzg: "plain",
     maw: "plain",
     urh: "plain",
+    to: "nofo",
+    ty: "plain",
+    ja_oki: "plain",
+    ho: "plain",
+    tsz: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1213,5 +1218,10 @@ WORDS.sit = {
     dzg: ["muši", "mʊ̀ʃɪ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "muši mʊ̀ʃɪ́ miši 1 v.1 rester, s'asseoir sit, stay" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     maw: ["zi", "zi"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "zi 1 ... v 1 to sit Ti na zi la surimm. We are still sitting quietly." https://www.webonary.org/mampruli/; IPA: row orthography (phonemic; row eat=di /di)
     urh: ["kidia", "kidia"],  // Webonary Urhobo–English dictionary "kidia (tidia) (chidia) :: sit" https://www.webonary.org/urhobo/; IPA: row orthography
+    to: ["nofo", "nofo"],  // Churchward 1959, Tongan Dictionary, via POLLEX (OC *NOFO); also Mariner 'Fucca-nofo: to seat, or cause to sit' "OC.NOFO | Nofo | Sit, dwell | (Cwd)" https://pollex.eva.mpg.de/language/tongan/; IPA: phonemic Tongan orthography, as in the row
+    ty: ["pārahi", "paːɾahi"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (NP *PAALASI) "NP.PAALASI | Paarahi | Etre assis, s'asseoir; habiter, demeurer | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: Lemaître's doubled vowel = macron long vowel (row: pātiri paːtiɾi); r=ɾ
+    ja_oki: ["ゐゆん", "ijuɴ"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_02.xlsx (標準語→沖縄語) p.713 "713 すわる 〔座る〕 'ijuN，→hwisjamaNci" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary 'ijuN: ' marks a vowel onset without glottal stop (vs ?), so no ʔ; -uN = -uɴ like the row's かぬん kanuɴ
+    ho: ["helai", "helai"],  // A Dictionary of Police Motu (1961) "sit, to: helai, helai diho" https://archive.org/details/police-motu; IPA: phonemic orthography
+    tsz: ["uaxakani", "waʃakani"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "uaxakani [uasakani] sentarse" https://archive.org/details/purepechadiccionario; IPA: u=w, x=ʃ; -ni infinitive as in the row
   }
 };

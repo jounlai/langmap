@@ -626,6 +626,11 @@ WORDS.wing = {
     yua: "plain",
     krc: "kanat",
     tzo: "plain",
+    ja_oki: "plain",
+    co: "ala",
+    dtp_kzj: "plain",
+    enq: "plain",
+    lzz: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1222,5 +1227,10 @@ WORDS.wing = {
     yua: ["xiikʼ", "ʃìːkʼ"],  // en.Wiktionary xiikʼ (Yucatec Maya) + English 'wing' translation table ""xiikʼ … (anatomy) armpit; wing"; IPA /ʃìːkʼ/" https://en.wiktionary.org/wiki/xiikʼ; IPA: Wiktionary IPA (row uses tone grave elsewhere, e.g. tàːl)
     krc: ["къанат", "qaˈnat"],  // ru.Wiktionary къанат (Карачаево-балкарский) ""къанат — крыло (в разн. знач.)"" IPA: къ = /q/, final stress; matches row's къанатлы /qanatˈlɯ/ 'bird'
     tzo: ["xikʼ", "ʃikʼ"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'the wing' "ZinacantanTzotzil | the wing | shik’ | ʃ i kʼ" https://wold.clld.org/vocabulary/33; IPA: WOLD segments ʃ i kʼ; row writes /ʃ/ as x (yox /joʃ/)
+    ja_oki: ["はにげー", "haniɡeː"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "hanigee ① 名 羽がい。両翼の付け根の骨の部分。また,転じて翼全体。 (索引 つばさ〔翼〕 hanigee)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization hanigee
+    co: ["ala", "ˈala"],  // INFCOR (ADECEC) "ala | a.la | n.f. | aile | wing | Organu chì permette à certi animali (acelli ...) di movesi per aria" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation a.la
+    dtp_kzj: ["pahapaʼ", "pahapaʔ"],  // Kadazan dictionary (SIL Webonary 'kadazan') "pahapa' wing sayap" https://www.webonary.org/kadazan/; IPA: row orthography ʼ=ʔ (kudaʼ)
+    enq: ["papa", "papa"],  // Enga dictionary (SIL Webonary 'enga') "papa 1 pǎpa n 1 wing 2 fin" https://www.webonary.org/enga/; IPA: regular orthography (row omits tone)
+    lzz: ["მსვა", "msva"],  // English Wiktionary (kaikki dump), Laz მსვა "მსვა (msva) noun: leaf of corn; wing (of birds and insects). Inherited from Proto-Georgian-Zan *swe- 'wing, feather'" https://en.wiktionary.org/wiki/მსვა; IPA: regular Georgian-script orthography
   }
 };

@@ -671,6 +671,9 @@ WORDS.belly = {
     dzg: "plain",
     nxq: "plain",
     maw: "plain",
+    ami: "tian",
+    ja_oki: "plain",
+    lzz: "plain",
   },
   family2: {
     es: "plain",
@@ -1329,5 +1332,8 @@ WORDS.belly = {
     dzg: ["kiši", "kɪ́ʃɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kiši1 ['kɪ́ʃɪ́'] :: ventre, abdomen | salle, pièce"; IPA: Dictionary pronunciation field
     nxq: ["ddvqmei", "dv̩˨˩me˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "ddvqmei dv̩²¹me³³ COM 名 n 肚子，腹部 abdomen, belly, gut"; IPA: Dictionary IPA, tones converted
     maw: ["puuri", "puːri"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "puuri 1 n 1 belly, stomach (internal)"; IPA: Row rule: double vowel=ː
+    ami: ["tiyad", "tijað"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "tiyad | tiyad | 秀姑巒阿美語 | 肚子" https://e-dictionary.ilrdf.org.tw/; IPA: row rules y → j, d → ð
+    ja_oki: ["わた", "wata"],  // 国立国語研究所『沖縄語辞典』データ集, p.593 'wata; p.207 hara "'wata ⓪ 名 1.腹。～nu 'januN.腹が痛い。 / hara 腹。普通は'wataという。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary 'w = plain w with no glottal stop, as row man 'wikiga → wikiɡa
+    lzz: ["ქორბა", "kʰorba"],  // en.wiktionary ქორბა (Laz) via kaikki "ქორბა noun /ˈkʰɔɾbɑ/: belly, tummy, stomach; craw of birds" https://kaikki.org/dictionary/Laz/; IPA: Wiktionary /ˈkʰɔɾbɑ/, written in the row's broad style (ქ → kʰ, r)
   }
 };

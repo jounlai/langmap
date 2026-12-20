@@ -614,6 +614,9 @@ WORDS.breast = {
     urh: "plain",
     tzo: "plain",
     tzh: "plain",
+    co: "plain",
+    ami: "susu",
+    ja_oki: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1202,5 +1205,8 @@ WORDS.breast = {
     urh: ["evie", "evie"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "evie n. breast" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography (cf. the row's milk = ameivie)
     tzo: ["chuʼil", "tʃuʔil"],  // Laughlin, The Great Tzotzil Dictionary (1975) "čuʔil, n3a. breast, udder. Čabal sčuʔilal. She has no milk." https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin's phonemic č = ch /tʃ/, ʔ = ʼ; absolute -il form like the row's chikinil
     tzh: ["chuʼ", "tʃuʔ"],  // Diccionario tzeltal de Bachajón (SIL) "seno m = chu' su seno schu'" https://archive.org/details/tzeltaldiccionario; IPA: regular orthography; ' = ʔ
+    co: ["puppa", "ˈpuppa"],  // INFCOR (ADECEC), entry puppa "puppa puppula — sein; ANATUMIA. Tetta di a donna: u ciucciu sughje a puppa di a mamma" https://adecec.net/infcor/; IPA: INFCOR pronunciation pu.ppa; vowels u/a only
+    ami: ["coco", "tsotso"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s); en.wiktionary Amis coco 'breast' "coco — 乳房。Tata'ang ko coco no ciwawaay a fafahiyan. 有小孩的婦女乳房很大。" https://amis.moedict.tw/s/coco.json; IPA: Row orthography rule: c=ts, o=o (row waco /watso)
+    ja_oki: ["ちーぶっくゎ", "tɕiːbukkʷa"],  // 国立国語研究所『沖縄語辞典』 data, entry ciibuQkwa "ciibuQkwa 名 — 乳房。盛りあがった乳。おっぱい。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: c=tɕ, ii=iː, Q=gemination, kw=kʷ
   }
 };

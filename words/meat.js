@@ -726,6 +726,8 @@ WORDS.meat = {
     mam: "plain",
     tzh: "plain",
     guc: "plain",
+    her: "nyama",
+    nch: "plain",
   },
   family2: {
     tl: "caro",
@@ -1432,5 +1434,7 @@ WORDS.meat = {
     mam: ["chibʼaj", "tʃiɓaχ"],  // ALMG Vocabulario Mam (2003); ALMG Diccionario bilingüe Mam (2010) "2003: 'Carne. Chib'aj. La carne que compré es grasosa.'; 2010: 'CHI'B'AJ || s. Carne. Nombre general para todas las clases de carnes'" https://archive.org/details/vocabulario-mam; IPA: Row orthography: ch→tʃ, bʼ→ɓ, j→χ. The 2010 dictionary spells it chiʼbʼaj.
     tzh: ["bakʼet", "ɓakʼet"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "baq'uet s carne, pulpa; carne f 1. baq'uet (pulpa)" https://archive.org/details/tzeltaldiccionario; IPA: ILV q'u→kʼ. b→ɓ as in the row's bak /ɓak.
     guc: ["asalaa", "asalaː"],  // Captain & Captain 2005, p. 63 "carne n.f. e'iruku, asalaa. (cuerpo n.m. e'iruku)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Double vowel long. asalaa is used because the dictionary also glosses eʼiruku as 'body', so asalaa is the food-meat word.
+    her: ["onyama", "oɲama"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "onjama, S., Fleisch." https://archive.org/details/grammatikdesotji00viehuoft; IPA: Viehe nj = modern ny = /ɲ/ (row onyara oɲara)
+    nch: ["nakatl", "ˈnakatɬ"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl nakatl "nakatl noun: meat" https://en.wiktionary.org/wiki/nakatl; IPA: regular orthography tl=tɬ, penultimate stress
   }
 };

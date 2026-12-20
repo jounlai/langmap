@@ -726,6 +726,12 @@ WORDS.road = {
     pcd: "camminus",
     xmf: "plain",
     dzg: "plain",
+    ty: "plain",
+    ja_oki: "miti",
+    ho: "zalan",
+    ctu: "beeh",
+    tsz: "plain",
+    cab: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1439,5 +1445,11 @@ WORDS.road = {
     pcd: ["quémin", "kemɛ̃"],  // French Wiktionary (kaikki frwiktionary dump), Picard entry 'quémin' "quémin \kemɛ̃\ — Chemin." https://fr.wiktionary.org/wiki/quémin; IPA: fr.wiktionary pronunciation \kemɛ̃\
     xmf: ["ზა", "za"],  // English Wiktionary (kaikki dump), Mingrelian entry 'ზა' "ზა (noun) — road" https://en.wiktionary.org/wiki/ზა; IPA: Regular Georgian-script reading ზ=/z/, ა=/a/
     dzg: ["torowo", "tɔ̀rɔ̀wɔ́"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "torowo tɔ̀rɔ̀wɔ́ torowe n. 1 chemin, route road, route, way" https://www.webonary.org/dazaga/; IPA: dictionary transcription
+    ty: ["ʻēʻa", "ʔeːʔa"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (PN *HEKE-GA) "PN.HEKE-GA | ʔEeʔa | Chemin, sentier, escalier | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: doubled vowel = long ē; ʻ=ʔ
+    ja_oki: ["道", "mitɕi"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_01.xlsx p.368 "368 mici ① 名、接尾 1.道。道路。 2.人の行なうべき道。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary mici; c=tɕ
+    ho: ["dala", "dala"],  // A Dictionary of Police Motu (1961) "road: dala / path: dala" https://archive.org/details/police-motu; IPA: phonemic orthography
+    ctu: ["bij", "ɓih"],  // Aulie & Aulie, Diccionario Ch'ol (SIL, Serie Mariano Silva y Aceves 121, 3rd ed.), archive.org choldiccionarioed3 "bij s camino; (index) camino m bij • camino real colem bij" https://archive.org/details/choldiccionarioed3; IPA: b=ɓ, j=h as in the row (tsijib tsihiɓ)
+    tsz: ["xanharu", "ʃaŋaɾu"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "xanharu [sa,aru] camino, calle; (index) camino xanharu, ambokuta" https://archive.org/details/purepechadiccionario; IPA: x=ʃ, nh=ŋ as in the row (anhatapu aŋaˈtapu)
+    cab: ["rodu", "ɾodu"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "rodu (ro-du), n. road, n. camino, n." https://archive.org/details/garudia; IPA: r=ɾ as in the row
   }
 };

@@ -581,6 +581,12 @@ WORDS.fruit = {
     nhe: "plain",
     urh: "plain",
     tzh: "plain",
+    ami: "plain",
+    ja_oki: "plain",
+    dtp_kzj: "plain",
+    enq: "plain",
+    bxr: "yemis",
+    lbe: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1129,5 +1135,11 @@ WORDS.fruit = {
     nhe: ["cuatlahcayotl", "kʷatɬahˈkajotɬ"],  // English Wiktionary, Eastern Huasteca Nahuatl entry cuatlahcayotl (kaikki.org dump) "cuatlahcayotl (noun): fruit." https://en.wiktionary.org/wiki/cuatlahcayotl; IPA: regular Huasteca Nahuatl orthography (cu=kʷ, tl=tɬ, h=h), penultimate stress as row's tlacua /ˈtɬakʷa
     urh: ["omamọ", "omamɔ"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "omámọ1 n. fruit" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography, ọ = ɔ; tone marks dropped as in the row
     tzh: ["sit teʼ", "sit teʔ"],  // Diccionario tzeltal de Bachajón (SIL) "fruta f sit te' dio fruta sitin, la yac' sit" https://archive.org/details/tzeltaldiccionario; IPA: regular orthography
+    ami: ["heci^", "hətsiʔ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "heci^ | （植物的）果實" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: e=ə, c=ts, ^=ʔ (row soleda^→soləðaʔ)
+    ja_oki: ["ないむん", "naimuɴ"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "naimuN ⓪ 名 「なりもの」に対応する。果実。くだもの。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization naimuN, N=ɴ (row kanuɴ)
+    dtp_kzj: ["tuvaʼ", "tuvaʔ"],  // Kadazan dictionary (SIL Webonary 'kadazan') "tuva' uva' fruit buah" https://www.webonary.org/kadazan/; IPA: row orthography ʼ=ʔ
+    enq: ["dii", "diː"],  // Enga dictionary (SIL Webonary 'enga'; matches row ipa 'water', endangi 'mother') "dii dii n 1 fruit 2 seed 3 nut 4 grain 5 blossom" https://www.webonary.org/enga/; IPA: row convention doubled vowel = long (poo poː, yuu juː)
+    bxr: ["жэмэс", "ʒemes"],  // Russian Wiktionary (kaikki ru dump), Buryat жэмэс "жэмэс noun: фрукт" IPA: regular orthography: ж=ʒ (row жэл ʒɘl, эжы eʒi),
+    lbe: ["ахъулсса", "aqʰulsːa"],  // Russian Wiktionary (kaikki ru dump), Lak ахъулсса "ахъулсса noun: фрукт, плод" IPA: regular Lak orthography: (row хъян qʰjan), (row ссав sːaw)
   }
 };

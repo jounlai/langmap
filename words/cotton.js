@@ -665,6 +665,9 @@ WORDS.cotton = {
     nan_hai: "mian",
     din: "plain",
     zh_km: "mian",
+    co: "qutn",
+    dtp_kzj: "karpasa",
+    gag: "pambak",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1318,5 +1321,8 @@ WORDS.cotton = {
     nan_hai: ["棉花", "mi˧˩ hue˨˧"],  // en.wiktionary 棉花 dialectal synonyms (Haikou) + MCPDict 海口 "Haikou: 棉花 ; 海口: 棉 mi2 白 (陽平 31); 花 hue1 白 (陰平 23)" https://en.wiktionary.org/wiki/棉花; IPA: Colloquial readings; 陽平 31 = row ˧˩ (头 hau˧˩); 花 hue˨˧ as the row's flower
     din: ["alath", "alat̪"],  // SIL English–Dinka dictionary, English index "cotton — alath ; cotton (HFI). dok alath spin cotton. cotton plant — alath / aleth SWr n. 1) cloth, clothes ... 2) cotton plant." https://archive.org/details/englishdinkadictionary; IPA: Row rule th = t̪ (piath /piat̪/).
     zh_km: ["棉花", "miɛ̃˧˩ xuᴀ˦˦"],  // lexibank beidasinitic, Kunming 136_cottonraw "Kunming cotton (raw) miɛ³¹xua⁴⁴ 棉 花" https://github.com/lexibank/beidasinitic; IPA: Beida tones 31 → ˧˩ and 44 → ˦˦, as in the row. The vowels follow the row's MCPDict notation (ᴀ in 家 tɕiᴀ, nasal iɛ̃ in 言). Verifier: check whether 棉 is nasal in MCPDict 昆明.
+    co: ["cutone", "kuˈtɔne"],  // INFCOR (ADECEC) "cutone cotone | cutò.ne | n.m. | cotonnier, coton | cotton plant, cotton" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation cutò.ne
+    dtp_kzj: ["gapas", "ɡapas"],  // Kadazan dictionary (SIL Webonary 'kadazan') "gapas cotton, cottontree kapas" https://www.webonary.org/kadazan/; IPA: regular orthography
+    gag: ["pamuk", "paˈmuk"],  // Russian Wiktionary (kaikki ru dump), Gagauz pamuk "pamuk noun: ботан. хлопок, хлопчатник" https://ru.wiktionary.org/wiki/pamuk; IPA: regular Gagauz Latin orthography, final stress
   },
 };

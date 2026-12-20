@@ -587,6 +587,10 @@ WORDS.fruit = {
     enq: "plain",
     bxr: "yemis",
     lbe: "plain",
+    myv: "plain",
+    mdf: "plain",
+    tyv: "yemis",
+    acf: "fructus",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1141,5 +1145,9 @@ WORDS.fruit = {
     enq: ["dii", "diː"],  // Enga dictionary (SIL Webonary 'enga'; matches row ipa 'water', endangi 'mother') "dii dii n 1 fruit 2 seed 3 nut 4 grain 5 blossom" https://www.webonary.org/enga/; IPA: row convention doubled vowel = long (poo poː, yuu juː)
     bxr: ["жэмэс", "ʒemes"],  // Russian Wiktionary (kaikki ru dump), Buryat жэмэс "жэмэс noun: фрукт" IPA: regular orthography: ж=ʒ (row жэл ʒɘl, эжы eʒi),
     lbe: ["ахъулсса", "aqʰulsːa"],  // Russian Wiktionary (kaikki ru dump), Lak ахъулсса "ахъулсса noun: фрукт, плод" IPA: regular Lak orthography: (row хъян qʰjan), (row ссав sːaw)
+    myv: ["эмеж", "emʲeʒ"],  // Akusanat (Uralic open dictionary, akusanat.com), entry "эмеж (N) ... sense 2: rus фрукт, fra fruit, fin hedelmä; ex. 'Пурнамс эмежть.'" IPA: regular Erzya Cyrillic reading, row style palatalised м before е as in менель mʲeɲelʲ)
+    mdf: ["имож", "ˈiməʃ"],  // Akusanat, entry "имож (N), phonet iməš; sense 1 fin marja / fra baie; sense 2 fin hedelmä / fra fruit" IPA: source phonetic transcription 'iməš'; initial stress as in the row's disyllables
+    tyv: ["чимис", "tʃiˈmis"],  // tyvan.ru Russian–Tuvan dictionary "плод м 1. чимис; съедобные ~ы кижи чиир чимистер ... фрукты ... фрукт, чимис" https://tyvan.ru/dictionary; IPA: regular Tuvan Cyrillic reading, final stress, ч = tʃ as in row's чечек
+    acf: ["fwi", "fwi"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "fwi1 (var: fwitaj) N fruit. Yo ka vann tout sòt kalté fwi bò laplas. [< Fr. fruit]" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
   }
 };

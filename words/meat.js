@@ -728,6 +728,7 @@ WORDS.meat = {
     guc: "plain",
     her: "nyama",
     nch: "plain",
+    gag: "at",
   },
   family2: {
     tl: "caro",
@@ -1436,5 +1437,6 @@ WORDS.meat = {
     guc: ["asalaa", "asalaː"],  // Captain & Captain 2005, p. 63 "carne n.f. e'iruku, asalaa. (cuerpo n.m. e'iruku)" https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Double vowel long. asalaa is used because the dictionary also glosses eʼiruku as 'body', so asalaa is the food-meat word.
     her: ["onyama", "oɲama"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "onjama, S., Fleisch." https://archive.org/details/grammatikdesotji00viehuoft; IPA: Viehe nj = modern ny = /ɲ/ (row onyara oɲara)
     nch: ["nakatl", "ˈnakatɬ"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl nakatl "nakatl noun: meat" https://en.wiktionary.org/wiki/nakatl; IPA: regular orthography tl=tɬ, penultimate stress
+    gag: ["et", "et"],  // fr.wiktionary 'et' (gagaouze), kaikki frwiktionary; Rosetta Project Gagauz Swadesh List "fr.wikt: et, nom commun, "Viande."; Rosetta: "meat: et"" https://fr.wiktionary.org/wiki/et; IPA: Gagauz Latin orthography is phonemic and the row writes it letter for letter (ateş /aˈteʃ/); monosyllable, no stress mark (ev /ev/)
   }
 };

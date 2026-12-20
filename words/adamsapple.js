@@ -357,6 +357,7 @@ WORDS.adamsapple = {
     wuu_nb: "houjie",
     ar_ma: "houjie",
     mdf: "plain",
+    tyv: "plain",
   },
   routes: {
     adam: {"color":"#dc2626","emoji":"🍏","en":"Adam's apple","ja":"アダムのりんご","ko":"아담의 사과","zh":"亚当的苹果","yue":"亞當嘅蘋果","vi":"táo của Adam","th":"แอปเปิลของอาดัม","id":"apel Adam","hi":"आदम का सेब","de":"Adams Apfel","fr":"pomme d'Adam","it":"pomo d'Adamo","es":"fruto de Adán","pt":"maçã de Adão","ru":"яблоко Адама","uk":"яблуко Адама","ar":"تفاحة آدم","he":"תפוח אדם","sw":"tufaha la Adamu"},
@@ -661,5 +662,6 @@ WORDS.adamsapple = {
     wuu_nb: ["喉结", "ɦœʏ˧˩˧ tɕiɪʔ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/喉結 (Ningbo 喉結); 喉 w nb:2gheu, 結 w nb:7ciq "Wu Ningbo: 喉結; 喉 Ningbo /ɦœʏ³¹³/; 結 Ningbo /t͡ɕiɪʔ⁵⁵/" https://en.wiktionary.org/wiki/喉結; IPA: Wiktionary Ningbo Sinological IPA per character, row tone letters (˧˩˧, ˥˥) [verifier: The module lists Ningbo 喉結. The row writes simplified characters (云, 鲎, 骆驼), so the surface becomes 喉结. Tones follow the row: yangping ˧˩˧ (雷 lɐɪ˧˩˧) and yinru ]
     ar_ma: ["عقدة", "ʕoqda"],  // Harrell, A Dictionary of Moroccan Arabic, Moroccan-English "ʕoqda pl. -t, ʕqad ... 1. n.i. of ʕqed 2. knot (in rope, wood) ... 6. Adam's apple, larynx" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell ʕoqda. The word is polysemous: 'knot' is its main sense, and Adam's apple is sense 6
     mdf: ["кълдома", "kəldoma"],  // Russian Wiktionary (kaikki ru dump), Moksha кълдома "кълдома noun: 1. анат. горло, глотка, пищевод 2. анат. кадык" IPA: regular Moksha orthography, ъ=ə as in row ърьвя ərʲvʲa
+    tyv: ["борбак-боостаа", "borˈbaq boːsˈtaː"],  // tyvan.ru Russian–Tuvan dictionary "кадык м анат. борбак-боостаа, боостаа борбаа" https://tyvan.ru/dictionary; IPA: regular Tuvan Cyrillic reading (к after back vowel = q as in row's балык baˈlɯq; аа = aː), final stress per element
   },
 };

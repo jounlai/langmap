@@ -619,6 +619,8 @@ WORDS.lake = {
     ady: "plain",
     lus: "plain",
     nch: "plain",
+    acf: "plain",
+    gag: "kol",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1204,5 +1206,7 @@ WORDS.lake = {
     ady: ["псыхъурай", "psəχʷəraːj"],  // en.Wiktionary псыхъурай (West Circassian) + ru.Wiktionary псыхъурай (Адыгейский) "en: "псыхъурай [psəχʷəraːj] — lake"; ru: "псыхъурай — геогр. озеро"" IPA: Wiktionary IPA
     lus: ["dîl", "diːl"],  // Lorrain 1940, Dictionary of the Lushai Language, p. 114 (DSAL) ""dîl, n. a lake, a pond, a tank, a pool, a pool of water"" https://dsal.uchicago.edu/dictionaries/lorrain; IPA: Regular Mizo orthography; row IPA does not mark the circumflex tone/length [verifier: DSAL Lorrain p. 114 confirms 'dîl, n. a lake, a pond, a tank, a pool'. The IPA needs fixing: this row writes the circumflex as vowel length (bâk /baːk/, kâng /k]
     nch: ["ateskatl", "aˈteskatɬ"],  // en.wiktionary ateskatl (Central Huasteca Nahuatl), via kaikki.org "ateskatl noun — lake"; IPA: Regular Huasteca orthography (tl = tɬ), penultimate stress as in row tsonkali tsonˈkali
+    acf: ["létan", "letã"],  // Kwéyòl Dictionary (Frank ed., 2001) "létan N lake. I pa ni pyès létan Sent Lisi. There are no lakes in St. Lucia." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: an = nasal [ã]; row style manman /mãmã
+    gag: ["göl", "ɟøl"],  // fr.wiktionary (Gagaouze) and ru.wiktionary (Гагаузский), via kaikki.org "fr: göl, nom: Lac.; ru: göl — озеро" https://kaikki.org/frwiktionary/Gagaouze/index.html; IPA: Row and en.wiktionary Gagauz convention for g before ö (göz /ɟøz/, gök /ɟøc/ in the row); the fr IPA field is broken
   }
 };

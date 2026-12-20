@@ -626,6 +626,9 @@ WORDS.sit = {
     ja_oki: "plain",
     ho: "plain",
     tsz: "plain",
+    acf: "plain",
+    ami: "plain",
+    ab: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1223,5 +1226,8 @@ WORDS.sit = {
     ja_oki: ["ゐゆん", "ijuɴ"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_02.xlsx (標準語→沖縄語) p.713 "713 すわる 〔座る〕 'ijuN，→hwisjamaNci" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary 'ijuN: ' marks a vowel onset without glottal stop (vs ?), so no ʔ; -uN = -uɴ like the row's かぬん kanuɴ
     ho: ["helai", "helai"],  // A Dictionary of Police Motu (1961) "sit, to: helai, helai diho" https://archive.org/details/police-motu; IPA: phonemic orthography
     tsz: ["uaxakani", "waʃakani"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "uaxakani [uasakani] sentarse" https://archive.org/details/purepechadiccionario; IPA: u=w, x=ʃ; -ni infinitive as in the row
+    acf: ["asiz", "asiz"],  // Kwéyòl Dictionary (Frank ed., 2001) "asiz (var: asid) V to sit. Vyé madanm sala toujou ka asiz anba pyé mango-...; English index: sit V asiz." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: s = [s], z = [z]
+    ami: ["maroʼ", "maroʔ"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw) "maro' — 坐，居住。Maro' kako itini. 我坐這裡。 (stem aro' 坐)" https://amis.moedict.tw/s/maro'.json; IPA: Row orthography rule ʼ = ʔ (row sleep mafotiʼ /mafotiʔ); ma- verb form like the row's mafotiʼ
+    ab: ["атәара", "atʼʷara"],  // ru.wiktionary (Абхазский), via kaikki.org ru dump "атәара — сесть, садиться" IPA: Source IPA, written the row's way (row атәыҩа /atʼʷəɥa, -тәыла /tʼʷəla); masdar in -ра like the row's ажәра. Stress dropped as in the row.
   }
 };

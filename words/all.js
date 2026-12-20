@@ -542,6 +542,7 @@ WORDS.all = {
     bxr: "plain",
     gag: "plain",
     lzz: "plain",
+    acf: "totus",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1044,5 +1045,6 @@ WORDS.all = {
     bxr: ["булта", "bulta"],  // Russian Wiktionary (kaikki ru dump), Buryat булта "булта pron: все, всё" IPA: regular Buryat Cyrillic orthography
     gag: ["hepsi", "hepˈsi"],  // Russian Wiktionary (kaikki ru dump), Gagauz хепси "хепси pron: все — «Хепси Онуннан курулду, Онсуз бишей курулмады.»" IPA: Cyrillic хепси = Latin hepsi; regular orthography, final stress as row aˈteʃ
     lzz: ["ირი", "iri"],  // English Wiktionary (kaikki dump), Laz ირი "ირი (iri) noun: everyone; all. adj: every, any. From Proto-Georgian-Zan *q̇owl- 'all, every'" https://en.wiktionary.org/wiki/ირი; IPA: regular orthography
+    acf: ["tout", "tut"],  // Kwéyòl Dictionary (Crosbie, Frank, Leon, Samuel; ed. D. Frank), Ministry of Education, Castries / SIL 2001 (PDF via web.archive.org of dbfrank.net) "tout ADJ 1) all. Vini denmen èk mennen tout sé liv-la. Come tomorrow and bring all the books."; IPA: regular Kwéyòl orthography as used in row (ou=u)
   }
 };

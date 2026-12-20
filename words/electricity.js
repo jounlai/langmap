@@ -446,6 +446,8 @@ WORDS.electricity = {
     csb: "amber",
     ab: "plain",
     tyv: "plain",
+    mdf: "amber",
+    acf: "flow",
   },
   family2: {
     am: "flow",
@@ -862,6 +864,8 @@ WORDS.electricity = {
         csb: "loan",
         ab: "plain",
         tyv: "plain",
+        mdf: "loan",
+        acf: "loan",
       },
       family2: {
         de: "shift",
@@ -1274,6 +1278,8 @@ WORDS.electricity = {
         csb: "elektr",
         ab: "plain",
         tyv: "plain",
+        mdf: "elektr",
+        acf: "korent",
       },
       family2: {
         am: "korent",
@@ -1690,5 +1696,7 @@ WORDS.electricity = {
     csb: ["elektrika", "ɛlɛkˈtrika"],  // English Wiktionary (kaikki dump), Kashubian elektrika "elektrika noun: electricity /ɛ.lɛkˈtri.ka/" https://en.wiktionary.org/wiki/elektrika; IPA: Wiktionary pronunciation
     ab: ["афымца", "afəmtsʰa"],  // Russian Wiktionary (kaikki ru dump), Abkhaz афымца "афымца noun: электричество" IPA: regular Abkhaz orthography: ы=ə, as in row амца amtsʰa
     tyv: ["сайгылгаан", "sajɣɯlˈɣaːn"],  // Russian Wiktionary (kaikki ru dump), Tuvan сайгылгаан "сайгылгаан noun: физ. электричество" IPA: regular Tuvan orthography: ы=ɯ, intervocalic г=ɣ, final stress as row ужар uˈʒar
+    mdf: ["электричества", "elʲəktʲrʲitʃəstva"],  // Akusanat, entry "электричества, phonet eľəkťŕičəstva; fin sähkö" IPA: source phonetic transcription
+    acf: ["kouwan", "kuwã"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "kouwan N 1) current. 2) current, electricity. Nou pa ni kouwan. / English index: electricity N kouwan." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (ou = u, an = ã)
   }
 };

@@ -819,6 +819,7 @@ WORDS.monkey = {
     fon: "plain",
     dzg: "plain",
     co: "simia",
+    ksh: "ape",
   },
   family2: {
     ln: "nkima",
@@ -1596,5 +1597,6 @@ WORDS.monkey = {
     fon: ["zĭn", "zĩ̌"],  // fr.wiktionary 'zĭn' (Fon; ref R:fon, Lingua Libre audio) "'''zĭn''' # Singe. # Ténèbres, obscurité."; IPA: Vowel + n is nasalized, as in the row's avǔn → avũ̌
     dzg: ["dêgil", "déɡɨ̀l"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "dêgil déɡɨ̀l n. singe monkey syn. duŋgu" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     co: ["scimia", "ˈʃimja"],  // INFCOR (ADECEC), entry scimia "scimia scimiu — singe; ZOOLUGIA. Mammiferu superiore cù mani è pedi prensili" https://adecec.net/infcor/; IPA: INFCOR pronunciation sci.mia (initial stress); sci = /ʃ/, unstressed i before a = /j/
+    ksh: ["Aap", "aːp"],  // en.wiktionary Central Franconian entry, labelled Ripuarian (the dialect group Kölsch belongs to) "Aap /aːp/ m — (Ripuarian) ape, monkey. One of several Ripuarian relict words with an unshifted post-vocalic plosive." https://en.wiktionary.org/wiki/Aap; IPA: Source IPA. Variety caveat: the label is Ripuarian, not Kölsch specifically.
   },
 };

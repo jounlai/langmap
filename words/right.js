@@ -973,6 +973,8 @@ WORDS.right = {
     tn: "plain",
     nan_hai: "gya",
     shy: "afus",
+    ksh: "straight",
+    cab: "plain",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1896,5 +1898,7 @@ WORDS.right = {
     tn: ["moja", "modʒa"],  // Setswana.co.za online dictionary "Meaning of: RIGHT Moja mo-ja Right side; MOJA noun Right side" https://setswana.co.za/dictionary/index.php; IPA: row rule: j = dʒ (go ja /χo dʒa)
     nan_hai: ["右排", "ziu˧˧ ɓai˧˩"],  // en.wiktionary 右邊 dialectal synonyms (Haikou: 右排, 精排, 右邊手 …) + MCPDict 海口 "Haikou: 右排 , 精排 , 右邊手 ; 海口: 右 ziu6 (陽上 33); 排 ɓai2 (陽平 31)" https://en.wiktionary.org/wiki/右邊; IPA: 33 = row ˧˧ (石 tsio˧˧); 31 = row ˧˩; row writes implosive ɓ (ɓue˨˧)
     shy: ["fus", "fus"],  // fr.wiktionary, entry 'fus' (chaoui) "fus (pluriel ifassen) — 1. Main. 2. Droite." https://fr.wiktionary.org/wiki/fus; IPA: Plain orthography
+    ksh: ["rääch", "ʁɛːɕ"],  // English Wiktionary, Central Franconian 'rääch' (via kaikki.org) "rääch adj — (central and eastern Ripuarian) right (not left) /ʀɛːɕ/" https://en.wiktionary.org/wiki/rääch; IPA: Wiktionary pronunciation; Cologne is central Ripuarian; r written ʁ as in the row
+    cab: ["ouweren", "ouweɾen"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "ouweren (ou-we-ren), n. right, n. derecha, n." https://archive.org/details/garudia; IPA: phonemic orthography; r = ɾ
   },
 };

@@ -653,6 +653,11 @@ WORDS.laugh = {
     enq: "plain",
     her: "plain",
     mdf: "plain",
+    ho: "plain",
+    gil: "plain",
+    ksh: "hlahjan",
+    cab: "plain",
+    tsz: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1269,5 +1274,10 @@ WORDS.laugh = {
     enq: ["gii kaenge", "ɡiː kaeŋɡe"],  // Enga dictionary (SIL Webonary 'enga') "gii kaenge v 1 laugh 2 smile 3 feel amusement" https://www.webonary.org/enga/; IPA: row convention ii=iː, ng=ŋɡ (auu kaenge auː kaeŋɡe)
     her: ["okuyora", "okujora"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "jora (orä), o, ere, V. intr., lachen; ondjorora Gelächter" https://archive.org/details/grammatikdesotji00viehuoft; IPA: Viehe j = modern y = /j/ (row eyuva ejuva); infinitive oku-
     mdf: ["рахамс", "ˈraxams"],  // Russian Wiktionary + English Wiktionary, Moksha рахамс "ru: рахамс verb смеяться, хохотать; en: to laugh /ˈra.xams/" IPA: English Wiktionary pronunciation
+    ho: ["kiri", "kiri"],  // A Dictionary of Police Motu (1961) "laugh, to: kiri / kiri: (1) to laugh (2) laughter" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row
+    gil: ["ngare", "ŋaɾe"],  // Bingham, A Gilbertese-English Dictionary (1908), archive.org gilberteseenglis0000bing "Na're, v. i. to laugh: to comb, as the surf. / Na're, n. laughter. / Na'reakina, v. t. to laugh at." https://archive.org/details/gilberteseenglis0000bing; IPA: Bingham's stress accent dropped as in the row (bubura); r = ɾ as in the row (rara /ɾaɾa) [verifier: The draft read the OCR as n, but the entry is in Bingham's ñ (ng) section, not his n section. Bingham's 13-letter alphabet puts a letter pronounced 'as ng in si]
+    ksh: ["laache", "ˈlaːxə"],  // English Wiktionary, Central Franconian 'laache' (via kaikki.org) "laache verb — (most dialects) to laugh /ˈlaːxə/" https://en.wiktionary.org/wiki/laache; IPA: Wiktionary pronunciation, same -ə infinitive style as the row (esse /ˈɛsə/)
+    cab: ["ehereha", "eheɾeha"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "ehereha (e-he-re-ha), v. — laugh, v. — reír, v. / éhereha (é-he-re-ha), v. — laugh, v. — reírse, v." https://archive.org/details/garudia; IPA: phonemic orthography; r = ɾ as in the row (ouwe, arigei /aˈɾiɡei/)
+    tsz: ["terekuarhini", "teɾekʷaɽini"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "terekuarhini [terekualini] reir / reir terekuarhini" https://archive.org/details/purepechadiccionario; IPA: -ni infinitive as in the row's die uarhini; kua = kʷa (jenchekua /xentʃekʷa/), rh = ɽ
   }
 };

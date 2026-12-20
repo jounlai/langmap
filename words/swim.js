@@ -525,6 +525,7 @@ WORDS.swim = {
     dv: "plain",
     co: "sneh",
     ami: "plain",
+    acf: "navigare",
   },
   family2: {
     wuu_jh: "you",
@@ -1015,5 +1016,6 @@ WORDS.swim = {
     dv: ["ފެތުން", "fetun"],  // English – Maldives Dhivehi Dictionary "swim, v, fethun" https://archive.org/details/maldives_dictionary; IPA: Malé Latin th = ތ /t/. The -un gerund matches the row's ދިނުން /dinun.
     co: ["nutà", "nuˈta"],  // INFCOR (ADECEC) s.v. nutà "nutà notà | nager | v.intrans. | nutà." https://infcor.adecec.net/; IPA: INFCOR pronunciation nutà. (final stress)
     ami: ["midangoy", "miðaŋoj"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "midangoy | 詞根 dangoy | 秀姑巒阿美語 | 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: row rules d → ð, ng → ŋ, y → j
+    acf: ["najé", "naʒe"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "najé V 1) to swim. Yo té ka najé an lanmè-a.; English–Kwéyòl: swim V najé."; IPA: regular orthography (j=ʒ, é=e)
   }
 };

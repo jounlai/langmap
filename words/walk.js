@@ -566,6 +566,8 @@ WORDS.walk = {
     ja_oki: "plain",
     bxr: "plain",
     gag: "yori",
+    tyv: "plain",
+    kfa: "nata",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1102,5 +1104,7 @@ WORDS.walk = {
     ja_oki: ["あっちゅん", "ʔattɕuɴ"],  // 国立国語研究所『沖縄語辞典』(首里方言, 1963/2001) data set, okinawa_01.xlsx entry ?aQ=cuN "?aQ=cuN 自 — 1.歩く。歩行する。mici～.道を歩く。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary phonemic notation: ?=ʔ, Q=gemination, c=tɕ, N=ɴ (row ちー /tɕiː = cii)
     bxr: ["ябаха", "jabaxa"],  // ru.wiktionary (kaikki ruwiktionary Бурятский dump), entry ябаха "ябаха (verb) — ходить, ездить" IPA: Regular Buryat Cyrillic orthography -ха infinitive like row ерэхэ /jerexe
     gag: ["örümää", "y̯øɾyˈmæː"],  // en.wiktionary Gagauz örümää (IPA /y̯øɾyˈmæː/; Mavrodi 2019, Baskakov 1973) "örümää (verb) /y̯øɾyˈmæː/ — (intransitive) to walk, to march" https://en.wiktionary.org/wiki/örümää; IPA: Wiktionary pronunciation, written in the row's style (r, final stress, like içmää /itʃˈmæː) [verifier: Word confirmed ('to walk, to march'), but the draft IPA dropped the prothetic y̯ and changed ɾ; the source states /y̯øɾyˈmæː/ (row also uses ɾ, e.g. görmää /ɟøɾ]
+    tyv: ["кылаштаар", "qɯlaʃˈtaːr"],  // Тенишев Э.Р. (ред.), Тувинско-русский словарь (1968) ""кылаштаар /кылашта*/ ходить, шагать; кылаштап марш! шагом марш!"" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row conventions: кы = qɯ (кыс /qɯs/, кызыл /qɯˈzɯl/), ш = ʃ, long аа = aː with final stress (дыңнаар /tɯŋˈnaːr/, ырлаар /ɯrˈlaːr/)
+    kfa: ["ನಡ", "naɖa"],  // Rosetta Project, Kodava Swadesh List ""walk: naḍa-"" https://archive.org/details/rosettaproject_kfa_swadesh-1; IPA: source stem naḍa-; vowel-final stems are written as is (ಒರ /ora/ sleep); ḍ = ɖ
   }
 };

@@ -517,6 +517,7 @@ WORDS.cockroach = {
     tzh: "plain",
     co: "plain",
     ty: "plain",
+    acf: "plain",
   },
   family2: {
     fr: "latin",
@@ -990,5 +991,6 @@ WORDS.cockroach = {
     tzh: ["pewal", "pewal"],  // Diccionario tzeltal de Bachajón (SIL) "cucaracha f pewal (insecto)" https://archive.org/details/tzeltaldiccionario; IPA: regular orthography
     co: ["calvellu", "kalˈvellu"],  // INFCOR (ADECEC) s.v. calvellu "calvellu calvese | blatte, cafard | cockroach | n.m. | calvé.llu" https://infcor.adecec.net/; IPA: INFCOR pronunciation calvé.llu (stressed closed é)
     ty: ["popoti", "popoti"],  // Lemaître via POLLEX-Online (EP.POTI.2); Davies "EP.POTI.2 | Po/poti | Cancrelat ou ravet (Periplaneta americana) … esp. Indian cockroach (Dvs)." https://pollex.org.nz/language/tahitian/; IPA: regular orthography
+    acf: ["wavèt", "wavɛt"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "wavèt N cockroach. Wavèt pa ni padon douvan poul.; English–Kwéyòl: cockroach N wavèt."; IPA: regular orthography (è=ɛ)
   },
 };

@@ -544,6 +544,7 @@ WORDS.many = {
     ty: "plain",
     gil: "plain",
     bxr: "plain",
+    acf: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1061,5 +1062,6 @@ WORDS.many = {
     ty: ["rahi", "ɾahi"],  // Lemaître via POLLEX-Online (PN.LASI) "PN.LASI | Rahi | Grand, grandir; nombreux, grand nombre, grande quantité | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: row rule r → ɾ; same word as row big rahi /ɾahi/ (the source gives both senses)
     gil: ["mwaiti", "mʷaisi"],  // Bingham, A Gilbertese-English Dictionary (1908) "M'a'iti, a. many; much." https://archive.org/details/gilberteseenglis0000bing; IPA: Bingham's m' = modern mw; row rules mw/bw → mʷ/bʷ and ti → si (row tea ti /si/)
     bxr: ["олон", "oloŋ"],  // ru.wiktionary олон (бурятский) via kaikki "олон adv: много" https://kaikki.org/ruwiktionary/; IPA: row rule final н → ŋ (морин /moriŋ/)
+    acf: ["an chay", "ã ʃaj"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "many ADJ an chay, an pil, anbadjo, pa dé. / an chay 1) much, many. Yo ni an chay lajan." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (an = ã as in van vã, ch = ʃ, y = j as in sòlèy sɔlɛj)
   }
 };

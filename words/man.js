@@ -707,6 +707,7 @@ WORDS.man = {
     ami: "plain",
     dtp_kzj: "plain",
     nch: "plain",
+    acf: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1389,5 +1390,6 @@ WORDS.man = {
     ami: ["faʼinayan", "faʔinajan"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "faʼinayan | 雄性（動物）；男人" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ʼ=ʔ, y=j
     dtp_kzj: ["kusai", "kusai"],  // Kadazan dictionary (SIL Webonary 'kadazan') "kusai male, man lelaki" https://www.webonary.org/kadazan/; IPA: regular orthography
     nch: ["tlakatl", "ˈtɬakatɬ"],  // English Wiktionary (kaikki dump), Central Huasteca Nahuatl tlakatl "tlakatl noun: man [tɬaːkatɬ]. From Classical Nahuatl tlacatl." https://en.wiktionary.org/wiki/tlakatl; IPA: Wiktionary pronunciation (row omits length)
+    acf: ["nonm", "nɔ̃m"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "nonm N man. Nonm-lan ka twavay wèd. The man works hard. (syn: misyé) / English index: man N 1) nonm, misyé. 2) lézòm." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography; nasal vowel before nm as in row's madanm madãm
   }
 };

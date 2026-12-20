@@ -580,6 +580,8 @@ WORDS.nail = {
     ja_oki: "plain",
     gil: "plain",
     ho: "plain",
+    gag: "tirngak",
+    tyv: "tirngak",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1129,5 +1131,7 @@ WORDS.nail = {
     ja_oki: ["爪", "tɕimi"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_01.xlsx p.153 "153 Cimi ① 名 1.爪。 2.紡錘。 (index: つめ〔爪〕 Cimi)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary Cimi; the row writes the same dictionary C as tɕ (月 Cici = row tɕitɕi)
     gil: ["uki", "uki"],  // Bingham 1908, A Gilbertese-English Dictionary "U'ki, n. a finger or toe nail; a claw." https://archive.org/details/gilberteseenglis0000bing; IPA: phonemic orthography; cf. the row's ukinaba thumb, ukire little finger
     ho: ["ima kahauna", "ima kahauna"],  // A Dictionary of Police Motu (1961) "fingernail: ima kwakikwaki kahauna, ima kahauna" https://archive.org/details/police-motu; IPA: phonemic orthography; ima 'hand' as in the row
+    gag: ["tırnak", "tɯrˈnak"],  // fr.wiktionary 'tırnak' (gagaouze), kaikki frwiktionary "tırnak, nom commun, "Ongle."" https://fr.wiktionary.org/wiki/t%C4%B1rnak; IPA: row orthography: ı = ɯ (balık /baˈlɯk/), final stress as in row (kulak /kuˈlak/)
+    tyv: ["дырбак", "dɯrˈbaq"],  // Тенишев Э.Р. (ред.), Тувинско-русский словарь (1968), archive.org; en.wiktionary дырбак ""дырбак 1) ноготь; 2) коготь."" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row conventions: ы = ɯ (дыл /dɯl/), к after back vowel = q (балык /baˈlɯq/, карак /qaˈraq/), final stress
   }
 };

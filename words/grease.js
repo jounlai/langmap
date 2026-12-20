@@ -545,6 +545,8 @@ WORDS.grease = {
     maw: "plain",
     co: "crassus",
     ja_oki: "plain",
+    ho: "plain",
+    tsz: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1064,5 +1066,7 @@ WORDS.grease = {
     maw: ["kpaam", "kpaːm"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "kpaam 1 similar ingyinwal pɛtruu n oil, grease, fat, ointment, petrol" https://www.webonary.org/mampruli/; IPA: row orthography
     co: ["grassa", "ˈɡrassa"],  // INFCOR (ADECEC), entry grassa "grassa grassu — graisse; saindoux; Tessutu animale adiposu: grassa di porcu, di boie" https://adecec.net/infcor/; IPA: INFCOR pronunciation gra.ssa (stress on first syllable); vowels a only
     ja_oki: ["あんだ", "ʔanda"],  // 国立国語研究所『沖縄語辞典』 data, entry ?aNda; index 脂肪 → ?aNda "?aNda 名 — 油。脂。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: ?=ʔ, N before d = n
+    ho: ["digara", "diɡara"],  // A Dictionary of Police Motu (1961) "fat on meat; richness of food: digara / lard: digara / digara: fat, rich, sweet (of food)" https://archive.org/details/police-motu; IPA: phonemic spelling; g = ɡ as in the row (gatoi /ɡatoi)
+    tsz: ["pʼukukua", "pʰukukʷa"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "p'ukukua gordura, grasa / grasa p'ukukua, tamari" https://archive.org/details/purepechadiccionario; IPA: apostrophe = aspiration as in the row (kʼeri /kʰeɾi/); kua = kʷa
   }
 };

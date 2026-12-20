@@ -606,6 +606,9 @@ WORDS.river = {
     her: "plain",
     ctu: "plain",
     tsz: "plain",
+    acf: "riparia",
+    ext: "rivus",
+    lzz: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1181,5 +1184,8 @@ WORDS.river = {
     her: ["ondondu", "ondondu"],  // Kolbe 1883, An English-Herero Dictionary "River, n. O-ndondu: the river runs towards the sea, ondondu mai ende kuta k'omeva kokuvare; —, torrent, omu-ramba." https://archive.org/details/11646920bsb; IPA: orthography as in the row
     ctu: ["nojaʼ", "nohaʔ"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "(index) rio m 1. ja', noja'; sap'al adj bajo (agua) Sap'al jini noja'. El rio ya esta bajo." https://archive.org/details/choldiccionarioed3; IPA: j=h, '=ʔ as in the row (jaʼ haʔ); noja' chosen over ja' which is the row's water
     tsz: ["iorhekua", "joɽekʷa"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "iorhekua [iolekua] rio, creciente; iorhekua sapichu arroyo" https://archive.org/details/purepechadiccionario; IPA: i before vowel = j, rh=ɽ, kua=kʷa as in the row (iurhiri juɽiɽi, janikua xanikʷa)
+    acf: ["lawivyè", "lawivjɛ"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "lawivyè (var: la'ivyè, lawouvyè, lòvyè) N river. La ni kwibich adan lawivyè-a."; IPA: regular orthography (y=j, è=ɛ)
+    ext: ["ríu", "ˈriu"],  // en.wiktionary 'ríu' (Extremaduran); Extremaduran Wikipedia article 'Ríu' "==Extremaduran== Noun: # river; ext.wikipedia: "Un ríu es una corrienti natural d'água que trascurri de horma continua.""; IPA: regular Extremaduran orthography as in row (initial r trilled, cf. maríu /maˈɾiu/)
+    lzz: ["აბჯა / ღალი", "abdʒa / ɣali"],  // en.wiktionary 'აბჯა' and 'ღალი' (Laz) "აბჯა (abca) noun: river, creek, stream; ღალი (ğali) noun: river, creek, stream. From Proto-Kartvelian *ɣel-"; IPA: regular transliteration (ჯ=dʒ as row ჯა /dʒa/, ღ=ɣ as row ზუღა /zuɣa/)
   }
 };

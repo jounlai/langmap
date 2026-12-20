@@ -704,6 +704,7 @@ WORDS.tobacco = {
     kha: "plain",
     pnt: "smoke",
     urh: "tabaco",
+    rup: "smoke",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1383,5 +1384,6 @@ WORDS.tobacco = {
     kha: ["duma", "duma"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org "Duma, u, n. tobacco. [Imit. duma-dukhew.]" https://archive.org/details/khasienglishdict00singrich; IPA: row orthography rule
     pnt: ["καπνός", "kapˈnos"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr (id 5345) "καπνός (ο) Ερμηνείες: 1) ο καπνός της φωτιάς 2) το φυτόν καπνός (πληθυντικός καπνά), λεγόταν και τιτίν ή τουτούν στα τουρκικά" https://linguapontica.gr/word/?id=5345; IPA: orthography read with the row's broad IPA
     urh: ["itaba", "itaba"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "ítába n. tobacco" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; tone marks dropped as in the row
+    rup: ["tutune", "tuˈtune"],  // T. Cunia, An English-Aromanian (Macedo-Romanian) Dictionary, entry TOBACCO (page image checked) ""TOBACCO s. tutúne, tutúme, tătúme, tăbác (and tâbác), tubác, duyeán"" https://archive.org/details/an-english-aromanian-macedo-romanian-dictionary; IPA: stress from the dictionary accent (tutúne); letters read as in row (frate /ˈfrate/)
   },
 };

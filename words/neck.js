@@ -678,6 +678,7 @@ WORDS.neck = {
     zap: "plain",
     ty: "plain",
     mdf: "plain",
+    acf: "collum",
   },
   family2: {
     fax: "collum",
@@ -1335,5 +1336,6 @@ WORDS.neck = {
     zap: ["yanni", "janːi"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "cuello, el (parte del cuerpo) yanni" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: y→j. Doubled nn is the fortis (long) consonant of Isthmus orthography → nː.
     ty: ["ʻaʻī", "ʔaʔiː"],  // Lemaître via POLLEX-Online (NP.KAKII.*) "NP.KAKII.* | ʔAʔii | Cou (d'un etre humain) | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: POLLEX doubled ii = ī; ʻ → ʔ as row
     mdf: ["крга", "kərˈɡa"],  // en.wiktionary крга (Moksha) via kaikki "крга noun /kərˈɡa/: neck, throat" https://kaikki.org/dictionary/Moksha/; IPA: Wiktionary pronunciation
+    acf: ["kou", "ku"],  // Kwéyòl Dictionary (Frank ed., 2001) "kou1 N neck. I pwèskè kasé kou'y! He almost broke his neck! [< Fr. cou]" https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: ou = [u]
   }
 };

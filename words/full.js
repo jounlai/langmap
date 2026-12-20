@@ -542,6 +542,8 @@ WORDS.full = {
     dzg: "plain",
     co: "plhnos",
     ami: "plain",
+    ho: "penuq",
+    tsz: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1041,5 +1043,7 @@ WORDS.full = {
     dzg: ["tûgumpire", "túɡúmpɨ́ré"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "tûgumpire túɡúmpɨ́ré ndûgumbide adj. rempli, plein filled, full" https://www.webonary.org/dazaga/; IPA: dictionary transcription
     co: ["pienu", "ˈpjɛnu"],  // INFCOR (ADECEC) s.v. pienu "pienu | plein, rempli; plein, coeur, milieu | a. è n.m. | piè.nu" https://infcor.adecec.net/; IPA: INFCOR pronunciation piè.nu (open è); ie → jɛ as row fiume /ˈfjume/
     ami: ["matomes", "matoməs"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "matomes | 詞根 tomes | 秀姑巒阿美語 | 滿；裝滿" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e → ə (remes /rəməs/)
+    ho: ["honu", "honu"],  // A Dictionary of Police Motu (1961) "full: honu / honu: full" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row
+    tsz: ["uiniri", "winiɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "uiniri lleno / lleno uiniri (uinirani llenar)" https://archive.org/details/purepechadiccionario; IPA: u before a vowel = w, r = ɾ, as in the row (uíchu /ˈwitʃu/, echeri /etʃeɾi/)
   }
 };

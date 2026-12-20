@@ -687,6 +687,12 @@ WORDS.flower = {
     ty: "plain",
     to: "plain",
     rup: "flos",
+    ho: "plain",
+    gil: "plain",
+    ksh: "blomo",
+    cab: "plain",
+    her: "plain",
+    gag: "cecek",
   },
   family2: {
     ku: "gul",
@@ -1344,5 +1350,11 @@ WORDS.flower = {
     ty: ["tiare", "tiaɾe"],  // POLLEX-Online, PN *tiale (Lemaître, Lmt) "Tahitian Tiare — Fleurs; "tiaré": tiare tahiti ou tiare maa`ohi (Gardenia tahitensis) (Lmt)" https://pollex.org.nz/entry/tiale/; IPA: Regular Tahitian orthography (r→ɾ)
     to: ["matala", "matala"],  // POLLEX-Online, PN *ma-tala.a (Churchward, Cwd) "Tongan Matala — Come off, come away, separated, to be; to flower, come out in full bloom, open; flower (Cwd)" https://pollex.org.nz/entry/ma-tala.a/; IPA: Regular Tongan orthography
     rup: ["floari", "ˈflo̯ari"],  // en.wiktionary floari (Aromanian), via kaikki.org; 'flower' translation table "floari noun (feminine) — flower. Inherited from Latin flōrem; compare Romanian floare"; IPA: Regular Aromanian orthography; oa diphthong written like row beari ˈbe̯ari
+    ho: ["herahera", "herahera"],  // A Dictionary of Police Motu (1961) "flower: herahera, palauapalaua / herahera: flower, blossom, decoration" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row
+    gil: ["ue", "ue"],  // Bingham, A Gilbertese-English Dictionary (1908) "Ue', n. a blossom. / Ue', v. a. in blossom" https://archive.org/details/gilberteseenglis0000bing; IPA: accent dropped as in the row; vowels read as written (ai /ai)
+    ksh: ["Blom", "bloːm"],  // English Wiktionary, Central Franconian 'Blom' (via kaikki.org) "Blom noun (Ripuarian, Northern Moselle-Franconian, feminine) — flower (small, often woodless plant with blossoms) /bloːm/" https://en.wiktionary.org/wiki/Blom; IPA: Wiktionary pronunciation; same uo→oː lowering the row notes for Foß, Blod
+    cab: ["ilewei / fuluri", "ilewei / fuluɾi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "flower, n. fuluri (fu-lu-ri), n. flor, n. / flower, n. ilewei (i-le-wei), n. flor, n." https://archive.org/details/garudia; IPA: phonemic orthography; r = ɾ. fuluri is the European flor/flower loan, ilewei the native word
+    her: ["ongara", "oŋɡara"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "ongara, S., Blume." https://archive.org/details/grammatikdesotji00viehuoft; IPA: ng = ŋɡ as in the row (ongu /oŋɡu/); other letters as written
+    gag: ["çiçek", "tʃiˈtʃek"],  // Russian Wiktionary, Gagauz чичек (kaikki ru dump); Gagauz Wikipedia month name Çiçek ay 'April' "чичек noun (Гагаузский): цветок / gag.wikipedia: 'Çiçek ay, (aprel) 4. aydır.'" IPA: regular Gagauz Latin spelling (ç = tʃ) with final stress as in the row (kelebek /keleˈbek/)
   }
 };

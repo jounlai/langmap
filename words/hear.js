@@ -597,6 +597,7 @@ WORDS.hear = {
     urh: "plain",
     ami: "plain",
     co: "sentire",
+    ksh: "hauz",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1164,5 +1165,6 @@ WORDS.hear = {
     urh: ["nyo", "ɲo"],  // Webonary Urhobo–English dictionary "nyo :: hear" https://www.webonary.org/urhobo/; IPA: row orthography (ny→ɲ)
     ami: ["matengil", "matəŋil"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "matengil | root tengil | 聽見 (mitengil 聆聽 = listen)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: e=ə, ng=ŋ
     co: ["sente", "ˈsɛnte"],  // INFCOR (ADECEC) "sente senta | sè.nte | v.trans. è v.intrans. | sentir, entendre | to feel, to smell, to hear" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation sè.nte (è open)
+    ksh: ["hüre", "ˈhyːʀə"],  // koelsch-woerterbuch.de 'hüre'; en.wiktionary hüre (Central Franconian, Ripuarian) "Kölsch Wörterbuch: "hüre Kölsch – hören Hochdeutsch"; en.wikt: hüre /ˈhyːʀə/ 'to hear' (Ripuarian)" https://www.koelsch-woerterbuch.de/; IPA: en.wiktionary pronunciation /ˈhyːʀə/; the row already uses ʀ (sterve /ˈʃtɛʀvə/)
   }
 };

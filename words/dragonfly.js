@@ -574,6 +574,8 @@ WORDS.dragonfly = {
     zh_jh: "qingting",
     ar_sa: "plain",
     ja_kg: "plain",
+    mdf: "other",
+    tyv: "igne",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1103,5 +1105,7 @@ WORDS.dragonfly = {
     zh_jh: ["蜻蜓", "tɕʰiŋ˧˩ tʰiŋ˩˧"],  // en.wiktionary 蜻蜓, Dialectal synonyms table (Jianghuai Mandarin, Nanjing) "Jianghuai Mandarin Nanjing 蜻蜻, 蜻蜓" https://en.wiktionary.org/wiki/蜻蜓; IPA: Row's Nanjing reading point: yinping ˧˩ and -iŋ as 星 ɕiŋ˧˩, tɕʰ as 期 tɕʰi˧˩; yangping ˩˧ as 流 liəu˩˧, 全 tɕʰyen˩˧
     ar_sa: ["يعسوب", "jaʕˈsuːb"],  // en.wiktionary Hijazi Arabic يعسوب (via kaikki.org) "يعسوب (yaʕsūb) /jaʕˈsuːb/ — dragonfly" https://en.wiktionary.org/wiki/يعسوب; IPA: Wiktionary Hijazi IPA
     ja_kg: ["あけっ", "akeʔ"],  // JLect, entry あけ・あけっ (Kagoshima) "あけ・あけっ ake · akeq (romanization akeʔ) ... 意味： とんぼ・トンボ【蜻蛉】、あかとんぼ【赤蜻蛉】 Tags: Kagoshima dialect; etymology: cognate with Kagoshima あけず, あきつ, standard あきつ【秋津】 'dragonfly'" https://www.jlect.com/entry/2025/ake-akeq/; IPA: Source romanization akeʔ; final っ = ʔ as in row 火っ /çiʔ/
+    mdf: ["салмоксонь салай", "salməksənʲ salaj"],  // Akusanat, entry салай "салмоксонь салай, phonet salməksəń salaj; fin sudenkorento (Odonata)" IPA: source phonetic transcription
+    tyv: ["инелик", "ineˈlik"],  // tyvan.ru Russian–Tuvan dictionary (online dictionary search) "стрекоза ж 1. инелик 2. перен. (о ребёнке, непоседе) орлан-шоваа уруг" https://tyvan.ru/dictionary; IPA: regular Tuvan Cyrillic reading, final stress as in row (ыяш ɯˈjaʃ, чечек tʃɛˈtʃɛk)
   },
 };

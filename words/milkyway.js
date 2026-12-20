@@ -489,6 +489,8 @@ WORDS.milkyway = {
     iu: "other",
     toj: "other",
     iba: "other",
+    myv: "birds",
+    mdf: "birds",
   },
   routes: {
     milk: {"color":"#2563eb","emoji":"🥛","en":"milk","ja":"乳","ko":"젖","zh":"乳汁","yue":"奶","vi":"sữa","th":"น้ำนม","id":"susu","hi":"दूध","de":"Milch","fr":"lait","it":"latte","es":"leche","pt":"leite","ru":"молоко","uk":"молоко","ar":"حليب","he":"חלב","sw":"maziwa"},
@@ -921,5 +923,7 @@ WORDS.milkyway = {
     iu: ["ᐊᕕᒍᑎ", "aviɡuti"],  // RASC World Asterisms Project, vol. 4: World Milky Way Names List, v2025.2 (C. Ennis) "Divider | Aviguti | Inuit (Igloolik) ; That Which Divides [the Sky] | Aviguti | Inuit" https://rasc.ca/sites/default/files/World%20Asterisms%20Project%20Milky%20Way%20Names%20List%20V%202025.2.pdf; IPA: Source gives Roman orthography Aviguti (Igloolik). The surface is the regular syllabic equivalent ᐊ-ᕕ-ᒍ-ᑎ, since the row writes syllabics. IPA from the standard Inuktitut Roman orthography. Literally 'that which divides (the sky)'. Route: other.
     toj: ["toro chan", "toro tʃan"],  // RASC World Asterisms Project, vol. 4: World Milky Way Names List, v2025.2 (C. Ennis) "Bull Serpent | Toro Chan | Mayan (Tojolab'al Maya)" https://rasc.ca/sites/default/files/World%20Asterisms%20Project%20Milky%20Way%20Names%20List%20V%202025.2.pdf; IPA: Tojolabal orthography, ch = tʃ as in the row (yal chan jal tʃan, chikin tʃikin). toro (from Spanish 'bull') + chan 'snake'. Route: other. Only one source; lower confidence.
     iba: ["tali kemarau", "tali kəmarau"],  // Anthony Richards, An Iban-English Dictionary (entries kemarau and tali) "kemarau. 1. (M.) Drought, dry weather ... tali (or bintang) kemarau, Milky Way." https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban spelling rule: e=ə
+    myv: ["Каргонь Ки", "karɡonʲ ki"],  // Akusanat, entry Ки "Каргонь Ки: rus Млечный путь; fin linnunrata; def. 'Менельсэ ашо кикс, юты менеленть трокс ...'" IPA: regular Erzya Cyrillic reading in row style (ь = ʲ)
+    mdf: ["Каргонь ки", "karɡənʲ ɡi"],  // Akusanat, entry ки "Каргонь ки, phonet kargəń gi; fin (astr.) linnunrata (also Мациень ки 'maćijəń ki')" IPA: source phonetic transcription 'kargəń gi'
   },
 };

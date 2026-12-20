@@ -639,6 +639,8 @@ WORDS.kill = {
     co: "plain",
     ja_oki: "plain",
     myv: "plain",
+    acf: "plain",
+    pdc: "daudijan",
   },
   family2: {
     enm: "kill",
@@ -1257,5 +1259,7 @@ WORDS.kill = {
     co: ["tumbà", "tumˈba"],  // INFCOR (ADECEC), entry tumbà "tumbà tombà — tuer, exécuter; Fà more: tumbà un vitellu, un'omu, una pianta" https://adecec.net/infcor/; IPA: INFCOR pronunciation tumbà. (final stress); vowels u/a only
     ja_oki: ["くるしゅん", "kuɾuɕuɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry kuru=sjuN "kuru=sjuN 他 — 1.殺す。主として動物を殺すのにいう。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: sj=ɕ, r=ɾ, N=ɴ
     myv: ["чавомс", "tʃavoms"],  // ru.wiktionary (Эрзянский) чавомс; en.wiktionary Erzya чавомс "ru: чавомс — убивать; en: чавомс /t͡ʃavoms/ 'to beat … to kill'" IPA: en.wiktionary pronunciation /t͡ʃavoms/, written without tie as in row чи /tʃi
+    acf: ["tjwé", "tʃwe"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "tjwé V 1) to kill. Yo tjwé yon bèf épi yon kabwit pou Nwèl.; English–Kwéyòl: kill V tjwé, fè défini, senyen."; IPA: regular orthography (tj=tʃ as in row tjè=tʃɛ)
+    pdc: ["deede", "ˈdeːdə"],  // en.wiktionary 'deede' (Pennsylvania German) "deede verb: to kill. Pronunciation /ˈdeːdə/"; IPA: Wiktionary IPA
   }
 };

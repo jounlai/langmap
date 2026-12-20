@@ -658,6 +658,8 @@ WORDS.ash = {
     ja_oki: "plain",
     lzz: "plain",
     ab: "plain",
+    ho: "plain",
+    cab: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1291,5 +1293,7 @@ WORDS.ash = {
     ja_oki: ["ふぇー", "ɸeː"],  // 国立国語研究所『沖縄語辞典』データ集, p.227 hwee; 索引 p.758 はい〔灰〕 "hwee ① 名 灰。 / はい〔灰〕 hwee，→karahwee" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary hw → ɸ as row fire ふぃー /ɸiː/ (hwii); ee → eː
     lzz: ["მტუტა", "mtʼutʼa"],  // en.wiktionary მტუტა (Laz) via kaikki "მტუტა noun: ash (romanisations mt̆ut̆a, mťuťa; plural მტუტაფე)" https://kaikki.org/dictionary/Laz/; IPA: Georgian-script letters mapped as the row does (ტ → tʼ)
     ab: ["аццышә", "atsʰtsʰəʃʷ"],  // ru.wiktionary аццышә (абхазский) via kaikki "аццышә noun: пепел" https://kaikki.org/ruwiktionary/; IPA: row letter mapping: ц → tsʰ (ацгәы /atsʰɡʷə/), ы → ə, шә → ʃʷ
+    ho: ["lahi kahu", "lahi kahu"],  // A Dictionary of Police Motu (1961) "ashes: lahi kahu, rahurahu (Cent.), lahi momoru / lahi kahu, lahi momoru: ashes" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row (fire lahi /lahi)
+    cab: ["baligi", "baliɡi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "ash, n. baligi (ba-li-gi), n. ceniza, n." https://archive.org/details/garudia; IPA: phonemic orthography; g = ɡ as in the row
   }
 };

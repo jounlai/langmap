@@ -617,6 +617,9 @@ WORDS.breast = {
     co: "plain",
     ami: "susu",
     ja_oki: "plain",
+    gag: "plain",
+    tyv: "plain",
+    ssy: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1208,5 +1211,8 @@ WORDS.breast = {
     co: ["puppa", "ˈpuppa"],  // INFCOR (ADECEC), entry puppa "puppa puppula — sein; ANATUMIA. Tetta di a donna: u ciucciu sughje a puppa di a mamma" https://adecec.net/infcor/; IPA: INFCOR pronunciation pu.ppa; vowels u/a only
     ami: ["coco", "tsotso"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s); en.wiktionary Amis coco 'breast' "coco — 乳房。Tata'ang ko coco no ciwawaay a fafahiyan. 有小孩的婦女乳房很大。" https://amis.moedict.tw/s/coco.json; IPA: Row orthography rule: c=ts, o=o (row waco /watso)
     ja_oki: ["ちーぶっくゎ", "tɕiːbukkʷa"],  // 国立国語研究所『沖縄語辞典』 data, entry ciibuQkwa "ciibuQkwa 名 — 乳房。盛りあがった乳。おっぱい。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: c=tɕ, ii=iː, Q=gemination, kw=kʷ
+    gag: ["memä", "meˈmæ"],  // fr.wiktionary 'memä' (gagaouze), kaikki frwiktionary "memä, nom commun, "Sein, poitrine de la femme."" https://fr.wiktionary.org/wiki/mem%C3%A4; IPA: row orthography: ä = æ (devä /deˈvæ/, derä /deˈræ/), final stress
+    tyv: ["эмиг", "eˈmiɣ"],  // Тенишев Э.Р. (ред.), Тувинско-русский словарь (1968) ""эмиг 1) грудь; 2) вымя; ◊ эмиг уруг грудной ребёнок."" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row conventions: э = e (эки /eˈki/), final г = ɣ (изиг /ɪˈzɪɣ/, уруг /uˈruɣ/), final stress
+    ssy: ["angu", "anɡu"],  // Rosetta Project, Saho Swadesh List ""breast: angu"" https://archive.org/details/rosettaproject_ssy_swadesh-1; IPA: row writes ng as /nɡ/ (angud /anɡud/)
   }
 };

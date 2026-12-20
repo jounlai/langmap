@@ -458,6 +458,7 @@ WORDS.airplane = {
     quz: "bird",
     dzg: "bird",
     maw: "flat",
+    acf: "flat",
   },
   family2: {
     ky: "flyer",
@@ -872,6 +873,7 @@ WORDS.airplane = {
         quz: "loan",
         dzg: "shift",
         maw: "loan",
+        acf: "loan",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1275,6 +1277,7 @@ WORDS.airplane = {
         quz: "avion",
         dzg: "plain",
         maw: "aeroplan",
+        acf: "aeroplan",
       },
       routes: {
         avion: {"color":"#dc2626","emoji":"🐦","en":"French avion, from Latin avis 'bird' (avión, avião, авион)","ja":"フランス語 avion、ラテン語 avis「鳥」から（avión、avião、авион）","ko":"프랑스어 avion, 라틴어 avis '새'에서 (avión, avião, авион)","zh":"法语 avion，源自拉丁语 avis“鸟”（avión、avião、авион）","yue":"法文 avion，源自拉丁文 avis「雀鳥」（avión、avião、авион）","vi":"tiếng Pháp avion, từ tiếng Latin avis 'chim' (avión, avião, авион)","th":"ฝรั่งเศส avion จากละติน avis 'นก' (avión, avião, авион)","id":"Prancis avion, dari Latin avis 'burung' (avión, avião, авион)","hi":"फ़्रांसीसी avion, लैटिन avis 'पक्षी' से (avión, avião, авион)","de":"französisch avion, von lateinisch avis „Vogel“ (avión, avião, авион)","fr":"le français avion, du latin avis « oiseau » (avión, avião, авион)","it":"il francese avion, dal latino avis «uccello» (avión, avião, авион)","es":"el francés avion, del latín avis «ave» (avión, avião, авион)","pt":"o francês avion, do latim avis «ave» (avión, avião, авион)","ru":"французское avion, от латинского avis «птица» (avión, avião, авион)","uk":"французьке avion, від латинського avis «птах» (avión, avião, авион)","ar":"الفرنسية avion، من اللاتينية avis «طائر» (avión، avião، авион)","he":"הצרפתית avion, מהלטינית avis „ציפור” (avión, avião, авион)","sw":"Kifaransa avion, kutoka Kilatini avis 'ndege wa angani' (avión, avião, авион)"},
@@ -1687,5 +1690,6 @@ WORDS.airplane = {
     quz: ["antanka", "anˈtaŋka"],  // es.wiktionary 'antanka' (quechua cuzqueño); also en.wiktionary 'airplane' translation table "=== sustantivo (quz) === ;1 (aeronáutica, vehículos): avión."; IPA: Regular Quechua spelling with penultimate stress; nk → ŋk, as in the row's kunka /ˈkuŋka/
     dzg: ["côfuri", "còfɨ̀rí"],  // Webonary Dazaga–French–English dictionary (SIL Chad) "côfuri còfɨ̀rí côhuri côori n. 1 oiseau bird 2 avion plane, airplane (US), aeroplane (GB)" https://www.webonary.org/dazaga/; IPA: dictionary transcription; same word as row's bird — source gives both senses (homonym lock)
     maw: ["aliplee", "alipleː"],  // Webonary Mampruli Dictionary (William Haun, SIL Ghana) "aliplee English ... n an aeroplane, 'airplane' [Am.], helicopter Atalaata maa daari ti daa guusi aliplee maa." https://www.webonary.org/mampruli/; IPA: row orthography (double vowel→ː)
+    acf: ["plén", "plen"],  // Crosbie, Frank, Leon & Samuel (ed. D. Frank), Kwéyòl Dictionary, Ministry of Education, Saint Lucia / SIL 2001 "plén N airplane. Plén-an wivé ta. The plane arrived late. [< Eng. plane]" https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary's own phonemic spelling key (é = [e]); row style dlo /dlo
   }
 };

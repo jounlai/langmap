@@ -616,6 +616,8 @@ WORDS.fly = {
     dtp_kzj: "plain",
     enq: "plain",
     csb: "leteti",
+    pdc: "fleugana",
+    kfa: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1200,5 +1202,7 @@ WORDS.fly = {
     dtp_kzj: ["tumuhud", "tumuhud"],  // Kadazan dictionary (SIL Webonary 'kadazan') "tumuhud tuhud (to) fly (akan) terbang" https://www.webonary.org/kadazan/; IPA: regular orthography
     enq: ["buu lenge", "buː leŋɡe"],  // Enga dictionary (SIL Webonary 'enga') "buu lenge búu lenge v fly" https://www.webonary.org/enga/; IPA: row convention uu=uː, ng=ŋɡ
     csb: ["latac", "ˈlatats"],  // English Wiktionary (kaikki dump), Kashubian latac "latac verb: to fly (to travel through the air) /ˈla.tat͡s/" https://en.wiktionary.org/wiki/latac; IPA: Wiktionary pronunciation (row writes ts without tie)
+    pdc: ["fliege", "ˈfliːɡə"],  // Rosetta Project, German, Pennsylvania Swadesh List ""fly (v.): fliege"" https://archive.org/details/rosettaproject_pdc_swadesh-1; IPA: row orthography: ie = iː (grie /ɡriː/, vier /fiːɐ̯/), g = ɡ, final e = ə, verbs stressed on first syllable (singe /ˈsɪŋə/)
+    kfa: ["ಪಾರ್", "paːrɨ"],  // Rosetta Project, Kodava Swadesh List ""fly (v.): pār-"" https://archive.org/details/rosettaproject_kfa_swadesh-1; IPA: source stem pār-; row writes consonant-final verb stems with ɨ (ತಿನ್ನ್ /tinnɨ/ for source tinn-)
   }
 };

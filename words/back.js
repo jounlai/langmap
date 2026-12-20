@@ -602,6 +602,11 @@ WORDS.back = {
     ja_oki: "plain",
     tab: "plain",
     ab: "plain",
+    ho: "plain",
+    gil: "plain",
+    ksh: "hrugjaz",
+    tsz: "plain",
+    her: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1174,5 +1179,10 @@ WORDS.back = {
     ja_oki: ["ながに", "naɡani"],  // 国立国語研究所『沖縄語辞典』 p.404; en.wiktionary ながに (Okinawan) "nagani ⓪ 名 — 背中。kusinaganiともいう。 / Wiktionary: ながに 'back', from Proto-Ryukyuan *naganeᴮ" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization nagani
     tab: ["далу", "dalu"],  // en.wiktionary далу (Tabasaran); en.wiktionary 'back' translation table "далу — Noun: back"; IPA: Regular Tabasaran orthography
     ab: ["аҟәаҟәа / абӷа", "aqʼʷaqʼʷa / abʁa"],  // en.wiktionary аҟәаҟәа and абӷа (Abkhaz), via kaikki.org "аҟәаҟәа [aqʼʷaqʼʷa] — back, the rear of the torso; абӷа — back (the rear of body), of native Proto-Northwest Caucasian origin"; IPA: аҟәаҟәа: Wiktionary IPA; абӷа: regular orthography (ӷ = ʁ as in row абӷьы abʁʲə)
+    ho: ["doruna", "doruna"],  // A Dictionary of Police Motu (1961) "back: (1) a person's back: doruna (2) the back of an object: murina / doru(na): back (a person's)" https://archive.org/details/police-motu; IPA: phonemic spelling; the -na form matches how the row cites body parts (matana, kwarana)
+    gil: ["aku", "aku"],  // Bingham, A Gilbertese-English Dictionary (1908) "A'ku, n. the back; the back portion; the roof of a house." https://archive.org/details/gilberteseenglis0000bing; IPA: accent dropped as in the row; plain vowels and k read as written
+    ksh: ["Rögge", "ˈʁøɡə"],  // English Wiktionary, Central Franconian 'Rögge' (via kaikki.org) "Rögge noun (Ripuarian, masculine) — back (rear of the body) /ˈʀøɡə/" https://en.wiktionary.org/wiki/Rögge; IPA: Wiktionary pronunciation; uvular r written ʁ as in most of the row's cells (Brot /bʁoːt/). Kölsch is the central Ripuarian dialect
+    tsz: ["pexu", "peʃu"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "espalda pexu [pesu] / pexu kua [pesu kua] espalda" https://archive.org/details/purepechadiccionario; IPA: x = ʃ as in the row (xurhata /ʃuɽata/)
+    her: ["etambo", "etambo"],  // Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "etambo, Plur. omatambo, S., Rücken; etambo rondjuuo Rücken des Hauses, d. h. Dach." https://archive.org/details/grammatikdesotji00viehuoft; IPA: letters as written (mb as in the row embo)
   }
 };

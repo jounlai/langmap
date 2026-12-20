@@ -326,6 +326,9 @@ WORDS.economy = {
     aa: "plain",
     aii: "household",
     co: "household",
+    myv: "household",
+    tyv: "household",
+    ab: "household",
   },
   family2: {
     cs: "master",
@@ -604,6 +607,9 @@ WORDS.economy = {
         aa: "plain",
         aii: "loan",
         co: "loan",
+        myv: "loan",
+        tyv: "loan",
+        ab: "loan",
       },
       family2: {
         cs: "own",
@@ -879,6 +885,9 @@ WORDS.economy = {
         aa: "plain",
         aii: "econ",
         co: "econ",
+        myv: "econ",
+        tyv: "econ",
+        ab: "econ",
       },
       family2: {
         cs: "gospod",
@@ -1155,5 +1164,8 @@ WORDS.economy = {
     aa: ["maddur", "madˈdur"],  // en.wiktionary maddur (Afar), via kaikki.org Afar dump "maddur noun /madˈdur/ [mʌdˈdʊɾ] — economy" https://en.wiktionary.org/wiki/maddur; IPA: Wiktionary phonemic IPA /madˈdur/
     aii: ["ܐܩܘܢܘܡܝܐ", "ʔɪqoːnoːmiːjɑː"],  // English Wiktionary, Assyrian Neo-Aramaic entry ܐܩܘܢܘܡܝܐ, Standard [ʔɪqoːnoːmiːjɑː] "ܐܩܘܢܘܡܝܐ (noun): economy (system of production and distribution) [ʔɪqoːnoːmiːjɑː]" https://en.wiktionary.org/wiki/ܐܩܘܢܘܡܝܐ; IPA: Wiktionary pronunciation, written in row style [verifier: Confirmed as 'economy (system of production and distribution)'. The draft added a stress mark the source does not give and dropped the ʔ, which the row keeps (ܐ]
     co: ["ecunumia", "ekunuˈmia"],  // INFCOR (ADECEC) "ecunumia economia econumia | écunumi.a | n.f. | économie | economy" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation écunumi.a
+    myv: ["экономика", "ekonomʲika"],  // Akusanat, entry "экономика: fin talous, talouselämä, taloudenhoito ..." IPA: regular Erzya Cyrillic reading in row style
+    tyv: ["экономика", "ekonoˈmika"],  // tyvan.ru Russian–Tuvan dictionary "экономика ж экономика; социалистическая ~ социалистиг экономика; ~ сельского хозяйства көдээ ажыл-агыйның экономиказы" https://tyvan.ru/dictionary; IPA: Russian loan read regularly; stress as in Russian/row loan осьминог osʲmiˈnok
+    ab: ["аекономика", "aekʼonomikʼa"],  // Multitran Russian–Abkhaz dictionary, экономика: 'gen. а-економика' "экономика n — gen. а-економика" IPA: Russian loan with Abkhaz article a-, read regularly (е = e) [verifier: The word is confirmed. In the Abkhaz row plain к is the ejective kʼ (акультура akʼulʲˈtʼura, Китаи kʼitʼai, акы akʼə, аџьыка adʒəkʼa). So aekonomika becomes aek]
   }
 };

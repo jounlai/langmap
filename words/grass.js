@@ -671,6 +671,8 @@ WORDS.grass = {
     ami: "plain",
     to: "plain",
     sce: "plain",
+    bxr: "plain",
+    acf: "herba",
   },
   family2: {
     pt: "plain",
@@ -1312,5 +1314,7 @@ WORDS.grass = {
     ami: ["rengos", "rəŋos"],  // Amis Moedict (new-amis.moedict.tw): 蔡中涵大辭典, 吳明義阿美族語辭典, 方敏英字典, 學習詞表－秀姑巒阿美語 "rengos — 草，草叢 (Tsai); 草的總稱 (Wu); Fey: 'grass * the generic for small grass that grows near the ground'; 學習詞表－秀姑巒阿美語: 草" https://new-amis.moedict.tw/terms/rengos; IPA: Regular Amis orthography as used in the row (e→ə, ng→ŋ)
     to: ["mohuku", "mohuku"],  // POLLEX-Online, MP *mahuku (Churchward, Cwd); en.wiktionary mohuku (Tongan) "Tongan Mohuku — Generic term for grass (Cwd); Wiktionary: mohuku 'grass, weeds'" https://pollex.org.nz/entry/mahuku/; IPA: Regular Tongan orthography, row writes plain letters
     sce: ["osun", "oˈsuŋ"],  // en.wiktionary osun (Dongxiang): {{sce-IPA|osuŋ}}, Noun 'grass', from Proto-Mongolic *ebesün "osun — Pronunciation {{sce-IPA|osuŋ}}; Noun: grass. From Proto-Mongolic *ebesün, compare Mongolian өвс"; IPA: Phonemic form given in the Wiktionary pronunciation template (osuŋ); no stress mark given in the source [verifier: The word is confirmed, and the Wiktionary pronunciation template gives osuŋ. Every word of two or more syllables in this row marks final stress (usu uˈsu, mutun]
+    bxr: ["ногоон", "noˈɡoːŋ"],  // Burlang Russian–Buryat electronic dictionary (burlang.ru) "трава → IPA: same word and IPA as the row's existing green cell ногоон /noˈɡoːŋ/ (homonym green/grass; source gives grass directly)
+    acf: ["zèb", "zɛb"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "English index: grass N zèb1, wazyé. crosscut grass vèwtivè." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (è = ɛ)
   }
 };

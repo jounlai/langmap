@@ -692,6 +692,7 @@ WORDS.child = {
     ady: "plain",
     pis: "plain",
     nhe: "plain",
+    rup: "plain",
   },
   family2: {
     krc: "bala",
@@ -1363,5 +1364,6 @@ WORDS.child = {
     ady: ["сабый", "saːbəj"],  // en.Wiktionary сабый (West Circassian) + ru.Wiktionary сабый (Адыгейский) "en: "сабый [saːbəj] — child"; ru: "сабый [saːbəj] — ребёнок"" IPA: Wiktionary IPA (both editions)
     pis: ["pikinini", "pikinini"],  // en.Wiktionary pikinini (Pijin section) + English 'child' translation table "Pijin pikinini: "child, infant, minor (young person)"; translation table "Pijin: pikinini"" https://en.wiktionary.org/wiki/pikinini; IPA: Transparent Pijin orthography, letter-for-letter as row (mami /mami/)
     nhe: ["pilconetzi", "pilkoˈnetsi"],  // en.wiktionary (Eastern Huasteca Nahuatl) via kaikki.org dump, entry 'pilconetzi' "pilconetzi — noun: child" https://en.wiktionary.org/wiki/pilconetzi; IPA: Row orthography + penultimate stress as in row (maˈkʷili, tɬatʃiaˈkajotɬ); c before o = /k/, tz = /ts/
+    rup: ["ficior", "fiˈtʃor"],  // T. Cunia, An English-Aromanian (Macedo-Romanian) Dictionary (Farsharotu Society), entry CHILD (page image checked); en.wiktionary ficior (Aromanian) ""CHILD s. ficiór; dim. ficiuríc, ficiurúş; coll. ficiuráme"" https://archive.org/details/an-english-aromanian-macedo-romanian-dictionary; IPA: stress from the dictionary's accent (ficiór); ci = tʃ as in row cicior /tʃiˈtʃor/
   }
 };

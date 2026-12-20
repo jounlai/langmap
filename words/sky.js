@@ -696,6 +696,8 @@ WORDS.sky = {
     ho: "plain",
     ctu: "plain",
     cab: "plain",
+    acf: "caelum",
+    enq: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1365,5 +1367,7 @@ WORDS.sky = {
     ho: ["guba", "ɡuba"],  // A Dictionary of Police Motu (1961) "sky: guba" https://archive.org/details/police-motu; IPA: g=ɡ as in the row (thunder guba boiboi ɡuba boiboi)
     ctu: ["panchan", "pantʃan"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "panchan s cielo; Tila: chan" https://archive.org/details/choldiccionarioed3; IPA: ch=tʃ as in the row
     cab: ["seiri", "seiɾi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "seiri (sei-ri), n. sky, n. cielo, n. / heaven, n. seiri" https://archive.org/details/garudia; IPA: r=ɾ as in the row
+    acf: ["syèl / lézè", "sjɛl / lezɛ"],  // Kwéyòl Dictionary (Frank ed., 2001) "syèl N 1) sky. Syèl-la té kouvè èk nwaj. The sky was covered with [clouds]; lézè N sky, air. Lè mwen gadé an lézè-a ...; English index: sky N lézè, syèl." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: y = [j], è = [ɛ], é = [e]
+    enq: ["kaiti", "kaiti"],  // Lang 1973, Enga Dictionary (Pacific Linguistics C-20) "kaiti S n sky, heaven; kaiti-kisa, yake, yalya (M). (English index: sky — kaiti, kaiti-kisa, kati, lipina, yake, yalya (M))" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Regular Enga orthography; accents dropped as in the row. The scan's OCR is noisy, so the verifier should check the headword against the page image.
   }
 };

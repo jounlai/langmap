@@ -398,6 +398,7 @@ WORDS.shootingstar = {
     ia: "other",
     mk: "plain",
     so: "plain",
+    cab: "plain",
   },
   routes: {
     falling: {"color":"#2563eb","emoji":"⬇️","en":"a falling star","ja":"落ちる星","ko":"떨어지는 별","zh":"落下的星","yue":"跌落嘅星","vi":"sao rơi","th":"ดาวที่ตก","id":"bintang jatuh","hi":"गिरता तारा","de":"fallender Stern","fr":"étoile qui tombe","it":"stella che cade","es":"estrella que cae","pt":"estrela que cai","ru":"падающая звезда","uk":"зірка, що падає","ar":"نجم يسقط","he":"כוכב שנופל","sw":"nyota inayoanguka"},
@@ -741,5 +742,6 @@ WORDS.shootingstar = {
     ia: ["meteoro", "meteˈoro"],  // Interlingua-English Dictionary (IALA/Gode 1951), archive.org scan "meteoro » meteor (1. atmospheric phenomenon; 2. shooting star)" https://archive.org/details/interlingua-english-dictionary; IPA: IED letter values, with stress on the vowel before the last consonant (mete-O-ro)
     mk: ["метеор", "mɛtɛˈɔr"],  // Дигитален речник на македонскиот јазик (drmj.eu) метеор; en.wiktionary метеор (Macedonian, mk-IPA метео́р) "метеор … 1. Мало небесно тело што при навлегувањето во повисоките слоеви на Земјината атмосфера гори и создава светлечка линија, ѕвезда што паѓа." IPA: Regular Macedonian spelling with fixed antepenultimate stress, as the row writes колено /ˈkɔlɛnɔ/ [verifier: drmj.eu sense 1 confirms 'ѕвезда што паѓа'. But this loanword breaks the antepenultimate rule: en.wiktionary marks the stress метео́р, on the last syllable. The]
     so: ["jibin", "dʒibin"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""jibin (-ta) n2-f falling star, meteor"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: j = dʒ
+    cab: ["gali", "ɡali"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "shooting star, n. gali (ga-li), n. estrella fugaz, n." https://archive.org/details/garudia; IPA: phonemic orthography; g = ɡ
   },
 };

@@ -522,6 +522,7 @@ WORDS.lie = {
     ty: "takoto",
     ho: "plain",
     tsz: "plain",
+    acf: "collocare",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1013,5 +1014,6 @@ WORDS.lie = {
     ty: ["taʻoto", "taʔoto"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (PN *TAKOTO) "PN.TAKOTO | Taʔoto | Sommeil, dormir, etre couchee, se coucher | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: phonemic orthography. HOMONYM LOCK: the same word is the row's sleep cell; the source gives both 'dormir' and 'être couché, se coucher'
     ho: ["hekure", "hekure"],  // A Dictionary of Police Motu (1961) "lie: (1) to lie: koikoi gwauraia, koia (2) a lie: koikoi (3) to lie down: hekure" https://archive.org/details/police-motu; IPA: phonemic orthography
     tsz: ["ichapini", "itʃapini"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "ichapini acostarse" https://archive.org/details/purepechadiccionario; IPA: ch=tʃ; -ni infinitive as in the row
+    acf: ["kouché", "kuʃe"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "kouché V 1) to lie down, to go to bed. Yo kouché mé yo pa dòmi. They lay down but they didn't sleep. / lie2, lie down V kouché." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography (ou = u, ch = ʃ, é = e)
   }
 };

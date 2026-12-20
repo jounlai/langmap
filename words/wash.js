@@ -527,6 +527,7 @@ WORDS.wash = {
     ami: "plain",
     ja_oki: "plain",
     lzz: "plain",
+    ksh: "waskan",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1022,5 +1023,6 @@ WORDS.wash = {
     ami: ["misawsaw", "misawsaw"],  // Amis Moedict: 蔡中涵大辭典; 吳明義阿美族語辭典; 原住民族語言線上辭典 "misawsaw — 洗，洗滌 (Tsai); 洗（一般）(Wu); ILRDF: 洗(米、菜、鍋、手), 備註：不可用於洗衣服、洗頭" https://new-amis.moedict.tw/terms/misawsaw; IPA: Regular Amis orthography
     ja_oki: ["あらゆん", "ʔaɾajuɴ"],  // 国立国語研究所『沖縄語辞典』 data release, p.121 "?ara=juN ① 他 — 洗う。また,洗濯する。karazi～.髪を洗う。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization ?arajuN (? = glottal stop, N = moraic nasal), row style ʔ…ɴ as in ぬぬん nunuɴ
     lzz: ["ონახუ", "onaxu"],  // en.wiktionary ონახუ / ნახუმს (Laz), via kaikki.org "ონახუ — verbal noun of ნახუმს (naxums): washing, wash; ნახუმს /ˈnɑxums/ 'to wash'"; IPA: Regular orthography; o-…-u verbal noun like the row's ოშუ oʃu 'drink', x as in row დაჩხური datʃxuri
+    ksh: ["wäsche", "ˈʋɛʃə"],  // koelsch-woerterbuch.de 'wäsche'; en.wiktionary wäsche (Central Franconian) "Kölsch Wörterbuch: "wäsche Kölsch – waschen Hochdeutsch"; en.wikt: wäsche /ˈʋɛʃə/ 'to wash' (umlaut found throughout western dialects)" https://www.koelsch-woerterbuch.de/; IPA: en.wiktionary pronunciation; row already uses ʋ (wesse /ˈʋesə/)
   }
 };

@@ -704,6 +704,9 @@ WORDS.year = {
     maw: "plain",
     ami: "plain",
     ja_oki: "nian",
+    acf: "annus",
+    ext: "annus",
+    ksh: "jera",
   },
   family2: {
     ar_qur: "am",
@@ -1386,5 +1389,8 @@ WORDS.year = {
     maw: ["yuumni", "juːmni"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "yuumni 1 n year"; IPA: Row rules y=j, uu=uː (yuuri /juːri)
     ami: ["miheca", "mihətsa"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s); Fey Amis dictionary (amis.moedict.tw/p) 'year * years 年，年歲' "miheca — 年、年齡、輪回一次，過年。Fa'elohay a miheca to anini. 今天是新的一年了。" https://amis.moedict.tw/s/miheca.json; IPA: Row orthography rule: e=ə, c=ts (row cecay /tsətsaj)
     ja_oki: ["年", "tuɕi"],  // 国立国語研究所『沖縄語辞典』 data, entry tusi "tusi 名 — 年。時間の単位。また,年齢。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: si=ɕi (row ふし /ɸuɕi)
+    acf: ["lanné", "lãne"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "lanné (var: nanné) N year. Lanné sala kay ni an chay lapli.; English–Kwéyòl: year N lanné, an4."; IPA: regular orthography: 'ann' = nasal ã + n, as row lannèj /lãnɛʒ/, lannwit /lãnwit/
+    ext: ["añu", "ˈaɲu"],  // en.wiktionary 'añu' (Extremaduran, < Latin annus); ext.wikipedia year articles "==Extremaduran== Noun (plural añus) # year; ext.wikipedia: "2007 hue un añu normal encetau en lunis""; IPA: regular orthography (ñ=ɲ, cf. montaña /monˈtaɲa/)
+    ksh: ["Johr", "jɔə̯"],  // en.wiktionary 'Johr' (Central Franconian, Ripuarian) "Johr noun (Ripuarian, dialectal including, neuter) year. /jɔə̯/"; IPA: Wiktionary IPA
   }
 };

@@ -545,6 +545,13 @@ WORDS.worm = {
     ja_oki: "plain",
     ctu: "plain",
     tsz: "plain",
+    acf: "wrmis",
+    nch: "plain",
+    gag: "kurt",
+    ami: "plain",
+    lbe: "plain",
+    lzz: "plain",
+    enq: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1060,5 +1067,12 @@ WORDS.worm = {
     ja_oki: ["みみじ", "mimidʑi"],  // 国立国語研究所『沖縄語辞典』(1963, rev. 2001) data release, okinawa_01.xlsx p.378 "378 mimizi ⓪ 名 みみず。 (index okinawa_02: みみず〔蚯蚓〕 mimizi，→?amizi)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanisation mimizi (Shuri); zi written dʑi as in the row's 水 midʑi
     ctu: ["motsoʼ", "motsoʔ"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "motso' s gusano • i motso'lel sus gusanos" https://archive.org/details/choldiccionarioed3; IPA: ' = saltillo ʔ, written ʼ in the row
     tsz: ["karhasï", "kaɽasɨ"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "karhasï [kalasï] gusano, tejocote; (index) gusano karhasï" https://archive.org/details/purepechadiccionario; IPA: rh=ɽ, ï=ɨ as in the row (itsï iˈtsɨ); final ï is OCR'd as i* in the scan, the bracketed old spelling shows the same vowel
+    acf: ["vè", "vɛ"],  // Kwéyòl Dictionary (Frank ed., 2001) "vè3 N worm. Vyann-an gaté; i benyen vè. The meat is spoiled; it is full of [worms]" https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: è = [ɛ]
+    nch: ["tlalokuili", "tɬalokˈwili"],  // es.wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "tlalokuili, sustantivo: Lombriz. /t͡ɬa.lokˈwi.li/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: Source IPA, row style
+    gag: ["kurt", "kurt"],  // ru.wiktionary (Гагаузский), via kaikki.org ru dump "курт — 1) зверь 2) червяк" IPA: ru.wiktionary gives the Cyrillic spelling курт; the row's Latin spelling kurt follows the one-to-one Gagauz Cyrillic-to-Latin mapping. Regular orthography, monosyllable.
+    ami: ["ʼatikak", "ʔatikak"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw); en.wiktionary 'atikak 'earthworm' "'atikak — 蚯蚓。Mikarkar to 'atikak ci akong sapariri' patiked. 阿公挖土撿蚯蚓當釣魚餌。" https://amis.moedict.tw/s/'atikak.json; IPA: Row orthography rule ʼ = ʔ (row ʼayam /ʔajam)
+    lbe: ["ятӏи", "jatʼi"],  // ru.wiktionary (Лакский), via kaikki.org ru dump "ятӀи — зоол. червь, червяк" IPA: Regular Lak orthography (я = ja, тӏ = tʼ; cf. row тӏиму /tʼimu). The row's шатта is snake, which ru.wiktionary also glosses 'червь, червяк, змея', so ятӏи is the worm-only word.
+    lzz: ["მუნტური", "muntʼuri"],  // en.wiktionary (Laz), via kaikki.org "მუნტური (munťuri) noun — worm, maggot (Sumla, Arkabi, Khopa–Batumi, Chkhala). Inherited from Proto-Kartvelian *maṭl-." https://en.wiktionary.org/wiki/მუნტური; IPA: Regular Laz Georgian-script reading (ტ = tʼ), as in the row's წკარი /tsʼkʼari
+    enq: ["imu", "imu"],  // Lang, Adrianne. 1973. Enga Dictionary with English Index. Pacific Linguistics C-20 (ANU open repository) "imu S n worm, grub, earthworm; manga. (English index: worm — imamu, ímu, manga)" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Regular Enga orthography; the row writes Lang's/ABVD forms without the accent marks (row note on maita)
   }
 };

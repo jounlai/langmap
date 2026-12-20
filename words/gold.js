@@ -981,6 +981,7 @@ WORDS.gold = {
     okz: "emas",
     ar_ma: "dahab",
     dtp_kzj: "emas",
+    ksh: "yellow",
   },
   routes: {
     yellow: {"color":"#ca8a04","emoji":"💛","en":"from a \"yellow\" word (gold, золото, zar, vàng)","ja":"「黄色」の語から (gold, золото, zar, vàng)","ko":"'노랑'의 말에서 (gold, золото, zar, vàng)","zh":"来自表示“黄”的词 (gold, золото, zar, vàng)","yue":"嚟自解「黃」嘅詞 (gold, золото, zar, vàng)","vi":"từ một từ chỉ \"màu vàng\" (gold, золото, zar, vàng)","th":"จากคำว่า \"เหลือง\" (gold, золото, zar, vàng)","id":"dari kata \"kuning\" (gold, золото, zar, vàng)","hi":"\"पीले\" के शब्द से (gold, золото, zar, vàng)","de":"von einem Wort für „gelb“ (gold, золото, zar, vàng)","fr":"d'un mot pour « jaune » (gold, золото, zar, vàng)","it":"da una parola per «giallo» (gold, золото, zar, vàng)","es":"de una palabra para «amarillo» (gold, золото, zar, vàng)","pt":"de uma palavra para «amarelo» (gold, золото, zar, vàng)","ru":"от слова «жёлтый» (gold, золото, zar, vàng)","uk":"від слова «жовтий» (gold, золото, zar, vàng)","ar":"من كلمة «أصفر» (gold, золото, zar, vàng)","he":"ממילה ל\"צהוב\" (gold, золото, zar, vàng)","sw":"kutoka neno la \"manjano\" (gold, золото, zar, vàng)"},
@@ -1913,5 +1914,6 @@ WORDS.gold = {
     okz: ["មាស", "maːh"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (Pacific Linguistics 597, 2009), ANU open access "mās ~ māss ~ mas /maːh/. [Ang. mās; mod. មាស mās ... 'n. gold'] 1. n. Gold. ... mās: K.138:11 (A.D. 620) ..." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic /maːh/ stated by Jenner (same system as row: seh, wɔh)
     ar_ma: ["ذهب", "dhəb"],  // Harrell, A Dictionary of Moroccan Arabic (both parts) "gold - 1. dheb pl. dhuba, dhubat. Is that real gold? waš hadak dheb haqiqi? / dheb gold" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell dheb; same IPA as sibling arq دهب /dhəb/
     dtp_kzj: ["amas", "amas"],  // Kadazan dictionary (SIL Webonary 'kadazan') "amas gold, golden emas ... He gave me a gold ring." https://www.webonary.org/kadazan/; IPA: regular orthography
+    ksh: ["Jold", "jolt"],  // English Wiktionary, Central Franconian 'Jold' (via kaikki.org) "Jold noun (Ripuarian, neuter) — gold /jolt/, /jɔlt/" https://en.wiktionary.org/wiki/Jold; IPA: Wiktionary pronunciation; Ripuarian j for g as in the row (jevve /ˈjɛvə/, grön /jʁøːn/)
   },
 };

@@ -795,6 +795,8 @@ WORDS.woman = {
     krc: "plain",
     ami: "bahi",
     ltg: "plain",
+    cab: "plain",
+    acf: "femina",
   },
   routes: {
     gwen: {"color":"#2563eb","emoji":"🌾","en":"Proto-Indo-European *gʷḗn (žena, kvinna, γυναίκα)","ja":"印欧祖語 *gʷḗn (žena, kvinna, γυναίκα)","ko":"인도유럽 조어 *gʷḗn (žena, kvinna, γυναίκα)","zh":"原始印欧语 *gʷḗn (žena, kvinna, γυναίκα)","yue":"原始印歐語 *gʷḗn (žena, kvinna, γυναίκα)","vi":"tiếng Ấn-Âu nguyên thủy *gʷḗn (žena, kvinna, γυναίκα)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷḗn (žena, kvinna, γυναίκα)","id":"Proto-Indo-Eropa *gʷḗn (žena, kvinna, γυναίκα)","hi":"आदि-भारोपीय *gʷḗn (žena, kvinna, γυναίκα)","de":"urindogermanisch *gʷḗn (žena, kvinna, γυναίκα)","fr":"le proto-indo-européen *gʷḗn (žena, kvinna, γυναίκα)","it":"il protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","es":"el protoindoeuropeo *gʷḗn (žena, kvinna, γυναίκα)","pt":"o proto-indo-europeu *gʷḗn (žena, kvinna, γυναίκα)","ru":"праиндоевропейское *gʷḗn (žena, kvinna, γυναίκα)","uk":"праіндоєвропейське *gʷḗn (žena, kvinna, γυναίκα)","ar":"الهندو-أوروبية الأم *gʷḗn (žena، kvinna، γυναίκα)","he":"הפרוטו-הודו-אירופית *gʷḗn (žena, kvinna, γυναίκα)","sw":"Kihindi-Kiulaya asilia *gʷḗn (žena, kvinna, γυναίκα)"},
@@ -1562,5 +1564,7 @@ WORDS.woman = {
     krc: ["тиширыу", "tiʃiˈrɯw"],  // ru.wiktionary (Karachay-Balkar section) via kaikki ruwiktionary dump "тиширыу — noun — женщина" IPA: Cyrillic orthography: ы=/ɯ/ (къызыл /qɯˈzɯl/), у after vowel=/w/ (суу /suw/); final stress as row
     ami: ["fafahiyan", "fafahijan"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "fafahiyan | 詞根 fafahiy | 秀姑巒阿美語 | 女生；女士；婦女；女孩" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y → j; same word as row daughter 'fafahiyan a wawa' /fafahijan a wawa/
     ltg: ["sīva", "ˈsʲiːva"],  // en.wiktionary sīva (Latgalian) via kaikki "sīva noun [ˈsʲìːva]: wife, woman" https://kaikki.org/dictionary/Latgalian/; IPA: Wiktionary pronunciation (tone mark dropped as in row); same word as row wife sīva, and the source gives both senses
+    cab: ["hiñaru", "hiɲaɾu"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "hiñaru (hi-ña-ru), n. woman, n. mujer, n." https://archive.org/details/garudia; IPA: phonemic orthography; ñ = ɲ as in the row (gañe /ɡaɲe/); r = ɾ
+    acf: ["fanm", "fãm"],  // English Wiktionary 'fanm' (Antillean Creole), citing Frank, Kwéyòl Dictionary (St Lucia) "fanm — Noun: woman; girl. Synonym: madanm. From French femme. References: R:gcf:Frank" https://en.wiktionary.org/wiki/fanm; IPA: creole spelling an = ã with the following m sounded, as in the row (manman /mãmã/)
   }
 };

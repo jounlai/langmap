@@ -551,6 +551,8 @@ WORDS.ice = {
     tab: "plain",
     co: "glacies",
     rup: "glacies",
+    to: "plain",
+    acf: "glacies",
   },
   family2: {
     vi_s: "bing",
@@ -1070,5 +1072,7 @@ WORDS.ice = {
     tab: ["миркк", "mirkː"],  // en.wiktionary миркк (Tabasaran); en.wiktionary 'ice' translation table "миркк — Noun: ice. Akin to Budukh мук and Lezgi мурк."; IPA: Regular Tabasaran orthography; doubled consonant = long, as in the row's ппазипенди pːazipendi
     co: ["ghjacciu", "ˈɟattʃu"],  // en.wiktionary ghjacciu (Corsican), citing INFCOR "ghjacciu /ˈɟat.t͡ʃu/ — # ice # ice cream. From Latin glacies, *glacium. Ref: R:co:INFCOR 'ghjacciu ghiacciu'"; IPA: Wiktionary IPA, tie bar and syllable dot dropped as in row manghjà manˈɟa
     rup: ["gljets", "ɡʎets"],  // en.wiktionary gljets (Aromanian), via kaikki.org; en.wiktionary 'ice' translation table "gljets noun (neuter) — ice; frost. From Vulgar Latin *glacium; compare Romanian gheață"; IPA: Regular Aromanian orthography (lj = ʎ, ts = ts); monosyllable without stress mark like row vin
+    to: ["ʻaisi", "ʔaisi"],  // NSW Department of Education, Bilingual Dictionary for ESL Beginners: English/Tongan (EAL/D) "n ice ‘aisi; n ice-cream ‘aisikilimi" https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/multicultural-education/eald/eald-bilingual-dictionary-tongan.pdf; IPA: regular Tongan orthography, fakauʻa = ʔ as in row's faʻē faʔeː
+    acf: ["laglas", "laɡlas"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "laglas N ice. La pa ni pyès laglas an vè mwen. There's no ice in my glass. [< Fr. la glace]" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
   }
 };

@@ -610,6 +610,9 @@ WORDS.dry = {
     co: "siccus",
     ami: "plain",
     ja_oki: "plain",
+    acf: "siccus",
+    lzz: "plain",
+    ksh: "drugiz",
   },
   family2: {
     it: "plain",
@@ -1188,5 +1191,8 @@ WORDS.dry = {
     co: ["seccu", "ˈsɛkku"],  // INFCOR (ADECEC), entry seccu "seccu siccu — sec; Privu d'umidità: un pannu seccu, terra secca" https://adecec.net/infcor/; IPA: INFCOR pronunciation sè.ccu (grave accent = open ɛ, stressed)
     ami: ["malicang", "malitsaŋ"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s), index entry malicang "malicang — 乾，乾燥，乾涸的。" https://amis.moedict.tw/s/index.json; IPA: Row orthography rule: c=ts, ng=ŋ
     ja_oki: ["かーらきさん", "kaːɾakisaɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry kaarakisaN "kaarakisaN 形 — （道などが）乾いている。kaarakisaru mici.乾いた道。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: aa=aː, r=ɾ, N=ɴ; -saN adjective like row ゆたしゃん/まぎさん
+    acf: ["sèk", "sɛk"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "sèk1 ADJ dry. I lavé wòb-la mé i p'òkò sèk."; IPA: regular orthography
+    lzz: ["ხომულა", "xomula"],  // en.wiktionary 'ხომულა' (Laz) "ხომულა (xomula, var. ხომბულა) adj: dry. Inherited from Proto-Georgian-Zan *qm-el- ('dry; dry land')"; IPA: regular Georgian-script transliteration as used in row
+    ksh: ["drüch", "dʀyɕ"],  // en.wiktionary 'drüch' (Central Franconian, tagged Ripuarian) "drüch adj (Ripuarian) dry. /dʀyɕ/. From Middle High German drǖge"; IPA: Wiktionary IPA (row also uses ʀ and ɕ, e.g. sterve /ˈʃtɛʀvə/, ich /ɪɕ/)
   }
 };

@@ -655,6 +655,7 @@ WORDS.see = {
     ami: "plain",
     ja_oki: "plain",
     to: "plain",
+    acf: "weyd",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1289,5 +1290,6 @@ WORDS.see = {
     ami: ["minengneng", "minəŋnəŋ"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "minengneng | 詞根 nengneng | 秀姑巒阿美語 | 看" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e → ə, ng → ŋ
     ja_oki: ["んーじゅん", "ɴːdʑuɴ"],  // 国立国語研究所『沖縄語辞典』(1963, 2001改訂) データ集 okinawa_01/02.xlsx, p.437 'NNzuN; 索引 p.793 みる〔見る〕 "'NNzuN ⓪ 他･不規則 1.見る。sibai～芝居を見る。 / みる〔見る〕 nuuN，'NNzuN …" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary phonemic notation: ' = no glottal onset, NN = two-mora syllabic nasal, zuN → dʑuɴ exactly as row swim ?wiizuN → ʔwiːdʑuɴ, 'N → ɴː as row earth 'Nca → ɴːtɕa
     to: ["sio", "sio"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (MP.TIRO) "MP.TIRO | Sio | To look, look at, or see (ki) | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: regular Tongan orthography
+    acf: ["wè", "wɛ"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "wè V to see. Nou maché anba-a la mé nou pa wè léfan-an.; English–Kwéyòl: see V 1) wè."; IPA: regular orthography
   }
 };

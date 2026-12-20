@@ -690,6 +690,10 @@ WORDS.hair = {
     ctu: "plain",
     tsz: "plain",
     cab: "plain",
+    acf: "capillus",
+    gag: "sac",
+    co: "capillus",
+    lbe: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1364,5 +1368,9 @@ WORDS.hair = {
     ctu: ["tsutsel", "tsutsel"],  // Aulie & Aulie, Diccionario Ch'ol (SIL) "*tsutsel s 1. pluma de pajaro 2. pelo 3. vello de hombre • *tsutsel la col cabellos" https://archive.org/details/choldiccionarioed3; IPA: phonemic orthography. HOMONYM LOCK with feather: the source gives both senses
     tsz: ["jauiri", "xawiɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007 e-ed.), archive.org purepechadiccionario "jauiri pelo, cabello" https://archive.org/details/purepechadiccionario; IPA: j=x, u before vowel=w, r=ɾ as in the row (uata wata)
     cab: ["idiburi", "idibuɾi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "hair, n. idiburi (i-di-bu-ri), n. cabello, n. / hair, n. iyu (i-yu), n. pelo, n." https://archive.org/details/garudia; IPA: r=ɾ; no written accent, so no stress mark, as in the row's igiri iɡiɾi
+    acf: ["chivé", "ʃive"],  // Kwéyòl Dictionary (Frank ed., 2001) "chivé N hair. Yo koupé chivé'y paski i té ka vin twò lonng.; English index: hair N 1) chivé. 2) pwèl." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: ch = [ʃ], é = [e]
+    gag: ["saç", "satʃ"],  // fr.wiktionary (via kaikki.org frwiktionary, Gagaouze) "saç, nom: Cheveu." https://kaikki.org/frwiktionary/Gagaouze/index.html; IPA: Regular Gagauz Latin orthography as in the row (ç = tʃ; kuş /kuʃ)
+    co: ["capellu", "kaˈpellu"],  // fr.wiktionary (via kaikki.org frwiktionary, Corse) "capellu, nom: Cheveu. \ka.ˈpe.l.lu\ (also southern capeddu \ka.ˈpe.d.du\)" https://kaikki.org/frwiktionary/Corse/index.html; IPA: Source IPA
+    lbe: ["чӏара", "tʃʼara"],  // ru.wiktionary (Лакский), via kaikki.org ru dump "чӀара — волос, волосы" IPA: Regular Lak orthography as in the row (чӏ = tʃʼ, cf. row чӏелму /tʃʼelmu); palochka normalised to the row's ӏ
   }
 };

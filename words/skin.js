@@ -635,6 +635,8 @@ WORDS.skin = {
     tzo: "plain",
     ami: "plain",
     ja_oki: "plain",
+    ho: "plain",
+    tsz: "plain",
   },
   family2: {
     tr: "teri",
@@ -1238,5 +1240,7 @@ WORDS.skin = {
     tzo: ["nukul", "nukul"],  // WOLD, Zinacantán Tzotzil vocabulary (Haviland), meaning 'the skin or hide' "ZinacantanTzotzil | the skin or hide | nukul | n u k u l (possessed nukulal)" https://wold.clld.org/vocabulary/33; IPA: WOLD segments n u k u l
     ami: ["fanges", "faŋəs"],  // Amis Moedict: 蔡中涵大辭典; 吳明義阿美族語辭典 "fanges — 皮膚，肉皮 (Tsai); 皮膚；皮的 (Wu). Kohecalay ko fanges nona kaying 'this girl's skin is fair'" https://new-amis.moedict.tw/terms/fanges; IPA: Regular Amis orthography (ng→ŋ, e→ə)
     ja_oki: ["かー", "kaː"],  // 国立国語研究所『沖縄語辞典』 p.297 and Japanese index ひふ〔皮膚〕 "kaa ⓪ 名 — 皮。皮膚･皮革･樹皮など,ものの表面に張ったもの。 / ひふ〔皮膚〕 kaa" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization kaa
+    ho: ["kopina", "kopina"],  // A Dictionary of Police Motu (1961) "skin: (1) to skin: kopaia (2) a skin: kopina / kopina: skin, surface the peel" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row
+    tsz: ["sïkuiri", "sɨkʷiɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "piel sikuiri [sɨkuiri] / s'ikuiri [sɨkuiri] piel, cuero / cuero sikuiri" https://archive.org/details/purepechadiccionario; IPA: Lathrop's bracket shows the high central vowel (ï = ɨ, as in the row kutsïkua /kuˈtsɨkʷa/; same bracket as sikuapu 'araña'); kui = kʷi as in kuini /kʷini/
   }
 };

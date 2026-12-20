@@ -695,6 +695,9 @@ WORDS.smoke = {
     guc: "plain",
     ami: "plain",
     ja_oki: "plain",
+    acf: "plain",
+    nch: "plain",
+    ltg: "dhuhmos",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1357,5 +1360,8 @@ WORDS.smoke = {
     guc: ["amüsain", "amɨsain"],  // Captain & Captain 2005, p. 73 "humo n.m. amüsain." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: ü→ɨ as in the row
     ami: ["acefel", "atsəfəl"],  // Amis Moedict: 原住民族語言線上辭典 (ILRDF); 學習詞表－馬蘭阿美語, 恆春阿美語 "acefel — 煙. Ma'osi kako to acefel no tamako 'I hate the smell of cigarette smoke' (ILRDF online dictionary)" https://new-amis.moedict.tw/terms/acefel; IPA: Regular Amis orthography (c→ts, e→ə)
     ja_oki: ["きぶし", "kibuɕi"],  // 国立国語研究所『沖縄語辞典』 p.319 "kibusi ① 名 — 煙。cimuriともいう。～macaasjuN.煙がうずを巻く。 (cimuri is marked 文, literary)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary romanization kibusi; si → ɕi as in row しば ɕiba
+    acf: ["lafimé", "lafime"],  // Kwéyòl Dictionary (Frank ed., 2001) "lafimé (var: lafimen) N 1) smoke, haze. Machin sala ka fè an chay lafimé. That truck makes a lot of smoke." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: é = [e]
+    nch: ["pojtli", "ˈpohtɬi"],  // es.wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "pojtli, sustantivo: Humo. /ˈpoh.t͡ɬi/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: Source IPA, row style
+    ltg: ["dyumi", "ˈdɨu̯mʲi"],  // ru.wiktionary (Латгальский), via kaikki.org ru dump "dyumi — дым; транскрипция [dɘ͡ums] (ед.), [dɘ͡umʲi] (мн.)" https://ru.wiktionary.org/wiki/dyumi; IPA: Source IPA, written with the row's y = ɨ and u̯ diphthong convention (putnys /ˈputnɨs, kauls /kau̯ls). The plural is the usual 'smoke' form, as in Latvian dūmi.
   }
 };

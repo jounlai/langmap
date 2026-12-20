@@ -539,6 +539,8 @@ WORDS.burn = {
     ami: "plain",
     ja_oki: "plain",
     to: "plain",
+    acf: "brusler",
+    nch: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1044,5 +1046,7 @@ WORDS.burn = {
     ami: ["macoraf", "matsoraf"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 阿美語 "macoraf | root coraf | 火燒 (coraf 燒；燃燒)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: c=ts; ma- verb form like row mafer, mapatay
     ja_oki: ["めーゆん", "meːjuɴ"],  // 国立国語研究所『沖縄語辞典』(Shuri) data "mee=juN ① 自 燃える。 (索引 もえる〔燃える〕 meejuN)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary romanization meejuN, ee=eː
     to: ["vela", "vela"],  // Churchward, Tongan Dictionary (1959) via POLLEX (OC.WELA.A) "Vela | To be on fire, to catch fire; to burn, be burning; to be burnt; to be scorched or scalded | (Cwd)" https://pollex.org.nz/language/tongan/; IPA: phonemic Tongan orthography
+    acf: ["bwilé", "bwile"],  // Kwéyòl Dictionary (Frank ed., 2001) "bwilé V 1) to burn, to burn down. Sé ti manmay-la bwilé kay-la ...; English index: burn V bwilé." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf; IPA: Dictionary spelling key: w = [w], é = [e]
+    nch: ["lemeni", "leˈmeni"],  // es.wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "lemeni, verbo: Arder en llamas. /leˈme.ni/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: Source IPA, row style. The gloss is intransitive 'burn in flames'; the verifier should check it is the plain verb.
   }
 };

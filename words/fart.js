@@ -396,6 +396,7 @@ WORDS.fart = {
     to: "plain",
     ty: "plain",
     ja_oki: "pi",
+    rup: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -740,5 +741,6 @@ WORDS.fart = {
     to: ["teʻepilo", "teʔepilo"],  // Churchward 1959, Tongan Dictionary, via POLLEX (PN *TEQE.2) "PN.TEQE.2 | Teʔe/pilo | Fart | (Cwd)" https://pollex.eva.mpg.de/language/tongan/; IPA: phonemic Tongan orthography, ʻ=ʔ as in the row
     ty: ["hū", "huː"],  // Lemaître 1973, Lexique du tahitien contemporain, via POLLEX (NP *SUU.2) "NP.SUU.2 | Huu | Pet, péter | (Lmt)" https://pollex.eva.mpg.de/language/tahitian/; IPA: doubled vowel = long ū
     ja_oki: ["屁", "ɸiː"],  // 国立国語研究所『沖縄語辞典』 data release, okinawa_01.xlsx p.233 "233 hwii ⓪ 名 屁。～hwijuN.屁をひる。 (index: へ〔屁〕 hwii)" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary hwii = ɸiː as in the row's fire ふぃー ɸiː. HOMONYM: same sound as fire; the dictionary lists 火 and 屁 as separate hwii entries; written with kanji 屁 to keep the cells apart
+    rup: ["bishinã", "biˈʃinə"],  // T. Cunia, An English-Aromanian (Macedo-Romanian) Dictionary, entry FART (page image checked) ""FART s. bişínă; (as ono.) pârţ"" https://archive.org/details/an-english-aromanian-macedo-romanian-dictionary; IPA: stress from the dictionary accent (bişínă); ş written sh and ă written ã in the row's orthography (mãshcu /ˈməʃku/, lunã /ˈlunə/)
   },
 };

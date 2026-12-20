@@ -650,6 +650,10 @@ WORDS.come = {
     kpe: "plain",
     mdf: "plain",
     gag: "kel",
+    ho: "mari",
+    gil: "plain",
+    cab: "plain",
+    tsz: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1274,5 +1278,9 @@ WORDS.come = {
     kpe: ["pa", "pa"],  // Kpelle: A Reference Handbook (1981, ERIC) "Imperative: Pa! Ka pa! — Come! (s.) Come! (pl.); a wala pa ... If I come" https://archive.org/details/micro_IA41153762_0303; IPA: regular orthography
     mdf: ["самс", "sams"],  // ru.wiktionary (Мокшанский) самс; en.wiktionary Moksha самс "самс — прийти (пешком); en.wiktionary: самс /ˈsams/ 'to arrive'" IPA: en.wiktionary pronunciation /ˈsams/
     gag: ["gelmää", "ɟelˈmæː"],  // ru.wiktionary (kaikki ruwiktionary Гагаузский dump), entry гелмӓӓ (Cyrillic spelling of gelmää) "гелмӓӓ (verb) — приходить" IPA: Regular Gagauz orthography: g before front vowel = ɟ (row kim /cim), ää=æː, final stress as row bilmää /bilˈmæː
+    ho: ["mai", "mai"],  // A Dictionary of Police Motu (1961) "come: mai / mai: to come, to advance" https://archive.org/details/police-motu; IPA: phonemic spelling, read as in the row
+    gil: ["roko", "ɾoko"],  // Bingham, A Gilbertese-English Dictionary (1908) "Ro'ko, v. i. to come; to arrive. / Ro'ko, n. an arrival." https://archive.org/details/gilberteseenglis0000bing; IPA: accent dropped as in the row; r = ɾ as in the row
+    cab: ["iabinha", "iabinha"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "iabinha (ia-bin-ha), v. come, v. venir, v." https://archive.org/details/garudia; IPA: phonemic orthography, vowels kept as written as in the row (ouwe /ouwe/)
+    tsz: ["jurhani", "xuɽani"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "jurhani [julani] venir / venir jurhani" https://archive.org/details/purepechadiccionario; IPA: j = x (row jenchekua /xentʃekʷa/), rh = ɽ, -ni infinitive
   }
 };

@@ -472,6 +472,8 @@ WORDS.spit = {
     ja_oki: "plain",
     mdf: "plain",
     to: "plain",
+    myv: "plain",
+    acf: "craccare",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -904,5 +906,7 @@ WORDS.spit = {
     ja_oki: ["とぅふぇーみかしゅん", "tuɸeːmikaɕuɴ"],  // 国立国語研究所『沖縄語辞典』 data, entry tuhweemika=sjuN; index つば〔唾〕～をはく→tuhweemikasjuN "tuhweemika=sjuN 自 — 唾をぺっとはく。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: Dictionary notation: hw=ɸ (row ふぃー /ɸiː), ee=eː, sj=ɕ, N=ɴ
     mdf: ["сельгомс", "ˈsʲelʲɡoms"],  // ru.wiktionary (kaikki ruwiktionary Мокшанский dump), entry сельгомс "сельгомс (verb) — плюнуть, сплюнуть" IPA: Regular Moksha Cyrillic orthography, initial stress as in row сельме /ˈsʲelʲmʲe
     to: ["ʻaʻanu", "ʔaʔanu"],  // Churchward, Tongan Dictionary (1959), via POLLEX-Online (OC.QANU.3) "ʔA/ʔanu — To spit (Cwd); ʔAnu/hi — Spit on (Cwd)" https://pollex.org.nz/language/tongan/; IPA: Regular Tongan orthography: ʻ = ʔ (row faʻē /faʔeː)
+    myv: ["сельгемс", "sʲelʲɡʲems"],  // Akusanat, entry "сельгемс: rus плюнуть, fra cracher, fin sylkeä; def. 'Ёртомс курго потсто сельге, аксоркс.'" IPA: regular Erzya Cyrillic reading; infinitive -мс like row's eat ярсамс / say меремс; сель- as in row's сельме sʲelʲmʲe
+    acf: ["kwaché", "kwaʃe"],  // Kwéyòl Dictionary (Crosbie, Frank, Leon, Samuel; ed. D. Frank), Ministry of Education, Saint Lucia / SIL 2001 "kwaché V to spit. Madanm ansent ka toujou kwaché. Pregnant women are always spitting. / English index: spit V kwaché." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic Kwéyòl orthography as in row (ch = ʃ, é = e: manjé mãʒe)
   }
 };

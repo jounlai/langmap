@@ -732,6 +732,8 @@ WORDS.road = {
     ctu: "beeh",
     tsz: "plain",
     cab: "plain",
+    acf: "camminus",
+    ltg: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1451,5 +1453,7 @@ WORDS.road = {
     ctu: ["bij", "ɓih"],  // Aulie & Aulie, Diccionario Ch'ol (SIL, Serie Mariano Silva y Aceves 121, 3rd ed.), archive.org choldiccionarioed3 "bij s camino; (index) camino m bij • camino real colem bij" https://archive.org/details/choldiccionarioed3; IPA: b=ɓ, j=h as in the row (tsijib tsihiɓ)
     tsz: ["xanharu", "ʃaŋaɾu"],  // Lathrop, Vocabulario del idioma purépecha (SIL) "xanharu [sa,aru] camino, calle; (index) camino xanharu, ambokuta" https://archive.org/details/purepechadiccionario; IPA: x=ʃ, nh=ŋ as in the row (anhatapu aŋaˈtapu)
     cab: ["rodu", "ɾodu"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "rodu (ro-du), n. road, n. camino, n." https://archive.org/details/garudia; IPA: r=ɾ as in the row
+    acf: ["chimen", "ʃimɛ̃"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "chimen N road, highway, way. Yo bawé chimen-an pou nou pa sa pasé.; English–Kwéyòl: road N chimen."; IPA: regular orthography (ch=ʃ, final en=ɛ̃ as row pen=pɛ̃)
+    ltg: ["ceļš", "tsʲɛlʲʃ"],  // en.wiktionary 'ceļš' (Latgalian), also road/translations "ceļš noun: road, way. Pronunciation [ˈt͡sʲɛ̀lʲʃ]"; IPA: Wiktionary IPA, tone mark and tie dropped to row style (monosyllables unstressed)
   }
 };

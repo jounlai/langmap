@@ -695,6 +695,7 @@ WORDS.leaf = {
     kpe: "plain",
     dtp_kzj: "plain",
     tyv: "plain",
+    ksh: "bladaz",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1362,5 +1363,6 @@ WORDS.leaf = {
     kpe: ["laa", "laː"],  // Kpelle: A Reference Handbook of Phonetics, Grammar, Lexicon and Learning Procedures (1981, ERIC), archive.org micro_IA41153762_0303 "kolo ‘book’ laa ‘leaf’ kolo-laa ‘page’" https://archive.org/details/micro_IA41153762_0303; IPA: doubled vowel = long vowel, as in the row's green = laa-ŋunu /laː ŋunu/
     dtp_kzj: ["loun", "loun"],  // Kadazan dictionary (SIL Webonary 'kadazan') "loun leaf, blade of grass daun ... momuloun (to produce) leaves" https://www.webonary.org/kadazan/; IPA: regular orthography
     tyv: ["бүрү", "byˈry"],  // Russian Wiktionary (kaikki ru dump), Tuvan бүрү "бүрү noun: ботан. лист" IPA: regular orthography: final stress
+    ksh: ["Blatt", "blat"],  // en.wiktionary Blatt (Central Franconian, Ripuarian); koelsch-woerterbuch.de compounds Blattluus, Blattstöck "en.wikt: Blatt /blat/ 'leaf' (Ripuarian, neuter); Kölsch Wörterbuch headwords 'Blattluus', 'Blattstöck'" https://www.koelsch-woerterbuch.de/b; IPA: en.wiktionary pronunciation /blat/
   }
 };

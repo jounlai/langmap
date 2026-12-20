@@ -674,6 +674,9 @@ WORDS.belly = {
     ami: "tian",
     ja_oki: "plain",
     lzz: "plain",
+    ksh: "bukaz",
+    pdc: "bukaz",
+    ssy: "plain",
   },
   family2: {
     es: "plain",
@@ -1335,5 +1338,8 @@ WORDS.belly = {
     ami: ["tiyad", "tijað"],  // 原住民族語言線上詞典, 秀姑巒阿美語 "tiyad | tiyad | 秀姑巒阿美語 | 肚子" https://e-dictionary.ilrdf.org.tw/; IPA: row rules y → j, d → ð
     ja_oki: ["わた", "wata"],  // 国立国語研究所『沖縄語辞典』データ集, p.593 'wata; p.207 hara "'wata ⓪ 名 1.腹。～nu 'januN.腹が痛い。 / hara 腹。普通は'wataという。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary 'w = plain w with no glottal stop, as row man 'wikiga → wikiɡa
     lzz: ["ქორბა", "kʰorba"],  // en.wiktionary ქორბა (Laz) via kaikki "ქორბა noun /ˈkʰɔɾbɑ/: belly, tummy, stomach; craw of birds" https://kaikki.org/dictionary/Laz/; IPA: Wiktionary /ˈkʰɔɾbɑ/, written in the row's broad style (ქ → kʰ, r)
+    ksh: ["Buch", "bʊx"],  // de.wiktionary 'Bauch' translation table, Kölsch line (citing Kölsch Wörterbuch and Akademie för uns kölsche Sproch); koelsch-woerterbuch.de 'Buch' "de.wikt: "Kölsch: [1–6] Buch {{Lautschrift|bʊx}}"; Kölsch Wörterbuch: "Buch (u kurz gesprochen!) Kölsch – Bauch Hochdeutsch"" https://www.koelsch-woerterbuch.de/bauch-auf-koelsch-227.html; IPA: de.wiktionary Lautschrift bʊx for the Kölsch form
+    pdc: ["Bauch", "baʊx"],  // Rosetta Project, German, Pennsylvania Swadesh List (archive.org rosettaproject_pdc_swadesh-1) ""belly: Bauch"" https://archive.org/details/rosettaproject_pdc_swadesh-1; IPA: row orthography: au = aʊ (Haus /haʊs/, Laus /laʊs/), ch after back vowel = x (Buch /bux/)
+    ssy: ["garba", "ɡaɾba"],  // Rosetta Project, Saho Swadesh List (archive.org rosettaproject_ssy_swadesh-1) ""belly: garba"" https://archive.org/details/rosettaproject_ssy_swadesh-1; IPA: row orthography: g = ɡ, r = ɾ (gira /ɡiɾa/), unstressed
   }
 };

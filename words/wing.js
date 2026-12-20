@@ -631,6 +631,8 @@ WORDS.wing = {
     dtp_kzj: "plain",
     enq: "plain",
     lzz: "plain",
+    acf: "ala",
+    ltg: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1232,5 +1234,7 @@ WORDS.wing = {
     dtp_kzj: ["pahapaʼ", "pahapaʔ"],  // Kadazan dictionary (SIL Webonary 'kadazan') "pahapa' wing sayap" https://www.webonary.org/kadazan/; IPA: row orthography ʼ=ʔ (kudaʼ)
     enq: ["papa", "papa"],  // Enga dictionary (SIL Webonary 'enga') "papa 1 pǎpa n 1 wing 2 fin" https://www.webonary.org/enga/; IPA: regular orthography (row omits tone)
     lzz: ["მსვა", "msva"],  // English Wiktionary (kaikki dump), Laz მსვა "მსვა (msva) noun: leaf of corn; wing (of birds and insects). Inherited from Proto-Georgian-Zan *swe- 'wing, feather'" https://en.wiktionary.org/wiki/მსვა; IPA: regular Georgian-script orthography
+    acf: ["zèl", "zɛl"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "zèl N 1) wing. Zèl jibyé-a kasé. The bird's wing is broken. 2) fin; English–Kwéyòl: wing N zèl."; IPA: regular orthography
+    ltg: ["spuorns", "spuɔ̯rnts"],  // en.wiktionary wing/translations (Latgalian: spuorns m); Latgalian Wikipedia bird articles "* Latgalian: {{t|ltg|spuorns|m}}; ltg.wikipedia: "a poši spuorni i aste spūdri raudona""; IPA: row orthography rules (uo=uɔ̯, -rns as bārns /baːrnts/; cf. row spuorņs dragonfly /spuɔ̯rnʲtsʲ/)
   }
 };

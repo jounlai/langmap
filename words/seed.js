@@ -566,6 +566,7 @@ WORDS.seed = {
     ja_oki: "plain",
     ty: "plain",
     csb: "sehmn",
+    acf: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1099,5 +1100,6 @@ WORDS.seed = {
     ja_oki: ["さに", "sani"],  // 国立国語研究所『沖縄語辞典』データ集, p.457 sani; 索引 p.725 たね〔種〕 "sani ① 名 種。果実などの種子。核。さね。～?urusjuN.種をまく。" https://mmsrv.ninjal.ac.jp/okinawago/; IPA: dictionary phonemic notation sani, one-to-one
     ty: ["huero", "hueɾo"],  // Lemaître via POLLEX-Online (CE.HUERO) "CE.HUERO | Huero | Graine, oeuf, comprimé, pastille, cachet, noyau, pépin | (Lmt)" https://pollex.org.nz/language/tahitian/; IPA: row rule r → ɾ; same word as row egg huero /hueɾo/ (source lists graine first, then oeuf)
     csb: ["semiã", "ˈsɛmjã"],  // en.wiktionary semiã (Kashubian) via kaikki "semiã noun /ˈsɛ.mjã/: seed" https://kaikki.org/dictionary/Kashubian/; IPA: Wiktionary pronunciation
+    acf: ["gwenn", "ɡwɛ̃n"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "gwenn N 1) seed. I achté gwenn mi pou planté. He bought corn seeds to plant. 2) testicle." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography; -enn = ɛ̃n as in row's balenn balɛ̃n, simenn simɛ̃n
   }
 };

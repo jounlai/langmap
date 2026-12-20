@@ -571,6 +571,8 @@ WORDS.rope = {
     tzh: "plain",
     zap: "plain",
     gag: "plain",
+    ab: "plain",
+    acf: "plain",
   },
   family2: {
     tl: "calis",
@@ -1114,5 +1116,7 @@ WORDS.rope = {
     tzh: ["chʼajan", "tʃʼahan"],  // Slocum et al., Diccionario tzeltal de Bachajón (1999) "ch'ajan s lazo, cuerda, reata; mecate m chi, ch'ajan" https://archive.org/details/tzeltaldiccionario; IPA: chʼ→tʃʼ as in the row's chʼichʼ. ILV h→j /h/.
     zap: ["doo", "doː"],  // Pickett et al., Vocabulario zapoteco del Istmo (2007) "mecate, el doo; cuerda, la doo; suelta la cuerda rudii doo" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel long
     gag: ["ip", "ip"],  // en.wiktionary ip (Gagauz), via kaikki.org "ip /ip/ noun — string, any fiber long, thin, and flexible, thread; rope, yarn, cord. From Proto-Turkic *yïp"; IPA: Wiktionary IPA /ip/
+    ab: ["ашаха", "aʂaχa"],  // Multitran Russian–Abkhaz dictionary, верёвка: 'gen. а-шаха; obs. а-ша' "верёвка n — gen. а-шаха; obs. а-ша" IPA: regular Abkhaz orthography in row style (ш = ʃ as in ашьха; х = χ as in ахы aχə) [verifier: The word is confirmed. In this row plain ш is ʂ (ахәша aχʷaʂa, ашкәакәа aʂkʷʼakʷʼa); ʃ is reserved for шь/шә. So aʃaχa becomes aʂaχa.]
+    acf: ["kab", "kab"],  // Kwéyòl Dictionary (Ministry of Education, Saint Lucia / SIL 2001) "kab N cable, rope. Machin kannòt-la koupé tout kab nas-la. / English index: rope N kab." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: phonemic orthography
   }
 };

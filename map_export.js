@@ -648,22 +648,19 @@
         return active;
     }
 
-    // The download button sits right before the page's simple-display toggle
-    // (#chrome-toggle) wherever that moves, and shows only in simple display
-    // (styles.css: .map-export-btn). opts: { start(), lang() }.
+    // The download button: small, fixed at the bottom right above the basemap
+    // credit, hidden in simple display (styles.css: .map-export-btn; owner
+    // 2026-12-20). opts: { start(), lang() }.
     function mountButton(opts) {
         const btn = document.createElement('button');
         btn.type = 'button'; btn.id = 'map-export-btn'; btn.className = 'map-export-btn';
-        btn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>';
+        btn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>';
         const label = () => { const t = strings(String(opts.lang() || 'en').split('_')[0]).download; btn.setAttribute('aria-label', t); btn.title = t; };
-        const place = () => { const t = document.getElementById('chrome-toggle'); if (t && t.previousElementSibling !== btn) t.before(btn); label(); };
         btn.addEventListener('click', () => { label(); opts.start(); });
         btn.addEventListener('pointerenter', label);
         btn.addEventListener('focus', label);
-        place();
-        // The page moves #chrome-toggle on resize; follow it afterwards.
-        window.addEventListener('resize', () => setTimeout(place, 0));
-        new MutationObserver(place).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+        label();
+        document.body.appendChild(btn);
         return btn;
     }
 

@@ -1547,9 +1547,6 @@ body.chrome-hidden .chrome-toggle-btn .icon-off { display: block; }
     .site-header-bar > .trivia-btn { margin-left: 6px; }
     .site-header-bar > .chrome-toggle-btn { margin-left: auto; }
     .site-header-bar > .chrome-toggle-btn + .hamburger-btn { margin-left: 6px; }
-    /* Simple display adds the map-image button just before the toggle. */
-    .site-header-bar > .map-export-btn { margin-left: auto; }
-    .site-header-bar > .map-export-btn + .chrome-toggle-btn { margin-left: 6px; }
 }
 
 /* Hide map-chrome components when toggled OFF. !important wins over
@@ -2030,16 +2027,23 @@ html:is([lang="ar"], [lang="he"]) .header-nav :is(.header-nav-link, .header-nav-
   76%{transform:rotate(0)} 88%,94%{transform:rotate(-70deg)} 100%{transform:rotate(0)}}
 @media (prefers-reduced-motion: reduce){.lm-dancer *{animation:none!important}}
 
-/* World map image export (map_export.js): only in simple display. Its own
-   class, not .chrome-toggle-btn, so the header's auto-margin and
-   "toggle + hamburger" rules keep applying to the toggle alone. */
+/* World map image export (map_export.js). */
 .map-export-btn {
-    display: none !important; align-items: center; justify-content: center;
-    width: 40px; height: 40px; padding: 0; margin-left: 8px; flex: none;
-    background: rgba(0,0,0,0.4); color: #fff;
-    border: 1px solid rgba(255,255,255,0.45); border-radius: 6px;
+    /* Small, bottom right, just above the basemap credit (owner 2026-12-20);
+       not shown in simple display. Lifts above the compare button when that
+       one is showing, so the two never overlap. */
+    position: fixed; z-index: 1014;
+    right: max(8px, calc(env(safe-area-inset-right) + 4px));
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 26px);
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px; padding: 0; margin: 0;
+    background: rgba(255,255,255,0.92); color: #444;
+    border: 1px solid #d0d0d0; border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.18);
     cursor: pointer; user-select: none;
 }
-.map-export-btn:hover { background: rgba(0,0,0,0.55); }
+.map-export-btn:hover { background: #f3f4f6; color: #111; }
 .map-export-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-body.chrome-hidden .map-export-btn { display: inline-flex !important; }
+body:has(#compare-fab.visible) .map-export-btn { bottom: calc(env(safe-area-inset-bottom, 0px) + 72px); }
+body.chrome-hidden .map-export-btn,
+html[data-wm-chrome="hidden"] body .map-export-btn { display: none !important; }

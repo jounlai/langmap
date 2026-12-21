@@ -683,6 +683,8 @@ WORDS.small = {
     luo: "plain",
     ar_sy: "saghir",
     efi: "plain",
+    pcd: "pittus",
+    pdt: "klaini",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1338,5 +1340,7 @@ WORDS.small = {
     luo: ["matin", "matin"],  // Odaga, English-Dholuo Dictionary (Lake Publishers 1997), archive.org eng-dho "little (adj & adv) matin maok; tiny (adj) matin ahinya" https://archive.org/details/eng-dho; IPA: Regular Dholuo orthography (surface = IPA, like maber)
     ar_sy: ["زغير", "zɣiːr"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901) "small, a. zghir p. zghar c. azghar sup. al-azghar" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription zghir (gh = /ɣ/); long ī of the fuʕīl adjective pattern, as in the row's long-vowel marking
     efi: ["ekpri", "ek͡pri"],  // Rev. F. X. Una, Efik Language (Uyo: Modern Business Press), archive.org efiklanguage00unafrich "ekpri ; mkpri = small, little" https://archive.org/details/efiklanguage00unafrich; IPA: Regular Efik spelling (kp = k͡p); no ambiguous o/ọ vowels
+    pcd: ["tiot", "tjo"],  // fr.wiktionary 'tiot' (picard), also listed in 'petit' translations "tiot {{pron|ˈtjo|pcd}} # Petit." https://fr.wiktionary.org/wiki/tiot; IPA: Wiktionary pronunciation, stress mark dropped as in row
+    pdt: ["kjlien", "kʲliːn"],  // en.wiktionary 'kjlien' (Plautdietsch); fr.wiktionary 'petit' translations pdt kjlien "kjlien (alt. kjleen) From Middle Low German kleine ... # little, tiny" https://en.wiktionary.org/wiki/kjlien; IPA: Row orthography rule: kj palatal like gj = ɡʲ (Rigjen /ˈrɪɡʲən), ie = iː
   }
 };

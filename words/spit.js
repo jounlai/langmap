@@ -508,6 +508,8 @@ WORDS.spit = {
     ar_sy: "plain",
     sc: "plain",
     quc: "plain",
+    pnt: "ptyew",
+    ium: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -976,5 +978,7 @@ WORDS.spit = {
     ar_sy: ["يبزق", "jibzuʔ"],  // Crow, Arabic Manual … Syrian dialect (1901) "spit … v. n. bibzu", baza"t, bzu". / spittle, n. bze'"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration of the b-imperfect bibzuʔ, given without b- like the row's other verbs (jaːkol, jismaʕ)
     sc: ["arruspire", "arrusˈpire"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry arruspíre (var. orruspire, ruspire) "arruspíre, vrb : orruspire, ruspire Definition bogare o fuliare salia de buca Synonyms e antonyms carraschiare, gruspiare, gruspire, iscupiri, ispudai Translations French cracher English to spit" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/sputare; IPA: Stress from Puddu's accent (arruspíre); regular spelling, -ire infinitive like the row's bochire /boˈkire/
     quc: ["chubʼanik", "tʃuɓanik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "chubanik (v) to spit; chubaj (tv2) to spit on something; chub<aj> (n) saliva" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes the implosive as plain b (his guide: 'b b' ... pronounced with the throat closed'); spelt bʼ = ɓ as in the row's relebʼal /releɓal/
+    pnt: ["φτύγω", "ˈftiɣo"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 17719 "φτύγω [Ρήμα] Προφορά: φτύγω — Φτύνω, αποχρέμπτομαι. Προέλευση: από την αρχαία ελληνική λέξη πτύω." https://linguapontica.gr/word/?id=17719; IPA: orthography; 1sg citation like the row's τρώγω ˈtroɣo
+    ium: ["bitv", "pit˦"],  // English Wiktionary bitv (Iu Mien); also in the translation table of 'spit' "Iu Mien — Verb: bitv — to spit" https://en.wiktionary.org/wiki/bitv; IPA: Unified Script rule as in the row: b = p (biaa pjaː), checked syllable with -v = ˦ (wetv wet˦, hopv hop˦)
   }
 };

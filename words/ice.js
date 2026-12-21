@@ -577,6 +577,7 @@ WORDS.ice = {
     mos: "plain",
     bjn: "isa",
     doi: "barf",
+    rue: "ledus",
   },
   family2: {
     zh_wh: "bing",
@@ -1123,5 +1124,6 @@ WORDS.ice = {
     mos: ["ko-gĩsdim", "koɡĩsdim"],  // SIL Webonary Mooré dictionary "ko-gĩsdim: glace | ice (variants ko-gũsdum, ko-kugri)" https://cloud-api.webonary.org/v1/search/entry/moore?text=ice; IPA: Row orthography rule: nasal vowel kept, g = ɡ, hyphen joined (bĩis-kaam bĩːskaːm).
     bjn: ["is", "is"],  // SIL Webonary Banjar dictionary "is: es | ice; confection or drink with ice (also listed: es: es | ice)" https://cloud-api.webonary.org/v1/search/entry/banjar?text=es; IPA: Plain orthography. I chose the Banjar form is (Banjar has the three vowels a/i/u) over the Indonesian-shaped es.
     doi: ["बरफ", "bərəf"],  // हिन्दी-डोगरी डिक्शनरी (2009) "बर्फ--स्त्री० + वि० बरफ।" https://archive.org/details/dli.language.2363; IPA: identical to row's snow बरफ /bərəf (same word)
+    rue: ["лед", "led"],  // Kerča, Словник русинсько-руськый (2007) "лед т БГ БС ЕБ ЛД ЛЧ ЯГ ЯЯ =лёд; *(град) =град; *—ы ся крянули =лёд тронулся" https://archive.org/details/rsyn-1; IPA: Cyrillic reading; one syllable, so no stress mark (like the row's зуб /zub/)
   }
 };

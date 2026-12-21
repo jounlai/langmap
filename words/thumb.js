@@ -804,6 +804,7 @@ WORDS.thumb = {
     mrq: "big",
     ar_sy: "ibham",
     ar_lb: "ibham",
+    hif: "angustha",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1566,5 +1567,6 @@ WORDS.thumb = {
     mrq: ["makamaka nui", "makamaka nui"],  // IDS (Key) Marquesan, 4-342 thumb "thumb | makamaka nui (makamaka pona)" https://ids.clld.org/; IPA: Letter-by-letter
     ar_sy: ["باهم", "ˈbaːhim"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""thumb, n. bāhim p. bwēhim; my thumb, behm-i."" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription
     ar_lb: ["باهم", "ˈbaːhem"],  // M. Feghali, Le parler de Kfar ʿAbîda (Liban-Syrie), 1919 ""bâhǝm « pouce », cf. cl. ʾibhâmu"; "sing. bâhǝm « pouce », pl. bwâhǝm"" https://archive.org/details/leparlerdekfra00fegh; IPA: Feghali's transcription; short ǝ written e as the row does for short i (ʔemm)
+    hif: ["anguttha", "əŋɡuʈʰə"],  // Fiji Hindi – English Dictionary "anguttha ... thumb, big toe [from Hindi] (headword list angur / anguttha matches glosses grape / thumb)" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key: a = ə, tth = aspirated retroflex ʈʰ
   },
 };

@@ -738,6 +738,13 @@ WORDS.year = {
     teo: "plain",
     doi: "carhda",
     quc: "plain",
+    xmf: "plain",
+    tzo: "plain",
+    tzh: "plain",
+    guc: "plain",
+    nhw: "plain",
+    tji: "plain",
+    ses: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1454,5 +1461,12 @@ WORDS.year = {
     teo: ["ekaru", "ekaru"],  // Kitching, A Handbook of the Ateso Language (1915) "year, ekaru" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography
     doi: ["साल", "saːl"],  // हिन्दी-डोगरी डिक्शनरी (2009) "साल --पु० 1. साल। (also वर्ष--पु० ... साल।)" https://archive.org/details/dli.language.2363; IPA: row style
     quc: ["junabʼ", "xunaɓ"],  // Christenson, K'iche'-English Dictionary (FAMSI) "junab (n) year; jun junab chik (n) next year" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes b for ALMG bʼ (juyub = row juyubʼ /xujuɓ); j = x as row jaʼ /xaʔ
+    xmf: ["წანა", "tsʼana"],  // en.wiktionary Appendix:Kartvelian Swadesh lists (Mingrelian column) "year: "წანა" (c̣ana)" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: წ = tsʼ as in row (წუმა tsʼuma)
+    tzo: ["jabil", "habil"],  // Spanish Wiktionary (kaikki es extract) Tzotzil jabil; Mayan Swadesh lists (year: habil) "jabil (noun) — Año" https://es.wiktionary.org/wiki/jabil; IPA: row rule j→h (kajve kahve)
+    tzh: ["jabilal", "habilal"],  // Spanish Wiktionary (kaikki es extract), Tzeltal jabilal "jabilal (noun) — Año." https://es.wiktionary.org/wiki/jabilal; IPA: row rule j→h (kajpel kahpel)
+    guc: ["juya", "huja"],  // Spanish Wiktionary (kaikki es extract), Wayuunaiki juya "juya (noun) — Lluvia, pluvia.; Año." https://es.wiktionary.org/wiki/juya; IPA: row rule j→h, y→j (jeesü heːsɨ)
+    nhw: ["xiuitl", "ˈʃiwitɬ"],  // es.wiktionary xiuitl (Western Huasteca Nahuatl) 'hierba; año' "xiuitl (noun) /ˈʃi.wit͡ɬ/ — Hierba.; Año." https://es.wiktionary.org/wiki/xiuitl; IPA: source IPA; surface in row's traditional hu-spelling (cf. hueyi) [verifier: es.wiktionary nhw entry is spelled xiuitl (sense 2 'año'; locution yankuik xiuitl); xihuitl is attested on the page only for other varieties, and the nhw row al]
+    tji: ["nongr", "noŋ˨˩"],  // French Wiktionary (kaikki fr extract), tujia nongr "nongr (noun) \noŋ²¹\ — Année." https://fr.wiktionary.org/wiki/nongr; IPA: source IPA; tone 21 → ˨˩ as in row
+    ses: ["jiiri", "dʒiːri"],  // French Wiktionary (kaikki fr extract), songhaï koyraboro senni jiiri "jiiri (noun) — Année.; An, âge." https://fr.wiktionary.org/wiki/jiiri; IPA: row rule j→dʒ, doubled vowel long (jii dʒiː)
   }
 };

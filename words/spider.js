@@ -920,6 +920,9 @@ WORDS.spider = {
     ar_sy: "ankabut",
     teo: "plain",
     men: "plain",
+    zdj: "plain",
+    pcd: "aranea",
+    lhu: "plain",
   },
   routes: {
     spin: {"color":"#059669","emoji":"🧶","en":"a spinner (Spinne, spider, örümcek)","ja":"「紡ぐもの」 (Spinne, spider, örümcek)","ko":"'잣는 것' (Spinne, spider, örümcek)","zh":"“纺丝者” (Spinne, spider, örümcek)","yue":"「紡絲嘅」 (Spinne, spider, örümcek)","vi":"\"kẻ kéo tơ\" (Spinne, spider, örümcek)","th":"\"ผู้ปั่นด้าย\" (Spinne, spider, örümcek)","id":"\"pemintal\" (Spinne, spider, örümcek)","hi":"\"कातने वाला\" (Spinne, spider, örümcek)","de":"„Spinner“ (Spinne, spider, örümcek)","fr":"« fileur » (Spinne, spider, örümcek)","it":"«filatore» (Spinne, spider, örümcek)","es":"«hilandero» (Spinne, spider, örümcek)","pt":"«fiandeiro» (Spinne, spider, örümcek)","ru":"«прядильщик» (Spinne, spider, örümcek)","uk":"«прядильник» (Spinne, spider, örümcek)","ar":"«الغازل» (Spinne, spider, örümcek)","he":"\"הטווה\" (Spinne, spider, örümcek)","sw":"\"msokotaji\" (Spinne, spider, örümcek)"},
@@ -1794,5 +1797,8 @@ WORDS.spider = {
     ar_sy: ["عنكبوت", "ʕankebuːt"],  // Crow, Arabic Manual … Syrian dialect (1901) "spider, n. 'ankebut p. 'anekib." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration (' = ʕ); long ū from the spelling
     teo: ["asimokok", "asimokok"],  // Kitching, A Handbook of the Ateso Language (1915) "spider, asimokok" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography
     men: ["silɔ", "silɔ"],  // Schön, Vocabulary of the Mende Language (1884), p.131 (scan n139) "Silo, n., spider ... Silo-boma, n., spider's net" https://archive.org/details/vocabularymende00schgoog; IPA: regular orthography [verifier: Page image shows 'Sīlọ̄, n., spider'. Schön's underdotted ọ is open ɔ, the vowel the row writes ɔ (ngɔmbu is Schön's Ngọmbu), so the cell should be silɔ, not si]
+    zdj: ["bwibwi", "bwibwi"],  // French Wiktionary, Shingazidja entry 'bwibwi' "bwibwi {{pron|bwibwi|zdj}} cl. 5/6 (pl. mabwibwi) — Araignée. Variante: bwibwii" https://fr.wiktionary.org/wiki/bwibwi; IPA: source IPA
+    pcd: ["aronne", "aʁɔn"],  // French Wiktionary, Picard entry 'aronne' (ref. Freelang) "aronne {{pron|a.ʁɔn|pcd}} f. — (Zoologie) Araignée. From Latin aranea." https://fr.wiktionary.org/wiki/aronne; IPA: source IPA
+    lhu: ["a-qō-a-qá-pe", "aqȍaqápe"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | spider | ᴀ³³qo¹¹ᴀ³³qᴀ³⁵pe³³" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs (33 unmarked, 11 macron in spelling and double grave in IPA, 35 acute). Sun's ᴀ is written a.
   },
 };

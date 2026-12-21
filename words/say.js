@@ -656,6 +656,11 @@ WORDS.say = {
     grt: "plain",
     mni: "plain",
     tyz: "plain",
+    sm: "plain",
+    zap: "plain",
+    xmf: "plain",
+    hif: "plain",
+    mam: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1290,5 +1295,10 @@ WORDS.say = {
     grt: ["agana", "aɡana"],  // English–Garo Dictionary 1905 "Say (sa), v. said, said. Agana."; IPA: regular orthography; row cites verbs in -a (cha·a, ringa)
     mni: ["ꯍꯥꯏꯕ", "háibə"],  // en.Wiktionary Manipuri ꯍꯥꯏ (via kaikki.org) "ꯍꯥꯏ (hāʼi) verb [hái]: to say, speak"; IPA: stated IPA [hái] + the row's nominal -bə citation (ꯆꯥꯕ /tʃábə)
     tyz: ["cạ", "kaː˧˨ʔ"],  // en.Wiktionary Tày cạ, citing Lương Bèn (2011) Tày–Vietnamese dictionary and Dương Nhật Thanh & Hoàng Tuấn Nam (2003) "cạ (𠮶) verb: to tell; to say. IPA (Thạch An–Tràng Định) [kaː˧˨ʔ]"; IPA: stated IPA, Thạch An–Tràng Định, same tone notation as the row's rụ /ru˧˨ʔ
+    sm: ["fai", "fai"],  // Pratt, A Grammar and Dictionary of the Samoan Language (1893) "Say, v. [se] fai ; to chiefs, fetalai. / Fai, v. 1. to do ... 2. To say, to speak." https://archive.org/details/agrammaranddict00pratgoog; IPA: Samoan orthography is phonemic, the same rule the row uses (afi /afi/)
+    zap: ["rabi", "ɾabi"],  // Pickett et al., Vocabulario zapoteco del Istmo "decir na, rabi; (groserías) riguu dí" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Habitual r- form like the row's ro; regular orthography
+    xmf: ["თქუალა", "tʰkʰuala"],  // Kajaia, Megrelian-Georgian Dictionary "თქუალა (თქუალას), თქუმალა (თქუმალას) სახელი თქუანს ზმნისა -- თქმა" https://archive.org/details/kajaia; IPA: Script reading, aspirates marked like the row's თუნთი /tʰuntʰi/; masdar like the row's ჭკომუა
+    hif: ["bolo", "bolo"],  // Fiji Hindi – English Dictionary "bolo v. say, speak" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Pronunciation key; -o form like the row
+    mam: ["chi", "tʃi"],  // Vocabulario del idioma maya Mam (ALMG 2003) "Chi. Decir. Ku kytzaja quk'ala chi nan ... Vengan con nosotros nos dijo doña Fabiana." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; ch = tʃ
   }
 };

@@ -641,6 +641,11 @@ WORDS.heavy = {
     ach: "plain",
     unr: "plain",
     pt_gw: "pensare",
+    rcf: "lurdus",
+    akl: "bereqat",
+    sda: "plain",
+    akb: "bereqat",
+    kaa: "agir",
   },
   family2: {
     zh_xa: "zhong",
@@ -1257,5 +1262,10 @@ WORDS.heavy = {
     ach: ["pek", "peːk"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "pek [péék] adjective — 1 heavy 2 thick 3 pregnant; English-Acholi: heavy adjective — peek" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: vowel length from bracketed pronunciation [péék]; tone dropped as in row
     unr: ["hambal", "hambal"],  // Bhaduri, A Mundari-English Dictionary (1931) "Rabal—light weight; as opposed to Hambal—heavy; easy." https://archive.org/details/dli.calcutta.10338; IPA: regular Latin spelling, letter-for-letter like row diri /diri/
     pt_gw: ["pisadu", "piˈsadu"],  // English Wiktionary, Guinea-Bissau Creole entry 'pisadu' "Guinea-Bissau Creole pisadu — From Portuguese pesado. Adjective: heavy" https://en.wiktionary.org/wiki/pisadu; IPA: regular spelling, penultimate stress like maridu /maˈridu/, obrigadu /obriˈɡadu/; s = s as in kasa /ˈkasa/
+    rcf: ["lour", "lur"],  // English Wiktionary lour (Réunion Creole French), citing Armand p.212 ""lour … From French lourd. Adjective: heavy. Antonym: lézé"" https://en.wiktionary.org/wiki/lour; IPA: Row orthography (ou=u as in nouvo /nuvo/)
+    akl: ["mabug-at", "maˈbuɡʔat"],  // English Wiktionary 'heavy' translation table (Aklanon); ABVD Aklanon (zorcpapers) "Wiktionary: "Aklanon: {{t|akl|mabug-at}}"; ABVD Aklanon heavy: "búgʔat"" https://abvd.eva.mpg.de/austronesian/language.php?id=43; IPA: Root stress and glottal stop from ABVD búgʔat; hyphen = ʔ as in the row's bag-o /ˈbaɡʔo/
+    sda: ["magasa", "maɡasa"],  // ABVD Tae' (S. Toraja) (language 226, source 408) ""heavy: ma-gasa"" https://abvd.eva.mpg.de/austronesian/language.php?id=226; IPA: ABVD form
+    akb: ["borat", "borat"],  // ABVD Angkola (language 863, source 8); Mandailing also borat ""heavy: borat" (also dokdok)" https://abvd.eva.mpg.de/austronesian/language.php?id=863; IPA: ABVD form
+    kaa: ["awır", "awɯr"],  // Karakalpak Wikipedia, articles 'Awır atletika', 'Aviaciya' ""Awır atletika sport túrleriniń biri."; "hawadan awır ushıw apparatlarında" ('heavier-than-air flying machines')" https://kaa.wikipedia.org/wiki/Awır_atletika; IPA: Regular Karakalpak Latin orthography (ı=ɯ)
   }
 };

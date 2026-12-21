@@ -804,6 +804,10 @@ WORDS.louse = {
     mfe: "pediculus",
     srr: "plain",
     shy: "plain",
+    nhe: "ati",
+    nhw: "ati",
+    gcf: "pediculus",
+    tji: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1570,5 +1574,9 @@ WORDS.louse = {
     mfe: ["lipou", "lipu"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1) "louse: lipu" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Source transcription; spelled with Lortograf Kreol Morisien ou = /u/
     srr: ["ɓal", "ɓal"],  // Rosetta Project, Serer Swadesh List (archive.org rosettaproject_srr_swadesh-1) "louse: ɓal" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Source phonemic transcription; row uses ɓ in surface (ɓaal /ɓaːl/)
     shy: ["tilkit", "tilkit"],  // Rosetta Project, Shawiya Swadesh List (archive.org rosettaproject_shy_swadesh-1) "louse: t̪ilkit̪" https://archive.org/details/rosettaproject_shy_swadesh-1; IPA: Source transcription; row does not mark dentals (aman /aman/)
+    nhe: ["atimitl", "aˈtimitɬ"],  // Spanish Wiktionary (kaikki es extract), Eastern Huasteca Nahuatl atimitl "atimitl (noun) /aˈti.mit͡ɬ/ — Piojo." https://es.wiktionary.org/wiki/atimitl; IPA: source IPA
+    nhw: ["atimitl", "aˈtimitɬ"],  // Spanish Wiktionary (kaikki es extract), Western Huasteca Nahuatl atimitl "atimitl (noun) /aˈti.mit͡ɬ/ — Piojo." https://es.wiktionary.org/wiki/atimitl; IPA: source IPA
+    gcf: ["pou", "pu"],  // French Wiktionary (kaikki fr extract), créole guadeloupéen pou "pou (noun) \pu\ — Pou." https://fr.wiktionary.org/wiki/pou; IPA: source IPA
+    tji: ["sitsit", "sɿ˦˦sɿ˦˦"],  // French Wiktionary (kaikki fr extract), tujia sitsit "sitsit (noun) \sɿ⁴⁴sɿ⁴⁴\ — Pou." https://fr.wiktionary.org/wiki/sitsit; IPA: source IPA, tone 44 written as tone letters
   },
 };

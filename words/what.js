@@ -711,6 +711,11 @@ WORDS.what = {
     kg: "plain",
     umb: "plain",
     nus: "plain",
+    rcf: "kwid",
+    nxq: "plain",
+    tji: "plain",
+    lhu: "plain",
+    swi: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1387,5 +1392,10 @@ WORDS.what = {
     kg: ["nki", "nki"],  // Bentley, Dictionary and Grammar of the Kongo Language (1887), English–Kongo part "What, pron., nki, nkia (before a noun). … nki kifwa? what is it worth?" https://archive.org/details/dictionarygramma00bent; IPA: Row orthography rule
     umb: ["nyi", "ɲi"],  // Stover, Observations upon the Grammatical Structure and Use of the Umbundu (1885); Pereira 1894 'nhi, ndati ou ndeti, que?' "The adverbials are nyi, what or why; and ndati or ndeti, what or how. … Walinga nyi, you are doing what?" https://archive.org/details/observationsupo00stovgoog; IPA: Row rule ny = ɲ (nyoka → ɲoka)
     nus: ["ŋu", "ŋu"],  // Kiggen 1948, Nuer-English Dictionary, p. 227, as cited in the Global Lexicostatistical Database (Starostin et al.), West Nilotic group "what — Nuer : ŋu — Kiggen 1948: 227. Quoted as ɛ=ŋuh in [Bender 1971: 271]." https://starling.rinet.ru/cgi-bin/response.cgi?root=new100&morpho=0&basename=new100\esu\wnl&limit=-1; IPA: GLD phonemic transcription
+    rcf: ["kosa", "kosa"],  // French Wiktionary, Réunion Creole entry 'kosa' "kosa — 2. Quoi, qu'est-ce que. « Oté marmaille, kosa nou fé asoir ? » (Philippe Morvan, L'envol du papangue, 2024). From quoi + ça." https://fr.wiktionary.org/wiki/kosa; IPA: Read from the phonemic Réunion spelling, as the row does (dlo dlo, dofé dofe).
+    nxq: ["eqzee", "ə˨˩tsɯ˧"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb "LijiangNaxi | what | ə³¹tsɯ³³" https://github.com/lexibank/suntb; IPA: Source IPA with tones converted. Spelling derived (eq = ə˨˩ as in eqmo; z = ts, ee = ɯ).
+    tji: ["qiexi", "tɕʰie˥˧ɕi˨˩"],  // Sun Hongkai 1991 (Tujia) via lexibank suntb "Tujia | what | tɕhie⁵³ɕi²¹" https://github.com/lexibank/suntb; IPA: Source IPA with tones converted (53 → ˥˧, 21 → ˨˩). q = tɕʰ and x = ɕ as in the row (engqie, xian ɕian˧˥).
+    lhu: ["à-thòʼ-ma", "àtʰòʔma"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | what | ᴀ³¹tho²¹mᴀ³³" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs: 31 grave, 21 grave + ʼ (IPA ʔ, as lìʼ lìʔ), 33 unmarked.
+    swi: ["ni4 maaŋ2", "ni˥˩ maːŋ˧˩"],  // Castro & Pan, Sui dialect survey, via lexibank castrosui (Shuigen, Zhonghe) "ShuigenCentralSandong | what | ni⁴ maːŋ²" https://github.com/lexibank/castrosui; IPA: Tones 4 → ˥˩ and 2 → ˧˩ as in the row. aa = aː as in laai1 laːi˩˩. [verifier: castrosui gives ni⁴ maːŋ², which is confirmed. The row writes ŋ in surfaces (tsaaŋ4, loŋ2, kaŋ1), so the surface takes ŋ, not ng.]
   }
 };

@@ -732,6 +732,13 @@ WORDS.cloud = {
     lg: "plain",
     ngl: "plain",
     dag: "plain",
+    gcf: "nubes",
+    pdt: "wulkna",
+    nxq: "plain",
+    lhu: "plain",
+    ium: "plain",
+    asu: "plain",
+    tll: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1446,5 +1453,12 @@ WORDS.cloud = {
     lg: ["ekire", "etʃire"],  // Stranger-Johannessen & Caezaria Public Library, English-Luganda dictionary v2.0 "cloud ekire" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: k before i = tʃ (ekitabo etʃitabo, kinene tʃinene)
     ngl: ["neeku / nihuruku", "neːku / nihuɾuku"],  // SIL Webonary Lomwe dictionary "neeku n cloud synonym nihuruku; nihuruku n cloud synonym neeku" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=cloud; IPA: Row rule: doubled vowel→long, r→ɾ; both synonyms given as plain 'cloud'
     dag: ["sagbani", "saɡbani"],  // SIL Webonary Dagbani dictionary "sagbani pl. sagban'; sagbana ... 1 n cloud 2 the sky" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=cloud; IPA: Row rule: gb→ɡb (cf. tiŋgbandamli /tiŋɡbandamli)
+    gcf: ["niyaj", "nijaʒ"],  // French Wiktionary, Guadeloupean Creole entry 'niyaj' "niyaj {{pron|ni.jaʒ|gcf}} — (Météorologie) Nuage ... (ex. Didyer Mannette, Larmes des mots: Pawòl savann)" https://fr.wiktionary.org/wiki/niyaj; IPA: Source IPA with the syllable dot removed.
+    pdt: ["Wolkj", "vɔlc"],  // English Wiktionary, Plautdietsch entry 'Wolkj' "Wolkj f (pl. Wolkjen) — cloud; from Middle Low German wolken" https://en.wiktionary.org/wiki/Wolkj; IPA: Read from the spelling the way the row does: W → v (Wota ˈvɔta), final kj → c (Boakj boac, Kjees ceːs).
+    nxq: ["jiq", "tɕi˨˩"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb "LijiangNaxi | cloud | tɕi³¹" https://github.com/lexibank/suntb; IPA: Source IPA, tones converted as in the row. The Naxi spelling is derived (j = tɕ, q = low tone), like the row's other Sun-based cells ('Naxi spelling is derived; the source is IPA').
+    lhu: ["mò", "mò"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | cloud | mo³¹" https://github.com/lexibank/suntb; IPA: Tone 31 → grave, using the row's own pairs for Sun-sourced cells (53 ^, 31 grave, 35 acute, 21 grave+ʼ, 11 macron/double grave).
+    ium: ["mouc", "məu˨˩"],  // English Wiktionary, Iu Mien entry 'mouc'; Chen via lexibank chenhmongmien (Mien məu²¹) "mouc — Pronunciation /məu˨˩/ — Noun: cloud" https://en.wiktionary.org/wiki/mouc; IPA: source IPA
+    asu: ["ijumbi", "idʒumbi"],  // Grollemund et al. 2015 via lexibank grollemundbantu, G22 Asu (North Pare and South Pare ijumbi; Asu stem ʤ̑ùmbí) "g22asu | cloud | ʤ̑ùmbí" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped. j = dʒ as in the row's jiru dʒiru. [verifier: Grollemund g22asu gives the bare stem ʤùmbí. The row writes nouns with their prefixes (iziso, izina, ivindi, izuva) and matches the Pare doculects (mntu, ɲoka).]
+    tll: ["dinge", "diŋɡe"],  // Grollemund et al. 2015 via lexibank grollemundbantu, C71 Tetela; Museu, Ukunda & Chappell, Dictionnaire Otetela-Anglais (archive.org 20240917_20240917_0156) "c71tetela | cloud | dìngé; Dictionnaire Otetela: 'Dingi ambuhutama yanyi, the cloud darkens the sun.'" https://github.com/lexibank/grollemundbantu; IPA: Grollemund IPA with tones dropped, as the row's Grollemund cell ɔnɛ́nɛ → ɔnɛnɛ.
   }
 };

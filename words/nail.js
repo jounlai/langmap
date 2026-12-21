@@ -615,6 +615,9 @@ WORDS.nail = {
     dag: "plain",
     ngl: "plain",
     hoc: "plain",
+    mev: "plain",
+    urh: "plain",
+    mam: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1199,5 +1202,8 @@ WORDS.nail = {
     dag: ["nyinyɛɣu", "ɲiɲɛɣu"],  // Dagbani–English dictionary, SIL Webonary, entry nyi^nyɛɣu "nyi^nyɛɣu pl. nyinyɛri 1 n a fingernail 2 a claw" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=fingernail; IPA: ny=/ɲ/ as in the row (drink=nyu /ɲu/). The dictionary's ^ is a juncture mark, left out of the surface
     ngl: ["nikharu", "nikʰaɾu"],  // Lomwe–English dictionary, SIL Webonary "nikharu 1 n fingernail synonym ekharu" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=fingernail; IPA: kh = aspirated k; r=/ɾ/ as in the row
     hoc: ["sarsar", "sarsar"],  // Burrows, Ho Grammar with Vocabulary (1915) "sarsar (n. i.).. finger-nail, toe-nail; finger-nail (n. i.) ... sarsar" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: romanization read letter for letter
+    mev: ["sèē", "sèē"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.153 "sèē, sìē (kp), séé (kp), sòō (z) n rel ongle" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied; contour kept as two tone marks like row lìī /lìī
+    urh: ["ufifobọ", "ufifobɔ"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "úfífobọ n. fingernail" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; ọ → ɔ; tone accents dropped
+    mam: ["xkyʼeqbʼaj", "ʂkʲʼeqɓaχ"],  // Comunidad Lingüística Mam (ALMG), Diccionario bilingüe Mam–Castellano, PDF p.570 "XKY'EQB'AJ || s. Uña. Ok che' elil njon ch'ina ta txky'eq … Se corta las uñas por favor" https://web.classicistranieri.com/es-biblioteca/Idiomas%20Mayas/Maya%20Mam/Diccionario%20Mam%20(1).pdf; IPA: ALMG orthography, row rules x → ʂ, ky → kʲ, bʼ → ɓ, j → χ (row neck qulbʼaj /qulɓaχ)
   }
 };

@@ -731,6 +731,14 @@ WORDS.sky = {
     vmw: "plain",
     ach: "plain",
     pt_gw: "caelum",
+    kaa: "hacma",
+    mam: "plain",
+    nhe: "plain",
+    khb: "vaa",
+    dv: "plain",
+    gcf: "caelum",
+    tji: "plain",
+    pdt: "himinaz",
   },
   family2: {
     hi: "akasa",
@@ -1435,5 +1443,13 @@ WORDS.sky = {
     vmw: ["irimu", "iɾimu"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (P31 Emakhua) "p31emakhua | sky | i-rímu" https://github.com/lexibank/grollemundbantu; IPA: Source transcription; row writes r as ɾ (moro moɾo, mweeri mweːɾi)
     ach: ["polo", "polo"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "polo [pòló] noun — 1 sky 2 heaven; English-Acholi: sky noun — polo" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: short vowels per [pòló]; tones dropped as in row
     pt_gw: ["seu", "sɛw"],  // English Wiktionary, Guinea-Bissau Creole entry 'seu' "Guinea-Bissau Creole seu — From Portuguese céu. Cognate with Kabuverdianu seu. Noun: sky" https://en.wiktionary.org/wiki/seu; IPA: row's rule: Kriol spelling read letter-for-letter, open/closed e from the Portuguese etymon (céu → ɛ, like pe /pɛ/, mel /mɛl/); monosyllable unstressed-marked like sol /sɔl/
+    kaa: ["aspan", "asˈpan"],  // Russian Wiktionary (kaikki ru extract), Karakalpak entry aspan; also Kipchak Swadesh lists item 162 "aspan (noun) — небо; Swadesh sky: "көк", "аспан"" https://ru.wiktionary.org/wiki/aspan; IPA: regular Latin orthography, final stress per row (ana aˈna)
+    mam: ["kyaʼj", "kʲaʔχ"],  // en.wiktionary Appendix:Mayan Swadesh lists (Mam column) "sky: Mam "kya’j"" https://en.wiktionary.org/wiki/Appendix:Mayan_Swadesh_lists; IPA: row rule ky→kʲ (kyeq kʲeq), ʼ→ʔ, j→χ (tzaʼj tsaʔχ)
+    nhe: ["elhuicactli", "elwiˈkaktɬi"],  // Spanish Wiktionary elwikaktli (Náhuatl de la Huasteca oriental) + English Wiktionary nhe elhuicactli 'the sky' "elwikaktli (noun) /el.wiˈkak.t͡ɬi/ — Cielo." https://es.wiktionary.org/wiki/elwikaktli; IPA: source IPA; surface in the row's traditional spelling, attested as nhe elhuicactli in en.wiktionary
+    khb: ["ᦝᦱᧉ", "faː˩"],  // English Wiktionary (kaikki), Lü entry ᦝᦱᧉ "ᦝᦱᧉ (noun) /faː˩/ — sky" https://en.wiktionary.org/wiki/%E1%A6%9D%E1%A6%B1%E1%A7%89; IPA: source IPA
+    dv: ["އުޑު", "uɖu"],  // Russian Wiktionary (kaikki ru extract), Dhivehi އުޑު "އުޑު (noun) — небо" https://ru.wiktionary.org/wiki/%DE%87%DE%AA%DE%91%DE%AA; IPA: regular Thaana reading: އު u, ޑު ɖu (row ފެން fen)
+    gcf: ["syèl", "sjɛl"],  // French Wiktionary (kaikki fr extract), créole guadeloupéen syèl "syèl (noun) \sjɛl\ — Ciel." https://fr.wiktionary.org/wiki/sy%C3%A8l; IPA: source IPA
+    tji: ["mef", "me˨˦"],  // French Wiktionary (kaikki fr extract), tujia mef "mef (noun) \me²⁴\ — Ciel." https://fr.wiktionary.org/wiki/mef; IPA: source IPA, tone numbers 24 written as tone letters
+    pdt: ["Himmel", "ˈhɪməl"],  // English Wiktionary (kaikki), Plautdietsch Himmel "Himmel (noun) — sky; heaven" https://en.wiktionary.org/wiki/Himmel; IPA: row rule short i→ɪ, -el→əl (Voagel ˈfoəɡəl, Kjint cɪnt)
   }
 };

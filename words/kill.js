@@ -669,6 +669,10 @@ WORDS.kill = {
     nbl: "buda",
     ach: "plain",
     tem: "plain",
+    pnt: "plain",
+    tdd: "qaa",
+    rcf: "tutari",
+    arn: "plain",
   },
   family2: {
     enm: "kill",
@@ -1317,5 +1321,9 @@ WORDS.kill = {
     nbl: ["ukubulala", "ukuɓulala"],  // English Wiktionary, Southern Ndebele entry bulala "Southern Ndebele — From Proto-Bantu *-bʊ́daga, repetitive form of *-bʊ́da. Verb: búlála — to kill" https://en.wiktionary.org/wiki/bulala; IPA: Regular spelling with the uku- infinitive; b = /ɓ/ as in the row's ubaba /uɓaɓa/
     ach: ["nek", "neːk"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "nek [néék] verb 1 (to) kill, murder 2 (of light) put off, switch; English–Acholi: kill verb neék" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation [néék] (long e), tones dropped; bare verb stem like the row's cam /tʃam/ eat
     tem: ["dif", "dif"],  // Sierra Leone Temne Language Manual (Peace Corps 1987, ERIC ED290325) "dif - to kill; dif ath - to massacre; difne - to kill oneself" https://archive.org/details/ERIC_ED290325; IPA: Regular Temne spelling (no special vowel letters in this word); bare verb like the row's di eat, mun drink
+    pnt: ["σκοτώνω", "skoˈtono"],  // Athanasiadis; Kirykopoulos, via linguapontica.gr id 6081 "σκοτώνω [Ρήμα] Προφορά: σκοτώνω — σκοτώνω ... φονεύω, σκοτώνω, καταπονώ" https://linguapontica.gr/word/?id=6081; IPA: orthography; 1sg citation like the row's πίνω
+    tdd: ["ᥑᥣᥲ", "xaː˧˩"],  // English Wiktionary ᥑᥣᥲ (Tai Nüa), Etymology 2, citing Luo Yongxian 1999 A Dictionary of Dehong p. 220 "From Proto-Tai *qaːꟲ (to kill) ... Verb: to kill, slaughter. References: Luo 1999, page 220" https://en.wiktionary.org/wiki/ᥑᥣᥲ; IPA: orthography by the row's own values: ᥑ = x, ᥣ = aː, tone mark ᥲ = ˧˩ (row: ᥞᥣᥲ haː˧˩, ᥑᥤᥲ xi˧˩)
+    rcf: ["tié", "tje"],  // English Wiktionary kaoukoun (Réunion Creole) citing Armand, Dictionnaire kréol rénioné p. 147, synonym tié; and the translation table of 'kill' "kaoukoun — (transitive) to kill. Synonym: tié. Reference: Armand p. 147" https://en.wiktionary.org/wiki/kaoukoun; IPA: phonemic orthography (i before vowel = j)
+    arn: ["ḻangümün", "l̪aŋɨmɨn"],  // WOLD (World Loanword Database), Mapudungun vocabulary (Zúñiga), meaning 'to kill' "to kill | ḻangümün | segments l̪ a ŋ ɨ m ɨ n | no evidence for borrowing" https://wold.clld.org/vocabulary/41; IPA: source segments
   }
 };

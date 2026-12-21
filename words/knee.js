@@ -655,6 +655,10 @@ WORDS.knee = {
     din: "plain",
     lua: "plain",
     teo: "plain",
+    mev: "plain",
+    urh: "plain",
+    krc: "plain",
+    tll: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1275,5 +1279,9 @@ WORDS.knee = {
     din: ["nhiaal", "n̪iaːl"],  // SIL English–Dinka dictionary (Duerksen 2005), 'knee': 'nhiaal NEb SWr SCa Pl: nhiol. n. knee. NE: miaal.' "knee — miaal NE n. knee." https://archive.org/details/englishdinkadictionary; IPA: Row rule: doubled vowel = ː (ciim → tʃiːm); marked for the northeastern dialect [verifier: Both forms are under 'knee'. miaal is marked NE only. nhiaal covers NEb, SWr (Rek) and SCa, and SWr is the dialect behind the other cells, so it is chosen. nh =]
     lua: ["cinu", "tʃinu"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906), English–Lulua part "Knee, cinu, 7." https://archive.org/details/grammardictionar00morr; IPA: Row rule c = tʃ (mucima → mutʃima)
     teo: ["akung", "akuŋ"],  // Kitching 1915, Handbook of the Ateso Language "akun', -ino, s., knee, joint"; IPA: n' = ŋ per Kitching's alphabet; row spells ŋ as ng
+    mev: ["kpūò", "kpūò"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (Mandenkan 2022 / Helda Open Books 2024), p.114 "kpūò n rel genou" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: Dictionary is phonemic with tones marked; IPA copies segments and tone diacritics, as the row does (tòò /tòː, lé /lé)
+    urh: ["eghrugbo", "eɣɾuɡbo"],  // Ukere, Urhobo–English Dictionary (c.1986), ed. R. Blench 2005 "éghrúgbo n. knee" https://archive.org/details/urhobodictionaryweb; IPA: Blench: 'the orthography is phonemic'; row rules gh → ɣ, r/rh → ɾ, gb → ɡb; high-tone accents dropped like the rest of the row
+    krc: ["тобукъ", "toˈbuq"],  // Russian Wiktionary 'тобукъ' (Karachay-Balkar section); also French Wiktionary 'genou' translations "= {{-krc-}} = … ==== Значение ==== # колено" IPA: regular Cyrillic: къ → q; final stress as in the row (къулакъ /quˈlaq)
+    tll: ["dui", "dui"],  // Museu, Ukunda & Chappell, Dictionnaire Otetela-Anglais (Asbury University Archives) "dui, adui, n,3, knee" https://archive.org/details/20240917_20240917_0156; IPA: plain Tetela orthography; row IPA = spelling for such forms (tui /tui)
   }
 };

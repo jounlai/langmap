@@ -595,6 +595,8 @@ WORDS.walk = {
     tem: "plain",
     ssw: "plain",
     nd: "plain",
+    szl: "xoditi",
+    khb: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1160,5 +1162,7 @@ WORDS.walk = {
     tem: ["kɔt", "kɔt"],  // N. W. Thomas, Anthropological Report on Sierra Leone Part II: Timne-English Dictionary (1916), archive.org bwb_Y0-ABI-649 "kɔt, walk, flow (water). ; kɔt kɔt, walk about, circulate (blood)" https://archive.org/details/bwb_Y0-ABI-649; IPA: Thomas's phonetic alphabet: ɔ 'as in all, pot' (OCR renders it 'g')
     ssw: ["kuhamba", "kuhamba"],  // English Wiktionary hamba (Swazi) "hamba (ss-verb hámba): to go, to walk, to move; to travel" https://en.wiktionary.org/wiki/hamba; IPA: ku- infinitive like the row (kudla, kubona); letters read as written
     nd: ["ukuhamba", "ukuhamba"],  // English Wiktionary hamba (Northern Ndebele), via kaikki "hamba verb: to go, to walk, to move" https://en.wiktionary.org/wiki/hamba; IPA: uku- infinitive like the row (ukudla, ukubona)
+    szl: ["chodzić", "ˈxɔdʑitɕ"],  // en.wiktionary 'chodzić' (Silesian), refs Dykcjonorz śląskiej godki, Silling "Silesian chodzić: (intransitive) to walk (to move by means of one's feet) — /ˈxɔ.d͡ʑit͡ɕ/" https://en.wiktionary.org/wiki/chodzi%C4%87; IPA: Wiktionary IPA, tie bars dropped as in row (pić /pitɕ)
+    khb: ["ᦵᦤᦲᧃ", "dɤn˥˩"],  // en.wiktionary 'ᦵᦤᦲᧃ' (Lü), via kaikki "From Khmer ដើរ (to walk). Verb: # to walk — /dɤn˥˩/" https://en.wiktionary.org/wiki/%E1%A6%B5%E1%A6%A4%E1%A6%B2%E1%A7%83; IPA: Wiktionary khb-pron IPA (same tone-letter style as row)
   }
 };

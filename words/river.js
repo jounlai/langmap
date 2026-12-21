@@ -632,6 +632,12 @@ WORDS.river = {
     teo: "plain",
     ach: "plain",
     ii: "plain",
+    nhe: "plain",
+    pdt: "flutiz",
+    nxq: "plain",
+    tji: "plain",
+    lhu: "plain",
+    swi: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1233,5 +1239,11 @@ WORDS.river = {
     teo: ["esamai", "esamai"],  // Kitching 1915, Handbook of the Ateso Language "esamai, -ma, s., river"; IPA: regular orthography as in the row
     ach: ["nam", "naːm"],  // Blackings 2009, Acholi–English Dictionary "nam [naam] noun river, lake, sea"; IPA: bracketed pronunciation shows the long vowel
     ii: ["ꒊꃀ", "ʑɿ˨˩mo˨˩"],  // en.Wiktionary Nuosu ꒊꃀ "ꒊꃀ (yyp mop) noun: river; from ꒊ (yyp, 'water') + -ꃀ (-mop, 'female')"; IPA: Nuosu pinyin: yy = ʑɿ (the row's water ꒉ yy /ʑɿ˧˧), final -p = ˨˩, mo = mo
+    nhe: ["hueyatl", "ˈwejatɬ"],  // English Wiktionary, Eastern Huasteca Nahuatl entry 'hueyatl' "hueyatl — Noun: river. Cognate to Classical Nahuatl hueyatl. See also atemitl" https://en.wiktionary.org/wiki/hueyatl; IPA: Read from the spelling (hu w, y j, tl tɬ) with penultimate stress, as the row does (hueyi ˈweji).
+    pdt: ["Fluss", "flʊs"],  // English Wiktionary, Plautdietsch entry 'Fluss'; 'river' translation table (Plautdietsch Fluss, Riwa) "Fluss m (pl. Flusse) — 1. river 2. flow. Borrowed from German Fluss." https://en.wiktionary.org/wiki/Fluss; IPA: Read from the spelling, as the row reads short u (Buck bʊk, Hunt hʊnt).
+    nxq: ["jjihoq", "dʑi˧xo˨˩"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb; English Wiktionary 'river' translation table (Naxi hoq, jjihoq) "LijiangNaxi | river | dʑi³³xo³¹" https://github.com/lexibank/suntb; IPA: Sun's IPA with tones in the row's letters (33 → ˧; 31 → ˨˩, as the row's Sun-sourced bbibbeq bi˧bə˨˩). The surface jjihoq is the Wiktionary spelling.
+    tji: ["huba", "xu˨˩pa˨˩"],  // Sun Hongkai 1991 (Tujia) via lexibank suntb "Tujia | river | xu²¹pa²¹" https://github.com/lexibank/suntb; IPA: Source IPA in the row's tone letters (21 → ˨˩). Spelling follows the row's Brassett-style romanization (h = x, b = p, as in hu xu˨˩ and luobu lo˧˥pu˥˥).
+    lhu: ["lɔ̀", "lɔ̀"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | river | lɔ³¹" https://github.com/lexibank/suntb; IPA: Tone 31 → grave, by the row's conversion pairs.
+    swi: ["ʔnja1", "ʔnja˩˩"],  // Castro & Pan, Sui dialect survey, via lexibank castrosui (Shuigen and Tangzhou, Sandong) "ShuigenCentralSandong | river | ʔnja¹ (Zhonghe ʔnje¹)" https://github.com/lexibank/castrosui; IPA: Tone 1 → ˩˩ as the row writes it (ʔnam1 ʔnam˩˩). The numeric-tone surface is in the row's style.
   }
 };

@@ -619,6 +619,10 @@ WORDS.horn = {
     ak: "plain",
     ve: "nyanga",
     nus: "plain",
+    zap: "cacho",
+    xmf: "plain",
+    hif: "kerh",
+    mam: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1215,5 +1219,9 @@ WORDS.horn = {
     ak: ["abɛn", "abɛn"],  // Christaller, A Dictionary of the Asante and Fante Language called Tshi (1881); en.Wiktionary Akan abɛn "aben, pl. m-, horn of animals; horn, flute, wind-instrument, musical instrument, hyen ab., to sound the horn" https://archive.org/details/11646368bsb; IPA: Christaller's open e (dotted) = ɛ, written abɛn in modern Twi (Wiktionary abɛn); row orthography rule
     ve: ["luṋanga", "lun̪aŋɡa"],  // Department of Basic Education, Natural Sciences and Technology terminology (Grade 4 CAPS), English–Tshivenḓa–Xitsonga (SADiLaR Lwimi Links) "179. horn luṋanga ṋanga rimhondzo" https://lwimilinks.sadilar.org/media/documents/Natural_Sciences_and_Technology_English_Tshivenda_and_Xitsonga_DBE.pdf; IPA: Regular Tshivenḓa spelling (ṋ = n̪, ng = ŋɡ), written the way the row writes maḓi /mad̪i/
     nus: ["tuŋ", "tuŋ"],  // Kiggen 1948, Nuer-English Dictionary, p. 304, via the Global Lexicostatistical Database, West Nilotic group "horn — Nuer : tuŋ — Kiggen 1948: 304. Plural: tuɔŋ-ni. Polysemy: 'horn / tusk / stump of branch left on tree'." https://starling.rinet.ru/cgi-bin/response.cgi?root=new100&morpho=0&basename=new100\esu\wnl&limit=-1; IPA: GLD phonemic transcription
+    zap: ["cachu", "katʃu"],  // Pickett et al., Vocabulario zapoteco del Istmo "cuerno, el cachu [a.b]" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography; ch = /tʃ/ as in the row's guiʼchi /ɡiʔtʃi/ (a loan of Spanish cacho)
+    xmf: ["ქა", "kʰa"],  // Kajaia, Megrelian-Georgian Dictionary "ქა (ქას; მრ. რიცხვ.: ქალ-ეფ-ი, ქალ-ემ-ს) რქა. / რქა (რქას) იხ. ქა." https://archive.org/details/kajaia; IPA: Georgian-script reading with aspiration marked, as in the row's ქობალი /kʰobali/
+    hif: ["sing", "siŋɡ"],  // Fiji Hindi – English Dictionary "sing n. horn [from Hindi]" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key letters; n before g assimilates to ŋ
+    mam: ["kach", "katʃ"],  // Vocabulario del idioma maya Mam (ALMG 2003) "Kach, uk'a. Cuerno, cacho. Tkach wakx qchuna. Nuestra cometa es cuerno de buey." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; the first form listed
   }
 };

@@ -704,6 +704,8 @@ WORDS.liver = {
     lg: "plain",
     kg: "plain",
     din: "plain",
+    mev: "plain",
+    mam: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1382,5 +1384,7 @@ WORDS.liver = {
     lg: ["ekibumba", "etʃibumba"],  // English-Luganda dictionary (2008) "[l]iver ekibumba (OCR drops the initial l; the entry sits between 'live okubeera' and 'living room eddiro')" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule [verifier: Found 'iver ekibumba' (the OCR drops the l), between 'live' and 'living room'. The row's eki- prefix is etʃi-, so the IPA is corrected.]
     kg: ["kimoyo", "kimojo"],  // Bentley, Dictionary and Grammar of the Kongo Language (1887), English–Kongo part "Liver, n., kimoyo, 5." https://archive.org/details/dictionarygramma00bent; IPA: Row rule y = j (tiya → tija)
     din: ["cuany", "tʃuaɲ"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "liver — cuany Pl: cuaany. n. 1) liver. SEb: cueny." https://archive.org/details/englishdinkadictionary; IPA: Row rules c = tʃ, ny = ɲ
+    mev: ["ɓúlú", "ɓúlú"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.56 "ɓúlú n rel foie Syn. fùá" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied (row bread ɓìlé /ɓìlé)
+    mam: ["sasebʼ", "saseɓ"],  // Comunidad Lingüística Mam (ALMG), Diccionario bilingüe Mam–Castellano, PDF p.421 "SASEB' || s. Hígado. Qa ma tzaj tlq'o'n nmane qchi'ye tsaseb' wakx … Si mi padre compraba hígado de res" https://web.classicistranieri.com/es-biblioteca/Idiomas%20Mayas/Maya%20Mam/Diccionario%20Mam%20(1).pdf; IPA: ALMG orthography, bʼ → ɓ as in row
   }
 };

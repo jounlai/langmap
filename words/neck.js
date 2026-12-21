@@ -708,6 +708,8 @@ WORDS.neck = {
     din: "plain",
     dag: "plain",
     ngl: "plain",
+    pdt: "halsaz",
+    krc: "boyin",
   },
   family2: {
     zh_jiao: "keng",
@@ -1396,5 +1398,7 @@ WORDS.neck = {
     din: ["yeth", "jet̪"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "yeth NEd SWr SC SEb yenh SW Pl: yeth. n. neck (of person or animal), cf: juak." https://archive.org/details/englishdinkadictionary; IPA: Row rules y = j, th = t̪
     dag: ["nyiŋgoli", "ɲiŋɡoli"],  // Dagbani–English dictionary, SIL Webonary, entry nyiŋgoli "nyiŋgoli pl. nyiŋgɔya ... n neck 2 the nape of the neck 3 the 'neck', collar of a garment" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=neck; IPA: ny=/ɲ/ as in the row
     ngl: ["esiko", "esiko"],  // Lomwe–English dictionary, SIL Webonary "esiko n neck synonym eshiko 2.1.1 Head" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=neck; IPA: orthography read letter for letter
+    pdt: ["Hauls", "haʊls"],  // English Wiktionary Hauls (Plautdietsch), via kaikki.org "Hauls m (plural Halsa) — neck. From Middle Low German hals" https://en.wiktionary.org/wiki/Hauls; IPA: the row's own reading of Hauls in Haulsaupel ˈhaʊlzaʊpəl
+    krc: ["боюн", "boˈjun"],  // French Wiktionary боюн (karatchaï-balkar) "боюн \bojun\ — (Anatomie) Cou." IPA: source pronunciation, with the final stress the row marks (айыу aˈjɯw)
   }
 };

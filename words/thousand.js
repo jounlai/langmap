@@ -949,6 +949,7 @@ WORDS.thousand = {
     anp: "hazar",
     pcc: "qian",
     sg: "plain",
+    kaa: "bing",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1850,5 +1851,6 @@ WORDS.thousand = {
     anp: ["हजार", "ɦədʒaːr"],  // SIL Angika dictionary (Webonary), example sentence under अनदाज लागाना "घर बना वँ मँ लगभग पचास हजार रुपया खर्चा छै" https://cloud-api.webonary.org/v1/search/entry/angika?text=हजार; IPA: Row rule: ह = ɦ (हम ɦəm), ज = dʒ (सूरज suːrədʒ); same as mai/mag हजार
     pcc: ["xianl", "ɕiən˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "xianl (2) :: Thousand." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=thousand; IPA: Row rules: initial x = ɕ (xah ɕa˧), ian = iən (dianq tiən), tone l = ˨˦
     sg: ["sâki", "saki"],  // SIL Webonary Sango dictionary "sâki (1) :: mille (1000); sâki ûse :: deux mille (2000)" https://cloud-api.webonary.org/v1/search/entry/sango?text=mille; IPA: Row rule: tone diacritics dropped
+    kaa: ["mıń", "mɯŋ"],  // Karakalpak Wikipedia, article 'Mıń bir tún' ""Mıń bir tún (arabsha كتاب ألف ليلة وليلة … parsısha هزار و یک شب)" — 'Thousand and One Nights', mıń = alf / hezār" https://kaa.wikipedia.org/wiki/Mıń_bir_tún; IPA: Regular Karakalpak Latin orthography (ı=ɯ, ń=ŋ) as in the row
   },
 };

@@ -859,6 +859,7 @@ WORDS.bat = {
     th_isan: "plain",
     min: "plain",
     rom: "liliak",
+    zdj: "plain",
   },
   routes: {
     mouse: {"color":"#ea580c","emoji":"🐭","en":"a mouse or rat","ja":"ネズミ","ko":"쥐","zh":"老鼠","yue":"老鼠","vi":"con chuột","th":"หนู","id":"tikus","hi":"चूहा","de":"Maus · Ratte","fr":"souris · rat","it":"topo · ratto","es":"ratón · rata","pt":"rato","ru":"мышь · крыса","uk":"миша · щур","ar":"فأر · جرذ","he":"עכבר · חולדה","sw":"panya"},
@@ -1681,5 +1682,6 @@ WORDS.bat = {
     th_isan: ["เจีย", "tɕia˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน "เจีย แปลว่า ค้างคาว ค้างคาวมีหลายชนิด ชนิดใหญ่เรียก เจียกา ... เจีย ภาษาอังกฤษ : bat (mammal)" https://esan108.com/dict/view/เจีย; IPA: Row rule: mid-class live syllable, no tone mark = ˨˩ (row ดี diː˨˩, ใจ tɕaj˨˩, ตา taː˨˩)
     min: ["kalalawa", "kalalawa"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "kalalawa een kleine vledermuis; ... djangè' kalalawa zoo als de huid van een vleermuis" https://archive.org/details/minangkabauschm00toorgoog; IPA: Regular Minangkabau orthography (surface = IPA)
     rom: ["lilijako", "lilijako"],  // ROMLEX lexical database (Univ. Graz), Lovara Romani (rmyl) "lilijako n m -ura/-os- bat (Kalderaš liliako / liľako 'bat')" http://romani.uni-graz.at/romlex/; IPA: ROMLEX phonemic spelling, letter for letter (j = /j/)
+    zdj: ["nɗema", "nɗema"],  // French Wiktionary, entry 'nɗema', section shingazidja "nɗema — Nom commun: # Chauve-souris." https://fr.wiktionary.org/wiki/nɗema; IPA: Shingazidja orthography is phonemic (ɗ = implosive /ɗ/); row writes madji /madʒi/, mro /mro/ letter for letter
   },
 };

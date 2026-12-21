@@ -513,6 +513,7 @@ WORDS.round = {
     ar_sy: "plain",
     quc: "plain",
     sas: "plain",
+    swi: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -985,5 +986,6 @@ WORDS.round = {
     ar_sy: ["مدوّر", "mdawwar"],  // rlf-arabiye, Adjectival Forms: the adjective in Syrian Arabic (archive.org); Crow 1901 "mdawwar / mdawwara / mdawwariin (adjective paradigm); Crow: 'round, a. mdowwer'" https://archive.org/details/adjectival-forms-the-adjective-in-syrian-arabic-rlf-arabiye; IPA: Source transliteration mdawwar (Syrian), read letter for letter
     quc: ["kʼolokʼik", "kʼolokʼik"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "k'olok'ik (adj) round; spherical" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row (qʼaqʼ /qʼaqʼ/)
     sas: ["bolet", "bolət"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1) "round: bolət" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription; row writes ə as plain e (kedit /kədit/)
+    swi: ["qom6 lom6", "qom˨˦ lom˨˦"],  // IDS Sui 'round' ""round: qom.6 lom.6"" https://ids.clld.org/; IPA: Row's tone mapping (tone 6 = ˨˦, as mom6 /mom˨˦/)
   }
 };

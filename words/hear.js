@@ -636,6 +636,12 @@ WORDS.hear = {
     ngl: "plain",
     hoc: "plain",
     unr: "plain",
+    tll: "plain",
+    zap: "plain",
+    tzh: "plain",
+    xmf: "plain",
+    hif: "klew",
+    mam: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1242,5 +1248,11 @@ WORDS.hear = {
     ngl: ["wiiwa", "wiːwa"],  // Lomwe–English dictionary, SIL Webonary "wiiwa v hear" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=hear; IPA: doubled vowel = long vowel
     hoc: ["aium", "ajum"],  // Burrows, Ho Grammar with Vocabulary (1915) "listen (v. t.) aium; 'luturtebu aiumed' (with the ears we hear) in the body-vocabulary passage" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: Burrows' spelling (modern ayum); i before a vowel read as /j/
     unr: ["aium", "ajum"],  // Bhaduri, A Mundari-English Dictionary (Calcutta University 1931), archive.org dli.calcutta.10338 "Aium—to hear." https://archive.org/details/dli.calcutta.10338; IPA: source spelling; i before a vowel read as /j/
+    tll: ["lunga", "luŋɡa"],  // Otetela and English Dictionary (1925) "lunga, vi., hear, listen; crowd around" https://archive.org/details/20240917_20240917_0151; IPA: Regular orthography; verb stem as in the row's ndɛ / nɔ (dictionary: nde 'eat', no 'drink')
+    zap: ["runa", "ɾuna"],  // Pickett et al., Vocabulario zapoteco del Istmo "oír runa, runa diaga" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Habitual r- form; regular orthography
+    tzh: ["aʼiyel", "aʔijel"],  // Slocum, Gerdel & Cruz Aguilar, Diccionario tzeltal de Bachajón (SIL) "oir vt a'iyel / a'iyel vt 1. oir" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography, ' = ʔ, y = j; -el infinitive like the row's weʼel
+    xmf: ["გაგონა", "ɡaɡona"],  // Kajaia, Megrelian-Georgian Dictionary "გაგონა, გაგონება (გაგონას, გაგონებას) სახელი გააგონენს, გეეგონენს ზმნათა -- გაგონება, გაგება, შესმენა." https://archive.org/details/kajaia; IPA: Georgian-script reading
+    hif: ["suno", "suno"],  // Fiji Hindi – English Dictionary "suno V. 1. listen, hear 2. hear a rumour" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Pronunciation key; -o form like the row
+    mam: ["bʼil", "ɓil"],  // Vocabulario del idioma maya Mam (ALMG 2003) "B'il. Oír, escuchar. Machinxa b'il tyol Xwan." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; bʼ = ɓ
   }
 };

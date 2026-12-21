@@ -703,6 +703,11 @@ WORDS.grass = {
     quc: "plain",
     wal: "plain",
     vls: "grasaz",
+    rcf: "herba",
+    aii: "plain",
+    jra: "plain",
+    nij: "plain",
+    akb: "plain",
   },
   family2: {
     pt: "plain",
@@ -1376,5 +1381,10 @@ WORDS.grass = {
     quc: ["qʼayes", "qʼajes"],  // Christenson, K'iche'-English Dictionary (FAMSI) "q'ayes (n) grass; pasture; weeds; undergrowth; bush; forage" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: y=/j/; q' ejective as in the row (qʼaqʼ)
     wal: ["maataa", "maːtaː"],  // English Wiktionary maataa (Wolaytta), also in the grass translation table "maataa noun: ... grass, any plant of the family Poaceae ..." https://en.wiktionary.org/wiki/maataa; IPA: doubled vowel = long vowel, as in the row (gogaa /ɡoɡaː/)
     vls: ["ges", "hɛs"],  // English Wiktionary ges (West Flemish) "ges, noun (neuter): grass. From Middle Dutch gers, a metathesized form of gras" https://en.wiktionary.org/wiki/ges; IPA: row rule: West Flemish g = /h/ (goed /hut/, groene /ˈhrunə/); short e in a closed syllable = /ɛ/
+    rcf: ["zèrb", "zɛrb"],  // English Wiktionary zèrb (Réunion Creole French), citing Armand p.390 ""zèrb … From French herbe (les herbes). Noun: grass"" https://en.wiktionary.org/wiki/zèrb; IPA: Row orthography (è=ɛ as in flèr /flɛr/, vèr /vɛr/)
+    aii: ["ܓܠܐ", "ɡɪlla"],  // English Wiktionary ܓܠܐ (Assyrian Neo-Aramaic), via kaikki.org ""ܓܠܐ (ܓܸܠܵܐ, gillā) noun — grass (ground cover plant); hemp. [ɡɪllɑː]"" https://en.wiktionary.org/wiki/ܓܠܐ; IPA: Stated phonetic form (final ɑː written a as in the row's ܟܠܒܐ kalba)
+    jra: ["rơk", "ɾək"],  // ABVD Jarai (language 744, source 279) ""grass: rơk"" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: Row orthography rule (ơ=ə, r=ɾ as in prŏng /pɾɔŋ/)
+    nij: ["uru", "uru"],  // ABVD Dayak Ngaju (language 154) ""grass: uru" (also uru')" https://abvd.eva.mpg.de/austronesian/language.php?id=154; IPA: ABVD form
+    akb: ["rumput", "rumput"],  // ABVD Angkola (language 863, source 8) ""grass: rumput" (also rupput)" https://abvd.eva.mpg.de/austronesian/language.php?id=863; IPA: ABVD form
   }
 };

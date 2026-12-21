@@ -686,6 +686,11 @@ WORDS.laugh = {
     pt_gw: "ridere",
     mak: "plain",
     mni: "plain",
+    kaa: "kul",
+    xmf: "plain",
+    tly: "plain",
+    gcf: "ridere",
+    ses: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1335,5 +1340,10 @@ WORDS.laugh = {
     pt_gw: ["ri", "ri"],  // English Wiktionary, Guinea-Bissau Creole entry 'ri' (also gargadja 'to laugh') "Guinea-Bissau Creole ri — From Portuguese rir. Cognate with Kabuverdianu ri. Verb: to laugh" https://en.wiktionary.org/wiki/ri; IPA: monosyllable read letter-for-letter
     mak: ["ammakkalaʼ", "amˈmakːalaʔ"],  // English Wiktionary (via kaikki.org), Makasar 'ammakkalaʼ' and 'kakkalaʼ' "ammakkalaʼ — verb: to laugh. From amm- + kakkalaʼ ('laugh; laughter'), kakkalaʼ /ˈkakːalaʔ/" https://en.wiktionary.org/wiki/ammakkalaʼ; IPA: stem IPA /ˈkakːalaʔ/ stated for kakkalaʼ; the a(N)- verb prefix is unstressed as in the row's acciniʼ /aˈtʃːiniʔ/, aʼlampa /aʔˈlampa/
     mni: ["ꯅꯣꯛꯄ", "nokpə"],  // English Wiktionary (via kaikki.org), Manipuri entry ꯅꯣꯛ "ꯅꯣꯛ (nok) [nok] — verb: to laugh" https://en.wiktionary.org/wiki/ꯅꯣꯛ; IPA: root IPA [nok] stated; citation suffix -pə after a voiceless stop is the row's regular form (ꯊꯛꯄ /tʰəkpə/, ꯆꯠꯄ /tʃətpə/)
+    kaa: ["kúliw", "kyˈliw"],  // en.wiktionary Appendix:Kipchak Swadesh lists (Karakalpak column, item 100) "to laugh: "ku'liw"" https://en.wiktionary.org/wiki/Appendix:Kipchak_Swadesh_lists; IPA: u' = ú → y (cf. júrek ʒyˈrek); -iw infinitive like ishiw
+    xmf: ["ძიცა", "dzitsa"],  // en.wiktionary Appendix:Kartvelian Swadesh lists (Mingrelian column) "to laugh: "ძიცა" (ʒica)" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: ძ = dz, ც = ts (row ცირა tsira)
+    tly: ["sıre", "sɨɾe"],  // Russian Wiktionary (kaikki ru extract), Talysh сыре "сыре (verb) — смеяться" https://ru.wiktionary.org/wiki/%D1%81%D1%8B%D1%80%D0%B5; IPA: Cyrillic сыре = Latin sıre; ı→ɨ, r→ɾ; -e infinitive like ome, marde
+    gcf: ["ri", "ʁi"],  // French Wiktionary (kaikki fr extract), créole guadeloupéen ri "ri (verb) \ʀi\ — Rire." https://fr.wiktionary.org/wiki/ri; IPA: source IPA; row writes r as ʁ (dragon dʁaɡɔ̃)
+    ses: ["haaru", "haːru"],  // French Wiktionary (kaikki fr extract), songhaï koyraboro senni haaru "haaru (verb) — Rire." https://fr.wiktionary.org/wiki/haaru; IPA: row rule: doubled vowel = long (buuru buːru)
   }
 };

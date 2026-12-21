@@ -580,6 +580,9 @@ WORDS.worm = {
     shu: "dud",
     ach: "plain",
     grt: "plain",
+    yua: "plain",
+    lhu: "plain",
+    swi: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1130,5 +1133,8 @@ WORDS.worm = {
     shu: ["دود", "duːd"],  // SIL Chadian Arabic–English Lexicon 2016 "duud n.coll. worms; sg: duudaay — (next entry) duud n.m. lion"; IPA: lexicon romanization; homonym of the row's lion دود /duːd (source lists both)
     ach: ["kwidi", "kwidi"],  // Blackings 2009, Acholi–English Dictionary "kwidi [kwidi] noun worm (English–Acholi: worm noun kwidi)"; IPA: bracketed pronunciation
     grt: ["kan·churi", "kanʔtʃuri"],  // English–Garo Dictionary 1905; en.Wiktionary Garo kan·churi 'worm' "Earthworm, n. Kan'churi."; IPA: row's rule: raised dot = ʔ, ch = tʃ (re·baa /reʔbaa)
+    yua: ["nookʼol", "noːkʼol"],  // French Wiktionary, Yucatec Maya entry 'nook'ol'; English Wiktionary 'worm' translation table (Yucatec Maya nook'ol) "nook'ol — Ver. / en.wikt worm: Yucatec Maya: nook'ol" https://fr.wiktionary.org/wiki/nook’ol; IPA: Read from the row's spelling: oo → oː, kʼ is an ejective (kʼáakʼ kʼaːkʼ).
+    lhu: ["pû-tī", "pûtȉ"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb, concept 'earthworm' "BlackLahu | earthworm | pu⁵³ti¹¹" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs: 53 → ^, 11 → macron (IPA ̏).
+    swi: ["han4", "han˥˩"],  // Castro & Pan, Sui dialect survey, via lexibank castrosui (Shuigen, Zhonghe, Tangzhou all agree) "ShuigenCentralSandong | worm | han⁴" https://github.com/lexibank/castrosui; IPA: Tone 4 → ˥˩ as the row writes it (laau4 laːu˥˩).
   }
 };

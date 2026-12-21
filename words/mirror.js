@@ -869,6 +869,7 @@ WORDS.mirror = {
     th_isan: "glass",
     ar_lb: "look",
     teo: "plain",
+    mev: "plain",
   },
   family2: {
     my: "glass",
@@ -1686,5 +1687,6 @@ WORDS.mirror = {
     th_isan: ["กระจก", "kaʔ˨˦tɕok̚˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน "กระจก [กระ - จก] แปลว่า กระจกเงา กระจกสำหรับส่องดูเงาหน้า เรียก กระจก แว่นแยงเงา ก็ว่า. ภาษาอังกฤษ : Mirror" https://esan108.com/dict/view/กระจก; IPA: Row rule: mid-class dead short syllable = ˨˦ (ตด tot̚˨˦); กระ read ka as Typhoon [กะ] k a ʔ ˨˦
     ar_lb: ["مراية", "ˈmɾaːje"],  // M. Feghali, Le parler de Kfar ʿAbîda (Liban-Syrie), 1919 ""dans mrâyê « miroir », cf. cl. mirʾâ"" https://archive.org/details/leparlerdekfra00fegh; IPA: Feghali's transcription mrâyê; final -ê written -e as the row's feminine ending (ˈʔahwe) [verifier: Feghali confirms 'dans mrâyê « miroir », cf. cl. mirʾâ'. The row writes r as ɾ, so the IPA becomes ˈmɾaːje.]
     teo: ["aroyet", "arojet"],  // Kitching, A Handbook of the Ateso Language (1915) "mirror, aroyet" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography, y = j
+    mev: ["gààzù", "ɡàːzù"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.71 "gààzù n miroir" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: same-tone double vowel as length; g → ɡ as row foot gà̰ /ɡã˩
   },
 };

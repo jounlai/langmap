@@ -683,6 +683,13 @@ WORDS.see = {
     sg: "plain",
     ach: "plain",
     mni: "plain",
+    kpe: "plain",
+    zap: "plain",
+    tzh: "il",
+    new: "plain",
+    xmf: "plain",
+    hif: "drksati",
+    cbk: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1345,5 +1352,12 @@ WORDS.see = {
     sg: ["bâa", "baa"],  // SIL Webonary Sango dictionary; fr.wiktionary bâa (Sango); Taber 1965 'see V: baa V' "bâa: regarder, voir, remarquer; fr.wiktionary: 'bâa — Voir, jouir de la vue'" https://cloud-api.webonary.org/v1/search/entry/sango?text=voir; IPA: Row rule: the tone diacritic is dropped (lâ la). The two vowels are written as in the source.
     ach: ["nen", "neːn"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "nen [néén] verb — 1 (to) see, look 2 (to) experience; English-Acholi: see verb — néén" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bare verb root as the row cites eat cam / drink mat; length from [néén]
     mni: ["ꯎꯕ", "ubə"],  // English Wiktionary (via kaikki.org), Manipuri entry ꯎ (verb) "ꯎ (ʼu) [u] — verb: to see (also ꯌꯦꯡ [jeŋ] 'to see, look, watch')" https://en.wiktionary.org/wiki/ꯎ; IPA: root IPA [u] stated; citation suffix -bə after a vowel is the row's regular form (ꯆꯥꯕ /tʃábə/)
+    kpe: ["kaa", "kaː"],  // Kpelle: A Reference Handbook (ERIC ED217690, 1981) "the useful verb kaa, 'see', which in Kpelle is seen as a verb expressing an outcome" https://archive.org/details/ERIC_ED217690; IPA: Double vowel = long, as in the row's mii /miː/
+    zap: ["ruuyaʼ", "ɾuːjaʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo "ver ruuya'" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Double vowel = long, ' = ʔ, as in the row's nayaaseʼ /najaːseʔ/
+    tzh: ["ilel", "ilel"],  // Diccionario tzeltal de Bachajón (SIL) "ver vt ilel / ilel 1. vt ver, mirar" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography; -el infinitive like the row
+    new: ["खने", "kʰəne"],  // Kölver & Shresthacharya, A Dictionary of Contemporary Newari (1994) "khane, v.t. 1. to see, to experience" https://archive.org/details/a-dictionary-of-contemporary-newari-by-ulrike-kolver-and-ishwarananda-shresthacharya; IPA: Transliteration khane = खने; the row's rule a → ə (नये /nəje/)
+    xmf: ["ძირა", "dzira"],  // Kajaia, Megrelian-Georgian Dictionary "ძირა (ძირას), ძირაფა (ძირაფას) სახელი ძირუნს ზმნისა -- ნახვა; ჩვენება." https://archive.org/details/kajaia; IPA: Script reading; ფ = pʰ (aspiration marked as in the row) [verifier: The entry 'ძირა (ძირას), ძირაფა (ძირაფას) ... -- ნახვა; ჩვენება' glosses both 'seeing' and 'showing'. ძირაფა is the -აფა causative ('showing'), so the plain 'se]
+    hif: ["dekho", "dekʰo"],  // Fiji Hindi – English Dictionary (archive.org; refs Siegel) "dekho v, see, dekhao - show, dekh bhaal - look after, care for" https://archive.org/details/fiji-hindi-english-dictionary; IPA: The dictionary's pronunciation key (kh aspirated); -o form like the row's khao / pio
+    cbk: ["mira", "miˈɾa"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "mira /mirAh/ v (Sp) To look; to see. ... Ya mira ele komigo. 'He saw me.' CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form /mirAh/; r = ɾ as in the row's doɾˈmi
   }
 };

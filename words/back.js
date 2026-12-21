@@ -651,6 +651,7 @@ WORDS.back = {
     kfy: "prsth",
     vls: "hrugjaz",
     pt_gw: "costa",
+    krc: "arka",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1272,5 +1273,6 @@ WORDS.back = {
     kfy: ["पीठ", "piːʈʰ"],  // G. A. Grierson, Linguistic Survey of India vol. IX pt. IV (Pahari languages), Kumauni-English and English-Kumauni vocabularies "Kumauni-English Vocabulary: 'Pith, back.'; English-Kumauni: 'Back, pith, puthd; ... to go back, pachhin hatnd'" https://archive.org/details/dli.pahar.2036; IPA: Devanagari पीठ read by the row's rule (ई = iː, ठ = ʈʰ, like पाणि /paːɳi/); OCR drops Grierson's macron/underdot
     vls: ["rik", "rɛk"],  // English Wiktionary, West Flemish entry 'rik' "West Flemish rik — IPA /rɛk/ — back (of the body); from Middle Dutch ricke, variant of rugge" https://en.wiktionary.org/wiki/rik; IPA: IPA stated in the entry
     pt_gw: ["kosta", "ˈkɔsta"],  // English Wiktionary, Guinea-Bissau Creole entry 'kosta' "Guinea-Bissau Creole kosta — From Portuguese costas. Noun: back (the backside of the body)" https://en.wiktionary.org/wiki/kosta; IPA: row's rule: penultimate stress on vowel-final words, o quality from Portuguese costas (ɔ), like kobra /ˈkɔbra/, roda /ˈrɔda/
+    krc: ["аркъа", "arˈqa"],  // en.wiktionary 'аркъа' (Karachay-Balkar), tr=arqa; fr.wiktionary 'аркъа' Dos "Inherited from Proto-Turkic *arka 'back'. Noun {{krc-noun|tr=arqa}} # back" https://en.wiktionary.org/wiki/%D0%B0%D1%80%D0%BA%D1%8A%D0%B0; IPA: Row rule къ = q, final stress (къуйрукъ /qujˈruq)
   }
 };

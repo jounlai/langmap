@@ -674,6 +674,7 @@ WORDS.uncle = {
     rn: "split",
     mrw: "one",
     tsg: "one",
+    ses: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1290,5 +1291,6 @@ WORDS.uncle = {
     rn: ["data wacu", "daːta watʃu"],  // matana.de Kirundi Study & Dictionary "uncle ▶ (paternal, my, our) dāta wacu (paternal, your) so wānyu ... (maternal, my, our) mārume" https://www.matana.de/index1.php?deep&q=uncle; IPA: Macron = length as row (kuryāna kuɾjaːna), c = tʃ; father's brother per word rule, mother's brother mārume
     mrw: ["bapaʼ", "bapaʔ"],  // McKaughan & Macaraya, Maranao Dictionary (SIL Webonary 'maranao') "bapa' ['n'] :: uncle; father-in-law" https://cloud-api.webonary.org/v1/search/entry/maranao?text=uncle; IPA: row writes glottal stop ʼ = ʔ (inaʼ /inaʔ)
     tsg: ["bapaꞌ", "bapaʔ"],  // Hassan, Ashley & Ashley, Tausug-English Dictionary (SIL Webonary 'tausug') "bapaꞌ :: Uncle, Dad, Sir (respectful term of address for an uncle, stepfather but not one's own father, ...)" https://cloud-api.webonary.org/v1/search/entry/tausug?text=uncle; IPA: row writes ꞌ = ʔ without stress on such words (inaꞌ /inaʔ)
+    ses: ["hasay", "hasaj"],  // French Wiktionary, entry 'hasay', section songhaï koyraboro senni "hasay — Nom commun: (Famille) Oncle." https://fr.wiktionary.org/wiki/hasay; IPA: Row's regular Latin orthography (y = /j/, as in the row's other cells: nuune /nuːne/, ɲaa /ɲaː/); no stated IPA in source
   },
 };

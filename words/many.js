@@ -583,6 +583,12 @@ WORDS.many = {
     bjn: "plain",
     ee: "plain",
     quc: "plain",
+    kaa: "kop",
+    xmf: "plain",
+    yua: "plain",
+    mam: "plain",
+    nhw: "plain",
+    tji: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1139,5 +1145,11 @@ WORDS.many = {
     bjn: ["banyak", "baɲak"],  // SIL Webonary Banjar dictionary "banyak 1 banyak many; excessively 2 lots of" https://cloud-api.webonary.org/v1/search/entry/banjar?text=many; IPA: Row orthography rule (ny = ɲ, as banyu baɲu)
     ee: ["geɖe", "ɡeɖe"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930); Westermann, Wörterbuch der Ewe-Sprache (1905) "'many a. geɖewo' (OCR 'gedewd'); German–Ewe 'viel a. u. adv. geɖe, sɔgbɔ, kpi' (OCR 'gede, sogbo')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular Ewe orthography, tones unwritten as in the row; OCR renders ɖ as d
     quc: ["kʼi", "kʼi"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "k'i (adj) many; much; k'i mul (adv) many times" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular ALMG orthography as in row (qʼaqʼ /qʼaqʼ/)
+    kaa: ["kóp", "køp"],  // en.wiktionary Appendix:Kipchak Swadesh lists (Karakalpak column) "many: Karakalpak "ko'p"" https://en.wiktionary.org/wiki/Appendix:Kipchak_Swadesh_lists; IPA: Old Latin spelling ko'p = modern kóp; row rule ó→ø (cf. kók køk, kóz køz)
+    xmf: ["ბრელი", "breli"],  // en.wiktionary Appendix:Kartvelian Swadesh lists (Mingrelian column) "many: "ბრელი" (breli)" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: Georgian-script regular reading as row (ბ b, რ r, ლ l)
+    yua: ["yaʼab", "jaʔaɓ"],  // en.wiktionary Appendix:Mayan Swadesh lists (Yucatec column) "many: "yaʼab"" https://en.wiktionary.org/wiki/Appendix:Mayan_Swadesh_lists; IPA: row rule y→j, ʼ→ʔ, b→ɓ (cf. yaʼax jaʔaʃ, kaab kaːɓ)
+    mam: ["nim", "nim"],  // en.wiktionary Appendix:Mayan Swadesh lists (Mam column) "many: Mam "nim"" https://en.wiktionary.org/wiki/Appendix:Mayan_Swadesh_lists; IPA: regular ALMG orthography
+    nhw: ["miak", "ˈmiak"],  // es.wiktionary miak (Western Huasteca Nahuatl, adverbio) 'mucho' "miak (adv) /ˈmi.ak/ — Mucho." https://es.wiktionary.org/wiki/miak; IPA: source IPA; source spelling miak rendered in row's traditional c-spelling (cf. yayahuic) [verifier: es.wiktionary nhw entry is spelled miak ('mucho'); the respelling miac is unattested, and the nhw row already uses k-spellings (kostik, sakatl, tokatl, koatl), ]
+    tji: ["ssir", "zɿ˨˩"],  // French Wiktionary (kaikki fr extract), tujia ssir "ssir (adv) \zɿ²¹\ — Beaucoup." https://fr.wiktionary.org/wiki/ssir; IPA: source IPA
   }
 };

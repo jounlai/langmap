@@ -661,6 +661,7 @@ WORDS.wing = {
     zza: "plain",
     wuu_jh: "yi",
     yue_zs: "yi",
+    pdt: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1292,5 +1293,6 @@ WORDS.wing = {
     zza: ["perzane", "pɛɾzanɛ"],  // English Wiktionary, wing translations (part of an animal) ""Zazaki: perzane m, parzonî, bask"" https://en.wiktionary.org/wiki/wing; IPA: Row rule: e = ɛ, r = ɾ (perperık pɛrpɛˈɾɨk, deve dɛvɛ)
     wuu_jh: ["翼膀", "iəʔ˨˩˨ pɑŋ˥˧˥"],  // English Wiktionary, Module:dialect synonyms/zh/翅膀 (Jinhua = 翼膀); readings from MCPDict 金華 character table "["Jinhua"] = { "翼膀" }; MCPDict 金華: 翼 iəʔ8, 膀 pɑŋ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/翅膀; IPA: MCPDict 金華 readings; tone numbers mapped to the row's letters (8 = ˨˩˨, 3 = ˥˧˥, as in 水 ɕy˥˧˥)
     yue_zs: ["翼", "ɪk˧"],  // English Wiktionary, Module:dialect synonyms/zh/翅膀 (Zhongshan = 翼); reading from MCPDict 中山 character table "["Zhongshan"] = { "翼" }; MCPDict 中山: 翼 ɪk6" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/翅膀; IPA: MCPDict 中山 reading; tone 6 = ˧ per the row's existing cells
+    pdt: ["Flicht", "flɪçt"],  // Wiktionary via Kaikki (wiktextract), Plautdietsch 'Flicht' (second etymology, noun) "Flicht — noun — wing (separate etymology from Flicht 'duty, obligation')" https://kaikki.org/dictionary/Plautdietsch/; IPA: Regular Plautdietsch orthography: short i in a closed syllable = /ɪ/, ch after a front vowel = /ç/; monosyllable, so no stress mark (like the row's Fia /fia/)
   }
 };

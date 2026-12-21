@@ -469,6 +469,9 @@ WORDS.airplane = {
     sg: "plain",
     mrw: "flat",
     doi: "ship",
+    mev: "plain",
+    urh: "plain",
+    inh: "ship",
   },
   family2: {
     ch: "flat",
@@ -895,6 +898,9 @@ WORDS.airplane = {
         sg: "plain",
         mrw: "loan",
         doi: "calque",
+        mev: "plain",
+        urh: "plain",
+        inh: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1309,6 +1315,9 @@ WORDS.airplane = {
         sg: "plain",
         mrw: "aeroplan",
         doi: "jahaz",
+        mev: "plain",
+        urh: "plain",
+        inh: "plain",
       },
       routes: {
         avion: {"color":"#dc2626","emoji":"🐦","en":"French avion, from Latin avis 'bird' (avión, avião, авион)","ja":"フランス語 avion、ラテン語 avis「鳥」から（avión、avião、авион）","ko":"프랑스어 avion, 라틴어 avis '새'에서 (avión, avião, авион)","zh":"法语 avion，源自拉丁语 avis“鸟”（avión、avião、авион）","yue":"法文 avion，源自拉丁文 avis「雀鳥」（avión、avião、авион）","vi":"tiếng Pháp avion, từ tiếng Latin avis 'chim' (avión, avião, авион)","th":"ฝรั่งเศส avion จากละติน avis 'นก' (avión, avião, авион)","id":"Prancis avion, dari Latin avis 'burung' (avión, avião, авион)","hi":"फ़्रांसीसी avion, लैटिन avis 'पक्षी' से (avión, avião, авион)","de":"französisch avion, von lateinisch avis „Vogel“ (avión, avião, авион)","fr":"le français avion, du latin avis « oiseau » (avión, avião, авион)","it":"il francese avion, dal latino avis «uccello» (avión, avião, авион)","es":"el francés avion, del latín avis «ave» (avión, avião, авион)","pt":"o francês avion, do latim avis «ave» (avión, avião, авион)","ru":"французское avion, от латинского avis «птица» (avión, avião, авион)","uk":"французьке avion, від латинського avis «птах» (avión, avião, авион)","ar":"الفرنسية avion، من اللاتينية avis «طائر» (avión، avião، авион)","he":"הצרפתית avion, מהלטינית avis „ציפור” (avión, avião, авион)","sw":"Kifaransa avion, kutoka Kilatini avis 'ndege wa angani' (avión, avião, авион)"},
@@ -1732,5 +1741,8 @@ WORDS.airplane = {
     sg: ["lapärä", "lapara"],  // SIL Webonary Sango dictionary "lapärä :: avion" https://cloud-api.webonary.org/v1/search/entry/sango?text=avion; IPA: Row rule: tone diacritics dropped in IPA (lâ /la/)
     mrw: ["iroplano", "iroplano"],  // McKaughan & Macaraya, Maranao Dictionary (SIL Webonary 'maranao') "iroplano ['n'] :: airplane" https://cloud-api.webonary.org/v1/search/entry/maranao?text=airplane; IPA: regular Maranao orthography as in row (apoy /apoj, kelaʼ /kəlaʔ)
     doi: ["हवाई ज्हाज", "ɦəʋaːiː dʒʱaːdʒ"],  // हिन्दी-डोगरी डिक्शनरी (2009) "हवाई जहाज़--पु० हवाई-ज्हाज । ब्हाई ज्हाज।" https://archive.org/details/dli.language.2363; IPA: row style हरा /ɦəraː, बुद्धवार /budːʱʋaːr, ज्हार /dʒʱaːr
+    mev: ["lɛ̀ígɔ̄ɔ̄", "lɛ̀íɡɔ̄ː"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.121 "lɛ̀ígɔ̄ɔ̄ n avion Syn. lɛ̀íkúnū ◊ lɛ̀ígɔ̄ɔ̄ āà gbɛ̰̀ l'avion a atterri" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: same-tone double vowel as length; g → ɡ
+    urh: ["okọrenu", "okɔɾenu"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "okọrénu (ẹrupleni) n. aeroplane" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; ọ → ɔ, r → ɾ; tone accent dropped
+    inh: ["кема", "ˈkiːe̯ma"],  // English Wiktionary 'кема' (Ingush), citing Nichols, Ingush-English and English-Ingush Dictionary, p.85b "Ingush … Pronunciation: IPA /ˈkiːe̯ma/ … Noun: ке̄ма # vessel # ship # airplane" IPA: IPA stated in the source
   }
 };

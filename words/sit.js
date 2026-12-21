@@ -663,6 +663,12 @@ WORDS.sit = {
     quc: "plain",
     kmb: "plain",
     nbl: "jikada",
+    fj: "plain",
+    kpe: "plain",
+    zap: "plain",
+    tzh: "plain",
+    xmf: "plain",
+    cbk: "sed",
   },
   family2: {
     acw: "qaad",
@@ -1297,5 +1303,11 @@ WORDS.sit = {
     quc: ["kuʼbʼiʼk", "kuʔɓiʔk"],  // Christenson, K'iche'-English Dictionary (FAMSI) "ku'bi'k (v) to sit" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: ' = glottal stop ʔ, written ʼ as in the row; b → bʼ /ɓ/
     kmb: ["kuxikama", "kuʃikama"],  // Chatelain, Kimbundu Grammar (1888) "-xikama, sentar-se, to sit down" https://archive.org/details/kimbundugrammar00chatgoog; IPA: ku- infinitive like the row; x=/ʃ/ as in the row (muxi /muʃi/)
     nbl: ["ukuhlala", "ukuɬala"],  // English Wiktionary -hlala (Southern Ndebele), from Proto-Bantu *-jìkada "hlala verb: to sit, to stay" https://en.wiktionary.org/wiki/hlala; IPA: uku- infinitive like the row (ukudla); hl=/ɬ/ as in the row (good kuhle /kuɬe/)
+    fj: ["dabe", "ndambe"],  // Hazlewood, A Fijian and English and an English and Fijian Dictionary (1872) "Dabe, v. n. intr. to sit." https://archive.org/details/fijianenglishand00hazl; IPA: The row's spelling rule: d = /nd/ (daku /ndaku/), b = /mb/ (buka /mbuka/)
+    kpe: ["see", "seː"],  // Kpelle: A Reference Handbook of Phonetics, Grammar, Lexicon and Learning Procedures (ERIC ED217690, 1981) "Example: see 'sit down' / seei 'your seat'" https://archive.org/details/ERIC_ED217690; IPA: Double vowel = long, as in the row's nee /neː/
+    zap: ["ribí", "ɾibi"],  // Pickett et al., Vocabulario zapoteco del Istmo "sentar: sienta rucuí; se sienta ribí" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Habitual r- form like the row's ro 'eat' / rasi 'sleep'; regular orthography, r = /ɾ/
+    tzh: ["jukajel", "hukaxel"],  // Slocum, Gerdel & Cruz Aguilar, Diccionario tzeltal de Bachajón (SIL) "sentar v prnl 1. hucajel / hucajel vi sentarse" https://archive.org/details/tzeltaldiccionario; IPA: Old SIL h/c respelled j/k as the row already does (behel → bejel /ɓehel/, tehc'anel → tejkʼanel) [verifier: Word confirmed ('hucajel vi sentarse'), but the dictionary's alphabet section explicitly contrasts h (soft /h/) with j (strong /x/) (hun/jun, hulel/julel). In h]
+    xmf: ["დოხუნა", "doxuna"],  // Kajaia, Megrelian-Georgian Dictionary "დოხუნა (დოხუნას) სახელი დაახუნუანს, დოხოდუ(ნ) ზმნათა -- დაჯდომა." https://archive.org/details/kajaia; IPA: Script reading; ხ = x as in the row's დაჩხირი /datʃxiri/
+    cbk: ["senta", "senˈta"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "senta /sentAh/ v (Sp) To sit down. Var of sinta. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: The dictionary's phonemic form /sentAh/ (capital = stress); stress written like the row's koˈme
   }
 };

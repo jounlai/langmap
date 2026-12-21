@@ -762,6 +762,9 @@ WORDS.big = {
     ach: "plain",
     unr: "plain",
     pt_gw: "grandis",
+    nxq: "plain",
+    ium: "plain",
+    asu: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1501,5 +1504,8 @@ WORDS.big = {
     ach: ["dit", "diːt"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "big adjective — diit; huge adjective — diit" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: long vowel as written in the dictionary (diit / [diit]); row writes length with ː
     unr: ["marang", "maraŋ"],  // Manindra Bhusan Bhaduri, A Mundari-English Dictionary (Calcutta University Press 1931) "Marang—large; great; big; to become great; head; principal; chief; first-born (OCR 'Maraéng'); also Marang-buru—a big hill" https://archive.org/details/dli.calcutta.10338; IPA: Mundari Latin spelling read letter-for-letter, ng = ŋ as in row singi /siŋɡi/, huring /huɽiŋ/
     pt_gw: ["garandi", "ɡaˈrandi"],  // English Wiktionary, Guinea-Bissau Creole entry 'garandi' "Guinea-Bissau Creole garandi — From Portuguese grande. Adjective: big" https://en.wiktionary.org/wiki/garandi; IPA: regular spelling, penultimate stress, nd kept as in row monti /ˈmonti/, dinti /ˈdinti/
+    nxq: ["ddeeq", "dɯ˨˩"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb "LijiangNaxi | big | dɯ³¹" https://github.com/lexibank/suntb; IPA: Source IPA with 31 → ˨˩. Spelling derived (dd = d, ee = ɯ as in teeq tʰɯ˨˩).
+    ium: ["hlo", "l̥o˧"],  // English Wiktionary, Iu Mien entry 'hlo'; Chen 2012 via lexibank chenhmongmien (Mien ɬu³³) "hlo — Adjective: big. From Proto-Hmong-Mien *hljo 'big'; cognate White Hmong hlob" https://en.wiktionary.org/wiki/hlo; IPA: IMUS spelling read as the row does: hl = ɬ, unmarked tone → ˧ (sou sou˧, mbao bao˧). Chen's ɬu³³ confirms the initial and the mid tone. [verifier: en.wikt Iu Mien 'hlo' means big, and Chen Mien 527_biglarge is ɬu³³ (mid tone). The row writes IMUS hl as l̥ (hlieqv l̥ieʔ˥˥, and hny as ɲ̊), so the IPA should ]
+    asu: ["baha", "baha"],  // Grollemund et al. 2015 via lexibank grollemundbantu, G22 Asu "g22asu | big | bàhá" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped. A bare stem, like the row's good edi and black jiru.
   }
 };

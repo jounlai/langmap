@@ -573,6 +573,11 @@ WORDS.grease = {
     ar_sy: "sahm",
     shu: "sahm",
     grt: "plain",
+    tll: "plain",
+    zap: "plain",
+    tzh: "plain",
+    tzo: "plain",
+    hif: "carb",
   },
   family2: {
     lt: "taukas",
@@ -1120,5 +1125,10 @@ WORDS.grease = {
     ar_sy: ["شحم", "ʃaħm"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901) "grease, n. shahm; dihni (duhn); v. a. bidhan, dahant" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription shahm; sh = /ʃ/, h of شحم = /ħ/
     shu: ["شحم", "ʃaham"],  // SIL Chadian Arabic–English Lexicon 2016 "chaham n.coll. fat; sg: chahamaay"; IPA: lexicon romanization, ch = ʃ
     grt: ["mitim", "mitim"],  // English–Garo Dictionary (American Baptist Mission, 1905; archive.org englishgarodicti00amerrich); also en.Wiktionary Garo mitim "Fat, n. Mitim. … Grease, n. Mitim."; IPA: regular Garo orthography as in the row
+    tll: ["wata", "wata"],  // Otetela and English Dictionary (Belgian Congo Language Committee, Wembo-Nyama 1925) "wata, n. 3, fat, lard" https://archive.org/details/20240917_20240917_0151; IPA: Regular orthography; only a/i/u vowels, so the e/ɛ and o/ɔ ambiguity does not arise
+    zap: ["za", "za"],  // Pickett et al., Vocabulario zapoteco del Istmo "manteca, la za" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Regular orthography. Homonym note: the row's cloud cell is also za
+    tzh: ["mantekat", "mantekat"],  // Diccionario tzeltal de Bachajón (SIL) "manteca f mantecat / mantecat s esp manteca" https://archive.org/details/tzeltaldiccionario; IPA: Old SIL c respelled k as elsewhere in the row; regular orthography (a loan of Spanish manteca 'lard')
+    tzo: ["mantikat", "mantikat"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (Smithsonian 1975) "mantikat N(Sp, manteca). mantikat, nla. lard." https://archive.org/details/micro_IA41153030_0583; IPA: Regular orthography (Zinacantán, like the row's voʼ)
+    hif: ["charbii", "tʃərbiː"],  // Fiji Hindi – English Dictionary "charbii n. fat [from Hindi]" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key: ch = tʃ, a = ə, ii = long i
   }
 };

@@ -754,6 +754,10 @@ WORDS.road = {
     ar_sy: "tariq",
     shu: "plain",
     teo: "plain",
+    lij: "camminus",
+    cbk: "camminus",
+    nij: "plain",
+    tdd: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1495,5 +1499,9 @@ WORDS.road = {
     ar_sy: ["طريق", "tˤariːʔ"],  // Crow, Arabic Manual … Syrian dialect (1901) "road, n. derb p. drub; tari" p. turu"; sikki p. sikek." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration, " = glottal stop for qaf (as in the row's qamar → ʔamar); long ī from the spelling
     shu: ["درب", "derib"],  // SIL Chadian Arabic–English Lexicon 2016 "derib n.m. a road; pl: duruub"; IPA: lexicon romanization
     teo: ["eroto", "eroto"],  // A. L. Kitching, A Handbook of the Ateso Language (1915), vocabulary (archive.org handbookofatesol00kitc) "eroto, -tin, s., path, road"; IPA: Kitching: vowels as in Italian; row writes the orthography as IPA
+    lij: ["camìn", "kaˈmiŋ"],  // English Wiktionary camìn (Ligurian), via kaikki.org Ligurian dump ""camìn (noun) — walk, way, path. IPA /kaˈmiŋ/"" https://en.wiktionary.org/wiki/camìn; IPA: Stated IPA
+    cbk: ["camino", "kaˈmino"],  // English Wiktionary camino (Chavacano), via kaikki.org Chavacano dump ""camino (noun) — way, path; road"" https://en.wiktionary.org/wiki/camino; IPA: Regular Spanish-based Chavacano orthography with penultimate stress, as in the row's agua /ˈaɡwa/
+    nij: ["karatak", "karatak"],  // ABVD Dayak Ngaju (language 154); Katingan also karatak ""road/path: karatak"" https://abvd.eva.mpg.de/austronesian/language.php?id=154; IPA: ABVD form
+    tdd: ["ᥖᥣᥒᥰ", "taːŋ˥"],  // English Wiktionary ᥖᥣᥒᥰ (Tai Nüa), via kaikki.org; IDS Dehong "Wiktionary: "ᥖᥣᥒᥰ (täang) noun — way, road, path. From Proto-Southwestern Tai *daːŋ"; IDS Dehong path: "ta:ŋ.2 ʔɔn.5"" https://en.wiktionary.org/wiki/ᥖᥣᥒᥰ; IPA: Tone mark ᥰ = ˥ in the row (ᥜᥭᥰ faj˥, ᥛᥣᥰ maː˥); IDS tone 2
   }
 };

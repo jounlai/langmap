@@ -435,6 +435,9 @@ WORDS.sunflower = {
     so: "plain",
     om: "plain",
     myv: "plain",
+    yua: "sun",
+    nhw: "sun",
+    tly: "turn",
   },
   routes: {
     turn: {"color":"#ea580c","emoji":"🔄","en":"turns to the sun","ja":"太陽に向く","ko":"해를 향함","zh":"朝向太阳","yue":"向住太陽","vi":"hướng về mặt trời","th":"หันตามดวงอาทิตย์","id":"menghadap matahari","hi":"सूरज की ओर मुड़ता","de":"dreht sich zur Sonne","fr":"se tourne vers le soleil","it":"si volta verso il sole","es":"se gira al sol","pt":"volta-se para o sol","ru":"поворачивается к солнцу","uk":"повертається до сонця","ar":"يتّجه نحو الشمس","he":"פונה אל השמש","sw":"hugeuka kuelekea jua"},
@@ -816,5 +819,8 @@ WORDS.sunflower = {
     so: ["gabbaldaye", "ɡabːaldaje"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""gabbaldaye (/ha) n7-m sunflower"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule; geminate written Cː as in row (kalːuːn), y = j
     om: ["suufii", "suːfiː"],  // Comprehensive Oromo-English Dictionary (COED) ""suufii n 1 sunflower, plant or seed 2 wool"" https://archive.org/details/oromoo-coed; IPA: Qubee orthography: doubled vowels long
     myv: ["чиньжарамо", "tɕinʲʒaramo"],  // Russian Wiktionary (kaikki ru dump), Erzya чиньжарамо "чиньжарамо noun: ботан. подсолнечник; подсолнух" IPA: regular Erzya orthography: ж=ʒ
+    yua: ["lool kʼiin", "loːl kʼiːn"],  // Spanish Wiktionary (kaikki es extract), Maya yucateco lool kʼiin "lool kʼiin (noun) /lòːl kʼìːn/ — Girasol." https://es.wiktionary.org/wiki/lool_k%CA%BCiin; IPA: source IPA, tones dropped as in row
+    nhw: ["tonatixochitl", "tonatiˈʃotʃitɬ"],  // Spanish Wiktionary (kaikki es extract), Western Huasteca Nahuatl tonatixochitl "tonatixochitl (noun) /to.na.tiˈʃo.t͡ʃit͡ɬ/ — Girasol." https://es.wiktionary.org/wiki/tonatixochitl; IPA: source IPA
+    tly: ["həşigardış", "həʃiɡaɾdɨʃ"],  // Russian Wiktionary (kaikki ru extract), Talysh һәшигардыш "һәшигардыш (noun) — подсолнух" https://ru.wiktionary.org/wiki/%D2%BB%D3%99%D1%88%D0%B8%D0%B3%D0%B0%D1%80%D0%B4%D1%8B%D1%88; IPA: Soviet Talysh Cyrillic transliterated 1:1 to the row's Latin (һ h, ә ə, ш ş, ы ı); row rule ş→ʃ, ı→ɨ, r→ɾ (hıte hɨte, hardə haɾdə)
   },
 };

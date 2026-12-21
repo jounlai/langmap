@@ -899,6 +899,8 @@ WORDS.tear = {
     ch: "plain",
     umb: "plain",
     dag: "plain",
+    mev: "other",
+    krc: "plain",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1757,5 +1759,7 @@ WORDS.tear = {
     ch: ["låguʼ", "lɑɡuʔ"],  // Chung, English-Chamorro Finder List (Revised Chamorro-English Dictionary, 2024) "tear (drop of liquid) lågu’" https://escholarship.org/uc/item/0098k2nh; IPA: orthography: å→ɑ, ’→ʔ
     umb: ["esuenena", "esuenena"],  // Pereira do Nascimento, Grammatica do Umbundu (1894), glossaries both ways "lagrima, s. esuenena. / esuenena. s. lagrima." https://archive.org/details/grammaticadoumbu00pereuoft; IPA: Row orthography rule
     dag: ["nintam", "nintam"],  // Dagbani–English dictionary, SIL Webonary, entry nintam "nintam n tear-drop, tears" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=tear; IPA: orthography read letter for letter
+    mev: ["ɲɛ̀ɛ̄yíí", "ɲɛ̀ɛ̄jíː"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.140: 'ɲɛ̀ɛ̄yíí n rel larmes' "(ɲɛ̀ɛ̄ ‘visage’ + yìì eau:CSTR → ɲɛ̀ɛ̄yìì ‘larmes’)" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: orthography copied; y → j, same-tone ìì as length, as row water yíí /jíː [verifier: The form ɲɛ̀ɛ̄yìì comes from the introduction's compounding example, which uses the construct form. The dictionary entry itself (PDF page 140) is 'ɲɛ̀ɛ̄yíí n re]
+    krc: ["джыламукъ", "dʒɯlaˈmuq"],  // French Wiktionary 'larme' translation table https://fr.wiktionary.org/wiki/larme; IPA: regular Cyrillic: дж → dʒ, ы → ɯ, къ → q; final stress as in the row (джашил /dʒaˈʃil)
   },
 };

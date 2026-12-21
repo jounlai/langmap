@@ -564,6 +564,7 @@ WORDS.full = {
     din: "plain",
     ach: "plain",
     rgn: "plain",
+    krc: "tolu",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1085,5 +1086,6 @@ WORDS.full = {
     din: ["thiäŋ", "t̪iaŋ"],  // Brisco 2006, English to Dinka glossary, born-digital PDF at archive.org englishdinkadictionary: 'thiäŋ SWr v. be full. Morph: thiɛ̈ŋ, thioŋ.' "full — thiag SWr v. be full. Morph: thieg, thiog. War aci thiag. The river is full. (OCR prints ŋ as g, as in agau = aŋau 'cat')" https://archive.org/details/englishdinkadictionary; IPA: Row rules th = /t̪/ (thok /t̪ɔk), ŋ = /ŋ/; OCR g restored to ŋ by the glossary's own pattern (agornyag = agornyaŋ) [verifier: The PDF text has ŋ and ä, so the OCR guess 'thiaŋ' is corrected to thiäŋ. The IPA t̪iaŋ follows the row rules (th = /t̪/, diaeresis dropped in the IPA).]
     ach: ["opong", "opoːŋ"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "English-Acholi: full adjective — opoong; Acholi-English: opong nt biim completely full; pong [pòòng] verb (to) fill" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: length from the English-Acholi spelling opoong and the verb pong [pòòng]
     rgn: ["pi", "pi"],  // English Wiktionary (via kaikki.org), Romagnol entry 'pi' (fem. pina) "Romagnol pi — adjective: full; pina — feminine singular of pi ('full')" https://en.wiktionary.org/wiki/pi; IPA: monosyllable read by the row's orthography rule (i = /i/)
+    krc: ["толу", "toˈlu"],  // fr.wiktionary 'толу' (karatchaï-balkar) "толу (krc) # Plein." https://fr.wiktionary.org/wiki/%D1%82%D0%BE%D0%BB%D1%83; IPA: Regular Karachay-Balkar Cyrillic, final stress as in row (иги /iˈɡi)
   }
 };

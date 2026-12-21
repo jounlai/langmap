@@ -570,6 +570,10 @@ WORDS.burn = {
     nbl: "plain",
     quc: "plain",
     ach: "plain",
+    kaa: "yan",
+    xmf: "plain",
+    yua: "plain",
+    pcd: "ardeo",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1106,5 +1110,9 @@ WORDS.burn = {
     nbl: ["ukutjhisa", "ukutʃʰisa"],  // English Wiktionary, Southern Ndebele entry tjhisa "Southern Ndebele — Verb: tjhísa — to burn" https://en.wiktionary.org/wiki/tjhisa; IPA: Regular isiNdebele spelling with the uku- infinitive like the row's ukudla; tjh = /tʃʰ/ as in the row's itjhizi /itʃʰizi/
     quc: ["kʼatik", "kʼatik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "k’atik (v) to burn; k’atinaq (adj) burned; k’atisaj (v) to cause to burn" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular spelling, -ik intransitive infinitive like the row's takʼalik; kʼ ejective
     ach: ["wang", "waːŋ"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "wang [waang] verb (to) set alight; burn ... wango noun burning, setting alight; English–Acholi: burn verb waang" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation [waang] (long a); homonym of wang [waang] noun 'eye'
+    kaa: ["janıw", "ʒaˈnɯw"],  // en.wiktionary Appendix:Kipchak Swadesh lists (Karakalpak column, item 169) "to burn: "жаныў"" https://en.wiktionary.org/wiki/Appendix:Kipchak_Swadesh_lists; IPA: Cyrillic жаныў = Latin janıw; j→ʒ, ı→ɯ (cf. jawın ʒaˈwɯn)
+    xmf: ["ჭუალა", "tʃʼuala"],  // en.wiktionary Appendix:Kartvelian Swadesh lists (Mingrelian column) "to burn (intransitive): "ჭუალა" (č̣uala)" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: ჭ = tʃʼ as in row (ჭკომუა tʃʼkʼomua); masdar form like row verbs
+    yua: ["elel", "elel"],  // en.wiktionary Appendix:Mayan Swadesh lists (Yucatec, to burn intr.: elel); es.wiktionary elel 'arder, quemarse' "elel (verb) /ʔe.lel/ — Arder, quemarse." https://es.wiktionary.org/wiki/elel; IPA: source IPA /ʔe.lel/ [verifier: Confirmed (Mayan Swadesh item 169 intr. elel; es.wiktionary elel 'arder, quemarse'), but the row never writes word-initial glottal stop in IPA (eekʼ eːkʼ, iikʼ ]
+    pcd: ["ardre", "aʁdʁ"],  // French Wiktionary (kaikki fr extract), picard ardre "ardre (verb) \aʁdʁ\ — Brûler." https://fr.wiktionary.org/wiki/ardre; IPA: source IPA
   }
 };

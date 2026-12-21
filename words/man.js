@@ -725,6 +725,7 @@ WORDS.man = {
     suk: "plain",
     nyn: "plain",
     aln: "plain",
+    gcf: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1425,5 +1426,6 @@ WORDS.man = {
     suk: ["ngoshi", "ŋɡoʃi"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (F21 Sukuma) "f21sukuma | man | ngoʃi (segments ⁿg o ʃ i)" https://github.com/lexibank/grollemundbantu; IPA: Source IPA segments ŋɡ o ʃ i; spelled sh
     nyn: ["omushaija", "omuʃaija"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE13 Runyankore); UNESCO Runyankore-Rukiga English Dictionary (2009, Scribd copy) "je13runyankore | man | -ʃaija ; dictionary example: 'Omushaija yaashitama kabogye. The man is seated with his legs tucked in.'" https://github.com/lexibank/grollemundbantu; IPA: Stem -ʃaija from Grollemund IPA; full form with class-1 omu- as in the row's omukazi, omuntu
     aln: ["burrë", "buːr"],  // English Wiktionary, Albanian burrë (kaikki.org dump), Gheg pronunciation "burrë noun: man (male person); husband — Tosk /ˈburə/, Gheg /ˈbuːr/" https://en.wiktionary.org/wiki/burrë; IPA: Wiktionary Gheg IPA
+    gcf: ["boug", "buɡ"],  // French Wiktionary boug (créole guadeloupéen) "boug (gcf) nom m. — Homme, individu." https://fr.wiktionary.org/wiki/boug; IPA: phonemic orthography (ou = u)
   }
 };

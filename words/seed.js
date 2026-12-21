@@ -596,6 +596,12 @@ WORDS.seed = {
     umb: "plain",
     quc: "plain",
     toi: "plain",
+    kaa: "tawxma",
+    xmf: "plain",
+    yua: "plain",
+    mam: "plain",
+    arn: "plain",
+    khb: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1159,5 +1165,11 @@ WORDS.seed = {
     umb: ["ombuto", "ombuto"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885), English-Umbundu "Seed, ombuto." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: Umbundu orthography letter for letter
     quc: ["ijaʼ", "ixaʔ"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI); Rosetta Project K'iche' Swadesh list "ija'<l> (n) seed used for planting; Rosetta: "seed: ija'"" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row: j = /x/, ʼ = /ʔ/ (jaʼ /xaʔ/)
     toi: ["imbuto", "imbuto"],  // en.wiktionary imbuto (Tonga (Zambia)) citing Harris, p.36 "Tonga (Zambia) imbuto, noun class 9: # seed; Synonyms: inseke, inyungu" https://en.wiktionary.org/wiki/imbuto; IPA: Transparent Bantu orthography as in row (mulilo /mulilo/)
+    kaa: ["tuqım", "tuˈqɯm"],  // en.wiktionary Appendix:Kipchak Swadesh lists (Karakalpak column) "seed: Karakalpak "tuqım", "urıq"" https://en.wiktionary.org/wiki/Appendix:Kipchak_Swadesh_lists; IPA: row rule ı→ɯ, final stress (cf. qabıq qaˈbɯq)
+    xmf: ["თასი", "tʰasi"],  // en.wiktionary Appendix:Kartvelian Swadesh lists (Mingrelian column) "seed: "თასი" (tasi)" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: თ = tʰ as in row (ხუთი xutʰi)
+    yua: ["neekʼ", "neːkʼ"],  // Spanish Wiktionary (kaikki es extract) neek'; en.wiktionary Appendix:Mayan Swadesh lists (Yucatec seed: neekʼ) "neek' (noun) /nèːkʼ/ — Semilla, grano." https://en.wiktionary.org/wiki/Appendix:Mayan_Swadesh_lists; IPA: source IPA /nèːkʼ/, tone dropped as in most row cells
+    mam: ["iyaj", "ijaχ"],  // en.wiktionary Appendix:Mayan Swadesh lists (Mam column) "seed: Mam "íyaj"" https://en.wiktionary.org/wiki/Appendix:Mayan_Swadesh_lists; IPA: row rule j→χ (muuj muːχ), y→j
+    arn: ["füṉ", "fɨn̪"],  // Spanish Wiktionary (kaikki es extract), Mapudungun füṉ "füṉ (noun) [ˈfɨn̪] — Semilla.; Fruto." https://es.wiktionary.org/wiki/f%C3%BC%E1%B9%89; IPA: source IPA; row writes ṉ = n̪ (piluṉ pilun̪)
+    khb: ["ᦐᦽᧈ", "noj˧˥"],  // English Wiktionary (kaikki), Lü entry ᦐᦽᧈ "ᦐᦽᧈ (noun) /noj˧˥/ — seed" https://en.wiktionary.org/wiki/%E1%A6%90%E1%A6%BD%E1%A7%88; IPA: source IPA
   }
 };

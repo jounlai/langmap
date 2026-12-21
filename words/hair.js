@@ -721,6 +721,14 @@ WORDS.hair = {
     quc: "plain",
     tem: "plain",
     snk: "plain",
+    pcd: "capillus",
+    dv: "vala",
+    nxq: "plain",
+    tji: "plain",
+    lhu: "plain",
+    asu: "plain",
+    jmc: "plain",
+    lun: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1426,5 +1434,13 @@ WORDS.hair = {
     quc: ["wiʼ", "wiʔ"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "wi'<aj> (n) top; hair of the head; point (pencil; volcano; machete)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row (tuʼ /tuʔ/)
     tem: ["ra-fon", "rafon"],  // Rosetta Project, Temne Swadesh List (archive.org rosettaproject_tem_swadesh-1) "hair: rɑ˗fon; hair: r˗afóːn" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription; row writes the noun-class prefix with a hyphen (ra-fɔr /rafɔr/)
     snk: ["yiinte", "jiːnte"],  // Rosetta Project, Soninke Swadesh List (archive.org rosettaproject_snk_swadesh-1) "hair: yíːnte" https://archive.org/details/rosettaproject_snk_swadesh-1; IPA: Source transcription, tones dropped as in row (ji /dʒi/); y = /j/, ii = long
+    pcd: ["caveu", "kavø"],  // French Wiktionary, Picard entry 'caveu' (ref. Freelang Picard) "caveu m. — (Anatomie) Cheveu. From Old French cavel, the Picard variant of cheveu, from Latin capillum." https://fr.wiktionary.org/wiki/caveu; IPA: The entry gives no IPA, so the spelling is read the way the row reads it (bleu → blø, nouvieu → nuvjø; c → k).
+    dv: ["ބޮލު", "bolu"],  // English Wiktionary, Dhivehi entry 'ބޮލު' (kaikki pronunciation [bolu]) "ބޮލު — Noun: hair; synonym ކެސް; alternative form ބޯ; inherited from Sanskrit वाल" https://en.wiktionary.org/wiki/ބޮލު; IPA: Wiktionary's generated pronunciation [bolu], which matches the row's Thaana reading.
+    nxq: ["gvfv", "kv̩˧fv̩˧"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb, concept 'hair of head' "LijiangNaxi | hair of head | kv³³fv³³" https://github.com/lexibank/suntb; IPA: Source IPA, written v̩ as the row does (ggvq ɡv̩˨˩). Spelling derived (g = k, mid tone unmarked).
+    tji: ["saqi", "sa˧˥tɕʰi˥˥"],  // Sun Hongkai 1991 (Tujia) via lexibank suntb, concept 'hair of head' "Tujia | hair of head | sa³⁵tɕhi⁵⁵" https://github.com/lexibank/suntb; IPA: Source IPA with tones converted. q = tɕʰ as in the row's engqie ən˨˩tɕʰie˧˥.
+    lhu: ["ó-qō-mu", "óqȍmu"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb, concept 'hair of head' "BlackLahu | hair of head | o³⁵qo¹¹mu³³" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs (35 acute, 11 macron/̏, 33 unmarked).
+    asu: ["lujwii", "ludʒwiː"],  // Grollemund et al. 2015 via lexibank grollemundbantu, G22b South Pare (lujwii; North Pare lujwi; Asu stem ʤ̑wíì) "g22asu | hair | ʤ̑wíì" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped; the double vowel is written long. [verifier: g22asu gives the bare stem ʤ̑wíì. The prefixed South Pare form lujwii (North Pare lujwi) fits the row's prefixed nouns, with the long vowel written as in moo mo]
+    jmc: ["fii", "fiː"],  // Grollemund et al. 2015 via lexibank grollemundbantu, E621B Machame "e621bmachame | hair | fii" https://github.com/lexibank/grollemundbantu; IPA: Source form, double vowel long as the row writes shuu ʃuː.
+    lun: ["nsuki", "nsuki"],  // Grollemund et al. 2015 via lexibank grollemundbantu, L52 Lunda "l52lunda | hair | nsuki" https://github.com/lexibank/grollemundbantu; IPA: source form (IPA transcription)
   }
 };

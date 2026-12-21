@@ -663,6 +663,8 @@ WORDS.long = {
     ngl: "plain",
     dag: "plain",
     ay: "plain",
+    pnt: "plain",
+    arn: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1300,5 +1302,7 @@ WORDS.long = {
     ngl: ["orakama", "oɾakama"],  // SIL Webonary Lomwe dictionary "orakama adj long" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=long; IPA: Row rule: r→ɾ; adjective in o- form like orera 'good'
     dag: ["waɣinli", "waɣinli"],  // SIL Webonary Dagbani dictionary "waɣinli 1 adj long 2 tall" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=long; IPA: Row rule: letters = phonemes, ɣ kept (cf. buɣim)
     ay: ["saytʼu", "ˈsajtʼu"],  // Laime, Arteaga & Lucero, Paytani Arupirwa — Diccionario Bilingüe Aymara-Castellano (2020) "sayt’u. adj. Largo. Que tiene longitud." https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Row rule: penultimate stress, y→j, ejective tʼ (cf. jachʼa /ˈxatʃʼa)
+    pnt: ["μακρύν", "maˈkrin"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 14564 "μακρύς (ο) [Επίθετο] Προφορά: μακρύς — μακρύς. 1) Μακρύν σ̌κοινίν μή δί’ τ’ ατεν’" https://linguapontica.gr/word/?id=14564; IPA: orthography; the neuter μακρύν is used in the source's own example 'long rope', matching the row's neuter adjectives
+    arn: ["alütuw", "alɨtuw"],  // WOLD, Mapudungun vocabulary, meaning 'long' "long | alütuw | segments a l ɨ t u w | no evidence for borrowing" https://wold.clld.org/vocabulary/41; IPA: source segments
   }
 };

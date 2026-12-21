@@ -601,6 +601,11 @@ WORDS.fog = {
     umb: "plain",
     lg: "plain",
     mdh: "plain",
+    lez: "plain",
+    rcf: "brouillard",
+    jra: "plain",
+    nij: "plain",
+    kaa: "tuman",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1167,5 +1172,10 @@ WORDS.fog = {
     umb: ["ombundu", "ombundu"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Fog, ombundu." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: letter for letter
     lg: ["olufu", "olufu"],  // Stranger-Johannessen & Caezaria Public Library, English-Luganda dictionary v2.0 "mist olufu" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: letter for letter
     mdh: ["lekeb", "ləˈkəb"],  // en.wiktionary lekeb (Maguindanao); also in 'fog' translation table "Maguindanao: {{mdh-pr|lëkë́b}} Noun lëkë́b # fog" https://en.wiktionary.org/wiki/lekeb; IPA: Wiktionary pronunciation lëkë́b; row writes ə as plain e (leman /ləˈman/, sebangan /səbaŋan/)
+    lez: ["циф", "tsif"],  // English Wiktionary циф (Lezgi); IDS Lezgian 'fog' "Wiktionary: "циф — # cloud # fog"; IDS Lezgian fog: "циф, чилин циф" (Mikrakh dialect also циф)" IPA: Regular Lezgian Cyrillic reading the same as the row's cloud cell циф /tsif/. Cloud/fog homonym.
+    rcf: ["brouyar", "brujar"],  // English Wiktionary brouyar (Réunion Creole French), citing Armand, Dictionnaire kréol rénioné p.61 ""brouyar … From French brouillard. Noun: fog, mist" (alt. form briyar)" https://en.wiktionary.org/wiki/brouyar; IPA: Row orthography read letter by letter (ou=u, y=j, r as in the row's flèr/vèr)
+    jra: ["gơ̆thul", "ɡətʰul"],  // ABVD Jarai (language 744, source 279) ""fog: gơ̆thul" (same form given for 'cloud')" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: Same word and IPA as the row's existing cloud cell; cloud/fog homonym
+    nij: ["ambun", "ambun"],  // ABVD Dayak Ngaju (language 154) ""fog: ambun" (also ba ambun, hasep)" https://abvd.eva.mpg.de/austronesian/language.php?id=154; IPA: ABVD form, read like the row's other ABVD cells
+    kaa: ["tuman", "tuman"],  // Karakalpak Wikipedia, articles 'Niderlandiya', 'Daniya' ""Jıllıq jawın 650-750 mm. Tez-tez tuman túsedi." ('fog often falls')" https://kaa.wikipedia.org/wiki/Niderlandiya; IPA: Regular Karakalpak Latin orthography
   }
 };

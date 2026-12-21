@@ -614,6 +614,10 @@ WORDS.fruit = {
     zza: "mewag",
     pag: "buna",
     mak: "plain",
+    gcf: "fructus",
+    pdt: "fructus",
+    tji: "plain",
+    lhu: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1195,5 +1199,9 @@ WORDS.fruit = {
     zza: ["mêwe", "meːwɛ"],  // English Wiktionary, fruit translations (part of plant) ""Zazaki: mêwe"" https://en.wiktionary.org/wiki/fruit; IPA: Row rule: ê = eː, e = ɛ (mêrde meːɾdɛ, sêşeme seːʃɛme)
     pag: ["bonga", "boˈŋa"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "fruit: boñgá (also prutas)" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Source transcription with stress mark; ñg = /ŋ/
     mak: ["rappo", "ˈrapːo"],  // en.wiktionary Makasar entry rappo via kaikki.org Makasar dump "rappo noun: fruit (in general); IPA /ˈrapːo/ [ˈrap.pʰɔ]; Lontara ᨑᨄᨚ" https://en.wiktionary.org/wiki/rappo; IPA: Wiktionary IPA, matches row style (ammaʼ /ˈamːaʔ/)
+    gcf: ["fwi", "fwi"],  // French Wiktionary, Guadeloupean Creole entry 'fwi'; English Wiktionary 'fruit' translation table (Antillean Creole fwi) "fwi {{pron|fwi|gcf}} — Fruit. (Du français fruit)" https://fr.wiktionary.org/wiki/fwi; IPA: source IPA
+    pdt: ["Frucht", "fɾʊxt"],  // English Wiktionary, Plautdietsch entry 'Frucht' "Frucht f (pl. Fruchten) — fruit. 2003 De Bibel, Matäus 7:17: 'Jrod soo drajcht een gooda Boom goode Frucht'" https://en.wiktionary.org/wiki/Frucht; IPA: Read from the spelling the way the row does (Brost bɾɔst, Dochta ˈdoxta).
+    tji: ["buli", "pu˧˥li˥˥"],  // Sun Hongkai 1991 (Tujia) via lexibank suntb "Tujia | fruit | pu³⁵li⁵⁵" https://github.com/lexibank/suntb; IPA: Source IPA, tones as the row writes them (35 → ˧˥, 55 → ˥˥). Romanization b = p as in the row.
+    lhu: ["í-sī", "ísȉ"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | fruit | i³⁵si¹¹" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs: 35 → acute, 11 → macron (IPA ̏).
   }
 };

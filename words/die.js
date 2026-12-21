@@ -680,6 +680,9 @@ WORDS.die = {
     men: "plain",
     doi: "mer",
     quc: "plain",
+    kaa: "ol",
+    arn: "plain",
+    tdd: "ptaj",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1332,5 +1335,8 @@ WORDS.die = {
     men: ["ha", "ha"],  // Schön, Vocabulary of the Mende Language (1884) "Ha, intr. v., to die, to tire, to languish; to be dull, faint, powerless, dead." https://archive.org/details/vocabularymende00schgoog; IPA: regular orthography; row bare verb stems (mɛ /mɛ)
     doi: ["मरना", "mərnaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy, 2009), archive.org dli.language.2363 "मरना---अ०क्रि०+वि० 1. मरना।" https://archive.org/details/dli.language.2363; IPA: row style खाना /kʰaːnaː, बरखा /bərkʰaː
     quc: ["kamik", "kamik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "kämik (v) to die; kämik che numik (v) to die of hunger" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: written in the row's ALMG spelling kamik (Christenson's ä is the lax a, ALMG a)
+    kaa: ["óliw", "øˈliw"],  // en.wiktionary Appendix:Kipchak Swadesh lists (Karakalpak column, item 109) "to die: "o'liw"" https://en.wiktionary.org/wiki/Appendix:Kipchak_Swadesh_lists; IPA: o' = ó → ø; -iw infinitive like ishiw iˈʃiw
+    arn: ["ḻan", "l̪an"],  // Spanish Wiktionary (kaikki es extract), Mapudungun ḻan "ḻan (verb) [ˈļan] [ˈlan] — Morir" https://es.wiktionary.org/wiki/%E1%B8%BBan; IPA: source IPA (interdental l)
+    tdd: ["ᥖᥣᥭ", "taːj˧"],  // English Wiktionary (kaikki), Tai Nüa entry ᥖᥣᥭ "ᥖᥣᥭ (verb) — to die" https://en.wiktionary.org/wiki/%E1%A5%96%E1%A5%A3%E1%A5%AD; IPA: row rule: unmarked tone → ˧, ᥣ → aː, ᥭ → j (cf. ᥘᥣᥭᥰ laːj˥, ᥖᥣ taː˧)
   }
 };

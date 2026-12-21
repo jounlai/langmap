@@ -816,6 +816,13 @@ WORDS.woman = {
     bbc: "plain",
     sas: "plain",
     wal: "plain",
+    zdj: "plain",
+    nhe: "plain",
+    cbk: "mulier",
+    tji: "plain",
+    lhu: "plain",
+    jmc: "plain",
+    lun: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1607,5 +1614,12 @@ WORDS.woman = {
     bbc: ["boru-boru", "boruboru"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1), 'woman: boru-boru' "Toba Batak boru: # woman; Rosetta: "woman: boru-boru"" https://en.wiktionary.org/wiki/boru; IPA: Transparent orthography, row style plain (boru /boru/ already in row) [verifier: Rosetta bbc.txt gives 'woman: boru-boru'. The row already has daughter=boru, and bare boru is the daughter/female word; the en.wiktionary Toba boru entry cites ]
     sas: ["nine", "ninə"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1); en.wiktionary nina (Sasak) citing Dictionary of the Sasak language of Lombok (1995) "woman: ninə; Wiktionary: Sasak nina # woman, female" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription; row writes final ə as e (anak nine /anak ninə/, mate /matə/)
     wal: ["maccaasiyo", "matʃʼːaːsijo"],  // en.wiktionary 'woman' translation table (Wolaytta); Rosetta Project Wolaytta Swadesh list "Wolaytta: maccaasiyo, mishiriyo; Rosetta: "woman: məč'a"" https://en.wiktionary.org/wiki/woman; IPA: Wolaytta orthography rule as in row: c = /tʃʼ/, doubled = long (xanttaa /tʼantːaː/, aayyiyo /aːjːijo/)
+    zdj: ["mndru-mzaɗe", "mndʳu mzaɗe"],  // French Wiktionary, Shingazidja entry 'mndru-mzaɗe' "mndru-mzaɗe {{pron|mɖu mzaɗe|zdj}} cl. 1/2 (pl. wandru-wazaɗe) — Femme." https://fr.wiktionary.org/wiki/mndru-mzaɗe; IPA: Source pron, written in the row's style for its own 'man' cell mndru-mme → mndʳu mːe (dr as dʳ, hyphen as a space).
+    nhe: ["cihuatl", "ˈsiwatɬ"],  // English Wiktionary, Eastern Huasteca Nahuatl entries 'siwatl' and 'cihuatl' "siwatl — Noun: woman (from Classical Nahuatl cihuatl); cihuatl — obsolete spelling of siwatl" https://en.wiktionary.org/wiki/siwatl; IPA: Surface in the row's hu/c spelling (cahuayo, xihuitl). IPA read from the spelling with penultimate stress, as the row writes cuahuitl ˈkʷawitɬ.
+    cbk: ["mujer", "muˈheɾ"],  // English Wiktionary, Chavacano entry 'mujer' (kaikki dump); 'woman' translation table (Chavacano muher) "mujer — Chavacano noun: 1. woman 2. wife" https://en.wiktionary.org/wiki/mujer; IPA: Chavacano spelling (j → h) read with final stress, in the row's style (hombre ˈombɾi, come koˈme).
+    tji: ["mamadie", "ma˨˩ma˨˩tie˥˥"],  // Sun Hongkai 1991 (Tujia) via lexibank suntb "Tujia | woman | ma²¹ma²¹tie⁵⁵" https://github.com/lexibank/suntb; IPA: Source IPA with tones converted. d = unaspirated t as in the row's dong toŋ˥˥.
+    lhu: ["yâ-mî-má", "jâmîmá"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | woman | zᴀ⁵³mi⁵³mᴀ³⁵" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs (53 ^, 35 acute). Sun's initial z is written y/j, as the row's existing yâ-mî jâmî.
+    jmc: ["nka", "nka"],  // Grollemund et al. 2015 via lexibank grollemundbantu, E621B Machame "e621bmachame | woman | nka" https://github.com/lexibank/grollemundbantu; IPA: source form (IPA transcription)
+    lun: ["mubanda", "mubanda"],  // Grollemund et al. 2015 via lexibank grollemundbantu, L52 Lunda "l52lunda | woman | mubanda" https://github.com/lexibank/grollemundbantu; IPA: source form (IPA transcription)
   }
 };

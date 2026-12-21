@@ -645,6 +645,7 @@ WORDS.breast = {
     bej: "plain",
     ach: "plain",
     mfe: "plain",
+    ses: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1264,5 +1265,6 @@ WORDS.breast = {
     bej: ["diga", "diɡa"],  // English Wiktionary, breast translations (milk-producing organ) ""Beja: díga f"" https://en.wiktionary.org/wiki/breast; IPA: Regular Beja Latin spelling; the accent mark dropped because the row writes none (kilay, mitat)
     ach: ["tuno", "tuno"],  // Blackings 2009, Acholi-English / English-Acholi Dictionary (LINCOM), archive.org full text "tuno [túnó] noun breast; English part: breast noun tuno" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation, tones dropped as in row
     mfe: ["tete", "tete"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1) "breast: tete" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Source transcription; transparent orthography
+    ses: ["fafe", "fafe"],  // French Wiktionary, entry 'fafe', section songhaï koyraboro senni "fafe — {{lexique|anatomie|ses}} Sein." https://fr.wiktionary.org/wiki/fafe; IPA: Row's regular Latin orthography (letters map one-to-one, cf. hari /hari/)
   }
 };

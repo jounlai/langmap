@@ -598,6 +598,9 @@ WORDS.bite = {
     bci: "plain",
     ban: "plain",
     nus: "plain",
+    aii: "plain",
+    sda: "plain",
+    tdd: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1153,5 +1156,8 @@ WORDS.bite = {
     bci: ["ka", "ka"],  // French Wiktionary, ka (Baoulé), via kaikki.org frwiktionary ""ka (verbe): Mordre. « Alua'n ɔ' a ka min. » Le chien m'a mordu."" https://fr.wiktionary.org/wiki/ka; IPA: Row rule: plain Baoulé spelling, tones not written (di, bla)
     ban: ["gutgut", "ɡutɡut"],  // English Wiktionary, gutgut (Balinese), ref. Kamus Bali–Indonesia (KBB); bite translation table ""gutgut (Balinese script ᬕᬸᬢ᭄ᬕᬸᬢ᭄) verb — to bite. From Proto-Austronesian *gutgut"" https://en.wiktionary.org/wiki/gutgut; IPA: Regular Balinese Latin spelling as the row (tulang tulaŋ, cicing tʃitʃiŋ)
     nus: ["kac", "kac"],  // Kiggen 1948, Nuer-English Dictionary, p. 135, via the Global Lexicostatistical Database, West Nilotic group "bite — Nuer : kaɕ — Kiggen 1948: 135. Polysemy: 'to bite / to sting'. Quoted as kʰɛc̪ in [Bender 1971: 271]." https://starling.rinet.ru/cgi-bin/response.cgi?root=new100&morpho=0&basename=new100\esu\wnl&limit=-1; IPA: GLD kaɕ is the Nuer palatal stop, written c in the row (mäc /məc/)
+    aii: ["ܢܓܙ", "naːɡeːz"],  // English Wiktionary ܢܓܙ (Assyrian Neo-Aramaic), via kaikki.org ""ܢܓܙ (ܢܵܓܹܙ, nāgēz) verb — to bite. [nɑːɡeːz]. Dissimilated from ܢܵܩܹܙ 'to puncture'"" https://en.wiktionary.org/wiki/ܢܓܙ; IPA: Stated phonetic form, written in the row's style for verbs (ܚܦܪ xaːpeːr)
+    sda: ["kekeʼ", "kekeʔ"],  // ABVD Tae' (S. Toraja) (language 226, source 408) ""to bite: kekeʔ"" https://abvd.eva.mpg.de/austronesian/language.php?id=226; IPA: ABVD form; ʼ for ʔ as in the row's salebuʼ
+    tdd: ["ᥐᥣᥙ", "kaːp˥˧"],  // English Wiktionary ᥐᥣᥙ (Tai Nüa), via kaikki.org; IDS Dehong; ABVD Dehong "Wiktionary: "ᥐᥣᥙ (kaap) verb — to bite."; IDS Dehong bite: "ka:p.8"; ABVD Dehong: "kaap5"" https://en.wiktionary.org/wiki/ᥐᥣᥙ; IPA: IDS tone 8 = unmarked checked syllable, which the row writes ˥˧ (ᥙᥣᥖ paːt˥˧, ᥘᥨᥐ lok˥˧)
   }
 };

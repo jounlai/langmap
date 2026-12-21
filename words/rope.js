@@ -612,6 +612,9 @@ WORDS.rope = {
     ar_sy: "habl",
     ngl: "plain",
     dag: "plain",
+    pnt: "plain",
+    pdt: "plain",
+    arn: "plain",
   },
   family2: {
     tl: "calis",
@@ -1196,5 +1199,8 @@ WORDS.rope = {
     ar_sy: ["حبل", "ħabl"],  // Crow, Arabic Manual … Syrian dialect (1901) "rope, n. habl p. hibal (hibel)." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration; ح = ħ
     ngl: ["mukoyi", "mukoji"],  // SIL Webonary Lomwe dictionary "mukoyi 1 n rope" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=rope; IPA: Row rule: y→j
     dag: ["gabiga", "ɡabiɡa"],  // SIL Webonary Dagbani dictionary "gabiga 1 pl. gabisi 1 n a rope, cord" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=rope; IPA: Row rule: g→ɡ
+    pnt: ["σκοινίν", "ʃciˈnin"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου; Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 6011 "σκοινίν (το) [Ουσιαστικό] Γραφή στην Ποντιακή: σ̌κοινίν — σχοινί ... Μακρύν σ̌κοινίν μη δι’ τ’ ατέν" https://linguapontica.gr/word/?id=6011; IPA: orthography; the source writes σ̌ (= ʃ), and σκ before i gives ʃc as in the row's σκύλος ˈʃcilos; οι = i
+    pdt: ["Strank", "stɾaŋk"],  // English Wiktionary Strank (Plautdietsch) "Strank m — rope, cord. From Middle Low German strank" https://en.wiktionary.org/wiki/Strank; IPA: orthography: initial st = ʃt, r = ɾ as in the row's Broot bɾoːt, nk = ŋk as in drinken [verifier: en.wiktionary Strank (pdt) 'rope, cord' confirmed. IPA changed: both existing pdt cells with initial st- are written [st] (Stiern stiːɾn, Steen stɔɪn); ʃ is use]
+    arn: ["zef", "ðef"],  // WOLD, Mapudungun vocabulary, meaning 'the rope' "the rope | zef | segments z e f | no evidence for borrowing" https://wold.clld.org/vocabulary/41; IPA: WOLD segments; z is the interdental fricative written ð by the row (llampüzkeñ ʎampɨðkeɲ)
   }
 };

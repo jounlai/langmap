@@ -715,6 +715,7 @@ WORDS.belly = {
     zza: "plain",
     ngl: "plain",
     quc: "plain",
+    rue: "bruxo",
   },
   family2: {
     fkv: "mago",
@@ -1418,5 +1419,6 @@ WORDS.belly = {
     zza: ["mesk", "mɛsk"],  // English Wiktionary, belly translations (abdomen) ""Zazaki: mesk f"" https://en.wiktionary.org/wiki/belly; IPA: Row rule e = ɛ (kesk kɛsk, dest dɛst)
     ngl: ["mutekhu", "mutekʰu"],  // Lomwe–English dictionary, SIL Webonary, entry mutekhu 2 (synonym waamutekhu), 2.1.2 Torso "niphu n stomach ... 2.1.2 Torso 2.1.8.2 Stomach" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=stomach; IPA: ph = aspirated p. The entry is filed under the Torso domain, so it covers both belly and stomach [verifier: niphu exists but is glossed only 'stomach' (the organ). The same dictionary has a separate abdomen word, mutekhu 2: n 'abdomen' (synonym waamutekhu), domain 2.1]
     quc: ["pamaj", "pamax"],  // Christenson, K'iche'-English Dictionary (FAMSI) "pam<aj> (n) stomach; guts; viscera; interior; womb" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: j=/x/ as in the row (jaʼ /xaʔ/). Unpossessed -aj form, like the row's neck qulaj
+    rue: ["бріх", "brix"],  // English Wiktionary, entry 'бріх' (Carpathian Rusyn), IPA [ˈbrix]; further reading Kercha (2012) Словник русько-русинськый "Rusyn бріх: IPA [ˈbrix]; Noun: belly, stomach (synonym ґемба)" IPA: Stated IPA in source [ˈbrix], written with the row's stress mark [verifier: Word confirmed (belly, stomach; IPA [ˈbrix]). Row writes monosyllables without stress mark (дым dɨm, пес pes, сніг sniɡ), so drop the ˈ.]
   }
 };

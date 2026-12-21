@@ -458,6 +458,7 @@ WORDS.electricity = {
     ff: "flow",
     ar_sy: "amber",
     sc: "amber",
+    cbk: "flow",
   },
   family2: {
     am: "flow",
@@ -886,6 +887,7 @@ WORDS.electricity = {
         ff: "loan",
         ar_sy: "loan",
         sc: "loan",
+        cbk: "loan",
       },
       family2: {
         de: "shift",
@@ -1310,6 +1312,7 @@ WORDS.electricity = {
         ff: "korent",
         ar_sy: "elektr",
         sc: "elektr",
+        cbk: "korent",
       },
       family2: {
         am: "korent",
@@ -1738,5 +1741,6 @@ WORDS.electricity = {
     ff: ["kuuran", "kuːɾan"],  // English Wiktionary Fula 'kuuran' (kaikki Fula extract) "kuuran noun — electrical current, power. From French courant." https://en.wiktionary.org/wiki/kuuran; IPA: Regular orthography: doubled vowel = length, r = ɾ
     ar_sy: ["كهرباء", "kahraba"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (archive.org) "ما كان في كهرباء maa kaan fii kahraba 'there was no electricity'; 'nqataʕet él-kahraba mbaareh? انقطعت الكهرباء مبارح؟'" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Course transliteration kahraba (final hamza not pronounced)
     sc: ["elétricu", "eˈletriku"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry elétricu "elétricu, nm, agt Definition una de is 'formas' de s'energia ... s'abba currente e s'elétricu bi sunt in totu sas domos ... Translations French électricité ... English electricity electric" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/elettricit%C3%A0; IPA: Stress from Puddu's accent (elétricu); regular Sardinian spelling; accent kept in the surface as in the row's nèula
+    cbk: ["koryente", "koɾˈjente"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "koryente /koryEnteh/ n (Sp) Current, referring to electric and water current. CV do TR koryenti ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form /koryEnteh/ (capital E = stress)
   }
 };

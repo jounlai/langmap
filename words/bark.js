@@ -530,6 +530,8 @@ WORDS.bark = {
     mos: "plain",
     bjn: "plain",
     nus: "plain",
+    lus: "plain",
+    krc: "kapik",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1019,5 +1021,7 @@ WORDS.bark = {
     mos: ["fʋko", "fʊko"],  // SIL Webonary Mooré dictionary "fʋko: écorce | bark" https://cloud-api.webonary.org/v1/search/entry/moore?text=bark; IPA: Row rule: ʋ = ʊ (pʋʋre pʊːre).
     bjn: ["kalipak", "kalipak"],  // SIL Webonary Banjar dictionary (Banjar–Indonesian–English) "kalipak: kulit (pohon) | tree bark" https://cloud-api.webonary.org/v1/search/entry/banjar?text=kulit; IPA: Row rule: plain orthography = IPA (ganal ɡanal, parut parut).
     nus: ["kom", "kom"],  // Kiggen 1948, Nuer-English Dictionary, p. 150, via the Global Lexicostatistical Database, West Nilotic group "bark — Nuer : kom — Kiggen 1948: 150. Polysemy: 'bark / pod / shell of egg, etc.'" https://starling.rinet.ru/cgi-bin/response.cgi?root=new100&morpho=0&basename=new100\esu\wnl&limit=-1; IPA: GLD phonemic transcription
+    lus: ["thing kawr", "tʰiŋ kɔr"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997), archive.org dli.language.0175 "bark (bak;n) thing kawr, pil; (vt) thing pil/kawr kheh" https://archive.org/details/dli.language.0175; IPA: orthography as in the row (th = tʰ, aw = ɔ: vawt vɔt, zawng zɔŋ); Lorrain & Savidge 1898 have the older word 'Hawng, (s.) bark, shell'
+    krc: ["къабукъ", "qaˈbuq"],  // French Wiktionary 'écorce' translation table and entry къабукъ (karatchaï-balkar) "écorce: karatchaï-balkar къабукъ; entry къабукъ — Pelure, peau." IPA: orthography as in the row (къ = q: къара qaˈra), final stress; cognate of the kaa row's qabıq qaˈbɯq
   }
 };

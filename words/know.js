@@ -661,6 +661,10 @@ WORDS.know = {
     shu: "arafa",
     teo: "plain",
     sus: "plain",
+    mev: "plain",
+    pis: "sapere",
+    gcf: "sapere",
+    pcd: "sapere",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1299,5 +1303,9 @@ WORDS.know = {
     shu: ["عرف", "irif"],  // SIL Chadian Arabic–English Lexicon 2016 "irif vt. to know; impf: ya'arif"; IPA: lexicon romanization; row cites verbs in the perfect 3sg (akal, ʃirib) and drops ʿ initially (عين /eːn)
     teo: ["akijeni", "akiɟeni"],  // Kitching 1915, Handbook of the Ateso Language "-jeni, aki-, v. tr., to know"; IPA: stem + aki-; j = ɟ as in the row's akeju /akeɟu
     sus: ["kolo", "kolo"],  // Peace Corps, Susu Basic Course (1968), Susu–English–French glossary "kolo: to know / connaître; rakolo: inform someone"; IPA: regular orthography; row cites bare verb stems (don, min)
+    mev: ["dɔ̄", "dɔ̄"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.63 "dɔ̄ 3 1) v 1 vt savoir, connaître Syn. míní sí 2 vt savoir faire, pouvoir" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied (mid tone macron as row mā /ma˧ style kept as diacritic)
+    pis: ["save", "save"],  // Jourdan & Maebiru, Pijin: A Trilingual Cultural Dictionary (Pacific Linguistics 526, 2002), PDF p.223 "save Variant: safe, sae. act. vi. From: Port, via PPE saber = to know. 1) know someone; connaître … 2) know something; savoir." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: Pijin spelling is phonemic; row writes IPA = spelling (kaekae /kaekae)
+    gcf: ["sav", "sav"],  // French Wiktionary 'sav' (Créole guadeloupéen) "Créole guadeloupéen — Verbe: sav — Savoir. An té sav sa. Je le savais." https://fr.wiktionary.org/wiki/sav; IPA: GEREC orthography is phonemic; row writes IPA = spelling (kaz /kaz)
+    pcd: ["savoér", "savwɛʁ"],  // French Wiktionary 'savoir' translation table (Picard) "{{trad|pcd|savoér}}" https://fr.wiktionary.org/wiki/savoir; IPA: Feller-Carton spelling: oé = /wɛ/ (Dawson & Smirnova DFFP: 'froède, croère'), r sounded as in row drink boère /bwɛʁ
   }
 };

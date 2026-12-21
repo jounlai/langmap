@@ -653,6 +653,7 @@ WORDS.give = {
     ngl: "paa",
     mas: "plain",
     ay: "plain",
+    mev: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1279,5 +1280,6 @@ WORDS.give = {
     ngl: ["ovaha", "ovaha"],  // SIL Webonary Lomwe dictionary "ovaha 1 v give" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=give; IPA: Row's regular orthography rule (letters = phonemes; o- infinitive like olya 'eat'); dictionary water/fire mahi/mooro match the row
     mas: ["aɨshɔ", "aɪʃɔ"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary (Maa Lexicon, Univ. of Oregon) "a-ɨshɔ́ [North]: a-ɨcɔ́ ... v.prog. 1 • To give, deliver, bestow, donate, furnish. Ɛɨshɔ́ ɔlpáyian ɔlmʉ́rráni inkíshú." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/10.htm; IPA: Row rule: a- infinitive (anya 'eat'), ɨ→ɪ (akuɛnɨ /akuɛnɪ), sh→ʃ; tone dropped
     ay: ["churaña", "tʃuˈɾaɲa"],  // Laime, Arteaga & Lucero, Paytani Arupirwa — Diccionario Bilingüe Aymara-Castellano (2020) "churaña. v. tr. Dar. Poner algo en manos de uno. Alcanzar, entregar. | sinón. Luqtaña." https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Row rule for -ña infinitives with penultimate stress (manqʼaña /manˈqʼaɲa), ch→tʃ, r→ɾ
+    mev: ["dɔ̀kɛ̄", "dɔ̀kɛ̄"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.63 "dɔ̀kɛ̄ v vt donner à qqn — kɛ̀lɛ̀ QSyn. gbā 1, nɔ̄" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography; row verbs are bare stems (ɓèlè, mi)
   }
 };

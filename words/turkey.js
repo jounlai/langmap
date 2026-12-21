@@ -493,6 +493,8 @@ WORDS.turkey = {
     alq: "local",
     umu: "local",
     ar_tn: "elsewhere",
+    urh: "local",
+    mam: "local",
   },
   routes: {
     india: {"color":"#ea580c","emoji":"🐘","en":"named for India · the Indies","ja":"インドの名で","ko":"인도의 이름으로","zh":"以印度为名","yue":"以印度為名","vi":"theo tên Ấn Độ","th":"ตั้งตามอินเดีย","id":"dinamai India","hi":"भारत के नाम पर","de":"nach Indien benannt","fr":"nommé d'après l'Inde","it":"dal nome dell'India","es":"por la India","pt":"pelo nome da Índia","ru":"по Индии","uk":"за Індією","ar":"باسم الهند","he":"על שם הודו","sw":"kwa jina la India"},
@@ -932,5 +934,7 @@ WORDS.turkey = {
     alq: ["misise", "misise"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     umu: ["pŭléew", "pə̆leːw"],  // English Wiktionary, 'turkey' translations table (Munsee).
     ar_tn: ["ديك رومي", "diːk ruːmi"],  // derja.ninja (Tunisian Arabic), turkey "turkey (animal) دِيكْ رُومِي diyk rouwmiy — لحم الديك الرومي غلا" https://derja.ninja/search?search=turkey&script=english; IPA: vocalized دِيكْ رُومِي / transliteration diyk rouwmiy
+    urh: ["itonotono", "itonotono"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "itonotono (itatono) n. turkey" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography
+    mam: ["choj", "tʃoχ"],  // Comunidad Lingüística Mam (ALMG), Diccionario bilingüe Mam–Castellano, PDF p.145 "CHOJ || s. Chompipe. Ave domestica, común en cada una de las casas. Mi'n kyipa'n choj yab'il" https://web.classicistranieri.com/es-biblioteca/Idiomas%20Mayas/Maya%20Mam/Diccionario%20Mam%20(1).pdf; IPA: ALMG orthography, ch → tʃ, j → χ as row horse chej /tʃeχ
   },
 };

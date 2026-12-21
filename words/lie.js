@@ -550,6 +550,14 @@ WORDS.lie = {
     quc: "plain",
     bbc: "plain",
     pag: "plain",
+    dv: "plain",
+    lij: "plain",
+    tly: "plain",
+    arn: "plain",
+    aii: "plain",
+    jra: "plain",
+    sda: "plain",
+    swi: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1069,5 +1077,13 @@ WORDS.lie = {
     quc: ["qʼoyiʼk", "qʼojiʔk"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "q'oyi'k (v) to lie down; q'oyol<ik> (adj) lying down; q'oyobal (n) place for lying down" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row: y = /j/, ʼ = /ʔ/
     bbc: ["peak", "pɛak"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "lie: pɛak" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source phonemic transcription
     pag: ["dokol", "doˈkol"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "lie: dokól" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Source transcription with stress mark
+    dv: ["އޮތުން", "otun"],  // English Wiktionary އޮތުން / އޮންނަނީ (Dhivehi), via kaikki.org Dhivehi dump ""އޮންނަނީ (on̊nanī) — To lie, recline, repose, rest, couch"; "އޮތުން (otun̊) — stem of އޮންނަނީ, IPA /o.t̪un̪/"" https://en.wiktionary.org/wiki/އޮތުން; IPA: Stated IPA; -un verbal-noun form like the row's ނިދުން nidun 'sleep'
+    lij: ["sdraiâse", "zdraˈjaːse"],  // English Wiktionary sdraiâse (Ligurian), via kaikki.org Ligurian dump ""sdraiâse (verb) — to lie down (to assume a reclining position). IPA /zdraˈjaːse/"" https://en.wiktionary.org/wiki/sdraiâse; IPA: Stated IPA
+    tly: ["dıroz be", "dɨɾoz be"],  // English Wiktionary dıroz be (Talysh), via kaikki.org Talysh dump ""dıroz be — to lie down; to lengthen. Probably a calque of Azerbaijani uzanmaq"" https://en.wiktionary.org/wiki/dıroz_be; IPA: Regular Talysh Latin reading as in the row (ı=ɨ, r=ɾ as in marde /maɾde/)
+    arn: ["kuzun", "kuðun"],  // English Wiktionary kuzun (Mapudungun), via kaikki.org; IDS Mapudungun 'lie down' "Wiktionary: "kuzun (verb) — to go to bed, to lie down"; IDS: "lie down: kuθu; ṭ͡ʀana-kɨnu-wɨ"" https://en.wiktionary.org/wiki/kuzun; IPA: Row's Alfabeto Unificado rule z=ð (zugun /ðuɣun/, mawiza /mawiða/); IDS kuθu confirms the dental fricative
+    aii: ["ܓܢܐ", "ɡaːneː"],  // English Wiktionary ܓܢܐ (Assyrian Neo-Aramaic), via kaikki.org ""ܓܢܐ (ܓܵܢܹܐ, gānē) verb — to lie down, recline; (of the sun) to set. [ˈɡɑːneː]. From Aramaic gənā"" https://en.wiktionary.org/wiki/ܓܢܐ; IPA: Stated phonetic form, written in the row's verb style
+    jra: ["đih", "ɗih"],  // English Wiktionary 'lie down' translation table (Jarai); ABVD Jarai "Wiktionary: "Jarai: {{t|jra|đih}}"; ABVD Jarai to lie down: "ʔdih"" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: ABVD transcription ʔd = implosive ɗ (row writes ƀ as ɓ)
+    sda: ["mammaʼ", "mamːaʔ"],  // ABVD Tae' (S. Toraja) (language 226, source 408) ""to lie down: mammaʔ"" https://abvd.eva.mpg.de/austronesian/language.php?id=226; IPA: ABVD form; same word as the row's sleep cell mammaʼ /mamːaʔ/ (lie/sleep homonym)
+    swi: ["nun2", "nun˧˩"],  // IDS Sui 'lie down' ""lie down: nun.2; ʔniŋ.3"" https://ids.clld.org/; IPA: Row's tone mapping (tone 2 = ˧˩, as pi2 /pi˧˩/)
   }
 };

@@ -715,6 +715,10 @@ WORDS.flower = {
     ar_tn: "plain",
     pcc: "hua",
     umb: "plain",
+    zap: "plain",
+    hif: "phulla",
+    mam: "plain",
+    cbk: "flos",
   },
   family2: {
     ku: "gul",
@@ -1400,5 +1404,9 @@ WORDS.flower = {
     ar_tn: ["نوّارة", "nawwaːra"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "FLOWER (2) n.m.coll. (nawwa:r) n.f.sg. (nawwa:ra) pl. (nawwa:ra:t)" https://archive.org/details/ERIC_ED183017; IPA: Dictionary's phonemic transliteration (singular, like the row's ورقة warqa)
     pcc: ["wal", "wa˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "wal :: Flower." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=flower; IPA: Row rules: open-syllable a = a (mal ma˨˦), tone l = ˨˦
     umb: ["oneneho", "oneneho"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Flower, oneneho." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: letter for letter
+    zap: ["guieʼ", "ɡieʔ"],  // Pickett et al., Vocabulario zapoteco del Istmo "flor, la guie' / flor de muerto guie' biguá" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: gu before i = /ɡ/, ' = ʔ, as in the row's guiʼchi /ɡiʔtʃi/
+    hif: ["fuul", "fuːl"],  // Fiji Hindi – English Dictionary "fuul ... flower [from Hindi] (fulori / fuul / fuul gobhi = savoury / flower / cauliflower)" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key: uu = long u
+    mam: ["bʼech", "ɓetʃ"],  // Vocabulario del idioma maya Mam (Comunidad Lingüística Mam, ALMG 2003) "B'ech. Flor. Kchinxe'la laq'o nim b'ech tujk'a'yb'il. Iré a comprar muchas flores al mercado." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; bʼ = ɓ as in the row's bʼetil /ɓetil/
+    cbk: ["plores", "ˈploɾes"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "plores /plOres/ n (Sp) Flower. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form (capital O = stress); r = ɾ
   }
 };

@@ -645,6 +645,10 @@ WORDS.lake = {
     kmb: "plain",
     seh: "njanja",
     doi: "plain",
+    aoz: "plain",
+    swi: "hu",
+    khb: "plain",
+    kaa: "kol",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1256,5 +1260,9 @@ WORDS.lake = {
     kmb: ["rizanga", "rizaŋɡa"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Lagoa, lago, s., rizanga, IV; ... — pequena, karizanga" https://archive.org/details/diccionarioport00nascgoog; IPA: row keeps ri- class prefix (riulu, ribaba); ng = ŋɡ (hongolo /hoŋɡolo)
     seh: ["nyanza", "ɲanza"],  // Anderson, An Introductory Grammar of the Sena Language (1897), vocabulary "nyanza, 3, a lake; a river" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: ny = ɲ
     doi: ["झील", "dʒʱiːl"],  // हिन्दी-डोगरी डिक्शनरी (2009) "झील--स्त्री० झील।" https://archive.org/details/dli.language.2363; IPA: row style ज्हार /dʒʱaːr
+    aoz: ["nefo", "nɛfɔ"],  // ABVD Atoni (language 42) ""lake: nɛfɔ"" https://abvd.eva.mpg.de/austronesian/language.php?id=42; IPA: ABVD phonemic form; surface in the row's plain e/o spelling
+    swi: ["fu4", "fu˥˩"],  // IDS Sui; ABVD Sui (language 736, source 378) "IDS: "lake: fu.4; ndam.1"; ABVD: "lake: fu4 (Chinese loan)", also maŋ2" https://ids.clld.org/; IPA: Row's tone-number mapping (tone 4 = ˥˩, as ni4 /ni˥˩/)
+    khb: ["ᦐᦸᧂ", "nɔŋ˥"],  // English Wiktionary ᦐᦸᧂ (Lü), via kaikki.org; IDS Tai Lü 'lake' "Wiktionary: "ᦐᦸᧂ (ṅoang) noun — pond; lake. /nɔŋ˥/"; IDS: "lake: nɔŋ.1 sa.1 la.1"" https://en.wiktionary.org/wiki/ᦐᦸᧂ; IPA: Stated IPA
+    kaa: ["kól", "køl"],  // Karakalpak Wikipedia, article 'Sudochye kóli' ""Sudochye kóli — Qaraqalpaqstan Respublikası Moynaq rayonındaǵı kól."" https://kaa.wikipedia.org/wiki/Sudochye_kóli; IPA: Row orthography (ó=ø as in kók /køk/, kóz /køz/)
   }
 };

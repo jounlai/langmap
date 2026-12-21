@@ -993,6 +993,26 @@ WORDS.twenty = {
     tem: "base",
     men: "person",
     laj: "tens",
+    nyo: "tens",
+    tll: "tens",
+    pdt: "fused",
+    szl: "tens",
+    kaa: "plain",
+    zdj: "tens",
+    ksb: "tens",
+    pll: "tens",
+    rim: "tens",
+    kjg: "loan",
+    ewo: "tens",
+    bsq: "base",
+    bfa: "tens",
+    pcd: "fused",
+    lun: "tens",
+    iso: "base",
+    asu: "tens",
+    aja: "plain",
+    kpe: "tens",
+    fia: "plain",
   },
   routes: {
     tens: {"color":"#2563eb","emoji":"🔟","en":"two and the free word for ten","ja":"二と「十」の語","ko":"둘과 ‘열’이라는 낱말","zh":"二加“十”这个词","yue":"二加「十」呢個詞","vi":"hai và từ “mười”","th":"สองกับคำว่าสิบ","id":"dua dan kata untuk sepuluh","hi":"दो और दस का शब्द","de":"zwei und das Wort für zehn","fr":"deux et le mot pour dix","it":"due e la parola per dieci","es":"dos y la palabra para diez","pt":"dois e a palavra para dez","ru":"два и слово «десять»","uk":"два і слово «десять»","ar":"اثنان وكلمة عشرة","he":"שתיים והמילה עשר","sw":"mbili na neno la kumi"},
@@ -1925,5 +1945,25 @@ WORDS.twenty = {
     tem: ["kəgba", "kəɡ͡ba"],  // Chan, Numeral Systems of the World's Languages — Themne (André A. Wilson, SOAS; also David Odden 2011, Sullay Kanu) "20. kəgba (Wilson); 20. kɨɡbá (Odden); 20. kə̀ɓà (Kanu)" https://lingweb.eva.mpg.de/channumerals/Themne.htm; IPA: Wilson's spelling. IPA from Odden's kɨɡbá with the gb digraph read as ɡ͡b
     men: ["nuu gbɔyɔngo", "nuː ɡ͡bɔjɔŋɡo"],  // Chan, Numeral Systems of the World's Languages — Mende (James Kaiser, TISLL 1994; David Dwyer 2008) "20. núú ɡ͡bɔyɔ́nɡo (lit: 'person finished')" https://lingweb.eva.mpg.de/channumerals/Mende.htm; IPA: Source transcription (y = j), tones dropped; spelt with the row's gb/ng digraphs (ngɔmbu)
     laj: ["pyer aryo", "pjer arjɔ"],  // Chan, Numeral Systems of the World's Languages — Lango (data: Michael Noonan, 1990) "20. pyèr àryɔ̂ … 21. pyèr àryɔ̂ wìè àcɛ̂l" https://lingweb.eva.mpg.de/channumerals/Lango.htm; IPA: Source transcription, tones dropped. Lango spelling writes ɔ as o and j as y
+    nyo: ["makumi abiri", "makumi aːβiɾi"],  // Chan, Numeral Systems of the World's Languages — Nyoro page (data: Richard Nzogi, SIL Uganda) "20. (mɑ̀kùmí) ɑ̀ːβíɾí" https://lingweb.eva.mpg.de/channumerals/Nyoro.htm; IPA: Chan's phonetic transcription, tones dropped to match row (row two = ibiri /iβiri)
+    tll: ["akumi ahende", "akumi ahende"],  // Chan, Numeral Systems — Tetela page (Claire Grégoire, Royal Museum for Central Africa; also Jacques Nkiene 'ákumi áende') "20. ákúmí áhendé" https://lingweb.eva.mpg.de/channumerals/Tetela.htm; IPA: Chan transcription; tones dropped as in row (two = hende /hende)
+    pdt: ["twintig", "ˈtvɪntɪç"],  // Chan, Numeral Systems — Plautdiitsch page (Rogier Nieuweboer, Univ. Groningen 2002) "20. twintig [ˈtvɪntʰɪç]" https://lingweb.eva.mpg.de/channumerals/Plautdiitsch.htm; IPA: Source IPA, aspiration dropped to match row style (twee /tveː)
+    szl: ["dwadziścia", "dvaˈdʐɨɕtɕa"],  // Chan, Numeral Systems — Silesian page (Grzegorz Kulik; IPA by Jolanta Tambor, Univ. of Silesia 2020); en.wiktionary Old Polish dwadzieścia descendants: szl dwadziścia "20. dwadziścia / dwajścia ... 20. [dvad͡ʐɨɕt͡ɕa] / [dvajɕt͡ɕa]" https://lingweb.eva.mpg.de/channumerals/Silesian.htm; IPA: Source IPA; penultimate stress mark added as in row (jedyn /ˈjɛdɪn)
+    kaa: ["jigirma", "ʒɪɡɪrma"],  // Chan, Numeral Systems — Karakalpak page (Roar Ljøkjell, SIL 2006) "20. ʒɪgɪrma" https://lingweb.eva.mpg.de/channumerals/Karakalpak.htm; IPA: Source IPA; surface by Karakalpak Latin orthography (j = ʒ, as row jew /ʒew)
+    zdj: ["mengo mili", "meŋɡo mili"],  // Chan, Numeral Systems — Comorian-Ngazidja page (Marie-Françoise Rombi, CNRS-LLACAN) "20. meŋɡo mili" https://lingweb.eva.mpg.de/channumerals/Comorian-Ngazidja.htm; IPA: Source transcription
+    ksb: ["milongo mili", "milonɡo mili"],  // Chan, Numeral Systems — Shambala page (Justin Willis, British Institute in Eastern Africa 1994) "20. milonɡo mili" https://lingweb.eva.mpg.de/channumerals/Shambala.htm; IPA: Source transcription
+    pll: ["ʔa kɤːr", "ʔa kɤːr"],  // Chan, Numeral Systems — Palaung-Shwe page (Liu Yan, Central University for Nationalities 2019) "20. ʔa kɤːr" https://lingweb.eva.mpg.de/channumerals/Palaung-Shwe.htm; IPA: Source transcription; row writes surface phonemically (two = ʔar)
+    rim: ["makumi avere", "makumi aβeɾe"],  // Chan, Numeral Systems — Nyaturu page (Lengson Ngwasi, Univ. of Gothenburg) "20. makumi avere" https://lingweb.eva.mpg.de/channumerals/Nyaturu.htm; IPA: Row orthography rule v=β, r=ɾ (two = iviri /iβiɾi)
+    kjg: ["sau", "saw"],  // Chan, Numeral Systems of the World's Languages — Khmu page (Prof. Yan Qixiang, Chinese Academy of Social Sciences, 1991; Khmu uses Tai numerals above ten) "20. sau" https://lingweb.eva.mpg.de/channumerals/Khmu.htm; IPA: Source form; final glide written w as in row (moj) [verifier: The form is confirmed, but the attribution is wrong. On the Chan Khmu page, '20. sau' is in the Yan Qixiang 1991 list (China Khmu, Tai numerals above ten), not ]
+    ewo: ["mə̀wóm mə́bɛ", "mə̀wóm mə́bɛ"],  // Chan, Numeral Systems — Ewondo page (André Jacquot) "20. mə̀wóm mə́bɛ" https://lingweb.eva.mpg.de/channumerals/Ewondo.htm; IPA: Source tonal transcription; row keeps tones in surface (tán, bɛ̌)
+    bsq: ["kpáɖá-nyɔ", "k͡páɖáɲɔ"],  // Chan, Numeral Systems — Bassa page (Donald Slager, 1991) "20. k͡páɖá-nyɔ ~ k͡páɖá-nyɔ ɖò" https://lingweb.eva.mpg.de/channumerals/Bassa.htm; IPA: Source transcription; ny = ɲ
+    bfa: ["merya murek", "mɛrja murek"],  // Chan, Numeral Systems — Bari page (Leoma Gilley & John Tongun, SIL Sudan 1999) "20. mɛ̀ryà mʊ́rɛ̀k" https://lingweb.eva.mpg.de/channumerals/Bari.htm; IPA: Source transcription, tones dropped; 'two' part written as the row's two = murek /murek
+    pcd: ["vint", "vɛ̃t"],  // Chan, Numeral Systems — Picard page (Jean-Michel Eloy, Univ. de Picardie 2002); spelling from fr.wiktionary 'vingt' Picard translation vint "20. [ˈvɛ̃t]" https://lingweb.eva.mpg.de/channumerals/Picard.htm; IPA: Source IPA, stress mark dropped as in row (chinq /ʃɛ̃k)
+    lun: ["makumi ayedi", "makumi ajedi"],  // Chan, Numeral Systems — Lunda page (Boniface Kawasha, 2007) "20. makúmi ayedí" https://lingweb.eva.mpg.de/channumerals/Lunda.htm; IPA: Source, tones dropped as in row (two = ayedi /ajedi)
+    iso: ["udhe", "uɟe"],  // Chan, Numeral Systems — Isoko page (Shirley Yul-Ifode, Univ. Port Harcourt 2010) "20. ùɟè ... 20. udhe" https://lingweb.eva.mpg.de/channumerals/Isoko.htm; IPA: Source phonetic form ùɟè, tones dropped as in row
+    asu: ["makumi meri", "makumi meri"],  // Chan, Numeral Systems — Asu-Pare page (anonymous contributor, Univ. of Dar es Salaam 1994) "20. makumi meri" https://lingweb.eva.mpg.de/channumerals/Asu-Pare.htm; IPA: Regular orthography as in row (two = iri /iri)
+    aja: ["ewî", "ewî"],  // Chan, Numeral Systems — Aja page (Terry & Nancy Sullivan, SIL Togo-Benin 1999) "20. ewî" https://lingweb.eva.mpg.de/channumerals/Aja.htm; IPA: Source form; regular orthography
+    kpe: ["buu feerɛ", "buː feːrɛ"],  // Chan, Numeral Systems — Kpelle-Liberia page (Dunne Sannah via Donald Slager, UBS 2008) "20. buu feerɛ" https://lingweb.eva.mpg.de/channumerals/Kpelle-Liberia.htm; IPA: Row rule doubled vowel = long (two = feerɛ /feːrɛ)
+    fia: ["áróo", "áróː"],  // Chan, Numeral Systems — Nobiin page (Roland Werner 1994; Hans-Christian Knöppler 2010: a˥roː˥) "20. áróo" https://lingweb.eva.mpg.de/channumerals/Nobiin.htm; IPA: Source; doubled vowel = long as in row (wèèr /wèːr)
   },
 };

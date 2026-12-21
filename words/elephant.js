@@ -805,6 +805,7 @@ WORDS.elephant = {
     dzg: "plain",
     olo: "slon",
     mrj: "slon",
+    gcf: "elephas",
   },
   family2: {
     fi: "elephas",
@@ -1557,5 +1558,6 @@ WORDS.elephant = {
     dzg: ["kûun", "kùûn"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "kûun ['kùûn'] :: éléphant"; IPA: Dictionary pronunciation field
     olo: ["slona", "ˈslona"],  // Russian–Livvi dictionary (Giellatekno, Nettidigisanat), lookup слон "слон (N) slona" IPA: Row orthography, initial stress as row
     mrj: ["слон", "slon"],  // Akusanat (open Uralic dictionary), entry "= слон (N) = … Käännökset: fin norsu (N)" IPA: Regular Cyrillic reading; monosyllable without stress mark as row кек /kek/
+    gcf: ["léfan", "lefã"],  // French Wiktionary léfan (créole guadeloupéen) "léfan \le.fɑ̃\ — Éléphant. Du français éléphant. Synonyme: éléfan" https://fr.wiktionary.org/wiki/léfan; IPA: source IPA, nasal written ã as in the row's manman mãmã, vant vãt
   },
 };

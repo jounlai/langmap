@@ -1039,6 +1039,7 @@ WORDS.wine = {
     kho: "other",
     vot: "ie",
     shi: "other",
+    zdj: "ie",
   },
   routes: {
     ie: { color: "#7c2d12", emoji: "🏺", en: "Indo-European *wóyh₁nom", ja: "印欧祖語 *wóyh₁nom", ko: "인도유럽조어 *wóyh₁nom", zh: "原始印欧语 *wóyh₁nom", yue: "原始印歐語 *wóyh₁nom", vi: "Ấn-Âu nguyên thủy *wóyh₁nom", th: "อินโด-ยูโรเปียนดั้งเดิม *wóyh₁nom", id: "Proto-Indo-Eropa *wóyh₁nom", hi: "आदि-भारोपीय *wóyh₁nom", de: "Urindogermanisch *wóyh₁nom", fr: "indo-européen commun *wóyh₁nom", it: "proto-indoeuropeo *wóyh₁nom", es: "protoindoeuropeo *wóyh₁nom", pt: "proto-indo-europeu *wóyh₁nom", ru: "праиндоевроп. *wóyh₁nom", uk: "праіндоєвроп. *wóyh₁nom", ar: "الهندية الأوروبية الأم *wóyh₁nom", he: "הודו-אירופית קדומה *wóyh₁nom", sw: "Kihindi-Ulaya cha kale *wóyh₁nom" },
@@ -2107,5 +2108,6 @@ WORDS.wine = {
     kho: ["𑀫𑁅", "mau"],  // Bailey 1979 Dictionary of Khotan Saka p.340 'mau' (cited in en.wiktionary Reconstruction:Proto-Iranian/mádu); Dragoni 2022, Watañi lāntaṃ (Leiden), on Late Khotanese gūräṇai mau 'grape wine' "Wiktionary Proto-Iranian *mádu 'honey, wine': 'Khotanese: mau (intoxicating drink)' [ref. Bailey 1979, 'mau', p. 340]; Dragoni: TB kuñi-mot 'grape wine' compared with LKh. gūräṇai mau 'id.'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Iranian/m%C3%A1du; IPA: The standard Khotanese transliteration mau maps one-to-one onto Brahmi MA + vowel sign AU, the same sign as the row's snow 𑀩𑁅𑀭 /baura
     vot: ["viina", "ˈviːnɑ"],  // Vadja keele sõnaraamat (Votic Dictionary, Eesti Keele Instituut), s.v. viina "viina ... viin; vein | водка; вино ... makkia viina on laha, eb vii umalaa 'vein on lahja, ei pane purju' ... kauniᴢ viina 'punane vein' (red wine); marja-viina '(marja)vein' (berry wine)" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=vein&F=V&C06=et; IPA: Votic orthography is phonemic (double vowel = long); final a = /ɑ/ as in Wiktionary Votic soolõ /ˈsoːlɑ/; initial stress like row vesi /ˈvesi/
     shi: ["ⵔⵔⵓⵊ", "rːuʒ"],  // Glosbe English–Tachelhit dictionary, entry sourced from 'Awalashelhiy' (rruj, noun); the same loan is in Moroccan Arabic روج /ruːʒ/ 'wine' (Wiktionary) "aman n waḍil, rruj are the top translations of "wine" into Tachelhit ... rruj ism Awalashelhiy" https://glosbe.com/en/shi/wine; IPA: Latin rruj written in Tifinagh by the standard letter correspondence (r=ⵔ, u=ⵓ, j=ⵊ); geminate rr = /rː/, j = /ʒ/; the row writes Tifinagh (ⴰⵎⴰⵏ /aman/)
+    zdj: ["nvinyo", "nviɲo"],  // fr.wiktionary 'nvinyo' (shingazidja) "nvinyo {{pron|nviɲo|zdj}} # Vin." https://fr.wiktionary.org/wiki/nvinyo; IPA: Wiktionary pronunciation
   },
 };

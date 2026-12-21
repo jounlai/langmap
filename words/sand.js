@@ -707,6 +707,9 @@ WORDS.sand = {
     ngl: "plain",
     hoc: "plain",
     quc: "plain",
+    mev: "plain",
+    urh: "plain",
+    tll: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1387,5 +1390,8 @@ WORDS.sand = {
     ngl: ["ehaava", "ehaːva"],  // Lomwe–English dictionary, SIL Webonary "ehaava n sand" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=sand; IPA: doubled vowel = long vowel
     hoc: ["gitil", "ɡitil"],  // Burrows, Ho Grammar with Vocabulary (1915), Ho–English part (g-section, between gil and go) "gitil (n. i.) ... sand, silt" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: romanization read letter for letter. OCR shows 'g/itil'; the g is confirmed by the alphabetical position and by Bhaduri's Mundari Gitil 'sand'
     quc: ["sanyebʼ", "sanjeɓ"],  // Christenson, K'iche'-English Dictionary (FAMSI) "sanyeb (n) sand" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes the implosive as plain b (his abäj, jäb = row abʼaj /aɓax/, jabʼ /xaɓ/), so it is written bʼ /ɓ/ here
+    mev: ["ɲɛ̀ɛ̄sɛ́lɛ́", "ɲɛ̀ɛ̄sɛ́lɛ́"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.140 "ɲɛ̀ɛ̄sɛ́lɛ́ n sable" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied; row already writes ɲ (sun ɲɛ́nɛ́)
+    urh: ["ekpe", "ekpe"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "ékpé (orhu) n. sand" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography, tone accents dropped as in row
+    tll: ["lokongo", "lokoŋɡo"],  // Museu, Ukunda & Chappell, Dictionnaire Otetela-Anglais "lokongo, kongo, n, 4, sand, sandbank" https://archive.org/details/20240917_20240917_0156; IPA: ng → ŋɡ as row usanga /usanɡa, Ngirika /ŋɡirika
   }
 };

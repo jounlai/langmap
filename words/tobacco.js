@@ -718,6 +718,7 @@ WORDS.tobacco = {
     teo: "tabaco",
     men: "plain",
     iba: "plain",
+    nxq: "plain",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1411,5 +1412,6 @@ WORDS.tobacco = {
     teo: ["etaba", "etaba"],  // Kitching, A Handbook of the Ateso Language (1915) "tobacco, etaba" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography
     men: ["tawa", "tawa"],  // Schön, Vocabulary of the Mende Language (1884) "Tawa, n., tobacco. Tawa-vuka, tobacco ground = snuff" https://archive.org/details/vocabularymende00schgoog; IPA: regular orthography
     iba: ["semakau", "səmakau"],  // Howell & Bailey, A Sea Dyak Dictionary (1900) "Samakau or semakau (besamakau or besemakau), tobacco." https://archive.org/details/aseadyakdiction00bailgoog; IPA: row writes e = ə (ketawa /kətawaʔ, nyemerai /ɲəmərai)
+    nxq: ["ye", "ʑə˧"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb "LijiangNaxi | tobacco | ʑə³³" https://github.com/lexibank/suntb; IPA: Source IPA with mid tone 33 → ˧. Spelling derived (y = ʑ, e = ə as in eqmo ə˨˩mo˧; mid tone unmarked).
   },
 };

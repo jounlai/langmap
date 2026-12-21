@@ -1123,6 +1123,7 @@ WORDS.snake = {
     frp: "crawl",
     dje: "plain",
     bla: "plain",
+    zdj: "nyoka",
   },
   routes: {
     crawl: {"color":"#059669","emoji":"🐾","en":"a \"crawler\" (serpent, सर्प, yılan, snake)","ja":"「這うもの」 (serpent, सर्प, yılan, snake)","ko":"'기는 것' (serpent, सर्प, yılan, snake)","zh":"“爬行者” (serpent, सर्प, yılan, snake)","yue":"「爬嘅嘢」 (serpent, सर्प, yılan, snake)","vi":"\"kẻ bò\" (serpent, सर्प, yılan, snake)","th":"\"ตัวที่เลื้อย\" (serpent, सर्प, yılan, snake)","id":"\"si perayap\" (serpent, सर्प, yılan, snake)","hi":"\"रेंगने वाला\" (serpent, सर्प, yılan, snake)","de":"„der Kriechende“ (serpent, सर्प, yılan, snake)","fr":"« celui qui rampe » (serpent, सर्प, yılan, snake)","it":"«quello che striscia» (serpent, सर्प, yılan, snake)","es":"«el que se arrastra» (serpent, सर्प, yılan, snake)","pt":"«o que rasteja» (serpent, सर्प, yılan, snake)","ru":"«ползущий» (serpent, सर्प, yılan, snake)","uk":"«повзучий» (serpent, सर्प, yılan, snake)","ar":"«الزاحف» (serpent, सर्प, yılan, snake)","he":"\"הזוחל\" (serpent, सर्प, yılan, snake)","sw":"\"mtambaaji\" (serpent, सर्प, yılan, snake)"},
@@ -2205,5 +2206,6 @@ WORDS.snake = {
     frp: ["charpèn", "ʃarˈpɛ̃"],  // fr.wiktionary 'charpèn' (Francoprovençal, valaisan de Chermignon), Eole et patois glossaire 2012 "charpèn {{pron|ʃaɾ.ˈpɛ̃}} — Serpent. Du latin." https://fr.wiktionary.org/wiki/charpèn; IPA: IPA stated in the entry; written without stress and with r, as the row does (mâre /mar, mêson /meːzɔ̃) [verifier: Confirmed: {{pron|ʃaɾ.ˈpɛ̃}} = Serpent (Valais, Chermignon form). The fix keeps the stated stress, as the row does on polysyllables (ɛˈtela, ˈplodʒe); ɾ is writ]
     dje: ["gondi", "ɡondi"],  // French Wiktionary, Zarma 'gondi' "gondi — Serpent." https://fr.wiktionary.org/wiki/gondi; IPA: row orthography rule (g = ɡ as gunde /ɡunde)
     bla: ["pitsííksiinaa", "pitsíːksiːnaː"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nan | pitsííksiinaa | snake (also piksííksiinaa, isttsííksiina 'snake')"; IPA: Row rule: double vowel → long
+    zdj: ["nyoha", "ɲoha"],  // Grollemund et al. 2015 Bantu dataset via lexibank grollemundbantu, G44a Ngazija "g44angazija | snake | ɲóha" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped. The surface uses the row's ny spelling (nyile ɲile).
   },
 };

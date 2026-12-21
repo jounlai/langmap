@@ -691,6 +691,7 @@ WORDS.potato = {
     ie: "papa",
     ar_tn: "papa",
     luo: "other",
+    ngl: "other",
   },
   family2: {
     zh_tw: "yangyu",
@@ -1370,5 +1371,6 @@ WORDS.potato = {
     ie: ["potate", "poˈtate"],  // Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue p) "POTATO -- potate, terr-pom" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_p; IPA: Stress on the vowel before the last consonant (chocolate ʃokoˈlate)
     ar_tn: ["بطاطا", "batˤaːtˤa"],  // Peace Corps English-Tunisian Arabic Dictionary (1977) "POTATO (2) n.f.coll. (baTa:Ta)" https://archive.org/details/micro_IA41153333_0625; IPA: Source transcription; T = emphatic tˤ
     luo: ["rabuond-ngwachi", "rabuond ŋɡwatʃi"],  // Kokwaro & Johns, Luo-English Biological Dictionary, 2nd ed. (2013) "Potato, Irish; Solanum tuberosum; Rabuond-ngwachi … Rabuond-ngwachi, Solanum tuberosum (Solanaceae). It is a herbaceous from underground [tubers]" https://archive.org/details/lebd2; IPA: Row orthography rule (ch = tʃ as in mach → matʃ; Luo ng = ŋɡ, ng' = ŋ); not rabuon 'sweet potato'
+    ngl: ["kharaka", "kʰaɾaka"],  // Lomwe dictionary (SIL Webonary 'lomwe') "kharaka 1 n potato (kharaka 2 n sweet potato synonym kholowa)" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=potato; IPA: row orthography: kh = kʰ, r = ɾ (owurya /owuɾja)
   },
 };

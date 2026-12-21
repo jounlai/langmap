@@ -601,6 +601,8 @@ WORDS.cold = {
     ar_sy: "barid",
     mos: "plain",
     sg: "plain",
+    ngl: "plain",
+    dag: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1162,5 +1164,7 @@ WORDS.cold = {
     ar_sy: ["بارد", "beːrid"],  // Crow, Arabic Manual (Syrian dialect) 1901, English-Arabic vocabulary: 'cold, n. berd; a. berid f. berdi' "cold, n. berd; a. berid f. berdi; (of persons) a. berden" https://archive.org/details/arabicmanualcoll00crow; IPA: Crow gives berid without length marks; long aː from the alif of بارد (regular), as ar_jo/ar_ps baːrid [verifier: The word is confirmed. But Crow writes berid, with imala e, and the draft's baːrid was taken from other rows, not from this source. The IPA now follows the sour]
     mos: ["maasga", "maːsɡa"],  // SIL Webonary Mooré dictionary "maasga :: frais, froid | fresh, cool; ko-maasga :: eau fraîche, eau froide | cold water" https://cloud-api.webonary.org/v1/search/entry/moore?text=froid; IPA: Row rule: double vowel = ː
     sg: ["dê", "de"],  // SIL Webonary Sango dictionary; Taber & Samarin, A Dictionary of Sango (1965) "dê [de] :: froid, fraîcheur; Taber: 'de N : cold ... {sô ngu ti de : that's cold water}'" https://cloud-api.webonary.org/v1/search/entry/sango?text=froid; IPA: Webonary pronunciation [de]; tone dropped per row
+    ngl: ["oriirya", "oɾiːɾja"],  // SIL Webonary Lomwe dictionary "oriirya adj cold" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=cold; IPA: Row rule: r→ɾ, doubled vowel→long, y→j (cf. orera /oɾeɾa 'good')
+    dag: ["mahim", "mahim"],  // SIL Webonary Dagbani dictionary "'mahim adj cool, cold (water &c.)" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=cold; IPA: Row rule: letters = phonemes (cf. tulli /tulli 'hot')
   }
 };

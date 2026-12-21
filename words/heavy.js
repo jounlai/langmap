@@ -638,6 +638,9 @@ WORDS.heavy = {
     mai: "bhara",
     yao: "plain",
     ks: "plain",
+    ach: "plain",
+    unr: "plain",
+    pt_gw: "pensare",
   },
   family2: {
     zh_xa: "zhong",
@@ -1251,5 +1254,8 @@ WORDS.heavy = {
     mai: ["भारी", "bʱaːriː"],  // Rosetta Project, Maithili Swadesh List "heavy: bhaari" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: regular Devanagari reading
     yao: ["-sito", "sito"],  // Alexander Hetherwick, A Handbook of the Yao Language, 1902 (archive.org) "Heavy, -sito; be heavy, sitopa (-sitwepe)." https://archive.org/details/ahandbookyaolan00hethgoog; IPA: Adjective stem, plain orthographic reading (cf. lua -nene)
     ks: ["گۆب", "ɡob"],  // English Wiktionary, Kashmiri गॊब / گۆب (kaikki.org dump) "गॊब (gob) m (Perso-Arabic گۆب) adj: heavy; antonym लॊत 'light'" https://en.wiktionary.org/wiki/गॊब; IPA: Romanization gob; ۆ = o as in the row's hot تۆت /tot/
+    ach: ["pek", "peːk"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "pek [péék] adjective — 1 heavy 2 thick 3 pregnant; English-Acholi: heavy adjective — peek" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: vowel length from bracketed pronunciation [péék]; tone dropped as in row
+    unr: ["hambal", "hambal"],  // Bhaduri, A Mundari-English Dictionary (1931) "Rabal—light weight; as opposed to Hambal—heavy; easy." https://archive.org/details/dli.calcutta.10338; IPA: regular Latin spelling, letter-for-letter like row diri /diri/
+    pt_gw: ["pisadu", "piˈsadu"],  // English Wiktionary, Guinea-Bissau Creole entry 'pisadu' "Guinea-Bissau Creole pisadu — From Portuguese pesado. Adjective: heavy" https://en.wiktionary.org/wiki/pisadu; IPA: regular spelling, penultimate stress like maridu /maˈridu/, obrigadu /obriˈɡadu/; s = s as in kasa /ˈkasa/
   }
 };

@@ -717,6 +717,10 @@ WORDS.hair = {
     ff: "plain",
     ar_lb: "sar",
     mos: "plain",
+    ach: "plain",
+    quc: "plain",
+    tem: "plain",
+    snk: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1418,5 +1422,9 @@ WORDS.hair = {
     ff: ["sukundu", "sukundu"],  // Rosetta Project, Pulaar Swadesh List "hair: sukundu" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: regular orthography
     ar_lb: ["شعر", "ʃʕar"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "hair, n. sh'ara p. sh'ar" https://archive.org/details/cu31924026888903; IPA: Crow's collective sh'ar, where ' = ʕ.
     mos: ["zoobdo", "zoːbdo"],  // SIL Webonary Mooré dictionary "zoobdo: cheveux | hair (pl.)" https://cloud-api.webonary.org/v1/search/entry/moore?text=hair; IPA: Row orthography rule: doubled vowel = ː. The citation form in the source is plural.
+    ach: ["yer", "jeːr"],  // Blackings 2009, Acholi-English / English-Acholi Dictionary (LINCOM) "yer [yéér] noun hair; English part: hair noun yeer; beard yéér tíik; head hair yéér wìc" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket [yéér] long vowel; Acholi y = /j/ (row winyo /wiɲo/ style)
+    quc: ["wiʼ", "wiʔ"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "wi'<aj> (n) top; hair of the head; point (pencil; volcano; machete)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row (tuʼ /tuʔ/)
+    tem: ["ra-fon", "rafon"],  // Rosetta Project, Temne Swadesh List (archive.org rosettaproject_tem_swadesh-1) "hair: rɑ˗fon; hair: r˗afóːn" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription; row writes the noun-class prefix with a hyphen (ra-fɔr /rafɔr/)
+    snk: ["yiinte", "jiːnte"],  // Rosetta Project, Soninke Swadesh List (archive.org rosettaproject_snk_swadesh-1) "hair: yíːnte" https://archive.org/details/rosettaproject_snk_swadesh-1; IPA: Source transcription, tones dropped as in row (ji /dʒi/); y = /j/, ii = long
   }
 };

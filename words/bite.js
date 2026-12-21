@@ -597,6 +597,7 @@ WORDS.bite = {
     sid: "plain",
     bci: "plain",
     ban: "plain",
+    nus: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1151,5 +1152,6 @@ WORDS.bite = {
     sid: ["gaʼmi", "ɡaʔmi"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019), LX000425 ""gaʔmi (official orthography ga’mi), Verb — bite; eat"; Rosetta Sidamo Swadesh list 'bite: gɛʔme'" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; ʼ for the glottal stop as the row (woʼma, qulxuʼme); verb headword in -i as the row's giiri, dayi
     bci: ["ka", "ka"],  // French Wiktionary, ka (Baoulé), via kaikki.org frwiktionary ""ka (verbe): Mordre. « Alua'n ɔ' a ka min. » Le chien m'a mordu."" https://fr.wiktionary.org/wiki/ka; IPA: Row rule: plain Baoulé spelling, tones not written (di, bla)
     ban: ["gutgut", "ɡutɡut"],  // English Wiktionary, gutgut (Balinese), ref. Kamus Bali–Indonesia (KBB); bite translation table ""gutgut (Balinese script ᬕᬸᬢ᭄ᬕᬸᬢ᭄) verb — to bite. From Proto-Austronesian *gutgut"" https://en.wiktionary.org/wiki/gutgut; IPA: Regular Balinese Latin spelling as the row (tulang tulaŋ, cicing tʃitʃiŋ)
+    nus: ["kac", "kac"],  // Kiggen 1948, Nuer-English Dictionary, p. 135, via the Global Lexicostatistical Database, West Nilotic group "bite — Nuer : kaɕ — Kiggen 1948: 135. Polysemy: 'to bite / to sting'. Quoted as kʰɛc̪ in [Bender 1971: 271]." https://starling.rinet.ru/cgi-bin/response.cgi?root=new100&morpho=0&basename=new100\esu\wnl&limit=-1; IPA: GLD kaɕ is the Nuer palatal stop, written c in the row (mäc /məc/)
   }
 };

@@ -734,6 +734,10 @@ WORDS.year = {
     azb: "yil",
     sg: "plain",
     mos: "plain",
+    ngl: "jaka",
+    teo: "plain",
+    doi: "carhda",
+    quc: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1446,5 +1450,9 @@ WORDS.year = {
     azb: ["ایل", "il"],  // en.wiktionary il (Azerbaijani), az-variant Arabic script # year" https://en.wiktionary.org/wiki/il; IPA: Regular reading
     sg: ["ngû", "ŋɡu"],  // SIL Webonary Sango dictionary; Taber & Samarin, A Dictionary of Sango (1965) "ngû 2: an, année; âge; Taber: 'year N: ngu N - also means water, river, rain, rainy season'" https://cloud-api.webonary.org/v1/search/entry/sango?text=ann%C3%A9e; IPA: Row rule ng = ŋɡ (water ngu /ŋɡu/). Tone dropped.
     mos: ["yʋʋmde", "jʊːmde"],  // SIL Webonary Mooré dictionary "yʋʋmde: an, année | year" https://cloud-api.webonary.org/v1/search/entry/moore?text=year; IPA: Row rule: ʋ = ʊ, y = j, doubled vowel = ː.
+    ngl: ["eyaakha", "ejaːkʰa"],  // Lomwe dictionary (SIL Webonary 'lomwe') "eyaakha n year" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=year; IPA: row orthography: aa = aː (mwaako /mwaːko), kh = kʰ, y = j
+    teo: ["ekaru", "ekaru"],  // Kitching, A Handbook of the Ateso Language (1915) "year, ekaru" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography
+    doi: ["साल", "saːl"],  // हिन्दी-डोगरी डिक्शनरी (2009) "साल --पु० 1. साल। (also वर्ष--पु० ... साल।)" https://archive.org/details/dli.language.2363; IPA: row style
+    quc: ["junabʼ", "xunaɓ"],  // Christenson, K'iche'-English Dictionary (FAMSI) "junab (n) year; jun junab chik (n) next year" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes b for ALMG bʼ (juyub = row juyubʼ /xujuɓ); j = x as row jaʼ /xaʔ
   }
 };

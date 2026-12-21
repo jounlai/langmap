@@ -571,6 +571,8 @@ WORDS.grease = {
     sg: "makuta",
     ee: "plain",
     ar_sy: "sahm",
+    shu: "sahm",
+    grt: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1116,5 +1118,7 @@ WORDS.grease = {
     sg: ["mafuta", "mafuta"],  // Taber, A Dictionary of Sango (1965) "mafuta [mafuta, mafota, mafata] N: oil, fat, grease; English side: fat N: mafuta - means oil, grease" https://archive.org/details/DictionaryOfSango; IPA: Taber's phonemic spelling, letter for letter
     ee: ["ami", "ami"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930) "grease n. ami. va. si, ami na" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography, letter for letter
     ar_sy: ["شحم", "ʃaħm"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901) "grease, n. shahm; dihni (duhn); v. a. bidhan, dahant" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription shahm; sh = /ʃ/, h of شحم = /ħ/
+    shu: ["شحم", "ʃaham"],  // SIL Chadian Arabic–English Lexicon 2016 "chaham n.coll. fat; sg: chahamaay"; IPA: lexicon romanization, ch = ʃ
+    grt: ["mitim", "mitim"],  // English–Garo Dictionary (American Baptist Mission, 1905; archive.org englishgarodicti00amerrich); also en.Wiktionary Garo mitim "Fat, n. Mitim. … Grease, n. Mitim."; IPA: regular Garo orthography as in the row
   }
 };

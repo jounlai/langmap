@@ -673,6 +673,7 @@ WORDS.tail = {
     ee: "plain",
     ar_sy: "danab",
     luo: "plain",
+    teo: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1325,5 +1326,6 @@ WORDS.tail = {
     ee: ["asike", "asike"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930); Wörterbuch der Ewe-Sprache "'tail n. asike, ble' / German: 'Schwanz m. asike, ble, asiketi'" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Regular orthography, tones unwritten as in the row
     ar_sy: ["دنب", "danab"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "tail, n. danab p. adneb; deyl p. dyal" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription read letter for letter
     luo: ["ip", "ip"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "tail (n) ip." https://archive.org/details/eng-dho; IPA: Row orthography rule (plain letters)
+    teo: ["ekori", "ekori"],  // Kitching 1915, Handbook of the Ateso Language (vocabulary and English–Ateso index) "ekori, -ryo, s., giraffe; tail … tail, ekori"; IPA: regular orthography; source gives giraffe/tail homonym
   }
 };

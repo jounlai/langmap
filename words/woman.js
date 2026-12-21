@@ -812,6 +812,10 @@ WORDS.woman = {
     mwr: "plain",
     skr: "plain",
     bgc: "plain",
+    ach: "plain",
+    bbc: "plain",
+    sas: "plain",
+    wal: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1599,5 +1603,9 @@ WORDS.woman = {
     mwr: ["लुगाई", "luɡaːiː"],  // en.wiktionary Marwari लुगाई (further reading: Webonary Marwari, Charans, Lalas 2013) "लुगाई: # wife # woman" https://en.wiktionary.org/wiki/लुगाई; IPA: Regular Devanagari reading in the row's style (ई = iː as पाणी paːɳiː)
     skr: ["تریمت", "tɾeːmɪt"],  // en.wiktionary Saraiki تریمت, ref. CDIAL *strīmātrī 13735a "{{head|skr|noun|g=f|head=تریمِت|tr=tremit|head2=ترِیمَت|tr2=trīmat}} # woman" https://en.wiktionary.org/wiki/تریمت; IPA: Transliteration tremit of the vocalised head تریمِت, in the row's style (ɾ, eː, ɪ)
     bgc: ["बीर", "biːr"],  // en.wiktionary Haryanvi बीर "बीर (Etymology 1): # woman, lady # wife" https://en.wiktionary.org/wiki/बीर; IPA: Regular Devanagari reading (ी = iː)
+    ach: ["dako", "dakoː"],  // Blackings 2009, Acholi-English / English-Acholi Dictionary (LINCOM), archive.org full text; also en.wiktionary dako (Acholi) citing Blackings p.31 "dako [dakóó] noun 1 woman 2 wife ... PLU mòòn; English part: woman noun dakóó" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation [dakóó] (long final vowel), tones dropped as the row does; row marks length (lwoc /lwoːtʃ/)
+    bbc: ["boru-boru", "boruboru"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1), 'woman: boru-boru' "Toba Batak boru: # woman; Rosetta: "woman: boru-boru"" https://en.wiktionary.org/wiki/boru; IPA: Transparent orthography, row style plain (boru /boru/ already in row) [verifier: Rosetta bbc.txt gives 'woman: boru-boru'. The row already has daughter=boru, and bare boru is the daughter/female word; the en.wiktionary Toba boru entry cites ]
+    sas: ["nine", "ninə"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1); en.wiktionary nina (Sasak) citing Dictionary of the Sasak language of Lombok (1995) "woman: ninə; Wiktionary: Sasak nina # woman, female" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription; row writes final ə as e (anak nine /anak ninə/, mate /matə/)
+    wal: ["maccaasiyo", "matʃʼːaːsijo"],  // en.wiktionary 'woman' translation table (Wolaytta); Rosetta Project Wolaytta Swadesh list "Wolaytta: maccaasiyo, mishiriyo; Rosetta: "woman: məč'a"" https://en.wiktionary.org/wiki/woman; IPA: Wolaytta orthography rule as in row: c = /tʃʼ/, doubled = long (xanttaa /tʼantːaː/, aayyiyo /aːjːijo/)
   }
 };

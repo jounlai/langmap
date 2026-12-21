@@ -628,6 +628,10 @@ WORDS.river = {
     mai: "plain",
     th_isan: "maenam",
     lua: "plain",
+    shu: "plain",
+    teo: "plain",
+    ach: "plain",
+    ii: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1225,5 +1229,9 @@ WORDS.river = {
     mai: ["धार", "dʱaːr"],  // IE-CoR, Maithili RIVER "Maithili | river | dhār | धार | phon d̪ʱɑɾ" https://iecor.clld.org/; IPA: IE-CoR phon; row style plain d/r, aː
     th_isan: ["แม่น้ำ", "mɛː˦ nam˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน + Typhoon 'แม่ m ɛː ˦' "แม่น้ำ แปลว่า ลำน้ำใหญ่ที่รวมของลำธารทั้งปวง เรียก แม่น้ำ เช่น แม่น้ำมูล แม่น้ำชี แม่น้ำโขง" https://esan108.com/dict/view/แม่น้ำ; IPA: Typhoon แม่ mɛː˦; น้ำ written as the row's own water cell nam˧˩
     lua: ["musulu", "musulu"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language, 1906 (archive.org) "River, n., musulu, 2." https://archive.org/details/grammardictionar00morr; IPA: Plain orthographic reading, like the row's dîba, kapia
+    shu: ["بحر", "bahar"],  // Judith Heath & SIL Chad, Chadian Arabic–English Lexicon (experimental ed., 2016; archive.org 20241206_20241206_1441) "bahar n.m. 1) river 2) lake 3) sea; pl: buhuur"; IPA: lexicon romanization (Chadian National Alphabet); row writes ق as g, plain vowels
+    teo: ["esamai", "esamai"],  // Kitching 1915, Handbook of the Ateso Language "esamai, -ma, s., river"; IPA: regular orthography as in the row
+    ach: ["nam", "naːm"],  // Blackings 2009, Acholi–English Dictionary "nam [naam] noun river, lake, sea"; IPA: bracketed pronunciation shows the long vowel
+    ii: ["ꒊꃀ", "ʑɿ˨˩mo˨˩"],  // en.Wiktionary Nuosu ꒊꃀ "ꒊꃀ (yyp mop) noun: river; from ꒊ (yyp, 'water') + -ꃀ (-mop, 'female')"; IPA: Nuosu pinyin: yy = ʑɿ (the row's water ꒉ yy /ʑɿ˧˧), final -p = ˨˩, mo = mo
   }
 };

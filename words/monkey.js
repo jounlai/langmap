@@ -826,6 +826,7 @@ WORDS.monkey = {
     st: "plain",
     ar_sy: "plain",
     luy: "nkima",
+    teo: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1610,5 +1611,6 @@ WORDS.monkey = {
     st: ["kgabo", "kxabo"],  // Freelang English-Sesotho online dictionary "ape, vervet monkey | kgabo; vervet monkey | dikgabo" https://www.freelang.net/online/sesotho.php; IPA: Row rule kg = kx (lekgapetla lekxapetɬa)
     ar_sy: ["سعدان", "sʕaˈdaːn"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""monkey, n. s'adān p. sa'ādīn."" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (' = ʕ) [verifier: The word is confirmed: 'monkey, n. s'adān p. sa'ādīn'. But Crow writes s'adān with the ʕ right after s and the vowel after it, so the IPA should follow his tran]
     luy: ["ekhima", "exima"],  // English Wiktionary, monkey translations (primate) ""Luhya: ekhima"" https://en.wiktionary.org/wiki/monkey; IPA: Row rule kh = x (omukhono omuxono, khulia xulia)
+    teo: ["edokolet", "edokolet"],  // Kitching 1915, Handbook of the Ateso Language "edokolet, -eni, s., monkey"; IPA: regular orthography as in the row
   },
 };

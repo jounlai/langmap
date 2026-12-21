@@ -658,6 +658,9 @@ WORDS.know = {
     ain: "plain",
     acw: "arafa",
     din: "plain",
+    shu: "arafa",
+    teo: "plain",
+    sus: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1293,5 +1296,8 @@ WORDS.know = {
     ain: ["エラムアン", "eramuan"],  // 田村『アイヌ語沙流方言辞典』 via 国立アイヌ民族博物館 アイヌ語アーカイブ (Saru; 萱野 also lists eramuan) "eramuan エラムアン【他動】[単](複は eramuoka)(一人が)…がわかる､ …を知(ってい)る(知識がある)､ 覚える。{E: to understand, know, remember…}" https://ainugo.nam.go.jp/dic; IPA: romanization eramuan, letter-for-letter (row writes r as r/ɾ)
     acw: ["يعرف", "jiʕrif"],  // en.wiktionary Hijazi Arabic عرف 'to know' (conjugation acw-conj/I-sound-i-i) "عِرِف (ʕirif) ... non-past يِعْرِف; # to know" https://en.wiktionary.org/wiki/عرف; IPA: Vocalised non-past يِعْرِف read directly; row shows verbs in the non-past (يشرب jiʃrab)
     din: ["nyic", "ɲitʃ"],  // Brisco 2006, English to Dinka glossary from the SIL (Duerksen) draft Dinka-English dictionary; also the Dinka-English draft (archive.org dinkadictionary) "know — anyic He knows him. [3SG]; nyic v. to know. Ant: kuoc. vn: nyiny. SWr: gic." https://archive.org/details/englishdinkadictionary; IPA: Row rules ny = /ɲ/ (nyin /ɲin), c = /tʃ/ (mac /matʃ)
+    shu: ["عرف", "irif"],  // SIL Chadian Arabic–English Lexicon 2016 "irif vt. to know; impf: ya'arif"; IPA: lexicon romanization; row cites verbs in the perfect 3sg (akal, ʃirib) and drops ʿ initially (عين /eːn)
+    teo: ["akijeni", "akiɟeni"],  // Kitching 1915, Handbook of the Ateso Language "-jeni, aki-, v. tr., to know"; IPA: stem + aki-; j = ɟ as in the row's akeju /akeɟu
+    sus: ["kolo", "kolo"],  // Peace Corps, Susu Basic Course (1968), Susu–English–French glossary "kolo: to know / connaître; rakolo: inform someone"; IPA: regular orthography; row cites bare verb stems (don, min)
   }
 };

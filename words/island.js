@@ -844,6 +844,7 @@ WORDS.island = {
     dje: "plain",
     lep: "plain",
     ckv: "plain",
+    ach: "plain",
   },
   family2: {
     hi: "tappu",
@@ -1646,5 +1647,6 @@ WORDS.island = {
     dje: ["gungu", "ɡuŋɡu"],  // French Wiktionary 'gungu' (Zarma) "gungu nom 'Île.'" https://fr.wiktionary.org/wiki/gungu; IPA: Row rule: g = ɡ, nasal before g = ŋ (as the row's ŋ spellings)
     lep: ["ᰌᰶᰜᰤᰦᰵ", "dəljaŋ"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰌᰶᰜᰤᰦᰵ "ᰌᰶᰜᰤᰦᰵ \də.ljaŋ\ (lepcha, nom) — Île." https://fr.wiktionary.org/wiki/ᰌᰶᰜᰤᰦᰵ; IPA: pronunciation stated in the entry
     ckv: ["lawlaw", "lawlaw"],  // 原住民族語言線上詞典 (噶瑪蘭語) "lawlaw = 島" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic
+    ach: ["acula", "atʃula"],  // Blackings 2009, Acholi-English / English-Acholi Dictionary (LINCOM) "acula [acúlá] noun island ALSO cúla; English part: island noun acúla" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation; row writes c as /tʃ/ (mac /matʃ/)
   },
 };

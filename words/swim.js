@@ -551,6 +551,10 @@ WORDS.swim = {
     tn: "plain",
     ee: "plain",
     sid: "plain",
+    dag: "plain",
+    ngl: "plain",
+    teo: "plain",
+    doi: "tarati",
   },
   family2: {
     wuu_jh: "you",
@@ -1067,5 +1071,9 @@ WORDS.swim = {
     tn: ["go šapa", "χo ʃapa"],  // en.wiktionary Tswana šapa "šapa: # to swim; syn. thuma" https://en.wiktionary.org/wiki/šapa; IPA: Row rule: go = χo; š = ʃ
     ee: ["ƒu tsi", "ɸu tsi"],  // Westermann, Wörterbuch der Ewe-Sprache II (Deutsch-Ewe, 1906); Gbesela Yeye English-Ewe Dictionary "Westermann: "schwimmen v. intr. irr. ƒu tsi" (OCR 'du tei'/'rhu tn'; 'durchschwimmen v. tr. ƒu tsi tso'); Gbesela Yeye: "swim v. ƒu tsi" (OCR 'fa tsi')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular Ewe spelling, toneless as the row; ƒ = ɸ as in the row's ƒu /ɸu 'bone'. The initial letter is damaged in all three OCR copies, so the verifier should check the page image.
     sid: ["daahi", "daːhi"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019), CLDF entries/senses ""daahi | Verb | swim" (also "grind; swim"); variant daaki 'swim'; Rosetta Sidamo Swadesh list 'swim: dahi'" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword; long vowel ː as the row
+    dag: ["duɣi", "duɣi"],  // Naden, Dagbani Dictionary (SIL Webonary 'dagbani') "duɣi3 ['v'] :: to swim" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=swim; IPA: regular orthography; bare stem like row's eat/drink
+    ngl: ["waakha", "waːkʰa"],  // Lomwe dictionary (SIL Webonary 'lomwe') "waakha v swim synonym weekha" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=swim; IPA: row orthography: aa = aː, kh = kʰ
+    teo: ["akidu", "akidu"],  // Kitching, A Handbook of the Ateso Language (1915) "swim, akidu" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography; aki- infinitive like row
+    doi: ["तरना", "tərnaː"],  // हिन्दी-डोगरी डिक्शनरी (2009) "तैरना--अ०क्रि० 1. तारी मारना। तरना।" https://archive.org/details/dli.language.2363; IPA: row style -ना /naː
   }
 };

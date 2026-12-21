@@ -681,6 +681,8 @@ WORDS.see = {
     om: "plain",
     skr: "drksati",
     sg: "plain",
+    ach: "plain",
+    mni: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1341,5 +1343,7 @@ WORDS.see = {
     om: ["arguu", "arɡuː"],  // Comprehensive Oromo-English Dictionary (COED, Galmee Afaan Oromoo, 2004) "arguu iv, tv 1 see, i.e., use the power of sight ... hin argu He is blind; he cannot see." https://archive.org/details/oromoo-coed; IPA: Qubee orthography, uu=uː (row style -uu infinitive)
     skr: ["ݙیکھݨ", "ɗeːkʰəɳ"],  // English Wiktionary, Saraiki ݙیکھݨ "Saraiki ݙیکَھݨ IPA /ɗeː.kʰəɳ/ # to see, look, watch" https://en.wiktionary.org/wiki/ݙیکھݨ; IPA: Wiktionary IPA; -ݨ infinitive like the row's eat کھاوݨ
     sg: ["bâa", "baa"],  // SIL Webonary Sango dictionary; fr.wiktionary bâa (Sango); Taber 1965 'see V: baa V' "bâa: regarder, voir, remarquer; fr.wiktionary: 'bâa — Voir, jouir de la vue'" https://cloud-api.webonary.org/v1/search/entry/sango?text=voir; IPA: Row rule: the tone diacritic is dropped (lâ la). The two vowels are written as in the source.
+    ach: ["nen", "neːn"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "nen [néén] verb — 1 (to) see, look 2 (to) experience; English-Acholi: see verb — néén" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bare verb root as the row cites eat cam / drink mat; length from [néén]
+    mni: ["ꯎꯕ", "ubə"],  // English Wiktionary (via kaikki.org), Manipuri entry ꯎ (verb) "ꯎ (ʼu) [u] — verb: to see (also ꯌꯦꯡ [jeŋ] 'to see, look, watch')" https://en.wiktionary.org/wiki/ꯎ; IPA: root IPA [u] stated; citation suffix -bə after a vowel is the row's regular form (ꯆꯥꯕ /tʃábə/)
   }
 };

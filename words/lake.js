@@ -642,6 +642,9 @@ WORDS.lake = {
     zh_jh: "hu",
     ar_lb: "buhayra",
     sg: "plain",
+    kmb: "plain",
+    seh: "njanja",
+    doi: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1250,5 +1253,8 @@ WORDS.lake = {
     zh_jh: ["湖", "xu˩˧"],  // lexibank liusinitic (Liu et al. 2007), Nanjing "Nanjing,55_lake,xu¹³,湖" https://github.com/lexibank/liusinitic; IPA: 陽平 13 → ˩˧ (row 蝴蝶 xu˩˧ tieʔ˥˥)
     ar_lb: ["بحيرة", "bħajra"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "lake, n. bhaira (bheyra) p. bhairat" https://archive.org/details/cu31924026888903; IPA: Crow's first form bhaira (h = ḥ, as in the Arabic spelling).
     sg: ["ngû", "ŋɡu"],  // SIL Webonary Sango dictionary; Taber & Samarin, A Dictionary of Sango (1965) "ngû 1: eau, ruisseau, lac; Taber: 'lake N: ngu N - means also water, river, rain, year'" https://cloud-api.webonary.org/v1/search/entry/sango?text=lac; IPA: Same word as the row's water ngu /ŋɡu/. Tone dropped.
+    kmb: ["rizanga", "rizaŋɡa"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Lagoa, lago, s., rizanga, IV; ... — pequena, karizanga" https://archive.org/details/diccionarioport00nascgoog; IPA: row keeps ri- class prefix (riulu, ribaba); ng = ŋɡ (hongolo /hoŋɡolo)
+    seh: ["nyanza", "ɲanza"],  // Anderson, An Introductory Grammar of the Sena Language (1897), vocabulary "nyanza, 3, a lake; a river" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: ny = ɲ
+    doi: ["झील", "dʒʱiːl"],  // हिन्दी-डोगरी डिक्शनरी (2009) "झील--स्त्री० झील।" https://archive.org/details/dli.language.2363; IPA: row style ज्हार /dʒʱaːr
   }
 };

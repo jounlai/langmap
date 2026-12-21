@@ -710,6 +710,7 @@ WORDS.what = {
     lg: "kwid",
     kg: "plain",
     umb: "plain",
+    nus: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1385,5 +1386,6 @@ WORDS.what = {
     lg: ["ki", "tʃi"],  // English-Luganda dictionary (2008) "what ki" https://archive.org/details/English-lugandaDictionary; IPA: Row orthography rule [verifier: Found 'what ki'. The row writes k before i as tʃ (ekizinga → etʃizinɡa, ekibala → etʃibala, omukira → omutʃira), so the IPA becomes tʃi.]
     kg: ["nki", "nki"],  // Bentley, Dictionary and Grammar of the Kongo Language (1887), English–Kongo part "What, pron., nki, nkia (before a noun). … nki kifwa? what is it worth?" https://archive.org/details/dictionarygramma00bent; IPA: Row orthography rule
     umb: ["nyi", "ɲi"],  // Stover, Observations upon the Grammatical Structure and Use of the Umbundu (1885); Pereira 1894 'nhi, ndati ou ndeti, que?' "The adverbials are nyi, what or why; and ndati or ndeti, what or how. … Walinga nyi, you are doing what?" https://archive.org/details/observationsupo00stovgoog; IPA: Row rule ny = ɲ (nyoka → ɲoka)
+    nus: ["ŋu", "ŋu"],  // Kiggen 1948, Nuer-English Dictionary, p. 227, as cited in the Global Lexicostatistical Database (Starostin et al.), West Nilotic group "what — Nuer : ŋu — Kiggen 1948: 227. Quoted as ɛ=ŋuh in [Bender 1971: 271]." https://starling.rinet.ru/cgi-bin/response.cgi?root=new100&morpho=0&basename=new100\esu\wnl&limit=-1; IPA: GLD phonemic transcription
   }
 };

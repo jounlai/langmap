@@ -759,6 +759,9 @@ WORDS.big = {
     pcc: "plain",
     ar_sy: "kabir",
     zgh: "plain",
+    ach: "plain",
+    unr: "plain",
+    pt_gw: "grandis",
   },
   family2: {
     fkv: "suuri",
@@ -1495,5 +1498,8 @@ WORDS.big = {
     pcc: ["laaux", "laːu˧˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "laaux 1 adj Big." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=big; IPA: Row rules: aau = aːu (laauz laːu˩˩), tone x = ˧˩
     ar_sy: ["كبير", "kbiːr"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "big, a. kbir c. akbar p. kbar; 'azim" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription kbir; long ī (unmarked by Crow) as in the row's mniːħ
     zgh: ["ⴰⵅⴰⵜⴰⵔ", "axatar"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 1604 "1604. [axatar] n. et adj. — grand" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription (x = ⵅ /x/); same form as the tzm row ⴰⵅⴰⵜⴰⵔ axatar
+    ach: ["dit", "diːt"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "big adjective — diit; huge adjective — diit" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: long vowel as written in the dictionary (diit / [diit]); row writes length with ː
+    unr: ["marang", "maraŋ"],  // Manindra Bhusan Bhaduri, A Mundari-English Dictionary (Calcutta University Press 1931) "Marang—large; great; big; to become great; head; principal; chief; first-born (OCR 'Maraéng'); also Marang-buru—a big hill" https://archive.org/details/dli.calcutta.10338; IPA: Mundari Latin spelling read letter-for-letter, ng = ŋ as in row singi /siŋɡi/, huring /huɽiŋ/
+    pt_gw: ["garandi", "ɡaˈrandi"],  // English Wiktionary, Guinea-Bissau Creole entry 'garandi' "Guinea-Bissau Creole garandi — From Portuguese grande. Adjective: big" https://en.wiktionary.org/wiki/garandi; IPA: regular spelling, penultimate stress, nd kept as in row monti /ˈmonti/, dinti /ˈdinti/
   }
 };

@@ -979,6 +979,20 @@ WORDS.twenty = {
     ar_tn: "plural",
     sg: "tens",
     zgh: "plain",
+    kbp: "plain",
+    fon: "plain",
+    mnk: "plain",
+    cgg: "tens",
+    mer: "tens",
+    zne: "person",
+    ada: "tens",
+    dnj: "tens",
+    brx: "tens",
+    srr: "tens",
+    vls: "fused",
+    tem: "base",
+    men: "person",
+    laj: "tens",
   },
   routes: {
     tens: {"color":"#2563eb","emoji":"🔟","en":"two and the free word for ten","ja":"二と「十」の語","ko":"둘과 ‘열’이라는 낱말","zh":"二加“十”这个词","yue":"二加「十」呢個詞","vi":"hai và từ “mười”","th":"สองกับคำว่าสิบ","id":"dua dan kata untuk sepuluh","hi":"दो और दस का शब्द","de":"zwei und das Wort für zehn","fr":"deux et le mot pour dix","it":"due e la parola per dieci","es":"dos y la palabra para diez","pt":"dois e a palavra para dez","ru":"два и слово «десять»","uk":"два і слово «десять»","ar":"اثنان وكلمة عشرة","he":"שתיים והמילה עשר","sw":"mbili na neno la kumi"},
@@ -1897,5 +1911,19 @@ WORDS.twenty = {
     ar_tn: ["عشرين", "ʕiʃriːn"],  // derja.ninja (Tunisian Arabic), twenty "twenty عِشْرِينْ 3ichriyn" https://derja.ninja/search?search=twenty&script=english; IPA: vocalized entry عِشْرِينْ / transliteration 3ichriyn
     sg: ["balëûse", "baleuse"],  // SIL Webonary Sango dictionary "balë- ba.le prefix: marqueur des unités de dix (balëôko 'dix'); ûse u.se num deux (2); balëûse na okü num vingt-cinq (25)" https://cloud-api.webonary.org/v1/search/entry/sango?text=bal%C3%AB%C3%BBse; IPA: Dictionary's phonetic forms of the two parts: ba.le + u.se
     zgh: ["ⴰⴳⵏⴰⵔ", "aɡnar"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 513 "513. [agnar] num. — vingt; agnar d mraw — trente; kkuz (n) wagnarn — quatre-vingt" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription as OCR'd; the compounds (wagnarn) confirm the stem
+    kbp: ["nɛɛlɛ", "nɛːlɛ"],  // Eugene S. L. Chan, Numeral Systems of the World's Languages — Kabiye (data: Antonin Azoti, SIL Togo, 2006) "20. nɛɛ́lɛ̀ … 21. nɛɛ́lɛ̀ nɛ̀ kʊ́yʊ́m" https://lingweb.eva.mpg.de/channumerals/Kabiye.htm; IPA: Source phonemic transcription; tones dropped and doubled vowel written long to match the row (ɖoo /ɖoː/)
+    fon: ["ko", "ko"],  // Chan, Numeral Systems of the World's Languages — Fon-Gbe (data: G. Ganye, L. Boko, J.-J. Deha, SIL Togo-Benin, 1999) "20. ko … 21. ko nukún ɖok͡pó" https://lingweb.eva.mpg.de/channumerals/Fon.htm; IPA: Source transcription
+    mnk: ["muwaŋ", "muwaŋ"],  // Chan, Numeral Systems of the World's Languages — Mandinka (data: Denis Creissels, 2011) "20. muwáŋ … 21. muwáŋ niŋ kíliŋ" https://lingweb.eva.mpg.de/channumerals/Mandinka.htm; IPA: Source transcription (Creissels), tone dropped as in the row
+    cgg: ["makumi abiri", "makumi aːβiɾi"],  // Chan, Numeral Systems of the World's Languages — Chiga (data: Richard Nzogi, SIL Uganda, 2008) "20. (mɑ̀kùmí) ɑ̀ːβìɾí" https://lingweb.eva.mpg.de/channumerals/Chiga.htm; IPA: Source IPA, tones dropped; 'makumi' is given as optional in the source
+    mer: ["mĩrongo ĩĩrĩ", "meɾɔŋɡɔ eɾe"],  // Chan, Numeral Systems of the World's Languages — Kimîîru (Meru) (B. G. Mungania, IPA by P. Jerono, Univ. of Nairobi 2018; spelling from Rev. John Kobia Ataya) "20. [ meɾɔŋɡɔ eɾe ] … 20. mîronɡo îîrî" https://lingweb.eva.mpg.de/channumerals/Kimiiru.htm; IPA: Source IPA. The spelling's î is written ĩ, the letter the row already uses (rũũjĩ)
+    zne: ["aboroo sa", "aboroː sa"],  // Chan, Numeral Systems of the World's Languages — Zande (Raymond Boyd, CNRS-LLACAN): 20. àbòròó sá; comment: the word for 20, 'àbòròo', means 'people' "20. àbòròó sá (litː 'people one') … The word for 20, ' àbòròo ' means 'people'" https://lingweb.eva.mpg.de/channumerals/Zande.htm; IPA: Source transcription, tones dropped as in the row (ime /ime/) [verifier: Word confirmed, but the source writes the final vowel double every time (àbòròó, àbòròo in 20/30/40 and in the comment). Dropping it changes the form. With tone]
+    ada: ["nyingmi enyɔ", "ɲĩŋ͡mĩ eɲɔ̃"],  // Chan, Numeral Systems of the World's Languages — Dangme (data: Mary Esther Kropp Dakubu, Univ. of Ghana, 2008) "20. ɲĩ̀ŋ͡mĩ́ éɲɔ̃̀ … Orthographic ny=[ɲ], ng=[ŋ], ngm=[ŋ͡m]" https://lingweb.eva.mpg.de/channumerals/Dangme.htm; IPA: Source IPA, tones dropped. The spelling follows the source's stated orthography rule (ny, ngm)
+    dnj: ["gɔ́ɔ̂plɛ̀", "ɡɔ́ɔ̂plɛ̀"],  // Chan, Numeral Systems of the World's Languages — Dan (Flik & Bolli, SIL Côte d'Ivoire 1997): 20. ɡɔ́ɔ̂plɛ̀ "20. ɡɔ́ɔ̂plɛ̀ … 21. ɡɔ́ɔ̂plɛ̀ ȫ ɡā dō" https://lingweb.eva.mpg.de/channumerals/Dan.htm; IPA: Source transcription with tone diacritics, like the row (yi̋ /ji̋/) [verifier: Form confirmed. The surface used the IPA letter ɡ (U+0261). The row's surface is orthography (yi̋, dhē), so use the Latin g in the surface and keep ɡ in the IPA]
+    brx: ["नैजि", "nɯizi"],  // Chan, Numeral Systems of the World's Languages — Boro (data: Aleendra Brahma, IIT Guwahati, 2009) "20. nɯizí … 21. nɯizise" https://lingweb.eva.mpg.de/channumerals/Boro.htm; IPA: Source transcription. Devanagari spelt by the row's rule ै = ɯi (दै /dɯi/); Bodo ज = /z/
+    srr: ["qarɓeen ɗik", "qarɓeːn ɗik"],  // Chan, Numeral Systems of the World's Languages — Sereer-Sine (data: Katriina Mäkelä, Mission Luthérienne du Sénégal; also Marie Renaudier 2012 after Faye 1979) "20. qarɓeːn ɗik (Mäkelä); 20. qarɓeen ƭik (Renaudier)" https://lingweb.eva.mpg.de/channumerals/Serer-Sine.htm; IPA: Mäkelä's transcription; ɗ as in the row (fiɗel)
+    vls: ["twintig", "ˈtwɪntəχ"],  // Chan, Numeral Systems of the World's Languages — West Flemish (data: Christian-Pierre Ghillebaert, Université de Lille, 2020) "20. twintig [twɪntɪχ] / [twɪntəχ]; 21. eën en twintig [eən ən 'twɪntɪχ] / [eən ən 'twɪntəχ]" https://lingweb.eva.mpg.de/channumerals/Flemish-West.htm; IPA: Source IPA (second variant). Stress taken from the source's 21 entry
+    tem: ["kəgba", "kəɡ͡ba"],  // Chan, Numeral Systems of the World's Languages — Themne (André A. Wilson, SOAS; also David Odden 2011, Sullay Kanu) "20. kəgba (Wilson); 20. kɨɡbá (Odden); 20. kə̀ɓà (Kanu)" https://lingweb.eva.mpg.de/channumerals/Themne.htm; IPA: Wilson's spelling. IPA from Odden's kɨɡbá with the gb digraph read as ɡ͡b
+    men: ["nuu gbɔyɔngo", "nuː ɡ͡bɔjɔŋɡo"],  // Chan, Numeral Systems of the World's Languages — Mende (James Kaiser, TISLL 1994; David Dwyer 2008) "20. núú ɡ͡bɔyɔ́nɡo (lit: 'person finished')" https://lingweb.eva.mpg.de/channumerals/Mende.htm; IPA: Source transcription (y = j), tones dropped; spelt with the row's gb/ng digraphs (ngɔmbu)
+    laj: ["pyer aryo", "pjer arjɔ"],  // Chan, Numeral Systems of the World's Languages — Lango (data: Michael Noonan, 1990) "20. pyèr àryɔ̂ … 21. pyèr àryɔ̂ wìè àcɛ̂l" https://lingweb.eva.mpg.de/channumerals/Lango.htm; IPA: Source transcription, tones dropped. Lango spelling writes ɔ as o and j as y
   },
 };

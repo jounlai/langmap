@@ -680,6 +680,12 @@ WORDS.come = {
     kg: "jija",
     mos: "plain",
     sg: "plain",
+    ngl: "plain",
+    hoc: "plain",
+    quc: "plain",
+    doi: "plain",
+    mni: "plain",
+    mrw: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1334,5 +1340,11 @@ WORDS.come = {
     kg: ["kwiza", "kwiza"],  // Bentley, Dictionary and Grammar of the Kongo Language (1895), grammar index and examples "Kwiza, to come, and kwenda, to go ... Kwiza nkwiza : I am coming." https://archive.org/details/dictionarygramma00bentuoft; IPA: Row rule: ku- infinitive (kudia, kunua), letter for letter
     mos: ["wa", "wa"],  // SIL Webonary Mooré dictionary "wa (1) :: venir | to come" https://cloud-api.webonary.org/v1/search/entry/moore?text=come; IPA: Row orthography rule; bare verb as row dɩ, yã
     sg: ["gä", "ɡa"],  // SIL Webonary Sango dictionary "gä :: venir; devenir" https://cloud-api.webonary.org/v1/search/entry/sango?text=venir; IPA: Row rule: tone diacritics dropped
+    ngl: ["orwa", "oɾwa"],  // Lomwe–English dictionary, SIL Webonary "orwa v come" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=come; IPA: r=/ɾ/ as in the row; o- infinitive like olya
+    hoc: ["hujuʼ", "hudʒuʔ"],  // Burrows, Ho Grammar with Vocabulary (1915), §10 on checked vowels and the vocabulary entry 'come (v. i.) ... huju' "come (v. i.) ... huju; the three verbs huju - to come, seter - to reach" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: j=/dʒ/ as in the row (eat jom /dʒom/) [verifier: The word is confirmed. Burrows states that he leaves checked vowels unmarked and names huju (to come) and da (water) as examples that carry one. The row writes ]
+    quc: ["petik", "petik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "petik (v) to come; to appear or be" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: read letter for letter; -ik citation form (see walk note)
+    doi: ["औना", "ɔːnaː"],  // Dogri Dictionary vol. 1 (Dogri–Dogri), chief ed. Ramnath Shastri, J&K Academy of Art, Culture and Languages 1979, archive.org "औना--क्रि० अ० [सं० आगमन] आई जाना । आई पुज्जना । ओना-जाना--क्रि० अ० औना ते जाना" https://archive.org/details/pHPI_dogri-dictionary-vol-1-by-chief-editor-ramnath-shastri-1979-j-and-k-academy-of-a; IPA: Devanagari औ=/ɔː/ (row पैर /pɛːr/ has the matching ऐ=/ɛː/); -ना infinitive like the row's खाना /kʰaːnaː/
+    mni: ["ꯂꯥꯛꯄ", "lakpə"],  // English Wiktionary ꯂꯥꯛ (Manipuri) "ꯂꯥꯛ verb: to come — IPA [lak]" https://en.wiktionary.org/wiki/ꯂꯥꯛ; IPA: Wiktionary [lak]. -ꯄ citation suffix as in the row's ꯊꯛꯄ /tʰəkpə/
+    mrw: ["danon", "danon"],  // English Wiktionary danon (Maranao), via kaikki "danon verb: to come; to arrive" https://en.wiktionary.org/wiki/danon; IPA: Maranao orthography read letter for letter, like the row (minom /minom/)
   }
 };

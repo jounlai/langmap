@@ -756,6 +756,10 @@ WORDS.meat = {
     ar_sy: "lahm",
     aln: "mems",
     ee: "plain",
+    shu: "lahm",
+    teo: "plain",
+    ach: "plain",
+    sus: "plain",
   },
   family2: {
     tl: "caro",
@@ -1492,5 +1496,9 @@ WORDS.meat = {
     ar_sy: ["لحم", "laħm"],  // Cowell, A Reference Grammar of Syrian Arabic, 1964 (archive.org) "ʔakl 'eating' + l- 'the' + laḥm 'meat' → ʔakl əl-laḥəm (OCR '+ lahm ‘meat’')" https://archive.org/details/AReferenceGrammarOfSyrianArabic_201704; IPA: Cowell transcription laḥm; ḥ = ħ. Crow 1901 also 'meat, n. lahm'
     aln: ["mish", "miʃ"],  // English Wiktionary, Albanian mish (kaikki.org dump) "mish noun: flesh; meat — (Gheg, Tosk) /miʃ/" https://en.wiktionary.org/wiki/mish; IPA: Wiktionary IPA tagged Gheg and Tosk
     ee: ["lã", "lã"],  // D. Westermann, Gbesela Yeye or English-Ewe Dictionary, 1930 (archive.org) "meat n. lã, nududu (OCR '1a, nududu')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography ã = nasal a; plain reading
+    shu: ["لحم", "laham"],  // SIL Chadian Arabic–English Lexicon 2016 "laham n.coll. meat; sg: lahamaay"; IPA: lexicon romanization
+    teo: ["akiring", "akiriŋ"],  // Kitching 1915, Handbook of the Ateso Language "akirin', -'no, s., meat, flesh"; IPA: Kitching's alphabet: n' = 'ng as in singer' (ŋ); written ng as in the row's akolong /akoloŋ
+    ach: ["ringo", "riŋo"],  // Mairi John Blackings, Acholi–English / English–Acholi Dictionary (LINCOM 2009) "ringo [ringó] noun meat (English–Acholi: meat noun ring…)"; IPA: dictionary's bracketed pronunciation; ng = ŋ as in the row
+    sus: ["sube", "sube"],  // Peace Corps, Susu Basic Course (1968), lesson vocabulary (archive.org susu-basic-course) "sube … meat; 'Will we eat meat tomorrow?' (sube in the dialogue)"; IPA: regular orthography as in the row
   }
 };

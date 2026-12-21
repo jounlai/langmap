@@ -658,6 +658,11 @@ WORDS.sit = {
     sg: "plain",
     ee: "plain",
     zgh: "plain",
+    ngl: "plain",
+    hoc: "plain",
+    quc: "plain",
+    kmb: "plain",
+    nbl: "jikada",
   },
   family2: {
     acw: "qaad",
@@ -1287,5 +1292,10 @@ WORDS.sit = {
     sg: ["dutï", "duti"],  // SIL Webonary Sango dictionary "dutï 1 v 1 s'asseoir ... Âla dutï nzönî" https://cloud-api.webonary.org/v1/search/entry/sango?text=asseoir; IPA: Regular orthography; u and i unambiguous, tone diacritic dropped as in the row
     ee: ["bɔbɔ nɔ anyi", "bɔbɔ nɔ aɲi"],  // Westermann, Wörterbuch der Ewe-Sprache (1905); Gbesela Yeye English-Ewe Dictionary "'sitzen v. intr. 1. bɔbɔ nɔ anyi; auf dem Stuhl — bɔbɔ nɔ ablegɔ dzi' / English: 'sit vn. bɔbɔ nɔ anyi' (OCR 'bobo no anyi')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular orthography (ny = ɲ as nyo ɲo), tones unwritten as in the row
     zgh: ["ⵇⵇⵉⵎ / ⴳⴰⵡⵔ", "qːim / ɡawr"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entries 6809 and 5967 "6809. [qqim] v. — s'asseoir | rester, demeurer; 5967. [gawr] var. [ggawr, ggiwr] v. — s'asseoir | demeurer, rester" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
+    ngl: ["okirathi", "okiɾatʰi"],  // Lomwe–English dictionary, SIL Webonary "okirathi v sit" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=sit; IPA: r=/ɾ/ as in the row (drink owurya /owuɾja/); th = aspirated t
+    hoc: ["dub", "dub"],  // Burrows, Ho Grammar with Vocabulary (1915) "dub (v. i.) ... to sit. ; in dub — to sit" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: romanization read letter for letter
+    quc: ["kuʼbʼiʼk", "kuʔɓiʔk"],  // Christenson, K'iche'-English Dictionary (FAMSI) "ku'bi'k (v) to sit" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: ' = glottal stop ʔ, written ʼ as in the row; b → bʼ /ɓ/
+    kmb: ["kuxikama", "kuʃikama"],  // Chatelain, Kimbundu Grammar (1888) "-xikama, sentar-se, to sit down" https://archive.org/details/kimbundugrammar00chatgoog; IPA: ku- infinitive like the row; x=/ʃ/ as in the row (muxi /muʃi/)
+    nbl: ["ukuhlala", "ukuɬala"],  // English Wiktionary -hlala (Southern Ndebele), from Proto-Bantu *-jìkada "hlala verb: to sit, to stay" https://en.wiktionary.org/wiki/hlala; IPA: uku- infinitive like the row (ukudla); hl=/ɬ/ as in the row (good kuhle /kuɬe/)
   }
 };

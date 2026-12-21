@@ -577,6 +577,9 @@ WORDS.worm = {
     ki: "plain",
     sg: "plain",
     mos: "plain",
+    shu: "dud",
+    ach: "plain",
+    grt: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1124,5 +1127,8 @@ WORDS.worm = {
     ki: ["kĩgunyũ", "keɣuɲo"],  // T. G. Benson, Kikuyu–English Dictionary (1964), archive.org "kigunyü, i-, n. (II), maggot; worm, grub." https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Row conventions: ĩ = e, ũ = o (maitũ maito), g = ɣ, ny = ɲ. OCR ü = ũ; class-7 prefix kĩ-.
     sg: ["sënë", "sɛnɛ"],  // SIL Webonary Sango dictionary "sënë [sɛ.nɛ] ver" https://cloud-api.webonary.org/v1/search/entry/sango?text=ver; IPA: Webonary's pronunciation sɛ.nɛ. Tone dropped.
     mos: ["zãnzũuri", "zãnzũːri"],  // SIL Webonary Mooré dictionary "zãnzũuri: ver, chenille | worm, maggot, caterpillar" https://cloud-api.webonary.org/v1/search/entry/moore?text=worm; IPA: Row orthography rule: nasal vowels kept, ũu = ũː.
+    shu: ["دود", "duːd"],  // SIL Chadian Arabic–English Lexicon 2016 "duud n.coll. worms; sg: duudaay — (next entry) duud n.m. lion"; IPA: lexicon romanization; homonym of the row's lion دود /duːd (source lists both)
+    ach: ["kwidi", "kwidi"],  // Blackings 2009, Acholi–English Dictionary "kwidi [kwidi] noun worm (English–Acholi: worm noun kwidi)"; IPA: bracketed pronunciation
+    grt: ["kan·churi", "kanʔtʃuri"],  // English–Garo Dictionary 1905; en.Wiktionary Garo kan·churi 'worm' "Earthworm, n. Kan'churi."; IPA: row's rule: raised dot = ʔ, ch = tʃ (re·baa /reʔbaa)
   }
 };

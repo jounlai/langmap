@@ -404,6 +404,7 @@ WORDS.fart = {
     ain: "plain",
     ar_tn: "plain",
     lg: "plain",
+    dag: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -756,5 +757,6 @@ WORDS.fart = {
     ain: ["オㇷ゚ケ", "opke"],  // 田村すゞ子 アイヌ語沙流方言辞典, via アイヌ語アーカイブ "opke オㇷ゚ケ 【自動/名】①[自動]屁(おなら)をする。②[名]屁(おなら)。（出典：田村、方言：沙流）" https://ainugo.nam.go.jp/; IPA: Romanized headword
     ar_tn: ["بصة", "basˤsˤa"],  // Derja Ninja, search 'fart' "a fart — بَصَّة bassa. There is a bad-smelling fart. — فمّة بَصَّة ريحتها ناتنة" https://derja.ninja/search?search=fart&script=english; IPA: Vocalised بَصَّة (geminate emphatic ṣ)
     lg: ["ekinnyampo", "etʃiɲːampo"],  // English-Luganda dictionary (2008) "fart ekinnyampo, okuyisa omukka" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: ny = ɲ, doubled consonant = ː (amazzi → amaːzːi); the noun, not the verb phrase okuyisa omukka [verifier: Found 'fart ekinnyampo, okuyisa omukka'. The row's eki- prefix is etʃi- (ekibala → etʃibala, ekinyira → etʃiɲira), so the IPA is corrected.]
+    dag: ["binfam", "binfam"],  // Naden, Dagbani Dictionary (SIL Webonary 'dagbani') "binfam ['n'] :: flatulence, anal wind, fart" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=fart; IPA: regular Dagbani orthography, as the row (kom /kom, buɣim /buɣim)
   },
 };

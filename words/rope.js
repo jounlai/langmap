@@ -610,6 +610,8 @@ WORDS.rope = {
     kab: "plain",
     lua: "plain",
     ar_sy: "habl",
+    ngl: "plain",
+    dag: "plain",
   },
   family2: {
     tl: "calis",
@@ -1192,5 +1194,7 @@ WORDS.rope = {
     kab: ["amrar", "amrar"],  // Huyghe, Dictionnaire kabyle-français (Qamus qbaili-rumi), 2nd ed. "amrar, pl. im-ren, subs., forte corde, câble." https://archive.org/details/kabyledictionnaire; IPA: Row orthography rule (Latin Kabyle spelling read letter for letter)
     lua: ["muoshi", "muoʃi"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Rope, n., muoxi, 2; muxinga, 2; mukudi, 2. (x = sh)" https://archive.org/details/grammardictionar00morr; IPA: Source says x = sh; row sh = ʃ
     ar_sy: ["حبل", "ħabl"],  // Crow, Arabic Manual … Syrian dialect (1901) "rope, n. habl p. hibal (hibel)." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration; ح = ħ
+    ngl: ["mukoyi", "mukoji"],  // SIL Webonary Lomwe dictionary "mukoyi 1 n rope" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=rope; IPA: Row rule: y→j
+    dag: ["gabiga", "ɡabiɡa"],  // SIL Webonary Dagbani dictionary "gabiga 1 pl. gabisi 1 n a rope, cord" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=rope; IPA: Row rule: g→ɡ
   }
 };

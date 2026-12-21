@@ -682,6 +682,10 @@ WORDS.laugh = {
     wic: "plain",
     pcc: "plain",
     umb: "plain",
+    ach: "plain",
+    pt_gw: "ridere",
+    mak: "plain",
+    mni: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1327,5 +1331,9 @@ WORDS.laugh = {
     wic: ["wakharikikw", "wakʰaɾikikʷ"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 58 "-wakharikikʷ" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: hyphen dropped as in the row's drink/sleep; kh → kʰ, r → ɾ, kw → kʷ
     pcc: ["reeul", "ðeːu˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "reeul :: To laugh or smile." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=laugh; IPA: Row rules: r = ð (ramx ðɐm˧˩), ee = eː (leeux leːu), tone l = ˨˦
     umb: ["okuyola", "okujola"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Laugh, v. a., yola. / Laughter, ocinjola." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: oku- infinitive (okulya, okwimba) + stem yola; y = j
+    ach: ["nyer", "ɲeːr"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "nyer [nyéér] verb — laugh; nyérré laugh at him; English-Acholi: laugh verb — nyéer" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bare root like row eat cam; ny = ɲ as in row winyo /wiɲo/; length from [nyéér]
+    pt_gw: ["ri", "ri"],  // English Wiktionary, Guinea-Bissau Creole entry 'ri' (also gargadja 'to laugh') "Guinea-Bissau Creole ri — From Portuguese rir. Cognate with Kabuverdianu ri. Verb: to laugh" https://en.wiktionary.org/wiki/ri; IPA: monosyllable read letter-for-letter
+    mak: ["ammakkalaʼ", "amˈmakːalaʔ"],  // English Wiktionary (via kaikki.org), Makasar 'ammakkalaʼ' and 'kakkalaʼ' "ammakkalaʼ — verb: to laugh. From amm- + kakkalaʼ ('laugh; laughter'), kakkalaʼ /ˈkakːalaʔ/" https://en.wiktionary.org/wiki/ammakkalaʼ; IPA: stem IPA /ˈkakːalaʔ/ stated for kakkalaʼ; the a(N)- verb prefix is unstressed as in the row's acciniʼ /aˈtʃːiniʔ/, aʼlampa /aʔˈlampa/
+    mni: ["ꯅꯣꯛꯄ", "nokpə"],  // English Wiktionary (via kaikki.org), Manipuri entry ꯅꯣꯛ "ꯅꯣꯛ (nok) [nok] — verb: to laugh" https://en.wiktionary.org/wiki/ꯅꯣꯛ; IPA: root IPA [nok] stated; citation suffix -pə after a voiceless stop is the row's regular form (ꯊꯛꯄ /tʰəkpə/, ꯆꯠꯄ /tʃətpə/)
   }
 };

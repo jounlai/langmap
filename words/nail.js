@@ -612,6 +612,9 @@ WORDS.nail = {
     ee: "plain",
     ar_sy: "tupr",
     zgh: "plain",
+    dag: "plain",
+    ngl: "plain",
+    hoc: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1193,5 +1196,8 @@ WORDS.nail = {
     ee: ["fe", "fe"],  // Westermann, Wörterbuch der Ewe-Sprache (1905); Gbesela Yeye English-Ewe Dictionary "'Fingernagel m. fe.' / 'Kralle f. fe.' / English: 'nail n. gatagbadzé; fe, fetsi'" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular orthography (f = f; the row writes ƒ as ɸ)
     ar_sy: ["ضفر", "dˤifr"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "nail, n. mismar p. mesemir; (of the finger) difr (zifr)" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; emphatic ḍ (dot lost in OCR) written dˤ as the row writes ʕasˤfuːr
     zgh: ["ⴰⵛⵛⴰⵔ", "aʃːar"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 5065 "5065. [accar] var. [iskr] n. — ongle" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription (c = ⵛ /ʃ/, doubled = ː)
+    dag: ["nyinyɛɣu", "ɲiɲɛɣu"],  // Dagbani–English dictionary, SIL Webonary, entry nyi^nyɛɣu "nyi^nyɛɣu pl. nyinyɛri 1 n a fingernail 2 a claw" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=fingernail; IPA: ny=/ɲ/ as in the row (drink=nyu /ɲu/). The dictionary's ^ is a juncture mark, left out of the surface
+    ngl: ["nikharu", "nikʰaɾu"],  // Lomwe–English dictionary, SIL Webonary "nikharu 1 n fingernail synonym ekharu" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=fingernail; IPA: kh = aspirated k; r=/ɾ/ as in the row
+    hoc: ["sarsar", "sarsar"],  // Burrows, Ho Grammar with Vocabulary (1915) "sarsar (n. i.).. finger-nail, toe-nail; finger-nail (n. i.) ... sarsar" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: romanization read letter for letter
   }
 };

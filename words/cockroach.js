@@ -524,6 +524,9 @@ WORDS.cockroach = {
     so: "plain",
     om: "plain",
     ff: "plain",
+    ngl: "plain",
+    dag: "plain",
+    mrw: "plain",
   },
   family2: {
     fr: "latin",
@@ -1004,5 +1007,8 @@ WORDS.cockroach = {
     so: ["baranbaro", "baranbaro"],  // Zorc & Osman, Somali-English Dictionary (revised ed.) "baranbaro (/da) n6-f cockroach" https://archive.org/details/somali-english-dictionary-revised; IPA: regular Somali orthography (row style)
     om: ["bararii", "barariː"],  // Comprehensive Oromo-English Dictionary (2004) "bararii n cockroach" https://archive.org/details/oromoo-coed; IPA: Qubee orthography
     ff: ["ñemetewal", "ɲemetewal"],  // Bettison, Pular-English Dictionary (2005) "ñemetewal n. cockroach. Proverb: Si cula naatii ñemete yaltay. ... Class: ngal. Pl: ñemeteeje" https://archive.org/details/pular-english-dictionary; IPA: Fula orthography ñ=ɲ
+    ngl: ["nintulu", "nintulu"],  // SIL Webonary Lomwe dictionary "nintulu n cockroach 1.6.1.7 Insect" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=cockroach; IPA: Row rule: letters = phonemes
+    dag: ["lɛligu", "lɛliɡu"],  // SIL Webonary Dagbani dictionary "lɛligu pl. lɛla 2 ... 1 n cockroach, roach 2 clothes-moth" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=cockroach; IPA: Row rule: g→ɡ
+    mrw: ["kakaba", "kakaba"],  // SIL Webonary Maranao dictionary "kakaba n cockroach" https://cloud-api.webonary.org/v1/search/entry/maranao?text=cockroach; IPA: Row rule: letters = phonemes
   },
 };

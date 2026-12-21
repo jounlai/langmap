@@ -706,6 +706,8 @@ WORDS.neck = {
     bho: "gardan",
     azb: "boyin",
     din: "plain",
+    dag: "plain",
+    ngl: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1392,5 +1394,7 @@ WORDS.neck = {
     bho: ["गर्दन", "ɡəɾdən"],  // en.wiktionary 'neck' translation table (part of body connecting the head and the trunk), Bhojpuri "Bhojpuri: {{t|bho|गर्दन}}" https://en.wiktionary.org/wiki/neck; IPA: Regular Devanagari reading with inherent schwa, r = ɾ as row (जर्मनी dʒəɾməniː)
     azb: ["بوْیون", "boˈjun"],  // en.wiktionary boyun (Azerbaijani), az-variant Arabic script # (anatomy) neck # collar" https://en.wiktionary.org/wiki/boyun; IPA: Regular Azerbaijani reading, final stress as row
     din: ["yeth", "jet̪"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "yeth NEd SWr SC SEb yenh SW Pl: yeth. n. neck (of person or animal), cf: juak." https://archive.org/details/englishdinkadictionary; IPA: Row rules y = j, th = t̪
+    dag: ["nyiŋgoli", "ɲiŋɡoli"],  // Dagbani–English dictionary, SIL Webonary, entry nyiŋgoli "nyiŋgoli pl. nyiŋgɔya ... n neck 2 the nape of the neck 3 the 'neck', collar of a garment" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=neck; IPA: ny=/ɲ/ as in the row
+    ngl: ["esiko", "esiko"],  // Lomwe–English dictionary, SIL Webonary "esiko n neck synonym eshiko 2.1.1 Head" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=neck; IPA: orthography read letter for letter
   }
 };

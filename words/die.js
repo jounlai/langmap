@@ -673,6 +673,13 @@ WORDS.die = {
     min: "acay",
     sg: "plain",
     lg: "kwwu",
+    ngl: "plain",
+    kmb: "kwwu",
+    teo: "plain",
+    seh: "kwwu",
+    men: "plain",
+    doi: "mer",
+    quc: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1318,5 +1325,12 @@ WORDS.die = {
     min: ["mati", "mati"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "mati dood, gestorven, levenloos; ... lah mati K.N. is reeds [gestorven]" https://archive.org/details/minangkabauschm00toorgoog; IPA: Regular Minangkabau orthography (surface = IPA)
     sg: ["kui", "kwi"],  // Taber, A Dictionary of Sango (1965) "kui [kwi] V: to die {baba na mama akui awe: father and mother have both [died]}; die V: kui V" https://archive.org/details/DictionaryOfSango; IPA: Pronunciation stated by Taber in brackets: [kwi]
     lg: ["okufa", "okufa"],  // English-Luganda Dictionary (Caezaria Public Library), archive.org "die okufa" https://archive.org/details/English-lugandaDictionary; IPA: Regular Luganda orthography; infinitive oku- like the row's okulya
+    ngl: ["okhwa", "okʰwa"],  // Lomwe dictionary (SIL Webonary 'lomwe') "okhwa v die" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=die; IPA: row orthography: kh = kʰ (naatekhume /naːtekʰume), o- infinitive like olya /oʎa
+    kmb: ["kufwa", "kufwa"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903), archive.org diccionarioport00nascgoog "Morrer, v. n., -fa; -fua. Meu pae morreu, tafetu uafu." https://archive.org/details/diccionarioport00nascgoog; IPA: row writes ku- infinitive with -ua as -wa (drink kunwa from '-nua')
+    teo: ["atwanare", "atwanare"],  // Kitching, A Handbook of the Ateso Language (1915), English-Ateso vocabulary "die, atwanare, airidakini" https://archive.org/details/handbookofatesol00kitc; IPA: regular Ateso orthography as row (akimat /akimat)
+    seh: ["kufa", "kufa"],  // Anderson, An Introductory Grammar of the Sena Language (1897), vocabulary "fa, die [OCR 'Ja, die'; the grammar gives 'ku-dya, to eat']" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: ku- infinitive and regular orthography as row (kudya /kudja)
+    men: ["ha", "ha"],  // Schön, Vocabulary of the Mende Language (1884) "Ha, intr. v., to die, to tire, to languish; to be dull, faint, powerless, dead." https://archive.org/details/vocabularymende00schgoog; IPA: regular orthography; row bare verb stems (mɛ /mɛ)
+    doi: ["मरना", "mərnaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy, 2009), archive.org dli.language.2363 "मरना---अ०क्रि०+वि० 1. मरना।" https://archive.org/details/dli.language.2363; IPA: row style खाना /kʰaːnaː, बरखा /bərkʰaː
+    quc: ["kamik", "kamik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "kämik (v) to die; kämik che numik (v) to die of hunger" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: written in the row's ALMG spelling kamik (Christenson's ä is the lax a, ALMG a)
   }
 };

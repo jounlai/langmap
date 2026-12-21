@@ -729,6 +729,8 @@ WORDS.sky = {
     sg: "plain",
     ki: "plain",
     vmw: "plain",
+    ach: "plain",
+    pt_gw: "caelum",
   },
   family2: {
     hi: "akasa",
@@ -1431,5 +1433,7 @@ WORDS.sky = {
     sg: ["nduzu", "nduzu"],  // Charles R. Taber, A Dictionary of Sango, Hartford Seminary Foundation 1965 (archive.org) "sky N : nduzu N, le nduzu N ; nduzu N : 1. the sky, the air" https://archive.org/details/DictionaryOfSango; IPA: Plain orthographic reading (tone not shown, as in the row's IPA nzoni, la)
     ki: ["igũrũ", "iɣoɾo"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (E51 Kikuyu) "e51kikuyu | sky | ìɣòrò" https://github.com/lexibank/grollemundbantu; IPA: Source transcription ìɣòrò; row writes ũ as o and r as ɾ (riũa ɾioa)
     vmw: ["irimu", "iɾimu"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (P31 Emakhua) "p31emakhua | sky | i-rímu" https://github.com/lexibank/grollemundbantu; IPA: Source transcription; row writes r as ɾ (moro moɾo, mweeri mweːɾi)
+    ach: ["polo", "polo"],  // Blackings, Acholi-English / English-Acholi Dictionary (2009) "polo [pòló] noun — 1 sky 2 heaven; English-Acholi: sky noun — polo" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: short vowels per [pòló]; tones dropped as in row
+    pt_gw: ["seu", "sɛw"],  // English Wiktionary, Guinea-Bissau Creole entry 'seu' "Guinea-Bissau Creole seu — From Portuguese céu. Cognate with Kabuverdianu seu. Noun: sky" https://en.wiktionary.org/wiki/seu; IPA: row's rule: Kriol spelling read letter-for-letter, open/closed e from the Portuguese etymon (céu → ɛ, like pe /pɛ/, mel /mɛl/); monosyllable unstressed-marked like sol /sɔl/
   }
 };

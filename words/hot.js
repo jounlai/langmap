@@ -540,6 +540,10 @@ WORDS.hot = {
     mzn: "plain",
     aln: "plain",
     ee: "plain",
+    ngl: "plain",
+    hoc: "plain",
+    quc: "plain",
+    tem: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1047,5 +1051,9 @@ WORDS.hot = {
     mzn: ["پتوش", "pætuʃ"],  // English Wiktionary, Mazanderani پتوش (kaikki.org dump) "پتوش (patuš) adj: hot" https://en.wiktionary.org/wiki/پتوش; IPA: Romanization patuš; the row renders Wiktionary romanized a as æ (وچه vaĉe → vætʃe, بسوتن basuten → bæsuten)
     aln: ["nxehtë", "ndzɛːht"],  // English Wiktionary, Albanian nxehtë (kaikki.org dump), Gheg pronunciation "nxehtë adj: hot, warm — Tosk /ˈnd͡zɛhtə/, Gheg /ˈnd͡zɛːht/" https://en.wiktionary.org/wiki/nxehtë; IPA: Wiktionary Gheg IPA, stress mark dropped like the row's ftoftë /ftɔːft/
     ee: ["xɔdzo", "xɔdzo"],  // D. Westermann, Gbesela Yeye or English-Ewe Dictionary, 1930 (archive.org) "hot a. xɔdzo; the iron is ~ ga la xɔ dzo" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Adjective, plain orthographic reading (x = x, dz = dz) like the row's full yɔyɔ from the same dictionary
+    ngl: ["oviha", "oviha"],  // Lomwe–English dictionary, SIL Webonary "oviha 1 adj hot" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=hot; IPA: orthography read letter for letter
+    hoc: ["lolo", "lolo"],  // Burrows, Ho Grammar with Vocabulary (1915) "hot (adj.) ... lolo, urgum; lolo (adj.) ... hot (extreme); grammar §: 'o' ... occurs in ondo — and, lolo — hot" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: romanization read letter for letter
+    quc: ["kʼatan", "kʼatan"],  // Christenson, K'iche'-English Dictionary (FAMSI, fieldwork in Momostenango/Totonicapán 1978–85) "k'atän (adj) hot ; k'atän (n) fever; hot water; hot sweat" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson's ä (lax a) written a, as in the row's ALMG spelling (his abäj = row abʼaj)
+    tem: ["fəia", "fəia"],  // N. W. Thomas, Timne-English Dictionary (1916), p. 40, archive.org bwb_Y0-ABI-649 "foia, hot. ; fei, burn (intr.), be warm, hot." https://archive.org/details/bwb_Y0-ABI-649; IPA: Thomas's phonetic letters read as written (o = closed o) [verifier: The page image (p. 40) prints 'fəia, hot.' and 'ka-fəia, heat (of body)'. The OCR's 'foia' misreads the schwa. Thomas's ə is the vowel of 'the'.]
   }
 };

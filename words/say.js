@@ -648,6 +648,14 @@ WORDS.say = {
     ff: "plain",
     sg: "plain",
     din: "plain",
+    shu: "qala",
+    teo: "plain",
+    ach: "plain",
+    sus: "plain",
+    men: "plain",
+    grt: "plain",
+    mni: "plain",
+    tyz: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1274,5 +1282,13 @@ WORDS.say = {
     ff: ["wiyde", "wijde"],  // Rosetta Project, Pulaar Swadesh List "say: wiyde" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: regular orthography (y = j), -de infinitive as row
     sg: ["tene", "tene"],  // Taber, A Dictionary of Sango (1965) + fr.wiktionary tene (Sango) "say V: tene V - means also utter, tell; fr.wiktionary tene: S'adresser à quelqu'un; S'exprimer" https://archive.org/details/DictionaryOfSango; IPA: Taber spells it with plain e (not ɛ); row style without tones
     din: ["luel", "luel"],  // Brisco 2006, English to Dinka glossary (SIL draft Dinka-English dictionary) "say — luel See: luel. v. say. luelke you say; luel ula say so." https://archive.org/details/englishdinkadictionary; IPA: Dinka orthography, letter for letter (like luet /luet)
+    shu: ["قال", "ɡaːl"],  // SIL Chadian Arabic–English Lexicon 2016 "gaal vt. to say; impf: yuguul"; IPA: lexicon romanization, aa = aː, ق = g as in the row's قمر /ɡamar
+    teo: ["abala", "abala"],  // Kitching 1915, Handbook of the Ateso Language "-bala, a-, v. n., to say"; IPA: stem with the listed infinitive prefix a- (row cites verbs in the infinitive: akinyam, akimat, ajo)
+    ach: ["wac", "waːtʃ"],  // Blackings 2009, Acholi–English Dictionary "wac [waac] verb say; waccé can be said"; IPA: bracketed pronunciation; c = tʃ as in the row
+    sus: ["fala", "fala"],  // Peace Corps, Susu Basic Course (1968) "This is always the case with the verb fala 'to say'"; IPA: regular orthography
+    men: ["nde", "nde"],  // Peace Corps, Mende Language Manual (1987) "THE VERBS 'to say' = 'Nde' … the irregular verb, nde (to say)"; IPA: regular orthography; row cites bare verb (mɛ, kpɔle)
+    grt: ["agana", "aɡana"],  // English–Garo Dictionary 1905 "Say (sa), v. said, said. Agana."; IPA: regular orthography; row cites verbs in -a (cha·a, ringa)
+    mni: ["ꯍꯥꯏꯕ", "háibə"],  // en.Wiktionary Manipuri ꯍꯥꯏ (via kaikki.org) "ꯍꯥꯏ (hāʼi) verb [hái]: to say, speak"; IPA: stated IPA [hái] + the row's nominal -bə citation (ꯆꯥꯕ /tʃábə)
+    tyz: ["cạ", "kaː˧˨ʔ"],  // en.Wiktionary Tày cạ, citing Lương Bèn (2011) Tày–Vietnamese dictionary and Dương Nhật Thanh & Hoàng Tuấn Nam (2003) "cạ (𠮶) verb: to tell; to say. IPA (Thạch An–Tràng Định) [kaː˧˨ʔ]"; IPA: stated IPA, Thạch An–Tràng Định, same tone notation as the row's rụ /ru˧˨ʔ
   }
 };

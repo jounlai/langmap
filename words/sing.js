@@ -590,6 +590,13 @@ WORDS.sing = {
     tn: "plain",
     ar_lb: "plain",
     mos: "plain",
+    dag: "plain",
+    ngl: "plain",
+    hoc: "plain",
+    unr: "plain",
+    quc: "plain",
+    kmb: "jimba",
+    mni: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1141,5 +1148,12 @@ WORDS.sing = {
     tn: ["go opela", "χo opela"],  // Brown, Secwana Dictionary (English-Secwana part) "Sing, v.i., and t., Opéla; ... dance tune, bina" https://archive.org/details/secwanadictionar00brow; IPA: go = χo as in the row's infinitives; opela by regular orthography
     ar_lb: ["يغنّي", "jɣanni"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "sing, v. a. bghanni, ghannait, ghanni" https://archive.org/details/cu31924026888903; IPA: Crow's bghanni (present 1sg) changed to the row's 3sg form without b- (ياكل jaːkol). gh = ɣ, nn = geminate.
     mos: ["yɩɩle", "jɪːle"],  // SIL Webonary Mooré dictionary "yɩɩle: chanter | sing" https://cloud-api.webonary.org/v1/search/entry/moore?text=sing; IPA: Row rule: ɩ = ɪ (zɩɩm zɪːm), y = j, doubled vowel = ː.
+    dag: ["yili", "jili"],  // Dagbani–English dictionary, SIL Webonary (webonary.org/dagbani), entry yili 4 "yili 4 pl. yinda; yilibu 3 v to sing" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=sing; IPA: Dagbani orthography y=/j/, as in the row (fly=yiɣi /jiɣi/)
+    ngl: ["wiipa", "wiːpa"],  // Lomwe–English dictionary, SIL Webonary (webonary.org/lomwe). Its eat olya, drink owurya, water mahi and stone nluku match the row "wiipa 1 v sing" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=sing; IPA: doubled vowel = long vowel. Verb in the o-/w- infinitive like the row's olya, owurya
+    hoc: ["durang", "duraŋ"],  // Burrows, Ho Grammar with Vocabulary (1915), archive.org hogrammarwithvoc00burruoft "durang - to sing (list of verbs used intransitively); song (n. i.) ... durang" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: ng=/ŋ/; romanization read letter for letter, as in the row (eat jom /dʒom/)
+    unr: ["durang", "duraŋ"],  // Bhaduri, A Mundari-English Dictionary (1931) "Duràṅg—song; to sing. Varieties of songs are: Gena, Jadur, Japi ..." https://archive.org/details/dli.calcutta.10338; IPA: ṅg/ng=/ŋ/; the grave accent on a is left out, as the row writes plain letters
+    quc: ["bʼixonik", "ɓiʃonik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "bixonik (v) to sing; to sigh" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: b → bʼ /ɓ/; x=/ʃ/ as in the row (xikin /ʃikin/); -ik citation form
+    kmb: ["kuimba", "kuimba"],  // Chatelain, Kimbundu Grammar / Grammatica elementar do Kimbundu (1888), archive.org kimbundugrammar00chatgoog "-imba, cantar, to sing muimbu, cantiga, song ; text: 'o mbiji iakexile mu kuimba' (the fish was singing)" https://archive.org/details/kimbundugrammar00chatgoog; IPA: ku- infinitive like the row (kudya, kunwa); the infinitive kuimba is attested in the book's texts
+    mni: ["ꯁꯛꯄ", "səkpə"],  // English Wiktionary ꯁꯛ (Manipuri) "ꯁꯛ verb: to sing — IPA [sɐk]" https://en.wiktionary.org/wiki/ꯁꯛ; IPA: Wiktionary [sɐk]. Row citation form verb + -ꯄ/ꯕ with the inherent vowel written ə (drink ꯊꯛꯄ /tʰəkpə/)
   }
 };

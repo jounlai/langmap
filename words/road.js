@@ -752,6 +752,8 @@ WORDS.road = {
     din: "plain",
     lua: "njida",
     ar_sy: "tariq",
+    shu: "plain",
+    teo: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1491,5 +1493,7 @@ WORDS.road = {
     din: ["dhol", "d̪ol"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "dhol / dhol SWr n. path, road, way; route." https://archive.org/details/englishdinkadictionary; IPA: Row rule dh = d̪ (like th = t̪, nh = n̪)
     lua: ["nshila", "nʃila"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Road, n., nxila, 3. / Path, n., nxila (njila), 3. Alphabet §11: 'X is used arbitrarily to represent the single sound of sh.'" https://archive.org/details/grammardictionar00morr; IPA: Source says x = sh; surface in the row's sh spelling (mushipa → muʃipa)
     ar_sy: ["طريق", "tˤariːʔ"],  // Crow, Arabic Manual … Syrian dialect (1901) "road, n. derb p. drub; tari" p. turu"; sikki p. sikek." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration, " = glottal stop for qaf (as in the row's qamar → ʔamar); long ī from the spelling
+    shu: ["درب", "derib"],  // SIL Chadian Arabic–English Lexicon 2016 "derib n.m. a road; pl: duruub"; IPA: lexicon romanization
+    teo: ["eroto", "eroto"],  // A. L. Kitching, A Handbook of the Ateso Language (1915), vocabulary (archive.org handbookofatesol00kitc) "eroto, -tin, s., path, road"; IPA: Kitching: vowels as in Italian; row writes the orthography as IPA
   }
 };

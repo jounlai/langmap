@@ -709,6 +709,8 @@ WORDS.soap = {
     zh_jiao: "feizao",
     ff: "sabun",
     lua: "sabao",
+    tsg: "sabun",
+    ay: "sapo",
   },
   family2: {
     zh_jn: "other",
@@ -1427,5 +1429,7 @@ WORDS.soap = {
     zh_jiao: ["肥皂 / 胰子", "fe˦˨ tsɔ˦˨ / i˦˨ tsɿ˥˥"],  // Wiktionary dialectal synonyms table of 肥皂 (Qingdao row); MCPDict 青島 "肥皂 (“soap”): Qingdao=肥皂, 胰子; MCPDict 青島: 肥 fe2, 皂 tsɔ2, 胰 i2, 子 tsɿ3" https://en.wiktionary.org/wiki/肥皂; IPA: MCPDict 青島 readings with tone values 2=42, 3=55
     ff: ["saabunde", "saːbunde"],  // Bettison, Pular-English Dictionary (2nd ed., Labé 2005) "saabunde n. soap. From: French. Class: nden. Pl: caabune" https://archive.org/details/pular-english-dictionary; IPA: Fula orthography, aa=aː (row style)
     lua: ["nsabanga", "nsabaŋɡa"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language, 1906 (archive.org) "Soap, n., nsabanga, 3. From Portuguese." https://archive.org/details/grammardictionar00morr; IPA: Orthographic ng = ŋɡ (row ngondo ŋɡondo)
+    tsg: ["sabun", "sabun"],  // SIL Webonary Tausug dictionary "sabun n Soap. Bī kaw sabun hipagdakdak ta. Buy some soap for our washing." https://cloud-api.webonary.org/v1/search/entry/tausug?text=soap; IPA: Row rule: letters = phonemes (cf. minum /minum)
+    ay: ["jawuna", "xaˈwuna"],  // Laime, Arteaga & Lucero, Paytani Arupirwa — Diccionario Bilingüe Aymara-Castellano (2020) "jawuna (<c). s. Jabón. Pasta que sirve para lavar." https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Row rule: j→x (jachʼa /ˈxatʃʼa), penultimate stress
   },
 };

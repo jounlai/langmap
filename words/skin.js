@@ -659,6 +659,8 @@ WORDS.skin = {
     ko_kp: "plain",
     pcm: "skinn",
     bho: "carma",
+    ve: "plain",
+    nbl: "plain",
   },
   family2: {
     tr: "teri",
@@ -1286,5 +1288,7 @@ WORDS.skin = {
     ko_kp: ["살갗", "salk͈at̚"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern and Southern Pyongan "NorthernPyongan-68_skinhiden-1 salkath ; SouthernPyongan-68_skinhiden-1 salkath" https://github.com/lexibank/robbeetsaltaic; IPA: Yale salkath = 살갗, IPA as ko row's 살갗 salk͈at̚
     pcm: ["skin", "skin"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019) "if anybody get sore, boil or spot and e turn to diziz for en skin" https://ebible.org/find/details.php?id=pcm; IPA: Letter for letter
     bho: ["चमड़ा", "tʃəmɽaː"],  // en.wiktionary 'skin' translation table (outer protective layer of the body of a person or animal), Bhojpuri "Bhojpuri: {{t|bho|चमड़ा}}" https://en.wiktionary.org/wiki/skin; IPA: Regular Devanagari reading; ड़ = ɽ
+    ve: ["lukanda", "lukanda"],  // DBE Natural Sciences and Technology terminology, English–Tshivenḓa–Xitsonga (SADiLaR) "294. skin lukanda nhlonghe" https://lwimilinks.sadilar.org/media/documents/Natural_Sciences_and_Technology_English_Tshivenda_and_Xitsonga_DBE.pdf; IPA: Regular Tshivenḓa spelling
+    nbl: ["isikhumba", "isikʰumba"],  // DBE Natural Sciences and Technology terminology (Grade 4 CAPS), English–isiNdebele (SADiLaR Lwimi Links) "291. skin isikhumba" https://lwimilinks.sadilar.org/media/documents/Natural_Sciences_and_Technology_English_and_isiNdebele_DBE.pdf; IPA: Regular isiNdebele spelling (kh = kʰ)
   }
 };

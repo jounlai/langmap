@@ -645,6 +645,12 @@ WORDS.back = {
     mos: "plain",
     ar_sy: "zahr",
     zgh: "plain",
+    ach: "plain",
+    unr: "plain",
+    tcy: "plain",
+    kfy: "prsth",
+    vls: "hrugjaz",
+    pt_gw: "costa",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1260,5 +1266,11 @@ WORDS.back = {
     mos: ["kudga", "kudɡa"],  // SIL Webonary Mooré dictionary "kudga ú-à kudsi n 1 Frn dos Eng back ... Synonyme poore 1 zãn-kudga" https://cloud-api.webonary.org/v1/search/entry/moore?text=dos; IPA: Row orthography rule
     ar_sy: ["ضهر", "dˤahr"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "back, n. dahr; "afa; behind my back, wara dahr-i" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; emphatic ḍ (dot lost in OCR) as dˤ
     zgh: ["ⵜⴰⴷⴰⵡⵜ", "tadawt"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 10598 "10598. [tadawt] n. — dos | colline; izdi n tadawt — épine dorsale" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; same form as the tzm/shi rows' back ⵜⴰⴷⴰⵡⵜ /tadawt
+    ach: ["nge", "ŋeː"],  // Mairi John Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009), archive.org 660918768-acholi-english-english-acholi-dictionary-pdfdrive "nge [ngeé] noun — back part of a thing; back; English-Acholi: back noun — ngee" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: vowel length from the dictionary's bracketed pronunciation [ngeé]; tone dropped as in the row; ng = ŋ as in row ngom /ŋɔm/
+    unr: ["doya", "doja"],  // Bhaduri, A Mundari-English Dictionary (1931) "Doyā—back. Doyà-e-me—turn your back and follow me. Doyàhisà—hinder part; back part" https://archive.org/details/dli.calcutta.10338; IPA: y = j as in the row's other cells; length mark of the 1931 transcription not phonemic in the row style
+    tcy: ["ಬೆರಿ", "beɾi"],  // M. Mariappa Bhat & A. Shankar Kedilya, Tulu-English Dictionary (University of Madras 1967) "beri. n. back; —mullu backbone" https://archive.org/details/WPkY_tulu-english-dictionary-by-m.-mariappa-bhat-and-a.-shankar-kedilya-university-of-madras; IPA: transliteration beri (short e, short i) maps one-to-one onto Kannada ಬೆರಿ; r = ɾ as in row ಮರ /maɾa/
+    kfy: ["पीठ", "piːʈʰ"],  // G. A. Grierson, Linguistic Survey of India vol. IX pt. IV (Pahari languages), Kumauni-English and English-Kumauni vocabularies "Kumauni-English Vocabulary: 'Pith, back.'; English-Kumauni: 'Back, pith, puthd; ... to go back, pachhin hatnd'" https://archive.org/details/dli.pahar.2036; IPA: Devanagari पीठ read by the row's rule (ई = iː, ठ = ʈʰ, like पाणि /paːɳi/); OCR drops Grierson's macron/underdot
+    vls: ["rik", "rɛk"],  // English Wiktionary, West Flemish entry 'rik' "West Flemish rik — IPA /rɛk/ — back (of the body); from Middle Dutch ricke, variant of rugge" https://en.wiktionary.org/wiki/rik; IPA: IPA stated in the entry
+    pt_gw: ["kosta", "ˈkɔsta"],  // English Wiktionary, Guinea-Bissau Creole entry 'kosta' "Guinea-Bissau Creole kosta — From Portuguese costas. Noun: back (the backside of the body)" https://en.wiktionary.org/wiki/kosta; IPA: row's rule: penultimate stress on vowel-final words, o quality from Portuguese costas (ɔ), like kobra /ˈkɔbra/, roda /ˈrɔda/
   }
 };

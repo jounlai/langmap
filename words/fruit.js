@@ -612,6 +612,8 @@ WORDS.fruit = {
     mwr: "phala",
     sid: "plain",
     zza: "mewag",
+    pag: "buna",
+    mak: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1191,5 +1193,7 @@ WORDS.fruit = {
     mwr: ["फळ", "pʰəɭ"],  // en.wiktionary Marwari फळ, ref. RAJ-HI-EN p. 217 "{{mwr-noun|tr=phaḷ}} # fruit" https://en.wiktionary.org/wiki/फळ; IPA: Transliteration phaḷ by the row's rule (ळ = ɭ as बादळ baːdəɭ)
     sid: ["laalo", "laːlo"],  // Yri & Pepper, Sidaama dictionary (Dictionaria 2019) ""laalo, Noun — fruit" (singulative laalcho LX000941 'fruit')" https://dictionaria.clld.org/contributions/sidaama; IPA: Dictionaria phonemic headword
     zza: ["mêwe", "meːwɛ"],  // English Wiktionary, fruit translations (part of plant) ""Zazaki: mêwe"" https://en.wiktionary.org/wiki/fruit; IPA: Row rule: ê = eː, e = ɛ (mêrde meːɾdɛ, sêşeme seːʃɛme)
+    pag: ["bonga", "boˈŋa"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "fruit: boñgá (also prutas)" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Source transcription with stress mark; ñg = /ŋ/
+    mak: ["rappo", "ˈrapːo"],  // en.wiktionary Makasar entry rappo via kaikki.org Makasar dump "rappo noun: fruit (in general); IPA /ˈrapːo/ [ˈrap.pʰɔ]; Lontara ᨑᨄᨚ" https://en.wiktionary.org/wiki/rappo; IPA: Wiktionary IPA, matches row style (ammaʼ /ˈamːaʔ/)
   }
 };

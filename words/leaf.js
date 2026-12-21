@@ -729,6 +729,8 @@ WORDS.leaf = {
     lg: "plain",
     sg: "plain",
     mos: "plain",
+    ngl: "plain",
+    mas: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1430,5 +1432,7 @@ WORDS.leaf = {
     lg: ["ekikoola", "etʃikoːla"],  // English–Luganda Dictionary version 2.0, archive.org "leaf ekikoola" https://archive.org/details/English-lugandaDictionary; IPA: Row rules: ki → tʃi (ekitabo etʃitabo); a doubled vowel is long (omusaayi omusaːji).
     sg: ["kugbë", "kuɡbe"],  // SIL Webonary Sango dictionary (dictionnaire sango–français); also Taber & Samarin, A Dictionary of Sango (1965, ERIC) "kugbë [ku.gbe] n. feuille; Taber: 'leaf (of plant, or of paper) kugbe N'" https://cloud-api.webonary.org/v1/search/entry/sango?text=feuille; IPA: Webonary's pronunciation ku.gbe. Tone dropped as the row does.
     mos: ["vãoogo", "vãoːɡo"],  // SIL Webonary Mooré dictionary "vãoogo: feuille | leaf (pl. vãado, vãto)" https://cloud-api.webonary.org/v1/search/entry/moore?text=leaf; IPA: Row orthography rule: doubled vowel = ː, g = ɡ.
+    ngl: ["nikukhu", "nikukʰu"],  // SIL Webonary Lomwe dictionary "nikukhu n leaf" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=leaf; IPA: Row rule: kh→kʰ (cf. nikhuwa /nikʰuwa)
+    mas: ["embeneyio", "embenejːo"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary (Maa Lexicon, Univ. of Oregon) "em-bénéyíó [èmbénéyyó] ... n. Leaf. Nɛ́ná ɛmbénéyíó nanyɔ́rɨ. Here is a green leaf." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/03.htm; IPA: Dictionary's own phonetic form [èmbénéyyó], tones dropped as in the row
   }
 };

@@ -594,6 +594,8 @@ WORDS.seed = {
     ee: "plain",
     kg: "plain",
     umb: "plain",
+    quc: "plain",
+    toi: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1155,5 +1157,7 @@ WORDS.seed = {
     ee: ["nuku", "nuku"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (Berlin 1930) "seed n. nuku, ku" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Row rule: Ewe orthography read letter for letter, tones unmarked (tsi /tsi)
     kg: ["mbongo", "mboŋɡo"],  // Bentley, Dictionary and Grammar of the Kongo Language (San Salvador), 1887/1895, English-Kongo "Seed, n., mbongo, 2 (sing. only)." https://archive.org/details/dictionarygramma00bentuoft; IPA: Row rule: ng = ŋɡ (ntangu ntaŋɡu), otherwise letter for letter
     umb: ["ombuto", "ombuto"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885), English-Umbundu "Seed, ombuto." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: Umbundu orthography letter for letter
+    quc: ["ijaʼ", "ixaʔ"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI); Rosetta Project K'iche' Swadesh list "ija'<l> (n) seed used for planting; Rosetta: "seed: ija'"" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row: j = /x/, ʼ = /ʔ/ (jaʼ /xaʔ/)
+    toi: ["imbuto", "imbuto"],  // en.wiktionary imbuto (Tonga (Zambia)) citing Harris, p.36 "Tonga (Zambia) imbuto, noun class 9: # seed; Synonyms: inseke, inyungu" https://en.wiktionary.org/wiki/imbuto; IPA: Transparent Bantu orthography as in row (mulilo /mulilo/)
   }
 };

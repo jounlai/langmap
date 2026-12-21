@@ -394,6 +394,7 @@ WORDS.culture = {
     ar_tn: "sharp",
     wo: "custom",
     zgh: "plain",
+    sc: "till",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -738,6 +739,7 @@ WORDS.culture = {
         ar_tn: "loan",
         wo: "loan",
         zgh: "plain",
+        sc: "loan",
       },
       family2: {
         tl: "own",
@@ -1079,6 +1081,7 @@ WORDS.culture = {
         ar_tn: "thaqafa",
         wo: "plain",
         zgh: "plain",
+        sc: "kultur",
       },
       family2: {
         tl: "plain",
@@ -1422,5 +1425,6 @@ WORDS.culture = {
     ar_tn: ["ثقافة", "θaqaːfa"],  // Derja Ninja, search 'culture'; Peace Corps Tunisian dictionary 'CULTURE (3) n.f. (thaqaafa)' "culture — ثَقَافَة tha9afa. Arab culture is diverse. — الثقافة العربية متنوعة" https://derja.ninja/search?search=culture&script=english; IPA: Vocalised ثَقَافَة, th = θ, 9 = q per site key
     wo: ["aada", "aːda"],  // English Wiktionary Wolof 'aada' (kaikki Wolof extract) "aada noun /aːda/ — custom, culture" https://en.wiktionary.org/wiki/aada; IPA: Wiktionary IPA /aːda/
     zgh: ["ⵜⴰⴷⵍⵙⴰ", "tadləsa"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 10631 "10631. [tadlsa] n. — culture (civilisation)" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; schwa in the cluster as the row writes (asləm, tisənt)
+    sc: ["cultura", "kulˈtura"],  // en.Wiktionary Sardinian cultura (via kaikki.org) "cultura (noun): culture"; IPA: regular LSC spelling, penultimate stress marked as in the row (mandiˈɡare)
   }
 };

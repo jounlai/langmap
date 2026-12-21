@@ -295,6 +295,7 @@ WORDS.goosebumps = {
     co: "bird",
     ksh: "bird",
     pcc: "plain",
+    quc: "plain",
   },
   family2: {
     ko: "bird",
@@ -539,5 +540,6 @@ WORDS.goosebumps = {
     co: ["carne ghjallinina", "ˈkarne ɟalliˈnina"],  // INFCOR (ADECEC) "carne ghjallinina | ca.rne ghjallini.na | n.f. | chair de poule | goose bumps" https://www.adecec.net/infcor/; IPA: INFCOR pronunciation; ghj=ɟ as in row ghjattu ˈɟattu
     ksh: ["Jänsehuck", "ˈjɛnzəhʊk"],  // koelsch-woerterbuch.de 'Jänsehuck' ""Jänsehuck Kölsch – Gänsehaut Hochdeutsch"" https://www.koelsch-woerterbuch.de/; IPA: row orthography rules: J = j (jevve /ˈjɛvə/, jruß /jʁuːs/), ä short = ɛ, s after n before vowel = z, e = ə, short u = ʊ (Hungk /hʊŋk/)
     pcc: ["noohbinl", "noː˧pin˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "noohbinl :: Goosebumps." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=goosebumps; IPA: Row rules: oo = oː, tone h = ˧, b = p (bil pi˨˦), tone l = ˨˦
+    quc: ["ekʼ riʼj", "ekʼ ɾiʔx"],  // Christenson, K'iche'-English Dictionary (FAMSI) "ek' ri'j (n) goosebumps (also: maramaq ri'j (n) goosebumps)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: r=/ɾ/, j=/x/, ʼ=ʔ as in the row's IPA style
   },
 };

@@ -1239,7 +1239,7 @@ WORDS.flower = {
     wrh: ["guurrawin", "ˈɡuːrawin"],  // lexibank bowernpny (Bowern 2012) gloss Wiradjuri guurrawin 'flower'
     wuu: ["花", "ho˥˧"],  // Wiktionary Module:dialect synonyms/zh/花朵 Shanghai 花; IPA Wiktionary 花 Shanghai /ho⁵³/; MCPDict 上海 花- huˠ 1 (colloquial)
     wuu_hz: ["花", "huɑ˧˧"],  // Wiktionary Module:dialect synonyms/zh/花朵 Hangzhou 花; reading MCPDict 杭州 花 huɑ [1] (yinping = row ˧˧)
-    wuu_jh: ["花", "huɑ˧˧˦"],  // Wiktionary Module:dialect synonyms/zh/花朵 Jinhua 花; IPA Wiktionary 花 Jinhua /huɑ³³⁴/
+    wuu_jh: ["花", "xuɑ˧˧˦"],  // Wiktionary Module:dialect synonyms/zh/花朵 Jinhua 花; IPA Wiktionary 花 Jinhua /huɑ³³⁴/; written xuɑ as the row's 棉花 and 花乌龟儿 (MCPDict 金華 x-)
     wuu_nb: ["花", "ho˥˨"],  // Wiktionary Module:dialect synonyms/zh/花朵 Ningbo 花; reading MCPDict 宁波江北 花 ho [53] (yinping = row ˥˨)
     wuu_sz: ["花", "hu˦˦"],  // Wiktionary Module:dialect synonyms/zh/花朵 Suzhou 花; liusinitic Suzhou FLOWER 花 ho⁴⁴; reading MCPDict 苏州 花 hu 1 (row spells this vowel u, 茶 zu)
     wuu_wz: ["花", "ho˧˧"],  // Wiktionary Module:dialect synonyms/zh/花朵 Wenzhou 花; liusinitic Wenzhou 花 ho⁴⁴; reading MCPDict 温州方言同音字表 花 ho 阴平 (33)

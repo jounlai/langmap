@@ -730,6 +730,8 @@ WORDS.cloud = {
     mos: "plain",
     sg: "plain",
     lg: "plain",
+    ngl: "plain",
+    dag: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1442,5 +1444,7 @@ WORDS.cloud = {
     mos: ["sawadgo", "sawadɡo"],  // SIL Webonary Mooré dictionary "sawadgo n :: nuage | cloud (variant sawaodgo, pl. sawato)" https://cloud-api.webonary.org/v1/search/entry/moore?text=cloud; IPA: Row orthography rule, letter for letter
     sg: ["mbîndä", "mbinda"],  // SIL Webonary Sango dictionary; Taber & Samarin 1965 "mbîndä n :: 1 nuage; 2 brouillard; Taber: 'cloud N : mbinda N - also means fog'" https://cloud-api.webonary.org/v1/search/entry/sango?text=nuage; IPA: Row rule: tone diacritics dropped
     lg: ["ekire", "etʃire"],  // Stranger-Johannessen & Caezaria Public Library, English-Luganda dictionary v2.0 "cloud ekire" https://archive.org/details/English-lugandaDictionary; IPA: Row rule: k before i = tʃ (ekitabo etʃitabo, kinene tʃinene)
+    ngl: ["neeku / nihuruku", "neːku / nihuɾuku"],  // SIL Webonary Lomwe dictionary "neeku n cloud synonym nihuruku; nihuruku n cloud synonym neeku" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=cloud; IPA: Row rule: doubled vowel→long, r→ɾ; both synonyms given as plain 'cloud'
+    dag: ["sagbani", "saɡbani"],  // SIL Webonary Dagbani dictionary "sagbani pl. sagban'; sagbana ... 1 n cloud 2 the sky" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=cloud; IPA: Row rule: gb→ɡb (cf. tiŋgbandamli /tiŋɡbandamli)
   }
 };

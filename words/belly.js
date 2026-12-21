@@ -713,6 +713,8 @@ WORDS.belly = {
     ar_sy: "batn",
     bci: "plain",
     zza: "plain",
+    ngl: "plain",
+    quc: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1414,5 +1416,7 @@ WORDS.belly = {
     ar_sy: ["بطن", "batˤn"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""belly, n. baṭn."" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription; ط = tˤ as in the row
     bci: ["ku", "ku"],  // French Wiktionary, ku (Baoulé), via kaikki.org frwiktionary ""ku (nom): Ventre. « Koffi ku yili akualasue » Koffi est rassasié"" https://fr.wiktionary.org/wiki/ku; IPA: Row rule: plain Baoulé spelling
     zza: ["mesk", "mɛsk"],  // English Wiktionary, belly translations (abdomen) ""Zazaki: mesk f"" https://en.wiktionary.org/wiki/belly; IPA: Row rule e = ɛ (kesk kɛsk, dest dɛst)
+    ngl: ["mutekhu", "mutekʰu"],  // Lomwe–English dictionary, SIL Webonary, entry mutekhu 2 (synonym waamutekhu), 2.1.2 Torso "niphu n stomach ... 2.1.2 Torso 2.1.8.2 Stomach" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=stomach; IPA: ph = aspirated p. The entry is filed under the Torso domain, so it covers both belly and stomach [verifier: niphu exists but is glossed only 'stomach' (the organ). The same dictionary has a separate abdomen word, mutekhu 2: n 'abdomen' (synonym waamutekhu), domain 2.1]
+    quc: ["pamaj", "pamax"],  // Christenson, K'iche'-English Dictionary (FAMSI) "pam<aj> (n) stomach; guts; viscera; interior; womb" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: j=/x/ as in the row (jaʼ /xaʔ/). Unpossessed -aj form, like the row's neck qulaj
   }
 };

@@ -557,6 +557,11 @@ WORDS.wash = {
     pcc: "plain",
     ar_sy: "ghasala",
     zgh: "plain",
+    dag: "plain",
+    kmb: "plain",
+    teo: "plain",
+    seh: "plain",
+    doi: "dhauvati",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1082,5 +1087,10 @@ WORDS.wash = {
     pcc: ["ras", "ða˧˥"],  // Luodian Bouyei Dictionary (SIL, Webonary) "ras 2 v Wash a body part. syn aabk" https://cloud-api.webonary.org/v1/search/entry/bouyei?text=wash; IPA: Row rules: r = ð, tone s = ˧˥ (bas pa˧˥)
     ar_sy: ["يغسّل", "jɣassil"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "wash, the n. al-ghasil; v. a. bghassil, ghasselt, ghassil" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (gh = ɣ, doubled ss = geminate, written doubled as in the row's majj); 3sg imperfect without b-
     zgh: ["ⵙⵙⵉⵔⴷ", "sːird"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 9903 "9903. [ssird] v. — laver, se laver" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription; doubled letter = ː, verb in imperative stem as the row's ⵛⵛ ʃː
+    dag: ["paɣi", "paɣi"],  // Naden, Dagbani Dictionary (SIL Webonary 'dagbani') "paɣi1 ['v'] :: to wash anything" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=wash; IPA: regular orthography; row writes verbs as bare stems (di /di, nyu /ɲu)
+    kmb: ["kusukula", "kusukula"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Lavar, v. a., -sukula." https://archive.org/details/diccionarioport00nascgoog; IPA: regular orthography, ku- infinitive as row (kudya, kuzeka)
+    teo: ["akilot", "akilot"],  // Kitching, A Handbook of the Ateso Language (1915) "wash, akilot, akilon' ... Wash your hands. Kilot akonikanin." https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography; aki- infinitive like row akimat
+    seh: ["kutsuka", "kutsuka"],  // Anderson, An Introductory Grammar of the Sena Language (1897), vocabulary "tsuka, wash; clean [OCR 'tswka']" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: regular orthography, ku- infinitive
+    doi: ["धोना", "dʱoːnaː"],  // हिन्दी-डोगरी डिक्शनरी (2009) "धोना---स० क्रि० धोना।" https://archive.org/details/dli.language.2363; IPA: row writes voiced aspirates with ʱ (धीऽ /dʱiː)
   }
 };

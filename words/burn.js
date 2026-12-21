@@ -566,6 +566,10 @@ WORDS.burn = {
     ts: "plain",
     lg: "plain",
     din: "plain",
+    mnw: "plain",
+    nbl: "plain",
+    quc: "plain",
+    ach: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1098,5 +1102,9 @@ WORDS.burn = {
     ts: ["ku tshwa", "ku tsʰwa"],  // en.wiktionary Tsonga tshwa (< Proto-Bantu *-pɪ́a) "tshwa: # to burn, to catch fire" https://en.wiktionary.org/wiki/tshwa; IPA: Row rule: infinitive ku; tsh = tsʰ as the row's ntshwa ntsʰwa
     lg: ["okwokya", "okwotʃa"],  // English-Luganda Dictionary (Caezaria Public Library), archive.org "burn okwokya, okujja" https://archive.org/details/English-lugandaDictionary; IPA: Row rule ky/ki = /tʃ/ (kirungi /tʃiruŋɡi, ekitono /etʃitono); infinitive oku- like okulya
     din: ["cuäny", "tʃuaɲ"],  // Brisco 2006, English to Dinka glossary (SIL draft Dinka-English dictionary), born-digital PDF at archive.org englishdinkadictionary: 'cuäny v. to burn something. Morph: cuɔny.' "burn — cuany v. to burn something. Morph: cuony. prs: cueny. cueny v. to burn (no object)" https://archive.org/details/englishdinkadictionary; IPA: Row rules c = /tʃ/, ny = /ɲ/ [verifier: The word is confirmed, but the PDF text spells it cuäny. The djvu OCR had dropped the diaeresis. The row keeps breathy-vowel marks in the surface and drops them]
+    mnw: ["တူ", "tao"],  // English Wiktionary, Mon entry တူ (via kaikki.org Mon dump) "တူ verb: to burn; adj: hot; burning — IPA /tao/ (Myanmar, Thailand)" https://en.wiktionary.org/wiki/တူ; IPA: Source IPA, as the row's ညာတ် /ɲa̤t/ takes it
+    nbl: ["ukutjhisa", "ukutʃʰisa"],  // English Wiktionary, Southern Ndebele entry tjhisa "Southern Ndebele — Verb: tjhísa — to burn" https://en.wiktionary.org/wiki/tjhisa; IPA: Regular isiNdebele spelling with the uku- infinitive like the row's ukudla; tjh = /tʃʰ/ as in the row's itjhizi /itʃʰizi/
+    quc: ["kʼatik", "kʼatik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "k’atik (v) to burn; k’atinaq (adj) burned; k’atisaj (v) to cause to burn" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular spelling, -ik intransitive infinitive like the row's takʼalik; kʼ ejective
+    ach: ["wang", "waːŋ"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "wang [waang] verb (to) set alight; burn ... wango noun burning, setting alight; English–Acholi: burn verb waang" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation [waang] (long a); homonym of wang [waang] noun 'eye'
   }
 };

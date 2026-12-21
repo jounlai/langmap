@@ -698,6 +698,11 @@ WORDS.grass = {
     ko_kp: "phul",
     ar_sy: "plain",
     sg: "plain",
+    dag: "plain",
+    hoc: "plain",
+    quc: "plain",
+    wal: "plain",
+    vls: "grasaz",
   },
   family2: {
     pt: "plain",
@@ -1366,5 +1371,10 @@ WORDS.grass = {
     ko_kp: ["풀", "pʰul"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan 145_grassn phwul ; SouthernPyongan 145_grassn phwul" https://github.com/lexibank/robbeetsaltaic; IPA: Hangul reading as the row's 물 mul / 불 pul
     ar_sy: ["حشيش", "ħaʃiːʃ"],  // Crow, Arabic Manual (Syrian dialect), 1901 (archive.org) "grass, n. hashish." https://archive.org/details/cu31924026888903; IPA: Crow's h for ح and sh for ش; long ī of the faʕīl pattern; same reading as the row's earlier Crow cell
     sg: ["pere", "pere"],  // Charles R. Taber, A Dictionary of Sango, 1965 (archive.org) "grass N : 1. generic term : pere N ; pere N : a generic term for grass" https://archive.org/details/DictionaryOfSango; IPA: Plain orthographic reading; Samarin, Lessons in Sango (ERIC ED018784) also 'péré grass'
+    dag: ["mɔɣu", "mɔɣu"],  // Dagbani–English dictionary, SIL Webonary, entry mɔɣu 3 "mɔɣu 3 pl. mɔri; mɔ- n grass, weed, wild plant 2 the bush, wilderness" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=mɔɣu; IPA: orthography read letter for letter; ɣ as in the row (fly=yiɣi /jiɣi/)
+    hoc: ["tasad", "tasad"],  // Burrows, Ho Grammar with Vocabulary (1915) "tasad (n. i.)... grass; grass (n. i.) tasad, dumbu" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: romanization read letter for letter
+    quc: ["qʼayes", "qʼajes"],  // Christenson, K'iche'-English Dictionary (FAMSI) "q'ayes (n) grass; pasture; weeds; undergrowth; bush; forage" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: y=/j/; q' ejective as in the row (qʼaqʼ)
+    wal: ["maataa", "maːtaː"],  // English Wiktionary maataa (Wolaytta), also in the grass translation table "maataa noun: ... grass, any plant of the family Poaceae ..." https://en.wiktionary.org/wiki/maataa; IPA: doubled vowel = long vowel, as in the row (gogaa /ɡoɡaː/)
+    vls: ["ges", "hɛs"],  // English Wiktionary ges (West Flemish) "ges, noun (neuter): grass. From Middle Dutch gers, a metathesized form of gras" https://en.wiktionary.org/wiki/ges; IPA: row rule: West Flemish g = /h/ (goed /hut/, groene /ˈhrunə/); short e in a closed syllable = /ɛ/
   }
 };

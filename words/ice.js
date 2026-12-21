@@ -576,6 +576,7 @@ WORDS.ice = {
     ki: "plain",
     mos: "plain",
     bjn: "isa",
+    doi: "barf",
   },
   family2: {
     zh_wh: "bing",
@@ -1121,5 +1122,6 @@ WORDS.ice = {
     ki: ["igangara", "iɣaŋɡaɾa"],  // T. G. Benson, Kikuyu–English Dictionary (1964), archive.org "igangara, ma-, n. (IV), ice, piece of ice; cf. mbarabu." https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Row conventions: g = ɣ (igoko iɣɔkɔ), ng = ŋɡ, r = ɾ. A class-5 i-/ma- noun has a plain i.
     mos: ["ko-gĩsdim", "koɡĩsdim"],  // SIL Webonary Mooré dictionary "ko-gĩsdim: glace | ice (variants ko-gũsdum, ko-kugri)" https://cloud-api.webonary.org/v1/search/entry/moore?text=ice; IPA: Row orthography rule: nasal vowel kept, g = ɡ, hyphen joined (bĩis-kaam bĩːskaːm).
     bjn: ["is", "is"],  // SIL Webonary Banjar dictionary "is: es | ice; confection or drink with ice (also listed: es: es | ice)" https://cloud-api.webonary.org/v1/search/entry/banjar?text=es; IPA: Plain orthography. I chose the Banjar form is (Banjar has the three vowels a/i/u) over the Indonesian-shaped es.
+    doi: ["बरफ", "bərəf"],  // हिन्दी-डोगरी डिक्शनरी (2009) "बर्फ--स्त्री० + वि० बरफ।" https://archive.org/details/dli.language.2363; IPA: identical to row's snow बरफ /bərəf (same word)
   }
 };

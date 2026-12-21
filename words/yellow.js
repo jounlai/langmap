@@ -975,6 +975,7 @@ WORDS.yellow = {
     bla: "plain",
     sg: "plain",
     mos: "plain",
+    pt_gw: "bitter",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1904,5 +1905,6 @@ WORDS.yellow = {
     bla: ["otahko", "otaxko"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "adt | otahko | orange, yellow (cf. otahkoíítahtaa 'Yellowstone river, lit: yellow river')"; IPA: Row rule: h → x; colour stem as the row's red máóhk, green ótssko
     sg: ["kambîri", "kambiri"],  // SIL Webonary Sango dictionary "kambîri: huile de palme chauffée; jaune (être); orange (être)" https://cloud-api.webonary.org/v1/search/entry/sango?text=jaune; IPA: Row rule: plain orthography with tone dropped; r = r (para, kuru). The word is named after heated palm oil.
     mos: ["kõodre", "kõːdre"],  // SIL Webonary Mooré dictionary "kõodre 3: jaune | yellow (kõodre 2: fièvre jaune | yellow fever)" https://cloud-api.webonary.org/v1/search/entry/moore?text=yellow; IPA: Row orthography rule: the nasal vowel is kept and õo = õː.
+    pt_gw: ["amarelu", "amaˈrɛlu"],  // English Wiktionary, Guinea-Bissau Creole entry 'amarelu' (also lists tcau 'yellow', of African origin) "Guinea-Bissau Creole amarelu — inherited from Portuguese amarelo. Adjective: yellow" https://en.wiktionary.org/wiki/amarelu; IPA: row's rule: penultimate stress, e quality from Portuguese amarelo (ɛ) as in strela /ˈstrɛla/
   },
 };

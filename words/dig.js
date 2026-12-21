@@ -596,6 +596,9 @@ WORDS.dig = {
     min: "kalih",
     rom: "kanhati",
     ee: "plain",
+    shu: "hapar",
+    teo: "plain",
+    nbl: "cimba",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1160,5 +1163,8 @@ WORDS.dig = {
     min: ["kali", "kali"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "kali I maal, reis, keer ... II mangali graven, delven, opgraven" https://archive.org/details/minangkabauschm00toorgoog; IPA: Regular Minangkabau orthography, base form like makan; mangali is the maN- form of kali
     rom: ["xunavel", "xunavel"],  // ROMLEX lexical database (Univ. Graz), Lovara Romani (rmyl) "xunavel v tr -d-/-d- dig; dig up (also hunavel; Kalderaš hanavel/hunavel 'dig; burrow')" http://romani.uni-graz.at/romlex/; IPA: ROMLEX phonemic spelling; x = /x/ as in the row's xal /xal
     ee: ["ku", "ku"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930), archive.org "dig v. ku anyigba, gudu" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography, toneless like the row (tsi /tsi); same spelling as the row's die ku (a different tone and verb)
+    shu: ["حفر", "hafar"],  // SIL Chadian Arabic–English Lexicon 2016 "hafar vt. to dig; impf: yahfir"; IPA: lexicon romanization
+    teo: ["aibok", "aibok"],  // Kitching 1915, Handbook of the Ateso Language "-bok, ai, v. tr., to dig up, dig … (index) dig, aswam, aibok"; IPA: infinitive given in the index; regular orthography
+    nbl: ["ukwemba", "ukwemba"],  // en.Wiktionary Southern Ndebele -emba (via kaikki.org) "emba (verb) -emba: to dig. From Proto-Bantu *-jìmba."; IPA: uku- + vowel stem contracts to ukw- (regular Nguni infinitive), orthography = IPA
   }
 };

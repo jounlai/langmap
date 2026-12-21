@@ -703,6 +703,10 @@ WORDS.sand = {
     aln: "harena",
     mzn: "plain",
     zza: "kum",
+    dag: "plain",
+    ngl: "plain",
+    hoc: "plain",
+    quc: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1379,5 +1383,9 @@ WORDS.sand = {
     aln: ["rânë", "ɽɑ̃ːn"],  // English Wiktionary, rânë (Albanian, Gheg); sand translation table 'Gheg Albanian: ran' ""rânë — Gheg form of rërë ('sand')" IPA /ɽɑ̃ːn/" https://en.wiktionary.org/wiki/rânë; IPA: Wiktionary IPA; same â → ɑ̃ː pattern as the row's nânë /nɑ̃ːn/
     mzn: ["وازیک", "vɒːzik"],  // English Wiktionary, sand translations (finely ground rock) ""Mazanderani: وازیک (vâzik)"" https://en.wiktionary.org/wiki/sand; IPA: Wiktionary romanisation vâzik; row â = ɒː (واش vɒːʃ)
     zza: ["qum", "qum"],  // English Wiktionary, sand translations (finely ground rock) ""Zazaki: qum, sên"" https://en.wiktionary.org/wiki/sand; IPA: Regular Zazaki Latin spelling; q = q as the row's qahwe
+    dag: ["bihigu", "bihiɡu"],  // Dagbani–English dictionary, SIL Webonary, entry bihigu 1 "bihigu 1 ... n sand 2 sand used in divination" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=sand; IPA: orthography read letter for letter
+    ngl: ["ehaava", "ehaːva"],  // Lomwe–English dictionary, SIL Webonary "ehaava n sand" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=sand; IPA: doubled vowel = long vowel
+    hoc: ["gitil", "ɡitil"],  // Burrows, Ho Grammar with Vocabulary (1915), Ho–English part (g-section, between gil and go) "gitil (n. i.) ... sand, silt" https://archive.org/details/hogrammarwithvoc00burruoft; IPA: romanization read letter for letter. OCR shows 'g/itil'; the g is confirmed by the alphabetical position and by Bhaduri's Mundari Gitil 'sand'
+    quc: ["sanyebʼ", "sanjeɓ"],  // Christenson, K'iche'-English Dictionary (FAMSI) "sanyeb (n) sand" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes the implosive as plain b (his abäj, jäb = row abʼaj /aɓax/, jabʼ /xaɓ/), so it is written bʼ /ɓ/ here
   }
 };

@@ -665,6 +665,10 @@ WORDS.kill = {
     ar_sy: "qatal",
     zgh: "plain",
     luo: "plain",
+    mni: "sat",
+    nbl: "buda",
+    ach: "plain",
+    tem: "plain",
   },
   family2: {
     enm: "kill",
@@ -1309,5 +1313,9 @@ WORDS.kill = {
     ar_sy: ["يقتل", "jiʔtul"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary "kill, v. a. bi"tul, "atalt, u"tul (u"til) p.p. ma"tul" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (" = glottal stop for qāf); 3sg imperfect without the b- prefix, as the row gives eat ياكل jaːkol
     zgh: ["ⵏⵖ", "nəʁ"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 8327 "8327. [nɣ] v. — tuer (OCR renders ɣ as y: '[ny] v. ... tuer'); expressions inɣa yi fad 'j'ai soif'" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; row writes ⵖ as ʁ and inserts schwa in clusters (ⵉⵖⵙ iʁəs)
     luo: ["nego", "neɡo"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "kill (n) gik monegi e dwar. (vt & i) nego." https://archive.org/details/eng-dho; IPA: Row orthography rule; verbal noun form like the row's chiemo/madho
+    mni: ["ꯍꯥꯠꯄ", "hatpə"],  // English Wiktionary, Manipuri entry ꯍꯥꯠ (ref. Sharma Manipuri dictionary) "ꯍꯥꯠ [hat] Verb: to kill. Inherited from Proto-Sino-Tibetan *b-sat. Cognate to Cantonese 殺 (saat3) ... Burmese သတ် (sat). Ref: R:mni:Sharma" https://en.wiktionary.org/wiki/ꯍꯥꯠ; IPA: Stem IPA [hat] from source; verbal-noun citation -ꯄ /pə/ as in the row's ꯊꯛꯄ /tʰəkpə/ drink
+    nbl: ["ukubulala", "ukuɓulala"],  // English Wiktionary, Southern Ndebele entry bulala "Southern Ndebele — From Proto-Bantu *-bʊ́daga, repetitive form of *-bʊ́da. Verb: búlála — to kill" https://en.wiktionary.org/wiki/bulala; IPA: Regular spelling with the uku- infinitive; b = /ɓ/ as in the row's ubaba /uɓaɓa/
+    ach: ["nek", "neːk"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "nek [néék] verb 1 (to) kill, murder 2 (of light) put off, switch; English–Acholi: kill verb neék" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation [néék] (long e), tones dropped; bare verb stem like the row's cam /tʃam/ eat
+    tem: ["dif", "dif"],  // Sierra Leone Temne Language Manual (Peace Corps 1987, ERIC ED290325) "dif - to kill; dif ath - to massacre; difne - to kill oneself" https://archive.org/details/ERIC_ED290325; IPA: Regular Temne spelling (no special vowel letters in this word); bare verb like the row's di eat, mun drink
   }
 };

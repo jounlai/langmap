@@ -717,6 +717,8 @@ WORDS.smoke = {
     ar_tn: "plain",
     ar_sy: "plain",
     sg: "plain",
+    quc: "plain",
+    ach: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1401,5 +1403,7 @@ WORDS.smoke = {
     ar_tn: ["دخان", "duxxaːn"],  // Peace Corps English-Tunisian Arabic Dictionary (ERIC ED183017) "(duxxa:n) smoke, tobacco" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transliteration; source gives both senses (homonym with tobacco)
     ar_sy: ["دخّان", "duxxaːn"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""smoke, n. dukhkhān"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription: kh = x, doubled consonant written double as the row writes majj
     sg: ["gürü", "ɡuru"],  // English Wiktionary, smoke translations (visible particles and vapour given off by burning material) ""Sango: gürü"" https://en.wiktionary.org/wiki/smoke; IPA: Row rule: diacritics dropped, ü → u (kürü kuru, püpülenge pupulenɡe)
+    quc: ["sibʼ", "siɓ"],  // Christenson, K'iche'-English Dictionary (FAMSI) "sïb (n) smoke; -sibal q’aq’ (n) smoke from fire" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson b = modern bʼ (implosive ɓ); short vowel (ï = lax i), double vowels only for long in the row
+    ach: ["yito", "jito"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "yito [yito] noun smoke ALSO ito, yiro; English–Acholi: smoke noun yito" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation; y = /j/
   }
 };

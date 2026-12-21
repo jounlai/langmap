@@ -676,6 +676,10 @@ WORDS.ash = {
     arq: "ramad",
     ar_gulf: "ramad",
     ar_lb: "ramad",
+    ngl: "plain",
+    dag: "plain",
+    mas: "plain",
+    sco: "asko",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1327,5 +1331,9 @@ WORDS.ash = {
     arq: ["رماد", "rmaːd"],  // Rosetta Project, Algerian Spoken Swadesh List "ashes: rˁmad" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; alif = long aː per row style (راس /raːs), rˁ plain as in row
     ar_gulf: ["رماد", "rumaːd"],  // Rosetta Project, Arabic, Gulf Spoken Swadesh List (archive.org rosettaproject_afb_swadesh-1) "ashes: rumaad" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: source transcription (aa = aː)
     ar_lb: ["رماد", "rmeːd"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "ashes, n. p. rimed." https://archive.org/details/cu31924026888903; IPA: Crow's rimed, with Beirut imāla ā → eː (the source's note: Beirut elif like 'a' in 'fate'). The initial vowel is elided, as in the row (لسان lsaːn).
+    ngl: ["ecuurwa", "etʃuːɾwa"],  // SIL Webonary Lomwe dictionary "ecuurwa n ash" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=ash; IPA: Row rule: c→tʃ (muhice /muhitʃe, nooce /noːtʃe), uu→uː, r→ɾ
+    dag: ["tampiligim", "tampiliɡim"],  // SIL Webonary Dagbani dictionary "tampiligim pl. tampilima 1 n ashes 2 limewash" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=ashes; IPA: Row rule: g→ɡ
+    mas: ["enkuruoni", "eŋkuruoni"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary (Maa Lexicon, Univ. of Oregon) "en-kúrúóní ... n. Ash; soft grey powder that remains after sth. has been burnt. Inkúruon kʉná. These are ashes." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/13.htm; IPA: Row rule: hyphen and tone marks dropped, nk→ŋk (enkare /eŋkare)
+    sco: ["ase", "es"],  // Dictionaries of the Scots Language, SND s.v. Ass n. (ASS, AISE, ASE 'ash, ashes'), [es] for Shetland, Caithness, Northeastern Scots, East Perthshire, Fife and Edinburgh "ASS, AISE, ASE, noun. ... [ɑs Orkney, Edinburgh + es, Lanarkshire, South Mid Scots, Southern Scots ...] 1. n. Ash, ashes." https://dsl.ac.uk/entry/snd/ass; IPA: DSL pronunciation [es] for Lanarkshire / South Mid Scots (Central Scots, as the row) [verifier: The word and the [es] reading are confirmed: 'ASS, AISE, ASE, noun ... 1. n. Ash, ashes.' The draft misread the DSL pronunciation bracket, though. It reads '[ɑs]
   }
 };

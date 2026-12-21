@@ -610,6 +610,12 @@ WORDS.stand = {
     arq: "plain",
     min: "plain",
     sg: "plain",
+    shu: "plain",
+    teo: "plain",
+    nd: "plain",
+    ssw: "plain",
+    nbl: "plain",
+    mni: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1177,5 +1183,11 @@ WORDS.stand = {
     arq: ["وقف", "wqəf"],  // Rosetta Project, Algerian Spoken Swadesh List "stand: -wqəf" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source verb stem wqəf = past 3sg (same pattern as row's شرب /ʃrəb ↔ list -ʃrˁəb)
     min: ["tagak", "taɡaʔ"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "taga' overeind, opgericht, stand, staan; managa'kan overeind doen staan" https://archive.org/details/minangkabauschm00toorgoog; IPA: Row rule: final k = /ʔ/ (amak /amaʔ, rancak /rantʃaʔ); g = /ɡ/
     sg: ["luti", "luti"],  // Taber, A Dictionary of Sango (1965) "luti V: to stand, to stand up - opp. duti; English side: stand V: luti V" https://archive.org/details/DictionaryOfSango; IPA: Taber's phonemic spelling, letter for letter; row style without tones
+    shu: ["وقف", "wiɡif"],  // SIL Chadian Arabic–English Lexicon 2016 "wigif vi. to stand; impf: yagiif; impr: agiif"; IPA: lexicon romanization, ق = g
+    teo: ["akibwo", "akibwo"],  // Kitching 1915, Handbook of the Ateso Language "-bwo, aki-, v. n., to stand"; IPA: stem + listed infinitive prefix aki-; regular orthography
+    nd: ["ukuma", "ukuma"],  // en.Wiktionary Northern Ndebele -ma (via kaikki.org) "ma (verb) -má: to stand. From Proto-Bantu *-jɪ́ma."; IPA: row's infinitive uku- + stem written as IPA (ukulala /ukulala)
+    ssw: ["kuma", "kuma"],  // en.Wiktionary Swazi -ma (via kaikki.org) "ma (verb) -́ma: to stand; to stop, to wait. From Proto-Bantu *-jɪ́ma."; IPA: row's infinitive ku- + stem (kumba /kumba)
+    nbl: ["ukujama", "ukudʒama"],  // en.Wiktionary Southern Ndebele -jama (via kaikki.org) "jama (verb) -jama: to stand"; IPA: row's infinitive uku-; j = dʒ as in inja /indʒa
+    mni: ["ꯂꯦꯞꯄ", "leppə"],  // en.Wiktionary Manipuri ꯂꯦꯞ (via kaikki.org) "ꯂꯦꯞ (lep) verb [lep]: to stand; to stop, cease"; IPA: stated IPA [lep] + -pə after a stop as in the row (ꯊꯛꯄ /tʰəkpə)
   }
 };

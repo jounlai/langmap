@@ -457,6 +457,7 @@ WORDS.electricity = {
     chy: "plain",
     ff: "flow",
     ar_sy: "amber",
+    sc: "amber",
   },
   family2: {
     am: "flow",
@@ -884,6 +885,7 @@ WORDS.electricity = {
         chy: "plain",
         ff: "loan",
         ar_sy: "loan",
+        sc: "loan",
       },
       family2: {
         de: "shift",
@@ -1307,6 +1309,7 @@ WORDS.electricity = {
         chy: "plain",
         ff: "korent",
         ar_sy: "elektr",
+        sc: "elektr",
       },
       family2: {
         am: "korent",
@@ -1734,5 +1737,6 @@ WORDS.electricity = {
     chy: ["nonomaʼéhoʼota", "nonomaʔéhoʔota"],  // Cheyenne Dictionary (Fisher, Leman et al.), cheyennelanguage.org; also English Wiktionary 'electricity' translation table "nonoma'ého'ota ni. electricity. See: ho'ota 2 ; nonóma'e. Category: new." https://cheyennelanguage.org/dictionary/lexicon.php; IPA: row orthography rule (ʼ → ʔ)
     ff: ["kuuran", "kuːɾan"],  // English Wiktionary Fula 'kuuran' (kaikki Fula extract) "kuuran noun — electrical current, power. From French courant." https://en.wiktionary.org/wiki/kuuran; IPA: Regular orthography: doubled vowel = length, r = ɾ
     ar_sy: ["كهرباء", "kahraba"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (archive.org) "ما كان في كهرباء maa kaan fii kahraba 'there was no electricity'; 'nqataʕet él-kahraba mbaareh? انقطعت الكهرباء مبارح؟'" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Course transliteration kahraba (final hamza not pronounced)
+    sc: ["elétricu", "eˈletriku"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry elétricu "elétricu, nm, agt Definition una de is 'formas' de s'energia ... s'abba currente e s'elétricu bi sunt in totu sas domos ... Translations French électricité ... English electricity electric" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/elettricit%C3%A0; IPA: Stress from Puddu's accent (elétricu); regular Sardinian spelling; accent kept in the surface as in the row's nèula
   }
 };

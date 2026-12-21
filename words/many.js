@@ -582,6 +582,7 @@ WORDS.many = {
     mos: "plain",
     bjn: "plain",
     ee: "plain",
+    quc: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1137,5 +1138,6 @@ WORDS.many = {
     mos: ["wʋsgo", "wʊsɡo"],  // SIL Webonary Mooré dictionary "wʋsgo adv Frn beaucoup, nombreux, trop, très, abondant Eng much, a lot, plenty, abundant, many. Synonyme bogo yagre" https://cloud-api.webonary.org/v1/search/entry/moore?text=w%CA%8Asgo; IPA: Row orthography rule (ʋ = ʊ, g = ɡ)
     bjn: ["banyak", "baɲak"],  // SIL Webonary Banjar dictionary "banyak 1 banyak many; excessively 2 lots of" https://cloud-api.webonary.org/v1/search/entry/banjar?text=many; IPA: Row orthography rule (ny = ɲ, as banyu baɲu)
     ee: ["geɖe", "ɡeɖe"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930); Westermann, Wörterbuch der Ewe-Sprache (1905) "'many a. geɖewo' (OCR 'gedewd'); German–Ewe 'viel a. u. adv. geɖe, sɔgbɔ, kpi' (OCR 'gede, sogbo')" https://archive.org/details/wrterbuchderewe00westgoog; IPA: Regular Ewe orthography, tones unwritten as in the row; OCR renders ɖ as d
+    quc: ["kʼi", "kʼi"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "k'i (adj) many; much; k'i mul (adv) many times" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular ALMG orthography as in row (qʼaqʼ /qʼaqʼ/)
   }
 };

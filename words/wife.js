@@ -1027,6 +1027,7 @@ WORDS.wife = {
     fan: "other",
     crk: "own",
     ar_gulf: "zawja",
+    ngl: "own",
   },
   family2: {
     ht: "own",
@@ -2019,5 +2020,6 @@ WORDS.wife = {
     fan: ["miniŋá", "miniŋá"],  // fr.wiktionary 'miniŋá' (fang), refs Bibang Oyee & Riquelme Pomares 1990 'Curso de lengua fang', R:Bibang Oyee p.144 "'''miniŋá''' # Femme, femelle humaine adulte. # Épouse."; IPA: Phonemic Fang spelling with tone mark kept, as in the row (ótéteŋ)
     crk: ["ᓃᐘ", "niːwa"],  // itwêwina (Wolvengrey, Cree: Words 2001) "nîwa — -îw- my wife" https://itwewina.altlab.app/search?q=n%C3%AEwa; IPA: SRO nîwa (î→iː); same as row cr wife
     ar_gulf: ["زوجة", "zawdʒa"],  // Qafisheh, Basic Gulf Arabic (Abu Dhabi), 1970, ERIC ED070357 — glossary 'zawja wife (f.)', 'ahibb zawijti kaθiir' "zawijtii my wife / zawja wife (f.); 'ahibb zawijti kaθiir' 'I love my wife a lot.'" https://archive.org/details/micro_IA41153126_0326; IPA: Source transcription zawja [verifier: The word is confirmed. Qafisheh writes /dʒ/ as j, since he uses y for /j/ (il-yoom). The row writes ج as dʒ (جبن dʒɪbɪn, طريج tˤiriːdʒ), so zawja becomes zawdʒa]
+    ngl: ["mwaara", "mwaːɾa"],  // SIL Webonary Lomwe dictionary "mwaara n wife synonym nwara" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=wife; IPA: Row rule: aa→aː, r→ɾ
   },
 };

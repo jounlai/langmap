@@ -868,6 +868,7 @@ WORDS.mirror = {
     zh_db: "jing",
     th_isan: "glass",
     ar_lb: "look",
+    teo: "plain",
   },
   family2: {
     my: "glass",
@@ -1684,5 +1685,6 @@ WORDS.mirror = {
     zh_db: ["镜子", "tɕiŋ˥˧ tsɨ"],  // en.wiktionary Module:dialect synonyms/zh/鏡子 (Harbin) + MCPDict 哈爾濱 "鏡子 'mirror' — Harbin: 鏡子; MCPDict 哈爾濱 鏡 tɕiŋ5" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/鏡子; IPA: Row's 去聲 ˥˧ (树 ʂu˥˧) and neutral 子 tsɨ (肚子 tu˥˧ tsɨ)
     th_isan: ["กระจก", "kaʔ˨˦tɕok̚˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน "กระจก [กระ - จก] แปลว่า กระจกเงา กระจกสำหรับส่องดูเงาหน้า เรียก กระจก แว่นแยงเงา ก็ว่า. ภาษาอังกฤษ : Mirror" https://esan108.com/dict/view/กระจก; IPA: Row rule: mid-class dead short syllable = ˨˦ (ตด tot̚˨˦); กระ read ka as Typhoon [กะ] k a ʔ ˨˦
     ar_lb: ["مراية", "ˈmɾaːje"],  // M. Feghali, Le parler de Kfar ʿAbîda (Liban-Syrie), 1919 ""dans mrâyê « miroir », cf. cl. mirʾâ"" https://archive.org/details/leparlerdekfra00fegh; IPA: Feghali's transcription mrâyê; final -ê written -e as the row's feminine ending (ˈʔahwe) [verifier: Feghali confirms 'dans mrâyê « miroir », cf. cl. mirʾâ'. The row writes r as ɾ, so the IPA becomes ˈmɾaːje.]
+    teo: ["aroyet", "arojet"],  // Kitching, A Handbook of the Ateso Language (1915) "mirror, aroyet" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography, y = j
   },
 };

@@ -548,6 +548,7 @@ WORDS.pineapple = {
     lad: "nanas",
     ar_tn: "nanas",
     ff: "other",
+    ngl: "other",
   },
   family2: {
     tpi: "nanas",
@@ -1079,5 +1080,6 @@ WORDS.pineapple = {
     lad: ["ananás", "anaˈnas"],  // Diksionario de Ladinokomunita: Diksionario de Djudeo-Espanyol a Inglez (Orgun & Tinoco), https://cursodeladino.com/wp-content/uploads/2022/06/Diksionario_Ladino_English-Orgun-Tinoco.pdf "ananás (m): pineapple."; IPA: regular Ladinokomunita orthography; stress from the written accent [verifier: Confirmed in the Orgun & Tinoco PDF: 'ananás (m): pineapple.' Only the missing URL is added.]
     ar_tn: ["أناناس", "anaːnaːs"],  // Peace Corps English-Tunisian Arabic Dictionary (1977), p.290 "PINEAPPLE ... n.coll. ananas (anana:s)" https://archive.org/details/ERIC_ED183017; IPA: dictionary transcription anana:s [verifier: Page scan shows 'PINEAPPLE (3) f.w.u. ananas (ana:na:s) آناناس'. Both a's are long, so the IPA changes from ananaːs to anaːnaːs.]
     ff: ["fuuñeere", "fuːɲeːɾe"],  // Bettison, Pular-English Dictionary (2005) "fuuñeere n. pineapple. Class: nden. Pl: fuuñeeje" https://archive.org/details/pular-english-dictionary; IPA: Fula orthography; r=ɾ as in the row's hoodere /hoːdeɾe/
+    ngl: ["ekolosi", "ekolosi"],  // Lomwe–English dictionary, SIL Webonary "ekolosi n pineapple" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=pineapple; IPA: orthography read letter for letter
   },
 };

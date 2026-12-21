@@ -711,6 +711,7 @@ WORDS.child = {
     ar_sy: "plain",
     dje: "plain",
     luo: "plain",
+    ach: "plain",
   },
   family2: {
     krc: "bala",
@@ -1401,5 +1402,6 @@ WORDS.child = {
     ar_sy: ["ولد", "walad"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "child, n. walad p. uled (owlad)" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription read letter for letter
     dje: ["zanka", "zanka"],  // FSI Djerma Basic Course (1966) "Ay si'da zanka. — I don't have a child. / Abdu si'da zanka. — Abdu doesn't have a child." https://archive.org/details/micro_IA41153361_0401; IPA: Course notes one-to-one sound/symbol orthography; stress mark not used in the row
     luo: ["nyathi", "ɲaθi"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "child, children (n) nyathi, pl nyithindo." https://archive.org/details/eng-dho; IPA: Row rules ny = ɲ, th = θ (thuno θuno)
+    ach: ["latin", "latin"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "latin [latin] noun child; English–Acholi: child noun latiin" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation [latin], tones dropped
   }
 };

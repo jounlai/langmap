@@ -506,6 +506,8 @@ WORDS.spit = {
     din: "plain",
     kab: "plain",
     ar_sy: "plain",
+    sc: "plain",
+    quc: "plain",
   },
   routes: {
     spuo: {"color":"#d97706","emoji":"🏛️","en":"Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ja":"ラテン語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ko":"라틴어 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","zh":"拉丁语 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","yue":"拉丁語 spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","vi":"tiếng Latinh spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","th":"ภาษาละติน spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","id":"bahasa Latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","hi":"लातिन spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","de":"lateinisch spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","fr":"le latin spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","it":"il latino spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","es":"el latín spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","pt":"o latim spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ru":"латинское spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","uk":"латинське spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","ar":"اللاتينية spuō / cōnspuō / spūtāre (escupir، cuspir، sputare)","he":"הלטינית spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)","sw":"Kilatini spuō / cōnspuō / spūtāre (escupir, cuspir, sputare)"},
@@ -972,5 +974,7 @@ WORDS.spit = {
     din: ["guut", "ɡuːt"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "guut SWr v. spit. Morph: guot. prs: gut." https://archive.org/details/englishdinkadictionary; IPA: Row rule: doubled vowel = ː
     kab: ["susef", "susəf"],  // Huyghe, Dictionnaire kabyle-français, 2nd ed. "susef, verbe, cracher; hab. susuf … Ex.: susefen fell-as, ils crachèrent sur lui. / asusef, pl. isusefan, un crachat, action de cracher." https://archive.org/details/kabyledictionnaire; IPA: Row rule: schwa inserted in final consonant cluster as in sew → səw, ẓer → zˤər
     ar_sy: ["يبزق", "jibzuʔ"],  // Crow, Arabic Manual … Syrian dialect (1901) "spit … v. n. bibzu", baza"t, bzu". / spittle, n. bze'"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration of the b-imperfect bibzuʔ, given without b- like the row's other verbs (jaːkol, jismaʕ)
+    sc: ["arruspire", "arrusˈpire"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry arruspíre (var. orruspire, ruspire) "arruspíre, vrb : orruspire, ruspire Definition bogare o fuliare salia de buca Synonyms e antonyms carraschiare, gruspiare, gruspire, iscupiri, ispudai Translations French cracher English to spit" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/sputare; IPA: Stress from Puddu's accent (arruspíre); regular spelling, -ire infinitive like the row's bochire /boˈkire/
+    quc: ["chubʼanik", "tʃuɓanik"],  // Christenson, K'iche'-English Dictionary (FAMSI) "chubanik (v) to spit; chubaj (tv2) to spit on something; chub<aj> (n) saliva" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes the implosive as plain b (his guide: 'b b' ... pronounced with the throat closed'); spelt bʼ = ɓ as in the row's relebʼal /releɓal/
   }
 };

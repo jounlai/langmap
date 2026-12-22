@@ -309,7 +309,7 @@ WORDS.lol = {
   },
   data: {
     // ja: ja.wikipedia 「w (ネットスラング)」 — w is the first letter of warai (笑い, typed (笑) → (warai)); Rest of World 2023 "How different languages laugh online"; IPA is the reading of 笑い (trivia review 09)
-    ja: ["www", "waɾai"],
+    ja: ["www", "waɾa"],  // ja.wiktionary 「w」(日本語・感動詞, インターネットスラング) 用法: "普通は発音しないが、便宜的に「わら」と読むこともある。" https://ja.wiktionary.org/wiki/w ; read aloud as わら /waɾa/ (語源は「笑」warai の頭文字). Dialect rows below use the same reading.
     ko: ["ㅋㅋㅋ", "kʰɯkʰɯkʰɯ"],
     th: ["555", "haː˥˩ haː˥˩ haː˥˩"],
     lo: ["555", "haː˧˩ haː˧˩ haː˧˩"],
@@ -321,7 +321,7 @@ WORDS.lol = {
     el: ["χαχαχα", "xaxaxa"],
     ru: ["хахаха", "xəxɐˈxa"],
     zh: ["233", "ɚ˥˩ san˥ san˥"],
-    zh_tw: ["哈哈哈", "xa˥ xa˥ xa˥"],
+    zh_tw: ["哈哈哈", "xa˥ xa˥ xa˥"],  // Taiwan also types ㄏㄏ (Zhuyin initial of 哈哈/呵呵): en.wiktionary 哈哈 usage note "a series of ㄏ in Taiwan, like hhhh or ㄏㄏㄏㄏ" https://en.wiktionary.org/wiki/哈哈 ; but TVBS/網路溫度計 2022-02-26 "加上ㄏㄏ瞬間嘲諷滿點" https://news.tvbs.com.tw/ttalk/1725741 (often sarcastic/perfunctory) and no source states its reading, so the cell keeps 哈哈哈.
     yue: ["哈哈", "haː˥ haː˥"],
     fr: ["mdr", "ɛm de ɛʁ"],
     en: ["lol", "lɒl"],
@@ -497,14 +497,14 @@ WORDS.lol = {
     hyw: ["հահա", "hɑˈhɑ"],
     prs: ["خخخ", ""],
     jvn: ["ha ha ha", "ha ha ha"],
-    ja_osa: ["www", "waɾai"],
-    ja_kyo: ["www", "waɾai"],
-    ja_hir: ["www", "waɾai"],
-    ja_hak: ["www", "waɾai"],
-    ja_kg: ["www", "waɾai"],
-    ja_aom: ["www", "waɾai"],
-    ja_sd: ["www", "waɾai"],
-    ko_kp: ["ㅋㅋㅋ", "kʰɯkʰɯkʰɯ"],
+    ja_osa: ["www", "waɾa"],
+    ja_kyo: ["www", "waɾa"],
+    ja_hir: ["www", "waɾa"],
+    ja_hak: ["www", "waɾa"],
+    ja_kg: ["www", "waɾa"],
+    ja_aom: ["www", "waɾa"],
+    ja_sd: ["www", "waɾa"],
+    ko_kp: ["ㅋㅋㅋ", "kʰɯkʰɯkʰɯ"],  // RFA Korean 2023-12-01 (손혜민) "괴뢰 말투 ‘파이팅’ 사용 금지… 북, 청년층 문자 집중단속": "손전화로 주고받는 통보문(문자 메시지)에서는 ‘오빠야’, ‘ㅋㅋㅋ’, ‘따랑해’ 등 남조선 영화에서 나오는 말을 몰래 사용하고 있다" https://www.rfa.org/korean/in_focus/nk_nuclear_talks/fighting-12012023085030.html (the RFA English version mistranslates this as "gone").
     ko_bus: ["ㅋㅋㅋ", "kʰɯkʰɯkʰɯ"],
     ko_yb: ["ㅋㅋㅋ", "kʰɯkʰɯkʰɯ"],
     ko_hg: ["ㅋㅋㅋ", "kʰɯkʰɯkʰɯ"],

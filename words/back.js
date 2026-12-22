@@ -673,6 +673,12 @@ WORDS.back = {
     dlg: "plain",
     yuy: "plain",
     ybe: "arka",
+    zh_han: "bei",
+    es_sgl: "spatha",
+    it_dan: "dorsum",
+  },
+  family2: {
+    it_dan: "skina",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1316,5 +1322,8 @@ WORDS.back = {
     dlg: ["һис", "his"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan back: his" https://github.com/lexibank/robbeetstriangulation; IPA: as in the row (һымыыт)
     yuy: ["nuruun", "nuruːn"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur back: nuruun" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography; doubled vowel = long (ʃuun /ʃuːn/)
     ybe: ["arqa", "ɑrqɑ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur back: arḳa" https://github.com/lexibank/robbeetstriangulation; IPA: ḳ=q as in the row (qus)
+    zh_han: ["背", "pǝ̄h"],  // StarLing bigchina (S. Starostin), 背; comment: 'Also read: MC pòj (FQ 補妹), OC *pǝ̄ks the back, posterior part' "背 ... Classic Old Chinese: bǝ̄h ... Eastern Han Chinese: bǝ̄h ... Russian meaning[s]: 1) спина; зад, тыльная сторона; 2) повернуться спиной" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E8%83%8C; IPA: StarLing Eastern Han reading, the row's system [verifier: The entry's headline reading bǝ̄h (MC bòj) is glossed 'to turn the back, disregard'. The entry's own comment gives the noun 'the back' as the voiceless *pǝ̄ks. ]
+    es_sgl: ["espalda", "esˈpalda"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "le abrió un sayo de cuero de que venía vestido, con gran parte de la espalda" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular spelling; d after l stays /d/ (only intervocalic d = ð)
+    it_dan: ["dosso / schiena", "ˈdosso / ˈskjɛna"],  // Dante, Divina Commedia, Project Gutenberg #1000 "Inf. XVII: "lo dosso e ’l petto e ambedue le coste"; Inf. XVIII: "de la schiena scossi di Gerïon"; Inf. XXII: "con l’arco de la schiena"" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan spelling as the row (no vowel length, as ventre /ˈvɛntre/); sch = sk, open ɛ in schiena
   }
 };

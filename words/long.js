@@ -688,6 +688,11 @@ WORDS.long = {
     kim: "urin",
     ybe: "urin",
     yuy: "plain",
+    sog: "plain",
+    xto: "plain",
+    txb: "plain",
+    orv: "dlhgh",
+    kgg: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1350,5 +1355,10 @@ WORDS.long = {
     kim: ["узун", "uzun"],  // Robbeets et al. 2021 dataset: Tofa "Tofa | long | uzun" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets transcription; regular Cyrillic
     ybe: ["uzun", "uzun"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | long | uzun, uzin, uzen" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
     yuy: ["rdə", "rdə"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | long | rdə" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
+    sog: ["brzy", "βərzi"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Sogdian 'long' (271-97-1) "long | sog | βǝrzi | phonemic βərzi | native brzy" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; the row writes β (ʾβtmyδ /aβdmeːθ/)
+    xto: ["𑀧𑀭𑁆𑀓𑀭𑁆", "pərkər"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Tocharian A 'long' (81-97-1) "long | xto | pärkär | phonemic prkr / pɨrkɨr" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row rule: ä = ə written with the bare akṣara, as in 𑀢𑀭𑁆𑀓𑀭𑁆 /tərkər/
+    txb: ["𑀧𑀭𑁆𑀓𑀭𑁂", "pərkare"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Tocharian B 'long' (82-97-1) "long | txb | pärkare | phonemic pərˈkəre / pɨrˈkəre" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration: ä = ə (𑀲𑀮𑁆𑀧𑁆 /səlp/), a = a, e = e; stress not marked in the row
+    orv: ["дългъ", "dŭlɡŭ"],  // en.wiktionary (Derksen EDSIL 133), East Slavic descendants adj. 'long' ... Descendants: East Slavic: > Russian до́лгий, Ukrainian до́вгий" IPA: Row letter-for-letter reading: ъ = ŭ (китъ /kitŭ/, добръ /dobrŭ/)
+    kgg: ["ləŋka", "ləŋka"],  // en.wiktionary Appendix:Kusunda word list (Watters 2006) "ləŋka, ləŋkəi || adj. || long (Aaley & Bodt: 120 | long | lɐŋ | second syllable uncertain)" https://en.wiktionary.org/wiki/Appendix:Kusunda_word_list; IPA: Watters phonemic transcription
   }
 };

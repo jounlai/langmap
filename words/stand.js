@@ -647,6 +647,10 @@ WORDS.stand = {
     ybe: "tur",
     ame: "plain",
     hop: "plain",
+    vi_mid: "plain",
+    he_mis: "plain",
+    arc: "plain",
+    es_sgl: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1251,5 +1255,9 @@ WORDS.stand = {
     ybe: ["tur", "tur"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur stand: tur" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem like the row (ji, ič)
     ame: ["t̃eñets", "tʲeɲets"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' stand: tʲeɲets" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ñ=ɲ, ch=tʃ, ll=ʎ, sh=ʃ, t̃=tʲ, p̃=pʲ)
     hop: ["wunu", "wɨnɨ"],  // Miller 1967/1988 via Wheeler 2014 / Miller 1984 (lexibank wheelerutoaztecan, utoaztecan) "Hopi stand: wí̵nɨ (Miller 1984); Orayvi Hopi wɯnɯ" https://github.com/lexibank/wheelerutoaztecan; IPA: Hopi orthography u=ɨ as in the row (puuwi /pɨːwi/)
+    vi_mid: ["đứng", "ɗɨŋ˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "đứng: estar em pè: stare ... đứng lại: parar: subsistere ... đứng lên"; translation: "ĐỨNG : Đứng. Đứng lại"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row-regular: đ = ɗ (đen ɗɛn˧), ư = ɨ (tlứng tlɨŋ˧˥), sắc ˧˥
+    he_mis: ["עומד", "ʕomed"],  // Mishnah, Berakhot 5:1 and Pirkei Avot 1:2 (Sefaria, vocalized text) "אֵין עוֹמְדִין לְהִתְפַּלֵּל אֶלָּא מִתּוֹךְ כֹּבֶד רֹאשׁ (Ber. 5:1); הָעוֹלָם עוֹמֵד (Avot 1:2)" https://www.sefaria.org/Mishnah_Berakhot.5.1; IPA: Vocalized participle עוֹמֵד; ע = ʕ as in the row (עוף ʕof)
+    arc: ["קָם", "qaːm"],  // Comprehensive Aramaic Lexicon (CAL), lemma qwm V "qwm (a/u) vb. to rise; to stand; to last ... to stand, to be raised up — Common Aramaic; Dan 7:16 קִרְבֵת עַל־חַד מִן־קָאֲמַיָּא" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: G-stem 3ms perfect qām, the citation form the row uses for verbs (מִית miːθ, אֲתָא ʔaθaː)
+    es_sgl: ["estar en pie", "esˈtaɾ en ˈpje"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "y, aunque él quisiera sentarse y ponerse en la silla, no podía sino estar en pie; Sentóse don Quijote, y quedábase Sancho en pie" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular orthography (like the modern es cell estar de pie /esˈtaɾ ðe ˈpje/, with the period preposition en)
   }
 };

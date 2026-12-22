@@ -666,6 +666,8 @@ WORDS.kiss = {
     alt: "sound",
     bnn: "plain",
     mch: "plain",
+    cmg: "plain",
+    pi: "sound",
   },
 
   routes: {
@@ -1264,6 +1266,8 @@ WORDS.kiss = {
         alt: "op",
         bnn: "plain",
         mch: "plain",
+        cmg: "plain",
+        pi: "cumb",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1869,5 +1873,7 @@ WORDS.kiss = {
     alt: ["ӧбӧр", "øˈbør"],  // English Wiktionary Southern Altai entry (kaikki.org extract) "ӧбӧр (verb): to kiss" IPA: regular Altai Cyrillic verb stem like the row's ичер /iˈtʃer, final stress as in row
     bnn: ["mapasupsup", "mapasupsup"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "mapasupsup | 郡群布農語 | root supsup | 親吻 (also pasupsup 親吻)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
     mch: ["sumaa", "sumaː"],  // en.wiktionary sumaa (Ye'kwana) via kaikki.org "sumaa (verb) :: to kiss | to breastfeed from, to suck ; [sumaː]" https://en.wiktionary.org/wiki/sumaa; IPA: pronunciation stated
+    cmg: ["ᠦᠨᠦᠰ-", "ynys-"],  // English Wiktionary үнсэх (Mongolian), script form ᠦᠨᠦᠰᠬᠦ "{{mn-verb|ᠦᠨᠦᠰᠬᠦ}} # to kiss" IPA: Script form ünüskü less the infinitive -kü, stem with a hyphen as the row cites verbs; ü written y
+    pi: ["चुम्बति", "tʃumbati"],  // PTS Pali-English Dictionary p.270 (via DSAL) "Cumbati [Sk. cumbati. Dhtp 197 defines as "vadana-saŋyoge"] to kiss J ii. 193; v. 328; vi. 291, 344; VvA 260." https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=cumbati&searchhws=yes; IPA: Regular Pali spelling; c = tʃ as in the row (तच tatʃa); 3sg present as the row cites verbs (खादति)
   },
 };

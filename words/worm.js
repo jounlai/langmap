@@ -613,6 +613,8 @@ WORDS.worm = {
     yux: "plain",
     yuy: "plain",
     ame: "plain",
+    txb: "plain",
+    sog: "kwrmis",
   },
   family2: {
     pt_br: "wrmis",
@@ -1196,5 +1198,7 @@ WORDS.worm = {
     yux: ["көдьэ", "kœdʒe"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir worm: köďe [kœd͡ʒe]; keliďə" https://github.com/lexibank/northeuralex; IPA: NELex IPA; Latin transliteration written in the row's Cyrillic
     yuy: ["xoroxʁui", "χoroχʁui"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur worm: xoroxGui" https://github.com/lexibank/robbeetstriangulation; IPA: G=ʁ, x=χ as in the row
     ame: ["ollochare", "oʎotʃaɾe"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' worm: oʎot͡ʃaɾe" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ll=ʎ, ch=tʃ)
+    txb: ["𑀬𑁂𑀮𑁆", "jel"],  // IE-CoR (Heggarty et al. 2023), Tocharian B 'worm' "yel | yel | jelə" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration yel, y = j as the row (𑀬𑁄𑀓𑁆 jok); final virama like jok
+    sog: ["qyrmy", "kirmi"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'worm' "kirmi | ki˞mi | qyrmy | rhotacised vowel" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR form kirmi (written r kept instead of the rhotacised-vowel mark)
   }
 };

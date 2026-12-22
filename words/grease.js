@@ -592,6 +592,16 @@ WORDS.grease = {
     ssf: "plain",
     ybe: "plain",
     mjg: "plain",
+    pura: "plain",
+    pban: "makuta",
+    p_viet: "meh",
+    zh_han: "plain",
+    ja_kanbun: "plain",
+    h_vedic: "plain",
+    pmh: "plain",
+    fro: "crassus",
+    txg: "plain",
+    xct_litpr: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1158,5 +1168,15 @@ WORDS.grease = {
     ssf: ["lhimash", "ɬimaʃ"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "lhimash 油，油脂，脂肪" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (lh=ɬ, sh=ʃ)
     ybe: ["tönaχ", "tønaχ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "fat (n.)=tö(y)naχ" https://github.com/lexibank/robbeetstriangulation; IPA: phonemic source transcription
     mjg: ["ooku", "oːku"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "fat (n.)=ooku" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule
+    pura: ["*waje", "waje"],  // en.Wiktionary Reconstruction:Proto-Uralic/waje (citing Aikio 2012, UEW, HPUL) "*waje Noun: 1. fat, grease 2. ? butter. Traditionally reconstructed as *woje (UEW) ... Descendants: Hungarian vaj, Proto-Finnic *voi, Proto-Sami *vuojë" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/waje; IPA: Row copies the reconstruction letters (*wete /wete)
+    pban: ["*màkútà", "màkútà"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 2138 (via en.Wiktionary Reconstruction:Proto-Bantu/màkútà) "*màkútà class 6: oil; fat. Descendants: Swahili mafuta, Bemba mafuta, Chichewa mafuta, Shona mafuta. Ref. BLR 2138" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/màkútà; IPA: Row copies BLR notation with class prefix and tones (*mʊ̀jánà /mʊ̀jánà)
+    p_viet: ["*məh", "məh"],  // en.Wiktionary, Vietnamese mỡ, etymology "mỡ (Etymology 1): From Proto-Vietic *məh. # fat as part of flesh, or grease" https://en.wiktionary.org/wiki/mỡ; IPA: Row copies Proto-Vietic notation
+    zh_han: ["脂", "kjǝj"],  // StarLing Chinese characters database (bigchina, S. Starostin) "Character: 脂 ... Western Han Chinese: kjǝj; Eastern Han Chinese: kjǝj; Middle Chinese: ći; English meaning: fat, grease" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina&text_character=脂; IPA: Starostin Eastern Han reading as in the row; 脂 matches the och row
+    ja_kanbun: ["脂", "abɯɾa"],  // 普及版 字通 (kotobank) 「脂」 古辞書の訓; デジタル大辞泉 漢字項目 "[字訓] あぶら … [訓義] 1. あぶら、あぶらのかたまり … [古辞書の訓]〔和名抄〕脂 阿布良（あぶら）〔名義抄〕脂 アブラ; 動物性のあぶら" https://kotobank.jp/word/脂; IPA: Kun reading あぶら in modern pronunciation (ɯ, ɾ as in the row)
+    h_vedic: ["मेदः", "méːdɐɦ"],  // Monier-Williams Sanskrit-English Dictionary (Cologne, accented), s.v. médas "médas n. fat, marrow, lymph (as one of the 7 Dhātus …), RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=medas&filter=roman&accent=yes; IPA: Nom. sg. of the neuter s-stem; MW accent on the first syllable; e long (eː) and visarga ɦ as in the row's ɕr̩ɳóːti, stɐ́nɐɦ
+    pmh: ["वसा", "ʋasaː"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 752 (DSAL) "वसा vasā स्त्री वसा १ शरीरस्थ धातु-विशेष; 'मेयवसामंस—' (पणह १, १; णाया १, १२) २ भेद, चरबी (आचा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=वसा&searchhws=yes; IPA: v = ʋ as in णवणीअ /ɳaʋaɳiːa/; ā = aː
+    fro: ["craisse", "ˈkrai̯sə"],  // en.Wiktionary Old French craisse (ref. DEAF) "craisse (alt. craesse, cresse, graisse …) f. # fat. From Vulgar Latin *crassia. Descendants: French graisse" https://en.wiktionary.org/wiki/craisse; IPA: Old French diphthong ai kept as in the row's froit /froi̯t/; final e = ə as in mere /ˈmɛrə/
+    txg: ["𗃄", "ljwɨ˧˥"],  // en.Wiktionary 𗃄 (Tangut), Gong Hwang-cherng / Li Fanwen 2008 readings; Li Fanwen 2012 Concise Xia-Han Dictionary no. 2989 "Pronunciation (Gong Hwang-cherng): *ljwɨ²; (Li Fanwen 2008): *ljwɨ². Definitions: fat; grease. Homophones (Tongyin) A 53B45" https://en.wiktionary.org/wiki/𗃄; IPA: Gong reading, tone 2 written ˧˥ as in the row's 𗋽 /zjɨr˧˥/
+    xct_litpr: ["ཚིལ", "tsʰil"],  // en.Wiktionary ཚིལ (Tibetan) "ཚིལ (tshil): From Proto-Sino-Tibetan *tsil 'fat'. # fat; grease; suet. IPA /*t͡sʰil/" https://en.wiktionary.org/wiki/ཚིལ; IPA: Wiktionary's classical reading /tsʰil/, final consonant kept as in the row's ཕྱེ་མ་ལེབ /tɕʰe ma lep/
   }
 };

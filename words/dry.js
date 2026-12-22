@@ -662,6 +662,9 @@ WORDS.dry = {
     nuf: "plain",
     bm: "plain",
     eve: "plain",
+    vi_mid: "ku",
+    cmg: "plain",
+    ptrk: "kuru",
   },
   family2: {
     acw: "nashif",
@@ -1293,5 +1296,8 @@ WORDS.dry = {
     nuf: ["zyi31ɑ31", "zyi˧˩ɑ˧˩"],  // Sun 1991 (lexibank suntb), Nusu (Bijiang) "dry=zyi³¹ɑ³¹" https://github.com/lexibank/suntb; IPA: stated in source; row notation
     bm: ["jalan", "dʒalan"],  // Bamadaba (Vydrin et al.) "jàlan adj. 1 • sec." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography (j = dʒ as in row ji /dʒi)
     eve: ["илэӈ", "iləŋ"],  // English Wiktionary, Even илэӈ; Robbeets et al. 2021 Even ileŋ "илэӈ adj: dry" https://en.wiktionary.org/wiki/%D0%B8%D0%BB%D1%8D%D3%88; IPA: row Cyrillic rule (э=ə)
+    vi_mid: ["khô", "xo˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (1991 translation section) ""KHÔ : Khô. Cá khô : Cá khô. Phơi làm khô : Làm khô, phơi khô vật gì để giữ lại ... Cây khô"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: kh = x (khói xɔj˧˥), ô = o, ngang tone ˧
+    cmg: ["ᠬᠠᠭᠤᠷᠠᠢ", "qaɣurai"],  // Wiktionary Module:Swadesh/data/cmg no. 195 (dry); Wiktionary хуурай (Mongolian) # dry "m[195] = {{term = "ᠬᠠᠭᠤᠷᠠᠢ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/cmg; IPA: Transliteration qaγurai; row writes ᠬ before back vowels as q and final ᠠᠢ as ai (ᠨᠣᠬᠠᠢ noqai, ᠲᠣᠯᠤᠭᠠᠢ toluɣai)
+    ptrk: ["*kūrïg", "kuːrɯɣ"],  // English Wiktionary Reconstruction:Proto-Turkic/kūrïg (ref. Tekin 1976); Swadesh trk-pro no. 195 *kūrïk "From *kūrï- 'to become dry' + *-g ... Adjective # dry" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/kūrïg; IPA: Reconstruction notation; ū = uː, ï = ɯ, final back -g = ɣ as in the row (*adïg adɯɣ, *ulug uluɣ)
   }
 };

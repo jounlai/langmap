@@ -657,6 +657,9 @@ WORDS.breast = {
     nuf: "plain",
     bca: "plain",
     myp: "plain",
+    txb: "psten",
+    xto: "plain",
+    p_viet: "kbuu",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1288,5 +1291,8 @@ WORDS.breast = {
     nuf: ["nɯ55nɯ31", "nɯ˥˥nɯ˧˩"],  // Sun 1991 via lexibank suntb, Nusu (Bijiang), 乳房 "BijiangNusu | breast (乳房) | nɯ⁵⁵nɯ³¹" https://github.com/lexibank/suntb; IPA: Source transcription, row style
     bca: ["pɑ", "pɑ˦˨"],  // Sun 1991 via lexibank suntb, Bai (Jianchuan), 乳房 "JianchuanBai | breast (乳房) | pɑ⁴²" https://github.com/lexibank/suntb; IPA: Source transcription; 42 = ˦˨ as row writes it (tokotɕipʰiɛ /to˦˨…/)
     myp: ["bohóí", "bohóí"],  // fr.wiktionary bohóí (Pirahã), citing Everett 1983 p.360 "'''bohóí''' # (anatomie) Poitrine, sein. Synonyme: bógai" https://fr.wiktionary.org/wiki/bohóí; IPA: Pirahã orthography matches its phonemes here (row páohoi /páohoi/)
+    txb: ["𑀧𑀰𑁆𑀘𑀦𑁂", "pəɕtɕane"],  // English Wiktionary, Tocharian B päścane "päścane — Noun: (anatomy) (dual) breasts (mammary glands). From PIE *pstḗn 'teat, nipple'; compare Sanskrit स्तन" https://en.wiktionary.org/wiki/p%C3%A4%C5%9Bcane; IPA: Transliteration in row style: ä = ə (inherent vowel), śc = ɕtɕ as in the row's 𑀓𑁆𑀭𑁄𑀰𑁆𑀘𑁂 kroɕtɕe; cited in the dual, the only form the source gives
+    xto: ["𑀧𑀰𑁆𑀰𑀁", "pəɕɕəm"],  // English Wiktionary, Tocharian A päśśäṃ "päśśäṃ — Noun: (dual) breasts (mammary glands)" https://en.wiktionary.org/wiki/p%C3%A4%C5%9B%C5%9B%C3%A4%E1%B9%83; IPA: Transliteration in row style: ä = ə, ṃ written with anusvara like the row's 𑀇𑀓𑀁 ikəm; cited in the dual as the source gives it
+    p_viet: ["*k-buːʔ", "k-buːʔ"],  // English Wiktionary, Vietnamese vú, etymology "From Proto-Vietic *k-buːʔ, the prefixed derivative of Proto-Vietic *buːʔ ~ ʔuːʔ 'to suck at breast', from Proto-Austroasiatic *ɓuːʔ 'to suck, to suckle'" https://en.wiktionary.org/wiki/v%C3%BA; IPA: Reconstruction letters with presyllable hyphen, as the row (*k-ləːŋʔ)
   }
 };

@@ -582,6 +582,10 @@ WORDS.full = {
     kim: "tolu",
     ybe: "tolu",
     yuy: "plain",
+    xto: "plain",
+    ave: "plhnos",
+    sog: "plhnos",
+    p_dra: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1121,5 +1125,9 @@ WORDS.full = {
     kim: ["долу", "dolu"],  // Robbeets et al. 2021 dataset: Tofa "Tofa | full | dolu (dolï)" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets transcription; regular Cyrillic (row's stone даш /daʃ/)
     ybe: ["tolo", "tolo"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | full | tolo, tolu" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
     yuy: ["dyyreŋ", "dyːreŋ"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | full | dyyreŋ" https://github.com/lexibank/robbeetstriangulation; IPA: doubled vowel = long (row rule)
+    xto: ["𑀬𑁆𑀧𑀺𑀘𑁆", "jpits"],  // IE-CoR (Heggarty et al., lexibank/iecor forms.csv), Tocharian A, meaning 'full' "Tocharian A | full | ypic | phonemic jpitɕ" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration ypic written the row's way: y=j, and c=ts as in the row's 𑀫𑀸𑀘𑀭𑁆 /maːtsar, 𑀧𑀸𑀘𑀭𑁆 /paːtsar; Brahmi spelled like the row's 𑀬𑁆𑀢𑀸𑀭𑁆 ytār
+    ave: ["𐬞𐬆𐬭𐬆𐬥𐬀", "pərəna"],  // IE-CoR (Heggarty et al.), Avestan: Younger, meaning 'full' "Avestan: Younger | full | pərəna | pərna | 𐬞𐬆𐬭𐬆𐬥𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration style (𐬆 = ə as in the row's 𐬨𐬆𐬭𐬆𐬖𐬀 mərəɣa); native script from the source
+    sog: ["pwrny", "purni"],  // IE-CoR (Heggarty et al.), Sogdian, meaning 'full' "Sogdian | full | purni | pu˞ni | pwrny | rhotacised vowel" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR normalized reading purni (the row writes plain segments, without the rhotic-vowel diacritic)
+    p_dra: ["*niṯ-", "niʈ"],  // English Wiktionary Reconstruction:Proto-Dravidian/niṯ-, citing Krishnamurti (DL) and DED 3682 "*niṯ- verb: to be full. Descendants: Tamil நிறை (niṟai), Malayalam നിറയുക (niṟayuka). References: R:dra:DL; R:dra:DED|3682" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/niṯ-; IPA: Reconstruction notation; ṯ written ʈ following the row's only precedent (*mūnṯu muːnʈu); stem with hyphen as the row's *weḷ- weɭ
   }
 };

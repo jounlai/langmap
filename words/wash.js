@@ -589,6 +589,11 @@ WORDS.wash = {
     dlg: "yu",
     ybe: "yu",
     mjg: "ugiya",
+    pban: "plain",
+    zh_han: "xi",
+    pmh: "dhauvati",
+    xng: "ugiya",
+    cmg: "ugiya",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1146,5 +1151,10 @@ WORDS.wash = {
     dlg: ["һууй", "huːj"],  // English Wiktionary wash translation table (Dolgan һууй, tr. huuy); Robbeets et al. 2021 Dolgan hu:y "Dolgan: һууй (huuy); wash (v.)=hu:y" https://en.wiktionary.org/wiki/wash; IPA: Robbeets transcription hu:y; row verb stems like утуй /uˈtuj
     ybe: ["ju", "ju"],  // Robbeets et al. 2021 Transeurasian basic vocabulary (lexibank robbeetstriangulation), West Yugur "wash (v.)=yu" https://github.com/lexibank/robbeetstriangulation; IPA: source y written j as the row does (star yïltïs→jïltïs, egg oya→oja)
     mjg: ["ghua", "ʁwa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "wash (v.)=ghua" https://github.com/lexibank/robbeetstriangulation; IPA: row Mongghul orthography rule (gh=ʁ, ua=wa as snaghua /snaʁwa)
+    pban: ["*-càmba", "-càmba"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 434 (via en.Wiktionary Reconstruction:Proto-Bantu/-càmba) "*-càmba (infinitive *kʊ̀càmba): 1. to wash 2. to swim. Descendants: Chichewa -samba, Shona -shamba, Zulu -hlamba. Ref. BLR 434" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-càmba; IPA: Row copies BLR notation incl. c and stem hyphen (*-ncè /-ncè)
+    zh_han: ["洗", "sǝ̄́n"],  // StarLing Chinese characters database (bigchina, S. Starostin) "Character: 洗 ... Western Han Chinese: sǝ̄́n; Eastern Han Chinese: sǝ̄́n; Middle Chinese: síej; English meaning: to wash, wash clean" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina&text_character=洗; IPA: Starostin Eastern Han reading as in the row; 洗 matches the och and zh_tang rows
+    pmh: ["धोअ", "dʱoːa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 492 (DSAL) "धोअ dhōa सक धाव् धोना, शुद्ध करना, पखारना। धोएज्जा (आचा)। वकृ. धोयंत (सुपा ८५); धोव = धोअ, धोवइ (स १५७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=धोअ&searchhws=yes; IPA: Verb stem as in the row; dh = dʱ, o long
+    xng: ["ᠤᠭᠢᠶᠠ", "ukija"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *ug- Meaning: to wash; Written Mongolian: ugija-, uguɣa- (L 865: ugija-, ukija-, uɣa-); Middle Mongolian: ukija- (SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=to%20wash&method_meaning=substring; IPA: Script after Lessing's ugija-; IPA from the Secret History form ukija- (row writes Middle Mongol pronunciation, e.g. ᠰᠢᠪᠠᠭᠤᠨ /ʃibaun/)
+    cmg: ["ᠤᠭᠠ-", "uɣa-"],  // en.Wiktionary угаах (Mongolian, script spelling ᠤᠭᠠᠬᠤ); StarLing monget (Lessing 865 uɣa-) "угаах {{mn-verb|ᠤᠭᠠᠬᠤ}} # to wash. From Proto-Mongolic *ugiya-; StarLing: Written Mongolian ugija-, uguɣa- (L 865: ugija-, ukija-, uɣa-)" IPA: Stem of ᠤᠭᠠᠬᠤ with hyphen, γ = ɣ as in the row's ᠤᠭᠤ- /uɣu-/
   }
 };

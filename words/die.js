@@ -700,6 +700,11 @@ WORDS.die = {
     pyu: "plain",
     szy: "acay",
     mjg: "plain",
+    p_viet: "kceet",
+    pmh: "mer",
+    txb: "plain",
+    xng: "plain",
+    cmg: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1372,5 +1377,10 @@ WORDS.die = {
     pyu: ["minatray", "minaʈaj"],  // 原住民族語言線上詞典 (ILRDF), 南王卑南語 "minatray (root -natray) 死亡" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (tr=ʈ as tremekel /ʈəməkəɭ, y=j)
     szy: ["mapatay", "mapataj"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "mapatay 死；過世" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (y=j)
     mjg: ["hugu", "xuɡu"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul (Minhe fugu, hugu) "die (v.)=hugu" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule (h=x as huraa /xuraː)
+    p_viet: ["*k-ceːt", "k-ceːt"],  // en.Wiktionary, Vietnamese chết, etymology "chết: From Proto-Vietic *k-ceːt, from Proto-Austroasiatic *kceːt 'to die'. Doublet of giết 'to kill'" https://en.wiktionary.org/wiki/chết; IPA: Row copies Proto-Vietic notation incl. presyllable hyphen (*k-ləːŋʔ)
+    pmh: ["मर", "mara"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 674 (DSAL) "मर mara अक मृ मरना। मरइ, मरए (हे ४, २३४; भग; उव; महा; षड्)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=मर&searchhws=yes; IPA: Verb stem as the row writes verbs (पिब /piba/, खा /kʰaː/)
+    txb: ["𑀲𑁆𑀭𑀼𑀓𑁆", "sruk"],  // en.Wiktionary Tocharian B sruk-; die translation table "sruk- — Tocharian B verb: to die. (die/translations: Tocharian B: naut-, sruk-)" https://en.wiktionary.org/wiki/sruk-; IPA: Verb root as the row writes verbs (𑀲𑀮𑁆𑀧𑁆 /səlp/, 𑀢𑁆𑀲𑀸𑀓𑁆 /tsaːk/), cluster with virama
+    xng: ["ᠦᠬᠦ", "yky"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *ükü- Meaning: to die; Written Mongolian: ügü- (L 1003: ükü-); Middle Mongolian: ugu- (HY), uku- (SH), ukɛ- (IM), uku- (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=to%20die&method_meaning=substring; IPA: ü = y as in the row's ᠲᠦᠯᠡ /tyle/; verb stem without hyphen as the row writes ᠢᠳᠡ /ide/
+    cmg: ["ᠦᠬᠦ-", "yky-"],  // StarLing Mongolic etymology database (monget), citing Lessing p. 1003 "Proto-Mongolian: *ükü- Meaning: to die; Written Mongolian: ügü- (L 1003: ükü-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=to%20die&method_meaning=substring; IPA: Verb stem with hyphen as the row writes ᠢᠳᠡ- /ide-/; ü = y as in ᠦᠨᠡᠰᠦ /ynesy/
   }
 };

@@ -1032,6 +1032,7 @@ WORDS.wife = {
     cng: "own",
     ers: "own",
     ame: "own",
+    zh_han: "tuma",
   },
   family2: {
     ht: "own",
@@ -2029,5 +2030,6 @@ WORDS.wife = {
     cng: ["tsɑŋ guaʴ", "tsɑŋ ɡua˞"],  // Sun Hongkai et al. 1991 (lexibank suntb, Mawo Qiang, concept 338 妻子) "338_wife 妻子 — MawoQiang tsɑŋ guaʴ" https://github.com/lexibank/suntb; IPA: source transcription; row writes rhotic ʴ in surface and ˞ in IPA (full khɑʴp /kʰɑ˞p/) and keeps syllable spaces
     ers: ["ziji", "zi˧˧ji˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Ersu "Ersu | wife | zi³³ji⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
     ame: ["chaporets", "tʃapoɾets"],  // lexibank northperulex (Peña 2024): Yanesha' "Yanesha' | wife | t͡ʃapoɾet͡s" https://github.com/lexibank/northperulex; IPA: stated IPA; regular row spelling ch/r/ts
+    zh_han: ["妻", "shǝ̄j"],  // StarLing Chinese characters database (Starostin), Eastern Han Chinese reading "Character: 妻 ... Eastern Han Chinese: shǝ̄j ... English meaning: consort, wife" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E5%A6%BB; IPA: Starostin Eastern Han reading as the row
   },
 };

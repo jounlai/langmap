@@ -993,6 +993,8 @@ WORDS.left = {
     dzg: "plain",
     sg: "plain",
     vo: "plain",
+    zh_han: "pintari",
+    sog: "plain",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1941,5 +1943,7 @@ WORDS.left = {
     dzg: ["anigi", "ànɪ̀ɡɪ́"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "anigi ['ànɪ̀ɡɪ́'] :: gauche"; IPA: Dictionary pronunciation field
     sg: ["tïgatï", "tiɡati"],  // SIL Webonary Sango dictionary "tïgatï :: gauche, main gauche" https://cloud-api.webonary.org/v1/search/entry/sango?text=gauche; IPA: Row rule: tone diacritics dropped
     vo: ["nedetik", "nedeˈtik"],  // Wood, Dictionary of Volapük (1889) "'Nedetik: left; left hand.' / 'Left : nedetik'" https://archive.org/download/dictionaryofvola00woodiala; IPA: Volapük regular orthography, final-syllable stress (row gudik /ɡuˈdik); detik deˈtik stated on vo.wiktionary
+    zh_han: ["左", "cǟ́"],  // StarLing database bigchina (S. Starostin), character 左 "Eastern Han Chinese: cǟ́ ... English meaning: be left (side), be to the left" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&table=0&text_character=左; IPA: StarLing Eastern Han reading, the field the row uses (水 ćwǝ́j)
+    sog: ["sʾpt", "saːpt"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'left' "sāpt | saːpt | sʾpt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
   },
 };

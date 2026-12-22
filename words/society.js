@@ -407,6 +407,7 @@ WORDS.society = {
     rcf: "companion",
     gcf: "companion",
     cab: "plain",
+    gmh: "housemate",
   },
   family2: {
     nl_be: "companion",
@@ -769,6 +770,7 @@ WORDS.society = {
         rcf: "loan",
         gcf: "loan",
         cab: "plain",
+        gmh: "own",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1120,6 +1122,7 @@ WORDS.society = {
         rcf: "societ",
         gcf: "societ",
         cab: "plain",
+        gmh: "gesell",
       },
       routes: {
         societ: {"color":"#dc2626","emoji":"🏛️","en":"Latin societās or its base socius 'companion' (society, sociedad, sòisealtas)","ja":"ラテン語 societās、またはそのもとの socius「仲間」（society、sociedad、sòisealtas）","ko":"라틴어 societās 또는 그 바탕인 socius '동료' (society, sociedad, sòisealtas)","zh":"拉丁语 societās 或其词根 socius“同伴”（society、sociedad、sòisealtas）","yue":"拉丁文 societās，或者佢嘅詞根 socius「同伴」（society、sociedad、sòisealtas）","vi":"tiếng Latin societās hoặc gốc của nó, socius 'bạn đồng hành' (society, sociedad, sòisealtas)","th":"ละติน societās หรือคำต้นทาง socius 'เพื่อนพ้อง' (society, sociedad, sòisealtas)","id":"Latin societās atau kata dasarnya socius 'kawan' (society, sociedad, sòisealtas)","hi":"लैटिन societās या उसका मूल socius 'साथी' (society, sociedad, sòisealtas)","de":"lateinisch societās oder dessen Grundwort socius „Gefährte“ (society, sociedad, sòisealtas)","fr":"latin societās ou sa base socius « compagnon » (society, sociedad, sòisealtas)","it":"latino societās o la sua base socius «compagno» (society, sociedad, sòisealtas)","es":"latín societās o su base socius «compañero» (society, sociedad, sòisealtas)","pt":"latim societās ou a sua base socius «companheiro» (society, sociedad, sòisealtas)","ru":"латинское societās или его основа socius «товарищ» (society, sociedad, sòisealtas)","uk":"латинське societās або його основа socius «товариш» (society, sociedad, sòisealtas)","ar":"اللاتينية societās أو أصلها socius «رفيق» (society، sociedad، sòisealtas)","he":"societās הלטינית או הבסיס שלה socius „חבר” (society, sociedad, sòisealtas)","sw":"Kilatini societās au shina lake socius 'mwenzi' (society, sociedad, sòisealtas)"},
@@ -1476,5 +1479,6 @@ WORDS.society = {
     rcf: ["sosiyété", "sosijete"],  // Georges Soubou (ZORZ), Lexique kréol ansanm bann mo kouran, letter S "Sosiyété — Society. Gesellschaft. Società. Sociedad. La société." http://zorz.free.fr/Soubou/lettres.htm; IPA: phonemic orthography
     gcf: ["sosyété", "sosjete"],  // French Wiktionary 'société', translation table sense 1 "Assemblage d’hommes qui sont unis par la nature ou par des lois ... * Créole guadeloupéen : sosyété" https://fr.wiktionary.org/wiki/société; IPA: phonemic orthography
     cab: ["mutuduaü", "mutudwaɨ"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 262 "society, n. — mutuduaü (mu-tu-duaü), n. — sociedad, n.; social, adj. mutuhabu" https://archive.org/details/garudia; IPA: ü = ɨ; the source gives duaü as one syllable (u before a = w). The page image confirms ü
+    gmh: ["geselleschaft", "ɡəˈsɛləʃaft"],  // Lexer, Mittelhochdeutsches Handwörterbuch (Wörterbuchnetz), s.v. ge-selle-schaft stf. (1,910) "ge-selle-schaft stf. ... vereinigung mehrerer, gesellschaft, genossenschaft (zunft)" https://woerterbuchnetz.de/?sigle=Lexer&lemid=G02934; IPA: Row spelling rules: ge- = ɡə (gegrüezet ɡəˈɡryːətsət), e = ɛ (geben ˈɡɛbən), single l as boumwolle ˈbou̯mwolə, sch = ʃ
   }
 };

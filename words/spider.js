@@ -925,6 +925,7 @@ WORDS.spider = {
     lhu: "plain",
     crk: "plain",
     szy: "kakatu",
+    cu: "pauk",
   },
   routes: {
     spin: {"color":"#059669","emoji":"🧶","en":"a spinner (Spinne, spider, örümcek)","ja":"「紡ぐもの」 (Spinne, spider, örümcek)","ko":"'잣는 것' (Spinne, spider, örümcek)","zh":"“纺丝者” (Spinne, spider, örümcek)","yue":"「紡絲嘅」 (Spinne, spider, örümcek)","vi":"\"kẻ kéo tơ\" (Spinne, spider, örümcek)","th":"\"ผู้ปั่นด้าย\" (Spinne, spider, örümcek)","id":"\"pemintal\" (Spinne, spider, örümcek)","hi":"\"कातने वाला\" (Spinne, spider, örümcek)","de":"„Spinner“ (Spinne, spider, örümcek)","fr":"« fileur » (Spinne, spider, örümcek)","it":"«filatore» (Spinne, spider, örümcek)","es":"«hilandero» (Spinne, spider, örümcek)","pt":"«fiandeiro» (Spinne, spider, örümcek)","ru":"«прядильщик» (Spinne, spider, örümcek)","uk":"«прядильник» (Spinne, spider, örümcek)","ar":"«الغازل» (Spinne, spider, örümcek)","he":"\"הטווה\" (Spinne, spider, örümcek)","sw":"\"msokotaji\" (Spinne, spider, örümcek)"},
@@ -1804,5 +1805,6 @@ WORDS.spider = {
     lhu: ["a-qō-a-qá-pe", "aqȍaqápe"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | spider | ᴀ³³qo¹¹ᴀ³³qᴀ³⁵pe³³" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs (33 unmarked, 11 macron in spelling and double grave in IPA, 35 acute). Sun's ᴀ is written a.
     crk: ["ᐊᐱᐦᑫᐢ", "apihkeːs"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "apihkês … RapidWords categories: Spider (1.6.1.8) … NA-1 … apihkês- … -apihkêsim- spider CW Cree: Words" https://itwewina.altlab.app/search?q=apihk%C3%AAs; IPA: SRO→IPA as in the row (ê = eː). Syllabics from the itwêwina display.
     szy: ["kakatu", "kakatu"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "kakatu 蜘蛛" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
+    cu: ["паѫкъ", "paɔ̃kŭ"],  // English Wiktionary descendants "South Slavic: Old Church Slavonic: Cyrillic: паѭкъ, паѫкъ; Glagolitic: ⱂⰰⱘⰽⱏ (also Old East Slavic паѫкъ, паукъ); OCS паѫчина 'cobweb' (GORAZD)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/pa%C7%ABk%D1%8A; IPA: Row rule ѫ = ɔ̃ (кѫсати kɔ̃sati), ъ = ŭ (великъ velikŭ)
   },
 };

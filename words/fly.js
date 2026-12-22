@@ -663,6 +663,7 @@ WORDS.fly = {
     yux: "plain",
     dlg: "plain",
     ame: "plain",
+    sog: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1294,5 +1295,6 @@ WORDS.fly = {
     yux: ["мэрэ-", "mere"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir fly: mere- [mere]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; stem with hyphen like the row's verbs
     dlg: ["көт", "køt"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan fly: köt" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem
     ame: ["aneñets", "aneɲets"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' fly: aneɲets" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ñ=ɲ, ch=tʃ, ll=ʎ, sh=ʃ, t̃=tʲ, p̃=pʲ)
+    sog: ["frwz-", "frawaz"],  // IE-CoR (lexibank/iecor), Sogdian, 'fly (verb)' "frawazti | phonemic frau̯azti | native frwzty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form less the 3sg ending -ti; stem with a hyphen as the row cites verbs (xwr- xwar, pcs- patʃas); u̯ written w
   }
 };

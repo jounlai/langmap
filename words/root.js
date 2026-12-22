@@ -715,6 +715,14 @@ WORDS.root = {
     gld: "plain",
     dlg: "plain",
     cjs: "plain",
+    zh_han: "gen",
+    cmg: "plain",
+    sog: "plain",
+    xto: "plain",
+    ave: "plain",
+    gmy: "plain",
+    phn: "surs",
+    ja_kanbun: "gen",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1400,5 +1408,13 @@ WORDS.root = {
     gld: ["дачан", "datʃan"],  // Wiktionary Nanai entry дачан "дачан (dačan): root; from Proto-Tungusic *daga" IPA: stated transliteration dačan; row Cyrillic rule as in курбэнчу)
     dlg: ["һилис", "hilis"],  // lexibank rob, Dolgan "Dolgan root: hilis"; IPA: source transcription
     cjs: ["тазыл", "tazɯl"],  // lexibank rob, Shor "Shor root: tazïl (also čïltïs)"; IPA: source transcription
+    zh_han: ["根", "kǝ̄n"],  // StarLing Chinese characters database (Starostin), bigchina, 根 "Character: 根 ... Eastern Han Chinese: kǝ̄n ... Middle Chinese: kʌn ... English meaning: root, trunk" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=根; IPA: Starostin's Eastern Han reading as given
+    cmg: ["ᠦᠨᠳᠦᠰᠦ", "yndysy"],  // English Wiktionary үндэс (Mongolian) From Proto-Mongolic *ündüsün ... # root (underground part of a plant)" IPA: Transliteration ündüsü; the row writes ü as y (ᠪᠦᠬᠦ byky, ᠭᠡᠳᠡᠰᠦ ɡedesy)
+    sog: ["wyx", "weːx"],  // IE-CoR (lexibank/iecor), Sogdian, 'root' "wēx | phonemic u̯eːχ | native wyx | reading u̯iːχ is also possible" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; the row writes χ as x (mzyx mazeːx) and u̯ as w (wyš weːʃ)
+    xto: ["𑀢𑁆𑀲𑁆𑀫𑀸𑀭𑁆", "tsmaːr"],  // IE-CoR (lexibank/iecor), Tocharian A, 'root'; Wiktionary Module:Swadesh/data/xto no. 57 "tsmār | phonemic tsmar | Derived from /ʦmā-/ 'grow'; replaced cognate of Toch. B witsako" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration tsmār; ts written 𑀢𑁆𑀲 as in the row (𑀓𑀸𑀢𑁆𑀲𑁆 kaːts, 𑀢𑁆𑀲𑀸𑀓𑁆 tsaːk); ā = aː
+    ave: ["𐬬𐬀𐬭𐬆𐬱𐬀𐬘𐬍", "varəʃadʒiː"],  // IE-CoR (lexibank/iecor), Avestan (Younger), 'root': varəšajī, phonemic u̯arʃad͜ʒiː, native 𐬬𐬀𐬭𐬆𐬱𐬀𐬘𐬍 "varəšajī | phonemic u̯arʃad͜ʒiː | native 𐬬𐬀𐬭𐬆𐬱𐬀𐬘𐬍 | compound "what gives life to the tree"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, with 𐬆 written ə as in the row (𐬨𐬆𐬭𐬆𐬖𐬀 mərəɣa); the word is literally a compound, as IE-CoR notes [verifier: IE-CoR varəšajī / u̯arʃad͜ʒiː / 𐬬𐬀𐬭𐬆𐬱𐬀𐬘𐬍 confirmed, but the row writes 𐬬 as v, not w (𐬬𐬀𐬭𐬆𐬱𐬀 varəʃa, 𐬬𐬁𐬭𐬀 vaːra)]
+    gmy: ["𐀹𐀪𐀼", "wridza"],  // IE-CoR (lexibank/iecor), Mycenaean Greek, 'root' (KN Od 2026.1; DMic.) "wi-ri-za | phonemic u̯rídza | native 𐀹𐀪𐀼 | N.sg. in KN Od 2026.1. See DMic. for full range of attestations." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; u̯ written w; no accent, as in the row (pantes, patɛːr)
+    phn: ["𐤔𐤓𐤔", "ʃurʃ"],  // English Wiktionary 𐤔𐤓𐤔 (Phoenician), citing DNWSI p.1195 šrš₂, Krahmalkov PPD p.482, Tomback p.332 "From Proto-Semitic *šurš-. IPA /ʃʊɾʃ/ ... Noun ts=šurš # root" https://en.wiktionary.org/wiki/𐤔𐤓𐤔; IPA: Wiktionary transcription šurš; written in the row's simple style (ʔakal, ʔeʃ)
+    ja_kanbun: ["根", "ne"],  // デジタル大辞泉 (kotobank) ね【根】; kun reading ね of 根 "ね【根】 １ 維管束植物の基本器官の一。普通は地中にあって、植物体を支え、水・養分を吸収する。" https://kotobank.jp/word/根; IPA: kun reading ね, as the row writes kun readings (水 mizɯ, 母 haha)
   }
 };

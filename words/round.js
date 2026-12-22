@@ -528,6 +528,10 @@ WORDS.round = {
     eve: "plain",
     szy: "plain",
     ssf: "plain",
+    zh_han: "yuan",
+    vi_mid: "glon",
+    ave: "plain",
+    pal: "gird",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -1015,5 +1019,9 @@ WORDS.round = {
     eve: ["мэрэ̄ты", "mərəːtɨ"],  // English Wiktionary, Even мэрэты (head мэрэ̄ты; Tsintsius 1952); Robbeets mereti "мэрэты adj: round" https://en.wiktionary.org/wiki/%D0%BC%D1%8D%D1%80%D1%8D%D1%82%D1%8B; IPA: row Cyrillic rule (э=ə, ы=ɨ as дыл /dɨl) [verifier: Wiktionary's headword has the macron, мэрэ̄ты, and the row writes macrons for long vowels (ме̄вун /meːvun)]
     szy: ["kaymulu", "kajmulu"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "kaymulu 圓 (also sakaymulu, mulu)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (y=j)
     ssf: ["qarimusuz", "qaɾimusuð"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "qarimusuz 圓，球" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (r=ɾ, z=ð)
+    zh_han: ["圓", "wran"],  // StarLing bigchina (S. Starostin), Chinese characters "Character: 圓 ... Western Han Chinese: wran Eastern Han Chinese: wran ... Russian meaning[s]: 1) круг; круглый; окружность" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E5%9C%93; IPA: Eastern Han reading copied from StarLing, the same system the row already uses (水 ćwǝ́j)
+    vi_mid: ["tlòn", "tlɔn˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "tlòn: cousa redonda: rotundus ... một năm tlòn: um anno inteiro"; translation: "TLÒN : Tròn."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: tl cluster as written (tlái tlaːj˧˥), o = ɔ (chó cɔ˧˥), huyền ˨˩
+    ave: ["𐬯𐬐𐬀𐬭𐬆𐬥𐬀", "skarna"],  // IE-CoR (lexibank/iecor), Avestan: Younger, meaning 'round', lexeme 128-130-1 "128-130-1 | skarəna | phonemic skarna | native 𐬯𐬐𐬀𐬭𐬆𐬥𐬀 | Gen. sg. f. skarɛnaiiå" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form
+    pal: ["𐭢𐭫𐭲", "ɡird"],  // IE-CoR (lexibank/iecor), Middle Persian, meaning 'round', lexeme 178-130-1 "178-130-1 | gird | phonemic ɡird | native gyrd | ZP glt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; script is the Zoroastrian Pahlavi spelling glt letter for letter, the same mapping as the row's cold sard [sltʾ] 𐭮𐭫𐭲
   }
 };

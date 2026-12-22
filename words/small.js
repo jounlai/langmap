@@ -703,6 +703,10 @@ WORDS.small = {
     djr: "plain",
     szy: "plain",
     tao: "plain",
+    vi_mid: "plain",
+    cmg: "plain",
+    ave: "plain",
+    sog: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1378,5 +1382,9 @@ WORDS.small = {
     djr: ["nyumukiny", "ɲumukiɲ"],  // Yolŋu Matha Dictionary (CDU); Bowern 2012 (bowernpny), Djambarrpuyngu "nyumukiny — small, little; bowernpny 262_small: nyumukiny" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: regular Yolŋu orthography (ny = ɲ)
     szy: ["adidiʼ", "adidiʔ"],  // 原住民族語言線上詞典 Sakizaya "adidiʼ (root adidiʼ) 小；少；一些" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (ʼ = ʔ: lumeniʼ /luməniʔ)
     tao: ["alikey", "alikəj"],  // 原住民族語言線上詞典 雅美語 "alikey (root likey) 小" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (e = ə: velek /vələk)
+    vi_mid: ["nhỏ", "ɲɔ˧˩˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), 1991 Vietnamese translation (archive.org 'tu-dien-viet-bo-la') "NHỎ: Nhỏ, vụn vặt, nhỏ nhắn, mảnh mai. Nhỏ nho: Rất nhỏ ... / NHỎ: Nhà bé. Thằng nhỏ: Đứa trẻ nhỏ" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: nh = ɲ (row nhà ɲaː˨˩), o = ɔ, hỏi tone ˧˩˧
+    cmg: ["ᠦᠴᠦᠬᠡᠨ", "ytʃyken"],  // StarLing Mongolic etymological database, Proto-Mongolian *öčü-; Lessing p. 629 "*öčü- Meaning: small, little ... Written Mongolian: öčüken, üčüken (L 629)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=small; IPA: Transliteration üčüken: ü = y, č = tʃ (row tʃisun, tʃikin), k = k
+    ave: ["𐬐𐬀𐬯𐬎", "kasu"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'small' "kasu | kasu | kasu | 𐬐𐬀𐬯𐬎 | Gen. sg. kasə̄uš" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic = transliteration
+    sog: ["šnʾq", "ʃnaːk"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'small' "šnāk | ʃnaːk | šnʾq | reconstructed from M/S šnʾk" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
   }
 };

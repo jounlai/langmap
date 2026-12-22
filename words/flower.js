@@ -730,6 +730,9 @@ WORDS.flower = {
     tao: "plain",
     pyu: "plain",
     aau: "plain",
+    zh_han: "hua",
+    xto: "plain",
+    it_dan: "flos",
   },
   family2: {
     ku: "gul",
@@ -1430,5 +1433,8 @@ WORDS.flower = {
     tao: ["savong", "savoŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "花: hana ; savong"; IPA: The row's orthography rule ng→ŋ. The native savong was chosen over hana, a Japanese loan.
     pyu: ["aputr", "apuʈ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "aputr = 花"; IPA: The row's rule tr→ʈ (tremekel /ʈəməkəɭ)
     aau: ["huwhay", "huwhaj"],  // SIL PNG Abau dictionary (Webonary, abau) "huwhay n flower, ornament, art"; IPA: The row's rule y→j
+    zh_han: ["華", "w̥rǟ"],  // StarLing Chinese characters database (Starostin), bigchina, 華 (花 has no Han-period reading in StarLing; 華 is the Han-period character for 'flower') "Character: 華 ... Eastern Han Chinese: w̥rǟ ... Middle Chinese: xwạ ... English meaning: flower, blossom" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=華; IPA: Starostin's Eastern Han reading as given
+    xto: ["𑀧𑁆𑀬𑀸𑀧𑀺", "pjaːpi"],  // IE-CoR (lexibank/iecor), Tocharian A, 'flower'; Wiktionary Module:Swadesh/data/xto no. 59 "pyāpi | phonemic pjapi | Etymology unknown.; Swadesh xto m[59] = pyāpi" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration pyāpi; ā = aː as in the row (𑀫𑀸𑀓𑁆 maːk); Brahmi p+virama+ya conjunct
+    it_dan: ["fiore", "ˈfjore"],  // Dante, Paradiso XXXIII 9 (it.wikisource) "così è germinato questo fiore." https://it.wikisource.org/wiki/Divina_Commedia/Paradiso/Canto_XXXIII; IPA: Regular Italian spelling, ie = je; stress on the first syllable as in the row (acqua ˈakkwa)
   }
 };

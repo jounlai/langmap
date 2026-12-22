@@ -611,6 +611,10 @@ WORDS.sing = {
     qxs: "plain",
     bca: "plain",
     yur: "plain",
+    zh_han: "plain",
+    vi_mid: "haat",
+    cmg: "dawu",
+    ofs: "singwanan",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1183,5 +1187,9 @@ WORDS.sing = {
     qxs: ["ʑo", "ʑo˨˦˩"],  // Sun Hongkai et al. 1991 (lexibank suntb), Taoping Qiang "TaopingQiang 683_sing: ʑo²⁴¹"; IPA: Sun 1991 transcription; 241 → ˨˦˩ as in the row
     bca: ["tɕi", "tɕi˨˩"],  // Sun Hongkai et al. 1991 (lexibank suntb), Jianchuan Bai "JianchuanBai 683_sing: tɕi²¹"; IPA: Sun 1991 transcription. The surface is the same as the row's many (tɕi˥˥), but the tone differs.
     yur: ["ruerowokʼ", "ɹuɹɔwɔkʼ"],  // Wiktionary (Yurok) via kaikki.org "ruerowok' (verb) /ɹuɹɔwɔkʼ/: sing"; IPA: Pronunciation stated in the entry
+    zh_han: ["歌", "kǟ"],  // StarLing Chinese characters database (Starostin), bigchina, 歌 "Character: 歌 ... Eastern Han Chinese: kǟ ... Middle Chinese: kâ ... English meaning: to sing" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=歌; IPA: Starostin's Eastern Han reading as given
+    vi_mid: ["hát", "haːt˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "hát : cantar: canto, as. truiện hát ... đàn hát: tanger e cantar"; translation: "HÁT : Hát. Truiện hát : Truyện hát"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: a = aː, sắc tone on a -t syllable ˧˥ (cát kaːt˧˥)
+    cmg: ["ᠳᠠᠭᠤᠯᠠ-", "daɣula-"],  // Wiktionary Module:Swadesh/data/cmg no. 141; English Wiktionary дуулах (Mongolian), inherited from Classical Mongolian "Swadesh cmg m[141] = ᠳᠠᠭᠤᠯᠠᠬᠤ; дуулах: # to sing ... inherited from Classical Mongolian ..., from Proto-Mongolic *daxula-" https://en.wiktionary.org/wiki/Module:Swadesh/data/cmg; IPA: Transliteration daγula(qu); stem with a hyphen; ɣ as in the row (ᠲᠣᠯᠤᠭᠠᠢ toluɣai)
+    ofs: ["siunga", "ˈsjuŋɡa"],  // Köbler, Altfriesisches Wörterbuch, s.v. siunga "siunga 6, sionga, singa, afries., st. V. (3a): nhd. singen; ne. sing; ... L.: Hh 94b, Rh 1016a" https://www.koeblergerhard.de/afries/afries_s.html; IPA: iu = ju as in the row (fiūr fjuːr), ng = ŋɡ; infinitive as the row (eta)
   }
 };

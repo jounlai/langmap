@@ -857,6 +857,10 @@ WORDS.woman = {
     kdt: "plain",
     hop: "plain",
     bfq: "plain",
+    vi_mid: "plain",
+    xng: "plain",
+    psem: "antat",
+    sog: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1689,5 +1693,9 @@ WORDS.woman = {
     kdt: ["kuj kəpaj", "kuj kəpaj"],  // Peiros (lexibank peirosaustroasiatic), Kui "Kui woman: kuj.N kəpaj.N"; IPA: Peiros phonemic form
     hop: ["wuuti", "wɨːti"],  // Wheeler (wheelerutoaztecan, Orayvi Hopi) + utoaztecan (Hopi) "woman: wū̑ti | momojam (Wheeler); wɨɨti (utoaztecan)"; IPA: Hopi u = ɨ as row
     bfq: ["hennu", "heɳːu"],  // Grierson, Linguistic Survey of India (lexibank lsi), Badaga "Woman: heṇṇu"; IPA: LSI transcription; row writes geminates with ː
+    vi_mid: ["đàn bà", "ɗaːn˨˩ ɓaː˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), 1991 Vietnamese translation (archive.org 'tu-dien-viet-bo-la') "ĐÀN Ô: Đàn ông, đờn ông. Đàn bà: Đàn bà, đờn bà." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: đ = ɗ, b = ɓ (row bà ɓaː˨˩), a = aː, huyền ˨˩
+    xng: ["ᠡᠮᠡ", "eme"],  // StarLing Mongolic etymological database, Proto-Mongolian *eme "*eme Meaning: 1 woman 2 wife ... Middle Mongolian: eme 1, emege (HY 29), emegu'un 2 (HY 30, SH), emä (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=woman; IPA: Transliteration eme read directly, as the row's mother ᠡᠭᠡ eke
+    psem: ["*ʔanṯ-at-", "ʔanθat"],  // StarLing Semitic etymology (Militarev & Kogan), no. 3100 "Proto-Semitic: *ʔant_-at- Meaning: woman. Ugaritic: ʔat_t; Phoenician: ʔšt; Hebrew: ʔiššā; Syrian Aramaic: ʔi(n)tǝt-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fsemham%2fsemet&table=0&text_meaning=woman; IPA: Row convention: ṯ = θ, hyphenated stem, as the row's own *ʔanṯ-at- /ʔanθat (wife)
+    sog: ["ʾync", "iːntʃ"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'woman' "inč | iːnt͜ʃ | ʾync" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic (tie bar dropped as the row's pcs- patʃas)
   }
 };

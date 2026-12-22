@@ -660,6 +660,10 @@ WORDS.hear = {
     tue: "plain",
     agt: "deger",
     kos: "plain",
+    zh_han: "mun",
+    vi_mid: "nge",
+    cmg: "plain",
+    sog: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1290,5 +1294,9 @@ WORDS.hear = {
     tue: ["tʉo", "tɨˈo"],  // Huber & Reed 1992 (lexibank hubercolumbian) + chaconcolumbian, Tuyuca "hear: ti̵ó (both datasets)"; IPA: source accent; row writes ɨ as ʉ and marks stress
     agt: ["mʌdʌngʌg", "mʌdʌŋʌɡ"],  // ABVD (Greenhill, Blust & Gray), Agta (Central Cagayan) "to hear: mʌdʌngʌg"; IPA: ABVD form in row's ʌ notation (mʌgkʌgat /mʌɡkʌɡat)
     kos: ["lohng", "lɔŋ"],  // ABVD, Kusaie (Kosraean) "to hear: lohŋ; lɔŋ"; IPA: ABVD gives phonemic lɔŋ; row oh = ɔ (lohm /lɔm)
+    zh_han: ["聞", "mwǝn"],  // StarLing Chinese characters database (Starostin), bigchina, 聞 "Character: 聞 ... Eastern Han Chinese: mwǝn ... Middle Chinese: mün ... English meaning: to hear; to smell, perceive" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=聞; IPA: Starostin's Eastern Han reading, the system this row uses (灰 m̥ǝ̄j, 大 dhāś)
+    vi_mid: ["nghe", "ŋɛ˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 translation) "facsimile: "nghe: ouvir: audio, is. chẳng nghe: não consentir"; translation: "NGHE : Nghe. Chẳng nghe : Tôi không ưng"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ng = ŋ, e = ɛ (mẹ mɛ), ngang tone ˧ (ăn an˧)
+    cmg: ["ᠰᠣᠨᠤᠰ-", "sonus-"],  // English Wiktionary сонсох (Mongolian), script form ᠰᠣᠨᠤᠰᠬᠤ; Wiktionary Module:Swadesh/data/cmg no. 102 "{{mn-verb|...|ᠰᠣᠨᠤᠰᠬᠤ}} # to hear; Swadesh cmg m[102] = ᠰᠣᠨᠤᠰᠬᠤ" IPA: Transliteration sonus(qu); stem with a hyphen as the row cites verbs (ᠢᠳᠡ- ide-, ᠢᠷᠡ- ire-)
+    sog: ["ptγwš-", "pətɣoːʃ"],  // IE-CoR (lexibank/iecor), Sogdian, 'hear' (Manichaean Sogdian) "pǝtγōšt | phonemic pətɣoːʃt | native ptγwšt | MS" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form less the 3sg ending -t; stem with a hyphen as the row cites verbs
   }
 };

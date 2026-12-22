@@ -756,6 +756,8 @@ WORDS.man = {
     acu: "plain",
     cni: "plain",
     agt: "laki",
+    vi_mid: "plain",
+    xum: "wiros",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1487,5 +1489,7 @@ WORDS.man = {
     acu: ["aishmang", "aiʃmaŋ"],  // NorthPeruLex (lexibank northperulex), Achuar "man (male human): áishmang [a i ʃ m a ŋ]"; IPA: source segments; row writes ŋ as ng (chingki /tʃiŋki)
     cni: ["shirampari", "ʃiɾampaɾi"],  // Amazonian Voices (lexibank amazonianvoices), Asháninka "man: ʃiɾampaɾi"; IPA: source IPA; row spelling sh/r
     agt: ["lʌlʌki", "lʌlʌki"],  // ABVD, Agta (Central Cagayan) "man/male: lʌlʌki"; IPA: ABVD form, row notation
+    vi_mid: ["đàn ou᷃", "ɗaːn˨˩ əwŋ͡m˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "đàn oũ: homem: vir"; translation: "ĐÀN O[ữ] : Đàn ông, đờn ông. Đàn bà : Đàn bà"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row's own de Rhodes spelling of ông as ou᷃ (U+1DC3) with IPA əwŋ͡m, as in east đou᷃ /ɗəwŋ͡m˧/; đàn = ɗaːn˨˩
+    xum: ["uiro", "ˈwiro"],  // IE-CoR (lexibank/iecor), Umbrian, meaning 'man', lexeme 132-99-1 (Iguvine Tables) "uiro | Latin script: uiro (acc.pl., VIa 42, 50, 52, VIb 13, 32, 34, VIIa 17, 30), ueiro (acc.pl. VIa 30, 32, 39)" https://iecor.clld.org/values/132-99-1; IPA: Row-regular: Umbrian u/v = /w/ (nuvis /ˈnuwis/), first-syllable stress; attested inflected form as the row's matrer, persi
   }
 };

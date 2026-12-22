@@ -669,6 +669,9 @@ WORDS.give = {
     bca: "plain",
     bm: "plain",
     pyu: "beray",
+    vi_mid: "cee",
+    xlu: "plain",
+    ave: "deh",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1311,5 +1314,8 @@ WORDS.give = {
     bca: ["sõ", "sõ˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Jianchuan Bai "JianchuanBai 694_give/send/deliver: sõ³³"; IPA: Sun 1991 transcription
     bm: ["di", "di"],  // Wiktionary (Bambara) via kaikki.org "di (verb) [dí]: to give"; IPA: Pronunciation stated in the entry; the row leaves tone unmarked
     pyu: ["beray", "bəraj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "beray = 給 ; berayay ; berayi"; IPA: The row's rules e→ə, y→j
+    vi_mid: ["cho", "cɔ˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR of facsimile) "cho: do, das ... tôi xin cho tôi: da mihi petenti ... chúa ban cho: datum à Rege" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: ch = c (row cha caː˧, chó cɔ˧˥), o = ɔ, level tone ˧
+    xlu: ["piya-", "ˈpija"],  // IE-CoR (Heggarty et al. 2023), Luvian 'give' "pī(i̯a)- / pāi- ... CL pī(i̯a)-, HL piya-. CL also attests a stem pāi-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: HL stem piya- as the row's HL ura- /ˈura; y = j, stress initial as the row
+    ave: ["𐬛𐬀𐬜𐬁", "daðaː"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'give' "daδāiti | daðaːti | 𐬛𐬀𐬜𐬁𐬌𐬙𐬌 | Stem daδā-/daδ-/daθ-, OAv. dadā-/dad-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Present stem daδā- from the source comment (row writes stems: 𐬓𐬀𐬭 xʷar, 𐬞𐬁 paː); δ = ð, ā = aː
   }
 };

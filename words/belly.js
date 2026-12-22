@@ -736,6 +736,9 @@ WORDS.belly = {
     vep: "plain",
     sjd: "coavje",
     mwl: "barriga",
+    zh_han: "hara",
+    sog: "plain",
+    pura: "coavje",
   },
   family2: {
     fkv: "mago",
@@ -1460,5 +1463,8 @@ WORDS.belly = {
     vep: ["vac", "vats"],  // Wiktionary Veps entry vac + Veps Swadesh list "vac (noun): belly; from Proto-Finnic *vacca" https://en.wiktionary.org/wiki/vac; IPA: row orthography rule (Veps c = ts)
     sjd: ["чуэййв", "tʃuejːv"],  // Wiktionary Kildin Sami entry чуэййв + Kildin Swadesh list "чуэййв: stomach; belly (from Proto-Samic *čoavjē)" IPA: row Cyrillic rule as in пуэдтӭ /puedtʲe/, as in ле̄ййп)
     mwl: ["barriga", "baˈriɣɐ"],  // pt.wiktionary barriga (Mirandês) "={{-mwl-}}= {{paroxítona|bar|ri|ga|língua=mwl}}, f # (anatomia) barriga" https://pt.wiktionary.org/wiki/barriga; IPA: Row rule: paroxytone, pretonic a = a (cabeça /kaˈβesɐ/), intervocalic g = ɣ (fuogo /ˈfwoɣu/), final a = ɐ, rr = r
+    zh_han: ["腹", "pǝuk"],  // StarLing database bigchina, character 腹 "Character: 腹 ... Western Han Chinese: pǝuk; Eastern Han Chinese: pǝuk ... English meaning: belly; feeling, instinct" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=腹; IPA: StarLing Eastern Han reading (row field)
+    sog: ["qθʾry", "kθaːreː"],  // IE-CoR (Heggarty et al.), Sogdian, meaning 'belly' "Sogdian | belly | kϑārē | kθaːreː | qθʾry" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; matches the row's long-vowel style (nyk neːk, ʾʾp aːp); surface = the source's native transliteration as the row writes (ʾspʾyt)
+    pura: ["*śowja", "ɕowja"],  // English Wiktionary Reconstruction:Proto-Uralic/śowja (via kaikki.org Proto-Uralic dump) "*śowja noun: belly. Descendants: Proto-Sami *čoavjē; Tundra Nenets тив (ťīv)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/śowja; IPA: Reconstruction notation; ś written ɕ as in the row's *śilmä ɕilmæ, *śüdäme ɕydæme
   }
 };

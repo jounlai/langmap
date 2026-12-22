@@ -647,6 +647,12 @@ WORDS.nail = {
     dlg: "tirngak",
     yuy: "kimusun",
     ybe: "tirngak",
+    p_viet: "plain",
+    zh_han: "plain",
+    sa_edu: "nakha",
+    pmh: "nakha",
+    ofs: "naglaz",
+    it_dan: "unguis",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1263,5 +1269,11 @@ WORDS.nail = {
     dlg: ["тыӈырак", "tɯŋɯrak"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan nail: tïŋïrak (also tarbak)" https://github.com/lexibank/robbeetstriangulation; IPA: /ɯ/, as in the row
     yuy: ["xəməsən", "χəməsən"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur nail: xəməsən" https://github.com/lexibank/robbeetstriangulation; IPA: x=χ
     ybe: ["tarmaq", "tɑrmɑq"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur nail: tarmaḳ, tïrmaḳ, tïrvaḳ" https://github.com/lexibank/robbeetstriangulation; IPA: ḳ=q
+    p_viet: ["*-mɔːŋʔ", "-mɔːŋʔ"],  // en.Wiktionary, Vietnamese móng, etymology "móng: From Proto-Vietic *-mɔːŋʔ 'nail; hoof; claw', from Proto-Mon-Khmer *t₁m(uə)ŋʔ 'nail; claw'. Cognate with Bi mỏng" https://en.wiktionary.org/wiki/móng; IPA: Row copies Proto-Vietic notation, hyphen kept as in *-naŋʔ /-naŋʔ
+    zh_han: ["爪", "c̣ǝ̄́w"],  // StarLing Chinese characters database (bigchina, S. Starostin) "Character: 爪 ... Western Han Chinese: c̣ǝ̄́w; Eastern Han Chinese: c̣ǝ̄́w; Middle Chinese: c̣ạ́w; English meaning: claw" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina&text_character=爪; IPA: Starostin Eastern Han reading as in the row; one word for nail and claw, as in the och/zh_tang rows (爪)
+    sa_edu: ["नखः", "nɐkʰɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), s.v. nakha "nakha m. n. a finger-nail, toe-nail, claw, talon" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: Regular Devanagari reading in the row's style (स्तनः /stɐnɐh/): a = ɐ, kh = kʰ, visarga = h
+    pmh: ["णक्ख", "ɳakːʰa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 378 (DSAL) "णक्ख ṇakkha पुं नख नख, नाखून (हे २, ९९; प्राप्र) — णह is given as a variant: 'णह देखो णक्ख'" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=णक्ख&searchhws=yes; IPA: kkh = kːʰ as in पक्खि /pakːʰi/
+    ofs: ["neil", "neil"],  // G. Köbler, Altfriesisches Wörterbuch, s.v. neil "neil 23, nīl, afries., st. M. (a): nhd. Nagel; ne. nail (N.) … ÜG.: lat. unguis AB (92, 5) … E.: germ. *nagla-" https://www.koeblergerhard.de/afries/afries_n.html; IPA: Spelling read letter by letter as the row does for monosyllables (fiūr /fjuːr/); ei diphthong
+    it_dan: ["unghia", "ˈuŋɡja"],  // Dante, Inferno XXIX (it.wikisource) "e sì traevan giù l'unghie la scabbia … che son quinc'entro, se l'unghia ti basti" https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_XXIX; IPA: Regular Italian reading in the row's style (acqua /ˈakkwa/): n before g = ŋ, gh = ɡ, i before vowel = j
   }
 };

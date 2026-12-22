@@ -737,6 +737,13 @@ WORDS.neck = {
     ybe: "boyin",
     tpy: "plain",
     ame: "plain",
+    vi_mid: "koo",
+    cmg: "kujuxun",
+    xng: "kujuxun",
+    otk: "boyin",
+    ave: "plain",
+    xto: "plain",
+    sog: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1454,5 +1461,12 @@ WORDS.neck = {
     ybe: ["moin", "moin"],  // lexibank rob WestYugur; ABVD moen "neck: moin"; IPA: source transcription
     tpy: ["hot", "hot"],  // IDS Trumai "neck: (ha) hot"; IPA: IDS notation
     ame: ["c̈henopets", "tʂenopets"],  // NorthPeruLex, Yanesha' "neck: tʂenopets"; IPA: IPA from source; c̈h=tʂ (row yoc̈hrets/jotʂɾets)
+    vi_mid: ["cổ", "ko˧˩˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 translation) "cổ: collo ... collum rei; cổ tay: collum manus; cổ chân: collum pedis; cổ áo: collum vestis (1991 tr.: 'CỔ: Cổ của bất cứ vật nào. Thắt cổ ... Cổ tay ... Cổ áo')" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: c = k, ô = o, hỏi tone ˧˩˧ (row bể ɓe˧˩˧, cửa sổ ... ʂo˧˩˧)
+    cmg: ["ᠬᠦᠵᠦᠭᠦᠨ", "kydʒyɡyn"],  // StarLing Mongolic etymological database (Starostin–Dybo–Mudrak), Proto-Mongolian *küǯüɣün; Lessing p. 510 "Meaning: neck ... Written Mongolian: küǯügün, küǯügüü (L 510); Middle Mongolian: kuǯu'un (HY 46)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=neck; IPA: Transliteration küǯügün with the row's values (ü = y as egüle eɡyle, g = ɡ, ǯ = dʒ, č = tʃ)
+    xng: ["ᠬᠦᠵᠦᠭᠦᠨ", "kydʒyyn"],  // StarLing Mongolic etymological database, Proto-Mongolian *küǯüɣün (Middle Mongolian forms) "Middle Mongolian: kuǯu'un (HY 46), guǯu'un (SH), koǯeon (IM), kuǯun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=neck; IPA: Middle Mongol küǯü'ün; the row drops the hiatus mark as in e'ülen → eylen and writes ü = y
+    otk: ["𐰉𐰆𐰖𐰣", "bojɯn"],  // StarLing Turkic etymology (turcet), Proto-Turkic *bōjn (EDT/Clauson) "*bōjn Meaning: neck ... Old Turkic: bojɨn (OUygh.); Karakhanid: bojun, bojɨn (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&table=0&text_meaning=neck; IPA: Old Turkic bojɨn, ɨ = ɯ as the row (bulït bulɯt); runes b¹ o y¹ n¹ with unwritten ɨ as in the row's spellings
+    ave: ["𐬨𐬀𐬥𐬀𐬊𐬚𐬭𐬌", "manaoθriː"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'neck' manaoϑrī "manaoϑrī | manau̯θri | 𐬨𐬀𐬥𐬀𐬊𐬚𐬭𐬌 | neck (ahuric) ... also used in the Frahang ī ōīm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; ϑ = θ [verifier: IE-CoR 'neck' manaoϑrī 𐬨𐬀𐬥𐬀𐬊𐬚𐬭𐬌 is confirmed. The row's majority IPA style follows the transliteration, not the IE-CoR phonemic field: ao kept (ɡaoʃa for ear; v]
+    xto: ["𑀓𑁆𑀜𑀼𑀓𑁆", "kɲuk"],  // IE-CoR (Heggarty et al. 2023), Tocharian A 'neck' "kñuk | kñuk | kɲuk" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; ñ = ɲ; Brahmi conjunct k+ñ from the transliteration as the row does
+    sog: ["γrdʾ", "ɣardaː"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'neck' "γardā | ɣardaː | γrdʾ | ... better attested is M γrδʾ, S γrδʾkh" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
   }
 };

@@ -615,6 +615,10 @@ WORDS.walk = {
     slr: "yori",
     szy: "plain",
     ar_ps: "masha",
+    zh_han: "xing",
+    itl: "plain",
+    pura: "plain",
+    pban: "gend",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1200,5 +1204,9 @@ WORDS.walk = {
     slr: ["yürğüsi", "jyrɣysi"],  // English Wiktionary, Salar yürğüsi "yürğüsi verb: to walk, go; /jyrɣysi/" https://en.wiktionary.org/wiki/y%C3%BCr%C4%9F%C3%BCsi; IPA: stated in source
     szy: ["muculil", "mutsulil"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "muculil (root culil) 走" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (c=ts)
     ar_ps: ["يمشي", "ˈjimʃi"],  // English Wiktionary, South Levantine (Palestinian–Jordanian) Arabic مشى, conjugation table "مشى (maša) to walk; 3sg m subjunctive يمشي (yimši)" https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%89; IPA: Wiktionary romanization of the ajp conjugation; row uses the 3sg imperfect (ياكل, يشرب)
+    zh_han: ["行", "ɡrēŋ"],  // StarLing bigchina, character 行, Eastern Han reading "Character: 行 ... Eastern Han Chinese: grēŋ ... English meaning: to go, march, travel; road; Russian: идти, ходить" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading; same character as the och/zh_tang walk cells
+    itl: ["ӆалэкас", "ɬalekas"],  // NorthEuraLex (Dellert et al. 2020), lexibank/northeuralex, Itelmen 'walk' "itl-757_walk-1 | ӆалэкас | ɬalekas (also 'take a walk'; 'go' is эӆкас)" https://github.com/lexibank/northeuralex; IPA: NELex IPA; -кас citation form as the row (сатокас /satokas/)
+    pura: ["*kulke-", "kulke"],  // en.wiktionary Reconstruction:Proto-Uralic/kulke-, citing UEW "Verb: to go, to walk; to flow ... Descendants: Hungarian halad, Mordvin кольгемс, Proto-Finnic *kulkëdak ... References: UEW" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kulke-; IPA: Row copies the reconstruction, hyphen dropped in IPA (*näke- /næke/)
+    pban: ["*-gènda", "-gènda"],  // en.wiktionary Reconstruction:Proto-Bantu/-gènda, citing Bastin et al., Bantu Lexical Reconstructions 3, no. 1362 "{{bnt-verb}}<ref>BLR 1362</ref> # to walk, to go # to travel. Descendants: Ganda -genda, Kinyarwanda -genda, Zulu -enda" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-gènda; IPA: Row copies BLR notation with tones (*-cɪ̀mba /-cɪ̀mba/)
   }
 };

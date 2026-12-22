@@ -729,6 +729,10 @@ WORDS.child = {
     yux: "plain",
     ame: "plain",
     tue: "plain",
+    p_dra: "plain",
+    p_viet: "plain",
+    ja_kanbun: "plain",
+    pmh: "plain",
   },
   family2: {
     krc: "bala",
@@ -1437,5 +1441,9 @@ WORDS.child = {
     yux: ["өө", "œː"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir child: ȫ [œː]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
     ame: ["chesha", "tʃeʃa"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' child: t͡ʃeʃa" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ch=tʃ, sh=ʃ as in coyaneshaʼ)
     tue: ["wĩbãgʉ̃", "wĩˈbãɡɨ̃"],  // Huber & Reed 1992, Vocabulario comparativo: palabras selectas de lenguas indígenas de Colombia, via lexibank hubercolumbian "Tuyuca child: wĩbã́gĩ̵" https://github.com/lexibank/hubercolumbian; IPA: accent rendered as stress mark like the row (dupu /duˈpu/); ĩ̵ written ʉ̃
+    p_dra: ["*maɣ-", "maɣ"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian: *maɣ1- Meaning: child; Proto-South Dravidian: *maG-; Proto-Telugu: *mag-; Proto-Kolami-Gadba: *mag-; Proto-Gondi-Kui: **maɣ-āṛ; Proto-North Dravidian: *maG-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=child&method_meaning=substring; IPA: Reconstruction copied; StarLing's homonym index 1 dropped; hyphen dropped as in the row
+    p_viet: ["*kɔːn", "kɔːn"],  // en.Wiktionary, Vietnamese con, etymology "con: Inherited from Proto-Vietic *kɔːn, from Proto-Austroasiatic *koan. # child (daughter or son)" https://en.wiktionary.org/wiki/con; IPA: Row copies Proto-Vietic notation
+    ja_kanbun: ["子", "ko"],  // 普及版 字通 (kotobank) 「子」 古辞書の訓; デジタル大辞泉 漢字項目 "［訓］こ ね … 親から生まれたもの。こども; [古辞書の訓]〔名義抄〕子 コ・ミ・タネ … [字形] 象形 幼子の象" https://kotobank.jp/word/子; IPA: Kun reading こ in modern pronunciation
+    pmh: ["डिंभ", "ɖimbʱa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 373 (DSAL) "डिंभ ḍimbha पुंन डिम्भ बालक, बच्चा, शिशु (पाअ; हे १, २०२; महा; सुपा १९)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=डिंभ&searchhws=yes; IPA: ḍ = ɖ; anusvara before bh read m; bh = bʱ
   }
 };

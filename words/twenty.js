@@ -1033,6 +1033,7 @@ WORDS.twenty = {
     bla: "fused",
     drs: "plain",
     thp: "tens",
+    zh_han: "tens",
   },
   family2: {
     ho: "fused",
@@ -2008,5 +2009,6 @@ WORDS.twenty = {
     bla: ["nátsippo", "nátsipːo"],  // Chan, Numeral Systems of the World's Languages: Blackfoot (data Donald Frantz) "20. nátsipːo | 21. nátsipːo niː't͡sikópoto" https://lingweb.eva.mpg.de/channumerals/Blackfoot.htm; IPA: stated transcription; Frantz spelling doubles long consonants as the row's hundred kiipíppo /kiːpípːo/
     drs: ["diddama", "didːama"],  // Chan, Numeral Systems of the World's Languages: Gedeo (data Grover Hudson 1993) "19. tomminaa-sallane | 20. diddama | 21. diddamana-mitte" https://lingweb.eva.mpg.de/channumerals/Gedeo.htm; IPA: row's rule: doubled consonant = long (hundred dhibba /ɗibːa/)
     thp: ["siɬʔúpnekst", "siɬʔupnekst"],  // Chan, Numeral Systems of the World's Languages: Thompson (data M. Dale Kinkade) "20. siɬʔúpnekst" https://lingweb.eva.mpg.de/channumerals/Thompson.htm; IPA: stated transcription; row keeps the accent in surface only (one péyeʔ /pejeʔ/)
+    zh_han: ["二十", "ńǝś ɡjǝp"],  // StarLing database bigchina (S. Starostin), characters 二 and 十 "二 Eastern Han Chinese: ńǝś, English meaning: two; 十 Eastern Han Chinese: gjǝp, English meaning: be ten" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han readings joined, written exactly like the row's n99 九十九 'kǝ́w ɡjǝp kǝ́w' (十 = ɡjǝp)
   },
 };

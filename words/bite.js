@@ -625,6 +625,13 @@ WORDS.bite = {
     eve: "plain",
     tao: "plain",
     aau: "plain",
+    vi_mid: "plain",
+    ko_em: "plain",
+    es_sgl: "mordere",
+    zh_han: "plain",
+    cmg: "plain",
+    xng: "plain",
+    sog: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1207,5 +1214,12 @@ WORDS.bite = {
     eve: ["итмудэй", "iːtmuːdəːj"],  // Wiktionary (Even) via kaikki.org "итмудэй (verb): to bite; form ӣтмӯдэ̄й (ītmūdə̄j)"; IPA: From the long-vowel form given in the entry; the -дэй citation form matches the row (дебдэй)
     tao: ["manongit", "manoŋit"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "manongit = 咬；叮"; IPA: The row's orthography rules: ng→ŋ, e→ə (mitkeh /mitkəh); the actor form matches the row (minom, koman)
     aau: ["peyk", "pejk"],  // SIL PNG Abau dictionary (Webonary, abau) "peyk v bite. Nwoh hane peyk. The dog bites me."; IPA: The row's orthography rule y→j (ey /ej); verb roots as in the row (la, lwon)
+    vi_mid: ["cắn", "kan˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), facsimile + 1991 Vietnamese translation (archive.org 'tu-dien-viet-bo-la', OCR) "căn [cắn]: ... mordeo, es. / căn răng ... stringere dentes" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: c=k, ă=a, sắc tone ˧˥ (row cát kaːt˧˥, răng raŋ˧)
+    ko_em: ["물다", "mulda"],  // 우리말어휘역사사전 (NIKL), 물다 2 "출현 순서: 믈다 > 물다 ... 근대 국어 시기에 ... 원순 모음화에 따라 18세기 이후 '물다'가 나타나 ... 내 ᄒᆞᆫ 덩이 모래를 무니 ≪1765 박통사신석언해 3:45ㄱ≫ (我咬著一塊沙子)" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=1258; IPA: Regular hangul values as the row's 크다 kʰɯda, 주다 tɕuda (ㅜ = u, ㄹ = l before ㄷ)
+    es_sgl: ["morder", "moɾˈðeɾ"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "hombros, morderse los labios, enarcar las cejas ... / él se diera tres puntos en la boca, y aun se mordiera tres veces la lengua" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Infinitive as the row's comer koˈmeɾ; d after r = ð as in row madre ˈmaðɾe
+    zh_han: ["咬", "ŋhrā́w"],  // StarLing database bigchina (S. Starostin), character 咬 "Eastern Han Chinese: ŋhrā́w ... English meaning: to bite [Han]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&table=0&text_character=咬; IPA: StarLing Eastern Han reading, as the row (齧 ŋhiāt is glossed 'gnaw' [LZ], so 咬 marked [Han] is taken)
+    cmg: ["ᠵᠠᠭᠤ-", "dʒaɣu-"],  // StarLing Mongolic etymological database, Proto-Mongolian *ǯaɣu-; Lessing p. 1024 "*ǯaɣu- Meaning: to bite ... Written Mongolian: ǯaɣu- (L 1024); Middle Mongolian: ǯa'u- (SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=bite; IPA: Verb stem with hyphen as the row's ᠢᠳᠡ- ide-, ᠤᠭᠤ- uɣu-; ǯ = dʒ
+    xng: ["ᠵᠠᠭᠤ", "dʒau"],  // StarLing Mongolic etymological database, Proto-Mongolian *ǯaɣu- "Meaning: to bite ... Middle Mongolian: ǯa'u- (SH), ǯa'ū- (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=bite; IPA: Middle Mongol ǯa'u-; the row writes verbs without hyphen and drops ɣ/' (drink ᠤᠭᠤ uu)
+    sog: ["zγʾy-", "zɣaːj"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'bite' "zγʾytw | zɣaːi̯t | zγ'y" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Stem zγʾy (IE-CoR script field) with hyphen as the row's xwr-, pcs-; IPA from IE-CoR phonemic without the -t ending
   }
 };

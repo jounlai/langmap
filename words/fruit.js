@@ -636,6 +636,15 @@ WORDS.fruit = {
     vot: "plain",
     slr: "yemis",
     szy: "plain",
+    zh_han: "guo",
+    vi_mid: "plej",
+    ja_kanbun: "guo",
+    cmg: "yemis",
+    xng: "yemis",
+    sog: "plain",
+    xto: "plain",
+    txb: "plain",
+    pban: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1239,5 +1248,14 @@ WORDS.fruit = {
     vot: ["vilʹlʹõ", "ˈviʎːɑ"],  // Wiktionary (Votic) via kaikki.org "vilʹlʹõ (noun) /ˈviʎːɑ/: grain, cereal; fruit. From Proto-Finnic *vilja"; IPA: Pronunciation stated in the entry
     slr: ["yimiş", "jimiɕ"],  // Wiktionary (Salar) via kaikki.org "yimiş (noun) /jimiɕ/: fruit. Cognate to Turkish yemiş"; IPA: Pronunciation stated in the entry (first variant)
     szy: ["heci", "hətsi"],  // Wiktionary (Sakizaya) via kaikki.org "heci (noun) /hə.ˈt͡si/: fruit (of a plant)"; IPA: Pronunciation stated in the entry; written without stress or tie bar, as in the row (balucuʼ /balutsuʔ)
+    zh_han: ["果", "kwǟ́"],  // StarLing bigchina (S. Starostin) "果 ... Eastern Han Chinese: kwǟ́ ... English meaning : fruit, result" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E6%9E%9C; IPA: StarLing Eastern Han reading, the row's system
+    vi_mid: ["blái", "blaːj˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 Vietnamese translation) "facsimile: "blái: fruta: fructus"; translation: "BLÁI : Quả, trái."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: bl cluster kept as written (blời bləːj˨˩, heart blái tim blaːj˧˥); sắc tone ˧˥
+    ja_kanbun: ["果", "konomi"],  // 普及版 字通 (kotobank), 果 "[字訓] このみ・はたす・はて ... [古辞書の訓] 〔和名抄〕果 日本紀私記に云ふ、古能美（このみ）、俗に久多毛乃（くだもの）と云ふ 〔名義抄〕果 コノミ・クダモノ" https://kotobank.jp/word/%E6%9E%9C; IPA: Old dictionaries' kun このみ, written with the row's modern kun-reading rule
+    cmg: ["ᠵᠢᠮᠢᠰ", "dʒimis"],  // English Wiktionary, Mongolian жимс "From Middle Mongol ᠵᠢᠮᠢᠰ, from Common Turkic *yẹ̄miš ... {{mn-noun|ᠵᠢᠮᠢᠰ}} # fruit" IPA: Script transliteration in the row's style (ᠵ = dʒ)
+    xng: ["ᠵᠢᠮᠢᠰ", "dʒemiʃ"],  // 華夷譯語 (Hua-Yi yiyu, 1389), zh.wikisource; en.wiktionary жимс ""果 者迷失"; Wiktionary жимс: "From Middle Mongol ᠵᠢᠮᠢᠰ, from Common Turkic *yẹ̄miš"" https://zh.wikisource.org/wiki/華夷譯語; IPA: Read from the Chinese transcription 者迷失 je-mi-ši, as the row reads 莎那思 for hear
+    sog: ["bry", "βari"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'fruit', lexeme 271-61-1 "271-61-1 | βari | phonemic βari | native bry | In general mγdy ... is well-attested and perhaps a more generic term than bry, but in C texts this only occurs in adj. derivatives." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form
+    xto: ["𑀑𑀓𑁄", "oko"],  // IE-CoR (lexibank/iecor), Tocharian A, meaning 'fruit', lexeme 81-61-1 "81-61-1 | oko | phonemic oko | Borrowing from Toch. B." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; Brahmi with the independent vowel letter 𑀑 as in the row's 𑀑𑀗𑁆𑀓𑀮𑀫𑁆
+    txb: ["𑀑𑀓𑁄", "oko"],  // IE-CoR (lexibank/iecor), Tocharian B, meaning 'fruit', lexeme 82-61-1 "82-61-1 | oko | phonemic oko" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; Brahmi spelling as in the row (𑀑𑀗𑁆𑀓𑁄𑀮𑁆𑀫𑁄)
+    pban: ["*-bùmá", "-bùmá"],  // Bastin, Coupez, Mumba & Schadeberg, Bantu Lexical Reconstructions 3 (Tervuren), no. 374 "MAIN | 374 | b`um&a (bùmá) | LH | N 7/8 | fruit | A B C D H L" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR3 reconstruction with tones, written stem-only with asterisk as the row (*-nyìná)
   }
 };

@@ -705,6 +705,8 @@ WORDS.come = {
     bca: "plain",
     dlg: "kel",
     myp: "plain",
+    txb: "gwem",
+    xto: "gwem",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1384,5 +1386,7 @@ WORDS.come = {
     bca: ["ɣɯ", "ɣɯ˧˥"],  // Sun 1991 via lexibank suntb, Bai (Jianchuan), 来 "JianchuanBai | come (来) | ɣɯ³⁵" https://github.com/lexibank/suntb; IPA: Source transcription; row's Sun-sourced cells write IPA without tones in surface (fv /fv˦˦/)
     dlg: ["кэл", "kel"],  // en.wiktionary кэл (Dolgan); 'come' translation table "==Dolgan== From Proto-Turkic *kẹl- ... Verb # to come, to arrive # to walk" IPA: Row regular Cyrillic reading (эбэкээ /ebekeː/, verbs as bare stem like өл /øl/)
     myp: ["hoagí", "hoaɡí"],  // fr.wiktionary hoagí (Pirahã), citing Everett 1983 A língua pirahã e a teoria da sintaxe p.358/364 "=== verbe === '''hoagí''' # Venir. (also noun 'fils')" https://fr.wiktionary.org/wiki/hoagí; IPA: Row rule g = ɡ, x = ʔ, tones as acute accents (xigaó /ʔiɡaó/)
+    txb: ["𑀓𑀫𑁆", "kəm"],  // English Wiktionary, Tocharian B käm- (Adams, Dictionary of Tocharian B) "käm- — Verb: to come. From Proto-Tocharian *kʷäm-, from PIE *gʷem-, also the ultimate source of come; preterite śem 'came'" https://en.wiktionary.org/wiki/k%C3%A4m-; IPA: Row cites verb roots (𑀲𑀮𑁆𑀧𑁆 səlp for sälp-, 𑀬𑁄𑀓𑁆 jok); ä written with the inherent vowel, IPA ə as the row
+    xto: ["𑀓𑀼𑀫𑁆", "kum"],  // English Wiktionary, Tocharian A kum- "kum- — Verb: to come. From Proto-Tocharian *kʷäm-, from PIE *gʷem-; compare Tocharian B käm-. Synonyms: käm-" https://en.wiktionary.org/wiki/kum-; IPA: Row cites verb roots (𑀰𑀯𑁆 ɕəw for śäw-, 𑀲𑀮𑁆𑀧𑁆 səlp); transliteration read directly
   }
 };

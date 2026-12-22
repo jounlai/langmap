@@ -706,6 +706,10 @@ WORDS.kill = {
     ssf: "patay",
     ybe: "oltur",
     mjg: "plain",
+    sog: "plain",
+    ave: "plain",
+    pban: "plain",
+    ofs: "daudijan",
   },
   family2: {
     enm: "kill",
@@ -1391,5 +1395,9 @@ WORDS.kill = {
     ssf: ["kmaipathay", "kmaipaθaj"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "kmaipathay 殺" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (th=θ as ruthun /ɾuθun, y=j)
     ybe: ["julur", "julur"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "kill (v.)=yulur, (yulïr, yülür, ülür)" https://github.com/lexibank/robbeetstriangulation; IPA: source y written j as in row
     mjg: ["ala", "ala"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "kill (v.)=ala" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule
+    sog: ["ptxwʾy-", "pətxwaːj"],  // IE-CoR (lexibank/iecor), Sogdian, 'kill' (Buddhist Sogdian) "pǝtxwāyt | phonemic pətxʷaːi̯t | native ptxwʾyt | BS" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form less the 3sg ending -t; xʷ written xw as in the row (xwr- xwar)
+    ave: ["𐬘𐬀𐬥", "dʒan"],  // IE-CoR (lexibank/iecor), Avestan (Younger), 'kill' "jaiṇti | phonemic d͜ʒanti | native 𐬘𐬀𐬌𐬧𐬙𐬌 | kill, slay, strike, Stem jan-/ɣn-/ja-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: The row cites verb roots (𐬓𐬀𐬭 xʷar, 𐬞𐬁 paː); stem jan- as IE-CoR states, ǰ = dʒ from IE-CoR's phonemic d͜ʒ
+    pban: ["*-jíta", "-jíta"],  // English Wiktionary Reconstruction:Proto-Bantu/-jíta, citing Bantu Lexical Reconstructions 3 no. 3506 "{{bnt-verb}}<ref>{{R:bnt:BLR|3506}}</ref> # to kill #: synonyms *-jìpa, *-bʊ́da, *-bʊ́daga, *-kóma" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-jíta; IPA: BLR3 notation with tone marks and hyphen, as in the row (eat *-dɪ́a, drink *-nyóa)
+    ofs: ["dēda", "ˈdeːda"],  // Köbler, Altfriesisches Wörterbuch, s.v. dêda* "dêda* 9, dêia (2), dêtha, afries., sw. V. (1): nhd. töten; ne. kill (V.); ... E.: germ. *daudjan ... L.: Hh 14a, Rh 680a" https://www.koeblergerhard.de/afries/afries_d.html; IPA: Köbler's ê is long e, written with a macron as the row does (mōder, fiūr); ē = eː
   }
 };

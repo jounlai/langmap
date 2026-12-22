@@ -723,6 +723,9 @@ WORDS.grass = {
     ie: "herba",
     enf: "plain",
     chr: "plain",
+    zh_han: "cao",
+    ave: "plain",
+    pban: "plain",
   },
   family2: {
     pt: "plain",
@@ -1416,5 +1419,8 @@ WORDS.grass = {
     ie: ["herbe", "ˈherbe"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue g) "GRASS -- herbe (-osi, -ari, -iera), grámine" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_g; IPA: Interlingue regular stress rule (vowel before the last consonant), as in the row's dorse /ˈdorse/
     enf: ["ŋuu", "ŋuu"],  // NorthEuraLex (Dellert 2020) Forest Enets "110_grass: ӈуу /ŋuu/"; IPA: NorthEuraLex IPA; ŋ as in row ŋolyu
     chr: ["ᎦᏄᎸ", "ɡanuːlə̃"],  // en.wiktionary 'ᎦᏄᎸ' (Cherokee) "ᎦᏄᎸ noun 'grass, weed' /kànǔːlə̃/, from Proto-Iroquoian *-nuːɹ-" https://en.wiktionary.org/wiki/ᎦᏄᎸ; IPA: Wiktionary IPA, tones dropped and unaspirated k written ɡ as the row does (cheese ᎨᏒ /ɡesə̃)
+    zh_han: ["草", "shǝ̄́w"],  // StarLing database bigchina (S. Starostin), character 草 "Character: 草 ... Western Han Chinese: shǝ̄́w; Eastern Han Chinese: shǝ̄́w ... English meaning: grass, small plants" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=草; IPA: StarLing Eastern Han reading, the same field the row uses (水 ćwǝ́j)
+    ave: ["𐬬𐬁𐬯𐬙𐬭𐬀", "vaːstra"],  // IE-CoR (Heggarty et al.), Avestan: Younger, meaning 'grass' "Avestan: Younger | grass | vāstra | u̯aːstra | 𐬬𐬁𐬯𐬙𐬭𐬀 | pasture, grass. Used in contrast to "human" food like grain (yauua-)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration style: 𐬬 = v as in 𐬬𐬊𐬵𐬎 vohu, ā = aː as in 𐬁𐬞 aːp
+    pban: ["*bʊ̀jàtí", "bʊ̀jàtí"],  // English Wiktionary Reconstruction:Proto-Bantu/bʊ̀jàtí (via kaikki.org) "*bʊ̀jàtí class 14 (plural *njàtí class 9) noun: grass" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/bʊ̀jàtí; IPA: Reconstruction notation with class prefix, as the row writes nouns (*mʊ̀jánà)
   }
 };

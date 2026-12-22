@@ -614,6 +614,10 @@ WORDS.many = {
     kim: "kop",
     cjs: "kop",
     sms: "managaz",
+    zh_han: "duo",
+    cmg: "plain",
+    es_sgl: "multus",
+    ofs: "polhus",
   },
   family2: {
     sk: "managaz",
@@ -1201,5 +1205,9 @@ WORDS.many = {
     kim: ["көъп", "køʔp"],  // fr.wiktionary көъп (tofalar), adverb "'''көъп''' # Beaucoup." IPA: Row rule ъ = ʔ (иъшті /iʔʃti/), ө = ø
     cjs: ["кӧп", "køp"],  // fr.wiktionary кӧп (shor); ru.wiktionary много translations "'''кӧп''' # Beaucoup." IPA: Row rule ӧ = ø (кӧк /køk/)
     sms: ["mäŋgg", "ˈmaŋɡːɐ"],  // en.wiktionary mäŋgg (Skolt Sami), citing Álgu 72177 "==Skolt Sami== ===Adverb=== # many #: antonym occanj" https://en.wiktionary.org/wiki/mäŋgg; IPA: Row rule: ä = a (käʹcǩǩed /ˈkatsʲ…/), doubled consonant = long, final cluster takes reduced ɐ (šurr /ˈʃurːɐ/, kuõbǯǯ /ˈkuəbddʒɐ/)
+    zh_han: ["多", "tǟ"],  // StarLing Chinese characters database (Starostin), bigchina, 多 "Character: 多 ... Eastern Han Chinese: tǟ ... Middle Chinese: tâ Fanqie: 德阿 ... English meaning: be much, many, all the..." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=多; IPA: Starostin's Eastern Han reading as given
+    cmg: ["ᠣᠯᠠᠨ", "olan"],  // English Wiktionary олон (Mongolian); Wiktionary Module:Swadesh/data/cmg no. 18 "олон: inherited from Classical Mongolian ᠣᠯᠠᠨ, from Middle Mongol ᠣᠯᠠᠨ (olan), from Proto-Mongolic *olan # many, much; Swadesh m[18] = ᠣᠯᠠᠨ" IPA: Transliteration olan
+    es_sgl: ["mucho", "ˈmutʃo"],  // Cervantes, Don Quijote I (1605), cap. I, Project Gutenberg #2000 "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo ...; also "había leído muchos libros"" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular spelling, ch = tʃ; masculine singular citation as the row cites adjectives (todo, grande)
+    ofs: ["fele", "ˈfele"],  // Köbler, Altfriesisches Wörterbuch, s.v. fel* (1) "fel* (1) 39, fele, felo, ful (1), afries., Adj.: nhd. viel; ne. much; Hw.: vgl. got. filu, ae. fela ... L.: Hh 25a, Rh 731b" https://www.koeblergerhard.de/afries/afries_f.html; IPA: Attested spelling fele read by the row's orthography (wetir ˈwetir)
   }
 };

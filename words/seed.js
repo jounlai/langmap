@@ -620,6 +620,11 @@ WORDS.seed = {
     ssf: "plain",
     bm: "plain",
     mwl: "sehmn",
+    zh_han: "tanay",
+    cmg: "hure",
+    xng: "hure",
+    ave: "tawxma",
+    sog: "tawxma",
   },
   family2: {
     fr_class: "sehmn",
@@ -1207,5 +1212,10 @@ WORDS.seed = {
     ssf: ["fafinshiq", "fafinʃiq"],  // 原住民族語言線上詞典, 邵語 "fafinshiq | root finshiq | 種子"; IPA: Thao orthography sh=ʃ (row tusha/tuʃa)
     bm: ["si", "si"],  // Bamadaba lexicon (cormand.huma-num.fr) "sí →̌ shí . n. 1 • semence, graine"; IPA: regular orthography
     mwl: ["semiente", "sɨˈmjẽtɨ"],  // en.wiktionary semiente (Mirandese) "semiente noun: seed"; IPA: row orthography rule: diente/ˈdjẽtɨ, pessona/pɨˈsonɐ
+    zh_han: ["種", "ćóŋ"],  // StarLing bigchina (S. Starostin) "種 ... Eastern Han Chinese: ćóŋ ... English meaning : seeds; cereals" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E7%A8%AE; IPA: StarLing Eastern Han reading (the rising-tone 'seed' reading), the row's system
+    cmg: ["ᠦᠷ᠎ᠡ", "yre"],  // English Wiktionary, Mongolian үр From Proto-Mongolic *hüre ... # seed # sperm # result # offspring" IPA: Script transliteration in the row's style (ü = y, as in ᠦᠰᠦ ysy; separated final vowel as in ᠬᠠᠷ᠎ᠠ qara)
+    xng: ["ᠦᠷ᠎ᠡ", "hyre"],  // 華夷譯語 (Hua-Yi yiyu, 1389), zh.wikisource; en.wiktionary үр (< Proto-Mongolic *hüre) ""種子 許列(舌)"; Wiktionary үр: "From Proto-Mongolic *hüre ... # seed"" https://zh.wikisource.org/wiki/華夷譯語; IPA: 許列 = hü-re; the row keeps initial h- (ᠡᠷᠪᠡᠬᠡᠢ herbekei) and writes ü as y
+    ave: ["𐬙𐬀𐬊𐬑𐬨𐬀𐬥", "tau̯xman"],  // IE-CoR (lexibank/iecor), Avestan: Younger, meaning 'seed', lexeme 128-138-1 "128-138-1 | taoxman | phonemic tau̯χman | native 𐬙𐬀𐬊𐬑𐬨𐬀𐬥" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; 𐬑 written x as in the row's xʷar, suxra
+    sog: ["txmy", "toxmeː"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'seed', lexeme 271-138-1 "271-138-1 | toxmē | phonemic toχmeː | native txmy" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; χ written x as the row does (big mzyx /mazeːx/)
   }
 };

@@ -662,6 +662,7 @@ WORDS.dragon = {
     qxs: "plain",
     ers: "plain",
     bca: "plain",
+    zh_han: "long",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1265,5 +1266,6 @@ WORDS.dragon = {
     qxs: ["χbə", "χbə˨˦˩"],  // Sun Hongkai et al. 1991 藏缅语语音和词汇 (lexibank suntb), Taoping Qiang = row source (row sun/moon/ice match) "Qiang (Taoping) dragon 龙: χbə²⁴¹"; IPA: Sun IPA, tone numbers converted to row tone letters
     ers: ["rɿdzɛ", "rɿ˧˧dzɛ˥˥"],  // Sun 1991 (lexibank suntb), Ersu = row source (water dʒo⁵⁵, mountain nbi⁵⁵ match) "Ersu dragon 龙: rɿ³³dzɛ⁵⁵"; IPA: Sun IPA, tone letters; surface toneless as row
     bca: ["nv", "nv˨˩"],  // Sun 1991 (lexibank suntb), Jianchuan Bai = row source (fog mɯ²¹kõ⁴², sea ko²¹ match) "Bai (Jianchuan) dragon 龙: nv²¹"; IPA: Sun IPA; row keeps Sun's v vowel (belly fv /fv˦˦)
+    zh_han: ["龍", "roŋ"],  // StarLing Chinese characters database (Starostin), bigchina, 龍 "Character: 龍 ... Western Han Chinese: roŋ Eastern Han Chinese: roŋ ... Middle Chinese: löuŋ ... English meaning: dragon" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=龍; IPA: Starostin's Eastern Han reading as given
   },
 };

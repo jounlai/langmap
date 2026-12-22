@@ -585,6 +585,8 @@ WORDS.ice = {
     yuy: "molsun",
     ybe: "bur",
     dlg: "bur",
+    zh_han: "bing",
+    ave: "haixam",
   },
   family2: {
     dta: "molsun",
@@ -1140,5 +1142,7 @@ WORDS.ice = {
     yuy: ["mesən", "mesən"],  // Robbeets 2021 (robbeetstriangulation), Shira-Yughur "ice (n.): mesən"; IPA: Robbeets transcription as row
     ybe: ["pïz", "pɯz"],  // Robbeets 2021 (robbeetstriangulation), WestYugur "ice (n.): pïz"; IPA: row writes ï as ɯ (tïs /tɯs)
     dlg: ["буус", "buːs"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "ice (n.): bu:s"; IPA: as row (doubled letter = long)
+    zh_han: ["冰", "prǝŋ"],  // StarLing database bigchina, character 冰 "Character: 冰 ... Western Han Chinese: prǝŋ; Eastern Han Chinese: prǝŋ ... English meaning: ice" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=冰; IPA: StarLing Eastern Han reading (row field)
+    ave: ["𐬀𐬉𐬑𐬀", "aexa"],  // IE-CoR (Heggarty et al.), Avestan: Younger, meaning 'ice' "Avestan: Younger | ice | aēxa | ai̯χa | 𐬀𐬉𐬑𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration style: 𐬀𐬉 written ae as in 𐬯𐬞𐬀𐬉𐬙𐬀 spaeta, 𐬑 = x as in 𐬓𐬀𐬭 xʷar
   }
 };

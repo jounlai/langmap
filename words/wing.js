@@ -681,6 +681,9 @@ WORDS.wing = {
     bm: "plain",
     eve: "plain",
     szy: "plain",
+    zh_han: "yi",
+    pban: "ipapa",
+    cmg: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1332,5 +1335,8 @@ WORDS.wing = {
     bm: ["kamafura", "kamafura"],  // en.wiktionary 'kamafura' (Bambara) "kamafura noun 'wing'" https://en.wiktionary.org/wiki/kamafura; IPA: regular Bambara orthography
     eve: ["дэтлэ", "dətlə"],  // en.wiktionary 'дэтлэ' (Even) "дэтлэ noun 'wing'" IPA: regular Even Cyrillic
     szy: ["sapikpik", "sapikpik"],  // 原住民族語言線上詞典 Sakizaya "sapikpik (root sapikpik) 翅膀" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
+    zh_han: ["翼", "źǝk"],  // StarLing database bigchina, character 翼 "Character: 翼 ... Western Han Chinese: lǝk; Eastern Han Chinese: źǝk ... English meaning: wing" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=翼; IPA: StarLing Eastern Han reading (row field)
+    pban: ["*ìpàpá", "ìpàpá"],  // English Wiktionary Reconstruction:Proto-Bantu/ìpàpá (via kaikki.org) "*ìpàpá class 5 (plural *màpàpá class 6) noun: wing" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/ìpàpá; IPA: Reconstruction notation with class prefix, as the row writes nouns (*mʊ̀céngò, *njògù)
+    cmg: ["ᠵᠢᠭᠦᠷ", "dʒiɡyr"],  // English Wiktionary жигүүр (Mongolian), giving the Mongolian-script spelling ᠵᠢᠭᠦᠷ "жигүүр {{mn-noun|ᠵᠢᠭᠦᠷ}} — wing" IPA: Transliteration jigür written the row's way: ǰ = dʒ (ᠵᠡᠭᠦᠨ dʒeɡyn), ü = y
   }
 };

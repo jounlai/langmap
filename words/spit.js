@@ -529,6 +529,7 @@ WORDS.spit = {
     pmt: "plain",
     mrq: "plain",
     ame: "plain",
+    zh_han: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1021,5 +1022,6 @@ WORDS.spit = {
     pmt: ["anu", "anu"],  // IDS Tuamotuan; ABVD Tuamotu "spit: anu; huare"; IPA: regular orthography
     mrq: ["tuha", "tuha"],  // ABVD Marquesan (Nukuhiva dialect); row is northern (hou, ahi) "to spit: tuha (southern Marquesan tufa)"; IPA: regular orthography
     ame: ["acosheñets", "akoʃeɲets"],  // NorthPeruLex, Yanesha' "spit: akoʃeɲet͡s"; IPA: IPA from source; c=k before o (row cac/kak), sh=ʃ
+    zh_han: ["唾", "thwǟh"],  // StarLing bigchina, character 唾, Eastern Han reading "Character: 唾 ... Western Han Chinese: thwājh Eastern Han Chinese: thwǟh ... English meaning: spit [LZ]; Russian: плевать" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading as in the row
   }
 };

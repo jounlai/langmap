@@ -812,6 +812,9 @@ WORDS.louse = {
     xkz: "srik",
     mlm: "plain",
     jup: "plain",
+    zh_han: "srik",
+    p_viet: "cii",
+    emy: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1586,5 +1589,8 @@ WORDS.louse = {
     xkz: ["sê", "seː"],  // English Wiktionary སཱེ (Kurtöp), kaikki.org Kurtöp dump "སཱེ (sê) noun "louse" [séː]; From Proto-Bodish *sik" https://en.wiktionary.org/wiki/སཱེ; IPA: Wiktionary [séː]; tone dropped and romanization used as the row does (kê /keː back)
     mlm: ["sat7", "sat˥˥"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Mulam (the row's list) "Mulam 3-811 louse sat.7; sat.7" https://ids.clld.org/; IPA: short checked tone 7 = ˥˥ as row tat7 / tat˥˥
     jup: ["næ̌m", "næ̌m"],  // WOLD Hup vocabulary (Epps) via lexibank wold "Hup | the head louse | næ̌m ; Hup | the body louse | næ̌m | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD segments
+    zh_han: ["蝨", "ṣǝt"],  // StarLing database bigchina (S. Starostin), character 蝨 "Character: 蝨 ... Eastern Han Chinese: ṣǝt ... Middle Chinese: ṣit ... English meaning: louse [L. Zhou]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading, as the row
+    p_viet: ["*ciːʔ", "ciːʔ"],  // English Wiktionary Reconstruction:Proto-Vietic/ciːʔ (also cited in Vietnamese chấy) "From Proto-Mon-Khmer *ciiʔ. Noun: # head louse. Descendants: Arem cɪːʔ, Chut ..." https://en.wiktionary.org/wiki/Reconstruction:Proto-Vietic/ci%CB%90%CA%94; IPA: Reconstruction letters read directly as the row
+    emy: ["uchʼ", "utʃʼ"],  // Erik Boot, Updated Preliminary Classic Maya–English Vocabulary (Mesoweb 2009) "uch' n. head louse » yu-ch'a > yuch' "the head louse" K1211" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Row rule ch = tʃ, glottalisation ʼ kept (achʼ atʃʼ)
   },
 };

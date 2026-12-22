@@ -979,6 +979,8 @@ WORDS.yellow = {
     ses: "plain",
     crk: "wesawi",
     ja_mvi: "plain",
+    zh_han: "huang",
+    psem: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1912,5 +1914,7 @@ WORDS.yellow = {
     ses: ["woole", "woːle"],  // French Wiktionary (kaikki fr extract), songhaï koyraboro senni woole "woole (adj) — Jaune." https://fr.wiktionary.org/wiki/woole; IPA: row rule: doubled vowel = long
     crk: ["ᐅᓵᐚᐤ", "osaːwaːw"],  // itwêwina Plains Cree dictionary, search 'yellow' "osâwâw ... VII-2v ... osâwâ- it is yellow CW Cree: Words ... MD Maskwacîs Dictionary ... it is yellow or orange AECD" https://itwewina.altlab.app/search?q=yellow; IPA: Regular SRO (â=aː); identical to cr row's yellow ᐅᓵᐚᐤ /osaːwaːw
     ja_mvi: ["きーるかむ", "kiːɾukam"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | yellow | kiirukam" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; ii = iː, r → ɾ
+    zh_han: ["黃", "wāŋ"],  // StarLing Chinese characters database (Starostin), bigchina, 黃 "Character: 黃 ... Western Han Chinese: wāŋ Eastern Han Chinese: wāŋ ... Middle Chinese: ɣwâŋ ... English meaning: be yellow, brown" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=黃; IPA: Starostin's Eastern Han reading as given
+    psem: ["*waraḳ-", "waraq"],  // English Wiktionary Reconstruction:Proto-Semitic/waraḳ-; Swadesh sem-pro no. 174 (yellow) *waraḳ- "From Proto-Afroasiatic *waraḳ- 'green, yellow' ... Noun # green, greenish # yellow # leaf" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/waraḳ-; IPA: Same reconstruction and IPA the row already uses for green (*waraḳ- waraq); the source glosses both green and yellow
   },
 };

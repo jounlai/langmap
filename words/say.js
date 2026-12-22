@@ -682,6 +682,9 @@ WORDS.say = {
     pyu: "plain",
     tao: "plain",
     ssf: "plain",
+    vi_mid: "plain",
+    sog: "plain",
+    he_mis: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1342,5 +1345,8 @@ WORDS.say = {
     pyu: ["marengay", "marəŋaj"],  // 原住民族語言線上詞典 卑南語 "marengay (root rengay) 說" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; actor-focus form like row drink tremekel
     tao: ["maniring", "maniriŋ"],  // 原住民族語言線上詞典 雅美語 "maniring (root ciring) 說" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; actor-focus verb like row drink minom; root ciring as in row language ciriciring
     ssf: ["mzai", "mðai"],  // 原住民族語言線上詞典 邵語 "mzai (root mzai) 說" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (z = ð: sazum /saðum)
+    vi_mid: ["nói", "nɔj˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "nói: falar: loquor ... nói thật: falar verdade: verum dicere"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row-regular: oi = ɔj (khói xɔj˧˥), sắc ˧˥
+    sog: ["wʾβ-", "waːβ"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'say', lexeme 271-134-1 "271-134-1 | wāβt | phonemic u̯aːβt | native wʾβt | MS, CS wʾb-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Present stem with hyphen as the row's verbs (xwr- /xwar/, pcs- /patʃas/); stem reading from IE-CoR u̯aːβ-
+    he_mis: ["אומר", "ʔomer"],  // Mishnah, Pirkei Avot 1:2 (Sefaria, vocalized text) "שִׁמְעוֹן הַצַּדִּיק ... הוּא הָיָה אוֹמֵר, עַל שְׁלשָׁה דְבָרִים הָעוֹלָם עוֹמֵד" https://www.sefaria.org/Pirkei_Avot.1.2; IPA: Vocalized participle אוֹמֵר; row writes participles (אוכל ʔoxel, חופר ħofer)
   }
 };

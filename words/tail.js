@@ -702,6 +702,10 @@ WORDS.tail = {
     ybe: "kudruk",
     yuy: "plain",
     ame: "plain",
+    p_dra: "plain",
+    p_viet: "toj",
+    pmh: "puccha",
+    sux: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1383,5 +1387,9 @@ WORDS.tail = {
     ybe: ["quzruq", "quzruq"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | tail (n.) | ḳuz(u)ruḳ" https://github.com/lexibank/robbeetstriangulation; IPA: ḳ = q as the row's ear qulaq /qulaq/
     yuy: ["syyl", "syːl"],  // Robbeets et al. 2021 dataset: Shira-Yughur (Eastern Yugur) "Shira-Yughur | tail (n.) | syyl" https://github.com/lexibank/robbeetstriangulation; IPA: doubled vowel = long as the row's left dʒyyn /dʒyːn/
     ame: ["pasmell", "pasmeʎ"],  // lexibank northperulex (Peña 2024): Yanesha' "Yanesha' | tail | pasmeʎ" https://github.com/lexibank/northperulex; IPA: stated IPA; ll = ʎ as the row's horse cahuall /kawaʎ/
+    p_dra: ["*tōk-", "toːk"],  // StarLing Dravidian etymology database (dravet, G. Starostin, based on DEDR) "Proto-Dravidian: *tōk- Meaning: tail; Proto-South Dravidian: *tōk-ai; Proto-Telugu: *tōk-; Proto-Kolami-Gadba: *tōk-; Proto-Gondi-Kui: *tōk-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=tail&method_meaning=substring; IPA: Reconstruction letters copied as the row does; ō = oː, stem hyphen dropped as in *maẓ- /maɻ
+    p_viet: ["*dɔːj ~ *tɔːj", "dɔːj ~ tɔːj"],  // en.Wiktionary, Vietnamese đuôi, etymology (Ferlus-style Proto-Vietic); StarLing Viet-Muong database (vimet) as check "đuôi: From Proto-Vietic *dɔːj ~ *tɔːj 'tail'. Compare Khmer កន្ទុយ. StarLing: Proto-Viet-Muong *duǝj; *tuǝj 'tail'" https://en.wiktionary.org/wiki/đuôi; IPA: Row copies Proto-Vietic notation, variants with ~ as in *dam ~ *tam
+    pmh: ["पुंछ", "puɲtʃʰa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 602 (DSAL) "पुंछ puñcha पुंन पुच्छ पूँछ, लांगुल (प्राकृ १२; हे १, २६)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=पुंछ&searchhws=yes; IPA: Anusvara before ch read as the homorganic nasal ɲ; ch = tʃʰ as in अच्छ /atʃːʰa/
+    sux: ["𒆲", "kun"],  // en.Wiktionary 𒀲𒆳𒊏 (Sumerian), usage quotation from Shulgi A line 17 (ePSD2) "A praise poem of Shulgi (Shulgi A), line 17: anše-kur-ra ḫar-ra-an-na kun sud-sud-me-en — I am a horse, whose tail waves on the highway" https://en.wiktionary.org/wiki/𒀲𒆳𒊏; IPA: Sumerological reading kun of sign KUN (U+121B2), as the row writes transliteration readings (𒁁 /uʃ/)
   }
 };

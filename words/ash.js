@@ -714,6 +714,10 @@ WORDS.ash = {
     yuy: "hunesu",
     ybe: "kul",
     hop: "plain",
+    vi_mid: "plo",
+    pban: "ibu",
+    p_viet: "plo",
+    arc: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1403,5 +1407,9 @@ WORDS.ash = {
     yuy: ["henesən", "henesən"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur ash: henesən" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography
     ybe: ["kul", "kul"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur ash: kul" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography
     hop: ["qötsvi", "qøtsvi"],  // Miller 1967/1988 via Wheeler 2014 / Miller 1984 (lexibank wheelerutoaztecan, utoaztecan) "Hopi ash: qöcvi (Miller 1984); Orayvi qøtˢβi" https://github.com/lexibank/wheelerutoaztecan; IPA: Hopi orthography ts=ts, ö=ø
+    vi_mid: ["blo", "blɔ˧"],  // English Wiktionary, Vietnamese tro, etymology (de Rhodes 1651) "From Proto-Vietic *p-lɔː. Attested as blo in Dictionarium Annamiticum Lusitanum et Latinum (1651)." https://en.wiktionary.org/wiki/tro; IPA: de Rhodes spelling bl- kept as the row does (blời bləːj˨˩, blun blun˧); o = /ɔ/; no tone mark = ngang ˧
+    pban: ["*-bú", "-bú"],  // English Wiktionary Reconstruction:Proto-Bantu/ìbú, citing Bastin et al. BLR 355 "class 5/6 noun <ref>BLR 355</ref> # soil, ashes, dust. Descendants: Ganda evvu 'ash', Tooro iju 'ash', Nande eríbü 'ash'; outside Bantu cf. Proto-Grassfields *bÚ` 'ashes'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/%C3%ACb%C3%BA; IPA: Row writes the stem with a hyphen and keeps the tone marks (*-bùmò); class prefix ì- dropped as the row does. Gloss is broad (soil, ashes, dust), but the cited reflexes all mean 'ash'
+    p_viet: ["*p-lɔː", "p-lɔː"],  // English Wiktionary, Vietnamese tro, etymology "From Proto-Vietic *p-lɔː. Attested as blo in Dictionarium Annamiticum Lusitanum et Latinum (1651)." https://en.wiktionary.org/wiki/tro; IPA: Reconstruction letters as the row writes presyllables (*k-ləːŋʔ, *c-ɡuːʔ)
+    arc: ["קטמא", "qetˤmaː"],  // English Wiktionary, Aramaic קטמא (Pronunciation 1) "IPA /qɛtˤmɑʔ/ — Noun (uncountable, m.): # ash, ashes" https://en.wiktionary.org/wiki/%D7%A7%D7%98%D7%9E%D7%90; IPA: Source IPA /qɛtˤmɑʔ/ written in row style: final -ā as aː (מַיָּא majjaː), e as in ʔeʃʃaːθaː. Unpointed because the source gives no pointing (the row has unpointed cells, e.g. חבלא)
   }
 };

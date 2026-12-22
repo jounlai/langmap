@@ -775,6 +775,11 @@ WORDS.year = {
     yuy: "plain",
     ame: "plain",
     acu: "plain",
+    zh_han: "nian",
+    vi_mid: "cnam",
+    cmg: "yil",
+    ave: "plain",
+    sog: "carhda",
   },
   family2: {
     yuy: "yil",
@@ -1530,5 +1535,10 @@ WORDS.year = {
     yuy: ["hon / dʒəl", "hon / dʒəl"],  // Robbeets et al. 2021 dataset: Shira-Yughur (two forms listed for 'year') "Shira-Yughur | year (n.) | hon ; Shira-Yughur | year (n.) | dʒəl" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
     ame: ["char", "tʃaɾ"],  // lexibank northperulex (Peña 2024): Yanesha' "Yanesha' | year | tʃaɾ" https://github.com/lexibank/northperulex; IPA: stated IPA; ch = tʃ (tree tsach /tsatʃ/), r = ɾ (star ranto /ɾanto/)
     acu: ["músach / wáta", "musatʃ / wata"],  // lexibank northperulex (Fast 2008): Achuar (two forms for 'year') "Achuar | year | músach ; Achuar | year | wáta" https://github.com/lexibank/northperulex; IPA: row's rule ch = tʃ, accent not in IPA
+    zh_han: ["年", "nhiǝ̄n"],  // StarLing bigchina (S. Starostin) "Character: 年 ... Western Han Chinese: nhjǝ̄n Eastern Han Chinese: nhiǝ̄n ... English meaning : harvest, crop; year" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E5%B9%B4; IPA: StarLing Eastern Han reading, the row's system
+    vi_mid: ["năm", "nam˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "năm: anno: annus ... năm nay: annus hic"; translation: "NĂM : Năm. ... Năm nay : Năm nay."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Same spelling and IPA as the row's five năm /nam˧/ (homonym)
+    cmg: ["ᠵᠢᠯ", "dʒil"],  // English Wiktionary, Mongolian жил (Mongolian-script spelling) From Proto-Mongolic *jil ... # year" IPA: Script transliteration in the row's style (ᠵ = dʒ, as in ᠵᠢᠷᠦᠬᠡ dʒiryke)
+    ave: ["𐬫𐬁𐬭𐬆", "jaːrə"],  // English Wiktionary, Avestan 𐬫𐬁𐬭𐬆; IE-CoR Avestan: Younger 'year' yār (phonemic i̯aːr) "Wiktionary: "From Proto-Iranian *yáHr̥ ... # year"; IE-CoR 128-206-1: "yār | i̯aːr | more like calendar year"" https://en.wiktionary.org/wiki/𐬫𐬁𐬭𐬆; IPA: Letter values of the row (𐬫 = j as in 𐬨𐬀𐬯𐬌𐬌𐬀 masja; 𐬁 = aː), with the written final ə
+    sog: ["srd", "sarð"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'year', lexeme 271-206-1 "271-206-1 | sarδ | phonemic sarð | native srd" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form
   }
 };

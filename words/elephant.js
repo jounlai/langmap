@@ -807,6 +807,7 @@ WORDS.elephant = {
     mrj: "slon",
     gcf: "elephas",
     ers: "plain",
+    zh_han: "xiang",
   },
   family2: {
     fi: "elephas",
@@ -1561,5 +1562,6 @@ WORDS.elephant = {
     mrj: ["слон", "slon"],  // Akusanat (open Uralic dictionary), entry "= слон (N) = … Käännökset: fin norsu (N)" IPA: Regular Cyrillic reading; monosyllable without stress mark as row кек /kek/
     gcf: ["léfan", "lefã"],  // French Wiktionary léfan (créole guadeloupéen) "léfan \le.fɑ̃\ — Éléphant. Du français éléphant. Synonyme: éléfan" https://fr.wiktionary.org/wiki/léfan; IPA: source IPA, nasal written ã as in the row's manman mãmã, vant vãt
     ers: ["rɑnbotsʰi", "rɑ˧˧nbo˧˧tsʰi˥˥"],  // Sun 1991 via lexibank suntb, Ersu "123_elephant 象(大象): rɑ³³nbo³³tshi⁵⁵"; IPA: source transcription with tone numbers converted
+    zh_han: ["象", "zháŋ"],  // StarLing Chinese characters database (Starostin), Eastern Han Chinese reading "Character: 象 ... Eastern Han Chinese: zháŋ ... English meaning: elephant, ivory" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E8%B1%A1; IPA: Starostin Eastern Han reading as the row
   },
 };

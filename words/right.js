@@ -981,6 +981,7 @@ WORDS.right = {
     cng: "plain",
     vo: "plain",
     ers: "plain",
+    zh_han: "plain",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1912,5 +1913,6 @@ WORDS.right = {
     cng: ["nɑ", "nɑ"],  // Sun 1991 via lexibank suntb (MawoQiang) "MawoQiang 54_right 右边: nɑ"; IPA: source transcription; note homonym of the row's good=nɑ (homonym lock)
     vo: ["detik", "deˈtik"],  // Wood, Dictionary of Volapük (1889); vo.wiktionary detik "Wood: 'Detik : right (direction)'; vo.wiktionary: 'pron=deˈtik ... WW=recht (nicht link)'" https://archive.org/download/dictionaryofvola00woodiala; IPA: pronunciation stated on vo.wiktionary; final stress like row gudik /ɡuˈdik
     ers: ["lɛtʃu", "lɛ˥˥tʃu˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu right: lɛ⁵⁵tʃu⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    zh_han: ["右", "wǝ́"],  // StarLing database bigchina, character 右 "Character: 右 ... Western Han Chinese: wǝ́; Eastern Han Chinese: wǝ́ ... English meaning: be right (side), be to the right" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=右; IPA: StarLing Eastern Han reading (row field)
   },
 };

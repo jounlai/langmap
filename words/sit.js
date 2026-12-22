@@ -685,6 +685,8 @@ WORDS.sit = {
     ppl: "plain",
     ame: "plain",
     ssf: "plain",
+    pban: "jikada",
+    cmg: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1341,5 +1343,7 @@ WORDS.sit = {
     ppl: ["mutalia", "mutaːˈlia"],  // Wheeler (wheelerutoaztecan, Pipil); utoaztecan (Pipil) "sit: mutɑ̄liɑ | mutsintɑ̄liɑ (Wheeler); talia (utoaztecan)"; IPA: Wheeler long ā; penult stress as row
     ame: ["aneñets", "aneɲets"],  // NorthPeruLex (lexibank northperulex), Yanesha' "sit: aneɲets"; IPA: source IPA; row ñ = ɲ; -ets verbs like row eat rreñets
     ssf: ["milhungqu", "miɬuŋqu"],  // ABVD, Thao B96 (Blust) "to sit: mi-lhuŋqu"; IPA: lh = ɬ as row (talhum /taɬum); ŋ written ng (unglai /uŋlai)
+    pban: ["*-jìkada", "-jìkada"],  // English Wiktionary Reconstruction:Proto-Bantu/-jìkada (via kaikki.org) "*-jìkada (infinitive *kʊ̀jìkada): to dwell; to be; to sit; to stay. *-jìka 'to go down, to come down' + *-ada" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-jìkada; IPA: Reconstruction notation as the row writes verbs (*-dáada)
+    cmg: ["ᠰᠠᠭᠤ-", "saɣu-"],  // English Wiktionary суух (Mongolian), giving the Mongolian-script spelling ᠰᠠᠭᠤᠬᠤ "суух — to sit; to perch; to reside. Kalmyk cognate from Proto-Mongolic *saxu-" IPA: Transliteration saɣu- with the row's verb-stem hyphen and ɣ for back ᠭ (ᠤᠭᠤ- uɣu-)
   }
 };

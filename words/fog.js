@@ -621,6 +621,10 @@ WORDS.fog = {
     ppl: "plain",
     ybe: "plain",
     mjg: "plain",
+    zh_han: "kiri",
+    ja_kanbun: "kiri",
+    ptrk: "tuman",
+    pura: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1207,5 +1211,9 @@ WORDS.fog = {
     ppl: ["mishti", "ˈmiʃti"],  // English Wiktionary, Pipil mishti "mishti /ˈmiʃti/ noun: cloud, mist, fog" https://en.wiktionary.org/wiki/mishti; IPA: stated in source (same word as the row's cloud: cloud/fog lock)
     ybe: ["manan", "manan"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "fog (n.)=manan" https://github.com/lexibank/robbeetstriangulation; IPA: phonemic source transcription
     mjg: ["namaan", "namaːn"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "fog (n.)=namaan" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule
+    zh_han: ["霧", "mhwah"],  // StarLing database bigchina (S. Starostin), character 霧, Eastern Han Chinese field "Character: 霧 ... Western Han Chinese: mhwah Eastern Han Chinese: mhwah ... English meaning: fog [LZ]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing's Eastern Han reading, the same field the row uses (水 ćwǝ́j, 雲 whǝn)
+    ja_kanbun: ["霧", "kiɾi"],  // 精選版 日本国語大辞典 (kotobank) きり【霧】 "[初出の実例]「春山の霧に惑へる鶯もわれにまさりて物思はめやも」(出典：万葉集（８Ｃ後）一〇・一八九二) ... 「朝雨の 疑理 (キリ) に立たむぞ」(古事記（712）上・歌謡)" https://kotobank.jp/word/%E9%9C%A7-53566; IPA: Kun reading きり in the row's modern reading rule (雲 kɯmo, 鳥 toɾi: ら行 = ɾ)
+    ptrk: ["*tuman", "tuman"],  // English Wiktionary Reconstruction:Proto-Turkic/tuman "# (Common Turkic) smoke # fog, mist, haze. Descendants: Chuvash тӑман, Old Turkic tuman, Kyrgyz/Altai/Yakut туман" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/tuman; IPA: Reconstruction letters read directly as in the row. Note: 'smoke' is the Common Turkic sense; the 'fog, mist' sense is listed separately and carried by Chuvash, Old Turkic and the Siberian rows
+    pura: ["*čäke", "tʃæke"],  // English Wiktionary Reconstruction:Proto-Uralic/čäke, citing Aikio 2015 (Studies in Uralic Etymology IV, Linguistica Uralica 51:1) "# fog, mist. Descendants: Proto-Khanty *čǖɣ (Kazym šĭw, Surgut čiɣw ...); Proto-Samic *ciekë" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/%C4%8D%C3%A4ke; IPA: Row rule č = tʃ (*künče kyntʃe), ä = æ. Chosen over *sume 'fog, mist' (Uralonet 1576), which is found only in Saami, Finnic and Mordvinic; *čäke spans Saami and Ob-Ugric
   }
 };

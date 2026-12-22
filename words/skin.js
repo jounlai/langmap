@@ -679,6 +679,11 @@ WORDS.skin = {
     qxs: "plain",
     bca: "plain",
     slr: "teri",
+    p_viet: "ta",
+    vi_mid: "ta",
+    ja_kanbun: "plain",
+    pmh: "carma",
+    xng: "plain",
   },
   family2: {
     tr: "teri",
@@ -1326,5 +1331,10 @@ WORDS.skin = {
     qxs: ["tʃʰɿpa", "tʃʰɿ˧˩pa˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Taoping Qiang "TaopingQiang 266_skin: tʃhɿ³¹pa³³"; IPA: Sun 1991 transcription; the row's surface keeps h (tshɿχkəmə) [verifier: suntb: TaopingQiang,266_skin,tʃhɿ³¹pa³³ is confirmed. Most of the row writes aspiration as ʰ in the surface (tʃʰɿ, tsʰi, pʰo, kʰuə), so the surface is normalise]
     bca: ["pe", "pe˨˩"],  // Sun Hongkai et al. 1991 (lexibank suntb), Jianchuan Bai "JianchuanBai 266_skin: pe²¹"; IPA: Sun 1991 transcription
     slr: ["tiri", "tʰirɨ"],  // Wiktionary (Salar) via kaikki.org "tiri (noun) /tʰirɨ/: skin. Cognate to Turkish deri"; IPA: Pronunciation stated in the entry
+    p_viet: ["*-taː", "-taː"],  // en.Wiktionary, Vietnamese da, etymology "da: From Proto-Vietic *-taː. Cognate with Bi ta. Attested in Dictionarium Annamiticum Lusitanum et Latinum (1651) as da and dĕa. # skin" https://en.wiktionary.org/wiki/da; IPA: Row copies Proto-Vietic notation with hyphen
+    vi_mid: ["da", "ðaː˧"],  // en.Wiktionary, Vietnamese da, etymology (de Rhodes 1651) "da: From Proto-Vietic *-taː ... Attested in Dictionarium Annamiticum Lusitanum et Latinum (1651) as da and dĕa. # skin (outer covering of the body)" https://en.wiktionary.org/wiki/da; IPA: de Rhodes d = /ð/ as in the row's dĕơi /ðəːj˧/; level tone ˧; long a as in tlái /tlaːj˧˥/
+    ja_kanbun: ["皮", "kawa"],  // 普及版 字通 (kotobank) 「皮」 古辞書の訓; デジタル大辞泉 漢字項目 "[字訓] かわ … [古辞書の訓]〔和名抄〕皮 加波（かは）〔名義抄〕皮 カハ・アラカハ; ［訓］かわ … 動植物の体表をおおう組織" https://kotobank.jp/word/皮; IPA: Kun reading かわ in modern pronunciation, the row's rule (骨 hone, 熊 kɯma)
+    pmh: ["चम्म", "tʃamːa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 319 (DSAL) "चम्म camma न धर्मन् [=चर्मन्] छाल, त्वक्, चमड़ा, खाल (हे १, ३२; स्वप्न ७०)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=चम्म&searchhws=yes; IPA: c = tʃ as in चीण /tʃiːɳa/; mm = mː
+    xng: ["ᠠᠷᠠᠰᠤᠨ", "arasun"],  // StarLing Mongolic etymology database (monget, EDAL); en.Wiktionary арьс "Proto-Mongolian: *ar[a]-su Meaning: skin; Written Mongolian: arasu(n) (L 49); Middle Mongolian: arasun (HY 15, SH), arāṣu (IM 432), arasun (MA 104)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=skin&method_meaning=substring; IPA: Middle Mongol form arasun read directly, row style (ᠴᠢᠰᠤᠨ /tʃisun/)
   }
 };

@@ -658,6 +658,11 @@ WORDS.river = {
     cjs: "plain",
     acu: "plain",
     cni: "plain",
+    pban: "plain",
+    paus: "plain",
+    pmh: "nadi",
+    txb: "plain",
+    xng: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1285,5 +1290,10 @@ WORDS.river = {
     cjs: ["суғ", "suɣ"],  // Robbeets 2021 (robbeetstriangulation), Shor "river (n.): suɣ; ? čulat (same word as row water суғ; water/river homonym)"; IPA: as row
     acu: ["entsa", "entsa"],  // NorthPeruLex (lexibank northperulex), Achuar "river: éntsa"; IPA: row writes e as e (enentai /enentai)
     cni: ["ñateni", "ɲateni"],  // Amazonian Voices (lexibank amazonianvoices), Asháninka "river: ɲateni"; IPA: source IPA
+    pban: ["*dʊ̀jíjɪ̀", "dʊ̀jíjɪ̀"],  // Bastin et al., Bantu Lexical Reconstructions 3, no. 3431 (via en.Wiktionary Reconstruction:Proto-Bantu/dʊ̀jíjɪ̀) "*dʊ̀jíjɪ̀ class 11 (plural *njíjɪ̀ class 10): 1. river 2. waterhole. From *màjíjɪ̀ 'water'. Ref. BLR 3431" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/dʊ̀jíjɪ̀; IPA: Row copies the BLR notation with tone marks (water *-jíjɪ̀ /-jíjɪ̀)
+    paus: ["*iluR", "iluR"],  // Blust & Trussel, Austronesian Comparative Dictionary no. 26473 (via en.Wiktionary Reconstruction:Proto-Austronesian/iluR) "*iluR Noun: river channel. From the root *-luR. Descendants: Kavalan iRuR; Proto-Malayo-Polynesian *iluR 'river'. Ref. ACD iluR 26473" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austronesian/iluR; IPA: Row copies ACD reconstruction letters (*luNuŋ /luNuŋ)
+    pmh: ["णई", "ɳaiː"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 376 (DSAL) "णई ṇaī स्त्री नदी नदी, पर्वत आदि से निकला वह स्रोत जो समुद्र या बड़ी नदी में जाकर मिले (हे १, २२९; पाअ)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=णई&searchhws=yes; IPA: ṇ = ɳ as in णील /ɳiːla/; ī = iː
+    txb: ["𑀘𑀓𑁂", "tɕake"],  // en.Wiktionary Tocharian B cake (ref. Adams, A Dictionary of Tocharian B) "cake — Tocharian B noun: river. From Proto-Indo-European *tekʷ- (*ték(ʷ)os). Ref. R:txb:Adams" https://en.wiktionary.org/wiki/cake#Tocharian_B; IPA: Brahmi spelling of ca-ke; c = tɕ as in the row's mācer 𑀫𑀸𑀘𑁂𑀭𑁆 /maːtɕer/
+    xng: ["ᠮᠦᠷᠡᠨ", "myren"],  // en.Wiktionary мөрөн (Mongolian) etymology; StarLing monget "From Classical Mongolian ᠮᠥᠷᠡᠨ 'big river', from Middle Mongol ᠮᠦᠷᠡᠨ / 沐舌慩 (Hua-yi yiyu) 'river'; StarLing: Middle Mongolian muren (HY 2, SH), murän (MA)" IPA: Middle Mongol spelling given by Wiktionary; ü = y as in the row
   }
 };

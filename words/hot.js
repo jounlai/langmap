@@ -572,6 +572,9 @@ WORDS.hot = {
     dlg: "isig",
     cjs: "isig",
     yuy: "plain",
+    ave: "garmah",
+    sog: "garmah",
+    txb: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1111,5 +1114,8 @@ WORDS.hot = {
     dlg: ["итии", "itiː"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan hot: iti:" https://github.com/lexibank/robbeetstriangulation; IPA: long vowel doubled as in the row (тиис /tiːs/)
     cjs: ["изиг", "izig"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shor hot: izig" https://github.com/lexibank/robbeetstriangulation; IPA: regular Shor Cyrillic
     yuy: ["xaluun", "χaluːn"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur hot: xaluun" https://github.com/lexibank/robbeetstriangulation; IPA: x=χ as in the row (noxʁui /noχʁui/)
+    ave: ["𐬔𐬀𐬭𐬆𐬨𐬀", "ɡarma"],  // IE-CoR (lexibank/iecor), Avestan: Younger, meaning 'hot', lexeme 128-186-1 "128-186-1 | garəma | phonemic ɡarma | native 𐬔𐬀𐬭𐬆𐬨𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form, as the row uses for back (parʃti)
+    sog: ["γrm", "ɣarm"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'hot', lexeme 271-186-1 "271-186-1 | γarm | phonemic ɣarm | native γrm | reconstructed from M γrm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form, as the row's other IE-CoR cells (fog myγ meːɣ)
+    txb: ["𑀏𑀫𑀮𑁆𑀮𑁂", "emalle"],  // IE-CoR (lexibank/iecor), Tocharian B, meaning 'hot', lexeme 82-186-1 "82-186-1 | emalle | phonemic eˈməlle" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row writes the transliteration without stress or a→ə (big orotstse /orotstse/, dry asāre /asaːre/)
   }
 };

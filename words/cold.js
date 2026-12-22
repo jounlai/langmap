@@ -625,6 +625,11 @@ WORDS.cold = {
     tpy: "plain",
     ame: "plain",
     acu: "plain",
+    sog: "plain",
+    ave: "plain",
+    vi_mid: "leng",
+    zh_han: "plain",
+    cmg: "kojiten",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1210,5 +1215,10 @@ WORDS.cold = {
     tpy: ["tsixuʔtsa", "tsixuʔtsa"],  // IDS Trumai "cold: tsixuʔtsa"; IPA: IDS phonemic notation (row xodae)
     ame: ["senech", "senetʃ"],  // NorthPeruLex, Yanesha' "cold: senet͡ʃ"; IPA: IPA from source; ch=tʃ (row pachor/patʃoɾ)
     acu: ["tsetsek", "tsetsek"],  // NorthPeruLex, Achuar "cold: tsetsék"; IPA: source transcription; row drops accent in IPA (tsúwer/tsuweɾ)
+    sog: ["srt", "sart"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Sogdian 'cold' (271-23-1) "cold | sog | sart | phonemic sart | native srt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, as given
+    ave: ["𐬀𐬊𐬙𐬀", "aota"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Avestan: Younger 'cold' (128-23-1) "cold | ave | aota | phonemic au̯ta | native 𐬀𐬊𐬙𐬀 | cold (wind)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration reading of the script (as 𐬬𐬊𐬵𐬎 /vohu/), IE-CoR phonemic au̯ta
+    vi_mid: ["lạnh", "laɲ˧˨ʔ"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "LẠNH : Lạnh. Nước lạnh : Nước lạnh." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: anh = aɲ (xanh /ɕaɲ˧/), nặng tone ˧˨ʔ (mẹ /mɛ˧˨ʔ/)
+    zh_han: ["寒", "gān"],  // StarLing bigchina (S. Starostin), character 寒, Eastern Han reading "Character: 寒 ... Western Han Chinese: gān Eastern Han Chinese: gān ... English meaning: be cold" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading, the system the row uses (雲 whǝn, 灰 m̥ǝ̄j)
+    cmg: ["ᠬᠦᠢᠲᠡᠨ", "kyiten"],  // StarLing Mongolic etymological database (EDAL), Proto-Mongolian *köji-ten, citing Lessing 498 "Proto-Mongolian: *köji-ten Meaning: cold ... Written Mongolian: köiten (L 498: küiten, küitün)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget; IPA: Lessing's written form küiten read with ü = y as the row (ᠦᠰᠦ /ysy/)
   }
 };

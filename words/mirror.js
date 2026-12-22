@@ -874,6 +874,7 @@ WORDS.mirror = {
     bnn: "plain",
     trv: "plain",
     tao: "shadow",
+    zh_han: "shadow",
   },
   family2: {
     my: "glass",
@@ -1696,5 +1697,6 @@ WORDS.mirror = {
     bnn: ["cidanuman", "tsidanuman"],  // 原住民族語言線上詞典 (郡群布農語) "cidanuman=鏡子 (also ispacidadanum, cidanumanan)"; IPA: row rule c→ts
     trv: ["lihaw", "lihaw"],  // 原住民族語言線上詞典 (太魯閣語) "lihaw=鏡子"; IPA: row orthography rule
     tao: ["kagami", "kaɡami"],  // 原住民族語言線上詞典, 雅美語 "kagami | root kagami | 鏡子"; IPA: regular orthography (Japanese loan)
+    zh_han: ["鏡", "kreŋh"],  // StarLing database bigchina, character 鏡 "Character: 鏡 ... Western Han Chinese: kraŋh; Eastern Han Chinese: kreŋh ... English meaning: mirror, looking glass [L.Zhou]" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=鏡; IPA: StarLing Eastern Han reading (row field)
   },
 };

@@ -686,6 +686,12 @@ WORDS.know = {
     mjg: "mede",
     tpy: "plain",
     ame: "plain",
+    vi_mid: "plain",
+    xto: "plain",
+    txb: "plain",
+    ave: "weyd",
+    peo: "gneh",
+    pban: "mana",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1349,5 +1355,11 @@ WORDS.know = {
     mjg: ["mude", "mude"],  // lexibank rob Huzhu; ABVD Tuzu 土族语 "know: mude-"; IPA: source transcription
     tpy: ["xup", "xup"],  // IDS Trumai "know: (ha) xup"; IPA: IDS notation
     ame: ["eñoteñets", "eɲoteɲets"],  // NorthPeruLex, Yanesha' "know: eɲoteɲets"; IPA: IPA from source; ñ=ɲ; -ets verb form like row rreñets
+    vi_mid: ["biết", "ɓiət˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la', Vietnamese-translation section "BIẾT, HAY BIẾT : Biết, hiểu biết. (original: hay: saber: scio, is)" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: b = ɓ (bốn ɓon˧˥), iê = iə (tiếng tiəŋ˧˥), sắc ˧˥
+    xto: ["𑀓𑀭𑁆𑀲𑁆", "kərs"],  // English Wiktionary kärs- (Tocharian A verb 'to know, understand, recognize'); IE-CoR Tocharian A KNOW 'kärsnāṣ | krs-n-a-ʂ | Root /krsā-/' "kärsnāṣ | kɨrsnaʂ | krs-n-a-ʂ | Root /krsā-/, alternating with /karsā-/ in subjunctive and preterite" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Verb root as the row gives roots (𑀭𑁆𑀧𑀸 rpaː, 𑀲𑀮𑁆𑀧𑁆 səlp); ä = ə on the inherent vowel, ā = aː [verifier: The word is confirmed, but Wiktionary cites the root as kärs-. The row cites verb roots the same way (sälp- 𑀲𑀮𑁆𑀧𑁆 səlp), so the cell becomes kärs- with a final ]
+    txb: ["𑀓𑀭𑁆𑀲𑁆", "kərs"],  // English Wiktionary kärs- (Tocharian B verb 'to know, understand, recognize'; Adams 2013:176-177); IE-CoR Tocharian B KNOW 'kärsanaṃ | Root /kərsa-/' "kärsanaṃ | kɨrˈsənə̃ | kərs-ˈən-a-n | Root /kərsa-/, alternating with /karsa-/ in the subjunctive" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Verb root as the row gives roots (𑀭𑀧 rapa, 𑀲𑀮𑁆𑀧𑁆 səlp); ä = ə [verifier: The word is confirmed. The draft spelling 𑀓𑀭𑁆𑀲 read the same inherent vowel as ə on 𑀓 and as a on 𑀲, which is inconsistent. Using the Wiktionary root kärs- matc]
+    ave: ["𐬬𐬀𐬉𐬜", "vaeð"],  // IE-CoR (lexibank/iecor forms.csv), Avestan (Younger), KNOW: 'vaēδa | u̯ai̯ða | 𐬬𐬀𐬉𐬜𐬀 | Stem vaēδ-/vīδ-/vīθ-' "vaēδa | u̯ai̯ða | 𐬬𐬀𐬉𐬜𐬀 | Stem vaēδ-/vīδ-/vīθ- (OAv. vaēdā; perfect used like a present)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Root vaēd- as the row gives verb roots (𐬐𐬀𐬥 kan, 𐬓𐬀𐬞 xʷap); aē written ae as row 𐬀𐬉𐬨 aem [verifier: The word is confirmed, but the source gives the stem as vaēδ- with δ (𐬜), not d (𐬛). The surface and IPA now follow the source's stem. aē is written ae as in th]
+    peo: ["𐎠𐎭𐎠𐎴𐎠", "adaːnaː"],  // IE-CoR (lexibank/iecor), Old Persian, KNOW (Behistun adānā 'I knew') "adānā | a-daːnaː | 𐎠𐎭𐎠𐎴𐎠 | expected: aδānā" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; row gives attested inflected forms (𐎠𐎧𐏁𐎴𐎢𐎫𐎡𐎹 aːxʃnautij, 𐎠𐎩 adʒa)
+    pban: ["*-mànya", "-màɲa"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 2150 "MAIN 2150 *màny L (V) English: know — Regions 4: NW Ce NE SE; Zones 11: A C D E F G J L M N P" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=know; IPA: Verb stem with final -a as the row's verbs (*-bóna, *-páa); ny = ɲ as row *-nyàmà /-ɲàmà
   }
 };

@@ -702,6 +702,10 @@ WORDS.laugh = {
     tao: "plain",
     pyu: "plain",
     aau: "plain",
+    zh_han: "xiao",
+    txb: "plain",
+    pban: "ceka",
+    cmg: "hinixe",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1367,5 +1371,9 @@ WORDS.laugh = {
     tao: ["maming", "mamiŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "maming = 笑 (also mʼing, mamʼing)"; IPA: The row's orthography rule ng→ŋ
     pyu: ["saeru", "saəru"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "saeru = 笑 ; pasaeru = 使...笑"; IPA: The row's orthography rule e→ə (mekan /məkan)
     aau: ["kweyr", "kwejɾ"],  // SIL PNG Abau dictionary (Webonary, abau) "kweyr v laugh. Homkwe hye hekweyr seme kweyr kow. They laughed at him."; IPA: The row's rules y→j, r→ɾ (sueyr /suejɾ)
+    zh_han: ["笑", "shjawh"],  // StarLing database bigchina, character 笑 "Character: 笑 ... Western Han Chinese: shawh; Eastern Han Chinese: shjawh ... English meaning: to laugh, smile" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=笑; IPA: StarLing Eastern Han reading (row field)
+    txb: ["𑀓𑁂𑀭𑁆", "ker"],  // IE-CoR (Heggarty et al.), Tocharian B, meaning 'laugh' "Tocharian B | laugh | keriṃ* | keˈrəj-ə-n | Root /ker-/, pres. stem /kerəy-ə/e-/; attested only in 3pl. keriyeṃ, keryeṃ." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Root ker- as the row cites verbs by root (jok, kəʎ); e = 𑁂 as in the row's 𑀏𑀭𑁆𑀓𑁂𑀦𑁆𑀢𑁆 erkent
+    pban: ["*-cèka", "-cèka"],  // English Wiktionary Reconstruction:Proto-Bantu/-cèka (via kaikki.org Proto-Bantu dump) "*-cèka (infinitive *kʊ̀cèka) verb: 1. to laugh 2. to joke; root *-cèk-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-cèka; IPA: Reconstruction notation copied with tones, verb stem with -a as the row writes verbs (*-dɪ́a, *-nyóa)
+    cmg: ["ᠢᠨᠢᠶᠡ-", "inije-"],  // English Wiktionary инээх (Mongolian), giving the Mongolian-script spelling ᠢᠨᠢᠶᠡᠬᠦ "инээх — to laugh. From Proto-Mongolic *hinixe-" IPA: Transliteration iniye- written the row's way: verb stem with hyphen (ᠢᠳᠡ- ide-), y = j as in ᠰᠠᠶᠢᠨ sajin
   }
 };

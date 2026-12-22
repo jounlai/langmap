@@ -761,6 +761,10 @@ WORDS.sky = {
     udi: "kok",
     pot: "plain",
     pqm: "plain",
+    zh_han: "tian",
+    ja_kanbun: "tian",
+    xng: "tangri",
+    sog: "akasa",
   },
   family2: {
     hi: "akasa",
@@ -1495,5 +1499,9 @@ WORDS.sky = {
     udi: ["гоьг", "ɡøɡ"],  // en.wiktionary гоьг (Udi, Vartashen), citing Voroshil Gukasyan's Udi dictionary p.106 "==Udi== From Proto-Turkic *kȫk 'blue, green' ... Noun (Vartashen) # sky" IPA: Udi Cyrillic: оь = ø (буьтуьм /bytym/ pattern for уь = y), г = ɡ; row blue гогин /ɡoˈɡin/ is the same root
     pot: ["gizhêk", "ɡiʃʊk"],  // en.wiktionary gizhêk (Potawatomi), IPA /ki.ʃʊk/ [ɡi.ʃʊk]; senses 'day', 'sky' "Inherited from Proto-Algonquian *ki·šekwi. Cognate to Ojibwe giizhig. Noun # day # sky" https://en.wiktionary.org/wiki/gizhêk; IPA: Row rule ê = ə (mkedéwa /mkədewa/), zh = ʒ (kazho /kaʒo/), g = ɡ [verifier: en.wiktionary gizhêk is confirmed: '# day', '# sky'. But the page gives IPA /ki.ʃʊk/ [ɡi.ʃʊk], and the row already writes gizhêk as ɡiʃʊk (odanké gizhêk /odaŋɡɛ]
     pqm: ["musikisq", "musikiskʷ"],  // en.wiktionary musikisq (Malecite-Passamaquoddy) "From parts meaning clear and day. Cognate with Western Abenaki mósikiskʷ 'clear blue sky' ... Noun (inanimate), locative musikiskuk # sky" https://en.wiktionary.org/wiki/musikisq; IPA: Row rule final q = kʷ (wolokasq /wolokaskʷ/)
+    zh_han: ["天", "thiǝ̄n"],  // StarLing bigchina (S. Starostin) "天 ... Western Han Chinese: thjǝ̄n Eastern Han Chinese: thiǝ̄n ... English meaning : sky, Heaven" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E5%A4%A9; IPA: StarLing Eastern Han reading, the row's system
+    ja_kanbun: ["天", "ame"],  // 普及版 字通 (kotobank), 天; デジタル大辞泉 漢字項目 "[字訓] あめ・そら ... [古辞書の訓] 〔名義抄〕天 アメ・ハルカナリ・タカシ; ［訓］ あめ あま １ 大空。" https://kotobank.jp/word/%E5%A4%A9; IPA: Kun あめ from 名義抄 and 字通, written with the row's modern kun-reading rule
+    xng: ["ᠲᠩᠷᠢ", "teŋɡeri"],  // 華夷譯語 (Hua-Yi yiyu, 1389), 天文門, zh.wikisource; en.wiktionary тэнгэр etymology ""天 騰吉里(舌)"; Wiktionary: "cmg:ᠲᠩᠷᠢ<ts:teŋ[gä]ri> ... inh xng:ᠲᠩᠷᠢ<ts:teŋ[gä]ri>"" https://zh.wikisource.org/wiki/華夷譯語; IPA: Wiktionary's Middle Mongol transcription teŋgäri, written as the row writes e
+    sog: ["ʾqʾc", "aːkaːtʃ"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'sky', lexeme 271-145-1 "271-145-1 | ākāč | phonemic aːkaːt͜ʃ | native ʾqʾc | difficult to choose between this word ('sky, atmosphere') and smʾn ('heaven', in M texts also 'sky')" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; affricate written tʃ as in the row (cšm tʃaʃm)
   }
 };

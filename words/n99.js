@@ -825,6 +825,7 @@ WORDS.n99 = {
     ohu: "dec",
     es_sgl: "dec",
     crk: "sub",
+    sa_edu: "unit",
   },
   routes: {
     dec: {
@@ -1663,5 +1664,6 @@ WORDS.n99 = {
     ohu: ["kilencvenkilenc", "kilɛntsvɛnkilɛnts"],  // UESz, entry kilencven, uesz-K.pdf "kilencven A: 1508 kilenzven kilencet (DöbrK. 351); 1519 kýlencʒwen (JordK. IIIa) J: 'kilencszer tíz | neunzig'" https://uesz.nytud.hu/files/uesz-K.pdf; IPA: The Döbrentei Codex (1508, still Old Hungarian period) attests 'ninety-nine' itself: kilenzven kilencet, accusative of kilencven kilenc. IPA follows regular orthography (c=/ts/, e=/ɛ/), as in the row's ezer /ɛzɛr/. Written as one word, as Hungarian writes numerals.
     es_sgl: ["noventa y nueve", "noˈβenta i ˈnweβe"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "las noventa y nueve suelen salir aviesas y torcidas" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: nieve /ˈnjeβe/, viento /ˈbjento/ (β intervocalic)
     crk: ["ᑫᑳᐨ ᒥᑖᑕᐦᑐᒥᑕᓇᐤ", "keːkaːtʃ mitaːtahtomitanaw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); same as the cr row's n99 cell "kêkâc-mitâtahtomitanaw IPC — ninety-nine, 99 (CW)" https://itwewina.altlab.app/search?q=kêkâc mitâtahtomitanaw; IPA: SRO: ê=eː, â=aː, c=tʃ; identical to the cr row /keːkaːtʃ mitaːtahtomitanaw
+    sa_edu: ["नवनवतिः", "nɐʋɐnɐʋɐtih"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 531 "nava—navati f. 99 (in RV. for any large number)" https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=navanavati&input=slp1&output=iast; IPA: Row style for numerals in -ti: nominative visarga = h (विंशतिः ʋĩɕɐtih), a = ɐ, v = ʋ
   }
 };

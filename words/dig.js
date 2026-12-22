@@ -614,6 +614,8 @@ WORDS.dig = {
     sms: "kajwa",
     evn: "plain",
     slr: "karz",
+    vi_mid: "daw",
+    zh_han: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1196,5 +1198,7 @@ WORDS.dig = {
     sms: ["kuäivvad", "ˈkuaivːɒd"],  // NorthEuraLex (Dellert 2020) Skolt Sami "840_dig: rääppad /raːpːɒd/, kuäivvad /kuaivːɒd/"; IPA: NorthEuraLex IPA
     evn: ["улэми", "uləːmiː"],  // en.wiktionary 'улэми' (Evenki); NorthEuraLex Evenki 840_dig чокчоми "улэми verb 'to dig' /uləːmiː/" IPA: Wiktionary IPA
     slr: ["qazığusı", "qɑzɨʁusɨ"],  // en.wiktionary 'qazığusı' (Salar) "qazığusı verb 'to dig' /qɑzɨʁusɨ/, inherited from Proto-Turkic *kaŕ-" https://en.wiktionary.org/wiki/qazığusı; IPA: Wiktionary IPA
+    vi_mid: ["đào", "ɗaːw˨˩"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "ĐÀO ĐẾT : Đào đất. Đào ao : Đào ao. Đào giống : Đào giếng." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: đ = ɗ (đen /ɗɛn˧/), ao = aːw (cao /kaːw˧/), huyền ˨˩
+    zh_han: ["掘", "gwat"],  // StarLing bigchina, character 掘, Eastern Han reading "Character: 掘 ... Eastern Han Chinese: gwat ... English meaning: to dig through; Russian: рыть, копать" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading as in the row
   }
 };

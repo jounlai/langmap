@@ -602,6 +602,10 @@ WORDS.burn = {
     cjs: "plain",
     ybe: "plain",
     yuy: "plain",
+    zh_han: "plain",
+    vi_mid: "plain",
+    pban: "plain",
+    fro: "ardeo",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1170,5 +1174,9 @@ WORDS.burn = {
     cjs: ["кӧй", "køj"],  // Robbeets et al. 2021 dataset: Shor "Shor | burn (intr.) (v.) | köy" https://github.com/lexibank/robbeetstriangulation; IPA: row's Cyrillic rule ӧ = ø (cat кӧшке /køʃke/); verb stem as the row's eat чии
     ybe: ["küy", "kyj"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | burn (intr.) (v.) | küy" https://github.com/lexibank/robbeetstriangulation; IPA: ü = y, y = j; verb stem as the row's see kör
     yuy: ["ʃəda", "ʃəda"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | burn (intr.) (v.) | ʃəda" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA; stem as the row's eat ede
+    zh_han: ["燒", "ń̥jaw"],  // StarLing Chinese characters database (Starostin), Eastern Han Chinese reading "Character: 燒 ... Eastern Han Chinese: ń̥jaw ... English meaning: to burn, incinerate [L.Zhou]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E7%87%92; IPA: Starostin Eastern Han reading as the row
+    vi_mid: ["cháy", "caj˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "cháy: queimarse: comburi. cháy nhà: queimarse a casa: comburi domum" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ch = c (cha caː˧), ay = aj (tay taj˧), sắc ˧˥
+    pban: ["*-dʊ̀ngʊda", "-dʊ̀nɡʊda"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 1225 "MAIN 1225 *dʊ̀ngʊd L (V) English: burn intr.; be hot — Regions 5: NW SW Ce NE SE; Zones 12: C E F G H J K L M N R S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=burn; IPA: Verb stem with final -a as the row's verbs; ng = nɡ as row *ìbɪ̀ngʊ̀ /ìbɪ̀nɡʊ̀
+    fro: ["ardoir", "arˈdoi̯r"],  // English Wiktionary, Old French ardoir (alt. ardre, ardeir), with Béroul quotation "ardoir — (transitive) to burn (set on fire). Béroul, Tristan: 'Ardoir le veut premierement.'" https://en.wiktionary.org/wiki/ardoir; IPA: Row rule oi = oi̯ with final stress (savoir saˈvoi̯r, veoir vəˈoi̯r)
   }
 };

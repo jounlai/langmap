@@ -1002,6 +1002,7 @@ WORDS.language = {
     aln: "tongue",
     lhu: "plain",
     qxs: "plain",
+    zh_han: "speech",
   },
   routes: {
     tongue: {"color":"#dc2626","emoji":"👅","en":"the tongue (langue, язык, dil)","ja":"舌（langue, язык, dil）","ko":"혀 (langue, язык, dil)","zh":"舌头（langue、язык、dil）","yue":"脷（langue、язык、dil）","vi":"cái lưỡi (langue, язык, dil)","th":"ลิ้น (langue, язык, dil)","id":"lidah (langue, язык, dil)","hi":"जीभ (langue, язык, dil)","de":"die Zunge (langue, язык, dil)","fr":"l'organe, la langue (langue, язык, dil)","it":"l'organo, la lingua (langue, язык, dil)","es":"el órgano, la lengua (langue, язык, dil)","pt":"o órgão, a língua (langue, язык, dil)","ru":"орган язык (langue, язык, dil)","uk":"орган язик (langue, язык, dil)","ar":"اللسان (langue, язык, dil)","he":"הלשון (langue, язык, dil)","sw":"ulimi (langue, язык, dil)"},
@@ -1943,5 +1944,6 @@ WORDS.language = {
     aln: ["gjuhë", "ɟuːh"],  // English Wiktionary, Albanian gjuhë (kaikki.org dump), Gheg pronunciation "gjuhë noun: tongue; speech; language — (southern Gheg, central Gheg) [ˈɟ͡ʝũːh]" https://en.wiktionary.org/wiki/gjuhë; IPA: same word as the row's tongue gjuhë, written in the row's notation ɟuːh
     lhu: ["tɔ-khɔ̂", "tɔkʰɔ̂"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb; English Wiktionary 'language' translation table (Lahu khɔ̂) "BlackLahu | language | tɔ³³khɔ⁵³" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs (33 unmarked, 53 ^). kh → kʰ as the row's phɨ̂ pʰɯ̂.
     qxs: ["zɿmə", "zɿ˧˩mə˥˥"],  // Sun 1991 (lexibank suntb), Taoping Qiang "language 语言: zɿ³¹mə⁵⁵"; IPA: Sun IPA, tone letters
+    zh_han: ["語", "ŋá"],  // StarLing Chinese characters database (Starostin), bigchina, 語 (same character as the zh_tang/och cells) "Character: 語 ... Western Han Chinese: ŋá Eastern Han Chinese: ŋá ... Middle Chinese: ŋö́ ... English meaning: to talk, tell" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=語; IPA: Starostin's Eastern Han reading as given
   },
 };

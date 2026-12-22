@@ -656,6 +656,7 @@ WORDS.heavy = {
     yur: "plain",
     tao: "plain",
     pyu: "plain",
+    zh_han: "zhong",
   },
   family2: {
     zh_xa: "zhong",
@@ -1287,5 +1288,6 @@ WORDS.heavy = {
     yur: ["pkeʼy", "pkeʔj"],  // Yurok Language Project dictionary (UC Berkeley) "pke'y be heavy"; IPA: The row's orthography rules: ʼ after a vowel = ʔ (skueʼ /skuʔ), y→j
     tao: ["marehmet", "marəhmət"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "marehmet = 重 (rehmet = 重；重量)"; IPA: The row's orthography rule e→ə
     pyu: ["aludrun", "aluɖun"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "aludrun = 重"; IPA: The row's retroflex digraph rule (tremekel /ʈəməkəɭ): dr→ɖ
+    zh_han: ["重", "ḍhóŋ"],  // StarLing database bigchina (S. Starostin), character 重 "Character: 重 ... Eastern Han Chinese: ḍhóŋ ... Middle Chinese: ḍö́uŋ ... English meaning: be heavy" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading, as the row (property words cited as the bare character, cf. 大 dhāś)
   }
 };

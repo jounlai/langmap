@@ -571,6 +571,8 @@ WORDS.swim = {
     niv: "plain",
     eve: "plain",
     aau: "plain",
+    vi_mid: "plain",
+    cmg: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1107,5 +1109,7 @@ WORDS.swim = {
     niv: ["мрыдь", "mrɯɟ"],  // Wiktionary (Nivkh) via kaikki.org "мрыдь (verb) /mrɤɟ/: to swim, to go swimming (Amur)"; IPA: Entry IPA /mrɤɟ/, normalised to the row's ы → ɯ (пʼрыдь /pʰrɯɟ); -дь is the citation form, as in the row
     eve: ["тэлагандай", "təlaɡandaːj"],  // Wiktionary (Even) via kaikki.org "тэлагандай (verb): to swim; form тэлаганда̄й (təlagandāj)"; IPA: From the romanised long-vowel form given in the entry
     aau: ["heyh", "hejh"],  // SIL PNG Abau dictionary (Webonary, abau) "heyh v swim. Hiykwe hu-aw heyh kie. He swam downstream through the water."; IPA: The row's rule y→j
+    vi_mid: ["lội", "loj˧˨ʔ"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "lội: nadar: nato, as. đi lội: passar a nado: transnatare"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row-regular: ôi = oj (tôi toj˧), nặng tone ˧˨ʔ (mẹ mɛ˧˨ʔ)
+    cmg: ["ᠰᠡᠯᠢ-", "seli-"],  // English Wiktionary, Mongolian сэлэх (Mongolian-script spelling ᠰᠡᠯᠢᠬᠦ) "{{mn-verb|ᠰᠡᠯᠢᠬᠦ}} # to swim (of animals, humans) # to row" IPA: Verb stem with hyphen as the row's ᠢᠷᠡ- ire-, ᠰᠢᠲᠠ- ʃita-; script transliteration
   }
 };

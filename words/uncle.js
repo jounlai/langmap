@@ -680,6 +680,7 @@ WORDS.uncle = {
     mic: "unknown",
     khv: "unknown",
     kpj: "split",
+    zh_han: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1302,5 +1303,6 @@ WORDS.uncle = {
     mic: ["ugtlamugsisl", "uktəlamuksisəl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry ugtlamugsisl "ugtlamugsisl Translation: His/her uncle ... Meanings: uncle ... Pronunciation Guide: uk·tê·la·muk·si·sêl; ntlamugsis -- my uncle" https://www.mikmaqonline.org/entries/u/ugtlamugsisl/ugtlamugsisl.html; IPA: Dictionary pronunciation guide; 3sg possessed form as row ugpaqam 'his/her back'
     khv: ["ес", "es"],  // IDS Khwarshi (Khwarshi dialect) 'uncle' (lexibank ids) "2-510 uncle: ес, ишатІес хунду эс, обутІес хунду эс" https://github.com/lexibank/ids; IPA: IDS transliteration (es)
     kpj: ["wɨlana", "wɨlana"],  // IDS Karajá 'uncle' (lexibank ids) "2-510 uncle: wɨlana; 2-511 mother's brother: laǰirə" https://github.com/lexibank/ids; IPA: IDS phonemic
+    zh_han: ["叔父", "ćǝuk bwá"],  // StarLing Chinese characters database (Starostin), Eastern Han readings of 叔 and 父; term per 爾雅·釋親 (父之晜弟…後生為叔父) "叔 Eastern Han Chinese: ćǝuk ... Russian meaning: дядя (младший брат отца); 父 Eastern Han Chinese: bwá, English meaning: father, (relative of father's generation:) uncle; 舅 Eastern Han gǝ́w 'uncle' (mother's brother)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E5%8F%94; IPA: Starostin Eastern Han readings joined with a space like the row's compounds (明日 mraŋ ńǝt). Family: split. The father's brother is shown; the mother's brother is 舅 gǝ́w (note)
   },
 };

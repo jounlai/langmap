@@ -675,6 +675,10 @@ WORDS.lake = {
     ckt: "plain",
     piu: "plain",
     ybe: "kol",
+    zh_han: "hu",
+    vi_mid: "hu",
+    xng: "naxur",
+    sa_edu: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1316,5 +1320,9 @@ WORDS.lake = {
     ckt: ["гытгын", "ɣətɣən"],  // English Wiktionary, Chukchi гытгын "гытгын (gətgən) noun: lake" https://en.wiktionary.org/wiki/%D0%B3%D1%8B%D1%82%D0%B3%D1%8B%D0%BD; IPA: transliteration given; г=ɣ, ы=ə as row (выквын /wəkwən)
     piu: ["uru", "uɻu"],  // English Wiktionary, Pintupi-Luritja uru "uru noun: lake" https://en.wiktionary.org/wiki/uru; IPA: row orthography rule (r=ɻ as yuru /juɻu, waru /waɻu)
     ybe: ["köl", "køl"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "lake (n.)=köl, kül" https://github.com/lexibank/robbeetstriangulation; IPA: phonemic source transcription; ö=ø as row (köz /køz)
+    zh_han: ["湖", "ɣā"],  // StarLing bigchina (S. Starostin) "湖 ... Eastern Han Chinese: ɣā ... English meaning : lake" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E6%B9%96; IPA: StarLing Eastern Han reading, the row's system
+    vi_mid: ["hồ", "ho˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (1991 translation) ""HỒ : Cái ao lớn. Đầm. Cùng một nghĩa." (a large pond; đầm, same meaning)" https://archive.org/details/tu-dien-viet-bo-la; IPA: Same syllable as the row's hồ tiêu /ho˨˩/
+    xng: ["ᠨᠠᠭᠤᠷ", "naur"],  // 華夷譯語 (Hua-Yi yiyu, 1389), 地理門, zh.wikisource; en.wiktionary нуур ""湖 納兀兒"; Wiktionary нуур: "from Classical Mongolian ᠨᠠᠭᠤᠷ, from Middle Mongol ᠨ᠋ᠠᠭ᠍ᠤᠷ, from Proto-Mongolic *naxur"" https://zh.wikisource.org/wiki/華夷譯語; IPA: The Chinese transcription 納兀兒 na-u-r, with the medial ɣ dropped as the row does (ᠬᠠᠯᠠᠭᠤᠨ qalaun, ᠰᠢᠪᠠᠭᠤᠨ ʃibaun)
+    sa_edu: ["सरोवरम्", "sɐɾoːʋɐɾɐm"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 1183 "saro-vara n. (accord. to some also m.) a lake or large pond, any piece of water deep enough for the lotus, Kāv.; Pur. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php; IPA: Neuter nominative in -m like the row's जलम् dʑɐlɐm; row letter values ɐ, ɾ, ʋ, oː
   }
 };

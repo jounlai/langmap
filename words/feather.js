@@ -660,6 +660,10 @@ WORDS.feather = {
     bm: "plain",
     slr: "plain",
     mjg: "plain",
+    cmg: "plain",
+    ave: "pornom",
+    txb: "plain",
+    sog: "pornom",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1292,5 +1296,9 @@ WORDS.feather = {
     bm: ["si", "si"],  // Bamadaba (Vydrin et al.) "sí (síi; shí) n. 1 • poil. 2 • cheveu. 3 • plume." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography; one word for hair/feather counts
     slr: ["mimilük", "mimiliux"],  // English Wiktionary, Salar mimilük (refs Potanin p.429, Stroy p.411, Lin Lianyun 1992 p.33) "tüx noun: a hair; feather (dialectal); /tʰyx/" https://en.wiktionary.org/wiki/t%C3%BCx; IPA: stated in source [verifier: Wiktionary marks tüx 'feather' as dialectal (Ili Salar) and gives mimilük as its synonym; mimilük 'feathers' /mimiliux/ is the general word and is listed first ]
     mjg: ["fuudi", "fuːdi"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "feather (n.)=fuudi" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule (double vowel = long)
+    cmg: ["ᠥᠳᠦ", "ødy"],  // StarLing Mongolic etymological database, Proto-Mongolian *hödü "*hödü Meaning: feather ... Written Mongolian: ödü; Middle Mongolian: odun (HY 15, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=feather; IPA: Transliteration ödü: ö = ø, ü = y as the row (ᠨᠢᠳᠦ nidy)
+    ave: ["𐬞𐬀𐬭𐬆𐬥𐬀", "parəna"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'feather' "parəna | parəna | parna | 𐬞𐬀𐬭𐬆𐬥𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration parəna (script writes ə), as the row's 𐬛𐬀𐬧𐬙𐬀𐬥 dantan
+    txb: ["𑀧𑀭𑀼𑀯", "paruwa"],  // IE-CoR (Heggarty et al. 2023), Tocharian B 'feather' "paruwa | paˈrəwa | Plurale tantum." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Brahmi spelled from the transliteration and IPA by transliteration, as the row's 𑀰𑀼𑀯 ɕuwa
+    sog: ["prn", "parn"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'feather' "parn | parn | prn | reconstructed from S prn" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
   }
 };

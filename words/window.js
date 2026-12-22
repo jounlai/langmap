@@ -875,6 +875,7 @@ WORDS.window = {
     cic: "plain",
     stq: "fenestra",
     szy: "plain",
+    zh_han: "chuang",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1703,5 +1704,6 @@ WORDS.window = {
     cic: ["aahashtahliʼ", "aːhaʃtahliʔ"],  // en.wiktionary 'window' translation table "* Chickasaw: {{t+|cic|aahashtahli'}}, {{t+|cic|winda'}}" https://en.wiktionary.org/wiki/window; IPA: row orthography: aa = aː (yaakniʼ /jaːkniʔ), sh = ʃ, hl = ɬ cluster as written lh, ʼ = ʔ [verifier: The table confirms aahashtahli' (alongside winda'). In the row's spelling only lh is ɬ, and hl is a plain h + l sequence, so the drafted ɬ is not supported. Cor]
     stq: ["Finster", "ˈfɪnstər"],  // en.wiktionary 'window' translation table (Saterland Frisian) "*: Saterland Frisian: {{t+|stq|Finster}}" https://en.wiktionary.org/wiki/window; IPA: row orthography: i = ɪ (Fisk /fɪsk), -er = ər (Woater /ˈvɔːtər), initial stress
     szy: ["sasingalan", "sasiŋalan"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "sasingalan 窗" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (ng=ŋ)
+    zh_han: ["窗", "ṣhōŋ"],  // StarLing Chinese characters database (Starostin), bigchina, 窗 (same character as the zh_tang cell) "Character: 窗 ... Eastern Han Chinese: ṣhōŋ ... Middle Chinese: c̣hạuŋ ... English meaning: window" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=窗; IPA: Starostin's Eastern Han reading as given
   },
 };

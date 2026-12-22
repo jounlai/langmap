@@ -1070,6 +1070,7 @@ WORDS.yesterday = {
     fud: "distinct",
     ptrk: "distinct",
     bjn: "distinct",
+    p_dra: "distinct",
   },
   routes: {
     same: {"color":"#db2777","emoji":"🔁","en":"one word for yesterday and tomorrow","ja":"昨日と明日が同じ語","ko":"어제와 내일이 한 낱말","zh":"昨天和明天同一个词","yue":"尋日同聽日同一個詞","vi":"một từ cho hôm qua và ngày mai","th":"คำเดียวทั้งเมื่อวานและพรุ่งนี้","id":"satu kata untuk kemarin dan besok","hi":"बीते और आने वाले कल का एक शब्द","de":"ein Wort für gestern und morgen","fr":"un mot pour hier et demain","it":"una parola per ieri e domani","es":"una palabra para ayer y mañana","pt":"uma palavra para ontem e amanhã","ru":"одно слово для вчера и завтра","uk":"одне слово для учора й завтра","ar":"كلمة واحدة لأمس وغد","he":"מילה אחת לאתמול ולמחר","sw":"neno moja kwa jana na kesho"},
@@ -2085,5 +2086,6 @@ WORDS.yesterday = {
     fud: ["nānafi", "naːnafi"],  // POLLEX, East Futuna, Moyse-Faurie 1993 (Mfr) "OC.QANA-NAFI | Naanafi | Hier | (Mfr)" https://pollex.eva.mpg.de/language/east-futuna/; IPA: doubled vowel = long vowel, macron as in the row (māsina)
     ptrk: ["*kǟčä", "kæːtʃæ"],  // Clauson pp.692–695; Räsänen VEWT p.245 — via en.Wiktionary Reconstruction:Proto-Turkic/kǟčä "# evening # night # yesterday ... Uzbek kecha 'yesterday', Kazakh кеше 'yesterday'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/kǟčä; IPA: row rule ä→æ, č→tʃ (*täbä tæbæ, *ič- itʃ)
     bjn: ["kamarian", "kamarian"],  // SIL Webonary Banjar dictionary "kamarian 1 kemarin yesterday 2 sore afternoon; early evening" https://cloud-api.webonary.org/v1/search/entry/banjar?text=yesterday; IPA: Row orthography rule (plain Latin)
+    p_dra: ["*nēṟ-", "neːr"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian: *nēr_- Meaning: yesterday; Proto-South Dravidian: *nēr_-; Proto-Telugu: *ninn-; Proto-Gondi-Kui: *ner_-. Notes: Tel. *ninn- < *ner_-n-." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=yesterday&method_meaning=substring; IPA: StarLing r_ = ṟ, written ṟ and read /r/ as in the row's *nūṟu /nuːru and *uṟum- /urum; hyphen dropped
   },
 };

@@ -904,6 +904,9 @@ WORDS.tear = {
     crk: "eyewater",
     mic: "plain",
     szy: "luseq",
+    zh_han: "plain",
+    vi_mid: "eyewater",
+    psem: "dima",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1767,5 +1770,8 @@ WORDS.tear = {
     crk: ["ᐅᐢᑮᓯᒁᐳᕀ", "oskiːsikwaːpoj"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); same form as the cr row's tear cell "oskîsikwâpoy NI-2 — oskîsikwâpoy- tears (CW)" https://itwewina.altlab.app/search?q=oskîsikwâpoy; IPA: SRO: î=iː, â=aː, final y=j; identical to the cr row /oskiːsikwaːpoj
     mic: ["saqpiguʼn", "saxpiɡuːn"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry saqpigu'n "saqpigu'n Translation: Tear drop Part of Speech: noun inanimate ... Pronunciation Guide: sahk·pi·guun" https://www.mikmaqonline.org/entries/s/saqpigu'n/saqpigu'n.html; IPA: Dictionary pronunciation guide
     szy: ["lusaʼ", "lusaʔ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 撒奇萊雅語 "lusaʼ 淚水；眼淚" https://e-dictionary.ilrdf.org.tw/; IPA: Sakizaya orthography, ʼ=ʔ
+    zh_han: ["淚", "rwǝś"],  // StarLing Chinese characters database (Starostin), Eastern Han Chinese reading "Character: 淚 ... Eastern Han Chinese: rwǝś ... English meaning: tear [Han]. (The older word 涕 l̥iǝ̄́j 'tears' is not tagged Han.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E6%B7%9A; IPA: Starostin Eastern Han reading as the row
+    vi_mid: ["nước mắt", "nɨək˧˥ mat˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la', s.v. chảy "chảy: correr cousa liquida: fluo, is. chảy nước mắt ra: correr as lagrimas dos olhos: fluunt lacrymae ex oculis" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row cells nước nɨək˧˥ (water) and mắt mat˧˥ (eye = con mắt)
+    psem: ["*dimʕ-at-", "dimʕat"],  // StarLing Semitic etymology database (Militarev & Kogan), no. 2030 "Proto-Semitic: *dimʕ-at-/*damʕ- Meaning: tear (-drop) Akkadian: dīm/ntu ... Ugaritic: dmʕ ... Hebrew: dimʕā ... Syrian Aramaic: demʕĕtā" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%5Cdata%5Csemham%5Csemet&text_meaning=tear&method_meaning=substring; IPA: Reconstruction notation in the row's style (*ʔanṯ-at- /ʔanθat)
   },
 };

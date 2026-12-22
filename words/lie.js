@@ -571,6 +571,9 @@ WORDS.lie = {
     evn: "plain",
     tao: "plain",
     aau: "plain",
+    zh_han: "plain",
+    txb: "legh",
+    orv: "legh",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1111,5 +1114,8 @@ WORDS.lie = {
     evn: ["хуклэми", "xukləːmiː"],  // Wiktionary (Evenki) via kaikki.org "хуклэми (verb) /xuk.ləː.miː/: to lie (intransitive); form хуклэ̄мӣ"; IPA: Pronunciation stated in the entry; the -ми citation form matches the row (девми)
     tao: ["mirey", "mirəj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "mirey = 躺"; IPA: The row's orthography rules: e→ə, y→j
     aau: ["won", "won"],  // SIL PNG Abau dictionary (Webonary, abau) "won 2 v lie down"; IPA: Regular Abau orthography, as in the row (kamon /kamon)
+    zh_han: ["臥", "ŋhwǟh"],  // StarLing database bigchina, character 臥 "Character: 臥 ... Western Han Chinese: ŋhwājh; Eastern Han Chinese: ŋhwǟh ... English meaning: lie down, sleep [L.Zhou]" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=臥; IPA: StarLing Eastern Han reading (row field)
+    txb: ["𑀮𑁆𑀬𑀓𑁆", "ljək"],  // English Wiktionary lyäk- (Tocharian B), citing Adams 2013 p. 615; also in the 'lie down' translation table "lyäk- verb: to lie, lie down. From Proto-Tocharian, from PIE *legʰ- 'to lie down'. Adams:2013 head=lyäk- page=615" https://en.wiktionary.org/wiki/lyäk-; IPA: Verb root as the row writes verbs (𑀬𑁄𑀓𑁆 jok, 𑀓𑀮𑁆𑀬𑁆 kəʎ); ä = ə with the bare akṣara and ly = 𑀮𑁆𑀬, as in the row's 𑀮𑁆𑀬𑀫𑁆 lyam / xto lyäm ljəm
+    orv: ["лежати", "leʒati"],  // ru.wiktionary лежати (Древнерусский section): 'лежать' "лежати {{гл orv}} Значение: лежать" IPA: Regular reading of the Old East Slavic spelling (ж = ʒ, л palatal before е, marked ʲ as in the row's newest verb сѣдѣти sʲedʲeti); infinitive -ти as in the row's ѣсти, пити [verifier: The word is confirmed. The row marks ʲ only before ѣ/ѧ/ꙗ and leaves consonants before plain е unmarked (mereti, pepelŭ, velikŭ, letʲeti), so lʲeʒati becomes leʒ]
   }
 };

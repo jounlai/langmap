@@ -753,6 +753,8 @@ WORDS.who = {
     gqu: "plain",
     duu: "plain",
     fkv: "plain",
+    zh_han: "ta",
+    vi_mid: "sai",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1472,5 +1474,7 @@ WORDS.who = {
     gqu: ["həŋ35 na42", "həŋ˧˥ na˦˨"],  // IDS Qau Kelao via lexibank/ids "who? | həŋ.35 na.42" https://github.com/lexibank/ids; IPA: IDS phonemic with tone numbers in the row's style
     duu: ["ɑmi", "ɑmi"],  // Sun 1991 (Trung) via lexibank/suntb "Trung who 谁: ɑ³¹mi⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones dropped as in the row
     fkv: ["kuka", "ˈkukɑ"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup hvem "hvem ( pron. ) (pron.) kuka" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=hvem; IPA: Row orthography a = ɑ
+    zh_han: ["誰", "ʒ́wǝj"],  // StarLing Chinese characters database (Starostin), Eastern Han Chinese reading "Character: 誰 ... Eastern Han Chinese: ʒ́wǝj ... English meaning: who" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E8%AA%B0; IPA: Starostin Eastern Han reading as the row
+    vi_mid: ["ai", "aːj˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "Ai: quem: quis. ai đấy: quem esta ahi: quis est ibi. ai đi: quem vai: quis it" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ai = aːj (tai taːj˧), level tone ˧
   }
 };

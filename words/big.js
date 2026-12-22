@@ -787,6 +787,7 @@ WORDS.big = {
     ybe: "plain",
     tpy: "plain",
     ame: "plain",
+    emy: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1551,5 +1552,6 @@ WORDS.big = {
     ybe: ["pezik", "pezik"],  // lexibank rob WestYugur (row uses rob notation: per, paš); ABVD Western Yugu bezək "big: pezik"; IPA: source transcription
     tpy: ["daii", "daii"],  // IDS Trumai (Guirardello) "big: daii"; IPA: IDS phonemic notation, same as row
     ame: ["atarr", "ataɻ"],  // NorthPeruLex (lexibank northperulex), Yanesha' "big: ataɻ"; IPA: IPA from source; surface by row orthography rr=ɻ (rreñets/ɻeɲets)
+    emy: ["lakam", "lakam"],  // Erik Boot 2009, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb) "» LAKAM > lakam "big, great, wide"" http://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Transliteration read directly as the row (witz wits, haʼ haʔ); no special letters
   }
 };

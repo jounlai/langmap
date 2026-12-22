@@ -640,6 +640,8 @@ WORDS.horn = {
     dlg: "bunur",
     ybe: "bunur",
     yuy: "eber",
+    it_dan: "kerh",
+    es_sgl: "kerh",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1257,5 +1259,7 @@ WORDS.horn = {
     dlg: ["муос", "muos"],  // English Wiktionary translation table 'horn' (Dolgan: муос); Robbeets et al. 2021 dataset Dolgan horn muos "Dolgan: муос; Robbeets: Dolgan | horn (n.) | muos" https://en.wiktionary.org/wiki/horn; IPA: Robbeets transcription; diphthong uo as the row's fire уот /uot/
     ybe: ["moŋus", "moŋus"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | horn (n.) | moŋus" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
     yuy: ["ewer", "ewer"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | horn (n.) | ewer" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
+    it_dan: ["corno", "ˈkɔrno"],  // Dante, Divina Commedia, Purgatorio XXXII.143–144 (Project Gutenberg #1000); en.wiktionary corno (Italian) ""Le prime eran cornute come bue, / ma le quattro un sol corno avean per fronte" (Purg. XXXII); also "come face le corna la lumaccia" (Inf. XXV). Wiktionary: corno {{it-pr|còrno}} horn, antler (of an animal)" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Wiktionary pronunciation còrno (open o), as the row writes open vowels (vento ˈvɛnto)
+    es_sgl: ["cuerno", "ˈkweɾno"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 ""Llegó el cabrero, y, asiéndola de los cuernos, como si fuera capaz de discurso" (the goat); "el cabrero dio dos palmadas sobre el lomo a la cabra, que por los cuernos..."" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular spelling: ue = we, r = ɾ before consonant as in the row (madre ˈmaðɾe)
   }
 };

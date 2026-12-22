@@ -1027,6 +1027,7 @@ WORDS.husband = {
     frr_amr: "man",
     auj: "man",
     ruq: "man",
+    zh_han: "wopito",
   },
   family2: {
     no: "man",
@@ -2021,5 +2022,6 @@ WORDS.husband = {
     frr_amr: ["maan", "maːn"],  // English Wiktionary, North Frisian maan, labelled Föhr-Amrum (kaikki.org North Frisian dump) "maan (Föhr-Amrum) masculine: man (adult male human); husband"; IPA: Same word and IPA as the row's man maan /maːn
     auj: ["amə̀dən", "aˈmədən"],  // English Wiktionary, Appendix:Awjila Swadesh list "41 | husband | amə̀dən"; IPA: Row grave-accent stress convention; homonym lock man/husband
     ruq: ["bărbat", "bərˈbat"],  // English Wiktionary, Appendix:Megleno-Romanian Swadesh list "husband = bărbat (man = bărbat, mascur)"; IPA: Same word and IPA as the row's man bărbat /bərˈbat (homonym lock man/husband)
+    zh_han: ["夫", "pwa"],  // StarLing database bigchina, character 夫 "Character: 夫 ... Western Han Chinese: pa; Eastern Han Chinese: pwa ... English meaning: man, husband; suffix for men in various occupations" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=夫; IPA: StarLing Eastern Han reading (row field)
   },
 };

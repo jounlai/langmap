@@ -760,6 +760,8 @@ WORDS.cloud = {
     bbl: "plain",
     szy: "plain",
     pyu: "plain",
+    vi_mid: "rmil",
+    sog: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1502,5 +1504,7 @@ WORDS.cloud = {
     bbl: ["დოხკ", "doxkʼ"],  // en.wiktionary 'დოხკ' (Bats) "დოხკ noun 'cloud' /ˈdoxkʼ/, inherited from Proto-Nakh *doxḳ" https://en.wiktionary.org/wiki/დოხკ; IPA: Wiktionary IPA
     szy: ["ladem", "ladəm"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) Sakizaya; en.wiktionary 'ladem' "撒奇萊雅語 ladem 雲; Wiktionary ladem noun 'cloud' /la.ˈdəm/" https://e-dictionary.ilrdf.org.tw/; IPA: Wiktionary IPA, row style without stress
     pyu: ["kutrem", "kuʈəm"],  // 原住民族語言線上詞典 卑南語 (南王卑南語) "南王卑南語 kutrem 雲" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (tr = ʈ, e = ə: tremekel /ʈəməkəɭ)
+    vi_mid: ["mây", "məj˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR of facsimile) "[mây]: nuvem: nubes; đám mây: nubis pars; mây phủ: protegit nubes" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: â = ə, y = j (row mầy məj˨˩, cây kəj˧), level tone ˧
+    sog: ["pryby", "pariːβeː"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'cloud' "parīβē | pariːβeː | pryby | < *pari-abr- (?)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; surface is IE-CoR's script transliteration as the row's big mzyx from the same source
   }
 };

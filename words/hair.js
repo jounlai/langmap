@@ -750,6 +750,12 @@ WORDS.hair = {
     cni: "plain",
     ame: "plain",
     bfq: "plain",
+    xto: "plain",
+    txb: "plain",
+    ave: "plain",
+    vi_mid: "sukq",
+    txg: "plain",
+    pura: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1484,5 +1490,11 @@ WORDS.hair = {
     cni: ["ishitsi", "iʃitsi"],  // Amazonian Voices (lexibank amazonianvoices), Asháninka "hair: iʃitsɨ (possessed form, like row noki 'eye')"; IPA: source IPA; row writes -tsɨ as tsi (kipatsi /kipatsi)
     ame: ["echets", "etʃets"],  // NorthPeruLex (lexibank northperulex) + Amazonian Voices, Yanesha "hair: et͡ʃet͡s / poet͡ʃ (NPL); eːtʃets (AV)"; IPA: source IPA; row ch = tʃ
     bfq: ["kuudalu", "kuːd̪alu"],  // Grierson, Linguistic Survey of India (lexibank lsi), Badaga "Hair: kūdalu (also meiru)"; IPA: LSI transcription; row doubles long vowels (neeru /neːru)
+    xto: ["𑀰𑀸𑀓𑀼", "ɕaːku"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Tocharian A 'hair' (81-68-1) "hair | xto | śāku | phonemic ɕaku" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration rule: ś = 𑀰 = ɕ (𑀰𑀯𑁆 /ɕəw/), ā = aː (𑀫𑀸𑀓𑁆 /maːk/)
+    txb: ["𑀫𑀢𑁆𑀲𑀺", "matsi"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Tocharian B 'hair' (82-68-1) "hair | txb | matsi | phonemic mətsəj / ˈmətsi | Plurale tantum; cognate with Latv. mats?" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration reading (TB a written a, as 𑀢𑀭𑁆𑀓𑀭𑁆 /tarkər/; ts = 𑀢𑁆𑀲 as in the row)
+    ave: ["𐬬𐬀𐬭𐬆𐬯𐬀", "varəsa"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Avestan: Younger 'hair' (128-68-1) "hair | ave | varǝsa | phonemic u̯arsa | native 𐬬𐬀𐬭𐬆𐬯𐬀 | in composita also gaona-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration reading: 𐬬 = v (𐬬𐬊𐬵𐬎 /vohu/), 𐬆 = ə (𐬨𐬆𐬭𐬆𐬖𐬀 /mərəɣa/)
+    vi_mid: ["tóc", "tɔk˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "TÓC : Tóc. Tơ tóc : Sợi tóc. Để tóc : Nuôi tóc." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: o = ɔ (chó /cɔ˧˥/, ngón /ŋɔn˧˥/), sắc ˧˥
+    txg: ["𗇪", "dji˧˥"],  // en.wiktionary 𗇪 (Tangut), Gong Hwang-cherng / Li Fanwen 2008; Li Fanwen 2012 Concise Xia-Han Dictionary "Pronunciation (Gong Hwang-cherng): *djị² (Li Fanwen 2008): *djị² ... Definitions: hair" https://en.wiktionary.org/wiki/𗇪; IPA: Gong reading, tone 2 = ˧˥ as in the row (𗋽 zjɨr˧˥), tense dot dropped as the row does
+    pura: ["*puna", "puna"],  // en.wiktionary Reconstruction:Proto-Uralic/puna, citing Uralonet 811 "Proto-Uralic *puna Noun: hair. Descendants: Proto-Ugric *påna, Proto-Mari *pŭn, Proto-Mordvinic *pona ... Further reading: Uralonet 811" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/puna; IPA: Row copies the reconstruction without the asterisk
   }
 };

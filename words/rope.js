@@ -638,6 +638,10 @@ WORDS.rope = {
     hop: "plain",
     acu: "plain",
     kos: "calis",
+    p_dra: "plain",
+    zh_han: "sheng",
+    pmh: "plain",
+    cmg: "plain",
   },
   family2: {
     tl: "calis",
@@ -1248,5 +1252,9 @@ WORDS.rope = {
     hop: ["wikpangwa", "wikpaŋʷa"],  // lexibank utoaztecan, Hopi "rope: wíkpaŋwa"; IPA: ngw = ŋʷ as row (ungwa /ʔɨŋʷa)
     acu: ["chapik", "tʃapik"],  // NorthPeruLex (lexibank northperulex), Achuar "rope: chápik [tʃ a p i k]"; IPA: source segments
     kos: ["sucl", "səl"],  // ABVD, Kusaie (Kosraean) "rope: sucl; səl"; IPA: ABVD gives phonemic səl
+    p_dra: ["*nār-", "naːr"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian: *nār- Meaning: rope; Proto-South Dravidian: *nār-; Proto-Telugu: *nār-; Proto-Kolami-Gadba: *nār-; Proto-Gondi-Kui: *nā̆r-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=rope&method_meaning=substring; IPA: Reconstruction copied, ā = aː, hyphen dropped as in the row
+    zh_han: ["繩", "źǝŋ"],  // StarLing Chinese characters database (bigchina, S. Starostin) "Character: 繩 ... Western Han Chinese: lǝŋ; Eastern Han Chinese: źǝŋ; Middle Chinese: źiŋ; English meaning: string, rope, line; to continue" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina&text_character=繩; IPA: Starostin Eastern Han reading as in the row; 繩 is also the och row's rope
+    pmh: ["रज्जु", "radʒːu"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 704 (DSAL) "रज्जु rajju स्त्री रज्जु १ रस्सी (पाअ; उवा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=रज्जु&searchhws=yes; IPA: jj = dʒː as in the row's मज्जार /madʒːaːra/
+    cmg: ["ᠳᠡᠭᠡᠰᠦ", "deɡesy"],  // StarLing Mongolic etymology database (monget), citing Lessing p. 244 "Proto-Mongolian: *deɣe-sü Meaning: rope; Written Mongolian: degesü(n) (L 244); Middle Mongolian: de'esun 'thread' (HY 19), disun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=rope&method_meaning=substring; IPA: Letter-by-letter reading of degesü in the row's style (ᠭᠡᠳᠡᠰᠦ /ɡedesy/)
   }
 };

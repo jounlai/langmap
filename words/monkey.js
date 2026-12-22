@@ -828,6 +828,7 @@ WORDS.monkey = {
     luy: "nkima",
     teo: "plain",
     djr: "plain",
+    zh_han: "hou",
   },
   family2: {
     ln: "nkima",
@@ -1614,5 +1615,6 @@ WORDS.monkey = {
     luy: ["ekhima", "exima"],  // English Wiktionary, monkey translations (primate) ""Luhya: ekhima"" https://en.wiktionary.org/wiki/monkey; IPA: Row rule kh = x (omukhono omuxono, khulia xulia)
     teo: ["edokolet", "edokolet"],  // Kitching 1915, Handbook of the Ateso Language "edokolet, -eni, s., monkey"; IPA: regular orthography as in the row
     djr: ["maŋgi", "maŋɡi"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search "maŋgi monkey" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
+    zh_han: ["猴", "gwā"],  // StarLing database bigchina, character 猴 "Character: 猴 ... Western Han Chinese: gwā; Eastern Han Chinese: gwā ... English meaning: monkey [LZ]" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=猴; IPA: StarLing Eastern Han reading (row field); [LZ] = attested from Late Zhou, so current in Han
   },
 };

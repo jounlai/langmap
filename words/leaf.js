@@ -754,6 +754,8 @@ WORDS.leaf = {
     cjs: "plain",
     tpy: "plain",
     ame: "plain",
+    vi_mid: "sla",
+    xng: "labci",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1480,5 +1482,7 @@ WORDS.leaf = {
     cjs: ["пӱр", "pyr"],  // lexibank rob, Shor "Shor leaf: pür"; IPA: source transcription
     tpy: ["sida", "sida"],  // IDS Trumai "leaf: sida ~ siʔda"; IPA: IDS notation
     ame: ["aspan", "aspan"],  // NorthPeruLex, Yanesha' "leaf: aspán"; IPA: IPA from source
+    vi_mid: ["lá", "laː˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "lá: folha: folium"; translation: "LÁ : Lá cây."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row-regular: a = aː (cá kaː˧˥), sắc tone ˧˥
+    xng: ["ᠨᠠᠪᠴᠢᠨ", "nabtʃin"],  // 華夷譯語 (Hua-Yi yiyu, 1389), 花木門, zh.wikisource ""葉＊ 納不陣" (variant table: 葉 納不陣 / 葉 納卜陳)" https://zh.wikisource.org/wiki/華夷譯語; IPA: Read from the Chinese transcription na-b-čin; n-final form as the row's other Middle Mongol nouns (ᠰᠢᠪᠠᠭᠤᠨ, ᠤᠰᠤᠨ)
   }
 };

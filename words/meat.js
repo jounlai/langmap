@@ -782,6 +782,11 @@ WORDS.meat = {
     slr: "at",
     pot: "plain",
     pyu: "plain",
+    orv: "mems",
+    vi_mid: "sit",
+    txg: "plain",
+    xng: "mikan",
+    kgg: "plain",
   },
   family2: {
     tl: "caro",
@@ -1544,5 +1549,10 @@ WORDS.meat = {
     slr: ["et", "eʰt"],  // en.wiktionary 'et' (Salar) "et noun 'meat, flesh' [eʰt], from Proto-Turkic *et" https://en.wiktionary.org/wiki/et; IPA: Wiktionary IPA (preaspiration like row ot /oʰt)
     pot: ["wiyas", "wijas"],  // en.wiktionary 'wiyas' (Potawatomi) "wiyas noun 'meat' /wi.jas/, inherited from Proto-Algonquian *wi·yawehsi" https://en.wiktionary.org/wiki/wiyas; IPA: Wiktionary IPA
     pyu: ["patraka", "paʈaka"],  // 原住民族語言線上詞典 卑南語 (南王卑南語) "南王卑南語 patraka 肉 (also buwa 肉、肌肉)" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography (tr = ʈ)
+    orv: ["мѧсо", "mʲaso"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Old Novgorod/Old East Slavic 'meat' (245-101-1) "meat | orv | męso | phonemic ˈmʲæsɔ | native мѧсо" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row rule ѧ = ʲa (пѧть /pʲatʲĭ/, дѣтѧ /dʲetʲa/), unstressed broad style
+    vi_mid: ["thịt", "tʰit˧˨ʔ"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "THỊT : Thịt. Đừng thịt : Không ăn thịt, kiêng thịt. ... Làm thịt: Giết một con vật nào để ăn." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: th = tʰ (thuyết /tʰwiət˧˥/), nặng ˧˨ʔ (nhịt /ɲit˧˨ʔ/)
+    txg: ["𗀞", "to˧"],  // en.wiktionary 𗀞 (Tangut), Gong Hwang-cherng / Li Fanwen 2008 readings; Tongyin 15A58 "Pronunciation (Gong Hwang-cherng): *tọ¹ (Li Fanwen 2008): *tọ¹ ... Definitions: to coagulate; meat" https://en.wiktionary.org/wiki/𗀞; IPA: Gong reading, tone 1 = ˧ and the tense-vowel dot dropped as the row does (𗼑 *lhjị² written lhji˧˥)
+    xng: ["ᠮᠢᠬᠠᠨ", "miqan"],  // StarLing Mongolic etymological database (EDAL), Proto-Mongolian *mikan "Proto-Mongolian: *mikan Meaning: meat ... Written Mongolian: miqa(n) (L 540) Middle Mongolian: mixan (HY 24, 48), miqan (SH), mixa (IM), miqan (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget; IPA: Secret History form miqan; the row writes q (ᠭᠠᠯ /qal/)
+    kgg: ["amba", "amba"],  // en.wiktionary Appendix:Kusunda word list (Watters 2006; Aaley & Bodt 2019) "Watters: amba / əmba || n. || flesh, meat; Aaley & Bodt: 126 | the meat | ɐm.ba" https://en.wiktionary.org/wiki/Appendix:Kusunda_word_list; IPA: Watters phonemic transcription, as the row uses
   }
 };

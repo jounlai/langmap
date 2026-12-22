@@ -774,6 +774,8 @@ WORDS.road = {
     kim: "plain",
     cjs: "yol",
     myp: "plain",
+    ja_kanbun: "miti",
+    emy: "beeh",
   },
   family2: {
     it_dan: "camminus",
@@ -1535,5 +1537,7 @@ WORDS.road = {
     kim: ["оруӄ", "oruq"],  // fr.wiktionary оруӄ (tofalar); listed in fr 'chemin' and ru 'дорога' translation tables "'''оруӄ''' # Chemin, route, voie." IPA: Row rule ӄ = q (ӄан /qan/), plain Cyrillic reading
     cjs: ["чол", "tʃol"],  // fr.wiktionary чол (shor); ru.wiktionary дорога translations "'''чол''' # Chemin, route, voie." IPA: Row rule ч = tʃ (чарғанат /tʃarɣanat/)
     myp: ["xagí", "ʔaɡí"],  // fr.wiktionary xagí (Pirahã), citing Everett 1983 p.357 and Handbook of Amazonian Languages 1 p.221 "'''xagí''' # Chemin, sentier. xagí gahióo xogií ... 'la piste d'atterrissage est grande'" https://fr.wiktionary.org/wiki/xagí; IPA: Row rule x = ʔ, g = ɡ
+    ja_kanbun: ["道", "mitɕi"],  // 精選版 日本国語大辞典 (kotobank) みち【道・路・途・径】 "① 通行するための筋。...道路。通路。 [初出の実例]「大坂に 遇ふや嬢子 (をとめ) を 美知 (ミチ) 問へば 直には告らず」(出典：古事記（712）下・歌謡)" https://kotobank.jp/word/%E9%81%93; IPA: Kun reading みち in the row's modern reading rule (ち = tɕi, as 血 tɕi, 土 tsɯtɕi)
+    emy: ["bih", "bih"],  // Erik Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "bih (1) n. road » bi-hi > bih "road" » ta-bi-hi > ta bih "on (the) road" Dresden 41C-1 » SAK-[bi]hi > sak bih "causeway" COB Causeway Stones" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transcription read as the row does (haʼ haʔ, kʼahkʼ)
   }
 };

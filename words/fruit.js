@@ -649,6 +649,9 @@ WORDS.fruit = {
     tn: "plain",
     ts: "plain",
     mui: "buaq",
+    gor: "plain",
+    mdh: "plain",
+    akl: "buna",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1265,5 +1268,8 @@ WORDS.fruit = {
     tn: ["leungô", "leuŋo"],  // Matumo, Setswana-English-Setswana Dictionary (1993), archive.org setswana-en "maungo N.CL.6 ma-, PL. OF leungô, DER F. ungwa ... / fruit n., leungô; maungô" https://archive.org/details/setswana-en; IPA: regular orthography; ng = ŋ as in row ngwana /ŋwana/; row writes without the dictionary's tone/quality diacritics (e.g. molôra/molora only on surface) [verifier: Confirmed: 'fruit n., leungô; maungô' (OCR reads it as /oungd). The drafter said the row drops the circumflex from surfaces, but the row keeps it (molôra /molor]
     ts: ["muhandzu", "muhandzu"],  // Ouwehand, Everyday Tsonga (1966), archive.org "mihandzu — fruit ... muhandzu leyi ya tsokombela — this fruit is sweet" https://archive.org/details/m-ouwehand-everyday-tsonga; IPA: regular Tsonga orthography as in row (dz = dz)
     mui: ["bua", "bua"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BUA buah" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row
+    gor: ["hungo", "ˈhuŋo"],  // ABVD Gorontalo (language 12); Rosetta Gorontalo Swadesh List (archive.org rosettaproject_gor_swadesh-1) "ABVD fruit: huŋo; Rosetta fruit: huŋo" https://abvd.eva.mpg.de/austronesian/language.php?id=12; IPA: Two sources agree on huŋo; penultimate stress as the row (ˈtulu, ˈbuku)
+    mdh: ["unga", "ˈʔuŋa"],  // ABVD Maguindanaon (language 685) via lexibank abvd "fruit: únga" https://abvd.eva.mpg.de/austronesian/language.php?id=685; IPA: ABVD marks stress on the first syllable; initial ʔ as row ina ˈʔina, apuy ˈʔapuj
+    akl: ["bunga", "ˈbuŋa"],  // ABVD Aklanon (language 43); de la Cruz & Zorc 1969 Aklanon dictionary (ERIC ED145704) "ABVD fruit: bú:ŋah; dictionary búnga(h) (n) fruit; magbúnga to bear fruit" https://abvd.eva.mpg.de/austronesian/language.php?id=43; IPA: Stress on first syllable per ABVD/dictionary; optional final h left out with the surface
   }
 };

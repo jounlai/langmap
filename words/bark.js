@@ -548,6 +548,8 @@ WORDS.bark = {
     kaw: "plain",
     tn: "plain",
     rw: "plain",
+    dag: "plain",
+    mrw: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1055,5 +1057,7 @@ WORDS.bark = {
     kaw: ["ꦏꦸꦭꦶꦠ꧀", "kulit"],  // Zoetmulder, Old Javanese–English Dictionary, via SEAlang OJED, entry 918:10 "kulit 918:10 bark, skin, shell; makulit 'with bark'; kinulit 'to peel, shell'" http://sealang.net/ojed/; IPA: Transliteration read by the row's letter values
     tn: ["lekwati", "lekwati"],  // Matumo, Setswana-English-Setswana Dictionary (Brown 4th ed., Botswana Book Centre 1993), archive.org setswana-en "lekwati N. CL.5 le-, SING. OF makwati, the outer bark of a tree, particularly that which is easy to peel. / bark n., of a tree, lekwati" https://archive.org/details/setswana-en; IPA: regular Tswana orthography as in the row (letlalo /letɬalo/, lekgolo)
     rw: ["igishishwa", "iɡiʃiʃwa"],  // Habumuremyi & Uwamahoro, Iriza-Starter 2006 Kinyarwanda-English and English-Kinyarwanda Dictionary (Rwanda Community Net), archive.org "bark ... bark of tree igishishwa." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: regular Kinyarwanda orthography as in row (g=ɡ, sh=ʃ); identical to the Kirundi row's bark igishishwa /iɡiʃiʃwa/
+    dag: ["tipɔɣu", "tipɔɣu"],  // Dagbani–English Dictionary (Blench ed., circulation draft, with Naden et al.): 'tipɔɣu (OCR tipoyu) pl. tipori n. bark' "tipɔɣu pl. tipaɣiri ... n tree-bark" https://www.webonary.org/dagbani/; IPA: row orthography rule (Dagbani spelling = IPA, as vɔɣu /vɔɣu/) [verifier: Confirmed in the Blench/Naden Dagbani dictionary draft: tipɔɣu 'bark'. IPA follows the row rule. Source changed to the copy that was actually reopened.]
+    mrw: ["opis", "opis"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450): 'OPIS — bark, peeling, skin; Tiagoq ian so manga opis a orak a manok ko basoraq. He placed the shell of the chicken eggs in the garbage.' "opis 1 n bark; peeling; skin Tiyago' iyan so manga opis a orak a manok ko basora'." https://www.webonary.org/maranao/; IPA: row orthography rule [verifier: Confirmed in the 1967 print edition. IPA follows the row rule. Source changed to the copy reopened.]
   }
 };

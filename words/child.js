@@ -739,6 +739,8 @@ WORDS.child = {
     egy_dem: "plain",
     tpn: "plain",
     mui: "plain",
+    tyz: "plain",
+    lhu: "plain",
   },
   family2: {
     krc: "bala",
@@ -1457,5 +1459,7 @@ WORDS.child = {
     egy_dem: ["šr", "ʃeːre"],  // Coptic Dictionary Online C6032 ϣⲏⲣⲉ, etymology field (TLA Demotic lemma d6091) "ϣⲏⲣⲉ; egy_lemma šrj, demo_lemma 'šr' d6091, english 'child; son; lad'" https://coptic-dictionary.org/entry/C6032; IPA: Coptic reflex ϣⲏⲣⲉ, written /ʃeːre/ in the cop row child cell
     tpn: ["pitanga", "piˈtãŋa"],  // English Wiktionary Old Tupi pitanga (kaikki extract) "pitanga noun :: child | baby; fetus; inherited from Proto-Tupi-Guarani *pitaŋ" https://en.wiktionary.org/wiki/pitanga; IPA: regular orthography: nasal vowel before ng as the row's ybytinga ɨβɨˈtĩŋa, penultimate stress
     mui: ["budak", "budak"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BUDAK anak, remaja; BUDAK KECIK anak kecil" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row (final k written /k/ as in telok, palak)
+    tyz: ["đếch", "ɗəjk̟̚˧˥"],  // Lương Bèn, Từ điển Tày–Việt (2011) "Đếch trẻ con. Ngòi ~: trông [trẻ]; Đếch tò ~: trẻ con đánh nhau." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography following row's lếch /ləjk̟̚˧˥/ (iron)
+    lhu: ["ɔ̀-yâ", "ɔ̀jâ"],  // Matisoff 78 MLBM #27 via STEDT; Matisoff 74 TJLB (yâ child/son) "ɔ̀-yâ | child | Lahu (Black) | Matisoff 78 MLBM; yâ | child / son | Matisoff 74 TJLB" https://stedt.berkeley.edu/; IPA: row converts y→j, hyphen dropped
   }
 };

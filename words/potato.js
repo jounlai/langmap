@@ -693,6 +693,7 @@ WORDS.potato = {
     luo: "other",
     ngl: "other",
     duu: "other",
+    kmb: "papa",
   },
   family2: {
     zh_tw: "yangyu",
@@ -1374,5 +1375,6 @@ WORDS.potato = {
     luo: ["rabuond-ngwachi", "rabuond ŋɡwatʃi"],  // Kokwaro & Johns, Luo-English Biological Dictionary, 2nd ed. (2013) "Potato, Irish; Solanum tuberosum; Rabuond-ngwachi … Rabuond-ngwachi, Solanum tuberosum (Solanaceae). It is a herbaceous from underground [tubers]" https://archive.org/details/lebd2; IPA: Row orthography rule (ch = tʃ as in mach → matʃ; Luo ng = ŋɡ, ng' = ŋ); not rabuon 'sweet potato'
     ngl: ["kharaka", "kʰaɾaka"],  // Lomwe dictionary (SIL Webonary 'lomwe') "kharaka 1 n potato (kharaka 2 n sweet potato synonym kholowa)" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=potato; IPA: row orthography: kh = kʰ, r = ɾ (owurya /owuɾja)
     duu: ["xɯbiʔ", "xɯbiʔ"],  // Sun Hongkai et al. 1991 via lexibank/suntb "Trung | potato | xɯ⁵⁵bĭʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991; tones and breve dropped
+    kmb: ["mbatata", "mbatata"],  // Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Batata, cará, s. f. e m. KIMB.: Mbatata, mbonzo, kikuá, mbuende ..." https://archive.org/details/portugues-kimbundu-kikongo; IPA: regular Kimbundu orthography as in the row
   },
 };

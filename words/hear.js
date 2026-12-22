@@ -669,6 +669,9 @@ WORDS.hear = {
     p_hmx: "plain",
     p_ryu: "kik",
     nl_be: "hauz",
+    ach: "plain",
+    tzo: "plain",
+    tly: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1308,5 +1311,8 @@ WORDS.hear = {
     p_hmx: ["*hnəumˣ", "hnəum"],  // Ratliff 2010, Hmong-Mien Language History, onset 2.8 PHM *hn- "2.8 *hn- PHM *hn- 1. grain head/bag *hnɔn 2. to hear *hnəumX 3. to put on/wear (clothes) *(h)naŋX" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Tone X → ˣ, dropped in IPA; voiceless-nasal cluster spelled hn as the row's *hnru̯em /hnru̯em
     p_ryu: ["*kiki", "kiki"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/kiki, citing Thorpe 1983 p. 294 "*kiki verb: to hear, listen. From Proto-Japonic *kiku … Thorpe, Maner Lawton (1983), Ryūkyūan Language History, page 294" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/kiki; IPA: Reconstruction as IPA, as the row's verb *sini /sini
     nl_be: ["horen", "ˈɦoːrən"],  // en.wiktionary 'horen' (Dutch), pronunciation labelled BE: [ˈɦoːrən̥]; nl.wiktionary 'horen' sense 'geluid waarnemen met het oor' "horen — {{ov}} geluid waarnemen met het oor" https://nl.wiktionary.org/wiki/horen; IPA: Wiktionary IPA /hɔː.rən/ given in row style: ɦ, oː and full -ən infinitive as in the row's eten ˈeːtən, drinken ˈdrɪŋkən [verifier: Confirmed with a variety-labelled source: en.wiktionary gives the Belgian form {{IPA|nl|[ˈɦoːrən̥]|a=BE}}. The row style keeps the full -ən (eten ˈeːtən), so th]
+    ach: ["winy", "wiːɲ"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "winy [wiiny] verb 1 hear 2 listen … (English–Acholi) hear verb wiiny" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed phonetic form [wiiny]; ny = /ɲ/; a bare verb root, like the row's cam/mat/nen
+    tzo: ["aʼi", "ʔaʔi"],  // WOLD, Zinacantán Tzotzil vocabulary, meaning 'to hear' (lexibank/wold CLDF) "ZinacantanTzotzil | to hear | 7a7i | ʔ a ʔ i | 5. no evidence for borrowing" https://wold.clld.org/language/33; IPA: WOLD segments; WOLD's 7 is written with the row's ʼ (voʼ /voʔ/); a bare root like the row's uchʼ, il
+    tly: ["məse", "məse"],  // Russian Wiktionary (kaikki.org ru-edition extract), Talysh entry мәсе "мәсе (глагол) — слышать" IPA: Cyrillic transliterated one-to-one (ә = ə); the infinitive ends in -e like the row's vinde 'see', hıte 'sleep'
   }
 };

@@ -650,6 +650,10 @@ WORDS.rope = {
     juc: "plain",
     chb: "plain",
     ar_iq: "habl",
+    mdh: "calis",
+    mnw: "plain",
+    lhu: "plain",
+    ach: "plain",
   },
   family2: {
     tl: "calis",
@@ -1272,5 +1276,9 @@ WORDS.rope = {
     juc: ["futa", "futa"],  // Kane 1989, The Sino-Jurchen Vocabulary of the Bureau of Interpreters, via lexibank oskolskayatungusic (Jurchen) "Jurchen | 91_ropen | futa | Kane1989;Oskolskaya2021" https://github.com/lexibank/oskolskayatungusic; IPA: Letters at face value, as the row
     chb: ["chihize", "tʃihize"],  // IDS Muisca (María Stella González de Pérez), lexibank ids 9-190 'rope, cord' "chb | 9-190 rope, cord | chihize | Translated as 'cabuya'. Also 'cabuya de paja' ... | alt. ṣihic̷̣e" https://github.com/lexibank/ids; IPA: Row-regular Muisca reading: ch = tʃ (chuta /tʃuta), z = z (zemonsuca /zemonsuka)
     ar_iq: ["حبل", "ħabil"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, glossary for the folk tale reading (idh-dhiib mit9allig bil-habil) "habil / hbaal (S/P) rope/s" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription habil. Alkalesi writes ħ as h; the Arabic spelling is حبل.
+    mdh: ["tali", "tali"],  // SEAlang Library Maguindanao dictionary "tali noun rope; temali noun rope (root tali 1)" http://sealang.net/maguindanao/dictionary.htm; IPA: regular orthography; stress unmarked in source so none written (row has unstressed cells, e.g. kuda)
+    mnw: ["ဇုက်", "cɜ̀k"],  // Shorto, Dictionary of Modern Spoken Mon (SEAlang Library Mon); ABVD Mon id 683 "ဇုက် cɜ̀k noun String, cord, rope, lashing, creeper.; ABVD 65_rope cɜ̀k" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription, same system as row (ဍာ် ɗaik, ဗြဲ pròa)
+    lhu: ["câʼ", "tsâʔ"],  // Matisoff 72 LTSR via STEDT; Sun Hongkai 1991 ZMYY (Lahu Black) "câʔ | rope / string | Lahu (Black) | Matisoff 72 LTSR | 58; ᴀ³⁵khɛ³³tsᴀ⁵⁴ | rope | Sun H 91" https://stedt.berkeley.edu/; IPA: Matisoff romanization converted as row (c→ts)
+    ach: ["tol", "toːl"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "tol [tóól] noun string, rope" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation [tóól] (long vowel; tones not written in row)
   }
 };

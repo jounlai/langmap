@@ -619,6 +619,8 @@ WORDS.sing = {
     kaw: "plain",
     ts: "jimba",
     mui: "plain",
+    nxq: "plain",
+    ets: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1199,5 +1201,7 @@ WORDS.sing = {
     kaw: ["ꦄꦔꦶꦢꦸꦁ", "aŋiduŋ"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 864:5 kiduṅ "kiduṅ 864:5 1. song … aṅiduṅ, aṅidu-ṅiduṅ, paṅiduṅ 864:5.4 (avs) to sing" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=ki%E1%B8%8Du%E1%B9%85; IPA: ṅ = ŋ; actor-voice verb form cited as the row does for verbs (ꦒꦸꦩꦸꦪꦸ ɡumuju, ꦭꦸꦩꦏꦸ lumaku)
     ts: ["ku yimbelela", "ku jimbelela"],  // Lee et al. 2021, ICULD-0022 Xitsonga: Words from Cuenod, archive.org "yimbelela — to sing (verb list, aligned with 'to sing')" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: regular orthography; row verbs in ku- infinitive (ku dya, ku nwa); y = j
     mui: ["nyanyi", "ɲaɲi"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "NYANYI nyanyi" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography; row verbs bare (makan, minum); ny = ɲ
+    nxq: ["zzer", "dzɚ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "zzer 1 dzɚ³³ COM ndzɚ³³ OLD 动 vt 唱（歌） to sing (a song)" https://cloud-api.webonary.org/v1/search/entry/naxi?text=sing; IPA: Dictionary IPA (common form), tone 33 → ˧
+    ets: ["piokha", "pioxa"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "piokha [pioxa] v Sing" https://cloud-api.webonary.org/v1/search/entry/etsako?text=sing; IPA: Dictionary IPA
   }
 };

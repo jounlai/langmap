@@ -826,6 +826,7 @@ WORDS.sunday = {
     ksh: "sun",
     crk: "other",
     el_grc: "lord",
+    urh: "plain",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1592,5 +1593,6 @@ WORDS.sunday = {
     ksh: ["Sonndaach", "ˈzonˌdaːx"],  // en.wiktionary 'Sonndaach' (Central Franconian), via kaikki.org "Sonndaach m (plural Sonndaach or Sonndääch) — (most dialects) Sunday; IPA /ˈzonˌdaːx/" https://en.wiktionary.org/wiki/Sonndaach; IPA: Copied from the source's IPA. The variety label is broad ('most dialects' of Central Franconian), so the verifier should confirm this form is used in Kölsch.
     crk: ["ᐊᔭᒥᐦᐁᐏ ᑮᓯᑳᐤ", "ajamiheːwi kiːsikaːw"],  // itwêwina Plains Cree dictionary, entry ayamihêwi-kîsikâw (Wolvengrey, Cree: Words 2001; Maskwacîs Dictionary; Alberta Elders' Cree Dictionary) "ayamihêwi-kîsikâw — 'Sunday [literally: "prayer-day"]' (CW); 'it is Sunday' (AECD); RapidWords: Days of the week"; IPA: SRO phonemic; spelled exactly like the sister cr row's sunday cell and the crk monday cell ᐯᔭᑯ ᑮᓯᑳᐤ (space for the hyphen)
     el_grc: ["κυριακή", "kyːriakɛ̌ː"],  // LSJ (via Logeion) s.v. κυριακός "κῡρι-ακός … II esp. belonging to the Lord (Christ): Κ. δεῖπνον the Lord's Supper, 1 Ep.Cor. 11.20; ἡ Κ. ἡμέρα the Lord's day, Apoc. 1.10" https://logeion.uchicago.edu/%CE%BA%CF%85%CF%81%CE%B9%CE%B1%CE%BA%CF%8C%CF%82; IPA: LSJ marks ῡ long; Attic reconstruction style of the row (υ = y, oxytone final η = ɛ̌ː). Koine/Christian usage; the elliptical ἡ κυριακή (sc. ἡμέρα)
+    urh: ["ẹdidjanarode", "ɛdidʒanaɾode"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005), page image p.11 "edidjanarode n. Sunday" https://archive.org/details/urhobodictionaryweb; IPA: dj = /dʒ/ as in the row (adjan /adʒã/, idjo /idʒo/); r = /ɾ/ [verifier: The page image shows 'ẹdidjanarode n. Sunday' with an under-dotted initial ẹ, listed in the Ẹ section next to ẹdidjana 'week'. The OCR text had dropped the dot.]
   },
 };

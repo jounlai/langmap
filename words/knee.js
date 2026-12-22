@@ -682,6 +682,10 @@ WORDS.knee = {
     kho: "janu",
     p_tun: "plain",
     mai: "plain",
+    ach: "plain",
+    dag: "plain",
+    kha: "plain",
+    kmb: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1329,5 +1333,9 @@ WORDS.knee = {
     kho: ["𑀬𑁆𑀲𑀸𑀦𑀽", "zaːnuː"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'knee' "Khotanese | knee | ysānū | segments z ɑː n uː | phonemic zaːnuː" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic zaːnuː; Brahmi ys = 𑀬𑁆𑀲 as in the row's 𑀬𑁆𑀲𑀸𑀭 zaːra 'thousand'
     p_tun: ["*peń-ŋen", "peɲŋen"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Tungus-Manchu etymology database (tunget), citing ТМС 2, 366 "Proto-Tungus-Manchu: *peń-ŋen Meaning: knee. Evenki: henŋen. Comments: ТМС 2, 366." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=knee&method_meaning=substring; IPA: ń = ɲ as the row's mother *eńi /eɲi; morpheme hyphen dropped in IPA
     mai: ["ठेहुन", "ʈʰeːɦun"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "ठेहुन [thēhun] ना. घुँडा n. knee; ठेहुना [thehuna] n. knee; English glossary: knee ठेहुन" https://archive.org/details/maithili-nepali-english-dictionary; IPA: source transliteration [thēhun]; row writes e as eː (देखब /deːkʰəb/)
+    ach: ["cong", "tʃoːŋ"],  // Mairi John Blackings, Acholi English–English Acholi Dictionary (LINCOM, Languages of the World/Dictionaries 43, 2009), archive.org full text "cong [cóóng] noun knee; cóngá my knees … (English–Acholi) knee noun cóong" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: dictionary's bracketed phonetic form [cóóng], with long oo; c = /tʃ/ as in the row (wic /witʃ/); tones left out as in the row
+    dag: ["duni", "duni"],  // Dagbani Dictionary (CD edition; from the Andani/Lehmann committee draft, Bureau of Ghana Languages), archive.org full text "duni duna n. knee (sometimes one hears 'dim'.) … dini dina n. knee (usually one hears duni)" https://archive.org/details/dagbanidictionarycd; IPA: Dagbani orthography is phonemic and the row writes it without tones (kom /kom/, gbihi /ɡbihi/); duni is the singular, duna the plural
+    kha: ["khohsiew", "kʰɔhsiew"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Khohsiew, ka, n. the knee. … Nup-khohsiew, ka, n. the knee-cap." https://archive.org/details/khasienglishdict00singrich; IPA: follows the row's spelling rules: kh /kʰ/, iew /iew/ (syntiew /sɨntiew/, ksew /ksew/); the row writes medial h as h (dohkha /dɔhkʰa/) [verifier: Confirmed: 'Khohsiew, ka, n. the knee.' The IPA is aligned to the row's rule for medial oh, which is ɔh in both row examples: dohkha /dɔhkʰa/ and sngi Thohdieng]
+    kmb: ["kipumuna", "kipumuna"],  // Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Joelho, s. m. KIMB.: Pumuna, Kipumuna (pl. ipumuna)." https://archive.org/details/portugues-kimbundu-kikongo; IPA: read from the row's regular orthography; a class-7 singular (plural ipumuna)
   }
 };

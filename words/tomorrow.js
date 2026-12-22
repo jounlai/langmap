@@ -1088,6 +1088,7 @@ WORDS.tomorrow = {
     bnn: "plain",
     dlg: "morning",
     qwc: "plain",
+    tyz: "phruk",
   },
   routes: {
     morning: {"color":"#ea580c","emoji":"🌄","en":"the morning · dawn","ja":"朝・夜明け","ko":"아침 · 새벽","zh":"早晨 · 黎明","yue":"朝早 · 天光","vi":"buổi sáng · bình minh","th":"ยามเช้า · รุ่งอรุณ","id":"pagi · fajar","hi":"सुबह · भोर","de":"der Morgen · die Frühe","fr":"le matin · l'aube","it":"il mattino · l'alba","es":"la mañana · el alba","pt":"a manhã · a alvorada","ru":"утро · рассвет","uk":"ранок · світанок","ar":"الصباح · الفجر","he":"הבוקר · השחר","sw":"asubuhi · alfajiri"},
@@ -2130,5 +2131,6 @@ WORDS.tomorrow = {
     bnn: ["kutun", "kutun"],  // 原住民族語言線上詞典 (ILRDF), 郡群布農語 "kutunin | 郡群布農語 | root kutun | 明天 (also kutun 明天)" https://e-dictionary.ilrdf.org.tw/; IPA: letters read as written [verifier: ILRDF glosses kutunin as 明天的時候 ('at the time of tomorrow'), a derived form. The base kutun (郡群布農語) is glossed plainly as 明天, so I used it instead.]
     dlg: ["һарсын", "harsɯn"],  // Robbeets et al. 2021 dataset (lexibank robbeetstriangulation): Dolgan tomorrow harsïn "Dolgan | tomorrow | harsïn" https://github.com/lexibank/robbeetstriangulation; IPA: ï = ы = ɯ as the row's moon ый /ɯj/; х = h [verifier: Word confirmed (harsïn). Dolgan writes /h/ as һ, as in the row's hundred һүүс /hyːs/; х would mean /x/. The surface becomes һарсын.]
     qwc: ["qʼaya", "qʼaja"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), Quechua–Spanish part (archive.org vocabulariodelal01gonz) "Kaya. Mañana. / Kaya mincha. Vn dia destos ... / Kayamanañispammincha. Mañana o el otro dia" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín's K = glottalised uvular; row normalises Holguín spellings (Ttoco → tʼuqu, Ccayna → qayna); y = j
+    tyz: ["vằn pjục", "van˧˨ pʲʊwk͡p̚˧˨ʔ"],  // Lương Bèn, Từ điển Tày–Việt (2011) "Vằn pjục ngày mai.; pjục 1. mai. Vằn ~: ngày mai." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography following row (vằn /van˧˨/, mục /mʊwk͡p̚˧˨ʔ/, pj = /pʲ/)
   },
 };

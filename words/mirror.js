@@ -875,6 +875,9 @@ WORDS.mirror = {
     trv: "plain",
     tao: "shadow",
     zh_han: "shadow",
+    tyz: "jing",
+    mnw: "glass",
+    ach: "plain",
   },
   family2: {
     my: "glass",
@@ -1698,5 +1701,8 @@ WORDS.mirror = {
     trv: ["lihaw", "lihaw"],  // 原住民族語言線上詞典 (太魯閣語) "lihaw=鏡子"; IPA: row orthography rule
     tao: ["kagami", "kaɡami"],  // 原住民族語言線上詞典, 雅美語 "kagami | root kagami | 鏡子"; IPA: regular orthography (Japanese loan)
     zh_han: ["鏡", "kreŋh"],  // StarLing database bigchina, character 鏡 "Character: 鏡 ... Western Han Chinese: kraŋh; Eastern Han Chinese: kreŋh ... English meaning: mirror, looking glass [L.Zhou]" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=鏡; IPA: StarLing Eastern Han reading (row field)
+    tyz: ["cương", "kɨəŋ˧˥"],  // Lương Bèn, Từ điển Tày–Việt (2011) "cương cái gương. ~ téng ngòi nả: gương soi mặt." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography; unmarked nasal-final syllable written ˧˥ as in row (lương /lɨəŋ˧˥/ yellow)
+    mnw: ["ဒၚေါဝ်ရံၚ်", "kəhò ròŋ"],  // Shorto, Dictionary of Modern Spoken Mon (SEAlang Library Mon) "ဒၚေါဝ် ရံၚ် kəhò ròŋ noun mirror.; ဒၚေါဝ် kəhò Glass; mirror; ရံၚ် ၚောဝ် look in the mirror" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription (row writes compounds unspaced in script, spaced in IPA)
+    ach: ["kiyo", "kijo"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "kiyo [kiyo] noun mirror" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation [kiyo]; y=/j/
   },
 };

@@ -591,6 +591,8 @@ WORDS.ice = {
     mai: "barf",
     wo: "glacies",
     ts: "isa",
+    ach: "plain",
+    tzo: "plain",
   },
   family2: {
     dta: "molsun",
@@ -1152,5 +1154,7 @@ WORDS.ice = {
     mai: ["बरफ", "bərəf"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "बरफ [baraph] ना. हिम n. snow, ice; बरफिला adj. icy" https://archive.org/details/maithili-nepali-english-dictionary; IPA: identical to the row's own snow cell बरफ /bərəf/
     wo: ["galaas", "ɡalaːs"],  // fr.wiktionary galaas (Wolof) "galaas — Nom commun — La glace (Lexique en wolof de la physique)" https://fr.wiktionary.org/wiki/galaas; IPA: Wolof orthography: doubled vowel = long (row naan /naːn/)
     ts: ["ayisi", "ajisi"],  // ICULD-0022 Xitsonga: Words from Cuenod (2021) "TSON-1567 ayisi 9 LLL 3 ice" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: orthographic (y = j)
+    ach: ["pee", "peː"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "pee [pee] … ice, hailstone, snow … (English–Acholi) ice noun pee" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed form [pee]; the same word as the row's snow cell pee /peː/ (the source gives one word for ice/hail/snow, so lock it as a homonym)
+    tzo: ["bot / taiv", "ɓot / taiv"],  // WOLD, Zinacantán Tzotzil, 'the ice' (lexibank/wold CLDF) "ZinacantanTzotzil | the ice | bot | ɓ o tʰ … | the ice | taiv | t a i v — both 'no evidence for borrowing'" https://wold.clld.org/language/33; IPA: WOLD segments; written in the row's style (b written /b/ as in vaknabal /vaknabal/, no final aspiration). taiv is also the row's snow cell, so lock it as a homonym [verifier: Both forms are confirmed in WOLD forms.csv: bot [ɓ o tʰ] and taiv [t a i v]. The draft's claim that the row writes b as /b/ is wrong: the row consistently write]
   }
 };

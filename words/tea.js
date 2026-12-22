@@ -837,6 +837,7 @@ WORDS.tea = {
     mkz: "cha",
     alq: "leaf",
     zh_han: "other",
+    sus: "te",
   },
   // Route marker shown on each tea label (this concept only): which trade
   // route the word travelled. Localized; falls back to en.
@@ -1694,5 +1695,6 @@ WORDS.tea = {
     mkz: ["sa", "sa"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     alq: ["anìbìshàbò", "aniːbiːʃaːboː"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     zh_han: ["茶", "lā"],  // StarLing database bigchina (S. Starostin), characters 茶 and 荼 "茶: Eastern Han Chinese: lā; English meaning: tea [Han]; Comments: See notes to 荼. — 荼: '...this reading branched off from the original OC *Łā during late Han period and acquired the meaning 'tea'. At that time a special " https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading of 茶. Note for the reviewer: Western Han texts write the same word 荼; I used 茶, the character StarLing dates the 'tea' sense to.
+    sus: ["ti", "ti"],  // Raimbault, Dictionnaire français-soso et soso-français (1923) ""Thé, ti. Ti fin ma min dakhi, donne-moi du thé à boire."" https://archive.org/details/dictionnairefran00raim; IPA: letters = IPA
   },
 };

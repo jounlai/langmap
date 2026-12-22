@@ -714,6 +714,8 @@ WORDS.tail = {
     p_tun: "xurgu",
     p_kor: "plain",
     xqa: "kudruk",
+    seh: "mukida",
+    fj: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1407,5 +1409,7 @@ WORDS.tail = {
     p_tun: ["*xürgü", "xyrɡy"],  // StarLing Tungus-Manchu etymology (tunget, EDAL) "Proto-Tungus-Manchu: *xürgü Meaning: tail Russian meaning: хвост Evenki: irgi Even: Negidal: īɣi / idgi" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=tail&method_meaning=substring; IPA: Reconstruction letters as IPA; ü = y, g = ɡ as in the row's *xüye /xyje/
     p_kor: ["*skori", "skori"],  // StarLing Korean etymology (koret, EDAL), citing Nam 50, KED 140 "Proto-Korean: *s-kòrí Meaning: tail Russian meaning: хвост Modern Korean: k:ori Middle Korean: skòrí" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=tail&method_meaning=substring; IPA: Starostin's form with tone accents and the s- hyphen dropped, as the row writes *kui (koret *kúi) and *spyə
     xqa: ["qudhruq", "quðruq"],  // English Wiktionary Module:Swadesh/data/xqa (Karakhanid Swadesh list, Kashgari forms) no. 69 "m[69] = {{term = "قُذْرُقْ", tr = "quδruq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: δ = ð, written dh as the row's adhığ /aðɯɣ/ and adhaq /aðaq/
+    seh: ["ncila", "ntʃila"],  // An Introductory Grammar of the Sena Language (1897), vocabulary "ncila, 2, a tail (between ncenje 'a gourd' and ncombo 'the navel')" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: c = /tʃ/ as in the row (cala /tʃala/)
+    fj: ["bui", "mbui"],  // Hazlewood, A Fijian and English and an English and Fijian Dictionary (1872/1890) "Tail, bui,-na, *buku,-na ..." https://archive.org/details/fijianenglishand00hazl; IPA: Fijian b = /mb/ as in the row (buka /mbuka/)
   }
 };

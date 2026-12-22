@@ -672,6 +672,8 @@ WORDS.dry = {
     kho: "plain",
     ar_sy: "nashif",
     hil: "plain",
+    kha: "plain",
+    kmb: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1313,5 +1315,7 @@ WORDS.dry = {
     kho: ["𑀱𑁆𑀓𑀮", "ʂkala"],  // IE-CoR (lexibank iecor), Khotanese 'dry' "Khotanese | dry | ṣkalä | phon_form ʂkɐlə | Phonemic ʂkalə" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Final ä written with the inherent vowel and read a, as the row does for eat hvīḍä 𑀳𑁆𑀯𑀻𑀟 /hʷiːɽa
     ar_sy: ["ناشف", "ˈneːʃif"],  // Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary "dry, a. neshif c. anshaf; yebis" https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's pronunciation spelling neshif; imala ē as in the row's beːrid (Crow: berid)
     hil: ["uga", "ʔuˈɡa"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon, 1934) "ugá, Dry, dried, exsiccated; seasoned (of timber) ... Nagaugá na ang maís. The corn is getting dry now." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent (final stress); initial glottal stop as in the row's ʔiˈtom
+    kha: ["rkhiang", "rkʰiaŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Bykhiang, a. dry (same as rkhiang). … Byngkhiang, a. dry, parched." https://archive.org/details/khasienglishdict00singrich; IPA: follows the row's spelling rules: rkh as in rkhie /rkʰie/; ng = /ŋ/; a bare adjective like the row's rit, khraw
+    kmb: ["kiakukuta", "kiakukuta"],  // Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Seco, adj. KIMB.: Kiakukuta, hata, kikangu, mukangu, kiléua …" https://archive.org/details/portugues-kimbundu-kikongo; IPA: read from the regular orthography; the same ki-a- adjective pattern as the row's good kiambote /kiambote/
   }
 };

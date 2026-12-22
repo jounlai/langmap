@@ -712,6 +712,7 @@ WORDS.small = {
     vec: "plain",
     ar_gulf: "saghir",
     arq: "saghir",
+    kek: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1396,5 +1397,6 @@ WORDS.small = {
     vec: ["picinin", "pitʃiˈniŋ"],  // vec.wiktionary 'picinin' (variant picenin; vec.wiktionary 'small' glosses picinin, picenin) "picinin adj m sing ... IPA /pici'niŋ/; small: # picinin, picenin" https://vec.wiktionary.org/wiki/picinin; IPA: source IPA, with Venetian c before i = /tʃ/ as in the row's ocio /ˈɔtʃo/
     ar_gulf: ["زغير", "zɣiːr"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman (Dunwoody 2008), lexicon "zɣiir زغير adj. (pl. zɣaar) small; little" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's IPA-based transcription (OCR renders ɣ as y; the Arabic spelling زغير confirms ɣ)
     arq: ["صغير", "sˤəɣiːr"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Petit, صغير çer'ir, f. a, pl. çer'ar" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration (ç = ṣ, r' = ɣ); long ī from ي
+    kek: ["kachʼin", "katʃʼin"],  // WOLD, Q'eqchi' vocabulary, meaning 'small' (lexibank/wold CLDF) "Qeqchi | small | kach'in | k a tʃʼ i n | 5. no evidence for borrowing (also listed: ch'in, kok', b'ab'ay, mitz)" https://wold.clld.org/language/34; IPA: WOLD segments; apostrophe written ʼ as in the row (haʼ, saqʼe)
   }
 };

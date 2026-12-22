@@ -451,6 +451,7 @@ WORDS.newspaper = {
     ykg: "coin",
     arq: "palm",
     hil: "report",
+    inh: "coin",
   },
   family2: {
     ar: "leaf",
@@ -865,6 +866,7 @@ WORDS.newspaper = {
         ykg: "loan",
         arq: "shift",
         hil: "own",
+        inh: "loan",
       },
       family2: {
         gu: "loan",
@@ -1267,6 +1269,7 @@ WORDS.newspaper = {
         ykg: "gazeta",
         arq: "jarida",
         hil: "plain",
+        inh: "gazeta",
       },
       family2: {
         ar: "plain",
@@ -1683,5 +1686,6 @@ WORDS.newspaper = {
     ykg: ["газета", "ɡazjeta"],  // NorthEuraLex (Dellert 2020) Tundra Yukaghir "410_newspaper: газета /ɡazjeta/"; IPA: NorthEuraLex IPA; Russian loan
     arq: ["جريدة", "ʒəriːda"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Journal, جريدة jerida, — جرنال journal, — قازيطة gazit'a" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration jerida; ج = /ʒ/
     hil: ["pamantalaan", "pamantaˈlaʔan"],  // Kaufmann, Visayan-English Dictionary 1934 "pamantaláan, pamantalaán, Newspaper, periodical, magazine, gazette." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent on the first listed form [verifier: Kaufmann: 'pamantaláan, pamantalaán, Newspaper, periodical, magazine, gazette.' The word is confirmed, but the row puts a glottal stop between two like vowels (]
+    inh: ["газет", "ɡazet"],  // Russian Wiktionary (kaikki.org ru-edition extract), Ingush entry газет "газет (сущ.), ингушский — газета" IPA: regular Cyrillic reading, as in the row (е = /e/ in седкъа /sedqʼa/)
   }
 };

@@ -689,6 +689,9 @@ WORDS.skin = {
     prg: "kewhtis",
     egy_dem: "plain",
     din: "plain",
+    kjg: "plain",
+    gor: "plain",
+    srr: "plain",
   },
   family2: {
     tr: "teri",
@@ -1346,5 +1349,8 @@ WORDS.skin = {
     prg: ["keuto", "ˈkeuto"],  // lexibank IE-CoR, Old Prussian (language 108, data T. Pronk), meaning SKIN (Elbing Vocabulary) "prg skin keuto" https://iecor.clld.org/; IPA: plain reading of the Elbing spelling with initial stress, as the row's paute ˈpaute
     egy_dem: ["ꜣnm", "anom"],  // Coptic Dictionary Online C138 ⲁⲛⲟⲙ (CD 12a; KoptHWb 8), etymology field (TLA Demotic lemma d124) "ⲁⲛⲟⲙ (B) N 'skin'; egy_lemma jnm, demo_lemma 'ꜣnm(m)' d124, english 'skin (of a man); hide (of an animal); skin color'" https://coptic-dictionary.org/entry/C138; IPA: Coptic reflex ⲁⲛⲟⲙ read by the cop row's letter rules (ⲁ a, ⲟ o)
     din: ["del", "del"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "skin — del NEd SWr SCa SEb PI: del. n. 1) skin (of men). 2) strips of hide" https://archive.org/details/englishdinkadictionary; IPA: Row orthography read directly
+    kjg: ["həmpuːr", "həmpuːr"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1) "skin: hǝmpu:r; skin: mh pu:r" https://archive.org/download/rosettaproject_kjg_swadesh-1/kjg.txt; IPA: Phonetic transcription in the list (first source; second is the same root with reduced prefix)
+    gor: ["alipo", "ʔaˈlipo"],  // ABVD Gorontalo (language 12); Rosetta Gorontalo Swadesh List "ABVD skin: ʔalipo; Rosetta skin: ʔalipo" https://abvd.eva.mpg.de/austronesian/language.php?id=12; IPA: Both give ʔalipo; initial ʔ and penultimate stress as row apula ʔaˈpula, alinguwa ʔaliˈŋuwa
+    srr: ["ɗol", "ɗol"],  // Rosetta Project, Serer-Sine Swadesh List "skin: ɗol" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; ɗ as row ɓaal/fiɗel
   }
 };

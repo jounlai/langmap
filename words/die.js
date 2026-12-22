@@ -712,6 +712,15 @@ WORDS.die = {
     zh_yuan: "sij",
     mui: "acay",
     ace: "acay",
+    kjg: "plain",
+    mqy: "acay",
+    bbc: "acay",
+    sas: "acay",
+    tem: "plain",
+    srr: "plain",
+    ses: "plain",
+    snk: "plain",
+    nus: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1396,5 +1405,14 @@ WORDS.die = {
     zh_yuan: ["死", "sɿ"],  // MCPDict database (osfans/MCPDict), 中原音韻 column "死 中原音韻: sɿ3/sɿ3/sɨ3/sɨ3/sɨ3" https://github.com/osfans/MCPDict; IPA: Second reconstruction column without the tone number, which is the column this row uses (水 ʂui from ʃuei3/ʂui3/…)
     mui: ["mati / matek", "mati / matek"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "MATEK mati, meninggal; MATI mati" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography; -ek written e as in row ayek /ajek/, telok /telok/
     ace: ["maté", "mate"],  // M. Hasan Basry, Kamus Umum Indonesia–Aceh (Yayasan Cakra Daru 1994), archive.org KamusIndonesiaAceh "mati 1. maté; 2. hana meunyawong ..." https://archive.org/details/KamusIndonesiaAceh; IPA: row orthography: é = e (até /ate/, gèt /ɡɛt/ for è); row verbs bare (pajôh, jep)
+    kjg: ["haːn", "haːn"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1, kjg.txt) "die: ha:n; die: ha:n" https://archive.org/download/rosettaproject_kjg_swadesh-1/kjg.txt; IPA: Phonetic transcription in the list (both sources agree); ':' written ː as in the row (siːw, maːm)
+    mqy: ["mata", "mata"],  // Rosetta Project, Manggarai Swadesh List (archive.org rosettaproject_mqy_swadesh-1, mqy.txt) "die: mata ... eye: mata" https://archive.org/download/rosettaproject_mqy_swadesh-1/mqy.txt; IPA: Phonetic list form, identical to orthography; same list gives mother əⁿde matching the row's IPA. Homonym of eye mata (lock)
+    bbc: ["mate", "mate"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1, bbc.txt) "die: matε" https://archive.org/download/rosettaproject_bbc_swadesh-1/bbc.txt; IPA: List transcription; written mate, IPA in the row's plain style (aek, ina)
+    sas: ["mate", "matə"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1, sas.txt) "die: mate" https://archive.org/download/rosettaproject_sas_swadesh-1/sas.txt; IPA: Final e = ə by the row's own rule (nage naɡə, onte ontə, anak nine ninə)
+    tem: ["fi", "fi"],  // Sierra Leone Temne Language Manual (Peace Corps 1987, ERIC ED290325, archive.org); Rosetta Temne Swadesh List "E.g. fi - to die ... 0 fia dor - he died of hunger; Rosetta die: fi / ra˗fi" https://archive.org/details/ERIC_ED290325; IPA: Both sources fi; bare stem as the row's verbs (di eat, mun drink)
+    srr: ["xon", "xɔn"],  // Rosetta Project, Serer-Sine Swadesh List (archive.org rosettaproject_srr_swadesh-1) "die: xɔn" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; same list gives eat ɲam, good fax matching the row
+    ses: ["bu", "bu"],  // Rosetta Project, Koyraboro Senni Swadesh List (archive.org rosettaproject_ses_swadesh-1) "die: bu; die: bu; die: buna ..." https://archive.org/download/rosettaproject_ses_swadesh-1/ses.txt; IPA: List form, given twice; plain as the row (haŋ, ŋaa)
+    snk: ["kara", "kara"],  // Rosetta Project, Soninke Swadesh List (archive.org rosettaproject_snk_swadesh-1) "die: ˗kára" https://archive.org/download/rosettaproject_snk_swadesh-1/snk.txt; IPA: List form without tone, as the row writes verbs bare (mini drink)
+    nus: ["lia", "lia"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "die: lia; die: liyah" https://archive.org/download/rosettaproject_nus_swadesh-1/nus.txt; IPA: List form; toneless like the row (cam, math)
   }
 };

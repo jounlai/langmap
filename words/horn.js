@@ -648,6 +648,13 @@ WORDS.horn = {
     xqa: "bunur",
     gez: "qarn",
     bzg: "plain",
+    kaa: "bunur",
+    nxq: "plain",
+    dzg: "plain",
+    maw: "plain",
+    dag: "plain",
+    ets: "plain",
+    ngl: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1273,5 +1280,12 @@ WORDS.horn = {
     xqa: ["müŋüz", "myŋyz"],  // English Wiktionary Module:Swadesh/data/xqa no. 68 "m[68] = {{term = "مُنْكُزْ", tr = "müŋüz"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ü = y as the row's süŋük /syŋyk/
     gez: ["ቀርን", "qarn"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. qarana / qarn "qarn (pl. ʾaqrənt) 'horn, trumpet, tip, point, (K) symbol of power, might'; (qarna nage 'ivory, elephant tusk') ... Semitic: Ar. qarn 'horn'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau's transliteration; ቀ = q as the row's ቀይሕ /qajjəħ/ and ወርቅ /warq/
     bzg: ["bag", "baɡ"],  // Happart, Dictionary of the Favorlang Dialect of the Formosan Language, tr. W. H. Medhurst (Batavia 1840), archive.org dictionaryfavor00happgoog (OCR) "Bag, horns; figuratively, a buck ... / Bag, horns, a deer." https://archive.org/details/dictionaryfavor00happgoog; IPA: Row's reading of Happart's spelling, g = ɡ as the row's bog /boɡ/
+    kaa: ["múyiz", "myˈjiz"],  // Savelyev & Robbeets, Turkic Basic Vocabulary (lexibank savelyevturkic), Karakalpak from Baskakov 1958 "KaraKalpak | 104_hornn | müyiz | myjiz (baskakov1958;baskakov1967)" https://github.com/lexibank/savelyevturkic; IPA: Source IPA myjiz; Latin spelling ú = /y/, y = /j/ (súyek syˈjek); final stress like the row
+    nxq: ["ko", "kʰø˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "ko 2 kʰø³³ COM ... 名 n 动物头上的角 horn of an animal" https://cloud-api.webonary.org/v1/search/entry/naxi?text=horn; IPA: Dictionary IPA, tone 33 → ˧ as in the row's shee ʂʅ˧
+    dzg: ["yai", "jàɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "yai yàɪ́ n. 1 corne horn Orko ai yai danni. Cette chèvre n'a pas de cornes." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=horn; IPA: Dictionary transcription; y written j as in the row's yesku jɛ́skʊ̀
+    maw: ["yiilli", "jiːlli"],  // Mampruli–English dictionary (William Haun, SIL Ghana), Webonary "yiilli 1 ... n a horn (animal's) Buŋŋa putoo zugu ka u ka yiilli. It's because of the donkey's spitefulness that he has no horn." https://cloud-api.webonary.org/v1/search/entry/mampruli?text=horn; IPA: Row orthography rules: y = j, double vowel = ː, ll kept as written (sabilli /sabilli/, jalli /dʒalli/)
+    dag: ["yiligu", "jiliɡu"],  // Dagbani dictionary (Naden), SIL Webonary "yiligu horn" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=horn; IPA: Row orthography: y = j (yiɣirigu /jiɣiriɡu/), g = ɡ
+    ets: ["ukpha", "ukpʰa"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "ukpha 1 [uk͡pʰa] n Horn (ukpha 2 = Horn (musical))" https://cloud-api.webonary.org/v1/search/entry/etsako?text=horn; IPA: Dictionary IPA [uk͡pʰa], tie bar dropped as in the row's ukpẹko /ukpɛko/
+    ngl: ["nipeca / nipenka", "nipetʃa / nipenka"],  // Lomwe–English dictionary, SIL Webonary "nipeca n horn synonym nipenka; nipenka n horn synonym nipeca" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=horn; IPA: Row rules: c = tʃ, nasal clusters written as spelled (nintulu /nintulu/)
   }
 };

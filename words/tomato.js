@@ -631,6 +631,8 @@ WORDS.tomato = {
     aln: "apple",
     myv: "apple",
     nog: "other",
+    dzg: "nahuatl",
+    ets: "nahuatl",
   },
   routes: {
     nahuatl: {"color":"#dc2626","emoji":"🌽","en":"from Nahuatl tomatl","ja":"ナワトル語 tomatl から","ko":"나우아틀어 tomatl에서","zh":"源自纳瓦特尔语 tomatl","yue":"源自納瓦特爾語 tomatl","vi":"từ tiếng Nahuatl tomatl","th":"จากภาษานาวาตล์ tomatl","id":"dari bahasa Nahuatl tomatl","hi":"नाहुआत्ल tomatl से","de":"aus Nahuatl tomatl","fr":"du nahuatl tomatl","it":"dal nahuatl tomatl","es":"del náhuatl tomatl","pt":"do náuatle tomatl","ru":"из науатль tomatl","uk":"з науатль tomatl","ar":"من الناواتلية tomatl","he":"מנאוואטל tomatl","sw":"kutoka Kinahuatl tomatl"},
@@ -1247,5 +1249,7 @@ WORDS.tomato = {
     aln: ["mollatartë", "mɔɫɒˈtɒɾt"],  // English Wiktionary 'mollatartë' (Albanian, tagged Gheg) "mollatartë noun (Gheg) 'tomato' /mɔɫɒˈtɒɾt/" https://en.wiktionary.org/wiki/mollatartë; IPA: Wiktionary Gheg pronunciation
     myv: ["помидор", "pomʲidor"],  // Akusanat, entry "помидор (N): eng tomato; fin tomaatti" IPA: regular Erzya Cyrillic reading in row style (palatalised consonant before и)
     nog: ["бадражан", "badraˈʒan"],  // Russian Wiktionary (kaikki.org ru dump), Ногайский "бадражан noun: помидор" IPA: regular Cyrillic, final stress as row (терек teˈrek)
+    dzg: ["tumatum", "tʊ̀mátə̀m"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "tumatum tʊ̀mátə̀m n. tomate (f) tomato" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=tomate; IPA: Dictionary transcription
+    ets: ["tomatosi", "tomatosi"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "tomatosi [tomatosi] n Tomato" https://cloud-api.webonary.org/v1/search/entry/etsako?text=tomato; IPA: Dictionary IPA
   },
 };

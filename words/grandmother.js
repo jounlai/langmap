@@ -878,6 +878,8 @@ WORDS.grandmother = {
     p_sit: "unknown",
     vi_nom: "unknown",
     arq: "one",
+    urh: "unknown",
+    tly: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1700,5 +1702,7 @@ WORDS.grandmother = {
     p_sit: ["*pij", "pij"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/pij (PTB *ʔ-pəy Matisoff 2003, STEDT etymon 2559; *piy Benedict 1972) "Noun: grandmother. Descendants: Chinese 妣 (OC *pijʔ-s 'deceased mother'), Tibetan ཨ་ཕྱི, Proto-Kuki-Chin *pii, Karbi phi" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/pij; IPA: Reconstruction as written, like the row (*ma /ma)
     vi_nom: ["婆", "ɓaː˨˩"],  // English Wiktionary bà (Vietnamese) "{{vi-noun|[[婆]], [[妑]], [[𱙘]], [[𲛑]]}} # a grandmother # an old woman; an old lady" https://en.wiktionary.org/wiki/bà; IPA: Same IPA as the first syllable of the vi row's bà nội /ɓaː˨˩ noj˧˨ʔ/ (that cell's note says bà alone is grandmother in general); first Nôm form listed
     arq: ["جدة", "ˈʒadda"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Grand'mère, جدة jadda. (A Alger, on dit : يمّا الكبيرة iemma elkbira.)" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration; ج = /ʒ/ as in the row's ʒməl
+    urh: ["inenode", "inenode"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005) "inenode n. grandmother" https://archive.org/details/urhobodictionaryweb; IPA: read from the phonemic orthography
+    tly: ["cicə", "dʒidʒə"],  // Russian Wiktionary (kaikki.org ru-edition extract), Talysh entry ҹиҹә "ҹиҹә (сущ.) — бабушка" IPA: Cyrillic ҹ written as Latin c = /dʒ/ (the Azerbaijani-style Latin the row uses); ә = ə
   },
 };

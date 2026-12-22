@@ -917,6 +917,7 @@ WORDS.bread = {
     tao: "mianbao",
     xct: "plain",
     ar_gulf: "khubz",
+    mnw: "plain",
   },
   family2: {
     maw: "braud",
@@ -1784,5 +1785,6 @@ WORDS.bread = {
     tao: ["mianpaw", "mianpaw"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "mianpaw 麵包" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
     xct: ["བག་ལེབ", "baɡleb"],  // lexibank marrisonnaga, Written Tibetan (Marrison 1967) "WrittenTibetan 92_bread bagleb (b a g l e b) Marrison1967" https://github.com/lexibank/marrisonnaga; IPA: letter-for-letter reading of the Wylie, row style; g = ɡ [verifier: marrisonnaga WrittenTibetan 92_bread bagleb is confirmed. The row writes polysyllables as one IPA string with no space (mtsʰanmo, ɡaŋba, pʰruɡu), so 'baɡ leb' b]
     ar_gulf: ["خبز", "xubiz"],  // Feghali, Gulf Arabic (Dunwoody 2008), lexicon and texts "xub(i)z Iiraanii phr. Iranian bread; xub(i)z rgaag n phr. thin, flat bread" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription xub(i)z (epenthetic i optional, omitted) [verifier: Confirmed: 'xub(i)z rgaag n phr. thin, flat bread', 'xub(i)z ?iiranii Iranian bread', and in the texts 'xubzak ... your bread' and '-lxubiz'. The row writes the]
+    mnw: ["ကွာၚ်ဂျုၚ်", "kwaiŋ cɜ̀ŋ"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online: 'ကွာၚ် ဂျုၚ် kwaiŋ cɜ̀ŋ noun bread' (head ကွာၚ် kwaiŋ 'confection prepared from flour, (loaf of) bread, cake, pudding, biscuit') ""ကွာၚ် kwaiŋ noun Confection prepared from flour, (loaf of) bread, cake, pudding, biscuit."" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription [verifier: On its own, kwaiŋ is the generic word for confection, cake or biscuit. Shorto lists the compound ကွာၚ် ဂျုၚ် kwaiŋ cɜ̀ŋ with the plain gloss 'bread', and that i]
   },
 };

@@ -679,6 +679,8 @@ WORDS.cotton = {
     ers: "plain",
     vi_nom: "other",
     nap: "qutn",
+    dtp: "karpasa",
+    nan_pn: "mian",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1346,5 +1348,7 @@ WORDS.cotton = {
     ers: ["rɑvi", "rɑ˧˧vi˥˥"],  // Sun 1991 (lexibank suntb), Ersu "cotton=rɑ³³vi⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone numerals to tone letters as in row
     vi_nom: ["芃", "ɓəwŋ˧"],  // English Wiktionary bông (Vietnamese), Etymology 1 "{{vi-noun|[[芃]], [[𱽐]], [[𱣩]], [[𲸂]], [[葻]], …}} # (central, southern Vietnam) bloom; flower # cotton — gấu bông 'a cotton-stuffed bear'" https://en.wiktionary.org/wiki/bông; IPA: Same IPA as the vi row's cotton cell bông /ɓəwŋ˧/; first Nôm form listed for the noun
     nap: ["cuttone", "kutˈtonə"],  // Gaetano Ceraso, Vocabolario napoletano-italiano (2nd ed., after 1905) "Cuttòne - Cotone, bambacia. (nome di molte piante che producono una materia, della quale si fa la bambagia...)" https://archive.org/details/CerasoVocabolarioNapoletanoItaliano; IPA: Ceraso's accent marks the stress; final unstressed vowel /ə/ and closed o as in the row's scarrafóne /skarraˈfonə/
+    dtp: ["gapas", "ɡapas"],  // Kadazandusun Wikipedia (dtp.wikipedia.org): Pamukkale 'pongolig gapas' (cotton castle); Kotatsu 'owonsoi mantad gapas' (made from cotton) "gapas cotton, cottontree kapas" https://www.webonary.org/kadazan/; IPA: row orthography rule [verifier: Webonary could not be reopened. gapas 'cotton' is confirmed by running Kadazandusun text, and the IPA follows the row rule.]
+    nan_pn: ["棉花", "mi˨˧ hua˧˧"],  // Timothy Tye, Penang Hokkien Dictionary (penang-traveltips.com/dictionary) "mi3hua1 ~ mi-hua ~ 1. noun ~ English: cotton ... Hokkien TC: 棉花 ... Church Romanisation: mî-hoa (Penang, Zhangzhou)" https://www.penang-traveltips.com/dictionary/index.htm; IPA: dictionary IPA mi-hua; citation tones from POJ mî (5 = ˨˧) and hoa (1 = ˧˧) as row 花 hua˧˧
   },
 };

@@ -866,6 +866,8 @@ WORDS.woman = {
     egy_dem: "plain",
     xqa: "plain",
     mui: "plain",
+    krj: "bahi",
+    tyz: "nyin",
   },
   family2: {
     fkv: "nainen",
@@ -1707,5 +1709,7 @@ WORDS.woman = {
     egy_dem: ["sḥm.t", "shime"],  // Coptic Dictionary Online (TLA) C3986 ⲥϩⲓⲙⲉ, etymology field (TLA Demotic lemma d5458) "ⲥϩⲓⲙⲉ N 'woman; wife; female'; etym: egy_lemma 'z.t-ḥm.t', demo_lemma 'sḥm.t' d5458, english 'woman', german 'Frau; weibliche Person'" https://coptic-dictionary.org/details/C3986.json; IPA: Coptic reflex ⲥϩⲓⲙⲉ, written as the cop row's woman cell shime
     xqa: ["urāɣūt", "uraːɣuːt"],  // English Wiktionary Module:Swadesh/data/xqa, no. 36 'woman' "m[36] = {{term = "اُراغُوتْ", tr = "urāɣūt"}, {term = "اِشٖلارْ", tr = "išīlēr"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Macron = length as in the row's bēr- /beːr. The first-listed form is used
     mui: ["betino", "bətino"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BETINO perempuan, wanita" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: row writes pepet ə where Indonesian cognate has it (betina /bətina/; row bəras, bəsi)
+    krj: ["bayi", "baji"],  // ABVD Kinaray-a (id 657) + English Wikipedia 'Karay-a language' vocabulary table "ABVD 55_womanfemale: bayi; Wikipedia: woman | bayi, bahi | 'female, woman'" https://abvd.clld.org/languages/657; IPA: regular Philippine orthography as in row (y=/j/)
+    tyz: ["me nhình", "mɛ˧˧ ɲïŋ˧˨"],  // Lương Bèn, Từ điển Tày–Việt (2011); ABVD Tày (Cao Bằng) id 689 "Me nhình đàn bà, phụ nữ.; ABVD 55_womanfemale mɛ3 ɲiŋ5" https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography; nhình as row's lục nhình /lʊwk͡p̚˧˨ʔ ɲïŋ˧˨/
   }
 };

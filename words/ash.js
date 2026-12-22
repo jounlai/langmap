@@ -723,6 +723,7 @@ WORDS.ash = {
     xct: "plain",
     ptai: "daw",
     p_hmx: "plain",
+    urh: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1421,5 +1422,6 @@ WORDS.ash = {
     xct: ["ཐལ་བ", "tʰalba"],  // English Wiktionary ཐལ་བ (Tibetan): 'dust, dirt, ashes; powder, particles', from Proto-Sino-Tibetan *tarl "thal ba: dust, dirt, ashes; powder, particles. Old Tibetan (reconstructed): /*tʰal.ba/; from Proto-Sino-Tibetan *tarl" https://en.wiktionary.org/wiki/ཐལ་བ; IPA: Row reads the spelling letter by letter (ལག་པ lakpa, རྣ་བ rnaba): ཐ tʰ, ལ l, བ b [verifier: Word and meaning confirmed. The Wiktionary page has no Old Tibetan reconstruction /*tʰal.ba/, so that claim is removed from the source. The IPA is the row's let]
     ptai: ["*daw", "daw"],  // Pittayaporn 2009, The Phonology of Proto-Tai (Cornell PhD), Appendix B #214 and Appendix C "Gloss … 213 leaf ashes 214 ashes (wood) … PT … *brawB *dawB; also p.? 'B2 = dɤw4 ‘ashes’ < *dawB'" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped as in the row's other Pittayaporn cells (*kɯɲ, *ʰlaŋ)
     p_hmx: ["*tshju̯əiˣ", "tsʰju̯əi"],  // Ratliff 2010, Hmong-Mien Language History (Pacific Linguistics 613), onset 3.17 PHM *tshj- "3.17 *tshj- PHM *tshj- 1. hungry *tshje 2. new *tshji̯əŋ 3. ashes *tshju̯əiX" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Row convention for Ratliff: tone X written ˣ and dropped in IPA, aspiration h → ʰ (row new *tshji̯əŋ /tsʰji̯əŋ, same onset set)
+    urh: ["iwurhie", "iwuɾie"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005: 'iwurhie n. ash' "íwurhie 1 n ash" https://www.webonary.org/urhobo/; IPA: row orthography rule (rh = ɾ, tone accents dropped, as urhie /uɾie/) [verifier: Confirmed in Ukere's dictionary (local text copy). rh = ɾ as in the row (erhanre /eɾanɾe/). Source changed to the copy reopened.]
   }
 };

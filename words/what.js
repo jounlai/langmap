@@ -734,6 +734,8 @@ WORDS.what = {
     xqa: "ne",
     mai: "plain",
     lua: "plain",
+    mrw: "plain",
+    efi: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1433,5 +1435,7 @@ WORDS.what = {
     xqa: ["ne", "ne"],  // Clauson 1972, s.v. ne: "Xak. xı ne: a Particle (ḥarf) meaning mā ḏā 'what?'; hence one says ne: te:rsen 'what do you say?' ... Kaş. III 214; and about 20 o.o. as either an Interrog. Pron. or Adj." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Letters at face value as the row (kim /kim)
     mai: ["कथि", "kətʰi"],  // Yogendra Prasad Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy, 2017), archive.org maithili-nepali-english-dictionary "कथि [kathi] सर्व के pro. what; English-Maithili glossary: what कथि [kathi], कि [ki]" https://archive.org/details/maithili-nepali-english-dictionary; IPA: source transliteration [kathi] + row's Devanagari convention (short a = ə, aspirates ʰ)
     lua: ["cinyi", "tʃiɲi"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Cinyi, interrog. pro., what? ; What, interrog. pro., cinganyi?" https://archive.org/details/grammardictionar00morr; IPA: Ciluba c = tʃ (row cinu /tʃinu/), ny = ɲ
+    mrw: ["antonaʼa", "antonaʔa"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450) "ANTONAQA I ANGIN KA SA KIASONG KA SIQI. WHAT IS YOUR [reason for coming here]; ANTONAQA INI. GUESS WHAT THIS IS" https://archive.org/details/ERIC_ED013450; IPA: dictionary Q = glottal stop, written ʼ in the row (inaʼ /inaʔ/)
+    efi: ["nso", "n̩so"],  // Efik Language (Efik course book), Interrogative Pronouns "6. Interrogative Pronouns: nso — what; anie — who ... Nso idi emi? = What is this?" https://archive.org/details/efiklanguage00unafrich; IPA: syllabic n before a consonant as in the row (nsen /n̩sen/)
   }
 };

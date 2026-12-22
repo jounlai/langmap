@@ -663,6 +663,10 @@ WORDS.nail = {
     arq: "tupr",
     ar_tn: "tupr",
     hil: "kuskus",
+    tzo: "plain",
+    mdh: "kuskus",
+    pis: "plain",
+    mnw: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1295,5 +1299,9 @@ WORDS.nail = {
     arq: ["ظفر", "ˈdˤəfər"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Ongle, ظفر d'efer, pl. ed'far" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration d'efer
     ar_tn: ["ظفر", "dˤfar"],  // Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC ED183017) "NAIL ... 2 n.m. (dhfar) (on fingers and toes) pl. (dhwaafir)" https://archive.org/details/ERIC_ED183017; IPA: Peace Corps transcription dhfar; row writes ظ as dˤ (ˈʕadˤma)
     hil: ["kuko", "kuˈko"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon, 1934) "kokó, Nail, hoof, claw, talon. (also: 'clean the finger-nails (cf. kokó)')" https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent (final stress); old o-spelling of /u/, modern spelling kuko
+    tzo: ["ichʼak", "ʔitʃʼak"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (2005 Spanish ed.), letter A file ""ich'ak(il), s~. la garra, la uña del dedo del pie"; "ni' ich'ak(il) ... la uña del dedo"" https://pages.ucsd.edu/~jhaviland/Laughlin/LaughlinTzotzilEne2005/tz1a.pdf; IPA: row orthography: chʼ = /tʃʼ/; vowel-initial words written with /ʔ/ as row ikʼal /ʔikʼal/
+    mdh: ["kanuku", "kanuku"],  // Juanmartí, Diccionario moro-maguindanao-español (1892), Spanish-Maguindanao part ""UÑA —Canucu"" https://archive.org/details/diccionariomoro00juangoog; IPA: Spanish c = /k/, written k as in the row; stress not stated, left unmarked like row kuda /kuda/
+    pis: ["fingganel", "fiŋɡanel"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""fingganel n. fingernail; ongle. From: Eng. fingernail."" https://archive.org/details/pijindictionary; IPA: ngg = /ŋɡ/, other letters = IPA
+    mnw: ["သၞေံ", "hənem"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online ""သၞေံ hənem noun Nail, claw. ... ရေက် သၞေံ တဲ to pare one's finger-nails"" http://sealang.net/mon/dictionary.htm; IPA: Shorto's phonetic transcription (the row's IPA follows Shorto, e.g. pròa, həmɛ̀aŋ)
   }
 };

@@ -593,6 +593,10 @@ WORDS.full = {
     ar_gulf: "plain",
     ar_lb: "mla",
     wo: "plain",
+    kmb: "plain",
+    iba: "penuq",
+    tet: "plain",
+    akl: "penuq",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1143,5 +1147,9 @@ WORDS.full = {
     ar_gulf: ["متروس", "matˈruːs"],  // Holes, Colloquial Arabic of the Gulf, passive participles section "il-ghársha l-matruusa (from tiras 'to fill') 'the full (filled) bottle'; matrüus/matrüusa/matruusíin 'filled'; il-mághsala dhi matrúusa bi maay" https://archive.org/details/colloquial-clive-holes-colloquial-arabic-of-the-gulf-the-complete-course-for-beg; IPA: Holes' transcription matrúus (stress on the long vowel).
     ar_lb: ["مليان", "milˈjeːn"],  // Maksoud N. Feghali, Spoken Lebanese (Parkway 1998), vocabulary notes: 'full, mitleene (fem.). One could also say (milyeen / milyeene)'; https://archive.org/details/SpokenLebanese "full, mitleene (fem.). One could also say (milyeen / milyeene)." https://archive.org/details/spoken-lebanese; IPA: Source transcription milyeen (masculine; the Lebanese imala ā > ee, as in the row's cold /beːɾid/). [verifier: The word is confirmed: 'full, mitleene (fem.). One could also say (milyeen / milyeene)'. The URL is fixed to the real archive.org item SpokenLebanese.]
     wo: ["fees", "fɛːs"],  // fr.wiktionary 'fees' (Wolof section, with audio Wo-fees.ogg) "fees — adjectif (wo): Plein. Verbe: Être rempli." https://fr.wiktionary.org/wiki/fees; IPA: Regular Wolof orthography: ee = /ɛː/, as in the row's weex /wɛːx/ and bees /bɛːs/.
+    kmb: ["kiezala", "kjezala"],  // Dicionário Complementar Português–Kimbundu–Kikongo (1961); 1903 Diccionario Portuguez-Kimbundu gives the verb -izala "Cheio, adj. KIMB.: Tezala, kiezala, kiaizala, kiatoxala ... / 1903: Cheio, a, (estar, ficar), v. n., -toxala; -izala" https://archive.org/details/portugues-kimbundu-kikongo; IPA: row orthography; ki before vowel as /kj/ like the row's kiobe /kjobe/
+    iba: ["penoh", "pənoh"],  // Richards, An Iban-English Dictionary (1981) "penoh. (M.) Full; fill, be full" https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban orthography as in the row (e = /ə/)
+    tet: ["nakonu", "nakonu"],  // Diccionario de Portuguez-Tétum (1889) "Cheio, a, adj. nacónu" https://archive.org/details/first-ever-tetum-dictionary; IPA: 1889 spelling c = /k/; modern Tetum spelling nakonu; row writes no stress
+    akl: ["puno'", "puˈnoʔ"],  // Zorc et al., A Study of the Aklanon Dialect, Vol. 2: Dictionary (1969; ERIC ED145704) "punó' (adj) ... Punó' it dúro / very, very full" https://archive.org/details/ERIC_ED145704; IPA: dictionary acute accent marks stress on the final syllable; ' = glottal stop as in the row (tubi' /ˈtubiʔ/)
   }
 };

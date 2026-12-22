@@ -631,6 +631,9 @@ WORDS.seed = {
     uby: "plain",
     ts: "mbegu",
     mui: "bija",
+    fj: "plain",
+    cbk: "plain",
+    pis: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1229,5 +1232,8 @@ WORDS.seed = {
     uby: ["džəj", "dʒəjə"],  // English Wiktionary џьыи (Ubykh), via kaikki.org dump "џьыи • (džəj) noun: seed; IPA [dʒəjə]; џьыиԥха 'to sow seed'" https://en.wiktionary.org/wiki/%D1%9F%D1%8C%D1%8B%D0%B8; IPA: Wiktionary IPA; surface in the Latin romanization the row uses (čəkʷ)
     ts: ["mbewu", "mbewu"],  // Ouwehand, Everyday Tsonga (1966), archive.org; also ICULD-0022 (Cuenod list) "mbewu (9) — seed" https://archive.org/details/m-ouwehand-everyday-tsonga; IPA: regular Tsonga orthography as in row (mbyana /mbʲana/)
     mui: ["biji", "bidʒi"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BIJI biji" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row (j = dʒ, e.g. jagung /dʒaɡuŋ/)
+    fj: ["sore", "sore"],  // Hazlewood, A Fijian and English and an English and Fijian Dictionary (1872/1890) ""Sore,-na, n. the seed of plants."; English part: "Seed, of plants, sore,-na"" https://archive.org/details/fijianenglishand00hazl; IPA: row orthography; s, o, r, e = IPA
+    cbk: ["pipita", "piˈpitaʔ"],  // Riego de Rios, A Composite Dictionary of Philippine Creole Spanish (1989) ""pipita /pipItaq/ n (Sp) Seed. CV do TR do ZM do"" https://archive.org/details/ERIC_ED335965; IPA: source phonemic transcription; capital = stress, q = glottal stop
+    pis: ["sid", "sid"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""sid n. seed; graine. Samfala sid ia mifala peem kam long Dodo Krik."" https://archive.org/details/pijindictionary; IPA: letters = IPA
   }
 };

@@ -745,6 +745,8 @@ WORDS.flower = {
     ar_ma: "plain",
     vec: "flos",
     rw: "plain",
+    hac: "gul",
+    gsw_als: "blomo",
   },
   family2: {
     ku: "gul",
@@ -1460,5 +1462,7 @@ WORDS.flower = {
     ar_ma: ["نوارة", "nuwwaːra"],  // Harrell, Fox & Abu Talib, A Dictionary of Moroccan Arabic (Georgetown), Moroccan-English and English-Moroccan parts "nuwwar n.u. -a pl. -t, nwawer (dim. nwiwra) flower; flower – nuwwara pl. -t, nwawer coll." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription nuwwara. Full vowel a written aː like the row's /mzjaːn/ and /ʕaːmər/.
     vec: ["fior", "fjor"],  // Boerio, Dizionario del dialetto veneziano (1867 ed., archive.org dizionariodeldi00boergoog) "FIOR, s. m. Fiore." https://archive.org/details/dizionariodeldi00boergoog; IPA: Monosyllable with no vowel-quality ambiguity (the Italian cognate fiore has closed o). Rendered like the row's sol /sol/ and mar /mar/.
     rw: ["ururabyo", "uɾuɾabjo"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006), English-Kinyarwanda part "flower ururabyo; ikimuri;" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Regular Kinyarwanda orthography as the row uses it: r = /ɾ/ (umweru /umweɾu/), by = /bj/ (byiza /bjiza/). No length marked; the source gives none.
+    hac: ["wilî", "wɪliː"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 111 (page scan checked) "w'ɪli, n. f. rose, flower. [Kd. gul]" https://archive.org/details/The_Dialect_of_Awroman; IPA: Same pattern as the row's winî /wɪniː/ (MacKenzie w'ɪni 'blood', on the same page): ɪ = short i, i = î /iː/.
+    gsw_als: ["Blüm", "blyːm"],  // Martin & Lienhart, ElsWB II 156b, entry Bluem(e), Blum (Plŷm Str.), via Wörterbuchnetz API (lemid P03179) "Bluem(e), Blum [Plùamə Roppenzw. Hi.; ... Plyùm M.; Plŷm Str.; Plûm Betschd. Obröd. Lobs. Bühl W.; Pl. –ə ...] f." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=P03179; IPA: Strasbourg form Plŷm: ŷ = long ü. ElsWB P is the lenis, which the row writes b (Blüet /blyət/). [verifier: ElsWB confirms 'Plŷm Str.' The draft surface 'Bluem' is the Upper Alsatian lemma, and in this row 'ue/üe' reads as a diphthong (Blüet /blyət/), which clashes wi]
   }
 };

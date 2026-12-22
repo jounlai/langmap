@@ -712,6 +712,9 @@ WORDS.laugh = {
     bho: "hasati",
     lua: "ceka",
     ts: "ceka",
+    tyz: "plain",
+    mdh: "cawa",
+    lhu: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1387,5 +1390,8 @@ WORDS.laugh = {
     bho: ["हँसल", "ɦə̃səl"],  // Arjun Tiwari, Bhojpuri-Hindi Shabdkosh "हँसल अक० प्रसन्नता से मुँह खोलकर शब्द निकालना; कहकहा लगाना; खिलखिलाना" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: row verb form -ल; candrabindu = nasal vowel as in row पंख /pə̃kʰ/
     lua: ["kuseka", "kuseka"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Seka, vi. or vt., to laugh or laugh at; English-Lulua: Laugh, v., seka." https://archive.org/details/grammardictionar00morr; IPA: orthographic; row infinitive ku- (kudia, kumona)
     ts: ["ku hleka", "ku ɬeka"],  // ICULD-0022 Xitsonga: Words from Cuenod (2021) "TSOV-0992 hleka Verb L 2 to laugh" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: Xitsonga hl = ɬ; row ku + verb
+    tyz: ["khua", "kʰuə˧˧"],  // Lương Bèn, Từ điển Tày–Việt (Đại học Thái Nguyên, 2011); ABVD Tày (Cao Bằng) id 689 "Khua 1. cười. Đây ~: buồn cười. 2. chê cười.; ABVD 33_tolaugh khuo1" https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography as in row (hua /huə˧˧/; unmarked open syllable ˧˧)
+    mdh: ["tatawa", "taˈtawa"],  // SEAlang Library Maguindanao dictionary; ABVD Maguindanaon id 685 "edtatawa verb laugh (root tatawa 1); ABVD 33_tolaugh edtatáwa" http://sealang.net/maguindanao/dictionary.htm; IPA: root form as row's verbs (inum, tulug); stress from ABVD edtatáwa
+    lhu: ["g̈ɨ̀", "ɣɯ̀"],  // Matisoff 85 GSTC #001 via STEDT; Sun Hongkai 1991 ZMYY "g̈ɨ̀ | laugh | Lahu (Black) | Matisoff 85 GSTC; ɣə³¹ | laugh | Sun H 91" https://stedt.berkeley.edu/; IPA: row converts g̈→ɣ, ɨ→ɯ (mɛ̂ʼ-g̈ə̀ /mɛ̂ʔɣə̀/, khɨ-šɛ /kʰɯʃɛ/)
   }
 };

@@ -700,6 +700,9 @@ WORDS.long = {
     p_kor: "kil",
     ar_gulf: "tawil",
     ar_lb: "tawil",
+    tzo: "plain",
+    kmb: "plain",
+    cbk: "largus",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1374,5 +1377,8 @@ WORDS.long = {
     p_kor: ["*kir-", "kir"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 81, KED 264, 279 "Proto-Korean: *kìr- Meaning: 1 long 2 to prolong. Modern Korean: kīl- 1, kirɨ- 2; Middle Korean: kìr'ú- 2" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=long&method_meaning=substring; IPA: Tone accent dropped as the row's ear *kui (StarLing *kúi); stem hyphen dropped in IPA
     ar_gulf: ["طويل", "tˤawiːl"],  // Holes, Colloquial Arabic of the Gulf, Unit 4 vocabulary "Tawíil/Tiwáal tall; long" https://archive.org/details/colloquial-clive-holes-colloquial-arabic-of-the-gulf-the-complete-course-for-beg; IPA: Holes' transcription Tawíil (T = ṭ, stress on íi).
     ar_lb: ["طويل", "tˤawiːl"],  // Maksoud N. Feghali, Spoken Lebanese (Parkway 1998), chapter vocabulary notes: 'Tawiile: long (fem.), Tawiil (masc.)'; https://archive.org/details/SpokenLebanese "Tawiile: long (fem.), Tawiil (masc.)" https://archive.org/details/spoken-lebanese; IPA: Source transcription Tawiil (T = ṭ). Masculine form, like the row's good منيح. [verifier: The word is confirmed: 'Tawiile: long (fem.), Tawiil (masc.)'. Only the URL is wrong: archive.org/details/spoken-lebanese does not exist (empty metadata), and t]
+    tzo: ["nat", "nat"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (2005 Spanish ed.) ""nat, adj. alto (el cerro, la persona), largo (el lazo, el pelo, las piernas)"" https://pages.ucsd.edu/~jhaviland/Laughlin/LaughlinTzotzilEne2005/tz1a2.pdf; IPA: row orthography phonemic; adjective stem as the row's good=lek, white=sak
+    kmb: ["kuleba", "kuleba"],  // J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903) ""Comprido, a, (ser, estar, ficar), v. q. -leba; -lebela"; "Comprimento, s., kuleba"" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: stative verb in ku- form as the row's black kuxikela; letters = IPA
+    cbk: ["largo", "ˈlaɾɡo"],  // Riego de Rios, A Composite Dictionary of Philippine Creole Spanish (Studies in Philippine Linguistics 7:2, 1989) ""largo /lArgoh/ adj (Sp) Long. CV do TR do ZM do" (ZM = Zamboanga)" https://archive.org/details/ERIC_ED335965; IPA: source phonemic transcription, capital = stressed vowel; r as ɾ per row style
   }
 };

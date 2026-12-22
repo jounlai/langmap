@@ -635,6 +635,10 @@ WORDS.bite = {
     egy_dem: "plain",
     p_sit: "plain",
     vi_nom: "plain",
+    mdh: "plain",
+    lhu: "plain",
+    nan_pn: "plain",
+    ach: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1227,5 +1231,9 @@ WORDS.bite = {
     egy_dem: ["pḥs", "poːhəs"],  // Coptic Dictionary Online, entry C2995 ⲡⲱϩⲥ, etymology field (TLA Demotic lemma d2127) "C2995 ⲡⲱϩⲥ V 'bite'; etym: Demotic pḥs d2127 'to bite; to sting', Egyptian pzḥ" https://coptic-dictionary.org/entry.cgi?tla=C2995; IPA: Coptic reflex ⲡⲱϩⲥ as written in the cop row (/poːhəs/), the row's convention
     p_sit: ["*g-wa-t", "ɡ-wa-t"],  // STEDT etymon #688 (Matisoff; cf. STC#424, HPTB p.460) "688 PTB *g-wa-t BITE / CHEW (44 records)" https://stedtdb.johnblowe.com/etymon/688; IPA: Row's STEDT notation; ASCII g written ɡ as in *g-raŋ → ɡ-raŋ
     vi_nom: ["哏", "kan˧˥"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (hvdic.thivien.net); also en.Wiktionary cắn (Nôm 哏 listed first) "哏 cắn: 1. Dùng răng giữ hoặc làm đứt vỡ vật gì. ◇ 𪀄沃伴哏花能供 Chim óc bạn cắn hoa nâng cúng (Vịnh Hoa Yên tự phú)" https://hvdic.thivien.net/nom/cắn; IPA: IPA as the vi row's cắn /kan˧˥/
+    mdh: ["bangit", "ˈbaŋit"],  // SEAlang Library Maguindanao dictionary; ABVD Maguindanaon id 685 "bangit verb 'to bite' (root bángit 1); ABVD 41_tobite bángit" http://sealang.net/maguindanao/dictionary.htm; IPA: stress from accented root bángit; ng=/ŋ/
+    lhu: ["chèʼ", "tsʰèʔ"],  // Matisoff (Black Lahu) via STEDT: Matisoff 72 LTSR #24, Matisoff 85 GSTC #025, Matisoff 78 MLBM #33 "chèʔ | bite into | Lahu (Black) | Matisoff 72 LTSR; cʰèʔ | bite | Matisoff 78 MLBM" https://stedt.berkeley.edu/; IPA: Matisoff romanization converted as row (ch→tsʰ, ʼ→ʔ)
+    nan_pn: ["咬", "ka˨˩"],  // Timothy Tye, English–Penang Hokkien vocabulary (penang-traveltips.com) "bite: (verb) ka3 [dog], teng3 [insect]" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Taiji tone 3 = qu tone, row ˨˩ (row 樹 tsʰiu˨˩)
+    ach: ["kaa", "kaː"],  // Blackings, Mairi John (2009) Acholi–English / English–Acholi Dictionary "kaa [kaa] verb (to) bite; kaac biting; bite verb kaa" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: double vowel = long as row (pii /piː/)
   }
 };

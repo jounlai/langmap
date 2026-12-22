@@ -764,6 +764,9 @@ WORDS.cloud = {
     sog: "plain",
     p_ryu: "kumo",
     ak: "plain",
+    ach: "plain",
+    kha: "plain",
+    urh: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1510,5 +1513,8 @@ WORDS.cloud = {
     sog: ["pryby", "pariːβeː"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'cloud' "parīβē | pariːβeː | pryby | < *pari-abr- (?)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; surface is IE-CoR's script transliteration as the row's big mzyx from the same source
     p_ryu: ["*kumo", "kumo"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/kumo, citing Thorpe 1983 pp. 272–273 "*kumo noun: cloud. From Proto-Japonic *kumo … Miyako, Yaeyama fumu, Yonaguni nmu … Thorpe, Maner Lawton (1983), Ryūkyūan Language History, pages 272-273" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/kumo; IPA: Reconstruction letters as IPA, as the row's *midu /midu
     ak: ["omununkum", "omununkum"],  // Christaller, Dictionary of the Asante and Fante Language (1881); Boston University 200-word Akan-Twi list (Nature) "Christaller: "o-mununkum, pl. a-, 1. fog, mist ... 2. cloud, cf. osu, suwisiw" | BU Nature: "Mmununkum (Clouds)"" https://archive.org/details/dictionaryofasan00chriuoft; IPA: regular Twi orthography letter for letter
+    ach: ["pol", "poːl"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "pol [pool] noun clouds … (English–Acholi) cloud noun pool" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed form [pool]; the homograph pol [pool] adj. 'many' is a different word
+    kha: ["lyoh", "lʲoʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "L'oh, ka, n. cloud, mist. Same as lyoh." https://archive.org/details/khasienglishdict00singrich; IPA: follows the row's spelling rules: ly = /lʲ/ (lyer /lʲer/), final h = /ʔ/ (kpoh /kpoʔ/, doh /doʔ/)
+    urh: ["ikoro", "ikoɾo"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005) "ikoro 1 (idadeghe) n. cloud" https://archive.org/details/urhobodictionaryweb; IPA: read from the phonemic orthography; r = /ɾ/ as in the row
   }
 };

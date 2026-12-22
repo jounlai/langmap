@@ -749,6 +749,8 @@ WORDS.maize = {
     dje: "plain",
     ers: "plain",
     ar_sy: "grain",
+    kmb: "plain",
+    kha: "plain",
   },
   family2: {
     it: "mahiz",
@@ -1476,5 +1478,7 @@ WORDS.maize = {
     dje: ["kolkoti", "kolkoti"],  // FSI Djerma Basic Course (1966) "kolkoti maize (indef. sg.) ... Hayni nda damsi nda kolkoti no ay ga duma — I sow millet, peanuts, and maize." https://archive.org/details/micro_IA41153361_0401; IPA: One-to-one orthography stated in the course
     ers: ["zɿmi", "zɿ˥˥mi˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Ersu "Ersu | maize | zɿ⁵⁵mi⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
     ar_sy: ["درة", "ˈdura"],  // Crow 1901, Syrian dialect vocabulary "maize, n. dara (dura)" https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's spelling dura
+    kmb: ["masa", "masa"],  // Diccionario Portuguez-Kimbundu (1903); Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Milho, s., masa, IV ... Sabugo do —, kipupu / 1961: Milho, s. m. KIMB.: Disa (pl. masa)" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: regular Kimbundu orthography as in the row
+    kha: ["u riewhadem", "u riewhadem"],  // Singh, Khasi-English Dictionary (1906); English-Khasi Dictionary (1920) "Riewhadem, u, n. maize, Indian corn. / Maize (maz) n. U riewhadem." https://archive.org/details/khasienglishdict00singrich; IPA: regular Khasi orthography as in the row (syntiew /sɨntiew/)
   },
 };

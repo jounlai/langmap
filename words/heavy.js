@@ -661,6 +661,7 @@ WORDS.heavy = {
     gez: "plain",
     egy_dem: "plain",
     xqa: "agir",
+    dag: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1297,5 +1298,6 @@ WORDS.heavy = {
     gez: ["ክቡድ", "kəbuːd"],  // Leslau, Comparative Dictionary of Geʿez (1987), root kbd "kabda (yəkbad) 'be heavy' ... kəbud (fem. kəbədd) 'heavy, heavily laden, weighty, burdensome ...'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel. The 6th-order ə and the long u follow the row's adjective ምሉእ məluːʔ (same pattern)
     egy_dem: ["ḥrš", "hroʃ"],  // Coptic Dictionary Online (TLA) C6828 ϩⲣⲟϣ, etymology field (TLA Demotic lemma d4240) "ϩⲣⲟϣ V 'be heavy, slow, difficult'; etym: demo_lemma 'ḥrš' d4240, english '[to be heavy]', german 'schwer sein'" https://coptic-dictionary.org/details/C6828.json; IPA: Coptic reflex ϩⲣⲟϣ, written as the cop row's heavy cell hroʃ
     xqa: ["aɣïr", "aɣɯr"],  // English Wiktionary Module:Swadesh/data/xqa, no. 31 'heavy' "m[31] = {{term = "اَغِرْ", tr = "aɣïr"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ as in the row's cloud bulït /bulɯt
+    dag: ["tibisa", "tibisa"],  // Dagbani–English Dictionary (Blench ed., circulation draft): 'tibsa v. 1. to be heavy 2. to be important (also timsa)'; modern spelling tibisa as used on Dagbani Wikipedia "tibisa 1 v to be heavy 2 to be important" https://www.webonary.org/dagbani/; IPA: row orthography rule [verifier: Meaning confirmed in the Blench draft (spelled tibsa there). The modern orthography tibisa is attested in running Dagbani Wikipedia text and matches the draft's]
   }
 };

@@ -782,6 +782,8 @@ WORDS.road = {
     p_aav: "plain",
     xqa: "yol",
     ar_sd: "tariq",
+    hac: "hratha",
+    gsw_als: "strata",
   },
   family2: {
     it_dan: "camminus",
@@ -1551,5 +1553,7 @@ WORDS.road = {
     p_aav: ["*kraʔ", "kraʔ"],  // en.wiktionary Reconstruction:Proto-Austroasiatic/kraʔ, citing Sidwell 2024 #AA073 and Shorto 2006 #162 "Proto-Austroasiatic: *kraʔ (Sidwell, 2024, #AA073); Proto-Mon-Khmer: *kraʔ (Shorto, 2006, #162). Noun # road, way; syn. *glɔːŋ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/kraʔ; IPA: Reconstruction letters as IPA
     xqa: ["yol", "jol"],  // Clauson 1972, s.v. yo:l "Xak. xı yo:l al-ṭarīq 'road', and a journey (al-safar) is also called yo:l ... Kaş. III 144 ... and about 30 o.o." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: y → j as in the row (yi- /ji); Clauson's length mark not written, like the row's other cells
     ar_sd: ["طريق", "tˤariːɡ"],  // Amery 1905, Sudan English-Arabic vocabulary "Road. Tarig. Sikka. Darib" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery Tarig (q > g as in the row's ˈɡahwa); long ī from the ي of طريق
+    hac: ["řa", "raː"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 106 "ṙā, n. f. road; '~na, on the road; (see also luāy). [Kd. ṙe]" https://archive.org/details/The_Dialect_of_Awroman; IPA: ṙ is MacKenzie's trilled r, so it is written /r/ here and not the flap ɾ. ā = /aː/. [verifier: Confirmed: 'ṙā, n. f. road; ~na, on the road'. The row writes MacKenzie's trilled ṙ as ř (řas /raːs/, řojyar /roːʒjaːɾ/), so the surface is changed from 'ra' to]
+    gsw_als: ["Strass", "ʃtroːs"],  // Martin & Lienhart, ElsWB, entry Strass, via Trier Wörterbuchnetz API (lemid S05840) "Strass [ʿStrôs Liebsd. Bf. Str.; ʿStrós Steinbr. Ensish. Su. Co.; ʿStrûs Logelnh. Dü. Rapp. Ndhsn. ...] f. Strasse." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S05840; IPA: Strasbourg form ʿStrôs. ElsWB S = ʃ, as in the row's Schokela cell. ô = long o.
   }
 };

@@ -532,6 +532,8 @@ WORDS.round = {
     vi_mid: "glon",
     ave: "plain",
     pal: "gird",
+    mrw: "plain",
+    nan_pn: "yuan",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -1023,5 +1025,7 @@ WORDS.round = {
     vi_mid: ["tlòn", "tlɔn˨˩"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "tlòn: cousa redonda: rotundus ... một năm tlòn: um anno inteiro"; translation: "TLÒN : Tròn."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: tl cluster as written (tlái tlaːj˧˥), o = ɔ (chó cɔ˧˥), huyền ˨˩
     ave: ["𐬯𐬐𐬀𐬭𐬆𐬥𐬀", "skarna"],  // IE-CoR (lexibank/iecor), Avestan: Younger, meaning 'round', lexeme 128-130-1 "128-130-1 | skarəna | phonemic skarna | native 𐬯𐬐𐬀𐬭𐬆𐬥𐬀 | Gen. sg. f. skarɛnaiiå" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form
     pal: ["𐭢𐭫𐭲", "ɡird"],  // IE-CoR (lexibank/iecor), Middle Persian, meaning 'round', lexeme 178-130-1 "178-130-1 | gird | phonemic ɡird | native gyrd | ZP glt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; script is the Zoroastrian Pahlavi spelling glt letter for letter, the same mapping as the row's cold sard [sltʾ] 𐭮𐭫𐭲
+    mrw: ["matiboron", "matiboron"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450, archive.org): English index 'ROUND → MATIBORON, TIBORON'; example 'so amik na matiboron … cake is round' "tiboron root form matiboron adj round; circular" https://www.webonary.org/maranao/; IPA: row orthography rule [verifier: Confirmed. tiboron is the root; the row writes adjectives in the ma- form (malipoʼot root form, mapened, marigaʼ), so the cell should be matiboron.]
+    nan_pn: ["圓", "ĩ˨˧"],  // Timothy Tye, Penang Hokkien Dictionary (penang-traveltips.com/dictionary) "enee2 ~ ĩ ~ 1. adjective ~ English: round ... Hokkien TC: 圓 ... Church Romanisation: îⁿ (colloquial reading)" https://www.penang-traveltips.com/dictionary/index.htm; IPA: dictionary IPA ĩ; citation tone 5 (POJ î) = ˨˧ as row 蛇 tsua˨˧
   }
 };

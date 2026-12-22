@@ -530,6 +530,9 @@ WORDS.cockroach = {
     ctu: "plain",
     dtp_kzj: "plain",
     enq: "plain",
+    kmb: "plain",
+    ksb: "plain",
+    lus: "plain",
   },
   family2: {
     dtp_kzj: "sipes",
@@ -1017,5 +1020,8 @@ WORDS.cockroach = {
     ctu: ["makoʼ / pewal", "makoʔ / pewal"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section (original spelling macoꞌ) "\lxi cucaracha \cgi f \tli macoꞌ, pewal \cai insecto" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_original/sp_to_chol.txt; IPA: Row rule ʼ=ʔ after vowel (row: tsʼiʼ /tsʼiʔ); both words given for the one headword
     dtp_kzj: ["gangak / hipos", "ɡaŋak / hipos"],  // SIL Webonary Kadazan dictionary (two entries), and Wikidata Kadazan Dusun Wikipedia sitelink 'Gangak' for Cockroach "gangak cockroach lipas; hipos cockroach lipas" https://www.webonary.org/kadazan/; IPA: Row rule ng = ŋ (tuhang /tuhaŋ)
     enq: ["kokalya", "kokaʎa"],  // SIL Webonary Enga dictionary "kokalya kokálya n cockroach" https://www.webonary.org/enga/; IPA: Row rule ly = ʎ (kambilyo /kambiʎo)
+    kmb: ["lupeke", "lupeke"],  // Diccionario Portuguez-Kimbundu (1903); Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Barata, s., lupeke, VI; lupenhe, VI / 1961: Barata, s. f. KIMB.: Dibalata, lupeke, lupenhe, penha, pese, pelekese" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: regular Kimbundu orthography as in the row
+    ksb: ["tele", "tele"],  // Steere, Collections for a Handbook of the Shambala Language (1867), vocabulary "Cockroach, tele, ma —" https://archive.org/details/collectionsfora00steegoog; IPA: regular orthography as in the row
+    lus: ["chukchu", "tʃuktʃu"],  // English-Mizo Dictionary (1997); Lorrain & Savidge (1898) "cockroach (kokrautsh; n) chukchu. / 1898: Chuk-chu, (s.) a large species of cockroach." https://archive.org/details/dli.language.0175; IPA: ch = /tʃ/ in Mizo orthography (row chh = /tʃʰ/)
   },
 };

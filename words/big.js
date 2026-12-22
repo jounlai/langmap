@@ -792,6 +792,11 @@ WORDS.big = {
     p_ryu: "epe",
     pmng: "plain",
     p_kor: "huku",
+    tem: "plain",
+    zne: "plain",
+    snk: "plain",
+    wal: "plain",
+    akl: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1561,5 +1566,10 @@ WORDS.big = {
     p_ryu: ["*opo", "opo"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/opo (kaikki extract) "*opo adj: big, large; many. From Proto-Japonic *əpə (“big, large; many”). The retention of *p is unexpected." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/opo; IPA: Reconstruction as written, like the row (*naga /naɡa 'long')
     pmng: ["*hike", "hike"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolic etymology database (monget), citing KW 205-206, MGCD 415 "Proto-Mongolian: *hike Meaning: big. Written Mongolian: jeke (L 431); Middle Mongolian: jeke (HY 52, SH); Khalkha: ix … Initial *h- here is quite certain, but is rendered as j- in MMong. because of early palatalization" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=big&method_meaning=substring; IPA: Reconstruction read as written; initial h as in the row's *hüsün /hysyn, *hulaxan /hulaxan
     p_kor: ["*kɨh-", "kɨh"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 455, KED 1679 "Proto-Korean: *kɨh- Meaning: big. Modern Korean: khɨ-; Middle Korean: khɨ́-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=big&method_meaning=substring; IPA: Reconstruction as written (ɨ as the row's *pɨr); verb-stem hyphen dropped in IPA as the row's *mek- /mek
+    tem: ["bana", "bana"],  // Sierra Leone Temne Language Manual (Peace Corps 1987, ERIC ED290325); Rosetta Temne Swadesh List "A seth ŋasu a bana — Our house is big; Rosetta big: bána / bɑnɑ" https://archive.org/details/ERIC_ED290325; IPA: Both sources; plain IPA as the row (finɔ good)
+    zne: ["bakere", "bakere"],  // Rosetta Project, Zande Swadesh List "big: bakere; big: kikii" https://archive.org/download/rosettaproject_zne_swadesh-1/zne.txt; IPA: List form, plain like the row
+    snk: ["xoore", "xoːre"],  // Rosetta Project, Soninke Swadesh List "big: a˗dárɛ; big: axɔ́ːrɛ" https://archive.org/download/rosettaproject_snk_swadesh-1/snk.txt; IPA: Stem xɔːrɛ without the predicative a- (row good sire likewise from á siːrɛ́ni); written in Soninke orthography xoore
+    wal: ["gita", "ɡita"],  // Rosetta Project, Wolaytta Swadesh List (archive.org rosettaproject_wal_swadesh-1) "big: git; big: gɨta" https://archive.org/download/rosettaproject_wal_swadesh-1/wal.txt; IPA: Orthographic gita from the list's gɨta; plain IPA like the row
+    akl: ["mabahóe", "mabaˈhoɣ"],  // de la Cruz & Zorc, A Study of the Aklanon Dialect, Vol. 2: Dictionary (1969, ERIC ED145704, archive.org); ABVD Aklanon bahúɣ "bahóe (RV6) to get bigger ... kabahóe (n) size, largeness ... mabahóe (adj) large, big, huge, immense; 'Mabahóe ro bintana' ku baeay. / The window of the house is large.'" https://archive.org/details/ERIC_ED145704; IPA: Dictionary accent marks final stress; e after vowel = ɣ by the row's rule (kaeayo kaˈɣajo); ABVD bahúɣ confirms; ma- adjective like row mayad
   }
 };

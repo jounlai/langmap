@@ -620,6 +620,10 @@ WORDS.dig = {
     xct: "plain",
     egy: "plain",
     egy_dem: "plain",
+    tyz: "plain",
+    mdh: "plain",
+    mnw: "plain",
+    ach: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1208,5 +1212,9 @@ WORDS.dig = {
     xct: ["རྐོ", "rko"],  // lexibank sagartst (Old Tibetan, Huang 1992) and lexibank marrisonnaga (Written Tibetan, Marrison 1967) "OldTibetan 35_todig rko (r.k.o) Huang1992 ; WrittenTibetan 197_todig rko Marrison1967 (also bru)" https://github.com/lexibank/sagartst; IPA: row writes the Wylie letters as IPA (སྡོད sdod, གསོད ɡsod)
     egy: ["𓆷𓄿𓂧𓀜", "ʃad"],  // English Wiktionary Egyptian šꜣd (kaikki extract) "šꜣd verb (head SA-A-d-A24, 3-lit) :: to dig out (a canal, a tomb, a well, etc.) | to dredge; modern Egyptological /ʃɑd/" https://en.wiktionary.org/wiki/%C5%A1%EA%9C%A3d; IPA: modern Egyptological reading, ꜣ = a as the row's 𓊪𓄿𓆓 padʒ
     egy_dem: ["šqj", "ʃike"],  // Coptic Dictionary Online C5782 ϣⲓⲕⲉ 'dig', etymology field (TLA Demotic lemma dm1069) "ϣⲓⲕⲉ; egy_lemma šdi̯, demo_lemma 'šqj' dm1069, english '... dig; hollow out ...'" https://coptic-dictionary.org/entry/C5782; IPA: Coptic reflex ϣⲓⲕⲉ, written /ʃike/ in the cop row dig cell
+    tyz: ["cột", "kot̚˧˨ʔ"],  // Lương Bèn, Từ điển Tày–Việt (2011) "Cột1 đào. ~ bó nặm: đào giếng nước." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography; dot below = ˧˨ʔ as row (lượt /lɨət̚˧˨ʔ/)
+    mdh: ["kalut", "ˈkalut"],  // SEAlang Library Maguindanao dictionary; ABVD Maguindanaon id 685 "kalut verb 'to dig hole; to bore'; ABVD 90_todig kálut" http://sealang.net/maguindanao/dictionary.htm; IPA: stress from ABVD kálut
+    mnw: ["ခဲါ", "kʰai"],  // Shorto, Dictionary of Modern Spoken Mon (SEAlang Library Mon); ABVD Mon id 683 "ခဲါ khai verb To dig (up, out). ခဲါ မြံၚ် to dig a channel; ABVD 90_todig khai" http://sealang.net/mon/dictionary.htm; IPA: Shorto khai with aspiration written ʰ as in row (ဆု cʰuʔ)
+    ach: ["pur", "pur"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "pur [pùr] verb (to) dig, cultivate" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation (tones not written in row)
   }
 };

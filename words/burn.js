@@ -610,6 +610,11 @@ WORDS.burn = {
     ptai: "plain",
     ar_tn: "harq",
     nap: "plain",
+    dar: "plain",
+    nxq: "plain",
+    dzg: "plain",
+    maw: "plain",
+    ngl: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1186,5 +1191,10 @@ WORDS.burn = {
     ptai: ["*praw", "praw"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, 'to burn' *praw A "664 burn (intr.), to 665 burn (tr.), to … PT … *ʰmajC *prawA" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: No single verb for both senses: intransitive / transitive given as A / B; tone letters dropped; ʰ kept as the row's *ʰmoːk /ʰmoːk [verifier: ABVD (Pittayaporn) confirms *praw A for 'to burn'. I could not open the second form, intransitive *ʰmaj, in any source (PDF unreachable, no Wiktionary page). A ]
     ar_tn: ["يحرق", "jaħraq"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC) "BURN (to) v. (aHraq) (Hraq) ex: She burned her hand. (Hraqat yidha:)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: The imperative aħraq and the perfect ħraq are stated (H = ħ). The 3sg imperfect jaħraq is formed from the imperative stem; the row keeps q, as in يقول /jquːl/
     nap: ["abbruscià", "abbruʃˈʃa"],  // Gaetano Ceraso, Vocabolario napoletano-italiano "Abbrusciàre - Bruciare, àrdere (l'effetto che fa il fuoco dov'el s'appicca)" https://archive.org/details/CerasoVocabolarioNapoletanoItaliano; IPA: Headword abbrusciàre is given in the shortened infinitive the row uses (muzzecà, scavà). Intervocalic sc(i) = /ʃʃ/, as in the row's scorza /ˈʃkɔrtsə/
+    dar: ["ухес", "uχes"],  // NorthEuraLex 0.9 (Dellert et al.), Dargwa "dar | 697_burn (brennen::V, BURNING) | ухес | uχes (Dellert2020)" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; the transitive 'verbrennen' is a separate word, бигес; the plain intransitive 'burn' is taken
+    nxq: ["jjil / rhee", "ɟi˥ / ɖʐʅ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "jjil ɟi⁵⁵ COM ... 动 vt （使）烧 to burn, to incinerate; rhee 5 ɖʐʅ³³ COM ... 动 vt 燃烧 (for a fire) to burn" https://cloud-api.webonary.org/v1/search/entry/naxi?text=burn; IPA: Dictionary IPA for both, tones converted; jjil = burn something, rhee = for a fire to burn
+    dzg: ["warti", "wártɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "warti wártɪ́ v.3 griller, brûler burn, grill Tîna suna wîni-i warci. Ses effets, le feu les a brulé." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=burn; IPA: Dictionary transcription; -ti citation form like the row's verbs (ndiledi, ndunasi)
+    maw: ["nyɔ", "ɲɔ"],  // Mampruli–English dictionary (William Haun, SIL Ghana), Webonary "nyɔ ... v to kindle, burn Ka u daa doaai n kyaŋŋi u puu gyilagyila n nyɔ tiseesi an bɛ bɛni maa zaa 'And he ... burned all the trees that were there'" https://cloud-api.webonary.org/v1/search/entry/mampruli?text=burn; IPA: Row rule ny = ɲ (nyu /ɲu/); cognate of the Dagbani row's nyo
+    ngl: ["opaha / osuka", "opaha / osuka"],  // Lomwe–English dictionary, SIL Webonary "opaha v burn synonym osuka; osuka v burn synonym opaha" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=burn; IPA: Row rule: letters = phonemes (nintulu /nintulu/), o- infinitive
   }
 };

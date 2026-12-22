@@ -728,6 +728,8 @@ WORDS.grass = {
     pban: "plain",
     ptai: "nya",
     xqa: "ot",
+    seh: "plain",
+    ksb: "plain",
   },
   family2: {
     pt: "plain",
@@ -1426,5 +1428,7 @@ WORDS.grass = {
     pban: ["*bʊ̀jàtí", "bʊ̀jàtí"],  // English Wiktionary Reconstruction:Proto-Bantu/bʊ̀jàtí (via kaikki.org) "*bʊ̀jàtí class 14 (plural *njàtí class 9) noun: grass" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/bʊ̀jàtí; IPA: Reconstruction notation with class prefix, as the row writes nouns (*mʊ̀jánà)
     ptai: ["*ʰɲɯə", "ʰɲɯə"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, language 698, form 698-118_grass-1 "Proto-Tai | 118_grass | *ʰɲɯə C" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA with preaspiration ʰ kept, as in the row's *ʰmoːk /ʰmoːk/; tone C dropped
     xqa: ["ot", "ot"],  // English Wiktionary Module:Swadesh/data/xqa no. 60 (grass). Homonym of the row's fire 'ot' (Kashgari has both) "m[60] = {{term = "اُتْ", tr = "ot"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Regular transliteration, as fire ot /ot/
+    seh: ["udzu", "udzu"],  // An Introductory Grammar of the Sena Language (1897), vocabulary "udzu, grass" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: regular orthography as in the row (dzuwa /dzuwa/)
+    ksb: ["fovo", "fovo"],  // Steere, Collections for a Handbook of the Shambala Language (1867), vocabulary "Grass, fovo. Leaf, lufovo" https://archive.org/details/collectionsfora00steegoog; IPA: regular orthography as in the row
   }
 };

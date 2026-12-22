@@ -670,6 +670,9 @@ WORDS.feather = {
     ptai: "khon",
     mai: "paksa",
     sg: "plain",
+    kjg: "plain",
+    srr: "plain",
+    mfe: "pluma",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1312,5 +1315,8 @@ WORDS.feather = {
     ptai: ["*q.pɯl", "qpɯl"],  // Pittayaporn 2009, The Phonology of Proto-Tai, Table 4-24 and Appendix B #5 "Table 4-24 Etyma with PT *p.q- and *q.p-: Gloss ‘leg’ ‘to sell’ ‘body hair, feather’ PT *p.qa:A *p.qa:jD *q.pɯlA (SI … kʰonA1)" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Sesquisyllabic dot dropped in IPA as the row's *p.taːj /ptaːj; tone letter dropped
     mai: ["पाँखि", "pãːkʰi"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "पाँखि [pamkhi] ना. पखेटा n. wing, feather, plume (also पङ्ख [pankh] n. feather)" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Devanagari reading per row convention (आँखि /ãːkʰi/)
     sg: ["kôa tî ndeke", "koa ti ndeke"],  // Charles R. Taber, A Dictionary of Sango (1965), English index "feather N : kôa tî ndeke N - kôa is hair" https://archive.org/details/DictionaryOfSango; IPA: row's ndeke /ndeke/ (bird), tî /ti/ (ngû tî mê); diacritics stripped in IPA as in row
+    kjg: ["kʰuːl", "kʰuːl"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1) "feather: khu:l ... hair: khu:l" https://archive.org/download/rosettaproject_kjg_swadesh-1/kjg.txt; IPA: Phonetic transcription in the list; kh written kʰ as the row writes pʰrɨə. One word covers feather and hair (brief: counts)
+    srr: ["pax", "pax"],  // Rosetta Project, Serer-Sine Swadesh List "feather: pax" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; x as row fax/ɓox
+    mfe: ["plim", "plim"],  // Rosetta Project, Mauritian Creole Swadesh List "feather: plim" https://archive.org/download/rosettaproject_mfe_swadesh-1/mfe.txt; IPA: Phonemic spelling
   }
 };

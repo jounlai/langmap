@@ -747,6 +747,7 @@ WORDS.belly = {
     p_aav: "plain",
     ar_sd: "batn",
     ibb: "plain",
+    tly: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1482,5 +1483,6 @@ WORDS.belly = {
     p_aav: ["*kluːŋ", "kluːŋ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/kluːŋ (Sidwell 2024 #AA106; Shorto 2006 #735) "Proto-Austroasiatic: *kluːŋ ~ *kluəŋ (Sidwell, 2024, #AA106); Proto-Mon-Khmer: *kluuŋ ~ *[k]luəŋ (Shorto, 2006, #735). Noun: 1. inside, middle 2. belly" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/klu%CB%90%C5%8B; IPA: Reconstruction notation as the row
     ar_sd: ["بطن / كرش", "batˤn / karʃ"],  // Amery 1905, Sudan English-Arabic vocabulary "Belly. Batn. Karsh" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery transliteration
     ibb: ["idip", "idip"],  // Kaufman, Ibibio Dictionary (1972), page image checked "ìdíp n belly; ńnám útóm ńnò ìdíp údíá 'I work for a living' lit I work for belly of food" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (tones dropped as in most of the row)
+    tly: ["lüz / ləvə", "lyz / ləvə"],  // Russian Wiktionary (kaikki.org ru-edition extract), Talysh entries лүз and ләвә "лүз (сущ.) — живот; ләвә (сущ.) — живот" IPA: Cyrillic transliterated one-to-one into the row's Latin alphabet (ү = ü /y/, ә = ə)
   }
 };

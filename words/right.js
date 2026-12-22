@@ -984,6 +984,7 @@ WORDS.right = {
     zh_han: "plain",
     ar_gulf: "yamin",
     ar_sy: "yamin",
+    dzg: "plain",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1918,5 +1919,6 @@ WORDS.right = {
     zh_han: ["右", "wǝ́"],  // StarLing database bigchina, character 右 "Character: 右 ... Western Han Chinese: wǝ́; Eastern Han Chinese: wǝ́ ... English meaning: be right (side), be to the right" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=右; IPA: StarLing Eastern Han reading (row field)
     ar_gulf: ["يمين", "jaˈmiːn"],  // Holes, Colloquial Arabic of the Gulf, direction-giving dialogue "liff yasáar … xudh tháani sháari9 Yala yamíinik … yamiin!" https://archive.org/details/colloquial-clive-holes-colloquial-arabic-of-the-gulf-the-complete-course-for-beg; IPA: Holes' transcription yamíin (stress marked). Matches the ar_lb/ar_jo right cells /jaˈmiːn/.
     ar_sy: ["يمين", "jaˈmiːn"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (directions); Cowell, Reference Grammar of Syrian Arabic "Lennane: Awwal dakhle ʕa-l-yamiin 'first turn on the right'; khalliik ʕa-l-yamin 'keep to the right'. Cowell: ʕa la yamīnak" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Cowell's yamīn; stress on the long vowel, as in the ar_lb cell.
+    dzg: ["biri", "bɪ̀rɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "biri 2 bɪ̀rɪ́ adj. droit right (opposite of left) Kee suma biri-u tugortire. Sa main droite est coupée." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=droite; IPA: Dictionary transcription
   },
 };

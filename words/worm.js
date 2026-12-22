@@ -622,6 +622,9 @@ WORDS.worm = {
     egy: "plain",
     osp: "wrmis",
     din: "plain",
+    tzo: "plain",
+    pis: "wrmis",
+    mnw: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1214,5 +1217,8 @@ WORDS.worm = {
     egy: ["𓆑𓈖𓍿𓆙", "fenetʃ"],  // English Wiktionary Egyptian fnṯ (kaikki extract); Coptic Dictionary Online ϥⲛⲧ C6276 etymology (TLA lemma 63890) "fnṯ noun (head f:n:T-I14) :: worm; Descendants Coptic ϥⲛⲧ ; CDO: egy_lemma fnṯ, 'snake; worm; maggot'" https://coptic-dictionary.org/entry/C6276; IPA: row's conventional Egyptological reading with inserted e, ṯ = tʃ as in zbṯ zebetʃ
     osp: ["vierven", "ˈβjeɾβen"],  // English Wiktionary Old Spanish vierven (kaikki extract) "vierven noun :: worm (masc.; alt. viermen, bierven); from Proto-Romance *verminem, Latin vermis; /m/ > /β/ ... assimilation to the word-initial /β/" https://en.wiktionary.org/wiki/vierven; IPA: Wiktionary etymology states initial /β/ and /m/>/β/; single r = ɾ as the row's madre ˈmaðɾe
     din: ["liokliok", "liokliok"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "worm — liokliok SWr n. earthworm, bait for fish" https://archive.org/details/englishdinkadictionary; IPA: Row orthography read directly
+    tzo: ["lukum", "lukum"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (2005 Spanish ed.) ""lukum, s. la lombriz, la tenia solitaria"; Spanish index: "lombriz; lukum"" https://pages.ucsd.edu/~jhaviland/Laughlin/LaughlinTzotzilEne2005/tz1a2.pdf; IPA: row orthography phonemic, letters = IPA
+    pis: ["wom", "wom"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""wom n. worm, earthworm; vers, vers de terre. Olketa wom ia mifala save fising long olketa." (OCR 'worn'; alphabetised between wolston and wonim)" https://archive.org/details/pijindictionary; IPA: letters = IPA
+    mnw: ["ကြုတ်တိ", "krɔt tɔeʔ"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online ""ကြုတ် တိ krɔt¹ tɔeˀ noun earthworm" (syn. ပကောတ် တိ pəkot tɔeˀ)" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription; tɔeʔ as the row's earth တိ /tɔeʔ/
   }
 };

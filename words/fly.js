@@ -669,6 +669,8 @@ WORDS.fly = {
     vi_nom: "par",
     ar_iq: "tara",
     ar_gulf: "tara",
+    kaa: "uc",
+    ngl: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1306,5 +1308,7 @@ WORDS.fly = {
     vi_nom: ["𢒎", "ɓaj˧"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (via hvdic.thivien.net Nôm lookup) "𢒎 bay: 1. Di chuyển trong không trung. ◇ 梭鐄𥿠𢳝烣錢絏𢒎 Thoi vàng vó rắc, tro tiền giấy bay. (Đoạn trường tân thanh); other spellings (𠖤, 𩙻, 𱝨 …) are glossed 'Như 𢒎 bay'" https://hvdic.thivien.net/nom/bay; IPA: IPA as the vi row's bay /ɓaj˧/
     ar_iq: ["يطير", "jtˤiːr"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, glossary "taar, ytiir (HV) — to fly (see lesson 8)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source imperfect ytiir, in the row's imperfect 3sg verb form (eat ياكل /jaːkul/). Emphatic ṭ from the spelling (the source does not mark emphatics, e.g. mataar مطار).
     ar_gulf: ["يطير", "jtˤiːr"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008), verbal nouns of hollow verbs "taar/ytiir tayaraan flying" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source imperfect ytiir, in the row's imperfect 3sg form (eat ياكل /jaːkil/). Emphatic from the spelling طار/يطير.
+    kaa: ["ushıw", "uˈʃɯw"],  // Savelyev & Robbeets, Turkic Basic Vocabulary (lexibank savelyevturkic), Karakalpak from Baskakov 1958 "KaraKalpak | 78_flyv | uš | uʃ (baskakov1958;baskakov1967)" https://github.com/lexibank/savelyevturkic; IPA: Source IPA of the stem uʃ; -ıw infinitive as in the row's janıw; sh = /ʃ/ as in pıshıq pɯˈʃɯq
+    ngl: ["ovava", "ovava"],  // Lomwe–English dictionary, SIL Webonary "ovava v fly (ekulihi n fly = the insect)" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=fly; IPA: Row rule: letters = phonemes; o- infinitive
   }
 };

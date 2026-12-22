@@ -640,6 +640,7 @@ WORDS.cold = {
     bzg: "plain",
     ar_iq: "barid",
     wo: "plain",
+    tem: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1240,5 +1241,6 @@ WORDS.cold = {
     bzg: ["masumak", "masumak"],  // ABVD Favorlang F69 (257), Babuza Ts82 (635), Favorlang OL03 (831) "Favorlang F69 | 139_cold | masumak (also maaru); Babuza Ts82 | 139_cold | masumak (7); Favorlang OL03 | 139_cold | masumak / ma-a-sumak" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Letters with their face value, as the row (matadach /matadatʃ)
     ar_iq: ["بارد", "baːrid"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, vocabulary list "haarr hot; baarid cold" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription baarid.
     wo: ["sedd", "sɛdː"],  // fr.wiktionary 'sedd' (Wolof section, with audio Wo-sedd.ogg) "sedd — adjectif (wo): Froid." https://fr.wiktionary.org/wiki/sedd; IPA: Regular Wolof orthography: e = /ɛ/ (row bees /bɛːs/), dd = /dː/ (row gudd /ɡudː/).
+    tem: ["matank", "matank"],  // Thomas, Timne-English Dictionary (1916) "matank, be cold." https://archive.org/details/bwb_Y0-ABI-649; IPA: regular orthography as in the row (the row's hot fəia is the same dictionary's foia, hot)
   }
 };

@@ -727,6 +727,7 @@ WORDS.tobacco = {
     ers: "plain",
     ar_jo: "smoke",
     ar_ma: "smoke",
+    gsw_als: "tabaco",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1429,5 +1430,6 @@ WORDS.tobacco = {
     ers: ["ji", "ji˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu tobacco: ji⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
     ar_jo: ["تتن", "ˈtitin"],  // Herin & Al-Wer, A Grammar of Jordanian Arabic (Cambridge Semitic Languages and Cultures, OBP 2025), ex. (113) "zaman abtišrab titin — 'Have you been smoking for a long time?' (glossed: time drink.1pFv.2mMs tobacco)" https://archive.org/details/27ac3599-1831-47b3-a897-3857d93c82b1; IPA: Phonemic transcription titin in the grammar. Initial stress, like the row's /ˈħabil/.
     ar_ma: ["دخان", "doxxaːn"],  // Harrell, Fox & Abu Talib, A Dictionary of Moroccan Arabic, English-Moroccan part "tobacco – doxxan. (also: dexxen v.i. to smoke (tobacco); taba tobacco (e.g. for a pipe))" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription doxxan, with a written aː as in the row.
+    gsw_als: ["Düwack", "dyvɒk"],  // Martin & Lienhart, ElsWB, entry Tubak, via Trier Wörterbuchnetz API (lemid T00120) "Tubak [Typàk Liebsd. Hi. Banzenh.; Tùwàk Urbis Hüss.; Tywàk Heidw. Lutterb. O. Bf. Ndhsn. Illk. Str. Brum. Hf. Rauw. ...]; Rda. ‘Der isch kein Prys Düwack wert’ Str." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=T00120; IPA: Strasbourg form Tywàk. The spelling Düwack is quoted from the Str. citation. T is the lenis, written d (Dunner /dunər/); y = ü; à = ɒ; w is written v.
   },
 };

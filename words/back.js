@@ -685,6 +685,11 @@ WORDS.back = {
     ar_gulf: "zahr",
     ar_sd: "zahr",
     arq: "zahr",
+    kmb: "plain",
+    nyo: "gongo",
+    lus: "plain",
+    iba: "plain",
+    fan: "plain",
   },
   family2: {
     it_dan: "skina",
@@ -1343,5 +1348,10 @@ WORDS.back = {
     ar_gulf: ["ظهر", "ðˤahr"],  // Feghali 2008, Gulf Arabic lexicon "ẓahr ظهر n. back" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription; ظ = /ðˤ/ as in the row's ˈʕaðˤma
     ar_sd: ["ضهر", "dˤahr"],  // Amery 1905, Sudan English-Arabic vocabulary "Back ... Dahr. Gafa" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery transliteration Dahr
     arq: ["ظهر", "ˈdˤahər"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Dos, ظهر d'aher, pl. dohour" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration d'aher (d' = emphatic); row writes ظ as dˤ (ˈʕadˤma)
+    kmb: ["dima", "dima"],  // Dicionário Complementar Português–Kimbundu–Kikongo (1961); also Diccionario Portuguez-Kimbundu (1903): rima "Costas, s. f. pl. KIMB.: Dima (pl. madima), dikunda (pl. makunda) ... / 1903: Costas, s., rima, IV (pl. marima)" https://archive.org/details/portugues-kimbundu-kikongo; IPA: regular Kimbundu orthography as in the row (dikumbi /dikumbi/)
+    nyo: ["omugongo", "omuɡoŋɡo"],  // Maddox, An Elementary Lunyoro Grammar (1902), English-Lunyoro vocabulary "Back, s., ekibega, omugongo." https://archive.org/details/anelementarylun00maddgoog; IPA: regular Runyoro orthography as in the row; same word as the sister Tooro row
+    lus: ["hnungzang", "n̥uŋzaŋ"],  // English-Mizo Dictionary (1997); Lorrain & Savidge, Grammar and Dictionary of the Lushai Language (1898) "back (bak; n) hnungzang / 1898: Hnung-zang, (s.) the back." https://archive.org/details/dli.language.0175; IPA: hn = /n̥/ as in the row (hnah /n̥aʔ/)
+    iba: ["belakang", "bəlakaŋ"],  // Richards, An Iban-English Dictionary (1981) "belakang. (M.) Back, rear, behind ... b. ia pedis, his back hurts" https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban orthography as in the row (benih /bənih/)
+    fan: ["mvus", "mvus"],  // Largeau, Encyclopédie pahouine (1901), French-Pahouin dictionary "Dos (partie postérieure de la poitrine), Mvous : dans le dos, e mvuus" https://archive.org/details/encyclopdiepaho00larggoog; IPA: French spelling ou = /u/, written u in the row's modern orthography
   }
 };

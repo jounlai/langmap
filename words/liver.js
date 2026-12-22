@@ -736,6 +736,8 @@ WORDS.liver = {
     ar_tn: "kabid",
     ar_gulf: "kabid",
     sg: "plain",
+    hac: "plain",
+    gsw_als: "libro",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1446,5 +1448,7 @@ WORDS.liver = {
     ar_tn: ["كبدة", "kibda"],  // Peace Corps English-Tunisian Arabic Dictionary (Naouar et al. 1977), ERIC ED183017 "LIVER (3) n.f. (kibda)" https://archive.org/details/ERIC_ED183017; IPA: source transcription (kibda)
     ar_gulf: ["چبد", "tʃabd"],  // Feghali, Gulf Arabic (Dunwoody 2008), p. 27 "The CA //k// is also realized as //č// ... kabd čabd liver" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription čabd; Arabic script etymological like the row's قلب /ɡalb/ [verifier: Confirmed: 'The CA //k// is also realized as //č// ... kabd čabd liver'. The row writes č with چ (چلب dog, باچر tomorrow, سمچة fish), so the surface is changed ]
     sg: ["bê", "bɛ"],  // Charles R. Taber, A Dictionary of Sango (1965) "bê N : 1. the liver, human or animal 2. in folk psychology the seat of the human spirit; English index: liver N, both anatomically and as seat of the personality : bê N" https://archive.org/details/DictionaryOfSango; IPA: identical to the row's heart cell bê /bɛ/
+    hac: ["yeher", "jahaɾ"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 113 (page scan checked) "yah'ar, n. m. liver. [Kd. jarg]" https://archive.org/details/The_Dialect_of_Awroman; IPA: Short a has no macron here; the row writes it 'e' /a/ (des /das/). y = /j/ as in the row's yane /jaːna/. r = ɾ.
+    gsw_als: ["Lëber", "lævər"],  // Martin & Lienhart, ElsWB I 542a, entry Lëber(e), via Trier Wörterbuchnetz API (lemid L00078) "Lëber(e) [Láwər Ruf. Su. Rapp. Bf.; Lawər Ensish. Geisp. K. Z.; Læwər Str. W. ...] ... Leber. Rda. e durstige L. ha be n gern trinken Str." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=L00078; IPA: Strasbourg form Læwər. The lemma spelling ë = æ matches the row's Hërz /hærts/; w is written v.
   }
 };

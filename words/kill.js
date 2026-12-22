@@ -717,6 +717,8 @@ WORDS.kill = {
     ar_gulf: "plain",
     ar_ma: "qatal",
     ar_tn: "qatal",
+    hac: "kaws",
+    fj: "plain",
   },
   family2: {
     enm: "kill",
@@ -1413,5 +1415,7 @@ WORDS.kill = {
     ar_gulf: ["يذبح", "jiðbaħ"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman — Grammar, Dialogues, and Lexicon (Dunwoody Press 2008), Lexicon "ðabah ... imperf. yiðbah v. to kill s.o.; to murder; to massacre; to slaughter; to butcher" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's transcription of the imperfect yiðbah (ð = ذ); 3sg imperfect like the row's ياكل/يشرب
     ar_ma: ["يقتل", "jiqtəl"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (Georgetown), Moroccan–English part "qtel v.t. (v.n. qtil) 1. to kill 2. to murder; example: 'bga iqtel' (he wanted to kill)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell's imperfect iqtel; written ji- + CCəC like the row's يشرب /jiʃrəb/
     ar_tn: ["يقتل", "juqtul"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC) "KILL (to) v. (uqtul) (qtal)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: The dictionary gives the imperative uqtul and the perfect qtal. The 3sg imperfect juqtul is the imperative stem with y-, as the row's other verbs are 3sg imperfect. The file is bundled in the archive.org item at the URL
+    hac: ["kuştey", "kʊʃtaj"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 100 (page scan checked) "kušt'ay, kʷš-, v. t. kill. ... kʷši'āy, kʷšia-, v. p. be killed." https://archive.org/details/The_Dialect_of_Awroman; IPA: Infinitive in -ay, which the row writes -ey /aj/ (ward̂ey /waːɾðaj/). Short u is /ʊ/, parallel to the row's short i /ɪ/. š is written ş.
+    fj: ["vakamatea", "βakamatea"],  // Hazlewood, A Fijian and English and an English and Fijian Dictionary (1872/1890), archive.org fijianenglishand00hazl "To Kill, vakamatea, see mokuta; (grammar §7:) mate, to die; vakamate-a, to cause to die; to kill." https://archive.org/details/fijianenglishand00hazl; IPA: Regular Fijian orthography, read as the row does (davo /ndaβo/): v = β. Transitive vaka-mate-a, because kill has no bare intransitive form.
   }
 };

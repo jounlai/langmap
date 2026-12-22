@@ -552,6 +552,7 @@ WORDS.pineapple = {
     dtp_kzj: "other",
     st: "pine",
     ar_ma: "nanas",
+    kha: "other",
   },
   family2: {
     tpi: "nanas",
@@ -1087,5 +1088,6 @@ WORDS.pineapple = {
     dtp_kzj: ["tintingabai", "tintiŋabai"],  // SIL Webonary Kadazan dictionary, entry tintingabai "tintingabai pineapple nenas" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=pineapple; IPA: row rule ng→ŋ
     st: ["peneapole", "peneapole"],  // Freelang English-Sesotho online dictionary "pineapple (5 results) | pineapple | dipeineapole | pineapple | dipeneapole | pineapple juice | lero la peneapole | pineapple | peineapole | pineapple | peneapole" https://www.freelang.net/online/sesotho.php; IPA: regular Sesotho orthography, letter for letter (singular; di- is the plural)
     ar_ma: ["أنانا", "anana"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (English-Moroccan part) "pineapple - anana pl. -t. (not used with art.)" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell's phonemic transcription anana; Arabic-script spelling follows it
+    kha: ["soh trun", "sɔʔ trun"],  // U Nissor Singh, Khasi-English Dictionary (Shillong 1906), archive.org "Soh-trun, u, n. a pine-apple." https://archive.org/details/khasienglishdict00singrich; IPA: soh is written /sɔʔ/ in the row (fruit soh /sɔʔ/, orange soh niamtra /sɔʔ niamtra/); trun read from the regular orthography
   },
 };

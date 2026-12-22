@@ -837,6 +837,7 @@ WORDS.paper = {
     tao: "plain",
     zh_han: "chinese",
     kln: "charta",
+    dzg: "kaghaz",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1655,5 +1656,6 @@ WORDS.paper = {
     tao: ["vakong", "vakoŋ"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "vakong 紙" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (ng=ŋ)
     zh_han: ["紙", "će"],  // StarLing database bigchina (S. Starostin), character 紙 "Western Han Chinese: te Eastern Han Chinese: će ... English meaning: paper [Han]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&table=0&text_character=紙; IPA: StarLing Eastern Han reading, as the row
     kln: ["karatasit", "karatasit"],  // Freelang Kipsigis-English online dictionary "paper (1 results) | Paper | Karatasit" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter; Swahili karatasi + Kalenjin singulative -t
+    dzg: ["kakar / laarka", "kákàr / láárkà"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "kakar kákàr ar. n. 1 papier paper ... syn. laarka; laarka láárkà n. 1 papier paper 2 page page syn. kakar" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=papier; IPA: Dictionary transcription for both synonyms; kakar is marked as an Arabic loan (ar.)
   },
 };

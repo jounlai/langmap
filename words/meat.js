@@ -793,6 +793,9 @@ WORDS.meat = {
     pmng: "mikan",
     p_tun: "plain",
     p_kor: "kogi",
+    dag: "plain",
+    kmb: "plain",
+    urh: "plain",
   },
   family2: {
     tl: "caro",
@@ -1566,5 +1569,8 @@ WORDS.meat = {
     pmng: ["*mikan", "mikan"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolic etymology database (monget), citing KW 254, MGCD 483 "Proto-Mongolian: *mikan Meaning: meat. Written Mongolian: miqa(n) (L 540); Middle Mongolian: mixan (HY), miqan (SH); Khalkha: max(an); Mogol: miqōn" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=meat&method_meaning=substring; IPA: Reconstruction read as written, k = k as in the row's *kamar /kamar
     p_tun: ["*ul-(k)se", "ul(k)se"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Tungus-Manchu etymology database (tunget), citing ТМС 2, 262 "Proto-Tungus-Manchu: *ul-(k)se Meaning: meat. Evenki: ulle. Comments: ТМС 2, 262." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=meat&method_meaning=substring; IPA: Reconstruction as written, morpheme hyphen dropped in IPA; optional (k) kept in parentheses
     p_kor: ["*koki", "koki"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 45, KED 135 "Proto-Korean: *kòkí Meaning: fish, meat. Modern Korean: kogi; Middle Korean: kòkí" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=meat&method_meaning=substring; IPA: Tone accents dropped as the row's ear *kui (StarLing *kúi); matches the second part of the row's fish *mɨrkoki
+    dag: ["nimdi", "nimdi"],  // Dagbani Dictionary (CD edition), archive.org "nimdi n. 1. meat 2. (dead) flesh." https://archive.org/details/dagbanidictionarycd; IPA: read from the row's regular orthography, no tones
+    kmb: ["xitu", "ʃitu"],  // P.e António da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (Cucujães 1961), archive.org "Carne, s. f. KIMB.: Xitu, nhama, luítu, mukutu. … Carne morta, Kimb.: Kisasu, xitu" https://archive.org/details/portugues-kimbundu-kikongo; IPA: x = /ʃ/ as in the row (muxi /muʃi/, dixi /diʃi/)
+    urh: ["eravwe", "eɾaβwe"],  // Anthony Obakponovwe Ukere, Urhobo–English Dictionary (Benin City, c.1986; circulation version ed. Roger Blench, 2005), archive.org "eravwe n. animal, meat" https://archive.org/details/urhobodictionaryweb; IPA: the editor states the orthography is phonemic; the row writes r = /ɾ/ and vw = /βw/ (emeranvwe /emeɾanβwe/)
   }
 };

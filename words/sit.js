@@ -693,6 +693,11 @@ WORDS.sit = {
     ja_edo: "plain",
     vi_nom: "nguj",
     egy_dem: "plain",
+    kaa: "olur",
+    nxq: "plain",
+    ets: "plain",
+    sc: "sed",
+    sco: "sed",
   },
   family2: {
     acw: "qaad",
@@ -1357,5 +1362,10 @@ WORDS.sit = {
     ja_edo: ["坐る", "sɯwaɾɯ"],  // 精選版 日本国語大辞典 (kotobank) すわ・る【坐・座・据】 "① 膝を折りまげて席につく。席に腰をおろす。[初出] 天草本平家(1592) vorisuuatte ; ② ... こふきっとすはって、お膝に手をついて待っております (浄瑠璃・伽羅先代萩 1785)" https://kotobank.jp/word/%E5%9D%90%E3%82%8B-2054150; IPA: Edo reading suwaru, written with ɯ and ɾ as the row's 噛む kamɯ
     vi_nom: ["𡎢", "ŋoj˨˩"],  // English Wiktionary, Vietnamese ngồi, headword chữ Nôm list "{{vi-verb|外, 坐, 𱖗, 𡎢, 𫮋, 𡎥, 𡎦, ... 𡓮}} # to sit" https://en.wiktionary.org/wiki/ng%E1%BB%93i; IPA: same Hanoi IPA as the vi row's ngồi /ŋoj˨˩/; 𡎢 (土+外) chosen as the dedicated Nôm character rather than the borrowed 外/坐
     egy_dem: ["ḥmsj", "hmoːs"],  // Coptic Dictionary Online C6649 ϩⲙⲟⲟⲥ, etymology field (TLA Demotic lemma d4096) "ϩⲙⲟⲟⲥ; egy_lemma ḥmsi̯, demo_lemma 'ḥmsj' d4096, english 'to sit; to sit down; to occupy'" https://coptic-dictionary.org/entry/C6649; IPA: Coptic reflex ϩⲙⲟⲟⲥ, written /hmoːs/ in the cop row sit cell
+    kaa: ["otırıw", "otɯˈrɯw"],  // Savelyev & Robbeets, Turkic Basic Vocabulary (lexibank savelyevturkic), Karakalpak from Baskakov 1958 "KaraKalpak | 181_sitv | otïr | otɯr (baskakov1958;baskakov1967)" https://github.com/lexibank/savelyevturkic; IPA: Source IPA of the stem otɯr; back-vowel -ıw infinitive like the row's janıw ʒaˈnɯw; ı = /ɯ/
+    nxq: ["zzeeq", "dzɿ˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "zzeeq 1 dzɿ²¹ COM ndzɿ²¹ OLD 1 动 vi 坐 to sit" https://cloud-api.webonary.org/v1/search/entry/naxi?text=sit; IPA: Dictionary IPA (common form), tone 21 → ˨˩ as in the row's ddvqmei dv̩˨˩me˧
+    ets: ["gheto", "ɣeto"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "Gheto /ɣeto/ v Sit" https://cloud-api.webonary.org/v1/search/entry/etsako?text=sit; IPA: Dictionary IPA
+    sc: ["sèdere", "ˈsedere"],  // Mario Puddu, Ditzionàriu de sa limba e de sa cultura sarda (online) "sèdere, vrb: sèere, sèi, sèiri, sere Definition pònnere o istare cun is nàdigas postas (in terra, in cadira ...) ... Translations French s'asseoir English to sit" https://ditzionariu.nor-web.eu/en/faeddu/s%C3%A8dere; IPA: Stress on the accented è; the row writes no vowel openness (bènnere /ˈbennere/, nèula /ˈneula/); -ere infinitive like the row
+    sco: ["sit", "sɪt"],  // Dictionary of the Scots Language (SND), entry SIT "SIT, verb; noun. Also sitt ... Scots forms and usages: I. v. A. Forms. Pr.t. sit, neg. -na. Pa.t., strong sat ... Pa.p. sitten, sutten" https://dsl.ac.uk/entry/snd/sit; IPA: Row orthography: i = ɪ as in the row's drink /drɪŋk/
   }
 };

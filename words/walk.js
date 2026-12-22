@@ -623,6 +623,10 @@ WORDS.walk = {
     p_tun: "plain",
     p_kor: "ket",
     xqa: "yori",
+    kjg: "plain",
+    mfe: "plain",
+    nus: "plain",
+    akl: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1216,5 +1220,9 @@ WORDS.walk = {
     p_tun: ["*ŋene-", "ŋene"],  // StarLing Tungus-Manchu etymology (tunget, EDAL) "Proto-Tungus-Manchu: *ŋene- Meaning: to go, walk Russian meaning: идти, ходить Evenki: ŋene- Even: ŋen- Negidal: ŋene- / gene- Spoken Manchu: genǝ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=walk&method_meaning=substring; IPA: Reconstruction letters as IPA; verb stem hyphen dropped in IPA as the row's *ʒegdegi- /dʒeɡdeɡi/
     p_kor: ["*kəːd-", "kəːd"],  // StarLing Korean etymology (koret, EDAL), citing Nam 32, 37 "Proto-Korean: *kǝ̄d- Meaning: walk Russian meaning: ходить Modern Korean: kǝ̄t- (kǝ̄r-) Middle Korean: kǝ̄t- (kǝr-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=walk&method_meaning=substring; IPA: ǝ written ə as the row's *hyəl; Starostin's length macron kept as ː (length, not tone)
     xqa: ["yorı-", "jorɯ"],  // English Wiktionary Module:Swadesh/data/xqa no. 121 (walk), infinitive yorï̄māq; stem cited as the row cites verbs (kel-, yüz-) "m[121] = {{term = "يُرٖيماقْ", tr = "yorï̄māq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ı/ï = ɯ, y = j as the row's yılan /jɯlan/; infinitive -māq removed to the stem as the row's swim yüz-
+    kjg: ["jɔːh", "jɔːh"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1) "walk: jɔh; walk: jɔ:h" https://archive.org/download/rosettaproject_kjg_swadesh-1/kjg.txt; IPA: Phonetic transcription in the list; long-vowel variant chosen, ':' as ː like the row
+    mfe: ["marse", "maʁse"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1) "walk: marse" https://archive.org/download/rosettaproject_mfe_swadesh-1/mfe.txt; IPA: Mauritian orthography; r = ʁ as row bwar bwaʁ
+    nus: ["jal", "ɟal"],  // Rosetta Project, Nuer Swadesh List "walk: jal; walk: wirr" https://archive.org/download/rosettaproject_nus_swadesh-1/nus.txt; IPA: j = ɟ as the row (jɔk ɟɔk)
+    akl: ["baktas", "ˈbaktas"],  // de la Cruz & Zorc, A Study of the Aklanon Dialect, Vol. 2: Dictionary (1969, ERIC ED145704) "báktas (RV1) to hike, walk, go on foot. Baktas halin diya hasta sa Tigayon. / Walk from here to Tigayon." https://archive.org/details/ERIC_ED145704; IPA: Dictionary accent on first syllable; root form as the row (kaon, inom)
   }
 };

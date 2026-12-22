@@ -762,6 +762,10 @@ WORDS.hair = {
     pkar: "plain",
     p_ryu: "plain",
     bew: "plain",
+    arn: "plain",
+    kmb: "plain",
+    sm: "plain",
+    pis: "hera",
   },
   family2: {
     fi: "hibus",
@@ -1508,5 +1512,9 @@ WORDS.hair = {
     pkar: ["*tom-", "tom"],  // English Wiktionary Reconstruction:Proto-Kartvelian/tom- (Fähnrich–Sarjveladze p. 239; Klimov p. 73) "*tom- noun (Fähnrich–Sarǯvelaʒe): hair. Alternative reconstruction: *tma- (Klimov)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/tom-; IPA: Reconstruction notation, stem hyphen dropped as the row (*deda- deda)
     p_ryu: ["*ke", "ke"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/ke, Etymology 1 (Thorpe 1983 p. 293) "Etymology 1: From Proto-Japonic *kai 'hair, fur'. Tone class A. Noun: hair, fur" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ke; IPA: Reconstruction notation as the row (*midu, *pi). Homonym of *ke 'tree' (tone class B) — lock
     bew: ["rambut", "rambut"],  // Betawi Wikipedia article 'Rambut', citing Grijns, C.D. (1991) Jakarta Malay, vol. 2, KITLV Press, p. 107 "'''Rambut''' (hurup Arab Gundul: رمبوة) atawa '''buuk''' —kalo di kepala— atawa '''bulu''' —kalo di laèn-laèn bagèan awak atawa kalo di binatang" https://bew.wikipedia.org/wiki/Rambut; IPA: Regular Betawi spelling (as row burung buruŋ, tulang); buuk is a second head-hair word not recorded here (no IPA)
+    arn: ["longko", "loŋko"],  // Augusta, Diccionario araucano-español y español-araucano (1916), vol. 2 español-araucano; Smeets, A Grammar of Mapuche (2008) "Augusta: "pelo, m. kal. | Cabello loŋko"; "cabello, m., loŋko. | El tiene o lleva los —s largos ... loŋko"; Smeets text gloss: "longko-nge-y ... head/hair-VERB" = 'he had brown hair'" https://archive.org/details/diccionarioarauc02fluoft; IPA: row Unified spelling ng = /ŋ/, as the row's own head cell longko /loŋko/; same word as head (homonym: head/hair)
+    kmb: ["lundemba", "lundemba"],  // J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903) ""Cabello, s., lundemba, VI (pl. jindemba); mbeta, IX."" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: row orthography phonemic, letters = IPA
+    sm: ["lauulu", "lauulu"],  // G. Pratt, A Grammar and Dictionary of the Samoan Language (1893 ed.) ""Lauulu, s. the hair of the head."" https://archive.org/details/agrammaranddict00pratgoog; IPA: row orthography phonemic, toneless, letters = IPA (as ulu /ulu/)
+    pis: ["hea", "hea"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""hea n. hair; cheveux. Hea blong hem blak." (gras 'hair' marked archaic, older speakers)" https://archive.org/details/pijindictionary; IPA: letters = IPA, as row bea /bea/
   }
 };

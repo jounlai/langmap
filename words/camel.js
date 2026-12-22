@@ -823,6 +823,9 @@ WORDS.camel = {
     crk: "plain",
     peo: "plain",
     ar_iq: "gamal",
+    nxq: "luotuo",
+    dzg: "plain",
+    ets: "alghem",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1590,5 +1593,8 @@ WORDS.camel = {
     crk: ["ᐱᐢᒁᐏᑲᓀᐘᑎᒼ", "piskwaːwikaneːwatim"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "piskwâwikanêwatim … WordNet category: (n) camel#1 NA-3 … piskwâwikanêwatimw- camel CW Cree: Words" https://itwewina.altlab.app/search?q=camel; IPA: SRO→IPA as in the row (â = aː, ê = eː). The same dictionary also lists piskwâwikanêwi-pisiskiw 'camel'. I chose the single-word form.
     peo: ["𐎢𐏁", "uʃa"],  // English Wiktionary 'camel' translation table, Old Persian; Kent, Old Persian (1953) glossary uša- in ušabāri- 'camel-borne' (DB I 86) "Old Persian: {{tt|peo|𐎢𐏁𐎰𐎼|ts=ušθra}}, {{tt|peo|𐎢𐏁|ts=uša}}" https://en.wiktionary.org/wiki/camel; IPA: Transliteration uša; š = ʃ as in the row's 𐎢𐏁𐎣 uʃka. Note: attested as the first member of uša-bāri- 'camel-mounted' (Behistun); ušθra is not used as it is the reconstructed/Avestan-like form
     ar_iq: ["جمل", "dʒamal"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, pronunciation section (short vowels) "a … jamal (camel)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription jamal; Iraqi j = /dʒ/ as in the row's /ˈdʒabal/.
+    nxq: ["loqto", "lø˨˩tʰø˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "loqto lø²¹tʰø³³ COM 名 n 骆驼 camel" https://cloud-api.webonary.org/v1/search/entry/naxi?text=camel; IPA: Dictionary IPA, tones converted to tone letters
+    dzg: ["goni", "ɡʷɔ̀nɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "goni ɡʷɔ̀nɪ́ n. chameau dromedary, camel Yîni goni ŋa cussu. La viande du chameau a un bon goût." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=chameau; IPA: Dictionary transcription
+    ets: ["lakumi", "lakumi"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "lakumi [lakumi] n Camel" https://cloud-api.webonary.org/v1/search/entry/etsako?text=camel; IPA: Dictionary IPA
   },
 };

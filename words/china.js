@@ -622,6 +622,7 @@ WORDS.china = {
     luy: "cina",
     ak: "cina",
     cab: "cina",
+    dzg: "cina",
   },
   family2: {
     bo: "zhongguo",
@@ -1190,5 +1191,6 @@ WORDS.china = {
     luy: ["Chaina", "tʃaina"],  // English Wiktionary, China translations (country in East Asia) ""Luhya: Chaina" (the same table gives Chaina for Kalenjin, Kamba, Kikuyu and Luo)" https://en.wiktionary.org/wiki/China; IPA: Row rule ch = tʃ; English loan like the row's Jamani
     ak: ["Kyaina", "tɕaina"],  // English Wiktionary, China translations (country in East Asia) ""Akan: Kyaina"" https://en.wiktionary.org/wiki/China; IPA: Row rule ky = tɕ (kyiisi tɕiːsi, kyokolate tɕokolate)
     cab: ["China", "tʃina"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "China (Chi-na), n. — China, n. — China, n." https://archive.org/details/garudia; IPA: ch = tʃ as in the row (chuguladi /tʃuɡuladi)
+    dzg: ["Šin", "ʃin"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "Šin ʃin n.pr. Chine China" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=Chine; IPA: Dictionary transcription
   },
 };

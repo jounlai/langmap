@@ -661,6 +661,7 @@ WORDS.breast = {
     xto: "plain",
     p_viet: "kbuu",
     bzg: "plain",
+    dag: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1296,5 +1297,6 @@ WORDS.breast = {
     xto: ["𑀧𑀰𑁆𑀰𑀁", "pəɕɕəm"],  // English Wiktionary, Tocharian A päśśäṃ "päśśäṃ — Noun: (dual) breasts (mammary glands)" https://en.wiktionary.org/wiki/p%C3%A4%C5%9B%C5%9B%C3%A4%E1%B9%83; IPA: Transliteration in row style: ä = ə, ṃ written with anusvara like the row's 𑀇𑀓𑀁 ikəm; cited in the dual as the source gives it
     p_viet: ["*k-buːʔ", "k-buːʔ"],  // English Wiktionary, Vietnamese vú, etymology "From Proto-Vietic *k-buːʔ, the prefixed derivative of Proto-Vietic *buːʔ ~ ʔuːʔ 'to suck at breast', from Proto-Austroasiatic *ɓuːʔ 'to suck, to suckle'" https://en.wiktionary.org/wiki/v%C3%BA; IPA: Reconstruction letters with presyllable hyphen, as the row (*k-ləːŋʔ)
     bzg: ["zido", "zido"],  // lexibank ABVD Favorlang OL03 (Ogawa 2003 ed. of Happart 1650, language 831) and Favorlang F69 (language 257) "bzg OL03 18_breast zido | the breast, nipple, milk from zinido ; bzg F69 18_breast zido" https://abvd.eva.mpg.de/austronesian/language.php?id=831; IPA: Happart spelling read letter for letter, z kept as in the row's zikakas /zikakas
+    dag: ["bihili", "bihili"],  // Dagbani–English Dictionary (Blench ed., circulation draft): 'bihili pl. biha n. female breast' "bihili pl. biha ... 1 n breast (female) 2 'breast' of an animal" https://www.webonary.org/dagbani/; IPA: row orthography rule [verifier: Confirmed, and also used for 'breast' in Dagbani Wikipedia text. IPA follows the row rule.]
   }
 };

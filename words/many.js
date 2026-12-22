@@ -620,6 +620,11 @@ WORDS.many = {
     ofs: "polhus",
     nci: "plain",
     p_sit: "plain",
+    mrw: "plain",
+    seh: "jingi",
+    grt: "plain",
+    sus: "plain",
+    tem: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1213,5 +1218,10 @@ WORDS.many = {
     ofs: ["fele", "ˈfele"],  // Köbler, Altfriesisches Wörterbuch, s.v. fel* (1) "fel* (1) 39, fele, felo, ful (1), afries., Adj.: nhd. viel; ne. much; Hw.: vgl. got. filu, ae. fela ... L.: Hh 25a, Rh 731b" https://www.koeblergerhard.de/afries/afries_f.html; IPA: Attested spelling fele read by the row's orthography (wetir ˈwetir)
     nci: ["miec", "ˈmiek"],  // Online Nahuatl Dictionary (Wired Humanities, ed. S. Wood), s.v. miec, citing Molina 1571 f.56r and Lockhart, Nahuatl as Written p.225 "miec. Principal English Translation: much, many … Orthographic Variants: miac, miyec, miyac. IPAspelling: miek. Alonso de Molina: miec. mucho en cantidad … Lockhart: quantifier, abs. pl. miequīn, miequīntīn, many" https://nahuatl.wired-humanities.org/content/miec; IPA: Dictionary's IPA spelling 'miek'; penultimate stress marked as in the row (ˈtɬakʷa)
     p_sit: ["*m(r/y)a", "m(r/j)a"],  // STEDT etymon #3372 (Matisoff; cf. STC#148, HPTB pp.80,169) "3372 PTB *m(r/y)a MANY / MUCH (73 records)" https://stedtdb.johnblowe.com/etymon/3372; IPA: Row's STEDT notation, y → j as in *m(y/r)uk → m(j/r)uk
+    mrw: ["madakel", "madakəl"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450) "MADAKEL A MIATAI KO KATIDAOAQ. MANY WERE KILLED IN ...; NDADAKEL SIRAN. THEY ARE MANY." https://archive.org/details/ERIC_ED013450; IPA: row orthography: e = /ə/ (lekep /ləkəp/), other letters phonemic
+    seh: ["-zinji", "zindʒi"],  // An Introductory Grammar of the Sena Language (1897), Indefinite numerals "-zinji, many, much. -ansala, many, much. ... antu azinji, antu ansala, many people." https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: Sena orthography; j = /dʒ/ as in the row
+    grt: ["bang·a", "baŋʔa"],  // English-Garo Dictionary (1905); The School Dictionary Garo to English (7th ed. 1978) "Many (men'y), a. Bang·a. / 1978: Bang-a ... ; Bangka, adj. Many; much; several" https://archive.org/details/englishgarodicti00amerrich; IPA: raka (·) = glottal stop as in the row (chi· /tʃiʔ/)
+    sus: ["wuyaxi", "wujaxi"],  // Susu Basic Course (FSI/Peace Corps, 1968), Lesson 45 "wuyaxi / mixi wuyaxi — many, several (many people); Mixi wuyaxi nu na na. — there were many people there." https://archive.org/details/susu-basic-course; IPA: Susu orthography as in the row (x = /x/, y = /j/); row writes no tone
+    tem: ["lai", "lai"],  // Thomas, Anthropological Report on Sierra Leone, Part II: Timne-English Dictionary (1916) "lai, many. / la', lai, be many, full" https://archive.org/details/bwb_Y0-ABI-649; IPA: regular orthography as in the row
   }
 };

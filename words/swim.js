@@ -578,6 +578,10 @@ WORDS.swim = {
     kaw: "plain",
     pmng: "plain",
     p_kor: "plain",
+    mqy: "plain",
+    gor: "plain",
+    bbc: "plain",
+    srr: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1121,5 +1125,9 @@ WORDS.swim = {
     kaw: ["ꦭꦁꦲꦸꦪ꧀", "laŋhuj"],  // lexibank ABVD Old Javanese (language 290, Zoetmulder-based list), form 290-9_toswim-1 "Old Javanese | 9_toswim | laŋhuy" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Old Javanese transliteration read regularly (ŋ, y=j); the Javanese-script spelling is a transliteration, as the row notes for its other Latin-sourced cells
     pmng: ["*humba-", "humba"],  // StarLing Mongolian etymology (monget, EDAL), citing L 874 "Proto-Mongolian: *humba- Meaning: to walk submerging into water (snow, grass); to swim, bathe Russian meaning: ... плавать, купаться Written Mongolian: umba-, ombu- (L 874)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=swim&method_meaning=substring; IPA: Reconstruction letters as IPA; initial *h- as in the row's *huxula, *hodun; verb stem with hyphen as the row's *ire-
     p_kor: ["*həi-", "həi"],  // StarLing Korean etymology (koret, EDAL) "Proto-Korean: *hǝ̀i- Meaning: to swim Russian meaning: плавать Modern Korean: hē-, hejǝm-čhi- Middle Korean: hǝ̀i-, hǝ̀i-jòm-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=swim&method_meaning=substring; IPA: Accent dropped, ǝ written ə as in the row
+    mqy: ["anging", "aŋiŋ"],  // ABVD Manggarai (language 84) via lexibank abvd "to swim: aŋiŋ" https://abvd.eva.mpg.de/austronesian/language.php?id=84; IPA: ABVD phonemic form; ng spelling as the row (inung inuŋ, ikang ikaŋ)
+    gor: ["mololangi", "moloˈlaŋi"],  // ABVD Gorontalo (language 12) via lexibank abvd "to swim: mo-lolaŋi" https://abvd.eva.mpg.de/austronesian/language.php?id=12; IPA: ABVD form with mo- verb prefix as the row's verbs (monga ˈmoŋa, mongilu moˈŋilu); penultimate stress
+    bbc: ["marlange", "marlaŋe"],  // ABVD Toba Batak (language 188); Rosetta Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "ABVD to swim: marlaŋe; Rosetta swim: lange" https://abvd.eva.mpg.de/austronesian/language.php?id=188; IPA: ABVD phonemic form (mar- verb prefix like row mangan/minum); unstressed style as the row
+    srr: ["wey", "wej"],  // Rosetta Project, Serer-Sine Swadesh List "swim: wey" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; y = j as row yer jeɾ
   }
 };

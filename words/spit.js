@@ -536,6 +536,8 @@ WORDS.spit = {
     vi_nom: "plain",
     bzg: "plain",
     ar_tn: "plain",
+    kaa: "tupkur",
+    ngl: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1035,5 +1037,7 @@ WORDS.spit = {
     vi_nom: ["𭉷", "ɲo˧˩˧"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (hvdic.thivien.net); en.Wiktionary nhổ, Etymology 1 'to spit' lists only 𭉷 "𭉷 nhổ: 1. Phun, nhả nước bọt, tỏ vẻ khinh bỉ. ◇ 係𠊛無道世𠱋𭉷屍 Hễ người vô đạo thế dầu nhổ thây (Thiên Nam ngữ lục)" https://hvdic.thivien.net/nom/nhổ; IPA: IPA as the vi row's nhổ /ɲo˧˩˧/
     bzg: ["petummo", "petumːo"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog OCR); ABVD Favorlang OL03 36_tospit petummo "Petummo, pinetummo, papetummo, … to spit upon. / Rummopa … to spit anything out of the mouth, but not spittle, for that is petummo" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rules (doubled m = mː as in mammali /mamːali/); headword form as the row's verbs (mopa, mai)
     ar_tn: ["يبسق", "jibsiq"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC) "SPIT (to) v. (ibsiq) (bseq) (saliva); SPIT n. (besqa) ... (bsaq)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: The imperative ibsiq and the perfect bseq are stated; the 3sg imperfect jibsiq is formed from the imperative stem. Plain s is the dictionary's own letter (emphatics are capitals)
+    kaa: ["túkiriw", "tykiˈriw"],  // Savelyev & Robbeets, Turkic Basic Vocabulary (lexibank savelyevturkic), Karakalpak column from Baskakov 1958 Karakalpak–Russian dictionary "KaraKalpak | 195_spitv | tükir | tykir (baskakov1958;baskakov1967)" https://github.com/lexibank/savelyevturkic; IPA: Source IPA of the stem tykir; the row's -iw infinitive (ishiw iˈʃiw, óliw øˈliw) added, Latin ú = /y/ as in súyek syˈjek; final stress like the row
+    ngl: ["ocapha / otapha", "otʃapʰa / otapʰa"],  // Lomwe–English dictionary, SIL Webonary "ocapha v spit synonym otapha 2.2.3 Spit, saliva; otapha v spit synonym ocapha" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=spit; IPA: Row rules: c = tʃ (ecuurwa /etʃuːɾwa/), ph = pʰ (ephome /epʰome/), o- infinitive like olya /oʎa/
   }
 };

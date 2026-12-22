@@ -86,6 +86,7 @@ const CROSS = {
 // row. Prefer the row-level key: "this pair is fine everywhere" is a much
 // stronger claim than it looks, and grue is the only one this atlas can make.
 const ACCEPTED = {
+    'arn:hair|head': 'Mapudungun loŋko: Augusta 1916 (Diccionario araucano, vol. 2) gives "cabello, m., loŋko" beside "pelo, m. kal", and Smeets 2008 glosses longko "head/hair" in a text. Hair of the head is a sense of the word itself. Gap survey round 49, 2026-12-22.',
     'osa:head|nose': 'Osage hpá (ʰpa): La Flesche 1932 (BAE Bulletin 109) glosses ʰpa "the head", and Quintero 2009 glosses ʰpá "head, protuberance, bulge, mound, nose, snout". Gap survey round 2, 2026-12-17.',
     'gil:mouth|tooth': 'Gilbertese wi: Bingham’s Gilbertese–English dictionary glosses it "a tooth, the mouth", and ABVD 346 lists wi for both concepts. Review 821, 2026-11-20.',
     'la_late:bone|mouth': 'Late Latin os "bone" (Classical ŏs, ossis) and os "mouth" (ōs, ōris): two words whose spelling falls together once the row drops vowel length; the IPA keeps them apart (ɔs / os). Review 752, 2026-11-17.',

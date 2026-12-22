@@ -771,6 +771,9 @@ WORDS.sky = {
     p_hmx: "plain",
     blc: "plain",
     ts: "plain",
+    krj: "langic",
+    lhu: "plain",
+    nan_pn: "tian",
   },
   family2: {
     hi: "akasa",
@@ -1515,5 +1518,8 @@ WORDS.sky = {
     p_hmx: ["*ɴɢɛuŋ", "ɴɢɛuŋ"],  // English Wiktionary Reconstruction:Proto-Hmong-Mien/ɴɢɛuŋ (Ratliff 2010; Chen 2013) "*ɴɢɛuŋ noun: sky, heaven. Compare 天 *l̥ˤi[n]. Alternatives *wɛŋ, *ndɛuŋ; Ostapirat (2016) *ŋ.lˠ-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Hmong-Mien/%C9%B4%C9%A2%C9%9Bu%C5%8B; IPA: Reconstruction notation as the row
     blc: ["sunxʷ", "sunxʷ"],  // English Wiktionary suncw (Nuxalk), via kaikki.org dump "suncw noun: universe; world; sky; weather; day — /sunxʷ/" https://en.wiktionary.org/wiki/suncw; IPA: Wiktionary phonemic IPA; practical cw written in the row's Americanist letters (skʼx, ƛ̓a)
     ts: ["tilo", "tilo"],  // Lee et al. 2021, ICULD-0022 Xitsonga: Words from Cuenod (ICU Working Papers in Linguistics 13), archive.org "TSON-0789 tilo 5 LL 2 sky, heaven" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: regular Tsonga orthography as in row
+    krj: ["langit", "laŋit"],  // Limpiada, A. (2015) The Phonology of Kinaray-a as Spoken in Antique, MA thesis, Philippine Normal University "[la.ŋɪt] 'sky' ... /la.ŋit/ 'sky'" https://www.slideshare.net/slideshow/thephonologyofkinarayaasspokenindocx/265823485; IPA: phonemic transcription in source (ABVD gives derived kalangitan 'heavens')
+    lhu: ["mû", "mû"],  // Matisoff 74 TJLB #232 via STEDT; Matisoff 85 GSTC (mû-phe) "mû | sky | Lahu (Black) | Matisoff 74 TJLB; mû-phe | sky ('sky-spread'?) | Matisoff 85 GSTC" https://stedt.berkeley.edu/; IPA: Matisoff romanization, as row's mû-ni /mûni/ 'sun'
+    nan_pn: ["天", "tʰĩ˧˧"],  // Timothy Tye, English–Penang Hokkien vocabulary (penang-traveltips.com, Taiji romanisation) "sky: (noun) thni1 [thĩ]" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Taiji tone 1 = yinping, row ˧˧ (沙/sua1 pattern); nasalised as stated [thĩ]
   }
 };

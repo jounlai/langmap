@@ -690,6 +690,7 @@ WORDS.uncle = {
     p_aav: "unknown",
     p_sit: "split",
     uby: "split",
+    dag: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1322,5 +1323,6 @@ WORDS.uncle = {
     p_aav: ["*wa(ː)ʔ", "wa(ː)ʔ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/wa(ː)ʔ (Sidwell 2024 #AA154; Shorto 2006 #236) "Proto-Austroasiatic: *wa(ː)ʔ (Sidwell, 2024, #AA154); Proto-Mon-Khmer: *waʔ (Shorto, 2006, #236). Noun: uncle" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/wa(%CB%90)%CA%94; IPA: Reconstruction notation with optional length kept in brackets, as p_sit keeps *ti(y) ti(j)
     p_sit: ["*kuʔ", "kuʔ"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/kuʔ (Chou 1972; Coblin 1986) "*kuʔ noun: 1. maternal uncle 2. older brother. Reconstructions: *kəw ~ gəw (Chou, 1972); *gjəɣw ~ k(h)jəɣw (Coblin, 1986)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/ku%CA%94; IPA: Reconstruction notation as the row
     uby: ["nadžəła", "nadʒəɬa"],  // English Wiktionary наџьыԯа (Ubykh), via kaikki.org dump "наџьыԯа • (nadžəlˢa) (plural наџьыԯаԯа) noun: maternal uncle; IPA [nadʒəɬa]" https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D1%9F%D1%8C%D1%8B%D4%AF%D0%B0; IPA: Wiktionary IPA; romanization lˢ written ł as the row writes ɬ (blood ła)
+    dag: ["bapira / ŋahiba", "bapira / ŋahiba"],  // Dagbani–English Dictionary (Blench ed., circulation draft): 'bapira n. one's father's younger brother', 'ŋahaba n. mother's brother'; ŋahiba in modern spelling (Dagbani Wikipedia: 'o ŋahiba') "bapira pl. bapiranima ... 1 n father's younger brother, 'junior father' [Gh.], uncle; ŋahiba 1 pl. ŋahibanima ... n uncle, mother's brother" https://www.webonary.org/dagbani/; IPA: row orthography rule [verifier: Both words confirmed. ŋahiba is the modern spelling (33 Dagbani Wikipedia hits, 'his maternal uncle'); the draft has ŋahaba. IPA follows the row rule.]
   },
 };

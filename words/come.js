@@ -712,6 +712,8 @@ WORDS.come = {
     p_tun: "plain",
     p_kor: "o",
     din: "plain",
+    sus: "plain",
+    pis: "gwem",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1398,5 +1400,7 @@ WORDS.come = {
     p_tun: ["*eme-", "eme"],  // StarLing Tungus-Manchu etymology (tunget, EDAL) "Proto-Tungus-Manchu: *eme- Meaning: to come, reach, arrive Russian meaning: приходить, прибывать Evenki: eme- Even: em- Negidal: eme- Nanai: eme-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=come&method_meaning=substring; IPA: Reconstruction letters as IPA
     p_kor: ["*o-", "o"],  // StarLing Korean etymology (koret, EDAL), citing Nam 379, KED 1196 "Proto-Korean: *ó- Meaning: to come Russian meaning: приходить Modern Korean: o- Middle Korean: ó-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=come&method_meaning=substring; IPA: Accent dropped as in the row; verb stem hyphen as *mek-
     din: ["ba", "ba"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "come — ba SWr v. 1) come, cf: ben; ben. 2) Come!." https://archive.org/details/englishdinkadictionary; IPA: Row orthography read directly; verb stem form like row's cam 'eat', dek 'drink'
+    sus: ["fa", "fa"],  // Raimbault, Dictionnaire français-soso et soso-français (1923) ""Venir, fa. Fa n fokhira, viens avec moi"" https://archive.org/details/dictionnairefran00raim; IPA: bare verb as the row's eat don / sleep xi; letters = IPA
+    pis: ["kam", "kam"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""kam act. vi. From: Eng. come. 1) come; venir."" https://archive.org/details/pijindictionary; IPA: letters = IPA
   }
 };

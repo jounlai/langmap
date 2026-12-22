@@ -747,6 +747,12 @@ WORDS.neck = {
     p_tun: "plain",
     p_aav: "koo",
     bew: "liqer",
+    kaa: "boyin",
+    nxq: "plain",
+    dzg: "plain",
+    maw: "plain",
+    ets: "plain",
+    sc: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1474,5 +1480,11 @@ WORDS.neck = {
     p_tun: ["*moŋgan", "moŋɡan"],  // English Wiktionary Reconstruction:Proto-Tungusic/moŋgan (Benzing 1955 p. 23; TMS 1:546; EWD p. 553) "*moŋgan noun: neck. Alternative reconstructions: *mońgan (per EDAL), *moŋan (per Benzing)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/mo%C5%8Bgan; IPA: Reconstruction notation, g = ɡ as the row
     p_aav: ["*kɔːʔ", "kɔːʔ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/kɔːʔ (Sidwell 2024 #AA284; Shorto 2006) "Proto-Austroasiatic: *kɔːʔ (Sidwell, 2024, #AA284); Proto-Mon-Khmer: *kɔʔ (Shorto, 2006). Noun: neck" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/k%C9%94%CB%90%CA%94; IPA: Reconstruction notation as the row
     bew: ["lèèr", "lɛɛr"],  // Betawi Wikipedia article 'Lèèr' "'''Lèèr''' (hurup Arab Gundul: لئر) atawa '''lèhèr''' (ليهر) entu bagèan nyang ngubungin pala ama batang awak" https://bew.wikipedia.org/wiki/Lèèr; IPA: Row spelling rule è = ɛ (aèr aɛr, durèn durɛn); lèèr is the h-less form of lèhèr
+    kaa: ["moyın", "moˈjɯn"],  // Savelyev & Robbeets, Turkic Basic Vocabulary (lexibank savelyevturkic), Karakalpak from Baskakov 1958 "KaraKalpak | 141_neckn | moyïn | mojɯn (baskakov1958;baskakov1967)" https://github.com/lexibank/savelyevturkic; IPA: Source IPA mojɯn; ı = /ɯ/; final stress like the row
+    nxq: ["jerberq", "cjɚ˧pɚ˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "jerberq cjɚ³³pɚ²¹ COM ➡ jaiberq jer 2 名 n 脖子 neck" https://cloud-api.webonary.org/v1/search/entry/naxi?text=neck; IPA: Dictionary IPA, tones converted to tone letters
+    dzg: ["tai", "tàɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "tai tàɪ́ n. 1 cou neck 2 amende ou peine pécuniaire ... fine paid for a death or physical injury" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=neck; IPA: Dictionary transcription
+    maw: ["nangoori", "naŋɡoːri"],  // Mampruli–English dictionary (William Haun, SIL Ghana), Webonary "nangoori cf kɔri 3 nangɔkɔriga n neck Vi yi bu kuura, amaa ka kabri nangoori." https://cloud-api.webonary.org/v1/search/entry/mampruli?text=neck; IPA: Row rules: ng = ŋɡ (lungɔ'a /luŋɡɔʔa/), double vowel = ː
+    ets: ["aali", "aali"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "Aali /aali/ n Neck (Uyai /ujai/ n Nape of Neck)" https://cloud-api.webonary.org/v1/search/entry/etsako?text=neck; IPA: Dictionary IPA
+    sc: ["tzugu", "ˈtsuɡu"],  // Mario Puddu, Ditzionàriu de sa limba e de sa cultura sarda (online), entry tzúciu "tzúciu, nm: ciugu, itzugu, sugu, tzucru, ... tzugru, tzugu Definition parte de sa carena, su tretu de su gúturu, tra is codhos e sa conca ... a parte de asegus mola de su tzugu" https://ditzionariu.nor-web.eu/en/faeddu/tz%C3%BAciu; IPA: Regular Sardinian spelling: tz = ts (rivolutzione /rivolutˈtsjone/), g = ɡ, penultimate stress; the Logudorese variant matching the row (abba, fogu)
   }
 };

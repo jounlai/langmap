@@ -706,6 +706,9 @@ WORDS.know = {
     ee: "plain",
     ar_tn: "arafa",
     kln: "plain",
+    ach: "plain",
+    dag: "plain",
+    kmb: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1389,5 +1392,8 @@ WORDS.know = {
     ee: ["nya", "ɲa"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930), archive.org gbeselayeyeengli0000dwes "know vt nyá nu, dze si; knowledge n. ninya; known a. nyanye" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: regular Ewe orthography ny = ɲ; tone left unmarked as in the row (tsi, dzo, dada)
     ar_tn: ["يعرف", "jaʕrif"],  // Ben Abdelkader, Ayed & Naouar, Peace Corps English-Tunisian Arabic Dictionary (1977) "KNOW (to) v. (a3rif) ... ex: I don't know them very well. (ma na3rifhumš bilgdā)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: the dictionary's transcription a3rif / na3rif (3 = ʕ) put in the row's 3sg imperfect form (ياكل /jeːkəl, يشرب /joʃrəb)
     kln: ["nai", "nai"],  // Freelang Kipsigis-English online dictionary "know (2 results) | I don't know | Mongen | Know | Nai" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter; bare verb stem as in the row's am 'eat', ee 'drink'
+    ach: ["nge", "ŋeː"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "nge [ngéé] verb (to) know … (English–Acholi) know verb nges / ngeyo [ngéyyó] verb having knowledge of; knowing" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed form [ngéé]; ng = /ŋ/; long vowel marked like the row's nen /neːn/
+    dag: ["mi", "mi"],  // Dagbani Dictionary (CD edition), archive.org "mi V. to know; negative is … to not know s.t." https://archive.org/details/dagbanidictionarycd; IPA: read from the regular orthography; a bare verb like the row's di 'eat', nyu 'drink'
+    kmb: ["kuijia", "kuiʒia"],  // Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Saber, v. KIMB.: -Ijia, -tena, -tongolola" https://archive.org/details/portugues-kimbundu-kikongo; IPA: infinitive with ku-, like the row's kudya, kuiza; j = /ʒ/ as in the row (dijina /diʒina/)
   }
 };

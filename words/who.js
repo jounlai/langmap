@@ -763,6 +763,11 @@ WORDS.who = {
     ts: "plain",
     so: "plain",
     kln: "plain",
+    kjg: "plain",
+    mqy: "sai",
+    mdh: "plain",
+    tem: "plain",
+    ses: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1492,5 +1497,10 @@ WORDS.who = {
     ts: ["mani", "mani"],  // Hlungwani et al., Xitsonga (TUFS grammar sketch), tufs.repo.nii.ac.jp record 11858 "xana mufana u rhandza mani? XANA boy SM1 love who 'Whom does the boy love?' ... i mani a dy-aka vuswa? COP who SM1 eat-REL porridge 'Who is eating the porridge?'" https://tufs.repo.nii.ac.jp/record/11858/files/Hlungwani%20et%20al_Xitsonga.pdf; IPA: regular Xitsonga orthography, letter for letter (row mati /mati)
     so: ["yaa / ayo", "jaː / ajo"],  // Zorc & Osman, Somali-English Dictionary (revised ed.), archive.org somali-english-dictionary-revised; Freelang Somali dictionary "Zorc & Osman: "ya' qw-name who?, whom? Ex: Yaa hadlaya? 'Who is speaking?'"; "ayo' qw who? Ex: Waa ayo? 'Who is it?'" | Freelang: "who | yaa"" https://archive.org/details/somali-english-dictionary-revised; IPA: regular Somali orthography: y = j, aa = aː (row hooyo /hoːjo)
     kln: ["ngo", "ŋo"],  // Freelang Kipsigis-English online dictionary "who (4 results) | ... | Who is, which is, What? | Ne | Who | Ngo" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin ng = ŋ in this word (standard spelling ng'o); Freelang writes Ngo without the apostrophe. Kipsigis variety [verifier: Freelang gives 'Who | Ngo' with no apostrophe. The drafter's ng'o spelling has no source I could open, so the surface follows the source. The row already reads ]
+    kjg: ["məʔ", "məʔ"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1) "who: mǝ; who: mǝʔ" https://archive.org/download/rosettaproject_kjg_swadesh-1/kjg.txt; IPA: Phonetic transcription; the glottal-final variant taken because the row writes final ʔ (maʔ, ʔom)
+    mqy: ["cei", "tʃei"],  // ABVD Manggarai (language 84) via lexibank abvd; Rosetta Manggarai Swadesh List "ABVD who: cei|ŋ; Rosetta who: čei(ŋ)" https://archive.org/download/rosettaproject_mqy_swadesh-1/mqy.txt; IPA: Both sources give cei with optional final ŋ; c = tʃ as in the row (cucu tʃutʃu, acu atʃu)
+    mdh: ["entayn", "ʔənˈtajn"],  // ABVD Maguindanaon (language 685) via lexibank abvd "who: entáyn" https://abvd.eva.mpg.de/austronesian/language.php?id=685; IPA: ABVD stress on final syllable; e = ə as the row (maitem maˈʔitəm, bedung bəˈduŋ); initial ʔ as row
+    tem: ["kanɛ", "kanɛ"],  // Rosetta Project, Temne Swadesh List (archive.org rosettaproject_tem_swadesh-1); Temne Language Manual (ERIC ED290325) "who: kanɛ; manual question drill 'Kane ba anseth-a?'" https://archive.org/download/rosettaproject_tem_swadesh-1/tem.txt; IPA: Rosetta transcription; ɛ kept as the row writes open vowels (ɔwan ubɛra)
+    ses: ["may", "maj"],  // Rosetta Project, Koyraboro Senni Swadesh List "who: may" https://archive.org/download/rosettaproject_ses_swadesh-1/ses.txt; IPA: List form; y = j
   }
 };

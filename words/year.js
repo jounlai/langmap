@@ -788,6 +788,8 @@ WORDS.year = {
     ar_sd: "sanat",
     arq: "am",
     ibb: "plain",
+    lhu: "plain",
+    ach: "jaka",
   },
   family2: {
     arq: "sanat",
@@ -1557,5 +1559,7 @@ WORDS.year = {
     ar_sd: ["سنة", "sana"],  // Amery 1905, Sudan English-Arabic vocabulary "Year. Sana. 'Am. Hol" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery transliteration (first and commonest form)
     arq: ["عام / سنة", "ʕaːm / sna"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (1910) "Année, عام âm, pl. âouam, — سنة sna" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration (â = ʕ+a)
     ibb: ["isua", "isua"],  // Kaufman, Ibibio Dictionary (1972), page image checked "ísúâ n year; ùkàpà ìsùà Christmas-New Year's season" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (tones dropped as in most of the row)
+    lhu: ["qhɔ̀ʼ", "qʰɔ̀ʔ"],  // Matisoff 72 LTSR #151 via STEDT; Sun Hongkai 1991 ZMYY #63 "nɛ́-qhɔ̀ʔ | next year | Matisoff 72 LTSR; qhɔ²¹ | year | Lahu (Black) | Sun H 91" https://stedt.berkeley.edu/; IPA: Matisoff romanization converted as row (qh→qʰ)
+    ach: ["mwaka", "mwaka"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "mwaka [mwaka] noun 1 year 2 age; year noun mwaka; New Year mwaka nanyéén" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation [mwaka]
   }
 };

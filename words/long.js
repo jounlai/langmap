@@ -693,6 +693,11 @@ WORDS.long = {
     txb: "plain",
     orv: "dlhgh",
     kgg: "plain",
+    kho: "dlhgh",
+    ptai: "plain",
+    p_hmx: "plain",
+    pmng: "urtu",
+    p_kor: "kil",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1360,5 +1365,10 @@ WORDS.long = {
     txb: ["𑀧𑀭𑁆𑀓𑀭𑁂", "pərkare"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Tocharian B 'long' (82-97-1) "long | txb | pärkare | phonemic pərˈkəre / pɨrˈkəre" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration: ä = ə (𑀲𑀮𑁆𑀧𑁆 /səlp/), a = a, e = e; stress not marked in the row
     orv: ["дългъ", "dŭlɡŭ"],  // en.wiktionary (Derksen EDSIL 133), East Slavic descendants adj. 'long' ... Descendants: East Slavic: > Russian до́лгий, Ukrainian до́вгий" IPA: Row letter-for-letter reading: ъ = ŭ (китъ /kitŭ/, добръ /dobrŭ/)
     kgg: ["ləŋka", "ləŋka"],  // en.wiktionary Appendix:Kusunda word list (Watters 2006) "ləŋka, ləŋkəi || adj. || long (Aaley & Bodt: 120 | long | lɐŋ | second syllable uncertain)" https://en.wiktionary.org/wiki/Appendix:Kusunda_word_list; IPA: Watters phonemic transcription
+    kho: ["𑀤𑀸𑀭𑀼", "daːru"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'long' "Khotanese | long | dāru | phonemic daːru | Neuter, stem dāra-." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic daːru
+    ptai: ["*rɯj", "rɯj"],  // Pittayaporn 2009, The Phonology of Proto-Tai, via ABVD Proto-Tai (lexibank abvd language 698) "Proto-Tai | long | *rɯj A" https://abvd.eva.mpg.de/austronesian/language.php?id=698; IPA: Reconstruction as given; tone letter dropped as in the row (big *ʰluəŋ from the same ABVD list)
+    p_hmx: ["*ntauˣ", "ntau"],  // Ratliff 2010, Hmong-Mien Language History, via ABVD Proto-Hmong-Mien (lexibank abvd language 739) "Proto-Hmong-Mien | long | *ntauX" https://abvd.eva.mpg.de/austronesian/language.php?id=739; IPA: ABVD's X = Ratliff's tone superscript ˣ, kept in surface and dropped in IPA as the row (*douˣ /dou, *ntshjamˣ /ntsʰjam)
+    pmng: ["*urtu", "urtu"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolic etymology database (monget), citing KW 452, MGCD 681 "Proto-Mongolian: *urtu, *uri-du Meaning: 1 long 2 formerly. Written Mongolian: urtu 1 (L 884); Middle Mongolian: urtu (SH); Khalkha: urt 1; Mogol: urtu" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=long&method_meaning=substring; IPA: The sense-1 'long' form *urtu read as written
+    p_kor: ["*kir-", "kir"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 81, KED 264, 279 "Proto-Korean: *kìr- Meaning: 1 long 2 to prolong. Modern Korean: kīl- 1, kirɨ- 2; Middle Korean: kìr'ú- 2" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=long&method_meaning=substring; IPA: Tone accent dropped as the row's ear *kui (StarLing *kúi); stem hyphen dropped in IPA
   }
 };

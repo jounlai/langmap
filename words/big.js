@@ -788,6 +788,10 @@ WORDS.big = {
     tpy: "plain",
     ame: "plain",
     emy: "plain",
+    kho: "megh2s",
+    p_ryu: "epe",
+    pmng: "plain",
+    p_kor: "huku",
   },
   family2: {
     fkv: "suuri",
@@ -1553,5 +1557,9 @@ WORDS.big = {
     tpy: ["daii", "daii"],  // IDS Trumai (Guirardello) "big: daii"; IPA: IDS phonemic notation, same as row
     ame: ["atarr", "ataɻ"],  // NorthPeruLex (lexibank northperulex), Yanesha' "big: ataɻ"; IPA: IPA from source; surface by row orthography rr=ɻ (rreñets/ɻeɲets)
     emy: ["lakam", "lakam"],  // Erik Boot 2009, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb) "» LAKAM > lakam "big, great, wide"" http://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Transliteration read directly as the row (witz wits, haʼ haʔ); no special letters
+    kho: ["𑀫𑀬𑁆𑀲𑀺𑀭𑁆𑀓", "mazirkə"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'big' "Khotanese | big | maysirkä | phonemic maziɾkə | "large, great, huge"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic maziɾkə (r as the row writes it); final -ä not shown in Brahmi and read ə as the row's 𑀩𑀺𑀲𑁆𑀢 bistə
+    p_ryu: ["*opo", "opo"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/opo (kaikki extract) "*opo adj: big, large; many. From Proto-Japonic *əpə (“big, large; many”). The retention of *p is unexpected." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/opo; IPA: Reconstruction as written, like the row (*naga /naɡa 'long')
+    pmng: ["*hike", "hike"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolic etymology database (monget), citing KW 205-206, MGCD 415 "Proto-Mongolian: *hike Meaning: big. Written Mongolian: jeke (L 431); Middle Mongolian: jeke (HY 52, SH); Khalkha: ix … Initial *h- here is quite certain, but is rendered as j- in MMong. because of early palatalization" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=big&method_meaning=substring; IPA: Reconstruction read as written; initial h as in the row's *hüsün /hysyn, *hulaxan /hulaxan
+    p_kor: ["*kɨh-", "kɨh"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 455, KED 1679 "Proto-Korean: *kɨh- Meaning: big. Modern Korean: khɨ-; Middle Korean: khɨ́-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=big&method_meaning=substring; IPA: Reconstruction as written (ɨ as the row's *pɨr); verb-stem hyphen dropped in IPA as the row's *mek- /mek
   }
 };

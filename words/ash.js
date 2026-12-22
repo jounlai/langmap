@@ -718,6 +718,11 @@ WORDS.ash = {
     pban: "ibu",
     p_viet: "plo",
     arc: "plain",
+    ja_edo: "hui",
+    pi_edu: "plain",
+    xct: "plain",
+    ptai: "daw",
+    p_hmx: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1411,5 +1416,10 @@ WORDS.ash = {
     pban: ["*-bú", "-bú"],  // English Wiktionary Reconstruction:Proto-Bantu/ìbú, citing Bastin et al. BLR 355 "class 5/6 noun <ref>BLR 355</ref> # soil, ashes, dust. Descendants: Ganda evvu 'ash', Tooro iju 'ash', Nande eríbü 'ash'; outside Bantu cf. Proto-Grassfields *bÚ` 'ashes'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/%C3%ACb%C3%BA; IPA: Row writes the stem with a hyphen and keeps the tone marks (*-bùmò); class prefix ì- dropped as the row does. Gloss is broad (soil, ashes, dust), but the cited reflexes all mean 'ash'
     p_viet: ["*p-lɔː", "p-lɔː"],  // English Wiktionary, Vietnamese tro, etymology "From Proto-Vietic *p-lɔː. Attested as blo in Dictionarium Annamiticum Lusitanum et Latinum (1651)." https://en.wiktionary.org/wiki/tro; IPA: Reconstruction letters as the row writes presyllables (*k-ləːŋʔ, *c-ɡuːʔ)
     arc: ["קטמא", "qetˤmaː"],  // English Wiktionary, Aramaic קטמא (Pronunciation 1) "IPA /qɛtˤmɑʔ/ — Noun (uncountable, m.): # ash, ashes" https://en.wiktionary.org/wiki/%D7%A7%D7%98%D7%9E%D7%90; IPA: Source IPA /qɛtˤmɑʔ/ written in row style: final -ā as aː (מַיָּא majjaː), e as in ʔeʃʃaːθaː. Unpointed because the source gives no pointing (the row has unpointed cells, e.g. חבלא)
+    ja_edo: ["灰", "hai"],  // 精選版 日本国語大辞典 (kotobank) はい【灰】 + デジタル大辞泉 はい〔はひ〕【灰】 "はい はひ【灰】〘名詞〙① 物の燃え尽きた後に残る粉状の物質。もえがら。[初出の実例]「斑鳩(いかるか)の宮を焼(や)く。灰(ハヒ)の中に骨を見でて」(日本書紀（720）)" https://kotobank.jp/word/灰; IPA: Kana はい (from はひ by the Heian h-shift; ja_heian row has ɸaɸi); Edo h for は as the row's 火 /hi, 羽 /hane
+    pi_edu: ["chārikā", "tʃʰaːrikaː"],  // Pali Text Society Pali-English Dictionary (DSAL), s.v. Chārikā p. 276 "Chārikā (f.) [Cp. kṣāyati to burn, kṣāra burning … See also khāra & bhasma.] Ashes Vin i. 210; ii. 220; D ii. 164=Ud 93; A i. 209 …" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=chārikā&searchhws=yes&matchtype=exact; IPA: Row's regular romanisation: ch = tʃʰ (row puccha /putːʃʰa, accha /atʃːʰa), ā = aː
+    xct: ["ཐལ་བ", "tʰalba"],  // English Wiktionary ཐལ་བ (Tibetan): 'dust, dirt, ashes; powder, particles', from Proto-Sino-Tibetan *tarl "thal ba: dust, dirt, ashes; powder, particles. Old Tibetan (reconstructed): /*tʰal.ba/; from Proto-Sino-Tibetan *tarl" https://en.wiktionary.org/wiki/ཐལ་བ; IPA: Row reads the spelling letter by letter (ལག་པ lakpa, རྣ་བ rnaba): ཐ tʰ, ལ l, བ b [verifier: Word and meaning confirmed. The Wiktionary page has no Old Tibetan reconstruction /*tʰal.ba/, so that claim is removed from the source. The IPA is the row's let]
+    ptai: ["*daw", "daw"],  // Pittayaporn 2009, The Phonology of Proto-Tai (Cornell PhD), Appendix B #214 and Appendix C "Gloss … 213 leaf ashes 214 ashes (wood) … PT … *brawB *dawB; also p.? 'B2 = dɤw4 ‘ashes’ < *dawB'" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped as in the row's other Pittayaporn cells (*kɯɲ, *ʰlaŋ)
+    p_hmx: ["*tshju̯əiˣ", "tsʰju̯əi"],  // Ratliff 2010, Hmong-Mien Language History (Pacific Linguistics 613), onset 3.17 PHM *tshj- "3.17 *tshj- PHM *tshj- 1. hungry *tshje 2. new *tshji̯əŋ 3. ashes *tshju̯əiX" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Row convention for Ratliff: tone X written ˣ and dropped in IPA, aspiration h → ʰ (row new *tshji̯əŋ /tsʰji̯əŋ, same onset set)
   }
 };

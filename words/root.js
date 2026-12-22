@@ -723,6 +723,10 @@ WORDS.root = {
     gmy: "plain",
     phn: "surs",
     ja_kanbun: "gen",
+    kho: "plain",
+    vi_nom: "rieh",
+    egy_dem: "plain",
+    xqa: "kok",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1416,5 +1420,9 @@ WORDS.root = {
     gmy: ["𐀹𐀪𐀼", "wridza"],  // IE-CoR (lexibank/iecor), Mycenaean Greek, 'root' (KN Od 2026.1; DMic.) "wi-ri-za | phonemic u̯rídza | native 𐀹𐀪𐀼 | N.sg. in KN Od 2026.1. See DMic. for full range of attestations." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; u̯ written w; no accent, as in the row (pantes, patɛːr)
     phn: ["𐤔𐤓𐤔", "ʃurʃ"],  // English Wiktionary 𐤔𐤓𐤔 (Phoenician), citing DNWSI p.1195 šrš₂, Krahmalkov PPD p.482, Tomback p.332 "From Proto-Semitic *šurš-. IPA /ʃʊɾʃ/ ... Noun ts=šurš # root" https://en.wiktionary.org/wiki/𐤔𐤓𐤔; IPA: Wiktionary transcription šurš; written in the row's simple style (ʔakal, ʔeʃ)
     ja_kanbun: ["根", "ne"],  // デジタル大辞泉 (kotobank) ね【根】; kun reading ね of 根 "ね【根】 １ 維管束植物の基本器官の一。普通は地中にあって、植物体を支え、水・養分を吸収する。" https://kotobank.jp/word/根; IPA: kun reading ね, as the row writes kun readings (水 mizɯ, 母 haha)
+    kho: ["𑀩𑀸𑀕", "baːɣa"],  // Lexibank IE-CoR, Khotanese, meaning 'root' "Khotanese | root | bāga | segments bɑːɣɐ, phonemic baːɣa | comment: Var. bāta, bāva, bā (De Chiara 2014: 201 bāvā-; 2013: 192 bāgā-)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form
+    vi_nom: ["𣠲", "ze˧ˀ˥"],  // English Wiktionary 'rễ' (Vietnamese), headword chữ Nôm list "{{vi-noun|cls=bộ, cái, chiếc|𣠲, 𣑶, 𦮲, 𬓓}} # root" https://en.wiktionary.org/wiki/rễ; IPA: Mirrors the vi row's rễ ze˧ˀ˥ and the row's ngã convention (𣳪 sɨə˧ˀ˥). First-listed Nôm
+    egy_dem: ["nn.t", "nune"],  // Coptic Dictionary Online (TLA) C2502 ⲛⲟⲩⲛⲉ, etymology field (TLA Demotic lemma dm4361) "ⲛⲟⲩⲛⲉ N f. 'root'; etym: egy_lemma 'mny.t', demo_lemma 'nn.t' dm4361, english 'root (med.)', german 'Wurzel'" https://coptic-dictionary.org/details/C2502.json; IPA: Coptic reflex ⲛⲟⲩⲛⲉ, written as the cop row's root cell nune
+    xqa: ["kök", "køk"],  // English Wiktionary Module:Swadesh/data/xqa, no. 57 'root' "m[57] = {{term = "كُكْ", tr = "kök"}, {term = "تُوبْ", tr = "tǖp"}, {term = "يِلْدِزْ", tr = "yïldïz"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Row reading ö = ø. HOMONYM: identical to the row's blue kök /køk, so it needs a homonym lock (blue/root). Alternative: tǖp
   }
 };

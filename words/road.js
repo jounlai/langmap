@@ -776,6 +776,11 @@ WORDS.road = {
     myp: "plain",
     ja_kanbun: "miti",
     emy: "beeh",
+    p_sit: "lam",
+    p_kor: "kilh",
+    pmng: "plain",
+    p_aav: "plain",
+    xqa: "yol",
   },
   family2: {
     it_dan: "camminus",
@@ -1539,5 +1544,10 @@ WORDS.road = {
     myp: ["xagí", "ʔaɡí"],  // fr.wiktionary xagí (Pirahã), citing Everett 1983 p.357 and Handbook of Amazonian Languages 1 p.221 "'''xagí''' # Chemin, sentier. xagí gahióo xogií ... 'la piste d'atterrissage est grande'" https://fr.wiktionary.org/wiki/xagí; IPA: Row rule x = ʔ, g = ɡ
     ja_kanbun: ["道", "mitɕi"],  // 精選版 日本国語大辞典 (kotobank) みち【道・路・途・径】 "① 通行するための筋。...道路。通路。 [初出の実例]「大坂に 遇ふや嬢子 (をとめ) を 美知 (ミチ) 問へば 直には告らず」(出典：古事記（712）下・歌謡)" https://kotobank.jp/word/%E9%81%93; IPA: Kun reading みち in the row's modern reading rule (ち = tɕi, as 血 tɕi, 土 tsɯtɕi)
     emy: ["bih", "bih"],  // Erik Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "bih (1) n. road » bi-hi > bih "road" » ta-bi-hi > ta bih "on (the) road" Dresden 41C-1 » SAK-[bi]hi > sak bih "causeway" COB Causeway Stones" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transcription read as the row does (haʼ haʔ, kʼahkʼ)
+    p_sit: ["*lam", "lam"],  // Matisoff, STEDT etymon #1017 (PTB), cf. STC#087; also en.wiktionary Reconstruction:Proto-Sino-Tibetan/lam "STEDT etyma: tag 1017, protoform lam, protogloss 'ROAD / SIDE', plg PTB, 312 records, notes STC#087; Wiktionary: '# road, way, path' (Tibetan ལམ lam 'road, way')" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/1017; IPA: Reconstruction letters as IPA, as the row (*pla /pla)
+    p_kor: ["*kirh", "kirh"],  // StarLing koret (EDAL), citing Nam 81, KED 278 "Proto-Korean: *kírh Meaning: road Russian meaning: дорога Modern Korean: kil Middle Korean: kír (kírh-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=road&method_meaning=substring; IPA: Accent dropped; final h kept as in the row's *tolh /tolh, *neyh /nejh
+    pmng: ["*mör", "mør"],  // StarLing monget (EDAL) "Proto-Mongolian: *mör Meaning: road, track Russian meaning: дорога, след Written Mongolian: mör (L 548) Middle Mongolian: mor (HY 4, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=road&method_meaning=substring; IPA: ö → ø as in the row (*köke /køke)
+    p_aav: ["*kraʔ", "kraʔ"],  // en.wiktionary Reconstruction:Proto-Austroasiatic/kraʔ, citing Sidwell 2024 #AA073 and Shorto 2006 #162 "Proto-Austroasiatic: *kraʔ (Sidwell, 2024, #AA073); Proto-Mon-Khmer: *kraʔ (Shorto, 2006, #162). Noun # road, way; syn. *glɔːŋ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/kraʔ; IPA: Reconstruction letters as IPA
+    xqa: ["yol", "jol"],  // Clauson 1972, s.v. yo:l "Xak. xı yo:l al-ṭarīq 'road', and a journey (al-safar) is also called yo:l ... Kaş. III 144 ... and about 30 o.o." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: y → j as in the row (yi- /ji); Clauson's length mark not written, like the row's other cells
   }
 };

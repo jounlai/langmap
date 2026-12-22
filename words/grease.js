@@ -602,6 +602,17 @@ WORDS.grease = {
     fro: "crassus",
     txg: "plain",
     xct_litpr: "plain",
+    p_sit: "plain",
+    p_tun: "ximugse",
+    p_jpn: "plain",
+    p_kor: "plain",
+    pkar: "plain",
+    pmng: "plain",
+    p_aav: "plain",
+    puaz: "plain",
+    zh_tang: "plain",
+    zh_yuan: "plain",
+    ykg: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1178,5 +1189,16 @@ WORDS.grease = {
     fro: ["craisse", "ˈkrai̯sə"],  // en.Wiktionary Old French craisse (ref. DEAF) "craisse (alt. craesse, cresse, graisse …) f. # fat. From Vulgar Latin *crassia. Descendants: French graisse" https://en.wiktionary.org/wiki/craisse; IPA: Old French diphthong ai kept as in the row's froit /froi̯t/; final e = ə as in mere /ˈmɛrə/
     txg: ["𗃄", "ljwɨ˧˥"],  // en.Wiktionary 𗃄 (Tangut), Gong Hwang-cherng / Li Fanwen 2008 readings; Li Fanwen 2012 Concise Xia-Han Dictionary no. 2989 "Pronunciation (Gong Hwang-cherng): *ljwɨ²; (Li Fanwen 2008): *ljwɨ². Definitions: fat; grease. Homophones (Tongyin) A 53B45" https://en.wiktionary.org/wiki/𗃄; IPA: Gong reading, tone 2 written ˧˥ as in the row's 𗋽 /zjɨr˧˥/
     xct_litpr: ["ཚིལ", "tsʰil"],  // en.Wiktionary ཚིལ (Tibetan) "ཚིལ (tshil): From Proto-Sino-Tibetan *tsil 'fat'. # fat; grease; suet. IPA /*t͡sʰil/" https://en.wiktionary.org/wiki/ཚིལ; IPA: Wiktionary's classical reading /tsʰil/, final consonant kept as in the row's ཕྱེ་མ་ལེབ /tɕʰe ma lep/
+    p_sit: ["*tsil", "tsil"],  // Matisoff, STEDT etymon #48 (PTB), STC p.16, 168; HPTB pp.410, 422; also en.wiktionary Reconstruction:Proto-Sino-Tibetan/tsil "STEDT etyma: tag 48, protoform tsil, protogloss 'FAT (n.) / GREASE / OIL', plg PTB; Wiktionary '# fat, grease # oil' (Tibetan ཚིལ་བུ 'grease, fat')" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/48; IPA: Reconstruction letters as IPA, as the row
+    p_tun: ["*ximügse", "ximyɡse"],  // en.wiktionary Reconstruction:Proto-Tungusic/ximügse, refs Benzing 1955:43, TMC 1:313-314 "Noun # fat, oil — Descendants: Jurchen 亦猛吉 imenggi > Manchu ᡳᠮᡝᠩᡤᡳ; Evenki имӯксэ; Negidal imukse; Nanai симуксэ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/ximügse; IPA: Reconstruction notation as in the row: ü → y, g → ɡ (*tögükse /tøɡykse)
+    p_jpn: ["*anpura", "anpura"],  // en.wiktionary Reconstruction:Proto-Japonic/anpura (read through kaikki.org) "anpura noun: # fat, grease # oil. Related to *anpuru ('to fry, grill, roast'). Descendants: Old Japanese 脂, 油 abura; Proto-Ryukyuan *abura" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/anpura; IPA: Reconstruction notation as the row (*kapa /kapa)
+    p_kor: ["*kirɨm", "kirɨm"],  // StarLing koret (EDAL), citing Nam 78, KED 265 "Proto-Korean: *kìrɨ́m Meaning: fat Russian meaning: жир Modern Korean: kirɨm Middle Korean: kìrɨ́m Comments: Nam 78, KED 265." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=fat&method_meaning=substring; IPA: Accents dropped as in the row (*kui); ɨ kept as the row's *pɨr
+    pkar: ["*cem-", "tsem"],  // en.wiktionary Reconstruction:Proto-Kartvelian/cem- (Fähnrich–Sarǯvelaʒe p.577; Klimov *c(w)m-el- pp.265-266) "Noun (Fähnrich–Sarǯvelaʒe) # fat — Descendants: Georgian-Zan *cem-el- > Old Georgian ცმელი; Laz/Mingrelian ციმუ; Svan ცემილ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/cem-; IPA: c = ts as in the row (*cic(o)- /tsitso); stem hyphen dropped
+    pmng: ["*eɣükü", "eɣyky"],  // Starostin, Dybo & Mudrak, Mongolian etymology database (StarLing monget / EDAL) "Proto-Mongolian: *eɣükü, *öɣekü Meaning: fat Russian meaning: жир Written Mongolian: ügekü, ögekü(n) (L 631) Middle Mongolian: e'ukun (HY 24, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=fat&method_meaning=substring; IPA: Row takes EDAL forms with ü → y (*kürdün /kyrdyn); first variant given
+    p_aav: ["*kləɲ", "kləɲ"],  // en.wiktionary Reconstruction:Proto-Austroasiatic/kləɲ, citing Sidwell 2024 #AA352 and Shorto 2006 #928 "Proto-Austroasiatic: *klaɲ ~ *kləɲ (Sidwell, 2024, #AA352); Proto-Mon-Khmer: *kləɲ (Shorto, 2006, #928). Noun # fat # oil # grease" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/kləɲ; IPA: Reconstruction letters as IPA, as the row
+    puaz: ["*wip", "wip"],  // Stubbs 2011, Uto-Aztecan: A Comparative Vocabulary, #844, via en.wiktionary Reconstruction:Proto-Uto-Aztecan/wip (also Manaster Ramer *wip 'grease') "Noun (Stubbs 2011, Manaster Ramer 1991, 1993) # grease, fat. References: Stubbs 169 '844. *wip / *wiCp / *wi'p (>*wi'i) fat'; Manaster Ramer 201 '*wip grease'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uto-Aztecan/wip; IPA: Reconstruction letters as IPA, as the row (*paʔ /paʔ)
+    zh_tang: ["脂", "ci"],  // en.wiktionary 脂, Middle Chinese reconstructions table (Baxter tsyij; Pulleyblank) "Middle Chinese: tsyij ... Edwin Pulleyblank /ci/; Baxter–Sagart: Middle Chinese ‹tsyij›, Old Chinese /*kij/, English 'fat, grease'" https://en.wiktionary.org/wiki/脂; IPA: Pulleyblank's value, as the row follows
+    zh_yuan: ["脂", "tʂʅ"],  // MCPDict 汉字音典, 中原音韻 table; meaning 'fat, grease' per Baxter–Sagart gloss of 脂 (en.wiktionary) "脂 tʃʅ1/tʂʅ1/tʂɨ1/tʂɨ1/tʂɨ1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2 without tone digit, as the row
+    ykg: ["чоӈдьэ / ньаньир", "tʃoŋdʲe / nʲanʲir"],  // NorthEuraLex (Dellert et al. 2020), Northern Yukaghir, concept 355 'fat' (noun) "ykg-355_fat-1 чоӈдьэ t͡ʃoŋdʲe; ykg-355_fat-2 ньаньир nʲanʲir (Dellert2020)" https://github.com/lexibank/northeuralex; IPA: NELex IPA, tie bar dropped as the row (лачил /latʃil)
   }
 };

@@ -39,6 +39,8 @@ const ALLOW = {
   'big:vi_nom': '𡘯 spells lớn, the first word of vi lớn / to (second word added 2026-12-17)',
   'small:vi_nom': '𡮈 spells nhỏ, the first word of vi nhỏ / bé (second word added 2026-12-17)',
   'sushi:vi_nom': '𩻐 mắm, the fermented-fish counterpart chosen for the Nôm row; vi has the loan sushi',
+  'feather:vi_nom': '𣭜 spells lông, the first word of vi lông vũ (Wiktionary lông: body hair, plumage, feather; 2026-12-22)',
+  'grandmother:vi_nom': '婆 spells bà, the general grandmother word; vi narrows it to bà nội (2026-12-22)',
   'potato:vi_nom': '芌 khoai, the native tuber word chosen for the Nôm row (khoai tây has no Nôm spelling in Wiktionary); vi has khoai tây (2026-12-19)',
 };
 

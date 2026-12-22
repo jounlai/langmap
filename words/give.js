@@ -672,6 +672,10 @@ WORDS.give = {
     vi_mid: "cee",
     xlu: "plain",
     ave: "deh",
+    kho: "plain",
+    de_lut: "geb",
+    kaw: "plain",
+    egy_dem: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1317,5 +1321,9 @@ WORDS.give = {
     vi_mid: ["cho", "cɔ˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR of facsimile) "cho: do, das ... tôi xin cho tôi: da mihi petenti ... chúa ban cho: datum à Rege" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: ch = c (row cha caː˧, chó cɔ˧˥), o = ɔ, level tone ˧
     xlu: ["piya-", "ˈpija"],  // IE-CoR (Heggarty et al. 2023), Luvian 'give' "pī(i̯a)- / pāi- ... CL pī(i̯a)-, HL piya-. CL also attests a stem pāi-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: HL stem piya- as the row's HL ura- /ˈura; y = j, stress initial as the row
     ave: ["𐬛𐬀𐬜𐬁", "daðaː"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'give' "daδāiti | daðaːti | 𐬛𐬀𐬜𐬁𐬌𐬙𐬌 | Stem daδā-/daδ-/daθ-, OAv. dadā-/dad-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Present stem daδā- from the source comment (row writes stems: 𐬓𐬀𐬭 xʷar, 𐬞𐬁 paː); δ = ð, ā = aː
+    kho: ["𑀳𑁂𑀟", "heːɽə"],  // Lexibank IE-CoR, Khotanese, meaning 'give' "Khotanese | give | heḍä | segments hɛːɽə, phonemic heːɖə | comment: Stem haur-/hor-, past hoḍa-/hauḍa-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR segments hɛːɽə. ḍ is written ɽ as in the row's eat 𑀳𑁆𑀯𑀻𑀟 hʷiːɽa, and final ä is ə as in the row's 𑀩𑀺𑀲𑁆𑀢 bistə
+    de_lut: ["geben", "ˈɡeːbən"],  // Luther Bible 1545 (letzte Hand), Matthew 7:6–7 "Jr solt das Heiligthum nicht den Hunden geben / vnd ewre Perlen solt jr nicht fur die Sew werffen ... Bittet / so wird euch gegeben" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/7/; IPA: Regular reading of the row (essen ˈɛsːən, sterben ˈʃtɛrbən); long e in the open syllable
+    kaw: ["ꦄꦮꦺꦃ", "aweh"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEALang OJED, weh I 2251:19 "weh I 2251:19 (m)aweh 2251:19.1 to give; to cause; to allow ... makaweh to bestow a gift" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=weh; IPA: The a- verb form as in the row's aminum / aŋadəɡ; e (é) written with taling ꦺ as in ꦏꦧꦺꦃ kabeh
+    egy_dem: ["dj", "ti"],  // Coptic Dictionary Online (TLA) C4020 ϯ, etymology field (TLA Demotic lemma d7055) "ϯ V 'give, pay, sell'; etym: egy_lemma 'rḏi̯', demo_lemma 'dj' d7055, english 'give; arrange'" https://coptic-dictionary.org/details/C4020.json; IPA: Coptic reflex ϯ /ti/, as in the cop row's give cell
   }
 };

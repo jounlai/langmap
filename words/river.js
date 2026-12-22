@@ -663,6 +663,11 @@ WORDS.river = {
     pmh: "nadi",
     txb: "plain",
     xng: "plain",
+    kho: "plain",
+    hit: "plain",
+    egy_dem: "plain",
+    xqa: "ogur",
+    zh_yuan: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1295,5 +1300,10 @@ WORDS.river = {
     pmh: ["णई", "ɳaiː"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 376 (DSAL) "णई ṇaī स्त्री नदी नदी, पर्वत आदि से निकला वह स्रोत जो समुद्र या बड़ी नदी में जाकर मिले (हे १, २२९; पाअ)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=णई&searchhws=yes; IPA: ṇ = ɳ as in णील /ɳiːla/; ī = iː
     txb: ["𑀘𑀓𑁂", "tɕake"],  // en.Wiktionary Tocharian B cake (ref. Adams, A Dictionary of Tocharian B) "cake — Tocharian B noun: river. From Proto-Indo-European *tekʷ- (*ték(ʷ)os). Ref. R:txb:Adams" https://en.wiktionary.org/wiki/cake#Tocharian_B; IPA: Brahmi spelling of ca-ke; c = tɕ as in the row's mācer 𑀫𑀸𑀘𑁂𑀭𑁆 /maːtɕer/
     xng: ["ᠮᠦᠷᠡᠨ", "myren"],  // en.Wiktionary мөрөн (Mongolian) etymology; StarLing monget "From Classical Mongolian ᠮᠥᠷᠡᠨ 'big river', from Middle Mongol ᠮᠦᠷᠡᠨ / 沐舌慩 (Hua-yi yiyu) 'river'; StarLing: Middle Mongolian muren (HY 2, SH), murän (MA)" IPA: Middle Mongol spelling given by Wiktionary; ü = y as in the row
+    kho: ["𑀦𑀢𑀸", "nəðaː"],  // Lexibank IE-CoR, Khotanese, meaning 'river' "Khotanese | river | nätā | segments nəðɑː, phonemic nəðaː | comment: Later nyā, ñā ... cf. also ttāja- 'stream, river' (De Chiara 2013: 180)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic nəðaː. Intervocalic t = ð as in the row's red 𑀳𑀢𑀦𑁃 həðənai
+    hit: ["𒄩𒉺𒀸", "xapas"],  // Lexibank IE-CoR, Hittite 'river' (citing HW² Ḫ 197–205); kaikki.org Hittite 𒄩𒉺𒀀 "IE-CoR: ḫapa- | *ḫa-pa-aš | Nom.sg. only as Sumerographic ÍD-aš; native script form reconstructed from gen.sg. ḫa-pa-aš. Cf. HW² Ḫ 197-205 s.v. ḫapa- 'Fluß, (Bach)'. Wiktionary: 𒄩𒉺𒀀 (ḫa-pa-a) 'towards the river'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row convention ḫ = x, š = s (𒄩𒀸𒋫𒄿 xastaːi). Caveat: the syllabic spelling ḫa-pa-aš is attested as the genitive. The nominative appears only as ÍD-aš, which is spelled the same way, as with the row's king 𒈗𒍑
+    egy_dem: ["jr-ꜥꜣ", "jero"],  // Coptic Dictionary Online (TLA) C950 ⲉⲓⲉⲣⲟ, etymology field (TLA Demotic lemma dm5022) "ⲉⲓⲉⲣⲟ N 'river ("great canal"), stream, Nile'; etym: egy_lemma 'jtr.w-ꜥꜣ', demo_lemma 'jr-ꜥꜣ' dm5022, english 'Great-river (the Nile, main arm of the Nile, temple canal)'" https://coptic-dictionary.org/details/C950.json; IPA: Coptic reflex ⲉⲓⲉⲣⲟ, written as the cop row's river cell jero
+    xqa: ["ögüz", "øɡyz"],  // English Wiktionary Module:Swadesh/data/xqa, no. 152 'river' "m[152] = {{term = "اُكُزْ", tr = "ögüz"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ö = ø, ü = y as in the row's süŋük /syŋyk
+    zh_yuan: ["河", "xɔ"],  // 中原音韻 (1324) table (Zhou Deqing), 寧繼福 reconstruction column, as used by MCPDict/ytenx "小韻 何 | 字 河 | 聲母 曉 | 韻母 歌戈開 | 聲調 陽 | 楊耐思 xo | 寧繼福 xɔ" https://ytenx.org/trngyan/dzih/河; IPA: 寧繼福 column, the one the row uses (水 ʂui, 湖 xu)
   }
 };

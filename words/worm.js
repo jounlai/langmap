@@ -615,6 +615,12 @@ WORDS.worm = {
     ame: "plain",
     txb: "plain",
     sog: "kwrmis",
+    ptai: "plain",
+    kaw: "plain",
+    kho: "plain",
+    vi_nom: "plain",
+    egy: "plain",
+    osp: "wrmis",
   },
   family2: {
     pt_br: "wrmis",
@@ -1200,5 +1206,11 @@ WORDS.worm = {
     ame: ["ollochare", "oʎotʃaɾe"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' worm: oʎot͡ʃaɾe" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ll=ʎ, ch=tʃ)
     txb: ["𑀬𑁂𑀮𑁆", "jel"],  // IE-CoR (Heggarty et al. 2023), Tocharian B 'worm' "yel | yel | jelə" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration yel, y = j as the row (𑀬𑁄𑀓𑁆 jok); final virama like jok
     sog: ["qyrmy", "kirmi"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'worm' "kirmi | ki˞mi | qyrmy | rhotacised vowel" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR form kirmi (written r kept instead of the rhotacised-vowel mark)
+    ptai: ["*ʰnoːl", "ʰnoːl"],  // lexibank ABVD Proto-Tai (language 698, Pittayaporn 2009) "ptai 107_wormearthworm *ʰno:l A | worm (also *t.nɯəl A 'earthworm')" https://abvd.eva.mpg.de/austronesian/language.php?id=698; IPA: reconstruction notation; ':' written ː and tone letter dropped, as the row's fog cell (*ʰmo:k D -> ʰmoːk)
+    kaw: ["ꦕꦕꦶꦁ", "tʃatʃiŋ"],  // ABVD Old Javanese (language 290) "kaw 107_wormearthworm caciŋ" https://abvd.eva.mpg.de/austronesian/language.php?id=290; IPA: c = tʃ as the row's ꦕꦶꦤ tʃina; ṅ = ŋ
+    kho: ["𑀧𑀭", "pəra"],  // lexibank IE-CoR, Khotanese, meaning WORM "kho worm pära | phonemic pəra" https://iecor.clld.org/; IPA: IE-CoR phonemic pəra; first-syllable ä = ə as the row's 𑀬𑀲𑀭 zəra
+    vi_nom: ["𧉙", "zun˧"],  // English Wiktionary, Vietnamese giun, headword chữ Nôm list "{{vi-noun|cls=con|𧉙, 𧑒}} # worm (animal)" https://en.wiktionary.org/wiki/giun; IPA: same IPA as the vi row's giun /zun˧/; first-listed Nôm
+    egy: ["𓆑𓈖𓍿𓆙", "fenetʃ"],  // English Wiktionary Egyptian fnṯ (kaikki extract); Coptic Dictionary Online ϥⲛⲧ C6276 etymology (TLA lemma 63890) "fnṯ noun (head f:n:T-I14) :: worm; Descendants Coptic ϥⲛⲧ ; CDO: egy_lemma fnṯ, 'snake; worm; maggot'" https://coptic-dictionary.org/entry/C6276; IPA: row's conventional Egyptological reading with inserted e, ṯ = tʃ as in zbṯ zebetʃ
+    osp: ["vierven", "ˈβjeɾβen"],  // English Wiktionary Old Spanish vierven (kaikki extract) "vierven noun :: worm (masc.; alt. viermen, bierven); from Proto-Romance *verminem, Latin vermis; /m/ > /β/ ... assimilation to the word-initial /β/" https://en.wiktionary.org/wiki/vierven; IPA: Wiktionary etymology states initial /β/ and /m/>/β/; single r = ɾ as the row's madre ˈmaðɾe
   }
 };

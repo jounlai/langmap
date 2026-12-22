@@ -1264,5 +1264,65 @@
     "proto": "ptrk",
     "ruling": "inherited",
     "note": "Attested Karakhanid (Karakhanid Swadesh list كُرْماكْ körmēk); identical to Proto-Turkic because the form did not change. Ruled 2026-12-20 (gap round 36)."
+  },
+  "cmg|horn": {
+    "form": "eber",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Classical Mongolian is, with Middle Mongol, the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "cmg|long": {
+    "form": "urtu",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Classical Mongolian is, with Middle Mongol, the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "cmg|who": {
+    "form": "ken",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Classical Mongolian is, with Middle Mongol, the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "ojp|meat": {
+    "form": "sisi",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "Old Japanese is the primary evidence FOR Proto-Japonic; Omodaka and Vovin build the reconstruction on these Man'yogana-attested forms. The proto row agrees with ojp because it was derived from it. (Also matches Proto-Ryukyuan *sisi, which Thorpe/Pellard build on the same Japonic evidence.)"
+  },
+  "xct|road": {
+    "form": "lam",
+    "proto": "p_sit",
+    "ruling": "circular",
+    "note": "Classical Tibetan ལམ lam; PST *lam (STEDT) is reconstructed partly from it."
+  },
+  "xng|woman": {
+    "form": "eme",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Middle Mongol (Secret History) and Classical Mongolian are the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "xqa|flower": {
+    "form": "čeček",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|grass": {
+    "form": "ot",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|lake": {
+    "form": "kȫl",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|lie": {
+    "form": "yat-",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
   }
 }

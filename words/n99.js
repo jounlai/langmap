@@ -826,6 +826,8 @@ WORDS.n99 = {
     es_sgl: "dec",
     crk: "sub",
     sa_edu: "unit",
+    ja_chu: "mult",
+    ja_edo: "mult",
   },
   routes: {
     dec: {
@@ -1665,5 +1667,7 @@ WORDS.n99 = {
     es_sgl: ["noventa y nueve", "noˈβenta i ˈnweβe"],  // Cervantes, Don Quijote, Project Gutenberg #2000 "las noventa y nueve suelen salir aviesas y torcidas" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: row style: nieve /ˈnjeβe/, viento /ˈbjento/ (β intervocalic)
     crk: ["ᑫᑳᐨ ᒥᑖᑕᐦᑐᒥᑕᓇᐤ", "keːkaːtʃ mitaːtahtomitanaw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); same as the cr row's n99 cell "kêkâc-mitâtahtomitanaw IPC — ninety-nine, 99 (CW)" https://itwewina.altlab.app/search?q=kêkâc mitâtahtomitanaw; IPA: SRO: ê=eː, â=aː, c=tʃ; identical to the cr row /keːkaːtʃ mitaːtahtomitanaw
     sa_edu: ["नवनवतिः", "nɐʋɐnɐʋɐtih"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 531 "nava—navati f. 99 (in RV. for any large number)" https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=navanavati&input=slp1&output=iast; IPA: Row style for numerals in -ti: nominative visarga = h (विंशतिः ʋĩɕɐtih), a = ɐ, v = ʋ
+    ja_chu: ["九十九", "kuʑuːku"],  // 精選版 日本国語大辞典 (kotobank) くじゅう‐く【九十九】 "くじゅう‐くクジフ‥【九十九】〘名詞〙百より一つ少ない数。…[初出の実例]「九十九の王をも又汝に免してむ」(観智院本三宝絵（984）上)" https://kotobank.jp/word/九十九; IPA: Sino-Japanese くじふく read with the row's convention for 十 (二十 /niʑuː): ku + ʑuː + ku
+    ja_edo: ["九十九", "kɯʑɯːkɯ"],  // 精選版 日本国語大辞典 (kotobank) くじゅう‐く【九十九】 "くじゅう‐くクジフ‥【九十九】〘名詞〙百より一つ少ない数。" https://kotobank.jp/word/九十九; IPA: As the row's 二十 /niʑɯː and 百 /hʲakɯ (ɯ for u)
   }
 };

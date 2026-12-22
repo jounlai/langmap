@@ -632,6 +632,9 @@ WORDS.bite = {
     cmg: "plain",
     xng: "plain",
     sog: "plain",
+    egy_dem: "plain",
+    p_sit: "plain",
+    vi_nom: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1221,5 +1224,8 @@ WORDS.bite = {
     cmg: ["ᠵᠠᠭᠤ-", "dʒaɣu-"],  // StarLing Mongolic etymological database, Proto-Mongolian *ǯaɣu-; Lessing p. 1024 "*ǯaɣu- Meaning: to bite ... Written Mongolian: ǯaɣu- (L 1024); Middle Mongolian: ǯa'u- (SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=bite; IPA: Verb stem with hyphen as the row's ᠢᠳᠡ- ide-, ᠤᠭᠤ- uɣu-; ǯ = dʒ
     xng: ["ᠵᠠᠭᠤ", "dʒau"],  // StarLing Mongolic etymological database, Proto-Mongolian *ǯaɣu- "Meaning: to bite ... Middle Mongolian: ǯa'u- (SH), ǯa'ū- (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=bite; IPA: Middle Mongol ǯa'u-; the row writes verbs without hyphen and drops ɣ/' (drink ᠤᠭᠤ uu)
     sog: ["zγʾy-", "zɣaːj"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'bite' "zγʾytw | zɣaːi̯t | zγ'y" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Stem zγʾy (IE-CoR script field) with hyphen as the row's xwr-, pcs-; IPA from IE-CoR phonemic without the -t ending
+    egy_dem: ["pḥs", "poːhəs"],  // Coptic Dictionary Online, entry C2995 ⲡⲱϩⲥ, etymology field (TLA Demotic lemma d2127) "C2995 ⲡⲱϩⲥ V 'bite'; etym: Demotic pḥs d2127 'to bite; to sting', Egyptian pzḥ" https://coptic-dictionary.org/entry.cgi?tla=C2995; IPA: Coptic reflex ⲡⲱϩⲥ as written in the cop row (/poːhəs/), the row's convention
+    p_sit: ["*g-wa-t", "ɡ-wa-t"],  // STEDT etymon #688 (Matisoff; cf. STC#424, HPTB p.460) "688 PTB *g-wa-t BITE / CHEW (44 records)" https://stedtdb.johnblowe.com/etymon/688; IPA: Row's STEDT notation; ASCII g written ɡ as in *g-raŋ → ɡ-raŋ
+    vi_nom: ["哏", "kan˧˥"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (hvdic.thivien.net); also en.Wiktionary cắn (Nôm 哏 listed first) "哏 cắn: 1. Dùng răng giữ hoặc làm đứt vỡ vật gì. ◇ 𪀄沃伴哏花能供 Chim óc bạn cắn hoa nâng cúng (Vịnh Hoa Yên tự phú)" https://hvdic.thivien.net/nom/cắn; IPA: IPA as the vi row's cắn /kan˧˥/
   }
 };

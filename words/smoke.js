@@ -749,6 +749,7 @@ WORDS.smoke = {
     psem: "plain",
     pmh: "dhuhmos",
     he_mis: "plain",
+    bzg: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1465,5 +1466,6 @@ WORDS.smoke = {
     psem: ["*ḳutr-", "qutr"],  // StarLing Semitic etymology database (semet, Militarev & Kogan) "Proto-Semitic: *ḳutr- Meaning: smoke, incense; Akkadian ḳutr- 'smoke, fog'; Ugaritic ḳṭr 'humo'; Hebrew ḳǝṭōrät 'incense'; Arabic ḳuṭār- 'steam, smoke; incense'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=smoke&method_meaning=substring; IPA: ḳ = q as in the row's *ḳarn- /qarn; hyphen dropped
     pmh: ["धूम", "dʱuːma"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 491 (DSAL) "धूम dhūma पुं धूम १ धूम, धुआँ, अग्नि-चिह्न (गउड) — cited from Gaüḍavaho (Maharashtri)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=धूम&searchhws=yes; IPA: Row's Devanagari reading (रुहिर /ruhira/, अट्ठि /aʈːʰi/): dh = dʱ, ū = uː
     he_mis: ["עשן", "ʕaˈʃan"],  // Mishnah Yoma 5:1, vocalised text (he.wikisource 'משנה יומא ה ניקוד') "צָבַר אֶת הַקְּטֹרֶת עַל גַּבֵּי גֶּחָלִים, וְנִתְמַלֵּא כָּל הַבַּיִת כֻּלּוֹ עָשָׁן" https://he.wikisource.org/wiki/משנה_יומא_ה_ניקוד; IPA: Vocalisation עָשָׁן from the pointed Mishnah text; ע = ʕ as in the row's עטלף /ʕatˤaˈlef/
+    bzg: ["chatto", "tʃatːo"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog OCR); ABVD Favorlang F69/OL03 145_smoke chatto "Chatto, smoke, tobacco. … achatto, mi, ma, achattoa, to smoke" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rules ch = tʃ, doubled consonant = ː (totto /totːo/); smoke/tobacco homonym lock needed (row's tobacco is chatto)
   }
 };

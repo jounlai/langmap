@@ -733,6 +733,15 @@ WORDS.flower = {
     zh_han: "hua",
     xto: "plain",
     it_dan: "flos",
+    p_hmx: "plain",
+    ptai: "plain",
+    p_aav: "bkaa",
+    zh_yuan: "hua",
+    xqa: "cecek",
+    kaw: "plain",
+    got: "blomo",
+    kho: "plain",
+    juc: "plain",
   },
   family2: {
     ku: "gul",
@@ -1436,5 +1445,14 @@ WORDS.flower = {
     zh_han: ["華", "w̥rǟ"],  // StarLing Chinese characters database (Starostin), bigchina, 華 (花 has no Han-period reading in StarLing; 華 is the Han-period character for 'flower') "Character: 華 ... Eastern Han Chinese: w̥rǟ ... Middle Chinese: xwạ ... English meaning: flower, blossom" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=華; IPA: Starostin's Eastern Han reading as given
     xto: ["𑀧𑁆𑀬𑀸𑀧𑀺", "pjaːpi"],  // IE-CoR (lexibank/iecor), Tocharian A, 'flower'; Wiktionary Module:Swadesh/data/xto no. 59 "pyāpi | phonemic pjapi | Etymology unknown.; Swadesh xto m[59] = pyāpi" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration pyāpi; ā = aː as in the row (𑀫𑀸𑀓𑁆 maːk); Brahmi p+virama+ya conjunct
     it_dan: ["fiore", "ˈfjore"],  // Dante, Paradiso XXXIII 9 (it.wikisource) "così è germinato questo fiore." https://it.wikisource.org/wiki/Divina_Commedia/Paradiso/Canto_XXXIII; IPA: Regular Italian spelling, ie = je; stress on the first syllable as in the row (acqua ˈakkwa)
+    p_hmx: ["*bi̯aŋ", "bi̯aŋ"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | 116_flower | *bi̯aŋ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA; non-syllabic i̯ kept as in the row's *ʔu̯əm /ʔu̯əm
+    ptai: ["*ɓloːk", "ɓloːk"],  // Pittayaporn 2009 via ABVD Proto-Tai (lexibank abvd 698) "Proto-Tai | 116_flower | *ɓlo:k D" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Tone letter dropped, ':' → ː, implosive kept as in the row (*ɓɤːj butterfly)
+    p_aav: ["*bka(ː)ʔ", "bkaːʔ"],  // en.wiktionary Reconstruction:Proto-Austroasiatic/bka(ː)ʔ, citing Sidwell 2024 #AA464; Shorto 2006 #1819.B *pkaʔ "Proto-Austroasiatic: *bka(ː)ʔ (Sidwell, 2024, #AA464); Proto-Mon-Khmer: *pkaʔ (Shorto, 2006, #1819.B). Noun # flower; syn. *poh" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/bka(ː)ʔ; IPA: Optional length written long in IPA, as the row does for eat *ca(ː)ʔ /caːʔ
+    zh_yuan: ["花", "xua"],  // MCPDict 汉字音典, 中原音韻 table "花 xua1/xua1/xwa1/xwa1/xwa1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2 without tone digit, as the row (火 xuɔ3 → xuɔ)
+    xqa: ["čeček", "tʃetʃek"],  // Clauson 1972, An Etymological Dictionary of Pre-Thirteenth-Century Turkish, s.v. çeçek "Xak. xı çeçek al-nūr wa'l-zahr 'flower, blossom' ... Kaş. I 388; KB ... çeçek ... is common" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson ç written č as the row does (kiçiğ → kičig /kitʃiɡ)
+    kaw: ["ꦮꦸꦔ", "wuŋa"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2329:10; ABVD Old Javanese (290) wuŋa "wuṅa 2329:10 flower. See also woṅa. wuṅa campaka ... wuṅa-wuṅa nipple; ABVD Old Javanese | 116_flower | wuŋa" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=wuṅa; IPA: Regular Old Javanese spelling, ṅ = ŋ; Javanese-script spelling a transliteration as the row's other cells
+    got: ["𐌱𐌻𐍉𐌼𐌰", "ˈbloːma"],  // IE-CoR (lexibank iecor), Gothic 'flower' "Gothic | flower | bloma | phonemic ˈbloːma" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; Gothic letters for the row's script
+    kho: ["𑀲𑁆𑀧𑀢𑁃", "spəðai"],  // IE-CoR (lexibank iecor), Khotanese 'flower' "Khotanese | flower | spätai* | phon_form spəðɐi | Phonemic spəðai̯ | comment: Acc. spätau, pl. späte, later spye" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; inner ä = ə and t = ð as in the row (həðənai)
+    juc: ["ilha", "ilxa"],  // Kane 1989 via lexibank oskolskayatungusic (Jurchen) "Jurchen | 208_flowern | il[x]a | Kane1989;Oskolskaya2021" https://github.com/lexibank/oskolskayatungusic; IPA: Row writes x as h in surface and x in IPA (sahalian /saxalian, apuha /apuxa); Kane's bracketed [x] kept
   }
 };

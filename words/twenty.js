@@ -1034,6 +1034,7 @@ WORDS.twenty = {
     drs: "plain",
     thp: "tens",
     zh_han: "tens",
+    vi_nom: "tens",
   },
   family2: {
     ho: "fused",
@@ -2010,5 +2011,6 @@ WORDS.twenty = {
     drs: ["diddama", "didːama"],  // Chan, Numeral Systems of the World's Languages: Gedeo (data Grover Hudson 1993) "19. tomminaa-sallane | 20. diddama | 21. diddamana-mitte" https://lingweb.eva.mpg.de/channumerals/Gedeo.htm; IPA: row's rule: doubled consonant = long (hundred dhibba /ɗibːa/)
     thp: ["siɬʔúpnekst", "siɬʔupnekst"],  // Chan, Numeral Systems of the World's Languages: Thompson (data M. Dale Kinkade) "20. siɬʔúpnekst" https://lingweb.eva.mpg.de/channumerals/Thompson.htm; IPA: stated transcription; row keeps the accent in surface only (one péyeʔ /pejeʔ/)
     zh_han: ["二十", "ńǝś ɡjǝp"],  // StarLing database bigchina (S. Starostin), characters 二 and 十 "二 Eastern Han Chinese: ńǝś, English meaning: two; 十 Eastern Han Chinese: gjǝp, English meaning: be ten" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han readings joined, written exactly like the row's n99 九十九 'kǝ́w ɡjǝp kǝ́w' (十 = ɡjǝp)
+    vi_nom: ["𠄩𨒒", "haːj˧ mɨəj˧"],  // English Wiktionary 'hai' and 'mươi' (Vietnamese), headword chữ Nôm lists "hai: {{vi-pos|numeral|𠄩, 咍, 台}}; mươi: {{vi-noun|邁, 𨒒, 𱑕, 辻, 𨑮}}" https://en.wiktionary.org/wiki/hai; IPA: Mirrors the vi row's hai mươi haːj˧ mɨəj˧. 𨒒 for mươi is the character the row already uses in 𠃩𨒒𠃩
   },
 };

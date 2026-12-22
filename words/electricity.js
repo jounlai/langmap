@@ -463,6 +463,7 @@ WORDS.electricity = {
     ie: "amber",
     vo: "amber",
     tlh: "plain",
+    el_kath: "amber",
   },
   family2: {
     am: "flow",
@@ -896,6 +897,7 @@ WORDS.electricity = {
         ie: "loan",
         vo: "loan",
         tlh: "plain",
+        el_kath: "loan",
       },
       family2: {
         de: "shift",
@@ -1325,6 +1327,7 @@ WORDS.electricity = {
         ie: "elektr",
         vo: "elektr",
         tlh: "plain",
+        el_kath: "elektr",
       },
       family2: {
         am: "korent",
@@ -1758,5 +1761,6 @@ WORDS.electricity = {
     ie: ["electricitá", "elektritsiˈta"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue e) "ELECTRIC(AL) -- electric (-itá) [i.e. electricitá]" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_e; IPA: regular orthography; c before i = ts as in the row's cortice /korˈtitse/; written accent á marks final stress
     vo: ["lektin", "lekˈtin"],  // Wood, Dictionary of Volapük (1889), Volapük–English part; vo.wiktionary lektin (translation: en electricity) "Lektin : electricity. / English–Volapük part: Electricity: lektin; leflum." https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük regular orthography with final-syllable stress, as in the row's valik /vaˈlik/
     tlh: ["'ul", "ʔul"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-25-u), source KGT "'ul | n | electricity | [1] {KGT:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon regular orthography (' = ʔ as in the row's 'Iw /ʔɪw/)
+    el_kath: ["ἠλεκτρισμός", "ilektriˈzmos"],  // Greek Wiktionary ηλεκτρισμός (etymology after Λεξικό της Κοινής Νεοελληνικής) "ηλεκτρισμός < λόγιο δάνειο < γαλλ. électricité ή αγγλ. electricity < λατ. electricitas < electrum < ἤλεκτρον + -ισμός; ΔΦΑ i.lek.tɾiˈzmos" https://el.wiktionary.org/wiki/%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%B9%CF%83%CE%BC%CF%8C%CF%82; IPA: Wiktionary IPA i.lek.tɾiˈzmos, written with r and the stress mark as the row does (kaˈpnos, ʝeˈomilon); a learned (Katharevousa-register) coinage, polytonic spelling
   }
 };

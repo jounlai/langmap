@@ -625,6 +625,11 @@ WORDS.fog = {
     ja_kanbun: "kiri",
     ptrk: "tuman",
     pura: "plain",
+    gez: "plain",
+    prg: "plain",
+    p_sit: "wu",
+    xqa: "tuman",
+    zh_yuan: "kiri",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1215,5 +1220,10 @@ WORDS.fog = {
     ja_kanbun: ["霧", "kiɾi"],  // 精選版 日本国語大辞典 (kotobank) きり【霧】 "[初出の実例]「春山の霧に惑へる鶯もわれにまさりて物思はめやも」(出典：万葉集（８Ｃ後）一〇・一八九二) ... 「朝雨の 疑理 (キリ) に立たむぞ」(古事記（712）上・歌謡)" https://kotobank.jp/word/%E9%9C%A7-53566; IPA: Kun reading きり in the row's modern reading rule (雲 kɯmo, 鳥 toɾi: ら行 = ɾ)
     ptrk: ["*tuman", "tuman"],  // English Wiktionary Reconstruction:Proto-Turkic/tuman "# (Common Turkic) smoke # fog, mist, haze. Descendants: Chuvash тӑман, Old Turkic tuman, Kyrgyz/Altai/Yakut туман" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/tuman; IPA: Reconstruction letters read directly as in the row. Note: 'smoke' is the Common Turkic sense; the 'fog, mist' sense is listed separately and carried by Chuvash, Old Turkic and the Siberian rows
     pura: ["*čäke", "tʃæke"],  // English Wiktionary Reconstruction:Proto-Uralic/čäke, citing Aikio 2015 (Studies in Uralic Etymology IV, Linguistica Uralica 51:1) "# fog, mist. Descendants: Proto-Khanty *čǖɣ (Kazym šĭw, Surgut čiɣw ...); Proto-Samic *ciekë" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/%C4%8D%C3%A4ke; IPA: Row rule č = tʃ (*künče kyntʃe), ä = æ. Chosen over *sume 'fog, mist' (Uralonet 1576), which is found only in Saami, Finnic and Mordvinic; *čäke spans Saami and Ob-Ugric
+    gez: ["ጊሜ", "ɡiːmeː"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. gime "gime, (T) gum 'fog, cloud, dampness, mist, vapor'; gema 'be cloudy, be foggy' ... Amh. gum 'fog, mist'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel. i and e are written long as in the row's ጸሊም sˤalliːm and ነጌ naɡeː. It differs from the row's cloud ደመና
+    prg: ["kupsins", "ˈkupsins"],  // Lexibank IE-CoR, Old Prussian 'fog' (Elbing Vocabulary) "Old Prussian | fog | kupsins | EV" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Plain reading of the Elbing Vocabulary spelling with initial stress, as in the row's ˈdumis and ˈwupjan
+    p_sit: ["*r-məwk-s", "r-məwk-s"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/r-məwk-s, citing Matisoff STEDT PTB *(r-)maw = (r-)məw ⪤ *r/s-muːk; LaPolla 1987; Coblin 1986 "# fog, cloud, mist # sky, heaven ... Old Chinese 霧 *kə.mok-s (B-S) 'fog, mist'; Tibetan རྨུགས་པ 'dense fog'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/r-məwk-s; IPA: Reconstruction notation with the prefix hyphen kept, as in the row's *m-kul /m-kul. It differs from the row's cloud *kuw
+    xqa: ["tumān", "tumaːn"],  // English Wiktionary Module:Swadesh/data/xqa, no. 161 'fog' "m[161] = {{term = "تُمانْ", tr = "tumān"}, {term = "بُوسْ", tr = "būs"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Macron = length as in the row. The first-listed form is used
+    zh_yuan: ["霧", "ʋu"],  // 中原音韻 (1324) table, 寧繼福 reconstruction column (MCPDict/ytenx) "小韻 務 | 字 霧 | 聲母 微 | 韻母 魚模合 | 聲調 去 | 楊耐思 vu | 寧繼福 ʋu" https://ytenx.org/trngyan/dzih/霧; IPA: 寧繼福 column. The 微 initial is written ʋ as in the row's 尾 ʋui and 萬福 ʋan fu
   }
 };

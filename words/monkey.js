@@ -829,6 +829,8 @@ WORDS.monkey = {
     teo: "plain",
     djr: "plain",
     zh_han: "hou",
+    kaw: "plain",
+    egy_dem: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1616,5 +1618,7 @@ WORDS.monkey = {
     teo: ["edokolet", "edokolet"],  // Kitching 1915, Handbook of the Ateso Language "edokolet, -eni, s., monkey"; IPA: regular orthography as in the row
     djr: ["maŋgi", "maŋɡi"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search "maŋgi monkey" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
     zh_han: ["猴", "gwā"],  // StarLing database bigchina, character 猴 "Character: 猴 ... Western Han Chinese: gwā; Eastern Han Chinese: gwā ... English meaning: monkey [LZ]" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=猴; IPA: StarLing Eastern Han reading (row field); [LZ] = attested from Late Zhou, so current in Han
+    kaw: ["ꦏꦼꦫ", "kəra"],  // ACD (lexibank acd) Old Javanese, source zoetmulder1982 "kaw kəra | monkey | zoetmulder1982" https://acd.clld.org/; IPA: ĕ = ə written with pepet ꦼ as the row's ꦥꦼꦤꦸꦃ pənuh
+    egy_dem: ["ꜥꜥn", "eːn"],  // Coptic Dictionary Online C792 ⲏⲛ, etymology field (TLA Demotic lemma d886) "ⲏⲛ; egy_lemma jꜥnꜥ, demo_lemma 'ꜥꜥn(j)' d886, english 'baboon'" https://coptic-dictionary.org/entry/C792; IPA: Coptic reflex ⲏⲛ, the cop row's monkey cell /eːn/
   },
 };

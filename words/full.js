@@ -586,6 +586,10 @@ WORDS.full = {
     ave: "plhnos",
     sog: "plhnos",
     p_dra: "plain",
+    kho: "plhnos",
+    hit: "plain",
+    ja_edo: "plain",
+    ja_chu: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1129,5 +1133,9 @@ WORDS.full = {
     ave: ["𐬞𐬆𐬭𐬆𐬥𐬀", "pərəna"],  // IE-CoR (Heggarty et al.), Avestan: Younger, meaning 'full' "Avestan: Younger | full | pərəna | pərna | 𐬞𐬆𐬭𐬆𐬥𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration style (𐬆 = ə as in the row's 𐬨𐬆𐬭𐬆𐬖𐬀 mərəɣa); native script from the source
     sog: ["pwrny", "purni"],  // IE-CoR (Heggarty et al.), Sogdian, meaning 'full' "Sogdian | full | purni | pu˞ni | pwrny | rhotacised vowel" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR normalized reading purni (the row writes plain segments, without the rhotic-vowel diacritic)
     p_dra: ["*niṯ-", "niʈ"],  // English Wiktionary Reconstruction:Proto-Dravidian/niṯ-, citing Krishnamurti (DL) and DED 3682 "*niṯ- verb: to be full. Descendants: Tamil நிறை (niṟai), Malayalam നിറയുക (niṟayuka). References: R:dra:DL; R:dra:DED|3682" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/niṯ-; IPA: Reconstruction notation; ṯ written ʈ following the row's only precedent (*mūnṯu muːnʈu); stem with hyphen as the row's *weḷ- weɭ
+    kho: ["𑀉𑀲𑁆𑀧𑀼𑀭𑁆𑀭", "uspura"],  // lexibank IE-CoR, Khotanese, meaning FULL "kho full uspurrä | phonemic uspurə" https://iecor.clld.org/; IPA: IE-CoR phonemic; rr and final ä handled as the row's 𑀅𑀭𑁆𑀭 ara (arrä)
+    hit: ["𒋗𒌋𒍑", "suːus"],  // lexibank IE-CoR, Hittite (language 80), meaning FULL, citing CHD P 657-660 "hit full šūu- / šūuau̯- | native šu-u-uš | Cf. CHD P 657-660 s.v. šūu-, šū- 'full'" https://iecor.clld.org/; IPA: row reads š as s and ū as uː (𒄷𒌋𒈠𒀭𒍝 xuːmants)
+    ja_edo: ["一杯", "ippai"],  // 精選版 日本国語大辞典 (kotobank) いっ‐ぱい【一杯】 "[2] 副詞 ① 一定の容器や場所などに物が十分に満ちているさま ; [3](イ) 糸桜腹いっぱひに咲にけり (俳諧・猿蓑 1691)" https://kotobank.jp/word/%E4%B8%80%E6%9D%AF-434512; IPA: same reading as the ja row 一杯 ippai
+    ja_chu: ["一杯", "ippai"],  // 精選版 日本国語大辞典 (kotobank) いっ‐ぱい【一杯】 "[2] 副詞 ① 一定の容器や場所などに物が十分に満ちているさま。[初出の実例] 康頼宝物集(1179頃) ... 手洗に一ぱい有けると ; 知と思ふ気が胸中に一杯ををうぞ (足利本論語抄 16C)" https://kotobank.jp/word/%E4%B8%80%E6%9D%AF-434512; IPA: reading ippai (no ɸ/h issue in this word)
   }
 };

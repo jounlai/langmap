@@ -749,6 +749,7 @@ WORDS.earthquake = {
     dtp_kzj: "earth",
     tao: "plain",
     zh_han: "earth",
+    gez: "shake",
   },
   family2: {
     ar_lb: "zalzala",
@@ -1446,5 +1447,6 @@ WORDS.earthquake = {
     dtp_kzj: ["koguzuan do tanaʼ", "koɡuzuan do tanaʔ"],  // SIL Webonary Kadazan dictionary, under guzu' "koguzuan do tana' guzu' earthquake gempa bumi, gegaran bumi" https://www.webonary.org/kadazan/; IPA: Regular orthography; ʼ = ʔ as in the row
     tao: ["kanini", "kanini"],  // 原住民族語言線上詞典, 雅美語 "kanini | root kanini | 地震"; IPA: regular orthography
     zh_han: ["地震", "lheh ćǝnh"],  // StarLing Chinese characters database (Starostin), Eastern Han readings of 地 and 震; 地震 is the term used in Han historiography (漢書·五行志) "地 Eastern Han Chinese: lheh, English meaning: earth; 震 Eastern Han Chinese: ćǝnh, English meaning: to shake; Russian meaning 2) землетрясение" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E9%9C%87; IPA: Starostin Eastern Han readings joined with a space like the row's compounds
+    gez: ["ድልቅልቅ", "dələqləq"],  // Leslau, Comparative Dictionary of Geʿez (1987), root dlqlq "dələqləq 'shaking (n), violent agitation, rattling, trembling, quaking, tumult, uproar, commotion, tempest, earthquake'; Te. dolaglaq 'earthquake', Tna. dalaglaq 'earthquake'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel (6th order = ə, q as in the row's ምሥራቅ məsraːq). Note that the noun also covers general 'shaking, tumult'
   },
 };

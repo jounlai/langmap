@@ -594,6 +594,10 @@ WORDS.wash = {
     pmh: "dhauvati",
     xng: "ugiya",
     cmg: "ugiya",
+    kho: "plain",
+    zh_yuan: "xi",
+    egy_dem: "plain",
+    tpn: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1156,5 +1160,9 @@ WORDS.wash = {
     pmh: ["धोअ", "dʱoːa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 492 (DSAL) "धोअ dhōa सक धाव् धोना, शुद्ध करना, पखारना। धोएज्जा (आचा)। वकृ. धोयंत (सुपा ८५); धोव = धोअ, धोवइ (स १५७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=धोअ&searchhws=yes; IPA: Verb stem as in the row; dh = dʱ, o long
     xng: ["ᠤᠭᠢᠶᠠ", "ukija"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *ug- Meaning: to wash; Written Mongolian: ugija-, uguɣa- (L 865: ugija-, ukija-, uɣa-); Middle Mongolian: ukija- (SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=to%20wash&method_meaning=substring; IPA: Script after Lessing's ugija-; IPA from the Secret History form ukija- (row writes Middle Mongol pronunciation, e.g. ᠰᠢᠪᠠᠭᠤᠨ /ʃibaun/)
     cmg: ["ᠤᠭᠠ-", "uɣa-"],  // en.Wiktionary угаах (Mongolian, script spelling ᠤᠭᠠᠬᠤ); StarLing monget (Lessing 865 uɣa-) "угаах {{mn-verb|ᠤᠭᠠᠬᠤ}} # to wash. From Proto-Mongolic *ugiya-; StarLing: Written Mongolian ugija-, uguɣa- (L 865: ugija-, ukija-, uɣa-)" IPA: Stem of ᠤᠭᠠᠬᠤ with hyphen, γ = ɣ as in the row's ᠤᠭᠤ- /uɣu-/
+    kho: ["𑀬𑁆𑀲𑀦𑀸𑀚", "zənaːdʒa"],  // lexibank IE-CoR, Khotanese, meaning WASH "kho wash ysänājä | phonemic zənaːd͜ʒə | stem ysänāj- beside ysänāh-; past ysänautta-" https://iecor.clld.org/; IPA: IE-CoR phonemic; ys = z as the row's 𑀬𑁆𑀲𑀭 zəra; inner ä = ə, final ä = a per row
+    zh_yuan: ["洗", "si"],  // 韻典網 ytenx 中原音韻 (1324) 小韻 #282, 擬音 寧繼福 "洗 中原音韻第二百八十二小韻 聲母 心 韻母 齊微齊 聲調 上聲 擬音 寧繼福 si 字 洗 璽 枲 徙 屣" https://ytenx.org/trngyan/sieux/282/; IPA: Ning Jifu value; same character as och/zh_tang wash cells
+    egy_dem: ["jꜥ", "ejoː"],  // Coptic Dictionary Online C871 ⲉⲓⲱ, etymology field (TLA Demotic lemma d749) "ⲉⲓⲱ V 'wash'; egy_lemma jꜥi̯, demo_lemma 'jꜥ' d749, english 'to wash'" https://coptic-dictionary.org/entry/C871; IPA: row method: Coptic reflex ⲉⲓⲱ, written /ejoː/ in the cop row wash cell
+    tpn: ["eî", "ɛj"],  // English Wiktionary Old Tupi eî (kaikki extract), quoting Anchieta c. 1585 (Navarro ed. 2006) "eî verb :: to wash (to clean with water) [ˈɛj]; inherited from Proto-Tupi-Guarani *ej; Anchieta: 'He, my lord Jesus, with his blood washed me.'" https://en.wiktionary.org/wiki/e%C3%AE; IPA: Wiktionary [ˈɛj]; monosyllable without stress mark as the row's ʼu /ʔu
   }
 };

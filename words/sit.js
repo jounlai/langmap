@@ -687,6 +687,12 @@ WORDS.sit = {
     ssf: "plain",
     pban: "jikada",
     cmg: "plain",
+    ptai: "nang",
+    kaw: "plain",
+    kho: "plain",
+    ja_edo: "plain",
+    vi_nom: "nguj",
+    egy_dem: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1345,5 +1351,11 @@ WORDS.sit = {
     ssf: ["milhungqu", "miɬuŋqu"],  // ABVD, Thao B96 (Blust) "to sit: mi-lhuŋqu"; IPA: lh = ɬ as row (talhum /taɬum); ŋ written ng (unglai /uŋlai)
     pban: ["*-jìkada", "-jìkada"],  // English Wiktionary Reconstruction:Proto-Bantu/-jìkada (via kaikki.org) "*-jìkada (infinitive *kʊ̀jìkada): to dwell; to be; to sit; to stay. *-jìka 'to go down, to come down' + *-ada" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-jìkada; IPA: Reconstruction notation as the row writes verbs (*-dáada)
     cmg: ["ᠰᠠᠭᠤ-", "saɣu-"],  // English Wiktionary суух (Mongolian), giving the Mongolian-script spelling ᠰᠠᠭᠤᠬᠤ "суух — to sit; to perch; to reside. Kalmyk cognate from Proto-Mongolic *saxu-" IPA: Transliteration saɣu- with the row's verb-stem hyphen and ɣ for back ᠭ (ᠤᠭᠤ- uɣu-)
+    ptai: ["*naŋ", "naŋ"],  // lexibank ABVD Proto-Tai (language 698, Pittayaporn 2009) "ptai 51_tosit *naŋ B" https://abvd.eva.mpg.de/austronesian/language.php?id=698; IPA: reconstruction notation, tone letter dropped per row convention
+    kaw: ["ꦭꦸꦁꦒꦸꦃ", "luŋɡuh"],  // English Wiktionary Old Javanese luṅguh (kaikki extract); ABVD Old Javanese 51_tosit luŋguh "luṅguh verb :: to sit :: /ˈluŋɡuh/ ; ABVD 290 51_tosit luŋguh" https://en.wiktionary.org/wiki/luṅguh; IPA: Wiktionary /ˈluŋɡuh/ (stress dropped as in row); ṅ before g written with cecak ꦁ as the row's ꦄꦒꦼꦁ
+    kho: ["𑀆𑀲𑁆𑀢𑁂", "aːste"],  // lexibank IE-CoR, Khotanese, meaning SIT "kho sit āste | phonemic aːste | Stem āh-, past āsta-" https://iecor.clld.org/; IPA: IE-CoR phonemic form aːste
+    ja_edo: ["坐る", "sɯwaɾɯ"],  // 精選版 日本国語大辞典 (kotobank) すわ・る【坐・座・据】 "① 膝を折りまげて席につく。席に腰をおろす。[初出] 天草本平家(1592) vorisuuatte ; ② ... こふきっとすはって、お膝に手をついて待っております (浄瑠璃・伽羅先代萩 1785)" https://kotobank.jp/word/%E5%9D%90%E3%82%8B-2054150; IPA: Edo reading suwaru, written with ɯ and ɾ as the row's 噛む kamɯ
+    vi_nom: ["𡎢", "ŋoj˨˩"],  // English Wiktionary, Vietnamese ngồi, headword chữ Nôm list "{{vi-verb|外, 坐, 𱖗, 𡎢, 𫮋, 𡎥, 𡎦, ... 𡓮}} # to sit" https://en.wiktionary.org/wiki/ng%E1%BB%93i; IPA: same Hanoi IPA as the vi row's ngồi /ŋoj˨˩/; 𡎢 (土+外) chosen as the dedicated Nôm character rather than the borrowed 外/坐
+    egy_dem: ["ḥmsj", "hmoːs"],  // Coptic Dictionary Online C6649 ϩⲙⲟⲟⲥ, etymology field (TLA Demotic lemma d4096) "ϩⲙⲟⲟⲥ; egy_lemma ḥmsi̯, demo_lemma 'ḥmsj' d4096, english 'to sit; to sit down; to occupy'" https://coptic-dictionary.org/entry/C6649; IPA: Coptic reflex ϩⲙⲟⲟⲥ, written /hmoːs/ in the cop row sit cell
   }
 };

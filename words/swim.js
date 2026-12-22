@@ -573,6 +573,11 @@ WORDS.swim = {
     aau: "plain",
     vi_mid: "plain",
     cmg: "plain",
+    ptai: "plain",
+    p_aav: "plain",
+    kaw: "plain",
+    pmng: "plain",
+    p_kor: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1111,5 +1116,10 @@ WORDS.swim = {
     aau: ["heyh", "hejh"],  // SIL PNG Abau dictionary (Webonary, abau) "heyh v swim. Hiykwe hu-aw heyh kie. He swam downstream through the water."; IPA: The row's rule y→j
     vi_mid: ["lội", "loj˧˨ʔ"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "lội: nadar: nato, as. đi lội: passar a nado: transnatare"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row-regular: ôi = oj (tôi toj˧), nặng tone ˧˨ʔ (mẹ mɛ˧˨ʔ)
     cmg: ["ᠰᠡᠯᠢ-", "seli-"],  // English Wiktionary, Mongolian сэлэх (Mongolian-script spelling ᠰᠡᠯᠢᠬᠦ) "{{mn-verb|ᠰᠡᠯᠢᠬᠦ}} # to swim (of animals, humans) # to row" IPA: Verb stem with hyphen as the row's ᠢᠷᠡ- ire-, ᠰᠢᠲᠠ- ʃita-; script transliteration
+    ptai: ["*loːj", "loːj"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, language 698, form 698-9_toswim-1 "Proto-Tai | 9_toswim | *lo:j A" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA; tone A dropped as in the row
+    p_aav: ["*loːj", "loːj"],  // lexibank ABVD Proto-Austroasiatic, language 1561, form 1561-9_toswim-1 "Proto-Austroasiatic | 9_toswim | *loːj" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA
+    kaw: ["ꦭꦁꦲꦸꦪ꧀", "laŋhuj"],  // lexibank ABVD Old Javanese (language 290, Zoetmulder-based list), form 290-9_toswim-1 "Old Javanese | 9_toswim | laŋhuy" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Old Javanese transliteration read regularly (ŋ, y=j); the Javanese-script spelling is a transliteration, as the row notes for its other Latin-sourced cells
+    pmng: ["*humba-", "humba"],  // StarLing Mongolian etymology (monget, EDAL), citing L 874 "Proto-Mongolian: *humba- Meaning: to walk submerging into water (snow, grass); to swim, bathe Russian meaning: ... плавать, купаться Written Mongolian: umba-, ombu- (L 874)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=swim&method_meaning=substring; IPA: Reconstruction letters as IPA; initial *h- as in the row's *huxula, *hodun; verb stem with hyphen as the row's *ire-
+    p_kor: ["*həi-", "həi"],  // StarLing Korean etymology (koret, EDAL) "Proto-Korean: *hǝ̀i- Meaning: to swim Russian meaning: плавать Modern Korean: hē-, hejǝm-čhi- Middle Korean: hǝ̀i-, hǝ̀i-jòm-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=swim&method_meaning=substring; IPA: Accent dropped, ǝ written ə as in the row
   }
 };

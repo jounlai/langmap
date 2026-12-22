@@ -861,6 +861,10 @@ WORDS.woman = {
     xng: "plain",
     psem: "antat",
     sog: "plain",
+    kho: "plain",
+    pmng: "plain",
+    egy_dem: "plain",
+    xqa: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1697,5 +1701,9 @@ WORDS.woman = {
     xng: ["ᠡᠮᠡ", "eme"],  // StarLing Mongolic etymological database, Proto-Mongolian *eme "*eme Meaning: 1 woman 2 wife ... Middle Mongolian: eme 1, emege (HY 29), emegu'un 2 (HY 30, SH), emä (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=woman; IPA: Transliteration eme read directly, as the row's mother ᠡᠭᠡ eke
     psem: ["*ʔanṯ-at-", "ʔanθat"],  // StarLing Semitic etymology (Militarev & Kogan), no. 3100 "Proto-Semitic: *ʔant_-at- Meaning: woman. Ugaritic: ʔat_t; Phoenician: ʔšt; Hebrew: ʔiššā; Syrian Aramaic: ʔi(n)tǝt-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fsemham%2fsemet&table=0&text_meaning=woman; IPA: Row convention: ṯ = θ, hyphenated stem, as the row's own *ʔanṯ-at- /ʔanθat (wife)
     sog: ["ʾync", "iːntʃ"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'woman' "inč | iːnt͜ʃ | ʾync" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic (tie bar dropped as the row's pcs- patʃas)
+    kho: ["𑀲𑁆𑀢𑁆𑀭𑀻𑀬", "striːja"],  // Lexibank IE-CoR, Khotanese, meaning 'woman' "Khotanese | woman | strīya | segments stɾiːjɐ, phonemic stɾiːi̯a" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; r written as r like the row's 𑀤𑀭𑁂 drai. This is a different word from the row's wife 𑀦𑀸𑀭𑀸 nārā
+    pmng: ["*eme", "eme"],  // StarLing Mongolic etymology database (EDAL), Proto-Mongolian *eme "Proto-Mongolian: *eme Meaning: 1 woman 2 wife | Written Mongolian: eme 1 (L 311) Middle Mongolian: eme" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=woman&method_meaning=substring; IPA: Reconstruction notation as in the row (*eke /eke)
+    egy_dem: ["sḥm.t", "shime"],  // Coptic Dictionary Online (TLA) C3986 ⲥϩⲓⲙⲉ, etymology field (TLA Demotic lemma d5458) "ⲥϩⲓⲙⲉ N 'woman; wife; female'; etym: egy_lemma 'z.t-ḥm.t', demo_lemma 'sḥm.t' d5458, english 'woman', german 'Frau; weibliche Person'" https://coptic-dictionary.org/details/C3986.json; IPA: Coptic reflex ⲥϩⲓⲙⲉ, written as the cop row's woman cell shime
+    xqa: ["urāɣūt", "uraːɣuːt"],  // English Wiktionary Module:Swadesh/data/xqa, no. 36 'woman' "m[36] = {{term = "اُراغُوتْ", tr = "urāɣūt"}, {term = "اِشٖلارْ", tr = "išīlēr"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Macron = length as in the row's bēr- /beːr. The first-listed form is used
   }
 };

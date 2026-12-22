@@ -684,6 +684,10 @@ WORDS.skin = {
     ja_kanbun: "plain",
     pmh: "carma",
     xng: "plain",
+    kaw: "kulit",
+    kho: "carma",
+    prg: "kewhtis",
+    egy_dem: "plain",
   },
   family2: {
     tr: "teri",
@@ -1336,5 +1340,9 @@ WORDS.skin = {
     ja_kanbun: ["皮", "kawa"],  // 普及版 字通 (kotobank) 「皮」 古辞書の訓; デジタル大辞泉 漢字項目 "[字訓] かわ … [古辞書の訓]〔和名抄〕皮 加波（かは）〔名義抄〕皮 カハ・アラカハ; ［訓］かわ … 動植物の体表をおおう組織" https://kotobank.jp/word/皮; IPA: Kun reading かわ in modern pronunciation, the row's rule (骨 hone, 熊 kɯma)
     pmh: ["चम्म", "tʃamːa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 319 (DSAL) "चम्म camma न धर्मन् [=चर्मन्] छाल, त्वक्, चमड़ा, खाल (हे १, ३२; स्वप्न ७०)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=चम्म&searchhws=yes; IPA: c = tʃ as in चीण /tʃiːɳa/; mm = mː
     xng: ["ᠠᠷᠠᠰᠤᠨ", "arasun"],  // StarLing Mongolic etymology database (monget, EDAL); en.Wiktionary арьс "Proto-Mongolian: *ar[a]-su Meaning: skin; Written Mongolian: arasu(n) (L 49); Middle Mongolian: arasun (HY 15, SH), arāṣu (IM 432), arasun (MA 104)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=skin&method_meaning=substring; IPA: Middle Mongol form arasun read directly, row style (ᠴᠢᠰᠤᠨ /tʃisun/)
+    kaw: ["ꦏꦸꦭꦶꦠ꧀", "kulit"],  // English Wiktionary Old Javanese kulit (kaikki extract); ABVD Old Javanese (language 290) 12_skin kulit "kulit noun :: skin (outer covering of the body of a person) | leather | shell ; ABVD 290 12_skin kulit" https://en.wiktionary.org/wiki/kulit; IPA: regular Old Javanese spelling as the row's other Latin-sourced cells (no special letters)
+    kho: ["𑀢𑁆𑀘𑀸𑀭𑁆𑀫", "tsaːrma"],  // lexibank IE-CoR, Khotanese, meaning SKIN "kho skin tcārma | phonemic t͜saːrma | Stem tcārman-" https://iecor.clld.org/; IPA: IE-CoR phonemic; tc = 𑀢𑁆𑀘 ts as the row's 𑀊𑀢𑁆𑀘 uːtsa
+    prg: ["keuto", "ˈkeuto"],  // lexibank IE-CoR, Old Prussian (language 108, data T. Pronk), meaning SKIN (Elbing Vocabulary) "prg skin keuto" https://iecor.clld.org/; IPA: plain reading of the Elbing spelling with initial stress, as the row's paute ˈpaute
+    egy_dem: ["ꜣnm", "anom"],  // Coptic Dictionary Online C138 ⲁⲛⲟⲙ (CD 12a; KoptHWb 8), etymology field (TLA Demotic lemma d124) "ⲁⲛⲟⲙ (B) N 'skin'; egy_lemma jnm, demo_lemma 'ꜣnm(m)' d124, english 'skin (of a man); hide (of an animal); skin color'" https://coptic-dictionary.org/entry/C138; IPA: Coptic reflex ⲁⲛⲟⲙ read by the cop row's letter rules (ⲁ a, ⲟ o)
   }
 };

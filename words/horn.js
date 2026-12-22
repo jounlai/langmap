@@ -642,6 +642,12 @@ WORDS.horn = {
     yuy: "eber",
     it_dan: "kerh",
     es_sgl: "kerh",
+    pmng: "eber",
+    p_kor: "spul",
+    p_ine: "kerh",
+    xqa: "bunur",
+    gez: "qarn",
+    bzg: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1261,5 +1267,11 @@ WORDS.horn = {
     yuy: ["ewer", "ewer"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | horn (n.) | ewer" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
     it_dan: ["corno", "ˈkɔrno"],  // Dante, Divina Commedia, Purgatorio XXXII.143–144 (Project Gutenberg #1000); en.wiktionary corno (Italian) ""Le prime eran cornute come bue, / ma le quattro un sol corno avean per fronte" (Purg. XXXII); also "come face le corna la lumaccia" (Inf. XXV). Wiktionary: corno {{it-pr|còrno}} horn, antler (of an animal)" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Wiktionary pronunciation còrno (open o), as the row writes open vowels (vento ˈvɛnto)
     es_sgl: ["cuerno", "ˈkweɾno"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 ""Llegó el cabrero, y, asiéndola de los cuernos, como si fuera capaz de discurso" (the goat); "el cabrero dio dos palmadas sobre el lomo a la cabra, que por los cuernos..."" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular spelling: ue = we, r = ɾ before consonant as in the row (madre ˈmaðɾe)
+    pmng: ["*eber", "eber"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolian etymology (monget), citing L 286 "Proto-Mongolian: *eber Meaning: horn Russian meaning: рог Written Mongolian: eber (L 286) Middle Mongolian: eber (HY 15, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=horn&method_meaning=substring; IPA: Reconstruction letters as IPA, as in the row
+    p_kor: ["*spɨr", "spɨr"],  // StarLing Korean etymology (koret, EDAL), citing Nam 274, KED 832 "Proto-Korean: *s-pɨ́r Meaning: horn Russian meaning: рог Modern Korean: p:ul Middle Korean: spɨ́r" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=horn&method_meaning=substring; IPA: Accent and hyphen dropped as in the row (*kui, *spyə)
+    p_ine: ["*ḱerh₂-", "ḱerh₂"],  // English Wiktionary Reconstruction:Proto-Indo-European/ḱerh₂- (refs IEW 574 ¹k̑er-, Nussbaum 1986 Head and Horn in Indo-European, Kloekhorst 2008) "Root # head, top # horn ... Alternative reconstructions: *ḱer- (IEW 574; Nussbaum 1986)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ḱerh₂-; IPA: Reconstruction notation kept in IPA (ḱ, h₂) as the row's *h₁wers- /h₁wers
+    xqa: ["müŋüz", "myŋyz"],  // English Wiktionary Module:Swadesh/data/xqa no. 68 "m[68] = {{term = "مُنْكُزْ", tr = "müŋüz"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ü = y as the row's süŋük /syŋyk/
+    gez: ["ቀርን", "qarn"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. qarana / qarn "qarn (pl. ʾaqrənt) 'horn, trumpet, tip, point, (K) symbol of power, might'; (qarna nage 'ivory, elephant tusk') ... Semitic: Ar. qarn 'horn'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau's transliteration; ቀ = q as the row's ቀይሕ /qajjəħ/ and ወርቅ /warq/
+    bzg: ["bag", "baɡ"],  // Happart, Dictionary of the Favorlang Dialect of the Formosan Language, tr. W. H. Medhurst (Batavia 1840), archive.org dictionaryfavor00happgoog (OCR) "Bag, horns; figuratively, a buck ... / Bag, horns, a deer." https://archive.org/details/dictionaryfavor00happgoog; IPA: Row's reading of Happart's spelling, g = ɡ as the row's bog /boɡ/
   }
 };

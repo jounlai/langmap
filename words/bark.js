@@ -545,6 +545,7 @@ WORDS.bark = {
     tsi: "plain",
     sms: "plain",
     eve: "plain",
+    kaw: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1049,5 +1050,6 @@ WORDS.bark = {
     tsi: ["maas", "maːs"],  // IDS Tsimshian via lexibank/ids "bark | maas, maasagan" https://github.com/lexibank/ids; IPA: IDS phonemic; doubled vowel = long as in the row (haas /haːs)
     sms: ["kõrr", "ˈkərːɐ"],  // NorthEuraLex (Dellert 2020) Skolt Sami "114_bark (of tree): kõrr /kərːɐ/, pärkk"; IPA: NorthEuraLex IPA
     eve: ["урта", "urta"],  // en.wiktionary 'урта' (Even) "урта noun 'bark'" IPA: regular Even Cyrillic
+    kaw: ["ꦏꦸꦭꦶꦠ꧀", "kulit"],  // Zoetmulder, Old Javanese–English Dictionary, via SEAlang OJED, entry 918:10 "kulit 918:10 bark, skin, shell; makulit 'with bark'; kinulit 'to peel, shell'" http://sealang.net/ojed/; IPA: Transliteration read by the row's letter values
   }
 };

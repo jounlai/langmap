@@ -953,6 +953,7 @@ WORDS.thousand = {
     ers: "plain",
     nuf: "plain",
     zh_han: "qian",
+    pmng: "minkan",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1858,5 +1859,6 @@ WORDS.thousand = {
     ers: ["hpu", "hpu˥˥"],  // Sun 1991 via lexibank suntb, Ersu, 千 thousand "Ersu | thousand (千) | hpu⁵⁵(htu⁵⁵)" https://github.com/lexibank/suntb; IPA: Source transcription (preaspirated h kept as row does in htʃotʂɛ); variant htu⁵⁵ also given
     nuf: ["ɕi35", "ɕi˧˥"],  // Sun 1991 via lexibank suntb, Nusu (Bijiang), 千 "BijiangNusu | thousand (千) | ɕi³⁵; tu³⁵" https://github.com/lexibank/suntb; IPA: Source transcription, row style; the list also gives tu³⁵ as a second form
     zh_han: ["千", "shiǝ̄n"],  // StarLing bigchina, character 千, Eastern Han reading "Character: 千 ... Western Han Chinese: shjǝ̄n Eastern Han Chinese: shiǝ̄n ... English meaning: be a thousand" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading as in the row
+    pmng: ["*miŋgan", "miŋɡan"],  // StarLing Mongolic etymology database (EDAL), Proto-Mongolian *miŋgan "Proto-Mongolian: *miŋgan Meaning: thousand | Written Mongolian: miŋɣa(n) (L 539) Middle Mongolian: minga..." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=thousand&method_meaning=substring; IPA: Reconstruction notation; g written ɡ as in the row (*gal /ɡal)
   },
 };

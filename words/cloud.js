@@ -762,6 +762,7 @@ WORDS.cloud = {
     pyu: "plain",
     vi_mid: "rmil",
     sog: "plain",
+    p_ryu: "kumo",
   },
   family2: {
     ar: "ghaym",
@@ -1506,5 +1507,6 @@ WORDS.cloud = {
     pyu: ["kutrem", "kuʈəm"],  // 原住民族語言線上詞典 卑南語 (南王卑南語) "南王卑南語 kutrem 雲" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (tr = ʈ, e = ə: tremekel /ʈəməkəɭ)
     vi_mid: ["mây", "məj˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR of facsimile) "[mây]: nuvem: nubes; đám mây: nubis pars; mây phủ: protegit nubes" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: â = ə, y = j (row mầy məj˨˩, cây kəj˧), level tone ˧
     sog: ["pryby", "pariːβeː"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'cloud' "parīβē | pariːβeː | pryby | < *pari-abr- (?)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; surface is IE-CoR's script transliteration as the row's big mzyx from the same source
+    p_ryu: ["*kumo", "kumo"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/kumo, citing Thorpe 1983 pp. 272–273 "*kumo noun: cloud. From Proto-Japonic *kumo … Miyako, Yaeyama fumu, Yonaguni nmu … Thorpe, Maner Lawton (1983), Ryūkyūan Language History, pages 272-273" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/kumo; IPA: Reconstruction letters as IPA, as the row's *midu /midu
   }
 };

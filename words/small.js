@@ -707,6 +707,8 @@ WORDS.small = {
     cmg: "plain",
     ave: "plain",
     sog: "plain",
+    kho: "plain",
+    ptai: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1386,5 +1388,7 @@ WORDS.small = {
     cmg: ["ᠦᠴᠦᠬᠡᠨ", "ytʃyken"],  // StarLing Mongolic etymological database, Proto-Mongolian *öčü-; Lessing p. 629 "*öčü- Meaning: small, little ... Written Mongolian: öčüken, üčüken (L 629)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=small; IPA: Transliteration üčüken: ü = y, č = tʃ (row tʃisun, tʃikin), k = k
     ave: ["𐬐𐬀𐬯𐬎", "kasu"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'small' "kasu | kasu | kasu | 𐬐𐬀𐬯𐬎 | Gen. sg. kasə̄uš" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic = transliteration
     sog: ["šnʾq", "ʃnaːk"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'small' "šnāk | ʃnaːk | šnʾq | reconstructed from M/S šnʾk" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
+    kho: ["𑀚𑁆𑀲𑁂𑀇𑀡", "dzeiɳa"],  // Lexibank IE-CoR, Khotanese, meaning 'small' "Khotanese | small | jseiʾṇa | segments dzɛiɳɐ, phonemic d͜zei̯ɳa | comment: "small, short, fine"; Tumšuq Saka tsänakai" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form. -eiṇa is written 𑁂𑀇𑀡 as in the row's blue 𑀆𑀱𑁆𑀱𑁂𑀇𑀡 aːʂeiɳa, and js = dz as in the row's five 𑀧𑀁𑀚𑁆𑀲 pandza. Note that the gloss also covers 'short, fine'
+    ptai: ["*noːj", "noːj"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai (language 698) "Proto-Tai | small | *no:j C" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation, tone letter dropped as in the row. Note: the Thai reflex น้อย leans toward 'little in amount'
   }
 };

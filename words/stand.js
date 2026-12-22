@@ -651,6 +651,9 @@ WORDS.stand = {
     he_mis: "plain",
     arc: "plain",
     es_sgl: "steh",
+    syc: "plain",
+    vi_nom: "plain",
+    p_hmx: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1259,5 +1262,8 @@ WORDS.stand = {
     he_mis: ["עומד", "ʕomed"],  // Mishnah, Berakhot 5:1 and Pirkei Avot 1:2 (Sefaria, vocalized text) "אֵין עוֹמְדִין לְהִתְפַּלֵּל אֶלָּא מִתּוֹךְ כֹּבֶד רֹאשׁ (Ber. 5:1); הָעוֹלָם עוֹמֵד (Avot 1:2)" https://www.sefaria.org/Mishnah_Berakhot.5.1; IPA: Vocalized participle עוֹמֵד; ע = ʕ as in the row (עוף ʕof)
     arc: ["קָם", "qaːm"],  // Comprehensive Aramaic Lexicon (CAL), lemma qwm V "qwm (a/u) vb. to rise; to stand; to last ... to stand, to be raised up — Common Aramaic; Dan 7:16 קִרְבֵת עַל־חַד מִן־קָאֲמַיָּא" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: G-stem 3ms perfect qām, the citation form the row uses for verbs (מִית miːθ, אֲתָא ʔaθaː)
     es_sgl: ["estar en pie", "esˈtaɾ en ˈpje"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "y, aunque él quisiera sentarse y ponerse en la silla, no podía sino estar en pie; Sentóse don Quijote, y quedábase Sancho en pie" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular orthography (like the modern es cell estar de pie /esˈtaɾ ðe ˈpje/, with the period preposition en)
+    syc: ["ܩܡ", "qaːm"],  // Comprehensive Aramaic Lexicon (CAL), lemma qwm (a/u) vb. "qwm (a/u) vb. to rise; to stand; to last … 2 to stand, to be raised up … P 2K13:21 ܘܩܡ ܥܠ ܪ̈ܓܠܘܗܝ … In Biblical Hebrew קום is "to arise, stand up" while "to stand, stop" is עמד. In Aramaic קום is used for both of these s" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: Pe'al 3ms perfect qām, cited like the row's other verbs (ܫܡܥ /ʃmaʕ, ܝܬܒ /ʔiθeβ); long ā written aː
+    vi_nom: ["𥪸", "ɗɨŋ˧˥"],  // English Wiktionary đứng (Vietnamese), headword chữ Nôm list "đứng (𥪸, 𨅸, 等, 頂) … to stand; IPA (Hà Nội) ʔɗɨŋ˧˦" https://en.wiktionary.org/wiki/đứng; IPA: First-listed Nôm as the row does (𦝄 lưng); IPA as the row writes sắc tone ˧˥ and ɗ (渃 nɨək˧˥)
+    p_hmx: ["*sjouˣ", "sjou"],  // Ratliff 2010, Hmong-Mien Language History, onset 2.28 PHM *sj- "2.28 *sj- PHM *sj- 1. light(weight) *-sji̯eu 2. to stand/get up *sjouX 3. 暑 warm *sji̯ouX" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Tone X → ˣ, dropped in IPA as the row's *douˣ /dou
   }
 };

@@ -606,6 +606,8 @@ WORDS.burn = {
     vi_mid: "plain",
     pban: "plain",
     fro: "ardeo",
+    vi_nom: "plain",
+    ptai: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1178,5 +1180,7 @@ WORDS.burn = {
     vi_mid: ["cháy", "caj˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "cháy: queimarse: comburi. cháy nhà: queimarse a casa: comburi domum" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ch = c (cha caː˧), ay = aj (tay taj˧), sắc ˧˥
     pban: ["*-dʊ̀ngʊda", "-dʊ̀nɡʊda"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 1225 "MAIN 1225 *dʊ̀ngʊd L (V) English: burn intr.; be hot — Regions 5: NW SW Ce NE SE; Zones 12: C E F G H J K L M N R S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=burn; IPA: Verb stem with final -a as the row's verbs; ng = nɡ as row *ìbɪ̀ngʊ̀ /ìbɪ̀nɡʊ̀
     fro: ["ardoir", "arˈdoi̯r"],  // English Wiktionary, Old French ardoir (alt. ardre, ardeir), with Béroul quotation "ardoir — (transitive) to burn (set on fire). Béroul, Tristan: 'Ardoir le veut premierement.'" https://en.wiktionary.org/wiki/ardoir; IPA: Row rule oi = oi̯ with final stress (savoir saˈvoi̯r, veoir vəˈoi̯r)
+    vi_nom: ["𪸔", "tɕaj˧˥"],  // English Wiktionary cháy (Vietnamese), headword chữ Nôm list "cháy (𪸔, 𤈜, 奵) … (intransitive) to burn, to become burnt; to blaze" https://en.wiktionary.org/wiki/cháy; IPA: First-listed Nôm; IPA identical to the vi row's cháy /tɕaj˧˥
+    ptai: ["*praw", "praw"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, 'to burn' *praw A "664 burn (intr.), to 665 burn (tr.), to … PT … *ʰmajC *prawA" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: No single verb for both senses: intransitive / transitive given as A / B; tone letters dropped; ʰ kept as the row's *ʰmoːk /ʰmoːk [verifier: ABVD (Pittayaporn) confirms *praw A for 'to burn'. I could not open the second form, intransitive *ʰmaj, in any source (PDF unreachable, no Wiktionary page). A ]
   }
 };

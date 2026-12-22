@@ -616,6 +616,10 @@ WORDS.dig = {
     slr: "karz",
     vi_mid: "daw",
     zh_han: "plain",
+    kaw: "plain",
+    xct: "plain",
+    egy: "plain",
+    egy_dem: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1200,5 +1204,9 @@ WORDS.dig = {
     slr: ["qazığusı", "qɑzɨʁusɨ"],  // en.wiktionary 'qazığusı' (Salar) "qazığusı verb 'to dig' /qɑzɨʁusɨ/, inherited from Proto-Turkic *kaŕ-" https://en.wiktionary.org/wiki/qazığusı; IPA: Wiktionary IPA
     vi_mid: ["đào", "ɗaːw˨˩"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "ĐÀO ĐẾT : Đào đất. Đào ao : Đào ao. Đào giống : Đào giếng." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: đ = ɗ (đen /ɗɛn˧/), ao = aːw (cao /kaːw˧/), huyền ˨˩
     zh_han: ["掘", "gwat"],  // StarLing bigchina, character 掘, Eastern Han reading "Character: 掘 ... Eastern Han Chinese: gwat ... English meaning: to dig through; Russian: рыть, копать" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading as in the row
+    kaw: ["ꦒꦭꦶ", "ɡali"],  // ABVD Old Javanese (language 290) "kaw 90_todig gali" https://abvd.eva.mpg.de/austronesian/language.php?id=290; IPA: regular spelling; g = ɡ as the row's ꦒꦸꦭꦸ ɡulu
+    xct: ["རྐོ", "rko"],  // lexibank sagartst (Old Tibetan, Huang 1992) and lexibank marrisonnaga (Written Tibetan, Marrison 1967) "OldTibetan 35_todig rko (r.k.o) Huang1992 ; WrittenTibetan 197_todig rko Marrison1967 (also bru)" https://github.com/lexibank/sagartst; IPA: row writes the Wylie letters as IPA (སྡོད sdod, གསོད ɡsod)
+    egy: ["𓆷𓄿𓂧𓀜", "ʃad"],  // English Wiktionary Egyptian šꜣd (kaikki extract) "šꜣd verb (head SA-A-d-A24, 3-lit) :: to dig out (a canal, a tomb, a well, etc.) | to dredge; modern Egyptological /ʃɑd/" https://en.wiktionary.org/wiki/%C5%A1%EA%9C%A3d; IPA: modern Egyptological reading, ꜣ = a as the row's 𓊪𓄿𓆓 padʒ
+    egy_dem: ["šqj", "ʃike"],  // Coptic Dictionary Online C5782 ϣⲓⲕⲉ 'dig', etymology field (TLA Demotic lemma dm1069) "ϣⲓⲕⲉ; egy_lemma šdi̯, demo_lemma 'šqj' dm1069, english '... dig; hollow out ...'" https://coptic-dictionary.org/entry/C5782; IPA: Coptic reflex ϣⲓⲕⲉ, written /ʃike/ in the cop row dig cell
   }
 };

@@ -756,6 +756,9 @@ WORDS.leaf = {
     ame: "plain",
     vi_mid: "sla",
     xng: "labci",
+    p_kor: "nip",
+    xqa: "yapurgak",
+    qwc: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1484,5 +1487,8 @@ WORDS.leaf = {
     ame: ["aspan", "aspan"],  // NorthPeruLex, Yanesha' "leaf: aspán"; IPA: IPA from source
     vi_mid: ["lá", "laː˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "lá: folha: folium"; translation: "LÁ : Lá cây."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row-regular: a = aː (cá kaː˧˥), sắc tone ˧˥
     xng: ["ᠨᠠᠪᠴᠢᠨ", "nabtʃin"],  // 華夷譯語 (Hua-Yi yiyu, 1389), 花木門, zh.wikisource ""葉＊ 納不陣" (variant table: 葉 納不陣 / 葉 納卜陳)" https://zh.wikisource.org/wiki/華夷譯語; IPA: Read from the Chinese transcription na-b-čin; n-final form as the row's other Middle Mongol nouns (ᠰᠢᠪᠠᠭᠤᠨ, ᠤᠰᠤᠨ)
+    p_kor: ["*nipʰ", "nipʰ"],  // StarLing Korean etymology (koret, EDAL), citing Nam 126 "Proto-Korean: *níph Meaning: leaf Russian meaning: лист Modern Korean: ip [iph] Middle Korean: níp (níph-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=leaf&method_meaning=substring; IPA: Accent dropped; aspirate ph written pʰ as the row's *pʰi (blood)
+    xqa: ["yapurğaq", "japurɣaq"],  // English Wiktionary Module:Swadesh/data/xqa no. 56 "m[56] = {{term = "يَبُرْغاقْ", tr = "yapurɣāq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: y = j, ɣ written ğ as the row's yağmur /jaɣmur/; length not marked, as most row cells
+    qwc: ["raphi", "ɾapʰi"],  // González Holguín 1608 (archive.org vocabulariodelal01gonz): 'Rappi yuyu. Hojas de hortaliza. rappi, hojas de árbol'; normalized spelling raphi 'leaf' per en.wiktionary raphi (alt. rapi) "Hachaprapin. La hoja del árbol (hachap rapin) / Rappi yuyu. Hojas de hortaliza; rappi, hojas de árbol / Rappimrapircuni. Deshojar el árbol" https://archive.org/details/vocabulariodelal01gonz; IPA: r = /ɾ/ as the row's qara /qaɾa/; Holguín's doubled pp normalized as the row normalizes his spellings (Vchpa → uchpa) [verifier: Holguín's entry is confirmed, but his doubled pp marks a laryngealized stop and does not reduce to plain p. The row normalizes Holguín to the standard Southern ]
   }
 };

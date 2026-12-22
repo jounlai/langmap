@@ -1214,6 +1214,7 @@ WORDS.bird = {
     egy_dem: "plain",
     har: "awp",
     men: "plain",
+    p_kor: "sae",
   },
   family2: {
     xh: "njuni",
@@ -2461,5 +2462,6 @@ WORDS.bird = {
     egy_dem: ["hꜥleṱ", "haleːt"],  // en.wiktionary Coptic 'ϩⲁⲗⲏⲧ', etymology (refs Černý 280, Crum 671–672, Vycichl 296) "From Demotic hꜥleṱ 'bird', from Demotic ḥl 'to fly' ... Pronunciation: IPA */haˈleːt/" https://en.wiktionary.org/wiki/ϩⲁⲗⲏⲧ; IPA: Coptic-based reconstruction */haˈleːt/, as the row gives Demotic words their Coptic pronunciation (ṯꜣw /teːu/)
     har: ["ūf", "uːf"],  // Rosetta Project, Harari Swadesh List (archive.org item rosettaproject_har_swadesh-1, file har.txt) "bird: ʔuːf" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: The source gives IPA ʔuːf. The row leaves out the onset glottal stop both in surface and IPA (the same list gives fire ʔiː\sat, but the row has isāt /isaːt), so surface ūf and IPA uːf. Cognate with Ge'ez ʿof 'bird'.
     men: ["ŋoni", "ŋoni"],  // Peace Corps, Mende Language Manual, revised ed. (1987), pronunciation notes (archive.org micro_IA41155169_0258) "[ŋ] … can occur in initial and final positions in Mende. For examples: ŋoni bird, ŋama blood"; IPA: manual's phonetic example; same ŋ spelling as the row's blood ŋama /ŋama
+    p_kor: ["*sai", "sai"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 295, KED 919 "Proto-Korean: *sāi Meaning: bird. Modern Korean: sǟ; Middle Korean: sāi" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=bird&method_meaning=substring; IPA: StarLing's macron marks the Middle Korean rising tone; tone marks dropped as the row's ear *kui (StarLing *kúi)
   },
 };

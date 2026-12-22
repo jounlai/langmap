@@ -765,6 +765,11 @@ WORDS.sky = {
     ja_kanbun: "tian",
     xng: "tangri",
     sog: "akasa",
+    zh_yuan: "tian",
+    p_tun: "plain",
+    p_aav: "plain",
+    p_hmx: "plain",
+    blc: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1503,5 +1508,10 @@ WORDS.sky = {
     ja_kanbun: ["天", "ame"],  // 普及版 字通 (kotobank), 天; デジタル大辞泉 漢字項目 "[字訓] あめ・そら ... [古辞書の訓] 〔名義抄〕天 アメ・ハルカナリ・タカシ; ［訓］ あめ あま １ 大空。" https://kotobank.jp/word/%E5%A4%A9; IPA: Kun あめ from 名義抄 and 字通, written with the row's modern kun-reading rule
     xng: ["ᠲᠩᠷᠢ", "teŋɡeri"],  // 華夷譯語 (Hua-Yi yiyu, 1389), 天文門, zh.wikisource; en.wiktionary тэнгэр etymology ""天 騰吉里(舌)"; Wiktionary: "cmg:ᠲᠩᠷᠢ<ts:teŋ[gä]ri> ... inh xng:ᠲᠩᠷᠢ<ts:teŋ[gä]ri>"" https://zh.wikisource.org/wiki/華夷譯語; IPA: Wiktionary's Middle Mongol transcription teŋgäri, written as the row writes e
     sog: ["ʾqʾc", "aːkaːtʃ"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'sky', lexeme 271-145-1 "271-145-1 | ākāč | phonemic aːkaːt͜ʃ | native ʾqʾc | difficult to choose between this word ('sky, atmosphere') and smʾn ('heaven', in M texts also 'sky')" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; affricate written tʃ as in the row (cšm tʃaʃm)
+    zh_yuan: ["天", "tʰiɛn"],  // 韻典網 ytenx, 中原音韻 (1324) 天小韻 "天 中原音韻天小韻 序號 3231 聲母 透 韻母 先天齊 韻部 先天 聲調 陰平" https://ytenx.org/trngyan/dzih/%E5%A4%A9/; IPA: 透 + 先天齊 read exactly as the row's existing 西天 si tʰiɛn (india cell)
+    p_tun: ["*buga", "buɡa"],  // English Wiktionary Reconstruction:Proto-Tungusic/buga (Benzing 1955 p. 24; TMS 1:100; SJV p. 289) "*buga noun: 1. place 2. earth, world, land 3. heaven, sky; proper noun *Buga, the main deity of Tungusic creation myth" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/buga; IPA: Reconstruction notation, g = ɡ as the row
+    p_aav: ["*pleːŋ", "pleːŋ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/pleːŋ (Sidwell 2024, #AA191) "Proto-Austroasiatic: *pleːŋ (Sidwell, 2024, #AA191). Noun: sky" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/ple%CB%90%C5%8B; IPA: Reconstruction notation is already IPA-style, as the row (*ɗaːkʔ)
+    p_hmx: ["*ɴɢɛuŋ", "ɴɢɛuŋ"],  // English Wiktionary Reconstruction:Proto-Hmong-Mien/ɴɢɛuŋ (Ratliff 2010; Chen 2013) "*ɴɢɛuŋ noun: sky, heaven. Compare 天 *l̥ˤi[n]. Alternatives *wɛŋ, *ndɛuŋ; Ostapirat (2016) *ŋ.lˠ-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Hmong-Mien/%C9%B4%C9%A2%C9%9Bu%C5%8B; IPA: Reconstruction notation as the row
+    blc: ["sunxʷ", "sunxʷ"],  // English Wiktionary suncw (Nuxalk), via kaikki.org dump "suncw noun: universe; world; sky; weather; day — /sunxʷ/" https://en.wiktionary.org/wiki/suncw; IPA: Wiktionary phonemic IPA; practical cw written in the row's Americanist letters (skʼx, ƛ̓a)
   }
 };

@@ -710,6 +710,10 @@ WORDS.kill = {
     ave: "plain",
     pban: "plain",
     ofs: "daudijan",
+    p_hmx: "plain",
+    de_lut: "daudijan",
+    xqa: "oltur",
+    kho: "plain",
   },
   family2: {
     enm: "kill",
@@ -1399,5 +1403,9 @@ WORDS.kill = {
     ave: ["𐬘𐬀𐬥", "dʒan"],  // IE-CoR (lexibank/iecor), Avestan (Younger), 'kill' "jaiṇti | phonemic d͜ʒanti | native 𐬘𐬀𐬌𐬧𐬙𐬌 | kill, slay, strike, Stem jan-/ɣn-/ja-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: The row cites verb roots (𐬓𐬀𐬭 xʷar, 𐬞𐬁 paː); stem jan- as IE-CoR states, ǰ = dʒ from IE-CoR's phonemic d͜ʒ
     pban: ["*-jíta", "-jíta"],  // English Wiktionary Reconstruction:Proto-Bantu/-jíta, citing Bantu Lexical Reconstructions 3 no. 3506 "{{bnt-verb}}<ref>{{R:bnt:BLR|3506}}</ref> # to kill #: synonyms *-jìpa, *-bʊ́da, *-bʊ́daga, *-kóma" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-jíta; IPA: BLR3 notation with tone marks and hyphen, as in the row (eat *-dɪ́a, drink *-nyóa)
     ofs: ["dēda", "ˈdeːda"],  // Köbler, Altfriesisches Wörterbuch, s.v. dêda* "dêda* 9, dêia (2), dêtha, afries., sw. V. (1): nhd. töten; ne. kill (V.); ... E.: germ. *daudjan ... L.: Hh 14a, Rh 680a" https://www.koeblergerhard.de/afries/afries_d.html; IPA: Köbler's ê is long e, written with a macron as the row does (mōder, fiūr); ē = eː
+    p_hmx: ["*təjᴴ", "təj"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | 74_tokill | *təjH" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: ABVD tone letter H written as superscript ᴴ in the surface and dropped in IPA, as the row does (*mpleuᴴ /mpleu, *douˣ /dou)
+    de_lut: ["tödten", "ˈtøːtən"],  // Luther Bible 1545 (Biblia Deudsch, letzte Hand), 2. Mose 20:13, via bibel-online.net "13 DV solt nicht tödten." https://www.bibel-online.net/buch/luther_1545_letzte_hand/2_mose/20/; IPA: Row-regular ENHG reading: dt = /t/, ö long before single consonant, -en = /ən/ (cf. row's sterben /ˈʃtɛrbən)
+    xqa: ["öldür-", "øldyr"],  // Clauson 1972, s.v. öldür-/öltür- "öldür-/öltür- Caus. f. of öl- ... 'to kill'. Xak. xı ol oğrunu: öldürdi: qatala'l-sāriq ... 'he killed the thief' Kaş. I 224" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ö → ø, ü → y, stem hyphen as the row's öl- /øl
+    kho: ["𑀚𑁆𑀲𑀻𑀦𑁆𑀤", "dziːnda"],  // IE-CoR (lexibank iecor), Khotanese 'kill' "Khotanese | kill | jsīndä | phon_form dziːndə | comment: "kill, slay, strike", Stem jsan-; past jsata-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: js = dz per IE-CoR; final ä read a as in the row's eat
   }
 };

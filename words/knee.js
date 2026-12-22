@@ -679,6 +679,8 @@ WORDS.knee = {
     ave: "janu",
     pban: "plain",
     p_dra: "plain",
+    kho: "janu",
+    p_tun: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1323,5 +1325,7 @@ WORDS.knee = {
     ave: ["𐬲𐬥𐬎", "ʒnu"],  // IE-CoR (lexibank/iecor), Avestan (Younger), KNEE "žnu | ʒnu | 𐬲𐬥𐬎 | Acc. sg. znūm, abl.pl. žnubiias-; further attested stems: xšnu and šnu" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; ž = ʒ as row 𐬀𐬲𐬌 aʒi
     pban: ["*-dúɪ́", "-dúɪ́"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 1239 "MAIN 1239 *dúɪ́ HH (N 5/6) English: knee — Regions 5: NW SW Ce NE SE; Zones 10: A C D E F G J K M S (MAIN 275 *bóngó 'knee' only NW SW Ce)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=knee; IPA: BLR form written as a stem with hyphen as the row does
     p_dra: ["*manḍ-", "manɖ"],  // StarLing Dravidian etymology database (dravet, Starostin) "Proto-Dravidian: *manḍ- Meaning: knee Proto-South Dravidian: *manḍ-i Proto-Telugu: *manḍ- Proto-Kolami-Gadba: *ma(n)ḍ- Proto-Gondi-Kui: *menḍ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%5Cdata%5Cdrav%5Cdravet&text_meaning=knee&method_meaning=substring; IPA: Row conversion ḍ = ɖ (like ṭ = ʈ in *kōṭu /koːʈu)
+    kho: ["𑀬𑁆𑀲𑀸𑀦𑀽", "zaːnuː"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'knee' "Khotanese | knee | ysānū | segments z ɑː n uː | phonemic zaːnuː" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic zaːnuː; Brahmi ys = 𑀬𑁆𑀲 as in the row's 𑀬𑁆𑀲𑀸𑀭 zaːra 'thousand'
+    p_tun: ["*peń-ŋen", "peɲŋen"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Tungus-Manchu etymology database (tunget), citing ТМС 2, 366 "Proto-Tungus-Manchu: *peń-ŋen Meaning: knee. Evenki: henŋen. Comments: ТМС 2, 366." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=knee&method_meaning=substring; IPA: ń = ɲ as the row's mother *eńi /eɲi; morpheme hyphen dropped in IPA
   }
 };

@@ -664,6 +664,10 @@ WORDS.feather = {
     ave: "pornom",
     txb: "plain",
     sog: "pornom",
+    ja_chu: "pane",
+    pi_edu: "plain",
+    vi_nom: "plain",
+    ptai: "khon",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1300,5 +1304,9 @@ WORDS.feather = {
     ave: ["𐬞𐬀𐬭𐬆𐬥𐬀", "parəna"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'feather' "parəna | parəna | parna | 𐬞𐬀𐬭𐬆𐬥𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration parəna (script writes ə), as the row's 𐬛𐬀𐬧𐬙𐬀𐬥 dantan
     txb: ["𑀧𑀭𑀼𑀯", "paruwa"],  // IE-CoR (Heggarty et al. 2023), Tocharian B 'feather' "paruwa | paˈrəwa | Plurale tantum." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Brahmi spelled from the transliteration and IPA by transliteration, as the row's 𑀰𑀼𑀯 ɕuwa
     sog: ["prn", "parn"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'feather' "parn | parn | prn | reconstructed from S prn" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
+    ja_chu: ["羽", "ɸane"],  // 精選版 日本国語大辞典 (kotobank) は‐ね【羽根・羽】 "は‐ね【羽根・羽・翅・羽子】… ② 鳥の羽毛のこと。[初出の実例]「梅が枝に鳴きて移ろふ鶯の翼(はね)白妙に沫雪(あわゆき)そ降る」(万葉集) … ⑥ … 〔俳諧・誹諧初学抄（1641）〕" https://kotobank.jp/word/羽根-602208; IPA: Kana はね with word-initial は as ɸ, as the row's 花 ɸana, 骨 ɸone; same word as ja_edo 羽 /hane
+    pi_edu: ["patta", "patːa"],  // Pali Text Society Pali-English Dictionary (DSAL), s.v. Patta¹ p. 406 (same source as the pi row's पत्त) "Patta … [Vedic patra … Lat. penna feather … E. feather] 1. the wing of a bird, a feather Vin iv.259; D i.71. kukkuṭa˚ a hen's quill" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=patta&searchhws=yes; IPA: Geminate tt written tː as the row's aggi /aɡːi, hattha /hatːʰa
+    vi_nom: ["𣭜", "ləwŋ͡m˧"],  // English Wiktionary lông (Vietnamese), headword chữ Nôm list "lông (𣭜, 𥪝, 籠, 篭, …, 𦒮, …) 1. body hair 2. fur 3. plumage 4. feather. IPA (Hà Nội) [ləwŋ͡m˧˧]" https://en.wiktionary.org/wiki/lông; IPA: First-listed Nôm; IPA as the vi row's lông /ləwŋ͡m˧ with the row's level tone ˧. One word covers feather and hair (definition allows this)
+    ptai: ["*q.pɯl", "qpɯl"],  // Pittayaporn 2009, The Phonology of Proto-Tai, Table 4-24 and Appendix B #5 "Table 4-24 Etyma with PT *p.q- and *q.p-: Gloss ‘leg’ ‘to sell’ ‘body hair, feather’ PT *p.qa:A *p.qa:jD *q.pɯlA (SI … kʰonA1)" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Sesquisyllabic dot dropped in IPA as the row's *p.taːj /ptaːj; tone letter dropped
   }
 };

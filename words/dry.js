@@ -665,6 +665,11 @@ WORDS.dry = {
     vi_mid: "ku",
     cmg: "plain",
     ptrk: "kuru",
+    p_kor: "plain",
+    gez: "plain",
+    xqa: "kuru",
+    kaw: "plain",
+    kho: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1299,5 +1304,10 @@ WORDS.dry = {
     vi_mid: ["khô", "xo˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (1991 translation section) ""KHÔ : Khô. Cá khô : Cá khô. Phơi làm khô : Làm khô, phơi khô vật gì để giữ lại ... Cây khô"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: kh = x (khói xɔj˧˥), ô = o, ngang tone ˧
     cmg: ["ᠬᠠᠭᠤᠷᠠᠢ", "qaɣurai"],  // Wiktionary Module:Swadesh/data/cmg no. 195 (dry); Wiktionary хуурай (Mongolian) # dry "m[195] = {{term = "ᠬᠠᠭᠤᠷᠠᠢ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/cmg; IPA: Transliteration qaγurai; row writes ᠬ before back vowels as q and final ᠠᠢ as ai (ᠨᠣᠬᠠᠢ noqai, ᠲᠣᠯᠤᠭᠠᠢ toluɣai)
     ptrk: ["*kūrïg", "kuːrɯɣ"],  // English Wiktionary Reconstruction:Proto-Turkic/kūrïg (ref. Tekin 1976); Swadesh trk-pro no. 195 *kūrïk "From *kūrï- 'to become dry' + *-g ... Adjective # dry" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/kūrïg; IPA: Reconstruction notation; ū = uː, ï = ɯ, final back -g = ɣ as in the row (*adïg adɯɣ, *ulug uluɣ)
+    p_kor: ["*mʌrʌ-", "mʌrʌ"],  // StarLing koret (EDAL), citing Nam 195, KED 561 "Proto-Korean: *mằrằ- Meaning: dry Russian meaning: сухой Modern Korean: marɨ- Middle Korean: mằrằ- Comments: Nam 195, KED 561." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=dry&method_meaning=substring; IPA: ă = ʌ, accents dropped, stem hyphen kept in surface and dropped in IPA like the row's *mek- /mek
+    gez: ["የቡስ", "jabuːs"],  // Leslau, Comparative Dictionary of Geʿez (1987), root ybs "yabsa (yaybas) 'be dry, be arid, dry up' ... yabus 'dry, arid, withered, paralyzed'; yabs 'dry land'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration; y = j, 2nd-order u long as the row's ምሉእ /məluːʔ
+    xqa: ["quruğ", "quruɣ"],  // Clauson 1972, s.v. 1 kuruğ "kuruğ (kurı:ğ) ... 'dry' ... Xak. xı ... kuruğ 'dry' (al-yābis) of anything Kaş. I 375" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Back-vowel k written q and ğ kept/ɣ as in the row (yaqšı /jaqʃɯ, tağay /taɣaj)
+    kaw: ["ꦄꦱꦠ꧀", "asat"],  // ABVD Old Javanese (lexibank abvd 290); Zoetmulder OJED 1709:4 (sat II note) "ABVD Old Javanese | 140_dry | sat (X), a-sat; OJED: 'There appears to be an asat which cannot be taken as "dry"' ... pinahasat (pf) to dry (sat I)" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Letters at face value; a-prefixed adjective like the row's cold ꦄꦠꦶꦱ꧀ atis
+    kho: ["𑀱𑁆𑀓𑀮", "ʂkala"],  // IE-CoR (lexibank iecor), Khotanese 'dry' "Khotanese | dry | ṣkalä | phon_form ʂkɐlə | Phonemic ʂkalə" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Final ä written with the inherent vowel and read a, as the row does for eat hvīḍä 𑀳𑁆𑀯𑀻𑀟 /hʷiːɽa
   }
 };

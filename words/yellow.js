@@ -981,6 +981,9 @@ WORDS.yellow = {
     ja_mvi: "plain",
     zh_han: "huang",
     psem: "plain",
+    kaw: "turmeric",
+    pzh: "plain",
+    hit: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1916,5 +1919,8 @@ WORDS.yellow = {
     ja_mvi: ["きーるかむ", "kiːɾukam"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | yellow | kiirukam" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; ii = iː, r → ɾ
     zh_han: ["黃", "wāŋ"],  // StarLing Chinese characters database (Starostin), bigchina, 黃 "Character: 黃 ... Western Han Chinese: wāŋ Eastern Han Chinese: wāŋ ... Middle Chinese: ɣwâŋ ... English meaning: be yellow, brown" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=黃; IPA: Starostin's Eastern Han reading as given
     psem: ["*waraḳ-", "waraq"],  // English Wiktionary Reconstruction:Proto-Semitic/waraḳ-; Swadesh sem-pro no. 174 (yellow) *waraḳ- "From Proto-Afroasiatic *waraḳ- 'green, yellow' ... Noun # green, greenish # yellow # leaf" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/waraḳ-; IPA: Same reconstruction and IPA the row already uses for green (*waraḳ- waraq); the source glosses both green and yellow
+    kaw: ["ꦏꦸꦤꦶꦁ", "kuniŋ"],  // ABVD Old Javanese (language 290) 150_yellow; ACD Old Javanese (a)-kuniŋ, zoetmulder1982 "kaw 150_yellow kuniŋ ; ACD: (a)-kuniŋ | pale yellow, ivory-colored; copper (adj.) | zoetmulder1982" https://acd.clld.org/; IPA: regular spelling, ṅ = ŋ as the row's ꦭꦔꦶꦠ꧀ laŋit
+    pzh: ["tabarak", "tabaɾak"],  // lexibank ABVD Pazih F69 (Ferrell 1969, language 266); Pazih LTs (Li & Tsuchida) stem barak- "pzh F69 150_yellow taba:rák / tabarâk ; pzh LTs 150_yellow barak-" https://abvd.eva.mpg.de/austronesian/language.php?id=266; IPA: plain orthography, r = ɾ per row
+    hit: ["𒄩𒄴𒇷𒌋𒉿𒀭𒍝", "xaxliwants"],  // lexibank IE-CoR, Hittite, meaning YELLOW, citing HW² Ḫ 12 "hit yellow ḫaḫliu̯ant- | native ḫa-aḫ-li-u-u̯a-an-za | Cf. HW² Ḫ 12 s.v. ḫaḫli(u)u̯ant- 'gelb (grün)'" https://iecor.clld.org/; IPA: same spelling and reading as the row's green cell (one word for yellow-green)
   },
 };

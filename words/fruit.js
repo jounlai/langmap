@@ -645,6 +645,7 @@ WORDS.fruit = {
     xto: "plain",
     txb: "plain",
     pban: "plain",
+    xqa: "yemis",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1257,5 +1258,6 @@ WORDS.fruit = {
     xto: ["𑀑𑀓𑁄", "oko"],  // IE-CoR (lexibank/iecor), Tocharian A, meaning 'fruit', lexeme 81-61-1 "81-61-1 | oko | phonemic oko | Borrowing from Toch. B." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; Brahmi with the independent vowel letter 𑀑 as in the row's 𑀑𑀗𑁆𑀓𑀮𑀫𑁆
     txb: ["𑀑𑀓𑁄", "oko"],  // IE-CoR (lexibank/iecor), Tocharian B, meaning 'fruit', lexeme 82-61-1 "82-61-1 | oko | phonemic oko" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; Brahmi spelling as in the row (𑀑𑀗𑁆𑀓𑁄𑀮𑁆𑀫𑁄)
     pban: ["*-bùmá", "-bùmá"],  // Bastin, Coupez, Mumba & Schadeberg, Bantu Lexical Reconstructions 3 (Tervuren), no. 374 "MAIN | 374 | b`um&a (bùmá) | LH | N 7/8 | fruit | A B C D H L" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR3 reconstruction with tones, written stem-only with asterisk as the row (*-nyìná)
+    xqa: ["yemiš", "jemiʃ"],  // English Wiktionary Module:Swadesh/data/xqa no. 54 "m[54] = {{term = "يَمِشْ", tr = "yémiš"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: y = j, š = ʃ as the row's taš /taʃ/
   }
 };

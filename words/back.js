@@ -676,6 +676,11 @@ WORDS.back = {
     zh_han: "bei",
     es_sgl: "spatha",
     it_dan: "dorsum",
+    kho: "prsth",
+    gez: "plain",
+    hy_grab: "plain",
+    kaw: "plain",
+    xqa: "arka",
   },
   family2: {
     it_dan: "skina",
@@ -1325,5 +1330,10 @@ WORDS.back = {
     zh_han: ["背", "pǝ̄h"],  // StarLing bigchina (S. Starostin), 背; comment: 'Also read: MC pòj (FQ 補妹), OC *pǝ̄ks the back, posterior part' "背 ... Classic Old Chinese: bǝ̄h ... Eastern Han Chinese: bǝ̄h ... Russian meaning[s]: 1) спина; зад, тыльная сторона; 2) повернуться спиной" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E8%83%8C; IPA: StarLing Eastern Han reading, the row's system [verifier: The entry's headline reading bǝ̄h (MC bòj) is glossed 'to turn the back, disregard'. The entry's own comment gives the noun 'the back' as the voiceless *pǝ̄ks. ]
     es_sgl: ["espalda", "esˈpalda"],  // Cervantes, Don Quijote (1605/1615), Project Gutenberg #2000 "le abrió un sayo de cuero de que venía vestido, con gran parte de la espalda" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular spelling; d after l stays /d/ (only intervocalic d = ð)
     it_dan: ["dosso / schiena", "ˈdosso / ˈskjɛna"],  // Dante, Divina Commedia, Project Gutenberg #1000 "Inf. XVII: "lo dosso e ’l petto e ambedue le coste"; Inf. XVIII: "de la schiena scossi di Gerïon"; Inf. XXII: "con l’arco de la schiena"" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan spelling as the row (no vowel length, as ventre /ˈvɛntre/); sch = sk, open ɛ in schiena
+    kho: ["𑀧𑀮𑁆𑀰𑁆𑀢𑀺", "palɕti"],  // Lexibank IE-CoR (Indo-European Cognate Relationships), Khotanese, meaning 'back' "Khotanese | back | palśti | phonemic palʃti | comment: Nom.sg.f. paśtä" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Brahmi transliteration of palśti in the row's convention; ś written ɕ as in the row's 𑀰𑁆𑀰𑀦𑁆𑀤𑀸 ɕandaː (IE-CoR's own phonemic form is palʃti)
+    gez: ["ዘባን", "zabaːn"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. zaban; English index 'back, n. zaban' "zaban (pl. zabanat) 'back, back part, tail' ... (ba zabana 'behind'); (ʿaṣma zaban 'spine'); zabanawi 'dorsal'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel. 4th-order ā is written aː as in the row's እሳት ʔəsaːt
+    hy_grab: ["կռթունք", "kɾtʰunkʰ"],  // Lexibank IE-CoR, Classical Armenian 'back'; English Wiktionary (Old Armenian) կռթունք "IE-CoR: Armenian: Classical | back | kṙtʿunkʿ | կռթունք | Traditionally pronounced [kərtʰuŋkʰ]; cf. կուռն kowṙ-n 'back; pelvis; arm'. Wiktionary (kaikki): կռթունք (kṙtʻunkʻ) 'back (of the body)'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Letter-by-letter Classical Armenian reading as the row writes it, with no epenthetic schwa (cf. ոսկր oskɾ, ճպուռն tʃpuɾn) and ռ written ɾ as in մեռանիմ meɾanim
+    kaw: ["ꦒꦶꦒꦶꦂ", "ɡiɡir"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEALang OJED, gigir I 524:1 "gigir I 524:1 back" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=gigir; IPA: Old Javanese transliteration read as the row does; final r written with layar ꦂ as in ꦧꦂꦮꦁ barwaŋ
+    xqa: ["arqā", "arqaː"],  // English Wiktionary Module:Swadesh/data/xqa, no. 88 'back' "m[88] = {{term = "اَرْقا", tr = "arqā"}, {term = "اُجا", tr = "učā"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Macron = length as in the row; q kept as in qara /qara. The first-listed form is used
   }
 };

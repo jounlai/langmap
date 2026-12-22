@@ -726,6 +726,8 @@ WORDS.grass = {
     zh_han: "cao",
     ave: "plain",
     pban: "plain",
+    ptai: "nya",
+    xqa: "ot",
   },
   family2: {
     pt: "plain",
@@ -1422,5 +1424,7 @@ WORDS.grass = {
     zh_han: ["草", "shǝ̄́w"],  // StarLing database bigchina (S. Starostin), character 草 "Character: 草 ... Western Han Chinese: shǝ̄́w; Eastern Han Chinese: shǝ̄́w ... English meaning: grass, small plants" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=草; IPA: StarLing Eastern Han reading, the same field the row uses (水 ćwǝ́j)
     ave: ["𐬬𐬁𐬯𐬙𐬭𐬀", "vaːstra"],  // IE-CoR (Heggarty et al.), Avestan: Younger, meaning 'grass' "Avestan: Younger | grass | vāstra | u̯aːstra | 𐬬𐬁𐬯𐬙𐬭𐬀 | pasture, grass. Used in contrast to "human" food like grain (yauua-)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row transliteration style: 𐬬 = v as in 𐬬𐬊𐬵𐬎 vohu, ā = aː as in 𐬁𐬞 aːp
     pban: ["*bʊ̀jàtí", "bʊ̀jàtí"],  // English Wiktionary Reconstruction:Proto-Bantu/bʊ̀jàtí (via kaikki.org) "*bʊ̀jàtí class 14 (plural *njàtí class 9) noun: grass" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/bʊ̀jàtí; IPA: Reconstruction notation with class prefix, as the row writes nouns (*mʊ̀jánà)
+    ptai: ["*ʰɲɯə", "ʰɲɯə"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, language 698, form 698-118_grass-1 "Proto-Tai | 118_grass | *ʰɲɯə C" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA with preaspiration ʰ kept, as in the row's *ʰmoːk /ʰmoːk/; tone C dropped
+    xqa: ["ot", "ot"],  // English Wiktionary Module:Swadesh/data/xqa no. 60 (grass). Homonym of the row's fire 'ot' (Kashgari has both) "m[60] = {{term = "اُتْ", tr = "ot"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Regular transliteration, as fire ot /ot/
   }
 };

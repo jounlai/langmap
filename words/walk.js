@@ -619,6 +619,10 @@ WORDS.walk = {
     itl: "plain",
     pura: "plain",
     pban: "gend",
+    ptai: "plain",
+    p_tun: "plain",
+    p_kor: "ket",
+    xqa: "yori",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1208,5 +1212,9 @@ WORDS.walk = {
     itl: ["ӆалэкас", "ɬalekas"],  // NorthEuraLex (Dellert et al. 2020), lexibank/northeuralex, Itelmen 'walk' "itl-757_walk-1 | ӆалэкас | ɬalekas (also 'take a walk'; 'go' is эӆкас)" https://github.com/lexibank/northeuralex; IPA: NELex IPA; -кас citation form as the row (сатокас /satokas/)
     pura: ["*kulke-", "kulke"],  // en.wiktionary Reconstruction:Proto-Uralic/kulke-, citing UEW "Verb: to go, to walk; to flow ... Descendants: Hungarian halad, Mordvin кольгемс, Proto-Finnic *kulkëdak ... References: UEW" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kulke-; IPA: Row copies the reconstruction, hyphen dropped in IPA (*näke- /næke/)
     pban: ["*-gènda", "-gènda"],  // en.wiktionary Reconstruction:Proto-Bantu/-gènda, citing Bastin et al., Bantu Lexical Reconstructions 3, no. 1362 "{{bnt-verb}}<ref>BLR 1362</ref> # to walk, to go # to travel. Descendants: Ganda -genda, Kinyarwanda -genda, Zulu -enda" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-gènda; IPA: Row copies BLR notation with tones (*-cɪ̀mba /-cɪ̀mba/)
+    ptai: ["*praːj", "praːj"],  // Pittayaporn 2009 (The Phonology of Proto-Tai) via lexibank ABVD Proto-Tai, language 698, form 698-5_towalk-1 "Proto-Tai | 5_towalk | *pra:j C" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA; ':' written ː and tone letter C dropped, as in the row's ABVD-sourced cells (*ʰlaŋ, *dwuːŋ)
+    p_tun: ["*ŋene-", "ŋene"],  // StarLing Tungus-Manchu etymology (tunget, EDAL) "Proto-Tungus-Manchu: *ŋene- Meaning: to go, walk Russian meaning: идти, ходить Evenki: ŋene- Even: ŋen- Negidal: ŋene- / gene- Spoken Manchu: genǝ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=walk&method_meaning=substring; IPA: Reconstruction letters as IPA; verb stem hyphen dropped in IPA as the row's *ʒegdegi- /dʒeɡdeɡi/
+    p_kor: ["*kəːd-", "kəːd"],  // StarLing Korean etymology (koret, EDAL), citing Nam 32, 37 "Proto-Korean: *kǝ̄d- Meaning: walk Russian meaning: ходить Modern Korean: kǝ̄t- (kǝ̄r-) Middle Korean: kǝ̄t- (kǝr-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=walk&method_meaning=substring; IPA: ǝ written ə as the row's *hyəl; Starostin's length macron kept as ː (length, not tone)
+    xqa: ["yorı-", "jorɯ"],  // English Wiktionary Module:Swadesh/data/xqa no. 121 (walk), infinitive yorï̄māq; stem cited as the row cites verbs (kel-, yüz-) "m[121] = {{term = "يُرٖيماقْ", tr = "yorï̄māq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ı/ï = ɯ, y = j as the row's yılan /jɯlan/; infinitive -māq removed to the stem as the row's swim yüz-
   }
 };

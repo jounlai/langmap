@@ -530,6 +530,11 @@ WORDS.spit = {
     mrq: "plain",
     ame: "plain",
     zh_han: "plain",
+    p_sit: "plain",
+    kaw: "plain",
+    qwc: "plain",
+    vi_nom: "plain",
+    bzg: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1023,5 +1028,10 @@ WORDS.spit = {
     mrq: ["tuha", "tuha"],  // ABVD Marquesan (Nukuhiva dialect); row is northern (hou, ahi) "to spit: tuha (southern Marquesan tufa)"; IPA: regular orthography
     ame: ["acosheñets", "akoʃeɲets"],  // NorthPeruLex, Yanesha' "spit: akoʃeɲet͡s"; IPA: IPA from source; c=k before o (row cac/kak), sh=ʃ
     zh_han: ["唾", "thwǟh"],  // StarLing bigchina, character 唾, Eastern Han reading "Character: 唾 ... Western Han Chinese: thwājh Eastern Han Chinese: thwǟh ... English meaning: spit [LZ]; Russian: плевать" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading as in the row
+    p_sit: ["*m/s-tuːk", "m/s-tuːk"],  // STEDT (Matisoff), etymon #601; Matisoff 2003 HPTB p.615 "#601 PTB *m/s-tuːk SPIT … Matisoff 03 HPTB: m/s-tuːk 'spit / spew' (105 records)" https://stedtdb.johnblowe.com/etymon/601; IPA: STEDT notation as the row writes it (slash kept as in *s/m-raŋ)
+    kaw: ["ꦄꦔꦶꦢꦸ", "aŋidu"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry 624:2 "hidu, idu 624:2 spittle, saliva … ahidu 624:2.2 to spit; to dribble … aṅidu 624:2.3 to spit" http://sealang.net/ojed/; IPA: Zoetmulder's transliteration read by the row's rules (ṅ = ŋ); actor a-N- form as the row's amaŋan/aminum; ABVD Old Javanese also has maŋ-idu
+    qwc: ["thuqay", "tʰuqaj"],  // González Holguín 1608, Spanish–Quechua book (archive.org vocabulariodelal01gonz OCR) "Escupir. Ttoccani / Escupetina saliva. Ttoccay / Escupir a otro. Ttoccaycuni / Escupir hazia arriba. Vichayttocacuni" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín Tt-/cc normalised to the modern Cusco form as the row does (Ppuyu → phuyu); modern qu row thuqay /ˈtʰuqaj/. Caveat: Holguín's doubled tt can also mark the ejective
+    vi_nom: ["𭉷", "ɲo˧˩˧"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (hvdic.thivien.net); en.Wiktionary nhổ, Etymology 1 'to spit' lists only 𭉷 "𭉷 nhổ: 1. Phun, nhả nước bọt, tỏ vẻ khinh bỉ. ◇ 係𠊛無道世𠱋𭉷屍 Hễ người vô đạo thế dầu nhổ thây (Thiên Nam ngữ lục)" https://hvdic.thivien.net/nom/nhổ; IPA: IPA as the vi row's nhổ /ɲo˧˩˧/
+    bzg: ["petummo", "petumːo"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog OCR); ABVD Favorlang OL03 36_tospit petummo "Petummo, pinetummo, papetummo, … to spit upon. / Rummopa … to spit anything out of the mouth, but not spittle, for that is petummo" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rules (doubled m = mː as in mammali /mamːali/); headword form as the row's verbs (mopa, mai)
   }
 };

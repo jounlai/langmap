@@ -706,6 +706,9 @@ WORDS.laugh = {
     txb: "plain",
     pban: "ceka",
     cmg: "hinixe",
+    ja_chu: "warau",
+    zh_tang: "xiao",
+    pmay: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1375,5 +1378,8 @@ WORDS.laugh = {
     txb: ["𑀓𑁂𑀭𑁆", "ker"],  // IE-CoR (Heggarty et al.), Tocharian B, meaning 'laugh' "Tocharian B | laugh | keriṃ* | keˈrəj-ə-n | Root /ker-/, pres. stem /kerəy-ə/e-/; attested only in 3pl. keriyeṃ, keryeṃ." https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Root ker- as the row cites verbs by root (jok, kəʎ); e = 𑁂 as in the row's 𑀏𑀭𑁆𑀓𑁂𑀦𑁆𑀢𑁆 erkent
     pban: ["*-cèka", "-cèka"],  // English Wiktionary Reconstruction:Proto-Bantu/-cèka (via kaikki.org Proto-Bantu dump) "*-cèka (infinitive *kʊ̀cèka) verb: 1. to laugh 2. to joke; root *-cèk-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-cèka; IPA: Reconstruction notation copied with tones, verb stem with -a as the row writes verbs (*-dɪ́a, *-nyóa)
     cmg: ["ᠢᠨᠢᠶᠡ-", "inije-"],  // English Wiktionary инээх (Mongolian), giving the Mongolian-script spelling ᠢᠨᠢᠶᠡᠬᠦ "инээх — to laugh. From Proto-Mongolic *hinixe-" IPA: Transliteration iniye- written the row's way: verb stem with hyphen (ᠢᠳᠡ- ide-), y = j as in ᠰᠠᠶᠢᠨ sajin
+    ja_chu: ["笑ふ", "waɾaɸu"],  // 精選版 日本国語大辞典 (kotobank) わら・う【笑・咲・嗤】 "① 喜びやおかしさなどの心情を、声または顔の表情で表出する … 「二三十人が音して拍子をとり喚叫。はと笑(ワラヒ)、どと笑など」(源平盛衰記（14C前）二六)" https://kotobank.jp/word/%E7%AC%91%E3%81%86-665615; IPA: Kana reading わらふ from the headword, read the way the row reads 歌ふ utaɸu and 腹 ɸaɾa (ɾ, medial ふ = ɸu)
+    zh_tang: ["笑", "siaw"],  // English Wiktionary 笑, Middle Chinese table "Initial 心, Final 宵, Departing (H), Fanqie 私妙切, Baxter sjewH … Edwin Pulleyblank /siaw H/" https://en.wiktionary.org/wiki/%E7%AC%91; IPA: Pulleyblank EMC as the row (燒 ɕiaw), tone letter dropped as the row does
+    pmay: ["*tzeʔ", "tseʔ"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (2003), via lexibank kaufmanpmed, language pM "pM *tze7 'risa // laughter'; pM *tze7.e.Vn 'reírse // to laugh'" https://github.com/lexibank/kaufmanpmed; IPA: Kaufman's 7 = ʔ, tz = ts as the row (*sootzʼ soːtsʼ); root cited as the row does for verbs (*waʔ eat)
   }
 };

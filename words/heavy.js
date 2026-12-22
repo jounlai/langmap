@@ -657,6 +657,10 @@ WORDS.heavy = {
     tao: "plain",
     pyu: "plain",
     zh_han: "zhong",
+    kho: "gwrehus",
+    gez: "plain",
+    egy_dem: "plain",
+    xqa: "agir",
   },
   family2: {
     zh_xa: "zhong",
@@ -1289,5 +1293,9 @@ WORDS.heavy = {
     tao: ["marehmet", "marəhmət"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "marehmet = 重 (rehmet = 重；重量)"; IPA: The row's orthography rule e→ə
     pyu: ["aludrun", "aluɖun"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "aludrun = 重"; IPA: The row's retroflex digraph rule (tremekel /ʈəməkəɭ): dr→ɖ
     zh_han: ["重", "ḍhóŋ"],  // StarLing database bigchina (S. Starostin), character 重 "Character: 重 ... Eastern Han Chinese: ḍhóŋ ... Middle Chinese: ḍö́uŋ ... English meaning: be heavy" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading, as the row (property words cited as the bare character, cf. 大 dhāś)
+    kho: ["𑀕𑁆𑀕𑀭𑁆𑀔", "ɡarkʰə"],  // Lexibank IE-CoR, Khotanese, meaning 'heavy' "Khotanese | heavy | ggarkhä | segments ɡɐɾkʰə, phonemic ɡarkʰə" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form. gg- is written 𑀕𑁆𑀕 = ɡ as in the row's mountain 𑀕𑁆𑀕𑀭 ɡara
+    gez: ["ክቡድ", "kəbuːd"],  // Leslau, Comparative Dictionary of Geʿez (1987), root kbd "kabda (yəkbad) 'be heavy' ... kəbud (fem. kəbədd) 'heavy, heavily laden, weighty, burdensome ...'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel. The 6th-order ə and the long u follow the row's adjective ምሉእ məluːʔ (same pattern)
+    egy_dem: ["ḥrš", "hroʃ"],  // Coptic Dictionary Online (TLA) C6828 ϩⲣⲟϣ, etymology field (TLA Demotic lemma d4240) "ϩⲣⲟϣ V 'be heavy, slow, difficult'; etym: demo_lemma 'ḥrš' d4240, english '[to be heavy]', german 'schwer sein'" https://coptic-dictionary.org/details/C6828.json; IPA: Coptic reflex ϩⲣⲟϣ, written as the cop row's heavy cell hroʃ
+    xqa: ["aɣïr", "aɣɯr"],  // English Wiktionary Module:Swadesh/data/xqa, no. 31 'heavy' "m[31] = {{term = "اَغِرْ", tr = "aɣïr"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ as in the row's cloud bulït /bulɯt
   }
 };

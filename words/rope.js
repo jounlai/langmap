@@ -642,6 +642,13 @@ WORDS.rope = {
     zh_han: "sheng",
     pmh: "plain",
     cmg: "plain",
+    p_hmx: "plain",
+    pmng: "plain",
+    p_aav: "plain",
+    zh_tang: "sheng",
+    zh_yuan: "sheng",
+    juc: "plain",
+    chb: "plain",
   },
   family2: {
     tl: "calis",
@@ -1256,5 +1263,12 @@ WORDS.rope = {
     zh_han: ["繩", "źǝŋ"],  // StarLing Chinese characters database (bigchina, S. Starostin) "Character: 繩 ... Western Han Chinese: lǝŋ; Eastern Han Chinese: źǝŋ; Middle Chinese: źiŋ; English meaning: string, rope, line; to continue" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina&text_character=繩; IPA: Starostin Eastern Han reading as in the row; 繩 is also the och row's rope
     pmh: ["रज्जु", "radʒːu"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 704 (DSAL) "रज्जु rajju स्त्री रज्जु १ रस्सी (पाअ; उवा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=रज्जु&searchhws=yes; IPA: jj = dʒː as in the row's मज्जार /madʒːaːra/
     cmg: ["ᠳᠡᠭᠡᠰᠦ", "deɡesy"],  // StarLing Mongolic etymology database (monget), citing Lessing p. 244 "Proto-Mongolian: *deɣe-sü Meaning: rope; Written Mongolian: degesü(n) (L 244); Middle Mongolian: de'esun 'thread' (HY 19), disun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=rope&method_meaning=substring; IPA: Letter-by-letter reading of degesü in the row's style (ᠭᠡᠳᠡᠰᠦ /ɡedesy/)
+    p_hmx: ["*hljaŋ", "hljaŋ"],  // Ratliff 2010, Hmong-Mien Language History, via ABVD Proto-Hmong-Mien (lexibank abvd language 739) "Proto-Hmong-Mien | 65_rope | *hljaŋ | rope/sash/cord" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA, as the row does (*hljo /hljo); tone A unmarked
+    pmng: ["*deɣesü", "deɣesy"],  // StarLing monget (EDAL) "Proto-Mongolian: *deɣe-sü Meaning: rope Russian meaning: веревка Written Mongolian: degesü(n) (L 244) Middle Mongolian: de'esun 'thread' (HY 19), dēsūn (Lig.VMI)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=rope&method_meaning=substring; IPA: Hyphen dropped as the row does with EDAL forms; ü → y
+    p_aav: ["*ksɛːʔ", "ksɛːʔ"],  // en.wiktionary Reconstruction:Proto-Austroasiatic/ksɛːʔ, citing Sidwell 2024 #AA255 "Proto-Austroasiatic: *ksɛːʔ (Sidwell, 2024, #AA255). Noun # string # cord # rope" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/ksɛːʔ; IPA: Reconstruction letters as IPA, as the row (*ɕaːm /ɕaːm)
+    zh_tang: ["繩", "ʑiŋ"],  // en.wiktionary 繩, Middle Chinese reconstructions table (Baxter zying; Pulleyblank) "Middle Chinese: zying ... Reconstructions: Zhengzhang /ʑɨŋ/, Pan Wuyun /ʑɨŋ/, Edwin Pulleyblank /ʑiŋ/; Baxter–Sagart: Middle Chinese ‹zying›, English 'string, cord'" https://en.wiktionary.org/wiki/繩; IPA: Pulleyblank's value, as the row follows (年 /nɛn/)
+    zh_yuan: ["繩", "ʂiəŋ"],  // MCPDict 汉字音典, 中原音韻 table "繩 ʃiəŋ2/ʂiəŋ2/ʂjeŋ2/ʂjɨŋ2/ʂiŋ2" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2 without tone digit, as the row does (誰 ʂui2 → ʂui, 水 ʂui3 → ʂui)
+    juc: ["futa", "futa"],  // Kane 1989, The Sino-Jurchen Vocabulary of the Bureau of Interpreters, via lexibank oskolskayatungusic (Jurchen) "Jurchen | 91_ropen | futa | Kane1989;Oskolskaya2021" https://github.com/lexibank/oskolskayatungusic; IPA: Letters at face value, as the row
+    chb: ["chihize", "tʃihize"],  // IDS Muisca (María Stella González de Pérez), lexibank ids 9-190 'rope, cord' "chb | 9-190 rope, cord | chihize | Translated as 'cabuya'. Also 'cabuya de paja' ... | alt. ṣihic̷̣e" https://github.com/lexibank/ids; IPA: Row-regular Muisca reading: ch = tʃ (chuta /tʃuta), z = z (zemonsuca /zemonsuka)
   }
 };

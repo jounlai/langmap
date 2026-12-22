@@ -744,6 +744,8 @@ WORDS.neck = {
     ave: "plain",
     xto: "plain",
     sog: "plain",
+    p_tun: "plain",
+    p_aav: "koo",
   },
   family2: {
     zh_jiao: "keng",
@@ -1468,5 +1470,7 @@ WORDS.neck = {
     ave: ["𐬨𐬀𐬥𐬀𐬊𐬚𐬭𐬌", "manaoθriː"],  // IE-CoR (Heggarty et al. 2023), Younger Avestan 'neck' manaoϑrī "manaoϑrī | manau̯θri | 𐬨𐬀𐬥𐬀𐬊𐬚𐬭𐬌 | neck (ahuric) ... also used in the Frahang ī ōīm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; ϑ = θ [verifier: IE-CoR 'neck' manaoϑrī 𐬨𐬀𐬥𐬀𐬊𐬚𐬭𐬌 is confirmed. The row's majority IPA style follows the transliteration, not the IE-CoR phonemic field: ao kept (ɡaoʃa for ear; v]
     xto: ["𑀓𑁆𑀜𑀼𑀓𑁆", "kɲuk"],  // IE-CoR (Heggarty et al. 2023), Tocharian A 'neck' "kñuk | kñuk | kɲuk" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; ñ = ɲ; Brahmi conjunct k+ñ from the transliteration as the row does
     sog: ["γrdʾ", "ɣardaː"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'neck' "γardā | ɣardaː | γrdʾ | ... better attested is M γrδʾ, S γrδʾkh" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
+    p_tun: ["*moŋgan", "moŋɡan"],  // English Wiktionary Reconstruction:Proto-Tungusic/moŋgan (Benzing 1955 p. 23; TMS 1:546; EWD p. 553) "*moŋgan noun: neck. Alternative reconstructions: *mońgan (per EDAL), *moŋan (per Benzing)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/mo%C5%8Bgan; IPA: Reconstruction notation, g = ɡ as the row
+    p_aav: ["*kɔːʔ", "kɔːʔ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/kɔːʔ (Sidwell 2024 #AA284; Shorto 2006) "Proto-Austroasiatic: *kɔːʔ (Sidwell, 2024, #AA284); Proto-Mon-Khmer: *kɔʔ (Shorto, 2006). Noun: neck" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/k%C9%94%CB%90%CA%94; IPA: Reconstruction notation as the row
   }
 };

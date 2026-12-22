@@ -706,6 +706,14 @@ WORDS.tail = {
     p_viet: "toj",
     pmh: "puccha",
     sux: "plain",
+    ptai: "trwang",
+    p_aav: "plain",
+    p_hmx: "plain",
+    pzh: "plain",
+    pmng: "plain",
+    p_tun: "xurgu",
+    p_kor: "plain",
+    xqa: "kudruk",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1391,5 +1399,13 @@ WORDS.tail = {
     p_viet: ["*dɔːj ~ *tɔːj", "dɔːj ~ tɔːj"],  // en.Wiktionary, Vietnamese đuôi, etymology (Ferlus-style Proto-Vietic); StarLing Viet-Muong database (vimet) as check "đuôi: From Proto-Vietic *dɔːj ~ *tɔːj 'tail'. Compare Khmer កន្ទុយ. StarLing: Proto-Viet-Muong *duǝj; *tuǝj 'tail'" https://en.wiktionary.org/wiki/đuôi; IPA: Row copies Proto-Vietic notation, variants with ~ as in *dam ~ *tam
     pmh: ["पुंछ", "puɲtʃʰa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 602 (DSAL) "पुंछ puñcha पुंन पुच्छ पूँछ, लांगुल (प्राकृ १२; हे १, २६)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=पुंछ&searchhws=yes; IPA: Anusvara before ch read as the homorganic nasal ɲ; ch = tʃʰ as in अच्छ /atʃːʰa/
     sux: ["𒆲", "kun"],  // en.Wiktionary 𒀲𒆳𒊏 (Sumerian), usage quotation from Shulgi A line 17 (ePSD2) "A praise poem of Shulgi (Shulgi A), line 17: anše-kur-ra ḫar-ra-an-na kun sud-sud-me-en — I am a horse, whose tail waves on the highway" https://en.wiktionary.org/wiki/𒀲𒆳𒊏; IPA: Sumerological reading kun of sign KUN (U+121B2), as the row writes transliteration readings (𒁁 /uʃ/)
+    ptai: ["*trwɤːŋ", "trwɤːŋ"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, language 698, form 698-105_tail-1 "Proto-Tai | 105_tail | *trwɤ:ŋ A" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA; tone A dropped as in the row
+    p_aav: ["*sntaʔ", "sntaʔ"],  // lexibank ABVD Proto-Austroasiatic, language 1561, form 1561-105_tail-1 (a second set *-dɔːŋ is a bound/partial form and was left out) "Proto-Austroasiatic | 105_tail | *sntaʔ ; *-dɔːŋ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA
+    p_hmx: ["*tu̯eiˣ", "tu̯ei"],  // Ratliff 2010, Hmong-Mien Language History, via lexibank ABVD Proto-Hmong-Mien, language 739, form 739-105_tail-1 "Proto-Hmong-Mien | 105_tail | *tu̯eiX" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Tone X written ˣ in surface and dropped from the IPA, as in the row's *pji̯əuˣ / pji̯əu
+    pzh: ["dulut", "dulut"],  // lexibank ABVD Pazih LTs (Auran) 760 and Kaxabu 2041; Pazih F69 (Ferrell) 266 dulút "760 | 105_tail | dulut ; 2041 | 105_tail | dulut (also tulala) ; 266 | 105_tail | dulút" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Pazeh practical orthography is phonemic, as in the row's other ABVD cells (tial /tial/)
+    pmng: ["*seɣül", "seɣyl"],  // StarLing Mongolian etymology (monget, EDAL), citing L 683, KW 342, MGCD 615 "Proto-Mongolian: *seɣül Meaning: tail; end Russian meaning: хвост; конец Written Mongolian: segül (L 683) Middle Mongolian: se'ul (HY 15, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=tail&method_meaning=substring; IPA: Reconstruction letters as IPA; ü = y as the row's *ebesün /ebesyn/
+    p_tun: ["*xürgü", "xyrɡy"],  // StarLing Tungus-Manchu etymology (tunget, EDAL) "Proto-Tungus-Manchu: *xürgü Meaning: tail Russian meaning: хвост Evenki: irgi Even: Negidal: īɣi / idgi" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=tail&method_meaning=substring; IPA: Reconstruction letters as IPA; ü = y, g = ɡ as in the row's *xüye /xyje/
+    p_kor: ["*skori", "skori"],  // StarLing Korean etymology (koret, EDAL), citing Nam 50, KED 140 "Proto-Korean: *s-kòrí Meaning: tail Russian meaning: хвост Modern Korean: k:ori Middle Korean: skòrí" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=tail&method_meaning=substring; IPA: Starostin's form with tone accents and the s- hyphen dropped, as the row writes *kui (koret *kúi) and *spyə
+    xqa: ["qudhruq", "quðruq"],  // English Wiktionary Module:Swadesh/data/xqa (Karakhanid Swadesh list, Kashgari forms) no. 69 "m[69] = {{term = "قُذْرُقْ", tr = "quδruq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: δ = ð, written dh as the row's adhığ /aðɯɣ/ and adhaq /aðaq/
   }
 };

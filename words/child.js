@@ -733,6 +733,11 @@ WORDS.child = {
     p_viet: "plain",
     ja_kanbun: "plain",
     pmh: "plain",
+    ptai: "plain",
+    kaw: "anak",
+    pzh: "plain",
+    egy_dem: "plain",
+    tpn: "plain",
   },
   family2: {
     krc: "bala",
@@ -1445,5 +1450,10 @@ WORDS.child = {
     p_viet: ["*kɔːn", "kɔːn"],  // en.Wiktionary, Vietnamese con, etymology "con: Inherited from Proto-Vietic *kɔːn, from Proto-Austroasiatic *koan. # child (daughter or son)" https://en.wiktionary.org/wiki/con; IPA: Row copies Proto-Vietic notation
     ja_kanbun: ["子", "ko"],  // 普及版 字通 (kotobank) 「子」 古辞書の訓; デジタル大辞泉 漢字項目 "［訓］こ ね … 親から生まれたもの。こども; [古辞書の訓]〔名義抄〕子 コ・ミ・タネ … [字形] 象形 幼子の象" https://kotobank.jp/word/子; IPA: Kun reading こ in modern pronunciation
     pmh: ["डिंभ", "ɖimbʱa"],  // H. D. T. Sheth, Paia-sadda-mahannavo, p. 373 (DSAL) "डिंभ ḍimbha पुंन डिम्भ बालक, बच्चा, शिशु (पाअ; हे १, २०२; महा; सुपा १९)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=डिंभ&searchhws=yes; IPA: ḍ = ɖ; anusvara before bh read m; bh = bʱ
+    ptai: ["*ɗek", "ɗek"],  // lexibank ABVD Proto-Tai (language 698, Pittayaporn 2009 The Phonology of Proto-Tai) "ptai 56_child *ɗek D | child (young person) [also *lɯːk D 'child (offspring)']" https://abvd.eva.mpg.de/austronesian/language.php?id=698; IPA: reconstruction notation; tone letter D dropped as in the row's other ABVD cells (*ʰlaŋ A -> ʰlaŋ)
+    kaw: ["ꦄꦤꦏ꧀", "anak"],  // ACD (lexibank acd) Old Javanese, source zoetmulder1982; English Wiktionary Old Javanese anak (kaikki extract); ABVD Old Javanese 56_child anak "kaw anak | child; smaller of two things ... | zoetmulder1982 ; Wiktionary: anak noun /a.nak/ child (a female or male child, a daughter or son)" https://en.wiktionary.org/wiki/anak; IPA: Wiktionary /a.nak/; Javanese script with initial ꦄ as the row's ꦄꦏꦸ aku
+    pzh: ["rakihan", "ɾakihan"],  // lexibank ABVD Pazih F69 (Ferrell 1969, language 266); Pazih LTs (Li & Tsuchida, language 760) has the stem kihan- "pzh F69 56_child rakihán / rakihal / rakehal / laqihán ; pzh LTs 56_child kihan-" https://abvd.eva.mpg.de/austronesian/language.php?id=266; IPA: row reads r as ɾ (sangira saŋiɾa); accent mark of F69 dropped as in the row's ABVD cells
+    egy_dem: ["šr", "ʃeːre"],  // Coptic Dictionary Online C6032 ϣⲏⲣⲉ, etymology field (TLA Demotic lemma d6091) "ϣⲏⲣⲉ; egy_lemma šrj, demo_lemma 'šr' d6091, english 'child; son; lad'" https://coptic-dictionary.org/entry/C6032; IPA: Coptic reflex ϣⲏⲣⲉ, written /ʃeːre/ in the cop row child cell
+    tpn: ["pitanga", "piˈtãŋa"],  // English Wiktionary Old Tupi pitanga (kaikki extract) "pitanga noun :: child | baby; fetus; inherited from Proto-Tupi-Guarani *pitaŋ" https://en.wiktionary.org/wiki/pitanga; IPA: regular orthography: nasal vowel before ng as the row's ybytinga ɨβɨˈtĩŋa, penultimate stress
   }
 };

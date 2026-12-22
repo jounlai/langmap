@@ -664,6 +664,9 @@ WORDS.fly = {
     dlg: "plain",
     ame: "plain",
     sog: "plain",
+    egy_dem: "plain",
+    qwc: "plain",
+    vi_nom: "par",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1296,5 +1299,8 @@ WORDS.fly = {
     dlg: ["көт", "køt"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan fly: köt" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem
     ame: ["aneñets", "aneɲets"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' fly: aneɲets" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ñ=ɲ, ch=tʃ, ll=ʎ, sh=ʃ, t̃=tʲ, p̃=pʲ)
     sog: ["frwz-", "frawaz"],  // IE-CoR (lexibank/iecor), Sogdian, 'fly (verb)' "frawazti | phonemic frau̯azti | native frwzty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form less the 3sg ending -ti; stem with a hyphen as the row cites verbs (xwr- xwar, pcs- patʃas); u̯ written w
+    egy_dem: ["ḥl", "hoːl"],  // English Wiktionary ϩⲱⲗ (Coptic), Etymology 2, refs Crum 665, Černý 278; also ϩⲁⲗⲏⲧ etymology (Černý 280, Crum 671–672, Vycichl 296) "ϩⲱⲗ: From Demotic ḥl 'to fly', from Egyptian ḥrj 'to be(come) far, to fly off'. Pronunciation /hoːl/. # (intransitive, Sahidic…) to fly" https://en.wiktionary.org/wiki/ϩⲱⲗ; IPA: Coptic reflex ϩⲱⲗ /hoːl/ as in the cop row fly cell, the row's convention
+    qwc: ["phaway", "pʰawaj"],  // González Holguín, Vocabulario de la lengua general de todo el Perú (1608), Spanish–Quechua book, archive.org vocabulariodelal01gonz (OCR) "Volar o bolar. Ppahuani, / Volar acá abaxo. Ppahuaycumuni (OCR 'Volar joBolar. Ppahuaai')" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín Pp- normalised to modern ph- as the row does (Ppuru → phuru /pʰuɾu/); modern qu row phaway /ˈpʰawaj/; -y infinitive as the row's verbs
+    vi_nom: ["𢒎", "ɓaj˧"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (via hvdic.thivien.net Nôm lookup) "𢒎 bay: 1. Di chuyển trong không trung. ◇ 梭鐄𥿠𢳝烣錢絏𢒎 Thoi vàng vó rắc, tro tiền giấy bay. (Đoạn trường tân thanh); other spellings (𠖤, 𩙻, 𱝨 …) are glossed 'Như 𢒎 bay'" https://hvdic.thivien.net/nom/bay; IPA: IPA as the vi row's bay /ɓaj˧/
   }
 };

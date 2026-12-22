@@ -618,6 +618,8 @@ WORDS.many = {
     cmg: "plain",
     es_sgl: "multus",
     ofs: "polhus",
+    nci: "plain",
+    p_sit: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1209,5 +1211,7 @@ WORDS.many = {
     cmg: ["ᠣᠯᠠᠨ", "olan"],  // English Wiktionary олон (Mongolian); Wiktionary Module:Swadesh/data/cmg no. 18 "олон: inherited from Classical Mongolian ᠣᠯᠠᠨ, from Middle Mongol ᠣᠯᠠᠨ (olan), from Proto-Mongolic *olan # many, much; Swadesh m[18] = ᠣᠯᠠᠨ" IPA: Transliteration olan
     es_sgl: ["mucho", "ˈmutʃo"],  // Cervantes, Don Quijote I (1605), cap. I, Project Gutenberg #2000 "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo ...; also "había leído muchos libros"" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular spelling, ch = tʃ; masculine singular citation as the row cites adjectives (todo, grande)
     ofs: ["fele", "ˈfele"],  // Köbler, Altfriesisches Wörterbuch, s.v. fel* (1) "fel* (1) 39, fele, felo, ful (1), afries., Adj.: nhd. viel; ne. much; Hw.: vgl. got. filu, ae. fela ... L.: Hh 25a, Rh 731b" https://www.koeblergerhard.de/afries/afries_f.html; IPA: Attested spelling fele read by the row's orthography (wetir ˈwetir)
+    nci: ["miec", "ˈmiek"],  // Online Nahuatl Dictionary (Wired Humanities, ed. S. Wood), s.v. miec, citing Molina 1571 f.56r and Lockhart, Nahuatl as Written p.225 "miec. Principal English Translation: much, many … Orthographic Variants: miac, miyec, miyac. IPAspelling: miek. Alonso de Molina: miec. mucho en cantidad … Lockhart: quantifier, abs. pl. miequīn, miequīntīn, many" https://nahuatl.wired-humanities.org/content/miec; IPA: Dictionary's IPA spelling 'miek'; penultimate stress marked as in the row (ˈtɬakʷa)
+    p_sit: ["*m(r/y)a", "m(r/j)a"],  // STEDT etymon #3372 (Matisoff; cf. STC#148, HPTB pp.80,169) "3372 PTB *m(r/y)a MANY / MUCH (73 records)" https://stedtdb.johnblowe.com/etymon/3372; IPA: Row's STEDT notation, y → j as in *m(y/r)uk → m(j/r)uk
   }
 };

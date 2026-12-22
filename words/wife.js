@@ -1033,6 +1033,8 @@ WORDS.wife = {
     ers: "own",
     ame: "own",
     zh_han: "tuma",
+    p_hmx: "own",
+    pkar: "own",
   },
   family2: {
     ht: "own",
@@ -2031,5 +2033,7 @@ WORDS.wife = {
     ers: ["ziji", "zi˧˧ji˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Ersu "Ersu | wife | zi³³ji⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
     ame: ["chaporets", "tʃapoɾets"],  // lexibank northperulex (Peña 2024): Yanesha' "Yanesha' | wife | t͡ʃapoɾet͡s" https://github.com/lexibank/northperulex; IPA: stated IPA; regular row spelling ch/r/ts
     zh_han: ["妻", "shǝ̄j"],  // StarLing Chinese characters database (Starostin), Eastern Han Chinese reading "Character: 妻 ... Eastern Han Chinese: shǝ̄j ... English meaning: consort, wife" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E5%A6%BB; IPA: Starostin Eastern Han reading as the row
+    p_hmx: ["*ʔəuˣ", "ʔəu"],  // Ratliff 2010, Hmong-Mien Language History, onset PHM *ʔ- item 8 and loan list "PHM *ʔ- 1. one *ʔɨ 2. two *ʔu̯i … 8. 媼 wife *ʔəuX …; Loan in set 3c: *ʔˤuʔ (OC) > ʔawX (MC) 媼 ǎo ‘old woman’ > HM *ʔəuX ‘elder sister/wife’" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Tone X → ˣ, dropped in IPA. Ratliff marks it as an early loan from Chinese 媼; in some daughters it means 'elder sister'
+    pkar: ["*c₁ol-", "tsol"],  // English Wiktionary Reconstruction:Proto-Kartvelian/c₁olʿ- (alt. *c₁ol-), citing Klimov 1998, Fähnrich & Sarǯvelaʒe 2000, Fähnrich 2007 "*c₁olʿ- noun: wife. Descendants: Georgian ცოლი (coli), Old Georgian; Laz ჩილი (çili), Mingrelian ჩილი (čili) … References: Fähnrich & Sarǯvelaʒe 2000; Fähnrich 2007; Klimov 1998" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/c₁olʿ-; IPA: Row uses the variant without ʿ (daughter *asul-, not *asulʿ-); c₁ → ts and hyphen dropped as in the row's *ʒec₁xl- /dzetsxl, *ḳac₁- /kʼats
   },
 };

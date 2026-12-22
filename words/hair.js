@@ -756,6 +756,11 @@ WORDS.hair = {
     vi_mid: "sukq",
     txg: "plain",
     pura: "plain",
+    kaw: "plain",
+    p_tun: "nurikte",
+    p_hmx: "plain",
+    pkar: "plain",
+    p_ryu: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1496,5 +1501,10 @@ WORDS.hair = {
     vi_mid: ["tóc", "tɔk˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "TÓC : Tóc. Tơ tóc : Sợi tóc. Để tóc : Nuôi tóc." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: o = ɔ (chó /cɔ˧˥/, ngón /ŋɔn˧˥/), sắc ˧˥
     txg: ["𗇪", "dji˧˥"],  // en.wiktionary 𗇪 (Tangut), Gong Hwang-cherng / Li Fanwen 2008; Li Fanwen 2012 Concise Xia-Han Dictionary "Pronunciation (Gong Hwang-cherng): *djị² (Li Fanwen 2008): *djị² ... Definitions: hair" https://en.wiktionary.org/wiki/𗇪; IPA: Gong reading, tone 2 = ˧˥ as in the row (𗋽 zjɨr˧˥), tense dot dropped as the row does
     pura: ["*puna", "puna"],  // en.wiktionary Reconstruction:Proto-Uralic/puna, citing Uralonet 811 "Proto-Uralic *puna Noun: hair. Descendants: Proto-Ugric *påna, Proto-Mari *pŭn, Proto-Mordvinic *pona ... Further reading: Uralonet 811" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/puna; IPA: Row copies the reconstruction without the asterisk
+    kaw: ["ꦫꦩ꧀ꦧꦸꦠ꧀", "rambut"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1497:9 "rambut 1497:9 hair of the head; arambut with hair; parambutan hair (collective noun)" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=rambut; IPA: Regular Old Javanese spelling read as the row does; Javanese script is a transliteration
+    p_tun: ["*ńūrikte", "ɲuːrikte"],  // English Wiktionary Reconstruction:Proto-Tungusic/ńūrikte (Benzing 1955 p. 26; TMS 1:154) "*ńūrikte noun: hair. From *ńūri- + *kta. Alternative: *niȫrekte => *ńȫrikte" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/%C5%84%C5%ABrikte; IPA: Reconstruction notation; ń = ɲ, ū = uː as the row (*sēkse seːkse, *eńi eɲi)
+    p_hmx: ["*pljei", "pljei"],  // English Wiktionary Reconstruction:Proto-Hmong-Mien/pljei (Ratliff 2010; Chen 2013) "*pljei noun: hair (of head). Ostapirat (2016) reconstructs *plˠ- as the initial" https://en.wiktionary.org/wiki/Reconstruction:Proto-Hmong-Mien/pljei; IPA: Reconstruction notation as the row (*hljo hljo)
+    pkar: ["*tom-", "tom"],  // English Wiktionary Reconstruction:Proto-Kartvelian/tom- (Fähnrich–Sarjveladze p. 239; Klimov p. 73) "*tom- noun (Fähnrich–Sarǯvelaʒe): hair. Alternative reconstruction: *tma- (Klimov)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/tom-; IPA: Reconstruction notation, stem hyphen dropped as the row (*deda- deda)
+    p_ryu: ["*ke", "ke"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/ke, Etymology 1 (Thorpe 1983 p. 293) "Etymology 1: From Proto-Japonic *kai 'hair, fur'. Tone class A. Noun: hair, fur" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ke; IPA: Reconstruction notation as the row (*midu, *pi). Homonym of *ke 'tree' (tone class B) — lock
   }
 };

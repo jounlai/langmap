@@ -681,6 +681,15 @@ WORDS.uncle = {
     khv: "unknown",
     kpj: "split",
     zh_han: "one",
+    ko_mid: "one",
+    de_lut: "unknown",
+    osx: "split",
+    kaw: "one",
+    vi_nom: "split",
+    p_tun: "split",
+    p_aav: "unknown",
+    p_sit: "split",
+    uby: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1304,5 +1313,14 @@ WORDS.uncle = {
     khv: ["ес", "es"],  // IDS Khwarshi (Khwarshi dialect) 'uncle' (lexibank ids) "2-510 uncle: ес, ишатІес хунду эс, обутІес хунду эс" https://github.com/lexibank/ids; IPA: IDS transliteration (es)
     kpj: ["wɨlana", "wɨlana"],  // IDS Karajá 'uncle' (lexibank ids) "2-510 uncle: wɨlana; 2-511 mother's brother: laǰirə" https://github.com/lexibank/ids; IPA: IDS phonemic
     zh_han: ["叔父", "ćǝuk bwá"],  // StarLing Chinese characters database (Starostin), Eastern Han readings of 叔 and 父; term per 爾雅·釋親 (父之晜弟…後生為叔父) "叔 Eastern Han Chinese: ćǝuk ... Russian meaning: дядя (младший брат отца); 父 Eastern Han Chinese: bwá, English meaning: father, (relative of father's generation:) uncle; 舅 Eastern Han gǝ́w 'uncle' (mother's brother)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E5%8F%94; IPA: Starostin Eastern Han readings joined with a space like the row's compounds (明日 mraŋ ńǝt). Family: split. The father's brother is shown; the mother's brother is 舅 gǝ́w (note)
+    ko_mid: ["아자비", "atsapi"],  // 우리말샘 (opendict.korean.go.kr) 아자비 「옛말」 "아자비 「명사」「옛말」 아저씨. 작은아버지. 그 겨지비 마조 弘 더브러 닐오 아자비 쇼 소아 주기다 ≪내훈 3:45≫ (其妻迎謂弘曰, 叔射殺牛); 白水에 와 아자비 보니 ≪두시-초 7:24≫ (白水見舅氏)" https://opendict.korean.go.kr/dictionary/view?sense_no=216568; IPA: Hangul read as the row reads ㅈ (ᄌᆡ tsʌj, 겁질 kəptsil) and plain stops (모·도 moto); headword has no bangjeom in the source, so none added
+    de_lut: ["Vetter", "ˈfɛtər"],  // Luther Bible 1545 (letzte Hand), 3. Mose 10:4 "MOse aber rieff Misael vnd Elzaphan den sönen Vsiel / Aarons vettern (Uziel was Aaron's father's brother, Ex 6:18)" https://www.bibel-online.net/buch/luther_1545_letzte_hand/3_mose/10/; IPA: Row-regular reading: V = /f/, -er = /ər/, as Mutter /ˈmʊtər/
+    osx: ["fediro", "ˈfediro"],  // Köbler, Altsächsisches Wörterbuch (koeblergerhard.de) s.v. fėdiro "fėdiro 1, as., sw. M. (n): nhd. Oheim; ne. uncle (M.); ÜG.: lat. patruus GlTr; Hw.: vgl. ahd. fetiro; Q.: GlTr (Anfang 11. Jh.); W.: mnd. vedder" https://www.koeblergerhard.de/as/as_f.html; IPA: Letter-for-letter reading as the row (fletharmūs ˈfleθarmuːs); Köbler's ė is a plain e
+    kaw: ["ꦥꦩꦤ꧀", "paman"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1249:1 "paman 1249:1 uncle (younger brother of father or mother)" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=paman; IPA: Regular Old Javanese spelling read as the row does; Javanese script is a transliteration
+    vi_nom: ["住", "tɕu˧˥"],  // English Wiktionary chú (Vietnamese) "chú • (住, 注, 註) paternal uncle, father's younger brother … From Late Proto-Vietic *cuːʔ; Hà Nội [t͡ɕu˧˦]" https://en.wiktionary.org/wiki/ch%C3%BA; IPA: Nôm character listed first, as the row does; IPA as the vi row's chú tɕu˧˥
+    p_tun: ["*gusin", "ɡusin"],  // English Wiktionary Reconstruction:Proto-Tungusic/gusin (TMS 1:175) "*gusin noun: maternal uncle. From *gusi- + *n" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/gusin; IPA: Reconstruction notation, g = ɡ as the row
+    p_aav: ["*wa(ː)ʔ", "wa(ː)ʔ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/wa(ː)ʔ (Sidwell 2024 #AA154; Shorto 2006 #236) "Proto-Austroasiatic: *wa(ː)ʔ (Sidwell, 2024, #AA154); Proto-Mon-Khmer: *waʔ (Shorto, 2006, #236). Noun: uncle" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/wa(%CB%90)%CA%94; IPA: Reconstruction notation with optional length kept in brackets, as p_sit keeps *ti(y) ti(j)
+    p_sit: ["*kuʔ", "kuʔ"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/kuʔ (Chou 1972; Coblin 1986) "*kuʔ noun: 1. maternal uncle 2. older brother. Reconstructions: *kəw ~ gəw (Chou, 1972); *gjəɣw ~ k(h)jəɣw (Coblin, 1986)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/ku%CA%94; IPA: Reconstruction notation as the row
+    uby: ["nadžəła", "nadʒəɬa"],  // English Wiktionary наџьыԯа (Ubykh), via kaikki.org dump "наџьыԯа • (nadžəlˢa) (plural наџьыԯаԯа) noun: maternal uncle; IPA [nadʒəɬa]" https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D1%9F%D1%8C%D1%8B%D4%AF%D0%B0; IPA: Wiktionary IPA; romanization lˢ written ł as the row writes ɬ (blood ła)
   },
 };

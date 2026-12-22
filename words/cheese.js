@@ -621,6 +621,7 @@ WORDS.cheese = {
     cbk: "caseus",
     cab: "plain",
     xsr: "plain",
+    gez: "jubn",
   },
   routes: {
     caseus: {"color":"#d97706","emoji":"🧀","en":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","ja":"ラテン語 cāseus（Käse, cheese, queso, keju, チーズ）","ko":"라틴어 cāseus (Käse, cheese, queso, keju, チーズ)","zh":"拉丁语 cāseus（Käse、cheese、queso、keju、チーズ）","yue":"拉丁文 cāseus（Käse、cheese、queso、keju、チーズ）","vi":"tiếng Latin cāseus (Käse, cheese, queso, keju, チーズ)","th":"ละติน cāseus (Käse, cheese, queso, keju, チーズ)","id":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","hi":"लैटिन cāseus (Käse, cheese, queso, keju, チーズ)","de":"lateinisch cāseus (Käse, cheese, queso, keju, チーズ)","fr":"le latin cāseus (Käse, cheese, queso, keju, チーズ)","it":"il latino cāseus (Käse, cheese, queso, keju, チーズ)","es":"el latín cāseus (Käse, cheese, queso, keju, チーズ)","pt":"o latim cāseus (Käse, cheese, queso, keju, チーズ)","ru":"латинское cāseus (Käse, cheese, queso, keju, チーズ)","uk":"латинське cāseus (Käse, cheese, queso, keju, チーズ)","ar":"اللاتينية cāseus (Käse, cheese, queso, keju, チーズ)","he":"הלטינית cāseus (Käse, cheese, queso, keju, チーズ)","sw":"Kilatini cāseus (Käse, cheese, queso, keju, チーズ)"},
@@ -1184,5 +1185,6 @@ WORDS.cheese = {
     cbk: ["keso", "ˈkeso"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "keso /kEsoh/ n (Sp) Cheese. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form /kEsoh/ (stress on the first syllable)
     cab: ["furumasu", "fuɾumasu"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary "furumasu (fu-ru-ma-su), n. | cheese, n. | queso, n." https://archive.org/details/garudia; IPA: phonemic orthography; r → ɾ as in row
     xsr: ["ཕྱུར་ཕྱི", "tɕʰurwi"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.170 "cheese (dry) ཕྱུར་ཕྱི། chhūrwi, chhūrpi" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription chh = tɕʰ, macron is tone (dropped per row); Tibetan read from page image
+    gez: ["ግብነት", "ɡəbnat"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. gəbnat (English index: cheese gəbnat) "gəbnat, gʷəbnat ... 'cheese, coagulated milk'; gabana 'make cheese' (denominative); from Ar. ǧubn 'cheese'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration, as the row; loan from Arabic is stated
   },
 };

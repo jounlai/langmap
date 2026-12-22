@@ -625,6 +625,10 @@ WORDS.seed = {
     xng: "hure",
     ave: "tawxma",
     sog: "tawxma",
+    xqa: "urug",
+    nci: "plain",
+    vi_nom: "plain",
+    uby: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1217,5 +1221,9 @@ WORDS.seed = {
     xng: ["ᠦᠷ᠎ᠡ", "hyre"],  // 華夷譯語 (Hua-Yi yiyu, 1389), zh.wikisource; en.wiktionary үр (< Proto-Mongolic *hüre) ""種子 許列(舌)"; Wiktionary үр: "From Proto-Mongolic *hüre ... # seed"" https://zh.wikisource.org/wiki/華夷譯語; IPA: 許列 = hü-re; the row keeps initial h- (ᠡᠷᠪᠡᠬᠡᠢ herbekei) and writes ü as y
     ave: ["𐬙𐬀𐬊𐬑𐬨𐬀𐬥", "tau̯xman"],  // IE-CoR (lexibank/iecor), Avestan: Younger, meaning 'seed', lexeme 128-138-1 "128-138-1 | taoxman | phonemic tau̯χman | native 𐬙𐬀𐬊𐬑𐬨𐬀𐬥" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; 𐬑 written x as in the row's xʷar, suxra
     sog: ["txmy", "toxmeː"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'seed', lexeme 271-138-1 "271-138-1 | toxmē | phonemic toχmeː | native txmy" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; χ written x as the row does (big mzyx /mazeːx/)
+    xqa: ["uruğ", "uruɣ"],  // English Wiktionary Module:Swadesh/data/xqa no. 55 'seed' "m[55] = {{term = "اُرُغْ", tr = "uruɣ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Source transliteration; ɣ written ğ as in the row's adhığ
+    nci: ["xināchtli", "ʃiˈnaːtʃtɬi"],  // Online Nahuatl Dictionary (Wired Humanities): Molina 1571, Karttunen 1992, Lockhart 2001 "xinachtli: seed (Lockhart); plant seed (see Molina) … Molina: xinachtli. semilla de ortaliza … Karttunen: XINĀCH-TLI seed / semilla de hortaliza; IPAspelling: ʃinɑːtʃtɬi" https://nahuatl.wired-humanities.org/content/xinachtli; IPA: Dictionary IPA ʃinaːtʃtɬi plus the row's penultimate stress mark (ˈmotʃi, kʷitɬaˈpantɬi)
+    vi_nom: ["曷", "haːt˧˨ʔ"],  // English Wiktionary hạt (Vietnamese) "hạt • (曷, 涸, 籺, 紇) a small hard piece; a seed, a grain, a nut … hạt giống ― a seed; Hà Nội [haːt̚˧˨ʔ]" https://en.wiktionary.org/wiki/h%E1%BA%A1t; IPA: Nôm character listed first, as the row does; IPA as the vi row's hạt haːt˧˨ʔ
+    uby: ["džəj", "dʒəjə"],  // English Wiktionary џьыи (Ubykh), via kaikki.org dump "џьыи • (džəj) noun: seed; IPA [dʒəjə]; џьыиԥха 'to sow seed'" https://en.wiktionary.org/wiki/%D1%9F%D1%8C%D1%8B%D0%B8; IPA: Wiktionary IPA; surface in the Latin romanization the row uses (čəkʷ)
   }
 };

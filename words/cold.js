@@ -630,6 +630,14 @@ WORDS.cold = {
     vi_mid: "leng",
     zh_han: "plain",
     cmg: "kojiten",
+    pmng: "kojiten",
+    gez: "plain",
+    xqa: "plain",
+    kho: "plain",
+    juc: "plain",
+    tue: "plain",
+    blc: "plain",
+    bzg: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1220,5 +1228,13 @@ WORDS.cold = {
     vi_mid: ["lạnh", "laɲ˧˨ʔ"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "LẠNH : Lạnh. Nước lạnh : Nước lạnh." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: anh = aɲ (xanh /ɕaɲ˧/), nặng tone ˧˨ʔ (mẹ /mɛ˧˨ʔ/)
     zh_han: ["寒", "gān"],  // StarLing bigchina (S. Starostin), character 寒, Eastern Han reading "Character: 寒 ... Western Han Chinese: gān Eastern Han Chinese: gān ... English meaning: be cold" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading, the system the row uses (雲 whǝn, 灰 m̥ǝ̄j)
     cmg: ["ᠬᠦᠢᠲᠡᠨ", "kyiten"],  // StarLing Mongolic etymological database (EDAL), Proto-Mongolian *köji-ten, citing Lessing 498 "Proto-Mongolian: *köji-ten Meaning: cold ... Written Mongolian: köiten (L 498: küiten, küitün)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget; IPA: Lessing's written form küiten read with ü = y as the row (ᠦᠰᠦ /ysy/)
+    pmng: ["*köjiten", "køjiten"],  // StarLing monget (EDAL) "Proto-Mongolian: *köji-ten Meaning: cold Russian meaning: холодный Written Mongolian: köiten (L 498: küiten, küitün) Middle Mongolian: kojiten (HY 5), kojiten (SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=cold&method_meaning=substring; IPA: EDAL morpheme hyphen dropped as the row does (*kür-dün → *kürdün); ö → ø, j = /j/
+    gez: ["ቍሪር", "qʷəriːr"],  // Leslau, Comparative Dictionary of Geʿez (1987), root qʷrr "qʷrr, qʷarra, qʷarara 'be cold, be cool' ... qʷarr 'cold (n), coldness' ... qʷərir (fem. qʷərərt) 'cold, cool'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration; 3rd-order i long as the row's ብእሲት /bəʔəsiːt
+    xqa: ["tumlığ", "tumlɯɣ"],  // Clauson 1972, s.v. tum / tumlığ (Kāšġarī) "Xak. xı tum al-bard ... 'cold' as the basic word; but they use tumlığ for 'cold' and 'a cold thing' Kaş. I 338 ... Xak. xı tumlığ al-bard wa'l-bārid 'cold' (N. and Adj.)" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ı → ɯ, ğ → ɣ as in the row
+    kho: ["𑀲𑀸𑀟", "saːɽa"],  // IE-CoR (lexibank iecor), Khotanese 'cold' "Khotanese | cold | sāḍa- | phon_form sɑːɽɐ- | Phonemic saːɖa" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: ḍ = ɽ as in the row (hvīḍa /hʷiːɽa)
+    juc: ["šimuu / šahuru", "ʃimuː / ʃaxuru"],  // Kane 1989 via lexibank oskolskayatungusic (Jurchen) "Jurchen | 141_cold | ʃimuu / ʃaxuru | Kane1989;Oskolskaya2021" https://github.com/lexibank/oskolskayatungusic; IPA: ʃ written š and x written h in surface as the row (šunja /ʃundʒa); uu = uː as in taruu /taruː
+    tue: ["yʉsʉa", "jɨsɨˈa"],  // IDS Tuyuca (Janet Barnes), lexibank ids 15-860 'cold' yɨsɨ'a "tue | 15-860 cold | yɨsɨ'a | *TUC-BRS-TYC form is *yɨsɨa-." https://github.com/lexibank/ids; IPA: IDS phonemic; ' marks stress, written ˈ in IPA and dropped in surface, y = j, as the row (o'ko → oko /oˈko) [verifier: IDS Tuyuca 15-860 yɨsɨ'a is confirmed. Most surfaces in this row write the vowel ʉ (39 cells, e.g. bʉpo, tʉo), so the surface becomes yʉsʉa; the IPA stays jɨsɨˈ]
+    blc: ["skʼl", "skʼl"],  // IDS Bella Coola (Mary Ritchie Key), lexibank ids 15-860 'cold' "blc | 15-860 cold | s-kˀl-∅" https://github.com/lexibank/ids; IPA: IDS phonemic, kˀ written kʼ and morpheme boundaries dropped as the row (bite kˀm-is → kʼm)
+    bzg: ["masumak", "masumak"],  // ABVD Favorlang F69 (257), Babuza Ts82 (635), Favorlang OL03 (831) "Favorlang F69 | 139_cold | masumak (also maaru); Babuza Ts82 | 139_cold | masumak (7); Favorlang OL03 | 139_cold | masumak / ma-a-sumak" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Letters with their face value, as the row (matadach /matadatʃ)
   }
 };

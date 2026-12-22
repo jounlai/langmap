@@ -787,6 +787,12 @@ WORDS.meat = {
     txg: "plain",
     xng: "mikan",
     kgg: "plain",
+    kho: "gawsta",
+    p_jpn: "plain",
+    p_ryu: "plain",
+    pmng: "mikan",
+    p_tun: "plain",
+    p_kor: "kogi",
   },
   family2: {
     tl: "caro",
@@ -1554,5 +1560,11 @@ WORDS.meat = {
     txg: ["𗀞", "to˧"],  // en.wiktionary 𗀞 (Tangut), Gong Hwang-cherng / Li Fanwen 2008 readings; Tongyin 15A58 "Pronunciation (Gong Hwang-cherng): *tọ¹ (Li Fanwen 2008): *tọ¹ ... Definitions: to coagulate; meat" https://en.wiktionary.org/wiki/𗀞; IPA: Gong reading, tone 1 = ˧ and the tense-vowel dot dropped as the row does (𗼑 *lhjị² written lhji˧˥)
     xng: ["ᠮᠢᠬᠠᠨ", "miqan"],  // StarLing Mongolic etymological database (EDAL), Proto-Mongolian *mikan "Proto-Mongolian: *mikan Meaning: meat ... Written Mongolian: miqa(n) (L 540) Middle Mongolian: mixan (HY 24, 48), miqan (SH), mixa (IM), miqan (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget; IPA: Secret History form miqan; the row writes q (ᠭᠠᠯ /qal/)
     kgg: ["amba", "amba"],  // en.wiktionary Appendix:Kusunda word list (Watters 2006; Aaley & Bodt 2019) "Watters: amba / əmba || n. || flesh, meat; Aaley & Bodt: 126 | the meat | ɐm.ba" https://en.wiktionary.org/wiki/Appendix:Kusunda_word_list; IPA: Watters phonemic transcription, as the row uses
+    kho: ["𑀕𑁆𑀕𑀽𑀰𑁆𑀢", "ɡuːʃta"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'meat' "Khotanese | meat | ggūśta | segments ɡ uː ʃʲ t ɐ | phonemic ɡuːʃta" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic ɡuːʃta; gg = 𑀕𑁆𑀕 as the row's 𑀕𑁆𑀕𑀭 ɡara, śt written ʃt as the row's 𑀧𑁆𑀬𑀰𑁆𑀢 pjaʃta
+    p_jpn: ["*sisi", "sisi"],  // English Wiktionary Reconstruction:Proto-Japonic/sisi (kaikki extract); ABVD Proto-Japanese (lang 1562) 'meat/flesh' *sìsì "*sisi noun: 1. beast (particularly a game animal used for its meat) 2. flesh, meat (particularly animal). Descendants: Old Japanese 肉/獣/猪/鹿 sisi; Proto-Ryukyuan *sisi" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sisi; IPA: Reconstruction as written, accentless like the row (*papa /papa)
+    p_ryu: ["*sisi", "sisi"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/sisi (kaikki extract) "*sisi noun: beast (particularly a game animal used for its meat); flesh, meat (particularly animal). From Proto-Japonic *sisi (“beast; flesh, meat”)." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/sisi; IPA: Reconstruction as written, like the row (*midu /midu)
+    pmng: ["*mikan", "mikan"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolic etymology database (monget), citing KW 254, MGCD 483 "Proto-Mongolian: *mikan Meaning: meat. Written Mongolian: miqa(n) (L 540); Middle Mongolian: mixan (HY), miqan (SH); Khalkha: max(an); Mogol: miqōn" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=meat&method_meaning=substring; IPA: Reconstruction read as written, k = k as in the row's *kamar /kamar
+    p_tun: ["*ul-(k)se", "ul(k)se"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Tungus-Manchu etymology database (tunget), citing ТМС 2, 262 "Proto-Tungus-Manchu: *ul-(k)se Meaning: meat. Evenki: ulle. Comments: ТМС 2, 262." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=meat&method_meaning=substring; IPA: Reconstruction as written, morpheme hyphen dropped in IPA; optional (k) kept in parentheses
+    p_kor: ["*koki", "koki"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 45, KED 135 "Proto-Korean: *kòkí Meaning: fish, meat. Modern Korean: kogi; Middle Korean: kòkí" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=meat&method_meaning=substring; IPA: Tone accents dropped as the row's ear *kui (StarLing *kúi); matches the second part of the row's fish *mɨrkoki
   }
 };

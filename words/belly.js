@@ -739,6 +739,12 @@ WORDS.belly = {
     zh_han: "hara",
     sog: "plain",
     pura: "coavje",
+    gez: "plain",
+    kaw: "plain",
+    xqa: "karin",
+    tpn: "barriga",
+    xct: "plain",
+    p_aav: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1466,5 +1472,11 @@ WORDS.belly = {
     zh_han: ["腹", "pǝuk"],  // StarLing database bigchina, character 腹 "Character: 腹 ... Western Han Chinese: pǝuk; Eastern Han Chinese: pǝuk ... English meaning: belly; feeling, instinct" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=腹; IPA: StarLing Eastern Han reading (row field)
     sog: ["qθʾry", "kθaːreː"],  // IE-CoR (Heggarty et al.), Sogdian, meaning 'belly' "Sogdian | belly | kϑārē | kθaːreː | qθʾry" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; matches the row's long-vowel style (nyk neːk, ʾʾp aːp); surface = the source's native transliteration as the row writes (ʾspʾyt)
     pura: ["*śowja", "ɕowja"],  // English Wiktionary Reconstruction:Proto-Uralic/śowja (via kaikki.org Proto-Uralic dump) "*śowja noun: belly. Descendants: Proto-Sami *čoavjē; Tundra Nenets тив (ťīv)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/śowja; IPA: Reconstruction notation; ś written ɕ as in the row's *śilmä ɕilmæ, *śüdäme ɕydæme
+    gez: ["ሕምሥ", "ħəms"],  // English Wiktionary ሕምሥ (Geʿez), via kaikki.org dump "ሕምሥ (ḥəmś) noun: belly, stomach. From Proto-Semitic *ḥamṯ-. Alternative form ሕምስ" https://en.wiktionary.org/wiki/%E1%88%95%E1%88%9D%E1%88%A5; IPA: Transliteration ḥəmś read as the row reads ሐ ħ and ሠ/ሥ s (ሠሉስ saluːs, ሐመድ ħamad)
+    kaw: ["ꦮꦼꦠꦼꦁ", "wətəŋ"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 2247:6 "wĕtĕṅ I 2247:6 belly, womb; amĕtĕṅ to become or be pregnant" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=w%C4%95t%C4%95%E1%B9%85; IPA: Wiktionary Old Javanese wĕtĕṅ /wə.təŋ/; ĕ = ə, ṅ = ŋ as the row (ꦄꦒꦼꦁ aɡəŋ); Javanese-script spelling is a transliteration
+    xqa: ["qarïn", "qarɯn"],  // English Wiktionary Module:Swadesh/data/xqa no. 85 'belly' "m[85] = {{term = "قَرِنْ", tr = "qarïn"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Source transliteration, ï = ɯ as the row's boyïn bojɯn
+    tpn: ["marika", "maˈɾika"],  // English Wiktionary marika (Old Tupi), via kaikki.org dump "marika noun: belly. Borrowed from Portuguese barriga. IPA /maˈɾika/" https://en.wiktionary.org/wiki/marika; IPA: Wiktionary IPA, same style as the row (ɔˈpa)
+    xct: ["ཁོག་པ", "kʰokpa"],  // English Wiktionary ཁོག་པ (khog pa), via kaikki.org Tibetan dump "ཁོག་པ noun: belly; abdomen; bowel. Old Tibetan /*kʰok.pa/. From Proto-Sino-Tibetan *kwak ('body, trunk')" https://en.wiktionary.org/wiki/%E0%BD%81%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%94; IPA: Old Tibetan reading given by the source, written as the row does (སྒལ་པ zɡalpa, སྨུག་པ zmukpa)
+    p_aav: ["*kluːŋ", "kluːŋ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/kluːŋ (Sidwell 2024 #AA106; Shorto 2006 #735) "Proto-Austroasiatic: *kluːŋ ~ *kluəŋ (Sidwell, 2024, #AA106); Proto-Mon-Khmer: *kluuŋ ~ *[k]luəŋ (Shorto, 2006, #735). Noun: 1. inside, middle 2. belly" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/klu%CB%90%C5%8B; IPA: Reconstruction notation as the row
   }
 };

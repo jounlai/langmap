@@ -825,6 +825,7 @@ WORDS.sunday = {
     din: "plain",
     ksh: "sun",
     crk: "other",
+    el_grc: "lord",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1590,5 +1591,6 @@ WORDS.sunday = {
     din: ["aköl nhialic", "akol n̪ialitʃ"],  // Brisco 2006, English to Dinka glossary (entry from Idris 2004, HFI), born-digital PDF at archive.org englishdinkadictionary: 'aköl nhialic : Sunday (HFI)' "Sunday — akol nhialic : Sunday (HFI)" https://archive.org/details/englishdinkadictionary; IPA: Row rules nh = /n̪/ (nhom /n̪om), c = /tʃ/ [verifier: The PDF text spells it aköl. The OCR had dropped the diaeresis. The IPA follows the row rules (nh = /n̪/ like nhial /n̪ial, c = /tʃ/, breathy mark dropped as in]
     ksh: ["Sonndaach", "ˈzonˌdaːx"],  // en.wiktionary 'Sonndaach' (Central Franconian), via kaikki.org "Sonndaach m (plural Sonndaach or Sonndääch) — (most dialects) Sunday; IPA /ˈzonˌdaːx/" https://en.wiktionary.org/wiki/Sonndaach; IPA: Copied from the source's IPA. The variety label is broad ('most dialects' of Central Franconian), so the verifier should confirm this form is used in Kölsch.
     crk: ["ᐊᔭᒥᐦᐁᐏ ᑮᓯᑳᐤ", "ajamiheːwi kiːsikaːw"],  // itwêwina Plains Cree dictionary, entry ayamihêwi-kîsikâw (Wolvengrey, Cree: Words 2001; Maskwacîs Dictionary; Alberta Elders' Cree Dictionary) "ayamihêwi-kîsikâw — 'Sunday [literally: "prayer-day"]' (CW); 'it is Sunday' (AECD); RapidWords: Days of the week"; IPA: SRO phonemic; spelled exactly like the sister cr row's sunday cell and the crk monday cell ᐯᔭᑯ ᑮᓯᑳᐤ (space for the hyphen)
+    el_grc: ["κυριακή", "kyːriakɛ̌ː"],  // LSJ (via Logeion) s.v. κυριακός "κῡρι-ακός … II esp. belonging to the Lord (Christ): Κ. δεῖπνον the Lord's Supper, 1 Ep.Cor. 11.20; ἡ Κ. ἡμέρα the Lord's day, Apoc. 1.10" https://logeion.uchicago.edu/%CE%BA%CF%85%CF%81%CE%B9%CE%B1%CE%BA%CF%8C%CF%82; IPA: LSJ marks ῡ long; Attic reconstruction style of the row (υ = y, oxytone final η = ɛ̌ː). Koine/Christian usage; the elliptical ἡ κυριακή (sc. ἡμέρα)
   },
 };

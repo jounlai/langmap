@@ -685,6 +685,8 @@ WORDS.say = {
     vi_mid: "plain",
     sog: "plain",
     he_mis: "plain",
+    egy_dem: "plain",
+    p_sit: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1348,5 +1350,7 @@ WORDS.say = {
     vi_mid: ["nói", "nɔj˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "facsimile: "nói: falar: loquor ... nói thật: falar verdade: verum dicere"" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row-regular: oi = ɔj (khói xɔj˧˥), sắc ˧˥
     sog: ["wʾβ-", "waːβ"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'say', lexeme 271-134-1 "271-134-1 | wāβt | phonemic u̯aːβt | native wʾβt | MS, CS wʾb-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Present stem with hyphen as the row's verbs (xwr- /xwar/, pcs- /patʃas/); stem reading from IE-CoR u̯aːβ-
     he_mis: ["אומר", "ʔomer"],  // Mishnah, Pirkei Avot 1:2 (Sefaria, vocalized text) "שִׁמְעוֹן הַצַּדִּיק ... הוּא הָיָה אוֹמֵר, עַל שְׁלשָׁה דְבָרִים הָעוֹלָם עוֹמֵד" https://www.sefaria.org/Pirkei_Avot.1.2; IPA: Vocalized participle אוֹמֵר; row writes participles (אוכל ʔoxel, חופר ħofer)
+    egy_dem: ["ḏd", "tʃoː"],  // Coptic Dictionary Online, entry C7089 ϫⲱ, etymology field (TLA Demotic lemma d7853) "C7089 ϫⲱ V 'say, speak, tell'; etym: Demotic ḏd d7853 'to say; to tell', Egyptian ḏd" https://coptic-dictionary.org/entry.cgi?tla=C7089; IPA: Coptic reflex ϫⲱ as in the cop row (/tʃoː/); the row already reads ḏ as tʃ (ḏmꜥ /tʃoːme/)
+    p_sit: ["*b-tsyat", "b-tsjat"],  // STEDT etymon #1755 (Matisoff) "1755 PTB *b-tsyat SPEAK, SAY (67 records; Sinitic, Tsangla, Tibetan)" https://stedtdb.johnblowe.com/etymon/1755; IPA: Row's STEDT notation, y → j (*dzya → dzja). Note: Hill 2019 *ŋaq 'to speak' is an alternative reconstruction
   }
 };

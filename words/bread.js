@@ -915,6 +915,7 @@ WORDS.bread = {
     sg: "panis",
     dtp_kzj: "roti",
     tao: "mianbao",
+    xct: "plain",
   },
   family2: {
     maw: "braud",
@@ -1780,5 +1781,6 @@ WORDS.bread = {
     sg: ["mapa", "mapa"],  // Taber/Samarin, A Dictionary of Sango (1965) "mapa [mapa, mampa] N: bread - used also of some local approximations of bread made from manioc / English index: bread N: mapa N" https://archive.org/details/DictionaryOfSango; IPA: Bracketed pronunciation in source; row orthography rule
     dtp_kzj: ["louti", "louti"],  // SIL Webonary Kadazan dictionary "louti Malay bread, cake, pastry roti" https://www.webonary.org/kadazan/; IPA: Regular orthography
     tao: ["mianpaw", "mianpaw"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "mianpaw 麵包" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
+    xct: ["བག་ལེབ", "baɡleb"],  // lexibank marrisonnaga, Written Tibetan (Marrison 1967) "WrittenTibetan 92_bread bagleb (b a g l e b) Marrison1967" https://github.com/lexibank/marrisonnaga; IPA: letter-for-letter reading of the Wylie, row style; g = ɡ [verifier: marrisonnaga WrittenTibetan 92_bread bagleb is confirmed. The row writes polysyllables as one IPA string with no space (mtsʰanmo, ɡaŋba, pʰruɡu), so 'baɡ leb' b]
   },
 };

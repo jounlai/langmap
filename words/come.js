@@ -707,6 +707,10 @@ WORDS.come = {
     myp: "plain",
     txb: "gwem",
     xto: "gwem",
+    p_aav: "plain",
+    p_hmx: "plain",
+    p_tun: "plain",
+    p_kor: "o",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1388,5 +1392,9 @@ WORDS.come = {
     myp: ["hoagí", "hoaɡí"],  // fr.wiktionary hoagí (Pirahã), citing Everett 1983 A língua pirahã e a teoria da sintaxe p.358/364 "=== verbe === '''hoagí''' # Venir. (also noun 'fils')" https://fr.wiktionary.org/wiki/hoagí; IPA: Row rule g = ɡ, x = ʔ, tones as acute accents (xigaó /ʔiɡaó/)
     txb: ["𑀓𑀫𑁆", "kəm"],  // English Wiktionary, Tocharian B käm- (Adams, Dictionary of Tocharian B) "käm- — Verb: to come. From Proto-Tocharian *kʷäm-, from PIE *gʷem-, also the ultimate source of come; preterite śem 'came'" https://en.wiktionary.org/wiki/k%C3%A4m-; IPA: Row cites verb roots (𑀲𑀮𑁆𑀧𑁆 səlp for sälp-, 𑀬𑁄𑀓𑁆 jok); ä written with the inherent vowel, IPA ə as the row
     xto: ["𑀓𑀼𑀫𑁆", "kum"],  // English Wiktionary, Tocharian A kum- "kum- — Verb: to come. From Proto-Tocharian *kʷäm-, from PIE *gʷem-; compare Tocharian B käm-. Synonyms: käm-" https://en.wiktionary.org/wiki/kum-; IPA: Row cites verb roots (𑀰𑀯𑁆 ɕəw for śäw-, 𑀲𑀮𑁆𑀧𑁆 səlp); transliteration read directly
+    p_aav: ["*truh", "truh"],  // lexibank ABVD Proto-Austroasiatic, language 1561, form 1561-7_tocome-1 "Proto-Austroasiatic | 7_tocome | *truh" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA, as in the row's other cells
+    p_hmx: ["*daj", "daj"],  // Ratliff 2010 via lexibank ABVD Proto-Hmong-Mien, language 739, form 739-7_tocome-1 "Proto-Hmong-Mien | 7_tocome | *daj" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA (no tone category given)
+    p_tun: ["*eme-", "eme"],  // StarLing Tungus-Manchu etymology (tunget, EDAL) "Proto-Tungus-Manchu: *eme- Meaning: to come, reach, arrive Russian meaning: приходить, прибывать Evenki: eme- Even: em- Negidal: eme- Nanai: eme-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=come&method_meaning=substring; IPA: Reconstruction letters as IPA
+    p_kor: ["*o-", "o"],  // StarLing Korean etymology (koret, EDAL), citing Nam 379, KED 1196 "Proto-Korean: *ó- Meaning: to come Russian meaning: приходить Modern Korean: o- Middle Korean: ó-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=come&method_meaning=substring; IPA: Accent dropped as in the row; verb stem hyphen as *mek-
   }
 };

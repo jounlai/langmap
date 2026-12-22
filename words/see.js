@@ -711,6 +711,11 @@ WORDS.see = {
     myp: "plain",
     ave: "plain",
     xng: "uje",
+    ptai: "tran",
+    kho: "daih",
+    zh_yuan: "ken",
+    p_sit: "ken",
+    egy_dem: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1401,5 +1406,10 @@ WORDS.see = {
     myp: ["xobi", "ʔobi"],  // fr.wiktionary xobi (Pirahã), citing Everett 1983 p.365 "'''xobi''' # Voir." https://fr.wiktionary.org/wiki/xobi; IPA: Row rule x = ʔ
     ave: ["𐬬𐬀𐬉𐬥", "vai̯n"],  // IE-CoR (Heggarty et al.), lexibank/iecor CLDF forms.csv, Avestan: Younger 'see' vaēnaiti (phonemic u̯ai̯nati), native 𐬬𐬀𐬉𐬥𐬀𐬌𐬙𐬌; stem vaēn- "see | ave | vaēnaiti | phonemic u̯ai̯nati | native 𐬬𐬀𐬉𐬥𐬀𐬌𐬙𐬌 | Aorist suppletive darəs- (which however means rather "catch sight of")" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Verb given as its stem vaēn- like the row (𐬐𐬀𐬥 /kan/ from kaṇti); transliteration reading ē = eː, 𐬬 = v [verifier: The word and the stem are confirmed in IE-CoR. The IPA 'vaeːn' does not follow the row: the row writes aē as ai̯ (cloud 𐬨𐬀𐬉𐬖𐬀 /mai̯ɣa/), and IE-CoR's own phonem]
     xng: ["ᠦᠵᠡ", "ydʒe"],  // StarLing Mongolic etymological database (EDAL), Proto-Mongolian *üǯe- "Proto-Mongolian: *üǯe- Meaning: to see ... Written Mongolian: üǯe- (L 1014) Middle Mongolian: uǯe- (HY 32, SH); uǯɛ- (IM), uǯä-, huǯä- (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget; IPA: ü = y, ǯ = dʒ as in the row's EDAL-based cells (køjiten for köjiten); verb without hyphen like ᠢᠳᠡ /ide/
+    ptai: ["*tran", "tran"],  // lexibank ABVD Proto-Tai (language 698, Pittayaporn 2009) "ptai 46_tosee *tran A" https://abvd.eva.mpg.de/austronesian/language.php?id=698; IPA: reconstruction notation, tone letter dropped per row convention
+    kho: ["𑀤𑁃𑀬", "daija"],  // lexibank IE-CoR, Khotanese (language 174), meaning SEE "kho see daiyä | phonemic daii̯ə | Stem dai-, past däta-" https://iecor.clld.org/; IPA: IE-CoR phonemic form; final ä written a and plain consonant as the row's 𑀫𑀼𑀭 mura (murä)
+    zh_yuan: ["見", "kiɛn"],  // 韻典網 ytenx 中原音韻 (1324) 小韻 #885, 擬音 寧繼福 "見 中原音韻第八百八十五小韻 聲母 見 韻母 先天齊 聲調 去聲 擬音 寧繼福 kiɛn 字 見 建 健 絹 件" https://ytenx.org/trngyan/sieux/885/; IPA: Ning Jifu value as the row's other cells (背 pui, 冷 ləŋ); 見 is the see word of the row's och/zh_tang neighbours
+    p_sit: ["*ken", "ken"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/ken, citing Coblin 1986 and Matisoff STEDT "Proto-Sino-Tibetan: *ken ⪤ mkyen (Coblin, 1986); Proto-Tibeto-Burman: *ken ⪤ *m-kyen (Matisoff, STEDT) # to see # to know; Old Chinese 見 *kˁen-s" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/ken; IPA: reconstruction notation as the row's other cells
+    egy_dem: ["nw", "nau"],  // Coptic Dictionary Online C2578 ⲛⲁⲩ, etymology field (TLA Demotic lemma d3081) "ⲛⲁⲩ; egy_lemma nwꜣ, demo_lemma 'nw(e)' d3081, english 'to see; to look; to watch'" https://coptic-dictionary.org/entry/C2578; IPA: Coptic reflex ⲛⲁⲩ, written /nau/ in the cop row see cell
   }
 };

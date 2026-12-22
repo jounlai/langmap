@@ -848,6 +848,7 @@ WORDS.island = {
     bsk: "jazira",
     abs: "pulaw",
     moh: "plain",
+    p_kor: "syem",
   },
   family2: {
     hi: "tappu",
@@ -1654,5 +1655,6 @@ WORDS.island = {
     bsk: ["jaziirá", "dʑaziːˈra"],  // Yoshioka Noboru 2012, A Reference Grammar of Eastern Burushaski, glossary: 'jaziirá Y PL -ŋ island ¶ UR jazīra' "jaziirá Y PL -ŋ island || AA.#142 ¶ UR jazīra" https://archive.org/details/a-reference-grammar-of-eastern-burushaski-by-yoshioka-noboru; IPA: source transcription: doubled vowel = long, acute = accent; j→dʒ [verifier: The word is confirmed in the glossary. The IPA is changed: this row writes j as dʑ (east jil manáas /dʑil maˈnaːs/), not dʒ.]
     abs: ["pulu", "pulu"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia "pulu 1 pulau: -- Pombo seng ada ..." https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule (surface = IPA)
     moh: ["kawè:noʼ", "kawèːnoʔ"],  // English Wiktionary (Mohawk entries, via kaikki.org Mohawk dump) "kawè꞉noʼ [noun] island" https://kaikki.org/dictionary/Mohawk/; IPA: row's regular rule (: = ː, ʼ = ʔ, as ò:niareʼ /òːnjareʔ/)
+    p_kor: ["*syəm", "sjəm"],  // StarLing koret (EDAL), citing Nam 305, KED 953 "Proto-Korean: *sjǝ̄m Meaning: island Russian meaning: остров Modern Korean: sǝm Middle Korean: sjǝ̄m" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=island&method_meaning=substring; IPA: Row writes the glide as y in surface and j in IPA (*spyə /spjə, *hyəl /hjəl); length/accent dropped
   },
 };

@@ -575,6 +575,10 @@ WORDS.hot = {
     ave: "garmah",
     sog: "garmah",
     txb: "plain",
+    hit: "plain",
+    kho: "garmah",
+    p_sit: "plain",
+    vi_nom: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1117,5 +1121,9 @@ WORDS.hot = {
     ave: ["𐬔𐬀𐬭𐬆𐬨𐬀", "ɡarma"],  // IE-CoR (lexibank/iecor), Avestan: Younger, meaning 'hot', lexeme 128-186-1 "128-186-1 | garəma | phonemic ɡarma | native 𐬔𐬀𐬭𐬆𐬨𐬀" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form, as the row uses for back (parʃti)
     sog: ["γrm", "ɣarm"],  // IE-CoR (lexibank/iecor), Sogdian, meaning 'hot', lexeme 271-186-1 "271-186-1 | γarm | phonemic ɣarm | native γrm | reconstructed from M γrm" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form, as the row's other IE-CoR cells (fog myγ meːɣ)
     txb: ["𑀏𑀫𑀮𑁆𑀮𑁂", "emalle"],  // IE-CoR (lexibank/iecor), Tocharian B, meaning 'hot', lexeme 82-186-1 "82-186-1 | emalle | phonemic eˈməlle" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row writes the transliteration without stress or a→ə (big orotstse /orotstse/, dry asāre /asaːre/)
+    hit: ["𒀀𒀀𒀭𒍝", "aːnts"],  // IE-CoR (lexibank iecor forms.csv), Hittite, meaning 'hot', citing HW² A 44-45 and Kloekhorst EDHIL 164-165 "ānt- | native a-a-an-za | Lit. a participle derived from the verb ā(i)- 'to be hot', cf. HW² A 44-45 s.v. a- (1) 'warm, heiß sein', EDHIL 164-165 s.v. ā(i)- 'to be hot'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Signs a-a-an-za: plene a-a = aː, nom. sg. -anza = -ants as the row's dry 𒄩𒋫𒀭𒍝 xaːtants
+    kho: ["𑀕𑁆𑀭𑀸𑀫", "ɡraːmə"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'hot' "Khotanese | hot | grāmä | phonemic ɡraːmə | "hot, warm"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic ɡraːmə; final -ä unwritten in Brahmi as the row's 𑀩𑀺𑀲𑁆𑀢 bistə
+    p_sit: ["*tsə", "tsə"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/tsə (lists PTB *tsa-t Matisoff 2003; STEDT etymon 1844) "Verb: to be hot. Proto-Tibeto-Burman: *tsa (Benedict, 1972); *tsa-t (Matisoff, 2003); *tsa-t ⪤ *dza-t (STEDT). Descendants: Tibetan ཚ, ཚ་པོ; Proto-Kuki-Chin *saa 'to be hot'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/tsə; IPA: Reconstruction as written; row writes reconstructions as IPA directly (cold *g-raŋ /ɡ-raŋ)
+    vi_nom: ["燶", "nɔŋ˧˥"],  // English Wiktionary nóng (Vietnamese) "{{vi-adj|[[燶]], [[𤎏]]}} # hot (temperature) — Hôm nay trời nóng nhỉ? 'It's really hot today, isn't it?'" https://en.wiktionary.org/wiki/nóng; IPA: Same IPA as the vi row's hot cell nóng /nɔŋ˧˥/; first Nôm form listed, as the row's long 曳
   }
 };

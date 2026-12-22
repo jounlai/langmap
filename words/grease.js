@@ -587,6 +587,11 @@ WORDS.grease = {
     hai: "plain",
     niu: "plain",
     rap: "plain",
+    bm: "plain",
+    tao: "tabeq",
+    ssf: "plain",
+    ybe: "plain",
+    mjg: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1148,5 +1153,10 @@ WORDS.grease = {
     hai: ["kʼatsʼál", "kʼatsʼál"],  // Wiktionary Appendix:Haida Swadesh list (from Lachler, Dictionary of Alaskan Haida) "|wrd066={{l|hai|k'ats'ál}} (66 = fat (noun))" https://en.wiktionary.org/wiki/Appendix:Haida_Swadesh_list; IPA: row's rule: ejectives kʼ, tsʼ unchanged (tsʼáng /tsʼáŋ), short á kept
     niu: ["gako", "ŋako"],  // Sperlich 1997, Niue Language Dictionary, via Pollex-Online "PN.GAKO | Gako | Dripping, cooking-oil; fat (adj) | (Sph)" https://pollex.org.nz/language/niue/?page=9; IPA: Niuean g = ŋ (row: gata /ŋata); Tokelauan row has the same gako /ŋako for grease
     rap: ["morii", "moɾii"],  // Weber via Pollex-Online, Easter Island "NP.MOOLII | Morii | Grease, fat; lamp, torch; candle | (Wbr)" https://pollex.org.nz/language/easter-island/?page=16; IPA: row's rule r→ɾ; vowels as spelled
+    bm: ["kɛn", "kɛn"],  // Bamadaba (Vydrin et al.) "kɛ́n (kɛ́) n. 1 • graisse." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography, tones dropped as in row (cf. nɛn /nɛn)
+    tao: ["tava", "tava"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "tava 脂肪；油脂" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
+    ssf: ["lhimash", "ɬimaʃ"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "lhimash 油，油脂，脂肪" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (lh=ɬ, sh=ʃ)
+    ybe: ["tönaχ", "tønaχ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "fat (n.)=tö(y)naχ" https://github.com/lexibank/robbeetstriangulation; IPA: phonemic source transcription
+    mjg: ["ooku", "oːku"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "fat (n.)=ooku" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule
   }
 };

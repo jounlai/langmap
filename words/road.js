@@ -764,6 +764,16 @@ WORDS.road = {
     stq: "wegaz",
     duu: "plain",
     jya: "plain",
+    bm: "plain",
+    vot: "teje",
+    fkv: "teje",
+    mwl: "camminus",
+    ers: "plain",
+    qxs: "plain",
+    bca: "plain",
+    kim: "plain",
+    cjs: "yol",
+    myp: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1515,5 +1525,15 @@ WORDS.road = {
     stq: ["Wai", "vaːi"],  // English Wiktionary Wai / wai (Saterland Frisian), via kaikki.org "Wai noun (masculine): way; plural Weege. From Old Frisian wei. (spelling wai: IPA /vaːi/)" https://en.wiktionary.org/wiki/Wai; IPA: Wiktionary IPA on the spelling wai; capitalised noun as the row writes nouns
     duu: ["mɯlŏŋ", "mɯlŏŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | road / way | mɯ³¹lŏŋ⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
     jya: ["tʂə la", "tʂəla"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | road / way | tʂə la" https://github.com/lexibank/suntb; IPA: source transcription; unprefixed two-syllable noun spaced like the row's sŋon mbo
+    bm: ["sira", "sira"],  // Bamadaba, s.v. síra (1764) "síra n. 1 • chemin, itinéraire. sírakun. kà síra mìnɛ se mettre en route ... án yé síra bìla nous nous sommes trompés de route" https://cormand.huma-num.fr/Bamadaba/lexicon/s.htm; IPA: Regular orthography, tones dropped (row style)
+    vot: ["tee", "teː"],  // Vadja keele sõnaraamat (EKI), s.v. tee; en.wiktionary tee (Votic) 'way, road' "tee Kett. K R-Eur. P M S Lu Li Ra J I ... tee ; teekond, reis | vn дорога, путь" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=tee&F=V&C06=et; IPA: Row orthography: doubled vowel = long (luu /luː/)
+    fkv: ["tie", "ˈtie"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup vei "vei ( subst. ) 1. (subst.) tie 2. (subst.) keino 3. (subst.) meno, (subst.) tulo" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=vei; IPA: Row orthography, diphthong ie as in pieni /ˈpieni/
+    mwl: ["camino", "kaˈminu"],  // pt.wiktionary camino (Mirandês) "={{-mwl-}}= {{paroxítona|ca|mi|no|língua=mwl}}, m # caminho" https://pt.wiktionary.org/wiki/camino; IPA: Row rule: paroxytone, final o = u (mano /ˈmanu/), pretonic a = a (cabeça)
+    ers: ["rɿpʰɑ", "rɿ˥˥pʰɑ˥˥"],  // Sun 1991 via lexibank suntb, Ersu, 路 road/way "Ersu | road / way (路) | rɿ⁵⁵phɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; ph written ʰ as in row (jipʰɑ)
+    qxs: ["ʁodʐe", "ʁo˧˧dʐe˧˧"],  // Sun 1991 via lexibank suntb, Qiang (Taoping), 路 "TaopingQiang | road / way (路) | ʁo³³dʐe³³" https://github.com/lexibank/suntb; IPA: Source transcription, row tone-letter style
+    bca: ["tʰu", "tʰu˧˧"],  // Sun 1991 via lexibank suntb, Bai (Jianchuan), 路 "JianchuanBai | road / way (路) | thu³³" https://github.com/lexibank/suntb; IPA: Source transcription, row style
+    kim: ["оруӄ", "oruq"],  // fr.wiktionary оруӄ (tofalar); listed in fr 'chemin' and ru 'дорога' translation tables "'''оруӄ''' # Chemin, route, voie." IPA: Row rule ӄ = q (ӄан /qan/), plain Cyrillic reading
+    cjs: ["чол", "tʃol"],  // fr.wiktionary чол (shor); ru.wiktionary дорога translations "'''чол''' # Chemin, route, voie." IPA: Row rule ч = tʃ (чарғанат /tʃarɣanat/)
+    myp: ["xagí", "ʔaɡí"],  // fr.wiktionary xagí (Pirahã), citing Everett 1983 p.357 and Handbook of Amazonian Languages 1 p.221 "'''xagí''' # Chemin, sentier. xagí gahióo xogií ... 'la piste d'atterrissage est grande'" https://fr.wiktionary.org/wiki/xagí; IPA: Row rule x = ʔ, g = ɡ
   }
 };

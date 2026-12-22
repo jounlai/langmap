@@ -728,6 +728,15 @@ WORDS.neck = {
     plg: "plain",
     duu: "plain",
     jya: "plain",
+    ers: "plain",
+    qxs: "plain",
+    tao: "plain",
+    bm: "plain",
+    vot: "kaklas",
+    yuy: "kujuxun",
+    ybe: "boyin",
+    tpy: "plain",
+    ame: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1436,5 +1445,14 @@ WORDS.neck = {
     plg: ["loqosot", "loqosot"],  // IDS Pilagá via lexibank/ids "neck | lo-ḳosot" https://github.com/lexibank/ids; IPA: IDS phonemic; ḳ→q, no hyphen as in the row (lowaq)
     duu: ["liŋɡɯi", "liŋɡɯi"],  // Sun 1991 (Trung) via lexibank/suntb "Trung neck 脖子: liŋ⁵⁵gɯi⁵³" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones dropped as in the row (dɯɡɯi)
     jya: ["tə-mki", "təmki"],  // Sun 1991 (Maerkang rGyalrong) via lexibank/suntb "MaerkangrGyalrong neck 脖子: tə mki" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription in the row's prefix style
+    ers: ["htuɑrɑ", "htuɑ˧˧rɑ˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "248_neck 脖子: htuɑ³³rɑ⁵⁵"; IPA: source transcription (preaspirated h kept as row tongue htsɿ)
+    qxs: ["ʂɿkie", "ʂɿ˧˩kie˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Qiang (Taoping) "248_neck 脖子: ʂɿ³¹kie³³"; IPA: source transcription
+    tao: ["zagaw", "zaɡaw"],  // 原住民族語言線上詞典, 雅美語 (also zagow); ABVD Yami zagaw "zagaw | root zagaw | 脖子"; IPA: regular orthography
+    bm: ["kan", "kan"],  // Bamadaba (Dumestre/Vydrine, cormand.huma-num.fr Bamadaba lexicon); en.wiktionary kan [kã˦ã˨] "kán … n. 1 • cou, gorge"; IPA: regular orthography; same as row language=kan/kan (homonym lock neck/language)
+    vot: ["kaglõ", "ˈkaɡlɑ"],  // en.wiktionary kaglõ (Votic) "kaglõ noun: neck /ˈkɑɡlɑ/"; IPA: stated IPA, row style (kukkõ/ˈkukːɑ)
+    yuy: ["gudʒyyn", "ɡudʒyːn"],  // rob Shira-Yughur gudʒyyn; ABVD Eastern Yugu guʤyyn "neck: gudʒyyn"; IPA: source transcription; long vowel as row uu/uː
+    ybe: ["moin", "moin"],  // lexibank rob WestYugur; ABVD moen "neck: moin"; IPA: source transcription
+    tpy: ["hot", "hot"],  // IDS Trumai "neck: (ha) hot"; IPA: IDS notation
+    ame: ["c̈henopets", "tʂenopets"],  // NorthPeruLex, Yanesha' "neck: tʂenopets"; IPA: IPA from source; c̈h=tʂ (row yoc̈hrets/jotʂɾets)
   }
 };

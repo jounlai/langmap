@@ -827,6 +827,7 @@ WORDS.monkey = {
     ar_sy: "plain",
     luy: "nkima",
     teo: "plain",
+    djr: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1612,5 +1613,6 @@ WORDS.monkey = {
     ar_sy: ["سعدان", "sʕaˈdaːn"],  // F. E. Crow, Arabic Manual (Syrian dialect), 1901 ""monkey, n. s'adān p. sa'ādīn."" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (' = ʕ) [verifier: The word is confirmed: 'monkey, n. s'adān p. sa'ādīn'. But Crow writes s'adān with the ʕ right after s and the vowel after it, so the IPA should follow his tran]
     luy: ["ekhima", "exima"],  // English Wiktionary, monkey translations (primate) ""Luhya: ekhima"" https://en.wiktionary.org/wiki/monkey; IPA: Row rule kh = x (omukhono omuxono, khulia xulia)
     teo: ["edokolet", "edokolet"],  // Kitching 1915, Handbook of the Ateso Language "edokolet, -eni, s., monkey"; IPA: regular orthography as in the row
+    djr: ["maŋgi", "maŋɡi"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search "maŋgi monkey" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
   },
 };

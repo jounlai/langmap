@@ -650,6 +650,14 @@ WORDS.river = {
     abe: "sipowi",
     ude: "plain",
     orh: "plain",
+    ers: "plain",
+    bca: "plain",
+    nuf: "plain",
+    yuy: "plain",
+    ybe: "plain",
+    cjs: "plain",
+    acu: "plain",
+    cni: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1269,5 +1277,13 @@ WORDS.river = {
     abe: ["sibo", "sibo"],  // Wiktionary Abenaki entry sibo "sibo (noun): river; from Proto-Algonquian *si·po·wi" https://en.wiktionary.org/wiki/sibo; IPA: row orthography rule (transparent)
     ude: ["биаса", "biasa"],  // Wiktionary Appendix:Tungusic Swadesh lists (Udege column) "river — Udege биаса (biasa), ули (uli)" https://en.wiktionary.org/wiki/Appendix:Tungusic_Swadesh_lists; IPA: stated transliteration biasa (ули skipped: it is the row's water)
     orh: ["bira", "bira"],  // Li & Whaley, Vocabulary Oroqen, via Wiktionary Appendix:Tungusic Swadesh lists "river — Oroqen (IPA) bira" https://en.wiktionary.org/wiki/Appendix:Tungusic_Swadesh_lists; IPA: source IPA
+    ers: ["dʒokʰuɑ", "dʒo˥˥kʰuɑ˥˥"],  // Sun 1991 (lexibank suntb), Ersu "river 河: dʒo⁵⁵khuɑ⁵⁵"; IPA: Sun IPA; kh→kʰ as row (ŋkʰuɑ)
+    bca: ["ko", "ko˨˩"],  // Sun 1991 (lexibank suntb), Jianchuan Bai "river 河: ko²¹ (same form as row sea ko˨˩; river/sea homonym)"; IPA: Sun IPA, tone letters
+    nuf: ["khɹɔ̃55ɑ̃31", "kʰɹɔ̃˥˥ɑ̃˧˩"],  // Sun 1991 (lexibank suntb), Bijiang Nusu "river 河: khɹɔ̃⁵⁵ɑ̃³¹"; IPA: Sun IPA; kh→kʰ as row (tʂhuẽ /tʂʰuẽ)
+    yuy: ["ʁol", "ʁol"],  // Robbeets 2021 (robbeetstriangulation), Shira-Yughur "river (n.): Gol; mereen"; IPA: Robbeets G written ʁ as row does (fire ʁal = Robbeets Gal)
+    ybe: ["ügüs", "yɡys"],  // Robbeets 2021 (robbeetstriangulation), WestYugur "river (n.): su; ügüs"; IPA: row writes ü as y (kün /kyn)
+    cjs: ["суғ", "suɣ"],  // Robbeets 2021 (robbeetstriangulation), Shor "river (n.): suɣ; ? čulat (same word as row water суғ; water/river homonym)"; IPA: as row
+    acu: ["entsa", "entsa"],  // NorthPeruLex (lexibank northperulex), Achuar "river: éntsa"; IPA: row writes e as e (enentai /enentai)
+    cni: ["ñateni", "ɲateni"],  // Amazonian Voices (lexibank amazonianvoices), Asháninka "river: ɲateni"; IPA: source IPA
   }
 };

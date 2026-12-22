@@ -704,6 +704,11 @@ WORDS.see = {
     orh: "ice",
     wrh: "plain",
     xul: "plain",
+    ers: "plain",
+    qxs: "plain",
+    nuf: "plain",
+    bca: "plain",
+    myp: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1387,5 +1392,10 @@ WORDS.see = {
     orh: ["itʃə", "itʃə"],  // WOLD Oroqen vocabulary via lexibank/wold "Oroqen | to see | itʃə- | segments i tʃ ə" https://wold.clld.org/; IPA: WOLD segments
     wrh: ["ngaay", "ŋaːj"],  // Bowern 2012 via lexibank/bowernpny, Wiradjuri "Wiradjuri | see | ngaay | segments ŋ aː j" https://github.com/lexibank/bowernpny; IPA: stated segments; monosyllable no stress (as wiiny /wiːɲ/)
     xul: ["goolang", "ɡoːlaŋ"],  // Bowern 2012 via lexibank/bowernpny, Ngunawal "Ngunawal | see | goolang | segments g oː l a ŋ" https://github.com/lexibank/bowernpny; IPA: stated segments; row oo=/oː/ (goondal /ɡoːndal/)
+    ers: ["ndo", "ndo˥˥"],  // Sun 1991 via lexibank suntb, Ersu, 看见 see "Ersu | see (看见) | ndo⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription, row tone-letter style
+    qxs: ["tɕy", "tɕy˧˧"],  // Sun 1991 via lexibank suntb, Qiang (Taoping), 看见 "TaopingQiang | see (看见) | tɕy³³" https://github.com/lexibank/suntb; IPA: Source transcription, row tone-letter style
+    nuf: ["ɹu31thɑ55", "ɹu˧˩tʰɑ˥˥"],  // Sun 1991 via lexibank suntb, Nusu (Bijiang), 看见 "BijiangNusu | see (看见) | ɹu³¹thɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; th kept in surface, tʰ in IPA as row (tɕhyi31zɑ53 /tɕʰyi˧˩zɑ˥˧/)
+    bca: ["xɑ̃kẽ", "xɑ̃˥˥kẽ˦˨"],  // Sun 1991 via lexibank suntb, Bai (Jianchuan), 看见 "JianchuanBai | see (看见) | xɑ̃⁵⁵kẽ⁴²" https://github.com/lexibank/suntb; IPA: Source transcription, row style
+    myp: ["xobi", "ʔobi"],  // fr.wiktionary xobi (Pirahã), citing Everett 1983 p.365 "'''xobi''' # Voir." https://fr.wiktionary.org/wiki/xobi; IPA: Row rule x = ʔ
   }
 };

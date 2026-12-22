@@ -441,6 +441,14 @@ WORDS.newspaper = {
     xsr: "plain",
     rar: "newssheet",
     ch: "coin",
+    smj: "opinion",
+    sma: "plain",
+    ale: "coin",
+    ckt: "coin",
+    kca: "coin",
+    niv: "coin",
+    sel: "coin",
+    ykg: "coin",
   },
   family2: {
     ar: "leaf",
@@ -845,6 +853,14 @@ WORDS.newspaper = {
         xsr: "plain",
         rar: "loan",
         ch: "loan",
+        smj: "loan",
+        sma: "plain",
+        ale: "loan",
+        ckt: "loan",
+        kca: "loan",
+        niv: "loan",
+        sel: "loan",
+        ykg: "loan",
       },
       family2: {
         gu: "loan",
@@ -1237,6 +1253,14 @@ WORDS.newspaper = {
         xsr: "plain",
         rar: "newspaper",
         ch: "gazeta",
+        smj: "avis",
+        sma: "plain",
+        ale: "gazeta",
+        ckt: "gazeta",
+        kca: "gazeta",
+        niv: "gazeta",
+        sel: "gazeta",
+        ykg: "gazeta",
       },
       family2: {
         ar: "plain",
@@ -1643,5 +1667,13 @@ WORDS.newspaper = {
     xsr: ["ཚག་པར", "tsʰakpar"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.192 "newspaper ཚག་པར། tshākpar" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription tsh = tsʰ; tone dropped
     rar: ["nūtipēpa", "nuːtipeːpa"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "nūtipēpa — Rarotonga(n) 1. (n.) Newspaper. ... [Eng. newspaper.]" https://rarotonga.cookislandsdictionary.com/search?keywords=newspaper; IPA: macron = long vowel as in row (mā /maː)
     ch: ["gaseta", "ɡaˈseta"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter G "gaseta n. newspaper, journal, periodical, gazette, publication. ... From: Sp. gaceta." https://natibunmarianas.org/g/; IPA: regular orthography; penultimate stress as in row (paluma /paˈluma)
+    smj: ["avijssa", "ˈavijsːa"],  // NorthEuraLex (Dellert 2020) Lule Sami "410_newspaper: avijssa /ɑvijsːɑ/"; IPA: NorthEuraLex IPA
+    sma: ["plaerie", "ˈpʰlæːriɛ"],  // NorthEuraLex (Dellert 2020) Southern Sami "410_newspaper: plaerie /pʰlæːriɛ/"; IPA: NorthEuraLex IPA (row writes pʰ: plaave /ˈpʰlɑːβɛ)
+    ale: ["gasiitax̂", "ɡasiːtaχ"],  // NorthEuraLex (Dellert 2020) Aleut "410_newspaper: gasiita-x́ /ɡasiːtɑχ/"; IPA: NorthEuraLex IPA
+    ckt: ["газета", "ɣazʲeta"],  // NorthEuraLex (Dellert 2020) Chukchi "410_newspaper: газета /ɣazʲeta/"; IPA: NorthEuraLex IPA; Russian loan
+    kca: ["газета", "ɣazʲeta"],  // NorthEuraLex (Dellert 2020) Khanty "410_newspaper: газета /ɣazʲeta/"; IPA: NorthEuraLex IPA; Russian loan
+    niv: ["газета", "ɡæzɪetæ"],  // NorthEuraLex (Dellert 2020) Nivkh "410_newspaper: газета /ɡæzɪetæ/"; IPA: NorthEuraLex IPA; Russian loan
+    sel: ["газета", "ɡazʲeta"],  // NorthEuraLex (Dellert 2020) Selkup "410_newspaper: газета /ɡazʲeta/"; IPA: NorthEuraLex IPA; Russian loan
+    ykg: ["газета", "ɡazjeta"],  // NorthEuraLex (Dellert 2020) Tundra Yukaghir "410_newspaper: газета /ɡazjeta/"; IPA: NorthEuraLex IPA; Russian loan
   }
 };

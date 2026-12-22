@@ -741,6 +741,21 @@ WORDS.man = {
     vep: "mees",
     auj: "plain",
     tlh: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    nuf: "plain",
+    yuy: "plain",
+    ybe: "aer",
+    dlg: "aer",
+    cjs: "aer",
+    kdt: "plain",
+    hop: "plain",
+    ppl: "plain",
+    tue: "plain",
+    acu: "plain",
+    cni: "plain",
+    agt: "laki",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1457,5 +1472,20 @@ WORDS.man = {
     vep: ["mez'", "mezʲ"],  // English Wiktionary, Veps mezʹ (kaikki.org Veps dump) "mezʹ noun: man (adult male human); person, figure. From *meesi, variant of Proto-Finnic *mees"; IPA: Row's regular orthography, soft sign written ' and ʲ as in sar' /sarʲ
     auj: ["amə̀dən", "aˈmədən"],  // English Wiktionary, Appendix:Awjila Swadesh list "37 | man (adult male) | amə̀dən; 41 | husband | amə̀dən"; IPA: Row convention: grave accent marks the stressed vowel (imìn /iˈmin, afìw /aˈfiw)
     tlh: ["loD", "loɖ"],  // Okrand, The Klingon Dictionary (loD 'man, male'), as listed in Wiktionary Appendix:Klingon Swadesh list "man = loD (husband = loDnal)"; IPA: Row's Klingon notation: D = ɖ (HuD /xuɖ)
+    qxs: ["tʃɿ", "tʃɿ˧˧"],  // Sun 1991 (lexibank suntb), Taoping Qiang "man (male person) 男人: tʃɿ³³"; IPA: Sun IPA, tone letters
+    ers: ["lioliozɿ", "lio˥˥lio˥˥zɿ˧˧"],  // Sun 1991 (lexibank suntb), Ersu "man (male person): lio⁵⁵lio⁵⁵zɿ³³"; IPA: Sun IPA, tone letters
+    bca: ["tsijĩ", "tsi˧˧jĩ˨˩"],  // Sun 1991 (lexibank suntb), Jianchuan Bai "man (male person): tsi³³jĩ²¹"; IPA: Sun IPA, tone letters
+    nuf: ["ʔiu̱53ɑ31", "ʔiu̱˥˧ɑ˧˩"],  // Sun 1991 (lexibank suntb), Bijiang Nusu = row source "man (male person): ʔiu̱⁵³ɑ³¹"; IPA: Sun IPA; row keeps tone digits in surface, letters in IPA
+    yuy: ["ere", "ere"],  // Robbeets 2021 (robbeetstriangulation) Shira-Yughur + ABVD Eastern Yugu "man (n.): ere; ABVD ere"; IPA: Robbeets transcription as row
+    ybe: ["eren", "eren"],  // Robbeets 2021 (robbeetstriangulation) WestYugur + ABVD Western Yugu "man (n.): eren, er, erkek; ABVD eren"; IPA: Robbeets transcription as row
+    dlg: ["эр киһи", "er kihi"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "man (n.): er kihi (row person киһи, husband эр)"; IPA: as row
+    cjs: ["эр кижи", "er kiʒi"],  // Robbeets 2021 (robbeetstriangulation), Shor "man (n.): er kiži"; IPA: ž = ж /ʒ as row (чажыл /tʃaˈʒɯl)
+    kdt: ["kuj thol", "kuj tʰol"],  // Peiros (lexibank peirosaustroasiatic), Kui "Kui man: kuj.N thol.B (row person kuj)"; IPA: Peiros phonemic form; th = tʰ as row (khew /kʰew)
+    hop: ["taaqa", "taːqa"],  // Wheeler (wheelerutoaztecan, Orayvi Hopi) + utoaztecan (Hopi) "man: tɑ̄qɑ (Wheeler); táaqa (utoaztecan)"; IPA: doubled vowel = long as row
+    ppl: ["takat", "ˈtaːkat"],  // Wheeler (wheelerutoaztecan, Pipil) + utoaztecan (Pipil) "man: tɑ̄kɑt | ukit (Wheeler); taka-t (utoaztecan)"; IPA: Wheeler long ā; penult stress as row
+    tue: ["basokʉ", "basoˈkɨ"],  // Huber & Reed 1992 (lexibank hubercolumbian), Tuyuca "man: basokí̵"; IPA: source accent; row ʉ/ɨ convention
+    acu: ["aishmang", "aiʃmaŋ"],  // NorthPeruLex (lexibank northperulex), Achuar "man (male human): áishmang [a i ʃ m a ŋ]"; IPA: source segments; row writes ŋ as ng (chingki /tʃiŋki)
+    cni: ["shirampari", "ʃiɾampaɾi"],  // Amazonian Voices (lexibank amazonianvoices), Asháninka "man: ʃiɾampaɾi"; IPA: source IPA; row spelling sh/r
+    agt: ["lʌlʌki", "lʌlʌki"],  // ABVD, Agta (Central Cagayan) "man/male: lʌlʌki"; IPA: ABVD form, row notation
   }
 };

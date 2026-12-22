@@ -873,6 +873,7 @@ WORDS.mirror = {
     dru: "plain",
     bnn: "plain",
     trv: "plain",
+    tao: "shadow",
   },
   family2: {
     my: "glass",
@@ -1694,5 +1695,6 @@ WORDS.mirror = {
     dru: ["kaylungane", "kailuŋanə"],  // 原住民族語言線上詞典 (霧台魯凱語) "kaylungane=鏡子"; IPA: row rule ng→ŋ, e→ə, ay→ai
     bnn: ["cidanuman", "tsidanuman"],  // 原住民族語言線上詞典 (郡群布農語) "cidanuman=鏡子 (also ispacidadanum, cidanumanan)"; IPA: row rule c→ts
     trv: ["lihaw", "lihaw"],  // 原住民族語言線上詞典 (太魯閣語) "lihaw=鏡子"; IPA: row orthography rule
+    tao: ["kagami", "kaɡami"],  // 原住民族語言線上詞典, 雅美語 "kagami | root kagami | 鏡子"; IPA: regular orthography (Japanese loan)
   },
 };

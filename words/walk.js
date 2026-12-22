@@ -608,6 +608,13 @@ WORDS.walk = {
     jup: "plain",
     wrh: "plain",
     xul: "plain",
+    ers: "plain",
+    qxs: "plain",
+    bca: "plain",
+    bm: "plain",
+    slr: "yori",
+    szy: "plain",
+    ar_ps: "masha",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1186,5 +1193,12 @@ WORDS.walk = {
     jup: ["gʼetgʼoʔ", "ɡʼetɡʼoʔ"],  // WOLD Hup vocabulary (Epps) via lexibank/wold "Hup | to walk | g’etg’oʔ- | segments g’ e t g’ o ʔ" https://wold.clld.org/; IPA: WOLD segments; row writes gʼ /ɡʼ/ (bite gʼǝç /ɡʼəç/), verb stems bare
     wrh: ["yanaay", "ˈjanaːj"],  // Bowern 2012 Pama-Nyungan database (lexibank/bowernpny), Wiradjuri; Grant & Rudder spelling "Wiradjuri | walk | yanaay | segments j a n aː j" https://github.com/lexibank/bowernpny; IPA: stated segments; row stress on first syllable
     xul: ["yarrabajay", "jarabacaj"],  // Bowern 2012 via lexibank/bowernpny, Ngunawal "Ngunawal | walk | yarrabajay | segments j a r a b a c a j" https://github.com/lexibank/bowernpny; IPA: stated segments; row j=/c/ (ija /ica/)
+    ers: ["ʂɿʂɿ", "ʂɿ˧˧ʂɿ˥˥"],  // Sun 1991 (lexibank suntb), Ersu "walk=ʂɿ³³ʂɿ⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone numerals to tone letters as in row
+    qxs: ["kə", "kə˧˧"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) "walk=kə³³ (go=kə³³ too)" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bca: ["pe", "pe˦˦"],  // Sun 1991 (lexibank suntb), Bai (Jianchuan) "walk=pe⁴⁴" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bm: ["taama", "taːma"],  // Bamadaba (Vydrin et al.), French index and entry "marcher: ɲà, ɲɛ̀, táama, tágama, tɔ́gɔma; táama n. voyage, marche (also verb)" https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography (aa = aː as in row fɛɛrɛ /fɛːrɛ)
+    slr: ["yürğüsi", "jyrɣysi"],  // English Wiktionary, Salar yürğüsi "yürğüsi verb: to walk, go; /jyrɣysi/" https://en.wiktionary.org/wiki/y%C3%BCr%C4%9F%C3%BCsi; IPA: stated in source
+    szy: ["muculil", "mutsulil"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "muculil (root culil) 走" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (c=ts)
+    ar_ps: ["يمشي", "ˈjimʃi"],  // English Wiktionary, South Levantine (Palestinian–Jordanian) Arabic مشى, conjugation table "مشى (maša) to walk; 3sg m subjunctive يمشي (yimši)" https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%89; IPA: Wiktionary romanization of the ajp conjugation; row uses the 3sg imperfect (ياكل, يشرب)
   }
 };

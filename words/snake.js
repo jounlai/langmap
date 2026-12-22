@@ -1124,6 +1124,8 @@ WORDS.snake = {
     dje: "plain",
     bla: "plain",
     zdj: "nyoka",
+    ale: "earth",
+    ame: "plain",
   },
   routes: {
     crawl: {"color":"#059669","emoji":"🐾","en":"a \"crawler\" (serpent, सर्प, yılan, snake)","ja":"「這うもの」 (serpent, सर्प, yılan, snake)","ko":"'기는 것' (serpent, सर्प, yılan, snake)","zh":"“爬行者” (serpent, सर्प, yılan, snake)","yue":"「爬嘅嘢」 (serpent, सर्प, yılan, snake)","vi":"\"kẻ bò\" (serpent, सर्प, yılan, snake)","th":"\"ตัวที่เลื้อย\" (serpent, सर्प, yılan, snake)","id":"\"si perayap\" (serpent, सर्प, yılan, snake)","hi":"\"रेंगने वाला\" (serpent, सर्प, yılan, snake)","de":"„der Kriechende“ (serpent, सर्प, yılan, snake)","fr":"« celui qui rampe » (serpent, सर्प, yılan, snake)","it":"«quello che striscia» (serpent, सर्प, yılan, snake)","es":"«el que se arrastra» (serpent, सर्प, yılan, snake)","pt":"«o que rasteja» (serpent, सर्प, yılan, snake)","ru":"«ползущий» (serpent, सर्प, yılan, snake)","uk":"«повзучий» (serpent, सर्प, yılan, snake)","ar":"«الزاحف» (serpent, सर्प, yılan, snake)","he":"\"הזוחל\" (serpent, सर्प, yılan, snake)","sw":"\"mtambaaji\" (serpent, सर्प, yılan, snake)"},
@@ -2207,5 +2209,7 @@ WORDS.snake = {
     dje: ["gondi", "ɡondi"],  // French Wiktionary, Zarma 'gondi' "gondi — Serpent." https://fr.wiktionary.org/wiki/gondi; IPA: row orthography rule (g = ɡ as gunde /ɡunde)
     bla: ["pitsííksiinaa", "pitsíːksiːnaː"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nan | pitsííksiinaa | snake (also piksííksiinaa, isttsííksiina 'snake')"; IPA: Row rule: double vowel → long
     zdj: ["nyoha", "ɲoha"],  // Grollemund et al. 2015 Bantu dataset via lexibank grollemundbantu, G44a Ngazija "g44angazija | snake | ɲóha" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped. The surface uses the row's ny spelling (nyile ɲile).
+    ale: ["smiiyax̂", "smiːjɑχ"],  // NorthEuraLex (Dellert et al. 2020) "Aleut snake: smiiya-x́ [smiːjɑχ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA [verifier: NELex Schlange[Tier] smiiya-x́ confirmed; x̂ as in the row]
+    ame: ["shechep̃", "ʃetʃepʲ"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' snake: ʃet͡ʃepʲ" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (sh=ʃ, ch=tʃ, p̃=pʲ as in p̃a /pʲa/)
   },
 };

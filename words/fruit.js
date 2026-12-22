@@ -633,6 +633,9 @@ WORDS.fruit = {
     ruq: "plain",
     hai: "plain",
     fra_jer: "fructus",
+    vot: "plain",
+    slr: "yemis",
+    szy: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1233,5 +1236,8 @@ WORDS.fruit = {
     ruq: ["plod", "plot"],  // English Wiktionary, Appendix:Megleno-Romanian Swadesh list "fruit = plod"; IPA: Row's regular orthography incl. final devoicing (drob /drop)
     hai: ["g̱áan", "ɢɑ́ːn"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "fruit = g̱áan"; IPA: Row's regular Alaskan Haida rules: g̱ = ɢ, áa = ɑ́ː (g̱ándl /ɢándl, táan /tʰɑ́ːn)
     fra_jer: ["frit", "fri"],  // English Wiktionary, Norman frit, labelled Jersey (kaikki.org Norman dump) "frit (Jersey) masculine: fruit"; IPA: Row's regular rule: final consonant silent (pid /pi, nez /neː)
+    vot: ["vilʹlʹõ", "ˈviʎːɑ"],  // Wiktionary (Votic) via kaikki.org "vilʹlʹõ (noun) /ˈviʎːɑ/: grain, cereal; fruit. From Proto-Finnic *vilja"; IPA: Pronunciation stated in the entry
+    slr: ["yimiş", "jimiɕ"],  // Wiktionary (Salar) via kaikki.org "yimiş (noun) /jimiɕ/: fruit. Cognate to Turkish yemiş"; IPA: Pronunciation stated in the entry (first variant)
+    szy: ["heci", "hətsi"],  // Wiktionary (Sakizaya) via kaikki.org "heci (noun) /hə.ˈt͡si/: fruit (of a plant)"; IPA: Pronunciation stated in the entry; written without stress or tie bar, as in the row (balucuʼ /balutsuʔ)
   }
 };

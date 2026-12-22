@@ -674,6 +674,17 @@ WORDS.sit = {
     ie: "sed",
     duu: "plain",
     jya: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    yuy: "plain",
+    ybe: "olur",
+    cjs: "olur",
+    kdt: "plain",
+    hop: "plain",
+    ppl: "plain",
+    ame: "plain",
+    ssf: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1319,5 +1330,16 @@ WORDS.sit = {
     ie: ["seder", "seˈder"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue s) "SIT -- seder. TO ~ DOWN: sedentar se; (of hens) covar" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_s; IPA: regular orthography; infinitive stressed on -er like the row's morder /morˈder/, morir /moˈrir/
     duu: ["ɹɔŋ", "ɹɔŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | sit | ɹɔŋ⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
     jya: ["ka-ȵi", "kaȵi"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | sit | ka ȵi" https://github.com/lexibank/suntb; IPA: source transcription; verb form like the row's ka-za
+    qxs: ["dzo", "dzo˧˧"],  // Sun 1991 (lexibank suntb), Taoping Qiang "sit 坐: dzo³³"; IPA: Sun IPA, tone letters
+    ers: ["zɿ", "zɿ˥˥"],  // Sun 1991 (lexibank suntb), Ersu "sit 坐: zɿ⁵⁵ (homophone of row snow zɿ˥˥)"; IPA: Sun IPA, tone letters
+    bca: ["kv", "kv˦˨"],  // Sun 1991 (lexibank suntb), Jianchuan Bai "sit 坐: kv⁴²"; IPA: Sun IPA, tone letters
+    yuy: ["suu", "suː"],  // Robbeets 2021 (robbeetstriangulation) Shira-Yughur + ABVD Eastern Yugu "sit (v.): suu; ABVD suu-"; IPA: Robbeets transcription; long vowel as row
+    ybe: ["oltur", "oltur"],  // Robbeets 2021 (robbeetstriangulation), WestYugur "sit (v.): oltur-"; IPA: Robbeets transcription; bare stem as row verbs (ič, kör)
+    cjs: ["одур", "odur"],  // Robbeets 2021 (robbeetstriangulation), Shor "sit (v.): odur-"; IPA: bare stem as row verbs (иш, чии)
+    kdt: ["təkaw", "təkaw"],  // Peiros (lexibank peirosaustroasiatic), Kui "Kui sit: təkaw.N"; IPA: Peiros phonemic form
+    hop: ["qatu", "qatɨ"],  // Wheeler (wheelerutoaztecan, Orayvi Hopi) + utoaztecan (Hopi) "sit: qɑtɯ | jēse (Wheeler); sit (sit down) qátɨ (utoaztecan)"; IPA: Hopi u = ɨ as row (kiihu /kiːhɨ)
+    ppl: ["mutalia", "mutaːˈlia"],  // Wheeler (wheelerutoaztecan, Pipil); utoaztecan (Pipil) "sit: mutɑ̄liɑ | mutsintɑ̄liɑ (Wheeler); talia (utoaztecan)"; IPA: Wheeler long ā; penult stress as row
+    ame: ["aneñets", "aneɲets"],  // NorthPeruLex (lexibank northperulex), Yanesha' "sit: aneɲets"; IPA: source IPA; row ñ = ɲ; -ets verbs like row eat rreñets
+    ssf: ["milhungqu", "miɬuŋqu"],  // ABVD, Thao B96 (Blust) "to sit: mi-lhuŋqu"; IPA: lh = ɬ as row (talhum /taɬum); ŋ written ng (unglai /uŋlai)
   }
 };

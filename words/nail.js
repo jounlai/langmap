@@ -631,6 +631,22 @@ WORDS.nail = {
     frr: "naglaz",
     jya: "plain",
     duu: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    djr: "plain",
+    vot: "kunce",
+    kca: "kunce",
+    evn: "plain",
+    itl: "plain",
+    ckt: "plain",
+    niv: "plain",
+    ale: "plain",
+    enf: "plain",
+    yux: "plain",
+    dlg: "tirngak",
+    yuy: "kimusun",
+    ybe: "tirngak",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1231,5 +1247,21 @@ WORDS.nail = {
     frr: ["näägel", "ˈnɛːɡəl"],  // Wiktionary North Frisian entry näägel "(Mooring) fingernail, toenail; plural näägle"; IPA: row's Mooring rule (ää = ɛː as in ääse /ˈɛːzə/, cf. föögel /ˈføːɡəl/)
     jya: ["ta-ndzu", "tandzu"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | fingernail | ta ndzu" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription
     duu: ["ɲɯl", "ɲɯl"],  // Sun Hongkai et al. 1991 (Trung/Dulong) via lexibank/suntb "Trung | fingernail | ɲɯl⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row drops tone numbers (ice bɹɑp, lake nɯ)
+    qxs: ["sieqə", "sie˥˥qə˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang nail: sie⁵⁵qə⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["lɛdzɿ", "lɛ˧˧dzɿ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu nail: lɛ³³dzɿ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    bca: ["sɯtɯkɛ", "sɯ˧˧tɯ˧˩kɛ˦˦"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (JianchuanBai) "JianchuanBai nail: sɯ³³tɯ³¹kɛ⁴⁴" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    djr: ["dharirr", "d̪aɻir"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search; also Bowern 2012 Pama-Nyungan list (lexibank bowernpny) for Djambarrpuyngu "dharirr nail (of finger or toe), claw" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ) [verifier: Dictionary: dharirr 'nail (of finger or toe), claw'; Bowern d̪ a ɹ i r. Single r = ɻ by the row rule]
+    vot: ["tšüüsi", "ˈtʃyːsi"],  // Vadja keele sõnaraamat (EKI Votic dictionary) "tšüüsi Kett. Set. K P M Lu J-Must. ... küüs | vn ноготь; коготь" https://arhiiv.eki.ee/dict/vadja/; IPA: Votic orthography (tš=tʃ, double vowel=long) like the row tšivi /ˈtʃivi/
+    kca: ["кунш", "kunʃ"],  // NorthEuraLex (Dellert et al. 2020) "Northern Khanty nail (finger): кунш [kunʃ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    evn: ["осӣкта", "osiːkta"],  // NorthEuraLex (Dellert et al. 2020) "Evenki nail: осӣкта [osiːkta]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    itl: ["кʼуфкʼуф", "kʔuɸkʔuɸ"],  // NorthEuraLex (Dellert et al. 2020) "Itelmen nail: к’уфк’уф [kʔuɸkʔuɸ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; apostrophe written ʼ as in the row
+    ckt: ["вагыԓгын", "waɣəɬɣən"],  // NorthEuraLex (Dellert et al. 2020) "Chukchi nail: вагылгын [βaɣəɬɣən]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; л written ԓ and в as w per the row (выквын /wəkwən/)
+    niv: ["тыкнь", "tɨkɲ"],  // NorthEuraLex (Dellert et al. 2020) "Amur Nivkh nail: тыкнь [tɨkɲ]; таӄань" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    ale: ["qagalĝix̂", "qɑɡalʁiχ"],  // NorthEuraLex (Dellert et al. 2020) "Aleut nail: qagalǵí-x́ [qɑɡalʁíχ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA [verifier: NELex Fingernagel qagalǵí-x́ [qɑɡalʁíχ] confirmed; NELex ǵ/x́ written ĝ/x̂ as in the row (iĝamanalix, qignax̂); stress acute dropped to match the row IPA]
+    enf: ["koza", "kɔza"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets nail: коза [kɔza]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    yux: ["удьиль", "udʒiʎ"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir nail: uďiľ [ud͡ʒiʎ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA;
+    dlg: ["тыӈырак", "tɯŋɯrak"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan nail: tïŋïrak (also tarbak)" https://github.com/lexibank/robbeetstriangulation; IPA: /ɯ/, as in the row
+    yuy: ["xəməsən", "χəməsən"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur nail: xəməsən" https://github.com/lexibank/robbeetstriangulation; IPA: x=χ
+    ybe: ["tarmaq", "tɑrmɑq"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur nail: tarmaḳ, tïrmaḳ, tïrvaḳ" https://github.com/lexibank/robbeetstriangulation; IPA: ḳ=q
   }
 };

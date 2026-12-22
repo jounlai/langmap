@@ -522,6 +522,13 @@ WORDS.spit = {
     huz: "plain",
     rap: "plain",
     duu: "plain",
+    shx: "plain",
+    ssf: "plain",
+    cjs: "tupkur",
+    udi: "plain",
+    pmt: "plain",
+    mrq: "plain",
+    ame: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1007,5 +1014,12 @@ WORDS.spit = {
     huz: ["хотӏор ба̇гьа", "χotʼor bɑha"],  // IDS Hunzib via lexibank/ids "spit | хотІор ба̇гьа | xotʼor bɑha" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes х as χ, а̇ as ɑ (къа̇м /qʼɑm)
     rap: ["ʻaʻanu", "ʔaʔanu"],  // IDS Rapa Nui (Weber) via lexibank/ids "spit | ʔa-ʔanu; Englert aamu, ánu-ánu; Rouss aanu" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes glottal stop ʻ
     duu: ["lɑi", "lɑi"],  // Sun Hongkai et al. 1991 (Trung/Dulong) via lexibank/suntb; Wiktionary translation 'lai' "Trung spit 吐: lɑi⁵³" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row writes Drung without tones
+    shx: ["pʰi54 / pʰui54", "pʰi˥˦ / pʰui˥˦"],  // ABVD She (Haifeng) — same variety as row (water ɔŋ31, fire t'ɔ54, hand k'ua54) "to spit: p'i54; p'ui54"; IPA: source transcription; ' → ʰ as row hand kʰua54
+    ssf: ["matlhilhaq", "matɬiɬaq"],  // 原住民族語言線上詞典, 邵語 "matlhilhaq | root lhilhaq | 吐口水"; IPA: Thao orthography lh=ɬ (row miqilha/miqiɬa)
+    cjs: ["тӱккӱр", "tykːyr"],  // lexibank rob, Shor "Shor spit: tükkür"; IPA: source transcription
+    udi: ["ч̍упсун", "tʃʼupsun"],  // IDS (Udi) "spit: ч̍упсун (c̄ˤupsun)"; IPA: row writes ч̍ as tʃʼ (red masdar -sun like row uksun
+    pmt: ["anu", "anu"],  // IDS Tuamotuan; ABVD Tuamotu "spit: anu; huare"; IPA: regular orthography
+    mrq: ["tuha", "tuha"],  // ABVD Marquesan (Nukuhiva dialect); row is northern (hou, ahi) "to spit: tuha (southern Marquesan tufa)"; IPA: regular orthography
+    ame: ["acosheñets", "akoʃeɲets"],  // NorthPeruLex, Yanesha' "spit: akoʃeɲet͡s"; IPA: IPA from source; c=k before o (row cac/kak), sh=ʃ
   }
 };

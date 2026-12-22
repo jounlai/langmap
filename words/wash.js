@@ -580,6 +580,15 @@ WORDS.wash = {
     mns: "plain",
     ie: "lewh",
     fra_jer: "lewh",
+    qxs: "plain",
+    bca: "xi",
+    slr: "yu",
+    eve: "plain",
+    tao: "plain",
+    szy: "plain",
+    dlg: "yu",
+    ybe: "yu",
+    mjg: "ugiya",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1128,5 +1137,14 @@ WORDS.wash = {
     mns: ["ловтуӈкве", "ˈlowtuŋkʷe"],  // English Wiktionary, Northern Mansi ловтуӈкве (kaikki.org Northern Mansi dump) "ловтуӈкве verb: to wash — IPA [lowtuŋkʷe]"; IPA: Stated IPA, initial stress added as on the row's other -ӈкве verbs (хуюӈкве /ˈχujuŋkʷe)
     ie: ["lavar", "laˈvar"],  // English Wiktionary, Appendix:Interlingue Swadesh list "132 | to wash | lavar"; IPA: Row's regular Interlingue rule: stress on the vowel before the final consonant (dormir /dorˈmir, cantar /kanˈtar)
     fra_jer: ["laver", "laˈve"],  // English Wiktionary, Norman laver, labelled Jersey (kaikki.org Norman dump) "laver (Jersey) verb: to wash; laver les vaissieaux 'to wash up'"; IPA: Row's regular Jèrriais rules: infinitive -er = e, final stress marked (solé /sɔˈle)
+    qxs: ["χuəlɑ", "χuə˥˥lɑ˥˥"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) "wash (hand)=χuə⁵⁵lɑ⁵⁵; wash (clothes)=χuə⁵⁵lɑ⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bca: ["se", "se˧˧"],  // Sun 1991 (lexibank suntb), Bai (Jianchuan) "wash (hand)=se³³; wash (clothes)=se³³" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    slr: ["yüğüsi", "jyɣysi"],  // English Wiktionary, Salar yüğüsi "yüğüsi verb: to wash; /jyɣysi/" https://en.wiktionary.org/wiki/y%C3%BC%C4%9F%C3%BCsi; IPA: stated in source
+    eve: ["авда̄й", "avdaːj"],  // English Wiktionary, Even авдай (head авда̄й; Tsintsius 1952); Robbeets aw- "авдай verb: to wash" https://en.wiktionary.org/wiki/%D0%B0%D0%B2%D0%B4%D0%B0%D0%B9; IPA: row Cyrillic rule as ме̄вун /meːvun, -дай like геркадай) [verifier: Wiktionary's headword is авда̄й with a long a. The row marks length with macrons]
+    tao: ["mangoyas", "maŋojas"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "mangoyas (root oyas) 洗" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (ng=ŋ, y=j)
+    szy: ["mibanaw", "mibanaw"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "mibanaw (root banaw) 洗" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
+    dlg: ["һууй", "huːj"],  // English Wiktionary wash translation table (Dolgan һууй, tr. huuy); Robbeets et al. 2021 Dolgan hu:y "Dolgan: һууй (huuy); wash (v.)=hu:y" https://en.wiktionary.org/wiki/wash; IPA: Robbeets transcription hu:y; row verb stems like утуй /uˈtuj
+    ybe: ["ju", "ju"],  // Robbeets et al. 2021 Transeurasian basic vocabulary (lexibank robbeetstriangulation), West Yugur "wash (v.)=yu" https://github.com/lexibank/robbeetstriangulation; IPA: source y written j as the row does (star yïltïs→jïltïs, egg oya→oja)
+    mjg: ["ghua", "ʁwa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "wash (v.)=ghua" https://github.com/lexibank/robbeetstriangulation; IPA: row Mongghul orthography rule (gh=ʁ, ua=wa as snaghua /snaʁwa)
   }
 };

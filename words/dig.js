@@ -610,6 +610,10 @@ WORDS.dig = {
     kgg: "plain",
     sjd: "kajwa",
     frr_amr: "grabana",
+    djr: "plain",
+    sms: "kajwa",
+    evn: "plain",
+    slr: "karz",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1188,5 +1192,9 @@ WORDS.dig = {
     kgg: ["mek", "mek"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "118 dig — mek" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription
     sjd: ["куаййвэ", "kuajːve"],  // Wiktionary Kildin Sami entry куаййвэ + Kildin Swadesh list "куаййвэ (verb): to dig" IPA: row Cyrillic rule
     frr_amr: ["greew", "ɡreːv"],  // Wiktionary North Frisian entry greew (Föhr-Amrum) "greew — (Föhr-Amrum) to dig; alt. greewe (Mooring)" https://en.wiktionary.org/wiki/greew; IPA: row orthography rule (ee→eː, final w→v as in fiiw /fiːv/)
+    djr: ["belama", "belama"],  // Yolŋu Matha Dictionary (CDU); Bowern 2012 (bowernpny), Djambarrpuyngu "belama — dig (for roots), scratch; bowernpny 95_dig: belam(a)" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: regular Yolŋu orthography; -a citation form like the row's drink ḻuka
+    sms: ["kuäivvad", "ˈkuaivːɒd"],  // NorthEuraLex (Dellert 2020) Skolt Sami "840_dig: rääppad /raːpːɒd/, kuäivvad /kuaivːɒd/"; IPA: NorthEuraLex IPA
+    evn: ["улэми", "uləːmiː"],  // en.wiktionary 'улэми' (Evenki); NorthEuraLex Evenki 840_dig чокчоми "улэми verb 'to dig' /uləːmiː/" IPA: Wiktionary IPA
+    slr: ["qazığusı", "qɑzɨʁusɨ"],  // en.wiktionary 'qazığusı' (Salar) "qazığusı verb 'to dig' /qɑzɨʁusɨ/, inherited from Proto-Turkic *kaŕ-" https://en.wiktionary.org/wiki/qazığusı; IPA: Wiktionary IPA
   }
 };

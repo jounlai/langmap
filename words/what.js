@@ -722,6 +722,12 @@ WORDS.what = {
     cng: "plain",
     ie: "kwid",
     duu: "plain",
+    slr: "ne",
+    szy: "plain",
+    ik: "plain",
+    tao: "plain",
+    pyu: "plain",
+    aau: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1409,5 +1415,11 @@ WORDS.what = {
     cng: ["ȵi ka", "ɲi ka"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Qiang (Mawo) "MawoQiang, 986_what 'what' (什么): ȵi_ka"; IPA: source transcription; Sinological ȵ = IPA ɲ (as the sister pmi row does: ȵɛ53 → ɲɛ˥˧)
     ie: ["quo", "kwo"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue w) "WHAT -- quo. WHAT A: qual. WHATEVER: quocunc" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_w; IPA: regular orthography; qu = kw as in the row's quin /kwin/
     duu: ["tɑ̆ŋ", "tɑ̆ŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | what | tɑ̆ŋ⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
+    slr: ["nañ", "nɑŋ"],  // Wiktionary (Salar) via kaikki.org "nañ (pron) /nɑŋ/, /neŋ/, /niŋ/: what. From Proto-Turkic *nē-"; IPA: Pronunciation stated in the entry (first variant)
+    szy: ["canan", "tsanan"],  // Wiktionary (Sakizaya) via kaikki.org "canan (pron) /t͡sa.ˈnan/: what (interrogative)"; IPA: Pronunciation stated in the entry; written in the row's style (cima /tsima)
+    ik: ["su", "su"],  // Wiktionary (Inupiaq) via kaikki.org "su (pron): what (variants sua, suna)"; IPA: Regular Inupiaq orthography, as in the row (kiña /kiɲa)
+    tao: ["ikong", "ikoŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "ikong = 什麼 ; ikongo ; kong"; IPA: The row's orthography rule ng→ŋ
+    pyu: ["manay", "manaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "manay = 什麼 ; a manay = 什麼"; IPA: The row's rule y→j (enay /ənaj)
+    aau: ["pay", "paj"],  // SIL PNG Abau dictionary (Webonary, abau) "pay 3 Q.NH what. Hunkwe hu mon pay se lira so? What did you see in the river?"; IPA: The row's rule y→j
   }
 };

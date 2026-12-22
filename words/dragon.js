@@ -659,6 +659,9 @@ WORDS.dragon = {
     ie: "draco",
     lzz: "plain",
     lbe: "azhdaha",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1259,5 +1262,8 @@ WORDS.dragon = {
     ie: ["dracon", "draˈkon"],  // Haas English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue d) "DRAGON -- dracon" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_d; IPA: Stress on the vowel before the last consonant, like row avion aˈvjon, coton koˈton
     lzz: ["აჟლია", "aʒlia"],  // en.wiktionary Laz entry ajlia (via the kaikki.org Laz dump) "ajlia noun: dragon" https://en.wiktionary.org/wiki/ajlia; IPA: the Laz Latin alphabet maps one to one onto Georgian script (j = ჟ = ʒ); the row is in Georgian script
     lbe: ["аждагьа", "aʒdaha"],  // en.wiktionary translation table for dragon (mythical creature), Lak "Lak: аждагьа" https://en.wiktionary.org/wiki/dragon; IPA: regular Lak Cyrillic: ж = ʒ, гь = h; no stress mark, as in the row (water щин /ɕːin)
+    qxs: ["χbə", "χbə˨˦˩"],  // Sun Hongkai et al. 1991 藏缅语语音和词汇 (lexibank suntb), Taoping Qiang = row source (row sun/moon/ice match) "Qiang (Taoping) dragon 龙: χbə²⁴¹"; IPA: Sun IPA, tone numbers converted to row tone letters
+    ers: ["rɿdzɛ", "rɿ˧˧dzɛ˥˥"],  // Sun 1991 (lexibank suntb), Ersu = row source (water dʒo⁵⁵, mountain nbi⁵⁵ match) "Ersu dragon 龙: rɿ³³dzɛ⁵⁵"; IPA: Sun IPA, tone letters; surface toneless as row
+    bca: ["nv", "nv˨˩"],  // Sun 1991 (lexibank suntb), Jianchuan Bai = row source (fog mɯ²¹kõ⁴², sea ko²¹ match) "Bai (Jianchuan) dragon 龙: nv²¹"; IPA: Sun IPA; row keeps Sun's v vowel (belly fv /fv˦˦)
   },
 };

@@ -675,6 +675,10 @@ WORDS.skin = {
     plg: "plain",
     duu: "plain",
     jya: "plain",
+    ers: "plain",
+    qxs: "plain",
+    bca: "plain",
+    slr: "teri",
   },
   family2: {
     tr: "teri",
@@ -1318,5 +1322,9 @@ WORDS.skin = {
     plg: ["loʔok", "loʔok"],  // IDS Pilagá via lexibank/ids "skin, hide | 'l-oʔok (also 'shell')" https://github.com/lexibank/ids; IPA: IDS phonemic, hyphen dropped
     duu: ["ɑŋpɯn", "ɑŋpɯn"],  // Sun 1991 (Trung) via lexibank/suntb; Wiktionary translation vngpeun "Trung skin 皮肤: ɑŋ³¹pɯ̆n⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones/breve dropped as in the row
     jya: ["tə-ndʐi", "təndʐi"],  // Sun 1991 (Maerkang rGyalrong) via lexibank/suntb "MaerkangrGyalrong skin 皮肤: tə ndʐi" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription in the row's prefix style
+    ers: ["ndʐopi", "ndʐo˥˥pi˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "Ersu 266_skin: ndʐo⁵⁵pi⁵⁵"; IPA: Sun 1991 transcription
+    qxs: ["tʃʰɿpa", "tʃʰɿ˧˩pa˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Taoping Qiang "TaopingQiang 266_skin: tʃhɿ³¹pa³³"; IPA: Sun 1991 transcription; the row's surface keeps h (tshɿχkəmə) [verifier: suntb: TaopingQiang,266_skin,tʃhɿ³¹pa³³ is confirmed. Most of the row writes aspiration as ʰ in the surface (tʃʰɿ, tsʰi, pʰo, kʰuə), so the surface is normalise]
+    bca: ["pe", "pe˨˩"],  // Sun Hongkai et al. 1991 (lexibank suntb), Jianchuan Bai "JianchuanBai 266_skin: pe²¹"; IPA: Sun 1991 transcription
+    slr: ["tiri", "tʰirɨ"],  // Wiktionary (Salar) via kaikki.org "tiri (noun) /tʰirɨ/: skin. Cognate to Turkish deri"; IPA: Pronunciation stated in the entry
   }
 };

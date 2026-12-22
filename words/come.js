@@ -698,6 +698,13 @@ WORDS.come = {
     plg: "plain",
     duu: "lay",
     jya: "plain",
+    fkv: "tule",
+    mwl: "gwem",
+    ers: "lay",
+    qxs: "lay",
+    bca: "plain",
+    dlg: "kel",
+    myp: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1370,5 +1377,12 @@ WORDS.come = {
     plg: ["hanak", "hanak"],  // IDS Pilagá via lexibank/ids "come | h-anak" https://github.com/lexibank/ids; IPA: IDS phonemic, hyphen dropped
     duu: ["lɔʔ", "lɔʔ"],  // Sun 1991 (Trung) via lexibank/suntb "Trung come 来: lɔ̆ʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones/breve dropped as in the row (ɑʔ)
     jya: ["ka-po", "kapo"],  // Sun 1991 (Maerkang rGyalrong) via lexibank/suntb "MaerkangrGyalrong come 来: ka po" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row's verb citation ka- (ka-za /kaza)
+    fkv: ["tulla", "ˈtulːɑ"],  // Kven–Norwegian dictionary (Giellatekno/Kainun institutti, Nettidigisanat), lookup komme "komme ( verb ) (verb) tulla" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=komme; IPA: Row orthography (Finnic): ll = lː, a = ɑ (kala /ˈkɑlɑ/)
+    mwl: ["benir", "bɨˈniɾ"],  // pt.wiktionary benir (Mirandês) "={{-mwl-}}= ==Verbo== {{oxítona|be|nir|língua=mwl}} # vir" https://pt.wiktionary.org/wiki/benir; IPA: Row rule: oxytone -ir /ˈiɾ/ (bubir /buˈβiɾ/), pretonic e = ɨ (quelobrinas /kɨluˈβɾinɐs/), initial b = b
+    ers: ["lɑ", "lɑ˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb, Ersu, concept 来 come "Ersu | come (来) | lɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; row writes surface without tones, IPA with tone letters
+    qxs: ["ly", "ly˧˧"],  // Sun 1991 via lexibank suntb, Qiang (Taoping), 来 come "TaopingQiang | come (来) | ly³³" https://github.com/lexibank/suntb; IPA: Source transcription; row = Taoping list, surface without tones
+    bca: ["ɣɯ", "ɣɯ˧˥"],  // Sun 1991 via lexibank suntb, Bai (Jianchuan), 来 "JianchuanBai | come (来) | ɣɯ³⁵" https://github.com/lexibank/suntb; IPA: Source transcription; row's Sun-sourced cells write IPA without tones in surface (fv /fv˦˦/)
+    dlg: ["кэл", "kel"],  // en.wiktionary кэл (Dolgan); 'come' translation table "==Dolgan== From Proto-Turkic *kẹl- ... Verb # to come, to arrive # to walk" IPA: Row regular Cyrillic reading (эбэкээ /ebekeː/, verbs as bare stem like өл /øl/)
+    myp: ["hoagí", "hoaɡí"],  // fr.wiktionary hoagí (Pirahã), citing Everett 1983 A língua pirahã e a teoria da sintaxe p.358/364 "=== verbe === '''hoagí''' # Venir. (also noun 'fils')" https://fr.wiktionary.org/wiki/hoagí; IPA: Row rule g = ɡ, x = ʔ, tones as acute accents (xigaó /ʔiɡaó/)
   }
 };

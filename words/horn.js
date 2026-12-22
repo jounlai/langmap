@@ -632,6 +632,14 @@ WORDS.horn = {
     jya: "plain",
     moc: "plain",
     orh: "xuye",
+    slr: "bunur",
+    szy: "plain",
+    bbl: "plain",
+    ers: "plain",
+    qxs: "plain",
+    dlg: "bunur",
+    ybe: "bunur",
+    yuy: "eber",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1241,5 +1249,13 @@ WORDS.horn = {
     jya: ["tə-ru", "təru"],  // lexibank suntb (Sun 1991), rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | horn | tə ru" https://github.com/lexibank/suntb; IPA: Source transcription, prefix hyphen in surface as row (tə-pok təpok)
     moc: ["lasote", "lasote"],  // IDS Mocoví 'horn' (lexibank ids) "4-170 horn: l-asote" https://github.com/lexibank/ids; IPA: IDS phonemic, hyphen dropped as row (leso)
     orh: ["iigə", "iːɣə"],  // WOLD Oroqen 'the horn' (i:gə; phonetically i:ɣə) "Oroqen the horn | i:gə — This word is phonetically i:ɣə. There is a dialectal variant i:yə" https://wold.clld.org/; IPA: WOLD phonetic note [verifier: WOLD gives i:gə, noting it is phonetically i:ɣə. Row surfaces write long vowels doubled (muu, mɔɔ, kəərə / kəːrə), so the surface is iigə rather than iːgə.]
+    slr: ["moñıs", "moŋɨs"],  // English Wiktionary Salar entry moñıs; Robbeets et al. 2021 dataset Salar horn moŋus "moñıs [noun] horn /moŋus/, /moŋɨs/" https://en.wiktionary.org/wiki/moñıs; IPA: Wiktionary IPA
+    szy: ["ngawa", "ŋawa"],  // English Wiktionary Sakizaya entry ngawa "ngawa [noun] horn /ŋa.ˈwa/" https://en.wiktionary.org/wiki/ngawa; IPA: Wiktionary IPA; row writes no stress
+    bbl: ["მჵაჸო", "mħaʔo"],  // English Wiktionary Bats entry მჵაჸო (Kakashvili 2022 p.136b) "მჵაჸო [noun] horn /ˈmʡaʔŏ/" https://en.wiktionary.org/wiki/მჵაჸო; IPA: Wiktionary IPA, normalised to the row's ჵ = ʕ (sleep ნჵაპ /nʕapʼ/) and no breve [verifier: Word confirmed as '# horn', but the draft misquoted the IPA. Wiktionary actually gives /ˈmħaʔŏ/, not /ˈmʡaʔŏ/. Use the stated IPA without stress or the breve.]
+    ers: ["ru", "ru˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Ersu "Ersu | horn | ru⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
+    qxs: ["ʐɑqə", "ʐɑ˧˧qə˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Qiang (Taoping) "TaopingQiang | horn | ʐɑ³³|qə⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
+    dlg: ["муос", "muos"],  // English Wiktionary translation table 'horn' (Dolgan: муос); Robbeets et al. 2021 dataset Dolgan horn muos "Dolgan: муос; Robbeets: Dolgan | horn (n.) | muos" https://en.wiktionary.org/wiki/horn; IPA: Robbeets transcription; diphthong uo as the row's fire уот /uot/
+    ybe: ["moŋus", "moŋus"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | horn (n.) | moŋus" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
+    yuy: ["ewer", "ewer"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | horn (n.) | ewer" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
   }
 };

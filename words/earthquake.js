@@ -747,6 +747,7 @@ WORDS.earthquake = {
     ksh: "earth",
     ext: "earth",
     dtp_kzj: "earth",
+    tao: "plain",
   },
   family2: {
     ar_lb: "zalzala",
@@ -1442,5 +1443,6 @@ WORDS.earthquake = {
     ksh: ["Äädbevve", "ˈɛːtbɛvə"],  // Kölsch Wikipedia (ksh.wikipedia.org) article Äädbevve "En Äädbevve hät mer, wann der Boddem unger unsere Fööß enne Rock määt odder et Rappelle aanfängk." https://ksh.wikipedia.org/wiki/%C3%84%C3%A4dbevve; IPA: Compound read from the row's own cells: Ääd /ɛːt/ (earth) + bevve with short e = ɛ and vv = v (Levver /ˈlɛvʌ); initial stress like Räjeboge
     ext: ["terremotu", "tereˈmotu"],  // Extremaduran Wikipedia article Terremotu "Un terremotu — tamién llamau seísmu o sismu ... o, simplementi, tembrol de tierra ... — es una sacudia del terrenu" https://ext.wikipedia.org/wiki/Terremotu; IPA: Row rules: rr = r (perru /ˈperu), penultimate stress for a word ending in a vowel
     dtp_kzj: ["koguzuan do tanaʼ", "koɡuzuan do tanaʔ"],  // SIL Webonary Kadazan dictionary, under guzu' "koguzuan do tana' guzu' earthquake gempa bumi, gegaran bumi" https://www.webonary.org/kadazan/; IPA: Regular orthography; ʼ = ʔ as in the row
+    tao: ["kanini", "kanini"],  // 原住民族語言線上詞典, 雅美語 "kanini | root kanini | 地震"; IPA: regular orthography
   },
 };

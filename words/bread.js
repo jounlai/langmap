@@ -914,6 +914,7 @@ WORDS.bread = {
     din: "plain",
     sg: "panis",
     dtp_kzj: "roti",
+    tao: "mianbao",
   },
   family2: {
     maw: "braud",
@@ -1778,5 +1779,6 @@ WORDS.bread = {
     din: ["ayup", "ajup"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "bread — ayudp Sg: ayup. n. bread; food … ayup / ayudp SWr n. toasted or baked flour or bran, bread; dough" https://archive.org/details/englishdinkadictionary; IPA: Row rule y = j
     sg: ["mapa", "mapa"],  // Taber/Samarin, A Dictionary of Sango (1965) "mapa [mapa, mampa] N: bread - used also of some local approximations of bread made from manioc / English index: bread N: mapa N" https://archive.org/details/DictionaryOfSango; IPA: Bracketed pronunciation in source; row orthography rule
     dtp_kzj: ["louti", "louti"],  // SIL Webonary Kadazan dictionary "louti Malay bread, cake, pastry roti" https://www.webonary.org/kadazan/; IPA: Regular orthography
+    tao: ["mianpaw", "mianpaw"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "mianpaw 麵包" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
   },
 };

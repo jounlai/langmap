@@ -613,6 +613,18 @@ WORDS.cold = {
     kgg: "plain",
     pjt: "plain",
     wym: "kaldaz",
+    ers: "plain",
+    qxs: "plain",
+    tao: "plain",
+    bm: "plain",
+    eve: "plain",
+    dlg: "plain",
+    cjs: "sogik",
+    udi: "plain",
+    ybe: "plain",
+    tpy: "plain",
+    ame: "plain",
+    acu: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1186,5 +1198,17 @@ WORDS.cold = {
     kgg: ["yəɢəw", "jəɢəw"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "181 cold — jɐ.ɢɐw" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription in row convention (ɐ→ə; surface y for j as in row yuŋ /juŋ/, ɢ kept as in haɢʕo)
     pjt: ["wari", "ˈwari"],  // Wiktionary Pitjantjatjara entry wari "wari (adjective): cold" https://en.wiktionary.org/wiki/wari; IPA: row orthography rule (r→r as in kuri /ˈkuri/)
     wym: ["kāłt", "kaːwt"],  // Wiktionary Wymysorys Swadesh list (Module:Swadesh/data/wym) "181 cold — kāłt, kaołder" https://en.wiktionary.org/wiki/Module:Swadesh/data/wym; IPA: row orthography rule (ā→aː as in ād /aːt/, ł→w as in gułd /ɡuwt/)
+    ers: ["npʰi", "npʰi˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "884_cold 冷(水): nphi⁵⁵"; IPA: source transcription; aspiration h→ʰ as in row drink tsʰɛ [verifier: nphi⁵⁵ confirmed, but row writes aspiration as ʰ in the surface too (moon ɬɑpʰɛ, mouth sɿnpʰɑ, drink tsʰɛ)]
+    qxs: ["mənpe", "mən˧˩pe˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Qiang (Taoping) "884_cold 冷(水): mən³¹ pe⁵⁵"; IPA: source transcription
+    tao: ["marekmeh", "marəkməh"],  // 原住民族語言線上詞典, 雅美語; ABVD Yami marəkmə́' "marekmeh | root rekmeh | 冷"; IPA: orthography rule e=ə
+    bm: ["ka suma", "ka suma"],  // Bamadaba lexicon (cormand.huma-num.fr) "súma … vq. 1 • frais, froid, humide … jí súma ká dí"; IPA: regular orthography; vq form with ka like row good=ka ɲi
+    eve: ["иӈэнь", "iŋəɲ"],  // en.wiktionary иӈэнь (Even); Oskolskaya Tungusic dataset Even iŋeɲ "иӈэнь (iŋəņ) adj. cold; frost"; IPA: romanization stated in source; Cyrillic regular
+    dlg: ["тымныы", "tɯmnɯː"],  // lexibank rob, Dolgan "Dolgan cold: tïmnï:"; IPA: source transcription ï=ɯ (row
+    cjs: ["сооқ", "soːq"],  // lexibank rob, Shor "Shor cold: so:ḳ"; IPA: source transcription ḳ=q, row
+    udi: ["чах", "tʃaχ"],  // IDS (Udi) "cold: чах (čax)"; IPA: IDS transliteration; row х=χ
+    ybe: ["tot", "tot"],  // lexibank rob WestYugur; ABVD Western Yugu tot "cold: tot"; IPA: source transcription
+    tpy: ["tsixuʔtsa", "tsixuʔtsa"],  // IDS Trumai "cold: tsixuʔtsa"; IPA: IDS phonemic notation (row xodae)
+    ame: ["senech", "senetʃ"],  // NorthPeruLex, Yanesha' "cold: senet͡ʃ"; IPA: IPA from source; ch=tʃ (row pachor/patʃoɾ)
+    acu: ["tsetsek", "tsetsek"],  // NorthPeruLex, Achuar "cold: tsetsék"; IPA: source transcription; row drops accent in IPA (tsúwer/tsuweɾ)
   }
 };

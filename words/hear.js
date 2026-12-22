@@ -650,6 +650,16 @@ WORDS.hear = {
     stq: "hauz",
     jup: "plain",
     orh: "doldi",
+    yuy: "plain",
+    ybe: "plain",
+    dlg: "esit",
+    cjs: "plain",
+    kdt: "plain",
+    hop: "plain",
+    ppl: "plain",
+    tue: "plain",
+    agt: "deger",
+    kos: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1270,5 +1280,15 @@ WORDS.hear = {
     stq: ["here", "ˈheːrə"],  // English Wiktionary here (Saterland Frisian), via kaikki.org "here verb: to hear; to obey; to belong to. IPA /ˈheːrə/. From Old Frisian hēra" https://en.wiktionary.org/wiki/here; IPA: Wiktionary IPA
     jup: ["wɨʔ", "wɨʔ"],  // WOLD Hup vocabulary (Epps) via lexibank wold "Hup | to hear | wɨʔ- | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD segments; bare verb stem like the row's eat wæd, die naʔ
     orh: ["dɔɔldi", "dɔɔldi"],  // WOLD Oroqen vocabulary via lexibank wold "Oroqen | to hear | dɔ:ldi- | 5. no evidence for borrowing" https://wold.clld.org/; IPA: WOLD form; length written doubled as in the row (muu, aaʃɪn); bare stem like the row's eat dʒəb
+    yuy: ["aŋla", "aŋla"],  // Robbeets 2021 (robbeetstriangulation) Shira-Yughur + ABVD Eastern Yugu "hear (v.): aŋla; ABVD aŋla-"; IPA: Robbeets transcription as row
+    ybe: ["tinna", "tinːa"],  // Robbeets 2021 (robbeetstriangulation), WestYugur "hear (v.): tinna"; IPA: Robbeets segments t i nː a
+    dlg: ["иһит", "ihit"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "hear (v.): ihit"; IPA: as row (h = һ, cf. һымыыт /hɯmɯːt)
+    cjs: ["уқ", "uq"],  // Robbeets 2021 (robbeetstriangulation), Shor "hear (v.): uḳ"; IPA: ḳ = қ /q as row (қол /qol)
+    kdt: ["saŋ", "saːŋ"],  // Peiros Austroasiatic database (lexibank peirosaustroasiatic), Kui: hear sâŋ.N "Kui hear: sâŋ.N"; IPA: â = long a as row reads it (star ntaːr = Peiros ntâr) [verifier: Confirmed sâŋ.N. The row's star is written ntar in the surface with ntaːr in the IPA, so the surface leaves out the length mark and only the IPA has ː]
+    hop: ["navota", "navota"],  // Wheeler (wheelerutoaztecan, Orayvi Hopi) + utoaztecan (Hopi) "hear: nɑβotɑ (Wheeler); navota (utoaztecan)"; IPA: row writes v (tutuveni /tɨtɨveni)
+    ppl: ["kaki", "ˈkaːki"],  // Wheeler (wheelerutoaztecan, Pipil) + utoaztecan (Pipil) "hear: kɑ̄ki | kɑki (Wheeler); gak(i) (utoaztecan)"; IPA: Wheeler long ā; penult stress as row (takwa /ˈtakʷa)
+    tue: ["tʉo", "tɨˈo"],  // Huber & Reed 1992 (lexibank hubercolumbian) + chaconcolumbian, Tuyuca "hear: ti̵ó (both datasets)"; IPA: source accent; row writes ɨ as ʉ and marks stress
+    agt: ["mʌdʌngʌg", "mʌdʌŋʌɡ"],  // ABVD (Greenhill, Blust & Gray), Agta (Central Cagayan) "to hear: mʌdʌngʌg"; IPA: ABVD form in row's ʌ notation (mʌgkʌgat /mʌɡkʌɡat)
+    kos: ["lohng", "lɔŋ"],  // ABVD, Kusaie (Kosraean) "to hear: lohŋ; lɔŋ"; IPA: ABVD gives phonemic lɔŋ; row oh = ɔ (lohm /lɔm)
   }
 };

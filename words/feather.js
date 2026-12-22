@@ -654,6 +654,12 @@ WORDS.feather = {
     kgg: "plain",
     ie: "pluma",
     ruq: "peth",
+    ers: "plain",
+    qxs: "plain",
+    bca: "plain",
+    bm: "plain",
+    slr: "plain",
+    mjg: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1280,5 +1286,11 @@ WORDS.feather = {
     kgg: ["ɐhun", "ɐhun"],  // Aaley & Bodt 2020, via Wiktionary Appendix:Kusunda Swadesh list "70 | feather | ɐ.hun"; IPA: Source IPA, syllable dot dropped
     ie: ["plum", "plum"],  // English Wiktionary, Appendix:Interlingue Swadesh list "70 | feather (rather not down) | plum"; IPA: Row's regular rule (fum /fum)
     ruq: ["peană", "ˈpe̯anə"],  // English Wiktionary, Appendix:Megleno-Romanian Swadesh list "feather = peană"; IPA: Row's regular rule ea = e̯a, ă = ə (peaști /ˈpe̯aʃti, lună /ˈlunə)
+    ers: ["maʴ", "maʴ˥˥"],  // Sun 1991 (lexibank suntb), Ersu "feather=maʴ⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone numerals to tone letters as in row
+    qxs: ["χmə", "χmə˧˧"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) "feather=χmə³³" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bca: ["mɑ", "mɑ˨˩"],  // Sun 1991 (lexibank suntb), Bai (Jianchuan) "feather=mɑ²¹" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bm: ["si", "si"],  // Bamadaba (Vydrin et al.) "sí (síi; shí) n. 1 • poil. 2 • cheveu. 3 • plume." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography; one word for hair/feather counts
+    slr: ["mimilük", "mimiliux"],  // English Wiktionary, Salar mimilük (refs Potanin p.429, Stroy p.411, Lin Lianyun 1992 p.33) "tüx noun: a hair; feather (dialectal); /tʰyx/" https://en.wiktionary.org/wiki/t%C3%BCx; IPA: stated in source [verifier: Wiktionary marks tüx 'feather' as dialectal (Ili Salar) and gives mimilük as its synonym; mimilük 'feathers' /mimiliux/ is the general word and is listed first ]
+    mjg: ["fuudi", "fuːdi"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "feather (n.)=fuudi" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule (double vowel = long)
   }
 };

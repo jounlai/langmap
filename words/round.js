@@ -524,6 +524,10 @@ WORDS.round = {
     duu: "plain",
     mzh: "plain",
     orh: "plain",
+    nuf: "plain",
+    eve: "plain",
+    szy: "plain",
+    ssf: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -1007,5 +1011,9 @@ WORDS.round = {
     duu: ["ɑŋkɯlɯm", "ɑŋkɯlɯm"],  // Sun Hongkai et al. 1991 via lexibank/suntb "Trung | round | ɑŋ³¹kɯ³¹lɯ̆m⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991; tones and breve dropped
     mzh: ["lhipʼunlhi", "ɬipʼunɬi"],  // WOLD Wichí vocabulary via lexibank/wold "Wichi | round | lhip'unlhi | segments lˠ i p ʔ u n lˠ i" https://wold.clld.org/; IPA: WOLD segments; row writes lh=/ɬ/, Cʼ as ejective (tʼek /tʼek/)
     orh: ["boŋbəlin", "boŋbəlin"],  // WOLD Oroqen vocabulary via lexibank/wold "Oroqen | round | boŋbəlin | segments b o ŋ b ə l i n" https://wold.clld.org/; IPA: WOLD segments
+    nuf: ["lɔ35", "lɔ˧˥"],  // Sun 1991 (lexibank suntb), Nusu (Bijiang) "round=lɔ³⁵" https://github.com/lexibank/suntb; IPA: stated in source; surface keeps tone digits and IPA uses tone letters, as in the row
+    eve: ["мэрэ̄ты", "mərəːtɨ"],  // English Wiktionary, Even мэрэты (head мэрэ̄ты; Tsintsius 1952); Robbeets mereti "мэрэты adj: round" https://en.wiktionary.org/wiki/%D0%BC%D1%8D%D1%80%D1%8D%D1%82%D1%8B; IPA: row Cyrillic rule (э=ə, ы=ɨ as дыл /dɨl) [verifier: Wiktionary's headword has the macron, мэрэ̄ты, and the row writes macrons for long vowels (ме̄вун /meːvun)]
+    szy: ["kaymulu", "kajmulu"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "kaymulu 圓 (also sakaymulu, mulu)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (y=j)
+    ssf: ["qarimusuz", "qaɾimusuð"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "qarimusuz 圓，球" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (r=ɾ, z=ð)
   }
 };

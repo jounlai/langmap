@@ -698,6 +698,22 @@ WORDS.ash = {
     nrf_gg: "cinis",
     pjt: "plain",
     pms: "cinis",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    nuf: "plain",
+    djr: "plain",
+    vot: "tuhka",
+    itl: "plain",
+    ckt: "plain",
+    niv: "plain",
+    ale: "plain",
+    enf: "plain",
+    dlg: "kul",
+    cjs: "kul",
+    yuy: "hunesu",
+    ybe: "kul",
+    hop: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1371,5 +1387,21 @@ WORDS.ash = {
     nrf_gg: ["chendre", "ʃɑ̃dr"],  // Wiktionary 'ash' translations (Norman) "Norman: chendre f (Jersey, Guernsey)" https://en.wiktionary.org/wiki/ash; IPA: row orthography rule (ch→ʃ as in chent /ʃɑ̃/, -re→r as in arbre /arbr/)
     pjt: ["unu", "ˈunu"],  // Wiktionary Pitjantjatjara entry unu "unu (noun): ashes" https://en.wiktionary.org/wiki/unu; IPA: row orthography rule (transparent; initial stress as in ˈapu)
     pms: ["sënner", "ˈsəner"],  // Wiktionary Piedmontese Swadesh list (Module:Swadesh/data/pms); 'ash' translations give sëner f "168 ash — sënner" https://en.wiktionary.org/wiki/Module:Swadesh/data/pms; IPA: row orthography rule (ë→ə; double consonant single as in pess /pes/)
+    qxs: ["məbʐi", "mə˧˧bʐi˨˦˩"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang ash: mə³³bʐi²⁴¹" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["əʴ", "əʴ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu ash: əʴ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    bca: ["su", "su˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (JianchuanBai) "JianchuanBai ash: su⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    nuf: ["ɬɯ35", "ɬɯ˧˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (BijiangNusu) "BijiangNusu ash: ɬɯ³⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    djr: ["ganuʼ", "ɡanuʔ"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search; also Bowern 2012 Pama-Nyungan list (lexibank bowernpny) for Djambarrpuyngu "ganu' ashes, embers, hot ashes" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
+    vot: ["tuhka", "ˈtuhka"],  // Vadja keele sõnaraamat (EKI Votic dictionary) "tuhka Kett. K P M Kõ Lu J I ... tuhk | vn пепел; зола" https://arhiiv.eki.ee/dict/vadja/; IPA: Votic orthography is phonemic; initial stress like the row
+    itl: ["˚пиӈпиӈ", "ʷpiŋpiŋ"],  // NorthEuraLex (Dellert et al. 2020) "Itelmen ash: ˚пиӈпиӈ [ʷpiŋpiŋ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; ˚ labialisation mark as in the row (˚ӆэмч)
+    ckt: ["пинʼпинʼ", "piŋpiŋ"],  // NorthEuraLex (Dellert et al. 2020) "Chukchi ash: пин’пин’ [piŋpiŋ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    niv: ["ӿимс", "hims"],  // NorthEuraLex (Dellert et al. 2020) "Amur Nivkh ash: ӿимс [hims]; ӿилмр̌" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    ale: ["utxix̂", "utxeχ"],  // NorthEuraLex (Dellert et al. 2020) "Aleut ash: utxi-x́ [utxeχ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA [verifier: NELex Asche utxi-x́ confirmed; x̂ as in the row]
+    enf: ["tuɕa", "tuɕa"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets ash: туҫа [tuɕa]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    dlg: ["күл", "kyl"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan ash: kül" https://github.com/lexibank/robbeetstriangulation; IPA: romanisation written in Dolgan Cyrillic like the row
+    cjs: ["кӱл", "kyl"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shor ash: kül" https://github.com/lexibank/robbeetstriangulation; IPA: Shor Cyrillic as in the row (кӱн /kyn/)
+    yuy: ["henesən", "henesən"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur ash: henesən" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography
+    ybe: ["kul", "kul"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur ash: kul" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography
+    hop: ["qötsvi", "qøtsvi"],  // Miller 1967/1988 via Wheeler 2014 / Miller 1984 (lexibank wheelerutoaztecan, utoaztecan) "Hopi ash: qöcvi (Miller 1984); Orayvi qøtˢβi" https://github.com/lexibank/wheelerutoaztecan; IPA: Hopi orthography ts=ts, ö=ø
   }
 };

@@ -735,6 +735,7 @@ WORDS.belly = {
     wym: "plain",
     vep: "plain",
     sjd: "coavje",
+    mwl: "barriga",
   },
   family2: {
     fkv: "mago",
@@ -1458,5 +1459,6 @@ WORDS.belly = {
     wym: ["maoga", "ˈmaɔɡa"],  // Wiktionary Wymysorys Swadesh list (Module:Swadesh/data/wym) "85 belly — maoga" https://en.wiktionary.org/wiki/Module:Swadesh/data/wym; IPA: row orthography rule (ao→aɔ as in faojer /ˈfaɔjɐ/)
     vep: ["vac", "vats"],  // Wiktionary Veps entry vac + Veps Swadesh list "vac (noun): belly; from Proto-Finnic *vacca" https://en.wiktionary.org/wiki/vac; IPA: row orthography rule (Veps c = ts)
     sjd: ["чуэййв", "tʃuejːv"],  // Wiktionary Kildin Sami entry чуэййв + Kildin Swadesh list "чуэййв: stomach; belly (from Proto-Samic *čoavjē)" IPA: row Cyrillic rule as in пуэдтӭ /puedtʲe/, as in ле̄ййп)
+    mwl: ["barriga", "baˈriɣɐ"],  // pt.wiktionary barriga (Mirandês) "={{-mwl-}}= {{paroxítona|bar|ri|ga|língua=mwl}}, f # (anatomia) barriga" https://pt.wiktionary.org/wiki/barriga; IPA: Row rule: paroxytone, pretonic a = a (cabeça /kaˈβesɐ/), intervocalic g = ɣ (fuogo /ˈfwoɣu/), final a = ɐ, rr = r
   }
 };

@@ -480,6 +480,12 @@ WORDS.airplane = {
     cng: "machine",
     pmi: "machine",
     tlh: "ship",
+    ers: "plain",
+    clk: "plain",
+    nuf: "plain",
+    qxs: "machine",
+    bm: "bird",
+    moh: "plain",
   },
   family2: {
     ch: "flat",
@@ -917,6 +923,12 @@ WORDS.airplane = {
         cng: "loan",
         pmi: "loan",
         tlh: "own",
+        ers: "own",
+        clk: "own",
+        nuf: "own",
+        qxs: "loan",
+        bm: "loan",
+        moh: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1342,6 +1354,12 @@ WORDS.airplane = {
         cng: "feiji",
         pmi: "feiji",
         tlh: "plain",
+        ers: "plain",
+        clk: "plain",
+        nuf: "plain",
+        qxs: "feiji",
+        bm: "avion",
+        moh: "plain",
       },
       routes: {
         avion: {"color":"#dc2626","emoji":"🐦","en":"French avion, from Latin avis 'bird' (avión, avião, авион)","ja":"フランス語 avion、ラテン語 avis「鳥」から（avión、avião、авион）","ko":"프랑스어 avion, 라틴어 avis '새'에서 (avión, avião, авион)","zh":"法语 avion，源自拉丁语 avis“鸟”（avión、avião、авион）","yue":"法文 avion，源自拉丁文 avis「雀鳥」（avión、avião、авион）","vi":"tiếng Pháp avion, từ tiếng Latin avis 'chim' (avión, avião, авион)","th":"ฝรั่งเศส avion จากละติน avis 'นก' (avión, avião, авион)","id":"Prancis avion, dari Latin avis 'burung' (avión, avião, авион)","hi":"फ़्रांसीसी avion, लैटिन avis 'पक्षी' से (avión, avião, авион)","de":"französisch avion, von lateinisch avis „Vogel“ (avión, avião, авион)","fr":"le français avion, du latin avis « oiseau » (avión, avião, авион)","it":"il francese avion, dal latino avis «uccello» (avión, avião, авион)","es":"el francés avion, del latín avis «ave» (avión, avião, авион)","pt":"o francês avion, do latim avis «ave» (avión, avião, авион)","ru":"французское avion, от латинского avis «птица» (avión, avião, авион)","uk":"французьке avion, від латинського avis «птах» (avión, avião, авион)","ar":"الفرنسية avion، من اللاتينية avis «طائر» (avión، avião، авион)","he":"הצרפתית avion, מהלטינית avis „ציפור” (avión, avião, авион)","sw":"Kifaransa avion, kutoka Kilatini avis 'ndege wa angani' (avión, avião, авион)"},
@@ -1776,5 +1794,11 @@ WORDS.airplane = {
     cng: ["ɸei tɕi", "ɸei tɕi"],  // Sun 1991 via lexibank suntb (Qiang, Mawo) "MawoQiang | airplane | ɸei tɕi" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; loan from Chinese 飞机
     pmi: ["fi55tɕi55", "fi˥˥tɕi˥˥"],  // Sun 1991 via lexibank suntb (Pumi, Taoba) "TaobaPumi | airplane | fi⁵⁵tɕi⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; tone letters as in row. Loan from Chinese 飞机
     tlh: ["muD Duj", "muɖ ɖudʒ"],  // boQwI' database (klingon-assistant-data), from TNK "muD Duj | n:deriv | airplane | [1] {TNK:src}" https://github.com/De7vID/klingon-assistant-data; IPA: row's Klingon rule: D→ɖ, j→dʒ (cf. HuD /xuɖ, jul /dʒul); space kept like chal chuch
+    ers: ["mɛɡuaʴ", "mɛ˧˧ɡuaʴ˥˥"],  // Sun 1991 via lexibank suntb, Ersu "482_airplane 飞机: mɛ³³guaʴ⁵⁵"; IPA: source transcription
+    clk: ["e55mu55du55gɑ31ɹi55", "e˥˥mu˥˥du˥˥ɡɑ˧˩ɹi˥˥"],  // Sun 1991 via lexibank suntb, Idu "482_airplane 飞机: e⁵⁵mu⁵⁵du⁵⁵gɑ³¹ɹi⁵⁵"; IPA: source transcription
+    nuf: ["bi55iɔ31", "bi˥˥iɔ˧˩"],  // Sun 1991 via lexibank suntb, Bijiang Nusu "482_airplane 飞机: bi⁵⁵iɔ³¹"; IPA: source transcription
+    qxs: ["feitɕi", "fei˥˥tɕi˥˥"],  // Sun 1991 via lexibank suntb, Taoping Qiang "482_airplane 飞机: fei⁵⁵tɕi⁵⁵"; IPA: source transcription; Chinese loan 飞机
+    bm: ["awiyɔn", "awijɔn"],  // en.wiktionary 'awiyɔn' (Bambara) "awiyɔn noun 'airplane', borrowed from French avion" https://en.wiktionary.org/wiki/awiyɔn; IPA: regular Bambara orthography (y = j)
+    moh: ["teká:tens", "teɡáːtens"],  // en.wiktionary 'teká꞉tens' (Mohawk) "teká꞉tens noun 'airplane'" https://en.wiktionary.org/wiki/teká꞉tens; IPA: regular Mohawk orthography as the row applies it (intervocalic k → ɡ, : = ː: ohné:kanos /ohnéːɡanos)
   }
 };

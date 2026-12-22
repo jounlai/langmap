@@ -697,6 +697,11 @@ WORDS.laugh = {
     tkr: "plain",
     sva: "plain",
     pms: "ridere",
+    yur: "plain",
+    lkt: "plain",
+    tao: "plain",
+    pyu: "plain",
+    aau: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1357,5 +1362,10 @@ WORDS.laugh = {
     tkr: ["аӏхъа нагьаъа", "aˤqa nahaʔa"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Tsakhur (main entry) "Tsakhur 16-250 laugh аІхъа нагьаъа (aˤqa nahaʔa)" https://ids.clld.org/; IPA: IDS transliteration; aˤ as row аӏбын /aˤbɨn, ъ = ʔ as row аьцайаънас
     sva: ["ლი̄ცუ̂", "liːtsʰw"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "to laugh — Svan ლი̄ცუ̂" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row script rule (ი̄→iː, ც→tsʰ, უ̂→w as in ციცუ̂ /tsʰitsʰw/)
     pms: ["rije", "ˈrije"],  // Wiktionary Piedmontese Swadesh list (Module:Swadesh/data/pms) "100 laugh — rije" https://en.wiktionary.org/wiki/Module:Swadesh/data/pms; IPA: row orthography rule (j→j as in fija /ˈfija/)
+    yur: ["hahkwsekʼ", "hahkʷʂekʼ"],  // Yurok Language Project dictionary (UC Berkeley) "hahkwsek' I laugh, I laugh at"; IPA: The row's orthography rules: kw→kʷ (neskwechookʼ /neʂkʷetʃɔːkʼ), s→ʂ (ʼahspekʼ /ʔahʂpekʼ), ʼ = ejective
+    lkt: ["iȟátʼa", "iχátʼa"],  // Wiktionary (Lakota) via kaikki.org "iȟát’A (verb): to laugh"; IPA: The row's orthography rules: ȟ→χ (waȟpé /waχpé), tʼ ejective (číkʼala), accent kept. The ablaut-final A is cited as a, as with the row's other verbs.
+    tao: ["maming", "mamiŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "maming = 笑 (also mʼing, mamʼing)"; IPA: The row's orthography rule ng→ŋ
+    pyu: ["saeru", "saəru"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "saeru = 笑 ; pasaeru = 使...笑"; IPA: The row's orthography rule e→ə (mekan /məkan)
+    aau: ["kweyr", "kwejɾ"],  // SIL PNG Abau dictionary (Webonary, abau) "kweyr v laugh. Homkwe hye hekweyr seme kweyr kow. They laughed at him."; IPA: The row's rules y→j, r→ɾ (sueyr /suejɾ)
   }
 };

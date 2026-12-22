@@ -667,6 +667,21 @@ WORDS.say = {
     bnn: "plain",
     cic: "plain",
     hai: "plain",
+    ers: "plain",
+    nuf: "plain",
+    qxs: "plain",
+    bca: "shuo",
+    djr: "plain",
+    wbp: "plain",
+    ale: "plain",
+    kca: "plain",
+    niv: "plain",
+    yux: "plain",
+    vot: "plain",
+    slr: "te",
+    pyu: "plain",
+    tao: "plain",
+    ssf: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1312,5 +1327,20 @@ WORDS.say = {
     bnn: ["tupa", "tupa"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "tupa | 郡群布農語 | 說" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
     cic: ["aachi", "aːtʃi"],  // English Wiktionary, Chickasaw aachi (kaikki.org dump) "aachi verb: to say (I;3); to mean — IPA /ˈaː.t͡ʃi/"; IPA: Stated IPA, stress mark dropped as in the row (apa, ishko /iʃko)
     hai: ["súu", "súː"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "to say = súu"; IPA: Row rules: úu = úː (gyúu /ɡʲúː)
+    ers: ["kʰɑtʰo", "kʰɑ˥˥tʰo˥˥"],  // Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui (lexibank suntb), Ersu "545_sayspeak 'say / speak' 说: khɑ⁵⁵tho⁵⁵"; IPA: source phonemic transcription; tones 55 → ˥˥, aspiration h → ʰ as in the row (dog tʂʰo)
+    nuf: ["khuɔʴ55", "kʰuɔ˞˥˥"],  // Sun 1991 via lexibank suntb, Bijiang Nusu "545_sayspeak 说: khuɔʴ⁵⁵"; IPA: source transcription; identical to the row's language khuɔʴ55 (homonym lock say/language)
+    qxs: ["dʑi", "dʑi˨˦˩"],  // Sun 1991 via lexibank suntb, Taoping Qiang (Southern Qiang) "545_sayspeak 说: dʑi²⁴¹"; IPA: source transcription; 241 → ˨˦˩ as the row (all zɑ˨˦˩)
+    bca: ["suɑ", "suɑ˧˧"],  // Sun 1991 via lexibank suntb, Jianchuan Bai "545_sayspeak 说: suɑ³³; tso⁴²"; IPA: source transcription (first form)
+    djr: ["garrun", "ɡarun"],  // Yolŋu Matha Dictionary (CDU); Bowern 2012 (bowernpny), Djambarrpuyngu "garrun — say; bowernpny 246_say: garrun" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: regular Yolŋu orthography (rr = trill, as row ŋorra /ŋora)
+    wbp: ["wangkami", "waŋkami"],  // en.wiktionary 'wangkami' (Warlpiri); Bowern 2012 (bowernpny) Warlpiri 246_say "wangkami (Warlpiri, verb): to talk, speak; bowernpny Warlpiri say: wangkami" https://en.wiktionary.org/wiki/wangkami; IPA: regular Warlpiri orthography (ng = ŋ), nonpast -mi like row burn jankami /ɟankami
+    ale: ["hilix", "hilix"],  // NorthEuraLex (Dellert 2020) Aleut "981_say: hi-lix /hilix/"; IPA: NorthEuraLex IPA; -lix citation like row aqalix
+    kca: ["ястаты", "ˈjastatɪ"],  // NorthEuraLex (Dellert 2020) Khanty "981_say: ястаты /jastatɪ/; 982_speak: потарты"; IPA: NorthEuraLex IPA
+    niv: ["итть", "itc"],  // en.wiktionary 'итть' (Nivkh); NorthEuraLex Nivkh 981_say итнд "итть verb 'to say' /itc/" IPA: Wiktionary IPA
+    yux: ["мон-", "mon"],  // NorthEuraLex (Dellert 2020) Kolyma Yukaghir "981_say: mon- /mon/, ńidej-"; IPA: NorthEuraLex IPA; stem with hyphen like row ӧгэйи-, тулугу-
+    vot: ["jutõllõ", "ˈjutɤlːɑ"],  // en.wiktionary 'jutõllõ' (Votic) "jutõllõ verb 'to say' /ˈjutɤlːɑ/, from Proto-Finnic *jut'ëldak" https://en.wiktionary.org/wiki/jutõllõ; IPA: Wiktionary IPA (final õ → ɑ as row cheese siirõ /ˈsiːrɑ)
+    slr: ["diğüsi", "tiɣysi"],  // en.wiktionary 'diğüsi' (Salar) "diğüsi verb 'to say, tell' /tiɣysi/, inherited from Proto-Turkic *tē-" https://en.wiktionary.org/wiki/diğüsi; IPA: Wiktionary IPA
+    pyu: ["marengay", "marəŋaj"],  // 原住民族語言線上詞典 卑南語 "marengay (root rengay) 說" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; actor-focus form like row drink tremekel
+    tao: ["maniring", "maniriŋ"],  // 原住民族語言線上詞典 雅美語 "maniring (root ciring) 說" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; actor-focus verb like row drink minom; root ciring as in row language ciriciring
+    ssf: ["mzai", "mðai"],  // 原住民族語言線上詞典 邵語 "mzai (root mzai) 說" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (z = ð: sazum /saðum)
   }
 };

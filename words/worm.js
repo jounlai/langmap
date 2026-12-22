@@ -598,6 +598,21 @@ WORDS.worm = {
     hai: "plain",
     tlh: "plain",
     fra_jer: "wrmis",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    tao: "plain",
+    pyu: "plain",
+    szy: "plain",
+    vot: "mato",
+    kca: "plain",
+    sel: "plain",
+    evn: "plain",
+    ale: "plain",
+    enf: "plain",
+    yux: "plain",
+    yuy: "plain",
+    ame: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1166,5 +1181,20 @@ WORDS.worm = {
     hai: ["sag", "saɡ"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "worm = sag"; IPA: Row rules: g = ɡ (tlag /tɬaɡ)
     tlh: ["ghargh", "ɣɑrɣ"],  // Okrand, The Klingon Dictionary (ghargh 'serpent, worm'), as listed in Wiktionary Appendix:Klingon Swadesh list "worm = ghargh"; IPA: Same word and IPA as the row's snake ghargh /ɣɑrɣ (homonym lock snake/worm)
     fra_jer: ["vèr", "vɛr"],  // English Wiktionary, Norman vèr, labelled Jersey (kaikki.org Norman dump) "vèr (Jersey) masculine: worm"; IPA: Row's regular rule è = ɛ, final r kept (tèrre /tɛr)
+    qxs: ["dzubədʑa", "dzu˨˦˩bə˧˩dʑa˧˩"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang worm: dzu²⁴¹bə³¹dʑa³¹" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["ɲonkʰuɑbɛdzɿ", "ɲo˧˧nkʰuɑ˥˥bɛ˥˥dzɿ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu worm: ȵo³³nkhuɑ⁵⁵bɛ⁵⁵dzɿ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    bca: ["tɕikɛtsṽ", "tɕi˧˩kɛ˥˥tsṽ˨˩"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (JianchuanBai) "JianchuanBai worm: tɕi³¹kɛ⁵⁵tsṽ²¹" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    tao: ["kalkalten", "kalkaltən"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 雅美語 "kalkalten 蚯蚓" https://e-dictionary.ilrdf.org.tw/; IPA: Tao orthography, e=ə as in the row (mitkeh /mitkəh/)
+    pyu: ["uretati", "urətati"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 卑南語 "uretati 蚯蚓" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma orthography, e=ə, r=r as in the row (tranguru /ʈaŋuru/)
+    szy: ["atikak", "atikak"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 撒奇萊雅語 "atikak 蚯蚓" https://e-dictionary.ilrdf.org.tw/; IPA: Sakizaya orthography is phonemic
+    vot: ["mato", "ˈmato"],  // Vadja keele sõnaraamat (EKI Votic dictionary) "mato ... 1. madu, uss | vn змея ... 2. uss, röövik, tõuk, vagel | vn червь, червяк" https://arhiiv.eki.ee/dict/vadja/; IPA: Votic orthography phonemic; same word as the row's snake (dictionary gives both senses: homonym lock)
+    kca: ["мув ӆэр", "muw ɬər"],  // NorthEuraLex (Dellert et al. 2020) "Northern Khanty worm: мув ӆэр [muw_ɬər]; нарвой" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    sel: ["нени", "ɲeɲi"],  // NorthEuraLex (Dellert et al. 2020) "Northern Selkup worm: нени [ɲeɲi]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    evn: ["кулика̄н", "kulikaːn"],  // NorthEuraLex (Dellert et al. 2020) "Evenki worm: кулика̄н [kulikaːn]; also Oskolskaya 2021 Strelka-Chunya kuliːkan" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    ale: ["ix̂chix̂", "eχtʃeχ"],  // NorthEuraLex (Dellert et al. 2020) "Aleut worm: ix́chi-x́ [eχt͡ʃeχ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; spelling with x́ as in the row (ayangix́) [verifier: NELex Wurm ix́chi-x́ [eχt͡ʃeχ] confirmed; NELex x́ is Aleut x̂ (IPA χ), and the row writes x̂ almost everywhere]
+    enf: ["koly", "kɔɫɨ"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets worm: колы [kɔɫɨ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; Cyrillic romanised like the row as lyzi /ɫɨzi/)
+    yux: ["көдьэ", "kœdʒe"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir worm: köďe [kœd͡ʒe]; keliďə" https://github.com/lexibank/northeuralex; IPA: NELex IPA; Latin transliteration written in the row's Cyrillic
+    yuy: ["xoroxʁui", "χoroχʁui"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur worm: xoroxGui" https://github.com/lexibank/robbeetstriangulation; IPA: G=ʁ, x=χ as in the row
+    ame: ["ollochare", "oʎotʃaɾe"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' worm: oʎot͡ʃaɾe" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ll=ʎ, ch=tʃ)
   }
 };

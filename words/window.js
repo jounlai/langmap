@@ -874,6 +874,7 @@ WORDS.window = {
     tok: "plain",
     cic: "plain",
     stq: "fenestra",
+    szy: "plain",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1701,5 +1702,6 @@ WORDS.window = {
     tok: ["lupa", "ˈlupa"],  // lipu Linku Toki Pona dictionary (api.linku.la); pu (Lang 2014) "lupa — hole, pit, cave, doorway, window, portal; pu: NOUN door, hole, orifice, window" https://api.linku.la/v1/words?lang=en; IPA: Toki Pona letters read as written, initial stress as in row (telo /ˈtelo)
     cic: ["aahashtahliʼ", "aːhaʃtahliʔ"],  // en.wiktionary 'window' translation table "* Chickasaw: {{t+|cic|aahashtahli'}}, {{t+|cic|winda'}}" https://en.wiktionary.org/wiki/window; IPA: row orthography: aa = aː (yaakniʼ /jaːkniʔ), sh = ʃ, hl = ɬ cluster as written lh, ʼ = ʔ [verifier: The table confirms aahashtahli' (alongside winda'). In the row's spelling only lh is ɬ, and hl is a plain h + l sequence, so the drafted ɬ is not supported. Cor]
     stq: ["Finster", "ˈfɪnstər"],  // en.wiktionary 'window' translation table (Saterland Frisian) "*: Saterland Frisian: {{t+|stq|Finster}}" https://en.wiktionary.org/wiki/window; IPA: row orthography: i = ɪ (Fisk /fɪsk), -er = ər (Woater /ˈvɔːtər), initial stress
+    szy: ["sasingalan", "sasiŋalan"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "sasingalan 窗" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (ng=ŋ)
   },
 };

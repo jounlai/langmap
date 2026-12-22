@@ -574,6 +574,7 @@ WORDS.cuckoo = {
     quz: "plain",
     kmb: "call",
     to: "kalewa",
+    yux: "plain",
   },
   routes: {
     call: {"color":"#2563eb","emoji":"🔊","en":"named after its call (Kuckuck, koekoek, κούκος)","ja":"鳴き声から (Kuckuck, koekoek, κούκος)","ko":"울음소리에서 온 이름 (Kuckuck, koekoek, κούκος)","zh":"以叫声得名 (Kuckuck, koekoek, κούκος)","yue":"以叫聲得名 (Kuckuck, koekoek, κούκος)","vi":"đặt tên theo tiếng kêu (Kuckuck, koekoek, κούκος)","th":"ตั้งชื่อตามเสียงร้อง (Kuckuck, koekoek, κούκος)","id":"dinamai menurut suaranya (Kuckuck, koekoek, κούκος)","hi":"बोली की नकल पर बना नाम (Kuckuck, koekoek, κούκος)","de":"nach seinem Ruf benannt (Kuckuck, koekoek, κούκος)","fr":"nommé d'après son cri (Kuckuck, koekoek, κούκος)","it":"dal suo verso (Kuckuck, koekoek, κούκος)","es":"nombre tomado de su canto (Kuckuck, koekoek, κούκος)","pt":"nome tirado do seu canto (Kuckuck, koekoek, κούκος)","ru":"назван по крику (Kuckuck, koekoek, κούκος)","uk":"назва за криком (Kuckuck, koekoek, κούκος)","ar":"مسمى بصوته (Kuckuck، koekoek، κούκος)","he":"על שם קריאתו (Kuckuck, koekoek, κούκος)","sw":"jina linalotokana na mlio wake (Kuckuck, koekoek, κούκος)"},
@@ -1148,5 +1149,6 @@ WORDS.cuckoo = {
     quz: ["tʼiksuy", "ˈtʼiksuj"],  // Academia Mayor de la Lengua Quechua, Diccionario Quechua–Español–Quechua "t'iksuy. s. Zool. (Piaya cayana Linneo) Cuclillo. Orden cuculiformes, familia cuculidae. Ave de cola muy larga…; cuclillo. s. Zool. … T'iksuy." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: Regular orthography; ejective t' = tʼ, y = j, penultimate stress (row kʼuychi /ˈkʼujtʃi/)
     kmb: ["mukuka", "mukuka"],  // Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903) "Cuco, s., mukuka, II (onomat.)." https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: Plain orthography
     to: ["kaleva", "kaleva"],  // Clark (POLLEX source Clk), via POLLEX (CP *KAALEWA) "CP.KAALEWA | Kaleva | Long-tailed New Zealand Cuckoo, (Eudynamis taitensis) | (Clk)" https://pollex.eva.mpg.de/language/tongan/; IPA: phonemic Tongan orthography; the long-tailed cuckoo is in Cuculidae, which the word's meaning note allows
+    yux: ["кукун-нодо", "kukunnodo"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir cuckoo: kukun-nodo [kukunnodo]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
   },
 };

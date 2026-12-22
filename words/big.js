@@ -776,6 +776,17 @@ WORDS.big = {
     chk: "plain",
     kgg: "plain",
     hai: "plain",
+    ers: "plain",
+    qxs: "plain",
+    tao: "plain",
+    bm: "plain",
+    dlg: "ulug",
+    cjs: "ulug",
+    yuy: "plain",
+    mjg: "plain",
+    ybe: "plain",
+    tpy: "plain",
+    ame: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1529,5 +1540,16 @@ WORDS.big = {
     chk: ["watte", "watːe"],  // Wiktionary Chuukese entry watte "watte adj | big, large"; IPA: row rule: doubled consonant = long (cf. kattu /katːu/)
     kgg: ["bətsʰe", "bətsʰe"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "27 big — bɐ.ʦʰe" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription, written in the row's convention (ɐ→ə as row belly gemət for ge.mɐt, ʦ→ts)
     hai: ["íʼwaan", "íʔwaːn"],  // Lachler, Dictionary of Alaskan Haida p.163, via Wiktionary Haida entry í'waan "í'waan (verb): to be big, large" https://en.wiktionary.org/wiki/í'waan; IPA: row rule (ʼ→ʔ as in ʼláa /ʔlɑ́ː/; unaccented aa→aː as in gujáangaa)
+    ers: ["ȵiȵi", "ɲi˥˥ɲi˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu; also Peiros ST ńi.55 ńi.55 "800_big 大: ȵi⁵⁵ȵi⁵⁵"; IPA: source transcription; ȵ→ɲ as row red ȵi/ɲi
+    qxs: ["bʐɑ", "bʐɑ˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Qiang (Taoping) "800_big 大: bʐɑ³³"; IPA: source transcription
+    tao: ["arako", "arako"],  // 原住民族語言線上詞典, 雅美語; ABVD Yami aráko "arako | root rako | 大"; IPA: regular orthography
+    bm: ["ka bon", "ka bon"],  // Bamadaba lexicon (cormand.huma-num.fr) "bòn … vq. 1 • grand (gros en volume) … dùlɔki nìn ká bòn"; IPA: regular orthography; quality-verb form with ka like row good=ka ɲi
+    dlg: ["улакан", "ulakan"],  // Robbeets et al. Transeurasian dataset (lexibank rob), Dolgan "Dolgan big: ulakan"; IPA: source transcription; Dolgan Cyrillic regular
+    cjs: ["улуғ", "uluɣ"],  // lexibank rob, Shor "Shor big: uluɣ"; IPA: source transcription; Shor Cyrillic ғ=ɣ (row
+    yuy: ["ʃge", "ʃɡe"],  // ABVD Eastern Yugu 东部裕固语; lexibank rob Shira-Yughur ʃge "big: ʃge"; IPA: source transcription
+    mjg: ["shge", "ʂɡe"],  // lexibank rob Monguor (Huzhu) shge; ABVD Tuzu ʂge "big: shge / ʂge"; IPA: Monguor orthography sh=ʂ (row shdi/ʂdi); ABVD IPA
+    ybe: ["pezik", "pezik"],  // lexibank rob WestYugur (row uses rob notation: per, paš); ABVD Western Yugu bezək "big: pezik"; IPA: source transcription
+    tpy: ["daii", "daii"],  // IDS Trumai (Guirardello) "big: daii"; IPA: IDS phonemic notation, same as row
+    ame: ["atarr", "ataɻ"],  // NorthPeruLex (lexibank northperulex), Yanesha' "big: ataɻ"; IPA: IPA from source; surface by row orthography rr=ɻ (rreñets/ɻeɲets)
   }
 };

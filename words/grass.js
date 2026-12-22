@@ -721,6 +721,8 @@ WORDS.grass = {
     agx: "plain",
     mbc: "plain",
     ie: "herba",
+    enf: "plain",
+    chr: "plain",
   },
   family2: {
     pt: "plain",
@@ -1412,5 +1414,7 @@ WORDS.grass = {
     agx: ["ъӏукӏ", "ʔˤukʼ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul (main entry, the row's list) "Aghul 8-510 grass ъІукІ (ʔˤukʼ)" https://ids.clld.org/; IPA: IDS transliteration; palochka ӏ as row хӏаф
     mbc: ["wanaʔ / parɨʔ", "wanaʔ / parɨʔ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Macushi (the row's list) "Macushi 8-510 grass wanaʔ; parɨʔ" https://ids.clld.org/; IPA: IDS phonemic form as row; both forms from IDS
     ie: ["herbe", "ˈherbe"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue g) "GRASS -- herbe (-osi, -ari, -iera), grámine" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_g; IPA: Interlingue regular stress rule (vowel before the last consonant), as in the row's dorse /ˈdorse/
+    enf: ["ŋuu", "ŋuu"],  // NorthEuraLex (Dellert 2020) Forest Enets "110_grass: ӈуу /ŋuu/"; IPA: NorthEuraLex IPA; ŋ as in row ŋolyu
+    chr: ["ᎦᏄᎸ", "ɡanuːlə̃"],  // en.wiktionary 'ᎦᏄᎸ' (Cherokee) "ᎦᏄᎸ noun 'grass, weed' /kànǔːlə̃/, from Proto-Iroquoian *-nuːɹ-" https://en.wiktionary.org/wiki/ᎦᏄᎸ; IPA: Wiktionary IPA, tones dropped and unaspirated k written ɡ as the row does (cheese ᎨᏒ /ɡesə̃)
   }
 };

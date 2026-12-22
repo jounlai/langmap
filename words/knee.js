@@ -667,6 +667,12 @@ WORDS.knee = {
     hai: "plain",
     ket: "plain",
     pms: "genu",
+    yuy: "ebudug",
+    dlg: "plain",
+    cjs: "tir",
+    kdt: "plain",
+    hop: "plain",
+    ame: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1299,5 +1305,11 @@ WORDS.knee = {
     hai: ["ḵʼulúu ḵaj", "qʼulúː qʰadʒ"],  // Wiktionary Appendix:Haida Swadesh list (from Lachler, Dictionary of Alaskan Haida) "|wrd082={{l|hai|ḵ'ulúu ḵaj}} (82 = knee; wrd081 ḵ'ulúu = leg)" https://en.wiktionary.org/wiki/Appendix:Haida_Swadesh_list; IPA: row's rule: ḵʼ→qʼ (ḵʼada /qʼada), úu→úː, ḵaj→qʰadʒ (the row's head); apostrophe written ʼ as in the row
     ket: ["батпуль", "batpʊʎ"],  // Wiktionary Appendix:Ket Swadesh list "| 82 | knee | батпуль (batpul’) |" https://en.wiktionary.org/wiki/Appendix:Ket_Swadesh_list; IPA: row's rule for -пуль: асьпуль /aɕpʊʎ, кусьпуль /kʊɕpʊʎ
     pms: ["gënoj", "dʒəˈnuj"],  // Wiktionary Appendix:Piedmontese Swadesh list "82 | knee | gënoj" https://en.wiktionary.org/wiki/Appendix:Piedmontese_Swadesh_list; IPA: regular Piedmontese spelling as the row uses it: ë→ə, o→u (sol /sul), j→j; stress on the final syllable ending in a consonant [verifier: Rendered appendix confirmed: '82 knee gënoj'. IPA corrected: in Piedmontese spelling g before e/ë is /dʒ/, and the row writes mangé /maŋˈdʒe/, so the IPA is dʒə]
+    yuy: ["wədəg", "wədəɡ"],  // Robbeets 2021 (robbeetstriangulation), Shira-Yughur "knee (n.): wədəg"; IPA: Robbeets transcription as row
+    dlg: ["тобук", "tobuk"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "knee (n.): tobuk"; IPA: as row
+    cjs: ["тизе", "tize"],  // Robbeets 2021 (robbeetstriangulation), Shor "knee (n.): tize"; IPA: as row
+    kdt: ["təkɔl", "təkɔl"],  // Peiros (lexibank peirosaustroasiatic), Kui "Kui knee: təkɔl.N"; IPA: Peiros phonemic form
+    hop: ["tamö", "tamø"],  // Wheeler (wheelerutoaztecan, Orayvi Hopi) + utoaztecan (Hopi) "knee: tɑmø (Wheeler); támë (utoaztecan)"; IPA: Wheeler segments
+    ame: ["llocmets", "ʎokmets"],  // Amazonian Voices (lexibank amazonianvoices), Yanesha "knee: ʎokmets"; IPA: source IPA; row ll = ʎ, c = k before a consonant (echcot̃ /etʃkotʲ)
   }
 };

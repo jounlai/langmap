@@ -576,6 +576,12 @@ WORDS.full = {
     ket: "plain",
     tkl: "plain",
     jya: "plain",
+    ers: "plain",
+    qxs: "plain",
+    dlg: "tolu",
+    kim: "tolu",
+    ybe: "tolu",
+    yuy: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1109,5 +1115,11 @@ WORDS.full = {
     ket: ["ӄө", "qœ"],  // Wiktionary Appendix:Ket Swadesh list "| 182 | full | ӄө (qō·) |" https://en.wiktionary.org/wiki/Appendix:Ket_Swadesh_list; IPA: row writes ӄө as /qœ (ice and mouth); tone left out as in the row. Homonym lock: ice/mouth/full all ӄө in this row (tonal homophones in Ket)
     tkl: ["tumu", "tumu"],  // Simona 1986, Tokelau Dictionary, via Pollex-Online "Tokelau | Tumu | Be full of, be fully packed with, be fully occupied or covered with" https://pollex.org.nz/source/57/?page=42; IPA: regular Tokelauan spelling; surface = IPA
     jya: ["kə-mȵok", "kəmȵok"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong "MaerkangrGyalrong full | kə mȵok (vs. 'full / satiated' kɐ pkɐ)" https://github.com/lexibank/suntb; IPA: source form; row's kə- prefix style (kə-jam /kəjam)
+    ers: ["dɑbaʴ", "dɑ˧˧ba˞˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Ersu ('full' 满, distinct from 'satiated' wɑ⁵⁵) "Ersu | full | dɑ³³baʴ⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription; ʴ → ˞ as the row's root nbaʴ /nba˞˥˥/
+    qxs: ["sye", "sye˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Qiang (Taoping) ('full' 满; 'satiated' is χə⁵⁵) "TaopingQiang | full | sye⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
+    dlg: ["толору", "toloru"],  // Robbeets et al. 2021 dataset: Dolgan "Dolgan | full | toloru" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets transcription; regular Dolgan Cyrillic
+    kim: ["долу", "dolu"],  // Robbeets et al. 2021 dataset: Tofa "Tofa | full | dolu (dolï)" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets transcription; regular Cyrillic (row's stone даш /daʃ/)
+    ybe: ["tolo", "tolo"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | full | tolo, tolu" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
+    yuy: ["dyyreŋ", "dyːreŋ"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | full | dyyreŋ" https://github.com/lexibank/robbeetstriangulation; IPA: doubled vowel = long (row rule)
   }
 };

@@ -696,6 +696,13 @@ WORDS.small = {
     duu: "plain",
     jya: "plain",
     jup: "plain",
+    ers: "plain",
+    nuf: "plain",
+    qxs: "plain",
+    bca: "plain",
+    djr: "plain",
+    szy: "plain",
+    tao: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1364,5 +1371,12 @@ WORDS.small = {
     duu: ["tɕitɕɑ̆l", "tɕitɕɑ̆l"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | small | tɕi⁵⁵tɕɑ̆l⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
     jya: ["kə-ktsi", "kəktsi"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | small | kə ktsi" https://github.com/lexibank/suntb; IPA: source transcription; adjective prefix like the row's big kə-ktᴇ
     jup: ["cĩ́pmʼæh", "cĩ́pmʼæh"],  // WOLD Hup vocabulary (Epps) via lexibank wold "Hup | small | cĩ´pm’æh | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD segments; tone accent placed on the vowel as the row writes it (hũtæ̃́h)
+    ers: ["maʴmaʴ", "maʴ˥˥maʴ˥˥"],  // Sun 1991 via lexibank suntb, Ersu "801_small 小: maʴ⁵⁵maʴ⁵⁵"; IPA: source transcription; row keeps ʴ (sleep maʴ /maʴ˥˥)
+    nuf: ["ɑ31ʔmɛ̱53", "ɑ˧˩ʔmɛ˥˧"],  // Sun 1991 via lexibank suntb, Bijiang Nusu "801_small 小: ɑ³¹ʔmɛ̱⁵³(thɑ³⁵)"; IPA: source transcription; tense-vowel underline dropped in IPA as the row does (chili xe55dza̱31 /xe˥˥dza˧˩)
+    qxs: ["pətʂʰe", "pə˧˩tʂʰe˥˥"],  // Sun 1991 via lexibank suntb, Taoping Qiang "801_small 小: pə³¹tʂhe⁵⁵"; IPA: source transcription
+    bca: ["se", "se˧˩"],  // Sun 1991 via lexibank suntb, Jianchuan Bai "801_small 小: se³¹"; IPA: source transcription
+    djr: ["nyumukiny", "ɲumukiɲ"],  // Yolŋu Matha Dictionary (CDU); Bowern 2012 (bowernpny), Djambarrpuyngu "nyumukiny — small, little; bowernpny 262_small: nyumukiny" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: regular Yolŋu orthography (ny = ɲ)
+    szy: ["adidiʼ", "adidiʔ"],  // 原住民族語言線上詞典 Sakizaya "adidiʼ (root adidiʼ) 小；少；一些" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (ʼ = ʔ: lumeniʼ /luməniʔ)
+    tao: ["alikey", "alikəj"],  // 原住民族語言線上詞典 雅美語 "alikey (root likey) 小" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (e = ə: velek /vələk)
   }
 };

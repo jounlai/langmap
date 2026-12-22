@@ -747,6 +747,13 @@ WORDS.leaf = {
     jya: "plain",
     jup: "plain",
     orh: "xabdansa",
+    ers: "plain",
+    qxs: "plain",
+    pyu: "plain",
+    dlg: "yapurgak",
+    cjs: "plain",
+    tpy: "plain",
+    ame: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1466,5 +1473,12 @@ WORDS.leaf = {
     jya: ["tɐ-jwɐk", "tɐjwɐk"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | leaf | tɐ jwɐk" https://github.com/lexibank/suntb; IPA: source transcription; noun prefix hyphenated like the row's tɐ-zgən
     jup: ["cugʼæ̌t", "cuɡʼæ̌t"],  // WOLD Hup vocabulary (Epps) via lexibank wold "Hup | the leaf | cug’æ̌t (2) | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD segments; same form the row already uses for paper/book
     orh: ["abdana", "abdana"],  // WOLD Oroqen vocabulary via lexibank wold "Oroqen | the leaf | abdana | 5. no evidence for borrowing (second counterpart nabʊtʃɪ/naptʃɪ is 'clearly borrowed')" https://wold.clld.org/; IPA: WOLD form
+    ers: ["sitsʰɑ", "si˥˥tsʰɑ˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "224_leaf 叶子: si⁵⁵tshɑ⁵⁵"; IPA: source transcription [verifier: si⁵⁵tshɑ⁵⁵ confirmed; row surface writes aspiration ʰ]
+    qxs: ["tɕʰɑqə", "tɕʰɑ˥˥qə˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Qiang (Taoping) "224_leaf 叶子: tɕhɑ⁵⁵qə³³"; IPA: source transcription; row writes aspiration ʰ in surface (drink tʰie)
+    pyu: ["bira", "bira"],  // 原住民族語言線上詞典, 卑南語; ABVD Puyuma (Nanwang) bira "bira | root bira | 葉子"; IPA: regular orthography
+    dlg: ["һэбирдэк", "hebirdek"],  // lexibank rob, Dolgan "Dolgan leaf: hebirdek"; IPA: source transcription; as row
+    cjs: ["пӱр", "pyr"],  // lexibank rob, Shor "Shor leaf: pür"; IPA: source transcription
+    tpy: ["sida", "sida"],  // IDS Trumai "leaf: sida ~ siʔda"; IPA: IDS notation
+    ame: ["aspan", "aspan"],  // NorthPeruLex, Yanesha' "leaf: aspán"; IPA: IPA from source
   }
 };

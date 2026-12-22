@@ -567,6 +567,10 @@ WORDS.swim = {
     mch: "plain",
     mns: "uje",
     dak: "plain",
+    yur: "plain",
+    niv: "plain",
+    eve: "plain",
+    aau: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1099,5 +1103,9 @@ WORDS.swim = {
     mch: ["jönümü", "hʷənɨːmɨ"],  // en.wiktionary jönümü (Ye'kwana) via kaikki.org "jönümü (verb) :: to swim (intransitive) ; [hʷənɨːmɨ]" https://en.wiktionary.org/wiki/jönümü; IPA: pronunciation stated; same style as row jüü /hʷɨː
     mns: ["уйгалаӈкве", "ˈujɣalaŋkʷe"],  // en.wiktionary уйгалаӈкве (Northern Mansi) via kaikki.org "уйгалаӈкве (verb) :: to swim ; [ujɣalaŋkʷe]" IPA: pronunciation stated; initial stress as row аюӈкве /ˈajuŋkʷe
     dak: ["nuŋwáŋ", "nũwã́"],  // en.wiktionary nųwą́ (Dakota) via kaikki.org "nųwą́ (verb) :: swim | bathe, take a bath" https://en.wiktionary.org/wiki/nųwą́; IPA: Wiktionary's ų/ą written with the row's nasal ŋ (row šúŋka /ʃṹka, čháŋ /tʃʰã́); vowels nasal, stress on 2nd syllable
+    yur: ["ruerekʼ", "ɹuɹekʼ"],  // Yurok Language Project dictionary (UC Berkeley); Wiktionary (Yurok) "ruerek' I swim (Berkeley); Wiktionary ruerek' /ɹuɹekʼ/ swim (as a skill), from r + -uer 'swim' + -ek'"; IPA: Pronunciation stated in Wiktionary; the 1sg -ekʼ form matches the row (nepekʼ)
+    niv: ["мрыдь", "mrɯɟ"],  // Wiktionary (Nivkh) via kaikki.org "мрыдь (verb) /mrɤɟ/: to swim, to go swimming (Amur)"; IPA: Entry IPA /mrɤɟ/, normalised to the row's ы → ɯ (пʼрыдь /pʰrɯɟ); -дь is the citation form, as in the row
+    eve: ["тэлагандай", "təlaɡandaːj"],  // Wiktionary (Even) via kaikki.org "тэлагандай (verb): to swim; form тэлаганда̄й (təlagandāj)"; IPA: From the romanised long-vowel form given in the entry
+    aau: ["heyh", "hejh"],  // SIL PNG Abau dictionary (Webonary, abau) "heyh v swim. Hiykwe hu-aw heyh kie. He swam downstream through the water."; IPA: The row's rule y→j
   }
 };

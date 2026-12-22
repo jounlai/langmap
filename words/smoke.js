@@ -731,6 +731,20 @@ WORDS.smoke = {
     wrh: "plain",
     wbt: "plain",
     pjt: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    clk: "plain",
+    djr: "plain",
+    ckt: "plain",
+    enf: "plain",
+    yux: "plain",
+    dlg: "plain",
+    cjs: "tutun",
+    ybe: "plain",
+    ame: "plain",
+    tue: "plain",
+    hop: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1429,5 +1443,19 @@ WORDS.smoke = {
     wrh: ["buundhuu", "ˈbuːnd̪uː"],  // Bowern 2012 via lexibank/bowernpny, Wiradjuri "Wiradjuri | smoke | buundhuu | segments b uː n d̪ uː" https://github.com/lexibank/bowernpny; IPA: stated segments; dh=/d̪/ as row
     wbt: ["puyu", "puju"],  // Bowern 2012 via lexibank/bowernpny, Warnman "Warnman | smoke | puyu | segments p u j u" https://github.com/lexibank/bowernpny; IPA: stated segments; row style no stress
     pjt: ["puyu", "ˈpuju"],  // en.wiktionary 'puyu' (Pitjantjatjara); en.wiktionary 'smoke' translations: Pitjantjatjara puyu "Pronunciation [ˈpʊjʊ]; Noun: smoke" https://en.wiktionary.org/wiki/puyu; IPA: stated phonetic [ˈpʊjʊ], given phonemically like the row (/ˈkapi/)
+    qxs: ["məkʰuə", "mə˧˩kʰuə˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang smoke: mə³¹khuə⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["mɛŋkʰɛ", "mɛ˧˧ŋkʰɛ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu smoke: mɛ³³ŋkhɛ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    bca: ["xuiɕɛ̃", "xui˧˧ɕɛ̃˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (JianchuanBai) "JianchuanBai smoke: xui³³ɕɛ̃⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    clk: ["khɯu53", "kʰɯu˥˧"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Idu) "Idu smoke: khɯu⁵³ (Huang 1992: khuɯ⁵³)" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    djr: ["ŋawululʼ", "ŋawululʔ"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search; also Bowern 2012 Pama-Nyungan list (lexibank bowernpny) for Djambarrpuyngu "ŋawulul' smoke (generic), fumes, steam" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
+    ckt: ["нʼыԓгыԓ", "ŋəɬɣəɬ"],  // NorthEuraLex (Dellert et al. 2020) "Chukchi smoke: н’ылгыл [ŋəɬɣəɬ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; л written ԓ, нʼ as in the row's rainbow
+    enf: ["kochi", "kɔtʃi"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets smoke: кочи [kɔt͡ʃi]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    yux: ["йуул", "juːl"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir smoke: jūl [juːl]" https://github.com/lexibank/northeuralex; IPA: NELex IPA;
+    dlg: ["буруо", "buruo"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan smoke: buruo" https://github.com/lexibank/robbeetstriangulation; IPA: regular Dolgan Cyrillic
+    cjs: ["тӱдӱн", "tydyn"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shor smoke: tüdün" https://github.com/lexibank/robbeetstriangulation; IPA: regular Shor Cyrillic
+    ybe: ["ïs", "ɯs"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur smoke: ïs" https://github.com/lexibank/robbeetstriangulation; IPA: ï=ɯ as in the row (jïlan /jɯlan/)
+    ame: ["amos", "amos"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' smoke: amos" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography
+    tue: ["õbẽ", "õˈbẽ"],  // Huber & Reed 1992, Vocabulario comparativo: palabras selectas de lenguas indígenas de Colombia, via lexibank hubercolumbian "Tuyuca smoke: õbẽ́" https://github.com/lexibank/hubercolumbian; IPA: accent rendered as stress mark
+    hop: ["kwiitsingw", "kʷiːtsiŋʷ"],  // Miller 1967/1988 via Wheeler 2014 / Miller 1984 (lexibank wheelerutoaztecan, utoaztecan) "Orayvi Hopi smoke: kʷītˢiŋʷ (Wheeler); kwíiciŋwɨ (Miller 1984)" https://github.com/lexibank/wheelerutoaztecan; IPA: Hopi orthography (ii=iː, ng=ŋ, kw=kʷ)
   }
 };

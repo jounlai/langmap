@@ -615,6 +615,11 @@ WORDS.seed = {
     frr_amr: "sediz",
     ie: "sehmn",
     hai: "plain",
+    tao: "plain",
+    pyu: "binehiq",
+    ssf: "plain",
+    bm: "plain",
+    mwl: "sehmn",
   },
   family2: {
     fr_class: "sehmn",
@@ -1197,5 +1202,10 @@ WORDS.seed = {
     frr_amr: ["siad", "siɐ̯d"],  // English Wiktionary, North Frisian siad, labelled Föhr-Amrum (kaikki.org dump) "siad (Föhr-Amrum) noun: seed"; IPA: Row's regular rule ia = iɐ̯ (stian /stiɐ̯n, sia /siɐ̯), final d kept as in eerd /eːrd
     ie: ["seme", "ˈseme"],  // English Wiktionary, Appendix:Interlingue Swadesh list "55 | seed | seme"; IPA: Row's regular rule (nube /ˈnube, sole /ˈsole)
     hai: ["máahl", "mɑ́ːɬ"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "seed = máahl"; IPA: Row rules: áa = ɑ́ː, hl = ɬ (níihl /níːɬ)
+    tao: ["vottow", "vottow"],  // 原住民族語言線上詞典, 雅美語 "vottow | root vottow | 種子"; IPA: regular orthography (row vayo/vajo keeps v)
+    pyu: ["bini", "bini"],  // 原住民族語言線上詞典, 南王卑南語 "bini | 南王卑南語 | 種子"; IPA: regular orthography
+    ssf: ["fafinshiq", "fafinʃiq"],  // 原住民族語言線上詞典, 邵語 "fafinshiq | root finshiq | 種子"; IPA: Thao orthography sh=ʃ (row tusha/tuʃa)
+    bm: ["si", "si"],  // Bamadaba lexicon (cormand.huma-num.fr) "sí →̌ shí . n. 1 • semence, graine"; IPA: regular orthography
+    mwl: ["semiente", "sɨˈmjẽtɨ"],  // en.wiktionary semiente (Mirandese) "semiente noun: seed"; IPA: row orthography rule: diente/ˈdjẽtɨ, pessona/pɨˈsonɐ
   }
 };

@@ -848,6 +848,15 @@ WORDS.woman = {
     plg: "plain",
     duu: "plain",
     jya: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    yuy: "plain",
+    dlg: "plain",
+    cjs: "plain",
+    kdt: "plain",
+    hop: "plain",
+    bfq: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1671,5 +1680,14 @@ WORDS.woman = {
     plg: ["jawo", "jawo"],  // IDS Pilagá (Buckwalter & Suárez) via lexibank/ids "woman | yawo" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes y as j (nijom)
     duu: ["pɯmɑ", "pɯmɑ"],  // Sun 1991 (Trung) via lexibank/suntb "Trung woman 女人: pɯ³¹mɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones dropped as in the row
     jya: ["tə-mi", "təmi"],  // Sun 1991 (Maerkang rGyalrong, a Situ variety) via lexibank/suntb "MaerkangrGyalrong woman 女人: tə mi" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row writes the tə- prefix hyphenated (tə-mor /təmor)
+    qxs: ["tɕi", "tɕi˧˧"],  // Sun 1991 (lexibank suntb), Taoping Qiang "woman 女人: tɕi³³ (same form as row daughter tɕi; woman/daughter homonym)"; IPA: Sun IPA, tone letters
+    ers: ["ximandzɑma", "xi˥˥ma˥˥ndzɑ˥˥ma˥˥"],  // Sun 1991 (lexibank suntb), Ersu "woman: xi⁵⁵ma⁵⁵ndzɑ⁵⁵ma⁵⁵"; IPA: Sun IPA, tone letters
+    bca: ["jṽjɪ̃", "jṽ˧˧jɪ̃˨˩"],  // Sun 1991 (lexibank suntb), Jianchuan Bai "woman: jṽ³³jɪ̃²¹"; IPA: Sun IPA, tone letters
+    yuy: ["pəsəɣui", "pəsəɣui"],  // Robbeets 2021 (robbeetstriangulation), Shira-Yughur "woman (n.): pəsəɣui"; IPA: Robbeets transcription as row
+    dlg: ["дьактар", "dʲaktar"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "woman (n.): ǯaktar"; IPA: дь as row (дьиэ /dʲie)
+    cjs: ["тижи кижи", "tiʒi kiʒi"],  // Robbeets 2021 (robbeetstriangulation), Shor "woman (n.): tiži kiži; ? epči kiži"; IPA: as row
+    kdt: ["kuj kəpaj", "kuj kəpaj"],  // Peiros (lexibank peirosaustroasiatic), Kui "Kui woman: kuj.N kəpaj.N"; IPA: Peiros phonemic form
+    hop: ["wuuti", "wɨːti"],  // Wheeler (wheelerutoaztecan, Orayvi Hopi) + utoaztecan (Hopi) "woman: wū̑ti | momojam (Wheeler); wɨɨti (utoaztecan)"; IPA: Hopi u = ɨ as row
+    bfq: ["hennu", "heɳːu"],  // Grierson, Linguistic Survey of India (lexibank lsi), Badaga "Woman: heṇṇu"; IPA: LSI transcription; row writes geminates with ː
   }
 };

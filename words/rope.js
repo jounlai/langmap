@@ -628,6 +628,16 @@ WORDS.rope = {
     jya: "plain",
     mzh: "plain",
     orh: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    yuy: "plain",
+    ybe: "plain",
+    dlg: "plain",
+    cjs: "plain",
+    hop: "plain",
+    acu: "plain",
+    kos: "calis",
   },
   family2: {
     tl: "calis",
@@ -1228,5 +1238,15 @@ WORDS.rope = {
     jya: ["tə-brᴇ", "təbrᴇ"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | rope | tə brᴇ" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription
     mzh: ["niyokw", "nijokʷ"],  // WOLD Wichí vocabulary via lexibank/wold "Wichi | the rope | niyokw | segments n i j o kʷ" https://wold.clld.org/; IPA: WOLD segments
     orh: ["ʊrkʊn / uʃikən", "ʊrkʊn / uʃikən"],  // WOLD Oroqen vocabulary via lexibank/wold (two entries for 'the rope') "Oroqen | the rope | uʃikən; Oroqen | the rope | ʊrkʊn" https://wold.clld.org/; IPA: WOLD segments
+    qxs: ["bʐe", "bʐe˧˧"],  // Sun 1991 (lexibank suntb), Taoping Qiang "rope 绳子: bʐe³³"; IPA: Sun IPA, tone letters
+    ers: ["pʂɿ / vɑi", "pʂɿ˥˥ / vɑi˥˥"],  // Sun 1991 (lexibank suntb), Ersu "rope 绳子: pʂɿ⁵⁵; vɑi⁵⁵ (two forms listed)"; IPA: Sun IPA, tone letters
+    bca: ["so", "so˦˦"],  // Sun 1991 (lexibank suntb), Jianchuan Bai "rope 绳子: so⁴⁴"; IPA: Sun IPA, tone letters
+    yuy: ["diisən", "diːsən"],  // Robbeets 2021 (robbeetstriangulation) Shira-Yughur + ABVD Eastern Yugu "rope (n.): diisən; ABVD diisən"; IPA: Robbeets transcription; doubled vowel = long as row (søønə /søːnə)
+    ybe: ["paɣ", "paɣ"],  // Robbeets 2021 (robbeetstriangulation), WestYugur "rope (n.): paɣ; uruḳ; (kemǰer) yep"; IPA: Robbeets transcription as row
+    dlg: ["быа", "bɯa"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "rope (n.): bïa"; IPA: ы = ɯ as row
+    cjs: ["пағ", "paɣ"],  // Robbeets 2021 (robbeetstriangulation), Shor "rope (n.): paɣ"; IPA: ɣ = ғ as row (тағ /taɣ)
+    hop: ["wikpangwa", "wikpaŋʷa"],  // lexibank utoaztecan, Hopi "rope: wíkpaŋwa"; IPA: ngw = ŋʷ as row (ungwa /ʔɨŋʷa)
+    acu: ["chapik", "tʃapik"],  // NorthPeruLex (lexibank northperulex), Achuar "rope: chápik [tʃ a p i k]"; IPA: source segments
+    kos: ["sucl", "səl"],  // ABVD, Kusaie (Kosraean) "rope: sucl; səl"; IPA: ABVD gives phonemic səl
   }
 };

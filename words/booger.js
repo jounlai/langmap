@@ -197,6 +197,7 @@ WORDS.booger = {
     mak: "nosedung",
     tyz: "plain",
     tlh: "plain",
+    bm: "nosedung",
   },
   routes: {
     nosedung: {"color":"#92400e","emoji":"💩","en":"the nose's dung (鼻屎, crotte de nez, tahi hidung)","ja":"鼻のふん (鼻屎, crotte de nez, tahi hidung)","ko":"코의 똥 (鼻屎, crotte de nez, tahi hidung)","zh":"鼻子的屎 (鼻屎, crotte de nez, tahi hidung)","yue":"鼻嘅屎 (鼻屎, crotte de nez, tahi hidung)","vi":"phân của mũi (鼻屎, crotte de nez, tahi hidung)","th":"ขี้ของจมูก (鼻屎, crotte de nez, tahi hidung)","id":"tahi hidung (鼻屎, crotte de nez, tahi hidung)","hi":"नाक की टट्टी (鼻屎, crotte de nez, tahi hidung)","de":"der Kot der Nase (鼻屎, crotte de nez, tahi hidung)","fr":"la crotte du nez (鼻屎, crotte de nez, tahi hidung)","it":"la cacca del naso (鼻屎, crotte de nez, tahi hidung)","es":"la caca de la nariz (鼻屎, crotte de nez, tahi hidung)","pt":"o cocó do nariz (鼻屎, crotte de nez, tahi hidung)","ru":"носовой помёт (鼻屎, crotte de nez, tahi hidung)","uk":"носовий послід (鼻屎, crotte de nez, tahi hidung)","ar":"براز الأنف (鼻屎، crotte de nez، tahi hidung)","he":"צואת האף (鼻屎, crotte de nez, tahi hidung)","sw":"mavi ya pua (鼻屎, crotte de nez, tahi hidung)"},
@@ -342,5 +343,6 @@ WORDS.booger = {
     mak: ["tai kaʼmuru", "tai kaʔˈmuru"],  // English Wiktionary (via kaikki.org), Makasar entries 'tai kaʼmuru', 'tai', 'kaʼmuru' "tai kaʼmuru — noun: nasal mucus, booger, dried snot. From tai ('secretion, dirt') + kaʼmuru ('nose')" https://en.wiktionary.org/wiki/tai_kaʼmuru; IPA: IPA of both parts stated in Wiktionary: tai /ˈtai/, kaʼmuru /kaʔˈmuru/ (row already has nose kaʼmuru /kaʔˈmuru/, poop tai /tai/)
     tyz: ["mục", "mʊwk͡p̚˧˨ʔ"],  // English Wiktionary (via kaikki.org), Tày entry 'mục' "Tày mục [mʊwk͡p̚˧˨ʔ] — noun: nasal mucus; snot" https://en.wiktionary.org/wiki/mục; IPA: IPA stated (first listed variety, the same variety the row uses, e.g. cáy [kaj˧˥])
     tlh: ["'IqnaH QaD", "ʔɪqʰnɑx qχɑɖ"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-23-I), source HQ 12.4 (Dec. 2003) "'IqnaH QaD | n:deriv | dry mucus, booger | [1] {HQ 12.4, Dec. 2003:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon regular orthography as in the row (Q = qχ as meQ /mɛqχ/, H = x as Hom /xom/, D = ɖ)
+    bm: ["nunbo", "nunbo"],  // Bamadaba (Vydrine et al., Corpus Bambara de Référence dictionary), s.v. núnbo "núnbo ( nez excrément ) n. morve sèche, croûtes de nez, crottes de nez." https://cormand.huma-num.fr/Bamadaba/lexicon/n.htm; IPA: Row style: tones dropped, regular orthography (nb as written, like mburu)
   },
 };

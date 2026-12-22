@@ -1019,6 +1019,20 @@ WORDS.twenty = {
     har: "plain",
     ar_ye: "plural",
     jio: "tens",
+    moh: "plain",
+    one: "plain",
+    osa: "tens",
+    khq: "plain",
+    dlg: "plain",
+    kim: "plain",
+    ame: "tens",
+    szy: "tens",
+    aoc: "person",
+    bwi: "person",
+    tpy: "other",
+    bla: "fused",
+    drs: "plain",
+    thp: "tens",
   },
   family2: {
     ho: "fused",
@@ -1980,5 +1994,19 @@ WORDS.twenty = {
     har: ["kuya", "kuja"],  // Chan, Numeral Systems of the World's Languages: Harari (data Robert Hetzron 1989) "20. kuya" https://lingweb.eva.mpg.de/channumerals/Harari.htm; IPA: row's Latin transcription (y = j) as in the row's water miy /miːj/
     ar_ye: ["عشرين", "ʕiʃriːn"],  // Chan, Numeral Systems of the World's Languages: Arabic, Yemen (data Samia Naïm, LACITO-CNRS, fieldwork 1984–1997) "20. ʕiʃriːn ... 90. tisʕiːn" https://lingweb.eva.mpg.de/channumerals/Arabic-Yemen.htm; IPA: stated phonemic transcription; Arabic-script spelling as the row's n99 تسعة وتسعين
     jio: ["tʰiau puat", "tʰiau˩ puat˧˩"],  // Chan, Numeral Systems of the World's Languages: Jiamao (data Prof. Wen Mingying 文明英, Minzu University, 1994) "20. tʰiau 11 puat 31" https://lingweb.eva.mpg.de/channumerals/Jiamao.htm; IPA: stated transcription with Chao tone numbers converted to tone letters like the row's two tʰiau /tʰiau˩/
+    moh: ["tewáhsen", "tewáhsʌ̃"],  // English Wiktionary 'tewáhsen' (Mohawk numeral, ref. Deering 1976 p.41); Chan, Numeral Systems of the World's Languages: Mohawk (data Nancy Bonvillain) "Wiktionary: "tewáhsen # twenty"; Chan: "20. tewáhsʌ̠"" https://en.wiktionary.org/wiki/tewáhsen; IPA: Chan's stated transcription tewáhsʌ̠; matches the row's en = ʌ̃ rule (three áhsen /áhsʌ̃/)
+    one: ["tewáshʌ", "tewáshʌ̃"],  // Chan, Numeral Systems of the World's Languages: Oneida "20. tewáshʌ̠ / tewáshʌ" https://lingweb.eva.mpg.de/channumerals/Oneida.htm; IPA: stated transcription; row writes ʌ in surface and ʌ̃ in IPA (three áhsʌ /áhsʌ̃/)
+    osa: ["lébra ðǫǫpáa", "lébra ðõːpáː"],  // Chan, Numeral Systems of the World's Languages: Osage (data Carolyn Quintero) "20. lébra ðǫǫpáa" https://lingweb.eva.mpg.de/channumerals/Osage.htm; IPA: row's orthography rule: ǫǫ = õː, doubled vowel = long (two ðǫǫpá /ðõːpá/)
+    khq: ["waraŋka", "waraŋka"],  // Chan, Numeral Systems of the World's Languages: Songhay, Koyra Chiini (data Jeffrey Heath) "19. woy tʃindi yaɡɡa | 20. waraŋka" https://lingweb.eva.mpg.de/channumerals/Songhay-Koyra-Chini.htm; IPA: stated transcription; row writes ŋ in surface (two hiŋka)
+    dlg: ["һүүрбэ", "hyːrbæ"],  // Chan, Numeral Systems of the World's Languages: Dolgan (data Vladimir Monastyrev, 2007) "19. uon toɡus | 20. hyːrbæ | 21. hyːrbæ biːr" https://lingweb.eva.mpg.de/channumerals/Dolgan.htm; IPA: stated transcription; Cyrillic by the row's regular spelling (һ = h, үү = yː, э, as hundred һүүс /hyːs/)
+    kim: ["иъһён", "iʔhjon"],  // English Wiktionary translation table 'twenty' (Tofa: иъһён); Chan, Numeral Systems: Karagas (Tofa), data Claus Schönig 1999 "Wiktionary: Tofa: иъһён; Chan: "20. iʔh̃jon | 21. iʔh̃jon bĭrɛː"" https://lingweb.eva.mpg.de/channumerals/Karagas.htm; IPA: Chan's stated iʔh̃jon; row's rule ъ = ʔ (head баъш /baʔʃ/), һ = h, ё = jo
+    ame: ["ehpoch c̈haarraʼ", "e̤potʃ tʂaːʐaʔ"],  // Chan, Numeral Systems of the World's Languages: Yanesha' "20. ehpoch c̈haarra' [e̤pot͡ʃ t͡ʂaːʐaʔ]" https://lingweb.eva.mpg.de/channumerals/Yanesha'.htm; IPA: stated IPA in brackets; spelling as the row's hundred c̈harroch c̈harraʼ
+    szy: ["tusa bataʼan", "tusa bataʔan"],  // Chan, Numeral Systems of the World's Languages: Sakizaya (data Douglas Iain McNaught, SOAS, 2017) "10. t͡sət͡saj a bataʔan ... 20. tusa bataʔan" https://lingweb.eva.mpg.de/channumerals/Sakizaya.htm; IPA: stated transcription; row writes the glottal stop ʼ (sleep mabiʼ /mabiʔ/)
+    aoc: ["töukin pemon", "təukin pemon"],  // Chan, Numeral Systems of the World's Languages: Pemón (data Marie-Claude Mattéi Muller, from Diccionario piloto pemón-español) "20. töukin pemon (lit: 'one indigenous person')" https://lingweb.eva.mpg.de/channumerals/Pemon.htm; IPA: source gives 1. töukin /təukin/; ö = ə as in the row (saköne /sakəne/)
+    bwi: ["paita newiki", "paita newiki"],  // Chan, Numeral Systems of the World's Languages: Baniwa (data Alexandra Aikhenvald) "20. paita newiki (lit: 'one person')" https://lingweb.eva.mpg.de/channumerals/Baniwa.htm; IPA: source transcription; row writes the same practical forms as IPA (one aapa /aapa/)
+    tpy: ["pitsʼ kɛl wanlekan", "pitsʼ kɛl wanlekan"],  // Chan, Numeral Systems of the World's Languages: Trumai (data Raquel Guirardello) "20. pitsʼ kɛl wanlekan (lit: 'it finished the fingers of the foot')" https://lingweb.eva.mpg.de/channumerals/Trumai.htm; IPA: stated phonemic transcription; row uses phonemic surface (two uuʃ /uuʃ/)
+    bla: ["nátsippo", "nátsipːo"],  // Chan, Numeral Systems of the World's Languages: Blackfoot (data Donald Frantz) "20. nátsipːo | 21. nátsipːo niː't͡sikópoto" https://lingweb.eva.mpg.de/channumerals/Blackfoot.htm; IPA: stated transcription; Frantz spelling doubles long consonants as the row's hundred kiipíppo /kiːpípːo/
+    drs: ["diddama", "didːama"],  // Chan, Numeral Systems of the World's Languages: Gedeo (data Grover Hudson 1993) "19. tomminaa-sallane | 20. diddama | 21. diddamana-mitte" https://lingweb.eva.mpg.de/channumerals/Gedeo.htm; IPA: row's rule: doubled consonant = long (hundred dhibba /ɗibːa/)
+    thp: ["siɬʔúpnekst", "siɬʔupnekst"],  // Chan, Numeral Systems of the World's Languages: Thompson (data M. Dale Kinkade) "20. siɬʔúpnekst" https://lingweb.eva.mpg.de/channumerals/Thompson.htm; IPA: stated transcription; row keeps the accent in surface only (one péyeʔ /pejeʔ/)
   },
 };

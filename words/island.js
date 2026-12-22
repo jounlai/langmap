@@ -847,6 +847,7 @@ WORDS.island = {
     ach: "plain",
     bsk: "jazira",
     abs: "pulaw",
+    moh: "plain",
   },
   family2: {
     hi: "tappu",
@@ -1652,5 +1653,6 @@ WORDS.island = {
     ach: ["acula", "atʃula"],  // Blackings 2009, Acholi-English / English-Acholi Dictionary (LINCOM) "acula [acúlá] noun island ALSO cúla; English part: island noun acúla" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation; row writes c as /tʃ/ (mac /matʃ/)
     bsk: ["jaziirá", "dʑaziːˈra"],  // Yoshioka Noboru 2012, A Reference Grammar of Eastern Burushaski, glossary: 'jaziirá Y PL -ŋ island ¶ UR jazīra' "jaziirá Y PL -ŋ island || AA.#142 ¶ UR jazīra" https://archive.org/details/a-reference-grammar-of-eastern-burushaski-by-yoshioka-noboru; IPA: source transcription: doubled vowel = long, acute = accent; j→dʒ [verifier: The word is confirmed in the glossary. The IPA is changed: this row writes j as dʑ (east jil manáas /dʑil maˈnaːs/), not dʒ.]
     abs: ["pulu", "pulu"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia "pulu 1 pulau: -- Pombo seng ada ..." https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule (surface = IPA)
+    moh: ["kawè:noʼ", "kawèːnoʔ"],  // English Wiktionary (Mohawk entries, via kaikki.org Mohawk dump) "kawè꞉noʼ [noun] island" https://kaikki.org/dictionary/Mohawk/; IPA: row's regular rule (: = ː, ʼ = ʔ, as ò:niareʼ /òːnjareʔ/)
   },
 };

@@ -1001,6 +1001,7 @@ WORDS.language = {
     ar_sy: "lugha",
     aln: "tongue",
     lhu: "plain",
+    qxs: "plain",
   },
   routes: {
     tongue: {"color":"#dc2626","emoji":"👅","en":"the tongue (langue, язык, dil)","ja":"舌（langue, язык, dil）","ko":"혀 (langue, язык, dil)","zh":"舌头（langue、язык、dil）","yue":"脷（langue、язык、dil）","vi":"cái lưỡi (langue, язык, dil)","th":"ลิ้น (langue, язык, dil)","id":"lidah (langue, язык, dil)","hi":"जीभ (langue, язык, dil)","de":"die Zunge (langue, язык, dil)","fr":"l'organe, la langue (langue, язык, dil)","it":"l'organo, la lingua (langue, язык, dil)","es":"el órgano, la lengua (langue, язык, dil)","pt":"o órgão, a língua (langue, язык, dil)","ru":"орган язык (langue, язык, dil)","uk":"орган язик (langue, язык, dil)","ar":"اللسان (langue, язык, dil)","he":"הלשון (langue, язык, dil)","sw":"ulimi (langue, язык, dil)"},
@@ -1941,5 +1942,6 @@ WORDS.language = {
     ar_sy: ["لغة", "ˈluɣa"],  // Cowell, A Reference Grammar of Syrian Arabic (Damascus), 1964 (archive.org) "luġa 'language' generally keep the a in suffixing forms: ... luġati 'my language' (OCR 'luga')" https://archive.org/details/AReferenceGrammarOfSyrianArabic_201704; IPA: Cowell's phonemic transcription luġa; ġ = ɣ. Crow 1901 also 'language, n. lughgha'
     aln: ["gjuhë", "ɟuːh"],  // English Wiktionary, Albanian gjuhë (kaikki.org dump), Gheg pronunciation "gjuhë noun: tongue; speech; language — (southern Gheg, central Gheg) [ˈɟ͡ʝũːh]" https://en.wiktionary.org/wiki/gjuhë; IPA: same word as the row's tongue gjuhë, written in the row's notation ɟuːh
     lhu: ["tɔ-khɔ̂", "tɔkʰɔ̂"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb; English Wiktionary 'language' translation table (Lahu khɔ̂) "BlackLahu | language | tɔ³³khɔ⁵³" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs (33 unmarked, 53 ^). kh → kʰ as the row's phɨ̂ pʰɯ̂.
+    qxs: ["zɿmə", "zɿ˧˩mə˥˥"],  // Sun 1991 (lexibank suntb), Taoping Qiang "language 语言: zɿ³¹mə⁵⁵"; IPA: Sun IPA, tone letters
   },
 };

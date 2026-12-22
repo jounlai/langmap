@@ -628,6 +628,25 @@ WORDS.stand = {
     duu: "plain",
     jya: "rjap",
     gld: "ili",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    nuf: "plain",
+    clk: "plain",
+    djr: "plain",
+    tao: "plain",
+    pyu: "plain",
+    szy: "plain",
+    ckv: "plain",
+    ale: "plain",
+    enf: "plain",
+    yux: "plain",
+    dlg: "tur",
+    cjs: "tur",
+    yuy: "plain",
+    ybe: "tur",
+    ame: "plain",
+    hop: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1213,5 +1232,24 @@ WORDS.stand = {
     duu: ["pɑʔdɑŋ", "pɑʔdɑŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb (Trung) "Trung-569_stand: pɑ̆ʔ⁵⁵dɑŋ⁵⁵" https://github.com/lexibank/suntb; IPA: row convention: Sun forms with tones and breves dropped
     jya: ["ka-rjap", "karjap"],  // Sun Hongkai et al. 1991 via lexibank suntb (Maerkang rGyalrong) "MaerkangrGyalrong-569_stand: ka_rjap" https://github.com/lexibank/suntb; IPA: row verb style ka-za /kaza, ka-rma /karma
     gld: ["илиори", "iliori"],  // en.wiktionary илиори (Nanai) via kaikki.org; 'stand' translation table gives или- "илиори (verb) :: to stand" IPA: Nanai Cyrillic read letter by letter as row омиори /omiori
+    qxs: ["ʐi", "ʐi˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang stand: ʐi⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["ndzɑ", "ndzɑ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu stand: ndzɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    bca: ["tsɯ", "tsɯ˧˩"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (JianchuanBai) "JianchuanBai stand: tsɯ³¹" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    nuf: ["dzɔ̃35", "dzɔ̃˧˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (BijiangNusu) "BijiangNusu stand: dzɔ̃³⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    clk: ["de55", "de˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Idu) "Idu stand: de⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters [verifier: suntb Idu 569_stand de⁵⁵ confirmed; Huang 1992 attribution not reopened, source trimmed to Sun]
+    djr: ["dhärra", "d̪aːra"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search "dhärra stand (upright)" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
+    tao: ["tomanek", "tomanək"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 雅美語 "tomanek (root tanek) 站著" https://e-dictionary.ilrdf.org.tw/; IPA: Tao orthography, e=ə; actor-focus form like the row's koman/minom
+    pyu: ["karetigir", "karətiɡir"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 卑南語 "karetigir (root retigir) 站；站立" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma orthography, e=ə
+    szy: ["mutizeng", "mutizəŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 撒奇萊雅語 "mutizeng (root tizeng) 站立" https://e-dictionary.ilrdf.org.tw/; IPA: Sakizaya orthography, e=ə, ng=ŋ (row mueneng /muənəŋ/)
+    ckv: ["miRi", "miʁi"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 噶瑪蘭語 "miRi 站；站立" https://e-dictionary.ilrdf.org.tw/; IPA: Kavalan orthography, R=ʁ as in the row (Ramaz /ʁaˈmaz/)
+    ale: ["hax̂talix", "hɑχtɛlix"],  // NorthEuraLex (Dellert et al. 2020) "Aleut stand: hax́ta-lix [hɑχtɛlix]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; -lix verb form like the row (inulix) [verifier: NELex stehen hax́ta-lix confirmed; x́ written x̂ as in the row]
+    enf: ["neɕ", "nɛɕʲ"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets stand: нэҫь [nɛɕʲ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; ҫь romanised ɕ like the row (kodiɕ)
+    yux: ["оҕоо-", "oχoː"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir stand: oġō- [oχoː]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; as in the row (йоҕул, йоҥжоо-)
+    dlg: ["тур", "tur"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan stand: tur" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem like the row (ис, утуй)
+    cjs: ["тур", "tur"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shor stand: tur" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem like the row (иш, узу)
+    yuy: ["bai", "bai"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur stand: bai- (also dʒoGGui)" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem like the row (ede, nda)
+    ybe: ["tur", "tur"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur stand: tur" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem like the row (ji, ič)
+    ame: ["t̃eñets", "tʲeɲets"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' stand: tʲeɲets" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ñ=ɲ, ch=tʃ, ll=ʎ, sh=ʃ, t̃=tʲ, p̃=pʲ)
+    hop: ["wunu", "wɨnɨ"],  // Miller 1967/1988 via Wheeler 2014 / Miller 1984 (lexibank wheelerutoaztecan, utoaztecan) "Hopi stand: wí̵nɨ (Miller 1984); Orayvi Hopi wɯnɯ" https://github.com/lexibank/wheelerutoaztecan; IPA: Hopi orthography u=ɨ as in the row (puuwi /pɨːwi/)
   }
 };

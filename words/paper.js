@@ -832,6 +832,9 @@ WORDS.paper = {
     pcc: "plain",
     sg: "plain",
     dtp_kzj: "charta",
+    ers: "plain",
+    qxs: "plain",
+    tao: "plain",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1645,5 +1648,8 @@ WORDS.paper = {
     pcc: ["sal", "sa˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "sal :: Paper." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=paper; IPA: Row rules: open a = a, tone l = ˨˦ (dal ta˨˦)
     sg: ["mbëtï", "mbɛti"],  // SIL Webonary Sango dictionary "mbëtï [mbɛ.ti] :: papier; lettre" https://cloud-api.webonary.org/v1/search/entry/sango?text=papier; IPA: Webonary pronunciation [mbɛ.ti], tones dropped
     dtp_kzj: ["kalatas", "kalatas"],  // SIL Webonary Kadazan dictionary "kalatas Malay paper kertas; kalatas aḇal newspaper" https://www.webonary.org/kadazan/; IPA: Regular orthography
+    ers: ["ʂou", "ʂou˧˧"],  // Sun 1991 (lexibank suntb), Ersu "paper=ʂou³³" https://github.com/lexibank/suntb; IPA: stated in source; tone numerals to tone letters as in row
+    qxs: ["ʒɿʒɿ", "ʒɿ˧˩ʒɿ˧˧"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) "paper=ʒɿ³¹ʒɿ³³" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    tao: ["vakong", "vakoŋ"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "vakong 紙" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (ng=ŋ)
   },
 };

@@ -692,6 +692,14 @@ WORDS.die = {
     duu: "sij",
     jya: "sij",
     mns: "plain",
+    ers: "plain",
+    qxs: "plain",
+    bca: "sij",
+    bm: "plain",
+    vot: "kale",
+    pyu: "plain",
+    szy: "acay",
+    mjg: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1356,5 +1364,13 @@ WORDS.die = {
     duu: ["ɕi", "ɕi"],  // Sun Hongkai et al. 1991 via lexibank suntb (Trung) "Trung-780_die: ɕi⁵³" https://github.com/lexibank/suntb; IPA: row writes Sun 1991 forms without tones (row elephant ɹɔmbutɕi = suntb ɹɔm⁵⁵bu⁵⁵tɕi⁵⁵); Wiktionary translation 'shi' agrees
     jya: ["ka-ʃi", "kaʃi"],  // Sun Hongkai et al. 1991 via lexibank suntb (Maerkang rGyalrong) "MaerkangrGyalrong-780_die: ka_ʃi" https://github.com/lexibank/suntb; IPA: row writes Sun's Maerkang forms with hyphenated prefix (eat ka-za /kaza = suntb ka_za)
     mns: ["хо̄луӈкве", "ˈχoːluŋkʷe"],  // en.wiktionary хо̄луӈкве (Northern Mansi) via kaikki.org "хо̄луӈкве (verb) :: to die ; [ˈχoːluŋˌkʷe]" IPA: pronunciation stated; row infinitive -ӈкве as тэ̄ӈкве /ˈteːŋkʷe
+    ers: ["ʂo", "ʂo˥˥"],  // Sun 1991 (lexibank suntb), Ersu "die=ʂo⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone numerals to tone letters as in row
+    qxs: ["ʃe", "ʃe˥˥"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) — row matches Taoping (fog χdele, stone ʁo˨˦˩) "die=ʃe⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bca: ["ɕi", "ɕi˧˧"],  // Sun 1991 (lexibank suntb), Bai (Jianchuan) — row matches Jianchuan (fog mɯkõ ˨˩˦˨) "die=ɕi³³" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bm: ["sa", "sa"],  // Bamadaba, Bambara–French dictionary (Vydrin, Maslinsky, Dumestre) "sà vi. 1 • mourir." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: row writes Bambara orthography without tones; regular orthography
+    vot: ["koollõ", "ˈkoːlːɑ"],  // English Wiktionary, Votic koollõ (VKS koolla) "koollõ verb: to die; /ˈkoːlːɑ/" https://en.wiktionary.org/wiki/koll%C3%B5; IPA: Wiktionary pronunciation; final õ written ɤ as the row does (magatõ /ˈmaɡatɤ) [verifier: Word confirmed 'to die'. Wiktionary states /ˈkoːlːɑ/, and the row keeps the stated Wiktionary /ɑ/ for -õ verbs (tullõ /ˈtulːɑ), so the IPA should not be changed]
+    pyu: ["minatray", "minaʈaj"],  // 原住民族語言線上詞典 (ILRDF), 南王卑南語 "minatray (root -natray) 死亡" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (tr=ʈ as tremekel /ʈəməkəɭ, y=j)
+    szy: ["mapatay", "mapataj"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "mapatay 死；過世" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (y=j)
+    mjg: ["hugu", "xuɡu"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul (Minhe fugu, hugu) "die (v.)=hugu" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule (h=x as huraa /xuraː)
   }
 };

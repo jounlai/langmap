@@ -659,6 +659,9 @@ WORDS.dry = {
     vo: "plain",
     duu: "kam",
     bdk: "plain",
+    nuf: "plain",
+    bm: "plain",
+    eve: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1287,5 +1290,8 @@ WORDS.dry = {
     vo: ["sägik", "sɛˈɡik"],  // en.wiktionary Appendix:Volapük Swadesh list "195 dry: sägik" https://en.wiktionary.org/wiki/Appendix:Volap%C3%BCk_Swadesh_list; IPA: ä = ɛ and final stress as row blägik blɛˈɡik
     duu: ["kɑm", "kɑm"],  // lexibank suntb (Sun 1991), Trung [Dulong] "Trung | dry | kɑ̆m⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; tone and breve dropped as row (kɑ̆t⁵⁵ → kɑt)
     bdk: ["къурагь", "qurah"],  // IDS Budukh 'dry' (lexibank ids) "15-840 dry: къурагь, саъа (q̄urah)" https://github.com/lexibank/ids; IPA: IDS transliteration as row къабугь /qabuh/
+    nuf: ["zyi31ɑ31", "zyi˧˩ɑ˧˩"],  // Sun 1991 (lexibank suntb), Nusu (Bijiang) "dry=zyi³¹ɑ³¹" https://github.com/lexibank/suntb; IPA: stated in source; row notation
+    bm: ["jalan", "dʒalan"],  // Bamadaba (Vydrin et al.) "jàlan adj. 1 • sec." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography (j = dʒ as in row ji /dʒi)
+    eve: ["илэӈ", "iləŋ"],  // English Wiktionary, Even илэӈ; Robbeets et al. 2021 Even ileŋ "илэӈ adj: dry" https://en.wiktionary.org/wiki/%D0%B8%D0%BB%D1%8D%D3%88; IPA: row Cyrillic rule (э=ə)
   }
 };

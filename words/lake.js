@@ -662,6 +662,19 @@ WORDS.lake = {
     dng: "plain",
     jya: "mtsho",
     mzh: "plain",
+    qxs: "plain",
+    bca: "plain",
+    bm: "plain",
+    slr: "kol",
+    bbl: "plain",
+    eve: "plain",
+    ani: "plain",
+    dlg: "kol",
+    cjs: "kol",
+    kim: "kol",
+    ckt: "plain",
+    piu: "plain",
+    ybe: "kol",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1290,5 +1303,18 @@ WORDS.lake = {
     dng: ["хэзы", "xɛ˥˩ tsɹ̩˨˦"],  // en.wiktionary 'хэзы' (Dungan), Etymology 2, cognate of 海子; quotation from Shisyr Iskhar 2008 "Etymology 2: Cognate to Standard Mandarin 海子. Pronunciation Noun: lake" IPA: stated tone classes хэ2зы1; row maps tone 1=˨˦, tone 2=˥˩ (child хэ1зы2 = /xɛ˨˦ tsɹ̩˥˩/). Homonym in Cyrillic with the row's child хэзы, tones differ
     jya: ["mtsho", "mtsʰo"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | lake | mtsho" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row writes h-aspirates as ʰ in IPA (sea rɟjɐ mtsho /rɟjɐmtsʰo/)
     mzh: ["lawumek / lhemchitaj", "lawumek / ɬemtʃitax"],  // WOLD Wichí vocabulary via lexibank/wold (two entries for 'the lake') "Wichi | the lake | lawumek (l a w u m e k); Wichi | the lake | lhemchitaj (lˠ e m tʃ i t a x)" https://wold.clld.org/; IPA: WOLD segments; row writes j=/x/ (itäj /itɑx/)
+    qxs: ["ɕye", "ɕye˧˧"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) "lake=ɕye³³ (row sea is also ɕye: sea/lake lock)" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bca: ["tɕɛ", "tɕɛ˦˨"],  // Sun 1991 (lexibank suntb), Bai (Jianchuan) "lake=tɕɛ⁴²" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bm: ["dala", "dala"],  // Bamadaba (Vydrin et al.) "dàla (bìla; dlà) n. lac, étang, marigot large." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography, tones dropped as in row
+    slr: ["göl", "køl"],  // English Wiktionary, Salar göl "göl noun: lake, pool; [køl]" https://en.wiktionary.org/wiki/g%C3%B6l; IPA: stated in source
+    bbl: ["ჺამ", "ʕam"],  // English Wiktionary, Bats ჺამ "ჺამ noun: lake; /ˈʕam/; inherited from Proto-Nakh *Haam" https://en.wiktionary.org/wiki/%E1%83%BA%E1%83%90%E1%83%9B; IPA: stated in source
+    eve: ["төӈэр", "tøŋər"],  // English Wiktionary, Even төӈэр (also in the lake translation table); Robbeets et al. 2021 Even toŋeːr "төӈэр noun: lake" https://en.wiktionary.org/wiki/%D1%82%D3%A9%D3%88%D1%8D%D1%80; IPA: row Cyrillic rule э=ə,
+    ani: ["игьур", "ihur"],  // English Wiktionary, Andi игьур (refs Alisultanova 2009 p.70f/193; Salimov 2010 p.25/298) "игьур noun: pond, puddle; lake" https://en.wiktionary.org/wiki/%D0%B8%D0%B3%D1%8C%D1%83%D1%80; IPA: row Cyrillic rule as гьинцӏо /hintsʼo)
+    dlg: ["күөл", "kyøl"],  // English Wiktionary, Dolgan күөл; Robbeets et al. 2021 Dolgan küöl "күөл (küöl) noun: lake" https://en.wiktionary.org/wiki/%D0%BA%D2%AF%D3%A9%D0%BB; IPA: row Cyrillic rule өө diphthong as буор /buor)
+    cjs: ["кӧл", "køl"],  // English Wiktionary, Shor кӧл; Robbeets et al. 2021 Shor köl "кӧл (köl) noun: lake" https://en.wiktionary.org/wiki/%D0%BA%D3%A7%D0%BB; IPA: transliteration given; row Cyrillic rule
+    kim: ["һөл", "høl"],  // English Wiktionary lake translation table (Tofa һөл, tr. höl); Robbeets et al. 2021 Tofa höl "Tofa: һөл (höl); lake (n.)=höl" https://en.wiktionary.org/wiki/lake/translations; IPA: transliteration given; row rule as һүн /hyn)
+    ckt: ["гытгын", "ɣətɣən"],  // English Wiktionary, Chukchi гытгын "гытгын (gətgən) noun: lake" https://en.wiktionary.org/wiki/%D0%B3%D1%8B%D1%82%D0%B3%D1%8B%D0%BD; IPA: transliteration given; г=ɣ, ы=ə as row (выквын /wəkwən)
+    piu: ["uru", "uɻu"],  // English Wiktionary, Pintupi-Luritja uru "uru noun: lake" https://en.wiktionary.org/wiki/uru; IPA: row orthography rule (r=ɻ as yuru /juɻu, waru /waɻu)
+    ybe: ["köl", "køl"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "lake (n.)=köl, kül" https://github.com/lexibank/robbeetstriangulation; IPA: phonemic source transcription; ö=ø as row (köz /køz)
   }
 };

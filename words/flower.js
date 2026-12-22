@@ -724,6 +724,12 @@ WORDS.flower = {
     hai: "plain",
     tkl: "plain",
     rap: "plain",
+    yur: "plain",
+    szy: "plain",
+    evn: "plain",
+    tao: "plain",
+    pyu: "plain",
+    aau: "plain",
   },
   family2: {
     ku: "gul",
@@ -1418,5 +1424,11 @@ WORDS.flower = {
     hai: ["x̱iláay", "χilɑ́ːj"],  // Wiktionary Appendix:Haida Swadesh list (from Lachler, Dictionary of Alaskan Haida) "|wrd059={{l|hai|x̱iláay}} (59 = flower)" https://en.wiktionary.org/wiki/Appendix:Haida_Swadesh_list; IPA: row's rule: x̱→χ, accented áa→ɑ́ː, y→j (cf. stláay /stɬɑ́ːj)
     tkl: ["tiale", "tiale"],  // Simona 1986, Tokelau Dictionary, via Pollex-Online (also en.wiktionary flower translations: Tokelauan tiale) "Tokelau | Tiale | Flower, blossom; to flower" https://pollex.org.nz/source/57/?page=21; IPA: regular Tokelauan spelling; surface = IPA as in the row
     rap: ["tiare", "tiaɾe"],  // Fuentes 1960 / Weber via Pollex-Online, Easter Island; also en.wiktionary flower translations (Rapa Nui tiare) "PN.TIALE | Tiare | Several flowers. Flower (Wbr). | (Fts)" https://pollex.org.nz/language/easter-island/?page=29; IPA: row's rule r→ɾ
+    yur: ["cheeeshepʼ", "tʃiːʃepʼ"],  // Yurok Language Project dictionary (UC Berkeley); Wiktionary (Yurok) "cheeeshep' flower, flowering plant (Berkeley); Wiktionary cheeeshep' /tʃiːʃepʼ/ flower"; IPA: Pronunciation stated in Wiktionary; the entry is confirmed in the Berkeley dictionary
+    szy: ["balu", "balu"],  // Wiktionary (Sakizaya) via kaikki.org "balu (noun) /ba.ˈlu/: flower"; IPA: Pronunciation stated in the entry; the row leaves stress unmarked
+    evn: ["илага", "ilaɡa"],  // Wiktionary (Evenki) via kaikki.org "илага (noun): flower. From Proto-Tungusic *xïlaga 'flower', from *xïla- 'to bloom'"; IPA: Regular Evenki Cyrillic, as in the row (амӈа /amŋa)
+    tao: ["savong", "savoŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "花: hana ; savong"; IPA: The row's orthography rule ng→ŋ. The native savong was chosen over hana, a Japanese loan.
+    pyu: ["aputr", "apuʈ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "aputr = 花"; IPA: The row's rule tr→ʈ (tremekel /ʈəməkəɭ)
+    aau: ["huwhay", "huwhaj"],  // SIL PNG Abau dictionary (Webonary, abau) "huwhay n flower, ornament, art"; IPA: The row's rule y→j
   }
 };

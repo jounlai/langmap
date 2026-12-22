@@ -719,6 +719,16 @@ WORDS.child = {
     duu: "plain",
     jya: "plain",
     mch: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    djr: "plain",
+    piu: "plain",
+    ckt: "plain",
+    enf: "plain",
+    yux: "plain",
+    ame: "plain",
+    tue: "plain",
   },
   family2: {
     krc: "bala",
@@ -1417,5 +1427,15 @@ WORDS.child = {
     duu: ["tɕɑmɹɑ", "tɕɑmɹɑ"],  // Sun Hongkai et al. 1991 via lexibank suntb (Trung) "Trung-295_child: tɕɑ̆m⁵⁵ɹɑ³¹" https://github.com/lexibank/suntb; IPA: row convention: Sun forms with tones and breves dropped
     jya: ["ta-pu", "tapu"],  // Sun Hongkai et al. 1991 via lexibank suntb (Maerkang rGyalrong) "MaerkangrGyalrong-295_child: ta_pu" https://github.com/lexibank/suntb; IPA: row prefix style tə-mo /təmo (= suntb tə_mo)
     mch: ["müdeʼkö", "mɨɾ̠eʔkə"],  // en.wiktionary müde'kö (Ye'kwana) via kaikki.org "müde'kö (noun) :: child, from the time when it learns to walk until puberty ; [mɨɾ̠eʔkə]" https://en.wiktionary.org/wiki/müde'kö; IPA: pronunciation stated; row style ɾ̠ for d (amöödö /aməːɾ̠ə), apostrophe as ʼ
+    qxs: ["tʂibʐi", "tʂi˧˧bʐi˧˧"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang child: tʂi³³bʐi³³" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["jɑdʐɛ", "jɑ˥˥dʐɛ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu child: jɑ⁵⁵dʐɛ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    bca: ["svtsijṽ", "sv˥˥tsi˧˧jṽ˧˧"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (JianchuanBai) "JianchuanBai child: sv⁵⁵tsi³³jṽ³³" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    djr: ["yothu", "jot̪u"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search; also Bowern 2012 Pama-Nyungan list (lexibank bowernpny) for Djambarrpuyngu "yothu child, baby, kid" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
+    piu: ["tjitji", "cici"],  // Bowern 2012 Pama-Nyungan lexical database (lexibank bowernpny), Pintupi-Luritja "Pintupi-Luritja child: ngulyi, tjimpanya, tjitji, tjilku, yaparranytji" https://github.com/lexibank/bowernpny; IPA: Western Desert orthography read by the row rule (tj=c, as ngunytju /ŋuɲcu/)
+    ckt: ["кыминʼын", "kəmiŋən"],  // NorthEuraLex (Dellert et al. 2020) "Chukchi child: кымин’ын [kəmiŋən]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    enf: ["ne", "ɲɛ"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets child: не [ɲɛ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; romanised like the row's daughter ne ne /nɛ ɲɛ/
+    yux: ["өө", "œː"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir child: ȫ [œː]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    ame: ["chesha", "tʃeʃa"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' child: t͡ʃeʃa" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ch=tʃ, sh=ʃ as in coyaneshaʼ)
+    tue: ["wĩbãgʉ̃", "wĩˈbãɡɨ̃"],  // Huber & Reed 1992, Vocabulario comparativo: palabras selectas de lenguas indígenas de Colombia, via lexibank hubercolumbian "Tuyuca child: wĩbã́gĩ̵" https://github.com/lexibank/hubercolumbian; IPA: accent rendered as stress mark like the row (dupu /duˈpu/); ĩ̵ written ʉ̃
   }
 };

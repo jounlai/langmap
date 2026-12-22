@@ -738,6 +738,18 @@ WORDS.hair = {
     xkz: "skra",
     rap: "plain",
     jya: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    yuy: "husun",
+    ybe: "sac",
+    dlg: "plain",
+    cjs: "sac",
+    kdt: "sukq",
+    hop: "plain",
+    cni: "plain",
+    ame: "plain",
+    bfq: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1460,5 +1472,17 @@ WORDS.hair = {
     xkz: ["’ra", "rá"],  // English Wiktionary (kaikki.org Kurtöp dump), ར́ (romanization 'ra) "ར́ ('ra) [rɐ́] — noun: hair. From Proto-Bodish *(s)kra; cognates Dzongkha སྐྱ, Tibetan སྐྲ (skra)." https://en.wiktionary.org/wiki/%E0%BD%A2%CC%81; IPA: Row convention for apostrophe (high-tone) words: ’ kept in the surface and the acute kept in the IPA (’neng /néŋ/, ’lâ /láː/). The apostrophe keeps it apart from ra 'come' /ra/.
     rap: ["rauʻoho", "ɾauʔoho"],  // Weber via Pollex-Online (Rauʔoho puʔoko); en.wiktionary hair translations ('mass of such filaments on the human head': Rapa Nui rau'oho) "PN.LAU-QULU | Rauʔoho puʔoko | Single hair (of head) | (Wbr); Wiktionary: * Rapa Nui: {{t|rap|rau'oho}}" https://pollex.org.nz/language/easter-island/?page=11; IPA: row's rules r→ɾ, ʻ→ʔ (puʻoko /puʔoko)
     jya: ["ta ko rȵᴇ", "takorȵᴇ"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong "MaerkangrGyalrong hair of head | ta ko rȵᴇ (hair / fur: ta rȵᴇ)" https://github.com/lexibank/suntb; IPA: source form, syllables spaced in surface and joined in IPA like the row (sa-zdᴇm /sazdᴇm, head tako)
+    qxs: ["qəχmə", "qə˧˩χmə˥˥"],  // Sun 1991 (lexibank suntb), Taoping Qiang "hair of head 头发: qə³¹χmə⁵⁵"; IPA: Sun IPA, tone letters
+    ers: ["tsi", "tsi˥˥"],  // Sun 1991 (lexibank suntb), Ersu "hair of head: tsi⁵⁵"; IPA: Sun IPA, tone letters
+    bca: ["tɯmɑ", "tɯ˨˩mɑ˥˥"],  // Sun 1991 (lexibank suntb), Jianchuan Bai "hair of head: tɯ²¹mɑ⁵⁵"; IPA: Sun IPA, tone letters
+    yuy: ["hsun", "hsun"],  // Robbeets et al. 2021 Transeurasian dataset (lexibank robbeetstriangulation), Shira-Yughur; ABVD Eastern Yugu "hair (n.): hsun; ABVD həsun"; IPA: Robbeets transcription, which the row follows (water qusun, nose xawar match)
+    ybe: ["säž", "sæʒ"],  // Robbeets 2021 (robbeetstriangulation), WestYugur "hair (n.): säž"; IPA: Robbeets transcription; row follows this dataset (tïs, paš, ïšt match)
+    dlg: ["ас", "as"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "hair (n.): as"; IPA: Robbeets Latin = row IPA letter for letter (аньак ańak, кулгаак kulga:k); Cyrillic by the row's correspondence
+    cjs: ["шаш", "ʃaʃ"],  // Robbeets 2021 (robbeetstriangulation), Shor "hair (n.): šaš"; IPA: š = ш /ʃ as row (паш /paʃ)
+    kdt: ["sɔʔ", "sɔʔ"],  // Peiros Austroasiatic database (lexibank peirosaustroasiatic), Kui "Kui hair: sɔʔ.N"; IPA: Peiros phonemic form; register code dropped as in row (row bird/black/water = Peiros)
+    hop: ["höömi", "høːmi"],  // Wheeler Uto-Aztecan (lexibank wheelerutoaztecan, Orayvi Hopi) + lexibank utoaztecan (Hopi) "hair: hø̄mi (Wheeler); höömi (utoaztecan)"; IPA: two sources; Hopi Dictionary spelling, row IPA (ö = ø)
+    cni: ["ishitsi", "iʃitsi"],  // Amazonian Voices (lexibank amazonianvoices), Asháninka "hair: iʃitsɨ (possessed form, like row noki 'eye')"; IPA: source IPA; row writes -tsɨ as tsi (kipatsi /kipatsi)
+    ame: ["echets", "etʃets"],  // NorthPeruLex (lexibank northperulex) + Amazonian Voices, Yanesha "hair: et͡ʃet͡s / poet͡ʃ (NPL); eːtʃets (AV)"; IPA: source IPA; row ch = tʃ
+    bfq: ["kuudalu", "kuːd̪alu"],  // Grierson, Linguistic Survey of India (lexibank lsi), Badaga "Hair: kūdalu (also meiru)"; IPA: LSI transcription; row doubles long vowels (neeru /neːru)
   }
 };

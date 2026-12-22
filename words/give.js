@@ -663,6 +663,12 @@ WORDS.give = {
     acn: "plain",
     duu: "plain",
     jya: "plain",
+    ers: "plain",
+    clk: "plain",
+    qxs: "plain",
+    bca: "plain",
+    bm: "plain",
+    pyu: "beray",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1299,5 +1305,11 @@ WORDS.give = {
     acn: ["pʰau35", "pʰau˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Achang (Longchuan) "Achang, 694_givesenddeliver 'give / send / deliver' (送(东西)): phau³⁵"; IPA: source transcription, row ʰ and tone-letter rule
     duu: ["sɔ", "sɔ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | give / send / deliver | sɔ⁵⁵" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped; bare stem like the row's eat kɑi
     jya: ["kɐ-wə", "kɐwə"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | give / send / deliver | kɐ wə" https://github.com/lexibank/suntb; IPA: source transcription; infinitive prefix form like the row's eat ka-za, drink ka-mot
+    ers: ["hkotɕʰi", "hko˧˧tɕʰi˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "Ersu 694_give/send/deliver: hko³³tɕhi⁵⁵"; IPA: Sun 1991 transcription; the row's surface writes aspiration as ʰ (ɬɑpʰɛ)
+    clk: ["tshi55tiɑ35", "tsʰi˥˥tiɑ˧˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Idu "Idu 694_give/send/deliver: tshi⁵⁵tiɑ³⁵"; IPA: Sun 1991 transcription
+    qxs: ["χdɑ", "χdɑ˧˩"],  // Sun Hongkai et al. 1991 (lexibank suntb), Taoping Qiang "TaopingQiang 694_give/send/deliver: χdɑ³¹"; IPA: Sun 1991 transcription. The row's right is χdɑ˨˦˩, which has a different tone.
+    bca: ["sõ", "sõ˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Jianchuan Bai "JianchuanBai 694_give/send/deliver: sõ³³"; IPA: Sun 1991 transcription
+    bm: ["di", "di"],  // Wiktionary (Bambara) via kaikki.org "di (verb) [dí]: to give"; IPA: Pronunciation stated in the entry; the row leaves tone unmarked
+    pyu: ["beray", "bəraj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "beray = 給 ; berayay ; berayi"; IPA: The row's rules e→ə, y→j
   }
 };

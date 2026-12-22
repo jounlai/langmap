@@ -690,6 +690,18 @@ WORDS.tail = {
     tsi: "plain",
     moc: "plain",
     duu: "plain",
+    vot: "hanta",
+    slr: "kudruk",
+    ers: "plain",
+    clk: "plain",
+    nuf: "plain",
+    qxs: "plain",
+    cjs: "kudruk",
+    dlg: "kudruk",
+    kim: "kudruk",
+    ybe: "kudruk",
+    yuy: "plain",
+    ame: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1359,5 +1371,17 @@ WORDS.tail = {
     tsi: ["tsʼuup", "tsʼuːp"],  // IDS Tsimshian (Coast Tsimshian) via lexibank/ids "tail | c̷ˀuup" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes tsʼ and doubled vowel = long (tsʼal, duula /duːla)
     moc: ["lqaiʔit", "lqaiʔit"],  // IDS Mocoví via lexibank/ids "tail | l-ḳaiʔit" https://github.com/lexibank/ids; IPA: IDS phonemic; row drops the hyphen and writes ḳ as q (lqahik)
     duu: ["mitɕɔʔ", "mitɕɔʔ"],  // Sun 1991 (Trung) via lexibank/suntb "Trung tail 尾巴: mi⁵⁵tɕɔ̆ʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones and shortness breve dropped as in the row
+    vot: ["änte", "ˈæntæ"],  // English Wiktionary Votic entry änte "änte [noun] tail (of an animal) /ˈæntæ/" https://en.wiktionary.org/wiki/änte; IPA: Wiktionary phonemic IPA
+    slr: ["quruq", "quruχ"],  // English Wiktionary Salar entry quruq; Robbeets et al. 2021 Transeurasian dataset (lexibank robbeetstriangulation) Salar 'tail' ḳuruχ "quruq [noun] tail /quruχ/" https://en.wiktionary.org/wiki/quruq; IPA: Wiktionary IPA
+    ers: ["mɛntʃʰɛ", "mɛ˧˧ntʃʰɛ˥˥"],  // Sun Hongkai et al. 1991 藏缅语语音和词汇, via lexibank suntb: Ersu "Ersu | tail | mɛ³³ntʃhɛ⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription; row drops tones in surface, aspirate ʰ (moon ɬɑpʰɛ)
+    clk: ["lɯ31mum53", "lɯ˧˩mum˥˧"],  // Sun Hongkai et al. 1991 via lexibank suntb: Idu "Idu | tail | lɯ³¹|mum⁵³" https://github.com/lexibank/suntb; IPA: stated transcription; row writes tone digits in surface (water mɑ55tɕi55)
+    nuf: ["m̥i31pɔ̱55", "m̥i˧˩pɔ˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Nusu (Bijiang) "BijiangNusu | tail | m̥i³¹pɔ̱⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription; tense mark kept in surface only as the row's stone lu̱53 /lu˥˧/
+    qxs: ["suɑkie", "suɑ˥˥kie˧˧"],  // Sun Hongkai et al. 1991 via lexibank suntb: Qiang (Taoping) "TaopingQiang | tail | suɑ⁵⁵kie³³" https://github.com/lexibank/suntb; IPA: stated transcription
+    cjs: ["қузуруқ", "quzuruq"],  // English Wiktionary translation table 'tail' (Shor: қузуруқ, quzuruq); Robbeets et al. 2021 dataset Shor tail ḳuzuruḳ "Shor: қузуруқ (quzuruq)" https://en.wiktionary.org/wiki/tail; IPA: Wiktionary romanisation; қ = q as the row's eye қарақ /qaraq/
+    dlg: ["кутурук", "kuturuk"],  // English Wiktionary translation table 'tail' (Dolgan: кутурук); Robbeets et al. 2021 dataset Dolgan tail kuturuk "Dolgan: кутурук; Robbeets: Dolgan | tail (n.) | kuturuk" https://en.wiktionary.org/wiki/tail; IPA: Robbeets transcription, regular Cyrillic
+    kim: ["ӄудуруӄ", "quduruq"],  // Robbeets et al. 2021 dataset: Tofa "Tofa | tail (n.) | ḳuduruḳ" https://github.com/lexibank/robbeetstriangulation; IPA: ḳ = ӄ = q as the row's hand ӄол /qol/
+    ybe: ["quzruq", "quzruq"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | tail (n.) | ḳuz(u)ruḳ" https://github.com/lexibank/robbeetstriangulation; IPA: ḳ = q as the row's ear qulaq /qulaq/
+    yuy: ["syyl", "syːl"],  // Robbeets et al. 2021 dataset: Shira-Yughur (Eastern Yugur) "Shira-Yughur | tail (n.) | syyl" https://github.com/lexibank/robbeetstriangulation; IPA: doubled vowel = long as the row's left dʒyyn /dʒyːn/
+    ame: ["pasmell", "pasmeʎ"],  // lexibank northperulex (Peña 2024): Yanesha' "Yanesha' | tail | pasmeʎ" https://github.com/lexibank/northperulex; IPA: stated IPA; ll = ʎ as the row's horse cahuall /kawaʎ/
   }
 };

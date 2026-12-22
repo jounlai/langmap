@@ -652,6 +652,10 @@ WORDS.heavy = {
     gum: "plain",
     ie: "pensare",
     vo: "plain",
+    slr: "agir",
+    yur: "plain",
+    tao: "plain",
+    pyu: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1279,5 +1283,9 @@ WORDS.heavy = {
     gum: ["kwatsig", "kwatsik"],  // Huber & Reed 1992 (lexibank hubercolumbian), Guambiano: heavy kwatsik "Guambiano | heavy | kwatsik" https://github.com/lexibank/hubercolumbian; IPA: Source transcription used as surface, as the row does for other Huber words (kalus, pur) [verifier: hubercolumbian, Guambiano: heavy = kwatsik, confirmed. The Misak row spells final /k/ as g in every case (nag /nak, tasig /tasik, kimtsig /kimtsik, misag, tabig]
     ie: ["pesant", "peˈzant"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue h) "HEAVY -- pesant, ponderosi. HOW ~ IS THE BASKET?: quant pesa li corbe?" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_h; IPA: regular orthography; intervocalic s = z as in the row's caseo /ˈkazeo/, besa /ˈbeza/; stress before last consonant
     vo: ["vetik", "veˈtik"],  // Wood, Dictionary of Volapük (1889), Volapük–English part; vo.wiktionary vetik (ladyek) "VET : gravity; ponderousness; ... Vetik : heavy; ponderous; massive." https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük regular orthography with final-syllable stress (row gretik /ɡreˈtik/)
+    slr: ["ağır", "ɑːʁɤɹ"],  // Wiktionary (Salar) via kaikki.org "ağır (adj) [ɑːʁɤɹ]: heavy. From Proto-Turkic *agïr"; IPA: Pronunciation stated in the entry (phonetic)
+    yur: ["pkeʼy", "pkeʔj"],  // Yurok Language Project dictionary (UC Berkeley) "pke'y be heavy"; IPA: The row's orthography rules: ʼ after a vowel = ʔ (skueʼ /skuʔ), y→j
+    tao: ["marehmet", "marəhmət"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "marehmet = 重 (rehmet = 重；重量)"; IPA: The row's orthography rule e→ə
+    pyu: ["aludrun", "aluɖun"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 南王卑南語 "aludrun = 重"; IPA: The row's retroflex digraph rule (tremekel /ʈəməkəɭ): dr→ɖ
   }
 };

@@ -713,6 +713,7 @@ WORDS.soap = {
     ay: "sapo",
     ext: "sapo",
     twm: "plain",
+    djr: "sabun",
   },
   family2: {
     zh_jn: "other",
@@ -1435,5 +1436,6 @@ WORDS.soap = {
     ay: ["jawuna", "xaˈwuna"],  // Laime, Arteaga & Lucero, Paytani Arupirwa — Diccionario Bilingüe Aymara-Castellano (2020) "jawuna (<c). s. Jabón. Pasta que sirve para lavar." https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Row rule: j→x (jachʼa /ˈxatʃʼa), penultimate stress
     ext: ["xabón", "xaˈβon"],  // Extremaduran Wikipedia article Xabón "El xabón es un produtu que sirvi pa la igieni presonal i pa laval determinaus ojetus." https://ext.wikipedia.org/wiki/Xab%C3%B3n; IPA: Row rules: x = x (páxaru /ˈpaxaɾu), intervocalic b = β (caballu /kaˈβaʎu), the written accent marks the stress
     twm: ["jik13tsi53", "jik˩˧tsi˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Mama Tshona "MamaTshona 462_soap: jik¹³tsi⁵³" https://github.com/lexibank/suntb; IPA: Sun's IPA
+    djr: ["djäbu", "ɟaːbu"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search "djäbu soap (Etymology: Mkr, Bug saäbuŋ, Mal sabun)" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
   },
 };

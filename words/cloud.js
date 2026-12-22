@@ -747,6 +747,19 @@ WORDS.cloud = {
     hai: "plain",
     tlh: "plain",
     wrh: "plain",
+    ers: "plain",
+    clk: "plain",
+    qxs: "plain",
+    bca: "plain",
+    djr: "plain",
+    smj: "pilwe",
+    ale: "plain",
+    enf: "plain",
+    bm: "plain",
+    slr: "bulit",
+    bbl: "plain",
+    szy: "plain",
+    pyu: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1476,5 +1489,18 @@ WORDS.cloud = {
     hai: ["yáan", "jɑ́ːn"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "cloud = yáan"; IPA: Row rules: y = j, áa = ɑ́ː
     tlh: ["'eng", "ʔɛŋ"],  // Okrand, The Klingon Dictionary ('eng 'cloud'), as listed in Wiktionary Appendix:Klingon Swadesh list "cloud = 'eng"; IPA: Row notation: ' = ʔ, e = ɛ, ng = ŋ (ngeng /ŋɛŋ)
     wrh: ["yuru", "ˈjuɻu"],  // English Wiktionary, Wiradjuri yuru (alt. yurong) "yuru noun: cloud. From Proto-Central New South Wales *yuruŋ"; IPA: Row's regular Wiradjuri orthography: y = j, single r = ɻ, initial stress (yiray /ˈjiɻaj)
+    ers: ["tsɛ", "tsɛ˥˥"],  // Sun 1991 via lexibank suntb, Ersu "6_cloud 云: tsɛ⁵⁵"; IPA: source transcription; same form as the row's egg tsɛ˥˥ in Sun's data (homonym lock egg/cloud)
+    clk: ["ɑ55mu55", "ɑ˥˥mu˥˥"],  // Sun 1991 via lexibank suntb, Idu "6_cloud 云: ɑ⁵⁵mu⁵⁵"; IPA: source transcription (row fog ɑ55mu55ko55 shares the stem)
+    qxs: ["χde", "χde˧˧"],  // Sun 1991 via lexibank suntb, Taoping Qiang "6_cloud 云: χde³³"; IPA: source transcription (row fog χdele shares the stem)
+    bca: ["ŋv", "ŋv˨˩"],  // Sun 1991 via lexibank suntb, Jianchuan Bai (Central Bai) "6_cloud 云: ŋv²¹"; IPA: source transcription; row matches Jianchuan (mother a˧˩mo˧˧ = ɑ³¹mo³³, hand sɯ˧˧ = sɯ³³)
+    djr: ["waŋupiniʼ", "waŋupiniʔ"],  // Yolŋu Matha Dictionary (Charles Darwin University, yolngudictionary.cdu.edu.au); Bowern 2012 Pama-Nyungan data (lexibank bowernpny), Djambarrpuyngu "waŋupini' — cloud; bowernpny Djambarrpuyngu 76_cloud: waŋupini(')" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: regular Yolŋu orthography as used in the row (ŋ, ' = glottal stop)
+    smj: ["balvva", "ˈbalvːa"],  // NorthEuraLex (Dellert 2020) Lule Sami; en.wiktionary 'balvva' "75_cloud: balvva /bɑlvːɑ/; Wiktionary balvva noun 'cloud', from Proto-Sami *pëlvë"; IPA: NorthEuraLex IPA, row stress/length style
+    ale: ["qusamaaĝux̂", "qusamaːʁuχ"],  // NorthEuraLex (Dellert 2020) Aleut (Bergsland data) "75_cloud: qusamaaǵu-x́ /qosɛmɑːʁoχ/"; IPA: NorthEuraLex form rewritten in the row's x̂/ĝ orthography; phonemic vowels as the row
+    enf: ["cheri", "tʃʲɛri"],  // NorthEuraLex (Dellert 2020) Forest Enets "75_cloud: чери /t͡ʃʲɛri/"; IPA: NorthEuraLex IPA; ch as in row chida
+    bm: ["birinka", "birinka"],  // en.wiktionary 'bírinka' (Bambara) "bírinka noun 'cloud'; cognate with Eastern Maninkakan bídika" https://en.wiktionary.org/wiki/bírinka; IPA: regular Bambara orthography; row IPA without tones
+    slr: ["bulut", "pulutʰ"],  // en.wiktionary 'bulut' (Salar) "bulut noun 'cloud' /pulutʰ/, from Proto-Turkic *bulït" https://en.wiktionary.org/wiki/bulut; IPA: Wiktionary IPA
+    bbl: ["დოხკ", "doxkʼ"],  // en.wiktionary 'დოხკ' (Bats) "დოხკ noun 'cloud' /ˈdoxkʼ/, inherited from Proto-Nakh *doxḳ" https://en.wiktionary.org/wiki/დოხკ; IPA: Wiktionary IPA
+    szy: ["ladem", "ladəm"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) Sakizaya; en.wiktionary 'ladem' "撒奇萊雅語 ladem 雲; Wiktionary ladem noun 'cloud' /la.ˈdəm/" https://e-dictionary.ilrdf.org.tw/; IPA: Wiktionary IPA, row style without stress
+    pyu: ["kutrem", "kuʈəm"],  // 原住民族語言線上詞典 卑南語 (南王卑南語) "南王卑南語 kutrem 雲" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as the row (tr = ʈ, e = ə: tremekel /ʈəməkəɭ)
   }
 };

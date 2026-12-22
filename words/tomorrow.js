@@ -1086,6 +1086,7 @@ WORDS.tomorrow = {
     zgh: "plain",
     xsr: "plain",
     bnn: "plain",
+    dlg: "morning",
   },
   routes: {
     morning: {"color":"#ea580c","emoji":"🌄","en":"the morning · dawn","ja":"朝・夜明け","ko":"아침 · 새벽","zh":"早晨 · 黎明","yue":"朝早 · 天光","vi":"buổi sáng · bình minh","th":"ยามเช้า · รุ่งอรุณ","id":"pagi · fajar","hi":"सुबह · भोर","de":"der Morgen · die Frühe","fr":"le matin · l'aube","it":"il mattino · l'alba","es":"la mañana · el alba","pt":"a manhã · a alvorada","ru":"утро · рассвет","uk":"ранок · світанок","ar":"الصباح · الفجر","he":"הבוקר · השחר","sw":"asubuhi · alfajiri"},
@@ -2126,5 +2127,6 @@ WORDS.tomorrow = {
     zgh: ["ⴰⵙⴽⴽⴰ", "askːa"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 4253 "4253. [askka] var. [azkka] n. et adv. — demain; naf uskka — après-demain" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
     xsr: ["ཟ་ལ", "sala"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.205 "tomorrow ཟ་ལ། sala" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription (underline = low tone, dropped)
     bnn: ["kutun", "kutun"],  // 原住民族語言線上詞典 (ILRDF), 郡群布農語 "kutunin | 郡群布農語 | root kutun | 明天 (also kutun 明天)" https://e-dictionary.ilrdf.org.tw/; IPA: letters read as written [verifier: ILRDF glosses kutunin as 明天的時候 ('at the time of tomorrow'), a derived form. The base kutun (郡群布農語) is glossed plainly as 明天, so I used it instead.]
+    dlg: ["һарсын", "harsɯn"],  // Robbeets et al. 2021 dataset (lexibank robbeetstriangulation): Dolgan tomorrow harsïn "Dolgan | tomorrow | harsïn" https://github.com/lexibank/robbeetstriangulation; IPA: ï = ы = ɯ as the row's moon ый /ɯj/; х = h [verifier: Word confirmed (harsïn). Dolgan writes /h/ as һ, as in the row's hundred һүүс /hyːs/; х would mean /x/. The surface becomes һарсын.]
   },
 };

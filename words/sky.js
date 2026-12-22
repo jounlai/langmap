@@ -752,6 +752,15 @@ WORDS.sky = {
     mic: "plain",
     ude: "plain",
     khv: "plain",
+    qxs: "plain",
+    bca: "plain",
+    kim: "tangri",
+    niv: "plain",
+    eve: "plain",
+    abq: "plain",
+    udi: "kok",
+    pot: "plain",
+    pqm: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1477,5 +1486,14 @@ WORDS.sky = {
     mic: ["musigisg", "musiɡisk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry musigisg "musigisg Translation: Sky Part of Speech: noun inanimate ... Pronunciation Guide: mu·si·gisk" https://www.mikmaqonline.org/entries/m/musigisg/musigisg.html; IPA: Dictionary pronunciation guide
     ude: ["њаӈња", "ɲaŋɲa"],  // English Wiktionary Udihe entry њаӈња (Perekhvalskaya 2018 textbook) "њаӈња (ńaŋńa) Noun: sky; From Proto-Tungusic *ńaŋńa 'clear sky'" https://en.wiktionary.org/wiki/%D1%9A%D0%B0%D3%88%D1%9A%D0%B0; IPA: Regular Udihe Cyrillic orthography (њ = ɲ, ӈ = ŋ)
     khv: ["гъвада", "ʁʷada"],  // IDS Khwarshi (Khwarshi dialect) 'sky' (lexibank ids) "1-510 sky: гъвада (ɣʷada)" https://github.com/lexibank/ids; IPA: IDS transliteration; гъ written ʁ as row (гъелӏу ʁetɬu)
+    qxs: ["χmədapə", "χmə˧˧da˨˦˩pə˧˧"],  // Sun 1991 via lexibank suntb, Qiang (Taoping), 天(天地) sky "TaopingQiang | sky (天) | χmə³³da²⁴¹pə³³" https://github.com/lexibank/suntb; IPA: Source transcription; 241 tone as row writes it (zɑ˨˦˩)
+    bca: ["xĩ", "xĩ˥˥"],  // Sun 1991 via lexibank suntb, Bai (Jianchuan), 天(天地) "JianchuanBai | sky (天) | xĩ⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription, row style
+    kim: ["дээрі", "deːri"],  // fr.wiktionary дээрі (tofalar); ru.wiktionary небо translations "'''дээрі''' # Ciel." IPA: Row rule doubled vowel = long (оорһа /oːrha/), і = i
+    niv: ["тлы", "tlɨ"],  // fr.wiktionary тлы (nivkh), citing NorthEuraLex "'''тлы''' {{pron|tlɨ|niv}} # Ciel." IPA: Stated pronunciation tlɨ
+    eve: ["ня̄нин", "ɲaːnin"],  // en.wiktionary нянин (Even), headword ня̄нин; ru.wiktionary небо translations "==Even== ===Noun=== # sky" IPA: Row rule ня = ɲa, macron = long (чӯлбаня̄ /tʃuːlbaɲaː/)
+    abq: ["жвгӏванд", "ʒʷʕʷand"],  // en.wiktionary жвгӏванд (Abaza); ru.wiktionary небо translations "==Abaza== From Proto-Abkhaz-Abaza *aʑʷʕʷan. Noun # sky" IPA: Row rule: в after consonant = labialisation, гӏв = ʕʷ (бгӏвы /bʕʷə/), ж = ʒ
+    udi: ["гоьг", "ɡøɡ"],  // en.wiktionary гоьг (Udi, Vartashen), citing Voroshil Gukasyan's Udi dictionary p.106 "==Udi== From Proto-Turkic *kȫk 'blue, green' ... Noun (Vartashen) # sky" IPA: Udi Cyrillic: оь = ø (буьтуьм /bytym/ pattern for уь = y), г = ɡ; row blue гогин /ɡoˈɡin/ is the same root
+    pot: ["gizhêk", "ɡiʃʊk"],  // en.wiktionary gizhêk (Potawatomi), IPA /ki.ʃʊk/ [ɡi.ʃʊk]; senses 'day', 'sky' "Inherited from Proto-Algonquian *ki·šekwi. Cognate to Ojibwe giizhig. Noun # day # sky" https://en.wiktionary.org/wiki/gizhêk; IPA: Row rule ê = ə (mkedéwa /mkədewa/), zh = ʒ (kazho /kaʒo/), g = ɡ [verifier: en.wiktionary gizhêk is confirmed: '# day', '# sky'. But the page gives IPA /ki.ʃʊk/ [ɡi.ʃʊk], and the row already writes gizhêk as ɡiʃʊk (odanké gizhêk /odaŋɡɛ]
+    pqm: ["musikisq", "musikiskʷ"],  // en.wiktionary musikisq (Malecite-Passamaquoddy) "From parts meaning clear and day. Cognate with Western Abenaki mósikiskʷ 'clear blue sky' ... Noun (inanimate), locative musikiskuk # sky" https://en.wiktionary.org/wiki/musikisq; IPA: Row rule final q = kʷ (wolokasq /wolokaskʷ/)
   }
 };

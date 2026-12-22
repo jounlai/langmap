@@ -582,6 +582,9 @@ WORDS.ice = {
     dta: "zuke",
     vo: "plain",
     blc: "plain",
+    yuy: "molsun",
+    ybe: "bur",
+    dlg: "bur",
   },
   family2: {
     dta: "molsun",
@@ -1134,5 +1137,8 @@ WORDS.ice = {
     dta: ["ǯuku / meis", "dʒuku / meis"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur ICE: ǯuku; meis" https://github.com/lexibank/robbeetstriangulation; IPA: Row convention (ǯ → dʒ); source gives two words
     vo: ["glad", "ɡlad"],  // vo.wiktionary 'glad' (VpVöd entry; quotes Schleyer's Wörterbuch); en.wiktionary 'ice' translations: Volapük glad "vöd=glad |klad=subsat |pron=ɡlad |WW=Eis" https://vo.wiktionary.org/wiki/glad; IPA: stated pron ɡlad
     blc: ["cum", "xʷum"],  // en.wiktionary (kaikki.org Nuxalk) 'cum' "cum [noun] /xʷum/ — ice" https://kaikki.org/dictionary/Nuxalk/; IPA: stated IPA
+    yuy: ["mesən", "mesən"],  // Robbeets 2021 (robbeetstriangulation), Shira-Yughur "ice (n.): mesən"; IPA: Robbeets transcription as row
+    ybe: ["pïz", "pɯz"],  // Robbeets 2021 (robbeetstriangulation), WestYugur "ice (n.): pïz"; IPA: row writes ï as ɯ (tïs /tɯs)
+    dlg: ["буус", "buːs"],  // Robbeets 2021 (robbeetstriangulation), Dolgan "ice (n.): bu:s"; IPA: as row (doubled letter = long)
   }
 };

@@ -616,6 +616,15 @@ WORDS.bite = {
     kpj: "plain",
     moc: "plain",
     plg: "plain",
+    ers: "plain",
+    clk: "plain",
+    nuf: "plain",
+    qxs: "plain",
+    bca: "plain",
+    szy: "plain",
+    eve: "plain",
+    tao: "plain",
+    aau: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1189,5 +1198,14 @@ WORDS.bite = {
     kpj: ["rua", "rua"],  // IDS Karajá 'bite' (lexibank ids) "4-580 bite: rua; urua" https://github.com/lexibank/ids; IPA: IDS phonemic
     moc: ["jaʔkaaɲi", "jaʔkaaɲi"],  // IDS Mocoví 4-580 'bite' "4-580 bite: y-aʔk-aa-ɲi — Lit. '3p actor-bite-aspect-down'" https://github.com/lexibank/ids; IPA: IDS phonemic [verifier: IDS gives y-aʔk-aa-ɲi. The row keeps double vowels in its IPA (raʔaasa, waaʁai, reɡaatolek), so the IPA is jaʔkaaɲi, not jaʔkaːɲi.]
     plg: ["jito", "jito"],  // IDS Pilagá 'bite' (lexibank ids) "4-580 bite: 'y-ito — Lit. '3pa-bite'" https://github.com/lexibank/ids; IPA: IDS phonemic, stress mark dropped as row (lowiʔ from 'l-owiʔ)
+    ers: ["tʂɿ", "tʂɿ˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "Ersu 535_bite: tʂɿ⁵⁵"; IPA: Sun 1991 transcription, tone 55 → ˥˥. Homonym lock: the row's star is also tʂɿ˥˥.
+    clk: ["thu55", "tʰu˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Idu "Idu 535_bite: thu⁵⁵"; IPA: Sun 1991 transcription; the row's surface keeps h and digit tones (ɑ55phɹɑ55ku55)
+    nuf: ["tshuɔʴ53", "tsʰuɔ˞˥˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Bijiang Nusu "BijiangNusu 535_bite: tshuɔʴ⁵³"; IPA: Sun 1991 transcription; the row writes ʴ as ˞ in IPA (vɑʴ53ɑʴ31 /vɑ˞˥˧ɑ˞˧˩)
+    qxs: ["χbe", "χbe˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Taoping Qiang "TaopingQiang 535_bite: χbe³³"; IPA: Sun 1991 transcription. The row is Taoping: fruit siemə and flower pɑtʂuə match.
+    bca: ["ŋɑ", "ŋɑ˦˦"],  // Sun Hongkai et al. 1991 (lexibank suntb), Jianchuan Bai "JianchuanBai 535_bite: ŋɑ⁴⁴"; IPA: Sun 1991 transcription. The row is Jianchuan: fruit ɕuilitɑsɛ matches Sun's Jianchuan form.
+    szy: ["mingicih", "miŋitsih"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "mingicih = 咬 (root ngicih-)"; IPA: The row's orthography rules: ng→ŋ, c→ts (cima /tsima); the m- actor form matches the row (mukan)
+    eve: ["итмудэй", "iːtmuːdəːj"],  // Wiktionary (Even) via kaikki.org "итмудэй (verb): to bite; form ӣтмӯдэ̄й (ītmūdə̄j)"; IPA: From the long-vowel form given in the entry; the -дэй citation form matches the row (дебдэй)
+    tao: ["manongit", "manoŋit"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "manongit = 咬；叮"; IPA: The row's orthography rules: ng→ŋ, e→ə (mitkeh /mitkəh); the actor form matches the row (minom, koman)
+    aau: ["peyk", "pejk"],  // SIL PNG Abau dictionary (Webonary, abau) "peyk v bite. Nwoh hane peyk. The dog bites me."; IPA: The row's orthography rule y→j (ey /ej); verb roots as in the row (la, lwon)
   }
 };

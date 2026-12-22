@@ -558,6 +558,20 @@ WORDS.hot = {
     hch: "plain",
     tlh: "plain",
     rap: "plain",
+    qxs: "plain",
+    ers: "plain",
+    clk: "plain",
+    djr: "plain",
+    vot: "plain",
+    kca: "plain",
+    evn: "plain",
+    itl: "plain",
+    niv: "plain",
+    ale: "plain",
+    enf: "plain",
+    dlg: "isig",
+    cjs: "isig",
+    yuy: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1083,5 +1097,19 @@ WORDS.hot = {
     hch: ["xɨka", "rɨka"],  // Pharao Hansen 2020 (lexibank pharaocoracholaztecan); Wheeler 2014 (wheelerutoaztecan), Huichol "HOT — ʂɨka (Pharao2020); ʂɯ́kɑ̄́ (Wheeler2014)" https://github.com/lexibank/pharaocoracholaztecan; IPA: row writes the retroflex as x in surface and /r/ in IPA (hɨxi /hɨri/, xuriya /ruɾija/)
     tlh: ["tuj", "tʰudʒ"],  // The Klingon Dictionary (TKD) via boQwI' data (klingon-assistant-data) "tuj | v:is | be hot | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: row's regular rule (t→tʰ, j→dʒ; cf. tIn /tʰɪn/)
     rap: ["hana", "hana"],  // Wiktionary Rapa Nui entry hana "hana (adjective): warm; hot; (verb) to feel hot; from Proto-Polynesian *fana" https://en.wiktionary.org/wiki/hana; IPA: row orthography rule (transparent)
+    qxs: ["kʰyele", "kʰye˥˥le˧˧"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang hot: khye⁵⁵le³³" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["tsʰɑ", "tsʰɑ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu hot: tshɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    clk: ["tɯ55", "tɯ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Idu) "Idu hot: tɯ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters [verifier: suntb Idu 883_hot tɯ⁵⁵ confirmed; the Huang 1992/sagartst attribution was not reopened, so source trimmed to Sun]
+    djr: ["gorrmurʼ", "ɡormuɻʔ"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search; also Bowern 2012 Pama-Nyungan list (lexibank bowernpny) for Djambarrpuyngu "gorrmur' hot, warm heat, warmth" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ) [verifier: Dictionary: gorrmur' 'hot, warm heat'; Bowern segments g o r m u ɹ. Single r is the retroflex approximant (row gurtha /ɡuɻt̪a/), so the final r is ɻ, not r]
+    vot: ["vari", "ˈvari"],  // Vadja keele sõnaraamat (EKI Votic dictionary) "vari¹ Lu Li Ra J ... 1. kuum, tuline, palav | vn жаркий, горячий" https://arhiiv.eki.ee/dict/vadja/; IPA: Votic orthography phonemic; initial stress
+    kca: ["руваӈ", "ˈruwaŋ"],  // NorthEuraLex (Dellert et al. 2020) "Northern Khanty hot: руваӈ [ruwaŋ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; stress mark per row style
+    evn: ["хэкӯпчу", "xəkuːptʃu"],  // NorthEuraLex (Dellert et al. 2020) "Evenki hot: хэкӯпчу [xəkuːpt͡ʃu]; Oskolskaya 2021: həkupt͡ʃu hot-ATR" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    itl: ["хкалаҳ", "xkalaχ"],  // NorthEuraLex (Dellert et al. 2020) "Itelmen hot: хкалаҳ [xkalaχ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    niv: ["ӄʼавла", "qʰævlæ"],  // NorthEuraLex (Dellert et al. 2020) "Amur Nivkh hot: ӄ’авла [qʰævlæ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; apostrophe written ʼ as in the row (ӄʼос)
+    ale: ["akinalix", "akinɛlix"],  // NorthEuraLex (Dellert et al. 2020) "Aleut hot: akina-lix [akinɛlix]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    enf: ["depiza", "dʲɛpiza"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets hot: депиза [dʲɛpiza]; дязбеза" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    dlg: ["итии", "itiː"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan hot: iti:" https://github.com/lexibank/robbeetstriangulation; IPA: long vowel doubled as in the row (тиис /tiːs/)
+    cjs: ["изиг", "izig"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shor hot: izig" https://github.com/lexibank/robbeetstriangulation; IPA: regular Shor Cyrillic
+    yuy: ["xaluun", "χaluːn"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur hot: xaluun" https://github.com/lexibank/robbeetstriangulation; IPA: x=χ as in the row (noxʁui /noχʁui/)
   }
 };

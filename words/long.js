@@ -680,6 +680,14 @@ WORDS.long = {
     cic: "plain",
     ko_jeju: "kil",
     sjd: "plain",
+    vot: "pitka",
+    ers: "plain",
+    nuf: "plain",
+    qxs: "plain",
+    cjs: "urin",
+    kim: "urin",
+    ybe: "urin",
+    yuy: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1334,5 +1342,13 @@ WORDS.long = {
     cic: ["falaa", "falaː"],  // en.wiktionary faloha (Related terms: falaa, singular subject); haksibish falaaꞌ etymology 'falaa (to be long)' "faloha (verb) :: to be long ; IPA /fa.lo.ha/" https://en.wiktionary.org/wiki/faloha; IPA: IPA stated /fa.lo.ha/; row writes adjectives as stative verbs (good chokma /tʃokma) [verifier: The faloha entry is tagged plural subject, and it lists falaa as the singular-subject verb. The singular is the citation form for 'long'. The IPA follows the ro]
     ko_jeju: ["질다", "tɕilda"],  // en.wiktionary 질다 (Jeju) via kaikki.org Jeju extract "질다 (adj) :: to be long | damp ; [t͡ɕiɭda̠]" https://en.wiktionary.org/wiki/질다; IPA: pronunciation stated; written in the row's broad style (크다 /kʰɯda); -다 citation form
     sjd: ["кӯһкь", "kuːhkʲ"],  // en.wiktionary кӯһкь (Kildin Sami) via kaikki.org "кӯһкь (adj) :: long" IPA: Kildin orthography: ӯ = uː (row шӯрр /ʃuːrː), һ = preaspiration h, кь = palatalized kʲ
+    vot: ["pičče", "ˈpitʃːæ"],  // English Wiktionary Votic entry pičče "pičče [adj] long /ˈpit͡ʃːæ/" https://en.wiktionary.org/wiki/pičče; IPA: Wiktionary phonemic IPA (tie bar dropped as in the row's tšäsi /ˈtʃæsi/)
+    ers: ["jɑʂɛ", "jɑ˧˧ʂɛ˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Ersu "Ersu | long | jɑ³³ʂɛ⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
+    nuf: ["xɹɯ31", "xɹɯ˧˩"],  // Sun Hongkai et al. 1991 via lexibank suntb: Nusu (Bijiang) "BijiangNusu | long | xɹɯ³¹" https://github.com/lexibank/suntb; IPA: stated transcription
+    qxs: ["dʐe", "dʐe˧˧"],  // Sun Hongkai et al. 1991 via lexibank suntb: Qiang (Taoping) "TaopingQiang | long | dʐe³³" https://github.com/lexibank/suntb; IPA: stated transcription
+    cjs: ["узун", "uzun"],  // English Wiktionary translation table 'long' (Shor: узун); Robbeets et al. 2021 dataset Shor long uzun "Shor: узун (uzun)" https://en.wiktionary.org/wiki/long; IPA: Wiktionary romanisation, regular Cyrillic
+    kim: ["узун", "uzun"],  // Robbeets et al. 2021 dataset: Tofa "Tofa | long | uzun" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets transcription; regular Cyrillic
+    ybe: ["uzun", "uzun"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | long | uzun, uzin, uzen" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
+    yuy: ["rdə", "rdə"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | long | rdə" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
   }
 };

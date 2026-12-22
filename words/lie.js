@@ -566,6 +566,11 @@ WORDS.lie = {
     tay: "plain",
     vo: "plain",
     stq: "legh",
+    vot: "legh",
+    slr: "yat",
+    evn: "plain",
+    tao: "plain",
+    aau: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1101,5 +1106,10 @@ WORDS.lie = {
     tay: ["mtgayaw", "mtɡajaw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mtgayaw | 賽考利克泰雅語 | root tgayaw | 躺" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j (row yayaʼ /jajaʔ)
     vo: ["seistön", "seiˈstøn"],  // Wood, Dictionary of Volapük (1889) "'Seistön: to lie; to be lying; to be situated at.' / 'Lying, to be : seistön'" https://archive.org/download/dictionaryofvola00woodiala; IPA: regular Volapük orthography, -ön verb with final stress as row seadön /seaˈdøn
     stq: ["lääse", "ˈlɛːzə"],  // en.wiktionary lääse (via kaikki.org Saterland Frisian extract) "lääse (verb) :: to lie; to be situated | to lay" https://en.wiktionary.org/wiki/lääse; IPA: row orthography: ää = ɛː (Blääd /blɛːd), intervocalic s = z (Noose /ˈnoːzə), final -e = ə
+    vot: ["ležiä", "ˈleʒiæ"],  // Wiktionary (Votic) via kaikki.org "ležiä (verb) /ˈleʒiæ̯/: to lie (be in a lying position, as in a bed), intransitive; from Russian лежать"; IPA: Pronunciation stated in the entry. The row's sleep magatõ also glosses 'lie down', so ležiä is used to keep the two apart.
+    slr: ["yatqusı", "jɑtʰqusɨ"],  // Wiktionary (Salar) via kaikki.org "yatqusı (verb) /jɑtʰqusɨ/: to lie down; to go to bed. From Proto-Turkic *yat-"; IPA: Pronunciation stated in the entry; -qusı is the same citation form as the row's verbs (uxlağusı)
+    evn: ["хуклэми", "xukləːmiː"],  // Wiktionary (Evenki) via kaikki.org "хуклэми (verb) /xuk.ləː.miː/: to lie (intransitive); form хуклэ̄мӣ"; IPA: Pronunciation stated in the entry; the -ми citation form matches the row (девми)
+    tao: ["mirey", "mirəj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語 "mirey = 躺"; IPA: The row's orthography rules: e→ə, y→j
+    aau: ["won", "won"],  // SIL PNG Abau dictionary (Webonary, abau) "won 2 v lie down"; IPA: Regular Abau orthography, as in the row (kamon /kamon)
   }
 };

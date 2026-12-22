@@ -726,6 +726,15 @@ WORDS.sand = {
     mzh: "harena",
     jup: "plain",
     wrh: "plain",
+    ers: "plain",
+    qxs: "sha",
+    bca: "sha",
+    slr: "kum",
+    ykg: "plain",
+    eve: "plain",
+    pyu: "plain",
+    acu: "plain",
+    ybe: "kum",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1425,5 +1434,14 @@ WORDS.sand = {
     mzh: ["alena", "alena"],  // WOLD Wichí vocabulary via lexibank/wold "Wichi | the sand | alena | segments a l e n a | 1. clearly borrowed (from Spanish arena)" https://wold.clld.org/; IPA: WOLD segments
     jup: ["wæg yɔ̌h", "wæɡ jɔ̌h"],  // WOLD Hup vocabulary via lexibank/wold "Hup | the sand | wæg yɔ̌h | segments w æ g + j ɔ̌ h" https://wold.clld.org/; IPA: WOLD segments; row y=/j/ (heavy yiwík /jiwík/)
     wrh: ["garraay", "ˈɡaraːj"],  // Bowern 2012 via lexibank/bowernpny, Wiradjuri "Wiradjuri | sand | garraay | segments g a r aː j" https://github.com/lexibank/bowernpny; IPA: stated segments; rr=/r/ as in row (mirri /ˈmiri/)
+    ers: ["əʴkʰuɑzɿzɿ", "əʴ˥˥kʰuɑ˥˥zɿ˧˧zɿ˥˥"],  // Sun 1991 (lexibank suntb), Ersu "sand=əʴ⁵⁵khuɑ⁵⁵zɿ³³zɿ⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone numerals to tone letters; kh written kʰ as row stone əʴkʰuɑ
+    qxs: ["ʂɑtsɿ", "ʂɑ˥˥tsɿ˧˩"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) "sand=ʂɑ⁵⁵tsɿ³¹" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bca: ["sotsi", "so˥˥tsi˧˧"],  // Sun 1991 (lexibank suntb), Bai (Jianchuan) "sand=so⁵⁵tsi³³" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    slr: ["gum", "kum"],  // English Wiktionary, Salar gum (Robbeets et al. 2021 Salar kum as support) "gum noun: sand; [kum]" https://en.wiktionary.org/wiki/gum; IPA: stated in source
+    ykg: ["өнидьэ", "ønidʲe"],  // English Wiktionary, Northern (Tundra) Yukaghir өнидьэ "өнидьэ noun: earth; clay; sand" https://en.wiktionary.org/wiki/%D3%A9%D0%BD%D0%B8%D0%B4%D1%8C%D1%8D; IPA: the row already writes earth өнидьэ /ønidʲe (earth/sand lock)
+    eve: ["ониӈ", "oɲiŋ"],  // English Wiktionary, Even ониӈ; Robbeets et al. 2021 Even ọńiŋ "ониӈ noun: sand; Robbeets: sand (n.)=ọńiŋ" https://en.wiktionary.org/wiki/%D0%BE%D0%BD%D0%B8%D3%88; IPA: Robbeets transcription (ń) and the row's ни = ɲi rule (ханин /haɲin)
+    pyu: ["budek", "budək"],  // 原住民族語言線上詞典 (ILRDF), 南王卑南語 "budek 沙子" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (e=ə)
+    acu: ["yayákim", "jajakim"],  // lexibank northperulex, Achuar (Achuar-Shiwiar) "sand = yayákim (alternation nayákim, yáikim)" https://github.com/lexibank/northperulex; IPA: row orthography rule; accent written in the surface only, as in most of the row (ashí /aʃi/, kangkáp /kaŋkap/)
+    ybe: ["qum", "qum"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "sand (n.)=ḳum, ḳom" https://github.com/lexibank/robbeetstriangulation; IPA: source ḳ written q as in row (ḳar→qar, ḳus→qus)
   }
 };

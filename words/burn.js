@@ -596,6 +596,12 @@ WORDS.burn = {
     kpj: "plain",
     moc: "plain",
     plg: "plain",
+    vot: "pala",
+    slr: "plain",
+    yur: "plain",
+    cjs: "plain",
+    ybe: "plain",
+    yuy: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1158,5 +1164,11 @@ WORDS.burn = {
     kpj: ["so", "so"],  // IDS Karajá 'burn' (lexibank ids) "1-851 burn (vb trans): so" https://github.com/lexibank/ids; IPA: IDS phonemic, row surface = IPA
     moc: ["jawik", "jawik"],  // IDS Mocoví 'burn (vb intrans)' (lexibank ids) "1-852 burn (vb intrans): y-awik — Lit. '3p actor-burn'" https://github.com/lexibank/ids; IPA: IDS phonemic, y = j
     plg: ["jawik", "jawik"],  // IDS Pilagá 'burn (vb intrans)' (lexibank ids) "1-852 burn (vb intrans): y-awik — Lit. '3pa-burn (intrans.)'" https://github.com/lexibank/ids; IPA: IDS phonemic, y = j
+    vot: ["põllõa", "ˈpɤlɤɑ̯"],  // English Wiktionary Votic entry põllõa (kaikki.org Votic dump) "põllõa [verb] to burn /ˈpɤlɤɑ̯/" https://en.wiktionary.org/wiki/põllõa; IPA: Wiktionary phonemic IPA
+    slr: ["köyğüsi", "køjɣysi"],  // English Wiktionary Salar entry köyğüsi; Robbeets et al. 2021 dataset Salar burn (intr.) köy "köyğüsi [verb] to burn, glow [kʰøj]" https://en.wiktionary.org/wiki/köyğüsi; IPA: Wiktionary gives the stem [køj]; infinitive ending by the row's rule ğ = ɣ, ü = y (yiğüsi /jiɣysi/)
+    yur: ["loʼopʼ", "lɔʔɔpʼ"],  // English Wiktionary Yurok entry lo'op' (kaikki.org Yurok dump) "lo'op' [verb] burn /lɔʔɔpʼ/" https://en.wiktionary.org/wiki/lo'op'; IPA: Wiktionary IPA; ʼ for glottal as the row (koʼr)
+    cjs: ["кӧй", "køj"],  // Robbeets et al. 2021 dataset: Shor "Shor | burn (intr.) (v.) | köy" https://github.com/lexibank/robbeetstriangulation; IPA: row's Cyrillic rule ӧ = ø (cat кӧшке /køʃke/); verb stem as the row's eat чии
+    ybe: ["küy", "kyj"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | burn (intr.) (v.) | küy" https://github.com/lexibank/robbeetstriangulation; IPA: ü = y, y = j; verb stem as the row's see kör
+    yuy: ["ʃəda", "ʃəda"],  // Robbeets et al. 2021 dataset: Shira-Yughur "Shira-Yughur | burn (intr.) (v.) | ʃəda" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA; stem as the row's eat ede
   }
 };

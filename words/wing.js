@@ -675,6 +675,12 @@ WORDS.wing = {
     cic: "plain",
     pjt: "plain",
     blc: "plain",
+    sma: "soaje",
+    niv: "plain",
+    enf: "plain",
+    bm: "plain",
+    eve: "plain",
+    szy: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1320,5 +1326,11 @@ WORDS.wing = {
     cic: ["fanalhchiʼ", "fanaɬtʃiʔ"],  // en.wiktionary 'wing' translation table "* Chickasaw: {{t|cic|fanalhchi'}}" https://en.wiktionary.org/wiki/wing; IPA: Munro-Willmond orthography used by the row: lh = ɬ (row hatalhposhik /hataɬpoʃik), ch = tʃ, final ʼ = ʔ
     pjt: ["nyaḻpi", "ˈɲaɭpi"],  // en.wiktionary nyaḻpi (Pitjantjatjara) "nyaḻpi: IPA /ˈɲaɭpi/ [ˈɲɐɭpɪ]; # feather # wing" https://en.wiktionary.org/wiki/nyaḻpi; IPA: phonemic IPA stated on the entry
     blc: ["kʼʷpwałt", "kʷʼpwaɬt"],  // en.wiktionary kw’pwalht (Nuxalk) via kaikki.org "kw’pwalht (noun) :: wing, flight feather ; /kʷʼpwaɬt/" https://en.wiktionary.org/wiki/kw’pwalht; IPA: phonemic IPA stated; surface in the row's Americanist letters
+    sma: ["såaja", "ˈsoɒja"],  // NorthEuraLex (Dellert 2020) Southern Sami "125_wing: såaja /soɒja/, såajoe"; IPA: NorthEuraLex IPA
+    niv: ["ӈырғыр̌", "ŋɨrɣɨr̥"],  // NorthEuraLex (Dellert 2020) Nivkh "125_wing: ӈырғыр̌ /ŋɨrɣɨr̥/"; IPA: NorthEuraLex IPA
+    enf: ["to", "tɔ"],  // NorthEuraLex (Dellert 2020) Forest Enets "125_wing: то /tɔ/"; IPA: NorthEuraLex IPA
+    bm: ["kamafura", "kamafura"],  // en.wiktionary 'kamafura' (Bambara) "kamafura noun 'wing'" https://en.wiktionary.org/wiki/kamafura; IPA: regular Bambara orthography
+    eve: ["дэтлэ", "dətlə"],  // en.wiktionary 'дэтлэ' (Even) "дэтлэ noun 'wing'" IPA: regular Even Cyrillic
+    szy: ["sapikpik", "sapikpik"],  // 原住民族語言線上詞典 Sakizaya "sapikpik (root sapikpik) 翅膀" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography
   }
 };

@@ -770,6 +770,18 @@ WORDS.meat = {
     blc: "plain",
     mns: "plain",
     swb: "nyama",
+    ers: "plain",
+    nuf: "plain",
+    bca: "plain",
+    djr: "plain",
+    smj: "plain",
+    ale: "plain",
+    ckt: "plain",
+    yux: "plain",
+    enf: "plain",
+    slr: "at",
+    pot: "plain",
+    pyu: "plain",
   },
   family2: {
     tl: "caro",
@@ -1520,5 +1532,17 @@ WORDS.meat = {
     blc: ["sqʼał", "sqʼaɬ"],  // en.wiktionary sq’alh (Nuxalk) via kaikki.org "sq’alh (noun) :: flesh, meat ; /sqʼaɬ/" https://en.wiktionary.org/wiki/sq’alh; IPA: phonemic IPA stated; surface in the row's Americanist letters (lh → ł as row ʔałwlał)
     mns: ["нё̄выль", "ˈnʲoːwɪlʲ"],  // en.wiktionary нё̄выль (Northern Mansi) via kaikki.org "нё̄выль (noun) :: meat ; [nʲoːwəlʲ]" IPA: pronunciation stated; ы written ɪ as in row посым /ˈposɪm
     swb: ["nyama", "ɲama"],  // en.wiktionary 'meat' translation table (Maore Comorian) "*: Maore Comorian: {{tt|swb|nyama|c9|c10}}" https://en.wiktionary.org/wiki/meat; IPA: row orthography: ny = ɲ (nyora /ɲora)
+    ers: ["ʂɿ", "ʂɿ˥˥"],  // Sun 1991 via lexibank suntb, Ersu "399_meatflesh 肉: ʂɿ⁵⁵"; IPA: source transcription
+    nuf: ["ɕɑ55", "ɕɑ˥˥"],  // Sun 1991 via lexibank suntb, Bijiang Nusu "399_meatflesh 肉: ɕɑ⁵⁵"; IPA: source transcription (differs in tone from row iron ɕɑ35)
+    bca: ["kɛ", "kɛ˨˩"],  // Sun 1991 via lexibank suntb, Jianchuan Bai "399_meatflesh 肉: kɛ²¹"; IPA: source transcription
+    djr: ["ŋanak", "ŋanak"],  // Yolŋu Matha Dictionary (CDU); Bowern 2012 (bowernpny), Djambarrpuyngu "ŋanak — flesh, piece of meat, meat (as opposed to fat), muscle; bowernpny 195_meatflesh: ŋanak" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: regular Yolŋu orthography
+    smj: ["bierggo", "ˈbiɛrɡːuɔ"],  // NorthEuraLex (Dellert 2020) Lule Sami; en.wiktionary 'bierggo' "350_meat: bierggo /bi͡ɛrɡːu͡ɔ/; Wiktionary bierggo noun 'meat', from Proto-Sami *pierkō"; IPA: NorthEuraLex IPA
+    ale: ["ulux̂", "uluχ"],  // NorthEuraLex (Dellert 2020) Aleut "350_meat: ulu-x́ /uloχ/"; IPA: NorthEuraLex IPA, row phonemic style
+    ckt: ["тыргытыр", "təɹɣətəɹ"],  // NorthEuraLex (Dellert 2020) Chukchi "350_meat: эры /eɹə/, тыргытыр /təɹɣətəɹ/"; IPA: NorthEuraLex IPA
+    yux: ["чуул", "tʃuːl"],  // NorthEuraLex (Dellert 2020) Kolyma Yukaghir "350_meat: čūl /t͡ʃuːl/"; IPA: NorthEuraLex IPA; Latin čūl written in the row's Cyrillic (long vowel doubled as in row ажуу)
+    enf: ["osa", "ɔsa"],  // NorthEuraLex (Dellert 2020) Forest Enets "350_meat: оса /ɔsa/"; IPA: NorthEuraLex IPA; row writes Forest Enets in Latin
+    slr: ["et", "eʰt"],  // en.wiktionary 'et' (Salar) "et noun 'meat, flesh' [eʰt], from Proto-Turkic *et" https://en.wiktionary.org/wiki/et; IPA: Wiktionary IPA (preaspiration like row ot /oʰt)
+    pot: ["wiyas", "wijas"],  // en.wiktionary 'wiyas' (Potawatomi) "wiyas noun 'meat' /wi.jas/, inherited from Proto-Algonquian *wi·yawehsi" https://en.wiktionary.org/wiki/wiyas; IPA: Wiktionary IPA
+    pyu: ["patraka", "paʈaka"],  // 原住民族語言線上詞典 卑南語 (南王卑南語) "南王卑南語 patraka 肉 (also buwa 肉、肌肉)" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography (tr = ʈ)
   }
 };

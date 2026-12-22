@@ -608,6 +608,9 @@ WORDS.sing = {
     cic: "plain",
     khv: "plain",
     gqu: "plain",
+    qxs: "plain",
+    bca: "plain",
+    yur: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1177,5 +1180,8 @@ WORDS.sing = {
     cic: ["taloowa", "taloːwa"],  // English Wiktionary (Chickasaw) via kaikki.org "taloowa | verb | to sing" https://kaikki.org/dictionary/Chickasaw/; IPA: Munro-Willmond orthography as in the row: doubled vowel = long vowel
     khv: ["кӏечӏи беза", "kʼetʃʼi beza"],  // IDS Khwarshi (Khwarshi dialect) via lexibank/ids "sing | кІечІи беза | kʼečʼi beza" https://github.com/lexibank/ids; IPA: IDS phonemic, č→tʃ
     gqu: ["tau31", "tau˧˩"],  // IDS Qau Kelao via lexibank/ids "sing | tau.31" https://github.com/lexibank/ids; IPA: IDS phonemic with tone numbers; row writes digits in surface, tone letters in IPA
+    qxs: ["ʑo", "ʑo˨˦˩"],  // Sun Hongkai et al. 1991 (lexibank suntb), Taoping Qiang "TaopingQiang 683_sing: ʑo²⁴¹"; IPA: Sun 1991 transcription; 241 → ˨˦˩ as in the row
+    bca: ["tɕi", "tɕi˨˩"],  // Sun Hongkai et al. 1991 (lexibank suntb), Jianchuan Bai "JianchuanBai 683_sing: tɕi²¹"; IPA: Sun 1991 transcription. The surface is the same as the row's many (tɕi˥˥), but the tone differs.
+    yur: ["ruerowokʼ", "ɹuɹɔwɔkʼ"],  // Wiktionary (Yurok) via kaikki.org "ruerowok' (verb) /ɹuɹɔwɔkʼ/: sing"; IPA: Pronunciation stated in the entry
   }
 };

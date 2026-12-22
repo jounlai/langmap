@@ -718,6 +718,17 @@ WORDS.liver = {
     tlh: "plain",
     fra_jer: "ficatum",
     blc: "plain",
+    ers: "plain",
+    qxs: "plain",
+    pyu: "plain",
+    dlg: "bagir",
+    cjs: "bagir",
+    rtm: "plain",
+    yuy: "heligen",
+    mjg: "heligen",
+    ybe: "bagir",
+    tpy: "plain",
+    ame: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1410,5 +1421,16 @@ WORDS.liver = {
     tlh: ["chej", "tʃɛdʒ"],  // Klingon for the Galactic Traveler (KGT) via boQwI' data "chej | n:body | liver | [1] {KGT:src}" https://github.com/De7vID/klingon-assistant-data; IPA: row rule (ch→tʃ, e→ɛ, j→dʒ)
     fra_jer: ["faie", "fɛ"],  // Wiktionary Norman entry faie "faie f — (Jersey, anatomy, food) liver" https://en.wiktionary.org/wiki/faie; IPA: row orthography rule (-aie→ɛ as in souaie /swɛ/)
     blc: ["kʷpał", "kʷpaɬ"],  // Nater 2022 p.79 via Wiktionary Nuxalk entry kwpalh "kwpalh — IPA /kʷpaɬ/ — liver" https://en.wiktionary.org/wiki/kwpalh; IPA: stated IPA
+    ers: ["ntsʰɑ", "ntsʰɑ˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "273_liver 肝: ntshɑ⁵⁵"; IPA: source transcription [verifier: ntshɑ⁵⁵ confirmed; row surface writes aspiration ʰ, not h]
+    qxs: ["sie", "sie˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Qiang (Taoping) "273_liver 肝: sie⁵⁵"; IPA: source transcription
+    pyu: ["rami", "rami"],  // 原住民族語言線上詞典, 南王卑南語; ABVD Puyuma (Nanwang) rami "rami | 南王卑南語 | 肝臟"; IPA: regular orthography
+    dlg: ["быар", "bɯar"],  // lexibank rob, Dolgan "Dolgan liver: bïar"; IPA: source transcription
+    cjs: ["паар", "paːr"],  // lexibank rob, Shor "Shor liver: pa:r"; IPA: source transcription
+    rtm: ["äfe", "æfe"],  // ABVD Rotuman; IDS Rotuman æfe "liver: äfe"; IPA: Churchward orthography ä=æ, IDS æfe
+    yuy: ["heleɣe", "heleɣe"],  // ABVD Eastern Yugu; rob Shira-Yughur "liver: heleɣe"; IPA: source transcription
+    mjg: ["helge", "xelɡe"],  // ABVD Tuzu 土族语 xelge; rob Huzhu xelge "liver: xelge"; IPA: IPA from source; Monguor orthography h=x as row hara/xara
+    ybe: ["paɣïr", "paɣɯr"],  // lexibank rob WestYugur; ABVD bɑɣər "liver: paɣïr"; IPA: ï=ɯ as row
+    tpy: ["atsi", "atsi"],  // IDS Trumai "liver: (iau) aʔtsi; (ha) atsi"; IPA: IDS notation
+    ame: ["popan", "popan"],  // NorthPeruLex, Yanesha' "liver: popan"; IPA: IPA from source
   }
 };

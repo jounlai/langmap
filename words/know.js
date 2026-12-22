@@ -673,6 +673,19 @@ WORDS.know = {
     cag: "plain",
     sva: "plain",
     kgg: "plain",
+    ers: "plain",
+    qxs: "plain",
+    nuf: "plain",
+    tao: "plain",
+    pyu: "plain",
+    szy: "plain",
+    dlg: "bil",
+    cjs: "bil",
+    udi: "plain",
+    yuy: "mede",
+    mjg: "mede",
+    tpy: "plain",
+    ame: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1323,5 +1336,18 @@ WORDS.know = {
     cag: ["aʔjaʔ", "aʔjaʔ"],  // Seelwische 1980 (lexibank chacolanguages) "KNOW (SOMETHING) / know — a'ya' (seelwische1980)" https://github.com/lexibank/chacolanguages; IPA: ' = ʔ, y = j per the row's conversion
     sva: ["ლიხა̈ლ", "lixæl"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "to know — Svan ლიხა̈ლ" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row script rule; li- masdar like row drink ლითრე /litʰre/
     kgg: ["tsirma", "tsirma"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "103 know — ʦir.ma" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription (ʦ→ts as in row həmətsi)
+    ers: ["hɑsɛ", "hɑ˧˧sɛ˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "722_know 知道: hɑ³³sɛ⁵⁵"; IPA: source phonetic transcription; tones converted to row's tone letters
+    qxs: ["sɿ", "sɿ˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Qiang (Taoping) — row matches Taoping (eat dʒɿ³³, hand i⁵⁵) "722_know 知道: sɿ⁵⁵"; IPA: source transcription
+    nuf: ["tɕɑ̱55du55", "tɕɑ˥˥du˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Nusu (Bijiang) "722_know 知道: tɕɑ̱⁵⁵du⁵⁵"; IPA: source transcription; row keeps tense underline in surface only (drink ɕhu̱55/ɕʰu˥˥)
+    tao: ["katengan", "katəŋan"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 雅美語; ABVD Yami katəŋán "katengan | root katengan | 知道；認識"; IPA: Yami orthography e=ə, ng=ŋ (row ngepen/ŋəpən)
+    pyu: ["malradram", "maɭaɖam"],  // 原住民族語言線上詞典, 卑南語 (南王); ABVD Puyuma Pilam malaɖam "malradram | root -lradram | 知道"; IPA: Puyuma orthography lr=ɭ, dr=ɖ (row tremekel/ʈəməkəɭ, druwa/ɖuwa)
+    szy: ["matineng", "matinəŋ"],  // 原住民族語言線上詞典, 撒奇萊雅語 "matineng | root tineng- | 知道"; IPA: orthography e=ə, ng=ŋ (row kakeleng/kakələŋ)
+    dlg: ["бил", "bil"],  // lexibank rob, Dolgan "Dolgan know: bil"; IPA: source transcription; stem form like row drink ис
+    cjs: ["пил", "pil"],  // lexibank rob, Shor "Shor know: pil"; IPA: source transcription
+    udi: ["ава", "ava"],  // IDS (Udi) "know: ава (ava)"; IPA: IDS transliteration
+    yuy: ["mede", "mede"],  // ABVD Eastern Yugu; rob Shira-Yughur mede- "know: mede-"; IPA: source transcription; stem like row eat ede
+    mjg: ["mude", "mude"],  // lexibank rob Huzhu; ABVD Tuzu 土族语 "know: mude-"; IPA: source transcription
+    tpy: ["xup", "xup"],  // IDS Trumai "know: (ha) xup"; IPA: IDS notation
+    ame: ["eñoteñets", "eɲoteɲets"],  // NorthPeruLex, Yanesha' "know: eɲoteɲets"; IPA: IPA from source; ñ=ɲ; -ets verb form like row rreñets
   }
 };

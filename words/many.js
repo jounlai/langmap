@@ -606,6 +606,14 @@ WORDS.many = {
     tkl: "plain",
     rap: "plain",
     pms: "plain",
+    bm: "plain",
+    rtm: "plain",
+    vot: "plain",
+    fkv: "plain",
+    nuf: "plain",
+    kim: "kop",
+    cjs: "kop",
+    sms: "managaz",
   },
   family2: {
     sk: "managaz",
@@ -1185,5 +1193,13 @@ WORDS.many = {
     tkl: ["lahi", "lahi"],  // Simona 1986, Tokelau Dictionary, via Pollex-Online "Tokelau | Lahi | Large; many, much; loud (voice)" https://pollex.org.nz/source/57/?page=30; IPA: regular spelling; same form as the row's big lahi /lahi (homonym lock big/many from the source)
     rap: ["rahi", "ɾahi"],  // Fuentes 1960 (also Weber) via Pollex-Online, Easter Island "PN.LASI | Rahi | More, much, many; large. Many (Wbr). | (Fts)" https://pollex.org.nz/language/easter-island/?page=11; IPA: row's rule r→ɾ (riva /ɾiva)
     pms: ["vàire", "ˈvajre"],  // Wiktionary Appendix:Piedmontese Swadesh list "18 | many | tant, vàire" https://en.wiktionary.org/wiki/Appendix:Piedmontese_Swadesh_list; IPA: regular spelling: grave accent marks stress, ai→aj (cf. stèila /ˈstɛjla)
+    bm: ["caman", "tʃaman"],  // Bamadaba, s.v. cáman "cáman ( nombreux *adjectivateur ) adj. nombreux, abondant, fréquent. ... fúla cáman tɛ wɔ̀lɔ dún. Pour cette raison, beaucoup de Peuls ne mangent pas le francolin" https://cormand.huma-num.fr/Bamadaba/lexicon/c.htm; IPA: Row orthography c = /tʃ/ (cɛ /tʃɛ/), tones dropped as in row
+    rtm: ["maʻoi", "maʔoi"],  // Churchward 1940 Rotuman Grammar and Dictionary, English–Rotuman wordlist (Howard et al., rotuma.net) "many ma'oi ma‘oi; many, to be ti'u ti‘u; numerous ma'oi ma‘oi" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: Row orthography ʻ = /ʔ/ (ʻatakoa /ʔatakoa/), unmarked vowels read plainly
+    vot: ["paĺĺo", "ˈpaʎːo"],  // Vadja keele sõnaraamat (EKI), s.v. paĺĺo "paĺĺo Len. vdjL K U L P M S Po Lu Li Ra J ... 1. palju, pl. paljud | vn много, многие ... P paĺĺoill ineehmiizill praaviuzivat silmäᴅ paljudel inimestel paranesid silmad" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=palju&F=V&C06=et; IPA: Row orthography ĺ = ʎ (samaĺotti /samaˈʎotːi/), doubled consonant = long
+    fkv: ["moni", "ˈmoni"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup mange "mange ( adj. ) 1. (som substantiv) (pron.) moni, (pron.) ussee, (pron.) paljo ... 2. (tallrik, mye) (adverb) paljon" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=mange; IPA: Row orthography, plain reading
+    nuf: ["dʑɯ31", "dʑɯ˧˩"],  // Sun 1991 via lexibank suntb, Nusu (Bijiang), 多 many/much "BijiangNusu | many / much (多) | dʑɯ³¹" https://github.com/lexibank/suntb; IPA: Source transcription; row writes tone digits in surface, tone letters in IPA
+    kim: ["көъп", "køʔp"],  // fr.wiktionary көъп (tofalar), adverb "'''көъп''' # Beaucoup." IPA: Row rule ъ = ʔ (иъшті /iʔʃti/), ө = ø
+    cjs: ["кӧп", "køp"],  // fr.wiktionary кӧп (shor); ru.wiktionary много translations "'''кӧп''' # Beaucoup." IPA: Row rule ӧ = ø (кӧк /køk/)
+    sms: ["mäŋgg", "ˈmaŋɡːɐ"],  // en.wiktionary mäŋgg (Skolt Sami), citing Álgu 72177 "==Skolt Sami== ===Adverb=== # many #: antonym occanj" https://en.wiktionary.org/wiki/mäŋgg; IPA: Row rule: ä = a (käʹcǩǩed /ˈkatsʲ…/), doubled consonant = long, final cluster takes reduced ɐ (šurr /ˈʃurːɐ/, kuõbǯǯ /ˈkuəbddʒɐ/)
   }
 };

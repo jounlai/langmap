@@ -698,6 +698,14 @@ WORDS.kill = {
     kpj: "plain",
     moc: "plain",
     plg: "plain",
+    ers: "plain",
+    qxs: "plain",
+    bca: "sha",
+    bm: "plain",
+    slr: "oltur",
+    ssf: "patay",
+    ybe: "oltur",
+    mjg: "plain",
   },
   family2: {
     enm: "kill",
@@ -1375,5 +1383,13 @@ WORDS.kill = {
     kpj: ["rəbu", "rəbu"],  // IDS Karajá 'kill' (lexibank ids) "4-760 kill: rəbu" https://github.com/lexibank/ids; IPA: IDS phonemic
     moc: ["jalawat", "jalawat"],  // IDS Mocoví 'kill' (lexibank ids) "4-760 kill: y-alawat" https://github.com/lexibank/ids; IPA: IDS phonemic, y = j
     plg: ["jalaat", "jalaat"],  // IDS Pilagá 4-760 'kill' "4-760 kill: y-alaat — Lit. '3pa-kill'" https://github.com/lexibank/ids; IPA: IDS phonemic [verifier: IDS gives y-alaat. The row keeps double vowels in its IPA (good nʔoota / nʔoota), so the IPA is jalaat, not jalaːt.]
+    ers: ["sɿ", "sɿ˥˥"],  // Sun 1991 (lexibank suntb), Ersu "kill=sɿ⁵⁵" https://github.com/lexibank/suntb; IPA: stated in source; tone numerals to tone letters as in row
+    qxs: ["tʃɿ", "tʃɿ˧˧"],  // Sun 1991 (lexibank suntb), Qiang (Taoping) "kill=tʃɿ³³" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bca: ["ɕɑ", "ɕɑ˦˦"],  // Sun 1991 (lexibank suntb), Bai (Jianchuan) "kill=ɕɑ⁴⁴" https://github.com/lexibank/suntb; IPA: stated in source; tone letters as in row
+    bm: ["faga", "faɡa"],  // Bamadaba (Vydrin et al.) "fàga vt. 1 • tuer, abattre, sacrifier (bétail)." https://cormand.huma-num.fr/Bamadaba/lexicon/index.htm; IPA: regular orthography, tones dropped as in row
+    slr: ["üldürgüsi", "yldyrɣysi"],  // English Wiktionary, Salar üldürgüsi (Robbeets et al. 2021 Salar ölter as support) "üldürgüsi verb: to kill; /ylder(ɣysi)/, /yldir(ɣysi)/, /yldyr(ɣysi)/" https://en.wiktionary.org/wiki/%C3%BCld%C3%BCrg%C3%BCsi; IPA: stated in source (variant /yldyr(ɣysi)/ in full)
+    ssf: ["kmaipathay", "kmaipaθaj"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "kmaipathay 殺" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (th=θ as ruthun /ɾuθun, y=j)
+    ybe: ["julur", "julur"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "kill (v.)=yulur, (yulïr, yülür, ülür)" https://github.com/lexibank/robbeetstriangulation; IPA: source y written j as in row
+    mjg: ["ala", "ala"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "kill (v.)=ala" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography rule
   }
 };

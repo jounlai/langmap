@@ -806,6 +806,7 @@ WORDS.elephant = {
     olo: "slon",
     mrj: "slon",
     gcf: "elephas",
+    ers: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1559,5 +1560,6 @@ WORDS.elephant = {
     olo: ["slona", "ˈslona"],  // Russian–Livvi dictionary (Giellatekno, Nettidigisanat), lookup слон "слон (N) slona" IPA: Row orthography, initial stress as row
     mrj: ["слон", "slon"],  // Akusanat (open Uralic dictionary), entry "= слон (N) = … Käännökset: fin norsu (N)" IPA: Regular Cyrillic reading; monosyllable without stress mark as row кек /kek/
     gcf: ["léfan", "lefã"],  // French Wiktionary léfan (créole guadeloupéen) "léfan \le.fɑ̃\ — Éléphant. Du français éléphant. Synonyme: éléfan" https://fr.wiktionary.org/wiki/léfan; IPA: source IPA, nasal written ã as in the row's manman mãmã, vant vãt
+    ers: ["rɑnbotsʰi", "rɑ˧˧nbo˧˧tsʰi˥˥"],  // Sun 1991 via lexibank suntb, Ersu "123_elephant 象(大象): rɑ³³nbo³³tshi⁵⁵"; IPA: source transcription with tone numbers converted
   },
 };

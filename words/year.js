@@ -766,8 +766,18 @@ WORDS.year = {
     tru: "sanat",
     jya: "plain",
     ude: "plain",
+    eve: "aniga",
+    nuf: "plain",
+    qxs: "plain",
+    cjs: "yil",
+    kim: "yil",
+    ybe: "yil",
+    yuy: "plain",
+    ame: "plain",
+    acu: "plain",
   },
   family2: {
+    yuy: "yil",
     dta: "yil",
     ar_qur: "am",
     ar: "am",
@@ -1511,5 +1521,14 @@ WORDS.year = {
     tru: ["ܫܬܐ", "ʃato"],  // English Wiktionary Turoyo entry ܫܬܐ "ܫܬܐ :: year; {{IPA|tru|/ʃato/}}" https://en.wiktionary.org/wiki/%DC%AB%DC%AC%DC%90; IPA: Wiktionary IPA
     jya: ["pa", "pa"],  // lexibank suntb (Sun 1991), rGyalrong (Maerkang) "MaerkangrGyalrong | year | pa; year / age | par" https://github.com/lexibank/suntb; IPA: Source transcription
     ude: ["сэ̄", "səː"],  // English Wiktionary Udihe entry сэ̄ (Nikolaeva, Perekhvalskaya & Tolskaya, Udeghe Texts) "сэ̄ — Pronunciation /səː/; Noun: year" https://en.wiktionary.org/wiki/%D1%81%D1%8D%CC%84; IPA: Wiktionary IPA
+    eve: ["анӈан", "anŋan"],  // English Wiktionary Even entry анӈан (kaikki.org Even dump); also translation table 'year' "анӈан [noun] year" https://kaikki.org/dictionary/Even/; IPA: regular Even Cyrillic, as the row's new анӈамта /anŋamta/
+    nuf: ["khɹu53ɹu53", "kʰɹu˥˧ɹu˥˧"],  // Sun Hongkai et al. 1991 via lexibank suntb: Nusu (Bijiang) "BijiangNusu | year | khɹu⁵³ɹu⁵³" https://github.com/lexibank/suntb; IPA: stated transcription; kh → kʰ in IPA as the row's smoke khɯ55 /kʰɯ˥˥/
+    qxs: ["pə", "pə˧˧"],  // Sun Hongkai et al. 1991 via lexibank suntb: Qiang (Taoping) — the row's variety (water tsuə³³, fire mi³³ match) "TaopingQiang | year | pə³³" https://github.com/lexibank/suntb; IPA: stated transcription
+    cjs: ["чыл", "tʃɯl"],  // Robbeets et al. 2021, Transeurasian triangulation dataset (lexibank robbeetstriangulation): Shor "Shor | year (n.) | čïl" https://github.com/lexibank/robbeetstriangulation; IPA: row's Cyrillic rule ч = tʃ, ы = ɯ (star чылтыс /tʃɯltɯs/)
+    kim: ["чыл", "tʃɯl"],  // Robbeets et al. 2021 dataset: Tofa "Tofa | year (n.) | čïl" https://github.com/lexibank/robbeetstriangulation; IPA: row's Cyrillic rule ч = tʃ (earth чер /tʃer/), ы = ɯ (tongue тыл /tɯl/)
+    ybe: ["jïl", "jɯl"],  // Robbeets et al. 2021 dataset: West Yugur "WestYugur | year (n.) | yïl" https://github.com/lexibank/robbeetstriangulation; IPA: row's rule j = j, ï = ɯ (snake jïlan /jɯlan/)
+    yuy: ["hon / dʒəl", "hon / dʒəl"],  // Robbeets et al. 2021 dataset: Shira-Yughur (two forms listed for 'year') "Shira-Yughur | year (n.) | hon ; Shira-Yughur | year (n.) | dʒəl" https://github.com/lexibank/robbeetstriangulation; IPA: transcription equals IPA
+    ame: ["char", "tʃaɾ"],  // lexibank northperulex (Peña 2024): Yanesha' "Yanesha' | year | tʃaɾ" https://github.com/lexibank/northperulex; IPA: stated IPA; ch = tʃ (tree tsach /tsatʃ/), r = ɾ (star ranto /ɾanto/)
+    acu: ["músach / wáta", "musatʃ / wata"],  // lexibank northperulex (Fast 2008): Achuar (two forms for 'year') "Achuar | year | músach ; Achuar | year | wáta" https://github.com/lexibank/northperulex; IPA: row's rule ch = tʃ, accent not in IPA
   }
 };

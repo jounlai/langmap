@@ -664,6 +664,15 @@ WORDS.back = {
     bdk: "plain",
     orh: "plain",
     jup: "plain",
+    pyu: "plain",
+    ykg: "plain",
+    itl: "plain",
+    ckt: "plain",
+    enf: "plain",
+    yux: "plain",
+    dlg: "plain",
+    yuy: "plain",
+    ybe: "arka",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1298,5 +1307,14 @@ WORDS.back = {
     bdk: ["йикьидж", "jiqʼidʒ"],  // IDS Budukh 'back' (lexibank ids) "4-190 back: йикьидж, куьрег (yiqʼiǯ)" https://github.com/lexibank/ids; IPA: IDS transliteration, ǯ = dʒ
     orh: ["ʃɔgdɔnɔ", "ʃɔɡdɔnɔ"],  // WOLD Oroqen 'the back' (lexibank wold) "Oroqen the back | ʃɔgdɔnɔ" https://wold.clld.org/; IPA: WOLD phonemic
     jup: ["hupáh", "hupáh"],  // WOLD Hup 'the back' (lexibank wold) "Hup the back | hupáh — May have hup ('person') as part of internal composition; also cĩcĩʔ" https://wold.clld.org/; IPA: WOLD phonemic, tone accent as row (ʔín)
+    pyu: ["drakur", "ɖakur"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 卑南語 "drakur 背部" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma orthography, dr=ɖ as in the row (tengadraw /təŋaɖaw/)
+    ykg: ["чумур", "tʃumur"],  // NorthEuraLex (Dellert et al. 2020) "Northern Yukaghir back: чумур [t͡ʃumur]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    itl: ["кʼавач", "kʔaβatʃ"],  // NorthEuraLex (Dellert et al. 2020) "Itelmen back: к’авач [kʔaβat͡ʃ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; apostrophe written ʼ as in the row
+    ckt: ["ӄэптин", "qeptin"],  // NorthEuraLex (Dellert et al. 2020) "Chukchi back: к’эптин [qeptin]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; к’ written ӄ as in the row
+    enf: ["maha", "maha"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets back: маха [maha]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    yux: ["угур", "uɡur"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir back: ugur [uɡur]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    dlg: ["һис", "his"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan back: his" https://github.com/lexibank/robbeetstriangulation; IPA: as in the row (һымыыт)
+    yuy: ["nuruun", "nuruːn"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Shira-Yughur back: nuruun" https://github.com/lexibank/robbeetstriangulation; IPA: row orthography; doubled vowel = long (ʃuun /ʃuːn/)
+    ybe: ["arqa", "ɑrqɑ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "West Yugur back: arḳa" https://github.com/lexibank/robbeetstriangulation; IPA: ḳ=q as in the row (qus)
   }
 };

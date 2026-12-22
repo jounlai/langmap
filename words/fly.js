@@ -651,6 +651,18 @@ WORDS.fly = {
     hch: "plain",
     cag: "plain",
     sva: "plain",
+    qxs: "plain",
+    ers: "plain",
+    bca: "plain",
+    nuf: "plain",
+    itl: "plain",
+    ckt: "plain",
+    niv: "plain",
+    ale: "plain",
+    enf: "plain",
+    yux: "plain",
+    dlg: "plain",
+    ame: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1270,5 +1282,17 @@ WORDS.fly = {
     hch: ["wie", "wie"],  // Miller 1984 (lexibank utoaztecan); Pharao Hansen 2020 (pharaocoracholaztecan), Huichol "FLY (MOVE THROUGH AIR) — Huichol wie (Miller1984); wiya 'Fly (v)' (Pharao2020)" https://github.com/lexibank/utoaztecan; IPA: practical orthography read as the row
     cag: ["fɔʔjɔ", "fɔʔjɔ"],  // Seelwische 1980 Diccionario nivaclé (lexibank chacolanguages) "FLY (MOVE THROUGH AIR) / fly (vb) — fô'yô (seelwische1980)" https://github.com/lexibank/chacolanguages; IPA: row converts Seelwische orthography to phonemic form in both fields (inôʼt → inɔʔt): ô=ɔ, '=ʔ, y=j
     sva: ["ლიპე̄ნა̄̈ლ", "lipʼeːnæːl"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "to fly — Svan ლიპე̄ნა̄̈ლ" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row script rule (პ→pʼ, macron = length as in row earthquake ...ნა̈̄ლ /næːl/)
+    qxs: ["dʑe", "dʑe˨˦˩"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (TaopingQiang) "TaopingQiang fly: dʑe²⁴¹" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    ers: ["ɡuaʴ", "ɡuaʴ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (Ersu) "Ersu fly: guaʴ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    bca: ["fv", "fv˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (JianchuanBai) "JianchuanBai fly: fv⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    nuf: ["biɑ55", "biɑ˥˥"],  // Sun 1991 藏缅语语音和词汇 (lexibank suntb) (BijiangNusu) "BijiangNusu fly: biɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, Chao tone letters
+    itl: ["сэӈкас", "seŋkas"],  // NorthEuraLex (Dellert et al. 2020) "Itelmen fly (verb): сэӈкас [seŋkas]" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    ckt: ["ринʼэмъетык", "riŋemjetək"],  // NorthEuraLex (Dellert et al. 2020) "Chukchi fly (verb): рин’эмъетык [ɹiŋemjetək]" https://github.com/lexibank/northeuralex; IPA: NELex IPA (ɹ written r as elsewhere in the row)
+    niv: ["пуид", "puid"],  // NorthEuraLex (Dellert et al. 2020) "Amur Nivkh fly (verb): пуид [puid]; пыидь" https://github.com/lexibank/northeuralex; IPA: NELex IPA
+    ale: ["igax̂talix", "iɡɑχtɛlix"],  // NorthEuraLex (Dellert et al. 2020) "Aleut fly (verb): igax́ta-lix [iɡɑχtɛlix]" https://github.com/lexibank/northeuralex; IPA: NELex IPA [verifier: NELex fliegen igax́ta-lix confirmed; x̂ as in the row (cf. row igax̂tax̂)]
+    enf: ["chid", "tʃidʲ"],  // NorthEuraLex (Dellert et al. 2020) "Forest Enets fly (verb): чидь [t͡ʃidʲ]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; like the row (chi, enchi)
+    yux: ["мэрэ-", "mere"],  // NorthEuraLex (Dellert et al. 2020) "Southern Yukaghir fly: mere- [mere]" https://github.com/lexibank/northeuralex; IPA: NELex IPA; stem with hyphen like the row's verbs
+    dlg: ["көт", "køt"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation) "Dolgan fly: köt" https://github.com/lexibank/robbeetstriangulation; IPA: verb stem
+    ame: ["aneñets", "aneɲets"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' fly: aneɲets" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (ñ=ɲ, ch=tʃ, ll=ʎ, sh=ʃ, t̃=tʲ, p̃=pʲ)
   }
 };

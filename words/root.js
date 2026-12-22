@@ -713,6 +713,8 @@ WORDS.root = {
     fra_jer: "wrehds",
     kgg: "plain",
     gld: "plain",
+    dlg: "plain",
+    cjs: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1396,5 +1398,7 @@ WORDS.root = {
     fra_jer: ["raichinne", "rɛˈʃin"],  // Wiktionary Norman entry raichinne "raichinne — (Jersey) root" https://en.wiktionary.org/wiki/raichinne; IPA: row orthography rule (ai→ɛ, -chinne→ʃin as in Chinne /ʃin/)
     kgg: ["godok", "ɡodok"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "57 root — go.dok" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription (syllable dots dropped as in row)
     gld: ["дачан", "datʃan"],  // Wiktionary Nanai entry дачан "дачан (dačan): root; from Proto-Tungusic *daga" IPA: stated transliteration dačan; row Cyrillic rule as in курбэнчу)
+    dlg: ["һилис", "hilis"],  // lexibank rob, Dolgan "Dolgan root: hilis"; IPA: source transcription
+    cjs: ["тазыл", "tazɯl"],  // lexibank rob, Shor "Shor root: tazïl (also čïltïs)"; IPA: source transcription
   }
 };

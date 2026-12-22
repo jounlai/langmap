@@ -651,6 +651,12 @@ WORDS.breast = {
     tlh: "plain",
     hai: "plain",
     jya: "snew",
+    bm: "sinus",
+    ers: "plain",
+    qxs: "plain",
+    nuf: "plain",
+    bca: "plain",
+    myp: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1276,5 +1282,11 @@ WORDS.breast = {
     tlh: ["ngob'at", "ŋobʔɑtʰ"],  // boQwI' database (klingon-assistant-data, mem-10-ng), qep'a' 26 (2019) "ngob'at | n:body | breast | [1] {qep'a' 26 (2019):src}" https://github.com/De7vID/klingon-assistant-data; IPA: row's Klingon rule: ng→ŋ, '→ʔ, a→ɑ; word-final t written as in the row [verifier: Database entry confirmed: ngob'at | n:body | breast | {qep'a' 26 (2019):src}. IPA corrected: the row writes final t as tʰ (barat /bɑrɑtʰ, jat /dʒɑtʰ, yIt /jɪtʰ)]
     hai: ["tlʼánuwaay", "tɬʼánuwaːj"],  // Wiktionary Appendix:Haida Swadesh list (from Lachler, Dictionary of Alaskan Haida) "|wrd089={{l|hai|tl'ánuwaay}} (89 = breast)" https://en.wiktionary.org/wiki/Appendix:Haida_Swadesh_list; IPA: row's rule: tlʼ→tɬʼ (stlʼaḵam /stɬʼaqʰam), unaccented aa→aː (stla kʼwáayaa /…jaː), y→j
     jya: ["tə-nu", "tənu"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong (Zhuokeji, Situ) "MaerkangrGyalrong breast | tə nu" https://github.com/lexibank/suntb; IPA: source form; row writes the tə- prefix with a hyphen and joins it in IPA (tə-mo /təmo)
+    bm: ["sin", "sin"],  // Bamadaba, s.v. sín (290) "sín n. sein, mamelle. kàra, sínbara. sín dí dén mà allaiter un enfant, lui donner le sein" https://cormand.huma-num.fr/Bamadaba/lexicon/s.htm; IPA: Regular orthography, tones dropped (row style)
+    ers: ["ȵoȵo", "ɲo˥˥ɲo˥˥"],  // Sun 1991 via lexibank suntb, Ersu, 乳房 breast "Ersu | breast (乳房) | ȵo⁵⁵ȵo⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; ȵ kept in surface, ɲ in IPA as in row (ȵokuɑ /ɲo˧˧kuɑ˧˧/)
+    qxs: ["ȵyȵy", "ɲy˥˥ɲy˥˥"],  // Sun 1991 via lexibank suntb, Qiang (Taoping), 乳房 "TaopingQiang | breast (乳房) | ȵy⁵⁵ȵy⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; ȵ→ɲ in IPA as row (ȵiȵi /ɲi˥˥ɲi˧˩/)
+    nuf: ["nɯ55nɯ31", "nɯ˥˥nɯ˧˩"],  // Sun 1991 via lexibank suntb, Nusu (Bijiang), 乳房 "BijiangNusu | breast (乳房) | nɯ⁵⁵nɯ³¹" https://github.com/lexibank/suntb; IPA: Source transcription, row style
+    bca: ["pɑ", "pɑ˦˨"],  // Sun 1991 via lexibank suntb, Bai (Jianchuan), 乳房 "JianchuanBai | breast (乳房) | pɑ⁴²" https://github.com/lexibank/suntb; IPA: Source transcription; 42 = ˦˨ as row writes it (tokotɕipʰiɛ /to˦˨…/)
+    myp: ["bohóí", "bohóí"],  // fr.wiktionary bohóí (Pirahã), citing Everett 1983 p.360 "'''bohóí''' # (anatomie) Poitrine, sein. Synonyme: bógai" https://fr.wiktionary.org/wiki/bohóí; IPA: Pirahã orthography matches its phonemes here (row páohoi /páohoi/)
   }
 };
